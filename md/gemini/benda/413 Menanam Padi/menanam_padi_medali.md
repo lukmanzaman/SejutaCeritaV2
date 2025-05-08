@@ -1,0 +1,42 @@
+# Perlombaan Lumpur Legendaris Desa Sawahgempar
+
+## Desa yang Terobsesi Presisi
+
+Desa Sawahgempar, sekilas pandang, tampak seperti desa agraris lainnya yang bertebaran di peta seperti cipratan lumpur kering. Sawah menghijau (atau coklat, tergantung musim dan tingkat kelembaban tanah), kerbau melenguh dengan nada bosan yang konsisten, dan penduduknya menjalani hari dengan ritme yang tampaknya ditentukan oleh pergerakan matahari dan jadwal tayang sinetron sore. Namun, di balik fasad ketenangan pedesaan ini, berdenyut sebuah obsesi kolektif yang aneh dan sangat spesifik: Kejuaraan Menanam Padi Paling Presisi Sedunia (Sementara Hanya Tingkat Desa).
+
+Kompetisi tahunan ini, yang sejarahnya hilang ditelan arsip desa yang lembab dan mungkin dimakan rayap, adalah acara puncak kalender sosial Sawahgempar. Lupakan panen raya atau festival layang-layang; medali dari Kejuaraan Menanam Padi adalah simbol status tertinggi, lebih bergengsi daripada memiliki traktor terbaru atau antena parabola terbesar. Dan tahun ini, taruhannya lebih tinggi dari biasanya. Hadiah utamanya bukan sekadar medali biasa, melainkan "Medali Emas Murni Cap Terong Emas"—sebuah cakram logam berkilauan (yang mencurigakan ringannya) dengan ukiran terong yang agak miring, yang menurut legenda desa (dan Pak Lurah sendiri), terbuat dari emas murni hasil lelehan harta karun zaman kerajaan entah-berantah.
+
+## Ambisi dan Alat Aneh
+
+Di antara para calon juara, tersebutlah nama Bambang Sutejo. Bambang adalah perwujudan petani biasa: kulit legam terbakar matahari, otot lengan terbentuk dari ayunan cangkul bertahun-tahun, dan tatapan mata yang menyimpan kekecewaan abadi karena tahun lalu hanya meraih juara kedua. Kekalahannya disebabkan oleh insiden tragis di mana seekor keong mas nakal memutuskan untuk bunuh diri tepat di garis tanamnya, mengacaukan presisi milimeternya pada detik-detik terakhir penilaian. Tahun ini, Bambang bertekad bulat. Ia menghabiskan waktu berbulan-bulan melatih otot jari agar mampu mencengkeram bibit padi dengan sudut kemiringan 47.3 derajat yang sempurna, bermeditasi di tengah sawah untuk menyatukan jiwanya dengan lumpur, dan bahkan mencoba berkomunikasi dengan plankton di air sawah (meskipun hasilnya kurang memuaskan).
+
+Saingan beratnya adalah Joko "Si Kilat" Purnomo. Joko adalah antitesis Bambang. Jika Bambang adalah presisi yang lambat dan metodis, Joko adalah kecepatan murni yang sembrono. Ia bisa menanam satu petak sawah dalam waktu yang dibutuhkan Bambang untuk memilih bibit pertama. Gayanya lebih mirip mesin penanam padi otomatis yang lepas kendali daripada seorang petani. Tangannya bergerak begitu cepat hingga tampak kabur, meninggalkan jejak bibit yang—jujur saja—lebih mirip korban penembakan acak daripada barisan tanaman teratur. Namun, kecepatan Joko selalu memukau penonton (dan beberapa juri yang mudah terkesan).
+
+Peraturan kompetisi, seperti biasa, adalah mahakarya birokrasi pedesaan yang absurd. Tidak hanya jarak antar bibit yang diukur dengan jangka sorong digital (yang baterainya sering habis di saat genting), kedalaman penanaman juga harus seragam hingga mikrometer terdekat. Bahkan, ada poin tambahan untuk "keselarasan ritme tanam dengan kicauan burung prenjak di pohon mangga sebelah barat balai desa" dan "estetika cipratan lumpur"—sebuah kriteria penilaian yang membuat para peserta sering berlatih melempar lumpur ke dinding dengan gaya artistik.
+
+Menjelang hari-H, ketegangan meningkat. Ada desas-desus sabotase. Pupuk kompos Bambang tiba-tiba berbau seperti parfum melati murahan, dan sepasang sepatu bot Joko ditemukan tergantung di puncak tiang bendera. Bambang juga menemukan bahwa alat andalannya, sebuah cangkul tua warisan kakek buyutnya yang bentuknya agak aneh—disebut "Cangkul Kemakmuran"—tiba-tiba terasa sedikit lebih berat. Cangkul ini, meskipun tampak usang dengan gagang kayu yang halus karena sering digenggam, selalu memberikan sensasi yang pas di tangan Bambang, seolah-olah alat itu sendiri memahami geometri tanam yang ideal. Keberadaannya tampak sepele, detail kecil di tengah persiapan besar-besaran, namun Bambang tetap membawanya.
+
+## Hari Penjurian yang Tak Terduga
+
+Hari kompetisi tiba dengan langit cerah yang ironisnya terlalu sempurna untuk acara yang berpusat pada lumpur. Penonton berjejer di pematang sawah, membawa bekal nasi bungkus dan tingkat ekspektasi yang tidak sehat. Bambang memulai dengan ketenangan seorang biksu Zen, setiap gerakannya terukur, setiap bibit ditancapkan dengan presisi surgawi. Di petak sebelahnya, Joko bergerak seperti angin puting beliung mini, lumpur dan bibit beterbangan ke segala arah.
+
+Penjurian dimulai. Pak Lurah, sang ketua juri yang terkenal eksentrik dan memiliki sejarah keputusan kontroversial (seperti pernah mendiskualifikasi peserta karena "warna daun pisang pembungkus nasinya kurang patriotik"), berjalan khidmat di pematang. Ia mengabaikan jangka sorong yang disodorkan panitia, melambaikan tangan pada alat pengukur kedalaman laser, dan malah berjongkok, menatap lekat-lekat pada... jejak cangkul di lumpur.
+
+Keheningan melanda kerumunan. Pak Lurah berdiri, membersihkan kacamatanya yang tidak kotor, dan berdehem. "Setelah mempertimbangkan semua aspek," suaranya menggelegar (dibantu oleh toa pinjaman dari masjid), "termasuk faktor-faktor tak kasat mata seperti harmoni kosmik dan kelembaban spiritual tanah..." Ia berhenti sejenak untuk efek dramatis. "...pemenangnya adalah... Bambang Sutejo!"
+
+Gemuruh protes dan sorak-sorai bercampur aduk. Joko nyaris pingsan karena marah. "Tapi kecepatanku! Rekor!" teriaknya.
+
+Pak Lurah mengangkat tangan menenangkan. "Kecepatan memang mengagumkan, Nak Joko. Tapi lihatlah ini." Ia menunjuk ke jejak yang ditinggalkan Cangkul Kemakmuran milik Bambang. "Perhatikan lekukan ini. Alurnya... sungguh... mengingatkan pada bentuk awan kumulonimbus yang sering dilukis almarhumah istri saya di kanvas-kanvas kesayangannya. Sungguh sebuah keindahan yang menyentuh kalbu."
+
+Ternyata, kriteria penilaian utama tahun ini adalah "Estetika Lekukan Lumpur Bekas Cangkul yang Menggugah Kenangan Romantis Ketua Juri". Cangkul tua Bambang yang aneh itu, secara kebetulan atau takdir kosmik (atau hanya karena bentuknya memang aneh), menciptakan pola lekukan yang sempurna sesuai preferensi sentimental Pak Lurah. Presisi tanam Bambang menjadi faktor sekunder. Kecepatan Joko, yang membuat lumpur tercabik-cabik, dianggap sebagai "vandalisme agrikultural".
+
+## Epilog Emas (Plating) dan Awan Lumpur
+
+Bambang menerima Medali Emas Murni Cap Terong Emas dengan perasaan campur aduk. Medali itu memang berkilau, tapi terasa lebih ringan dari yang ia bayangkan, dan ukiran terongnya tampak seperti ditempel dengan lem super. Ia menggantungkannya di dinding ruang tamu, di sebelah kalender bergambar pemandangan palsu.
+
+Joko, setelah melampiaskan kekesalannya dengan mencabuti rumput liar di sepanjang jalan desa, memutuskan untuk fokus pada kompetisi tahun depan, yang kabarnya adalah "Lomba Membentuk Patung Kerbau dari Jerami Padi dengan Mata Tertutup".
+
+Bambang sendiri, kini seorang juara, menemukan kepuasan yang aneh bukan pada medalinya, tetapi pada saat ia mencangkul sawahnya keesokan harinya. Ia memperhatikan lekukan-lekukan yang ditinggalkan Cangkul Kemakmuran. Bentuk awan. Mungkin memang ada semacam harmoni kosmik di sana. Atau mungkin, pikirnya sambil menyeringai, ia hanya perlu memastikan Pak Lurah melihatnya mencangkul dengan gaya yang sama tahun depan. Di Desa Sawahgempar, presisi adalah segalanya, bahkan jika presisi itu diukur dengan kenangan dan bentuk awan di lumpur.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene of a rice planting competition in a vibrant green paddy field. In the foreground, a farmer (Bambang) meticulously plants seedlings with intense concentration, using an oddly shaped, ancient-looking hoe that leaves cloud-shaped patterns in the mud. Next to him, another farmer (Joko) is a blur of motion, flinging mud and seedlings everywhere with manic speed. In the background, an eccentric-looking village headman (Pak Lurah) ignores measurement tools and dramatically points at the cloud-shaped mud patterns left by Bambang's hoe, declaring him the winner. Spectators on the banks look on with mixed expressions of confusion and excitement. A ridiculously shiny, slightly tacky gold medal with an eggplant engraving hangs prominently."

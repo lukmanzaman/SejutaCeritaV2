@@ -1,0 +1,34 @@
+# Kepala Bersemi Piksel Bergembira
+
+## Sebuah Krisis Folikel dan Solusi Piktogram
+
+Barnabas Purbawisesa menatap cermin dengan tatapan yang sama seperti orang menatap tagihan pajak tak terduga yang menyelinap di bawah pintu saat tengah malam buta. Garis rambutnya bukan lagi sekadar mundur; ia sedang melakukan evakuasi strategis besar-besaran, meninggalkan wilayah luas yang kini menyerupai dataran garam Bolivia yang baru saja diguyur hujan tipis. Keputusasaan, seperti halnya kebotakan, merayap perlahan namun pasti.
+
+Setelah berbulan-bulan menenggelamkan kesedihannya dalam tutorial YouTube tentang "cara menyisir tiga helai rambut agar tampak seperti hutan lebat" dan mencoba ramuan berbahan dasar alpukat busuk dan harapan palsu, Barnabas menemukan secercah cahaya (yang ironisnya terpantul dari kepalanya yang semakin licin). Cahaya itu berbentuk iklan pop-up yang agresif untuk produk bernama "Follicle Fiesta: Pesta Rambut yang Takkan Pernah Anda Lupakan!". Produk ini menjanjikan pertumbuhan rambut secepat rumor menyebar di kantor, dengan "teknologi bio-piksel revolusioner". Harganya? Setara dengan ginjal sehat di pasar gelap Kamboja, tapi Barnabas sudah mencapai titik di mana ia bersedia menukar organ dalam demi ilusi ketebalan rambut.
+
+Proses pemesanan berjalan aneh. Tidak ada formulir, tidak ada nomor telepon layanan pelanggan. Hanya sebuah portal web yang memintanya mengunduh aplikasi pesan bernama "EmotiChatter" dan mengirimkan serangkaian emoji spesifik: 👨‍🦲➡️🌳💸👍. Beberapa jam kemudian, sebuah drone berdengung rendah menjatuhkan paket kecil berwarna ungu neon di balkon apartemennya. Di dalamnya, sebotol cairan berbau seperti jeruk nipis dan kaus kaki basah, serta secarik kertas berisi satu instruksi: "Aktifkan via EmotiChatter. Petunjuk lanjutan akan dikirimkan." Ditandatangani, bukan dengan nama, melainkan dengan emoji wajah tersenyum memakai topi dokter 👨‍⚕️✨.
+
+## Instruksi Bergambar yang Membingungkan
+
+Malam pertama penggunaan Follicle Fiesta berjalan lancar, dalam artian tidak ada yang meledak atau berubah warna menjadi hijau limau. Barnabas mengoleskan cairan itu sesuai instruksi pertama yang ia terima via EmotiChatter: sebuah urutan emoji yang tampak seperti 💧➡️💆‍♂️➡️😴. Cukup jelas, pikirnya. Teteskan, pijat, tidur.
+
+Keesokan paginya, keajaiban terjadi. Bukan hutan lebat, memang, tapi tunas-tunas rambut halus mulai muncul seperti jamur setelah hujan. Namun, keajaiban ini datang dengan catatan kaki yang sangat aneh. Setiap kali Barnabas merasakan emosi yang kuat, rambut-rambut baru itu... bereaksi. Saat ia tertawa terbahak-bahak menonton video kucing bermain piano, rambutnya membentuk pola keriting kecil yang samar-samar menyerupai emoji 😂. Ketika ia frustrasi karena kopi paginya tumpah, helaian rambut di pelipisnya menegang dan membentuk sesuatu yang mirip 😠.
+
+Panik, Barnabas membuka EmotiChatter. Ia mengetik pesan panik: "Rambut saya bereaksi terhadap emosi! Ini normal???" Balasannya datang seketika, bukan berupa teks, melainkan serangkaian emoji baru yang lebih rumit: 🤔➡️🧠➡️💡➡️📈➡️🥳➡️🚫😟. Barnabas menatap layar ponselnya selama sepuluh menit penuh. Apakah ini berarti "Pikirkan baik-baik, ini adalah fitur cerdas yang meningkatkan kebahagiaan, jangan khawatir"? Atau mungkin "Kami sedang mempertimbangkan masalah otak Anda, tapi idenya adalah ini akan jadi tren yang meledak, jadi bergembiralah dan jangan cemberut"?
+
+Komunikasi dengan entitas misterius di balik Follicle Fiesta menjadi semakin absurd. Setiap pertanyaan dijawab dengan piktogram yang semakin membingungkan. Ketika Barnabas bertanya tentang efek samping, ia menerima: 🍆➡️🌵➡️🎈➡️💥❓. Ketika ia mengeluh bahwa rambutnya kini membentuk emoji 💩 setiap kali ia melihat berita politik, balasannya adalah: 🌍➡️🎭➡️🧘‍♂️➡️💸.
+
+## Simfoni Emotikon di Kulit Kepala
+
+Situasi memuncak saat presentasi penting di kantor Barnabas. Ia sudah gugup setengah mati. Saat atasannya, Pak Broto yang terkenal galak, mulai mengkritik laporannya, kulit kepala Barnabas menjadi panggung pertunjukan emotikon yang kacau balau. Dimulai dengan 😰, lalu cepat berubah menjadi 😨, diikuti oleh rentetan 🤯, dan puncaknya adalah formasi rambut rumit yang membentuk kombinasi 😭 dan 🙏 secara bersamaan. Seluruh ruang rapat terdiam, bukan karena presentasi Barnabas, tapi karena pertunjukan cahaya dan bayangan yang tak disengaja di kepalanya. Pak Broto, yang biasanya sekaku papan setrika, hanya bisa bergumam, "Barnabas, rambutmu... sangat ekspresif hari ini."
+
+Malam itu, Barnabas menerima pesan EmotiChatter terpanjang dan paling membingungkan: 👨‍🔬➡️🧪➡️👨‍🦲➡️💖➡️💔➡️😂➡️😭➡️😡➡️😇➡️😈➡️🎭➡️📈➡️💰➡️💯➡️✅➡️🤫. Ini adalah mahakarya ambiguitas piktografik. Barnabas merasa ia mulai memahami sebagian: seorang ilmuwan (mungkin si 👨‍⚕️✨) menciptakan ramuan untuk orang botak, melibatkan cinta, patah hati, tawa, tangis, marah, malaikat, iblis, topeng (menutupi sesuatu?), lalu grafik naik (keuntungan?), uang, nilai sempurna, centang persetujuan, dan akhirnya... diam?
+
+Dengan energi terakhir yang tersisa dari kewarasannya yang terkuras, Barnabas mengirim satu pesan terakhir: ❓❓❓. Balasannya mengejutkan. Bukan emoji, melainkan satu kata: "Selamat!"
+
+Ternyata, Follicle Fiesta bukanlah produk penumbuh rambut biasa. Itu adalah proyek seni performatif radikal yang digagas oleh seorang seniman digital eksentrik bernama Budi "Pixel" Santoso (alias 👨‍⚕️✨) yang percaya bahwa ekspresi emosi manusia terlalu dibatasi oleh kata-kata dan wajah. Ia menciptakan serum yang mengubah folikel rambut menjadi layar bio-organik mini, merespons neurotransmiter emosional dan menampilkannya sebagai... ya, emoji. Tujuannya? "Membebaskan lanskap emosional internal ke ranah publik," seperti yang tertulis (dalam bentuk emoji, tentu saja: 🧠➡️🔓➡️🌏) di situs web rahasia proyek tersebut yang baru ditemukan Barnabas setelah memecahkan kode emoji terakhir.
+
+Barnabas tidak mendapatkan kembali rambut normalnya. Ia malah menjadi pameran berjalan, kepala penuh emoji hidup yang mengumumkan suasana hatinya kepada dunia, entah ia suka atau tidak. Namun, ada sisi baiknya. Ia menjadi selebriti internet lokal ("Manusia Kepala Emoji"), diundang ke acara bincang-bincang pagi (di mana rambutnya menampilkan 😅 secara konstan), dan bahkan mendapat tawaran menjadi duta merek untuk perusahaan keyboard virtual. Ia mungkin tidak mendapatkan apa yang ia inginkan, tapi ia jelas mendapatkan sesuatu yang... tak terlupakan. Dan setidaknya, ia tidak botak lagi. Hanya saja, kini kepalanya lebih mirip papan reklame emosional daripada apa pun yang menyerupai rambut manusia normal. Dan entah bagaimana, itu terasa sangat pas di dunia yang semakin aneh ini.
+
+---
+**Illustration:** "A man with sparse hair looking distressed in a mirror, but the mirror reflection shows his head covered in tiny, glowing, three-dimensional emoji icons (😂, 😠, 💩, ❤️) tangled within sprouting hair strands, set against a bathroom backdrop with a bottle labeled 'Follicle Fiesta' emitting faint sparkles."

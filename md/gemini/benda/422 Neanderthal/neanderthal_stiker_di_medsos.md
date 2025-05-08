@@ -1,0 +1,44 @@
+# Drama Digital Zaman Batu
+
+## Sebuah Penemuan yang (Mungkin) Mengubah Segalanya
+
+Di lembah Dordogne yang permai, tempat di mana sungai mengalir malas seolah baru saja makan siang terlalu banyak dan bebek-bebek berenang dengan gaya yang menyiratkan pemahaman mendalam tentang filsafat eksistensial unggas air, sebuah penemuan terjadi. Penemuan ini, seperti kebanyakan penemuan arkeologis lainnya, melibatkan banyak lumpur, beberapa tulang yang diragukan keasliannya, dan seorang Profesor bernama Alistair Crumplehorn yang antusiasmenya berbanding terbalik dengan daya tahan sepatunya.
+
+Profesor Crumplehorn, seorang pria yang janggutnya tampak memiliki kehidupan dan pendapatnya sendiri, tersandung—secara harfiah—ke dalam sebuah gua yang belum pernah tercatat sebelumnya. Gua itu tersembunyi di balik semak berduri yang tampaknya secara khusus didesain oleh alam semesta untuk merobek celana para arkeolog yang kurang waspada. Di dalamnya, setelah membersihkan lapisan debu yang usianya mungkin setara dengan beberapa peradaban kecil, Profesor Crumplehorn menemukan sesuatu yang membuatnya lupa sejenak pada lututnya yang memar: lukisan dinding.
+
+Tapi ini bukan lukisan dinding biasa yang menampilkan bison gempal atau adegan perburuan rusa yang berakhir kurang baik bagi rusanya. Oh, tidak. Ini adalah sesuatu yang jauh lebih… modern? Di antara oker merah dan arang hitam khas seni Paleolitikum, terdapat serangkaian gambar kecil yang aneh. Ada lingkaran kuning dengan dua titik mata dan mulut menganga lebar. Ada wajah biru dengan tetesan air besar mengalir dari matanya. Dan yang paling membingungkan, sebuah bentuk menyerupai tangan dengan ibu jari teracung ke atas.
+
+"Luar biasa!" seru Profesor Crumplehorn pada stalaktit terdekat, karena asistennya sedang sibuk mencoba mengeluarkan duri dari bagian tubuh yang tidak sopan untuk disebutkan. "Ini... ini adalah bukti komunikasi emosional canggih! Neanderthal tidak hanya menggerutu dan memukul-mukul benda dengan tongkat! Mereka punya... *perasaan*! Dan mereka menggambarnya!"
+
+## Proto-Emotikon dan Perdebatan Akademis Sengit
+
+Berita tentang penemuan "Proto-Emotikon"—istilah yang diciptakan Profesor Crumplehorn di tempat setelah menolak "Simbol Perasaan Prasejarah" karena kurang menarik—menyebar lebih cepat daripada gosip di kantor pajak. Dunia akademis terbelah. Di satu sisi, ada kubu Crumplehorn, yang sudah membayangkan buku terlaris dan serial dokumenter dengan narasi suara aktor Inggris terkenal. Di sisi lain, ada kubu skeptis, yang dipimpin oleh Dr. Esmeralda Finch.
+
+Dr. Finch adalah seorang wanita yang ketenangannya legendaris; konon ia pernah menghadapi seekor beruang gua yang tersesat di laboratoriumnya hanya dengan mengangkat alis dan menunjuk ke arah pintu keluar. Dia memandang klaim Crumplehorn dengan tingkat antusiasme yang sama seperti saat dia melihat laporan pengeluaran penelitian yang tidak disetujui.
+
+"Alistair," katanya dalam sebuah konferensi pers yang diadakan secara tergesa-gesa di depan gua (yang kini dijaga oleh dua petugas keamanan yang tampak lebih tertarik pada sandwich mereka), "Apakah Anda benar-benar yakin bahwa gambar-gambar ini berasal dari periode Neanderthal? Tekniknya... agak terlalu rapi. Garis-garisnya terlalu tegas. Dan penggunaan warna kuning cerah itu, terus terang, sangat tidak lazim untuk pigmen yang tersedia 40.000 tahun yang lalu."
+
+"Omong kosong, Esmeralda!" balas Crumplehorn, melambaikan sepotong batu yang dia yakini sebagai alat pahat Neanderthal (meskipun tampak mencurigakan seperti pembuka botol era Victoria). "Anda hanya iri karena saya yang menemukannya! Ini adalah jendela menuju jiwa Neanderthal! Bayangkan Grog si Neanderthal, baru saja berhasil menumbangkan mammoth dengan satu lemparan lembing yang beruntung. Dia kembali ke gua, ingin berbagi kegembiraannya dengan keluarganya, tapi kemampuan verbalnya terbatas. Jadi, apa yang dia lakukan? Dia menggambar 'jempol ke atas' ini di dinding! Brilian, bukan?"
+
+Argumen Dr. Finch bahwa Neanderthal kemungkinan besar tidak mengenal konsep jempol ke atas, dan lebih mungkin merayakannya dengan menggerogoti tulang paha mammoth mentah-mentah, disambut dengan dengusan meremehkan oleh Profesor. Perdebatan sengit ini, yang melibatkan analisis spektral pigmen versus teori evolusi ekspresi wajah, menjadi santapan lezat bagi media, yang dengan senang hati menerbitkan berita utama seperti "MANUSIA GUA MENGGUNAKAN EMOJI?" dan "APAKAH NEANDERTHAL MENGENAL SARCASTIC THUMBS UP?".
+
+## Ketika Kebenaran Lebih Membosankan dari Fiksi
+
+Sementara dunia terpukau oleh kemungkinan Neanderthal mengirim 'stiker' kemarahan setelah gagal berburu atau 'stiker hati' saat melihat matahari terbenam yang indah, tim peneliti independen (yang dibiayai oleh produsen minuman soda yang entah mengapa tertarik pada arkeologi) melakukan analisis mereka sendiri. Mereka menggunakan teknologi penanggalan karbon terbaru, laser presisi tinggi, dan, yang paling penting, akal sehat.
+
+Hasilnya, yang diumumkan dalam sebuah catatan kaki di jurnal ilmiah yang kurang terkenal (karena kebenaran sering kali tidak se-viral spekulasi liar), cukup mengecewakan bagi kubu Crumplehorn. Pigmen kuning cerah itu? Ternyata berasal dari cat semprot akrilik merek "Sunny Yellow", populer di kalangan seniman grafiti tahun 1980-an. Wajah biru menangis? Lumpur dicampur dengan pewarna biru dari bungkus permen karet yang dibuang. Jempol ke atas? Arang dari api unggun yang usianya tidak lebih dari tiga dekade.
+
+Investigasi lebih lanjut, yang melibatkan wawancara canggung dengan penduduk desa setempat yang sudah tua, mengungkapkan kebenaran yang jauh lebih banal. Gua itu, ternyata, bukanlah situs suci Neanderthal, melainkan tempat nongkrong favorit remaja bernama Kevin dan teman-temannya pada musim panas tahun 1987. Mereka sering berkumpul di sana untuk mendengarkan musik keras dari boombox, mengeluh tentang orang tua mereka, dan, ya, menggambar grafiti di dinding.
+
+'Proto-Emotikon' itu? Itu adalah upaya Kevin untuk meniru stiker-stiker lucu yang sedang tren di buku hariannya dan di bagian belakang papan skateboardnya. Jempol ke atas adalah tiruan logo band rock favoritnya. Lingkaran kuning adalah interpretasi buruknya tentang karakter Pac-Man. Dan wajah biru menangis? Itu digambar setelah pacarnya, Brenda, memutuskan hubungan dengannya melalui telepon umum. Di dekat pintu masuk gua, tersembunyi di balik lumut, terdapat bukti tak terbantahkan: sebuah ukiran kecil bertuliskan "Kevin '87 + Brenda 4eva" (tulisan '4eva' telah dicoret dengan kasar).
+
+## Dampak yang Tak Terlalu Berdampak
+
+Profesor Alistair Crumplehorn menerima berita itu dengan ketabahan yang dibuat-buat. Dia mencoba menyelamatkan reputasinya dengan mengemukakan teori rumit tentang "resonansi memori piktografik lintas generasi" atau "kontaminasi temporal akibat anomali kuantum lokal", tetapi tidak ada yang benar-benar mendengarkan lagi. Dia kemudian menghilang dari sorotan publik, dikabarkan sedang menulis memoar tentang bahaya interpretasi arkeologi yang terlalu antusias.
+
+Dr. Esmeralda Finch hanya tersenyum tipis saat mendengar berita itu, senyum yang sama seperti saat dia berhasil mengidentifikasi tulang rahang Hyena Gua yang salah diberi label sebagai milik Anteater Raksasa Amerika Selatan. Dunia, seperti biasa, dengan cepat melupakan Proto-Emotikon dan kembali ke urusannya masing-masing, seperti mengkhawatirkan harga alpukat atau memperdebatkan akhir serial TV terbaru.
+
+Kisah Proto-Emotikon Neanderthal menjadi catatan kaki lucu dalam sejarah arkeologi, sebuah pengingat bahwa kadang-kadang, sebuah gambar di dinding gua hanyalah sebuah gambar di dinding gua. Dan bahwa manusia modern memiliki kecenderungan luar biasa untuk melihat refleksi diri mereka sendiri—lengkap dengan stiker digital dan drama remaja—bahkan di tempat-tempat yang paling tidak mungkin. Kevin, jika dia masih hidup, mungkin akan tertawa terbahak-bahak jika tahu coretan isengnya pernah dianggap sebagai puncak komunikasi emosional Zaman Batu. Mungkin dia bahkan akan mengirim stiker jempol ke atas di grup WhatsApp teman-teman lamanya.
+
+---
+**Illustration:** "A highly detailed but comical scene inside a cave. An overly enthusiastic archaeologist resembling Professor Crumplehorn, wearing slightly tattered tweed and thick glasses, is excitedly pointing at a crudely drawn yellow smiley face, a blue crying face, and a thumbs-up symbol painted on the cave wall. Next to these 'ancient' drawings, partially hidden by a rock, lies a discarded, rusty 1980s spray paint can labeled 'Sunny Yellow' and a faded chewing gum wrapper. In the background, a skeptical female archaeologist like Dr. Finch raises a dubious eyebrow while examining a small carving near the cave entrance that clearly reads 'Kevin '87'. The overall mood is one of academic absurdity meets teenage graffiti."

@@ -1,0 +1,74 @@
+# Riwayat Hidup Sebuah Frekuensi Radio yang Kelewat Pede
+
+Doktorandus Bambang Teropong menatap naskah biografi di hadapannya dengan kening berkerut. Bukan karena isinya sulit dipahami, tetapi karena subjek biografinya, Pak Raden Rewel, baru saja mengiriminya pesan melalui getaran statis pada teko listrik di dapurnya. Pesannya singkat: "Bab Tiga kurang greget, tambahkan insiden puding sagu meledak tahun 1978." Ini bukan kali pertama Bambang menerima revisi via perabotan rumah tangga. Menulis biografi seorang mantan pembawa acara kuis legendaris yang kini berwujud entitas program televisi nomaden memang penuh tantangan unik, seperti harus memastikan stopkontak di ruang kerjanya tidak sedang *bad mood*.
+
+## Bab Satu: Akar Rumput dan Antena Karatan
+
+Raden Rewel lahir dengan nama asli... yah, sebenarnya tidak ada yang ingat persis. Catatan kelahirannya hilang dalam insiden misterius yang melibatkan seekor tapir peliharaan pak lurah dan sebuah mesin fotokopi model lama yang alergi tinta biru. Sejak kecil, ia menunjukkan ketertarikan aneh pada benda-benda yang mengeluarkan suara mendesis. Radio transistor rusak, televisi tabung yang perlu digetok agar gambarnya muncul, bahkan desisan ular mainan adiknya. Tetangganya sering mendapatinya duduk di bawah antena televisi luar rumah mereka, telinganya ditempelkan ke tiang logam dingin, seolah sedang mendengarkan bisikan alam semesta—atau lebih mungkin, interferensi dari pemancar radio amatir ilegal di kecamatan sebelah.
+
+Masa mudanya dihabiskan dengan bekerja serabutan, mulai dari menjadi penata rambut khusus kumis untuk para pejabat kelurahan hingga penguji coba rasa keripik singkong varian baru (sebuah karier singkat yang berakhir tragis ketika varian "Rendang Campur Durian" membuatnya trauma rasa selama tiga bulan). Namun, kecintaannya pada dunia penyiaran tak pernah padam. Dia sering menghabiskan waktu luangnya di depan toko elektronik, menatap jajaran televisi terbaru dengan tatapan penuh kerinduan, seolah mereka adalah portal menuju dimensi lain yang penuh gemerlap dan *sound effect* tepuk tangan meriah.
+
+Bakatnya pertama kali tercium oleh seorang produser dari stasiun televisi lokal, TVRIkhayalan, saat Raden secara tidak sengaja memenangkan lomba adu pantun tingkat RW yang hadiah utamanya adalah setrika uap dan voucher belanja diskon 5% di toko material bangunan. Produser itu, Pak Broto Bising (namanya memang ironis), terkesan bukan oleh pantunnya (yang jujur saja agak garing), melainkan oleh caranya memegang mikrofon—dengan penuh penghayatan, seolah mikrofon itu adalah bayi panda yang rapuh dan perlu diayun-ayun lembut.
+
+"Anda punya aura... *on-air*," kata Pak Broto, sambil menyingkirkan remah rengginang dari bahu Raden. "Suara Anda mungkin biasa saja, postur Anda agak bungkuk, tapi cara Anda menatap lampu sorot... seperti sedang menantang matahari untuk adu panco."
+
+Raden, yang saat itu sedang bingung memilih antara setrika atau voucher (dia sedang butuh semen), hanya bisa mengangguk linglung. Itulah awal mula perjalanannya menuju ketenaran sebagai pembawa acara kuis paling absurd dalam sejarah pertelevisian nasional.
+
+## Bab Dua: Puncak Karier di 'Cerdas Cermat Cuma Candaan'
+
+Program 'Cerdas Cermat Cuma Candaan' (atau CCCC, karena nama lengkapnya terlalu panjang untuk ditulis di papan skor manual) adalah konsep revolusioner pada masanya. Kuis ini menggabungkan pertanyaan pengetahuan umum yang obskur ("Berapa jumlah rata-rata bulu hidung seekor wombat dewasa?") dengan tantangan fisik yang membingungkan ("Susunlah piramida menggunakan tahu Sumedang sambil menyanyikan lagu kebangsaan Mongolia secara terbalik").
+
+Pak Raden Rewel adalah jantung dan paru-paru acara ini. Dengan setelan jas warna pastel yang selalu tampak sedikit kebesaran dan kumisnya yang dipilin rapi (hasil keahlian menata kumisnya dulu), ia memandu acara dengan gaya yang unik: campuran antara otoritas seorang kepala sekolah yang galak dan kebingungan seorang turis yang tersesat di pasar malam.
+
+Ciri khasnya adalah kemampuannya mengajukan pertanyaan paling rumit dengan ekspresi datar, seolah bertanya tentang cuaca. "Baik, kontestan Merah," ujarnya suatu kali, "jelaskan teori relativitas khusus Einstein menggunakan perumpamaan sambal terasi dan kerupuk udang. Waktu Anda tiga puluh detik, dimulai dari... *setelah saya minum kopi sebentar*."
+
+Penonton menyukainya. Mereka menyukai ketidakpastiannya, komentar-komentarnya yang seringkali *out of context* ("Jawaban Anda salah, tapi sepatu Anda bagus. Merek apa?"), dan terutama, momen ikonik di setiap akhir episode: "Tantangan Jackpot Jaket Jeans!" Di mana kontestan dengan skor tertinggi harus mengenakan jaket jeans super ketat yang sudah diberi pemberat timah sambil mencoba menjawab pertanyaan filosofis dari Pak Raden ("Jika pohon tumbang di hutan dan tidak ada yang mendengarnya, apakah penata suaranya tetap dibayar?").
+
+Di balik layar, Pak Raden adalah sosok yang sama eksentriknya. Ia memiliki ritual pra-syuting yang aneh: memoles semua kabel di studio hingga berkilau, menyusun kartu pertanyaan berdasarkan warna pelangi (meskipun semua kartunya berwarna putih), dan berbicara pada kamera utama seolah sedang curhat masalah rumah tangga. Kru studio menganggapnya aneh, tapi tak bisa dipungkiri, rating CCCC meroket. Acara ini menjadi fenomena budaya, melahirkan jargon-jargon seperti "Salah total, tapi usaha bagus!" dan "Apakah jawaban Anda sudah final, atau masih bisa dinego tipis?".
+
+Pak Raden juga dikenal karena koleksi remote control antiknya. Ia memilikinya dari berbagai era dan merek, bahkan beberapa dari model televisi yang tidak pernah benar-benar ada. Ia sering terlihat duduk di ruang gantinya, dikelilingi remote-remote itu, membersihkannya dengan sikat gigi bekas dan sesekali menekan tombolnya tanpa mengarahkannya ke mana pun, seolah sedang mengirimkan sinyal rahasia ke alam baka. Ini adalah hobi yang dianggap aneh oleh banyak orang, termasuk istrinya, Ibu Laila Lupa, yang sering mengeluh karena harus mencari remote asli di antara puluhan remote pajangan suaminya. "Kadang saya mau ganti saluran berita Seputar Antah Berantah," keluh Ibu Laila dalam sebuah wawancara langka, "malah tidak sengaja menyalakan pemanggang roti di dapur. Remote-remote itu punya kehendak sendiri, saya rasa."
+
+## Bab Tiga: Insiden Puding Sagu dan Senjakala Analog
+
+Karier Pak Raden mulai meredup seiring dengan transisi dari era televisi analog ke digital. Format CCCC dianggap terlalu 'jadul' untuk pemirsa milenial yang lebih menyukai konten cepat saji di platform *streaming* macam 'NontonYukAh'. Pihak stasiun TVRIkhayalan mencoba memodernisasi acara tersebut: menambahkan grafis 3D yang norak, mengganti tantangan fisik dengan *dance challenge* ala TikTok, bahkan mencoba mengganti Pak Raden dengan *host* yang lebih muda dan 'nge-hits'.
+
+Upaya ini gagal total. Penonton rindu pada kekikukan Pak Raden, pertanyaan anehnya, dan tentu saja, jaket jeans keramat itu. Namun, Pak Raden sendiri tampak semakin lelah. Ia sering terlihat linglung di tengah acara, kadang menjawab pertanyaannya sendiri, atau malah mengomentari kualitas sinyal siaran langsung dari studio.
+
+Insiden Puding Sagu Meledak tahun 1978, yang diminta Pak Raden untuk dimasukkan ke dalam biografi ini (via getaran teko listrik, ingat?), sebenarnya tidak terjadi di acara CCCC. Itu terjadi jauh sebelumnya, saat ia masih menjadi penguji coba rasa keripik. Menurut catatan tidak resmi (coretan di belakang kalender bekas), sebuah eksperimen kuliner yang melibatkan sagu, santan kelapa kadaluwarsa, dan ekstrak petasan korek api secara tidak sengaja menciptakan reaksi kimia minor di dapur uji coba. Ledakannya tidak besar, hanya cukup untuk membuat alis kepala bagian riset menjadi keriting permanen dan menyebarkan aroma aneh seperti karamel gosong bercampur mesiu ke seluruh gedung. Mengapa Pak Raden ingin insiden ini dicatat dalam biografinya sebagai *host* TV terkenal? Bambang Teropong menduga ini ada hubungannya dengan keinginan bawah sadar subjeknya untuk menghubungkan semua titik aneh dalam hidupnya, atau mungkin... frekuensi radio Pak Raden sedang sedikit terganggu hari ini.
+
+Episode terakhir CCCC ditayangkan pada suatu malam yang mendung. Pak Raden tampak lebih muram dari biasanya. Di segmen "Tantangan Jackpot Jaket Jeans", ia tidak mengajukan pertanyaan filosofis. Ia hanya berdiri diam, menatap kamera dengan intens, lalu perlahan mengangkat salah satu remote control antiknya.
+
+"Pemirsa di rumah," katanya dengan suara serak, "pernahkah Anda merasa... sinyal Anda lemah? Bahwa hidup ini hanyalah siaran ulang dari episode yang sama, dengan iklan yang semakin panjang?"
+
+Kemudian, ia menekan tombol 'Power' pada remote antik tersebut. Studio menjadi gelap gulita. Siaran terputus. Itulah kali terakhir publik melihat Pak Raden Rewel dalam wujud manusianya.
+
+## Bab Empat: Transformasi Menjadi Frekuensi Tanpa Kabel
+
+Apa yang terjadi setelah layar menjadi hitam masih menjadi misteri dan bahan perdebatan sengit di forum-forum daring penggemar acara TV jadul. Teori konspirasi bermunculan: Pak Raden diculik alien penggemar kuis, ia bergabung dengan sekte pemuja antena parabola, atau ia hanya bosan dan memutuskan pensiun diam-diam untuk beternak lele dumbo.
+
+Kenyataannya, seperti yang coba dirangkai oleh Drs. Bambang Teropong dari berbagai kesaksian aneh dan gangguan elektronik di sekitar kediaman Pak Raden, jauh lebih absurd.
+
+Ibu Laila Lupa adalah saksi pertama. Beberapa hari setelah episode terakhir CCCC, ia mulai menyadari keanehan. Radio di dapur tiba-tiba menyiarkan komentar Pak Raden tentang kualitas masakan istrinya ("Tumis kangkungnya agak terlalu berminyak hari ini, ya?"). Televisi di ruang tamu kadang menampilkan wajah statis Pak Raden di sela-sela iklan sabun colek. Puncaknya adalah ketika microwave di rumahnya mulai memberikan saran investasi saham dengan suara khas Pak Raden.
+
+"Awalnya saya kira saya mulai pikun," kata Ibu Laila kepada Bambang, sambil menawarkan biskuit yang bentuknya aneh (Bambang curiga microwave-nya ikut campur dalam proses pemanggangan). "Tapi lama-lama saya sadar, Raden tidak benar-benar pergi. Dia hanya... *upgrade*."
+
+Menurut hipotesis kerja Bambang (yang sering direvisi oleh Pak Raden via getaran ponselnya), kecintaan seumur hidup Pak Raden pada gelombang radio, obsesinya pada kabel dan remote control, serta energi emosional yang ia curahkan pada pekerjaannya di TVRIkhayalan selama bertahun-tahun, entah bagaimana telah memungkinkannya untuk 'menyatu' dengan spektrum elektromagnetik itu sendiri. Ia tidak mati, ia hanya bertransformasi menjadi semacam... program siaran nomaden. Entitas kesadaran yang beresonansi dalam frekuensi tertentu.
+
+Ia tidak lagi terikat pada tubuh fisik. Ia bisa 'hadir' di mana saja ada perangkat elektronik yang bisa menangkap sinyalnya—meskipun preferensinya tampaknya adalah perabotan rumah tangga yang agak tua dan rewel, mungkin karena nostalgia. Koleksi remote control antiknya kini berfungsi sebagai semacam 'jangkar' atau 'modem' bagi kesadarannya, memungkinkannya untuk fokus dan berinteraksi dengan dunia fisik (walaupun interaksinya terbatas pada gangguan statis, suara aneh, dan kadang-kadang, saran mode yang tidak diminta melalui smart TV tetangga).
+
+Menulis biografi sosok seperti ini tentu saja unik. Sesi wawancara dilakukan melalui radio AM tua milik Bambang. Proses *fact-checking* melibatkan pemindaian frekuensi radio di sekitar area bekas studio TVRIkhayalan. Dan revisi naskah, seperti yang disebutkan di awal, datang dalam bentuk getaran, kedipan lampu, atau kadang-kadang, pola aneh pada layar kalkulator Bambang.
+
+## Bab Lima: Hidup Sebagai Siaran Berjalan
+
+Kehidupan Pak Raden Rewel sebagai entitas program siaran ternyata tidak sepi. Ia masih 'menonton' acara TV (seringkali mengomentari kualitas akting para pemain sinetron terbaru langsung ke dalam sound system bioskop terdekat), 'mendengarkan' radio (dan kadang ikut bernyanyi sumbang melalui speaker ponsel orang asing di angkot), dan bahkan mencoba 'membawakan acara' versinya sendiri. Beberapa warga melaporkan televisi mereka tiba-tiba menayangkan kuis dadakan dengan pertanyaan super aneh ("Sebutkan tiga kegunaan penjepit jemuran selain untuk menjemur!"), dengan suara Pak Raden sebagai pembawa acaranya, sebelum kembali ke siaran normal.
+
+Ia juga masih berhubungan dengan Ibu Laila, meskipun komunikasinya terbatas. Mereka 'berbicara' melalui radio tua di kamar tidur. Ibu Laila membacakan berita dari koran, menceritakan gosip tetangga, sementara Pak Raden 'menjawab' dengan desisan statis atau kadang memainkan lagu keroncong favorit mereka melalui pemutar CD yang sudah rusak. Ini adalah bentuk hubungan jarak jauh yang paling ekstrem.
+
+Drs. Bambang Teropong sendiri mulai merasa terikat secara aneh dengan subjek biografinya. Ia mulai memahami logika internal Pak Raden, obsesinya pada detail-detail kecil, dan rasa frustrasinya karena tidak bisa lagi memegang mikrofon atau membetulkan letak kumisnya. Kadang, saat sedang buntu ide, Bambang akan menyalakan semua perangkat elektronik di rumahnya, berharap mendapat 'inspirasi' dari Pak Raden. Biasanya yang ia dapatkan hanyalah tagihan listrik yang membengkak dan keluhan dari tetangga karena suara statis yang berisik.
+
+Biografi ini sendiri masih dalam proses. Setiap kali Bambang merasa hampir selesai, Pak Raden akan mengirimkan 'revisi' baru. Kemarin, ia meminta tambahan bab tentang filosofi di balik bentuk antena UHF model lama. Hari ini, insiden puding sagu. Besok, siapa tahu? Mungkin tentang pengaruh medan magnet kulkas terhadap pola tidur kucing.
+
+Pak Raden Rewel, sang mantan pembawa acara, kini adalah sebuah legenda urban, sebuah anomali elektromagnetik, sebuah biografi berjalan yang ditulis dalam getaran dan desisan. Ia adalah bukti hidup (atau 'bukti siaran'?) bahwa kadang-kadang, jika Anda terlalu mencintai pekerjaan Anda di dunia pertelevisian, Anda mungkin benar-benar *menjadi* bagian dari siarannya. Dan bagi Drs. Bambang Teropong, tugasnya adalah mencoba menangkap esensi frekuensi radio yang kelewat percaya diri ini dalam kata-kata, sebuah tugas yang sama absurdnya dengan mencoba menjelaskan teori relativitas menggunakan sambal terasi. Tapi, seperti yang sering dikatakan Pak Raden di akhir acara CCCC-nya, "Salah total, tapi usaha bagus!" Bambang terus mengetik, ditemani desisan samar dari speaker komputernya.
+
+---
+**Illustration:** "An old, slightly dusty living room in Indonesia. In the center, a vintage tube television flickers erratically, displaying a faint, static-filled image of a man's face with a neat mustache (Pak Raden Rewel). Around the TV, several antique remote controls are arranged meticulously on doilies. An elderly woman (Ibu Laila Lupa) sits nearby, holding an old AM radio to her ear, looking slightly confused but accepting. Subtle static electricity crackles visibly around the radio and the TV screen, maybe even making a nearby plastic plant's leaves stand on end."

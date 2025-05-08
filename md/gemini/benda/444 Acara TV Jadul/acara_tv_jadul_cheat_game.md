@@ -1,0 +1,54 @@
+# Reset Realitas Rasa Kopi Tumpah
+
+## Tentang Kemunduran Karier dan Penemuan Kembali Artefak Masa Lalu
+
+Budi Santoso menjalani hidup yang bisa digambarkan sebagai puncak dari antusiasme yang moderat. Pekerjaannya di Divisi Analisis Data Pola Terbang Serangga Regional (Sub-Bagian Capung Pantura) adalah jenis pekerjaan yang membuat orang bertanya-tanya apakah capung benar-benar membutuhkan analisis data sepenting itu, atau apakah ini hanya cara halus alam semesta untuk memberitahu Budi agar mencari hobi lain. Setiap hari adalah simfoni ketukan keyboard yang monoton, diselingi oleh desahan kolektif saat server data memutuskan untuk melakukan tidur siang dadakan tepat di jam krusial pengumpulan data kecepatan kepak sayap capung jarum.
+
+Di tengah keabu-abuan rutinitas inilah, nostalgia menyerang Budi seperti serangan alergi mendadak. Bukan nostalgia biasa tentang cinta pertama atau liburan keluarga, melainkan nostalgia spesifik tentang era 8-bit yang berpiksel kasar dan sebuah acara televisi jadul yang eksentrik bernama "Teka-Teki Temporal". Acara kuis ini, yang dipandu oleh seorang pria berkumis tebal dengan kegemaran pada blazer berwarna mustar, terkenal bukan karena hadiahnya (biasanya berupa voucher belanja di toko kelontong lokal atau satu set panci anti-lengket), tetapi karena segmen "Fenomena Aneh Pekan Ini" yang membahas segala hal mulai dari kaus kaki yang hilang secara misterius hingga teori konspirasi tentang roti tawar yang selalu jatuh dengan sisi bermentega menghadap ke bawah.
+
+Suatu Sabtu sore yang lembap, saat mencoba mencari kabel charger ponselnya yang entah ke mana (sebuah misteri yang layak masuk segmen "Fenomena Aneh Pekan Ini"), Budi tersandung sebuah kotak kardus berdebu di sudut gudang. Isinya? Sebuah konsol game purba berwarna krem yang gagah bernama "Gemini Entertainment System" dan sekumpulan kaset game, termasuk satu yang legendaris: "Petualangan Kapten Komet Melawan Invasi Jamur Ungu". Dan seketika, sebuah ingatan lain muncul – sebuah kode keramat, bisikan antar teman sekolah dasar, kunci menuju kekuatan tak terbatas di dunia digital Kapten Komet. Atas, Atas, Bawah, Bawah, Kiri, Kanan, Kiri, Kanan, B, A, Start. Kode Konami, atau setidaknya varian lokalnya yang sedikit dimodifikasi oleh rumor lapangan sekolah.
+
+## Kode Keramat dan Konsekuensi Kafein yang Berulang
+
+Dengan semangat seorang arkeolog yang menemukan artefak hilang, Budi membersihkan Gemini, meniup debu dari kaset Kapten Komet (ritual wajib), dan menghubungkannya ke televisi tabung tua yang untungnya belum ia buang karena alasan sentimental (atau kemalasan akut untuk membawanya ke tempat pembuangan). Layar berkedip, menampilkan logo Gemini yang berpiksel, lalu menu utama "Petualangan Kapten Komet" dengan musik 8-bit yang ceria namun repetitif.
+
+Sambil menyeduh kopi instan favoritnya (merk "Semangat Pagi Walau Agak Pahit"), Budi memulai permainan. Kapten Komet, sang pahlawan berpiksel dengan helm aneh, langsung disambut oleh gerombolan jamur ungu yang melompat-lompat. Setelah kehilangan dua nyawa dalam waktu kurang dari tiga puluh detik karena refleksnya yang sudah tumpul dimakan usia dan data capung, Budi memutuskan inilah saatnya. Jari-jarinya, yang lebih terbiasa mengetik laporan migrasi, dengan agak kaku menekan tombol-tombol pada stik kontrol: Atas, Atas, Bawah, Bawah, Kiri, Kanan, Kiri, Kanan, B, A, Start.
+
+Tidak ada suara konfirmasi surgawi. Tidak ada tulisan "99 Lives" muncul di layar. Yang terjadi adalah, saat ia menggerakkan stik untuk mengagumi kekuatan barunya, sikunya menyenggol cangkir kopi di meja kecil di sebelahnya. Kopi panas tumpah, membasahi karpet buluknya dengan noda cokelat yang tidak estetis.
+
+"Sial!" umpat Budi. Sambil meraih lap, ia berpikir, "Mungkin salah tekan. Atau kodenya beda ya?" Rasa penasaran mengalahkan akal sehat. Setelah membersihkan tumpahan seadanya, ia kembali ke sofa, menatap layar *pause* Kapten Komet. "Coba lagi," gumamnya. Sekali lagi, jemarinya menari di atas stik kontrol: Atas, Atas, Bawah, Bawah, Kiri, Kanan, Kiri, Kanan, B, A, Start.
+
+Tidak ada yang terjadi di game. Tapi saat ia menggerakkan stik untuk memeriksa, sikunya – dengan presisi balet yang mengerikan – kembali menyenggol cangkir kopi yang *seharusnya sudah kosong dan tergeletak miring*. Kopi panas yang sama tumpahnya, di tempat yang sama, dengan pola percikan yang identik, membasahi lap yang baru saja ia letakkan di sana. Budi membeku. Ini bukan *déjà vu*. Ini adalah *rewind* yang sangat spesifik dan berpusat pada kopi. Kode itu... bekerja? Tapi tidak di game. Di sini. Di ruang tamunya yang berantakan.
+
+## Eksperimen Temporal Lokal dan Tetangga yang Terlalu Antusias
+
+Setelah beberapa kali percobaan lagi (yang melibatkan sengaja menumpahkan air putih, menjatuhkan pena, dan mengucapkan kata "alpukat" berulang kali untuk melihat apakah itu juga akan terulang – hasilnya bervariasi tapi konsisten dalam pengulangannya), Budi sampai pada kesimpulan yang gila namun tak terhindarkan: cheat game jadul itu memberinya kemampuan untuk memutar ulang sekitar lima menit terakhir hidupnya.
+
+Pikiran Budi langsung dipenuhi kemungkinan. Menghindari omelan bos karena terlambat mengirim laporan capung? Bisa. Tahu jawaban kuis di koran sebelum diisi? Tentu. Memenangkan taruhan kecil dengan tetangganya, Pak Rahmat, seorang pensiunan guru fisika dengan teori konspirasi tentang sinyal TV analog? Sangat mungkin.
+
+Eksperimen dimulai. Telepon dari bos berdering. Budi mengangkat, mendengar awal omelan, lalu dengan cepat menekan kode keramat. Telepon berdering lagi, kali ini Budi sudah siap dengan alasan paling meyakinkan tentang gangguan sinyal data capung kosmik. Berhasil! Kemudian, Pak Rahmat datang bertamu, mengoceh tentang prediksinya bahwa hujan akan turun tepat pukul 15:07. Budi, setelah diam-diam melihat ramalan cuaca online, bertaruh hujan baru akan turun pukul 16:00. Saat jam menunjukkan 15:06 dan langit masih cerah, Budi menekan kode. Waktu mundur. Pak Rahmat datang lagi, Budi langsung bertaruh hujan turun pukul 15:07. Dan benar saja, gerimis mulai turun tepat waktu. Pak Rahmat menatap Budi dengan curiga, "Instingmu tentang cuaca semakin aneh, Budi. Pasti karena partikel waktu residu dari sinyal TV analog yang kau tangkap."
+
+Namun, ada efek samping. Setiap kali Budi menggunakan kode itu, sesuatu yang kecil dan tidak relevan tampak berubah. Pola abstrak di kemeja batiknya tampak sedikit bergeser. Kucingnya, seekor makhluk gempal bernama Schrödinger yang biasanya tidur 23 jam sehari, mulai menatapnya dengan intensitas seorang filsuf yang baru saja mempertanyakan realitas. Dan yang paling aneh, rasa kopi instannya terasa semakin pahit setiap kali diulang.
+
+## Misteri "Teka-Teki Temporal" dan Kebenaran di Balik Chip Realitas
+
+Budi mulai terobsesi. Apakah ini ada hubungannya dengan "Teka-Teki Temporal"? Ia samar-samar ingat satu episode khusus tentang "Putaran Waktu Fatal", di mana seorang penonton mengaku terjebak mengulang hari yang sama setelah salah memasang antena TV-nya. Host berkumis tebal itu hanya tertawa dan memberikan hadiah hiburan berupa satu set sendok garpu. Apakah acara itu menyimpan kunci rahasia?
+
+Pencarian panik di forum-forum online penggemar acara TV jadul (sebuah sudut internet yang lebih gelap dari yang dibayangkan) tidak banyak membantu. Sebagian besar hanya berisi perdebatan sengit tentang warna blazer si host atau kualitas panci anti-lengket yang jadi hadiah. Namun, satu postingan samar menyebutkan episode "Putaran Waktu Fatal" itu hanya *meliput* sebuah laporan aneh dari sebuah perusahaan elektronik bernama "Gemini Corp" tentang efek samping tak terduga dari salah satu produk awal mereka.
+
+Ini memicu ingatan lain. Budi membongkar kembali kotak kardus Gemini-nya. Terselip di bawah konsol, ada sebuah brosur tipis yang sudah menguning. Di halaman terakhir, dengan cetakan kecil yang hampir tak terbaca, ada bagian berjudul: "Fitur Eksperimental: Pembersihan Cache Lingkungan Otomatis (AEC Caching)". Deskripsinya membingungkan, penuh jargon teknis, tetapi intinya: fitur ini dirancang untuk "mereset anomali data lingkungan minor" dalam radius terbatas di sekitar konsol, diaktifkan oleh "kode diagnostik spesifik". Brosur itu juga menambahkan catatan kaki: "Fitur ditarik kembali karena efek samping lingkungan yang tidak dapat diprediksi dan keluhan tentang rasa kopi yang berubah."
+
+Kode diagnostik spesifik itu? Tentu saja: Atas, Atas, Bawah, Bawah, Kiri, Kanan, Kiri, Kanan, B, A, Start. Cheat itu bukan sihir waktu. Itu adalah tombol reset realitas lokal yang terlalu bersemangat, sebuah fitur bug yang disamarkan sebagai fitur keren oleh tim marketing Gemini Corp yang mungkin sedikit terlalu banyak minum kopi saat rapat. Acara "Teka-Teki Temporal" hanya numpang lewat, melaporkan fenomena itu sebagai gosip teknologi aneh.
+
+## Epilog Penuh Pizza dan Penerimaan Kebosanan
+
+Pencerahan ini datang terlambat. Malam itu, Budi mencoba menggunakan cheat untuk mendapatkan pizza gratis – memesan, menunggu kurir datang, reset waktu sebelum membayar, lalu memesan lagi dengan harapan kurir yang sama akan datang dengan pizza yang sama tanpa ingatan transaksi sebelumnya. Rencananya gagal total. Setelah reset kelima, ia malah berakhir dengan tujuh belas pizza pepperoni dari tujuh kurir berbeda yang tampak sama-sama bingung, berdiri di depan pintunya menuntut pembayaran, sementara Schrödinger menatap tumpukan kotak pizza seolah itu adalah jawaban atas makna kehidupan.
+
+Di tengah kekacauan beraroma pepperoni itu, Budi membuat keputusan. Dia membayar semua pizza (menguras tabungan darurat capungnya), mematikan Gemini Entertainment System, dan dengan hati-hati menyimpannya kembali ke dalam kotak kardus. Mungkin kebosanan dan rutinitas data capung tidak seburuk itu dibandingkan kekacauan temporal lokal dan tagihan pizza yang membengkak.
+
+Keesokan harinya, Budi memberikan konsol Gemini itu kepada Pak Rahmat. "Hadiah, Pak," katanya. "Mungkin bisa membantu penelitian partikel waktu Bapak." Pak Rahmat menerimanya dengan mata berbinar, langsung bergumam tentang kalibrasi ulang fluktuator kuantumnya. Budi hanya tersenyum tipis. Setidaknya, jika kopi Pak Rahmat mulai terasa aneh, dia tahu siapa yang harus disalahkan.
+
+Di sudut ruangan, Schrödinger, setelah tidur panjang pasca-pizza, akhirnya membuka satu mata, menguap lebar, lalu kembali tidur. Dunia, atau setidaknya sudut kecil dunia Budi Santoso, kembali ke tingkat kebosanan normal yang menenangkan. Dan entah kenapa, kopi instan paginya terasa sedikit lebih enak hari itu.
+
+---
+**Illustration:** "A slightly frazzled middle-aged man in a batik shirt looking horrified at a coffee cup spilling identically for the second time onto a rug, while an old 8-bit consolecontroller is in his other hand. In the background, a chubby cat (Schrödinger) stares intently from atop a pile of 17 pizza boxes. The style should be cartoonish, absurd, and slightly retro."

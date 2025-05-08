@@ -1,0 +1,48 @@
+# Riwayat Singkat Saluran Nostalgia dan Dunia Bawah Kasur
+
+## Bab Pertama: Akuisisi Artefak Komunikasi yang Meragukan
+
+Barnaby "Barney" Pringle adalah tipe pria yang akan menawar mati-matian untuk sebuah pemanggang roti bekas yang gosong sebelah hanya karena bentuknya mengingatkannya pada siluet kapal luar angkasa dari serial TV tahun 80-an yang dibatalkan setelah tiga episode. Apartemennya, yang oleh agen properti digambarkan sebagai "nyaman dengan potensi", lebih mirip gudang penyimpanan barang-barang yang dilupakan waktu. Koleksi terbarunya adalah sebuah telepon umum jadul berwarna oranye pudar, lengkap dengan bau samar disinfektan dan kemungkinan kutu buku prasejarah. Barney mendapatkannya dari seorang pria bernama "Jim Gelap" di sebuah gang belakang yang penerangannya lebih berfungsi sebagai dekorasi daripada sumber cahaya. Jim meyakinkannya bahwa telepon itu "penuh sejarah", yang menurut Barney adalah cara halus untuk mengatakan "sangat, sangat tua dan mungkin berhantu".
+
+Telepon itu kini berdiri dengan canggung di sudut ruang tamu Barney, tampak seperti seorang pensiunan mata-mata yang kebingungan di pesta dansa modern. Tentu saja tidak berfungsi. Mengharapkannya berfungsi sama optimisnya dengan mengharapkan seekor landak memenangkan kontes balet. Namun, bagi Barney, kehadirannya saja sudah cukup. Itu adalah Monumen Ketidakpraktisan, sebuah penghormatan pada era ketika berbicara dengan seseorang membutuhkan koin, kesabaran, dan ketahanan terhadap bau aneh gagang telepon. Satu-satunya teman serumah Barney, seekor kucing belang bernama Schrödinger – dinamai demikian bukan karena ketidakpastian kuantumnya, melainkan karena kecenderungannya untuk muncul di dua tempat berbeda secara bersamaan jika ada makanan yang terlibat – tampak tidak terkesan. Schrödinger lebih memilih kenyamanan kardus bekas pengiriman pizza sebagai tempat perenungan filosofisnya.
+
+Suatu Selasa malam, atau mungkin Rabu dini hari (Barney sering kehilangan jejak waktu sejak dia memutuskan bahwa jam dinding adalah alat penindas), sesuatu yang aneh terjadi. Saat Barney sedang terombang-ambing di antara kesadaran dan mimpi tentang penguin bermain akordeon, dia mendengar suara. Bukan suara lalu lintas yang biasa atau dengkuran Schrödinger yang menyerupai mesin pemotong rumput mini. Ini adalah dengungan rendah, beresonansi, yang tampaknya berasal dari arah telepon umum oranye itu. Dengungan itu membuat bulu kuduknya berdiri, bukan karena takut, tapi lebih karena perasaan janggal, seolah alam semesta baru saja salah memasukkan kunci ke lubang yang benar.
+
+## Bab Kedua: Investigasi Kolong Ranjang dan Teori Konspirasi Domestik
+
+Dengungan itu menjadi fenomena sporadis. Muncul saat Barney sedang menyikat gigi dengan pasta rasa *mint* arktik (yang ironisnya terasa hangat), atau ketika dia mencoba menjelaskan konsep relativitas umum kepada Schrödinger (yang ditanggapi dengan tatapan kosong dan permintaan mendesak untuk dielus perutnya). Barney, yang otaknya cenderung membangun jembatan logis di atas jurang ketidakmungkinan, mulai curiga. Dia memeriksa telepon itu dengan cermat. Tidak ada kabel yang terhubung ke soket mana pun. Baterai? Tentu saja tidak. Ini adalah artefak dari zaman ketika "nirkabel" berarti radio transistor seukuran batu bata.
+
+Kemudian, mulailah penemuan-penemuan aneh di bawah tempat tidurnya. Kolong ranjang Barney biasanya merupakan ekosistem tersendiri, rumah bagi debu seukuran kelinci, beberapa kaus kaki yang kehilangan pasangannya dalam perjalanan misterius ke mesin cuci, dan mungkin sisa-sisa resolusi Tahun Baru yang gagal. Tapi sekarang, ada penghuni baru. Pertama, beberapa koin perak kusam dengan gambar wajah yang tidak dia kenali – jelas bukan Rupiah atau mata uang modern mana pun. Lalu, sobekan tiket bioskop untuk film berjudul "Cinta di Terminal Angkot", keluaran tahun 1973. Puncaknya adalah ketika dia menemukan kaus kaki bergaris ungu-hijau neon yang jelas bukan miliknya, kecuali jika dia menderita amnesia gaya berpakaian yang parah.
+
+Otak Barney, yang kini beroperasi dengan kecepatan penuh layaknya hamster dalam roda kafein, mulai merangkai sebuah teori. Teori yang melibatkan telepon umum, kolong tempat tidur, dan kemungkinan adanya dimensi alternatif. Dia menyebutnya "Hipotesis Portal Ranjang-Telepon". Menurut Barney, telepon umum itu entah bagaimana berfungsi sebagai antena atau penerima sinyal dari... yah, dari *bawah sana*. Kolong tempat tidurnya adalah pintu gerbang, semacam perbatasan antara dunia kita dan "Alam Barang Hilang" atau mungkin "Dimensi Kaus Kaki Ganjil". Dengungan itu adalah upaya komunikasi dari entitas di seberang, dan benda-benda itu adalah artefak yang secara tidak sengaja terlempar melintasi batas dimensi.
+
+Keyakinan ini mendorongnya melakukan tindakan-tindakan yang semakin aneh. Dia mulai meninggalkan "persembahan" di dekat telepon – beberapa keripik kentang yang sudah agak lembek, kancing cadangan dari kemeja flanel favoritnya, bahkan sekali waktu sebuah puisi haiku tentang kesepian gagang telepon (yang menurutnya cukup menyentuh). Dia menghabiskan waktu berjam-jam berbaring tengkurap, mencoba mengintip ke dalam kegelapan di bawah ranjang menggunakan kombinasi senter ponsel dan cermin rias yang dipinjam (tanpa izin) dari tetangganya. Pada satu kesempatan, dia yakin melihat *sesuatu* bergerak – bayangan cepat yang menghilang sebelum dia bisa fokus. Schrödinger, yang mengamati semua ini dari atas lemari, tampak mempertimbangkan apakah sudah waktunya mencari pemilik baru yang kewarasannya lebih stabil.
+
+## Bab Ketiga: Panggilan Tak Terduga dan Realitas yang Mengecewakan
+
+Kegelisahan Barney mencapai puncaknya. "Entitas Kolong Ranjang" ini pasti mencoba menghubunginya. Tapi bagaimana cara membalas? Telepon umum itu bisu seperti batu. Dalam momen keputusasaan yang didorong oleh kurang tidur dan terlalu banyak teori konspirasi, Barney meraih ponsel modernnya. Satu-satunya nomor telepon rumah yang masih dia hafal adalah nomor Nenek Gertrud, yang tinggal di pinggir kota dan memiliki kecenderungan untuk muncul tanpa pemberitahuan dengan membawa pai apel yang mencurigakan. Nomor itu sudah lama tidak aktif, tentu saja. Tapi entah kenapa, Barney menekannya juga.
+
+Saat nada sambung berbunyi di ponselnya, sesuatu yang mustahil terjadi. Telepon umum oranye di sudut ruangan *berdering*. Bukan dengungan, tapi dering mekanis yang nyaring dan kuno, suara yang seharusnya sudah punah bersama dinosaurus dan kesopanan publik. Jantung Barney serasa melompat ke tenggorokannya. Schrödinger bahkan terbangun dari tidurnya, menatap telepon dengan mata lebar.
+
+Dengan tangan gemetar, Barney mengangkat gagang telepon umum yang berat dan dingin itu. "Ha... halo?" bisiknya.
+
+Keheningan sesaat, lalu suara serak yang sangat familiar menjawab, "Halo? Barney, sayang? Kok kamu nelpon pakai nomor aneh ini? Suaranya kresek-kresek. Ini Nenek."
+
+Barney membeku. "Nenek? Tapi... bagaimana...?"
+
+"Oh, itu," kata Nenek Gertrud dengan nada santai, seolah menjelaskan cara membuat teh. "Kemarin Nenek mampir sebentar, mau ambil payung Nenek yang ketinggalan di bawah kasurmu waktu nginap minggu lalu. Kamu lagi keluar beli bubur ayam kayaknya. Pintunya agak seret, jadi Nenek lewat jendela dapur aja, lebih gampang. Terus Nenek lihat telepon jadulmu itu, kasihan kok nggak dipakai. Jadi Nenek iseng aja, Nenek kan dulu kerja di bagian teknisi sambungan darurat. Nenek sambungin aja ke saluran cadangan punya kantor lama Nenek. Siapa tahu berguna kalau ada apa-apa. Atau kalau kamu kesepian."
+
+Barney masih mencoba memproses informasi tentang neneknya yang memanjat jendela dapur semudah tupai. "Tapi... dengungan itu? Benda-benda di bawah kasur?"
+
+"Dengungan? Oh, mungkin cuma gangguan listrik di saluran tua itu. Maklum, kabelnya udah seumur jagung," jawab Nenek. "Benda-benda apa? Oh! Koin-koin kuno sama tiket bioskop itu ya? Itu jatuh dari kantong jaket tua Kakekmu waktu Nenek beresin lemari, nggak sengaja kebawa terus jatuh pas Nenek ngambil payung. Kalau kaus kaki ungu-hijau itu... yah, itu punya Kakekmu juga. Jangan tanya Nenek kenapa dia suka warna begitu, selera fashion Kakekmu memang agak... unik."
+
+Seluruh bangunan teori konspirasi Barney runtuh menjadi puing-puing realitas yang membosankan namun aneh. Tidak ada portal dimensi. Tidak ada entitas misterius. Hanya seorang nenek yang terlalu bersemangat dengan keterampilan teknisinya dan lemari penuh barang-barang aneh milik kakeknya. Dengungan itu mungkin hanya... dengungan. Dan bayangan di bawah tempat tidur? Mungkin hanya Schrödinger yang sedang berburu debu.
+
+Barney menarik napas panjang. "Oke, Nek. Makasih infonya."
+
+"Sama-sama, sayang. Jangan lupa makan sayur ya!" Nenek menutup telepon.
+
+Barney perlahan meletakkan gagang telepon oranye itu kembali ke tempatnya. Dia menatap artefak itu, lalu ke arah kolong tempat tidurnya yang kini terasa jauh lebih tidak menarik. Schrödinger melompat turun dari lemari, berjalan ke arah telepon umum, menggesekkan badannya ke kaki logamnya, dan mulai mendengkur keras. Mungkin, pikir Barney, misteri terbesar di alam semesta bukanlah apa yang ada di bawah tempat tidur, tapi bagaimana seekor kucing bisa tidur nyenyak di tengah kekacauan seperti ini. Dan mungkin, sedikit kebosanan adalah harga yang pantas dibayar untuk kewarasan.
+
+---
+**Illustration:** "A slightly neurotic man (Barney) peering cautiously under his bed using a mirror attached to a broomstick, while a vintage orange public phone in the corner of the cluttered room suddenly rings loudly, startling a nearby tabby cat (Schrödinger) who leaps into the air with wide eyes. Coins and an old movie ticket are visible amongst the dust bunnies under the bed."

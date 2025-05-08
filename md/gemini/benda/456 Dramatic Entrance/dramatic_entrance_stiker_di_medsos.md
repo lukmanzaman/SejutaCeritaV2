@@ -1,0 +1,44 @@
+# Pintu Otomatis Menuju Ketenaran Tak Terduga
+
+## Hari Biasa yang Tergelincir Secara Spektakuler
+
+Budi Prakoso adalah tipe pria yang definisinya tentang petualangan adalah mencoba rute bus yang berbeda untuk pulang kerja. Hidupnya berjalan di rel yang begitu lurus dan dapat diprediksi, bahkan kalender dinding di kubikelnya tampak bosan menampilkan tanggal yang sama setiap tahun. Pagi itu, seperti ribuan pagi sebelumnya, dimulai dengan alarm yang bunyinya lebih mirip permintaan maaf daripada panggilan bangun, diikuti sarapan roti tawar yang antusiasmenya setara dengan menonton cat mengering, dan diakhiri dengan perjalanan menuju Gedung Graha Megah Dinamika Sentosa (pihak manajemen gedung tampaknya percaya bahwa semakin banyak kata sifat bombastis dalam nama, semakin kokoh fondasinya).
+
+Satu-satunya variabel tak terduga dalam rutinitas Budi adalah Pintu Putar Kebanggaan Lobi Utama. Bukan sembarang pintu putar, ini adalah model "SerenityFlow 3000X", sebuah keajaiban teknologi Jerman yang, ironisnya, lebih sering menimbulkan kepanikan daripada ketenangan. Pintu ini memiliki kepribadiannya sendiri; kadang ia berputar dengan kecepatan glasier mencair, di lain waktu ia bergerak secepat kolibri yang overdosis kafein. Ada teori di kalangan pegawai bahwa pintu itu ditenagai oleh sisa-sisa ambisi karyawan yang menguap, atau mungkin hanya oleh sekumpulan hamster yang kurang termotivasi di ruang mesin. Hari itu, pintu tersebut tampaknya sedang dalam *mood* untuk pertunjukan drama.
+
+## Sebuah Entri yang Mengguncang Lobi (dan Internet)
+
+Budi, sambil merenungkan misteri abadi mengapa kaus kakinya selalu kehilangan pasangannya di mesin cuci, melangkah memasuki salah satu bilik kaca SerenityFlow 3000X. Tepat ketika ia berada di titik tanpa harapan untuk kembali—titik di mana Anda tidak cukup jauh untuk keluar tapi juga tidak cukup dekat untuk masuk kembali—pintu itu memutuskan untuk melakukan interpretasi bebas terhadap hukum fisika dan jadwal operasinya. Dengan suara mendengung yang tidak menyenangkan, diikuti bunyi *KLANG* keras yang mengingatkan pada jatuhnya peti kemas berisi peralatan makan logam, pintu itu berputar dengan kecepatan yang biasanya hanya terlihat dalam simulasi peluncuran roket skala kecil.
+
+Hasilnya adalah Budi Prakoso, pria yang puncaknya berkoordinasi adalah berhasil menuang kopi tanpa tumpah, dilontarkan keluar dari pintu putar seperti gabus sampanye yang terlalu antusias. Ia terbang beberapa meter melintasi lobi yang berlantai marmer licin (sebuah pilihan desain interior yang tampaknya sengaja dibuat untuk memaksimalkan potensi insiden memalukan), sebelum akhirnya mendarat dengan gaya yang merupakan campuran antara balerina yang kehilangan keseimbangan dan karung kentang yang dijatuhkan dari ketinggian sedang. Pendaratannya disempurnakan dengan posisi akhir yang unik: telentang, kacamata bertengger miring di hidung, dan map berisi laporan kuartalan (yang sama sekali tidak menarik) berserakan di sekelilingnya seperti konfeti kesialan.
+
+Lobi yang biasanya ramai mendadak senyap. Resepsionis, Mbak Anjani, yang detik sebelumnya sedang asyik memilih filter "Glowing Goddess" untuk swafoto paginya, membeku dengan mulut setengah terbuka. Beberapa kurir paket berhenti melangkah, tampak mempertimbangkan apakah ini bagian dari *flash mob* yang sangat buruk persiapannya. Keheningan itu begitu tebal, Anda bisa mengirisnya dengan pisau roti tawar sarapan Budi.
+
+## Dari Lobi ke Linimasa: Invasi Stiker Absurd
+
+Di era di mana ponsel lebih cepat keluar dari saku daripada akal sehat, momen spektakuler Budi tak luput dari rekaman. Seseorang—mungkin seorang pegawai magang yang bosan, atau agen rahasia dari perusahaan pesaing pintu putar, siapa peduli?—mengabadikan seluruh adegan memalukan itu dan, dengan kecepatan kilat, mengunggahnya ke platform media sosial paling populer saat itu: "CocorBebek".
+
+Video berjudul "Pegawai Teladan Mendarat dengan Gaya" itu sendiri sudah cukup lucu. Tapi internet, dalam kebijaksanaannya yang tak terbatas dan seringkali aneh, memutuskan untuk meningkatkannya. Seseorang, entah diberkahi kreativitas berlebih atau sekadar punya terlalu banyak waktu luang, mulai menambahkan stiker digital ke video tersebut. Dan dari sana, bola salju kekonyolan mulai menggelinding tak terkendali.
+
+Versi pertama hanya menampilkan teks "Ouch!" yang berkedip-kedip. Versi berikutnya menambahkan stiker kucing jingkrak dengan kacamata hitam. Tak lama kemudian, muncul versi di mana Budi terlihat berselancar di atas sapu terbang, versi lain di mana ia disambut oleh alien hijau mungil yang menawarkan secangkir teh, dan versi paling populer yang menampilkan Budi dengan kostum superhero lengkap dengan jubah berkibar dan tulisan "Kapten Keseleo!". Stiker-stiker itu berlapis-lapis, tumpang tindih, bergerak, berputar—sebuah mahakarya kekacauan digital yang membuat lukisan abstrak paling liar pun tampak seperti gambar garis lurus yang membosankan. Narator hanya bisa berspekulasi bahwa ini adalah puncak evolusi seni visual manusia, atau mungkin hanya bukti lain bahwa peradaban sedang menuju keruntuhannya, satu stiker absurd pada satu waktu.
+
+## Budi Prakoso: Selebriti Dadakan yang Kebingungan
+
+Budi, yang akun CocorBebek-nya hanya digunakan untuk mengikuti akun resep masakan simpel dan grup pecinta tanaman hias, sama sekali tidak menyadari status barunya sebagai sensasi internet. Ia baru curiga ketika rekan kerjanya, Pak Joko dari divisi akuntansi (seorang pria yang senyumnya sama jarangnya dengan hujan meteor di siang bolong), menyapanya dengan "Selamat pagi, Kapten Keseleo!" sambil menahan tawa. Puncaknya adalah ketika ia menemukan stiker kucing jingkrak tertempel di monitor komputernya.
+
+Panggilan dari atasannya, Pak Dharmawan—seorang pria yang percaya bahwa setiap masalah bisa diselesaikan dengan rapat yang lebih lama dan *power point* yang lebih banyak—membuat jantung Budi berdegup kencang. Ia membayangkan skenario terburuk: dipecat karena merusak citra perusahaan, atau lebih buruk lagi, diminta mengganti biaya perbaikan SerenityFlow 3000X.
+
+Namun, Pak Dharmawan menyambutnya dengan senyum lebar yang aneh. "Budi! Luar biasa! *Dramatic entrance* Anda itu... jenius!" katanya, sambil menunjukkan ponselnya yang menampilkan video Budi versi Kapten Keseleo dengan jutaan *views*. "Ini *engagement* yang fantastis! Kita bisa manfaatkan ini! Bagaimana kalau kita buat lini *merchandise*? Kaus 'Saya Selamat dari SerenityFlow 3000X'? Atau mungkin *webinar* tentang 'Teknik Mendarat Elegan di Lingkungan Korporat'?"
+
+Budi hanya bisa menatap bosnya, mulutnya terbuka lebih lebar daripada saat ia terlempar dari pintu putar. Dunia tampaknya telah kehilangan akal sehatnya, atau mungkin hanya Budi yang belum mendapat memo tentang aturan baru realitas.
+
+## Hidup Pasca-Pintu Putar
+
+Hidup Budi Prakoso tidak pernah sama lagi. Orang asing di jalan kadang menyapanya dengan kedipan mata sambil menirukan gerakan terbang. Tim HR memasang plakat kecil di dekat pintu putar bertuliskan: "Di sinilah Budi Prakoso Menentang Gravitasi (dan Menang)". Tawaran iklan mulai berdatangan—dari merek minuman energi ("Memberi Anda Dorongan Tak Terduga!"), perusahaan asuransi ("Karena Anda Tidak Pernah Tahu Kapan Pintu Akan Berkhianat"), hingga produsen lantai anti-selip.
+
+Budi mencoba menjalani hidupnya seperti biasa, tapi sulit ketika setiap notifikasi ponselnya adalah *tag* di CocorBebek yang menampilkan stiker baru dirinya—kali ini ia terlihat sedang bermain ski di lereng gunung berapi aktif atau beradu panco dengan beruang grizzly.
+
+Cerita berakhir dengan Budi yang duduk di halte bus, menunggu rute yang sama seperti biasanya. Di seberang jalan, layar iklan digital raksasa menampilkan kompilasi video "Dramatic Entrance Terbaik Minggu Ini", dan tentu saja, videonya ada di sana, lengkap dengan stiker terbaru: Budi sedang mengendarai siput raksasa melintasi pelangi. Ia menghela napas panjang, bertanya-tanya apakah ada pintu keluar darurat dari ketenaran absurd ini. Mungkin besok ia akan mencoba lewat tangga. Meskipun, dengan nasibnya belakangan ini, mungkin tangga itu juga punya ide-ide anehnya sendiri.
+
+---
+**Illustration:** "A bewildered-looking office worker, Budi Prakoso, is captured mid-air, flying out of a malfunctioning revolving door in a corporate lobby. He's flailing awkwardly, papers flying everywhere. Around him, superimposed are various absurd social media stickers: a dancing cat wearing sunglasses, sparkly text bubbles saying 'WHOOSH!' and 'Epic Landing!', and maybe a tiny UFO hovering nearby offering him a cup of tea. The overall tone should be chaotic, brightly colored, and hilariously awkward."

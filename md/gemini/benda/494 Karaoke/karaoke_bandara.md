@@ -1,0 +1,50 @@
+# Ode untuk Mikrofon yang Tersesat
+
+## Gerbang Neraka Berkarpet Merah (Tapi Agak Lusuh)
+
+Bandara Internasional Megah Jaya Sentosa, sebuah nama yang terdengar jauh lebih optimistis daripada kenyataan operasionalnya, sedang mengalami apa yang disebut oleh petugas hubungan masyarakatnya sebagai "penyesuaian jadwal skala minor yang berdampak sementara pada beberapa penerbangan". Bagi para penumpang yang telah menghuni kursi-kursi tunggu berbahan plastik keras selama delapan jam terakhir, istilah yang lebih akurat mungkin adalah "kiamat logistik berpendingin ruangan".
+
+Baskoro Hadiningrat, seorang pria yang pekerjaannya melibatkan penghitungan margin keuntungan pada selai kacang organik (sebuah profesi yang memberinya sedikit sekali persiapan untuk menghadapi kekacauan non-numerik), sedang menatap papan informasi keberangkatan dengan intensitas yang biasanya ia cadangkan untuk kolom angka desimal yang mencurigakan. Tulisannya berkedip-kedip antara "DELAYED" dan "STATUS UNKNOWN", seolah-olah papan itu sendiri sedang mengalami krisis identitas. Di sekelilingnya, suasana menyerupai lukisan Hieronymus Bosch yang direka ulang oleh komite perencanaan kota yang kurang dana: anak-anak menangis dalam berbagai kunci nada, orang dewasa menatap ponsel mereka seolah mencari wahyu ilahi, dan seorang pria berjaket kulit ular imitasi mencoba menjual "asuransi keterlambatan penerbangan spontan" dengan premi yang mencurigakan.
+
+Satu-satunya hal yang memecah monoton keputusasaan adalah kehadiran seorang petugas berseragam biru pudar yang mendorong troli. Bukan troli pembersih biasa yang penuh dengan cairan kimia berbau lemon artifisial. Troli ini membawa sesuatu yang jauh lebih mengganggu: sebuah speaker portabel seukuran anjing St. Bernard kecil, beberapa gulungan kabel yang tampak membangkang, dan sebuah mikrofon berwarna emas mawar yang berkilauan secara ofensif di bawah lampu neon bandara. Baskoro mencatatnya sekilas, menganggapnya sebagai persiapan untuk pengumuman penting—mungkin permintaan maaf massal, atau lebih mungkin, berita bahwa mesin kopi satu-satunya di terminal itu akhirnya menyerah pada nasib. Betapa naifnya dia.
+
+## Intermezzo Sumbang Skala Richter
+
+Tepat ketika Baskoro sedang mempertimbangkan apakah mengunyah kartu boardingnya akan memberikan nutrisi atau hanya kepuasan sesaat, sistem pengumuman publik bandara—yang biasanya hanya menyiarkan panggilan terakhir dengan volume yang terlalu rendah atau peringatan keamanan dengan nada mengancam—tiba-tiba mengeluarkan suara *feedback* melengking yang membuat gigi geraham bergetar. Hening sesaat. Lalu, bukan suara petugas yang monoton, melainkan intro organ tunggal yang agresif dari lagu dangdut lawas yang berjudul ambigu "Rindu Setengah Mati (Pada Jadwal Penerbangan)" mulai menggelegar.
+
+Kepanikan instan menyebar seperti tumpahan kopi di kemeja putih. Beberapa penumpang refleks menunduk, mengira ini semacam serangan sonik eksperimental. Yang lain melirik curiga ke sesama penumpang, mencari tanda-tanda pelaku teror musikal. Pria berjaket kulit ular imitasi mencoba mengklaim ini adalah bagian dari paket asuransinya.
+
+Namun, kebingungan segera berganti menjadi kengerian yang lebih spesifik. Petugas berseragam biru pudar tadi, kini dibantu oleh dua rekannya yang tampak sama bingungnya, sedang mendirikan *mic stand* darurat di depan Gerbang 12B, tepat di sebelah stan informasi yang ditinggalkan. Mikrofon emas mawar itu kini terpasang gagah, menunggu korbannya. Selebaran kumal yang tadi Baskoro lihat tertiup angin AC kini menempel di pilar terdekat: "PROGRAM HIBURAN DARURAT BANDARA - Karena Menunggu Tak Harus Membosankan (Tapi Mungkin Memekakkan Telinga)". Rupanya, ini adalah inisiatif terbaru dari departemen "Peningkatan Pengalaman Penumpang" yang terkenal karena ide-ide brilian seperti menempatkan pot tanaman kaktus di area bermain anak-anak.
+
+## Audisi Dadakan di Ambang Batas Kewarasan
+
+Sebelum ada yang sempat mengajukan protes resmi (atau sekadar melempar sepatu), seorang wanita dengan rambut digulung rapi menggunakan pulpen dan tatapan mata sekuat laser melangkah maju. Namanya Ibu Rosmala, seorang pensiunan guru SD yang diam-diam menyimpan ambisi terpendam menjadi diva dangdut antar-kecamatan. Tanpa ragu, ia merebut mikrofon.
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kata-kata, tapi jika spektrum suara bisa divisualisasikan, itu mungkin akan tampak seperti ledakan pabrik kembang api di dalam kaleng biskuit. Suara Ibu Rosmala, yang diperkuat oleh speaker seukuran St. Bernard tadi, memiliki kemampuan unik untuk menggetarkan debu dari langit-langit dan membuat alarm mobil di tempat parkir berbunyi serempak. Ia menyanyikan lagu "Rindu Setengah Mati" dengan penghayatan penuh, seolah liriknya bukan tentang kekasih yang hilang, melainkan tentang kopernya yang mungkin sudah salah terbang ke Vladivostok.
+
+Reaksi kerumunan penumpang terpolarisasi secara dramatis. Sebagian kecil, mungkin didorong oleh sindrom Stockholm atau kadar kafein yang berbahaya, mulai bertepuk tangan mengikuti irama. Beberapa remaja, yang menganggap ini lebih menarik daripada feed media sosial mereka, mulai merekam dengan ponsel. Namun, mayoritas tampak terguncang, wajah mereka menampilkan campuran antara geli, ngeri, dan keinginan kuat untuk berada di mana saja selain di sana—bahkan mungkin di Vladivostok, bersama koper Ibu Rosmala.
+
+"Ini... ini solusi mereka?" bisik Baskoro pada seorang pria berjenggot lebat di sebelahnya, yang sedang asyik membaca buku berjudul "Zen dan Seni Menghadapi Birokrasi Absurd".
+
+Pria itu menurunkan bukunya sedikit, menatap panggung dadakan dengan ekspresi seorang entomolog yang menemukan spesies serangga baru yang sangat aneh. "Ah, ya," gumamnya. "Sebuah manifestasi klasik dari *panem et circenses* versi korporat. Alihkan perhatian massa dari masalah inti dengan hiburan yang meragukan. Dalam kasus ini, lebih banyak *circenses* daripada *panem*, tampaknya." Ia kemudian kembali membaca, seolah karaoke bandara adalah fenomena sehari-hari.
+
+## Orkestra Kekacauan yang Berkembang
+
+Sesi karaoke dadakan ini, alih-alih meredakan ketegangan, justru menjadi katalisator kekacauan baru. Setelah Ibu Rosmala, muncul kontestan lain: seorang turis asal Skandinavia yang mencoba menyanyikan lagu daerahnya dengan iringan musik dangdut (hasilnya terdengar seperti Viking yang tersedak bakso), seorang salesman yang menggunakan kesempatan itu untuk mempromosikan produk panci anti lengketnya lewat lirik improvisasi, dan bahkan seorang pilot dari maskapai lain yang terjebak penundaan, menyanyikan lagu tentang kesepian di ketinggian 30.000 kaki dengan nada yang sangat fals.
+
+Petugas bandara, yang awalnya mencoba mengatur acara, kini tampak pasrah. Beberapa dari mereka bahkan terlihat mulai menikmati, bergoyang kecil di sudut ruangan. Sistem pengumuman kini secara berkala menampilkan lirik lagu di layar informasi keberangkatan, menggantikan status penerbangan yang sudah tidak ada harapan. "TERBANG TINGGI BERSAMAMU... (DELAYED)" adalah salah satu kombinasi yang sangat ironis.
+
+Di tengah hiruk-pikuk ini, Baskoro memperhatikan detail kecil yang terlewatkan: mikrofon emas mawar itu. Tampaknya ada goresan aneh di dekat pangkalnya, seperti bekas dibuka paksa. Dan petugas berseragam biru pudar yang pertama kali mendorong troli itu kini tidak terlihat di mana pun. Sebuah firasat buruk mulai merayap di benak Baskoro, firasat yang tidak ada hubungannya dengan kualitas vokal para penyanyi dadakan.
+
+## Epilog di Landasan Pacu yang Sunyi
+
+Ternyata, penundaan massal itu bukan disebabkan oleh cuaca buruk, masalah teknis, atau bahkan pilot yang terkunci di toilet (meskipun itu pernah terjadi minggu sebelumnya). Penyebabnya adalah hilangnya komponen krusial dari menara kontrol: sebuah *chip* komunikasi canggih yang ukurannya tidak lebih besar dari kuku jari kelingking. Dan tebak di mana *chip* itu ditemukan? Terselip rapi di dalam mikrofon emas mawar sialan itu.
+
+Petugas berseragam biru pudar tadi, yang ternyata bernama Agus dan memiliki hobi sampingan sebagai teknisi audio amatir sekaligus kleptomaniak spesialis barang elektronik kecil, telah mencuri *chip* itu beberapa jam sebelumnya karena mengira itu adalah komponen langka untuk *amplifier* gitar vintage miliknya. Ia menyembunyikannya di dalam mikrofon yang kebetulan sedang ia siapkan untuk "Program Hiburan Darurat". Rencananya adalah mengambilnya kembali setelah situasi tenang. Namun, ia tidak memperhitungkan antusiasme Ibu Rosmala dan keefektifan speaker St. Bernard. Agus sendiri ditemukan beberapa jam kemudian, bersembunyi di ruang penyimpanan bagasi, mencoba merakit radio dari suku cadang mesin pemindai sinar-X.
+
+Ketika *chip* akhirnya dikembalikan dan sistem komunikasi pulih, pengumuman keberangkatan pertama akhirnya terdengar. Namun, anehnya, tidak banyak penumpang yang bergegas. Sebagian besar masih terpaku pada duet tak terduga antara Direktur Operasional Bandara (yang turun tangan untuk menenangkan massa tapi malah terbawa suasana) dan seorang *backpacker* dari Selandia Baru yang menyanyikan lagu kebangsaan Maori dengan iringan keyboard mainan.
+
+Baskoro menggelengkan kepalanya. Ia merogoh sakunya, mengeluarkan ponsel, dan memesan tiket bus antarkota. Perjalanan darat selama 18 jam terasa jauh lebih menarik daripada satu menit lagi di terminal itu. Setidaknya, di bus tidak ada risiko karaoke dadakan. Mungkin.
+
+---
+**Illustration:** "A chaotic airport terminal scene at night. In the center, a middle-aged woman with pens in her hair belts into a gaudy gold microphone connected to a massive speaker. Diverse passengers react with a mix of horror, amusement, and utter exhaustion. Flight information screens in the background display karaoke lyrics instead of departure times. A lone airport security guard awkwardly attempts a dance move in the corner, while another official facepalms. The overall atmosphere is surreal, brightly lit by fluorescent lights, and hilariously desperate."

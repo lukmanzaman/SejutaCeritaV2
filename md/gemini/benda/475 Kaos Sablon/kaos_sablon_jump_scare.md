@@ -1,0 +1,51 @@
+# Reaksi Berlebih Kaus Kucing Oren
+
+## Tentang Garmen dan Kegelisahan Tak Berdasar
+
+Dunia ini, jika boleh jujur, adalah tempat yang membingungkan. Penuh dengan hal-hal yang terjadi begitu saja tanpa penjelasan memadai, seperti mengapa roti selalu jatuh dengan sisi bermentega menghadap ke bawah, atau mengapa politisi selalu tampak terkejut ketika janji mereka ditagih. Namun, di antara misteri kosmik yang agung ini, ada juga teka-teki skala mikro yang, meskipun sepele, mampu mengganggu ketenangan individu secara signifikan. Salah satunya menimpa Bambang Setiawan, seorang pria yang pekerjaannya melibatkan angka-angka dan ketidakbahagiaan terstruktur yang dikenal sebagai akuntansi. Hidup Bambang, sampai titik tertentu, adalah simfoni keteraturan berwarna krem; laporan, tenggat waktu, dan sesekali traktiran biskuit jahe di pantry kantor. Semuanya berubah ketika dia membeli sebuah kaos.
+
+Bukan sembarang kaos, tentu saja. Ini adalah kaos katun combed 30s – spesifikasi yang tidak berarti apa-apa bagi Bambang selain terdengar lebih baik daripada 'kain bekas karung goni' – berwarna putih bersih, dengan sablon digital menampilkan gambar seekor kucing oranye yang sedang tidur dengan pose menggemaskan. Dibeli dari toko daring bernama "Kreasi Guntur Menggelegar", sebuah nama yang menjanjikan lebih banyak drama daripada yang sebenarnya ditawarkan oleh katalog produknya yang sebagian besar berisi desain tipo generik dan gambar capung hasil jiplakan. Bambang membelinya karena, yah, kucing itu lucu, dan hidupnya butuh sedikit kelucuan non-finansial. Dia tidak tahu bahwa kaos ini akan menjadi sumber dari apa yang kemudian oleh para ahli (yang kredibilitasnya akan kita pertanyakan nanti) disebut sebagai "Fenomena Kejutan Visual Spontan Minor".
+
+## Hari Senin yang Lebih Mengejutkan dari Biasanya
+
+Hari Senin pertama Bambang mengenakan kaos barunya dimulai seperti Senin lainnya: dengan keengganan eksistensial yang samar dan aroma kopi instan yang terlalu kuat. Dia tiba di kantor, mengangguk pada resepsionis yang tampak sama antusiasnya dengan batu nisan, dan menuju kubikelnya. Saat itulah Susan dari departemen sebelah, seorang wanita yang biasanya hanya berinteraksi untuk meminjam stapler, mendekat.
+
+"Wah, Bambang, kaos baru ya? Lucu banget kucingnya!" katanya, membungkuk sedikit untuk melihat lebih jelas detail bulu oranye yang tercetak.
+Dan kemudian terjadilah.
+Mata Susan melebar, dia tersentak mundur seolah baru saja menyentuh pagar listrik, dan mengeluarkan pekikan tertahan yang lebih mirip suara decitan tikus terjepit daripada teriakan manusia dewasa. "Astaga!" serunya, tangan di dada.
+"Kenapa, Sus? Ada apa?" tanya Bambang, bingung. Dia melirik ke bawah, ke arah kucing oranye yang masih tidur nyenyak di dadanya. Tidak ada yang aneh.
+"Nggak... nggak tahu," jawab Susan, masih sedikit terengah. "Tadi pas lihat dekat... kaget aja. Aneh. Kayak... ada yang lompat." Dia menggelengkan kepala, tampak malu. "Mungkin kurang tidur. Maaf ya, Bambang." Dia buru-buru kembali ke mejanya, meninggalkan Bambang dalam kebingungan yang lebih pekat dari kopi paginya.
+
+Insiden ini mungkin akan dilupakan sebagai keanehan acak jika tidak terulang lagi. Saat istirahat makan siang, petugas kantin yang biasanya bermuka masam tiba-tiba menjatuhkan sendok sayur ketika Bambang menunjuk menu. Di perjalanan pulang, seorang anak kecil di bus menunjuk kaosnya sambil tertawa, lalu sedetik kemudian menangis kaget. Pola mulai terbentuk: orang-orang yang melihat kaos itu dari jarak dekat, terutama dari sudut tertentu, mengalami reaksi kejut sesaat yang tidak dapat dijelaskan. Bukan karena gambarnya menakutkan – itu hanya kucing tidur, demi Tuhan – tapi karena *sesuatu* yang lain. Sesuatu yang halus, cepat, dan sangat, sangat aneh.
+
+## Investigasi Amatir dan Teori Setengah Matang
+
+Bambang, sebagai seorang akuntan, tidak terbiasa dengan ketidakpastian. Dia mencoba pendekatan logis. Dia mencuci kaos itu – mungkin ada sisa bahan kimia aneh dari proses sablon? Tidak berhasil. Dia memakainya di depan cermin, mencoba berbagai sudut dan jarak. Tidak ada apa-apa. Dia meminta teman serumahnya, Rudi, seorang programmer yang hidup dalam simbiosis mutualisme dengan layar komputernya, untuk memeriksanya. Rudi menatap kaos itu selama lima menit penuh tanpa berkedip, lalu mengangkat bahu. "Cuma kaos kucing, Bung. Mungkin teman-teman kantormu aja yang stres."
+
+Narator cerita ini, yang memiliki akses ke informasi yang mungkin tidak sepenuhnya akurat tetapi disajikan dengan keyakinan penuh, bisa saja berspekulasi. Mungkinkah tinta sablon yang digunakan Guntur Prakoso – mari kita sebut "Tinta Oranye Absolut 7X" – mengandung partikel sub-atomik langka yang bereaksi terhadap medan bio-listrik manusia, menciptakan lonjakan adrenalin mikro pada pengamat? Atau mungkin ini adalah contoh klasik dari histeria massa skala kecil, dipicu oleh ketidaknyamanan bawah sadar terhadap kemalasan inheren yang diwakili oleh kucing oranye? Atau, kemungkinan yang paling membosankan tapi mungkin paling benar, ini semua hanya kebetulan yang luar biasa. Tapi di mana serunya itu?
+
+Merasa buntu, Bambang memutuskan mencari sumber masalah: Guntur Prakoso dari "Kreasi Guntur Menggelegar". Setelah melacak alamat dari invoice digital yang samar, Bambang menemukan dirinya di sebuah ruko sempit yang terjepit di antara bengkel las dan warung makan Padang. Tempat itu berbau campuran aneh antara thinner, tinta plastisol, dan rendang. Guntur sendiri adalah seorang pria kurus dengan rambut acak-acakan dan noda tinta permanen di jarinya, yang tampak terkejut ada pelanggan yang benar-benar datang ke tempatnya.
+
+"Kaos kucing oranye? Oh iya, yang itu," kata Guntur, menggaruk dagunya. "Laku keras. Kenapa? Luntur?"
+Bambang menjelaskan fenomena *jump scare* yang membingungkan.
+Guntur mengerutkan kening. "Aneh. Nggak pernah ada komplain gitu. Saya pakai tinta baru sih buat yang oranye itu. Namanya 'Eco-Glow Reaktif Plus'. Katanya ramah lingkungan, bisa nyala dikit dalam gelap kalau beruntung, dan dapat diskon besar kalau beli satu drum penuh. Mungkin... mungkin efek sampingnya?" Dia mengangkat bahu. "Atau mungkin pelanggan punya masalah pribadi dengan kucing oranye?"
+
+## Masuknya Sang Pakar (yang Diragukan)
+
+Atas saran Guntur yang tidak membantu ("Coba konsultasi sama dukun kaos?"), Bambang mencari solusi yang lebih... ilmiah? Dia menemukan Profesor emeritus (status yang dia berikan pada dirinya sendiri) Dr. Ir. Adibusono Wibisono, M.Sc., Ph.D. (Tekstil Kuantum), melalui sebuah forum online yang didedikasikan untuk fenomena garmen anomali. Profesor Wibisono, seorang pria paruh baya dengan kacamata tebal dan kecenderungan untuk menggunakan istilah yang tidak dipahami siapa pun termasuk dirinya sendiri, setuju untuk "menganalisis anomali tekstil tersebut" di laboratorium daruratnya (garasi rumahnya).
+
+Pertemuan antara Bambang, Guntur (yang penasaran), dan Profesor Wibisono adalah sebuah simfoni kekacauan terstruktur. Profesor mengeluarkan alat-alat aneh – sebuah penggaris laser, termometer daging, dan sesuatu yang tampak seperti pembuka kaleng yang dimodifikasi. Dia mengukur "resonansi frekuensi serat", "albedo pigmen", dan "interaksi medan kuantum visual-kortikal". Guntur terus menyela dengan teori tentang "energi kreatif" dan "aura warna". Bambang hanya ingin semua ini berakhir.
+
+Setelah serangkaian pengukuran yang tidak meyakinkan dan argumen tentang apakah cahaya neon mempengaruhi "matriks bio-fotonic", Profesor Wibisono membungkuk sangat dekat ke kaos yang dikenakan Bambang, memegang pembuka kaleng modifikasinya. Tiba-tiba, dia melompat mundur dengan pekikan yang mirip dengan Susan dari kantor Bambang. "Eureka!" serunya setelah mengatur napas. "Saya merasakannya! Lonjakan neuro-optik spontan!"
+
+## Penjelasan yang Lebih Absurd dari Masalahnya
+
+Dengan penuh kemenangan, Profesor Wibisono mengumumkan teorinya: kombinasi spesifik dari pantulan spekular dari permukaan tinta oranye "Eco-Glow Reaktif Plus", yang diperkuat oleh tenunan tidak rata dari katun combed 30s murahan, pada sudut insiden cahaya sekitar 47.3 derajat (plus minus margin kesalahan yang besar), secara tidak sengaja memicu jalur saraf vestigial di otak reptil manusia. Jalur ini, menurutnya, adalah sisa evolusi dari masa ketika nenek moyang kita harus waspada terhadap amfibi kecil berwarna cerah yang mungkin beracun. Mengapa ini terpicu oleh gambar kucing tidur, bukan katak panah, adalah detail kecil yang menurut Profesor "memerlukan penelitian lebih lanjut" (dan dana hibah).
+
+Guntur Prakoso sangat gembira. "Jadi kaos saya ini inovasi disruptif!" serunya. "Kaos *Jump Scare* Pertama di Dunia! Kita bisa pasarkan ini!"
+Bambang menatap Guntur, lalu Profesor Wibisono, lalu ke kaos kucing oranye di dadanya. Dia tidak peduli dengan inovasi disruptif atau jalur saraf vestigial. Dia hanya ingin kembali ke dunia laporan keuangan dan biskuit jahe yang membosankan tapi bisa diprediksi.
+
+Malam itu, Bambang memasukkan kaos terkutuk itu ke dalam kantong plastik hitam, mengikatnya erat, dan membuangnya ke tempat sampah umum di seberang jalan raya. Dia merasa lega luar biasa. Beberapa hari kemudian, saat naik bus, dia melihat seorang remaja kurus dengan earphone besar memakai kaos yang sama persis. Remaja itu tampak sedikit kesal, sesekali melirik bingung ke penumpang lain yang tanpa sengaja terlonjak ketika memandangnya terlalu lama. Bambang menutup matanya dan menghela napas panjang. Beberapa misteri memang lebih baik dibiarkan tidak terpecahkan, terutama jika melibatkan kucing oranye dan tinta sablon diskonan.
+
+---
+**Illustration:** "A split scene: On one side, a man in an office cubicle (Bambang) wearing a t-shirt with a cute sleeping orange cat, looking confused as his colleague (Susan) jumps back in comical fright, spilling coffee. On the other side, a chaotic screen-printing workshop where another man (Guntur) proudly holds up the same orange cat t-shirt, surrounded by messy ink buckets and a sign that reads 'Kreasi Guntur Menggelegar - Sablon Kilat (Hasil Kadang Mengejutkan)'. The overall style is quirky cartoonish, with exaggerated expressions."

@@ -1,0 +1,44 @@
+# Kode Merah Darah Rendah
+
+## Sebuah Kebiasaan Buruk dan Konsekuensi Metalurgisnya
+
+Barnaby "Barn" Wijaya adalah tipe pria yang menganggap instruksi perakitan furnitur sebagai saran opsional dan resep masakan sebagai titik awal negosiasi. Jadi, ketika ia menemukan sebuah kode cheat untuk gim daring favoritnya, "Kosmik Komandan XII: Pembalasan Para Birokrat Bintang", di sudut tergelap sebuah forum internet yang kredibilitasnya setara dengan ramalan cuaca dari seekor hamster, ia tak ragu sedetik pun. Kode itu—`ATAS ATAS BAWAH BAWAH KIRI KANAN KIRI KANAN B A MULAI + BAYAM_KALENGAN`—menjanjikan 'Kredit Besi' tak terbatas, mata uang premium dalam gim yang biasanya hanya bisa didapat dengan mengorbankan jam tidur atau martabat.
+
+Barn mengetikkan kode tersebut dengan semangat seorang alkemis yang baru saja menemukan cara mengubah timah menjadi… yah, lebih banyak timah, tapi setidaknya timah yang mengkilap. Dan berhasil! Akun gimnya seketika dibanjiri Kredit Besi. Kapal antariksanya, yang tadinya mirip kaleng sarden terbang, kini bisa di-upgrade menjadi sesuatu yang setidaknya menyerupai kaleng tuna mewah. Namun, bersamaan dengan kesuksesan virtualnya, sesuatu yang aneh mulai terjadi di dunia nyata. Barn merasa lesu. Bukan lesu biasa karena begadang main gim, tapi lesu level "ingin berfotosintesis di sofa". Lebih aneh lagi, ia mulai mengidam. Bukan pizza atau burger, melainkan hal-hal seperti keripik karat dari pagar tetangga, atau aroma khas bengkel las. Puncaknya adalah ketika ia tertangkap basah sedang mencoba menjilat sendok garpu di laci dapur.
+
+## Diagnosa Dokter dan Deduksi Amatir
+
+Kunjungan ke Dokter Pribadi Wijaya (tidak ada hubungan keluarga, hanya nama yang kebetulan sama dan sering menyebabkan kebingungan saat reservasi) menghasilkan diagnosis yang membingungkan: anemia defisiensi besi akut. "Tingkat ferritin Anda," kata Dokter Wijaya sambil mengernyit pada hasil lab, "lebih rendah dari anggaran departemen seni di sekolah negeri. Saya belum pernah melihat yang seperti ini. Apakah Anda belakangan ini mendonasikan darah ke seluruh populasi Transylvania?"
+
+Suplemen zat besi dosis tinggi diresepkan, tetapi tidak mempan. Barn merasa semakin lemah, kulitnya sepucat sprei hotel murah. Di dunia gim, ia merajai papan skor, menghancurkan armada lawan dengan kapal super barunya. Di dunia nyata, membuka sekaleng kornet terasa seperti tantangan angkat besi Olimpiade. Kecurigaan mulai merayap di benaknya yang kekurangan oksigen. Mungkinkah kode cheat itu? Itu konyol. Itu tidak masuk akal. Itu pasti jawabannya.
+
+Rival abadinya di gim, seorang remaja bernama Kevin yang bersembunyi di balik nama samaran "PenguasaLaser99", terus mengejeknya di chat. "Payah lo, Barn! Punya kapal dewa kok mainnya kayak siput mabok?" Ejekan ini, alih-alih memotivasi, justru memperkuat paranoia Barn. Jangan-jangan PenguasaLaser99 yang menyabotase kesehatannya? Mungkin dia meretas meteran listrik Barn untuk memancarkan gelombang penghisap zat besi? Pikiran Barn mulai berkelana ke wilayah teori konspirasi yang bahkan akan membuat reptilian pengendali dunia menggelengkan kepala.
+
+Barn mencoba mencari asal-usul kode cheat itu lagi, tapi utas forumnya sudah lenyap, seolah tak pernah ada. Ia menghubungi layanan pelanggan MegaPixel Mayhem Inc., perusahaan pembuat gim. Setelah melewati labirin menu telepon otomatis yang dirancang oleh Minotaur yang frustrasi dan menunggu selama durasi tiga zaman geologis, ia akhirnya terhubung dengan agen bernama Brenda yang terdengar sama antusiasnya dengan seseorang yang sedang menjalani kolonoskopi tanpa bius. Brenda meyakinkannya bahwa kode cheat tidak mungkin memengaruhi kesehatan fisik, sambil menyarankan Barn untuk mencoba me-restart modemnya dan minum lebih banyak air. Sangat membantu. Barn ingat pernah membaca artikel bahwa MegaPixel terkenal irit; mereka menyewa ruang server di lokasi-lokasi tak lazim, seperti bekas pabrik pengalengan ikan teri atau bunker Perang Dingin yang terbengkalai, demi menghemat biaya. Detail ini terasa tidak penting saat itu, seperti fungsi tombol 'Num Lock' di keyboard modern.
+
+Keanehan berlanjut. Kompas suvenir yang tergantung di dinding kamarnya mulai berputar tak menentu setiap kali ia bermain gim. Peniti dan klip kertas secara misterius tertarik ke monitornya. Barn mulai curiga ada lebih dari sekadar bug perangkat lunak yang sedang bermain.
+
+## Pabrik Ikan Teri dan Medan Bio-Magnetik Aneh
+
+Didorong oleh keputusasaan dan dosis kafein yang berbahaya, Barn melakukan investigasi ala detektif swasta murahan. Ia berhasil melacak lokasi fisik server MegaPixel Mayhem Inc. yang menangani wilayahnya. Ternyata benar: sebuah pabrik pengalengan ikan teri tua di pinggiran kota, terjepit di antara tempat pembuangan ban bekas dan sekolah pelatihan badut. Yang lebih menarik, penelusuran lebih lanjut mengungkapkan bahwa pabrik itu dibangun tepat di atas tambang bijih besi tua yang ditinggalkan karena kandungan magnet alaminya yang luar biasa tinggi, yang konon membuat kompas para penambang menari tango dan peralatan mereka terbang menempel di dinding.
+
+Sebuah teori gila mulai terbentuk di benak Barn yang dipenuhi kabut anemia. Bagaimana jika kode cheat itu bukan sekadar perintah perangkat lunak? Bagaimana jika frekuensi spesifik yang dihasilkan oleh kombinasi tombol `B A MULAI + BAYAM_KALENGAN`, ketika diproses oleh perangkat keras server yang tua, usang, dan mungkin sedikit berkarat, berinteraksi dengan medan magnet kuat dari tambang di bawahnya? Bagaimana jika ini menciptakan semacam medan bio-magnetik lokal yang aneh, yang—melalui antarmuka keyboard dan mouse yang tidak berpelindung—secara harfiah *menyedot* molekul zat besi dari aliran darah pemain dan mengubahnya menjadi... Kredit Besi virtual? Ferro-Credits itu ternyata bukan metafora. Itu literal. Gim itu memakan zat besinya.
+
+## Aliansi Tak Terduga dan Solusi Frekuensi Radio
+
+Masalahnya, Barn tidak bisa begitu saja berhenti menggunakan kode itu. Untuk menonaktifkan efeknya, ironisnya, diperlukan sejumlah besar Kredit Besi, lebih banyak dari yang ia miliki sekarang. Ia terjebak dalam lingkaran setan metabolisme-virtual.
+
+Dalam tindakan keputusasaan terakhir, Barn menghubungi PenguasaLaser99 alias Kevin. Remaja itu, meskipun menyebalkan, ternyata jenius teknologi otodidak. Setelah Barn menjelaskan situasinya (dengan menghilangkan bagian menjilat sendok garpu), Kevin, alih-alih menertawakan (atau setidaknya, tidak hanya menertawakan), justru tertarik pada tantangan teknisnya.
+
+"Jadi," kata Kevin sambil mengunyah keripik kentang dengan suara berisik, "lo mau bilang gim ini nyolong zat besi lo pake medan magnet dari bekas pabrik ikan? Keren."
+
+Bersama-sama, dalam aliansi paling aneh sejak roti tawar bertemu selai kacang, mereka menyusun rencana. Menggunakan peralatan radio amatir milik ayah Kevin, sebuah oven microwave yang dimodifikasi secara ilegal, dan antena darurat yang terbuat dari gantungan baju dan beberapa kaleng bayam kosong (sebagai penghormatan pada kode cheat asli), mereka berniat memancarkan frekuensi balasan ke arah pabrik ikan teri. Teorinya adalah untuk mengganggu medan bio-magnetik penghisap zat besi itu.
+
+Operasi "Bayam Balas Dendam" diluncurkan pada tengah malam. Dengan Barn memberikan koordinat dari dalam gim (sambil merasa pusing), Kevin mengarahkan antena kaleng bayamnya dan menyalakan perangkat microwave-radio-ham-hybridnya. Ada ledakan singkat, lampu jalan di seluruh blok berkedip, dan sekawanan burung dara terbang dalam formasi tanda tanya.
+
+Ajaibnya, itu berhasil. Sebagian. Barn merasakan sedikit energi kembali. Tingkat Kredit Besinya di gim berhenti menurun drastis. Namun, ada efek samping. Seluruh kapal luar angkasa di sektor galaksi tempat Barn berada tiba-tiba berubah tekstur menjadi daun bayam raksasa yang melayang. Pertempuran antar bintang kini terlihat seperti perang salad kosmik.
+
+Barn memutuskan pensiun dari dunia persilatan Kosmik Komandan. Ia menjual akun gimnya (dengan diskon besar karena bug bayam) dan menggunakan uangnya untuk memulai hobi baru: merajut penutup teko. Dokter Wijaya masih bingung dengan kasus medisnya, tetapi sebagai tindakan pencegahan, ia menyarankan Barn untuk selalu membawa sekaleng ikan teri di sakunya. Tak ada yang tahu kapan medan magnet aneh akan menyerang lagi.
+
+---
+**Illustration:** "A pale, weak-looking man (Barnaby) slumped in a gaming chair, staring horrified at his computer screen where spaceships shaped like giant spinach leaves are floating. Around the monitor, paperclips and loose change are sticking magnetically. Next to him, a smug teenager (Kevin) wearing oversized headphones gives a thumbs-up while tinkering with a bizarre contraption made of a microwave oven, ham radio parts, and tin cans labeled 'SPINACH'."

@@ -1,0 +1,46 @@
+# Kronik Aneh Manusia Salju Berbungkus Sutra
+
+## Di Mana Salju Bertemu Sanitasi
+
+Klatenburg bukanlah jenis kota yang akan Anda temukan di brosur pariwisata gemerlap, kecuali jika brosur tersebut secara spesifik menargetkan orang-orang yang antusiasme terbesarnya adalah mengamati pola embun beku pada jendela atau memperdebatkan keunggulan relatif antara sekop salju berbahan polikarbonat versus aluminium. Kota ini membanggakan diri pada dua hal: musim dinginnya yang menusuk tulang hingga ke sumsum peradaban dan tradisi tahunan membangun patung manusia salju yang ukurannya sering kali menyaingi ego politisi lokal.
+
+Namun, tahun ini, tradisi yang dihormati waktu itu—sebuah perayaan artistik beku yang biasanya hanya diganggu oleh anjing liar sesekali yang salah mengira hidung wortel sebagai camilan—menemukan dirinya terjerat dalam sebuah misteri yang jauh lebih... lembut. Dan lebih higienis. Ini semua berpusat pada Barnaby Buttercup, seorang pria yang dedikasinya pada kebersihan pribadi dan koleksi tisu toiletnya hanya bisa disaingi oleh dedikasi seorang biarawan pada keheningan atau dedikasi kucing pada tidur siang. Barnaby memiliki gudang kecil di belakang rumahnya, bukan untuk menyimpan perkakas kebun atau kenangan masa lalu yang memalukan, tetapi untuk menampung koleksi tisu toiletnya yang legendaris: gulungan dari seluruh penjuru dunia, dari *Arctic Velvet* tiga lapis Islandia hingga *Papyrus Whisper* satu lapis Mesir yang rapuh (lebih cocok untuk arsip daripada penggunaan sebenarnya, Barnaby sering menjelaskan kepada siapa saja yang kurang beruntung untuk bertanya).
+
+## Insiden Gulungan Pertama
+
+Pagi pertama setelah malam pembentukan patung besar-besaran, ketika matahari pucat musim dingin dengan enggan menyinari lanskap Klatenburg yang membeku, keanehan itu dimulai. Patung manusia salju Walikota Gembul, sebuah karya ambisius setinggi tiga meter yang konon menyerupai leluhur pendiri kota (meskipun lebih mirip kentang besar yang memakai topi), ditemukan terbungkus sebagian dalam apa yang tidak salah lagi adalah lembaran-lembaran *Cashmere Cloud* milik Barnaby, yang terkenal dengan aroma lavendernya yang samar dan kemampuannya untuk membuat Anda merasa seperti bangsawan bahkan dalam situasi yang paling tidak bangsawan sekalipun.
+
+Barnaby, saat berjalan pagi dengan anjing pudelnya yang gugup, melihat pemandangan itu dan mengeluarkan suara yang merupakan campuran antara pekikan elang yang terluka dan dengungan AC rusak. Koleksinya telah dilanggar. Karya seninya telah dinodai. Dan yang terburuk, tisu toilet premiumnya digunakan untuk menghiasi sesuatu yang pada dasarnya adalah bola salju raksasa. Ini adalah penghinaan berlapis-lapis, seperti tisu toiletnya sendiri.
+
+## Satgas dan Spekulasi Liar
+
+Berita menyebar lebih cepat daripada gosip di salon penata rambut. Walikota Gembul, yang awalnya marah karena karya seninya dirusak, dengan cepat menyadari potensi krisis PR. Segera, 'Satuan Tugas Investigasi Insiden Tisu Salju' (disingkat SATIITS, karena birokrasi menyukai akronim yang tidak praktis) dibentuk. Dipimpin oleh Susi "Si Pengendus" Puspita, seorang pensiunan pustakawan dengan indra penciuman yang konon bisa membedakan antara debu abad ke-18 dan ke-19, tim ini mulai bekerja.
+
+Teori-teori bermekaran seperti jamur setelah hujan—atau, lebih tepatnya, seperti lumut di sisi utara pohon yang sangat bosan. Mungkinkah ini ulah geng remaja dari kota tetangga, Snottingham, yang terkenal karena kecemburuan mereka terhadap supremasi manusia salju Klatenburg? Atau mungkin sabotase dari dalam, oleh seniman patung salju saingan yang menggunakan taktik perang psikologis berbasis tisu? Susi bahkan sempat mengemukakan hipotesis bahwa ini adalah bentuk komunikasi pertama dari spesies alien yang sangat maju yang kebetulan memiliki obsesi aneh terhadap produk kertas higienis. Barnaby, sementara itu, yakin ini adalah serangan pribadi, mungkin dari kolektor tisu toilet saingan yang iri dengan koleksi *Silken Bamboo* edisi terbatasnya.
+
+Di hari-hari berikutnya, serangan terus berlanjut. Manusia salju berbentuk penguin raksasa dihiasi dengan *Royal Flush* dari Inggris. Replika Menara Eiffel dari salju (sebuah proyek ambisius yang secara struktural meragukan) kini menampilkan selempang *Lotus Blossom* Jepang. Kepanikan tisu toilet melanda Klatenburg. Orang-orang mulai menimbun tisu toilet biasa, takut persediaan global akan terpengaruh oleh insiden lokal ini. Pasar gelap untuk tisu toilet tiga lapis muncul di gang-gang belakang, tempat gulungan berpindah tangan dengan harga selangit dalam transaksi bisik-bisik.
+
+## Burung-Burung Berkepentingan dan Ventilasi yang Terlupakan
+
+Di tengah semua kekacauan dan perdebatan sengit tentang motif pelaku (apakah mereka peduli lingkungan, mengingat penggunaan *Silken Bamboo* yang ramah lingkungan?), sebuah detail kecil yang disebutkan di awal kehebohan ini—sebuah detail yang tampak tidak signifikan seperti catatan kaki dalam sejarah alam semesta—mulai muncul kembali. Klatenburg adalah rumah bagi populasi burung gagak yang luar biasa cerdas. Gagak-gagak ini dikenal karena kemampuan adaptasi mereka, kecintaan mereka pada benda-benda berkilau, dan, seperti yang akan segera terungkap, apresiasi yang aneh terhadap tekstur lembut.
+
+Juga, perlu diingat (meskipun Barnaby sendiri hampir melupakannya di tengah kepanikannya) bahwa gudang penyimpanan tisu toiletnya yang berharga memiliki satu kelemahan desain: sebuah lubang ventilasi di dekat langit-langit yang penutupnya sedikit longgar, sesuatu yang selalu Barnaby maksudkan untuk diperbaiki tetapi selalu tertunda demi mengagumi kilau holografik pada kemasan tisu toilet *Galaxy Glide* edisi khususnya.
+
+## Malam Pengintaian dan Pengungkapan Berbulu
+
+Putus asa dan hampir kehabisan varietas tisu toilet kelas atas, Barnaby, Susi, dan Walikota Gembul (yang terakhir lebih termotivasi oleh keinginan untuk mengakhiri mimpi buruk PR daripada keadilan puitis) memutuskan untuk melakukan pengintaian malam. Bersembunyi di balik tumpukan salju yang secara strategis (dan dingin) ditempatkan, mereka menunggu.
+
+Saat jam berdentang tengah malam (atau setidaknya, terdengar seperti itu dari aplikasi jam ponsel Walikota), gerakan terlihat. Bukan remaja berkerudung atau alien bertangan lembut, melainkan sekawanan gagak. Dengan kelicikan yang dipelajari dari bertahun-tahun mengamati manusia yang ceroboh, burung-burung hitam pekat itu menyelinap satu per satu melalui lubang ventilasi gudang Barnaby. Beberapa saat kemudian, mereka muncul kembali, paruh mereka dengan bangga membawa harta karun baru: gulungan-gulungan tisu toilet *Arctic Velvet* dan *Papyrus Whisper* (yang terakhir robek sedikit dalam prosesnya, membuat Barnaby meringis bahkan dalam persembunyiannya).
+
+Burung-burung itu kemudian terbang menuju patung manusia salju terdekat dan, dengan apa yang hanya bisa digambarkan sebagai bakat artistik yang tidak disengaja, mulai 'menghias' patung-patung itu. Mereka menarik lembaran-lembaran panjang, membiarkannya berkibar ditiup angin seperti spanduk surealis, atau menjejalkannya ke celah-celah seolah-olah sedang membangun sarang paling mewah dalam sejarah perburungan. Ternyata, tekstur lembut tisu toilet premium itu sangat menarik bagi mereka, mungkin sebagai bahan pelapis sarang yang superior atau hanya karena, dalam pikiran gagak yang kompleks dan tidak dapat dipahami, itu terlihat bagus di atas salju.
+
+## Penerimaan Absurd dan Warisan Higienis
+
+Kebenaran, seperti sering terjadi, lebih aneh daripada teori konspirasi mana pun. Gagak tidak bisa ditangkap, diadili, atau bahkan diberi ceramah keras tentang menghormati properti pribadi dan seni patung salju. Klatenburg dihadapkan pada pilihan: terus meratapi tisu toilet yang hilang atau menerima absurditas situasi tersebut.
+
+Mereka memilih yang terakhir. Festival Manusia Salju tahun itu secara resmi berganti nama menjadi "Festival Manusia Salju dan Instalasi Seni Tisu Toilet Kolaboratif Gagak". Barnaby, setelah periode perenungan singkat (dan perhitungan biaya tisu toilet yang hilang), menemukan sisi terang. Dia mulai memasarkan "Replika Tisu Toilet Pilihan Gagak™" dalam kotak suvenir kecil. Anehnya, itu laku keras.
+
+Klatenburg tidak pernah cukup berhasil merebut kembali gelar pembuat manusia salju terbesar, tetapi ia memperoleh ketenaran baru sebagai satu-satunya kota di dunia yang festival musim dinginnya dikurasi bersama oleh burung gagak dengan selera mahal dalam hal produk kertas. Dan Barnaby Buttercup, meskipun koleksinya sedikit menipis, belajar pelajaran berharga tentang sifat fana kepemilikan material dan apresiasi seni lintas spesies yang tak terduga. Alam semesta, tampaknya, memiliki selera humor yang sangat kering dan sedikit terobsesi dengan kebersihan.
+
+---
+**Illustration:** "A large, slightly lopsided snowman in a snowy town square at night, draped dramatically in streams of high-quality toilet paper rolls. Several intelligent-looking crows are perched on the snowman, some holding toilet paper rolls in their beaks, looking quite pleased with their artistic installation. One crow wears a tiny monocle, surveying the scene critically. In the background, a man resembling Barnaby Buttercup looks on in bewildered horror from behind a snowdrift."

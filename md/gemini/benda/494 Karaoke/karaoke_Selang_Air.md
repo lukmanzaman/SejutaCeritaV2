@@ -1,0 +1,70 @@
+# Balada Selang Penyiram Nada Sumbang
+
+Di Kota Rumbia Garing, sebuah tempat yang namanya terdengar lebih kering dari kerupuk yang dijemur tiga purnama, berdiri tegak (meski sedikit miring ke kiri) Karaoke Gegap Gempita. Tempat ini bukan sekadar ajang pelepas penat warga dengan menyanyikan lagu-lagu melankolis tentang cinta yang kandas di tikungan tajam kehidupan, tetapi juga arena pertarungan tahunan paling bergengsi: Kontes Vokal Emas Berhias Lumut. Hadiah utamanya? Bukan piala berkilauan atau cek raksasa, melainkan sebuah selang air legendaris bernama Si Gemericik, yang konon bisa menyiram apa saja hingga subur, termasuk rasa percaya diri yang layu dan diskon belanjaan di pasar kaget.
+
+## ## Prolog: Legenda Si Gemericik dan Ambisi Pak Dudung
+
+Pak Dudung Mercon, pemilik Karaoke Gegap Gempita yang selalu mengenakan peci beludru ungu dan kacamata dengan satu lensa retak, adalah penjaga setia Si Gemericik. Selang berwarna hijau lumut itu, dengan nozzle kuningan yang tampak bijaksana, bukanlah selang biasa. Menurut Pak Dudung, yang seringkali berbicara pada selang itu seolah sedang berdiskusi tentang filsafat harga cabai, Si Gemericik memiliki jiwa. "Ia bisa merasakan vibrasi nada," jelas Pak Dudung pada suatu sore kepada tiang listrik di depan rukonya, karena tidak ada orang lain yang cukup tertarik untuk mendengarkan. "Jika penyanyinya tulus, air yang keluar akan terasa seperti embun pagi di Gunung Kidul. Jika fals, airnya jadi seperti air cucian beras kemarin."
+
+Konon, Si Gemericik didapatkan kakek buyut Pak Dudung dari seorang pertapa eksentrik yang tinggal di dalam kulkas dua pintu bekas di puncak Gunung Salak. Pertapa itu menukarkan selang tersebut dengan tiga buah baterai ukuran C dan sebuah sisir kutu antik. Sejak saat itu, selang tersebut menjadi pusaka keluarga Mercon, diwariskan turun-temurun, hingga akhirnya menjadi hadiah utama kontes karaoke yang digagas Pak Dudung sendiri. Tujuannya mulia: mencari penyanyi yang "frekuensinya cocok" dengan Si Gemericik, agar potensi selang itu—yang menurut Pak Dudung mencakup kemampuan menyiram kerontang ide kreatif hingga berbuah novel bestseller—bisa terwujud sepenuhnya.
+
+Tahun ini, antusiasme warga Kota Rumbia Garing mencapai puncaknya. Si Gemericik tampak lebih berkilau dari biasanya, mungkin karena Pak Dudung baru saja memolesnya dengan campuran minyak kelapa dan ekstrak kulit jengkol semalam suntuk. Desas-desus mengatakan bahwa Si Gemericik kali ini akan memilih "jodoh"-nya secara definitif.
+
+## ## Para Ksatria Mikrofon: Mawar dan Budi
+
+Di antara puluhan pendaftar yang datang dengan harapan dan pita suara yang bergetar, dua nama menonjol bagai lampu neon di tengah sawah gelap: Mawar Mengkilap dan Budi Peluit.
+
+Mawar Mengkilap, seorang primadona lokal yang gaya busananya selalu terinspirasi dari gorden ruang tamu era 80-an, adalah langganan juara kontes menyanyi tingkat RT hingga kecamatan. Suaranya memang melengking indah, mampu memecahkan gelas (jika gelasnya sudah retak sebelumnya) dan membuat cicak di dinding berhenti berburu nyamuk sejenak. Mawar terobsesi dengan Si Gemericik. Ia percaya, selang itu adalah kunci untuk menyuburkan karirnya yang agak stagnan di level penyanyi hajatan. Setiap pagi, ia berlatih vokal sambil menyiram tanaman kaktusnya dengan semprotan parfum bekas, membayangkan itu adalah Si Gemericik. "Selang itu ditakdirkan untukku!" serunya pada cermin riasnya yang berdebu. "Akan kugunakan untuk menyiram panggung-panggung besar dunia!"
+
+Kontras dengan Mawar, Budi Peluit adalah antitesis dari gemerlap panggung. Sehari-hari ia bekerja sebagai tukang ledeng paruh waktu dan kolektor tutup botol limun langka. Budi memiliki suara bariton yang hangat dan merdu, namun hanya terdengar saat ia bernyanyi sendirian di kamar mandi atau ketika memperbaiki pipa bocor di bawah wastafel klien. Ia menderita fobia selang air akut, sebuah trauma masa kecil yang melibatkan insiden bebek karet, selang pemadam kebakaran mini, dan teriakan panik bibinya. Namun, dorongan untuk menyalurkan bakat terpendamnya, ditambah bisikan halus dari kaleng biskuit kosong tempat ia menyimpan koleksi tutup botolnya (yang kadang terasa memberinya nasihat), membuatnya nekat mendaftar. Tujuannya sederhana: membuktikan pada dirinya sendiri bahwa ia bisa menghadapi selang, meskipun selang itu konon punya perasaan. Mimpi memenangkan Si Gemericik? Itu terlalu absurd bahkan untuk Budi, yang pernah mencoba memperbaiki keran bocor dengan adonan dodol.
+
+## ## Babak Penyisihan yang Menguji Kewarasan
+
+Babak penyisihan Kontes Vokal Emas Berhias Lumut tahun ini dirancang khusus oleh Pak Dudung untuk "menguji keselarasan jiwa" peserta dengan Si Gemericik. Aturannya jauh dari normal.
+
+Sesi pertama adalah "Duet Maut dengan Perabotan". Peserta harus memilih satu perabotan acak dari gudang Pak Dudung (pilihan termasuk mesin jahit rusak, rak piring reyot, hingga patung ayam jago dari semen) dan menyanyikan lagu dangdut koplo sambil berinteraksi mesra dengan perabotan tersebut. Mawar Mengkilap tampil memukau, menyanyikan "Goyang Dompet" sambil memeluk erat sebuah tabung gas elpiji 3 kg seolah itu adalah kekasih hatinya yang hilang. Budi Peluit, dengan gugup, mendapat bagian sebuah sapu ijuk. Ia menyanyikan lagu balada sedih tentang kehilangan sambil menyandarkan kepalanya di gagang sapu, yang secara tak terduga menghasilkan momen yang cukup menyentuh, walau sedikit aneh.
+
+Sesi kedua lebih menantang: "Interpretasi Gemericik Bisu". Si Gemericik diletakkan di tengah panggung. Pak Dudung akan mengalirkan air melaluinya dengan tekanan dan pola yang berubah-ubah. Peserta harus menginterpretasikan "pesan" dari aliran air itu menjadi sebuah lagu spontan. Banyak peserta gagal total, menghasilkan suara-suara aneh atau lirik tentang tagihan listrik. Mawar, dengan percaya diri, menyanyikan lagu opera improvisasi tentang badai dan cinta segitiga berdasarkan semburan air yang tak beraturan. Juri (terdiri dari Pak Dudung, seekor kucing belang tiga yang tidur di atas amplifier, dan Bu Parmi, penjual gado-gado depan karaoke) tampak terkesan, atau mungkin hanya bingung.
+
+Giliran Budi Peluit. Saat air mulai mengalir deras dari Si Gemericik, Budi membeku. Fobianya kambuh. Keringat dingin membasahi keningnya. Namun, ketika air tiba-tiba menyemprot lembut ke arah sepatunya yang sedikit bolong, Budi merasakan sesuatu yang aneh. Bukan ketakutan, tapi... geli? Spontan, ia mulai bersenandung pelan, lagu anak-anak tentang hujan yang turun rintik-rintik. Aliran air dari Si Gemericik mendadak menjadi lebih tenang, lebih teratur, seolah ikut mengiringi nada Budi. Pak Dudung mengangguk-angguk penuh arti, sementara kucing belang tiga membuka sebelah matanya. Budi, tanpa sadar, lolos ke babak final.
+
+## ## Final Absurd: Selang, Suara, dan Sabotase Tipis
+
+Malam final Kontes Vokal Emas Berhias Lumut disambut meriah oleh warga Kota Rumbia Garing. Panggung Karaoke Gegap Gempita dihias dengan untaian lampu kelap-kelip dan balon-balon berbentuk terong. Si Gemericik diletakkan di atas tumpuan berkarpet merah, tampak agung dan sedikit basah.
+
+Tantangan final: menyanyikan lagu pilihan sambil menggunakan Si Gemericik sebagai properti panggung secara kreatif.
+
+Mawar Mengkilap tampil pertama. Dengan gaun berwarna emas menyilaukan dan senyum percaya diri, ia membawakan lagu rock balada yang menghentak. Ia mencoba mengendalikan Si Gemericik dengan gagah berani, mengayunkannya seperti laso, melilitkannya di mikrofon, bahkan mencoba menggunakannya sebagai selendang. Namun, usahanya terasa kaku dan dipaksakan. Si Gemericik tampak tidak kooperatif; air yang keluar sesekali menyemprot ke arah penonton baris depan atau malah membasahi rambut Mawar sendiri yang sudah disasak tinggi. Meski vokalnya nyaris sempurna, penampilannya terasa hampa, kurang "koneksi selang".
+
+Giliran Budi Peluit. Naik panggung dengan lutut gemetar, ia memilih lagu keroncong lawas tentang keindahan alam desa. Awalnya, ia hanya berdiri kaku di sudut panggung, melirik Si Gemericik dengan tatapan ngeri. Pak Dudung memberinya isyarat untuk mendekat. Dengan ragu, Budi menyentuh selang itu. Dingin. Basah. Ia mulai bernyanyi, suaranya sedikit bergetar.
+
+Entah bagaimana, saat Budi mencapai bagian reffrain yang syahdu, tangannya tanpa sengaja menekan nozzle Si Gemericik. Air menyemprot lembut ke atas, menciptakan tirai tipis berkilauan di bawah sorotan lampu panggung. Terkejut, Budi hampir melepaskan selang itu, tapi kemudian ia melihat pantulan cahaya di tirai air itu. Indah. Ia melanjutkan nyanyiannya, kali ini lebih lepas. Secara intuitif, ia mulai menggerakkan selang itu pelan, menciptakan pola-pola air sederhana yang menari mengikuti irama keroncong. Air itu tidak terasa mengancam lagi. Rasanya... menenangkan. Si Gemericik, untuk pertama kalinya malam itu, tampak "senang", mengalirkan air dengan tekanan yang pas, menciptakan efek visual yang magis tanpa disengaja. Penonton terdiam, terhanyut oleh kombinasi suara merdu Budi dan tarian air yang aneh tapi memesona.
+
+Tepat saat Budi akan mengakhiri lagunya, tiba-tiba lampu panggung berkedip-kedip lalu padam total. Gelap gulita. Terdengar pekikan kaget dari penonton. Di tengah kegelapan, samar-samar terlihat Mawar Mengkilap menyeringai licik di belakang panggung, tangannya baru saja menarik sebuah tuas besar bertuliskan "JANGAN DITARIK KECUALI SITUASI SANGAT DARURAT ATAU INGIN ISENG". Sabotase!
+
+## ## Momen Pencerahan (dan Penyiraman) Budi
+
+Kepanikan mulai menyebar di ruangan gelap itu. Orang-orang berbisik cemas. Suasana menjadi tegang. Budi, yang masih memegang Si Gemericik, merasakan fobianya kembali menyeruak. Gelap dan selang, kombinasi terburuk.
+
+Namun, sesuatu terjadi. Ia merasakan getaran halus dari Si Gemericik di tangannya. Bukan getaran ancaman, tapi seperti... dorongan lembut. Ia teringat kata-kata Pak Dudung tentang selang itu bisa menyiram apa saja. Apa saja? Termasuk... kegelapan? Ketakutan?
+
+Entah dapat ide dari mana, Budi mengangkat Si Gemericik tinggi-tinggi. Ia tidak tahu di mana tuas airnya, tapi ia mencoba berkonsentrasi. "Siram... siram kepanikan ini," bisiknya pelan. Ajaibnya, Si Gemericik seolah mengerti. Air mulai mengalir lagi, tapi kali ini bukan air biasa. Yang keluar adalah semburan partikel cahaya lembut berwarna kehijauan, seperti ribuan kunang-kunang cair. Partikel itu menyebar ke seluruh ruangan, menerangi wajah-wajah penonton yang terheran-heran dengan cahaya yang menenangkan. Kepanikan mereda seketika, digantikan oleh rasa takjub.
+
+Tidak berhenti di situ, Budi, yang kini merasa menyatu dengan Si Gemericik, mengarahkan semburan cahaya itu ke arah sound system yang mati. "Siram... keheningan ini," gumamnya lagi. Partikel cahaya hijau menyelimuti mikrofon dan amplifier. Terdengar bunyi *kzzzt* pelan, lalu... musik keroncong kembali mengalun lembut dari speaker, seolah tidak pernah berhenti. Lampu panggung juga perlahan menyala kembali, meski sedikit redup dari sebelumnya.
+
+Di tengah keajaiban itu, Budi menyelesaikan bait terakhir lagunya dengan suara yang mantap dan penuh perasaan. Tepuk tangan membahana memenuhi Karaoke Gegap Gempita. Mawar Mengkilap berdiri mematung di belakang panggung, mulutnya ternganga, tak percaya dengan apa yang baru saja terjadi. Rencananya gagal total oleh sesuatu yang lebih absurd dari dugaannya.
+
+## ## Juara Baru dan Kegunaan Tak Terduga Si Gemericik
+
+Tidak perlu voting juri lagi. Pak Dudung, dengan mata berkaca-kaca (entah karena terharu atau karena percikan cahaya hijau tadi), naik ke panggung. "Saudara-saudara!" serunya dengan suara bergetar. "Si Gemericik telah memilih! Penyanyi yang frekuensinya paling selaras... yang mampu memahami jiwa sebuah selang... adalah... Budi Peluit!"
+
+Budi menerima Si Gemericik dengan perasaan campur aduk antara bangga, bingung, dan sedikit khawatir bagaimana cara membawa pulang benda keramat itu naik angkot. Mawar Mengkilap mendengus kesal, lalu pergi meninggalkan tempat itu sambil bergumam akan mencari mikrofon antik bertenaga uap sebagai gantinya.
+
+Kehidupan Budi Peluit berubah setelah malam itu. Ia tidak lagi takut pada selang air. Ia tetap menjadi tukang ledeng paruh waktu, tapi kini dengan asisten yang tidak biasa. Ia tidak menggunakan Si Gemericik untuk menyiram tanaman atau mencuci motor. Sebagai gantinya, ia menemukan kegunaan lain yang lebih cocok dengan sifat absurd selang itu.
+
+Kadang, ia menggunakan Si Gemericik untuk "menyiram" rasa malasnya di pagi hari, menghasilkan semburan air dingin yang menyegarkan dan ide-ide aneh untuk sarapan (seperti roti bakar selai pete). Di lain waktu, ia mencoba "menyiram" kebuntuan ide saat memperbaiki pipa yang rumit, dan entah bagaimana solusi inovatif (melibatkan karet gelang dan tusuk gigi) muncul begitu saja. Ia bahkan pernah mencoba "menyiram" koleksi tutup botol limunnya, berharap mereka akan berkembang biak, meskipun hasilnya hanya membuat tutup botol itu sedikit lebih bersih.
+
+Pak Dudung sering mampir ke rumah Budi, bukan untuk mengecek Si Gemericik, tapi untuk meminta Budi "menyiram" naskah puisinya yang mandek atau resep gulai kambing barunya yang kurang 'nendang'. Kota Rumbia Garing pun menjadi sedikit lebih subur, bukan secara harfiah, tapi dalam hal-hal kecil yang aneh dan tak terduga, semua berkat seorang tukang ledeng pemalu dan selang air ajaib yang mengerti irama kehidupan, bahkan yang paling fals sekalipun. Karaoke Gegap Gempita tetap ramai, kini dengan legenda baru tentang bagaimana keroncong dan air bisa mengalahkan kegelapan dan sabotase murahan.
+
+---
+**Illustration:** "A slightly nervous man, Budi Peluit, stands on a dimly lit karaoke stage holding a legendary green garden hose (Si Gemericik). The hose is magically spraying gentle, glowing green particles like liquid fireflies, illuminating the astonished faces of the audience in the dark. In the background, another contestant, Mawar Mengkilap, wearing a gaudy golden dress, looks shocked and thwarted near a large, pulled electrical lever labeled 'JANGAN DITARIK'."

@@ -1,0 +1,102 @@
+# Hari Ketika Lautan Memutuskan Untuk Mendekorasi Daratan
+
+Kota Tepian Laut, sebuah kota pesisir yang biasanya hanya dikenal karena pasar ikannya yang agak terlalu amis dan festival layang-layang tahunannya yang sering dibatalkan karena anginnya terlalu sopan untuk menerbangkan apapun, mendadak menjadi pusat perhatian fenomena alam yang… lengket. Bukan invasi alien atau kemarahan dewa laut, melainkan kedatangan massal bintang laut yang memutuskan sudah saatnya daratan mendapatkan sentuhan dekorasi bahari. Di tengah kebingungan yang merebak seperti lumut di tembok lembap, Pak Wawan Santoso, seorang pensiunan petugas pos dengan dedikasi pada koleksi kaleng kerupuk antik, mencoba memahami logika di balik invasi echinodermata ini, mungkin sambil berharap menemukan kegunaan baru untuk sambal terasi kesayangannya.
+
+## Pagi yang Lengket di Kota Tepian Laut
+
+Pak Wawan Santoso memulai harinya seperti biasa: pukul lima pagi, senam ringan yang gerakannya ia tiru dari pamflet asuransi jiwa, diikuti secangkir kopi tubruk yang ampasnya cukup untuk dijadikan fondasi rumah semut. Rutinitasnya adalah benteng pertahanan terakhir melawan kekacauan dunia modern, atau setidaknya begitulah yang ia yakini. Namun, pagi itu, bentengnya mulai menunjukkan retakan—atau lebih tepatnya, mulai dihiasi.
+
+Ketika ia mengambil koran langganannya dari teras, ada sesuatu yang aneh. Bukan berita utama tentang kenaikan harga bawang atau skandal kecil di kantor kelurahan yang membuatnya mengernyit. Di halaman depan, tepat di atas foto Walikota yang sedang tersenyum lebar (senyum yang sama persis seperti di poster kampanye tiga tahun lalu), menempel dengan anggun sebuah bintang laut berwarna oranye terang. Ukurannya pas, seolah sengaja ditempatkan di sana oleh seorang penata artistik surealis.
+
+"Hm," gumam Pak Wawan, mencoba melepaskan makhluk itu. Bintang laut tersebut menempel erat, seolah koran itu adalah batu karang idamannya. "Sejak kapan loper koran punya selera dekorasi interior laut?" Ia mengangkat bahu, memutuskan ini mungkin hanya ulah iseng anak tetangga yang baru belajar biologi kelautan. Ia membawa koran itu masuk, bintang lautnya masih menempel, memberikan sentuhan tropis pada berita politik yang membosankan.
+
+Saat menyeruput kopinya, ia melirik ke luar jendela. Kucing Bu Ida, si Belang—seekor kucing kampung dengan reputasi sebagai preman tikus terkemuka di kompleks perumahan—tampak berjalan gontai. Yang tidak biasa adalah aksesori baru di punggungnya: sebuah bintang laut kecil berwarna ungu. Si Belang tampak tidak terganggu, malah sesekali menjilat bintang laut itu seolah sedang membersihkan bulunya sendiri.
+
+"Ini sudah mulai tidak lucu," pikir Pak Wawan. Ia membuka koran dengan hati-hati, menghindari area bintang laut. Berita tentang fenomena aneh ini belum ada. Tentu saja, pikirnya sinis, media lebih tertarik pada gosip artis yang mengadopsi kura-kura langka daripada invasi invertebrata simetri radial. Ia memutuskan untuk mengabaikannya. Mungkin hanya kebetulan. Mungkin bintang laut sedang musim kawin dan sedikit tersesat. Mungkin laut sedang bosan dan iseng melempar dekorasinya ke darat. Logika absurd mulai merayap masuk ke benaknya, mencoba menenangkan ketidaknyamanan yang mulai terasa lengket seperti bintang laut di korannya.
+
+## Epidemi Echinodermata yang Membingungkan
+
+Dalam beberapa hari, fenomena bintang laut menempel ini bukan lagi sekadar keisengan atau kebetulan. Mereka ada di mana-mana. Di gagang pintu kantor pos tempat Pak Wawan dulu bekerja. Di rambu lalu lintas (membuat lampu merah tampak lebih ceria). Di topi Pak Satpam kompleks yang kini terlihat seperti hiasan kepala suku pesisir. Bahkan, ada laporan tentang sebuah bintang laut yang berhasil menempel di layar ponsel seorang remaja yang sedang asyik bermain gim "Pertarungan Bintang," menciptakan ironi kosmik skala kecil.
+
+Yang aneh, tidak ada kepanikan massal. Tidak ada teriakan horor seperti di film-film murahan tentang serangan monster laut. Penyebabnya adalah efek samping dari fenomena ini. Orang-orang yang 'dihiasi' bintang laut—atau yang rumahnya, mobilnya, atau hewan peliharaannya ditempeli—mulai menunjukkan perubahan perilaku. Mereka menjadi luar biasa tenang, damai, dan memiliki minat mendadak pada biologi kelautan.
+
+Bu Ida, misalnya. Dulu terkenal sebagai ratu gosip kompleks dengan volume suara yang bisa menyaingi klakson truk tronton, kini lebih sering terlihat duduk di terasnya sambil tersenyum lembut, membelai si Belang dan bintang laut di punggungnya, sambil bergumam tentang sistem vaskular air pada Asteroidea. Ketika Pak Wawan mencoba bertanya apakah ia baik-baik saja, Bu Ida hanya menjawab dengan tatapan mata berkilau, "Lihat, Pak Wawan, simetri radialnya sungguh menenangkan jiwa, bukan? Lima lengan ini melambangkan keseimbangan alam semesta dalam skala mikro."
+
+Pemerintah daerah, setelah rapat darurat selama tiga hari yang kabarnya lebih banyak diisi dengan perdebatan tentang jenis camilan rapat yang paling representatif, akhirnya mengeluarkan pengumuman resmi. Melalui siaran televisi lokal "Kabar Pesisir" (yang logonya kini juga ditempeli bintang laut kecil), seorang pejabat berwajah lelah membacakan pernyataan yang intinya meminta masyarakat untuk "tetap tenang dan menganggap bintang laut sebagai bagian dari estetika baru tata ruang kota." Istilah ilmiah *Asteroidea adhesiva* mulai dilempar ke publik, seolah memberi nama bisa mengurangi keanehannya. Tidak ada solusi yang ditawarkan, hanya saran untuk tidak mencoba melepaskan bintang laut secara paksa karena bisa "merusak properti dan mungkin perasaan bintang laut tersebut."
+
+Pak Wawan mendengus. Estetika baru? Ini bukan renovasi, ini invasi pasif-agresif oleh makhluk laut tak bertulang belakang! Kegelisahannya tumbuh. Dunia di sekitarnya perlahan menjadi akuarium raksasa yang kering, dan ia tampaknya satu-satunya yang masih merasa aneh dengan situasi ini. Atau mungkin, ia hanya belum cukup 'tenang' seperti Bu Ida. Pikiran itu membuatnya merinding.
+
+## Pak Wawan dan Teori Konspirasi Kaleng Kerupuk
+
+Di tengah ketenangan yang meresahkan dan invasi bintang laut yang semakin meluas, Pak Wawan mundur ke benteng terakhirnya: rumahnya, dan lebih spesifik lagi, koleksi kaleng kerupuk antiknya. Kaleng-kaleng bermotif bunga, ayam jago, hingga pemandangan desa tempo doeloe itu berjejer rapi di rak khusus, masing-masing mengkilap karena rajin ia lap setiap Sabtu pagi.
+
+Suatu sore, saat sedang mengagumi kaleng kerupuk udang favoritnya (produksi tahun 1978, dengan gambar udang yang tersenyum optimistis), ia melihat seekor bintang laut kecil merayap pelan di dinding luar jendela, mendekati rumahnya. Namun, anehnya, ketika bintang laut itu berada sekitar satu meter dari jendela—tepat di depan rak kaleng kerupuk—ia berhenti, ragu-ragu, lalu berbalik arah dan merayap pergi.
+
+Sebuah ide gila—atau mungkin brilian—terlintas di benak Pak Wawan. Mungkinkah? Mungkinkah kaleng-kaleng kerupuk ini memiliki semacam properti penolak bintang laut? Mungkin logamnya? Mungkin cat vintagenya? Atau mungkin… sisa-sisa aroma kerupuk udang samar yang telah meresap selama puluhan tahun?
+
+Teori ini mungkin terdengar tidak masuk akal bagi orang lain, tapi di dunia yang kini dihiasi bintang laut di setiap sudut, logika konvensional tampaknya sudah mengambil cuti panjang. Pak Wawan memutuskan untuk melakukan eksperimen. Ia mengambil salah satu kaleng kerupuknya yang paling mengkilap (motif nona Belanda minum teh) dan meletakkannya di teras depan, tepat di jalur yang sering dilalui bintang laut mini yang entah bagaimana berhasil memanjat pagar.
+
+Ia mengamati dari balik tirai jendela dengan napas tertahan, merasa seperti ilmuwan besar yang sedang menguji hipotesis revolusioner. Seekor bintang laut berwarna biru pucat merayap mendekat. Ketika mencapai jarak sekitar setengah meter dari kaleng itu, ia berhenti. Bintang laut itu tampak 'berpikir' (jika makhluk tanpa otak bisa berpikir), lalu perlahan berbelok, memilih jalur lain yang menjauhi kaleng kerupuk itu.
+
+"Eureka!" bisik Pak Wawan, meskipun ia tidak sepenuhnya yakin apa arti kata itu. Ia berhasil! Kaleng kerupuk antiknya adalah perisai melawan invasi lengket ini! Ia mulai merasa superior terhadap tetangganya yang pasrah dihiasi bintang laut. Sementara mereka tenggelam dalam ketenangan palsu biologi kelautan, ia memiliki teknologi pertahanan berbasis nostalgia dan kerenyahan masa lalu. Obsesinya pada kaleng-kaleng ini kini terasa seperti takdir, bukan sekadar hobi pensiunan yang kesepian. Ia mulai merencanakan strategi pertahanan: menempatkan kaleng-kaleng di setiap jendela, pintu, bahkan mungkin menggantung beberapa di atap. Kota Tepian Laut mungkin akan dipenuhi bintang laut, tapi rumah Pak Wawan akan menjadi zona bebas echinodermata yang berkilauan!
+
+## Ekspansi Lengket dan Pencarian Sambal Sempurna
+
+Strategi pertahanan kaleng kerupuk Pak Wawan memberikan hasil yang… parsial. Bintang laut memang tampak enggan mendekati area yang dijaga ketat oleh kaleng-kaleng mengkilap itu, menciptakan semacam zona demiliterisasi selebar satu meter di sekeliling rumahnya. Namun, di luar zona aman pribadinya, Kota Tepian Laut terus bertransformasi menjadi galeri seni bahari yang surealis.
+
+Bintang laut kini menempel di bus kota (membuatnya terlihat seperti terumbu karang berjalan), di patung pahlawan lokal (memberinya mahkota dan janggut dari bintang laut), bahkan di kabel listrik (untungnya tidak menyebabkan korsleting, hanya menambah beban estetika). Kehidupan kota melambat drastis. Rapat-rapat dibatalkan karena pesertanya terlalu asyik mengamati pola bintang laut di langit-langit ruang rapat. Lalu lintas macet bukan karena volume kendaraan, tapi karena pengemudi tiba-tiba berhenti untuk mengagumi bintang laut yang menempel di dashboard mobil di depannya.
+
+Pak Wawan mulai ragu dengan teori kaleng kerupuknya. Mungkin itu hanya kebetulan? Mungkin bintang laut hanya tidak suka permukaan yang terlalu mengkilap? Atau mungkin ada penjelasan lain yang lebih… berbau?
+
+Pikiran itu membawanya pada kenangan masa kecil. Neneknya, seorang juru masak legendaris di kampungnya (setidaknya menurut Pak Wawan), pernah membuat sambal terasi yang aromanya begitu kuat hingga bisa mengusir lalat dari jarak sepuluh meter dan membuat kucing tetangga bersin selama tiga hari. Sambal itu, pikir Pak Wawan dengan lompatan logika yang semakin absurd, mungkin memiliki kekuatan yang sama terhadap bintang laut!
+
+Ia teringat cerita neneknya tentang resep rahasia sambal terasi itu, yang konon ditulis di secarik kertas lusuh dan disembunyikan di suatu tempat yang aman. Jika kaleng kerupuk hanya bersifat defensif, mungkin sambal terasi super pedas dan beraroma tajam ini adalah senjata ofensif yang dibutuhkan! Sebuah MacGuffin kuliner untuk menyelamatkan kota dari ketenangan yang lengket.
+
+Maka, dimulailah misi baru Pak Wawan: mencari resep sambal terasi legendaris neneknya. Ia harus keluar dari zona nyaman kaleng kerupuknya dan menjelajahi kota yang kini lebih mirip pameran invertebrata daripada pusat urban. Berbekal tekad baja, sebotol air minum, dan sebuah kaleng kerupuk kecil untuk pertahanan darurat, Pak Wawan melangkah keluar menuju dunia yang telah didekorasi ulang oleh laut. Perjalanannya akan membawanya melewati jalanan yang dipenuhi warga yang tersenyum damai sambil menunjuk bintang laut, menuju tempat-tempat yang mungkin menyimpan kunci keselamatan kota: warung-warung tua, pasar tradisional, dan mungkin… pabrik terasi tua di pinggir kota tempat neneknya pernah bekerja paruh waktu.
+
+## Pertemuan dengan Kelompok 'Pecinta Radial'
+
+Perjalanan Pak Wawan mencari resep sambal nenek membawanya ke alun-alun kota, yang kini telah berubah nama secara tidak resmi menjadi 'Taman Simetri Bintang'. Di tengah taman, di antara bangku-bangku yang dihiasi bintang laut aneka warna dan ukuran, sekelompok orang berkumpul. Mereka tidak tampak panik atau bingung. Sebaliknya, mereka bergerak dengan gerakan-gerakan aneh yang lambat dan mengalir, seolah meniru gerakan tentakel atau lengan bintang laut.
+
+Pemimpin kelompok itu adalah seorang pria paruh baya dengan rambut gondrong diikat ke belakang, mengenakan kaus bergambar sketsa anatomi bintang laut. Ia memperkenalkan dirinya sebagai Profesor Aristo Marinus, mantan dosen biologi kelautan yang kini mendedikasikan hidupnya untuk "memahami dan merayakan kehadiran *Asteroidea adhesiva* sebagai utusan kosmik dari kedalaman."
+
+Profesor Aristo berkomunikasi terutama melalui apa yang ia sebut "Tarian Interpretatif Echinodermata." Ketika Pak Wawan bertanya tentang resep sambal, Profesor Aristo merespons dengan serangkaian gerakan memutar lengan dan membungkuk dalam, yang menurut salah satu pengikutnya (seorang wanita muda dengan bintang laut kecil menempel di pipinya seperti tahi lalat mode baru) berarti: "Aroma tajam mengganggu vibrasi harmonis simetri radial. Peluklah ketenangan adhesif, jangan melawannya dengan bumbu dapur."
+
+Kelompok 'Pecinta Radial' ini, begitu mereka menamakan diri, mencoba meyakinkan Pak Wawan untuk bergabung. Mereka berbicara tentang keindahan struktur bintang laut, ketenangan yang didapat dari pengamatan pasif, dan bagaimana fenomena ini adalah evolusi kesadaran manusia menuju bentuk yang lebih damai dan kurang berisik. "Lihatlah," kata wanita muda itu sambil menunjuk bintang laut di pipinya, "dia tidak meminta apa-apa, hanya menempel dan menjadi bagian dari keindahan. Tidakkah itu filosofi hidup yang mendalam?"
+
+Pak Wawan merasa semakin terasing. Di satu sisi, ada ketenangan aneh yang ditawarkan oleh bintang laut dan para pengikutnya. Di sisi lain, ada instingnya yang memberontak, yang mendambakan aroma tajam sambal terasi dan dunia di mana benda-benda tidak menempel begitu saja tanpa izin. Ia menolak tawaran bergabung dengan sopan (meskipun sulit menolak tarian interpretatif), menggenggam kaleng kerupuknya lebih erat, dan melanjutkan pencariannya. Pertemuan ini hanya memperkuat keyakinannya: sesuatu harus dilakukan, dan mungkin jawabannya memang terletak pada resep sambal yang hilang itu. Ia harus menemukan pabrik terasi tua itu.
+
+## Klimaks di Pabrik Terasi Tua (yang Ditinggalkan)
+
+Setelah bertanya ke sana-sini (yang seringkali dijawab dengan gumaman tentang jenis-jenis terumbu karang atau gerakan tarian pelan), Pak Wawan akhirnya menemukan lokasi pabrik terasi tua di pinggiran kota. Bangunannya tampak reyot dan ditinggalkan, dindingnya dipenuhi coretan grafiti dan, tentu saja, lapisan bintang laut yang tebal dan berwarna-warni, seolah pabrik itu sendiri telah menjadi terumbu karang buatan.
+
+Udara di sekitar pabrik memang beraroma terasi yang samar dan basi, tapi anehnya, bintang laut tampak tidak terganggu. Mereka menempel di dinding, jendela pecah, bahkan di cerobong asap yang sudah berkarat, membentuk mozaik hidup yang aneh. Teori aroma Pak Wawan mulai goyah.
+
+Dengan hati-hati, ia masuk melalui pintu yang sudah tidak berengsel. Di dalam, suasananya gelap dan lembap. Mesin-mesin tua berkarat teronggok seperti kerangka hewan purba. Dan di mana-mana, ada bintang laut. Mereka menempel di tuas kontrol, di ban berjalan yang macet, di langit-langit yang rapuh, beberapa bahkan menggantung seperti lampu disko biologis yang aneh.
+
+Pak Wawan mencari-cari petunjuk resep neneknya. Mungkin di kantor administrasi? Ia menuju sebuah ruangan kecil di sudut pabrik. Pintu kantor itu macet, tapi setelah sedikit dorongan bahu, ia berhasil membukanya. Di dalam, sebuah lemari arsip tua dari logam berdiri di sudut, tampak kontras dengan sekitarnya yang penuh bahan organik laut. Dan di permukaan lemari arsip itu, menempel sebuah bintang laut oranye yang sangat besar dan indah, hampir menutupi seluruh pintu laci atas yang berlabel "RESEP & FORMULA (Sangat Rahasia!!!)".
+
+"Aha!" pikir Pak Wawan. Inikah dia? Tapi bagaimana cara membukanya tanpa mengganggu si bintang laut raksasa? Ia teringat kaleng kerupuk di sakunya. Dengan ragu, ia mengeluarkannya. Kaleng itu mengkilap tertimpa cahaya remang dari jendela pecah.
+
+Saat ia mendekatkan kaleng kerupuk itu ke lemari arsip, sesuatu yang tak terduga terjadi. Bintang laut oranye raksasa itu tidak mundur atau menghindar. Sebaliknya, salah satu lengannya bergerak perlahan… menuju kaleng kerupuk itu! Ia tampak tertarik pada kilauannya.
+
+Pak Wawan tertegun. Jadi bukan aroma? Bukan logamnya? Tapi kilauannya? Bintang laut ini seperti sekumpulan burung gagak laut yang tertarik pada benda berkilauan! Ia teringat bagaimana bintang laut menghindari area di sekitar rumahnya yang penuh kaleng mengkilap. Mungkin mereka tidak *ditolak*, tapi *terdistraksi* oleh kilauan itu dari jarak jauh? Atau mungkin mereka hanya tidak suka permukaan yang terlalu licin dan mengkilap untuk ditempeli?
+
+Ia mencoba membuka laci di bawah bintang laut itu. Terkunci. Resep neneknya, jika memang ada di sana, terkunci di balik penjaga bintang laut yang terpikat kilauan. Ia melihat sekeliling pabrik yang dipenuhi bintang laut. Ia menyadari sesuatu: bintang laut paling banyak menempel di permukaan yang kusam, berkarat, atau bertekstur. Dinding bata, mesin berkarat, kayu lapuk. Permukaan mengkilap seperti sisa-sisa kaca jendela atau pipa logam yang masih bagus relatif bebas bintang laut.
+
+Teori kaleng kerupuknya benar, tapi alasannya salah. Dan teori sambal terasinya mungkin sama sekali tidak relevan. Ia tidak akan menemukan senjata rahasia di sini. Yang ia temukan hanyalah konfirmasi bahwa dunia telah menjadi sedikit lebih aneh, dan obsesinya pada benda mengkilap secara kebetulan memberinya sedikit ruang pribadi dalam keanehan itu.
+
+## Koeksistensi yang Canggung
+
+Pak Wawan meninggalkan pabrik terasi tua itu dengan perasaan campur aduk. Ia tidak menemukan resep sambal legendaris itu (mungkin memang tidak pernah ada, atau hilang dimakan waktu dan kelembapan). Ia tidak menemukan cara mengusir bintang laut. Yang ia dapatkan hanyalah pemahaman baru yang absurd tentang preferensi estetika echinodermata: mereka menyukai permukaan kusam dan mungkin sedikit tertarik pada benda berkilauan dari kejauhan, seperti kolektor seni yang pemilih.
+
+Ia kembali ke rumahnya, melewati warga Kota Tepian Laut yang kini tampak sudah sepenuhnya berdamai dengan dekorasi baru mereka. Anak-anak bermain lompat tali menggunakan untaian bintang laut kecil (yang anehnya cukup kuat). Pedagang kaki lima menjajakan 'Batu Akik Bintang Laut'. Bahkan ada wacana untuk mengganti lampu hias kota dengan bintang laut berpendar alami (meskipun belum ada yang menemukan cara menyalakannya sesuai jadwal).
+
+Rumah Pak Wawan, dengan zona bebas bintang laut selebar satu meter berkat kaleng-kaleng kerupuk yang strategis ditempatkan, kini terasa seperti kedutaan besar dari era pra-bintang laut di tengah negeri echinodermata. Ia duduk di terasnya, memandangi kaleng kerupuk udang kesayangannya. Kilauannya menangkap cahaya senja.
+
+Ia tidak lagi merasa perlu melawan. Mungkin Profesor Aristo ada benarnya, dalam cara yang aneh dan menari-nari. Mungkin ini bukan 'apokalips', tapi hanya… perubahan dekorasi skala besar. Koeksistensi, bukan perang. Canggung, memang, tapi mungkin bisa dijalani.
+
+Pak Wawan mengambil lap dan mulai menggosok kaleng kerupuknya hingga semakin berkilau. Jika kilauan adalah pertahanan terbaiknya, maka ia akan menjadi pemilik rumah paling berkilauan di Kota Tepian Laut. Ia bahkan mulai berpikir untuk menata kaleng-kaleng itu dengan pola tertentu, menciptakan semacam seni instalasi anti-adhesi. Di dunia yang dipenuhi bintang laut menempel, obsesi lamanya pada kaleng kerupuk antik kini bukan lagi sekadar hobi, tapi cara bertahan hidup yang elegan dan sedikit nyentrik. Kota Tepian Laut mungkin tidak akan pernah sama lagi, tapi setidaknya, Pak Wawan Santoso punya koleksi kaleng kerupuk terbersih dan paling efektif se-kota. Dan itu, dalam logika absurd dunia barunya, sudah cukup.
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Wawan, wearing a batik shirt and peci hat, stands confused inside a dilapidated shrimp paste factory. Strange, colorful starfish of various sizes are artistically stuck to the crumbling walls, machinery, and even dangle from the ceiling like disco balls. One particularly large, orange starfish is adhered to an old metal filing cabinet labeled 'RESEP RAHASIA!!!'. Pak Wawan holds up a shiny, vintage biscuit tin defensively, its surface gleaming in the dim light, catching the attention of the large starfish."

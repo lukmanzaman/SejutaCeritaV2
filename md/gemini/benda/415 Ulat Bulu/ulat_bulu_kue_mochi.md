@@ -1,0 +1,42 @@
+# Bencana Berbulu Di Lembah Kenyal
+
+## Musim Semi yang Aneh di Kota Paling Lengket Sedunia
+
+Lembah Kenyal bukanlah tempat yang akan Anda temukan di peta wisata biasa. Kecuali, tentu saja, peta wisata tersebut secara spesifik didedikasikan untuk hal-hal yang kenyal, lengket, dan dilapisi tepung beras. Kota ini hidup dan bernapas untuk satu hal: mochi. Festival Mochi Tahunan mereka legendaris, setidaknya di kalangan tiga jalan utama yang membentuk kota tersebut. Dan tahun ini, festival itu terancam oleh sesuatu yang jauh lebih mengganggu daripada debat kusir tahunan tentang isian kacang merah versus pasta wijen hitam: ulat bulu.
+
+Bukan sembarang ulat bulu, tentu saja. Itu akan terlalu biasa untuk Lembah Kenyal. Ulat bulu ini, yang muncul entah dari mana seperti kerabat jauh yang tak diundang di pesta pernikahan, memiliki penampilan yang sangat meresahkan. Mereka berwarna hijau pucat, dengan tekstur yang mencurigakan mirip adonan mochi yang belum matang, dan bulu-bulu mereka tampak berkilauan samar seolah dilapisi debu gula halus. Bagi Barnaby Putterman, pegawai arsip kota tingkat rendah yang hidupnya berputar di antara dua kutub ekstrem – fobia akut terhadap segala jenis larva berbulu dan kecintaan fanatik pada mochi matcha – ini adalah skenario mimpi buruk yang paling spesifik.
+
+"Mereka... mereka mengincar mochi!" bisik Barnaby dengan panik kepada siapa saja yang cukup malang untuk berada dalam radius dengarnya, yang biasanya adalah pot kaktus kesayangannya, Reginald. "Aku melihatnya sendiri! Salah satunya merayap ke arah etalase Toko Mochi Makmur seolah hendak melakukan transaksi ilegal!" Tentu saja, sebagai narator kisah ini (posisi yang ia dapatkan karena tidak ada orang lain yang cukup peduli untuk mencatat kejadian), perspektif Barnaby mungkin sedikit... bias. Ketakutannya pada ulat sering kali membuatnya melihat niat jahat pada makhluk yang sebagian besar waktunya dihabiskan untuk mengunyah daun dan, yah, menjadi ulat.
+
+## Teori, Kepanikan, dan Solusi Sirup Maple
+
+Invasi ulat bulu mochi-esque (sebutan tidak resmi yang dipopulerkan oleh Barnaby sendiri) meningkat dengan kecepatan yang mengkhawatirkan. Mereka tidak hanya berkeliaran di trotoar dengan gaya merayap yang santai namun mengganggu, tetapi juga mulai terlihat di tempat-tempat yang benar-benar tidak pantas: di atas tumpukan formulir pajak di kantor walikota, di dalam teko teh di kedai lokal, dan – puncak kengerian bagi Barnaby – satu ditemukan tertidur pulas di atas mochi *daifuku* stroberi terakhir di toko roti favoritnya.
+
+Walikota Reginald Fluffbottom, seorang pria yang mengukur keberhasilan pemerintahannya berdasarkan jumlah senyum turis per meter persegi selama festival, segera mengadakan rapat darurat. Solusinya? Brilian, dalam pandangannya sendiri. "Kita akan semprot mereka!" umumkannya dengan penuh semangat. "Dengan apa?" tanya seorang anggota dewan kota yang tampak lelah. "Dengan... sirup maple! Mereka pasti tidak suka lengket!"
+
+Sementara para petugas kebersihan kota dengan enggan mencoba memerangi invasi berbulu dengan penyemprot taman berisi pemanis sarapan, Dr. Penelope Pincushion, ahli entomologi residen Lembah Kenyal (posisi yang ia ciptakan sendiri), menawarkan teori alternatif. "Ini jelas fenomena resonansi bio-akustik," jelasnya pada konferensi pers dadakan, menggunakan *pointer* untuk menunjuk diagram rumit yang tampak seperti instruksi perakitan furnitur Swedia yang sangat salah. "Frekuensi rendah yang dihasilkan oleh proses penggilingan tepung beras ketan tradisional, terutama varietas *Oryza sativa glutinosa* sub-spesies 'Kenyal Abadi' yang hanya tumbuh di lembah ini, kemungkinan besar menarik feromon ulat spesies *Lepidoptera masticabilis* ini. Mereka tidak ingin *memakan* mochi, Walikota, mereka ingin... berkencan dengannya, secara metaforis."
+
+Walikota Fluffbottom hanya berkedip. "Jadi... sirup maple tidak akan berhasil?"
+
+## Mochi Sebagai Senjata Tak Sengaja
+
+Di tengah kekacauan sirup maple dan jargon ilmiah, Barnaby Putterman melakukan penemuan yang tidak disengaja. Dalam upaya putus asa untuk melindungi persediaan mochi pribadinya (yang ia simpan di lemari arsip berpendingin khusus), ia menyadari sesuatu yang aneh. Ulat bulu tampaknya menghindari satu jenis mochi secara khusus: mochi *yomogi*, yang dibuat dengan daun mugwort. Setiap kali seekor ulat mochi-esque mendekati mochi hijau tua beraroma herbal itu, ia akan bergidik (sejauh ulat bisa bergidik) dan berbalik arah.
+
+"Reginald," katanya pada kaktusnya, "apa kau lihat itu? Mereka tidak suka *yomogi*! Mungkin... mungkin mereka punya selera yang buruk?" Ini adalah detail kecil, nyaris tak terlihat di tengah kepanikan umum, detail yang telah ada di depan mata semua orang – *yomogi* adalah satu-satunya mochi yang tidak menggunakan tepung beras ketan 'Kenyal Abadi' yang sama dengan yang lain, melainkan varietas lain yang digiling dengan metode berbeda oleh Geng Nenek Pembuat Mochi yang legendaris dan sedikit menakutkan.
+
+Geng Nenek ini, dipimpin oleh Nenek Kembang yang tangguh (yang konon bisa menguleni adonan mochi sambil memecahkan kode enkripsi), adalah penjaga resep mochi keramat kota. Mereka menyimpan tepung 'Kenyal Abadi' mereka di gudang tua di pinggir kota, dekat sekali dengan kebun tempat ulat pertama kali terlihat berkerumun. Teori Dr. Pincushion tentang resonansi frekuensi rendah dan feromon tepung tiba-tiba tidak terdengar begitu gila lagi, meskipun Barnaby masih yakin ulat-ulat itu pada dasarnya jahat dan mungkin berkomplot untuk mencuri resep rahasia.
+
+Fokus semua orang selama ini adalah pada ulatnya, pada ketidaknyamanan yang ditimbulkannya, pada potensi bencana festival. Mereka dialihkan perhatiannya oleh bulu-bulu halus dan gerakan merayap yang menjijikkan (*misdirection* klasik, bahkan jika tidak disengaja). Padahal, kunci masalahnya bukanlah ulat itu sendiri, melainkan obsesi kota terhadap satu jenis tepung beras ketan spesifik yang, karena kebetulan kosmik yang aneh, bertindak sebagai suar pemikat bagi spesies ulat yang sangat khusus.
+
+## Resolusi yang Lengket dan Sedikit Mengecewakan
+
+Menyampaikan penemuan ini kepada Walikota dan Dr. Pincushion ternyata lebih sulit dari yang dibayangkan. Walikota masih terpaku pada ide sirup maple (ia bahkan menyarankan varian rasa *blueberry*), sementara Dr. Pincushion sudah tenggelam dalam merancang "alat penangkal sonik berbasis mugwort". Namun, setelah Geng Nenek Pembuat Mochi (yang lebih mempercayai pengamatan langsung daripada teori rumit atau solusi manis) mengkonfirmasi bahwa stok tepung 'Kenyal Abadi' mereka memang menarik perhatian ulat, sebuah rencana akhirnya terbentuk.
+
+Bukan rencana heroik membasmi ulat dengan api atau teknologi canggih. Rencananya jauh lebih... Lembah Kenyal. Geng Nenek, setelah perdebatan sengit tentang tradisi dan kepraktisan, setuju untuk sementara waktu memindahkan stok tepung keramat mereka ke gudang bawah tanah balai kota yang kedap suara.
+
+Hasilnya? Hampir antiklimaks. Keesokan paginya, ulat-ulat bulu mochi-esque itu lenyap. Pergi begitu saja. Tidak ada pertempuran epik, tidak ada ledakan, hanya keheningan yang sedikit lengket. Mereka rupanya mengikuti sumber aroma tepung kesayangan mereka, dan ketika aroma itu menghilang, mereka kehilangan minat pada Lembah Kenyal dan melanjutkan perjalanan, mungkin untuk mencari lembah lain dengan tepung beras ketan yang beresonansi tepat.
+
+Festival Mochi Tahunan tetap diadakan, hanya sedikit tertunda dan dengan tambahan atraksi baru: "Zona Bebas Ulat Bergaransi Sirup Maple" (ide Walikota yang ditolak mentah-mentah, tapi plakatnya sudah terlanjur dicetak). Barnaby Putterman secara tidak sengaja dielu-elukan sebagai pahlawan, meskipun ia lebih senang dengan hadiah voucher mochi gratis seumur hidup dari Toko Mochi Makmur. Dr. Pincushion menerbitkan makalahnya, yang segera dilupakan. Dan Lembah Kenyal? Dalam beberapa hari, mereka kembali ke rutinitas normal, memperdebatkan isian mochi terbaik, seolah invasi ulat bulu kenyal hanyalah mimpi demam kolektif yang aneh. Karena pada akhirnya, di Lembah Kenyal, tidak ada masalah yang tidak bisa (atau setidaknya, coba) diselesaikan dengan mochi.
+
+---
+**Illustration:** "A terrified man in a librarian's vest (Barnaby Putterman) peeking out from behind a ridiculously large green matcha mochi, eyes wide with fear, as several chubby, pale green caterpillars that vaguely resemble mochi dough crawl nonchalantly past on the floor. The background is a slightly chaotic town square decorated for a festival, with spilled maple syrup visible on the pavement."

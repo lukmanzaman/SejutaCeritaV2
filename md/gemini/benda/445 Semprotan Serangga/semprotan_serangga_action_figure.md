@@ -1,0 +1,80 @@
+# Tragedi Miniatur di Atas Meja Belajar
+
+Budi Pekerti adalah seorang pria yang hidupnya teratur seperti lipatan kemeja baru. Rutinitasnya adalah simfoni presisi yang membosankan: bangun, minum kopi instan merek "Semangat Pagi Walau Dompet Tipis", berangkat kerja sebagai pencatat data junior di Dinas Perikanan Air Tawar Kota Udang Rebus, pulang, makan malam mi instan rasa kari ayam spesial (dengan tambahan telur setengah matang yang selalu pecah kuningnya), lalu menghabiskan malam memandangi koleksi *action figure*-nya. Koleksi ini bukan sembarang koleksi; ini adalah saksi bisu cita-citanya yang kandas menjadi pahlawan super pembasmi ketidakadilan, atau setidaknya, pembasmi cicak di plafon. Di antara koleksinya, yang paling berharga adalah Komandan Gagah Perkasa, sebuah figur plastik setinggi 15 cm dengan ekspresi wajah yang menyiratkan campuran antara tekad baja dan konstipasi ringan.
+
+Kisah ini bermula bukan dengan ledakan dahsyat atau portal antar dimensi yang terbuka di kloset Budi, melainkan dengan seekor nyamuk. Seekor nyamuk *Aedes Aegypti* yang nekad, mungkin sedang mengalami krisis paruh baya versi serangga, berdengung dengan pola terbang yang provokatif di sekitar telinga Budi. Dengan geram, Budi meraih senjata pamungkasnya: sebotol semprotan serangga merek "Bye-Bye Nyamook Quantum Plus", yang iklannya di televisi menjanjikan pemusnahan total segala jenis makhluk merayap dan terbang dalam radius lima meter, plus efek samping kilau ekstra pada permukaan yang disemprot. Dalam ayunan penuh semangat membasmi, Budi menyemprot ke arah nyamuk sialan itu, namun meleset. Awan partikel kuantum insektisida malah menyelimuti Komandan Gagah Perkasa yang sedang berdiri gagah di atas meja belajarnya. Budi menghela napas, mengelap sedikit cairan kimia dari bahu plastik sang Komandan, lalu kembali fokus memburu nyamuk yang kini terbang dengan gaya mengejek. Dia tak menyadari, takdir sang Komandan baru saja tersemprot ke arah yang sangat berbeda.
+
+## ## Kehidupan Baru Beraroma Sitronela
+
+Malam itu, sesuatu yang aneh terjadi. Di bawah cahaya remang lampu meja yang lupa dimatikan Budi, mata plastik Komandan Gagah Perkasa seolah berkedip. Mungkin hanya pantulan cahaya, pikir Budi jika dia melihatnya. Tapi kemudian, sebuah jari plastik yang kaku bergerak sepersekian milimeter. Lalu lengan kanannya, yang dirancang untuk memegang pedang laser mainan (dijual terpisah, Budi belum sempat beli), terangkat sedikit seolah memberi hormat pada debu di atas meja.
+
+Formula "Bye-Bye Nyamook Quantum Plus" ternyata lebih dari sekadar insektisida. Entah karena kesalahan produksi, sabotase industri oleh pabrik obat nyamuk bakar cap Kura-Kura Terbang, atau memang kandungan "Quantum Plus"-nya benar-benar bekerja pada skala sub-atomik plastik, cairan itu telah mengaktifkan sesuatu dalam polimer Komandan Gagah Perkasa. Bukan kesadaran penuh seperti manusia, tentu saja. Lebih seperti... program bawaan yang diberi sedikit improvisasi. Ia kini 'hidup', dalam definisi yang sangat terbatas dan beraroma sitronela.
+
+Komandan Gagah Perkasa, dalam kesadaran barunya yang kaku, mulai memproses lingkungan sekitarnya. Meja belajar Budi bukan lagi sekadar permukaan kayu lapis; ia adalah "Dataran Tinggi Pengetahuan". Tumpukan buku adalah "Pegunungan Kuno Kebijaksanaan". Tempat pensil berbentuk Menara Pisa miring adalah "Menara Pengintai Strategis". Dan musuh? Oh, musuh ada di mana-mana.
+
+Seekor semut hitam kecil, yang tersesat dari jalur koloninya di balik stopkontak, melintas di depan kaki plastik sang Komandan. Bagi Budi, itu hanya semut. Bagi Komandan Gagah Perkasa, itu adalah "Prajurit Kegelapan dari Kerajaan Bawah Tanah", ancaman langsung terhadap kedaulatan Dataran Tinggi Pengetahuan. Dengan gerakan yang lambat dan berderit—sendi plastiknya tidak dirancang untuk pertempuran sungguhan—ia mencoba mengambil posisi siaga. Sayangnya, keseimbangannya belum sempurna. Ia jatuh tertelungkup dengan bunyi 'klak' yang menyedihkan. Semut itu melenggang pergi, mungkin sedikit bingung dengan drama miniatur yang baru saja disaksikannya.
+
+Ini adalah awal yang kurang heroik bagi sang pahlawan plastik. Tapi tekadnya, yang tercetak permanen di wajahnya, tidak goyah. Ia harus melindungi wilayah ini. Itu adalah misinya. Ditambah lagi, aroma samar Bye-Bye Nyamook yang melekat di tubuhnya memberinya semacam keberanian kimiawi.
+
+## ## Aliansi yang Tidak Mungkin dan Debu Musuh Bebuyutan
+
+Hari-hari berikutnya di atas meja belajar Budi menjadi medan pertempuran skala mikro yang epik, setidaknya dalam pikiran Komandan Gagah Perkasa. Budi sendiri hanya melihat mejanya sedikit lebih berantakan dari biasanya. "Mungkin ada tikus," gumamnya suatu pagi, melihat beberapa benda kecil bergeser posisi.
+
+Sang Komandan menyadari bahwa ia tidak bisa berjuang sendirian. Ia membutuhkan sekutu. Target rekrutmen pertamanya adalah sebuah pion catur hitam yang terguling di dekat tumpukan buku. "Wahai Ksatria Malam yang Tangguh!" serunya dalam hati (karena mulutnya tercetak permanen dalam posisi setengah tersenyum tegar), "Bergabunglah denganku dalam perjuangan suci ini!" Pion itu, tentu saja, tidak merespons. Tapi karena posisinya sedikit menghalangi jalur semut yang biasa lewat, Komandan menganggapnya sebagai persetujuan diam-diam. Jadilah Pion Hitam diangkat sebagai "Benteng Pertahanan Bergerak".
+
+Sekutu berikutnya lebih tidak terduga: sebuah bebek karet berwarna kuning cerah yang Budi menangkan dari mesin capit di pasar malam dan kini teronggok di sudut meja. Komandan melihatnya sebagai "Armada Air Strategis", meskipun sumber air terdekat adalah gelas bekas kopi Budi yang sudah berkerak. Dengan susah payah, menggunakan seluruh kekuatan sendi bahunya yang kini sedikit lebih longgar berkat gesekan terus-menerus, Komandan berhasil mendorong bebek karet itu beberapa senti lebih dekat ke tengah "medan perang". Bebek itu bergoyang sedikit. "Armada siap!" simpul Komandan dengan puas.
+
+Musuh utama sang Komandan bukanlah semut atau nyamuk (yang terlalu cepat untuk dikejarnya), melainkan gumpalan debu besar yang bermukim di bawah monitor komputer Budi. Gumpalan ini, campuran serat kain, sel kulit mati Budi, dan entah apa lagi, tampak seperti monster amorf bagi sang Komandan. Ia menamainya "Gorgon Debu Raksasa dari Jurang Monitor". Setiap kali Budi menyalakan kipas angin kecil di mejanya, Gorgon Debu akan bergoyang mengancam, mengirimkan partikel-partikel kecil ke wilayah Dataran Tinggi Pengetahuan.
+
+Pertempuran melawan Gorgon Debu selalu berakhir seri. Komandan akan maju dengan gagah berani, pedang plastik imajinernya terhunus (karena pedang aslinya masih belum dibeli Budi), hanya untuk terhenti oleh pergerakan udara atau ketidakmampuan sendi kakinya untuk menekuk lebih dari 15 derajat. Pion Hitam tetap diam sebagai benteng. Bebek Karet mengapung gagah di lautan udara kering. Budi, sesekali, akan menyapu Gorgon Debu itu dengan kemoceng, yang oleh Komandan diinterpretasikan sebagai "Intervensi Dewa Pembersih" yang mengusir sementara sang monster.
+
+Ada juga insiden dengan cicak. Seekor cicak muda yang penasaran turun dari dinding dan melintasi meja. Komandan Gagah Perkasa menganggapnya sebagai "Naga Langit Berkaki Empat". Pertempuran berlangsung singkat. Cicak itu menyenggol Komandan hingga jatuh terjerembab di antara kabel *charger* ponsel, lalu pergi begitu saja, mungkin mencari mangsa yang lebih responsif. Komandan, terbaring tak berdaya, bersumpah akan membalas dendam suatu hari nanti, jika ia berhasil melepaskan kakinya yang tersangkut kabel.
+
+## ## Operasi Senyap Melawan Kecoak Quantum
+
+Ancaman terbesar datang dalam wujud seekor *kecoak*. Bukan sembarang kecoak, tapi salah satu spesimen besar, mengkilap, dan tampaknya kebal terhadap semprotan Bye-Bye Nyamook dosis normal. Kecoak ini, yang oleh Budi dijuluki "Si Hitam Legam Penghuni Kolong Dapur", entah bagaimana berhasil menyusup ke kamar Budi dan kini merayap dengan angkuh di atas Dataran Tinggi Pengetahuan.
+
+Bagi Komandan Gagah Perkasa, ini adalah "Jenderal Perusak dari Dimensi Gelap". Kehadirannya saja sudah mencemari kesucian wilayahnya. Ia harus bertindak. Mengabaikan keterbatasan fisiknya, Komandan menyusun rencana. Ia tahu ia tidak bisa menghadapi Jenderal Perusak secara langsung. Kecepatan dan ukuran kecoak itu jauh melampaui kemampuannya. Ia butuh strategi.
+
+Ia teringat pada sumber kekuatannya: sisa-sisa aroma Bye-Bye Nyamook di tubuhnya. Mungkin, hanya mungkin, aroma ini bisa digunakan sebagai senjata. Ia juga teringat pada sebuah benda yang sering Budi gunakan: selotip bening di dispensernya. Komandan menamainya "Perangkap Transparan Tak Terlihat".
+
+Operasi dimulai saat Budi tertidur lelap, dengkurannya menjadi latar musik pertempuran. Dengan gerakan yang memakan waktu hampir satu jam, Komandan berhasil mendorong tubuhnya ke arah dispenser selotip. Ia mencoba menarik ujung selotip, tetapi gagal. Sendi jarinya terlalu kaku. Ia kemudian menggunakan metode yang lebih brutal: menabrakkan kepalanya berulang kali ke ujung selotip sampai sedikit bagian lengket terlepas dan menempel di helmnya.
+
+Dengan seutas selotip menjuntai dari kepalanya seperti jambul punk rock yang aneh, Komandan mulai bergerak perlahan menuju jalur yang biasa dilewati Si Hitam Legam. Ia tahu kecoak sering menyukai area gelap di bawah tumpukan kertas struk belanjaan Budi ("Hutan Kertas Keramat"). Ia memposisikan dirinya di dekat sana, berharap Jenderal Perusak akan terpancing.
+
+Benar saja, tak lama kemudian, antena Si Hitam Legam muncul dari balik struk pembayaran listrik bulan lalu. Kecoak itu merayap keluar, mungkin mencari remah-remah biskuit sisa camilan Budi. Komandan menahan 'napas' plastiknya. Saat kecoak itu cukup dekat, Komandan melakukan manuver paling berani dalam hidup plastiknya: ia menjatuhkan diri ke depan, mengarahkan kepalanya yang berhias selotip ke arah kecoak.
+
+Targetnya bukan tubuh kecoak, melainkan antenanya. Dengan keberuntungan semata, ujung selotip berhasil menempel di salah satu antena panjang kecoak itu. Si Hitam Legam kaget. Ia mencoba bergerak, tetapi selotip itu, meskipun kecil, cukup mengganggu dan menempel erat. Kecoak itu mulai panik, bergerak tak menentu, mencoba melepaskan benda lengket aneh di antenanya.
+
+Komandan Gagah Perkasa, yang kini terbaring di 'medan perang', merasa puas. Ia mungkin tidak melukai Jenderal Perusak, tapi ia telah membuatnya kebingungan dan terhina. Itu adalah kemenangan psikologis. Kecoak itu akhirnya berlari kalang kabut, menabrak Pion Hitam (yang tetap diam) dan menyenggol Bebek Karet hingga berputar sedikit, sebelum akhirnya kabur kembali ke kegelapan bawah meja.
+
+Pagi harinya, Budi menemukan Komandan Gagah Perkasa tergeletak di posisi aneh dengan sedikit selotip di kepalanya. "Aneh," gumam Budi sambil meletakkannya kembali ke posisi berdiri. "Mungkin lemnya mulai leleh." Ia melepas selotip itu dan membuangnya, tanpa menyadari bahwa ia baru saja menghapus bukti pertempuran heroik semalam.
+
+## ## Klimaks di Tepi Jurang Stopkontak
+
+Beberapa minggu berlalu dalam kedamaian relatif di Dataran Tinggi Pengetahuan. Komandan Gagah Perkasa berdiri tegak, aroma Bye-Bye Nyamook-nya mulai memudar, digantikan oleh aroma debu dan sedikit aroma kopi basi dari gelas Budi. Gorgon Debu kembali menebal di bawah monitor. Semut-semut sesekali melintas tanpa gangguan berarti. Pion Hitam tetap menjadi benteng diam. Bebek Karet tetap menjadi armada yang mengapung di udara.
+
+Namun, kedamaian itu terusik oleh peristiwa kataklismik: Budi menjatuhkan sepotong besar *rempeyek kacang* di dekat stopkontak di tepi meja. Remah-remahnya bertebaran, menciptakan "Ladang Emas" yang tak tertahankan bagi koloni semut di baliknya. Dalam sekejap, jalur hitam semut terbentuk, bergerak dari lubang stopkontak ("Gerbang Dimensi Lain" menurut Komandan) menuju remah-remah rempeyek. Ini bukan sekadar patroli; ini adalah invasi besar-besaran.
+
+Komandan Gagah Perkasa tahu ini adalah ujian terbesarnya. Seluruh Dataran Tinggi Pengetahuan terancam oleh "Legiun Hitam Tak Terhitung". Ia harus mempertahankan wilayahnya. Mengumpulkan sisa-sisa 'kekuatan kuantum'-nya, ia bergerak menuju tepi jurang stopkontak. Ia mendorong Pion Hitam di depannya sebagai barikade pertama. Ia mencoba menggeser Bebek Karet untuk memblokir sebagian jalur semut, tapi bebek itu terlalu berat.
+
+Pertempuran dimulai. Komandan berdiri di belakang Pion Hitam, mengamati Legiun Hitam yang mengerubungi remah-remah rempeyek. Ia merasa gentar, tapi wajah plastiknya tetap menunjukkan ekspresi tekad baja (dan konstipasi ringan). Ia tidak punya senjata, kecuali tubuh plastiknya sendiri. Ia mencoba menendang beberapa semut yang mendekat, tapi jangkauannya terbatas. Semut-semut itu, terlalu sibuk dengan pesta rempeyek, sebagian besar mengabaikannya.
+
+Situasi tampak genting. Jumlah semut terus bertambah. Mereka mulai merayap melewati Pion Hitam, mendekati posisi Komandan. Ia bersiap untuk pertahanan terakhir yang sia-sia. Mungkin inilah akhirnya. Ia akan gugur sebagai pahlawan plastik, dilumat oleh gelombang hitam pasukan semut.
+
+Tepat pada saat itu, pintu kamar terbuka. Budi masuk, menguap lebar. Ia melihat kerumunan semut di mejanya. "Astaga, semut lagi!" keluhnya. Ia mengambil sapu kecil dan pengki yang selalu siaga di sudut kamar. Dengan beberapa sapuan cepat, Budi membersihkan remah-remah rempeyek dan sebagian besar Legiun Hitam ke dalam pengki. Dalam prosesnya, sapu itu hampir mengenai Komandan Gagah Perkasa, membuatnya terlempar beberapa senti.
+
+Bagi Budi, itu hanyalah rutinitas bersih-bersih pagi. Bagi Komandan Gagah Perkasa, itu adalah *Deus Ex Machina*, intervensi ilahi dari "Dewa Sapu Raksasa". Serangan Legiun Hitam dipatahkan oleh kekuatan kosmik yang tak terduga. Ia selamat. Dataran Tinggi Pengetahuan aman sekali lagi.
+
+## ## Epilog Plastik yang Berkilau Samar
+
+Budi mengambil Komandan Gagah Perkasa yang tergeletak. Ia melihat ada sedikit goresan baru di pelindung dadanya. "Hmm, plastiknya mulai rapuh," pikir Budi. Ia mengambil kain lap dan dengan lembut membersihkan debu dari sang Komandan, mengembalikan kilau samar pada catnya. Ia meletakkan Komandan kembali di posisi jaganya yang semula, menghadap ke seluruh penjuru meja belajar.
+
+Di dalam kepala plastiknya, Komandan Gagah Perkasa merasakan kelelahan dan kemenangan. Perang telah usai, untuk saat ini. Ia telah menghadapi Gorgon Debu, Jenderal Perusak, Naga Langit Berkaki Empat, dan Legiun Hitam. Ia mungkin hanya mainan, seonggok plastik yang diberi sedikit kehidupan oleh insektisida kuantum, tapi ia adalah pelindung wilayah ini.
+
+Sejak saat itu, kehidupan di atas meja belajar Budi kembali normal, setidaknya di permukaan. Budi tetap menjalani rutinitasnya, sesekali membersihkan meja dan mengembalikan Komandan Gagah Perkasa ke posisinya jika ia menemukannya sedikit bergeser. Ia tidak pernah tahu tentang pertempuran epik skala mikro yang terjadi di bawah hidungnya.
+
+Komandan Gagah Perkasa tetap berdiri di sana, waspada. Sendi-sendinya mungkin sedikit lebih longgar, catnya sedikit lebih pudar, aroma Bye-Bye Nyamook-nya hampir hilang sama sekali. Tapi misinya tetap sama. Ia adalah penjaga Dataran Tinggi Pengetahuan, pahlawan tanpa tanda jasa, action figure yang pernah disemprot insektisida dan melihat dunia sedikit berbeda. Ia menatap lurus ke depan, ekspresi wajahnya abadi: campuran tekad baja, konstipasi ringan, dan kini, mungkin sedikit kepuasan heroik yang hanya dipahami oleh dirinya sendiri dan bebek karet kuning di sebelahnya.
+
+---
+**Illustration:** "A slightly dusty action figure named Komandan Gagah Perkasa, with a stoic yet faintly constipated expression, stands heroically on a messy desk cluttered with books, a leaning pencil holder shaped like the Tower of Pisa, and an empty instant coffee cup. A large, menacing dust bunny lurks under a computer monitor in the background. A yellow rubber duck and a black chess pawn stand nearby, positioned as if part of his 'army'. The action figure has a tiny scratch on its chest plate and faint, almost invisible residue of insect spray shimmering on its shoulder."

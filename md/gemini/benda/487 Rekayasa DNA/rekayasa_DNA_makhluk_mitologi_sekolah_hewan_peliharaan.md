@@ -1,0 +1,52 @@
+# Petunjuk Singkat Menangani Griffin Alergi Debu
+
+## Selamat Datang di Arena Kekacauan Terorganisir
+
+Akademi Pemeliharaan Peliharaan Paragon, atau AP3 sebagaimana dikenal oleh para penghuninya yang sering kali kebingungan, bukanlah sekolah hewan peliharaan biasa Anda. Tentu, brosurnya menampilkan gambar anak anjing golden retriever yang menggemaskan dan anak kucing persia yang berbulu halus, tetapi itu lebih merupakan upaya putus asa departemen pemasaran untuk terlihat normal daripada representasi akurat dari kurikulum sebenarnya. Jika Anda menggali lebih dalam—melewati lapisan pernis tebal pada meja resepsionis dan mengabaikan suara dentuman samar dari sayap barat—Anda akan menemukan bahwa AP3 mengkhususkan diri pada jenis peliharaan yang cenderung tidak akan Anda temukan di toko hewan lokal, kecuali toko hewan tersebut kebetulan terletak di persimpangan antara mitos dan anggaran penelitian yang dipertanyakan.
+
+Bangunannya sendiri merupakan mahakarya arsitektur kompromi. Sebagian tampak seperti kastil Skotlandia abad pertengahan (lengkap dengan parit yang ironisnya dihuni oleh bebek-bebek yang sangat biasa), sebagian lagi menyerupai bunker beton era Perang Dingin, dan satu sayap—yang menampung Departemen Rekayasa Genetik—secara misterius tampak bergetar dan mengeluarkan dengungan bernada rendah sepanjang waktu. Kepala Sekolah, Profesor Alistair Finch, adalah seorang pria yang tampaknya lebih mencintai formulir tiga rangkap daripada makhluk hidup mana pun. Kantornya dipenuhi lemari arsip berlabel "Prosedur Operasi Standar: Kasus Naga Cegukan" dan "Formulir Laporan Insiden: Gigitan Ringan oleh Basilisk (Non-Fatal)".
+
+Di tengah kekacauan terstruktur inilah Barnaby Button mendapati dirinya pada hari pertama. Barnaby adalah seorang pemuda dengan ambisi sederhana: belajar cara merawat hamster Sir Reginald Fluffenbottom III miliknya dengan benar. Entah bagaimana, formulir pendaftarannya telah melewati serangkaian kesalahpahaman birokratis yang epik, mengakibatkannya terdaftar bukan di "Perawatan Hewan Pengerat Dasar" tetapi di "Introduksi Penanganan Griffin Tingkat Menengah". Hal ini menjelaskan mengapa tas perlengkapannya, yang seharusnya berisi serutan kayu dan biji bunga matahari, malah diisi dengan sarung tangan kulit tebal setinggi siku, kacamata pelindung industri, dan sebuah buku panduan berjudul "Apa yang Harus Dilakukan Ketika Peliharaan Anda Mencoba Membakar Sofa".
+
+## Masalah Bulu dan Sedikit Ledakan Miniatur
+
+Fokus utama kebanggaan (dan sumber utama sakit kepala) AP3 saat ini adalah Gregorius. Gregorius adalah Griffin. Bukan Griffin biasa yang Anda baca di buku-buku dongeng tua berdebu, tetapi Griffin hasil "peningkatan genetik" dari laboratorium Dr. Quentin Quibble. Dr. Quibble adalah kepala Departemen Rekayasa Genetik, seorang pria yang keyakinannya pada metode ilmiah hanya dilampaui oleh obsesinya pada simetri sempurna dan warna bulu emas yang *tepat*. Proyek Gregorius bertujuan menciptakan Griffin dengan bulu paling berkilau dan temperamen paling jinak dalam sejarah makhluk mitologi rekayasa.
+
+Sayangnya, seperti kebanyakan proyek ambisius yang melibatkan pencampuran DNA dari spesies yang seharusnya tidak pernah bertemu dalam radius seratus mil, ada beberapa... efek samping. Gregorius, meskipun bulunya memang berkilau memukau (terutama di bawah pencahayaan neon laboratorium yang keras), telah mengembangkan masalah yang agak tidak bermartabat untuk makhluk agung: alergi debu yang parah.
+
+Ini bukan sekadar bersin biasa. Ketika Gregorius bersin—dan dia sering melakukannya, terutama di area berkarpet atau di dekat tumpukan formulir Profesor Finch yang selalu ada—itu bukan hanya semburan udara dan, yah, apa pun yang biasanya keluar saat Griffin bersin. Tidak, bersin Gregorius disertai dengan percikan api kecil yang melesat keluar dari paruhnya, cukup panas untuk meninggalkan bekas hangus kecil pada apa pun yang kurang beruntung berada di jalurnya.
+
+Ms. Periwinkle, instruktur "Etiket Naga Tingkat Lanjut" yang juga merangkap sebagai spesialis penanganan krisis makhluk besar, telah mencoba segalanya. Mulai dari menyemprotkan larutan garam hipertonik ke lubang hidung Gregorius (yang hanya menghasilkan awan uap asin dan Griffin yang sangat tersinggung) hingga memberinya diet ketat nektar bebas serbuk sari (yang tampaknya tidak berpengaruh sama sekali pada bersinnya, meskipun membuatnya sedikit lebih murung). Ms. Periwinkle, seorang wanita pragmatis yang selalu membawa semprotan pemadam api mini di ikat pinggangnya, mulai kehabisan akal.
+
+## Investigasi Setengah Hati dan Teh Hangat
+
+Barnaby, yang masih berusaha memahami mengapa jadwal kelasnya mencakup "Teori Ikatan Emosional dengan Centaur", tanpa sengaja tersandung ke dalam situasi Gregorius. Saat mencoba menemukan perpustakaan (yang ternyata tersembunyi di balik permadani bergambar pertempuran legendaris antara goblin dan mesin fotokopi), ia malah berakhir di dekat laboratorium Dr. Quibble. Pintu laboratorium sedikit terbuka, dan Barnaby, didorong oleh campuran antara rasa ingin tahu dan keinginan putus asa untuk menghindari kelas berikutnya ("Anatomi Fungsional Hydra: Menghitung Kepala dengan Benar"), mengintip ke dalam.
+
+Di dalam, Dr. Quibble sedang bergumam pada serangkaian tabung reaksi berwarna aneh. "Sedikit terlalu oranye... perlu lebih banyak kilau emas murni... mungkin sejumput gen *itu*..." gumamnya, sambil memegang pipet di atas tabung berlabel "Ekstrak Bulu Phoenix - Tingkat Murni". Di sebelahnya ada diagram rumit DNA Gregorius, dengan panah-panah kecil menunjuk ke berbagai heliks, disertai catatan seperti "Tingkatkan Keagungan sebesar 15%" dan "Potensi Efek Samping: Sedikit Mudah Terbakar?".
+
+Sementara itu, Profesor Finch sedang tenggelam dalam krisisnya sendiri. Audit tahunan tali kekang unicorn akan segera dilaksanakan, dan ia menemukan ketidaksesuaian antara jumlah tali kekang berwarna pelangi yang tercatat dalam inventaris dan jumlah yang secara fisik ada di gudang. "Ini bencana!" keluhnya kepada sekretarisnya yang tampak bosan. "Bagaimana kita bisa mempertahankan standar akreditasi jika kita tidak bisa mempertanggungjawabkan setiap tali kekang berkelip?"
+
+Rumor mulai beredar di kalangan siswa (yang sebagian besar terlalu sibuk mencoba mencegah peliharaan mereka memakan pekerjaan rumah satu sama lain untuk benar-benar peduli). Ada yang bilang akademi pesaing, Sekolah Sihir Praktis Puddleton, telah menyusup dan menyabotase Gregorius. Yang lain bersikeras itu adalah kutukan kuno yang terbangun ketika petugas kebersihan tanpa sengaja memoles artefak yang salah di ruang piala. Kebenaran, seperti biasa di AP3, jauh lebih aneh dan sedikit lebih lengket.
+
+## Ketika Sains Bertemu Penghapus Papan Tulis
+
+Klimaksnya datang selama inspeksi mendadak oleh Dewan Akreditasi Makhluk Mitologi (sebuah badan yang keberadaannya sendiri merupakan subjek perdebatan filosofis yang sengit). Profesor Finch, dalam upaya untuk memamerkan "puncak pencapaian" AP3, memutuskan untuk menampilkan Gregorius di aula utama. Ini, tentu saja, adalah ide yang buruk. Aula utama baru saja dibersihkan secara menyeluruh, mengangkat awan debu mikroskopis yang tak terlihat oleh mata manusia, tetapi sangat terdeteksi oleh sistem pernapasan Gregorius yang terlalu sensitif.
+
+Saat para inspektur yang tampak penting sedang mengagumi kilau bulu Gregorius (yang memang sangat mengesankan), makhluk malang itu menarik napas dalam-dalam, dan kemudian... *HATCHIII-PFFF!*
+
+Semburan api, lebih besar dari biasanya, melesat dari paruhnya, membakar spanduk "Selamat Datang Dewan Akreditasi" dan menyebabkan salah satu inspektur menjatuhkan papan klipnya ke dalam pot tanaman pakis yang tampak gugup. Kekacauan pun terjadi. Siswa berteriak. Profesor Finch pingsan (untungnya mendarat di atas tumpukan formulir cadangan). Ms. Periwinkle dengan sigap menyemprotkan pemadam api mininya.
+
+Di tengah keributan, Barnaby, yang ingat gumaman Dr. Quibble tentang "sedikit gen *itu*" dan label "Mudah Terbakar?", tiba-tiba mendapat ilham. Dia berlari ke ruang kelas terdekat, meraih penghapus papan tulis berdebu yang terbuat dari bahan busa antistatis aneh (produk sampingan dari eksperimen AP3 lainnya yang gagal), dan kembali ke aula. Dengan keberanian yang lahir dari kepanikan murni, dia melemparkan penghapus itu tepat ke arah semburan api berikutnya dari Gregorius.
+
+Anehnya, itu berhasil. Busa antistatis tampaknya menetralisir muatan aneh dalam bersin Gregorius, mengubah semburan api menjadi kepulan asap merah muda yang tidak berbahaya dan berbau samar seperti stroberi.
+
+## Status Quo yang Goyah
+
+Gregorius tidak sembuh total, tentu saja. Tapi sebuah solusi sementara ditemukan: dia sekarang harus memakai masker debu raksasa yang dibuat khusus dari bahan penghapus papan tulis antistatis dan diberi semprotan hidung berisi larutan soda kue setiap pagi. Dia tampak sedikit konyol, tetapi setidaknya dia tidak lagi membakar perabotan.
+
+Barnaby, alih-alih mendapat masalah karena melempar alat tulis di aula utama, secara tak terduga dianugerahi "Medali Kehormatan untuk Intervensi Kebersihan Spontan". Profesor Finch, setelah sadar, segera membuat formulir baru: "Prosedur Standar Penanganan Insiden Pembakaran Minor oleh Griffin Alergi". Dr. Quibble diberi teguran ringan dan diperintahkan untuk fokus pada proyek yang kurang mudah terbakar, seperti mengembangkan kelinci percobaan yang bisa bersinar dalam gelap (tapi hanya sedikit).
+
+Kehidupan di AP3 kembali ke tingkat normalitasnya yang aneh. Barnaby masih mencoba mencari cara untuk pindah ke kelas hamster, tetapi setidaknya sekarang dia tahu apa yang harus dilakukan jika bertemu Griffin yang bersin api. Dan di suatu tempat, di sudut pikirannya, ia mulai bertanya-tanya apakah Sir Reginald Fluffenbottom III mungkin juga mendapat manfaat dari sedikit peningkatan genetik. Mungkin kumis yang lebih berkilau? Atau kemampuan untuk memecahkan kode pajak? Potensinya, seperti halnya kekacauan di AP3, tampaknya tidak terbatas.
+
+---
+**Illustration:** "A comical scene in a grand, slightly dilapidated school hall. A large, golden-feathered griffin wearing a giant, absurdly shaped anti-static foam dust mask sneezes harmless pink smoke smelling faintly of strawberries. A young, bewildered student (Barnaby) holds up a dusty blackboard eraser triumphantly. In the background, a flustered professor faints onto a pile of forms, while another teacher aims a tiny fire extinguisher, and stern-looking inspectors look on in disbelief amidst singed banners."

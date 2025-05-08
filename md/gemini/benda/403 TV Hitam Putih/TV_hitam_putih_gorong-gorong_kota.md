@@ -1,0 +1,48 @@
+# Siaran Bawah Tanah Paling Monokrom
+
+## Perihal Sebuah Tabung Kaca dan Badai yang Kurang Ajar
+
+Barnaby Plinteng bukanlah tipe orang yang mudah terkesan dengan layar datar, resolusi 4K, atau konsep absurd bernama *smart television*. Baginya, puncak teknologi visual telah tercapai sekitar tahun 1958 dengan diciptakannya Telestar Mark II miliknya, sebuah kotak kayu berpernis tebal dengan layar cembung yang menampilkan dunia dalam gradasi abu-abu yang jujur. Televisi ini, warisan dari kakek buyutnya yang menurut legenda keluarga adalah penemu sabun cuci piring aroma durian (klaim yang masih diperdebatkan sengit oleh divisi paten dan kesehatan masyarakat), adalah pusat alam semesta Barnaby.
+
+Alam semesta Barnaby, harus diakui, tidak terlalu luas. Sebagian besar terdiri dari ruang tamunya yang beraroma kapur barus samar dan jadwal siaran ulang serial detektif hitam putih yang sudah ia hafal dialognya. Namun, ketenangan monokromatik ini terusik hebat oleh sesuatu yang jauh lebih mengganggu daripada iklan deterjen modern: badai. Bukan sembarang badai, tapi badai kategori "Mengapa-Saya-Tinggal-di-Sini" yang membuat separuh kota menyerupai Venesia versi ekonomis dan separuh lainnya kehilangan koneksi internet, yang bagi sebagian orang setara dengan kiamat kecil.
+
+Anehnya, di tengah kekacauan digital itu, Telestar Mark II milik Barnaby justru hidup kembali dengan cara yang tak terduga. Setelah berdengung protes selama beberapa jam pasca-badai, layarnya menyala, bukan dengan semut kosmik yang biasa, melainkan dengan siaran baru. Siaran hitam putih, tentu saja, menampilkan pemandangan yang... tidak biasa. Terowongan melengkung yang lembap, diterangi lampu sorot sporadis, dan sesekali dilewati bayangan-bayangan ganjil. Barnaby, setelah mengucek matanya (dan membersihkan kacamata tebalnya dengan ujung taplak meja), menyimpulkan ini pasti sebuah film *arthouse* eksperimental dari Eropa Timur. Atau mungkin acara realitas baru tentang kehidupan lumut dinding.
+
+## Misteri di Saluran Lima Setengah
+
+Siaran aneh itu persisten. Barnaby menamainya "Saluran Lima Setengah," karena muncul di antara Saluran Lima (stasiun TV lokal yang sudah bangkrut) dan Saluran Enam (yang isinya hanya pola uji warna statis). Kontennya semakin membingungkan. Sosok-sosok tampak bergerak di terowongan itu. Mereka mengenakan sesuatu yang mirip jubah kedap air kebesaran dan membawa tongkat-tongkat panjang dengan ujung aneh. Gerakan mereka terukur, nyaris ritualistik. Mereka menyodok dinding, mengarahkan lampu ke sudut gelap, dan sesekali melakukan serangkaian gestur tangan rumit yang Barnaby yakini sebagai bahasa sandi rahasia.
+
+"Ini pasti konspirasi," gumam Barnaby pada potret kakek buyutnya yang tergantung miring di dinding. "Mereka berkomunikasi dari bawah tanah. Mungkin... masyarakat Mole People yang selama ini dianggap mitos?"
+
+Obsesinya tumbuh seiring tingkat kelembapan di ruang tamunya (yang belakangan mulai beraroma seperti kaus kaki basah yang terlupakan). Dia mulai mencatat jadwal siaran Saluran Lima Setengah, pola pergerakan "para penghuni bawah tanah," bahkan mencoba membalas gestur tangan mereka, berharap salah satu sosok di layar akan menoleh dan berkata, "Ah, Barnaby! Akhirnya kau mengerti!" Tentu saja, tidak ada yang terjadi, kecuali kucing tetangga yang menatapnya dengan pandangan menghakimi dari jendela seberang.
+
+Tetangganya, Bu Retno, wanita dengan pragmatisme setajam pisau pemotong timun asinannya, mulai memperhatikan keanehan Barnaby. "Pak Barnaby," sapanya suatu pagi di depan pagar, suaranya sedikit teredam oleh aroma cuka yang menguar dari ember besar di tangannya. "Rumah Bapak kok baunya agak... *septic tank* chic, ya? Dan kenapa Bapak semalam mengetuk-ngetuk pipa ledeng sambil teriak 'Sinyalnya kurang jelas, Tuan Tikus Tanah!'?"
+
+Barnaby hanya melambaikan tangan dengan gugup. "Penelitian, Bu Retno! Riset mendalam tentang komunikasi subteranian!" bantahnya, sebelum buru-buru masuk kembali ke rumah, nyaris tersandung keset bertuliskan "Selamat Datang di Masa Lalu". Bau got yang samar itu, yang awalnya dia abaikan sebagai konsekuensi tinggal di kota dengan infrastruktur warisan kolonial, kini mulai terasa signifikan. Mungkin itu aroma dari peradaban bawah tanah yang coba ia hubungi?
+
+Upayanya mencari validasi dari pihak luar berakhir sia-sia. Petugas kelurahan yang didatanginya hanya menyarankan untuk membeli antena digital baru dan mungkin mempertimbangkan hobi yang lebih banyak melibatkan udara segar. "Saluran bawah tanah, Pak? Mungkin maksud Bapak saluran air?" tanya petugas itu dengan sabar, sambil menahan keinginan untuk menyemprotkan disinfektan ke arah Barnaby.
+
+## Penyelidikan Pribadi dan Kebenaran yang Basah
+
+Frustrasi dan merasa disalahpahami oleh dunia permukaan yang dangkal, Barnaby memutuskan sudah waktunya mengambil tindakan drastis. Dia teringat sebuah peti tua di gudang, berisi barang-barang peninggalan kakek buyutnya. Di dalamnya, di antara resep sabun durian yang gagal dan koleksi tutup botol soda antik, dia menemukan gulungan kertas perkamen yang rapuh: sebuah peta detail sistem gorong-gorong kota, lengkap dengan anotasi tulisan tangan yang nyaris tak terbaca. "Ah-ha!" seru Barnaby. "Kakek Buyut bukan hanya penemu, dia juga kartografer dunia bawah!" (Kenyataannya, kakek buyutnya pernah bekerja paruh waktu di dinas tata air untuk membiayai eksperimen sabunnya).
+
+Dengan peta di tangan dan senter pinjaman dari Bu Retno (yang ia janjikan akan dikembalikan sebelum acaranya habis baterai), Barnaby menemukan titik masuk terdekat: sebuah lubang menganga di belakang gudang rumahnya, tersembunyi di balik rumpun talas liar yang tumbuh subur karena rembesan misterius. Dia mengira ini adalah gerbang rahasia yang terabaikan. Sebenarnya, itu hanya penutup saluran pembuangan yang dicuri orang beberapa bulan lalu.
+
+Menyelipkan diri ke dalam kegelapan yang lembap dan berbau, ehm, *otentik*, Barnaby mengikuti peta dengan semangat seorang penjelajah. Suara gemericik air dan gema langkahnya sendiri menciptakan atmosfer yang menegangkan. Setelah beberapa kali salah belok dan hampir terpeleset endapan lumpur yang mencurigakan, dia mendengar suara-suara teredam dan melihat cahaya di depan. Di sebuah persimpangan terowongan yang lebih besar, dia menemukan sumber siarannya.
+
+Bukan altar pengorbanan Mole People. Bukan pula markas agen rahasia bawah tanah. Melainkan sebuah kamera CCTV model kuno, bertengger di dinding, lensanya menatap lurus ke arah terowongan. Warnanya? Hitam putih, tentu saja. Kabelnya terlihat sedikit acak-acakan, menjuntai dan salah satunya tampak terhubung—dengan cara yang hanya bisa dijelaskan oleh kombinasi ketidakbecusan instalasi dan sambaran petir badai tempo hari—ke sebuah kabel tua lain yang merambat naik menuju permukaan, tepat ke arah rumah Barnaby.
+
+Dan sosok-sosok berjubah? Mereka ada di sana. Dua orang petugas kebersihan gorong-gorong dengan seragam oranye kedap air model terbaru (yang memang sangat tidak fotogenik dalam pencahayaan redup dan format hitam putih). Mereka sedang berdebat sengit menggunakan bahasa isyarat rumit yang ternyata adalah bagian dari Standar Operasional Prosedur (SOP) baru untuk komunikasi di area bising tanpa harus berteriak dan membangunkan tikus-tikus yang sedang tidur siang. Tongkat panjang itu? Alat pengait sampah. Ritual misterius? Pembersihan rutin filter air limbah.
+
+"Hei! Anda siapa?!" seru salah satu petugas, menyadari kehadiran Barnaby yang berdiri mematung, mulutnya menganga, peta gorong-gorong di tangannya basah oleh air entah apa.
+
+## Epilog Monokromatik
+
+Barnaby diseret keluar dari dunia bawah tanahnya, lebih basah, lebih bau, dan jauh lebih kecewa daripada saat dia masuk. Kepala dinas tata air, seorang pria berkumis tebal yang secara kebetulan adalah anggota klub pelestari barang antik, menjelaskan semuanya dengan sabar sambil menunjukkan kabel CCTV yang korsleting. "Jadi, Pak," katanya sambil menepuk bahu Barnaby yang lunglai, "Anda tidak menemukan Atlantis versi selokan. Anda hanya korban interferensi frekuensi rendah akibat instalasi yang buruk dan cuaca ekstrem. Klasik."
+
+Kabel diperbaiki. Saluran Lima Setengah di Telestar Mark II Barnaby kembali menjadi semut kosmik yang monoton. Bu Retno, dengan ekspresi campuran antara iba dan geli, memberinya semangkuk besar asinan sebagai penghiburan. Barnaby memakannya dalam diam, merenungkan betapa dunia nyata seringkali jauh lebih membosankan (dan lebih bau) daripada yang ia bayangkan.
+
+Televisi hitam putih itu kini lebih sering mati, menjadi monumen bisu bagi petualangan subteraniannya yang gagal. Sesekali, Barnaby masih menepuk-nepuk badan kayunya, hampir bisa mendengar gema gemericik air gorong-gorong dan melihat bayangan petugas kebersihan menari dalam ritual pembersihan yang absurd di layar monokrom imajinasinya. Setidaknya, dia punya cerita. Cerita yang sangat, sangat aneh untuk diceritakan di reuni keluarga berikutnya.
+
+---
+**Illustration:** "A middle-aged man with thick glasses, Barnaby Plinteng, looking utterly bewildered inside a dimly lit, grimy sewer tunnel. He's holding a soggy old map. In front of him, two sanitation workers in oversized, bright orange waterproof suits are performing elaborate hand gestures at each other, looking very serious, next to an old black-and-white CCTV camera haphazardly wired to a cable leading upwards. The scene should feel absurdly mundane yet mysterious, captured in a slightly fish-eye lens perspective."

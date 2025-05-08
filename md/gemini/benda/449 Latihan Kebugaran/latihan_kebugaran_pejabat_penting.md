@@ -1,0 +1,48 @@
+# Peregangan Protokoler Pagi Hari
+
+## Sebuah Dilema Ajudan di Ambang Kebugaran
+
+Menjadi ajudan pribadi seorang pejabat penting setingkat Sekretaris Jenderal Kementerian Koordinasi Hal-Hal Sepele, Pak Bambang Sutradara, sejujurnya bukanlah puncak karir yang saya impikan saat masih bersemangat di sekolah kepamongprajaan. Saya membayangkan diri saya terlibat dalam perundingan internasional alot, merumuskan kebijakan yang mengubah nasib bangsa, atau setidaknya, mendapatkan akses tak terbatas ke mesin kopi premium di pantry lantai eksekutif. Nyatanya, sebagian besar waktu saya dihabiskan untuk memastikan dasi Pak Bambang lurus sempurna, mengingatkannya nama cucu ketiganya (sering tertukar dengan nama kucing tetangga), dan, yang paling menguras energi mental: mendampingi sesi latihan kebugarannya yang, mari kita katakan, berada di spektrum antara "unik" dan "memerlukan intervensi psikiater segera".
+
+Setiap pagi pukul 05:30, di sebuah ruangan yang dulunya gudang arsip kini disulap menjadi apa yang Pak Bambang sebut sebagai "Sanctum Sanctorum Kebugaran Holistik", ritual ini dimulai. Ruangan itu sendiri adalah sebuah mahakarya kontradiksi. Ada *treadmill* canggih yang layarnya lebih besar dari televisi di ruang keluarga saya, bersebelahan dengan tumpukan ban traktor bekas yang entah didapat dari mana. Ada barbel berkilauan di satu sudut, dan di sudut lain, koleksi batu kali berbagai ukuran yang ditata rapi di atas matras yoga berwarna ungu lavender. Instrukturnya, seorang wanita bernama Bunga Citralestari yang memiliki senyum sekuat perekat industri dan tatapan mata yang seolah berkata "Saya sudah melihat segalanya, termasuk ini", selalu siap dengan pakaian olahraga necis dan daftar instruksi yang lebih rumit dari manual perakitan pesawat ulang-alik.
+
+## Metode Bambang yang Melampaui Logika
+
+"Oke, Adi," Bunga akan memulai dengan nada ceria yang dibuat-buat, sementara saya berdiri kaku di sudut, memegang handuk dan botol air mineral seolah itu adalah artefak suci. "Hari ini kita mulai dengan simulasi 'Menghindari Pertanyaan Wartawan Investigasi Sambil Menuruni Eskalator Rusak'. Pak Bambang, posisi siap!"
+
+Pak Bambang, dengan celana pendek yang warnanya terlalu cerah untuk pria seusianya dan kaus oblong bertuliskan "Saya Berkeringat Visi & Misi", akan mengambil posisi kuda-kuda rendah. "Siap, Coach Bunga! Fokus! Integritas! Eskalator!" serunya, matanya menyala dengan semangat yang biasanya hanya terlihat saat ada pemotongan pita proyek mercusuar.
+
+Latihan itu melibatkan serangkaian gerakan menghindar ke kiri dan kanan dengan kecepatan tinggi, diselingi lompatan kecil yang anehnya mengingatkan saya pada katak yang baru saja minum espresso ganda, sambil menjaga ekspresi wajah netral namun waspada. Bunga akan meneriakkan instruksi seperti, "Ada blitz kamera dari kanan! Hindari! Pertanyaan jebakan soal anggaran! Menunduk elegan! Eskalator tiba-tiba berhenti! Jaga keseimbangan!"
+
+Ini baru pemanasan.
+
+Menu utama bervariasi setiap hari. Pernah ada "Latihan Koordinasi Mengangkat Telepon Tiga Sekretaris Sekaligus", yang melibatkan juggling tiga ponsel mainan sambil berdiri dengan satu kaki di atas bola Bosu. Ada juga "Peregangan Otot Diplomasi", di mana Pak Bambang harus menahan posisi membungkuk hormat selama lima menit penuh sambil mendengarkan rekaman suara debatan kusir pasar induk melalui *headphone*. Favorit saya (dalam artian paling ironis) adalah "Latihan Pernapasan Meniru Suara Mesin Faksimili Mengirim Dokumen Rahasia", yang katanya bagus untuk otot diafragma dan kerahasiaan negara.
+
+Saya mencoba memahami. Sungguh. Awalnya saya pikir ini hanya cara eksentrik Pak Bambang mengatasi stres pekerjaan. Pejabat tinggi, tekanan besar, butuh pelampiasan aneh. Masuk akal, kan? Seperti hobi mengoleksi tutup botol atau berbicara dengan tanaman bonsai. Tapi latihan ini terasa... terlalu spesifik. Terlalu terarah. Seolah ada tujuan akhir yang melampaui sekadar perut rata atau bisep kencang.
+
+## Investigasi Internal yang Tak Kunjung Membuahkan Hasil
+
+Kecurigaan saya tumbuh subur seperti jamur di musim hujan. Saya mulai memperhatikan detail-detail kecil. Memo-memo di meja Pak Bambang yang berisi diagram aneh menyerupai pose yoga yang gagal total. Pembicaraan telepon larut malam dengan nada berbisik, menyebut istilah seperti "fleksibilitas panggul bilateral" dan "sinkronisasi kedipan mata". Saya bahkan sempat mengira ini ada hubungannya dengan skandal, mungkin perselingkuhan dengan instruktur senam aerobik dari departemen sebelah, atau penyakit misterius yang hanya bisa disembuhkan dengan gerakan meniru burung camar terbang mundur. Itu akan lebih normal, sejujurnya.
+
+Saya mencoba mengorek informasi dari Bunga. "Coach," kata saya suatu sore, menyodorkan sebotol minuman isotonik rasa leci yang eksotis. "Latihan Pak Bambang ini... unik, ya? Ada metode khusus di baliknya?"
+
+Bunga tersenyum, senyum profesionalnya yang anti peluru. "Setiap klien memiliki kebutuhan spesifik, Adi. Kami di 'Bugar Maksimal Profesional' selalu merancang program *custom-tailored* untuk hasil optimal sesuai *goals* klien." Jawaban standar yang sama tidak bergunanya dengan tombol 'close door' di lift.
+
+Bertanya langsung pada Pak Bambang? Lebih buruk lagi. "Adi, anak muda," katanya suatu kali sambil melakukan *wall sit* dengan tumpukan laporan tahunan di atas paha, keringat mengalir deras seperti air terjun mini. "Kebugaran fisik adalah metafora kesiapan mental. Setiap otot yang dilatih adalah simbol dari birokrasi yang efisien. Setiap tarikan napas adalah representasi alokasi anggaran yang tepat sasaran. Kau akan mengerti jika sudah mencapai level pencerahan... atau setidaknya, level Eselon II." Saya tidak mengerti sama sekali.
+
+## Hari H dan Pengungkapan Absurditas Tertinggi
+
+Ketegangan memuncak seminggu sebelum acara yang hanya disebut Pak Bambang sebagai "Pertemuan Puncak Sinergi Global". Latihannya menjadi semakin gila. Ada sesi khusus "Melatih Otot Wajah Tersenyum Simpatik Selama Tiga Jam Non-Stop" dan "Simulasi Berjabat Tangan Erat Tanpa Mematahkan Jari Kolega Internasional". Pak Bambang bahkan mulai mengenakan semacam ikat kepala dengan sensor aneh yang berkedip-kedip biru, yang katanya untuk "memonitor gelombang alfa-sinkronisasi bilateral". Saya hampir yakin dia hanya menempelkan lampu hias Natal bekas ke topi renangnya.
+
+Malam sebelum Hari H, saat saya sedang merapikan jadwal dan memastikan semua pulpen di meja Pak Bambang menghadap arah yang sama (salah satu obsesi kecilnya yang lain), sebuah dokumen terlepas dari tumpukan berkas rahasia. Kop suratnya bergambar awan kumulonimbus yang tersenyum ramah, dengan tulisan: "Asosiasi Pengamat Pola Awan Internasional (APAPI) – Komite Kunjungan Kenegaraan".
+
+Di dalamnya, terlampir itinerary kunjungan delegasi APAPI, dan di bagian paling bawah, sebuah catatan kecil bertanda "SANGAT PENTING & WAJIB": *Protokol Penyambutan Utama: Tuan rumah DIHARAPKAN melakukan 'Gerakan Hormat Angin Monsun Barat Daya' (lihat lampiran 3B, sub-seksi IV, paragraf 7) sebagai tanda respek tertinggi terhadap tradisi pengamatan awan kuno. Kegagalan melakukan gerakan ini dapat dianggap sebagai penghinaan diplomatik setara dengan menyajikan teh celup basi.*
+
+Tiba-tiba, semuanya masuk akal. Bukan skandal. Bukan penyakit. Bukan stres biasa. Semua latihan gila selama berbulan-bulan ini – kelenturan pinggul, keseimbangan satu kaki, koordinasi tangan-mata yang aneh, bahkan pernapasan mesin faksimili – adalah persiapan untuk satu momen absurd: melakukan tarian penyambutan konyol untuk para pengamat awan internasional.
+
+Keesokan harinya, saya menyaksikan dengan campuran ngeri dan geli saat Pak Bambang, dengan setelan jas terbaiknya, menyambut delegasi APAPI yang anggotanya sama eksentriknya (salah satunya membawa teropong bintang di siang bolong). Di lobi utama kantor kementerian, diiringi musik gamelan lembut yang entah diputar dari mana, Pak Bambang mengambil napas dalam-dalam, lalu... meluncur ke dalam rangkaian gerakan 'Gerakan Hormat Angin Monsun Barat Daya'. Itu adalah kombinasi anggun dan canggung dari gerakan tai chi, tarian burung bangau, dan orang yang mencoba mengambil dompet jatuh tanpa menekuk lutut. Anehnya, delegasi APAPI tampak sangat terkesan. Mereka bertepuk tangan meriah (meskipun tepukan mereka lebih terdengar seperti kepakan sayap merpati).
+
+Saat Pak Bambang menyelesaikan gerakannya dengan sebuah bungkukan dalam dan senyum penuh kemenangan (otot wajahnya terlatih sempurna), saya hanya bisa menghela napas. Pekerjaan saya mungkin tidak glamor, tapi setidaknya tidak pernah membosankan. Sekarang saya hanya perlu mencari tahu apa protokol penyambutan untuk Federasi Internasional Kolektor Kaus Kaki Berlubang yang dijadwalkan berkunjung bulan depan. Saya punya firasat buruk ini akan melibatkan banyak lompat kodok.
+
+---
+**Illustration:** "A humorous scene inside a makeshift office gym. A slightly overweight, balding official in overly bright shorts and a t-shirt reading 'I Sweat Vision & Mission' is awkwardly attempting a complex yoga-like pose resembling a confused flamingo, balancing a stack of official-looking documents on his head. His personal trainer, a woman with an unnervingly fixed smile and perfect posture, gestures encouragingly. In the corner, a young, stressed-looking male aide in a suit stands rigidly, holding a towel and a water bottle, his eyes wide with disbelief and quiet despair. The gym equipment around them is a bizarre mix of high-tech machines and random objects like old tractor tires and river stones."

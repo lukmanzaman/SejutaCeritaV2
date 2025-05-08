@@ -1,0 +1,40 @@
+# Kubah Salju Tempat Logika Berlibur
+
+### Sebuah Pemandangan yang Membekukan Otak (Secara Harfiah)
+
+Hamparan putih tak berujung adalah deskripsi yang cukup akurat untuk lanskap di sekitar Reginald Piffle, meskipun sedikit kurang imajinatif. Bisa juga digambarkan sebagai "lautan es krim vanila raksasa yang lupa diberi topping" atau "karpet putih terluas di alam semesta yang kebetulan sedang diskon besar-besaran karena cacat produksi berupa suhu minus empat puluh derajat". Reginald, seorang pria yang pekerjaannya melibatkan banyak berdiri di tengah kedinginan sambil berharap alat-alatnya tidak ikut membeku seperti semangat hidupnya, sedang dalam misi. Misinya, seperti kebanyakan misi dalam hidupnya, terdengar penting di atas kertas tetapi terasa sangat sepele saat dijalani: memeriksa Stasiun Cuaca Otomatis BZ-7.
+
+BZ-7, seperti namanya, adalah stasiun cuaca otomatis. Tugasnya adalah secara otomatis mengukur cuaca, sebuah konsep yang tampaknya cukup jelas sehingga tidak perlu penjelasan lebih lanjut, namun entah bagaimana selalu memerlukan laporan setebal buku telepon yang sudah punah untuk menjelaskannya kepada orang-orang yang pekerjaannya adalah membaca laporan tersebut. Reginald dikirim karena BZ-7 berhenti mengirimkan data, yang bisa berarti apa saja mulai dari kerusakan katastrofik hingga sekadar baterainya habis atau mungkin ia memutuskan untuk pindah ke iklim yang lebih hangat dan memulai karir baru sebagai termometer pantai.
+
+Di tengah perjalanan melintasi dataran yang monoton ini, sesuatu menarik perhatian Reginald. Sesuatu yang seharusnya tidak ada di sana, seperti nanas di pizza atau politisi jujur. Sebuah igloo. Bukan igloo mainan yang dibuat anak-anak untuk bersenang-senang sebelum jari mereka membiru, tetapi igloo sungguhan, berukuran layak, tampak kokoh dan... anehnya, rapi.
+
+### Misteri di Tengah Ketiadaan yang Membeku
+
+Igloo itu berdiri sendirian, seolah dijatuhkan dari langit oleh dewa yang sedang iseng atau oleh layanan pengiriman antar-dimensi yang salah alamat. Tidak ada jejak kaki di sekitarnya, kecuali satu set jejak aneh yang tampak seperti milik beruang kutub yang memakai sepatu bot ukuran 48, menuju pintu masuk, tetapi tidak ada jejak yang keluar. Ini menimbulkan pertanyaan filosofis yang mendalam: apakah beruang itu masih di dalam, atau apakah ia telah menguasai seni levitasi untuk pergi?
+
+Reginald, yang tingkat kebosanannya saat itu bersaing ketat dengan suhu udara, memutuskan bahwa menyelidiki igloo misterius jauh lebih menarik daripada menusuk-nusuk BZ-7 dengan obeng. Dia mendekat dengan hati-hati, memperhatikan detail-detail kecil. Pintu masuknya terbuat dari balok es yang dipotong dengan presisi laser, bukan sekadar tumpukan salju. Dari celah kecil di dinding, tercium aroma samar... roti panggang? Di tengah Arktik? Mungkin indra penciumannya mulai membeku dan menghasilkan halusinasi olfaktori.
+
+Dengan dorongan yang lebih didasari oleh keingintahuan daripada keberanian, Reginald merunduk dan masuk. Interiornya bahkan lebih aneh dari eksteriornya. Tidak ada kulit binatang, tidak ada api unggun darurat, tidak ada tanda-tanda tempat tinggal. Sebaliknya, ruangan itu menyerupai... lobi kantor yang sangat, sangat minimalis dan dingin. Ada satu meja es yang dipoles mengkilap, di atasnya terdapat tumpukan formulir yang bahasanya tampak seperti campuran antara hieroglif Mesir dan instruksi perakitan furnitur Swedia. Di sebelahnya, sebuah pena biro beku tertancap di tempat tinta es. Di dinding es di seberang pintu masuk, tergantung sebuah tanda kayu kecil yang diukir dengan huruf-huruf kaku: "DIVISI PENYESUAIAN HARAPAN ARTIKA - Antrean Dimulai Di Sini (Jika Anda Bisa Menemukan Ujungnya)".
+
+Tidak ada seorang pun di sana. Keheningan hanya dipecahkan oleh suara angin mendesing di luar dan detak jantung Reginald sendiri yang mulai berpacu sedikit lebih cepat, mungkin karena udara dingin atau mungkin karena absurditas situasi yang mulai meresap ke dalam pori-pori jaket termalnya. Dia mengambil salah satu formulir. Judulnya, sejauh yang bisa dia terjemahkan, adalah "Formulir Keluhan Terhadap Realitas Versi 7.2b - Lampirkan Bukti Ketidakpuasan Anda dalam Tiga Salinan Es".
+
+### Godaan Tombol Merah dan Konsekuensi yang Tidak Terduga
+
+Di sudut ruangan, di samping apa yang tampak seperti dispenser air beku, ada sebuah pedestal es. Di atas pedestal itu, berkilauan menggoda di bawah cahaya redup yang entah datang dari mana, adalah sebuah tombol. Tombol merah besar yang mengkilap. Di bawahnya ada plakat kecil bertuliskan: "TEKAN HANYA DALAM KEADAAN DARURAT EKSISTENSIAL ATAU JIKA ANDA MERASA INGIN TAHU APA YANG TERJADI SELANJUTNYA. KAMI TIDAK BERTANGGUNG JAWAB ATAS PERGESERAN PARADIGMA YANG MUNGKIN TERJADI."
+
+Reginald menimbang pilihannya. Pilihan A: kembali ke luar, menghadapi BZ-7 yang membosankan dan kemungkinan hipotermia ringan. Pilihan B: menekan tombol merah besar yang jelas-jelas merupakan ide buruk tetapi setidaknya menjanjikan sesuatu yang tidak monoton. Otaknya, yang sudah setengah beku dan lebih tertarik pada stimulasi daripada kelangsungan hidup jangka panjang, dengan cepat memilih B.
+
+Dia menekan tombol itu.
+
+Tidak ada ledakan. Tidak ada sirene. Tidak ada suara robotik yang memperingatkan tentang kehancuran yang akan datang. Yang terjadi adalah getaran lembut yang dimulai dari lantai es di bawah kakinya. Getaran itu semakin kuat, disertai suara dengungan rendah. Lalu, dengan keanggunan yang mengejutkan, seluruh struktur igloo mulai... melunak. Esnya tidak meleleh menjadi air, melainkan tampak menarik diri, seperti tirai beludru yang ditarik ke atas oleh tangan tak terlihat.
+
+Dinding dan langit-langit igloo menghilang, bukan mencair, tetapi melipat diri ke dalam lantai, memperlihatkan apa yang ada di baliknya. Reginald mendapati dirinya tidak lagi di dalam igloo kecil, tetapi di tengah lobi yang luas, modern, dan berkilauan. Dindingnya terbuat dari logam disikat, lantainya marmer imitasi (imitasi yang sangat meyakinkan), dan di sekelilingnya ada lift-lift diam serta beberapa tanaman pot yang tampak sangat tidak bahagia berada di lingkungan sub-nol. Igloo itu ternyata hanyalah puncak gunung es, secara harfiah dan kiasan, dari sebuah kompleks bawah tanah yang luas. Tanda "DIVISI PENYESUAIAN HARAPAN ARTIKA" sekarang tampak jauh lebih masuk akal, meskipun tetap membingungkan.
+
+Pintu lift terdekat berdesing terbuka, dan seorang wanita dengan setelan bisnis abu-abu yang sempurna melangkah keluar. Dia membawa tablet dan tersenyum senyum korporat yang terlatih dengan baik, sama sekali tidak terpengaruh oleh fakta bahwa seorang pria yang tampak seperti manusia salju yang kebingungan baru saja muncul di lobinya melalui igloo yang bisa melipat diri.
+
+"Ah, Tuan Piffle, tepat waktu," katanya dengan nada ceria yang terdengar salah di lingkungan yang begitu dingin. "Selamat datang di MindChill Inc., kantor pusat regional Arktik. Sesi orientasi Anda tentang 'Memaksimalkan Produktivitas di Bawah Tekanan Atmosfer dan Sosial yang Ekstrem' akan dimulai sebentar lagi di Ruang Rapat Tundra Tiga. Silakan isi formulir ini dulu."
+
+Dia menyodorkan tablet. Di layarnya terpampang formulir digital yang identik dengan formulir kertas beku yang baru saja dipegang Reginald: "Formulir Keluhan Terhadap Realitas Versi 7.2b". Tiba-tiba, Reginald merasa sangat curiga bahwa perjalanannya untuk memeriksa BZ-7 mungkin telah diatur sebelumnya, dan bahwa "kerusakan" stasiun cuaca itu hanyalah cara halus untuk membuatnya menghadiri seminar manajemen yang tidak pernah ia setujui. Dinginnya udara tiba-tiba terasa jauh lebih menusuk.
+
+---
+**Illustration:** "A bewildered man in a thick parka (Reginald Piffle) standing inside a suddenly revealed, sleek, modern, metallic underground corporate lobby. Above him, the remnants of a self-folding igloo are retracting into the ceiling like a bizarre mechanical flower. A sharply dressed, smiling receptionist holds out a digital tablet towards him. Outside the non-existent igloo walls, a vast, empty arctic landscape is visible. The overall mood is sterile corporate meets frozen absurdity."

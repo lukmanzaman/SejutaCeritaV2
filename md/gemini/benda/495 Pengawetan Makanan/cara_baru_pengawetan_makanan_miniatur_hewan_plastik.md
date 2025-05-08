@@ -1,0 +1,118 @@
+# Simfoni Plastik di Atas Piring Makan
+
+Profesor Agamemnon Puspawarna, seorang ilmuwan eksentrik dari Universitas Absurditas Kotagong, secara tak sengaja menemukan metode pengawetan makanan yang merevolusi—atau mungkin lebih tepatnya, membingungkan—dunia kuliner. Bukan dengan bahan kimia canggih atau vakum hampa udara, melainkan melalui susunan strategis miniatur hewan plastik di sekitar hidangan. Penemuannya, yang dinamai "Pengawetan Figuratif," mengklaim dapat menjaga kesegaran makanan selama berbulan-bulan, asalkan komposisi fauna plastiknya tepat. Cerita ini mengikuti kehebohan yang timbul, mulai dari keraguan awal hingga obsesi massal terhadap koleksi figur hewan mini, serta upaya pesaing yang tak kalah aneh untuk mencuri rahasianya.
+
+## ## Penemuan yang Tidak Disengaja di Laboratorium Berdebu
+
+Laboratorium Profesor Agamemnon Puspawarna bukanlah tempat yang biasa Anda bayangkan sebagai pusat inovasi ilmiah. Letaknya di lantai basement Universitas Absurditas Kotagong, terjepit di antara ruang penyimpanan arsip resep puding gagal dan klub debat bahasa isyarat simpanse. Ruangan itu sendiri lebih mirip toko barang antik yang meledak daripada laboratorium. Tumpukan jurnal ilmiah usang bersanding dengan koleksi teko berbentuk binatang, sementara kabel-kabel menjuntai seperti liana sintetis di hutan beton. Di tengah kekacauan teratur inilah Profesor Puspawarna, seorang pria berperawakan ramping dengan kacamata setebal dasar botol soda dan rambut yang tampak seperti baru saja berdiskusi sengit dengan generator Van de Graaff, mengalami momen *eureka*-nya.
+
+Semua berawal dari sepotong roti tawar gandum utuh yang ia lupakan di sudut mejanya. Roti itu diletakkan di atas piring keramik bermotif bunga matahari murung, dan secara kebetulan, dikelilingi oleh beberapa miniatur hewan plastik yang ia gunakan sebagai pemberat kertas—seekor jerapah ungu, badak bercula satu berwarna oranye terang, dan seekor pinguin biru yang tampak skeptis. Profesor Puspawarna terlalu sibuk mencoba mengajarkan algoritma kuantum kepada hamster peliharaannya, Gregorius, sehingga roti itu terlupakan selama tiga minggu.
+
+Ketika akhirnya ia menyadari keberadaan roti tersebut, ia bersiap untuk membuangnya, membayangkan pemandangan jamur hijau kebiruan yang menjijikkan. Namun, yang ia temukan justru roti yang tampak sama segarnya seperti saat pertama kali diletakkan. Tidak ada jamur, tidak ada bau apek, bahkan teksturnya masih cukup kenyal. Penasaran, Profesor Puspawarna mengamati sekeliling roti itu. Satu-satunya hal yang tidak biasa adalah keberadaan miniatur hewan plastik tersebut. Mungkinkah? Hipotesis liar mulai terbentuk di benaknya yang eksentrik. Mungkinkah susunan spesifik dari polimer berbentuk fauna ini memancarkan semacam medan energi subtil yang menghambat proses pembusukan?
+
+"Bunga! Bunga Rosmala! Bawa kemari nampan berisi sisa makan malam kemarin!" serunya memanggil asistennya yang setia, Bunga Rosmala. Bunga adalah seorang wanita muda dengan antusiasme yang meluap-luap untuk segala hal yang aneh dan tidak konvensional, menjadikannya pasangan kerja yang sempurna untuk Profesor Puspawarna. Ia muncul dengan nampan berisi rendang daging rusa vegetarian (sebuah eksperimen kuliner Profesor sebelumnya) dan beberapa potong tempe goreng tepung.
+
+"Siap, Profesor! Apakah kita akan mencoba memberi makan Gregorius lagi dengan ini? Ingat terakhir kali dia jadi bisa memprediksi cuaca tapi hanya dalam bahasa Latin Kuno?" tanya Bunga sambil meletakkan nampan.
+
+"Tidak, Bunga. Kali ini sesuatu yang lebih... fundamental! Ambil koleksi miniatur reptil dan amfibi saya. Kita akan melakukan eksperimen!"
+
+Maka dimulailah serangkaian percobaan yang teliti namun absurd. Mereka mengelilingi berbagai jenis makanan—mulai dari buah-buahan tropis hingga kue lapis legit—dengan konfigurasi miniatur hewan plastik yang berbeda-beda. Profesor Puspawarna mencatat dengan cermat: seekor komodo plastik hijau lumut tampaknya efektif untuk mengawetkan ikan asin, sementara formasi lima flamingo merah muda dalam posisi yoga mampu menjaga kesegaran buah naga secara signifikan. Hasil paling menakjubkan terjadi pada rendang daging rusa vegetarian; dikelilingi oleh selusin miniatur tapir belang, rendang itu tetap hangat dan beraroma selama seminggu penuh. Profesor Puspawarna menamakan fenomena ini "Resonansi Polimerik Zoologis" dan metode praktisnya "Pengawetan Figuratif." Dunia kuliner, tanpa menyadarinya, akan segera terguncang oleh pasukan kecil hewan plastik.
+
+## ## Demonstrasi Publik dan Skeptisisme Tetangga
+
+Berita tentang Pengawetan Figuratif menyebar perlahan di lingkungan Universitas Absurditas Kotagong, awalnya dianggap sebagai lelucon atau salah satu proyek sampingan aneh Profesor Puspawarna lainnya (seperti usahanya sebelumnya untuk menciptakan mesin penerjemah bahasa kucing yang hanya bisa menerjemahkan kata "meong" menjadi "mungkin"). Untuk membuktikan keampuhan metodenya, Profesor Puspawarna memutuskan untuk mengadakan demonstrasi publik di alun-alun kota Kotagong, sebuah tempat yang terkenal dengan air mancurnya yang menyemprotkan air soda rasa sarsaparila.
+
+Pada hari H, Profesor Puspawarna dan Bunga Rosmala mendirikan sebuah meja panjang yang dipenuhi berbagai macam makanan: semangkuk besar bubur kacang hijau, setumpuk pisang goreng kipas, sepotong besar durian montong, dan tentu saja, beberapa potong tempe segar. Di samping setiap hidangan, Bunga dengan hati-hati mengatur formasi miniatur hewan plastik yang sesuai, mengikuti diagram rumit yang dibuat oleh Profesor. Untuk bubur kacang hijau, ia menggunakan formasi melingkar dari miniatur bekantan; pisang goreng dijaga oleh barisan anoa plastik; durian dikelilingi oleh benteng pertahanan miniatur badak Jawa; dan tempe, berdasarkan penelitian terbaru Profesor, membutuhkan energi harmonis dari seekor trenggiling plastik berwarna perak.
+
+Penduduk Kotagong yang terkenal mudah penasaran berkumpul, beberapa membawa bekal makan siang mereka sendiri (yang mungkin akan segera basi tanpa bantuan fauna plastik). Salah satu penonton yang paling vokal adalah Pak Sugondo, tetangga sebelah Profesor Puspawarna yang bekerja sebagai akuntan paruh waktu untuk pabrik kerupuk udang berbentuk alfabet. Pak Sugondo adalah perwujudan skeptisisme; ia tidak percaya pada apa pun yang tidak bisa dihitung dalam spreadsheet atau dijelaskan dengan logika akuntansi dasar.
+
+"Profesor, ini lelucon macam apa lagi?" seru Pak Sugondo dari kerumunan, sambil mengunyah kerupuk huruf 'Q'. "Anda serius mengatakan bahwa mainan anak-anak ini bisa menjaga tempe saya tetap segar? Saya lebih percaya kerupuk saya bisa meramal masa depan!"
+
+"Ah, Pak Sugondo, keraguan Anda bisa dimengerti," jawab Profesor Puspawarna dengan tenang, sambil menyesuaikan posisi seekor miniatur orangutan di dekat pisang goreng. "Ilmu pengetahuan seringkali tampak seperti sihir bagi mereka yang belum memahaminya. Ini bukan sekadar mainan, ini adalah konduktor Resonansi Polimerik Zoologis! Setiap bentuk hewan memancarkan frekuensi getaran yang unik pada skala nano, berinteraksi dengan matriks biologis makanan dan secara efektif menghentikan aktivitas mikroba pembusuk."
+
+Penjelasan itu hanya membuat Pak Sugondo semakin mengernyit. "Frekuensi nano? Profesor, satu-satunya frekuensi yang saya pedulikan adalah frekuensi pembayaran tagihan listrik saya. Coba buktikan! Ini, saya punya tempe segar dari pasar." Pak Sugondo mengeluarkan sebongkah tempe yang dibungkus daun pisang.
+
+"Tentu saja!" kata Bunga antusias. Ia mengambil tempe Pak Sugondo dan meletakkannya di piring kosong. "Menurut catatan Profesor, tempe membutuhkan energi harmonis dari trenggiling perak." Ia mencari-cari di kotak koleksi miniatur. "Oh tidak! Profesor, kita kehabisan trenggiling perak! Yang tersisa hanya... ini!" Bunga mengangkat sebuah figur plastik kecil berwarna biru cerah, dengan topi putih kerucut dan celana putih. Figur itu tampak familier, seperti karakter dari komik Eropa terkenal, tapi sedikit berbeda—namanya di bagian bawah tertulis "Si Biru Mungil Penghuni Desa Jamur".
+
+Profesor Puspawarna tampak ragu. "Hmm, figur antropomorfik non-fauna... ini di luar parameter riset saya. Tapi secara teoritis, plastiknya mungkin masih memiliki resonansi dasar..." Ia berpikir sejenak. "Baiklah, Bunga, coba saja gunakan Si Biru Mungil itu. Mungkin energinya yang ceria bisa memberi efek positif."
+
+Bunga menempatkan figur Si Biru Mungil di sebelah tempe Pak Sugondo. Kerumunan bergumam. Pak Sugondo mendengus skeptis. "Saya akan bawa pulang tempe ini. Besok pagi saya akan kembali dan menunjukkan pada Anda semua bahwa tempe ini akan basi seperti biasa, mungkin sedikit lebih biru karena mainan itu." Dengan itu, Pak Sugondo membawa pulang tempenya yang kini dijaga oleh figur biru mungil. Tidak ada yang menyangka bahwa interaksi antara tempe dan energi Si Biru Mungil akan menghasilkan sesuatu yang jauh lebih aneh daripada sekadar pengawetan.
+
+## ## Kegilaan Miniatur dan Krisis Fauna Plastik
+
+Keesokan paginya, Pak Sugondo kembali ke alun-alun dengan ekspresi wajah yang sulit diartikan—campuran antara kebingungan, kekesalan, dan sedikit ketakutan. Ia membawa piring berisi tempenya.
+
+"Profesor! Apa yang telah Anda lakukan pada tempe saya?!" teriaknya.
+
+Tempe itu memang tidak basi. Secara fisik, ia tampak sempurna, bahkan mungkin lebih padat dari kemarin. Namun, ketika Profesor Puspawarna mencoba memotongnya, tempe itu bergetar pelan dan mengeluarkan suara lirih, "Mengapa? Apakah tujuan akhir dari sebutir kedelai adalah untuk digoreng dalam minyak panas? Tidakkah ada makna yang lebih dalam dari sekadar menjadi lauk?"
+
+Kerumunan terdiam. Tempe Pak Sugondo telah mengembangkan kesadaran filosofis. Rupanya, energi ceria Si Biru Mungil tidak mengawetkan tempe dalam cara konvensional, melainkan memberinya kemampuan introspeksi mendalam tentang nasibnya. Pak Sugondo frustrasi karena tempenya kini menolak untuk digoreng, malah meminta dibacakan puisi-puisi Chairil Anwar.
+
+Meskipun hasil pada tempe Pak Sugondo agak... tidak terduga, demonstrasi Profesor Puspawarna secara keseluruhan dianggap sukses besar. Bubur kacang hijau tetap hangat, pisang goreng tetap renyah, dan durian tetap beraroma tajam (mungkin terlalu tajam bagi sebagian orang). Berita tentang Pengawetan Figuratif menyebar seperti api liar di Kotagong. Dalam semalam, miniatur hewan plastik menjadi barang paling dicari di kota itu.
+
+Toko-toko mainan diserbu. Orang-orang tidak lagi membeli miniatur untuk anak-anak mereka, tetapi untuk dapur mereka. Harga miniatur hewan plastik meroket. Seekor tapir belang plastik, yang sebelumnya hanya berharga beberapa ribu rupiah, kini bisa ditukar dengan sekarung beras kualitas premium. Pasar gelap miniatur hewan plastik bermunculan di gang-gang sempit Kotagong. Terjadi perdebatan sengit di forum-forum daring tentang konfigurasi optimal untuk mengawetkan soto babat (kabarnya kombinasi tiga kancil dan dua babi hutan plastik bekerja paling baik).
+
+Bunga Rosmala menjadi selebriti dadakan, diundang ke acara-acara memasak di televisi lokal untuk mendemonstrasikan seni penataan fauna plastik. Ia bahkan menerbitkan buku panduan berjudul "Harmoni Polimer: Menata Miniatur Hewan Plastik untuk Kesegaran Abadi," yang langsung menjadi bestseller. Buku itu berisi bab-bab seperti "Bab 3: Memilih Jerapah yang Tepat untuk Jus Alpukat Anda" dan "Bab 7: Troubleshooting - Ketika Badak Plastik Anda Tampak Lesu."
+
+Namun, kegilaan ini membawa masalah baru: krisis pasokan fauna plastik. Produsen mainan kewalahan memenuhi permintaan. Hewan-hewan tertentu menjadi sangat langka. Miniatur trenggiling perak, yang dibutuhkan untuk tempe (versi non-filosofis), menjadi barang kolektor yang harganya setara dengan sepeda motor bekas. Yang paling langka adalah miniatur Axolotl neon-pink, yang menurut Profesor Puspawarna adalah satu-satunya yang bisa mengawetkan durian jenis Musang King dengan sempurna tanpa mengubah rasanya menjadi seperti karet ban. Perburuan Axolotl neon-pink menjadi obsesi di seluruh kota, memicu rumor tentang ekspedisi rahasia ke pabrik-pabrik mainan di negeri antah berantah.
+
+Kegilaan ini tidak luput dari perhatian Figurina Prima, sebuah perusahaan besar yang bergerak di bidang solusi penyimpanan makanan konvensional (stoples kedap udara dan pembungkus plastik berperekat). Merasa terancam oleh popularitas Pengawetan Figuratif, CEO Figurina Prima, seorang wanita ambisius bernama Dr. Zainab Zirconsyah, memutuskan untuk mencuri rahasia Profesor Puspawarna.
+
+## ## Spionase Korporat Gaya Absurd dan Persaingan Gnome Keramik
+
+Dr. Zainab Zirconsyah bukanlah ilmuwan biasa. Ia meraih gelar doktor di bidang Ilmu Material dengan spesialisasi pada polimer berkilauan dan memiliki ambisi untuk mendominasi pasar pengawetan makanan global. Ia memandang metode Profesor Puspawarna dengan campuran antara jijik dan iri. "Plastik murahan? Mengawetkan makanan? Tidak masuk akal!" gumamnya di kantornya yang steril dan minimalis, sangat kontras dengan laboratorium Profesor Puspawarna. "Pasti ada triknya. Mungkin gelombang mikro tersembunyi? Atau feromon hewan sintetis?"
+
+Dr. Zirconsyah mengerahkan tim riset dan pengembangan Figurina Prima, yang biasanya bertugas merancang tutup stoples yang lebih kedap atau plastik pembungkus yang tidak terlalu lengket pada dirinya sendiri, untuk misi spionase industri. Namun, metode mereka sama absurdnya dengan target mereka. Mereka mencoba mengirim drone mata-mata berbentuk kumbang badak untuk merekam "frekuensi nano" di laboratorium Profesor, tetapi drone itu malah terjebak di rambut Profesor yang mengembang. Upaya lain melibatkan penyusupan agen yang menyamar sebagai tukang ledeng, yang mencoba memasang alat pendengar di pipa wastafel laboratorium, namun alat itu malah merekam percakapan filosofis antara Gregorius sang hamster dan tempe Pak Sugondo (yang sesekali dibawa Profesor untuk "konsultasi spiritual").
+
+Frustrasi dengan kegagalan timnya, Dr. Zirconsyah memutuskan untuk mengambil pendekatan yang berbeda. "Jika kita tidak bisa mencuri rahasianya, kita akan ciptakan metode tandingan yang lebih baik! Sesuatu yang lebih elegan, lebih... berkelas!"
+
+Setelah berminggu-minggu melakukan riset (yang sebagian besar melibatkan memecahkan pot bunga keramik dan mengukurnya dengan alat aneh), Dr. Zirconsyah mengumumkan penemuannya sendiri: "Pengawetan Ornamental Gnomea." Metodenya mirip dengan Pengawetan Figuratif, tetapi alih-alih menggunakan miniatur hewan plastik murahan, ia menggunakan patung-patung kecil gnome taman yang terbuat dari keramik glasir berkualitas tinggi.
+
+"Keramik," jelas Dr. Zirconsyah dalam konferensi pers yang mewah, "memiliki struktur kristal yang jauh lebih stabil daripada polimer acak. Gnome taman kami, yang dibuat secara individual oleh pengrajin ahli, memancarkan medan resonansi keramik murni yang tidak hanya mengawetkan makanan, tetapi juga meningkatkan profil nutrisinya dan memberikan aura positif pada dapur Anda!"
+
+Figurina Prima meluncurkan lini produk gnome pengawet mereka: ada gnome pemancing untuk ikan, gnome membawa gerobak untuk sayuran, dan gnome tidur bersandar pada jamur untuk produk susu. Kampanye pemasaran besar-besaran diluncurkan, menyoroti keunggulan estetika dan "energi bumi" dari gnome keramik dibandingkan "plastik rendahan" dari metode Profesor Puspawarna.
+
+Namun, Pengawetan Ornamental Gnomea gagal total. Makanan yang dikelilingi gnome keramik membusuk sama cepatnya seperti biasa, bahkan mungkin sedikit lebih cepat karena gnome-gnome itu menghalangi sirkulasi udara. Beberapa pengguna melaporkan bahwa makanan mereka malah terasa sedikit seperti tanah liat basah. Dr. Zirconsyah bingung. Teorinya sempurna, materialnya superior, tapi hasilnya nihil. Ia tidak tahu bahwa kunci sebenarnya dari metode Profesor Puspawarna bukanlah plastiknya itu sendiri, melainkan sesuatu yang jauh lebih tidak terduga yang menempel padanya.
+
+## ## Festival Pengawetan Harmonis dan Puncak Kebingungan
+
+Sementara Dr. Zirconsyah meratapi kegagalan gnome keramiknya, kegilaan Pengawetan Figuratif di Kotagong mencapai puncaknya. Walikota Kotagong, seorang pria yang selalu mencari cara untuk mempromosikan keunikan kotanya (dan mengalihkan perhatian dari masalah infrastruktur seperti jalanan yang terbuat dari biskuit Marie), mengumumkan penyelenggaraan "Festival Pengawetan Harmonis" pertama. Festival ini akan menjadi ajang pameran dan kompetisi penataan miniatur hewan plastik terindah dan ter efektif untuk mengawetkan berbagai jenis makanan.
+
+Alun-alun kota diubah menjadi arena pameran raksasa. Stan-stan didirikan oleh para penggemar Pengawetan Figuratif, masing-masing memamerkan kreasi mereka. Ada seorang ibu rumah tangga yang berhasil mengawetkan kue bolu pandan selama sebulan penuh menggunakan formasi rumit miniatur kura-kura darat dan laut. Ada seorang seniman avant-garde yang menciptakan instalasi pengawetan interaktif menggunakan sate kambing dan seribu miniatur kelelawar plastik hitam.
+
+Puncak acara adalah Lomba Penataan Fauna Plastik Unggulan. Para peserta membawa hidangan mereka sendiri dan koleksi miniatur hewan plastik mereka. Juri terdiri dari Profesor Puspawarna sendiri, Bunga Rosmala (sebagai pakar estetika penataan), dan seorang kritikus makanan terkenal yang dikenal dengan ulasannya yang puitis namun pedas.
+
+Pak Sugondo, secara mengejutkan, memutuskan untuk ikut serta. Bukan untuk menang, tetapi untuk menyuarakan "penderitaan" tempenya. Ia membawa tempe filosofisnya, yang kini telah menulis beberapa haiku tentang kesia-siaan fermentasi kedelai. Ia menata satu figur Si Biru Mungil di samping tempenya dengan gaya minimalis yang tragis.
+
+Kompetisi berlangsung sengit. Para peserta mempresentasikan karya mereka dengan penuh semangat, menjelaskan pilihan hewan plastik mereka dan alasan di balik penataannya. "Saya menggunakan formasi spiral ganda dari miniatur landak," jelas seorang peserta di depan semangkuk acar timun, "karena duri-duri simbolis ini menciptakan medan energi defensif terhadap bakteri Lactobacillus." Juri mengangguk-angguk serius, mencatat poin untuk "koherensi naratif fauna-kuliner."
+
+Profesor Puspawarna kemudian naik ke panggung untuk memberikan pidato utama. Ia berbicara panjang lebar tentang fisika kuantum di balik resonansi polimer, potensi aplikasi Pengawetan Figuratif dalam perjalanan luar angkasa (bayangkan bekal astronot diawetkan oleh miniatur Tardigrada plastik!), dan visinya tentang masa depan di mana setiap rumah tangga memiliki "orkestra fauna plastik" pribadi untuk menjaga kesegaran makanan mereka.
+
+Namun, saat Profesor sedang berpidato, sesuatu yang aneh terjadi. Gregorius sang hamster, yang dibawa Bunga ke festival di dalam kandang kecilnya, tiba-tiba mulai berlari dengan panik di rodanya. Bulu-bulu di tubuhnya berdiri tegak, seolah-olah merasakan listrik statis. Secara bersamaan, beberapa miniatur hewan plastik di meja pameran terdekat mulai sedikit bergeser dan mengeluarkan suara mendesis samar. Profesor Puspawarna berhenti berbicara, merasakan ada yang tidak beres. Ia mendekati salah satu miniatur—seekor badak oranye yang menjaga sepotong pepaya—dan memeriksanya dengan kaca pembesar sakunya. Di permukaan plastik itu, ia melihat lapisan tipis sesuatu yang tampak seperti... jamur? Tapi bukan jamur biasa. Jamur ini tampak hampir transparan dan sedikit berpendar.
+
+## ## Kebenaran yang Berjamur dan Masa Depan Pengawetan
+
+Profesor Puspawarna terdiam sejenak, otaknya yang brilian bekerja cepat menghubungkan titik-titik. Ia teringat roti tawar pertama yang ia temukan, yang telah tergeletak berdebu selama tiga minggu. Debu! Dan listrik statis dari bulu Gregorius! Mungkinkah...
+
+Ia segera meminta Bunga membawa beberapa miniatur hewan plastik dari stok laboratorium asli mereka dan beberapa miniatur baru yang dibeli dari toko. Dengan menggunakan elektrometer darurat (yang ia rakit dari penjepit kertas, foil aluminium, dan sehelai rambutnya sendiri), ia mengukur muatan statis pada permukaan miniatur-miniatur tersebut. Hasilnya mengejutkan: miniatur-miniatur asli dari laboratoriumnya, yang telah lama berdebu, memiliki muatan statis yang signifikan. Miniatur baru hampir tidak memiliki muatan.
+
+Kemudian ia memeriksa permukaan miniatur asli di bawah mikroskop portabel. Benar saja, ada lapisan tipis jamur unik yang hampir tak terlihat. Jamur ini, yang kemudian ia beri nama *Mycelium Plasticus Absurditas*, ternyata tumbuh subur pada jenis polimer tertentu yang digunakan dalam batch awal miniatur hewan plastik yang ia miliki. Dan yang lebih penting, jamur ini mengeluarkan enzim pengawet yang sangat kuat ketika dirangsang oleh muatan listrik statis—muatan yang secara alami terakumulasi pada plastik yang berdebu atau sering dipegang dan digosok (seperti saat Bunga menatanya dengan cermat).
+
+"Astaga!" seru Profesor Puspawarna di depan mikrofon, menyela pidatonya sendiri. "Saya... saya keliru! Bukan resonansi polimerik zoologis! Bukan frekuensi nano dari bentuk hewannya!"
+
+Kerumunan terdiam, bingung.
+
+"Ini... ini jamur!" lanjut Profesor. "Jamur langka yang tumbuh di plastik ini! Dan efek pengawetannya diaktifkan oleh listrik statis! Itu sebabnya metode Dr. Zirconsyah dengan gnome keramiknya gagal! Keramik tidak mengakumulasi muatan statis seperti plastik!"
+
+Pengungkapan ini disambut dengan keheningan yang canggung, diikuti oleh gumaman kebingungan massal. Kegilaan Pengawetan Figuratif, obsesi terhadap bentuk hewan tertentu, harga pasar gelap miniatur—semuanya didasarkan pada kesalahpahaman. Kuncinya bukanlah bentuk jerapah atau tapir, melainkan jamur tak terlihat dan sedikit debu.
+
+Festival Pengawetan Harmonis berakhir dengan suasana antiklimaks. Orang-orang memandangi koleksi miniatur hewan plastik mereka dengan cara baru—bukan sebagai konduktor energi mistis, tetapi sebagai habitat potensial bagi jamur pengawet. Kegilaan pasar mereda seketika. Harga miniatur Axolotl neon-pink jatuh kembali ke nilai plastiknya.
+
+Namun, cerita ini tidak berakhir di situ. Penduduk Kotagong, yang sudah terbiasa dengan keanehan, dengan cepat beradaptasi. Alih-alih menata hewan plastik, mereka kini fokus pada budidaya *Mycelium Plasticus Absurditas*. Muncul tren baru: "terrarium jamur plastik," di mana orang-orang dengan hati-hati memelihara jamur pada miniatur hewan mereka, sesekali menggosoknya dengan kain wol untuk menghasilkan listrik statis yang cukup guna mengawetkan makan malam mereka. Pak Sugondo menemukan bahwa tempe filosofisnya menjadi sedikit lebih ceria setelah terpapar jamur dan listrik statis, meskipun masih menolak digoreng.
+
+Dr. Zainab Zirconsyah, setelah mendengar kebenaran, dilaporkan menghancurkan semua persediaan gnome keramiknya dalam kemarahan yang tenang dan beralih mengembangkan stoples yang bisa menghasilkan listrik statis sendiri.
+
+Profesor Agamemnon Puspawarna sendiri, setelah mempublikasikan temuannya tentang jamur pengawet (dan menerima Hadiah Nobel Ig dalam bidang Biologi Interdisipliner), merasa sudah waktunya untuk beralih ke tantangan berikutnya. Proyek terbarunya? Mengajarkan dasar-dasar akuntansi kepada merpati-merpati di alun-alun kota Kotagong, percaya bahwa pemahaman tentang debit dan kredit dapat membawa harmoni yang lebih besar pada ekosistem perkotaan. Kehidupan di Kotagong, seperti biasa, terus berjalan dalam absurditasnya yang unik.
+
+---
+**Illustration:** "An eccentric scientist, Professor Puspawarna with wild hair and thick glasses, excitedly observes a slice of bread on a plate surrounded by miniature plastic animals (a purple giraffe, orange rhino, blue penguin). The bread looks perfectly fresh despite cobwebs nearby. In the background, a hamster in a cage seems to be intensely studying a complex equation on a tiny blackboard."

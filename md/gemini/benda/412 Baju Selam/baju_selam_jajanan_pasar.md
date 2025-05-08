@@ -1,0 +1,48 @@
+# Kronik Klepon Kuantum dan Penyelaman Pasar Pagi
+
+## Sebuah Penemuan di Tumpukan Debu Administratif
+
+Barnaby "Barns" Wijaya menjalani kehidupannya dengan tingkat antusiasme yang biasanya hanya ditemukan pada lumut yang tumbuh di sisi utara batu nisan. Pekerjaannya sebagai Staf Junior Bidang Pengarsipan dan Penomoran Ulang Dokumen Kedaluwarsa di Dinas Pertamanan, Tata Kota, dan Hal-Hal Lain yang Jarang Diingat Orang (disingkat DPTKHLJDO) bukanlah puncak ambisi masa mudanya, yang sejujurnya lebih banyak melibatkan mimpi menjadi pemain bass di band rock progresif yang lagu-lagunya berdurasi rata-rata 17 menit. Kenyataannya, hari-harinya dihabiskan untuk memastikan bahwa laporan pemangkasan bugenvil tahun 1987 tersimpan dengan benar di antara memo internal tentang keluhan kebisingan mesin pemotong rumput dan proposal (ditolak) untuk mengganti semua bangku taman dengan model yang bisa memijat punggung.
+
+Pada suatu Selasa yang sangat Selasa, ketika udara terasa seperti campuran kelembapan tropis dan keputusasaan birokratis, Barns menemukan sesuatu yang tidak biasa di dalam sebuah boks kardus berlabel "Proyek Air Mancur Menari (Gagal Total - Jangan Dibuka)". Di antara diagram pompa air yang rumit dan surat keluhan dari warga yang tersemprot saat jogging pagi, terselip sebuah gulungan kertas perkamen yang rapuh. Isinya bukan denah air mancur, melainkan cetak biru yang sangat detail untuk sesuatu yang disebut "Pakaian Selam Akuatik-Kuliner Hibrida Mark IV: Spesifikasi Onde-Onde". Di sampingnya, sebuah memo tulisan tangan yang hampir pudar berbunyi: "Prof. A. Pranoto. Proyeksi: Penetrasi Lapisan Lumpur Abisal dengan Bahan Bakar Fermentasi Tape Ketan Murni. Stabilisator Getuk Diperlukan. Hubungi Ibu P di Pasar Legi, Lorong 3."
+
+Barns, yang tingkat pengetahuannya tentang penyelaman laut dalam setara dengan pemahamannya tentang fisi nuklir (yaitu, mendekati nol mutlak, dengan sedikit kesalahpahaman tentang bom), merasa ada percikan minat yang aneh. Onde-onde? Tape ketan? Getuk? Ini lebih mirip daftar belanja ibunya daripada spesifikasi teknologi canggih. Namun, ada sesuatu dalam ketidakcocokan absurd ini yang menggelitik bagian otaknya yang biasanya tertidur lelap di antara pukul sembilan pagi hingga lima sore.
+
+## Pertemuan dengan Sang Maestro Manisan Maritim
+
+Dengan berbekal alamat samar dari memo dan rasa ingin tahu yang tidak pada tempatnya, Barns melacak Profesor Agastya Pranoto. Lokasinya ternyata bukan menara gading universitas atau laboratorium bawah tanah rahasia, melainkan sebuah ruangan sempit di belakang bengkel reparasi radio transistor "Sinar Jaya Abadi", terjepit di antara tumpukan kapasitor bekas dan antena televisi yang bengkok.
+
+Profesor Agastya sendiri adalah perwujudan energi kinetik yang terperangkap dalam tubuh seorang pria paruh baya yang rambutnya tampak seperti baru saja beradu argumen sengit dengan generator Van de Graaff. Dia berbicara dengan kecepatan seorang komentator pacuan kuda yang menenggak tiga cangkir espresso pekat, melompat dari konsep termodinamika fluida ke teknik pengukusan kue mangkok yang optimal tanpa jeda untuk menarik napas.
+
+"Ah, Tuan Wijaya! Utusan dari Dinas!" seru Profesor, menyambar tangan Barns dengan antusiasme yang membuat Barns khawatir persendiannya akan lepas. "Anda pasti datang mengenai Mark IV! Brilian! Revolusioner! Bayangkan, sebuah pakaian selam yang tidak hanya memungkinkan eksplorasi lingkungan akuatik ekstrem, tapi juga memiliki sistem pendukung kehidupan sekunder yang ditenagai oleh... gula aren murni!"
+
+Barns mencoba menyela, menjelaskan bahwa dia hanya pegawai arsip rendahan, tapi Profesor sudah meluncur ke penjelasan berikutnya. "Tujuan utama saya," katanya, menunjuk ke sebuah diagram kompleks di dinding yang tampak seperti persilangan antara mesin kapal selam dan resep bolu kukus, "adalah menyelam ke dasar kawah lumpur Sidoarjo! Di sana, menurut legenda urban dan beberapa bisikan di forum penggemar jajanan kuno, tersembunyi resep asli Kue Lumpur 'Nirwana' yang hilang! Sebuah mahakarya kuliner yang konon bisa membuat orang menangis bahagia sambil melupakan cicilan KPR!"
+
+Barns mengerjap. "Menyelam... di lumpur panas... pakai baju selam bertenaga tape ketan... untuk cari resep kue?"
+
+"Tepat sekali!" sahut Profesor, seolah itu adalah hal paling logis di dunia. "Mark IV ini dirancang khusus! Cangkang luar terbuat dari komposit titanium-pandan yang tahan tekanan tinggi dan, sebagai bonus, mengeluarkan aroma wangi yang menenangkan. Sistem penyaringan udaranya menggunakan serat karbon aktif yang diinfus dengan ekstrak daun serabi solo, memberikan oksigen berkualitas spa. Dan tentu saja, inti dari semua ini adalah reaktor mikro-fermentasi tape ketan yang menghasilkan propulsi senyap dan ramah lingkungan!"
+
+## Misi Suci Pengadaan Getuk
+
+Ternyata, ada satu kendala. Reaktor tape ketan Profesor memerlukan "stabilisator vibrasi harmonik" yang hanya bisa didapatkan dari getuk lindri buatan Ibu Parmi di Pasar Legi, Lorong 3. "Hanya getuk beliau," tegas Profesor, "yang memiliki tingkat kepadatan molekuler dan kandungan pati singkong yang tepat untuk meredam fluktuasi energi kuantum dalam proses fermentasi. Getuk lain? Terlalu lembek, atau terlalu keras. Bisa menyebabkan... yah, ledakan kecil yang beraroma singkong bakar."
+
+Maka, dimulailah fase paling aneh dalam karir Barns Wijaya. Setiap pagi sebelum bekerja, dia menyelinap ke Pasar Legi, membeli sekotak getuk lindri dari Ibu Parmi (seorang wanita tangguh yang tampaknya tidak peduli mengapa pria berdasi ini membeli getuknya setiap hari dengan ekspresi wajah seorang agen rahasia), dan mengantarkannya ke laboratorium Profesor. Akibatnya, Barns mulai dikenal di kantor sebagai "Pria Beraroma Aneh Campuran Arsip Lama dan Manisan Singkong". Rekan kerjanya mulai berbisik dan menjaga jarak.
+
+Suatu hari, terjadi bencana kecil. Ibu Parmi kehabisan getuk lindri, dan Barns, dalam kepanikannya, membeli tape singkong biasa sebagai pengganti tape ketan. Ketika Profesor mencoba menyalakan prototipe Mark IV (yang saat itu sedang diuji di dalam bak mandi fiberglass raksasa yang bocor), terdengar bunyi 'plop' yang menyedihkan diikuti semburan busa beraroma ragi yang memenuhi seluruh ruangan. "Tape singkong?!" pekik Profesor di tengah kabut busa. "Struktur gulanya salah! Ini bencana termal! Ini seperti mencoba menjalankan mobil Formula 1 dengan bensin oplosan!"
+
+## Uji Coba Kolam Lele dan Epifani Nagasari
+
+Setelah insiden tape singkong, Profesor memutuskan bahwa perjalanan ke Sidoarjo terlalu berisiko untuk uji coba awal. "Kita butuh lingkungan yang lebih terkontrol," gumamnya, menatap cetak biru dengan intens. "Kolam ikan lele Pak RT di ujung jalan! Ya! Kedalamannya cukup, visibilitasnya... menantang, dan yang terpenting, dekat jika terjadi keadaan darurat yang melibatkan ledakan berbasis gula!"
+
+Hari uji coba tiba. Di tepi kolam lele yang keruh, di bawah tatapan bingung beberapa anak kecil dan seekor kucing kampung yang skeptis, Profesor Agastya mengenakan Baju Selam Akuatik-Kuliner Hibrida Mark IV. Baju itu tampak seperti persilangan antara astronot Michelin Man dan pajangan toko kue yang terlalu ambisius. Dengan bunyi desisan lembut dari reaktor tape ketannya dan kepulan samar aroma serabi dari filternya, Profesor menceburkan diri ke dalam kolam.
+
+Awalnya hening. Kemudian, permukaan air mulai bergolak hebat. Bukan karena Profesor menemukan resep Kue Lumpur legendaris versi kolam lele, tapi karena sekawanan lele dumbo berukuran monster tiba-tiba mengerubunginya dengan agresif. Mereka tampaknya sangat tertarik – atau mungkin terganggu – oleh aroma serabi yang keluar dari sistem pernapasannya.
+
+Profesor muncul kembali ke permukaan dengan kecepatan yang mengagumkan, terbatuk-batuk air kolam dan serpihan pelet lele, dengan beberapa ekor lele masih mencoba menggigit helm pandannya. "Gagal total!" serunya, sambil menepis seekor lele dari bahunya. "Resepnya tidak ada! Tapi... tapi ini menarik! Lele-lele itu! Mereka membenci atau mencintai aroma serabi! Ini membuka kemungkinan baru!"
+
+Wajahnya bersinar dengan ide baru yang gila. "Mark V! Bukan untuk mencari resep, tapi sebagai... Baju Selam Pengusir Hama Lele Berbasis Aroma Terkendali! Mungkin pakai aroma nagasari? Lele benci nagasari, kan?"
+
+Barns Wijaya, berdiri di tepi kolam, basah oleh cipratan air keruh dan menyaksikan Profesor yang kini bersemangat merancang senjata sonik berbasis aroma kue pisang, memutuskan bahwa petualangan kuliner-akuatiknya sudah cukup. Besok, dia akan kembali ke tumpukan arsipnya. Mungkin tidak seheboh dikejar lele mutan, tapi setidaknya lebih bisa diprediksi dan tidak terlalu berbau tape. Namun, dia tahu, setiap kali dia melihat onde-onde atau mencium aroma getuk, sebagian kecil dari dirinya akan selalu bertanya-tanya tentang Kue Lumpur Nirwana yang hilang dan potensi nagasari sebagai penolak lele. Ibu Parmi, tentu saja, tetap menjual getuknya, sama sekali tidak menyadari bahwa produk sederhananya hampir saja (atau mungkin belum?) mengubah sejarah penyelaman dan pengendalian hama air tawar selamanya.
+
+---
+**Illustration:** "A man in a ridiculously bulky, pastel-green diving suit resembling a giant, puffy pastry is flailing wildly in a murky fish pond. The diving suit has weird tubes emitting faint steam that smells suspiciously like pancakes. Several enormous, angry-looking catfish are aggressively bumping against his bubble helmet, while a small, confused boy and a skeptical cat watch from the pond's edge. The background shows a messy workshop behind a broken radio repair shop sign."

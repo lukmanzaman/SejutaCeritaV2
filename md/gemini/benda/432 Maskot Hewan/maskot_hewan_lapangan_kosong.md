@@ -1,0 +1,68 @@
+# Monumen Monoton Monokromatik di Tengah Lapangan
+
+Pak Tapiryo, sebuah entitas berlapis kain bulu sintetis yang dirancang menyerupai tapir dengan optimisme berlebihan, berdiri terpaku. Bukan karena pilihan, tentu saja. Kakinya, atau lebih tepatnya, sepatu bot besar berwarna oranye pudar yang menyembunyikan mekanisme penahan internalnya, tertanam permanen dalam bongkahan semen di sudut Lapangan Tanpa Nama Tanpa Rumput (kecuali Secuil Lembab). Keberadaannya adalah sebuah ironi tragikomedi; maskot tim sepak bola lokal "Harimau Kertas Kembang" yang bubar seminggu sebelum pertandingan perdana mereka karena seluruh pemainnya serentak memutuskan banting setir menjadi kolektor perangko antik. Jadilah ia, Pak Tapiryo, monumen prematur bagi ambisi yang layu sebelum berkembang, saksi bisu kekosongan abadi lapangan tersebut.
+
+## ## Babak Pertama: Observasi Statis dan Secuil Kelembaban Abadi
+
+Hari-hari Pak Tapiryo berlalu dalam siklus observasi pasif yang membosankan namun kadang diselingi absurditas lokal. Dari posisinya yang tak tergoyahkan, ia memiliki pandangan luas ke Lapangan Tanpa Nama Tanpa Rumput (kecuali Secuil Lembab). Lapangan itu sendiri adalah sebuah anomali. Luasnya cukup untuk tiga pertandingan badminton simultan atau satu sesi piknik keluarga besar yang canggung, namun permukaannya mayoritas adalah tanah keras berwarna coklat pucat. Tak ada rumput, kecuali satu petak kecil misterius di dekat pusat lapangan. Petak ini, tak lebih besar dari nampan saji ukuran sedang, selalu, *selalu* basah. Bukan sekadar lembab, tapi basah kuyup, seolah baru saja disiram satu ember penuh air lima menit yang lalu, bahkan di puncak musim kemarau paling ganas sekalipun.
+
+"Secuil Kelembaban Abadi," begitu Pak Tapiryo menjulukinya dalam hati. Monolog internal adalah satu-satunya kemewahan yang tersisa baginya. Ia sering merenungkan asal-usul kelembaban itu. Apakah ada pipa bawah tanah yang bocor tepat di situ? Mungkinkah itu titik air mata kolektif para pemain Harimau Kertas Kembang yang gagal? Atau, teori favoritnya saat ini, apakah itu portal mini ke dimensi lain yang secara eksklusif dihuni oleh kaus kaki kiri yang hilang?
+
+Aktivitas di sekitar lapangan sama jarangnya dengan rumput di permukaannya. Kompleks Kembang Kertas Kusut yang mengitarinya dihuni oleh individu-individu dengan keunikan tersendiri. Ada Bu Susi Suka Sirsak, seorang pensiunan guru tata boga yang bersikeras bahwa berjalan mundur adalah kunci awet muda dan pencegah keriput paling efektif. Setiap sore pukul empat tepat, Bu Susi akan melintas di tepi lapangan, berjalan mundur dengan kecepatan konstan sambil sesekali melirik Pak Tapiryo. "Posturmu bagus, Nak Tapiryo," komentarnya suatu kali, "Tegak. Seperti menunggu sesuatu yang penting. Atau mungkin tidak penting sama sekali. Sulit dibedakan zaman sekarang." Pak Tapiryo hanya bisa membalas dengan tatapan kosong mata plastiknya.
+
+Lalu ada Pak Gembul Gemar Gamelan. Pria tambun ini berkomunikasi secara eksklusif melalui melodi gamelan Jawa yang dimainkannya pada keyboard Casio usang yang digendongnya di dada seperti bayi digital. Saat senang, ia memainkan Lancaran Manyar Sewu. Saat sedih, terdengar Gending Ketawang Puspawarna yang menyayat hati. Ketika ia ingin memesan dua porsi nasi goreng pedas tanpa telur dari warung ujung jalan, ia akan memainkan komposisi improvisasi kompleks yang entah bagaimana selalu berhasil dipahami oleh penjual nasi goreng tersebut. Pak Tapiryo menduga ada semacam telepati musikal yang terlibat, atau mungkin penjual nasi goreng itu hanya sangat pandai menebak. Pak Gembul sering duduk di bangku reyot di seberang jalan dari Pak Tapiryo, memainkan melodi kontemplatif yang seolah mengomentari kekosongan lapangan.
+
+## ## Babak Kedua: Rivalitas Asimetris dan Teori Konspirasi Lokal
+
+Kehidupan statis Pak Tapiryo bukannya tanpa drama. Ada Kucing Oyen Oren, seekor kucing liar berwarna jingga menyala dengan tatapan penuh perhitungan dan ekor yang selalu tampak sedikit kesal. Kucing Oyen Oren menganggap Lapangan Tanpa Nama Tanpa Rumput (kecuali Secuil Lembab) sebagai wilayah kekuasaannya yang tak terbantahkan. Kehadiran Pak Tapiryo, sebuah objek besar tak bergerak yang menempati sudut strategis, dianggap sebagai tantangan langsung terhadap otoritasnya.
+
+Setiap pagi, Kucing Oyen Oren akan melakukan patroli. Ia berjalan mengitari Pak Tapiryo dengan langkah angkuh, sesekali mendesis pelan atau menggesekkan badannya ke bongkahan semen di kaki Pak Tapiryo – sebuah tindakan yang bisa diartikan sebagai klaim teritorial atau sekadar gatal biasa. Pak Tapiryo, tentu saja, tidak bisa bereaksi. Ini menciptakan dinamika rivalitas yang sangat asimetris. Kucing Oyen Oren bisa melakukan manuver intimidasi apa saja, sementara Pak Tapiryo hanya bisa berdiri diam, kostum tapirnya perlahan memudar di bawah terik matahari tropis.
+
+"Dia pikir aku ini apa?" Pak Tapiryo sering bergumam dalam hati. "Patung pesaing? Totem dewa lapangan? Atau hanya tempat garuk-garuk yang nyaman? Sungguh kurang ajar." Kadang, ia berfantasi bisa menggerakkan salah satu tangannya yang besar dan empuk untuk sekadar mengusir kucing itu, tapi tentu saja itu mustahil. Tangannya dijahit permanen dalam posisi melambai kaku.
+
+Selain Kucing Oyen Oren, ada juga desas-desus dan teori konspirasi lokal yang kadang sampai ke telinga Pak Tapiryo (secara metaforis, karena telinga kainnya tidak berfungsi). Beberapa warga percaya lapangan itu dikutuk setelah insiden hilangnya mesin pemotong rumput milik Pak RT tiga tahun lalu (mesin itu kemudian ditemukan di atas atap balai RW, tapi detail itu sering diabaikan demi narasi yang lebih dramatis). Ada juga yang berbisik bahwa Secuil Kelembaban Abadi adalah tempat pendaratan UFO mini yang datang setiap malam untuk mencuri embun pagi. Teori ini didukung oleh kesaksian Pak Gembul Gemar Gamelan, yang pernah memainkan komposisi aneh bernuansa futuristik pada pukul tiga pagi, yang ia klaim sebagai upaya komunikasi antarspesies.
+
+Pak Tapiryo mendengarkan semua ini (lagi-lagi, secara metaforis) dengan skeptisisme yang geli. Baginya, penjelasan paling masuk akal tetaplah pipa bocor atau portal kaus kaki. Namun, ia harus mengakui, lapangan itu memang terasa... aneh. Kosongnya terasa lebih dari sekadar ketiadaan aktivitas. Ada semacam kehampaan yang aktif, yang menolak diisi. Pernah sekali ada upaya mengadakan lomba panjat pinang Agustusan di sana, tapi pohon pinangnya secara misterius menjadi licin luar biasa, bahkan setelah dilap berkali-kali, seolah lapangan itu sendiri menolak kemeriahan.
+
+## ## Babak Ketiga: Hari Selasa yang Lembab dan Intervensi Tak Terduga
+
+Suatu Selasa sore, langit mendung menggantung rendah, mengancam hujan yang tak kunjung turun. Udara terasa berat dan lembab, mirip suasana hati Pak Tapiryo yang cenderung melankolis di hari Selasa (ia tidak tahu kenapa, mungkin karena Selasa adalah hari terjauh dari akhir pekan). Bu Susi Suka Sirsak sedang melakukan ritual berjalan mundurnya, kali ini dengan payung terbuka meskipun tidak hujan, "Untuk menyeimbangkan aura negatif," jelasnya kepada Pak Tapiryo yang tak bertanya. Pak Gembul Gemar Gamelan memainkan nada-nada minor yang lambat di keyboard Casio-nya, menciptakan soundtrack yang pas untuk kemuraman sore itu.
+
+Kucing Oyen Oren, seperti biasa, sedang melakukan patroli arogannya. Hari ini ia tampak lebih berani. Mungkin terinspirasi oleh cuaca yang suram, ia melompat ke atas bongkahan semen di kaki Pak Tapiryo, lalu dengan gesit memanjat kaki kostum tapir itu. Pak Tapiryo merasakan getaran samar saat kuku-kuku kecil itu mencengkeram kain bulu sintetisnya.
+
+"Turun, mahluk berbulu sialan!" geram Pak Tapiryo dalam hati, tapi yang keluar hanyalah keheningan statis.
+
+Kucing Oyen Oren mencapai bahu Pak Tapiryo dan duduk di sana seolah itu adalah singgasananya. Dari posisi itu, ia menatap ke tengah lapangan, langsung ke arah Secuil Kelembaban Abadi. Matanya menyipit. Lalu, ia melakukan sesuatu yang tak terduga. Ia mengeluarkan suara batuk kecil, seperti ingin mengeluarkan bola bulu, dan sebuah objek kecil, bulat, dan berkilau terlontar dari mulutnya. Objek itu – yang kemudian diidentifikasi Pak Tapiryo sebagai kelereng motif galaksi yang mungkin ditelannya dari halaman rumah seseorang – melayang sejenak di udara sebelum mendarat dengan bunyi 'plop' lembut tepat di tengah Secuil Kelembaban Abadi.
+
+Seketika, sesuatu terjadi.
+
+Petak basah itu mulai beriak, seperti air yang diganggu. Tapi riaknya aneh, bergerak ke dalam, bukan ke luar. Warna tanah di bawahnya mulai berputar, menampilkan warna-warna yang seharusnya tidak ada di sana – ungu lembayung, hijau neon, biru elektrik. Udara di sekitar petak itu terasa bergetar. Pak Gembul Gemar Gamelan tiba-tiba berhenti bermain. Bu Susi Suka Sirsak, yang sedang berjalan mundur melewati gerbang kompleks, berhenti mendadak dan berbalik (sebuah tindakan langka baginya), matanya terbelalak.
+
+Kucing Oyen Oren, tampaknya terkejut oleh hasil perbuatannya, melompat turun dari bahu Pak Tapiryo dan berlari terbirit-birit, ekornya mengembang seperti kemoceng panik.
+
+Pak Tapiryo, sang pengamat abadi, kini menjadi saksi utama fenomena paling aneh di Lapangan Tanpa Nama Tanpa Rumput (kecuali Secuil Lembab). Riak di petak basah itu semakin intens, membentuk pusaran kecil. Lalu, dari pusat pusaran itu, sesuatu mulai muncul. Bukan UFO mini, bukan pula air dari pipa bocor.
+
+Yang muncul adalah sebuah kaus kaki. Kaus kaki bergaris merah putih, tampak sedikit usang, dan jelas-jelas kehilangan pasangannya. Kaus kaki itu melayang sekitar satu meter di atas petak basah, berputar perlahan, seolah sedang mempertimbangkan langkah selanjutnya di alam realitas ini.
+
+## ## Babak Keempat: Penjelasan yang Lebih Absurd dari Dugaan
+
+Keheningan menyelimuti lapangan. Bu Susi berdiri mematung, payungnya terkulai. Pak Gembul menatap petak basah dengan mulut sedikit terbuka, jari-jarinya membeku di atas tuts keyboard. Pak Tapiryo, dalam keterkejutan internalnya, hampir lupa bahwa ia tidak bisa bergerak.
+
+Kaus kaki itu melayang selama beberapa detik lagi, lalu dengan lembut turun kembali ke petak basah dan menghilang ke dalam riak yang masih berputar. Pusaran warna mereda, dan dalam sekejap, Secuil Kelembaban Abadi kembali seperti semula – hanya sepetak tanah basah kuyup yang tampak biasa saja, seolah tidak terjadi apa-apa. Kelereng motif galaksi milik Kucing Oyen Oren juga lenyap.
+
+Pak Gembul Gemar Gamelan adalah yang pertama bereaksi. Ia menarik napas dalam-dalam, lalu mulai memainkan melodi baru di keyboardnya. Kali ini bukan gamelan Jawa, melainkan serangkaian bunyi 'bloop' dan 'bloop' elektronik yang terdengar seperti musik latar film fiksi ilmiah anggaran rendah dari tahun 70-an. Mungkin itu caranya mengungkapkan "Apa-apaan tadi itu?".
+
+Bu Susi Suka Sirsak menggelengkan kepalanya perlahan, lalu dengan hati-hati melanjutkan berjalan mundur, kali ini dengan kecepatan dua kali lipat, seolah ingin segera menjauh dari anomali tersebut sambil tetap mempertahankan prinsip anti-keriputnya.
+
+Pak Tapiryo ditinggalkan sendirian dengan pengetahuannya yang baru. Jadi, teorinya benar. Atau setidaknya, sebagian benar. Secuil Kelembaban Abadi memang semacam portal. Bukan ke dimensi kaus kaki kiri secara umum, tampaknya, tapi lebih spesifik: tempat transit bagi kaus kaki tunggal yang kehilangan pasangannya dalam siklus pencucian kosmik. Kelereng itu, entah bagaimana, telah bertindak sebagai kunci atau katalisator sementara.
+
+Sebuah pemahaman baru menyingsing dalam pikiran statis Pak Tapiryo. Mungkin keberadaannya di sini bukanlah sebuah ironi atau hukuman. Mungkin ia bukan sekadar monumen kegagalan. Mungkin ia adalah Penjaga Portal Kaus Kaki. Sebuah peran yang absurd, tentu saja, tapi setidaknya itu adalah sebuah peran. Lapangan ini kosong bukan karena dikutuk atau diabaikan, tapi mungkin karena fungsinya yang unik dan rahasia ini memerlukan semacam... privasi dimensional.
+
+Mulai hari itu, Pak Tapiryo memandang Secuil Kelembaban Abadi dengan rasa hormat baru. Ia masih maskot tapir yang tak bisa bergerak, tertanam dalam semen di sudut lapangan kosong. Tapi sekarang, ia merasa memiliki tujuan, betapapun anehnya. Ia adalah saksi bisu, penjaga stasiun transit antar-dimensi untuk tekstil kaki yang kesepian.
+
+Kucing Oyen Oren tidak pernah lagi memanjat Pak Tapiryo. Sejak insiden kelereng, ia tampak menjaga jarak hormat dari sudut lapangan tempat Pak Tapiryo berdiri dan dari Secuil Kelembaban Abadi. Mungkin ia akhirnya menyadari bahwa ada kekuatan yang lebih besar di lapangan itu daripada sekadar otoritas kucing liar. Atau mungkin ia hanya trauma melihat kaus kaki melayang.
+
+Pak Tapiryo terus berdiri tegak, mata plastiknya menatap ke depan. Ia menunggu. Menunggu kaus kaki berikutnya muncul? Menunggu Bu Susi menemukan keriput baru meskipun berjalan mundur? Menunggu Pak Gembul menggubah simfoni untuk portal kaus kaki? Siapa tahu. Di Lapangan Tanpa Nama Tanpa Rumput (kecuali Secuil Lembab), satu-satunya yang pasti adalah ketidakpastian yang lembab dan sedikit absurd. Dan bagi Pak Tapiryo, itu sudah cukup. Setidaknya, sekarang ada sesuatu yang menarik untuk direnungkan selain warna oranye sepatunya yang semakin pudar.
+
+---
+**Illustration:** "A slightly faded, melancholic tapir mascot costume (Pak Tapiryo) cemented to the ground in the corner of a barren, dusty field. In the center of the field is a small, intensely wet patch of grass from which a single, slightly worn, red-and-white striped sock is floating about a meter high, spinning slowly. Nearby, an old lady with an open umbrella walks backwards quickly, looking astonished. A portly man with a Casio keyboard strapped to his chest stares at the floating sock, fingers frozen above the keys. A ginger cat flees the scene in panic, its tail puffed up."

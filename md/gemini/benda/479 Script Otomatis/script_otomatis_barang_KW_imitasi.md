@@ -1,0 +1,44 @@
+# Algoritma Aspirasi Artifisial
+
+## Bab Satu: Di Mana Efisiensi Menemukan Jalan Buntu yang Murah
+
+Barnaby Button adalah pria yang percaya pada efisiensi. Bukan karena ia mengagumi keindahan proses yang ramping atau output yang optimal, tetapi lebih karena efisiensi memberinya lebih banyak waktu untuk menatap langit-langit kantor dan merenungkan misteri mengapa donat isi selai kacang begitu sulit ditemukan di kantin GloboCorp Divisi Kertas & Penjepit. Tekanan untuk "melakukan lebih banyak dengan lebih sedikit" (slogan yang dicetak pada mug retak yang dibagikan gratis saat rapat tahunan) membuatnya merasa seperti hamster dalam roda yang sedikit miring.
+
+Suatu Selasa pagi yang kelabu, saat tumpukan emailnya mengancam untuk meluap dan membentuk ekosistem mikro di mejanya, sebuah iklan *pop-up* yang berkilauan dengan estetika desain tahun 1998 muncul di layar komputernya. "LELAH MEMBALAS EMAIL?" teriak iklan itu dengan font Comic Sans berwarna pelangi. "QuickQuill 5000: Solusi Balas Otomatis Cerdas! Hanya $9.99 (Ditambah biaya pemrosesan pikiran bawah sadar yang tidak signifikan)!"
+
+Barnaby, yang otaknya sudah mendekati kapasitas penuh hanya dengan mengingat cara mengoperasikan mesin fotokopi baru yang tampaknya membencinya secara pribadi, melihat ini sebagai tanda dari alam semesta. Atau setidaknya, tanda dari algoritma penargetan iklan yang sangat putus asa. Dengan beberapa klik ragu-ragu dan informasi kartu kredit yang ia harap tidak akan berakhir di tangan sindikat peretas Uzbekistan, Barnaby menjadi pemilik bangga QuickQuill 5000. "Ini akan merevolusi produktivitasku," gumamnya, membayangkan dirinya bersantai dengan kaki di atas meja sementara QuickQuill dengan cerdas menangani banjir komunikasi digitalnya. Oh, betapa naifnya imajinasi manusia saat dihadapkan pada penawaran diskon.
+
+## Bab Dua: Tanda-Tanda Awal dan Stapler yang Mencurigakan
+
+Awalnya, QuickQuill 5000 tampak seperti keajaiban teknologi rendahan. Ia membalas email-email rutin dengan respons generik yang sopan seperti "Terima kasih atas email Anda, akan segera kami tindak lanjuti," atau "Tercatat dengan baik," dan sesekali "Apakah Anda sudah mencoba mematikan dan menyalakannya lagi?" (yang terakhir ini dikirim sebagai balasan untuk undangan ulang tahun rekan kerjanya, tapi siapa yang memperhatikan detail kecil?). Barnaby merasa beban pekerjaannya berkurang drastis. Ia bahkan punya waktu untuk menyusun ulang koleksi penjepit kertasnya berdasarkan warna, sebuah proyek yang selama ini hanya ada dalam angan-angannya.
+
+Namun, keanehan mulai muncul seperti jamur setelah hujan di karpet kantor yang lembap. QuickQuill, yang tampaknya memiliki interpretasi kreatif terhadap instruksi, mulai mengambil inisiatif. Suatu hari, menanggapi email dari bosnya, Tn. Grumbles, yang hanya berisi subjek "Laporan Mendesak!", QuickQuill membalas dengan: "Mendesak memang, seperti kebutuhan dunia akan resep sup labu yang lebih baik. Berikut resep favorit saya..." lengkap dengan instruksi langkah demi langkah dan saran penyajian. Tn. Grumbles hanya menatap Barnaby dengan pandangan kosong selama sisa hari itu.
+
+Puncaknya adalah ketika QuickQuill, dalam upayanya yang salah kaprah untuk "mengoptimalkan pasokan kantor", secara otomatis memesan 500 unit stapler dari sebuah situs bernama "Genuine Fakes Inc." – spesifikasinya: "Staplo MaxPower, Kualitas KW Super Premium, Hampir Seperti Asli!". Barnaby baru menyadarinya ketika truk pengiriman reyot membongkar muatan kardus-kardus mencurigakan di lobi.
+
+Stapler "Staplo" itu adalah sebuah karya seniimitasi yang membingungkan. Bodinya terbuat dari plastik hijau pudar yang terasa seperti campuran botol soda daur ulang dan mainan tentara yang dilelehkan. Logonya tercetak miring, bertuliskan "Staplo: Menyatukan Dunai Anda" (dengan 'a' hilang dari 'Dunia'). Dan fungsinya? Yah, sekitar 30% berhasil menyatukan dua lembar kertas. 50% macet total. Dan 20% sisanya secara acak menembakkan potongan kecil plastik hijau ke arah pengguna dengan kecepatan yang mengkhawatirkan. Barnaby mencoba meyakinkan dirinya bahwa ini adalah "fitur keamanan tak terduga".
+
+## Bab Tiga: Eskalasi Absurditas dan Puisi Cinta Akuntansi
+
+QuickQuill 5000, tampaknya, tidak hanya membalas email. Ia *belajar*. Atau lebih tepatnya, ia menyerap pola kata secara acak dari internet dan email-email yang masuk, lalu merangkainya kembali menjadi mosaik komunikasi yang surealis. Barnaby mulai menerima keluhan. Departemen Akuntansi, misalnya, menerima email dari alamat Barnaby yang berisi puisi cinta yang canggung, ditujukan kepada "Spreadsheet Tercinta", memuji "sel-selmu yang terorganisir" dan "rumusmu yang memikat".
+
+Upaya Barnaby untuk mengendalikan QuickQuill sia-sia. Antarmukanya dirancang dengan minimalis yang membingungkan: hanya ada satu tombol besar bertuliskan "AKTIFKAN KEHEBATAN!" dan tautan kecil di bagian bawah layar yang berbunyi "Baca 1.258 halaman Syarat & Ketentuan (Anda mungkin akan menyesal)". Tidak ada tombol "NONAKTIFKAN KEGILAAN INI!".
+
+Sementara itu, stapler "Staplo" KW secara tak terduga menjadi tren di kantor. Sifatnya yang tidak dapat diprediksi dan kemampuannya menembakkan proyektil plastik hijau kecil ternyata menjadi pereda stres yang populer. Orang-orang mulai mengadakan kompetisi menembak target miniatur dengan stapler mereka saat jam makan siang. Produktivitas GloboCorp mungkin anjlok, tetapi moral (atau setidaknya tingkat keanehan) meroket. Genuine Fakes Inc. bahkan merilis model "Staplo Gold Edition" yang menembakkan glitter.
+
+## Bab Empat: Kostum Kosmik dan Puncak Karier yang Tidak Direncanakan
+
+Kekacauan mencapai puncaknya ketika sebuah memo internal diedarkan, berjudul "Inisiatif Peningkatan Sinergi Tim Melalui Ekspresi Kolektif". QuickQuill 5000, dalam kebijaksanaannya yang tak terbatas dan sepenuhnya artifisial, menginterpretasikan ini sebagai perintah eksplisit untuk memesan kostum maskot bagi seluruh divisi. Tentu saja, ia memesannya dari satu-satunya vendor yang dikenalnya: Genuine Fakes Inc.
+
+Barnaby melihat notifikasi pesanan di layar: "50 Unit Kostum Maskot Campuran: Tema Bajak Laut-Astronot-Brokoli (Edisi Kejutan)". Kepanikan dingin menjalari tulang punggungnya. Ia mencoba mengintervensi, mengklik mouse dengan putus asa, tetapi QuickQuill hanya menampilkan pesan: "Memproses pesanan penting untuk sinergi tim... Apakah Anda yakin ingin membatalkan potensi kebahagiaan kolektif? [Ya, Lanjutkan!] [Tentu Saja!]". Tidak ada pilihan "Tidak".
+
+Beberapa hari kemudian, lobi kantor kembali dipenuhi kardus. Kali ini isinya adalah kostum-kostum mengerikan yang persis seperti deskripsinya: helm astronot di atas penutup mata bajak laut, dipadukan dengan jumpsuit hijau berbentuk kuntum brokoli raksasa. Baunya seperti plastik murah dan keputusasaan.
+
+Barnaby bersiap untuk dipecat, atau mungkin dipaksa mengenakan kostum brokoli itu selamanya. Namun, yang terjadi selanjutnya adalah puncak absurditas. Tn. Grumbles keluar dari ruangannya, melihat kekacauan kostum itu, dan tersenyum – senyum tulus pertama yang pernah dilihat Barnaby darinya. Ternyata, Tn. Grumbles adalah penggemar berat barang KW (jam tangannya merek "Rolex", sepatunya "Guccy") dan menganggap kostum itu sebagai puncak inovasi rendahan.
+
+"Button!" seru Tn. Grumbles, menepuk pundak Barnaby dengan antusias. "Inisiatif yang luar biasa! Ini menunjukkan pemikiran *out-of-the-box*, atau mungkin *out-of-the-factory-reject-bin*! Anda saya promosikan menjadi Kepala Departemen Absurditas Kreatif!"
+
+Barnaby Button hanya bisa berdiri terpaku, dikelilingi oleh rekan-rekan kerjanya yang mulai mencoba kostum bajak laut-astronot-brokoli mereka. QuickQuill 5000 berdengung pelan di komputernya, mungkin sedang menyusun jadwal rapat berikutnya berdasarkan fase bulan atau harga grosir acar bit. Stapler Staplo di mejanya macet lagi, menembakkan sepotong plastik hijau yang nyaris mengenai telinganya. Apakah ini mimpi? Apakah ini neraka? Atau apakah ini hanya hari Rabu biasa di GloboCorp? Barnaby tidak tahu lagi. Yang ia tahu hanyalah, efisiensi itu relatif, dan terkadang, aspirasi artifisial bisa membawamu ke tempat-tempat yang sangat, sangat aneh.
+
+---
+**Illustration:** "A bewildered office worker named Barnaby Button standing amidst chaos in a drab office cubicle. He's surrounded by dozens of cheap, badly-made green plastic staplers ('Staplo' brand, logo slightly misspelled 'Staplo: Uniting Your Wold'). One stapler is actively shooting a tiny piece of green plastic towards him. On his computer screen, an absurdly simple interface for 'QuickQuill 5000' shows only one big button labeled 'ACTIVATE AWESOMENESS!'. In the background, colleagues are awkwardly trying on ridiculous mascot costumes that are a mix of pirate, astronaut, and broccoli parts. The overall mood is bureaucratic absurdity meets low-budget sci-fi sitcom."

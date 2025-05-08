@@ -1,0 +1,46 @@
+# Gemerlap Zaman Sebelum Logika
+
+## Penemuan yang Lebih Membingungkan Daripada Api
+
+Bagi suku Neanderthal yang mendiami lembah yang (secara geografis tidak penting, namun secara dramatis sangat krusial) diapit oleh dua tebing curam dan satu sungai yang arusnya selalu berlawanan arah dengan keinginan para penyeberang, konsep 'nilai' adalah sesuatu yang sangat pragmatis. Gigi Sabertooth? Berharga, karena membuktikan Anda cukup cepat atau cukup beruntung untuk tidak menjadi makan siangnya. Kulit beruang? Sangat berharga, terutama saat musim dingin memutuskan untuk datang lebih awal dan lebih pemarah dari biasanya. Batu yang bagus untuk membuat kapak? Tak ternilai, setidaknya sampai kapak itu patah saat mengenai tengkorak badak berbulu yang keras kepala.
+
+Maka, bisa dibayangkan kebingungan kolektif yang melanda suku tersebut pada suatu Selasa pagi (konsep Selasa belum ditemukan, tapi anggap saja begitu demi kenyamanan naratif) ketika Grog si Pemburu-yang-Kadang-Berhasil menemukan sebuah gundukan benda aneh di bawah pohon ek yang tampak sama bosannya dengan pohon-pohon ek lainnya. Benda-benda itu berkilauan. Sangat berkilauan. Lebih berkilauan daripada mata rusa yang terkejut sesaat sebelum bertemu ujung tombak, atau bahkan lebih berkilauan daripada embun pagi di jaring laba-laba raksasa yang untungnya sudah punah.
+
+Grog, yang otaknya dirancang untuk memproses ancaman predator dan lokasi buah beri terbaik, bukan estetika murahan, hanya mengerjap. "Batu... bersinar?" gumamnya, sebuah kalimat yang dianggap puncak kefasihan di sukunya. Dia menyodok tumpukan itu dengan ujung tombaknya. Tidak menggeram. Tidak lari. Tidak meledak. Kesimpulannya: mungkin aman. Dia memungut satu benda berbentuk lingkaran dengan batu bening besar di tengahnya. Rasanya... aneh. Tidak dingin seperti batu, tidak hangat seperti kayu. Ringan. Terlalu ringan.
+
+Penemuan ini, tentu saja, segera menarik perhatian seluruh suku, meninggalkan separuh mamut yang belum selesai dikuliti dan perdebatan sengit tentang siapa yang terakhir kali melihat alat pembuat api.
+
+## Kegilaan Berkilau Melanda Lembah
+
+Oog, sang kepala suku, yang posturnya mengesankan dan volume suaranya bisa menyaingi longsoran batu, adalah yang pertama tiba. Dengan otoritas yang hanya bisa dimiliki oleh seseorang yang bisa mematahkan tulang paha dengan satu tangan (miliknya sendiri, dalam sebuah insiden yang melibatkan jamur halusinogen dan kesalahpahaman tentang konsep 'kursi'), dia menyingkirkan Grog.
+
+"Ini!" raung Oog, mengangkat kalung plastik murahan dengan liontin sebesar kepalan tangannya. Manik-manik hijaunya memantulkan sinar matahari dengan cara yang hampir menghina hukum fisika Zaman Batu. "Ini adalah... Gigi Dewa Langit! Aku akan memakainya di kepalaku!" Dan dia pun melakukannya, menyangkutkan rantai tipis itu di antara rambutnya yang kusut dan berminyak, tampak seperti korban mode antar-zaman yang sangat, sangat malang.
+
+Sementara itu, Unga, yang dianggap sebagai ikon gaya suku (dia yang pertama kali berpikir untuk mengikat bunga liar di rambutnya, sebuah inovasi yang disambut dengan dengusan kolektif tetapi diam-diam ditiru), melihat peluang emas. Dia meraih sepasang anting-anting klip berbentuk kupu-kupu emas imitasi. Masalahnya, konsep lubang di daun telinga untuk tujuan dekoratif belum terpikirkan. Unga menghabiskan setengah jam berikutnya mencoba menempelkan anting-anting itu ke telinganya menggunakan lumpur, getah pinus, dan akhirnya, campuran air liur dan debu yang meragukan. Hasilnya lebih mirip infeksi telinga yang meriah daripada pernyataan mode.
+
+Grok, satu-satunya yang tampaknya masih memiliki sisa-sisa sel otak yang berfungsi untuk tujuan selain berburu atau menggerutu, memandangi sebuah cincin plastik dengan 'berlian' palsu. Dia mencoba menggigitnya. Terlalu keras. Dia mencoba menggoreskannya pada batu. Tidak meninggalkan bekas. Dia mencoba membakarnya dengan ranting membara. Benda itu meleleh dengan bau yang sangat tidak alami, seperti mamut yang mencoba memasak dirinya sendiri dengan bahan kimia aneh. "Bukan batu... bukan tulang... bukan kayu..." pikirnya keras, proses berpikir yang nyaris membuat kepalanya berasap. "Mungkin... batu yang sakit?"
+
+Zog, sang dukun suku, yang tugas utamanya adalah menafsirkan suara guntur dan mengusir roh jahat (biasanya dengan melolong lebih keras dari roh tersebut), melihat perkembangan ini dengan cemas. Otoritas spiritualnya terancam oleh kilauan murahan ini. "Hati-hati!" serunya, mengangkat tongkat ritualnya yang dihiasi tulang-belulang mencurigakan. "Itu adalah... Air Mata Bintang yang Membeku! Pertanda... sesuatu! Mungkin baik, mungkin buruk! Hanya aku yang bisa tahu!" Matanya, bagaimanapun, terus melirik sebuah gelang manik-manik biru berkilau yang tampak sangat cocok untuk menghiasi tongkatnya.
+
+## Zaman Plastik Dimulai (Secara Tidak Sengaja)
+
+Dalam beberapa hari, lembah itu berubah. Perburuan menjadi kurang penting dibandingkan mencari 'batu bersinar' lagi. Neanderthal yang sebelumnya puas dengan lumpur sebagai aksesori kini saling memamerkan kalung plastik patah dan bros yang kehilangan penjepitnya. Oog, dengan 'Gigi Dewa Langit' bertengger miring di kepalanya, menjadi semakin arogan, menuntut porsi daging terbaik hanya karena 'mahkota'-nya lebih berkilau.
+
+Unga, setelah menyerah pada anting-anting, menemukan sebuah gelang kaki manik-manik dan memakainya di pergelangan tangannya, bersikeras bahwa itu membuatnya berlari lebih cepat (spoiler: tidak). Pertengkaran kecil meletus hampir setiap jam memperebutkan pecahan plastik berwarna atau manik-manik yang terlepas. Produktivitas suku anjlok. Bahkan badak berbulu yang biasanya diganggu kini bisa merumput dengan tenang, bertanya-tanya ke mana perginya para pengganggu berisik itu.
+
+Grok melanjutkan eksperimennya. Dia menemukan bahwa benda-benda itu tidak larut dalam air, tidak bisa diasah menjadi senjata, dan sama sekali tidak berguna untuk menghangatkan badan. Dia mencoba menjelaskan temuannya kepada Oog, tapi kepala suku itu terlalu sibuk mengagumi pantulan dirinya yang terdistorsi di permukaan liontin plastiknya. "Ini kekuatan, Grok! Kekuatan kilauan!" raung Oog. Grok hanya bisa menghela napas, sebuah suara yang sangat mirip dengan udara keluar dari ban kempes, seandainya ban sudah ditemukan.
+
+## Akhir dari Sebuah Era (Gemerlap)
+
+Klimaks dari kegilaan berkilau ini datang dengan cara yang sama absurdnya dengan permulaannya. Saat Oog mencoba mengesankan suku dengan melompat-lompat di atas batu besar sambil memamerkan 'mahkota'-nya, rantai tipis itu akhirnya menyerah pada hukum gravitasi (sebuah hukum yang belum dirumuskan tetapi sangat efektif). Kalung itu jatuh dan pecah berkeping-keping di atas batu. Keheningan melanda. Oog menatap pecahan plastik hijau itu seolah-olah alam semesta baru saja runtuh. "Gigi Dewa... patah?" bisiknya ngeri.
+
+Di sudut lain, Zog, yang akhirnya berhasil 'meminjam' gelang biru itu dari tumpukan barang bukti untuk 'ritual pemurnian', secara tidak sengaja menjatuhkannya ke dalam api unggun. Gelang itu meleleh menjadi gumpalan biru berasap yang baunya lebih buruk dari kaus kaki mammoth basah. "Roh api... menolak persembahan!" pekiknya, mencoba menyelamatkan reputasinya.
+
+Unga, saat mencoba mengambil buah beri dari semak berduri, menyangkutkan gelang barunya. Dengan tarikan frustrasi, gelang itu putus, manik-maniknya berhamburan ke segala arah, beberapa bahkan mengenai seekor kelinci yang lewat, yang tampak sangat terhina.
+
+Perlahan, sangat perlahan, suku itu mulai menyadari sesuatu. Benda-benda berkilauan ini rapuh. Bau saat terbakar. Tidak bisa dimakan. Tidak menghangatkan. Dan yang terpenting, tidak membantu saat berhadapan dengan beruang gua yang sedang marah.
+
+Grok mengamati semua ini dengan kepuasan yang getir. Dia mengambil salah satu pecahan 'berlian' palsu dari cincin yang dia analisis. Dia melemparkannya ke sungai. Benda itu tenggelam tanpa suara, tanpa kilauan berarti di bawah air keruh. Mungkin, pikirnya, batu biasa yang bisa diasah menjadi kapak jauh lebih berharga. Setidaknya, batu biasa tidak berpura-pura menjadi sesuatu yang bukan dirinya. Suku itu, secara kolektif dan tanpa kata, kembali pada kesibukan mereka yang lebih penting: mencari makan malam dan mencoba untuk tidak dimakan sebagai makan malam. Kilauan itu terlupakan, setidaknya sampai penjelajah waktu berikutnya kehilangan kotak perhiasannya.
+
+---
+**Illustration:** "A comical scene in a prehistoric cave setting. A burly Neanderthal chieftain (Oog) proudly wears a ridiculously large, gaudy green plastic necklace askew on his messy hair like a crown. Another Neanderthal (Unga) is trying to stick a shiny plastic butterfly clip-on earring to her earlobe with mud, looking frustrated. In the foreground, a more thoughtful Neanderthal (Grok) is poking a cheap plastic 'diamond' ring with a stick, looking utterly bewildered. In the background, a shaman-like Neanderthal (Zog) eyes a sparkly blue plastic bracelet near the campfire with covetous intent. The overall style is cartoonish and absurd, highlighting the clash between primitive life and cheap modern trinkets."

@@ -1,0 +1,42 @@
+# Sabun Biru Invasi Merah
+
+## Insiden Kamar Mandi Terbuka dan Pelanggaran Aroma Pribadi
+
+Mortimer Pringgle adalah pria yang menyukai keteraturan. Bukan jenis keteraturan yang membosankan seperti menyusun kaus kaki berdasarkan hari atau alfabet, tetapi keteraturan yang lebih agung, yang menyangkut harmoni kosmik kecil di halaman belakang rumahnya. Termasuk di dalamnya, ritual mandi sore di pancuran *outdoor*-nya yang agak eksentrik, sebuah instalasi yang menurut tetangganya, Brenda Gasket, "agak mencurigakan tapi setidaknya menghadap tembok." Inti dari ritual ini bukanlah airnya (yang sering kali agak terlalu dingin), melainkan Sabun Mandi Cair "Ocean Breeze Serenity". Bagi Mortimer, itu bukan sekadar sabun; itu adalah simfoni aroma pinus pantai, deburan ombak imajiner, dan sedikit nada—yang selalu ia curigai—mirip kacang kenari panggang yang samar namun menggoda. Sabun ini adalah jangkar kewarasannya di dunia yang semakin kacau.
+
+Maka, bisa dibayangkan betapa hancurnya alam semesta pribadi Mortimer ketika suatu Selasa sore, botol "Ocean Breeze Serenity" yang baru setengah terpakai itu lenyap dari tempatnya di rak pancuran. Lenyap. Hilang. Menguap. Tidak ada jejak, kecuali genangan air yang mengering dan perasaan pelanggaran yang mendalam. "Anak-anak nakal," gumam Mortimer, sambil mengepalkan tangannya. Atau mungkin, pikirnya kemudian, seekor burung murai yang sangat ambisius dengan selera barang mewah yang aneh. Ia memutuskan untuk lebih waspada.
+
+## Eskalasi Kranial dan Konfrontasi Berkaki Empat
+
+Botol pengganti, yang dibeli dengan perasaan sedikit jengkel karena pengeluaran tak terduga, bertahan tepat dua puluh tujuh jam sebelum mengalami nasib serupa. Kali ini, Mortimer menemukan bukti: jejak kaki kecil berlumpur di ubin pancuran. Terlalu kecil untuk anak-anak, terlalu empat jari untuk burung murai. Ini adalah karya mamalia. Mamalia kecil yang kurang ajar.
+
+Malam berikutnya, berbekal senter, termos berisi teh kamomil suam-suam kuku, dan tekad baja, Mortimer melakukan pengintaian dari balik jendela dapur. Menjelang tengah malam, ketika kebosanan hampir mengalahkannya, sesosok makhluk berkelebat di bawah sinar bulan. Seekor tupai. Bukan sembarang tupai suburban yang gemuk dan puas diri, tetapi spesimen yang tampak ramping, waspada, dengan kilatan mata yang menurut Mortimer—dalam kondisi kurang tidur dan tertekan—memancarkan kecerdasan licik yang tidak wajar. Tupai itu mendekati pancuran, mengendus-endus udara, lalu dengan ketangkasan yang mengerikan, mulai mencoba membuka tutup botol "Ocean Breeze Serenity" yang baru.
+
+"AHA!" teriak Mortimer dalam hati, takut mengagetkan si pelaku. Dia bergegas keluar, hanya mengenakan piyama flanel dan sandal kelinci (warisan dari bibi buyutnya yang eksentrik). Tupai itu, terkejut namun tidak gentar, menjatuhkan botol itu dengan bunyi gedebuk pelan dan melesat ke atas pohon ek kuno di sudut taman. Mortimer hanya bisa menatap botol sabunnya yang kini sedikit penyok dan reputasinya yang semakin ternoda di mata fauna lokal.
+
+Perang telah dimulai. Mortimer mencoba segala cara. Bubuk cabai ditaburkan di sekitar pancuran; tupai itu terlihat menjilatinya dengan ekspresi yang bisa diartikan sebagai "kurang pedas". Alat pengusir ultrasonik dipasang; itu hanya berhasil membuat kucing Persia milik Brenda Gasket mengalami krisis kepercayaan diri selama tiga hari. Jaring dipasang; tupai itu mengunyahnya seperti spaghetti alot.
+
+Brenda, saat dipaksa mendengar keluhan Mortimer untuk kelima kalinya minggu itu, menawarkan teori. "Mungkin dia suka warnanya, Mortimer? Biru kan menenangkan." Mortimer menepis gagasan itu sebagai simplistik yang menyedihkan. Ini lebih dalam. Ada konspirasi di sini, mungkin melibatkan jaringan tupai internasional yang mengincar produk kebersihan kelas atas. Dia mulai melihat tupai itu di mana-mana—mengintip dari balik pot bunga, berlari di kabel telepon dengan gaya mengejek, duduk di pagar sambil seolah-olah sedang menilai pilihan cat rumahnya. Paranoia Mortimer berkembang biak lebih cepat dari jamur di musim hujan. Dia yakin tupai itu sedang membangun semacam sarang biru lengket yang aneh, atau mungkin menggunakannya untuk ritual tupai pagan yang tidak bisa dipahami oleh akal manusia biasa.
+
+## Perangkap Agung dan Pencerahan Pohon Ek
+
+Putus asa, Mortimer merancang Perangkap Tupai Definitif™. Rencananya melibatkan katrol yang dipinjam (tanpa izin) dari gudang Brenda, sebotol sabun murah beraroma lavender sebagai umpan, dan gnome taman kesayangannya (bernama Reginald) sebagai penjaga kehormatan yang akan memicu mekanisme saat disentuh. Dia meletakkan botol "Ocean Breeze Serenity" yang asli—kesalahan fatal—di bangku terdekat sebagai cadangan moral.
+
+Malam penyergapan tiba. Mortimer bersembunyi di balik semak rhododendron, jantungnya berdebar lebih kencang daripada saat ia salah mengisi formulir pajak. Tupai itu muncul, mendekati pancuran dengan hati-hati. Ia mengabaikan botol lavender murahan itu sepenuhnya. Ia melirik Reginald si gnome dengan tatapan yang Mortimer tafsirkan sebagai penghinaan intelektual. Lalu, dengan gerakan secepat kilat yang menentang hukum fisika dasar, tupai itu melompat ke bangku, menyambar botol "Ocean Breeze Serenity" *asli*, dan melesat—bukan ke perangkap—tetapi langsung ke atas pohon ek kuno yang menjulang, satu-satunya pohon jenis itu di radius beberapa kilometer. Perangkap Mortimer tetap tak tersentuh, sunyi senyap, sebuah monumen kegagalan rekayasa amatir.
+
+Kalah telak, Mortimer hanya bisa terduduk lemas di rumput yang lembap. Dia memperhatikan tupai itu. Anehnya, makhluk itu tidak mencoba meminum sabun tersebut, atau menggunakannya untuk melapisi sarangnya. Sebaliknya, dengan gerakan yang hampir seremonial, ia mulai menggosokkan sedikit cairan biru itu ke kulit kayu pohon ek. Beberapa saat kemudian, seperti ditarik oleh sinyal tak terlihat, beberapa tupai lain muncul dari kegelapan, mendekati area yang diolesi sabun dengan penuh minat.
+
+Saat itulah sebuah ingatan samar muncul di benak Mortimer. Sebuah artikel yang pernah ia baca tentang jenis pohon ek langka ini. Kacangnya, yang sudah puluhan tahun tidak pernah berbuah, konon memiliki aroma unik yang berfungsi sebagai semacam sinyal kimia kompleks bagi tupai lokal. Aroma yang, menurut artikel itu, secara kebetulan digambarkan sebagai campuran "udara laut dan... kacang eksotis".
+
+"Ocean Breeze Serenity". Sebuah kebetulan kosmik di departemen riset dan pengembangan perusahaan sabun. Tupai itu tidak jahat. Tupai itu tidak terobsesi dengan kebersihan pribadi. Tupai itu hanya... putus asa. Mencoba meniru panggilan alam yang hilang dengan satu-satunya aroma artifisial yang cukup mendekati, yang secara kebetulan ditemukan di pancuran luar ruangan milik seorang pria paruh baya yang sedikit obsesif.
+
+## Gencatan Senjata Aromatik dan Sabun Baru yang Kurang Menarik
+
+Mortimer merasakan campuran aneh antara kejengkelan yang tersisa dan gelombang simpati yang tak terduga. Ini bukan tentang dia, atau sabunnya. Ini adalah drama ekologi kecil yang dipentaskan dengan properti kamar mandi.
+
+Keesokan harinya, Mortimer melakukan sesuatu yang tidak terpikirkan seminggu sebelumnya. Dia menuangkan sedikit "Ocean Breeze Serenity" ke dalam tutup botol dan meletakkannya dengan hati-hati di dekat pangkal pohon ek. Sebuah persembahan damai, yang akan dijatah dengan ketat, tentu saja. Untuk ritual mandinya sendiri, dia terpaksa beralih ke merek lain yang ditemukannya di bagian diskon supermarket: "Ledakan Karbol Industri". Aromanya kurang menenangkan, lebih mirip rumah sakit hewan, tapi setidaknya tupai-tupai itu tampaknya tidak tertarik.
+
+Brenda Gasket, ketika diberitahu tentang gencatan senjata ini, hanya mengangkat bahu. "Sudah kubilang kan, Mortimer," katanya, "pasti karena bentuk botolnya bagus." Mortimer hanya tersenyum tipis. Beberapa misteri alam semesta memang lebih baik dinikmati dalam kesalahpahaman yang membahagiakan.
+
+---
+**Illustration:** "A squirrel, looking determined and slightly maniacal, meticulously rubbing blue shower gel from a fancy bottle onto the bark of a large, ancient oak tree at night, while several other squirrels watch with intense interest from nearby branches. In the background, a man in bunny slippers and flannel pajamas (Mortimer) watches from behind a bush with a look of bewildered understanding on his face. The scene should have a slightly absurd, moonlit glow."

@@ -1,0 +1,50 @@
+# Protokol Anti Gatal Tingkat Lanjut
+
+## Episode Satu Di Mana Sebuah Ancaman Mikro Mengguncang Fondasi Kebersihan Makro
+
+Puri Higienis Sejahtera bukanlah sekadar nama. Ia adalah sebuah manifesto, sebuah kredo, sebuah gaya hidup yang dianut dengan tingkat keseriusan yang biasanya hanya ditemukan pada orang-orang yang menyortir koleksi perangko berdasarkan spektrum warna tak kasat mata. Di kompleks perumahan ini, debu dianggap sebagai entitas kriminal, bakteri adalah musuh negara nomor satu, dan rumput liar diperlakukan dengan kecurigaan yang sama seperti agen mata-mata asing yang menyamar sebagai tukang kebun.
+
+Di jantung benteng kemurnian ini, tinggallah Barnaby Kliwon. Barnaby bukanlah sekadar penghuni; dia adalah penjaga gerbang kuil kebersihan, seorang ksatria lapis baja disinfektan yang berperang tanpa henti melawan invasi mikroorganisme. Obsesinya terhadap higienitas begitu legendaris, sampai-sampai burung-burung pun dilaporkan berpikir dua kali sebelum buang air di atas atap rumahnya, takut akan pembalasan kimiawi yang tak terhindarkan. Hari-harinya dihabiskan dengan mengelap permukaan yang sudah mengilap, menyemprot udara dengan cairan yang menjanjikan pemusnahan 99.9999% dari segala sesuatu yang berani hidup tanpa izin tertulis darinya, dan memandang dunia luar melalui jendela yang begitu bersih hingga seringkali ia menabraknya karena mengira itu tidak ada.
+
+Pagi itu, seperti seribu pagi sebelumnya, dimulai dengan ritual penyucian. Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas atau mungkin hanya karena keisengan belaka, memutuskan untuk menyuntikkan sedikit kekacauan ke dalam dunia Barnaby yang tertata rapi. Saat tangannya yang bersarung lateks rangkap tiga meraih gagang pintu depan—sebuah gagang pintu yang terbuat dari paduan titanium anti-sidik jari yang dipoles setiap jam—ia merasakan sesuatu. Sesuatu yang… berbulu.
+
+Bagi orang normal, ini mungkin hanya gangguan kecil. Bagi Barnaby Kliwon, ini adalah Kode Merah Tingkat Omega. Matanya melebar, napasnya tercekat di tenggorokan yang sudah disemprot antiseptik. Di sana, dengan keangkuhan yang tak termaafkan, menempel sesosok makhluk—kecil, hijau kehitaman, dan yang paling mengerikan, ditutupi rambut-rambut halus yang seolah mengejek seluruh prinsip hidupnya. Seekor ulat bulu.
+
+## Episode Dua Di Mana Kepanikan Menjadi Komoditas dan Akal Sehat Dijual Murah
+
+"Invasi!" teriak Barnaby, mundur teratur seolah baru saja berhadapan dengan naga berkepala tiga yang bersin. Teriakan itu menggema di lorong rumahnya yang steril, memantul dari dinding yang baru saja di-steam. Dalam hitungan detik, Protokol Kebersihan Darurat Tingkat Omega diaktifkan. Ini bukanlah latihan.
+
+Berita menyebar lebih cepat daripada spora jamur di roti tawar yang terlupakan. Melalui grup WhatsApp kompleks yang bernama "Zona Bebas Kuman 24/7", Barnaby menyiarkan peringatan darurat, lengkap dengan foto close-up ulat bulu yang diambil dengan resolusi mengerikan. "PERHATIAN SEMUA WARGA! ANCAMAN BIOLOGIS TERDETEKSI DI SEKTOR ALPHA-GAMMA-SEVEN (Gagang Pintu Depan Rumah Saya)! INI BUKAN LATIHAN! ULANGI, INI BUKAN LATIHAN!"
+
+Kepanikan, seperti yang sering terjadi di Puri Higienis Sejahtera, menular lebih cepat daripada flu burung di pasar unggas yang padat. Nyonya Pramesti, yang dikenal memiliki koleksi pembersih tangan terbanyak di belahan bumi selatan, langsung memerintahkan penguncian total rumahnya, membungkus jendela dan pintu dengan plastik wrap food-grade. Pak Hardiman, seorang pensiunan insinyur yang yakin semua masalah bisa diselesaikan dengan tenaga vakum yang cukup, terlihat mencoba menyedot halaman depannya dengan vacuum cleaner industrinya, berharap bisa menangkap ulat bulu lain yang mungkin bersembunyi.
+
+Barnaby, kini mengenakan pakaian hazmat darurat yang terbuat dari tujuh lapis plastik sampah bening, jas hujan kuning cerah, dan helm sepeda motor yang dimodifikasi dengan filter udara akuarium, mengambil alih komando. "Bentuk Satgas Anti-Serangga Merayap!" perintahnya melalui megafon yang disterilkan. "Prioritas utama: identifikasi, isolasi, dan eliminasi total dengan tingkat prasangka ekstrem!"
+
+Teori konspirasi pun mulai merebak seperti jamur di musim hujan. Ada yang menduga ini adalah serangan terencana dari kompleks sebelah, "Kampung Becek Riang", yang iri dengan tingkat kebersihan Puri Higienis Sejahtera. Yang lain berspekulasi ini adalah mutasi baru akibat penggunaan pestisida berlebihan—sebuah ironi yang luput dari perhatian semua orang. Barnaby sendiri curiga ini adalah *Caterpillaris Horribilis Sanitarium*, spesies ulat bulu legendaris yang konon bulunya bisa menembus sarung tangan lateks dan menyebabkan kegilaan higienis permanen. Nama ilmiah ini, tentu saja, ia ciptakan sendiri di tempat.
+
+## Episode Tiga Di Mana Senjata Pamungkas Dilepaskan dan Efek Sampingnya Lebih Menarik Daripada Masalah Awal
+
+Pertempuran melawan satu ulat bulu (yang kemungkinan besar sudah lama kabur atau tertidur pulas di bawah daun) mencapai puncaknya. Barnaby, merasa metode konvensional tidak memadai, mengeluarkan senjata pamungkasnya: sebotol semprotan disinfektan berukuran jumbo bermerek "Total Annihilation 9000". Benda ini dibelinya dari saluran belanja tengah malam, dijanjikan mampu "membasmi 99.9999% kuman, bakteri, virus, jamur, spora, entitas mikroskopis lainnya, dan kemungkinan besar juga harapan hidup Anda jika terhirup terlalu banyak." Peringatan di labelnya begitu kecil hingga memerlukan mikroskop elektron untuk membacanya.
+
+Dengan teriakan perang yang teredam oleh helmnya, Barnaby menyemprotkan cairan kimia itu ke gagang pintunya, ke udara di sekitarnya, ke halaman depan, dan sedikit ke arah kucing tetangga yang malang karena kebetulan lewat. Kabut kimia dengan bau aneh—campuran antara lemon sintetis, klorin, dan sesuatu yang tak terlukiskan seperti kaus kaki basah yang terbakar—menyelimuti area tersebut.
+
+Beberapa jam kemudian, keanehan mulai terjadi. Bukan, ulat bulunya tidak meleleh menjadi genangan hijau seperti yang diharapkan Barnaby. Sebaliknya, warga Puri Higienis Sejahtera mulai mengeluhkan gejala aneh. Gatal-gatal hebat yang tidak bisa dijelaskan. Ruam merah muda berpola aneh yang muncul di lengan dan leher. Beberapa bahkan melaporkan melihat kilatan cahaya ungu setiap kali mereka menggaruk.
+
+Tentu saja, semua menyalahkan ulat bulu terkutuk itu. "Pasti bulunya!" seru Nyonya Pramesti, mengoleskan lapisan salep anti-gatal ke-delapannya. "Ini pasti penyakit impor dari Kampung Becek Riang!"
+
+Namun, ada satu detail kecil yang terlewatkan. Seekor anak kecil dari rumah ujung jalan, yang kebetulan menemukan ulat bulu asli yang menjadi sumber kepanikan (ia menamainya "Bulu Geli"), memperhatikan sesuatu yang aneh. Bulu Geli tidak membuatnya gatal sama sekali. Malah, setelah terkena sisa-sisa semprotan Barnaby yang terbawa angin, Bulu Geli mulai bersinar samar dalam gelap dan mengeluarkan aroma yang mirip permen karet rasa stroberi. Anak itu mengira ia baru saja mendapatkan hewan peliharaan ajaib.
+
+## Episode Empat Di Mana Kebenaran Itu Lebih Lengket dan Berbau Kimia Daripada Seekor Ulat
+
+Kebenaran akhirnya terungkap, bukan melalui investigasi canggih, tetapi karena Pak Hardiman, dalam upayanya menyedot habis semua potensi ancaman, secara tidak sengaja menyedot botol kosong "Total Annihilation 9000" milik Barnaby. Saat membersihkan kantong vakumnya, ia menemukan label peringatan yang setengah terlepas. Dengan kaca pembesar koleksi perangkonya, ia berhasil membaca tulisan super kecil: "PERINGATAN: Dapat menyebabkan iritasi kulit parah, ruam berpola acak, halusinasi visual ringan (termasuk kilatan ungu), dan aroma permen karet palsu pada serangga tertentu jika digunakan secara berlebihan di ruang tertutup atau pada hari Selasa."
+
+Ternyata, *Caterpillaris Horribilis Sanitarium* adalah makhluk yang sepenuhnya tidak berbahaya. Bulunya hipoalergenik. Ancaman biologis sebenarnya bukanlah makhluk merayap berbulu itu, melainkan perang kimia skala kecil yang dilancarkan oleh Barnaby dan kepanikan massal yang dipicu oleh obsesi kolektif terhadap kesterilan absolut. Gejala mengerikan yang dialami warga adalah kombinasi dari reaksi alergi terhadap campuran berbagai disinfektan dan efek samping langsung dari "Total Annihilation 9000".
+
+Puri Higienis Sejahtera pun harus menjalani proses dekontaminasi—bukan dari ulat bulu, tetapi dari residu kimia pembersih mereka sendiri. Ironisnya, proses ini melibatkan tim profesional yang menggunakan bahan kimia yang lebih kuat lagi, meninggalkan aroma pinus sintetis yang bertahan selama berminggu-minggu.
+
+Barnaby Kliwon, alih-alih dihukum, malah 'dipromosikan' menjadi Kepala Divisi Pengawasan Higienitas dan Protokol Darurat Puri Higienis Sejahtera, sebuah posisi yang diciptakan khusus untuknya. Tujuannya bukan karena kemampuannya, tetapi agar ia sibuk membuat diagram alir dan prosedur birokratis yang rumit, sehingga tidak punya waktu lagi untuk menyemprotkan apa pun yang lebih kuat dari air mineral.
+
+Dan Bulu Geli? Ulat bulu yang bersinar dan beraroma permen karet itu menjadi atraksi utama di antara anak-anak kompleks, setidaknya sampai ia berubah menjadi kepompong yang—syukurlah—tidak bersinar dan tidak berbau apa-apa. Mungkin alam semesta memang punya selera humor yang aneh. Atau mungkin, hanya Puri Higienis Sejahtera saja yang terlalu bersih untuk kebaikannya sendiri.
+
+---
+**Illustration:** "A man in a ludicrous homemade hazmat suit made of clear trash bags, duct tape, and a motorcycle helmet with fish tank filters, aiming an oversized disinfectant spray bottle labeled 'Total Annihilation 9000' at a tiny, bewildered caterpillar glowing faintly pink on a pristine white door handle. Panicked neighbors in similarly absurd protective gear peer from behind perfectly manicured hedges in the background. The overall style should be cartoonishly absurd and slightly unsettling, reminiscent of a strange suburban nightmare."

@@ -1,0 +1,44 @@
+# Operasi Pembasmian Berbungkus Daun
+
+## Kepanikan di Lorong Melati VII
+
+Semua bermula dari seekor kecoa. Bukan kecoa biasa yang sesekali melintasi lantai dapur Anda pada pukul tiga pagi, memicu jeritan primata yang terpendam dalam diri Anda. Bukan. Ini adalah kecoa yang, menurut saksi mata pertama (Pak Broto, pensiunan guru Fisika yang kini mendedikasikan hidupnya untuk mengamati pola terbang capung), memiliki ukuran setara dengan sandal jepit ukuran 42 dan tatapan mata yang menyiratkan pemahaman mendalam tentang teori relativitas umum. Tentu saja, Pak Broto dikenal suka melebih-lebihkan setelah minum kopi ketiganya, tapi kepanikan sudah terlanjur menyebar seperti selai kacang di atas roti tawar yang terlalu panas.
+
+Dalam hitungan jam, Lorong Melati VII, sebuah jalan buntu yang biasanya hanya diramaikan oleh suara anak-anak bermain kelereng dan kucing yang mengejar ekornya sendiri, berubah menjadi zona perang miniatur. Laporan-laporan tentang serangga berukuran tak lazim—dari semut sebesar kancing jas hingga lalat yang dengungannya mirip helikopter mini—membanjiri grup WhatsApp kompleks. Pak RT, Bapak Adinegara (yang bersikeras namanya dieja lengkap meskipun semua orang memanggilnya Pak Adi), segera membentuk Satuan Tugas Tanggap Darurat Serangga Kompleks (STTDSK), sebuah nama yang terdengar jauh lebih mengesankan daripada anggotanya yang hanya terdiri dari Pak Adi sendiri, satpam kompleks yang lebih sering tertidur, dan beberapa bapak-bapak yang antusiasmenya lebih besar dari keahlian memegang sapu lidi.
+
+Di tengah kekacauan ini, hiduplah Barnaby Kliwonder di rumah nomor 12. Barnaby adalah seorang pria yang hidupnya didedikasikan untuk dua hal yang tampaknya saling bertentangan: kebencian mendalam terhadap segala jenis artropoda dan kecintaan fanatik pada kelestarian lingkungan. Bertahun-tahun ia habiskan di garasi yang disulap menjadi laboratorium darurat, mencoba meracik insektisida organik pamungkas. Produk komersial, menurutnya, adalah "racun kapitalis yang membunuh lebah dan merusak ozon, padahal kecoanya tetap saja bisa menari cha-cha di atas kalengnya." Formula terbarunya, yang disimpan dalam botol semprot bekas pembersih kaca (karena prinsip daur ulang), diklaimnya mampu melumpuhkan seekor gajah—jika gajah itu kebetulan serangga—tanpa meninggalkan residu berbahaya, kecuali aroma samar-samar seperti rendang yang dibiarkan terlalu lama di suhu ruang.
+
+## Kesalahpahaman Aromatik dan Daun Pisang Strategis
+
+Ketika gelombang pertama 'invasi' serangga raksasa menghantam Lorong Melati VII, Barnaby, dengan semangat seorang ksatria abad pertengahan yang menunggangi sepeda lipat, berlari keluar dengan botol semprotnya. Ia menyemprotkan cairannya ke arah seekor belalang sembah yang tampak sedang merenungkan makna kehidupan di atas pot bougenville Pak Adi. Hasilnya? Belalang itu berhenti merenung sejenak, mengernyit (sejauh belalang bisa mengernyit), lalu melanjutkan perenungannya seolah baru saja disemprot embun pagi.
+
+"Tidak mungkin!" gumam Barnaby. "Formula Z-7 seharusnya..." Ia mencium ujung botolnya. Aroma cuka yang menyengat menusuk hidungnya. "Astaga! Ini botol pembersih kerak kamar mandi!" Rupanya, dalam semangat daur ulangnya yang berlebihan, ia lupa menempelkan label yang benar. Formula Z-7 yang asli entah berada di mana.
+
+Sementara itu, di rumah nomor 15, Bu Susi sedang berada di puncak kesibukannya. Beliau adalah maestro kuliner lokal, terkenal dengan lemper ayamnya yang legendaris, dibungkus dengan daun pisang segar yang dipetiknya sendiri dari kebun belakang (yang secara misterius bebas dari hama serangga apa pun). Hari itu, beliau mendapat pesanan 200 lemper untuk arisan gabungan RT se-kelurahan. Dapurnya dipenuhi aroma gurih ketan dan ayam, berpadu dengan wangi khas daun pisang yang dipanaskan.
+
+Beberapa jam sebelumnya, saat sedang menjemur daun pisang di halaman belakang, Bu Susi sempat dikejutkan oleh keributan dari rumah Barnaby. Ia melihat tetangganya itu berlari pontang-panting sambil membawa beberapa botol semprot. Salah satu botol terlepas dari genggaman Barnaby, isinya tumpah mengenai setumpuk daun pisang Bu Susi yang baru dipotong. Karena panik melihat cairan berwarna kecoklatan itu dan takut dimarahi Barnaby (yang terkenal agak eksentrik), Bu Susi buru-buru menggulung daun pisang yang terkena tumpahan itu, menyembunyikannya di antara tumpukan daun bersih, berniat membuangnya nanti. Namun, dalam hiruk-pikuk persiapan lemper, daun pisang 'terkontaminasi' itu secara tak sengaja ikut terpakai dan tergulung rapi, menyelimuti adonan ketan dan ayam, lengkap dengan aroma rendang basi yang samar.
+
+## Satgas Kebingungan dan Klimaks Beraroma Lemper
+
+Satgas Anti Serangga pimpinan Pak Adi tidak banyak membantu. Upaya mereka lebih mirip pertunjukan komedi slapstick daripada operasi pembasmian. Ada yang mencoba menyiram semut raksasa dengan selang air (semutnya malah terlihat seperti sedang menikmati spa), ada yang mencoba menggiring lalat helikopter dengan kipas angin (lalatnya terbang lebih cepat), bahkan ada usulan dari Pak Broto untuk mencoba berkomunikasi dengan kecoa raksasa menggunakan sandi morse yang diketukkan pada tiang listrik (usulan ini ditolak setelah perdebatan sengit tentang apakah kecoa memahami morse atau lebih prefer ke semaphore).
+
+Barnaby, yang panik mencari Formula Z-7 aslinya, mulai mencurigai Bu Susi. "Aroma aneh dari rumahnya... mirip Formula Z-7!" pikirnya, salah mengira aroma lemper yang kompleks sebagai bukti. Ia menyerbu rumah Bu Susi tepat saat puncak acara arisan, ketika para tamu sedang menikmati hidangan.
+
+"Bu Susi! Di mana formula saya? Saya tahu Anda menyembunyikannya!" teriak Barnaby, membuat para ibu-ibu sosialita tersedak kue lapis.
+
+Tepat pada saat itu, gerombolan serangga raksasa—tertarik oleh keramaian dan mungkin aroma lemper—mulai mengepung rumah Bu Susi. Kaca jendela bergetar oleh dengungan dan ketukan antena. Kepanikan mencapai puncaknya.
+
+Di tengah kekacauan, Pak Adi, mencoba menenangkan situasi dengan gaya birokratisnya, tanpa sengaja menyenggol nampan berisi lemper. Salah satu lemper—yang kebetulan adalah lemper 'spesial' berbungkus daun pisang terkontaminasi—jatuh dan terbuka. Aroma aneh Formula Z-7, yang selama ini terperangkap dalam bungkusan daun pisang, menyebar ke udara.
+
+Dan terjadilah keajaiban. Atau setidaknya, sesuatu yang sangat aneh. Serangga-serangga raksasa itu berhenti menyerang. Dengungan mereda. Mereka semua menoleh ke arah lemper yang jatuh. Perlahan, dengan gerakan yang hampir bisa disebut khidmat, mereka mendekat, mengerumuni lemper itu bukan dengan agresi, tapi dengan... ketertarikan? Mereka tampak tenang, hampir terhipnotis oleh aroma tersebut.
+
+## Epilog Pisang dan Entomologi
+
+Barnaby ternganga. Bu Susi mengerjap. Para tamu arisan berhenti menjerit dan mulai berbisik. Formula Z-7 ternyata bukanlah insektisida. Itu adalah feromon penarik serangga super kuat dengan efek samping yang tak terduga: menenangkan. Aroma rendang basi itu rupanya meniru aroma nektar bunga *Amorphophallus Javanicus*, bunga langka yang menjadi favorit leluhur serangga-serangga ini. Mereka tidak menyerang; mereka hanya rindu kampung halaman versi aromatik.
+
+Dengan menggunakan lemper 'spesial' itu sebagai umpan di atas nampan perak (sumbangan salah satu tamu arisan), Barnaby dan Bu Susi berhasil memandu parade serangga raksasa itu keluar dari Lorong Melati VII menuju taman kota terdekat, di mana mereka kemudian terlihat damai mengunyah daun-daun palem.
+
+Barnaby Kliwonder, dari calon pembasmi hama menjadi pawang serangga dadakan, disambut sebagai pahlawan. Bu Susi mendadak menerima pesanan "Lemper Penjinak" dari seluruh penjuru kota (meskipun beliau bersikeras itu hanya lemper biasa yang kebetulan beruntung). Pak RT menulis laporan setebal 50 halaman tentang "Insiden Entomologis dan Solusi Kuliner Berbasis Kearifan Lokal," yang sebagian besar isinya adalah kutipan pasal-pasal tata tertib kompleks yang tidak relevan. Dan di suatu tempat, selembar daun pisang yang pernah terkontaminasi Formula Z-7 mungkin masih tergeletak, menyimpan rahasia aroma yang bisa mendamaikan manusia dan serangga, atau setidaknya membuat mereka bingung bersama.
+
+---
+**Illustration:** "A slightly panicked man in a lab coat (Barnaby) and a calm, traditional Indonesian woman (Bu Susi) holding a silver tray with a single, leaf-wrapped 'lemper' on it, leading a parade of comically oversized, yet peacefully mesmerized insects (a giant cockroach, a huge praying mantis, a beetle the size of a small dog) out of a suburban street lined with bewildered neighbors peering from behind curtains. The overall tone is absurd and humorous."

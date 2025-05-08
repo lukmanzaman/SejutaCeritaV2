@@ -1,0 +1,58 @@
+# Misteri Gelombang Bawah Tanah Yang Agak Berisik
+
+## Obsesi Monokromatik Barnaby
+
+Barnaby Puttergill memiliki hasrat yang, menurut sebagian besar kenalannya (yang jumlahnya bisa dihitung dengan jari satu tangan dan masih menyisakan beberapa jari), agak tidak pada tempatnya di era layar definisi ultra-tinggi dan streaming instan. Barnaby tergila-gila pada televisi hitam putih. Bukan sembarang televisi hitam putih, tentu saja. Ia mendambakan Philco Predicta model "Orbit" tahun 1958 – sebuah mahakarya desain dengan layar terpisah yang melayang anggun di atas alasnya, tampak seperti mata seekor serangga futuristik dari masa lalu.
+
+Masalahnya, Philco Predicta Orbit sama langkanya dengan politisi jujur atau kaus kaki yang pasangannya tidak hilang secara misterius di mesin cuci. Setelah bertahun-tahun menjelajahi pasar loak, situs lelang daring yang meragukan, dan garasi-garasi penuh debu milik pensiunan, Barnaby mendengar sebuah rumor. Sebuah rumor yang begitu samar dan tidak mungkin sehingga kemungkinan besar benar adanya, setidaknya menurut logika Barnaby yang sering kali beroperasi pada frekuensi yang berbeda dari realitas umum. Rumor itu menyebutkan sebuah Predicta Orbit yang masih berfungsi sempurna tersimpan di sebuah "lokasi bawah tanah tak terdaftar" di bawah jantung kota. Lokasi yang, menurut sumber rumor (seorang pria dengan mantel parit yang mengaku hanya minum air hujan suling), "tidak tersentuh oleh korupsi gelombang digital modern."
+
+Barnaby, yang menganggap sinyal digital sebagai penghinaan pribadi terhadap estetika tabung katoda, tentu saja sangat tertarik. Maka dimulailah pencariannya akan pintu masuk ke dunia bawah tanah ini, sebuah usaha yang melibatkan banyak pengintipan ke dalam lubang got, percakapan canggung dengan petugas kebersihan kota yang bingung, dan satu insiden di mana ia hampir diadopsi oleh sekawanan kucing liar yang mengira topi fedoranya adalah tempat tidur baru yang nyaman.
+
+## Penemuan Jalur yang Kurang Direstui Dinas Tata Kota
+
+Setelah tiga minggu pencarian yang hanya menghasilkan lutut lecet dan pandangan curiga dari setiap pemilik anjing di lingkungannya, Barnaby akhirnya menemukan petunjuk. Di belakang sebuah restoran Tiongkok bernama "Naga Kekenyangan" (yang menunya tampak tidak berubah sejak Dinasti Ming), tersembunyi di antara tumpukan kotak kardus bekas minyak wijen dan tempat sampah yang mengeluarkan aroma ambisi kuliner yang gagal, terdapat sebuah pintu logam berat yang berkarat. Pintu itu tidak memiliki pegangan, hanya sebuah slot kecil yang anehnya pas dengan ukuran koin dua puluh lima perak pra-1965. Untungnya, Barnaby selalu membawa satu untuk keberuntungan, atau lebih tepatnya, untuk mengantisipasi situasi persis seperti ini.
+
+Dengan bunyi *klik* yang memuaskan dan erangan logam tua yang enggan, pintu itu terbuka ke dalam kegelapan yang pekat. Udara yang menyambutnya adalah campuran kompleks antara debu berusia seabad, kelembapan yang gigih, dan aroma samar yang mengingatkan Barnaby pada kaus kaki olahraga yang dilupakan di dalam tas gym selama liburan musim panas. Ini pasti tempatnya.
+
+Terowongan itu sempit, melengkung, dan dilapisi batu bata yang tampak lelah menahan beban kota di atasnya. Kabel-kabel tebal dan aneh, dibungkus isolasi kain yang sudah lapuk, menjalar di sepanjang dinding seperti pembuluh darah mekanis. Semakin dalam Barnaby melangkah, semakin jelas terdengar suara statis lembut, seperti bisikan hantu elektronik. Ia menyalakan senter murahnya (yang berkedip-kedip seolah mempertimbangkan untuk pensiun dini) dan berjalan maju, didorong oleh visi Predicta Orbit yang berkilauan di ujung kegelapan.
+
+## Komunitas Pemuja Tabung Katoda
+
+Setelah berjalan selama waktu yang terasa seperti tiga episode serial detektif hitam putih favoritnya (lengkap dengan jeda iklan imajiner), terowongan itu melebar menjadi sebuah ruangan yang luas dan aneh. Puluhan televisi hitam putih berbagai ukuran dan merek, dari yang portabel mungil hingga konsol kayu raksasa, ditumpuk secara acak, banyak di antaranya menampilkan pola salju statis yang menghipnotis. Di tengah ruangan, duduk di kursi-kursi lipat yang tidak serasi, ada sekitar selusin orang. Mereka semua menatap khusyuk pada satu layar televisi besar di dinding depan, yang sedang menayangkan siaran berita hitam putih tentang... peluncuran satelit Sputnik?
+
+Seorang pria tua dengan janggut putih lebat yang tampak bisa menyembunyikan beberapa tupai kecil, mengenakan jas laboratorium yang warnanya pernah putih tapi kini lebih mirip peta noda kopi, bangkit dan mendekati Barnaby. Matanya berbinar di balik kacamata tebal berlensa bundar.
+
+"Ah, pengunjung baru! Tersesat mencari toilet di Naga Kekenyangan, ataukah kau akhirnya tercerahkan oleh panggilan Kemurnian Gelombang Eter Analog?" suaranya menggelegar dengan antusiasme yang sedikit berlebihan.
+
+Barnaby, agak bingung, mencoba menjelaskan. "Saya Barnaby Puttergill. Saya mencari Philco Predicta Orbit..."
+
+"Predicta Orbit!" seru pria tua itu, memotong ucapan Barnaby. "Sebuah wadah transmisi yang mulia! Tapi apakah kau mengerti tanggung jawab yang menyertainya, Tuan Puttergill? Ancaman Piksel Digital Beracun ada di mana-mana, merayap masuk melalui kabel koaksial modern yang jahat, mengotori spektrum dengan warna-warna vulgar dan resolusi yang tidak perlu! Kami di sini, di Komunitas Pelestari Sinyal Analog Sejati (KPSAS), adalah benteng terakhir!" Pria itu memperkenalkan dirinya sebagai Profesor Alistair Grumblesole, pemimpin spiritual dan kepala teknisi KPSAS.
+
+Profesor Grumblesole menjelaskan, dengan banyak metafora yang melibatkan antena dan tabung vakum, bahwa komunitasnya telah hidup di terowongan ini selama beberapa dekade, menolak dunia permukaan yang "tercemar secara digital". Mereka bertahan hidup dengan menanam jamur berpendar aneh dan "memanen" listrik sisa dari kabel kereta bawah tanah di atas. Komunikasi dan hiburan utama mereka adalah siaran hitam putih yang mereka "tangkap" menggunakan jaringan antena rumit yang tersebar di seluruh terowongan, yang mereka yakini sebagai gema abadi dari masa lalu yang lebih murni.
+
+Alih-alih menunjukkan lokasi Predicta Orbit, Profesor Grumblesole justru menawari Barnaby posisi "Asisten Teknisi Antena Junior Tingkat Tiga", yang tugas utamanya adalah membersihkan debu dari terminal koaksial dan memastikan tidak ada laba-laba yang membangun sarang di dalam penguat sinyal.
+
+## Intrik Internal dan Perang Frekuensi
+
+Barnaby segera menyadari bahwa kehidupan di KPSAS tidak seharmonis siaran simfoni monokromatik. Ada perpecahan internal yang sengit. Di satu sisi adalah faksi "Pemuja Drama Detektif Malam", yang percaya bahwa puncak peradaban siaran dicapai melalui episode-episode *Perry Mason* dan *Dragnet*. Di sisi lain adalah kelompok "Penggemar Berita Faktual Sejarah", yang bersikeras bahwa hanya siaran berita dari momen-momen penting abad ke-20 (seperti pidato pelantikan Eisenhower atau liputan krisis misil Kuba) yang layak mengisi "Saluran Utama" terowongan.
+
+Ketegangan memuncak saat Barnaby, dalam usahanya mencari sendiri Predicta Orbit idamannya (karena Profesor Grumblesole terlalu sibuk merancang "filter harmonik anti-digital" dari saringan teh bekas), tanpa sengaja menemukan TV tersebut di sebuah ceruk tersembunyi. Ternyata, Predicta Orbit bukan sekadar barang koleksi. Itu adalah "Master Oscillator Sentral" – perangkat kuno namun vital yang, melalui serangkaian modifikasi aneh yang melibatkan banyak selotip dan beberapa komponen radio tua, berfungsi mengontrol dan mendistribusikan semua sinyal siaran hitam putih ke seluruh jaringan terowongan KPSAS. Itu adalah jantung elektronik komunitas tersebut.
+
+Dan Barnaby, dalam antusiasmenya untuk melihat apakah layarnya masih menyala, tanpa sengaja memutar salah satu kenop bertanda "Penyeimbang Frekuensi Sub-Eterik (Jangan Disentuh!)".
+
+Hasilnya adalah kekacauan instan. Layar-layar di seluruh ruangan mulai berkedip liar, bergantian antara adegan interogasi detektif yang tegang dan cuplikan pidato politisi yang monoton dengan kecepatan yang memusingkan. Suara statis memekakkan telinga memenuhi ruangan. Faksi Drama Detektif dan Faksi Berita Sejarah saling pandang dengan curiga, lalu serempak menyalahkan satu sama lain. Adu mulut sengit meletus, segera meningkat menjadi lempar-lemparan gulungan kabel dan, dalam satu kasus yang sangat disayangkan, penggunaan antena kuping kelinci sebagai senjata darurat. "Perang Statis Besar" telah dimulai.
+
+## Resolusi yang Agak Mengecewakan dan Pelajaran yang Tidak Terlalu Penting
+
+Di tengah kekacauan – di mana Profesor Grumblesole mencoba menenangkan massa dengan membacakan manual perbaikan televisi tua dengan suara lantang – Barnaby panik. Ia harus memperbaiki ini. Dengan putus asa, ia melihat sekeliling mencari solusi. Matanya tertuju pada garpu makan siang yang terjatuh dari saku salah satu anggota KPSAS (rupanya bekal jamur berpendar). Dalam kilasan inspirasi (atau mungkin keputusasaan murni), Barnaby mencabut kabel antena utama dari Predicta Orbit dan menancapkan garpu itu ke soketnya.
+
+Ajaibnya, atau mungkin karena hukum fisika terkadang memutuskan untuk berlibur, itu berhasil. Layar-layar kembali stabil, meskipun sekarang semuanya menampilkan pola tes lingkaran konsentris India yang membingungkan. Perang Statis mereda, digantikan oleh keheningan canggung dan tatapan bingung ke arah Barnaby dan garpu kemenangannya.
+
+Profesor Grumblesole mendekat, membersihkan debu dari jas labnya. "Anak muda," katanya dengan nada serius, "kau telah menunjukkan bakat alami... yang sangat serampangan... dalam manipulasi gelombang analog. Tapi ingat, dengan kekuatan besar datanglah tanggung jawab besar untuk menjaga kemurnian sinyal." Ia kemudian memberikan kuliah selama dua puluh menit tentang pentingnya impedansi yang tepat, yang sama sekali tidak dipedulikan Barnaby.
+
+Pada akhirnya, Barnaby diizinkan meninggalkan terowongan. Ia bahkan diizinkan membawa Predicta Orbit-nya, meskipun Profesor Grumblesole bersikeras memasang "segel kemurnian analog" (yang tampak mencurigakan seperti stiker harga dari toko kelontong) di bagian belakangnya. TV itu sekarang memiliki bekas hangus kecil di dekat soket antena berkat insiden garpu, dan layarnya secara permanen menampilkan pola tes India, tapi itu miliknya.
+
+Saat Barnaby Puttergill muncul kembali ke dunia permukaan, berkedip di bawah sinar matahari sore dan membawa televisi antik yang sedikit rusak, ia tidak yakin apakah ia telah belajar sesuatu yang berharga. Ia mendapatkan TV idamannya, meskipun dalam kondisi yang kurang ideal. Ia telah menyaksikan komunitas yang hidup di luar jaringan digital, meskipun cara hidup mereka melibatkan banyak perdebatan tentang acara TV lama. Yang pasti, ia membawa pulang bau kaus kaki basah yang sepertinya tidak akan pernah hilang dari mantelnya. Dan mungkin, hanya mungkin, ia sekarang sedikit lebih menghargai kesederhanaan sinyal digital yang membosankan. Atau mungkin juga tidak. Sulit untuk mengatakannya.
+
+---
+**Illustration:** "A bewildered man in a fedora, Barnaby Puttergill, standing inside a dimly lit, brick-lined tunnel filled with haphazardly stacked, static-filled black and white TVs. He is holding a vintage Philco Predicta Orbit television with a fork sticking out of its antenna socket, surrounded by eccentric people in outdated clothes arguing amidst flickering screens and tangled cables. One old man in a stained lab coat, Professor Grumblesole, gestures emphatically towards the fork-antenna."

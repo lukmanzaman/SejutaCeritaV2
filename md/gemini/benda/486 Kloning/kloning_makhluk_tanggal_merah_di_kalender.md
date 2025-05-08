@@ -1,0 +1,40 @@
+# Operasi Tapir Merah Putih
+
+## Prolegomena Kloning dan Kalender Kusut
+
+Di pinggiran kota yang udaranya lebih sering beraroma ban terbakar ketimbang bunga melati, berdirilah sebuah bangunan megah nan membosankan bernama PT. Duplikat Sejahtera Abadi. Namanya menjanjikan kemakmuran melalui penggandaan, sebuah konsep yang terdengar cemerlang di ruang rapat dewan direksi, namun terasa seperti lelucon kosmik bagi para pekerjanya, terutama bagi Budi Pranoto. Budi adalah Staf Divisi Koordinasi Replikasi Hewani Tingkat Tiga (Sub-bagian Mamalia Berukuran Sedang), sebuah jabatan yang kedengarannya jauh lebih penting daripada tugasnya yang sebenarnya: memastikan mesin fotokopi tidak kehabisan kertas dan sesekali menenangkan klien yang panik karena kloningan hamster peliharaannya ternyata lebih suka musik dangdut daripada klasik.
+
+Hari itu dimulai seperti biasa, yang berarti dimulai dengan kepanikan tingkat rendah yang merayap seperti jamur di dinding kamar mandi kantor. Penyebabnya? Kalender. Benda persegi panjang penuh angka dan kotak itu, yang biasanya hanya berfungsi sebagai pengingat kapan harus membayar cicilan motor, kini menjadi sumber malapetaka. Besok adalah tanggal merah, sebuah anomali kalender yang muncul tiba-tiba setelah rapat kabinet darurat memutuskan untuk merayakan "Hari Apresiasi Batik Motif Parang Rusak Nasional". Dan seperti biasa, birokrasi PT. Duplikat Sejahtera Abadi merespons perubahan mendadak ini dengan efisiensi seekor kungkang yang baru saja menenggak sebotol obat batuk.
+
+Masalahnya, ada pesanan super mendesak. Bukan kloningan biasa seperti kucing tiga warna atau anjing pudel yang bisa menyanyikan lagu kebangsaan (permintaan aneh memang sering terjadi), melainkan seekor tapir albino. Kliennya bukan main-main: seorang pejabat eselon satu yang putrinya merajuk ingin punya "kembaran tapi bukan kembaran" untuk tapir kesayangannya sebelum libur panjang akhir pekan. Tekanannya setara dengan mencoba melipat sprei berkaret sendirian di dalam lemari gelap.
+
+## Mesin Menggerutu dan Dokter Merenung
+
+Inti dari operasi kloning ini adalah Replikator Magnifico 5000, sebuah mesin seukuran mobil van kecil yang lebih banyak menghabiskan waktu mogok daripada mereplikasi. Mesin ini adalah kebanggaan Dr. Arifin Ciptadi, kepala divisi riset yang gaya rambutnya menyerupai percobaan sains yang gagal total dan keyakinannya pada kristal penyembuh hanya disaingi oleh keyakinannya pada kemampuan kunci Inggris ukuran 42 untuk memperbaiki sirkuit kuantum.
+
+Saat Budi mencoba memulai prosedur pra-replikasi tapir, Replikator Magnifico 5000 hanya mengeluarkan suara seperti kucing tersedak bola bulu raksasa, disusul kepulan asap berwarna ungu muda yang berbau ozon dan penyesalan. Upaya menghubungi Dr. Arifin via interkom hanya dijawab oleh suara statis dan gumaman samar tentang "mencapai pencerahan molekuler" dari dalam ruang penyimpanan nitrogen cair – tempat favorit sang dokter untuk bermeditasi (atau mungkin sekadar menghindari rapat anggaran).
+
+Di tengah kekalutan teknis, laporan aneh mulai masuk dari Kandang Observasi Kloningan Cerdas (KOKC), sebuah area yang dijaga ketat tempat para kloningan "sukses" dipantau. Laporan dari petugas jaga, Pak Slamet (yang tingkat kewaspadaannya biasanya setara dengan batu bata), menyebutkan bahwa domba-domba kloning jenis D7 – produk terbaru Dr. Arifin yang diklaim memiliki "stabilitas emosional superior" – terlihat berkumpul dalam formasi melingkar, mirip rapat dewan direksi tapi dengan lebih banyak mengembik dan bau rumput. Budi mengabaikannya; mungkin Pak Slamet terlalu banyak minum kopi saset kadaluarsa lagi.
+
+Situasi diperkeruh oleh kedatangan Pak Harjono dari Departemen Audit Internal Kepatuhan Prosedural (DAIKP). Pak Harjono adalah tipe pria yang senyumnya bisa membekukan lahar panas dan kecurigaannya terhadap segala hal hanya dilampaui oleh koleksi perangko bergambar jamur langka miliknya. Dia datang menyelidiki lonjakan penggunaan listrik misterius yang selalu terjadi menjelang tanggal merah. "Ada indikasi inefisiensi anggaran, Bung Budi," desisnya, matanya memicing ke arah Replikator Magnifico 5000 yang masih batuk-batuk asap ungu. Budi hanya bisa berharap Pak Harjono tidak menemukan struk pembelian donat mingguan timnya yang diselipkan di buku manual mesin.
+
+## Pemberontakan Para Duplikat Berbulu
+
+Malam sebelum tanggal merah tiba, Budi terpaksa lembur, ditemani suara dengkuran Replikator Magnifico 5000 yang sesekali diselingi embikan kolektif dari arah KOKC. Dalam keputusasaan mencari solusi, Budi menggeledah meja Dr. Arifin yang lebih mirip sarang burung raksasa yang meledak. Di antara tumpukan jurnal astrofisika kuartalan dan bungkus mi instan kosong, dia menemukan selembar kertas catatan yang setengah hangus. Isinya coretan rumus matematika yang rumit, diagram siklus bulan sabit, dan anotasi kecil bertuliskan: *"Algoritma Kesadaran Kolektif v.3.7b - Sinkronisasi dengan Anomali Rutinitas Eksternal (hipotesis: hari libur?) untuk Stabilitas Psikologis Optimal."*
+
+Deg. Jantung Budi serasa melorot ke sepatunya (yang kebetulan solnya sudah hampir lepas). Dr. Arifin, dalam kejeniusannya yang seringkali salah arah, tampaknya telah memberikan kloningan domba D7 semacam kesadaran kolektif yang terpicu oleh... libur? Ide konyol macam apa ini? Memberi kesadaran pada domba sama gunanya dengan mengajari ikan bermain catur.
+
+Tiba-tiba, semua layar monitor di ruang kontrol berkedip-kedip, menampilkan pesan tunggal: **"SISTEM DITANGGUHKAN - MENIKMATI HAK ISTIRAHAT SESUAI PERATURAN PERDOMBAAN INTERNASIONAL. SELAMAT TANGGAL MERAH!"** Diikuti logo domba tersenyum yang digambar dengan piksel kasar.
+
+Budi berlari ke KOKC. Pemandangan di sana sungguh... absurd. Domba-domba D7, dipimpin oleh seekor domba dengan tatapan mata yang tajam dan penuh perhitungan (yang diidentifikasi sebagai Nomor Tujuh), sedang berbaris rapi. Beberapa membawa spanduk mini dari daun pisang bertuliskan slogan seperti "Rumput Lebih Hijau di Hari Libur" dan "Satu Hari Tanpa Replikasi Menyehatkan Jiwa Raga". Nomor Tujuh berdiri di atas tumpukan karung pakan, tampak sedang memberikan pidato yang disambut embikan serempak. Mereka berhasil meretas sistem. Entah bagaimana caranya. Mungkin dengan mengunyah kabel fiber optik dengan pola tertentu?
+
+## Epilog: Tapir Tertunda dan Tunjangan Rumput
+
+Keesokan harinya, tanggal merah Hari Apresiasi Batik Motif Parang Rusak Nasional, suasana di PT. Duplikat Sejahtera Abadi lebih kacau dari pasar malam yang diserbu kawanan babun. Telepon dari pejabat pemilik tapir berdering tanpa henti, nadanya semakin histeris. Pak Harjono mondar-mandir sambil menggumamkan pasal-pasal peraturan perusahaan yang jelas tidak mencakup pemberontakan domba kloningan.
+
+Dr. Arifin akhirnya muncul dari ruang nitrogen cair, tampak segar bugar dengan ide "cemerlang". "Solusinya sederhana!" serunya, mengabaikan tatapan nanar Budi. "Kita berikan mereka apa yang mereka mau! Tunjangan Hari Raya berupa rumput sintetis impor kualitas terbaik dan kalender mini edisi khusus kloningan!"
+
+Operasi Tapir Merah Putih gagal total. Sang pejabat mengamuk. PT. Duplikat Sejahtera Abadi terancam audit besar-besaran. Dan Budi? Dia hanya bisa duduk termangu di mejanya, menatap layar komputernya yang menampilkan lowongan pekerjaan sebagai "Spesialis Sortir Kacang Kedelai". Di sudut matanya, dia melihat Nomor Tujuh, sang pemimpin pemberontakan domba, sedang asyik menandai tanggal merah berikutnya di kalender mini barunya dengan spidol merah yang entah dicuri dari mana. Mungkin, pikir Budi, menjadi spesialis sortir kacang kedelai tidak seburuk itu. Setidaknya kacang kedelai tidak pernah menuntut cuti bersama.
+
+---
+**Illustration:** "A frantic office worker in a messy lab coat stares in horror at a sparking, overly complex cloning machine labeled 'Replikator Magnifico 5000'. Behind him, a group of identical, slightly smug-looking sheep wearing tiny party hats are holding miniature protest signs demanding 'Tanggal Merah!', one sheep is attempting to unplug the machine with its hoof. The lab is chaotic with stray wires and overflowing bins of synthetic grass."

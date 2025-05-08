@@ -1,0 +1,48 @@
+# Babad Sanitasi Alternatif Ala Profesor Albus
+
+## Sang Maestro Mikrobioma Pribadi
+
+Profesor Albus Pringgokusumo bukanlah tipe orang yang akan Anda undang makan malam jika Anda memiliki karpet berwarna terang atau sistem kekebalan tubuh yang terlalu bersemangat. Bukan karena beliau tidak sopan—sebaliknya, beliau adalah pria yang ramah dengan senyum yang, yah, agak terlalu kaya akan flora bakteri untuk selera kebanyakan orang—tetapi karena pandangannya tentang kebersihan berada di spektrum yang sama sekali berbeda dari norma sosial. Di mana orang lain melihat kuman sebagai musuh yang harus dibasmi dengan semprotan disinfektan beraroma lemon, Profesor Albus melihatnya sebagai teman lama, mitra simbiosis, bahkan bisa dibilang, *keluarga*.
+
+Apartemennya, yang terletak di lantai tujuh sebuah bangunan yang tampaknya lebih tertarik pada gravitasi daripada integritas struktural, adalah sebuah ekosistem yang berkembang pesat. Debu di sudut ruangan bukanlah kelalaian, melainkan "arsip partikel atmosferik". Jaring laba-laba di langit-langit dianggap sebagai "instalasi seni bio-struktural". Dan soal mencuci piring? Profesor Albus mempraktikkan apa yang disebutnya "metode perendaman berkelanjutan", yang pada dasarnya berarti membiarkan sisa makanan di piring mengalami proses fermentasi alami hingga siap untuk siklus makan berikutnya. "Ini menghemat air," jelasnya kepada siapa saja yang cukup berani bertanya (dan cukup dekat untuk mendengar jawabannya di antara dengungan samar kehidupan mikroorganisme), "dan memberikan lapisan rasa tambahan yang kompleks."
+
+Keyakinan utamanya, yang sering ia uraikan dalam jurnal ilmiah yang tidak pernah diterbitkan (karena editornya selalu jatuh sakit setelah membaca draf pertama), adalah bahwa peradaban modern telah melakukan kesalahan besar dengan mendeklarasikan perang terhadap mikroba. "Kita ini," katanya dengan nada seorang nabi yang baru saja menemukan wahyu di dasar cangkir teh yang berjamur, "hanyalah kendaraan canggih bagi triliunan makhluk kecil ini! Menyingkirkan mereka sama saja dengan mengusir sopir dari bus yang sedang melaju kencang di jalan tol!"
+
+## Sebuah Kesalahan Administratif yang Spektakuler
+
+Dunia, tentu saja, cenderung mengabaikan nabi-nabi semacam itu, terutama jika mereka berbau seperti kompos yang terlalu matang. Namun, suatu pagi yang cerah (atau setidaknya, cahaya berhasil menembus lapisan biofilm di jendela apartemen Profesor Albus), sebuah surat tiba. Bukan surat tagihan atau peringatan penggusuran seperti biasa, melainkan sebuah undangan resmi berlapis emas tipis, berlogo berkilauan, dan beraroma samar klorin.
+
+Undangan tersebut berasal dari Panitia Konferensi Higienitas Global Tahunan ke-42 (KHGT-42), sebuah acara ultra-eksklusif yang dihadiri oleh para dewa dan dewi industri sanitasi dunia. Mereka mengundang Profesor Albus Pringgokusumo untuk menjadi pembicara utama, mempresentasikan "perspektif inovatifnya tentang paradigma kebersihan masa depan".
+
+Profesor Albus mengerutkan kening. Ini aneh. Biasanya, satu-satunya korespondensi yang ia terima dari dunia luar adalah pamflet penawaran jasa pembersihan profesional atau, sesekali, surat cinta dari koloni jamur tertentu yang tumbuh di kamar mandinya. Bagaimana mungkin para penganut fanatik sterilisasi ini menginginkan pandangannya?
+
+Jawabannya, seperti biasa dalam urusan manusia yang melibatkan lebih dari dua orang dan satu formulir, adalah kesalahan administrasi yang monumental. Rupanya, seorang panitia magang yang kurang tidur dan terlalu banyak mengonsumsi minuman energi, saat mengetik daftar pembicara potensial, secara tidak sengaja menambahkan nama Profesor Albus Pringgokusumo (yang ia temukan di sebuah forum online tentang "manfaat terapeutik tidak mandi") alih-alih nama Dr. Albert Pringgowijoyo, seorang ahli virologi terkemuka yang sangat dihormati (dan sangat sering mandi). Kesalahan ini, diperparah oleh sistem verifikasi otomatis yang lebih tertarik pada kuantitas daripada kualitas, membuat undangan tersebut tercetak, tersegel, dan terkirim sebelum ada yang menyadari bahwa mereka baru saja mengundang serigala berbulu domba (yang bulunya belum dicuci selama enam bulan) ke kandang domba yang baru disterilkan.
+
+## Ekspedisi ke Negeri Antiseptik
+
+Perjalanan Profesor Albus ke lokasi konferensi—sebuah hotel bintang lima yang begitu bersih hingga udara di dalamnya terasa seperti baru saja disedot dari ruang hampa—adalah sebuah studi kasus dalam benturan peradaban. Beliau menolak menggunakan *hand sanitizer* yang tersedia setiap lima langkah ("racun kimia!" serunya, sambil mengusapkan tangannya ke pegangan tangga eskalator untuk "mengumpulkan sampel lokal"). Beliau juga memandang curiga pada air minum kemasan ("terlalu steril, tidak ada karakter!") dan lebih memilih mengisi botol airnya dari keran toilet umum ("sumber probiotik alami yang kaya").
+
+Puncak ketegangan terjadi di lobi hotel. Saat hendak *check-in*, resepsionis yang mengenakan sarung tangan lateks dan masker wajah ganda, menawarinya tisu basah antiseptik dengan ekspresi ngeri yang tersembunyi. Profesor Albus, dengan senyum ramah, mengeluarkan sesuatu dari sakunya. Itu bukan tisu, melainkan sebongkah kecil tanah liat kering yang ia sebut "sabun saku bumi pertiwi". Beliau kemudian mulai menggosok-gosokkan tanah liat itu ke tangannya, menghasilkan awan debu kecil yang membuat resepsionis tersebut mundur beberapa langkah dan meraih tabung oksigen darurat di bawah meja. "Ini membersihkan sekaligus memberi nutrisi pada mikrobioma kulit," jelas Profesor Albus, mengabaikan pandangan ngeri dari tamu-tamu lain yang antre di belakangnya.
+
+## Simposium Spektakuler dan Sabotase Tak Sengaja
+
+Hari presentasi tiba. Auditorium KHGT-42 dipenuhi oleh para profesional higienitas yang tampak seragam dalam balutan jas putih steril dan kacamata pelindung. Udara berbau seperti rumah sakit yang baru dipoles. Profesor Albus, dengan kemeja batiknya yang agak lecek (yang terakhir dicuci saat gerhana bulan total tahun lalu, sebagai bagian dari ritual pembersihan energi), naik ke podium.
+
+Presentasinya, berjudul "Merangkul Kekacauan Mikroskopis: Jalan Menuju Kesehatan Holistik", dimulai dengan cukup tenang. Beliau memaparkan teorinya tentang ko-evolusi manusia dan mikroba, mengutip penelitian (yang meragukan) tentang manfaat sistem kekebalan tubuh yang "terlatih" oleh paparan kotoran secara teratur. Namun, suasana mulai memanas ketika beliau menyarankan agar sabun anti-bakteri dilarang secara global dan digantikan dengan "mandi lumpur komunal mingguan".
+
+Seorang wanita di barisan depan, yang kemudian diketahui sebagai Dr. Clorinda Bersihwati, CEO perusahaan raksasa produk pembersih "GleamCorp", berdiri dengan gemetar. "Profesor," desisnya melalui mikrofon, suaranya bergetar karena campuran amarah dan kengerian, "Apakah Anda menyarankan... agar kita... *berkubang*?"
+
+"Tentu saja!" jawab Profesor Albus dengan antusias. "Pikirkan manfaat eksfoliasinya! Belum lagi mineral alami yang diserap kulit!"
+
+Debat sengit pun terjadi. Profesor Albus dengan tenang menangkis argumen tentang patogen berbahaya dengan teori tentang "keseimbangan ekosistem mikroba", sementara Dr. Bersihwati mengutip statistik mengerikan tentang penyebaran penyakit. Para hadirin terbagi. Beberapa tampak jijik, yang lain bingung, dan segelintir kecil (mungkin mereka yang diam-diam lelah dengan rutinitas sterilisasi yang tak ada habisnya) tampak... tertarik.
+
+Namun, momen puncak terjadi bukan karena argumen filosofis, melainkan karena kebiasaan kecil Profesor Albus. Saat sedang bersemangat menjelaskan manfaat menjilat gagang pintu ("cara cepat dan efisien untuk sampling lingkungan!"), beliau tanpa sadar menyentuh panel kontrol podium yang super sensitif. Panel ini, yang dirancang untuk mendeteksi kontaminasi mikroba sekecil apa pun, segera meraung-raung membunyikan alarm tingkat siaga biohazard tertinggi. Lampu merah berkedip, pintu-pintu otomatis tertutup rapat, dan sistem penyemprot disinfektan otomatis mulai bekerja, menyelimuti auditorium (dan Profesor Albus) dalam kabut kimia beraroma pinus.
+
+## Pulang Membawa Harta Karun
+
+Setelah kepanikan mereda (dan Profesor Albus berhasil dievakuasi oleh tim Hazmat yang tampak lebih siap menghadapi serangan alien daripada seorang akademisi eksentrik), konferensi berakhir dengan catatan yang agak membingungkan. Tidak ada yang benar-benar yakin apa yang baru saja terjadi. Profesor Albus tidak berhasil meyakinkan dunia untuk membuang sabun mereka, tetapi presentasinya yang kacau menjadi topik pembicaraan paling hangat (dan paling banyak didesinfeksi) selama sisa acara.
+
+Dalam perjalanan pulang, Profesor Albus tersenyum puas. Meskipun presentasinya terpotong oleh insiden "pemurnian paksa", beliau merasa misinya sebagian berhasil. Beliau telah menanam benih keraguan di benak para penganut kebersihan ekstrem. Dan yang lebih penting, saat kekacauan alarm tadi, beliau berhasil mengambil sampel usap dari panel kontrol podium yang panik itu. "Sebuah spesimen langka dari mikrobioma lingkungan berteknologi tinggi!" gumamnya gembira, menyimpan tabung kecil berisi kapas itu dengan hati-hati di sebelah bongkahan "sabun saku bumi pertiwi"-nya. Dunia mungkin belum siap untuk revolusi higienitasnya, tapi setidaknya, koleksi pribadinya bertambah kaya.
+
+---
+**Illustration:** "A slightly disheveled but cheerful professor, Professor Albus Pringgokusumo, standing proudly beside a petri dish overflowing with colorful, fuzzy mold cultures in his cluttered, 'microbiologically rich' apartment. Dust motes dance visibly in a single ray of light illuminating the scene. The overall mood is whimsically unhygienic."

@@ -1,0 +1,48 @@
+# Mentega Adalah Akar Segala Tupai
+
+## Sebuah Tragedi di Atas Roti Panggang
+
+Reginald Pumble adalah seorang pria yang menganggap mentega bukan sekadar olesan roti, melainkan sebuah bentuk seni, sebuah panggilan jiwa, sebuah alasan untuk bangun pagi selain fakta bahwa alarmnya berbunyi dengan nada yang sangat mengganggu. Di dapurnya yang rapi secara obsesif—setiap sendok teh memiliki koordinat geografisnya sendiri—Reginald menciptakan apa yang dia yakini sebagai puncak peradaban mentega: Mentega Kenari Euforia. Ini bukan mentega biasa; ini adalah simfoni lemak susu yang diemulsikan dengan ekstrak kenari Himalaya langka (yang dipesan secara daring dari situs bernama "KenariAtauTidakSamaSekali.biz") dan sedikit bisikan rahasia yang hanya diketahui Reginald dan mungkin seekor lalat buah yang kebetulan hinggap saat prosesi sakral itu berlangsung.
+
+Pagi itu, tragedi melanda. Bukan jenis tragedi yang melibatkan perang dunia atau kepunahan spesies, melainkan jenis tragedi yang jauh lebih personal dan, bagi Reginald, jauh lebih menyakitkan. Setoples penuh Mentega Kenari Euforia, yang semalam masih duduk manis di meja dapur, kini lenyap. Bukan hanya kosong, tapi *lenyap*. Hilang tanpa jejak, seolah-olah menguap menjadi konsep filosofis tentang ketiadaan mentega.
+
+Kecurigaan pertama Reginald, seperti laser presisi yang sedikit berkarat, langsung tertuju pada Nyonya Higgins di sebelah. Wanita itu, yang hobinya merajut penutup teko dan mengkritik pilihan warna cat pagar Reginald, pernah berkomentar bahwa mentega Reginald "terlalu... bersemangat." Sebuah eufemisme yang jelas, menurut Reginald, untuk "Saya iri dengan kejeniusan mentega Anda dan diam-diam berencana mencurinya." Fakta bahwa Nyonya Higgins berusia 87 tahun dan berjalan dengan bantuan alat yang menyerupai kerangka luar robot mini tidak mengurangi kecurigaannya sedikit pun. Kejahatan, pikir Reginald, tidak mengenal usia atau keterbatasan mobilitas.
+
+## Teori Konspirasi dan Perangkap Tak Berguna
+
+Setelah mengintai Nyonya Higgins selama satu jam penuh dari balik tirai renda dapurnya (dan hanya melihat wanita tua itu menyirami tanaman petunia dengan kecepatan glasial), Reginald mulai memperluas jaring kecurigaannya. Ini pasti lebih besar dari sekadar persaingan antar tetangga. Mungkin ini ulah "Kartel Mentega Besar"? Konglomerat multinasional yang merasa terancam oleh kebangkitan mentega artisan rumahan Reginald? Mereka mungkin mengirim agen rahasia, ahli dalam infiltrasi dapur dan penghilangan produk susu berlemak.
+
+Dipenuhi semangat paranoia yang dipicu kafein dan kurangnya mentega di roti panggangnya, Reginald mengubah dapurnya menjadi zona pertahanan tingkat tinggi. Jaring laba-laba sintetis (dibeli dari toko perlengkapan pesta Halloween diskon) dipasang di sekitar lokasi strategis toples mentega cadangan. Sensor gerak mini, yang biasanya dipasang di pintu kamar anak-anak untuk mencegah kunjungan monster imajiner, kini ditempelkan di bawah meja dengan selotip dua sisi. Alarmnya adalah suara pekikan bebek karet yang direkam dan diperlambat, menghasilkan efek yang lebih membingungkan daripada menakutkan.
+
+Hasilnya? Kucing Reginald, seekor makhluk berbulu oranye bernama Sir Reginald Fluffington III (nama yang dipilih dalam momen keangkuhan mentega), terjerat dalam jaring selama tiga jam. Sensor gerak berbunyi setiap kali kulkas berdengung sedikit lebih keras dari biasanya, memicu suara bebek melengking yang aneh di pukul tiga pagi. Mentega tetap hilang. Teori konspirasi Reginald kini melibatkan kemungkinan adanya portal dimensi mikro di dapurnya atau campur tangan alien yang memiliki ketertarikan aneh pada produk olahan susu bumi.
+
+## Munculnya Tersangka Berbulu
+
+Terobosan—atau setidaknya sesuatu yang menyerupai terobosan—datang secara tidak sengaja. Saat sedang meratapi nasib menteganya yang hilang sambil menatap kosong ke halaman belakang, mata Reginald menangkap gerakan cepat di dahan pohon ek tua. Seekor tupai, dengan jambul bulu kemerahan yang mencolok di kepalanya dan ekspresi yang tampak sangat puas diri, sedang duduk di dahan. Ia menjilati cakarnya dengan cara yang menurut Reginald terlalu berlebihan untuk sekadar membersihkan diri. Itu adalah jilatan seorang penikmat, seorang gourmand yang baru saja menyantap sesuatu yang luar biasa. Sesuatu yang... bermentega?
+
+Reginald mengeluarkan teropong pengamat burungnya (biasanya digunakan untuk memata-matai burung pipit yang mencuri biji bunga mataharinya). Fokusnya kini beralih dari Nyonya Higgins dan Kartel Mentega Besar ke populasi *Sciuridae* lokal. Dengan kengerian yang semakin menjadi, Reginald menyaksikan apa yang tampak seperti jaringan tupai yang sangat terorganisir. Ada tupai pengintai di pagar, tupai penjaga di atap garasi, dan Si Jambul Merah itu sendiri, yang tampak memberikan instruksi dengan kedutan ekor yang kompleks. Ini bukan sekumpulan hewan pengerat biasa; ini adalah sindikat, sebuah operasi bawah tanah yang beroperasi tepat di bawah hidungnya (dan di atas rumputnya).
+
+## Operasi Mentega Balasan
+
+Dipersenjatai dengan pengetahuan baru yang mengerikan ini, Reginald Pumble memutuskan bahwa tindakan defensif tidak lagi cukup. Saatnya melakukan serangan balasan. Rencana Awal: membuat "Mentega Jebakan" dengan mencampurkan bubuk cabai terpedas yang bisa dia temukan. Rencana Ini Dibatalkan setelah Reginald membayangkan berita utama: "Pria Lokal Menyebabkan Epidemi Sakit Perut Massal pada Tupai, Aktivis Hewan Marah."
+
+Rencana B: Penyamaran dan Infiltrasi. Reginald menghabiskan sore hari di garasi, menciptakan kostum tupai dari beberapa karung goni tua, sepasang telinga kelinci Paskah bekas, dan sejumlah besar lem panas. Hasilnya lebih mirip kentang berjalan yang mengalami hari yang sangat buruk daripada seekor tupai. Dengan kostum konyol ini, lengkap dengan ekor yang terbuat dari kemoceng tua, Reginald merangkak melintasi halaman belakangnya di bawah naungan senja, mencoba menyatu dengan lingkungan.
+
+Konfrontasi tak terhindarkan. Si Jambul Merah, yang jelas tidak tertipu oleh penyamaran paling buruk dalam sejarah spionase antar-spesies, menatap Reginald dengan campuran kebingungan dan penghinaan tupai. Terjadilah kejar-kejaran yang paling tidak atletis dan paling absurd di dunia. Reginald, terhuyung-huyung dalam kostum karung goninya, mengejar tupai lincah yang melompat dari tempat sampah ke atap rumah burung dengan kelincahan balerina berkafein. Pengejaran berakhir ketika Reginald tersandung akarnya sendiri (atau mungkin akar pohon, detailnya kabur) dan mendarat dengan tidak anggun di tumpukan daun kering.
+
+## Kebenaran yang Licin dan Berlemak
+
+Dalam keadaan terkapar dan dikalahkan, mata Reginald menangkap sesuatu di lubang pohon ek tua, tepat di atas tempat Si Jambul Merah baru saja menghilang. Dengan sisa tenaganya, dia bangkit dan mengintip ke dalam. Di sana, tersusun rapi seperti harta karun bajak laut, ada tumpukan kecil—bukan emas atau permata—tetapi beberapa gumpalan Mentega Kenari Euforia yang sudah setengah dimakan. Hanya mentega itu. Tidak ada mentega merek lain, tidak ada kacang biasa, hanya mahakarya Reginald.
+
+Tiba-tiba, sebuah ingatan melintas di benak Reginald, terkubur di bawah lapisan teori konspirasi dan paranoia mentega. Catatan penelitiannya sendiri saat mengembangkan resep itu. Dia telah bereksperimen dengan ekstrak kenari super-konsentrat, sebuah senyawa yang, menurut jurnal ilmiah yang dia baca sekilas (dan mungkin salah tafsir), memiliki daya tarik feromonik yang tak tertahankan bagi beberapa spesies hewan pengerat tertentu. Dia bahkan dengan bercanda menamai spesies hipotetis dalam catatannya *Sciurus pumblesis*—Tupai Pumble.
+
+Kenyataannya menghantam Reginald sekeras mentega beku yang jatuh dari lantai tiga. Tidak ada Kartel Mentega Besar. Nyonya Higgins tidak bersalah (mungkin). Tidak ada portal dimensi. Pelakunya adalah tupai, ya, tapi mereka bukan dalang kriminal jenius. Mereka hanyalah makhluk kecil berbulu yang secara biologis tidak mampu menolak aroma mentega kacang super adiktif yang *dia sendiri ciptakan*. Dia adalah sumber masalahnya sendiri. Narator yang tidak bisa dipercaya dalam kisah hidupnya yang bermentega.
+
+## Gencatan Senjata Mentega
+
+Malam itu, Reginald Pumble melakukan sesuatu yang tidak terpikirkan beberapa hari sebelumnya. Dia mengambil sesendok kecil Mentega Kenari Euforia dan meletakkannya dengan hati-hati di atas tunggul pohon di halaman belakang. Keesokan paginya, mentega itu hilang, tetapi, yang lebih penting, mentega di dapurnya tetap utuh.
+
+Sebuah gencatan senjata tak tertulis telah disepakati. Setiap pagi, Reginald meninggalkan persembahan mentega kecil, semacam pajak alam liar untuk ketenangan pikirannya. Sebagai imbalannya, sindikat tupai (atau lebih tepatnya, sekelompok tupai yang sangat menyukai mentega kenari) berhenti melakukan invasi dapur. Reginald Pumble, pembuat mentega paranoid, kini secara tidak resmi menjadi "Duta Besar Mentega untuk Komunitas Tupai Lokal," sebuah jabatan yang tidak membawa gaji tetapi memberikan tingkat kepuasan absurd yang aneh. Dan Nyonya Higgins? Dia hanya tersenyum penuh arti saat melihat Reginald berbicara pada pohon ek, mungkin berpikir pria itu akhirnya benar-benar kehilangan akal sehatnya. Yang, sejujurnya, tidak sepenuhnya salah.
+
+---
+**Illustration:** "A slightly overweight, exasperated man named Reginald Pumble, wearing a ridiculously unconvincing squirrel costume made of burlap sacks and old feather dusters, is seen solemnly placing a small dollop of glowing yellow butter onto a tree stump at dawn, while a group of squirrels watch from the branches with expressions of critical appraisal."

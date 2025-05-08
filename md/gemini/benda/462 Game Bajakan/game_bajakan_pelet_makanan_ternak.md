@@ -1,0 +1,42 @@
+# Kode Sumber Kegaduhan Unggas
+
+## Ketika Cheat Bertemu Pelet
+
+Budi Santoso adalah seorang idealis, setidaknya begitulah yang ia katakan pada dirinya sendiri setiap pagi sambil menatap layar monitor yang menampilkan angka penjualan menyedihkan dari game mahakaryanya, "Kandang Bahagia 3000". Game simulasi beternak ayam super realistis itu (lengkap dengan fitur simulasi penyakit kembung pada anak ayam dan drama persaingan antar induk memperebutkan cacing terbaik) seharusnya menjadi tiket Budi menuju ketenaran dan kekayaan. Namun, kenyataan lebih pahit dari empedu ayam tiren; game itu lebih banyak ditemukan di situs torrent daripada di toko aplikasi resmi.
+
+"Pembajakan!" Budi menggeram pada monitornya, yang hanya membalas dengan keheningan digital. Frustrasi yang menggelegak seperti rebusan kaldu ayam basi mendorongnya ke tindakan gegabah. Ia memutuskan untuk menyisipkan sedikit "kejutan" dalam versi bajakan yang beredar luas. Bukan virus jahat, Budi masih punya hati nurani seukuran biji jagung. Ia hanya menambahkan sebaris kode iseng: setiap kali pemain menggunakan *cheat* penambah uang paling populer ("AYAMGILADUIT"), game akan mengirimkan data *string* dari *cheat* tersebut ke sebuah alamat IP acak yang ia temukan di forum diskusi bawah tanah tentang algoritma kompresi gambar JPEG. Entah kenapa dia pikir itu ide bagus. Mungkin karena kurang tidur, atau terlalu banyak minum kopi instan rasa durian. Budi, sang narator kisah ini (yang mungkin tidak sepenuhnya menyadari betapa besar kekacauan yang akan ditimbulkannya), merasa ini adalah bentuk keadilan puitis yang samar-samar.
+
+Alamat IP tersebut, secara kebetulan kosmik yang hanya mungkin terjadi di alam semesta yang tampaknya didesain oleh komite yang sedang mabuk, ternyata adalah milik server sistem manajemen inventaris otomatis Pabrik Pelet "Sumber Rejeki Unggas" milik Pak Broto, yang berlokasi tiga kecamatan dari kamar Budi yang berantakan. Sistem ini, dirancang oleh seorang programmer magang yang lebih tertarik pada *speedrunning* game daripada dokumentasi API, memiliki *backdoor* darurat yang sangat tidak aman. Ia salah menginterpretasikan *string* teks acak yang masuk dari IP tak dikenal sebagai perintah rahasia untuk menciptakan formula pelet baru yang "inovatif", menggunakan nama *cheat* sebagai basis nama formula.
+
+## Ayam Yang Terlalu Cerdas Untuk Kebaikan Mereka Sendiri
+
+Beberapa minggu kemudian, keanehan mulai merebak di peternakan-peternakan pelanggan Pak Broto. Dimulai dari hal-hal kecil. Ibu Susi, seorang peternak ayam petelur veteran dengan tatapan setajam paruh elang, melaporkan bahwa ayam-ayamnya menolak bertelur di kandang jerami yang nyaman. Sebaliknya, mereka terlihat sibuk mengumpulkan tutup botol, sendok bekas, dan antena radio rusak untuk membangun sesuatu yang menyerupai... instalasi seni konseptual?
+
+Lalu datang laporan dari Pak Joko. Ayam jagonya, yang biasanya hanya berkokok saat fajar, kini terdengar melantunkan sesuatu yang mirip Gregorian chant setiap jam tiga sore. Lebih mengkhawatirkan lagi, ayam-ayam betinanya terlihat berbaris rapi, membawa spanduk kecil dari daun pisang bertuliskan tuntutan jam istirahat makan siang yang lebih panjang.
+
+Pak Broto, seorang pria pragmatis yang filosofi hidupnya adalah "selama mesin pelet masih berputar, dunia baik-baik saja", mulai merasa sedikit pusing. Log produksinya menunjukkan pembuatan formula-formula aneh yang tidak pernah ia setujui: "Pelet AYAMGILADUIT Super Pinter", "Pelet KachingKaching Fokus Finansial", bahkan "Pelet IDDQD Anti Stres Ekstrim". Anehnya, sistem terus memproduksi dan mengirimkannya sesuai jadwal, menggantikan pelet standar "Nutrisi Unggul Harian". Pak Broto mencurigai adanya sabotase dari pabrik pelet pesaing di seberang sungai, atau mungkin ulah hacker remaja yang bosan. Ia sama sekali tidak tahu bahwa sumber masalahnya sedang asyik menonton tutorial *debug* kode sambil ngemil keripik singkong di kamarnya.
+
+Sementara itu, Budi, dalam kebahagiaan naifnya, melihat statistik penggunaan *cheat* "AYAMGILADUIT" melonjak drastis di forum-forum gelap. "Rasakan!" gumamnya, membayangkan para pembajak frustrasi karena game mereka jadi sedikit *lag* akibat *ping* data isengnya. Ia membaca berita lokal tentang fenomena ayam aneh dengan geli, menganggapnya sebagai hoaks atau sekadar kebetulan lucu. Bukti sudah ada di depan matanya, tersembunyi di balik berita utama tentang kenaikan harga cabai, tapi Budi terlalu fokus pada perang salib digitalnya.
+
+## Misteri Formula Rahasia Pabrik Broto
+
+Titik terang datang dari sumber yang tak terduga: Dodo, keponakan Pak Broto yang berusia 15 tahun, seorang *gamer* akut yang menghabiskan lebih banyak waktu di dunia maya daripada di dunia nyata (yang menurutnya grafisnya kurang memuaskan). Saat mencoba mencari *cheat* baru untuk "Kandang Bahagia 3000" versi bajakan (ironis, bukan?), Dodo penasaran dengan lonjakan *traffic network* aneh setiap kali ia mengaktifkan "AYAMGILADUIT". Dengan keahlian detektif digital yang diasah dari ribuan jam bermain game RPG, ia melacak alamat IP tujuan *ping* tersebut.
+
+"Om," kata Dodo pada suatu sore, sambil menunjukkan layar laptopnya yang penuh kode membingungkan kepada Pak Broto. "Kenapa IP server pabrik pelet Om ada di log koneksi game bajakan ini?"
+
+Pak Broto menatap layar, lalu menatap Dodo, lalu kembali menatap layar. Otaknya yang biasanya berputar seputar harga jagung dan jadwal pengiriman kini mencoba memproses informasi yang terasa seperti berasal dari dimensi lain (meskipun kita sudah sepakat tidak melibatkan antardimensi). Setelah serangkaian telepon panik, investigasi amatir yang melibatkan mencocokkan log server dengan jadwal rilis *cheat* di forum, dan penjelasan terbata-bata dari Dodo tentang konsep *string injection* sederhana, Pak Broto akhirnya menemukan biang keroknya: Budi Santoso, nama yang tertera sebagai kreator game "Kandang Bahagia 3000".
+
+Telepon berdering di kamar Budi. Awalnya ia mengabaikannya, mengira itu telepon dari *debt collector* kartu kredit. Tapi deringnya persisten, seperti ayam yang menuntut kenaikan upah minimum. Akhirnya Budi mengangkat. Di ujung sana, suara Pak Broto yang bingung namun tegas menjelaskan situasi absurd yang melibatkan ayam-ayam filsuf, pelet berkekuatan super, dan sebuah kode game bajakan.
+
+Budi terdiam. Jantungnya berdegup lebih kencang daripada saat ia dikejar induk ayam karena tidak sengaja menginjak anaknya di game. Realitas menghantamnya seperti sekarung pelet basi. Kode isengnya, tindakan balas dendam kecilnya, telah secara tidak sengaja menciptakan krisis unggas berskala lokal.
+
+## Patch Darurat Untuk Perdamaian Kandang
+
+Dengan rasa bersalah yang membuncah (dicampur sedikit rasa geli yang tak tertahankan), Budi melakukan hal paling ironis dalam hidupnya: ia membuat *patch* untuk game bajakannya sendiri. Ia merilis "Update Perbaikan Stabilitas V.1.0.1 (Tidak Resmi)" di forum-forum gelap, mengklaimnya sebagai perbaikan *bug* tekstur kandang yang membuatnya terlihat terlalu bersih. Di balik layar, *patch* itu diam-diam menghapus baris kode pengirim *ping* yang naas.
+
+Perlahan tapi pasti, kegaduhan unggas mereda. Ayam-ayam Ibu Susi berhenti membangun instalasi seni dan kembali bertelur (meskipun telurnya sekarang kadang memiliki pola abstrak yang aneh). Ayam-ayam Pak Joko berhenti menyanyikan Gregorian chant dan kembali berkokok normal, walau kadang terdengar sedikit fals. Pak Broto menjelaskan kepada pelanggannya bahwa itu semua adalah "uji coba formula baru yang sedikit terlalu berhasil" dan kembali memproduksi pelet "Nutrisi Unggul Harian" yang membosankan namun aman.
+
+Budi Santoso duduk di depan komputernya, merenungkan absurditas kosmik ini. Usahanya memerangi pembajakan malah membuatnya harus mendukungnya secara tidak langsung. Mungkin ada pelajaran moral di sini. Atau mungkin alam semesta hanya suka lelucon yang buruk. Ia membuka editor kodenya, mulai mengetik baris pertama untuk proyek barunya. Judulnya: "Pelet Pandemonium: Ketika Ayam Lebih Pintar Darimu". Siapa tahu, kali ini bisa laku.
+
+---
+**Illustration:** "A slightly panicked programmer type in a messy room frantically typing on a laptop, while outside his window, a flock of chickens wearing tiny reading glasses are seriously studying blueprints scattered on the ground near a bewildered farmer holding a bag of glowing green chicken feed."

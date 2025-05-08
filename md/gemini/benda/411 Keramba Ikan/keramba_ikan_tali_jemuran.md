@@ -1,0 +1,42 @@
+# Kekusutan Akuatik dan Misteri Serabut Nilon
+
+## Awal Mula Ketidaknyamanan di Tepi Air
+
+Kampung Riak Sungai, sebuah nama yang ironisnya lebih sering diasosiasikan dengan simpul mati pada jemuran pakaian daripada riak air yang tenang, adalah tempat di mana logika sering kali menyerah pada kebetulan yang menjengkelkan. Di sinilah Pak Burhan, seorang pria yang keyakinannya pada hukum fisika hanya bisa disaingi oleh ketidaksukaannya pada tali jemuran yang membangkang, menjalani hidupnya sebagai peternak ikan keramba. Hidupnya relatif damai, jika Anda mengabaikan fakta bahwa ikan-ikan mas koki berharga miliknya, yang seharusnya berenang malas di dalam keramba bambu reyotnya, mulai menghilang dengan cara yang membuat penjelasan rasional terasa seperti kemewahan yang mahal.
+
+Tidak ada jaring yang robek. Tidak ada jejak kaki berlumpur di dermaga kayu lapuknya. Hanya kekosongan yang semakin menganga di salah satu sudut keramba, tempat para primadona bersisik emas itu biasanya berkumpul, mungkin sedang mendiskusikan kualitas pelet terbaru atau mengeluhkan arus air yang kurang sopan. Bagi Pak Burhan, ini lebih menjengkelkan daripada menemukan kaus kaki kehilangan pasangannya setelah dicuci – sebuah fenomena yang, menurut teorinya, melibatkan portal dimensi mikro yang tersembunyi di dalam mesin cuci. Tapi ikan yang lenyap? Ini membutuhkan penjelasan yang lebih membumi, meskipun bumi di sekitar Kampung Riak Sungai cenderung sedikit miring.
+
+## Investigasi yang Lebih Kusut dari Benang Layangan
+
+Kecurigaan pertama Pak Burhan, seperti biasa dalam kasus-kasus kehilangan properti di kampung itu, jatuh pada Bu Parmi. Janda flamboyan ini tinggal di seberang sungai kecil, rumahnya dikelilingi oleh pasukan flamingo plastik berwarna pink menyala yang berdiri dalam formasi yang tampak mencurigakan. Lebih penting lagi, tali jemuran Bu Parmi – sebuah struktur nilon multiwarna yang membentang seperti jembatan pelangi akrobatik – melintas dengan angkuh tepat di atas sebagian keramba Pak Burhan. Di tali itulah Bu Parmi biasa menjemur koleksi pakaian dalamnya yang berwarna neon, sebuah pemandangan yang sering membuat nelayan yang lewat kehilangan fokus dan menabrakkan perahu mereka ke tiang dermaga.
+
+"Bu Parmi," ujar Pak Burhan dengan nada datar saat bertandang ke kediaman flamingo tersebut, "apakah Anda melihat sesuatu yang... tidak biasa... terjadi di sekitar keramba saya akhir-akhir ini?"
+
+Bu Parmi, yang sedang menyirami salah satu flamingo plastiknya seolah-olah benda itu bisa layu, menoleh. "Tidak biasa? Maksudmu selain fakta bahwa ikan-ikanmu tampak bosan dengan hidup dan mungkin memutuskan untuk mencari petualangan di perairan yang lebih luas, Burhan?" Sarkasmenya setajam duri ikan sembilang. "Flamingo-flamingo ini saksinya," lanjutnya, menunjuk ke arah pasukan pink itu. "Tapi mereka agak pemalu. Trauma masa lalu, kau tahu."
+
+Pak Burhan menghela napas. Interogasi ini berjalan seproduktif mencoba mengajari ikan lele bermain catur. Ia memperhatikan tali jemuran Bu Parmi, lalu pandangannya beralih ke tali jemuran miliknya sendiri yang baru dipasang. Tali nilon biru terang, super kuat, hadiah dari keponakannya yang bekerja di sebuah pabrik yang memproduksi parasut dan, tampaknya, tali jemuran dengan kekuatan menahan beban seekor gajah kecil. Tali itu sedikit menjuntai, ujungnya hampir menyentuh permukaan air di dekat keramba. Sebuah detail sepele yang terlupakan, tenggelam dalam lautan kekesalan atas ikan yang hilang.
+
+Sementara itu, desas-desus mulai menyebar di warung kopi Pak Kumis. Beberapa warga mengaku melihat "ikan terbang" di malam hari, deskripsinya bervariasi dari "seperti torpedo bersisik" hingga "agak mirip bakwan udang yang dilempar tinggi". Pak Udin, kepala desa yang lebih bersemangat mengatur turnamen gaple daripada menangani kasus kriminalitas fauna air tawar, hanya mengangkat bahu. "Mungkin ikannya berevolusi, Burhan," katanya bijak. "Atau mungkin itu drone pengintai dari desa sebelah yang menyamar. Coba pasang jaring anti-drone di atas keramba." Saran yang sangat membantu, tentu saja.
+
+## Pencerahan di Bawah Sinar Bulan dan Serabut Nilon
+
+Muak dengan teori konspirasi yang semakin liar (salah satunya melibatkan sindikat berang-berang internasional yang mencuri ikan untuk mendanai operasi rahasia mereka), Pak Burhan memutuskan mengambil tindakan. Berbekal senter yang baterainya mungkin lebih tua darinya dan sebungkus keripik ubi sebagai penangkal kantuk, ia bersembunyi di balik semak-semak dekat kerambanya, siap menangkap basah pelaku pencurian ikan intergalaksi atau apa pun itu.
+
+Malam merayap lambat, diiringi koor serangga malam dan sesekali suara "plop" misterius dari arah sungai. Tepat ketika Pak Burhan mulai mempertanyakan kewarasannya sendiri dan tergoda untuk menyalahkan semuanya pada kualitas air sungai yang buruk, gerakan cepat menarik perhatiannya. Bukan UFO, bukan berang-berang bersenjata laser, melainkan siluet besar bersayap yang menukik dari langit malam. Seekor – tidak, beberapa ekor – burung hantu!
+
+Burung-burung noktural itu, dengan ketepatan seorang ahli bedah yang sedang diskon, menyambar ikan mas koki yang berkilauan di bawah cahaya bulan dengan cakar mereka yang kuat. Pak Burhan hampir berteriak "Aha!", tetapi pemandangan selanjutnya membuatnya terdiam. Saat mencoba terbang membawa hasil tangkapannya, salah satu burung hantu itu tampak kesulitan, sayapnya mengepak panik sebelum... *brak!* Burung itu tersangkut. Bukan di pohon. Bukan di antena TV. Melainkan di tali jemuran nilon biru super kuat milik Pak Burhan.
+
+Dan tiba-tiba, semuanya menjadi jelas dengan cara yang absurd. Burung hantu, yang biasanya lebih tertarik pada tikus sawah atau kelinci malang, rupanya tidak bisa menahan godaan kilauan emas ikan mas koki yang seperti diskon besar-besaran di malam hari. Tali jemuran baru Pak Burhan, dengan kekuatannya yang fenomenal dan warnanya yang mencolok bahkan di kegelapan, telah menjadi jebakan tak sengaja. Ia berfungsi sebagai semacam "kawat sandungan" udara bagi para predator bersayap yang kikuk ini. Ikan-ikan yang dilaporkan "terbang" kemungkinan besar adalah korban yang berhasil lolos dari cengkeraman saat para burung hantu berjibaku dengan instalasi pengeringan pakaian yang tangguh itu. Bu Parmi dan flamingo-flamingonya? Hanya figuran dalam drama absurd ini.
+
+## Solusi Warna-Warni dan Seekor Flamingo Biru
+
+Menghadapi kenyataan bahwa musuh utamanya adalah sekelompok burung hantu yang hanya mengikuti naluri (dan mungkin sedikit rabun senja), Pak Burhan merasa dilema. Ia tidak mungkin menuntut burung hantu di pengadilan desa. Solusinya, seperti kebanyakan solusi di Kampung Riak Sungai, haruslah aneh dan sedikit tidak masuk akal.
+
+Keesokan harinya, pemandangan di sekitar keramba Pak Burhan berubah drastis. Puluhan kincir angin mainan warna-warni kini menghiasi dermaga dan tali jemurannya, berputar riuh tertiup angin sepoi-sepoi, menciptakan kaleidoskop warna dan suara yang diharapkan bisa menakut-nakuti para penjarah bersayap. Kampung Riak Sungai kini lebih mirip lokasi syuting video klip grup musik anak-anak daripada desa nelayan.
+
+Bu Parmi, mungkin merasa bersalah karena sempat menjadi tersangka utama (atau hanya ingin menambah koleksi warna di lingkungannya), datang membawa hadiah perdamaian: seekor flamingo plastik berwarna biru elektrik. "Biar serasi dengan tali jemuran barumu, Burhan," katanya dengan senyum misterius. Pak Burhan menatap flamingo biru itu, lalu ke kincir angin yang berputar, lalu ke kerambanya yang kini (semoga) aman.
+
+Sore itu, ia duduk termenung di tepi dermaga. Seekor burung hantu besar hinggap dengan tenang di atas kepala flamingo biru, memiringkan kepalanya seolah bertanya-tanya kapan karnaval ini akan dimulai. Pak Burhan menghela napas panjang. Mungkin, pikirnya, beternak lumut atau batu hias adalah pilihan karir yang lebih stabil. Setidaknya mereka tidak bisa terbang, atau tersangkut di tali jemuran.
+
+---
+**Illustration:** "A comical scene at a riverside fish farm at dusk. A pragmatic-looking middle-aged man sits dejectedly beside his fish pens, which are now surrounded by dozens of brightly colored spinning toy windmills. A large, confused-looking owl is perched precariously on top of a single, out-of-place, electric-blue plastic flamingo standing near the water. In the background, a ridiculously long and sturdy blue clothesline stretches across the scene, slightly sagging."

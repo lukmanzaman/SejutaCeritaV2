@@ -1,0 +1,48 @@
+# Ronron Mesin dan Dendang Cicak
+
+## Sebuah Laboratorium di Ujung Peradaban (atau Setidaknya di Ujung Jalan Setapak)
+
+Pusat Penelitian Fauna Akustik Nusantara, atau yang lebih sering disingkat PUSFAN oleh segelintir orang yang tahu keberadaannya (dan bahkan lebih sedikit lagi yang peduli), terletak di sebuah lembah yang begitu terpencil hingga kurir paket online membutuhkan pemandu lokal, doa restu, dan bekal untuk tiga hari hanya untuk mengantar sebungkus baterai AA. Didirikan dengan dana hibah dari sebuah yayasan filantropi yang tampaknya lebih tertarik pada keunikan proposal daripada kelayakan ilmiah, PUSFAN memiliki satu misi mulia: menerjemahkan bahasa hewan. Bukan sekadar "guk-guk" atau "meong", tapi percakapan mendalam para tapir, debat filosofis kaum bekicot, hingga gosip terbaru di kalangan koloni semut rangrang.
+
+Kepala proyek ini, satu-satunya staf ilmiah tetap, adalah Profesor Bambang Kutilang. Seorang pria dengan antusiasme yang melampaui batas kewajaran dan kacamata yang selalu miring sebelah, seolah-olah salah satu telinganya lebih rendah karena terlalu sering dipakai untuk mendengarkan suara jangkrik. Profesor Bambang percaya bahwa jika manusia bisa memahami curahan hati seekor trenggiling, perdamaian dunia akan tercapai. Logikanya mungkin sedikit melompat, tapi semangatnya tak terbantahkan.
+
+Fasilitas PUSFAN terdiri dari sebuah bangunan semi-permanen yang lebih mirip gudang daripada laboratorium, beberapa antena parabola yang arahnya lebih sering ditentukan oleh angin daripada oleh target sinyal, dan yang paling penting, sebuah generator mesin diesel tua bangka yang menjadi jantung (dan sumber sakit kepala) operasional tempat itu.
+
+## Sang Penjaga Deru dan Dendamnya pada Keheningan
+
+Mesin diesel itu adalah domain Pak Udin, teknisi tunggal PUSFAN. Pak Udin adalah antitesis Profesor Bambang. Jika Bambang adalah puisi tentang simfoni alam, Udin adalah manual perbaikan mesin dalam bahasa teknis yang kering. Baginya, hewan-hewan di sekitar laboratorium hanyalah potensi gangguan kabel atau sumber kotoran di filter udara. Satu-satunya "bahasa" yang ia pedulikan adalah batuk tersengal-sengal mesin diesel kesayangannya, sebuah relik Perang Dunia II yang entah bagaimana masih berfungsi berkat kombinasi oli bekas, doa, dan pukulan kunci pas di titik yang tepat.
+
+Mesin itu, oh, mesin itu. Ia tidak sekadar berbunyi; ia menggelar konser industrial setiap hari. Derunya bukan deru biasa, melainkan simfoni sumbang dari logam yang beradu, piston yang mengeluh, dan knalpot yang mengeluarkan asap hitam pekat seolah sedang mengirimkan sinyal darurat ke peradaban lain. Bagi Profesor Bambang, suara ini adalah bencana sonik, polusi akustik tingkat dewa yang menenggelamkan bisikan halus para penghuni hutan.
+
+"Udin," kata Profesor Bambang pada suatu pagi yang cerah, suaranya nyaris tak terdengar di tengah raungan sang generator. "Mesin itu! Suaranya mengalahkan nyanyian pagi paling merdu dari Burung Kacamata Jawa! Saya yakin para tupai sedang mencoba membahas rencana pembagian biji kenari, tapi yang terdengar hanya 'GROOOK... DHENG... DHENG... POK!'"
+
+Pak Udin, yang sedang mengelap tangannya yang hitam legam dengan lap yang sama hitamnya, hanya mendengus. "Profesor, ini mesin tua. Mau suaranya merdu kayak seruling bambu? Ini diesel, bukan orkestra. Yang penting listrik nyala, alat Profesor bisa colok." Ia lalu menepuk badan mesin itu dengan sayang, seolah menenangkan seekor kuda nil yang sedang mengamuk. "Lagian, hewan mana peduli suara mesin?"
+
+Profesor Bambang menghela napas panjang, sebuah tindakan yang sia-sia karena udara yang dihirupnya pun beraroma solar. Ia yakin seyakin-yakinnya bahwa mesin diesel terkutuk itu adalah penghalang utama penemuan ilmiah terbesarnya. Semua data rekamannya dipenuhi *noise* latar belakang yang mengerikan. Frekuensi rendah mesin itu, menurut teorinya, menggetarkan tanah dan udara, menciptakan "kabut akustik" yang membingungkan mikrofon super sensitifnya dan, lebih penting lagi, membuat para hewan enggan berkomunikasi.
+
+## Ketika Getaran Menjadi Bahasa
+
+Hari-hari berlalu dengan pola yang sama. Profesor Bambang memasang alat, merekam, lalu mengeluh tentang suara mesin. Pak Udin mengencangkan baut, menuang oli, memukul mesin, lalu mengeluh tentang keluhan Profesor. Namun, ada sesuatu yang aneh mulai teramati, setidaknya oleh Profesor Bambang di sela-sela frustrasinya. Setiap kali mesin diesel itu mencapai titik "batuk" terparahnya – sebuah rangkaian getaran hebat yang membuat gelas di meja bergetar seperti sedang disko – aktivitas seismik mikro di tanah sekitar generator melonjak secara signifikan di alat pencatatnya. Awalnya ia mengira alatnya rusak akibat getaran.
+
+Lalu ada seekor cicak tua yang sering nongkrong di dinding dekat generator. Cicak itu tampak tidak terganggu oleh kebisingan. Malah, ketika mesin mencapai nada deru tertentu, cicak itu tampak sedikit mengangkat kepalanya, seolah sedang menyimak siaran radio favoritnya. Profesor Bambang mencatat ini dalam jurnalnya sebagai "Anomali Reptilia No. 3: Potensi Ketulian atau Kegilaan Akibat Polusi Suara Kronis".
+
+Kemudian, takdir (atau mungkin baut yang akhirnya menyerah) campur tangan. Mesin diesel itu akhirnya benar-benar mogok. Bukan sekadar batuk, tapi pingsan total. Suara yang biasanya memenuhi lembah lenyap seketika, digantikan oleh keheningan yang begitu pekat hingga terasa janggal.
+
+Profesor Bambang bersorak! Inilah saatnya! Momen emas untuk merekam simfoni alam yang murni tanpa gangguan industrial. Ia segera menyalakan semua peralatannya, mengarahkan mikrofon ke segala penjuru, dan menunggu.
+
+Dan menunggu.
+
+Anehnya, tidak ada simfoni. Yang ada hanya kesunyian. Bukan kesunyian damai, tapi kesunyian yang tegang. Aktivitas suara hewan yang biasanya terdeteksi, bahkan di tengah deru mesin, kini anjlok drastis. Para serangga malam bungkam. Katak-katak yang biasanya riuh rendah seolah kehilangan suara. Bahkan cicak tua di dinding tampak gelisah, mondar-mandir tanpa tujuan.
+
+Sementara itu, Pak Udin bekerja keras membongkar mesin, bergumam tentang "karburator soak" dan "ring piston aus". Setelah dua hari penuh perjuangan, keringat, dan umpatan yang kreatif, ia berhasil menghidupkan mesin itu lagi. Tapi ada yang berbeda. Karena keterbatasan suku cadang, ia melakukan modifikasi darurat menggunakan beberapa pipa ledeng bekas dan kaleng biskuit kosong sebagai resonator knalpot tambahan. Hasilnya? Mesin itu kini berbunyi *lebih* keras, *lebih* sumbang, dan getarannya terasa sampai ke tulang sumsum. Bunyinya seperti sekumpulan kaleng cat dilempar ke dalam mesin cuci raksasa yang sedang menggiling batu bata.
+
+Profesor Bambang nyaris menangis putus asa. Tapi saat itulah keajaiban (atau setidaknya keanehan ilmiah) terjadi. Begitu mesin versi "super berisik" itu hidup, alat-alat Profesor Bambang menggila. Bukan karena *noise*, tapi karena ledakan sinyal komunikasi hewan yang belum pernah terjadi sebelumnya. Grafik melonjak liar. Frekuensi-frekuensi rendah yang tadinya ia anggap sampah data, kini menunjukkan pola-pola kompleks yang teratur. Suara-suara aneh – dengungan dalam tanah, ketukan ritmis di batang pohon lapuk, desisan ultrasonik yang terpantul aneh – semuanya muncul serempak.
+
+Dengan mata terbelalak, Profesor Bambang menyadari kesalahannya yang monumental. Mesin diesel itu bukan polusi suara. Bagi sebagian besar penghuni lembah yang berkomunikasi lewat getaran tanah, frekuensi infrasonik, atau gelombang suara berdaya jangkau rendah, mesin diesel Pak Udin adalah... *menara pemancar*. Sebuah stasiun relay raksasa yang secara tidak sengaja mengamplifikasi dan menyebarkan percakapan mereka ke seluruh lembah. Semakin buruk dan bergetar suara mesin itu menurut standar manusia, semakin jernih dan kuat sinyal "obrolan" para cacing tanah, kumbang malam, dan mungkin bahkan jamur bawah tanah. Cicak tua itu bukan tuli, dia adalah pendengar setia siaran "Radio Diesel Fauna FM".
+
+Profesor Bambang kini memiliki tugas baru yang lebih aneh: memetakan "dialek" bahasa hewan berdasarkan tingkat kerusakan mesin diesel. Ia mulai mencatat korelasi antara suara piston yang longgar dengan meningkatnya diskusi rayap tentang kualitas kayu, atau bagaimana knalpot yang bocor tampaknya memicu musim kawin kodok puru.
+
+Pak Udin? Ia hanya mengangkat bahu ketika Profesor Bambang mencoba menjelaskan penemuan barunya dengan grafik dan diagram rumit. Baginya, yang penting mesin itu hidup dan Profesor berhenti mengeluh (meski sekarang Profesor malah sering memintanya untuk *tidak* memperbaiki beberapa suara aneh mesin). Ia tetap menepuk badan mesin itu, mungkin sedikit lebih bangga sekarang, mengetahui bahwa rongsokan tua kesayangannya bukan sekadar penghasil listrik, tapi juga penyiar radio paling populer di kalangan makhluk yang tidak membayar iuran siaran. Dan di dinding, sang cicak tua mengangguk perlahan, seolah setuju dengan nada terbaru dari simfoni industrial alam itu.
+
+---
+**Illustration:** "A comical scene inside a cluttered jungle research lab. A professor with wildly enthusiastic eyes and crooked glasses is excitedly pointing at complex soundwave graphs on a monitor. Next to him, a grumpy mechanic in oily overalls pats a ridiculously large, old, smoking diesel generator that has pipes and biscuit tins crudely attached to its exhaust. Outside the lab window, various animals like a tapir, frogs, and insects seem to be attentively listening to the noisy generator, while a single gecko on the wall nods wisely."

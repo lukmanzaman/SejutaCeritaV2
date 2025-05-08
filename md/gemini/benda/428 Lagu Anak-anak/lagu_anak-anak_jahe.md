@@ -1,0 +1,40 @@
+# Jahe Menari Di Bawah Bintang Kecil
+
+## Kota yang Terlalu Bersemangat
+
+Kota Kecil Jahenberg, dinamai demikian bukan karena kreativitas pendirinya yang meluap-luap, melainkan karena tanahnya secara misterius hanya mau menumbuhkan jahe dan menolak tanaman lain dengan kekeraskepalaan yang biasanya hanya ditemukan pada mesin fotokopi di hari Senin. Konsekuensinya, seluruh ekonomi, budaya, dan kemungkinan besar struktur molekuler penduduknya, berputar di sekitar umbi pedas tersebut. Puncak dari obsesi kolektif ini adalah Pesta Raya Jahe tahunan, sebuah perayaan yang melibatkan lebih banyak varian olahan jahe daripada yang bisa dibayangkan oleh akal sehat, atau bahkan oleh perut yang paling toleran sekalipun.
+
+Di tengah hiruk-pikuk persiapan Pesta Raya tahun ini, hiduplah Barnaby Kwek, seorang pria yang memendam kebencian mendalam terhadap dua hal: jahe dan kebahagiaan yang tidak beralasan. Kebetulan, keduanya tampak melimpah di Jahenberg. Barnaby adalah pencipta lagu anak-anak. Bukan sembarang lagu, tapi lagu berjudul "Si Kodok Melompat Riang Di Atas Awan Permen Kapas", sebuah mahakarya melodi sederhana dan lirik repetitif yang entah bagaimana berhasil menempel di otak pendengarnya seperti permen karet di bawah kursi bioskop. Lagu itu membuatnya kaya, terkenal (di kalangan anak usia di bawah lima tahun), dan sengsara tak terkira. Setiap mendengar nada riang lagunya sendiri, sebagian kecil jiwanya terasa mengering dan pecah. Dia yakin, sumber segala keriangan dangkal di dunia ini, termasuk inspirasi terkutuk lagunya, pastilah jahe. Dan Pesta Raya Jahe adalah kesempatan emas untuk balas dendam.
+
+## Rencana Jahat yang Kurang Matang
+
+Rencana Barnaby, sejujurnya, tidak terlalu brilian, tapi didorong oleh keputusasaan dan konsumsi biskuit tawar yang berlebihan. Dia akan menyusupkan sistem pengeras suara tersembunyi di seluruh area festival dan, pada puncak acara, memutar kompilasi lagu anak-anak ciptaannya yang paling menyebalkan – termasuk versi remix tekno dari "Si Kodok Melompat Riang" – dengan volume maksimal. Teorinya: paparan sonik yang intens terhadap keriangan paksa, dikombinasikan dengan kadar jahe yang tinggi dalam sistem peredaran darah para pengunjung, akan memicu ledakan kemarahan massal, kerusuhan, atau setidaknya, keluhan yang sangat keras kepada panitia.
+
+Sementara itu, Walikota Jahenberg, Ibu Penny Lozenge, seorang wanita yang senyumnya tampak terpaku permanen dan antusiasmenya terhadap jahe berbatasan dengan fanatisme religius, sibuk memastikan setiap sudut kota dihiasi dengan dekorasi berbentuk jahe. "Tahun ini harus lebih meriah dari tahun lalu!" pekiknya dalam rapat panitia, sambil mengunyah permen jahe dengan semangat. "Kita butuh lebih banyak jahe! Jahe raksasa tiup! Lomba kostum jahe! Mungkin... air mancur jahe?" Usulan terakhir disambut dengan keheningan canggung, bahkan oleh standar Jahenberg.
+
+Turut hadir dalam persiapan adalah Dr. Alistair Fizzlewick, seorang ilmuwan lokal (gelar doktornya berasal dari universitas online yang kini sudah tidak aktif) yang mendedikasikan hidupnya untuk meneliti "Resonansi Psiko-Aromatik Zingiber Officinale". Teorinya yang paling terkenal adalah bahwa molekul jahe, ketika dirangsang oleh frekuensi audio tertentu, dapat secara langsung memengaruhi pusat kesenangan dan, mungkin, pusat pengendali motorik halus di otak. Kebanyakan orang menganggapnya eksentrik tapi tidak berbahaya, terutama karena penelitiannya sering kali disponsori oleh produsen limun jahe terbesar di kota itu.
+
+## Simfoni Ketidaksengajaan
+
+Hari H Pesta Raya Jahe tiba. Udara dipenuhi aroma jahe panggang, jahe rebus, jahe goreng, dan minuman jahe bersoda yang mengalir deras laksana sungai kecil yang lengket. Anak-anak berlarian dengan wajah belepotan gula jahe, orang dewasa bertukar resep acar jahe, dan Ibu Lozenge berkeliling dengan kostum jahe berukuran manusia yang tampak sangat tidak nyaman.
+
+Barnaby Kwek, menyamar sebagai teknisi suara dengan kumis palsu yang mencurigakan, menyelinap ke pos komandonya di belakang panggung utama. Jantungnya berdebar. Ini saatnya. Saat Ibu Lozenge naik ke panggung untuk memberikan pidato sambutan tentang "Semangat Persatuan Jahe", Barnaby menekan tombol 'putar'.
+
+Alih-alih teriakan protes atau lemparan asinan jahe, yang terjadi selanjutnya adalah sesuatu yang jauh lebih aneh. Saat nada pertama "Si Kodok Melompat Riang" versi tekno menggelegar, seorang pria paruh baya yang sedang mengantre wedang jahe tiba-tiba mulai melakukan gerakan tarian yang rumit dan tampak improvisasi. Gerakannya aneh, melibatkan banyak putaran, lompatan kecil, dan ekspresi wajah yang menggambarkan... penderitaan eksistensial sebuah umbi jahe yang baru dicabut dari tanah?
+
+Dalam hitungan detik, fenomena itu menyebar. Seorang wanita mulai menari balet interpretatif tentang proses pembuatan permen jahe. Sekelompok remaja melakukan tarian hip-hop yang tampaknya menceritakan sejarah perdagangan jahe di abad ke-17. Seluruh kerumunan, dari balita hingga lansia, tersapu dalam demam tari spontan yang temanya secara eksklusif adalah jahe. Mereka tidak tampak marah. Mereka tampak... sangat serius dengan tarian jahe mereka.
+
+## Penjelasan yang Lebih Aneh dari Kejadiannya
+
+Barnaby Kwek tercengang. Rencananya gagal total dengan cara yang paling tidak terduga. Dia ingin kekacauan, bukan koreografi massal bertema rempah-rempah.
+
+Di tengah kebingungan, Dr. Alistair Fizzlewick menerobos kerumunan dengan mata berbinar-binar. "Berhasil! Teori saya benar!" serunya, sambil melambai-lambaikan setumpuk kertas grafik. "Kombinasi unik frekuensi dari lagu Tuan Kwek, ditambah konsentrasi tinggi gingerol dan shogaol dari konsumsi jahe massal, telah membuka jalur neuro-kinestetik baru! Ini adalah ekspresi bawah sadar kolektif tentang esensi jahe!" Penjelasannya sama sekali tidak masuk akal, tapi diucapkan dengan keyakinan ilmiah yang membingungkan.
+
+Ibu Lozenge, setelah beberapa saat terpaku, dengan cepat menguasai situasi. "Luar biasa!" serunya ke mikrofon, senyumnya kini tampak asli untuk pertama kalinya. "Sebagai bagian dari kejutan Pesta Raya Jahe tahun ini, kami mempersembahkan... Tarian Jahe Spontan! Sebuah perayaan artistik jiwa kota kita! Mari kita beri tepuk tangan untuk koreografer jenius di balik ini semua!" Dia menunjuk secara acak ke arah Barnaby, yang masih berdiri dengan mulut ternganga di belakang panggung.
+
+Barnaby mencoba mematikan musik, tetapi kabelnya terjerat kakinya. Saat dia tersandung ke depan, tanpa sengaja dia ikut terbawa arus musik dan, yang paling mengerikan, tubuhnya sendiri mulai bergerak. Dia mendapati dirinya sedang melakukan tarian interpretatif yang menyakitkan tentang seekor kodok kecil yang melompat riang di atas awan permen kapas, sebuah takdir yang jauh lebih buruk daripada sekadar kegagalan.
+
+Pesta Raya Jahe tahun itu dinyatakan sebagai yang paling sukses dalam sejarah. Tarian Jahe Spontan menjadi tradisi baru. Dr. Fizzlewick mendapatkan dana penelitian tak terbatas. Dan Barnaby Kwek, sang pembenci jahe dan keriangan, secara ironis dielu-elukan sebagai pahlawan avant-garde lokal, dipaksa untuk menyaksikan (dan kadang-kadang ikut serta dalam) tarian yang terinspirasi dari lagu yang paling dibencinya, selamanya terperangkap dalam simfoni ketidaksengajaan yang beraroma jahe.
+
+---
+**Illustration:** "A wide-angle, slightly distorted view of a chaotic town square festival. In the center, a crowd of people in bizarre ginger-themed costumes (some shaped like roots, some like candy) are performing wildly uncoordinated interpretive dances with serious, intense expressions. A giant inflatable ginger root looms in the background. Hidden amongst the dancers, a man in a bad disguise with a fake mustache looks horrified as his own body forces him into a silly frog-like dance pose. The overall mood is vibrant, confusing, and hilariously absurd."

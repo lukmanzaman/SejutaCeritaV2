@@ -1,0 +1,40 @@
+# Balada Sayur dan Lompatan Takdir
+
+## Insiden Kacang Panjang yang Meresahkan
+
+Semua bermula dari ambisi. Bukan ambisi besar seperti menguasai dunia atau setidaknya memenangkan arisan RT tiga kali berturut-turut, melainkan ambisi yang jauh lebih spesifik dan, jujur saja, agak aneh: Barnabas "Barnie" Sudiro ingin memecahkan rekor dunia untuk lompatan tali terlama sambil menyeimbangkan sepiring gado-gado premium di kepalanya. Mengapa? Pertanyaan itu sama relevannya dengan bertanya mengapa seekor trenggiling memutuskan untuk menggulung diri saat terancam – itu sudah nalurinya. Barnie merasa ada hubungan kosmik antara ritme lompatan tali dan keseimbangan sempurna bumbu kacang.
+
+Perumahan Griya Asri Tentram Sejahtera III (yang ironisnya tidak terlalu asri, jarang tentram, dan cukup jauh dari sejahtera) menjadi saksi bisu latihan keras Barnie setiap sore. Dengan tali loncat berwarna oranye menyala yang ia klaim "dikalibrasi secara sonik", Barnie melompat-lompat di halaman depan rumah tipe 36-nya, sementara sepiring gado-gado pesanan khusus dari warung legendaris Mak Erot (bukan Mak Erot yang *itu*, ini versi spesialis kuliner) bertengger di ubun-ubunnya. Tetangga? Mereka sudah mencapai tahap penerimaan pasrah, sama seperti mereka menerima kenyataan bahwa iuran keamanan selalu naik tanpa penjelasan logis.
+
+Namun, pada suatu Selasa sore yang lembapnya terasa seperti handuk basah yang dilupakan di dasar keranjang cucian, sesuatu yang berbeda terjadi. Saat Barnie mencapai lompatan ke-734 (ia menghitungnya dengan gumaman ritmis yang terdengar seperti mantra pemanggil hujan), piring gado-gado itu bergetar hebat. Bukan getaran biasa akibat lompatan, tapi getaran internal. Lontongnya tampak mengeras, tahu-tempenya sedikit bergeser seolah mencari posisi nyaman, dan yang paling mengkhawatirkan, bumbu kacangnya mulai membentuk pola spiral yang samar-samar mirip logo perusahaan telekomunikasi yang terkenal dengan sinyalnya yang payah.
+
+Barnie, terganggu oleh fenomena piring aneh ini, kehilangan konsentrasi. Kakinya tersangkut tali oranye menyala, dan ia jatuh tersungkur. Gado-gado itu terbang, melayang sejenak di udara dengan keanggunan yang tak terduga, sebelum mendarat dengan bunyi 'plop' yang menyedihkan di atas kepala patung taman flamingo plastik milik Pak RT. Bumbu kacang menetes dari paruh flamingo itu seperti air mata kekecewaan.
+
+## Konspirasi Gado-Gado Melanda Griya Asri
+
+Insiden flamingo berbumbu kacang itu hanyalah awal. Keesokan harinya, laporan-laporan aneh mulai bermunculan di grup WhatsApp warga Griya Asri Tentram Sejahtera III. Bu Wati dari Blok C mengeluh gado-gado pesanannya terasa "terlalu sadar diri", dengan tauge yang seolah menolak untuk dikunyah. Pak Joko di Blok F bersumpah kerupuk udang di gado-gadonya mengeluarkan suara desisan lirih saat ia coba mematahkannya. Puncaknya adalah ketika gado-gado milik keluarga Pak Sugeng ditemukan telah "bermigrasi" dari meja makan ke ambang jendela dapur dalam semalam, meninggalkan jejak bumbu kacang tipis seperti siput yang sedang diet.
+
+Kecurigaan, tentu saja, langsung tertuju pada Barnabas Sudiro. Dialah satu-satunya orang di kompleks itu yang memiliki hubungan "intim" dengan gado-gado melebihi batas kewajaran konsumsi normal. Pak RT, seorang pensiunan pegawai tata usaha departemen arsip yang kini mendedikasikan hidupnya untuk menegakkan ketertiban kompleks dengan semangat membara seorang kaisar Romawi yang kelebihan kafein, membentuk "Tim Investigasi Fenomena Gastronomi Abnormal" (TIFGA), yang anggotanya hanya dia sendiri.
+
+"Jelas ini ulah Barnabas!" seru Pak RT dalam rapat darurat di pos ronda, sambil menunjuk-nunjuk denah kompleks yang digambar asal-asalan di papan tulis. "Eksperimen gado-gado-nya itu pasti telah melepaskan semacam... semacam... *miasma* kuliner yang mengganggu keseimbangan metafisik sayuran rebus!"
+
+Para warga mengangguk setuju, sebagian besar karena tidak ada ide yang lebih baik dan sebagian lagi karena takut Pak RT akan menaikkan iuran kebersihan jika mereka membantah. Teori-teori liar berkembang biak lebih cepat dari jamur di musim hujan: Barnie menggunakan santet bumbu kacang, ia bekerja sama dengan alien vegetarian, gado-gadonya adalah portal ke dimensi lain yang penuh dengan lontong sentient.
+
+## Tali Oranye dan Penjelasan yang Kurang Memuaskan
+
+Sementara TIFGA (alias Pak RT) sibuk mengumpulkan "bukti" – sehelai kacang panjang yang tampak "terlalu lurus", foto jejak bumbu kacang yang mencurigakan, dan kesaksian dari kucing liar yang kebetulan lewat saat insiden flamingo – Barnie sendiri sama bingungnya. Ia bahkan mulai curiga pada Mak Erot, mungkin warungnya dibangun di atas bekas kuburan koki yang tidak puas.
+
+Namun, perhatian Barnie segera teralih kembali pada tali loncat oranyenya. Sejak insiden hari Selasa, tali itu terasa berbeda. Kadang terasa hangat saat disentuh, kadang mengeluarkan dengungan frekuensi rendah yang hanya bisa didengar oleh anjing tetangga (yang kini menolak mendekati rumah Barnie). Ia ingat pamannya, Profesor Aditama, seorang fisikawan eksentrik yang bekerja di lembaga riset semi-swasta yang kantornya terjepit di antara toko fotokopi dan warteg, memberinya tali itu sebagai hadiah ulang tahun. "Ini bukan tali biasa, Barnie," kata pamannya waktu itu dengan mata berbinar. "Ini prototipe 'Harmonizer Ritmis Bio-Kuantum'. Secara teori, ia menyelaraskan getaran seluler tubuhmu dengan... yah, dengan *sesuatu* yang lebih besar. Bagus untuk performa atletik, mungkin."
+
+Barnie memutuskan untuk mencoba tali itu lagi, kali ini tanpa gado-gado. Ia mulai melompat di halaman belakang, mencoba mengabaikan tatapan curiga Pak RT yang mengintip dari balik tirai jendela rumahnya. Saat lompatan ke-50, tali itu mulai berdengung lebih keras. Lampu taman di dekatnya berkedip-kedip tak menentu. Tiba-tiba, dengan percikan kecil seperti kembang api mini yang gagal total, tali itu mati. Dengungannya berhenti. Semuanya kembali hening, kecuali suara jangkrik dan dengkuran samar Pak RT yang sepertinya tertidur saat mengintai.
+
+Pada saat yang hampir bersamaan, Bu Wati melaporkan di grup WhatsApp bahwa taugenya kini bisa dikunyah dengan normal. Pak Joko berhasil mematahkan kerupuknya tanpa desisan. Dan gado-gado Pak Sugeng berhenti bermigrasi, tampak puas berada di piringnya seperti seharusnya.
+
+Telepon dari Profesor Aditama datang malam itu, di tengah kebingungan massal yang perlahan mereda. "Ah, Barnie! Maaf soal Harmonizer itu," kata suara pamannya di ujung sana, terdistorsi oleh sinyal yang buruk dan suara latar seperti ada yang sedang mencoba merebus kalkulator. "Ada sedikit efek samping yang lupa kusebutkan. Ternyata gelombang kuantumnya itu... eh... beresonansi secara tak terduga dengan ikatan peptida kompleks dalam protein nabati tertentu. Terutama yang difermentasi atau dicampur dengan emulsi kacang. Seperti, katakanlah, gado-gado."
+
+Jadi, bukan santet. Bukan alien. Bukan portal dimensi. Hanya sebuah tali loncat eksperimental yang terlalu antusias dalam menyelaraskan "sesuatu" dan secara tidak sengaja memberikan kesadaran sementara pada sayuran rebus dan teman-temannya di seluruh kompleks.
+
+Barnie menatap tali oranye yang kini tak bernyawa itu, lalu pada sisa bumbu kacang di patung flamingo yang mulai mengering. Ia memutuskan ambisi lompat tali-gado-gadonya mungkin harus ditinjau ulang. Mungkin merajut lebih aman. Ya, merajut. Mungkin ia bisa mulai dengan membuat sarung tangan untuk flamingo Pak RT.
+
+---
+**Illustration:** "A middle-aged man in sportswear comically attempting to jump rope in a suburban yard, balancing a plate piled high with gado-gado on his head. Around him, other plates of gado-gado belonging to spying neighbors peek from windows, their contents subtly animated: lontong pieces wiggling, tofu cubes hovering slightly, and peanut sauce forming weird spiral patterns. A plastic garden flamingo nearby is stained with peanut sauce."

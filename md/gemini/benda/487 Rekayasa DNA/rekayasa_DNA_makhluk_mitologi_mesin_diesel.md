@@ -1,0 +1,42 @@
+# Turbin Legenda Bertenaga Solar Oplosan
+
+## Prolog yang Tidak Perlu Tapi Tetap Ditulis
+
+Di sudut kota yang lebih terkenal karena jumlah lubang di jalannya daripada penemuan ilmiahnya, hiduplah seorang pria bernama Dr. Arifin Wibisono. Dr. Arifin bukanlah ilmuwan biasa. Sementara kolega-koleganya sibuk mempublikasikan jurnal tentang struktur protein *E. coli* atau dampak perubahan iklim pada populasi kecebong, Dr. Arifin memiliki ambisi yang, katakanlah, sedikit lebih… berbahan bakar fosil dan berakar pada cerita rakyat. Ia bertekad membuktikan bahwa makhluk mitologi tidak hanya nyata, tapi juga bisa direkayasa ulang untuk tujuan yang sangat praktis: menjadi solusi transportasi kargo antar kecamatan yang efisien. Proyek terbarunya? Menciptakan Griffin – makhluk setengah singa, setengah elang – yang, menurut perhitungan rumitnya, seharusnya mampu membawa beban setara tiga karung pupuk urea bersubsidi melintasi lembah tanpa perlu izin terbang dari menara kontrol bandara terdekat.
+
+Laboratorium Dr. Arifin, yang lebih mirip gudang perkakas yang kebanjiran tabung reaksi daripada fasilitas riset mutakhir, terletak di belakang sebuah warung soto yang asapnya sering disalahartikan sebagai eksperimen kimia yang gagal. Sumber daya terbatas adalah euphemisme. Dr. Arifin mendanai penelitiannya dari hasil menjual tutorial merajut online dan sesekali menjadi juri lomba makan kerupuk tingkat RT. Kendala terbesar, bagaimanapun, bukanlah dana, melainkan pasokan listrik yang kestabilannya setara dengan suasana hati remaja puber. Pemadaman bergilir adalah musuh bebuyutan inkubator DNA Griffin-nya.
+
+## Solusi Berisik dari Masa Lalu
+
+Suatu hari, saat sedang meratapi kegagalan sintesis rantai polipeptida ke-17 akibat mati lampu mendadak, mata Dr. Arifin tertumbuk pada sebuah iklan baris di koran lokal yang sudah agak lecek: "DJUAL CPT: Gnsét Bks Perang Dunia II, Mrk 'Panzer Brummbär 5000', Kndisi 85% (karatan 15%), Hrg Nego Sampe Deal." Sebuah bola lampu imajiner (karena yang asli sedang padam) menyala di atas kepalanya. Generator! Tentu saja!
+
+Singkat cerita, setelah negosiasi alot yang melibatkan pertukaran generator dengan tiga resep rahasia acar timun milik neneknya, Dr. Arifin menjadi pemilik bangga sebuah mesin diesel raksasa berwarna hijau lumut yang dulunya mungkin bertugas menyalakan lampu sorot di medan perang Normandia. Mesin itu dinamainya "Brummy". Brummy bukanlah mesin biasa. Ia memiliki *karakter*. Saat dinyalakan, ia tidak sekadar berputar, melainkan menggelar konser perkusi industrial yang melibatkan suara dentuman logam, desisan oli panas, dan batuk-batuk sporadis yang bisa membangunkan orang mati (atau setidaknya, membuat mereka berharap kembali mati agar bisa tidur tenang). Getarannya mampu mengocok ulang susunan molekul air dalam radius lima meter dan membuat poster tabel periodik di dinding lab bergetar seolah sedang mengalami krisis identitas.
+
+## Inkubasi di Tengah Gempa Lokal
+
+Dengan Brummy terpasang gagah (dan sedikit miring) di sudut lab, tepat di sebelah inkubator kaca berisi embrio Griffin yang berdenyut lembut, Dr. Arifin merasa tak terkalahkan. "Lihat, Joko!" serunya pada asistennya yang tampak kurang antusias, seorang pemuda bernama Joko yang menerima pekerjaan ini karena mengira "rekayasa genetik" adalah semacam teknik mencangkok bonsai. "Dengan kekuatan diesel Jerman yang tak tertandingi, pemadaman listrik takkan lagi menghantui mimpi buruk sintesis DNA kita!"
+
+Joko hanya bisa menatap nanar pada tabung-tabung reaksi yang kini bergetar harmonis mengikuti irama Brummy. "Tapi, Dok," ujarnya ragu, "apakah getaran sekuat ini… aman untuk embrio? Dan asapnya, Dok, sepertinya sedikit merembes ke ventilasi inkubator."
+
+"Ah, detail kecil!" balas Dr. Arifin sambil mengibaskan tangan, terlalu sibuk mengagumi grafik pertumbuhan sel di monitornya yang berkedip-kedip seirama getaran mesin. "Anggap saja itu stimulasi lingkungan, Joko. Mempersiapkan Griffin junior untuk kerasnya dunia nyata! Mungkin asapnya malah memberi lapisan anti-karat alami pada bulunya kelak!"
+
+Fokus Dr. Arifin sepenuhnya tertuju pada keajaiban di dalam inkubator. Sel-sel membelah, struktur tulang mulai terbentuk, bahkan cikal bakal sayap mulai tampak seperti miniatur keripik kentang yang agak melengkung. Ia begitu terpesona oleh potensi ciptaannya hingga mengabaikan fakta bahwa setiap kali Brummy batuk-batuk mengeluarkan asap hitam pekat, lampu indikator suhu inkubator berkedip tak menentu dan cairan nutrisi di dalamnya tampak beriak seperti sup yang sedang mendidih pelan. Brummy, sang pahlawan diesel, diam-diam menjadi petunjuk tersembunyi yang berisik dan bau solar.
+
+## Hari Penetasan yang Mengejutkan (dan Berasap)
+
+Hari yang ditunggu-tunggu pun tiba. Cangkang telur rekayasa itu mulai retak. Dr. Arifin sudah menyiapkan kacamata hitam (untuk efek dramatis) dan catatan kecil berisi poin-poin pidato kemenangan imajinernya. Joko menyiapkan alat pemadam api ringan, hanya untuk berjaga-jaga.
+
+Dengan suara retakan terakhir yang hampir tenggelam oleh raungan Brummy, keluarlah sesosok makhluk. Bentuknya memang tak salah lagi: tubuh singa mini dengan kepala dan sayap elang. Tapi… ada yang aneh. Bulunya tidak berwarna emas agung atau coklat gagah seperti di buku mitologi, melainkan abu-abu kusam berminyak, persis warna knalpot truk tronton. Matanya tidak tajam menusuk, melainkan merah redup seperti lampu indikator oli yang hampir habis. Dan yang paling membingungkan, ia tidak mengeluarkan pekikan elang atau auman singa. Makhluk itu membuka paruhnya dan… *ROOOOAAAARRR-KLEK-KLEK-KLEK-PRUTTT!* Suara itu adalah campuran mengerikan antara raungan mesin diesel tua yang dipaksa hidup, diikuti suara klep bocor, dan diakhiri dengan bunyi mirip kentut basah.
+
+Dr. Arifin ternganga. Joko menjatuhkan alat pemadam api. Ternyata, getaran konstan dan infiltrasi asap solar selama berbulan-bulan tidak merusak DNA Griffin itu. Tidak, takdir punya selera humor yang lebih absurd. DNA makhluk itu telah *berasimilasi* dengan esensi Brummy. Ia telah menjadi… Griffin Diesel.
+
+## Realitas Baru yang Membutuhkan Oli Samping
+
+Griffin Diesel, atau "Griffy" begitu Dr. Arifin memanggilnya dengan nada agak getir, bukanlah makhluk agung seperti yang dibayangkan. Upaya terbang pertamanya berakhir dengan kepulan asap hitam legam dari bagian belakang tubuhnya (lokasi yang secara anatomis membingungkan) dan pendaratan darurat yang menabrak tumpukan ban bekas di halaman belakang. Ia menolak makan daging mentah atau tikus putih yang ditawarkan Joko, tapi tampak sangat tertarik menjilati genangan oli di lantai bengkel sebelah. Kebutuhan nutrisinya ternyata bukan protein hewani, melainkan solar oplosan kualitas sedang.
+
+Dr. Arifin, dalam upaya putus asa untuk menyelamatkan proyeknya, mencoba memanfaatkan Griffy sesuai rencana awal: mengangkut barang. Ia memasang keranjang rotan di punggung Griffy dan mengisinya dengan beberapa buah kelapa. Hasilnya? Griffy mogok total di tengah jalan desa, mengeluarkan suara *ngadat* yang persis seperti Brummy saat kehabisan bahan bakar, sampai Dr. Arifin memberinya seteguk oli samping sebagai "camilan".
+
+Kini, laboratorium Dr. Arifin tidak hanya berisik karena Brummy, tapi juga oleh suara *klek-klek-klek* konstan dari Griffy yang sedang istirahat di kandang daruratnya (sebuah drum oli bekas yang dimodifikasi). Joko menghabiskan hari-harinya bukan mencatat data genetik, melainkan mencari bengkel yang menjual suku cadang mesin diesel ukuran mini dan mencoba menerjemahkan arti dari berbagai jenis kepulan asap yang dikeluarkan Griffy. Ambisi besar Dr. Arifin untuk merevolusi transportasi kargo antar kecamatan berakhir dengan makhluk mitologi yang membutuhkan tune-up rutin dan ganti oli setiap 50 kepakan sayap. Tetangga sekitar kini punya dua sumber keluhan: suara generator perang dunia kedua dan polusi udara misterius beraroma solar yang berasal dari "peliharaan aneh Pak Doktor". Sebuah ironi berbahan bakar diesel.
+
+---
+**Illustration:** "A comical scene inside a messy garage lab: a small, oily grey griffin with eagle head and lion body is coughing out a puff of black smoke, while a frazzled scientist in a lab coat tries to pour engine oil from a can into its beak. Next to them, a ridiculously large, rusty WWII diesel generator is shaking violently, rattling test tubes on a nearby shelf. The griffin looks grumpy, like an old machine refusing to start."

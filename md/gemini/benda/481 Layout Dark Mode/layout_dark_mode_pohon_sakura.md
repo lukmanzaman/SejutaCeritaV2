@@ -1,0 +1,53 @@
+# Elegi Kembang Hitam di Taman Digital
+
+## Bab Satu: Di Mana Kegelapan Bertemu Kecerobohan Hortikultura
+
+Algernon Finch bukanlah tipe orang yang Anda harapkan menemukan kesenangan dalam berkebun. Ruang kerjanya lebih mirip sarang kelelawar yang baru saja menemukan konsep minimalisme Swedia—semua permukaan berwarna hitam matte, layar monitor memancarkan cahaya redup kode-kode misterius (`#1A1A1A` adalah warna favoritnya untuk latar belakang editor teks), dan satu-satunya tanaman yang bertahan hidup adalah kaktus plastik yang sudah menyerah pada debu. Algernon adalah seorang Pendeta Agung Mode Gelap, seorang ksatria UI/UX yang berperang melawan kezaliman putih menyilaukan `#FFFFFF`.
+
+Suatu hari, dalam sebuah momen impulsif yang dipicu oleh diskon kilat di sebuah situs *e-commerce* yang antarmukanya, ironisnya, sangat menyakitkan mata, Algernon memesan bibit pohon sakura. Visinya adalah sejumput keindahan alam yang kontras dengan estetika digitalnya yang suram. Namun, alam semesta, atau lebih tepatnya, departemen logistik 'Bibit Murah Meriah (dan Mungkin Salah Kirim) .com', punya rencana lain. Bibit yang datang, setelah ditanam dengan setengah hati di petak tanah depan kantornya yang menyedihkan, tumbuh menjadi sesuatu yang... ganjil.
+
+Siang hari, pohon itu tampak seperti korban selamat dari kebakaran hutan skala kecil—ranting-ranting kurus, kering, dan tampak sangat tidak bahagia. Tetapi di malam hari, ketika Algernon, dalam eksperimen iseng, menyinarinya dengan prototipe lampu meja 'Mode Gelap Optimal' ciptaannya, keajaiban terjadi. Kelopak bunga bermekaran, bukan berwarna merah jambu ceria seperti yang diharapkan, melainkan hitam legam yang pekat, dengan tepian berpendar ungu lembut seperti neon di gang gelap kota cyberpunk. Itu adalah *Prunus nocturna obscura*, Sakura Mode Gelap, sebuah anomali botani yang tampaknya dirancang khusus untuk memuaskan jiwa Algernon yang mencintai kegelapan. Pohon itu indah, dengan cara yang hanya bisa dihargai oleh seseorang yang menganggap *Blade Runner* sebagai film dokumenter alam.
+
+## Bab Dua: Munculnya Antagonis Berwarna Pastel dan Ahli Botani Penggila Lumut
+
+Kebahagiaan Algernon, seperti kebanyakan hal dalam hidup, bersifat sementara dan terancam oleh birokrasi. Masuklah Bu Puspita Lestari, Kepala Divisi Keindahan Lanskap dan Pemberantasan Warna Suram dari Dewan Tata Kota. Bu Puspita adalah perwujudan fisik dari palet warna pastel yang terlalu jenuh, senyumnya terpampang permanen seperti stiker di bemper mobil, dan kecintaannya pada segala sesuatu yang "cerah dan ceria" berbatasan dengan fanatisme. Baginya, pohon sakura mode gelap Algernon bukan sekadar tanaman; itu adalah penghinaan visual, noda tinta hitam pada kanvas kota yang seharusnya dipenuhi bunga matahari dan pita warna-warni.
+
+"Pohon itu," kata Bu Puspita suatu pagi, suaranya semanis sirup jagung tapi dengan nada ancaman terselubung seperti tagihan pajak, "tidak sesuai dengan Visi Estetika Kota Ceria 2024, Pasal 3, Ayat 7b." Dia menyerahkan selembar surat resmi berwarna *peach* pucat. Surat Perintah Penebangan. Pohon itu harus lenyap dalam 72 jam.
+
+Algernon panik. Rekan kerjanya, Brenda—seorang programmer sinis yang memandang dunia melalui kacamata sarkasme tebal—hanya mengangkat bahu. "Yah, setidaknya kau punya kayu bakar untuk musim dingin nanti," komentarnya datar, sambil kembali mengetik kode dengan kecepatan mengerikan.
+
+Dalam keputusasaan, Algernon mencari bantuan Profesor Alistair Quibble, seorang ahli botani dari universitas lokal yang reputasinya lebih banyak dibangun di atas penelitiannya tentang pola perkawinan jamur lendir daripada hortikultura praktis. Profesor Quibble datang, memeriksa pohon dengan kaca pembesar, dan kemudian menghabiskan dua puluh menit berikutnya menjelaskan siklus hidup spora *Aspergillus flavus* yang sama sekali tidak relevan. "Menarik sekali," gumamnya pada lumut di pangkal batang, "pola pertumbuhannya menunjukkan preferensi terhadap pH tanah yang sedikit asam, mirip dengan yang ditemukan di..." Algernon mulai curiga bahwa meminta bantuan Profesor Quibble mungkin adalah sebuah kesalahan strategis.
+
+## Bab Tiga: Umpan Palsu, Negosiasi Absurd, dan Kode Morse Tupai
+
+Waktu berjalan cepat. Algernon, didorong oleh paranoia dan kafein, mulai mencurigai 'Desain Semarak Nusantara', firma desain pesaing di seberang jalan yang logonya menyerupai ledakan pabrik cat, sebagai dalang di balik keputusan Bu Puspita. "Mereka iri dengan estetika monokromatik kita yang superior!" seru Algernon. Brenda, dengan enggan, setuju untuk menyertainya dalam misi pengintaian malam hari ke kantor pesaing. Misi tersebut berakhir dengan bencana kecil ketika mereka secara tidak sengaja mengunci diri di ruang arsip, dikelilingi oleh sampel karpet berwarna oranye neon dan lavender, dan baru bisa keluar setelah menyogok petugas kebersihan dengan donat sisa kemarin. Jelas bukan 'Desain Semarak Nusantara' pelakunya.
+
+Upaya negosiasi dengan Bu Puspita juga gagal total. Percakapan yang dimulai dengan permohonan berubah menjadi perdebatan sengit tentang keunggulan filosofis `#000000` versus `#FFFACD` (Lemon Chiffon, warna favorit Bu Puspita untuk dinding kantornya).
+
+Sementara itu, Profesor Quibble membuat penemuan tak terduga. Saat sedang asyik mengikis sampel lumut dari batang Sakura Mode Gelap, dia menyadari suara ketukan ritmis yang aneh. Bukan, itu bukan detak jantung pohon (Profesor Quibble pernah mencoba mencari tahu hal ini selama seminggu), melainkan seekor tupai yang duduk di dahan terdekat, mengetuk-ngetukkan biji ek ke batang pohon dalam pola yang jelas. "Astaga," bisik Profesor Quibble, matanya berbinar, "Ini... ini Kode Morse!" Setelah beberapa jam pengamatan intens dan referensi silang dengan buku panduan pramuka lamanya, Profesor Quibble berhasil mendekripsi sebagian pesan: "...TUNTUT...KENAIKAN...ALOKASI...KACANG...KENARI...BERHENTI." Rupanya, tupai-tupai taman kota memiliki serikat pekerja yang sangat terorganisir dan sedang dalam proses negosiasi kontrak baru dengan Dewan Kota. Algernon hanya bisa menatap kosong. Masalah pohonnya kini melibatkan perselisihan perburuhan antar spesies.
+
+Di tengah kekacauan itu, sebuah ide gila mulai terbentuk di benak Algernon yang sudah lelah. Bagaimana jika... bagaimana jika dia bisa menciptakan zona mode gelap permanen di sekitar pohonnya? Ini akan membutuhkan peretasan sistem lampu jalan kota, pencurian beberapa meter kabel fiber optik dari proyek galian trotoar yang terbengkalai, dan algoritma pencahayaan kompleks yang mungkin akan membuat komputernya meleleh. "Brenda," katanya dengan nada serius, "Aku butuh keahlian ilegalmu." Brenda hanya mendesah. "Baiklah. Tapi kalau kita tertangkap, aku akan bilang ini idemu."
+
+## Bab Empat: Operasi Malam Hari, Twist Toko Roti, dan Capung Penyelamat
+
+Malam terakhir sebelum eksekusi pohon tiba. Tim penyelamat yang aneh—Algernon sang visioner gelap, Brenda sang peretas sinis, Profesor Quibble sang ahli lumut (dan kini penerjemah tupai), serta Pak Cicit, perwakilan serikat tupai yang tampak penting dengan membawa miniatur tas kerja berisi biji bunga matahari—berkumpul di bawah Sakura Mode Gelap. Operasi 'Senja Abadi' dimulai.
+
+Kekacauan segera terjadi. Kabel yang salah disambungkan menyebabkan lampu disko di persimpangan terdekat menyala, alarm mobil di seluruh blok berbunyi serempak, dan seekor kucing oranye gemuk mengira laser pointer yang digunakan Brenda untuk menunjuk panel kontrol adalah undangan bermain. Tepat ketika Algernon berhasil mengunggah algoritma mode gelapnya, mengubah radius beberapa meter di sekitar pohon menjadi lautan cahaya redup yang menenangkan, sesosok bayangan muncul dari kegelapan. Bu Puspita.
+
+"Hentikan!" seru Algernon, siap untuk pertempuran terakhir demi pohonnya.
+Tetapi Bu Puspita tidak membawa polisi atau petugas penebang pohon. Dia membawa keluhan. "Pohon sialan ini!" geramnya, menunjuk Sakura Mode Gelap dengan jari gemetar. "Sejak benda ini tumbuh, aku tidak bisa lagi melihat etalase 'Toko Roti Manis Legit' dari jendela kantorku! Bagaimana aku bisa memantau kapan croissant almond batch terbaru keluar?!"
+
+Motif sebenarnya terungkap. Bukan estetika kota, bukan Visi Ceria 2024. Ini semua tentang roti.
+
+Saat semua orang tercengang oleh pengungkapan absurd ini, sesuatu yang lebih aneh terjadi. Dengungan lembut memenuhi udara malam. Puluhan, kemudian ratusan, capung malam mulai berkerumun di sekitar Sakura Mode Gelap, tertarik pada frekuensi cahaya ungu lembut yang kini dipancarkan pohon di bawah pengaruh algoritma Algernon.
+
+"Luar biasa!" seru Profesor Quibble, mengeluarkan buku catatannya. "Ini *Lampyris obscura*, capung malam Lembah Hitam! Spesies langka yang terancam punah! Mereka pasti tertarik pada spektrum cahaya ini! Pohon ini... pohon ini adalah habitat vital mereka!"
+
+Tiba-tiba, situasinya berubah drastis. Menebang pohon itu sekarang berarti melanggar setidaknya selusin undang-undang perlindungan satwa liar federal dan internasional. Bu Puspita memucat, membayangkan tumpukan formulir birokrasi dan kemarahan para aktivis lingkungan (yang kemungkinan besar juga menyukai warna pastel).
+
+Sebuah kompromi cepat tercapai. Perintah penebangan dicabut. Sebagai gantinya, Algernon setuju memasang webcam definisi tinggi di dahan tertinggi pohon, yang mengalirkan rekaman langsung etalase Toko Roti Manis Legit ke tablet Bu Puspita 24/7. Profesor Quibble mendapatkan dana darurat untuk mempelajari perilaku kawin *Lampyris obscura*. Pak Cicit dan serikat tupai mendapatkan klausul pasokan kacang kenari premium dalam kontrak baru mereka.
+
+Sakura Mode Gelap tetap berdiri, menjadi atraksi malam hari yang aneh dan simbol kemenangan tak terduga atas birokrasi berwarna pastel. Algernon, sang pahlawan kegelapan, memandang pohonnya yang berpendar lembut, sebuah pengingat bahwa keindahan bisa ditemukan di tempat yang paling tak terduga, bahkan jika keindahan itu berwarna `#000000` dan secara tidak sengaja menyelamatkan populasi capung langka dari kepunahan sambil menyelesaikan sengketa perburuhan tupai dan memastikan pasokan croissant tanpa gangguan. Dunia memang tempat yang aneh, terutama setelah jam kerja.
+
+---
+**Illustration:** "A sleek, matte black sakura tree blooming with glowing dark purple blossoms under a spotlight labeled 'Dark Mode Optimal'. In the foreground, a stressed UI designer (Algernon) argues with a woman in a blindingly pastel pantsuit (Bu Puspita) who is pointing angrily towards a brightly lit bakery across the street. A confused botanist (Prof. Quibble) is examining a squirrel wearing a tiny union negotiator cap, while glowing rare dragonflies swarm the dark sakura tree. The scene is nighttime, quirky, and absurdly bureaucratic."

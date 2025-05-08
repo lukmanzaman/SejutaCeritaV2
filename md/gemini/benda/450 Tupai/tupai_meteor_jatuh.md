@@ -1,0 +1,52 @@
+# Kacang Berkilau Penyelamat Dunia
+
+## Kehidupan yang Sangat Biasa Saja Sampai Tidak Lagi Biasa Saja
+
+Barnaby Buttondown menjalani hidup yang, jika digambarkan sebagai garis pada monitor detak jantung, akan terlihat sangat lurus sehingga dokter mungkin akan mencoba menyetrumnya kembali. Bukan karena dia mati, tentu saja, hanya saja tingkat kegembiraan dalam rutinitas hariannya setara dengan menonton cat mengering di dinding berwarna krem ​​pucat. Rumahnya di pinggiran kota nomor 42, Jalan Pohon Oak Yang Mirip Satu Sama Lain, adalah benteng keteraturan. Setiap pagi pukul 07:13, dia akan menyesap teh Earl Grey (satu kantong, dua setengah menit perendaman), membaca bagian obituari koran lokal (untuk memastikan tidak ada kenalannya yang mendahuluinya dalam perlombaan menuju keabadian yang membosankan), dan kemudian menghabiskan dua puluh menit mengamati fauna lokal dari jendela dapurnya.
+
+Fauna lokal ini, dalam kasus Barnaby, sebagian besar terdiri dari satu tupai. Seekor tupai yang, dalam imajinasi Barnaby yang sangat terkontrol, diberi nama Squeaky. Nama ini tidak didasarkan pada suara yang dibuatnya (tupai jarang sekali *squeak* kecuali dalam situasi yang sangat darurat, seperti dikejar oleh kucing dengan ambisi yang tidak realistis), tetapi lebih karena Barnaby merasa nama itu terdengar… cukup tupai. Squeaky memiliki satu kebiasaan yang sedikit menyimpang dari norma perilaku tupai standar: selain mengubur kacang dengan semangat seorang pialang saham menyembunyikan keuntungan haram, ia juga memiliki ketertarikan aneh pada benda-benda berkilau. Tutup botol soda, pecahan kaca yang telah tumpul, bahkan sesekali kancing manset yang jatuh dari saku Barnaby saat ia berkebun (sebuah aktivitas yang dilakukannya dengan efisiensi seorang robot perakit). Semua ini dikubur dengan khidmat yang sama seperti kacang walnut terbaik. Barnaby mencatat fenomena ini dalam jurnalnya yang berjilid kulit, "Observasi Perilaku *Sciurus Carolinensis* di Lingkungan Sub-Urban, Volume III", tepat di antara entri tentang preferensi Squeaky terhadap biji bunga matahari dan pola tidurnya yang tidak menarik.
+
+## Sedikit Gangguan Kosmik di Teh Pagi
+
+Suatu Selasa pagi yang sama persis dengan Selasa pagi lainnya, sebuah artikel kecil terselip di antara iklan penjualan garasi dan laporan pertemuan klub buku lokal menarik perhatian Barnaby. Artikel itu menyebutkan kemungkinan "fenomena atmosfer minor" berupa hujan meteor sporadis yang mungkin terlihat di langit malam selama beberapa hari ke depan. "Sporadis," pikir Barnaby. "Kata yang bagus. Tidak mengganggu." Dia menyesap tehnya dan melupakan artikel itu sepenuhnya, kembali fokus pada pertanyaan yang lebih mendesak: apakah Squeaky akan memilih kacang almond atau hazelnut yang dia letakkan di pengumpan burung hari ini?
+
+Namun, alam semesta, dalam ketidaktertarikannya yang agung terhadap jadwal Barnaby yang cermat, memiliki rencana lain. Beberapa hari kemudian, Squeaky mulai menunjukkan tanda-tanda kegelisahan yang tidak biasa. Alih-alih melakukan patroli rutin di dahan pohon ek atau mengejek kucing tetangga dari jarak aman, ia tampak terpaku pada satu titik tertentu di halaman belakang. Ia menggali, berhenti, mengendus udara dengan hidung berkedutnya, lalu menggali lagi dengan intensitas yang biasanya hanya diperuntukkan bagi kacang macadamia premium.
+
+Di saat yang sama, gangguan-gangguan kecil mulai melanda kota kecil mereka yang tenang. Lampu jalan berkedip seperti sedang mencoba mengirim pesan Morse yang panik. Siaran radio dipenuhi suara statis yang terdengar seperti lebah kosmik yang marah terjebak dalam stoples selai. Tentu saja, kebanyakan orang menyalahkan dewan kota atau perusahaan listrik, karena menyalahkan entitas birokrasi yang tidak berwajah jauh lebih memuaskan daripada mempertimbangkan kemungkinan bahwa ada sesuatu yang *benar-benar* aneh sedang terjadi.
+
+Barnaby sendiri, saat sedang mengkategorikan koleksi kerikil halamannya berdasarkan tingkat kebulatan (sebuah proyek yang sedang berjalan selama tujuh tahun), menemukan sebuah batu kecil yang aneh. Batu itu hitam pekat, dengan kilauan metalik yang samar, dan terasa sedikit hangat saat disentuh. Batu itu ditemukan tepat di dekat area penggalian favorit Squeaky. "Menarik," gumam Barnaby, memasukkannya ke dalam toples berlabel "Benda Alam yang Menarik Secara Moderat Tapi Tidak Cukup Menarik Untuk Dipajang". Dia tidak tahu bahwa dia baru saja mengantongi tiket lotre kosmik yang sangat aneh.
+
+## Tetangga, Teori Konspirasi, dan Sendok yang Hilang
+
+Kegelisahan Squeaky tidak luput dari perhatian Mildred Putter, tetangga sebelah Barnaby. Mildred adalah tipe wanita yang percaya bahwa pendaratan di bulan itu palsu, fluoride dalam air adalah alat pengendali pikiran, dan tupai adalah garda depan invasi reptilian dari sistem bintang Zeta Reticuli. Dia muncul di pagar halaman Barnaby, matanya menyipit curiga pada Squeaky yang sedang menggali.
+
+"Ada getaran aneh, Barnaby," desis Mildred, suaranya serak karena terlalu banyak membaca forum internet larut malam. "Aku merasakannya di tambalan gigiku. Pasti ada hubungannya dengan *mereka*." Dia menunjuk ke langit dengan dagunya. "Dan lihat tupai itu! Dia tahu sesuatu! Mungkin dia mencoba mengirim sinyal ke kapal induk mereka!"
+
+Barnaby hanya mengangguk sopan. Berdebat dengan Mildred sama produktifnya dengan mencoba mengajari ikan paus bernyanyi opera. Namun, dia memperhatikan bahwa Squeaky sekarang mulai mengubur barang-barang yang lebih ambisius. Sendok perak Mildred yang hilang secara misterius minggu lalu (Mildred yakin itu dicuri oleh agen pemerintah yang menyamar sebagai tukang pos) muncul sebentar dari lubang galian Squeaky sebelum dikubur kembali. Kemudian, kunci mobil cadangan Barnaby, yang dia yakini hilang di sofa, juga mengalami nasib yang sama. Obsesi berkilau Squeaky tampaknya semakin meningkat.
+
+## Ketika Langit Benar-Benar Jatuh (Secara Lokal)
+
+"Fenomena atmosfer minor" yang disebutkan di koran ternyata adalah kasus klasik peremehan kosmik. Apa yang sebenarnya terjadi adalah sebuah meteorit seukuran mesin cuci bekas, yang telah melakukan perjalanan miliaran tahun melintasi kehampaan hanya untuk memutuskan bahwa halaman belakang Barnaby Buttondown adalah tujuan akhirnya yang sempurna.
+
+Saat bongkahan batu luar angkasa itu mulai membakar atmosfer, menciptakan pertunjukan cahaya yang jauh lebih spektakuler daripada kembang api tahunan kota, kepanikan yang sangat teratur pun melanda. Orang-orang keluar rumah, menunjuk ke langit dengan campuran rasa ingin tahu dan firasat buruk bahwa asuransi rumah mereka mungkin tidak mencakup "serangan batu dari luar angkasa". Mildred Putter, tentu saja, berada di puncak permainannya. "Sudah kubilang! Invasi! Mereka datang untuk gnome taman kita!" teriaknya, sambil mencoba menarik gnome keramik kesayangannya ke dalam rumah.
+
+Di tengah kekacauan yang sopan itu, Squeaky mencapai puncak kegilaannya. Dia menggali di tempat batu hitam berkilau itu dikuburkan, cakarnya bergerak begitu cepat hingga tampak kabur. Dan kemudian, tepat ketika meteorit itu tampak siap untuk mengubah halaman belakang Barnaby menjadi kawah pribadi, sesuatu yang aneh terjadi.
+
+Saat menggali, Squeaky secara tidak sengaja menendang batu hitam kecil itu keluar dari lubangnya. Batu itu menggelinding beberapa senti di atas rumput. Entah bagaimana, fragmen kecil meteorit ini memiliki semacam hubungan aneh – mungkin medan magnetik yang terlupakan oleh hukum fisika atau semacam kode pos antarbintang – dengan saudaranya yang lebih besar yang sedang melaju turun. Interaksi singkat ini, perpindahan beberapa sentimeter itu, sudah cukup.
+
+Meteorit seukuran mesin cuci itu sedikit berbelok. Sedikit sekali. Tapi cukup untuk meleset dari rumah Barnaby dan malah menghunjam tepat ke tengah gudang kebun Mildred Putter. Hasilnya adalah ledakan yang mengesankan, melepaskan awan debu pupuk organik, serpihan kayu lapis, dan pecahan setidaknya lima puluh gnome taman yang kini menjadi korban perang antarbintang (versi Mildred). Baunya tak terlukiskan.
+
+## Akibat dari Kacang dan Batu Luar Angkasa
+
+Ketika debu (dan bau pupuk) mulai mengendap, Barnaby, Mildred (yang kini memandang Squeaky dengan kekaguman baru, yakin tupai itu adalah agen ganda yang bekerja untuk Bumi), dan beberapa petugas tanggap darurat yang tampak sangat bingung berdiri menatap kawah berasap di tempat gudang Mildred pernah berdiri.
+
+Squeaky, misinya yang tidak disadarinya selesai, dengan tenang mengambil kacang kenari yang jatuh dari pohon ek dan mulai menguburnya seolah-olah tidak ada hal luar biasa yang baru saja terjadi. Batu hitam kecil yang berkilau itu telah lenyap dalam kekacauan ledakan gnome.
+
+Para ilmuwan kemudian datang, menggaruk-garuk kepala mereka dan mengemukakan teori-teori yang semakin rumit tentang angin matahari, anomali gravitasi lokal, dan kemungkinan pengaruh medan magnet dari deposit bijih besi yang belum ditemukan di bawah lapangan golf kota. Tak seorang pun, tentu saja, yang mempertimbangkan peran seekor tupai dengan ketertarikan pada hal-hal berkilau.
+
+Barnaby kembali ke rutinitasnya, meskipun sekarang dia kadang-kadang meninggalkan kacang almond ekstra di pengumpan burung, hanya untuk berjaga-jaga. Di jurnalnya, dia menambahkan catatan kaki: "Subjek S. Carolinensis menunjukkan perilaku yang bertepatan dengan perubahan lintasan objek ekstraterestrial. Korelasi atau kausalitas? Perlu observasi lebih lanjut. Dan mungkin lebih banyak kacang."
+
+Mildred Putter memulai kelompok studi kecil yang didedikasikan untuk "Kebijaksanaan Suci Tupai Penyelamat". Dunia, sebagian besar, terus berputar, sama sekali tidak menyadari betapa tipis batas antara kebosanan pinggiran kota dan kawah berasap, dan bagaimana semuanya bergantung pada obsesi seekor hewan pengerat kecil terhadap barang berkilauan. Yang mana, jika dipikir-pikir, mungkin adalah cara alam semesta menjaga keseimbangannya yang absurd.
+
+---
+**Illustration:** "A slightly bewildered man in a cardigan (Barnaby) stares at a smoking crater where a garden shed used to be, littered with broken garden gnomes. Next to him, a conspiratorial-looking old lady (Mildred) points reverently at a squirrel (Squeaky) sitting calmly on a fence post, nonchalantly burying a shiny bottle cap. In the background, confused emergency workers scratch their heads. The overall tone should be mundane suburban setting meets cosmic absurdity."

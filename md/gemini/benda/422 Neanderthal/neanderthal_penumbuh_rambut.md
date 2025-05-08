@@ -1,0 +1,48 @@
+# Kepunahan Kedua Sang Mahkota
+
+## Kebangkitan yang Sedikit Mengecewakan
+
+Di sudut laboratorium yang remang-remang, berbau samar disinfektan dan ambisi yang terlalu matang, Dr. Quentin Quibble mondar-mandir dengan energi seekor hamster yang baru saja menenggak espresso dobel. Di atas meja operasi baja tahan karat—yang sebenarnya lebih banyak karat daripada tahan—terbaring mahakarya terbarunya, atau lebih tepatnya, mahakarya alam yang berhasil ia 'pinjam' dari zaman Pleistosen tanpa izin. Namanya Ug. Dia adalah seorang Neanderthal, dibangkitkan dari tidur bekunya yang berusia 40.000 tahun berkat kombinasi unik antara teknologi *cryo-revival* canggih, dana penelitian yang didapat dari menjual kalender ilmuwan seksi (yang ironisnya menampilkan Dr. Quibble sendiri di bulan Desember, mengenakan jas lab dan senyum yang terlalu lebar), dan sedikit keberuntungan bodoh.
+
+Dunia terkesima. Media menggila. Judul-judul berita bersaing dalam hiperbola: "MANUSIA GUA KEMBALI HIDUP!", "SAUDARA JAUH KITA TELAH TIBA!", "ILMUWAN GILA BERMAIN TUHAN, HASILNYA LUMAYAN OKE!". Dr. Quibble bermandikan cahaya kamera, menjelaskan dengan detail berlebihan tentang proses rumit yang melibatkan laser, larutan elektrolit rahasia (resepnya ia temukan di balik bungkus permen karet tua), dan banyak teriakan "Hidup! HIDUP!".
+
+Namun, di tengah euforia itu, ada satu awan kecil yang menggantung di langit cerah Dr. Quibble. Awan kecil berbentuk… garis rambut yang mulai mundur. Ya, Ug, sang spesimen Neanderthal perkasa, simbol kekuatan purba dan ketahanan evolusi, ternyata mengalami masalah yang sama menyebalkannya dengan akuntan paruh baya mana pun: kebotakan dini. Di puncak kepalanya yang berprofil rendah itu, tepat di tempat yang seharusnya ditumbuhi surai lebat seorang pemburu mammoth legendaris, terdapat sebuah area yang secara signifikan lebih jarang ditumbuhi rambut daripada yang diharapkan Dr. Quibble. Ini bukan citra yang ia inginkan untuk duta zaman esnya.
+
+## Krisis Identitas Folikular
+
+Ug sendiri, setelah melewati fase kebingungan awal ("Kenapa gua ini banyak lampu terang? Di mana beruang gua?"), mulai beradaptasi dengan kecepatan yang mengejutkan. Atau mungkin dia hanya pandai berpura-pura selagi mencoba mencari tahu di mana pintu keluar darurat terdekat. Dia belajar menggunakan remote TV (meskipun dia lebih sering menggunakannya untuk mencoba menyalakan api unggun), memahami konsep dasar lemari es ("Kotak dingin penyimpan daging. Bagus."), dan bahkan mengembangkan ketertarikan aneh pada acara kuis realitas.
+
+Namun, perkenalannya dengan cermin adalah titik baliknya. Awalnya dia hanya menggeram pada "Neanderthal lain" yang menatapnya balik. Tapi kemudian, suatu pagi yang cerah saat cahaya neon laboratorium menerpa kepalanya dari sudut yang kurang menguntungkan, dia menyadarinya. Rambutnya. Rambutnya tidak selebat dulu. Dia ingat masa mudanya, saat rambutnya begitu tebal hingga bisa menyembunyikan tupai kecil (yang seringkali memang dia lakukan, hanya untuk iseng). Sekarang? Sekarang dia bisa melihat kulit kepalanya. Sebuah horor eksistensial yang melampaui pertanyaan tentang makna keberadaan di milenium baru melandanya: horor kebotakan.
+
+Ug menjadi murung. Dia menolak keluar dari kamarnya (yang sebenarnya adalah ruang penyimpanan sampel yang diubah fungsi), menghabiskan waktu berjam-jam mencoba menata sisa rambutnya dengan lumpur eksperimental yang ia temukan di sudut lab. Dr. Quibble panik. Citra "Manusia Gua Gagah Perkasa" terancam runtuh, digantikan oleh "Pria Prasejarah yang Cemas Soal Penampilan". Investor mulai gelisah. Sponsor acara bincang-bincang pagi mempertanyakan kelayakan Ug sebagai bintang tamu.
+
+Di sinilah Brenda Buxley masuk ke dalam cerita, melenggang dengan sepatu hak setinggi ambisinya dan senyum yang bisa menjual salep anti-gravitasi kepada astronot. Brenda adalah CEO dari Follicle Frontier Inc., perusahaan yang menjanjikan solusi untuk setiap masalah rambut, mulai dari ketombe hingga kepala yang benar-benar licin seperti bola biliar. Bagi Brenda, Ug bukanlah sekadar keajaiban ilmiah; dia adalah target pasar baru yang *belum pernah tersentuh*. Bayangkan potensi pemasarannya: "Jika kami bisa menumbuhkan rambut pada Neanderthal, bayangkan apa yang bisa kami lakukan untuk Anda!"
+
+Dengan bujuk rayu yang melibatkan janji pasokan daging panggang tak terbatas dan sebuah layar televisi yang lebih besar, Dr. Quibble berhasil meyakinkan Ug untuk mencoba produk terbaru Follicle Frontier: "Primal Growth Serum". Botolnya didesain dengan gambar gunung berapi meletus dan tulisan dalam font tebal mirip pahatan batu: "LEPASKAN KEKUATAN RAMBUT PURBAMU!". Ug, yang putus asa, setuju. Apa ruginya? Paling-paling kepalanya meledak seperti gunung berapi di botol itu.
+
+## Eksperimen, Ekspektasi, dan Ekstremitas Kaki
+
+Maka dimulailah fase eksperimental. Ug dengan patuh mengoleskan serum berbau aneh itu dua kali sehari. Sementara menunggu hasilnya, dia terus mencoba berasimilasi. Dia mencoba membuat akun di aplikasi kencan, dengan bio singkat: "Ug. Suka api. Benci dingin. Bisa angkat batu besar. Cari pasangan untuk berbagi gua (metaforis, mungkin). Swipe kanan kalau kamu tidak keberatan dengan sedikit geraman." Hasilnya tidak terlalu sukses. Dia juga menyebabkan kekacauan kecil di supermarket lokal ketika mencoba menukar seikat pisang dengan kapak batu genggam buatannya ("Barter bagus!").
+
+Tapi fokus utamanya tetap pada pertumbuhan rambutnya. Dia mulai membolak-balik majalah pria yang ditinggalkan teknisi lab, terpaku pada halaman-halaman gaya rambut. Dia mencoba gaya *pompadour* dengan bantuan gel rambut curian Dr. Quibble, hasilnya lebih mirip landak yang tersengat listrik.
+
+Dan kemudian, serum itu mulai bekerja. Awalnya perlahan, lalu dengan semangat yang mengkhawatirkan. Rambut di kepala Ug tumbuh lebat, hitam, dan berkilau seperti bulu berang-berang yang baru saja berenang di minyak mentah. Dr. Quibble bersorak. Brenda menyiapkan siaran pers. Ug mulai berlatih senyum cermin.
+
+Namun, alam semesta, seperti biasa, punya selera humor yang aneh. Serum Primal Growth, yang dirancang berdasarkan asumsi biologis manusia modern, bereaksi tak terduga dengan DNA Neanderthal Ug yang, terus terang, sedikit lebih liar dan kurang bisa diprediksi. Rambut memang tumbuh, tapi tidak hanya di kepala. Suatu pagi, Ug terbangun dan merasakan sensasi aneh di kakinya. Dia mengangkat selimut dan menatap ngeri, lalu penasaran, pada pemandangan baru: ujung-ujung jari kakinya kini ditumbuhi bulu tebal berwarna oranye terang. Bukan di tempat lain. Hanya di ujung jari kaki. Sepuluh gumpalan bulu oranye cerah yang kontras dengan kulitnya yang kasar.
+
+## Mahkota Baru di Tempat yang Tak Terduga
+
+Kepanikan melanda laboratorium sejenak. Dr. Quibble nyaris pingsan ke dalam tabung reaksi. Brenda Buxley, bagaimanapun, adalah seorang visioner (atau setidaknya oportunis ulung). Setelah hening selama tiga puluh detik yang menegangkan, matanya berbinar. "Ini bukan bug," katanya dengan keyakinan seorang nabi. "Ini fitur! Perlindungan ekstra untuk medan berat! Kehangatan superior di iklim dingin! Ini... *evolusi*!"
+
+Media kembali menggila, kali ini dengan campuran kebingungan dan kekaguman yang aneh. "NEANDERTHAL TUMBUHKAN BULU JARI KAKI ORANYE!", "TREN FASHION PRASEJARAH TERBARU?", "APAKAH INI MASA DEPAN ALAS KAKI?".
+
+Yang paling mengejutkan adalah reaksi Ug sendiri. Alih-alih merasa malu atau aneh, dia justru tampak... bangga. Dia menghabiskan waktu berjam-jam mengagumi jari kaki barunya di cermin, menyisirnya dengan sikat gigi bekas, bahkan mencoba mengepangnya (yang terbukti sangat sulit). Baginya, ini adalah tanda kejantanan baru, sebuah ornamen unik yang membedakannya. Dia mulai memakai sandal jepit kemana-mana, bahkan saat suhu di luar mendekati titik beku, hanya untuk memamerkan aset barunya.
+
+Dunia mode, yang selalu haus akan hal baru dan aneh, menyambutnya dengan tangan terbuka. Desainer ternama mulai menciptakan "kaus kaki berjendela" dan "sepatu bot dengan kompartemen jari kaki transparan". Bulu jari kaki oranye palsu menjadi aksesori wajib punya musim itu. Ug, sang Neanderthal botak yang cemas, secara tidak sengaja menjadi ikon gaya global.
+
+Dr. Quibble, meskipun masih sedikit bingung bagaimana menjelaskan fenomena ini dalam jurnal ilmiah berikutnya, tetap mengklaim kesuksesan gemilang proyeknya. Brenda Buxley segera meluncurkan lini produk baru: "Toe Toupees" dalam berbagai warna neon dan serum "Follicle Fiesta for Feet".
+
+Ug, di puncak ketenaran barunya, memutuskan untuk pensiun dari kehidupan sebagai keajaiban ilmiah. Dia menggunakan penghasilannya dari endorsement (terutama dari merek cat kuku kaki dan produsen sandal) untuk membuka bisnisnya sendiri: sebuah salon mewah eksklusif yang didedikasikan untuk perawatan dan penataan bulu jari kaki. Namanya "Ug's Magnificent Digits". Dan entah bagaimana, di dunia yang sudah cukup aneh ini, bisnis itu laris manis. Karena terkadang, mahkota kemuliaan muncul di tempat yang paling tidak terduga, bahkan jika itu di ujung jari kaki oranye terang seorang Neanderthal.
+
+---
+**Illustration:** "A slightly bewildered but proud Neanderthal named Ug, admiring his own feet in a large, ornate mirror. His toes are covered in tufts of bright orange fur. Behind him, a scientist in a lab coat (Dr. Quibble) looks utterly baffled, while a sharp-suited businesswoman (Brenda Buxley) beams with opportunistic glee. The setting is a slightly chaotic science lab with bubbling beakers and random prehistoric tools scattered around. The style should be cartoonish and absurd."

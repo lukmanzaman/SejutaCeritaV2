@@ -1,0 +1,42 @@
+# Insiden Rempah Purba di Arena Sayur Mayur
+
+## Sebuah Kesalahpahaman yang Agak Merepotkan
+
+Barnaby Sulingga bukanlah tipe orang yang sengaja mencari petualangan, apalagi yang melibatkan sayuran mentah dalam jumlah masif dan saus kacang yang mencurigakan. Petualangan cenderung menemukannya, biasanya dalam bentuk surat tagihan yang salah alamat atau kucing tetangga yang memutuskan sofa Barnaby adalah tempat paling ideal untuk melatih teknik cakaran terbaru. Namun, kali ini, petualangan datang dalam amplop cokelat resmi yang disangkanya adalah konfirmasi pengembalian pajak yang telah lama ditunggu-tunggu. Alih-alih cek, isinya adalah undangan—lebih tepatnya, konfirmasi pendaftaran—ke "Kontes Kreasi Gado-Gado Global ke-42 Setengah: Merayakan Harmoni Umami dan Kegaringan Universal."
+
+Barnaby sama sekali tidak ingat pernah mendaftar. Penjelasan paling logis adalah formulir pendaftaran kontes itu secara visual sangat mirip dengan formulir pajak PPh 21 revisi terbaru, sebuah kebetulan desain yang hanya mungkin terjadi di alam semesta yang memiliki selera humor yang agak kejam. Dan kini, dia berdiri di tengah-tengah aula raksasa yang dulunya, menurut rumor yang beredar di antara peserta lain yang tampak sama bingungnya, adalah fasilitas pengolahan limbah industri yang gagal—sekarang didekorasi ulang dengan tema "Tropis Distopia". Udara dipenuhi aroma aneh, campuran antara kembang kol rebus, pemutih industri, dan ambisi yang tak terkendali.
+
+## Para Peserta dan Sebuah Rempah Legendaris
+
+Peserta lain adalah kumpulan individu yang tampaknya dikumpulkan secara acak dari seluruh spektrum keeksentrikan manusia. Ada seorang pria berjubah oranye terang yang mengaku sebagai biksu dari kuil Shaolin cabang Cikampek, yang percaya bahwa gado-gado adalah jalan menuju pencerahan lambung. Di sudut lain, seorang wanita dengan kacamata hitam segelap lubang hitam dan topi fedora yang terlalu besar untuk kepalanya, sibuk mencatat sesuatu di buku kecil sambil sesekali mengendus tauge dengan tatapan penuh selidik—Barnaby menduga dia adalah detektif swasta yang sedang menyamar, mungkin menyelidiki kasus hilangnya distributor kerupuk udang paling berpengaruh di Pantai Utara.
+
+Dan tentu saja, ada Madame Esmeralda Von Tahu-Tempe. Seorang wanita paruh baya dengan gaun malam berbahan brokat warna fuchsia menyala, lengkap dengan perhiasan berbentuk miniatur lontong bertatahkan berlian imitasi. Dia melayang di sekitar arena seperti kapal perang yang kehilangan kemudi, memandang rendah setiap bahan mentah dengan ekspresi jijik aristokratik. Dia jelas menganggap kompetisi ini sangat serius.
+
+Fokus utama kompetisi, sumber segala ketegangan dan bisik-bisik penuh harap, adalah hadiah utamanya: sepotong Jahe Purba dari Lembah Sungai Tak Pernah Kembali. Jahe ini, menurut brosur kontes yang dicetak di atas kertas daur ulang yang terasa seperti amplas halus, memiliki kemampuan unik untuk "menyelaraskan cakra rasa dan membangkitkan kenangan kuliner leluhur". Barnaby curiga itu hanyalah jahe yang sudah sangat tua dan mungkin sedikit berjamur. Jahe itu dipajang di dalam sebuah kotak kaca anti peluru, dijaga oleh dua pria kekar yang mengenakan kostum brokoli raksasa yang tampak sangat tidak nyaman.
+
+## Ritual Penjurian yang Rumit
+
+Penjurian dilakukan oleh satu orang: Profesor Ignatius Bumbu. Seorang pria kecil dengan kacamata setebal dasar botol soda dan jas lab putih yang ternoda saus misterius. Dia mendekati setiap kreasi gado-gado dengan serangkaian alat aneh: garpu tala untuk mengukur "resonansi tekstur", sebuah hidrometer mini untuk menganalisis "kadar kelembaban emosional saus kacang", dan sebuah perangkat genggam yang mengeluarkan bunyi 'bip' acak yang dia sebut sebagai "Penilai Spektrum Harmoni Umami".
+
+"Kontestan Nomor Tujuh!" Profesor Bumbu mengumumkan, mendekati meja Barnaby. Barnaby, dalam kepanikan total, hanya berhasil menumpuk beberapa potong timun, tauge layu, sepotong tahu yang tampak sedih, dan mengguyurnya dengan saus kacang instan yang dibawanya dari rumah untuk keadaan darurat sarapan. "Ah, sebuah pernyataan minimalis yang berani," komentar Profesor Bumbu, mengarahkan Penilai Spektrumnya ke piring Barnaby. Alat itu mengeluarkan bunyi 'plonk' yang menyedihkan. "Hmm, resonansi harmoniknya sedikit... datar. Seperti politikus yang mencoba menjelaskan anggaran infrastruktur. Tapi ada potensi... potensi untuk kekecewaan yang lebih besar!"
+
+Sementara itu, Madame Esmeralda menyajikan karyanya: sebuah menara gado-gado setinggi satu meter, dihiasi ukiran wortel berbentuk angsa dan kelopak bunga dari kulit tomat, dengan saus kacang yang disajikan dalam tiga suhu berbeda menggunakan teknologi *sous-vide* portabel. Profesor Bumbu tampak terkesan, alat Penilai Spektrumnya mengeluarkan serangkaian bunyi 'bip' yang meriah seperti mesin pinball yang baru saja jackpot.
+
+## Pengungkapan yang Tidak Terlalu Mengejutkan (Jika Anda Memperhatikan)
+
+Saat kompetisi mencapai puncaknya, dengan Madame Esmeralda jelas memimpin berdasarkan jumlah 'bip' yang dihasilkan, detektif swasta bertopi fedora (yang ternyata bernama Sam Spatula) tiba-tiba melompat ke atas meja juri. "Hentikan sandiwara ini, Profesor!" serunya, melepas topi dan kacamatanya, memperlihatkan wajah yang tampak sangat biasa saja. "Saya tahu apa yang sebenarnya terjadi di sini!"
+
+Ternyata, Profesor Bumbu bukanlah seorang akademisi kuliner. Dia adalah Dr. Ignatius Ng, mantan kepala divisi Riset dan Pengembangan Cita Rasa di korporasi multinasional "Rasa Global Inc.", yang dipecat karena eksperimennya yang terlalu ambisius: menciptakan saus serbaguna yang bisa mengendalikan mood konsumen secara halus. Kompetisi Gado-Gado ini hanyalah kedok. Tujuannya adalah untuk mengamati reaksi kimia unik antara berbagai resep gado-gado (representasi keragaman selera manusia) dengan Jahe Purba.
+
+Dan Jahe Purba itu? Bukan jahe sama sekali. Itu adalah artefak kristal non-terestrial yang memancarkan frekuensi rendah yang, ketika dikombinasikan dengan campuran protein nabati dan lemak kacang yang tepat, dapat menginduksi perasaan puas dan kepatuhan ringan. "Jahe" itu berbau seperti jahe hanya karena selama berabad-abad terpendam di lapisan tanah yang kebetulan kaya akan *zingiber officinale*. Penjaga berkostum brokoli itu? Robot keamanan yang disamarkan dengan buruk.
+
+## Kekacauan Saus Kacang dan Jalan Pulang
+
+Dalam kekacauan yang terjadi kemudian—Madame Esmeralda pingsan dramatis, biksu Shaolin mencoba melakukan jurus "Tendangan Tauge Terbang" ke arah robot brokoli, Sam Spatula bergulat dengan Profesor Ng memperebutkan Penilai Spektrum—Barnaby Sulingga hanya ingin pergi. Secara impulsif, dia menyambar Jahe Purba dari kotaknya (yang ternyata tidak sekokoh kelihatannya) dan, tanpa pikir panjang, melemparkannya ke dalam mangkuk gado-gado setengah jadinya yang menyedihkan.
+
+Terjadi ledakan cahaya lembut berwarna kacang dan desisan keras. Campuran acak sayuran Barnaby, saus kacang instan, dan artefak kristal alien bereaksi dengan cara yang sama sekali tidak terduga. Alih-alih kepatuhan, kombinasi itu menghasilkan gelombang euforia tak terkendali. Semua orang di aula—Profesor Ng, Sam Spatula, Madame Esmeralda yang baru siuman, biksu, bahkan robot brokoli—mulai tertawa terbahak-bahak. Bukan tawa senang, tapi tawa histeris yang membuat perut sakit dan air mata mengalir.
+
+Di tengah kekacauan tawa itu, Barnaby Sulingga menyelinap keluar dari aula, meninggalkan Jahe Purba yang sekarang berdenyut lembut di tengah tumpukan timun. Dia tidak mendapatkan hadiah, tidak mendapatkan pencerahan lambung, tapi setidaknya dia berhasil lolos. Dalam perjalanan pulang, dia bersumpah akan lebih teliti membaca surat dari kantor pajak di masa depan. Atau mungkin dia akan pindah ke negara yang tidak memiliki sistem pajak sama sekali. Itu terdengar jauh lebih sederhana.
+
+---
+**Illustration:** "A chaotic cooking competition scene inside a dingy, industrial hall decorated with sad tropical plants. In the center, a man in ordinary clothes (Barnaby) looks panicked, accidentally dropping a glowing, ginger-shaped crystal into a pathetic bowl of gado-gado. Around him, a flamboyant woman in a fuchsia gown faints dramatically, a monk in orange robes jump-kicks a giant broccoli-costumed robot, a small professor in a stained lab coat fiddles with a bizarre gadget, and a detective argues with the professor, all while everyone starts laughing uncontrollably amidst scattered vegetables and peanut sauce."

@@ -1,0 +1,40 @@
+# Cahaya Langka Dan Keju Terbang
+
+## Tentang Seorang Pria dan Kegusaran Optiknya
+
+Barnaby Puttergill bukanlah tipe orang yang mudah puas, terutama jika menyangkut spektrum cahaya ultraviolet B yang menerpa daun ketiga dari kiri pada tanaman alpukat impor kesayangannya. Alpukat itu, jenis *Persea Hollandaise Variegata* yang langka dan mahal—begitu mahalnya hingga Barnaby harus menjual koleksi perangko bergambar capung miliknya yang bernilai sentimental (meskipun tidak terlalu bernilai finansial)—membutuhkan, menurut riset mendalam Barnaby yang melibatkan tiga buku perpustakaan dan sebuah artikel blog yang meragukan, jenis paparan surya yang sangat spesifik. Sinar matahari yang, sayangnya, sulit ditemukan di kota Grimsville, sebuah tempat yang lebih terkenal karena koleksi awan kelabunya yang permanen daripada flora tropisnya.
+
+Barnaby menyalahkan segalanya pada Pabrik Saus Tomat Internasional Grimsville (PSTIG), sebuah bangunan bata merah besar di ujung jalan yang, menurut teorinya, memompa partikel-partikel mikroskopis berwarna kemerahan ke atmosfer, yang secara jahat menyaring komponen cahaya biru-hijau yang vital bagi kebahagiaan *Persea Hollandaise Variegata*. Ia memiliki grafik. Grafik yang sangat rumit, digambar dengan tangan pada kertas grafik bekas kalender, menunjukkan korelasi yang tak terbantahkan antara peningkatan produksi saus tomat rasa barbekyu madu dan penurunan semangat hidup alpukatnya. Grafik itu juga menunjukkan pola migrasi burung camar lokal, yang menurut Barnaby entah bagaimana relevan.
+
+## Dilema Diet dan Pengiriman Lintas Benua
+
+Obsesi Barnaby terhadap kemurnian tidak berhenti pada foton. Ia adalah penganut teguh diet berbasis makanan impor. Baginya, makanan lokal adalah sebuah konsep yang mencurigakan, mungkin terkontaminasi oleh udara Grimsville yang sama yang merusak sinar mataharinya. Sarapannya terdiri dari biskuit oat dari Dataran Tinggi Skotlandia (dikirim dalam kaleng timah yang bisa menahan serangan nuklir kecil), keju Gruyère yang diterbangkan langsung dari desa pegunungan Swiss yang namanya sulit diucapkan (dan lebih sulit lagi dieja), serta air mineral dalam botol kaca biru kobalt dari mata air glasial Fiji yang dijaga oleh pendeta gunung yang bersumpah diam.
+
+Proses mendapatkan bahan makanan ini adalah epik tersendiri. Melibatkan formulir bea cukai rangkap tujuh, biaya pengiriman yang bisa memberi makan keluarga kecil selama sebulan, dan percakapan telepon yang panjang dan membingungkan dengan layanan pelanggan di zona waktu yang berbeda, sering kali berakhir dengan Barnaby menjelaskan pentingnya gelembung udara dalam air mineral Fiji kepada seseorang di pusat panggilan di Bangalore yang hanya ingin tahu nomor kartu kreditnya. Ironisnya, Barnaby sering mengeluh tentang jejak karbon pabrik saus tomat sambil dengan lahap mengunyah biskuit yang telah melakukan perjalanan lebih jauh darinya seumur hidup.
+
+## Upaya Heroik (atau Setidaknya Mahal) Memperbaiki Langit
+
+Bertekad untuk memberikan *Persea Hollandaise Variegata* cahaya yang layak diterimanya, Barnaby memulai serangkaian proyek perbaikan atmosfer pribadi. Yang pertama adalah "Penyaring Cahaya Selektif Puttergill Mark I", sebuah konstruksi rumit dari cermin rias bekas, selotip, dan beberapa lensa kacamata baca curian (miliknya sendiri, tapi ia lupa di mana meletakkannya). Alat ini, yang dipasang di jendela ruang tamunya, seharusnya memfokuskan "bagian baik" dari sinar matahari ke arah alpukat. Hasilnya adalah pola cahaya belang-belang aneh di dinding dan seekor kucing tetangga yang matanya sedikit juling setelah menatap fokus cahaya terlalu lama.
+
+Proyek berikutnya lebih ambisius: "Prisma Pemecah Polusi Puttergill Mark II". Ini melibatkan prisma kaca seukuran anak kecil yang ia pesan dari sebuah perusahaan optik khusus di Jerman. Rencananya adalah memasangnya di atap untuk memecah cahaya matahari yang masuk menjadi pelangi raksasa, lalu menggunakan sistem cermin yang kompleks (kali ini bukan cermin rias) untuk mengarahkan hanya warna biru-hijau ke tanamannya. Rencana ini terhenti oleh Departemen Perencanaan Kota Grimsville, yang mengirim surat resmi menyatakan bahwa prisma tersebut "tidak sesuai dengan palet warna lingkungan yang disetujui secara komite" dan berpotensi "menyebabkan kebingungan navigasi pada merpati pos". Surat itu dilampiri brosur tentang pentingnya menjaga estetika talang air.
+
+Sementara itu, surat-menyuratnya dengan PSTIG terus berlanjut. Setiap surat keluhan Barnaby yang penuh data spektral dibalas dengan sopan oleh departemen hubungan masyarakat pabrik, biasanya berisi permintaan maaf atas "ketidaknyamanan atmosferik yang mungkin atau mungkin tidak disebabkan oleh operasi kami" dan, yang paling membuat frustrasi, sebuah kupon diskon untuk pembelian Saus Tomat Grimsville ukuran keluarga berikutnya. Barnaby kini memiliki koleksi kupon saus tomat yang bisa digunakan untuk melapisi dinding kamar mandinya.
+
+## Benih Keraguan dan Saus yang Mengejutkan
+
+Alpukat *Persea Hollandaise Variegata* tetap terlihat lesu. Daunnya, alih-alih menunjukkan semburat variegata keemasan yang dijanjikan dalam katalog, justru menguning dengan cara yang sangat biasa dan tidak menarik. Barnaby mulai mempertimbangkan kemungkinan lain, meskipun dengan enggan. Mungkinkah air mineral Fiji yang terlalu kaya mineral? Mungkinkah ia salah membaca instruksi perawatan yang ditulis dalam bahasa Flemish Kuno? Mungkinkah bibit itu, meskipun harganya selangit, memang pada dasarnya adalah tanaman yang rewel dan tidak tahu berterima kasih?
+
+Pikiran-pikiran ini terlalu menyedihkan untuk direnungkan terlalu lama. Jauh lebih mudah menyalahkan pabrik saus tomat.
+
+Suatu sore yang mendung seperti biasa, saat Barnaby sedang mengkalibrasi higrometer digitalnya (ia curiga kelembaban juga berperan), ia kehabisan biskuit Skotlandia. Dengan enggan, ia menggunakan salah satu kupon diskonnya di toko kelontong lokal untuk membeli sebotol Saus Tomat Grimsville Varian Klasik. Hanya untuk melihat apa yang diributkan orang.
+
+Saat membuka botolnya di rumah, aroma manis dan sedikit asam memenuhi udara. Iseng, ia mencelupkan ujung jarinya dan mencicipinya. Rasanya… tidak buruk. Cukup enak, sebenarnya. Ia kemudian teringat sesuatu yang pernah ia baca di salah satu artikel blog meragukan itu: ekstrak likopen dari tomat matang, dalam kondisi tertentu, dapat bertindak sebagai bio-stimulan ringan untuk akar *Persea*.
+
+Dengan perasaan campur aduk antara putus asa dan keingintahuan ilmiah yang menyimpang, Barnaby mencampur sedikit saus tomat dengan air penyiramnya (bukan air Fiji kali ini, hanya air keran biasa). Ia menyiramkan ramuan aneh itu ke pangkal alpukatnya, merasa seperti seorang alkemis gila yang mencoba mengubah timah menjadi emas dengan menggunakan bumbu dapur.
+
+Seminggu kemudian, sebuah keajaiban kecil terjadi. Pucuk daun baru muncul di *Persea Hollandaise Variegata*. Pucuk itu berwarna hijau cerah, sehat, dan—Barnaby harus memeriksa tiga kali dengan kaca pembesarnya—menunjukkan sedikit semburat keemasan variegata yang samar namun pasti.
+
+Barnaby Puttergill terdiam. Mungkinkah selama ini jawabannya bukan pada kemurnian sinar matahari impor atau keju Swiss yang diterbangkan jet, tetapi pada produk lokal yang paling ia benci? Mungkinkah partikel merah di udara itu bukanlah polusi jahat, melainkan semacam aerosol nutrisi tomat super? Grafik-grafiknya tidak mengatakan apa-apa tentang ini. Ia menatap koleksi kupon saus tomatnya yang menumpuk. Mungkin sudah waktunya mencoba varian barbekyu madu. Setidaknya, itu akan membuat surat-menyuratnya dengan PSTIG menjadi sedikit lebih menarik.
+
+---
+**Illustration:** "A man wearing overly complicated scientific goggles staring intently at a sad-looking avocado plant sitting under a bizarre contraption made of makeup mirrors and tape, while outside the window a giant, cheerful-looking tomato sauce factory puffs out pinkish clouds shaped vaguely like happy tomatoes. Bottles of expensive imported water and cheese sit nearby, looking ignored."

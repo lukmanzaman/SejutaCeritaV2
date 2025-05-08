@@ -1,0 +1,92 @@
+# Riwayat Secangkir Teh Raksasa dan Seekor Ikan Hias Gunung
+
+Bramasto Saljuputra bukanlah makhluk salju biasa yang kerjaannya hanya mengaum dan meninggalkan jejak kaki misterius. Jauh di lereng Gunung Es Abadi, di sebuah gua yang interiornya menyerupai apartemen studio Skandinavia versi glasial, Bramasto menjalani hidup yang cukup rumit, terutama karena ia adalah pemilik tunggal dan perawat utama Komet Emas, seekor ikan mas koki yang—menurut standar ikan mas koki—memiliki ego sebesar semangka. Kehidupan tenang mereka di ketinggian, yang biasanya hanya diusik oleh angin dan elang iseng, mulai terusik ketika seorang warga desa di kaki gunung melihat sesuatu yang berkilauan.
+
+## ## Hobi Aneh di Atap Dunia
+
+Bramasto Saljuputra, yang oleh para pendaki gunung yang beruntung (atau sial) pernah sekilas melihatnya hanya dijuluki "Bayangan Putih Besar Beraroma Lumut Basah", memiliki rutinitas pagi yang ketat. Pukul lima subuh, setelah melakukan peregangan otot yang bisa membuat instruktur yoga paling lentur pun merasa minder, ia akan memeriksa kondisi Komet Emas. Ikan itu tidak tinggal di akuarium biasa. Oh, tentu tidak. Komet Emas bersemayam di dalam bola salju raksasa buatan khusus, berdiameter dua meter, yang entah bagaimana caranya selalu terisi air hangat bersuhu stabil 24 derajat Celcius, lengkap dengan sistem filtrasi berbasis lumut arktik langka dan aerator bertenaga geotermal mini yang disamarkan sebagai stalagmit.
+
+"Selamat pagi, Paduka Komet," gumam Bramasto, suaranya berat seperti longsoran salju kecil. Ia tidak benar-benar bicara, tentu saja. Makhluk seukurannya sulit mengartikulasikan vokal halus tanpa sengaja menyebabkan gempa mikro. Ia berkomunikasi melalui getaran subtil di lantai gua dan perubahan suhu udara lokal yang hanya bisa dipahami oleh Komet Emas (atau setidaknya, Bramasto *yakin* Komet Emas memahaminya).
+
+Komet Emas, sebagai tanggapan, biasanya hanya akan meniup satu gelembung kecil dengan gaya angkuh, seolah berkata, "Sarapanku mana, wahai pelayan berbulu?" Bramasto kemudian akan dengan hati-hati menaburkan serpihan alga *spirulina glasialis*, jenis alga yang hanya tumbuh di bawah lapisan es tertentu dan harus dipanen dengan tingkat presisi seorang ahli bedah saraf. Proses mendapatkan alga ini melibatkan perjalanan berbahaya melintasi gletser rapuh dan pertarungan sengit sesekali dengan marmut gunung teritorial yang merasa hak eksklusifnya atas alga tersebut dilanggar. Tapi bagi Komet Emas, tak ada pengorbanan yang terlalu besar.
+
+Selain makanan, Bramasto juga memastikan hiburan Komet Emas terpenuhi. Ia sering menghabiskan waktu berjam-jam memahat patung es kecil berbentuk plankton atau musuh bebuyutan ikan mas (seperti sendok jaring) dan meletakkannya di luar bola salju agar Komet Emas bisa "menginspeksinya". Ia bahkan pernah mencoba merajut sweter mini untuk Komet Emas dari wol yak terbaik, namun proyek itu dihentikan setelah tiga kali gagal karena jarum rajut raksasanya terus memecahkan es tipis di dekat gua. Salah satu barang paling berharga Bramasto, selain Komet Emas itu sendiri, adalah sebuah cangkir teh porselen Tiongkok antik berukuran luar biasa besar, setinggi lutut manusia dewasa. Cangkir ini, warisan dari leluhur Yeti yang entah bagaimana pernah berdagang sutra, biasanya hanya digunakan Bramasto untuk minum teh *chamomile* gunung buatannya sendiri dalam jumlah galon, tapi ia menyimpannya di dekat bola salju Komet Emas, seolah sebagai penjaga kehormatan.
+
+Kehidupan mereka damai dan teratur dalam keanehannya, sampai suatu malam, cahaya hangat dari bola salju Komet Emas, yang biasanya terserap oleh kabut tebal Gunung Es Abadi, secara kebetulan menembus celah awan dan terlihat oleh sepasang mata di Desa Awan Menggantung di bawahnya.
+
+## ## Pak Broto dan Legenda Ikan Pembawa Keberuntungan
+
+Pak Broto adalah warga Desa Awan Menggantung yang hidupnya didedikasikan pada dua hal: istrinya, Bu Retno, yang terkenal dengan kesabarannya yang setipis kertas tisu, dan ikan mas koki. Bukan sembarang ikan mas koki, tapi ikan mas koki juara. Setiap tahun, desa mengadakan Lomba Ikan Mas Koki Terindah se-Kecamatan Lereng Gunung, dan Pak Broto belum pernah menang. Koleksi ikan mas kokinya, yang diberi nama-nama seperti "Merah Membara", "Slamet", dan "Juwita Malam", selalu kalah tipis dari ikan milik Pak Lurah atau Bu Guru.
+
+Malam itu, Pak Broto sedang berada di halaman belakang rumahnya, mencoba melatih ikan mas koki terbarunya, "Calon Juara IV", untuk berenang dengan gaya punggung yang elegan (sebuah usaha yang sia-sia, karena ikan mas koki pada dasarnya tidak peduli dengan koreografi). Saat itulah ia melihatnya: seberkas cahaya keemasan yang hangat dan berdenyut lembut tinggi di lereng Gunung Es Abadi, tempat yang menurut legenda hanya dihuni oleh kabut, batu, dan "Si Putih Penunggu Puncak" yang misterius.
+
+"Retno! Retno! Lihat!" seru Pak Broto, menunjuk dengan jari gemetar. "Cahaya Emas! Persis seperti yang diceritakan Kakek Buyut!"
+
+Bu Retno keluar sambil mengucek mata, membawa secangkir kopi jahe. "Cahaya apa lagi, To? Jangan bilang kamu lihat kunang-kunang raksasa lagi. Itu cuma lampu menara radio di desa sebelah."
+
+"Bukan! Ini beda! Ini hangat, keemasan! Ini pasti pertanda! Ikan Mas Raja Salju! Legenda itu benar!" mata Pak Broto berbinar penuh keyakinan fanatik.
+
+Legenda Ikan Mas Raja Salju adalah cerita turun-temurun di Desa Awan Menggantung. Konon, seekor ikan mas koki magis berwarna emas murni hidup di puncak gunung, dijaga oleh roh pelindung. Siapa pun yang berhasil melihatnya, apalagi memilikinya, akan mendapatkan keberuntungan tak terhingga, panen melimpah, dan yang paling penting bagi Pak Broto, jaminan kemenangan mutlak di Lomba Ikan Mas Koki se-Kecamatan Lereng Gunung.
+
+Bu Retno menghela napas. "Broto, itu mungkin cuma pantulan lampu truk dari jalan raya di lembah. Sudahlah, ayo masuk. Calon Juara IV sudah mulai terlihat bosan dengan latihan gaya punggungmu."
+
+Tapi Pak Broto sudah terlanjur yakin. Cahaya itu terlalu spesifik, terlalu *ikan mas*. Keesokan harinya, ia mulai merencanakan ekspedisinya. Ia tidak berniat menangkap Si Putih Penunggu Puncak; ia hanya ingin melihat, mungkin mengambil foto (dengan kamera ponselnya yang retak), atau jika dewi fortuna berpihak padanya, membujuk sang ikan legendaris untuk turun gunung dan tinggal di akuarium barunya yang sudah ia siapkan (lengkap dengan miniatur gapura desa).
+
+## ## Operasi Memancing di Ketinggian
+
+Pak Broto bukanlah pendaki gunung. Pengalaman tertingginya adalah memanjat pohon mangga di halaman belakang. Tapi tekadnya sekeras batu gunung. Ia mempersiapkan diri dengan membawa bekal nasi bungkus, termos berisi teh manis, jaring ikan ukuran sedang, dan umpan terbaiknya: pelet ikan mas koki premium rasa udang plus probiotik.
+
+Perjalanan mendaki Gunung Es Abadi terbukti lebih sulit dari yang dibayangkan. Jalurnya curam, udaranya dingin, dan Pak Broto terus-menerus merasa seperti ada yang mengawasinya (kemungkinan besar hanya seekor tupai gunung yang penasaran dengan bau pelet ikan). Setelah beberapa jam terseok-seok, ia mencapai area di mana ia melihat cahaya itu. Tidak ada tanda-tanda ikan mas raksasa. Yang ada hanya salju, batu, dan keheningan yang menusuk.
+
+Sementara itu, di guanya, Bramasto merasakan kehadiran penyusup. Indera Yeti-nya, yang biasanya digunakan untuk mendeteksi perubahan cuaca atau keberadaan rusa gunung yang lezat, kini menangkap aroma samar teh manis dan pelet ikan rasa udang. Ia mengintip dari balik sebuah bongkahan es besar dan melihat sosok manusia kecil yang tampak kebingungan, memegang jaring ikan. *Aneh sekali*, pikir Bramasto (atau begitulah yang bisa kita tafsirkan dari kerutan di dahinya yang berbulu tebal). *Apa yang mau dia jaring di sini? Longsoran salju?*
+
+Pak Broto, putus asa, memutuskan mencoba pendekatan lain. Ia ingat cerita Kakek Buyut bahwa roh pelindung gunung menyukai persembahan. Maka, ia meletakkan sebungkus pelet ikan premium di atas sebuah batu datar. "Wahai Penunggu Gunung, wahai Ikan Mas Raja Salju," ia berseru dengan suara bergetar, "Terimalah persembahan dari hamba yang hina ini! Tunjukkanlah dirimu!"
+
+Dari tempat persembunyiannya, Bramasto mengendus udara. Aroma pelet itu... familiar. Itu merek "EkoNutri Gold+", merek yang sama dengan yang ia pesan secara daring (melalui situs "Amazone Tropis", menggunakan akun samaran "PecintaAkuaskapDingin69") untuk Komet Emas sebagai camilan sesekali. *Manusia ini punya selera bagus untuk makanan ikan*, pikir Bramasto, sedikit terkesan. Namun, ia tetap waspada.
+
+Selama beberapa hari berikutnya, Pak Broto kembali lagi, setiap kali lebih siap. Ia membawa umpan yang berbeda-beda: cacing sutra kering, jentik nyamuk beku (yang langsung mencair dan tumpah di ranselnya), bahkan mencoba memutar lagu keroncong lembut dari ponselnya, berharap nadanya bisa memikat si ikan legendaris. Setiap kali, Bramasto mengamatinya dari jauh dengan campuran antara geli dan waswas. Ia mulai khawatir manusia ini akan tersandung ke guanya secara tidak sengaja. Ia perlu memperkuat keamanannya.
+
+Bramasto mulai membuat patung-patung salju yang lebih menyeramkan di sekitar guanya: bentuk-bentuk abstrak yang samar-samar mirip cakar raksasa atau gigi taring super besar. Ia berharap ini cukup untuk menakut-nakuti si manusia pelet ikan. Namun, Pak Broto, dalam obsesinya, justru mengartikan patung-patung itu sebagai petunjuk. "Lihat, Retno! Patung gigi! Mungkin Ikan Mas Raja Salju suka makan yang keras-keras! Besok aku bawa kerupuk udang!" Bu Retno hanya bisa memijat keningnya.
+
+Seorang ilmuwan lokal, Dr. Arifin, yang memiliki laboratorium kecil di kaki gunung untuk mempelajari flora unik daerah itu, mulai mendengar desas-desus tentang cahaya aneh dan "patung salju artistik" di lereng atas. Ia menjadi tertarik, bukan pada ikan mas, tapi pada kemungkinan adanya aktivitas geotermal atau fenomena atmosfer aneh yang belum terdokumentasi. Ia mulai menyiapkan peralatan sensornya. Keadaan di Gunung Es Abadi mulai ramai tanpa disadari penghuni utamanya.
+
+## ## Insiden Cangkir Teh dan Badai Salju Tiba-Tiba
+
+Suatu sore, saat Bramasto sedang melakukan ritual pembersihan mingguan bola salju Komet Emas (yang melibatkan penggunaan spons raksasa dari lumut khusus dan semprotan air gletser yang telah dihangatkan), bencana terjadi. Entah karena getaran dari langkah kaki Bramasto yang terlalu antusias atau karena struktur es di dekatnya sedikit bergeser akibat perubahan suhu musiman, sebuah retakan halus muncul di permukaan bola salju Komet Emas. Retakan kecil, tapi cukup untuk membuat air mulai merembes keluar dengan kecepatan yang mengkhawatirkan.
+
+Panik melanda Bramasto. Ini adalah skenario terburuknya. Komet Emas tidak bisa bertahan lama di suhu dingin luar. Ia perlu tempat penampungan sementara yang cukup besar dan bisa menahan air hangat. Matanya liar mencari solusi, dan tertuju pada satu-satunya benda yang memenuhi kriteria: cangkir teh porselen raksasa warisan leluhurnya.
+
+Dengan hati-hati namun cepat, Bramasto menyendok Komet Emas beserta sebagian air hangat dari bola salju yang retak menggunakan jaring darurat yang terbuat dari serat kulit kayu, dan memindahkannya ke dalam cangkir teh raksasa. Ukuran cangkir itu, yang biasanya terlihat komikal besar, kini terasa pas untuk menjadi kolam renang sementara bagi seekor ikan mas koki yang tampak sedikit bingung namun tetap angkuh.
+
+Sialnya, tepat saat Bramasto sedang sibuk menangani krisis akuatiknya, dua hal terjadi hampir bersamaan. Pertama, badai salju tiba-tiba turun dengan ganas, jauh lebih awal dari perkiraan cuaca Yeti (yang biasanya 99% akurat, kecuali jika melibatkan campur tangan manusia pengganggu). Kedua, Pak Broto, yang kali ini membawa teropong mainan anaknya dan sebungkus emping melinjo sebagai umpan terbaru ("Mungkin dia suka yang gurih?"), berhasil mendekat ke arah gua lebih jauh dari sebelumnya, didorong oleh keyakinan bahwa badai adalah pertanda kemunculan sang ikan legendaris.
+
+Dalam jarak pandang yang terbatas oleh badai salju, Pak Broto melihat sesuatu yang membuatnya terbelalak. Bukan cahaya keemasan kali ini, tapi siluet samar makhluk putih raksasa yang sedang membungkuk di atas... sebuah cangkir teh sebesar kerbau? Dan di dalam cangkir itu, berenang dengan santai, seekor ikan mas koki berwarna emas cerah yang tampak lebih besar dan lebih megah dari yang pernah ia bayangkan.
+
+"Itu dia! Ikan Mas Raja Salju!" pekik Pak Broto, suaranya nyaris hilang ditelan angin. "Dan... dia sedang minum teh? Atau diculik oleh Si Putih Penunggu Puncak untuk dijadikan teman minum teh?" Logika Pak Broto mulai melompat-lompat seperti ikan keluar dari air.
+
+Didorong oleh campuran antara rasa takut dan keinginan heroik (yang salah arah) untuk "menyelamatkan" ikan legendaris itu, Pak Broto melakukan hal paling nekat: ia meniup peluit ultra-sonik yang ia beli dari toko alat berkemah (dengan klaim bisa mengusir beruang, padahal mungkin hanya mengganggu anjing tetangga). Suara melengking itu, diperkuat oleh akustik pegunungan dan badai, mengejutkan Bramasto.
+
+Bramasto menoleh, matanya menyipit melihat sosok kecil yang nekat menerobos badai ke arahnya. Kesabarannya habis. Makhluk ini tidak hanya mengganggu ketenangannya, tapi juga membahayakan Komet Emas di saat genting. Bramasto menegakkan tubuhnya setinggi mungkin, mengeluarkan geraman rendah yang bergetar seperti guntur, dan mulai mengambil langkah besar menuju Pak Broto.
+
+## ## Pertarungan Absurd dan Resolusi yang Membingungkan
+
+Pertemuan antara Yeti yang panik karena ikan masnya, dan manusia yang bertekad menyelamatkan ikan mas dari Yeti yang disangkanya penculik teh, berlangsung dalam kekacauan badai salju. Pak Broto, menyadari kesalahannya mendekati makhluk raksasa yang marah, mencoba mundur, tetapi terpeleset di atas es. Bramasto, yang hanya ingin menakut-nakuti si pengganggu agar pergi, menghentikan langkahnya beberapa meter dari Pak Broto yang terjatuh.
+
+Komet Emas, dari dalam cangkir teh raksasanya, tampaknya merasakan ketegangan situasi. Atau mungkin ia hanya kesal karena airnya mulai dingin. Ia melompat kecil, menyebabkan riak air di dalam cangkir porselen yang besar itu. Pantulan cahaya dari lentera badai milik Pak Broto (yang terjatuh di dekatnya) mengenai permukaan air yang beriak dan sisi cangkir porselen, menciptakan kilatan cahaya keemasan yang menyilaukan sesaat, menerangi area itu seperti lampu sorot.
+
+Kilatan ini memiliki dua efek tak terduga. Pertama, ia menyilaukan Bramasto sejenak, membuatnya berhenti menggeram dan mengucek matanya yang besar. Kedua, kilatan itu terlihat oleh Dr. Arifin, sang ilmuwan, yang kebetulan sedang mengarahkan sensor cahayanya ke arah puncak dari pos observasi sementaranya di kaki bukit. Sensornya mencatat lonjakan energi cahaya yang aneh dan tidak dapat dijelaskan. "Fenomena plasma dingin? Atau... pantulan dari permukaan metalik yang sangat besar?" gumam Dr. Arifin pada alat perekamnya.
+
+Pak Broto, melihat Yeti raksasa itu tampak terganggu oleh cahaya dari "ikan keramat"-nya, menganggap ini sebagai kesempatan. Ia merogoh ranselnya, bukan untuk senjata, tapi untuk satu-satunya hal yang ia pikir bisa menenangkan situasi: sebungkus emping melinjo. Ia melemparkannya ke arah Bramasto. "Ini! Ambil! Jangan sakiti ikan itu!"
+
+Bramasto menatap emping yang berjatuhan di salju di depannya. Ia mengendus salah satunya. Asin, gurih. Tidak buruk. Tapi jelas bukan prioritasnya saat ini. Ia hanya ingin manusia ini pergi agar ia bisa memperbaiki rumah Komet Emas. Ia mengambil segumpal salju besar, membentuknya menjadi bola yang agak tidak rapi, dan melemparkannya pelan ke arah *samping* Pak Broto, sebagai peringatan terakhir.
+
+Pak Broto, salah mengartikan lemparan salju itu sebagai ajakan bermain atau ancaman serius (sulit dibedakan dalam kepanikannya), akhirnya menyerah. Ia bangkit, meraih lenteranya, dan lari terbirit-birit menuruni gunung secepat kakinya yang gemetaran bisa membawanya, sambil berteriak, "Aku akan kembali dengan bala bantuan! Dan pelet ikan yang lebih enak!"
+
+Bramasto mengawasinya pergi sampai sosoknya hilang ditelan badai. Ia menghela napas lega (yang terdengar seperti angin gunung). Ia kembali ke cangkir teh raksasa, tempat Komet Emas kini berenang dengan tenang, seolah tak terjadi apa-apa. Prioritas utama sekarang adalah menambal bola salju itu. Untungnya, ia selalu menyimpan persediaan resin es super kuat hasil eksperimen pribadinya.
+
+Malam itu, setelah badai reda dan bola salju Komet Emas berhasil ditambal (dengan plester transparan anti-beku yang hampir tak terlihat), Bramasto duduk di depan guanya, menyeruput teh *chamomile* gunung dari cangkir *biasa*. Ia memandangi Desa Awan Menggantung yang berkelip di bawah. Ia tahu manusia kecil itu akan kembali bercerita. Mungkin ceritanya akan menambah lapisan baru pada legenda Si Putih Penunggu Puncak. Mungkin mereka akan menyebutnya "Si Putih Penunggu Puncak Penggemar Teh dan Penculik Ikan Mas". Biarlah. Selama Komet Emas aman, Bramasto bisa menghadapi rumor apa pun. Ia kemudian membuka laptop tuanya (yang ditenagai kincir angin mini) dan mulai mencari di "Amazone Tropis" untuk "Bola Salju Akuarium Ekstra Kuat Anti-Manusia Penasaran". Mungkin yang dilengkapi fitur kamuflase optik. Demi Komet Emas, tentu saja.
+
+Sementara itu, di desa, Pak Broto menceritakan kisahnya yang luar biasa kepada Bu Retno dan beberapa tetangga yang skeptis. Ia bersumpah telah melihat Ikan Mas Raja Salju, dijaga oleh Yeti raksasa yang anehnya menyukai cangkir teh dan emping melinjo. Ceritanya menjadi bahan tertawaan sekaligus legenda baru. Dr. Arifin, di sisi lain, mempublikasikan makalah awal tentang "Anomali Luminesensi Sporadis di Ketinggian Gunung Es Abadi", yang memicu perdebatan sengit di kalangan komunitas ilmiah minor tentang kemungkinan keberadaan plasma atmosferik atau, seperti yang disindir oleh satu kolega sinisnya, "kunang-kunang super besar". Komet Emas, tak menyadari peran sentralnya dalam semua kekacauan ini, hanya meniup satu gelembung kecil lagi di dalam bola saljunya yang kini aman, mungkin sedang memikirkan kapan jatah alga *spirulina glasialis* berikutnya akan datang.
+
+---
+**Illustration:** "An enormous, fluffy white Yeti (Bramasto Saljuputra) frantically but gently scooping a single, bright orange goldfish (Komet Emas) out of a cracking giant snow globe aquarium with a large net made of twigs, transferring it into a ridiculously oversized antique Chinese porcelain teacup that stands knee-high to a human, all amidst a swirling snowstorm on a mountainside."

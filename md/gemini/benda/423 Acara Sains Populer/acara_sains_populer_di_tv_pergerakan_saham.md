@@ -1,0 +1,66 @@
+# Harga Ilmu di Bursa Efek Konyol
+
+## Tentang Budi dan Keyakinan Mikroskopisnya
+
+Budi Santoso bukanlah tipe individu yang, jika Anda bertemu dengannya di lift yang macet antara lantai tiga dan empat, akan Anda tuduh sebagai pemikir orisinal di bidang ekonomi kuantum atau bahkan penemu resep sambal terasi generasi berikutnya. Budi lebih menyerupai artefak kantor yang sedikit usang: kemeja yang selalu tampak sedikit kusut seolah baru saja digunakan sebagai lap darurat, dasi dengan motif yang mungkin populer di dekade yang salah, dan tatapan mata yang sering kali menerawang ke arah mesin fotokopi seolah mengharapkan wahyu ilahi tentang harga saham PT Telekomunikasi Entah Apa Besok Pagi. Portofolionya sendiri adalah sebuah studi kasus dalam optimisme yang salah tempat, lebih sering menampilkan warna merah padam ketimbang layar ponselnya saat menampilkan notifikasi "kuota internet Anda hampir habis". Namun, di balik fasad kekacauan finansial yang nyaris artistik ini, Budi menyimpan sebuah senjata rahasia, sebuah kompas pasar modal yang tak lazim: Profesor Piko.
+
+Profesor Piko, dengan segala kemuliaan ilmiahnya yang sedikit eksentrik, adalah pembawa acara program sains larut malam yang berjudul "Misteri Mikroskopis Profesor Piko". Acara ini, harus diakui, mengorbit di galaksi keanehannya sendiri. Sang Profesor, seorang pria yang rambutnya tampaknya memiliki mosi tidak percaya terhadap hukum gravitasi dan kacamata setebal dasar botol soda yang membuatnya mirip seekor burung hantu yang baru saja mengalami pertemuan tak terduga dengan jendela Prancis, akan memandu pemirsa melalui labirin topik-topik seperti "Siklus Hidup Dramatis Tungau Debu di Sofa Anda" atau "Mengapa Air Mendidih Terlihat Marah: Perspektif Termodinamika". Ceramahnya dibumbui metafora yang sering kali membutuhkan peta dan kompas untuk dinavigasi, serta ilustrasi grafis komputer yang kualitasnya membangkitkan nostalgia era internet dial-up.
+
+Awalnya, Budi hanyalah penonton pasif, korban insomnia yang terdampar di saluran tersebut setelah kehabisan pilihan antara iklan pisau serbaguna yang bisa memotong kaleng sarden dan acara bincang-bincang politik yang efeknya setara dengan obat tidur dosis tinggi. Namun, sebuah peristiwa mengubah segalanya. Suatu malam Selasa, Profesor Piko dengan semangat menggelora membahas "Perkembangbiakan Eksponensial Bakteri *Streptococcus thermophilus* dalam Industri Yogurt Skala Nano". Keesokan paginya, tanpa peringatan atau alasan yang jelas bagi analis pasar mana pun, saham perusahaan produk susu fermentasi CV Susu Segar Jaya meroket seperti astronot yang terlambat mengejar pesawat ulang-aliknya.
+
+"Ah, paling kebetulan," gumam Budi, sambil melakukan ritual favoritnya: menggaruk pelipis dengan jari telunjuk, sebuah gerakan refleksif setiap kali logika pasar (atau ketiadaannya) menampar prediksinya.
+
+Namun, seminggu berselang, Profesor Piko kembali beraksi, kali ini mengupas tuntas "Stabilitas Molekuler Garam Himalaya Dibandingkan Garam Dapur Biasa: Studi Kasus pada Ketahanan Korosi Jembatan Baja Mini". Dan benar saja, keesokan harinya, saham perusahaan baja PT Logam Perkasa anjlok drastis, seolah-olah seluruh fondasi bisnis mereka tiba-tiba berubah menjadi agar-agar rasa leci.
+
+Budi tidak lagi menggumam. Matanya menyipit. Dua kali bukanlah kebetulan. Ini adalah *tren*. Ini adalah *bisikan* dari alam semesta pasar modal, yang disampaikan melalui medium seorang ilmuwan eksentrik di televisi larut malam.
+
+## Teori Konspirasi Pribadi yang Menguntungkan (Kadang-kadang)
+
+"Kau harus percaya padaku, Toni," desak Budi kepada Toni Wijaya, rekan kerjanya yang memandang dunia dengan tingkat skeptisisme yang biasanya hanya dimiliki oleh kucing yang ditawari brokoli rebus. Toni, seorang penganut teori bahwa pasar saham hanyalah permainan dadu raksasa yang dimainkan oleh robot-robot panik, mendengarkan dengan ekspresi datar. "Acara Profesor Piko itu bukan sekadar hiburan. Itu... itu semacam ramalan cuaca finansial!"
+
+Toni menyesap kopinya yang keempat pagi itu, tatapannya kosong. "Ramalan? Budi, semalam dia membahas perilaku kawin plankton di laut dalam. Apa hubungannya itu dengan saham perusahaan pengalengan ikan sarden?"
+
+"Justru itu!" seru Budi, matanya berkilat-kilat seperti lampu diskotek murahan. "Perilaku kawin! Artinya... reproduksi! Pertumbuhan! Ekspansi! Aku langsung beli saham PT Sarden Nikmat Sejati pagi ini. Dan lihat!" Budi memutar layar monitornya yang menampilkan grafik hijau menanjak vertikal untuk saham tersebut. "Untung 22% dalam tiga jam!"
+
+Toni mencondongkan tubuhnya, mengamati grafik itu seolah sedang memeriksa spesimen langka di bawah mikroskop. Alisnya berkerut, sebuah fenomena alam yang jarang terjadi. "Mungkin... mungkin ini hanya kebetulan kosmik yang kelima kalinya bulan ini?"
+
+"Tidak ada kebetulan kosmik dalam pergerakan saham, Toni! Yang ada hanya interpretasi jenius dari data ilmiah yang disamarkan!" bantah Budi, dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menemukan tombol 'undo' di kehidupan nyata.
+
+Sejak penemuan epiknya itu, ritme hidup Budi diatur oleh jadwal siaran "Misteri Mikroskopis Profesor Piko". Setiap Selasa malam, ia akan bersiaga di depan televisi, bersenjatakan buku catatan multifungsi (setengah berisi catatan saham, setengah lagi daftar belanjaan yang belum terbeli) dan pena keberuntungannya (yang tintanya sering habis di saat genting). Misinya: mendekripsi sabda sang Profesor. Jika Profesor Piko membahas tentang elastisitas karet gelang, Budi akan melirik saham produsen ban. Jika sang profesor mengoceh tentang kecepatan cahaya, Budi akan mempertimbangkan saham perusahaan internet fiber optik. Jika Profesor Piko mendemonstrasikan efek rumah kaca menggunakan toples selai dan lampu meja, Budi akan... yah, yang itu agak rumit, mungkin ada hubungannya dengan saham agrobisnis atau properti?
+
+Ajaibnya, sistem semi-mistis ini membuahkan hasil. Tentu, ada kalanya interpretasi Budi meleset jauh. Ketika Profesor Piko membahas entropi dan ketidakteraturan alam semesta, Budi menjual semua asetnya karena mengira kiamat finansial sudah dekat, padahal pasar malah berpesta pora. "Mungkin maksudnya 'ketidakteraturan' itu peluang acak untuk profit?" gumamnya menyesal sambil memakan mi instan untuk makan malam ketiga kalinya minggu itu. Namun, secara ajaib, grafik keseluruhan portofolionya mulai menghijau, seperti halaman rumput yang akhirnya disiram setelah musim kemarau panjang.
+
+## Sang Profesor dan Rahasia di Balik Layar Kaca
+
+Obsesi Budi mencapai tingkat yang mengkhawatirkan. Dia mulai menganalisis intonasi suara Profesor Piko, mencari petunjuk tersembunyi dalam kedipan matanya, bahkan mencoba menguraikan pola dasi sang profesor (apakah motif amoeba berarti saham farmasi akan naik?). Dia membombardir stasiun TV dengan email, menanyakan topik-topik mendatang dengan alasan "untuk keperluan riset akademis pribadi". Dia bahkan sempat melacak alamat kantor produksi acara tersebut, dengan niat mulia untuk berdiskusi langsung mengenai "korelasi antara pembelahan sel mitosis dengan siklus bisnis kuartalan", sebelum akhirnya diusir oleh satpam yang tampak lebih tertarik pada teka-teki silangnya.
+
+Klimaks dari saga ilmiah-finansial ini tiba ketika Profesor Piko mengumumkan episode super spesial: "Mengapa Gelembung Sabun Pecah? Sebuah Metafora Fisika Kuantum untuk Kerapuhan Pasar Global!"
+
+Darah Budi berdesir. Inilah momennya! Jawaban dari segala jawaban! Profesor Piko akan memberinya sinyal kapan harus keluar dari pasar sebelum gelembung ekonomi meletus! Malam itu, Budi mempersiapkan diri layaknya seorang mata-mata yang akan menerima pesan rahasia: tiga cangkir kopi kental, buku catatan baru, dan mental baja.
+
+Profesor Piko tampil di layar, lebih antusias dari biasanya, dikelilingi peralatan laboratorium yang tampak seperti koleksi mainan anak-anak jenius: berbagai ukuran alat peniup gelembung, baskom-baskom berisi larutan sabun warna-warni. Dengan semangat seorang konduktor orkestra, ia mulai menjelaskan tentang tegangan permukaan, lapisan tipis molekul air, dan bagaimana interferensi cahaya menciptakan warna pelangi pada permukaan gelembung.
+
+"...dan lihatlah, para pemirsa yang tercerahkan!" seru Profesor Piko, meniup sebuah gelembung raksasa yang berkilauan indah di bawah sorotan lampu studio. Gelembung itu melayang sejenak, memantulkan wajah sang profesor yang tersenyum lebar, sebelum akhirnya... *plop!* Pecah tanpa suara. "Sama seperti keindahan fana gelembung sabun ini," lanjutnya dengan nada dramatis, "struktur pasar finansial kita yang kompleks bisa tampak kokoh dan mengagumkan, namun di baliknya tersimpan potensi ketidakstabilan! Satu guncangan kecil, satu sentimen negatif yang tak terduga, dan... *BUM*!"
+
+Budi tersentak. Itu dia! Pesannya jelas! Sinyal merah menyala! Jual! Likuidasi! Selamatkan diri!
+
+Keesokan paginya, Budi menjelma menjadi badai di lantai bursa (atau lebih tepatnya, di depan layar komputernya). Dia menjual semua sahamnya dengan kecepatan panik, mengabaikan panggilan telepon dari Toni yang mungkin hanya ingin bertanya apakah dia baik-baik saja atau sekadar ingin meminjam stapler. Dia duduk menunggu, menahan napas, siap menyaksikan kehancuran pasar yang telah diramalkan oleh sang oracle ilmiah. Tapi... tidak terjadi apa-apa. Pasar malah bergerak sideways dengan malas, bahkan sedikit menguat. Saham-saham yang baru saja dilepasnya dengan harga murah, kini merangkak naik perlahan.
+
+Budi terperangah. Bagaimana mungkin? Bagaimana bisa sang Profesor keliru? Atau lebih parah lagi, bagaimana bisa *dia* salah menafsirkan metafora gelembung sabun yang begitu gamblang?
+
+## Pengungkapan yang Lebih Absurd dari Buih Sabun
+
+Beberapa hari kemudian, dalam kondisi finansial yang menyerupai lanskap pasca-bencana dan semangat yang setara dengan balon kempes, Budi secara tak sengaja menemukan sebuah artikel di sudut terpencil internet, sebuah blog gosip selebriti yang peringkatnya mungkin di bawah situs penggemar koleksi tutup botol langka. Judulnya mencolok: "TERCYDUK! Profesor Piko Borong Mainan Gelembung Sabun Bersama Bocah Misterius! Siapa Dia?"
+
+Artikel itu menampilkan foto berkualitas rendah, tampak diambil dari jarak jauh menggunakan kamera ponsel kentang, memperlihatkan Profesor Piko di sebuah toko mainan besar, tersenyum canggung sambil mendorong troli yang penuh dengan berbagai macam alat peniup gelembung. Di sampingnya berdiri seorang anak laki-laki kecil, mungkin sekitar usia delapan atau sembilan tahun, yang memegang secarik kertas. Dengan susah payah, Budi memperbesar gambar kertas itu. Tulisan tangan anak-anak yang cakar ayam itu, meski buram, cukup terbaca: "Ide Acara Paman Piko Minggu Ini: Gelembung Sabun!!! (Kata Papa ini bagus buat *infestasi* sahamnya)."
+
+Di bawah foto, ada kutipan dari "narasumber anonim" (kemungkinan besar penjaga toko yang sedang istirahat makan siang): "Oh, Pak Profesor? Sering kok dia ke sini sama keponakannya. Katanya sih buat 'eksperimen ilmiah'. Tapi setahu saya, sih, dia nurut aja apa kata keponakannya itu. Anak itu yang suka kasih ide topik buat acaranya. Katanya biar papanya senang kalau nonton acaranya Paman Piko."
+
+Papa si keponakan. Nama itu samar-samar familiar. Budi mengernyit, lalu matanya terbelalak. Itu kan nama pialang saham senior dari firma kompetitor, terkenal licik dan suka menyebar rumor pasar untuk keuntungannya sendiri!
+
+Seluruh bangunan teori Budi runtuh seketika, bukan dengan ledakan dramatis, melainkan dengan suara *kriyuk* pelan seperti kerupuk basi yang diinjak. Semua 'prediksi' jeniusnya, semua 'sinyal' pasar modal yang ia tangkap dari ocehan ilmiah Profesor Piko, ternyata hanyalah hasil dari seorang anak kecil yang mencoba menyenangkan ayahnya (yang kebetulan seorang pialang saham) dengan memilih topik acara TV yang terdengar keren dan relevan dengan pekerjaan sang ayah. Korelasi antara topik acara dan pergerakan pasar? Murni kebetulan kosmik yang absurd, atau mungkin manipulasi halus dari sang ayah pialang yang memanfaatkan popularitas acara Piko. Sang Profesor sendiri? Kemungkinan besar ia sama sekali tidak sadar akan dampak finansial dari ceramahnya tentang jamur atau gelembung, terlalu tenggelam dalam kebahagiaan murni penemuan ilmiahnya sendiri.
+
+Budi menatap nanar layar komputernya yang kini menampilkan saldo rekeningnya yang menyedihkan. Rasanya ingin tertawa terbahak-bahak pada kebodohannya sendiri, sekaligus menangis meraung-raung pada nasibnya yang tragis. Mungkin Toni benar selama ini. Atau mungkin... mungkin ia harus mulai berlangganan majalah sains anak-anak. Siapa tahu, artikel tentang siklus hidup kupu-kupu bisa jadi kunci untuk memahami saham penerbangan berikutnya. Di pasar modal yang aneh ini, logika tampaknya sudah lama check-out dan digantikan oleh absurditas murni.
+
+---
+**Illustration:** "A split-screen illustration. On the left, a comically serious scientist (Professor Piko) in a lab coat gestures wildly at a complex diagram of soap bubble physics on a whiteboard. On the right, a mischievous-looking 8-year-old boy whispers stock tips ('buy rubber ducky stocks!') into the ear of his slick-suited stockbroker dad, who is gleefully watching Professor Piko on a nearby TV. The connection between the two scenes is nonsensical yet visually implied, capturing the story's absurd humor."

@@ -1,0 +1,50 @@
+# Kekacauan Digital Jam Istirahat
+
+## Episentrum Debu dan Kepanikan Pentium II
+
+Ruang guru SMA Harapan Bangsa bukanlah tempat yang akan Anda temukan dalam brosur pariwisata mana pun, kecuali mungkin brosur tentang bahaya penyakit pernapasan akibat debu arsip. Udara di dalamnya adalah campuran unik antara aroma kopi kemarin sore, keringat guru olahraga yang terlupakan, dan harapan siswa yang pupus. Di tengah kekacauan kertas dan tumpukan buku paket yang mengancam akan runtuh secara spontan, berdirilah barisan komputer berwarna krem kusam, peninggalan zaman ketika internet masih berbunyi seperti modem yang sedang tersedak.
+
+Penjaga gerbang digital di benteng prasejarah ini adalah Pak Broto, guru Teknologi Informasi dan Komunikasi (TIK) yang dedikasinya pada sistem komputer sekolah hanya bisa disaingi oleh dedikasinya pada kemeja batik lengan pendek yang warnanya sudah menyerah pada tahun 2003. Pak Broto percaya sepenuhnya bahwa firewall yang ia pasang memiliki kecanggihan setara dengan pertahanan markas rahasia antargalaksi, padahal kenyataannya lebih mirip pintu kasa yang bolong di beberapa tempat. Tugas utamanya sehari-hari adalah memastikan printer dot matrix di sudut ruangan masih bisa mengeluarkan suara mengerikan saat mencetak formulir izin keluar yang tata letaknya dirancang oleh seseorang yang jelas-jelas membenci efisiensi.
+
+Pagi itu, kedamaian relatif ruang guru (yang biasanya hanya dipecahkan oleh suara printer atau keluhan tentang kurikulum baru) terkoyak oleh teriakan tertahan Pak Broto. Bukan teriakan kesakitan fisik, melainkan jenis teriakan yang keluar ketika seorang penjaga kastil menemukan grafiti naga berwarna pink di tembok utamanya. Di layar komputer utama—komputer suci yang hanya boleh disentuh oleh guru untuk memasukkan nilai atau mengakses situs web pemerintah yang tampaknya sengaja dibuat lambat—terpampang sebuah ikon yang sangat tidak pada tempatnya. Ikon itu menampilkan seorang kesatria berkuda dengan pedang terhunus, jelas bukan bagian dari paket aplikasi pendidikan standar. Itu adalah ikon "Legions of Lore: Definitive Dustbowl Edition," sebuah game strategi real-time legendaris, yang versi terpasang ini jelas memiliki aroma bajakan yang lebih kuat dari aroma kaus kaki Pak Broto setelah upacara bendera.
+
+## Investigasi di Bawah Tatapan Curiga Kepala Sekolah
+
+Kabar penemuan artefak digital ilegal ini sampai ke telinga Pak Hardiman, sang Kepala Sekolah, seorang pria yang mengukur kemajuan zaman dari seberapa cepat mesin fotokopi bisa memproduksi salinan tata tertib sekolah. Wajah Pak Hardiman memerah, bukan karena marah, tapi lebih karena upaya keras otaknya mencoba memahami konsep "game" yang terpasang di "mesin ketik canggih" milik sekolah. "Ini sabotase!" gelegarnya, suaranya memantul di antara tumpukan LKS. "Broto! Selidiki! Temukan pelakunya! Beri hukuman setimpal! Mungkin... suruh dia membersihkan gudang arsip!"
+
+Pak Broto, merasa integritas sistemnya yang (menurutnya) sempurna telah dinodai, segera mengaktifkan mode detektif digitalnya. Tersangka utama langsung tertuju pada Dimas, siswa kelas 11 yang memiliki reputasi ganda: di satu sisi ia adalah penyelamat proyektor yang sering ngambek, di sisi lain ia adalah dalang di balik insiden "Wallpaper Kucing Berkostum Bajak Laut Massal" di laboratorium komputer minggu lalu. Semua logika Pak Broto (yang seringkali berjalan di jalur yang sangat pribadi dan berliku) menunjuk ke arah Dimas.
+
+Dengan semangat seorang pemburu penyihir digital, Pak Broto memulai interogasinya. Pertama, Bu Retno, guru Sejarah yang hubungannya dengan teknologi mirip hubungan kucing dengan air—penuh kecurigaan dan biasanya berakhir dengan desisan. Ketika ditanya aktivitasnya di komputer utama saat jam istirahat, Bu Retno menjawab dengan tenang, sambil menyesap tehnya yang sudah dingin, "Saya sedang melakukan riset mendalam tentang sistem irigasi peradaban Mesopotamia, Pak Broto. Sangat menyita waktu." Pak Broto mencatat dalam benaknya: *Alibi lemah, terdengar dibuat-buat.* Ia sama sekali tidak memperhatikan kilatan aneh di mata Bu Retno, atau fakta bahwa buku Sejarah Mesopotamia tidak pernah menyebutkan formasi "Turtle Ship" atau taktik "Knight Rush".
+
+Selanjutnya, Pak Broto mencoba memeriksa log aktivitas komputer. Berkas itu tampak seperti hasil ketikan acak seekor monyet yang diberi kafein dosis tinggi, penuh kode dan timestamp yang tidak masuk akal. Namun, di antara kekacauan itu, Pak Broto menemukan jejak samar instalasi "Legions of Lore". "Aha!" pikirnya. "Anak ini (Dimas) memang licin! Dia mencoba menutupi jejaknya!" Ia sama sekali mengabaikan anomali lain dalam log, seperti akses berulang ke forum game strategi online dan pencarian frase "cheat code infinite resources Legions of Lore". Di sudut matanya, ia melihat sebuah flashdisk mungil bergambar bebek kartun warna pink tertancap di port USB belakang komputer. *Ah, mungkin punya Bu Endang guru Kesenian*, pikirnya, mengabaikannya sebagai detail tak relevan. Sebuah kesalahan fatal dalam dunia investigasi digital (dan juga dalam dunia fashion flashdisk).
+
+## Ketika Ksatria Berkuda Menginvasi Desktop
+
+Bertekad untuk memberantas perangkat lunak ilegal ini dari tanah suci ruang guru, Pak Broto mengklik kanan ikon game itu dan memilih "Uninstall". Komputer berpikir sejenak, mengeluarkan bunyi *beep* yang aneh, lalu layarnya berkedip. Bukannya menghilang, ikon itu malah membesar, dan tiba-tiba sebuah mobil sport berwarna biru langit dengan senapan mesin di kapnya muncul di layar, melaju kencang dan menabrak ikon Microsoft Word dan Excel hingga pecah berkeping-keping piksel. Rupanya, Pak Broto tidak sengaja mengaktifkan cheat "COBRA CARNAGE" yang legendaris.
+
+Ruang guru seketika dilanda kepanikan level rendah. Bu Sri, guru Matematika, menjerit pelan, yakin itu adalah serangan virus algoritma kompleks. Pak Eko, guru Fisika, mulai menggumamkan teori tentang anomali kuantum pada transistor. Pak Hardiman, yang kebetulan lewat, hanya bisa melongo, bertanya apakah "mobil biru itu bagian dari update sistem operasi terbaru".
+
+Di tengah kekacauan itu, hanya Bu Retno yang tampak tenang, meskipun sedikit pucat. Ia mendekati Pak Broto dan berbisik, "Pak, mungkin coba kombinasikan Alt+F4 sambil menahan tombol Shift kiri? Atau ketik 'woof woof' di keyboard? Kadang itu berhasil untuk... eh... *program bandel*." Pak Broto mendengus, menganggapnya saran ngawur dari seseorang yang mungkin masih mengira *mouse* adalah hewan pengerat sungguhan.
+
+## Bebek Pink Penyelamat (atau Penyebab?) Segalanya
+
+Saat situasi semakin absurd, Dimas dipanggil menghadap. Anak itu datang dengan wajah pasrah, siap menerima hukuman untuk kejahatan yang—kali ini—benar-benar tidak dilakukannya. "Pak," katanya dengan nada memelas, "Saya nggak mungkin install game itu. Jam istirahat tadi saya dihukum Pak Tatang suruh bersihin toilet lantai tiga gara-gara... yah, insiden wallpaper itu. Ada Pak Tatang sebagai saksi!"
+
+Pak Broto buntu. Alibi Dimas kedengaran solid, didukung oleh reputasi Pak Tatang (guru Olahraga) yang terkenal sangat disiplin soal hukuman pembersihan toilet. Dalam keputusasaan terakhir, didorong oleh insting acak yang kadang muncul di saat genting, Pak Broto meraih dan mencabut flashdisk bebek pink dari belakang komputer.
+
+Seketika, keajaiban (atau mungkin teknologi biasa) terjadi. Mobil sport bersenjata itu lenyap. Layar kembali menampilkan wallpaper standar sekolah: logo SMA Harapan Bangsa yang desainnya sepertinya terinspirasi dari diagram sel protozoa. Keheningan canggung menyelimuti ruangan.
+
+Bu Retno terbatuk. "Oh," katanya dengan nada seringan bulu. "Itu... flashdisk saya rupanya. Tertinggal. Saya pakai untuk menyimpan... eh... *simulasi interaktif* tentang... taktik pengepungan kastil abad pertengahan. Mungkin... tidak sengaja terklik saat saya mau menyalin RPP." Matanya menghindari tatapan Pak Broto.
+
+Pak Broto menatap Bu Retno, lalu ke flashdisk bebek pink di tangannya, lalu ke layar komputer yang kini tampak polos dan membosankan. Roda gigi di otaknya berputar pelan, mencoba menghubungkan titik-titik antara guru sejarah yang kalem, game strategi bajakan, flashdisk kartun, dan sistem keamanan yang ia banggakan.
+
+Bu Retno menambahkan dengan senyum tipis, "Ngomong-ngomong, Pak Broto, saya dengar dari anak-anak, password wifi ruang guru masih 'password123'? Mungkin sudah saatnya di-update? Demi keamanan, tentu saja."
+
+Tepat pada saat itu, Pak Hardiman masuk kembali. Melihat layar komputer sudah normal, ia menepuk punggung Pak Broto. "Kerja bagus, Broto! Cepat dan efisien mengatasi gangguan teknis! Saya tahu saya bisa mengandalkanmu!" Ia berlalu tanpa menyadari drama absurd yang baru saja terjadi.
+
+Pak Broto hanya bisa terduduk lemas di kursinya. Benteng digitalnya yang megah telah runtuh, bukan oleh peretas remaja jenius, tapi oleh seorang guru sejarah bersenjatakan flashdisk bebek pink dan pengetahuan mendalam tentang cheat code game bajakan. Dimas dibebaskan tanpa permintaan maaf, reputasinya sebagai biang kerok teknologi justru semakin kuat secara ironis. Bu Retno? Ia menyimpan kembali flashdisk-nya dengan hati-hati, mungkin sudah memikirkan "riset peradaban" mana lagi yang akan ia lakukan besok.
+
+Pak Broto menatap layar komputernya, merenungkan kerapuhan eksistensi digitalnya. Mungkin ia akan mengganti password wifi. Menjadi 'password1234', misalnya. Atau mungkin 'gurusejarahjago'. Itu pasti lebih aman.
+
+---
+**Illustration:** "A chaotic teacher's lounge scene. In the center, a flustered, middle-aged male teacher (Pak Broto) stares in horror at a vintage beige computer monitor displaying a ridiculously overpowered sports car crashing into desktop icons. Around him, other teachers react with comical panic – one hiding under a desk, another fanning themselves with a stack of papers. In the background, a seemingly innocent female history teacher (Bu Retno) calmly sips tea, a tiny pink duck-shaped USB drive subtly visible in her hand, with a mischievous glint in her eyes. The room is cluttered with papers, old books, and steaming mugs, rendered in a slightly exaggerated, cartoonish style."

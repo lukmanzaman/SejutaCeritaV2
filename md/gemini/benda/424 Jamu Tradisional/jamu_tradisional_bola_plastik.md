@@ -1,0 +1,110 @@
+# Misteri Bola Plastik dan Resep Nenek Moyang yang Sedikit Nyeleneh
+
+Di Desa Suka Ngantuk, sebuah desa yang namanya mencerminkan tempo kehidupan warganya dengan akurasi yang mengkhawatirkan, hiduplah seorang penjual jamu legendaris bernama Mbok Jamila. Jamunya bukan sembarang jamu; resepnya diturunkan dari buyutnya yang konon pernah bertukar resep dengan angin musim kemarau. Suatu hari, sebuah bola plastik sederhana tanpa sengaja tercelup ke dalam ramuan "Jamu Pengaktif Imajinasi Liar" miliknya, memicu serangkaian peristiwa absurd yang melibatkan seorang profesor pseudo-ilmiah, seekor ayam dengan aspirasi filosofis, dan bunga-bunga yang bermekaran dengan motif kotak-kotak. Bola plastik itu menjadi pusat perhatian, mengubah ketenangan Desa Suka Ngantuk menjadi panggung komedi surealis.
+
+## Pagi yang Lengket dan Penemuan Tak Terduga
+
+Matahari di Desa Suka Ngantuk terbit dengan kecepatan yang sama malasnya dengan para penduduknya bangkit dari tempat tidur. Bagi Mbok Jamila, pagi adalah simfoni aroma rempah-rempah yang direbus perlahan di atas tungku kayu bakar. Dapurnya, yang lebih mirip laboratorium alkemis herbal daripada tempat memasak biasa, dipenuhi gentong-gentong tanah liat berisi ramuan dengan nama-nama seperti "Jamu Anti Masuk Akal" dan "Ramuan Peningkat Toleransi Tetangga Berisik". Pagi itu, ia sedang mempersiapkan andalannya: "Jamu Pengaktif Imajinasi Liar", sebuah minuman berwarna jingga kecokelatan pekat yang menurut legenda keluarga, jika diminum oleh orang yang tepat pada fase bulan yang keliru, bisa membuatnya percaya bahwa awan terbuat dari permen kapas rasa durian.
+
+Desa Suka Ngantuk sendiri adalah tempat yang unik. Terletak di lembah yang dikelilingi perbukitan berbentuk seperti bantal guling raksasa, desa ini memiliki tingkat kejadian aneh per kapita yang sedikit di atas rata-rata nasional. Pernah suatu kali seluruh populasi kodok di desa serempak menguik lagu dangdut koplo selama tiga hari berturut-turut, atau ketika bayangan pohon kelapa tiba-tiba menolak mengikuti gerakan matahari dan memilih menghadap ke barat daya karena alasan pribadi. Penduduk desa sudah terbiasa; mereka hanya akan mengangguk pelan, bergumam "Oh, gitu," lalu kembali menyeruput kopi tubruk mereka.
+
+Di tengah kesibukannya mengaduk ramuan super pekat itu, sebuah tragedi kecil terjadi. Atau mungkin, awal dari sebuah komedi. Dari pohon mangga di halaman belakang, entah bagaimana caranya, sebuah bola plastik berwarna biru pudar, jenis yang biasa dipakai anak-anak bermain sepak bola di gang sempit, terjatuh. Dengan lintasan parabola yang secara matematis mustahil namun secara faktual terjadi, bola itu mendarat tepat di tengah-tengah gentong Jamu Pengaktif Imajinasi Liar. Bunyinya "Plop!" yang basah dan sedikit lengket.
+
+Mbok Jamila menghentikan adukannya. Ia menatap bola itu sejenak, lalu ke langit, lalu kembali ke bola. "Hm," gumamnya, ekspresi wajahnya setenang permukaan danau di pagi buta. "Bola kok nyasar." Dengan sebuah sendok kayu besar yang biasa ia gunakan untuk mengaduk kunyit asam, ia memancing bola itu keluar. Bola itu kini dilapisi cairan jingga kecokelatan yang kental dan berbau tajam campuran jahe, temulawak, dan sesuatu yang samar-samar seperti harapan yang terlupakan. Tanpa pikir panjang, Mbok Jamila meletakkan bola lengket itu di sudut dapur, berencana membersihkannya nanti setelah selesai membuat jamu. Toh, itu hanya bola plastik. Apa hal terburuk yang bisa terjadi? Sebuah pertanyaan retoris yang seringkali dijawab oleh alam semesta dengan cara yang paling harfiah dan tidak terduga.
+
+## Efek Samping Bola Berjamu
+
+Sore harinya, Tarjo, bocah tetangga yang terkenal memiliki energi setara tiga pembangkit listrik tenaga hamster, datang bertandang. Seperti biasa, tujuannya adalah meminta segelas kecil jamu beras kencur gratis, sembari mengincar sisa-sisa emping melinjo jika ada. Mata Tarjo langsung tertuju pada bola plastik biru lengket di sudut dapur.
+
+"Wah, bola siapa ini, Mbok?" tanya Tarjo, matanya berbinar.
+"Oh, itu tadi jatuh dari langit," jawab Mbok Jamila santai, sambil menuangkan beras kencur ke gelas batok kelapa. "Ambil saja kalau mau, tapi cuci dulu. Lengket kena jamu."
+
+Tarjo, yang prinsip hidupnya adalah "gratisan adalah berkah", segera menyambar bola itu. Ia tidak terlalu peduli soal lengket; baginya, itu hanya menambah 'grip' saat digiring. Setelah mengucapkan terima kasih kilat, ia berlari ke lapangan desa yang lebih mirip sepetak tanah berdebu dengan dua tiang gawang imajiner.
+
+Di lapangan itulah keanehan dimulai. Ketika Tarjo menendang bola itu, pantulannya terasa... aneh. Sedikit lebih tinggi dari biasanya, seolah-olah gravitasi sedang mengambil cuti singkat di sekitar bola itu. Lalu, saat bola menggelinding dekat rumpun bunga sepatu di pinggir lapangan, bunga-bunga yang tadinya berwarna merah solid tiba-tiba bermekaran dengan motif kotak-kotak seperti taplak meja piknik. Tarjo tidak terlalu memperhatikan; ia terlalu sibuk mencoba melakukan tendangan salto ala pemain bola di televisi (yang berakhir dengan ia mendarat dengan posisi yang tidak ergonomis di tanah).
+
+Namun, bukan hanya itu. Ketika bola itu diam sejenak di dekat telinga Tarjo, ia samar-samar seperti mendengar bisikan. Bukan kata-kata jelas, lebih seperti gumaman filosofis tentang dualitas partikel-gelombang pada objek bulat atau pertanyaan retoris mengenai apakah warna biru benar-benar ada jika tidak ada yang melihatnya. Tarjo mengira itu hanya suara angin atau dengungan di telinganya sendiri setelah gagal salto.
+
+Mbok Jamila, dalam perjalanan pulangnya setelah menjajakan jamu keliling, melewati lapangan itu. Ia melihat bunga sepatu bermotif kotak-kotak. Alisnya terangkat sebelah. "Hmm, cuaca akhir-akhir ini memang suka bikin tanaman jadi nyentrik," gumamnya pada diri sendiri, mengaitkan fenomena itu dengan perubahan iklim atau mungkin karena pupuk kandang yang kualitasnya menurun. Ia sama sekali tidak menghubungkannya dengan bola plastik lengket yang tadi pagi ia berikan pada Tarjo. Logika sederhana seringkali menjadi korban pertama dalam pusaran absurditas.
+
+## Kedatangan Profesor Kwark dan Teori Bola Platonik Berongga
+
+Keesokan harinya, kedamaian relatif Desa Suka Ngantuk terusik oleh suara deru mesin yang tidak familier. Sebuah kendaraan roda tiga berwarna oranye pudar, yang dulunya mungkin sebuah bajaj tapi kini telah dimodifikasi dengan berbagai antena parabola mini, piringan logam berputar, dan kabel-kabel menjuntai, berhenti tepat di depan warung kopi Mang Udin. Keluarlah seorang pria berperawakan kurus tinggi, mengenakan jas lab putih yang agak kusam di atas kemeja batik lengan panjang, lengkap dengan kacamata tebal yang bingkainya diikat dengan selotip. Dialah Profesor Albrect Kwark, seorang akademisi independen (sebutan halus untuk ilmuwan yang penelitiannya ditolak oleh semua jurnal ilmiah terkemuka) dengan spesialisasi "Fenomenologi Rekreasional dan Geometri Terapan".
+
+"Permisi, Tuan-tuan!" seru Profesor Kwark dengan suara melengking yang sedikit bergetar karena antusiasme. "Saya mendeteksi adanya lonjakan energi rekreasional anomali tingkat tinggi di area ini! Apakah ada yang melihat objek bulat, kemungkinan berwarna kebiruan, yang memancarkan aura kegembiraan konseptual?"
+
+Para pelanggan warung kopi Mang Udin, yang sedang asyik membahas topik penting seperti kenapa kucing selalu mendarat dengan kakinya atau apakah mi instan lebih enak direbus atau digoreng, hanya menatapnya kosong.
+
+Tak patah arang, Profesor Kwark mengeluarkan sebuah alat yang mirip pemanggang roti yang ditempeli garpu tala dan beberapa lampu LED berkedip. "Menurut kalkulasi saya, sumber anomali ini berkaitan dengan manifestasi fisik dari konsep 'Bola Platonik Berongga' – sebuah bentuk geometris sempurna yang secara teoritis mampu menampung esensi murni dari kesenangan bermain! Aktivasi objek semacam ini hanya mungkin terjadi melalui katalis bio-alchemical yang sangat spesifik!"
+
+Seorang warga, Pak Sastro, yang sedang mengunyah pisang goreng, bertanya, "Maksud Bapak, bola plastik, gitu?"
+"Tepat sekali!" seru Profesor Kwark, matanya berkilat di balik kacamata tebalnya. "Jangan tertipu oleh penampilannya yang sederhana! Di tangan yang salah, atau kaki yang salah, bola ini bisa... yah, saya belum tahu persis, tapi pasti sesuatu yang signifikan secara rekreasional!"
+
+Berdasarkan petunjuk samar dari warga ("Oh, tadi si Tarjo main bola biru di lapangan"), Profesor Kwark akhirnya menemukan jalannya ke rumah Mbok Jamila. Ia tiba tepat saat Mbok Jamila sedang menumbuk jahe merah dengan alu sebesar lengan orang dewasa.
+"Salam kenal, Ibu yang terhormat!" sapa Profesor Kwark, sedikit membungkuk. "Saya Profesor Kwark. Saya sedang meneliti fenomena bola..."
+"Maaf, Dik," potong Mbok Jamila tanpa menghentikan tumbukannya. "Saya lagi sibuk. Kalau mau jamu pegal linu ada, kunyit asem juga ready. Kalau cari bola, coba tanya Tarjo."
+Profesor Kwark mencoba menjelaskan teorinya tentang Bola Platonik Berongga, energi rekreasional, dan katalis bio-alchemical. Mbok Jamila hanya mengangguk-angguk sopan sambil terus menumbuk, pikirannya lebih fokus pada rasio jahe dan gula aren yang pas. Baginya, pria aneh dengan alat mirip pemanggang roti ini tidak lebih mengganggu dari lalat buah yang kadang beterbangan di sekitar gentong jamunya.
+
+## Filosofi Unggas dan Ayam Kosmis
+
+Sementara Profesor Kwark sibuk dengan pendekatannya yang (pseudo) ilmiah, ada pihak lain yang juga mengamati bola plastik biru itu dengan minat yang tak kalah besar. Dari dahan pohon mangga yang sama tempat bola itu berasal, seekor ayam jago dengan bulu berwarna hitam mengkilap dan jengger merah menyala menatap tajam ke arah lapangan. Ini bukan ayam biasa. Namanya, setidaknya dalam komunitas unggas setempat, adalah 'Sang Pencerah Berbulu', atau lebih singkatnya, Ayam Kosmis. Ayam ini, melalui serangkaian meditasi mendalam di bawah sinar bulan purnama dan diet eksklusif biji bunga matahari pilihan, telah mencapai tingkat kesadaran yang jarang dicapai oleh spesiesnya. Ia mampu merenungkan makna kehidupan, sifat realitas, dan, yang paling penting, interpretasi ulang kitab-kitab kuno unggas.
+
+Menurut Ayam Kosmis, bola plastik biru itu bukanlah sekadar mainan. Itu adalah "Cangkang Telur Semesta", artefak legendaris yang diramalkan dalam Gulungan Perkamen Kotoran Ayam Kuno. Kitab itu menyebutkan bahwa siapa pun unggas yang berhasil memahami dan 'mengerami' Cangkang Telur Semesta akan mencapai pencerahan tertinggi, melampaui siklus mematuk-dan-berkokok, dan memahami misteri kenapa manusia menyeberang jalan.
+
+Dengan keanggunan seekor filsuf berbulu, Ayam Kosmis turun dari pohon mangga dan mendekati Tarjo yang masih asyik bermain bola. Tentu saja, ia tidak bisa berbicara bahasa manusia secara langsung (itu akan terlalu klise), tetapi ia menggunakan metode komunikasi unggas yang lebih subtil: tatapan mata intens, gerakan kepala penuh makna, dan serangkaian bunyi 'kukuruyuk' dengan intonasi yang berbeda-beda.
+
+"Kukuruyuuuk? (Wahai, makhluk muda berkaki dua,)" kokoknya dengan nada bertanya yang sopan. "Kukukuku... ruyuk! (Bolehkah saya menukar beberapa kerikil berkilau pilihan dengan objek bulat biru yang Anda pegang itu?)" Ia kemudian dengan hati-hati mendorong beberapa kerikil kecil yang mengkilap ke arah Tarjo dengan paruhnya.
+
+Tarjo, yang mengira ayam itu hanya ingin bermain atau mencari makan, hanya tertawa. "Hus! Hus! Ayam nakal!" usirnya pelan. Ia sedang memikirkan potensi lain dari bola aneh itu: mungkinkah bola ini bisa membuatnya menang undian berhadiah sepeda, atau lebih baik lagi, membuat PR matematikanya menguap jadi debu? Ia menolak tawaran kerikil Ayam Kosmis, sebuah keputusan yang membuat sang ayam mendesah secara internal dan mulai merencanakan strategi yang lebih kompleks. Pencerahan unggas ternyata tidak semudah membalikkan telapak kaki ayam.
+
+## Perburuan Dimulai, Kesalahpahaman Merajalela
+
+Hari-hari berikutnya di Desa Suka Ngantuk berubah menjadi ajang perburuan bola plastik biru yang semakin absurd. Profesor Kwark, dengan alat-alatnya yang semakin aneh (termasuk sebuah stetoskop yang dimodifikasi untuk mendengarkan 'denyut rekreasional' dan kompas yang jarumnya diganti dengan sendok teh), terus membuntuti Tarjo. Ia mencoba mengambil sampel 'aura' bola dengan jaring kupu-kupu berlapis aluminium foil dan melakukan pengukuran jarak jauh menggunakan teropong mainan yang lensanya diganti kaca pembesar. Setiap kali ia mendekat, Tarjo akan menganggapnya orang aneh dan lari sambil membawa bolanya.
+
+Di sisi lain, Ayam Kosmis mengadopsi taktik gerilya unggas. Ia mencoba mengorganisir ayam-ayam lain di desa untuk melakukan manuver pengalihan perhatian. Rencananya melibatkan serangan terkoordinasi terhadap jemuran warga, parade mendadak di tengah jalan desa, dan penggunaan cacing tanah sebagai umpan strategis. Sayangnya, koordinasi antar ayam terbukti lebih sulit dari yang ia bayangkan. Sebagian besar 'pasukannya' lebih tertarik pada cacing tanah daripada misi filosofis merebut Cangkang Telur Semesta. Beberapa kali Ayam Kosmis mencoba menyelinap dan menukar bola itu dengan telur biasa saat Tarjo lengah, namun selalu gagal.
+
+Mbok Jamila sendiri mulai merasa sedikit terganggu. Profesor Kwark sering muncul di dapurnya pada jam-jam sibuk, mengajukan pertanyaan-pertanyaan aneh tentang komposisi jamunya ("Apakah Anda menggunakan partikel subatomik eksotis dalam ramuan temulawak Anda?") atau meminta izin untuk memasang sensor di gentong-gentongnya. Sementara itu, populasi ayam di sekitar rumahnya tampak meningkat drastis, seringkali berkumpul dengan tatapan penuh konspirasi.
+
+"Ada apa sih sebenarnya dengan bola itu?" tanya Mbok Jamila pada dirinya sendiri suatu sore, sambil meracik "Jamu Peningkat Kesabaran Menghadapi Keanehan". Ia teringat kembali pada Jamu Pengaktif Imajinasi Liar. Resep itu memang sedikit nyeleneh. Buyutnya pernah menulis di buku resep usang: "Bahan utama: Jahe Gajah Tunggal yang tumbuh di bawah bayangan pelangi, Temulawak Emas yang hanya dipanen saat bintang kejora sejajar dengan sumur tua, Lempuyang Wangi pilihan perawan desa (kriteria terakhir ini sudah lama diabaikan karena alasan praktis dan etis), ditambah sejumput Debu Mimpi Semalam (yang sebenarnya hanyalah kiasan untuk bubuk kayu manis kualitas terbaik)." Mungkin campuran itulah yang membuat bola plastik biasa jadi pusat perhatian makhluk-makhluk eksentrik ini. "Ah, sudahlah," pikirnya. "Selama jamu saya tetap laku, biarkan saja mereka."
+
+Sebuah tangen kecil: Mengenai Debu Mimpi Semalam, buyut Mbok Jamila sebenarnya sangat literal. Ia percaya bahwa mimpi yang terlupakan saat bangun tidur mengendap sebagai debu halus di sudut-sudut kamar. Ia biasa mengumpulkannya dengan hati-hati setiap pagi. Tentu saja, Mbok Jamila menggantinya dengan kayu manis, karena mengumpulkan debu mimpi terdengar kurang higienis dan agak merepotkan. Namun, ia tetap mempertahankan nama puitis itu dalam resepnya, sebagai penghormatan pada imajinasi buyutnya yang, mungkin, juga sedikit terlalu aktif.
+
+## Klimaks di Pasar Malam Miniatur
+
+Puncak dari semua keanehan ini terjadi saat perayaan tahunan Desa Suka Ngantuk: Pasar Malam Miniatur. Ini bukan pasar malam biasa. Semua atraksi dan jajanan dibuat dalam skala sepertiga dari ukuran normal. Ada bianglala mini yang hanya muat satu orang (jika orang itu tidak terlalu tinggi dan bersedia sedikit menekuk lutut), rumah hantu mini yang hantunya adalah boneka jari berkostum pocong, dan penjual arum manis mini yang hasilnya lebih mirip gumpalan benang daripada awan gula.
+
+Malam itu, Tarjo tentu saja membawa bola birunya ke pasar malam, berharap bisa memamerkan pantulannya yang aneh di bawah lampu-lampu kelap-kelip miniatur. Profesor Kwark melihat ini sebagai kesempatan emas. Ia mendirikan sebuah 'Pos Observasi Energi Rekreasional Portabel' di dekat stan lempar gelang mini, lengkap dengan pemanggang roti ber-LED dan antena parabola yang berputar-putar pelan. Ayam Kosmis, merasakan energi artefak semakin kuat di tengah keramaian miniatur, mengerahkan seluruh sisa-sisa pasukan ayamnya yang masih setia (sekitar tiga ekor ayam betina dan seekor anak ayam yang tampak bingung) untuk operasi terakhir.
+
+Apa yang terjadi selanjutnya adalah sebuah kekacauan skala mini yang epik. Tarjo, dikejar oleh Profesor Kwark yang mengacungkan alat pendeteksi anehnya, berlari zig-zag melewati kerumunan. Ayam Kosmis dan pasukannya mencoba mencegat Tarjo dengan taktik kepungan kepak sayap, menyebabkan beberapa pengunjung tersandung dan beberapa penjual gulali mini kehilangan dagangannya.
+
+Bola biru itu sendiri tampaknya ikut menikmati suasana. Saat memantul di dekat panggung musik mini (yang menampilkan band keroncong ukulele), suara musik tiba-tiba berubah menjadi aria opera Italia yang dramatis selama beberapa detik. Ketika bola itu tanpa sengaja tercebur ke dalam akuarium mini berisi ikan mas koki di stan permainan pancing ikan, ikan-ikan itu serempak berenang mundur dengan gaya sinkronisasi yang membingungkan. Profesor Kwark berteriak girang, "Data! Data yang luar biasa!", sambil mencoba merekam semuanya dengan kamera ponselnya yang layarnya sudah retak. Ayam Kosmis berkokok dengan nada penuh kemenangan, yakin bahwa inilah momen pencerahan yang diramalkan.
+
+## Resolusi yang Tidak Terlalu Masuk Akal
+
+Di tengah hiruk-pikuk pengejaran di antara stan-stan miniatur, Tarjo tersandung akar pohon bonsai yang dijadikan dekorasi. Bola biru itu terlepas dari tangannya, melambung tinggi dalam gerakan slow-motion yang terasa sinematik (atau mungkin hanya karena semua orang terlalu fokus memperhatikannya), melewati bianglala mini, dan—dengan akurasi yang sama mustahilnya seperti saat ia jatuh pertama kali—mendarat tepat di gerobak jamu Mbok Jamila yang kebetulan sedang mangkal di pinggir area pasar malam.
+
+Bola itu tidak jatuh ke dalam gentong Jamu Pengaktif Imajinasi Liar kali ini. Nasib, atau kebetulan absurd, membuatnya tercebur ke dalam gentong lain yang berisi ramuan berwarna hijau tenang: "Jamu Penenang Pikiran Hiperaktif". Bunyinya "Plush!" yang lebih lembut dan menenangkan.
+
+Hening sejenak. Semua mata tertuju pada gerobak jamu. Mbok Jamila, dengan ketenangan yang sama seperti saat pertama kali menemukan bola itu, mengambilnya kembali dengan sendok kayu. Bola itu kini berwarna biru pudar dengan sedikit bercak hijau, dan yang terpenting, tidak lagi terasa lengket atau aneh. Ia kehilangan semua properti ajaibnya.
+
+Alat Profesor Kwark tiba-tiba mengeluarkan bunyi "Bzzzt... Pfft!" dan semua lampunya padam. "Gangguan medan elektromagnetik! Pasti karena flare matahari atau instalasi listrik pasar malam yang tidak standar!" keluhnya, tampak kecewa namun cepat mencari penjelasan ilmiah (versinya sendiri).
+
+Ayam Kosmis menatap bola yang kini tampak biasa saja itu. Ia menghela napas panjang (sepanjang yang bisa dilakukan seekor ayam). "Kukuruyuk..." (Ah, mungkin ramalan itu metafora), kokoknya pelan pada pengikutnya yang tersisa. "Kukukukuruyuk." (Pencerahan sejati mungkin terletak pada pencarian biji jagung berkualitas unggul dan penerimaan atas kemisterian keberadaan.) Ia lalu memimpin kawanannya pergi dengan langkah yang sedikit lebih berat, meninggalkan ambisi kosmiknya untuk sementara waktu.
+
+Mbok Jamila membersihkan bola itu dengan lap bersih. Ia mengembalikannya pada Tarjo yang masih sedikit syok. "Nih, Le. Lain kali hati-hati, jangan main bola dekat-dekat gerobak Mbok. Nanti jamu kunyit asemnya jadi ada rasa-rasa penyesalan gimana gitu," nasihatnya dengan nada datar. Tarjo menerima bola itu, kini hanya sebuah bola plastik biasa, dan mengangkat bahu. Setidaknya ia tidak perlu lagi dikejar profesor aneh dan ayam filosofis.
+
+## Epilog: Pagi Seperti Biasa, Tapi Sedikit Berbeda
+
+Kehidupan di Desa Suka Ngantuk kembali ke ritme biasanya yang lambat dan sedikit miring. Pasar Malam Miniatur berakhir, meninggalkan kenangan samar tentang opera dadakan dan ikan mas perenang mundur.
+
+Profesor Kwark tidak menyerah pada pencarian fenomena anomali. Ia kini mengalihkan perhatiannya pada potensi energi tersembunyi dalam tape singkong (fermented cassava) lokal, mengklaim bahwa proses fermentasi dapat membuka portal ke dimensi rasa alternatif. Ia sering terlihat di pasar desa dengan alat pengukur baru yang melibatkan blender bekas dan termometer daging.
+
+Ayam Kosmis memulai lembaran baru. Ia kini menjadi penggiat meditasi unggas, mengadakan sesi kontemplasi pagi hari di bawah pohon beringin untuk ayam-ayam lain. Topik diskusinya berkisar dari "Menemukan Kedamaian Batin dalam Sebutir Beras" hingga "Mengatasi Trauma Dikejar Anak Kecil". Popularitasnya di kalangan komunitas ayam cukup meningkat.
+
+Mbok Jamila tetap setia pada rutinitasnya: bangun pagi, meracik jamu, menjajakannya keliling desa. Namun, ada sedikit perubahan. Setiap kali ia melihat bola plastik tergeletak di jalan atau di halaman rumah, ia akan berhenti sejenak, menatapnya dengan tatapan penuh selidik, sebelum akhirnya mengangkat bahu dan melanjutkan perjalanannya. Ia juga menambahkan catatan kecil di buku resepnya di bawah Jamu Pengaktif Imajinasi Liar: "Peringatan: Jangan sampai tercampur dengan bola plastik. Efek samping tidak terduga dan cenderung merepotkan."
+
+Desa Suka Ngantuk tetaplah Desa Suka Ngantuk. Tempat di mana hal-hal aneh bisa terjadi kapan saja, namun penduduknya akan selalu menanggapinya dengan gumaman "Oh, gitu," secangkir kopi tubruk, dan keyakinan bahwa besok pagi matahari akan terbit lagi, mungkin sedikit lebih malas dari hari ini. Dan itu, dalam skala absurditas kehidupan, sudah cukup.
+
+---
+
+**Illustration:** "A chaotic scene at a Miniature Night Market: a small boy (Tarjo) runs clutching a glowing blue plastic ball, chased by a lanky scientist in a lab coat (Professor Kwark) wielding a modified toaster with blinking LEDs. Nearby, a majestic rooster (Ayam Kosmis) directs three smaller chickens in a flanking maneuver around tiny food stalls selling microscopic satay and miniature cotton candy. In the background, a tiny Ferris wheel spins, and flowers inexplicably bloom in plaid patterns."

@@ -1,0 +1,42 @@
+# Kilau Abadi di Bawah Mentari Palsu
+
+### Obsesi yang Berkilauan dan Kota yang Selalu Mendung
+
+Barnaby "Barni" Pringgodigdo memiliki sebuah keyakinan fundamental yang menopang seluruh eksistensinya: segala sesuatu di dunia ini akan menjadi jauh lebih baik jika dilapisi krom. Bukan sekadar lebih baik, tapi secara inheren *lebih unggul*. Mulai dari gagang pintu rumahnya, sangkar burung kenarinya (burungnya tampak agak silau, tapi Barni yakin ia menghargai estetika), hingga koleksi sendok garpu yang kini lebih cocok dipajang di museum seni avant-garde ketimbang digunakan untuk makan soto. Obsesinya ini mencapai puncaknya di kota tempat ia tinggal, Mendung Abadi. Nama kota ini bukanlah kiasan puitis; langit di Mendung Abadi secara permanen tertutup lapisan awan kelabu tebal yang membuat matahari menjadi mitos urban, seperti halnya politisi jujur atau sinyal Wi-Fi gratis yang stabil.
+
+Ironisnya, Mendung Abadi seratus persen bergantung pada Pembangkit Listrik Tenaga Surya Raksasa (PLTSR) yang menjulang canggung di pinggir kota. Pembangkit ini adalah buah karya Profesor Alimudin Guntoro, seorang ilmuwan lokal yang kadar kejeniusannya berbanding terbalik dengan kemampuan praktisnya dalam memasang bohlam. PLTSR ini lebih sering batuk-batuk mengeluarkan asap aneh daripada menghasilkan listrik, namun piagam pendirian kota, yang ditulis Profesor Alimudin sendiri di belakang serbet restoran saat sedang diskon besar-besaran, menyatakan bahwa *semua* sumber energi harus berasal dari matahari. Termasuk, secara spesifik dan agak bodoh, generator cadangan.
+
+Proyek terbaru Barni adalah melapisi krom labu raksasa hasil kebunnya, "Si Montok", yang digadang-gadang akan memenangkan kontes Labu Tahunan Mendung Abadi. Ia sedang mempersiapkan larutan elektrolitnya yang paling berkilau ketika, dengan suara mirip kucing tersedak bola wol, PLTSR memutuskan untuk pensiun dini. Seluruh kota gelap gulita.
+
+### Investigasi di Tengah Kepanikan Minim Cahaya
+
+Kegelapan total adalah musuh bebuyutan proses pelapisan krom yang presisi. Bagi Barni, ini bukan sekadar pemadaman listrik; ini adalah krisis peradaban. Dengan membawa senter yang, tentu saja, sebagian besar bodinya sudah ia lapisi krom (membuatnya agak licin dipegang), ia menuju PLTSR.
+
+Pembangkit itu sendiri adalah sebuah mahakarya kekacauan arsitektural. Panel suryanya miring ke sudut-sudut aneh, seolah didesain oleh seseorang yang percaya matahari terbit dari barat daya dan hanya muncul setiap Selasa ketiga bulan ganjil. Kabel-kabel menjuntai seperti spaghetti yang dimasak terlalu lama. Di tengah kepanikan warga yang hanya diterangi cahaya layar ponsel (yang baterainya mulai menipis), Barni bertemu beberapa tokoh kunci Mendung Abadi.
+
+Ada Ibu Siti Suryaningrum, ketua "Komite Penyelamat Sinar Matahari" yang baru dibentuk secara darurat. Ibu Siti yakin pemadaman ini adalah bentuk kemarahan Sang Surya karena warga kurang mengapresiasi sinarnya yang tak pernah terlihat. "Kita harus mempersembahkan sesuatu!" serunya, sambil mengacungkan sebungkus biskuit kelapa yang agak melempem.
+
+Lalu ada Pak Joko Purnomo, Walikota Mendung Abadi, yang tampak lebih bingung dari biasanya. Ia membolak-balik tumpukan pamflet usang berjudul "Panduan Operasional PLTSR untuk Pemula dan Orang yang Kebetulan Lewat" karya Profesor Alimudin. "Menurut halaman 17, paragraf 3, kita harus 'memastikan konektor gama tersambung ke fluks kapasitor delta', tapi saya tidak yakin yang mana fluks, yang mana kapasitor," keluhnya, menunjuk diagram yang lebih mirip resep kue lapis gagal.
+
+Di tengah kekacauan, kecurigaan sempat tertuju pada Sugeng, petani labu saingan Barni. Seseorang melihatnya mondar-mandir dekat PLTSR sambil membawa kunci Inggris besar beberapa jam sebelum pemadaman. Namun, ini hanyalah umpan palsu klasik ala Mendung Abadi; Sugeng hanya sedang berusaha mengencangkan baut gerobaknya yang kendor. Drama sesungguhnya tersembunyi di tempat lain.
+
+### Tuas Krom Misterius dan Konsekuensi Tak Terduga
+
+Barni, dengan insting pencinta krom-nya, menjelajahi panel kontrol utama PLTSR. Di balik panel berkarat yang ditutupi jaring laba-laba artistik, ia menemukan sesuatu yang membuatnya berdebar: sebuah tuas kecil berkilauan, dilapisi krom sempurna. Di sebelahnya tertempel label tulisan tangan Profesor Alimudin: "Cadangan Darurat Ekstra Spesial - Jangan Disentuh Kecuali Anda Benar-Benar Yakin Tahu Apa yang Anda Lakukan, Atau Jika Ada Diskon Besar-Besaran di Toko Perangkat Keras Sebelah".
+
+Bagi Barni, label itu lebih merupakan tantangan daripada peringatan. Lagi pula, kapan terakhir kali ada diskon besar-besaran di toko perangkat keras Mendung Abadi? Ia merasa *cukup* yakin tahu apa yang dilakukannya – atau setidaknya, ia sangat ingin segera melanjutkan pelapisan krom Si Montok. Sementara di luar Ibu Siti memulai ritual tari interpretatif untuk membujuk matahari (yang melibatkan banyak gerakan melambai tak sinkron) dan Pak Walikota membacakan daftar isi pamflet dengan nada khidmat, Barni menarik tuas krom itu.
+
+Tidak ada suara gemuruh mesin pembangkit yang hidup kembali. Tidak ada sorotan lampu sorot yang menerangi Mendung Abadi. Yang terjadi adalah sesuatu yang jauh lebih spesifik dan, dalam skala kosmik pribadi Barni, jauh lebih penting. Tuas itu ternyata tidak terhubung ke sistem utama PLTSR. Profesor Alimudin, dalam kejeniusannya yang menyimpang, telah memasang generator cadangan rahasia yang sama sekali tidak bertenaga surya: sebuah roda hamster raksasa yang ditenagai oleh seekor hamster bernama Reginald (yang tidak tercantum dalam piagam kota). Lebih jauh lagi, tuas krom itu berfungsi mengalihkan *seluruh* sisa daya dari Reginald, melalui jaringan kabel bawah tanah ilegal yang tak seorang pun tahu ada, langsung ke... mesin pelapis krom Barni di rumahnya.
+
+### Cahaya Baru dari Sumber Tak Terduga
+
+Di tengah kegelapan Mendung Abadi, tiba-tiba sebuah cahaya menyilaukan terpancar dari jendela gudang Barni. Mesin pelapis kromnya menyala dengan kekuatan penuh, menderu seperti jet mini. Si Montok, labu raksasanya, kini terlapisi krom dengan sempurna. Saking sempurnanya, permukaannya yang super reflektif menangkap setiap foton nyasar dari langit mendung yang suram dan memantulkannya kembali, menciptakan semacam bola disko alami berdaya rendah. Gudang Barni kini menjadi satu-satunya titik terang di seluruh kota, memancarkan cahaya perak lembut yang menakutkan sekaligus memesona. Di ruang generator rahasia PLTSR, Reginald si hamster pingsan karena kelelahan.
+
+Warga kota, tertarik oleh cahaya aneh itu, berbondong-bondong ke rumah Barni. Awalnya mereka kesal karena sumber cahaya itu ternyata bukan solusi untuk masalah listrik kota, melainkan labu yang kelewat mengkilap. Namun, saat mereka berkumpul di sekitar Si Montok yang berkilauan lembut, sesuatu yang aneh terjadi. Cahayanya, meski redup, cukup untuk melihat wajah tetangga, cukup untuk tidak tersandung pot bunga, dan cukup menenangkan.
+
+Pak Walikota, setelah berkonsultasi singkat dengan pamflet halaman 2 (bagian tentang "Solusi Kreatif di Masa Krisis"), dengan bangga mengumumkan bahwa Si Montok Krom kini adalah "Sumber Cahaya Darurat Komunal Reflektif Lokal" resmi Mendung Abadi. Ada sedikit perdebatan tentang nomenklatur, tapi semua orang terlalu lelah untuk berdebat panjang.
+
+Barni tidak memenangkan kontes labu tahun itu – juri mendiskualifikasinya karena "modifikasi non-organik berlebihan yang menyilaukan mata". Namun, ia menjadi semacam pahlawan lokal yang canggung. Mendung Abadi tidak pernah mendapatkan kembali listriknya secara penuh, tetapi mereka belajar beradaptasi. Rapat RT diadakan di sekitar Si Montok, anak-anak bermain bayangan di pantulannya, dan Ibu Siti sesekali memolesnya dengan kain mikrofiber sambil menggumamkan doa-doa matahari. Beberapa minggu kemudian, sebuah kartu pos tiba dari Bermuda, ditandatangani Profesor Alimudin. Isinya permintaan maaf singkat atas "insiden hamster" dan saran agar warga mencoba menggunakan semir krom yang lebih baik pada labu itu. Hidup di Mendung Abadi terus berjalan, sedikit lebih gelap, tapi jauh lebih berkilauan.
+
+---
+**Illustration:** "A comically oversized pumpkin, plated in blindingly shiny chrome, sitting in a dimly lit town square under a perpetually overcast sky. A small crowd of quirky townspeople gathers around it, squinting, while one person tries to polish the pumpkin with a rag. In the background, a ridiculously complex and dilapidated solar power plant looms silently. A single hamster in a tiny uniform can be seen fainting near a hidden generator wheel."

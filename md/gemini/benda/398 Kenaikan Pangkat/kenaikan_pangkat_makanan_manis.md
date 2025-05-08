@@ -1,0 +1,42 @@
+# Misteri Manis Birokrasi Absurd
+
+## Departemen yang Lebih Membingungkan dari Mimpi Semalam
+
+Budi Santoso menatap tumpukan kertas di mejanya dengan intensitas yang biasanya hanya diperuntukkan bagi teka-teki silang tingkat olimpiade atau instruksi perakitan furnitur Swedia. Kertas-kertas itu, yang secara teknis berisi laporan "Analisis Korelasi Antara Pola Tidur Gelisah Nasional dan Penjualan Selai Kacang Organik", terasa lebih seperti gumpalan serat kayu yang berkonspirasi untuk menahan kariernya di Departemen Pengelolaan Statistik Mimpi Buruk Nasional (DPSMBN). Sebuah nama departemen yang, sejujurnya, lebih sering menimbulkan mimpi buruk daripada mengelolanya.
+
+Budi mendambakan kenaikan pangkat. Bukan sekadar ingin, tapi sebuah kebutuhan primal yang setara dengan kebutuhan oksigen atau wifi gratis. Masalahnya, proses kenaikan pangkat di DPSMBN adalah misteri yang lebih pelik daripada keberadaan kaus kaki kiri yang hilang di mesin cuci alam semesta. Tidak ada jalur yang jelas, tidak ada kriteria yang pasti. Yang ada hanyalah bisik-bisik, rumor, dan yang terbaru, sebuah fenomena kuliner yang absurd: Kue Keberuntungan Manis (KKM).
+
+Konon, sepotong KKM yang muncul secara misterius di pantry lantai tujuh setiap Selasa ketiga (kecuali jika bulan purnama jatuh pada hari Rabu ganjil, dalam hal ini diundur ke Kamis genap berikutnya) adalah kunci menuju ruang kantor yang lebih besar dan tunjangan kopi yang sedikit lebih layak. Siapa pun yang berhasil menyantapnya, demikian legenda urban kantor berkumandang, akan segera merasakan angin perubahan karier bertiup ke arahnya. Tentu saja, tidak ada yang tahu siapa pembuatnya, bagaimana kue itu muncul, atau mengapa rasanya selalu sedikit mirip… harapan yang tertunda?
+
+## Perburuan Gula dan Konspirasi Terselubung
+
+Budi memutuskan, dengan tekad seorang ksatria yang mencari cawan suci (atau setidaknya voucher makan siang gratis), bahwa ia harus mendapatkan KKM itu. Perburuannya dimulai dengan mengamati pantry lantai tujuh seperti seekor elang mengintai kelinci yang naif. Ia mencatat jadwal kedatangan rekan-rekannya, menganalisis pola penggunaan microwave, bahkan mencoba memetakan medan magnet di sekitar dispenser air, kalau-kalau kue itu berteleportasi.
+
+Usahanya diperumit oleh kehadiran Siti yang Selalu Tersenyum. Siti, rival utamanya dalam perburuan pangkat ini, entah bagaimana selalu berhasil mendapatkan sepotong KKM. Ia akan duduk di mejanya, menyantap kue itu dengan senyum misterius yang sama yang ia gunakan saat presentasi anggaran tahunan atau ketika mengomentari pilihan dasi Budi. Budi curiga. Apakah Siti memiliki koneksi internal? Apakah ia menyuap petugas kebersihan dengan donat langka? Atau apakah ia benar-benar seberuntung itu, seperti namanya yang menyiratkan senyum abadi?
+
+Sementara itu, atasannya, Pak Prabowo – seorang pria yang komunikasinya lebih samar daripada sinyal ponsel di ruang bawah tanah – memberinya tugas-tugas yang semakin aneh. "Budi," katanya suatu pagi, sambil menatap langit-langit seolah mencari inspirasi ilahi (atau mungkin hanya retakan), "Saya ingin Anda menyusun laporan tentang dampak fluktuasi emosional stapler di meja nomor tiga terhadap produktivitas kuartal ini. Berikan grafik."
+
+Budi, yang mulai mempertanyakan kewarasannya sendiri (dan kewarasan sistem secara keseluruhan), mencoba menghubungkan tugas aneh ini dengan KKM. Apakah stapler itu tahu sesuatu? Apakah emosinya dipengaruhi oleh aroma manis misterius dari pantry? Ia mulai mewawancarai stapler tersebut, sebuah tindakan yang menarik perhatian beberapa rekan kerja dan satu psikolog internal yang kebetulan lewat.
+
+Pencarian Budi membawanya ke sudut-sudut tergelap DPSMBN, metaforis dan harfiah. Di arsip bawah tanah yang berdebu, di antara laporan-laporan usang tentang "Prevalensi Mimpi Terbang di Kalangan Akuntan Pajak" dan "Studi Kelayakan Penggunaan Merpati Pos untuk Pengiriman Memo Antar Divisi", ia menemukan sebuah pintu tersembunyi. Pintu itu menuju ke sebuah laboratorium yang terlupakan: Laboratorium Psikologi Panganan, lengkap dengan tabung reaksi berdebu, grafik pai (yang harfiah berbentuk pai), dan bau samar vanila dan ambisi yang gagal. Di salah satu catatan yang tercecer, ia membaca tentang eksperimen "Peningkatan Moral Melalui Glukosa Terstruktur Nano". Mungkinkah ini asal-usul KKM?
+
+## Kebenaran yang Lebih Aneh dari Fiksi (dan Kue)
+
+Kenyataannya, seperti sering terjadi di DPSMBN, jauh lebih aneh dan antiklimaks daripada teori konspirasi mana pun yang bisa diramu Budi. KKM memang berasal dari laboratorium itu, tetapi bukan sebagai alat pendorong karier. Kue itu adalah hasil kreasi iseng Dr. Alamsyah (nama samaran, karena nama aslinya terlalu rumit untuk dieja dan diingat), seorang mantan peneliti di lab tersebut yang bosan setengah mati setelah proyek utamanya ("Mengukur Tingkat Kebahagiaan Roti Tawar") dihentikan karena dianggap "kurang memiliki dampak strategis nasional".
+
+Dr. Alamsyah, dalam puncak kebosanannya, memutuskan untuk melakukan eksperimen sosial kecil-kecilan. Ia meracik kue lezat yang mengandung senyawa eksperimental tidak berbahaya yang dapat memicu euforia ringan dan peningkatan sementara rasa percaya diri – cukup untuk membuat seseorang merasa mampu menaklukkan dunia, atau setidaknya berani meminta kenaikan gaji. Ia kemudian menyelundupkan kue itu ke pantry secara acak, hanya untuk melihat apa yang akan terjadi.
+
+Rumor tentang "Kue Keberuntungan" muncul secara organik, dipicu oleh beberapa kebetulan dan imajinasi kolektif karyawan yang terlalu banyak bekerja dan kurang diapresiasi. Orang-orang yang kebetulan makan kue itu sebelum rapat penting atau evaluasi kinerja merasa lebih percaya diri, tampil lebih baik (atau setidaknya merasa demikian), dan ketika kebetulan sesuatu yang baik terjadi, mereka mengaitkannya dengan kue ajaib itu. Fenomena ini menyebar seperti gosip terbaru tentang mesin fotokopi yang bisa memprediksi cuaca.
+
+Lalu bagaimana dengan Siti yang Selalu Tersenyum? Ternyata, ia adalah keponakan jauh petugas kebersihan malam yang sering menemukan sisa-sisa eksperimen Dr. Alamsyah. Petugas kebersihan itu, yang mengira kue itu hanya bonus dari manajemen yang tak terlihat, sering menyisihkannya untuk Siti karena ia tahu Siti menyukai makanan manis. Senyum misterius Siti? Itu hanya ekspresi wajah alaminya, ditambah mungkin sedikit kepuasan karena selalu dapat kue gratis.
+
+Budi, yang berdiri di tengah laboratorium berdebu dengan selembar catatan di tangan, merasa seperti baru saja membaca bab terakhir sebuah novel detektif di mana pelakunya ternyata adalah si narator sendiri, yang tidak sadar telah melakukan kejahatan karena terlalu sibuk mencari petunjuk. Seluruh perburuannya, analisisnya, bahkan wawancaranya dengan stapler, didorong oleh obsesinya sendiri dan narasi palsu yang ia bangun di kepalanya. Kenaikan pangkat tidak ada hubungannya dengan gula, melainkan dengan labirin birokrasi yang sama membingungkannya seperti sebelumnya.
+
+## Nasib Stapler dan Hidangan Penutup yang Ironis
+
+Pada akhirnya, kenaikan pangkat jatuh ke tangan Widodo, seorang pria pendiam dari divisi pengarsipan digital yang tidak pernah terlihat di dekat pantry lantai tujuh. Mengapa? Karena laporan analisisnya tentang "Dampak Emosional Stapler Terhadap Produktivitas Kuartal" dinilai oleh Pak Prabowo sebagai "karya sastra yang menyentuh relung terdalam jiwa perkantoran". Ternyata, Widodo menafsirkan bunyi "klik" stapler sebagai puisi eksistensial tentang kesia-siaan birokrasi. Pak Prabowo menyukainya.
+
+Budi tidak mendapatkan kenaikan pangkat. Tapi ia mendapatkan sesuatu yang lain: resep asli KKM dari catatan Dr. Alamsyah. Beberapa minggu kemudian, kue-kue baru mulai muncul secara misterius di pantry. Rasanya sedikit berbeda, mungkin sedikit lebih ironis. Dan Budi Santoso, sambil mengamati rekan-rekannya berebut potongan terakhir, tersenyum. Bukan senyum misterius seperti Siti, tapi senyum seseorang yang baru saja memahami lelucon kosmik terbesar di alam semesta perkantoran: terkadang, kekacauan termanis adalah yang Anda ciptakan sendiri.
+
+---
+**Illustration:** "A slightly stressed office worker in a drab cubicle, intensely interviewing a bright red stapler on his desk, while in the background, colleagues sneakily trade slices of a glowing, almost mystical-looking cake in a dimly lit office pantry. The overall mood is surreal bureaucratic humor."

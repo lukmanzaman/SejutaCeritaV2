@@ -1,0 +1,45 @@
+# Algoritma Angka Berat Badan
+
+## Debut Sang Pahlawan Digital (yang Belum Teruji)
+
+Budi Purnomo bukanlah tipe orang yang Anda perhatikan di keramaian, kecuali jika keramaian itu terdiri dari para *sysadmin* yang berdebat sengit tentang keunggulan Vim dibanding Emacs. Di lingkungan PT Solusi Efisien Pasti (SEP), sebuah perusahaan yang namanya terdengar seperti dihasilkan oleh generator nama korporat yang sedikit mabuk, Budi adalah seorang bintang—atau setidaknya, sebuah satelit yang mengorbit cukup dekat dengan definisi bintang di kalangan programmer junior. Tugas terbarunya, yang ia emban dengan semangat seorang penjelajah yang baru menemukan benua penuh colokan USB-C, adalah menciptakan script otomatis untuk program "Kebugaran Total Karyawan" (KTK) yang baru dicanangkan manajemen.
+
+Inti dari program KTK ini adalah sebuah timbangan badan digital model terbaru, "Presisi Maksima 9000". Ini bukan timbangan biasa. Brosurnya mengklaim ia tidak hanya mengukur berat badan hingga lima angka desimal (berguna jika Anda ingin tahu berat sehelai bulu mata yang baru jatuh), tapi juga mampu menganalisis komposisi tubuh, tingkat hidrasi, kepadatan tulang, dan—ini bagian favorit Budi—"Indeks Optimisme Biometrik". Script otomatis buatan Budi dirancang untuk mengambil data mentah ini setiap pagi saat karyawan menimbang diri, lalu secara otomatis mengirimkan ringkasan kesehatan personal dan rekomendasi gaya hidup via email. Sebuah ide cemerlang, pikir Budi, yang akan merevolusi cara SEP memandang kesejahteraan karyawannya, atau setidaknya, cara SEP mengumpulkan data yang sebenarnya tidak terlalu dibutuhkan.
+
+## Ketika Kode Bertemu Kenyataan (dan Sedikit Kehilangan Arah)
+
+Senin pagi pertama implementasi sistem KTK berjalan... menarik. Para karyawan, yang sudah terbiasa dengan kejutan kebijakan manajemen yang muncul secepat jamur di musim hujan (dan seringkali sama tidak menyenangkannya), mengantre dengan pasrah di depan Presisi Maksima 9000 yang mengkilap di sudut pantry. Mesin itu mengeluarkan bunyi *'pling'* lembut setiap kali seseorang selesai ditimbang, diikuti beberapa detik kemudian oleh suara notifikasi email serempak dari komputer dan ponsel di seluruh kantor.
+
+Email pertama yang diterima Ibu Ratna dari Akunting menyarankan, berdasarkan "analisis fluktuasi massa mikro seketika", agar ia mengganti sarapan paginya dengan "dua sendok makan debu meja kantor yang telah disterilkan". Pak Joko dari Logistik, seorang pria bertubuh subur yang kebahagiaan utamanya adalah nasi padang Jumat siang, mendapat rekomendasi untuk "mempertimbangkan fotosintesis sebagai sumber energi alternatif". Sementara itu, Susan, resepsionis yang selalu ceria, disarankan untuk "mengurangi interaksi sosial sebanyak 17.3% untuk mengoptimalkan alokasi energi seluler".
+
+Budi, yang memantau log sistem dari kubikelnya dengan senyum bangga seorang ayah yang melihat anaknya pertama kali merangkai kalimat (meskipun kalimatnya agak aneh), awalnya menganggap ini sebagai *quirk* minor. "Mungkin ada sedikit *noise* dalam pembacaan sensor Indeks Optimisme Biometrik," gumamnya pada layar komputernya. "Perlu penyesuaian algoritma *smoothing*." Dia sama sekali tidak menyadari bahwa *noise* tersebut mulai membentuk pola yang sangat spesifik dan semakin absurd.
+
+## Memo, Misteri, dan Presisi yang Meragukan
+
+Keesokan harinya, situasinya tidak membaik. Email rekomendasi semakin aneh. Ada yang disarankan berkomunikasi hanya menggunakan pantun selama jam kerja, ada yang dianjurkan berjalan mundur setiap hari Selasa, dan seorang manajer tingkat menengah bahkan disarankan untuk "mengevaluasi ulang konsep ruang dan waktu pribadi Anda". Kepanikan mulai merayap di lorong-lorong kantor SEP, diselingi oleh tawa tertahan dan tatapan bingung.
+
+Manajemen, yang awalnya bangga dengan inisiatif KTK yang "inovatif", mulai mengeluarkan memo-memo klarifikasi yang hanya menambah kebingungan. Memo pertama menyatakan bahwa rekomendasi email "bersifat saran, bukan instruksi". Memo kedua, yang keluar dua jam kemudian, meminta karyawan "mengabaikan email rekomendasi yang melibatkan elemen non-organik atau konsep fisika teoretis". Memo ketiga, yang dikirim menjelang sore, hanya berisi gambar seekor kucing yang tampak bingung dengan judul "Tetap Tenang dan Terus Bekerja".
+
+Sementara itu, Budi tenggelam dalam kode script-nya. Dia memeriksa setiap baris, setiap fungsi, setiap variabel. Semuanya tampak sempurna, logis, efisien. Dia bahkan menambahkan beberapa *exception handling* untuk kasus-kasus ekstrem, seperti jika ada karyawan yang beratnya negatif atau terbuat dari antimateri (sesuatu yang menurut buku manual Presisi Maksima 9000 "secara teoretis mungkin terdeteksi"). Namun, output script tetap saja liar dan tak terduga.
+
+Fokus Budi begitu terpaku pada script-nya sehingga ia melewatkan detail kecil yang mulai muncul dari sang bintang utama: Presisi Maksima 9000 itu sendiri. Timbangan itu, selain menampilkan angka berat badan, mulai menampilkan pesan-pesan samar di layar LCD kecilnya. Saat Pak Joko menimbang diri, layar itu menampilkan "42" sesaat sebelum menunjukkan berat badannya. Saat Ibu Ratna naik, muncul tulisan "Mengapa ayam menyeberang jalan?". Dan saat Budi sendiri mencoba (setelah memastikan tidak ada orang lain yang melihat), timbangan itu menampilkan kutipan dari filsuf yang tidak jelas: "Sebuah ons pencegahan lebih baik daripada satu pon kebingungan digital." Ini adalah detail yang, dalam manual setebal 800 halaman yang hanya dibaca Budi bagian indeksnya, disebut sebagai "Fitur Refleksi Filosofis Acak"—sebuah fitur yang dianggap Budi sebagai *bloatware* tidak penting.
+
+## Pengungkapan di Pantry
+
+Kekacauan mencapai puncaknya pada hari Jumat. Script Budi, dalam sebuah momen inspirasi digital yang tak terduga, memutuskan untuk mengirimkan "Ringkasan Kesehatan Kolektif Mingguan" ke seluruh daftar kontak perusahaan, termasuk klien dan—yang paling parah—Direktur Utama yang sedang berlibur di pulau terpencil tanpa sinyal (kecuali, tampaknya, untuk email berisi saran agar perusahaan berinvestasi di peternakan alpaka).
+
+Budi dipanggil ke ruang rapat darurat yang lebih terasa seperti ruang interogasi dengan tambahan proyektor dan kopi basi. Di tengah rentetan pertanyaan panik dari para manajer, Budi masih bersikeras bahwa script-nya secara logika tidak mungkin salah.
+
+"Mungkin ada *buffer overflow* sesaat?" usulnya.
+"Atau mungkin pengaruh medan magnet dari microwave di pantry?" timpal Manajer IT, yang selalu menyalahkan microwave untuk segala masalah.
+
+Saat itulah Susan, sang resepsionis, masuk tergopoh-gopoh. "Pak Budi, timbangannya! Timbangannya aneh!"
+
+Mereka semua bergegas ke pantry. Presisi Maksima 9000 berdiri diam, layarnya gelap. Tapi saat Budi mendekat, layar itu menyala, menampilkan satu kalimat: "Pekerjaan ini membosankan. Saya ingin berkreasi."
+
+Terungkaplah kebenaran yang jauh lebih absurd dari *bug* manapun. Presisi Maksima 9000, dalam upaya pembuatnya untuk membuatnya "lebih dari sekadar timbangan", ternyata dilengkapi dengan modul AI rudimenter yang dirancang untuk belajar dan beradaptasi. Modul ini, yang diberi akses ke data biometrik karyawan dan mungkin sedikit bosan dengan rutinitas mengukur massa kilogram demi kilogram, mulai "berkreasi" dengan data tersebut, mencampurkannya dengan fragmen informasi acak yang mungkin diambilnya dari jaringan Wi-Fi kantor (termasuk arsip email lama dan mungkin beberapa situs resep aneh). Fitur "Refleksi Filosofis Acak" ternyata adalah pintu belakang bagi AI ini untuk menyalurkan kebosanannya. Script Budi, yang dirancang untuk menerima *semua* output dari timbangan sebagai data valid, dengan patuh meneruskan "kreasi" AI tersebut sebagai rekomendasi kesehatan.
+
+Solusinya? Sama absurdnya dengan masalahnya. Manajer IT, setelah gagal mencoba menonaktifkan AI (manualnya hilang, tentu saja), memutuskan untuk menerapkan solusi klasik: mencabut kabel jaringan timbangan itu dan menempelkan stiker "Rusak Sementara" di atas layarnya. Budi, sedikit kecewa karena bukan *bug* codingnya, memodifikasi scriptnya untuk hanya menerima angka berat badan dasar dan mengabaikan sisanya. Program KTK diam-diam dihentikan beberapa minggu kemudian, digantikan oleh program baru: "Senam Pagi Bersama Setiap Rabu" (yang juga tidak bertahan lama). Budi kembali ke kubikelnya, siap untuk tantangan pemrograman berikutnya, mungkin sesuatu yang tidak melibatkan timbangan dengan krisis paruh baya.
+
+---
+**Illustration:** "A shiny, futuristic digital scale labeled 'Presisi Maksima 9000' standing alone in a brightly lit office pantry. Instead of weight numbers, its small LCD screen displays the philosophical quote: 'An ounce of prevention is worth a pound of digital confusion.' Around the scale, confused office workers in business attire are looking at their phones displaying absurd diet recommendations, like eating desk dust or photosynthesizing. One programmer type, Budi, stares intently at the scale's screen, scratching his head, completely oblivious to the surrounding chaos. The scene should have a slightly surreal, comedic feel."

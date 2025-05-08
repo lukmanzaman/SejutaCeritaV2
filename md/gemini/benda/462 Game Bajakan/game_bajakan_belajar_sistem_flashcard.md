@@ -1,0 +1,44 @@
+# Algoritma Kupu-Kupu Kardus
+
+## Permulaan Yang Lumayan Mencurigakan
+
+Rahmat adalah tipe orang yang percaya bahwa jika sesuatu layak dilakukan, maka layak dilakukan secara berlebihan, terutama jika melibatkan layar dan potensi menghindari interaksi sosial nyata. Kegemaran terbarunya adalah "Simulasi Kehidupan: Edisi Birokrasi Galaksi", sebuah game yang terkenal rumit, membosankan, dan, yang paling penting baginya, tersedia dalam versi bajakan yang sedikit tidak stabil di sudut-sudut internet yang meragukan.
+
+Versi bajakan ini, yang tampaknya telah dimodifikasi oleh seseorang dengan terlalu banyak waktu luang dan pemahaman yang longgar tentang stabilitas kode, memiliki satu fitur tambahan yang membingungkan: sistem "Barometer Kebahagiaan Algoritmik". Pada dasarnya, karakter dalam game tidak hanya perlu makan dan tidur, tetapi juga harus mempertahankan tingkat kebahagiaan yang dihitung melalui serangkaian variabel yang tampaknya sewenang-wenang, seperti "Apresiasi terhadap Pola Awan Cirrus" dan "Tingkat Toleransi terhadap Musik Lift". Gagal mempertahankan barometer ini akan mengakibatkan karakter Anda secara spontan memutuskan untuk menjadi penyair eksentrik dan meninggalkan semua tanggung jawab duniawi, yang, dalam konteks game simulasi kehidupan, setara dengan kekalahan total.
+
+Masalahnya, tidak ada dokumentasi untuk sistem Barometer ini. Forum-forum game dipenuhi dengan teori-teori liar dan saling bertentangan. Beberapa mengklaim itu terkait dengan fase bulan (yang tidak disimulasikan dalam game), sementara yang lain bersikeras itu bergantung pada warna kaus kaki virtual karakter Anda pada hari Selasa ketiga setiap bulan ganjil. Rahmat, yang menganggap dirinya sebagai pemikir rasional (definisi yang agak fleksibel dalam kasusnya), menolak semua itu sebagai omong kosong. Dia membutuhkan metode. Dia membutuhkan sistem.
+
+## Penemuan Metode Fenwick Yang Agak Dipaksakan
+
+Pencariannya membawanya ke sebuah blog usang yang didedikasikan untuk teknik menghafal yang tidak jelas. Di sanalah ia menemukan Metode Fenwick untuk Optimalisasi Memori Menggunakan Kartu Kilat Visual-Kinestetik. Metode ini, yang diciptakan oleh seorang ahli entomologi eksentrik bernama Dr. Alistair Fenwick (yang kemudian menghilang secara misterius saat mencoba mengajari lumba-lumba bahasa isyarat), awalnya dirancang untuk menghafal pola migrasi kupu-kupu Monarch.
+
+Metode ini melibatkan pembuatan kartu kilat (flashcard) yang tidak hanya berisi informasi tetapi juga instruksi gerakan tangan yang rumit dan asosiasi warna yang aneh. Misalnya, untuk mengingat rute migrasi tertentu, Anda mungkin perlu mengetukkan jari telunjuk kiri ke lutut kanan sambil membayangkan warna lavender pucat dan membisikkan nama ibukota Togo tiga kali. Dr. Fenwick mengklaim ini memanfaatkan "jalur saraf multisensori laten" yang biasanya hanya aktif saat seseorang mencoba mengingat di mana mereka meletakkan kunci mobil.
+
+Rahmat, dalam lompatan logika yang hanya mungkin terjadi pada pukul 3 pagi setelah mengonsumsi minuman berkafein dalam jumlah yang tidak sehat, memutuskan bahwa Metode Fenwick adalah kunci untuk menguasai Barometer Kebahagiaan Algoritmik. Tentu saja, pola migrasi kupu-kupu tidak ada hubungannya dengan apresiasi awan cirrus, tetapi Rahmat beralasan bahwa *kompleksitas* sistem itulah yang penting. Jika dia bisa menguasai Metode Fenwick, otaknya akan "terkalibrasi ulang" untuk memahami logika Barometer yang kacau itu. Atau begitulah teorinya.
+
+Maka dimulailah proyek pembuatan kartu kilat Rahmat. Dia menghabiskan berjam-jam menerjemahkan konsep game yang kabur seperti "Kepuasan Eksistensial Minor" dan "Ketidakpedulian Terstruktur terhadap Tetangga Virtual" ke dalam diagram gerakan tangan yang rumit dan palet warna yang meragukan secara estetika. Kartu kilatnya segera memenuhi mejanya, tumpukan kardus kecil yang dihiasi coretan panah, spiral, dan noktah warna-warni yang menyerupai karya seni avant-garde yang gagal. Salah satu kartu, yang dimaksudkan untuk mewakili "Penerimaan Pasrah terhadap Ketidakadilan Kecil", mengharuskannya menyilangkan jari tengah dan manis di kedua tangan sambil bersenandung nada rendah dan membayangkan bau ozon setelah badai.
+
+## Gejala Sampingan Yang Tidak Terduga (Tapi Bisa Diprediksi)
+
+Anehnya, metode itu tampaknya berhasil. Di dalam game, karakter Rahmat mulai menunjukkan peningkatan stabilitas emosional yang nyata. Barometer Kebahagiaannya merayap naik. Dia bahkan berhasil melewati peristiwa "Audit Pajak Kejutan Tingkat Alfa" tanpa karakternya memutuskan untuk bergabung dengan sirkus keliling. Rahmat merasa menang.
+
+Namun, ada efek samping. Pertama, dia mulai secara tidak sadar melakukan gerakan tangan Metode Fenwick dalam kehidupan nyata. Saat memesan kopi, dia mungkin secara refleks mengetuk sikunya tiga kali dan menggumamkan "Magenta". Ini membuatnya mendapatkan beberapa tatapan aneh dari barista, tetapi Rahmat mengabaikannya sebagai harga kecil yang harus dibayar untuk kehebatan dalam game.
+
+Kemudian, hal-hal yang lebih aneh mulai terjadi, hal-hal yang sulit dijelaskan hanya sebagai kebetulan. Suatu pagi, setelah berhasil menghafal kartu kilat untuk "Optimisme Tentatif Menghadapi Kemungkinan Hujan Meteor Virtual" (gerakan: melambaikan tangan seperti sedang mengusir lalat sambil memikirkan warna kuning kehijauan), dia mendapati semua buku di raknya telah mengatur ulang diri mereka berdasarkan warna sampul. Hari lain, setelah menguasai gerakan "Ketidakpercayaan Sehat terhadap Robot Pos Virtual" (gerakan: menepuk kepala dan perut secara bersamaan), dia menemukan bahwa semua email di kotak masuknya telah diterjemahkan ke dalam bahasa Swahili—untungnya hanya sementara.
+
+Puncaknya terjadi ketika dia sedang berlatih keras dengan kartu untuk "Euforia Sementara Akibat Menemukan Kaus Kaki yang Hilang di Pengering Virtual". Kartu ini sangat kompleks, melibatkan putaran pergelangan tangan, jentikan jari, dan visualisasi warna biru langit yang sangat spesifik. Saat dia akhirnya berhasil melakukannya dengan benar, dia mendengar suara *'plop'* lembut dari keranjang cuciannya. Di dalamnya, secara ajaib muncul sepasang kaus kaki bermotif argyle yang telah hilang selama enam bulan.
+
+## Pencerahan Yang Sedikit Terlambat
+
+Saat itulah Rahmat mulai curiga. Mungkinkah Metode Fenwick, yang dirancang untuk kupu-kupu, entah bagaimana berinteraksi dengan kode game bajakan yang tidak stabil? Atau lebih buruk lagi, mungkinkah kode game itu, yang dirancang untuk mensimulasikan kebahagiaan algoritmik, bocor ke dunia nyata melalui perantara kartu kilat yang absurd itu?
+
+Dia memeriksa kembali salah satu kartu kilatnya, yang seharusnya mewakili "Ketidakpedulian Terstruktur". Di sudut kecil kartu itu, tertulis dengan pensil tipis, sebuah catatan yang dia abaikan sebelumnya: *"Juga berlaku untuk pola parkir tetangga sebelah. Hindari hari Rabu."* Catatan itu ditulis dengan gaya tulisan tangan yang sama sekali bukan miliknya.
+
+Rahmat menatap tumpukan kartu kilatnya, lalu ke layar komputernya di mana karakternya sedang menikmati tingkat kebahagiaan yang belum pernah terjadi sebelumnya, tampaknya tidak menyadari kekacauan kecil yang disebabkan oleh keberadaannya di dunia nyata. Dia mengambil kartu lain, yang untuk "Apresiasi Pola Awan Cirrus". Di baliknya ada diagram kecil yang tampak mencurigakan seperti cetak biru sistem penyiram otomatis di tamannya, lengkap dengan catatan: *"Tekanan air optimal: 2.7 bar. Jangan tanya kenapa."*
+
+Perlahan, sebuah kesadaran yang mengerikan muncul di benak Rahmat. Ini bukan hanya tentang game bajakan atau metode menghafal yang aneh. Entah bagaimana, dia telah tersandung pada sistem kontrol yang jauh lebih besar dan jauh lebih aneh. Apakah Dr. Fenwick benar-benar hanya mempelajari kupu-kupu, atau apakah serangga itu hanyalah metafora untuk sesuatu yang lain? Dan siapa sebenarnya yang memodifikasi game bajakan itu, menanamkan Barometer Kebahagiaan dan meninggalkan petunjuk samar di kartu kilatnya?
+
+Rahmat memandang keluar jendela. Seekor kupu-kupu Monarch hinggap di ambang jendelanya, sayapnya mengepak perlahan. Untuk sesaat, Rahmat bersumpah dia bisa melihat pola rumit di sayap itu cocok dengan salah satu diagram gerakan tangan yang paling sulit di kartu kilatnya. Dia dengan cepat menutup tirai. Mungkin sudah waktunya untuk mencoba hobi baru. Mungkin merajut. Merajut tampak aman. Mudah-mudahan.
+
+---
+**Illustration:** "A slightly panicked looking man sitting at a desk cluttered with bizarrely illustrated flashcards featuring hand gestures and colorful squiggles, while outside his window, a single sock is inexplicably floating southwards against a backdrop of suburban houses. One flashcard prominently displays a complex hand gesture diagram next to the words 'Algorithmic Happiness' crossed out and replaced with 'Sock Migration Patterns?' in frantic handwriting."

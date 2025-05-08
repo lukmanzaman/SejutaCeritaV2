@@ -1,0 +1,48 @@
+# Krisis Legum yang Menggerogoti Peradaban
+
+### Mengenai Prioritas dan Formulir yang Hilang
+
+Barnaby "Barn" Button adalah tipe pria yang menganggap katalogisasi varietas kedelai berdasarkan ketahanan terhadap jamur karat jauh lebih mendesak daripada, katakanlah, invasi alien skala penuh atau, seperti yang samar-samar mulai diberitakan di radio kantor yang suaranya pecah, serentetan insiden "agresi spontan tak beralasan" yang merebak di pusat kota. Bagi Barnaby, pegawai arsip junior (tingkat II-b, sub-seksi leguminosa tropis) di Kementerian Pertanian Sub-Bagian Kacang-Kacangan dan Umbi-Umbian (KPKUU), prioritas utama hari itu, minggu itu, dan mungkin sepanjang kuartal fiskal ini, adalah menemukan Formulir K-37b/Var.Edamame.Unggul.Rev.3. Formulir sialan itu hilang dari folder nomor 47-Gamma, tepat di antara "Protokol Pengukuran Kadar Isoflavon Pascapanen" dan "Panduan Pengendalian Hama Kutu Kebul (Edisi Revisi)".
+
+"Ini bencana," gumam Barnaby pada tumpukan map berwarna krem pucat yang menjulang seperti monolit birokrasi di mejanya. "Tanpa K-37b, bagaimana Divisi Inovasi Pangan Agresif bisa memproses permintaan persetujuan varietas baru? Ini akan menghambat seluruh rantai pasok protein nabati nasional!"
+
+Di luar jendela lantai lima gedung kementerian yang suram, sirene meraung-raung dengan intensitas yang biasanya hanya diperuntukkan bagi kunjungan kenegaraan atau diskon besar-besaran di toko elektronik terdekat. Helikopter berputar-putar di langit kelabu seperti lalat logam yang bingung. Tapi bagi Barnaby, kekacauan dunia luar hanyalah gangguan latar belakang yang menjengkelkan, seperti suara dengungan samar dari unit AC yang seharusnya sudah diganti sejak pemerintahan sebelumnya. Fokusnya terpaku pada misteri hilangnya selembar kertas A4 yang sangat penting itu. Mungkin terselip di folder 48-Delta? Atau salah diklasifikasikan di bawah "Umbi-Umbian Eksotis (Potensi Pasar Ekspor)"? Kemungkinannya tak terbatas dan sangat meresahkan.
+
+### Eskalasi yang Kurang Efisien Secara Administratif
+
+Situasi di luar jendela, yang tadinya hanya sekadar "agak riuh", kini telah berkembang menjadi sesuatu yang oleh pengamat yang kurang fokus pada tugas mungkin disebut "kiamat skala kecil yang melibatkan banyak teriakan dan pecahan kaca". Orang-orang berlarian di jalanan dengan cara yang sangat tidak teratur, beberapa di antaranya tampak menggigit orang lain – sebuah pelanggaran etika sosial dan peraturan kesehatan masyarakat yang cukup serius, pikir Barnaby.
+
+Kemudian, pintu lobi utama gedung KPKUU didobrak dengan suara yang mengingatkan Barnaby pada insiden jatuhnya lemari arsip baja pada tahun 2017 (sebuah peristiwa yang mengakibatkan revisi tiga memo internal tentang standar keamanan furnitur kantor). Teriakan panik bergema di koridor. Barnaby, dengan refleks yang diasah oleh latihan evakuasi kebakaran triwulanan yang selalu dianggapnya buang-buang waktu, segera mengunci pintu ruang arsip sub-seksi leguminosa tropis. Itu adalah ruangan tanpa jendela, berdinding baja tipis, dan berbau seperti kertas tua dan keputusasaan birokratis – benteng pertahanan yang sempurna, atau setidaknya yang paling dekat dengan kesempurnaan yang bisa diharapkan dari anggaran departemen.
+
+Terjebak di dalam kuil arsipnya, Barnaby memutuskan untuk memanfaatkan waktu dengan produktif. Dia mengeluarkan bekal makan siangnya: sekotak biskuit kedelai eksperimental bernama "Pro-Max 5000", hasil sampingan dari Divisi Inovasi Pangan Agresif yang kadang-kadang dibagikan sebagai sampel gratis (atau mungkin sebagai cara halus untuk menyingkirkan batch yang gagal uji rasa). Biskuit itu keras seperti batu bata ringan dan rasanya seperti kardus yang dicelupkan ke dalam air rendaman kaus kaki olahraga, tetapi labelnya menjanjikan kandungan protein 75% dan "peningkatan vitalitas berkelanjutan". Sambil mengunyah dengan susah payah, Barnaby kembali memikirkan Formulir K-37b. Mungkinkah Pak Suryo dari sub-seksi serealia meminjamnya untuk perbandingan data gluten? Tidak mungkin, Pak Suryo alergi kedelai.
+
+Dari celah bawah pintu, terdengar suara seretan kaki dan geraman rendah. "Demonstran yang sangat tidak terorganisir," pikir Barnaby. "Tidak ada koordinator lapangan, tidak ada tuntutan yang jelas. Sungguh menyedihkan melihat standar aktivisme menurun seperti ini." Dia bertanya-tanya apakah mereka sudah mengisi formulir izin demonstrasi sesuai Peraturan Menteri No. 12/2019.
+
+### Sebuah Hipotesis Berbasis Nabati
+
+Berhari-hari berlalu, atau mungkin baru beberapa jam – sulit membedakannya di ruang arsip tanpa jendela yang diterangi lampu neon redup. Bekal Pro-Max 5000 mulai menipis. Barnaby, didorong oleh kebosanan ekstrem dan kadar protein yang mungkin sudah mencapai level berbahaya dalam aliran darahnya, mulai menyusun teori. Dia ingat pernah sekilas membaca memo internal tentang Pro-Max 5000 yang menyebutkan "efek samping minor terkait dorongan nutrisi agresif" yang tidak dijelaskan lebih lanjut. Kata "agresif" biasanya digunakan oleh Divisi Inovasi Pangan Agresif untuk segala hal, mulai dari saus sambal baru hingga kampanye pemasaran yogurt kedelai, jadi Barnaby tidak terlalu memikirkannya saat itu.
+
+Kemudian, sebuah penemuan monumental terjadi. Saat merapikan tumpukan "Laporan Tahunan Perkembangan Hama Gudang (2005-2015)" yang salah tempat, dia menemukannya! Terselip di antara halaman 78 dan 79 laporan tahun 2012, inilah dia: Formulir K-37b/Var.Edamame.Unggul.Rev.3! Jantung Barnaby berdebar kencang karena kegembiraan birokratis.
+
+Dia membaca formulir itu dengan saksama. Varietas kedelai baru ini, kode nama "Glycine Maxima Aggressiva", direkayasa secara genetika untuk menghasilkan protein dalam jumlah yang belum pernah terjadi sebelumnya. Tujuannya adalah menciptakan sumber pangan murah untuk mengatasi krisis gizi global. Namun, ada catatan kaki kecil di bagian paling bawah, ditulis dengan font ukuran 6 yang nyaris tak terbaca: *"Peringatan: Konsumsi berlebihan dapat memicu ketergantungan akut pada metabolit kedelai spesifik dan perilaku pencarian sumber kedelai yang kompulsif dan tidak rasional. Uji klinis fase 3 dihentikan sementara menunggu evaluasi dampak sosial."*
+
+Tiba-tiba, suara geraman di luar pintu terdengar berbeda bagi Barnaby. Bukan geraman kemarahan acak, tapi... kerinduan? Dia teringat pemandangan dari celah pintu beberapa waktu lalu: salah satu "demonstran" mengabaikan seorang pegawai yang gemetar ketakutan di sudut, malah dengan panik mencoba mendobrak mesin penjual otomatis yang berisi minuman susu kedelai. Mereka tidak lapar daging manusia. Mereka lapar... kedelai.
+
+Pro-Max 5000 bukan hanya biskuit. Itu adalah gerbang menuju kecanduan kedelai stadium akhir. Ini bukan apokalips zombie. Ini adalah wabah vegetarianisme ekstrem yang lepas kendali. Gigitan itu mungkin hanya cara putus asa untuk mendapatkan sedikit residu kedelai dari sistem peredaran darah korban, atau mungkin hanya efek samping dari kadar protein yang terlalu tinggi yang membuat koordinasi motorik halus (seperti tidak menggigit orang lain) menjadi sulit.
+
+### Negosiasi Nutrisi di Ambang Kehancuran
+
+Barnaby memeriksa kembali Formulir K-37b. Ada catatan kaki lain, lebih kecil lagi, di bawah catatan kaki pertama: *"Antidotum potensial: Formula SK-Alfa-7 (susu kedelai fermentasi dengan kultur Lactobacillus Bulgaricus strain modifikasi dan ekstrak temulawak). Lihat lampiran teknis 11-C (tidak disertakan)."*
+
+Lampiran teknisnya tidak ada, tentu saja. Itu pasti hilang di departemen lain. Tapi Barnaby tahu di mana sampel Formula SK-Alfa-7 disimpan – di lemari pendingin kecil di laboratorium Divisi Inovasi Pangan Agresif, dua lantai di atasnya. Itu adalah tantangan logistik yang signifikan, melibatkan navigasi koridor yang dipenuhi pecandu kedelai akut.
+
+Namun, Barnaby Button adalah seorang birokrat. Dan birokrat unggul dalam satu hal: prosedur. Dia mengambil beberapa formulir kosong "Permintaan Akses Lintas Departemen" dan "Laporan Insiden Keamanan Internal". Dia melirik sekotak kecil Pro-Max 5000 yang tersisa. Mungkin bisa digunakan sebagai alat tawar-menawar?
+
+Dengan hati-hati, dia membuka sedikit pintu ruang arsip. Gerombolan makhluk pucat dengan mata membelalak dan air liur menetes (mungkin karena membayangkan tahu goreng) menoleh serempak. Mereka menggeram, suara yang kini terdengar seperti permintaan putus asa akan edamame rebus.
+
+Barnaby mengangkat sebuah formulir. "Permisi," katanya dengan nada suara yang biasa dia gunakan saat menginterupsi rapat komite anggaran. "Saya memahami situasi Anda terkait defisit pasokan leguminosa olahan. Saya yakin kita bisa mencapai solusi yang saling menguntungkan melalui prosedur yang tepat. Apakah ada perwakilan yang bisa saya ajak bicara mengenai pengajuan proposal 'Distribusi Tahu Darurat Berkelanjutan Sesuai Protokol Krisis Pangan Nasional'?"
+
+Gerombolan itu hanya menggeram lebih keras, beberapa mulai menyeret kaki mendekat. Barnaby menghela napas. Ini akan membutuhkan banyak sekali formulir.
+
+---
+**Illustration:** "A dimly lit, messy archive room. A nerdy-looking bureaucrat in a slightly-too-small suit (Barnaby) nervously holds up official-looking forms towards a crowd of pale, wide-eyed 'zombies' crowded at the slightly ajar steel door. The 'zombies' aren't menacing, but look desperately hungry, drooling slightly, their eyes fixated not on Barnaby, but on a small, half-eaten box of incredibly unappetizing grey biscuits (Pro-Max 5000) in his other hand. One zombie in the front is pathetically reaching a hand towards the biscuits, ignoring the forms entirely. The scene is absurdly bureaucratic amidst the supposed apocalypse."

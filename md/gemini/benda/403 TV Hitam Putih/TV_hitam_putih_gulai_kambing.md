@@ -1,0 +1,54 @@
+# Frekuensi Fatal Rasa Kari
+
+## Warisan yang Mengguncang Spektrum Visual
+
+Barnaby Klump adalah tipe pria yang menganggap puncak kegembiraan dalam hidup adalah ketika menemukan sepasang kaus kaki yang serasi tanpa harus menggali tumpukan cucian selama lebih dari lima menit. Hidupnya berjalan dalam gradasi abu-abu yang nyaman, seperti siaran cuaca di televisi yang sedikit rusak. Sampai suatu hari, datanglah sebuah peti kayu besar, dikirim oleh kurir yang tampak kelelahan secara eksistensial, berisi warisan dari Paman Eustace – kerabat jauh yang reputasinya dibangun di atas koleksi perangko langka bergambar jamur beracun dan keyakinan teguh bahwa dodo tidak benar-benar punah, hanya sedang bersembunyi dengan sangat baik.
+
+Isi peti itu adalah sebuah televisi. Bukan sembarang televisi layar datar modern yang bisa menampilkan resolusi ultra-tinggi dari iklan deterjen, melainkan sebuah PandoraVision Mark II, monster katoda tabung dari era ketika "hitam putih" bukan pilihan gaya artistik, melainkan satu-satunya pilihan. Benda itu memiliki berat setara seekor anak kuda nil dan antena telinga kelinci yang bengkok pada sudut yang menyiratkan pertarungan sengit dengan hukum fisika. Di panel kontrolnya, selain kenop volume dan kontras yang sudah menguning, terdapat sebuah tombol misterius berwarna ungu pudar tanpa label apa pun, seolah ditambahkan sebagai lelucon kosmik oleh insinyur yang bosan.
+
+Dengan desahan yang biasanya dia simpan untuk tagihan pajak, Barnaby mencolokkan kabel daya PandoraVision yang rapuh itu ke stopkontak. Setelah serangkaian bunyi mendesis, mendengung, dan satu letupan kecil yang membuat kucing tetangga melompat tiga meter vertikal, layar berdebu itu menyala. Bukan dengan badai salju statis yang diharapkan, melainkan dengan gambar hitam putih yang jernih secara membingungkan: sepasang tangan (hanya tangan, sisanya terpotong *frame*) dengan cekatan mengaduk sesuatu dalam wajan besar di atas kompor gas model kuno. Asap mengepul dalam nuansa abu-abu yang dramatis. Tidak ada suara, kecuali desisan lembut bumbu yang ditumis dan dentingan ritmis sendok kayu pada logam – suara yang entah bagaimana bisa terdengar meskipun speaker TV itu kemungkinan besar sudah menjadi rumah bagi koloni laba-laba prasejarah.
+
+Barnaby mengernyit. Dia mencoba memutar kenop saluran. Tidak ada yang berubah. Dia menekan tombol-tombol lain. Sama saja. Satu-satunya yang berfungsi adalah tombol on/off dan, mungkin, tombol ungu misterius itu, meskipun menekannya tidak menghasilkan apa-apa selain bunyi *klik* yang nyaris tak terdengar. Layar terus menampilkan adegan memasak yang sama, sebuah *loop* tanpa akhir dari persiapan hidangan yang, setelah lima menit pengamatan intensif dan konsultasi singkat dengan ingatan samar tentang acara masak neneknya, Barnaby identifikasi sebagai... gulai kambing.
+
+## Epidemi Kuliner Monokromatik
+
+Awalnya, Barnaby menganggapnya sebagai anomali elektronik yang aneh, semacam *bug* sistem dari masa lalu. Dia membiarkan TV itu menyala di sudut ruang tamu, menjadi semacam seni instalasi avant-garde yang tidak sengaja. Namun, pesona hipnotis gulai hitam putih itu mulai menyebar seperti gosip di kantor pos.
+
+Yang pertama terjangkit adalah Bu Laksmi dari seberang jalan, seorang wanita yang jadwal hariannya diatur oleh jam tayang sinetron India. Mampir untuk meminjam gula (sebuah ritual sosial yang lebih penting daripada kebutuhan gula sebenarnya), matanya terpaku pada layar PandoraVision. "Oh, lihat cara dia mengiris bawang merah itu, Barnaby," komentarnya dengan nada seorang kritikus seni. "Kurang presisi untuk standar monokromatik, tapi ada... *passion* di sana. Perhatikan gradasi abu-abu pada santannya? Jelas bukan santan instan."
+
+Dalam beberapa hari, rumah Barnaby Klump berubah menjadi episentrum fenomena budaya lokal yang aneh. Warga Kota Prasejahtera, sebuah komunitas yang sebelumnya hanya bergairah saat membahas potongan harga di supermarket atau jadwal pengangkutan sampah, kini berbondong-bondong datang. Mereka membawa kursi lipat, termos kopi, dan opini kuat tentang teknik memasak gulai kambing yang benar berdasarkan interpretasi visual hitam putih.
+
+Perdebatan sengit meletus. Apakah potongan daging itu bahu atau iga kambing (dilihat dari kontras bayangannya)? Apakah koki misterius itu menggunakan kapulaga atau bunga lawang (berdasarkan kecepatan kepulan asap saat bumbu ditambahkan)? Kelompok "Abu-abu Muda Percaya Santan Kental" berseteru dengan faksi "Abu-abu Tua Yakin Santan Encer". Remaja lokal mencoba membuat *sample* suara desisan bumbu untuk lagu *remix* terbaru mereka.
+
+Pak RT, seorang pria yang memandang dunia melalui kacamata birokrasi, mencoba menertibkan situasi. Dia mengeluarkan surat edaran tentang "Pengaturan Jam Nonton Kolektif Siaran Kuliner Spesifik via Perangkat Audiovisual Monokromatik Warisan" dan membentuk panitia kecil untuk "Studi Komparatif Tingkat Kegelapan Bumbu Gulai Antar Adegan". Toko daging "Berkah Jaya" milik Pak Sanusi melaporkan lonjakan permintaan daging kambing yang belum pernah terjadi sebelumnya, memaksanya memesan pasokan darurat dari kota sebelah, yang datang dengan truk berpendingin yang mengeluarkan suara mirip dengkuran Vogon yang sedang flu.
+
+Barnaby, sang pemilik TV yang malang, merasa dunianya yang tenang telah direnggut dan digantikan oleh aroma kari imajiner dan perdebatan sengit tentang tingkat kecerahan kuah. Dia mencoba mencabut steker TV, tapi anehnya, layar tetap menyala, seolah ditenagai oleh antusiasme kolektif penontonnya (atau mungkin baterai internal seukuran koper yang dipasang Paman Eustace untuk tujuan yang hanya diketahui olehnya dan Federasi Filatelis Jamur Dunia). Dalam keputusasaan, dia menekan lagi tombol ungu misterius itu. *Klik*. Tidak ada yang terjadi. Mungkin itu tombol untuk memesan gulai kambing sungguhan? Atau tombol penghancur diri? Misteri tetap ada.
+
+## Klimaks Kari dan Anti-Klimaks Akuatik
+
+Kegilaan mencapai puncaknya saat Kota Prasejahtera, dalam ledakan semangat komunal yang biasanya hanya terlihat saat pertandingan sepak bola antar-RT, memutuskan untuk menggelar "Festival Akbar Gulai Monokrom". Lapangan kota dipenuhi stan-stan darurat, masing-masing menyajikan versi gulai kambing yang diinspirasi oleh siaran PandoraVision. Hasilnya adalah lautan hidangan berwarna abu-abu, cokelat kusam, dan krem pucat, dengan aroma yang bervariasi dari "lumayan enak" hingga "mungkin sebaiknya jangan ditelan".
+
+Di tengah kemeriahan yang membingungkan itu, tepat ketika Pak RT hendak memberikan penghargaan "Gulai dengan Tingkat Keabuan Paling Konsisten", layar PandoraVision di rumah Barnaby—yang disiarkan langsung ke layar besar di lapangan kota menggunakan teknologi proyektor pinjaman dari museum lokal—mendadak padam.
+
+Keheningan yang mencekam menyelimuti kerumunan. Sendok-sendok terhenti di udara. Gumaman panik menyebar. Apakah ini akhir dari era gulai? Apakah sinyalnya hilang? Apakah Paman Eustace akhirnya menagih biaya langganan dari alam baka?
+
+Orang-orang bergegas menuju rumah Barnaby, seolah sumber kehidupan mereka baru saja diputus. Barnaby, terjebak di antara massa yang panik dan tumpukan piring kotor bekas penonton sebelumnya, merasakan gelombang keputusasaan terakhir. Dengan energi yang tersisa, dia menghampiri TV itu dan menekan tombol ungu sialan itu dengan kekuatan penuh, seolah mencoba memeras jawaban dari plastik tua itu.
+
+*KLIK!* Kali ini bunyinya lebih keras, lebih tegas. Dan layar PandoraVision kembali menyala.
+
+Tapi... warnanya berbeda. Sangat berbeda. Layar itu kini menampilkan warna-warna cerah yang menyilaukan mata yang sudah terbiasa dengan spektrum abu-abu. Dan yang ditampilkan bukanlah tangan-tangan cekatan yang mengaduk gulai, melainkan pemandangan bawah laut yang tenang. Ikan-ikan kecil berwarna-warni berenang malas, terumbu karang bergoyang lembut, dan di latar belakang, seekor paus bungkuk melintas dengan anggun. Yang paling aneh, suara latar yang menyertainya adalah narasi monoton tentang siklus hidup plankton di Laut Utara, diucapkan dengan intonasi yang sama persis seperti suara desisan bumbu gulai sebelumnya.
+
+Kekecewaan kolektif terasa begitu pekat hingga hampir bisa diiris seperti rendang. Kerumunan membeku sesaat, mencoba memproses peralihan mendadak dari drama kuliner ke dokumenter kelautan. Lalu, perlahan, mereka bubar. Festival Gulai Monokrom berakhir bukan dengan ledakan, melainkan dengan gumaman kecewa.
+
+"Plankton," gerutu Bu Laksmi sambil menyeret kursi lipatnya pergi, "bahkan tidak terlihat mengenyangkan dalam format berwarna."
+
+Pak RT, selalu sigap, segera mengumumkan pembubaran festival dengan alasan "potensi disinformasi mengenai biota laut dan pelanggaran hak cipta gambar paus bungkuk tanpa izin".
+
+## Epilog di Zona Abu-abu
+
+Barnaby Klump akhirnya mendapatkan kembali ruang tamunya, meskipun kini dihiasi dengan suara latar yang menenangkan (atau membosankan, tergantung sudut pandang) tentang diatom dan copepoda. Misteri tombol ungu itu terpecahkan secara tidak sengaja seminggu kemudian ketika Barnaby menemukan buku manual PandoraVision yang terselip di balik tumpukan majalah "Filateli Jamur Bulanan" milik Paman Eustace. Ternyata, tombol itu adalah aktivator "Mode Relaksasi Akuatik Edukatif"—sebuah fitur eksperimental yang dipasang pamannya setelah membaca artikel tentang efek menenangkan kehidupan laut pada kolektor perangko yang stres. Siaran gulai kambing? Itu hanyalah *screen saver default* yang rusak, sebuah *loop* tanpa akhir dari obsesi kuliner Paman Eustace yang entah bagaimana menjadi satu-satunya hal yang bisa ditampilkan TV itu sampai mode akuatik diaktifkan. Mengapa gulai kambing? Manual itu hanya menyebutkan "preferensi pribadi programmer saat lapar". Sesederhana, dan seabsurd itu.
+
+Kota Prasejahtera perlahan kembali ke ritme normalnya, meskipun aroma samar kari masih sesekali tercium dari saluran pembuangan tertentu, dan beberapa warga dilaporkan mengalami *flashback* gulai kambing saat melihat pola awan atau noda kopi. Barnaby menyimpan PandoraVision Mark II di gudang, di samping sepeda statis pamannya yang hanya pernah digunakan sekali (sebagai gantungan handuk). Hidup kembali ke gradasi abu-abu yang nyaman, meskipun sekarang sedikit lebih berwarna oleh kenangan absurd tentang sebuah TV hitam putih, gulai kambing, dan kegilaan kolektif sesaat.
+
+---
+**Illustration:** "A slightly bewildered man sitting on a worn armchair in a dimly lit living room, staring at an old-fashioned black and white TV set. The TV screen clearly shows hands cooking goat curry in monochrome. Outside the window, a crowd of curious townspeople with picnic chairs peer in, their faces a mixture of intense concentration and confusion, some holding notepads. The overall atmosphere is quirky and subtly chaotic, rendered in a slightly cartoonish, Douglas Adams-esque style."

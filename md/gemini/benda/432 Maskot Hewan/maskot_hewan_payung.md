@@ -1,0 +1,48 @@
+# Mari Bicara Tentang Wombat Itu
+
+### Departemen Yang Seharusnya Tidak Pernah Ada
+
+Di kota Grimsburg, sebuah tempat yang terkenal lebih karena jumlah formulir perizinan yang dibutuhkan untuk sekadar bernapas daripada pemandangannya yang—jujur saja—biasa-biasa saja, terdapat dua entitas birokrasi yang terkunci dalam pergulatan abadi. Bukan perebutan kekuasaan epik atau skandal korupsi tingkat tinggi, melainkan perseteruan antara Departemen Manajemen Lubang Jalan (DML) dan Departemen Rambu-Rambu Tak Perlu (DRTP).
+
+DML, dipimpin oleh Barnaby Clutterbuck yang gugupnya setara dengan kucing di ruangan penuh kursi goyang, bertugas memastikan aspal kota tetap utuh, sebuah tugas Sisifus yang membuat Barnaby sering berkonsultasi dengan grafik pai yang tampaknya hanya memprediksi lebih banyak kesuraman dan lebih banyak lubang. Senjata andalannya bukanlah anggaran yang memadai atau staf yang kompeten, melainkan sebuah payung. Bukan payung biasa, tentu saja. Payung ini berukuran besar, berwarna biru langit dengan motif polkadot kuning cerah yang mencolok, dan Barnaby sangat yakin payung ini memiliki semacam kemampuan prekognitif minor terkait curah hujan lokal—tetapi hanya jika dipegang terbalik sambil bersenandung lagu tema acara kuis tahun 70-an.
+
+Di sisi lain, DRTP dikomandani oleh Brenda Snodgrass, seorang wanita dengan efisiensi baja dan keyakinan teguh bahwa tidak ada permukaan datar di alam semesta yang tidak dapat ditingkatkan kualitasnya dengan tambahan setidaknya tiga papan peringatan. Brenda memandang DML dan upayanya yang serampangan untuk menambal lubang sebagai simbol kekacauan yang harus diberantas, atau setidaknya, diberi label peringatan yang sangat jelas.
+
+### Munculnya Seekor Marsupial Pembuat Masalah
+
+Konflik membara ini menemukan titik nyala baru dalam wujud seekor maskot. DML, dalam upaya putus asa untuk meningkatkan citra publik (yang saat itu berada di antara "sedikit menyebalkan" dan "penyebab utama kerusakan suspensi mobil"), telah meluncurkan maskot resmi: Wally si Wombat. Logikanya, menurut memo internal yang bocor, adalah karena wombat menggali liang, mereka secara konseptual terkait dengan "pemindahan tanah", yang entah bagaimana bisa dihubungkan dengan perbaikan jalan. Kebanyakan orang hanya menganggapnya aneh.
+
+Di dalam kostum Wally yang pengap dan berbau samar-samar seperti kamper dan kekecewaan, ada Kevin. Kevin adalah seorang penari interpretatif yang sedang berjuang, yang menerima pekerjaan itu karena deskripsinya menyebutkan "melibatkan gerakan" dan "interaksi publik"—dua hal yang menurutnya akan bagus untuk portofolionya, meskipun dia tidak membayangkan gerakannya akan terbatas pada lambaian kikuk dan interaksi publiknya sebagian besar terdiri dari anak-anak kecil yang menusuk perut kostumnya. Komunikasi utama Kevin adalah melalui desahan teredam dan gerakan menggapai-gapai putus asa yang sering disalahartikan sebagai tarian wombat yang ceria.
+
+Penampilan publik perdana Wally adalah bencana kecil. Dimaksudkan sebagai acara "Sentuh Seekor Wombat (Kostum)", Wally (Kevin) secara tidak sengaja tersandung trotoar yang retak (ironisnya, belum diperbaiki oleh DML), menabrak tumpukan pamflet DRTP tentang bahaya tersandung trotoar yang retak, dan berakhir dengan kepala kostumnya tersangkut di tempat sampah daur ulang. Brenda Snodgrass menyaksikan semuanya dengan kepuasan dingin yang biasanya hanya terlihat pada ahli pajak yang menemukan ketidaksesuaian dalam laporan keuangan. Baginya, Wally adalah perwujudan ketidakbecusan DML.
+
+### Eskalasi Absurditas dan Payung Polkadot
+
+Brenda tidak membuang waktu. Serangkaian memo internal DRTP yang ditulis dengan nada mengancam mulai beredar, mempertanyakan kelayakan seekor wombat sebagai simbol perbaikan infrastruktur. "Apakah kita sekarang mendorong warga untuk menggali jalan mereka sendiri?" bunyi salah satu memo. "Bukankah ini secara implisit mempromosikan perilaku merusak properti kota?" DRTP mulai memasang rambu-rambu baru di dekat setiap proyek DML: "AWAS: Zona Perbaikan Jalan Sementara. Kemungkinan Bertemu Marsupial Antropomorfik yang Membingungkan."
+
+Wally si Wombat, atau lebih tepatnya Kevin di dalamnya, menjadi pion dalam perang teritorial birokrasi ini. Dia dikirim ke rapat-rapat antar-departemen yang membosankan sebagai "perwakilan semangat DML", di mana dia hanya duduk di sudut, kepalanya yang besar terkulai, sesekali menghela napas panjang yang bergema di dalam helm serat kacanya.
+
+Sementara itu, Barnaby Clutterbuck semakin erat menggenggam payung polkadotnya. Dia membawanya ke mana-mana, bahkan saat matahari bersinar terik. "Kita tidak pernah tahu," gumamnya pada siapa saja yang mau mendengarkan (biasanya tidak ada). "Pola polkadot ini terkadang terasa... signifikan." Selama rapat anggaran yang menegangkan dengan Brenda, di mana Brenda mengusulkan agar setiap lubang diberi nomor seri unik dan sistem pelabelan berbasis warna tiga dimensi, Barnaby terlihat memutar-mutar payungnya dengan gugup, seolah mencoba membaca pertanda di antara bintik-bintik kuning cerah itu.
+
+Kevin, dari dalam dunianya yang pengap, mulai menangkap potongan-potongan percakapan. Bisikan tentang "bukti konkret" membuatnya bertanya-tanya apakah ada konspirasi semen yang sedang terjadi. Obrolan tentang "memotong sudut" membuatnya membayangkan pekerja DML benar-benar menggergaji sudut-sudut bangunan. Kenyataannya, "bukti konkret" merujuk pada sampel inti aspal baru, dan "memotong sudut" adalah diskusi tentang mengurangi jumlah biskuit yang disediakan saat minum teh sore. Tapi bagi Kevin, terisolasi dalam kepompong wombatnya, segalanya tampak jauh lebih jahat.
+
+### Klimaks di Lubang Jalan Nomor Tujuh
+
+Puncak perseteruan terjadi saat DML dijadwalkan untuk memperbaiki lubang jalan paling terkenal di Grimsburg—Lubang Nomor Tujuh—yang berlokasi strategis tepat di depan rumah Walikota. Ini adalah operasi berisiko tinggi, penuh dengan potensi PR. Tentu saja, Wally si Wombat harus hadir. Brenda Snodgrass melihat peluang emas untuk sabotase halus. Rencananya: mengganti campuran aspal berkualitas tinggi DML dengan semen murah sisa proyek pembangunan air mancur musikal DRTP yang gagal tahun lalu (air mancurnya cenderung menyemprot ke arah yang salah dan secara singkat mengubah alun-alun kota menjadi rawa).
+
+Hari itu cerah, langit biru tanpa awan. Namun, Barnaby Clutterbuck tiba di lokasi dengan payung polkadotnya terselip di bawah lengannya. "Untuk keberuntungan," katanya sambil menyeka keringat di dahinya. Tim DML mulai bekerja, diawasi oleh Brenda yang berdiri kaku dengan clipboard di tangan, dan Wally (Kevin) yang mencoba melambai antusias tetapi malah terlihat seperti sedang mengusir lalat raksasa.
+
+Saat truk pengaduk semen (yang berisi campuran sabotase Brenda) mulai mendekat, seorang pekerja DRTP yang menyamar sebagai pengamat burung (lengkap dengan teropong dan topi konyol) mencoba memberi isyarat kepada pengemudi truk. Di saat yang sama, Barnaby, dilanda gelombang panik karena melihat potensi kesalahan pengisian formulir oleh krunya, menjatuhkan payungnya.
+
+Angin sepoi-sepoi yang aneh—mungkin satu-satunya fenomena cuaca yang tidak bisa diprediksi oleh payung Barnaby—menangkap payung polkadot itu. Payung itu melayang seperti piring terbang yang canggung, membentur tiang rambu "AWAS: Kemungkinan Aktivitas Penambalan Jalan yang Tidak Terduga" yang baru dipasang Brenda. Rambu itu, yang dipasang dengan sangat buruk (ironi tertinggi), roboh menimpa "pengamat burung" DRTP, menjepitnya di bawah beban peringatannya sendiri. Pengemudi truk semen, terkejut oleh keributan itu, mengerem mendadak, menyebabkan sebagian muatan semen murah tumpah ke sepatu Brenda yang mahal.
+
+### Resolusi yang Tidak Memuaskan Siapapun
+
+Sabotase itu gagal total, bukan karena kecerdasan atau keberanian, tetapi karena kombinasi angin sepoi-sepoi, pemasangan rambu yang ceroboh, dan kepanikan birokratis. Misteri "bukti konkret" yang didengar Kevin terungkap sebagai perdebatan sengit tentang apakah biskuit jahe atau biskuit mentega lebih cocok untuk rapat pagi.
+
+Brenda Snodgrass, dengan sepatu penuh semen murah, menyatakan perang terhadap pemasangan rambu yang tidak standar. Barnaby Clutterbuck merasa payungnya telah memainkan peran penting, meskipun dia tidak bisa menjelaskan secara pasti bagaimana caranya; dia hanya tahu pola polkadot itu tampak lebih cerah setelah kejadian itu. Kevin memutuskan bahwa mengungkapkan emosi melalui gerakan tarian abstrak mungkin lebih aman daripada melalui kostum marsupial. Dia mengundurkan diri keesokan harinya, meninggalkan kostum Wally tergantung lemas di gantungan di kantor DML, menunggu korban berikutnya.
+
+Perseteruan antara DML dan DRTP tidak berakhir. Itu hanya bermetamorfosis. Pertempuran baru kini berkisar pada yurisdiksi pembersihan rambu-rambu yang tumbang dan protokol yang tepat untuk menghilangkan semen dari alas kaki eksekutif. Dan di suatu tempat di balai kota Grimsburg, sebuah komite baru sedang dibentuk: Komite Pengawasan Etika dan Regulasi Maskot Departemen Kota. Lingkaran absurditas terus berlanjut, seperti lubang jalan yang muncul kembali setelah hujan.
+
+---
+**Illustration:** "A chaotic scene on a city street: a giant, fluffy wombat mascot (looking distressed) has accidentally knocked over a ridiculously oversized, polka-dotted umbrella, which is now tripping a man in a silly birdwatcher hat who is entangled in a fallen, overly complicated warning sign, while a stern woman in a business suit nearby has cheap cement splattered on her shoes, all centered around a large pothole."

@@ -1,0 +1,46 @@
+# Terapi Kotoran Kota
+
+## Prolog: Benteng Steril dan Dunia Menjijikkan di Luarnya
+
+Barnaby Kleen memandang dunia luar dari balik jendela apartemennya yang disegel tiga lapis. Bukan sembarang segel, tentu saja. Ini adalah segel berteknologi nano-partikel anti-mikroba, yang menurut brosurnya, mampu menahan invasi bakteri seukuran gajah kecil sekalipun (meskipun Barnaby agak ragu apakah bakteri seukuran itu benar-benar ada, atau apakah itu hanya metafora pemasaran yang ceroboh). Baginya, dunia di luar sana adalah sebuah sup primordial raksasa berisi kuman, virus, jamur, dan entitas mikroskopis lain yang namanya terlalu menjijikkan untuk diucapkan keras-keras, bahkan di dalam kesunyian apartemennya yang telah melalui proses sterilisasi uap super panas setiap enam jam sekali.
+
+Apartemennya, yang terletak di lantai tertinggi sebuah gedung pencakar langit yang (menurut Barnaby) dibangun dengan standar kebersihan yang meragukan, adalah satu-satunya tempat di alam semesta yang ia anggap layak huni. Udara disaring melalui sistem tujuh tahap yang ia rancang sendiri, melibatkan filter HEPA, karbon aktif, iradiasi UV-C, ionisasi plasma dingin, perangkap elektrostatik, lapisan perak koloid, dan, sebagai lapisan terakhir, jaring laba-laba sintetis yang dilatih khusus untuk menangkap debu berukuran sub-mikron. Air keran? Jangan bercanda. Barnaby hanya minum air hasil distilasi ganda yang kemudian direbus kembali dan didinginkan dalam wadah kedap udara berbahan kuarsa murni. Makanan? Hanya produk organik bersertifikat yang telah dicuci dengan larutan cuka dan hidrogen peroksida food-grade, lalu dimasak dengan metode *sous-vide* pada suhu yang dihitung secara presisi untuk membunuh patogen tanpa merusak nutrisi (atau rasa, meskipun rasa adalah prioritas sekunder setelah kesterilan).
+
+Hari ini, bagaimanapun, adalah hari yang mengerikan. Sebuah notifikasi muncul di layar tabletnya yang selalu dilapisi plastik pelindung sekali pakai: paket berisi pasokan tahunan Sabun Antiseptik Ekstrem™ edisi terbatas dengan aroma pinus arktik telah tiba. Masalahnya? Paket itu hanya bisa diambil langsung di pusat distribusi yang terletak di jantung kota—sebuah tempat yang, dalam peta mental Barnaby, ditandai dengan tengkorak dan tulang bersilang berukuran besar, dikelilingi aura hijau beracun.
+
+## Misi Mustahil: Menembus Zona Kontaminasi
+
+Meninggalkan benteng sterilnya adalah sebuah operasi militer. Pertama, ia mengenakan lapisan pakaian dalam berbahan serat bambu anti-bakteri. Lalu, setelan hazmat level B+ (dia belum mampu membeli yang level A). Sarung tangan lateks tiga lapis di kedua tangan. Masker N99 ganda dengan filter tambahan karbon. Kacamata pelindung kedap udara. Dan sepatu bot karet setinggi lutut yang solnya dilapisi disinfektan padat. Di tas ranselnya yang juga tahan air dan kuman, ia membawa: sebotol besar hand sanitizer berbasis alkohol 90%, tisu basah antiseptik (tiga varian berbeda, untuk permukaan berbeda), semprotan disinfektan ukuran travel, alat penjepit panjang untuk menekan tombol lift atau membuka pintu, dan tentu saja, sampel kecil Sabun Antiseptik Ekstrem™ untuk keadaan darurat kebersihan personal tingkat alfa.
+
+Lift adalah tantangan pertama. Barnaby menunggu lima belas menit sampai lift benar-benar kosong. Ia menekan tombol lantai dasar menggunakan penjepitnya, menahan napas sepanjang perjalanan turun, membayangkan partikel-partikel kulit mati dan droplet napas dari penghuni sebelumnya berputar-putar di udara seperti pusaran setan mikroskopis.
+
+Di lobi, seorang tetangga yang ceria menyapanya, "Pagi, Barnaby! Mau ke pesta kostum?" Barnaby hanya menggumam tidak jelas dari balik maskernya dan bergegas keluar, nyaris menabrak seorang kurir yang sedang bersin tanpa—oh, horor!—menutup mulutnya. Barnaby refleks menyemprotkan disinfektan ke arah awan droplet yang tak terlihat itu, membuat sang kurir menatapnya bingung.
+
+Perjalanan menuju pusat distribusi adalah siksaan. Trotoar dipenuhi manusia-manusia yang (menurut standar Barnaby) bergerak seperti vektor penyakit berjalan. Ada yang makan sambil berjalan (menjatuhkan remah!), ada yang batuk (menyebar aerosol!), ada yang menyentuh pegangan tangga umum (transfer kuman massal!). Barnaby berjalan zig-zag menghindari kontak, sesekali menyemprotkan disinfektan ke udara di depannya seperti sedang membuka jalan di hutan belantara Amazon. Dia merasa seperti astronot yang mendarat di planet asing yang seluruh permukaannya dilapisi lendir berbahaya.
+
+Di pusat distribusi, antreannya panjang. Barnaby berdiri di paling belakang, menjaga jarak aman minimal tiga meter dari orang di depannya, yang sayangnya sedang asyik menggaruk-garuk kepalanya dan sesekali mengupil (Barnaby hampir pingsan). Ketika gilirannya tiba, ia menyerahkan kartu identitasnya menggunakan penjepit, mengambil paketnya dengan hati-hati seolah itu adalah bom waktu biologis, dan segera menyemprot seluruh permukaan paket dengan disinfektan. Petugas di konter hanya menghela napas; sepertinya dia sudah terbiasa dengan pelanggan eksentrik.
+
+## Kembali ke Surga (yang Diduga)
+
+Perjalanan pulang terasa lebih menegangkan karena sekarang ia membawa "benda asing" bersamanya. Ia membayangkan kuman-kuman dari pusat distribusi menempel di paket itu, berusaha menembus lapisan disinfektan, siap menginvasi apartemennya.
+
+Sesampainya di depan pintu apartemen, ia melakukan ritual dekontaminasi selama dua puluh menit di ruang udara kecil yang ia bangun khusus. Melepas lapisan pakaian luar satu per satu, menyemprot setiap inci tubuhnya (yang masih terbalut hazmat dalam) dengan larutan pembersih, dan akhirnya, setelah yakin aman, barulah ia membuka pintu dalam menuju surga sterilnya. Paket Sabun Antiseptik Ekstrem™ diletakkan di zona karantina khusus untuk disinari UV-C selama 24 jam sebelum boleh dibuka.
+
+Barnaby menghela napas lega. Akhirnya aman. Ia melepas sisa pakaian pelindungnya, mandi air panas dengan sabun antiseptik lamanya selama 45 menit, lalu duduk di sofa empuknya yang dilapisi kain anti-noda-dan-kuman. Ia merasa lelah luar biasa, tapi puas. Misinya berhasil. Dunia luar yang kotor telah ditaklukkan sekali lagi.
+
+Namun, ada yang aneh. Beberapa hari terakhir, meskipun ia tidak pernah keluar rumah sebelum hari ini, kulitnya terasa gatal. Ada ruam-ruam kecil di lengannya. Dan ia merasa sedikit sesak napas, sesuatu yang sangat jarang terjadi di dalam benteng udaranya yang sempurna. Mungkin hanya stres karena harus keluar, pikirnya. Atau mungkin... mungkin ada satu kuman super yang berhasil lolos dari pertahanannya? Paranoia mulai merayap kembali.
+
+## Epilog: Ironi Higienis Tingkat Absurd
+
+Keesokan paginya, Barnaby terbangun dengan kondisi lebih buruk. Ruamnya menyebar, dan napasnya semakin berat. Dalam kepanikan, ia memutuskan melakukan sesuatu yang belum pernah ia lakukan: memeriksa log sistem filtrasi udaranya. Biasanya sistem itu berjalan otomatis tanpa cela.
+
+Dan di sanalah ia menemukannya. Sebuah anomali. Sebuah catatan error kecil yang tersembunyi di antara ribuan baris data operasional. Filter ketujuh—jaring laba-laba sintetis super canggih itu—mengalami malfungsi kecil dua minggu lalu. Alih-alih menangkap debu sub-mikron, ia malah secara tidak sengaja mulai *membudidayakan* spora jamur jenis baru yang sangat langka dan, ironisnya, hanya bisa tumbuh subur dalam kondisi udara ultra-steril yang minim kompetitor mikroba lain. Spora inilah yang menyebabkan reaksi alergi parah pada Barnaby.
+
+Benteng sterilnya. Surga kebersihannya. Tempat teraman di alam semesta menurut persepsinya. Ternyata adalah sumber masalahnya selama ini. Udara yang ia hirup dengan penuh keyakinan adalah udara paling murni sedunia, justru perlahan meracuninya.
+
+Barnaby terduduk lemas di lantai apartemennya yang berkilauan. Di luar jendela, dunia yang ia anggap kotor dan menjijikkan tampak berjalan seperti biasa. Orang-orang berlalu lalang, mungkin membawa triliunan kuman di tubuh mereka, tapi mereka terlihat... sehat. Mungkin sedikit kotoran, sedikit paparan terhadap dunia luar yang "tidak sempurna", justru adalah hal yang membuatnya tetap waras dan sistem imunnya terlatih.
+
+Sebuah pikiran absurd melintas: mungkin terapi terbaik untuknya bukanlah lebih banyak sabun antiseptik atau filter udara yang lebih canggih. Mungkin terapi terbaik adalah membuka jendela lebar-lebar dan menghirup udara kota yang (relatif) kotor itu. Atau mungkin, hanya mungkin, dia perlu sesekali makan jajanan pinggir jalan. Ide itu begitu mengerikan sekaligus... membebaskan. Plot twist terbesar dalam hidupnya bukanlah konspirasi kuman global, melainkan ironi higienis di apartemennya sendiri.
+
+---
+**Illustration:** "A man in a comically oversized, slightly deflated hazmat suit sitting dejectedly on the hyper-sterile, gleaming floor of a futuristic apartment, looking utterly defeated. Outside the pristine window, a vibrant, slightly chaotic city scene unfolds under a sunny sky. Tiny, colorful, cartoonish mold spores are subtly depicted swirling out of a complex air filtration unit mounted on the wall behind him."

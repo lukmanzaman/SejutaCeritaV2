@@ -1,0 +1,42 @@
+# Operasi Tepung Berkilau Sang Maestro Amatir
+
+## Di Mana Kegagalan Bertemu Ambisi (dan Tepung)
+
+Di sudut kota yang lebih terkenal karena jumlah lubang di jalannya ketimbang prestasi warganya, hiduplah seorang pria bernama Jarwo. Jarwo bukanlah orang jahat, hanya saja ia memiliki kombinasi sifat yang agak berbahaya: ambisi setinggi menara pemancar sinyal dan kompetensi serendah genangan air setelah hujan reda. Profesinya? "Pengrajin Logam Mulia Alternatif", sebuah istilah muluk yang ia ciptakan sendiri untuk menutupi fakta bahwa ia membuat perhiasan imitasi murahan di garasi sempit di belakang rumah ibunya.
+
+Impian Jarwo adalah menciptakan mahakarya emas sepuhan yang akan membuatnya kaya raya, atau setidaknya cukup kaya untuk membeli mesin pembuat kopi yang tidak perlu dipukul dulu agar mau menyala. Masalahnya, bahan sepuh emas itu mahal, dan pelanggan Jarwo biasanya adalah orang-orang yang menawar harga gantungan kunci berbentuk nanas seolah sedang membeli pulau pribadi.
+
+Suatu Selasa pagi yang cerah dan penuh potensi kekecewaan, sebuah amplop misterius terselip di bawah pot kaktus tetangga Jarwo yang terkenal galak (baik kaktusnya maupun tetangganya). Isinya singkat: "Butuh 5 kilogram perhiasan sepuh emas. Kualitas tertinggi. Detail menyusul. Bayaran besar." Tanpa tanda tangan, hanya cap bibir samar berwarna ungu lavender. Jarwo, yang otaknya langsung membayangkan tumpukan uang (dan mesin kopi baru), segera berkata "ya" pada pot kaktus itu.
+
+## Sebuah Kekeliruan Fatal Bernama Gloria Supernova
+
+Panik melanda Jarwo seperti diskon tengah malam di toko elektronik. Lima kilogram! Itu jumlah yang masif. Dan tentu saja, botol cairan sepuh emasnya hanya tersisa beberapa tetes menyedihkan di dasar. Dalam keputusasaan, matanya tertuju pada sebuah karung goni berlabel mencolok di sudut garasi, peninggalan ibunya, seorang pensiunan juara bertahan Lomba Kue Tahunan Tingkat Kecamatan selama tujuh tahun berturut-turut. Label itu bertuliskan: "TEPUNG TERIGU *GLORIA SUPERNOVA* - Kualitas Intergalaksi. Jangan disentuh kecuali dalam kondisi darurat pembuatan kue level Omega."
+
+Otak Jarwo, yang bekerja dengan logika seorang hamster yang baru saja minum tiga cangkir espresso, berpikir: *Supernova... Emas... Sama-sama berkilau, kan? Mungkin ini semacam tepung emas rahasia? Ibu selalu menyembunyikan resep terbaiknya.* Tanpa pikir panjang, ia mencampur tepung super premium itu dengan sedikit air, menciptakan adonan pucat yang tampak sama sekali tidak seperti emas. "Ah, mungkin perlu waktu untuk mengoksidasi," gumamnya penuh keyakinan palsu, lalu mulai mencelupkan ratusan cincin plastik, gelang manik-manik, dan bros berbentuk capung ke dalam larutan tepung tersebut.
+
+Sementara itu, di bagian lain kota, seorang pria paruh baya bernama Pak Herman, ketua panitia Lomba Kue Tahunan yang baru saja dilengserkan secara tidak hormat karena insiden "kue sus meledak", sedang menyusun rencana balas dendam. Dialah si pengirim pesan misterius. Rencananya brilian sekaligus bodoh: memesan perhiasan emas palsu (yang tanpa sepengetahuannya kini berlapis tepung) untuk dibagikan sebagai "jimat keberuntungan" kepada para pesaingnya. Tujuannya? Tepung *Gloria Supernova* yang legendaris itu, jika digunakan oleh amatir, terkenal akan merusak adonan apa pun, membuatnya bantat, terlalu mengembang, atau bahkan, dalam beberapa kasus, secara spontan berubah menjadi substansi mirip lem kayu. Pak Herman terkekeh licik, membayangkan kekacauan di hari perlombaan.
+
+## Indikasi Awal Sebuah Bencana Kuliner-Perhiasan
+
+Beberapa hari kemudian, keanehan mulai terjadi. Seorang pelanggan Jarwo mengeluh bahwa liontin "emas"-nya yang baru dibeli tiba-tiba ditumbuhi bintik-bintik hijau samar dan mengeluarkan aroma seperti roti yang baru diangkat dari oven. Jarwo menepisnya sebagai "efek patina eksotis". Di pasar, seekor anjing liar terlihat asyik menjilati gelang "emas" seorang wanita hingga bersih mengkilap (dan meninggalkan sedikit air liur). Ibu Jarwo juga mulai curiga ketika mendapati karung *Gloria Supernova*-nya terasa lebih ringan dan ada jejak kaki ukuran 42 di sekitarnya. "Jarwo," katanya tajam suatu malam, "Kamu tidak menggunakan tepung Ibu untuk proyek 'logam mulia alternatif'-mu lagi, kan? Ingat insiden patung perunggu rasa pandan tahun lalu?" Jarwo hanya tersenyum kaku dan cepat-cepat mengganti topik pembicaraan ke pola cuaca yang tidak menentu.
+
+Catatan dari si pemesan misterius terus berdatangan, diselipkan di tempat-tempat aneh: di dalam kaleng kerupuk bekas, diikatkan pada antena radio mobil tetangga, bahkan sekali waktu dilipat rapi di dalam gulungan tisu toilet umum. Isinya semakin mendesak: "Pastikan kilaunya tahan lama! Jangan sampai terlihat seperti... adonan!" Pak Herman mulai cemas karena beberapa calon korban sabotase melaporkan jimat mereka terasa agak lengket saat cuaca lembap.
+
+Ternyata, tepung *Gloria Supernova* memiliki sifat kimiawi yang tidak terduga ketika bertemu dengan plastik murahan dan lem super yang digunakan Jarwo. Alih-alih hanya melapisi, ia bereaksi, menciptakan lapisan tipis yang memang berkilauan aneh seperti logam murah di bawah lampu neon, tetapi juga mengeluarkan aroma vanila yang samar dan, yang paling aneh, membuat pemakainya secara kompulsif ingin merapikan barang-barang dan berbicara dengan aksen Prancis yang buruk.
+
+## Klimaks Penuh Gula dan Kepanikan
+
+Hari Lomba Kue Tahunan tiba. Udara dipenuhi aroma manis gula, mentega, dan kepanikan kompetitif. Para peserta, yang dengan bangga mengenakan atau membawa "jimat emas" pemberian Pak Herman, mulai menunjukkan hasil yang spektakuler... spektakuler aneh. Kue bolu Bu Ratna mengembang hingga menyentuh langit-langit tenda sebelum kempes dengan suara desisan menyedihkan. Tart buah Pak Budi memiliki tekstur kenyal seperti ban dalam sepeda. Brownies Mbak Susi, entah bagaimana, mulai memancarkan cahaya hijau redup.
+
+Pak Herman, yang mengawasi dari kejauhan, mengernyit. Ini bukan sabotase yang dia bayangkan. Ini lebih mirip eksperimen sains gila yang lepas kendali. Kekacauan memuncak ketika kue lapis legit Nyonya Wati tiba-tiba mulai bergetar hebat dan meluncur sendiri dari meja, meninggalkan jejak lengket beraroma vanila.
+
+Di tengah keributan, Ibu Jarwo, yang hadir sebagai tamu kehormatan (dan untuk memastikan tidak ada yang mencoba menyaingi rekor tujuh tahunnya), memperhatikan kilauan aneh pada anting-anting salah satu juri. Kilauan yang sama persis dengan gagang panci tua yang pernah coba "disepuh emas" oleh Jarwo menggunakan *Gloria Supernova* beberapa bulan lalu (panci itu kemudian harus dibuang karena terus-menerus menarik semut). Dengan intuisi seorang ibu dan juara bertahan, dia menyatukan potongan-potongan teka-teki: tepung hilang, perhiasan aneh, sabotase kue, Jarwo!
+
+## Akibat yang Agak Lengket
+
+Singkat cerita, rencana Pak Herman terbongkar, begitu pula dengan "inovasi" Jarwo. Pak Herman dilarang mendekati acara kuliner apa pun dalam radius 50 kilometer seumur hidupnya. Jarwo, secara mengejutkan, tidak dipenjara. Ternyata, seorang eksekutif perusahaan sereal sarapan yang kebetulan menjadi juri tamu sangat terkesan dengan "lapisan berkilau beraroma vanila" tersebut. Jarwo ditawari kontrak untuk mengembangkan lini produk baru: "Sereal Bentuk Perhiasan: Berkilau di Mulut, Bukan di Jari Anda!"
+
+Ibu Jarwo, tentu saja, memenangkan hadiah hiburan khusus "atas ketabahannya memiliki putra seperti Jarwo". Lomba Kue Tahunan tahun itu dikenang sebagai "Insiden Kue Berkilau", dan resep yang menggunakan tepung *Gloria Supernova* kini dilengkapi peringatan: "Dapat menyebabkan kilauan tak terduga, aroma vanila, dan/atau keinginan mendadak untuk membeli mesin kopi baru." Jarwo akhirnya mendapatkan mesin kopi barunya, meskipun ia harus berjanji pada ibunya untuk tidak pernah lagi mendekati tepung terigu tanpa pengawasan orang dewasa. Atau setidaknya, pengawasan kucing mereka, Si Meong, yang entah bagaimana selalu tahu jika Jarwo merencanakan sesuatu yang bodoh.
+
+---
+**Illustration:** "A panicked man in a messy garage, frantically dipping cheap plastic rings into a bowl of pale, doughy mixture labeled 'Gloria Supernova Flour - Intergalactic Quality'. In the background, a stern-looking cat wearing a tiny chef's hat peers suspiciously from behind a sack of the same flour. The scene is lit by a single flickering bulb, casting long, absurd shadows."

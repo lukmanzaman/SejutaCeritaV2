@@ -1,0 +1,38 @@
+# Manifesto Cicak Mengenai Fase Kelistrikan
+
+## Babak Satu Dimana Seorang Akademisi Menemukan Sesuatu yang Seharusnya Tidak Dia Cari
+
+Dr. Arifin Purbakala adalah tipe pria yang akan menghabiskan tiga minggu berturut-turut untuk memperdebatkan penempatan koma dalam naskah Linear B yang separuh terbakar, tetapi akan kebingungan total jika diminta mengganti bola lampu. Spesialisasinya adalah linguistik komparatif pra-klasik, sebuah bidang yang terkenal karena kekurangan dana penelitian dan kelebihan debu buku. Laboratorium—atau lebih tepatnya, kantornya yang penuh sesak dan beraroma kertas tua—dipenuhi peralatan perekam audio canggih yang ia gunakan untuk menganalisis pola vokal pada pecahan tembikar berusia ribuan tahun.
+
+Suatu Selasa pagi yang lembap, ketika mencoba mengisolasi frekuensi sub-harmonik dari apa yang ia yakini sebagai lagu pengantar tidur bangsa Het, peralatannya menangkap anomali. Bukan suara kuno, melainkan serangkaian klik dan decit berirama tinggi yang aneh, terkonsentrasi di sekitar satu titik di dinding: stop kontak listrik model "Jaya Abadi Tipe 3B", sebuah artefak plastik krem peninggalan dekade lalu yang dayanya kadang sedikit berkedip.
+
+Arifin, yang menganggap gangguan teknis sebagai serangan pribadi terhadap integritas akademisnya, awalnya mengumpat pada kualitas instalasi listrik di gedung fakultas. Ia mencoba berbagai filter, pelindung lonjakan arus, bahkan memukul-mukul sisi komputernya (metode diagnostik yang diakui secara universal), tetapi suara aneh itu tetap ada. Malah, setelah beberapa jam analisis menggunakan algoritma pemecah kode yang ia rancang untuk bahasa Ugarit, pola-pola mulai muncul. Pola yang kompleks, terstruktur, dan—ini yang paling mengganggu—tampak memiliki semacam sintaksis.
+
+"Ini tidak mungkin," gumam Arifin pada tumpukan jurnal arkeologi di mejanya. "Interferensi elektromagnetik tidak menyusun dirinya menjadi klausa dependen." Namun, data di layar monitornya berkata lain. Ada pengulangan, variasi tema, bahkan sesuatu yang mirip argumen dan kontra-argumen. Itu adalah bahasa. Dan sumbernya, ia sadari dengan rasa ngeri yang bercampur geli, berasal dari balik stop kontak listrik yang jelek itu.
+
+## Babak Dua Tentang Politik Lokal Fauna Dinding
+
+Selama beberapa minggu berikutnya, Dr. Arifin Purbakala nyaris tidak tidur. Ia mengabaikan email dari dekan, panggilan telepon dari ibunya, dan fakta bahwa persediaan biskuit jahenya menipis secara drastis. Fokusnya hanya satu: menerjemahkan "Bahasa Stop Kontak". Dengan bantuan perangkat lunak analisis spektral dan dosis kafein yang tidak sehat, ia mulai memetakan fonem—atau lebih tepatnya, *klik-o-nem* dan *decit-o-nem*—dari komunikasi misterius tersebut.
+
+Hasilnya sungguh di luar dugaan. Komunikasi itu ternyata berasal dari populasi cicak (Hemidactylus frenatus, menurut buku biologi pinjaman yang sekarang tergeletak ternoda kopi) yang menghuni celah dinding di sekitar stop kontak Tipe 3B. Dan mereka tidak sedang membahas serangga atau cara menghindari sapu. Tidak, percakapan mereka jauh lebih... teknis.
+
+Arifin berhasil menerjemahkan beberapa frasa kunci: "fluktuasi termal optimal", "toleransi tegangan fase-netral", "protokol inkubasi generasi mendatang", dan yang paling sering muncul, "isu kedipan Tipe 3B". Ternyata, stop kontak yang sedikit rusak itu bukan sekadar sumber listrik bagi lampu meja Arifin; itu adalah pusat peradaban mikro, inkubator komunal, dan subjek perdebatan politik yang sengit di kalangan komunitas cicak lokal.
+
+Ada Faksi Status Quo, dipimpin oleh seekor cicak tua bermata juling bernama Klik-Klik Panjang (nama terjemahan sementara oleh Arifin), yang berpendapat bahwa kedipan tidak stabil pada Tipe 3B justru memberikan siklus pemanasan unik yang ideal untuk pengeraman telur. Lalu ada Faksi Progresif, yang dipimpin oleh Decit Tajam Ekor Putus, yang mengadvokasi "perbaikan" soket tersebut—yang dalam bahasa cicak berarti menggerogoti isolasi kabel tertentu untuk menciptakan aliran panas yang lebih konstan, sebuah manuver yang kemungkinan besar akan mengakibatkan hubungan pendek dan kebakaran kecil. Dan terakhir, kelompok minoritas radikal, Kaum Migran Lembap, yang menyerukan eksodus massal ke stop kontak di kamar mandi, yang menawarkan kelembapan lebih tinggi tetapi stabilitas voltase yang meragukan.
+
+Arifin mendapati dirinya terjebak dalam drama politik reptil. Transkripnya penuh dengan notasi seperti: "Klik-Klik Panjang menegaskan preseden historis siklus termal Tipe 3B (lihat rekaman 7B, menit 14:32). Decit Tajam menyela dengan argumen efisiensi energi (argumen lemah, kemungkinan besar didorong oleh ambisi pribadi)."
+
+## Babak Tiga Dimana Kedipan Menjadi Segalanya
+
+Puncak krisis terjadi pada suatu Kamis malam. Peralatan Arifin menangkap lonjakan aktivitas komunikasi yang belum pernah terjadi sebelumnya. Debat memanas. Retorika semakin tajam. Istilah seperti "sabotase termal" dan "kudeta arus pendek" mulai terdengar. Faksi Progresif tampaknya siap melakukan tindakan drastis terhadap stop kontak Tipe 3B.
+
+Arifin panik. Bukan hanya karena potensi kebakaran di kantornya yang penuh kertas, tetapi juga karena ia mulai merasa terikat secara emosional pada nasib telur-telur cicak yang tak terlihat itu. Ia merasa memiliki tanggung jawab. Setelah bertahun-tahun mempelajari peradaban mati, ia kini menjadi saksi—dan mungkin satu-satunya harapan—bagi peradaban hidup yang sangat kecil dan sangat aneh.
+
+Dalam keputusasaan, Arifin melakukan satu-satunya hal yang terpikir oleh seorang linguis dalam situasi seperti ini: ia mencoba berkomunikasi balik. Menggunakan synthesizer suara dan program pemodelan akustik yang rumit, ia merekayasa serangkaian klik dan decit berdasarkan tata bahasa cicak yang telah ia petakan. Pesannya sederhana, sebuah permohonan perdamaian antar-spesies yang diterjemahkan kira-kira menjadi: "Hentikan! Pertimbangkan Protokol Induk Telur Generasi 9! Kedipan adalah fitur, bukan bug!"
+
+Selama beberapa saat yang menegangkan, keheningan total menyelimuti dinding. Lalu, perlahan, komunikasi kembali dimulai, tetapi nadanya berubah. Ada kebingungan, keterkejutan, dan akhirnya, sesuatu yang terdengar seperti... pertimbangan. Rupanya, intervensi dari "Entitas Luar Dinding Yang Mengeluarkan Suara Aneh" cukup untuk menghentikan rencana Faksi Progresif. Krisis berhasil dihindari.
+
+Dr. Arifin Purbakala bersandar di kursinya, kelelahan tetapi lega. Ia baru saja menengahi sengketa politik cicak menggunakan prinsip linguistik Het. Mungkin ini saatnya mempertimbangkan perubahan karir. Atau setidaknya, mengganti stop kontak Tipe 3B itu dengan model yang lebih stabil, demi perdamaian antarbangsa (dinding). Tapi kemudian ia berpikir lagi. Tidak, kedipan itu penting. Itu adalah bagian dari sejarah mereka. Siapa dia untuk ikut campur dalam takdir evolusi cicak? Ia memutuskan untuk membiarkannya. Setidaknya sampai dana penelitian berikutnya cair. Mungkin ia bisa mengajukan proposal tentang "Stabilitas Stop Kontak sebagai Faktor Sosio-Politik dalam Komunitas Reptil Urban". Kedengarannya cukup akademis.
+
+---
+**Illustration:** "A bewildered academic, Dr. Arifin Purbakala, wearing thick glasses and surrounded by dusty books and complex audio equipment, nervously holding a modified microphone towards a flickering, old-fashioned electrical socket (Jaya Abadi Type 3B) on the wall. Tiny geckos are visible peeking from behind the socket plate, seemingly engaged in intense debate, with tiny speech bubbles containing complex electrical diagrams and political slogans like 'Vote Flicker!' and 'Stable Voltage Now!'."

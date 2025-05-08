@@ -1,0 +1,44 @@
+# Kepala Mengkilap Perjalanan Menuju Kepastian
+
+## Di Mana Rambut Jarang dan Harapan Tipis
+
+Barnaby Buttonsworth memiliki masalah. Masalahnya, secara spesifik, terletak di area yang dulunya merupakan garis rambutnya yang gagah, namun kini lebih menyerupai pantai yang ditinggalkan saat air surut, memperlihatkan hamparan kulit kepala yang luas dan semakin meluas setiap harinya. Bagi Barnaby, ini bukan sekadar masalah estetika; ini adalah pengkhianatan eksistensial oleh folikel-folikelnya sendiri. Ia telah mencoba segalanya: tonik berbau aneh yang membuat bantalnya lengket, topi yang membuatnya tampak seperti mata-mata era Perang Dingin yang menyamar dengan buruk, bahkan meditasi menghadap utara (atas saran seorang guru yoga yang sangat fleksibel dan berambut lebat). Hasilnya? Nihil, kecuali koleksi topi yang mengkhawatirkan dan leher yang sedikit kaku.
+
+Harapan datang dalam bentuk brosur mengkilap yang terselip di antara tagihan listrik dan katalog pupuk kompos. Brosur itu menggembar-gemborkan solusi akhir, puncak teknologi trikologi: "Follicle Fortress 5000™ – Karena Kebotakan Adalah Pilihan (Yang Buruk)". Produk ini tidak datang dalam botol atau tabung. Oh, tidak. Itu terlalu *konvensional*. Follicle Fortress 5000™ datang terintegrasi dalam sebuah koper. Bukan sembarang koper, tapi sebuah bongkahan logam krom mengkilap seukuran lemari es mini, dilengkapi dengan kenop, tombol, layar LCD kecil yang menampilkan grafik membingungkan, dan, yang paling penting, sebuah lubang berbentuk kepala di salah satu sisinya.
+
+"Revolusioner!" seru brosur itu. "Menggunakan Teknologi Quantum Entanglement Ionized Plasma (QEIP™) untuk meremajakan folikel dorman pada tingkat sub-atomik! Cukup masukkan kepala Anda selama 15 menit sehari!" Brosur itu juga menampilkan testimoni dari "Bapak S., Jakarta" yang mengklaim rambutnya tumbuh lebat seperti hutan hujan tropis setelah tiga minggu, lengkap dengan foto *sebelum* yang menampilkan kepala plontos dan foto *sesudah* yang menampilkan pria berbeda dengan rambut palsu yang jelas. Barnaby, dalam keputusasaannya, mengabaikan tanda bahaya yang berkedip-kedip di benaknya seperti lampu disko murahan. Ia memesannya.
+
+## Koper yang Lebih Merepotkan Daripada Membantu
+
+Kedatangan Follicle Fortress 5000™ merupakan peristiwa tersendiri. Dua petugas pengiriman yang terengah-engah dan tampak trauma berhasil menyeret koper raksasa itu ke apartemen Barnaby di lantai tiga (lift gedung, secara kebetulan kosmik yang nyaman, sedang rusak). Koper itu mendominasi ruang tamunya, memantulkan cahaya dengan cara yang membuat silau dan mengeluarkan dengungan frekuensi rendah yang konstan, membuat kucing tetangga melolong tanpa henti.
+
+Penggunaan pertama adalah sebuah cobaan. Instruksi manualnya setebal novel perang dan damai, ditulis dalam jargon teknis yang tampaknya sengaja dirancang untuk membingungkan. "Pastikan Polaritas Sub-Dermal selaras dengan Matriks Bio-Harmonik sebelum mengaktifkan Siklus Regenerasi Primer," baca salah satu langkah. Barnaby, yang kesulitan merakit rak buku sederhana, memutuskan untuk mengabaikan sebagian besar instruksi dan langsung ke bagian "masukkan kepala Anda".
+
+Mendorong kepalanya ke dalam lubang berlapis beludru terasa aneh dan sedikit memalukan. Bagian dalamnya gelap dan berbau seperti ozon dan sesuatu yang samar-samar mirip vanila basi. Ketika ia menekan tombol bertanda "AKTIFKAN", serangkaian bunyi klik, desisan, dan getaran lembut dimulai. Lampu-lampu kecil berkedip di dalam kegelapan. Selama lima belas menit, Barnaby duduk di sana, kepalanya terperangkap dalam mesin misterius, merenungkan pilihan hidupnya dan bertanya-tanya apakah QEIP™ benar-benar ada atau hanya akronim yang terdengar keren yang dibuat oleh tim pemasaran.
+
+Hasilnya setelah seminggu? Tidak ada rambut baru. Namun, ada efek samping yang aneh. Barnaby menemukan bahwa kepalanya menarik benda-benda logam kecil seperti klip kertas dan koin. Ia juga mengembangkan muatan statis yang signifikan, menyebabkan rambutnya yang tersisa berdiri tegak seperti landak yang terkejut setiap kali ia menyentuh gagang pintu logam. Dan dengungan itu? Semakin keras.
+
+## Perjalanan Menuju Konferensi dan Konspirasi (yang Tidak Ada)
+
+Sebuah konferensi tahunan bertajuk "Harapan di Kepala Anda: Masa Depan Pertumbuhan Rambut" akan diadakan di kota tetangga. Melihat ini sebagai kesempatan untuk memamerkan (atau setidaknya, mencari pembenaran atas) investasinya yang mahal, Barnaby memutuskan untuk membawa Follicle Fortress 5000™ bersamanya. Mengangkut koper itu ke stasiun kereta adalah mimpi buruk logistik yang melibatkan troli barang, beberapa petugas stasiun yang enggan, dan banyak tatapan aneh dari penumpang lain.
+
+Di dalam kereta, koper itu memakan seluruh ruang bagasi dan sebagian kursi di sebelahnya. Barnaby mencoba mengabaikan penumpang yang melirik curiga pada bongkahan logam berdengung itu. Seorang pria berkumis tebal terus menatap koper itu dengan intensitas yang membuat Barnaby gelisah. *Mungkinkah dia mata-mata industri?* pikir Barnaby. *Mencoba mencuri rahasia QEIP™?* Kenyataannya, pria itu hanyalah seorang kolektor perangko yang terpesona oleh pantulan unik dari lampu kereta pada permukaan krom koper.
+
+Di hotel konferensi, masalah berlanjut. Koper itu tidak muat di pintu kamar hotel standar. Setelah negosiasi panjang (dan sedikit suap dalam bentuk voucher makan siang hotel), Barnaby berhasil mendapatkan kamar suite yang biasanya disediakan untuk delegasi penting, yang memiliki pintu ganda. Pria berkumis dari kereta ternyata juga menginap di hotel yang sama, dan tatapannya yang terus-menerus semakin meyakinkan Barnaby akan adanya konspirasi.
+
+Malam sebelum konferensi, frustrasi karena kurangnya pertumbuhan rambut dan paranoia yang meningkat, Barnaby memutuskan untuk mencoba siklus perawatan "Intensif" yang disebutkan dalam manual (di halaman 347, catatan kaki kecil). Dalam pencahayaan kamar hotel yang redup, jarinya terpeleset. Alih-alih menekan tombol "Intensif", ia secara tidak sengaja menekan tombol kecil yang tidak mencolok di sebelahnya, bertanda "POLES".
+
+## Klimaks yang Mengkilap
+
+Tidak ada desisan atau getaran lembut kali ini. Sebaliknya, koper itu mengeluarkan suara *wuuush* bernada tinggi, dan seberkas cahaya putih menyilaukan keluar dari lubang kepala, menerangi seluruh ruangan seperti mercusuar. Cahaya itu mengenai kepala Barnaby (yang masih berada di dekat lubang), lalu memantul ke cermin, meja, gagang pintu, bahkan ke koridor tempat pria berkumis kebetulan lewat.
+
+Ketika cahaya mereda dan dengungan berhenti total, Barnaby menatap cermin dengan ngeri dan takjub. Kepalanya... berkilau. Bukan hanya bersih, tapi *mengkilap* seperti bola biliar yang baru dipoles. Setiap permukaan di ruangan yang terkena sinar itu juga memantulkan cahaya dengan intensitas yang membutakan. Pria berkumis di koridor berdiri membeku, kumisnya kini bersinar cemerlang, matanya menyipit karena silau pantulan dari kepalanya sendiri di gagang pintu yang baru dipoles.
+
+Barnaby akhirnya mengerti. Follicle Fortress 5000™ bukanlah mesin penumbuh rambut. Entah karena kesalahan desain, terjemahan manual yang buruk, atau tipuan pemasaran yang berani, fungsi utamanya adalah sebagai pemoles industri berkekuatan super. Teknologi QEIP™ mungkin hanyalah akronim untuk "Quite Effective Intense Polisher" (Pemoles Intens Cukup Efektif). Rambut? Itu mungkin hanya bonus plasebo yang diharapkan.
+
+Konferensi keesokan harinya menjadi antiklimaks. Barnaby hadir dengan kepala yang begitu mengkilap hingga orang-orang perlu memakai kacamata hitam untuk berbicara dengannya. Ia tidak mempresentasikan apa pun tentang QEIP™, tetapi ia mendapat beberapa tawaran menarik dari perusahaan pembersih industri dan museum yang ingin memoles artefak perunggu mereka.
+
+Barnaby tidak pernah mendapatkan kembali rambutnya. Namun, ia menemukan panggilan baru. Dengan Follicle Fortress 5000™ (yang kini ia sebut "The Gleaminator"), ia memulai bisnis pemolesan khusus, melayani klien-klien eksentrik yang menginginkan gagang pintu, patung taman, atau bahkan hewan peliharaan mereka (setelah menandatangani surat pernyataan yang sangat panjang) dipoles hingga mencapai tingkat kilau yang absurd. Kepalanya tetap botak, tetapi setidaknya, itu adalah kepala botak paling mengkilap di kota. Dan pria berkumis? Ia menjadi pelanggan tetap pertama Barnaby, bersikeras agar kumisnya dipoles setiap minggu.
+
+---
+**Illustration:** "A man with a ridiculously shiny bald head struggling to push an oversized, chrome suitcase labelled 'Follicle Fortress 5000' through a narrow doorway, while a cat with suspiciously glossy fur watches from a windowsill, and random small metal objects like paperclips are stuck to the man's head due to static electricity. The style should be cartoonish and absurd."

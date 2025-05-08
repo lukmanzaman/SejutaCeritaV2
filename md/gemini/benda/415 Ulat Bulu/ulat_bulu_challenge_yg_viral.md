@@ -1,0 +1,38 @@
+# Fenomena Gatal Massal Para Penggeliat
+
+## Wabah Goyang Ulat yang Tak Terduga
+
+Semua bermula pada hari Selasa yang biasa-biasa saja, jika definisi 'biasa-biasa saja' bisa mencakup fenomena di mana separuh penduduk kota tiba-tiba merasa terdorong secara kolektif untuk meniru gerakan peristaltik makhluk kecil berbulu yang umumnya dihindari orang karena potensi iritasi kulit. #GoyangUlatChallenge, demikian tagar yang entah bagaimana merayap ke puncak *trending topic*, mendahului isu-isu penting seperti skandal korupsi terbaru atau harga cabai yang kembali melambung tanpa izin.
+
+Challenge ini, dalam kesederhanaannya yang membingungkan, meminta partisipan merekam diri mereka menggeliat, meliuk, dan beringsut di lantai (atau permukaan datar lainnya yang tersedia) sepersis mungkin dengan seekor ulat bulu. Tujuannya? Tidak jelas. Mungkin sekadar mengisi kekosongan eksistensial di antara waktu makan siang dan jam pulang kantor, atau barangkali sebagai bentuk protes pasif terhadap gravitasi. Apapun alasannya, internet menyukainya. Video-video orang dewasa terhormat, remaja tanggung yang sedang mencari jati diri, bahkan beberapa balita yang tampak bingung namun kooperatif, membanjiri linimasa, semuanya bergoyang dengan semangat yang hanya bisa ditandingi oleh ulat bulu yang sedang dikejar predator alami atau terlambat menghadiri rapat penting komunitas ulat.
+
+## Gatal Misterius dan Teori Konspirasi Berbulu
+
+Keanehan baru dimulai ketika laporan-laporan tentang efek samping yang tidak menyenangkan mulai bermunculan. Para 'penggeliat' ini, beberapa jam setelah penampilan memukau mereka diabadikan dalam format digital, mulai mengeluhkan rasa gatal yang hebat. Bukan gatal biasa yang bisa diatasi dengan garukan sambil lalu, tapi jenis gatal yang mendalam, meresap, seolah-olah ribuan bulu tak kasatmata menusuk kulit mereka dari dalam.
+
+Panik, seperti biasanya, menyebar lebih cepat daripada logika. Media sosial, platform yang sama yang melahirkan challenge ini, kini dipenuhi teori-teori liar. Ada yang berspekulasi tentang spesies ulat bulu baru yang mampu memproyeksikan rasa gatal melalui sinyal 5G. Yang lain menyalahkan pemerintah, menuduh mereka diam-diam menyemprotkan "serbuk gatal nano" sebagai bagian dari eksperimen pengendalian pikiran berskala besar. Seorang blogger gaya hidup bahkan mengklaim ini adalah manifestasi fisik dari 'karma buruk kolektif' akibat terlalu banyak menonton video kucing lucu.
+
+Di tengah kekacauan ini, berdirilah Dr. Arifin Wibisono, seorang entomologis paruh baya yang menghabiskan sebagian besar hidupnya mempelajari perilaku kawin capung dan kini mendapati dirinya didapuk sebagai pakar nasional dadakan untuk "Sindrom Gatal Pasca-Geliat" (SGPG), istilah medis yang ia ciptakan lima menit sebelumnya saat diwawancarai stasiun TV lokal. Dr. Arifin, dengan kacamatanya yang sedikit melorot dan ekspresi wajah yang permanen bingung, mencoba memberikan penjelasan ilmiah.
+
+"Secara biologis," katanya tergagap di depan kamera, dikelilingi mikrofon yang tampak lebih mengancam daripada spesimen tarantula di laboratoriumnya, "Tidak ada mekanisme yang diketahui di mana gerakan meniru ulat bulu dapat menyebabkan pruritus sistemik. Bulu ulat, atau *setae*, memang mengandung iritan pada beberapa spesies, tapi itu memerlukan kontak fisik langsung. Ini... ini anomali. Mungkin ada hubungannya dengan medan bio-elektrik yang terganggu akibat gerakan menggeliat yang tidak alami?" Para wartawan mencatat dengan penuh semangat, meskipun tidak ada yang benar-benar mengerti apa artinya.
+
+## Sang Pelopor yang Tidak Sengaja
+
+Sementara itu, Joko "Jokz" Purnomo, seorang pemuda berusia 23 tahun yang bekerja paruh waktu sebagai pengisi suara karakter figuran di serial animasi lokal dan secara tidak sengaja memulai #GoyangUlatChallenge, sedang menikmati ketenaran barunya. Video aslinya, yang direkam saat ia sedang bosan menunggu giliran *dubbing* dan kebetulan melihat seekor ulat bulu di pot tanaman studio, kini telah ditonton jutaan kali.
+
+"Gila, *engagement*-nya tinggi banget!" serunya pada teman sekamarnya, sambil menggulir komentar di ponselnya. "Banyak yang bilang gatel sih, tapi *likes*-nya tembus sejuta! Kayaknya gue bakal dapet *endorse* salep anti-gatal nih!" Joko sama sekali tidak menyadari—atau mungkin tidak peduli—bahwa geliat isengnya telah memicu epidemi gatal berskala nasional. Baginya, ini adalah puncak karirnya.
+
+Kepanikan mencapai puncaknya ketika Walikota setempat, dalam sebuah konferensi pers yang disiarkan langsung, mengumumkan pembentukan "Unit Reaksi Cepat Anti-Gatal" (URCAG) dan melarang segala bentuk aktivitas menggeliat di tempat umum "sampai pemberitahuan lebih lanjut". URCAG, yang terdiri dari campuran petugas Satpol PP, beberapa sukarelawan dari klub pecinta reptil, dan seorang DJ pensiunan yang mengaku ahli dalam "frekuensi sonik penangkal gatal", mulai berpatroli di jalan-jalan, mencari siapa saja yang menunjukkan tanda-tanda awal geliatan mencurigakan.
+
+## Resolusi yang Mengecewakan (dan Sedikit Bau)
+
+Penyelidikan Dr. Arifin, yang dibantu oleh tim ilmuwan yang sama bingungnya, akhirnya menemui titik terang, meskipun bukan jenis terang yang heroik atau spektakuler. Setelah mengumpulkan data dari ribuan 'penderita' SGPG, menganalisis video-video challenge, dan melakukan wawancara mendalam (yang seringkali berubah menjadi sesi curhat tentang masalah kehidupan lainnya), mereka menemukan satu benang merah yang aneh.
+
+Hampir semua partisipan challenge awal, termasuk Joko, ternyata baru-baru ini membeli produk lotion anti-nyamuk merek baru bernama "NyamukNyerah Aroma Tropis" yang sedang mengadakan promosi besar-besaran "Beli 1 Gratis 2". Lotion ini, yang diproduksi oleh perusahaan kimia kecil dengan standar kontrol kualitas yang tampaknya lebih bersifat saran daripada aturan, mengandung senyawa eksperimental yang, jika terkena udara dan gesekan (seperti yang terjadi saat menggeliat di lantai), akan melepaskan molekul volatil yang menyebabkan iritasi kulit ringan pada sebagian kecil populasi. Karena challenge ini viral begitu cepat, dan promosi lotionnya sangat gencar, terjadilah korelasi yang tampak seperti kausalitas misterius.
+
+Pengungkapan ini disambut dengan... yah, sedikit antiklimaks. Tidak ada konspirasi pemerintah, tidak ada ulat bulu mutan, tidak ada kutukan digital. Hanya lotion murah dengan efek samping yang aneh. Rasa gatal massal mereda seiring dengan habisnya stok lotion promo. URCAG dibubarkan dalam diam. Dr. Arifin kembali ke capungnya, sedikit kecewa karena tidak menemukan spesies baru atau fenomena bio-elektrik.
+
+Joko "Jokz" Purnomo? Ketenarannya memudar secepat rasa gatal para pengikutnya. Video viral berikutnya adalah tentang orang-orang yang mencoba menyeimbangkan sendok di hidung mereka sambil menyanyikan lagu kebangsaan secara terbalik. Dunia maya, seperti biasa, telah bergerak maju ke tingkat absurditas berikutnya. Dan ulat bulu di pot tanaman studio? Ia mungkin sudah menjadi kepompong, bermimpi tentang masa depan sebagai kupu-kupu, sama sekali tidak menyadari peran singkat namun signifikan yang dimainkannya dalam salah satu episode paling aneh dan paling gatal dalam sejarah internet lokal.
+
+---
+**Illustration:** "A slightly panicked, middle-aged entomologist in a lab coat, Dr. Arifin, nervously presenting a complex scientific chart showing a bizarre correlation between 'wiggle intensity' and 'itchiness levels' to a group of confused journalists holding microphones. The chart itself vaguely resembles a giant, fuzzy caterpillar, and in the background, a TV screen shows blurry footage of people doing the 'Fuzzy Wiggle Challenge' awkwardly on office floors."

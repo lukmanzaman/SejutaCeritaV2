@@ -1,0 +1,115 @@
+# Balada Kuap di Arena Jangkrik Digital
+
+Dimas Ngantukan menemukan sebuah kode curang legendaris yang efeknya jauh lebih aneh—dan mengantuk—daripada yang pernah ia bayangkan. Dalam usahanya menaklukkan turnamen e-sport paling bergengsi di Kota Peninggi Layar, ia tanpa sengaja memicu epidemi kuap massal yang mengancam fondasi realitas digital dan kewarasan para komentator. Pertarungan sengit melawan rival abadinya dan ketergantungannya pada kopi super kuat menjadi kunci nasibnya, dan mungkin, nasib semua orang yang tiba-tiba merasa ingin tidur siang di tengah pertandingan krusial.
+
+## ## Kota Peninggi Layar dan Secangkir Ambisi Pagi Hari
+
+Kota Peninggi Layar bukanlah kota biasa. Arsitekturnya didominasi oleh gedung-gedung pencakar langit yang fasadnya adalah layar LED raksasa, terus-menerus menampilkan iklan pixelated, skor pertandingan game terbaru, atau sekadar animasi screensaver rumit yang berubah setiap jam. Lampu jalan di sini tidak memancarkan cahaya biasa, melainkan pola-pola geometris berwarna-warni yang mengingatkan pada game arkade klasik. Bahkan aroma kota ini unik: perpaduan antara ozon dari peralatan elektronik yang bekerja keras, bau manis dari minuman energi berkarbonasi, dan aroma gurih Keripik Keyboard Rasa Keju Pedas, camilan lokal favorit. Di kota inilah status sosial diukur bukan dari kekayaan atau jabatan, melainkan dari peringkat MMR (Matchmaking Rating) di game-game kompetitif populer.
+
+Di salah satu apartemen berbentuk kubus Rubik yang belum terpecahkan, tinggallah Dimas Ngantukan. Dimas adalah seorang pemuda dengan bakat alami dalam bermain game, terutama game favoritnya, "Arena Adu Jangkrik Digital"—sebuah MOBA (Multiplayer Online Battle Arena) yang kompleks di mana pemain mengendalikan jangkrik-jangkrik hasil rekayasa genetika dengan kemampuan super. Masalahnya, Dimas juga dianugerahi—atau dikutuk—dengan rasa kantuk kronis yang tampaknya tak tersembuhkan. Matanya selalu setengah terpejam, gerakannya sedikit lambat, dan ia sering tertidur di momen-momen paling tidak tepat, seperti saat wawancara kerja atau ketika hendak menyeberang jalan (untungnya, lalu lintas di Kota Peninggi Layar sebagian besar virtual).
+
+Pagi itu, seperti pagi-pagi lainnya, Dimas memulai harinya dengan ritual sakral: menyeduh Kopi Cap Matahari Terbenam di Jam Tiga Pagi. Ini bukan kopi biasa. Biji kopinya konon dipanen dari lereng gunung berapi aktif tepat pada saat matahari seharusnya terbit tapi entah kenapa memilih terbenam lagi, dan diproses menggunakan metode rahasia yang melibatkan sengatan listrik tegangan rendah dan gumaman mantra-mantra efisiensi. Hasilnya adalah minuman hitam pekat dengan aroma seperti karet terbakar dan rasa yang bisa membuat orang yang koma sekalipun langsung terjaga dan mempertanyakan pilihan hidupnya. Dimas menenggak secangkir penuh dalam sekali tegukan, merasakan kafein membakar jalannya melalui sistem sarafnya seperti lava digital. "Ah," desahnya, matanya sedikit lebih terbuka dari biasanya, mungkin sekitar tiga perempat. "Hari ini adalah hari."
+
+Hari ini memang penting. Pengumuman Pendaftaran Grand Pixel Championship, turnamen Arena Adu Jangkrik Digital paling bergengsi dengan hadiah utama berupa pasokan Keripik Keyboard Rasa Keju Pedas seumur hidup dan sebuah kursi gaming yang bisa memijat sambil menyanyikan lagu daerah, baru saja dibuka. Dimas sudah bosan menjadi pemain papan tengah yang dikenal karena sering *disconnect* karena tertidur di depan keyboard. Ia ingin menang. Ia *perlu* menang. Tapi bagaimana caranya mengalahkan pemain seperti Rivalina "Si Kilat Jari" Sengi, rival bebuyutannya yang jari-jarinya bergerak begitu cepat hingga tampak kabur dan yang konon hanya tidur dua jam seminggu berkat diet minuman energi berbahan dasar kunang-kunang terfermentasi?
+
+## ## Penemuan Kode yang Menguap
+
+Frustrasi dengan performa latihannya yang lagi-lagi diwarnai beberapa kali anggukan tak terkendali, Dimas memutuskan untuk melakukan sesuatu yang jarang ia lakukan: membersihkan tumpukan *hardware* lawas di sudut kamarnya. Di antara kabel-kabel kusut dan *motherboard* usang, ia menemukan sebuah *floppy disk* berwarna ungu pudar dengan label tulisan tangan yang nyaris tak terbaca: "Proyek Iseng Al G."
+
+Dimas teringat legenda tentang Profesor Al Gorithmi, seorang pengembang game eksentrik yang pensiun beberapa dekade lalu dan kini hidup menyendiri di sebuah rumah berbentuk *floppy disk* raksasa di pinggiran kota. Profesor Al Gorithmi dikenal karena menyisipkan *easter eggs* dan kode-kode rahasia aneh di dalam game-game buatannya. Rasa penasaran, yang untuk sesaat mengalahkan rasa kantuknya, mendorong Dimas untuk mencoba membaca isi disket itu menggunakan sebuah *external floppy drive* antik yang ia beli di pasar loak digital.
+
+Setelah beberapa kali percobaan dan bunyi *klik-krotok-ngiiiing* yang menyayat hati, sebuah file teks sederhana terbuka di layarnya. Isinya hanya beberapa baris kode yang tampak seperti omong kosong acak, diawali dengan komentar: `// Kode Kuap Kosmik v.0.1beta - Jangan digunakan dekat jam tidur siang nasional.`
+
+"Kode Kuap Kosmik?" gumam Dimas. Nama yang aneh. Mungkin ini semacam lelucon dari Profesor Al Gorithmi. Tanpa pikir panjang, didorong oleh kombinasi kafein Kopi Cap Matahari Terbenam di Jam Tiga Pagi dan keputusasaan laten, Dimas menyalin kode tersebut dan, dalam sebuah tindakan impulsif, menempelkannya ke konsol perintah di *launcher* Arena Adu Jangkrik Digital sebelum memulai pertandingan latihan melawan AI.
+
+Awalnya tidak terjadi apa-apa. Pertandingan berjalan seperti biasa. Jangkrik digital Dimas melompat, menendang, dan mengeluarkan jurus spesialnya. Tapi kemudian, sesuatu yang aneh terjadi. Avatar AI lawannya, seekor Jangkrik Besi Raksasa, tiba-tiba berhenti bergerak. Di atas kepalanya muncul ikon animasi kecil—mulut menganga lebar. Menguap. Lalu ikon itu muncul lagi. Dan lagi. Karakter AI itu kemudian berjalan pelan ke sudut arena, meringkuk, dan ikon 'Zzz' muncul di atasnya. AI itu tertidur di tengah pertandingan.
+
+Dimas ternganga. "Tidak mungkin," bisiknya. Ia mencoba lagi di pertandingan lain, kali ini melawan pemain manusia sungguhan dalam mode kasual. Lawannya, seorang pemain dengan nama panggilan "GamerGarang69," awalnya bermain agresif. Tapi beberapa menit setelah Dimas secara mental 'mengaktifkan' kode itu (ia tidak tahu bagaimana cara kerjanya, ia hanya memikirkannya dengan intens sambil sedikit menguap), GamerGarang69 mulai mengetik di chat:
+`"duh, ngantuk bgt tiba2"`
+`"hoaahhmm..."`
+`"kok mata berat ya?"`
+`"zzzzz..."`
+Lalu, koneksi GamerGarang69 terputus. Dimas menang.
+
+Sebuah senyum licik—yang sedikit terdistorsi oleh tarikan kantuk yang tak pernah hilang sepenuhnya—tersungging di bibir Dimas. Ia mungkin baru saja menemukan senjata rahasianya. Senjata yang paling absurd, tapi mungkin paling efektif.
+
+## ## Eskalasi Epidemi Mengantuk
+
+Dengan Kode Kuap Kosmik di ujung jarinya (atau lebih tepatnya, di dalam pikirannya yang dipenuhi kafein dan kabut kantuk), Dimas mulai menapaki tangga peringkat Arena Adu Jangkrik Digital dengan kecepatan yang mengkhawatirkan. Ia tidak perlu lagi khawatir tentang strategi rumit atau kecepatan reaksi super. Cukup fokus, bayangkan lawannya menguap, dan biarkan kode itu bekerja.
+
+Kemenangan demi kemenangan diraihnya dengan cara yang sama anehnya. Lawan-lawannya akan mulai melambat, gerakan mereka menjadi tidak presisi, komunikasi tim mereka dipenuhi keluhan tentang rasa kantuk yang tiba-tiba menyerang, dan seringkali berakhir dengan satu atau lebih pemain *disconnect* atau karakter mereka hanya berdiri diam di markas, tertidur pulas secara digital.
+
+Awalnya, ini dianggap sebagai anomali. Forum game dipenuhi dengan teori-teori: mungkin ada *bug* server baru, mungkin *patch* terakhir menyebabkan kebocoran memori yang membuat performa menurun drastis, atau mungkin ada virus flu baru yang menyebar di Kota Peninggi Layar yang gejala utamanya adalah rasa kantuk ekstrem saat bermain game. Tak seorang pun mencurigai Dimas, si pemain ngantukan yang tiba-tiba menjadi jago.
+
+Namun, seiring Dimas mendekati puncak peringkat, pola aneh ini menjadi semakin sulit diabaikan. Fenomena "Ngantuk Massal Misterius" (NMM) mulai menjadi berita utama di portal berita e-sport lokal. Ada laporan tentang tim-tim pro yang seluruh anggotanya tertidur serempak saat sesi latihan penting. Ada cerita tentang *streamer* terkenal yang menguap begitu lebar hingga rahangnya terkunci di tengah siaran langsung. Tingkat konsumsi minuman energi di Kota Peninggi Layar meroket, namun tampaknya tidak banyak membantu melawan NMM.
+
+Dimas, tentu saja, menyadari kekacauan yang disebabkannya. Sebagian dirinya merasa bersalah, tetapi bagian lain—bagian yang didorong oleh Kopi Cap Matahari Terbenam di Jam Tiga Pagi dan impian akan pasokan keripik keyboard seumur hidup—merasa ini adalah takdirnya. Ia mendaftar untuk Grand Pixel Championship, merasa lebih percaya diri dari sebelumnya. Ia bahkan mulai bereksperimen dengan kopinya. Apakah meminum dua cangkir sebelum pertandingan akan memperkuat efek kode? Atau justru membuatnya kebal terhadap efek sampingnya sendiri (karena terkadang, setelah menggunakan kode, Dimas merasa *lebih* mengantuk dari biasanya)? Efek interaksi kopi super kuat dengan kode absurd ini adalah misteri yang belum terpecahkan, sebuah potensi bahaya yang Dimas abaikan demi ambisinya.
+
+Di sisi lain kota, di markas tim e-sport "Kilat Cibernetik," Rivalina "Si Kilat Jari" Sengi mengerutkan kening. Ia tidak percaya pada teori virus flu atau *bug* server. Naluri kompetitifnya mengatakan ada sesuatu yang lebih aneh sedang terjadi. Dan entah kenapa, kecurigaannya mulai terarah pada Dimas Ngantukan, rivalnya yang biasanya lebih sering kalah karena tertidur daripada karena kalah strategi. Kenaikan peringkat Dimas yang tiba-tiba dan bertepatan dengan merebaknya NMM terlalu mencurigakan. Rivalina meneguk sekaleng minuman kunang-kunang terfermentasinya. "Aku akan mencari tahu apa yang terjadi," gumamnya, jari-jarinya mengetik dengan kecepatan kilat di keyboard holografiknya, memulai penyelidikannya sendiri.
+
+## ## Kekacauan di Grand Pixel Championship
+
+Atmosfer di Grand Pixel Arena pada hari pertama turnamen begitu tegang hingga terasa seperti udara sebelum badai petir digital. Layar-layar raksasa menampilkan logo-logo sponsor berkilauan, musik *dubstep* menghentak, dan kerumunan penonton—baik fisik maupun virtual—bersorak-sorai untuk tim favorit mereka. Di tengah kemeriahan itu, Dimas Ngantukan duduk di kursinya di panggung utama, berusaha keras menahan kuap. Efek samping Kode Kuap Kosmik, ditambah dosis ganda Kopi Cap Matahari Terbenam di Jam Tiga Pagi yang diminumnya tadi pagi, membuatnya merasa seperti otaknya sedang mencoba melakukan *reboot* paksa.
+
+Babak pertama berjalan lancar bagi Dimas. Lawannya, tim "Jangkrik Metal Keras," tampak perkasa di awal. Tapi sepuluh menit memasuki pertandingan, Dimas 'mengaktifkan' kodenya. Hasilnya instan dan spektakuler. Kapten Jangkrik Metal Keras, yang sedang memberikan instruksi lewat komunikasi suara, tiba-tiba menguap lebar di tengah kalimat. Suaranya menjadi serak dan lambat. Dua anggota tim lainnya mulai mengetik pesan seperti `"kok ngantuk ya?"` dan `"pingin bobo"` di obrolan tim. Dalam lima menit, seluruh tim lawan bermain seperti mereka baru saja begadang tiga malam berturut-turut sambil menonton tutorial merajut. Dimas menang mudah.
+
+Namun, efek kode itu tidak terbatas pada pemain saja. Dua komentator pertandingan, Budi Bersuara Emas dan Cici Ceria, yang awalnya bersemangat, mulai menunjukkan gejala aneh. Budi salah menyebut nama jurus spesial ("Jangkrik... uhuk... Tendangan... Zzz... Maut Mengantuk?"). Cici mulai tertawa tanpa alasan yang jelas, lalu tiba-tiba terdiam dan matanya sayu. Puncaknya adalah ketika Budi, saat mencoba menjelaskan strategi rotasi yang kompleks, malah menguap begitu hebat hingga mikrofonnya mengeluarkan bunyi *feedback* melengking, diikuti oleh suara dengkuran lembut. Siaran langsung terpaksa memotong ke iklan Keripik Keyboard lebih awal.
+
+Di antara penonton, gelombang kuap mulai menyebar seperti reaksi berantai. Orang-orang saling pandang dengan bingung, mencoba menahan kantuk yang tak tertahankan. Beberapa bahkan tertidur di kursi mereka, kepala terkulai dengan ekspresi damai yang aneh di tengah hiruk-pikuk arena. Fenomena NMM kini terjadi secara *real-time* di depan ribuan orang.
+
+Rivalina Sengi, yang timnya baru saja memenangkan pertandingan di panggung lain dengan kecepatan dan presisi khasnya, menyaksikan kekacauan di siaran panggung utama dari ruang tunggu pemain. Matanya menyipit. Ia melihat Dimas di layar, tampak sedikit lebih terjaga dari biasanya—efek Kopi Cap Matahari Terbenam?—tetapi dikelilingi oleh aura kekacauan mengantuk. Minuman kunang-kunang di tangannya terasa dingin. "Pasti ada hubungannya dengan Dimas," desisnya. "Dan kopi aneh yang selalu diminumnya itu... mungkin itu melindunginya?"
+
+Rivalina teringat legenda tentang Profesor Al Gorithmi dan kode-kode anehnya. Mungkin sang profesor tua punya jawaban. Meninggalkan rekan satu timnya yang sedang merayakan kemenangan, Rivalina menyelinap keluar dari arena, bertekad mencari rumah berbentuk *floppy disk* raksasa itu. Perburuan untuk mengungkap misteri Kode Kuap Kosmik—dan cara melawannya—telah dimulai. Sementara itu, Dimas melaju ke babak berikutnya, tidak menyadari bahwa kemenangannya yang mudah akan segera membawanya pada konfrontasi yang jauh lebih sulit daripada sekadar menahan kantuk.
+
+## ## Jejak Profesor dan Kunang-Kunang Anti-Ngantuk
+
+Menemukan rumah Profesor Al Gorithmi ternyata lebih mudah diucapkan daripada dilakukan. Alamatnya tidak terdaftar di peta digital mana pun, dan satu-satunya petunjuk yang dimiliki Rivalina adalah deskripsi samar: "Di pinggiran kota, di lembah tempat sinyal Wi-Fi sering mati, carilah anomali arsitektur berbentuk penyimpanan data lawas." Setelah beberapa jam bertanya pada robot pengantar paket yang kebingungan dan mengikuti arah angin yang berbau debu sirkuit tua, Rivalina akhirnya menemukannya.
+
+Rumah itu memang luar biasa absurd. Sebuah replika *floppy disk* 3.5 inci berwarna krem raksasa, lengkap dengan penutup logam geser sebagai pintu depan dan jendela bundar di tengahnya. Asap tipis beraroma solder panas mengepul dari lubang kecil di bagian atasnya. Rivalina mengetuk pintu logam itu.
+
+Setelah beberapa saat, pintu bergeser terbuka dengan bunyi *kreeek* yang memilukan. Sesosok pria tua dengan rambut putih acak-acakan seperti kabel fiber optik kusut, mengenakan kacamata tebal yang salah satu lensanya adalah layar LCD kecil yang menampilkan kode biner bergulir, muncul di ambang pintu. "Siapa di sana?" tanyanya, suaranya seperti suara modem *dial-up* yang sedang terhubung. "Apakah Anda datang untuk mengeluh tentang *bug* di 'Pembalap Siput Turbo' edisi 1998? Sudah saya katakan, itu bukan *bug*, itu fitur!"
+
+"Profesor Al Gorithmi?" tanya Rivalina, sedikit terintimidasi oleh eksentrisitas pria itu. "Saya Rivalina Sengi. Saya butuh bantuan Anda. Ini tentang sebuah kode... Kode Kuap Kosmik."
+
+Mata Profesor Al Gorithmi (yang terlihat di balik lensa normal) melebar. "Ah, Kode Kuap! Eksperimen kecilku yang paling... merepotkan," katanya sambil mempersilakan Rivalina masuk. Interior rumah itu sama anehnya dengan eksteriornya: dinding dipenuhi *motherboard* antik, langit-langit dihiasi lampu dari bola lampu pijar yang berkedip-kedip dalam pola algoritma *sorting*, dan di tengah ruangan ada sebuah kursi goyang yang terbuat dari tumpukan *hard drive* tua.
+
+"Saya menciptakannya bertahun-tahun lalu," jelas Profesor Al Gorithmi sambil menyeduh teh dari teko yang terhubung ke port USB. "Sebagai lelucon, semacam komentar sosial tentang bagaimana game bisa jadi membosankan. Idenya adalah kode itu akan memicu respons kantuk laten di otak pemain melalui frekuensi sub-sonik yang dipancarkan dari *speaker* atau *headphone*. Tapi saya tidak pernah menyangka ada yang akan menemukannya, apalagi menggunakannya di turnamen sebesar Grand Pixel!"
+
+Rivalina menjelaskan situasi di turnamen, tentang Dimas Ngantukan, dan epidemi mengantuk yang melanda. "Apakah ada cara untuk menghentikannya? Atau melawannya?" tanyanya mendesak.
+
+Profesor Al Gorithmi mengetuk-ngetukkan jarinya di dagu. "Hmm, menghentikannya dari jauh sulit. Kode itu mengikatkan diri pada *kernel* sistem operasi pemain yang mengaktifkannya. Tapi melawannya... mungkin. Frekuensi kuap itu bekerja pada jalur saraf tertentu. Secara teori, stimulan yang sangat spesifik dan tidak biasa mungkin bisa menangkalnya." Ia menatap minuman di tangan Rivalina. "Apa itu?"
+
+"Minuman energi kunang-kunang terfermentasi," jawab Rivalina.
+
+Mata profesor berbinar di balik layar LCD kecilnya. "Kunang-kunang! Tentu saja! Bioluminesensi mereka menghasilkan spektrum cahaya dan energi bio-elektrik yang unik! Mungkin... mungkin saja itu bisa menciptakan semacam 'perisai saraf' terhadap frekuensi kuap!" Ia bergegas ke sebuah konsol yang penuh tombol dan layar berkedip. "Berikan sedikit minumanmu! Saya akan coba menganalisis komposisi bio-energetiknya dan membuat... semacam *patch* frekuensi personal untukmu!"
+
+Sementara Profesor Al Gorithmi sibuk bekerja, mencampur sampel minuman kunang-kunang dengan cairan berwarna aneh dalam tabung reaksi yang terhubung ke osiloskop, Rivalina merenung. Jadi, lawannya menggunakan kode curang yang secara harfiah membuat orang tertidur karena bosan. Ini adalah tingkat absurditas baru bahkan untuk Kota Peninggi Layar. Tapi sekarang, ia mungkin punya senjata balasan, berkat kegemaran anehnya pada serangga bercahaya yang difermentasi. Pertandingan final melawan Dimas Ngantukan akan menjadi pertarungan antara kantuk kosmik dan energi kunang-kunang.
+
+## ## Final Absurd: Kuap vs Kunang-Kunang
+
+Panggung Grand Pixel Arena terasa berbeda untuk pertandingan final. Ketegangan sebelumnya telah digantikan oleh semacam kewaspadaan yang mengantuk. Panitia telah membagikan kopi gratis (bukan Kopi Cap Matahari Terbenam, untungnya) dan kipas angin kecil kepada penonton dalam upaya putus asa untuk menjaga semua orang tetap terjaga. Komentator Budi Bersuara Emas digantikan oleh robot komentator AI model terbaru yang dijamin tidak bisa menguap (meskipun suaranya yang monoton mungkin memiliki efek samping yang sama).
+
+Dimas Ngantukan memasuki panggung, merasa sedikit pusing. Kombinasi tekanan final, dosis Kopi Cap Matahari Terbenam yang semakin meningkat, dan penggunaan Kode Kuap Kosmik yang berulang mulai membebani sistemnya. Ia melirik ke seberang panggung. Di sana berdiri Rivalina "Si Kilat Jari" Sengi, tampak tenang dan fokus, dengan sebotol minuman kunang-kunang terfermentasi di sisinya. Ada sesuatu yang berbeda pada Rivalina hari ini, semacam aura energi halus yang hampir tak terlihat.
+
+Pertandingan dimulai. Arena Adu Jangkrik Digital menampilkan medan pertempuran hutan digital yang rimbun. Jangkrik Dimas, "Si Lamban Tapi Pasti," berhadapan dengan Jangkrik Rivalina, "Kilat Pembunuh Senyap." Awalnya, pertandingan berjalan normal—atau senormal mungkin dalam situasi ini. Rivalina bermain dengan kecepatan dan agresivitasnya yang biasa, memaksa Dimas untuk bertahan.
+
+Merasa terdesak, Dimas memutuskan sudah waktunya. Ia memejamkan mata sejenak, berkonsentrasi, dan 'mengaktifkan' Kode Kuap Kosmik, mengarahkannya langsung pada Rivalina. Ia menunggu efeknya—perlambatan gerakan, kesalahan strategi, keluhan kantuk di obrolan.
+
+Tapi tidak terjadi apa-apa. Rivalina terus bermain dengan intensitas yang sama. Jari-jarinya masih menari di atas keyboard dengan kecepatan kilat. Tidak ada tanda-tanda menguap. Malah, sepertinya ia sedikit menyeringai.
+
+Dimas panik. Ia mencoba lagi, lebih kuat. Tetap tidak ada efek pada Rivalina. Namun, sesuatu yang lain terjadi. Energi kode yang terpantul, atau mungkin interaksi aneh dengan kafein super di sistemnya, mulai memengaruhi Dimas sendiri. Ia merasakan gelombang kantuk yang luar biasa kuat menerpanya. Kelopak matanya terasa seberat jangkar kapal. Ia menguap lebar, tanpa bisa ditahan.
+
+Di layar raksasa, penonton melihat Jangkrik Dimas mulai bergerak tak menentu. Ia berjalan menabrak pohon digital, salah menggunakan jurus spesialnya ke arah yang kosong, dan akhirnya hanya berdiri diam di tengah jalur. Dimas sedang berjuang keras untuk tetap terjaga di depan komputernya. Kopi Cap Matahari Terbenam tampaknya telah mencapai batasnya, atau mungkin berinteraksi secara tak terduga dengan energi kode yang gagal mengenai targetnya.
+
+Rivalina memanfaatkan kesempatan itu. Jangkriknya melesat, menyerang Jangkrik Dimas yang tak berdaya. Di tengah serangan gencar itu, Dimas menguap sekali lagi, kuap terdalam dan terpanjang dalam hidupnya. Dan kemudian, kepalanya terkulai ke depan, menimpa keyboard dengan bunyi 'klak' yang menyedihkan. Di layar, Jangkriknya tumbang. Rivalina memenangkan Grand Pixel Championship.
+
+Kerumunan penonton terdiam sejenak, bingung. Lalu, tepuk tangan meriah meledak—bukan hanya untuk kemenangan Rivalina, tetapi juga karena kelegaan bahwa epidemi mengantuk yang aneh itu tampaknya telah berakhir dengan cara yang paling antiklimaks: si penyebab tertidur oleh senjatanya sendiri.
+
+Dimas terbangun beberapa saat kemudian oleh petugas medis yang mengguncang bahunya dengan lembut. Ia merasa malu, tetapi juga anehnya lega. Beban untuk terus menggunakan kode curang itu hilang. Ia melihat Rivalina di seberang panggung, mengangkat trofi berbentuk jangkrik emas raksasa. Rivalina menangkap pandangannya dan memberinya anggukan kecil—bukan ejekan, tapi semacam pengakuan atas absurditas situasi yang baru saja mereka lalui.
+
+Profesor Al Gorithmi kemudian muncul entah dari mana, memberitahu panitia bahwa ia telah berhasil 'menambal' efek sisa kode dari sistem turnamen menggunakan generator frekuensi yang ditenagai oleh sisa minuman kunang-kunang Rivalina. Kota Peninggi Layar perlahan kembali normal, meskipun orang-orang sekarang sedikit lebih curiga setiap kali ada yang menguap di dekat perangkat elektronik.
+
+Dimas tidak mendapatkan pasokan keripik keyboard seumur hidup, tetapi ia mendapatkan sesuatu yang lain: pelajaran tentang jalan pintas yang aneh dan fakta bahwa terkadang, tidur siang yang nyenyak mungkin lebih berharga daripada kemenangan curang. Ia memutuskan untuk mengurangi Kopi Cap Matahari Terbenam di Jam Tiga Pagi dan mungkin mencoba game strategi berbasis giliran yang lebih santai. Atau mungkin, ia hanya akan tidur. Untuk waktu yang sangat, sangat lama.
+
+---
+**Illustration:** "A chaotic e-sports arena stage. In the foreground, a sleepy gamer (Dimas) has slumped over his glowing keyboard, drool slightly visible, eyes closed. His digital cricket character on the giant screen behind him is shown defeated and sleeping (Zzz icon). Across the stage, his rival (Rivalina) holds a giant golden cricket trophy, looking smug, holding a bottle emitting a faint glow (fermented firefly drink). In the background, commentators are asleep at their desk, and the audience is a mix of yawning faces and people sleeping awkwardly in their seats under pixelated confetti."

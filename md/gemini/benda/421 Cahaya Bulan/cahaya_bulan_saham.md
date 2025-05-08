@@ -1,0 +1,46 @@
+# Bursa Efek Lunatik
+
+## Fenomena Fotovoltaik Finansial
+
+Agam Prakoso adalah jenis pria yang akan memeriksa ramalan cuaca bukan untuk payung, tetapi untuk portofolio sahamnya. Bukan sembarang cuaca, tentu saja. Agam adalah spesialis—atau setidaknya, dia mengklaim dirinya begitu—dalam bidang yang sangat, sangat spesifik: pengaruh siklus lunar terhadap pasar modal. Tepatnya, pengaruh cahaya bulan purnama terhadap saham-saham perusahaan yang, mari kita jujur, sebagian besar orang bahkan tidak tahu ada.
+
+"Kau lihat, Budi," Agam akan menjelaskan dengan antusiasme seorang misionaris yang baru menemukan kafein kepada rekan kerjanya yang tampak bosan, "ketika bulan mencapai fase purnamanya, terjadi lonjakan subtil dalam aktivitas nokturnal global. Ini secara tak terhindarkan meningkatkan permintaan untuk, katakanlah, bola lampu sorot keamanan, obat nyamuk losion malam hari, dan, tentu saja, piyama berbahan flanel."
+
+Budi, yang lebih peduli pada indeks harga saham gabungan daripada konstelasi bintang, biasanya hanya menggumamkan sesuatu tentang kopi dan kembali menatap layar komputernya yang menampilkan grafik-grafik membosankan berwarna hijau dan merah. Satu-satunya orang di kantor Luminvest Capital—sebuah firma pialang saham yang namanya terdengar seperti campuran antara perusahaan lampu dan penyakit saraf—yang tampaknya mendengarkan Agam adalah Pak Sudarsono, petugas kebersihan paruh baya yang memiliki teori sendiri tentang bagaimana posisi rasi bintang Ursa Minor memengaruhi harga grosir ikan teri.
+
+Kantor Luminvest Capital sendiri adalah tempat yang aneh. Terletak di lantai 13½ sebuah gedung perkantoran yang arsitekturnya tampak seperti hasil kompromi antara gaya Brutalis dan penyesalan, interiornya selalu remang-remang. Satu-satunya sumber cahaya yang dominan adalah kalender digital raksasa di dinding yang tidak hanya menunjukkan tanggal, tetapi juga fase bulan saat ini dengan akurasi yang mengkhawatirkan, lengkap dengan persentase iluminasi dan waktu pasang surut terdekat. Bos mereka, Pak Budiman, seorang pria yang senyumnya tampak seperti upaya keras menahan bersin, bersikeras bahwa pencahayaan redup "meningkatkan fokus dan mengurangi silau monitor," meskipun sebagian besar staf curiga itu hanya cara menghemat tagihan listrik.
+
+## Investasi Berdasarkan Iluminasi
+
+Muak dengan skeptisisme rekan-rekannya dan didorong oleh keyakinan fanatik pada korelasinya, Agam memutuskan untuk mengambil risiko. Mengabaikan peringatan Pak Budiman tentang "spekulasi tak berdasar" dan "kebijakan perusahaan mengenai penggunaan dana pensiun untuk membeli saham perusahaan pembuat teleskop rumahan," Agam menguras tabungan pribadinya. Dia berinvestasi besar-besaran pada saham-saham pilihannya: "Cahaya Malam Abadi Tbk" (produsen cat glow-in-the-dark), "Optik Nokturnal Sejahtera" (spesialis lensa kontak untuk hewan pengerat malam), dan favorit pribadinya, "Bulu Halus Purnama Corp" (pembuat krim cukur khusus untuk pria dengan kondisi… bulu berlebih periodik).
+
+Awalnya, dewi fortuna—atau mungkin hanya dewi bulan—tersenyum padanya. Saat bulan sabit berubah menjadi cembung, lalu mendekati purnama, saham-saham Agam meroket. Dia berjalan di sekitar kantor dengan dada membusung, sesekali meninggalkan cetakan grafik harga saham yang ditandai dengan fase bulan di meja Budi. "Lihat? Aku bilang apa?" gumamnya penuh kemenangan. Pak Sudarsono memberinya acungan jempol sambil menyapu debu dari bawah pot tanaman pakis yang tampak murung.
+
+Namun, seperti halnya teori konspirasi yang paling rapi sekalipun, keretakan mulai muncul. Saat bulan purnama bersinar paling terang, sesuatu yang aneh terjadi. Harga saham "Cahaya Malam Abadi Tbk" tiba-tiba anjlok setelah pemerintah kota mengumumkan program penggantian semua lampu jalan dengan LED super terang. Saham "Optik Nokturnal Sejahtera" berfluktuasi liar setiap kali kucing tetangga Pak Budiman memutuskan untuk berburu tikus di atap pada dini hari. Dan yang paling membingungkan, nilai "Bulu Halus Purnama Corp" tampaknya berkorelasi langsung dengan jumlah lembur yang dilakukan oleh akuntan di gedung seberang—semakin banyak lampu kantor menyala di malam hari, semakin tinggi harganya.
+
+Teori bulan Agam mulai goyah. Itu tidak lagi sesederhana cahaya bulan. Sekarang, cahaya lampu jalan, sorot mata kucing, bahkan cahaya neon kantor akuntan tampaknya ikut bermain. Alam semesta, tampaknya, memiliki selera humor yang sangat spesifik dan agak menyebalkan.
+
+## Konspirasi Kosmik atau Kabel Konslet?
+
+Panik mulai merayapi Agam. Penjelasan logis pertama yang muncul di benaknya (jika kata "logis" bisa diterapkan pada situasi ini) adalah sabotase. Jelas, firma pialang pesaing, mungkin "Sinar Surya Sekuritas" yang selalu ceria itu, telah mencuri teori bulannya dan sekarang memanipulasinya dengan sumber cahaya buatan! Dia menghabiskan waktu istirahat makan siangnya dengan mengamati gedung seberang menggunakan teropong murah yang dibelinya dari toko mainan, mencatat dengan cermat setiap kali lampu menyala atau padam di kantor akuntan itu. Catatannya mulai terlihat seperti jadwal piket penjaga malam yang sangat detail.
+
+Di tengah kegilaannya yang meningkat, Pak Sudarsono mendekatinya dengan ekspresi serius, menyodorkan sebuah map kumal berdebu. "Mungkin ini bisa membantu, Mas Agam," katanya pelan. Di dalamnya ada dokumen-dokumen tua yang menguning, beberapa di antaranya ditulis tangan dengan tinta yang sudah pudar. Ternyata, pendiri Luminvest Capital, kakek Pak Sudarsono, adalah seorang eksentrik yang percaya pada sesuatu yang disebutnya "Teori Keuangan Fotosensitif." Teorinya menyatakan bahwa *semua* jenis cahaya, dari sinar matahari hingga kilatan petir hingga cahaya redup dari layar ponsel, memiliki efek bawah sadar pada sentimen investor dan keputusan pembelian. Kantor yang remang-remang, kalender bulan raksasa—semuanya adalah bagian dari eksperimen aneh sang pendiri untuk menguji teorinya. Pak Sudarsono, sang pewaris yang menyamar sebagai petugas kebersihan, hanya mengawasi warisan aneh keluarganya.
+
+Agam tercengang. Jadi, bukan hanya bulan. *Semua* cahaya berpengaruh? Kegilaannya selama ini ternyata hanya puncak gunung es dari kegilaan yang jauh lebih besar dan terstruktur. Obsesinya pada bulan telah membutakannya dari gambaran yang lebih besar—dan jauh lebih absurd.
+
+## Gerhana dan Pencerahan Parsial
+
+Puncaknya datang pada malam gerhana bulan total. Pasar saham "lunar" Agam menjadi liar. Grafik harga sahamnya tampak seperti gambar seismograf saat gempa bumi besar yang disebabkan oleh seekor tupai hiperaktif. Agam berada di ambang kehancuran finansial atau, secara kebetulan statistik yang luar biasa, menjadi sangat kaya. Dia mondar-mandir di kantor yang remang-remang, sementara kalender bulan raksasa menunjukkan ikon bulan yang perlahan menghilang ditelan bayangan bumi.
+
+Dalam keputusasaannya, dia menoleh ke Pak Sudarsono, yang sedang dengan tenang memoles gagang pintu kuningan. "Pak, apa yang harus saya lakukan?" rintih Agam.
+
+Pak Sudarsono berhenti memoles, menatap Agam dengan tatapan bijak yang tak terduga dari seorang pria yang senjata utamanya adalah kain pel. "Mas Agam," katanya lembut, "mungkin kuncinya bukan pada cahaya itu sendiri, tapi pada apa yang *diharapkan* orang dari cahaya itu."
+
+Sebelum Agam sempat mencerna teka-teki filosofis itu, gerhana berakhir. Cahaya bulan perlahan kembali. Dan, secara antiklimaks, harga saham Agam stabil. Dia tidak kaya raya, tapi juga tidak bangkrut. Dia hanya mendapatkan sedikit keuntungan, cukup untuk membeli kopi yang lebih mahal selama seminggu.
+
+Keesokan harinya, Pak Budiman memanggil Agam ke ruangannya. Alih-alih memecatnya karena hampir menyebabkan serangan jantung pada separuh departemen keuangan, Pak Budiman malah memberinya promosi. "Prakoso," katanya dengan senyum yang masih terlihat seperti perjuangan menahan bersin, "Pendekatan Anda terhadap analisis pasar... unik. Tidak konvensional. Kami menghargai pemikiran di luar kotak semacam itu." Agam diberi jabatan baru: Analis Sentimen Pasar Malam Hari dan Fenomena Fotovoltaik Minor. Tidak ada yang tahu persis apa artinya itu, termasuk Agam sendiri.
+
+Agam Prakoso masih bekerja di Luminvest Capital. Dia masih mengamati bulan, tetapi sekarang dia juga memperhatikan pola lampu jalan, jadwal pemadaman listrik bergilir, dan bahkan kilatan cahaya dari las listrik di lokasi konstruksi terdekat. Teorinya menjadi lebih kompleks, lebih membingungkan, dan sejujurnya, tidak lebih akurat dari sebelumnya. Pak Sudarsono masih menyapu lantai, sesekali tersenyum penuh rahasia ketika tidak ada yang melihat. Pasar saham terus bergerak naik turun, mungkin karena siklus ekonomi global, mungkin karena kebijakan bank sentral, atau mungkin hanya karena seekor kunang-kunang memutuskan untuk terbang melewati jendela ruang rapat dewan direksi pada saat yang genting. Siapa yang tahu? Tentu saja bukan Agam.
+
+---
+**Illustration:** "A stressed stockbroker in a dimly lit, retro-futuristic office frantically pointing at a giant, overly detailed digital moon phase calendar on the wall, while stock charts on his computer screen inexplicably mimic the jagged silhouette of the city skyline visible through the window. A janitor in the background casually leans on his mop, subtly adjusting a hidden dial behind a potted fern."

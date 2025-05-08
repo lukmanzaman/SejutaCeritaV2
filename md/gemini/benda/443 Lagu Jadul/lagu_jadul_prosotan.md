@@ -1,0 +1,52 @@
+# Frekuensi Ganjil Naga Meluncur
+
+## Taman Bermain dan Problematika Akustik Minor
+
+Taman Kota Harapan Jaya Sentosa Sejahtera Bersama Kita Bisa (sering disingkat TKHJS SBBKB oleh mereka yang tidak punya waktu seharian hanya untuk menyebut namanya) adalah sebuah oasis beton yang dirancang dengan tingkat antusiasme birokratis yang hanya bisa disaingi oleh semangat mengisi formulir pajak berganda. Di antara bangku-bangku taman yang dicat warna ceria standar pemerintah dan petak bunga yang ditanami varietas yang paling tidak menarik bagi lebah, berdirilah sebuah mahakarya rekayasa taman bermain lokal: Prosotan Naga Meluncur.
+
+Prosotan ini, sejujurnya, tidak terlalu mirip naga. Lebih mirip kadal kekenyangan yang terdampar di gundukan semen. Namun, namanya sudah terlanjur tercetak di plakat peresmian (yang tintanya luntur setelah hujan pertama), jadi Naga Meluncur-lah namanya. Selama bertahun-tahun, prosotan ini berfungsi sebagaimana mestinya: menyediakan sarana bagi anak-anak untuk mengubah energi potensial menjadi energi kinetik dengan sedikit gesekan dan banyak teriakan. Sampai, tentu saja, suatu hari ia mulai bertingkah aneh. Bukan prosotannya secara fisik, melainkan penggunanya.
+
+Semua bermula ketika seorang ibu muda, Ny. Lestari Pemerhati Lingkungan (nama asli, bukan julukan), melaporkan bahwa putranya yang berusia enam tahun, Bintang Kejora Pagi (juga nama asli, orang tuanya jelas punya selera humor yang unik atau terlalu banyak membaca kalender), setelah meluncur riang dari Naga Meluncur, tiba-tiba mulai berbicara dengan aksen dan kosakata seorang nelayan Pantai Utara yang berpengalaman, lengkap dengan keluhan tentang harga solar dan kualitas jaring ikan. Efek ini hanya berlangsung sekitar lima menit, cukup untuk membuat Bintang kecil kebingungan mengapa ibunya tidak paham saat ia menawarkan diri "ngangkat jala sekalian ngecek ombak".
+
+## Investigasi Tingkat Kecamatan
+
+Laporan Ny. Lestari awalnya dianggap sebagai kasus imajinasi anak-anak yang terlalu aktif atau efek samping terlalu banyak menonton serial TV tentang petualangan bahari. Namun, laporan serupa mulai bermunculan. Seorang bocah perempuan tiba-tiba fasih menjelaskan teknik mengikat simpul jangkar. Seorang remaja tanggung mendadak menguliahi teman-temannya tentang navigasi bintang menggunakan rasi Gubuk Penceng. Kepanikan ringan mulai menyebar di kalangan orang tua yang khawatir anak-anak mereka akan menukar cita-cita menjadi dokter atau insinyur dengan karir yang melibatkan banyak garam dan ikan.
+
+Masalah ini akhirnya sampai ke meja Budi Prakoso, seorang staf golongan IIIA di Dinas Pertamanan dan Tata Kota, yang portofolio pekerjaannya mencakup segala hal mulai dari "Pengadaan Bibit Bunga Tahan Kemarau" hingga "Penanganan Keluhan Terkait Tupai Terlalu Agresif". Budi adalah tipe pegawai yang menganggap puncak kepuasan kerja adalah ketika semua kolom dalam sebuah formulir terisi dengan benar dan marginnya rata. Menangani fenomena linguistik anomali pada anak-anak pengguna prosotan jelas di luar deskripsi pekerjaannya, tapi Kepala Dinas, Pak Basuki Pengabdian (nama belakangnya mungkin warisan keluarga atau sekadar kebetulan yang ironis), menugaskannya dengan memo berjudul "PENANGANAN SEGERA INSIDEN ANOMALI VERBAL DI FASILITAS PUBLIK SEKTOR 7B (PROSOTAN NAGA MELUNCUR)".
+
+Budi, bersenjatakan clipboard dan pena multi-warna (satu warna untuk setiap tingkat urgensi), memulai investigasinya. Pendekatan pertamanya, tentu saja, adalah birokratis. Dia mewawancarai para pelapor, mencatat waktu kejadian, durasi efek, dan (yang terpenting menurutnya) nomor induk kependudukan saksi. Data yang terkumpul sama sekali tidak membantu, kecuali menunjukkan pola: semua insiden terjadi saat anak-anak tersebut kebetulan sedang mendengarkan musik melalui *earphone*.
+
+"Musik?" Budi mengerutkan kening, mencoba mencari kolom yang sesuai di formulirnya. "Jenis musik apa?"
+
+Jawabannya bervariasi, tetapi setelah penyelidikan lebih lanjut yang melibatkan pemeriksaan riwayat *streaming* dan koleksi MP3 orang tua, sebuah benang merah muncul. Hampir semua anak mendengarkan lagu yang sama: "Senandung Rindu di Kala Senja", sebuah balada melankolis dari tahun 1978 oleh penyanyi yang namanya hampir dilupakan sejarah, Gema Suara Merdu. Lagu ini kebetulan sedang viral kembali di platform berbagi video pendek karena digunakan sebagai latar suara untuk video kucing-kucing lucu yang melakukan hal-hal tidak lucu.
+
+## Resonansi Polimer dan Balada Usang
+
+Budi, yang pengetahuannya tentang musik terbatas pada lagu mars dinas dan jingle iklan obat batuk, merasa ini adalah petunjuk penting. Dia mencoba mendengarkan lagu itu sendiri sambil berdiri di dekat prosotan. Tidak terjadi apa-apa, kecuali perasaan sedikit melankolis dan keinginan samar untuk membeli kemeja batik lengan panjang.
+
+"Mungkin harus sambil meluncur," gumamnya. Tapi ide seorang pegawai negeri berusia 40-an meluncur di prosotan anak-anak demi penyelidikan ilmiah tampak kurang bermartabat, bahkan untuk standar Dinas Pertamanan. Dia memutuskan untuk menempuh jalur riset arsip.
+
+Di gudang arsip dinas yang berdebu dan berbau kertas lapuk, Budi menemukan dokumen spesifikasi teknis Prosotan Naga Meluncur. Dokumen itu setebal buku telepon kota kecil dan penuh jargon teknik yang membingungkan. Namun, di halaman 27B, sub-bagian 4, paragraf 3, ada catatan kaki kecil: "Material utama: Komposit Polimer PX-78, formula khusus hasil daur ulang tutup botol limun lokal dan serat optik sisa proyek telekomunikasi desa tahun 1975."
+
+Sebuah bola lampu imajiner (berdaya rendah, hemat energi) menyala di atas kepala Budi. Mungkinkah kombinasi aneh material prosotan ini, ketika bergesekan dengan jenis kain tertentu (celana jeans anak-anak, misalnya), menghasilkan frekuensi statis yang unik? Dan mungkinkah frekuensi ini, ketika bertemu dengan frekuensi spesifik dari melodi "Senandung Rindu di Kala Senja", menciptakan semacam resonansi harmonik yang secara temporer mengganggu bagian otak yang bertanggung jawab atas bahasa, khususnya memicu akses ke database linguistik kolektif bawah sadar tentang kehidupan pesisir?
+
+Teori ini kedengaran sangat tidak masuk akal, bahkan cenderung gila. Tapi ini adalah satu-satunya teori yang Budi punya, dan formulir laporannya masih punya banyak ruang kosong.
+
+Dia menghubungi satu-satunya ahli fisika akustik pensiunan yang nomornya ada di buku telepon, Profesor Hidayat Spektrum (nama yang mencurigakan, tapi Budi tidak punya pilihan). Profesor Hidayat, setelah mendengarkan teori Budi dengan sabar melalui telepon yang kresek-kresek, menjawab, "Secara teoritis, mungkin saja, anak muda. Alam semesta ini penuh kejutan aneh. Pernah dengar tentang udang mantis yang bisa melihat warna lebih banyak dari manusia? Atau fakta bahwa bebek tidak punya gema? Dibandingkan itu, prosotan yang membuat anak bicara seperti nelayan itu terdengar... yah, sedikit kurang menarik, tapi bukan tidak mungkin. Kuncinya mungkin ada di frekuensi sub-sonik yang dihasilkan gesekan dan interaksinya dengan gelombang alfa otak yang dipicu oleh melodi pentatonik minor lagu itu." Penjelasan Profesor Hidayat lebih membingungkan daripada membantu, tapi Budi mencatat kata kunci: "resonansi", "frekuensi", "pentatonik minor".
+
+## Solusi Rasa Buah Tropis
+
+Berbekal teori setengah matang dan jargon ilmiah yang nyaris tidak dipahaminya, Budi kembali ke Pak Basuki. Pak Basuki, yang hanya ingin masalah ini hilang sebelum diliput koran lokal (yang mungkin akan memberi judul "Prosotan Dinas Sebabkan Anak Jadi Pelaut Dini"), meminta solusi cepat.
+
+Budi berpikir keras. Melarang lagu "Senandung Rindu di Kala Senja" tidak mungkin – itu ada di ranah publik dan viral. Mengganti prosotan akan memakan biaya besar dan proses tender yang rumit. Jadi, bagaimana menetralisir efek resonansi aneh itu?
+
+Entah dari mana ide itu datang – mungkin dari iklan permen karet yang dilihatnya di bus pagi itu – Budi terpikir: bagaimana jika aktivitas mengunyah bisa mengganggu pola gelombang otak yang dipicu lagu dan gesekan itu? Dia melakukan eksperimen kecil menggunakan boneka beruang milik keponakannya, pemutar MP3, dan berbagai jenis permen. Setelah beberapa kali percobaan (dan beberapa pandangan aneh dari petugas kebersihan taman), dia menemukan hasilnya. Mengunyah permen karet rasa mint tidak berpengaruh. Rasa stroberi juga gagal. Tapi, entah kenapa, permen karet rasa durian berhasil! Efek linguistik nelayan itu lenyap sama sekali jika "subjek" (boneka beruang yang kini sedikit lengket) "meluncur" sambil "mengunyah" (Budi yang menggerak-gerakkan rahang boneka itu) permen karet rasa durian.
+
+Solusinya absurd, tapi berhasil dalam simulasi. Budi menyajikan temuannya kepada Pak Basuki, lengkap dengan grafik batang sederhana yang menunjukkan efektivitas permen karet durian dibandingkan rasa lain. Pak Basuki, terlalu lelah untuk mempertanyakan logika di baliknya, menyetujui.
+
+Maka, dikeluarkanlah Peraturan Dinas Pertamanan No. 11/SK/PKT/VII/Tahun Ini, yang menetapkan bahwa sebuah dispenser permen karet rasa durian gratis wajib dipasang di dekat tangga Prosotan Naga Meluncur, dengan instruksi jelas: "WAJIB DIKUNYAH SAAT MELUNCUR UNTUK KENYAMANAN LINGUISTIK BERSAMA".
+
+Masalah anomali verbal pun teratasi. Namun, masalah baru muncul: anggaran tak terduga untuk pengadaan permen karet rasa durian secara massal, keluhan dari warga yang tidak suka bau durian di taman, dan peningkatan populasi lalat buah secara signifikan di sekitar Sektor 7B. Budi Prakoso, bagaimanapun, merasa puas. Formulir laporannya sudah lengkap, distempel "SELESAI", dan diarsipkan dengan rapi. Tugasnya selesai. Biarlah orang lain mengurus masalah lalat buah.
+
+---
+**Illustration:** "A slightly overweight, bureaucratic-looking man in a beige uniform (Budi Prakoso) nervously observing a child sliding down a bizarrely shaped, dull green slide (the Naga Meluncur). Next to the slide's stairs is a bright yellow gumball machine dispenser labeled 'PERMEN KARET DURIAN GRATIS - WAJIB DIKUNYAH!'. The child on the slide has a speech bubble filled with nautical symbols like anchors and fishnets, while Budi clutches a clipboard with an overly complicated form on it. In the background, a few confused parents look on, and several large, cartoonish fruit flies buzz around the gumball machine."

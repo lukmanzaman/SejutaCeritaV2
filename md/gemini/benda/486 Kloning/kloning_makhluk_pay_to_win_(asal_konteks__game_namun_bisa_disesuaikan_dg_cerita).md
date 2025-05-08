@@ -1,0 +1,46 @@
+# Duplikasi Domestik dan Dilema Dompet
+
+### Sebuah Hobi yang Agak Licin
+
+Di pinggiran kota Upper Thistlewick, sebuah tempat yang terkenal terutama karena rekor dunianya dalam hal jumlah pot bunga gantung per kapita yang membingungkan, sedang mewabah sebuah hobi baru. Bukan merajut atau mengumpulkan prangko langka bergambar varietas kubis yang sudah punah, melainkan sesuatu yang sedikit lebih… biologis. Kloning rumahan. Ya, Anda tidak salah baca. Berkat keajaiban teknologi modern yang dikemas dalam kotak seukuran microwave dan dijual melalui katalog obral tengah malam bernama "Inovasi Instan Atau Uang Kembali (Mungkin)", setiap warga kini bisa memiliki replika genetik dari, yah, apa saja yang muat dimasukkan ke dalam tabung sampelnya.
+
+Barnaby Buttercup, seorang pria yang menjalani hidupnya dengan tingkat antusiasme setara menunggu giliran di kantor pos, entah bagaimana ikut terseret dalam tren ini. Mesin kloningnya, Klon-O-Matic 3000 (model dasar, tanpa fitur pemanggang roti opsional), berdiri dengan canggung di sudut ruang tamunya, mengeluarkan dengungan samar yang membuatnya curiga bahwa mesin itu diam-diam sedang menilai pilihan dekorasinya. Tujuan Barnaby? Bukan untuk memajukan ilmu pengetahuan atau memecahkan misteri kehidupan. Oh, tidak. Tujuannya jauh lebih penting: mengalahkan Reginald Piffle dalam Kontes Makhluk Kloning Tahunan Upper Thistlewick.
+
+### Tetangga Superior dan Sistem Bayar-untuk-Menang
+
+Reginald Piffle adalah tipe tetangga yang rumput halamannya selalu lebih hijau, mobilnya selalu lebih mengkilap, dan tampaknya, kloningannya selalu lebih unggul. Rumahnya, sebuah bangunan megah yang tampak seperti hasil persilangan antara kastil Bavaria dan toko furnitur modern, menjulang angkuh di ujung jalan. Setiap tahun, Reginald menyapu bersih semua kategori dalam kontes dengan makhluk kloningannya yang diberi nama generik namun mengintimidasi seperti "Fluffy IV", "Fluffy V", dan rumornya tahun ini adalah "Fluffy VI: Edisi Platinum".
+
+Barnaby sangat yakin Reginald bermain curang. Bukan sekadar curang biasa seperti memberi kloningannya vitamin tambahan atau menyisir bulunya dengan sisir anti-statis. Barnaby curiga Reginald menggunakan metode "Bayar-untuk-Menang". Ia pernah melihat sebuah truk tanpa logo berhenti di depan rumah Reginald pada larut malam, menurunkan peti-peti misterius berlabel "Komponen Genetik Unggul: Hati-hati, Mudah Bangga". Ini, menurut Barnaby, adalah bukti tak terbantahkan bahwa Reginald membeli jalan menuju kemenangan kloning. Sementara Barnaby harus puas dengan DNA yang ia 'pinjam' (kata yang lebih sopan untuk 'ambil diam-diam saat tetangga sebelah lengah') dari marmut pemurung milik Nyonya Higgins.
+
+Hadiah kontes itu sendiri sebenarnya tidak seberapa – sebuah voucher diskon 20% untuk pembelian sekop di Toko Perkakas "Paku & Palu", berlaku hanya pada hari Selasa ketiga setiap bulan ganjil jika bertepatan dengan fase bulan purnama. Tapi bagi Barnaby, ini bukan soal sekop. Ini soal harga diri. Ini soal membuktikan bahwa seorang pria biasa dengan mesin kloning standar dan sampel DNA marmut curian bisa mengalahkan sistem yang jelas-jelas dirancang untuk mereka yang mampu membeli gen superior dan mungkin lapisan krom pada kloningan mereka.
+
+### Proses Penciptaan dan Manual yang Meragukan
+
+Proses kloning dengan Klon-O-Matic 3000 lebih mirip mencoba merakit perabot Swedia dengan instruksi yang diterjemahkan bolak-balik melalui lima bahasa berbeda daripada sebuah prosedur ilmiah canggih. Setelah serangkaian bunyi 'bip', 'bup', dan gelegak yang mengkhawatirkan, mesin itu akhirnya menghasilkan… sesuatu. Barnaby menamainya Bob. Bob adalah marmut kloning yang, secara fisik, cukup mirip dengan donor DNA aslinya, Nyonya Higgins' Marmalade, hanya saja tatapannya sedikit lebih kosong dan ia memiliki ketertarikan yang tidak wajar pada kaus kaki berbahan poliester.
+
+Sambil mengamati Bob mengunyah ujung karpet dengan ekspresi yang bisa diartikan sebagai kepuasan mendalam atau kebingungan total, Barnaby kembali memeriksa manual Klon-O-Matic 3000. Manual itu setebal batu bata dan sebagian besar isinya adalah peringatan hukum dalam huruf kecil yang menyarankan pengguna untuk tidak mengkloning diri sendiri, sanak saudara, atau petugas pajak. Namun, di halaman terakhir, di bawah bagian "Pemecahan Masalah Tingkat Lanjut (Semoga Beruntung)", terdapat catatan kaki yang dicetak miring: *"Peringatan: Paparan residu matriks bio-formatif tertentu dapat secara tak terduga menginduksi afinitas kuat terhadap serat sintetis pada spesimen. Abaikan jika spesimen Anda tidak mulai merajut."* Barnaby mengernyit. Merajut? Marmut? Itu konyol. Ia mengangkat bahu dan melempar manual itu ke tumpukan majalah lama.
+
+### Hari Penjurian yang Penuh Ketidakpastian
+
+Hari Kontes Makhluk Kloning Tahunan tiba, membawa serta aroma samar disinfektan dan ambisi kecil-kecilan. Balai Serbaguna Upper Thistlewick didekorasi seadanya dengan balon-balon yang sebagian sudah kempis dan spanduk bertuliskan "Selamat Berkompetisi Kloningan!" (tanda seru itu tampak agak dipaksakan). Para peserta duduk dengan gugup di kursi lipat, memegangi kandang atau wadah berisi mahakarya genetik mereka.
+
+Reginald Piffle tiba dengan gaya khasnya, diikuti oleh seorang asisten yang membawa kandang berpendingin berisi Fluffy VI. Dan memang benar, Fluffy VI tampak… spektakuler. Bulunya berkilauan seperti baru dicelup ke dalam cat perak metalik, matanya bersinar dengan kecerdasan buatan (atau mungkin hanya lampu LED kecil yang ditanam secara ilegal), dan ia duduk dengan postur sempurna seorang bangsawan marmut. Dibandingkan dengan Fluffy VI, Bob milik Barnaby, yang saat itu sedang asyik mencoba memakan label merek di celana Barnaby, tampak seperti produk gagal dari eksperimen sains anak SMP.
+
+Juri utama, Nyonya Periwinkle, seorang wanita tangguh yang memimpin Asosiasi Hortikultura Lokal dengan tangan besi (dan sarung tangan berkebun), memulai penilaian. Kriterianya terkenal sulit dipahami, melibatkan hal-hal seperti "integritas struktural", "resonansi emosional", dan yang paling membingungkan, "keunikan percikan jiwa". Kebanyakan peserta hanya mengangguk pasrah.
+
+Nyonya Periwinkle bergerak dari satu kloningan ke kloningan lain, membuat catatan di clipboard-nya. Ketika ia tiba di depan Fluffy VI, ia mengamatinya lama. "Hmm," gumamnya. "Sangat… rapi. Mungkin terlalu rapi. Nyaris seperti… produk massal." Reginald tampak sedikit tersinggung.
+
+Kemudian, giliran Bob. Nyonya Periwinkle membungkuk, kacamatanya melorot di hidung. Saat itulah terjadi. Mungkin itu adalah kilauan serat poliester murah pada dasi Nyonya Periwinkle, atau mungkin hanya takdir kosmik yang aneh. Bob tiba-tiba berhenti mengunyah celana Barnaby. Matanya yang biasanya kosong kini bersinar dengan fokus yang intens. Dengan kecepatan yang mengejutkan untuk seekor marmut, ia melompat ke arah Nyonya Periwinkle, bukan untuk menyerang, tapi untuk... mulai bekerja. Dengan cakarnya yang kecil namun cekatan, Bob mulai menarik-narik benang dasi Nyonya Periwinkle, mengurai dan menyusunnya kembali menjadi pola yang rumit dan, sejujurnya, cukup modis. Dalam beberapa detik, ujung dasi itu telah berubah menjadi miniatur syal yang sempurna.
+
+Ruangan menjadi sunyi. Semua mata tertuju pada Bob, sang marmut perajut. Nyonya Periwinkle menatap dasinya yang baru dimodifikasi, lalu pada Bob, lalu pada clipboard-nya. Ia mengetuk-ngetukkan penanya sejenak.
+
+"Luar biasa!" serunya akhirnya, memecah keheningan. "Inilah yang saya cari! Sebuah ekspresi spontan dari bakat terpendam! Sebuah percikan jiwa yang tak terduga, termanifestasi melalui seni serat!" Ia menoleh ke Reginald. "Maaf, Tuan Piffle. Fluffy VI Anda memang mengesankan secara teknis, tapi ia kurang memiliki... keputusasaan otentik yang menghasilkan kreativitas seperti ini. Terlalu sempurna, terlalu steril."
+
+### Kemenangan yang Berserat dan Masa Depan yang Mahal
+
+Dan begitulah, Barnaby Buttercup dan Bob si marmut perajut memenangkan Kontes Makhluk Kloning Tahunan Upper Thistlewick. Bukan karena kecurangan Reginald (yang mungkin memang ada, tapi tidak terbukti), bukan karena kualitas kloning Barnaby, tapi karena catatan kaki yang diabaikan dalam manual mesin dan ketertarikan seekor marmut pada poliester murah.
+
+Barnaby menerima voucher diskon sekopnya dengan perasaan campur aduk antara kemenangan dan kebingungan total. Reginald Piffle terlihat menggerutu sambil menelepon seseorang, terdengar samar-samar menyebutkan "Paket Peningkatan Jiwa Kloningan Tingkat Berlian". Sementara itu, Bob, sang juara baru, telah menemukan tirai panggung Balai Serbaguna dan tampaknya sedang memulai proyek ambisius untuk merajut sebuah sweter ukuran manusia. Hidup di Upper Thistlewick memang tidak pernah membosankan, hanya sedikit berserat.
+
+---
+**Illustration:** "A slightly bewildered man in a cheap suit holding a giant discount voucher, standing next to a slightly lopsided guinea pig who is furiously knitting a brightly colored, overly long scarf using the threads from a nearby velvet stage curtain. In the background, a very shiny, metallic-looking guinea pig sits forlornly in an expensive cage while its wealthy owner fumes on a mobile phone. The setting is a drab community hall decorated with sad balloons."

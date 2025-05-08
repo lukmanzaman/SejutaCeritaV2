@@ -1,0 +1,52 @@
+# Pancaroba Fotobita
+
+### Tentang Pagi yang Terlalu Cerah dan Megabit yang Malu-Malu
+
+Budi Santoso adalah pria yang hidupnya diatur oleh dua kekuatan kosmis yang tampaknya tidak berhubungan: fluktuasi pasar saham *cryptocurrency* anjing lucu dan kecepatan koneksi internet di apartemennya yang terletak di lantai 17 sebuah bangunan yang arsitekturnya lebih mirip tumpukan kotak sepatu daripada tempat tinggal manusia. Namun, belakangan ini, ada kekuatan ketiga yang mengintervensi takdir digitalnya: sinar matahari.
+
+Ini bukan metafora puitis. Secara harfiah, sinar matahari.
+
+Semuanya dimulai beberapa minggu lalu. Budi, dalam ritual sakralnya sepulang kerja – yaitu mengunduh tiga episode serial drama Korea tentang koki pastri yang jatuh cinta pada robot pembersih vakum – menyadari ada pola yang mengganggu. Ketika langit di luar jendela apartemennya memancarkan cahaya cerah menyilaukan yang menandakan hari yang indah untuk piknik atau bermain layangan (aktivitas yang Budi anggap primitif), kecepatan unduhnya merosot drastis. Angka megabit per detik (Mbps) yang biasanya gagah perkasa di angka 80-an, tiba-tiba menjadi pemalu seperti remaja di pesta dansa pertamanya, berkisar di angka 5 atau 6 Mbps. Kadang-kadang, jika matahari sedang benar-benar bersemangat memamerkan kegemilangannya, angkanya bisa turun hingga setara kecepatan mengirim pesan teks via modem dial-up tahun 1998.
+
+Sebaliknya, ketika awan kelabu menggantung muram di langit, atau ketika malam tiba dan kota bermandikan cahaya artifisial yang lebih ramah bagi kaum nokturnal seperti Budi, internetnya melesat bagai cheetah yang baru minum kopi espresso dobel. Streaming 4K berjalan mulus, unduhan selesai dalam hitungan kedipan mata, dan Budi bisa kembali tenggelam dalam dilema romantis antara koki dan robotnya tanpa *buffering* yang menyiksa jiwa.
+
+Awalnya, Budi mengira ini hanyalah kebetulan kosmis yang aneh, seperti menemukan kaus kaki yang hilang di dalam kulkas. Dia me-restart modemnya berkali-kali hingga perangkat itu mungkin mulai mempertanyakan eksistensinya. Dia menelepon layanan pelanggan provider internetnya, menjelaskan masalahnya dengan hati-hati, hanya untuk dijawab dengan saran standar yang sama tidak bergunanya: "Sudah coba di-restart, Pak?" atau "Mungkin sedang ada perbaikan jaringan di area Bapak," meskipun 'perbaikan' itu tampaknya memiliki jadwal kerja yang sinkron sempurna dengan siklus peredaran bumi mengelilingi matahari.
+
+### Konspirasi Vitamin D dan Kabel Fiber Optik yang Sensitif
+
+Frustrasi, Budi menjelajahi sudut-sudut tergelap internet (dengan kecepatan siput tentunya, jika dilakukan siang hari) mencari jawaban. Dia menemukan sebuah forum obskur bernama "KeluhKesahKoneksi.net" di mana sekumpulan jiwa-jiwa senasib berbagi teori. Teorinya berkisar dari yang masuk akal secara teknis (interferensi sinyal dari menara BTS baru yang bentuknya seperti kaktus logam raksasa), hingga yang benar-benar di luar nalar.
+
+Ada yang percaya ini adalah ulah pemerintah yang sedang menguji coba teknologi pengontrol pikiran berbasis cahaya matahari. Ada yang menyalahkan alien dari konstelasi Pleiades yang alergi terhadap spektrum cahaya kuning. Seorang pengguna dengan nama samaran "FotonFanatik77" bahkan mengklaim bahwa kabel fiber optik sebenarnya memiliki kesadaran rudimenter dan menjadi 'stres' jika terpapar terlalu banyak vitamin D, sehingga memperlambat aliran data sebagai bentuk protes. Budi hampir saja percaya teori terakhir ini, terutama setelah modemnya mengeluarkan bunyi mendesis aneh saat terkena sinar matahari langsung dari jendela.
+
+Tetangganya, Pak Herman, seorang pria pensiunan yang mengaku pernah bekerja di "sebuah lembaga riset sangat rahasia yang tidak bisa disebutkan namanya karena alasan keamanan nasional dan juga karena dia lupa persisnya di mana", punya teori sendiri. "Ini jelas interferensi kuantum fotovoltaik, Budi," katanya suatu sore, sambil menyeruput kopi tubruk di balkonnya yang menghadap langsung ke balkon Budi. "Foton dari matahari, ketika mencapai intensitas tertentu, mulai berinteraksi aneh dengan elektron dalam serat optik. Mereka seperti... bergosip, mengganggu aliran informasi. Sains dasar, kok."
+
+Budi tidak yakin apakah 'sains dasar' melibatkan foton yang bergosip, tapi dia cukup putus asa untuk mencoba saran Pak Herman berikutnya: melapisi seluruh jendela apartemennya dengan aluminium foil. Hasilnya? Apartemennya jadi gelap gulita seperti gua, dia tersandung tiga kali dalam perjalanan ke dapur, dan kecepatan internetnya... sedikit membaik. Sedikit sekali. Cukup untuk membuat Budi curiga, tapi tidak cukup untuk membuatnya berhenti menabrak perabotan.
+
+### Satgas SPISD dan Seni Membentuk Komite untuk Tidak Melakukan Apa-Apa
+
+Masalah ini ternyata bukan hanya menimpa Budi dan para penghuni forum KeluhKesahKoneksi.net. Seluruh kota mulai merasakan dampaknya. Transaksi perbankan online melambat di jam sibuk siang hari. Produktivitas kantor menurun drastis karena karyawan tidak bisa mengakses *cloud* atau mengirim email berukuran besar. Layanan *ride-sharing* kacau karena peta digital gagal memuat. Puncaknya adalah ketika Bursa Efek lokal mengalami penundaan beberapa detik dalam menampilkan data harga saham, menyebabkan kepanikan singkat yang membuat beberapa investor menjual saham perusahaan es krim hanya karena mengira musim dingin datang lebih awal.
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas, merespons dengan cara yang paling mereka kuasai: membentuk satuan tugas. Lahirlah "Satgas Penyelidikan Interferensi Surya-Digital" (SPISD), sebuah komite yang terdiri dari berbagai pejabat dari departemen yang tampaknya tidak saling berhubungan (Departemen Komunikasi, Departemen Energi, Departemen Cuaca, dan entah kenapa, Departemen Perikanan). Rapat pertama mereka dilaporkan hanya menghasilkan kesepakatan tentang jenis kopi dan makanan ringan yang akan disajikan di rapat-rapat berikutnya.
+
+Sementara SPISD sibuk merancang logo dan kop surat resmi, Budi, didorong oleh keputusasaan dan teori 'gosip foton' Pak Herman, mulai melakukan observasi yang lebih sistematis. Dia memperhatikan sesuatu yang selama ini luput dari perhatiannya: panel-panel surya baru yang berkilauan di atap hampir setiap gedung tinggi di sekitarnya. Proyek "Energi Hijau Ibukota" yang ambisius itu baru saja selesai dipasang beberapa minggu lalu, bersamaan dengan dimulainya 'pancaroba fotobita' ini. Bentuk panelnya juga agak aneh, tidak seperti panel surya biasa, permukaannya memantulkan cahaya dengan pola geometris yang rumit.
+
+### Pencerahan yang Menyilaukan (dan Memperlambat Unduhan)
+
+Suatu sore yang sangat cerah, ketika kecepatan unduhnya nyaris nol, Budi sedang meratapi nasib serial Koreanya di balkon. Pak Herman muncul lagi, kali ini membawa sebuah perangkat aneh yang terlihat seperti pengering rambut yang dimodifikasi dengan antena televisi rusak. "Ini detektor spektrum elektromagnetik rakitan saya," katanya bangga. "Masih prototipe, tapi bisa menangkap anomali frekuensi."
+
+Pak Herman mengarahkan alatnya ke berbagai arah. Tidak ada yang menarik, sampai dia mengarahkannya ke gedung pencakar langit di seberang jalan yang atapnya dipenuhi panel surya baru itu. Alat itu menjerit melengking seperti kucing terjepit pintu. "Aha!" seru Pak Herman. "Bukan mataharinya langsung, Budi! Tapi pantulannya dari panel-panel itu! Mereka menghasilkan 'noise' frekuensi tinggi ketika terpapar sinar UV kuat!"
+
+Ternyata, dalam upaya mencapai efisiensi energi yang memecahkan rekor, para insinyur proyek "Energi Hijau Ibukota" secara tidak sengaja menciptakan panel surya yang, sebagai produk sampingan, memancarkan gelombang sampah digital pada spektrum frekuensi yang kebetulan sama dengan yang digunakan oleh sebagian besar infrastruktur komunikasi data kota. Semakin cerah matahari, semakin banyak energi yang dihasilkan, semakin banyak pula 'kebisingan data' yang dipancarkan, mengacaukan segalanya mulai dari sinyal Wi-Fi hingga transmisi fiber optik bawah tanah (yang ternyata tidak seimun itu terhadap gangguan frekuensi tinggi jika intensitasnya cukup kuat dan berasal dari ribuan sumber sekaligus). Ini bukan gosip foton, tapi lebih mirip konser *heavy metal* dadakan di jalur data.
+
+Penemuan ini, setelah melalui serangkaian presentasi PowerPoint yang membosankan dan memo antar-departemen yang membingungkan di hadapan SPISD, akhirnya diverifikasi. Kota menghadapi dilema: energi hijau atau internet cepat di siang hari?
+
+### Hidup Normal Kembali, Kurang Lebih, dengan Sedikit Filter
+
+Solusinya, seperti biasa, adalah kompromi yang tidak memuaskan semua pihak. Mengganti semua panel surya biayanya astronomis. Jadi, diputuskan untuk memasang filter khusus pada setiap panel. Filter ini berhasil meredam 'kebisingan data' hingga tingkat yang bisa ditoleransi, tapi juga sedikit mengurangi efisiensi energi panel tersebut. Sebuah ironi yang hanya bisa diapresiasi oleh birokrat dan filsuf.
+
+Bagi Budi, hidup kembali normal. Atau setidaknya, mendekati normal. Dia bisa kembali menonton koki pastri dan robot pembersih vakumnya kapan saja, meskipun kecepatan internet di siang hari tidak pernah kembali segagah dulu. Misteri absurd dalam hidupnya telah terpecahkan, meninggalkan sedikit kekosongan yang aneh.
+
+Untuk mengisi kekosongan itu, Budi menemukan hobi baru. Setiap sore, dia kini berdiri di balkonnya, bukan dengan laptop untuk tes kecepatan, tapi dengan teropong kecil dan buku catatan, mengamati panel surya di gedung seberang. Dia mencatat tingkat kilaunya, sudut pantulannya, bahkan mencoba menebak output energinya berdasarkan warna langit. Pak Herman kadang menemaninya, mereka berdua berdiskusi serius tentang efisiensi fotovoltaik dan degradasi sel silikon. Hidup memang aneh, pikir Budi, tapi setidaknya sekarang keanehannya bisa diukur dan dicatat. Dan yang terpenting, tidak ada lagi *buffering* di tengah adegan ciuman antara manusia dan mesin.
+
+---
+**Illustration:** "A comical scene inside a dimly lit apartment covered entirely in wrinkled aluminum foil. A frustrated man, Budi, wearing sunglasses indoors, stares at a laptop screen showing a snail icon on a speed test website. Outside the foil-covered window, intense sunlight glints off futuristic-looking solar panels on a nearby skyscraper, with visible 'noise' waves emanating from them and seemingly hitting a smoking Wi-Fi router placed near the window inside the apartment."

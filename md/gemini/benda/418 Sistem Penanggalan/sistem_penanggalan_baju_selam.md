@@ -1,0 +1,42 @@
+# Dekrit Helm Kuningan dan Kalender Kacau Balau
+
+## Departemen yang Seharusnya Tidak Pernah Ada
+
+Di sudut paling berdebu sebuah gedung pemerintahan yang megah—begitu megah hingga arsiteknya sendiri tersesat tiga kali saat peresmian dan akhirnya memutuskan untuk tinggal di ruang pantry lantai empat—berdirilah Departemen Sinkronisasi Temporal dan Regulasi Pakaian Selam (DSTdRPS). Sebagian besar orang, termasuk para pegawainya sendiri, tidak yakin seratus persen apa fungsi departemen ini. Namanya saja sudah merupakan hasil kompromi rapat komite selama enam bulan yang melibatkan perdebatan sengit tentang penggunaan koma Oxford dan apakah "Temporal" terdengar cukup penting.
+
+Kepala departemen saat ini adalah Bapak Budi Santoso, seorang pria yang antusiasmenya terhadap birokrasi hanya bisa disaingi oleh kecintaannya pada koleksi prangko bergambar varietas kubis langka. Tugas terbaru dan termegah yang mendarat di mejanya (setelah menempuh perjalanan birokratis yang melibatkan tiga formulir berbeda, satu materai, dan persetujuan dari Sub-bagian Validasi Stempel) adalah implementasi Sistem Penanggalan Nasional Terpadu (SPNT). Tujuannya mulia: menyatukan semua kalender regional, tradisional, dan kalender pribadi aneh yang dibuat orang untuk melacak hari ulang tahun kucing mereka, menjadi satu sistem tunggal yang efisien. Tentu saja, "efisien" dalam kamus pemerintah berarti "melibatkan lebih banyak kertas daripada hutan Amazon."
+
+## Sebuah Kesalahan Ketik yang Monumental (Atau Mungkin Tidak)
+
+Masalah dimulai ketika memo implementasi SPNT final diterbitkan. Di halaman 73, sub-bagian 12, paragraf C, butir ii, terdapat sebuah kalimat yang akan mengubah lanskap perkantoran di seluruh negeri: "Untuk memastikan keseragaman dan signifikansi momen pengumuman tanggal baru setiap awal bulan, petugas yang ditunjuk *wajib* mengenakan Baju Selam Standar Tipe-B (Helm Kuningan Opsional tapi Sangat Direkomendasikan) saat membacakan dekrit penanggalan."
+
+Terjadi keheningan kolektif di seluruh aparatur sipil negara ketika memo itu didistribusikan. Orang-orang membaca kalimat itu berulang kali. Beberapa mencoba membersihkan kacamata mereka. Yang lain diam-diam memeriksa apakah kopi pagi mereka secara tidak sengaja tercampur cairan pembersih lantai. Mungkinkah ini kesalahan ketik? Harusnya mungkin "Baju Seragam Standar Tipe-B"?
+
+Bapak Budi, bagaimanapun, melihatnya sebagai tantangan, sebuah kesempatan untuk menunjukkan dedikasi DSTdRPS. "Kesalahan ketik?" dengusnya pada rapat staf darurat. "Omong kosong! Ini jelas merupakan langkah strategis untuk menanamkan rasa hormat dan kekhidmatan pada sistem penanggalan kita yang baru! Bayangkan dampaknya! Keagungannya! Bobot historisnya!" Bobot historis, atau lebih tepatnya bobot literal helm kuningan, memang menjadi perhatian utama para pegawai yang kini mulai membayangkan leher mereka pegal.
+
+Sebuah teori alternatif yang beredar di kalangan pegawai rendahan (disampaikan melalui bisik-bisik di dekat mesin fotokopi yang selalu rusak) adalah bahwa ini bukan kesalahan ketik sama sekali. Konon, kepala bagian pengadaan, Pak Herman "Helm" Subagyo, memiliki saudara ipar yang baru saja bangkrut bisnis penyewaan kostum selam antik. Kebetulan yang sangat, sangat menguntungkan. Tentu saja, ini hanya spekulasi tak berdasar, seperti halnya sebagian besar kebijakan pemerintah. Sebagai narator yang berusaha objektif (meskipun sedikit bingung), saya tidak bisa memastikan kebenarannya, tapi aroma konspirasi dan kamper dari baju selam tua memang terasa samar-samar di udara.
+
+## Implementasi yang Basah dan Kikuk
+
+Maka dimulailah era baru dalam birokrasi Indonesia: Era Helm Kuningan. Setiap tanggal satu, di kantor-kantor pemerintahan dari Sabang sampai Merauke, pemandangan surealis tersaji. Seorang petugas yang malang, berkeringat deras di dalam baju selam kanvas tebal yang berbau seperti ikan mati dan harapan pupus, akan berdiri di depan mikrofon. Dengan suara teredam helm kuningan yang beratnya setara dengan bayi badak, ia akan membacakan tanggal resmi, nama hari pasaran Jawa yang baru (hasil algoritma komputer yang tampaknya didasarkan pada pola migrasi burung gereja), dan pengumuman penting lainnya seperti "Harap tidak memberi makan tupai di taman kantor."
+
+Proses mengenakan baju selam itu sendiri sudah merupakan sebuah epik. Dibutuhkan setidaknya dua orang asisten untuk membantu petugas masuk ke dalam kostum tersebut, mengencangkan baut-baut helm, dan memastikan selang udara (yang ironisnya tidak terhubung ke mana pun karena ini hanya untuk seremoni) tidak tersangkut gagang pintu. Beberapa kantor bahkan membentuk "Tim Pendukung Baju Selam" khusus, lengkap dengan pelatihan P3K untuk kasus hiperventilasi dan klaustrofobia akut.
+
+Salah satu petugas yang paling menderita adalah Daryono, staf DSTdRPS yang kebetulan memiliki alergi ringan terhadap logam campuran dan rasa takut irasional pada benda bulat besar di atas kepalanya. Setiap awal bulan adalah mimpi buruk baginya. "Tanggal hari ini adalah..." suaranya menggema aneh di dalam helm, "...tanggal satu... bulan... uh... saya tidak bisa lihat kalendernya dari sini... bisakah seseorang mendekatkannya?"
+
+Sistem Penanggalan Nasional Terpadu itu sendiri ternyata tak kalah kacaunya. Algoritma penentuan hari libur tampaknya sering bertentangan dengan dirinya sendiri. Suatu bulan, Hari Raya Kuningan jatuh pada hari Selasa, Rabu, *dan* Jumat minggu depannya, sementara Hari Buruh Internasional secara misterius dipindahkan ke tanggal 31 Februari (sebuah tanggal yang, menurut kalender lama yang waras, tidak ada). Protes bermunculan, tapi sulit untuk mengajukan keluhan serius ketika pejabat yang berwenang menanggapinya dari balik helm selam kuningan.
+
+## Katup Penyelamat yang Tak Terduga
+
+Kekacauan ini mencapai puncaknya ketika sebuah krisis nasional terjadi. Sistem komputer pusat yang mengatur irigasi nasional mengalami gangguan—sesuatu yang berkaitan dengan pembagian nol oleh seekor kecoa yang secara tidak sengaja merayap ke dalam server. Para insinyur terbaik dipanggil, namun mereka kebingungan.
+
+Saat itulah Daryono, yang kebetulan sedang bersiap untuk ritual pengumuman tanggal bulan berikutnya (meskipun ini baru pertengahan bulan, jadwalnya memang sekacau itu), tanpa sengaja menyenggol sebuah katup kecil di sisi helm kuningan antiknya. Katup itu, yang selama ini dianggap hanya hiasan tak berguna—mungkin dulunya berfungsi untuk mengeluarkan uap atau sesuatu—ternyata mengeluarkan suara mendesis frekuensi tinggi yang aneh.
+
+Secara ajaib, desisan itu, melalui serangkaian kebetulan fisika akustik yang terlalu rumit dan membosankan untuk dijelaskan di sini, berinterferensi dengan sinyal gangguan pada server irigasi. Sistem kembali normal. Para insinyur tercengang. Pemerintah mengklaim ini adalah bagian dari "desain ketahanan sistem yang canggih." Daryono dipuji sebagai pahlawan, meskipun ia sendiri tidak tahu apa yang telah dilakukannya selain hampir pingsan karena kekurangan oksigen di dalam helmnya.
+
+Sebagai penghargaan, sebuah peraturan baru diterbitkan: setiap kantor irigasi kini *wajib* memiliki satu Baju Selam Standar Tipe-B (dengan katup fungsional) untuk "keperluan darurat kalibrasi frekuensi sonik." Bisnis saudara ipar Pak Herman "Helm" Subagyo pun semakin moncer.
+
+Dan begitulah, sistem penanggalan mungkin tetap kacau, birokrasi tetap absurd, tapi setidaknya sawah-sawah di seluruh negeri kini terairi dengan baik, berkat sebuah baju selam tua, sebuah katup misterius, dan tingkat inkompetensi yang hanya bisa dicapai oleh institusi berskala besar. Bapak Budi Santoso menulis memo panjang tentang sinergi antara regulasi temporal dan teknologi akuatik, sementara Daryono mulai mempertimbangkan karir sebagai penyelam profesional sungguhan. Setidaknya di laut, helm itu ada gunanya.
+
+---
+**Illustration:** "A sweaty, nervous office clerk wearing a ridiculously oversized, antique brass diving helmet and suit, standing awkwardly at a podium in a drab government office. He's trying to read a complex calendar chart held up by two other bewildered clerks. The air hose from the helmet dangles uselessly, nearly tripping one of the assistants. On the wall behind him, a poster reads 'Selamat Datang di Era Helm Kuningan!' in slightly crooked letters."

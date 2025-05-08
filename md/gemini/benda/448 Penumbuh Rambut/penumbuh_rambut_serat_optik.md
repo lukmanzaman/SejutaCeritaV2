@@ -1,0 +1,40 @@
+# Rambut Berkecepatan Cahaya
+
+## Krisis Kulit Kepala dan Kabel Semrawut
+
+Barnaby Buttercup menatap cermin dengan intensitas yang biasanya hanya diperuntukkan bagi penjinak bom yang sedang memilih antara kabel merah atau biru. Masalahnya jauh lebih personal, namun tak kalah eksplosif bagi egonya: garis rambutnya tidak hanya mundur, tapi seolah sedang melakukan evakuasi strategis besar-besaran dari dahinya. Setiap helai yang rontok terasa seperti satu lagi prajurit yang gugur dalam pertempuran melawan kebotakan yang tak terhindarkan.
+
+Di tengah keputusasaan inilah Barnaby menemukan secercah harapan, atau lebih tepatnya, sebotol cairan berwarna ambigu yang menjanjikan keajaiban. "Follicle Fusion Forte," demikian tertera pada labelnya, dihiasi gambar kepala dengan rambut lebat yang tampak mencurigakan hasil rekayasa digital. Brosurnya penuh dengan istilah-istilah seperti "resonansi bio-keratin" dan "stimulasi matriks dermal kuantum," yang terdengar cukup ilmiah untuk membuatnya terkesan, namun cukup samar untuk tidak berarti apa-apa. Barnaby, dalam kondisi rentan, membelinya.
+
+Sementara Barnaby memulai ritual pengolesan Follicle Fusion Forte dengan kesungguhan seorang alkemis, lingkungan tempat tinggalnya sedang dilanda kekacauan jenis lain. Perusahaan "KilatKoneksi Kargo Komunikasi"—nama yang seolah dipilih oleh komite yang mabuk teh kamomil—sedang memasang jaringan serat optik terbaru. Prosesnya melibatkan penggalian parit serampangan, tumpukan tanah di trotoar, dan para pekerja berseragam oranye yang tampak lebih bingung daripada sibuk. Mereka memasang kabel-kabel mengilap itu dengan semangat yang lebih mengutamakan kecepatan daripada akurasi, sering kali mengabaikan panduan kedalaman minimal yang diteriakkan oleh seorang wanita paruh baya galak dari seberang jalan.
+
+## Pertumbuhan Aneh dan Gangguan Digital
+
+Beberapa minggu berlalu. Barnaby, dengan gembira namun waspada, mulai melihat hasil. Bukan hanya titik-titik hitam halus, tapi tunas-tunas rambut yang tumbuh dengan kecepatan yang mengkhawatirkan, seolah diberi pupuk hormonal super. Namun, ada yang aneh. Pertumbuhannya tidak merata. Beberapa area di kepalanya kini menyerupai hutan hujan tropis mini, sementara area lain masih tandus seperti gurun Sahara. Yang lebih aneh, rambutnya terkadang terasa... hangat. Dan sedikit berdengung.
+
+Pada saat yang sama, jaringan serat optik KilatKoneksi mulai menunjukkan perilaku eksentrik. Beberapa warga melaporkan kecepatan internet yang melampaui batas teoritis fisika pada pukul 3 pagi, diikuti oleh pemadaman total saat jam sibuk. Yang lain mengklaim mendengar bisikan samar—seperti ringkasan berita cuaca atau kutipan acak dari ensiklopedia—dari router mereka. Barnaby sendiri mengalami lonjakan kecepatan unduh yang absurd saat ia sedang menggaruk kepalanya yang gatal (dan kini berhutan lebat di beberapa bagian).
+
+"Pasti cuma kebetulan," gumam Barnaby pada pantulan dirinya di cermin, sambil mengagumi sekaligus merasa ngeri pada petak rambut baru yang tumbuh hampir satu sentimeter dalam semalam. Ia mencoba mengabaikan fakta bahwa tetangganya, Pak Broto, yang juga pengguna Follicle Fusion Forte, baru-baru ini mengeluh bahwa televisinya mulai secara otomatis menyiarkan saluran belanja berbahasa Korea setiap kali ia menyisir rambutnya yang baru tumbuh.
+
+Wanita paruh baya galak yang diketahui bernama Bu Primrose Periwinkle, seorang pensiunan inspektur tata kota dengan obsesi pada peraturan kedalaman utilitas bawah tanah, terus berpatroli di lingkungan itu dengan meteran di tangan. "Saya bilang juga apa! Kurang dari 60 sentimeter! Ini bencana yang menunggu untuk terjadi!" teriaknya pada kru KilatKoneksi yang sudah pindah ke blok lain. Tak ada yang mendengarkan. Bagaimanapun, apa hubungannya kedalaman kabel fiber optik dengan rambut orang atau siaran televisi berbahasa Korea?
+
+## Pengungkapan Polimerik dan Resonansi Folikular
+
+Jawabannya, tentu saja, sangat rumit dan sepenuhnya tidak masuk akal, kecuali dalam alam semesta di mana produk kosmetik dan infrastruktur telekomunikasi dapat bersekongkol secara tidak sengaja. Kebenaran terungkap melalui serangkaian email yang bocor dari divisi Riset dan Pengembangan (yang sudah lama bangkrut) dari sebuah perusahaan teknologi gagal bernama "Synaptic Solutions."
+
+Ternyata, bahan aktif utama dalam Follicle Fusion Forte bukanlah penemuan ajaib untuk rambut, melainkan sebuah polimer bio-resonansi yang dirancang oleh seorang ilmuwan eksentrik bernama Dr. Quentin Quibble. Tujuannya? Menciptakan cara untuk mengirimkan data internet berkecepatan tinggi melalui jaringan biologis—khususnya, sistem saraf tikus laboratorium (proyek ini dihentikan setelah insiden di mana seekor tikus secara tidak sengaja mengunduh seluruh arsip film bisu Swedia ke otaknya). Formula polimer yang gagal itu dijual murah ke sebuah perusahaan kosmetik yang lebih tertarik pada kata "bio-resonansi" yang terdengar canggih daripada memahami apa artinya.
+
+Masalahnya adalah, polimer ini sangat sensitif terhadap frekuensi elektromagnetik tertentu. Dan kebetulan, kabel serat optik KilatKoneksi, yang dipasang dengan buruk (terlalu dekat ke permukaan, persis seperti yang dikhawatirkan Bu Primrose) dan dengan pelindung sinyal berkualitas rendah untuk menghemat biaya, memancarkan frekuensi yang *tepat* untuk mengaktifkan polimer Dr. Quibble yang kini bersemayam di kulit kepala Barnaby dan Pak Broto.
+
+Interaksi ini tidak hanya memicu pertumbuhan rambut yang gila-gilaan (efek samping yang sama sekali tidak terduga dari stimulasi folikel oleh gelombang data), tetapi juga mengubah kulit kepala pengguna menjadi... yah, semacam antena biologis penerima data. Kecepatan internet super cepat? Itu adalah data yang secara tidak sengaja dialirkan melalui kepala mereka. Rambut yang hangat dan berdengung? Itu adalah efek resonansi jaringan. Pertumbuhan tidak merata? Kemungkinan disebabkan oleh gangguan sinyal lokal atau area dengan penerimaan data yang lebih baik di kulit kepala. Saluran belanja Korea Pak Broto? Mungkin kepalanya secara tidak sengaja menangkap sinyal satelit liar.
+
+## Era Baru Perawatan Rambut dan Pita Lebar Pribadi
+
+Kekacauan pun terjadi. Orang-orang dengan rambut Follicle Fusion Forte menemukan bahwa mereka bisa streaming film definisi tinggi hanya dengan memikirkan judulnya, meskipun kadang-kadang diselingi oleh iklan pop-up mental yang mengganggu. KilatKoneksi menghadapi gelombang tuntutan hukum, bukan karena layanan yang buruk, tetapi karena "integrasi jaringan biologis tanpa persetujuan." Perusahaan kosmetik di balik Follicle Fusion Forte, dalam sebuah manuver pemasaran yang berani namun bodoh, mencoba mengganti nama produknya menjadi "NeuroLink Scalp Enhancer: Tingkatkan Rambut dan Bandwidth Anda!"
+
+Barnaby Buttercup kini memiliki rambut paling lebat di lingkungannya, meskipun ia harus berhati-hati agar tidak terlalu dekat dengan menara pemancar radio atau ia akan mulai menyiarkan ramalan cuaca maritim secara tak sadar. Pak Broto menemukan ceruk pasar baru dengan menyewakan kapasitas bandwidth kepalanya kepada para gamer online.
+
+Dan Bu Primrose Periwinkle? Ia merasa sangat puas. Ia membingkai salinan artikel berita tentang skandal "Rambut Fiber Optik" dan menggantungnya di ruang tamu. Di bawahnya, ia menambahkan catatan tulisan tangan: "Sudah kubilang, kedalaman itu penting." Dunia mungkin menjadi tempat yang lebih aneh, tetapi setidaknya, peraturan telah terbukti benar. Masa depan perawatan rambut dan konektivitas internet baru saja menjadi jauh lebih kusut.
+
+---
+**Illustration:** "A man with wildly patches of incredibly thick, antenna-like hair sprouting unevenly from his scalp, looking bewildered as faint digital code seems to shimmer around his head. In the background, clueless workers are messily burying fiber optic cables very close to the surface of a suburban lawn, while an angry-looking woman measures the trench depth with a tape measure."

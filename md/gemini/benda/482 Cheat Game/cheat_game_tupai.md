@@ -1,0 +1,46 @@
+# Operasi Kacang Tak Terhingga
+
+## Departemen Kekecewaan Digital
+
+Barnaby Plint menghabiskan sebagian besar hidupnya di bawah pendaran lampu neon yang memiliki kemampuan unik untuk membuat kulit pucat tampak lebih pucat dan semangat hidup terkuras lebih cepat daripada baterai ponsel murah di tengah konser rock. Pekerjaannya di Divisi Input Data Monoton Tingkat Menengah Tiga, sebuah entitas birokrasi yang namanya saja sudah cukup untuk memicu tidur siang mendadak, melibatkan pemindahan angka-angka dari satu spreadsheet ke spreadsheet lain. Ini adalah jenis pekerjaan yang membuat orang merenungkan pilihan hidup mereka, atau setidaknya, jenis kopi instan apa yang paling tidak terasa seperti air bekas cucian kaus kaki.
+
+Suatu Selasa pagi yang sangat Selasa, Barnaby menemukan dirinya menatap layar komputernya dengan intensitas yang biasanya hanya diperuntukkan bagi penampakan UFO atau diskon besar-besaran pada produk keju impor. Bukan, dia tidak sedang bekerja. Dia sedang menelusuri sudut-sudut tergelap internet, tempat di mana logika menyerah dan harapan palsu dijual dalam kemasan blister. Matanya terpaku pada sebuah iklan mencolok: "OMNICHEAT 3000: Kode Curang untuk Kehidupan Nyata! Uang Tak Terbatas! Keberuntungan Instan! Hama Taman Terkendali! Hanya £19.99 (Ditambah Biaya Penanganan yang Mengejutkan)!"
+
+Otak Barnaby, yang biasanya sibuk menghitung berapa banyak penjepit kertas yang hilang dari mejanya setiap minggu, tiba-tiba berputar kencang. Kode curang. Untuk kehidupan nyata. Ini adalah solusi elegan yang selama ini dicarinya! Sebuah jalan pintas keluar dari labirin mediokritas spreadsheet! Tentu saja, bagian tentang "Hama Taman Terkendali" terdengar agak aneh, tapi siapa tahu? Mungkin itu fitur bonus. Dengan gemetar antisipasi (dan sedikit keraguan yang dengan cepat ditepisnya), Barnaby mengklik "Beli Sekarang". Dia juga ingat, secara samar-samar, bahwa dia memiliki alergi kacang yang agak parah, sebuah detail yang tampak tidak relevan saat itu, seperti mengingat warna kaus kaki astronot pertama di bulan.
+
+## Kedatangan Perangkat Ajaib (Atau Sesuatu Seperti Itu)
+
+Seminggu kemudian, sebuah paket kecil yang penyok tiba. OmniCheat 3000 tampak seperti remote TV yang ditolak pabrik karena terlalu menyedihkan. Plastiknya tipis, tombol-tombolnya goyah, dan instruksinya dicetak pada selembar kertas tisu dengan font Comic Sans. Instruksi itu sendiri lebih mirip teka-teki silang yang dibuat oleh seseorang yang baru belajar bahasa: "Arahkan ke Target Realitas. Masukkan Kode Keinginan. Tekan ENTER (Tombol Merah Besar yang Mungkin Tidak Berfungsi). Hasil Bervariasi. Tidak Ada Pengembalian Dana."
+
+Barnaby memutuskan untuk memulai dengan yang besar: uang tak terbatas. Dia mengarahkan OmniCheat 3000 ke layar komputernya yang menampilkan saldo banknya yang menyedihkan. Dengan jari gemetar, dia memasukkan kode yang tertera di secarik kertas lain yang ditemukan di dasar kotak: ATAS, ATAS, BAWAH, BAWAH, KACANG KENARI, KACANG METE, ENTER. Ada bunyi 'klik' yang tidak meyakinkan. Saldo banknya tetap sama. Kekecewaan mulai merayap masuk, dingin dan akrab seperti gagang pintu kantor di pagi hari.
+
+"Mungkin perlu kalibrasi," gumam Barnaby, lebih pada dirinya sendiri daripada pada Brenda, rekan kerjanya di seberang kubikel yang sedang asyik merajut sesuatu yang tampak seperti penutup teko berbentuk alpaka. Dia melirik ke luar jendela, ke arah taman kecil yang terjepit di antara gedung kantor mereka dan sebuah toko roti artisan yang menjual roti seharga ginjal kecil. Di sana, seekor tupai—spesimen yang tampak luar biasa sombong dan berbulu lebat yang diam-diam Barnaby juluki 'Sang Baron'—sedang duduk di dahan pohon ek.
+
+Dan saat itulah Barnaby melihatnya. Di kaki pohon, tepat di bawah Sang Baron, beberapa biji ek muncul entah dari mana. Lalu beberapa lagi. Lalu selusin. Dalam hitungan menit, tumpukan kecil biji ek terbentuk. Sang Baron memandang tumpukan itu, lalu ke langit, lalu kembali ke tumpukan, dengan ekspresi yang Barnaby terjemahkan sebagai kepuasan yang mendalam.
+
+"Aha!" seru Barnaby pelan, membuat Brenda tersentak dan hampir menusuk jarinya dengan jarum rajut. "Dia bekerja! Hanya saja... targetnya sedikit meleset. Mungkin perlu penyesuaian frekuensi." Barnaby, sang narator yang kini sepenuhnya tidak dapat diandalkan dalam penilaiannya sendiri, merasa secercah harapan. Perangkat itu berfungsi! Hanya masalah waktu sebelum dia bisa mengarahkannya dengan benar.
+
+## Eskalasi Ekologis yang Tidak Diinginkan
+
+Hari berikutnya, tumpukan biji ek itu tidak lagi kecil. Tingginya sudah mencapai lutut bangku taman terdekat. Sang Baron kini tampak seperti raja kecil di atas singgasana kacangnya, sementara tupai-tupai lain berkumpul di pinggiran, tampak bingung dan sedikit iri.
+
+Pada hari Rabu, tumpukan itu telah menelan bangku taman sepenuhnya dan mulai merambah ke petak bunga marigold yang dirawat dengan susah payah oleh petugas kebersihan gedung. Berita lokal mengirim seorang reporter magang yang tampak ketakutan untuk meliput "Fenomena Kacang Misterius Elm Street." Brenda, dengan keceriaan abadinya, menyarankan agar Barnaby mencoba biji bunga matahari organik barunya. "Kau tampak sedikit tegang, Barnaby," katanya, tidak menyadari bahwa sumber ketegangan Barnaby sedang menciptakan krisis ekologis mini di luar jendela.
+
+Barnaby mulai panik. OmniCheat 3000 tampaknya hanya memiliki satu pengaturan: "Lebih Banyak Biji Ek untuk Tupai Itu." Setiap upaya untuk memasukkan kode lain atau bahkan mematikan perangkat hanya menghasilkan lebih banyak biji ek yang muncul, seolah-olah perangkat itu menertawakan usahanya dengan cara yang paling pasif-agresif. Dia membaca ulang instruksi kertas tisu itu, mencari petunjuk tersembunyi. Satu-satunya hal baru yang dia temukan adalah cetakan kecil di bagian bawah: "Peringatan: Dapat menyebabkan efek samping tak terduga pada fauna lokal dan individu dengan alergi kacang." Ah. Detail kecil itu.
+
+## Klimaks Alergi dan Absurditas Birokrasi
+
+Pada hari Jumat, gunung biji ek itu telah mencapai ketinggian yang mengkhawatirkan. Ujungnya hampir menyentuh jendela lantai dua kantor mereka. Jalanan di bawah mulai tertutup lapisan biji ek yang licin. Sang Baron kini tak terlihat, mungkin sedang tidur siang di istana kacangnya. Barnaby, dalam upaya terakhir yang putus asa, membawa OmniCheat 3000 ke dekat jendela, berpikir mungkin jarak yang lebih dekat akan membantu.
+
+Saat itulah bencana terjadi. Tangannya yang berkeringat kehilangan cengkeraman pada plastik murah itu. OmniCheat 3000 jatuh dari tangannya, memantul sekali di kusen jendela, dan mendarat dengan bunyi 'plop' lembut di dasar gunung biji ek.
+
+"Tidak!" pekik Barnaby. Tanpa berpikir, didorong oleh kepanikan kehilangan satu-satunya (walaupun sangat cacat) harapannya, dia menjulurkan kepalanya keluar jendela, mencoba meraih perangkat itu. Kesalahan fatal. Udara di sekitar gunung biji ek itu tebal dengan debu kacang mikroskopis. Alergi Barnaby, yang biasanya hanya menyebabkan gatal-gatal ringan jika dia tidak sengaja menyentuh selai kacang, bereaksi terhadap paparan masif ini dengan cara yang spektakuler dan mengerikan.
+
+Dalam hitungan detik, wajahnya mulai membengkak. Matanya menyipit menjadi celah kecil. Lehernya menghilang ke dalam lipatan kulit yang membengkak. Dia terengah-engah, mengeluarkan suara mirip peluit kapal uap yang bocor. Brenda menjerit.
+
+Paramedis tiba tak lama kemudian, wajah mereka menunjukkan campuran kebingungan profesional dan kekaguman murni pada pemandangan yang menyambut mereka: seorang pria membengkak seperti balon parade raksasa terjepit di jendela lantai dua, di atas gunung biji ek terbesar yang pernah ada di belahan bumi utara, sementara seekor tupai (yang entah bagaimana berhasil keluar dari tumpukan itu) duduk di puncak, membersihkan kumisnya dengan tenang. Mengevakuasi Barnaby terbukti sulit, melibatkan tangga, tali, dan banyak diskusi tentang apakah mereka harus memanggil tim ahli kacang.
+
+OmniCheat 3000 akhirnya tersapu oleh petugas kebersihan jalan keesokan paginya, dikira sebagai sampah elektronik biasa. Gunung biji ek itu, setelah perdebatan panjang di dewan kota mengenai biaya pemindahan dan dampak lingkungan, secara resmi dinyatakan sebagai "Instalasi Seni Ekologis Sementara" dan dibiarkan begitu saja. Barnaby pulih, meskipun dengan trauma baru terhadap taman, hewan pengerat kecil, dan penawaran online yang terlalu bagus untuk menjadi kenyataan. Dia kembali ke pekerjaan input datanya, kini sedikit lebih lembap, dan jauh lebih menghargai kebosanan yang bisa diprediksi. Sang Baron? Dia terakhir terlihat mencoba menukar biji ek dengan kacang mete di toko roti artisan. Rupanya, bahkan kelimpahan tak terbatas pun bisa membosankan.
+
+---
+**Illustration:** "A comically swollen man resembling a pufferfish, wearing an office shirt and tie, is stuck halfway out of a second-story office window overlooking a ridiculously enormous mountain of acorns that fills a small park below. At the very peak of the acorn mountain sits a single, very smug-looking squirrel, meticulously grooming its whiskers, oblivious to the chaos. The overall style should be cartoonish and absurd."

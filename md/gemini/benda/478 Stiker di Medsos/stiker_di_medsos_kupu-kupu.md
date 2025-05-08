@@ -1,0 +1,44 @@
+# Algoritma Kepak Sayap Digital
+
+## Tentang Obsesi, Serangga, dan Notifikasi yang Tak Kunjung Padam
+
+Algernon Finch bukanlah tipe orang yang mudah terobsesi. Paling tidak, itulah yang selalu ia katakan pada cermin setiap pagi, tepat sebelum menghabiskan tiga jam berikutnya memburu Stiker Kupu-kupu Digital Seri "Chrono-Lepidoptera" edisi terbatas di aplikasi sosial media paling hip saat itu, 'Pikl'. Pikl, dengan motonya yang membingungkan, "Bagikan Pikiran Acar Anda!", telah meluncurkan seri stiker ini dengan gembar-gembor setara penemuan benua baru. Ada 500 jenis kupu-kupu digital, masing-masing dengan animasi kepakan sayap yang unik dan, konon katanya, mampu meningkatkan kadar serotonin pengguna sebesar 0.003% per penayangan. Algernon sudah mengumpulkan 498. Hanya dua lagi. Dua kupu-kupu digital terkutuk yang memisahkannya dari... yah, dia tidak yakin dari apa. Mungkin rasa puas sesaat sebelum Pikl merilis seri baru Stiker Kumbang Berkilau.
+
+Kupu-kupu yang paling sulit didapat adalah "Monarch Melankolis" (#488) dan "Admiral Merah Marah" (#102). Rumor di forum-forum Pikl (yang memerlukan tiga lapis verifikasi dan pengorbanan waktu tidur yang signifikan untuk diakses) menyebutkan bahwa Monarch hanya muncul jika pengguna berhasil mengunggah foto roti panggang yang tingkat kegosongannya berada di antara Pantone 7513 C dan 7514 C tepat pada pukul 03:17 dini hari saat bulan sedang dalam fase cembung awal. Sementara Admiral Merah Marah diduga hanya bisa diperoleh dengan memberikan komentar berisi tepat 77 kata sifat yang mendeskripsikan warna biru pada unggahan orang lain yang berisi gambar kucing mengenakan topi ulang tahun. Algernon sudah mencoba keduanya. Berkali-kali. Dapurnya kini dipenuhi tumpukan roti panggang dengan tingkat kegosongan yang bervariasi secara menyedihkan, dan riwayat komentarnya di Pikl membuatnya tampak seperti penyair warna biru yang sedang mengalami krisis paruh baya.
+
+## Fenomena Aneh di Departemen Entomologi yang Kurang Dana
+
+Sementara Algernon berjuang dengan eksistensi digitalnya, di seberang kota, di sudut berdebu Universitas Negeri Lokal Yang Namanya Susah Diingat (UNLYNSD), Dr. Phileas Foggerty, kepala departemen entomologi (yang juga merangkap sebagai staf kebersihan paruh waktu departemen tersebut karena pemotongan anggaran), menggaruk kepalanya yang mulai botak. Di hadapannya terbentang peta migrasi spesies *Papilio Nebulosus*, atau Kupu-kupu Kabut Pemalu, spesies lokal yang terkenal karena... yah, karena sangat pemalu dan jarang terlihat.
+
+Yang aneh adalah, pola migrasi tahun ini benar-benar kacau. Alih-alih terbang ke selatan menuju padang bunga liar seperti nenek moyang mereka selama ribuan tahun, sekawanan besar *Papilio Nebulosus* terlihat terbang dalam formasi spiral yang membingungkan di atas menara pemancar sinyal telepon seluler di pusat kota. Beberapa bahkan dilaporkan mencoba masuk ke jendela kantor-kantor yang memancarkan cahaya layar komputer pada malam hari.
+
+"Ini tidak masuk akal," gumam Dr. Foggerty pada koleksi kumbang keringnya (yang tidak menjawab, tentu saja, karena mereka sudah kering dan merupakan kumbang). "Pola ini... seperti... seperti mereka sedang mencoba... me-refresh feed?" Ia mencatat anomali ini dalam jurnalnya, di antara catatan tentang kekurangan dana untuk membeli jaring baru dan keluhan tentang mesin kopi yang hanya bisa menghasilkan air panas berwarna coklat samar.
+
+Teori Dr. Foggerty berkisar dari perubahan medan magnet bumi, polusi cahaya ekstrem, hingga kemungkinan bahwa kupu-kupu itu secara kolektif sedang bosan dengan rute migrasi yang itu-itu saja. Ia belum mempertimbangkan hipotesis Stiker Kupu-kupu Digital Pikl, terutama karena anggaran departemennya bahkan tidak cukup untuk membeli paket data internet yang layak.
+
+## Titik Temu yang Tidak Disengaja dan Sangat Absurd
+
+Pagi itu, Algernon, dengan mata merah karena begadang mencoba memanggang roti dengan presisi seorang ahli bedah saraf, memutuskan untuk mencari udara segar. Ia berjalan tanpa tujuan, ponsel masih tergenggam erat, jarinya secara refleks menggulir feed Pikl. Tiba-tiba, notifikasi! Seseorang dengan nama pengguna "AhliSerangga77" (yang tak lain adalah Dr. Foggerty yang akhirnya berhasil mendapat akses wifi gratis di kedai kopi terdekat) mengunggah foto buram seekor *Papilio Nebulosus* yang hinggap di antena mobilnya, dengan caption: "Perilaku aneh. Kupu-kupu ini tampak tertarik pada sinyal digital? Perlu riset lebih lanjut (dan dana)."
+
+Algernon hampir mengabaikannya, tapi sesuatu menarik perhatiannya. Warna sayap kupu-kupu di foto itu... coraknya... ada kemiripan yang luar biasa dengan Stiker Monarch Melankolis (#488) yang menghantui mimpinya. Tanpa pikir panjang, didorong oleh kombinasi kurang tidur dan kafein murahan, Algernon mengetik komentar: "Ini mirip Stiker Pikl #488! Apakah Anda punya duplikat Admiral Merah Marah (#102) untuk ditukar?"
+
+Di kedai kopi, Dr. Foggerty mengerutkan kening membaca komentar aneh itu. "Stiker Pikl? Admiral Merah Marah? Apa orang ini mabuk lem?" gumamnya. Namun, saat ia hendak membalas dengan ketus, seekor kupu-kupu lain, kali ini dengan corak merah menyala yang khas, menabrak jendela kedai kopi tepat di depan wajahnya, seolah tersinggung oleh penyebutan namanya. Kupu-kupu itu tampak... marah. Persis seperti deskripsi Admiral Merah Marah.
+
+Dr. Foggerty menjatuhkan cangkir kopinya. Kebetulan? Atau apakah ia baru saja tersandung pada fenomena bio-digital paling absurd dalam sejarah entomologi?
+
+## Penjelasan yang Lebih Aneh dari Masalahnya
+
+Ternyata, kebenarannya jauh lebih aneh dan melibatkan sebuah sub-departemen pemerintah yang sangat rahasia bernama Biro Regulasi Getaran Antena dan Fauna Terbang (BRGAFT). Bertahun-tahun lalu, BRGAFT menemukan bahwa frekuensi tertentu yang dipancarkan oleh menara seluler secara tidak sengaja selaras dengan pola navigasi bawaan beberapa spesies kupu-kupu, termasuk *Papilio Nebulosus* yang malang. Alih-alih memperbaiki masalah frekuensi (yang akan memakan biaya mahal dan melibatkan banyak formulir), BRGAFT mengambil jalan pintas yang lebih birokratis: mereka bekerja sama dengan pengembang aplikasi populer seperti Pikl.
+
+Tujuannya? Menciptakan "umpan digital". Stiker-stiker Chrono-Lepidoptera dirancang dengan pola visual dan metadata tersembunyi yang, ketika diunggah atau dibagikan secara massal, menghasilkan gelombang mikro digital spesifik yang secara halus "mengarahkan" kupu-kupu yang kebingungan menjauh dari area perkotaan padat dan kembali ke habitat alami mereka (atau setidaknya ke taman kota terdekat yang memiliki sinyal wifi buruk). Algoritma Pikl yang rumit untuk mendapatkan stiker langka sebenarnya adalah cara BRGAFT untuk memastikan "umpan" tersebar secara geografis dan temporal dengan pola yang optimal untuk menggiring kupu-kupu. Monarch Melankolis dan Admiral Merah Marah adalah stiker "pengarah utama" untuk kelompok kupu-kupu yang paling keras kepala.
+
+Algernon, dalam obsesinya mengumpulkan gambar digital kupu-kupu, tanpa sadar telah menjadi salah satu gembala digital paling efektif untuk populasi *Papilio Nebulosus* lokal. Kegagalannya mendapatkan dua stiker terakhir sebenarnya adalah bagian dari desain BRGAFT untuk menjaga agar beberapa kupu-kupu tetap berada di area tertentu sebagai "kelompok kontrol".
+
+Ketika Algernon akhirnya bertemu Dr. Foggerty (setelah serangkaian kesalahpahaman yang melibatkan jaring kupu-kupu dan tuduhan pencurian properti intelektual digital), dan kebenaran yang absurd ini terungkap (berkat bocoran memo internal BRGAFT yang tidak sengaja terunggah ke Pikl oleh seorang pegawai magang yang mengira itu adalah filter foto baru), keduanya hanya bisa terdiam.
+
+Algernon menatap koleksi 498 stiker kupu-kupunya dengan pandangan baru. Ia bukan sekadar kolektor. Ia adalah pion dalam skema birokrasi-digital-ekologis yang rumit. Dr. Foggerty mulai merencanakan proposal penelitian baru, berjudul: "Dampak Notifikasi Push Terhadap Pola Kawin *Papilio Nebulosus*: Sebuah Studi Awal (Membutuhkan Dana Mendesak)".
+
+Di luar, seekor Monarch Melankolis terbang melewati jendela, kepakan sayapnya tampak sedikit lebih cepat dari biasanya. Mungkin ia baru saja melihat notifikasi diskon di toko bunga online. Siapa tahu? Di dunia yang terhubung secara aneh ini, segalanya mungkin terjadi. Algernon memutuskan dia mungkin akan mulai mengoleksi Stiker Kumbang Berkilau saja. Setidaknya kumbang tidak terlalu dramatis. Mungkin.
+
+---
+**Illustration:** "A man with tired eyes (Algernon) frantically taking pictures of slightly burnt toast with his phone, while outside his kitchen window, a swarm of real, colourful butterflies spiral chaotically around a cellphone tower under a crescent moon. In the corner, a nerdy scientist (Dr. Foggerty) looks bewildered at a butterfly banging against a coffee shop window displaying a social media feed on a tablet."

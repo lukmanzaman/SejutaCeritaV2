@@ -1,0 +1,40 @@
+# Bubuk Putih Penyelamat Peradaban
+
+## Awal Mula yang Agak Lengket
+
+Dunia berakhir bukan dengan ledakan dahsyat atau invasi alien bermata tiga yang fasih berbahasa Esperanto, melainkan dengan sesuatu yang lebih… lembap. Dimulai pada suatu Selasa pagi yang membosankan, ketika laporan pertama muncul tentang orang-orang yang berjalan sempoyongan dengan tatapan kosong dan keinginan tak terpuaskan untuk menggigit sesama—bukan karena lapar biasa, tetapi lebih karena semacam dorongan biologis yang sangat tidak sopan. Para ahli menyebutnya Sindrom Agresi Pasca-Mortem Spontan, atau SAPMS, karena kedengarannya lebih ilmiah daripada "kiamat zombie sialan."
+
+Pemerintah, tentu saja, bereaksi dengan efisiensi birokratis yang menakjubkan. Mereka membentuk komite, sub-komite, gugus tugas antar-komite, dan bahkan kelompok kerja pra-komite untuk mempelajari kemungkinan pembentukan komite ad-hoc. Sementara itu, populasi SAPMS, atau "Si Lamban," begitu julukan populer mereka karena kecepatan gerak mereka yang setara siput mabuk, terus bertambah. Senjata api? Hanya membuat lubang di tubuh mereka yang sudah tidak terlalu peduli soal integritas struktural. Ledakan? Hanya menyebarkan potongan-potongan kecil Si Lamban yang tetap berusaha menggigit pergelangan kaki Anda.
+
+Situasi tampak suram, atau setidaknya sangat merepotkan, terutama bagi petugas kebersihan kota yang kini menghadapi tantangan baru dalam manajemen limbah organik yang sangat agresif.
+
+## Penemuan yang Mengubah Segalanya (Secara Kebetulan)
+
+Di tengah kekacauan yang terorganisir dengan buruk ini, hiduplah seorang wanita bernama Puan Larasati Pusponegoro, seorang pensiunan guru kimia yang menghabiskan masa tuanya dengan bereksperimen menggunakan bahan paling serbaguna di alam semesta: natrium bikarbonat, atau yang lebih dikenal sebagai baking soda. Puan Larasati percaya baking soda adalah jawaban untuk segalanya, mulai dari membersihkan nat kamar mandi hingga menenangkan asam lambung setelah makan rendang terlalu banyak. Koleksi baking sodanya legendaris, memenuhi seluruh lemari dapur, gudang, dan sebagian ruang tamunya. Tetangganya menganggapnya sedikit eksentrik, terutama setelah insiden "gunung berapi baking soda skala taman" tahun lalu.
+
+Suatu sore, ketika beberapa Si Lamban berhasil mendobrak pintu belakang rumah Puan Larasati (mereka tidak terlalu pintar dalam hal kunci, tetapi sangat gigih dalam mendorong), kepanikan melanda. Dalam usahanya meraih semprotan serangga (yang ia curigai mungkin efektif, berdasarkan logika yang hanya ia pahami), Puan Larasati secara tidak sengaja menyenggol sebuah toples lima kilogram baking soda dari atas rak. Bubuk putih itu menyelimuti Si Lamban terdepan dalam awan halus.
+
+Hasilnya sungguh di luar dugaan. Si Lamban itu tidak meledak, tidak meleleh, tidak juga berteriak kesakitan (karena pita suara mereka sudah lama menyerah). Sebaliknya, ia berhenti total, membeku di tempat. Kemudian, dengan suara desisan lembut seperti ban kempes, ia mulai… mengempis. Bukan mengempis secara dramatis, tetapi lebih seperti balon udara yang kehilangan antusiasmenya secara perlahan. Dalam beberapa menit, yang tersisa hanyalah tumpukan pakaian lusuh dan genangan cairan berwarna abu-abu kehijauan yang berbau seperti kaus kaki basah dan keju basi. Si Lamban lainnya, melihat rekan mereka berubah menjadi cucian kotor, tampak bingung sejenak sebelum melanjutkan upaya mereka untuk mendekati Puan Larasati dengan kecepatan glasial.
+
+Dengan ketenangan seorang ilmuwan yang baru saja memvalidasi hipotesis gilanya, Puan Larasati meraih sekotak baking soda lagi. "Natrium bikarbonat," gumamnya pada diri sendiri, "bersifat basa lemah. Mungkin organisme penyebab SAPMS ini sangat sensitif terhadap pH tinggi?" Teorinya mungkin salah total, tapi hasilnya tidak bisa dibantah. Satu demi satu Si Lamban dieliminasi dengan taburan baking soda yang murah hati.
+
+## Era Baru Kealkalian
+
+Berita menyebar—bukan melalui saluran resmi yang masih sibuk memperdebatkan akronim yang tepat untuk krisis ini, tetapi melalui jaringan gosip antar tetangga, grup WhatsApp keluarga, dan selebaran fotokopian yang ditempel di tiang listrik. Baking soda, bahan dapur yang rendah hati itu, adalah Kunci Keselamatan.
+
+Kepungan Si Lamban di supermarket berubah menjadi perburuan liar untuk mendapatkan kotak baking soda berwarna oranye atau biru yang ikonik. Orang-orang yang sebelumnya menimbun amunisi kini mati-matian menukar peluru shotgun mereka dengan sekantong bubuk putih ajaib. Barry "Baz" Santoso, seorang penggemar berat teori konspirasi dan survivalis yang telah menghabiskan tabungannya untuk bunker bawah tanah berlapis timah dan persediaan makanan kaleng selama 20 tahun, mendapati dirinya benar-benar tidak siap. "Baking soda?" gerutunya kepada siapa saja yang mau mendengarkan (yang tidak banyak, karena kebanyakan orang sibuk menaburkan baking soda di halaman mereka). "Semua persiapan taktis saya! Rompi anti peluru! Kacamata night vision! Semuanya sia-sia melawan… pembersih oven?"
+
+Puan Larasati, dalam semalam, menjadi pahlawan tanpa tanda jasa. Wawancara dengannya (dilakukan dari jarak aman melalui pengeras suara) mengungkapkan "rahasia" di balik efektivitas baking soda. Menurut teorinya, organisme penyebab SAPMS—kemungkinan sejenis jamur lendir anaerobik yang bermutasi—memiliki metabolisme yang sangat bergantung pada lingkungan asam. Paparan basa lemah seperti baking soda mengganggu keseimbangan pH internal mereka secara katastropik, menyebabkan denaturasi protein struktural dan, yah, pengempisan total. Penjelasan ini terdengar cukup ilmiah untuk memuaskan kebanyakan orang, meskipun beberapa ahli biologi yang masih hidup bergumam tentang "simplifikasi berlebihan" dan "omong kosong pseudo-ilmiah," sebelum buru-buru memeriksa persediaan baking soda mereka sendiri.
+
+## Kehidupan di Zaman Bikarbonat
+
+Dunia pasca-penemuan ini menjadi tempat yang aneh, bahkan lebih aneh dari sebelumnya. Perbatasan antar wilayah aman ditandai dengan garis tebal baking soda. Alat penyiram rumput dimodifikasi untuk menyemprotkan larutan baking soda encer secara berkala. Mode terbaru adalah pakaian yang dilapisi baking soda tipis, memberikan efek "bersalju" yang tidak disengaja namun dianggap chic. Industri kue mengalami kemunduran sesaat karena bahan pengembang utama mereka kini diklasifikasikan sebagai Amunisi Strategis Kelas Alfa.
+
+Pasukan militer dilengkapi dengan "Peluncur Bikarbonat Taktis" (yang pada dasarnya adalah penyemprot pupuk yang dimodifikasi) dan granat soda kue. Pertempuran melawan Si Lamban kini lebih mirip perang pembersihan skala besar daripada baku tembak epik. Tantangan terbesarnya adalah logistik—memastikan pasokan baking soda yang cukup untuk semua orang. Pabrik-pabrik baking soda beroperasi 24/7, menjadi infrastruktur paling vital di planet ini, dijaga lebih ketat daripada cadangan emas mana pun.
+
+Tentu saja, ada masalah. Hujan menjadi ancaman serius, karena bisa melarutkan garis pertahanan baking soda. Pasar gelap baking soda murni (dan berbagai tiruan berkualitas rendah yang terbuat dari tepung terigu dan kapur) berkembang pesat. Dan selalu ada pertanyaan filosofis: jika baking soda adalah jawabannya, apakah kita telah mengajukan pertanyaan yang salah selama ini?
+
+Puan Larasati sendiri, meskipun dielu-elukan, tetap rendah hati. Dia kembali ke hobinya, kini mencoba mencari tahu apakah baking soda bisa digunakan untuk memperbaiki sinyal Wi-Fi atau tidak. Karena, bahkan di tengah kiamat Si Lamban yang diatasi dengan bahan kue, prioritas tetaplah prioritas. Dunia mungkin telah berubah menjadi tempat yang lebih bersih dan sedikit berbau basa, tetapi setidaknya, ia tidak berakhir. Ia hanya menjadi sedikit… lebih aneh.
+
+---
+**Illustration:** "A comedic scene showing bewildered zombies slowly deflating like punctured balloons after being dusted with white powder by an elderly woman in an apron holding a large box of baking soda like a weapon. In the background, a heavily armed survivalist looks on in utter disbelief, his useless high-tech gear contrasting with the simple baking soda solution. The setting is a suburban street with haphazard lines of white powder drawn everywhere."

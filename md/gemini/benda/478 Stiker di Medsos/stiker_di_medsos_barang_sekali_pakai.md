@@ -1,0 +1,50 @@
+# Insiden Kecil Berujung Sublimasi Massal
+
+### Hari Biasa yang Tidak Begitu Biasa Bagi Bambang dan Jempolnya
+
+Bambang Sugiharto adalah tipe pria yang keberadaannya di alam semesta sering kali hanya terdeteksi oleh sistem absensi otomatis kantor dan, ironisnya, oleh jumlah notifikasi stiker jempol digital yang ia sebarkan di grup percakapan internal Departemen Koordinasi Sinkronisasi dan Implementasi Kebijakan Lintas Sektoral Minor (DKSIKLSM). Nama departemennya sendiri merupakan prestasi birokrasi yang mengagumkan, dirancang sedemikian rupa agar tidak ada yang benar-benar paham apa tugasnya, termasuk para pegawainya sendiri.
+
+Hari itu, seperti ratusan hari sebelumnya, dimulai dengan Bambang menanggapi serangkaian memo digital yang membingungkan dengan senjata andalannya: stiker jempol 👍. Memo tentang revisi prosedur pengarsipan formulir nomor 17-B sub-bagian C ayat 4? 👍. Pengingat rapat evaluasi dampak psikologis warna dinding koridor lantai tiga? 👍. Permintaan data urgensi tingkat tinggi mengenai tingkat kepuasan terhadap kualitas udara dalam lift barang? 👍. Bambang percaya, dengan keyakinan seorang martir digital, bahwa satu jempol bisa mewakili seribu kata persetujuan, pemahaman, atau sekadar pengakuan bahwa pesan tersebut telah terlihat namun belum tentu diproses otaknya.
+
+Namun, di antara rentetan jempol itu, terselip beberapa stiker lain. Bambang memiliki koleksi stiker Kucing Menguap Edisi Terbatas yang ia banggakan, sering ia kirimkan sebagai pemecah kebekuan atau ketika ia benar-benar tidak tahu harus merespons apa. Hari itu, tanpa ia sadari sepenuhnya, jempol dan seekor kucing menguap dikirim hampir bersamaan sebagai balasan atas sebuah pesan panjang lebar dari Bagian Logistik Terpadu mengenai "Optimalisasi Alokasi Sumber Daya Sekali Pakai Berbasis Algoritma Prediktif". Pesan yang, terus terang, lebih mirip mantra pemanggil entitas kosmik daripada memo kantor. Bambang hanya menangkap kata "buang saja sampahnya" di paragraf akhir dan merasa seekor kucing menguap adalah respons yang paling filosofis. Ia lalu kembali menyeruput kopi paginya dari gelas kertas standar kantor, tidak menyadari bahwa tindakan kecilnya barusan telah menekan tombol kosmik yang sangat, sangat salah.
+
+### Ketika Sendok Plastik Mulai Memberontak (Secara Pasif)
+
+Keanehan pertama terjadi sekitar pukul 10.17 pagi. Seorang staf di pantry melaporkan bahwa sendok plastik yang baru saja ia ambil dari dispenser tiba-tiba lenyap di tangannya dengan desisan samar, seperti suara ban sepeda yang bocor sangat pelan. Laporan itu ditanggapi dengan tawa ringan dan saran untuk mengurangi konsumsi kafein. Namun, tawa itu mereda ketika garpu plastik untuk salad makan siang menghilang tepat sebelum menyentuh potongan tomat ceri, diikuti oleh bungkus keripik kentang yang menguap dari laci meja seorang akuntan.
+
+Situasi memanas ketika gelas kertas berisi kopi pahit kesukaan Pak Direktur Utama, Bapak Pranoto Adiningrat VII (angka Romawi ditambahkan untuk kesan wibawa, bukan karena keturunan bangsawan), lenyap begitu saja dari genggamannya. Yang tersisa hanyalah genangan kopi panas di atas dokumen Rencana Strategis Lima Tahunan dan ekspresi wajah Pak Direktur yang membeku antara kaget dan murka eksistensial ringan. Ini bukan lagi soal staf yang kurang tidur; ini adalah krisis barang sekali pakai skala penuh. Telepon mulai berdering, email panik beterbangan, dan di grup chat DKSIKLSM, rentetan stiker tanda tanya dan wajah kaget mulai mengalahkan dominasi jempol Bambang.
+
+### Formulir F-78b/IX: Prosedur Standar Untuk Fenomena Tidak Standar
+
+Kekacauan selalu memanggil pahlawannya, atau setidaknya, birokratnya. Dalam kasus ini, yang muncul adalah Ibu Puspita Lestari, Kepala Sub-Direktorat Pengawasan Material Efemeral dari Departemen Keefemeralan Urban dan Kepuasan Sementara (DKUKS). Ibu Puspita adalah wanita yang hidup dan bernapas demi prosedur. Baginya, alam semesta adalah serangkaian formulir yang menunggu untuk diisi dengan benar, dan fenomena barang sekali pakai yang menghilang ini hanyalah anomali yang memerlukan Formulir F-78b/IX (Prosedur Tanggap Darurat Fenomena Material Spontan Lenyap).
+
+"Saudara Bambang," kata Ibu Puspita dengan nada datar yang bisa membekukan nitrogen cair, matanya menatap tajam log aktivitas digital Bambang yang dicetak dalam rangkap tiga. "Sistem kami mendeteksi korelasi signifikan antara peningkatan penggunaan emotikon afirmasi Anda dengan insiden sublimasi properti kantor non-permanen."
+
+"Emotikon afirmasi?" Bambang mengerutkan kening. "Maksud Ibu... jempol?"
+
+"Istilah teknisnya adalah Piktogram Persetujuan Digital Universal Tipe Satu," koreksi Ibu Puspita, "Dan ya, aktivitas jempol Anda mencapai 78.4% di atas rata-rata departemen sesaat sebelum insiden pertama dilaporkan. Apakah Anda menyangkal telah memberikan persetujuan implisit terhadap dematerialisasi aset sekali pakai kota?"
+
+"Saya hanya... saya hanya bilang 'oke' pakai gambar," gagap Bambang, merasa seperti diadili karena kejahatan yang melibatkan jari dan layar sentuh. Logika Ibu Puspita terasa seperti mencoba memahami resep masakan yang ditulis dalam bahasa pemrograman kuno.
+
+### Teori Konspirasi Melibatkan Kurir Makanan dan Alien Hijau (Yang Ternyata Salah Total)
+
+Sementara Ibu Puspita sibuk menyusun memo internal berlapis tujuh tentang "Pembentukan Tim Investigasi Lintas Sub-Direktorat Untuk Analisis Kausalitas Piktogram", kota di luar gedung perkantoran itu dilanda demam teori konspirasi. Tagar #PlastikHilangKemana menjadi trending topic. Ada yang menyalahkan sindikat kurir makanan yang diam-diam mencuri kembali kemasan mereka. Ada yang berspekulasi tentang invasi alien minimalis yang alergi terhadap polipropilena. Seorang *influencer* medsos bernama "Stickerella" bahkan membuat video viral berjudul "UNBOXING STIKER MISTERIUS PENYEBAB KIAMAT PLASTIK?! (No Clickbait!)".
+
+Bambang, yang namanya entah bagaimana bocor sebagai "tersangka utama jempol maut", mendapati dirinya menjadi pusat perhatian yang tidak diinginkan. Orang-orang menatapnya curiga di lift, seolah-olah ia bisa membuat botol air mineral mereka lenyap hanya dengan kedipan mata. Ia mulai mengembangkan fobia terhadap ikon jempol dan merasa perlu meminta maaf setiap kali membuang bungkus permen.
+
+### Pengungkapan Besar di Balik Kucing yang Mengantuk
+
+Ibu Puspita, meskipun terjebak dalam labirin birokrasinya sendiri, secara tidak sengaja menemukan jawabannya. Algoritma super canggih yang ia perintahkan untuk menganalisis log chat (yang sebenarnya hanya program pencari kata kunci "prosedur" dan "formulir") menandai sebuah anomali lain: sebuah Stiker Kucing Menguap Edisi Terbatas yang dikirim oleh Bambang tepat setelah jempol terakhirnya, dan persis sebelum insiden pertama.
+
+Setelah melalui serangkaian rapat darurat dan konsultasi dengan Divisi Artefak Digital Terlupakan (sebuah divisi yang keberadaannya bahkan dilupakan oleh DKUKS sendiri), kebenaran terungkap. Stiker Kucing Menguap itu bukanlah stiker biasa. Itu adalah peninggalan dari sebuah proyek pemerintah yang gagal total di tahun 80-an: "Proyek Sublimasi Harmonis Barang Sekali Pakai", yang bertujuan mengatasi masalah sampah dengan *nanobots* purba yang diprogram untuk melenyapkan material sekali pakai. Proyek itu dihentikan karena *nanobots*-nya terlalu sensitif dan cenderung melenyapkan barang secara acak. Entah bagaimana, kode aktivasi *nanobots* itu tertanam dalam metadata stiker kucing edisi terbatas tersebut, dan secara kebetulan terpicu oleh kombinasi jempol Bambang dan frasa "buang saja sampahnya" dalam pesan Bagian Logistik. *Nanobots* itu aktif kembali dan mulai menjalankan tugasnya dengan semangat yang baru ditemukan, menargetkan semua benda yang terdeteksi memiliki "jejak efemeral" – termasuk stiker medsos itu sendiri.
+
+Seluruh kekacauan itu bukan konspirasi, bukan sabotase, bukan pula kesalahan jempol Bambang semata, melainkan bug sistem berusia puluhan tahun yang terbangun oleh seekor kucing digital yang mengantuk. Realitas, seperti biasa, jauh lebih absurd dan tidak kompeten daripada teori konspirasi manapun.
+
+### Hidup Tanpa Sedotan (Dan Stiker Jempol)
+
+Dengan penemuan itu, server stiker edisi terbatas segera dimatikan (melalui Formulir X-99z/Alpha, tentu saja), dan fenomena sublimasi spontan perlahan mereda. Kota kini harus menghadapi kenyataan baru: hidup dengan lebih sedikit barang sekali pakai. Warung kopi mulai menawarkan diskon bagi pelanggan yang membawa gelas sendiri, supermarket mengenakan biaya tambahan untuk tas plastik dengan tatapan menghakimi, dan orang-orang mulai menyadari betapa merepotkannya makan mi instan tanpa wadah styrofoam.
+
+Bambang dibersihkan dari segala tuduhan, meskipun ia kini menderita sindrom stres pasca-trauma stiker. Ia hanya berani menggunakan emoji titik dua kurung tutup :) dalam komunikasinya, itupun setelah berpikir panjang. Ibu Puspita Lestari? Ia sedang sibuk menyusun draf awal Formulir G-99c/XII tentang "Prosedur Standar Penonaktifan Nanobots Purba Dormant Melalui Sirkulasi Memo Internal Berkala Dengan Lampiran Wajib Bermaterai". Ada rumor samar bahwa memo pertamanya justru memicu *nanobots* untuk mulai menargetkan barang *tidak* sekali pakai yang dianggap "kurang efisien", dimulai dari stapler dan dispenser selotip. Tapi itu, tentu saja, adalah cerita untuk hari lain dan formulir yang berbeda.
+
+---
+**Illustration:** "A man in a drab office cubicle (Bambang) looking utterly panicked as plastic forks, spoons, and crumpled paper cups float around him, slowly dissolving into faint wisps of smoke. Standing nearby, a stern-looking woman in a severe suit (Ibu Puspita) is meticulously filling out a ridiculously long form on a clipboard, completely unfazed by the chaotic, disappearing disposable items swirling around them. The overall mood is bureaucratic absurdity meets mild panic, with a hint of vintage sci-fi technology."

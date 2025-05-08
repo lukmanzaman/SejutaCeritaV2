@@ -1,0 +1,44 @@
+# Perangkat Tawa Departemen Antah Berantah
+
+## Di Mana Ide Bagus Pergi Untuk Mati Perlahan
+
+Barnaby Pudjianto menganggap pekerjaannya sangat serius. Mungkin terlalu serius, mengingat pekerjaannya melibatkan pengarsipan, pengkatalogan, dan sesekali pengujian alat peraga yang didesain untuk... yah, dia tidak sepenuhnya yakin. Nama resmi departemennya adalah Departemen Regulasi Artefak Visual Humoristik (DRAVH), sebuah entitas birokrasi yang terselip di antara Divisi Pengelolaan Sampah Perkotaan dan Kantor Urusan Pajak Tertunda Tak Terbatas. Sebagian besar orang bahkan tidak tahu DRAVH ada, yang menurut Barnaby adalah bukti efisiensi mereka dalam menjaga kerahasiaan operasional tingkat tinggi. Kenyataannya, itu lebih karena tidak ada yang peduli.
+
+Hari itu dimulai seperti hari-hari lainnya: dengan secangkir kopi yang rasanya seperti air bekas cucian kaus kaki dan setumpuk formulir B-7-gamma-zeta yang memerlukan tanda tangannya dalam rangkap tiga, dengan satu salinan harus ditulis menggunakan tinta berwarna *puce* (warna yang secara misterius selalu habis). Namun, ketenangan birokratis itu pecah ketika sebuah memo mendesak mendarat di mejanya dengan bunyi *gedebuk* yang tidak menyenangkan. Memo itu berasal dari Tingkat Atas, sebuah entitas yang keberadaannya lebih sering dirasakan daripada dilihat, seperti angin atau rasa bersalah setelah makan donat ketiga.
+
+Memo itu singkat, padat, dan penuh jargon yang membuat kening Barnaby berkerut: "Perihal: Insiden Propagasi Humor Tak Terkendali (Kode: Kucing_Piano_Alpha). Diperlukan Investigasi Segera. Item Referensi: Lot #80085."
+
+Lot #80085. Barnaby merinding. Itu adalah kiriman terbaru Alat Peraga Meme Fisik (APMF), sebuah inisiatif baru yang brilian (atau setidaknya begitulah brosurnya mengklaim) untuk membawa humor internet ke dunia nyata dalam bentuk tiga dimensi. Idenya adalah menciptakan objek fisik yang dapat memicu respons tawa yang sama seperti melihat meme daring. Sejauh ini, hasilnya beragam. Prototipe awal, sebuah bantal kentut yang mengeluarkan suara "Bruh", hanya menyebabkan kebingungan massal dan beberapa keluhan resmi tentang "serangan sonik yang tidak pantas".
+
+Barnaby menuju Gudang Penyimpanan Artefak Terkontrol (GPAT), sebuah ruangan lembap di basement yang berbau seperti jamur dan ambisi yang terlupakan. Di sanalah Lot #80085 disimpan – serangkaian kotak kardus cokelat polos yang tampak tidak berbahaya. Dia membuka kotak pertama. Isinya adalah replika seekor kucing gemuk berwarna oranye yang mengenakan dasi kupu-kupu, duduk di depan piano mainan. Instruksi manualnya berbunyi: "Aktifkan dengan menekan tuts C tengah. Efek yang diharapkan: Tawa ringan hingga sedang, disertai nostalgia samar akan video viral awal 2000-an."
+
+Dengan hati-hati, Barnaby menekan tuts C tengah. Alih-alih tawa, ruangan itu dipenuhi oleh suara piano sumbang yang mengerikan, diikuti oleh serangkaian suara "meong" elektronik yang terdengar seperti kucing yang sedang dicekik perlahan dengan kabel USB. Lebih buruk lagi, Barnaby merasakan dorongan aneh yang tak tertahankan untuk mulai berbicara dengan aksen Inggris kelas atas palsu dan mengeluh tentang harga teh celup.
+
+"Astaga, *my good man*," gumam Barnaby, sebelum menutup mulutnya dengan ngeri. "Ada yang sangat, sangat salah di sini."
+
+## Misteri Meme yang Menjadi Nyata (Dan Agak Mengganggu)
+
+Penyelidikan Barnaby membawanya ke seluruh gedung DRAVH, yang ternyata lebih luas dan lebih aneh dari yang dia bayangkan. Dia mewawancarai beberapa rekan kerjanya, sebuah proses yang lebih mirip mencoba menangkap belut berminyak di lorong gelap.
+
+Pertama, ada Brenda dari Divisi Analisis Semiotik Humor, seorang wanita yang berkomunikasi hampir seluruhnya melalui referensi meme yang tidak jelas. Ketika ditanya tentang Lot #80085, dia hanya mengangkat bahu dan berkata, "Ini baik-baik saja," sambil menyeruput kopi dari mug bergambar anjing yang dikelilingi api. Barnaby tidak yakin apakah itu jawaban atau demonstrasi langsung dari salah satu APMF yang rusak.
+
+Lalu ada Pak Hardiman, Kepala Teknisi, seorang pria yang tampaknya hidup di tahun 1983 dan menganggap teknologi puncak adalah mesin faks. "Alat peraga itu?" gerutunya. "Terlalu banyak sirkuitnya. Di zaman saya, kami membuat orang tertawa dengan tongkat dan batu! Dan mungkin lelucon tentang mertua. Itu humor yang bagus dan sehat!" Dia kemudian mulai menjelaskan teori konspirasi tentang bagaimana Wi-Fi sebenarnya adalah metode pengendalian pikiran oleh produsen topi aluminium foil. Barnaby mencatat "sumber potensial gangguan elektromagnetik" dan segera pergi.
+
+Setiap APMF dari Lot #80085 tampaknya memiliki efek samping yang unik dan semakin aneh. Sebuah replika roti panggang terbang dengan pelangi (Nyan Cat, menurut labelnya) menyebabkan siapa pun di dekatnya mulai bersenandung lagu tema opera sabun tahun 90-an tanpa henti. Topi fedora bertuliskan "M'Lady" secara otomatis membuat pemakainya mulai mengoreksi tata bahasa orang lain dengan cara yang paling menyebalkan. Yang paling mengkhawatirkan adalah boneka katak kecil di atas sepeda roda satu (Dat Boi), yang entah bagaimana menyebabkan fluktuasi pasar saham lokal setiap kali rodanya berputar.
+
+Barnaby mulai curiga ada sabotase. Mungkinkah ini ulah Departemen Hiburan Alternatif (DHA), rival abadi DRAVH dalam perebutan dana anggaran yang menyusut? Atau mungkin... mungkin sesuatu yang lebih jahat? Sebuah catatan samar yang ditemukannya terselip di salah satu kotak – "Proyeksi humor kuantum tidak stabil pada frekuensi 7.4Hz. Hindari paparan pada mamalia berukuran sedang" – membuatnya semakin yakin bahwa ada konspirasi yang sedang terjadi. Ini jelas bukan sekadar kesalahan teknis biasa. Ini adalah sabotase terencana! (Narator mungkin sedikit terlalu bersemangat dalam menarik kesimpulan di sini).
+
+## Kebenaran yang Mengecewakan (Seperti Biasa)
+
+Dengan semangat detektif sungguhan (atau setidaknya semangat seorang birokrat yang sangat bosan), Barnaby menggali lebih dalam. Dia menelusuri rantai pasokan, memeriksa log pemrograman, dan bahkan menghabiskan sore yang mengerikan mencoba memahami diagram alir yang dibuat oleh Pak Hardiman (yang sebagian besar terdiri dari gambar-gambar dinosaurus yang saling berteriak).
+
+Lapisan demi lapisan misteri mulai terkelupas, tetapi bukan mengungkap konspirasi jahat, melainkan serangkaian kesalahan bodoh dan keputusan yang meragukan. Ternyata, spesifikasi desain untuk APMF Lot #80085 dibuat oleh seorang pekerja magang yang mengira "viralitas" adalah jenis penyakit menular dan "algoritma rekomendasi" adalah resep kue baru. Instruksi pemrogramannya diterjemahkan dari bahasa Inggris ke bahasa Mandarin, lalu ke bahasa Swahili, lalu kembali ke bahasa Inggris menggunakan layanan terjemahan daring gratis, menghasilkan perintah seperti "Masukkan Rutinitas Tawa: Prioritaskan Emosi Eksistensial Kucing".
+
+Komponennya dibeli dari vendor termurah yang bisa ditemukan, sebuah perusahaan bernama "Komponen Elektronik Agak Andal" yang terkenal karena produknya memiliki tingkat kegagalan sedikit di bawah 100%. Dan catatan tentang "proyeksi humor kuantum"? Itu ternyata adalah kutipan dari novel fiksi ilmiah yang secara tidak sengaja tercetak di kertas memo internal karena mesin fotokopi yang lagi-lagi rusak.
+
+Tidak ada sabotase. Tidak ada konspirasi. Hanya kombinasi klasik dari ketidakmampuan birokrasi, pemotongan anggaran yang kejam, dan kesalahpahaman fundamental tentang cara kerja internet – atau, dalam hal ini, cara kerja humor itu sendiri. Upaya untuk secara fisik mereplikasi sesuatu yang abstrak dan selalu berubah seperti meme internet sama saja seperti mencoba memaku jeli ke dinding menggunakan palu marshmallow.
+
+Barnaby duduk kembali di mejanya, dikelilingi oleh alat peraga yang rusak dan formulir yang belum ditandatangani. Dorongan untuk berbicara dengan aksen Inggris palsu telah mereda, digantikan oleh kelelahan yang mendalam. Dia menatap Kucing Piano yang kini terdiam di sudut mejanya. Mungkin, pikirnya, beberapa hal memang lebih baik dibiarkan tetap di internet. Dia mengambil formulir B-7-gamma-zeta, mencari pena berwarna *puce* yang sulit dipahami itu, dan kembali bekerja. Setidaknya, kopi paginya konsisten. Konsisten buruk.
+
+---
+**Illustration:** "A cluttered, dimly lit government basement office (DRAVH). In the center, a bewildered bureaucrat in a slightly-too-tight suit (Barnaby) stares in horror at a small orange toy cat wearing a bow tie, sitting at a tiny piano. Strange, faint energy waves emanate from the cat piano. Around the office are other bizarre, malfunctioning meme props: a flying pop-tart with a rainbow trail crashing into a filing cabinet, a fedora emitting annoying grammar corrections in speech bubbles, and a small frog on a unicycle causing stock market graphs on a dusty computer screen to fluctuate wildly. The overall mood is absurd bureaucratic chaos."

@@ -1,0 +1,48 @@
+# Ketika Sawah Mulai Bertingkah
+
+## Prolog yang Agak Lengket dan Penuh Harapan Palsu
+
+Pak Bejo menatap petak sawahnya dengan perasaan campur aduk antara optimisme petani tulen dan kecemasan akut seorang pria yang baru saja menukar separuh tabungan pensiunnya dengan sekotak bibit padi yang dikemas dalam wadah berkilauan bertuliskan "Varietas Unggul Bio-Dinamo DX9000: Panen Ganda, Usaha Setengah!". Salesmannya, seorang pria necis dengan senyum selebar jalan tol dan kacamata hitam yang bahkan dikenakannya saat mendung, meyakinkannya bahwa ini adalah revolusi agrikultur dalam kotak. "Ini bukan sekadar padi, Pak Bejo," katanya dengan nada konspiratif, "Ini adalah masa depan! Cukup tanam, siram sedikit, lalu duduk manis tunggu karung beras datang sendiri ke rumah Bapak!"
+
+Tentu saja, Pak Bejo, yang pengalaman teknologinya terbatas pada mengganti baterai remot TV dan sesekali salah pencet mengirim pesan WhatsApp ke grup ronda, sedikit skeptis. Namun, iming-iming panen ganda tanpa perlu membungkuk terlalu sering terlalu menggoda. Lagipula, brosurnya menampilkan gambar padi yang bersinar lembut dan petani yang tersenyum lebar sambil bersantai di kursi goyang. Siapa yang tidak mau itu? Jadilah ia, dengan sedikit gemetar, menandatangani formulir pemesanan yang lebih mirip kontrak penjualan jiwa daripada pembelian bibit. Bersama bibit itu, datang pula sebuah buku manual setebal kamus Oxford yang sebagian besar isinya tampak seperti diagram sirkuit elektronik dicampur resep masakan alien, serta sebuah alat penyemprot pupuk yang bentuknya lebih mirip senjata sinar dari film fiksi ilmiah murahan. Pak Bejo meletakkan keduanya di sudut gudang, berpikir akan membacanya nanti (sebuah kata yang dalam kamus Pak Bejo berarti "tidak akan pernah").
+
+## Operasi Menanam dengan Tingkat Kesembronoan Tinggi
+
+Proses menanam dimulai dengan cukup normal, jika "normal" bisa mendeskripsikan seorang petani yang mencoba menanam bibit padi super canggih sambil sesekali melirik curiga pada alat penyemprot pupuk anehnya. Bibit-bibit Bio-Dinamo DX9000 itu sendiri tampak biasa saja, mungkin sedikit lebih hijau pekat dan akarnya terlihat lebih... *bersemangat* dari bibit padi lokal. Pak Bejo menancapkannya satu per satu ke lumpur sawah, sambil bersenandung lagu dangdut lawas, berusaha mengabaikan perasaan bahwa salah satu bibit sepertinya mengedip padanya. "Ah, cuma pantulan sinar matahari," gumamnya, menyeka keringat di dahi.
+
+Pupuknya lain cerita. Berbentuk butiran kecil berwarna ungu neon, pupuk itu berdesis pelan saat terkena air. Alat penyemprotnya mengeluarkan suara dengungan rendah yang membuat anjing tetangga menyalak tanpa henti. Pak Bejo, mengikuti intuisi (karena manualnya jelas terlalu rumit), menyemprotkannya secara acak ke seluruh penjuru sawah. Toh, semakin banyak pupuk, semakin bagus, bukan? Begitulah logika sederhana yang seringkali berujung pada bencana skala kecil hingga menengah.
+
+## Ketika Flora Mulai Menunjukkan Kepribadian
+
+Beberapa minggu berlalu. Padi-padi Bio-Dinamo tumbuh dengan kecepatan yang mengkhawatirkan. Dalam waktu singkat, sawah Pak Bejo tampak seperti hutan bambu miniatur yang terlalu antusias. Namun, bukan hanya pertumbuhannya yang aneh. Pak Bejo mulai memperhatikan hal-hal kecil yang... tidak biasa.
+
+Pertama, suara desisan angin yang melewati rumpun padi itu terdengar aneh. Bukan seperti desisan biasa, melainkan lebih mirip bisikan kolektif yang tidak jelas. Lalu, suatu sore, saat ia sedang beristirahat di pematang sawah sambil mengeluh tentang harga pupuk, ia bersumpah mendengar rumpun padi terdekat menggumamkan sesuatu yang mirip, "...harga pupuk memang gila..." dengan nada yang persis seperti miliknya. Ia menganggapnya halusinasi akibat kepanasan.
+
+Tapi kejadian semakin aneh. Padi-padi itu mulai meniru kebiasaannya. Jika Pak Bejo menggaruk kepala saat bingung, beberapa rumpun padi terlihat sedikit bergoyang seolah ikut menggaruk. Jika ia bersiul, terdengar gema siulan aneh dari tengah sawah. Puncaknya adalah ketika Bu Parmi, tetangga sebelah yang terkenal paling suka bergosip, melaporkan bahwa ia melihat sawah Pak Bejo "bergoyang seperti sedang menari poco-poco" saat Pak Bejo sedang menyetel radio dangdut di gubuknya. Pak Bejo mencoba menyangkalnya, mengatakan itu hanya efek angin atau mungkin Bu Parmi perlu memeriksa kacamata bacanya. Namun dalam hati, ia mulai curiga bahwa bibit unggul ini mungkin sedikit *terlalu* unggul.
+
+## Introduksi Tenaga Kerja Kloning (yang Kurang Kompeten)
+
+Menjelang musim panen yang dipercepat secara tidak wajar, Pak Bejo menyadari satu hal: ia tidak mungkin memanen hutan padi super cepat ini sendirian. Mengingat kesuksesan (yang meragukan) bibit DX9000, ia menghubungi kembali salesman berkacamata hitam itu. Kali ini, ia ditawari solusi lain: "Agri-Clone Helper Bot Series 2 – Sahabat Petani Masa Depan!". Harganya? Mencurigakan murah.
+
+Seminggu kemudian, datanglah tiga sosok aneh ke sawahnya. Mereka tampak seperti orang-orangan sawah yang dirakit oleh seseorang yang hanya memiliki akses ke karung goni bekas, beberapa pipa PVC, dan terlalu banyak lem. Mereka tidak memiliki wajah, hanya sebuah layar kecil di bagian dada yang menampilkan dua titik sebagai mata. Menurut manual (yang kali ini setipis brosur restoran cepat saji), Agri-Clone ini dirancang untuk tugas-tugas repetitif seperti memotong padi.
+
+Masalahnya, "repetitif" adalah konsep yang sulit dipahami oleh para kloning ini. Satu kloning mulai memotong padi dengan pola zig-zag yang absurd. Kloning kedua tampaknya mengembangkan obsesi aneh terhadap seekor katak sawah dan menghabiskan waktunya mengejar katak itu berkeliling petak. Kloning ketiga, entah bagaimana, berhasil memprogram ulang dirinya untuk hanya memotong rumput liar di pematang, sambil sesekali berhenti untuk menatap langit seolah merenungkan makna keberadaannya (sesuatu yang jelas tidak ada dalam spesifikasi produk). Pak Bejo mencoba memberi instruksi, tapi layar di dada mereka hanya menampilkan pesan error: "Input Tidak Valid. Coba Lagi Sambil Menyanyikan Lagu Anak-Anak?".
+
+## Manual yang Diremehkan dan Penyemprot yang Sensitif
+
+Situasi di sawah Pak Bejo menjadi tontonan desa. Orang-orang datang bukan untuk mengagumi panen (yang memang lebat tapi aneh), melainkan untuk melihat padi yang bergumam dan kloning pekerja yang bermain kejar-kejaran dengan katak. Pak Bejo hampir putus asa. Suatu malam, saat sedang meratapi nasibnya di gudang, kakinya tak sengaja menendang alat penyemprot pupuk aneh itu. Alat itu berdengung keras, lalu layarnya yang kecil menyala, menampilkan tulisan: "Peringatan: Tingkat Sinkronisasi Bio-Harmonik di Bawah Standar. Manual Halaman 247, Paragraf 3, Sub-bagian B diperlukan."
+
+Dengan jantung berdebar, Pak Bejo mencari manual tebal yang sudah berdebu itu. Setelah perjuangan membuka halaman-halaman yang lengket, ia menemukan bagian yang dimaksud. Ditulis dengan huruf super kecil, tersembunyi di antara diagram molekuler yang rumit, ada sebuah instruksi: "Untuk kalibrasi optimal dan menghindari mimikri lingkungan yang tidak diinginkan serta disfungsi unit kloning tambahan, pupuk Bio-Dinamo HARUS diaplikasikan menggunakan Alat Semprot Model Z-7 pada fase bulan sabit akhir, tepat pukul 03:17 pagi, sambil menirukan suara tiga jenis unggas air lokal secara bergantian (disarankan: bebek, angsa, dan belibis)."
+
+Pak Bejo ternganga. Menirukan suara unggas air di tengah malam buta? Ini pasti lelucon. Tapi keputusasaan adalah motivator yang hebat.
+
+## Resolusi Kwek-Kwek yang Memalukan
+
+Maka, pada malam bulan sabit akhir berikutnya, tepat pukul 03:17 pagi, penduduk desa dikejutkan oleh suara-suara aneh dari sawah Pak Bejo. "Kwek! Kwek! Ngooook! Ngooook! Werrr! Werrr!" bergema di keheningan malam, diselingi oleh suara dengungan alat penyemprot. Pak Bejo, dengan wajah merah padam karena malu, melakukan ritual paling absurd dalam hidupnya.
+
+Ajaibnya, atau mungkin karena logika teknologi alien memang begitu, ritual itu berhasil. Perlahan, padi-padi berhenti bergumam dan bergoyang aneh. Para Agri-Clone berhenti mengejar katak dan mulai memotong padi dengan gerakan kaku namun fungsional (meskipun masih sedikit tidak sinkron). Panen akhirnya bisa diselesaikan, meskipun Pak Bejo harus menanggung julukan baru "Pak Bejo Kwek-Kwek" selama berbulan-bulan.
+
+Ia menjual hasil panennya (yang ternyata rasanya sedikit seperti lumpur dan ambisi yang gagal) dengan harga diskon. Bibit sisa dan pupuk ungu neon dibuangnya jauh-jauh (atau begitulah yang dikatakannya pada Bu Parmi). Alat penyemprot dan para Agri-Clone disimpan rapat-rapat di gudang, hanya untuk berjaga-jaga jika suatu saat ia merasa *sangat* putus asa lagi. Sawahnya kembali normal, tapi desa itu tidak akan pernah sama lagi. Selalu ada sedikit kewaspadaan setiap kali angin berdesir di sawah Pak Bejo, seolah-olah mereka takut padi itu akan mulai mengeluh tentang harga pupuk lagi.
+
+---
+**Illustration:** "A comical scene in a rice paddy at pre-dawn: a flustered Indonesian farmer (Pak Bejo) wearing a traditional conical hat is awkwardly spraying glowing purple fertilizer from a bizarre, ray-gun-like sprayer onto overly vibrant, slightly eerie-looking rice plants. He is dramatically mimicking duck, goose, and whistling duck sounds ('Kwek! Ngooook! Werrr!'), mouth wide open mid-quack. In the background, three clumsy scarecrow-like robots with simple dot-eyes on chest screens are erratically harvesting rice, one frozen mid-chase after a frog. The overall mood is absurdly chaotic yet strangely lit by the crescent moon and glowing fertilizer."

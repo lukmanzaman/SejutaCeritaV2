@@ -1,0 +1,42 @@
+# Formula Keramat Pelenyap Mahkota Kepala
+
+## Warisan yang Sedikit Berbulu
+
+Barnaby Buttondown menatap pantulan dirinya di cermin berbingkai perak yang ternoda usia. Bukan pemandangan yang menggembirakan. Garis rambutnya telah memutuskan untuk melakukan retret strategis besar-besaran, meninggalkan dahi yang luas dan berkilau seperti lapangan pendaratan darurat untuk serangga kecil yang kebingungan. Kondisi ini diperparah oleh fakta bahwa ia baru saja mewarisi Kastil Puddlestone, sebuah tumpukan batu bersejarah yang lebih banyak dihuni oleh angin dan kelembaban daripada oleh makhluk hidup, dari Paman Buyut Reginald ‘Rambut Badai’ Buttondown. Paman Buyut Reg, begitu ia biasa dipanggil (meskipun tak seorang pun benar-benar memanggilnya begitu karena ia lebih suka menyendiri dan berteriak pada burung dara), adalah sosok eksentrik yang obsesinya pada rambut hanya dilampaui oleh ketidaksukaannya pada sabun.
+
+Selain kastil yang membutuhkan renovasi lebih mendesak daripada gigi seorang bajak laut abad pertengahan, satu-satunya warisan lain yang berarti adalah sebuah botol kecil dari kaca gelap, berisi cairan ungu kental yang berbau seperti kaus kaki basah dan ambisi yang terlupakan. Labelnya, ditulis tangan dengan gaya cakar ayam yang jelas menunjukkan pembuatnya lebih sering memegang tabung reaksi daripada pena, berbunyi: "Untuk Mahkota yang Kembali Berjaya - Gunakan Hemat!" Di bawahnya, dengan tulisan yang lebih kecil dan nyaris tak terbaca, tertulis sesuatu yang tampak seperti peringatan hukum atau resep kue yang gagal. Barnaby, dalam keputusasaannya, lebih memilih menganggapnya sebagai jaminan mutu.
+
+## Eksperimen di Tengah Keagungan yang Lapuk
+
+Mengabaikan kata "hemat" dengan semangat seorang penjudi yang baru saja melihat kartu As, Barnaby mengoleskan ramuan ungu itu ke kulit kepalanya yang malang. Rasanya dingin, sedikit lengket, dan ia bersumpah mendengar suara desisan samar, meskipun itu mungkin hanya pipa air kastil yang sedang mengeluh tentang usianya yang lanjut. Ia memijatnya dengan penuh harap, membayangkan hutan rambut hitam lebat akan segera bermunculan seperti jamur setelah hujan.
+
+Hari pertama berlalu tanpa insiden. Hari kedua juga. Pada hari ketiga, Barnaby mulai curiga bahwa Paman Buyut Reg mungkin hanya mengerjainya dari alam baka. Untuk mengalihkan perhatian dari kekecewaannya yang semakin menipis seperti rambutnya, ia memutuskan untuk menjelajahi warisannya yang penuh courants d'air. Kastil Puddlestone adalah labirin koridor berdebu, ruangan-ruangan luas yang dihiasi sarang laba-laba seukuran piring makan, dan permadani yang menggambarkan leluhur Buttondown dengan ekspresi masam dan gaya rambut yang, secara kronologis, menjadi semakin tidak masuk akal. Ada yang bergaya seperti sarang burung dara, ada yang menyerupai landak laut yang terkejut, dan satu, yang diduga Paman Buyut Reg sendiri, memiliki gaya rambut yang tampak seperti ledakan di pabrik kasur.
+
+Satu-satunya penghuni lain kastil adalah Grimshaw, sang penjaga. Grimshaw adalah pria tinggi kurus dengan wajah yang seolah dipahat dari granit dan kemampuan berkomunikasi yang terbatas pada berbagai jenis dengusan – mulai dari dengusan setuju yang singkat hingga dengusan skeptis yang panjang dan bergetar. Ia merawat (atau lebih tepatnya, mengabaikan dengan penuh dedikasi) kastil selama beberapa dekade dan tampaknya menganggap kehadiran Barnaby sebagai gangguan kecil yang setara dengan tikus di dinding.
+
+## Ketika Benda Mati Memutuskan untuk Bergaya
+
+Keanehan dimulai pada pagi hari keempat. Saat Barnaby meraih kenop pintu kamarnya yang terbuat dari kuningan solid, ia merasakan sesuatu yang lembut dan halus. Dengan ngeri, ia melihat sejumput bulu halus berwarna ungu tumbuh subur di permukaan logam yang dingin. "Aneh," gumamnya, sambil mencabut bulu itu, yang kemudian tumbuh kembali dengan kecepatan yang mengkhawatirkan. Ia mengangkat sikat giginya, dan mendapati bulu yang sama tumbuh lebat di antara sikat nilonnya.
+
+Situasi memburuk dengan cepat. Patung leluhur Sir Reginald yang Bermuka Masam di aula utama kini memiliki kumis ungu tipis yang elegan. Lumut di dinding luar menara barat mulai mengatur diri dalam pola yang sangat mirip dengan jambang era Victoria. Tanaman merambat liar yang mencekik salah satu cerobong asap kini melingkar rapi membentuk gaya rambut *beehive* tahun 60-an. Kastil itu, tampaknya, sedang mengalami krisis identitas gaya rambut.
+
+Barnaby mengkonfrontasi Grimshaw, menunjuk dengan panik pada gagang sapu yang sekarang menyerupai ekor kuda berwarna ungu. Grimshaw hanya menatap, lalu mengeluarkan dengusan panjang yang bisa berarti apa saja, mulai dari "Oh, itu biasa terjadi setiap Selasa ketiga" hingga "Saya sarankan Anda segera mengemas tas."
+
+Puncaknya adalah pagi hari kelima. Barnaby menginjakkan kaki keluar dari tempat tidur dan langsung tenggelam sebatas mata kaki dalam karpet tebal rambut ungu yang menutupi seluruh lantai kamarnya. Itu lembut, kenyal, dan berbau samar seperti ramuan Paman Buyut Reg. Patung-patung ksatria di sepanjang koridor kini tampak seperti band rock tahun 70-an, dengan janggut ungu lebat yang menjuntai hingga menyapu ubin batu yang dingin. Ironi yang paling kejam? Kulit kepala Barnaby sendiri masih sehalus dan setandus Gurun Gobi.
+
+## Penjelasan yang (Hampir) Masuk Akal dan Solusi Beraroma Cuka
+
+Dalam kepanikan yang nyaris histeris, Barnaby kembali memeriksa botol ramuan itu. Dengan bantuan kaca pembesar yang ia temukan di laci meja Paman Buyut Reg (bersama dengan koleksi perangko yang menampilkan berbagai jenis jamur dan catatan tentang cara berkomunikasi dengan bajing), ia berhasil menguraikan tulisan kecil di bagian paling bawah label: "P.S. Efek optimal pada objek dengan masa lalu yang kaya dan karakter yang kuat. Manusia modern cenderung terlalu... dangkal untuk reaksi penuh."
+
+"Dangkal?" seru Barnaby pada botol itu. "Saya mewarisi kastil reyot ini! Saya menghadapi penjaga yang mendengus! Saya tidur di atas karpet rambut! Seberapa dalam lagi yang Anda inginkan?"
+
+Saat itulah Grimshaw muncul, membawa nampan berisi teh dan biskuit (yang anehnya tidak berbulu). Untuk pertama kalinya, Grimshaw berbicara, suaranya serak karena lama tidak digunakan, seperti pintu engsel berkarat yang dipaksa terbuka. "Ah, Formula Pertumbuhan Eksternal Paman Buyut Anda," katanya datar. "Selalu sedikit temperamental. Diciptakan oleh leluhur alkemis kami, Bertrand si Berbulu. Ramuan itu menyukai sejarah. Benda-benda tua. Kenangan. Anda, Tuan Buttondown, relatif baru."
+
+Ternyata, Grimshaw adalah keturunan langsung Bertrand si Berbulu dan tahu persis cara menangani kekacauan ini. Dengan instruksi singkat darinya (yang melibatkan lebih banyak dengusan daripada kata-kata, seolah ia kehilangan kemahirannya lagi), mereka mengumpulkan bahan-bahan penawar: seember cuka sari apel dari dapur kastil, segenggam debu bulan asli (warisan dari leluhur lain yang terobsesi dengan astronomi dan memiliki roket halaman belakang yang gagal total), dan, bagian yang paling memalukan bagi Barnaby, semangkuk kecil air mata penyesalan karena telah begitu sia-sia terobsesi dengan rambutnya.
+
+Campuran itu menghasilkan bau yang bahkan lebih buruk dari ramuan aslinya, tetapi ketika dipercikkan ke seluruh kastil, karpet rambut menyusut, janggut patung menguap, dan kenop pintu kembali bersinar (meskipun beberapa mempertahankan sedikit bulu halus yang membandel).
+
+Barnaby, kini berdamai dengan dahinya yang luas, memutuskan untuk mengubah nasib buruk menjadi peluang. Kastil Puddlestone dibuka untuk umum sebagai "Museum Keanehan Rambut dan Kegagalan Alkimia", dengan tur berpemandu yang dipimpin oleh Grimshaw yang kembali pendiam. Pengunjung berbondong-bondong datang untuk melihat kenop pintu berbulu, foto-foto patung berjenggot, dan mendengarkan legenda ramuan ajaib yang salah sasaran. Barnaby belajar bahwa kadang-kadang, menerima kepala botak lebih memuaskan daripada mencoba menumbuhkan rambut dengan risiko teko teh kesayangannya tiba-tiba menumbuhkan jambang.
+
+---
+**Illustration:** "A middle-aged man with a shiny bald head standing ankle-deep in a luxurious carpet of purple hair inside a dusty, gothic castle room. Stone knight statues in the background sport magnificent, floor-length purple beards. A stoic, gaunt caretaker resembling a granite statue stands nearby, holding a teacup with a suspiciously fuzzy handle, emitting a silent, judgmental aura. The overall atmosphere is absurdly regal yet utterly chaotic."

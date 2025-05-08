@@ -1,0 +1,46 @@
+# Transaksi Serat Optik Alpaka
+
+## Sebuah Kesepakatan yang Terlalu Bagus untuk Dilewatkan (dan Mungkin Ilegal)
+
+Barnaby Kleptomaniawan adalah pria dengan prinsip. Prinsip utamanya adalah: mengapa membayar sesuatu jika internet, dalam kemurahan hatinya yang tak terbatas dan seringkali anonim, menyediakannya secara cuma-cuma? Prinsip ini ia terapkan dengan tekun, terutama dalam hal *software* hiburan digital, atau yang oleh kaum puritan disebut "game". Game terbaru yang sedang digandrungi, "Manajer Peternakan Alpaka Kuantum: Edisi Wol Tak Terbatas", dibanderol dengan harga yang menurut Barnaby setara dengan tebusan untuk seorang adipati kecil di abad pertengahan. Tidak masuk akal.
+
+Maka, dengan semangat investigasi jurnalistik (atau lebih tepatnya, kekikiran akut), Barnaby menjelajahi sudut-sudut tergelap dunia maya. Bukan sudut gelap yang menyeramkan seperti tempat orang berdebat tentang jenis keju terbaik untuk roti lapis, tetapi sudut gelap tempat tautan unduhan berkedip malu-malu di bawah iklan pop-up yang menjanjikan pembesaran bagian tubuh yang bahkan tidak dimiliki Barnaby. Akhirnya, ia menemukannya: sebuah situs bernama "UnduhApaAjaPokoknyaGratis.yeay". Situs itu menawarkan "Manajer Peternakan Alpaka Kuantum" dengan diskon 100%. Satu-satunya syarat adalah memasukkan detail kartu kredit.
+
+"Untuk verifikasi usia dan memastikan Anda bukan robot mata-mata dari Federasi Pembuat Game yang Kejam," tulis situs itu dengan font Comic Sans yang ironisnya justru membuatnya tampak kurang bisa dipercaya. Barnaby menganggap ini prosedur standar yang merepotkan. Untungnya, takdir (atau kebersihan yang buruk) berpihak padanya. Beberapa hari sebelumnya, saat mencari remah biskuit terakhir di dasar kaleng peninggalan bibi buyutnya yang misterius, ia menemukan selembar kartu plastik berkilauan. Kartu itu bertuliskan nama "Grizelda Periwinkle" dan serangkaian angka yang tampak penting. "Pasti semacam kartu anggota klub buku atau perpustakaan," gumam Barnaby, "Grizelda mungkin tidak akan keberatan jika kupinjam sebentar untuk verifikasi usia." Dengan hati nurani yang bersih seperti lantai dapurnya (artinya, tidak terlalu bersih), ia memasukkan detail kartu Grizelda. Klik. Unduhan dimulai.
+
+## Invasi Wol yang Tak Diinginkan
+
+Game terpasang dengan sukses gemilang. Grafisnya... yah, sulit dijelaskan. Terkadang terlihat seperti peternakan alpaka fotorealistik, terkadang seperti kumpulan kode biner yang sedang menari salsa. Barnaby mengabaikannya sebagai bagian dari pesona "indie bajakan". Ia mulai bermain, mengklik tombol untuk membeli jerami virtual dan membangun kandang imajiner.
+
+Masalah dimulai keesokan paginya. Saat Barnaby membuka mata, ia mendapati sepasang mata bulat besar menatapnya dari ujung tempat tidur. Itu adalah alpaka. Bukan alpaka virtual di layar monitornya, tetapi alpaka sungguhan, berbulu tebal, dan tampak sedikit kesal. Hewan itu mengeluarkan suara mendengus yang terdengar seperti pertanyaan sopan tentang ketersediaan gandum organik.
+
+Barnaby, setelah memastikan ia tidak sedang bermimpi atau salah menelan obat kumur, mencoba mengusir makhluk itu. Alpaka itu hanya mengunyah sudut selimutnya dengan tatapan menilai. Beberapa jam kemudian, alpaka kedua muncul di kamar mandi, sedang mencoba menggunakan sikat gigi Barnaby sebagai pemijat gusi. Menjelang sore, ada lima alpaka yang berkeliaran di apartemen sempitnya, meninggalkan jejak serat wol halus dan aroma samar jerami basah.
+
+"Ini pasti bug dalam game," pikir Barnaby, mencoba menghapus instalasi "Manajer Peternakan Alpaka Kuantum". Tetapi ikonnya menolak dihapus. Setiap kali ia mencoba, komputernya mengeluarkan suara alpaka meludah dan menampilkan pesan: "Penghapusan Ditolak. Kebijakan Retensi Entitas Kuantum Aktif." Situs "UnduhApaAjaPokoknyaGratis.yeay" kini hanya menampilkan gambar GIF seekor hamster menari.
+
+## Tagihan dari Dimensi Lain (atau Setidaknya dari Departemen Akuntansi yang Aneh)
+
+Keanehan tidak berhenti di invasi alpaka. Surat mulai berdatangan. Bukan surat biasa berisi tagihan listrik atau ancaman dari pemilik apartemen, tetapi tagihan yang dicetak di atas kertas perkamen berwarna lavender dengan tinta emas. Satu tagihan berasal dari "Layanan Sanitasi Ektoplasma Interdimensi, Divisi Lokal 7G", menagih Barnaby untuk "Pembersihan residu partikel wol kuantum yang tidak sah". Tagihan lain berasal dari "Majalah Realitas Alternatif Bulanan", menginformasikan bahwa langganan premium Grizelda Periwinkle telah berhasil dialihkan ke alamat Barnaby, lengkap dengan edisi terbaru berjudul "Panduan Bertahan Hidup di Garis Waktu Tanpa Keju".
+
+Kartu kredit Grizelda! Barnaby akhirnya menghubungkan titik-titik itu seperti seorang detektif yang baru saja menenggak tiga cangkir kopi kental. Kartu itu bukan sekadar kartu perpustakaan. Siapa Grizelda Periwinkle ini? Mengapa dia berlangganan majalah realitas alternatif dan layanan pembersihan ektoplasma?
+
+Dengan putus asa, Barnaby mencoba mencari informasi tentang Grizelda secara online. Hasilnya nihil, kecuali satu entri di forum penggemar merajut antar-galaksi yang menyebutkan seorang "Pustakawan Emeritus Grizelda P." yang terkenal karena koleksi pola sweter lubang hitamnya.
+
+Kemudian, sebuah email masuk. Pengirim: `admin@keamananrealitasstabil.kom`. Subjek: Pelanggaran Ringan Protokol 7-Alfa (Alpaka). Isinya menjelaskan dengan bahasa birokrasi yang membosankan bahwa penggunaan kartu kredit Grizelda (yang ternyata adalah kartu akses "Paket Keamanan Realitas Dasar") untuk mengunduh *software* ilegal (game bajakan itu) secara otomatis memicu "Protokol Penahanan Pelanggaran Dimensi Tingkat Rendah". Situs bajakan itu adalah jebakan yang sengaja dibuat Grizelda dan rekan-rekannya di Komite Penjaga Stabilitas Realitas untuk menangkap pelanggar hak cipta skala kecil antar-galaksi dan, sebagai bonus, mengumpulkan data tentang interaksi entitas kuantum dengan realitas dasar. Alpaka-alpaka itu adalah manifestasi fisik dari kode game yang "bocor" sebagai bentuk... yah, hukuman yang agak aneh dan sumber data.
+
+"Anda sekarang bertanggung jawab penuh atas kesejahteraan dan disposisi entitas alpaka tersebut," tutup email itu, "Serta semua tagihan terkait yang timbul akibat kebocoran realitas minor ini. Lampiran: Formulir Permohonan Grasi dan Jadwal Cicilan Pembayaran Pembersihan Ektoplasma."
+
+## Negosiasi dengan Pustakawan Intergalaksi
+
+Barnaby menatap nanar keenam alpaka yang kini sedang mencoba mengatur ulang perabotan di ruang tamunya. Pilihannya terbatas: hidup selamanya dengan sekawanan alpaka kuantum dan tagihan ektoplasma, atau mencoba bernegosiasi. Ia membalas email itu, menyatakan penyesalan terdalam (dan sedikit menyalahkan sistem pendidikan karena tidak mengajarkan bahaya menggunakan kartu kredit pustakawan antar-galaksi).
+
+Secara mengejutkan, ia mendapat balasan cepat berupa tautan konferensi video. Di layar muncul wajah ramah seorang wanita tua dengan kacamata tebal dan rambut putih disanggul ketat, berlatar belakang pantai dengan dua matahari terbenam. Itu Grizelda Periwinkle.
+
+"Ah, Tuan Kleptomaniawan, ya?" sapanya dengan suara serak seperti kertas tua. "Saya sedang menikmati masa pensiun di Xylos Prime, tapi sistem memberi tahu saya ada sedikit kekacauan alpaka di Sektor 7G. Biasalah, anak muda zaman sekarang, ingin semuanya gratis."
+
+Setelah percakapan panjang yang melibatkan banyak permintaan maaf dari Barnaby dan penjelasan sabar dari Grizelda tentang etika hak cipta antar-dimensi, sebuah kesepakatan tercapai. Barnaby harus merawat alpaka-alpaka itu sampai tim "Ekstraksi Entitas Kuantum" tiba (jadwal mereka padat hingga kuartal berikutnya). Sebagai gantinya, Grizelda akan menangguhkan tagihan ektoplasma, asalkan Barnaby setuju mengikuti kursus online "Etika Digital dan Bahaya Pembajakan Lintas Realitas" dan, sebagai pekerjaan sampingan untuk melunasi biaya "sewa" alpaka, ia harus secara rutin mengirimkan foto-foto alpaka yang mengenakan sweter mini hasil rajutannya sendiri. Pola rajutan akan dikirimkan Grizelda setiap minggu.
+
+Barnaby Kleptomaniawan mungkin tidak mendapatkan game gratis yang ia inginkan, tetapi ia mendapatkan sesuatu yang jauh lebih berharga: enam ekor alpaka kuantum sebagai teman serumah sementara, keahlian merajut sweter alpaka mini, dan pelajaran hidup yang sangat spesifik tentang mengapa Anda tidak boleh sembarangan menggunakan kartu kredit yang ditemukan di dasar kaleng biskuit basi. Prinsipnya mungkin sedikit goyah, tapi setidaknya apartemennya kini lebih hangat berkat lapisan wol kuantum halus di mana-mana.
+
+---
+**Illustration:** "A cramped, messy apartment living room overrun by six fluffy, slightly confused-looking alpacas wearing tiny, brightly colored hand-knitted sweaters. One alpaca is trying to eat a lampshade, another is staring intently at a laptop displaying complex binary code, while the human occupant, Barnaby, sits defeated on the floor amidst yarn balls, holding knitting needles and looking exasperated at a glowing video call screen showing a kindly old lady (Grizelda) waving cheerfully from a bizarre alien beach with two suns."

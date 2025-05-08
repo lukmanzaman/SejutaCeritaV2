@@ -1,0 +1,42 @@
+# Galian Kapibara Kosmik
+
+## Kegemparan Lokal Skala Rendah
+
+Di sudut kota yang terkenal bukan karena pencapaian arsitekturalnya, melainkan karena kemampuannya menghasilkan kemacetan lalu lintas jenis baru setiap tiga bulan sekali, hiduplah seorang pria bernama Pak Bejo. Pak Bejo bukanlah orang jahat, hanya saja ia memiliki satu obsesi yang membuat tetangganya sering bertukar pandang penuh makna: sebuah meme internet. Bukan meme kucing lucu biasa, atau kutipan inspirasional yang salah kutip. Meme ini menampilkan seekor kapibara yang duduk termenung di tepi kolam air panas, dengan tulisan di bawahnya yang berbunyi: "Mungkin Terong Tidak Sepedas yang Kita Kira."
+
+Tidak ada yang tahu persis mengapa meme ini begitu memikat Pak Bejo. Ia mencetaknya dalam berbagai ukuran, menempelkannya di kulkas, di pintu kamar mandi, bahkan menjadikannya pola sarung bantal. Kegemaran ini mencapai puncaknya ketika ia mencoba menjelaskan "makna filosofis tersembunyi" dari kapibara dan terong tersebut di grup WhatsApp kompleks perumahan "Harmoni Sejahtera Sentosa Asri Damai", yang dikelola dengan tangan besi—atau lebih tepatnya, jempol yang sangat aktif—oleh Bu Susi. Diskusi tersebut berakhir dengan Bu Susi mengeluarkan dekrit digital yang melarang pembahasan mamalia pengerat semi-akuatik dan sayuran ungu dalam konteks apapun hingga pemberitahuan lebih lanjut.
+
+Bersamaan dengan meningkatnya obsesi kapibara Pak Bejo, muncul fenomena lain yang tak kalah membingungkan. Sebuah perusahaan dengan nama yang terdengar terlalu optimis, "Geo-Harmoni Terpadu Nusantara Megah" (disingkat Geo-Harmoni saja, karena menyebut nama lengkapnya bisa menyebabkan keseleo lidah), mulai melakukan pengeboran di lahan kosong ujung jalan. Mereka memasang spanduk besar bergambar bumi tersenyum dan bunga matahari, mengumumkan bahwa mereka sedang melakukan "Uji Resonansi Geotermal Sub-Epidermal untuk Optimalisasi Energi Lingkungan Berkelanjutan". Ketika ditanya apa artinya itu, seorang pria berkemeja biru langit yang memperkenalkan diri sebagai Manajer Wibowo hanya tersenyum lebar dan menawarkan kopi instan dalam gelas plastik tipis. Kopi itu suam-suam kuku dan rasanya seperti harapan yang pupus.
+
+## Getaran Aneh dan Teori Konspirasi Kapibara
+
+Pengeboran dimulai. Suaranya tidak terlalu keras, lebih seperti dengungan konstan yang menyelinap ke dalam kesadaran Anda dan menolak untuk pergi, mirip lagu pop yang Anda benci tapi entah kenapa terus terngiang. Namun, yang lebih aneh adalah efek sampingnya. Patung-patung kurcaci taman di halaman Bu Susi mulai berpindah tempat secara misterius setiap malam. Burung-burung gereja berkicau dalam formasi koor yang mencurigakan tepat pukul tiga sore. Dan yang paling meresahkan, hampir seluruh warga kompleks tiba-tiba merasakan keinginan tak tertahankan untuk makan acar bawang merah. Toko kelontong Pak Amat kehabisan stok acar bawang tiga hari berturut-turut.
+
+Bu Susi, tentu saja, menyalahkan Geo-Harmoni. Ia membanjiri grup WhatsApp dengan teori-teori tentang gelombang sonik berbahaya dan konspirasi perusahaan energi. Sementara itu, Pak Bejo punya teorinya sendiri. Ia yakin getaran dari bor tanah itu bukanlah getaran biasa. Itu adalah... *kode*. Kode yang entah bagaimana terhubung dengan meme kapibaranya.
+
+"Perhatikan polanya!" ketik Pak Bejo di grup, mengabaikan ancaman pemblokiran dari Bu Susi. "Dua getaran panjang, satu pendek, jeda... itu sama persis dengan jumlah huruf dalam kata 'Terong'! Dan frekuensinya? 52 Hertz! Sama dengan rata-rata detak jantung kapibara saat tidur siang! Ini bukan kebetulan!"
+
+Tentu saja, tidak ada yang tahu rata-rata detak jantung kapibara saat tidur siang, dan sebagian besar tetangga hanya menganggap Pak Bejo sudah benar-benar kehilangan akal sehatnya. Manajer Wibowo dari Geo-Harmoni, ketika dikonfrontasi dengan teori Pak Bejo, hanya tersenyum lebih lebar (jika itu mungkin) dan mulai bersenandung pelan. Sebuah jingle iklan tua yang samar-samar familiar tapi sulit diingat. Sesuatu tentang... mi?
+
+## Kebenaran yang Lebih Aneh dari Kapibara
+
+Ketegangan memuncak. Bu Susi mengorganisir protes damai (yang melibatkan banyak spanduk tulisan tangan dengan tata bahasa yang meragukan). Pak Bejo, di sisi lain, memutuskan untuk mengambil tindakan sendiri. Berbekal cetakan meme kapibara ukuran poster raksasa dan kompas pinjaman dari keponakannya yang anggota pramuka, ia mendekati lokasi pengeboran. Ia yakin jika ia bisa menyelaraskan poster kapibaranya dengan "medan energi getaran terong", ia akan mengungkap pesan tersembunyi itu.
+
+Sementara itu, di kantor pusat Geo-Harmoni (yang sebenarnya hanyalah sebuah ruangan sewaan di atas toko fotokopi), kepanikan mulai terasa. Proyek "Uji Resonansi Geotermal" hanyalah kedok. Geo-Harmoni sebenarnya adalah unit semi-rahasia (dan sangat kekurangan dana) dari Departemen Ketahanan Pangan Nostalgia. Tugas mereka: menemukan dan mengevakuasi gudang bawah tanah raksasa berisi jutaan bungkus mi instan rasa kaldu ayam spesial edisi terbatas tahun 1978 yang programnya dibatalkan karena... yah, karena rasanya ternyata tidak terlalu enak dan efek sampingnya sedikit mengganggu (salah satunya adalah keinginan kuat untuk makan acar bawang merah).
+
+Getaran bor itu memang menyebabkan efek aneh, tapi bukan karena gelombang sonik. Itu hanya karena tanah di area itu secara geologis tidak stabil dan sangat sensitif terhadap mi instan kadaluwarsa dalam jumlah besar. Patung kurcaci berpindah? Pergeseran tanah minor. Burung berkicau sinkron? Kebetulan saja. Acar bawang? Efek samping legendaris dari bumbu mi instan tahun 78.
+
+Dan meme kapibara Pak Bejo? Itu ternyata adalah konsep awal maskot mi instan tersebut yang bocor secara tidak sengaja ke internet bertahun-tahun kemudian. Caption "Mungkin Terong Tidak Sepedas yang Kita Kira" adalah slogan iklan alternatif yang ditolak karena dianggap "terlalu filosofis untuk produk mi instan". Jingle yang disenandungkan Manajer Wibowo? Tentu saja, jingle asli mi instan rasa kaldu ayam spesial edisi terbatas tahun 1978.
+
+## Ledakan Rasa Kaldu Ayam
+
+Tepat ketika Pak Bejo berhasil memposisikan poster kapibaranya pada sudut yang menurutnya "paling resonan", ujung bor tanah menghantam sesuatu yang keras. Bukan batu, melainkan lapisan beton tipis. Di bawahnya, terhampar lautan bungkus mi instan berwarna kuning cerah yang sudah pudar. Pada saat yang sama, Bu Susi dan rombongan pengunjuk rasa tiba di lokasi, menuntut jawaban.
+
+Manajer Wibowo, yang kini wajahnya tidak lagi tersenyum tapi pucat pasi, mencoba menjelaskan situasi dengan jargon birokrasi yang lebih rumit dari sebelumnya. "Sehubungan dengan optimalisasi aset pangan strategis warisan masa lalu dalam kerangka revitalisasi..."
+
+Sebelum ia selesai, bor yang masih menyala itu secara tidak sengaja menusuk beberapa ribu bungkus mi sekaligus. Terjadi reaksi kimia yang tak terduga antara bubuk bumbu berusia puluhan tahun dan udara lembab. Dengan suara *PUFF* yang agak antiklimaks, kepulan debu oranye beraroma kaldu ayam menyembur dari lubang bor, menyelimuti semua orang dalam awan gurih yang pedas di mata.
+
+Pada akhirnya, pemerintah terpaksa mengakui keberadaan proyek mi instan rahasia tersebut. Geo-Harmoni dibubarkan dalam diam. Meme kapibara Pak Bejo mendadak viral, kini dengan tambahan konteks tentang mi kadaluwarsa dan ledakan bumbu. Pak Bejo dianggap sebagai pahlawan lokal oleh sebagian orang, dan sebagai orang aneh yang beruntung oleh sebagian lainnya. Bu Susi mencoba menerapkan aturan baru di grup WhatsApp: "Dilarang keras membahas mi instan dalam bentuk atau rasa apapun." Usahanya gagal total. Selama berminggu-minggu, kompleks perumahan itu beraroma samar-samar seperti kaldu ayam yang sudah agak basi. Dan tak seorang pun berani menyentuh acar bawang merah untuk waktu yang sangat, sangat lama.
+
+---
+**Illustration:** "A slightly frantic-looking middle-aged man in batik shirt (Pak Bejo) holding a giant poster of a capybara meme towards a sputtering ground drill machine. Behind him, a stern-looking woman (Bu Susi) leads a small, confused crowd holding misspelled protest signs. In the background, another man in a neat shirt (Manager Wibowo) looks panicked amidst a gentle orange cloud smelling faintly of chicken broth erupting from the drill hole. The overall scene is chaotic but mundane, set in a typical suburban Indonesian neighborhood."

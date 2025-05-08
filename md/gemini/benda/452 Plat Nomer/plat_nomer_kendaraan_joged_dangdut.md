@@ -1,0 +1,80 @@
+# Melodi Logam Berirama di Kota Angin Ribut
+
+Pak Bronto menatap motor bebek lawasnya dengan tatapan yang sama seperti seorang filsuf menatap semangkuk bubur ayam yang terlalu encer: penuh kebingungan eksistensial yang samar-samar beraroma kaldu. Bukan motornya yang jadi masalah—mesinnya masih halus seperti bisikan konspirasi di warung kopi—tapi benda persegi panjang di belakangnya itulah yang meresahkan jiwa pensiunan akuntan itu. Plat nomor B 60 Y4N G. Sebuah kombinasi huruf dan angka yang, dalam beberapa minggu terakhir, terasa seperti kunci rahasia menuju dimensi di mana logika menyerah dan berganti pakaian dengan kostum dangdut gemerlapan.
+
+Semuanya dimulai ketika harga kerupuk udang di warung langganannya tiba-tiba naik turun mengikuti irama lagu "Kopi Dangdut" yang diputar di radio kelurahan. Lalu, kawanan merpati di alun-alun kota mulai terbang dengan formasi yang anehnya menyerupai *goyang itik*. Puncaknya adalah ketika lampu lalu lintas di perempatan dekat rumahnya mulai berkedip hijau-kuning-merah mengikuti tempo remix koplo terbaru. Pak Bronto, pria yang menemukan ketenangan dalam keteraturan neraca saldo dan kerapian tumpukan kuitansi, merasa alam semesta sedang mempermainkannya dengan irama yang memusingkan. Dan entah bagaimana, ia curiga plat nomor motornya adalah dirigen dari orkestra kekacauan ini.
+
+## ## Dentuman Pertama dan Kecurigaan yang Menggeliat
+
+Awalnya, Pak Bronto mengabaikannya. "Ah, cuma kebetulan," gumamnya sambil menyeruput teh tawar paginya. "Kota Angin Ribut memang selalu sedikit... bersemangat." Kota itu memang terkenal dengan dua hal: anginnya yang bisa mengubah arah jemuran tetangga dalam hitungan detik, dan kecintaan warganya pada musik dangdut yang mengalahkan kecintaan mereka pada diskon minyak goreng. Tapi, serangkaian peristiwa aneh mulai menumpuk seperti struk belanjaan di dompetnya.
+
+Suatu hari, saat ia menyalakan mesin motornya untuk pergi ke pasar membeli bibit kangkung unggul, suara knalpotnya—yang biasanya mirip batuk kering seekor badak—tiba-tiba mengeluarkan ritme *jedag-jedug* yang sinkron sempurna dengan lagu yang diputar dari *gerobak* jamu Mbakyu Seruni di ujung jalan. Mbakyu Seruni, biduanita lokal yang kariernya sedang menanjak seiring dengan volume *sound system* gerobaknya, tersenyum lebar dari balik botol-botol jamu kunyit asamnya. "Wah, Pak Bronto! Motornya sudah update software dangdut terbaru, ya?" sapanya riang.
+
+Pak Bronto hanya bisa membalas dengan senyum kaku. Di pasar, ia mendapati harga cabai rawit meroket tajam tepat saat lagu dangdut melayu bertempo lambat diputar dari pengeras suara toko emas sebelah. Namun, ketika lagu berganti menjadi remix koplo yang hingar bingar, harga cabai mendadak anjlok seolah-olah sedang melakukan *flash sale* dadakan. Pedagang cabai itu sendiri, Mang Ujang, tampak sama bingungnya, mengangkat bahu sambil sesekali menggoyangkan pinggulnya tanpa sadar.
+
+Dalam perjalanan pulang, Pak Bronto memperhatikan sesuatu yang lain. Gantungan kunci motornya, sebuah badak bercula satu dari plastik murahan yang didapatnya sebagai hadiah doorprize lomba gaple tingkat RT lima tahun lalu, terasa bergetar halus di tangannya. Getarannya aneh, tidak sinkron dengan getaran mesin motor, melainkan... berirama? Seperti dengungan bassline dangdut yang sangat-sangat pelan. Ia menganggapnya hanya imajinasi, mungkin efek dari terlalu banyak menghirup asap knalpot dan aroma terasi dari pasar. Gantungan kunci itu selalu ada di sana, sedikit kusam dan salah satu culanya agak penyok, saksi bisu petualangan sehari-harinya yang (sebelumnya) membosankan.
+
+Malam itu, saat mencoba menyeimbangkan buku kas rumah tangganya, Pak Bronto mendengar suara aneh dari garasi. Ia mengendap-endap, bersenjatakan penggaris besi warisan ayahnya. Ternyata hanya kucing tetangga, Si Belang, yang sedang tidur pulas di atas jok motornya. Anehnya, Si Belang mendengkur dengan nada yang mirip intro lagu "Goyang Dumang". Pak Bronto menghela napas. Ini sudah keterlaluan. Ia menatap plat nomor B 60 Y4N G itu lekat-lekat. Angka '0' nya tampak sedikit lebih bulat dari biasanya, dan huruf 'Y' nya seolah menyeringai.
+
+## ## Intervensi Irama dan Teori Konspirasi Lokal
+
+Berita tentang keanehan yang berpusat di sekitar motor Pak Bronto mulai menyebar di Kota Angin Ribut, lebih cepat dari gosip tentang siapa yang membeli telur asin palsu di pasar malam. Beberapa warga mulai mengembangkan teori mereka sendiri. Ada yang percaya motor Pak Bronto dirasuki arwah penari ronggeng legendaris yang gentayangan karena honornya belum dibayar lunas. Ada juga yang menduga ini adalah ulah stasiun radio swasta baru yang sedang menguji coba teknologi pengendali pikiran berbasis frekuensi dangdut. Teori yang paling populer, yang didukung oleh para pedagang kaki lima yang harga dagangannya paling fluktuatif, adalah bahwa plat nomor itu semacam artefak mistis peninggalan kerajaan dangdut kuno yang pernah berjaya di wilayah tersebut.
+
+Pak Bronto sendiri semakin yakin bahwa plat nomor B 60 Y4N G adalah sumber masalahnya. Ia memutuskan untuk melakukan eksperimen terkontrol. Ia memarkir motornya di halaman belakang, menutupinya dengan terpal tebal, dan berharap alam semesta akan kembali normal. Hasilnya? Kekacauan total. Keesokan paginya, angin di Kota Angin Ribut bertiup tanpa pola, menyebabkan layang-layang tersangkut di antena parabola dan rok ibu-ibu tersingkap di saat-saat yang paling tidak tepat. Harga semua barang di pasar menjadi statis dan membosankan, menyebabkan para pedagang kehilangan gairah tawar-menawar mereka. Yang paling parah, semua stasiun radio hanya bisa memutar lagu-lagu mars perjuangan, membuat suasana kota terasa seperti apel bendera yang tak berkesudahan.
+
+Di tengah kekacauan itu, karier Mbakyu Seruni justru meroket. Entah bagaimana, saat motor Pak Bronto ditutupi terpal, *sound system* gerobak jamunya menjadi satu-satunya sumber musik dangdut di seluruh kota. Orang-orang berkerumun di sekitar gerobaknya, membeli jamu sambil bergoyang seadanya, mencoba mengembalikan ritme kehidupan mereka yang hilang. Mbakyu Seruni, dengan gaun panggung hijaunya yang berkilauan dan mikrofon bertatahkan manik-manik imitasi, menjadi pahlawan dadakan. Ia bahkan sempat diwawancarai oleh stasiun TV lokal, di mana ia dengan rendah hati (namun sambil menyelipkan promosi jamu pelangsingnya) menyatakan bahwa ia hanya ingin "mengembalikan goyangan dalam kehidupan warga".
+
+Pak Bronto, yang mengamati semua ini dari balik jendela rumahnya, merasa bersalah sekaligus semakin bingung. Menutupi motornya ternyata memperburuk keadaan. Apakah ia ditakdirkan untuk menjadi penjaga irama dangdut kosmik tanpa bayaran? Pikirannya melayang pada gantungan kunci badak bercula satu itu. Apakah benda plastik jelek itu punya peran? Ia ingat pernah tanpa sengaja menjatuhkannya saat mengisi bensin, dan culanya yang satu sedikit penyok. Apakah itu mengubah sesuatu? Terlalu banyak pertanyaan, terlalu sedikit jawaban yang masuk akal.
+
+## ## Kapten Djatmiko dan Goyang Ngebor Penegakan Hukum
+
+Situasi yang semakin absurd akhirnya menarik perhatian pihak berwenang, dalam wujud Kapten Polisi Djatmiko. Kapten Djatmiko bukanlah polisi biasa. Ia lebih sering terlihat berlatih gerakan *goyang ngebor* di pos jaganya daripada mengatur lalu lintas. Ia percaya bahwa dangdut adalah kunci menuju ketertiban sosial. "Jika semua orang bergoyang bersama, tidak akan ada waktu untuk kejahatan!" begitu mottonya yang terpampang (dengan font Comic Sans) di dinding kantornya.
+
+Ketika laporan tentang plat nomor aneh dan kekacauan ritmis sampai ke telinganya, Kapten Djatmiko melihatnya bukan sebagai masalah, melainkan sebagai peluang emas. Ia mendatangi rumah Pak Bronto dengan sirine mobil patroli yang (tentu saja) bunyinya sudah dimodifikasi menjadi intro lagu dangdut populer.
+
+"Selamat siang, Pak Bronto!" sapa Kapten Djatmiko sambil turun dari mobil dengan gaya yang melibatkan putaran pinggul yang cukup energik. "Saya dengar Bapak memiliki aset berharga yang berpotensi merevolusi metode patroli kami."
+
+Pak Bronto, yang sedang mencoba memperbaiki keran air yang bocor dengan irama tetesan yang anehnya mirip ketukan kendang, hanya bisa melongo. "Aset berharga? Maksud Bapak motor butut saya?"
+
+"Tepat sekali! Terutama bagian... plat nomornya!" Kapten Djatmiko mendekati motor Pak Bronto yang sudah dilepaskan terpalnya (karena Pak Bronto tidak tahan lagi mendengar lagu mars). Ia mengamati plat B 60 Y4N G dengan tatapan penuh kekaguman. "Ini dia! Frekuensi Goyang Universal! Saya sudah menduganya!"
+
+Kapten Djatmiko kemudian menjelaskan teorinya yang rumit, yang melibatkan gelombang suara sub-sonik, medan magnet bumi, dan pengaruh lirik lagu "Begadang" terhadap pola tidur komuter. Intinya, ia percaya plat nomor itu adalah semacam pemancar alami yang menyelaraskan seluruh kota dengan irama dangdut primordial. Dan ia ingin memanfaatkannya.
+
+"Bayangkan, Pak Bronto," kata Kapten Djatmiko dengan mata berbinar, "patroli sinkron! Semua kendaraan di jalan raya bergerak mengikuti irama yang sama! Tidak akan ada lagi kemacetan, hanya... koreografi massal! Kita bisa memasang plat nomor replika di semua mobil patroli! Kita akan ciptakan Kota Angin Ribut sebagai Kota Goyang Teratur Pertama di Dunia!"
+
+Pak Bronto merasa pusing. Ia hanya ingin pensiun dengan tenang, merawat tanaman kangkungnya, dan sesekali bermain catur di pos ronda. Sekarang ia malah terlibat dalam rencana kepolisian yang melibatkan sinkronisasi lalu lintas berbasis dangdut. Ia melirik gantungan kunci badak plastik yang tergantung di kunci motor. Badak itu seolah balas menatapnya dengan tatapan penuh simpati (atau mungkin itu hanya efek pantulan cahaya).
+
+Sementara itu, sebuah mobil sedan hitam dengan kaca gelap berhenti tak jauh dari rumah Pak Bronto. Di dalamnya duduk sesosok pria berkacamata hitam (meskipun hari mendung) yang tampak tidak senang. Dia adalah manajer dari Ratu Koplo, penyanyi dangdut saingan Mbakyu Seruni, yang kariernya meredup seiring naiknya popularitas Mbakyu Seruni. Pria itu sedang mengamati gerobak jamu Mbakyu Seruni di kejauhan, sebuah rencana licik mulai terbentuk di kepalanya. Mungkin sumber kekuatan Mbakyu Seruni bukanlah jamunya, tapi sesuatu yang lain... sesuatu yang berhubungan dengan motor tua di halaman rumah Pak Bronto. Ini adalah umpan yang sempurna untuk menyesatkan siapa saja yang mencoba mencari tahu penyebab sebenarnya.
+
+## ## Badak Plastik, Bengkel Ketok Magic, dan Klimaks Berirama
+
+Pak Bronto semakin tertekan. Di satu sisi, ada Kapten Djatmiko yang terus-menerus meneleponnya untuk mendiskusikan formasi *goyang gergaji* untuk truk sampah. Di sisi lain, ia merasa bertanggung jawab atas ketidakstabilan harga kerupuk dan pola terbang merpati. Ia memutuskan harus ada yang dilakukan terhadap plat nomor itu. Tapi apa? Menghancurkannya? Menjual motornya? Atau... mencoba memodifikasinya?
+
+Ia teringat pada bengkel ketok magic langganannya, "Bengkel Sentosa Jaya Makmur Walafiat", yang dikelola oleh Mang Odang, seorang pria tua yang lebih banyak bicara dengan palu dan plat logam daripada dengan manusia. Mang Odang dikenal memiliki 'sentuhan' khusus. Orang bilang ia bisa meluruskan sasis mobil yang ringsek hanya dengan tatapan mata dan sedikit gumaman mantra berbahasa Sunda kuno.
+
+Pak Bronto membawa motornya ke bengkel Mang Odang. "Mang, bisa tolong... 'sesuaikan' sedikit plat nomor ini?" tanyanya ragu.
+
+Mang Odang mengamati plat B 60 Y4N G itu dengan seksama, mengetuk-ngetuknya dengan jari telunjuknya yang keriput. "Hmm, plat nomor yang punya 'karakter'," gumamnya. "Ada aliran energi yang aneh di sini. Terutama di sekitar angka nol dan huruf G." Ia lalu melirik gantungan kunci badak. "Dan benda ini... seperti... jangkar?"
+
+Pak Bronto terkejut. "Mang Odang bisa merasakannya juga?"
+
+Mang Odang tersenyum misterius. "Saya sudah meluruskan lebih banyak logam daripada jumlah rambut di kepala Kapten Djatmiko, Nak Bronto. Saya tahu kalau ada yang tidak beres. Mau dibuat bagaimana?"
+
+Saat itulah Pak Bronto teringat pada getaran aneh gantungan kunci badak itu. Ia juga teringat pada culanya yang sedikit penyok. Sebuah ide gila muncul di benaknya. "Mang, bisa tolong... bengkokkan sedikit sudut kanan bawah plat ini? Sangat sedikit saja. Lalu, coba tempelkan gantungan kunci badak ini tepat di atas bagian yang penyok itu?"
+
+Mang Odang mengangkat alis, tapi tidak bertanya. Ia mengambil palu kecilnya, mengucapkan sesuatu yang terdengar seperti resep nasi liwet, lalu dengan sekali ketukan presisi, ia membengkokkan sudut plat nomor itu sekitar dua derajat. Kemudian, ia mengambil gantungan kunci badak dan dengan hati-hati menempelkannya di posisi yang diminta Pak Bronto menggunakan semacam lem super rahasia bengkel. Anehnya, getaran halus dari badak plastik itu berhenti seketika setelah menempel di plat.
+
+Tepat pada saat itu, di ujung jalan, terdengar suara ledakan kecil diikuti kepulan asap dari gerobak jamu Mbakyu Seruni. *Sound system*nya tiba-tiba mati total. Bersamaan dengan itu, manajer Ratu Koplo terlihat menyelinap pergi dari balik pohon mangga dengan senyum puas. Namun, anehnya, meskipun *sound system* Mbakyu Seruni mati, sebuah irama dangdut yang lembut dan stabil mulai terdengar entah dari mana. Radio-radio di seluruh kota serempak memutar lagu dangdut klasik bertempo sedang yang menenangkan. Harga-harga di pasar kembali normal, namun dengan sedikit 'goyangan' diskon yang menyenangkan. Merpati-merpati terbang dengan formasi elips yang anggun, sesekali mengepakkan sayap dengan gaya *jaipong* halus. Lampu lalu lintas kembali berfungsi normal, namun dengan transisi warna yang terasa lebih... luwes.
+
+Pak Bronto menyalakan mesin motornya. Suara knalpotnya kini terdengar normal, tidak lagi *jedag-jedug*, tapi ada semacam *humming* bassline halus yang menyertainya, sangat samar, namun terasa menenangkan. Ia melihat ke arah plat nomornya. Kombinasi B 60 Y4N G kini tampak lebih... harmonis. Gantungan kunci badak bercula satu itu menempel dengan tenang di sudut plat yang sedikit bengkok, seolah memang di situlah tempatnya seharusnya berada.
+
+Kapten Djatmiko tiba dengan panik, napasnya tersengal. "Pak Bronto! Frekuensinya berubah! Rencana patroli sinkron saya... jadi lebih... kalem? Ini bagus, tapi kurang *ngebor*!"
+
+Pak Bronto tersenyum tipis. "Mungkin memang begini seharusnya, Kapten. Tidak terlalu kacau, tidak terlalu kaku. Cukup... bergoyang secukupnya."
+
+Mbakyu Seruni, meskipun sedikit kecewa *sound system*nya rusak (yang ternyata disebabkan korsleting akibat sabotase murahan, bukan karena plat nomor), merasa ada kedamaian baru di udara. Orang-orang masih membeli jamunya, kini sambil bersenandung pelan mengikuti irama baru kota. Manajer Ratu Koplo? Ia ditangkap Kapten Djatmiko beberapa blok dari sana karena mencoba menyuap penjual siomay dengan voucher pulsa palsu, sama sekali tidak menyadari perannya yang tidak sengaja dalam 'menyetel ulang' irama kota.
+
+Pak Bronto mengendarai motornya pulang. Angin sore bertiup sepoi-sepoi, membawa aroma bunga melati dan janji makan malam dengan tumis kangkung. Badak plastik di plat nomornya seolah mengedipkan mata. Mungkin pensiunnya tidak akan setenang yang ia bayangkan, tapi setidaknya, sekarang ia tahu cara membuat alam semesta bergoyang sesuai irama yang pas. Cukup dengan sedikit penyesuaian di tempat yang tepat, dan gantungan kunci yang tepat pula. Sebuah harmoni absurd antara keteraturan akuntansi dan keliaran dangdut.
+
+---
+**Illustration:** "A slightly worn-out Indonesian scooter (motor bebek) parked on a street. Its license plate clearly reads 'B 60 Y4N G'. Glued onto the bottom right corner of the license plate, over a tiny intentional dent, is a cheap, slightly faded plastic keychain of a one-horned rhino. In the background, pigeons are flying in a loose, graceful formation subtly resembling a dangdut dance move, while a flamboyant female dangdut singer with a broken sound system on her jamu cart looks on with mild confusion but acceptance. The overall mood is sunny, slightly chaotic, but ultimately harmonious and funny."

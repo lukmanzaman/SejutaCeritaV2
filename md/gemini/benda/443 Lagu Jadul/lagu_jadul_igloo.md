@@ -1,0 +1,50 @@
+# Nada Sumbang Rumah Es
+
+## Sebuah Anomali Arktik di Khatulistiwa
+
+Barnaby Buttercup adalah pria dengan selera yang, katakanlah, spesifik. Dia mengoleksi piringan hitam lagu-lagu jadul, tapi bukan sembarang lagu jadul. Koleksinya terbatas secara eksklusif pada rekaman yang dibuat pada hari Selasa ketiga bulan Februari di tahun-tahun genap. Mengapa? "Karena," jelas Barnaby kepada siapa saja yang cukup malang untuk bertanya, "Selasa ketiga di bulan Februari tahun genap memiliki resonansi akustik yang paling murni, terutama jika direkam di studio yang menghadap ke barat laut dan teknisi rekamannya baru saja makan siang roti lapis keju." Orang biasanya mengangguk pelan dan mencari alasan untuk memeriksa ponsel mereka.
+
+Keanehan Barnaby tidak berhenti di situ. Dia tinggal di sebuah igloo. Bukan di lanskap beku yang megah di Arktik, melainkan di halaman belakang rumah petaknya yang lembap di pinggiran Jakarta, diapit oleh jemuran tetangga dan pohon mangga yang meranggas. Keputusan arsitektural yang membingungkan ini lahir dari kombinasi dua fobia langka: alergi akut terhadap sudut siku-siku (yang membuat rumah konvensional terasa seperti jebakan kematian geometris) dan ketidakmampuan mentolerir pendingin udara standar (yang memicu serangan bersin apokaliptik). Igloo ini, sebuah kubah salju padat yang tampak sangat tidak pada tempatnya di bawah terik matahari tropis, dijaga dingin oleh sistem pendingin revolusioner namun agak berbau: reaktor kompos cacing skala industri yang menghasilkan dingin sebagai produk sampingan dari proses penguraian sisa sayuran dan koran bekas. Tetangganya menganggapnya gila, tapi setidaknya tagihan listriknya rendah.
+
+## Getaran Misterius dari Masa Lalu
+
+Suatu Selasa sore yang gerah (bukan Selasa ketiga bulan Februari, syukurlah), Barnaby memutuskan untuk memutar permata mahkotanya: sebuah piringan hitam 78 rpm yang sangat langka berjudul "Ratapan Kulkas di Malam Sepi," dinyanyikan oleh biduanita tahun 1950-an yang namanya nyaris dilupakan sejarah, Ratmi 'Si Kulkas' Bintarti. Lagu ini memenuhi kriteria Barnaby yang ketat: direkam pada Selasa ketiga Februari 1954, di studio yang (konon) menghadap barat laut, oleh teknisi yang kabarnya sangat menyukai roti lapis keju.
+
+Namun, saat jarum gramofon antik Barnaby menyentuh alur piringan hitam itu, sesuatu yang aneh terjadi. Selain vokal Ratmi yang melankolis tentang kesepian sebuah alat pendingin, terdengar pula dengungan frekuensi rendah yang aneh. Bukan sekadar *noise* atau kerusakan. Dengungan itu memiliki semacam... harmoni. Dan yang lebih mengganggu, dinding es igloo Barnaby mulai bergetar. Bukan getaran acak, tapi getaran teratur yang membentuk pola-pola heksagonal rumit di permukaan salju, seolah-olah igloo itu sedang mencoba berkomunikasi dalam bahasa geometri beku.
+
+## Investigasi yang Lebih Dingin dari Es
+
+Khawatir koleksi berharganya rusak atau, lebih buruk lagi, igloo-nya akan mencair sebelum waktunya, Barnaby mencari bantuan. Pilihan pertamanya adalah Profesor Quentin Quibble, seorang akademisi paruh baya dengan spesialisasi dalam "Psiko-Akustik Benda Mati dan Fenomena Resonansi Tak Lazim." Profesor Quibble, setelah mendengarkan dengungan itu melalui stetoskop berlapis emas (untuk "kejernihan sonik maksimal"), langsung punya teori.
+
+"Ini jelas resonansi sub-harmonik infra-dimensional, Buttercup!" seru Quibble, matanya berbinar di balik kacamata setebal dasar botol soda. "Frekuensi semacam ini biasanya hanya bisa dideteksi oleh spesies lumut tertentu yang tumbuh eksklusif di sisi utara batu nisan orang-orang yang meninggal karena tersedak acar bawang. Apakah Anda punya acar bawang di sekitar sini?" Barnaby menggeleng bingung. Teori Quibble terdengar mengesankan tapi sama sekali tidak membantu.
+
+Sementara itu, masalah baru muncul dari arah timur. Ibu Jubaedah, tetangga sebelah Barnaby, seorang mantan juara senam lantai tingkat kecamatan yang kini menjalankan bisnis rumahan "Keripik Singkong Juara Rasa Wasabi," datang menggedor pintu es igloo.
+
+"Barnaby! Getaran aneh dari rumah esmu itu bikin adonan keripikku ngembang jadi aneh!" keluhnya, menunjukkan selembar keripik singkong mentah yang bentuknya memang mirip sekali dengan peta rute bus TransJakarta koridor 6. "Bagaimana aku bisa jualan keripik bentuk begini? Pelanggan bisa nyasar nanti!"
+
+Merasa tertekan dari dua sisi, Barnaby memeriksa kembali sampul piringan hitam Ratmi. Di sudut bawah, dia menemukan serangkaian titik dan garis kecil yang samar, nyaris tak terlihat. Tampak seperti kode. Setelah berjam-jam mencoba memecahkannya dengan buku sandi pramuka peninggalan ayahnya, dia menyerah. Secara kebetulan, keponakannya yang berusia enam tahun, Dinda, yang sedang berkunjung dan berlatih rekorder dengan antusiasme yang jauh melampaui bakatnya, melihat coretan itu.
+
+"Ih, Om, itu kan lagu 'Cicak Cicak di Dinding' kalau dimainin kebalik nadanya!" seru Dinda, lalu segera mendemonstrasikannya di rekorder plastiknya, menghasilkan serangkaian bunyi melengking yang menyakitkan telinga tapi, secara ajaib, memang cocok dengan pola titik dan garis itu. Kode itu ternyata adalah petunjuk, bukan ke lokasi harta karun bajak laut, melainkan ke... resep es krim vanila paling legendaris yang hilang dari catatan dapur Kerajaan Es Krim Nusantara abad ke-18. Sebuah resep yang konon bisa membuat orang menangis bahagia dan melupakan semua masalah hidupnya, setidaknya sampai sendokan terakhir.
+
+Tepat ketika Barnaby mulai membayangkan kejayaan menjadi penemu resep es krim agung, Profesor Quibble kembali dengan teori baru yang lebih liar. "Buttercup, saya salah!" katanya dengan napas terengah. "Itu bukan resonansi lumut! Itu adalah Frekuensi Konstruktif Otomatis! Secara teori, jika frekuensi ini diperkuat, ia bisa memanipulasi molekul air di udara untuk... *membangun igloo kedua secara spontan* dari embun pagi!"
+
+## Klimaks Beku dan Wahyu Holografik
+
+Dihadapkan pada prospek menemukan resep es krim ilahi atau menyaksikan keajaiban konstruksi igloo instan (atau keduanya), sebuah rencana nekat terbentuk. Barnaby, Profesor Quibble (yang membawa meteran dan buku catatan untuk mendokumentasikan pembangunan igloo otomatis), dan Ibu Jubaedah (yang sudah membayangkan varian "Keripik Singkong Rasa Es Krim Vanila Surgawi") berkumpul di dalam igloo Barnaby. Dengan tangan gemetar, Barnaby menempatkan jarum pada piringan hitam Ratmi dan memutar volume gramofon ke tingkat maksimal yang belum pernah dicoba sebelumnya.
+
+Dengungan itu langsung memenuhi ruangan, jauh lebih kuat dari sebelumnya. Igloo bergetar hebat. Pola heksagonal di dinding es bersinar redup. Tapi alih-alih igloo kedua yang muncul atau peta resep yang terungkap, sesuatu yang lain terjadi. Sistem pendingin kompos cacing di bawah lantai mulai mengeluarkan suara mendesis aneh dan bekerja *terlalu* efisien. Suhu di dalam igloo anjlok drastis. Dalam hitungan detik, seluruh struktur membeku menjadi satu bongkahan es super padat, menjebak ketiga penghuninya di dalamnya seperti serangga dalam ambar.
+
+Saat kepanikan mulai melanda, dengungan mencapai puncaknya. Dan kemudian, di tengah igloo, sebuah gambar tiga dimensi mulai terbentuk dari udara tipis. Bukan peta, bukan igloo baru, melainkan sosok hantu berkilauan dari Ratmi 'Si Kulkas' Bintarti sendiri, lengkap dengan sanggul tahun 50-an dan gaun bermotif bunga-bunga.
+
+Hologram Ratmi menatap mereka dengan ekspresi datar. "Selamat malam," katanya dengan suara monoton yang sama seperti di rekamannya. "Anda baru saja mengaktifkan arsip sekunder dari cetak biru Mesin Pembuat Gema Abadi Model 7B. Proyek ini awalnya dirancang untuk konser simfoni bawah air, namun dibatalkan karena protes berkelanjutan dari serikat pekerja ikan paus terkait polusi suara." Resep es krim? Igloo otomatis? Itu semua hanyalah kebisingan latar dalam simfoni kesalahpahaman mereka.
+
+## Mencairnya Situasi dan Keripik Rasa Baru
+
+Terjebak dalam penjara es mereka, ketiganya hanya bisa menatap hologram Ratmi yang terus menjelaskan detail teknis tentang reflektor akustik parabola dan modulator frekuensi sub-sonik. Komunikasi dengan dunia luar terbukti sulit, terbatas pada ketukan kode Morse di dinding es yang tebal, yang dengan enggan diterjemahkan oleh Dinda menggunakan aplikasi ponsel. Ibu Jubaedah, selalu praktis, mulai mencatat potensi rasa baru: "Keripik Singkong Esens Igloo Arktik."
+
+Akhirnya, setelah berjam-jam yang terasa seperti keabadian beku, tim penyelamat tiba. Terdiri dari campuran petugas pemadam kebakaran yang tampak bingung mengapa mereka dipanggil ke kasus "orang terjebak di kulkas raksasa di halaman belakang" dan sekelompok sukarelawan dari Perkumpulan Pecinta Penguin Lokal (yang kebetulan sedang rapat di dekat situ dan merasa ini relevan dengan minat mereka), mereka berhasil membebaskan Barnaby, Quibble, dan Jubaedah menggunakan kombinasi strategis pengering rambut industri, beliung, dan banyak kesabaran.
+
+Piringan hitam "Ratapan Kulkas" yang berharga itu segera disita oleh petugas dari Departemen Kebisingan Frekuensi Tinggi dan Fenomena Auditif Tak Terjelaskan (sebuah lembaga pemerintah yang keberadaannya bahkan tidak diketahui oleh Barnaby). Barnaby, sedikit trauma namun tidak kapok, memutuskan untuk mengalihkan fokus koleksinya ke kaset senam aerobik tahun 80-an – setidaknya itu lebih mudah diprediksi. Igloo-nya, setelah proses pencairan yang lambat dan meninggalkan genangan besar serta beberapa cacing kompos yang tampak sangat bahagia, dibongkar. Profesor Quibble segera mulai mengerjakan makalah berjudul "Implikasi Akustik Struktur Es Semi-Permanen dalam Lingkungan Tropis: Analisis Kegagalan Spektakuler." Dan Ibu Jubaedah? Dia benar-benar meluncurkan produk barunya: Keripik Singkong "Sensasi Kutub Jakarta" – dengan sedikit rasa wasabi dan aroma samar keputusasaan beku.
+
+---
+**Illustration:** "A cartoonish igloo melting messily in a tropical suburban backyard under a blazing sun, surrounded by palm trees and hanging laundry. Inside the melting igloo, a man in pajamas, a professor with thick glasses, and a woman in an apron look bewildered as a faint, ghostly hologram of a 1950s singer hovers mid-air. Worms are visibly crawling out from under the igloo's base."

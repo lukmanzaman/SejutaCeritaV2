@@ -1,0 +1,42 @@
+# Ratapan Kertas Karbon Di Penghujung Senja
+
+## Sebuah Panggung Bernama Balai RW
+
+Balai Serbaguna Rukun Warga Suka Maju Jaya Abadi Sentosa bukanlah tempat yang biasanya Anda kaitkan dengan seni tingkat tinggi. Lebih sering digunakan untuk rapat pembagian sembako, senam lansia yang antusiasmenya seringkali melebihi kapasitas sound system, atau sesekali, hajatan sunatan massal. Namun, malam ini berbeda. Malam ini adalah puncak perhelatan tahunan yang entah bagaimana berhasil bertahan selama tiga edisi: "Gelar Ekspresi Jiwa Melalui Gerak Tubuh Non-Verbal", sebuah nama yang diciptakan oleh panitia yang jelas dibayar per kata. Bagi saya, Barnaby "Barns" Wibisana, ini adalah panggung pembuktian. Malam di mana mahakarya saya, "Ratapan Kertas Karbon", akan mengguncang (secara metaforis, tentu saja, fondasi balai RW ini agak reyot) dunia tari interpretatif lokal.
+
+Kompetisi ini memiliki keunikan tersendiri, sebuah fitur yang membuatnya, di mata segelintir orang yang peduli, jauh lebih bergengsi daripada kompetisi tari interpretatif lainnya yang mungkin diadakan di tempat-tempat yang punya toilet duduk. Keunikan itu duduk dengan anggun—atau lebih tepatnya, berdengung dengan penuh ancaman—di sudut meja juri. Sebuah artefak dari zaman pra-internet: printer dot matrix Epson LX-310, yang oleh panitia dengan penuh hormat dijuluki "Sang Kritikus Diam".
+
+## Sang Kritikus Berdengung dan Logika yang Meragukan
+
+Anda mungkin bertanya, mengapa sebuah printer dot matrix? Pertanyaan bagus. Jawabannya, seperti banyak hal dalam birokrasi tingkat RW, melibatkan serangkaian keputusan yang tampaknya logis pada saat itu tetapi menjadi semakin absurd jika direnungkan lebih dalam. Singkatnya, ada hubungannya dengan sponsor tahun pertama (toko komputer bekas), peraturan yang tidak pernah diamandemen, dan keyakinan kuat Ketua Panitia, Pak Bambang, bahwa "mesin tidak bisa berbohong, tidak seperti manusia yang penuh prasangka artistik."
+
+Tentu saja, printer itu sendiri tidak memberikan skor numerik atau ulasan puitis. Ia hanya melakukan apa yang dilakukan printer dot matrix: mencetak. Dengan suara ZZZT-ZZZT-CHK-CHK-CHK yang khas, ia menghasilkan selembar kertas bersambung yang penuh dengan... yah, sesuatu. Bisa jadi serangkaian angka acak, simbol aneh, atau kadang-kadang, jika sedang beruntung, sebuah *test page* standar. Di sinilah peran krusial Pak Bambang masuk. Beliau adalah "Penafsir Resmi Cetakan Sang Kritikus Diam". Dengan kacamata tebal melorot di hidung dan ekspresi serius seolah sedang membaca manuskrip kuno, Pak Bambang akan menganalisis pola titik, kerapatan karakter, bahkan jeda antar baris untuk menentukan nilai artistik sebuah penampilan. "Lihat kerapatan titik di paragraf ketiga ini?" ujarnya suatu kali pada peserta tahun lalu. "Ini menunjukkan kedalaman emosi yang luar biasa, meskipun sedikit repetitif di bagian akhir." Peserta itu menampilkan tarian tentang kebosanan menunggu antrean BPJS.
+
+## Ratapan Dimulai, Kertas Menanti
+
+Malam ini adalah giliran saya. Musik pengiring—kompilasi suara alam yang saya rekam sendiri di belakang rumah, didominasi oleh suara jangkrik dan sesekali klakson motor lewat—mulai mengalun. Saya mengambil posisi di tengah panggung triplek yang sedikit melengkung. "Ratapan Kertas Karbon" bukanlah tarian biasa. Ini adalah eksplorasi jiwa manusia yang terperangkap dalam siklus repetitif kehidupan modern, disimbolkan oleh nasib selembar kertas karbon yang terus menerus digunakan hingga tak bersisa. Gerakan saya mengalir, dari keputusasaan yang hening hingga kemarahan yang membuncah (diinterpretasikan melalui lompatan canggung dan kibasan tangan yang nyaris mengenai penonton di baris depan).
+
+Saya bisa merasakan tatapan penonton. Sebagian besar tampak lebih tertarik pada keripik singkong yang dibagikan gratis, tetapi beberapa pasang mata menatap penuh harap. Dan tentu saja, di sudut sana, Sang Kritikus Diam mulai beraksi. ZZZT-ZZZT-CHK-CHK-CHK. Suara mekanisnya menjadi bagian tak terpisahkan dari penampilan saya, sebuah metronom tak terduga yang mengiringi ratapan eksistensial kertas karbon saya. Saya mengakhiri penampilan dengan posisi meringkuk, menyimbolkan kertas karbon yang telah habis tintanya, terbuang dan terlupakan. Hening sejenak, lalu tepuk tangan sopan (dan suara kunyahan keripik) terdengar.
+
+## Momen Kebenaran (Versi Pak Bambang)
+
+Kini saatnya momen paling menegangkan. Pak Bambang berjalan khidmat menuju Sang Kritikus Diam. Printer itu mengeluarkan bunyi terakhir yang agak serak, lalu kertas bersambung itu perlahan keluar. Pak Bambang mengambilnya dengan hati-hati, seolah itu adalah Dekrit Kerajaan. Ia membawanya ke tengah panggung, memasang kacamatanya, dan mulai bergumam.
+
+"Hmm... menarik," katanya, mengelus dagunya. "Ada pola asteris (*) yang tidak biasa di baris kelima. Ini jelas menunjukkan... pergolakan batin yang kuat. Tapi lihat, ada jeda spasi yang cukup lebar setelahnya. Sang Kritikus melihat adanya harapan, sebuah pelepasan." Ia menunjuk ke serangkaian angka '7' yang berderet. "Angka tujuh! Angka keberuntungan! Ini pertanda apresiasi yang mendalam terhadap... eh... penggunaan properti imajiner." Saya tidak menggunakan properti apa pun.
+
+Kemudian, giliran Serena Melodia, rival abadi saya. Tariannya berjudul "Ledakan Toner di Jiwa", sebuah karya yang melibatkan banyak putaran cepat dan kostum berwarna neon yang menyilaukan. Sang Kritikus Diam kembali beraksi, kali ini dengan suara yang terdengar sedikit lebih... letih? ZZZT... chk... ZZT... Kertas keluar. Pak Bambang memeriksanya.
+
+"Wah, wah," seru Pak Bambang. "Lihat ini! Huruf 'E' berulang-ulang! Error? Bukan! Ini 'Ekspresif'! 'Enerjik'! 'Elegan'!" Penonton bertepuk tangan lebih meriah, mungkin karena kostum Serena lebih menarik. Saya mulai merasa nasib kertas karbon saya semakin suram.
+
+## Ketika Mesin Akhirnya Jujur
+
+Tiba saat pengumuman pemenang. Pak Bambang berdiri di depan mikrofon yang feedback-nya lebih nyaring dari suara penyanyi dangdut di hajatan sebelah. "Setelah mempertimbangkan dengan saksama hasil cetakan dari Sang Kritikus Diam..." ia memulai. Tiba-tiba, Sang Kritikus Diam mengeluarkan suara aneh. Bukan ZZZT-CHK yang biasa, tapi lebih seperti suara tersedak diikuti bunyi KRREEEKKK panjang. Lampu indikator 'Paper Out' dan 'Error' berkedip-kedip panik secara bersamaan. Printer itu terdiam. Mati total.
+
+Pak Bambang tampak bingung sejenak. Ia mengetuk-ngetuk printer itu. Tidak ada reaksi. Seorang panitia muda yang tampak lebih paham teknologi maju ke depan. "Pak," bisiknya cukup keras hingga terdengar beberapa baris. "Ini kertasnya nyangkut dari tadi. Tintanya juga habis kayaknya. Yang dicetak dari tadi itu cuma notifikasi error sama *character set test*."
+
+Hening melanda Balai RW Suka Maju Jaya Abadi Sentosa. Semua mata tertuju pada Pak Bambang, lalu pada printer yang kini benar-benar diam. Pak Bambang berdehem. "Ah, ya," katanya, mencoba mengembalikan wibawanya. "Itu... itu adalah bagian dari... metafora artistik! Sang Kritikus Diam sedang menyampaikan bahwa seni sejati melampaui keterbatasan teknis! Bahwa... eh... pemenangnya adalah..." Ia melirik ke arah sponsor utama tahun ini, pemilik toko kelontong "Sumber Rejeki". "...adalah... semangat kebersamaan warga!"
+
+Malam itu berakhir dengan antiklimaks yang membingungkan. Saya tidak menang. Serena juga tidak. Kertas karbon saya meratap sia-sia. Namun, saat saya berjalan pulang, melewati gang sempit yang hanya diterangi lampu neon warung rokok, sebuah pemikiran muncul. Mungkin Sang Kritikus Diam, dalam keterbatasannya, justru telah memberikan kritik paling jujur malam itu. Bahwa terkadang, hal paling bermakna yang bisa keluar dari sebuah sistem yang rumit dan absurd adalah pesan error yang sederhana. Atau mungkin, kertasnya memang hanya macet. Sulit untuk memastikannya.
+
+---
+**Illustration:** "A ridiculously serious man in a slightly-too-tight suit (Barnaby) performing an overly dramatic interpretive dance move on a flimsy plywood stage in a humble community hall. In the corner, an old, noisy dot matrix printer sits on a table labeled 'The Silent Critic', spewing out a long sheet of paper filled with random symbols and error codes, while another man in glasses (Pak Bambang) studies the printout with intense, pseudo-intellectual concentration, oblivious to the printer's flashing 'ERROR' light. A few bored audience members are more focused on eating snacks in the background."

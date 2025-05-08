@@ -1,0 +1,51 @@
+# KetikaLempungBertemuLemak
+
+## Reginald dan Obsesi Porselennya
+
+Reginald Puttery bukanlah tipe pria yang akan Anda perhatikan di keramaian, kecuali keramaian itu kebetulan adalah lelang barang antik di mana dua orang tua saling berteriak menawar harga untuk sebuah pispot era Victoria yang retak. Dalam lingkungan seperti itu, Reginald bersinar. Atau lebih tepatnya, berkeringat gugup sambil memegangi papan tawarannya dengan cengkeraman maut. Reginald mencintai keramik. Bukan sekadar suka, tapi cinta yang dalam, rumit, dan agak mengganggu bagi siapa saja yang mencoba berbicara dengannya tentang hal lain, seperti cuaca atau pajak. Baginya, vas Dinasti Song bukan hanya seonggok tanah liat yang dibakar; itu adalah bisikan sejarah, sebuah jiwa yang terperangkap dalam glasir mengkilap, menunggu untuk dipahami. Jiwa yang, untungnya bagi kewarasan kolektif kita, tidak pernah benar-benar berbisik kembali.
+
+Kehidupan Reginald berjalan dalam ritme yang dapat diprediksi: memoles porselen, meneliti asal-usul tembikar, dan sesekali menikmati roti panggang dengan mentega. Mentega ini, sebongkah produk susu biasa bernama Bartholomew Buttersworth (Reginald cenderung memberi nama pada benda-benda di sekitarnya, sebuah kebiasaan yang tidak terlalu membantu citranya), biasanya disimpan di lemari es. Namun, suatu pagi yang menentukan, karena lemari esnya mengeluarkan suara mendengung yang mencurigakan (akibat dari eksperimen terbaru tetangganya yang eksentrik, Profesor Quentin Quibble, yang melibatkan pemanggang roti dan medan kuantum), Reginald memutuskan untuk menyimpan menteganya di meja dapur, yang secara kebetulan berada sangat dekat dengan rak pajangan keramik kesayangannya. Sebuah keputusan kecil yang, dalam skema besar kosmik, akan memiliki konsekuensi yang jauh lebih besar daripada sekadar roti panggang yang sedikit lebih lembek.
+
+## Insiden Mentega yang Licin
+
+Hari itu dimulai seperti biasa. Reginald, setelah menghabiskan pagi harinya dengan hati-hati membersihkan debu imajiner dari cangkir teh Meissen abad ke-18, merasa lapar. Roti panggang adalah jawabannya. Dengan gerakan yang dilatih selama bertahun-tahun memegang artefak rapuh, ia mengambil pisau mentega. Namun, nasib, atau mungkin sisa medan kuantum Profesor Quibble yang masih berlama-lama di udara, memutuskan untuk ikut campur. Mentega Buttersworth yang malang itu tergelincir dari pisau, melakukan jungkir balik singkat di udara, dan mendarat dengan suara 'plop' yang tidak memuaskan tepat di atas permukaan berkilau sebuah vas Dinasti Ming yang baru saja ia dapatkan dengan harga yang membuatnya harus makan mi instan selama tiga bulan.
+
+"Astaga!" pekik Reginald, sebuah kata yang dalam kamusnya setara dengan kepanikan tingkat tertinggi. Ia menyambar lap terdekat dan dengan panik menggosok permukaan vas, menghapus jejak lemak keemasan itu. Tidak ada kerusakan yang terlihat, syukurlah. Vas itu kembali berkilau, mungkin sedikit lebih licin dari sebelumnya. Mentega Buttersworth, yang sekarang sedikit penyok dan mungkin sedikit trauma secara molekuler, dikembalikan ke tempatnya di meja, tidak menyadari peran penting namun absurd yang akan segera dimainkannya.
+
+## Pameran Prestiż dan Perut yang Keruyuk
+
+Beberapa minggu kemudian, sebuah surat dengan kop surat mewah tiba. Reginald diundang untuk memamerkan beberapa bagian terbaik dari koleksinya di Pameran Keramik Tahunan Kota, sebuah acara yang sangat penting sehingga para kolektor lain akan mengorbankan ginjal (bukan milik mereka, tentu saja) untuk bisa ikut serta. Kuratornya adalah Penelope Prism, seorang wanita yang kerapian rambutnya hanya bisa disaingi oleh ketidaksabarannya terhadap apa pun yang kurang dari kesempurnaan absolut, termasuk kolektor gugup seperti Reginald.
+
+Hari besar tiba. Reginald, dengan hati-hati membungkus vas Ming, cangkir Meissen, dan beberapa artefak lainnya dalam lapisan bubble wrap yang cukup untuk melindungi telur Faberge dalam gempa bumi, juga menyiapkan bekal makan siang: roti lapis sederhana dengan isian keju dan, tentu saja, olesan mentega Buttersworth. Dia tidak ingin mengambil risiko keracunan makanan dari katering pameran yang terkenal mahal dan biasa-biasa saja.
+
+Di ruang pameran yang luas dan hening, Reginald mulai menata. Kegugupannya membuatnya sedikit ceroboh. Saat mencari tempat untuk meletakkan roti lapisnya sejenak, ia menaruhnya di atas sebuah alas pajangan kosong berlapis kayu mahoni yang dipernis mengkilap, tepat di sebelah tempat vas Ming-nya akan berdiri. Mentega Buttersworth, yang berada di lapisan bawah roti, bersentuhan langsung dengan permukaan kayu. Beberapa saat kemudian, ia mengangkat roti lapisnya untuk mulai menata vas. Samar-samar, ia melihat sesuatu di permukaan kayu – pola naga biru samar yang anehnya mirip dengan hiasan di vasnya. "Pasti efek cahaya," gumamnya, terlalu sibuk mengagumi vasnya untuk berpikir lebih jauh. Dia salah. Sangat salah.
+
+## Ketika Seni Menjadi Licin
+
+Pameran dibuka dengan kemegahan yang tenang. Para pengunjung berbisik-bisik mengagumi artefak, kritikus seni mondar-mandir dengan ekspresi penting, dan Penelope Prism mengawasi semuanya seperti elang yang baru saja minum kopi espresso tiga kali lipat. Lalu, hal-hal aneh mulai terjadi.
+
+Pertama, seorang wanita tua mengeluh bahwa patung perunggu modern di sudut ruangan tiba-tiba memiliki pola bunga-bunga aneh yang muncul dan menghilang di permukaannya. Kemudian, seorang pria berjas mengklaim melihat motif geometris Yunani kuno samar-samar menari di dinding putih bersih di belakang sebuah guci Romawi. Kegemparan kecil mulai terbentuk. Beberapa orang mengira itu adalah bagian dari pameran – semacam proyeksi interaktif yang canggih. Yang lain mulai memeriksa minuman anggur gratis dengan curiga.
+
+Penelope Prism, merasakan getaran ketidakteraturan, mulai berpatroli dengan langkah lebih cepat, matanya menyipit. Dia melihat Reginald berdiri canggung di dekat pajangannya, memegang sisa roti lapisnya. Lalu dia melihatnya – noda samar berkilauan di lengan jas seorang kritikus seni terkenal, Jean-Pierre Critique, yang sedang berdiri terlalu dekat dengan pajangan Reginald. Noda itu tampak... bergerak? Membentuk pola rumit yang samar-samar mengingatkannya pada cangkir teh Meissen milik Reginald.
+
+"Puttery!" desis Penelope, mendekat. "Apa yang kau lakukan?"
+"Tidak ada!" kata Reginald, panik. "Mungkin hanya... sedikit remah?" Dia mencoba menyeka noda di lengan jas Critique dengan serbet kertas. Tindakan ini, tentu saja, hanya membuat mentega Buttersworth bersentuhan lebih lanjut dengan kain wol mahal itu. Seketika, pola bunga Meissen menjadi lebih jelas, seolah-olah hantu seorang pelukis porselen Jerman sedang mencoba mendekorasi ulang jas sang kritikus.
+
+## Proyeksi Guci dan Profesor Penyelamat
+
+Puncaknya terjadi beberapa menit kemudian. Reginald, dalam upaya putus asa untuk 'membersihkan' kekacauan yang tidak disengaja, tanpa sengaja menyenggol sebuah guci Amphora Romawi kuno dengan tangannya yang masih sedikit berminyak karena roti lapis. Guci itu bergoyang berbahaya. Tepat pada saat itu, presentasi multimedia tentang "Sejarah Teknik Glasir Keramik" dimulai di layar proyektor besar di ujung ruangan. Alih-alih gambar pecahan tembikar yang membosankan, layar itu tiba-tiba menampilkan proyeksi raksasa dan bergoyang-goyang dari... pegangan guci Amphora Romawi, lengkap dengan detail retakan kecilnya. Ruangan menjadi sunyi senyap, lalu meledak dalam gumaman kebingungan.
+
+Saat itulah Profesor Quentin Quibble masuk, tampak bingung, memegang alat aneh yang menyerupai pengocok telur yang disambungkan ke baterai mobil mainan. "Ada yang lihat Schrödinger?" tanyanya pada kerumunan yang tercengang, merujuk pada kucingnya yang sering menjadi korban tak sengaja eksperimennya. Matanya kemudian tertuju pada layar proyektor, lalu ke mentega setengah dimakan di tangan Reginald yang gemetar.
+
+"Ah!" seru Profesor Quibble, seolah semuanya masuk akal. "Resonansi chrono-plastik sisa dari generator partikel sub-ether saya! Pasti mengkontaminasi produk susu ini. Fenomena transferensi pola sementara yang cukup menarik, sebenarnya. Jangan khawatir, saya bisa menetralkannya."
+
+Sebelum ada yang bisa bertanya apa itu 'resonansi chrono-plastik', Profesor Quibble mendekati Reginald, mengarahkan pengocok telur bertenaga baterainya ke sisa mentega, dan menekan tombol. Terdengar suara mendengung keras, percikan api kecil, dan bau ozon yang samar. Seketika, proyeksi pegangan guci di layar menghilang. Pola-pola aneh di dinding, patung, dan jas Jean-Pierre Critique memudar menjadi ketiadaan. Penelope Prism menatap kosong sejenak, lalu matanya memutar ke belakang dan dia ambruk dengan anggun ke lantai.
+
+## Akhir yang Berminyak
+
+Reginald Puttery dilarang membawa makanan jenis apa pun, terutama produk susu, ke acara seni mana pun untuk selama-lamanya. Mentega Buttersworth, setelah 'dinetralkan', dibuang dengan tidak hormat ke tempat sampah di luar gedung, di mana, mungkin saja, ia menghabiskan saat-saat terakhirnya memproyeksikan pola samar kulit pisang busuk ke dinding bata gang belakang. Profesor Quibble mengangkat bahu dan melanjutkan pencarian kucingnya.
+
+Kembali di apartemennya yang tenang, Reginald menatap koleksi keramiknya. Dunia seni mungkin menganggapnya sebagai bencana berjalan, tetapi setidaknya vas Ming-nya aman. Dia mengambil kain polesnya, tetapi kali ini, dia memastikan untuk memeriksa tangannya – dan seluruh ruangan – dari sisa mentega sekecil apa pun. Karena seperti yang telah ia pelajari dengan cara yang sulit, terkadang ancaman terbesar bagi artefak tak ternilai bukanlah waktu atau kecerobohan, melainkan sarapan pagi yang salah tempat.
+
+---
+**Illustration:** "A chaotic art exhibition scene. In the foreground, a flustered, middle-aged man in a tweed jacket (Reginald) accidentally smears butter from a half-eaten sandwich onto the sleeve of an appalled art critic. In the background, faint, ghostly patterns from antique pottery are projected onto walls, a modern sculpture, and a large projector screen displaying a giant, wobbly image of a Roman amphora handle. Another eccentric, mad-scientist type figure (Professor Quibble) enters holding a bizarre contraption resembling an eggbeater wired to a battery, looking confused. The overall style is comical and absurdly detailed."

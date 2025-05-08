@@ -1,0 +1,40 @@
+# Santapan Purba di Layar Monokrom
+
+## Sebuah Institut dengan Tujuan yang Agak Kabur
+
+Di sudut kota yang lebih terkenal karena kemacetan klaksonnya daripada penemuan antropologisnya, berdiri Institut Rekonstruksi Gaya Hidup Primitif Kontemporer (IRGPK). Namanya terdengar jauh lebih megah daripada bangunannya, yang terjepit di antara toko ban bekas dan warung makan Padang yang asapnya selalu berhasil menyusup ke sistem ventilasi institut. Pendirinya, seorang wanita bernama Dr. Agnes Purbawinata—yang bersikeras bahwa gelar doktornya berasal dari universitas daring terakreditasi di negara yang namanya sulit diucapkan dan lebih sulit lagi ditemukan di peta—memiliki teori revolusioner. Menurut Dr. Agnes, puncak peradaban manusia bukanlah era digital, melainkan momen singkat ketika manusia purba mulai menemukan api, tetapi belum menemukan warna di televisi.
+
+Teorinya, yang dipaparkan dalam brosur mengkilap (dicetak pada kertas daur ulang yang mencurigakan), menyatakan bahwa kombinasi diet berbasis daging panggang, umbi-umbian, dan kacang-kacangan (tanpa roti, tanpa nasi, tanpa keju—pokoknya tanpa semua yang enak) dengan paparan eksklusif pada program televisi hitam-putih era 1960-an hingga 1970-an, akan menyetel ulang jiwa manusia ke frekuensi kebahagiaan primordial yang hilang. Mengapa? "Karena," jelas Dr. Agnes dengan sorot mata fanatik, "spektrum warna penuh merangsang bagian otak yang bertanggung jawab atas kecemasan modern dan keinginan untuk membeli barang-barang dalam cicilan." Logika ini, seperti banyak hal di IRGPK, terasa masuk akal jika Anda tidak terlalu memikirkannya.
+
+## Protokol Primitif dan Layar Bersemut
+
+Budi Santoso, seorang pria yang merasa hidupnya terjebak dalam putaran tak berujung antara rapat daring dan promo *buy-one-get-one* kopi susu, menemukan brosur IRGPK terselip di wiper mobilnya. Dalam momen kelemahan eksistensial (dan mungkin sedikit kelaparan sebelum makan siang), ia memutuskan untuk mendaftar program percobaan seminggu. Harganya cukup mahal, tapi brosur itu menjanjikan "transformasi total" dan "penemuan kembali jati diri purba Anda."
+
+Hari pertama di IRGPK dimulai dengan sesi "Perburuan Simulasi". Peserta diminta mengenakan rompi bulu imitasi (yang baunya seperti kapur barus) dan berlari-lari di halaman belakang institut yang sempit, pura-pura mengejar badak imajiner sambil meneriakkan seruan-seruan yang seharusnya terdengar gagah tapi lebih mirip suara orang tersedak. Setelah itu, mereka disuguhi makan siang: sepotong besar daging sapi panggang (agak hangus di pinggir) dan semangkuk ubi rebus tawar. "Ini adalah bahan bakar murni nenek moyang kita!" seru Dr. Agnes, sambil mengunyah dengan semangat yang sedikit berlebihan. Budi hanya bisa berpikir bahwa nenek moyangnya pasti memiliki sistem pencernaan yang jauh lebih tangguh.
+
+Sore harinya adalah puncak program: sesi menonton televisi kolektif. Di ruang rekreasi yang remang-remang, berderet televisi tabung kuno berbagai ukuran, semuanya menampilkan gambar hitam-putih bersemut. Menu tontonan hari itu adalah maraton serial drama keluarga era 70-an yang alurnya bergerak lebih lambat dari evolusi itu sendiri. Para peserta duduk di atas karpet anyaman kasar, mengunyah kacang almond (satu-satunya camilan yang diizinkan), dan mencoba mengikuti kisah cinta segitiga antara seorang juragan tanah, seorang penyanyi keroncong, dan seorang guru sekolah desa yang dialognya penuh jeda panjang dan tatapan penuh makna ke arah kamera.
+
+"Perhatikan," bisik Dr. Agnes, menunjuk ke layar yang menampilkan adegan seorang aktor menangis tanpa suara selama lima menit penuh. "Lihat bagaimana emosi diekspresikan tanpa perlu warna-warni murahan! Ini adalah komunikasi jiwa yang murni!" Budi hanya melihat seorang aktor yang mungkin lupa dialognya dan berusaha mengulur waktu.
+
+## Efek Samping yang Tidak Tercantum di Brosur
+
+Seiring berjalannya minggu, efek aneh mulai muncul di antara para peserta. Bukan hanya masalah pencernaan akibat diet tinggi protein dan serat secara tiba-tiba (toilet institut menjadi zona terlarang yang dihindari semua orang), tetapi juga perubahan perilaku. Beberapa peserta mulai berbicara dengan intonasi datar dan dramatis seperti karakter sinetron jadul. Seorang ibu rumah tangga paruh baya tiba-tiba sering menghela napas panjang dan menatap kosong ke kejauhan setiap kali seseorang menyebut kata "cinta" atau "pengorbanan". Seorang akuntan muda mulai mengakhiri setiap kalimatnya dengan tawa jahat bergema, persis seperti tokoh antagonis di serial detektif hitam-putih yang mereka tonton malam sebelumnya.
+
+Budi sendiri mendapati dirinya secara tidak sadar mulai menilai situasi berdasarkan logika plot serial TV. Ketika petugas kebersihan institut secara tidak sengaja menumpahkan air pel, Budi langsung curiga itu adalah bagian dari rencana jahat untuk merebut warisan keluarga—meskipun keluarga siapa dan warisan apa, ia tidak tahu. Diet paleo tampaknya hanya membuat perutnya kembung, tetapi kombinasi dengan televisi monokrom jelas mengacaukan sirkuit otaknya. Petunjuk-petunjuk yang ditanam Dr. Agnes tentang "sinkronisasi primal" mulai tampak seperti umpan palsu; masalah sebenarnya adalah keracunan nostalgia akut.
+
+## Pesta Puncak Zaman Batu (dengan Sedikit Listrik Statis)
+
+Malam terakhir program adalah "Gala Santap Purba dan Apresiasi Visual Monokromatik". Para peserta, kembali dalam balutan bulu imitasi, berkumpul untuk menyantap hidangan pamungkas: seekor kambing guling utuh (dimasak dengan metode *slow-roast* di atas lubang api buatan di halaman belakang) dan berbagai macam akar-akaran panggang. Acara puncaknya adalah pemutaran episode terakhir dari serial drama keluarga favorit Dr. Agnes, yang telah mereka ikuti sepanjang minggu.
+
+Suasana tegang. Daging kambing yang alot dan efek kumulatif dari dialog melodrama sepanjang minggu membuat emosi memuncak. Ketika adegan klimaks tiba—sang protagonis harus memilih antara menikahi gadis desa pujaannya atau menerima perjodohan dengan putri saudagar kaya demi menyelamatkan bisnis keluarganya—ruangan terpecah. Setengah peserta berteriak agar ia mengikuti kata hatinya, sementara setengah lainnya (dipimpin oleh si akuntan yang kini sepenuhnya mengadopsi persona antagonis) bersikeras bahwa pragmatisme finansial adalah jalan hidup sejati.
+
+Perdebatan memanas, potongan daging kambing beterbangan, dan teriakan "Dia harus memilih Mirna!" bersaing dengan "Bodoh! Hartati punya koneksi pejabat!". Di tengah kekacauan, televisi tabung terbesar di ruangan itu mengeluarkan suara mendesis keras, layarnya berkedip-kedip liar, lalu padam total diiringi kepulan asap tipis berbau ozon. Keheningan canggung menyelimuti ruangan, hanya diselingi oleh suara kunyahan kacang almond dari Dr. Agnes, yang tampak sama sekali tidak terpengaruh.
+
+## Kembali ke Peradaban (yang Berwarna)
+
+Budi menyelinap keluar di tengah kebingungan. Ia berjalan pulang di bawah lampu jalanan berwarna jingga, melewati kedai martabak terang benderang, dan merasa lega yang luar biasa. Mungkin kehidupan modern dengan segala kecemasannya tidak terlalu buruk. Setidaknya, televisinya berwarna dan ia bisa makan roti lagi.
+
+Beberapa minggu kemudian, ia mendengar kabar bahwa IRGPK ditutup sementara karena "kendala teknis pada infrastruktur audiovisual". Namun, sebuah iklan baru muncul di koran lokal, menawarkan program "Detoksifikasi Zaman Perunggu Melalui Puisi Lisan dan Fermentasi Madu". Pendirinya: Dr. Agnes Purbawinata. Budi hanya bisa menggelengkan kepala dan memesan pizza dengan ekstra keju. Beberapa eksperimen memang lebih baik dibiarkan di masa lalu, entah itu zaman batu atau era televisi hitam-putih.
+
+---
+**Illustration:** "A dimly lit room filled with people awkwardly dressed in faux fur vests, sitting on rough mats around several ancient, flickering black-and-white tube TVs. In the center, a large, slightly burnt roasted goat sits on a platter surrounded by various unappetizing tubers. One person is passionately gesturing at a TV screen showing static, while another stares blankly into the distance, dramatically sighing. The overall mood is absurdly serious and slightly uncomfortable."

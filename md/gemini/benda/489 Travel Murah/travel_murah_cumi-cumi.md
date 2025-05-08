@@ -1,0 +1,48 @@
+# Liburan Lendir Laut Dalam Harga Miring
+
+### Keajaiban Algoritma Pencarian Paket Wisata
+
+Barnaby Buttondown bukanlah tipe pria yang mudah menyerah pada godaan kemewahan. Baginya, kemewahan sejati adalah menemukan penawaran yang begitu murah hingga hampir terasa ilegal. Hobinya bukan mengoleksi perangko atau merajut, melainkan menyisir sudut-sudut tergelap internet untuk mencari paket liburan yang biayanya lebih rendah dari tagihan air bulanan rata-rata sebuah hamster. Suatu Selasa pagi yang cerah, saat kopi paginya mulai mendingin dan semangat kerjanya belum kunjung memanas, Barnaby menemukan jackpot. "SURGA PULAU SQUIDDINGTON: Liburan Tropis Impian dengan Sentuhan Cephalopoda – Harga Tidak Masuk Akal!" begitu bunyi iklan mencolok berwarna biru neon yang berkedip-kedip di layar komputernya.
+
+Harganya? Cukup untuk membeli tiga pasang kaus kaki berkualitas sedang atau satu kali makan siang mewah (tanpa minuman). Deskripsinya menjanjikan "pantai pribadi yang belum terjamah," "masakan lokal otentik," dan "pengalaman bahari tak terlupakan." Ulasan-ulasan yang ada, meskipun sedikit jumlahnya dan ditulis dengan tata bahasa yang agak... licin, rata-rata memberikan bintang empat koma tujuh (dari kemungkinan seratus, tapi Barnaby tidak memperhatikan detail kecil itu). Satu ulasan berbunyi, "Tempatnya... lembab. Sangat, sangat lembab. Tapi cumi-cuminya segar!" Barnaby menganggap ini sebagai bukti keaslian. Tanpa pikir panjang, ia mengklik tombol "Pesan Sekarang Sebelum Kewarasan Anda Kembali!".
+
+### Terbang Menuju Keanehan Akuatik
+
+Perjalanan dimulai dengan penerbangan menggunakan maskapai "Angin Laut Airways," yang pesawatnya tampak seperti hasil persilangan antara kaleng sarden raksasa dan rongsokan mesin pemotong rumput. Pilotnya, seorang pria bertato jangkar di pipi dan berbicara dengan logat yang merupakan campuran membingungkan antara bajak laut Karibia dan penjual karpet bekas, meyakinkan penumpang bahwa "turbulensi hanyalah cara pesawat bersin." Barnaby, tentu saja, menganggap ini sebagai bagian dari pesona petualangan murah meriah.
+
+Setibanya di Pulau Squiddington, Barnaby disambut bukan oleh gadis-gadis berkalung bunga, melainkan oleh aroma laut yang begitu pekat hingga terasa seperti bisa dijilat, dan kelembaban yang membuat pakaiannya terasa seperti baru keluar dari mesin cuci tanpa dikeringkan. "Resor" yang dijanjikan ternyata adalah serangkaian struktur bambu yang lebih mirip tempat persembunyian kepiting daripada akomodasi manusia. Dindingnya selalu basah, lantainya licin, dan satu-satunya dekorasi adalah jaring ikan bekas dan bintang laut yang tampak curiga.
+
+"Ah, desain rustic yang otentik!" seru Barnaby dalam hati, sambil mencoba mengabaikan suara *squish-squish* setiap kali ia melangkah.
+
+### Menu Hari Ini: Cumi-Cumi Dengan Cumi-Cumi
+
+Staf resor adalah sekelompok individu yang... unik. Mereka bergerak dengan keanggunan yang aneh, seolah-olah lantai sedikit terlalu padat untuk selera mereka. Kulit mereka memiliki kilau lembab yang permanen, dan mata mereka besar, bulat, dan jarang berkedip. Mereka berkomunikasi terutama melalui serangkaian klik lembut dan desisan basah, yang oleh Barnaby ditafsirkan sebagai "keramahan lokal yang bersahaja."
+
+Makanan adalah pengalaman tersendiri. Sarapan? Omelet dengan potongan tentakel kenyal. Makan siang? Salad hijau dengan *dressing* tinta cumi. Makan malam? Sate cumi bakar dengan saus cumi pedas. Bahkan minuman selamat datangnya adalah *smoothie* berwarna ungu kehitaman yang rasanya... mencurigakan seperti laut dalam. Barnaby, yang biasanya pemilih makanan, memutuskan bahwa ini adalah kesempatan emas untuk "memperluas cakrawala kuliner"-nya. Ia bahkan memuji "konsistensi tema" dapur resor. Pasta gigi rasa cumi di kamar mandi adalah satu-satunya hal yang membuatnya sedikit ragu, tetapi ia menepisnya sebagai "inovasi kebersihan lokal."
+
+### Safari Berlendir dan Petunjuk Licin
+
+Atraksi utama pulau, "Safari Cumi-Cumi Kolosal," melibatkan para tamu yang diminta mengenakan pelampung berwarna oranye terang dan kemudian didorong lembut (atau mungkin lebih tepatnya, disenggol) ke dalam sebuah keramba besar yang mengapung di teluk. Dari dasar keramba, bayangan-bayangan raksasa bergerak di bawah air, sesekali tentakel seukuran lengan orang dewasa menyapu jaring. Pemandu wisata (salah satu staf yang pendiam) hanya menunjuk ke bawah dengan jarinya yang berselaput tipis sambil mengeluarkan suara klik yang antusias.
+
+"Sungguh pengalaman yang imersif!" gumam Barnaby, mencengkeram erat sisi keramba. "Benar-benar dekat dengan alam!"
+
+Di sela-sela jadwal makan cumi dan safari berisiko tinggi, Barnaby mulai memperhatikan beberapa keanehan yang bahkan optimismenya yang tak terbatas pun sulit abaikan. Ada botol-botol terdampar di pantai yang berisi gulungan kertas kecil. Alih-alih pesan SOS, isinya hanya tulisan tangan cakar ayam yang berbunyi: "Butuh lebih banyak garam untuk rendaman." Atau "Stop pakai tinta ungu, yang biru lebih bagus." Lalu ada peta pulau yang tergantung di lobi resor (yang lebih mirip gudang basah), digambar dengan tinta yang jelas-jelas berbau amis dan menunjukkan area bertanda "Zona Reproduksi - Dilarang Mengganggu" tepat di tengah kompleks resor. Semua staf juga secara eksklusif mengenakan seragam biru laut atau ungu berbintik, warna yang secara mencurigakan mirip dengan kamuflase cumi-cumi tertentu.
+
+### Upacara Penyambutan Yang Sebenarnya
+
+Suatu sore, saat mencoba mengikuti instruksi dari brosur untuk "Meditasi Tentakel Matahari Terbenam" (yang melibatkan duduk bersila sambil membayangkan tentakel tumbuh dari punggungnya), Barnaby secara tidak sengaja bersandar terlalu keras pada dinding bambu yang lembab. Dinding itu ambruk, memperlihatkan sebuah lorong gelap di baliknya. Didorong oleh rasa ingin tahu (dan mungkin sedikit efek samping dari terlalu banyak makan cumi), Barnaby merangkak masuk.
+
+Lorong itu mengarah ke sebuah gua besar yang diterangi oleh cahaya biru kehijauan yang berdenyut lembut. Di tengah gua, ada kolam luas berisi air laut berkilauan. Dan di dalam kolam itu... berenang dengan anggun seekor cumi-cumi raksasa, jauh lebih besar dari apa pun yang ia lihat di safari, tentakelnya dihiasi pola bercahaya yang memesona. Di sekeliling kolam, berdiri para "staf" resor. Mereka tidak lagi memakai seragam biru laut, tetapi kini tampak... lebih menyatu dengan lingkungan. Kulit mereka berkilauan lebih intens, mata mereka bersinar dalam gelap, dan beberapa dari mereka bahkan tampak memiliki tentakel kecil yang melambai pelan di punggung mereka. Mereka sedang melakukan semacam tarian ritualistik yang lambat, mengeluarkan suara klik dan desisan dalam ritme yang menghipnotis, menghadap cumi-cumi raksasa di kolam.
+
+Barnaby akhirnya mengerti. Mereka bukan staf resor biasa. Mereka adalah... sesuatu yang lain. Sesuatu yang lebih tua, lebih basah, dan jelas-jelas merupakan penggemar berat cephalopoda. Resor ini bukanlah bisnis pariwisata; ini adalah fasad. Kedok untuk... entah apa. Mungkin tempat pemujaan cumi-cumi? Atau mungkin peternakan cumi-cumi dengan manusia sebagai pupuk kompos sesekali?
+
+Alih-alih berteriak ngeri atau mencoba melarikan diri (yang mungkin akan sulit mengingat betapa licinnya lorong itu), reaksi Barnaby sungguh di luar dugaan. "Luar biasa!" bisiknya pada diri sendiri. "Ini pasti bagian dari paket 'Pengalaman Budaya Mendalam' yang tidak disebutkan di brosur! Sungguh nilai tambah!"
+
+Dengan semangat seorang turis yang antusias, ia melangkah keluar dari bayang-bayang, bertepuk tangan pelan. "Permisi," katanya dengan ceria kepada makhluk-makhluk hibrida cumi-manusia yang kini menatapnya dengan mata bulat mereka yang tanpa ekspresi. "Ritual yang sangat menarik! Saya punya beberapa saran tentang efisiensi logistik jika Anda tertarik. Berdasarkan seminar manajemen biaya rendah yang saya ikuti minggu lalu, mungkin ada cara untuk mengoptimalkan aliran persembahan... atau apa pun ini."
+
+Para makhluk itu saling memandang, mengeluarkan serangkaian klik cepat. Kemudian, salah satu dari mereka, yang tampaknya paling senior (dilihat dari ukuran tentakel di punggungnya), meluncur mendekati Barnaby. Ia menepuk pundak Barnaby dengan lembut menggunakan ujung tentakel yang dingin dan kenyal, lalu dengan sopan mengantarnya kembali melalui lorong menuju gubuknya. Sebagai permintaan maaf atas gangguan tersebut, mereka memberinya semangkuk besar "sup kejutan cumi" ekstra untuk makan malam.
+
+Barnaby menghabiskan sisa liburannya dengan perasaan puas yang aneh. Ia bahkan meninggalkan tip besar (dalam bentuk beberapa bungkus garam yang ia temukan di ranselnya) untuk para staf. Sekembalinya ke rumah, ia langsung menulis ulasan bintang lima di blog travelnya: "Pulau Squiddington: Pengalaman yang benar-benar otentik dan mengubah hidup! Stafnya sangat berdedikasi pada budaya maritim lokal. Mungkin sedikit terlalu banyak cumi-cumi bagi sebagian orang, tapi hei, kapan lagi Anda bisa sedekat ini dengan misteri laut dalam dengan harga semurah ini? Sangat direkomendasikan!" Ia sama sekali tidak menyadari betapa ia nyaris menjadi bagian permanen dari "budaya maritim lokal" tersebut.
+
+---
+**Illustration:** "A bewildered tourist, Barnaby Buttondown, wearing a ridiculously bright orange life vest several sizes too large, sitting nervously inside a floating fish cage labeled 'Squiddington Safari'. Below the cage in the murky water, several enormous, glowing squid tentacles are ominously reaching upwards. In the background, on a perpetually damp and ramshackle beach, humanoid figures with suspiciously large eyes and slightly slimy skin watch with unblinking stares, one holding a clipboard made of seaweed."

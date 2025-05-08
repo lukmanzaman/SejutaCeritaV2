@@ -1,0 +1,40 @@
+# Peristiwa Santan Menyala di Malam Gulita
+
+## Pertemuan Dua Obsesi yang Tak Terhindarkan
+
+Di kota kecil bernama Tepian Sungai Menguap, yang terkenal bukan karena sungainya yang benar-benar menguap (itu hanya nama puitis yang gagal total) melainkan karena dua hal: rendang legendaris Pak Bejo dan perayaan tahunan "Pesta Cahaya Desa" yang selalu berakhir dengan setidaknya satu insiden kecil yang melibatkan api dan teriakan panik. Dua pilar budaya ini biasanya berjalan paralel, tidak pernah bersinggungan, seperti dua kereta api yang salah jadwal namun secara ajaib selalu tiba di stasiun yang berbeda. Sampai, tentu saja, hari itu tiba.
+
+Pak Bejo adalah seorang maestro kuliner lokal yang hidupnya didedikasikan untuk satu tujuan mulia: menyempurnakan rendang. Bukan rendang biasa, tentu saja. Rendangnya adalah simfoni rasa yang kompleks, sebuah mahakarya yang memerlukan presisi nyaris kuantum. Dan jantung dari rendangnya adalah santan. Bukan sembarang santan dari pasar. Oh, tidak. Pak Bejo memproses kelapanya sendiri, menggunakan metode warisan buyutnya yang melibatkan pemilahan kelapa berdasarkan fase bulan, pemarutan dengan parutan perak murni (warisan keluarga yang lebih sering digadaikan daripada dipakai), dan proses pemerasan yang melibatkan tekanan hidrolik yang ia rakit sendiri dari suku cadang mesin cuci bekas dan doa. Hasilnya adalah santan kental berwarna putih gading dengan viskositas yang, menurut Pak Bejo, "tepat secara kosmis".
+
+Di sisi lain kota, hiduplah Didit Kempling, ketua panitia "Pesta Cahaya Desa" seumur hidup (karena tidak ada orang lain yang cukup gila untuk mau mengambil alih). Didit memiliki kecintaan yang membara terhadap kembang api, sebuah gairah yang hanya bisa disaingi oleh ketidakkompetensiannya dalam menanganinya. Setiap tahun, Didit berjanji akan menyajikan pertunjukan yang "spektakuler dan aman", sebuah janji yang biasanya hanya separuh benar (bagian spektakulernya, tentu saja). Metode Didit melibatkan banyak selotip, perhitungan yang meragukan, dan keyakinan buta bahwa kembang api bertuliskan "Made in Entah Berantah" pasti berkualitas tinggi.
+
+## Santan Strategis dan Rencana Piromania
+
+Menjelang Pesta Cahaya Desa tahun ini, Pak Bejo sedang berada dalam fase krusial persiapan rendang spesial edisi terbatasnya. Ia telah menyiapkan dua jeriken besar berisi santan kualitas super-premiumnya, hasil dari meditasi kelapa selama tiga purnama penuh. Jeriken-jeriken ini disimpan di gudang belakang dapurnya, sebuah tempat yang dianggapnya lebih aman daripada brankas bank lokal (yang pernah kebobolan oleh sekelompok tupai yang sangat terorganisir).
+
+Sementara itu, Didit Kempling punya ide cemerlang (setidaknya menurut standar Didit). Ia ingin menambahkan "efek dramatis baru" pada grand finalenya. Sesuatu yang akan membuat warga Tepian Sungai Menguap ternganga. Setelah membaca artikel online yang sangat tidak bisa diandalkan tentang "Meningkatkan Daya Ledak Kembang Api dengan Bahan Dapur", Didit memutuskan bahwa ia membutuhkan cairan kental berwarna putih. Deskripsi ini, secara kebetulan yang sangat disayangkan, cocok sekali dengan santan legendaris Pak Bejo.
+
+Dengan kelicikan seekor musang yang baru saja menonton film mata-mata, Didit menyelinap ke gudang Pak Bejo di sore hari. Ia tahu Pak Bejo sedang sibuk melakukan ritual "komunikasi batin dengan daging sapi". Melihat dua jeriken identik, Didit berpikir cepat (sesuatu yang jarang dilakukannya dan biasanya berbahaya). Ia mengambil satu jeriken penuh, lalu dengan panik mencari pengganti agar tidak ketahuan. Matanya tertuju pada sejeriken larutan kapur sirih sisa proyek mengecat pagar minggu lalu. "Warnanya mirip," gumamnya, "Pak Bejo pasti tidak akan sadar." Ia menuangkan larutan kapur sirih itu ke jeriken kosong yang ditinggalkannya, lalu kabur membawa harta karun barunya: satu jeriken santan kosmis Pak Bejo.
+
+## Proses Memasak yang Mencurigakan dan Persiapan Ledakan
+
+Malam harinya, aroma rendang mulai memenuhi udara di sekitar rumah Pak Bejo. Ia menuangkan santan dari jeriken yang tersisa (yang kini berisi larutan kapur sirih) ke dalam wajan raksasanya. Anehnya, santan itu tampak sedikit... berbeda. Lebih encer, dan ada aroma samar seperti dinding yang baru dicat. "Mungkin efek fase bulan kemarin," pikir Pak Bejo, mengabaikan insting kulinernya demi keyakinan pada ritual kelapanya. Ia terus mengaduk, tidak menyadari bahwa ia sedang menciptakan rendang dengan cita rasa mineral yang unik dan potensi kekerasan struktural pada gigi pemakannya.
+
+Di lapangan desa, Didit Kempling sedang sibuk "memodifikasi" kembang api roket terbesarnya. Dengan penuh semangat, ia menuangkan santan kosmis Pak Bejo ke dalam tabung kardus kembang api, mencampurnya dengan bubuk mesiu standar. "Ini akan menjadi ledakan putih paling indah!" serunya pada asistennya yang tampak ngeri (seorang remaja yang dibayar dengan janji voucher pulsa). Ia tidak tahu bahwa santan dengan konsentrasi lemak ultra-tinggi seperti milik Pak Bejo, ketika dikombinasikan dengan panas dan oksidator, memiliki sifat yang lebih mirip bahan bakar roket daripada sekadar pewarna ledakan.
+
+## Klimaks Ganda: Rendang Kapur dan Santan Meluncur
+
+Tepat pukul sembilan malam, dua peristiwa penting terjadi hampir bersamaan. Di dapur Pak Bejo, rendang kapur sirihnya mulai mengeluarkan suara mendesis aneh dan teksturnya mengeras seperti adukan semen cepat kering. Pak Bejo mengernyit, "Hmm, reaksi Maillard yang tidak biasa."
+
+Di lapangan desa, Didit Kempling, dengan seringai lebar, menyalakan sumbu roket "mahakarya"-nya. Roket itu meluncur ke angkasa dengan kecepatan yang jauh melampaui ekspektasi Didit. Alih-alih meledak dengan semburat putih lembut, roket itu malah mengeluarkan raungan keras dan melesat lurus ke atas seperti rudal balistik antarbenua yang ditenagai oleh lemak kelapa murni.
+
+Ledakan terjadi di ketinggian yang mengesankan, jauh lebih tinggi dari biasanya. Namun, bukan ledakan warna-warni yang muncul. Yang terjadi adalah semburan raksasa... santan panas. Santan kosmis Pak Bejo, yang kini telah mencapai suhu plasma, menghujani Tepian Sungai Menguap seperti gerimis kiamat kuliner.
+
+Warga yang mendongak untuk menyaksikan kembang api malah mendapatkan siraman santan hangat beraroma kelapa panggang. Beberapa orang melaporkan pengalaman "rasa gurih surgawi yang turun dari langit", sementara yang lain hanya bisa berteriak ketika tetesan santan mendarat di baju baru mereka. Lapangan desa seketika beraroma seperti dapur raksasa yang baru saja mengalami kecelakaan masak rendang skala industri.
+
+Pak Bejo, mencicipi rendang kapurnya yang kini sekeras batu, merasakan tetesan santan hangat di pipinya. Ia mendongak, mencium aroma familiar yang seharusnya ada di wajannya, bukan di atmosfer. Matanya membelalak ngeri saat ia menyadari apa yang mungkin telah terjadi.
+
+Didit Kempling, di tengah kekacauan, hanya bisa menatap langit dengan bingung. "Kok putihnya... basah?" gumamnya, sementara asistennya sudah kabur entah ke mana. Investigasi resmi kemudian menyalahkan "kondisi cuaca anomali yang menyebabkan presipitasi lemak nabati", sebuah kesimpulan yang sangat birokratis dan sama sekali tidak menjelaskan mengapa lapangan desa berbau seperti rendang selama seminggu penuh. Pak Bejo tidak pernah lagi menyimpan santannya di gudang, dan Didit Kempling dilarang mendekati kelapa dalam radius 50 meter oleh peraturan desa yang baru.
+
+---
+**Illustration:** "A chaotic night scene in a village square. Panicked villagers are running around, covered in white splatters, looking up as thick, white coconut milk rains down from a single, absurdly high firework explosion that looks more like a creamy fountain than sparks. In the foreground, a bewildered man in a chef's hat (Pak Bejo) tastes a drop of the santan rain, while another man (Didit Kempling) stands proudly next to a giant, smoking firework tube, looking confusedly at the milky sky. The style should be cartoonish and exaggeratedly humorous."

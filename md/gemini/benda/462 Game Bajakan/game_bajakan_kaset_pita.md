@@ -1,0 +1,76 @@
+# Artefak Audio Ajaib dari Pasar Loak Digital
+
+Jajang Gelombang adalah seorang pria paruh baya dengan antusiasme berlebih terhadap teknologi yang sudah dianggap sampah oleh peradaban. Di Kelurahan Sambal Terasi Digital, tempat tinggalnya yang anehnya selalu berbau ozon dan sedikit aroma terasi bakar meski tak ada pabrik terasi di sana, Jajang dikenal sebagai "Sang Kolektor Ketinggalan Zaman". Garasinya bukan berisi mobil, melainkan tumpukan disket floppy lima seperempat inci, pager yang baterainya sudah menyerupai fosil amonit, dan tentu saja, koleksi kaset pita yang jumlahnya bisa menyaingi populasi kecoa di kelurahan sebelah. Suatu hari Minggu yang cerah dengan awan berbentuk seperti kalkulator rusak, Jajang menemukan sebuah harta karun di Pasar Loak Binaria Maya—sebuah pasar yang barang dagangannya seringkali tampak seperti berasal dari dimensi alternatif yang gagal dalam uji kelayakan. Harta itu adalah sebuah kaset pita tanpa merek, cangkangnya berwarna ungu pudar dengan stiker tulisan tangan yang agak miring: "Game Keren Abis - Edisi Terbatas!".
+
+## ## Penemuan yang Meragukan dan Pemutar Kaset Modifikasi
+
+Jajang memutar-mutar kaset itu di tangannya. Warnanya mengingatkannya pada terong yang terlalu lama dijemur di bawah lampu neon. Stiker itu tampak ditulis dengan spidol permanen yang hampir habis tintanya, memberikan kesan misterius sekaligus murahan. "Game Keren Abis," gumam Jajang. "Di kaset pita? Ini pasti sebuah lelucon tingkat lanjut, atau mungkin... sebuah inovasi yang terlupakan oleh sejarah." Hatinya berdebar lebih kencang dari biasanya, sebuah sensasi yang biasanya hanya ia rasakan saat menemukan disket berisi *spreadsheet* anggaran belanja tahun 1987.
+
+Pulang ke rumah—sebuah bangunan semi-permanen yang separuh dindingnya adalah layar CRT bekas—Jajang langsung menuju pusat komandonya: sebuah meja reyot yang menampung "Mesin Waktu Audio Visual" ciptaannya. Ini adalah sebuah *tape deck* merek "Nakamichi KW Super" yang telah ia modifikasi secara radikal. Kabel-kabel berwarna-warni menjulur seperti usus elektronik, menghubungkannya ke sebuah televisi tabung 14 inci merek "Sonyo" (bukan Sony, bukan Sanyo, tapi Sonyo) yang layarnya sedikit cekung ke dalam, seolah lelah menatap dunia. Modifikasi Jajang memungkinkan *tape deck* itu tidak hanya memutar audio, tetapi juga—secara teori yang belum pernah terbukti—menerjemahkan sinyal audio tertentu menjadi data visual rudimentary. Sebuah teori yang ia kembangkan setelah membaca pamflet promosi modem *dial-up* yang ia temukan terselip di buku resep masakan lawas.
+
+Dengan tangan sedikit gemetar karena antisipasi (dan mungkin karena efek samping kopi tubruk tiga gelas), Jajang memasukkan kaset ungu itu ke dalam *tape deck*. Ia menekan tombol 'Play' yang sudah longgar dan berbunyi 'klek' lebih keras dari seharusnya. Alih-alih mendengar desisan pita magnetik atau lagu pop era 80-an yang kualitasnya sudah menurun drastis, yang terdengar hanyalah dengungan rendah yang stabil, seperti suara kulkas yang sedang bermeditasi. Namun, di layar televisi Sonyo yang setia, sesuatu yang ajaib terjadi. Setelah beberapa kedipan dan garis-garis statis yang menari-nari seperti cacing disko, muncul sebuah gambar pikselated sederhana: sebuah judul berwarna hijau limau dengan latar belakang hitam pekat. Bunyinya: "PETUALANGAN BOBON SI TUKANG LAS ANTARGALAKTIKA".
+
+Jajang ternganga. Teorinya benar! Atau setidaknya, kaset ini melakukan sesuatu yang sangat aneh. Di bawah judul, sebuah karakter pikselated yang tampak seperti gabungan antara manusia, gurita, dan obeng kembang mulai melambai-lambai dengan kaku. Instruksi muncul dalam font yang sulit dibaca: "TEKAN SPASI UNTUK MULAI (ATAU TERIAKKAN 'MERDEKA!' SEBANYAK 3 KALI JIKA KEYBOARD ANDA SEDANG DIPINJAM TETANGGA)". Jajang tidak punya keyboard yang terhubung. Ia menarik napas dalam-dalam, dan dengan suara lantang yang membuat cicak di dinding terlonjak kaget, ia berteriak, "MERDEKA! MERDEKA! MERDEKA!"
+
+Layar berkedip, dan permainan pun dimulai.
+
+## ## Mekanisme Permainan yang Tidak Lazim
+
+Bobon si Tukang Las Antargalaktika ternyata adalah sebuah *platformer* 2D yang sangat dasar. Bobon, sang protagonis berkepala obeng, harus melompati rintangan berupa kunci pas yang beterbangan dan menghindari tetesan oli berwarna pelangi yang jatuh dari langit-langit digital. Namun, cara mengendalikannya adalah bagian yang paling absurd. Tidak ada *joystick*, tidak ada *gamepad*. Jajang segera menyadari bahwa Bobon bergerak sesuai dengan... frekuensi suara yang ditangkap oleh mikrofon eksternal tape deck-nya, sebuah mikrofon tua yang bentuknya mirip es krim cone.
+
+Jika Jajang menyanyi dengan nada tinggi (seperti suara kucing terjepit pintu), Bobon akan melompat. Jika ia bersenandung dengan nada rendah (seperti suara knalpot bocor), Bobon akan merunduk. Berjalan ke kanan memerlukan siulan dengan tempo *allegro*, sementara berjalan ke kiri membutuhkan gumaman monoton seperti sedang membaca daftar belanjaan yang membosankan. Senjata Bobon? Sebuah las listrik pikselated yang akan aktif jika Jajang berhasil menirukan suara las sungguhan ("ZZZZRRRRTTT!") dengan cukup meyakinkan.
+
+Ini adalah pengalaman bermain *game* yang paling menuntut fisik dan vokal yang pernah Jajang alami. Ruang tamunya kini dipenuhi suara-suara aneh. Siulan, gumaman, teriakan nada tinggi, dan tentu saja, imitasi suara las listrik yang berulang-ulang. Tetangganya, Pak RT Sudirman yang sedang menyiram tanaman bonsai kesayangannya, hanya bisa menggelengkan kepala dari balik pagar. "Jajang pasti sedang mencoba memanggil hujan lagi," gumamnya, salah paham total.
+
+Level pertama mengharuskan Bobon mengumpulkan tiga mur baut raksasa sambil menghindari serangan dari sekumpulan baut bersayap. Jajang bersiul riang (kanan), lalu bernada tinggi (lompat), bergumam bosan (kiri), lalu berteriak "ZZZZRRRRTTT!" saat baut bersayap mendekat. Keringat mulai membasahi dahinya. Ini lebih melelahkan daripada maraton menonton telenovela. Di akhir level, muncul bos pertama: sebuah tang besar dengan mata googly digital yang menembakkan percikan api pikselated. Untuk mengalahkannya, instruksi di layar berbunyi: "NYANYIKAN LAGU 'NENEK MOYANGKU SEORANG PELAUT' DENGAN INTONASI PALSU SAMBIL MENGGANTI SEMUA VOKAL DENGAN HURUF 'O'".
+
+Jajang, dengan sisa-sisa tenaganya, mulai bernyanyi, "Nonok Moyongko Soorong Polo-ot..." Tang raksasa itu tampak bergidik, lalu meledak menjadi hujan piksel angka '0' dan '1'. Level selesai. Skor: "Sebuah Pisang Goreng". Bukan angka, tapi gambar pisang goreng digital.
+
+## ## Glitch Realitas dan Konsultasi dengan Mbah Elektrik
+
+Hari-hari berikutnya, Jajang semakin tenggelam dalam dunia absurd Petualangan Bobon. Namun, sesuatu yang lebih aneh mulai terjadi. Permainan itu tampaknya mulai 'bocor' ke realitas Jajang. Suatu pagi, saat ia sedang mencoba melewati level pabrik robot pembuat kopi (di mana ia harus menirukan suara mesin *espresso* untuk membuka pintu), kopi paginya tiba-tiba berubah warna menjadi biru terang. Rasanya tetap seperti kopi, tapi warnanya sungguh tidak meyakinkan.
+
+Kejadian aneh lainnya menyusul. Gecko peliharaannya, Si Komodo Mini, yang biasanya hanya mengeluarkan suara 'ckckck', tiba-tiba mengucapkan satu kalimat dalam bahasa Sansekerta Kuno sebelum kembali terdiam selamanya (Jajang tahu itu Sansekerta karena ia pernah iseng membeli kamus Sansekerta-Indonesia di pasar loak yang sama). Lalu, kulkasnya mulai memainkan musik polka secara spontan setiap kali Jajang berhasil mengalahkan musuh di *game*. Puncaknya adalah ketika tagihan listrik bulanannya datang dalam bentuk puisi Haiku yang ditulis di atas daun pisang kering.
+
+"Ini sudah di luar batas kewajaran, bahkan untuk standar Kelurahan Sambal Terasi Digital," pikir Jajang. Ia memutuskan untuk mencari bantuan dari satu-satunya orang di kelurahan yang mungkin mengerti fenomena ini: Mbah Elektrik.
+
+Mbah Elektrik bukanlah dukun biasa. Ia adalah pensiunan teknisi radio dan televisi yang kini membuka praktik konsultasi "Masalah Gaib Berbasis Gelombang Elektromagnetik". Praktiknya terletak di sebuah gardu listrik tua yang sudah tidak terpakai, dihiasi dengan antena parabola bekas dan lampu neon yang berkedip-kedip dengan pola Morse yang tampaknya acak.
+
+Jajang membawa kaset ungu misterius itu ke hadapan Mbah Elektrik, seorang pria tua keriput dengan kacamata setebal dasar botol limun dan rambut putih yang berdiri tegak seolah tersengat listrik statis permanen. Jajang menjelaskan semua kejadian aneh, mulai dari *game* yang dikontrol suara hingga kopi biru dan gecko filosofis.
+
+Mbah Elektrik mengambil kaset itu, mengendusnya dengan hati-hati. "Hmm," gumamnya, "Aromanya familiar. Seperti campuran ozon, terasi bakar, dan sedikit ambisi yang gagal." Ia mengeluarkan sebuah alat aneh yang tampak seperti gabungan antara *remote control* universal dan alat pengukur tekanan darah. Ia mengarahkan alat itu ke kaset. Alat itu berbunyi 'bip-bup-bip' dengan nada cemas.
+
+"Ah, sudah kuduga," kata Mbah Elektrik. "Ini bukan sekadar kaset pita biasa, Nak Jajang. Ini adalah produk gagal dari Proyek 'Audio-Data Transmigrasi' yang pernah coba dikembangkan oleh Profesor Edi Guntala di Lembaga Ilmu Pengetahuan Absurd (LIPA) cabang kelurahan kita, sekitar dua dekade lalu."
+
+"Proyek apa itu, Mbah?" tanya Jajang penasaran.
+
+"Profesor Guntala punya teori gila," jelas Mbah Elektrik sambil membersihkan kacamatanya dengan kain lap berminyak. "Dia percaya bahwa data digital bisa disimpan dalam bentuk gelombang audio analog, tapi tidak hanya itu. Dia juga percaya bahwa dengan modulasi frekuensi yang tepat, ditambah sedikit... yah, mari kita sebut saja 'niat spiritual yang terkompresi', data itu bisa berinteraksi dengan realitas kuantum lokal. Tujuannya? Membuat *game* yang bisa dimainkan hanya dengan kekuatan pikiran dan suara, sekaligus secara tidak sengaja memperbaiki kerusakan kecil pada struktur ruang-waktu di sekitarnya."
+
+"Jadi... *game* ini semacam... tambal ban untuk realitas?" tanya Jajang, mencoba mencerna informasi itu.
+
+"Secara teori, ya. Tapi Profesor Guntala tidak pernah berhasil menyempurnakannya. Eksperimennya seringkali menghasilkan efek samping yang... tidak terduga. Seperti mengubah warna minuman, membuat hewan peliharaan berbicara singkat dalam bahasa purba, atau membuat perangkat elektronik menyanyikan lagu daerah. Kaset ini kemungkinan salah satu prototipe awal yang bocor atau dibuang karena dianggap terlalu... eksentrik." Mbah Elektrik menunjuk kaset itu. "Pita magnetiknya ini, Nak Jajang, tidak hanya merekam data *game*, tapi juga semacam 'gema' dari kegagalan kuantum Profesor Guntala. Setiap kali kamu memainkannya dengan cara yang aneh itu, kamu secara tidak sengaja mengaktifkan anomali-anomali kecil di sekitarmu."
+
+"Jadi, apakah ini berbahaya, Mbah?"
+
+"Berbahaya? Tergantung definisi bahaya bagimu. Jika kamu menganggap kopi biru atau kulkas yang suka polka itu berbahaya, maka ya. Tapi sejauh ini, efeknya tampak lebih ke arah... merepotkan secara komedi. Namun," Mbah Elektrik mendekatkan wajahnya, "Jangan pernah coba menamatkan *game* ini. Profesor Guntala pernah bergumam dalam tidurnya bahwa 'penutup' dari *game* ini dirancang untuk 'mengkalibrasi ulang realitas secara artistik'. Aku tidak tahu apa artinya itu, tapi kedengarannya bukan sesuatu yang ingin kamu alami saat sedang mencuci piring."
+
+## ## Babak Akhir Bobon dan Kalibrasi Ulang Artistik
+
+Peringatan Mbah Elektrik justru membuat Jajang semakin penasaran. 'Mengkalibrasi ulang realitas secara artistik'? Kedengarannya seperti judul pameran seni kontemporer yang tiketnya mahal. Malam itu, didorong oleh rasa ingin tahu yang mengalahkan akal sehat (sebuah kondisi kronis bagi Jajang), ia memutuskan untuk melanjutkan Petualangan Bobon si Tukang Las Antargalaktika.
+
+Ia sudah sampai di level terakhir: 'Istana Penguasa Sekrup Karatan'. Bos terakhirnya adalah sebuah mur baut raksasa bermahkota yang duduk di atas singgasana terbuat dari obeng bekas. Untuk mengalahkannya, instruksi di layar muncul dengan font yang lebih megah dari sebelumnya: "UNTUK MENGALAHKAN RAJA MUR KARATAN DAN MENYELAMATKAN GALAKSI PERKAKAS, ANDA HARUS MENYELESAIKAN TUGAS AKHIR: RECITASIKAN DAFTAR BELANJA MINGGUAN ANDA SECARA TERBALIK SAMBIL BERJALAN MUNDUR MENGELILINGI RUANGAN DAN MENIRUKAN SUARA BEBEK KEJEPIT SELAMA 30 DETIK TANPA HENTI."
+
+Jajang menelan ludah. Ini permintaan paling aneh sejauh ini. Ia melirik daftar belanja yang tertempel di kulkas: Telur, Gula, Kopi, Terasi, Sabun Cuci. Mundur berarti: Cuci Sabun, Terasi, Kopi, Gula, Telur. Oke. Berjalan mundur? Bisa. Suara bebek kejepit? Agak sulit, tapi ia pernah mendengarnya saat bebek tetangga tidak sengaja masuk ke mesin cuci (untungnya selamat).
+
+Dengan tekad bulat, Jajang mulai berjalan mundur mengelilingi ruang tamunya yang sempit. "Cuci Sabun... Terasi... Kopi... Gula... Telur..." ucapnya berulang kali, sambil mengeluarkan suara "Kwek! Kwek! Kwok! Kwek!" yang paling menyayat hati yang bisa ia hasilkan. Si Komodo Mini hanya menatapnya dengan pandangan yang sulit diartikan. Kulkasnya mulai memainkan mars pemakaman dengan irama polka.
+
+Tepat setelah 30 detik suara bebek kejepit yang memilukan, Raja Mur Karatan di layar televisi Sonyo bergetar hebat, lalu meledak menjadi hujan kembang api piksel berbentuk kunci inggris. Tulisan "SELAMAT! ANDA TELAH MENAMATKAN!" muncul, diikuti dengan kalimat: "MEMULAI KALIBRASI ULANG REALITAS SECARA ARTISTIK... MOHON TUNGGU..."
+
+Layar menjadi hitam. *Tape deck* mengeluarkan suara 'klik' keras, dan kaset ungu itu terlontar keluar dengan sendirinya, kini berubah menjadi abu dan segenggam glitter berwarna pelangi yang berbau seperti kayu manis terbakar.
+
+Dan kemudian, kalibrasi itu terjadi. Tidak ada ledakan. Tidak ada gempa bumi. Tapi seluruh dinding rumah Jajang, dari ruang tamu hingga kamar mandi, tiba-tiba tertutup *wallpaper* baru. Bukan *wallpaper* biasa, melainkan pola berulang dari gambar terong ungu yang tersenyum ramah, masing-masing memegang sebuah obeng kecil. Di beberapa sudut, ada juga gambar kecil Pak RT Sudirman yang sedang menyiram bonsai, tapi bonsainya berbentuk seperti kaset pita.
+
+Jajang berdiri di tengah ruangannya yang kini didekorasi ulang secara surealis. Ia menatap dinding terong tersenyum itu. Lalu ia mengangkat bahu. "Yah," gumamnya pada Si Komodo Mini yang kembali diam membisu. "Setidaknya ini lebih cerah dari cat tembok yang lama." Ia berjalan ke arah tumpukan kasetnya yang lain, mencari petualangan audio-visual berikutnya. Mungkin kaset bertuliskan "Suara Hujan Tropis di Planet Mars" itu menarik untuk dicoba.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Jajang Gelombang, stands bewildered in his living room. The walls are covered in absurd wallpaper featuring smiling purple eggplants holding tiny screwdrivers. His ancient, heavily modified cassette tape deck and CRT TV setup sits on a rickety table, emitting a final puff of rainbow glitter. A small gecko on the floor looks on with an unreadable expression. Outside the window, a neighbor (Pak RT Sudirman) can be seen watering a bonsai tree shaped like a cassette tape."

@@ -1,0 +1,42 @@
+# Solusi Licin Untuk Mahkota Yang Lenyap
+
+## Kejatuhan Folikel dan Pencerahan Annelida
+
+Barnaby Pottschmidt menatap cermin dengan intensitas yang biasanya hanya diperuntukkan bagi para ahli strategi perang yang merencanakan manuver terakhir atau tupai yang mencoba mengingat di mana ia mengubur kacang terpenting musim gugur lalu. Musuh Barnaby bukanlah pasukan berkuda atau amnesia tupai, melainkan hamparan kulit kepala yang semakin luas dan berkilauan di bawah lampu kamar mandi neon yang kejam. Rambutnya, yang dulu lebat bagaikan hutan hujan mikro di kepalanya, kini lebih mirip padang sabana setelah musim kemarau panjang yang diikuti oleh serangan belalang rakus.
+
+Selama berbulan-bulan, Barnaby telah terjun ke dalam jurang keputusasaan produk penumbuh rambut. Ia mencoba serum berbau seperti pupuk kandang yang difermentasi, sampo yang menjanjikan 'volume eksplosif' (yang ternyata hanya membuat sisa rambutnya berdiri tegak seperti tentara kecil yang ketakutan), dan bahkan topi laser yang membuatnya terlihat seperti sedang mempersiapkan audisi untuk film fiksi ilmiah anggaran rendah. Semuanya gagal total. Garis rambutnya terus mundur seperti pasukan pengecut yang menghadapi kavaleri badak.
+
+Hingga suatu malam, di kedalaman internet yang remang-remang, di antara iklan pil pembesar-apa-saja dan teori konspirasi tentang kadal penyamar, Barnaby menemukan sebuah artikel. Artikel itu, yang ditulis oleh seseorang dengan nama samaran "Dr. Cacingenstein" (tingkat kredibilitas yang biasanya membuat orang waras menutup tab browser), mengklaim bahwa lendir dari spesies cacing tanah tertentu, *Lumbricus terrestris var. hortensis*, mengandung enzim revolusioner yang dapat membangunkan folikel rambut yang paling tertidur sekalipun. "Faktor Pertumbuhan Folikel Primordial," begitu Dr. Cacingenstein menyebutnya dengan megah.
+
+Otak Barnaby, yang sudah direndam dalam keputusasaan dan aroma serum pupuk, langsung menyambarnya. Tentu saja! Alam! Jawaban selalu ada di alam! Bukan di laboratorium steril atau topi berkedip. Tapi di tanah yang gembur, di antara akar dandelion dan sisa-sisa kompos sayuran. Spesies cacing tanah yang dimaksud, menurut artikel tersebut (lengkap dengan gambar buram yang bisa jadi adalah spageti cokelat), secara kebetulan hanya melimpah di satu tempat yang Barnaby tahu: kebun Nyonya Periwinkle, tetangga sebelah rumahnya yang terkenal galak dan protektif terhadap petak mawarnya seolah-olah kelopaknya terbuat dari uranium murni.
+
+## Operasi Penggalian Tengah Malam dan Sabotase Felin
+
+Nyonya Periwinkle menjaga kebunnya seperti Fort Knox menjaga emas batangan. Lengkap dengan pagar kawat berduri (versi miniatur, tapi tetap menusuk), patung kurcaci taman dengan mata yang seolah-olah dilengkapi sensor gerak, dan seekor kucing Persia bernama "Fluffy" yang memiliki tatapan dingin seorang pembunuh bayaran veteran. Mendapatkan akses ke populasi *Lumbricus terrestris var. hortensis* yang berharga itu tidak akan mudah.
+
+Upaya pertama Barnaby melibatkan pendekatan klandestin di bawah naungan kegelapan. Berbekal sekop tangan kecil (dicuri dari set mainan keponakannya), sebuah toples selai kosong, dan kamuflase yang terdiri dari pakaian serba hitam dan topi fedora tua (topi adalah kelemahan Barnaby; dia punya koleksi yang cukup untuk melengkapi kepala seluruh anggota parlemen kecil), dia menyelinap ke halaman belakang Nyonya Periwinkle pada pukul dua pagi.
+
+Kesunyian malam hanya dipecahkan oleh detak jantung Barnaby yang berdebar kencang dan suara mencurigakan dari semak-semak. Saat dia mulai menggali dengan hati-hati di dekat rumpun mawar pemenang penghargaan Nyonya Periwinkle, suara "Meong?" yang terdengar sinis menginterupsinya. Fluffy duduk di pagar, menjilati cakarnya dengan acuh tak acuh, seolah berkata, "Aku tahu apa yang kau lakukan, dasar amatir."
+
+Barnaby mencoba mengabaikannya. Dia menggali lebih dalam. Tiba-tiba, Fluffy melompat turun, mendekati lubang kecil yang dibuat Barnaby, mengendus sesaat, lalu dengan sengaja menyepak segumpal tanah kembali ke lubang sebelum berjalan pergi dengan ekor terangkat angkuh. Sabotase! Barnaby yakin kucing itu telah dilatih secara khusus oleh Nyonya Periwinkle untuk menggagalkan misi-misi penggalian ilegal. Upaya pertama gagal total, hanya menghasilkan tangan kotor dan ego yang memar.
+
+Upaya kedua lebih licik. Barnaby mencoba menyamar sebagai petugas "Sensus Kelembaban Tanah dan Populasi Cacing Nasional", lengkap dengan papan klip dan lencana palsu yang dibuat dari tutup botol limun. Nyonya Periwinkle membukakan pintu selebar dua inci, menatap lencana itu dengan curiga. "Sensus Cacing?" tanyanya, alis terangkat. "Saya tidak ingat mendaftarkan invertebrata saya untuk pemungutan suara." Pintu dibanting tertutup sebelum Barnaby sempat menjelaskan pentingnya data demografi annelida.
+
+## Terobosan Berlendir dan Wahyu Kapiler
+
+Setelah serangkaian kegagalan yang semakin memalukan (termasuk mencoba memancing cacing keluar dengan irisan mentimun organik dan memainkan musik seruling yang konon disukai cacing – menurut forum internet lain yang sama meragukannya), Barnaby akhirnya mendapatkan keberuntungan. Badai petir hebat semalam sebelumnya telah memaksa sejumlah besar *Lumbricus terrestris var. hortensis* naik ke permukaan trotoar di depan rumah Nyonya Periwinkle, menggeliat bingung seolah baru saja menghadiri pesta bawah tanah yang sangat liar.
+
+Dengan gesit (untuk ukuran pria yang sebagian besar gerakannya melibatkan duduk dan meratapi rambut), Barnaby mengumpulkan beberapa spesimen paling montok ke dalam toples selainya. Kembali ke laboratorium kamar mandinya yang improvisasi, dia mengikuti instruksi samar Dr. Cacingenstein: "Ekstraksi lendir dengan metode penekanan lembut dan stimulasi lingkungan lembab." Yang diterjemahkan Barnaby sebagai membiarkan cacing-cacing itu menggeliat di atas piring kecil yang sedikit basah selama satu jam.
+
+Hasilnya adalah genangan kecil lendir bening yang berkilauan. "Emas cair!" gumam Barnaby penuh kemenangan. Dengan hati-hati, dia mengoleskan ramuan berharga itu ke kulit kepalanya yang botak, memijatnya dengan lembut sambil mengenakan salah satu topi favoritnya – sebuah topi bowler berbahan wol felt – untuk 'memaksimalkan penyerapan', sebagaimana disarankan oleh imajinasinya sendiri. Dia melakukan ritual ini setiap malam selama seminggu.
+
+Awalnya, tidak ada yang terjadi. Keputusasaan mulai merayap kembali. Mungkin Dr. Cacingenstein hanyalah seorang iseng dengan terlalu banyak waktu luang dan akses ke platform blogging gratis. Namun, pada pagi hari kedelapan, saat Barnaby melepas topi bowlernya untuk ritual pagi, dia melihat sesuatu yang aneh. Bukan di kepalanya, tapi di topinya.
+
+Lapisan bulu halus, lembut, berwarna coklat keabu-abuan telah tumbuh di seluruh permukaan bagian dalam topi bowlernya. Itu tampak seperti lumut beludru yang aneh atau karpet miniatur yang sangat mewah. Barnaby mengucek matanya. Dia memeriksa kulit kepalanya – masih sama berkilaunya seperti bola biliar yang baru dipoles. Lalu dia melihat kembali ke topinya. Bulu-bulu itu nyata.
+
+Sebuah kesadaran yang mengerikan, namun anehnya logis (dalam kerangka pikir Barnaby yang sudah sedikit melenceng), menyingsing di benaknya. "Faktor Pertumbuhan Folikel Primordial" itu... mungkin tidak terlalu primordial untuk folikel *manusia*. Mungkin lendir cacing itu, yang entah bagaimana bereaksi dengan serat wol felt dari topinya, telah secara tidak sengaja merangsang *serat kain* itu sendiri untuk menumbuhkan lapisan mirip rambut. Cacing itu hanyalah sistem pengiriman lendir yang kebetulan. Topi itu adalah lahan subur yang sebenarnya.
+
+Barnaby Pottschmidt berdiri di sana, di kamar mandinya, memegang topi bowler berbulu halus. Dia tidak mendapatkan kembali mahkotanya yang hilang, tetapi dia sekarang memiliki koleksi hiasan kepala yang paling unik dan mungkin paling tidak berguna di dunia. Dia menatap cacing terakhir yang tersisa di toples selai, yang menggeliat acuh tak acuh. Mungkin, pikir Barnaby sambil perlahan menyeringai, ada pasar untuk topi yang bisa menumbuhkan bulunya sendiri. Atau mungkin dia hanya perlu topi baru.
+
+---
+**Illustration:** "A middle-aged man with a shiny bald head, looking utterly bewildered as he holds up a felt bowler hat that has inexplicably sprouted a layer of soft, fuzzy brown fur all over its interior lining. Beside him on a bathroom counter is a small, slimy puddle of goo next to a jar containing a few indifferent earthworms. The man's expression is a mix of shock, disappointment, and a dawning, absurd realization."

@@ -1,0 +1,62 @@
+# Anomali Potret Departemen 7G
+
+## Sebuah Pagi yang Biasa Saja, Sejauh Ini
+
+Bambang Sulistyo Nugroho III – nama yang terdengar jauh lebih megah daripada pemiliknya, yang kesehariannya dihabiskan untuk memindahkan tumpukan formulir berwarna pastel dari satu sisi meja ke sisi lain di Departemen 7G – memulai harinya seperti biasa. Artinya, dengan secangkir kopi yang rasanya seperti air bekas cucian kaus kaki dan perenungan mendalam tentang mengapa langit-langit kantornya memiliki noda berbentuk mirip tapir yang sedang bermain ukulele.
+
+Departemen 7G bukanlah tempat di mana karier melesat bagai roket antargalaksi. Ia lebih mirip tempat parkir jangka panjang bagi harapan dan aspirasi, di mana keduanya perlahan-lahan kempes ditemani suara dengungan lampu neon dan ketukan ritmis mesin faks yang sepertinya masih beroperasi dari era Perang Dingin. Tugas utama departemen ini, sejauh yang Bambang pahami (dan pemahamannya seringkali berkabut seperti pagi di pegunungan setelah hujan asam), adalah mengelola sesuatu yang berkaitan dengan "Optimalisasi Sinergi Prosedural Lintas Fungsi Minor". Tidak ada yang tahu persis apa artinya itu, termasuk Kepala Departemen, Pak Hardiman, seorang pria yang komunikasinya terbatas pada dengusan setuju dan tatapan kosong ke arah jendela.
+
+Satu-satunya elemen yang menambah sedikit 'warna' – jika warna bisa diartikan sebagai nuansa abu-abu yang sedikit lebih gelap – adalah deretan foto hitam putih berbingkai kayu mahoni kusam yang menghiasi dinding. Foto-foto itu menampilkan wajah-wajah serius para mantan Kepala Departemen, pendiri perusahaan entah siapa, dan beberapa tokoh lain yang tampak sama pentingnya sekaligus sama terlupakannya. Mereka menatap ke ruangan dengan ekspresi yang berkisar dari 'sedang menahan sakit gigi' hingga 'baru saja menyadari bahwa mereka lupa mematikan kompor di rumah'. Ada rumor yang beredar, bisikan di dekat mesin pendingin air yang bunyinya seperti paus terdampar, bahwa foto-foto itu... aneh. Beberapa bersumpah melihat salah satu foto mengedip, yang lain yakin senyum di foto Pak Purnomo (Kepala Departemen 1978-1983, terkenal karena koleksi dasi kupu-kupunya yang agresif) sedikit melebar setelah divisi akuntansi memenangkan turnamen futsal antar departemen. Tentu saja, semua itu dianggap sebagai efek samping dari terlalu banyak menghirup udara kantor yang didaur ulang.
+
+## Kejutan yang Tidak Terdaftar dalam Prosedur
+
+Hari itu berjalan seperti biasa, yang berarti luar biasa membosankan, sampai sebuah memo tipis berwarna kuning mendarat di meja Bambang dengan keanggunan seekor merpati yang kelebihan berat badan. Memo itu, yang dicetak dengan font yang tampaknya dipilih secara acak oleh komputer yang sedang mengalami krisis identitas, menyatakan bahwa Bambang Sulistyo Nugroho III, terhitung sejak tanggal tersebut, dipromosikan menjadi "Wakil Asisten Manajer Urusan Koordinasi Protokol Sub-Seksional dan Implementasi Paradigma Insidental".
+
+Bambang membaca memo itu tiga kali. Pertama dengan kebingungan. Kedua dengan ketidakpercayaan. Ketiga dengan kecurigaan bahwa seseorang di bagian personalia sedang iseng atau salah mengirim memo yang ditujukan untuk Bambang Sulistyo Nugroho yang lain (meskipun sejauh pengetahuannya, dia adalah satu-satunya Bambang Sulistyo Nugroho di gedung itu, apalagi yang ketiga).
+
+Kenaikan pangkatnya begitu mendadak dan tidak beralasan sehingga menimbulkan sedikit kehebohan – 'sedikit' dalam skala Departemen 7G berarti beberapa kepala terangkat dari monitor selama sekitar empat detik sebelum kembali tenggelam dalam tugas masing-masing. Pak Hardiman hanya mendengus dua kali (dengusan ganda biasanya menandakan peristiwa signifikan) dan menunjuk ke sebuah meja kosong di sudut ruangan yang sebelumnya ditempati oleh tanaman pakis yang sudah menyerah pada kehidupan.
+
+"Tempatmu," kata Pak Hardiman, sebelum kembali menatap jendela, mungkin melanjutkan percakapan batinnya dengan noda berbentuk tapir di langit-langit.
+
+Yang lebih aneh adalah alasan promosi itu. Tidak ada evaluasi kinerja, tidak ada proyek spektakuler yang berhasil ditangani Bambang (proyek terbesarnya minggu lalu adalah menemukan stapler yang hilang, yang ternyata ada di laci mejanya sendiri). Satu-satunya hal tidak biasa yang dilakukannya kemarin adalah ketika dia, dalam upaya heroik membersihkan sarang laba-laba seukuran kepalan tangan di sudut atas dinding, secara tidak sengaja menyenggol bingkai foto Tuan Besar Pendiri Perusahaan, sosok berjenggot putih lebat yang tatapannya selalu tampak bertanya, "Apakah Anda sudah mengisi formulir B-7 rangkap lima dengan benar?". Senggolan itu hanya menyebabkan bingkai sedikit miring. Bambang buru-buru memperbaikinya, berharap tidak ada yang melihat.
+
+## Misteri Optik dan Birokrasi
+
+Sejak 'Insiden Senggolan Bingkai', Bambang mulai memperhatikan foto-foto itu dengan seksama. Bukan karena dia tiba-tiba mengembangkan minat pada sejarah fotografi korporat, tetapi karena sesuatu terasa janggal. Dia ingat betul, sebelum dia menyenggolnya, tatapan Tuan Besar Pendiri Perusahaan tampak lurus ke depan. Sekarang, entah karena sugesti atau pencahayaan yang aneh, mata di foto itu seolah sedikit melirik ke arah mejanya yang baru.
+
+Kemudian, seminggu setelah promosinya, Bu Wati dari Sub-Divisi Pengarsipan Digital (sebuah nama ironis mengingat mereka masih menggunakan disket) tiba-tiba dipindahkan ke cabang Antah Berantah setelah dia dengan keras mengeluh tentang kualitas kopi kantor tepat di bawah foto Pak Purnomo. Bambang, yang kebetulan lewat, bersumpah melihat senyum Pak Purnomo di foto itu sesaat terlihat... puas? Dan bingkai fotonya tampak sedikit lebih tegak dari sebelumnya.
+
+Sebuah pola mulai terbentuk di benak Bambang, sebuah pola yang begitu absurd sehingga dia yakin pasti hanya kurang tidur atau terlalu banyak mengonsumsi biskuit kedaluwarsa dari pantry. Setiap kali ada perubahan status kepegawaian – promosi, demosi, mutasi, atau bahkan pengunduran diri mendadak – selalu ada perubahan halus yang terjadi pada salah satu foto. Kadang kerutan di dahi bertambah, kadang sudut bibir sedikit naik atau turun, kadang kilatan di mata tampak berbeda. Dan seringkali, perubahan ini terjadi pada foto yang paling dekat dengan lokasi 'insiden' yang memicu perubahan status tersebut.
+
+Dia mencoba membicarakan teorinya dengan rekan kerjanya, Dedi, seorang pria yang hobinya mengumpulkan klip kertas berdasarkan warna.
+"Ded," kata Bambang hati-hati, "Kau pernah merasa... foto-foto itu... hidup?"
+Dedi menatapnya dari balik kacamata tebalnya. "Hidup? Maksudmu seperti... zombie korporat? Kurasa tidak. Tapi aku pernah melihat foto Pak Soedarsono (Kepala 1965-1972, terkenal karena alergi terhadap kertas karbon) sedikit bergeser ke kiri saat ada gempa kecil tahun lalu."
+"Bukan itu maksudku!" sergah Bambang. "Maksudku, mereka seperti... mengawasi? Memutuskan nasib kita?"
+Dedi mengangkat bahu. "Kalau mereka bisa memutuskan nasib kita, kuharap mereka bisa memutuskan untuk memesan kopi yang lebih enak."
+
+## Manual yang Seharusnya Tidak Ada
+
+Frustrasi, Bambang mulai melakukan penyelidikan sendiri, sebuah aktivitas yang sangat tidak dianjurkan di Departemen 7G di mana inisiatif seringkali dianggap sebagai bentuk pembangkangan terselubung. Dia menghabiskan jam makan siangnya mengamati foto-foto itu, mencatat perubahan sekecil apa pun. Dia bahkan mencoba 'berinteraksi' dengan mereka – memuji dasi kupu-kupu Pak Purnomo, mengomentari cuaca pada foto Tuan Besar Pendiri Perusahaan (yang anehnya selalu tampak mendung dalam foto itu). Tidak ada hasil signifikan, kecuali tatapan aneh dari petugas kebersihan.
+
+Terobosannya datang secara tidak sengaja. Saat mencari formulir Z-14 (formulir untuk permintaan formulir lain), dia tersandung tumpukan arsip tua di gudang belakang yang baunya seperti kaus kaki basah dan kekecewaan. Di antara tumpukan itu, terselip sebuah buku bersampul kulit imitasi tebal berwarna merah marun, tanpa judul. Isinya? Serangkaian diagram rumit, grafik yang tidak bisa dipahami, dan paragraf-paragraf panjang yang ditulis dalam bahasa birokrasi tingkat tinggi yang membuat kontrak asuransi terdengar seperti puisi anak-anak.
+
+Namun, di antara jargon-jargon itu, Bambang menemukan inti masalahnya. Buku itu adalah manual operasional untuk "Sistem Evaluasi Kinerja Berbasis Citra Statis Otomatis" (SEKBCSO), sebuah sistem purba yang dipasang oleh Tuan Besar Pendiri Perusahaan sendiri, seorang insinyur eksentrik yang percaya bahwa penilaian manusia terlalu subjektif dan mudah dimanipulasi.
+
+Solusinya? Foto-foto itu. Ternyata, foto-foto itu bukan sekadar potret. Di baliknya tertanam teknologi (yang dijelaskan dalam manual dengan istilah-istilah seperti "resonansi psiko-kromanetik" dan "matriks afektif kuantum") yang memungkinkan foto-foto itu 'mengamati' lingkungan sekitarnya dan 'merasakan' atmosfer kantor. Sistem ini kemudian, berdasarkan algoritma yang kini sudah sama sekali usang dan mungkin sedikit gila, membuat keputusan tentang status kepegawaian.
+
+Promosi Bambang? Dipicu oleh 'gangguan kinetik positif pada medan observasi Tuan Besar', alias senggolannya pada bingkai. Demosi Bu Wati? Terdeteksi sebagai 'emisi vokal negatif berfrekuensi tinggi dalam radius pengaruh Pak Purnomo'. Sistem ini benar-benar absurd, sebuah peninggalan birokrasi kuno yang entah bagaimana masih berfungsi dan menentukan nasib pegawai Departemen 7G. Manual itu bahkan menjelaskan arti perubahan ekspresi foto: senyum melebar berarti 'kepuasan sistemik', dahi berkerut berarti 'anomali prosedural terdeteksi', dan mata melirik berarti 'fokus observasi sedang dialihkan'.
+
+## Menjadi Dalang Potret yang Kikuk
+
+Mengetahui rahasia ini memberi Bambang kekuatan... sekaligus sakit kepala yang luar biasa. Dia sekarang mengerti mengapa tidak ada yang pernah benar-benar tahu kriteria penilaian di Departemen 7G. Itu karena kriterianya ditentukan oleh sekumpulan foto tua yang rewel!
+
+Dia mencoba menggunakan pengetahuannya. Dia mulai menyusun ulang posisi perabotan agar 'aliran energi positif' (alias getaran baik) lebih banyak mengarah ke foto Pak Soedarsono, berharap mendapat kenaikan gaji. Hasilnya? Mesin fotokopi di sudut ruangan tiba-tiba mengeluarkan suara aneh dan mencetak ratusan lembar gambar kucing tersenyum sebelum akhirnya mati total. Rupanya, 'energi positif' yang berlebihan membuat sistem salah menginterpretasikannya sebagai permintaan cetak massal yang tidak relevan.
+
+Dia mencoba menenangkan 'mood' foto Pak Purnomo dengan memutar musik klasik lembut di dekatnya saat jam makan siang. Hasilnya? Dedi, si pengumpul klip kertas, tiba-tiba mendapat memo promosi menjadi "Koordinator Senior Manajemen Klip Kertas Multiguna", sebuah posisi yang bahkan lebih tidak jelas dari posisi Bambang.
+
+Menjadi dalang di balik layar sistem evaluasi berbasis foto ternyata jauh lebih rumit dan kacau daripada yang dibayangkan. Bambang menyadari bahwa mencoba mengendalikan sistem yang pada dasarnya adalah produk dari birokrasi yang sudah gila adalah pekerjaan yang sia-sia.
+
+Pada akhirnya, Bambang memutuskan untuk melakukan hal yang paling masuk akal dalam situasi yang sama sekali tidak masuk akal: dia mengembalikan manual itu ke tumpukan arsip di gudang, berpura-pura tidak pernah menemukannya. Dia kembali ke mejanya sebagai Wakil Asisten Manajer Urusan Koordinasi Protokol Sub-Seksional dan Implementasi Paradigma Insidental, melakukan pekerjaan yang tidak dia mengerti, di bawah tatapan foto-foto orang penting yang mungkin sedang memutuskan apakah warna dasinya hari itu layak untuk bonus kecil atau surat peringatan. Terkadang, ketidaktahuan memang merupakan kebahagiaan, terutama jika alternatifnya adalah mencoba bernegosiasi dengan potret yang sensitif. Dan sesekali, dia masih melirik ke arah foto Tuan Besar Pendiri Perusahaan, memastikan bingkainya lurus sempurna. Sekadar berjaga-jaga.
+
+---
+**Illustration:** "A nervous-looking office worker in a drab cubicle cautiously adjusting a slightly crooked, old black-and-white portrait of a stern-looking founder with a huge white beard on the wall. The portrait's eyes seem to subtly shift to look directly at the worker with a judgmental expression. Other similar portraits line the wall, each with a faintly bizarre or unsettling facial tweak. The office setting is overwhelmingly beige and bureaucratic, possibly with a rogue paperclip collection visible on a nearby desk."

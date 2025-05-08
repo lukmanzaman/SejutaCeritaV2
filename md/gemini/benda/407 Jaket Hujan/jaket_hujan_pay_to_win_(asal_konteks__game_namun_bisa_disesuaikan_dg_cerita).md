@@ -1,0 +1,48 @@
+# Perlombaan Meraih Kekeringan Tertinggi
+
+## Selamat Datang di Kota yang Lebih Basah dari Lelucon Kakek Anda
+
+Mendungjaya bukanlah kota yang Anda kunjungi untuk liburan musim panas, kecuali jika definisi Anda tentang musim panas melibatkan curah hujan setara air terjun mini yang konstan dan kebutuhan mendesak untuk memiliki asuransi anti-jamur untuk furnitur Anda. Di Mendungjaya, hujan tidak dianggap sebagai peristiwa cuaca; itu adalah kondisi permanen atmosfer, seperti gravitasi atau fakta bahwa roti selalu jatuh dengan sisi bermentega menghadap ke bawah. Matahari adalah mitos yang diceritakan orang tua kepada anak-anak mereka, seperti Sinterklas atau politisi yang menepati janji.
+
+Dalam ekosistem lembap permanen ini, hierarki sosial tidak ditentukan oleh kekayaan, jabatan, atau jumlah pengikut di media sosial (yang sinyalnya toh selalu buruk karena awan tebal), melainkan oleh satu item krusial: jaket hujan. Oh, jangan bayangkan jaket hujan plastik tipis murahan yang biasa Anda beli di toko serba ada saat terjebak badai dadakan. Di Mendungjaya, jaket hujan adalah karya seni, simbol status, dan, yang paling penting, kunci untuk sistem sosial paling aneh yang pernah dirancang di luar rapat komite perencanaan kota yang terlalu banyak minum kopi basi: Sistem Poin Kering.
+
+## Barnabas Puddle dan Seni Menjadi Lembap
+
+Barnabas Puddle adalah pria yang namanya, ironisnya, sangat cocok dengan kondisi keberadaannya yang semi-permanen: agak becek. Ia bekerja di posisi yang hanya mungkin ada di Mendungjaya: Staf Junior Divisi Analisis Tingkat Kelembapan Trotoar di Departemen Klasifikasi Genangan Air. Pekerjaannya melibatkan pengukuran kedalaman genangan air di jalur pejalan kaki dan mengklasifikasikannya berdasarkan skala subjektif dari "Agak Mengganggu" hingga "Berpotensi Menelan Anjing Kecil".
+
+Jaket hujan Barnabas, sebuah benda berwarna kuning kusam yang disebut "Pelindung Cuaca Kelas Pekerja Mark III", lebih berfungsi sebagai sugesti daripada perlindungan nyata. Jaket itu memiliki kecenderungan aneh untuk menyerap air di bagian bahu kiri, menciptakan sensasi dingin yang konstan seolah-olah hantu yang kedinginan terus-menerus menepuknya. Akibatnya, Poin Kering Barnabas berada di level yang menyedihkan, setara dengan spons cuci piring yang sudah pensiun.
+
+Poin Kering, Anda harus tahu, adalah mata uang tak terlihat yang mengatur kehidupan di Mendungjaya. Punya poin tinggi? Anda mendapat prioritas di mana saja, dari antrean toilet umum hingga pilihan kursi terbaik di bioskop yang selalu menayangkan film dokumenter tentang sejarah payung. Punya poin rendah seperti Barnabas? Bersiaplah untuk dilayani terakhir, mendapatkan ampas kopi, dan secara umum diperlakukan oleh alam semesta seolah-olah Anda baru saja menghina ibunya. Dan cara paling efektif untuk mendongkrak Poin Kering? Tentu saja, dengan memiliki jaket hujan yang lebih bagus, lebih mahal, dan lebih *kering*. Ini adalah "Pay to Win" yang dibawa ke tingkat absurditas baru yang basah kuyup.
+
+## Mimpi Basah Bernama Aquaphobia Supreme
+
+Puncak dari piramida jaket hujan Mendungjaya adalah Aquaphobia Supreme. Benda ini bukan sekadar jaket; itu adalah benteng pribadi melawan kelembapan. Dibuat dari bahan yang dirumorkan ditemukan oleh alien yang tersesat dan alergi air, Aquaphobia Supreme tidak hanya 100% anti-air, tapi juga dilengkapi pemanas internal dengan pengaturan suhu presisi, dispenser minuman cokelat panas mini (dengan pilihan marshmallow), dan lapisan anti-tatapan-menghakimi yang dipatenkan. Harganya? Setara dengan anggaran tahunan negara kecil yang kurang beruntung.
+
+Barnabas sering menghabiskan waktu makan siangnya (yang biasanya terdiri dari sandwich lembap) dengan menatap brosur Aquaphobia Supreme yang ditempel di jendela toko "Gaya Gerimis". Matanya akan berkaca-kaca, bukan karena hujan yang merembes masuk lewat jendela kantornya yang retak, tapi karena kerinduan akan kekeringan absolut dan Poin Kering yang melimpah. Ia membayangkan dirinya berjalan gagah di tengah hujan badai, kering dan hangat, sementara tetesan air memantul darinya seolah-olah ia adalah dewa anti-air. Orang-orang akan menyingkir, kasir akan tersenyum, dan mungkin, hanya mungkin, ia bisa memesan secangkir teh tanpa daunnya terasa seperti baru saja diselamatkan dari banjir bandang.
+
+Salah satu pemandangan paling menyakitkan bagi Barnabas adalah melihat Reginald Drysdale, rekan kerjanya dari Divisi Pengukuran Kecepatan Tetesan Atap (posisi yang jelas lebih bergengsi), memamerkan Aquaphobia Supreme-nya yang baru. Reginald akan berjalan mondar-mandir di koridor, sengaja melewati meja Barnabas, sambil sesekali mengaktifkan dispensernya dan menyesap cokelat panas dengan gaya yang dibuat-buat. "Cuaca yang indah untuk tetap kering, bukan begitu, Puddle?" ejeknya, sementara air menetes dari ujung hidung Barnabas ke laporan klasifikasi genangan terbarunya.
+
+## Skema Lembap dan Kebocoran yang Berarti
+
+Putus asa untuk meningkatkan Poin Keringnya, Barnabas mencoba berbagai skema. Ia mencoba menempelkan kantong plastik di bahu kirinya yang bocor (hasilnya ia terlihat seperti sedang menyelundupkan ikan mas). Ia mencoba berjalan dengan payung super besar yang ia pinjam dari museum sejarah lokal (payung itu segera terbalik oleh angin dan menyeretnya tiga blok sebelum tersangkut di patung pendiri kota yang selalu tampak masam). Ia bahkan mencoba meyakinkan sistem Poin Kering bahwa jaketnya sebenarnya adalah edisi terbatas yang sangat langka dengan "fitur kebocoran otentik" (sistem, yang tampaknya memiliki selera humor yang kering, tidak tertipu).
+
+Suatu sore yang sangat basah, saat Barnabas sedang dalam perjalanan pulang, bahu kirinya seperti biasa mulai terasa dingin dan lembap. Ia berjalan melewati gang sempit yang jarang dilalui, mengutuk nasib, jaketnya, dan Reginald Drysdale. Tiba-tiba, ia terpeleset genangan yang licin (ironisnya, genangan yang belum sempat ia klasifikasikan) dan jatuh menabrak dinding bata tua. Air yang terkumpul di bahu jaketnya muncrat keluar karena benturan, membasahi sebagian dinding yang tertutup lumut tebal.
+
+Anehnya, saat air dari jaketnya mengenai lumut itu, lumut tersebut mulai bersinar dengan cahaya hijau lembut. Barnabas, yang lebih fokus pada sikunya yang memar dan martabatnya yang semakin basah, hampir tidak menyadarinya. Namun, seorang wanita tua kecil berkacamata tebal yang kebetulan sedang mencari spesimen lumut langka di gang itu (hobi yang aneh tapi cukup umum di Mendungjaya) melihatnya.
+
+"Astaga!" pekik wanita itu, mendekat dengan antusiasme seorang ahli botani yang menemukan spesies baru. "Lumut *Hygrophila Luminosa*! Dan ia bereaksi terhadap... air jaketmu?"
+
+Ternyata, air yang merembes melalui jahitan jaket Barnabas yang buruk telah secara tidak sengaja mengakumulasi jejak mineral langka dari serat kain murahnya, menciptakan larutan yang, ketika bersentuhan dengan lumut spesifik itu, memicu reaksi bioluminesen yang sangat dicari oleh kolektor lumut eksotis (pasar yang, percayalah, ada dan cukup kompetitif).
+
+## Kering Tidak Selalu Berarti Menang
+
+Berita tentang "Air Ajaib Barnabas" menyebar seperti api di lahan basah. Kolektor lumut dari seluruh penjuru kota (dan beberapa dari luar kota yang cukup nekat untuk menantang hujan Mendungjaya) mulai menawarinya sejumlah uang yang tidak masuk akal untuk beberapa tetes air dari bahu jaketnya yang bocor. Dalam semalam, Barnabas Puddle, si pegawai rendahan yang lembap, menjadi sensasi lokal.
+
+Ia kini mampu membeli selusin Aquaphobia Supreme jika ia mau. Tapi ia tidak melakukannya. Dengan kekayaan barunya, ia membeli sebuah apartemen di lantai atas dengan atap yang kokoh, menyewa asisten pribadi untuk mengklasifikasikan genangan airnya, dan yang paling penting, ia membayar seorang penjahit ahli untuk memperbaiki kebocoran di bahu kiri jaket kuning kusamnya.
+
+Sistem Poin Kering? Ternyata, sistem itu dikelola oleh algoritma kuno yang berjalan di komputer tua di ruang bawah tanah Balai Kota, yang input utamanya adalah laporan cuaca harian dan jumlah penjualan jaket hujan premium. Penemuan Barnabas dan kehebohan lumut bercahaya benar-benar mengacaukan algoritma tersebut, menyebabkannya memberikan Poin Kering tertinggi secara acak kepada orang-orang yang membawa benda-benda aneh (seperti bebek karet atau topi yang terbuat dari koran bekas). Sistem "Pay to Win" itu runtuh bukan karena revolusi, tapi karena keanehan murni.
+
+Barnabas Puddle tidak pernah benar-benar menjadi "kering" dalam arti harfiah Mendungjaya. Ia masih suka berjalan di tengah hujan, kini dengan jaket kuningnya yang telah diperbaiki (meskipun kadang ia sengaja membiarkannya sedikit bocor, hanya untuk nostalgia). Ia belajar bahwa terkadang, cara terbaik untuk "menang" bukanlah dengan membayar untuk menjadi kering, tetapi dengan menemukan nilai dalam kebocoran Anda sendiri. Dan sesekali, ia masih menjual beberapa tetes "Air Ajaib" kepada kolektor lumut, cukup untuk membeli pizza tanpa nanas kapan pun ia mau. Reginald Drysdale? Terakhir terdengar, ia mencoba memodifikasi Aquaphobia Supreme-nya agar bisa menumbuhkan lumut bercahaya, dengan hasil yang sangat lembap dan mengecewakan.
+
+---
+**Illustration:** "A comically damp man named Barnabas Puddle, wearing a shabby yellow raincoat perpetually leaking water from the left shoulder, accidentally splashing glowing green moss on an old brick wall while a tiny, eccentric old lady with thick glasses peers excitedly at the phenomenon, oblivious to the pouring rain in the perpetually grey city of Mendungjaya. In the background, another man in an overly fancy, glowing raincoat (Aquaphobia Supreme) with a built-in hot chocolate dispenser looks on with disdain."

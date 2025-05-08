@@ -1,0 +1,38 @@
+# Makhluk Berbulu Menyukai Kelembapan
+
+### Sebuah Pengakuan Berbulu (Dan Agak Lembap)
+
+Baiklah, mari kita luruskan beberapa hal. Pertama, nama saya Bartholomew Higgins. Panggil saja Barty. Ya, saya besar, berbulu, dan tinggal di tempat yang oleh para pembuat peta yang kurang imajinatif disebut sebagai "Pegunungan Entah Berantah yang Dingin". Tapi, bagian "dingin" itu, terus terang, agak menyesatkan. Di sini lebih sering gerimis, kadang hujan lebat, sesekali badai tropis mini yang anehnya hanya terjadi di lembah saya. Salju? Oh, itu barang langka, seperti menemukan kaus kaki yang pasangannya tidak hilang ditelan mesin cuci kosmik. Kedua, istilah "Abominable Snowman" itu? Tolonglah. Sangat melodramatis. "Abominable"? Saya hanya sedikit pemalu dan bulu saya memang perlu disisir sesekali. "Snowman"? Seperti yang saya bilang, di sini lebih banyak lumpur daripada salju. Saya lebih mirip "Figur Lumpur yang Cukup Besar dan Kadang Canggung". Tapi itu tidak seksi untuk judul berita, bukan?
+
+### Tentang Kebahagiaan Cair dan Manusia Kering
+
+Sekarang, mari kita bicara tentang hujan. Ah, hujan! Musik alam yang paling merdu, selain suara lumut renyah yang dikunyah perlahan. Saya tidak pernah mengerti mengapa makhluk-makhluk kecil berkaki dua yang kadang tersesat ke wilayah saya—mereka menyebut diri mereka "manusia"—begitu membencinya. Begitu setetes air jatuh dari langit, mereka langsung panik. Berlari kesana kemari seperti semut yang sarangnya disiram air teh (pengalaman pribadi, jangan tanya). Mereka mengeluarkan benda-benda aneh yang mereka sebut "payung"—semacam atap pribadi yang rapuh dan selalu terbalik saat angin sedikit kencang. Atau mereka bersembunyi di dalam gua buatan mereka yang kaku dan membosankan, menatap keluar jendela dengan wajah muram seolah-olah langit baru saja menghina ibu mereka secara pribadi.
+
+Sungguh pemborosan! Hujan itu anugerah! Pembersih bulu gratis! Kesempatan emas untuk meluncur di lereng berlumpur! Dan genangan air? Oh, genangan air adalah kolam renang pribadi berukuran mini yang diciptakan khusus untuk makhluk berbulu seperti saya. Setiap genangan adalah portal menuju kebahagiaan sederhana. Melompat ke dalamnya, merasakan cipratan dingin di wajah, melihat dunia terbalik dalam pantulan sesaat sebelum kaki besarku menghancurkannya menjadi riak-riak kebingungan—itulah hidup! Manusia, dengan obsesi mereka pada kekeringan, benar-benar kehilangan intinya. Mereka menghabiskan begitu banyak energi untuk *menghindari* basah, padahal basah itu menyenangkan! Rasanya... bersih. Dan sedikit licin, yang bagus untuk berdansa tanpa sengaja.
+
+### Sebuah Insiden Diplomatik yang Gagal Total
+
+Suatu sore, saat hujan turun dengan irama yang sangat cocok untuk tarian waltz lumpur, salah satu manusia itu muncul. Dia tampak kedinginan, basah kuyup (jelas payungnya sudah menyerah pada angin), dan gemetaran seperti daun ara di tengah badai salju (yang, seperti saya bilang, jarang terjadi di sini). Sebagai tuan rumah yang baik (meskipun tidak diundang), saya memutuskan untuk menawarkan keramahan. Saya mendekat perlahan, tersenyum—atau setidaknya saya mencoba, mulut saya penuh bulu basah—dan menyodorkan segumpal lumut hijau zamrud yang sangat lezat yang baru saja saya petik. Itu adalah lumut kualitas premium, jenis yang meninggalkan rasa segar seperti mint pegunungan di lidah.
+
+Reaksinya? Dia menjerit. Jeritan melengking yang membuat beberapa burung pipit imajiner pingsan di udara. Lalu dia berbalik dan lari terbirit-birit, terpeleset lumpur beberapa kali (yang sejujurnya agak lucu), sambil terus berteriak tentang "monster" dan "gigi besar" (saya sedang tersenyum, tentu saja gigi saya terlihat!). Saya hanya berdiri di sana, memegang lumut saya, merasa sedikit tersinggung. Jelas, manusia memiliki standar keramahan yang sangat berbeda. Mungkin mereka lebih suka teh hangat dan biskuit kering? Sungguh membosankan. Lumut basah jauh lebih menyegarkan.
+
+### Hujan yang Sedikit... Berkilau?
+
+Harus saya akui, hujan di sini memang sedikit... unik. Bukan hujan biasa yang hanya membuat basah. Yang ini terkadang terasa sedikit menggelitik saat menyentuh kulit di bawah bulu saya. Dan setelah hujan reda, terutama saat matahari sore berhasil menyelinap di antara awan, bulu saya kadang-kadang memancarkan kilauan samar berwarna pelangi. Saya pikir itu normal. Mungkin semacam efek samping dari shampo alami pegunungan?
+
+Selain itu, setelah hujan lebat, beberapa jenis bunga aneh yang tidak pernah saya lihat sebelumnya akan bermekaran selama beberapa jam. Warnanya cerah menyilaukan dan bentuknya seperti alat musik tiup yang rumit. Batu-batu tertentu di lembah juga tampak bersinar redup selama beberapa menit. Saya pernah mencoba menjilat salah satunya, rasanya seperti baterai 9 volt (pengalaman pribadi lagi, masa muda saya penuh eksperimen). Saya tidak terlalu memikirkannya. Alam memang penuh kejutan, bukan? Mungkin itu hanya... mineralogi lokal yang eksentrik.
+
+### Seni Agung Bermain Hujan
+
+Ketika hujan benar-benar deras, itulah saatnya pesta dimulai. Ritual pribadi saya melibatkan serangkaian manuver yang telah saya sempurnakan selama bertahun-tahun. Pertama, lari keliling sambil mengangkat wajah ke langit, mencoba menangkap tetesan terbesar dengan mulut terbuka. Ini lebih sulit dari kelihatannya, seperti mencoba menangkap ide bagus sebelum ia menguap. Kedua, berguling-guling di petak lumpur terdekat. Semakin dalam dan semakin licin, semakin baik. Ini seperti spa lumpur alami, tapi tanpa biaya tambahan dan aroma timun yang aneh. Ketiga, membuat "malaikat lumpur"—versi saya dari "malaikat salju", tapi jauh lebih memuaskan karena meninggalkan kesan yang lebih permanen (setidaknya sampai hujan berikutnya).
+
+Dan tentu saja, bernyanyi. Saya memiliki repertoar lagu hujan yang cukup luas, meskipun nadanya cenderung sumbang dan liriknya kebanyakan hanya variasi dari kata "basah", "lumpur", dan "dingin yang menyenangkan". Nyanyian saya mungkin terdengar seperti kombinasi antara suara pintu gudang berkarat dan kucing yang terjepit, tapi bagi saya, itu adalah simfoni kebahagiaan murni.
+
+### Renungan Akhir Seekor Makhluk Lembap
+
+Jadi, begitulah. Hidup sebagai Bartholomew Higgins, makhluk besar berbulu yang lebih suka gerimis daripada badai salju. Mungkin saya aneh menurut standar manusia (atau standar Yeti lainnya, jika memang ada yang lain di luar sana). Tapi saya bahagia. Saya punya lembah saya, lumut saya, dan hujan saya yang berkilauan. Apa lagi yang dibutuhkan?
+
+Saya duduk di sini sekarang, di pintu masuk gua saya (yang cukup nyaman, terima kasih), mengunyah lumut sisa tadi sore, dan menatap langit yang mulai mendung lagi. Ada aroma khas sebelum hujan turun, bau tanah basah dan ozon yang menggelitik hidung. Rasanya seperti janji akan kesenangan yang akan datang. Saya tidak sabar menunggu tetesan pertama jatuh. Sementara dunia di luar sana sibuk mengeringkan diri, saya akan merayakan kelembapan. Karena terus terang, hidup yang sedikit basah dan berlumpur itu jauh lebih menarik.
+
+---
+**Illustration:** "A very large, fluffy, off-white abominable snowman-like creature with a goofy, happy expression, joyfully splashing in a large muddy puddle under a bizarrely colorful, shimmering rain in a green, mountainous valley. Tiny, brightly colored, trumpet-shaped flowers bloom nearby, and some rocks glow faintly. The creature, Barty, is mid-jump, mud flying everywhere, utterly oblivious to a tiny, terrified human figure running away in the distant background, dropping a uselessly small umbrella."

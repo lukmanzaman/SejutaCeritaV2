@@ -1,0 +1,44 @@
+# Makhluk Berbulu dan Partikel Kuno
+
+### Tentang Obsesi Kebersihan dan Invasi Hama Berkaki Empat
+
+Reginald Piffle bukanlah tipe orang yang mudah terusik. Kecuali jika menyangkut dua hal: debu berusia lebih dari seratus tahun dan tupai. Yang pertama ia koleksi dengan khidmat dalam sebuah lemari kaca kedap udara di ruang tamunya; yang kedua ia anggap sebagai agen kekacauan berbulu yang dikirim oleh alam semesta untuk secara spesifik mengganggunya. Dan, sialnya, kedua obsesi ini tampaknya memiliki ketertarikan yang tidak sehat satu sama lain.
+
+Pimpinan gerombolan tupai lokal adalah seekor spesimen yang Reginald juluki "Algernon". Bukan karena tupai itu tampak cerdas atau sastrawi – Reginald hanya merasa nama itu terdengar cukup menyebalkan untuk seekor hama. Algernon memiliki tatapan mata yang, menurut Reginald, terlalu licik untuk makhluk yang seharusnya menghabiskan waktunya mengubur kacang dan kemudian melupakan lokasinya. Algernon, dalam pandangan Reginald yang sedikit (atau banyak) terdistorsi, menginginkan Debu Warisan Keluarga Piffle™ miliknya. Debu ini, konon katanya berasal dari rak buku perpustakaan buyutnya yang ketiga dari pihak ibu (seorang wanita yang terkenal karena alerginya terhadap membaca), adalah pusaka yang tak ternilai. Setidaknya, begitulah Reginald meyakinkan dirinya sendiri setiap kali ia mengelap lemari kacanya dengan kain mikrofiber khusus yang diimpor dari Swiss (yang ironisnya, juga menghasilkan debu).
+
+Algernon dan pasukan tupainya telah melancarkan serangkaian operasi infiltrasi yang semakin berani. Awalnya hanya pengintaian dari dahan pohon mahoni di seberang jendela ruang tamu. Kemudian meningkat menjadi ketukan-ketukan mencurigakan di kaca jendela pada dini hari (yang oleh orang normal akan dianggap sebagai hujan es atau burung gagak yang bingung). Puncaknya adalah upaya penyerbuan melalui cerobong asap, yang berakhir dengan seekor tupai malang (Reginald yakin itu adalah letnan kepercayaan Algernon, si "Janggut Kiri") tersangkut dan harus diselamatkan oleh petugas pemadam kebakaran yang tampak bosan. Semua ini, bagi Reginald, adalah bukti tak terbantahkan bahwa Algernon mengincar Debu Warisan miliknya. Mengapa lagi seekor tupai mempertaruhkan nyawa dan reputasinya di komunitas tupai?
+
+### Eskalasi Taktik Pertahanan dan Misteri Ventilasi Udara
+
+Reginald, sebagai tanggapan, mengubah rumahnya menjadi benteng anti-tupai. Ia memasang kawat berduri di talang air (yang secara efektif juga menangkap daun-daun kering dan menciptakan bendungan mini setiap kali hujan). Ia melapisi kusen jendela dengan semprotan lada paling pedas yang bisa ia temukan secara legal (yang suatu kali menyebabkan tukang posnya bersin tanpa henti selama lima belas menit). Ia bahkan membeli alat pengusir hama ultrasonik yang diklaim menggunakan "frekuensi sonik sub-psikologis" untuk menanamkan rasa takut eksistensial pada hewan pengerat. Hasilnya? Algernon terlihat duduk santai di atas alat tersebut, mengunyah biji bunga matahari seolah-olah itu adalah kursi pijat pribadi.
+
+Di tengah semua kegilaan defensif ini, ada satu detail kecil yang luput dari perhatian Reginald, tenggelam dalam hiruk-pikuk perangnya melawan tupai. Di dinding ruang tamu, tidak jauh dari lemari kaca berisi Debu Warisan™, terdapat sebuah lubang ventilasi udara tua. Lubang ini sudah tidak berfungsi selama bertahun-tahun, ditutupi oleh kisi-kisi logam berkarat dan tersumbat oleh gumpalan debu yang begitu padat sehingga menyerupai miniatur ekosistem tundra beku. Reginald jarang membersihkannya, menganggapnya sebagai bagian dari "karakter antik" rumahnya, tidak seperti Debu Warisan™ yang harus selalu murni dan berkilauan (secara konseptual, tentu saja, karena debu tidak benar-benar berkilau).
+
+Sementara itu, serangan Algernon semakin canggih. Reginald bersumpah ia melihat tupai-tupai itu menggunakan simpul tali yang rumit untuk memanjat dinding dan berkomunikasi dengan serangkaian kedutan ekor yang pasti merupakan kode rahasia. Ia mulai mencurigai adanya konspirasi yang lebih besar, mungkin melibatkan merpati atau bahkan kucing tetangga yang tampak terlalu ramah. Paranoidnya mencapai tingkat di mana ia mulai memeriksa bagian bawah sepatunya setiap kali masuk rumah, kalau-kalau Algernon berhasil menanam alat pelacak mini.
+
+### Operasi Penentuan: Hari Pembersihan Agung
+
+Hari itu adalah Hari Pembersihan Agung Kuartalan Reginald. Sebuah ritual sakral yang melibatkan sarung tangan karet setinggi siku, masker wajah N95 (jauh sebelum itu menjadi tren), dan daftar putar lagu-lagu opera Italia untuk menjaga semangat. Saat itulah Algernon melancarkan serangan pamungkasnya.
+
+Ketika Reginald sedang sibuk memoles keran kamar mandi hingga ia bisa melihat pori-pori di hidungnya sendiri dalam pantulannya, suara keributan pecah di ruang tamu. Bukan sekadar ketukan atau cakaran, tapi suara dobrak yang jelas. Dengan lap pembersih masih di tangan dan "Nessun Dorma" menggelegar di telinganya, Reginald bergegas turun.
+
+Pemandangannya sungguh kacau. Jendela ruang tamu terbuka paksa (kuncinya ternyata sudah berkarat dan mudah patah, bukan karena keahlian tupai membobol kunci). Sekawanan tupai – setidaknya selusin – membanjiri ruangan, bergerak dengan koordinasi yang menakutkan. Dan di depan mereka, memimpin serangan, adalah Algernon. Matanya berkilat (atau mungkin itu hanya pantulan cahaya dari lampu gantung, sulit dikatakan).
+
+Reginald panik. "Tidak! Jangan sentuh Debu Warisan!" teriaknya, melupakan sejenak martabatnya dan mengacungkan botol semprotan pembersih serbaguna laksana pedang. Ia mengharapkan pertempuran epik di depan lemari kaca, sebuah pertarungan antara manusia dan hewan pengerat demi artefak partikulat yang tak ternilai.
+
+### Plot Twist Berdebu yang Menghancurkan Ego
+
+Namun, apa yang terjadi selanjutnya sama sekali tidak heroik atau epik. Algernon dan pasukannya sama sekali mengabaikan lemari kaca berisi Debu Warisan™ yang berharga itu. Mereka melesat melewatinya seolah-olah itu hanyalah perabot membosankan lainnya. Tujuan mereka jelas: lubang ventilasi udara tua yang tersumbat di dinding.
+
+Dengan efisiensi yang mengejutkan, tupai-tupai itu bekerja sama. Beberapa mencabut kisi-kisi logam yang sudah rapuh, yang lain mulai menggali gumpalan debu padat di dalamnya. Reginald hanya bisa berdiri terpaku, semprotan pembersihnya terkulai lemas di sisinya. Opera di latar belakang kini terdengar seperti musik pengiring untuk komedi absurd.
+
+Dan kemudian, terungkaplah segalanya. Di balik sumbatan debu tebal itu, di dalam rongga dinding yang gelap, terdapat... tumpukan besar kacang kenari. Kacang-kacang tua yang sudah agak kering, tapi jelas merupakan simpanan berharga bagi seekor tupai. Rupanya, bertahun-tahun yang lalu, sebelum Reginald membeli rumah itu dan menutup ventilasi tersebut saat renovasi kecil yang ia lupakan, tempat itu adalah gudang makanan rahasia bagi generasi tupai sebelumnya. Algernon dan klannya tidak mengincar Debu Warisan™ Keluarga Piffle™ yang (sejujurnya, cukup biasa) itu. Mereka hanya mencoba mengambil kembali makan siang mereka yang tertunda selama satu dekade. Debu di ventilasi itu hanyalah penghalang yang menyebalkan.
+
+### Realita yang Jauh Lebih Membosankan
+
+Satu per satu, tupai-tupai itu membawa kacang kenari berharga mereka dan keluar melalui jendela yang sama tempat mereka masuk. Algernon adalah yang terakhir pergi. Sebelum melompat ke dahan pohon, ia berhenti sejenak, menatap Reginald. Tidak ada kelicikan di matanya, tidak ada kemenangan jahat. Hanya tatapan kosong seekor hewan yang baru saja menyelesaikan tugas rumah tangga yang tertunda. Kemudian ia pergi.
+
+Reginald Piffle berdiri sendirian di ruang tamunya yang kini sedikit lebih berantakan. Debu Warisan™ miliknya aman, tak tersentuh, dan sama sekali tidak diinginkan oleh musuh bebuyutannya. Seluruh teori konspirasinya, benteng pertahanannya, perang pribadinya – semuanya didasarkan pada kesalahpahaman kolosal tentang prioritas seekor tupai lapar. Realitasnya jauh lebih membosankan, jauh lebih... biasa. Dan bagi Reginald, itu adalah hal yang paling meresahkan dari semuanya. Mungkin, pikirnya sambil menatap gumpalan debu biasa yang kini berserakan di karpetnya, perang yang sebenarnya belum dimulai. Mungkin kacang-kacang itu hanyalah pengalih perhatian...
+
+---
+**Illustration:** "A frantic-looking man in overly protective cleaning gear (elbow-high rubber gloves, N95 mask) brandishing a spray bottle like a sword in a slightly messy living room, while a dozen squirrels completely ignore him and a precious-looking glass display case containing only dust, instead focusing intently on pulling nuts out of a dusty old wall vent, like a bizarre furry construction crew."

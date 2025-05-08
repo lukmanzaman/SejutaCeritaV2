@@ -1,0 +1,76 @@
+# Gema Durian di Tengah Riuh Gandarwa
+
+Di Desa Krikil Garing, kesunyian pernah menjadi komoditas paling berharga, diperlombakan dalam Kontes Hening Tahunan yang pemenangnya—biasanya Ibu Parmi yang mampu menahan napas sambil merajut selama tujuh menit—dihadiahi kehormatan memegang *kentongan* desa selama seminggu penuh. Namun, era keemasan kesunyian itu berakhir tepat pada hari Selasa Kliwon ketika Profesor Juminto memutuskan untuk memperkenalkan inovasi terbarunya kepada fauna lokal. Sang Profesor, seorang pria dengan kacamata setebal dasar botol limun dan antusiasme yang berbanding terbalik dengan volume suaranya (sebelum eksperimennya dimulai, tentu saja), memiliki satu ambisi: memperbanyak apa saja yang bisa diperbanyak, terutama jika ia bergerak dan bernapas.
+
+## ## Babak Satu: Kelahiran Tokek Termenung Kedua dan Simfoni Sendok Jatuh
+
+Laboratorium Profesor Juminto, yang lebih mirip gudang perkakas kebun yang kelebihan muatan daripada fasilitas ilmiah, terletak persis di belakang balai desa. Di dalamnya, di antara tumpukan ensiklopedia usang tentang pola migrasi bekicot dan diagram mesin pembuat es serut bertenaga uap, berdirilah mahakarya sang profesor: Mesin Pengganda Ganda™. Mesin ini tampak seperti persilangan antara lemari es tua, organ pipa gereja mini, dan alat pemanggang roti industri, dihubungkan oleh kabel warna-warni yang mengingatkan pada spaghetti pelangi yang terlalu matang.
+
+Subjek pertama Profesor Juminto adalah Gondo, seekor *Tokek Termenung* legendaris milik Pak RT, yang terkenal karena kemampuannya menatap dinding tanpa berkedip selama berjam-jam, seolah merenungkan makna terdalam dari cat yang mengelupas. Dengan hati-hati (dan sedikit gemetar karena antisipasi), Profesor Juminto menempatkan Gondo di dalam bilik spesimen Mesin Pengganda Ganda™. Ia memutar serangkaian kenop bertuliskan label membingungkan seperti "Intensitas Keidentikan", "Faktor Kejutan Duplikasi", dan "Volume Gema Residual (Semoga Rendah)".
+
+Setelah menarik tuas besar berkarat yang mengeluarkan suara mirip kucing terjepit, mesin itu bergetar hebat. Lampu-lampu berkedip-kedip, mengeluarkan dengungan rendah yang perlahan meningkat menjadi raungan. Lalu, tiba-tiba, *KLANGGG-DENG-TRANG-TOK-TOK-TOK!* Sebuah suara yang belum pernah terdengar sebelumnya meledak dari mesin, memenuhi laboratorium dan meluap ke seluruh desa. Suara itu spesifik: persis seperti seribu sendok makan stainless steel dijatuhkan serempak dari ketinggian dua meter ke atas lantai seng gelombang, diulang setiap tiga detik.
+
+Di tengah kebisingan itu, pintu bilik spesimen terbuka. Di dalamnya, kini ada dua *Tokek Termenung*, Gondo asli dan Gondo II. Keduanya menatap dinding dengan intensitas yang sama, sama sekali tidak terpengaruh oleh simfoni perkakas dapur yang memekakkan telinga. Profesor Juminto berseri-seri melihat hasil kloningnya yang sempurna, namun keningnya berkerut mendengar efek samping auditori yang tak terduga. "Hmm," gumamnya, nyaris tak terdengar di tengah kebisingan, "Catatan untuk diri sendiri: kurangi faktor gema residual, tambahkan peredam berbahan dasar kapuk."
+
+## ## Babak Dua: Paduan Suara Unggas dan Kode Morse Kambing
+
+Kebisingan sendok jatuh menjadi latar belakang konstan kehidupan di Krikil Garing. Kontes Hening Tahunan dibatalkan tanpa batas waktu. Warga mulai berkomunikasi dengan teriakan atau bahasa isyarat yang rumit. Profesor Juminto, merasa bertanggung jawab sekaligus terusik oleh monotonnya suara sendok jatuh, memutuskan bahwa solusinya adalah... lebih banyak kloning. Logikanya, mungkin, adalah bahwa suara-suara baru akan menutupi atau setidaknya memberikan variasi pada kebisingan awal. Logika yang, seperti banyak logika Profesor Juminto lainnya, terdengar masuk akal hanya baginya.
+
+Target berikutnya: Ayam Jago milik Bu Susi yang terkenal karena kokoknya yang tepat waktu, membangunkan seluruh desa setiap pukul 4:17 pagi. Profesor memasukkan Si Jago ke dalam Mesin Pengganda Ganda™, kali ini memutar kenop "Modulasi Vokal Klon" ke arah "Opera Italia". Hasilnya? Dua Ayam Jago identik, dan suara sendok jatuh kini diselingi oleh kokok merdu bernada tinggi yang membawakan aria "Nessun Dorma" dengan aksen ayam yang kental. Volume total kebisingan meningkat secara signifikan.
+
+Tak puas, Profesor mencoba lagi. Kali ini dengan Mbing, kambing betina milik Mang Udin yang terkenal doyan makan kertas koran bekas. Profesor mengatur kenop "Pola Komunikasi Alternatif" ke "Telegrafi". Hasilnya bisa ditebak: dua Mbing, suara sendok jatuh, kokok opera ayam, dan kini ditambah suara mengembik konstan yang membentuk pesan kode Morse. Warga desa yang penasaran berhasil menerjemahkannya: "H-A-R-G-A K-E-J-U N-A-I-K L-A-G-I T-O-L-O-N-G".
+
+Desa Krikil Garing kini hidup dalam simfoni absurd yang permanen. Suara sendok jatuh menjadi perkusi dasar, kokok opera ayam menjadi melodi utama, dan embikan kode Morse kambing memberikan ritme yang membingungkan. Tidur menjadi kemewahan, percakapan normal menjadi artefak masa lalu.
+
+## ## Babak Tiga: Adaptasi Aneh dan Industri Penyumbat Telinga Lokal
+
+Manusia adalah makhluk yang adaptif, bahkan dalam menghadapi absurditas sonik. Warga Krikil Garing mulai mengembangkan mekanisme pertahanan. Industri rumahan baru muncul: pembuatan penyumbat telinga kustom. Bahan terbaik, ditemukan secara tidak sengaja oleh Pak Lurah saat terjatuh di sawah, adalah *lumpur sawah pilihan* yang dikeringkan dengan metode khusus (dijemur di bawah potret leluhur desa). Penyumbat telinga lumpur ini, konon, tidak hanya meredam suara tapi juga memberikan nutrisi minor melalui pori-pori telinga.
+
+Kompetisi desa pun berubah. Kontes Hening Tahunan digantikan oleh Lomba Desain Penyumbat Telinga Paling Efektif dan Estetis. Pemenang tahun lalu adalah Yu Minah, dengan desain penyumbat telinga berbentuk miniatur Candi Borobudur yang dilapisi ekstrak daun sirih untuk efek antibakteri.
+
+Percakapan berevolusi menjadi campuran teriakan parau, bahasa isyarat yang semakin rumit (melibatkan gerakan kaki dan kedipan mata cepat), dan penggunaan papan tulis kecil yang digantungkan di leher. Rapat desa kini menyerupai pertunjukan pantomim massal yang kacau. Anak-anak kecil belajar berkomunikasi dengan meniru suara kokok opera atau embikan kode Morse, yang membuat para orang tua semakin pusing.
+
+Profesor Juminto sendiri, ironisnya, tampak paling tidak terpengaruh. Ia sering terlihat berjalan-jalan di desa sambil bersenandung riang, seolah-olah simfoni kebisingan itu adalah musik latar yang menenangkan. Ia menganggapnya sebagai "suara kemajuan yang tak terhindarkan," sebuah frasa yang sering ia tuliskan di papan tulis kecilnya jika ada yang mencoba bertanya tentang sumber keributan. Ia mulai merencanakan proyek berikutnya, sesuatu yang ia yakini akan menjadi solusi akhir.
+
+## ## Babak Empat: Legenda Klono-Klono Penyerap Sunyi
+
+Di tengah keputusasaan yang diselimuti lumpur penyumbat telinga, sebuah legenda lama kembali mengemuka. Konon, jauh di dalam hutan bambu di pinggir desa, hidup seekor makhluk mitologis bernama *Klono-Klono*. Deskripsi makhluk ini bervariasi—ada yang bilang mirip trenggiling berbulu kapas, ada yang bilang seperti bantal guling raksasa dengan kaki-kaki kecil—tapi satu ciri konsisten: Klono-Klono adalah penyerap suara alami. Ia bergerak tanpa suara dan, menurut cerita turun-temurun, kehadirannya membuat area sekitarnya menjadi sunyi senyap.
+
+Profesor Juminto, yang koleksi ensiklopedianya juga mencakup "Mitos dan Makhluk Gaib Lokal Jilid III", menemukan referensi tentang Klono-Klono. Matanya berbinar (di balik kacamata tebalnya, efeknya lebih seperti dua lampu bohlam kecil yang berkedip). Ini dia solusinya! Jika ia bisa menangkap dan mengkloning Klono-Klono, ia bisa menciptakan pasukan penyerap suara untuk menetralisir kebisingan yang diciptakan oleh mesinnya sendiri. Sebuah rencana yang, seperti biasa, brilian sekaligus berpotensi menimbulkan bencana baru.
+
+Misi pencarian Klono-Klono pun dimulai. Dengan bantuan beberapa warga desa yang dibujuk dengan janji penyumbat telinga lumpur edisi terbatas beraroma melati, Profesor Juminto menjelajahi hutan bambu. Mereka mengikuti jejak-jejak aneh yang tampak seperti bekas seretan karung goni dan area-area hutan yang sunyinya terasa tidak wajar, bahkan di tengah kebisingan desa yang samar-samar masih terdengar. Setelah tiga hari pencarian yang diwarnai insiden tersesat, serangan nyamuk sebesar jempol kaki, dan perdebatan sengit (melalui bahasa isyarat) tentang arah mata angin, mereka akhirnya menemukan makhluk itu.
+
+Klono-Klono ternyata lebih mirip tumpukan selimut bekas yang bisa bergerak perlahan, mengeluarkan dengkuran lembut yang anehnya justru menyerap suara di sekitarnya. Menangkapnya ternyata mudah; makhluk itu tampak pasrah, seolah sudah lelah dengan segala keributan dari desa. Dengan hati-hati, mereka membawa Klono-Klono kembali ke laboratorium Profesor Juminto.
+
+## ## Babak Lima: Kloning Klono-Klono dan Ledakan Sonik Periodik
+
+Proses kloning Klono-Klono adalah yang paling ambisius sekaligus paling berisik. Mesin Pengganda Ganda™ meraung lebih keras dari sebelumnya. Suara sendok jatuh kini terdengar seperti hujan meteor logam, kokok opera ayam mencapai nada G tinggi yang memecahkan kaca jendela laboratorium (yang untungnya sudah retak sebelumnya), dan embikan kode Morse kambing kini menyertakan tanda baca dan emoji titik-titik-garis. Seluruh desa merasakan getaran mesin itu.
+
+Setelah proses yang terasa seperti keabadian sonik, mesin berhenti. Pintu bilik terbuka. Di dalamnya, ada dua Klono-Klono, identik dalam kemiripannya dengan tumpukan selimut. Awalnya, terjadi keheningan yang membahagiakan. Suara sendok, ayam, dan kambing lenyap. Klono-Klono tampaknya bekerja! Warga desa yang berkumpul di luar laboratorium mulai bersorak dalam kebisuan yang baru ditemukan.
+
+Namun, kebahagiaan itu hanya berlangsung sekitar lima menit. Tiba-tiba, kedua Klono-Klono itu mengembang sedikit, bergetar, dan kemudian... *BOOOOMMM!!!* Sebuah ledakan sonik dahsyat mengguncang desa, lebih keras dari gabungan semua suara sebelumnya. Tapi bukan hanya ledakan sonik murni. Di dalamnya tercampur serpihan suara-suara yang telah diserap: dentingan sendok acak, cuplikan aria ayam, beberapa kata kode Morse ("...KEJU... TOLONG..."), dan dengkuran lembut Klono-Klono itu sendiri, semuanya diperkuat seribu kali lipat.
+
+Ternyata, Klono-Klono hasil kloning memiliki cacat desain fundamental. Mereka memang menyerap suara, tetapi kapasitas penyimpanannya terbatas. Setelah penuh, mereka akan melepaskan semua energi sonik yang terakumulasi dalam satu ledakan periodik yang memekakkan telinga. Desa Krikil Garing kini bertukar kebisingan konstan dengan periode keheningan singkat yang diikuti ledakan sonik traumatis setiap lima menit. Beberapa warga bahkan mulai merindukan simfoni sendok jatuh yang monoton.
+
+## ## Babak Enam: Penemuan Kembali Durian Ultra-Resonan
+
+Di tengah keputusasaan baru ini, Mbah Karso, sesepuh desa yang biasanya menghabiskan waktu mengukir relief wayang pada buah labu, tiba-tiba teringat sesuatu. Ia teringat sebuah cerita dari kakek buyutnya tentang varietas durian lokal yang sangat langka: *Durian Montong Varietas Ultra-Resonan*. Durian ini tidak hanya terkenal karena rasanya yang (konon) bisa membuat orang melupakan hutang-hutangnya, tetapi juga karena sifat akustiknya yang aneh. Legenda mengatakan, jika dipukul dengan frekuensi yang tepat menggunakan *kentongan* pusaka desa (yang kini hanya menjadi pajangan karena tidak ada lagi kesunyian untuk dijaga), durian ini akan mengeluarkan getaran harmonik yang mampu menetralkan suara-suara sumbang.
+
+Cerita ini biasanya dianggap dongeng pengantar tidur. Tapi dalam situasi genting seperti ini, dongeng pun patut dicoba. Pencarian Durian Montong Varietas Ultra-Resonan pun dimulai. Pohonnya, menurut Mbah Karso, hanya tumbuh di dekat air terjun kecil di ujung desa, tempat yang biasanya dihindari karena licin dan banyak lintahnya.
+
+Benar saja, setelah melalui perjuangan melawan lintah seukuran sosis koktail, mereka menemukan satu pohon durian yang tampak biasa saja, namun memiliki satu buah yang menggantung rendah, memancarkan aura... resonan? Sulit dijelaskan. Buah itu dibawa kembali ke pusat desa dengan penuh hormat, diarak seperti relik suci.
+
+## ## Babak Tujuh: Harmoni Absurd dan Kompetisi Pukul Durian
+
+Tibalah saat pembuktian. Pak Lurah, dengan tangan gemetar, mengambil *kentongan* pusaka yang berdebu. Profesor Juminto memberikan instruksi (ditulis di papan tulisnya) berdasarkan perhitungan frekuensi cepat yang ia lakukan menggunakan sempoa dan intuisi. Tepat beberapa detik sebelum ledakan sonik Klono-Klono berikutnya dijadwalkan terjadi, Pak Lurah memukul durian itu dengan irama spesifik: tiga pukulan pendek, satu pukulan panjang, jeda, lalu dua pukulan pendek lagi.
+
+Durian itu bergetar. Bukan getaran biasa, tapi getaran yang terasa sampai ke tulang sumsum. Ia mengeluarkan dengungan rendah yang anehnya menenangkan. Dan ketika saat ledakan sonik tiba... tidak terjadi apa-apa. Keheningan tetap bertahan. Lebih dari itu, dengungan latar dari Mesin Pengganda Ganda™ (yang masih menyala karena Profesor lupa mematikannya) juga ikut lenyap. Kokok opera ayam dan embikan kode Morse dari para klon juga terdiam seketika.
+
+Durian Ultra-Resonan itu bekerja! Ia menciptakan medan anti-suara selektif, menetralkan frekuensi bising dari mesin dan para klonnya, termasuk potensi ledakan sonik Klono-Klono. Namun, efeknya tidak permanen. Mereka menemukan bahwa durian itu perlu dipukul secara berkala, kira-kira setiap jam, untuk mempertahankan medan keheningan.
+
+Desa Krikil Garing menemukan ekuilibrium baru yang absurd. Kehidupan kembali relatif tenang, meskipun kini desa dipenuhi oleh Tokek Termenung ganda, Ayam Jago penyanyi opera bisu, Kambing pengirim kode Morse tanpa suara, dan dua Klono-Klono yang terus-menerus menyerap keheningan itu sendiri. Pemukulan durian menjadi ritual penting. Lomba Desain Penyumbat Telinga digantikan oleh Kompetisi Irama Pukul Durian Paling Harmonis, dengan Pak Lurah sebagai juara bertahan.
+
+Profesor Juminto, merasa masalah kebisingan (yang ia ciptakan) telah teratasi (oleh durian), kini beralih ke proyek baru: mengkloning lumut dan jamur, berharap menghasilkan sesuatu yang secara inheren tenang. Tentu saja, mesinnya masih mengeluarkan suara sendok jatuh samar setiap kali dinyalakan, tapi kini tertutup oleh dengungan harmonis durian yang dipukul secara ritmis. Desa Krikil Garing mungkin tidak lagi sunyi seperti dulu, juga tidak sebising saat puncaknya, tapi jelas jauh lebih aneh. Dan entah bagaimana, mereka baik-baik saja dengan itu.
+
+---
+**Illustration:** "An eccentric Indonesian professor with thick glasses (Profesor Juminto) beaming proudly next to his bizarre cloning machine (a mix of fridge, organ pipes, toaster). In front of them are several cloned creatures: two identical geckos staring blankly at a wall, two chickens in tiny opera costumes silently opening their beaks, two goats with telegraph keys strapped to their backs, and two fluffy, blanket-like Klono-Klono creatures. In the background, a village elder (Mbah Karso) is rhythmically hitting a large, glowing durian fruit with a ceremonial wooden kentongan, creating visible sound-cancelling ripples in the air. The overall scene should feel chaotic yet strangely peaceful and absurd."

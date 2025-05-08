@@ -1,0 +1,42 @@
+# Pulau Fonta Morgana
+
+## Babak Belur di Pantai Berpasir Times New Roman
+
+Bagi Barnaby "Barn" Puddlewick, seorang pria yang menganggap puncak pencapaian estetika adalah memilih dasi yang tidak terlalu bentrok dengan kemejanya, terdampar di pulau antah berantah adalah masalah serius. Masalahnya bukan hanya kekurangan air minum, potensi kanibalisme lokal, atau fakta bahwa koleksi perangko berharganya kini mungkin sedang menghiasi dasar samudra. Masalah utamanya, yang baru ia sadari setelah beberapa jam mengeringkan kaus kakinya yang lembap di atas batu karang yang mencurigakan mirip huruf 'G' gaya Blackletter, adalah pasirnya. Pasir di pulau ini... aneh.
+
+Bukannya butiran halus acak seperti pasir normal yang biasa digunakan untuk membangun istana pasir medioker atau masuk ke dalam sandwich, pasir di sini tampak... tertata. Setiap jejak kaki yang ditinggalkan Barnaby seolah langsung dirapikan oleh angin laut menjadi barisan teks yang rapi, dalam apa yang samar-samar ia kenali (dari masa kuliah yang terlupakan saat ia mengambil mata kuliah pilihan 'Seni Mengisi Waktu Luang') sebagai Times New Roman. "Ini tidak mungkin," gumamnya, mencoba menulis "TOLONG" besar-besar dengan ranting. Anehnya, pasir itu melawan. Rantingnya seperti tergelincir, dan tulisan yang muncul malah "TOLÖNG" dengan *umlaut* yang sama sekali tidak ia inginkan, dalam font yang tampak seperti perpaduan buruk antara Arial dan sesuatu yang mungkin ditemukan di undangan pesta ulang tahun badut. Angin bertiup lagi, dan pasir itu menghela napas (atau setidaknya kedengaran seperti itu), lalu merapikan dirinya kembali ke kerapian Times New Roman yang monoton.
+
+## Pertemuan Pertama dengan Tipografer Pribumi
+
+Setelah berjalan beberapa kilometer menyusuri pantai yang terasa seperti membaca dokumen hukum yang sangat panjang, Barnaby menemukan sebuah desa kecil. Rumah-rumahnya terbuat dari bambu dan daun lontar, namun yang menarik perhatiannya adalah plang nama di setiap pintu. Bukan sekadar ukiran kayu biasa, melainkan contoh-contoh *font pairing* yang rumit. Satu rumah memadukan judul pintu 'Kediaman Keluarga Glyphic' dalam font Trajan Pro yang megah dengan deskripsi 'Penghuni Sedang Tidak di Tempat, Mohon Tinggalkan Pesan dalam Serif yang Pantas' dalam font Garamond yang elegan. Rumah lain, yang tampak lebih sederhana, memasangkan 'Rumah Pak Sobari' dalam Helvetica Neue Bold dengan catatan kaki 'Dilarang Keras Menggunakan Comic Sans di Halaman Ini' dalam Open Sans Light.
+
+Seorang pria tua dengan janggut putih terawat rapi (setiap helainya tampak memiliki *kerning* yang sempurna) dan kacamata setebal dasar botol soda menghampiri Barnaby. Ia tidak bicara, hanya menyodorkan selembar daun lontar dan sebuah alat runcing yang tampak seperti *stylus* kuno. Di daun itu tertulis, dalam perpaduan indah antara Playfair Display untuk judul "Selamat Datang, Wahai Entitas Asing" dan Lato Regular untuk isi pesan "Mohon perkenalkan dirimu. Gunakan kombinasi font yang mencerminkan kepribadianmu, namun tetap menjaga keterbacaan dan kontras yang harmonis. Hindari Impact untuk teks isi."
+
+Barnaby, yang kosakata font-nya terbatas pada "yang biasa di komputer" dan "yang keriting-keriting", menelan ludah. Ia mencoba menulis namanya, "Barnaby Puddlewick", dengan gaya tulisan tangannya yang lebih mirip seismograf saat gempa.
+
+Pria tua itu mengamati hasilnya dengan ekspresi ngeri, seolah Barnaby baru saja melakukan kejahatan terhadap kemanusiaan tipografi. Ia menggeleng pelan, mengambil kembali daun lontar itu, dan menulis balasan singkat di bawah tulisan Barnaby: "Sungguh sebuah *leading* yang kacau dan inkonsistensi *baseline* yang memalukan. Kau pasti berasal dari Peradaban Luar yang Barbar."
+
+## Aturan Aneh Pulau Aksara
+
+Barnaby, yang kemudian diketahui bernama Pak Verdana (semua orang di pulau itu dinamai berdasarkan font favorit leluhur mereka), menjelaskan bahwa pulau ini, Serif Major, didirikan berabad-abad lalu oleh sekelompok desainer grafis fanatik yang melarikan diri dari "Wabah Comic Sans" yang melanda dunia luar. Mereka mendedikasikan hidup mereka untuk menjaga kemurnian tipografi dan mencari "Pasangan Abadi"—kombinasi dua font legendaris yang konon mampu membawa kedamaian estetika universal dan, mungkin, panen kelapa yang lebih baik.
+
+Kehidupan di Serif Major diatur oleh Kitab Aturan Tipografi Suci. Kejahatan seperti menggunakan Papyrus untuk menu restoran bisa dihukum kerja paksa merapikan *ligature* di hutan bambu. Mencampur lebih dari tiga font dalam satu kalimat dianggap bid'ah tingkat tinggi. Dan yang paling parah, menggunakan font 'Lobster' untuk apa pun selain logo truk makanan laut imajiner adalah alasan untuk pengasingan permanen ke Pulau Sans Minor di seberang selat—pulau yang dihuni oleh faksi pemberontak penyuka Sans-Serif yang konon berkomunikasi hanya melalui emoji dan meme.
+
+Barnaby mencoba beradaptasi. Ia mengikuti kelas "Pengantar Hierarki Visual" yang diajarkan oleh Ibu Georgia, seorang wanita yang berbicara dengan intonasi *italic* alami. Ia belajar membedakan antara *serif slab* dan *bracketed serif*, meskipun baginya keduanya tetap terlihat seperti "huruf dengan kaki kecil". Ia bahkan mencoba membuat pesan SOS darurat dalam botol, namun draf pertamanya dikembalikan oleh Dewan Tetua Font dengan catatan: "Pilihan font judul (Arial Black) terlalu mendominasi dan kurang beresonansi dengan keputusasaan pesan. Teks isi (Courier New) terasa terlalu monoton dan mekanis. Coba gunakan Oswald Bold untuk judul dan Merriweather Regular untuk isi. Pertimbangkan *tracking* yang sedikit lebih longgar untuk kesan mendesak yang subtil."
+
+## Konflik Antar Pulau dan Penemuan Tak Sengaja
+
+Suatu hari, ketegangan dengan Pulau Sans Minor memuncak. Para penghuni Sans Minor, dipimpin oleh seorang kepala suku bernama Helvetica Bold Condensed (yang ironisnya bertubuh tambun), meluncurkan serangan menggunakan katapel raksasa yang menembakkan batu-batu berukir huruf 'A' dalam font Futura Extra Bold. Penduduk Serif Major membalas dengan proyektil kelapa berukir huruf 'g' dua tingkat (two-storey 'g') dalam font Minion Pro. Pertempuran itu lebih membingungkan daripada menegangkan.
+
+Di tengah kekacauan, Barnaby, yang ditugaskan mengukir amunisi balasan (dengan instruksi ketat untuk menjaga konsistensi *stroke weight*), merasa putus asa. Ia mencoret-coret sepotong kulit kayu dengan arang, menggambar bentuk-bentuk acak dan tulisan tangannya yang buruk. Tanpa sengaja, ia menulis kata "HARAPAN" dengan gaya tulisan tangannya yang gemetar, lalu iseng menambahkan beberapa hiasan *swash* aneh yang ia lihat di buku panduan kaligrafi Ibu Georgia, tepat di sebelah simbol "@" yang ia gambar karena bosan.
+
+Tiba-tiba, tanah bergetar. Cahaya aneh memancar dari kulit kayu itu. Pak Verdana dan Ibu Georgia berlari mendekat, mata mereka terbelalak melihat kombinasi tulisan tangan Barnaby yang kacau dengan simbol "@" yang secara teknis bahkan bukan huruf.
+
+"Demi Kern! Itu dia!" seru Pak Verdana. "Pasangan Abadi! Perpaduan sempurna antara ekspresi manusiawi yang mentah dan simbolisme digital modern! Siapa sangka jawabannya adalah... kekacauan?"
+
+Para penduduk pulau berhenti berperang. Bahkan Helvetica Bold Condensed dari seberang selat tampak terkesima (meskipun sulit dibedakan karena wajahnya memang selalu tampak terkompresi). Mereka semua menatap kulit kayu itu dengan takjub, seolah baru saja menyaksikan mukjizat tipografi terbesar sepanjang sejarah.
+
+Barnaby Puddlewick, pria yang sebelumnya mengira *font pairing* adalah semacam ritual perjodohan untuk kutu buku, kini menjadi pahlawan tipografi yang tak disengaja. Nasibnya selanjutnya tidak jelas, tapi setidaknya ia sekarang tahu perbedaan antara *kerning* dan *kemangi*. Dan mungkin, hanya mungkin, ia akan mulai lebih menghargai font di dokumen Word-nya saat ia (semoga) kembali ke peradaban. Atau mungkin ia akan tetap menggunakan Calibri untuk segalanya, hanya untuk menguji kesabaran alam semesta.
+
+---
+**Illustration:** "A bewildered man in tattered office clothes (Barnaby) standing on a tropical beach where the sand forms neat lines of Times New Roman text. In front of him, an old man with a perfectly kerned white beard (Pak Verdana) is inspecting Barnaby's badly handwritten 'HELP' message on a large leaf with a giant magnifying glass, looking utterly horrified. In the background, palm trees have signs with elaborate font pairings like 'Trajan Pro + Garamond'. The overall style should be whimsical and slightly absurd, capturing the Douglas Adams vibe."

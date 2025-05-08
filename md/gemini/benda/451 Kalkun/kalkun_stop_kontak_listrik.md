@@ -1,0 +1,44 @@
+# Unggas Bertegangan Rendah
+
+## Seekor Burung Besar dan Obsesi Janggalnya
+
+Barnaby Gumbleton adalah pria yang menyukai ketenangan, secangkir teh hangat, dan katalog suku cadang elektronik obskur terbitan tahun 1978. Namun, alam semesta tampaknya memiliki rencana lain untuknya, rencana yang sering kali melibatkan tingkat absurditas yang biasanya hanya ditemukan dalam mimpi buruk yang disebabkan oleh terlalu banyak makan keju sebelum tidur. Obsesi terbaru alam semesta untuk mengganggu ketenangan Barnaby berwujud seekor kalkun. Bukan kalkun biasa yang Anda panggang untuk perayaan, melainkan seekor kalkun liar berukuran impresif dengan tatapan mata yang bisa membuat filsuf paling stoik pun merasa sedikit gelisah. Kalkun ini, yang oleh Barnaby secara pribadi (dan tanpa persetujuan si kalkun) dinamai Cornelius, telah mengembangkan ketertarikan yang tidak wajar pada stop kontak listrik di dinding luar apartemen Barnaby di lantai dasar.
+
+Setiap pagi, tepat pukul 07:13, Cornelius akan muncul, berjalan mondar-mandir dengan gaya angkuh seorang jenderal yang sedang menginspeksi barak, sebelum akhirnya berhenti tepat di depan stop kontak tersebut. Ia akan memiringkan kepalanya, menatap lekat-lekat dua lubang kecil itu seolah-olah sedang mencoba memecahkan teka-teki kosmik yang tersembunyi di dalamnya. Kadang-kadang, ia bahkan akan mendekatkan paruhnya, seolah ingin merasakan denyut misterius dari arus bolak-balik. "Sungguh aneh," gumam Barnaby pada dirinya sendiri sambil mengamati dari jendela, teh paginya mulai mendingin. "Mungkin dia pikir itu semacam dispenser biji-bijian futuristik." Di dalam apartemennya, stop kontak lain yang terletak persis di balik dinding yang sama kadang-kadang berkedip tak menentu, sebuah fakta kecil yang Barnaby catat dalam buku agendanya di bawah judul "Hal-hal Sepele yang Mungkin atau Mungkin Tidak Penting Nanti."
+
+## Eskalasi dan Teori Konspirasi Perkutut
+
+Ketertarikan Cornelius pada infrastruktur kelistrikan segera meningkat dari pengamatan pasif menjadi partisipasi aktif yang mengkhawatirkan. Ia mulai mencoba masuk ke gedung apartemen. Pertama, dengan sopan mengetuk pintu kaca lobi dengan paruhnya. Ketika itu gagal, ia beralih ke taktik yang lebih agresif, seperti mencoba menyelinap masuk ketika kurir pizza sedang kebingungan mencari alamat atau menabrakkan diri ke jendela Barnaby dengan semangat seorang salesman yang putus asa.
+
+"Ini pasti ulah komplotan perkutut itu!" seru Agnes Periwinkle, pemilik apartemen Barnaby yang eksentrik, suatu sore sambil menatap tajam ke arah Cornelius yang sedang mencoba menggali terowongan di bawah pot bunga azalea. Agnes memiliki keyakinan teguh bahwa semua masalah di dunia, mulai dari kenaikan harga perangko hingga pola cuaca yang tidak menentu, adalah hasil konspirasi rumit yang diatur oleh Asosiasi Pecinta Perkutut Lokal. "Mereka menggunakan frekuensi sonik untuk mengendalikan unggas lain! Mengganggu properti! Mungkin bahkan mencoba mencuri resep acar bit rahasia saya!"
+
+Barnaby mencoba berbagai metode pengusiran yang manusiawi. Ia memasang patung burung hantu plastik (Cornelius menggunakannya sebagai tempat bertengger), memutar rekaman suara elang (Cornelius tampak menikmatinya sebagai musik latar), dan bahkan menggantung kaus kaki tua bergaris-garis di dekat stop kontak luar (ini hanya membuat Cornelius tampak bingung selama beberapa menit sebelum melanjutkan tatapan intensnya). Semuanya sia-sia.
+
+Bencana tak terhindarkan terjadi pada suatu Selasa pagi yang mendung. Barnaby, dalam upaya panik mengejar kapasitor antik yang menggelinding liar di bawah sofa, secara tidak sengaja membiarkan pintu apartemennya terbuka sedikit lebih lama dari yang seharusnya. Dalam sekejap mata, Cornelius memanfaatkan kesempatan itu. Ia masuk dengan derap langkah berat, mengabaikan kapasitor yang hilang dan Barnaby yang ternganga, lalu langsung menuju stop kontak *dalam ruangan* yang sering berkedip itu.
+
+"Hei! Keluar kau, unggas penyusup!" teriak Barnaby, mencoba menggiring Cornelius dengan sapu. Adegan berikutnya adalah kekacauan balet yang melibatkan bulu beterbangan, perabotan yang hampir terguling, dan seekor kalkun yang dengan keras kepala menolak meninggalkan stop kontak pujaannya. Saat paruh Cornelius mendekat, stop kontak itu mengeluarkan percikan api kecil yang mengkhawatirkan.
+
+## Intervensi Birokrasi dan Misteri Peluit
+
+Agnes, setelah mendengar keributan itu, segera menelepon pihak yang berwenang. Bukan polisi atau pemadam kebakaran, tentu saja, melainkan entitas yang jauh lebih menakutkan: Departemen Urusan Fauna Urban dan Kepatuhan Kelistrikan (DUFUKK). Tak lama kemudian, seorang pria bernama Reginald Piffle tiba. Reginald adalah perwujudan birokrasi berjalan; setelan jasnya sedikit terlalu ketat, kacamatanya melorot di hidung, dan ia membawa map tebal berisi peraturan yang tampaknya mencakup segala kemungkinan interaksi antara hewan liar dan instalasi listrik di bawah 240 volt.
+
+"Hmm, ya," kata Reginald sambil mengamati Cornelius, yang sekarang berdiri diam di depan stop kontak seolah sedang bermeditasi. "Menurut Peraturan Sub-seksi 7B, Paragraf 12, Ayat kappa-zeta, unggas dari ordo Galliformes dilarang keras melakukan kontak fisik yang tidak sah dengan soket tipe CEE 7/3 tanpa formulir persetujuan rangkap tiga yang disahkan oleh..."
+
+Sementara Reginald sedang asyik membacakan pasal-pasal yang semakin tidak relevan, Cornelius, mungkin bosan atau mungkin didorong oleh kekuatan misterius, mematuk stop kontak itu sekali lagi. Kali ini, bukan hanya percikan api. Dengan bunyi 'klik' yang pelan, penutup plastik stop kontak itu terlepas dan jatuh ke lantai.
+
+Di lubang dinding yang terbuka, tergeletak bukan kabel yang terkelupas atau sambungan yang longgar, melainkan sebuah benda kecil berwarna kusam: sebuah peluit antik terbuat dari tulang, jenis yang mungkin digunakan oleh pemburu burung seratus tahun yang lalu.
+
+Keheningan canggung menyelimuti ruangan. Barnaby memungut peluit itu. Reginald Piffle tampak benar-benar kehilangan kata-kata, sebuah kondisi yang mungkin belum pernah terjadi sebelumnya dalam karirnya. Agnes langsung menyalak, "Aha! Sudah kubilang! Alat penyadap! Pasti ditaruh oleh mata-mata perkutut itu!"
+
+Namun, Barnaby tiba-tiba mengerti. Stop kontak itu tidak benar-benar rusak. Peluit itu, yang mungkin terjatuh ke dalam rongga dinding saat gedung dibangun bertahun-tahun lalu, entah bagaimana terposisikan sedemikian rupa sehingga getaran kecil dari arus listrik—kedipan sesekali itu—menghasilkan resonansi frekuensi sangat rendah, nyaris tak terdengar oleh manusia, tetapi rupanya sangat menarik bagi Cornelius. Mungkin itu meniru panggilan kawin kalkun tertentu, atau mungkin hanya suara yang secara naluriah membuatnya penasaran. Semua perilaku aneh itu bukan karena listrik, melainkan karena gema samar dari peluit yang hilang. Seluruh obsesi Cornelius, tatapan intens, upaya menerobos masuk—semuanya adalah tentang peluit itu.
+
+## Resolusi yang Agak Tidak Memuaskan
+
+Reginald Piffle, setelah berhasil menemukan kembali suaranya, hanya bisa bergumam tentang perlunya formulir baru untuk "objek asing tak terduga dalam instalasi listrik" sebelum buru-buru pamit, mapnya terselip canggung di bawah lengannya. Agnes terus mengoceh tentang perkutut, tetapi perhatiannya segera teralih pada noda teh di karpet.
+
+Anehnya, begitu Barnaby memegang peluit itu, Cornelius menjadi tenang seketika. Tatapan intensnya melunak menjadi ekspresi yang hampir bisa disebut ramah. Ia mengeluarkan suara 'glogok' pelan dan menggosokkan kepalanya ke kaki celana Barnaby.
+
+Melawan semua akal sehat dan kemungkinan besar melanggar beberapa peraturan DUFUKK lainnya, Barnaby memutuskan untuk membiarkan Cornelius tinggal sementara waktu. Stop kontak itu akhirnya diperbaiki dengan benar oleh tukang listrik yang hanya mengangkat bahu ketika mendengar cerita peluit itu. Barnaby, sementara itu, menemukan minat baru pada peluit burung antik, menambahkan katalog lain ke koleksi bahan bacaan anehnya. Cornelius menjadi teman serumah yang cukup sopan, asalkan peluit itu selalu berada dalam jarak pandangnya, sebuah pengingat yang tenang akan absurditas fundamental alam semesta dan ketertarikannya yang tak dapat dijelaskan pada stop kontak listrik.
+
+---
+**Illustration:** "A bewildered man in a slightly messy living room, an eccentric elderly woman pointing accusingly, and a stuffy bureaucrat in an ill-fitting suit stare in disbelief as a large turkey calmly pecks at a sparking electrical outlet on the wall, from which a small, ornate antique bone whistle is unexpectedly emerging. Mild chaos in the background, perhaps a tipped lamp. Whimsical, slightly cartoonish style."

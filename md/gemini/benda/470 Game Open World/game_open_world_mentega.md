@@ -1,0 +1,42 @@
+# Mentega Penentu Nasib Semesta Digital
+
+## Pengantar ke Dunia yang Lebih Licin dari Dugaan
+
+Budi Susetyo bukanlah tipe pahlawan. Faktanya, dia lebih sering dikira sebagai NPC pengantar tutorial yang lupa diprogram untuk pergi setelah tugasnya selesai. Namun, di dunia gemerlap dan kadang-kadang agak lengket dari "Avalonia: Realm of Infinite Pastures"—sebuah game *open world* yang begitu luas sehingga peta dunianya memerlukan peta dunianya sendiri—Budi sedang dalam misi. Bukan misi menyelamatkan putri atau mengalahkan naga terkutuk (dia sudah mencoba, tapi naganya ternyata memiliki alergi parah terhadap baja berkualitas rendah dan Budi merasa tidak enak hati), melainkan sesuatu yang jauh lebih... kuning.
+
+Semua dimulai ketika Budi, setelah bosan mengumpulkan 10 kulit serigala gurun (yang entah bagaimana selalu tampak lebih tertarik pada celana barunya daripada pertarungan epik), menemukan sebuah perkamen kumal di bawah tumpukan keju basi di sebuah kedai yang meragukan. Perkamen itu, ditulis dengan tinta yang mencurigakan beraroma seperti roti panggang yang agak gosong, menjanjikan kejayaan abadi bagi siapa saja yang berhasil menciptakan "Mentega Kehalusan Tertinggi". Deskripsinya penuh dengan kata-kata seperti "takdir", "kekuatan kosmik", dan "tekstur sempurna untuk olesan", yang membuat Budi curiga bahwa penulisnya mungkin sedikit lapar saat membuatnya.
+
+Pemberi misi, seorang Kakek Tua bernama Barnaby Buttercup (nama yang terdengar seperti karakter dari buku cerita anak-anak yang salah cetak), duduk di sudut kedai, dengan antusias menjelaskan betapa pentingnya mentega ini bagi keseimbangan alam semesta Avalonia. "Tanpa kehalusannya yang legendaris," Kakek Barnaby berbisik, matanya berkilat-kilat seperti tombol *joystick* yang terlalu sering ditekan, "Roti panggang di seluruh dunia akan selamanya kasar! Sarapan akan menjadi mimpi buruk! Keseimbangan antara selai dan olesan akan runtuh!" Budi, yang sarapannya pagi itu hanya berupa sereal basi, merasa terpanggil oleh urgensi yang aneh ini. Mungkin juga karena Kakek Barnaby menjanjikan imbalan berupa "sepatu bot anti-selip legendaris", sesuatu yang sangat Budi butuhkan mengingat kecenderungannya untuk terpeleset di genangan air virtual.
+
+## Ekspedisi Susu, Garam, dan Sendok Sup
+
+Misi pertama: mendapatkan "Susu Beku dari Wyvern Puncak Es". Wyvern ini, menurut legenda (dan catatan kaki kecil di perkamen), hanya bisa diperah saat bulan purnama kedua di musim semi yang ganjil, dan hanya jika Anda menyanyikan lagu nina bobo dalam nada F minor terbalik. Budi, yang kemampuan menyanyinya lebih mirip kucing terjepit pintu, memutuskan pendekatan yang lebih pragmatis: menyelinap.
+
+Setelah pendakian yang melibatkan lebih banyak terpeleset daripada yang ingin dia akui (sepatu bot anti-selip itu tampak semakin menarik), Budi menemukan sarang Wyvern. Makhluk agung itu sedang tidur nyenyak, mendengkur dengan suara yang mirip mesin pemotong rumput rusak. Dengan hati-hati, Budi mendekat membawa ember virtualnya. Masalahnya, Wyvern itu ternyata bukan hanya tidur, tapi juga sedang mengalami mimpi buruk tentang dikejar oleh segerombolan sapi perah raksasa. Dalam tidurnya, ia menendang ember Budi hingga terbang melintasi lembah, mendarat tepat di atas kepala seorang goblin pedagang keliling yang sedang mencoba menjual asuransi jiwa. Beruntung bagi Budi, tendangan itu juga secara tidak sengaja menumpahkan sedikit susu ke dalam botol kecil yang dibawanya untuk keadaan darurat (seperti dehidrasi akibat terlalu banyak membaca deskripsi item). Susu itu segera membeku karena suhu sekitar. Misi (secara teknis) berhasil.
+
+Selanjutnya, "Garam Murni dari Gua Kristal Berbisik". Gua ini terkenal karena kristalnya yang tidak hanya bersinar indah, tetapi juga secara konstan menyanyikan lagu-lagu hits dari dekade yang sudah lama dilupakan oleh semua orang kecuali para programmer game ini. Saat Budi masuk, gua itu sedang "memutar" lagu disko tahun 70-an dengan volume memekakkan telinga. Mengambil garam ternyata lebih sulit dari yang dibayangkan, karena setiap kali Budi mencoba memahat sebongkah kristal garam, kristal di sebelahnya akan berteriak, "Jangan sentuh dia! Dia sedang solo bass!" Setelah negosiasi alot yang melibatkan janji untuk tidak pernah meminta lagu *request*, Budi berhasil mendapatkan sejumput garam yang cukup.
+
+Bahan terakhir adalah "Pengaduk Abadi". Legenda mengatakan itu adalah artefak kuat yang digunakan oleh koki pertama Avalonia untuk mengaduk sup primordial. Setelah mengikuti peta yang digambar di serbet (yang keakuratannya sangat diragukan), Budi sampai di sebuah pondok kecil milik seorang Nenek bernama Mildrid, yang tampaknya lebih tertarik merajut pelindung teko daripada menjaga artefak kuno. "Pengaduk Abadi?" tanya Nenek Mildrid, mengangkat alis. "Oh, maksudmu sendok sup kesayanganku? Itu hilang minggu lalu. Mungkin jatuh di belakang sofa." Setelah pencarian yang melibatkan banyak debu virtual dan satu laba-laba seukuran kepalan tangan (yang untungnya hanya *glitch* tekstur), Budi menemukan pengaduk itu. Itu memang hanya sendok sup biasa, sedikit penyok, dengan ukiran samar bertuliskan "Souvenir dari Pantai Avalonia". Mungkin legenda itu sedikit melebih-lebihkan.
+
+## Klimaks Mentega dan Wahyu yang Tidak Terlalu Mengejutkan
+
+Kembali ke kedai, Kakek Barnaby sudah menunggu dengan tidak sabar, mengetuk-ngetukkan jari di atas meja yang lengket. Budi menyerahkan bahan-bahannya. Proses pembuatan mentega, menurut instruksi Kakek Barnaby yang sekarang terdengar lebih seperti resep kue yang gagal, melibatkan pengadukan searah jarum jam selama tujuh menit, lalu berlawanan arah jarum jam selama tiga setengah menit, sambil melompat dengan satu kaki dan bersenandung lagu tema game. Hasilnya adalah sebongkah mentega berwarna kuning pucat yang bersinar redup dengan cahaya yang tidak menyenangkan.
+
+"Inilah dia!" seru Kakek Barnaby. "Mentega Kehalusan Tertinggi! Sekarang, cepat, oleskan pada roti panggang kosmik sebelum..."
+
+Sebelum apa, Budi tidak pernah tahu. Tiba-tiba, seorang pemain lain dengan *armor* berkilauan (yang jelas menghabiskan terlalu banyak uang sungguhan) mendobrak pintu kedai. "Berikan mentega itu!" teriaknya. "Artefak legendaris itu akan menjadi milikku!"
+
+Terjadilah pertarungan yang paling antiklimaks dalam sejarah Avalonia. Budi, dalam kepanikannya, melemparkan mentega itu. Mentega itu mengenai helm si pemain ber-*armor*, tidak menyebabkan kerusakan, tapi membuatnya terpeleset dengan gaya komikal di lantai kedai yang memang sudah licin.
+
+Saat itulah sebuah notifikasi muncul di layar Budi: "*Update Patch 7.14.b: Memperbaiki bug di mana NPC Barnaby Buttercup secara acak memberikan quest 'Mentega Kehalusan Tertinggi'. Item 'Mentega Kehalusan Tertinggi' kini diklasifikasikan sebagai 'Junk Item'. Maaf atas ketidaknyamanan ini. Sebagai kompensasi, nikmati diskon 5% untuk pembelian topi kosmetik minggu ini.*"
+
+Kakek Barnaby tiba-tiba berhenti berbicara tentang roti panggang dan mulai mengulang dialog standar NPC kedai, "Selamat datang di Penginapan Ember Bocor! Ada yang bisa saya bantu?" Pemain ber-*armor* bangkit, membersihkan helmnya, menatap mentega di lantai dengan jijik, lalu berjalan keluar tanpa sepatah kata pun, mungkin untuk mengeluh di forum game.
+
+## Warisan Licin Seorang Pahlawan yang Ragu-ragu
+
+Budi menatap mentega di lantai. Semua usahanya, pendakian gunung, gua disko, negosiasi dengan nenek-nenek, semuanya untuk sebongkah sampah virtual. Dia menghela napas. Tapi kemudian, sebuah ide muncul. Dia mengambil mentega itu. Meskipun tidak memiliki statistik atau kekuatan khusus, mentega itu *sangat* licin.
+
+Malam itu, para pemain di kota utama Avalonia dikejutkan oleh serangkaian insiden terpeleset misterius di tangga balai kota, di depan bank, dan terutama di pintu masuk toko *armor* mahal. Tidak ada yang melihat pelakunya, hanya jejak samar berwarna kuning pucat di lantai. Budi, dari atas atap, tersenyum tipis sambil memegang sisa menteganya. Sepatu bot anti-selip legendaris mungkin tidak pernah dia dapatkan, tapi gelar baru sebagai "The Phantom Butterer of Avalonia" terasa cukup memuaskan. Setidaknya, itu lebih menarik daripada mengumpulkan kulit serigala.
+
+---
+**Illustration:** "A slightly confused looking medieval fantasy character (Budi) standing triumphantly with one foot on a comically small, glowing stick of butter, while behind him a heavily armored knight is slipping dramatically on a buttery patch on the floor of a rustic tavern. An old NPC in the corner stares blankly ahead, holding a piece of toast."

@@ -1,0 +1,46 @@
+# Kiamat Kecil Akibat Kurir Kacau
+
+## Ritual Penyambutan Sendok yang Tertunda
+
+Bambang Suprapto bukanlah tipe orang yang menyukai kejutan. Kejutan, dalam pandangan dunianya yang terstruktur rapi bagaikan katalog perpustakaan yang dikelola oleh robot dengan gangguan obsesif-kompulsif, adalah bentuk anarki terselubung. Hari ini seharusnya menjadi hari yang sempurna, sebuah simfoni ketepatan waktu yang klimaksnya adalah kedatangan satu set replika sendok teh era Ratu Victoria, yang dilapisi emas—atau lebih tepatnya, *sesuatu* yang dijanjikan penjualnya di forum daring "Kolektor Barang Antik (yang Mungkin Asli)" sebagai 'memiliki aura keemasan yang meyakinkan'. Bambang telah menyusun jadwal kedatangannya hingga ke hitungan menit, lengkap dengan rencana kontingensi jika kurir terlambat lima menit (minum teh chamomile) atau sepuluh menit (berjalan mondar-mandir di ruang tamu sambil menggumamkan daftar ibu kota negara bagian Amerika Serikat secara alfabetis).
+
+Untuk merayakan momen sakral ini, ia bahkan telah memesan pizza—pepperoni ganda dengan ekstra keju dan minus zaitun, karena zaitun mengingatkannya pada ketidakpastian—dijadwalkan tiba tepat pukul 14:05, lima menit setelah estimasi kedatangan sendok pukul 14:00. Semuanya terkendali. Alam semesta berada dalam genggamannya yang berkeringat dingin karena antisipasi.
+
+Namun, alam semesta, seperti yang sering terjadi, memiliki selera humor yang buruk dan waktu yang lebih buruk lagi. Tepat ketika jarum jam dindingnya yang disinkronkan dengan jam atom internasional (melalui aplikasi pihak ketiga yang meragukan) menunjukkan pukul 13:48, ponselnya berdering dengan nada notifikasi yang ia khususkan untuk pembaruan pengiriman: suara klakson kapal feri tenggelam. Pesannya singkat, padat, dan memicu kepanikan level defibrilator: "PAKET ANDA TIBA LEBIH AWAL! ESTIMASI: SEKARANG!".
+
+Bersamaan dengan itu, aplikasi pelacak pizza "Kilat Delivery" (yang terkenal lebih sering menunjukkan pengantar pizza tersesat di Segitiga Bermuda daripada di alamat pelanggan) mengirim notifikasi berbeda: gambar peta dengan ikon motor kecil berkedip-kedip tepat di depan gerbang kompleks perumahan Griyaloka Asri Sentosa Sejahtera III. Nama pengemudi tertera: Joko "Kilat" Purnomo. Masalahnya, menurut jadwal Bambang yang sakral, Joko seharusnya baru mendekati kompleks tiga puluh dua menit lagi. Dunia Bambang, yang tadinya setenang permukaan danau beku, kini bergolak seperti lautan di tengah badai tropis kategori lima.
+
+## Serbuan Kekacauan di Teras Depan
+
+"Pak Bambang! Ada paket, ya?" Suara melengking itu milik Bu Retno, tetangga sebelah yang memiliki kemampuan mengendus gosip dan barang baru dari jarak tiga blok, bahkan melalui tembok kedap suara. Ia muncul di pagar pembatas seperti jamur di musim hujan, matanya bersinar penuh rasa ingin tahu yang tak tertahankan.
+
+"Sedang sibuk, Bu Retno," jawab Bambang, mencoba terdengar tenang padahal jantungnya sedang melakukan tarian poco-poco liar di rongga dadanya. Ia terjebak dalam dilema eksistensial: haruskah ia menunggu di pintu depan untuk kurir paket sendok emas (sepuhan) yang bisa muncul kapan saja, atau mencegat Joko si pengantar pizza yang entah bagaimana berhasil memecahkan hukum ruang dan waktu untuk tiba lebih awal?
+
+Sebelum Bambang bisa memutuskan strategi terbaik (yang kemungkinan melibatkan bersembunyi di bawah meja makan), sebuah van putih butut berhenti mendadak di depan rumahnya, nyaris menyerempet pot bunga bugenvil kesayangan istrinya. Seorang pria kurus berkacamata tebal melompat keluar, membawa sebuah kotak kardus berwarna cokelat kusam. "Pak Bambang Suprapto?" tanyanya dengan napas tersengal. "Maaf, Pak, alamatnya sempat tertukar dengan pelanggan di blok sebelah yang pesan pupuk kandang fermentasi. Untung saya sadar pas lihat nama di paketnya beda tipis..."
+
+Belum sempat Bambang memproses informasi tentang pupuk kandang, deru motor dua tak yang bunyinya seperti sekawanan lebah marah mendekat, lalu mati mendadak tepat di samping van. Joko "Kilat" Purnomo, dengan helm yang sedikit miring dan ekspresi pasrah, turun dari motornya. "Wah, mogok lagi," keluhnya sambil menepuk-nepuk tangki bensin, seolah itu bisa membujuk mesinnya untuk hidup kembali. "Aplikasi sialan ini bilang Bapak minta dikirim secepat kilat menyambar pohon kelapa."
+
+Situasi kini menyerupai adegan pembuka sebuah komedi situasi yang ditulis oleh penulis naskah yang sedang mabuk berat. Bambang berdiri terpaku, diapit oleh kurir paket (yang ternyata penjualnya langsung) yang berbau sedikit seperti... pupuk, dan pengantar pizza yang motornya kini mengeluarkan asap tipis beraroma oli samping. Di pagar, Bu Retno menonton dengan minat seorang ahli biologi mengamati spesies baru yang aneh.
+
+"Ini sendoknya, Pak," kata si penjual, menyodorkan kotak.
+"Ini pizzanya, Pak," kata Joko, menyodorkan kotak pizza yang agak penyok di salah satu sudutnya, sambil tangannya yang lain sibuk mengotak-atik karburator motornya. "Lima puluh ribu pas."
+"Saya bisa bantu pegang paketnya kalau Bapak repot," tawar Bu Retno, melangkah lebih dekat dengan kelincahan yang mengejutkan untuk usianya.
+
+Dalam kepanikan multi-tasking, Bambang mencoba meraih kotak sendok dengan satu tangan, merogoh dompet untuk membayar pizza dengan tangan lain, sambil secara refleks menghalangi Bu Retno mendekati paket berharganya. Entah bagaimana, dalam pusaran kekacauan itu—mungkin karena si penjual sedikit terhuyung saat menjelaskan lagi soal pupuk kandang, atau mungkin karena Joko menjatuhkan kunci pas dari tas perkakasnya yang terbuka di jok motor—terjadi pertukaran yang fatal. Bambang, yakin telah mengamankan harta karunnya, buru-buru membayar Joko, mengucapkan terima kasih yang kacau balau kepada si penjual, mengabaikan Bu Retno, dan bergegas masuk ke dalam rumah, memeluk erat sebuah kotak yang terasa... sedikit lebih berat dari yang ia bayangkan.
+
+## Epifani Kunci Inggris dan Aplikasi Sesat
+
+Di dalam kesunyian relatif ruang tamunya, dengan jantung masih berdebar kencang, Bambang meletakkan kotak itu di atas meja kopi. Tangannya gemetar saat membuka lakbannya. Ini dia saatnya. Momen puncak dari perencanaan berminggu-minggu. Ia akan memegang replika sendok emas (sepuhan) Ratu Victoria, sebuah simbol... yah, ia tidak yakin simbol apa, tapi yang jelas sangat penting.
+
+Kotak terbuka. Isinya bukanlah sendok berkilauan yang dibayangkannya. Bukan beludru pelindung. Bukan sertifikat keaslian (palsu). Melainkan sebuah kunci inggris ukuran besar, berminyak, dengan sedikit serpihan karat di ujungnya.
+
+Dunia Bambang runtuh untuk kedua kalinya hari itu. Ia berlari kembali ke pintu depan, berharap ini semua hanya mimpi buruk akibat terlalu banyak membaca forum barang antik. Tapi tidak. Van putih sudah lenyap. Motor Joko, secara ajaib, juga sudah tidak ada. Yang tersisa hanyalah Bu Retno, berdiri di sana dengan senyum penuh kemenangan seorang peramal yang prediksinya baru saja terbukti benar. "Sudah saya duga," katanya lembut. "Barang online itu tidak bisa dipercaya, Pak. Lebih baik pinjam punya tetangga."
+
+Bambang mencoba menghubungi layanan pelanggan "Kilat Delivery". Setelah sepuluh menit mendengarkan versi instrumental keroncong dari lagu tema sinetron populer, ia menyerah. Iseng, ia membuka aplikasi pelacak Joko lagi. Ikon motor kecil itu kini berada di sebuah lokasi antah berantah yang ditandai sebagai "Tambal Ban Pak Kumis". Statusnya diperbarui: "Pengantaran Selesai. Menikmati kemewahan artefak tak terduga bersama secangkir kopi." Bambang tahu itu pasti error aplikasi lagi, tapi sebagian kecil dari dirinya membayangkan Joko sedang mengaduk kopi tubruknya dengan sendok emas (sepuhan) Ratu Victoria.
+
+Dengan langkah gontai, Bambang kembali ke teras, membawa serta kunci inggris berminyak itu. Ia duduk di kursi rotan, memandangi alat itu seolah sedang merenungkan makna kehidupan. Bu Retno, merasakan kesempatan, segera muncul dengan secangkir teh ("Biar tenang, Pak") dan rentetan nasihat tentang bahaya konsumerisme impulsif.
+
+Anehnya, Bambang mulai merasa sedikit lebih baik. Kekacauan jadwal mendadak, emas sepuhan yang hilang, pizza yang mungkin dingin, dan kunci inggris yang entah bagaimana berakhir di tangannya—semua terasa begitu absurd hingga hampir lucu. Obsesinya pada keteraturan dan keaslian telah membutakannya dari komedi kehidupan yang sedang berlangsung di depan matanya. Mungkin, pikirnya sambil menimbang-nimbang kunci inggris itu, ini bisa menjadi awal dari koleksi baru. Koleksi alat perkakas acak yang ditinggalkan oleh pengantar pizza yang jadwalnya kacau. Siapa tahu, seratus tahun lagi, kunci inggris berminyak ini bisa dianggap sebagai artefak *vintage* yang berharga. Setidaknya, itu cerita yang lebih menarik daripada sendok emas sepuhan.
+
+---
+**Illustration:** "A panicked middle-aged man in a tidy living room, staring in horror at a large, oily wrench inside an open cardboard box meant for antique cutlery, while outside the window, a pizza delivery guy on a sputtering scooter speeds away, accidentally carrying a velvet-lined box, and a nosy neighbour watches with amusement over the fence."

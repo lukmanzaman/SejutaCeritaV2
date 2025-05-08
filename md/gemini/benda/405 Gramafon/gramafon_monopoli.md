@@ -1,0 +1,48 @@
+# Properti Nada Sumbang
+
+## Warisan yang Agak Berdebu dan Jelas Tidak Diharapkan
+
+Barnaby Botton bukanlah tipe orang yang mengharapkan warisan. Pekerjaannya—mengklasifikasikan tingkat kelengkungan berbagai jenis penjepit kertas untuk sebuah perusahaan yang tampaknya percaya bahwa ini adalah kunci menuju dominasi pasar global—tidak menyisakan banyak ruang untuk optimisme liar. Jadi, ketika sepucuk surat berbingkai tebal, ditulis dengan tinta yang warnanya mengingatkan pada memar yang sudah berumur seminggu, tiba mengabarkan bahwa Bibi Buyutnya Mildred Featherstonehaugh (yang ia samar-samar ingat sebagai wanita yang bersikeras bahwa teh terbaik diseduh menggunakan air hujan yang dikumpulkan secara eksklusif pada hari Selasa ketiga setiap bulan ganjil) telah mewariskan kepadanya "seluruh isi loteng dan tanggung jawab moral yang menyertainya," Barnaby hanya menganggapnya sebagai alasan lain mengapa alam semesta tampaknya memiliki selera humor yang agak aneh.
+
+Pengacara yang mengurus wasiat, seorang pria bernama Pak Sengketa yang senyumnya tampak memerlukan usaha otot yang signifikan dan jarang dilakukan, menjelaskan situasinya dengan nada datar yang menyarankan bahwa dia telah melihat hal-hal yang jauh lebih aneh, mungkin melibatkan wasiat yang ditulis di atas roti panggang atau ahli waris berupa seekor alpaka pemarah. "Intinya, Tuan Botton," kata Pak Sengketa, menyesuaikan dasinya yang bermotif pola yang secara geometris mustahil, "Anda sekarang adalah pemilik bangga dari koleksi debu yang mengesankan, beberapa perabot yang secara mode telah kedaluwarsa tiga kali, dan dua item spesifik yang disebutkan secara eksplisit: sebuah gramafon 'His Master's Voice' Model 1928 dan satu set permainan papan 'Monopoli' edisi sebelum perang, yang tampaknya Bibi Buyut Anda anggap memiliki 'potensi yang belum tergali'."
+
+## Instruksi Aneh dan Permainan Papan yang Mencurigakan
+
+Loteng Bibi Mildred ternyata lebih mirip museum sejarah alternatif daripada ruang penyimpanan. Di antara tumpukan topi berbulu yang meragukan dan alat pembuat acar yang tampak mengancam, Barnaby menemukan kedua warisan yang disebutkan. Gramafon itu besar, terbuat dari kayu gelap yang dipoles, dengan corong kuningan raksasa yang tampak siap menelan seekor kucing kecil. Di sebelahnya, tergeletak kotak Monopoli yang sudah usang, papannya sedikit melengkung karena kelembaban dan usia.
+
+Terselip di dalam kotak Monopoli, di bawah tumpukan uang mainan yang baunya seperti harapan yang terlupakan, ada selembar catatan tulisan tangan Bibi Mildred. Isinya, seperti biasa, agak membingungkan:
+
+*Kepada Barnaby tersayang (atau siapa pun yang cukup sial membaca ini),*
+*Gramafon ini bukan sekadar pemutar musik. Dan Monopoli ini bukan sekadar penyebab pertengkaran keluarga. Mainkan piringan hitam bertanda 'Simfoni No. 4 dalam G Minor untuk Thermos dan Orkestra Angklung' (ada di dalam laci rahasia gramafon, coba ketuk panel kiri tiga kali sambil bersenandung lagu kebangsaan mundur) HANYA saat bermain Monopoli. Jangan tanya kenapa. Lakukan saja. Dan demi Tuhan, jangan pernah mendarat di 'Pajak Istimewa' saat piringan hitam mencapai crescendo biola solo. Hasilnya... tidak menyenangkan.*
+*Salam hangat (dan sedikit peringatan),*
+*Bibi Mildred.*
+*P.S. Token topi tinggi itu pembawa sial. Gunakan setrika.*
+
+Barnaby, yang rasa ingin tahunya kini terusik melebihi rasa takutnya terhadap tungau debu, mengikuti instruksi tersebut. Laci rahasia terbuka dengan bunyi *klik* yang memuaskan, mengungkapkan piringan hitam aneh yang dimaksud. Judulnya memang sekonyol yang tertulis. Dengan sedikit ragu, dia meletakkan piringan hitam di gramafon, memutarnya, dan mulai menyiapkan permainan Monopoli, memilih token setrika seperti yang diinstruksikan.
+
+## Realitas yang Sedikit Bengkok Akibat Properti Khayalan
+
+Awalnya, tidak ada yang aneh terjadi. Musik yang keluar dari gramafon itu... yah, unik. Itu adalah campuran disonan antara suara gemericik cairan panas, dentingan angklung yang tampaknya dimainkan oleh seseorang yang sangat membenci instrumen tersebut, dan sesekali suara *plonk* yang tidak dapat dijelaskan. Barnaby mulai bermain sendirian, melempar dadu, menggerakkan setrika di sekitar papan.
+
+Keanehan dimulai ketika token setrikanya mendarat di "Kesempatan". Dia mengambil kartu teratas: "Bank membayar Anda dividen sebesar Rp 50.000". Tepat pada saat itu, ponselnya berdering. Itu adalah pesan dari banknya, memberitahukan adanya kredit tak terduga sebesar—Anda bisa menebaknya—Rp 50.000, dengan keterangan "Koreksi Bunga Algoritma Nostalgia". Barnaby mengerjap. Kebetulan, pikirnya. Kebetulan yang sangat spesifik dan tepat waktu.
+
+Dia melanjutkan permainan. Mendarat di properti "Jalan Merdeka". Dia memutuskan untuk membelinya. Saat dia menyerahkan uang mainan ke bank (yang dalam hal ini adalah tumpukan imajiner di sebelahnya), dia mendengar keributan di luar jendela apartemennya. Tetangganya, Pak Hardiman, seorang pria yang kebanggaan terbesarnya adalah petunia ungu miliknya yang memenangkan penghargaan, sedang berteriak panik. Seluruh petak petunianya yang berharga tiba-tiba layu, seolah-olah diserang oleh jamur paling agresif dan efisien di dunia. Keesokan harinya, Pak Hardiman, putus asa karena kehilangan keindahan botaninya, menjual apartemennya dengan harga murah—kepada perusahaan pengembang yang kebetulan sedang mencari properti di blok itu. Jalan Merdeka, secara kiasan, kini "tersedia".
+
+Pola itu berlanjut. Mendarat di "Dana Umum" ("Kesalahan Bank Menguntungkan Anda - Terima Rp 200.000") bertepatan dengan pengembalian pajak yang anehnya besar. Membangun rumah di "Taman Menteng" entah bagaimana menyebabkan pohon beringin besar di taman kota terdekat tumbang secara misterius, membuka pemandangan yang sebelumnya terhalang dan—menurut agen real estat lokal—secara signifikan meningkatkan nilai properti di area tersebut.
+
+Barnaby mulai merasa sedikit gugup, tetapi juga sangat tertarik. Dia dengan hati-hati menghindari "Pajak Istimewa" seperti yang diperintahkan Bibi Mildred, terutama saat bagian biola solo yang melengking (yang terdengar seperti kucing terjepit pintu) dimainkan. Dia juga sangat berhati-hati saat mendarat di "Penjara". Dia tidak ingin mencari tahu apa korelasinya di dunia nyata. Mungkin panggilan juri yang tak terhindarkan, atau mungkin terkunci di kamar mandi selama akhir pekan.
+
+## Konsekuensi Tak Terduga dari Kepemilikan Abstrak
+
+Masalahnya adalah, Monopoli adalah permainan tentang... yah, monopoli. Dan saat Barnaby, didorong oleh campuran antara kebosanan dan kekaguman yang mengerikan pada kekuatan barunya, mulai mengakumulasi properti di papan permainan, efeknya di dunia nyata mulai menjadi sedikit... berlebihan.
+
+Membangun hotel di kompleks properti oranye ("Stasiun Gambir", "Terminal Blok M", "Bandara Kemayoran") secara misterius menyebabkan pemogokan serentak di ketiga pusat transportasi utama kota itu, menciptakan kekacauan logistik yang membuat berita nasional. Mendapatkan keempat stasiun kereta api tampaknya membuat semua jadwal kereta api di negara itu berjalan mundur selama 24 jam, menyebabkan kebingungan massal dan lonjakan penjualan kalender.
+
+Puncaknya terjadi ketika Barnaby, dalam momen keserakahan sesaat, memutuskan untuk membangun hotel di "Jalan Thamrin" dan "Jalan Sudirman", dua properti termahal di papan. Musik dari gramafon mencapai nada yang sangat sumbang dan menggelegar. Di luar, langit tiba-tiba dipenuhi oleh ribuan, mungkin jutaan, brosur properti yang mengiklankan "Peluang Investasi Tak Terkalahkan di Segitiga Emas!". Brosur-brosur itu menghujani kota, menyumbat selokan, membutakan pengendara sepeda motor, dan menyebabkan setidaknya tiga pernikahan dibatalkan karena mempelai pria tertimpa tumpukan kertas mengkilap tepat saat mengucapkan janji suci.
+
+Pak Sengketa menelepon keesokan paginya. Nadanya lebih kering dari gurun Atacama. "Tuan Botton," katanya tanpa basa-basi. "Ada beberapa... anomali properti yang agak tidak biasa terjadi di seluruh kota. Dan nama Anda, anehnya, muncul dalam beberapa dokumen perencanaan kota yang sangat membingungkan yang tampaknya ditulis dalam semalam oleh komite yang terdiri dari tupai hiperaktif. Apakah Anda mungkin tahu sesuatu tentang ini?"
+
+Barnaby menatap papan Monopoli, token setrika kecilnya yang kini tampak begitu signifikan, lalu ke gramafon yang sunyi. Dia memikirkan Bibi Mildred dan peringatannya yang samar. Dia menyadari bahwa warisan ini bukanlah tentang kekayaan atau kekuasaan. Itu mungkin semacam lelucon kosmik yang rumit, atau mungkin cara Bibi Mildred untuk memastikan dunia tidak pernah terlalu membosankan. Atau mungkin, hanya mungkin, itu adalah sistem yang sangat rumit untuk memastikan seseorang akhirnya membereskan lotengnya. Apapun itu, Barnaby memutuskan sudah waktunya untuk berhenti bermain dan mungkin mencoba hobi yang tidak terlalu berisiko menyebabkan keruntuhan infrastruktur skala kota. Mungkin merajut. Ya, merajut terdengar aman.
+
+---
+**Illustration:** "A bewildered man in a slightly-too-small sweater stares wide-eyed at a vintage Monopoly board where the little metal iron token sits triumphantly on 'Mayfair'. Outside his window, a neighbor's prize-winning petunia patch is dramatically wilting under a tiny, localized raincloud, while a brass gramophone horn in the corner of the room seems to smirk slightly. Money, both real and Monopoly bills, flutters gently around the room as if caught in an invisible breeze. The overall style is slightly cartoonish and absurd."

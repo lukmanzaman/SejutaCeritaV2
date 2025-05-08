@@ -1,0 +1,60 @@
+# Vas Antik Versus Cat Kuku Merah Jambu
+
+## Hari yang Seharusnya Sempurna di Kuil Kecantikan
+
+Semua berawal pada hari Selasa yang cerah dan menjanjikan di Salon "Aurum Mirabile", sebuah institusi yang saya, Barnaby Sutjipto, bangun dengan keringat, air mata, dan pinjaman bank berbunga mencekik. Aurum Mirabile bukan sekadar salon; ini adalah kuil peremajaan, sebuah oasis di tengah gurun beton perkotaan, tempat para dewi (dan beberapa dewa yang sadar penampilan) datang untuk memoles kembali kemilau fana mereka. Dan hari itu, salah satu dewi paling berkilau, Nyonya Aglaia Prawirohardjo, penjaga warisan tekstil Nusantara dan pemilik koleksi perhiasan yang bisa mendanai negara kecil, dijadwalkan untuk sesi *manicure-pedicure* mingguan.
+
+Nyonya Aglaia tidak pernah datang sendirian. Selain pengawal berbadan tegap yang selalu tampak curiga pada gunting kuku, beliau selalu membawa serta "Si Manis", sebuah vas keramik peninggalan Dinasti Song yang, menurut gosip antar kapster, diasuransikan seharga pulau pribadi di Karibia. Vas itu selalu diletakkan di meja kecil mahoni di samping kursi pedikur Nyonya Aglaia, konon untuk "memberikan energi positif pada kutikula". Saya pribadi berpikir itu lebih mirip pamer kekayaan yang agak berlebihan, tapi siapa saya berani mengkritik pelanggan yang tagihannya bisa membayar gaji seluruh staf selama sebulan? Keberadaan vas itu di salon saya adalah semacam validasi status, seperti memiliki unicorn yang diparkir di garasi.
+
+## Sebuah Dentuman yang Memecah Keheningan (dan Keramik)
+
+Semuanya berjalan lancar. Aroma minyak lavender bercampur dengan desas-desus terbaru dari kalangan sosialita. Jeng Kelinci, kapster andalan saya (nama aslinya Ruminten, tapi "Jeng Kelinci" terdengar lebih *chic* dan meningkatkan tarif sebesar 15%), sedang telaten mengoleskan lapisan keempat cat kuku berwarna "Merah Jambu Kejut Listrik" pada kuku jempol kaki Nyonya Aglaia. Pengawal Nyonya Aglaia, seonggok otot bernama Guntur, sedang khusyuk membaca majalah gosip (halaman olahraga, tentu saja, bagian tentang skandal doping terbaru). Saya sendiri sedang mengawasi dari sudut ruangan, memastikan setiap detail sempurna, sambil diam-diam mempraktikkan senyum ramah namun berwibawa yang saya latih di depan cermin tadi pagi (senyum nomor 3B: "Saya Mengerti Kebutuhan Anda Akan Kemewahan").
+
+Lalu, terjadilah. Bukan ledakan dahsyat, bukan gempa bumi lokal, tapi sebuah suara *'PRAKKK-kling-ting-ting'* yang singkat namun memekakkan telinga dalam keheningan salon yang biasanya hanya dipecah oleh suara *hair dryer* atau keluhan tentang suami yang lupa ulang tahun pernikahan. Suara itu diikuti oleh keheningan yang jauh lebih memekakkan, jenis keheningan yang membuat Anda bisa mendengar debu beterbangan atau detak jantung kolektif yang meningkat drastis. Semua mata tertuju pada sumber suara: meja kecil mahoni di samping Nyonya Aglaia. Atau lebih tepatnya, pada tumpukan pecahan keramik berwarna biru pucat yang kini teronggok menyedihkan di atas karpet Persia (imitasi kualitas super, tapi tetap saja mahal dan cicilannya belum lunas). Si Manis telah... berpulang. Atau, lebih tepatnya, mengalami dekonstruksi spontan.
+
+Nyonya Aglaia mengangkat sebelah alisnya, sebuah gerakan minimalis yang dalam kode etik kalangan atas bisa berarti apa saja mulai dari "Teh saya kurang panas" hingga "Saya akan membeli gedung ini dan mengubahnya jadi kandang chihuahua". "Oh, sayang," ujarnya datar, matanya masih terpaku pada kuku kakinya yang baru separuh dicat dengan warna yang kini tampak ironis. "Sepertinya Si Manis sedikit lelah berdiri. Mungkin dia butuh liburan."
+
+## Investigasi Internal Gaya Barnaby Sutjipto
+
+Panik adalah kata yang terlalu sederhana untuk menggambarkan kondisi saya saat itu. Ini seperti menemukan kecoa di dalam *soufflé* saat jamuan makan malam kenegaraan. Ini bukan sekadar vas pecah; ini adalah potensi kehancuran reputasi Aurum Mirabile, tuntutan ganti rugi bernilai miliaran, dan kemungkinan saya harus menjual ginjal di pasar gelap (yang mana, menurut Jeng Kelinci yang selalu *up-to-date* dengan berita aneh, sedang lesu karena maraknya donor sukarela). Dunia saya serasa berputar, dan bukan karena efek aromaterapi.
+
+"Tenang, Nyonya Aglaia, tenang!" seru saya, mencoba terdengar seperti kapten kapal yang tenang di tengah badai, padahal suara saya melengking seperti tikus terjepit pintu otomatis. "Semua terkendali! Jeng Kelinci! Apa yang terjadi?" Nada suara saya menyiratkan bahwa Jeng Kelinci mungkin secara sengaja melakukan serangan terkoordinasi terhadap artefak Dinasti Song menggunakan kuteks sebagai senjata.
+
+Jeng Kelinci, yang wajahnya sepucat alas bedak nomor nol (warna yang biasanya hanya cocok untuk hantu atau model *gothic*), tergagap seperti mesin tik rusak. "Saya... saya tidak tahu, Tuan Barnaby! Tangan saya sedang fokus pada kuku Nyonya... Mengaplikasikan *top coat* butuh konsentrasi tinggi, Tuan! Tiba-tiba saja... *praakkk*!"
+
+Guntur, sang pengawal, mendengus seperti kerbau kekenyangan. "Pasti ada getaran. Mungkin truk sampah lewat?" Sebuah teori yang masuk akal, jika truk sampahnya terbuat dari antimateri dan menabrak lubang hitam mini.
+
+Ide bagus! "Benar! Pasti truk sampah! Mereka suka ngebut!" seru saya penuh semangat, mencoba meraih sedotan harapan terakhir. "Atau... atau gempa mikro! Jakarta kan rawan gempa mikro! Skala Richter 0,5 tapi tepat di bawah meja ini!" Sayangnya, jalanan di luar sepi senyap, dan aplikasi gempa di ponsel saya menunjukkan aktivitas seismik nol koma nol, kecuali mungkin getaran panik di tangan saya sendiri.
+
+Saya memutuskan untuk melakukan investigasi internal yang cepat, efisien, dan sebisa mungkin menyalahkan pihak lain. Metode deduksi ala detektif murahan di TV.
+*   Tersangka 1: Jeng Kelinci. Alibi: Sibuk dengan kuku Nyonya Aglaia, fokus penuh pada "Merah Jambu Kejut Listrik". Motif: Tidak ada, kecuali mungkin iri pada keindahan vas (tidak mungkin).
+*   Tersangka 2: Guntur si Pengawal. Alibi: Membaca berita kekalahan tim sepak bola favoritnya (terlihat dari kerutan di dahinya). Motif: Mungkin kesal karena timnya kalah lalu menghentakkan kaki? Terlalu klise.
+*   Tersangka 3: Nyonya Aglaia. Alibi: Kaki direndam, tangan sedang dimanjakan. Motif: Bosan dengan vasnya? Teori gila.
+*   Tersangka 4: Saya sendiri, Barnaby Sutjipto. Alibi: Berdiri di sudut, mempraktikkan senyum. Motif: Mungkin secara tidak sadar memancarkan gelombang energi negatif karena stres cicilan? Butuh konsultasi paranormal.
+
+Lalu, siapa? Hantu penasaran yang kesal karena tidak bisa ikut *pedicure*? Poltergeist yang punya selera buruk terhadap seni Dinasti Song? Atau... mungkinkah sabotase dari Salon "Sentuhan Emas Imitasi" di seberang jalan yang selalu meniru konsep saya tapi dengan hasil yang norak dan pilihan warna cat dinding yang mengerikan? Imajinasi saya mulai liar.
+
+## Secercah Cahaya (atau Debu?) dari Masa Lalu
+
+Di tengah kekacauan mental dan serpihan keramik, mata saya menangkap sesuatu yang tidak pada tempatnya. Bukan serangga eksotis atau berlian yang jatuh, melainkan selembar kertas kecil, terlipat rapi, menyembul malu-malu dari balik pecahan terbesar Si Manis. Dengan tangan gemetar karena campuran antara takut dan penasaran, saya memungutnya. Itu adalah struk pembelian. Bukan dari balai lelang Sotheby's atau rumah antik terkemuka di London. Melainkan dari... "Toko Suvenir Naga Terbang, Area Keberangkatan Internasional, Bandara Baiyun, Guangzhou". Deskripsi barang: "Vas Biru Gaya Antik". Harganya? 88 Yuan. Dengan kurs saat itu, mungkin setara dengan harga tiga mangkuk bakso spesial pakai tetelan.
+
+Saya menatap struk itu. Lalu menatap Nyonya Aglaia. Beliau menatap balik, kali ini bukan dengan alis terangkat, melainkan dengan senyum tipis yang penuh rahasia, jenis senyum yang biasa Anda lihat pada kucing yang baru saja menelan kenari. "Oh, itu," katanya ringan, seolah mengomentari cuaca. "Saya lupa membuangnya. Terbawa dari tas belanja. Si Manis yang asli sedang dipinjam museum untuk pameran 'Keajaiban Keramik Asia'. Yang ini hanya... pengganti sementara. Supaya meja itu tidak kosong dan fengshuinya tetap bagus."
+
+Keheningan kembali menyelimuti ruangan. Kali ini, keheningan yang berat dan canggung, seperti saat seseorang tidak sengaja memutar lagu dangdut koplo di acara pemakaman. Diiringi suara samar rahang saya yang mungkin benar-benar jatuh dan menggelinding di bawah kursi *creambath*. Jadi, seluruh episode kepanikan saya, visualisasi kebangkrutan, rencana darurat penjualan organ internal... semua karena replika seharga tiga mangkuk bakso?
+
+Jeng Kelinci, yang rupanya memiliki pemikiran lateral yang tidak terduga, tiba-tiba nyeletuk, "Tapi, Tuan... retakannya aneh lho. Polanya tidak biasa. Seperti... peta rasi bintang Orion kalau dilihat dari sisi lain galaksi." Dia memang punya obsesi aneh pada pola retakan sejak mengikuti kursus singkat membaca garis tangan dan nasib dari pecahan piring.
+
+Saya baru hendak membentaknya karena komentar kosmik yang sama sekali tidak membantu ketika sebuah ide mengerikan, sebuah kemungkinan yang absurd namun logis dalam kerangka dunia saya yang aneh, melintas di benak saya. Mesin *facial* ultrasonik eksperimental terbaru saya! Yang saya sembunyikan di ruang belakang seperti ilmuwan gila, dan kadang saya nyalakan diam-diam untuk menguji 'efek anti-gravitasi'-nya pada kulit jeruk (sejauh ini hasilnya mengecewakan). Mesin itu mengeluarkan dengungan frekuensi tinggi yang aneh, yang menurut manualnya "aman untuk jaringan manusia tapi tidak direkomendasikan untuk keramik Dinasti Song atau gelas kristal Ceko". Mungkinkah getaran subsonik dari eksperimen rahasia saya...?
+
+## Epilog yang Tidak Terlalu Penting (Demi Kesejahteraan Mental Saya)
+
+Saya tidak pernah mengaku soal mesin *facial* itu. Tentu saja tidak. Seorang pemilik salon berkelas harus menjaga misteri. Lebih baik membiarkan misteri vas pecah ini menggantung di udara, seperti aroma *hairspray* yang terlalu kuat. Biarlah dunia (atau setidaknya staf saya) menyalahkan getaran truk sampah imajiner, gempa mikro yang sangat lokal, atau konspirasi hantu yang punya masalah dengan barang antik palsu.
+
+Nyonya Aglaia, dengan kemurahan hati yang mengejutkan (atau mungkin hanya karena lega rahasia replikanya tidak terbongkar lebih jauh), hanya tertawa kecil dan berkata, "Anggap saja ini pertanda kosmik bahwa saya harus membeli vas baru yang lebih... tahan banting. Mungkin dari titanium?" Beliau bahkan memberi Jeng Kelinci tip yang cukup besar, yang kemudian digunakan Jeng Kelinci untuk membeli teleskop bekas dan mulai memetakan 'konstelasi pecahan' di waktu luangnya.
+
+Insiden Vas Antik Versus Cat Kuku Merah Jambu menjadi legenda urban di Aurum Mirabile. Bahan gosip di antara sesi *blow-dry*. Kadang, saat salon sepi dan hanya terdengar dengungan samar dari ruang belakang (saya bersumpah itu hanya kulkas tua!), Jeng Kelinci masih suka menatap sudut tempat Si Manis (palsu) menemui ajalnya, bergumam tentang frekuensi resonansi dan nasib buruk yang tertulis dalam pola retakan.
+
+Saya? Saya belajar satu hal penting hari itu: dalam bisnis kecantikan dan barang antik (palsu), kebenaran seringkali tidak secantik ilusi yang kita jual dengan susah payah. Dan terkadang, vas replika seharga tiga mangkuk bakso bisa menyebabkan lebih banyak drama eksistensial daripada artefak asli bernilai miliaran. Setidaknya, ginjal saya masih aman di tempatnya. Untuk saat ini. Dan mesin *facial* itu? Mungkin akan saya gunakan untuk menghaluskan keriput di dompet saya saja.
+
+---
+**Illustration:** "A chaotic beauty salon scene painted in the style of Hieronymus Bosch meets retro-futurism. A fabulously wealthy woman reclines, getting a pedicure with shocking pink nail polish, utterly unfazed by the explosion of ceramic shards around her feet. The salon owner, slick-haired and sweating profusely, gestures wildly. A burly bodyguard reads a tabloid titled 'Alien Football Stars' Secrets!'. In the background, a bizarre, humming facial machine emits faint sonic waves depicted as wobbly lines, subtly aimed at the spot where the vase used to be. Scattered ceramic fragments on the floor vaguely form the shape of the Orion constellation."

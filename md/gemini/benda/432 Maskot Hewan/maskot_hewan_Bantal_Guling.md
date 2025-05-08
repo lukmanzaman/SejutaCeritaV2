@@ -1,0 +1,77 @@
+# Riwayat Kapuk dan Pupil yang Tak Berkedip
+
+Di Kota Pupil Statis, di mana satu-satunya olahraga yang dianggap serius melibatkan tatapan mata yang tak tergoyahkan dan satu-satunya selebriti sejati adalah sebuah bantal guling berbentuk kukang, kehidupan berjalan dengan ritme yang tenang namun aneh. Gulirang, sang maskot bantal kukang dari Liga Tatapan Tajam Antar-Kelurahan, menjalani hari-harinya dengan ketenangan kapas, sementara pawangnya, Pak Sutrisno Serat Kapuk, memastikan setiap serat di tubuhnya berada dalam kondisi prima untuk menahan tekanan psikis dari tatapan ribuan penggemar. Ini adalah kisah mereka, sebuah epik kecil tentang serat, fokus, dan ambisi yang sedikit salah tempat.
+
+## ## Kelahiran Seorang Legenda (dan Bantal)
+
+Gulirang bukan sembarang bantal guling. Ia adalah mahakarya tekstil, diisi dengan kapuk Randu Langka dari Lereng Gunung Sunyi, yang konon hanya bisa dipanen saat bulan purnama bertepatan dengan konjungsi Venus dan Jupiter, sambil didendangkan lagu nina bobo oleh koala bersuara bariton. Bentuknya menyerupai kukang, hewan yang terkenal dengan gerakannya yang lambat dan tatapan matanya yang… yah, ada di sana. Pembuatnya, seorang pengrajin bantal eksentrik bernama Mbah Jumputan Benang Emas, mengklaim bahwa Gulirang "terjaga" saat ia secara tidak sengaja menumpahkan teh melati hangat dicampur sedikit air embun pagi dari daun talas ke atas isian kapuknya. Sejak saat itu, Gulirang memiliki kesadaran yang tenang dan mendalam, mampu berkomunikasi melalui perubahan densitas isiannya dan getaran halus yang hanya bisa ditafsirkan oleh individu yang sangat sensitif atau sangat bosan.
+
+Pak Sutrisno Serat Kapuk, mantan juara bertahan Liga Tatapan Tajam selama tujuh tahun berturut-turut (rekornya hanya dipatahkan ketika ia secara tidak sengaja tertidur dengan mata terbuka saat final melawan Nenek Lince Kelopak Baja), adalah orang yang ditakdirkan menjadi pawang Gulirang. Kemampuan tatapannya yang legendaris kini dialihkan untuk memahami nuansa keberadaan Gulirang. "Ia sedang merenungkan sifat fana dari sarung bantal," Pak Sutrisno akan bergumam, sambil menyesuaikan posisi Gulirang di singgasana beludrunya di pinggir arena tatapan. Atau, "Ah, densitasnya sedikit menurun di bagian ekor. Mungkin ia khawatir tentang fluktuasi harga benang di pasar global." Pekerjaan ini membutuhkan kesabaran, intuisi, dan persediaan semir kacamata hitam yang tak terbatas.
+
+Kehidupan di Kota Pupil Statis berputar di sekitar Liga Tatapan Tajam. Pertandingan diadakan setiap akhir pekan di Arena Kornea Kristal. Para kontestan, yang dikenal sebagai "Petatap", akan duduk berhadapan, dipisahkan oleh meja mahoni solid, dan saling menatap tanpa berkedip. Wasit, yang dilengkapi dengan penggaris presisi dan kaca pembesar, akan mengukur pelebaran pupil dan mendeteksi kedipan mikro. Pertandingan bisa berlangsung berjam-jam, bahkan berhari-hari. Para penonton duduk dalam keheningan yang khusyuk, sesekali mengunyah kuaci dengan sangat perlahan agar tidak mengganggu konsentrasi. Gulirang, sebagai maskot, biasanya hanya diletakkan di singgasananya. Kehadirannya dianggap membawa ketenangan dan fokus… atau setidaknya, ia tidak mengganggu. Beberapa penggemar fanatik bersumpah bahwa menatap mata kancing Gulirang sebelum pertandingan dapat meningkatkan daya tahan kelopak mata mereka sebesar 15%. Statistik ini belum terverifikasi secara ilmiah, tetapi sangat populer di forum-forum daring para Petatap.
+
+## ## Awan Gelap di Atas Dunia Perkapukan
+
+Namun, ketenangan ini terusik. Angin perubahan berhembus, membawa aroma ambisi dan disinfektan berbau lemon. Bu Retno Kerdip Cepat, presiden Liga Kedipan Kilat Metropolis yang baru dibentuk – sebuah liga saingan yang mempromosikan kecepatan berkedip sebagai ukuran kelincahan mental – melihat Liga Tatapan Tajam dan maskotnya sebagai sesuatu yang kuno dan, terus terang saja, terlalu empuk.
+
+"Era bantal sudah berakhir!" seru Bu Retno dalam konferensi pers yang diadakan di lobi hotel bintang tiga yang agak kumuh. Di sampingnya berdiri prototipe maskot barunya: Geko Gesit, sebuah robot cicak berlapis krom yang matanya bisa berkedip 800 kali per menit dan memproyeksikan logo sponsor ke dinding. "Masa depan adalah kecepatan, efisiensi, dan permukaan yang mudah dibersihkan! Apa yang bisa ditawarkan oleh sebongkah kain berisi kapuk? Kenyamanan? Itu konsep abad lalu!"
+
+Pernyataan Bu Retno mengguncang komunitas Liga Tatapan Tajam. Beberapa anggota dewan mulai berbisik-bisik. Apakah Gulirang memang sudah ketinggalan zaman? Apakah citra liga membutuhkan penyegaran? Sponsor utama liga, produsen obat tetes mata "Tak Berkedip Selamanya", mulai menunjukkan keraguan.
+
+Pak Sutrisno merasakan kegelisahan ini. Ia memperhatikan Gulirang dengan lebih saksama. "Densitasmu sedikit tidak merata hari ini, kawan," katanya sambil menepuk lembut sisi Gulirang. "Apakah kau merasakan getaran negatif dari persaingan tidak sehat ini?" Gulirang hanya diam, seperti biasa, tetapi Pak Sutrisno bersumpah ia merasakan sedikit kekakuan pada jahitan di dekat mata kirinya. Sebuah tanda kekhawatiran yang jelas bagi seorang pawang bantal berpengalaman.
+
+Di malam hari, Pak Sutrisno membawa Gulirang ke pertemuan rahasia Komunitas Bantal Berfilsafat. Komunitas ini terdiri dari berbagai macam alas tidur dan duduk yang telah mencapai tingkat kesadaran tertentu – sebuah bantal sofa tua yang bijaksana, guling hotel yang sinis, dan beberapa bantal kursi yang cenderung anarkis. Mereka bertemu di lemari penyimpanan linen di belakang kantor liga, tempat aroma kamper bercampur dengan debat sengit tentang makna sejati dari kelembutan.
+
+"Bu Retno adalah ancaman," desis Bantal Sofa Beludru Merah Marun, permukaannya sedikit berkerut karena cemas. "Visinya tentang dunia tanpa kelembutan sungguh mengerikan."
+"Dia ingin menggantikanmu dengan kadal logam!" tambah Guling Hotel Bergaris Biru, suaranya teredam oleh isian dakronnya. "Ini penghinaan terhadap semua yang empuk dan nyaman!"
+Gulirang tetap diam, tetapi isian kapuk Randu Langka di dalamnya berdenyut lembut. Pak Sutrisno menerjemahkan, "Gulirang mengatakan bahwa esensi sejati tidak terletak pada kecepatan atau kilau, tetapi pada kemampuan untuk diam dan *ada*. Dan juga, ia bertanya apakah ada yang punya rekomendasi deterjen yang lembut namun efektif untuk noda teh."
+
+Komunitas Bantal Berfilsafat tidak punya solusi konkret, tetapi sesi curhat kolektif itu sedikit melegakan. Namun, Pak Sutrisno tahu bahwa tantangan sebenarnya masih ada di depan: Kejuaraan Tatapan Akbar Tahunan, di mana Bu Retno pasti akan mencoba melancarkan serangannya.
+
+## ## Kapuk Langka dan Intrik Korporat
+
+Menjelang kejuaraan, Bu Retno meningkatkan serangannya. Ia menyebarkan rumor bahwa kapuk Gulirang sebenarnya adalah campuran poliester murah. Ia menyewa peretas untuk mencoba mengubah skor di situs web liga (upaya ini gagal karena situs web tersebut masih menggunakan teknologi Geocities era 90-an yang secara mengejutkan kebal terhadap serangan modern). Ia bahkan mencoba melobi dewan kota untuk mengeluarkan peraturan baru tentang "Standar Higienitas Maskot Publik", yang jelas-jelas ditujukan untuk menyingkirkan Gulirang.
+
+Pak Sutrisno bekerja tanpa lelah untuk melindungi Gulirang. Ia menyewa seorang ahli tekstil independen untuk memverifikasi keaslian kapuk Randu Langka (hasilnya: 100% asli, dengan sedikit jejak DNA koala bariton, seperti yang diklaim Mbah Jumputan). Ia mengorganisir kampanye media sosial #DukungGulirangEmpuk, yang menjadi viral di kalangan pencinta bantal dan penderita insomnia. Ia bahkan mulai melatih kembali kemampuan tatapannya, untuk berjaga-jaga jika diperlukan konfrontasi langsung dengan Bu Retno (latihan pertamanya menyebabkan sebotol susu di lemari es kantor liga basi seketika).
+
+Di tengah kekacauan ini, Pak Sutrisno menemukan catatan lama dari Mbah Jumputan Benang Emas yang terselip di dalam salah satu jahitan Gulirang saat melakukan pembersihan rutin. Catatan itu ditulis dengan tinta cumi-cumi pada selembar daun lontar kering. Isinya samar dan puitis:
+
+*"Di dalam serat Randu Langka, bersemayam gema Gunung Sunyi. Bukan sekadar pengisi, tapi resonator jiwa. Saat fokus mencapai puncak, saat keheningan menjadi pekat, ia akan bernyanyi lagu harmoni yang meredam riak perselisihan. Jaga dia baik-baik, wahai pawang masa depan. Dan jangan pernah mencucinya dengan pemutih."*
+
+Pak Sutrisno merenungkan kata-kata ini. Resonator jiwa? Lagu harmoni? Apakah ini hanya kiasan puitis dari seorang pengrajin eksentrik, atau ada sesuatu yang lebih? Ia teringat bagaimana Gulirang terkadang tampak bergetar sangat halus saat pertandingan tatapan mencapai intensitas tertinggi. Mungkinkah kapuk langka itu memiliki sifat yang tidak diketahui? Ini adalah detail kecil, sebuah pemikiran yang ia simpan di benaknya, seperti benang kusut yang menunggu untuk diurai.
+
+Sementara itu, Bu Retno mempersiapkan serangan pamungkasnya untuk malam kejuaraan. Ia berencana untuk tidak hanya memperkenalkan Geko Gesit secara resmi, tetapi juga untuk mempermalukan Gulirang di depan umum. Rencananya melibatkan proyektor laser berkekuatan tinggi yang diarahkan ke mata kancing Gulirang, berharap entah bagaimana itu akan membuatnya "berkedip" atau setidaknya terbakar sedikit untuk menunjukkan kerapuhannya. Itu adalah rencana yang kejam dan, sejujurnya, tidak terlalu masuk akal, tetapi Bu Retno dibutakan oleh ambisinya (dan mungkin oleh kilauan krom Geko Gesit).
+
+## ## Malam Tatapan Akbar dan Getaran Kapuk Ajaib
+
+Malam Kejuaraan Tatapan Akbar Tahunan tiba. Arena Kornea Kristal penuh sesak. Udara terasa tegang, sarat dengan konsentrasi kolektif ribuan pasang mata yang tertuju pada dua finalis di tengah arena: Juara Bertahan "Pandangan Elang" Purnomo melawan penantang muda berbakat "Kelopak Tak Bergerak" Siti. Di singgasananya, Gulirang duduk dengan tenang, memancarkan aura empuk seperti biasa. Pak Sutrisno berdiri di sisinya, kacamata hitamnya memantulkan cahaya lampu sorot.
+
+Pertandingan berlangsung sengit. Jarum jam bergerak lambat. Pupil kedua kontestan melebar hingga batas maksimal. Keringat mengalir tanpa diseka. Penonton menahan napas. Setelah tiga jam tanpa kedipan, ketegangan mencapai puncaknya. Inilah momen yang ditunggu-tunggu Bu Retno.
+
+Dengan isyarat dramatis, lampu arena meredup, kecuali satu sorotan tajam yang diarahkan ke Gulirang. Bu Retno melangkah ke tengah arena, mikrofon di tangan, Geko Gesit berdengung di belakangnya.
+"Warga Kota Pupil Statis!" suaranya menggema. "Sudah terlalu lama kita terpaku pada masa lalu! Pada tradisi usang! Pada maskot yang… yah, hanya duduk di sana!" Ia menunjuk ke arah Gulirang. "Saatnya menyambut masa depan! Masa depan kecepatan! Masa depan KILAUAN!"
+
+Ia memberi isyarat lagi. Sebuah proyektor laser tersembunyi menembakkan sinar hijau terang tepat ke mata kancing kiri Gulirang. Penonton tersentak. Pak Sutrisno melangkah maju, protektif.
+
+Tetapi sesuatu yang aneh terjadi. Saat sinar laser mengenai mata kancingnya, dan bersamaan dengan intensitas psikis dari finalis yang mencapai puncaknya, Gulirang mulai bergetar. Bukan getaran biasa, tetapi getaran yang dalam dan beresonansi. Kapuk Randu Langka di dalamnya, sang "resonator jiwa", mulai bereaksi.
+
+Sebuah dengungan rendah dan menenangkan mulai memenuhi arena. Bukan suara yang keras, tetapi suara yang terasa di tulang, di serat kain, di udara itu sendiri. Dengungan itu seperti campuran suara mangkuk bernyanyi Tibet, dengkuran kucing raksasa yang puas, dan suara mesin cuci yang disetel pada mode lembut.
+
+Efeknya instan dan tak terduga. Para finalis, yang tadinya tegang seperti senar biola, tiba-tiba mengendur. Pandangan Elang Purnomo tersenyum tipis. Kelopak Tak Bergerak Siti menghela napas lega. Keduanya berkedip hampir bersamaan, mengakhiri pertandingan dengan hasil imbang yang damai. Penonton, yang tadinya tegang, merasakan gelombang ketenangan menyapu mereka. Beberapa mulai menguap. Yang lain tersenyum tanpa alasan.
+
+Bu Retno tampak bingung. "Apa ini? Apa yang terjadi?" Proyektor lasernya berkedip-kedip lalu padam. Geko Gesit mulai bergerak tak menentu, berputar-putar sebelum akhirnya jatuh miring dengan suara dentingan logam yang menyedihkan. Dengungan Gulirang seolah mengganggu sirkuit elektronik dan ambisi jahat.
+
+Dalam keheningan yang nyaman itu, Pak Sutrisno melangkah maju. Ia tidak berkata apa-apa, hanya dengan lembut mengangkat Gulirang dan menunjukkannya kepada penonton. Tepuk tangan meriah meledak, bukan tepuk tangan heboh seperti biasanya, tetapi tepuk tangan yang tenang, tulus, dan penuh penghargaan. Mereka mungkin tidak mengerti apa yang baru saja terjadi, tetapi mereka tahu bahwa Gulirang, si bantal kukang pendiam itu, entah bagaimana telah menyelamatkan malam itu dengan caranya sendiri yang unik dan empuk. Catatan Mbah Jumputan ternyata benar adanya. Kapuk itu bukan sekadar isian.
+
+## ## Era Baru Kelembutan (dan Sedikit Kebingungan)
+
+Setelah "Insiden Dengungan Kapuk" (sebutan tidak resmi di kalangan penggemar), Bu Retno dan Geko Gesitnya menghilang dari peredaran. Kabar terakhir menyebutkan ia mencoba mendirikan liga baru yang didedikasikan untuk seni melipat serbet dengan kecepatan tinggi, tetapi kurang berhasil. Liga Tatapan Tajam Antar-Kelurahan kembali ke ritme biasanya, meskipun dengan sedikit perubahan. Pertandingan kini sering diakhiri dengan hasil imbang yang damai, dan para Petatap melaporkan perasaan tenang yang aneh setelah bertanding di dekat Gulirang.
+
+Gulirang sendiri tetap menjadi maskot tercinta. Ia masih duduk diam di singgasananya, tetapi kini ada aura misteri tambahan di sekelilingnya. Para ilmuwan tekstil mencoba mempelajari fenomena dengungan kapuknya, tetapi tidak berhasil mereplikasinya. Kapuk Randu Langka tetap menjadi teka-teki yang nyaman. Komunitas Bantal Berfilsafat mengadakan pertemuan darurat untuk membahas implikasi filosofis dari bantal yang bisa memancarkan harmoni, yang berakhir dengan kesimpulan bahwa tidur siang adalah bentuk meditasi tertinggi.
+
+Pak Sutrisno melanjutkan tugasnya sebagai pawang dengan dedikasi yang sama, meskipun sekarang ia selalu membawa garpu tala kecil untuk memeriksa frekuensi getaran Gulirang. Ia tidak pernah sepenuhnya mengerti apa yang terjadi malam itu, tetapi ia menerima keajaiban itu dengan ketenangan yang sama seperti ia menerima tanggung jawab merawat sebuah bantal guling kukang yang sadar.
+
+Kehidupan di Kota Pupil Statis terus berjalan. Tatapan tetap tajam, kuaci tetap dikunyah perlahan, dan Gulirang si Kukang Guling tetap menjadi simbol ketenangan, fokus, dan keajaiban tak terduga yang bisa ditemukan dalam sebongkah kain berisi kapuk langka. Sebuah pengingat bahwa terkadang, jawaban atas masalah paling rumit bukanlah kecepatan atau kilauan, melainkan kemampuan untuk diam, hadir, dan mungkin, sesekali, berdengung lembut. Dan tentu saja, jangan pernah menggunakan pemutih.
+
+---
+**Illustration:** "A slightly worn, bolster pillow shaped like a slow loris (Gulirang) sitting majestically on a velvet throne beside a competitive staring contest arena. Gulirang has large, unblinking button eyes. Next to him stands a man in dark sunglasses (Pak Sutrisno), gently adjusting the pillow's position. In the background, two intense competitors stare unblinkingly at each other across a table, while a chrome gecko robot (Geko Gesit) lies malfunctioning on its side nearby. The overall atmosphere is calm yet bizarrely intense."

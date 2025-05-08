@@ -1,0 +1,54 @@
+# Kegagalan Tapioka Terbang Pak Doktor
+
+## Laboratorium di Bawah Gundukan Kompos
+
+Di sebuah lokasi yang begitu terpencil hingga peta pun menyerah dan hanya menampilkan tulisan "Mungkin Ada Naga di Sini, atau Paling Tidak, Warung Kopi dengan Wi-Fi Buruk", berdirilah laboratorium rahasia Dr. Barnaby Buttercup. Rahasia, bukan karena berisi teknologi canggih yang bisa mengubah dunia, tetapi lebih karena letaknya yang strategis di bawah tumpukan kompos milik Pak Slamet, seorang petani singkong yang filosofinya tentang kehidupan berkisar pada siklus tanam, panen, dan keluhan tentang harga pupuk. Dr. Buttercup, seorang pria yang antusiasmenya terhadap genetika hanya bisa disaingi oleh ketidakpeduliannya terhadap protokol keamanan dasar, sedang sibuk dengan proyek terbarunya: merekayasa ulang makhluk mitologi paling agung, Griffin.
+
+Masalahnya, seperti yang sering terjadi pada proyek-proyek ambisius yang dimulai dengan kalimat "Seberapa sulit sih?", adalah sumber daya. DNA Griffin yang "murni", ternyata, lebih sulit ditemukan daripada politisi jujur atau tempat parkir gratis di pusat kota pada jam makan siang. Satu-satunya sampel yang dimiliki Dr. Buttercup berasal dari "artefak kuno" yang ia menangkan dalam lelang online yang mencurigakan, yang deskripsinya lebih banyak berisi emoji daripada informasi ilmiah. Sebagai solusi brilian (atau setidaknya, solusi yang melibatkan bahan yang kebetulan ada di dapur laboratorium), ia memutuskan untuk menggunakan tepung tapioka. Bukan sembarang tepung tapioka, tentu saja, melainkan tepung tapioka yang telah ia "tingkatkan" secara genetik, berharap bisa berfungsi sebagai semacam lem super biologis untuk menyatukan fragmen DNA elang-singa (atau apa pun itu sebenarnya) yang rapuh.
+
+"Agnes, lihat ini!" seru Dr. Buttercup, mengangkat tabung reaksi berisi cairan keruh berwarna putih susu yang berdenyut lembut. "Fondasi untuk Griffin generasi baru! Kuat, fleksibel, dan bebas gluten!"
+
+Agnes Pratiwi, asisten laboratorium yang kesabarannya setipis lapisan ozon di atas pabrik deodoran, menghela napas. "Dokter, itu terlihat seperti adonan cilok yang gagal. Dan bukankah seharusnya DNA itu disimpan dalam larutan penyangga steril, bukan sesuatu yang bisa Anda beli per kilo di pasar?"
+
+Di sudut ruangan, Kentang, seekor anjing basset hound dengan ekspresi melankolis permanen dan telinga yang bisa digunakan sebagai selimut darurat, mengendus tabung reaksi lain dengan minat yang tidak wajar. Kentang memiliki sejarah panjang terlibat dalam eksperimen Dr. Buttercup, biasanya sebagai subjek uji coba tidak sengaja atau pencuri sampel biologis yang berharga.
+
+## Perkembangan Gumpalan Kenyal Berbulu
+
+Eksperimen awal tidak menghasilkan makhluk agung bersayap elang dan berbadan singa. Sebaliknya, yang muncul adalah serangkaian gumpalan tapioka berwarna putih pucat, dengan konsistensi yang anehnya kenyal dan permukaan yang ditumbuhi bulu-bulu halus berwarna cokelat kusam. Lebih aneh lagi, gumpalan-gumpalan ini menunjukkan tanda-tanda kehidupan yang belum pernah tercatat dalam sejarah biologi tapioka. Mereka melompat-lompat kecil di dalam cawan petri mereka, seolah-olah sedang berlatih untuk Olimpiade Lompat Jauh Amfibi. Sesekali, terdengar suara lirih dari arah mereka, mirip dengkuran anak kucing yang baru saja minum susu hangat, atau mungkin suara singa yang sedang flu berat.
+
+Sementara itu, di permukaan tanah, Pak Slamet menggaruk kepalanya yang tidak gatal, menatap kebun singkongnya dengan kebingungan. "Aneh," gumamnya pada cangkulnya (karena cangkul adalah pendengar yang baik dan tidak pernah menyela). "Singkong tahun ini rasanya... berbulu. Seperti ubi jalar yang mencoba menyamar jadi karpet." Tanpa ia sadari, Dr. Buttercup telah secara rutin menyelinap ke kebunnya di malam hari, mengambil sampel tanah untuk "menambah cita rasa otentik" pada medium tapiokanya.
+
+Di bawah tanah, situasi semakin tidak terkendali. Gumpalan tapioka berbulu itu, tampaknya, menemukan cara untuk berkembang biak. Atau setidaknya, jumlah mereka bertambah secara eksponensial. Mereka tidak lagi hanya melompat; mereka mulai mengatur diri dalam formasi yang membingungkan, kadang-kadang menyerupai sekawanan burung yang sedang migrasi ke selatan untuk musim dingin (meskipun tidak ada jendela di laboratorium), di lain waktu seperti sekelompok singa yang sedang merencanakan pengambilalihan strategis atas dispenser air.
+
+Agnes, yang tingkat kecurigaannya sudah mencapai level "konspirasi alien di balik harga tiket bioskop", memutuskan untuk melakukan sedikit penyelidikan. Dia membongkar arsip Dr. Buttercup (yang sebagian besar terdiri dari katalog suku cadang robot bekas dan resep kue yang dimodifikasi secara genetik) dan menemukan kebenaran yang mengejutkan. "Artefak kuno" itu ternyata adalah pemberat kertas berbentuk Griffin dari toko suvenir bandara. Dan analisis cepat pada sampel DNA "Griffin" mengungkapkan jejak genetik yang lebih mirip perpaduan antara burung dara yang sering nongkrong di alun-alun kota dan kucing oranye milik tetangga yang terkenal suka mencuri ikan asin.
+
+Drama mencapai puncaknya ketika Kentang, dalam momen kelalaian pengawasan (Agnes sedang sibuk mencoba menguraikan diagram sirkuit yang lebih mirip coretan anak TK), berhasil menjilat salah satu gumpalan tapioka yang paling aktif. Efeknya instan dan mengkhawatirkan. Kentang mulai mencoba bertengger di atas lemari arsip setinggi dua meter, menatap langit-langit laboratorium dengan intensitas seekor elang pemburu, dan mengeluarkan geraman rendah yang tidak meyakinkan pada siapa saja yang berani mendekati tempat makannya.
+
+## Misteri Terkuak Lapis Demi Lapis
+
+Menghadapi pemberontakan tapioka dan anjing yang mengalami krisis identitas spesies, Dr. Buttercup akhirnya mengaku. "Baiklah, baiklah!" serunya, menghindari tatapan tajam Agnes dan lompatan gumpalan tapioka yang semakin berani. "Mungkin... mungkin aku tidak sepenuhnya jujur tentang tujuan eksperimen ini."
+
+Ternyata, ambisi Dr. Buttercup bukanlah menciptakan kembali makhluk mitologi. Itu terlalu klise. Tujuan sebenarnya jauh lebih... komersial. "Bayangkan, Agnes! Camilan protein tinggi berbasis tapioka yang bisa terbang sendiri langsung ke mulut konsumen! Revolusi di industri makanan ringan! Kita hanya perlu sedikit *branding* mitologis untuk membuatnya menarik!" Tepung tapioka adalah bintang pertunjukannya; DNA Griffin (atau burung dara-kucing) hanyalah hiasan.
+
+Namun, lapisan misteri berikutnya datang dari sumber yang tak terduga: catatan Pak Slamet tentang pupuk eksperimentalnya. Agnes, dalam upaya putus asa mencari solusi (atau setidaknya penjelasan logis untuk kekacauan ini), menemukan bahwa tepung tapioka yang digunakan Dr. Buttercup bukanlah produk biasa. Itu adalah produk sampingan yang tidak diinginkan dari upaya Pak Slamet menciptakan pupuk super dengan mencampurkan limbah pabrik lem kanji (karena murah) dan berton-ton bulu ayam dari peternakan terdekat (karena... yah, dia punya banyak). Tepung ini, secara tidak sengaja, memiliki kemampuan aneh untuk mengikat dan mereplikasi materi genetik apa pun yang bersentuhan dengannya. Inilah penjelasan di balik tekstur kenyal berbulu dan kemampuan replikasi yang mengerikan itu.
+
+Dan lapisan terakhir? Gumpalan itu tidak benar-benar berkembang biak. Mereka adalah mesin fotokopi biologis yang rakus. Mereka menyerap materi organik apa pun di sekitar mereka – debu, serangga malang, remah biskuit yang dijatuhkan Kentang, bahkan label peringatan bahaya di dinding – dan mengubahnya menjadi lebih banyak gumpalan tapioka kenyal berbulu. Mereka tidak hidup dalam pengertian tradisional; mereka hanyalah manifestasi tapioka dari entropi yang tak terhindarkan.
+
+## Solusi Absurd untuk Masalah Absurd
+
+Laboratorium kini lebih mirip instalasi seni surealis daripada fasilitas ilmiah. Struktur mirip sarang elang raksasa yang seluruhnya terbuat dari tapioka berbulu mendominasi ruangan, berdenyut lembut dengan energi replikasi yang tidak menyenangkan. Gumpalan-gumpalan kecil berpatroli di lantai, melompat-lompat dengan tujuan yang hanya mereka ketahui.
+
+"Pemangsa alami!" pekik Dr. Buttercup, matanya berbinar dengan cahaya penemuan (atau mungkin hanya pantulan dari gumpalan tapioka yang bersinar samar). "Mengingat asal-usul DNA-nya... burung dara dan kucing!"
+
+Rencananya sederhana, absurd, dan satu-satunya pilihan yang tersisa. Dengan bantuan Pak Slamet (yang dibujuk dengan janji pasokan pupuk kompos gratis seumur hidup), mereka mengumpulkan sekawanan kucing kampung yang tampak bosan dan beberapa lusin merpati yang tampak sama bingungnya. Pintu laboratorium dibuka, dan kontingen penyelamat berbulu dan bersayap itu dilepaskan ke dalam kekacauan tapioka.
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kata-kata yang sopan. Itu adalah simfoni kekacauan: kucing mengejar gumpalan yang melompat, merpati mematuk struktur sarang tapioka, Kentang (masih yakin dia adalah predator puncak) mencoba menggembalakan merpati sambil sesekali menggeram pada bayangannya sendiri, dan gumpalan tapioka melawan balik dengan satu-satunya senjata mereka: kekenyalan yang membingungkan dan kemampuan untuk menempel di tempat yang paling tidak nyaman.
+
+Ajaibnya, atau mungkin karena hukum probabilitas akhirnya memutuskan untuk berpihak pada kewarasan, strategi itu berhasil. Kombinasi cakaran tajam, patukan gigih, dan air liur anjing basset hound yang melimpah secara kimiawi terbukti terlalu berat bagi struktur molekuler tapioka mutan. Perlahan tapi pasti, invasi tapioka berhasil dipukul mundur.
+
+Laboratorium itu hancur lebur. Dr. Buttercup, setelah merenungkan kegagalannya, memutuskan untuk beralih ke bidang yang lebih stabil: mengembangkan selai nanas yang bisa menyanyikan lagu-lagu pop era 80-an. Agnes diam-diam memperbarui resume-nya, menambahkan "Manajemen Krisis Biologis Berbasis Tepung" sebagai keahlian khusus. Pak Slamet bersumpah hanya akan menanam kedelai tahun depan, karena kedelai setidaknya tidak mencoba terbang atau mendengkur. Kentang, kelelahan setelah seharian menjadi elang, tertidur pulas di atas tumpukan sisa-sisa tapioka berbulu, mendengkur puas.
+
+Namun, di bawah meja laboratorium yang terbalik, tersembunyi dari pandangan, sebutir kecil gumpalan tapioka berbulu selamat. Ia bergetar sedikit, seolah sedang merenungkan masa depan. Mungkin masa depan di mana camilan bisa memesan dirinya sendiri secara online.
+
+---
+**Illustration:** "A chaotic laboratory scene where fluffy, bouncing tapioca balls resembling Tribbles with tiny, blurry wings are being chased by confused pigeons and annoyed-looking alley cats. A Basset Hound wearing a makeshift eagle feather headdress is attempting to perch on a tall filing cabinet, while a scientist in a stained lab coat gestures wildly amidst the tapioca mayhem. In the background, a bewildered farmer holding a hoe peeks through the doorway."

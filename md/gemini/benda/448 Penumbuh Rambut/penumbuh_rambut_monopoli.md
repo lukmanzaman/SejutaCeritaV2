@@ -1,0 +1,36 @@
+# Konspirasi Akar Masalah
+
+## Sebuah Pagi yang Meresahkan dan Sehelai Harapan
+
+Barnaby Buttercup (nama yang ironisnya diberikan oleh orang tua yang jelas-jelas memiliki selera humor setingkat kaleng biskuit kosong) memulai paginya seperti biasa: dengan menghitung jumlah helai rambut yang gugur di bantal. Hari ini angkanya mencapai tujuh belas, sebuah rekor pribadi yang membuatnya merasa seperti ekosistem rapuh yang sedang menuju kepunahan massal di atas kepalanya sendiri. Garis rambutnya yang dulu gagah berani kini telah mundur sejauh pasukan Napoleon dari Moskow, meninggalkan dahi yang semakin luas dan mengkilap, siap memantulkan sinar matahari atau, yang lebih buruk, lampu kantor yang kejam.
+
+Dalam keputusasaan yang hanya bisa dipahami oleh mereka yang pernah merasakan angin sepoi-sepoi langsung di kulit kepala, Barnaby menemukan secercah harapan di iklan televisi larut malam. Di antara penawaran pisau serbaguna yang bisa memotong sepatu bot dan alat pemijat punggung yang tampak lebih cocok untuk interogasi, muncullah "Follicle Fusion 5000". Produk ini menjanjikan pertumbuhan rambut secepat rumput liar di musim hujan, dengan testimoni dari pria-pria berambut lebat yang tersenyum lebar seolah baru saja memenangkan lotre genetik. Didorong oleh kombinasi kafein berlebih dan kepanikan dermatologis, Barnaby memesan satu karton penuh.
+
+## Pertumbuhan Eksponensial dan Kecurigaan yang Gatal
+
+Follicle Fusion 5000 ternyata bukan sekadar janji manis. Dalam seminggu, kepala Barnaby mulai menyerupai petak percobaan chia pet yang lepas kendali. Rambut tumbuh dengan kecepatan yang mengkhawatirkan, lebat, keriting, dan memiliki warna cokelat lumpur yang meragukan. Masalahnya, rambut itu tidak hanya tumbuh di tempat yang diinginkan. Alisnya kini menyatu menjadi satu garis tebal mirip ulat bulu marah, dan bulu hidungnya melambai-lambai seperti anemone laut setiap kali ia bernapas.
+
+Namun, ada yang lebih aneh dari transformasi dirinya menjadi sepupu jauh Chewbacca. Ketika persediaan Follicle Fusion 5000-nya menipis, Barnaby mencoba mencari produk lain. Anehnya, semua merek penumbuh rambut lain—mulai dari "Hair Raiser Elixir" hingga "Scalp Saviour Serum"—lenyap dari peredaran. Rak-rak toko kosong, situs web menampilkan pesan "stok habis", dan iklan-iklan kompetitor menghilang seolah tak pernah ada. Satu-satunya produk yang tersisa adalah Follicle Fusion 5000, kini dengan harga tiga kali lipat dan label baru yang mencolok bertuliskan "Satu-Satunya Solusi Kepala Anda". Rasa gatal di kulit kepalanya kini disertai rasa gatal kecurigaan di benaknya.
+
+## Penyelidikan Berbulu dan Obsesi Permainan Papan
+
+Dengan rambut yang kini membutuhkan pemangkasan setiap jam dan kecurigaan yang semakin membesar, Barnaby memulai penyelidikan amatirnya. Ia menemukan bahwa produsen Follicle Fusion 5000 adalah perusahaan misterius bernama "Apex Capillary Holdings", sebuah nama yang terdengar seperti sesuatu yang dirancang oleh komite birokrat yang bosan. CEO-nya adalah sosok eksentrik bernama Cornelius Crumpet, seorang pria yang jarang terlihat di publik tetapi terkenal di kalangan terbatas sebagai juara bertahan Kejuaraan Dunia Monopoli selama lima belas tahun berturut-turut.
+
+Petunjuk mulai bermunculan seperti jerawat di dahi remaja. Semua anggota dewan direksi Apex Capillary adalah mantan juara regional Monopoli. Logo perusahaan, jika dilihat dari sudut tertentu, samar-samar menyerupai bidak topi besi dalam permainan Monopoli. Dan yang paling aneh, setiap botol Follicle Fusion 5000 memiliki nomor seri unik yang, jika dipecahkan menggunakan kode sandi berbasis nama jalan di papan Monopoli edisi standar, akan mengungkapkan koordinat geografis toko-toko yang masih (secara ajaib) memiliki stok produk tersebut. Ini bukan lagi sekadar bisnis; ini adalah strategi permainan papan skala global.
+
+## Rahasia Laboratorium dan Lem yang Terlalu Efektif
+
+Barnaby, yang kini menyamar dengan topi beanie raksasa untuk menyembunyikan hutan belantara di kepalanya, berhasil menyelinap ke markas Apex Capillary—sebuah gedung pencakar langit berbentuk dadu Monopoli kembar. Di laboratorium bawah tanah yang steril dan berbau aneh seperti campuran bahan kimia dan ambisi korporat, ia menemukan asal-usul Follicle Fusion 5000. Ternyata, formula ajaib itu adalah kecelakaan murni. Cornelius Crumpet, dalam usahanya menciptakan lem super kuat untuk merekatkan hotel-hotel plastik kecil ke properti Park Lane dan Boardwalk miliknya agar tidak bisa digeser oleh lawan main yang curang, secara tidak sengaja menumpahkan prototipe lem tersebut ke hamster laboratorium botak milik kepala riset. Keesokan harinya, hamster itu memiliki rambut afro yang bisa menyaingi bintang disko tahun 70-an. Crumpet, seorang oportunis sejati, segera melihat potensi keuntungan yang lebih besar daripada sekadar memenangkan permainan papan.
+
+## Klimaks di Atas Karpet Hijau Raksasa
+
+Puncak konspirasi terungkap di lantai teratas gedung: sebuah replika papan Monopoli raksasa yang berfungsi sebagai ruang rapat dewan direksi. Di tengah ruangan, Cornelius Crumpet dan para direksinya sedang sibuk memindahkan bidak-bidak seukuran manusia, bukan dengan tangan, tapi dengan derek kecil yang dikendalikan dari kursi berlapis kulit mereka. Setiap pergerakan di papan raksasa ini terhubung langsung ke jaringan distribusi global, menaikkan harga sewa (harga produk) di "properti" (pasar) yang mereka kuasai. Mereka benar-benar memainkan Monopoli dengan ekonomi dunia nyata sebagai taruhannya.
+
+Barnaby, menyadari absurditas situasi ini, tahu bahwa argumen logis atau panggilan ke pihak berwenang tidak akan berhasil. Hanya ada satu cara untuk menghentikan kegilaan ini. Dengan teriakan perang yang teredam oleh rambutnya yang tebal, ia mengeluarkan botol terakhir Follicle Fusion 5000 dari sakunya dan melemparkannya ke tengah papan Monopoli raksasa.
+
+Cairan itu meledak, menyebar ke seluruh "properti". Dalam hitungan detik, karpet hijau papan mulai ditumbuhi rambut cokelat lumpur yang lebat. Hotel-hotel plastik tenggelam dalam lautan folikel. Bidak-bidak raksasa terjerat tak bisa bergerak. Para direksi menatap ngeri saat investasi real estat miniatur mereka berubah menjadi hutan belantara yang tak terkelola. Permainan terhenti. Monopoli rambut global berakhir bukan dengan bang, tapi dengan suara desisan pertumbuhan rambut yang tak terkendali.
+
+Barnaby menyelinap keluar dari gedung, meninggalkan kekacauan berbulu di belakangnya. Pasar penumbuh rambut kembali normal, meskipun butuh waktu berbulan-bulan untuk membersihkan papan Monopoli raksasa itu. Barnaby sendiri? Dia akhirnya menemukan solusi untuk rambutnya yang terlalu lebat: gunting rumput dan banyak kesabaran. Dunia mungkin telah kehilangan satu monopoli aneh, tetapi setidaknya Barnaby tidak perlu lagi khawatir tentang jumlah rambut di bantalnya. Sekarang masalahnya adalah bagaimana cara menyisirnya.
+
+---
+**Illustration:** "A giant Monopoly board inside a corporate boardroom is overgrown with thick, unruly brown hair engulfing the miniature houses and hotels. Tiny cranes controlled by exasperated executives in suits are stuck in the hair. In the foreground, a man with ridiculously overgrown hair (Barnaby) sneaks away, holding a pair of garden shears, looking bewildered but slightly triumphant."

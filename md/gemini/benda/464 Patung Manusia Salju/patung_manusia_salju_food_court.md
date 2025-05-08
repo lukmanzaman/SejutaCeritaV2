@@ -1,0 +1,46 @@
+# Es Dingin Dan Hati Yang Gundah
+
+## Sebuah Anomali Beku di Pusat Kehangatan Kuliner
+
+Pusat Jajanan Serba Ada (Pujasera) "Orbit Kenyang" adalah sebuah tempat yang ambisius. Ambisinya bukan terletak pada kualitas makanan—yang berkisar antara "lumayan bisa ditelan" hingga "mungkin sebaiknya periksa tanggal kedaluwarsa"—melainkan pada namanya yang bombastis dan desain interiornya yang seolah dirancang oleh komite yang anggotanya saling membenci. Di tengah-tengah lautan meja formika berwarna oranye pudar dan kursi plastik yang secara ergonomis dirancang untuk membuat Anda ingin segera pergi, berdirilah sebuah entitas yang sama sekali tidak pada tempatnya: sebuah patung manusia salju.
+
+Bukan patung manusia salju biasa yang terbuat dari es atau salju sungguhan, tentu saja. Itu akan terlalu masuk akal untuk Orbit Kenyang. Patung ini, yang oleh para staf (di belakang punggung manajer) dijuluki "Frosty van Der Gloom", terbuat dari bahan misterius berwarna putih pudar yang memiliki tekstur seperti gabus yang sangat padat dicampur dengan marshmallow basi. Tingginya sekitar satu setengah meter, lengkap dengan hidung wortel (plastik), mata kancing (juga plastik), dan senyum permanen yang lebih mirip ringisan kesakitan daripada ekspresi keceriaan musim dingin. Keberadaannya di tengah Pujasera tropis yang lembap adalah misteri yang hanya bisa disaingi oleh pertanyaan mengapa ada orang yang mau membayar ekstra untuk "keju" di gerai burger nomor tiga.
+
+Frosty van Der Gloom adalah warisan dari "Festival Musim Dingin Ceria" yang diadakan manajemen mal—di bulan Agustus—tahun sebelumnya, sebuah acara yang gagal total kecuali dalam hal menghasilkan surplus patung manusia salju gabus-marshmallow. Hanya satu ini yang selamat dari pemusnahan massal pasca-festival, sebagian besar karena Barnaby Klump, manajer Pujasera yang selalu berkeringat dan cemas, lupa menandatangani formulir pembuangannya. Jadilah Frosty berdiri di sana, sebuah monumen kebingungan birokrasi dan optimisme yang salah tempat.
+
+## Gejala-Gejala Ganjil dan Tuduhan Tak Berdasar
+
+Kehidupan di Orbit Kenyang berjalan seperti biasa—yaitu, sedikit kacau dan beraroma minyak goreng bekas—sampai suatu Selasa pagi yang sangat tidak penting. Dimulai dengan keluhan seorang wanita paruh baya yang mengklaim bahwa siomay-nya terasa "agak... spektral". Kemudian, seorang remaja bersumpah bahwa es tehnya meninggalkan rasa seperti "logam dan penyesalan samar". Laporan-laporan aneh ini, awalnya dianggap sebagai efek samping normal dari makan di Orbit Kenyang, mulai menunjukkan pola yang mengkhawatirkan: semua korban duduk di meja-meja yang berada dalam radius tiga meter dari Frosty van Der Gloom.
+
+Kecurigaan, seperti jamur di kamar mandi yang jarang dibersihkan, tumbuh dengan cepat. Fokusnya? Tentu saja, si patung manusia salju.
+
+"Sudah kubilang!" seru Petunia Gristle, pemilik gerai "Sop Buntut Spektakuler Bu Petunia" (yang spektakulernya hanya pada harganya), sambil mengacungkan sendok kuah ke arah Frosty. "Benda itu memancarkan aura negatif! Lihat saja senyumnya! Itu bukan senyum bahagia, itu senyum makhluk yang tahu di mana kaus kakimu yang hilang sebelah!"
+
+Barnaby Klump, yang tingkat kecemasannya kini setara dengan hamster yang terjebak di treadmill rusak, mencoba menenangkan massa yang mulai terbentuk. "Tenang, tenang," katanya, sambil menyeka keringat di dahinya dengan serbet kertas (yang ironisnya bermotif kepingan salju). "Pasti ada penjelasan logis. Mungkin... mungkin ventilasi udaranya?"
+
+Tidak ada yang mendengarkan. Teori-teori liar mulai bermunculan. Apakah Frosty terbuat dari asbes beku? Apakah ia secara diam-diam menyerap kebahagiaan pelanggan? Apakah ia adalah portal mini ke dimensi di mana semua makanan terasa sedikit salah? Pak Slamet, seorang pelanggan tetap yang satu-satunya aktivitasnya adalah menyeruput teh hangat selama berjam-jam sambil menatap ke angkasa (atau lebih tepatnya, langit-langit Pujasera), hanya menggumam, "Mungkin dia kesepian."
+
+Barnaby, dalam keputusasaannya, memutuskan untuk bertindak. Dia memerintahkan dua petugas kebersihan, Rudi dan Jajang, untuk memindahkan Frosty ke gudang. Upaya ini gagal total. Patung itu, meskipun tampak ringan, ternyata memiliki berat setara dengan seekor anak badak yang kekenyangan. Selain itu, permukaannya licin secara supernatural, membuat setiap upaya untuk memegangnya berakhir dengan tergelincir yang memalukan. Frosty tetap di tempatnya, meringis dalam kemenangan diam.
+
+## Rahasia di Balik Es Serut Pelangi
+
+Sementara kepanikan tentang manusia salju jahat mencapai puncaknya—beberapa orang bahkan mulai memakai topi aluminium foil saat makan—sebuah detail kecil yang selama ini terabaikan mulai menarik perhatian. Detail itu adalah gerai "Es Campur Nirvana Pak Budi", yang terletak tepat di sebelah Frosty van Der Gloom. Gerai ini terkenal dengan dua hal: es serutnya yang berwarna sangat tidak alami dan mesin es serutnya yang mengeluarkan suara mendengung konstan seperti lebah logam raksasa yang sedang meditasi.
+
+Mesin itu adalah kebanggaan Pak Budi. Bukan mesin biasa, oh bukan. Ini adalah prototipe eksperimental yang didapatnya dari sepupunya yang bekerja di laboratorium penelitian pendingin (yang bangkrut tak lama setelah menciptakan mesin ini). Mesin ini menggunakan senyawa pendingin super-efisien yang diberi nama kode "CryoNectar-7", sebuah zat yang, menurut brosur (yang ditulis dalam bahasa teknis yang membingungkan), mampu "mencapai suhu sub-zero dalam hitungan nano-detik sambil meminimalkan jejak karbon dan memaksimalkan potensi kebingungan termodinamika".
+
+Di sinilah letak masalahnya. CryoNectar-7, selain sangat efisien, juga memiliki satu efek samping kecil yang tidak tercantum dalam brosur: dalam kondisi kelembapan tinggi dan suhu ruangan yang relatif hangat (seperti di Pujasera Orbit Kenyang), ia cenderung *menyublim* secara perlahan, melepaskan gas tak berwarna dan tak berbau ke udara. Gas ini, dalam konsentrasi rendah, tidak berbahaya, tetapi dapat menyebabkan disorientasi ringan, persepsi rasa yang sedikit berubah, dan perasaan umum bahwa "ada sesuatu yang tidak beres".
+
+Dan apa yang memperburuk situasi? Keberadaan massa putih padat yang dingin di dekatnya—seperti, katakanlah, sebuah patung manusia salju gabus-marshmallow. Frosty van Der Gloom, dengan suhu permukaannya yang secara aneh sedikit lebih rendah dari suhu ruangan, bertindak sebagai titik kondensasi mini, menarik dan mengkonsentrasikan gas CryoNectar-7 di area sekitarnya. Orang-orang yang duduk di dekatnya menghirup udara yang sedikit 'diperkaya' ini, menghasilkan gejala-gejala aneh yang mereka alami.
+
+Penemuan ini tidak datang dari investigasi resmi Barnaby (yang masih sibuk mencoba menghitung nilai penyusutan Frosty untuk keperluan asuransi), tetapi dari Jajang, si petugas kebersihan. Saat sedang mengepel lantai di dekat mesin Pak Budi, kain pelnya secara tidak sengaja menyenggol selang kecil yang sedikit bocor di bagian belakang mesin. Sedikit CryoNectar-7 cair mengenai tangannya. Jajang tidak merasakan apa-apa, tetapi lima menit kemudian, dia bersumpah bahwa bau pembersih lantai karbol tiba-tiba terasa seperti permen karet rasa tutti-frutti. Menghubungkan titik-titik (sesuatu yang jarang dilakukannya), dia melaporkan temuannya kepada Barnaby.
+
+## Status Quo yang Sedikit Berbeda
+
+Mesin Es Campur Nirvana segera dimatikan (lebih tepatnya, kabelnya dicabut paksa oleh Barnaby setelah Pak Budi menolak mematikannya, mengklaim itu akan "mengganggu keseimbangan karmanya"). Anehnya, laporan tentang makanan spektral dan minuman rasa logam langsung berhenti. Kepanikan mereda, digantikan oleh rasa malu kolektif yang samar.
+
+Frosty van Der Gloom tetap berdiri di tempatnya, senyum ringisannya kini tampak lebih seperti "Sudah kubilang, bukan salahku" daripada ancaman tersembunyi. Petunia Gristle kembali mengeluh tentang kualitas daging sapi lokal. Pak Slamet memesan teh hangat lagi, gumamannya kali ini terdengar seperti, "Selalu salahkan yang diam."
+
+Barnaby Klump? Dia sekarang memiliki sumber kecemasan baru: potensi tuntutan hukum dari pelanggan yang terpapar CryoNectar-7 dan kemungkinan bahwa senyawa itu mungkin telah meresap ke dalam persediaan siomay-nya. Orbit Kenyang kembali normal, atau setidaknya, senormal tempat yang memiliki patung manusia salju permanen di tengah area makannya. Kehidupan, seperti gabus-marshmallow Frosty, terus berjalan dengan cara yang membingungkan dan sedikit lengket.
+
+---
+**Illustration:** "A chaotic food court scene named 'Orbit Kenyang' with orange formica tables. In the center stands a goofy, slightly melting snowman statue made of dubious white material ('Frosty van Der Gloom'). Panicked customers, some wearing improvised foil hats, point accusingly at the statue. The food court manager, a sweaty man named Barnaby Klump, looks overwhelmed. Nearby, an absurdly colorful shaved ice machine ('Es Campur Nirvana') hums ominously, emitting a faint, weird-colored vapor near the snowman. A cleaner points at the machine with dawning realization. The overall style is cartoonish, absurd, and slightly grimy."

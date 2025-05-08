@@ -1,0 +1,44 @@
+# Planet Penuh Sesak Cacing Gelisah
+
+## Fenomena Geliat Tanah Massal
+
+Semuanya dimulai bukan dengan ledakan dahsyat atau invasi alien bersisik hijau (yang, sejujurnya, akan lebih menarik dan setidaknya lebih mudah dijelaskan dalam formulir asuransi), melainkan dengan geliat. Geliat yang sangat, sangat banyak. Di kota metropolis bernama Megapolis Prime—nama yang dipilih oleh komite pemasaran yang jelas dibayar berdasarkan jumlah suku kata—tanah mulai berperilaku aneh. Bukan gempa bumi, bukan pula tanah longsor. Tanah itu hanya... menggeliat.
+
+Warga pertama yang menyadarinya adalah Pak Bejo, seorang pensiunan petugas sensus yang kini menghabiskan hari-harinya menghitung jumlah semut di balkon apartemennya (sebuah hobi yang ia anggap jauh lebih memuaskan daripada menghitung manusia yang cenderung bergerak dan menjawab pertanyaan dengan tidak konsisten). Suatu pagi, saat menyeruput kopi yang tingkat kepahitannya ia ukur dengan presisi setara ahli kimia nuklir, pot bunga kesayangannya mulai bergetar pelan. Bukan getaran truk sampah yang biasa lewat, tapi getaran halus, ritmis, seolah-olah tanah di bawah pot itu sedang mencoba melakukan tarian salsa yang sangat malu-malu.
+
+Dalam beberapa hari, fenomena ini menyebar. Trotoar berdesir lembut. Taman kota tampak bergelombang seperti karpet murahan yang dipasang terburu-buru. Dan yang paling mengganggu, lapangan golf eksklusif di pinggir kota—tempat para eksekutif membahas merger bernilai triliunan sambil berusaha memukul bola kecil ke lubang yang jauhnya tidak masuk akal—mulai menunjukkan pola-pola aneh di *greens*-nya, seolah-olah seorang seniman surealis mabuk telah mencoba menggambar peta sistem pencernaan paus sperma.
+
+Penyebabnya? Cacing tanah. Bukan cacing tanah biasa yang Anda temukan saat menggali kebun untuk menanam tomat (yang kemudian Anda lupakan dan mati kekeringan). Ini adalah cacing tanah dalam jumlah yang secara statistik mustahil. Miliaran, mungkin triliunan, semuanya menggeliat serempak tepat di bawah permukaan kota yang sudah padatnya minta ampun itu.
+
+## Kementerian Urusan Bawah Tanah dan Gangguan Ringan
+
+Pemerintah Megapolis Prime, setelah melalui serangkaian rapat darurat yang lebih banyak diisi dengan perdebatan sengit tentang jenis biskuit yang cocok untuk rapat daripada solusi konkret, akhirnya membentuk sebuah badan baru: Kementerian Urusan Bawah Tanah dan Gangguan Ringan (KUBGR). Kepala departemen yang baru diangkat adalah seorang pria bernama Profesor Herman Wicaksono, seorang ahli biologi tanah yang reputasinya lebih banyak dibangun di atas kemampuannya menjelaskan siklus hidup jamur lendir dengan antusiasme yang menular daripada pengalaman praktis menangani krisis cacing berskala epik.
+
+Profesor Herman, dengan kacamata tebal dan dasi kupu-kupu yang selalu sedikit miring, segera membentuk tim "Pengamat Perilaku Annelida Urban". Tugas mereka: mengamati cacing-cacing itu dan mencari tahu apa maunya. Tim ini menghabiskan minggu-minggu pertama mereka dengan memasang mikrofon sensitif di berbagai lubang di tanah, berharap menangkap semacam komunikasi cacing—mungkin dengungan frekuensi rendah atau ketukan kode Morse yang rumit.
+
+"Saya yakin mereka mencoba memberi tahu kita sesuatu," kata Profesor Herman dalam konferensi pers pertamanya, sambil menunjuk grafik rumit yang menampilkan pola geliat cacing yang tampak seperti coretan anak TK yang terlalu banyak minum soda. "Mungkin sebuah peringatan filosofis tentang kerapuhan ekosistem, atau bisa jadi mereka hanya ingin memberitahu kita bahwa saluran pipa di Jalan Merdeka nomor 12 bocor lagi."
+
+Narator internal Profesor Herman, yang berbicara kepadanya dengan suara mirip komentator film dokumenter alam yang terlalu bersemangat, terus meyakinkannya bahwa cacing-cacing ini adalah kunci untuk memahami makna hidup, alam semesta, dan segalanya—atau setidaknya, alasan mengapa tagihan airnya bulan ini begitu tinggi. Ini membuat Profesor Herman cenderung mengabaikan laporan dari tim lapangannya yang menunjukkan korelasi aneh antara intensitas geliat cacing dengan kepadatan bangunan di atasnya.
+
+## Teori Konspirasi dan Umpan Merah Busuk
+
+Sementara KUBGR sibuk mencoba menguraikan "pesan" cacing, teori-teori alternatif bermunculan di kalangan masyarakat. Sebuah stasiun radio lokal yang terkenal dengan program tengah malamnya yang membahas "fakta-fakta tersembunyi yang tidak ingin Anda ketahui" mulai menyebarkan gagasan bahwa ini semua adalah ulah Manusia Tikus Tanah—makhluk mitos urban yang konon hidup di gorong-gorong dan bertanggung jawab atas hilangnya kaus kaki ganjil dari mesin cuci. Teori ini, meskipun absurd, menjadi umpan merah yang sangat efektif, mengalihkan perhatian publik dari masalah yang sebenarnya. Orang-orang lebih sibuk memasang perangkap tikus raksasa di saluran pembuangan daripada mempertanyakan mengapa kota mereka dibangun begitu padat hingga tanahnya sendiri pun merasa sesak.
+
+Di tengah kebingungan ini, seorang insinyur sipil muda bernama Ratna, yang bekerja di departemen perencanaan kota dan memiliki alergi unik terhadap birokrasi, mulai menyusun teorinya sendiri. Dia memperhatikan bahwa geliat cacing paling intens terjadi di area dengan gedung-gedung pencakar langit tertinggi dan populasi terpadat. Tanah di bawah area ini, menurut perhitungannya yang didukung oleh data seismik minor yang diabaikan KUBGR, secara harfiah mengalami kompresi.
+
+"Ini bukan pesan kosmik," jelas Ratna dalam sebuah memo internal yang kemungkinan besar akan hilang di tumpukan berkas tak berujung. "Ini fisika dasar. Kita telah membebani tanah ini dengan begitu banyak beton, baja, dan manusia yang berdesak-desakan hingga ruang gerak di bawah tanah menyusut. Cacing-cacing itu tidak mengirim pesan, mereka hanya... tidak punya tempat lagi untuk menggeliat dengan nyaman!"
+
+## Kompresi Populasi dan Cacing yang Terjepit
+
+Bayangkan menjadi seekor cacing tanah. Hidup Anda sederhana: makan tanah, mengeluarkan tanah yang lebih baik, dan sesekali menghindari paruh burung lapar. Sekarang bayangkan dunia Anda perlahan-lahan diremas dari atas oleh tekanan ribuan ton bangunan dan jutaan pasang kaki yang mondar-mandir. Ruang gerak Anda menyempit. Rekan-rekan cacing Anda semakin berdesakan. Satu-satunya cara untuk mendapatkan sedikit ruang pribadi adalah dengan menggeliat lebih keras, berharap bisa mendorong tetangga Anda sedikit menjauh. Kalikan ini dengan triliunan cacing, dan Anda mendapatkan fenomena geliat massal yang membuat permukaan kota bergetar.
+
+Profesor Herman, tentu saja, menolak teori Ratna. "Terlalu sederhana," katanya, sambil kembali menatap grafik geliat cacingnya yang kini ia yakini membentuk peta bintang konstelasi yang belum ditemukan. "Pasti ada makna yang lebih dalam. Mungkin cacing-cacing ini sedang melakukan protes terkoordinasi terhadap kurangnya fasilitas daur ulang kompos di tingkat kota."
+
+Kenyataannya jauh lebih banal dan, dalam gaya khas alam semesta yang ironis, jauh lebih mengkhawatirkan. Kepadatan penduduk Megapolis Prime telah mencapai titik di mana dampaknya tidak hanya terasa oleh manusia dalam bentuk kemacetan lalu lintas abadi dan harga sewa apartemen yang membuat orang mempertanyakan pilihan hidupnya, tetapi juga oleh makhluk paling rendah hati di bawah kaki mereka. Cacing-cacing itu adalah korban tak terlihat dari ambisi manusia untuk membangun lebih tinggi dan menjejalkan lebih banyak orang ke dalam ruang yang semakin sempit.
+
+Pada akhirnya, solusi yang diadopsi KUBGR bukanlah mengurangi kepadatan penduduk atau membangun kota yang lebih berkelanjutan. Mereka memutuskan untuk menyiarkan musik klasik yang menenangkan melalui pengeras suara bawah tanah, berdasarkan teori Profesor Herman bahwa cacing mungkin hanya stres. Anehnya, geliat itu sedikit berkurang—bukan karena cacingnya menikmati Mozart, tetapi kemungkinan besar karena getaran musik secara kebetulan mengendurkan tanah yang terkompresi untuk sementara waktu.
+
+Megapolis Prime terus membangun ke atas. Warganya terus berdesakan. Dan di bawah sana, triliunan cacing tanah terus menggeliat, terjepit oleh beban dunia di atas mereka, sebuah metafora sempurna untuk kondisi manusia modern yang terlalu sibuk mendengarkan musik klasik bawah tanah untuk menyadarinya.
+
+---
+**Illustration:** "A cross-section view of a ridiculously overcrowded city, showing giant skyscrapers pressing down on the soil. Below ground, countless earthworms are comically squashed together, wiggling frantically in the compressed earth, looking annoyed rather than distressed. One worm wears a tiny hard hat slightly askew. Above ground, oblivious city dwellers rush about, while a lone scientist (Professor Herman) peers intently into a hole in the pavement with a large, old-fashioned ear trumpet."

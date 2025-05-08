@@ -1,0 +1,42 @@
+# Misteri Kacang Mengkilap di Tepi Kolam Butek
+
+## Profesor dan Obsesi Basah
+
+Profesor Alistair Finchley adalah seorang pria yang mendedikasikan hidupnya pada misteri-misteri kecil kehidupan urban. Bukan misteri besar seperti siapa yang mencuri sendok teh terakhir dari ruang dosen atau mengapa mesin fotokopi selalu kehabisan tinta tepat sebelum tenggat waktu proposal penelitian, melainkan misteri yang lebih berbulu atau bersisik. Spesialisasinya, setidaknya menurut papan nama di pintunya yang sedikit miring, adalah "Ekologi Perilaku Aneh di Lingkungan Buatan Manusia". Saat ini, fokusnya tertuju pada kolam kecil nan butek di Taman Kencana Asri, sebuah area hijau yang lebih terkenal karena bangku-bangkunya yang reyot dan populasi merpati yang terlalu percaya diri daripada keanekaragaman hayatinya.
+
+Objek obsesi terbarunya adalah seekor tupai—yang ia beri nama kode Squeaky atas dasar suara decitannya yang khas saat hampir tertimpa ranting busuk—dan seekor sidat—dijuluki Slimy karena alasan yang cukup jelas. Profesor Finchley, bersenjatakan teropong murahan, buku catatan yang ternoda kopi, dan kesabaran seorang santo yang menunggu bus terakhir, telah menghabiskan tiga minggu terakhir mengamati interaksi yang membingungkan antara mamalia pengerat dan ikan memanjang tersebut.
+
+Squeaky memiliki kebiasaan yang aneh. Alih-alih mengubur kacang eknya (sejenis kacang ek hibrida langka hasil persilangan tak sengaja antara pohon taman lokal dan varietas impor yang dibawa turis) seperti tupai waras lainnya, ia justru sering terlihat menjatuhkannya dengan sengaja di dekat lubang pipa pembuangan tua di tepi kolam. Tepat di area kekuasaan Slimy. Awalnya, Profesor Finchley menganggapnya sebagai kecerobohan tupai, atau mungkin, dalam lonjakan imajinasi akademis, sebuah bentuk penandaan teritorial yang belum terdokumentasi. "Mungkin aroma kacang ek," gumamnya pada buku catatannya, "memberi sinyal batas wilayah kepada spesies air. Sebuah hipotesis yang revolusioner!"
+
+## Teori Berkembang Biak Lebih Cepat dari Alga Kolam
+
+Hari demi hari, pengamatan Profesor Finchley semakin intens. Squeaky akan mendekati tepi air, mengintai sekeliling seolah-olah sedang melakukan transaksi ilegal, lalu *plop*, sebuah kacang ek hibrida mendarat dekat pipa. Tak lama kemudian, Slimy, yang biasanya hanya terlihat sebagai bayangan licin di dasar keruh, akan muncul. Sidat itu tidak memakan kacang tersebut, setidaknya tidak pada awalnya. Ia hanya akan menyenggolnya sedikit dengan moncongnya, mungkin dua atau tiga kali, sebelum kembali menyelam ke kegelapan.
+
+Teori Profesor Finchley mulai berkembang biak lebih cepat dari alga di kolam itu sendiri. Mungkinkah ini simbiosis mutualisme yang belum pernah terjadi sebelumnya? Apakah tupai memberi peringatan bahaya pada sidat dengan kacang, dan sidat membalasnya dengan... yah, Profesor Finchley belum sampai pada bagian itu. Atau jangan-jangan, ini adalah bentuk komunikasi antarspesies yang kompleks? Kode Morse berbasis kacang? Sebuah bahasa rahasia yang hanya dimengerti oleh tupai pohon dan penghuni dasar kolam?
+
+Dipenuhi semangat penemuan, Profesor Finchley menyajikan temuan awalnya dalam pertemuan bulanan Kelompok Naturalis Amatir Setempat. Audiensnya, yang terdiri dari tiga pensiunan pengamat burung dan seorang wanita yang bersikeras bahwa ia bisa berbicara dengan tanaman potnya, mendengarkan dengan sopan tetapi skeptis. Pertanyaan yang diajukan lebih banyak berkisar pada apakah Profesor Finchley sudah mencoba memberi makan merpati dengan jenis biji baru daripada implikasi komunikasi tupai-sidat. Merasa sedikit kecil hati tetapi tidak patah semangat, Profesor Finchley menggandakan usahanya. Ia mulai membawa termos kopi yang lebih besar dan mengabaikan tumpukan data navigasi merpati yang semakin meninggi di mejanya. "Merpati bisa menunggu," tekadnya, "Revolusi ekologi perilaku sedang berlangsung di kolam butek ini!"
+
+## Momen Pencerahan yang Licin
+
+Terobosan datang pada suatu Selasa pagi yang mendung, ketika udara terasa lembap dan bau samar pupuk kompos menguar dari petak bunga terdekat. Profesor Finchley, yang hampir tertidur di balik semak rhododendron, tersentak bangun oleh suara *plop* yang familier. Squeaky baru saja menjatuhkan kacang ek hibridanya yang berharga. Kali ini, reaksi Slimy berbeda. Sidat itu muncul lebih cepat, moncongnya membuka sedikit lebih lebar dari biasanya, dan *glek*, kacang itu lenyap ditelan bulat-bulat.
+
+"Astaga!" bisik Profesor Finchley, hampir menjatuhkan teropongnya. "Predasi! Selama ini aku salah! Ini adalah hubungan predator-mangsa yang aneh, di mana mangsa secara sukarela menyerahkan diri dalam bentuk kacang!"
+
+Namun, kebingungannya belum selesai. Beberapa saat kemudian, Slimy muncul kembali ke permukaan. Dengan gerakan menggeliat yang aneh, sidat itu memuntahkan kembali kacang ek tersebut ke tepi kolam. Tapi kacang itu tidak lagi sama. Ia kini berkilauan, tertutup lapisan lendir tipis yang membuatnya tampak seperti perhiasan aneh dari dasar kolam. Squeaky, tanpa ragu, menyambar kacang yang telah dipoles itu dan melesat pergi secepat kilat.
+
+Pikiran Profesor Finchley berputar. Ini bukan predasi. Ini... ini semacam layanan pemolesan? Didorong oleh rasa penasaran yang tak tertahankan, ia memutuskan untuk melanggar protokol observasi pasifnya. Ia mengikuti Squeaky, menyelinap di antara pepohonan dan bangku taman yang lapuk. Tupai itu membawanya ke bagian taman yang paling terabaikan, tempat semak belukar tumbuh liar dan sampah daun menumpuk setinggi lutut. Di sana, tersembunyi di balik rumpun bambu kuning yang merana, berdiri sebuah kotak sinyal kereta api miniatur tua yang berkarat, sisa dari atraksi taman yang telah lama terlupakan.
+
+Dan inilah puncak absurditasnya: Squeaky, dengan cekatan menggunakan cakarnya, mengoleskan kacang ek yang baru dipoles dan berlendir itu ke engsel pintu kotak sinyal yang berkarat. Lendir sidat itu rupanya berfungsi sebagai pelumas alami yang sempurna. Tupai itu kemudian mencoba menarik tuas kecil di dalam kotak sinyal, yang berderit protes tetapi bergerak sedikit lebih lancar berkat aplikasi 'pelumas sidat' barusan.
+
+## Epilog Akademis yang Dipertanyakan
+
+Profesor Alistair Finchley berdiri terpaku, teropongnya tergantung lemas di lehernya. Seluruh teorinya tentang simbiosis, komunikasi antarspesies, dan penandaan teritorial hancur berkeping-keping, digantikan oleh kenyataan yang jauh lebih aneh: seekor tupai mempekerjakan seekor sidat sebagai pemoles kacang untuk proyek restorasi mekanik pribadinya yang tidak dapat dijelaskan.
+
+Ia kembali ke kantornya, mengabaikan tatapan bertanya dari merpati di jendela, dan mulai menulis. Makalahnya, yang berjudul bombastis "Studi Kasus Sistem Barter Antarspesies untuk Keperluan Pemeliharaan Mekanis: Interaksi Tak Lazim antara *Sciurus carolinensis* dan *Anguilla anguilla* di Habitat Urban", dikirimkan ke selusin jurnal ilmiah terkemuka. Semuanya menolak dengan sopan, beberapa menyarankan agar Profesor Finchley mengambil cuti panjang atau mungkin mempertimbangkan bidang penelitian yang berbeda, seperti pola tidur lumut kerak.
+
+Namun, makalah itu bocor ke internet dan menjadi sensasi kecil di forum-forum yang didedikasikan untuk misteri yang belum terpecahkan dan teori konspirasi hewan. Profesor Finchley, meskipun karier akademisnya sedikit ternoda, menemukan ketenaran baru sebagai "Pria Tupai-Sidat".
+
+Kadang-kadang, ia masih kembali ke kolam butek itu, bukan lagi sebagai peneliti yang bersemangat, tetapi sebagai pengamat yang pasrah pada keanehan alam semesta. Ia akan melihat Squeaky menjatuhkan kacang, Slimy memolesnya, dan membayangkan kotak sinyal tua itu semakin hari semakin tidak berkarat, siap untuk memberi sinyal entah pada apa, entah kapan. "Yah," gumamnya pada seekor merpati yang hinggap di dekatnya, "Setidaknya ini lebih menarik daripada menghitung berapa kali kalian menabrak jendela." Merpati itu hanya memiringkan kepalanya, mungkin merenungkan misteri mengapa manusia begitu terobsesi dengan hal-hal yang jelas-jelas tidak melibatkan remah roti.
+
+---
+**Illustration:** "A slightly disheveled professor wearing a tweed jacket peers through cheap binoculars from behind a bush at a murky pond edge. A squirrel nervously drops a shiny, slimy acorn onto the bank, while an eel emerges slightly from the water, looking expectantly at the squirrel. In the background, vaguely visible through overgrown foliage, is a ridiculously tiny, rusty miniature railway signal box."

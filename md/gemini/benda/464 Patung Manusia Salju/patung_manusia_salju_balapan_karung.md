@@ -1,0 +1,52 @@
+# Festival Salju Karung Goni Tahunan
+
+## Tentang Sebuah Tradisi yang Dipertanyakan Relevansinya
+
+Di sudut peradaban yang lebih dikenal karena kemacetan pipa saluran pembuangan daripada pencapaian budayanya, Kompleks Perumahan Griya Tentram Sejahtera (nama yang ironisnya dipilih oleh pengembang yang kabur membawa dana fasilitas umum) memiliki satu tradisi tahunan yang bersikeras untuk tetap ada: Festival Salju Karung Goni. Jangan tanya mengapa salju dan karung goni, dua entitas yang secara iklim dan filosofis berseberangan, disatukan. Panitia pertama, yang konon mendapat ilham setelah terlalu banyak minum es sirop rasa durian di tengah terik matahari sambil membaca katalog alat pertanian, telah lama pindah ke planet lain (atau setidaknya, begitulah rumor yang beredar di grup WhatsApp RT).
+
+Yang jelas, acara ini kini dipegang oleh Barnaby Ginting, seorang pria yang dedikasinya pada acara komunitas hanya bisa disaingi oleh obsesinya pada simetri lipatan taplak meja dan ketepatan jadwal pembuangan sampah. Bagi Barnaby, Festival Salju Karung Goni bukanlah sekadar ajang senang-senang warga; ini adalah sebuah *performa seni partisipatif* yang harus menyeimbangkan "keagungan beku seni pahat efemeral" dengan "dinamika kinetik kompetisi agraris". Terjemahan bebasnya: dia ingin patung manusia salju yang keren dan balapan karung yang seru, dan keduanya harus terjadi secara bersamaan tanpa saling mengganggu, sebuah ambisi yang setara dengan mencoba mengajari kucing bermain catur kuantum.
+
+Tahun ini, pusat "keagungan beku" adalah karya Eustace Pengkor, seniman lokal yang reputasinya dibangun di atas medium-medium yang mudah lenyap seperti es, pasir pantai saat pasang, dan anggaran pemerintah daerah. Patung salju Eustace, yang diberi judul ambisius "Refleksi Jiwa dalam Kepingan Beku Menatap Absurditas Perlombaan Fana", sama sekali tidak mirip manusia salju. Bentuknya lebih menyerupai gumpalan awan yang sedang mengalami krisis identitas, dengan beberapa tonjolan acak dan sebuah wortel yang tertancap di posisi yang secara anatomis maupun artistik sangat membingungkan. Eustace mengklaim itu melambangkan "pencarian makna di tengah entropi universal", sementara anak-anak kecil lebih sering menyebutnya "Pak Kentang Aneh Kedinginan".
+
+Barnaby, di sisi lain, sibuk memberikan pengarahan kepada calon peserta balapan karung. "Mohon diperhatikan," katanya dengan nada seorang jenderal yang menjelaskan strategi invasi pada pasukan semut, "Regulasi Karung Goni Internasional (RKGI), yang baru saja kami ratifikasi subuh tadi melalui pemungutan suara daring darurat, Pasal 7 Ayat 3b, menyatakan bahwa teknik lompatan 'Gaya Kanguru Kebingungan' secara resmi dilarang karena dianggap tidak efisien secara aerodinamis dan kurang menghormati martabat karung itu sendiri." Para peserta, yang mayoritas terdiri dari bapak-bapak berdaster rumah dan remaja yang dipaksa orang tua, hanya mengangguk-angguk pasrah, lebih khawatir soal apakah hadiahnya masih berupa voucher belanja atau sudah diganti kupon pijat refleksi.
+
+## Intrik Dingin dan Tekstil Meragukan
+
+Ketegangan mulai terasa di udara, bercampur dengan aroma samar kembang api gagal dari perayaan tahun baru beberapa minggu lalu. Eustace Pengkor berpatroli di sekitar mahakaryanya dengan ekspresi seorang penjaga museum yang mendapati pengunjung mencoba menjilat lukisan Monalisa. "Getaran itu, Barnaby! Getaran dari lompatan-lompatan barbar itu akan mengganggu kohesi molekuler salju!" serunya, menunjuk ke arah lintasan balap yang hanya berjarak beberapa meter dari patungnya.
+
+"Eustace, tenanglah," balas Barnaby, sambil merapikan kerah jaketnya yang sebenarnya sudah rapi. "Lintasan itu sudah dikalkulasi dengan cermat untuk meminimalkan resonansi seismik. Lagipula, rute mengitari patungmu adalah bentuk *penghormatan* tertinggi. Anggap saja para pelompat itu sedang melakukan tarian ritual mengelilingi totem modern." Eustace hanya mendengus, sebuah suara yang mirip ban kempes di tengah badai salju.
+
+Sementara itu, Barnaby punya kekhawatiran lain. "Salju tahun ini terasa... rapuh," gumamnya pada diri sendiri sambil menusuk-nusuk gundukan salju dengan jari telunjuk. "Kurang padat. Mungkin kandungan mineral air hujannya berubah?" Tak hanya itu, karung goni yang baru datang dari vendor langganan—sebuah perusahaan bernama "Goni Jaya Abadi Selamanya Tekstil"—terasa aneh. "Agak licin di bagian dalamnya," pikir Barnaby. "Mungkin teknik penenunan baru? Atau mereka salah kirim spesifikasi?" Detail-detail kecil ini mengusiknya, seperti remah biskuit di dalam kaus kaki.
+
+Kecurigaan akan sabotase mulai menyebar lebih cepat dari gosip di pasar pagi. Wortel hidung (atau entah apa itu) patung Eustace tiba-tiba hilang. Seutas tali rafia pembatas lintasan ditemukan terpotong rapi. Barnaby langsung mencurigai Eustace yang mungkin ingin menggagalkan balapan demi melindungi seninya. Eustace, sebaliknya, menuduh Barnaby sengaja menciptakan insiden agar perhatian teralih dari "kualitas salju yang substandard". Beberapa warga bahkan menyalahkan Pak Bejo dari RT sebelah, yang terkenal iri dengan popularitas Festival Salju Karung Goni Griya Tentram Sejahtera. Semua orang sibuk saling tuduh, sementara pelaku sebenarnya—seekor tupai kleptomania yang mengira wortel itu camilan dan tali rafia itu bahan sarang yang trendi—sudah menikmati hasil jarahannya di atas pohon mangga.
+
+## Klimaks yang Licin dan Meleleh
+
+Hari H tiba. Udara dingin menggigit, tapi semangat warga (atau setidaknya rasa penasaran mereka) cukup hangat. Eustace berdiri kaku di samping "Refleksi Jiwa", tampak seperti ia sedang bermeditasi tentang ketidakkekalan materi sambil menahan keinginan untuk membungkus patungnya dengan selimut listrik.
+
+Barnaby naik ke podium darurat (dua peti kayu bekas buah) dan memulai pidato pembukaannya. Ia berbicara panjang lebar tentang sejarah balap karung dari zaman Mesir Kuno (klaim yang sangat diragukan), evolusi seni patung salju dari sekadar gumpalan menjadi "ekspresi filosofis", dan pentingnya acara komunitas dalam "menjalin kembali benang-benang kohesi sosial yang terkoyak oleh modernitas". Ia bahkan mengutip filsuf Yunani fiktif bernama Karunglos dari Goniapolis. Pidatonya baru berhenti ketika mikrofonnya mulai mengeluarkan suara mendengung aneh, kemungkinan karena baterainya menyerah pada suhu dingin atau pada kebosanan.
+
+"Baiklah! Para peserta, siap di garis start!" seru Barnaby, mencoba mengembalikan antusiasme. Peluit ditiup. Peserta pertama, seorang pemuda bernama Dodo yang terkenal antusias tapi koordinasinya setara gurita mabuk darat, melompat penuh semangat ke dalam karungnya.
+
+Detik berikutnya adalah simfoni kekacauan dalam gerakan lambat. Begitu kaki Dodo mendarat di dasar karung, ia langsung kehilangan keseimbangan seolah menginjak kulit pisang kosmik. Karung itu meluncur tak terkendali di atas salju tipis, membawanya melesat—bukan ke depan—tapi menyamping, langsung menuju mahakarya Eustace Pengkor.
+
+*KRAAAK!*
+
+Suara itu lebih menyedihkan daripada indah. "Refleksi Jiwa dalam Kepingan Beku Menatap Absurditas Perlombaan Fana" kini benar-benar merefleksikan absurditas dan kefanaan. Patung itu hancur berkeping-keping, menyisakan gundukan salju menyedihkan dan wortel yang entah bagaimana kini menancap di sepatu Dodo.
+
+## Epilog yang Tidak Kalah Absurdnya
+
+Eustace tidak berteriak. Ia hanya mengeluarkan desahan panjang yang seolah mengandung semua kekecewaan para seniman sepanjang sejarah. Barnaby Ginting membeku sesaat, wajahnya pucat pasi seperti salju yang baru turun, sebelum akhirnya panik.
+
+Investigasi singkat dan agak teatrikal pun dilakukan. Dodo, yang masih syok dengan wortel di sepatunya, bersumpah ia tidak sengaja. Sabotase dikesampingkan. Lalu Barnaby teringat sesuatu. Ia mengambil salah satu karung goni dari tumpukan. "Ini dia!" serunya. Bagian dalam karung itu terasa licin, hampir seperti dilapisi sesuatu.
+
+Telepon ke vendor "Goni Jaya Abadi Selamanya Tekstil" mengungkap kebenaran yang banal sekaligus konyol. Rupanya, karena kehabisan stok benang goni standar, mereka menggunakan sisa bahan terpal murah yang kebetulan memiliki lapisan anti-air tipis di satu sisi. Mereka lupa memberitahu Barnaby, menganggapnya "fitur tambahan". Kombinasikan itu dengan permukaan salju yang memang agak licin dan struktur patung Eustace yang pada dasarnya adalah tumpukan kepingan es yang berdoa agar tetap bersatu, maka bencana kecil itu tak terhindarkan.
+
+Balapan karung resmi dibatalkan. Namun, Barnaby, dalam upaya menyelamatkan muka dan memanfaatkan kerumunan yang sudah terlanjur datang, mengumumkan acara pengganti: "Lomba Tatap Khidmat Puing-Puing Patung Salju". Anehnya, semua orang ikut serta, berdiri dalam keheningan canggung menatap gundukan salju yang hancur, seolah sedang menghadiri pemakaman es krim raksasa.
+
+Eustace Pengkor, secara mengejutkan, menemukan pencerahan. "Ah! Ini dia!" katanya sambil menunjuk puing-puing. "Bukan kehancuran, tapi *dekonstruksi*! Ini adalah metafora visual tentang kerapuhan eks… eh, maksudku, kerapuhan harapan di dunia modern!" Ia bahkan mulai memunguti kepingan salju untuk proyek seni barunya, "Fragmen Jiwa yang Mencair".
+
+Festival Salju Karung Goni tahun itu berakhir tanpa pemenang balapan, namun meninggalkan cerita yang akan dikenang (atau coba dilupakan) selama bertahun-tahun. Barnaby Ginting? Ia sudah sibuk merencanakan festival tahun depan, lengkap dengan spesifikasi karung goni setebal tiga halaman dan proposal untuk mendatangkan mesin pembuat salju berkualitas "Alpine Grade A++". Karena bagi Barnaby, tradisi absurd harus tetap berjalan, tak peduli berapa banyak patung salju atau kewarasan yang harus dikorbankan.
+
+---
+**Illustration:** "A comical winter scene in a suburban neighborhood. A bizarre, abstract snowman sculpture, resembling a lumpy cloud with a misplaced carrot, has just shattered into pieces. A young man wearing a silly hat is sprawled on the ground, tangled in a burlap sack with a carrot stuck to his shoe. Standing nearby, an overly serious man in a thick parka (Barnaby) looks horrified, while another man with an artist's beret (Eustace) stares at the snowy debris with a look of sudden, dramatic inspiration. Other residents in the background look on with mixed expressions of shock, confusion, and mild amusement. Cartoonish, slightly exaggerated style."

@@ -1,0 +1,46 @@
+# Vas Kuno Penyanyi Sumbang
+
+## Kegemaran yang Sedikit Miring
+
+Barnaby Crocket adalah seorang pria yang dunianya berputar pada dua poros yang agak tidak stabil: koleksi piringan hitam musik pop Indonesia era pra-1960-an miliknya yang membengkak hingga mengancam integritas struktural lantai dua rumahnya, dan koleksi keramik antik Sumatera yang sama luasnya (dan jauh lebih mudah pecah). Rumahnya adalah perpaduan aneh antara museum pribadi dan lokasi yang sangat mungkin mengalami longsoran artefak jika ada yang bersin terlalu keras. Aktivitas Barnaby ini diawasi dengan ketelitian seekor elang oleh tetangganya, Nyonya Periwinkle, seorang wanita yang tampaknya menjadikan pengamatan keeksentrikan Barnaby sebagai pengganti program televisi berkualitas.
+
+Suatu Selasa yang lembap, ketika udara terasa seperti sup ayam basi, Barnaby berhasil mendapatkan dua item baru. Pertama, sebuah kendi air keramik yang tampak biasa saja, sedikit somplak di bagian bibir, dari sebuah lelang daring yang deskripsinya hanya berbunyi: "Pot Tua, Mungkin Sumatra, Kadang Bunyi". Sumber deskripsi yang meragukan ini seharusnya menjadi peringatan, tetapi bagi Barnaby, itu adalah undangan. Kedua, sebuah piringan hitam 45 RPM yang sangat langka: "Senandung Rindu di Malam Kelabu" oleh biduan yang namanya telah lama dilupakan, Rudy Ramalama – seorang penyanyi yang terkenal karena jangkauan vokalnya yang sempit dan kemampuannya untuk secara konsisten meleset seperempat nada di setiap lagu.
+
+## Misteri Resonansi Keramik
+
+Kehidupan Barnaby yang relatif tenang (jika berantakan) berubah menjadi sedikit lebih aneh dari biasanya. Ketika ia memutuskan untuk memutar mahakarya Rudy Ramalama dengan volume yang cukup untuk membuat kucing Nyonya Periwinkle mempertimbangkan pindah ke kecamatan lain, sesuatu terjadi. Kendi baru itu – kendi yang "Kadang Bunyi" – mulai berdengung. Bukan dengungan keras, melainkan getaran rendah yang samar, seolah-olah kendi itu sedang mencoba bersenandung tetapi lupa liriknya.
+
+Barnaby, tentu saja, langsung melompat ke kesimpulan yang paling logis menurut standarnya: kendi itu terhubung secara mistis dengan jiwa Rudy Ramalama melalui frekuensi emosional yang terkandung dalam "Senandung Rindu di Malam Kelabu". Ia mencoba lagu lain. "Bengawan Solo"? Tidak ada reaksi. "Keroncong Kemayoran"? Kendi itu tetap diam membisu. Bahkan lagu hit internasional seperti "Rock Around the Clock" hanya menghasilkan keheningan yang menghina. Hanya Rudy Ramalama, dengan nyanyiannya yang sumbang, yang bisa membuat kendi itu 'bernyanyi'.
+
+Obsesi Barnaby mencapai tingkat baru. Ia mulai berbicara pada kendi itu, memainkannya lagu yang sama berulang-ulang, mencoba berbagai intonasi dan volume. Di seberang jalan, Nyonya Periwinkle, yang teleskopnya kini secara permanen diarahkan ke jendela ruang tamu Barnaby, mulai menyebarkan desas-desus yang menarik. Versi pertama melibatkan Barnaby berkomunikasi dengan arwah leluhur melalui perantara gerabah. Versi kedua, yang lebih populer di grup gosip ibu-ibu kompleks, menyatakan Barnaby sedang mencoba mengajarkan kendi itu bernyanyi duet dengannya.
+
+Merasa membutuhkan validasi ilmiah (atau setidaknya sesuatu yang terdengar ilmiah), Barnaby menghubungi Dr. Quentin Quibble, seorang pria yang menyebut dirinya "Arkeolog Sonik". Kualifikasi Dr. Quibble tampaknya sebagian besar terdiri dari kepemilikan koleksi jaket tweed yang mengkhawatirkan dan kemampuan untuk menyisipkan kata-kata seperti "harmonik resonansi interdimensional" ke dalam percakapan normal tanpa tersipu.
+
+Dr. Quibble tiba dengan serangkaian peralatan yang tampak seperti hasil persilangan antara laboratorium fisika tahun 1950-an dan dapur yang meledak. Mereka memulai "eksperimen". Ini melibatkan memukul garpu tala di dekat kendi, memvariasikan volume lagu Rudy Ramalama dari bisikan hingga tingkat yang membuat plester langit-langit rontok, dan, atas desakan Dr. Quibble, menempatkan berbagai jenis biskuit di sekitar kendi "untuk mengukur penyerapan getaran gula ambien". Hasilnya? Kendi itu terus berdengung samar hanya saat lagu Rudy diputar, dan biskuit-biskuit itu tetap tidak termakan.
+
+Di tengah kekacauan sonik ini, muncul sosok baru: Silas Sharp. Berpakaian necis dengan setelan yang terlalu mengkilap untuk lingkungan pinggiran kota yang sederhana itu, Sharp menyatakan dirinya sebagai kolektor keramik langka. Ia menunjukkan minat yang sangat besar pada kendi somplak milik Barnaby, menawarkan harga yang naik secara eksponensial dari "cukup untuk makan siang" menjadi "cukup untuk membeli makan siang untuk seluruh tim sepak bola". Sharp mengklaim kendi itu adalah artefak tak ternilai dari "Kesultanan Bernyanyi Sungaipenuh", sebuah entitas sejarah yang bahkan Dr. Quibble (yang mengklaim tahu segalanya tentang segalanya) belum pernah dengar.
+
+## Kebenaran yang Mengecewakan (dan Sedikit Memalukan)
+
+Klimaks terjadi pada suatu sore yang gerah. Dr. Quibble, dalam upaya terakhir yang putus asa, memutuskan untuk memutar "Senandung Rindu di Malam Kelabu" melalui amplifier gitar tua yang ia temukan di gudang Barnaby, dengan volume disetel ke "Mengguncang Gigi". Hasilnya spektakuler, tetapi tidak seperti yang diharapkan. Kendi itu tidak hanya berdengung; ia bergetar hebat seolah sedang mengalami kejang keramik. Lalu, dengan bunyi 'klik' yang memuaskan, sebuah panel kecil yang tersembunyi di bagian bawahnya terbuka.
+
+Tidak ada permata kuno. Tidak ada gulungan papirus berisi kebijaksanaan yang hilang. Yang ada hanyalah sebuah mekanisme perekam kaset mini yang sudah berkarat, tampak seperti produk teknologi akhir 1970-an, yang dipasang secara kasar ke dalam rongga kendi. Pita kasetnya sudah lapuk menjadi serpihan cokelat yang menyedihkan.
+
+Dr. Quibble, wajahnya memerah secemerlang jaket tweed terbarunya, bergumam sesuatu tentang Kesultanan Bernyanyi yang mungkin merupakan "kekeliruan interpretasi sejarah". Ia memeriksa mekanisme itu. "Ah," katanya, "teknologi pra-digital yang menarik. Tampaknya mekanisme penggerak pita ini bereaksi terhadap frekuensi audio yang sangat spesifik. Frekuensi yang, secara kebetulan, sangat dominan dalam... gaya vokal unik Tuan Ramalama."
+
+Saat itulah Silas Sharp menerobos masuk, setelannya sedikit kusut karena panik. "Berikan kendi itu padaku!" teriaknya. Ternyata, Sharp bukanlah kolektor. Dia adalah mantan *roadie* Rudy Ramalama yang menyimpan dendam selama puluhan tahun. Rudy, yang paranoid dan yakin semua orang berkomplot melawannya, rupanya memiliki kebiasaan menanam alat perekam murah di dalam replika keramik murahan (yang ia bagikan sebagai 'suvenir tur') untuk merekam percakapan secara diam-diam. Kendi spesifik *ini*, menurut Sharp, berisi rekaman percakapan di belakang panggung di Pekanbaru pada tahun 1978, di mana Rudy secara tidak sengaja mengungkapkan lokasi tempat ia menyembunyikan setumpuk... surat tilang parkir yang belum dibayar. Sharp telah dituduh sebagai biang keladi kekacauan parkir itu selama empat dekade terakhir dan membutuhkan bukti itu untuk membersihkan namanya. "Dengungan" itu hanyalah motor perekam tua yang bereaksi terhadap frekuensi vokal sumbang Rudy.
+
+## Gema Absurditas
+
+Barnaby, meskipun kecewa karena kendi itu tidak memiliki hubungan mistis dengan dunia musik lampau, merasa anehnya senang. Ia kini memiliki artefak sejarah pop Indonesia yang benar-benar unik, meskipun sejarahnya melibatkan tilang parkir, bukan sultan penyanyi.
+
+Silas Sharp mendapatkan mekanisme perekam itu (meskipun pitanya hancur, lokasi tilang disebutkan dengan jelas di awal sebelum percakapan lain dimulai) dan pergi sambil bergumam tentang keadilan yang tertunda dan kemungkinan menuntut Rudy Ramalama secara anumerta atas pencemaran nama baik terkait parkir ilegal.
+
+Dr. Quibble dengan sopan mencoba menagih Barnaby untuk "analisis keramik inter-frekuensi dan konsultasi penyerapan getaran biskuit", tetapi dengan cepat diantar ke pintu.
+
+Nyonya Periwinkle, tentu saja, menyebarkan versi final cerita tersebut: Barnaby telah berhasil membuka portal komunikasi dengan peradaban keramik alien menggunakan kekuatan musik pop jadul yang buruk, tetapi alien tersebut ternyata hanya tertarik pada masalah parkir di Bumi. Versi ini menjadi legenda lokal.
+
+Barnaby kembali ke dunianya yang penuh piringan hitam dan gerabah. Kendi itu kini duduk diam di rak, sebuah monumen bisu untuk absurditas Rudy Ramalama, paranoia, dan masalah parkir tahun 1978. Dan entah bagaimana, "Senandung Rindu di Malam Kelabu", ketika diputar lagi, terdengar sedikit kurang menyiksa, seolah kini membawa gema samar dari sebuah lelucon kosmik yang sangat, sangat lokal.
+
+---
+**Illustration:** "A middle-aged man in a cluttered room filled with vinyl records and pottery, gleefully holding a vinyl record labeled 'Rudy Ramalama' next to a slightly chipped ceramic water jug that has wires poking out of a hidden compartment, while a man in an overly bright tweed jacket points a bizarre scientific device resembling an egg whisk attached to a car battery at the jug, and a nosy neighbor woman peers through the window with binoculars, looking utterly bewildered."

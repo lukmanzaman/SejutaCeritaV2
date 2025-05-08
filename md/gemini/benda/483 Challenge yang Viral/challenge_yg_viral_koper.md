@@ -1,0 +1,55 @@
+# Gengsi Roda Koper di Simpang Takdir
+
+## Panggilan Absurd dari Grup WhatsApp
+
+Budi Santoso adalah pria yang hidupnya bisa digambarkan sebagai rangkaian rutinitas yang begitu presisi hingga membosankan. Sarapan roti tawar (selai kacang di hari Senin, Rabu, Jumat; meses coklat di Selasa, Kamis, Sabtu; hari Minggu bebas tapi biasanya berakhir dengan selai kacang lagi karena lupa beli meses), berangkat kerja melewati rute yang sama persis (bahkan lubang jalan yang sama ia hindari dengan sudut kemudi identik setiap hari), pulang, makan malam, menonton berita (yang isinya juga terasa berulang), lalu tidur. Siklus ini berjalan dengan keandalan yang menyaingi jam atom, namun tanpa sedikit pun kemeriahan.
+
+Hingga suatu Selasa sore yang gerah, notifikasi dari grup WhatsApp "Warga Guyub RW 05" mengusik ketenangannya yang monoton. Bukan pengumuman kerja bakti atau tagihan iuran keamanan, melainkan sebuah poster digital berwarna norak dengan font *Comic Sans* yang mengumumkan: "KEJUARAAN KOPER SPRINT NASIONAL (KKSN) 2024 - Tunjukkan Jiwa Kompetitifmu di Lintasan Beroda!". Di bawahnya, ada gambar buram seseorang yang tampak kesulitan mendorong koper yang sudah dimodifikasi dengan roda sepeda mini.
+
+Sesuatu dalam diri Budi—mungkin sisa-sisa semangat masa muda yang terkubur di bawah tumpukan laporan keuangan atau mungkin efek samping dari roti tawar berselai kacang—bergejolak. KKSN! Inilah jawabannya! Kesempatan untuk keluar dari mediokritas! Kesempatan untuk menjadi *seseorang*! Ia tak tahu siapa penyelenggaranya, di mana lintasannya, atau apa hadiahnya (selain "Piala Bergilir Kebanggaan" yang tampak seperti vas bunga bekas dicat emas di poster), tapi itu tidak penting. Yang penting adalah *challenge* itu sendiri. Viral! Pasti viral! (Meskipun satu-satunya tempat ia melihatnya adalah grup WA RW 05).
+
+Malam itu juga, garasi Budi berubah menjadi bengkel dadakan. Koper polikarbonat biru pudar kesayangannya, saksi bisu perjalanan dinas ke kota-kota yang namanya mirip satu sama lain, kini menjadi subjek eksperimen radikal. Menggunakan tiga roda sepeda anak bekas yang ia temukan di gudang (entah milik siapa), beberapa baut dan mur sisa rak buku, serta gagang sapu ijuk sebagai setang darurat, Budi mulai merakit "mesin balap"-nya. Istrinya hanya bisa menatap nanar dari ambang pintu garasi, bertanya-tanya apakah suaminya sedang mengalami krisis paruh baya atau sekadar terlalu banyak menghirup tiner saat mencoba mengecat ulang kopernya (catnya luntur dan malah membuat koper tampak seperti terserang penyakit kulit eksotis).
+
+"Ini bukan sekadar koper, Sayang," ujar Budi dengan mata berbinar, mengelap keringat di dahi dengan punggung tangan yang berlumur oli rantai sepeda. "Ini... ini 'Si Biru Kilat'! Tiket kita menuju... yah, sesuatu yang lebih dari sekadar diskon supermarket!" Istrinya hanya menghela napas dan kembali ke dalam rumah untuk memeriksa apakah asuransi jiwa Budi masih berlaku.
+
+## Arena Parkir dan Ambisi Beroda Tiga
+
+Hari perlombaan tiba, membawa serta aroma antusiasme yang aneh bercampur dengan bau debu konstruksi. Lokasi KKSN ternyata adalah area parkir *outdoor* dari "Megah Sentosa Mall", sebuah pusat perbelanjaan ambisius yang bangkrut bahkan sebelum sempat diresmikan sepenuhnya. Puing-puing sisa pembangunan, tumpukan ban bekas yang entah dari mana asalnya, dan genangan air berwarna mencurigakan menjadi rintangan alami di lintasan yang ditandai seadanya dengan tali rafia.
+
+Penyelenggara sekaligus komentator tunggal adalah Pak RT Suparman, sosok penuh semangat dengan kemeja batik lengan panjang yang lengannya digulung sekenanya dan sebuah toa masjid pinjaman yang suaranya pecah dan seringkali mengeluarkan bunyi *feedback* memekakkan telinga. "Selamat datang para pembalap koper pemberani!" serunya, suaranya menggema aneh di antara pilar-pilar beton parkiran yang kosong. "Hari ini, kita akan saksikan... eh... adu cepat... mendorong koper!"
+
+Peserta lain mulai berdatangan, sebuah parade absurditas berjalan. Ada seorang remaja dengan koper bergambar karakter anime yang dipasangi roda *skateboard*, seorang ibu-ibu dengan koper belanjaan yang rodanya diganti roda troli pasar, dan tentu saja, Agnes "Aerodinamis" Wijaya. Agnes adalah antitesis Budi. Mantan atlet balap sepeda tingkat provinsi, ia kini menyalurkan seluruh energi kompetitifnya ke KKSN. Kopernya, sebuah mahakarya serat karbon hitam mengilap dengan roda balap *custom* dan setang aerodinamis, tampak seperti datang dari masa depan—atau setidaknya dari toko sepeda yang sangat mahal. Namanya? "Velocity Vector". Budi menelan ludah melihatnya, "Si Biru Kilat" miliknya mendadak terasa sangat... biru pudar dan tidak kilat sama sekali.
+
+Briefing pra-lomba dari Pak RT lebih banyak menimbulkan kebingungan daripada pencerahan. "Jadi, peraturannya mudah saja," jelas Pak RT sambil menunjuk ke arah yang berbeda-beda. "Start dari sini... lalu ikuti tali rafia... hati-hati tumpukan ban... terus belok di dekat manekin diskon yang itu... nah, ada bagian wajib melewati *food court* di lantai atas..."
+"Lantai atas?" sela Agnes, alisnya terangkat. "Kita harus naik eskalator?"
+"Oh, tidak, tidak," jawab Pak RT santai. "Eskalatornya mati. Kalian dorong saja kopernya naik tangga darurat. Anggap saja pemanasan!"
+Para peserta saling pandang. Budi merasa sedikit mual. Mungkin ide ini tidak sepintar kedengarannya di grup WhatsApp.
+
+## Kekacauan Terstruktur (atau Tidak Sama Sekali)
+
+"SIAP... MULAI!" teriak Pak RT, diikuti bunyi *feedback* panjang dari toa. Perlombaan dimulai dengan kekacauan instan. Agnes melesat seperti peluru dengan "Velocity Vector"-nya, meninggalkan yang lain dalam kepulan debu parkiran. Budi, dengan "Si Biru Kilat", kesulitan mendapatkan traksi. Roda sepeda anaknya berputar liar di atas aspal kasar, dan gagang sapu ijuk sebagai setang ternyata lebih berfungsi sebagai alat getar pijat daripada kemudi.
+
+Lintasan adalah mimpi buruk ergonomis. Tumpukan ban harus dilompati (atau lebih sering, ditabrak). Genangan air misterius menciptakan efek *aquaplaning* yang tidak diinginkan pada koper-koper modifikasi. Seorang peserta menabrak manekin diskon bertuliskan "Diskon Gila 70%!" dengan keras, menyebabkan kepala manekin menggelinding pelan melintasi lintasan. Pak RT, melalui toa-nya, berkomentar, "Wah, sebuah manuver berani! Hampir saja memenggal harapan juara!"
+
+Budi tertinggal jauh. Agnes sudah tidak terlihat. Putus asa, ia melihat sebuah pintu bertuliskan "Toilet Umum (Rusak)" sedikit terbuka di sudut parkiran. Sebuah ide gila—atau mungkin jenius—melintas di benaknya. Jalan pintas! Mengabaikan tanda "Rusak" dan bau pesing samar yang menguar, Budi menyeret "Si Biru Kilat" masuk. Gelap, pengap, dan lantainya lengket, tapi sepertinya ini bisa memotong beberapa tikungan. Ia keluar di sisi lain parkiran, sedikit terengah-engah dan kini membawa aroma toilet umum yang khas, tapi ia berhasil memangkas jarak cukup signifikan.
+
+"Luar biasa! Peserta nomor 07, Budi Santoso, muncul entah dari mana!" seru Pak RT, yang tampaknya tidak menyadari (atau tidak peduli) manuver ilegal Budi. "Mungkin ia menggunakan teknik teleportasi koper yang belum dipatenkan!"
+
+Bagian menaiki tangga darurat menuju *food court* adalah penyiksaan murni. Mengangkat dan mendorong koper beroda tiga naik tangga beton curam bukanlah aktivitas yang direkomendasikan oleh ahli kesehatan mana pun. *Food court* yang ditinggalkan itu sendiri adalah pemandangan sureal: kursi-kursi terbalik, meja-meja berdebu, dan bau samar kentang goreng basi menggantung di udara. Melewati area ini terasa seperti napak tilas peradaban konsumerisme yang runtuh.
+
+## Garis Finis dan Ironi Empat Roda (yang Tinggal Tiga)
+
+Memasuki lap terakhir, keajaiban terjadi. Agnes "Aerodinamis" Wijaya, yang sedari tadi memimpin dengan superioritas mutlak, tiba-tiba terlihat oleng. "Velocity Vector"-nya bergoyang tak terkendali. Penyebabnya? Sebuah bungkus plastik bekas *bubble tea* rasa taro, lengkap dengan sisa boba kenyal, yang tergeletak di lintasan. Salah satu roda karbon super ringannya menghantam plastik licin itu, menimbulkan retakan halus namun fatal. Agnes melambat drastis, wajahnya menunjukkan campuran antara kaget dan kemarahan pada sistem pengelolaan sampah area parkir.
+
+Kesempatan emas bagi Budi! Dengan sisa tenaga dan didorong oleh adrenalin (serta aroma toilet), ia memacu "Si Biru Kilat". Garis finis—sebuah spanduk bekas acara donor darah yang digantung di antara dua tiang lampu—sudah di depan mata. Penonton (yang jumlahnya menyusut karena sebagian memutuskan lebih menarik menonton cat mengering di dinding mal) bersorak seadanya.
+
+Namun, takdir punya selera humor yang aneh. Sekitar lima meter dari garis finis, salah satu roda sepeda anak di koper Budi—roda depan kiri yang dari awal memang terlihat paling meragukan—memutuskan bahwa ia sudah cukup muak dengan penyiksaan ini. Dengan bunyi *klontang* yang menyedihkan, roda itu copot dan menggelinding sendiri ke arah kerumunan, nyaris mengenai kaki Pak RT.
+
+"Si Biru Kilat" oleng hebat. Budi kehilangan keseimbangan, terlempar dari kopernya seperti astronot yang terlepas dari stasiun luar angkasa, dan mendarat dengan tidak anggun di tumpukan kardus kosong bertuliskan "Sponsor Utama: Minuman Energi 'ZING!'" (yang ironisnya juga sudah bangkrut). Namun, momentum terakhir membuat "Si Biru Kilat"—kini tanpa pengemudi dan hanya dengan dua roda belakang—meluncur gagah melewati garis finis sendirian.
+
+Keheningan sesaat menyelimuti parkiran, hanya dipecah oleh suara *feedback* toa Pak RT. Setelah beberapa detik yang terasa seperti keabadian, Pak RT berdeham. "Baiklah... setelah... eh... konsultasi mendalam dengan... buku peraturan tak kasatmata... dan mempertimbangkan semangat juang... serta fakta bahwa kopernya melewati garis finis..." Ia berhenti sejenak, tampak berpikir keras. "...maka, dengan ini saya nyatakan... KOPER NOMOR 07, SI BIRU KILAT, sebagai PEMENANG KEJUARAAN KOPER SPRINT NASIONAL 2024!"
+
+Tepuk tangan yang terdengar ragu-ragu membahana. Budi, masih terbaring pusing di antara kardus-kardus kosong beraroma minuman energi basi, menatap piala vas bunga yang disodorkan Pak RT. Di sebelahnya, tergeletak hadiah utama: sebuah voucher diskon 10% untuk pembelian koper baru di Megah Sentosa Mall. Budi tidak yakin apakah ia baru saja meraih puncak kejayaan atau justru terjerembap lebih dalam ke jurang absurditas kehidupan. Mungkin keduanya sekaligus. Yang jelas, "Si Biru Kilat" kini resmi menjadi legenda parkiran. Setidaknya sampai kejuaraan tahun depan, jika memang ada.
+
+---
+**Illustration:** "A middle-aged man in slightly messy clothes lying dazed amidst a pile of empty cardboard boxes labeled 'ZING!', while his battered blue suitcase with only two mismatched children's bike wheels awkwardly crosses a makeshift finish line banner made from an old blood drive sign. In the background, a flamboyant race organizer with a megaphone looks confused, and a sleek, carbon-fiber suitcase with a broken wheel sits forlornly nearby. The setting is a desolate, half-finished mall parking lot with random obstacles like tires and a tipped-over mannequin."

@@ -1,0 +1,45 @@
+# Kolam Dingin Tetangga Berbulu
+
+## Tentang Pak Bernard dan Kegemarannya yang Agak Dingin
+
+Kompleks perumahan "Harmoni Asri Tahap VII" adalah tempat di mana ambisi arsitektural bertemu dengan anggaran terbatas, menghasilkan deretan rumah yang tampak serupa namun dengan perbedaan kecil yang sangat dibanggakan pemiliknya. Misalnya, Pak Suryo di Blok C nomor 12 bangga dengan bel pintunya yang memainkan 16 nada lagu "Nenek Moyangku Seorang Pelaut" (meskipun biasanya macet di nada kelima), sementara Ibu Ratna di seberang jalan memiliki koleksi pot gerabah berbentuk hewan ternak yang jumlahnya mencurigakan. Namun, keanehan paling subtil, sekaligus paling monumental, justru datang dari penghuni baru di Blok F nomor 4, seorang pria yang memperkenalkan diri sebagai Bernard.
+
+Bernard, atau Pak Bernard seperti kami memanggilnya (meskipun tidak ada yang benar-benar yakin apakah dia punya nama keluarga, atau memang sengaja menghindarinya), adalah sosok yang... mencolok. Tingginya mungkin sekitar dua meter lebih sedikit, dengan postur yang agak bungkuk seolah langit-langit rumah tipe 36 adalah penghinaan pribadi baginya. Dan dia selalu memakai jaket bulu tebal berwarna putih. Selalu. Bahkan saat matahari Mei memanggang aspal jalanan hingga menyerupai wajan teflon yang ditinggal terlalu lama di atas kompor. Kami, para tetangga, awalnya mengira itu semacam pernyataan fesyen eksentrik, atau mungkin kondisi medis langka yang membuatnya alergi terhadap sinar UV tropis. Kebenaran, seperti biasa, jauh lebih aneh dan melibatkan lebih sedikit dermatologi.
+
+## Masalah Air Mancur dan Teori Konspirasi Lokal
+
+Kegemaran baru Pak Bernard adalah kolam hias. Bukan sekadar kolam kecil dengan ikan mas koki murahan dan teratai plastik. Oh, tidak. Pak Bernard menginginkan sesuatu yang lebih... signifikan. Dia mulai menggali lubang besar di halaman belakangnya, sebuah proyek yang dia kerjakan sendiri di malam hari, hanya diterangi oleh lampu taman tenaga surya yang kedap-kedip menyedihkan. Ukuran lubang itu sendiri sudah menjadi topik perbincangan hangat di grup WhatsApp RT. Ada yang menduga dia sedang membangun bunker nuklir mini, sementara Pak Suryo (yang jelas terlalu banyak menonton film mata-mata) berspekulasi bahwa itu adalah pintu masuk terowongan rahasia menuju bank Swiss terdekat, sebuah teori yang agak ambisius mengingat bank Swiss terdekat berjarak sekitar sepuluh ribu kilometer.
+
+Lalu datanglah truk-truk pengangkut batu alam, filter air seukuran lemari es dua pintu, dan sebuah pompa air yang bunyinya seperti mesin pesawat jet yang sedang batuk. Pak Bernard mengawasi semuanya dengan ekspresi yang sulit dibaca di balik kacamata hitamnya (yang juga selalu dipakainya, bahkan di dalam rumah saat malam hari, menurut laporan Bu Ratna yang suka mengintip). Dia memesan berton-ton kerikil putih salju dan tanaman air yang tampak asing, jenis yang biasanya hanya tumbuh di lereng gunung yang sangat tinggi dan dingin.
+
+## Filtrasi, Ikan Koi, dan Dilema Ukuran Kaki
+
+Proses pembangunan kolam itu sendiri penuh dengan insiden komikal. Pertama, Pak Bernard kesulitan menemukan sarung tangan kerja yang pas. Ukuran tangannya, yang tampak seperti sekop salju berbulu, membuat sarung tangan ukuran XXXL terlihat seperti mainan anak-anak. Dia akhirnya menyerah dan bekerja dengan tangan kosong, meninggalkan jejak jari raksasa di semen basah yang kemudian berusaha ditutupinya dengan kikuk menggunakan pot gerabah curian dari halaman Bu Ratna (yang tentu saja langsung dikenali pemiliknya).
+
+Kemudian, ada masalah dengan ikan koi. Dia memesan varietas langka berwarna putih bersih dari Jepang, seharga mobil bekas kelas menengah. Namun, saat ikan-ikan itu tiba, Pak Bernard tampak kecewa. "Terlalu... berwarna," gumamnya kepada kurir ikan yang kebingungan. Rupanya, Pak Bernard menginginkan ikan yang nyaris transparan, sesuatu yang menurut si kurir hanya ada dalam legenda pemancing atau mimpi buruk ahli biologi kelautan.
+
+Puncak kekacauan terjadi saat pemasangan sistem filtrasi super canggih yang didesain untuk menjaga suhu air mendekati titik beku. Teknisi yang datang, seorang pemuda kurus bernama Dodo, menghabiskan tiga jam mencoba menjelaskan cara kerja termostat digital kepada Pak Bernard, yang hanya menatap layar LCD dengan pandangan kosong sebelum bertanya, "Apakah ini bisa membuat es serut?" Dodo, setelah memastikan tidak ada kamera tersembunyi, memutuskan bahwa ini mungkin saat yang tepat untuk mempertimbangkan kembali pilihan karirnya.
+
+## Perdebatan Sengit di Rapat Warga Mengenai Vegetasi Eksotis
+
+Keberadaan kolam hias super dingin milik Pak Bernard tak pelak menjadi agenda utama rapat warga bulanan. Bukan hanya karena ukurannya yang mengintimidasi atau suara pompanya yang mengganggu tidur siang kolektif, tetapi juga karena vegetasi aneh yang ditanam di sekitarnya. Tanaman-tanaman itu, dengan daun keperakan dan bunga biru pucat, mulai menyebar ke halaman tetangga, menyebabkan rumput gajah Pak Suryo menguning dan koleksi anggrek Ibu Ratna layu secara misterius.
+
+"Tanaman Pak Bernard itu invasif!" seru Pak Suryo sambil menggebrak meja plastik. "Kemarin saya lihat salah satu bunganya mencoba memakan capung!"
+"Dan suhu di sekitar kolamnya itu tidak wajar," tambah Bu Ratna. "Kucing saya, Si Manis, sekarang menolak mendekati Blok F. Dia bilang auranya terlalu... dingin." Bagaimana Bu Ratna tahu apa yang dikatakan kucingnya adalah misteri lain yang mungkin tidak akan pernah terpecahkan.
+
+Pak Bernard, yang hadir di rapat (setelah kesulitan menemukan kursi yang cukup kuat menahan berat badannya), hanya mengangkat bahu berbulunya. "Itu hanya lumut gunung biasa," katanya dengan suara berat yang menggema. "Sangat menenangkan." Dia kemudian menawarkan sekantong kerikil putih sebagai permintaan maaf, yang tentu saja ditolak mentah-mentah. Ada detail kecil yang luput dari perhatian semua orang saat itu: label pada kantong kerikil bertuliskan "Batuan Es Abadi - Dijamin Tidak Mencair di Bawah 10.000 Meter". Detail sepele, tentu saja.
+
+## Sebuah Penjelasan yang Lebih Masuk Akal (Secara Relatif)
+
+Semuanya terungkap pada suatu malam yang luar biasa dingin (bahkan untuk standar kolam Pak Bernard). Terjadi pemadaman listrik di seluruh kompleks, akibat seekor tupai malang yang memutuskan untuk menguji teori konduktivitas pada gardu induk utama. Dalam kegelapan total, satu-satunya cahaya berasal dari halaman Pak Bernard. Bukan dari lampu taman tenaga suryanya yang payah, tetapi dari kolam itu sendiri, yang berpendar dengan cahaya biru lembut.
+
+Kami, para tetangga yang penasaran dan sedikit ketakutan, berkumpul di pagar rumah Pak Bernard. Dan di sanalah kami melihatnya. Pak Bernard sedang duduk di tepi kolam, tanpa jaket bulu putihnya (yang ternyata bukan jaket, melainkan... bagian dari dirinya), mencelupkan kakinya yang besar dan berbulu ke dalam air yang nyaris beku. Cahaya biru itu berasal dari lumut gunung aneh yang ditanamnya, yang kini berpendar terang di dalam air. Dia tampak sangat damai, sesekali menyendok air kolam dengan tangannya yang besar dan meminumnya.
+
+Di sebelahnya, tergeletak sebuah buku panduan terbuka berjudul "Panduan Relokasi Kriptid Pemalu: Menyesuaikan Diri dengan Iklim Tropis". Bab yang terbuka adalah "Menciptakan Habitat Mikro Arktik di Halaman Belakang Anda".
+
+Tiba-tiba, semua masuk akal. Jaket bulu permanen, obsesi pada suhu dingin, tanaman aneh, ikan transparan, bahkan kesulitan menemukan sarung tangan yang pas. Pak Bernard bukanlah pensiunan eksentrik atau mata-mata internasional. Dia hanyalah seorang Yeti (atau Manusia Salju yang Keji, tergantung pada preferensi terminologi kriptozoologi Anda) yang mencoba mencari sedikit ketenangan dan kesejukan di tengah panasnya pinggiran kota tropis. Kolam hias itu bukan sekadar hobi, melainkan sebuah kebutuhan vital, sebuah oasis pribadi di tengah dunia yang terlalu hangat dan terlalu ingin tahu.
+
+Malam itu, tidak ada yang berkata apa-apa. Kami hanya berdiri di sana, dalam kegelapan, menyaksikan tetangga kami yang luar biasa besar dan berbulu menikmati kolam hiasnya yang berpendar. Keesokan harinya, Pak Suryo diam-diam mencabut tuduhannya tentang terowongan bank Swiss, dan Bu Ratna bahkan meninggalkan semangkuk kecil buah beri beku di depan pintu Pak Bernard. Kompleks Harmoni Asri Tahap VII mungkin masih penuh dengan keanehan kecil, tapi kami semua setuju, keanehan Pak Bernard adalah yang paling keren, secara harfiah. Dan tak seorang pun berani mengeluh tentang suara pompanya lagi.
+
+---
+**Illustration:** "A seven-foot-tall, fluffy white Yeti wearing sunglasses awkwardly trying to plant bizarre, glowing blue arctic moss around a fancy ornamental pond in a suburban backyard. Next to him is a tiny, terrified koi fish leaping out of the water, and a discarded XXXL gardening glove lies nearby, looking comically small compared to the Yeti's huge feet sunk slightly into the manicured lawn. In the background, nosy neighbours peek over the fence with bewildered expressions."

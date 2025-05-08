@@ -1,0 +1,48 @@
+# Kisah Lembap Ikan Patin Pemulung Sendok
+
+### Sebuah Panggilan Tugas yang Meragukan
+
+Barnaby Butterfield, seorang pemuda yang optimisnya terkikis lebih cepat daripada lapisan seng pada pagar kota tua, memandang surat tugas di tangannya dengan ekspresi yang biasanya hanya terlihat pada orang yang baru saja diberitahu bahwa kucing kesayangannya memutuskan untuk mengejar karir di bidang akuntansi pajak internasional. Surat itu, dicetak di atas kertas berwarna krem pucat yang seolah menyerap kebahagiaan dari ruangan, memerintahkannya untuk menyelidiki "anomali akustik subterranean" di Sektor Gorong-gorong 7G.
+
+Sektor 7G bukanlah tempat yang sering muncul dalam brosur pariwisata kota. Bahkan, kota itu secara aktif berusaha melupakan keberadaannya. Itu adalah labirin beton lembap di bawah distrik industri tua, tempat di mana impian tentang pipa ledeng yang berfungsi dengan baik pergi untuk mati secara perlahan dan berlendir. Barnaby, sebagai Petugas Junior Divisi Pemeliharaan Aliran Lancar dan Harmoni Hidrolik (sebuah nama yang diciptakan oleh komite yang jelas dibayar per suku kata), tahu bahwa "anomali akustik subterranean" bisa berarti apa saja, mulai dari pipa bocor biasa hingga, mungkin, seekor badger yang tersesat dan sedang mencoba memainkan solo drum di katup pembuangan. Kemungkinan terakhir ini, anehnya, tampak lebih menarik.
+
+### Ekspedisi Menuju Kelembapan Tak Dikenal
+
+Dengan mengenakan seragam oranye terang yang membuatnya terlihat seperti kerucut lalu lintas yang melarikan diri, dan bersenjatakan senter yang baterainya mungkin sudah melewati masa jayanya pada era Perang Dingin, Barnaby turun ke perut Sektor 7G. Udara di sana terasa berat dan lembap, membawa aroma kompleks dari jamur, air tergenang, dan sesuatu yang samar-samar mengingatkannya pada sup ikan yang sudah terlalu lama ditinggal di meja.
+
+"Anomali akustik"-nya ternyata bukan suara gemericik biasa. Itu lebih seperti suara ribuan kelereng kecil yang digelindingkan di atas lantai keramik oleh sekelompok goblin yang bosan. Saat Barnaby menyusuri terowongan yang remang-remang, berkas cahayanya menari di dinding beton yang basah. Di sana, ia melihat sesuatu yang aneh. Pola-pola lendir yang berkilauan, hampir seperti seni abstrak yang dibuat oleh siput raksasa dengan selera dekorasi yang dipertanyakan. Dan kemudian, sumbatan pertama.
+
+Itu bukan gumpalan rambut atau sampah plastik biasa yang biasanya menghiasi lanskap bawah tanah ini. Itu adalah tumpukan sendok plastik. Puluhan, mungkin ratusan, sendok plastik putih berkilau, tersusun rapi membentuk piramida kecil yang aneh. Seolah-olah ada kultus bawah tanah yang memuja dewa peralatan makan sekali pakai. Barnaby mencatatnya di buku catatannya (yang sudah mulai lembap), di bawah judul "Potensi Aktivitas Ritualistik Sendok?"
+
+### Birokrasi, Spekulasi, dan Sisik Berkilau
+
+Laporan Barnaby tentang piramida sendok disambut dengan kerutan dahi oleh atasannya, Pak Broto. Pak Broto adalah pria yang mengukur keberhasilan harinya bukan dari jumlah masalah yang terpecahkan, tetapi dari jumlah formulir yang berhasil diarsipkan dalam tiga salinan. "Sendok, katamu, Butterfield?" gumamnya, membolak-balik formulir Laporan Insiden Tidak Biasa (Formulir G-77b/rev.4). "Mungkin ini ulah Sindikat Pekerja Katering Ilegal? Mereka selalu mencari cara untuk membuang barang bukti."
+
+Barnaby, yang merasa teori konspirasi katering agak mengada-ada bahkan untuk standar departemen mereka, dikirim kembali ke Sektor 7G dengan instruksi yang samar-samar tentang "mengumpulkan lebih banyak data" (yang mungkin berarti mencari lebih banyak sendok). Kali ini, ia menjelajah lebih dalam, melewati tikungan di mana kegelapan tampak lebih pekat dan suara gemericik kelereng semakin keras.
+
+Di sebuah genangan air yang lebih besar, berkas senternya menangkap gerakan cepat. Bukan tikus got yang gemuk dan puas diri seperti biasanya. Ini adalah kilatan perak, gesit dan tak terduga. Lalu satu lagi, dan satu lagi. Barnaby membeku. Perlahan, ia mengarahkan senternya ke permukaan air.
+
+Yang balas menatapnya bukanlah mata merah tikus, melainkan puluhan pasang mata ikan yang kosong dan berkilauan. Tapi ini bukan ikan biasa. Mereka adalah ikan patin, namun ukurannya jauh lebih besar dari yang seharusnya, dengan sisik yang memantulkan cahaya seperti bola disko murahan yang digosok terlalu keras. Dan mereka bergerak dalam formasi yang aneh, berputar-putar dalam sinkronisasi yang membingungkan, seolah sedang berlatih untuk olimpiade renang gaya bebas bawah tanah. Salah satu dari mereka, mungkin pemimpin regu, menabrak sepatu bot Barnaby dengan kekuatan yang mengejutkan sebelum melesat pergi, meninggalkan riak air dan pertanyaan yang lebih banyak lagi.
+
+### Profesor, Sereal, dan Sebuah Pelarian yang Licin
+
+Penyelidikan selanjutnya – yang melibatkan lebih banyak formulir, wawancara dengan seorang tunawisma yang bersumpah melihat "naga air kecil" mencuri tutup botolnya, dan analisis sampel lendir oleh laboratorium kota (yang hasilnya kembali sebagai "komposisi tidak meyakinkan, kemungkinan besar lendir") – akhirnya mengarah ke sebuah alamat di pinggiran kota. Sebuah keramba ikan reyot yang tampak seperti akan runtuh jika seekor burung camar bersin terlalu keras di dekatnya.
+
+Pemiliknya adalah Profesor Agápē Volkov, seorang pria dengan rambut acak-acakan, kacamata tebal, dan aksen yang tampaknya berpindah-pindah antara Moskow, Wina, dan entah mengapa, sedikit Texas. Profesor Volkov, setelah ditawari teh dan formulir Pernyataan Saksi (Formulir K-12), mengakui dengan enggan bahwa ikan-ikan patin itu adalah subjek penelitiannya.
+
+"Ah, ya, *Pangasius Prolificus Magnificus*," katanya, mengelus dagunya yang tidak dicukur. "Eksperimen saya untuk menciptakan bio-agent pembersih saluran air mandiri! Efisien, ramah lingkungan, dan seharusnya, stasioner." Ternyata, untuk meningkatkan "kapasitas kognitif pembersihan" mereka, Profesor Volkov secara tidak sengaja memberi mereka makan prototipe sereal sarapan tinggi serat dan mineral berkilau yang sedang dikembangkannya sebagai usaha sampingan. Efek samping yang tidak terduga: ikan-ikan itu mengembangkan kecerdasan navigasi setara merpati pos, obsesi kompulsif terhadap benda-benda mengkilap (termasuk sendok plastik), dan kemampuan untuk membuka kunci pintu keramba saat terjadi badai petir minggu lalu. "Sedikit... eh... kebocoran protokol," akunya sambil menghindari tatapan mata Barnaby.
+
+### Operasi Tangkap Basah yang Sangat Basah
+
+Maka dimulailah "Operasi Patin Gemilang" (nama yang dipilih setelah perdebatan panjang di komite Penamaan Operasi Kota). Rencananya sederhana secara teori, tetapi rumit secara birokrasi. Tim terdiri dari Barnaby (sekarang dipromosikan secara informal menjadi "Pawang Patin"), Pak Broto (mengawasi dari lubang got terdekat sambil mengisi formulir Penilaian Risiko Lapangan), dua mahasiswa magang bernama Kevin dan Viona (yang lebih sibuk mendokumentasikan petualangan mereka untuk media sosial daripada memegang jaring), dan sebuah jaring besar yang dipinjam dari Departemen Perikanan dan Margasatwa (yang datang dengan setumpuk formulir peminjamannya sendiri).
+
+Kekacauan adalah kata yang terlalu sopan untuk menggambarkan apa yang terjadi selanjutnya. Ikan-ikan patin, yang kini tampaknya memiliki kecerdasan kolektif setara dengan dewan direksi perusahaan multinasional yang licik, dengan mudah menghindari jaring. Mereka menggunakan taktik gerilya bawah tanah, menghilang ke dalam pipa-pipa cabang dan muncul kembali di belakang tim. Kevin terpeleset dan jatuh ke dalam air setinggi pinggang, meratapi nasib tatanan rambutnya yang mahal. Viona berhasil merekam video viral seekor ikan patin yang mencuri kunci pas dari ikat pinggang Barnaby. Pak Broto, dalam upaya untuk memberikan instruksi yang lebih tegas dari atas, secara tidak sengaja menjatuhkan pena Montblanc kesayangannya ke dalam kegelapan gorong-gorong, yang langsung disambut oleh kilatan perak dan suara "plop" yang penuh kemenangan dari bawah.
+
+### Epilog yang Lembap dan Tidak Meyakinkan
+
+Entah bagaimana, mungkin lebih karena kelelahan ikan daripada kehebatan tim, sebagian besar *Pangasius Prolificus Magnificus* berhasil digiring menuju sebuah kolam penampungan sementara – yang kebetulan adalah bekas air mancur rusak di Taman Kota Merana yang sudah lama tidak berfungsi. Profesor Volkov berjanji akan memasang gembok yang lebih kuat dan mungkin mengurangi kandungan mineral berkilau dalam ransum sereal ikannya.
+
+Barnaby Butterfield menerima memo ucapan selamat yang ditulis di kertas krem pucat yang sama, memberitahukan promosinya menjadi Petugas Senior Spesialis Manajemen Fauna Subterranean Tak Terduga. Posisi baru ini datang dengan kenaikan gaji yang kecil dan tumpukan formulir yang jauh lebih besar. Saat ia duduk di mejanya, mencoba memahami Formulir Pelaporan Pasca-Insiden Spesies Non-Standar (Formulir Z-99/alpha), ia mendengar suara baru dari interkom mejanya. Laporan dari Sektor 9F. Bukan gemericik. Kali ini lebih seperti... suara ketukan capit kecil yang berirama di pipa logam. Barnaby menghela napas, meraih pena (bukan Montblanc), dan mulai mengisi formulir baru. Sepertinya hari akan panjang.
+
+---
+**Illustration:** "A chaotic, dimly lit sewer tunnel scene in the style of absurdist cartooning. Barnaby, looking stressed in his bright orange uniform, is tangled in a large fishing net. Several oversized, disco-ball-scaled catfish are swimming mockingly around him. One catfish is wearing a tiny construction helmet, another is carrying a stolen wrench in its mouth. Two interns in the background are more focused on taking selfies with their phones amidst the murky water. Pak Broto's panicked face is visible peering down from a manhole above, dropping forms."

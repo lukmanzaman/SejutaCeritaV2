@@ -1,0 +1,66 @@
+# Ronde Kesebelas di Bawah Tatapan Bulan Sabit
+
+Di Kota Tepian Senja, sebuah pemukiman yang terjepit di antara laut asin dan kebun kelapa yang malas, cahaya bulan bukanlah sekadar penerangan malam. Ia adalah entitas, kadang cair seperti merkuri dingin, kadang padat seperti agar-agar kosmik, dan selalu sedikit usil. Penduduknya sudah terbiasa dengan bayangan yang bisa diajak main catur atau jemuran yang melayang ringan saat purnama. Di kota inilah Jago Gelap, seorang petinju dengan metabolisme terbalik dan alergi akut terhadap sinar matahari, menjalani takdirnya yang remang-remang.
+
+## ## Misteri Sarung Tinju Berbahan Debu Komet
+
+Jago Gelap bukanlah nama pemberian orang tuanya. Nama aslinya, Sugeng, terasa terlalu cerah untuk pria yang puncak kebugarannya hanya tercapai di antara jam 9 malam hingga 3 pagi, itupun jika langit tak berawan. Julukan "Jago Gelap" melekat setelah ia secara tak sengaja memenangkan turnamen tinju antar-RT hanya karena lawannya terpeleset genangan cahaya bulan kental yang bocor dari genteng balai desa. Sejak saat itu, karirnya melesat… di malam hari.
+
+Manajernya, Ibu Sinarwati, seorang wanita paruh baya yang lebih percaya pada rasi bintang daripada data statistik pukulan, adalah kunci kesuksesan Jago. Beliau bukan hanya mengatur jadwal latihannya yang aneh (hanya saat bulan sabit atau purnama, tidak pernah saat bulan baru), tapi juga menyediakan logistik vital: minuman isotonik "Tirta Lunar" hasil tadahan embun malam purnama, dan sepasang sarung tinju legendaris.
+
+Sarung tinju itu, konon katanya, dijahit dari kulit hewan nokturnal mitologis yang hanya minum cahaya bintang dan benangnya terbuat dari pintalan debu komet sisa. Warnanya hitam pekat, namun di bawah cahaya bulan tertentu, ia memancarkan kilau keperakan samar yang membuat lawan merasa pusing dan sedikit ingin berdansa waltz. Ibu Sinarwati mendapatkannya dari seorang pelaut tua yang menukarnya dengan resep rahasia peyek bulan miliknya. Keberadaan sarung tinju ini sering menjadi bahan gosip, dianggap sebagai jimat keberuntungan, atau sekadar sarung tinju biasa yang kebetulan sangat awet. Tak ada yang tahu pasti, termasuk Jago sendiri, yang merasa sarung itu sedikit lebih dingin dari sarung tinju normal.
+
+Latihan Jago adalah pemandangan yang surealis. Saat bulan bersinar terang, ia akan berlatih di pantai, bukan memukul samsak, melainkan memukul bayangannya sendiri yang mengeras karena intensitas cahaya bulan. Kadang bayangannya melawan balik dengan kelincahan yang mengejutkan. Di hari lain, ia berlatih kecepatan dengan mencoba menangkap kunang-kunang lunar, serangga lokal yang kecepatannya setara skuter matik yang sedang dikejar satpol PP. Pelatihnya, Pak Guntur Subuh, mantan juara tinju kelas bulu tahun 70-an yang kini lebih banyak menghabiskan waktu menerjemahkan bahasa isyarat kepiting, hanya bisa menghela napas dan sesekali berteriak, "Ayo Jago, anggap bayangan itu cicilan pancimu!"
+
+## ## Tantangan dari Petarung Silau Matahari
+
+Namun, dominasi Jago Gelap di kancah pertinjuan nokturnal Kota Tepian Senja mulai terusik. Seorang pendatang baru bernama Badai Terik mengguncang jagat persilatan lokal. Badai adalah antitesis Jago. Tubuhnya kekar, kulitnya legam terbakar matahari, dan energinya meluap-luap justru saat tengah hari bolong. Ia berlatih dengan cara yang tak kalah absurd: mengangkat batu karang di bawah terik matahari jam 12 siang, berlari mengejar fatamorgana di padang garam, dan melakukan *sparring* dengan tiang listrik PLN yang (menurutnya) memiliki teknik bertahan yang solid.
+
+Rumor beredar bahwa kekuatan Badai berasal dari ritual mandi sinar matahari langsung selama delapan jam sehari. Ada juga yang berbisik ia adalah keturunan langsung dari Dewa Surya yang sedang menyamar menjadi tukang las keliling. Yang jelas, Badai Terik membenci malam. Ia menganggap cahaya bulan itu lembek, puitis tak perlu, dan cocoknya hanya untuk latar belakang lagu cinta melankolis. Pertarungan antara Jago Gelap dan Badai Terik pun tak terelakkan, dijuluki oleh promotor lokal, Pak Carik Panggung (yang juga merangkap sebagai ketua arisan bapak-bapak pecinta bonsai), sebagai "Duel Zenith Melawan Nadir".
+
+Pertarungan ini menjadi buah bibir. Bukan hanya karena kontras gaya dan sumber kekuatan kedua petinju, tapi juga karena lokasinya yang dipilih dengan cermat: sebuah ring darurat yang didirikan tepat di garis pasang surut pantai, pada malam bulan purnama perbani – saat gravitasi bulan sedang kuat-kuatnya menarik air laut dan, konon, mempengaruhi tingkat kekenyalan roti tawar di seluruh kota. Pak Carik Panggung, dengan kacamata hitam dan setelan batik motif awan mega mendung, berkoar di depan mikrofon yang disambungkan ke toa masjid terdekat, "Ini bukan sekadar tinju! Ini adalah pertaruhan filosofis antara terang dan remang, antara energi foton dan daya tarik satelit alami kita! Beli tiketnya sekarang, dapatkan bonus kerupuk udang edisi terbatas!"
+
+## ## Malam Pertarungan: Gravitasi dan Gorengan
+
+Malam pertarungan tiba. Udara terasa berat oleh garam laut dan antisipasi. Penonton berjejal di pinggir pantai, sebagian membawa tikar, sebagian lagi membawa termos berisi kopi jahe bulan (kopi yang diseduh dengan air yang telah 'dijemur' di bawah sinar bulan selama tiga malam). Cahaya purnama perbani menggantung di langit seperti lampu sorot raksasa yang sedikit penyok, memantulkan kilau perak pada pasir basah dan kepala-kepala penonton yang mulai menipis rambutnya.
+
+Di sudut biru, Jago Gelap tampak tenang, meskipun sedikit pucat – efek samping jika terlalu lama terpapar cahaya lampu neon sebelum naik ring. Ibu Sinarwati mengipasinya dengan daun lontar sambil membisikkan mantra-mantra kuno yang terdengar seperti resep gulai kambing. Sarung tinju debu kometnya tampak menyerap cahaya bulan, berkilau redup.
+
+Di sudut merah, Badai Terik tampak gelisah. Ia terus-menerus mengoleskan losion anti-nyamuk dengan SPF 5000 (buatannya sendiri dari campuran minyak kelapa dan serbuk batu bata). Cahaya bulan jelas membuatnya tidak nyaman, seperti mengenakan sweater wol di tengah gurun. Pelatihnya, seorang pria bertubuh gempal yang selalu membawa payung pantai besar, memberinya minum dari botol yang dilabeli "Ekstrak Inti Matahari Murni (Jangan diminum langsung, campur air dulu)".
+
+Ronde pertama dimulai tepat saat bulan mencapai titik tertingginya. Bel ronde dibunyikan dengan memukul gamelan tua yang ditemukan terdampar di pantai beberapa dekade lalu. Jago Gelap langsung melesat. Di bawah siraman cahaya bulan, gerakannya lincah, gesit, seperti bayangan yang menari. Pukulannya, meski tidak sekuat Badai, terasa aneh, dingin menusuk, seolah diresapi energi malam. Ia berhasil mendaratkan beberapa jab ke wajah Badai, membuat lawannya itu semakin kesal.
+
+Badai Terik membalas dengan kekuatan mentah. Pukulannya berat dan panas, seperti hantaman palu godam yang baru diangkat dari tungku. Setiap pukulannya yang mengenai Jago terasa membakar, menguras energi lunar sang petinju malam. Namun, di bawah cahaya bulan, pertahanan Jago luar biasa liat. Ia bisa menghindari pukulan Badai dengan gerakan mengalir yang aneh, kadang tubuhnya seolah sedikit transparan.
+
+Penonton bersorak sorai, sebagian meneriakkan nama Jago, sebagian lagi nama Badai, dan sebagian kecil hanya menanyakan kapan penjual gorengan lewat. Pak Guntur Subuh berteriak dari pinggir ring, "Jago, ingat teknik 'Kepiting Menjepit Rembulan'! Gunakan sudut ring!" Jago mengangguk, meskipun ia tak yakin teknik itu benar-benar ada atau hanya khayalan Pak Guntur setelah makan terlalu banyak kerang rebus.
+
+## ## Intervensi Aneh dan Kekuatan Tak Terduga
+
+Memasuki ronde kelima, pertarungan semakin sengit. Keduanya mulai kelelahan. Energi matahari Badai mulai meredup seiring malam yang semakin larut, sementara cadangan energi bulan Jago juga terkuras oleh pukulan-pukulan panas lawannya. Saat itulah sesuatu yang aneh terjadi. Sekawanan ubur-ubur berpendar tiba-tiba muncul dari laut, tertarik oleh cahaya bulan yang terpantul di ring. Mereka melayang-layang rendah di atas kanvas, memancarkan cahaya biru kehijauan yang lembut namun mengganggu.
+
+Badai Terik, yang fobia terhadap segala sesuatu yang berlendir dan berpendar, langsung panik. Ia kehilangan konsentrasi, pukulannya meleset, dan gerakannya menjadi kaku. Jago Gelap, yang sudah terbiasa dengan keanehan fauna lokal, justru merasa sedikit terhibur. Ia memanfaatkan kelengahan Badai untuk mendaratkan kombinasi pukulan cepat ke arah tubuh.
+
+Namun, cahaya dari ubur-ubur itu memiliki efek tak terduga pada sarung tinju Jago. Sarung tinju berbahan debu komet itu mulai bereaksi terhadap cahaya bioluminesensi ubur-ubur dan cahaya bulan secara bersamaan. Kilau keperakannya menjadi lebih intens, dan sarung tinju itu terasa semakin dingin, hampir membekukan. Saat Jago melancarkan pukulan *uppercut*, sarung tinjunya tidak hanya mengenai dagu Badai, tapi juga mengeluarkan semacam gelombang kejut dingin yang membuat gigi Badai gemeretak dan bulu kuduknya berdiri – padahal ia tidak punya bulu kuduk karena sering dicukur habis untuk mengurangi hambatan angin saat berlari.
+
+Badai Terik terhuyung mundur, matanya terbelalak kaget, bukan karena kekuatan pukulan, tapi karena sensasi dingin aneh yang menjalari rahangnya. "Apa itu tadi? Rasanya seperti digigit kulkas!" teriaknya pada wasit, yang hanya mengangkat bahu sambil mengusir seekor ubur-ubur yang mencoba hinggap di kepalanya.
+
+Di sudut ring, Ibu Sinarwati tersenyum penuh arti. "Sudah kubilang, debu komet itu sensitif terhadap cahaya organik," gumamnya sambil mengeluarkan termos berisi Tirta Lunar. Ia memberikan minuman itu pada Jago saat istirahat antar ronde. "Minumlah, Nak. Ini campuran embun purnama perbani dan sedikit perasan buah lontar spiritual."
+
+Jago meminumnya. Rasanya seperti air kelapa dingin dengan sedikit rasa kapur barus, tapi entah kenapa, ia merasa energinya pulih seketika. Bukan hanya pulih, tapi ia merasa lebih ringan, lebih fokus, seolah sebagian kesadarannya menyatu dengan irama pasang surut dan cahaya ubur-ubur.
+
+## ## Ronde Penentuan dan Hak Mengeringkan Kerupuk
+
+Ronde-ronde berikutnya menjadi pertunjukan absurditas tingkat tinggi. Jago Gelap, didoping oleh Tirta Lunar dan diperkuat oleh interaksi aneh sarung tinjunya dengan cahaya bulan dan ubur-ubur, bergerak semakin tak terduga. Ia melompat-lompat ringan seolah gravitasi tak berlaku padanya, pukulannya mengeluarkan percikan cahaya dingin, dan sesekali ia melakukan gerakan menghindar yang lebih mirip tarian kontemporer daripada teknik tinju.
+
+Badai Terik, meskipun masih kuat, tampak kebingungan dan sedikit kedinginan. Ia mencoba melancarkan pukulan pamungkasnya, "Bogem Mentari Merekah", sebuah pukulan lurus yang konon bisa membuat lawan merasa seperti baru saja berjemur di pantai tanpa tabir surya selama seminggu. Namun, Jago berhasil mengelak dengan membungkuk sangat rendah hingga hampir mencium kanvas, lalu membalas dengan pukulan *hook* kiri yang kembali disertai sensasi dingin membekukan.
+
+Di ronde kesepuluh, Badai Terik akhirnya terjatuh. Bukan karena pukulan keras, tapi lebih karena kombinasi kelelahan, kedinginan akibat pukulan aneh Jago, dan rasa frustrasi melihat lawannya menari-nari seperti penari latar grup musik dangdut lawas. Ia terduduk di kanvas, menatap ubur-ubur yang melayang di atasnya dengan pandangan nanar. Wasit menghitung sampai sepuluh. Badai tidak bangkit. Ia hanya bergumam, "Aku butuh matahari... atau setidaknya lampu penghangat ruangan."
+
+Jago Gelap dinyatakan sebagai pemenang. Penonton bersorak, meskipun sebagian besar sudah mulai mengantuk atau sibuk mengumpulkan cangkang kerang bercahaya yang terdampar. Pak Carik Panggung naik ke ring, menyerahkan hadiah utama kepada Jago: sebuah piagam kehormatan yang ditulis tangan di atas daun pisang kering dan "Hak Istimewa Mengeringkan Kerupuk di Atas Atap Balai Desa Selama Satu Purnama Penuh".
+
+Jago menerima hadiahnya dengan senyum tipis. Ia tidak terlalu peduli soal kerupuk, tapi kemenangan ini mengukuhkan statusnya sebagai penguasa malam Kota Tepian Senja. Saat ia turun dari ring, Ibu Sinarwati menepuk pundaknya. "Bagus, Nak. Ingat, kekuatan sejati bukan hanya soal otot, tapi juga soal memilih waktu yang tepat... dan sarung tinju yang tepat."
+
+Cahaya bulan perbani terus menyinari pantai, memantul di air laut yang mulai pasang dan di atas piagam daun pisang yang dipegang Jago. Di kejauhan, suara gamelan tua kembali dipukul, bukan sebagai bel ronde, tapi sebagai tanda bahwa penjual nasi goreng nokturnal sudah mulai membuka lapaknya. Kehidupan absurd di Kota Tepian Senja kembali berjalan seperti biasa, di bawah tatapan bulan yang selalu setia menemani, kadang sebagai lampu, kadang sebagai lawan tanding.
+
+---
+**Illustration:** "An absurd boxing match on a beach at night under a large, slightly dented full moon. A lanky boxer (Jago Gelap) wearing shimmering silver gloves that emit a faint cold mist is dodging a punch from a very muscular, sunburnt boxer (Badai Terik) who looks distressed. Glowing jellyfish float lazily around the ring. Spectators sit on mats nearby, some watching, some looking bored, one pointing excitedly at a passing crab."

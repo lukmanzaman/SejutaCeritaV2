@@ -1,0 +1,44 @@
+# Dunia Kinclong Barnaby Baskoro
+
+## Bab Satu: Di Mana Pagi Dimulai Dengan Protokol Antiseptik Tingkat Lanjut
+
+Bagi Barnaby Baskoro, dunia bukanlah sekadar hamparan tanah, beton, dan orang-orang yang (menurut Barnaby) terlalu sering lupa mencuci tangan. Tidak, bagi Barnaby, dunia adalah *Sanitaria*, sebuah *game open-world* mahakarya dengan grafis ultra-realistis (begitu realistisnya sampai kadang terasa lengket), di mana misi utamanya adalah mencapai dan mempertahankan Tingkat Kesucian 100%. Barnaby adalah Protagonis Utama, Ksatria Kebersihan, Pemegang Mandat Suci Sabun Antiseptik. Apartemennya adalah *Safe Zone* Level 5, benteng pertahanan terakhir melawan invasi Debu Laknat dan Gerombolan Kuman Jahat.
+
+Pagi di *Safe Zone* selalu dimulai bukan dengan kopi, melainkan dengan serangkaian ritual yang akan membuat tim bedah paling teliti pun merasa sedikit... malas. Pertama, penyemprotan disinfektan di udara (mengusir *'airborne microbial threats'*). Kedua, inspeksi permukaan menggunakan senter UV mini ('mendeteksi *hidden contaminant signatures*'). Ketiga, mandi berurutan dengan tiga jenis sabun berbeda (Standar, Ekstra Kuat, dan "Penghancur Harapan Bakteri"). Keempat, mengenakan set pakaian yang baru saja dikeluarkan dari vakum steril. Proses ini, yang ia sebut 'Inisiasi Siklus Harian', biasanya memakan waktu sekitar 78 menit, tergantung pada 'tingkat ancaman lingkungan' yang terdeteksi semalam (misalnya, jika seekor ngengat berhasil menyusup dan melakukan 'misi bunuh diri kontaminasi' di langit-langit).
+
+Hari ini, 'Meteran Kesucian' mental Barnaby menunjukkan angka solid 98.7%. Angka yang cukup bagus, meski ada sedikit penurunan akibat 'Insiden Kecap Tak Terduga' semalam saat memanaskan makan malam (sebuah misi sampingan yang melibatkan pembersihan dinding level mikroskopis). Namun, tantangan sebenarnya baru akan dimulai. Jadwal hari ini mencantumkan satu *quest* utama yang mengerikan: 'Ekspedisi Pengadaan Sumber Daya Esensial', atau dalam bahasa awam, belanja ke minimarket.
+
+## Bab Dua: Lingkungan Luar yang Kejam dan Penuh Bahaya Laten
+
+Meninggalkan *Safe Zone* adalah operasi berisiko tinggi. Barnaby mengenakan 'Armor Lapangan Standar': jaket tahan angin (yang bisa dilap), sarung tangan karet tipis di bawah sarung tangan kulit (lapisan ganda!), masker N99, dan kacamata pelindung (karena tidak ada yang tahu kapan 'percikan mikro tak terduga' bisa menyerang). Sebelum membuka pintu, ia memegang erat senjata andalannya: sebotol semprotan pembersih super kuat berlabel "Kilap Abadi 9000". Produk ini, menurut legenda urban forum kebersihan online (yang Barnaby anggap sebagai *lore database* resmi *Sanitaria*), mampu melenyapkan 110% kuman – sebuah klaim yang secara matematis meragukan tapi sangat meyakinkan bagi Barnaby. Kilap Abadi 9000 adalah *item legendary* miliknya, hanya digunakan dalam situasi darurat absolut.
+
+Koridor apartemen adalah 'Zona Transisi Berbahaya'. Lantainya memiliki 'tingkat kontaminasi' sedang, dindingnya 'berpotensi menyimpan jejak tangan tak dikenal'. Barnaby berjalan dengan langkah terukur, menjaga jarak aman dari pintu tetangga. Terutama pintu Bu Sumi, yang dikenal Barnaby sebagai 'Generator Sampah Berulang', sebuah *mini-boss* lingkungan yang *respawn rate*-nya mengikuti siklus pembuangan sampah kota. Tong sampahnya yang sering meluap adalah 'sumber polusi radius tetap' yang harus dihindari dengan segala cara.
+
+Perjalanan menuju minimarket adalah serangkaian manuver penghindaran. Seekor merpati ('Unit Terbang Pembawa Biohazard') mendarat terlalu dekat – Barnaby melakukan 'Gerakan Mengelak Taktis'. Seseorang bersin di ujung jalan ('Serangan Area Efek Partikel Udara!') – Barnaby menahan napas dan mempercepat langkah, mengaktifkan 'Filter Pernapasan Darurat' (yang sebenarnya hanya menahan napas lebih lama).
+
+Minimarket itu sendiri adalah *dungeon* yang kompleks. Pintu masuk otomatis adalah 'Gerbang Terkontaminasi Pertama'. Keranjang belanja adalah 'Artefak Pengumpul Kuman'. Lorong-lorong sempit memaksa interaksi dekat dengan *NPC* lain (Non-Playable Contaminators, menurut Barnaby). Barnaby bergerak seperti ninja kebersihan, menyentuh barang sesedikit mungkin, membayar dengan kartu yang segera ia semprot dengan Kilap Abadi 9000 versi saku setelah transaksi. Misi berhasil, tapi 'Meteran Kesucian'-nya turun ke 85%. Perjalanan pulang terasa lebih menegangkan.
+
+## Bab Tiga: Konfrontasi Dengan Entitas Penghasil Limbah dan Pisang Pengubah Realitas
+
+Kembali di *Safe Zone*, Barnaby memulai 'Protokol Dekontaminasi Pasca-Misi'. Belanjaan disemprot, pakaian langsung masuk mesin cuci mode intensif, dan Barnaby sendiri menjalani sesi pembersihan kedua yang lebih singkat. Saat itulah ia melihatnya dari jendela. Bencana. Malapetaka. Bu Sumi telah mengeluarkan tong sampahnya yang legendaris itu. Dan hari ini... hari ini tampak lebih meluap dari biasanya. Sebuah 'Event Bos Lingkungan Skala Penuh' telah dimulai.
+
+'Meteran Kesucian' Barnaby anjlok ke 70% hanya karena melihatnya. Tong sampah itu, dengan aura kebusukan samar yang seolah menembus kaca jendela, adalah penghinaan terhadap segala yang diperjuangkan Barnaby. Ia tidak bisa membiarkannya. Malam itu, sebuah rencana gila terbentuk. Ia akan menggunakan Kilap Abadi 9000 yang asli, yang *legendary*, untuk menetralisir ancaman ini sekali dan untuk selamanya. Ia akan melakukan 'Serangan Pre-emptive Sanitasi'.
+
+Menunggu hingga larut malam, Barnaby mengenakan 'Perlengkapan Operasi Khusus Malam Hari' (jas hujan gelap, kacamata hitam meskipun gelap, dan tentu saja, sarung tangan berlapis). Membawa Kilap Abadi 9000 dengan kedua tangan seperti membawa relik suci, ia menyelinap keluar. Koridor terasa lebih mengancam di malam hari. Suara kulkas berdengung dari apartemen lain terdengar seperti 'raungan monster mekanik laten'.
+
+Ia mendekati zona target – area di depan pintu Bu Sumi di mana tong sampah terkutuk itu berdiri. Udara terasa berat, sarat dengan 'partikel ancaman tak terlihat'. Barnaby mengangkat Kilap Abadi 9000, siap menyemprotkan larutan pemusnah massal itu ke jantung kejahatan higienis ini. Inilah momen puncaknya sebagai Ksatria Kebersihan.
+
+Dan kemudian, kakinya menginjak sesuatu yang licin. Sesuatu yang sama sekali tidak ada dalam *database lore Sanitaria*. Sesuatu yang organik, berwarna kuning, dan berbentuk melengkung secara klasik. Kulit pisang.
+
+Gravitasi, sebuah hukum fisika yang sering diabaikan dalam desain *game* tapi sangat persisten di dunia nyata, mengambil alih. Barnaby tergelincir dengan gaya slapstick yang spektakuler. Kilap Abadi 9000 terbang ke udara, berputar sejenak seperti satelit kecil yang kehilangan orbit, sebelum mendarat dengan bunyi 'klang' yang tidak heroik sama sekali beberapa meter jauhnya. Barnaby sendiri mendarat dengan keras di trotoar, untungnya tidak *di dalam* tong sampah, tetapi cukup dekat untuk merasakan 'aura kedekatannya'.
+
+Untuk sesaat, dunia berhenti. 'Antarmuka game' di benak Barnaby berkedip-kedip liar. *Error message* muncul: 'Unexpected Collision Event. Physics Engine Anomaly Detected. Reality Calibration Required.' Lalu, antarmuka itu menghilang.
+
+Barnaby terbaring di sana, menatap langit malam yang berbintang (bukan *skybox* digital, tapi bintang sungguhan, atau setidaknya polusi cahaya yang menyamar sebagai bintang). Tong sampah Bu Sumi masih di sana, meluap dengan tenang, tidak terpengaruh oleh drama barusan. Kulit pisang itu tergeletak tak jauh darinya, pelaku tak terduga dari kejatuhannya.
+
+Ia bangkit perlahan. Ada sedikit kotoran di jas hujannya. Tangannya terasa... biasa saja. Tidak ada 'Meteran Kesucian' yang turun drastis. Hanya ada rasa pegal dan sedikit malu. Ia melihat Kilap Abadi 9000 yang tergeletak. Botol itu tampak seperti... yah, botol pembersih biasa sekarang. Mungkin sedikit terlalu mahal.
+
+Barnaby tidak mengambilnya. Ia hanya berbalik dan berjalan kembali ke apartemennya. *Safe Zone*-nya. Atau mungkin... hanya rumahnya. Ia membuka pintu (tanpa menyemprot gagangnya terlebih dahulu) dan masuk. Besok pagi, mungkin ia hanya akan menyeduh kopi. Atau teh. Atau mungkin tidur lagi. *Game Sanitaria* tampaknya sedang mengalami *server maintenance* yang sangat lama.
+
+---
+**Illustration:** "A man dressed absurdly in a dark raincoat, sunglasses at night, and multiple layers of gloves, slipping dramatically on a single banana peel right in front of an overflowing, cartoonishly smelly garbage bin. He's mid-fall, eyes wide with shock, and a large, ridiculously labelled spray bottle ("Kilap Abadi 9000") is flying through the air. The scene has a slightly surreal, comedic tone, set against a mundane apartment corridor background at night."

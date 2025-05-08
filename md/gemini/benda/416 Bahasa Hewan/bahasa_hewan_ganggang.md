@@ -1,0 +1,38 @@
+# Simfoni Senyap Selokan Kota
+
+## Di Ambang Kebisuan Universal (dan Sedikit Bau)
+
+Dr. Budiman Santoso adalah seorang pria yang percaya pada dua hal fundamental: pertama, bahwa komunikasi adalah kunci pemahaman universal, dan kedua, bahwa kunci komunikasi universal itu kemungkinan besar terendam di dasar selokan paling bau di kota metropolitan tempatnya tinggal. Bukan karena Dr. Budiman gemar menghabiskan waktu luangnya mengaduk-aduk lumpur beraroma meragukan, tetapi karena hipotesis utamanya, yang telah membuatnya menjadi bahan tertawaan di tiga konferensi ilmiah internasional dan subjek utama dari setidaknya dua memo internal departemen kebersihan kota, berkisar pada sejenis ganggang mikroskopis yang, menurutnya, adalah Rosetta Stone bagi seluruh kerajaan hewan.
+
+"Ini bukan sekadar ganggang biasa, Popo," jelas Dr. Budiman pada suatu Selasa pagi yang lembap kepada satu-satunya rekan kerjanya yang setia, seekor beo abu-abu Afrika bernama Popo yang lebih tertarik mematuki biji kuaci daripada mendengarkan teori revolusioner tentang linguistik interspesies. "Ini adalah *Ganggang Kommunikans*, katalisator getaran sonik sub-vokal yang memungkinkan seekor semut memahami keluh kesah eksistensial seekor paus biru!"
+
+Popo memiringkan kepalanya, mengeluarkan suara berderak yang aneh, yang oleh Dr. Budiman segera diinterpretasikan sebagai, "Konsep yang menarik, Dok, tapi bagaimana dengan pendanaan penelitian kita yang menipis dan fakta bahwa kemarin Anda menggunakan dana terakhir untuk membeli sepuluh kilogram agar-agar rasa leci?"
+
+"Detail teknis, Popo, detail teknis," gumam Dr. Budiman, mengabaikan tatapan tajam beo itu. Laboratoriumnya, yang lebih mirip gudang peralatan kebun yang salah kelola daripada pusat penelitian ilmiah, dipenuhi tabung reaksi berisi cairan kehijauan yang tampak mencurigakan, diagram-diagram rumit yang menghubungkan pola kicauan burung gereja dengan frekuensi dengungan lebah madu, dan sebuah akuarium besar berisi apa yang tampak seperti air keruh biasa, tetapi menurut Dr. Budiman, adalah "bioreaktor proto-sadar" tempat *Ganggang Kommunikans* berkembang biak.
+
+Masalah utamanya, selain pendanaan yang selalu seret dan reputasinya yang sedikit tercoreng (oke, mungkin sangat tercoreng), adalah membuktikan teorinya. Hewan-hewan yang telah dia coba "aktifkan" dengan ekstrak ganggangnya sejauh ini hanya menunjukkan hasil yang ambigu. Kucing tetangga, setelah diberi semangkuk susu yang dicampur ekstrak ganggang, memang menghabiskan sore harinya menatap dinding dengan intensitas yang tidak biasa, tetapi Dr. Budiman tidak yakin apakah itu pencerahan filosofis atau sekadar efek samping dari susu basi. Ikan mas di akuariumnya berenang membentuk formasi aneh selama lima menit, tetapi itu bisa jadi karena Dr. Budiman tidak sengaja menjatuhkan remot TV ke dalamnya.
+
+## Operasi Klandestin di Taman Anggrek Walikota
+
+Kesempatan emas datang dalam bentuk undangan yang salah alamat. Entah bagaimana, sebuah undangan mewah ke Pesta Teh Tahunan Ibu Walikota di Taman Anggrek Balai Kota mendarat di kotak surat Dr. Budiman, terjepit di antara tagihan listrik yang sudah jatuh tempo dan katalog diskon pupuk kompos. Ini adalah takdir, putusnya. Di mana lagi tempat yang lebih baik untuk mendemonstrasikan kekuatan *Ganggang Kommunikans* selain di sebuah acara yang dipenuhi hewan peliharaan manja kelas atas dan pemiliknya yang mudah terkesan?
+
+Rencananya sederhana namun berani. Dr. Budiman menyamar sebagai petugas katering (lengkap dengan topi koki yang miring dan noda saus tomat strategis di celemeknya) dan membawa serta "saus salad spesial" – sebotol besar ekstrak *Ganggang Kommunikans* pekat yang disamarkan dalam botol minyak zaitun. Targetnya: mangkuk air anjing pudel, tempat minum burung kenari dalam sangkar emas, bahkan mungkin kolam ikan koi hias di tengah taman.
+
+Awalnya, semua berjalan lancar. Dr. Budiman berhasil menuangkan "saus spesial"-nya ke beberapa sumber air tanpa terdeteksi. Dia mundur ke sudut taman, di belakang patung perunggu berbentuk tupai yang sedang membaca koran (sebuah karya seni yang menurut Dr. Budiman sangat ironis), dan menunggu dengan napas tertahan.
+
+Ledakan komunikasi interspesies yang dia harapkan tidak terjadi persis seperti yang dibayangkan. Alih-alih percakapan mendalam antar hewan, yang terjadi adalah kekacauan murni dalam skala kecil namun elegan. Seekor anjing chihuahua milik istri Duta Besar Belgia tiba-tiba mulai menggonggong dengan aksen Prancis yang kental pada seekor kucing Persia yang, sebagai respons, mencoba memanjat gaun sutra Ibu Walikota seolah-olah itu adalah Pohon Kehidupan itu sendiri. Burung-burung kenari dalam sangkar emas berhenti berkicau dan mulai menyanyikan lagu tema serial detektif tahun 70-an secara serempak, meskipun sedikit fals. Puncaknya adalah ketika ikan-ikan koi di kolam, bukannya bertukar pikiran tentang filsafat Timur, malah melompat keluar dari air secara massal dan mencoba membentuk piramida manusia (atau ikan) di atas rumput yang terawat sempurna.
+
+Para tamu undangan menjerit. Ibu Walikota pingsan (tepat di atas tumpukan kue sus). Dr. Budiman, di tengah kepanikan itu, justru mencatat dengan antusias di buku catatannya. "Fase Satu: Aktivasi Komunikasi Chaotic. Berhasil!" gumamnya puas, tepat sebelum dua petugas keamanan bertubuh besar dengan ekspresi tidak senang mencengkeram lengannya.
+
+## Gema di Dasar Bioreaktor
+
+Dr. Budiman menghabiskan malam itu di sebuah ruangan kecil yang nyaman di kantor keamanan balai kota, mencoba menjelaskan konsep resonansi simpatetik antar-neuron kepada seorang petugas yang lebih tertarik pada teka-teki silang di koran sore. Dia dibebaskan keesokan paginya dengan peringatan keras dan larangan seumur hidup untuk mendekati acara apa pun yang melibatkan hewan peliharaan atau teh.
+
+Kembali ke laboratoriumnya yang berantakan, Dr. Budiman merasa sedikit kecewa tetapi tidak putus asa. Eksperimennya mungkin tidak berjalan sesuai rencana, tetapi dia yakin telah melihat secercah kebenaran. Dia menatap bioreaktor keruh di sudut ruangan, tempat ganggangnya masih berputar perlahan. "Mungkin dunia belum siap untukmu, teman-teman hijauku," desahnya.
+
+Dia tidak memperhatikan, saat dia membalikkan badan untuk membuat secangkir kopi instan yang sangat dibutuhkan, gelembung-gelembung kecil mulai naik dari dasar bioreaktor dengan pola yang aneh dan berirama. Dia juga tidak mendengar Popo, yang ditinggal sendirian di laboratorium, tiba-tiba berhenti mematuki kuacinya dan mulai mendeklamasikan, dengan suara monoton namun jelas, kutipan pembuka dari *Hamlet* karya Shakespeare.
+
+Mungkin Dr. Budiman hanya seorang ilmuwan eksentrik yang terlalu banyak menghirup uap ganggang. Atau mungkin, hanya mungkin, di suatu tempat di antara dengungan lemari es dan suara lalu lintas di luar, simfoni senyap dari selokan kota baru saja memulai bait pertamanya. Siapa tahu? Pastinya bukan petugas kebersihan kota yang keesokan harinya datang untuk mengangkut bioreaktor itu karena dianggap sebagai "limbah biologis tak teridentifikasi".
+
+---
+**Illustration:** "A disheveled scientist in a makeshift lab coat frantically taking notes amidst chaos at a fancy garden party. In the foreground, koi fish are attempting to form a pyramid on the lawn, while a poodle barks with surprising articulation at a cat climbing the mayor's wife's dress. In a corner, a forgotten, slightly glowing beaker of green algae sits ominously next to a grey parrot reciting Shakespeare."

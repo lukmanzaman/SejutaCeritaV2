@@ -1,0 +1,50 @@
+# Manisnya Kepunahan yang Lengket
+
+### Obsesi dalam Botol Cokelat Pekat
+
+Barnaby Button adalah tipe pria yang akan menghabiskan Selasa sorenya berdebat sengit dengan bayangannya sendiri mengenai klasifikasi filateli yang tepat untuk perangko bergambar varietas kentang yang sudah punah. Bukan karena dia peduli pada kentang, atau perangko, atau bahkan filateli. Dia hanya menyukai gagasan tentang sesuatu yang pernah ada, signifikan dalam caranya sendiri yang bersahaja, dan kini lenyap ditelan ketidakpedulian zaman – terutama jika benda itu bisa dikemas dengan label menarik. Kegemarannya saat ini, yang telah berlangsung selama tujuh bulan, tiga minggu, dan sekitar empat jam (dia cukup presisi), adalah kemasan produk makanan era kolonial yang menampilkan fauna yang kurang beruntung dalam lotere evolusi. Dan puncak dari obsesi ini adalah artefak suci: sebotol Kecap Manis Cap Dodo Terbang, edisi terbatas tahun 1928.
+
+Menurut legenda pasar loak yang beredar di antara para kolektor obskura seperti Barnaby (sebuah kelompok yang lebih kecil dan jauh lebih tidak terorganisir daripada yang Anda bayangkan), kecap ini bukan sekadar pemanis masakan. Konon, ia menangkap "esensi nostalgia kepunahan" dalam cairannya yang hitam pekat. Omong kosong, tentu saja. Tapi Barnaby, dalam keyakinannya yang teguh bahwa dunia berutang padanya satu botol kecap antik, menganggapnya sebagai Injil. Dia *harus* memilikinya. Itu akan menjadi permata mahkotanya, melengkapi koleksi Saus Tomat Cap Harimau Jawa dan Biskuit Mentega Rusa Schomburgk miliknya.
+
+### Perburuan di Lorong-Lorong Absurditas
+
+Pencariannya dimulai, seperti kebanyakan pencarian hal-hal tidak penting namun dianggap vital, di tempat yang paling tidak menjanjikan: Pasar Loak "Harapan Jaya Kembali", sebuah labirin kios reyot yang menjual segala sesuatu mulai dari gigi palsu bekas hingga teori konspirasi yang dibundel rapi. Di sinilah Barnaby bertemu Pak Guntur, seorang penjual barang antik dengan kecenderungan aneh untuk menjelaskan kondisi barang dagangannya menggunakan metafora cuaca.
+
+"Ah, botol kecap Dodo Terbang?" Pak Guntur mengelus janggutnya yang tampak seperti awan kumulonimbus kecil. "Angin berbisik tentang keberadaannya, Tuan Button. Langka seperti badai salju di khatulistiwa. Tapi awan gelap persaingan menggantung di cakrawala."
+
+Awan gelap itu ternyata bernama Serena Silkworm, seorang wanita dengan tatapan setajam pecahan kaca dan selera mode yang tampaknya terinspirasi oleh mata-mata era Perang Dingin yang tersesat di butik vintage. Dia juga mengejar botol itu, meskipun alasannya tampak lebih... terstruktur daripada obsesi Barnaby yang murni kacau. Kehadirannya menambahkan elemen ketegangan yang tidak perlu namun entah bagaimana terasa pas dalam perburuan kecap ini.
+
+Petunjuk samar mulai muncul, sering kali dalam bentuk teka-teki membingungkan yang ditinggalkan oleh almarhum Tuan Wongsonegoro, si empunya pabrik kecap asli. Tuan Wongsonegoro, ternyata, bukan hanya pengusaha kecap, tetapi juga anggota fanatik dari "Perkumpulan Ornitologi Amatir Hindia Belanda" dengan ketertarikan khusus pada burung-burung yang, secara evolusioner, memutuskan untuk tidak bisa terbang di pulau-pulau yang kemudian didatangi pelaut lapar. Satu teka-teki berbunyi: "Di mana sang Dodo beristirahat selamanya, di bawah tatapan kaca, manisnya menanti penemuan?" Ini, tentu saja, sangat tidak membantu.
+
+Barnaby, didorong oleh kombinasi kafein dan keputusasaan, memutuskan bahwa jawaban mungkin terletak di tempat paling logis untuk mencari informasi tentang kecap berusia seabad: gudang arsip Biro Regulasi Citarasa Nasional (BRCN). BRCN adalah entitas birokrasi yang begitu rumit dan tidak efisien sehingga membuat labirin Minotaur terlihat seperti denah IKEA. Menavigasi lorong-lorongnya yang berdebu, melewati tumpukan formulir tak berujung tentang "Standarisasi Tingkat Kekentalan Saus Sambal Regional" dan "Prosedur Banding Rasa Asin Berlebih pada Ikan Teri", terasa seperti mimpi buruk administratif. Dia tidak menemukan apa pun tentang Kecap Cap Dodo Terbang, tetapi dia secara tidak sengaja mempelajari lebih banyak tentang sejarah regulasi MSG daripada yang diinginkan oleh manusia waras mana pun.
+
+### Klimaks Lengket di Museum
+
+Teka-teki Tuan Wongsonegoro terus menghantui Barnaby. "Di mana sang Dodo beristirahat selamanya, di bawah tatapan kaca..." Tiba-tiba, seperti sambaran petir inspirasi (atau mungkin hanya efek samping dari kopi arsip BRCN yang meragukan), dia menyadarinya. Museum Sejarah Alam!
+
+Benar saja, di dalam diorama Mauritius yang sedikit berdebu, di antara pakis palsu dan latar belakang langit yang dicat dengan optimisme berlebihan, berdiri seekor Dodo awetan yang tampak bosan secara permanen. Dan di kakinya, digunakan sebagai penambah "realisme historis" oleh kurator yang jelas tidak tahu apa-apa tentang nilai pasar gelap kecap antik, adalah *itu*. Sebotol Kecap Manis Cap Dodo Terbang tahun 1928, labelnya sedikit pudar tapi tidak salah lagi.
+
+Dengan jantung berdebar seperti genderang suku pedalaman yang terlalu banyak minum kopi, Barnaby memanjat pagar pembatas rendah. Tangannya gemetar saat meraih botol itu. Saat itulah alarm berbunyi, melengking seperti pterodactyl yang terinjak. Dan entah dari mana, Serena Silkworm muncul.
+
+"Jangan!" serunya, napasnya terengah. "Itu umpan, bodoh!"
+
+Sebelum Barnaby sempat memproses informasi ini, atau bahkan bertanya mengapa Serena tiba-tiba bersikap protektif, dua sosok muncul dari balik diorama badak di dekatnya. Mereka tampak seperti petugas kebersihan, lengkap dengan seragam biru pudar dan tatapan kosong. Namun, alih-alih membawa pel dan ember, mereka memegang perangkat aneh yang tampak seperti campuran antara penyedot debu dan penangkap hantu. Mereka jelas bukan dari departemen sanitasi museum.
+
+"Target terdeteksi," kata salah satu dari mereka dengan suara datar, mengarahkan perangkatnya bukan ke Barnaby, tetapi ke sesuatu di belakangnya.
+
+### Kebenaran yang Lebih Aneh dari Kecap Kadaluwarsa
+
+Kebenaran, seperti kecap yang dibiarkan terlalu lama di bawah sinar matahari, ternyata cukup aneh dan sedikit tidak enak. Kecap Manis Cap Dodo Terbang itu sendiri tidak istimewa. Rasanya mungkin sudah seperti lumpur manis sekarang. Yang berharga adalah labelnya. Tuan Wongsonegoro, dalam kejeniusan ornitologisnya yang eksentrik, telah menggunakan tinta eksperimental yang mengandung partikel bio-reaktif yang hanya akan beresonansi lemah jika terpapar pada sekuens DNA spesifik *Raphus cucullatus* – alias, Dodo.
+
+Mengapa? Karena BRCN, dalam proyek sampingan super rahasia dan mungkin ilegal yang dijalankan oleh divisi "Fauna Kuliner Alternatif" mereka, telah berhasil mengkloning beberapa Dodo menggunakan sampel DNA purba yang ditemukan tercetak di resep kue lapis berusia berabad-abad. Proyek ini, yang dipimpin oleh Profesor Quentin Quibble yang brilian namun ceroboh, sedikit... lepas kendali. Beberapa Dodo kloning telah kabur dan kini berkeliaran di kota, menyebabkan kebingungan ringan dan sesekali mencuri keripik kentang dari piknik orang. Botol-botol Kecap Cap Dodo Terbang yang langka itu, yang tersebar di berbagai koleksi dan museum, berfungsi sebagai jaringan detektor pasif bagi BRCN untuk melacak burung-burung pelarian mereka. Para "petugas kebersihan" itu adalah agen lapangan BRCN.
+
+Serena Silkworm? Dia bukan kolektor saingan. Dia adalah anggota "Aliansi Pelestarian Fauna Absurd" (APFA), sebuah organisasi bawah tanah yang berdedikasi melindungi makhluk-makhluk aneh hasil sains yang salah kaprah dari birokrasi yang lebih aneh lagi. Dia mencoba mengambil botol itu sebelum BRCN bisa menggunakannya untuk menemukan Dodo terdekat.
+
+Dan seolah-olah untuk mengkonfirmasi seluruh melodrama absurd ini, seekor burung Dodo yang tampak sangat nyata, gemuk, dan sedikit bingung terhuyung-huyung keluar dari balik pohon palem palsu. Ia tertarik oleh dengungan frekuensi rendah yang dipancarkan tinta label di botol yang masih dipegang Barnaby. Burung itu tampak sedikit lengket di beberapa bagian bulunya, seolah-olah baru saja bergulat dengan sebotol sirup maple atau, mungkin, kecap manis lainnya.
+
+Kekacauan pun terjadi. Dodo itu, jelas tidak terbiasa dengan alarm museum atau agen birokrasi bersenjata penyedot debu sonik, mulai berlari panik dalam lingkaran kecil, menabrak beberapa pakis palsu. Barnaby, terjebak antara obsesi kolektornya, ketakutan akan ditangkap, dan kebingungan total melihat burung punah yang hidup (dan lengket), secara tidak sengaja menjatuhkan botol kecap itu. Botol itu menggelinding, mengalihkan perhatian agen BRCN sejenak. Dalam momen kebingungan itu, Dodo melihat celah dan berlari keluar dari diorama, menghilang di antara fosil trilobita dan kerangka mammoth.
+
+Barnaby tidak mendapatkan kecapnya. Botol itu segera disita oleh agen BRCN yang tampak kesal. Serena memberinya anggukan singkat sebelum menghilang secepat dia muncul. Barnaby ditinggalkan sendirian di museum yang kini sunyi, hanya ditemani oleh Dodo awetan yang menatapnya dengan pandangan yang seolah berkata, "Sudah kubilang, kan?" Dia tidak mendapatkan apa yang dia inginkan, tetapi dia mendapatkan sesuatu yang jauh lebih aneh: kesadaran bahwa dunia ini jauh lebih rumit, lengket, dan penuh dengan burung punah yang dibangkitkan kembali daripada yang pernah dia bayangkan. Keesokan harinya, dia memutuskan untuk memulai koleksi baru: tutup botol limun lokal bergambar tapir. Jauh lebih sederhana, pikirnya. Mungkin.
+
+---
+**Illustration:** "A surreal cartoon scene inside a dusty museum diorama of Mauritius. A flustered, middle-aged man in slightly old-fashioned clothes (Barnaby) drops an antique soy sauce bottle with a Dodo bird label. A real, very confused-looking, slightly sticky Dodo bird is waddling away in panic. Two bizarre figures in janitor uniforms are trying to catch the Dodo with overly complicated ghostbuster-like vacuum devices, tripping over fake ferns. The overall mood is chaotic, absurd, and slightly sticky."

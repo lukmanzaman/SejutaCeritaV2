@@ -1,0 +1,54 @@
+# Kronologi Gorden Kusam
+
+## Kota yang Lupa Caranya Membaca Kalender Biasa
+
+Lower Crumpling adalah jenis kota yang kehadirannya di peta lebih sering disebabkan oleh kesalahan cetak daripada niat geografis yang tulus. Kota ini terselip di antara lembah yang curam dan sungai yang secara misterius selalu mengalir ke hulu setiap hari Selasa ketiga (sebuah fenomena yang oleh penduduk lokal dijelaskan dengan mengangkat bahu kolektif dan gumaman tentang "pipa ledeng yang aneh"). Namun, keunikan utama Lower Crumpling bukanlah topografinya yang membingungkan atau festival lobak tahunannya yang terkenal karena secara konsisten gagal menghasilkan satu pun lobak yang layak dipamerkan. Keunikan sejatinya terletak pada sistem penanggalannya.
+
+Di Lower Crumpling, hari, minggu, dan bahkan musim tidak ditentukan oleh pergerakan benda-benda langit yang membosankan seperti Matahari atau Bulan. Tidak, itu terlalu... biasa. Penanggalan di Lower Crumpling ditentukan oleh posisi tirai jendela di ruang tamu rumah nomor 12, Puddle Lane – kediaman seorang pria bernama Barnaby Plint.
+
+Setiap pagi, tepat pukul 07:00 GMT (Gorden Mean Time), Walikota Fumble, seorang pria yang perawakannya mengingatkan pada karung kentang yang sedikit kempes, akan berdiri di seberang jalan dengan teropong berlapis kuningan peninggalan pamannya yang pernah bertugas di angkatan laut (atau mungkin hanya penjaga mercusuar, detailnya agak kabur). Walikota akan mengamati dengan saksama posisi tirai jendela Barnaby Plint, mencatat setiap lipatan, kemiringan, dan tingkat keterbukaannya, lalu mengumumkan hari resmi melalui megafon kota yang suaranya mirip bebek tercekik.
+
+Jika tirai tertutup rapat, itu adalah "Hari Hibernasi Minor" – semua bisnis tutup lebih awal, dan warga dianjurkan untuk berbicara dengan suara pelan. Jika terbuka penuh, itu "Hari Produktivitas Maksimal" – semua orang diharapkan bekerja lembur, bahkan jika pekerjaan mereka hanya menatap dinding. Posisi setengah terbuka menandakan "Hari Pertimbangan Hati-hati", di mana keputusan besar seperti membeli jenis selai baru atau mengganti kaus kaki dilarang keras. Ada lusinan variasi lain, yang semuanya tercatat dalam "Buku Panduan Interpretasi Tirai Resmi Lower Crumpling", sebuah volume setebal batu bata yang sebagian besar halamannya berisi diagram rumit tentang sudut jatuhnya cahaya pada kain katun pudar.
+
+## Insiden Tirai dan Kepanikan Skala Kecil
+
+Barnaby Plint, sang penjaga waktu tanpa disadarinya, adalah seorang pria yang hidupnya didedikasikan untuk mengoleksi lumut langka dan bertanya-tanya mengapa sendok tehnya selalu hilang. Dia sama sekali tidak menyadari beban kosmik yang diemban oleh tirai jendela ruang tamunya. Baginya, tirai itu hanyalah selembar kain kusam yang berfungsi menahan cahaya matahari agar tidak mengganggu tidur siangnya dan menyembunyikan fakta bahwa dia belum membersihkan jendela selama kurang lebih enam bulan. Tirai itu, sebuah peninggalan dari bibi buyutnya yang gemar merajut penutup teko, berwarna krem yang sudah menyerah pada waktu dan kini lebih mirip warna perban bekas. Ini adalah tirai yang dimaksud dalam Buku Panduan. Setidaknya, itulah yang semua orang percayai.
+
+Masalah dimulai pada suatu pagi Rabu (atau mungkin "Hari Ambivalensi Gorden", sulit dipastikan sebelum pengumuman Walikota). Barnaby, dalam ledakan energi yang langka yang dipicu oleh konsumsi tiga cangkir teh Earl Grey yang sangat kuat, memutuskan bahwa jendela ruang tamunya memang perlu dibersihkan. Dengan semangat yang biasanya hanya ia tunjukkan saat menemukan spesies lumut baru di bawah batu bata longgar, ia menyambar seember air sabun dan sehelai kain.
+
+Dalam proses pembersihan yang melibatkan banyak percikan air dan gumaman tidak jelas, Barnaby secara tidak sengaja menyangkutkan tali penarik tirai pada gagang ember. Dengan sentakan panik, tali itu putus, dan tirai itu melorot ke posisi yang aneh: setengah tertutup di sisi kiri, tiga perempat terbuka di sisi kanan, dengan lipatan diagonal yang tidak menyenangkan di tengahnya.
+
+Di seberang jalan, Walikota Fumble menjatuhkan teropongnya. "Ya Tuhan," bisiknya, wajahnya sepucat adonan roti. Posisi ini tidak ada di Buku Panduan. Sama sekali.
+
+Kepanikan, dalam skala Lower Crumpling yang khas (yang berarti beberapa orang mengeluh lebih keras dari biasanya dan satu orang menunda minum teh paginya selama lima menit), melanda kota. Bagaimana mereka bisa tahu hari apa ini? Apakah pasar akan buka? Bolehkah mereka memakai sepatu berwarna cerah? Agnes Pringle, tetangga sebelah Barnaby yang jadwal hidupnya diatur dengan presisi nanometer oleh pengumuman Walikota, terlihat mondar-mandir di tamannya sambil meremas-remas celemeknya, matanya berkedut liar. "Ini kekacauan! Anarki!" serunya pada pot geraniumnya. "Bagaimana saya tahu kapan harus menyiram jika saya tidak tahu apakah ini hari 'Kelembaban Optimal' atau 'Kekeringan Tersirat'?"
+
+Walikota Fumble, setelah menenangkan diri dengan secangkir teh kamomil dan sepotong biskuit jahe, segera membentuk Komite Darurat Interpretasi Tirai Tak Terduga (KDITT). Komite ini, yang terdiri dari pustakawan kota, pensiunan guru fisika, dan seorang wanita yang mengklaim bisa berbicara dengan kucing (meskipun kucingnya sendiri tampak tidak setuju), segera berkumpul di ruang belakang Balai Kota.
+
+## Penemuan yang Mengubah Segalanya (atau Setidaknya Cara Orang Mengintip)
+
+KDITT bekerja tanpa lelah, membolak-balik Buku Panduan, berdebat tentang implikasi bayangan diagonal, dan sesekali memesan pizza (yang pengantarannya tertunda karena kurir tidak yakin apakah ini hari "Lalu Lintas Lancar" atau "Semua Orang Berjalan Kaki"). Setelah berjam-jam menemui jalan buntu, pustakawan kota, Nyonya Higgins, yang memiliki kebiasaan mengarsipkan segala sesuatu termasuk bon belanjaan dari tahun 1978, teringat sebuah kotak berdebu di gudang arsip bawah tanah berlabel "Hal-Hal Aneh yang Ditinggalkan Pendahulu Kita".
+
+Di dalam kotak itu, di bawah setumpuk resep acar lobak yang gagal dan proposal untuk membangun monorel bertenaga hamster, mereka menemukan sebuah buku catatan kecil bersampul kulit yang retak. Buku itu milik Aloysius Plint, kakek buyut Barnaby, seorang pria yang dikenal karena kecenderungannya membangun jam matahari di dalam ruangan dan mencoba mengajarkan burung beo peliharaannya aljabar.
+
+Di halaman terakhir buku catatan itu, tertulis dengan tinta yang sudah pudar:
+
+*"Untuk generasi penerus yang mungkin cukup bodoh untuk mengikuti omong kosongku tentang tirai: Aku bosan dengan astronomi konvensional. Jadi, aku menciptakan sistemku sendiri. Tirai di ruang tamu itu? Hanya pengalih perhatian murahan untuk membuat Walikota bodoh itu sibuk. Kalender kosmik yang sebenarnya, penyelarasan surgawi yang otentik, tercermin bukan di sana, melainkan... pada tirai di jendela kamar mandiku. Ya, yang kecil di belakang itu. Kenapa? Karena lucu melihat orang-orang penting mengintip ke arah toilet. Selamat bersenang-senang, kalian orang-orang tolol. Salam, Aloysius."*
+
+Keheningan melanda ruang komite. Pensiunan guru fisika perlu duduk. Wanita yang berbicara dengan kucing mulai mengoceh tentang konspirasi reptilian. Walikota Fumble tampak seperti baru saja diminta menjelaskan teori string menggunakan bahasa isyarat saat mengendarai unicycle.
+
+Jadi, selama hampir satu abad, seluruh kota Lower Crumpling telah mengatur hidup mereka berdasarkan tirai yang salah. Tirai krem kusam yang menjadi fokus obsesi komunal itu tidak lebih dari sebuah lelucon lintas generasi yang rumit. Kunci sebenarnya dari waktu dan ruang (setidaknya versi Lower Crumpling) tergantung pada selembar kain katun murah berpola bebek kuning kecil di jendela kamar mandi Barnaby Plint.
+
+## Normalitas Baru yang Lebih Canggung
+
+Keesokan paginya, Walikota Fumble kembali ke pos pengamatannya, meskipun dengan keengganan yang jelas dan rona merah samar di pipinya. Teropongnya kini diarahkan bukan ke jendela ruang tamu yang besar dan mencolok, tetapi ke jendela kecil buram di bagian belakang rumah Barnaby. Tugasnya menjadi jauh lebih sulit, karena Barnaby, seperti kebanyakan orang, cenderung menjaga tirai kamar mandinya sebagian besar tertutup, kecuali saat dia mandi pagi, di mana tirai itu akan sedikit tersibak untuk ventilasi.
+
+Pengumuman pagi hari kini menjadi lebih ambigu dan penuh keraguan. "Menurut pengamatan terbaik saya," Walikota akan mengumumkan dengan suara bergetar, "tirai... eh... *itu*... tampaknya berada di posisi 'Sedikit Terbuka Akibat Uap Air'. Ini mungkin berarti 'Hari Dengan Kemungkinan Gerimis Sore' atau mungkin hanya berarti Tuan Plint baru saja selesai mandi. Harap gunakan kebijaksanaan Anda sendiri."
+
+Agnes Pringle merasa sedikit lebih baik karena setidaknya ada *sistem* lagi, meskipun ia sekarang merasa sangat tidak nyaman setiap kali melihat Barnaby keluar rumah, membayangkan apa yang mungkin baru saja terjadi di balik tirai kamar mandinya.
+
+Barnaby Plint sendiri tetap blažen dalam ketidaktahuannya. Dia hanya memperhatikan bahwa Walikota tampaknya lebih tertarik pada bagian belakang rumahnya akhir-akhir ini, dan kadang-kadang dia melihat kilatan lensa teropong saat dia sedang menyikat gigi. "Mungkin dia tertarik pada koleksi lumutku di dinding belakang," pikirnya, sebelum kembali bertanya-tanya di mana lagi sendok tehnya bisa bersembunyi.
+
+Kehidupan di Lower Crumpling perlahan kembali ke ritme biasanya yang aneh. Buku Panduan Interpretasi Tirai yang lama dibuang secara diam-diam (dan kemudian diambil kembali oleh Nyonya Higgins untuk diarsipkan di bawah kategori "Kesalahan Administratif yang Memalukan"). Sebuah buku panduan baru sedang disusun, meskipun kemajuannya lambat karena perdebatan sengit tentang makna sebenarnya dari pola bebek kuning yang sedikit pudar versus bebek kuning yang masih cerah. Dan di rumah nomor 12 Puddle Lane, sebuah tirai krem kusam tergantung tanpa tujuan di jendela ruang tamu, saksi bisu dari lelucon kosmik yang dimainkan pada sebuah kota yang lupa cara membaca kalender, tetapi sangat ahli dalam menafsirkan gorden. Barnaby, sementara itu, sedang mempertimbangkan untuk mengganti tirai kamar mandinya dengan model plastik baru yang tahan air dan sepenuhnya otomatis. Dia tidak tahu bahwa keputusan sederhana ini berpotensi memicu krisis kalender berikutnya di Lower Crumpling.
+
+---
+**Illustration:** "A slightly deflated-looking mayor in a too-big suit peers awkwardly through giant brass binoculars, not at a grand living room window, but at a tiny, steamy bathroom window on the upper floor of a quaint, slightly dilapidated house. Yellow rubber ducks are faintly visible on the bathroom curtain. In the foreground, a woman shakes her fist at a geranium pot in frustration. The overall style is whimsical and slightly absurd."

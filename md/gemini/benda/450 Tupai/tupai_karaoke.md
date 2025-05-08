@@ -1,0 +1,38 @@
+# Nyanyian Kacang di Mikrofon Berkarat
+
+## Sebuah Malam yang Tidak Biasa Seperti Biasanya
+
+Bartholomew "Barty" Higgins menatap mesin karaoke KantoKing 3000X dengan tatapan yang biasanya hanya diperuntukkan bagi tagihan pajak tak terduga atau kerabat jauh yang muncul tanpa diundang membawa koper besar. Mesin itu, sebuah relik berwarna krem pudar dengan lebih banyak selotip daripada sirkuit asli, mengeluarkan dengungan rendah yang mengancam, seolah sedang mempertimbangkan untuk meledak atau sekadar memutar ulang lagu "My Way" versi paling sumbang yang pernah ada. Malam itu di "The Soggy Coaster," bar yang namanya lebih jujur daripada yang disadari pemiliknya, Ignatius Crumplehorn, terasa seperti malam-malam lainnya: sedikit lengket, beraroma samar penyesalan dan bir basi, dan di ambang kekacauan sonik minor. Namun, malam ini, kekacauan itu memiliki elemen tambahan berbulu dan berekor lebat.
+
+Masalahnya bukan pada pelanggan tetap – sekumpulan individu yang koleksi lagunya berkisar dari balada patah hati tahun 80-an hingga lagu tema serial TV yang sudah lama dilupakan – tetapi pada tamu tak diundang yang kini menganggap panggung kecil yang reyot itu sebagai milik mereka. Tupai. Bukan hanya satu atau dua, tetapi sebuah kontingen kecil yang terorganisir, dipimpin oleh seekor spesimen gempal dengan tatapan mata penuh perhitungan yang oleh Barty, dalam lamunan putus asanya, dinamai Squeaky McNutface.
+
+## Invasi Para Vokalis Arboreal
+
+Invasi dimulai beberapa minggu lalu. Awalnya hanya seekor tupai yang menyelinap masuk melalui ventilasi yang rusak (satu dari banyak sistem di The Soggy Coaster yang beroperasi dalam kondisi "sebelum gagal total"), mungkin tertarik oleh bau kacang asin gratis atau sekadar rasa ingin tahu zoologi. Namun, kemudian tupai itu kembali, membawa teman. Dan teman-temannya membawa teman lagi. Segera, bar itu memiliki masalah hewan pengerat yang jauh melampaui tikus gudang standar yang sesekali terlihat.
+
+Yang benar-benar aneh adalah ketertarikan mereka pada mesin KantoKing 3000X. Mereka tidak menggerogotinya, atau menggunakannya sebagai toilet mewah. Tidak, mereka tampaknya... *tertarik* padanya. Terutama ketika dinyalakan. Malam pertama seekor tupai melompat ke mikrofon – sebuah artefak logam yang babak belur dan berbau mikroorganisme tak dikenal – Barty mengira itu hanya kebetulan yang ganjil. Sampai tupai itu mengeluarkan serangkaian decitan bernada tinggi yang, secara samar, menyerupai bait pertama lagu "Bohemian Rhapsody".
+
+Sejak saat itu, situasinya meningkat. Para tupai, terutama geng Squeaky McNutface, tampaknya telah mengembangkan semacam jadwal pertunjukan. Mereka akan muncul sekitar pukul sembilan malam, mengambil alih panggung, dan membawakan repertoar decitan, siulan, dan ketukan-ketukan ritmis yang membingungkan menggunakan cakar kecil mereka di lantai panggung. Anehnya, beberapa pelanggan tetap mulai menikmatinya, menganggapnya sebagai bagian dari "pesona unik" The Soggy Coaster, istilah yang biasanya digunakan untuk menggambarkan sesuatu yang rusak tetapi belum sepenuhnya terbakar.
+
+## Teori Konspirasi dan Kabel Rusak
+
+Barty, di sisi lain, tidak terhibur. Tugasnya sudah cukup sulit tanpa harus bersaing dengan mamalia pengerat untuk mendapatkan waktu panggung. Dia mencoba segalanya: mengusir mereka dengan sapu (mereka menghindar dengan kelincahan akrobatik), menyemprotkan pengusir hewan (mereka tampaknya menganggapnya sebagai cologne baru yang menarik), bahkan mencoba bernegosiasi (yang hanya menghasilkan tatapan kosong dan decitan yang terdengar mencurigakan seperti tawa).
+
+Dia mengadu kepada Ignatius Crumplehorn, sang pemilik, seorang pria yang filosofi manajemennya tampaknya didasarkan pada pengabaian aktif. Ignatius hanya menggaruk kepalanya yang botak sebagian dan bergumam, "Selama mereka tidak mengganggu penjualan bir, Barty, anggap saja itu... hiburan gratis." Hiburan gratis yang membuat Barty mempertanyakan kewarasannya sendiri.
+
+Namun, ada satu hal ganjil yang Barty perhatikan. Setiap kali para tupai "tampil", lampu-lampu di bar yang biasanya berkedip-kedip seperti sedang mengirimkan kode Morse putus asa, tampak stabil. Dengungan aneh dari pendingin bir mereda. Bahkan mesin kasir tua yang sering macet tampak bekerja lebih lancar. Awalnya dia mengabaikannya sebagai kebetulan. Tapi itu terjadi setiap saat. Setiap kali Squeaky McNutface dan kroni-kroninya memulai pertunjukan decitan mereka, infrastruktur The Soggy Coaster yang rapuh secara misterius berfungsi lebih baik.
+
+Sebuah teori liar mulai terbentuk di benak Barty, teori yang begitu absurd sehingga terasa pas untuk tempat seperti The Soggy Coaster. Bagaimana jika... bagaimana jika nyanyian para tupai itu entah bagaimana... *memperbaiki* sesuatu? Dia ingat pernah membaca artikel daring yang sangat meragukan tentang frekuensi sonik dan resonansi harmonik yang mempengaruhi sirkuit listrik. Itu konyol. Itu tidak masuk akal. Tapi begitu juga dengan tupai yang menyanyikan Queen.
+
+## Simfoni Pengerat dan Penerimaan Pasrah
+
+Malam itu, teori Barty diuji. Di tengah-tengah penampilan solo Squeaky McNutface (sebuah nomor yang melibatkan banyak getaran ekor dan decitan melengking tinggi yang membuat gigi Barty ngilu), sekering utama bar tiba-tiba putus, menjerumuskan The Soggy Coaster ke dalam kegelapan total, kecuali cahaya darurat redup di atas pintu keluar. Keluhan serempak terdengar dari pelanggan.
+
+Squeaky McNutface berhenti bernyanyi. Kegelapan terasa lebih pekat. Lalu, seolah diberi isyarat tak terlihat, seluruh rombongan tupai mulai berdengung serempak. Bukan nyanyian, lebih seperti dengungan kolektif bernada rendah. Perlahan, lampu mulai berkedip hidup kembali, satu per satu, tidak stabil pada awalnya, lalu lebih terang. Dengungan dari pendingin kembali terdengar, stabil dan meyakinkan. Dalam beberapa menit, bar kembali menyala sepenuhnya. Para tupai berhenti berdengung, dan Squeaky McNutface melanjutkan penampilannya seolah-olah tidak terjadi apa-apa.
+
+Barty menatap panggung dengan campuran rasa ngeri dan pencerahan yang aneh. Dia salah selama ini. Tupai-tupai itu bukan hama. Mereka bukan sekadar hiburan aneh. Mereka, entah bagaimana, adalah bagian integral dari sistem kelistrikan The Soggy Coaster yang sangat tidak stabil. Nyanyian karaoke mereka yang absurd adalah satu-satunya hal yang menjaga tempat itu agar tidak runtuh menjadi tumpukan batu bata dan kabel yang berasap.
+
+Sejak malam itu, Barty Higgins mengadopsi pendekatan baru terhadap pekerjaannya. Dia tidak lagi mencoba mengusir para tupai. Sebaliknya, dia mulai mengatur jadwal mereka, memastikan mereka tampil selama jam sibuk ketika beban listrik paling tinggi. Dia bahkan menambahkan "Kacang Spesial Vokalis" ke menu bar (meskipun Ignatius mengeluh tentang biaya tambahan). Dia mungkin satu-satunya pembawa acara karaoke di dunia yang daftar lagunya mencakup "Don't Stop Believin'" dan "Simfoni Decitan Pengerat dalam C Minor". Itu adalah pekerjaan yang aneh, tidak masuk akal, dan sering kali membuat frustrasi, tetapi setidaknya lampu tetap menyala. Dan di The Soggy Coaster, itu sudah merupakan sebuah keajaiban.
+
+---
+**Illustration:** "A dimly lit, slightly grungy karaoke bar stage. A flustered human host in a cheap tuxedo, Barty Higgins, attempts to adjust a microphone stand while a group of squirrels, led by a particularly plump one (Squeaky McNutface) wearing a tiny makeshift bow tie, energetically squeak into another microphone. Bar patrons in the background look on with a mixture of confusion, amusement, and resignation. The KantoKing 3000X karaoke machine nearby flickers erratically, held together with duct tape."

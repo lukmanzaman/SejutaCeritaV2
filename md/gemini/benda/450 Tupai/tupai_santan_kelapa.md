@@ -1,0 +1,42 @@
+# Kegilaan Gupai Kacang Kelapa
+
+## Tentang Tupai dan Kegemaran Aneh Mereka Terhadap Hidrasi Tropis
+
+Begini, saya bukan tipe orang yang suka mengeluh. Saya, Wiryo, penjaga kehormatan Taman Kota Asri Sentosa (gelar yang saya buat sendiri, karena "tukang sapu taman" terdengar kurang bergengsi), adalah pengamat alam yang tekun. Saya tahu persis kapan burung gereja mulai berkicau meminta sarapan (pukul 05:17, bukan 05:15 seperti yang diklaim kalender astronomi murahan itu), dan saya bisa membedakan tangisan bayi karena lapar atau karena popoknya perlu perhatian diplomatik dari jarak seratus meter. Tapi apa yang terjadi belakangan ini di taman ini, sungguh di luar nalar deduktif saya yang biasanya setajam silet baru. Ini semua tentang tupai. Dan santan kelapa. Kombinasi yang seharusnya tidak pernah bertemu, seperti politisi jujur dan janji kampanye.
+
+Tupai-tupai di taman ini, yang biasanya sibuk dengan urusan tupai mereka yang penting—seperti mengubur kacang di tempat yang akan mereka lupakan lima menit kemudian, atau berlomba memanjat pohon tanpa alasan yang jelas—tiba-tiba mengembangkan obsesi kolektif terhadap kelapa. Bukan kelapa utuh, pikiranmu. Mereka menginginkan santannya. Ya, cairan putih kental yang biasanya berakhir di gulai atau es cendol.
+
+Awalnya saya pikir itu hanya kebetulan. Seekor tupai pemberani, mungkin bernama Jenderal Ekor-Kibas dalam hierarki internal mereka yang rumit, berhasil menyelinap ke gerobak es kelapa Mang Ujang saat dia sedang sibuk menghitung laba rugi hariannya (yang biasanya hanya rugi). Si tupai menjilat sedikit santan yang tumpah. Normal, bukan? Hewan kadang mencoba hal baru. Tapi kemudian, keesokan harinya, Mang Ujang melapor kehilangan tiga batok kelapa yang sudah dikupas, dengan lubang kecil rapi di bagian atasnya, isinya kosong melompong. "Seperti disedot pakai sedotan mini, Pak Wiryo!" serunya, matanya melotot seperti baru saja melihat hantu berjualan asuransi.
+
+## Eskalasi Santan dan Teori Konspirasi Berbulu
+
+Dalam beberapa minggu, situasi memburuk dari sekadar insiden sporadis menjadi epidemi kegilaan santan. Tupai-tupai ini mulai terorganisir. Mereka melakukan manuver taktis yang membuat pasukan khusus paling elit pun akan mengangguk kagum (jika mereka punya waktu mengamati tupai, tentu saja). Saya pernah menyaksikan sendiri sebuah operasi senyap: tiga tupai mengalihkan perhatian seekor anjing pudel manja dengan melemparkan biji kenari palsu (sebenarnya kerikil yang dicat cokelat), sementara lima tupai lainnya membentuk formasi piramida manusia—eh, tupai—untuk mencapai kelapa muda yang tergantung di warung Bu Parmi. Mereka bahkan berhasil membuka batoknya menggunakan teknik gigitan presisi yang belum pernah saya lihat sebelumnya.
+
+Tentu saja, saya punya teori. Awalnya, saya mencurigai Mang Ujang. Mungkin dia menambahkan semacam zat adiktif rahasia ke dalam santannya untuk meningkatkan penjualan? Tapi itu tidak masuk akal. Penjualannya justru anjlok karena stok kelapanya terus-menerus disabotase oleh gerombolan berbulu itu.
+
+Lalu muncul Dr. Renata Puspita, seorang wanita yang memperkenalkan dirinya sebagai "ahli biologi perilaku hewan urban interspesies," meskipun saya curiga ijazahnya dicetak di belakang kotak sereal. Dia datang dengan teori yang lebih fantastis. "Ini jelas fenomena resonansi feromon kelapa, Pak Wiryo!" katanya dengan antusias, sambil mengacungkan alat aneh yang tampak seperti pengocok telur yang dimodifikasi. "Gelombang frekuensi rendah dari pohon kelapa tertua di taman ini—yang itu," dia menunjuk pohon kelapa yang tampak biasa saja, "telah bermutasi karena polusi suara knalpot dan secara tidak sengaja menyamai frekuensi komunikasi tupai, mengindoktrinasi mereka dengan keinginan tak tertahankan akan asam laurat!"
+
+Saya hanya mengangguk sopan. Teori saya sendiri jauh lebih sederhana: tupai-tupai ini bosan dengan kacang. Hidup ini singkat, kenapa tidak mencoba santan sesekali? Mungkin mereka sedang mengalami krisis paruh baya versi tupai.
+
+## Operasi Pencurian Terbesar dalam Sejarah Pertupaian
+
+Puncaknya terjadi saat acara piknik tahunan perusahaan produsen saus sambal "Membara Jiwa". Mereka membawa bertumpuk-tumpuk makanan, termasuk hidangan penutup berupa es puter kelapa dalam jumlah industrial. Bagi para tupai, ini seperti melihat Bank Swiss membuka brankasnya tanpa penjaga.
+
+Operasi dimulai saat pembawa acara sedang berpidato panjang lebar tentang keunggulan capsaicin dalam meningkatkan produktivitas karyawan. Jenderal Ekor-Kibas (saya yakin itu dia, dari caranya mengibaskan ekor dengan otoritas) memberi sinyal dari atas pohon beringin. Dalam sekejap, puluhan, mungkin ratusan, tupai turun serentak. Mereka bergerak dalam formasi yang membingungkan, sebagian mengalihkan perhatian dengan menjatuhkan ranting-ranting kecil ke kepala para peserta piknik, sebagian lagi menyelinap ke arah tong-tong es puter.
+
+Kekacauan pun terjadi. Orang-orang berteriak, sebagian karena kaget, sebagian karena ranting yang mengenai kepala mereka ternyata bukan ranting tapi kotoran burung yang sudah mengeras. Para tupai bekerja cepat, menggunakan sendok plastik bekas dan daun pisang sebagai alat darurat untuk mengangkut santan beku itu. Mang Ujang, yang kebetulan berjualan di dekat situ, hanya bisa menggelengkan kepala pasrah. "Sudah saya bilang, Pak Wiryo. Mereka itu mafia kelapa!"
+
+## Kebenaran yang Kurang Dramatis (Seperti Biasa)
+
+Ketika kekacauan mereda dan para tupai menghilang kembali ke pepohonan dengan jarahan mereka, meninggalkan para karyawan pabrik saus sambal yang bingung dan sedikit lengket, saya menemukan sesuatu yang terlewatkan oleh semua orang, termasuk Dr. Renata dengan alat pengocok telurnya. Di dekat lokasi piknik, tersembunyi di balik semak-semak, ada beberapa karung kosong dengan label samar: "Perisa Santan Kelapa Super Konsentrat - Produk Uji Coba - PT. Gurih Abadi Nusantara."
+
+PT. Gurih Abadi Nusantara. Pabrik makanan ringan di seberang jalan taman. Mereka baru saja selesai merenovasi sistem ventilasi mereka minggu lalu. Saya ingat samar-samar mencium aroma kelapa yang aneh dan sangat kuat beberapa waktu belakangan ini, tapi saya pikir itu hanya Mang Ujang yang sedang bereksperimen dengan resep baru.
+
+Ternyata, salah satu saluran pembuangan udara pabrik itu mengarah langsung ke taman. Dan sepertinya, selama proses renovasi, atau mungkin karena kecerobohan yang monumental, sejumlah besar perisa santan super konsentrat ini bocor dan tertiup angin ke seluruh penjuru taman. Baunya pasti telah merasuki indra penciuman para tupai, menciptakan asosiasi yang salah antara aroma kuat itu dengan sumber makanan potensial. Mereka tidak benar-benar menginginkan santan; mereka hanya tergila-gila pada *aroma* santan buatan yang overdosis itu, yang kebetulan paling kuat di sekitar kelapa asli atau produk turunannya.
+
+Jadi, tidak ada konspirasi tupai, tidak ada resonansi feromon, apalagi mafia kelapa. Hanya sebuah kecelakaan industri kecil yang menyebabkan histeria massal di kalangan hewan pengerat. Dr. Renata Puspita tampak kecewa berat ketika saya menjelaskan temuan saya. "Tapi teori saya sangat elegan," keluhnya. Mang Ujang hanya mengangkat bahu. "Yang penting mereka berhenti mencuri kelapa saya," katanya.
+
+Beberapa minggu kemudian, aroma perisa itu memudar, dan tupai-tupai kembali ke kebiasaan lama mereka: melupakan di mana mereka mengubur kacang. Kehidupan di Taman Kota Asri Sentosa kembali normal, atau setidaknya senormal mungkin di dunia di mana tupai bisa saja mengembangkan kecanduan santan karena kesalahan sistem ventilasi pabrik. Saya? Saya kembali ke tugas mulia saya, mengamati burung gereja dan sesekali merenungkan betapa tipisnya garis antara naluri bertahan hidup dan obsesi aneh terhadap produk turunan kelapa. Sungguh, alam semesta ini tempat yang membingungkan.
+
+---
+**Illustration:** "A chaotic picnic scene in a park. Dozens of squirrels wearing tiny, makeshift bandanas are raiding large tubs of coconut ice cream. Some squirrels are using plastic spoons like shovels, others are forming a furry pyramid to reach a coconut tree. Confused humans in business attire are swatting at the air or looking bewildered. In the background, a factory chimney subtly puffs out smoke shaped like a coconut. The overall style is whimsical and cartoonishly absurd."

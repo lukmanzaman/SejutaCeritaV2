@@ -1,0 +1,52 @@
+# Masalah Replikasi Kapibara Jenaka
+
+## Tentang Ilmuwan, Ambisi, dan Hewan Pengerat yang Terlalu Santai
+
+Dr. Caspian Perdana bukanlah jenis ilmuwan yang fotonya akan Anda temukan terpajang di dinding institut penelitian bergengsi. Fotonya lebih mungkin ditemukan tertempel di pintu lemari es dapur ibunya, dengan catatan tulisan tangan "Jangan lupa makan sayur, Cas!" di sebelahnya. Laboratoriumnya, yang terletak di garasi yang pengap di belakang rumah sewaannya, lebih mirip tempat persembunyian remaja tanggung yang terlalu banyak menonton film fiksi ilmiah anggaran rendah daripada pusat inovasi bioteknologi. Namun, di tengah tumpukan tabung reaksi bernoda saus tomat dan mikroskop yang disangga oleh tumpukan komik bekas, Dr. Caspian memendam ambisi besar: mengkloning makhluk paling viral di internet, kapibara.
+
+Bukan sembarang kapibara, tentu saja. Targetnya adalah Bartholomew, seekor kapibara lokal yang entah bagaimana berhasil mencapai status selebritas mikro karena kemampuannya untuk tidur siang di lokasi-lokasi yang paling tidak mungkin – di atas mesin pemotong rumput, di tengah bundaran lalu lintas, bahkan pernah sekali di dalam troli belanja yang ditinggalkan. Caspian yakin, jika ia bisa mereplikasi Bartholomew, ia bisa menciptakan sumber konten 'chill' tak terbatas yang akan membuatnya kaya raya, atau setidaknya cukup terkenal untuk mendapatkan diskon di kedai kopi favoritnya.
+
+Proses kloningnya sendiri adalah sebuah mahakarya improvisasi yang akan membuat insinyur mana pun menangis tersedu-sedu, entah karena kagum atau ngeri. DNA Bartholomew diekstraksi menggunakan alat pengupas kentang yang sedikit dimodifikasi dan disentrifugasi dalam mesin pengering salad tua. Sequencer DNA daruratnya dirakit dari konsol permainan video generasi lama dan kalkulator ilmiah yang layarnya retak. Sumber listriknya? Aki mobil bekas yang harus diisi ulang setiap tiga jam menggunakan sepeda statis yang terhubung ke dinamo. Itu adalah simfoni keputusasaan ilmiah.
+
+Kesalahan fatal terjadi pada tahap penyisipan data genetik. Saat sedang kalut mencari *file* urutan genom kapibara yang ia unduh dari forum daring bernama "Ilmuwan Nekat & Bangkrut", Caspian tanpa sengaja menyolokkan sebuah USB drive berwarna pink neon yang ia temukan di laci meja kerjanya. Ia mengira isinya hanyalah koleksi gambar reaksi lucu yang ia kumpulkan selama bertahun-tahun untuk membalas komentar pedas di internet. Kenyataannya, USB drive itu – yang ia dapatkan dari sepupunya yang seorang *programmer* eksentrik dan penggemar berat budaya siber – berisi sesuatu yang jauh lebih aneh: sebuah program eksperimental yang dirancang untuk menyematkan *pola perilaku meme* ke dalam kode apa pun. Tentu saja, Caspian tidak tahu ini. Ia hanya melihat *progress bar* bergerak, mengangkat bahu, dan melanjutkan prosesnya.
+
+## Kelahiran Seorang Bintang (yang Sangat Aneh)
+
+Beberapa minggu kemudian, di dalam inkubator darurat yang terbuat dari akuarium bekas dan selimut listrik, sesuatu bergerak. Kloning itu berhasil! Caspian menamainya Bartholomew II, atau Barty Dua untuk singkatnya. Awalnya, Barty Dua tampak persis seperti Bartholomew asli: tenang, mengantuk, dan memiliki ekspresi wajah yang seolah-olah baru saja memahami lelucon yang sangat rumit tetapi tidak yakin apakah itu lucu.
+
+Keanehan mulai muncul beberapa hari kemudian. Saat Caspian menyodorkan sepotong semangka, Barty Dua tidak langsung memakannya. Sebaliknya, ia menoleh ke arah seekor cicak yang kebetulan merayap di dinding, lalu kembali menatap semangka itu dengan ekspresi yang sangat mirip dengan meme 'Distracted Boyfriend'. Beberapa jam kemudian, saat mencoba memanjat tumpukan buku teks biologi, Barty Dua terpeleset dan jatuh. Alih-alih menunjukkan rasa sakit atau kaget, ia malah duduk tegak dengan senyum kaku yang mengerikan, persis seperti pria dalam meme 'Hide the Pain Harold'.
+
+Caspian, alih-alih khawatir, justru gembira bukan kepalang. "Jenius!" serunya pada pantulan dirinya di layar komputer yang mati. "Ini bukan sekadar kloning, ini *upgrade*! Kapibara yang secara naluriah memahami humor internet! Aku akan jadi raja konten!"
+
+Masalahnya, menjadi raja konten membutuhkan koneksi internet yang stabil, sesuatu yang langka di garasi Caspian. Saat ia sedang sibuk mencoba mengunggah video kompilasi Barty Dua berpose meme ke platform berbagi video yang baru populer (dan kemungkinan ilegal), pintu garasi yang reyot terbuka sedikit karena angin. Barty Dua, yang saat itu sedang dalam pose 'Thinking Capybara' (mirip 'Thinking Man', tapi lebih berbulu dan mengantuk), melihat celah itu sebagai undangan untuk menjelajahi dunia luar yang luas dan penuh potensi untuk pose-pose baru. Dan ia pun kabur.
+
+## Wabah Kelucuan yang Tak Terkendali
+
+Dunia luar ternyata menyambut Barty Dua dengan tangan terbuka, atau lebih tepatnya, dengan kebingungan massal. Seekor kucing Persia milik Nyonya Widayati, tetangga sebelah Caspian yang terkenal galak, adalah korban pertama. Setelah berpapasan dengan Barty Dua di bawah pohon jambu, kucing bernama Princess Fluffernutter III itu mulai menunjukkan perilaku aneh. Alih-alih mendesis pada tukang pos seperti biasanya, ia malah duduk di depan mangkuk makanannya yang kosong dengan ekspresi marah sambil menunjuk-nunjuk, persis seperti adegan 'Woman Yelling at Cat'. Nyonya Widayati mengira kucingnya kerasukan.
+
+Fenomena ini menyebar dengan cepat. Sekawanan anjing liar di taman kota terlihat melakukan pose 'Doge' secara serempak ("Wow. Such park. Very bark."). Burung-burung merpati di alun-alun mulai mendarat dengan gaya 'Salt Bae' saat mematuk remah roti yang dilempar pengunjung. Bahkan seekor tupai terlihat sedang menatap kacang dengan ekspresi skeptis ala 'Confused Nick Young'. Kota kecil itu, yang biasanya dikenal hanya karena festival tahunan petai rebusnya, tiba-tiba menjadi pusat fenomena zoologi teraneh abad ini.
+
+Di sinilah Sinta Saraswati, seorang *lifestyle blogger* dengan spesialisasi "Keajaiban Tersembunyi di Sekitar Kita (dan Kode Diskon untuk Teh Herbal)", masuk ke dalam cerita. Sinta, yang antusiasmenya jauh melampaui pemahaman ilmiahnya, mulai mendokumentasikan perilaku hewan-hewan aneh ini di blognya, "Sentuhan Sinta". Ia menyebutnya "Sindrom Ekspresi Satwa Spontan" atau SESS, dan berspekulasi bahwa ini adalah langkah evolusi berikutnya sebagai respons terhadap tekanan kehidupan modern. Blognya meledak. Jumlah pengikutnya meroket. Ia bahkan diwawancarai oleh stasiun TV lokal, di mana ia dengan percaya diri menjelaskan bagaimana seekor bebek yang meniru pose 'Surprised Pikachu' adalah bukti kecerdasan emosional unggas yang selama ini diremehkan.
+
+## Misi Penyelamatan dari Bencana Viral
+
+Sementara Sinta menikmati ketenaran barunya, Dr. Caspian dilanda kepanikan. Ia akhirnya menyadari bahwa USB drive pink neon itu bukan sekadar kumpulan JPEG lucu. Ia menemukan catatan kecil yang terlipat di dalam casing USB itu, tulisan tangan sepupunya: "Prototipe Meme-Gen v 0.7. Hati-hati, mungkin sedikit menular. LOL."
+
+"LOL?!" pekik Caspian pada garasinya yang kosong. "Ini bukan 'LOL'! Ini bencana biokultural! Aku harus menangkap Barty Dua sebelum dia mengubah seluruh ekosistem lokal menjadi galeri meme berjalan!"
+
+Maka dimulailah pengejaran paling absurd dalam sejarah kota itu. Caspian, berbekal jaring kupu-kupu yang terlalu kecil dan sekaleng biskuit kapibara rasa pandan, berlari pontang-panting mengejar Barty Dua dan gerombolan hewan 'terinfeksi' lainnya. Sinta Saraswati membuntuti dari belakang dengan kameranya, memberikan narasi langsung ke media sosialnya tentang "migrasi meme tahunan" yang menakjubkan.
+
+Pengejaran mencapai klimaksnya di depan supermarket "Murah Meriah Mart" yang sedang ramai pengunjung di hari Sabtu pagi. Barty Dua, yang entah bagaimana berhasil naik ke atas tumpukan keranjang belanja, sedang melakukan pose epik 'This is Fine' sementara seekor anjing pudel di bawahnya meniru 'Sad Keanu' di bangku taman.
+
+Dalam momen inspirasi (atau keputusasaan), Caspian teringat USB drive pink itu. Ia mengeluarkan ponsel lamanya, sebuah model yang masih memiliki antena yang bisa ditarik, dan dengan panik menyambungkannya ke USB drive menggunakan adaptor darurat yang terbuat dari penjepit kertas dan selotip. Ia membuka *file* bernama "UNDO_MEME_OMG.exe" (sepupunya memang dramatis) dan menekan 'Run'. Antena ponsel itu mulai berkedip-kedip dengan cahaya biru redup, menyiarkan sinyal pembalik yang aneh.
+
+Perlahan tapi pasti, sesuatu berubah. Ekspresi 'This is Fine' di wajah Barty Dua melunak menjadi tatapan kapibara standar yang kosong dan damai. Pudel 'Sad Keanu' tiba-tiba melompat dan mulai menggonggong riang pada seorang anak kecil. Di seluruh kota, hewan-hewan lain kembali ke perilaku normal mereka. Princess Fluffernutter III kembali mendesis pada tukang pos. Merpati-merpati kembali mematuk remah roti tanpa gaya. Tupai itu akhirnya memakan kacangnya.
+
+## Sebuah Akhir yang Biasa Saja (Untungnya)
+
+Sinta Saraswati menulis entri blog yang agak melankolis tentang "hilangnya keajaiban SESS secara misterius", berspekulasi tentang siklus energi alam atau mungkin pengaruh gerhana bulan parsial. Dr. Caspian Perdana, setelah hampir menyebabkan kiamat meme lokal, memutuskan bahwa ambisi kloningnya mungkin lebih aman jika diarahkan pada sesuatu yang kurang ekspresif, seperti lobak atau selada air.
+
+Barty Dua, yang kini kembali menjadi kapibara biasa tanpa kecenderungan untuk meniru ikon internet, diserahkan ke penampungan hewan lokal. Para staf di sana mencatat bahwa ia adalah kapibara yang sangat tenang, meskipun kadang-kadang, saat tidak ada yang melihat, ia akan menatap ke kejauhan dengan ekspresi yang sangat, sangat aneh, seolah mencoba mengingat lelucon yang pernah ia dengar tapi lupa bagian lucunya. Dunia, setidaknya untuk saat ini, selamat dari kelebihan dosis kelucuan.
+
+---
+**Illustration:** "A chaotic scene in front of a supermarket: a capybara sits calmly atop a stack of shopping carts doing the 'This is Fine' meme pose amidst tiny flames drawn around it, while below, a fluffy poodle sadly mimics the 'Sad Keanu' pose on a bench. A frantic scientist in a slightly stained lab coat is aiming an old cellphone with a jury-rigged antenna (glowing faintly blue) towards the capybara, while a cluelessly cheerful blogger films everything with her phone in the background. Other animals nearby (pigeons, a squirrel) are just starting to shake their heads as if waking from a strange dream. The style should be cartoonish and absurd, capturing the Douglas Adams-esque humor."

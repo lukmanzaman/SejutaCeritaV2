@@ -1,0 +1,44 @@
+# Kudeta Kapas Beraroma Tanah
+
+## Awal Mula Aroma Aneh dan Benang Kusut
+
+Barnaby Blot, pemilik sekaligus satu-satunya karyawan "Sablon Kilat Blot" (slogan: "Kami Cetak Apa Saja, Asal Jangan Harapan Palsu"), sedang mengalami hari yang lebih buruk dari biasanya. Mesin sablon tuanya, yang mengeluarkan suara seperti kucing tersedak kaleng sarden, baru saja memuntahkan tinta hijau neon ke tumpukan kaos putih polos pesanan klub penggemar lumut lokal. Ini bukan tinta biasa; ini adalah campuran eksperimental yang Barnaby racik sendiri, melibatkan pigmen sisa dari proyek mural gagal, sedikit lem kayu (karena kelihatannya merekatkan), dan sebongkah kecil sesuatu yang ia temukan di belakang kulkas yang ia *yakini* adalah ragi, tapi mungkin juga spesies jamur yang belum terklasifikasi. Tujuannya adalah menciptakan tinta glow-in-the-dark yang lebih murah. Hasilnya adalah bencana berwarna hijau terang.
+
+Sambil menggerutu tentang nasib buruk dan tagihan listrik yang membengkak, Barnaby menjejalkan kaos-kaos rusak itu ke dalam kantong plastik, berniat membuangnya nanti—atau mungkin memakainya sebagai piyama jika keadaan semakin genting. Malam itu, frustrasi dan butuh pelampiasan, Barnaby pergi ke bar karaoke langganannya, "Nada Sumbang". Dengan mengenakan salah satu kaos hijau neon bernoda itu (karena semua bajunya yang lain sedang dicuci atau dijadikan lap), ia menyanyikan lagu rock klasik dengan semangat yang jauh melampaui bakat vokalnya. Nadanya meleset begitu parah hingga para kelelawar di radius satu kilometer dilaporkan mengalami disorientasi sesaat.
+
+Keesokan paginya, Barnaby terbangun oleh aroma aneh di kamarnya. Bukan aroma kaus kaki kotor atau sisa mi instan semalam, tapi sesuatu yang lebih… bersahaja. Seperti tanah basah setelah hujan, dicampur sedikit aroma kacang panggang dan misteri. Sumbernya ternyata adalah kaos hijau neon yang ia kenakan semalam. Di beberapa noda tinta, tumbuh benjolan-benjolan kecil berwarna kehitaman, keriput, dan mengeluarkan aroma yang membuat hidung Barnaby berkedut penuh minat sekaligus kebingungan. Ia mencabut salah satunya. Terasa padat. Baunya kuat. Dengan dorongan impulsif yang seringkali mendahului penemuan besar (atau cedera serius), Barnaby menggigitnya sedikit. Rasanya… luar biasa. Kaya, kompleks, dan entah bagaimana mengingatkannya pada uang.
+
+## Fenomena Fungi Fashionista
+
+Setelah riset panik di internet menggunakan komputer yang kecepatannya setara siput mabuk, Barnaby menyadari apa yang ia temukan: jamur truffle. Bukan sembarang truffle, tapi varietas yang tampak sangat mirip dengan *Tuber magnatum pico*, truffle putih Italia yang harganya bisa menyaingi harga organ tubuh di pasar gelap. Tumbuh di kaos katun murah yang disablon dengan tinta eksperimental gagal. Ini sungguh absurd. Ini melanggar setidaknya tiga hukum fisika dan beberapa peraturan tata krama botani.
+
+Eksperimen pun dimulai. Barnaby mencoba berbagai cara untuk memicu pertumbuhan truffle. Ia memakai kaos bernoda tinta itu sambil melakukan yoga (hasil: nihil, hanya sakit punggung). Ia menyiramnya dengan bir murah (hasil: kaos jadi lengket dan bau). Ia memaparkannya pada musik klasik (hasil: tetangganya menggedor pintu). Akhirnya, dengan enggan, ia kembali ke bar karaoke "Nada Sumbang". Setelah tiga lagu yang dinyanyikan dengan level sumbang yang sama mengerikannya, keajaiban terjadi lagi. Benjolan-benjolan hitam kecil mulai muncul di noda tinta hijau neon.
+
+Kesimpulannya mengerikan sekaligus menguntungkan: truffle hanya tumbuh jika kaos itu dipakai oleh seseorang (dirinya) yang sedang menyanyikan lagu dengan sangat, sangat buruk di tempat umum. Semakin sumbang, semakin banyak truffle. Ini adalah simbiosis paling aneh dalam sejarah biologi dan industri garmen.
+
+Berita tentang "kaos truffle" Barnaby mulai menyebar, bukan melalui iklan (Barnaby terlalu bangkrut untuk itu), tapi melalui gosip para pengunjung bar karaoke yang keheranan melihat seorang pria memanen jamur dari bajunya sendiri di antara jeda lagu.
+
+## Masuknya Para Pakar (dan Orang Aneh Lainnya)
+
+Tak lama kemudian, dua sosok penting muncul di depan pintu "Sablon Kilat Blot" yang reyot. Yang pertama adalah Chef Antoine LePuff, seorang koki selebriti dengan rambut yang ditata menyerupai meringue raksasa dan aksen Prancis yang terdengar lebih palsu daripada tas desainer di pasar malam. "Monsieur Blot," katanya dengan nada dramatis, mengendus udara seolah sedang menilai kualitas oksigen, "Saya dengar Anda memiliki… *les trésors*… di atas tekstil?"
+
+Yang kedua adalah Silas "The Sniffer" Grumbles, seorang pria bertubuh gempal dengan kumis tebal dan mata yang selalu menyipit curiga. Ia adalah pialang truffle semi-legal yang reputasinya dibangun di atas kemampuannya mengendus truffle dari jarak lima puluh meter dan menawar harga serendah mungkin. "Jadi, ini pabrik jamur berjalan itu?" gerutunya, menatap kaos bernoda di tangan Barnaby.
+
+Barnaby, yang kini terjebak di antara keinginan Chef LePuff untuk "eksklusivitas kuliner tertinggi" dan tawaran tunai Grumbles yang meragukan, merasa seperti sepotong keju di antara dua biskuit pengincar keuntungan. Chef LePuff menginginkan pasokan tetap truffle kaos untuk restorannya yang absurd mahal, "Le Snob Affamé" (Si Sombong Lapar). Grumbles ingin memonopoli pasar truffle kaos yang baru lahir ini.
+
+Masalahnya, Barnaby hanya bisa "memproduksi" truffle dalam jumlah terbatas, tergantung pada seberapa sering ia rela mempermalukan dirinya di depan umum dengan suara emas karatan miliknya. Ia mencoba mempekerjakan penyanyi karaoke lain, tetapi tampaknya ada unsur personal yang aneh dalam proses simbiosis ini. Truffle itu hanya menyukai *suara sumbang Barnaby*.
+
+## Puncak Kekacauan Karaoke dan Konsekuensi Kapas
+
+Situasi mencapai puncaknya ketika Chef LePuff dan Grumbles secara bersamaan menuntut pasokan besar untuk acara penting: LePuff untuk jamuan makan malam duta besar Poldavia (negara kecil yang terkenal karena ekspor sumbat botol dan kesalahpahaman diplomatik), dan Grumbles untuk klien misterius yang hanya berkomunikasi melalui pesan berkode yang ditinggalkan di bawah pot bunga tertentu.
+
+Satu-satunya cara adalah mengikuti Kontes Karaoke Tahunan Kota, yang hadiah utamanya adalah voucher belanja senilai lima puluh ribu rupiah dan piala plastik murahan. Barnaby mendaftar dengan nama samaran "Barry dan Jamur Ajaibnya". Malam itu, mengenakan kaos truffle andalannya, Barnaby naik ke panggung. Penampilannya adalah bencana sonik yang epik. Ia menyanyikan medley lagu-lagu disko dengan nada yang begitu melenceng hingga lampu sorot tampak berkedip kesakitan.
+
+Tapi berhasil. Di bawah tatapan ngeri penonton dan juri, noda-noda hijau di kaosnya mulai membengkak. Aroma tanah yang kaya memenuhi ruangan. Truffle bermunculan seperti popcorn di microwave. Chef LePuff, yang menyamar dengan kacamata hitam dan topi fedora (membuatnya tampak seperti mata-mata dalam film komedi murahan), nyaris pingsan karena kegembiraan. Grumbles, di sudut lain, menggosok-gosokkan tangannya dengan seringai licik.
+
+Barnaby memenangkan kontes itu, bukan karena bakatnya, tapi karena penampilannya begitu aneh sehingga juri terlalu bingung untuk tidak memberinya hadiah utama. Ia berhasil memenuhi pesanan LePuff dan Grumbles, mendapatkan cukup uang untuk membayar tagihan listrik selama tiga bulan ke depan dan membeli mesin sablon bekas yang setidaknya tidak berbunyi seperti hewan sekarat.
+
+Namun, ketenaran datang dengan harga. Kini, setiap kali Barnaby keluar rumah mengenakan kaos hijau neonnya (yang jumlahnya terbatas), orang-orang akan mengikutinya, berharap ia akan mulai bernyanyi sumbang dan menghasilkan truffle gratis. Klub penggemar lumut memintanya membuat kaos edisi terbatas beraroma truffle. Pemerintah kota mulai mempertimbangkan pajak khusus untuk "produk tekstil mikologi". Hidup Barnaby Blot, sang penemu truffle kaos, menjadi jauh lebih rumit, lebih aneh, dan jauh lebih beraroma tanah daripada yang pernah ia bayangkan. Ia bahkan belum menyadari efek samping lain dari tinta eksperimental itu: noda hijau tersebut kini mulai bersinar redup dalam gelap, memancarkan pola yang samar-samar mirip peta konstelasi yang tidak dikenal. Tapi itu cerita untuk lain waktu.
+
+---
+**Illustration:** "A dishevelled man, Barnaby Blot, wearing a stained neon green t-shirt from which small black truffles are visibly sprouting, singing terribly off-key into a microphone on a tacky karaoke stage. In the audience, a flamboyant chef in a tall hat looks ecstatic, while a shady, stout man with a moustache rubs his hands gleefully. The karaoke bar setting is slightly run-down but colourful. Cartoonish style with exaggerated expressions."

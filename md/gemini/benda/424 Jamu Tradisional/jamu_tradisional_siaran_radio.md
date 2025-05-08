@@ -1,0 +1,117 @@
+# Frekuensi Ganjil di Pagi Berkabut
+
+Kisah ini bergulir di Kota Angin Ribut Sepoi-Sepoi, sebuah tempat yang namanya saja sudah menyiratkan kontradiksi halus, di mana logika seringkali mengambil cuti panjang tanpa pemberitahuan. Di kota inilah Mbah Retno Kenthir, seorang peracik jamu tradisional dengan metode yang lebih mirip alkimia ketimbang farmakologi, tanpa sengaja (atau mungkin sengaja, siapa yang tahu isi hati seorang Mbah Kenthir?) menyetel ulang frekuensi realitas melalui siaran radio lokal. Radio Suara Kulkas Berdengung, stasiun radio kesayangan warga yang terkenal dengan suaranya yang monoton dan kontennya yang luar biasa biasa saja, mendadak menjadi episentrum keanehan ketika ramuan terbaru Mbah Retno berinteraksi dengan antena pemancarnya yang, entah kenapa, berbentuk brokoli raksasa.
+
+## ## Ramuan Pagi Mbah Retno
+
+Di sebuah rumah kayu reyot yang terjepit di antara toko kelontong yang menjual hanya sisir kutu dan sebuah bengkel spesialis reparasi kenop pintu, Mbah Retno Kenthir memulai ritual paginya. Bukan yoga atau meditasi, melainkan meracik jamu. Tapi ini bukan jamu biasa. Dapur Mbah Retno lebih mirip laboratorium penyihir yang kehabisan anggaran ketimbang tempat memasak. Toples-toples berjejer rapi, dilabeli tulisan tangan keriting: "Air Mata Buaya Cengeng (Koleksi Terbatas)", "Bubuk Tanduk Kumbang Curhat", "Ekstrak Akar Pohon Beringin Pemalu", dan yang paling misterius, "Intisari Mimpi Basah Ikan Lele".
+
+Pagi itu, Mbah Retno sedang mengerjakan resep andalannya: Jamu Goyang Realita. Konon, jamu ini tidak hanya menyegarkan badan, tapi juga 'menyegarkan' persepsi peminumnya terhadap kenyataan. Resepnya dirahasiakan, tapi tetangga sering berbisik melihat Mbah Retno memetik embun dari jaring laba-laba tepat pukul 04:44 pagi atau menggiling batu kali yang ditemukan di persimpangan jalan buntu sambil melantunkan pantun tebak-tebakan.
+
+"Hmph, kurang sedikit sensasi menggelitik," gumam Mbah Retno sambil menatap kuali tanah liatnya yang bergolak pelan, mengeluarkan uap berwarna lavender pucat beraroma jahe dan penyesalan ringan. Matanya yang setajam elang (atau mungkin hanya kelilipan debu) melirik ke luar jendela. Di kejauhan, menjulang di atas atap-atap rumah warga, tampak siluet aneh antena Radio Suara Kulkas Berdengung. Antena itu adalah bahan pembicaraan lokal—sebuah struktur logam kikuk yang puncaknya menyerupai kuntum brokoli raksasa berwarna hijau kusam. Legenda urban menyebutkan bahwa antena itu hasil karya seni instalasi yang gagal, atau mungkin sumbangan dari komunitas petani sayur yang salah alamat. Apapun alasannya, antena brokoli itu berdiri tegak, menjadi landmark yang tak terhindarkan di Kota Angin Ribut Sepoi-Sepoi. Mbah Retno sering merasa ada 'koneksi' antara jamunya dan antena itu, semacam resonansi aneh yang hanya bisa dia rasakan saat angin bertiup dari arah Tenggara sambil membawa aroma roti bakar gosong dari toko roti seberang jalan.
+
+Hari ini, dia menambahkan sejumput bahan baru ke dalam Jamu Goyang Realita: "Serbuk Kilau Debat Kusir Tak Berujung". Dia menemukannya kemarin, mengendap di dasar teko teh setelah rapat RT yang membahas warna ideal untuk gapura gang. "Ini dia," bisiknya puas, "sentuhan ketidakpastian yang pas." Asap dari kualinya kini tampak sedikit lebih... argumentatif.
+
+## ## Suara Emas dari Kulkas Berdengung
+
+Sementara Mbah Retno sibuk dengan alkimia paginya, di studio Radio Suara Kulkas Berdengung yang terletak di lantai dua sebuah ruko yang juga berfungsi sebagai tempat kursus menjahit taplak meja, Bambang Sastroklek sedang mempersiapkan siarannya. Bambang adalah satu-satunya penyiar, teknisi, sekaligus petugas kebersihan stasiun radio tersebut. Ciri khasnya adalah suara monoton yang luar biasa datar, seolah-olah dia membacakan daftar belanjaan bahkan ketika mengumumkan berita penting (yang jarang terjadi di Kota Angin Ribut Sepoi-Sepoi).
+
+Program andalannya, "Pojok Keluhan Tetangga", dijadwalkan mengudara tepat pukul tujuh pagi. Konsepnya sederhana: Bambang membacakan surat (atau lebih sering, catatan di kertas struk belanja) dari pendengar yang berisi keluhan-keluhan sepele tentang kehidupan bertetangga. Mulai dari ayam tetangga yang berkokok terlalu pagi, jemuran yang menetes ke halaman sebelah, hingga tuduhan pencurian ide resep sambal terasi.
+
+Studio itu sendiri adalah sebuah mahakarya kesederhanaan yang berlebihan. Dindingnya dilapisi karton telur bekas untuk peredaman suara (yang tidak terlalu efektif melawan suara dengungan kulkas mini di sudut ruangan, asal muasal nama stasiun radio ini). Mikrofonnya model lama, disangga dengan tumpukan kamus tebal yang salah satu kakinya diganjal sandal jepit. Di belakang Bambang, sebuah poster pudar bergambar pemandangan sawah dengan tulisan "Tetap Tenang dan Terus Mengeluh" tergantung miring.
+
+"Selamat pagi, para pendengar setia di frekuensi yang... yah, frekuensi ini," sapa Bambang ke mikrofon tepat pukul 07:00. Suaranya meluncur datar, tanpa modulasi, seperti kerikil yang menggelinding di jalan aspal yang baru diperbaiki. "Kembali lagi bersama saya, Bambang Sastroklek, dalam acara kesayangan kita semua, 'Pojok Keluhan Tetangga'. Tempat di mana keluh kesah remeh temeh Anda mendapat tempat terhormat di udara." Hening sejenak, hanya terdengar dengungan samar kulkas dan suara Bambang membalik lembaran kertas. "Keluhan pertama pagi ini datang dari Ibu Pariyem di Gang Melati Air Mata. Beliau mengeluhkan bahwa kucing tetangganya, si Belang, seringkali menatapnya dengan pandangan menghakimi saat beliau sedang menyiram tanaman kaktusnya. Ibu Pariyem merasa terintimidasi secara floral."
+
+Di rumahnya, Mbah Retno menuang Jamu Goyang Realita ke dalam cangkir blirik kesayangannya. Uap lavender pucat bercampur aroma jahe, penyesalan ringan, dan debat kusir kini meliuk-liuk malas ke arah jendela yang terbuka, menuju antena brokoli di kejauhan. Dia menyesap jamunya perlahan. Rasanya... agak aneh. Seperti perpaduan antara kunyit asam dan perasaan bahwa kaus kakinya sedang dikenakan terbalik, padahal dia yakin tidak memakainya.
+
+## ## Siaran Pagi yang Sedikit... Bergeser
+
+Efek Jamu Goyang Realita biasanya subtil pada awalnya. Beberapa tegukan pertama mungkin hanya menyebabkan sensasi geli di ujung jari kaki atau keinginan mendadak untuk menyusun ulang koleksi perangko berdasarkan warna aura. Namun, pagi itu, dengan tambahan "Serbuk Kilau Debat Kusir Tak Berujung" dan kemungkinan adanya interaksi tak terduga dengan antena brokoli, efeknya terasa lebih cepat dan... meluas.
+
+Di warung kopi Pak Bejo, beberapa pelanggan yang baru saja membeli jamu gendong Mbah Retno (yang kebetulan lewat sebelum fajar) mulai merasakan keanehan. Pak Kardi, seorang pensiunan guru matematika, tiba-tiba melihat angka-angka pi (π) melayang-layang di sekitar kepulan asap rokok kreteknya. Dia mencoba menangkapnya, tapi angka-angka itu gesit menghindar sambil terkikik (atau setidaknya begitulah yang didengar Pak Kardi). Di meja lain, Bu Laksmi, seorang penjahit, mendadak berdiri dan melakukan gerakan tarian interpretatif yang rumit, seolah-olah sedang menjelaskan pola kerah kemeja kepada angin. Suaminya hanya menatap, lalu kembali menyeruput kopinya. "Sudah biasa," gumamnya.
+
+Narator cerita ini, yang kebetulan juga sedang menikmati secangkir kopi di warung yang sama (meski tidak minum jamu Mbah Retno, atau setidaknya *berusaha* meyakinkan diri sendiri demikian), mulai merasa sedikit bingung. Apakah Bu Laksmi memang selalu menari seperti itu setiap Selasa pagi? Atau apakah suara Bambang Sastroklek di radio warung yang sedang membacakan keluhan tentang sandal jepit yang tertukar di masjid terdengar sedikit... berwarna ungu? Sulit untuk memastikan. Udara pagi itu terasa sedikit lebih kental dari biasanya, seperti agar-agar yang belum sepenuhnya dingin.
+
+Kembali ke studio, Bambang Sastroklek tidak menyadari perubahan halus di sekitarnya. Baginya, dunia tetaplah datar dan dapat diprediksi seperti jadwal siarannya. "Keluhan berikutnya," lanjutnya dengan nada monoton yang sama, "datang dari Bapak Sudiro di Jalan Buntu Harapan. Beliau melaporkan bahwa bayangannya sendiri akhir-akhir ini tampak lebih gemuk dari biasanya dan seringkali berjalan beberapa langkah di belakangnya. Pak Sudiro khawatir bayangannya sedang merencanakan sesuatu." Bambang berhenti sejenak, mungkin untuk berpikir, atau mungkin hanya untuk menarik napas. "Saran saya untuk Pak Sudiro, coba ajak bayangannya berdialog. Mungkin hanya butuh sedikit pengertian. Atau coba kurangi makan gorengan sebelum tidur, siapa tahu berpengaruh pada siluet bayangan."
+
+Di rumahnya, Mbah Retno terkekeh pelan. Dia bisa merasakan 'denyut' halus dari antena brokoli itu. Jamunya mulai 'beresonansi'. Dia menambahkan sejumput lagi "Bubuk Tanduk Kumbang Curhat" ke dalam sisa jamunya di kuali, sekadar untuk melihat apa yang akan terjadi. Uapnya kini berputar lebih cepat, membentuk spiral berwarna pelangi pudar.
+
+## ## Keluhan Tentang Gravitasi Lokal dan Sendok Melayang
+
+Gelombang keanehan mulai mengalir deras melalui frekuensi Radio Suara Kulkas Berdengung. Keluhan-keluhan yang dibacakan Bambang Sastroklek semakin absurd, mencerminkan realitas yang mulai melunak di sekitar para pendengar (dan mungkin peminum jamu).
+
+"Kita beralih ke keluhan via telepon langsung," ujar Bambang, nadanya tetap datar meskipun suara penelepon di ujung sana terdengar panik bercampur geli.
+"Halo, Radio Kulkas?" suara seorang wanita terdengar, sedikit terdistorsi oleh statis dan mungkin sedikit pergeseran hukum fisika lokal. "Saya Ibu Tuginem dari Komplek Perumahan Awan Menggumpal. Ini... sendok garpu di dapur saya... mereka melayang! Membentuk formasi seperti angsa terbang! Apa ini normal, Mas Bambang?"
+
+Bambang terdiam sejenak. Terdengar suara gemerisik kertas. "Ibu Tuginem," jawabnya setelah beberapa saat, "apakah Ibu yakin itu bukan bagian dari dekorasi dapur tematik? Beberapa desainer interior memang suka gaya yang... dinamis. Coba periksa label di bawah sendok, mungkin ada merek 'Gravitasi Opsional'."
+
+Telepon berikutnya lebih aneh lagi. Seorang pria dengan suara serak melaporkan bahwa warna biru di rumahnya tiba-tiba terasa seperti penyesalan masa lalu yang belum tuntas. "Setiap kali saya melihat gorden biru saya, Mas Bambang, saya teringat janji yang tidak saya tepati kepada kakek buyut saya untuk belajar bermain ukulele. Rasanya... pahit dan agak berdebu."
+
+Bambang, dengan ketenangan seorang filsuf Stoic yang terjebak di acara radio lokal, memberikan saran. "Bapak Sugeng, mungkin Bapak perlu mencoba warna lain. Bagaimana dengan hijau? Hijau seringkali diasosiasikan dengan harapan, atau setidaknya dengan rumput tetangga yang selalu tampak lebih hijau. Atau coba campurkan sedikit cat kuning, mungkin bisa menetralisir rasa penyesalan menjadi sekadar nostalgia ringan."
+
+Keluhan terus berdatangan. Seekor kucing dilaporkan bisa berbicara dalam bahasa Sansekerta kuno (tapi hanya mengeluhkan kualitas makanan kalengnya). Tanaman tomat di pekarangan Pak RT tiba-tiba mulai menyanyikan lagu-lagu keroncong sumbang. Bahkan ada laporan tentang fenomena gravitasi lokal yang tidak stabil di sekitar halte bus dekat alun-alun kota, menyebabkan orang yang menunggu bus sesekali melayang beberapa senti di atas tanah sebelum kembali mendarat dengan lembut.
+
+Bambang Sastroklek, di tengah badai absurditas ini, tetap menjadi jangkar ketenangan (atau mungkin ketidaktahuan). Dia terus membacakan keluhan dan memberikan solusi-solusi praktis yang sama sekali tidak relevan dengan masalah yang dihadapi. "Untuk masalah gravitasi lokal yang fluktuatif," katanya dengan serius, "coba bawa pemberat di kantong celana Anda. Atau mungkin ini saat yang tepat untuk memulai hobi baru, seperti merajut sambil melayang."
+
+Entah bagaimana, ketenangan Bambang yang hampir patologis ini justru membuat situasi semakin lucu dan membingungkan. Para pendengar, meskipun mengalami hal-hal aneh, merasa sedikit terhibur oleh suara datar yang meyakinkan mereka bahwa semua ini mungkin... normal? Atau setidaknya, tidak perlu terlalu dikhawatirkan. Narator sendiri mulai mempertanyakan kewarasannya. Apakah sendok garpu memang bisa terbang jika cukup termotivasi? Pertanyaan yang tak pernah terpikirkan sebelumnya.
+
+## ## Brokoli Penyelamat (atau Penyebab?) Kekacauan
+
+Situasi mencapai puncaknya ketika uap Jamu Goyang Realita Mbah Retno, yang kini diperkaya dengan "Bubuk Tanduk Kumbang Curhat" dan "Serbuk Kilau Debat Kusir Tak Berujung," benar-benar menyelimuti antena brokoli raksasa milik Radio Suara Kulkas Berdengung. Terjadi semacam reaksi alkimia atmosferik yang tidak akan pernah bisa dijelaskan oleh ilmu fisika konvensional (atau bahkan fisika tidak konvensional sekalipun). Antena itu mulai berdenyut lembut dengan cahaya hijau pucat, mirip sayuran kosmik yang sedang bermeditasi.
+
+Dan kemudian, segalanya menjadi jauh lebih aneh.
+
+Frekuensi radio tidak lagi hanya membawa suara Bambang Sastroklek; ia kini membawa esensi dari Jamu Goyang Realita itu sendiri. Suara Bambang yang monoton kini memiliki efek fisik langsung pada lingkungan sekitar radio pendengar. Ketika Bambang mengucapkan kata "tenang", debu di rak buku beberapa pendengar serentak mengendap. Ketika dia menyebut kata "masalah", cangkir teh di seluruh kota bergetar seirama. Dan ketika dia, dalam salah satu saran absurdnya, menyarankan seorang pendengar untuk "mencoba melihat dari sudut pandang yang berbeda," beberapa orang melaporkan bahwa rumah mereka miring beberapa derajat selama beberapa detik.
+
+Di studionya, Bambang akhirnya mulai merasakan ada yang tidak beres. Bukan karena laporan pendengar yang semakin gila (itu sudah dianggapnya sebagai variasi tema mingguan), tapi karena mikrofonnya mulai terasa hangat dan mengeluarkan aroma samar seperti ozon dan kembang sepatu. Selain itu, kulkas mini di sudut ruangan tidak lagi hanya berdengung; ia mulai mengeluarkan nada-nada rendah yang membentuk melodi mirip lagu pembuka opera sabun tahun 80-an.
+
+"Sepertinya ada sedikit gangguan teknis," ujar Bambang, suaranya masih datar tapi mungkin ada sedikit nada... kebingungan? Atau itu hanya efek dari kulkas yang mulai bersenandung? "Kami mohon maaf atas ketidaknyamanan ini. Mungkin ada hubungannya dengan cuaca, atau mungkin posisi planet Jupiter yang sedang kurang bersahabat dengan peralatan elektronik."
+
+Sementara itu, Mbah Retno di rumahnya menatap antena brokoli yang kini berpendar hijau. Seulas senyum tipis tersungging di bibirnya. Apakah ini yang dia inginkan? Atau apakah ini hanya efek samping yang menarik dari eksperimen paginya? Sulit dikatakan. Dia mengangkat cangkir jamunya seolah bersulang ke arah antena. "Selamat bekerja," gumamnya pada struktur logam berbentuk sayuran itu.
+
+Narator, yang kopinya kini terasa seperti campuran kenangan masa kecil dan algoritma pencarian internet, mulai curiga bahwa antena brokoli itu mungkin bukan sekadar kecelakaan desain. Mungkinkah antena itu sengaja dibuat berbentuk brokoli karena brokoli, seperti yang diketahui oleh para ahli botani alternatif, memiliki frekuensi resonansi yang unik terhadap emosi kolektif dan jamu tradisional? Mungkin saja. Di Kota Angin Ribut Sepoi-Sepoi, penjelasan paling absurd seringkali yang paling mendekati kebenaran. Atau mungkin narator hanya perlu mengurangi asupan kafein.
+
+## ## Intervensi Jamu Kunyit Asam Kosmik
+
+Mbah Retno, sambil terus mendengarkan siaran radio yang semakin kacau—di mana Bambang kini terdengar sedang memberikan tips berkebun kepada seseorang yang mengeluh bahwa pot bunganya meminta kenaikan gaji—merasa situasi mulai sedikit di luar kendali. Goyangan realita ini menyenangkan, tapi mungkin terlalu 'goyang'. Dibutuhkan penyeimbang.
+
+"Waktunya menetralisir," gumamnya sambil bergegas kembali ke dapurnya yang seperti laboratorium. Dia mengabaikan kuali Jamu Goyang Realita yang masih berasap lavender argumentatif dan meraih kuali lain yang lebih besar, terbuat dari logam yang tampak seperti perpaduan timah dan harapan.
+
+Kali ini, dia akan meracik "Jamu Kunyit Asam Kosmik Stabilisator". Resep ini hanya digunakan dalam keadaan darurat, seperti ketika tetangga sebelah menyetel lagu dangdut koplo terlalu keras hingga menyebabkan keretakan halus pada struktur ruang-waktu lokal. Bahan-bahannya lebih 'membumi', dalam artian kosmik. Dia mengambil segenggam "Ekstrak Kesabaran Batu Kali", beberapa lembar "Daun Salam Perpisahan Dengan Logika", sejumput "Debu Bintang Jatuh Kemarin Sore" (dia menemukannya di atap), dan tentu saja, kunyit serta asam jawa pilihan yang telah direndam dalam air mata air pegunungan yang mengalir ke arah barat saat bulan purnama.
+
+Proses pembuatannya lebih cepat dan intens. Mbah Retno mengaduk ramuan itu dengan sendok kayu yang konon pernah dipakai oleh seorang pertapa sakti untuk mengaduk bubur sumsum sambil merenungkan makna keterpisahan. Asap yang keluar kali ini berwarna kuning keemasan yang menenangkan, beraroma kunyit, asam jawa, dan kedamaian universal yang sedikit membosankan.
+
+Setelah jamu siap, Mbah Retno tidak meminumnya. Sebaliknya, dia membawa kuali panas itu ke jendela, mengarahkannya tepat ke antena brokoli yang masih berpendar hijau. Dengan hati-hati, dia meniup uap kuning keemasan itu ke arah antena, seolah-olah sedang mendinginkan sup panas untuk cucu kosmiknya. Uap Jamu Kunyit Asam Kosmik Stabilisator melayang terbawa angin sepoi-sepoi (yang hari itu terasa sedikit lebih ribut), menyelimuti antena brokoli seperti selimut hangat.
+
+## ## Klimaks di Udara: Opera Sabun dan Sendawa
+
+Interaksi antara uap Jamu Goyang Realita dan uap Jamu Kunyit Asam Kosmik Stabilisator di sekitar antena brokoli menciptakan fenomena yang benar-benar baru. Frekuensi Radio Suara Kulkas Berdengung kini menjadi campuran liar antara kekacauan realitas dan upaya penstabilan yang kikuk.
+
+Suara Bambang Sastroklek menjadi semacam jangkar ganda. Ketika dia berbicara, terkadang benda-benda masih melayang atau warna masih terasa aneh, tetapi efeknya tidak lagi sekuat sebelumnya. Namun, ada efek samping baru. Beberapa pendengar melaporkan bahwa mereka tiba-tiba mulai berbicara dalam sajak selama beberapa menit setelah mendengar kata tertentu dari Bambang. Yang lain menemukan perabotan di rumah mereka telah mengatur ulang dirinya sendiri menjadi formasi yang lebih ergonomis, meskipun sedikit membingungkan.
+
+Di tengah siaran, tanpa menyadari sepenuhnya kekacauan kosmik lokal yang berpusat padanya, Bambang memutuskan untuk membacakan sebuah esai panjang yang dia tulis sendiri tentang pentingnya memilah sampah organik dan anorganik. Dia membacakannya dengan semangat monoton yang sama seperti biasanya, merinci perbedaan antara kulit pisang dan botol plastik dengan detail yang memilukan.
+
+Anehnya, monolog tentang sampah ini memiliki efek menenangkan yang tak terduga pada frekuensi radio yang bergolak. Mungkin karena tema daur ulang beresonansi dengan gagasan 'menstabilkan' atau 'mengembalikan ke keadaan semula'. Atau mungkin karena detailnya yang begitu membosankan sehingga realitas itu sendiri menyerah dan memutuskan untuk sedikit lebih normal.
+
+Saat Bambang mencapai bagian tentang cara membersihkan bekas stiker dari toples selai, antena brokoli berhenti berpendar hijau dan kembali ke warna hijau kusamnya yang biasa. Sendok garpu di dapur Ibu Tuginem jatuh kembali ke laci dengan bunyi denting yang melegakan (meskipun sedikit kecewa). Warna biru kembali menjadi sekadar warna biru, tanpa beban emosional tambahan. Gravitasi di halte bus kembali normal, membuat beberapa orang yang terlanjur menikmati sensasi melayang sedikit kecewa.
+
+Namun, tidak semuanya kembali seperti semula. Ketika Bambang Sastroklek mengakhiri siarannya dengan ucapan standarnya ("Tetaplah mengeluh secara bertanggung jawab, sampai jumpa besok di jam yang sama, di frekuensi yang sama... semoga"), dia tanpa sengaja bersendawa kecil tepat di depan mikrofon. Sendawa itu, yang diperkuat oleh sisa-sisa energi jamu di udara, terdengar di seluruh kota. Efeknya? Selama sekitar lima menit, semua orang di Kota Angin Ribut Sepoi-Sepoi hanya bisa berkomunikasi menggunakan berbagai jenis suara sendawa. Untungnya, efek ini cepat berlalu, meskipun meninggalkan rasa canggung kolektif yang samar.
+
+Mbah Retno, melihat antena sudah kembali normal, mengangguk puas. "Seimbang," gumamnya, sambil menutup jendela. Dia kemudian meminum sisa Jamu Kunyit Asam Kosmik Stabilisator. Rasanya seperti kedamaian, tapi dengan aftertaste sedikit seperti kapur barus.
+
+Narator merasa lega, meski masih sedikit pusing. Apakah semuanya sudah berakhir? Atau ini hanya jeda sebelum keanehan berikutnya? Sulit dikatakan. Kopi di cangkirnya kini terasa normal, yang entah kenapa terasa sedikit mengecewakan.
+
+## ## Pagi Berikutnya di Kota Angin Ribut Sepoi-Sepoi
+
+Keesokan paginya, Kota Angin Ribut Sepoi-Sepoi terbangun dengan perasaan déjà vu yang aneh dan sedikit aroma kunyit di udara. Kekacauan besar telah mereda, tetapi residu absurditas tetap ada, seperti noda kopi di taplak meja favorit yang tak mau hilang.
+
+Kucing si Belang milik tetangga Ibu Pariyem tidak lagi menatap menghakimi, tetapi sesekali terlihat melayang beberapa milimeter di atas tanah saat tidur siang. Angka-angka pi tidak lagi mengganggu Pak Kardi, tetapi dia bersumpah sesekali mendengar bisikan rumus matematika dari keran airnya. Sendok garpu Ibu Tuginem tetap di laci, tetapi kadang-kadang mereka bergeser posisi sendiri, seolah sedang bermain tebak kata dalam diam.
+
+Radio Suara Kulkas Berdengung kembali mengudara seperti biasa. Bambang Sastroklek memulai acaranya "Pojok Keluhan Tetangga" tepat waktu, suaranya sedatar gurun pasir. Namun, beberapa pendengar melaporkan mendengar dengungan kulkas studio yang samar-samar membentuk melodi mars pemakaman yang ceria. Bambang sendiri menerima penghargaan tak terduga dari Walikota (yang juga tidak mengerti apa yang terjadi kemarin) untuk "Siaran Paling Menenangkan Selama Periode Anomali Tak Terdefinisikan". Bambang menerima plakat akrilik itu dengan ekspresi datar yang sama.
+
+Mbah Retno Kenthir melanjutkan aktivitas paginya, meracik jamu baru yang diberi nama "Jamu Plasebo Pikiran Tenang". Dia tersenyum simpul setiap kali melihat antena brokoli di kejauhan. Antena itu tampak normal, meskipun beberapa orang yang sangat jeli (atau yang sensitivitasnya sedikit berubah pasca insiden kemarin) mengklaim melihatnya sesekali berkedip hijau sangat redup saat azan magrib berkumandang.
+
+Kehidupan di Kota Angin Ribut Sepoi-Sepoi kembali ke ritme biasanya, hanya saja 'biasa' kini mencakup kemungkinan kucing melayang atau perabotan yang mengatur ulang diri. Warga kota, dengan ketahanan khas mereka terhadap keanehan, menerima perubahan ini dengan mengangkat bahu kolektif. Mungkin memang beginilah seharusnya. Atau mungkin, seperti yang dicurigai oleh narator, semua orang tanpa sadar telah menghirup sedikit terlalu banyak uap jamu kemarin pagi. Siapa tahu? Di kota ini, batas antara normal dan absurd memang selalu sedikit kabur, seperti tulisan tangan pada label toples jamu Mbah Retno.
+
+---
+**Illustration:** "A slightly wonky, giant metal broccoli antenna on a rooftop glowing with a faint, mystical green light against a dawn sky. Below, strange phenomena occur subtly: a cat floats slightly off a windowsill, musical notes drift visibly from a radio speaker nearby, and a teacup rattles on a saucer. In a window of a nearby wooden house, the silhouette of an old woman (Mbah Retno) smiles knowingly, holding a steaming, traditional jamu cup."

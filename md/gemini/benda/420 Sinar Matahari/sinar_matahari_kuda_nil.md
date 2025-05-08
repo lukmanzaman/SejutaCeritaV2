@@ -1,0 +1,58 @@
+# Opera Sabun Seekor Herbivora Fotofobik
+
+## Kota yang Terlalu Tenang untuk Kebaikan Sendiri
+
+Oakhaven adalah jenis kota yang, jika Anda mencari definisi 'membosankan' di kamus intergalaksi yang sangat tidak efisien (yang kebetulan memang ada, terletak di perpustakaan arsip Vogon sektor ZZ9 Plural Z Alpha, meskipun sangat tidak disarankan untuk mengunjunginya karena puisinya), mungkin akan menemukan gambar alun-alun Oakhaven yang ditumbuhi rumput dengan sempurna, tepat di sebelah entri untuk 'Sup Dingin Tiga Hari'. Kota ini begitu tenang, begitu dapat diprediksi, sehingga peristiwa terbesar tahunannya adalah Festival Sinar Matahari, sebuah perayaan yang pada dasarnya hanya melibatkan orang-orang berdiri di bawah sinar matahari sambil bertanya-tanya apakah sudah waktunya untuk makan siang.
+
+Namun, tahun ini, ketenangan Oakhaven terusik oleh fenomena yang jauh lebih menarik daripada perdebatan sengit tentang jenis isian pai terbaik untuk piknik (kontroversi yang, percayalah, pernah hampir memecah belah kota pada tahun '97). Horace, satu-satunya kuda nil di Kebun Binatang Oakhaven yang dikelola dengan dana pas-pasan, tiba-tiba mengembangkan apa yang tampak seperti kasus fotofobia akut. Bukan jenis fotofobia medis yang rumit, tetapi lebih seperti reaksi seorang vampir pensiunan yang lupa menutup tirai sebelum tidur siang. Setiap kali sinar matahari pagi pertama menyentuh air kolamnya yang keruh, Horace akan mengeluarkan suara geraman rendah yang bisa disalahartikan sebagai mesin pemotong rumput yang sedang sekarat, lalu dengan panik menyelam ke sudut tergelap dan paling berlumpur di kandangnya, menolak untuk keluar sampai senja.
+
+Ini adalah bencana. Horace bukan sekadar kuda nil; dia adalah maskot tidak resmi kota, daya tarik utama Festival Sinar Matahari (ironis, bukan?), dan satu-satunya makhluk di Oakhaven yang beratnya lebih dari gabungan tiga anggota dewan kota. Tanpa kemunculan megah Horace di bawah sinar matahari pukul dua belas siang tepat, festival itu akan menjadi... yah, hanya sekumpulan orang yang berdiri kepanasan menunggu makan siang. Kepanikan mulai merayap di antara penduduk Oakhaven, sebuah kepanikan yang elegan tapi putus asa, seperti mencoba membuka sekaleng acar dengan sarung tangan oven.
+
+## Enter Sang Ahli (Atau Seseorang yang Mengaku Demikian)
+
+Dalam situasi krisis seperti ini, Oakhaven melakukan apa yang selalu dilakukannya: membentuk komite, mengadakan rapat darurat selama enam jam yang hanya menghasilkan keputusan untuk minum teh lebih banyak, dan akhirnya, setelah birokrasi yang memusingkan melibatkan formulir rangkap tiga dan stempel yang hilang secara misterius, mereka memanggil seorang ahli. Ahli yang dimaksud adalah Dr. Penelope Piffle, seorang ahli biologi perilaku hewan dengan reputasi yang, bisa dibilang, berwarna-warni. Karyanya yang paling terkenal adalah studi tentang preferensi musik flamingo (mereka rupanya sangat membenci jazz fusion) dan sebuah teori yang belum terbukti bahwa tupai sebenarnya berkomunikasi melalui kedipan mata yang sangat cepat.
+
+Dr. Piffle tiba di Oakhaven dengan mobil van berwarna kuning kenari yang dipenuhi peralatan aneh, termasuk topi EEG yang dimodifikasi agar pas di kepala kuda nil (sebuah tantangan teknik tersendiri) dan koleksi rekaman suara paus bungkuk yang menurutnya "menenangkan secara universal". Bersamanya adalah asistennya yang tampak lelah, Barry Gloomfeld, seorang pria muda yang sepertinya membawa beban seluruh kesalahpahaman dunia di pundaknya dan memiliki kemampuan luar biasa untuk terlihat bosan bahkan saat menghadapi kuda nil yang sedang mengalami krisis eksis... eh, krisis perilaku.
+
+"Ah, kasus klasik fotofobia hipopotamus," ujar Dr. Piffle dengan percaya diri kepada walikota yang cemas, sambil mengetuk-ngetuk pena di dagunya. "Atau mungkin ini semacam protes filosofis terhadap sifat fana cahaya pagi? Kuda nil bisa jadi makhluk yang sangat dalam, Anda tahu. Atau alergi kosmik. Kita tidak bisa mengesampingkan alergi kosmik."
+
+Barry hanya mendesah pelan di belakangnya, sebuah suara yang mirip dengan udara yang keluar perlahan dari balon pesta yang menyedihkan. Ini akan menjadi minggu yang panjang.
+
+## Metode Ilmiah, Versi Piffle
+
+Investigasi Dr. Piffle dimulai dengan semangat yang menggebu-gebu dan logika yang, terus terang, agak berkelok-kelok. Pertama, dia mencoba terapi musik. Dimulai dengan Mozart, yang hanya membuat Horace mendengus tidak sabar. Lalu beralih ke suara paus bungkuk, yang tampaknya membuat Horace sedikit mengantuk. Akhirnya, secara tidak sengaja, Barry memutar kaset polka tua milik ayahnya, dan Horace tiba-tiba mengangkat kepalanya, telinganya bergerak-gerak dengan gembira. Dr. Piffle segera mencatat: "Subjek menunjukkan respons positif terhadap ritme oompah. Kemungkinan indikasi leluhur Eropa Timur? Perlu penelitian lebih lanjut." Barry hanya memutar matanya.
+
+Selanjutnya adalah sesi hipnotis menggunakan pendulum perak besar yang biasanya digunakan untuk pertunjukan panggung murahan. Horace hanya menatapnya dengan tatapan kosong seekor herbivora besar yang sedang mempertimbangkan kualitas lumpur hari itu, sebelum akhirnya mendengkur keras. Upaya terakhir melibatkan analisis pola percikan air di kolam Horace setiap pagi saat serangan paniknya terjadi. Dr. Piffle menghabiskan berjam-jam membuat diagram rumit tentang vektor dan kecepatan tetesan air, sampai Barry dengan sopan menunjukkan bahwa sebagian besar percikan itu berasal dari sistem penyiraman otomatis kebun binatang yang menyala setiap jam 7 pagi tepat.
+
+"Detail teknis yang tidak relevan, Barry," balas Dr. Piffle, mengibaskan tangannya. "Jelas ini adalah tarian komunikatif! Horace sedang mencoba memberi tahu kita sesuatu tentang kondisi hidrologi global! Lihat bagaimana dia mengibaskan ekornya ke arah barat daya? Itu pasti referensi ke lapisan es Antartika!"
+
+## Radio Rusak dan Jadwal yang Mencurigakan
+
+Sementara Dr. Piffle sibuk merumuskan teorinya tentang kuda nil penari iklim, Barry, yang didorong oleh kombinasi kebosanan dan keinginan putus asa untuk menemukan penjelasan rasional, mulai berkeliaran di sekitar area penjaga malam. Di sana, terselip di antara majalah memancing usang dan kaleng biskuit kosong, dia menemukan sebuah radio tua yang rusak. Saklar on/off-nya macet di posisi 'on', dan satu-satunya saluran yang bisa ditangkapnya dengan jelas adalah stasiun radio lokal independen yang terkenal dengan acara larut malamnya: "Konspirasi Kosmik dengan Kevin".
+
+Barry mendengarkan sebentar. Kevin, dengan suara serak penuh semangat, sedang menjelaskan teori terbarunya tentang bagaimana ras alien reptiloid dari Proxima Centauri b berencana menguasai Bumi dengan menyerap energi matahari menggunakan "kolektor foton tersembunyi" yang disamarkan sebagai benda sehari-hari. Kedengarannya persis seperti jenis omong kosong yang akan didengarkan oleh penjaga malam yang bosan selama shift panjang.
+
+Kemudian Barry teringat sesuatu: sistem penyiraman otomatis. Dia memeriksa jadwalnya. Sistem itu menyala tepat pukul 07:00 pagi, setiap hari. Dan karena posisinya, sinar matahari pagi akan memantul dari kepala penyiram yang berputar, menciptakan kilatan cahaya terang yang menyilaukan tepat ke arah kolam Horace. Kilatan cahaya... kolektor foton...
+
+Sebuah ide gila, tetapi dalam konteks Oakhaven dan Dr. Piffle, hampir masuk akal, mulai terbentuk di benak Barry.
+
+## Eureka Versi Kuda Nil
+
+Barry menyajikan temuannya kepada Dr. Piffle, yang awalnya mengabaikannya sebagai "kebetulan yang menarik tetapi tidak signifikan secara statistik". Namun, ketika Barry memutar rekaman acara radio Kevin ("Perhatikan baik-baik benda-benda berkilauan di pagi hari! Itu adalah senjata mereka!") tepat saat sistem penyiraman diaktifkan untuk pengujian, reaksi Horace tidak terbantahkan. Kuda nil itu meraung, menyemburkan air, dan bergegas ke sudut gelapnya, matanya melotot ke arah kepala penyiram yang berkilauan seperti itu adalah ujung tombak invasi alien.
+
+Kenyataannya jauh lebih absurd daripada teori Dr. Piffle. Horace tidak takut sinar matahari. Dia juga tidak sedang mencoba memperingatkan dunia tentang perubahan iklim. Berkat paparan berulang terhadap teori konspirasi radio rusak dan kebetulan waktu yang sangat buruk dengan sistem penyiraman, Horace telah sampai pada kesimpulan logis (menurut standar kuda nil pendengar setia acara konspirasi) bahwa sistem penyiraman itu adalah senjata alien pengumpul energi, dan sinar matahari pagi adalah pemicu aktivasinya. Dia tidak takut; dia patriotik! Dia mencoba menyelamatkan Oakhaven (dan mungkin dunia) dari invasi reptiloid!
+
+## Solusi yang Basah dan Liar
+
+Menghadapi bukti yang tak terbantahkan ini (dan fakta bahwa teorinya tentang tarian iklim terdengar semakin konyol bahkan di telinganya sendiri), Dr. Piffle terpaksa mengakui bahwa mungkin ada sesuatu dalam hipotesis Barry. Solusinya? "Kita harus menonaktifkan 'senjata' itu untuk menenangkannya!" serunya, berlari ke panel kontrol sistem penyiraman.
+
+Dalam kepanikan ilmiahnya, alih-alih hanya mematikan zona dekat kolam Horace, Dr. Piffle secara tidak sengaja mengaktifkan *semua* zona penyiraman di seluruh kebun binatang dan sebagian besar area festival yang sudah mulai didirikan. Air menyembur ke mana-mana, membasahi stan kue, dekorasi kertas krep, dan beberapa anggota dewan kota yang sedang berdebat tentang lokasi panggung utama.
+
+Namun, di tengah kekacauan berair itu, sesuatu yang luar biasa terjadi. Horace, melihat 'senjata alien' itu sekarang menyemburkan air tanpa henti alih-alih 'mengumpulkan energi' (logikanya mungkin sedikit goyah di sini), tampaknya menyimpulkan bahwa ancaman telah dinetralkan. Dengan geraman puas, dia perlahan keluar dari sudutnya, berjalan ke tengah kolamnya, dan untuk pertama kalinya dalam seminggu, berjemur dengan tenang di bawah sinar matahari yang sekarang bersinar terang.
+
+Kerumunan yang basah kuyup bersorak. Dr. Piffle, berdiri di tengah genangan air setinggi mata kaki, tersenyum penuh kemenangan. "Seperti yang saya katakan," dia mengumumkan kepada siapa saja yang mau mendengarkan (kebanyakan hanya Barry yang basah kuyup), "terapi penyesuaian lingkungan saya berhasil dengan sempurna!"
+
+Festival Sinar Matahari tahun itu berganti nama menjadi Festival Kewaspadaan Intergalaksi Horace yang Pertama. Horace dielu-elukan sebagai pahlawan lokal, penjaga kota dari ancaman tak terlihat (meskipun tidak ada yang benar-benar mengerti ancaman apa). Dr. Piffle menerbitkan makalah berjudul "Manifestasi Kecemasan Iklim Melalui Perilaku Akuatik pada Hippopotamus Amphibius: Sebuah Studi Kasus", yang secara mengejutkan diterima di jurnal perilaku hewan yang kurang terkenal. Barry Gloomfeld diam-diam mengirimkan lusinan lamaran pekerjaan, sebagian besar untuk posisi yang melibatkan interaksi minimal dengan hewan besar atau ahli eksentrik. Penguji kasur terdengar sangat menarik. Dan di suatu tempat di Proxima Centauri b, mungkin, hanya mungkin, beberapa reptiloid sedang mengangkat alis bertanya-tanya mengapa konsumsi energi matahari di sektor Bumi tiba-tiba menjadi topik pembicaraan di Oakhaven.
+
+---
+**Illustration:** "A comical scene in a small town zoo enclosure: a large, panicked hippopotamus (Horace) is desperately trying to hide in a muddy corner, eyes wide with fear, looking at a sparkling garden sprinkler head catching the morning sunlight. Nearby, an eccentric female scientist (Dr. Piffle) wearing a ridiculously modified EEG helmet is enthusiastically taking notes, while her exasperated assistant (Barry) facepalms beside a broken radio broadcasting alien conspiracy theories. In the background, confused townspeople look on."

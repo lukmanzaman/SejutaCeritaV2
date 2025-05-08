@@ -1,0 +1,46 @@
+# Hari Hari Tanpa Daya
+
+## Di Mana Waktu Berdetak Lebih Aneh
+
+Desa Watusambi adalah jenis tempat yang, jika Anda mencoba menemukannya di peta modern yang penuh warna dan ikon restoran cepat saji, kemungkinan besar akan membuat aplikasi navigasi Anda mengalami krisis identitas sebelum akhirnya menyarankan Anda untuk "putar balik dan lupakan saja". Desa ini tidak terkenal karena pemandangannya yang spektakuler (kecuali Anda penggemar berat variasi warna coklat pada lumpur) atau kulinernya yang menggugah selera (hidangan khasnya adalah "Sayur Bening Rasa Penyesalan"). Tidak, Watusambi hanya terkenal karena satu hal: obsesinya yang nyaris patologis terhadap ketepatan waktu, yang ironisnya, diatur oleh sistem penanggalan paling tidak praktis yang pernah diciptakan umat manusia di sisi galaksi ini.
+
+Sistem ini tidak bergantung pada rotasi bumi, fase bulan, atau bahkan kalender Gregorian yang membosankan itu. Oh, tidak. Penanggalan Watusambi didasarkan pada siklus kawin musiman spesies kunang-kunang lokal yang sangat pemalu dan agak tidak dapat diandalkan, *Lampyridae Watusambiensis*. Dan bagaimana siklus ini diukur? Tentu saja dengan Alat Ukur Siklus Kunang-Kunang, atau AUSK – sebuah perangkat legendaris yang tampak seperti hasil persilangan yang kurang beruntung antara mesin telegraf Victoria, pemanggang roti tua, dan instalasi seni modern yang gagal.
+
+## Sang Penjaga Silinder Seng
+
+Tanggung jawab agung (atau, lebih tepatnya, tanggung jawab yang membuat punggung pegal) untuk menjaga AUSK tetap beroperasi jatuh pada pundak Budi Pranoto. Budi bukanlah seorang ilmuwan atau insinyur. Pekerjaan sebelumnya adalah sebagai penyortir kancing berdasarkan tingkat kebulatannya, sebuah karir yang dia tinggalkan karena dianggap "terlalu penuh tekanan". Kini, sebagai Penjaga Waktu resmi Watusambi, tugas utamanya adalah memastikan AUSK selalu memiliki pasokan daya yang cukup. Dan di sinilah letak inti masalah eksistensial desa tersebut: AUSK, dengan segala kerumitan teknologinya yang meragukan, hanya mau beroperasi dengan satu jenis baterai AA: merek "Duraglow".
+
+Bukan sembarang Duraglow. Harus Duraglow tipe lama, yang bungkusnya masih berwarna hijau lumut pudar dengan gambar kunang-kunang yang tersenyum canggung. Baterai AA merek lain – Energex, PowerMax, bahkan merek impor mahal "Le Baton Magnifique" – akan menyebabkan AUSK mengeluarkan suara mendesis pelan yang menyedihkan sebelum akhirnya mati total, seolah-olah tersinggung secara pribadi oleh kurangnya loyalitas merek. Legenda desa mengatakan bahwa pendiri AUSK, seorang pertapa eksentrik bernama Mbah Juminten (yang berkomunikasi secara eksklusif melalui ketukan pada panci), telah mengutuk alat itu untuk menolak semua sumber daya kecuali Duraglow hijau lumut. Tentu saja, tidak ada yang pernah bertanya mengapa Mbah Juminten begitu peduli pada merek baterai tertentu.
+
+## Krisis Alkalin yang Mengancam
+
+Masalahnya, pasokan Duraglow hijau lumut mulai mengering seperti sumur di musim kemarau panjang yang disebabkan oleh perubahan iklim yang, menurut Pak Lurah Rahmat, "pasti ulah desa sebelah". Kepanikan mulai menjalar di Watusambi. Bukan kepanikan biasa seperti kehabisan kopi atau lupa ulang tahun pernikahan. Ini adalah kepanikan level "Reset Tahunan Terancam".
+
+Reset Tahunan adalah peristiwa terpenting dalam kalender Watusambi. Itu adalah momen ketika AUSK, didukung oleh sepasang Duraglow baru yang segar, akan melakukan perhitungan ulang berdasarkan data kedipan kunang-kunang terbaru dan mengatur ulang seluruh jadwal desa untuk tahun berikutnya. Tanpa Reset Tahunan, kalender akan menjadi kacau. Jadwal tanam padi akan bentrok dengan musim kawin sapi, festival desa akan jatuh pada hari Selasa yang membosankan, dan, yang paling parah, jadwal arisan ibu-ibu bisa tumpang tindih dengan siaran langsung pertandingan bulu tangkis tingkat kecamatan. Kekacauan total. Anarki. Kemungkinan besar, orang-orang akan mulai memakai sandal di tangan.
+
+Budi Pranoto merasakan beban dunia (atau setidaknya beban desa) di pundaknya yang kurus. Dia menjelajahi pasar gelap di kota terdekat (yang ternyata hanya sebuah lapak yang menjual kaus kaki bekas dan kaset dangdut bajakan), mencoba barter dengan desa tetangga (yang menawarinya tiga ayam kurus dan sebuah teko bocor untuk dua baterai Duraglow), bahkan mencoba mengisi ulang baterai bekas menggunakan metode yang dia lihat di video tutorial daring yang meragukan melibatkan kentang dan kabel jumper. Hasilnya adalah kentang panggang yang berbau aneh dan AUSK yang tetap diam membisu.
+
+Sementara itu, Pak Lurah Rahmat sibuk menyusun pidato-pidato heroik tentang "semangat Duraglow" dan "melawan tirani baterai merek lain", yang tidak banyak membantu situasi tetapi setidaknya membuat rapat desa terasa lebih dramatis. Di sudut lain desa, Ibu Wati, seorang pensiunan guru fisika yang memiliki reputasi bisa memperbaiki apa saja dengan selotip dan doa, mencoba membongkar AUSK dengan obeng kembang warisan suaminya. Setiap kali dia mendekat, AUSK mengeluarkan bunyi "klik" defensif. Detail kecil yang aneh: di ruang kerja Pak Lurah, berjajar jam dinding antik berbagai bentuk dan ukuran. Semuanya mati. Ketika ditanya, Pak Lurah hanya bergumam, "Baterainya susah dicari," sebelum mengalihkan pembicaraan ke harga gabah.
+
+## Hari H Tanpa H H H
+
+Hari Reset Tahunan tiba seperti tamu tak diundang yang datang tepat saat Anda baru saja duduk nyaman di sofa. Langit mendung, seolah alam semesta pun ikut cemas. Budi hanya memiliki satu harapan terakhir: sepasang baterai Duraglow hijau lumut yang dia temukan di dasar laci tua, dayanya sudah lemah, mungkin hanya cukup untuk menyalakan lampu senter mainan selama lima detik.
+
+Dengan tangan gemetar, disaksikan oleh seluruh warga desa yang menahan napas (beberapa benar-benar menahan napas sampai wajah mereka membiru), Budi memasukkan kedua baterai keramat itu ke dalam slot AUSK. Lampu indikator alat itu berkedip lemah... sekali... dua kali... lalu, dengan desisan terakhir yang memilukan, padam total.
+
+Hening. Lalu gumaman panik. Lalu teriakan. Pak Lurah mulai meracau tentang akhir zaman versi Watusambi. Budi merasa ingin menggali lubang dan bersembunyi di dalamnya.
+
+Tiba-tiba, Ibu Wati, yang dari tadi mengamati dengan kening berkerut, mendapat ilham (atau mungkin hanya putus asa). Dia mengambil dua baterai murah merek "Kilat Abadi" (yang logonya berupa gambar petir kartun yang tampak terlalu antusias), membungkus bagian terminal positif salah satunya dengan sedikit aluminium foil dari bungkus rokok bekas, lalu memasukkannya paksa ke dalam slot AUSK. Secara teori kelistrikan dasar, ini seharusnya menyebabkan korsleting spektakuler atau setidaknya tidak menghasilkan apa-apa.
+
+Namun, yang terjadi selanjutnya menentang logika, fisika, dan akal sehat. AUSK tiba-tiba menyala terang benderang, layarnya menampilkan angka-angka acak dengan kecepatan tinggi, mengeluarkan serangkaian bunyi bip-bop-bip yang merdu (untuk standar AUSK), dan dalam beberapa detik, menyelesaikan Reset Tahunan dengan sempurna. Kalender Watusambi terselamatkan.
+
+## Epilog Bertenaga Murah
+
+Apa yang terjadi? Ibu Wati, setelah melakukan analisis post-mortem yang melibatkan kaca pembesar dan firasat, menyimpulkan dua kemungkinan teori. Teori pertama: AUSK yang menua itu sebenarnya membutuhkan voltase sedikit lebih tinggi dari standar baterai AA biasa, dan kebetulan, hanya Duraglow hijau lumut *versi lama* yang memiliki anomali produksi kecil yang memberikannya sedikit tendangan ekstra. Baterai murah yang dimodifikasi Ibu Wati secara tidak sengaja meniru efek ini.
+
+Teori kedua, yang lebih disukai oleh warga desa karena lebih puitis dan aneh: AUSK sebenarnya tidak peduli pada voltase, tetapi memiliki semacam alergi estetika terhadap logo merek baterai lain. Logo Duraglow hijau lumut yang kuno dan canggung itu, entah bagaimana, menenangkannya. Aluminium foil yang digunakan Ibu Wati secara tidak sengaja menutupi logo petir kartun yang norak pada baterai "Kilat Abadi", sehingga menipu AUSK untuk menerimanya.
+
+Apapun alasannya, Watusambi kini berjalan dengan kalender yang baru direset, didukung oleh baterai murah yang dibungkus selotip hitam atau aluminium foil. Budi Pranoto sedikit kehilangan aura mistis pekerjaannya, tetapi setidaknya dia bisa tidur nyenyak tanpa bermimpi dikejar-kejar baterai AA raksasa. Dan Pak Lurah? Dia terlihat sedang sibuk mencoba menghidupkan kembali koleksi jam dinding antiknya dengan baterai murah berselotip, sambil bergumam bahwa mungkin masalahnya tidak pernah benar-benar soal *baterai* itu sendiri.
+
+---
+**Illustration:** "A quirky, slightly rusty machine resembling a cross between a birdcage, a toaster, and a telegraph machine (the AUSK) sitting on a wooden table. A thin man with thick glasses (Budi) is nervously inserting two cheap AA batteries wrapped crudely in black electrical tape into it. In the background, a group of villagers with anxious and bewildered expressions, including a stout village headman, watch intently. One antique wall clock on the wall behind them, previously stopped, is now showing the correct time."

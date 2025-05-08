@@ -1,0 +1,74 @@
+# Ketika Plastik Bernyanyi Lebih Merdu Dari Niat
+
+Di Kota Keliru, di mana logika seringkali mengambil cuti panjang tanpa pemberitahuan, hiduplah seorang pria bernama Pak Dudung. Beliau bukan sekadar kolektor figur aksi; beliau adalah seorang kurator jiwa-jiwa plastik, seorang filsuf miniatur yang meyakini bahwa di dalam setiap sambungan bola dan cat akrilik tipis, tersimpan potensi tak terbatas. Obsesi terbesarnya adalah lini "Prajurit Plastik", tiruan lokal yang kualitasnya kadang menyerupai keju meleleh di bawah terik matahari, namun bagi Pak Dudung, mereka adalah ksatria modern. Dan di antara ksatria-ksatria itu, ada satu yang paling istimewa: Kapten Klorofil, edisi terbatas dengan helm yang sedikit miring dan ekspresi wajah yang ambigu antara heroik dan baru saja menginjak mainan lego.
+
+Pak Dudung memiliki keyakinan aneh lainnya: Kapten Klorofil bukan sekadar pajangan. Ia adalah kunci menuju kesempurnaan vokal. Tepatnya, jika diposisikan dengan sudut 37,5 derajat menghadap bulan purnama ketiga setelah musim durian, dan ditenagai oleh Baterai Suara Merdu™ (sebuah merek baterai AA yang hanya dijual di satu toko kelontong spesifik di ujung gang buntu), Kapten Klorofil dapat menyelaraskan pita suara pemiliknya dengan frekuensi kosmik harmoni. Ini, tentu saja, sangat penting untuk Lomba Karaoke Tahunan Kota Keliru, sebuah ajang prestisius yang hadiah utamanya adalah Mikrofon Emas replika yang kilaunya bisa membutakan mata selama beberapa detik jika terkena cahaya yang pas.
+
+## ## Panggilan Mikrofon dan Dilema Baterai
+
+Pengumuman Lomba Karaoke Tahunan Kota Keliru tahun ini terpampang di papan pengumuman kelurahan, ditulis tangan dengan spidol permanen yang sudah agak kering, memberikan kesan urgensi sekaligus keputusasaan. Pak Dudung melihatnya saat sedang dalam perjalanan membeli kerupuk kulit favoritnya. Jantungnya berdebar lebih kencang daripada detak metronom yang disetel ke *presto*. Ini adalah kesempatannya. Kesempatan untuk membuktikan teorinya. Kesempatan untuk menunjukkan kepada dunia (atau setidaknya kepada warga Kota Keliru yang hadir) bahwa Kapten Klorofil adalah maestro vokal terpendam.
+
+Masalah pertama muncul: Baterai Suara Merdu™. Pak Dudung terakhir membelinya enam bulan lalu, dan menurut legenda urban setempat (yang mungkin diciptakan oleh Pak Dudung sendiri), baterai ini memiliki tanggal kedaluwarsa spiritual. Ia harus mendapatkan yang baru. Toko kelontong "Sumber Rejeki Tapi Harus Sabar" di ujung gang buntu itu terkenal sulit. Pemiliknya, Pak Gembul, hanya membuka toko jika mood-nya sedang bagus, yang biasanya berkorelasi dengan pergerakan rasi bintang Centaurus Minor yang hanya terlihat dari atap rumahnya menggunakan teropong kaleng biskuit.
+
+Pak Dudung bergegas menuju gang buntu. Gang itu sempit, diapit tembok-tembok berlumut yang seolah berbisik tentang resep rahasia acar mentimun dan teori konspirasi tentang harga cabai. Sesampainya di depan toko, pintu rolling door tertutup rapat. Ada catatan kecil tertempel: "Tutup. Sedang meditasi menyelaraskan cakra toko dengan frekuensi cicak dinding. Buka kalau cicaknya sudah balas bersuara."
+
+"Cicak?" gumam Pak Dudung, menatap nanar seekor cicak yang merayap santai di dinding sebelah catatan itu. "Hei, kau! Bersuaralah! Demi harmoni vokal!" Cicak itu hanya mengedipkan matanya, mungkin sedang mempertimbangkan eksistensinya sebagai penentu jadwal buka toko. Pak Dudung menghela napas. Ini akan lebih sulit dari yang diperkirakan. Mungkin ia harus mencoba metode alternatif: menyanyikan lagu nina bobo untuk cicak itu? Atau menawarkan sesajen berupa remah-remah kerupuk kulit? Logika Kota Keliru mulai merasukinya.
+
+Sementara Pak Dudung berkutat dengan dilema reptil dan baterai, di bagian lain kota, Bu Lilis, rival abadi Pak Dudung dalam dunia per-figur-aksi-an Kota Keliru, sedang menyusun rencana. Bu Lilis adalah kolektor lini "Boneka Centil Glamor", figur-figur dengan rambut sintetis warna-warni dan aksesori berkilauan yang menurut Pak Dudung "kurang memiliki kedalaman naratif". Bu Lilis mendengar desas-desus tentang 'kemampuan' Kapten Klorofil dan, didorong oleh rasa iri kompetitif yang murni, memutuskan bahwa Pak Dudung tidak boleh menang. Jika ia tidak bisa memiliki Kapten Klorofil, setidaknya ia bisa memastikan figur itu tidak membantu Pak Dudung mencapai kejayaan karaoke.
+
+## ## Misi Pengintaian dan Kaki Tiga Pengintai
+
+Karaoke "Gema Riang" adalah tempat penyelenggaraan lomba. Tempat ini memiliki reputasi tersendiri. Dindingnya dilapisi karpet beludru warna ungu terong yang telah menyerap tumpahan es teh manis dan aspirasi vokal selama bertahun-tahun. Bola disko di tengah ruangan berputar dengan kecepatan yang tampaknya acak, kadang cepat, kadang lambat, kadang berhenti total seolah sedang merenung. Dan yang paling penting, tempat ini memiliki koleksi *stand* mikrofon yang unik. Salah satunya, yang dijuluki "Si Kaki Tiga" oleh para pelanggan tetap, tampak memiliki kesadaran sendiri. Kakinya seringkali 'secara tidak sengaja' menyandung penyanyi yang fals atau penari latar yang terlalu bersemangat.
+
+Pak Dudung memutuskan untuk melakukan survei lokasi. Ia perlu memahami medan, merasakan akustik ruangan, dan yang terpenting, menentukan posisi ideal untuk Kapten Klorofil saat hari H. Dengan membawa Kapten Klorofil (tanpa baterai, tentu saja, karena Pak Gembul dan cicaknya masih dalam kebuntuan negosiasi sonik) yang disembunyikan di dalam tas selempang bergambar grup musik K-Pop era lawas, Pak Dudung memasuki Gema Riang.
+
+Mbak Seruni, pemilik Gema Riang, menyambutnya dengan tatapan bosan yang sama seperti yang ia berikan kepada semua orang. "Mau sewa ruang, Pak? Atau cuma mau numpang hirup aroma putus asa penyanyi semalam?" tanyanya, sambil mengelap meja dengan kain yang warnanya tidak bisa lagi diidentifikasi.
+
+"Saya hanya ingin... merasakan auranya, Mbak," jawab Pak Dudung, berusaha terdengar kasual. Ia berjalan perlahan ke panggung kecil di sudut ruangan. Panggung itu sedikit miring ke kiri, menambah tantangan bagi siapa pun yang mencoba menari dan menyanyi secara bersamaan. Ia mengeluarkan Kapten Klorofil secara diam-diam, memutarnya sedikit, mencoba mencari sudut 37,5 derajat imajiner itu.
+
+Tiba-tiba, Si Kaki Tiga, *stand* mikrofon di dekatnya, bergeser sedikit. Nyaris tak kentara, tapi Pak Dudung merasakannya. Seolah-olah benda logam itu sedang mengamatinya. Pak Dudung balas menatap. Ada goresan di salah satu kakinya yang menyerupai seringai tipis. *Apakah benda ini benar-benar hidup?* pikirnya, sebelum menggelengkan kepala. *Ah, mungkin hanya efek kurang tidur karena memikirkan cicak Pak Gembul.*
+
+Tanpa sepengetahuan Pak Dudung, Bu Lilis juga ada di sana. Ia bersembunyi di balik tirai manik-manik yang memisahkan area resepsionis dengan ruang karaoke utama. Ia mengamati setiap gerakan Pak Dudung dengan teropong opera mini yang dihiasi bulu angsa palsu. Ketika Pak Dudung mengeluarkan Kapten Klorofil, mata Bu Lilis menyipit. *Jadi itu dia jimatnya!* pikirnya. *Harus kudapatkan! Atau setidaknya, baterainya!*
+
+## ## Perburuan Baterai dan Intervensi Cicak
+
+Hari-hari menjelang lomba diwarnai dengan serangkaian kejadian absurd. Pak Dudung mencoba berbagai cara untuk membujuk cicak di toko Pak Gembul. Ia membawakan laron bakar (konon camilan favorit cicak), mencoba memainkan ukulele dengan nada minor yang melankolis di depan toko, bahkan meninggalkan surat terbuka yang ditulis dengan gaya puitis tentang pentingnya Baterai Suara Merdu™ bagi kemanusiaan (atau setidaknya bagi skor karaoke-nya). Semuanya sia-sia. Cicak itu tetap diam membisu, mungkin sedang menikmati perhatian yang tak terduga.
+
+Sementara itu, Bu Lilis melancarkan operasinya. Ia mencoba menyusup ke rumah Pak Dudung dengan menyamar sebagai petugas sensus populasi figur aksi. Penyamarannya gagal total ketika ia tidak bisa menjawab pertanyaan Pak Dudung tentang nomor seri produksi Kapten Klorofil batch ketiga. Kemudian, ia mencoba mengirimkan paket berisi baterai palsu merek "Suara Sumbang Garantung" dengan harapan Pak Dudung akan tertipu. Paket itu dikembalikan oleh Pak Pos dengan catatan: "Alamat tidak jelas. Penerima diduga sedang berdebat dengan cicak."
+
+Pada H-1 lomba, keajaiban (atau kebetulan yang sangat tepat waktu) terjadi. Saat Pak Dudung sedang duduk lesu di depan toko Pak Gembul, merenungkan nasibnya dan kemungkinan menyanyikan Mars Kota Keliru tanpa bantuan Kapten Klorofil, seekor kucing liar melompat ke dinding, mengejar cicak tersebut. Dalam kepanikannya, cicak itu mengeluarkan suara "Cak!" yang nyaring dan penuh keterkejutan.
+
+Tepat pada saat itu, *rolling door* toko Pak Gembul berderit terbuka. Pak Gembul muncul, rambutnya acak-acakan, matanya sedikit merah. "Akhirnya!" serunya. "Frekuensinya selaras! Cicaknya sudah membalas! Mau beli apa, Pak? Stok Baterai Suara Merdu™ baru datang kemarin, edisi khusus dengan lapisan emas tipis untuk konduktivitas spiritual."
+
+Pak Dudung hampir menangis karena lega. Ia segera membeli dua pak baterai – satu untuk Kapten Klorofil, satu lagi untuk cadangan, jaga-jaga jika Bu Lilis punya rencana jahat lainnya. Ia merasa takdir kembali berpihak padanya.
+
+## ## Malam Kompetisi: Harmoni Plastik dan Sabotase Gagal
+
+Malam Lomba Karaoke Tahunan Kota Keliru tiba. Gema Riang penuh sesak. Udara terasa pengap oleh campuran parfum murah, keringat antisipasi, dan aroma samar pembersih lantai beraroma pinus. Bola disko berputar dengan kecepatan yang mengkhawatirkan, seolah mencoba melarikan diri dari atmosfer ruangan. Para peserta tampil satu per satu, menyanyikan berbagai lagu dangdut koplo, pop melayu, hingga lagu rock Barat yang liriknya diimprovisasi secara kreatif.
+
+Pak Dudung menunggu gilirannya dengan gugup, Kapten Klorofil di sakunya, kini lengkap dengan Baterai Suara Merdu™ yang berkilauan samar. Ia sudah menghitung sudutnya, memastikan arah bulan (meskipun terhalang atap Gema Riang, ia yakin intuisinya cukup kuat), dan melatih pernapasan diafragma sambil membayangkan Kapten Klorofil sedang memberinya arahan mental.
+
+Bu Lilis duduk di barisan depan, menyeringai licik. Rencananya sederhana: saat Pak Dudung naik panggung, ia akan menggunakan penunjuk laser super terang (biasanya digunakan untuk presentasi bisnis tentang penjualan keripik singkong) untuk mengganggu konsentrasi Pak Dudung atau, lebih baik lagi, menyinari mata Kapten Klorofil, mengacaukan 'penyelarasan frekuensi kosmik'-nya.
+
+Akhirnya, nama Pak Dudung dipanggil. Dengan langkah mantap (meskipun sedikit gemetar), ia naik ke panggung yang miring itu. Ia mengeluarkan Kapten Klorofil dan dengan hati-hati menempelkannya di mikrofon menggunakan selotip dua sisi ekstra kuat. Ia memposisikannya pada sudut 37,5 derajat yang sakral, mengabaikan tatapan bingung dari penonton dan Mbak Seruni yang mendesah pasrah di meja juri.
+
+Musik pengantar Mars Kota Keliru mulai mengalun. Lagu ini terkenal sulit, penuh dengan nada tinggi yang melengking dan perubahan tempo yang tiba-tiba, seolah-olah komposernya sedang mencoba menangkap esensi kebingungan Kota Keliru dalam bentuk musik.
+
+Pak Dudung menarik napas dalam. Ia menatap Kapten Klorofil. Figur plastik itu tampak gagah di bawah sorotan lampu panggung yang redup. Pak Dudung mulai bernyanyi. Awalnya sedikit goyah, tapi kemudian suaranya mengalir, lebih stabil, lebih bertenaga dari biasanya. Penonton terdiam, terpukau oleh penampilan yang tak terduga ini.
+
+Saat Pak Dudung mendekati bagian klimaks, nada tinggi yang terkenal mustahil itu, Bu Lilis beraksi. Ia mengeluarkan penunjuk lasernya dan mengarahkannya ke panggung. Namun, tepat saat sinar merah itu hendak mengenai Kapten Klorofil, Si Kaki Tiga bergerak! Salah satu kakinya terulur sedikit, menyandung kabel sound system yang tergeletak di lantai. Terjadi percikan kecil, lampu panggung berkedip liar, dan yang paling penting, bola disko di tengah ruangan tiba-tiba berputar sangat cepat, memantulkan sinar laser Bu Lilis ke segala arah, termasuk kembali ke matanya sendiri. Bu Lilis menjerit kaget dan menjatuhkan lasernya.
+
+Gangguan itu justru membuat Pak Dudung semakin fokus. Ia merasakan gelombang energi (atau mungkin hanya adrenalin murni) mengalir melaluinya. Dengan mata terpejam, ia melantunkan nada tinggi Mars Kota Keliru. Sempurna. Jernih. Menggema di seluruh ruangan. Bahkan cicak yang mungkin terbawa masuk dari toko Pak Gembul pun berhenti merayap sejenak.
+
+Ketika nada terakhir selesai, keheningan melanda Gema Riang selama beberapa detik, sebelum akhirnya pecah menjadi tepuk tangan meriah. Pak Dudung membungkuk, Kapten Klorofil masih menempel erat di mikrofonnya, helmnya yang miring kini tampak seperti anggukan puas.
+
+## ## Kemenangan Absurd dan Makna Sejati
+
+Pak Dudung dinyatakan sebagai pemenang. Mbak Seruni menyerahkan Mikrofon Emas replika dengan ekspresi yang sama datarnya seperti biasa. Mikrofon itu ternyata terbuat dari plastik yang dicat emas, dan sebagian catnya sudah mulai mengelupas. Tapi bagi Pak Dudung, itu adalah trofi paling berharga di dunia.
+
+Apakah Kapten Klorofil dan Baterai Suara Merdu™ benar-benar membantunya? Atau apakah itu hanya keyakinan kuat Pak Dudung, efek plasebo yang didukung oleh serangkaian kebetulan yang aneh? Sang narator (yang mungkin hanya tetangga Pak Dudung yang suka mengarang cerita) tidak yakin. Mungkin Si Kaki Tiga yang sebenarnya berjasa dengan menggagalkan sabotase Bu Lilis. Mungkin cicak Pak Gembul memiliki andil kosmik yang tak terduga.
+
+Yang jelas, malam itu, di Kota Keliru, seorang pria dan figur aksinya telah mencapai sesuatu yang luar biasa (atau setidaknya sangat aneh). Pak Dudung pulang dengan senyum lebar, Mikrofon Emas di satu tangan, Kapten Klorofil di tangan lain. Ia merasa harmoni telah tercapai, bukan hanya dalam vokal, tetapi juga dalam dunianya yang penuh dengan plastik, baterai langka, dan logika yang fleksibel. Bu Lilis, sementara itu, terlihat sedang mengompres matanya dengan irisan mentimun sambil bergumam tentang konspirasi *stand* mikrofon. Kehidupan di Kota Keliru kembali normal, atau senormal yang bisa diharapkan.
+
+---
+**Illustration:** "An absurdly detailed scene inside a dimly lit, purple-velvet-walled karaoke bar. In the center, Pak Dudung, a middle-aged Indonesian man with an earnest expression, belts out a high note into a microphone. Taped precariously to the microphone with double-sided tape is a slightly melted-looking action figure, Kapten Klorofil, angled precisely. In the foreground, Bu Lilis, a rival woman, squints in annoyance after being momentarily blinded, dropping a laser pointer. Nearby, a sentient-looking microphone stand with a scratch resembling a smirk seems to subtly trip a cable. A disco ball hangs overhead, shedding peeling gold paint like dandruff."

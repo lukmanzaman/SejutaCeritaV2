@@ -1,0 +1,48 @@
+# Perkara Api Unggun Dapur dan Saus Hitam Purbakala
+
+## Sebuah Warisan yang Agak Lengket
+
+Budi Santosa bukanlah tipe pria yang Anda harapkan mewarisi sesuatu yang lebih menarik daripada koleksi perangko bekas atau tumpukan majalah otomotif lawas. Nyatanya, hidupnya berjalan di rel yang sama monotonnya dengan jadwal kereta komuter yang selalu, tanpa kecuali, terlambat persis tujuh menit setiap Selasa pagi. Namun, takdir, dalam kemurahan hatinya yang sering kali membingungkan, memutuskan untuk memberinya warisan yang sedikit di luar kebiasaan: sebuah kompor minyak bermerek 'Nyalajaya Abadi' keluaran entah kapan (plat identifikasinya sudah lebur menjadi abstraksi logam) dan sebotol kecap manis cap 'Legenda Senja' yang isinya tinggal seperempat, berwarna hitam pekat seperti malam tanpa bulan di dasar sumur.
+
+Warisan ini datang dengan sebuah catatan tulisan tangan dari Kakek Buyutnya, seorang figur legendaris dalam keluarga yang konon bisa membuat batu menangis dengan nasi gorengnya. Catatan itu samar-samar menyebut tentang 'Nasi Goreng Transenden', sebuah hidangan mahakarya yang hanya bisa dicapai jika kompor 'Nyalajaya Abadi' menyala dengan api berwarna *biru safir puitis* dan dibumbui dengan tetesan terakhir kecap 'Legenda Senja'. Tentu saja, tidak ada instruksi lebih lanjut. Kakek Buyut Budi lebih suka meninggalkan teka-teki daripada resep yang jelas, mungkin karena menganggap memasak itu seharusnya lebih mirip perburuan harta karun daripada mengikuti instruksi perakitan furnitur Swedia.
+
+Bagi Budi, ini bukan sekadar warisan. Ini adalah panggilan jiwa. Sebuah misi suci untuk membangkitkan kembali mahakarya kuliner keluarganya. Masalahnya, kompor 'Nyalajaya Abadi' lebih mirip artefak keras kepala daripada alat masak. Ia menolak untuk menyala kecuali dalam kondisi yang sangat spesifik dan tampaknya acak, seperti hanya mau bekerja jika bulan berada pada fase gibus membesar dan suhu ruangan persis 23,7 derajat Celcius. Kecap 'Legenda Senja' pun tak kalah misterius. Warnanya yang terlalu hitam dan aromanya yang samar-samar seperti campuran gula aren, melankolia, dan kaus kaki basah, membuatnya lebih cocok sebagai properti film horor daripada bumbu dapur.
+
+## Tetangga yang Terlalu Beropini dan Mekanik Puitis
+
+Upaya Budi menghidupkan kompor menjadi tontonan gratis bagi Ibu Susi, tetangga sebelah yang memiliki kemampuan mengumpulkan gosip melebihi badan intelijen negara manapun. "Itu kompor dikutuk, Mas Budi," katanya suatu sore, sambil menyiram tanaman kaktusnya yang tampak sama skeptisnya dengan pemiliknya. "Kata Mbah Google, kompor tua begitu suka nyimpen arwah penasaran. Apalagi itu kecapnya item banget. Pasti bekas pesugihan!"
+
+Budi, yang lebih percaya pada sains (atau setidaknya, pada manual instruksi jika ada), mengabaikan teori Ibu Susi. Namun, keputusasaan mulai merayap ketika kompor itu tetap diam membisu, bahkan setelah Budi mencoba menyogoknya dengan minyak tanah kualitas terbaik dan sumbu impor dari Jerman. Satu-satunya kemajuan adalah ketika Budi, karena frustrasi, tanpa sengaja menyenandungkan lagu keroncong lawas saat mencoba menyalakannya. Kompor itu berkedip sejenak, mengeluarkan asap berbentuk tanda tanya, lalu padam lagi. Sebuah petunjuk? Atau hanya kebetulan kosmik yang aneh?
+
+Dalam keputusasaannya, Budi memanggil Pak Bejo, satu-satunya orang di kota yang masih bersedia menyentuh kompor minyak model pra-revolusi industri. Pak Bejo datang dengan tas perkakas yang lebih mirip kantong ajaib pesulap, berisi obeng, tang, dan beberapa buku filsafat usang. Setelah mengamati kompor dengan tatapan seorang dokter mendiagnosis penyakit langka, Pak Bejo berujar, "Kompor ini bukan sekadar besi, Mas. Dia punya... *perasaan*. Anda harus mendekatinya dengan hati terbuka. Ajak bicara. Tanyakan apa maunya."
+
+"Saya harus bicara dengan kompor?" tanya Budi, ragu apakah Pak Bejo sedang bercanda atau memang sudah terlalu banyak menghirup uap minyak tanah selama karirnya.
+
+"Tentu saja! Komunikasi adalah kunci harmoni semesta, termasuk harmoni antara manusia dan perapian dapurnya," jawab Pak Bejo dengan serius, sambil mengencangkan baut yang tampak tidak relevan dengan masalah utama. Ia lalu menyarankan Budi mencoba 'lagu yang menenangkan jiwa kompor', mungkin sesuatu dengan tempo *andante* dan lirik tentang kesetiaan abadi. Keroncong, misalnya.
+
+## Eksperimen Gagal dan Wahyu Beraroma Gosong
+
+Berbekal saran absurd Pak Bejo dan penemuan tak sengaja tentang keroncong, Budi memulai serangkaian eksperimen yang semakin aneh. Ia mencoba menyanyikan berbagai lagu keroncong, dari "Bengawan Solo" hingga lagu-lagu yang kurang populer tentang rindu pada gerobak sapi. Kompor itu merespons secara sporadis, kadang mengeluarkan api kecil berwarna oranye pucat, kadang hanya mendesis seperti ular kekenyangan.
+
+Sementara itu, kecap 'Legenda Senja' menjadi objek penelitian pribadi Budi. Ia mencicipi setetes kecil (rasanya seperti sejarah yang terlupakan dan sedikit rasa terbakar), yang anehnya membuatnya merasa sangat puitis selama lima menit dan ingin menulis haiku tentang sendok garpu. Curiga, ia mengirim sampel ke laboratorium makanan lokal. Hasilnya kembali seminggu kemudian, menyatakan bahwa kecap tersebut mengandung "konsentrasi tinggi senyawa fenolik tak teridentifikasi, jejak mineral langka yang biasanya hanya ditemukan di meteorit, dan residu emosi samar berupa nostalgia akut." Laporan itu ditutup dengan catatan kaki: "Kami sarankan untuk tidak dikonsumsi, kecuali Anda sedang dalam proses menulis novel eks… ehm, maksud kami, novel yang sangat mendalam."
+
+Ibu Susi, tentu saja, punya teori lain. "Itu pasti ulah Pak RT, Mas Budi! Dia kan baru beli kompor listrik canggih, pasti iri sama kompor antik Mas Budi. Mungkin dia pake santet online!" Teori ini, meskipun sangat tidak mungkin, sempat membuat Budi memandang Pak RT dengan curiga selama beberapa hari.
+
+Terobosan datang pada suatu malam yang gerimis, ketika Budi, dalam puncak keputusasaan dan kehabisan ide, memutuskan untuk menggabungkan semua elemen aneh. Ia menyanyikan lagu keroncong favorit Kakek Buyutnya ("Rintihan Kompor Tua di Kala Senja", sebuah lagu yang tidak pernah ada tapi Budi ciptakan saat itu juga) sambil dengan gemetar meneteskan setetes kecap 'Legenda Senja' langsung ke sumbu kompor, tepat sebelum menyulutnya.
+
+*Whoosh!*
+
+Kompor 'Nyalajaya Abadi' tiba-tiba menyala dengan dahsyat. Apinya bukan biru biasa, tapi biru safir yang dalam dan berkilauan, persis seperti deskripsi samar di catatan Kakek Buyut. Udara dipenuhi aroma aneh – campuran minyak tanah, kecap manis yang terkaramelisasi, ozon, dan sesuatu yang tak terlukiskan, mungkin harapan yang akhirnya terwujud.
+
+Di tengah cahaya biru magis itu, Budi tidak merasakan dorongan untuk memasak nasi goreng. Sebaliknya, sebuah pemahaman mendadak menyergapnya seperti diskon besar-besaran di akhir tahun. Nasi Goreng Transenden itu bukanlah tentang bahan, bukan tentang teknik. Itu adalah *metafora*. Perjuangan menyalakan kompor rewel adalah representasi dari mengatasi rintangan hidup. Kecap manis legendaris itu adalah simbol dari warisan dan kenangan yang memberi makna. Api biru safir itu adalah momen pencerahan ketika seseorang akhirnya memahami semuanya. Kakek Buyutnya tidak mewariskan resep, dia mewariskan pelajaran hidup yang dibungkus dalam misteri kuliner. Atau mungkin Budi hanya sedikit mabuk karena menghirup uap kecap yang dipanaskan. Sulit untuk memastikannya.
+
+## Epilog Pencerahan Aroma Minyak Tanah
+
+Budi tidak pernah membuat Nasi Goreng Transenden. Ia merasa itu akan merusak momen puitisnya. Sebaliknya, ia menuangkan sisa kecap 'Legenda Senja' ke wastafel (yang langsung tersumbat dan mengeluarkan suara seperti sedang mengeluh), lalu membersihkan kompor 'Nyalajaya Abadi' hingga berkilap dan memajangnya di ruang tamu sebagai objek seni konseptual berjudul "Perjuangan Internal dalam Bingkai Besi Cor".
+
+Anehnya, pengalaman itu menginspirasinya. Ia menulis buku motivasi berjudul *Menyalakan Kompor Jiwamu: Filosofi Kecap dan Api Kehidupan*. Buku itu, yang penuh dengan metafora membingungkan tentang kompor, kecap, keroncong, dan nasi goreng yang tak pernah ada, secara tak terduga menjadi bestseller nasional. Para kritikus memujinya sebagai "karya mendalam tentang absurditas eksistensi modern," meskipun kebanyakan pembaca mengaku tidak mengerti satu katapun tapi tetap merasa lebih baik setelah membacanya.
+
+Ibu Susi tetap pada teorinya tentang kutukan, kini menambahkan bahwa Budi telah berhasil 'menjinakkan' arwah kompor dan kecap itu, menjadikannya semacam dukun modern. Pak Bejo hanya tersenyum bijak setiap kali ditanya tentang kompor Budi, bergumam tentang 'energi kosmik' dan 'keselarasan mekanis-spiritual'. Budi sendiri menikmati ketenaran barunya, meskipun kadang-kadang, di tengah malam, ia bersumpah masih bisa mencium aroma samar kecap manis dan mendengar bisikan lagu keroncong dari arah ruang tamunya. Mungkin itu hanya imajinasinya. Atau mungkin juga tidak. Dengan kompor dan kecap seperti itu, siapa yang tahu pasti?
+
+---
+**Illustration:** "A slightly frazzled man in an apron serenading an ancient, grumpy-looking oil stove with a keroncong song, while holding a ridiculously dark bottle of soy sauce like a conductor's baton. The stove emits a hesitant puff of question-mark-shaped smoke. Next door, a nosy neighbor peeks over the fence with binoculars, looking suspicious. The overall style should be quirky, slightly absurd cartoon realism."

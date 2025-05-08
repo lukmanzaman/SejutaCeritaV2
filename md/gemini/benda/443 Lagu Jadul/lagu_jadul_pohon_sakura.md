@@ -1,0 +1,49 @@
+# Bunga Mekar Karena Nada Sumbang
+
+## Di Mana Nostalgia Bertemu Pipa Bocor
+
+Taman Kota "Asri Selalu" adalah sebuah ironi yang terhampar di petak tanah seluas kira-kira cukup untuk menampung kekecewaan kolektif warganya terhadap janji kampanye walikota. Dikatakan "Asri Selalu" mungkin karena jadwal pemotongan rumputnya yang saklek, bukan karena keindahan floranya yang cenderung pasrah pada nasib dan anggaran pemeliharaan yang menyusut lebih cepat dari es batu di khatulistiwa. Di sudut taman yang paling sering diabaikan, dekat tempat sampah yang aromanya menyaingi parfum termahal (dalam hal kekuatan, bukan keharuman), tumbuh beberapa batang pohon sakura, sebuah impor budaya yang tampak sama bingungnya berada di sana seperti turis kesasar di pasar loak.
+
+Di sinilah Pak Barnabas, seorang pensiunan pegawai arsip nasional dengan kecintaan membara pada keroncong era perjuangan dan pendengaran yang sudah mulai menyerah pada usia, biasa menghabiskan paginya. Ia akan duduk di bangku kayu yang salah satu kakinya diganjal batu bata, mengeluarkan pemutar kaset portabel merek "Suara Emas" (yang lebih sering menghasilkan suara seng), dan memutar koleksi kasetnya yang berharga. Kaset-kaset itu berisi lagu-lagu yang liriknya penuh rayuan gombal berbahasa puitis dan melodi yang mengalun seperti nenek-nenek menuruni tangga.
+
+Suatu Selasa pagi yang cerah namun berangin (angin yang membawa aroma tempat sampah ke arah bangku Pak Barnabas), sesuatu yang ganjil terjadi. Saat jarum pemutar kaset menyentuh pita lagu berjudul "Rindu di Bawah Lentera Senja" – sebuah mahakarya melankolis yang dinyanyikan oleh biduanita legendaris yang terkenal karena ketidakmampuannya mencapai nada tinggi (atau rendah, atau tengah) dengan akurat – pohon sakura terdekat, yang diberi label aluminium kusam bertuliskan "Pohon Sakura #7", mulai menunjukkan tanda-tanda kehidupan yang tidak pada tempatnya. Kuncup-kuncup merah mudanya merekah dengan kecepatan yang mencurigakan, seolah sedang mengejar tenggat waktu. Dalam hitungan menit, sementara sang biduanita meratap sumbang tentang lentera dan kerinduan, Pohon Sakura #7 telah mekar sepenuhnya, kontras dengan pohon-pohon sakura lain yang masih tertidur pulas menunggu musim semi yang entah kapan anggarannya disetujui.
+
+"Luar biasa!" gumam Pak Barnabas, menyeka air mata haru (atau mungkin karena angin yang membawa debu). "Kekuatan musik! Kekuatan nostalgia!" Ia terlalu asyik mengagumi keajaiban itu untuk menyadari bahwa pendengarannya yang payah membuatnya tidak menangkap distorsi *bass* aneh yang keluar dari speaker pemutar kasetnya setiap kali lagu itu diputar.
+
+## Investigasi Ilmiah dan Kekacauan Floral
+
+Fenomena ini berulang setiap kali Pak Barnabas memutar "Rindu di Bawah Lentera Senja". Lagu keroncong lain? Tidak ada efek. Lagu dangdut dari ponsel petugas kebersihan? Pohon Sakura #7 tetap diam membisu. Berita menyebar lebih cepat dari diskon di pusat perbelanjaan. Pak Barnabas, dengan antusiasme seorang misionaris, menceritakan penemuannya kepada siapa saja yang mau (atau tidak mau) mendengarkan. Taman Kota "Asri Selalu" mendadak ramai. Orang-orang datang membawa berbagai alat pemutar musik, dari *boombox* antik hingga *speaker bluetooth* terbaru, mencoba peruntungan mereka dengan playlist masing-masing. Ada yang mencoba lagu rock metal, berharap getarannya cukup kuat. Ada yang memutar suara alam relaksasi, berpikir pohon itu butuh ketenangan. Hasilnya nihil. Hanya "Rindu di Bawah Lentera Senja" yang sumbang itulah yang manjur.
+
+Kekacauan ini sampai ke telinga Ibu Retno, Kepala Bagian Pertamanan Kota, seorang wanita dengan tatapan setajam gunting rumput dan kesabaran setipis lapisan ozon. Baginya, pohon mekar karena lagu adalah sebuah anomali birokrasi yang mengganggu jadwal penyiraman dan pemupukan. "Ini pasti akal-akalan si pensiunan itu," gerutunya sambil menandatangani memo pengajuan pembelian sapu lidi baru. "Atau mungkin sabotase dari dinas pariwisata yang ingin membuat atraksi murah."
+
+Untuk mengakhiri omong kosong ini secara "ilmiah" dan kembali pada rutinitas pemotongan anggaran yang menenangkan, Ibu Retno memanggil Joko "Synth" Purnomo. Joko adalah teknisi audio paruh waktu yang lebih sering memperbaiki sound system hajatan kampung, namun memiliki klaim samar-samar tentang pemahaman "resonansi frekuensi bio-akustik". Ia datang ke taman dengan membawa koper berisi peralatan yang tampak seperti hasil penjarahan toko elektronik bekas: osiloskop dengan layar berkedip-kedip, mikrofon parabola yang lebih cocok untuk menguping pembicaraan tetangga, dan sebuah topi kerucut dari aluminium foil yang katanya "untuk memblokir gelombang psiko-negatif dari skeptisisme birokrasi".
+
+Joko bekerja dengan khidmat. Ia mengukur desibel lagu, menganalisis spektrum frekuensi suara sumbang sang biduanita, menempelkan stetoskop ke batang Pohon Sakura #7, dan mengukur "medan aura energetik" tanah di sekitarnya. Laporannya penuh dengan grafik membingungkan dan istilah seperti "osilasi harmonik infrasonik", "koherensi kuantum floral", dan "efek Doppler pada klorofil". Intinya: tidak ada kesimpulan jelas, kecuali bahwa ada "anomali vibrasi yang signifikan" saat lagu itu diputar. Ibu Retno membaca laporan itu dengan dahi berkerut, curiga Joko hanya menyalin dari buku manual mesin cuci.
+
+## Pipa, Penyanyi Sumbang, dan Penjelasan Prosaik
+
+Sementara Ibu Retno mempertimbangkan untuk memindahkan Pohon Sakura #7 ke lokasi yang tidak terjangkau sinyal radio, dan Pak Barnabas mulai berpikir untuk menggelar konser keroncong amal demi kelestarian pohon ajaibnya, Joko, dalam upaya terakhir untuk menyelamatkan reputasi (dan honornya), memutuskan untuk melakukan sesuatu yang radikal: membaca arsip. Bukan arsip lagu, tapi arsip perawatan taman – tumpukan kertas kusam di sudut gudang yang lebih sering dikunjungi tikus daripada manusia.
+
+Di antara bon pembelian pupuk kandang dan laporan kehilangan selang air, terselip sebuah buku catatan kecil milik petugas taman sebelumnya, Pak Slamet, yang kini konon hidup damai beternak ulat sutra di kaki gunung. Di halaman bertanggal lima tahun lalu, terdapat entri singkat:
+
+*Selasa, 14 Mei.*
+*Pohon Sakura #7 (yg impor itu). Sehat. Akar dekat pipa irigasi utama. Pipa kayaknya agak kendor sambungannya, suka geter kalau pompa air nyala kenceng. Aneh. Nggak bahaya sih, tapi aneh aja. Pupuk sudah. Lapor selesai.*
+
+Sebuah bola lampu imajiner (hemat energi, tentu saja) menyala di atas topi aluminium foil Joko. Ia teringat sesuatu dari analisis spektrum frekuensinya: lagu "Rindu di Bawah Lentera Senja", selain vokal sumbangnya yang legendaris, memiliki rekaman *bass* yang luar biasa buruk – bergaung, terdistorsi, dan menghasilkan frekuensi rendah yang sangat spesifik dan tidak stabil. Frekuensi inilah, pikir Joko, yang merambat melalui tanah yang dipadatkan oleh lalu lalang pengunjung taman, mencapai pipa irigasi yang longgar tepat di bawah akar Pohon Sakura #7.
+
+Getaran mekanis dari pipa yang beresonansi dengan nada bass sumbang itu, secara kebetulan fisika yang paling absurd, ternyata memiliki efek yang sama persis dengan getaran ritual kawin kumbang penggerek batang spesies *Vibrato Pollenia Japonica* (spesies yang hanya ada dalam imajinasi Joko saat itu, tapi terdengar cukup ilmiah). Getaran ini menipu sistem hormonal pohon malang itu, membuatnya berpikir bahwa musim semi dan musim kawin kumbang telah tiba secara bersamaan, memaksanya untuk mekar habis-habisan sebagai respons biologis yang salah alamat.
+
+Ini bukan sihir. Ini bukan kekuatan nostalgia. Ini hanya kombinasi epik dari penyanyi sumbang, teknologi rekaman prasejarah, pipa ledeng yang butuh dikencangkan, dan hukum fisika yang sedang iseng.
+
+## Kembali ke Keadaan Normal yang Membosankan
+
+Ibu Retno menyambut penjelasan ini dengan kelegaan seorang akuntan yang menemukan selisih satu rupiah di neraca akhir tahun. "Pipa rusak! Tentu saja! Logis!" serunya, mengabaikan bagian tentang kumbang kawin imajiner. Ia segera memerintahkan tim pemeliharaan (yang terdiri dari satu orang magang dan satu sekop pinjaman) untuk memperbaiki pipa tersebut. Bukan karena ia peduli pada kesejahteraan Pohon Sakura #7, tapi karena ia ingin kerumunan orang di tamannya segera bubar dan kembali mengeluhkan pajak bumi dan bangunan.
+
+Perbaikan pipa berlangsung cepat dan antiklimaks. Kekuatan magis "Rindu di Bawah Lentera Senja" lenyap seketika. Pak Barnabas sedikit kecewa karena keajaibannya sirna, tapi egonya segera pulih saat menyadari bahwa suara sumbang favoritnya secara teknis mampu "menggetarkan fondasi alam" (atau setidaknya pipa PAM). Ia tetap setia mengunjungi bangkunya, memutar kasetnya, kini sesekali menepuk-nepuk tanah di bawah pohon seolah berkata, "Kerja bagus, Pipa. Tetaplah kuat."
+
+Joko "Synth" Purnomo menyerahkan laporan akhir setebal ensiklopedia mini, lengkap dengan proposal pemasangan "Sistem Peredam Getaran Akustik Harmonik Negatif" seharga mobil bekas, yang langsung ditolak Ibu Retno dengan coretan merah besar: "TIDAK ADA ANGGARAN".
+
+Taman Kota "Asri Selalu" kembali pada keheningannya yang biasa, hanya dipecah oleh suara mesin potong rumput dan keluhan warga tentang tempat sampah yang penuh. Pohon Sakura #7 kembali menjadi pohon biasa, menunggu musim semi yang sebenarnya, bebas dari paksaan mekar oleh nada-nada sumbang dan pipa yang bergetar. Sebuah akhir yang sangat normal untuk sebuah kisah yang luar biasa tidak normal.
+
+---
+**Illustration:** "A slightly bewildered-looking cherry blossom tree (#7) in full, unnatural bloom in a drab city park. Next to it, an elderly man (Pak Barnabas) wearing large headphones connected to a vintage cassette player beams proudly. Nearby, a technician (Joko) wearing a tinfoil hat adjusts a bizarre antenna pointed at the tree's roots, while a stern-looking woman in a park uniform (Ibu Retno) facepalms in the background. The scene has a slightly absurd, mundane-meets-weird vibe."

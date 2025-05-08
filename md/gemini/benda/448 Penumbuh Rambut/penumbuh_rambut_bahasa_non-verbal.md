@@ -1,0 +1,48 @@
+# Simfoni Kedutan dan Serum Flamingo
+
+## Bab Satu: Di Mana Alis Berbicara Lebih Keras Dari Kata-kata
+
+Barnaby Buttondown adalah seorang pria yang hidup dalam dunia sunyi penuh makna, setidaknya menurut persepsinya sendiri. Bukan karena telinganya bermasalah—pendengarannya setajam kelelawar yang sedang menguping gosip—tetapi karena Barnaby adalah penganut fanatik aliran Bahasa Non-Verbal Absolut. Baginya, percakapan verbal hanyalah lapisan gula tipis di atas kue komunikasi yang sesungguhnya: kedutan mata, sudut kemiringan kepala, kecepatan menggaruk dagu, bahkan irama ketukan jari di atas meja. Ia bekerja di Departemen Arsip Sub-Basement Tiga, sebuah tempat yang begitu terlupakan hingga debunya pun sudah mulai membentuk peradaban sendiri. Di sanalah, di antara tumpukan dokumen beraroma kapur barus dan keputusasaan birokratis, Barnaby mengasah kemampuannya menafsirkan makna tersembunyi di balik gerakan alis rekan kerjanya atau pola desahan atasannya, Pak Reginald Pinstripe.
+
+Namun, ada satu bahasa non-verbal yang mulai membuat Barnaby resah: garis rambutnya yang perlahan tapi pasti bergerak mundur seperti pasukan yang kalah perang. Kebotakan dini adalah musuh bebuyutan interpretasi alis. Bagaimana ia bisa membaca niat seseorang dari lengkungan alis jika alisnya sendiri terancam punah? Kegelisahan ini mencapai puncaknya suatu Selasa pagi yang lembap, ketika ia menemukan secarik pamflet terselip di antara laporan anggaran kuartal ketiga yang membosankan. Pamflet itu mengiklankan "Follicle Forte 9000", sebuah serum penumbuh rambut revolusioner. Yang menarik perhatian Barnaby bukanlah janji "rambut lebat dalam sekejap", melainkan foto modelnya: seorang pria dengan senyum miring yang ambigu, kedipan mata kanan yang sepersekian detik lebih lambat dari mata kiri, dan jari telunjuk yang menunjuk ke botol serum dengan sudut yang, menurut analisis Barnaby, menyiratkan "keajaiban yang diragukan namun tak terhindarkan." Ini adalah tantangan bahasa non-verbal yang tak bisa ia abaikan.
+
+## Bab Dua: Negosiasi Dengusan dan Flamingo Merenung
+
+Berbekal alamat samar di pamflet (yang lebih mirip teka-teki silang daripada petunjuk arah), Barnaby menemukan dirinya di sebuah gang sempit di belakang toko reparasi akordeon bekas. Penjual Follicle Forte 9000 bukanlah ilmuwan gila berjubah laboratorium seperti yang ia bayangkan, melainkan seorang pria gempal bernama Boris yang berkomunikasi secara eksklusif melalui serangkaian dengusan, gerutuan, dan gerakan tangan yang rumit. Barnaby, dengan keyakinan penuh pada kemampuannya, mencoba memecahkan kode komunikasi Boris.
+
+"Saya ingin membeli Follicle Forte 9000," ujar Barnaby, sambil mengamati dengan saksama kedutan hidung Boris.
+Boris mendengus tiga kali (yang Barnaby tafsirkan sebagai "persetujuan dengan sedikit keraguan"), lalu mengulurkan telapak tangan kanannya dengan jari kelingking sedikit tertekuk ("harga bisa dinegosiasikan, tapi jangan terlalu berharap"). Barnaby menyerahkan sejumlah uang (yang ia yakini jumlahnya pas berdasarkan sudut kemiringan bahu Boris saat menerima). Sebagai gantinya, Boris menyerahkan sebuah botol aneh berbentuk flamingo plastik berwarna merah muda yang sedang berdiri dengan satu kaki, kepalanya menunduk dalam pose merenung yang dalam. "Instruksi?" tanya Barnaby. Boris hanya mengangkat bahu dengan ekspresi datar ("ikuti saja nalurimu, atau mungkin baca saja labelnya nanti, terserah"). Barnaby pulang dengan perasaan campur aduk antara kemenangan interpretatif dan keraguan samar berbentuk flamingo.
+
+## Bab Tiga: Ledakan Folikel dan Kekacauan Komunikasi Subkutan
+
+Malam itu, Barnaby mengoleskan serum beraroma samar seperti jeruk nipis dan kaus kaki basah ke kulit kepalanya yang mulai menipis. Hasilnya, seperti yang dijanjikan pamflet (dan dikonfirmasi oleh kedipan asimetris si model), memang instan. Namun, bukan rambut di kepalanya yang tumbuh.
+
+Pagi berikutnya, Barnaby terbangun dan mendapati alisnya telah berubah menjadi dua makhluk lebat dan berbulu yang tampak seperti sedang terlibat dalam perdebatan sengit di atas matanya. Bulu hidungnya memanjang keluar seperti antena kumbang yang penasaran. Dan yang paling membingungkan, sejumput rambut halus namun kokoh tumbuh di ujung jari telunjuk kanannya. Kepalanya? Tetap licin seperti bola biliar yang baru dipoles.
+
+Bencana komunikasi dimulai saat sarapan. Ketika ibunya bertanya apakah ia mau roti panggang lagi, Barnaby mengangguk, tetapi alisnya yang bergerak liar secara independen mengirimkan sinyal yang jelas-jelas berarti "Beraninya kau menawariku karbohidrat di pagi hari!". Ibunya mundur perlahan, tampak ketakutan.
+
+Di kantor, situasinya semakin parah. Kemampuannya membaca bahasa non-verbal orang lain kini tercemar oleh "kebisingan" dari bahasa non-verbalnya sendiri yang tak terkendali. Setiap kali ia mencoba tersenyum ramah pada rekan kerjanya, alisnya akan berkerut mengancam. Ketika ia mencoba menunjukkan persetujuan dengan anggukan, bulu hidungnya bergoyang-goyang seperti sedang mendeteksi bahaya. Pak Pinstripe, sang maestro desahan terstruktur, tampak benar-benar bingung. Desahannya yang biasanya berirama seperti metronom kini menjadi serangkaian embusan pendek dan panik, sebuah pola yang tidak ada dalam kamus bahasa desahan Barnaby.
+
+"Buttondown," desah Pak Pinstripe suatu sore, sebuah desahan panjang yang biasanya berarti "ada tugas membosankan untukmu", "bisakah kau jelaskan mengapa arsip laporan efisiensi bulan lalu berbau seperti... flamingo?" Rupanya, Barnaby tanpa sadar telah menggaruk-garuk kepalanya dengan jari telunjuknya yang berbulu saat menyusun laporan, meninggalkan residu serum beraroma aneh. Alis Barnaby melonjak kaget, yang ditafsirkan Pak Pinstripe sebagai pengakuan bersalah yang kurang ajar.
+
+## Bab Empat: Presentasi Alis dan Wahyu Jari Telunjuk
+
+Puncak kekacauan terjadi saat Barnaby harus mempresentasikan proposal sistem pengarsipan digital baru kepada dewan direksi. Berdiri di depan ruangan penuh pria dan wanita berjas mahal yang ekspresinya sekaku topeng pemakaman, Barnaby mencoba memulai.
+
+"Selamat pagi, Bapak-bapak, Ibu-ibu," sapanya, berusaha terdengar profesional. Namun, alis kirinya tiba-tiba melengkung ke atas dengan curiga, sementara alis kanannya menukik tajam seolah menuduh. Para direktur saling pandang dengan cemas. Ketika Barnaby mengangkat jari telunjuk kanannya untuk menunjuk slide pertama—sebuah gerakan yang dimaksudkan untuk menunjukkan antusiasme—rambut halus di ujung jarinya berdiri tegak, membuatnya tampak seperti sedang mengacungkan senjata biologis miniatur.
+
+Presentasinya berubah menjadi bencana. Setiap kali ia menyebut kata "efisiensi", alisnya bergerak seperti sedang mengeja "kehancuran". Ketika ia menjelaskan manfaat "akses data instan", jari telunjuknya yang berbulu tanpa sengaja menyapu mikrofon, menghasilkan suara garukan yang mengerikan. Para direktur mulai beringsut di kursi mereka. Salah satu direktur, seorang wanita paruh baya yang terkenal karena ketenangannya, tampak seperti akan pingsan. Pak Pinstripe, yang duduk di barisan depan, mengeluarkan serangkaian desahan yang begitu kompleks dan tak terpola hingga Barnaby yakin atasannya itu sedang mengalami semacam gangguan sistem pernapasan eksistensial.
+
+Di tengah kekacauan itu, saat Barnaby tanpa sadar menggaruk debu dari proyektor dengan jari telunjuknya yang berbulu, sebuah wahyu menghantamnya. Mungkin... mungkin saja... masalahnya bukan pada serum flamingo atau bahasa non-verbal orang lain. Mungkin masalahnya adalah obsesinya sendiri. Mungkin dengusan Boris bukanlah kode rahasia, melainkan hanya dengusan. Mungkin kedipan model di pamflet itu hanya karena matanya kelilipan. Dan mungkin, rambut di jari telunjuknya ini... sebenarnya cukup berguna untuk membersihkan keyboard.
+
+## Bab Lima: Mencukur Harapan dan Merangkul Kata-kata
+
+Malam itu, Barnaby mengambil gunting dan dengan upacara singkat mencukur habis alisnya yang memberontak dan bulu hidungnya yang terlalu antusias. Ia membiarkan rambut di jari telunjuknya, karena alasan praktis. Keesokan harinya, ia kembali menemui Boris. Kali ini, ia tidak mencoba menafsirkan dengusannya.
+
+"Serum itu," kata Barnaby, "membuat alis saya menggila."
+Boris mendengus sekali, lalu mengulurkan sebuah brosur baru. Brosur itu mengiklankan "Serum Penjinak Alis Liar: Edisi Tapir Mengangkat Bahu". Di bawahnya, dengan tulisan tangan yang rapi, tertera: "P.S. Jangan dioleskan ke jari."
+
+Barnaby memutuskan untuk tidak membelinya. Ia mulai belajar berkomunikasi dengan cara kuno: kata-kata. Ternyata cukup efektif, meskipun ia masih sering salah mengartikan desahan Pak Pinstripe (kemarin ia mengira desahan "laporanmu terlambat" sebagai ajakan minum teh). Ia bahkan mulai menulis buku: "Mengurai Kedutan: Panduan Bahasa Non-Verbal bagi Mereka yang Alisnya Pernah Mengambil Alih Kehidupan". Dan sesekali, ketika tidak ada yang melihat, ia menggunakan jari telunjuknya yang berbulu untuk membersihkan remah-remah biskuit dari mejanya. Kadang-kadang, kesalahpahaman memang merupakan bentuk efisiensi yang paling aneh.
+
+---
+**Illustration:** "A nervous man, Barnaby Buttondown, stands at a podium giving a presentation. His eyebrows are immensely bushy and writhing independently like furry caterpillars. He's pointing at a projection screen with his right index finger, which has a noticeable tuft of hair growing from the tip. Seated before him are stern-faced corporate executives looking utterly terrified and confused. One executive clutches her pearls, another hides behind his notes. The overall style is cartoonish, absurd, and slightly unsettlingly funny."

@@ -1,0 +1,40 @@
+# Perihal Cacing Dan Kebahagiaan Ikan Air Payau
+
+## Sebuah Ladang Dengan Ambisi Yang Lembab
+
+Di sepetak tanah yang lembabnya bisa menyaingi semangat tim pemasaran produk pel lantai, Pak Bejo mengelola apa yang tampak dari kejauhan (dan memang hanya dari kejauhan) sebagai usaha budidaya terpadu yang sangat biasa. Satu sisi lahannya didedikasikan untuk tambak ikan bandeng yang airnya keruh misterius, sisi lainnya adalah surga—atau setidaknya area pemukiman padat penduduk—bagi ribuan cacing tanah jenis *Lumbricus terrestris*, atau yang lebih dikenal sebagai "umpan pancing yang menggeliat". Pak Bejo, seorang pria yang senyumnya lebih sering absen daripada hadir, percaya pada efisiensi rantai makanan skala mikro. Cacing makan tanah, ikan makan cacing, manusia makan ikan. Siklus yang indah, sederhana, dan, menurut pembukuannya, nyaris tidak menguntungkan. Dia tidak tahu betapa rumitnya kehidupan sosial dan filosofis yang berlangsung tepat di bawah sol sepatunya yang berlumpur.
+
+## Masyarakat Bawah Tanah dan Gulungan Takdir yang Meragukan
+
+Jauh di bawah permukaan, di metropolis tanah yang berkelok-kelok, hiduplah Lumbricus "Lum" Tertius. Lum bukanlah cacing biasa. Sementara sebagian besar rekan-rekannya puas dengan agenda harian berupa makan tanah, mengeluarkan tanah yang sudah diproses, dan menghindari sinar matahari serta burung pemangsa, Lum memiliki jiwa seorang pemikir. Atau setidaknya, dia banyak menggeliat sambil merenung. Masyarakat cacing tanah di bawah lahan Pak Bejo beroperasi berdasarkan serangkaian prinsip yang tertuang dalam apa yang mereka sebut "Gulungan Besar Takdir yang Lembab". Gulungan ini, yang secara fisik lebih mirip serpihan kertas majalah pemancingan tua yang lapuk dan terurai sebagian, ditemukan beberapa generasi lalu oleh cacing buyut Lum yang visioner (atau mungkin hanya lapar dan salah mengira kertas itu sebagai daun busuk).
+
+Gulungan tersebut, yang ditafsirkan dengan susah payah oleh Dewan Tetua Cacing (sekelompok cacing yang paling lambat menggeliat dan dianggap paling bijaksana), menyatakan sebuah tujuan agung: bahwa spesies mereka dipilih untuk sebuah "Pengangkatan Agung". Mereka ditakdirkan untuk menjadi persembahan suci bagi "Makhluk Mulia Bersisik" yang bersemayam di "Kolam Kehidupan Abadi" (tambak bandeng Pak Bejo). Menjadi terpilih untuk Pengangkatan ini adalah kehormatan tertinggi, sebuah tiket satu arah menuju nirwana berlumpur. Tentu saja, detail tentang apa yang terjadi *setelah* pengangkatan itu agak kabur dalam teks-teks suci tersebut, tetapi para Tetua meyakinkan bahwa itu pasti sesuatu yang luar biasa. Mungkin melibatkan banyak lumpur berkualitas tinggi.
+
+Lum, meskipun menghormati tradisi, diam-diam menyimpan keraguan. Dia pernah secara tidak sengaja menggali terlalu dekat ke permukaan dan mendengar Pak Bejo menggerutu tentang "cacing gemuk bikin bandeng cepat besar". Ini terdengar kurang agung dan lebih... pragmatis. Tapi menyuarakan keraguan terhadap Gulungan Besar adalah tindakan yang bisa membuat seekor cacing dikucilkan ke lapisan tanah paling kering dan tidak menarik.
+
+## Perspektif dari Sisi Lain Lumpur
+
+Sementara itu, di tambak sebelah, kehidupan berjalan dengan tempo yang jauh lebih monoton. Para ikan bandeng, yang secara kolektif tidak memiliki kapasitas intelektual untuk membentuk dewan apalagi menafsirkan teks kuno, menjalani hari-hari mereka dengan dua tujuan utama: satu, mencari makanan; dua, menghindari jaring Pak Bejo. Munculnya cacing-cacing gemuk secara berkala dari "Langit Lumpur" (tangan Pak Bejo yang menebar umpan) dianggap sebagai fenomena alam yang menyenangkan, seperti hujan makanan ringan. Seekor bandeng muda bernama Budi pernah mencoba bertanya kepada ibunya tentang makna filosofis di balik hujan cacing ini, tapi ibunya hanya menyuruhnya diam dan makan sebelum cacingnya direbut bandeng lain yang lebih gesit. Bagi para bandeng, cacing adalah bonus lezat, bukan persembahan suci. Mereka lebih khawatir tentang fluktuasi kadar garam di air atau kapan jadwal makan berikutnya.
+
+## Ritual Pemilihan dan Realitas yang Menggeliat
+
+Hari "Pengangkatan Agung" semakin dekat. Di dunia bawah tanah, suasana menjadi tegang sekaligus penuh harap. Para cacing berlomba-lomba menampilkan diri: menggeliat lebih anggun, memproduksi kotoran tanah (casting) yang lebih berkualitas, dan berusaha tampak lebih gemuk serta menggoda—sesuai interpretasi mereka tentang kriteria seleksi ilahi. Dewan Tetua sibuk mempersiapkan ritual, yang sebagian besar melibatkan banyak penggeliatan sinkron dan dengungan rendah kolektif yang mereka yakini dapat menarik perhatian "Pemetik Agung" (sekop Pak Bejo).
+
+Lum merasa semakin gelisah. Dia memperhatikan bahwa area di mana "Pengangkatan" paling sering terjadi adalah area yang tanahnya paling gembur dan dekat dengan tepi tambak. Ini tampak mencurigakan secara strategis, bukan mistis. Dia juga menemukan serpihan lain dari "Gulungan Besar" yang terlewat oleh para Tetua. Serpihan itu, setelah dibersihkan dari lumpur, menampilkan gambar berwarna seorang pria tersenyum memegang pancing dengan tulisan besar: "UMPAN TERBAIK UNTUK BANDENG JUARA!"
+
+Di permukaan, Pak Bejo sedang bersiap-siap. Dia mengambil sekop kesayangannya, yang bilahnya berkilauan samar di bawah sinar matahari pagi yang enggan. Dia menuju ke area tanah yang paling subur cacingnya. "Saatnya panen," gumamnya pada dirinya sendiri, sama sekali tidak menyadari bahwa dia dianggap sebagai entitas ilahi yang akan melakukan ritual sakral.
+
+Sekop itu menghunjam ke tanah. Getarannya mengirimkan gelombang kejut ke seluruh komunitas cacing. "Pemetik Agung telah tiba!" seru seorang Tetua dengan nada gemetar penuh kekhidmatan. Cacing-cacing mulai menggeliat panik, sebagian karena takut, sebagian lagi karena interpretasi salah kaprah bahwa ini adalah bagian dari prosesi agung.
+
+Sekop terangkat, membawa gumpalan tanah basah dan beberapa lusin cacing yang menggeliat-geliat. Beberapa di antaranya adalah cacing-cacing yang paling dihormati di komunitas. Lum menyaksikan dengan ngeri saat "yang terpilih" dimasukkan ke dalam kaleng seng. Tidak ada cahaya surgawi, tidak ada paduan suara malaikat lumpur. Hanya bunyi *klontang* saat kaleng ditutup.
+
+## Epifani di Tepi Tambak
+
+Pak Bejo berjalan menuju tambak. Lum, didorong oleh campuran rasa ingin tahu dan firasat buruk, mengikuti dari bawah tanah, menggali secepat mungkin hingga mencapai tepi air. Dia muncul tepat pada waktunya untuk melihat Pak Bejo melemparkan "yang terpilih" satu per satu ke dalam air keruh. disambut oleh serangkaian sambaran cepat dan buih air. Para "Makhluk Mulia Bersisik" tampak sangat menikmati persembahan suci tersebut, melahapnya dengan antusiasme yang jauh dari kesan sakral.
+
+Di sana, di tepi tambak, dengan aroma lumpur dan keputusasaan ikan yang samar, Lum akhirnya mengerti. Tidak ada Pengangkatan Agung. Tidak ada nirwana berlumpur. Hanya ada rantai makanan yang efisien dan sedikit ironis. Gulungan Besar Takdir yang Lembab hanyalah sampah yang diterjemahkan secara kreatif oleh generasi cacing yang terlalu banyak waktu luang dan imajinasi.
+
+Dia kembali ke bawah tanah, membawa beban kebenaran yang berat. Haruskah dia memberi tahu yang lain? Menghancurkan satu-satunya tujuan hidup mereka? Atau membiarkan mereka terus hidup dalam kebahagiaan yang tidak disadari, menantikan "kehormatan" menjadi santapan ikan? Lum menggeliat perlahan. Mungkin, pikirnya, ketidaktahuan terkadang memang merupakan berkah. Atau setidaknya, lebih sedikit menimbulkan perdebatan di rapat Dewan Tetua. Lagipula, masih banyak tanah yang harus dimakan.
+
+---
+**Illustration:** "A comical scene depicting a council of earthworms wearing tiny, serious spectacles, gathered around a tattered, muddy piece of fishing magazine advertisement (showing a grinning fisherman and a fish), interpreting it as a sacred text inside a burrow cross-section. Above ground, under a dull sky, a clueless farmer, Pak Bejo, is digging with a shovel near a murky fish pond where oblivious milkfish swim."

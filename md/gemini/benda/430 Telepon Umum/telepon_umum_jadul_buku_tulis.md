@@ -1,0 +1,48 @@
+# Sambungan Langsung Ke Entah Mana
+
+## Sebuah Penemuan yang Kurang Penting dan Satu Telepon Umum Merajuk
+
+Barnaby Crumplebottom menjalani hidupnya dengan tingkat keteraturan yang akan membuat kalender Gregorian tampak seperti coretan acak di serbet. Sebagai Asisten Pustakawan Cadangan di Perpustakaan Umum Lower Crumpling (sebuah posisi yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan menempel ulang label pada buku-buku yang sampulnya terancam lepas), rutinitas adalah bentengnya melawan kekacauan dunia luar yang membingungkan. Kekacauan ini biasanya berbentuk antrean tak terduga di toko roti atau perubahan mendadak jadwal pembuangan sampah daur ulang.
+
+Suatu Selasa yang lembap dan tidak menonjol, ketika sedang menyortir kotak "Hilang, Ditemukan, dan Mungkin Sebaiknya Tetap Hilang", Barnaby menemukan sebuah buku tulis kecil bersampul kulit imitasi berwarna cokelat kusam. Buku itu terasa aneh di tangannya, lebih berat dari yang seharusnya untuk ukurannya. Yang lebih aneh lagi, saat dibuka, setiap halamannya kosong melompong. Bukan kosong karena belum ditulisi, tapi kosong dengan intensitas yang hampir agresif, seolah-olah ketiadaan tulisan itu sendiri adalah sebuah pernyataan. Barnaby, yang otaknya dilatih untuk mengkategorikan segalanya, merasa sedikit terganggu. Buku ini tidak cocok di mana pun. Dia mengangkat bahu, memasukkannya ke dalam tas jinjing kanvasnya yang bertuliskan "Membaca Itu Seksi (Secara Intelektual)", dan memutuskan untuk membawanya pulang. Mungkin bisa jadi alas gelas.
+
+Perjalanan pulang selalu melibatkan melewati Telepon Umum Model T-Rex Mark II yang berdiri dengan kesepian di sudut Jalan Elm yang Retak dan Jalan Oak yang Tumbang. Telepon umum ini adalah sebuah anomali di zaman ponsel pintar; sebuah artefak perunggu dan plastik yang lebih sering berfungsi sebagai tempat berteduh darurat bagi laba-laba daripada alat komunikasi. Legenda urban setempat mengatakan telepon itu tidak pernah berfungsi sejak insiden "Selai Kacang Besar tahun '98", sebuah peristiwa yang detailnya hilang ditelan waktu tetapi meninggalkan noda mencurigakan di dekat slot koin. Didorong oleh impuls yang langka—mungkin sisa gula dari donat sarapannya—Barnaby mengangkat gagang telepon yang dingin dan berdebu itu. Aneh bin ajaib, terdengar nada sambung. Nada yang lemah, serak, seperti seseorang mencoba bersiul setelah menelan amplas, tapi tetap saja nada sambung. Barnaby, yang tidak pernah membawa uang receh karena menganggapnya tidak efisien, hanya bisa menatap gagang telepon itu sejenak sebelum meletakkannya kembali dengan hati-hati, seolah takut membangunkannya.
+
+## Ketika Teh Bertemu Teknologi Gagal
+
+Malam itu, sambil mencoba menikmati secangkir teh Earl Grey yang menurutnya "kurang bergamot", Barnaby secara tidak sengaja menyenggol cangkirnya. Cairan panas berwarna cokelat itu meluncur dengan anggun melintasi meja dan mendarat tepat di atas buku tulis kosong yang malang. Barnaby mengerang. Sekarang buku itu tidak hanya kosong, tapi juga ternoda. Namun, saat dia mengambil tisu untuk membersihkan kekacauan itu, sesuatu yang luar biasa terjadi. Alih-alih meresap dan membuat halaman keriput, teh itu seolah diserap oleh kertas dengan cara yang aneh dan rapi. Dan di tempat teh itu terserap, muncullah serangkaian angka dan simbol yang rumit, berkilauan samar sebelum memudar kembali menjadi kekosongan.
+
+"Nah, ini baru menarik," gumam Barnaby pada kucingnya, Schrödinger (yang, ironisnya, sangat bisa diprediksi dan selalu ada saat makanan disajikan). Otaknya yang biasanya berputar di sekitar sistem desimal Dewey kini berpacu dengan kemungkinan-kemungkinan liar. Apakah ini semacam tinta tak terlihat? Pesan rahasia? Resep kue bolu yang hilang dari nenek buyutnya?
+
+Keesokan paginya, dengan tekad baru yang terasa asing dan sedikit mengkhawatirkan, Barnaby menggeledah seluruh apartemennya untuk mencari koin yang cocok untuk telepon umum era Jurassic itu. Setelah membongkar celengan berbentuk babi yang sudah lama terlupakan dan mengorbankan dana darurat "Jika Ada Penjualan Besar di Toko Buku Bekas", dia berhasil mengumpulkan cukup koin. Dia menyalin angka-angka misterius dari buku tulis (yang muncul lagi setelah dia dengan hati-hati meneteskan sedikit air) ke secarik kertas.
+
+Kembali ke sudut Jalan Elm dan Oak, Barnaby mendekati telepon umum itu dengan perasaan campur aduk antara seorang detektif ulung dan orang bodoh yang akan memasukkan koin ke dalam benda mati. Dia memasukkan koin dengan gemetar, lalu menekan nomor dari catatannya. Satu... Tiga... Tujuh... Sembilan... Telepon itu hening sejenak, lalu mulai berdering. Bukan nada sambung biasa, tapi suara dering aneh yang terdengar seperti kombinasi garpu tala yang dipukul di dalam kaleng biskuit dan dengkuran lembut seekor badger.
+
+Dan kemudian, seseorang menjawab. Atau sesuatu. Yang terdengar hanyalah suara statis yang berderak-derak dan bisikan samar yang tidak jelas, seolah seseorang mencoba memberitahunya rahasia alam semesta melalui radio rusak yang disetel ke saluran yang salah. "Halo?" kata Barnaby ragu. Bisikan itu berhenti, digantikan oleh suara statis yang lebih keras, lalu sambungan terputus.
+
+## Sang Narator Membangun Kastil di Udara
+
+Di sinilah, pembaca yang budiman, Barnaby Crumplebottom mulai sedikit... terbawa suasana. Sebagai narator dalam kisahnya sendiri, dia mulai menafsirkan peristiwa ini bukan sebagai kebetulan aneh, melainkan sebagai bukti adanya konspirasi tingkat tinggi. Buku tulis itu jelas merupakan perangkat komunikasi kuantum. Telepon umum itu adalah terminal akses ke jaringan intelijen bawah tanah. Bisikan itu adalah pesan berkode dari agen rahasia (yang mungkin menyamar sebagai tukang kebun di seberang jalan).
+
+Barnaby mulai mencurahkan seluruh energinya untuk "memecahkan kode". Setiap kali dia menumpahkan cairan berbeda ke buku tulis (kopi, jus jeruk, bahkan saus tomat dalam satu eksperimen yang disesalinya), rangkaian angka yang berbeda muncul. Dia memasukkannya ke telepon umum, mendengarkan berbagai jenis statis dan bisikan, lalu mencatat "hasilnya" di buku catatan biasa. Dia mulai melihat pola di mana tidak ada pola. Kucing tetangga yang tiba-tiba menolak makan ikan? Jelas terkait dengan pesan berkode "Omega Tujuh". Lampu jalan yang berkedip aneh? Itu pasti sinyal balasan dari "Kontak Elang". Hidup Barnaby, yang tadinya setenang kolam ikan mas, kini menjadi pusaran intrik dan spionase imajiner.
+
+## Realitas Mengetuk (dengan Suara Serak)
+
+Puncak teori konspirasi Barnaby terjadi ketika dia yakin telah memecahkan "kode utama" yang akan mengungkap lokasi markas rahasia "Organisasi Bayangan" (nama yang dia ciptakan sendiri). Dengan jantung berdebar, dia memasukkan nomor terakhir ke telepon umum. Kali ini, alih-alih statis, terdengar suara wanita tua yang serak dan sedikit kesal.
+
+"Halo? Halo? Ada orang di sana? Aduh, saluran bantuan kesepian ini sepi sekali hari ini. Apakah ini kau lagi, nak, yang suka menggumamkan angka-angka itu? Suaramu samar sekali, seperti ada yang bicara dari dalam sumur."
+
+Barnaby membeku. Saluran bantuan kesepian? Menggumamkan angka?
+
+Kebenaran, seperti bus terakhir di malam hari, datang tiba-tiba dan tanpa ampun. Beberapa hari kemudian, saat mengembalikan setumpuk buku tentang teori rajut tingkat lanjut ke perpustakaan, Barnaby berpapasan dengan seorang wanita tua yang sedang duduk di ruang baca, merajut sesuatu yang tampak seperti pelindung teh berbentuk gurita. Wanita itu mendongak.
+
+"Oh, halo, nak," katanya dengan suara serak yang sama persis seperti di telepon. "Kau terlihat familier. Apakah kau yang sering menelepon saluran bantuan Mildred? Aku selalu kesulitan mendengar apa yang kau katakan, tapi senang ada yang menelepon."
+
+Dunia Barnaby runtuh dengan keheningan yang memalukan. Dia kemudian mengetahui (setelah percakapan canggung dengan Mildred dan sedikit riset memalukan di arsip kota) bahwa buku tulis itu adalah prototipe gagal dari "AbsorboPaper 3000", sebuah proyek ambisius dari perusahaan teknologi lokal yang bangkrut, dirancang untuk menyerap tumpahan tanpa merusak dokumen. Angka-angka itu hanyalah kode diagnostik internal yang bereaksi terhadap komposisi kimia cairan. Telepon umum itu tidak pernah rusak; tombol daruratnya secara tidak sengaja terhubung langsung ke Saluran Bantuan Kesepian Mildred, yang nomor resminya sudah lama tidak aktif. Bisikan itu? Kemungkinan besar suara radio Mildred atau dengkuran kucingnya yang bernama Sir Reginald Fluffernutter III.
+
+## Epilog yang Sedikit Lembap
+
+Barnaby Crumplebottom kembali ke kehidupannya yang teratur, meskipun sedikit lebih bijaksana dan jauh lebih skeptis terhadap cairan yang bisa menampilkan angka. Buku tulis AbsorboPaper 3000 kini benar-benar berfungsi sebagai tatakan gelas yang sangat canggih dan mahal di mejanya. Kadang-kadang, pada Selasa malam yang sangat sepi, dia masih berjalan ke telepon umum tua itu, memasukkan koin, dan menelepon Mildred. Bukan untuk mencari konspirasi, tapi hanya untuk memastikan seseorang di ujung sana baik-baik saja. Meskipun dia masih curiga Mildred lebih sering mengobrol dengan suara kipas angin daripada dengannya. Tapi setidaknya, kali ini, dia tahu sambungannya mengarah ke mana. Kurang lebih.
+
+---
+**Illustration:** "A bewildered man in a librarian's cardigan staring intently at an old-fashioned payphone booth on a cracked sidewalk, holding a soggy notebook that faintly glows with nonsensical numbers. Beside him, a unimpressed cat yawns widely. The scene should have a slightly absurd, vintage feel."

@@ -1,0 +1,60 @@
+# Kisah Hidung Panjang yang Mendadak Dermawan
+
+Bekantan Budi menjalani hari-harinya dengan rutinitas yang monoton namun penuh dedikasi. Sebagai maskot resmi "Mi Instan Cap Hidung Panjang", sebuah merek mi instan lokal di Kota Aglomerasi Permai yang terkenal karena rasanya yang... unik dan kemasannya yang menampilkan gambar bekantan dengan hidung menjuntai secara anatomis kurang akurat, tugas Budi sederhana: berdiri di depan supermarket lokal, melambai-lambaikan tangan (atau lebih tepatnya, sarung tangan berbentuk tangan bekantan raksasa), dan sesekali melakukan tarian goyang pinggul yang diajarkan oleh koreografer paruh waktu yang juga bekerja sebagai penagih utang. Kehidupan Budi adalah perpaduan antara bulu kostum yang gerah, aroma mi instan rasa "kari bekantan spesial" (untungnya hanya nama, tidak ada bekantan sungguhan yang terlibat, setidaknya menurut brosur), dan tatapan kosong para pembeli.
+
+## Surat Tak Terduga dan Seekor Merpati Berkacamata
+
+Suatu Selasa pagi yang cerah dan penuh aroma knalpot angkot, ketika Budi sedang mempertimbangkan apakah goyangan pinggulnya sudah cukup meyakinkan atau masih terlihat seperti orang yang sedang menahan sakit perut, seekor merpati mendarat dengan anggun di atas kepala kostumnya. Ini bukan merpati biasa. Merpati ini mengenakan kacamata penerbang mungil yang dipoles mengkilap dan membawa sebuah amplop tebal berwarna ungu lavender yang diikatkan di kakinya dengan pita emas.
+
+Budi, atau lebih tepatnya, pria di dalam kostum Budi (identitasnya dirahasiakan demi menjaga mistik kemaskotan), dengan kikuk mencoba meraih amplop itu. Merpati tersebut hanya menatapnya dengan sorot mata yang seolah berkata, "Profesionalisme, Tuan. Jaga sikap." Setelah beberapa kali gagal, Budi berhasil mengambil amplop itu. Merpati tersebut kemudian mengangguk singkat, membetulkan posisi kacamatanya, dan terbang menjauh menuju cakrawala yang dipenuhi asap pabrik tahu.
+
+Di dalam amplop itu, terlipat rapi di antara kertas beraroma lavender dan debu misterius, terdapat surat resmi dari sebuah firma hukum antah-berantah bernama "Hakim, Jaksa & Rekan Spesialis Warisan Absurd". Surat itu, ditulis dengan gaya bahasa yang sangat formal namun diselingi beberapa emoji kedipan mata yang membingungkan, menyatakan bahwa Bekantan Budi (ya, surat itu ditujukan kepada 'Bekantan Budi, Sang Maskot Berhidung Fenomenal') adalah pewaris tunggal dari kekayaan mendiang Paman Jauhnya, Mortimer Kelambu, seorang kolektor keranjang cucian lipat otomatis yang eksentrik dan investor awal di perusahaan rintisan yang memproduksi kaus kaki yang bisa bernyanyi lagu keroncong. Jumlah warisannya? Cukup untuk membeli seluruh pabrik Mi Instan Cap Hidung Panjang, semua supermarket di kota, dan mungkin sisa cukup untuk membangun replika Menara Eiffel dari tusuk gigi bekas.
+
+Pria di dalam kostum Budi membaca surat itu tiga kali. Awalnya dia mengira ini adalah bagian dari promosi baru mi instan, mungkin kontes "Menang Warisan Fiktif Jika Beruntung". Tapi stempel lilin berbentuk capung dengan topi fedora terasa terlalu meyakinkan. Realitas baru mulai meresap, lebih aneh dari rasa mi instan kari bekantan itu sendiri. Dia, atau lebih tepatnya, maskot yang ia perankan, kini kaya raya.
+
+## Deklarasi Tarian Interpretatif dan Gorengan Kuantum
+
+Kabar kekayaan mendadak Bekantan Budi menyebar lebih cepat daripada gosip terbaru tentang hubungan rahasia antara ketua RT dan pot bunga kesayangannya. Kota Aglomerasi Permai gempar. Orang-orang berkumpul di depan supermarket, bukan untuk membeli mi instan, tetapi untuk melihat sang maskot jutawan. Pak Lurah Glondong, seorang pria berkumis tebal yang biasanya tenang menghadapi masalah seperti saluran air tersumbat atau ayam tetangga yang berkokok terlalu pagi, tampak sedikit kewalahan.
+
+Budi, masih dalam kostumnya (dia merasa lebih berwibawa sebagai bekantan kaya daripada sebagai pria biasa yang kaya), memutuskan untuk melakukan sesuatu yang mulia, sesuatu yang akan dikenang sejarah Kota Aglomerasi Permai. Dia akan mentraktir seluruh kota.
+
+Namun, bagaimana cara menyampaikannya? Berbicara melalui mulut kostum yang pengap terasa kurang dramatis. Maka, Budi memilih medium komunikasi yang lebih universal: tarian interpretatif. Diiringi musik acak dari radio angkot yang kebetulan lewat, Budi mulai menari. Gerakannya adalah perpaduan aneh antara balet klasik, tarian perut, dan gerakan meniru orang yang mencoba membuka stoples selai yang macet. Ajaibnya, kerumunan tampak mengerti. Ada anggukan kolektif, bisik-bisik persetujuan.
+
+Kemudian, Budi menunjuk dengan tangannya yang bersarung ke arah sebuah gerobak sederhana di seberang jalan. Gerobak itu milik Ibu Siti Penjual Gorengan Kuantum. Ibu Siti adalah legenda lokal. Gorengannya tidak hanya renyah dan gurih, tetapi juga menunjukkan sifat-sifat fisika kuantum yang aneh. Bakwan buatannya kadang-kadang bisa menembus piring kertas jika tidak dipegang dengan sudut yang tepat. Pisang gorengnya sesekali berkedip-kedip antara ada dan tiada. Dan tempe mendoannya, jika dimakan saat bulan purnama sambil berdiri dengan satu kaki, konon bisa memberikan visi singkat tentang pola dasi yang akan populer minggu depan.
+
+Melalui serangkaian gerakan menunjuk yang rumit dan anggukan kepala kostum yang energik, Budi mengumumkan (secara non-verbal) bahwa traktiran akbar ini akan berupa gorengan kuantum dari Ibu Siti, gratis untuk semua warga! Kerumunan bersorak. Pak Lurah Glondong menghela napas panjang, mulai membayangkan potensi keruwetan administratif dari distribusi gorengan yang tidak stabil secara dimensional.
+
+## Hari Traktiran Akbar: Fisika dan Kegembiraan Massa
+
+Hari yang ditentukan tiba. Matahari bersinar lebih terang, atau mungkin itu hanya efek plasebo kolektif. Antrean mengular di depan gerobak Ibu Siti, meliuk-liuk melewati gang-gang sempit, mengelilingi patung pendiri kota (yang secara misterius memegang sekuntum bunga mawar segar pagi itu), dan hampir mencapai batas kota. Ibu Siti, dengan senyum tenang di wajahnya yang keriput, menggoreng dengan kecepatan super. Minyak di wajannya tampak berkilauan dengan warna-warna yang tidak seharusnya ada dalam spektrum cahaya normal.
+
+Bekantan Budi berdiri di samping gerobak, mengenakan monokel kecil yang dipasang khusus di salah satu mata kostumnya. Dia mengawasi pembagian gorengan dengan sikap seorang bangsawan yang sedang membagi-bagikan roti kepada rakyat jelata, hanya saja ini bakwan yang mungkin bisa berteleportasi ke perut Anda tanpa perlu dikunyah.
+
+Warga pertama yang menerima gorengan adalah Pak Bejo, seorang pensiunan guru fisika yang selalu skeptis. Dia mengambil sebuah ote-ote (atau weci, tergantung preferensi dialek lokal) dengan hati-hati. Saat dia menggigitnya, alisnya terangkat. "Hmm," gumamnya, "koherensi kuantumnya terasa lebih kuat hari ini. Teksturnya... probabilistik."
+
+Segera, efek-efek aneh mulai bermunculan di seluruh penjuru kota. Seorang ibu rumah tangga yang memakan tahu isi tiba-tiba melayang sekitar lima sentimeter dari tanah selama beberapa detik sebelum mendarat kembali dengan lembut. Sekelompok remaja yang berbagi cireng mulai berbicara secara sinkron dengan suara yang sama persis. Seorang pria paruh baya, setelah menelan pisang goreng, mendapati kumisnya berubah warna menjadi biru elektrik selama satu jam penuh.
+
+Tidak ada yang berbahaya, hanya serangkaian keanehan ringan yang membingungkan namun menyenangkan. Jalanan dipenuhi orang-orang yang tertawa, beberapa menari polka secara spontan tanpa musik, yang lain menemukan bahwa mereka tiba-tiba fasih berbahasa Isyarat Kucing Siam. Warna-warna di sekitar tampak lebih cerah, suara klakson angkot terdengar seperti simfoni merdu, dan bahkan Mi Instan Cap Hidung Panjang yang dipajang di supermarket tampak sedikit lebih menggugah selera.
+
+Pak Lurah Glondong, setelah ragu-ragu mencoba sepotong tempe mendoan, mendapati dirinya mampu memahami keluhan seekor cicak di dinding kantornya. Cicak itu ternyata mengeluhkan kurangnya variasi serangga di langit-langit. Pak Lurah mencatat keluhan itu dengan serius di buku catatannya.
+
+Bekantan Budi memandang keramaian ini dengan kepuasan yang aneh. Inikah kekuatan kekayaan? Kemampuan untuk menyebarkan kebahagiaan dan anomali fisika ringan kepada massa? Atau mungkin gorengan Ibu Siti memang selalu seperti ini, hanya saja tidak pernah ada yang memesan dalam jumlah sebanyak ini sekaligus, menciptakan semacam efek medan kuantum kolektif? Narator cerita ini (yang mungkin atau mungkin tidak sedang menikmati bakwan sisa kemarin) cenderung percaya pada teori kedua, tapi siapa yang tahu pasti?
+
+## Pagi Setelahnya dan Peraturan Baru
+
+Keesokan paginya, Kota Aglomerasi Permai kembali normal. Atau senormal mungkin sebuah kota yang kemarin warganya mengalami levitasi singkat dan perubahan warna kumis bisa kembali. Efek gorengan kuantum telah memudar, meninggalkan kenangan aneh dan perut yang kenyang.
+
+Bekantan Budi, setelah melepas kostumnya dan menghitung sisa kekayaannya (dibantu oleh akuntan yang spesialis dalam transaksi melibatkan entitas non-korporat seperti maskot hewan), menyadari bahwa mentraktir seluruh kota dengan gorengan yang kadang-kadang menduplikasi diri secara spontan ternyata lebih mahal dari perkiraannya. Tagihan dari Ibu Siti mencakup beberapa item misterius seperti "biaya penstabilan realitas" dan "pajak kemungkinan ganda". Budi tidak lagi sekaya kemarin, meskipun masih cukup nyaman untuk tidak perlu khawatir tentang harga Mi Instan Cap Hidung Panjang lagi.
+
+Pak Lurah Glondong, setelah percakapan panjang (dan sebagian besar satu arah) dengan cicak di kantornya, merasa perlu mengambil tindakan. Keesokan harinya, sebuah peraturan daerah baru diumumkan: "Perda No. 7 Tahun Ini Tentang Pengaturan Acara Traktiran Massal yang Melibatkan Jajanan dengan Sifat Kuantum Tak Terduga yang Difasilitasi oleh Maskot Korporat yang Mendadak Kaya Raya". Peraturan itu cukup tebal dan membingungkan, tetapi intinya adalah, acara seperti kemarin memerlukan izin khusus dan penilaian risiko fisika partikel.
+
+## Epilog Hidung Panjang
+
+Bekantan Budi kembali ke tugasnya sebagai maskot. Namun, ada yang berbeda. Orang-orang tidak lagi memandangnya dengan tatapan kosong. Mereka melambai kembali, kadang-kadang dengan senyum penuh arti, seolah berbagi rahasia kosmik kecil. Beberapa anak bahkan memberinya gambar bekantan yang sedang melayang atau memegang gorengan yang bersinar.
+
+Dia masih melakukan goyang pinggulnya, mungkin sedikit lebih bersemangat sekarang. Dia tidak lagi kaya raya seperti impian semalam, tetapi dia adalah legenda lokal. Sang Bekantan Dermawan. Sang Fasilitator Fenomena Kuantum Kuliner.
+
+Kadang-kadang, setelah jam kerjanya selesai, pria di dalam kostum itu akan mampir ke gerobak Ibu Siti. Dia akan membeli satu potong gorengan, mungkin bakwan yang terasa sedikit tidak solid atau tempe yang berbau seperti kemungkinan masa depan. Dia akan memakannya perlahan, menikmati sensasi fisika aneh yang singkat, sebuah pengingat akan hari ketika seekor maskot bekantan, berbekal warisan tak terduga dan tarian interpretatif, mentraktir sebuah kota dengan keajaiban (dan minyak). Kota Aglomerasi Permai mungkin tidak akan pernah sama lagi, dan itu, entah bagaimana, terasa sangat tepat. Kehidupan, seperti gorengan Ibu Siti, memang penuh kejutan probabilistik. Dan terkadang, kejutan itu datang dalam bentuk bekantan berhidung panjang yang sangat murah hati.
+
+---
+**Illustration:** "A slightly chaotic street scene in an Indonesian-style town square. In the center, a large Proboscis Monkey mascot (Bekantan Budi) wearing a tiny monocle stands proudly next to a steaming street food cart labeled 'Gorengan Kuantum Ibu Siti'. Ibu Siti, an old lady, calmly flips snacks in a wok emitting strange colorful sparkles. Around them, townsfolk are reacting oddly to the snacks: one person floats slightly off the ground holding a fritter, another man's mustache is bright blue, a small group is spontaneously doing the polka dance. In the background, a local official (Pak Lurah Glondong) looks bewildered while taking notes as a gecko talks to him from a wall. The overall mood is cheerfully bizarre."

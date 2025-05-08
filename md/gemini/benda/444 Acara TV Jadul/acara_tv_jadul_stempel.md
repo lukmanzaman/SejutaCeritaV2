@@ -1,0 +1,46 @@
+# Pemogokan Stempel Di Kementerian Penyiaran Absurd
+
+## Departemen Karet Cap dan Nasib Program Televisi
+
+Di gedung yang tampak penting namun sebenarnya hanya kumpulan koridor berwarna krem pucat yang tak berujung, berdirilah Kementerian Evaluasi Kelayakan Siaran Nasional (KEKSIN). Di salah satu sudut paling terlupakan di lantai basement nomor tiga—yang hanya bisa diakses melalui lift barang yang sering mogok atau tangga darurat yang konon dihuni oleh koloni lumut cerdas—duduklah Eustace Crumble. Pekerjaan Eustace, jika bisa disebut demikian, adalah menyetempel. Bukan sembarang stempel, tentu saja. Ini adalah stempel-stempel KEKSIN yang legendaris, masing-masing dengan berat birokrasi yang mampu membuat pohon sequoia dewasa membungkuk hormat.
+
+Ada stempel "Layak Tayang Dengan Pengawasan Ketat", stempel "Potensial Menimbulkan Kebosanan Akut", dan stempel favorit pribadi Eustace, "Konten Ini Mungkin Mengandung Jejak Kacang". Namun, ada satu stempel yang disimpan dalam kotak beludru lusuh di laci terkunci paling bawah: stempel "Disetujui Untuk Tingkat Kekonyolan Tak Terhingga". Stempel ini belum pernah digunakan sejak insiden tahun 1978 yang melibatkan sebuah acara kuis bertema alpukat dan hilangnya misterius semua penonton studio.
+
+Eustace adalah pria yang ritme hidupnya ditentukan oleh bunyi 'klak' stempel karet di atas kertas formulir rangkap tujuh. Hari-harinya diisi dengan memastikan tinta stempel tidak terlalu basah atau terlalu kering, sebuah seni yang menurutnya setara dengan melukis Kapel Sistina, hanya saja dengan lebih banyak potensi noda tinta di jari. Hari itu, seperti hari-hari lainnya, dimulai dengan secangkir teh suam-suam kuku dan tumpukan proposal acara televisi yang mengancam akan longsor dari mejanya. Salah satunya adalah proposal untuk menghidupkan kembali "Detektif Agus dan Misteri Stoples Selai Kacang", sebuah acara detektif anak-anak dari tahun 1982 yang terkenal karena plotnya yang lebih tipis dari kertas tisu dan akting yang membuat boneka kayu terlihat ekspresif.
+
+## Insiden Biskuit dan Keputusan Fatal
+
+Masalah dimulai sekitar pukul 10:17 pagi, tepat ketika Eustace sedang berjuang melawan biskuit jahe yang teksturnya menentang hukum fisika dan menolak untuk dicelupkan ke dalam tehnya. Dalam pergulatan sengit antara keinginan untuk ngemil dan integritas struktural biskuit, lengannya tanpa sengaja menyenggol laci paling bawah. Laci itu, yang biasanya membutuhkan kombinasi doa dan tendangan halus untuk terbuka, kali ini meluncur mulus, memperlihatkan kotak beludru stempel "Disetujui Untuk Tingkat Kekonyolan Tak Terhingga".
+
+Pada saat yang hampir bersamaan, proposal "Detektif Agus" tergelincir dari tumpukan dan mendarat tepat di depan Eustace. Dalam sepersekian detik kebingungan yang dipicu oleh kadar gula rendah dan frustrasi biskuit, Eustace—yang otaknya secara otomatis beralih ke mode 'stempel apa saja yang ada di depan mata'—mengambil stempel keramat itu. Dengan bunyi 'KLAK!' yang menggema secara tidak wajar di keheningan basement, nasib "Detektif Agus" pun tersegel. Tinta ungu pekat meresap ke dalam kertas proposal, menampilkan tulisan melingkar yang agung: "Disetujui Untuk Tingkat Kekonyolan Tak Terhingga".
+
+Eustace membeku. Biskuit jahe terlupakan. Dia menatap stempel di tangannya, lalu ke proposal, lalu kembali ke stempel. Kesadaran mulai merayap seperti siput mabuk melintasi pikirannya. Ini buruk. Sangat, sangat buruk. Insting pertamanya adalah menyembunyikan bukti. Dia buru-buru mencoba menghapus tinta itu dengan penghapus karet standar KEKSIN (yang terkenal hanya mampu menyebarkan noda grafit), lalu dengan ludahnya (yang hanya membuat kertas sedikit lembap dan berbau samar seperti teh basi), dan akhirnya dengan putus asa mencoba menutupinya dengan stempel "Ditolak Karena Kurang Menarik" yang ditimpakan berkali-kali hingga kertasnya hampir robek. Usahanya sia-sia; tinta ungu itu bersinar menantang, seolah mengejek ketidakbecusannya.
+
+## Kepanikan Birokrasi dan Kembalinya Sang Detektif Cilik
+
+Proposal yang sudah terlanjur distempel itu, entah bagaimana, berhasil lolos dari tumpukan 'perlu diperiksa ulang' (yang tingginya menyaingi Gunung Bromo) dan masuk ke alur kerja normal. Beberapa hari kemudian, Memo Internal 7B-Omega mendarat di meja Reginald Pompous, Kepala Divisi Persetujuan Konten Prateriode Digital. Memo itu, ditulis dengan gaya birokrasi yang begitu padat hingga nyaris tak bisa ditembus cahaya, pada intinya menyatakan bahwa "Detektif Agus dan Misteri Stoples Selai Kacang" telah disetujui untuk produksi ulang skala penuh.
+
+Reginald, seorang pria yang tekanan darahnya berbanding lurus dengan jumlah formulir di mejanya, hampir tersedak teh paginya. "Detektif Agus? Yang itu?" pekiknya pada asistennya yang tampak sama bingungnya. "Acara yang ratingnya dikalahkan oleh siaran percobaan warna? Yang aktor utamanya diganti di tengah musim karena alergi terhadap selai kacang?"
+
+Kepanikan melanda lantai eksekutif KEKSIN. Rapat darurat diadakan. Diagram alir digambar. Kambing hitam dicari (Eustace, di basement, pura-pura sangat sibuk membersihkan koleksi penjepit kertasnya). Upaya untuk menarik kembali persetujuan gagal total. Tinta stempel "Kekonyolan Tak Terhingga" itu, ternyata, diformulasikan dengan campuran unik getah pohon langka dari Madagaskar dan sedikit plutonium sisa Perang Dingin, membuatnya permanen secara absolut pada tingkat molekuler. Mencoba menghapusnya hanya akan menghancurkan dokumen itu sendiri, yang secara hukum dilarang oleh Peraturan KEKSIN Bab 12, Ayat 4, Sub-ayat C ("Tentang Keutuhan Dokumen yang Telah Disetujui Secara Absurd").
+
+Berita kembalinya "Detektif Agus" bocor ke media. Anehnya, alih-alih disambut dengan cemoohan universal, berita itu memicu gelombang nostalgia palsu yang membingungkan. Orang-orang yang bahkan belum lahir saat acara itu tayang tiba-tiba mengklaim sebagai penggemar berat. Tagar #AgusKembali viral. Stasiun televisi mulai berebut hak siar.
+
+## Produksi yang Lebih Absurd dari Sumbernya
+
+Produksi dimulai dengan tingkat kekacauan yang hanya bisa dicapai oleh birokrasi yang mencoba menjadi kreatif. Sutradara yang disewa adalah seorang pembuat film dokumenter tentang pola migrasi jamur lendir. Penulis skenarionya adalah penyair avant-garde yang berkomunikasi hanya melalui haiku. Dan pemeran Detektif Agus yang baru adalah seorang mantan pegulat profesional bertubuh kekar bernama "Dynamite" Dodo, yang kemampuan aktingnya terbatas pada menggeram dan membanting meja.
+
+Eustace, yang diam-diam mengikuti perkembangan ini dengan kengerian yang semakin besar, mencoba menyabotase produksi. Dia mengirimkan pasokan selai kacang kedaluwarsa ke lokasi syuting (hanya menyebabkan keracunan makanan ringan pada kru pencahayaan). Dia mencoba mengganti skrip dengan manual perbaikan mesin fotokopi (yang secara mengejutkan dianggap sebagai dialog yang "mendalam dan berlapis" oleh sutradara).
+
+Puncak dari semua ini adalah episode pertama yang baru. Plotnya melibatkan Detektif Agus ("Dynamite" Dodo) yang menyelidiki hilangnya sendok teh antik milik neneknya, dengan tersangka utama adalah seekor bajing peliharaan yang bisa berbicara (diperankan oleh boneka tangan yang jelas-jelas dikendalikan oleh kru yang lengannya terlihat di layar). Dialognya sebagian besar terdiri dari geraman Dodo dan haiku yang membingungkan dari si bajing.
+
+## Kesimpulan yang Tidak Terduga dan Promosi yang Tidak Disengaja
+
+Penayangan perdana diadakan di auditorium KEKSIN yang pengap. Reginald Pompous duduk di barisan depan, wajahnya pucat pasi, siap untuk kariernya berakhir. Eustace bersembunyi di belakang pilar, memegangi stempel "Mohon Maaf Atas Ketidaknyamanan Ini" sebagai persiapan.
+
+Saat episode dimulai, sesuatu yang aneh terjadi. Cahaya proyektor berinteraksi dengan residu tinta ungu aneh dari stempel pada dokumen persetujuan asli yang entah bagaimana ikut terproyeksi tipis di sudut layar. Kombinasi visual yang buruk, akting mengerikan, plot nonsens, dan kilauan ungu halus itu menciptakan efek hipnosis massal yang tak terduga. Penonton, alih-alih merasa ngeri, justru tertawa terbahak-bahak. Bukan tawa cemooh, tapi tawa apresiasi yang tulus.
+
+Kritikus TV keesokan harinya memuji acara itu sebagai "komentar satir yang brilian tentang absurditas genre detektif" dan "mahakarya surealisme televisi". "Detektif Agus" menjadi hit besar. KEKSIN dipuji karena keberaniannya mendobrak batas. Reginald Pompous mendapat penghargaan atas "visi artistiknya yang unik". Dan Eustace Crumble? Dalam putaran nasib yang hanya mungkin terjadi di dunia birokrasi, dia dipromosikan menjadi Kepala Departemen Inovasi Stempel Tak Terduga, sebuah posisi yang diciptakan khusus untuknya. Dia masih tidak mengerti apa yang terjadi, dan diam-diam masih menyalahkan biskuit jahe sialan itu.
+
+---
+**Illustration:** "A bewildered, middle-aged office clerk in a dimly lit basement office, accidentally stamping a TV show proposal titled 'Detektif Agus' with a ridiculously large, ornate purple stamp labeled 'Approved for Ultimate Nonsense'. Crumbs from a stubborn ginger biscuit are scattered nearby. The stamped image glows faintly with absurd importance."

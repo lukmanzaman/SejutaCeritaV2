@@ -1,0 +1,42 @@
+# Fenomena Fiskal Fantasi Fulus Fiktif
+
+## Episentrum Kehebohan yang Tidak Perlu
+
+Gemplong Kidul bukanlah tempat yang akan Anda temukan di brosur pariwisata, kecuali mungkin di bagian "Tempat yang Sebaiknya Dihindari Jika Anda Alergi Debu atau Antusiasme Berlebihan yang Salah Arah". Kota kecil ini memiliki reputasi yang tenang, begitu tenang sehingga acara tahunan paling ditunggu adalah "Lomba Mengejar Bebek Tersesat", sebuah kompetisi yang lebih sering berakhir dengan para peserta yang tersesat daripada bebeknya. Namun, ketenangan ini baru-baru saja terkoyak oleh fenomena yang jauh lebih membingungkan daripada unggas yang kehilangan arah: "Tantangan Timbunan Kemakmuran Semu".
+
+Adalah Budi Prakoso, seorang pria yang kariernya berputar di sekitar aktivitas mulia menguji kekenyalan sofa bekas – sebuah profesi yang memberinya wawasan mendalam tentang busa poliuretan dan sakit pinggang kronis – yang pertama kali menyadari gelombang aneh ini. Orang-orang, dari anak ingusan hingga pensiunan yang seharusnya sibuk merajut atau mengeluh tentang pemerintah, tiba-tiba terobsesi mengumpulkan uang mainan. Bukan uang mainan biasa bergambar pahlawan super generik atau mobil sport impian, oh tidak. Uang mainan ini menampilkan ilustrasi absurd seperti Naga Basuki sedang bersepeda jengki, Nyi Roro Kidul menikmati es cendol, atau Genderuwo mencoba bermain ukulele. Semakin absurd gambarnya, semakin tinggi nilainya di bursa gelap imajiner yang mendadak muncul di lorong-lorong belakang Gemplong Kidul.
+
+Tantangan ini, yang konon menjanjikan "Hadiah Kejutan Spektakuler Tak Terhingga" (sebuah deskripsi yang sangat ambigu bahkan untuk standar Gemplong Kidul), menyebar lebih cepat daripada gosip tentang Pak Lurah yang diduga menggunakan dana desa untuk membeli koleksi perangko langka bergambar capung kawin. Media sosial lokal dipenuhi foto tumpukan uang mainan, masing-masing dengan tagar #GemplongKayaRayaSemu dan #DuitGaibTapiNyata.
+
+## Perburuan Harta Karun Kertas
+
+Budi, yang pada dasarnya memiliki tingkat ketahanan terhadap tren viral serendah sofa yang baru saja ia uji (yang ambles secara permanen setelah diduduki seekor kucing obesitas), tentu saja ikut terbawa arus. Logika sederhana – bahwa mengumpulkan kertas bergambar makhluk mitologi melakukan aktivitas duniawi tidak akan secara ajaib meningkatkan saldo rekening banknya – sama sekali tidak terlintas di benaknya. Yang penting adalah partisipasi, dan mungkin, hanya mungkin, kesempatan memenangkan hadiah spektakuler yang bisa jadi berupa voucher diskon 10% untuk pembelian bebek tersesat berikutnya.
+
+Perburuan pun dimulai. Budi menjelajahi sudut-sudut tergelap Gemplong Kidul, tempat-tempat yang biasanya hanya dihuni oleh nyamuk demam berdarah dan harapan yang kandas. Ia menemukan beberapa lembar uang mainan bergambar Tuyul bermain catur di dalam kaleng kerupuk warung Bu Parmi (yang segera menuduhnya mencoba mencuri resep rahasia sambal terasinya), dan segepok uang bergambar Kuntilanak sedang aerobik di bawah pot anggrek tetangganya yang galak.
+
+Persaingan memanas. Orang-orang mulai melakukan barter aneh. Ada kabar tentang seorang pria yang menukar sepeda motornya (yang sebenarnya lebih mirip tumpukan besi tua beroda dua) dengan setumpuk uang mainan bergambar Leak sedang manikur. Pasar gelap uang mainan palsu – sebuah konsep yang absurditasnya berlapis-lapis – menjamur, menjual imitasi berkualitas buruk yang anehnya dihargai lebih tinggi karena kelangkaannya dalam ketidakaslian.
+
+Pak Lurah, dalam upayanya untuk terlihat relevan dan berkuasa, mengeluarkan Surat Edaran Nomor 42/GK/III/TAHUN_ENTAH_KAPAN tentang "Pengaturan Kepemilikan Alat Tukar Non-Riil Bergambar Entitas Folklor dalam Batas Kewajaran Rumah Tangga". Intinya, tidak ada yang paham maksudnya, tapi semua orang mengangguk setuju karena takut dituduh tidak mendukung program pemerintah desa.
+
+## Mesin Fotokopi Pencipta Euforia
+
+Titik balik terjadi pada suatu sore yang gerah, ketika Budi, dalam keputusasaannya mencari lembaran bergambar Buto Ijo sedang yoga, menyelinap ke kantor kelurahan yang lengang. Bangunan itu sendiri merupakan monumen arsitektural bagi birokrasi yang membosankan, tampak seperti seseorang mencoba membangun piramida menggunakan tumpukan formulir pajak yang ditolak. Di sudut ruangan, berderit sebuah mesin fotokopi tua, model pra-internet yang sepertinya ditenagai oleh batu bara dan keluhan warga.
+
+Secara iseng, atau mungkin karena dehidrasi mulai mempengaruhi fungsi kognitifnya, Budi memasukkan selembar kertas bekas bungkus nasi pecel yang ia temukan di tempat sampah ke dalam mesin itu dan menekan tombol acak bertuliskan "Mode Renyah Maksimal". Alih-alih menghasilkan salinan daftar inventaris kursi rusak, mesin itu bergetar hebat dan mengeluarkan selembar uang mainan baru: gambar Pocong sedang bermain skateboard listrik.
+
+Saat itulah Budi menyadari sesuatu yang lebih aneh. Mesin fotokopi itu tidak hanya mencetak uang mainan. Setiap kali selembar kertas absurd itu keluar, Budi merasa sedikit... lebih ringan. Rasa jenuh yang biasanya menggelayutinya setelah seharian menguji sofa terasa berkurang. Ternyata, mesin fotokopi terkutuk itu, melalui proses alkimia birokratis yang tak terduga, menyerap "entropi kebosanan" dari sekitarnya setiap kali mencetak uang mainan. Semakin banyak uang mainan beredar, semakin sedikit rasa bosan yang tersisa di Gemplong Kidul, menjelaskan mengapa seluruh kota mendadak begitu bersemangat mengejar kertas tak berharga.
+
+Tantangan viral ini? Ternyata dimulai tanpa sengaja oleh Pak Slamet, petugas kebersihan kelurahan yang legendaris karena ketidaksengajaannya (dialah yang bertanggung jawab atas insiden bebek tersesat tahun lalu). Pak Slamet hanya mencoba menyalin formulir permohonan cuti, tapi salah menekan tombol "Mode Renyah Maksimal" dan tanpa sadar memicu euforia massal berbasis kertas ini.
+
+## Antiklimaks Agung di Alun-Alun
+
+Malam puncak tantangan, "Malam Penghitungan Agung Kemakmuran Semu", digelar di alun-alun kota. Suasananya meriah, diterangi lampu neon warna-warni dan antusiasme warga yang membawa karung-karung berisi harta fiktif mereka. Pak Lurah sudah menyiapkan pidato panjang tentang pentingnya partisipasi dan ilusi kemakmuran.
+
+Namun, di kantor kelurahan, tragedi kecil sedang terjadi. Seseorang (kemungkinan besar anak Pak Lurah yang iseng) telah menaruh batu bata di atas tombol "Mode Renyah Maksimal" mesin fotokopi tua itu. Mesin yang dipaksa bekerja lembur tanpa henti itu akhirnya menyerah. Dengan suara ledakan teredam yang mirip keluhan panjang seorang birokrat, mesin itu meledak, menyemburkan awan partikel toner dan, yang lebih penting, "konsentrat rasa bosan murni" yang telah ia kumpulkan selama berminggu-minggu.
+
+Awan tak terlihat itu menyelimuti alun-alun. Dalam sekejap, euforia menguap. Warga yang tadinya bersorak-sorai mendadak merasa sangat, sangat bosan. Tatapan mereka menjadi kosong. Tumpukan uang mainan yang tadinya begitu berharga kini tampak seperti sampah berwarna-warni. Tanpa sepatah kata pun, satu per satu warga mulai meninggalkan alun-alun, pulang ke rumah untuk melakukan aktivitas paling membosankan yang bisa mereka pikirkan, seperti menatap dinding atau menghitung helai rambut di karpet.
+
+Gemplong Kidul kembali tenang. Uang mainan bergambar absurd itu terlupakan, ditinggalkan di alun-alun, sebagian diambil angin, sebagian mungkin berakhir sebagai bahan bakar darurat untuk warung Bu Parmi. Budi kembali ke dunianya, dunia sofa bekas dan kekenyalan yang terukur. Ia merenung, mungkin selama tiga puluh detik, tentang sifat fana dari tren viral dan absurditas eksistensi, sebelum perhatiannya teralih oleh noda kopi mencurigakan di sofa model terbaru yang harus ia uji. Mungkin, pikirnya sejenak, kebosanan adalah kemewahan yang tak ternilai. Lalu ia lupa.
+
+---
+**Illustration:** "A chaotic town square scene at night, filled with people suddenly looking extremely bored, abandoning huge sacks overflowing with brightly colored toy money featuring mythical creatures riding bicycles or doing yoga. In the background, an old, smoking photocopier machine has exploded inside a small, drab municipal building, showering confetti-like paper scraps. The overall mood is comically anticlimactic and absurdly mundane."

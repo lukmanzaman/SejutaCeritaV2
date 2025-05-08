@@ -1,0 +1,46 @@
+# Manual Menyeberang Untuk Spesies Langka
+
+## Sebuah Selasa Pagi yang Agak Berbulu
+
+Selasa pagi di kota metropolis ini biasanya dimulai dengan simfoni klakson yang merdu, aroma knalpot yang membangkitkan selera (bagi sebagian orang, mungkin), dan perasaan kolektif bahwa Senin kemarin belum benar-benar berakhir. Namun, Selasa pagi yang satu ini memiliki nuansa tambahan. Sesuatu yang besar, putih, dan tampak agak kedinginan meskipun suhu udara sedang memanggang aspal. Sesuatu yang, menurut deskripsi Pak Joko, petugas lalu lintas veteran yang kini berdiri terpaku di posnya, mirip "karpet ruang tamu nenek saya yang memutuskan untuk kabur dan bergabung dengan sirkus."
+
+Pak Joko, seorang pria yang tingkat antusiasmenya terhadap pekerjaan berbanding terbalik dengan jumlah tahun pengabdiannya, awalnya mengira itu hanyalah taktik pemasaran gerilya terbaru. Mungkin peluncuran yogurt rasa baru, atau kampanye kesadaran tentang pentingnya menyikat gigi bagi hewan peliharaan eksotis. Ia sudah melihat semuanya: orang berkostum pisang raksasa membagikan brosur asuransi, parade penguin mekanis untuk mempromosikan pendingin udara, bahkan pernah sekali ada kontes menatap antara seorang mime dan patung perunggu Jenderal Sudirman (yang dimenangkan patung, tentu saja). Jadi, makhluk setinggi pintu garasi berbulu putih lebat yang berdiri dengan sopan di tepi trotoar, menatap tiang lampu penyeberangan dengan intensitas seorang filsuf yang merenungkan makna keberadaan tombol hijau, hanyalah "gangguan visual minor" dalam jurnal hariannya.
+
+Masalahnya, gangguan visual minor ini mulai menyebabkan gangguan lalu lintas mayor. Bukan karena makhluk itu mengamuk atau meraung – sejauh ini, satu-satunya suara yang dihasilkannya adalah semacam gumaman rendah yang terdengar seperti AC rusak sedang mencoba menyanyikan lagu keroncong. Masalahnya adalah makhluk itu *ingin menyeberang*. Dan di kota ini, menyeberang jalan bukanlah perkara sepele seperti meletakkan satu kaki di depan kaki lainnya. Oh, tidak. Itu adalah sebuah *prosedur*.
+
+## Protokol Persilangan Peradaban
+
+Sistem penyeberangan jalan di kota ini adalah mahakarya birokrasi yang membingungkan, hasil dari rapat komite antardepartemen selama tujuh belas bulan yang melibatkan Departemen Perhubungan, Departemen Kebudayaan (yang bersikeras lampu penyeberangan harus memiliki elemen batik), dan entah kenapa, Departemen Kelautan dan Perikanan (yang usulannya tentang jeda penyeberangan untuk lumba-lumba ditolak mentah-mentah). Hasil akhirnya adalah tiang penyeberangan dengan satu tombol besar berwarna kuning telur (warna kompromi antara hijau dan merah) yang harus ditekan dengan cara tertentu, diikuti serangkaian langkah yang tercantum dalam plakat logam kecil di bawahnya, ditulis dalam font ukuran 6 yang membutuhkan mikroskop untuk dibaca.
+
+Makhluk berbulu itu, yang kita sebut saja Budi demi kemudahan (dan karena Pak Joko bersumpah mendengar seseorang di kerumunan berteriak, "Hei, Budi! Mau nyebrang juga? Antri dong!"), tampak kesulitan dengan langkah pertama: menekan tombol. Jari-jarinya, yang lebih mirip sarung tinju berbulu daripada alat penekan presisi, terlalu besar untuk tombol tersebut. Setiap kali mencoba, ia hanya berhasil mengelus tiang dengan lembut, menghasilkan suara gesekan statis yang membuat bulu kuduk Pak Joko berdiri (sesuatu yang ironis, mengingat situasi).
+
+Pak Joko menghela napas panjang, jenis helaan napas yang hanya bisa diproduksi oleh seseorang yang telah menyaksikan puncak kebodohan manusia setiap hari selama dua dekade. Ia meraih mikrofon pengeras suara di posnya. "Perhatian kepada entitas berbulu non-standar di persimpangan Jalan Protokol dan Gang Buntu," suaranya menggema, datar dan tanpa emosi. "Harap perhatikan prosedur penyeberangan sesuai Peraturan Daerah Nomor 42-B Ayat 7 Sub-bagian C."
+
+Budi menoleh ke arah suara, kepalanya yang besar miring sedikit, ekspresinya (sejauh yang bisa ditafsirkan dari balik tirai bulu) adalah campuran antara kebingungan sopan dan keinginan mendesak untuk berada di tempat lain. Mungkin di toko es serut "Pelangi Dingin" di seberang jalan, yang baru saja memasang spanduk besar bertuliskan "RASA BARU: BLUEBERRY ALASKA!"
+
+## Manual yang Lebih Tebal dari Kesabaran Pengemudi
+
+Sementara Budi bergulat dengan eksistensi tombol kuning, lalu lintas semakin menjadi-jadi. Klakson kini bukan lagi simfoni, melainkan perang terbuka antar oktaf. Seorang wanita di sedan merah muda berteriak tentang rapat penting mengenai palet warna baru untuk sprei rumah sakit. Seorang pria di truk pickup yang mengangkut sesuatu yang tampak seperti tumpukan besar marshmallow berteriak tentang haknya sebagai pembayar pajak untuk jalan yang bebas dari hambatan berbulu. Debat sengit pecah antara dua pengemudi ojek online mengenai interpretasi yang benar dari lampu kuning yang berkedip – apakah itu berarti "percepat" atau "bersiap untuk menyesal"?
+
+Pak Joko mengabaikan kekacauan itu. Ia sedang sibuk mencari manual yang relevan. Di bawah mejanya ada tumpukan buku panduan setebal batu bata, mencakup segala kemungkinan insiden lalu lintas, mulai dari "Prosedur Evakuasi Saat Invasi Belalang Raksasa" hingga "Panduan Mengatasi Pengemudi yang Mencoba Membayar Tilang dengan Ayam Hidup". Akhirnya, ia menemukannya: "Manual Operasional Standar Penanganan Penyeberang Jalan Kategori Spesies Langka dan/atau Mitologis (Revisi 2023)". Buku itu memiliki sampul berwarna lavender pucat dan tebalnya menyaingi novel perang dan damai.
+
+"Ah, ini dia," gumam Pak Joko pada dirinya sendiri, membalik halaman-halaman yang tipis. "Bab 3: Entitas Berbulu Non-Primata Berukuran Lebih dari Dua Meter. Lampiran A: Sub-spesies Himalaya..." Ia menyesuaikan kacamatanya. "Instruksi: Pertama, pastikan entitas tidak menunjukkan niat agresif. Kedua, tawarkan secangkir teh hangat – preferensi rasa belum terdata, disarankan chamomile. Ketiga, jika tombol standar tidak dapat dioperasikan karena ukuran apendiks, gunakan Tombol Darurat Alternatif (TDA)."
+
+Pak Joko mengerutkan kening. Tombol Darurat Alternatif? Ia melirik ke tiang penyeberangan. Di bagian bawah, hampir tersembunyi oleh lumut dan stiker iklan sedot WC, ada sebuah tuas kecil berwarna karat. Ia belum pernah menyentuhnya seumur hidupnya. Konon, tuas itu dipasang setelah insiden tahun 1978 yang melibatkan seekor gajah sirkus yang tersesat dan mencoba menggunakan telepon umum.
+
+## Solusi Tak Terduga dan Aroma Blueberry
+
+"Entitas Berbulu!" Pak Joko kembali ke mikrofon. "Gunakan tuas di bagian bawah tiang! Tarik ke bawah tiga kali sambil memikirkan hal-hal yang menenangkan, seperti padang salju atau diskon pajak!"
+
+Budi tampak memproses informasi itu. Ia menunduk, melihat tuas kecil itu. Dengan hati-hati, menggunakan satu cakarnya yang besar, ia menarik tuas itu. Sekali. Dua kali. Tiga kali. Tidak terjadi apa-apa. Lampu penyeberangan tetap merah menyala dengan gambar orang berdiri yang keras kepala.
+
+Namun, sesuatu yang lain terjadi. Tarikan ketiga pada tuas itu rupanya mengaktifkan mekanisme sekunder yang tidak tercatat dalam manual Pak Joko. Sebuah panel kecil di trotoar di depan Budi terbuka, dan dari dalamnya muncul... sebuah tanjakan kecil otomatis, mirip yang biasa digunakan untuk kursi roda, tapi kali ini dilapisi bahan anti-selip berwarna biru es. Tanjakan itu terbentang melintasi zebra cross, langsung menuju pintu toko es serut "Pelangi Dingin".
+
+Semua orang terdiam. Klakson berhenti. Bahkan wanita di sedan merah muda itu berhenti mengomel tentang warna sprei. Budi menatap tanjakan itu, lalu ke toko es serut, lalu kembali ke tanjakan. Ekspresinya kini jelas: sebuah pencerahan. Ia mengangguk sopan ke arah Pak Joko (atau mungkin ke arah tanjakan itu, sulit dikatakan), lalu dengan langkah hati-hati namun mantap, ia berjalan menaiki tanjakan biru es itu, melintasi jalan, dan menghilang ke dalam toko es serut. Beberapa detik kemudian, terdengar suara seruputan keras dari dalam toko.
+
+Pak Joko menatap tanjakan yang kini perlahan-lahan kembali masuk ke dalam trotoar. Ia melihat manual di tangannya, lalu ke arah lalu lintas yang mulai bergerak lagi, seolah tidak ada makhluk mitologis setinggi dua setengah meter yang baru saja menyeberang jalan menggunakan fasilitas penyeberangan khusus yang tidak diketahui siapa pun.
+
+"Baiklah," gumam Pak Joko, mencatat sesuatu di formulir laporannya di bawah kolom "Insiden Tidak Biasa". "Selasa. Agak berbulu. Kasus ditutup. Perlu memesan chamomile." Ia bertanya-tanya apakah Peraturan Daerah Nomor 42-B juga mencakup prosedur untuk makhluk mitologis yang kecanduan es serut blueberry. Mungkin ada di Lampiran D.
+
+---
+**Illustration:** "A slightly bewildered, fluffy white Yeti politely attempting to press a too-small yellow crosswalk button on a pole in a busy, slightly grimy city intersection. A bored-looking traffic warden in uniform stands nearby, engrossed in reading an absurdly thick manual labeled 'Mythical Pedestrian Protocols'. Cars are stuck in traffic, drivers looking annoyed or indifferent. Across the street, a brightly colored ice cream shop advertises 'NEW FLAVOR: ALASKAN BLUEBERRY!' Cartoonish, slightly surreal style."

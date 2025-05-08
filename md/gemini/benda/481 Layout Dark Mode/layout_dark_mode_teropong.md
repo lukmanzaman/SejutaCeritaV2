@@ -1,0 +1,86 @@
+# Misteri Optik Redup di Atas Roti Panggang
+
+Pak Jumadi, seorang pensiunan ahli reparasi jam dinding yang kini mendedikasikan hidupnya untuk kenyamanan visual, menatap roti panggangnya dengan kerutan di dahi. Bukan karena gosong, oh tidak. Roti itu terpanggang dengan gradasi warna cokelat keemasan yang sempurna secara estetika. Masalahnya, roti itu terasa… adem. Seperti baru keluar dari lemari es yang termostatnya disetel ke 'agak dingin, tapi tidak beku'. Padahal, baru beberapa detik lalu roti itu melompat riang dari pemanggangnya yang berasap tipis. Di samping piringnya, tergeletak sebuah benda aneh: teropong kuningan yang lensanya tampak gelap secara permanen, seolah baru saja dicelupkan ke dalam tinta cumi kualitas premium. Inilah prototipe terbaru Pak Jumadi: Teropong Mode Gelap Universal.
+
+Tujuannya mulia: menciptakan sebuah alat yang bisa mereduksi silau menyakitkan dari dunia modern. Lampu neon yang terlalu bersemangat, layar ponsel yang membakar retina, bahkan kilau matahari di gagang pintu tetangga yang menyebalkan. Dengan Teropong Mode Gelap Universal, Pak Jumadi berharap bisa mengaplikasikan filter 'mode gelap' yang menenangkan ke objek apa saja yang dilihatnya. Eksperimen pagi ini, yang diarahkan ke pemanggang roti, tampaknya berhasil. Terlalu berhasil, malah. Efeknya tidak hanya visual, tapi juga termal. Dan mungkin… rasa? Kopi paginya kini terasa seperti air hangat bekas cucian piring dengan sedikit aroma kopi. Nyaman di mata, memang. Tapi agak aneh di lidah. Komet, musang peliharaannya yang memiliki obsesi aneh terhadap baterai AAA, tiba-tiba melesat dari bawah meja, menyambar sebiji baterai bekas dari kotak peralatan Pak Jumadi, lalu menghilang di balik tirai. Pak Jumadi hanya menghela napas. Setidaknya musang itu tidak terpengaruh mode gelap.
+
+## ## Efek Samping yang Menyenangkan (Menurut Pak Jumadi)
+
+Hari-hari berikutnya di kediaman Pak Jumadi berjalan dalam suasana redup yang nyaman. Cahaya matahari yang masuk lewat jendela tampak lebih lembut, seolah disaring melalui lapisan tipis awan cirrostratus permanen. Debu-debu yang beterbangan di udara terlihat lebih sinematik, tidak lagi mengganggu. Bahkan warna cat dinding rumahnya yang awalnya 'kuning ceria menyengat' kini berubah menjadi 'kuning oker kalem menenangkan'. Pak Jumadi sangat puas. Ia menghabiskan waktunya memandang berbagai objek melalui teropongnya: vas bunga (bunganya jadi tampak lebih puitis meski sedikit layu), tumpukan surat kabar (judul-judul berita sensasional jadi tidak terlalu mengagetkan), bahkan bayangannya sendiri di cermin (keriputnya tampak lebih artistik).
+
+Namun, efek Teropong Mode Gelap Universal tidak terbatas di dalam rumah Pak Jumadi. Medan peredupan subtil mulai merembet ke lingkungan sekitar. Mula-mula hanya hal kecil. Bunga mawar di taman depan rumah Bu Retno, tetangga sebelah yang merupakan pengusaha lampu neon dan penggemar warna-warna mencolok, mulai terlihat sedikit lebih muram. Warna merah menyalanya berubah menjadi merah marun yang agak melankolis. Kucing belang tiga milik Pak RT yang biasanya mengeong dengan nada mayor kini terdengar lebih sering mengeong dalam kunci minor yang menyayat hati.
+
+"Jumadi!" Suara Bu Retno menggelegar suatu sore, memecah keheningan redup yang menyelimuti teras Pak Jumadi. "Kau lihat mawar saya? Kenapa warnanya jadi seperti habis ikut upacara bendera di tengah gerimis?"
+
+Pak Jumadi, yang sedang mengagumi bagaimana mode gelap membuat awan terlihat lebih bertekstur, menurunkan teropongnya perlahan. "Oh, itu? Bukankah lebih nyaman dipandang, Bu Retno? Tidak terlalu… agresif warnanya."
+
+Bu Retno melotot. Matanya yang biasanya berbinar seperti lampu disko kini tampak sedikit meredup, yang membuatnya semakin kesal. "Nyaman? Jumadi, saya ini jualan lampu neon! Bisnis saya bergantung pada cahaya yang 'agresif', yang 'menyengat mata'! Kemarin ada klien pesan lampu bentuk flamingo pink, setelah saya pasang, warnanya jadi seperti udang rebus yang kurang matang! Ini pasti gara-gara alat anehmu itu!"
+
+Pak Jumadi mengelus dagunya. "Hmm, menarik. Jadi efeknya bisa mempengaruhi persepsi warna lampu neon juga ya? Perlu dicatat ini." Ia mengeluarkan buku catatan kecil dan pensil 2B yang sudah diraut dengan presisi tinggi.
+
+"Dicatat?!" Bu Retno tampak seperti siap meledakkan lampu sorot berkekuatan satu juta watt ke arah Pak Jumadi. "Ini bencana, Jumadi! Bukan bahan penelitian!"
+
+"Tenang, Bu Retno," kata Pak Jumadi dengan nada datar yang menenangkan (atau mungkin itu hanya efek mode gelap yang mulai mempengaruhi pita suaranya). "Ini hanya penyesuaian kecil. Anggap saja ini *upgrade* estetika gratis untuk lingkungan kita. Lebih… *chic*."
+
+Bu Retno hanya bisa menggeram sebelum berbalik badan dan masuk ke rumahnya. Terdengar suara samar orang menyalakan semua lampu di rumah secara bersamaan, menghasilkan cahaya putih kebiruan yang samar-samar menembus medan peredupan Pak Jumadi. Perang dingin (atau lebih tepatnya, perang redup) telah dimulai di Kota Kelabu Asap.
+
+## ## Eskalasi Redup dan Perang Neon
+
+Kota Kelabu Asap, sebuah kota yang namanya saja sudah menyiratkan preferensi terhadap palet warna monokromatik, sebenarnya memiliki sejarah panjang dengan keanehan visual. Pernah ada wabah di mana semua penduduk tiba-tiba hanya bisa melihat warna sepia selama seminggu penuh (disebabkan oleh konsumsi massal keripik ubi ungu yang difermentasi dengan cara yang salah). Ada juga peraturan daerah yang sempat mewajibkan semua bangunan dicat dengan warna 'abu-abu menenangkan' nomor 34B dari katalog cat lokal, sebelum akhirnya dicabut karena menyebabkan krisis identitas massal pada burung merpati. Jadi, medan peredupan subtil yang dipancarkan teropong Pak Jumadi awalnya tidak terlalu menimbulkan kepanikan.
+
+Namun, efeknya terus meluas dan menguat. Lampu jalanan yang biasanya berwarna kuning hangat kini memancarkan cahaya abu-abu lembut, membuat suasana malam terasa seperti adegan film *noir* yang kekurangan dana. Suara klakson mobil menjadi lebih sopan, nyaris seperti bisikan. Penjual es krim keliling melaporkan bahwa es krim rasa stroberi miliknya kini terlihat lebih mirip rasa leci, menyebabkan kebingungan pada pelanggan anak-anak. Bahkan anjing-anjing kampung yang biasanya galak kini hanya menggonggong dengan nada bertanya, seolah tidak yakin apakah mereka benar-benar ingin mengusir orang atau hanya sekadar menyapa.
+
+Pak Jumadi, di tengah semua ini, sibuk menyempurnakan teropongnya. Ia mencoba berbagai lensa tambahan: kaca film mobil bekas, lapisan tipis mika dari bungkus rokok, bahkan irisan sangat tipis dari batu akik bacan doko (eksperimen ini gagal total, hanya membuat objek terlihat seperti puding lumut). Ia bergumam pada dirinya sendiri tentang 'kalibrasi kontras optimal' dan 'pengurangan saturasi tanpa mengorbankan definisi'. Ia sama sekali tidak menyadari (atau mungkin tidak peduli) bahwa 'kenyamanan visual'-nya mulai menyebabkan ketidaknyamanan eksistensial skala kecil di seluruh kota.
+
+Sementara itu, Bu Retno tidak tinggal diam. Ia mendeklarasikan perang terbuka terhadap 'invasi kegelapan subtil'. Rumahnya kini dihiasi dengan lampu neon beraneka bentuk dan warna yang menyala 24 jam sehari. Ada flamingo pink (yang kini terlihat lebih seperti salmon pucat), kaktus hijau (yang tampak seperti mentimun layu), dan tulisan 'TERANG ITU INDAH!' dalam font Comic Sans berwarna pelangi (yang ironisnya terlihat cukup artistik dalam balutan mode gelap). Ia juga memasang beberapa lampu sorot berkekuatan tinggi di atap rumahnya, diarahkan langsung ke jendela kamar Pak Jumadi.
+
+"Lihat ini, Jumadi!" teriaknya suatu malam, sambil menyalakan proyektor yang menampilkan gambar matahari terbit super cerah di dinding rumah Pak Jumadi. "Rasakan kekuatan foton! Lawan kegelapanmu!"
+
+Pak Jumadi, yang sedang mencoba mengaplikasikan mode gelap pada semangkuk mi instan (hasilnya: mi tampak lebih minimalis, kuahnya bening seperti air mineral), hanya melirik ke luar jendela. "Hmm, proyeksi yang menarik, Bu Retno. Tapi resolusinya agak pecah. Dan pemilihan warnanya kurang harmonis."
+
+Konflik antara Pak Jumadi dan Bu Retno menjadi tontonan gratis bagi warga Kota Kelabu Asap lainnya. Beberapa warga mulai memihak. Tim Pro-Gelap menghargai suasana tenang dan kurangnya silau, mengklaim tidur mereka lebih nyenyak dan sakit kepala berkurang. Mereka mulai memakai kacamata hitam di dalam ruangan sebagai bentuk solidaritas. Tim Pro-Terang, yang dipimpin oleh Bu Retno dan didukung oleh para pedagang kembang api serta dokter mata (yang bisnisnya menurun drastis), mengeluh tentang kurangnya semangat hidup dan sulitnya membedakan warna kaus kaki di pagi hari. Mereka membalas dengan memasang lampu kelap-kelip di mana-mana.
+
+Di tengah kekacauan ini, Komet si musang tampak semakin sibuk. Ia kini tidak hanya mengumpulkan baterai AAA, tapi juga mulai menunjukkan ketertarikan pada kabel-kabel kecil dan komponen elektronik lainnya. Sarang rahasianya di bawah lantai papan rumah Pak Jumadi pasti sudah menyerupai gudang toko elektronik mini. Pak Jumadi, terlalu fokus pada teropongnya, hanya menganggapnya sebagai perilaku musang biasa yang sedikit eksentrik. Ia tidak tahu bahwa hamster berbulu itu sedang mengumpulkan kunci untuk mengatasi (atau memperburuk) krisis yang sedang terjadi.
+
+## ## Krisis Kontras Rendah dan Wahyu Baterai
+
+Situasi mencapai puncaknya pada hari Selasa Kliwon, hari yang biasanya diisi dengan ritual 'kedip serentak' pukul 3 sore oleh seluruh warga Kota Kelabu Asap (sebuah tradisi kuno yang konon bisa menangkal kesialan, atau setidaknya membuat mata tidak kering). Namun, kali ini, ritual itu terasa berbeda. Kedipan serentak terasa lebih lambat, lebih… lesu. Seolah-olah kelopak mata kolektif kota itu terlalu nyaman dalam posisi tertutup.
+
+Teropong Mode Gelap Universal milik Pak Jumadi, yang terus menerus ia gunakan dan modifikasi, tampaknya mencapai titik kritis. Medan peredupannya tidak lagi subtil. Warna-warna di seluruh kota mulai memudar drastis, mendekati skala abu-abu total. Suara-suara menjadi teredam, seolah semua orang berbicara dari balik selimut tebal. Yang paling mengkhawatirkan, emosi warga tampak ikut meredup. Kemarahan Bu Retno kehilangan sengatannya, berubah menjadi kejengkelan ringan. Kegembiraan anak-anak yang bermain di taman terdengar datar. Bahkan rasa kopi di warung Pak Slamet yang legendaris kini hanya terasa seperti… air hangat berwarna cokelat. Kota Kelabu Asap terancam tenggelam dalam lautan apatis visual dan emosional.
+
+"Jumadi! Ini sudah keterlaluan!" Bu Retno, meski suaranya terdengar kurang bersemangat, masih berusaha memprotes. Lampu-lampu neon di rumahnya kini hanya memancarkan cahaya pucat pasi. "Kita harus melakukan sesuatu! Kota ini terasa seperti… seperti menunggu giliran di kantor kelurahan!"
+
+Pak Jumadi akhirnya menyadari ada yang tidak beres. Bukan karena keluhan Bu Retno, tapi karena roti panggangnya pagi itu tidak hanya adem, tapi benar-benar dingin dan teksturnya seperti karton. Bahkan teropong kesayangannya mulai terasa aneh di tangannya, memancarkan getaran halus yang tidak menyenangkan. Ia memeriksa bagian dalamnya, tempat ia memasang sumber daya utamanya: sebuah baterai AAA merek 'Energi Kecoak Terbang' yang ia temukan di laci meja kerjanya. Baterai itu tampak kepanasan dan sedikit menggembung.
+
+"Astaga," gumam Pak Jumadi. "Sepertinya ada ketidakstabilan resonansi frekuensi pada matriks peredupan kuantumnya." Ia mencoba mengganti baterai dengan merek lain, tetapi teropong itu tidak bereaksi. Hanya baterai 'Energi Kecoak Terbang' yang bisa membuatnya berfungsi, dan tampaknya baterai spesifik itulah yang menyebabkan efek samping yang tidak terkendali ini. "Di mana aku bisa mendapatkan baterai jenis ini lagi? Seingatku ini produk edisi terbatas dari pameran teknologi gagal tahun 1998."
+
+Tiba-tiba, ia teringat sesuatu. Komet. Musang itu. Obsesinya pada baterai AAA. Bukan sembarang baterai, tapi ia sering melihat Komet membawa baterai dengan logo kecoak bersayap yang samar-samar terlihat. Pak Jumadi bergegas menuju sudut ruangan tempat Komet biasanya menghilang di balik tirai. Dengan sedikit paksaan, ia menyingkap tirai dan menemukan sebuah lubang kecil di papan lantai.
+
+Menggunakan senter (yang cahayanya juga tampak redup), ia mengintip ke bawah. Matanya terbelalak. Di bawah sana, terhampar sebuah bunker mini yang dibangun Komet dengan rapi menggunakan potongan kardus dan selotip. Dan di dalamnya, bertumpuk-tumpuk, ratusan, mungkin ribuan baterai AAA merek 'Energi Kecoak Terbang'. Bersinar redup dalam gelap.
+
+"Komet!" seru Pak Jumadi. "Kau… kau kolektor baterai langka!"
+
+Komet, yang sedang asyik mengelap salah satu baterai dengan kain lap kecil, hanya menoleh sejenak, mencicit pelan seolah berkata, "Tentu saja. Apa lagi gunanya musang peliharaan kalau bukan untuk mengantisipasi krisis suplai daya mikro di masa depan?"
+
+Pak Jumadi tahu apa yang harus dilakukan. Ia membutuhkan baterai-baterai itu. Bukan untuk mematikan teropongnya – ide itu terlalu drastis baginya – tapi untuk menstabilkannya. Mungkin dengan rangkaian paralel baterai langka ini, ia bisa mengendalikan tingkat peredupan, menciptakan keseimbangan antara kenyamanan visual dan kewarasan kota.
+
+## ## Kompromi Abu-abu dan Masa Depan Cerah (Sedikit)
+
+Mendapatkan baterai dari Komet ternyata lebih sulit dari yang dibayangkan. Musang itu, meski kecil, memiliki jiwa kapitalis tulen. Ia tidak mau menyerahkan koleksi berharganya begitu saja. Negosiasi pun terjadi. Pak Jumadi menawarkan makanan musang premium, mainan baru, bahkan janji akan membuatkan tempat tidur gantung mini dari sutra. Komet menolak semuanya. Akhirnya, setelah tawar-menawar alot yang melibatkan gestur cicitan dan kibasan ekor, Komet setuju untuk meminjamkan sepuluh baterai 'Energi Kecoak Terbang' dengan imbalan hak eksklusif atas semua kabel pengisi daya USB-C yang ada di rumah Pak Jumadi. Sebuah harga yang mahal, tapi Pak Jumadi tidak punya pilihan.
+
+Dengan sepuluh baterai langka di tangan, Pak Jumadi bergegas kembali ke meja kerjanya. Ia membongkar Teropong Mode Gelap Universal dengan hati-hati, mengeluarkan baterai yang menggembung, dan merangkai baterai-baterai baru dalam konfigurasi seri-paralel yang rumit, berdasarkan perhitungan cepat di secarik kertas bekas bungkus kacang. Setelah selesai, ia mengarahkan teropong itu ke luar jendela, ke arah rumah Bu Retno yang lampunya masih menyala pucat.
+
+Perlahan, ia memutar sebuah kenop kecil yang baru ia pasang, yang terhubung ke rangkaian baterai baru. Getaran aneh pada teropong berhenti. Di luar, sesuatu mulai berubah. Cahaya lampu neon Bu Retno tidak kembali menyilaukan seperti semula, tapi juga tidak sepucat tadi. Warnanya menjadi lebih hidup, meski tetap ada sentuhan lembut dan tidak menyakitkan mata. Flamingo pink itu kini terlihat seperti flamingo sungguhan yang sedang bersantai di senja hari, bukan udang rebus atau salmon pucat.
+
+Medan peredupan di seluruh Kota Kelabu Asap mulai stabil pada tingkat yang baru. Tidak lagi abu-abu total, tapi juga tidak seterang sebelumnya. Warna-warna kembali hadir, namun dengan saturasi yang sedikit lebih rendah. Suara-suara menjadi jelas lagi, tapi tanpa nada tinggi yang memekakkan telinga. Kopi Pak Slamet kembali terasa seperti kopi, meski mungkin sedikit lebih *mild*.
+
+Bu Retno keluar rumah, menatap lampu-lampunya dengan ekspresi bingung namun lega. "Jumadi? Apa yang kau lakukan? Ini… ini tidak terlalu buruk."
+
+Pak Jumadi tersenyum tipis, sebuah senyuman yang juga tampak sedikit lebih redup dari biasanya. "Kompromi, Bu Retno. Saya menyebutnya 'Mode Nyaman Optimal'. Tidak terlalu gelap, tidak terlalu terang. Pas."
+
+Kota Kelabu Asap akhirnya menemukan keseimbangan barunya. Sebuah kompromi antara kenyamanan visual ala Pak Jumadi dan semangat hidup penuh warna ala Bu Retno. Peraturan daerah baru segera dirancang untuk menetapkan standar 'tingkat kecerahan ambien yang dapat diterima secara sosial', lengkap dengan diagram dan contoh kasus.
+
+Pak Jumadi menyimpan teropongnya, kini stabil dan berfungsi sesuai keinginannya (meskipun ia harus secara berkala bernegosiasi dengan Komet untuk pasokan baterai). Ia mulai memikirkan proyek berikutnya: kaus kaki yang bisa menyesuaikan tingkat kelembutannya secara otomatis berdasarkan kelembaban udara sekitar. Di bawah lantai, Komet si musang dengan gembira mulai menginventarisir koleksi kabel USB-C barunya, sambil sesekali melirik tumpukan baterai 'Energi Kecoak Terbang' dengan tatapan puas seorang kolektor ulung. Kota Kelabu Asap, kini sedikit lebih redup namun jauh lebih tenang, melanjutkan kehidupannya yang absurd seperti biasa.
+
+---
+**Illustration:** "A whimsical scene in a slightly desaturated, soft-lit Indonesian-esque town square. In the foreground, an elderly man (Pak Jumadi) wearing thick glasses proudly holds a brass telescope with a permanently dark lens. In the background, his neighbor (Bu Retno) stands amidst dimly glowing neon signs (a flamingo, a cactus) looking confused but less angry. A small mongoose (Komet) wearing a tiny miner's helmet is sneakily hoarding AAA batteries and USB-C cables under a loose floorboard nearby. The overall mood is calm, slightly grey, but oddly charming."

@@ -1,0 +1,48 @@
+# Kegemparan Gula-Gula Amnesia Kota Lumayan
+
+## Kota yang Tiba-Tiba Tidak Terlalu Lumayan
+
+Kota Lumayan Biasa Saja, sebuah pemukiman yang namanya merupakan puncak kejujuran birokrasi lokal, biasanya hanya terkenal karena dua hal: festival tahunan lobak raksasa (yang ironisnya selalu dimenangkan oleh lobak berukuran sangat standar) dan fakta bahwa jaringan selulernya selalu kehilangan sinyal tepat ketika Anda hendak mengklik tombol "kirim" pada pesan penting. Kehidupan di sana mengalir seperti sirup maple yang sedikit basi – lambat, lengket, dan tidak terlalu menarik. Hingga datanglah hari di mana kata "viral" menggantikan kata "lobak" sebagai topik pembicaraan utama.
+
+Semua bermula dari sebuah challenge. Bukan challenge berbahaya seperti menelan deterjen atau menari di atap kereta api yang sedang melaju (warga Lumayan Biasa Saja terlalu praktis untuk hal-hal semacam itu), melainkan sesuatu yang jauh lebih aneh dan, terus terang, lebih lengket: "Challenge Manisan Memori Absurd". Pelakunya adalah seorang figur lokal yang menyebut dirinya "Manis Manja Menggoda", seorang wanita paruh baya dengan obsesi pada glitter dan filter kamera yang membuat wajahnya tampak seperti persilangan antara bayi porselen dan alien ramah.
+
+Manis Manja Menggoda, dalam sebuah video yang kualitasnya mengingatkan pada rekaman VHS lama, mengklaim telah menemukan manisan ajaib. Bukan ajaib dalam arti membuat Anda bisa terbang atau berbicara dengan tupai (meskipun Pak Broto, seorang pensiunan petugas pos, tetap mencobanya pada tupai peliharaannya tanpa hasil), melainkan ajaib dalam cara yang sangat spesifik dan agak mengganggu. Manisan berwarna pelangi pucat ini, yang dijual dalam kemasan plastik tanpa merek di toko kelontong Pak Hengky (yang biasanya hanya menjual acar bawang dan obat nyamuk), konon bisa memicu ingatan acak nan absurd pada siapa saja yang memakannya.
+
+## Seorang Akuntan dan Godaan Permen Aneh
+
+Di tengah kegilaan ini hiduplah Barnaby Buttondown, seorang pria yang namanya terdengar seperti instruksi merakit furnitur murah. Barnaby adalah seorang akuntan junior di pabrik pengolahan lobak (satu-satunya industri besar di kota itu), dan hidupnya diatur dengan presisi seperti neraca keuangan akhir tahun. Setiap pagi, dia bangun pukul 06:17, menyikat giginya selama tepat 120 detik, dan sarapan dua lembar roti gandum dengan selai kacang (tanpa tambahan gula, tentu saja). Dunia Barnaby adalah dunia angka, keteraturan, dan formulir pajak. Konsep "viral" baginya sama asingnya dengan konsep "bersenang-senang di hari kerja".
+
+Namun, bahkan benteng keteraturan Barnaby mulai retak oleh gempuran challenge manisan. Rekan-rekan kerjanya mulai bertingkah aneh. Bu Leni dari bagian personalia tiba-tiba ingat detail plot opera sabun tahun 1988 di tengah rapat anggaran. Pak Joko, kepala gudang, mendadak fasih berbahasa isyarat selama lima menit setelah makan siang – padahal dia tidak pernah mempelajarinya. Media sosial lokal dipenuhi video orang-orang yang tiba-tiba ingat cara memainkan ukulele (dengan buruk), resep rahasia gulai kambing nenek buyut teman sekamar kuliah mereka, atau nomor telepon rumah masa kecil yang sudah tidak aktif sejak dua dekade lalu.
+
+Barnaby, sebagai narator yang cenderung skeptis dan lebih mempercayai tabel daripada tren, awalnya menganggap ini semua sebagai histeria massa atau efek plasebo berskala besar. "Ini tidak logis," gumamnya pada kalkulatornya, yang seperti biasa tidak menjawab. "Manisan hanyalah gula dan pewarna. Tidak ada mekanisme biokimia yang memungkinkan transfer memori acak melalui konsumsi sukrosa."
+
+Tekanan mulai meningkat. Bosnya, Pak Hardiman (seorang pria yang antusiasmenya berbanding terbalik dengan ukuran lobak juaranya), menyarankan agar Barnaby "ikut bersenang-senang sedikit" dan mencoba manisan itu. "Mungkin kau akan ingat di mana aku menaruh kunci ruang arsip minggu lalu, Barn!" katanya sambil tertawa terbahak-bahak, menepuk punggung Barnaby cukup keras hingga beberapa koin receh jatuh dari saku kemejanya. Bahkan ibunya menelepon, menanyakan apakah dia sudah mencoba manisan itu, karena Nyonya sebelah rumah tiba-tiba ingat cara membuat origami bangau setelah memakannya.
+
+## Eksperimen yang Gagal Secara Spektakuler
+
+Akhirnya, didorong oleh kombinasi rasa ingin tahu yang dipendam dan keinginan agar orang-orang berhenti menatapnya seolah dia adalah satu-satunya orang di planet ini yang belum merasakan sensasi gula-gula aneh itu, Barnaby menyerah. Dia membeli sebungkus manisan dari Pak Hengky, yang memberinya tatapan penuh makna seolah baru saja menyerahkan artefak kuno.
+
+Di kesunyian apartemennya yang rapi, Barnaby membuka bungkus plastik itu. Manisannya beraroma samar seperti stroberi dan debu loteng. Dengan perasaan campur aduk antara antisipasi ilmiah dan ketakutan irasional, dia memasukkan satu butir ke mulutnya. Rasanya… biasa saja. Manis, sedikit kenyal. Dia menunggu. Tidak ada kilasan memori opera sabun, tidak ada dorongan untuk bermain ukulele. Hanya rasa manis yang tertinggal.
+
+"Sudah kuduga," gumam Barnaby, merasa sedikit kecewa sekaligus lega. "Hanya gula."
+
+Lalu, terjadilah. Bukan ingatan visual atau auditori. Tapi sebuah *pengetahuan*. Tiba-tiba, Barnaby Buttondown, akuntan yang bahkan kesulitan memasang bohlam, *tahu* cara kerja transmisi otomatis mobil Volvo seri 740 tahun 1992. Dia tahu rasio giginya, tekanan hidroliknya, bahkan letak baut filter olinya yang terkenal sulit dijangkau. Pengetahuan itu datang begitu saja, lengkap dan detail, seolah dia baru saja menelan buku manual setebal 500 halaman. Dia tidak pernah menyetir Volvo. Dia bahkan tidak yakin bisa membedakan Volvo dari pemanggang roti jika keduanya dicat abu-abu.
+
+Ini bahkan lebih buruk dari yang dia bayangkan. Ini bukan sekadar memori acak, ini *informasi teknis yang sama sekali tidak berguna* baginya. Dia mencoba manisan kedua. Kali ini, dia tiba-tiba menguasai seluk-beluk peraturan turnamen bridge tingkat internasional, termasuk etiket yang benar saat lawan melakukan *finesse* yang gagal. Manisan ketiga memberinya pengetahuan mendalam tentang pola migrasi burung camar di pantai utara Skotlandia.
+
+Barnaby menatap sisa manisan di bungkusnya dengan ngeri. Ini bukan "Manisan Memori Absurd". Ini adalah "Manisan Informasi Trivia yang Sangat Spesifik dan Tidak Relevan". Dia merasa otaknya berubah menjadi laci arsip yang berantakan, dipenuhi fakta-fakta yang tidak dia inginkan atau butuhkan.
+
+## Kebenaran yang Lebih Lengket dari Karamel
+
+Kekacauan di Kota Lumayan Biasa Saja mencapai puncaknya. Seorang polisi lalu lintas tiba-tiba mulai mengatur persimpangan menggunakan gerakan tarian salsa setelah makan manisan. Wali kota, saat pidato peresmian taman bermain baru, malah membacakan daftar bahan kimia pembuat plastik HDPE. Situasi menjadi tidak terkendali dengan cara yang sangat membingungkan dan tidak efisien.
+
+Penyelidikan Barnaby (karena siapa lagi yang akan melakukannya? Polisi terlalu sibuk menari salsa) membawanya kembali ke toko Pak Hengky. Setelah sedikit interogasi yang melibatkan ancaman halus untuk melaporkan tanggal kedaluwarsa acar bawangnya, Pak Hengky akhirnya mengaku. Manisan itu bukan berasal dari distributor biasa. Manisan itu datang dalam karung tanpa label dari sebuah truk misterius yang mogok di depan tokonya bulan lalu. Sopirnya, seorang pria tua dengan kacamata setebal dasar botol soda, membayar biaya derek dengan beberapa karung manisan itu, sambil bergumam tentang "eksperimen transfer data mnemonik berbasis sukrosa yang sedikit melenceng".
+
+Dan di situlah kebenarannya terungkap, sebuah kebenaran yang jauh lebih aneh dari sekadar memori acak. Pria tua itu adalah Profesor Quentin Quibble, seorang ilmuwan eksentrik yang mencoba menciptakan cara menyimpan data digital dalam molekul gula – semacam hard drive organik yang bisa dimakan. Proyeknya gagal total. Alih-alih menyimpan data *baru*, manisannya malah secara acak menyerap dan kemudian mentransfer potongan-potongan *informasi* atau *keterampilan* dari siapa saja yang pernah menyentuhnya dalam rantai produksi dan distribusi yang kacau.
+
+Jadi, Bu Leni tidak mengingat opera sabun; dia mendapatkan potongan memori dari seorang penulis skenario yang kebetulan menyortir gula di pabrik. Pak Joko tidak belajar bahasa isyarat; dia menyerap keterampilan singkat dari seorang penerjemah yang pernah menangani karung itu. Dan Barnaby? Pengetahuannya tentang Volvo berasal dari mekanik truk derek, peraturan bridge dari seorang pensiunan yang bekerja paruh waktu di pengepakan, dan pola migrasi camar dari seorang ahli ornitologi yang secara kebetulan tasnya tersangkut karung manisan di gudang transit. Itu bukan amnesia, itu semacam *kleptomania informasi* yang tidak disengaja.
+
+Kegemparan manisan akhirnya mereda, bukan karena pencerahan kolektif, tetapi karena Manis Manja Menggoda memulai challenge baru yang melibatkan menyeimbangkan sendok di dahi sambil menyanyikan lagu iklan deterjen secara mundur. Kota Lumayan Biasa Saja perlahan kembali normal, meskipun sekarang beberapa warganya memiliki keahlian aneh yang tidak bisa mereka jelaskan. Barnaby kembali ke angka-angkanya, meskipun sesekali dia mendapati dirinya tanpa sadar menggambar diagram transmisi Volvo di margin buku kas. Hidup kembali lumayan biasa saja, hanya sedikit lebih aneh, dan jauh lebih lengket.
+
+---
+**Illustration:** "A slightly panicked accountant in a neat office, suddenly surrounded by floating, ghostly diagrams of a 1992 Volvo 740 transmission, bridge tournament rules, and seagull migration patterns, while a half-eaten bag of colourful, nondescript candies sits on his desk. The style should be quirky and reminiscent of absurd humor book covers."

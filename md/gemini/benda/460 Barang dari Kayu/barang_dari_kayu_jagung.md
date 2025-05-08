@@ -1,0 +1,44 @@
+# Di Mana Jagung Berbisik Pada Ukiran Kayu
+
+## Kedatangan Seorang Pria Dengan Misi yang Tidak Penting
+
+Algernon Piffle tiba di Cobblestone Creek dengan perasaan campur aduk antara kebosanan tingkat orbital dan firasat samar bahwa sepatunya mungkin akan segera menginjak sesuatu yang lengket. Sebagai Inspektur Junior Kelas Tiga di Kementerian Statistik Trivial—sebuah departemen pemerintah yang keberadaannya sering diperdebatkan bahkan oleh pegawainya sendiri—tugasnya kali ini adalah memverifikasi rasio rata-rata lubang kancing terhadap jumlah kancing aktual pada semua rompi yang dikenakan oleh pria di atas usia 58 tahun di wilayah tersebut. Ini adalah tugas yang dianggap 'vital secara strategis' oleh seseorang yang jelas memiliki terlalu banyak waktu luang dan akses ke formulir multi-salinan.
+
+Cobblestone Creek menyambutnya bukan dengan spanduk atau terompet, melainkan dengan aroma kuat jagung rebus dan bau samar pernis kayu segar. Kota itu sedang berada di tengah-tengah perayaan tahunan mereka: Konvergensi Agung Jagung & Pertukangan. Nama yang, menurut Algernon, terdengar seperti sesuatu yang akan Anda temukan di brosur untuk liburan akhir pekan yang sangat, sangat membosankan.
+
+## Keanehan Berbahan Dasar Pati dan Selulosa
+
+Hal pertama yang Algernon perhatikan—selain fakta bahwa setiap orang tampaknya memiliki setidaknya satu item pakaian berwarna kuning jagung—adalah obsesi kota itu terhadap dua hal yang tampaknya tidak berhubungan: jagung jenis tertentu yang mereka sebut Glimmercorn, dan ukiran kayu yang sangat detail berbentuk... peralatan rumah tangga.
+
+Di alun-alun kota, diapit oleh kios-kios yang menjual jagung bakar, jagung rebus, popcorn (tentu saja), dan minuman aneh berwarna kuning keruh yang disebut 'Eliksir Tongkol', berdiri panggung utama. Di atas panggung, Walikota Reginald Clutterbuck, seorang pria dengan kumis yang tampaknya menentang gravitasi dan antusiasme yang menular (seperti flu, tapi lebih berisik), sedang memberikan pidato berapi-api. Di tangannya tergenggam erat sebuah tongkol jagung kayu kecil yang dipoles mengkilap.
+
+"...dan berkat Glimmercorn yang luar biasa," seru Walikota Clutterbuck, suaranya bergema melalui pengeras suara yang terbuat dari—Algernon menyipitkan mata—labu kering yang dipernis, "produktivitas pemanggang roti kayu kita tahun ini meningkat 17.4 persen! Sebuah pencapaian yang patut dirayakan dengan lebih banyak jagung!" Kerumunan bersorak. Algernon hanya bisa menggaruk kepalanya, bertanya-tanya apakah dia salah dengar atau jika Kementerian perlu menambahkan kategori baru: 'Statistik Kewarasan Regional'.
+
+Dia mendekati sebuah kios yang memajang deretan ukiran kayu. Ada pemanggang roti kayu, blender kayu, penyedot debu kayu, bahkan mesin cuci kayu seukuran aslinya, semuanya dibuat dengan detail yang mencengangkan. Di sebelahnya, seorang wanita tua sedang mengagumi sebuah setrika kayu. "Lihat presisinya," gumamnya. "Kau hampir bisa merasakan panasnya."
+
+Algernon membeli sebuah ukiran kecil berbentuk burung pipit kayu dari seorang pengrajin yang matanya bersinar dengan intensitas aneh ketika dia berbicara tentang serat kayu. "Ini dari Willow Beku," bisik pengrajin itu, seolah berbagi rahasia negara. "Menyerap suasana hati ruangan, Anda tahu." Algernon tidak tahu, tapi dia memasukkan burung kayu itu ke sakunya, berpikir itu mungkin bisa menjadi penindih kertas yang lumayan jika karirnya di Statistik Trivial tidak berjalan sesuai rencana (rencana yang, sejujurnya, tidak pernah benar-benar ada).
+
+## Jagung yang Lebih dari Sekadar Jagung
+
+Algernon memutuskan untuk mencoba Glimmercorn yang terkenal itu. Rasanya... seperti jagung. Mungkin sedikit lebih manis, dengan aftertaste yang samar-samar mengingatkannya pada bau ozon sebelum badai. Tidak ada yang luar biasa. Setidaknya, itulah yang dia pikirkan sampai sekitar sepuluh menit kemudian ketika, saat mencoba membaca formulir sensus rompinya, huruf-huruf itu mulai menari polka sejenak sebelum kembali normal. Dia mengedipkan mata, menyalahkan kurang tidur atau mungkin eliksir tongkol yang dia coba sedikit tadi (rasanya seperti kaus kaki basah yang difermentasi).
+
+Dia mencoba mewawancarai beberapa penduduk setempat tentang rompi mereka, tetapi percakapan selalu kembali ke Glimmercorn atau ukiran kayu. "Rompi ini?" kata seorang pria tua sambil menepuk dadanya yang bidang. "Dijahit dengan benang yang direndam dalam ekstrak Glimmercorn! Membuatnya lebih tahan terhadap... noda mustard." Yang lain mengklaim bahwa tidur di dekat blender kayu meningkatkan kualitas mimpi mereka secara signifikan.
+
+Algernon mulai merasa seperti berada dalam sebuah eksperimen sosial yang sangat aneh, atau mungkin pilot episode untuk sitkom yang dibatalkan bahkan sebelum syuting selesai. Dia bertemu dengan Dr. Elara Vetch, kepala penelitian pertanian lokal, yang kantornya dipenuhi diagram jagung yang rumit dan potret-potret tongkol jagung berbingkai emas. Dr. Vetch berbicara dalam aliran metafora hortikultura yang membingungkan. Ketika Algernon bertanya tentang efek samping Glimmercorn, Dr. Vetch menjawab, "Setiap benih membawa potensi badai, Tuan Piffle. Beberapa hanya... lebih berangin dari yang lain. Glimmercorn kita adalah varietas yang sangat... komunikatif." Algernon tidak yakin apa artinya itu, tapi dia cukup yakin itu tidak ada hubungannya dengan huruf menari polka.
+
+## Ketika Burung Kayu Mulai Berkicau (Secara Metaforis)
+
+Malam itu, saat mencoba mengisi laporannya di penginapan lokal (yang dindingnya dihiasi relief jagung kayu), Algernon merasakan getaran samar dari sakunya. Dia mengeluarkan burung pipit kayu Willow Beku itu. Burung itu sedikit hangat saat disentuh dan mengeluarkan dengungan bernada sangat rendah, hampir tak terdengar. Penasaran, dia menempelkannya ke telinganya.
+
+Dia tidak mendengar kicauan burung. Sebaliknya, dia mendengar suara berderak statis, diikuti oleh suara yang jernih namun datar, seperti suara sistem pengumuman publik yang sedang bosan: "...ingatkan unit tujuh untuk menyiram petunia besok pukul nol delapan ratus tepat. Gunakan pupuk formula B. Over." Ada jeda, lalu suara lain: "Unit tiga konfirmasi jadwal pemotongan rumput serempak pukul sepuluh. Sinkronkan gunting. Over."
+
+Algernon menjatuhkan burung kayu itu seolah-olah baru saja menggigitnya. Dia melihat ke luar jendela. Kota itu sunyi, diterangi cahaya kuning lembut dari lampu-lampu jalan berbentuk tongkol jagung. Tiba-tiba, semua potongan aneh itu mulai jatuh ke tempatnya, membentuk gambar yang jauh lebih aneh dari yang dia bayangkan.
+
+Glimmercorn yang "komunikatif". Ukiran kayu Willow Beku yang "menyerap suasana hati". Peralatan rumah tangga kayu. Ini bukan obsesi budaya yang aneh. Ini adalah sistem komunikasi! Glimmercorn, entah bagaimana, menghasilkan frekuensi tertentu—mungkin dipicu oleh sesuatu yang spesifik, seperti pidato Walikota yang membosankan atau nyanyian Barry Manilow di radio lokal—dan kayu Willow Beku bertindak sebagai penerima dan penguat pasif. Peralatan rumah tangga kayu itu? Itu adalah terminal komunikasinya!
+
+Kota ini tidak dikendalikan oleh kultus jahat atau kekuatan alien. Mereka hanya... sangat, sangat terorganisir. Mereka menggunakan teknologi jagung-kayu yang tidak sengaja mereka kembangkan untuk mengoordinasikan tugas-tugas paling biasa: jadwal penyiraman bunga, pemotongan rumput serempak, mungkin bahkan memastikan semua orang membeli selai merek yang sama minggu itu. Kegilaan ini bukan kegilaan mistis, tapi kegilaan birokrasi tingkat desa yang dibawa ke tingkat absurditas teknologi rendah.
+
+Algernon menatap formulir sensus rompinya. Tiba-tiba, menghitung rasio lubang kancing terasa seperti pekerjaan paling normal dan waras di alam semesta. Dia melipat formulir itu dengan hati-hati, memasukkannya kembali ke dalam tasnya bersama burung kayu yang sekarang sunyi. Dia memutuskan bahwa statistik rompi Cobblestone Creek bisa menunggu. Mungkin menunggu selamanya. Ada hal-hal tertentu yang lebih baik tidak dilaporkan ke Kementerian Statistik Trivial, terutama jika melibatkan jagung yang berbisik pada pemanggang roti kayu. Dia hanya akan menulis "Data tidak tersedia karena perayaan lokal yang tidak dapat dijelaskan" dan berharap tidak ada yang bertanya lebih lanjut.
+
+---
+**Illustration:** "An absurdly detailed wooden toaster sitting on a checkered tablecloth next to a single, slightly glowing ear of corn. In the background, a confused man in a slightly-too-small suit (Algernon Piffle) is cautiously poking a wooden songbird figurine with a pencil, his face a mixture of bewilderment and existential dread. The overall style should be quirky and reminiscent of low-budget sci-fi illustrations from the 70s."

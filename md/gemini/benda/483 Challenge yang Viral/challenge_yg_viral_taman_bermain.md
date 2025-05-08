@@ -1,0 +1,40 @@
+# Fenomena Fauna Lapis Emas Taman Kota
+
+## Prolog Mengenai Sapu dan Ketenangan Jiwa
+
+Pak Sumin bukanlah tipe orang yang mudah terkejut. Hidupnya, selama tiga puluh tujuh tahun terakhir (dia menghitungnya dengan presisi kalender dinding pemberian kelurahan), didedikasikan untuk satu tujuan mulia: menjaga Taman Riang Gembira Pragmatis bebas dari segala bentuk serpihan eksistensi manusia yang tidak diinginkan – atau lebih dikenal sebagai sampah. Sapu lidinya bukan sekadar alat, melainkan perpanjangan filosofis dari keinginannya akan keteraturan di alam semesta yang, terus terang saja, seringkali sangat berantakan. Pagi itu, bagaimanapun, filsafat kebersihannya sedang diuji hingga ke batas serat ijuk terakhir. Taman itu diserbu. Bukan oleh hama tikus atau demonstrasi menuntut perosotan yang lebih curam, melainkan oleh sesuatu yang jauh lebih membingungkan: sekumpulan manusia dewasa dan semi-dewasa yang bertingkah seperti baru saja diberi tahu bahwa kunci kebahagiaan abadi tersembunyi di bawah jungkat-jungkit.
+
+## Invasi Digital ke Ranah Analog dan Seekor Tupai Hipotetis
+
+Biang keladinya, seperti yang kemudian Pak Sumin pahami setelah secara tidak sengaja mendengar percakapan dua remaja yang berpakaian serba neon sambil menggali pot bunga bougenville dengan sendok es krim, adalah sebuah fenomena internet yang disebut "Tantangan Tupai Emas". Dipopulerkan oleh seorang individu berpengaruh di dunia maya dengan nama panggung Kevin "Kevlar" Adijaya – seorang pria yang karirnya dibangun di atas fondasi kokoh berupa ide-ide yang mungkin terdengar bagus setelah minum tiga gelas limun kedaluwarsa – tantangan ini mengajak para pengikutnya untuk menemukan patung tupai emas legendaris yang konon disembunyikan di suatu tempat di Taman Riang Gembira Pragmatis. Hadiahnya? "Ketenaran abadi dan mungkin voucher diskon 10% untuk produk pemutih gigi," begitu bunyi deskripsi video tantangan tersebut, yang entah bagaimana berhasil mengumpulkan tiga juta penayangan dalam semalam.
+
+Pak Sumin, tentu saja, tidak peduli pada ketenaran abadi atau kesehatan gigi para pencari. Yang dia pedulikan adalah fakta bahwa bak pasir kini terlihat seperti medan perang miniatur setelah digali membabi buta, dahan pohon rendah patah karena dipanjat oleh orang-orang yang jelas-jelas melampaui batas berat aman ayunan, dan yang paling parah, ada bungkus keripik kentang rasa rumput laut *di mana-mana*. Ini adalah sebuah krisis kebersihan berskala mikro, sebuah penghinaan terhadap dedikasinya.
+
+"Permisi, Pak Budi," kata Pak Sumin kepada petugas keamanan taman, Pak Budi, yang sedang berdiri gamang di dekat air mancur berbentuk jamur yang secara misterius hanya menyala setiap hari Selasa ketiga bulan ganjil. "Apakah ada peraturan spesifik mengenai larangan pencarian hewan pengerat logam mulia fiktif di area publik?"
+
+Pak Budi, seorang pria yang memandang dunia melalui prisma buku peraturan setebal kamus Oxford, tampak berpikir keras. "Pasal 7 ayat 3b melarang 'aktivitas yang dapat mengganggu ketenangan flora dan fauna taman'," jawabnya ragu, "Tapi saya tidak yakin apakah 'fauna fiktif' termasuk dalam kategori itu. Dan secara teknis, mereka mencari 'flora' artifisial berupa patung. Ini area abu-abu, Pak Sumin. Sangat abu-abu."
+
+Sementara kedua pilar ketertiban taman itu berdiskusi semantik, kekacauan terus berlanjut. Seorang wanita paruh baya terlihat sedang menginterogasi bebek mainan kuning yang mengapung di kolam dangkal. Sekelompok pemuda mencoba menggunakan aplikasi pendeteksi logam di ponsel mereka pada tiang ayunan. Kevin Kevlar sendiri terlihat di kejauhan, merekam semuanya dengan senyum lebar, sesekali meneriakkan, "Semangat para pencari emas! Jangan lupa subscribe!" sebelum menghilang lagi di balik semak azalea. Fokus semua orang tertuju pada ide patung itu, sebuah umpan palsu yang begitu berkilauan hingga membutakan logika.
+
+## Momen Pencerahan yang Berkilauan dan Sedikit Lengket
+
+Pak Sumin menghela napas panjang, aroma dedaunan layu bercampur dengan keputusasaan samar. Dia baru saja akan memulai operasi penyelamatan sebuah petunia yang hampir tercabut akarnya ketika teriakan seorang anak kecil memecah kebisingan. Bukan teriakan panik atau gembira menemukan patung, melainkan teriakan penuh keheranan murni.
+
+"Lihat! Tupai emas!"
+
+Semua mata, termasuk mata Pak Sumin yang lelah dan mata Pak Budi yang terpaku pada buku peraturan, mengikuti arah telunjuk mungil itu. Di dahan tertinggi pohon angsana tua yang menjadi ikon taman, duduklah seekor tupai. Tupai biasa, sebenarnya, dengan ekor lebat dan mata bulat penuh rasa ingin tahu. Kecuali satu hal: seluruh tubuhnya berkilauan dengan warna emas yang mencolok di bawah sinar matahari pagi. Tupai itu, tampak sama sekali tidak terpengaruh oleh perhatian mendadak, sedang asyik mengunyah kacang kenari, membiarkan serpihan emas tipis sesekali jatuh seperti hujan debu peri yang aneh.
+
+Keheningan melanda Taman Riang Gembira Pragmatis. Keheningan yang begitu pekat, Anda bisa mendengarnya menetes dari daun-daun. Patung? Tidak ada patung. Yang ada hanyalah hewan pengerat yang sangat, sangat modis.
+
+## Epilog Mengenai Cat Semprot dan Sebuah Kacang Bersejarah
+
+Penyelidikan lebih lanjut (yang sebagian besar terdiri dari Pak Budi bertanya kepada beberapa saksi mata yang sama bingungnya) mengungkap kebenaran yang jauh lebih absurd daripada tantangan itu sendiri. Rupanya, malam sebelumnya, seorang seniman jalanan lokal yang dikenal sebagai "Semprot Sakti" (nama aslinya Bambang, tapi itu kurang menjual) sedang mengerjakan proyek "intervensi urban spontan". Dalam kondisi yang mungkin bisa digambarkan sebagai "terinspirasi oleh uap cat", Bambang melihat seekor tupai tidur di dahan dan, dalam momen kreativitas yang kabur, memutuskan bahwa tupai itu akan terlihat jauh lebih "bermakna secara artistik" jika dilapisi cat semprot emas sisa proyek sebelumnya. Tupai itu, yang tampaknya memiliki toleransi tinggi terhadap seni performatif, baru bangun setelah Bambang selesai dan pergi meninggalkannya dengan penampilan baru yang gemerlap.
+
+Kevin Kevlar, ketika dikonfrontasi (melalui kolom komentar videonya, karena dia sudah keburu pergi untuk memulai "Tantangan Mencari Sendal Jepit Kiri Milik Dewa Poseidon" di pantai terdekat), mengaku bahwa dia bahkan tidak tahu ada tupai emas sungguhan. Ide patung itu muncul begitu saja saat dia sedang bosan menunggu lampu merah.
+
+Kerumunan perlahan bubar, membawa serta kekecewaan karena tidak menemukan harta karun dan cerita aneh untuk dibagikan. Pak Sumin akhirnya bisa kembali bekerja. Tugasnya kini bertambah: selain bungkus keripik dan botol plastik, dia juga harus menyapu serpihan cat emas kering dan sesekali mengusir turis dadakan yang datang hanya untuk memotret "Tupai Legendaris Taman Kota".
+
+Sore harinya, saat membersihkan area di bawah ayunan, Pak Sumin menemukan sesuatu yang kecil dan berkilau. Sebutir kacang kenari, separuh terkupas, dengan lapisan tipis cat emas menempel di kulitnya. Dia memungutnya dengan ujung jarinya, ekspresinya datar seperti permukaan kolam taman di hari tak berangin. Setelah merenung sejenak – bukan tentang makna seni, ketenaran viral, atau sifat absurditas kehidupan modern, melainkan tentang kategori tempat sampah yang paling tepat – dia berjalan mantap menuju tempat sampah daur ulang logam dan, dengan presisi seorang ahli bedah, menjatuhkan kacang bersejarah itu ke dalamnya. Bagaimanapun, ada unsur logam di sana. Peraturan adalah peraturan, bahkan untuk kacang.
+
+---
+**Illustration:** "A hyper-realistic park scene in the style of a slightly warped postcard. In the foreground, a grumpy park cleaner (Pak Sumin) in a neat uniform meticulously sweeps near a ridiculously complicated swing set. In the mid-ground, a confused crowd of people in trendy clothes point upwards with mixed expressions of awe and disappointment. High up on a gnarled tree branch, a perfectly ordinary squirrel, but spray-painted a gaudy, slightly patchy gold, nonchalantly eats a nut, oblivious to the chaos below. The park itself looks overly designed and slightly nonsensical."

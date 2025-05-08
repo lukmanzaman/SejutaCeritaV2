@@ -1,0 +1,32 @@
+# Mahkota Probabilitas Berkilau
+
+## Ketika Cermin Berbohong Lebih Jujur
+
+Budi menatap cermin. Atau lebih tepatnya, cermin itu menatap balik dengan ekspresi terkejut yang sama seperti yang dirasakan Budi, hanya saja pantulannya kini dihiasi oleh sesuatu yang menyerupai ledakan pabrik benang wol berwarna-warni tepat di atas kepalanya. Rambut. Bukan sekadar rambut, tapi sebuah afro kolosal yang tampaknya tidak bisa memutuskan warnanya sendiri. Setiap kali Budi berkedip—sesuatu yang ia lakukan cukup sering sekarang, sebagian karena panik, sebagian karena refleks alami—afro itu berganti warna. Merah menyala, biru elektrik, hijau lumut, kuning kenari, lalu kembali ke merah dalam siklus yang memusingkan. Di tangannya yang gemetar, tergenggam sebuah dadu. Bukan dadu biasa, tentu saja. Dadu ini dilapisi bulu halus berwarna ungu lavender dan terasa sedikit hangat. Ini jelas bukan hasil yang ia harapkan ketika tadi pagi ia masih menjadi pria botak yang menyedihkan.
+
+## Instruksi yang Sebenarnya Sangat Jelas, Jika Anda Membacanya Terbalik Sambil Berdiri dengan Satu Kaki
+
+Semua ini dimulai beberapa jam sebelumnya, di kamar mandi yang sama, di depan cermin yang sama (yang saat itu masih memantulkan kepala plontos Budi yang menyedihkan). Di tangannya ada botol kecil berisi cairan berwarna perak berkilauan, berlabel "Follicle Fusion Forte: Solusi Kebotakan Kuantum Anda!". Produk ini datang dalam paket yang mencurigakan, dipesan dari iklan pop-up yang muncul saat Budi sedang mencari "cara menumbuhkan rambut lebih cepat dari kecepatan cahaya". Iklan itu menjanjikan "Pertumbuhan Rambut dengan Kemungkinan Tak Terbatas!", sebuah klaim yang seharusnya sudah menjadi bendera merah pertama, kedua, dan ketiga.
+
+Paket itu juga berisi instruksi yang dicetak pada selembar kertas tisu yang rapuh dan dadu berbulu ungu yang disebutkan tadi. Narator cerita ini (yang mungkin atau mungkin tidak memiliki kepentingan finansial dalam penjualan produk ini) ingin meyakinkan Anda bahwa instruksinya sangat mudah diikuti. Bunyinya kira-kira seperti ini:
+
+"Oleskan tiga tetes (tidak lebih, tidak kurang, kecuali jika Anda merasa beruntung, dalam hal ini, silakan saja, tapi jangan salahkan kami) ke kulit kepala pada saat bulan berada tepat di antara konstelasi Panci Dapur dan Sandal Jepit Kiri Nenek Anda. Kemudian, lempar Dadu Probabilitas Berbulu™ ini. Hasil lemparan akan menentukan efek samping pertumbuhan rambut Anda. Angka 1: Pertumbuhan normal yang membosankan. Angka 2: Rambut keriting tak terkendali. Angka 3: Rambut lurus membosankan. Angka 4: Warna rambut acak setiap jam. Angka 5: Rambut yang bisa digunakan sebagai antena Wi-Fi (kecepatan bervariasi). Angka 6: Jackpot! Kejutan Spektakuler! (Kami tidak bertanggung jawab atas definisi 'spektakuler' Anda)."
+
+Budi, dalam keputusasaannya, mengabaikan bagian konstelasi (bagaimana cara melihat Panci Dapur di langit malam?) dan langsung mengoleskan cairan itu. Mungkin lima tetes. Atau tujuh. Sulit menghitung ketika tanganmu gemetar karena harapan dan sedikit ketakutan. Lalu, ia melempar dadu berbulu itu. Dadu itu berguling dengan gaya dramatis di lantai kamar mandi sebelum akhirnya berhenti menunjukkan... angka enam. Jackpot. Kejutan Spektakuler.
+
+Saat itulah sensasi geli aneh mulai menjalar di kulit kepalanya. Sensasi yang berkembang menjadi tarikan kuat, seolah-olah setiap folikel rambutnya yang tertidur sedang ditarik paksa keluar dari hibernasi oleh tim penarik tambang mini yang sangat antusias. Dan kemudian... poof! Afro multiwarna itu lahir.
+
+## Kisah Sedih Kepala yang Semakin Licin
+
+Mari kita putar waktu sedikit lebih jauh. Sebelum Follicle Fusion Forte dan Dadu Probabilitas Berbulu™ memasuki hidupnya, Budi adalah seorang pria yang definisinya tentang "hari rambut buruk" adalah ketika pantulan sinar matahari dari kepalanya secara tidak sengaja menyilaukan pengemudi di jalur sebelah. Kebotakannya bukan sekadar penipisan; itu adalah ekspansi gurun yang tak terhindarkan di wilayah utara kepalanya. Setiap pagi adalah ritual kesedihan di depan cermin, menghitung helai rambut yang tersisa seolah-olah mereka adalah spesies langka yang terancam punah.
+
+Dia telah mencoba segalanya. Tonik bau telur busuk, sisir laser yang lebih mirip senjata alien murahan, topi yang membuatnya tampak seperti sedang menyamar (dengan sangat buruk), bahkan mencoba meyakinkan dirinya sendiri bahwa botak itu seksi. Tapi jauh di lubuk hatinya, Budi merindukan sensasi angin membelai rambutnya, atau setidaknya, sensasi sesuatu selain angin membelai kulit kepalanya yang telanjang. Keputusasaan inilah yang membuatnya mengklik iklan pop-up itu, mengabaikan semua naluri bertahan hidup digital yang pernah ia pelajari. "Kemungkinan Tak Terbatas," bisik iklan itu, dan Budi, yang merasa kemungkinannya sudah habis, langsung terpikat.
+
+## Nasib, Kebotakan, dan Dadu Berbulu Ungu
+
+Kembali ke masa kini. Afro Budi baru saja berubah menjadi pola kotak-kotak hijau dan oranye. Dadu berbulu di tangannya sedikit bergetar, seolah sedang menahan tawa. Budi bertanya-tanya apa arti "Kejutan Spektakuler" ini sebenarnya. Apakah ini permanen? Apakah dia sekarang harus mencocokkan pakaiannya dengan warna rambutnya yang selalu berubah? Bisakah dia benar-benar menggunakan kepalanya sebagai hotspot Wi-Fi jika dia mendapatkan angka lima? Pertanyaan-pertanyaan ini berputar di kepalanya secepat perubahan warna rambutnya.
+
+Narator (yang masih bersikeras dia tidak punya agenda tersembunyi) mungkin akan menambahkan di sini bahwa hidup itu seperti melempar dadu berbulu ungu. Kadang Anda mendapatkan hasil yang membosankan, kadang sedikit aneh, dan kadang Anda mendapatkan afro multiwarna yang mungkin bisa menangkap sinyal radio dari galaksi lain. Intinya adalah, Anda tidak pernah benar-benar tahu, tetapi setidaknya sekarang Budi tidak perlu khawatir kepalanya kedinginan. Atau silau. Kecuali jika rambutnya berubah menjadi warna krom metalik, yang, mengingat situasinya, tampaknya merupakan kemungkinan yang sangat nyata. Budi menghela napas, yang menyebabkan afronya berubah menjadi pola kamuflase hutan. Mungkin sudah waktunya membeli kacamata hitam. Banyak kacamata hitam.
+
+---
+**Illustration:** "A middle-aged man with a comically enormous, brightly rainbow-colored afro looking utterly bewildered at his reflection in a bathroom mirror. He's holding a fuzzy purple dice in his trembling hand. The afro should look like a chaotic explosion of colorful yarn, perhaps with tiny sparks occasionally flying off it. The man's expression is a perfect mix of horror and disbelief."

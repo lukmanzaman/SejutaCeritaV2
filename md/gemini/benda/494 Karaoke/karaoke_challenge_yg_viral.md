@@ -1,0 +1,54 @@
+# Gema Sumbang Mengguncang Kompleks
+
+## Epidemi Vokal di Melati Asri III
+
+Semuanya dimulai pada hari Selasa yang sama sekali tidak istimewa, hari di mana awan menggantung rendah seperti perut buncit politisi setelah jamuan makan siang, dan satu-satunya suara yang lebih monoton daripada dengungan AC tua saya adalah suara Pak Broto dari rumah sebelah yang sedang melatih burung perkututnya untuk lomba tingkat kelurahan (yang selalu kalah). Namun, pada Selasa itulah, wabah aneh mulai menjangkiti Kompleks Perumahan Melati Asri III. Bukan wabah flu burung atau demam berdarah yang sudah biasa kami hadapi dengan semprotan insektisida dan kepasrahan filosofis, melainkan sesuatu yang jauh lebih membingungkan: Tantangan Karaoke Berwajah Datar.
+
+Ya, Anda tidak salah baca. Di tengah hiruk pikuk grup WhatsApp kompleks yang biasanya didominasi oleh jualan panci diskon, keluhan soal iuran sampah, dan teori konspirasi tentang sinyal 5G yang membuat kucing peliharaan jadi pemalas, muncul sebuah video. Video itu menampilkan Bu Retno, ketua RT kami yang terhormat, berdiri kaku di depan layar karaoke berkedip-kedip, menyanyikan lagu dangdut koplo dengan volume maksimal namun dengan ekspresi wajah seseorang yang baru saja diberitahu bahwa pajak bumi dan bangunan naik tiga kali lipat dan cicilan motornya jatuh tempo kemarin. Anehnya, atau mungkin justru karena keanehannya, video itu viral secepat gosip perselingkuhan di kalangan ibu-ibu arisan. Dalam hitungan jam, tantangan ini menyebar seperti jamur di musim hujan, atau lebih tepatnya, seperti lumut di tembok kamar mandi Pak Broto.
+
+## Kuil Suara Sumbang Bernama Nada Ceria
+
+Pusat gempa dari fenomena aneh ini tak lain dan tak bukan adalah "Nada Ceria Karaoke", satu-satunya institusi hiburan vokal dalam radius lima kilometer yang tidak mengharuskan Anda memakai sepatu pantofel atau memesan minuman dengan harga setara cicilan rumah. Tempat ini dikelola oleh Pak Herman, seorang pria paruh baya dengan kumis melintang yang lebih mirip sikat WC daripada hiasan wajah, dan memiliki klaim samar-samar pernah menjadi backing vocal penyanyi dangdut era 80-an (klaim yang kredibilitasnya setara dengan janji kampanye). Pak Herman, yang oleh beberapa warga iseng dijuluki "Pak Herman Suara Emas" meskipun suaranya lebih sering terdengar seperti pintu berderit yang dipaksa terbuka, mendadak menjadi selebriti lokal. Tempat karaokenya yang biasanya sepi seperti kuburan di malam Jumat Kliwon kini penuh sesak oleh warga yang ingin membuktikan kemampuan mereka dalam menyanyi riang dengan wajah merana.
+
+Aturan mainnya sederhana namun brutal secara psikologis: pilih lagu paling energetik dari daftar lagu dangdut koplo yang disediakan Pak Herman (yang sepertinya belum di-update sejak zaman kaset pita), lalu nyanyikan sekeras mungkin sambil mempertahankan ekspresi paling datar, paling bosan, paling 'jiwa-ini-sudah-mati-sejak-lama' yang bisa Anda kerahkan. Poin tambahan diberikan jika Anda berhasil tidak berkedip selama bagian refrain atau jika urat leher Anda menonjol seperti peta jalan tol tapi wajah tetap tanpa emosi. Ini adalah ujian ketahanan mental yang menyamar sebagai hiburan murah.
+
+## Parade Wajah Datar Berbakat
+
+Kompleks Melati Asri III, yang biasanya hanya bergairah saat ada pembagian sembako gratis atau pertandingan voli antar-RT, kini dipenuhi calon bintang karaoke berwajah papan. Ada Pak Purnomo, pensiunan petugas arsip yang seumur hidupnya hanya mengenal map coklat dan bau kertas tua, kini menemukan panggilan jiwa dalam menyanyikan "Goyang Dumang" dengan tatapan kosong yang bisa menyaingi patung di museum lilin. Gerakannya kaku, suaranya sumbang, tapi ekspresinya? Oh, ekspresinya adalah mahakarya ketidakpedulian.
+
+Lalu ada Siska Rembulan, remaja penggemar musik metal dengan eyeliner setebal spidol permanen, yang awalnya dipaksa ibunya ikut serta dengan ancaman pemotongan uang jajan bulanan. Awalnya dia terlihat menderita, menyanyikan "Jaran Goyang" seolah sedang membacakan daftar belanjaan ibunya. Tapi lama-kelamaan, ada kilatan aneh di matanya – semacam apresiasi ironis terhadap absurditas ini. Dia bahkan mulai menambahkan gerakan kepala mengangguk pelan yang entah bagaimana membuatnya terlihat lebih datar.
+
+Jangan lupakan Ibu Wati, tetangga sebelah saya, yang motivasi utamanya adalah dendam kesumat kesukuan tingkat kompleks terhadap Ibu Lilik dari Blok C, yang minggu lalu memenangkan lomba menghias tumpeng tingkat RT. Baginya, tantangan ini adalah medan perang baru, arena untuk membuktikan superioritasnya dalam hal… entahlah, mungkin kapasitas paru-paru yang diimbangi dengan kemampuan menahan senyum.
+
+## Saya Pun Terseret Arus Absurditas
+
+Saya sendiri, Budi Pranoto, seorang akuntan junior yang menganggap puncak kegembiraan adalah menemukan selisih nol koma nol satu di neraca keuangan, awalnya hanya mengamati dari kejauhan dengan sinisme yang terlatih. "Manusia," gumam saya pada kucing saya, Si Belang (yang menatap saya dengan ekspresi datar yang jauh lebih alami daripada peserta tantangan mana pun), "akan melakukan apa saja demi lima belas menit ketenaran di grup WhatsApp."
+
+Namun, seperti pasir hisap atau diskon besar-besaran di mal, daya tarik keanehan ini sulit ditolak. Ditambah lagi, istri saya, Linda, yang antusiasmenya terhadap tren viral berbanding terbalik dengan pemahamannya tentang tren tersebut, terus mendorong saya. "Ayo, Mas! Coba saja! Siapa tahu Mas Budi berbakat terpendam jadi penyanyi datar!" katanya suatu malam, seolah 'penyanyi datar' adalah jenjang karir yang patut diperjuangkan.
+
+Maka, pada suatu malam Kamis yang lembap, saya mendapati diri saya berdiri di salah satu bilik karaoke "Nada Ceria" yang beraroma campuran antara pengharum ruangan murahan dan keputusasaan samar. Di depan saya, lirik lagu "Bang Jono" bergulir. Saya menarik napas, mencoba mengosongkan pikiran dan wajah, lalu mulai bernyanyi. Hasilnya? Suara saya terdengar seperti kucing terjepit pintu, dan ekspresi datar yang saya coba tampilkan lebih mirip orang sembelit parah. Saya gagal total, tapi anehnya, saya merasa… sedikit lega? Mungkin karena saya sudah mencapai titik terendah dalam martabat pribadi saya.
+
+## Variasi Gila dan Hadiah Tak Kasatmata
+
+Kegilaan tidak berhenti di situ. Tantangan ini bermutasi seperti virus influenza. Muncul variasi baru: menyanyi sambil melakukan *squat thrust*, menyanyi dengan suara sengau seperti penjual tahu bulat, atau yang paling populer, menyanyi sambil menirukan gerakan robot rusak. Pak Herman, mencium peluang bisnis (atau mungkin hanya kebingungan), dengan sigap menyediakan properti tambahan seperti topi kerucut lalu lintas dan kacamata renang bekas.
+
+Rumor tentang hadiah utama mulai beredar. Ada yang bilang voucher menginap gratis di hotel bintang tiga (yang ternyata hanya brosur), ada yang bilang sepeda lipat (yang ternyata milik anak Pak Herman), ada juga yang lebih mistis, yaitu 'pengakuan abadi' dari komunitas Melati Asri III (apapun artinya itu). Ketidakjelasan hadiah ini justru memicu persaingan lebih sengit. Ini adalah bukti nyata bahwa manusia lebih termotivasi oleh misteri daripada oleh kepastian yang membosankan.
+
+## Malam Penentuan yang Mengecewakan (Tentu Saja)
+
+Malam final tiba. Udara di "Nada Ceria Karaoke" terasa kental oleh harapan, keringat, dan aroma parfum KW. Para finalis – Pak Purnomo, Siska Rembulan (yang kini tampil dengan ekspresi datar yang nyaris sempurna), Ibu Wati (yang menatap Ibu Lilik dengan pandangan membunuh dari seberang ruangan), dan beberapa wajah baru yang sama datarnya – bersiap memberikan penampilan terbaik (atau terdatar) mereka.
+
+Penampilan mereka adalah sebuah simfoni absurditas. Pak Purnomo menyanyikan "Sakura Dalam Pelukan" dengan kekakuan mayat hidup. Siska membawakan "Lagi Syantik" sambil melakukan gerakan *moonwalk* yang sangat lambat dan tanpa ekspresi. Ibu Wati mengeluarkan seluruh tenaga dalamnya untuk "Birunya Cinta" sambil menatap lurus ke depan seolah sedang dihipnotis.
+
+Dan pemenangnya? Ternyata adalah Pak Broto, si pemilik burung perkutut! Bukan karena penampilannya yang luar biasa datar (malah dia terlihat agak cengengesan), tapi karena saat gilirannya tiba, listrik di seluruh kompleks padam total selama lima menit. Ketika listrik menyala kembali, Pak Herman, yang mungkin sedikit mabuk karena minuman bersoda kadaluwarsa, langsung mengumumkan Pak Broto sebagai pemenang karena "secara teknis, dia adalah satu-satunya yang berhasil membuat seluruh ruangan hening dan datar." Logika yang sempurna dalam ketidaklogisannya.
+
+## Kebenaran di Balik Layar (yang Ternyata Lebih Konyol)
+
+Belakangan, terungkap kebenaran yang jauh lebih prosaik dan, tentu saja, lebih konyol. Tantangan ini sama sekali tidak dimulai oleh Bu RT. Video Bu RT hanyalah interpretasi beliau terhadap video *asli* yang tak sengaja tersebar: rekaman cucu Pak Herman yang berusia tujuh tahun, Dodo, yang sedang mencoba *challenge* menahan tawa sambil menonton kartun. Sialnya, di latar belakang, televisi sedang memutar video klip dangdut lawas. Dodo, yang saat itu sedang sakit gigi parah, terekam dengan ekspresi datar menahan sakit sambil diiringi musik dangdut. Video buram berkualitas rendah itu salah dikirim oleh Pak Herman ke grup WhatsApp kompleks (niatnya mau dikirim ke dokter gigi Dodo). Warga yang melihatnya salah mengartikan ekspresi sakit gigi Dodo sebagai *performance art* yang disengaja, dan lahirlah Tantangan Karaoke Berwajah Datar.
+
+Hadiah yang diterima Pak Broto? Sebuah piala plastik bertuliskan "Juara III Lomba Tarik Tambang HUT RI ke-68" yang cat emasnya sudah mengelupas di beberapa bagian. Pak Herman menemukannya saat membersihkan gudang.
+
+Kehidupan di Melati Asri III perlahan kembali ke ritme normalnya yang membosankan. Tapi kadang-kadang, saat melintas di depan "Nada Ceria Karaoke", saya masih bisa mendengar samar-samar suara sumbang yang dinyanyikan dengan semangat, diiringi tatapan kosong. Dan diam-diam, di depan cermin kamar mandi, saya melatih ekspresi datar saya. Bukan untuk apa-apa, hanya untuk berjaga-jaga. Siapa tahu ada tantangan baru yang lebih aneh muncul besok pagi. Di kompleks ini, segalanya mungkin terjadi.
+
+---
+**Illustration:** "A dimly lit, slightly shabby karaoke room. In the center, a middle-aged man in an ill-fitting suit (Budi) is awkwardly holding a microphone, attempting to sing with a completely flat, constipated facial expression while the karaoke screen shows energetic, colorful lyrics for a cheerful pop song. Around him, other characters watch with varying degrees of bizarre focus: an old man (Pak Purnomo) staring blankly ahead like a statue, a goth teenager (Siska) nodding slowly with ironic detachment, and a determined-looking housewife (Ibu Wati) glaring competitively. The room's decor is tacky, with peeling wallpaper and a sad-looking disco ball."

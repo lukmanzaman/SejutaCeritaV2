@@ -1,0 +1,68 @@
+# Balada Perenang Rasa Kaldu Ayam di Kolam Tirta Gizi Seimbang
+
+Pak Teguh Sastrokusumo, pensiunan ahli teknologi pangan yang kini mendedikasikan hidupnya pada interpretasi literal komposisi makanan ringan, mendapati dirinya dalam kesulitan. Bukan kesulitan finansial atau rumah tangga, melainkan kesulitan akuatik yang sangat spesifik: beliau terjebak di lintasan "Mononatrium Glutamat" Kolam Renang Tirta Gizi Seimbang, sementara saingan abadinya, Bu Retno Pewita, melesat di lintasan "Pemanis Buatan Sakarin & Siklamat" dengan kecepatan yang mencurigakan. Ini adalah babak final Kejuaraan Renang Antar-Komposisi Kecamatan Suka Maju ke-7, dan Pak Teguh merasa ada yang tidak beres dengan daya apung MSG hari ini.
+
+## ## Gelegak Air Rasa Gurih di Lintasan Empat
+
+"Terlalu gurih," gumam Pak Teguh sambil terbatuk, menelan sedikit air kolam yang rasanya memang persis seperti kaldu ayam instan favoritnya, hanya saja lebih encer dan mengandung kaporit. Air di lintasan Mononatrium Glutamat (MSG) memang terkenal karena kemampuannya meningkatkan sensasi... yah, sensasi *berenang*. Perenang di lintasan ini sering melaporkan pengalaman yang lebih intens, warna di sekitar tampak lebih cerah, dan desir air terdengar lebih merdu. Masalahnya, hari ini sensasi intens yang dirasakan Pak Teguh adalah sensasi ingin tenggelam perlahan sambil merenungkan pilihan camilan pra-lombanya.
+
+Seharusnya beliau memilih biskuit gandum utuh (komposisi: Tepung Gandum Utuh (65%), Minyak Nabati (mengandung Antioksidan TBHQ), Gula, Sirup Fruktosa, Pengembang (Amonium Bikarbonat & Natrium Bikarbonat), Garam, Ekstrak Malt, Perisa Sintetik Susu). Komposisi yang solid, dapat diandalkan, nyaris tanpa kontroversi kecuali perdebatan sengit di forum daring ibu-ibu PKK mengenai dampak jangka panjang TBHQ pada warna gorden. Tapi tidak, pagi ini beliau tergoda oleh keripik kentang rasa barbekyu edisi terbatas (Komposisi: Kentang (62%), Minyak Kelapa Sawit, Bumbu Rasa Barbekyu (mengandung Gula, Garam, Penguat Rasa Mononatrium Glutamat (MSG), Bubuk Bawang Putih, Bubuk Bawang Merah, Ekstrak Ragi (mengandung Gluten), Pewarna Alami Karamel III, Antioksidan Asam Askorbat))).
+
+Itu dia! MSG! Ditambah lagi Ekstrak Ragi yang mengandung Gluten! Kombinasi fatal yang kini membuatnya merasa seperti sebongkah tahu yang mencoba berenang gaya kupu-kupu di lautan kecap asin. Sementara itu, di lintasan enam, Bu Retno melaju seperti torpedo yang baru saja menikmati minuman energi berkafein tinggi (yang mungkin memang benar dilakukannya, mengingat reputasinya yang agak liberal dalam menafsirkan aturan doping komposisi).
+
+"Pak Teguh tampak kepayahan di lintasan MSG!" seru komentator lomba, Pak Bambang Sujiwo, seorang mantan pustakawan yang menemukan panggilan sejatinya dalam mengomentari lomba renang absurd ini. Suaranya menggelegar dari pengeras suara toa model lama yang kadang mengeluarkan bunyi statis mirip suara penggorengan. "Apakah ini efek samping dari interaksi MSG dengan residu Pengemulsi Lesitin Kedelai dari perenang sebelumnya? Atau jangan-jangan, Pak Teguh lupa membaca tanggal kedaluwarsa keripik kentangnya?"
+
+## ## Filosofi Camilan dan Hidrodinamika Sintetis
+
+Kejuaraan Renang Antar-Komposisi Kecamatan Suka Maju bukanlah sekadar lomba adu cepat di air. Ini adalah sebuah perayaan, sebuah pembuktian, sebuah arena filosofis di mana manusia menguji batas kemampuan fisik mereka yang dipengaruhi—atau setidaknya *diyakini* dipengaruhi—oleh zat-zat aditif yang mereka konsumsi beberapa jam sebelumnya.
+
+Ide ini dicetuskan oleh almarhum Pak Lurah Purnomo, seorang visioner yang percaya bahwa setiap komponen dalam daftar komposisi makanan memiliki "getaran energetik" yang unik dan dapat dimanfaatkan untuk tujuan atletik. Beliau jugalah yang menggagas pembangunan Kolam Renang Tirta Gizi Seimbang, sebuah mahakarya arsitektur akuatik di mana setiap lintasan memiliki sistem sirkulasi air terpisah yang secara berkala 'diinfuskan' dengan esens—tentu saja bukan bahan kimia sebenarnya, melainkan representasi vibrasionalnya, sebuah konsep yang Pak Lurah klaim dapatkan dalam mimpi setelah makan tiga bungkus mi instan rasa kari ayam spesial.
+
+Lintasan satu, misalnya, adalah lintasan "Air Murni & Mineral", dianggap sebagai lintasan netral, membosankan, dan biasanya hanya diisi oleh pemula atau mereka yang sedang menjalani diet komposisi ketat. Lintasan dua, "Gula & Sirup Jagung Fruktosa Tinggi", terkenal licin dan membuat perenang merasa sedikit lengket tapi penuh energi di 25 meter pertama, sebelum akhirnya kehabisan tenaga secara dramatis. Lintasan tiga, "Asam Sitrat & Pengatur Keasaman Lainnya", airnya terasa sedikit kesat dan konon mempertajam fokus mental, meski beberapa perenang melaporkan sensasi geli aneh di ujung jari kaki.
+
+Lintasan empat, "MSG & Penguat Rasa Lainnya" (termasuk IMP dan GMP), adalah lintasan Pak Teguh saat ini. Lintasan lima, "Pewarna Makanan (Alami & Sintetis)", adalah lintasan paling flamboyan; airnya sering berubah warna secara acak (hari ini nuansa kuning matahari dari Tartrazin CI 19140 bercampur dengan biru cemerlang dari Biru Berlian FCF CI 42090, menghasilkan warna hijau alga yang kurang menarik) dan konon memengaruhi *mood* perenang. Lintasan enam, "Pemanis Buatan (Sakarin, Siklamat, Aspartam, dll.)", tempat Bu Retno berjaya, dikenal memberikan akselerasi awal yang luar biasa tapi dengan risiko 'aftertaste' aneh pada kulit setelah berenang. Lintasan tujuh, "Pengawet (Benzoat, Sorbat, Sulfit)", cenderung membuat perenang merasa lebih 'awet' staminanya, tapi gerakannya sedikit lebih kaku. Dan lintasan delapan, "Pengemulsi & Penstabil (Lesitin, Gom, Karagenan)", memiliki viskositas air yang sedikit lebih tinggi, bagus untuk latihan beban tapi buruk untuk kecepatan.
+
+Pak Teguh adalah penganut puritanisme komposisi. Beliau percaya pada sinergi alami bahan-bahan dan menghindari lintasan sintetis seperti lintasan lima dan enam. Baginya, kemenangan sejati adalah mencapai garis finis dengan gaya yang elegan, didukung oleh harmoni antara tubuh dan, katakanlah, efek anti-penggumpalan Silikon Dioksida yang wajar dari garam meja pada camilannya.
+
+Bu Retno, sebaliknya, adalah seorang pragmatis radikal. Baginya, yang penting adalah menang, tak peduli harus berenang di lintasan Sakarin sambil mengenakan baju renang yang ditenun dari serat mikro yang diresapi ekstrak Ginkgo Biloba (yang tidak ada dalam daftar komposisi makanan mana pun, sebuah celah hukum yang sering diperdebatkan).
+
+## ## Keripik Kentang, Ekstrak Ragi, dan Epifani Bawah Air
+
+Kembali ke lintasan empat yang gurih. Pak Teguh mulai panik. Napasnya tersengal. Setiap kayuhan terasa berat, seolah air MSG itu secara aktif mencoba menariknya ke dasar kolam untuk dijadikan bahan dasar sup. Bu Retno sudah hampir menyentuh dinding finis. Para penonton bersorak-sorai, sebagian besar untuk Bu Retno, sebagian kecil meneriakkan saran komposisi alternatif untuk Pak Teguh ("Coba wafer vanila, Pak! Ada Natrium Bikarbonatnya!").
+
+Dalam keputusasaannya, Pak Teguh melakukan kesalahan fatal: beliau mencoba mengambil napas saat wajahnya masih setengah terendam air kaldu ayam sintetis itu. Seteguk air MSG plus kaporit plus residu Tartrazin dari lintasan sebelah masuk ke kerongkongannya. Rasanya... kompleks. Ada gurih yang dominan, sedikit manis dari sisa Sakarin yang terbawa arus, nuansa asam dari Asam Sitrat yang entah bagaimana menyeberang batas lintasan, dan jejak samar aroma barbekyu dari napasnya sendiri.
+
+Dan kemudian, sesuatu yang aneh terjadi. Sesuatu yang berhubungan dengan Ekstrak Ragi (mengandung Gluten) dari keripik kentang terkutuk itu. Pak Teguh pernah membaca sebuah artikel di jurnal *pseudo-science* favoritnya, "Pangan & Fenomena Paranormal", yang mengklaim bahwa kombinasi spesifik gluten ragi dengan stimulan rasa umami poten seperti MSG, di bawah kondisi tekanan hidrostatik tertentu (seperti saat hampir tenggelam di kolam renang kecamatan), dapat memicu aktivasi sementara gen-gen dorman peninggalan evolusi akuatik purba. Tentu saja beliau menganggap artikel itu omong kosong belaka. Sampai sekarang.
+
+Tiba-tiba, Pak Teguh merasa sensasi menggelitik di lehernya, tepat di bawah rahang. Bukan gatal biasa, tapi seperti... insang imajiner yang mencoba berfungsi. Beliau tidak benar-benar menumbuhkan insang, tentu saja—itu terlalu tidak masuk akal bahkan untuk standar Kecamatan Suka Maju—tetapi persepsinya tentang oksigen berubah. Beliau merasa bisa 'menyerap' oksigen terlarut langsung dari air kolam MSG yang kaya itu. Kebutuhannya untuk mengambil napas ke permukaan mendadak lenyap.
+
+"Luar biasa!" seru Pak Bambang Sujiwo dari menara komentator. "Pak Teguh tiba-tiba berhenti menggapai-gapai! Beliau tampak... tenang? Apakah beliau menyerah? Atau ini strategi baru yang melibatkan meditasi bawah air rasa kaldu?"
+
+Pak Teguh tidak meditasi. Beliau sedang mengalami epifani fisiologis. Dengan 'insang' barunya, beliau tidak perlu lagi membuang waktu dan energi untuk mengangkat kepala. Beliau bisa fokus sepenuhnya pada kayuhan dan tendangan. Tubuhnya terasa lebih ringan, mungkin karena efek plasebo, atau mungkin MSG memang punya efek samping mengurangi densitas tubuh jika dikonsumsi secara internal *di dalam* kolam renang.
+
+Dengan tenaga baru yang bersumber dari kombinasi absurd Ekstrak Ragi, MSG, kepanikan, dan mungkin sedikit delusi, Pak Teguh meluncur di bawah air. Beliau melewati Bu Retno—yang sedang sibuk menyesuaikan kacamata renangnya yang berhiaskan kristal Swarovski imitasi—tanpa menimbulkan riak sedikit pun. Gerakannya halus, efisien, nyaris seperti belut listrik yang sedang menyamar jadi pensiunan ahli teknologi pangan.
+
+## ## Garis Finis Rasa Campur Aduk dan Kontroversi Gluten
+
+Pak Teguh menyentuh dinding finis sepersekian detik sebelum Bu Retno. Keheningan sesaat menyelimuti Kolam Renang Tirta Gizi Seimbang, hanya dipecahkan oleh suara statis dari toa Pak Bambang yang sepertinya ikut terkejut.
+
+"Saya... saya tidak percaya apa yang saya lihat!" pekik Pak Bambang akhirnya. "Pak Teguh Sastrokusumo, dari posisi nyaris tenggelam, berhasil menyalip Bu Retno Pewita di meter terakhir! Sebuah *comeback* yang akan tercatat dalam sejarah komposisi pangan dan olahraga renang kecamatan!"
+
+Pak Teguh muncul ke permukaan, terengah-engah bukan karena lelah, tapi karena 'insang' imajinernya mendadak nonaktif begitu tekanan hidrostatik berkurang. Sensasi menggelitik di lehernya hilang, digantikan rasa gurih MSG yang menetap di lidahnya. Beliau menatap Bu Retno, yang memasang ekspresi campuran antara tidak percaya dan curiga.
+
+"Bagaimana... bagaimana Anda melakukannya?" desis Bu Retno, air dari lintasan Pemanis Buatan menetes dari ujung hidungnya yang mancung. "Lintasan MSG seharusnya membuat Anda lamban dan kontemplatif di akhir!"
+
+Pak Teguh hanya tersenyum tipis. "Rahasia dapur, Bu Retno," jawabnya misterius. "Atau lebih tepatnya, rahasia bungkus keripik kentang."
+
+Tentu saja, kemenangan Pak Teguh tidak lepas dari kontroversi. Tim Bu Retno segera mengajukan protes resmi, menuduh Pak Teguh menggunakan "zat peningkat performa non-standar yang berasal dari interaksi gluten dan umami dalam medium akuatik terklorinasi." Mereka menuntut tes urine, tes air liur, dan tes air kolam dari lintasan empat.
+
+Panitia lomba, yang terdiri dari Pak RT, seorang guru yoga paruh waktu, dan pemilik toko kelontong "Sumber Rejeki" (yang kebetulan sponsor utama keripik kentang rasa barbekyu edisi terbatas), mengadakan sidang darurat. Setelah perdebatan sengit selama tiga jam—yang sebagian besar dihabiskan untuk membahas apakah gluten bisa dianggap doping jika efeknya hanya muncul saat perenang hampir tenggelam—mereka mencapai keputusan.
+
+Keputusannya? Hasil lomba disahkan, tetapi dengan catatan kaki sepanjang dua paragraf yang menjelaskan "Fenomena Gluten-MSG Akuatik Temporer" (FGMAT) sebagai kejadian unik yang tidak dapat direplikasi dan kemungkinan besar tidak akan terjadi lagi, kecuali jika ada yang mau secara sukarela mencoba hampir tenggelam di lintasan MSG setelah makan keripik kentang yang sama. Selain itu, Ekstrak Ragi (mengandung Gluten) ditambahkan ke dalam daftar "Komposisi Berpotensi Meningkatkan Performa Secara Situasional dan Absurd" yang harus dideklarasikan oleh perenang sebelum lomba.
+
+Pak Teguh menerima piala kemenangannya—sebuah piala berbentuk biskuit Marie emas raksasa—dengan perasaan campur aduk. Beliau menang, ya, tapi kemenangannya terasa sedikit... tercemar. Bukan oleh kaporit atau MSG, tapi oleh kesadaran bahwa beliau telah mengandalkan sebuah fenomena yang bahkan lebih aneh dari konsep Kejuaraan Renang Antar-Komposisi itu sendiri.
+
+Malam itu, sambil mengoleskan salep anti-iritasi rasa mentol (komposisi: Vaselin Album, Menthol, Champora, Minyak Eucalyptus), Pak Teguh merenung. Mungkin sudah saatnya mencoba lintasan lain. Lintasan "Air Murni & Mineral", misalnya. Membosankan memang, tapi setidaknya tidak ada risiko menumbuhkan insang imajiner atau merasakan dorongan tak tertahankan untuk berenang seperti sepotong kaldu blok. Atau mungkin... mungkin beliau akan mencoba wafer vanila saran penonton tadi. Natrium Bikarbonat terdengar cukup menjanjikan untuk daya apung. Ya, besok beliau akan mulai riset komposisi wafer vanila. Petualangan di dunia hidrodinamika pangan masih panjang.
+
+---
+**Illustration:** "An overhead shot of a swimming pool lane labeled 'Mononatrium Glutamat' with murky, slightly shimmering water. A middle-aged Indonesian man, Pak Teguh, wearing old-fashioned swim cap and goggles, is swimming underwater with surprising speed, a faint, almost invisible shimmer around his neck suggesting gills. In the next lane, 'Pemanis Buatan Sakarin', another swimmer, Bu Retno, looks back in bewildered frustration. The pool tiles have faded nutritional information symbols etched on them."

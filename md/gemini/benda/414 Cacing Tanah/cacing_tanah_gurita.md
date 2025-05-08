@@ -1,0 +1,50 @@
+# Protokol Lendir Lintas Lembaga
+
+## Kantor yang Lebih Gelap dari Perut Cacing
+
+Barnaby Button menghabiskan sebagian besar hidupnya di sebuah ruangan tanpa jendela yang secara teori adalah kantor, tetapi secara praktis lebih mirip lemari arsip yang kebetulan memiliki meja dan kursi. Ia bekerja di Departemen Pengelolaan Fauna Bawah Tanah (DPFBT), sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri. Tugas utama Barnaby, sejauh yang ia pahami dari tumpukan memo setinggi lutut yang menghiasi mejanya, adalah mengklasifikasikan, mengarsipkan, dan sesekali menatap dengan penuh kebingungan spesimen-spesimen yang dikirimkan dari lapangan—yang dalam konteks DPFBT, berarti dari bawah tanah secara harfiah.
+
+DPFBT memiliki sistem komunikasi antarlembaga yang, dalam kata-kata kepala departemen yang selalu tampak setengah tertidur, "efisien secara konseptual". Sistem ini melibatkan merpati pos yang telah dimodifikasi secara genetik untuk memiliki rasa arah yang sedikit lebih baik dari rata-rata batu bata, namun sayangnya, juga cenderung mengalami disleksia spasial akut saat cuaca mendung atau ketika ada serial TV menarik yang sedang tayang. Akibatnya, pertukaran formulir antar departemen seringkali berakhir dengan tingkat akurasi yang lebih rendah daripada ramalan cuaca yang dibuat oleh seekor tupai mabuk. Hari itu, formulir krusial 'Spesimen Baru 7B-Omega' dari Departemen Kelautan (DK) yang seharusnya berisi data seekor kepiting langka, entah bagaimana tertukar dengan formulir DPFBT tentang varian baru cacing tanah yang ditemukan di bawah lapangan golf pensiunan. Merpati pos yang bertanggung jawab terlihat terakhir kali mencoba mengantarkan surat cinta ke sebuah patung di taman kota.
+
+## Kedatangan Spesimen yang Agak Terlalu Berkaki
+
+Pagi itu dimulai seperti biasa bagi Barnaby: dengan secangkir kopi yang rasanya seperti air bekas cucian kaus kaki dan suara dengungan samar dari lampu neon yang sepertinya sedang mempertimbangkan untuk pensiun dini. Kemudian, sebuah paket tiba. Bukan paket biasa berisi tabung sampel tanah atau toples berisi sesuatu yang menggeliat samar, melainkan sebuah kotak styrofoam besar yang basah dan berbau amis mencurigakan. Di atasnya tertempel formulir 7B-Omega DPFBT, dengan tulisan tangan tergesa-gesa: "Spesimen: *Lumbricus Gigantus - Varian Tentakel*. Catatan: Agak aktif. Butuh lingkungan lembap."
+
+Barnaby, sebagai pegawai yang patuh pada prosedur meskipun prosedur itu seringkali tampak ditulis oleh komite yang terdiri dari birokrat linglung dan seekor lemur, membuka paket itu dengan hati-hati. Di dalamnya, dalam sebuah tangki akrilik kecil yang jelas-jelas tidak memadai dan sedikit bocor, meringkuk seekor... sesuatu. Sesuatu itu berwarna kecoklatan, berlendir, dan memiliki delapan lengan panjang yang bergerak-gerak resah. Matanya yang besar dan cerdas menatap Barnaby dengan ekspresi yang bisa diartikan sebagai campuran antara kepanikan eksistensial dan kejengkelan mendalam karena terjebak dalam birokrasi antarspesies.
+
+"Hm," gumam Barnaby, membolak-balik manual prosedur DPFBT setebal kamus. "Klasifikasi cacing tanah. Langkah satu: ukur panjang total saat spesimen dalam keadaan relaks dan menggeliat lurus." Ia menatap makhluk di dalam tangki, yang jelas tidak tampak relaks dan sama sekali tidak berbentuk lurus. "Ini mungkin akan sedikit rumit." Ia mencoba meraih pita ukur, sementara makhluk itu menyusut ke sudut tangki, delapan lengannya melambai-lambai seolah berkata, "Jangan sentuh aku dengan benda aneh itu, primata aneh!"
+
+## Di Sisi Lain Pagar Rumput Laut
+
+Sementara itu, beberapa kilometer jauhnya, di Akuarium Kota Megah nan Agung, terjadi kebingungan serupa, meskipun dalam skala yang lebih kering. Dr. Aralia Finn, kepala kurator invertebrata laut yang lebih terbiasa menangani makhluk dengan jumlah lengan lebih dari dua, menatap dengan kening berkerut pada penghuni baru tangki gurita raksasa Pasifik. Spesimen baru ini, yang datang dengan formulir DK yang secara membingungkan mencantumkan "Octopus Minimalis - Varian Tanah", tampak... kurang mengesankan.
+
+Ia panjang, berwarna merah muda pucat, tidak memiliki tentakel yang jelas, dan sebagian besar waktunya dihabiskan untuk mencoba menggali ke dalam substrat pasir di dasar tangki dengan semangat yang biasanya hanya ditunjukkan oleh penggali kubur yang terlambat deadline. Pengunjung yang berharap melihat kecerdasan gurita yang terkenal malah disuguhi pemandangan sesuatu yang lebih mirip spageti hidup yang sedang mengalami krisis identitas. Seorang anak kecil bertanya kepada ibunya, "Bu, kenapa gurita itu tidak punya tangan dan terlihat sangat sedih?" Ibunya, setelah melirik papan informasi yang sama membingungkannya, hanya bisa menjawab, "Mungkin dia sedang dalam fase minimalis, Sayang."
+
+## Krisis Identifikasi dan Kekurangan Tanah Basah
+
+Kembali di DPFBT, Barnaby Button menghadapi dilema prosedural. Manualnya bersikeras bahwa *Lumbricus Gigantus* harus ditempatkan di lingkungan tanah yang lembap dengan kandungan humus tinggi. Namun, spesimen di depannya tampak jelas lebih menyukai air, bahkan air dalam tangki kecil yang bocor. Setiap kali Barnaby mencoba menawarkan segumpal tanah kompos premium (sesuai standar ISO 9001 untuk habitat cacing), makhluk itu hanya menatapnya dengan pandangan menghina sebelum menyemprotkan sedikit air ke arahnya.
+
+"Jumlah segmen tidak terdefinisi," tulis Barnaby di formulir observasi, sambil mengelap kacamatanya yang terkena cipratan. "Struktur mulut... tidak konvensional. Metode pergerakan... melibatkan terlalu banyak lengan." Ia mulai curiga bahwa mungkin ada sedikit ketidaksesuaian antara spesimen dan deskripsi formulirnya. Namun, mempertanyakan sistem adalah sesuatu yang tidak pernah diajarkan dalam pelatihan pegawai DPFBT. Yang diajarkan adalah mengisi formulir dengan benar, bahkan jika isinya terasa sama masuk akalnya dengan mencoba mengajari ikan paus bermain catur.
+
+Ia memutuskan untuk berkompromi. Mungkin 'varian tentakel' ini membutuhkan jenis tanah khusus? Tanah berpasir? Tanah liat? Atau mungkin... tanah basah? Sangat basah? Seperti... genangan air? Ia mulai menuangkan air dari ketel kantor ke dalam tangki, berharap menemukan 'titik lembap' yang ideal menurut prosedur. Makhluk itu tampak sedikit lebih tenang, meskipun masih menatap Barnaby seolah ia adalah bentuk kehidupan paling membingungkan yang pernah ditemuinya.
+
+## Momen Eureka di Antara Memo Klip Kertas
+
+Dalam keputusasaannya mencari referensi tentang 'cacing tanah akuatik bertentakel' (yang tentu saja tidak ada di arsip DPFBT), Barnaby mulai membereskan tumpukan memo di mejanya, berharap menemukan petunjuk yang terlewat. Di bawah setumpuk kertas tentang 'Optimalisasi Penggunaan Klip Kertas Jilid II' dan 'Prosedur Standar Pembuangan Ampas Kopi', terselip selembar formulir DK yang kusut, berbau samar-samar seperti laut dan keputusasaan birokratis. Formulir itu mendeskripsikan seekor gurita biasa (*Octopus vulgaris*) yang hilang dalam pengiriman antarlembaga.
+
+Tepat saat bola lampu imajiner (yang hemat energi, tentu saja) menyala di atas kepala Barnaby, telepon di mejanya berdering dengan nada yang menyiratkan urgensi tingkat rendah. Itu adalah Dr. Aralia Finn dari Akuarium Kota.
+
+"Halo, DPFBT?" suara di seberang terdengar lelah dan sedikit basah. "Ini Dr. Finn. Kami menerima spesimen Anda, 'Octopus Minimalis' itu. Masalahnya, dia... yah, dia tidak mau makan udang. Dia juga terus mencoba menggali. Dan sejujurnya, dia lebih mirip... Anda tahu... cacing?"
+
+Barnaby menatap gurita di tangkinya, yang baru saja berhasil membuka toples selai kacang yang tidak sengaja tertinggal di dekat tangki. Lalu ia menatap formulir DK yang kusut. Kemudian ke formulir DPFBT yang terisi data observasi yang semakin absurd. Perlahan, kepingan puzzle yang sangat aneh dan sedikit berlendir itu mulai menyatu di benaknya. "Saya rasa," kata Barnaby pelan, "kita mungkin perlu mengisi beberapa formulir koreksi."
+
+## Mengurai Benang Kusut Birokrasi Berlendir
+
+Proses pengembalian spesimen ke habitat (atau setidaknya departemen) yang benar ternyata jauh lebih rumit daripada proses pertukarannya. Dibutuhkan pembuatan formulir baru: 'Formulir Koreksi Kesalahan Identifikasi Spesimen Lintas Departemen Akibat Disfungsi Merpati Pos dan/atau Kecerobohan Umum 12-Alpha', yang terdiri dari dua belas halaman dan memerlukan tiga tanda tangan berbeda, salah satunya harus dari seseorang yang pangkatnya tidak lebih rendah dari 'Asisten Deputi Manajer Urusan Fauna Non-Spesifik'.
+
+Akhirnya, setelah seminggu penuh negosiasi, pengisian formulir rangkap lima, dan satu insiden kecil di mana gurita itu secara tidak sengaja meretas sistem email DPFBT dan mengirimkan memo tentang perlunya lebih banyak variasi makanan laut di kantin, pertukaran pun terjadi. Gurita itu kembali ke Akuarium Kota, di mana ia segera merayakan kebebasannya dengan membuka semua keran di ruang preparasi. Cacing tanah raksasa itu dikembalikan ke DPFBT, di mana ia segera menggali ke dalam pot tanaman hias terdekat dan menghilang dari pandangan, meninggalkan Barnaby dengan setumpuk formulir baru tentang 'Prosedur Pencarian Spesimen yang Hilang di Lingkungan Kantor'.
+
+Barnaby Button kembali ke rutinitasnya, meskipun sekarang ia sedikit lebih curiga terhadap paket yang basah dan selalu memeriksa ulang label pengiriman. Ia belajar satu hal penting dari seluruh kejadian itu: dalam dunia birokrasi, perbedaan antara cacing tanah dan gurita bisa jadi hanya selembar formulir yang salah alamat. Dan mungkin, hanya mungkin, gurita jauh lebih pintar daripada kebanyakan atasannya.
+
+---
+**Illustration:** "A flustered, nerdy office clerk named Barnaby Button, wearing thick glasses and a slightly-too-small tie, awkwardly trying to measure a frantic octopus with a tape measure on his cluttered office desk piled high with forms. The octopus, clearly unhappy in its small, leaky tank, is squirting ink directly at Barnaby's face. The scene has a comical, slightly surreal cartoonish style, set in a drab, bureaucratic office environment."

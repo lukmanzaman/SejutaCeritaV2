@@ -1,0 +1,42 @@
+# Kegemparan Hewan Pengerat di Lantai Bursa
+
+## Tentang Ambisi Ilmiah Skala Rumahan dan Gejolak Pasar yang Tak Terduga
+
+Budi Santoso adalah tipe pria yang akan Anda lupakan lima menit setelah bertemu dengannya, kecuali jika Anda kebetulan melihat isi keranjang belanjanya di toko daring, yang biasanya berisi kombinasi aneh antara makanan kucing diskon (meskipun ia tidak punya kucing) dan komponen elektronik yang tampak mencurigakan dari penjual dengan nama seperti "TeknoAjaib88". Saat ini, obsesi terbarunya adalah sebuah "Kit Kloning DIY Super Hemat" yang ia pesan setelah tiga malam berturut-turut menonton video tutorial berbahasa Rusia dengan teks terjemahan otomatis yang lebih membingungkan daripada instruksi perakitan furnitur Swedia. Targetnya? Si Gembul, hamster kesayangannya yang bulat dan filosofis, yang sebagian besar hidupnya dihabiskan untuk memikirkan makna terdalam dari roda putar.
+
+Sementara Budi sibuk dengan ambisi genetikanya di apartemen tipe studionya yang sempit—di mana aroma disinfektan bersaing sengit dengan bau mi instan kemarin—di belahan kota lain, di gedung pencakar langit berkilauan tempat "SahamSelaluNaik Inc." beroperasi, kepanikan jenis lain sedang merebak. Saham perusahaan, yang biasanya melaju mulus ke atas seperti balon helium yang lepas, tiba-tiba terjun bebas laksana batu bata yang dijatuhkan dari lantai 50.
+
+Pak Hartono, CEO sekaligus Kepala Departemen Feng Shui Tidak Resmi perusahaan, mondar-mandir di ruang rapat mewahnya. Karpet hijaunya yang seharusnya menyerap energi negatif tampak kewalahan. "Ini pasti gara-gara dispenser air!" serunya, menunjuk ke sudut ruangan dengan jari gemetar yang masih berbekas noda *bubble tea* rasa alpukat favoritnya. "Saya sudah bilang, posisi menghadap barat daya itu buruk untuk arus kas! Buruuuk!"
+
+Tidak ada yang berani membantah. Mereka terlalu sibuk menatap layar gawai masing-masing yang menampilkan grafik merah menukik tajam, sebuah pemandangan yang lebih menakutkan daripada tagihan kartu kredit setelah libur panjang.
+
+## Invasi Miniatur dan Algoritma yang Terlalu Peka
+
+Kembali ke laboratorium darurat Budi (baca: meja dapur), sesuatu yang ajaib sekaligus mengkhawatirkan terjadi. Kit Kloning DIY Super Hemat, yang lebih mirip mainan anak-anak daripada peralatan ilmiah canggih, ternyata berfungsi. Di dalam tabung reaksi bekas selai kacang, sesosok makhluk kecil berbulu cokelat menggeliat. Gembul 2.0 telah lahir.
+
+Masalahnya, kit itu tampaknya sedikit terlalu efektif. Keesokan paginya, Budi menemukan Gembul 3.0 mengintip dari balik tumpukan kaus kaki kotor, dan Gembul 4.0 sedang mencoba mengunyah kabel *charger* laptopnya. Menjelang sore, apartemen Budi sudah lebih mirip penitipan hamster daripada tempat tinggal manusia. Klon-klon Gembul ini, meskipun identik secara fisik, memiliki satu kebiasaan baru yang tidak dimiliki Gembul asli: mereka sangat tertarik pada kilauan layar laptop Budi dan sensasi mengunyah kabel.
+
+Di kantor, situasi semakin genting. Saham terus anjlok. Teori konspirasi beredar lebih cepat daripada gosip di grup WhatsApp ibu-ibu kompleks. Ada yang menyalahkan peretas dari negara antah-berantah, ada yang menuding sabotase dari "UntungTerus Corp.", rival abadi mereka, bahkan ada yang curiga ini semua ulah alien yang bosan memainkan pasar saham galaksi lain. Pak Hartono, setelah berkonsultasi dengan guru spiritual via Zoom, memutuskan bahwa solusinya adalah mengecat ulang dinding lobi menjadi warna ungu lavender dan memindahkan semua tanaman kaktus ke toilet pria.
+
+Budi, tentu saja, terlalu sibuk mencoba menggiring lusinan hamster kloning kembali ke kandang darurat (baca: kardus bekas televisi) untuk memikirkan krisis perusahaan. Namun, sebuah detail kecil mulai mengusiknya. Setiap kali salah satu Gembul junior berhasil menyelinap dan 'bermain' dengan laptopnya—menginjak-injak keyboard dengan kaki mungilnya atau menggesek-gesekkan hidungnya ke *touchpad*—aplikasi saham "SahamSelaluNaik SuperTrader Pro Max Plus" miliknya yang selalu terbuka (karena Budi lupa cara menutupnya) mengeluarkan bunyi 'bip' aneh dan menampilkan notifikasi transaksi yang tak ia mengerti. Ia mengabaikannya, menganggapnya sebagai *bug* biasa, sama seperti ia mengabaikan tanggal kedaluwarsa pada susu di kulkasnya.
+
+## Dari Serbuk Gergaji ke Pencerahan Finansial
+
+Kepanikan di SahamSelaluNaik Inc. mencapai puncaknya ketika nilai saham mereka hampir menyentuh level harga es teh manis di warteg. Pak Hartono sudah mulai menyusun rencana darurat: mengubah kantor menjadi pusat yoga korporat. Sementara itu, Budi akhirnya berhasil mengumpulkan sebagian besar klon Gembul (ia curiga beberapa sudah memulai koloni baru di bawah sofa) ketika ia menyadari pola yang mengerikan.
+
+Setiap kali seekor hamster menginjak tombol tertentu (yang secara kebetulan adalah kombinasi 'Alt+F4+Jual Semua Sekarang Juga'), aplikasi SuperTrader Pro Max Plus miliknya—yang terhubung langsung ke sistem internal perusahaan karena Budi pernah iseng mengutak-atik pengaturannya saat bosan—akan mengeksekusi perintah jual dalam skala mikro. Masalahnya, karena ada *puluhan* hamster yang melakukan ini secara acak dan terus-menerus, efek kumulatifnya menciptakan gelombang penjualan masif yang membuat algoritma pasar panik, yang kemudian memicu penjualan panik lainnya, menciptakan spiral kehancuran finansial yang dipicu oleh hewan pengerat.
+
+Ini bukan *bug*. Ini adalah kekacauan algoritmik berbasis hamster. Pencerahan ini datang pada Budi saat ia sedang membersihkan serbuk gergaji dari keyboard-nya, sebuah momen surealis yang membuatnya mempertanyakan pilihan hidupnya, terutama keputusannya membeli kit kloning dari penjual bernama "TeknoAjaib88".
+
+## Operasi Biji Bunga Matahari dan Kesimpulan yang Agak Lengket
+
+Menyadari bahwa ialah—atau lebih tepatnya, keturunan genetik hamster kesayangannya—penyebab potensi kebangkrutan perusahaannya (dan mungkin sedikit guncangan pada ekonomi nasional), Budi dilanda kepanikan tingkat baru. Ia harus membalikkan keadaan. Tapi bagaimana? Menjelaskan situasi sebenarnya kepada Pak Hartono hanya akan menghasilkan perintah untuk memanggil pembasmi hama dan konsultan *feng shui* baru.
+
+Maka, dimulailah "Operasi Biji Bunga Matahari". Budi, dengan kecerdikan yang lahir dari keputusasaan, mulai menggunakan biji bunga matahari dan selai kacang untuk menggiring para hamster agar menginjak kombinasi tombol 'Ctrl+Z+Beli Lagi Dong!' (ia menemukan tombol ini setelah tak sengaja menumpahkan kopi ke keyboard). Prosesnya kacau balau. Ada hamster yang terjebak di dalam *printer*, ada yang mencoba bersarang di dalam CPU, dan Gembul asli hanya bisa menonton dari dalam rodanya dengan tatapan 'sudah kubilang ini ide buruk'.
+
+Ajaibnya, atau mungkin karena pasar sudah mencapai titik terendahnya dan siap memantul kembali seperti bola bekel, strategi hamster Budi mulai menunjukkan hasil. Grafik saham perlahan merangkak naik. Di kantor, Pak Hartono, yang baru saja selesai mengawasi pengecatan dinding lobi menjadi ungu, melihat perubahan itu. "Lihat! Saya bilang juga apa! Ungu lavender memang warna keberuntungan tahun ini!" serunya penuh kemenangan, sama sekali tidak menyadari bahwa pemulihan ekonomi perusahaannya didalangi oleh pasukan hewan pengerat mini.
+
+Pada akhirnya, saham SahamSelaluNaik Inc. kembali stabil, meskipun tidak setinggi sebelumnya. Budi berhasil menyumbangkan sebagian besar klon Gembul ke toko hewan (dengan cerita karangan tentang "proyek sains sekolah yang sedikit kebablasan"), menyisakan Gembul asli dan satu klon paling bandel yang ia namai Gembul Omega. Pak Hartono, yakin bahwa keberuntungan telah kembali, membatalkan rencana pusat yoga dan malah memesan patung hamster raksasa dari giok untuk diletakkan di lobi. Budi mendapatkan bonus kecil atas "ketenangannya di bawah tekanan", yang ia gunakan untuk membeli kandang hamster yang lebih besar dan mungkin, hanya mungkin, kit pembuatan bir rumahan. Dunia keuangan selamat, untuk saat ini, dari ancaman hewan pengerat. Tapi siapa tahu apa yang akan terjadi jika Budi memutuskan untuk mengkloning ikan cupangnya?
+
+---
+**Illustration:** "A chaotic office scene where dozens of identical hamsters are running wild over keyboards and desks. In the center, a flustered man in a cheap suit (Budi) is frantically trying to lure the hamsters with sunflower seeds towards a laptop displaying plummeting stock charts. In the background, a clueless boss (Pak Hartono) is happily sipping avocado bubble tea while admiring a newly painted lavender wall, oblivious to the hamster-induced financial crisis."

@@ -1,0 +1,40 @@
+# Evolusi Lembap Bapak Prawoto
+
+## Era Baru Konsumsi dan Kondensasi
+
+Bapak Prawoto bukanlah tipe orang yang mudah terpengaruh tren. Setidaknya, itulah yang selalu dia katakan pada cermin setiap pagi sambil mengoleskan pasta gigi rasa arang aktif yang katanya bisa memutihkan gigi sekaligus menyerap energi negatif dari mimpi buruk semalam. Namun, dua hal berhasil menembus benteng skeptisismenya yang kokoh: diet paleo dan sebuah jaket hujan berwarna kuning menyilaukan yang diklaim penjualnya "dirancang dengan teknologi aerodinamis anti-gravitasi ringan." Tentu saja klaim terakhir itu sedikit berlebihan, mengingat jaket itu terasa lebih berat dari rata-rata anak tapir yang sehat, tapi warnanya memang sungguh, sungguh kuning.
+
+Diet paleo, baginya, adalah panggilan jiwa. Kembali ke akar, menyantap apa yang disantap leluhur kita di gua-gua prasejarah—minus kutu rambut raksasa dan risiko diterkam Smilodon saat mencari buah beri liar di supermarket terdekat. Menu hariannya kini berkisar pada daging panggang (tanpa bumbu modern seperti garam, karena leluhur rupanya lebih suka makanan hambar), sayuran mentah (yang sering membuatnya merasa seperti kelinci percobaan), dan kacang-kacangan (yang harus ia pecahkan sendiri dengan batu yang ia temukan di taman kota, demi otentisitas). "Ini bukan sekadar diet," katanya pada Pak RT yang kebetulan lewat saat dia sedang menggerogoti tulang iga sebesar gagang sapu di teras rumah, "Ini adalah *gaya hidup*." Pak RT hanya mengangguk sopan sambil mempercepat langkahnya.
+
+Sementara itu, jaket hujan kuning itu adalah akuisisi terbarunya. Dibeli dari sebuah toko daring bernama "Perlengkapan Petualang Antar-Dimensi (Diskon Akhir Pekan!)", jaket itu memiliki deskripsi produk yang menjanjikan perlindungan dari "hujan asam, hujan meteorit skala mikro, dan tatapan iri tetangga." Bahan jaket itu terasa aneh, semacam perpaduan karet, plastik daur ulang, dan sesuatu yang licin dan sedikit berlendir yang tidak ingin Prawoto pikirkan terlalu dalam. Di label bagian dalam, tertulis samar-samar: *Komposisi: 80% Polivinil Primal, 20% Ekstrak Embun Fosil.* Prawoto mengabaikannya, menganggapnya sebagai jargon pemasaran yang sok keren.
+
+## Gejala Prasejarah di Tengah Hujan Tropis
+
+Keanehan dimulai pada suatu Selasa sore yang basah. Hujan turun sederas gosip di grup WhatsApp ibu-ibu kompleks. Prawoto, dengan bangga mengenakan jaket kuningnya, memutuskan untuk berjalan-jalan sore—sebuah ritual paleo yang katanya bisa meningkatkan kadar testosteron purba atau semacamnya. Saat tetesan air hujan pertama mengenai tudung jaketnya, Prawoto merasakan sensasi aneh. Bukan dingin, bukan basah, melainkan semacam... sengatan listrik statis yang menggelitik di sekujur tubuhnya.
+
+Awalnya dia mengabaikannya. Mungkin hanya efek samping dari brokoli mentah yang dia makan untuk makan siang. Tapi semakin lama dia berjalan di bawah hujan, sensasi itu semakin kuat. Dunia di sekitarnya tampak berbeda. Warna-warna menjadi lebih tajam, bau tanah basah terasa menusuk hidung dengan intensitas baru, dan suara klakson mobil di kejauhan terdengar seperti raungan binatang buas yang terluka.
+
+Lalu dorongan itu datang. Dorongan kuat untuk *berburu*. Seekor kucing belang oranye melintas di depannya, berjalan santai seolah tidak peduli pada hukum rimba perkotaan. Tanpa sadar, Prawoto mendapati dirinya berjongkok, mata menyipit, otot-ototnya menegang. Tangannya meraih payung lipat di sakunya, menggenggamnya erat seperti tombak. Kucing itu menoleh, menatap Prawoto dengan pandangan menghina khas felin, lalu menjilat kakinya dengan acuh tak acuh sebelum berlalu. Prawoto menghela napas, merasa sedikit konyol. "Efek diet," gumamnya. "Pasti proteinnya mulai bekerja."
+
+Namun, kejadian serupa terus berulang setiap kali dia memakai jaket kuning itu di tengah hujan. Suatu kali, dia hampir saja menerkam tukang pos yang sedang mengantarkan surat, hanya karena tas oranye yang dibawanya mengingatkannya pada warna mangsa buruan hipotetis. Di lain waktu, dia tertangkap basah sedang menggeram pada patung rusa di taman kota. Rekan-rekan kerjanya mulai berbisik, menyebutnya "Si Manusia Gua Kantoran." Istrinya mulai menyembunyikan steak mentah di bagian paling belakang kulkas.
+
+## Label Kecil dengan Konsekuensi Besar
+
+Puncaknya terjadi saat acara "Pesta Barbekyu Paleo Komunitas" yang diadakan (ironisnya) di bawah tenda anti-badai karena hujan tak kunjung reda. Prawoto, tentu saja, hadir dengan jaket kuning kebanggaannya. Saat sedang asyik menjelaskan filosofi memanggang daging tanpa arang kepada seorang hadirin yang tampak sangat bosan, Prawoto merasakan sengatan familier itu lagi, kali ini lebih kuat dari sebelumnya.
+
+Dia merasa pandangannya kabur, lalu menajam dengan cara yang aneh. Dia bisa melihat detail serat daging di panggangan dari jarak lima meter. Dia bisa mencium aroma ketakutan dari seekor anjing pudel mini yang bersembunyi di bawah meja. Dan dia merasakan dorongan tak tertahankan untuk menantang Pak Broto, ketua panitia acara yang bertubuh tambun, untuk berebut wilayah kekuasaan—mungkin dengan adu panco atau kontes menggeram.
+
+Tepat ketika dia hendak meraung dan memukul dadanya (sebuah tindakan yang pasti akan membuatnya viral di TikTok dengan tagar #PaleoFail), sudut matanya menangkap sesuatu di bagian dalam kerah jaketnya. Label kecil yang dulu dia abaikan kini tampak bersinar redup. *Komposisi: 80% Polivinil Primal, 20% Ekstrak Embun Fosil (Mengandung Jejak DNA Neandertal Rekombinan – Aktif Saat Lembap).*
+
+"Ah," pikir Prawoto, seolah baru saja memahami mengapa roti tawar terasa begitu hambar. Jadi bukan dietnya. Bukan pula semangat leluhur yang bangkit. Itu jaketnya. Jaket hujan sialan ini, entah bagaimana, mengandung semacam pemicu genetik purba yang aktif oleh air hujan dan mungkin diperkuat oleh metabolisme berbasis dagingnya. Penjual di toko daring itu rupanya tidak sepenuhnya bercanda tentang "Petualang Antar-Dimensi." Mungkin dimensi yang dimaksud adalah dimensi waktu evolusi.
+
+## Masa Depan yang Agak Lembap
+
+Mengetahui kebenaran tidak serta-merta menyelesaikan masalah Prawoto. Dia mencoba tidak memakai jaket itu saat hujan, tapi kemudian dia basah kuyup dan kedinginan, yang menurut filosofi paleo-nya, adalah tanda kelemahan yang tidak bisa ditolerir. Dia mencoba memakai jaket itu saat tidak hujan, tapi dia hanya terlihat seperti petugas lalu lintas yang tersesat dan kepanasan.
+
+Akhirnya, Prawoto menemukan kompromi. Dia tetap memakai jaket kuningnya, tapi hanya di dalam rumah saat hujan, sambil menonton dokumenter alam di televisi. Dia menyalurkan insting berburunya dengan bermain gim *tembak-tembakan* di ponselnya dan mempraktikkan geramannya di depan cermin kamar mandi. Kadang-kadang, jika dorongan itu terlalu kuat, dia akan pergi ke supermarket, mengenakan jaketnya, dan menatap tajam ke arah rak daging beku, membayangkan dirinya sedang melacak seekor mammoth di lorong produk susu.
+
+Hidup Bapak Prawoto mungkin tidak pernah kembali normal sepenuhnya. Dia masih menjalani diet paleo, meskipun sekarang dengan sedikit lebih banyak garam dan kesadaran diri. Jaket kuningnya masih tergantung di dekat pintu, siap untuk petualangan primal berikutnya di tengah kenyamanan ruang tamunya. Dia mungkin tidak akan pernah benar-benar kembali ke akar leluhurnya, tapi setidaknya, dia tidak akan pernah kehujanan lagi—dan sesekali, menakut-nakuti kucing tetangga bisa jadi cukup memuaskan.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Bapak Prawoto, wearing a ridiculously bright yellow raincoat, crouching instinctively in a modern supermarket aisle. He's intensely staring down a freezer full of packaged meat, holding a shopping basket like a primitive spear, while another shopper pushes a cart past him with a bewildered expression. Rain is visibly streaking down the supermarket's large windows in the background."

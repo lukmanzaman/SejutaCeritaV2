@@ -1,0 +1,40 @@
+# Ekspresi Krayonik Nada Monokrom
+
+## Pertemuan Pertama dengan Kompetisi Paling Tidak Perlu Sedunia
+
+Barnaby Klepon tidak pernah meminta ini. Sungguh. Satu menit dia sedang menikmati ketenangan relatif dari teh paginya yang sedikit terlalu dingin, menit berikutnya dia sudah menandatangani formulir pendaftaran untuk "Kompetisi Tahunan Seni Vokal Akuarel Kota Kecil Kita Yang Ketiga Belas"—sebuah acara yang namanya saja sudah cukup membuat orang normal mempertanyakan kewarasan panitianya. Bagaimana ini terjadi? Melalui serangkaian kesalahpahaman yang melibatkan tetangganya yang terlalu antusias, Bu Laksmi, seekor kucing jahe bernama Oyen yang memiliki bakat luar biasa dalam menjatuhkan tumpukan kertas penting, dan ketidakmampuan Barnaby untuk mengatakan "tidak" pada siapapun yang memegang clipboard dengan ekspresi penuh harap.
+
+Kompetisi ini, seperti yang dijelaskan dengan antusiasme yang mengkhawatirkan oleh Bu Laksmi, adalah perpaduan unik—beberapa orang mungkin bilang tidak suci—antara karaoke dan melukis cat air. Peserta diharapkan memilih lagu dari daftar yang sangat terbatas (kebanyakan balada sendu tahun 80-an dan satu lagu disko yang entah bagaimana menyelinap masuk), menyanyikannya dengan penuh perasaan di depan mikrofon yang kualitasnya meragukan, sambil secara bersamaan menghasilkan karya seni cat air yang "menangkap esensi emosional" dari lagu tersebut. Barnaby, yang kemampuan menyanyinya paling bagus digambarkan sebagai "antusias tapi tidak akurat" dan pengalaman melukisnya terbatas pada membantu keponakannya mewarnai buku gambar dinosaurus, merasa kualifikasinya sedikit kurang.
+
+## Arena Absurditas dan Kuas yang Bergetar
+
+Balai serbaguna tempat kompetisi diadakan didekorasi dengan gaya yang hanya bisa disebut sebagai "ledakan di pabrik pita dan balon sisa". Panggung kecil didirikan di satu sudut, lengkap dengan mesin karaoke yang tampak seperti artefak dari peradaban yang telah lama hilang dan sebuah layar televisi tabung yang kadang-kadang menampilkan lirik, kadang-kadang hanya menampilkan semut kosmik berwarna biru. Di samping panggung, berderet kuda-kuda lukis reyot, masing-masing dilengkapi selembar kertas cat air tipis, satu set cat air murah yang warnanya cenderung menyatu menjadi lumpur coklat, dan secangkir air keruh yang mencurigakan.
+
+Dewan juri terdiri dari tiga individu yang tampak sama-sama tidak nyaman berada di sana. Ada Pak Hargono, pensiunan guru seni yang terkenal karena kritiknya yang pedas dan kecintaannya pada warna beige; Mbak Wulan, pemilik satu-satunya toko kaset di kota yang bersikeras bahwa musik mencapai puncaknya pada tahun 1987; dan Dokter Purnomo, seorang dokter gigi yang entah bagaimana selalu terpilih menjadi juri untuk setiap acara lokal, mungkin karena dia satu-satunya yang selalu datang tepat waktu. Kriteria penilaian mereka, yang dibacakan dengan nada monoton oleh seorang pria berkacamata tebal yang memperkenalkan dirinya hanya sebagai "Panitia Bagian Peraturan", melibatkan poin-poin samar seperti "koherensi audio-visual," "kedalaman palet emosional," dan "penggunaan ruang negatif yang bijaksana"—apapun artinya itu dalam konteks seseorang yang mencoba menyanyikan "Total Eclipse of the Heart" sambil panik mencoba melukis matahari terbenam yang tidak terlihat seperti tumpahan saus tomat.
+
+## Penampilan Spektakuler (dalam Arti Bencana) Barnaby
+
+Ketika giliran Barnaby tiba, lututnya terasa seperti jeli yang sudah kadaluwarsa. Dia memilih lagu yang paling tidak mengintimidasi, "Angin Malam" versi karaoke instrumental yang anehnya memiliki tempo dua kali lebih cepat dari aslinya. Saat musik dimulai, dia mencengkeram mikrofon dengan satu tangan dan kuas dengan tangan lainnya, mencoba menyalurkan... sesuatu.
+
+Nyanyiannya dimulai dengan nada yang cukup menjanjikan, jika "cukup menjanjikan" berarti hanya sedikit meleset dari nada yang benar. Namun, begitu dia mencoba mengaplikasikan warna biru langit ke kertas, koordinasi tangan-matanya mengkhianatinya. Kuasnya bergetar hebat, menciptakan garis bergerigi yang lebih mirip seismograf gempa daripada awan. Lirik mulai kabur di layar, digantikan oleh gambar acak pemandangan pantai stok. Panik, Barnaby mencoba menambahkan warna kuning untuk matahari, tetapi malah menumpahkan sebagian besar air keruh dari cangkirnya ke atas kertas, menciptakan efek impresionistik yang tidak disengaja—jika impresionisme melibatkan noda coklat besar di tengah komposisi.
+
+Di tengah-tengah *bridge* lagu yang temponya semakin cepat, mikrofon tiba-tiba mengeluarkan suara *feedback* melengking yang membuat semua orang di ruangan itu meringis. Getaran dari suara itu cukup kuat untuk membuat kuda-kuda lukis Barnaby bergoyang. Hasilnya, kuas yang masih dipegangnya menari liar di atas kertas, menambahkan serangkaian goresan hitam acak yang, secara mengejutkan, memberikan karya seninya semacam... karakter. Karakter seekor gurita yang sedang mengalami kejang, mungkin, tapi tetap saja karakter. Dia menyelesaikan lagu dengan nada terakhir yang goyah dan napas terengah-engah, menatap mahakaryanya yang basah dan tercoreng dengan campuran ngeri dan kebingungan.
+
+## Kejutan di Ruang Penjurian
+
+Barnaby duduk kembali, yakin bahwa penampilannya adalah bencana total. Dia menyaksikan peserta lain, beberapa dengan bakat yang jelas (seorang wanita melukis potret fotorealistik sambil menyanyikan lagu disko dengan sempurna), yang lain sama kacaunya dengannya (seorang pria mencoba melukis kuda sambil menyanyikan balada sedih, menghasilkan sesuatu yang mirip kentang berkaki empat yang menangis).
+
+Namun, ketika tiba saatnya pengumuman pemenang, sesuatu yang aneh terjadi. Pak Hargono, sang guru seni, berdehem. "Setelah pertimbangan mendalam," katanya, menatap catatannya seolah-olah berisi rahasia alam semesta, "kami menemukan satu karya yang benar-benar menangkap... dualitas eksistensial dari pengalaman manusia modern dalam menghadapi irama pop yang dipaksakan." Semua mata tertuju pada wanita berbakat tadi. "Namun," lanjut Pak Hargono, mengabaikan kebingungan massal, "karya itu terlalu... bagus. Terlalu dipoles."
+
+Mbak Wulan mengangguk setuju. "Ya, tidak ada jiwa tahun 80-an yang otentik. Terlalu bersih."
+
+Dokter Purnomo menambahkan, "Dan secara teknis, sapuan kuasnya terlalu presisi. Kurang spontanitas."
+
+Kemudian, Pak Hargono mengangkat sebuah lukisan—lukisan Barnaby yang kacau balau. "Karya ini," dia mengumumkan, "meskipun secara teknis... menantang, menunjukkan perjuangan. Ada kemarahan dalam garis-garis hitam itu! Ada keputusasaan dalam noda coklat itu! Dan getaran dari *feedback* mikrofon itu... ah, sebuah metafora sonik untuk gangguan komunikasi di era digital!"
+
+Barnaby menatap tak percaya saat namanya diumumkan sebagai... Juara Harapan Ketiga. Hadiahnya adalah voucher diskon 10% untuk perawatan gigi di klinik Dokter Purnomo (berlaku hanya pada hari Selasa) dan satu set cat air baru yang warnanya bahkan lebih mencurigakan daripada yang lama.
+
+Saat dia berjalan pulang, memegang piala plastik kecil berbentuk palet dan mikrofon, Barnaby merenungkan absurditas hari itu. Dia mungkin tidak menjadi seniman atau penyanyi hebat, tetapi dia setidaknya berhasil bertahan dari Kompetisi Tahunan Seni Vokal Akuarel Kota Kecil Kita Yang Ketiga Belas. Dan itu, dalam buku catatannya yang sekarang sedikit basah karena tumpahan cat air, adalah sebuah kemenangan tersendiri. Mungkin tahun depan dia akan mencoba lagu disko itu. Siapa tahu, mungkin dia bisa melukis bola disko yang meledak.
+
+---
+**Illustration:** "A slightly panicked man in a garishly decorated community hall, singing badly into a karaoke microphone while simultaneously holding a trembling paintbrush over a messy watercolour painting that looks like an accidental brown splotch with angry black squiggles. In the background, three bored-looking judges sit at a table. The overall style is quirky, slightly chaotic, and humorous."

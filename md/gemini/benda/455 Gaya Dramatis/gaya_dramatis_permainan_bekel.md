@@ -1,0 +1,46 @@
+# Tragedi Tujuh Biji Kuningan
+
+## Babak Pertama Dimana Takdir Menggenggam Bola Karet
+
+Hari itu udara terasa berat, bukan karena polusi atau cuaca buruk yang biasa melanda kota ini seperti kutukan murah dari dewa cuaca yang sedang magang, melainkan karena aura ketegangan yang membeku di aula Kelurahan Mekar Jaya. Di tengah aula, di bawah sorotan lampu neon yang berkedip seolah ragu akan eksistensinya sendiri, terbentang karpet beludru merah imitasi. Di atasnya, sebuah arena suci telah disiapkan: sebidang lantai keramik ukuran satu kali satu meter, bersih mengkilap, siap menjadi saksi bisu pertarungan jiwa yang akan segera terjadi. Ini bukan sembarang pertarungan. Ini adalah Kejuaraan Bekel Antar-Rukun Tetangga tingkat Kecamatan Sukamaju Mundur, divisi Gaya Dramatis.
+
+Nama saya Bambang Perkasa Jiwa, meskipun teman-teman bekel memanggil saya "Sang Maestro Getaran Batin". Hari ini adalah hari penentuan. Setelah bertahun-tahun mengasah seni melempar bola karet dengan penghayatan seorang aktor tragedi Yunani kuno dan memungut biji-biji kuningan dengan ketepatan seorang ahli bedah saraf yang sedang dikejar tenggat waktu, saya akhirnya mencapai final. Lawan saya? Siapa lagi kalau bukan Roro Ratnasari Kemuning Senja, atau dikenal di kalangan kami sebagai "Ratu Hening Berbisik". Gayanya adalah antitesis dari gaya saya yang eksplosif; dia bermain dengan keanggunan minimalis yang mematikan, setiap gerakannya adalah puisi sunyi yang bisa membuat malaikat pencabut nyawa pun menitikkan air mata karena terharu oleh efisiensinya.
+
+"Para Kontestan, harap mengambil posisi!" Suara Pak RT menggema, nadanya datar seperti laporan keuangan akhir tahun, kontras sekali dengan badai emosi yang berkecamuk di dada saya dan, saya yakin, di dada Roro (meskipun wajahnya setenang permukaan danau di pagi buta sebelum peradaban menemukan konsep alarm).
+
+Saya melangkah ke arena. Keringat dingin mulai membasahi pelipis, bukan karena panas, tapi karena beban sejarah dan ekspektasi. Di tangan saya tergenggam bola bekel kesayangan, "Si Karet Penentu Nasib", yang telah menemani saya melewati babak penyisihan yang penuh intrik dan pengkhianatan (Ada insiden di perempat final dimana lawan saya mencoba menyuap wasit dengan onde-onde wijen, tapi itu cerita untuk lain waktu). Di samping bola, tergeletak enam biji bekel standar dan satu biji istimewa: Biji Ketujuh, "Sang Pengadil". Terbuat dari kuningan solid dengan ukiran mikro bergambar awan menangis, biji ini adalah warisan turun-temurun keluarga saya, konon dibuat oleh seorang pandai besi patah hati di abad ke-17. Fungsinya dalam permainan? Tidak ada. Sama sekali tidak ada. Tapi kehadirannya memberikan *gravitas*. Memberikan *makna*.
+
+## Babak Kedua Dimana Biji-Biji Menari di Tepi Jurang Keputusasaan
+
+Permainan dimulai. Roro mendapat giliran pertama setelah memenangkan undian lempar koin (sebuah koin Rp 500,- bergambar melati yang, menurut rumor, pernah dipakai untuk kerokan oleh presiden ketiga). Dengan keanggunan yang nyaris tak manusiawi, dia melempar bola. Bola itu melambung, sejenak menentang gravitasi, lalu turun dengan kepastian pajak dan kematian. Sementara bola di udara, tangannya menyapu biji-biji pertama seperti angin sepoi-sepoi membelai ilalang. *Klik*. Biji pertama terambil. Bola tertangkap. Sempurna. Terlalu sempurna. Penonton menahan napas kolektif, menciptakan kevakuman sesaat yang bisa menyedot jiwa orang yang tidak siap.
+
+Dia melanjutkan. Biji kedua, ketiga, keempat. Setiap gerakan adalah syair tanpa kata. Tidak ada kesalahan, tidak ada keraguan. Hanya ada Roro, bola, biji-biji, dan hukum fisika yang tunduk pada kehendaknya. Saya mulai merasakan kepanikan merayap seperti semut di tulang punggung. Gaya dramatis saya, yang biasanya mengandalkan ekspresi wajah berlebihan dan gerakan tangan teatrikal saat mengambil biji, tampak norak dan berlebihan dibandingkan keheningan mematikannya.
+
+"Bambang," bisik pelatih saya dari pinggir arena, Pak Sutisna, seorang pensiunan guru tata boga yang menemukan panggilan sejatinya dalam melatih atlet bekel dramatis. "Ingat latihan kita! Kanalisasi rasa sakitmu! Bayangkan biji-biji itu adalah harapan masa kecilmu yang direnggut!"
+
+Saya mengangguk, mencoba memvisualisasikan permen kapas masa kecil yang jatuh ke selokan. Ya, rasa sakit itu. Saya harus menggunakannya.
+
+Giliran saya tiba. Roro menyelesaikan babak pengambilan biji satu sampai enam tanpa cacat. Sekarang giliran saya membalas. Saya mengambil napas dalam-dalam, membayangkan diri saya adalah seorang gladiator yang memasuki Colosseum, atau mungkin seorang kasir minimarket di akhir shift panjang. Saya melempar bola "Si Karet Penentu Nasib". Bola itu melayang, membawa serta doa-doa dan cicilan rumah saya. Tangan saya bergerak liar, menyambar biji pertama dengan pekikan tertahan yang menyiratkan penderitaan eksistensial (meskipun sebenarnya hanya karena kuku saya sedikit tersangkut di karpet). *Klik*. Biji terambil. Bola tertangkap, nyaris jatuh. Penonton bergemuruh. Mereka merasakan *drama* itu!
+
+Saya melanjutkan. Biji kedua, saya ambil dengan ekspresi seseorang yang baru saja kehilangan kunci motor di parkiran mal yang luas. Biji ketiga, dengan isak tangis tanpa suara, membayangkan anak kucing terlantar di tengah hujan. Biji keempat, dengan tatapan kosong ke langit-langit aula, mempertanyakan makna dari semua ini. Semuanya berjalan lancar, meskipun dengan intensitas emosional yang mungkin sedikit berlebihan untuk permainan bekel.
+
+## Babak Ketiga Dimana Sang Pengadil Menentukan Arah Angin
+
+Masalah dimulai saat babak "pijit" atau "timang". Biji-biji harus dilempar satu per satu ke udara dan ditangkap di punggung tangan, lalu dilempar lagi dan ditangkap di telapak tangan. Di sinilah gaya dramatis benar-benar diuji. Roro melakukannya dengan presisi seorang balerina yang sedang meniti kabel listrik tegangan tinggi. Tenang, terkendali, setiap biji mendarat di punggung tangannya seolah mereka memang dilahirkan untuk berada di sana.
+
+Giliran saya. Saya memulainya dengan gemilang. Biji pertama, kedua, ketiga, keempat, kelima, keenam... berhasil ditangkap di punggung tangan dengan pose akhir yang dramatis, menyerupai patung "Pemikir" karya Rodin jika dia sedang sakit pinggang. Lalu tibalah saatnya Sang Pengadil, biji ketujuh yang istimewa itu. Kehadirannya selalu membuat atmosfer berbeda.
+
+Saya mengambilnya dengan penuh hormat. Biji kuningan itu terasa dingin di telapak tangan saya. Saya menarik napas, memejamkan mata, membayangkan semua pahlawan tragis dalam sejarah. Lalu, saya melemparkannya ke udara. Bukan lemparan biasa. Ini adalah lemparan yang mengandung seluruh beban ekspektasi keluarga, RT, RW, dan mungkin beberapa pengamat dari kelurahan sebelah yang menyelinap masuk.
+
+Dan di sinilah kekacauan dimulai. Mungkin karena terlalu banyak penghayatan, atau mungkin karena lantai keramik yang baru dipel tadi pagi sedikit licin, kaki saya tergelincir sepersekian milimeter. Cukup untuk mengganggu keseimbangan kosmik saya. Saat saya mencoba menangkap Sang Pengadil di punggung tangan, biji itu tidak mendarat dengan mulus. Alih-alih, ia memantul dari buku jari saya, terbang liar ke udara seperti burung dara yang baru dilepas dari sangkar, melakukan manuver aerobatik singkat yang menentang logika, lalu... mendarat tepat di cangkir kopi Pak Lurah yang duduk di barisan depan. *Pluk!*
+
+Keheningan total menyelimuti aula. Bahkan lampu neon yang tadi berkedip kini diam membisu, seolah terkejut oleh peristiwa absurd ini. Pak Lurah menatap cangkir kopinya dengan ekspresi bingung, seolah bertanya-tanya sejak kapan kopi tubruknya dilengkapi topping kuningan ukir.
+
+Roro, si Ratu Hening Berbisik, untuk pertama kalinya sepanjang turnamen, menunjukkan emosi. Sudut bibirnya sedikit terangkat, membentuk senyum tipis yang hampir tak terlihat, namun bagi saya, senyum itu terasa seperti ejekan alam semesta.
+
+Menurut aturan resmi Federasi Bekel Dramatis Sukamaju Mundur (yang tertulis di belakang kalender bekas tahun 1998), menjatuhkan biji, apalagi sampai mendarat di minuman pejabat kelurahan, adalah pelanggaran fatal. Saya didiskualifikasi. Mimpi saya hancur berkeping-keping, seperti vas bunga keramik yang tak sengaja tersenggol saat mengejar nyamuk.
+
+Saat Roro dinobatkan sebagai juara, diiringi tepuk tangan sopan (dan suara Pak Lurah menggerutu tentang standar kebersihan turnamen), saya terduduk di lantai keramik yang dingin. Bukan kekalahan yang menyakitkan. Bukan pula tatapan iba dari Pak Sutisna. Tapi kesadaran bahwa Sang Pengadil, biji keramat warisan keluarga, kini mungkin akan selamanya berbau kopi tubruk. Sungguh sebuah tragedi yang bahkan Shakespeare pun akan kesulitan mencari kata-kata yang pas untuk menggambarkannya. Mungkin dia akan menyerah dan menulis komedi saja.
+
+---
+**Illustration:** "A man in overly dramatic theatrical pose, mid-bekel game, accidentally flicks a single brass bekel seed high in the air, which is frozen mid-flight about to land perfectly into the coffee cup held by a bewildered-looking, formally dressed local official sitting courtside. The setting is a mundane community hall, decorated sparsely for a local tournament, adding to the absurdity. The man's face shows exaggerated despair, while his opponent, a woman, has a barely perceptible smirk."

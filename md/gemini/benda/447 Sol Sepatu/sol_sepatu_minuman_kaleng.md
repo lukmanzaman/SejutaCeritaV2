@@ -1,0 +1,50 @@
+# Dunia Ternyata Licin Sekali
+
+## Awalan yang Tidak Menjanjikan Sama Sekali
+
+Barnaby Pringle adalah pria yang keberadaannya sering kali hanya terdeteksi melalui jejak remah biskuit yang ditinggalkannya atau dengkuran samar dari balik kubikelnya di OmniCorp Solutions Inc., sebuah perusahaan yang begitu membosankan hingga kalender dindingnya pun tampak menguap karena jenuh. Pekerjaan Barnaby melibatkan tugas-tugas yang memerlukan tingkat antusiasme setara dengan lumut yang tumbuh di batu: menyusun klip kertas berdasarkan abjad, memastikan stapler di setiap meja memiliki jumlah isi yang sama persis, dan sesekali menyiram tanaman plastik di lobi ("Untuk menjaga moril," kata memo perusahaan).
+
+Pagi itu dimulai seperti 7.342 pagi sebelumnya, kecuali satu hal kecil yang mengganggu ketenangan monoton Barnaby. Sol sepatu kirinya terasa… aneh. Bukan aneh seperti ada kerikil atau permen karet lengket, tapi aneh dalam artian filosofis. Permukaannya terasa licin melampaui batas kewajaran fisika, seolah-olah alam semesta memutuskan bahwa gesekan adalah konsep yang ketinggalan zaman, setidaknya untuk area seluas telapak kaki kiri Barnaby. Di sol itu terukir simbol spiral yang samar, seperti logo perusahaan yang menyerah di tengah jalan saat mendesain. Barnaby mengangkat bahu, menganggapnya cacat produksi minor, lalu kembali fokus pada tugas maha penting hari itu: memisahkan klip kertas berwarna perak dari yang berwarna emas pucat.
+
+Saat makan siang, Barnaby menuju mesin penjual otomatis di lorong, sebuah monolitos berdengung yang menawarkan berbagai pilihan minuman kaleng berwarna mencolok dengan nama-nama seperti "Glegek Euforia" dan "Sentakan Semangat!". Pilihannya jatuh pada "FizzlePop: Kini dengan Ekstra Ambiguitas!", sebagian besar karena kalengnya berwarna biru menenangkan yang mengingatkannya pada layar komputer saat *crash*. Saat ia mengambil kalengnya, seorang wanita dengan rambut menyerupai sarang burung yang baru saja dihantam badai dan kacamata tebal yang melorot nyaris menabraknya. Wanita itu, Agnes Periwinkle, menggumamkan sesuatu tentang "frekuensi resonansi aluminium" dan "pengaruhnya pada proprioception", sambil mengutak-atik perangkat aneh yang terbuat dari antena radio tua dan sendok garpu. Barnaby hanya mengangguk sopan dan bergegas pergi, menganggapnya sebagai gangguan acak lainnya dalam permadani kehidupan perkantoran yang membosankan.
+
+## Eskalasi Ketidakseimbangan yang Meresahkan
+
+Hari itu berubah dari membosankan menjadi berbahaya secara komikal. Dimulai dengan insiden kecil: Barnaby tergelincir saat membawa kopi paginya, menciptakan lukisan abstrak modern di kemeja putih bersih Mr. Henderson, atasannya. Mr. Henderson, pria yang senyumnya tampak dipaksakan oleh kebijakan perusahaan, hanya mengangkat alisnya begitu tinggi hingga nyaris menyatu dengan garis rambutnya yang mulai mundur.
+
+Kemudian, saat mencoba mengambil dokumen dari printer, Barnaby meluncur tak terkendali melintasi lantai linoleum, berakhir dengan pose dramatis menabrak dispenser air galon. Air muncrat ke mana-mana, menciptakan danau mini di sekitar departemen Akuntansi. Rekan-rekan kerjanya menatap dengan campuran antara kasihan dan geli. Barnaby menyalahkan sepatunya yang sudah usang, lantai yang baru dipel (meskipun petugas kebersihan sedang cuti sakit), dan mungkin pergeseran lempeng tektonik minor di bawah gedung.
+
+Setiap kali ia tergelincir, ia tanpa sadar menenggak FizzlePop-nya. Minuman itu memiliki rasa yang aneh – seperti jeruk yang mencoba mengingat bagaimana rasanya menjadi lemon, dengan sedikit rasa logam samar di akhir. Anehnya, minuman itu membuatnya merasa sedikit lebih tenang, meskipun dunianya secara harfiah menjadi lebih licin.
+
+Di sore hari, ia kembali bertemu Agnes di dekat mesin penjual otomatis. Kali ini, Agnes lebih koheren, meskipun tidak kalah membingungkan. "Aku tahu apa masalahmu!" serunya, membuat Barnaby tersedak FizzlePop. "Ini pasti resonansi partikel sub-atomik dalam minuman berkarbonasi yang berinteraksi dengan polimer lantai! Atau mungkin medan elektromagnetik dari komputer mainframe di lantai bawah!" Barnaby hanya menatap kosong, yakin bahwa wanita ini mungkin telah menghirup terlalu banyak uap dari solderannya. Teori Agnes tampak seperti umpan palsu yang sempurna; jelas sepatunya yang bermasalah, atau mungkin ia hanya ditakdirkan untuk menjadi badut kantor.
+
+## Momen Pencerahan di Tengah Keputusasaan
+
+Malam itu, rasa penasaran mengalahkan rasa lelah Barnaby. Ia menatap sol sepatunya yang licin itu lagi. Simbol spiral itu terasa familier, seperti sesuatu yang pernah dilihatnya dalam mimpi buruk tentang presentasi PowerPoint. Dengan sedikit penelusuran online yang gigih (menggunakan kata kunci seperti "sol sepatu licin abnormal" dan "simbol spiral aneh penyebab bencana kecil"), ia menemukan sebuah artikel usang tentang perusahaan teknologi yang sudah lama bangkrut: "SlipStream Dynamics". Perusahaan ini terkenal karena eksperimen gilanya dengan polimer anti-gesekan super licin, yang proyeknya dihentikan setelah insiden uji coba yang melibatkan seekor hamster dan akselerator partikel mini (detailnya dirahasiakan demi kewarasan publik). Simbol di sol sepatunya adalah logo SlipStream Dynamics.
+
+Secercah harapan muncul: mungkin sepatunya memang cacat produksi dari sisa material eksperimental! Namun, saat ia hendak merayakan penemuannya, matanya tertuju pada kaleng FizzlePop yang setengah kosong di mejanya. Iseng, ia membaca tulisan super kecil di bagian bawah kaleng, jenis tulisan yang biasanya hanya dibaca oleh pengacara yang sangat bosan atau orang yang terjebak di lift tanpa sinyal ponsel. Di sana tertulis: "Peringatan: Dapat bersinergi sementara dengan permukaan anti-gesekan eksperimental tertentu. Efek samping mungkin termasuk hilangnya traksi secara mendadak, koordinasi gerak yang terganggu secara komikal, dan keinginan kuat untuk menari tap di permukaan es. Jangan mengoperasikan mesin berat, menaiki tangga, atau mencoba berjalan lurus setelah konsumsi jika Anda mencurigai adanya interaksi polimer tak terduga."
+
+Semuanya tiba-tiba menjadi jelas dengan cara yang paling tidak membantu. Bukan sepatunya saja. Bukan minumannya saja. Keduanya adalah pasangan maut, duet bencana yang mengubah Barnaby menjadi penari es amatir di lingkungan kantor. Ini bukan sekadar nasib sial; ini adalah konspirasi produk konsumen berskala mikro.
+
+## Menuju Klimaks yang Licin
+
+Keesokan harinya adalah hari presentasi besar. Proyek maha penting yang akan menentukan nasib departemen (atau setidaknya anggaran kopi gratis mereka). Mr. Henderson telah memberikan peringatan terakhir kepada Barnaby: "Satu insiden lagi, Pringle, dan Anda akan menghabiskan sisa karir Anda mengklasifikasikan debu di gudang arsip!"
+
+Barnaby terjebak. Ia harus memakai sepatu itu (sepatu lainnya sedang di-laundry setelah insiden dispenser air), dan ia tanpa sadar sudah menenggak sisa FizzlePop tadi pagi karena stres. Ia bisa merasakan lantai di bawah kakinya berubah menjadi arena seluncur es pribadi.
+
+Tepat saat kepanikan mencapai puncaknya, Agnes muncul entah dari mana, membawa perangkatnya yang sekarang tampak lebih rumit, melibatkan beberapa sendok, kabel jumper, dan modul suara dari kartu ucapan ulang tahun yang menyanyikan "Selamat Ulang Tahun" dengan nada sumbang. "Jangan khawatir!" serunya. "Ini 'Harmonisator Minuman Ultrasonik' saya! Secara teori, ini dapat mengubah frekuensi resonansi sisa FizzlePop di sistem Anda dan menetralkan efek sinergisnya dengan polimer SlipStream di sepatu Anda! Tapi aku butuh kaleng itu untuk kalibrasi akhir!"
+
+Apa yang terjadi selanjutnya adalah adegan kekacauan balet yang absurd. Barnaby meluncur tak terkendali menuju ruang rapat, sementara Agnes mengejarnya, mencoba 'menembak' kaleng FizzlePop kosong yang masih dipegang Barnaby dengan sinar tak terlihat dari perangkat sendoknya. Barnaby berputar, meluncur mundur, nyaris menabrak troli kue ("Selamat Hari Apresiasi Karyawan!"), dan melakukan split yang tidak disengaja di depan Direktur Keuangan.
+
+Di tengah kekacauan itu, saat meluncur melewati meja resepsionis, Barnaby secara refleks menekan tombol interkom darurat. Suara melengking alarm kebakaran memenuhi ruangan, menyebabkan semua orang panik dan berhamburan keluar, termasuk para eksekutif yang seharusnya mendengarkan presentasi. Perangkat Agnes, terkejut oleh suara alarm, mengeluarkan percikan api spektakuler dan mati total.
+
+## Resolusi yang Sama Sekali Tidak Diharapkan
+
+Presentasi dibatalkan karena "kondisi darurat tak terduga". Anehnya, Direktur Keuangan, yang terkesan dengan "kelincahan dan kemampuan menghindar" Barnaby saat insiden troli kue, memutuskan bahwa departemen Barnaby jelas memiliki "refleks cepat dan kemampuan beradaptasi di bawah tekanan" dan menyetujui anggaran penuh mereka, plus bonus untuk mesin kopi baru.
+
+Mr. Henderson berdiri terpaku, mulutnya ternganga, tidak tahu harus memecat Barnaby karena kekacauan atau memberinya promosi karena hasil akhir yang tidak masuk akal. Ia memilih untuk tidak melakukan apa-apa dan segera mengambil cuti panjang.
+
+Barnaby, dengan sol sepatu yang entah bagaimana kehilangan kelicinannya setelah perangkat Agnes meledak (mungkin menetralisir sisa polimer, atau mungkin hanya kebetulan kosmik), membuang sepatu laknat itu ke tempat sampah terdekat dan bersumpah hanya akan minum air putih dari keran mulai sekarang. Agnes Periwinkle, sedikit hangus tapi penuh semangat, sudah merancang proyek berikutnya: sepatu yang bisa memprediksi kapan pemiliknya akan tergelincir dan secara otomatis mengeluarkan camilan penenang. Dunia mungkin licin, pikir Barnaby, tapi setidaknya tidak pernah membosankan jika ada FizzlePop dan ilmuwan gila di sekitar.
+
+---
+**Illustration:** "A frantic man in a cheap suit uncontrollably ice-skating across a linoleum office floor on just one shoe which has a glowing spiral symbol on its sole. He's desperately clutching a FizzlePop soda can while a wild-haired woman wearing thick glasses chases him, aiming a bizarre ray gun made of spoons, wires, and a singing birthday card module at the can. Papers fly everywhere, and colleagues peek over cubicle walls with astonished expressions."

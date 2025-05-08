@@ -1,0 +1,46 @@
+# Memahat Raga di Lorong Antah Berantah
+
+## Sebuah Awal yang Lembap dan Agak Berkarat
+
+Semua bermula dari keputusan impulsif yang dipicu oleh iklan selebaran yang tertempel—agak miring dan bernoda saus misterius—di tiang listrik dekat rumah. Selebaran itu, dicetak dengan antusiasme berlebihan menggunakan font *Comic Sans* (sebuah pertanda buruk yang secara retrospektif seharusnya saya tangkap lebih awal), menggembar-gemborkan fasilitas kebugaran revolusioner bernama "Terowongan Bugar Prima". Lokasinya? Sebuah terowongan kereta api tua yang sudah lama ditinggalkan, yang lebih dikenal warga sekitar sebagai tempat uji nyali remaja atau habitat spesies jamur yang belum terklasifikasi. Harganya? Mencurigakan murah. Janjinya? "Transformasi Total atau Uang Kembali (dengan syarat dan ketentuan berlaku yang sangat, sangat kecil dan sulit dibaca)". Sebagai Barnaby Prawiro, pria paruh baya dengan lingkar pinggang yang mulai menyaingi diameter orbit Pluto skala kecil, tawaran itu terlalu menggoda untuk dilewatkan.
+
+Hari pertama saya disambut oleh atmosfer yang... unik. Udara terasa berat, campuran antara bau keringat yang sudah mengendap lama, aroma logam berkarat, dan sesuatu yang samar-samar mengingatkan saya pada bau ozon sebelum badai petir atau kaus kaki yang terlupakan di dasar tas olahraga selama sebulan. Penerangan utama berasal dari lampu-lampu neon panjang yang berkedip dengan ritme tak menentu, seolah sedang berkomunikasi dalam kode Morse tentang keputusasaan. Instruktur saya, seorang pria bernama Pak Basuki, muncul dari kegelapan seperti jin dari botol—botol protein *shake*, mungkin. Otot-ototnya menonjol dengan cara yang tampaknya menentang hukum anatomi dasar, dan ia mengenakan kacamata hitam legam meskipun kami berada di tempat yang cahayanya sudah setara dengan bagian dalam saku celana.
+
+"Selamat datang di Terowongan Bugar Prima, Barnaby!" sapanya dengan suara serak yang terdengar seperti kerikil diaduk dalam blender. "Siap untuk memahat kembali realitas... eh, maksud saya, tubuh Anda?" Ia menyodorkan selembar kertas yang lebih mirip diagram papan sirkuit daripada jadwal latihan.
+
+## Rutinitas yang Meragukan Secara Ilmiah
+
+Latihan pertama saya disebut "Sprint Meraih Kegelapan". Instruksinya sederhana: lari secepat mungkin ke ujung terowongan yang gelap pekat, sentuh dinding bata yang lembap, lalu lari kembali. Sementara itu, Pak Basuki akan meneriakkan kata-kata motivasi yang absurd dari ujung satunya melalui megafon bertenaga baterai yang tampaknya sekarat. "Lebih cepat, Barnaby! Bayangkan tagihan kartu kreditmu mengejarmu! Dengan bunga majemuk!" atau "Ayo, ingat donat terakhir yang kau makan! Dia menertawakanmu dari dalam perutmu!"
+
+Berikutnya adalah "Angkat Beban Relik Industri". Ini melibatkan mengangkat potongan-potongan rel kereta api tua yang tergeletak di sekitar terowongan. Beratnya bervariasi secara misterius; kadang terasa seperti mengangkat bantalan sofa, kali lain seperti mencoba mencabut akar pohon ek raksasa dengan tangan kosong. Pak Basuki menjelaskan ini sebagai bagian dari "pelatihan resistensi dinamis berbasis anomali gravitasi lokal". Saya hanya mengangguk, terlalu lelah untuk mempertanyakan fisika di baliknya.
+
+Lalu ada sesi "Pendinginan Getaran Frekuensi Rendah", di mana saya diminta duduk bersila di tengah rel sementara sistem suara terowongan (yang kualitasnya setara kaleng kerupuk dihubungkan benang) memutar suara kereta api hantu yang melaju kencang dengan volume yang cukup untuk membuat gigi saya bergetar. Katanya ini bagus untuk "menyelaraskan chakra otot dengan medan energi terowongan". Saya curiga ini lebih untuk menutupi suara aneh yang kadang terdengar dari kedalaman terowongan—seperti suara geraman atau seseorang mencoba membuka sekaleng acar yang sangat keras kepala.
+
+Di sudut terowongan yang paling remang, berdiri sebuah mesin aneh. Tampak seperti hasil perkawinan tidak suci antara sepeda statis, mesin jahit industri, dan sesuatu yang mungkin Anda temukan di laboratorium ilmuwan gila era Victoria. Kabel-kabel tebal menjuntai darinya seperti tentakel logam, menghilang ke dalam retakan di dinding. Pak Basuki menyebutnya "Re-Kalibrator Metabolisme Kuantum" dan melarang keras siapa pun menyentuhnya. "Itu untuk anggota premium," katanya dengan nada serius, seolah berbicara tentang artefak suci. Benda ini, tentu saja, langsung menarik perhatian saya seperti magnet menarik kunci yang hilang.
+
+## Ketika Realitas Mulai Sedikit Goyah
+
+Setelah beberapa sesi, hal-hal aneh mulai terjadi—lebih aneh dari biasanya, maksud saya. Saat melakukan "Sprint Meraih Kegelapan", terkadang saya merasa seperti menembus selaput tak kasat mata yang dingin. Sekilas, saya seperti melihat pemandangan lain: pasar abad pertengahan yang ramai, dua Tyrannosaurus Rex bermain catur di padang rumput (mereka tampak kesulitan dengan bidak-bidak kecil), atau bahkan kantor saya sendiri, tetapi dengan semua orang mengenakan topi berbentuk lobster. Saya menganggapnya sebagai efek samping dehidrasi ekstrem atau mungkin kualitas udara terowongan yang meragukan.
+
+Pak Basuki, ketika saya ceritakan hal ini, hanya melambaikan tangannya. "Ah, itu hanya 'dislokasi persepsi minor'. Tanda metabolisme Anda mulai beradaptasi dengan lingkungan temporal yang unik di sini. Bagus! Sekarang lakukan dua puluh *burpee* lagi!"
+
+Puncaknya terjadi saat sesi "Push-up Paralel Semesta"—yang pada dasarnya push-up biasa, tapi Pak Basuki bersikeras namanya lebih keren. Saya melirik genangan air misterius di lantai (yang entah kenapa selalu ada di tempat yang sama) dan melihat pantulan saya. Tapi itu bukan saya. Pantulan itu tampak lebih bugar, lebih tinggi, dan sedang mengenakan pakaian astronot sambil mengacungkan jempol. Kemudian berubah lagi menjadi versi saya dengan kumis melintang ala detektif film noir, lalu versi saya sebagai... seekor wombat yang tampak bingung.
+
+Kecurigaan saya bahwa ini bukan sekadar gym biasa mulai menguat menjadi kepastian yang agak menakutkan. Saya mulai memperhatikan jam tangan digital saya. Setiap kali saya merasa menembus 'selaput dingin' saat berlari, waktu di jam tangan saya melompat—kadang maju lima menit, kadang mundur setengah jam. Potongan rel kereta itu? Saya bersumpah suatu hari salah satunya terasa hangat dan berdenyut samar.
+
+## Pelarian dari Pusat Kebugaran Lintas Dimensi
+
+Saya tidak tahan lagi. Ini bukan lagi tentang menurunkan berat badan; ini tentang mempertahankan kewarasan dan mungkin, keberadaan saya di garis waktu ini. Ketika Pak Basuki sedang sibuk mencoba memperbaiki megafonnya yang akhirnya benar-benar mati, saya menyelinap ke arah Re-Kalibrator Metabolisme Kuantum. Di panelnya yang berdebu, di bawah tombol besar bertuliskan "JANGAN DITEKAN KECUALI ANDA SIAP BERTEMU DIRI ANDA YANG LAIN", ada stiker kecil dengan tulisan: "Peringatan: Penggunaan mesin ini dapat menyebabkan fluktuasi realitas, pertukaran kepribadian sementara dengan varian kuantum Anda, atau keinginan kuat untuk mengoleksi perangko dari negara yang tidak ada."
+
+Cukup sudah. Saya harus keluar.
+
+Saat saya berbalik menuju pintu keluar (yang tampak lebih jauh dari sebelumnya), Pak Basuki sudah berdiri di sana, entah bagaimana berhasil bergerak tanpa suara meskipun ukuran tubuhnya sebesar lemari es dua pintu. Kacamata hitamnya memantulkan cahaya neon yang berkedip, menyembunyikan ekspresinya.
+
+"Mau ke mana, Barnaby?" tanyanya, suaranya kini lebih datar dan kurang berkerikil. "Programmu belum selesai. Fase 'integrasi interdimensional' baru akan dimulai."
+
+Entah dari mana datangnya keberanian itu—mungkin sisa-sisa adrenalin dari mengangkat rel kereta atau efek samping tak terduga dari getaran frekuensi rendah—saya mendorongnya sekuat tenaga. Anehnya, ia terhuyung mundur dengan mudah, seolah tidak sepadat kelihatannya. Mungkin otot-otot itu memang hanya untuk pamer. Saya tidak menunggu untuk mencari tahu. Saya berlari secepat yang pernah saya lakukan, melewati pintu keluar yang reyot, kembali ke dunia di mana satu-satunya dimensi yang perlu dikhawatirkan adalah dimensi perut saya.
+
+Saya tidak pernah kembali ke Terowongan Bugar Prima. Kadang-kadang, ketika melewati jalan di atasnya, saya merasa getaran samar atau mencium bau ozon yang aneh. Saya sekarang bergabung dengan klub jalan pagi lansia. Latihannya mungkin tidak se-"revolusioner", tapi setidaknya saya cukup yakin bahwa nenek-nenek yang berjalan di samping saya berasal dari garis waktu yang sama. Dan meskipun saya masih sedikit kelebihan berat badan, setidaknya saya tidak berisiko bertukar tempat dengan Barnaby Prawiro versi bajak laut luar angkasa. Itu, saya rasa, adalah sebuah kemajuan.
+
+---
+**Illustration:** "A dimly lit, grimy old train tunnel converted into a bizarre gym. In the foreground, a flustered, slightly overweight middle-aged man (Barnaby) is attempting to lift a heavy, rusty piece of railway track, sweating profusely. In the background, a ridiculously muscular instructor wearing sunglasses indoors watches him sternly, standing next to a nonsensical machine made of bike parts, wires, and glowing vacuum tubes labeled 'Quantum Metabolism Re-Calibrator'. Strange, blurry figures resembling historical characters or animals are faintly visible at the far end of the dark tunnel."

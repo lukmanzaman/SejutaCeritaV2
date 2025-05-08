@@ -1,0 +1,52 @@
+# Ode Minyak Sawit Berdiri Sebelah
+
+## Tentang Keganjilan yang Menular dan Sebotol Minyak Goreng
+
+Semua dimulai, seperti kebanyakan bencana berskala kecil namun sangat menjengkelkan di Pangkalan Jambu, pada suatu Selasa pagi yang sama sekali tidak istimewa. Barnabas Kliwondono, seorang pria yang masa pensiunnya dihabiskan untuk mengkatalogkan koleksi perangko bergambar serangga dan memastikan tirai jendelanya menggantung dengan simetri absolut, pertama kali menyadari ada sesuatu yang tidak beres ketika Pak Broto, tetangga sebelah yang biasanya hanya bergerak secepat pertumbuhan lumut di tembok, terlihat berdiri dengan satu kaki di halaman rumahnya. Satu tangan terulur ke samping seperti penari balet yang kelebihan berat badan, sementara tangan lainnya memegang sesuatu yang berkilauan di bawah sinar matahari pagi yang enggan.
+
+Barnabas menyipitkan matanya, mencoba mempertajam fokus melalui kacamata bacanya yang tebalnya setara dasar botol soda. Benda berkilauan itu... ya ampun, itu sebotol minyak kelapa sawit. Bukan sembarang minyak, tapi merek "Jernih Selalu", yang iklannya di televisi lokal menampilkan seorang ibu rumah tangga tersenyum bahagia seolah baru saja memenangkan lotre, padahal ia hanya berhasil menggoreng telur tanpa gosong.
+
+"Pak Broto?" panggil Barnabas ragu-ragu, membuka sedikit jendela dapurnya. "Anda baik-baik saja? Perlu bantuan untuk... uhm... menemukan kaki Anda yang satu lagi?"
+
+Pak Broto, tanpa menoleh, hanya menggumamkan sesuatu yang terdengar seperti campuran antara "om shanti" dan "diskon supermarket". Ini aneh. Sangat aneh. Pak Broto biasanya hanya tertarik pada tiga hal: siaran berita pukul tujuh malam, teka-teki silang di koran lokal, dan mengeluhkan harga cabai. Yoga metafisik sambil memegang produk dapur jelas bukan salah satunya.
+
+Namun, fenomena Pak Broto ternyata hanyalah puncak gunung es—atau lebih tepatnya, puncak botol minyak. Dalam beberapa jam, seluruh Pangkalan Jambu tampak terjangkit wabah berdiri satu kaki. Di taman kota, sekelompok ibu-ibu melakukan pose flamingo kikuk sambil memegang botol minyak berbagai merek. Di depan kantor pos, seorang kurir mencoba menyeimbangkan paket dan sebotol minyak di satu kaki, yang berakhir dengan adegan komedi slapstick melibatkan perangko beterbangan dan surat-surat yang berserakan. Bahkan kucing-kucing liar di gang belakang pasar terlihat mencoba berdiri dengan tiga kaki, meskipun tanpa minyak (mereka jelas punya standar).
+
+Barnabas, dari benteng ketenangannya (baca: rumahnya), mengamati semua ini dengan campuran antara ngeri dan rasa ingin tahu yang gatal. Sebagai mantan pegawai arsip di Dinas Pertanahan Bagian Dokumen Terlupakan, otaknya terlatih untuk mencari pola dan penjelasan logis. Ini pasti sebuah *challenge*. Ya, salah satu dari tren internet bodoh itu. Tapi apa tujuannya? Apakah ini bentuk protes bisu terhadap kenaikan harga minyak goreng? Atau semacam ritual kesuburan modern yang melibatkan lemak nabati? Logika Barnabas mulai bekerja lembur, merangkai teori-teori yang semakin lama semakin tidak masuk akal. Mungkin ini kode rahasia dari perkumpulan tukang pijat refleksi? Atau kampanye pemasaran terselubung dari produsen sepatu ortopedi?
+
+## Sang Nabi Lemak Nabati dan Teorinya yang Licin
+
+Jawaban—atau setidaknya, sesuatu yang menyerupai jawaban—datang dalam bentuk siaran langsung di platform media sosial "CelotehInsta" oleh seorang figur lokal bernama Rompisari "Roro" Jingga. Roro adalah tipe orang yang energinya bisa menyalakan satu kecamatan kecil dan yang antusiasmenya terhadap hal-hal trivial sungguh menakjubkan. Dengan latar belakang dinding berwarna pink menyala dan filter wajah yang membuatnya tampak seperti persilangan antara anak kucing dan alien berkilau, Roro menjelaskan esensi dari "Tantangan Keseimbangan Batin Lemak Nabati".
+
+"Hai, hai, hai, Sobat Sehat Jiwa Raga!" serunya dengan nada ceria yang bisa membuat gigi ngilu. "Kalian tahu kan, energi negatif itu suka *banget* numpuk di cakra solar plexus kita? Nah, Roro punya solusinya! Berdiri dengan kaki kiri—harus kiri ya, biar alirannya benar—sambil memegang sebotol penuh cinta kasih dari Ibu Pertiwi dalam bentuk lemak nabati murni!" Ia mengangkat sebotol minyak kelapa sawit dengan khidmat. "Lemak nabati ini, *guys*, punya vibrasi penyembuhan yang *amazing*! Dia akan menarik energi positif alam semesta langsung ke pencernaan kalian! Ucapkan afirmasi: 'Ususku bersih, rezekiku lancar!' tiga kali. *Boom!* Keseimbangan batin tercapai!"
+
+Barnabas menatap layar ponselnya dengan pandangan kosong. Vibrasi penyembuhan dari minyak goreng? Cakra solar plexus? Usus bersih membawa rezeki lancar? Ini melampaui batas absurditas yang bisa ditoleransi oleh otaknya yang terstruktur.
+
+Lebih buruk lagi, Roro tidak sendirian. Ia didukung oleh seorang pria bernama Dr. Gunawan Spatula, yang memperkenalkan dirinya sebagai "Pakar Nutri-Metafisika Holistik". Dr. Spatula, dengan jas lab yang terlihat sedikit kebesaran dan kacamata yang terus melorot di hidungnya, menjelaskan "sains" di baliknya.
+
+"Molekul trigliserida dalam lemak nabati," katanya dengan nada serius, menunjuk ke sebuah diagram rumit yang tampak seperti coretan anak TK, "memiliki resonansi kuantum spesifik yang berinteraksi dengan medan bio-elektromagnetik usus besar. Ketika diposisikan sejajar dengan meridian tubuh saat berdiri di kaki kiri, terjadi fenomena yang kami sebut 'Sinkronisasi Pelumas Spiritual'. Ini secara ilmiah—dan saya tekankan, *ilmiah*—melancarkan aliran energi chi dan, sebagai efek samping yang menyenangkan, seringkali menarik kelimpahan finansial."
+
+Barnabas curiga "jurnal ilmiah" yang dikutip Dr. Spatula kemungkinan besar adalah daftar belanjaan atau instruksi merakit lemari buku. Ini adalah umpan palsu yang sangat jelas, dirancang untuk menipu orang-orang yang lebih peduli pada tren daripada fakta. Namun, Pangkalan Jambu tampaknya menelan mentah-mentah penjelasan licin ini. Tantangan semakin menjadi-jadi. Harga minyak kelapa sawit meroket. Ada laporan tentang orang-orang yang mencoba melakukan tantangan sambil mengemudi (dengan hasil yang bisa ditebak). Sebuah pasar gelap muncul, menjual minyak sawit yang "sudah diberkati oleh Roro" dengan harga selangit.
+
+## Investigasi yang Sia-sia dan Kebenaran yang Terpeleset
+
+Barnabas, merasa bertanggung jawab sebagai satu-satunya manusia waras yang tersisa (setidaknya menurut standarnya sendiri), memutuskan untuk melakukan investigasi. Dia mencoba mewawancarai beberapa peserta tantangan, namun hanya mendapatkan jawaban seperti "Rasanya lebih ringan!" atau "Dompet saya memang belum lebih tebal, tapi saya merasa lebih optimis tentang ketebalannya!"
+
+Dia kemudian mencoba melacak asal-usul Dr. Spatula, namun hanya menemukan jejak digital berupa blog usang tentang manfaat jus seledri dan akun LinkedIn yang mencantumkan "Ahli Strategi Kehidupan" sebagai pekerjaan. Semua petunjuk terasa seperti jalan buntu yang sengaja dibuat berliku-liku. Barnabas mulai curiga ini semua adalah konspirasi yang lebih dalam. Mungkin melibatkan pemerintah? Freemason? Atau, kemungkinan yang paling mengerikan, asosiasi pedagang pecel lele?
+
+Kebenaran, seperti sering terjadi dalam hidup, ternyata jauh lebih banal dan konyol. Terungkap secara tidak sengaja ketika seorang wartawan lokal dari "Suara Pangkalan Jambu"—koran yang biasanya hanya melaporkan kucing hilang dan jadwal pemadaman listrik—mewawancarai Roro Jingga secara mendalam.
+
+Di tengah wawancara, setelah ditanya tentang inspirasi awal tantangan tersebut, Roro tertawa cekikikan. "Oh, itu? Lucu banget ceritanya! Jadi waktu itu Roro lagi mau goreng pisang, terus minyaknya kelamaan panas. Sambil nunggu, Roro iseng coba pose yoga pohon yang lihat di internet, eh tapi tangan Roro masih pegang botol minyak. Terus Roro kepeleset dikit, tapi jatuhnya lucu gitu. Roro rekam aja iseng, upload ke CelotehInsta pake caption 'Menyeimbangkan hidup dan minyak goreng, LOL'. Eh, tahu-tahu viral!"
+
+Wartawan itu mengerjap. "Jadi... tidak ada hubungannya dengan cakra atau vibrasi penyembuhan?"
+
+Roro mengibaskan tangannya. "Oh, itu ide si Dokter Spatula! Dia lihat postingan Roro viral, terus nawarin kerjasama buat promosi buku diet barunya yang judulnya 'Langsing dengan Lemak'. Katanya biar kedengeran lebih keren dan 'bermakna'. Roro sih oke-oke aja, yang penting *engagement* naik, hehe."
+
+Jadi, seluruh kegemparan nasional—oke, mungkin hanya tingkat kecamatan—yang melibatkan berdiri satu kaki, minyak kelapa sawit, klaim metafisika, dan pasar gelap minyak bertuah, hanyalah hasil dari kebosanan seorang influencer, sebotol minyak goreng yang menunggu panas, dan ambisi seorang "pakar" nutrisi yang meragukan. Lemak nabati itu sendiri tidak lebih berpengaruh pada keseimbangan batin daripada sebongkah batu bata atau kaus kaki bekas. Itu hanyalah properti panggung dalam sebuah komedi kesalahan massal.
+
+Kegilaan "Tantangan Keseimbangan Batin Lemak Nabati" mereda secepat minyak panas yang disiram air. Roro Jingga sudah beralih mempromosikan tantangan baru: "Meditasi Menatap Kecap Manis". Dr. Spatula menghilang dari peredaran setelah bukunya hanya laku tiga eksemplar (dua di antaranya dibeli oleh ibunya). Pangkalan Jambu perlahan kembali normal, meskipun kini trotoarnya sedikit lebih licin karena sisa-sisa minyak yang tumpah.
+
+Barnabas Kliwondono kembali ke perangkonya, tirainya yang simetris, dan ketenangannya yang rapuh. Dia masih tidak sepenuhnya memahami apa yang baru saja terjadi, tetapi dia mencatat satu hal penting di buku hariannya: "Manusia adalah spesies yang aneh. Terutama ketika diberi akses internet dan sebotol minyak goreng." Dan entah kenapa, kesimpulan itu terasa cukup logis baginya.
+
+---
+**Illustration:** "A chaotic town square scene in Pangkalan Jambu. In the center, a slightly overweight, very serious man (Barnabas) peers suspiciously through thick glasses. Around him, various townspeople are awkwardly balancing on one leg, each clutching a bottle of palm oil with intense concentration. One person is mid-fall, sending groceries flying. Another attempts the pose while riding a bicycle. In the background, a brightly dressed influencer (Roro) beams from a giant phone screen held by a dubious-looking man in an oversized lab coat (Dr. Spatula). The overall mood is absurdly serious yet utterly ridiculous, cartoonish style."

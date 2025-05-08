@@ -1,0 +1,38 @@
+# Kain Penyerap Air Mata Panggung
+
+## Di Mana Tragedi Bertemu Kapas Mesir
+
+Arthur Prawoto adalah seorang pria yang hidupnya diatur oleh spreadsheet dan ketepatan desimal. Baginya, drama terbesar adalah ketika saldo debit tidak cocok dengan kredit. Namun, atas saran terapisnya (yang menyarankan "ekspresi diri yang lebih luas" setelah Arthur menjelaskan kegembiraannya menemukan kesalahan pembulatan senilai tiga rupiah), ia bergabung dengan grup teater amatir lokal, "Jiwa Meratap"—sebuah nama yang, Arthur segera sadari, lebih merupakan deskripsi kondisi mental anggotanya daripada aspirasi artistik.
+
+Mereka sedang mempersiapkan pementasan ambisius, sebuah adaptasi modern berjudul "Edi dan Kompleks Pertokoan Ibunya". Sutradaranya, Barnaby Leksono, seorang pria dengan syal sutra permanen dan kecenderungan untuk mengutip Shakespeare saat memesan kopi, menganggap produksi ini sebagai magnum opusnya. Masalahnya, latihan berjalan seperti pertemuan komite yang mencoba merancang kuda tapi malah menghasilkan unta mabuk. Dialog terlupakan, properti hilang, dan satu-satunya hal yang konsisten adalah keluhan primadona mereka, Evita Maharani, tentang pencahayaan yang "merusak aura tragisnya".
+
+Namun, bencana sesungguhnya melanda bukan karena kualitas akting yang meragukan, melainkan karena hilangnya artefak keramat grup: "Handuk Kesedihan Agung". Ini bukan sembarang handuk. Menurut legenda (yang diceritakan Barnaby dengan intensitas seolah mengumumkan kiamat), handuk mandi berbahan katun Mesir yang agak lusuh dan berwarna krem pudar itu adalah milik pendiri grup, almarhumah Ibu Surtikanti, seorang wanita yang konon bisa menangis sesuai permintaan dan membuat penonton ikut terisak hanya dengan menaikkan alis. Handuk itu, kata Barnaby dengan mata berkaca-kaca, "menyerap esensi kesedihan murni" dan siapa pun yang mengusap wajahnya dengan handuk itu sebelum naik panggung dijamin akan memberikan penampilan yang menyayat hati. Atau setidaknya, membuat mereka terlihat sangat berkeringat karena gugup.
+
+Hilangnya handuk ini memicu kepanikan yang biasanya hanya terlihat saat diskon besar-besaran di toko elektronik. Barnaby berjalan mondar-mandir seperti atom dalam pemanas air, Evita menuduh semua orang dengan gaya seorang ratu yang kerajaannya baru saja digulingkan oleh gerombolan bajing, dan latihan dihentikan total. Arthur, sebagai anggota terbaru dan satu-satunya yang tampak memiliki sisa-sisa kewarasan (status yang cepat terkikis), entah bagaimana ditugaskan untuk memimpin investigasi.
+
+## Penyelidikan Absurd di Sarang Dramatis
+
+Pencarian Arthur membawanya ke sudut-sudut teater yang tampaknya menentang hukum fisika dan kebersihan. Pertama, ruang kostum. Itu bukanlah ruangan, melainkan ekosistem tekstil yang mandiri, tempat kostum-kostum dari produksi masa lalu (termasuk baju zirah Romawi yang jelas terbuat dari kaleng biskuit dan gaun era Victoria yang berbau kapur barus dan keputusasaan) hidup berdampingan dalam kekacauan anarkis. Arthur mencoba bertanya pada penanggung jawab kostum, seorang wanita bernama Tuti yang berkomunikasi terutama melalui desahan dan pandangan mata penuh makna, tetapi hanya mendapat jawaban samar tentang "aura negatif" di sekitar rak topi fedora.
+
+Selanjutnya, ruang properti. Jika ruang kostum adalah anarki, ruang properti adalah museum kegagalan imajinasi. Ada tiga buah telepon putar yang tidak berfungsi, sebuah boneka manekin tanpa kepala yang mengenakan topi koboi, pedang kayu yang patah, dan sesuatu yang tampak seperti replika hati manusia yang terbuat dari jeli (Arthur memutuskan untuk tidak bertanya). Tidak ada tanda-tanda handuk keramat.
+
+Interogasi terhadap sesama anggota juga tidak membuahkan hasil. Seorang aktor muda yang memainkan peran kurir Yunani kuno bersumpah melihat Evita membawa "bungkusan misterius" keluar dari teater, tetapi kemudian mengakui bahwa itu mungkin hanya tas belanjaannya. Evita sendiri, ketika ditanya, meluncurkan monolog sepuluh menit tentang pengkhianatan, kurangnya penghargaan artistik, dan bagaimana tidak ada yang mengerti penderitaannya, sebelum akhirnya mengatakan dia tidak tahu apa-apa tentang handuk itu.
+
+Satu-satunya petunjuk potensial datang dari Pak Bejo, penjaga panggung tua yang pendengarannya selektif dan kebijaksanaannya sering kali tersembunyi di balik komentar tentang cuaca. Ketika Arthur bertanya tentang handuk, Pak Bejo hanya bergumam, "Kadang, barang yang hilang itu tidak benar-benar hilang. Hanya sedang beristirahat di tempat yang tidak terduga. Seperti kaus kaki saya di kulkas tempo hari." Ini, Arthur simpulkan, sama sekali tidak membantu.
+
+## Penemuan yang Tidak Klimaks
+
+Merasa putus asa dan mulai mempertanyakan pilihan hidupnya (dan kewarasan terapisnya), Arthur memutuskan untuk memeriksa tempat terakhir yang paling tidak mungkin: ruang penyimpanan alat musik tiup yang sudah lama tidak digunakan. Ruangan itu berdebu, gelap, dan berbau seperti ambisi musik yang terlupakan. Di sudut, teronggok sebuah tuba besar yang kusam. Didorong oleh firasat aneh (atau mungkin hanya keinginan untuk segera mengakhiri penderitaan ini), Arthur mengintip ke dalam lonceng tuba yang menganga.
+
+Dan di sanalah dia. Terselip dengan nyaman di lekukan logam, sedikit berdebu tetapi tidak salah lagi: Handuk Kesedihan Agung.
+
+Penemuan itu seharusnya menjadi momen katarsis, klimaks dari drama kecil mereka. Tapi saat Arthur menarik handuk itu keluar, secarik kertas catatan jatuh bersamanya. Tulisan tangan miring yang familier itu milik Barnaby: "Sembunyikan HKA! Inspeksi kebersihan mendadak! Jangan lupa ambil lagi!" Tertanggal enam bulan yang lalu.
+
+Ternyata, Barnaby, dalam kepanikannya menghadapi ancaman inspektur kebersihan (yang terkenal kejam dalam hal debu di belakang properti panggung), telah menyembunyikan handuk itu di tempat paling acak yang bisa dia pikirkan dan kemudian, karena otaknya terlalu penuh dengan dialog Sophocles dan jadwal latihan, melupakannya sama sekali. Seluruh drama, kepanikan, tuduhan, dan aura mistis handuk itu secara tidak sengaja diciptakan oleh kelupaan sang sutradara sendiri. "Meningkatkan intensitas emosional," gumam Arthur sinis, mengingat kata-kata Barnaby sebelumnya.
+
+Handuk itu dikembalikan tanpa banyak kemeriahan. Pertunjukan "Edi dan Kompleks Pertokoan Ibunya" tetap berjalan beberapa minggu kemudian. Itu adalah bencana yang spektakuler, penuh dengan dialog yang salah, properti yang jatuh, dan tingkat kedramatisan yang lebih disebabkan oleh kepanikan daripada bakat. Handuk Kesedihan Agung, yang sekarang bersih dan tergantung di belakang panggung, tidak memberikan pengaruh apa pun. Evita masih mengeluh tentang pencahayaan. Barnaby sudah merencanakan produksi berikutnya: sebuah drama absurd tentang makna kehilangan, terinspirasi oleh kunci ruang ganti yang tidak bisa dia temukan.
+
+Arthur Prawoto mengundurkan diri dari "Jiwa Meratap" keesokan harinya. Dia kembali ke dunia spreadsheetnya, di mana satu-satunya drama adalah selisih pembulatan, dan satu-satunya handuk yang penting adalah yang tergantung rapi di kamar mandinya. Setidaknya, di sana, dia tahu persis di mana letaknya. Atau begitulah yang dia pikirkan.
+
+---
+**Illustration:** "A comically serious-looking accountant type wearing a slightly-too-small suit, peering into the bell of a large, dusty brass tuba in a dimly lit, cluttered backstage room. Inside the tuba, a faded, ordinary-looking bath towel is nestled absurdly. Scattered around are other odd props like a single rubber chicken and a ridiculously plumed helmet. The style is whimsical, slightly surreal cartoon reminiscent of British humour illustrations."

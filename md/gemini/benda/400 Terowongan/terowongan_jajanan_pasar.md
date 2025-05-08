@@ -1,0 +1,44 @@
+# Misteri Manis Lorong Bawah Tanah
+
+## Terowongan yang Terlalu Wangi Untuk Kebaikan Sendiri
+
+Bagi sebagian besar penduduk kota metropolitan yang namanya lebih mirip batuk tersedak daripada sebuah lokasi geografis ini, terowongan bawah tanah adalah entitas kelabu yang lembap, berbau campuran antara knalpot basi dan keputusasaan jam pulang kerja. Namun, Terowongan Cendana—atau lebih tepatnya, lubang di bawah Jalan Protokol Utama yang baru saja diresmikan tanpa banyak gembar-gembor kecuali secarik kertas pengumuman yang ditempel terbalik di tiang listrik terdekat—adalah sebuah anomali.
+
+Terowongan ini bersih. Sangat bersih, sampai-sampai Anda bisa makan langsung dari lantainya, meskipun tidak ada yang merekomendasikan hal itu karena alasan kebersihan fundamental dan fakta bahwa lantainya terbuat dari beton. Selain itu, terowongan ini terang benderang, seolah disponsori oleh perusahaan lampu yang sedang kelebihan stok bohlam 100 watt. Tapi yang paling aneh, yang membuatnya berbeda dari lorong-lorong bawah tanah lainnya, adalah aromanya. Terowongan Cendana beraroma samar, namun tak salah lagi, seperti onde-onde yang baru diangkat dari penggorengan. Bukan onde-onde biasa, tapi jenis onde-onde yang membuat kelenjar ludah Anda menari tango dan dompet Anda gemetar ketakutan akan potensi kalori.
+
+Adalah Budi Santoso, seorang pria yang eksistensinya sama menariknya dengan menonton cat mengering (spesifiknya, cat tembok warna krem), yang pertama kali menyadari keanehan ini. Setiap pagi, dalam perjalanannya menuju pekerjaan yang melibatkan pemindahan angka dari satu kolom ke kolom lain dengan tingkat antusiasme yang mendekati nol, ia melewati Terowongan Cendana. Awalnya ia mengira itu hanya halusinasinya akibat kurang tidur atau kelebihan konsumsi mi instan. Tapi aroma itu persisten, menggoda, dan membuatnya bertanya-tanya apakah Dinas Pekerjaan Umum kini memiliki divisi aromaterapi.
+
+## Pasar Kaget Paling Eksklusif di Muka Bumi
+
+Keingintahuan, seperti halnya tagihan kartu kredit, cenderung menumpuk jika diabaikan. Suatu pagi, didorong oleh aroma onde-onde yang lebih kuat dari biasanya, Budi memutuskan untuk menyelidiki. Alih-alih berjalan lurus menuju ujung terowongan yang seharusnya membawanya ke seberang jalan yang sama macetnya, ia mengikuti hidungnya ke sebuah tikungan kecil yang tak terduga, tersembunyi di balik panel listrik yang sedikit longgar.
+
+Di sana, di sebuah ceruk remang yang diterangi satu bohlam hemat energi yang berkedip-kedip genit, berdirilah sebuah gerobak kayu sederhana. Di belakang gerobak itu, seorang wanita paruh baya dengan senyum penuh teka-teki dan celemek bermotif bunga matahari sedang sibuk membentuk bulatan-bulatan adonan. Hanya ada satu jenis dagangan: Onde-Onde. Tapi bukan sembarang onde-onde. Di papan kecil yang ditulis tangan dengan spidol permanen yang mulai pudar, tertulis: "Onde-Onde Peluang Sekejap - Rp 2.000,-/butir (Efek Samping Ditanggung Penumpang)".
+
+Wanita itu, yang memperkenalkan dirinya sebagai Bu Laksmi Wulandari, menjelaskan dengan nada datar seolah sedang membacakan daftar belanjaan, bahwa onde-ondenya "sedikit berbeda". Budi, yang pertahanan dirinya terhadap jajanan pasar setara dengan benteng kertas tisu, tanpa pikir panjang membeli tiga butir. Rasanya? Surgawi. Teksturnya sempurna, manisnya pas, wijennya renyah merata. Itu adalah onde-onde terbaik yang pernah ia cicipi.
+
+Lalu efek sampingnya datang. Saat Budi melangkah keluar dari terowongan, tiba-tiba ia *tahu* persis kenapa keran di kamar mandi apartemennya terus menetes (ternyata ada karet seal kecil yang posisinya miring 3 derajat). Beberapa langkah kemudian, ia mendapat pencerahan mendadak tentang penyebab sinyal Wi-Fi di ruang tamunya selalu lemah (posisi router terhalang pot tanaman kaktus pemberian bibinya). Ini bukan prekognisi heroik ala film superhero; ini adalah pemahaman instan terhadap masalah-masalah domestik paling sepele. Aneh, tidak berguna secara spektakuler, tapi entah kenapa... memuaskan. Budi ketagihan.
+
+## Birokrasi Mengetuk (Dengan Formulir Rangkap Tiga)
+
+Kehidupan Budi berubah menjadi serangkaian epifani kecil yang menyenangkan. Ia tahu kenapa kaus kakinya selalu hilang sebelah di mesin cuci (terjebak di lipatan karet pintu), kenapa kucing tetangga suka menatap dinding kosong (ada cicak super kecil bersembunyi di retakan plester), dan bahkan solusi untuk perseteruan abadi antara departemen Akunting dan Pemasaran di kantornya (mereka butuh mesin kopi yang berbeda). Semua berkat Onde-Onde Peluang Sekejap.
+
+Namun, seperti halnya kebahagiaan sederhana, keberadaan terowongan dan pasar kaget Bu Laksmi tidak luput dari radar birokrasi. Suatu hari, muncul sesosok pria berjas safari warna khaki yang terlalu kaku, membawa papan klip, dan memperkenalkan diri sebagai Hartono Wibisono dari Dinas Perterowongan dan Perjajanan Absurd (DPPA).
+
+"Selamat siang," kata Pak Hartono, suaranya setegas garis di formulir BAP. "Saya di sini untuk melakukan inspeksi mendadak berdasarkan Peraturan Pemerintah Nomor 3.14159 ayat Pi, sub-ayat Delta Kuadrat, mengenai 'Pemanfaatan Ruang Bawah Tanah untuk Aktivitas Komersial Tak Berizin yang Berpotensi Mengganggu Alur Pejalan Kaki dan/atau Menyebabkan Distorsi Spasial Minor Akibat Emisi Gula Wijen'."
+
+Pak Hartono, dengan efisiensi seorang robot pembuat kopi yang rusak, mulai mengukur lebar terowongan, tingkat kelembapan udara, dan—ini yang paling mencurigakan—intensitas aroma onde-onde menggunakan alat aneh yang mirip pengering rambut yang dimodifikasi. Ia menyatakan bahwa terowongan dan lapak Bu Laksmi adalah ilegal dan harus segera ditutup. Alasannya? Selain melanggar peraturan tadi, keberadaan mereka "tidak sesuai dengan estetika kesuraman standar terowongan bawah tanah di wilayah metropolitan".
+
+## Simbiosis Adonan Gagal dan Terowongan Ajaib
+
+Budi panik. Sumber pencerahan sepele hariannya terancam. Dengan mengandalkan efek onde-onde terakhir yang baru ia makan (yang membuatnya tiba-tiba paham cara melipat seprai pas sudut dengan benar), Budi mulai berpikir keras. Ia memperhatikan bahwa aroma onde-onde paling kuat di dekat panel listrik longgar tempat Bu Laksmi biasa membuang sesuatu ke saluran ventilasi terowongan.
+
+Konfrontasi pun tak terhindarkan. Budi, Bu Laksmi, dan Pak Hartono berdiri di tengah terowongan, aroma onde-onde menguar di antara mereka seperti negosiator tak terlihat. Pak Hartono, setelah didesak Budi (yang tiba-tiba mengerti bahwa kedutan di mata kiri Pak Hartono adalah tanda bahwa dia berbohong), akhirnya mengaku. Motifnya bukan sekadar menegakkan aturan; dia ingin merebut resep Onde-Onde Peluang Sekejap untuk memenangkan tender prestisius "Camilan Inovatif Rapat Paripurna Tahunan DPPA".
+
+Bu Laksmi, dengan enggan, juga membuka rahasianya. Aroma khas terowongan itu berasal dari adonan onde-onde gagalnya. Eksperimennya untuk menciptakan "Onde-Onde Anti-Gravitasi" (proyek sampingan, katanya) menghasilkan adonan aneh yang, jika dibuang ke ventilasi terowongan yang secara kebetulan terhubung dengan sistem sirkulasi udara eksperimental Dinas PU divisi "Aksesibilitas Perseptual", menciptakan efek manipulasi waktu minor yang membuat terowongan terasa lebih cepat dilewati. Dan ya, efek sampingnya adalah aroma onde-onde. Tanpa adonan gagal itu, terowongan akan kembali menjadi lorong beton biasa yang membosankan.
+
+Di tengah kebuntuan itu, Budi menelan onde-onde terakhirnya. Sebuah ide cemerlang (atau setidaknya, ide yang melibatkan banyak formulir) muncul di kepalanya. "Pak Hartono," kata Budi, "Bagaimana jika kita tidak menutupnya? Bagaimana jika kita membuat proposal resmi? 'Studi Kelayakan Pemanfaatan Terowongan Beraroma Jajanan Tradisional sebagai Sarana Peningkatan Mood dan Efisiensi Pejalan Kaki Urban'. Bu Laksmi bisa jadi konsultan ahli... dan pemasok tetap untuk rapat-rapat DPPA."
+
+Mata Pak Hartono berbinar—sebinar mata seorang birokrat yang melihat potensi rapat gratis dengan camilan enak. Kesepakatan tercapai. Terowongan Cendana tetap buka, kini dengan status semi-resmi sebagai "Proyek Percontohan Aromaterapi Infrastruktur". Bu Laksmi aman, Pak Hartono dapat onde-ondenya, dan Budi... yah, Budi tetap mendapatkan dosis harian pencerahan sepelenya, meskipun kini ia tahu bahwa keajaiban kecil dalam hidupnya berasal dari adonan gagal dan birokrasi yang absurd. Saat ia melangkah keluar terowongan hari itu, ia tiba-tiba mengerti kenapa dasi kupu-kupu yang dikenakan seorang pejalan kaki lain terlihat sangat miring. Ternyata memang sengaja. Sungguh dunia yang aneh.
+
+---
+**Illustration:** "A slightly bewildered man in office attire standing inside a brightly lit, clean tunnel that inexplicably smells of pastries. In a hidden alcove, a middle-aged woman beams proudly behind a small cart selling only glowing onde-onde. A stern-looking bureaucrat in an ill-fitting safari suit is measuring the 'onde-onde aroma intensity' with a bizarre, hairdryer-like device, looking very serious about it. The scene is mundane yet utterly absurd."

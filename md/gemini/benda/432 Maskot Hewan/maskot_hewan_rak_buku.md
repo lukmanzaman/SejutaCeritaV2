@@ -1,0 +1,48 @@
+# Kepunahan Logika di Lorong Perbukuan
+
+## Seekor Tapir Bernama Masalah
+
+Semua berawal dari sebuah ide. Ide, seperti yang kita tahu, bisa menjadi bibit inovasi brilian atau, lebih sering terjadi di lingkungan Perpustakaan Umum Kota Tua, benih malapetaka berskala kecil namun sangat mengganggu. Ide kali ini datang dari kepala perpustakaan kami, Bu Larasati, seorang wanita yang optimisme abadinya hanya bisa disaingi oleh ketidakmampuannya membedakan antara rencana pemasaran cerdas dan resep pasti untuk kekacauan total. Idenya: sebuah maskot hewan. Untuk perpustakaan. Ya, Anda tidak salah baca.
+
+Saya, Barnaby Grumbles, Pustakawan Senior Bagian Katalogisasi dan Penjaga Ketenangan Umum (gelar terakhir saya buat sendiri, tapi sangat relevan), langsung mencium bau bencana. Bukan bau buku tua yang menenangkan atau semir lantai lemon yang menyegarkan, tapi bau bulu basah, kemungkinan kotoran di karpet, dan yang paling parah, *keimutan* yang dipaksakan. "Kita butuh sesuatu untuk menarik kaum muda, Barnaby!" seru Bu Larasati, matanya berbinar seolah baru menemukan manuskrip hilang karya penulis terkenal, padahal yang ditemukannya hanyalah brosur dari penampungan hewan lokal.
+
+Saya mencoba berargumen dengan logika dingin. Perpustakaan adalah kuil ketenangan, tempat kontemplasi, bukan kebun binatang mini dengan sistem desimal Dewey. Tapi argumen saya mental seperti bola pingpong dari dinding berlapis teflon antusiasme Bu Larasati. Dan pilihan maskotnya? Bukan kucing anggun atau burung hantu bijak. Bukan. Mereka memilih seekor tapir. Tapir Malaya, tepatnya. Hewan yang tampak seperti hasil eksperimen genetika yang salah antara babi hutan dan seekor panda yang menyerah pada hidup. Namanya Reginald. Tentu saja. Nama yang terdengar seperti bangsawan Inggris yang kehilangan warisannya karena judi kartu.
+
+## Sang Penyusup Berhidung Panjang
+
+Reginald tiba di suatu Selasa pagi yang kelabu, dibawa dalam sebuah peti kayu besar yang lebih cocok untuk mengangkut piano antik daripada mamalia berukuran sedang. Dia melangkah keluar dengan gaya acuh tak acuh yang hanya bisa dimiliki oleh hewan yang tidak sadar bahwa keberadaannya adalah sebuah anomali kosmik di tengah rak-rak penuh pengetahuan. Dia besar, hitam putih seperti setelan makan malam yang kusut, dan memiliki belalai pendek yang terus-menerus mengendus-endus udara seolah mencari jawaban atas pertanyaan-pertanyaan besar kehidupan, atau mungkin hanya sisa sandwich keju di saku saya.
+
+Bu Larasati, tentu saja, langsung jatuh cinta. "Lihat, Barnaby! Dia begitu tenang! Sangat filosofis!" katanya, sementara Reginald baru saja hampir menabrak troli buku berisi edisi pertama karya-karya filsuf obskur. Saya hanya bisa bergumam bahwa satu-satunya filosofi yang mungkin dimiliki tapir adalah "apakah rumput ini bisa dimakan?"
+
+Hari-hari berikutnya adalah siksaan terstruktur bagi saya. Reginald diberi "sudut" sendiri di dekat bagian anak-anak, lengkap dengan tumpukan jerami (yang entah bagaimana selalu berakhir di lorong fiksi ilmiah) dan mangkuk air seukuran bak mandi bayi. Pengunjung, terutama anak-anak dan orang dewasa yang seharusnya lebih tahu, menganggapnya sebagai atraksi utama. Mereka berfoto selfie, mencoba menepuk-nepuknya (yang untungnya dilarang), dan bertanya pertanyaan-pertanyaan bodoh seperti, "Apakah dia bisa membaca?" Tentu saja tidak, dia tapir! Pekerjaan utamanya adalah menjadi tapir!
+
+Namun, ada satu hal yang mulai mengganggu saya lebih dari sekadar keberadaannya. Reginald sering terlihat berkeliaran, dengan langkahnya yang lambat dan sengaja, menuju satu area spesifik di perpustakaan: Rak Buku Langka Sektor Gamma. Ini adalah bagian perpustakaan yang jarang dikunjungi, berisi buku-buku berjilid kulit yang rapuh dan berbau seperti waktu itu sendiri. Dia akan berdiri di sana, hidungnya bergerak-gerak di depan satu rak tertentu – Rak Gamma-7, berisi koleksi risalah botani abad ke-18 yang sangat membosankan.
+
+## Investigasi Tapir dan Teori Konspirasi Rak Buku
+
+Awalnya saya mengira dia hanya tertarik pada bau lem buku kuno. Tapi kemudian insiden-insiden kecil mulai terjadi. Sebuah buku ditemukan terjatuh dari Rak Gamma-7, halamannya sedikit terlipat. Noda lembap misterius muncul di dekat bagian bawah rak. Dan suatu kali, saya bersumpah melihat Reginald mencoba *menggigit* sudut sebuah buku berjudul "Flora Eksotis Hindia Belanda". Ini sudah keterlaluan! Hewan ini bukan hanya gangguan, dia adalah ancaman bagi warisan literatur!
+
+Saya melaporkan kecurigaan saya kepada Bu Larasati. Dia menepisnya dengan lambaian tangan. "Oh, Barnaby, jangan berlebihan. Mungkin dia hanya penasaran. Tapir kan hewan yang cerdas." Cerdas? Satu-satunya bukti kecerdasan yang saya lihat adalah kemampuannya menemukan tempat paling tenang di perpustakaan (Rak Gamma-7) dan membuatnya jadi tidak tenang.
+
+Saya memutuskan untuk mengambil tindakan sendiri. Operasi pengintaian dimulai. Berbekal notes kecil dan pensil (teknologi tinggi, saya tahu), saya mulai mencatat setiap gerakan Reginald di dekat Rak Gamma-7. Saya menyelinap di antara rak-rak seperti mata-mata murahan dalam film hitam putih, detak jantung saya berpacu lebih cepat daripada saat saya menemukan kesalahan katalogisasi fatal.
+
+Pengamatan saya hanya memperkuat kecurigaan. Reginald secara konsisten kembali ke Rak Gamma-7. Dia akan mengendus-endus satu titik spesifik di bagian bawah, dekat sambungan kayu yang tampak sedikit lapuk. Kadang-kadang dia akan menggesekkan badannya ke rak itu, menyebabkan getaran kecil yang membuat jantung saya melompat ke tenggorokan membayangkan buku-buku berharga itu runtuh. Jelas sekali, hewan ini punya rencana jahat. Mungkin dia agen dari perpustakaan pesaing, dilatih untuk menghancurkan koleksi langka kami dari dalam. Atau mungkin dia hanya tapir yang sangat, sangat bosan dan destruktif. Keduanya sama buruknya.
+
+Saya menyiapkan presentasi PowerPoint darurat (dibuat di kepala saya, tentu saja) untuk Bu Larasati, lengkap dengan "bukti" foto buram yang saya ambil dengan ponsel lama saya (yang lebih sering menampilkan jempol saya daripada subjek foto). Saya akan membuktikan bahwa Reginald adalah biang keladi!
+
+## Kebenaran yang Lembap dan Mengejutkan
+
+Puncaknya terjadi pada Kamis sore yang hujan. Saya sedang dalam mode pengintaian penuh, bersembunyi di balik rak biografi politisi yang terlupakan, ketika saya melihat Reginald mendekati Rak Gamma-7 dengan tekad yang tidak seperti biasanya. Dia mengendus-endus titik lapuk itu dengan intensitas seorang ahli anggur yang mencicipi vintage langka. Lalu, dia melakukan sesuatu yang tak terduga. Dia mendorong rak itu dengan moncongnya. Tidak keras, tapi cukup untuk membuat rak itu sedikit bergeser.
+
+Saya bersiap untuk melompat keluar dan meneriakkan "Aha!", menangkap basah si perusak buku. Tapi sebelum saya sempat bergerak, sesuatu yang lain terjadi. Bagian bawah rak yang didorong Reginald itu... ambrol. Bukan karena dorongan tapir itu, tapi karena kayunya sudah benar-benar lapuk dari dalam. Di baliknya, terlihat dinding yang basah dan berjamur parah. Bau apek yang menyengat langsung memenuhi udara, lebih kuat dari bau buku tua manapun.
+
+Bu Larasati, yang kebetulan lewat untuk menawarkan Reginald sepotong apel (tentu saja), terkesiap. Kami mendekat dengan hati-hati. Di balik panel kayu yang lapuk itu, bukan hanya jamur yang tumbuh subur, tapi juga sumbernya: pipa air tua yang bocor perlahan selama entah berapa lama, merendam dinding dan kayu rak buku dari dalam. Kebocoran yang tak terlihat, tersembunyi di balik koleksi risalah botani abad ke-18.
+
+Reginald, si tapir, ternyata tidak tertarik pada buku-buku itu. Dia tertarik pada bau jamur dan kelembapan – sesuatu yang mungkin mengingatkannya pada habitat aslinya, atau mungkin tapir memang punya ketertarikan aneh pada pembusukan kayu. Noda lembap? Itu rembesan dari pipa. Buku yang jatuh? Mungkin karena getaran dari bus kota yang lewat, diperparah oleh kayu yang melemah. Gigitan di buku? Mungkin hanya imajinasi saya yang terlalu bersemangat mencari kesalahan.
+
+Hewan itu, dengan insting tapirnya yang membingungkan, secara tidak sengaja telah menyelamatkan koleksi buku langka kami dari kerusakan air yang parah dan mungkin keruntuhan struktural total. Dia bukan perusak, dia adalah detektor kebocoran berbulu yang tidak disengaja.
+
+Reginald menatap kami dengan mata kecilnya yang sama datarnya seperti biasa, lalu kembali mengendus jamur dengan puas. Bu Larasati menatap saya, lalu ke Reginald, lalu kembali ke saya, senyum penuh kemenangan tersungging di bibirnya. Saya hanya bisa berdiri di sana, dikalahkan oleh seekor tapir dan pipa bocor, merasa sangat, sangat bodoh. Dunia memang tempat yang absurd, terutama jika ada tapir yang terlibat dalam pemeliharaan perpustakaan. Mungkin saya butuh libur panjang. Atau setidaknya, secangkir teh yang sangat kuat.
+
+---
+**Illustration:** "A comical scene inside a dusty old library. A large, slightly goofy-looking Malayan tapir wearing tiny reading glasses is sniffing intently at the bottom of a rickety, ornate wooden bookshelf (labeled Gamma-7). Behind the tapir, a middle-aged librarian with a horrified expression (Barnaby Grumbles) is peeking out from behind another bookshelf, holding a magnifying glass and a tiny notepad, clearly suspecting the tapir of literary crimes. The dislodged bottom panel of the Gamma-7 shelf reveals damp, moldy wood and a dripping pipe, hinting at the real problem. The overall style is whimsical and slightly chaotic, reminiscent of classic British humour illustrations."

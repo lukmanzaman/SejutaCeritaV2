@@ -1,0 +1,42 @@
+# Ekspedisi Hemat Menuju Iluminasi Pudar
+
+## Perihal Transportasi Tingkat Kere Hore
+
+Barnaby Kliwong adalah seorang pria yang memandang konsep "anggaran terbatas" bukan sebagai batasan, melainkan sebagai bentuk seni pertunjukan ekstrem. Baginya, tiket pesawat diskon 90% adalah pemborosan kolosal, akomodasi bintang satu adalah kemewahan yang memuakkan, dan berjalan kaki melintasi benua sambil mengunyah rumput liar (jika gratis) adalah pilihan transportasi yang masuk akal. Filosofinya sederhana: semakin sengsara perjalanannya, semakin murni pengalamannya, dan yang terpenting, semakin mendekati nol biaya per kilometernya.
+
+Saat ini, Barnaby sedang dalam misi suci. Ia harus menghadiri "Simposium Global Teknik Proyeksi Terkini dan Aplikasi Inter-Spesiesnya" yang, menurut brosur digital buram yang ia temukan di sudut terlupakan internet (kemungkinan besar dari server yang ditenagai oleh hamster yang kurang gizi), berlokasi di Pulau Bebek Mengambang. Nama pulau itu saja sudah cukup meyakinkan Barnaby akan kredibilitas acara tersebut. Masalahnya, Pulau Bebek Mengambang tidak tercantum di peta manapun yang dicetak setelah era penggunaan perkamen kulit kambing. Ini, bagi Barnaby, adalah pertanda baik. Eksklusif. Murah.
+
+Setelah riset mendalam yang melibatkan menginterogasi camar laut dan membaca pola ampas kopi di dasar cangkir retaknya, Barnaby menemukan metode transportasi termurah: menumpang kapal kargo bernama "Si Goyang Ceria". Kapal ini spesialisasinya mengangkut muatan yang sangat spesifik: kastil tiup eksperimental yang memiliki kecenderungan aneh untuk mengembang sendiri pada fase bulan tertentu atau ketika mendengar musik dangdut koplo. Biayanya? Cukup dengan bersedia menjadi "pengawas kualitas tiupan" selama perjalanan, yang artinya menusuk kastil yang mengembang sebelum mereka mendorong muatan lain (atau kru kapal) ke laut.
+
+## Proyektor Pusaka dan Penumpang Misterius
+
+Senjata andalan Barnaby untuk simposium tersebut adalah sebuah proyektor presentasi antik merek "Sorot Jaya '88". Benda ini ia dapatkan dari penjualan garasi seorang pensiunan guru fisika yang bersumpah proyektor itu pernah digunakan untuk menjelaskan teori relativitas kepada kucingnya (kucingnya, menurut sang guru, tetap skeptis). Proyektor itu berukuran sebesar koper kecil, berbobot seperti anak badak, dan mengeluarkan suara dengungan yang bisa membuat lumba-lumba di Samudra Hindia mempertanyakan pilihan hidup mereka.
+
+Barnaby yakin proyektor inilah kunci presentasinya yang berjudul "Memproyeksikan Kegelisahan Universal pada Formasi Awan Cumulonimbus: Sebuah Studi Kasus Visual". Ia belum sepenuhnya yakin bagaimana cara kerjanya, tapi ia punya firasat kuat ini akan merevolusi dunia... atau setidaknya dunia para penggemar proyeksi awan yang gelisah.
+
+Perjalanan di "Si Goyang Ceria" persis seperti yang diharapkan Barnaby: sangat tidak nyaman. Ia berbagi kabin (yang lebih mirip lemari sapu dengan bau ikan asin permanen) dengan satu penumpang lain, seorang wanita paruh baya bernama Ibu Ratna yang terus-menerus berbisik pada tas jinjingnya. Ibu Ratna mengklaim tas itu berisi spesimen langka marmoset kerdil Kalimantan yang tak terlihat, yang hanya bisa dideteksi melalui getaran spiritual dan aroma samar bunga kenanga layu. Barnaby, yang terlalu sibuk menghitung rasio biaya per mil laut sambil menusuk kastil tiup berbentuk naga ungu yang mulai mengembang di dek, hanya mengangguk sopan.
+
+Insiden kecil mewarnai perjalanan. Suatu malam, saat kapten kapal (seorang pria kekar dengan obsesi aneh pada kompetisi menggelindingkan keju) sedang berlatih di dek menggunakan roda kemudi cadangan, sebuah kastil tiup berbentuk putri duyung tiba-tiba mengembang penuh, melontarkan sang kapten ke tumpukan jaring ikan dan menyebabkan Ibu Ratna histeris karena yakin marmoset tak terlihatnya terguncang secara psikis. Barnaby dengan sigap menggunakan salah satu kaki tripod proyektornya untuk menusuk sang putri duyung, menghasilkan suara kempes yang dramatis dan hujan serpihan vinil berwarna pink.
+
+## Pulau Bebek Mengambang dan Simposium Aneh
+
+Akhirnya, setelah pelayaran yang terasa seperti gabungan antara mimpi buruk Kafka dan episode komedi situasi berkualitas rendah, "Si Goyang Ceria" merapat di dermaga reyot Pulau Bebek Mengambang. Pulau itu diselimuti kabut tebal yang berbau seperti kaus kaki basah dan penyesalan. Tidak ada tanda-tanda peradaban modern, kecuali sebuah bangunan mirip gubuk yang mengeluarkan asap tipis dari cerobongnya. Di depan gubuk, terpancang papan kayu lapuk bertuliskan "PUSAT KAJIAN PROYEKTOLOGI GLOBAL" dengan cat yang sebagian besar sudah mengelupas.
+
+Barnaby, dengan Sorot Jaya '88 di pundaknya, melangkah gagah menuju gubuk itu, mengabaikan tatapan kosong seekor pelikan yang bertengger di tiang dermaga. Di dalam gubuk, "simposium" ternyata terdiri dari tiga individu eksentrik. Pertama, Profesor Agastya, seorang pria dengan kacamata setebal dasar botol bir yang percaya proyektor dapat digunakan untuk berkomunikasi dengan plankton melalui kode Morse berbasis cahaya. Kedua, Mbak Susi, seorang wanita muda yang tampaknya hanya tertarik menggunakan proyektor untuk menampilkan gambar roti panggang aneka rasa di dinding. Dan ketiga, Pak Broto, sang penyelenggara, seorang pria tua yang tampak lelah dan mengaku mengadakan simposium ini karena ia kesepian dan ingin ada teman ngobrol tentang pola cahaya debu di lensa proyektor.
+
+Kekecewaan mulai merayap di benak Barnaby, tetapi ia segera menepisnya. Ini pasti bagian dari ujian! Sebuah tes untuk melihat ketahanan para inovator sejati! Ia segera menyiapkan Sorot Jaya '88, siap memukau audiens mininya dengan proyeksi kegelisahan awan.
+
+## Kegagalan Spektakuler dan Kesimpulan Hemat
+
+Saat Barnaby menyalakan proyektornya, Sorot Jaya '88 mengeluarkan suara geraman yang lebih parah dari biasanya, diikuti percikan api kecil dan kepulan asap berbau ozon campur nostalgia tahun 80-an. Sinar yang keluar bukanlah gambar awan yang murung, melainkan pola geometris acak berwarna hijau neon yang berkedip-kedip liar. Secara tidak sengaja, sinar itu mengenai sisa-sisa kastil tiup putri duyung yang terbawa ombak ke dekat jendela gubuk.
+
+Ajaibnya, bahan vinil eksperimental kastil itu bereaksi aneh terhadap frekuensi cahaya Sorot Jaya '88. Kastil itu mulai mengembang lagi dengan kecepatan mengerikan, kali ini *di dalam* gubuk. Dalam hitungan detik, ruangan sempit itu dipenuhi oleh plastik pink yang mengembang, mendorong Profesor Agastya ke tumpukan jurnal planktonnya, membuat Mbak Susi menjerit sambil refleks memproyeksikan gambar roti gandum utuh ke langit-langit, dan menjepit Pak Broto di sudut.
+
+Proyektor Barnaby, yang kini terguncang hebat, mengarahkan sinarnya ke luar jendela, tepat ke arah laut yang berkabut. Pola hijau neon yang berkedip-kedip itu ternyata terlihat jelas menembus kabut. Beberapa menit kemudian, terdengar suara klakson kapal. Sebuah kapal nelayan yang tersesat karena lampu suar pulau (yang juga terkenal rusak) melihat sinyal aneh itu dan mendekat, mengira itu adalah semacam kode darurat baru yang melibatkan disko bawah air.
+
+Barnaby, Pak Broto, Profesor Agastya, dan Mbak Susi (beserta proyektor roti panggangnya) berhasil diselamatkan. Sorot Jaya '88 akhirnya mati total setelah terendam air laut sebentar. Barnaby tidak berhasil mempresentasikan teorinya. Simposium itu jelas sebuah kegagalan total dari sudut pandang akademis.
+
+Namun, saat duduk di atas tumpukan jala di kapal nelayan yang membawanya pulang (gratis, tentu saja), Barnaby tersenyum puas. Perjalanan ke Pulau Bebek Mengambang mungkin tidak menghasilkan penemuan ilmiah, tapi ia berhasil mendapatkan tumpangan pulang tanpa biaya sepeser pun. Biaya perjalanan per kilometernya kali ini benar-benar mencapai angka yang mendekati kesempurnaan. Ia sudah mulai merencanakan ekspedisi berikutnya: menghadiri konferensi pembuat peta kontinental menggunakan elang terlatih sebagai transportasi udara pribadi. Itu pasti akan sangat, sangat hemat.
+
+---
+**Illustration:** "A man in worn clothes proudly holding a ridiculously large, sparking 1980s projector inside a tiny, dilapidated wooden shack, while an inflatable pink mermaid castle rapidly inflates around him, squashing three other eccentric people against the walls. One person is projecting pictures of toast onto the ceiling in panic. Outside the window, a green neon beam from the projector shines into the fog towards a confused-looking fishing boat."

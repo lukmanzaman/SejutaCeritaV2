@@ -1,0 +1,34 @@
+# Invasi Miniatur Berbulu di Perpustakaan Pribadi
+
+## Entitas Kecil dan Ancaman Rak Buku
+
+Ferdinand Plumptree bukanlah tipe orang yang mudah terusik. Ia bisa mentolerir kemacetan lalu lintas yang membuat siput tampak seperti atlet Olimpiade, tetangga yang berlatih main terompet di jam tiga pagi, bahkan teh yang diseduh dengan air yang hanya suam-suam kuku. Namun, ada satu hal yang mampu mengguncang fondasi ketenangannya hingga ke tingkat molekuler: ketidakteraturan pada rak bukunya. Rak buku mahoni Honduras miliknya, sebuah monumen kokoh bagi literatur dan debu yang tertata rapi, adalah pusat alam semestanya. Setiap buku ditempatkan berdasarkan kombinasi kompleks antara genre, warna sampul, tinggi, dan frekuensi pembacaan terakhir (dihitung dengan algoritma rumit yang hanya dipahami oleh Ferdinand dan mungkin beberapa fisikawan kuantum).
+
+Semua berjalan harmonis di alam semesta mikro Ferdinand hingga suatu Selasa pagi yang cerah dan sama sekali tidak mencurigakan. Saat ia sedang mengagumi gradasi warna dari koleksi ensiklopedia *Britannica*-nya (edisi 1978, tentu saja, yang dianggapnya sebagai puncak peradaban editorial), sesosok makhluk kecil berbulu cokelat melesat melintasi rak volume "G-H". Makhluk itu berhenti sejenak di atas buku *Sejarah Singkat Palu Arit*, mengendus-endus dengan hidung mungilnya yang berkedut, lalu melompat ke volume *Ikan-Ikan Air Tawar Kalimantan*, meninggalkan jejak kaki kecil berlumpur di sampulnya yang berharga.
+
+Itu adalah tupai. Bukan sembarang tupai, tentu saja. Dalam benak Ferdinand yang mulai panik, ini jelas bukan tupai biasa yang sibuk mengubur kacang atau melompat antar dahan dengan riang gembira. Tidak, ini adalah agen provokator, penyusup licik, mungkin bahkan mata-mata dari sindikat hewan pengerat internasional yang bertujuan mengacaukan sistem klasifikasi bukunya yang sempurna. Ferdinand menjulukinya "Agen Squeaky," nama yang terdengar cukup mengancam dalam konteks konspirasi global yang sedang ia bangun di kepalanya.
+
+## Operasi Penanggulangan Pengerat
+
+Ferdinand, seorang pria yang biasanya menghadapi masalah dengan membuat daftar pro dan kontra yang panjangnya bisa menyaingi novel Rusia, merasa perlu mengambil tindakan drastis. Upaya pertama melibatkan pendekatan diplomatis. Ia meletakkan semangkuk kecil kacang kenari pilihan di ambang jendela, berharap bisa bernegosiasi. Agen Squeaky, tampaknya, tidak tertarik pada diplomasi murahan. Tupai itu malah terlihat menggunakan mangkuk tersebut sebagai toilet darurat sebelum melanjutkan inspeksinya terhadap koleksi puisi Wordsworth.
+
+Gagal dengan diplomasi, Ferdinand beralih ke teknologi. Ia memesan perangkap tupai ultrasonik canggih dari katalog obskur yang menjanjikan pengusiran hewan pengerat tanpa kekerasan, hanya dengan "getaran frekuensi tinggi yang sangat mengganggu namun tidak terdengar oleh manusia". Setelah dipasang, alat itu memang mengeluarkan dengungan samar yang membuat gigi Ferdinand ngilu, tetapi Agen Squeaky tampaknya tidak terpengaruh. Malah, tupai itu terlihat duduk santai di atas perangkat tersebut, seolah-olah sedang menikmati pijatan sonik gratis, sambil mengunyah sudut buku *Cara Merajut untuk Pemula*.
+
+Fase berikutnya melibatkan perangkap fisik. Ferdinand menghabiskan akhir pekannya membangun konstruksi rumit dari katrol, tali, dan ember berisi air, yang dirancang untuk menangkap Agen Squeaky saat ia melintasi rak paling atas. Hasilnya? Ferdinand berhasil menjebak dirinya sendiri tiga kali, membasahi koleksi novel detektif Skandinavia edisi pertama, dan hanya berhasil membuat Agen Squeaky menatapnya dengan ekspresi yang bisa diartikan sebagai campuran antara kebingungan dan geli.
+
+## Pengungkapan yang Tidak Terlalu Mengejutkan
+
+Hari-hari berlalu menjadi minggu. Ferdinand mulai mengembangkan teori yang lebih kompleks. Mungkin Agen Squeaky tidak bekerja sendiri. Mungkin burung pelatuk yang sering mengetuk jendelanya adalah kaki tangannya, memberikan sinyal morse tentang jadwal pembersihan rak buku Ferdinand. Mungkin kucing tetangga, seekor makhluk gembul bernama Chairman Meow, adalah dalang di balik semua ini, menggunakan tupai sebagai pion dalam permainan kekuasaan antarspesies yang rumit. Ia bahkan mulai membuat diagram alir yang menghubungkan pergerakan tupai dengan fluktuasi pasar saham dan pola cuaca global.
+
+Kewarasannya mulai menipis setipis sampul buku puisi haiku. Ia mulai berbicara pada rak bukunya, meminta nasihat dari Plato dan Hemingway tentang strategi penanggulangan hama. Rak buku itu, tentu saja, tetap diam membisu, mungkin karena terbuat dari kayu mahoni Honduras, bukan kayu bijak dari pohon Ent.
+
+Puncaknya terjadi pada suatu sore yang mendung. Ferdinand, dalam keadaan putus asa, memutuskan untuk memeriksa ulang rak buku mahoni kesayangannya. Mungkin ada petunjuk tersembunyi, semacam kode rahasia yang ditinggalkan oleh pengrajinnya. Saat ia mengelap pernis di salah satu sisi rak, ia mencium aroma samar yang aneh. Aroma yang samar-samar mengingatkannya pada... kacang kenari panggang?
+
+Ia meneliti botol pernis yang ia gunakan beberapa bulan lalu. Di label kecil di bagian belakang, tertulis dalam huruf mikroskopis: "Formula Eksklusif: Diperkaya dengan Ekstrak Alami untuk Aroma Kayu Tahan Lama (dan bonus aroma kacang kenari yang tidak disengaja akibat kecelakaan di laboratorium batch #J7)".
+
+Kecelakaan laboratorium. Itu dia. Seluruh konspirasi global, jaringan mata-mata hewan pengerat, diagram alir yang rumit – semuanya runtuh menjadi fakta sederhana bahwa rak bukunya berbau seperti camilan favorit tupai. Agen Squeaky bukanlah agen rahasia. Ia hanyalah seekor tupai biasa yang sangat, sangat menyukai bau pernis mahal Ferdinand.
+
+Ferdinand duduk di lantai, dikelilingi oleh buku-buku yang sedikit berantakan dan realisasi yang agak memalukan. Ia menatap Agen Squeaky, yang saat itu sedang mencoba memasukkan sebuah biji ek ke dalam celah antara *Perang dan Damai* dan *Moby Dick*. Untuk pertama kalinya, ia tidak melihat agen provokator, tetapi hanya seekor makhluk kecil yang mencoba bertahan hidup di dunia yang membingungkan, sama seperti dirinya. Mungkin, pikir Ferdinand, sedikit ketidakteraturan tidak akan membunuh siapa pun. Kecuali mungkin pustakawan yang sangat obsesif.
+
+---
+**Illustration:** "A frantic man in pajamas, Ferdinand Plumptree, tangled in a ridiculously complex rope and bucket trap of his own making next to a large mahogany bookshelf. A smug-looking squirrel, Agent Squeaky, sits atop the bookshelf casually nibbling on a corner of a book titled 'Advanced Knot Theory', seemingly unfazed by the chaos below. The room is slightly messy, with spilled water near some books and complicated diagrams pinned haphazardly on the wall."

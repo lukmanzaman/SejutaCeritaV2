@@ -1,0 +1,50 @@
+# Pemusnahan Dengan Bonus Tak Terduga
+
+## Panggilan Alam yang Sedikit Mengganggu
+
+Bambang Soedarmo adalah pria yang percaya pada keteraturan. Kemejanya disetrika dengan garis lipatan yang bisa membelah atom, jadwal hariannya diatur dengan presisi mikrometer, dan debu di rumahnya diukur dalam satuan mikrogram sebelum dinyatakan sebagai ancaman eksistensial... maaf, ancaman kebersihan. Namun, ada satu elemen kekacauan yang terus-menerus mengganggu nirwana domestiknya: serangga. Bukan sembarang serangga, tapi jenis serangga kecil, licik, dan tampaknya memiliki gelar doktor dalam seni bersembunyi di tempat yang paling tidak terduga tepat ketika Bambang baru saja duduk santai dengan secangkir teh melati hangatnya.
+
+Perang Bambang melawan arthropoda ini telah berlangsung selama bertahun-tahun, melibatkan berbagai strategi mulai dari sandal jepit hingga perangkat ultrasonik yang diklaim dapat mengusir segala sesuatu dari nyamuk hingga mertua yang berkunjung tanpa pemberitahuan (hasilnya bervariasi). Suatu hari, saat menjelajahi lorong kimia di supermarket lokal (tempat yang ia kunjungi lebih sering daripada tempat ibadah), matanya tertuju pada sebuah kaleng semprotan baru yang menjanjikan: "Serangga Sirna 3000 - Solusi Final (Kali Ini Sungguh!)". Yang lebih menarik, kaleng itu dihiasi stiker mencolok: "GRATIS! Hadiah Promo Misterius di Dalam!". Bambang, meskipun skeptis terhadap hiperbola pemasaran, adalah makhluk yang lemah terhadap kata "gratis". Kaleng itu berpindah ke keranjangnya lebih cepat daripada lalat buah di atas pisang matang.
+
+## Artefak Aneh dan Manual yang Membingungkan
+
+Kembali di benteng keteraturannya, Bambang membuka kemasan Serangga Sirna 3000 dengan antisipasi seorang arkeolog yang membuka makam firaun. Hadiah promonya terbungkus plastik buram. Setelah dibuka, ia mendapati sebuah objek... aneh. Bentuknya seperti kentang yang mencoba menjadi bintang laut tetapi menyerah di tengah jalan, warnanya ungu kusam, dan permukaannya sedikit lengket saat disentuh. Tidak ada tombol, tidak ada layar, tidak ada indikasi fungsi apa pun.
+
+Yang menyertainya adalah selembar kertas lipat yang berjudul "Panduan Pengguna Cepat (dan Mungkin Tidak Akurat) untuk Hadiah Promo Anda". Isinya adalah labirin jargon teknis yang tampaknya ditulis oleh komite yang terdiri dari pengacara, fisikawan kuantum, dan penyair surealis yang sedang mabuk. Satu paragraf menjelaskan cara mengaktifkannya dengan "menyelaraskan matriks bio-resonansinya dengan fluktuasi latar kosmik lokal", sementara paragraf berikutnya menyarankan untuk "tidak menggunakannya saat bulan purnama jika Anda berzodiak Pisces". Bagian pemecahan masalah hanya berisi satu kalimat: "Jika tidak berfungsi, mungkin memang seharusnya begitu. Atau tidak. Coba pikirkan lagi." Bambang mendesah. Ini akan menjadi sore yang panjang.
+
+## Pembasmian dengan Efek Samping Artistik
+
+Mengabaikan hadiah misterius untuk sementara waktu, Bambang memutuskan untuk menguji senjata barunya. Seekor kecoak malang (atau mungkin beruntung, tergantung sudut pandang) terpilih sebagai subjek uji coba pertama. Bambang mengarahkan nosel Serangga Sirna 3000, menahan napas, dan menyemprot. Alih-alih kepulan asap kimia yang biasa dan kejang-kejang terakhir serangga yang menyedihkan, terjadi sesuatu yang jauh lebih... aneh. Kecoak itu tampak bergetar sejenak, lalu dengan kilatan cahaya redup, ia lenyap. Di tempatnya tergeletak sebuah sendok teh perak kecil yang tampak antik.
+
+Bambang mengerjap. Dia memeriksa kalengnya. "Serangga Sirna 3000," bacanya lagi. Tidak ada tulisan tentang "Mengubah Hama Menjadi Peralatan Makan Miniatur". Dia mencoba lagi pada seekor laba-laba di sudut langit-langit. *Pssst!* Kilatan cahaya. Kali ini, yang tertinggal adalah miniatur topi bowler yang sempurna. Seekor semut? Klip kertas berwarna merah muda. Nyamuk? Kancing manset berukir inisial "ZG". Bambang mulai merasa bahwa "Solusi Final" pada kaleng itu memiliki makna yang jauh lebih literal dan aneh daripada yang dia bayangkan. Mungkin ini bukan bug, tapi fitur? Panduan pengguna hadiah promo itu mulai tampak sedikit lebih masuk akal sekarang.
+
+## Ketika Rumah Mulai Merapikan Dirinya Sendiri
+
+Sementara Bambang sibuk mengubah populasi serangga lokalnya menjadi koleksi pernak-pernik acak, hadiah promo ungu yang lengket itu mulai menunjukkan aktivitasnya sendiri. Awalnya halus. Bambang memperhatikan bahwa tumpukan majalah lamanya yang selalu miring tiba-tiba berdiri tegak sempurna. Kemudian, remote TV yang selalu hilang secara misterius muncul kembali di tempat yang sama setiap pagi. Kaus kakinya mulai berpasangan sendiri di laci.
+
+Puncaknya terjadi ketika Pak Suryo, tetangga sebelah yang hobi memelihara burung beo cerewet bernama Copernicus, menggedor pintu Bambang dengan panik. "Bambang! Kamu harus lihat ini!" seru Pak Suryo. Bambang mengikuti ke rumah sebelah, di mana Copernicus, yang biasanya hanya menguasai kosakata makian pelaut dan lagu dangdut lawas, kini bertengger anggun sambil menyanyikan aria "Nessun Dorma" dengan suara sopran yang mengejutkan. "Ini terjadi sejak kemarin!" kata Pak Suryo, bingung. "Tepat setelah kamu mulai menyemprot... sesuatu." Bambang menelan ludah, melirik ke arah rumahnya di mana benda ungu lengket itu mungkin sedang mengatur ulang koleksi prangkonya berdasarkan denominasi dan warna.
+
+## Percobaan Menghubungi Pencipta Kekacauan
+
+Merasa bahwa situasinya mulai lepas kendali (sebuah konsep yang sangat dibenci Bambang), ia memutuskan untuk menghubungi produsen Serangga Sirna 3000. Nomor layanan pelanggan di kaleng itu menghubungkannya ke sistem respons suara interaktif yang tampaknya dirancang untuk menguji batas kewarasan manusia. Setelah berjuang melewati menu yang berputar-putar ("Untuk keluhan tentang produk yang mengubah serangga menjadi barang antik, tekan 7. Untuk pertanyaan tentang hadiah promo yang melatih burung beo menyanyi opera, tekan 8. Jika Anda hanya ingin berteriak frustrasi, tetaplah di saluran ini"), Bambang akhirnya terhubung dengan agen bernama... yah, sistem hanya menyebutnya "Unit Bantuan 734".
+
+"Selamat datang di Layanan Pelanggan Serangga Sirna," suara monoton itu berkata. "Bagaimana kami bisa mengabaikan masalah Anda hari ini?"
+"Saya punya masalah dengan produk Anda," kata Bambang. "Semprotan serangga saya mengubah kecoak menjadi sendok teh."
+Ada jeda. "Apakah sendok tehnya berfungsi dengan baik?" tanya Unit Bantuan 734.
+"Bukan itu intinya!" seru Bambang. "Dan hadiah promonya membuat burung beo tetangga saya menyanyi Puccini!"
+"Ah, ya. Efek harmonisasi lintas spesies. Itu tercakup dalam klausul 14b, sub-bagian Zeta di manual," jawab suara itu datar. "Apakah ada hal lain yang bisa kami abaikan untuk Anda?" Bambang menutup telepon sebelum dia tergoda untuk menguji apakah Serangga Sirna 3000 bisa mengubah telepon menjadi batu bata.
+
+## Kecurigaan yang Ternyata Salah Total
+
+Bambang mulai mencurigai Pak Suryo. Mungkin tetangganya itu, dengan koleksi barang antiknya yang aneh dan kecenderungannya untuk selalu tahu kapan Bambang menerima paket, entah bagaimana mendalangi semua ini? Mungkin dia menginginkan hadiah promo ungu itu untuk melengkapi koleksinya? Mungkin Copernicus yang menyanyi opera adalah bagian dari sandiwara rumit untuk mengalihkan perhatian? Teori konspirasi ini mulai terbentuk di benak Bambang, memberinya fokus baru selain menghitung jumlah klip kertas yang kini menghiasi bekas sarang semut di dapurnya. Dia mulai mengawasi Pak Suryo, mencari petunjuk, salah menafsirkan setiap kedutan alis atau batuk sebagai bukti keterlibatan.
+
+## Penjelasan yang Hanya Menambah Kebingungan
+
+Kebenaran terungkap bukan melalui investigasi ala detektif, tetapi melalui sebuah pamflet yang tiba-tiba muncul di kotak surat Bambang suatu pagi, terselip di antara tagihan listrik dan katalog diskon toko furnitur. Pamflet itu berjudul: "Selamat! Anda Telah Berpartisipasi (Tanpa Sadar) dalam Program Beta Intergalaksi Kami!"
+
+Menurut pamflet tersebut (yang ditulis dengan gaya yang sama membingungkannya dengan manual hadiah promo), Serangga Sirna 3000 sebenarnya adalah prototipe alat terraforming skala kecil yang dirancang oleh sebuah peradaban dari konstelasi yang jauh (yang namanya tidak dapat diucapkan oleh pita suara manusia dan terdengar seperti suara microwave rusak). Tujuannya adalah untuk "mengkalibrasi ulang matriks materi lokal" dengan mengubah bentuk kehidupan yang dianggap "kurang optimal" (yaitu, serangga) menjadi objek acak dari database "Barang Hilang & Ditemukan Universal". Hadiah promo ungu itu adalah "Unit Penstabil Efek Samping" yang bertugas meminimalkan anomali tak terduga, seperti merapikan tumpukan majalah atau, dalam kasus yang jarang terjadi, memberikan bakat vokal tak terduga pada fauna lokal. Kesalahan pemrograman kecil menyebabkan efeknya sedikit tidak terduga. Pamflet itu diakhiri dengan ucapan terima kasih atas partisipasi Bambang dan voucher diskon 10% untuk pembelian "Penghilang Noda Antimateri" berikutnya.
+
+Bambang duduk di sofanya, dikelilingi oleh sendok teh, topi bowler mini, dan klip kertas. Dia menatap pamflet itu, lalu ke kaleng Serangga Sirna 3000, lalu ke arah rumah Pak Suryo, di mana suara merdu Copernicus sedang mencoba nada tinggi dari "Queen of the Night". Keteraturan dunianya telah digantikan oleh absurditas kosmik. Dia mengambil sendok teh perak. Setidaknya, dia tidak perlu membeli sendok teh lagi untuk waktu yang lama. Mungkin ini bukan kekacauan, pikirnya. Mungkin ini hanya... diversifikasi portofolio peralatan makan yang tidak disengaja.
+
+---
+**Illustration:** "A man in a meticulously ironed shirt staring in bewildered horror at a tiny silver teaspoon lying on the floor where a cockroach used to be, holding a spray can labeled 'Serangga Sirna 3000'. In the background, through a window, a parrot wearing a tiny opera hat is singing dramatically on its perch, while a lumpy purple object sits innocently on a nearby table, subtly tidying a stack of magazines next to it. The style should be quirky, slightly absurd, and reminiscent of humorous sci-fi illustrations."

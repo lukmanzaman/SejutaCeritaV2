@@ -1,0 +1,48 @@
+# Orkestra Langit yang Salah Nada
+
+## Kota yang Terlalu Serius dengan Penerangan Malamnya
+
+Kertapati adalah jenis kota kecil yang namanya terdengar seperti seseorang tersedak kerupuk udang, dan penduduknya memiliki satu obsesi kolektif yang membuat kota-kota lain menggelengkan kepala dengan campuran antara iba dan kebingungan: Festival Purnama Sempurna Tahunan. Ini bukan sekadar kumpul-kumpul melihat bulan; bagi warga Kertapati, ini adalah peristiwa sakral, momen ketika cahaya bulan purnama dianggap mencapai tingkat kemurnian spiritual yang, menurut brosur pariwisata lokal yang dicetak miring, "dapat menyelaraskan cakra dan meningkatkan keberuntungan dalam undian berhadiah." Tentu saja, sebagian besar ilmuwan atmosfer akan menjelaskan fenomena ini sebagai kombinasi unik dari polusi udara tingkat rendah dan histeria massa ringan, tetapi warga Kertapati lebih suka versi cakra.
+
+Pusat gravitasi festival tahun ini, seperti tahun-tahun sebelumnya, adalah Pak Lurah Basuki. Seorang pria yang tampaknya terbuat dari formulir rangkap tiga dan dasi yang terlalu kencang, Pak Basuki lebih peduli pada margin paragraf dalam notulen rapat daripada, katakanlah, kemungkinan hujan meteor dadakan. Fokus utamanya adalah memastikan festival berjalan *persis* sesuai jadwal, sebuah jadwal yang ia susun dengan kerumitan yang biasanya hanya ditemukan dalam rencana peluncuran satelit atau instruksi perakitan furnitur Swedia. "Pita peresmian," gumamnya pada ajudannya yang tampak lelah, "pastikan warnanya *biru langit rembulan*, bukan *biru laut mendung*. Ada perbedaan filosofis yang signifikan!"
+
+Sementara Pak Lurah berkutat dengan tetek bengek birokrasi seremonial, elemen baru yang agak meresahkan diperkenalkan tahun ini. Namanya Budi Prakoso, seorang penemu lokal dengan rambut yang tampak seperti baru saja beradu argumen sengit dengan generator Van de Graaff. Budi telah menciptakan, dengan dana riset yang entah bagaimana berhasil ia peroleh dari anggaran komite kebersihan kota, jenis kembang api baru. "Ini bukan kembang api biasa, Pak Lurah!" seru Budi dengan antusiasme yang sedikit liar di matanya. "Ini adalah Kembang Api Sonik Resonansi Kuantum! Mereka bereaksi secara dinamis terhadap fluktuasi intrinsik foton cahaya bulan!"
+
+Pak Lurah hanya mengangguk sopan, pikirannya lebih terfokus pada apakah spanduk "Selamat Menikmati Cahaya Suci" sudah terpasang lurus. "Bagus, bagus, Budi," katanya tanpa mendengarkan. "Pastikan saja tidak meledak terlalu dekat dengan panggung VIP."
+
+"Oh, tentu tidak!" kata Budi. "Tapi ada sedikit catatan kaki dalam manual operasinya... sesuatu tentang potensi 'anomali akustik tak terduga' jika intensitas *luxoton* cahaya bulan melebihi ambang batas 0.005. Tapi itu kemungkinan sangat kecil, seperti menemukan politisi jujur atau kaus kaki yang hilang di mesin cuci." Pak Lurah sudah berjalan pergi, sibuk menginstruksikan petugas untuk menyusun kursi lipat dalam formasi feng shui yang optimal. Peringatan Budi menguap begitu saja ke udara malam yang lembap, sama tak terlihatnya dengan logika di balik sebagian besar peraturan kota.
+
+## Pertunjukan Dimulai dengan Sedikit Kegelisahan
+
+Malam festival tiba, membawa serta bulan purnama yang tampak lebih besar dan lebih terang dari biasanya. Mungkin karena atmosfer sedang bersih, mungkin karena semua orang *berharap* bulan itu lebih terang, atau mungkin hanya karena lampu sorot stadion di kota sebelah sedang rusak dan cahayanya bocor ke langit Kertapati. Apapun alasannya, bulan itu menggantung di langit seperti piringan keju raksasa yang sengaja dipoles.
+
+Pak Lurah Basuki naik ke panggung, berdeham ke mikrofon yang mengeluarkan bunyi *feedback* singkat, seolah-olah mikrofon itu sendiri sudah bosan sebelum pidato dimulai. Ia memulai pidatonya, sebuah rangkaian kalimat panjang bertele-tele tentang "cahaya penuntun", "harmoni kosmik", dan "pentingnya membayar pajak bumi dan bangunan tepat waktu". Penonton, yang lebih tertarik pada janji ledakan warna-warni, mulai gelisah. Anak-anak merengek minta permen kapas, orang dewasa memeriksa jam tangan mereka secara diam-diam.
+
+Akhirnya, setelah pidato yang terasa sepanjang era geologis, Pak Lurah memberi isyarat. Kembang api pertama Budi Prakoso melesat ke langit. Ada keheningan penuh harap, diikuti oleh ledakan yang... cukup standar. Warna merah, hijau, percikan emas. Kerumunan bertepuk tangan sopan. Beberapa lagi diluncurkan, sama biasanya. Ada sedikit kekecewaan di udara; Kembang Api Sonik Resonansi Kuantum ini terdengar jauh lebih menarik daripada kelihatannya.
+
+## Ketika Langit Mulai Bersuara Aneh
+
+Namun, saat bulan mencapai titik tertingginya, mengguyur alun-alun kota dengan cahaya pucat yang hampir terasa *padat*, sesuatu yang aneh mulai terjadi. Kembang api berikutnya yang meluncur tidak meledak dengan dentuman yang memuaskan. Sebaliknya, ia mengeluarkan serangkaian suara *desisan* aneh, diikuti oleh siulan melengking yang membuat anjing-anjing di seluruh kota melolong serempak. Ledakannya sendiri bukanlah semburan warna cerah, melainkan gumpalan asap ungu kehijauan yang berdenyut-denyut pelan sebelum menghilang.
+
+Kerumunan terdiam, lalu mulai bergumam. "Apa itu tadi?" tanya seseorang. "Mungkin efek khusus baru?" sahut yang lain, mencoba terdengar optimis.
+
+Kembang api berikutnya lebih aneh lagi. Ia meledak dengan serangkaian bunyi *plok-plok-plok* ritmis, seperti seseorang mencoba memainkan solo drum pada panci alumunium, sambil mengeluarkan percikan-percikan biru pucat yang menari-nari tak menentu. Lalu satu lagi, mengeluarkan suara mirip dengkuran kucing raksasa yang sedang sangat, sangat puas, disertai semburan cahaya jingga lembut.
+
+Kekacauan mulai merayap. Orang-orang menatap ke langit dengan mulut ternganga, campuran antara kebingungan, ketakutan, dan rasa geli yang aneh. Pak Lurah Basuki tampak seperti akan pingsan. Wajahnya memucat, dasinya tampak semakin mencekik. "Budi! Di mana Budi Prakoso?!" teriaknya panik, suaranya nyaris tenggelam oleh suara kembang api terbaru yang terdengar seperti kombinasi klakson kapal feri dan sekawanan bebek marah.
+
+## Misteri Terpecahkan oleh Seekor Kucing
+
+Pencarian panik akhirnya menemukan Budi Prakoso di belakang tenda kontrol, bukan sedang sibuk mengatasi krisis piroteknik, melainkan tertidur pulas di kursi lipatnya. Di pangkuannya, mendengkur dengan volume yang mengagumkan untuk ukurannya, duduklah seekor kucing gemuk berbulu oranye bernama Si Meong. Tangan Budi yang terkulai menyenggol sebuah remote kontrol kecil yang terhubung ke panel utama, dan remote itu bergetar samar mengikuti irama dengkuran Si Meong.
+
+Saat Pak Lurah mengguncang bahu Budi hingga terbangun, Budi langsung melompat, mencoba menjelaskan. "Resonansi kuantum! Aku tahu ini akan terjadi! Foton bulan pasti berinteraksi dengan matriks sonik..." Namun, saat ia mengoceh, kakinya tak sengaja menendang kabel speaker darurat. Tiba-tiba, suara dengkuran Si Meong yang keras dan menggelegar memenuhi alun-alun, terdengar persis seperti efek suara salah satu kembang api tadi.
+
+Keheningan canggung menyelimuti kerumunan. Semua mata tertuju pada Budi, lalu pada Si Meong yang tampak tak terganggu. Perlahan, dengan wajah memerah padam, Budi mengakui. Sensor "fluktuasi kuantum cahaya bulan" super canggihnya, yang ia rakit dari bagian-bagian radio tua dan sensor getar pintu, ternyata terlalu sensitif. Ia meletakkannya terlalu dekat dengan prototipe remote kontrol saat melakukan kalibrasi akhir pagi itu. Dan Si Meong, yang gemar tidur di atas barang-barang elektronik hangat, rupanya telah meninggalkan "jejak getaran dengkuran residual" pada sensor tersebut. Cahaya bulan yang terang hanyalah kebetulan kosmik yang ironis. Kembang api itu tidak bereaksi terhadap bulan; mereka bereaksi terhadap dengkuran kucing.
+
+## Epilog yang Tidak Terlalu Gemilang
+
+Festival Purnama Sempurna Tahunan berakhir bukan dengan dentuman, tapi dengan dengkuran kolektif yang membingungkan. Tidak ada korban jiwa, meskipun beberapa warga melaporkan mengalami keinginan aneh untuk mengejar titik laser dan tidur di dalam kotak kardus. Pak Lurah Basuki, dalam sebuah manuver birokrasi yang brilian, menulis laporan resmi yang menyatakan bahwa "anomali akustik" tersebut adalah "pertunjukan seni interpretatif spontan yang terinspirasi oleh energi bulan," dan berhasil meyakinkan dewan kota.
+
+Budi Prakoso dilarang keras membawa hewan peliharaan dalam radius 50 meter dari peralatan elektronik sensitif di acara publik mana pun. Si Meong, di sisi lain, menjadi selebriti lokal instan. Ia bahkan mendapat tawaran (yang ditolak oleh Budi) untuk menjadi "konsultan akustik" untuk pertunjukan kembang api tahun depan. Warga Kertapati, dalam kebijaksanaan kolektif mereka yang unik, tetap teguh pada keyakinan mereka bahwa bulan purnama memiliki kekuatan misterius. Sekarang mereka hanya menambahkan satu keyakinan baru: bulan itu rupanya juga bisa membuat kembang api mendengkur seperti kucing yang sangat bahagia. Dan entah bagaimana, itu terasa sangat Kertapati.
+
+---
+**Illustration:** "A cartoonish night scene in a small town square. Huge, oddly shaped fireworks are exploding in the sky, not with sparks, but with visible sound waves shaped like 'purrrr' and 'plok-plok'. Below, confused townspeople in slightly outdated clothes stare upwards. A flustered official in a tight suit is yelling into a walkie-talkie. Nearby, behind a control panel littered with wires, a disheveled inventor is fast asleep in a chair with a fat orange cat purring loudly on his lap, the purr vibrations visibly shaking a small remote control."

@@ -1,0 +1,43 @@
+# Misteri Minor di Frekuensi Tengah Malam
+
+## Sakit Kepala Skala Puding Mangga
+
+Barnaby Buttercup sedang mengalami sakit kepala. Bukan jenis sakit kepala heroik yang dialami para penjelajah kutub saat menemukan jalur baru atau yang diderita filsuf saat merenungkan makna kaus kaki ganjil. Tidak, ini adalah jenis sakit kepala yang membosankan, tumpul, dan sangat mengganggu, seperti mendengarkan rekaman suara politisi membaca buku telepon selama tiga jam nonstop. Sakit kepala jenis ini terasa seperti ada seseorang yang mencoba memasukkan puding mangga basi ke dalam tempurung kepalanya melalui lubang telinga menggunakan sendok es krim yang agak bengkok.
+
+Untuk mengatasi ancaman eksistensial skala puding mangga ini, Barnaby melakukan apa yang biasa dilakukan orang-orang beradab yang kepalanya terasa akan meledak: mencari pertolongan farmasi. Di lemari obatnya, di antara plester bergambar kartun dinosaurus (sisa dari insiden keponakan dan ayunan yang malang) dan sebotol sirup obat batuk yang kedaluwarsa sejak pemerintahan berganti tiga kali, dia menemukan secarik tablet aspirin. Bukan merek terkenal dengan iklan megah, melainkan merek generik bernama "BeaverBrand Aspirin Cepat Tanggap". Kemasannya menampilkan gambar seekor berang-berang yang tampak ceria mengenakan jas lab putih, memegang tabung reaksi yang isinya tampak mencurigakan seperti limun. Barnaby mengangkat bahu. Berang-berang tampak cukup kompeten. Dia menelan satu tablet dengan segelas air keran yang rasanya samar-samar seperti kaporit dan harapan yang pupus.
+
+## Hiburan Ilmiah Tingkat Rendah
+
+Sambil menunggu efek ajaib BeaverBrand bekerja, Barnaby menjatuhkan diri di sofa yang sudah melihat hari-hari lebih baik (dan lebih sedikit remah keripik kentang). Dia menyalakan televisi, berharap menemukan distraksi. Setelah melewati saluran-saluran yang menayangkan drama rumah tangga dengan akting sekelas pohon palem, kompetisi memasak di mana kontestan menangisi bawang bombay yang terlalu matang, dan berita yang hanya membuatnya ingin menelan seluruh isi botol BeaverBrand, dia berhenti di sebuah acara sains populer berjudul "Molekul Mengguncang Semesta".
+
+Acara ini dipandu oleh Dr. Quentin Quibble, seorang pria dengan rambut yang menentang gravitasi dan senyum yang tampaknya terpaku permanen di wajahnya, seolah-olah otot-otot wajahnya telah menyerah pada optimisme yang tak henti-hentinya. Malam itu, Dr. Quibble dengan antusiasme yang berlebihan membahas topik "Dinamika Kuantum Tungau Debu dalam Pencahayaan Neon: Implikasi pada Kebersihan Karpet Multisemesta". Barnaby mendesah. Kedengarannya persis seperti jenis hiburan yang dibutuhkan kepalanya yang berdenyut.
+
+Dr. Quibble, dengan bantuan grafik animasi yang tampak seperti dibuat oleh anak TK yang terlalu banyak minum kopi, menjelaskan teori rumit tentang bagaimana tungau debu, makhluk mikroskopis yang menghabiskan hidup mereka berpesta dengan sel kulit mati kita, mungkin sebenarnya ada di beberapa tempat sekaligus—terutama di bawah cahaya lampu neon yang berkedip-kedip. "Bayangkan!" seru Dr. Quibble, matanya berbinar-binar seolah baru saja menemukan obat untuk kebosanan universal, "Tungau di bawah sofa Anda mungkin secara bersamaan juga sedang menikmati remah biskuit di karpet tetangga Anda, tanpa perlu repot-repot berjalan!"
+
+Barnaby menggosok pelipisnya. Aspirinnya sepertinya mulai bekerja, atau mungkin otaknya hanya mulai menyerah pada absurditas ini. Denyut di kepalanya sedikit mereda, digantikan oleh sensasi aneh, seperti ada gelembung-gelembung kecil meletup di belakang matanya.
+
+## Ketika Sains Menjadi Terlalu Personal
+
+Saat itulah hal-hal aneh mulai terjadi. Dr. Quibble sedang menjelaskan konsep "belitan kuantum tungau debu", di mana dua tungau bisa saling terhubung secara misterius, apa pun yang terjadi pada satu tungau akan langsung mempengaruhi yang lain, tidak peduli seberapa jauh jaraknya. "Ini seperti," kata Dr. Quibble dengan analogi yang sangat tidak membantu, "jika Anda menggelitik satu tungau di Jakarta, kembarannya di London akan tertawa terkikik!"
+
+Tepat ketika Dr. Quibble mengatakan itu, Barnaby merasakan sensasi geli yang aneh di kaki kirinya. Dia melihat ke bawah. Kaus kaki biru bermotif bebek karet yang dia kenakan di kaki kiri kini secara misterius berpindah ke kaki kanannya. Sementara itu, kaus kaki merah polkadot yang semula di kaki kanan, kini dengan nyaman membungkus kaki kirinya. Dia tidak bergerak. Dia tidak melakukan manuver pertukaran kaus kaki yang rumit. Kaus kakinya bertukar tempat begitu saja, seolah-olah mereka adalah partikel subatomik yang bosan dengan posisi mereka.
+
+Barnaby menatap layar TV, lalu ke kakinya, lalu kembali ke layar TV. Dr. Quibble sekarang sedang membahas "efek pengamat" pada perilaku tungau, menyatakan bahwa tindakan mengamati tungau dapat mengubah perilakunya. "Jadi, jangan terlalu sering mengintip ke bawah karpet Anda!" canda Dr. Quibble, yang disambut tawa penonton studio yang terdengar agak dipaksakan.
+
+Barnaby menelan ludah, yang terasa agak kering. Dia memberanikan diri melihat ke arah tumpukan majalah lama di sudut ruangan. Saat dia fokus pada tumpukan itu, majalah paling atas, edisi "Memancing Mingguan" dari tahun 1998, perlahan-lahan melayang sekitar satu sentimeter ke udara, berputar pelan, lalu jatuh kembali ke tempatnya dengan bunyi "pluk" yang lembut.
+
+"Ini pasti aspirinnya," gumam Barnaby. Kepalanya kini terasa lebih ringan, mungkin terlalu ringan. Sensasi gelembung di belakang matanya semakin intens. Dia meraih kemasan BeaverBrand yang tergeletak di meja kopi. Dengan jari gemetar, dia membaca tulisan super kecil di bagian belakang, di bawah gambar berang-berang yang kini tampak sedikit licik.
+
+*BeaverBrand Aspirin Cepat Tanggap. Bahan aktif: Asam Asetilsalisilat, Kafein Anhidrat, Ekstrak Fenomena Kuantum Minor (tidak terdaftar).*
+*Peringatan: Dapat menyebabkan pusing ringan, mual, pertukaran kaus kaki spontan, levitasi majalah sesaat, dan persepsi realitas yang sedikit melengkung. Jika gejala berlanjut atau Anda mulai melihat berang-berang memberikan nasihat keuangan, hentikan penggunaan dan konsultasikan dengan ahli fisika teoretis terdekat.*
+
+Barnaby ternganga. Ekstrak Fenomena Kuantum Minor? Tidak terdaftar? Apa-apaan ini? Seluruh perspektifnya tentang sakit kepala, acara TV membosankan, dan aspirin murahan itu berubah total. Ini bukan sekadar kebetulan yang aneh; ini adalah konvergensi dari farmakologi yang meragukan dan fisika pinggiran yang disiarkan di televisi nasional. Dia adalah subjek tak sengaja dari eksperimen realitas skala kecil.
+
+## Kesimpulan yang Tidak Memuaskan (Seperti Biasa)
+
+Di layar TV, Dr. Quentin Quibble sedang mengakhiri acaranya. "Jadi, ingatlah, pemirsa," katanya dengan senyum lebar yang sama, "fluktuasi kuantum minor di sekitar kita adalah hal yang normal! Biasanya mereka akan menyeimbangkan diri. Kecuali, tentu saja," tambahnya sambil mengedipkan mata, "jika Anda baru saja mengonsumsi produk farmasi kuantum yang tidak terdaftar. Dalam hal ini, yah, coba saja tanyakan pada berang-berang terdekat. Mereka biasanya tahu apa yang harus dilakukan." Acara berakhir dengan kredit bergulir dan musik ceria yang sama sekali tidak sesuai dengan kebingungan eksistensial yang baru saja dialami Barnaby.
+
+Barnaby menatap kosong ke arah kakinya. Kaus kakinya masih bertukar tempat, tetapi kini keduanya tampak bergetar samar, seolah sedang mendengarkan musik yang hanya bisa didengar oleh serat kapas yang mengalami krisis kuantum. Dia melirik ke kemasan aspirin. Berang-berang di label itu seolah mengedipkan mata padanya. Sakit kepalanya sudah hilang, tetapi digantikan oleh jenis kebingungan baru yang jauh lebih menarik, meskipun sama sekali tidak membantu. Dia bertanya-tanya apakah ahli fisika teoretis menerima konsultasi pada jam selarut ini. Dan di mana, demi Tuhan, dia bisa menemukan berang-berang di tengah kota pada pukul sebelas malam?
+
+---
+**Illustration:** "A man sitting on a shabby sofa, staring in bewildered horror at his feet where his mismatched socks (one blue with yellow ducks, one red with white polka dots) are visibly swapping places mid-air between his feet. On the TV screen in the background, a wildly enthusiastic scientist with gravity-defying hair gestures excitedly at an animated diagram of dust mites. An empty aspirin packet featuring a beaver in a lab coat lies on the coffee table, looking slightly smug. The room has a mundane but slightly warped feel."

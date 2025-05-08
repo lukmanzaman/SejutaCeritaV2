@@ -1,0 +1,64 @@
+# Kelembaban Yang Tak Kunjung Tiba
+
+## Prosedur Standar Untuk Masalah Hipotetis
+
+Barnaby Buttercup bukanlah tipe orang yang Anda bayangkan sebagai penjelajah garis depan peradaban. Wajahnya cenderung pucat pasi, posturnya sedikit membungkuk seolah meminta maaf atas keberadaannya, dan alerginya terhadap hampir semua jenis serat sintetis membuatnya lebih cocok bekerja di arsip berdebu daripada di lapangan. Namun, nasib, atau lebih tepatnya, memo dinas nomor 47-B/Revisi IIIa yang ditulis dengan buruk, telah menempatkannya tepat di mulut Terowongan Pembuangan Sekunder Zeta-9, terbungkus dalam sesuatu yang disebut Baju Selam Pelindung Integral Model Mark IV "Si Penyelamat".
+
+Departemen Pengelolaan Saluran Air Bawah Tanah Sektor Tujuh (DPSABTS7), tempat Barnaby menghabiskan hari-harinya menyortir laporan tingkat kelembaban pipa yang membosankan, memiliki reputasi untuk birokrasi yang begitu kaku hingga bisa digunakan sebagai penggaris. Sekitar satu dekade lalu, seorang staf magang yang terlalu bersemangat (dan mungkin sedikit disleksia) salah mengetik memo tentang Zeta-9. Alih-alih menulis "berpotensi terdapat *sedimen* sporadis," ia menulis "berpotensi tergenang *secara sporadis* oleh cairan tak dikenal yang mungkin korosif atau bahkan agak lengket."
+
+Kesalahan kecil ini, yang seharusnya dikoreksi dengan Tipp-Ex dan secangkir teh kental, malah memicu serangkaian rapat panik, pembentukan sub-komite khusus, dan akhirnya, penetapan Prosedur Operasi Standar (POS) 314.c: setiap personel yang memasuki Zeta-9 *wajib* mengenakan Mark IV "Si Penyelamat". Tak peduli bahwa selama sepuluh tahun terakhir, setiap laporan inspeksi (yang diisi dengan enggan oleh orang-orang seperti Barnaby) secara konsisten menyatakan Zeta-9 kering kerontang, kecuali mungkin sedikit lembab setelah hujan deras dan berbau samar seperti handuk olahraga yang ditinggal di loker selama liburan musim panas.
+
+Mark IV sendiri adalah keajaiban rekayasa yang berlebihan. Terbuat dari campuran polimer titanium-karet yang membuatnya seberat kuda poni kecil, baju itu memiliki helm bulat dengan kaca setebal dasar botol soda, sarung tangan kaku yang membuat tugas sederhana seperti menggaruk hidung menjadi manuver akrobatik, dan sepatu bot berpemberat yang memastikan penggunanya tidak akan terapung—sebuah fitur yang sangat berguna di terowongan yang terkenal karena kekeringannya.
+
+"Semoga berhasil, Barnaby!" seru atasannya, Pak Pargo, dari mulut terowongan yang terang benderang. Suaranya terdengar ceria, seperti suara orang yang senang bukan dia yang harus masuk ke lubang gelap itu dengan memakai kostum badut lapis baja. Barnaby hanya bisa menggeram dari dalam helmnya, suara yang teredam oleh sistem sirkulasi udara internal yang mendesah seperti penderita asma kronis.
+
+## Kegunaan Sonar Ikan Paus di Selokan Kota
+
+Memasuki Zeta-9 terasa seperti diperas masuk ke dalam kaus kaki raksasa yang terbuat dari beton dan kesuraman. Cahaya dari lampu helm Mark IV yang kuat hanya menembus beberapa meter ke depan, menari-nari di dinding melengkung yang ditutupi lapisan tipis sesuatu yang mungkin lumut, atau mungkin hanya kotoran biasa. Udara di dalam helm terasa basi, meskipun sistem penyaringan canggih konon mampu menyaring partikel hingga ukuran mikron dan bahkan "bau-bau tak sedap yang bersifat subyektif". Barnaby curiga filter "bau tak sedap" itu hanya menyemprotkan aroma pinus sintetis murahan setiap lima menit sekali.
+
+Bergerak di dalam Mark IV adalah sebuah perjuangan. Setiap langkah terasa seperti menyeret jangkar kecil. Barnaby mencoba mengikuti denah terowongan yang ditampilkan di layar mini di dalam helmnya, tetapi antarmukanya dirancang oleh seseorang yang jelas percaya bahwa lebih banyak tombol selalu lebih baik. Ada tombol untuk mengaktifkan sonar pendeteksi mamalia laut besar ("Sangat penting jika ada paus sperma yang tersesat dari Samudera Hindia dan memutuskan untuk pensiun di sistem pembuangan kota," bunyi manualnya), tombol untuk menganalisis komposisi kimia air (yang tidak ada), dan bahkan tombol untuk memesan pizza melalui satelit (fitur ini ditambahkan dalam pembaruan perangkat lunak terakhir, tampaknya sebagai lelucon oleh tim IT).
+
+Iseng, Barnaby mengaktifkan sonar ikan paus. Layar berkedip, mengeluarkan serangkaian bunyi 'bloop' yang dramatis, lalu menampilkan ikon ikan paus besar berkedip-kedip di lokasi sekitar dua kilometer di depannya. Barnaby mendesah. Kemungkinan besar itu adalah truk sampah yang sedang dibongkar di atas sana, atau mungkin hanya bug perangkat lunak lainnya. Ia mencoba dispenser minuman otomatis di lengannya, berharap mendapatkan air putih. Yang keluar malah semburan air soda rasa anggur bersoda lemah yang terasa seperti sudah melewati tanggal kedaluwarsanya sejak zaman Pangeran Diponegoro masih suka bermain kelereng. Rasanya persis seperti penyesalan cair.
+
+Terowongan itu sendiri, ironisnya, sangat membosankan. Tidak ada cairan korosif misterius, tidak ada tentakel licin yang keluar dari celah-celah, bahkan tidak ada tikus sebesar kucing seperti yang dijanjikan legenda urban. Hanya terowongan beton yang panjang, gelap, dan sedikit bau. Masalahnya akan segera dimulai, tetapi bukan jenis masalah yang dipersiapkan oleh Mark IV.
+
+## Tersesat Dalam Labirin Fibonacci dan Dangdut
+
+Setelah sekitar satu jam berjalan (atau lebih tepatnya, terseok-seok), Barnaby sampai di sebuah persimpangan. Menurut denah di helmnya, ia seharusnya mengambil belokan ke kiri, yang ditandai sebagai Tikungan 8. Namun, plakat logam yang terpasang di dinding dengan paku keling berkarat jelas-jelas bertuliskan "Tikungan 13". Barnaby memeriksa lagi denahnya. Tidak ada Tikungan 13. Ia mencoba memperbesar peta, tetapi malah tidak sengaja mengaktifkan mode tampilan 3D relief topografi dasar laut Palung Mariana.
+
+Ia mencoba kembali ke persimpangan sebelumnya, tetapi kini ia menemukan plakat bertuliskan "Tikungan 5". Lalu "Tikungan 21". Sistem penomoran ini tampaknya tidak mengikuti logika aritmatika sederhana, melainkan semacam urutan acak yang membingungkan. Belakangan, setelah penyelidikan internal yang panjang dan membosankan (yang melibatkan lebih banyak sub-komite), terungkap bahwa insinyur yang bertanggung jawab atas penomoran Zeta-9 pada tahun 1972 sedang bereksperimen dengan menggabungkan deret Fibonacci dengan tanggal ulang tahun pernikahan dan nomor plat mobil favoritnya. Hasilnya adalah sistem navigasi yang akan membuat Minotaur pun merasa kasihan pada Theseus.
+
+Barnaby resmi tersesat.
+
+Panik mulai menjalari dirinya, sensasi dingin yang tidak menyenangkan meskipun suhu di dalam baju selamnya mulai mirip sauna. Ia mencoba menggunakan radio komunikasi. Setelah berjuang dengan tombol-tombol kecil menggunakan sarung tangan kakunya, ia berhasil mengaktifkannya. Alih-alih terhubung dengan markas DPSABTS7, ia malah menangkap siaran radio lokal yang sedang memutar lagu dangdut koplo dengan lirik tentang patah hati dan hutang pinjaman online. Upaya berikutnya menghubungkannya pada percakapan seru antara dua wanita paruh baya yang berdebat sengit tentang apakah terasi udang atau terasi ikan yang lebih otentik untuk sambal mangga.
+
+Frustrasi, Barnaby membanting tinjunya (yang terbungkus logam dan karet) ke panel kontrol di lengannya. Secara tidak sengaja, ia mengaktifkan sonar ikan paus lagi. Kali ini, alih-alih mendeteksi mamalia laut imajiner, sonar itu mengeluarkan bunyi 'blip' aneh dan menampilkan anomali besar berbentuk tidak beraturan sekitar sepuluh meter di depannya. Dengan harapan menemukan jalan keluar atau setidaknya sesuatu yang lebih menarik dari dinding beton, Barnaby berjalan ke arah anomali itu. Ternyata itu adalah tumpukan besar formulir aplikasi izin galian kabel optik dari tahun 1987, basah, berjamur, dan jelas-jelas hilang dari arsip DPSABTS7. Birokrasi, bahkan dalam bentuk fosilnya, selalu menemukan cara untuk muncul di tempat yang paling tidak terduga.
+
+## Solusi Tak Terduga dari Bahaya Imajinatif
+
+Barnaby duduk di atas tumpukan formulir yang lembab itu, merasa kalah. Ia terjebak di terowongan bau, tersesat karena kejeniusan matematis yang gila, mengenakan baju selam seberat dosa, dan satu-satunya teman bicaranya adalah penyiar radio dangdut yang antusias. Helmnya mulai terasa menyesakkan. Keringat membasahi kerah bajunya. Alergi karetnya mulai bereaksi, menyebabkan gatal-gatal di lehernya.
+
+Di panel kontrol lengannya, sebuah tombol merah besar yang mencolok seolah mengejeknya. Tombol itu diembos dengan siluet ikan pari manta raksasa dan tulisan kapital: "JANGAN DITEKAN KECUALI DALAM KEADAAN DARURAT IKAN PARI RAKSASA". Selama pelatihan penggunaan Mark IV (yang lebih fokus pada cara tidak menabrak dinding daripada fungsi sebenarnya), instruktur telah menekankan berulang kali untuk tidak pernah, dalam kondisi apa pun, menyentuh tombol itu. Alasannya tidak pernah dijelaskan, hanya disertai tatapan serius dan gumaman tentang "konsekuensi tak terduga" dan "protokol keamanan tingkat tinggi".
+
+Dalam keputusasaan total, logika Barnaby menyerah. Apa ruginya? pikirnya. Paling buruk, alarm palsu akan berbunyi. Atau mungkin baju selamnya akan meledak, yang setidaknya akan mengakhiri penderitaannya. Dengan jari gemetar di dalam sarung tangan tebalnya, ia menekan tombol merah besar itu.
+
+Tidak ada ledakan. Tidak ada sirene. Tidak ada ikan pari raksasa yang muncul dari pipa pembuangan. Sebaliknya, terdengar bunyi 'ding' lembut, seperti bel pintu hotel mewah. Dan dari proyektor kecil yang tersembunyi di bagian atas helmnya, seberkas cahaya membentuk hologram tiga dimensi di udara di depannya. Hologram itu menampilkan peta Zeta-9 yang akurat dan mudah dibaca, lengkap dengan tanda panah berkedip yang menunjukkan posisi Barnaby dan rute terpendek menuju pintu keluar terdekat.
+
+Bersamaan dengan peta itu, terdengar suara bariton yang menenangkan, suara yang sangat dikenal Barnaby dari sinetron populer tahun 80-an, "Asmara di Kebun Teh". Suara itu berkata, "Halo, penjelajah pemberani! Tampaknya Anda sedikit tersesat. Jangan khawatir, Bambang Suryadi di sini untuk membantu. Ikuti saja rute yang ditandai di peta ini. Dan ingat, selalu ada harapan bahkan di terowongan tergelap sekalipun. Tetaplah tersenyum!"
+
+Ternyata, fitur "Darurat Ikan Pari Raksasa" adalah sebuah *easter egg* yang ditanamkan oleh salah satu insinyur perancang Mark IV yang merasa bosan dan memiliki selera humor yang aneh. Ia adalah penggemar berat sinetron tersebut dan berpikir akan lucu jika pengguna yang cukup putus asa (atau cukup ceroboh) untuk menekan tombol itu akan disambut oleh aktor favoritnya.
+
+## Laporan Singkat Tentang Ketiadaan Drama
+
+Mengikuti instruksi hologram Bambang Suryadi, Barnaby berhasil mencapai pintu keluar Zeta-9 dalam waktu kurang dari dua puluh menit. Ia muncul ke permukaan, berkedip di bawah sinar matahari sore, disambut oleh Pak Pargo yang tampak lega (kemungkinan besar lega karena tidak perlu mengisi formulir laporan orang hilang).
+
+"Bagaimana, Barnaby? Ada cairan korosif? Makhluk aneh? Sesuatu yang lengket?" tanya Pak Pargo penuh harap.
+
+Barnaby, setelah berhasil melepaskan helmnya dengan susah payah, hanya menatap kosong. "Kering," katanya datar. "Hanya kering, bau, dan sistem penomorannya butuh perbaikan total." Ia berhenti sejenak, mempertimbangkan apakah akan menyebutkan soal hologram aktor sinetron. Ia memutuskan untuk tidak melakukannya. Beberapa hal lebih baik disimpan sendiri, terutama jika melibatkan penjelasan tentang mengapa menekan tombol darurat ikan pari raksasa adalah solusi untuk tersesat di selokan.
+
+Laporan resminya sangat singkat: "Inspeksi Terowongan Zeta-9 selesai. Kondisi: kering, stabil. Tidak ditemukan anomali signifikan selain penomoran tikungan yang tidak konsisten. Baju Selam Mark IV berfungsi sesuai spesifikasi... meskipun beberapa fiturnya mungkin memerlukan evaluasi ulang relevansinya."
+
+Ia tidak menyebutkan soal air soda anggur kedaluwarsa, siaran radio dangdut, tumpukan formulir tahun 80-an, atau nasihat bijak dari hologram Bambang Suryadi. Terkadang, dalam dunia birokrasi dan prosedur standar, kebenaran yang paling absurd adalah kebenaran yang paling baik disembunyikan. Setidaknya sampai memo salah ketik berikutnya muncul.
+
+---
+**Illustration:** "A comical scene inside a dark, slightly grimy concrete tunnel. A man (Barnaby) is stuck awkwardly inside a ridiculously oversized, clunky diving suit that looks like a mix between an old-fashioned diving bell and a small tank. The suit has bizarre attachments like a tiny satellite dish and a hose dispensing purple soda. He's looking utterly bewildered at a floating, slightly transparent holographic map projected from his helmet, which is narrated by a cheesy, smiling 80s soap opera actor also depicted in the hologram. Around his feet are piles of old, mouldy paper forms. The lighting is dim except for the bright beam from his helmet and the glow of the hologram."

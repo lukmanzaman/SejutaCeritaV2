@@ -1,0 +1,58 @@
+# Lubang Memori Bubur Ayam
+
+## Terowongan yang Melupakan Dirinya Sendiri
+
+Terowongan Bawah Tanah Suka Lupa (TBTS), demikian nama tidak resmi namun sangat akurat yang disematkan warga pada mahakarya infrastruktur terbaru kota itu. Secara resmi, namanya adalah Terowongan Integrasi Lintas Selatan Sektor 7G, sebuah nama yang begitu megah dan membosankan sehingga mungkin sengaja dirancang agar mudah dilupakan, yang mana ironisnya justru berhasil. Masalahnya, terowongan ini tidak hanya membuat namanya dilupakan, tapi juga membuat penggunanya melupakan hal-hal kecil namun krusial, seperti di mana mereka memarkir kendaraan setelah keluar darinya, apa tujuan mereka melewati terowongan itu, atau bahkan, dalam kasus-kasus ekstrem, siapa nama pasangan hidup mereka selama lima belas detik pertama setelah terpapar udara luar.
+
+Fenomena ini, tentu saja, menyebabkan kekacauan skala mikro yang persisten. Antrean mobil membingungkan di pintu keluar karena pengemudi tiba-tiba lupa cara mengoperasikan pedal gas. Pasangan-pasangan bertengkar hebat karena salah satu pihak yakin baru saja bertemu orang asing yang menarik di dalam mobilnya sendiri. Dan yang paling parah, bisnis penitipan kunci di dekat pintu keluar terowongan mendadak menjadi industri paling profitabel di kota, mengalahkan toko roti dan waralaba kopi ternama.
+
+Di tengah pusaran kebingungan inilah, kita bertemu Budi Santoso, seorang insinyur sipil yang hidupnya didedikasikan pada keteraturan, sudut siku-siku yang presisi, dan beton bermutu tinggi. Budi adalah tipe pria yang akan mengukur ulang jarak antar keramik di kamar mandinya jika merasa ada selisih 0.1 milimeter. Maka, bisa dibayangkan betapa terusiknya jiwa Budi ketika ia ditugaskan oleh Dinas Pekerjaan Umum dan Penataan Kebingungan (DPUPK) untuk "memperbaiki" TBTS. Perintahnya ambigu: "Pokoknya bikin terowongan itu berhenti bikin orang lupa, Bud. Pakai caramu."
+
+## Misteri Dapur dan Warisan yang Hambar
+
+Sementara Budi berjibaku dengan anomali struktural yang membingungkan akal sehat, di rumah, istrinya, Wati Puspita, menghadapi misterinya sendiri, meskipun skalanya lebih domestik dan beraroma kaldu ayam. Wati sedang dalam misi suci: menyempurnakan resep Bubur Ayam Warisan Nenek Buyut Juminten, sebuah hidangan legendaris keluarga yang konon kelezatannya mampu mendamaikan perang suku dan membuat malaikat meneteskan air liur surgawi.
+
+Sayangnya, satu-satunya yang menetes saat Wati menyajikan bubur hasil kreasinya berdasarkan resep tulisan tangan Nenek Buyut yang nyaris tak terbaca itu adalah air mata keputusasaan Wati sendiri. Buburnya, sejujurnya, terasa seperti nasi yang dimasak terlalu lama dengan air keran dan sejumput harapan palsu. Rasanya hambar, teksturnya meragukan, dan satu-satunya efek yang ditimbulkan adalah rasa kenyang yang datar dan sedikit penyesalan.
+
+"Pasti ada yang salah dengan interpretasiku, Bud," keluh Wati suatu pagi, sambil menyodorkan semangkuk bubur pucat ke arah Budi yang sedang mempelajari cetak biru TBTS dengan ekspresi seorang filsuf yang baru saja menyadari bahwa alam semesta mungkin terbuat dari keju basi. "Nenek Buyut menulis 'tambahkan batu kehidupan dari sungai keramat'. Aku sudah coba pakai batu kali dari taman belakang, tapi rasanya tetap begini saja."
+
+Budi, yang pikirannya sedang melayang di antara teori getaran resonansi sub-sonik dan kemungkinan adanya jin iseng penghuni terowongan, hanya bergumam, "Mungkin batunya kurang keramat, Sayang," sambil tanpa sadar menyantap bubur itu. Bubur itu, seperti biasa, menjadi bahan bakar paginya sebelum berangkat menuju episentrum kelupaan massal. Ini adalah rutinitas, detail kecil yang sama sekali tidak penting. Atau begitukah kelihatannya?
+
+## Investigasi Absurd dan Eksperimen Aneh
+
+Hari-hari Budi di TBTS dipenuhi serangkaian kegagalan spektakuler. Ia mencoba memasang peredam suara sekuat studio rekaman, berpikir mungkin ada frekuensi audio aneh. Hasilnya: pengemudi tidak lupa, tapi mereka keluar terowongan dengan telinga berdenging dan rasa mual. Ia mencoba menetralisir medan magnet dengan kumparan raksasa. Hasilnya: kompas di seluruh kota berputar liar, burung dara terbang ke selatan padahal musim kawin, dan seorang turis mengklaim melihat aurora borealis di atas gedung walikota. Ia bahkan, dalam keputusasaan tingkat tinggi, menyewa seorang konsultan Feng Shui Terowongan yang menyarankan pengecatan ulang seluruh interior dengan warna ungu lavender dan pemasangan lonceng angin di setiap 10 meter. Hasilnya: terowongan itu tampak seperti kamar tidur remaja gothik raksasa, dan efek lupanya tetap ada, hanya saja sekarang orang lupa dengan perasaan lebih tenang dan puitis.
+
+Sementara itu, di ranah kuliner, Wati semakin nekat. Resep Nenek Buyut Juminten menjadi obsesinya. 'Batu kehidupan' diganti dengan kristal kuarsa (karena tampak lebih 'hidup'). 'Air mata embun pagi' coba disulingnya sendiri dari daun talas di halaman (rasanya seperti lumpur). Ia bahkan menambahkan 'serbuk tanduk rusa jantan perak' yang dibelinya dari toko obat tradisional Tiongkok daring (yang kemungkinan besar hanyalah tepung tulang sapi biasa). Buburnya tidak kunjung lezat, tapi mulai memiliki aroma yang... unik. Seperti kaus kaki basah yang direndam dalam air kaldu.
+
+Sebagai umpan palsu bagi pikirannya sendiri, Wati mulai curiga pada Mang Udin, penjual bubur ayam gerobak di ujung jalan yang bisnisnya selalu ramai. "Jangan-jangan dia menyabotase buburku, Bud! Mungkin dia menyelinap malam-malam dan menukar garamku dengan bubuk gergaji!" tuduhnya suatu malam. Budi hanya mengangguk lelah, pikirannya masih terpaku pada data seismograf aneh dari dalam terowongan.
+
+## Ketika Rutinitas Terganggu dan Panci Berbicara (Secara Metaforis)
+
+Suatu pagi yang menentukan, terjadi anomali dalam rutinitas Budi. Ia bangun kesiangan. Dalam ketergesa-gesaannya, ia lupa membawa bekal bubur Wati. Hari itu, sesuatu yang aneh terjadi di TBTS: laporan insiden kelupaan menurun drastis. Hanya segelintir orang yang lupa nomor telepon rumah mereka, bukan nama lengkap dan alamat seperti biasanya. Budi, tentu saja, mengatribusikan ini pada alat sensor vibrasi kuantum terbaru yang baru dipasangnya kemarin (yang sebenarnya tidak melakukan apa-apa selain berkedip dengan lampu biru yang menenangkan). Ia sama sekali tidak menghubungkannya dengan ketiadaan bubur hambar di perutnya.
+
+Di rumah, Wati mencapai puncak frustrasinya. Ia melempar panci lamanya ke tempat sampah (mengenai seekor kucing yang lewat, yang kemudian menatapnya dengan pandangan penuh penghakiman filosofis) dan memutuskan untuk menggunakan panci baru. Panci ini istimewa. Terbuat dari logam sisaan proyek pembangunan TBTS yang entah bagaimana bisa ia dapatkan dari seorang kenalan di dinas (jangan tanya bagaimana). Logamnya berkilauan aneh, terasa sedikit hangat saat disentuh, dan mengeluarkan dengungan samar jika didekatkan ke radio.
+
+Malam itu, Wati memasak bubur 'eksperimental' terbarunya di panci logam aneh itu. Ia menambahkan sejumput bubuk meteorit yang dibelinya di pameran batu akik (lagi-lagi, kemungkinan besar hanya kerikil biasa). Budi, pulang dengan kelelahan mental, menyantap bubur itu tanpa banyak tanya. Rasanya? Masih sama hambarnya, tapi ada sedikit sensasi kesemutan aneh di ujung lidah.
+
+Keesokan harinya, di TBTS, Budi mengalami sesuatu yang belum pernah ia rasakan sebelumnya. Bukan sekadar lupa di mana ia meletakkan kunci inggrisnya. Ia merasa *pernah* mengalami pagi itu sebelumnya. Persis sama. Mulai dari sapaan penjaga pos, tumpahan kopi di kemejanya, hingga bunyi klakson mobil van berwarna kuning telur busuk yang memekakkan telinga. Déjà vu yang begitu kuat hingga membuatnya pusing. Dan itu terjadi berulang kali sepanjang hari. Setiap beberapa jam, ia merasa mengulang momen yang sama.
+
+## Pencerahan di Tengah Kebingungan Berulang
+
+Malam itu, Budi duduk termenung di meja makan, menatap panci logam baru Wati yang tergeletak di dapur. Pikirannya berputar, mencoba menghubungkan titik-titik yang tampaknya tidak berhubungan: déjà vu parah, bubur Wati yang semakin aneh, panci logam misterius, getaran frekuensi rendah dari mesin bor di terowongan (yang datanya baru ia periksa ulang), dan resep Nenek Buyut Juminten yang menyebut 'batu kehidupan'.
+
+Lalu, seperti sambaran petir (atau lebih tepatnya, seperti sengatan listrik statis kecil tapi menyebalkan), sebuah ide gila terbentuk. Ia mengambil sampel kecil dari kerak bubur sisa di panci dan membawanya ke laboratorium mini di ruang kerjanya. Hasilnya mengejutkan: bubur itu, berkat 'batu kehidupan' (yang ternyata memang mengandung jejak mineral langka tak teridentifikasi) dan proses memasak di panci logam sisaan proyek, memiliki komposisi kimia yang sangat tidak stabil.
+
+Teorinya: Getaran frekuensi rendah dari TBTS, yang biasanya hanya cukup untuk mengganggu sinapsis memori jangka pendek secara acak, ternyata berinteraksi secara spesifik dengan molekul mineral aneh dalam bubur Wati *ketika* dipanaskan dalam panci logam konduktif tersebut. Kombinasi unik ini tidak hanya menghapus memori sesaat, tapi juga menciptakan semacam *loop* temporal mikro di otak, menyebabkan sensasi déjà vu yang intens! Efek lupa biasa terjadi karena Budi (dan mungkin beberapa warga lain yang secara kebetulan sarapan bubur serupa atau terkontaminasi secara tidak langsung) terpapar kombinasi terowongan + bubur standar. Déjà vu parah terjadi karena kombinasi terowongan + bubur Wati edisi panci baru!
+
+## Solusi Birokratis dan Bubur Viral
+
+Budi menyajikan temuannya yang absurd ini kepada dewan DPUPK. Wajah-wajah para pejabat senior menunjukkan campuran antara kebingungan, ketidakpercayaan, dan keinginan kuat untuk segera minum kopi. Setelah perdebatan panjang yang melibatkan istilah-istilah seperti "interferensi partikel sub-atomik kuliner" dan "resonansi panci-mineral", mereka sampai pada solusi.
+
+Opsi 1: Mengganti seluruh lapisan struktur TBTS dengan material peredam getaran super mahal yang diimpor dari Swiss. Opsi 2: Melarang Wati memasak bubur dengan panci logam aneh itu dan menggunakan batu kali dari taman. Opsi 3: Memasang papan pengumuman.
+
+Tentu saja, mereka memilih opsi termurah dan paling birokratis. Seminggu kemudian, sebuah papan besar terpasang di kedua ujung TBTS: "PERHATIAN! DILARANG KERAS MELINTASI TEROWONGAN INI DALAM WAKTU 2 JAM SETELAH MENGKONSUMSI BUBUR AYAM SPESIAL BU WATI (TERUTAMA YANG DIMASAK DENGAN PANCI LOGAM BERKILAUAN ANEH). DPUPK TIDAK BERTANGGUNG JAWAB ATAS KEJADIAN LUPA INGATAN, DÉJÀ VU, ATAU KEINGINAN MENDADAK UNTUK MEMBELI LONCENG ANGIN."
+
+Anehnya, papan pengumuman itu justru membuat Bubur Ayam Bu Wati menjadi viral. Orang-orang sengaja datang dari luar kota untuk mencoba "Bubur Déjà Vu", berharap mengalami sensasi mengulang waktu meskipun hanya sesaat. Wati, mencium peluang bisnis, membuka cabang baru tepat di luar zona larangan 2 jam, dengan slogan: "Rasakan Masa Lalu, Hari Ini!" Terowongan itu sendiri tetap menjadi tempat yang sedikit membingungkan, tapi setidaknya sekarang orang tahu apa yang harus dihindari jika tidak ingin lupa di mana mereka memarkir hidup mereka. Budi? Ia dipromosikan, tapi dipindahkan ke divisi pengawasan pertumbuhan rumput liar di median jalan tol. Mungkin itu lebih aman.
+
+---
+**Illustration:** "A bewildered civil engineer in a hard hat standing nervously at the entrance of a mundane-looking tunnel, holding a steaming bowl of unusually greyish porridge with strange particles floating in it. Behind him, his wife beams proudly, holding up a ridiculously large, slightly glowing metal cooking pot made from scrap metal. The scene has a slightly chaotic, bureaucratic-absurd feel, maybe a small, confused-looking cat is watching from the side."

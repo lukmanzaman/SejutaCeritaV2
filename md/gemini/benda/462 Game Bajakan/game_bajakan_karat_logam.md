@@ -1,0 +1,44 @@
+# Fenomena Ferum Fatalistik Finansial
+
+## Bab Satu: Di Mana Sebuah Keinginan Tidak Mulia Bertemu Logam yang Lebih Tidak Beruntung
+
+Barnaby Botterill bukanlah seorang pria yang mendambakan hal-hal besar dalam hidup. Ia tidak bermimpi tentang vila di pantai selatan Prancis, mobil sport Italia yang aerodinamisnya dirancang oleh insinyur yang jelas lebih peduli pada kecepatan daripada lubang jalanan lokal, atau bahkan sekadar persediaan kaus kaki yang selalu cocok pasangannya. Tidak, ambisi Barnaby jauh lebih... spesifik. Dan, bisa dibilang, lebih lembap. Ia menginginkan salinan bajakan dari "Penghalus Karat Profesional 7: Edisi Kemerlap".
+
+Anda mungkin bertanya, mengapa tidak membeli yang asli? Pertanyaan yang sangat masuk akal, tentu saja. Namun, bagi Barnaby, membeli game asli terasa seperti mengakui kekalahan pada sistem. Selain itu, ada sensasi tersendiri dalam perburuan barang bajakan; sebuah tarian rumit antara risiko digital dan penghematan finansial yang meragukan, biasanya dilakukan di lorong-lorong internet yang penerangannya buruk dan reputasinya lebih buruk lagi. "Penghalus Karat Profesional 7" sendiri adalah puncak dari genre simulasi yang, jujur saja, hanya menarik bagi segelintir orang yang merasa memoles bemper mobil virtual hingga berkilau adalah puncak pencapaian eksistensial. Versi bajakannya, menurut legenda urban di forum-forum anonim, memiliki *cheat code* rahasia untuk membuka level "Karat Zaman Firaun", sesuatu yang tidak pernah secara resmi diakui oleh pengembangnya, MegaloGlint Inc.
+
+Pencarian Barnaby membawanya ke sebuah sudut maya yang begitu tersembunyi, ia curiga URL-nya ditulis menggunakan sandi Morse yang hanya bisa dibaca oleh modem dial-up antik. Setelah serangkaian pertukaran kriptik yang melibatkan gambar kucing yang diedit dengan buruk dan captcha yang menanyakan warna jiwa dari sebuah bilangan prima, Barnaby berhasil mengunduh file `.rar` yang dijanjikan. Ukurannya mencurigakan kecil, tapi Barnaby, dibutakan oleh prospek menggosok karat virtual Firaun, mengabaikan firasat buruk yang biasanya hanya muncul ketika ia sadar kaus kakinya tidak cocok *setelah* memakai sepatu.
+
+## Bab Dua: Tentang Konsekuensi Oksidatif yang Tidak Diinginkan dan Sendok Teh yang Merana
+
+Game itu terinstal tanpa hambatan yang mencolok, selain komputernya mengeluarkan suara mendesis pelan yang mirip suara telur digoreng di atas radiator panas. Grafisnya... yah, "realistis" mungkin bukan kata yang tepat. Lebih seperti "agak kabur jika Anda menyipitkan mata dan berharap keras". Tapi Barnaby tidak peduli. Ia langsung melompat ke mode tutorial, yang melibatkan pemolesan keran kamar mandi virtual yang tingkat karatnya menyerupai artefak yang baru diangkat dari bangkai kapal Titanic.
+
+Di sinilah keanehan dimulai. Saat Barnaby dengan penuh semangat menggerakkan mouse-nya, mengaplikasikan kompon pemoles digital ke keran virtual, ia mendengar suara *kriuk* lembut dari arah dapur. Mengabaikannya sebagai suara rumah tua yang sedang mengeluh tentang usia, ia melanjutkan. Namun, ketika ia berhasil membuat keran virtual itu berkilau seperti diskotek mini, ia melihatnya. Sendok teh kesayangannya – yang ia gunakan setiap pagi untuk mengaduk kopi instan dengan tingkat kesedihan yang pas – kini diselimuti lapisan tipis berwarna coklat kemerahan. Karat.
+
+"Aneh," gumam Barnaby. Mungkin sendok itu memang sudah waktunya pensiun. Ia kembali ke permainan, kali ini mencoba level "Pagar Besi Tetangga Menyebalkan". Saat ia menggosok karat virtual dengan semangat pembalasan dendam yang saleh, suara *kriuk* kembali terdengar, kali ini lebih keras, diikuti bunyi *klang* yang menyedihkan. Ia berlari ke pintu depan. Kunci pintunya, yang tadinya perak mengkilap, kini tampak seperti baru saja menghabiskan akhir pekan yang basah di dasar laut. Dan gagang pintunya tergeletak di lantai, terlepas dari mekanisme internal yang rupanya telah memutuskan untuk menyerah pada proses oksidasi yang dipercepat secara misterius.
+
+Kepanikan mulai merayap masuk, seperti karat itu sendiri. Setiap sesi bermain "Penghalus Karat Profesional 7" bajakan tampaknya memicu gelombang korosi di dunia nyata. Bingkai logam kacamatanya mulai berbintik-bintik. Ritsleting celananya macet karena enggan bergerak melawan invasi molekul oksigen yang tiba-tiba agresif. Bahkan klip kertas di mejanya tampak murung dan sedikit oranye. Ini bukan *bug*. Ini adalah sabotase metalurgi skala mikro.
+
+## Bab Tiga: Di Mana Sebuah Serikat Pekerja Memiliki Metode Pemasaran yang Agak Ekstrem
+
+Barnaby mencoba segalanya. Mematikan speaker (barangkali frekuensi audio aneh?). Memainkan game dalam mode senyap (karat tetap muncul, hanya saja lebih diam-diam). Mencari solusi online hanya menghasilkan teori konspirasi liar tentang alien yang membenci logam mulia dan pemerintah yang menggunakan game untuk mengendalikan populasi karat global. Penjual bajakan misterius itu? Lenyap dari sudut maya tempatnya beroperasi, hanya meninggalkan pesan "404: Karat Tidak Ditemukan".
+
+Putus asa, Barnaby memutuskan untuk melakukan sesuatu yang belum pernah ia lakukan sebelumnya: memeriksa file game itu sendiri. Bukan kode biner yang rumit, tentu saja – otaknya akan meleleh seperti mentega di kap mobil panas. Tapi ia melihat folder bernama `BacaSaya_JikaBerani_AtauJikaSemuanyaMulaiBerubahJadiCoklat.txt`. Dengan tangan gemetar (sebagian karena panik, sebagian karena engsel laptopnya mulai menunjukkan tanda-tanda korosi), ia membukanya.
+
+Isinya bukanlah *cheat code* Firaun. Itu adalah manifesto. Ditulis dengan gaya yang campur aduk antara pamflet politik dan manual instruksi mesin cuci, teks itu menjelaskan semuanya. Ternyata, game bajakan itu adalah produk dari "Serikat Pekerja Restorasi Logam Antik dan Benda-Benda Mengkilap Lainnya (SPRLABML)". Mereka muak melihat pekerjaan tangan mereka yang mulia digantikan oleh simulasi digital murahan. Jadi, mereka menyewa seorang peretas jenius (yang dibayar dengan koleksi langka paku tapal kuda abad ke-18) untuk menyisipkan kode berbahaya ke dalam versi bajakan yang paling populer. Kode itu memancarkan gelombang subsonik frekuensi rendah melalui perangkat audio apa pun yang terhubung ke komputer, menciptakan medan resonansi yang secara *eksponensial* mempercepat proses oksidasi pada logam di sekitarnya. Tujuannya? Menciptakan permintaan pasar yang mendesak untuk jasa restorasi logam asli.
+
+Penjual bajakan itu? Seorang anggota senior serikat, Divisi Pemasaran Agresif. Legenda "Karat Zaman Firaun"? Umpan murahan untuk menarik para obsesif seperti Barnaby.
+
+## Bab Empat: Sebuah Peluang Bisnis yang Tidak Terduga Muncul dari Keruntuhan Molekuler
+
+Normalnya, orang akan marah. Merasa ditipu. Mungkin akan menelepon polisi, atau setidaknya menulis ulasan pedas dengan banyak huruf kapital di forum internet yang sudah ditinggalkan. Tapi Barnaby Botterill, seperti yang telah kita ketahui, bukanlah orang normal.
+
+Setelah membaca manifesto itu dua kali (kali pertama untuk memahami, kali kedua untuk mengagumi kelicikannya), sebuah ide mulai terbentuk di benaknya. Ide yang begitu cemerlang sekaligus absurd, hingga ia hampir bisa merasakan bola lampu imajiner di atas kepalanya mulai berkarat juga.
+
+Jika game ini bisa *menyebabkan* karat, bukankah itu sebuah layanan?
+
+Minggu berikutnya, Barnaby memasang iklan kecil di koran lokal (bagian "Lain-lain", di antara iklan kursus merajut untuk hamster dan tawaran membeli koleksi tutup botol langka): "JASA PENGKARATAN KILAT BARNABY: Butuh efek antik instan untuk properti film? Ingin pagar tetangga Anda yang menyilaukan terlihat lebih... *vintage*? Hubungi Barnaby. Hasil dijamin dalam semalam. (Peringatan: Efek mungkin permanen dan menyebar ke sendok teh terdekat)."
+
+Bisnisnya meledak. Studio film independen menyewanya untuk "mengusik" mobil-mobil dalam film pasca-apokaliptik. Kolektor barang antik palsu memujanya. Bahkan beberapa orang yang hanya tidak suka tetangga mereka menggunakan jasanya secara diam-diam. Barnaby menjadi maestro korosi, seorang wirausahawan oksidasi, semua berkat sebuah game bajakan yang dirancang untuk menghancurkan dirinya sendiri dan segala sesuatu yang terbuat dari logam di sekitarnya. Ia tidak pernah berhasil membuka level "Karat Zaman Firaun", tapi ia menemukan sesuatu yang jauh lebih baik: cara mengubah kutukan digital menjadi keuntungan finansial yang agak meragukan. Dan, tentu saja, ia harus mengganti kunci pintunya setiap minggu.
+
+---
+**Illustration:** "A slightly frazzled man, Barnaby, wearing slightly rusty glasses, sits gleefully in a messy room where metal objects (lamp, chair legs, spoons in a cup) are visibly rusting. He's intensely playing a computer game showing a shiny virtual tap, while aiming his computer speakers menacingly towards a shiny chrome garden gnome just outside his window, which is starting to show patches of rust. The style is cartoonish, detailed, and absurdly chaotic."

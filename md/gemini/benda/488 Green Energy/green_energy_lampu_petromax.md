@@ -1,0 +1,44 @@
+# Mandat Cahaya Desa Yang Agak Redup
+
+## Sebuah Memo dan Kesalahpahaman yang Terstruktur
+
+Semua bermula dari sebuah memo. Bukan memo biasa, tentu saja, tetapi memo yang dicetak di atas kertas daur ulang berwarna krem pucat yang baunya samar-samar seperti kubis rebus dan harapan yang pupus. Memo ini berasal dari Kementerian Inovasi Berkelanjutan dan Efisiensi Sumber Daya (KIBESDA), sebuah badan yang terkenal karena menghasilkan lebih banyak akronim daripada solusi praktis. Memo nomor KIBESDA/III/SU/2024/psst itu memerintahkan pemerintah daerah Manggis Lembek untuk segera mengimplementasikan "Solusi Penerangan Urban Ramah Lingkungan Generasi Berikutnya".
+
+Barnaby Pringgodigdo, Kepala Sub-Direktorat Implementasi Konsep Abstrak dan Solusi Kurang Praktis di Manggis Lembek, membaca memo itu tiga kali. Pertama kali, ia hanya menangkap kata "penerangan" dan "generasi berikutnya". Kedua kali, ia fokus pada "ramah lingkungan". Ketiga kali, otaknya, yang lebih terbiasa mengurus formulir cuti dan keluhan tentang mesin fotokopi yang macet, memutuskan untuk mengambil jalan pintas interpretatif. "Generasi berikutnya," gumamnya, "itu pasti berarti sesuatu yang... *belum* ada sekarang. Sesuatu yang retro! Ya, kembali ke akar!" Dan "ramah lingkungan"... yah, apa yang lebih ramah lingkungan daripada sesuatu yang tidak menggunakan listrik sama sekali?
+
+Pikirannya melayang ke masa kecilnya, ke liburan di desa neneknya di mana malam diterangi oleh cahaya putih kebiruan yang mendesis lembut dari sebuah alat bernama... petromax. Ya! Lampu petromax! Tidak perlu kabel, tidak perlu gardu induk, hanya sedikit minyak tanah (atau sesuatu yang mirip minyak tanah, detail kecil itu bisa diurus nanti) dan pompa tangan yang kokoh. Sangat berkelanjutan! Sangat *tidak* listrik! Sangat... generasi berikutnya, dalam arti yang sangat memutarbalikkan logika.
+
+Dengan semangat seorang visioner yang salah arah, Barnaby menyusun proposal balasan setebal 47 halaman (lengkap dengan diagram alir yang membingungkan dan daftar potensi risiko yang sebagian besar melibatkan ledakan kecil dan jari terjepit pompa) yang mengusulkan penggantian seluruh lampu jalan listrik di Manggis Lembek dengan 2.317 unit lampu petromax model klasik. KIBESDA, yang terlalu sibuk merancang logo baru dan menghadiri lokakarya tentang sinergi lintas sektoral, menyetujui proposal tersebut tanpa membacanya lebih dari halaman judul, yang kebetulan memiliki gambar daun hijau yang sangat meyakinkan.
+
+## Implementasi yang Berderak dan Mendesis
+
+Proyek "Iluminasi Warisan Nenek Moyang untuk Masa Depan Cerah" (nama resmi yang dipilih Barnaby setelah menolak "Operasi Petromax Mengguncang Kota") dimulai dengan pengadaan. Ternyata, menemukan 2.317 lampu petromax baru bukanlah tugas mudah di era LED dan panel surya. Barnaby harus mengontrak sebuah pabrik tua di pelosok negeri yang biasanya membuat kaleng kerupuk dan sesekali suku cadang traktor. Mereka setuju, dengan syarat pembayaran di muka dan janji bahwa pemerintah tidak akan menuntut jika beberapa lampu agak... eksentrik.
+
+Pemasangan adalah babak kekacauan berikutnya. Tiang-tiang lampu jalan yang ada tidak dirancang untuk menahan beban lampu petromax yang lumayan berat dan tangki minyaknya. Para pekerja, yang terbiasa menyambungkan kabel, kini harus belajar memanjat tiang sambil membawa lampu berisi cairan mudah terbakar dan alat pompa. Beberapa insiden kecil terjadi, melibatkan tumpahan minyak misterius, sumbu yang terbakar terlalu cepat, dan seorang teknisi yang secara tidak sengaja memompa udara ke dalam botol minumannya sendiri.
+
+Warga Manggis Lembek bereaksi dengan campuran kebingungan dan kekesalan. Malam hari, alih-alih cahaya kuning stabil dari lampu natrium, jalanan kini diterangi oleh cahaya putih kebiruan yang berdenyut-denyut dan disertai suara desisan konstan. "Rasanya seperti berkemah permanen," keluh seorang warga. "Tapi tanpa api unggun dan marshmallow."
+
+Satu-satunya orang yang tampak senang adalah Pak Solehod, seorang pensiunan petugas penerangan kota dari era pra-listrik. Tiba-tiba, keahliannya yang sudah lama terlupakan dalam memompa, membersihkan spuyer, dan mengganti kaos lampu menjadi sangat relevan. Ia diangkat menjadi Konsultan Ahli Teknis Petromax, sebuah jabatan yang membuatnya berjalan lebih tegak dan sering memberikan ceramah tak diminta tentang tekanan udara optimal kepada siapa saja yang mau (atau tidak mau) mendengarkan.
+
+Barnaby, sementara itu, sibuk menulis laporan kemajuan. Ia dengan cerdik membingkai suara desisan sebagai "white noise ambient yang menenangkan dan mengurangi stres perkotaan" dan cahaya yang berdenyut sebagai "fitur dinamis yang mencegah monotonitas visual". Klaim "ramah lingkungan" sedikit lebih sulit dipertahankan, terutama ketika truk tangki harus berkeliling setiap hari untuk mengisi ulang minyak tanah (yang ternyata cukup sulit didapatkan dalam jumlah besar dan harus diganti dengan bio-diesel eksperimental berbahan dasar ampas tebu yang baunya seperti kaus kaki basah). Barnaby mengatasinya dengan menyebutnya sebagai "sistem distribusi energi terdesentralisasi berbasis bio-fluida lokal". Kedengarannya cukup hijau, bukan?
+
+## Malam Penghidupan Akbar
+
+Puncak dari proyek ini adalah "Malam Penghidupan Akbar", sebuah upacara peresmian di alun-alun kota. Barnaby, mengenakan setelan safari krem (yang menurutnya memancarkan aura petualang ramah lingkungan), berdiri di podium di bawah rentetan lampu petromax yang baru dipasang. Pak Solehod dan tim "Operator Cahaya Bertekanan" (nama baru untuk para teknisi yang malang) berdiri siaga di bawah setiap lampu, pompa di tangan.
+
+"Saudara-saudara!" Barnaby memulai pidatonya, suaranya sedikit bergetar karena campuran gugup dan kepuasan diri. "Hari ini, kita tidak hanya menyalakan lampu! Kita menyalakan kembali semangat kemandirian! Kita merangkul masa lalu untuk menerangi masa depan! Kita membuktikan bahwa Manggis Lembek adalah pelopor... eh... sesuatu yang berkelanjutan!"
+
+Sebagai isyarat, ia mengangkat tangannya. Para operator mulai memompa dengan panik. Suara desisan kolektif memenuhi udara, seperti seratus ular marah yang sedang rapat. Satu per satu, lampu mulai menyala... atau setidaknya, mencoba menyala. Beberapa hanya mengeluarkan api kecil yang menyedihkan. Beberapa menyala terang benderang selama beberapa detik sebelum meredup kembali. Satu lampu di dekat podium mengeluarkan semburan api seperti penyembur api mini, menyebabkan kerumunan mundur beberapa langkah.
+
+Seekor kucing lokal, yang sedang tidur nyenyak di bawah bangku taman, terkejut oleh suara desisan dan ledakan kecil. Ia melompat, menabrak salah satu tiang lampu yang agak goyah. Tiang itu bergoyang, lampu petromax di atasnya terlepas dari dudukannya, dan jatuh dengan bunyi *gedebuk* yang disusul pecahan kaca. Minyak panas menyiprat, mengenai lampu di sebelahnya, yang kemudian juga ikut jatuh. Efek domino pun terjadi. Dalam beberapa menit, alun-alun diterangi bukan oleh cahaya petromax, melainkan oleh beberapa api unggun kecil yang berasal dari lampu-lampu yang pecah.
+
+## Akibat yang Sedikit Hangus
+
+Anehnya, insiden "Malam Penghidupan Akbar" tidak dianggap sebagai bencana total. Laporan resmi Barnaby (setelah direvisi tujuh kali) menggambarkannya sebagai "uji stres sistem yang tidak terduga namun memberikan data berharga tentang ketahanan material dalam kondisi ekstrem". Kebakaran kecil disebut sebagai "demonstrasi potensi energi termal sekunder". Kegagalan lampu-lampu dinyalakan secara serempak dijelaskan sebagai "implementasi bertahap untuk menghindari lonjakan cahaya mendadak".
+
+Pak Solehod menerima penghargaan "Pahlawan Penerangan Lokal" atas usahanya yang (sebagian besar gagal) untuk memadamkan api dengan karung goni basah. Barnaby Pringgodigdo dipindahkan ke Departemen Pelestarian Cagar Budaya dan Artefak Usang, di mana antusiasmenya terhadap barang-barang kuno dianggap lebih cocok.
+
+Secara perlahan, lampu-lampu petromax mulai menghilang dari jalanan Manggis Lembek, digantikan kembali oleh lampu LED hemat energi yang membosankan namun dapat diandalkan. Beberapa unit petromax disimpan di Museum Kota sebagai bagian dari pameran permanen berjudul: "Ketika Manggis Lembek Mencoba Menjadi Hijau dengan Cara yang Sangat Salah". Desisan lembutnya kini hanya menjadi kenangan samar, pengingat akan sebuah era singkat ketika masa depan yang berkelanjutan tampak sangat mirip dengan masa lalu yang agak mudah terbakar.
+
+---
+**Illustration:** "A chaotic town square at night, filled with sputtering and malfunctioning Petromax lanterns hanging precariously from lampposts. A flustered official in a safari suit is giving a speech at a podium under a dangerously flaring lantern, while workers in overalls frantically pump other lanterns. One lantern has fallen and started a small fire, scattering confused onlookers. A startled cat is seen mid-air, having just caused the initial chaos. The overall mood is comical disaster under flickering, hissing light."

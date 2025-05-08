@@ -1,0 +1,42 @@
+# Insiden Penghapus Karet dan Episode Terlarang Kapten Komet
+
+## Di Mana Birokrasi Bertemu Nostalgia (dan Kehilangan Barang Tulis)
+
+Barnaby Tumpal menjalani hidupnya di antara dua kutub kepastian: pertama, bahwa formulir B-78/A revisi 3 adalah puncak inefisiensi birokrasi yang pernah diciptakan umat manusia, dan kedua, bahwa penghapus karet merek "Gajah Menghapus" edisi terbatas bergambar Kapten Komet adalah artefak paling berharga di mejanya, bahkan mungkin di seluruh gedung Departemen Pelestarian Media Audiovisual Era Pra-Digital (DPMAEPD). Departemen ini, yang namanya saja sudah cukup untuk mengisi separuh formulir B-78/A, bertugas mulia menyimpan rekaman-rekaman acara televisi dari zaman ketika warna masih merupakan kemewahan dan efek spesial dibuat dari benang pancing dan optimisme berlebih.
+
+Hari itu dimulai seperti biasa: dengan secangkir kopi yang rasanya seperti ambisi yang telah lama mati dan tumpukan kaset Betamax yang menunggu katalogisasi. Barnaby sedang menangani magnum opus-nya, arsip lengkap serial klasik tahun 70-an, "Petualangan Kapten Komet dan Anjing Luar Angkasanya, Blekok". Acara ini, sebuah epik luar angkasa yang difilmkan seluruhnya di sebuah gudang di Bekasi, mengisahkan Kapten Komet (diperankan oleh aktor yang kemudian terkenal karena iklan obat sakit kepala) dan Blekok, anjingnya yang setia (diperankan oleh seekor anjing kampung yang tampak bosan dan sesekali digantikan oleh karpet berbulu saat pemeran aslinya mogok kerja).
+
+Di tengah proses verifikasi episode terakhir, "Blekok Menemukan Tulang Antarplanet", Barnaby menyadari sebuah horor yang lebih mengerikan daripada dialog di episode tersebut. Penghapus "Gajah Menghapus" edisi Kapten Komet kesayangannya—yang selalu diletakkannya tepat di sudut kiri atas tatakan gelas bergambar logo DPMAEPD—telah lenyap. Hilang. Sirna. Menguap seperti anggaran departemen di akhir tahun fiskal.
+
+Kepanikan dingin merayapi tulang punggung Barnaby, jenis kepanikan yang biasanya hanya dirasakan oleh orang yang tidak sengaja menekan "Reply All" pada email berisi keluhan tentang bos. Ini bukan sekadar penghapus. Menurut Memo Internal No. 42-Psi-Subliminal/74 (yang ditulis dengan bahasa birokrasi begitu padat sehingga membacanya saja sudah bisa menyebabkan sakit kepala ringan dan keinginan kuat untuk menyerah pada sistem), penghapus edisi khusus itu adalah satu-satunya objek di alam semesta yang diketahui mampu "menetralkan residu psiko-akustik tak terduga" yang tertanam dalam master kaset episode terakhir "Petualangan Kapten Komet".
+
+## Residu Psiko-Akustik dan Gonggongan yang Meresahkan
+
+Apa itu "residu psiko-akustik tak terduga"? Memo itu tidak terlalu jelas, hanya menyebutkan sesuatu tentang "frekuensi Blekoko-harmonik" yang, jika terpapar berulang kali, dapat menyebabkan subjek secara bertahap mengadopsi pola vokal... yah, seperti Blekok. Gonggongan aneh, desahan pasrah yang eksistensial (meskipun memo itu secara hati-hati menghindari kata tersebut), dan keinginan mendadak untuk mengendus tiang listrik. Bukan efek samping yang diinginkan dari program "Nostalgia Nasional" yang rencananya akan menayangkan ulang episode ini minggu depan.
+
+Barnaby membayangkan jutaan pemirsa di seluruh negeri tiba-tiba mulai menggonggong saat rapat dewan direksi atau melamar kekasih. Itu adalah bencana kehumasan yang bahkan tidak bisa dihapus oleh penghapus Gajah Menghapus biasa. Dia *harus* menemukan penghapusnya.
+
+Pencarian dimulai dengan interogasi standar gaya DPMAEPD. Pertama, Erma dari bagian penggandaan kaset, seorang wanita yang komunikasinya 90% terdiri dari helaan napas dan sisanya adalah gumaman tentang kekurangan staples. "Penghapus? Bergambar Kapten Komet?" Erma menghela napas, yang bisa berarti apa saja dari "Saya melihatnya kemarin di dekat mesin faks" hingga "Konsep kepemilikan pribadi adalah ilusi borjuis". Tidak membantu.
+
+Kemudian, Pak Bejo, petugas keamanan yang menghabiskan sebagian besar waktunya tidur di posnya dengan mata terbuka, sebuah keterampilan yang mengagumkan sekaligus meresahkan. "Penghapus, Pak?" tanya Barnaby, mencoba terdengar tenang. Pak Bejo mengedip pelan. "Oh, yang ada gajahnya itu? Tadi pagi saya lihat ada yang aneh di lorong koridor tiga. Seperti... bayangan berbentuk gajah. Tapi mungkin itu cuma efek lampu neon yang mau mati." Lagi-lagi, sangat tidak membantu, dan sedikit mengganggu.
+
+Putus asa, Barnaby memutuskan untuk melanggar protokol—sesuatu yang setara dengan menyatakan perang terhadap formulir B-78/A. Dia menyelinap ke Ruang Arsip Terbatas, tempat kaset-kaset paling berbahaya (atau paling membosankan) disimpan. Di antara rak-rak berdebu berisi opera sabun yang dibatalkan dan dokumenter tentang sejarah peniti, dia mencari penghapusnya. Dia mulai merasa sedikit aneh. Setiap kali melihat tumpukan kaset yang belum diurutkan, dia merasakan dorongan kuat untuk mendesah pasrah. *Arrrghh...*
+
+## Kebenaran yang Lebih Aneh dari Kostum Blekok
+
+Di tengah kepanikannya, tangannya tak sengaja menyenggol sebuah kaset VHS tua berlabel "Keluarga Pak RT - Episode 12: Gotong Royong Mengecat Pagar". Kaset itu jatuh dan entah bagaimana masuk ke pemutar video yang anehnya masih berfungsi di sudut ruangan. Layar menyala, menampilkan adegan rapat RT yang berlangsung alot membahas warna pagar yang ideal. Dialognya begitu monoton, begitu datar, begitu... normal.
+
+Dan tiba-tiba, desahan pasrah Barnaby lenyap. Keinginan untuk menggonggong pada tumpukan formulir sirna. Dia merasa... biasa saja. Normal. Hampir kecewa.
+
+Saat itulah dia melihatnya. Terselip di bawah mesin fotokopi tua yang mengeluarkan suara seperti traktor sekarat, tergeletak penghapus "Gajah Menghapus" edisi Kapten Komet miliknya. Tidak ada aura magis. Tidak ada cahaya aneh. Hanya sepotong karet berwarna krem dengan gambar Kapten Komet yang sedikit pudar.
+
+Sebuah email masuk ke komputernya (yang secara ajaib mendapat sinyal di ruang arsip). Dari Kepala Departemen, subjek: "Klarifikasi SUPER PENTING terkait Memo Internal No. 42-Psi-Subliminal/74". Isinya, singkatnya: Ternyata "residu psiko-akustik" itu bukan kecelakaan. Itu adalah bagian dari Proyek Pemerintah Rahasia (dan gagal total) bernama "Operasi Gonggongan Patuh" untuk meningkatkan kepatuhan warga melalui suara anjing luar angkasa. Memo 42 sengaja dibuat ambigu. Penghapus itu? Sama sekali tidak relevan, hanya kebetulan edisi terbatas yang disukai Barnaby.
+
+Dan penawarnya? Bukan penghapus. Setelah penelitian lanjutan (dan kepanikan massal di laboratorium uji coba), ditemukan bahwa satu-satunya hal yang bisa menetralisir efek Blekok adalah paparan dosis tinggi terhadap kebosanan absolut. Dan tidak ada yang lebih membosankan secara klinis daripada episode "Keluarga Pak RT". Menontonnya selama lima menit terbukti cukup untuk 'mereset' jalur neural yang terpengaruh Blekok.
+
+Barnaby menatap penghapus di tangannya, lalu ke layar TV yang masih menampilkan Pak RT berdebat soal kualitas cat tembok. Semuanya masuk akal, dalam cara yang paling tidak masuk akal. Penghapus kesayangannya hanyalah... penghapus. Obsesinya telah mengalihkan perhatiannya dari solusi yang sebenarnya, yang secara tidak sengaja ia temukan. Episode Kapten Komet aman ditayangkan, bukan karena penghapus ajaib, tapi karena acara TV lain yang sangat membosankan.
+
+Barnaby kembali ke mejanya, meletakkan penghapus "Gajah Menghapus" kembali ke tempatnya yang sakral. Dia membuka laci, mengeluarkan formulir permintaan arsip baru. Kali ini, dia tidak meminta episode Kapten Komet. Dia meminta seluruh musim "Keluarga Pak RT". Untuk jaga-jaga. Dan mungkin, hanya mungkin, dia akan mulai mengoleksi penghapus bergambar Pak RT, jika memang ada.
+
+---
+**Illustration:** "A frantic, nerdy archivist wearing thick glasses (Barnaby Tumpal) digging desperately through overflowing stacks of dusty Betamax and VHS tapes in a dimly lit, bureaucratic archive room. On a flickering vintage TV screen in the background, a cheesy 70s sci-fi character (Kapten Komet) poses awkwardly next to a dog wearing a clearly fake, carpet-like space suit (Blekok). Barnaby has a look of pure bureaucratic panic, possibly clutching a small elephant-shaped eraser ('Gajah Menghapus') as if it's the key to the universe. The overall style is whimsical, slightly absurd, and cluttered."

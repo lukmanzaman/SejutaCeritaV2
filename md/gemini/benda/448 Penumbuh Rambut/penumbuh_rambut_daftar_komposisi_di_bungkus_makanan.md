@@ -1,0 +1,46 @@
+# Misteri Folikel dan Filologi Monosodium Glutamat
+
+## Prolog: Sebuah Pertarungan Melawan Gravitasi Rambut
+
+Budi Santoso bukanlah orang yang mudah panik. Dia pernah menghadapi rapat dewan direksi yang lebih ganas dari sekawanan serigala lapar, pernah terjebak lift bersama agen asuransi yang terlalu antusias selama tiga jam, dan bahkan pernah dengan gagah berani mencoba merakit sendiri lemari buku dari Swedia tanpa kehilangan satu pun sekrup (meskipun kehilangan sebagian kewarasannya). Namun, ada satu musuh yang akhirnya berhasil menggoyahkan ketenangannya: garis rambutnya yang perlahan tapi pasti memutuskan untuk melakukan eksodus massal ke selatan, atau lebih tepatnya, ke lantai kamar mandi dan bantal tidurnya.
+
+Kerontokan rambut, bagi Budi, bukanlah sekadar masalah estetika. Itu adalah pengkhianatan. Pengkhianatan oleh folikel-folikel yang dulu ia banggakan, yang kini bersekongkol dengan gravitasi dan waktu untuk meninggalkannya dalam keadaan yang, menurut cermin di pagi hari, semakin menyerupai bola biliar yang tertimpa kesialan. Maka, dimulailah perburuannya akan solusi. Bukan solusi sembarangan, tentu saja. Budi menginginkan sesuatu yang revolusioner, sesuatu yang menjanjikan keajaiban dalam botol. Dan internet, dalam kebijaksanaannya yang tak terbatas dan sering kali meragukan, mempertemukannya dengan "Folikel Fantastis Formula 7000: Solusi Kuantum untuk Kebotakan Milenial (dan Generasi Sebelumnya Juga Boleh Coba)". Iklannya menampilkan seorang pria dengan rambut selebat hutan Amazon yang tersenyum lebar, seolah-olah baru saja memenangkan lotre genetik. Budi memesannya tanpa pikir panjang.
+
+## Bab Satu: Terjebak dalam Jerat Komposisi
+
+Bersamaan dengan munculnya obsesi pada rambutnya, Budi juga mengembangkan minat baru yang aneh: membaca daftar komposisi pada bungkus makanan. Bukan sekadar membaca, tapi menganalisis, membedah, dan mencoba memahami setiap entri misterius yang tersembunyi di balik huruf-huruf kecil yang nyaris tak kasat mata. Ini dimulai secara tidak sengaja ketika ia sedang mengunyah "Keripik Kriuk Kosmik Rasa Keju Nebula"—camilan favoritnya saat meratapi helai rambut yang gugur. Matanya terpaku pada daftar bahan yang panjangnya menyaingi daftar dosa seorang politisi korup.
+
+Di sana, di antara "pengemulsi lesitin kedelai" dan "perisa sintetik keju (mengandung pewarna Tartrazine CI 19140 dan Kuning FCF CI 15985)", terselip nama-nama yang terdengar seperti mantra pemanggil entitas antarplanet: "Disodium Guanylate", "Potassium Sorbate", dan yang paling mencurigakan, "Hexafluoroglutamatylbenzodioxin". Nama terakhir ini begitu mengintimidasi hingga Budi yakin itu bisa digunakan sebagai kata sandi untuk mengakses senjata nuklir rahasia, atau setidaknya membuat lidahnya terkilir jika mencoba mengucapkannya tiga kali berturut-turut. Sejak saat itu, setiap bungkus makanan menjadi teka-teki linguistik baginya, sebuah kode rahasia industri pangan yang harus ia pecahkan.
+
+## Bab Dua: Eksperimen di Garis Depan Folikel
+
+Dengan semangat seorang ilmuwan gila yang kekurangan dana penelitian (dan rambut), Budi memulai aplikasi Formula 7000. Cairan berwarna hijau neon itu berbau seperti campuran jeruk nipis dan kaus kaki basah, tapi Budi mengabaikannya. Demi rambut! Hari-hari pertama berlalu tanpa perubahan signifikan, kecuali kulit kepalanya yang terasa sedikit gatal dan mengeluarkan dengungan samar saat ia berdiri terlalu dekat dengan microwave.
+
+Lalu, keajaiban (atau semacamnya) mulai terjadi. Bukan di kepalanya, sayangnya. Melainkan di tempat-tempat yang sama sekali tidak ia harapkan. Alisnya menebal secara dramatis, menyerupai dua ulat bulu yang sedang rapat koordinasi. Bulu-bulu halus mulai tumbuh di punggung tangannya, memberinya tampilan seperti manusia serigala yang baru mulai puber. Dan yang paling mengganggu, sehelai rambut keriting panjang muncul entah dari mana di ujung hidungnya, melambai-lambai seperti antena alien yang sedang mencari sinyal. Kepalanya? Tetap licin seperti lantai yang baru dipel. Formula 7000 tampaknya memiliki pemahaman yang sangat liberal tentang konsep "pertumbuhan rambut".
+
+## Bab Tiga: Teori Konspirasi Keripik
+
+Di tengah kekacauan folikuler ini, obsesi Budi pada komposisi makanan mencapai tingkat baru. Dia mulai mencurigai adanya hubungan antara kegagalan Formula 7000 di kepalanya dan kesuksesan tak terduga di tempat lain dengan Keripik Kriuk Kosmiknya. Mungkinkah "Hexafluoroglutamatylbenzodioxin" yang misterius itu adalah antagonis dalam drama pertumbuhan rambutnya? Atau jangan-jangan, justru protagonis yang menyamar?
+
+Budi menghabiskan malam-malamnya berselancar di forum-forum online yang meragukan, mencari informasi tentang bahan kimia terkutuk itu. Hasilnya nihil. Tidak ada entri Wikipedia, tidak ada studi ilmiah, bahkan tidak ada teori konspirasi liar yang menyebutkannya. Seolah-olah Hexafluoroglutamatylbenzodioxin adalah lelucon internal di kalangan ahli kimia makanan, atau mungkin nama samaran untuk sesuatu yang jauh lebih banal, seperti garam.
+
+Namun, suatu malam, setelah melahap sebungkus besar Keripik Kriuk Kosmik sambil mengoleskan Formula 7000 (karena putus asa dan sedikit lapar), sesuatu yang aneh terjadi. Rambut di ujung hidungnya mulai berpendar hijau redup, persis seperti warna cairan penumbuh rambut itu. Dan alis ulat bulunya mulai bergetar seirama dengan lagu dangdut yang diputar tetangga sebelah. Ini tidak mungkin kebetulan. Pasti ada koneksi!
+
+## Bab Empat: Klimaks Kimiawi di Kamar Mandi
+
+Didorong oleh keyakinan seorang nabi yang baru saja mendapat wangsit (atau mungkin hanya efek samping kombinasi gula berlebih dan bahan kimia tak dikenal), Budi memutuskan untuk mengambil tindakan drastis. Logikanya, yang saat itu sudah berjalan di jalur yang sangat berbeda dari logika konvensional, berkata: jika kedua zat ini bereaksi aneh saat terpisah di dalam tubuhku, mungkin mereka akan saling menetralkan jika dicampur di luar?
+
+Maka, di altar keramik kamar mandinya, Budi melakukan ritual yang mungkin akan membuat para leluhur ahli kimianya berputar di kuburan. Dia menumbuk halus sebungkus Keripik Kriuk Kosmik Rasa Keju Nebula hingga menjadi bubuk oranye terang. Kemudian, dengan penuh khidmat, dia menuangkan sisa Formula 7000 ke dalam mangkuk berisi remah keripik itu. Hasilnya adalah pasta berbuih berwarna hijau-oranye yang mengeluarkan asap tipis beraroma keju basi dan jeruk nipis busuk. Tanpa ragu (karena keraguan sudah lama meninggalkan gedung bersama rambutnya), Budi mengoleskan ramuan ajaib itu ke kepalanya.
+
+Reaksi yang terjadi selanjutnya sulit digambarkan dengan kata-kata yang sopan. Ada suara mendesis, sensasi geli yang berubah menjadi panas membara, dan kepalanya mulai mengeluarkan asap yang lebih tebal, kali ini beraroma seperti ban terbakar yang dicelup ke dalam saus keju. Rambut hidungnya berdiri tegak lurus, alisnya menari-nari tak terkendali, dan bulu di tangannya mulai rontok dalam gumpalan kecil.
+
+## Epilog: Pencerahan di Tengah Kepulan Asap Beraroma Aneh
+
+Ketika asap akhirnya mereda dan sensasi terbakar di kulit kepalanya berkurang menjadi dengungan hangat, Budi menatap cermin. Kepalanya masih botak, bahkan mungkin lebih mengkilap dari sebelumnya. Namun, sesuatu telah berubah. Bukan secara fisik, tapi dalam pemahamannya.
+
+Beberapa hari kemudian, saat sedang membaca koran lokal (yang biasanya ia gunakan untuk alas kaki kucing), matanya menangkap sebuah artikel kecil di halaman belakang. Judulnya: "Insiden Kebocoran Kecil di Pabrik Kimia Pinggiran Kota, Warga Keluhkan Bau Aneh Mirip Keju." Artikel itu menyebutkan bahwa pabrik "Folikel Fantastis Inc." dan pabrik "Kriuk Kosmik Pangan Nusantara" berbagi fasilitas pengelolaan limbah yang, karena kesalahan pemasangan pipa oleh kontraktor yang kurang kompeten (dan mungkin sedikit mabuk), sesekali mengalami "pertukaran material minor yang tidak disengaja". "Hexafluoroglutamatylbenzodioxin" ternyata adalah produk sampingan dari pembuatan Formula 7000 yang seharusnya dibuang, tetapi malah menemukan jalannya ke dalam adonan keripik. Sementara itu, beberapa "penyedap rasa keju nebula" tampaknya ikut tersedot ke dalam tangki pencampuran Formula 7000.
+
+Budi tertawa. Tawa yang keras, panjang, dan sedikit histeris. Dia tidak mendapatkan kembali rambutnya. Dia mungkin telah meracuni dirinya sendiri dengan bahan kimia industri dan penyedap rasa buatan. Tapi setidaknya, misteri itu terpecahkan. Dia sekarang tahu mengapa penumbuh rambutnya berbau aneh dan mengapa keripiknya kadang-kadang membuat kulit kepalanya gatal. Dalam kekacauan absurd ini, ada semacam keteraturan kosmik yang lucu. Dia mungkin botak, tapi setidaknya dia botak dengan pengetahuan. Dan entah kenapa, itu terasa cukup memuaskan.
+
+---
+**Illustration:** "A middle-aged man with a shiny bald head, comically thick eyebrows like caterpillars, and a single long curly hair sprouting from the tip of his nose, staring bewilderedly at a bubbling, smoking green-orange paste made of crushed cheese snacks and neon green liquid in a bowl. In the background, tiny diagrams show pipes connecting a 'Fantastic Follicle Inc.' factory and a 'Cosmic Crunch Food Co.' factory with arrows indicating accidental material exchange. The overall style is whimsical and slightly chaotic."

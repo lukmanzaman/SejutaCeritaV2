@@ -1,0 +1,42 @@
+# Sebuah Manifestasi Kapur di Antah Berantah
+
+## Prolog Mengenai Kesialan Maritim dan Fauna Terbang yang Agresif
+
+Profesor Alistair Finch, seorang pria yang dedikasinya pada klasifikasi lumut hanya bisa disaingi oleh ketidakmampuannya menavigasi tangga tanpa sedikit insiden, menemukan dirinya dalam situasi yang, terus terang, sangat tidak tercantum dalam proposal penelitian terakhirnya. Kapal yang membawanya, *SS Serendipity* – nama yang kini terasa seperti lelucon kosmik yang agak kejam – telah menemui ajalnya bukan karena badai dahsyat atau monster laut purba, melainkan karena serangan terkoordinasi dari sekawanan ikan terbang yang tampaknya memiliki dendam pribadi terhadap pernis tiang layar. Menurut catatan terakhir Finch sebelum semuanya menjadi basah dan membingungkan, ikan-ikan itu menyerang dengan presisi militeristik yang mengejutkan untuk makhluk yang biasanya lebih dikenal karena kemampuannya melompat sedikit lebih tinggi dari rekan-rekannya yang lebih terikat gravitasi.
+
+Hasilnya adalah Finch terdampar di sebuah pulau yang tidak terdaftar di peta mana pun yang pernah ia konsultasikan (dan ia telah mengkonsultasikan banyak peta, sebagian besar secara tidak sengaja saat mencari peta kantin universitas). Pulau itu sendiri cukup menyenangkan, dengan vegetasi subur yang menjanjikan penemuan botani baru, seandainya saja Finch tidak terlalu sibuk mengkhawatirkan ketiadaan hal-hal sepele seperti air minum bersih, makanan yang tidak mencoba menggigit balik, dan sinyal Wi-Fi. Teman satu-satunya adalah seekor kepiting pertapa yang tampaknya memandang seluruh situasinya dengan skeptisisme mendalam, dan sebuah papan tulis berukuran sedang, lengkap dengan beberapa potong kapur yang masih utuh, terdampar bersamanya dalam kemitraan yang paling tidak mungkin sejak garam bertemu merica. Bagaimana papan tulis itu bisa selamat dari serangan ikan terbang dan ganasnya lautan adalah misteri yang bahkan tidak ingin coba dipecahkan oleh Finch.
+
+## Investigasi Botani dan Spekulasi Papan Tulis
+
+Hari-hari pertama Finch di pulau itu dihabiskan untuk melakukan apa yang paling ia kuasai: mengamati, mencatat, dan sesekali menjerit pelan ketika seekor serangga tak dikenal mendarat di hidungnya. Papan tulis itu terbukti sangat berguna. Di atas permukaannya yang hitam legam, Finch mulai mendokumentasikan keajaiban flora setempat. Ada tanaman merambat yang, jika ditiup dengan benar, menghasilkan nada seruling yang merdu namun sedikit fals. Ada pula sejenis jamur yang berpendar dalam gelap dan, sebagai efek samping yang menarik, membuat siapa pun yang memakannya berbicara hanya dalam bentuk puisi limerick selama dua belas jam. Dan jangan lupakan Pohon Origami, yang daun-daunnya secara berkala melipat diri menjadi bentuk burung camar yang sangat detail sebelum terbang tertiup angin.
+
+Namun, papan tulis itu sendiri mulai menunjukkan perilaku yang tidak biasa. Suatu pagi, Finch terbangun dan menemukan tulisan baru di bawah sketsa detailnya tentang Bunga Kentut Pelangi (yang, sesuai namanya, mengeluarkan kepulan gas berwarna-warni dengan aroma yang mengingatkan pada kaus kaki basah dan pai apel). Tulisan itu, dengan gaya tulisan tangan yang rapi namun agak goyah, berbunyi: "PERIKSA KADAR KELEMBABAN TANAH DI SEKTOR 7G."
+
+Finch, tentu saja, menganggap ini sebagai produk dari imajinasinya yang terlalu aktif, mungkin dipicu oleh konsumsi buah beri ungu yang mencurigakan kemarin malam. Tapi kemudian, tulisan-tulisan lain mulai muncul. "JANGAN LUPA MENYIRAM ANGGREK PENARI PERUT." Atau, yang lebih membingungkan, "Susu almond sudah hampir habis."
+
+Kepiting pertapa, yang oleh Finch dinamai Crabsley demi menjaga kewarasannya, hanya tampak semakin skeptis setiap kali Finch mencoba berdiskusi dengan papan tulis. "Lihat, Crabsley," kata Finch pada suatu sore, menunjuk pada pesan baru yang berbunyi, "Proyeksi Kapur Tahap Tiga Dimulai," "Ini jelas bukan halusinasi. Ini... komunikasi! Mungkin pulau ini sendiri yang mencoba berbicara!" Crabsley hanya menarik diri lebih jauh ke dalam cangkangnya, sebuah gerakan yang jelas-jelas berarti, "Anda sudah benar-benar gila, Profesor."
+
+Finch mulai mengembangkan teori. Pulau ini adalah entitas sadar, semacam Gaia tropis yang menggunakan papan tulis sebagai medium komunikasinya. Dia mulai menulis pertanyaan-pertanyaan eksistensial di papan tulis: "Apa makna keberadaan di pulau ini?" Jawabannya muncul keesokan harinya: "Butuh lebih banyak toner untuk printer." Ini jelas merupakan metafora yang dalam, pikir Finch, mungkin tentang sumber daya yang menipis atau kebutuhan akan kejelasan.
+
+## Penemuan Bunker dan Realitas yang Mengecewakan
+
+Semakin terobsesi dengan "Kesadaran Pantai" (istilah yang ia temukan tertulis suatu pagi), Finch mulai menjelajahi pulau lebih jauh, mencari sumber komunikasi misterius ini. Pencariannya membawanya ke sebuah air terjun yang tampak mencurigakan karena airnya beraroma seperti limun murahan. Di baliknya, tersembunyi sebuah pintu logam berat yang mengarah ke bunker bawah tanah.
+
+Di dalam bunker yang remang-remang, yang dindingnya dipenuhi diagram akuntansi yang rumit dan puisi limerick yang buruk, Finch menemukan sumber tulisannya. Bukan entitas pulau mistis, melainkan seorang pria kurus berkacamata tebal bernama Barnaby Button. Barnaby, seorang mantan auditor pajak yang kapalnya mengalami nasib serupa (meskipun melibatkan serangan cumi-cumi raksasa yang salah mengira jangkar sebagai makanan pembuka), telah terdampar di pulau itu selama tujuh tahun terakhir.
+
+Ternyata, Barnaby, dalam puncak kebosanan dan kesepiannya, telah membangun sistem katrol, cermin, dan tali pancing yang sangat rumit untuk dapat menulis pesan di papan tulis Finch dari jarak jauh melalui lubang kecil di langit-langit bunker. "Saya pikir itu cara yang lebih sopan untuk memulai percakapan," jelas Barnaby, merapikan dasi kupu-kupunya yang compang-camping. "Langsung menyapa terasa agak... lancang."
+
+"Proyeksi Kapur" dan "Kesadaran Pantai"? Itu adalah judul-judul bab dari novel fiksi ilmiah tentang pemberontakan alat tulis kantor yang sedang ditulis Barnaby di dinding dengan arang. "Susu almond sudah habis"? Itu benar-benar karena susu almondnya (yang ia buat sendiri dari kelapa dengan proses yang melelahkan) memang sudah habis. "Toner printer"? Dia hanya merindukan bau kantor.
+
+## Epilog Mengenai Jadwal Keluhan dan Skeptisisme Krustasea
+
+Realitas menghantam Finch seperti kelapa jatuh. Tidak ada pulau sadar, tidak ada komunikasi mistis. Hanya ada dia, seorang akuntan gila yang terobsesi dengan formulir pajak 1040-EZ, dan kepiting yang sekarang tampak lebih benar dari sebelumnya.
+
+Setelah percakapan awal yang sangat canggung (Barnaby lebih tertarik menjelaskan pengurangan pajak untuk biaya perjalanan bisnis daripada cara membuat api), keduanya mencapai semacam pemahaman. Mereka memutuskan untuk menggunakan papan tulis untuk tujuan yang lebih duniawi: membuat jadwal harian untuk tugas-tugas seperti mencari makan, mencoba memperbaiki radio tua yang ditemukan Barnaby (yang hanya bisa menangkap siaran cuaca dari stasiun radio polka di Polandia), dan, yang paling penting, sesi mengeluh terjadwal tentang nyamuk dan kelembaban.
+
+Hari-hari berlalu. Finch terus mendokumentasikan flora aneh pulau itu, meskipun sekarang dengan sedikit rasa kecewa. Barnaby sesekali masih menulis catatan samar di papan tulis, seperti "Audit Internal Diperlukan untuk Distribusi Beri," yang biasanya diabaikan Finch.
+
+Pada hari ke-83, Finch menulis di papan tulis: "Barnaby mencoba mengklaim depresiasi untuk tempat tidur gantungnya. Crabsley tampaknya berpikir itu ide bagus. Aku curiga kepiting itu diam-diam adalah penasihat keuangannya. Pulau ini benar-benar membuatku gila. Atau mungkin memang selalu begini." Di sudut bawah papan tulis, sebuah coretan kecil muncul tak lama kemudian, kemungkinan besar karya Barnaby, meskipun tidak ada yang melihatnya melakukannya: "Jangan lupa PPN untuk transaksi barter kelapa."
+
+---
+**Illustration:** "A slightly disheveled Professor Alistair Finch earnestly explaining a complex botanical diagram drawn on a blackboard to a highly skeptical hermit crab sitting on a rock nearby, on a lush, slightly bizarre tropical island setting. Another figure, the accountant Barnaby, peeks out from behind a comically large leaf in the background, holding a piece of chalk and looking mischievous."

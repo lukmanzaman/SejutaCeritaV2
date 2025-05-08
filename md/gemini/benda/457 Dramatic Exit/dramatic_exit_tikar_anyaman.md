@@ -1,0 +1,44 @@
+# Gulungan Terakhir Pak Broto
+
+## Tentang Tetangga dan Teka-teki Anyamannya
+
+Mari kita luruskan satu hal sejak awal: Pak Broto, tetangga sebelah rumah saya yang terhormat—atau setidaknya, *mantan* tetangga sebelah rumah—adalah pria yang hidupnya dijalin dengan kerumitan yang bahkan melebihi pola paling rumit pada koleksi tikar anyamannya. Dan percayalah, koleksinya itu bisa membuat kurator museum tekstil paling berpengalaman sekalipun mengernyitkan dahi sambil bergumam tentang "dedikasi yang mengkhawatirkan". Saya, Budi, sebagai pengamat lingkungan sekitar yang berdedikasi (beberapa menyebutnya tukang gosip, tapi saya lebih suka istilah "analis sosial lingkungan mikro"), merasa berkewajiban mencatat peristiwa monumental kepergiannya. Bukan sekadar pindah rumah biasa, oh tidak. Ini adalah sebuah *opus magnum* perpisahan, sebuah simfoni ketidakjelasan yang dipentaskan di panggung teras depan rumahnya.
+
+Pak Broto memiliki satu tikar yang paling ia puja, sebuah pusaka keluarga yang katanya dianyam oleh nenek buyutnya menggunakan serat daun pandan langka yang hanya tumbuh saat bulan purnama bertepatan dengan gerhana matahari parsial, atau semacam omong kosong puitis lainnya. Tikar itu, yang secara affeksional ia sebut "Si Kelana Jiwa", jarang sekali dikeluarkan, kecuali pada acara-acara yang dianggap Pak Broto memiliki "gravitasi spiritual" yang signifikan, seperti saat tim sepak bola lokalnya menang (jarang terjadi) atau ketika ia berhasil menawar harga gas elpiji turun seribu rupiah (lebih sering terjadi).
+
+Belakangan, desas-desus kepindahan Pak Broto mulai berembus seperti angin sepoi-sepoi yang membawa aroma misteri (dan sedikit bau kamper dari gudang Pak Broto). Tak ada yang tahu pasti alasannya. Bu Parmi dari ujung gang berspekulasi ini karena hutang judinya yang menumpuk—meskipun satu-satunya perjudian yang saya tahu pernah dilakukan Pak Broto adalah bertaruh kapan hujan akan berhenti berdasarkan arah terbang capung. Pak Sastro, sang bendahara RT, yakin ini buntut dari perseteruan sengit mereka soal kenaikan iuran sampah bulanan sebesar dua ribu rupiah. "Pasti dia malu!" seru Pak Sastro dengan nada penuh kemenangan, seolah berhasil mengungkap konspirasi tingkat tinggi. Saya pribadi? Saya punya teori sendiri yang jauh lebih elegan, melibatkan intrik asmara terlarang dengan penjual tanaman hias keliling, tapi saya simpan itu untuk diri sendiri. Untuk saat ini.
+
+## Hari H dan Pidato Berpola
+
+Persiapan kepindahan Pak Broto berlangsung selama seminggu penuh, dan itu lebih mirip parade daripada proses logistik. Setiap perabot dikeluarkan dengan seremoni tersendiri. Sofa tua dikeluarkan seolah mengantar seorang raja yang turun takhta. Lemari pakaian diarak seperti peti harta karun. Tapi perhatian utama, tentu saja, tertuju pada "Si Kelana Jiwa". Pak Broto mengawasinya dengan tatapan elang, membersihkannya dengan kuas berbulu halus yang mungkin dipinjam dari arkeolog, dan membungkusnya dengan lima lapis kain batik sutra.
+
+Puncaknya adalah hari H. Sebuah truk pindahan berukuran sedang—terlalu kecil untuk reputasi dramatis Pak Broto, menurut saya—sudah terparkir di depan rumahnya sejak pagi. Para tetangga, termasuk saya tentu saja, berkumpul di seberang jalan, pura-pura menyiram tanaman atau menyapu halaman, padahal jelas-jelas kami semua menunggu pertunjukan utama. Dan Pak Broto tidak mengecewakan.
+
+Tepat pukul sepuluh pagi, diiringi cahaya matahari yang entah bagaimana terasa lebih teatrikal dari biasanya, Pak Broto keluar dari rumahnya. Ia tidak membawa koper atau kardus. Tidak. Ia membawa gulungan "Si Kelana Jiwa" yang berharga itu. Dengan gerakan lambat yang terukur, ia membentangkan tikar itu di tengah terasnya yang kosong. Pola geometrisnya yang rumit tampak berkilauan, seolah menyimpan rahasia alam semesta (atau setidaknya, rahasia mengapa Pak Broto begitu terobsesi padanya).
+
+Lalu, ia berdiri tegak di atas tikar itu, memandang kami semua dengan ekspresi campuran antara kesedihan mendalam seorang penyair tragis dan kepuasan seorang ilusionis yang baru saja berhasil menghilangkan gajah dari panggung.
+
+"Saudara-saudaraku, para tetangga yang terkasih!" suaranya menggelegar, sedikit terlalu keras untuk jarak sedekat itu. "Hari ini, kita semua menyaksikan sebuah... pelepasan. Sebuah penguraian simpul dari anyaman komunal yang telah mengikat kita bersama."
+
+Ia berhenti sejenak, membiarkan kata-katanya meresap. Saya bisa melihat Bu Parmi menahan tawa, sementara Pak Sastro tampak bingung, mungkin mencoba menghitung apakah pidato ini akan dikenakan iuran tambahan.
+
+"Seperti pola pada tikar ini," lanjut Pak Broto, menunjuk ke bawah dengan jari dramatis, "kehidupan kita saling terkait. Ada benang suka, ada serat duka. Ada simpul kesalahpahaman"—di sini ia melirik tajam ke arah Pak Sastro—"dan ada ruang kosong harapan."
+
+Pidatonya berlangsung sekitar sepuluh menit, penuh metafora anyaman yang semakin lama semakin tidak masuk akal. Ia berbicara tentang "melintasi batas pola", "menemukan lungsin baru dalam pakan takdir", dan "menggulung masa lalu untuk membentangkan masa depan". Jujur saja, saya mulai kehilangan fokus di bagian tentang "filosofi serat pandan".
+
+## Gulungan Terakhir dan Ketidakpastian yang Menggantung
+
+Akhirnya, dengan sebuah anggukan kepala yang khidmat, Pak Broto mengakhiri pidatonya. "Maka, dengan berat hati namun jiwa yang bebas, saya pamit undur diri dari pola ini."
+
+Dengan gerakan yang sama lambatnya, ia mulai menggulung "Si Kelana Jiwa". Setiap gulungan dilakukan dengan presisi seorang ahli bedah syaraf. Kami semua menahan napas, menunggu langkah selanjutnya. Apakah ia akan menyerahkan gulungan itu kepada petugas truk? Apakah ia akan menciumnya sebagai tanda perpisahan?
+
+Tidak. Setelah tikar itu tergulung rapi dan diikat dengan tali rami yang tampak sama antiknya, Pak Broto mengangkatnya, menyelipkannya di bawah ketiaknya, berbalik badan, dan... berjalan kaki. Ya, berjalan kaki. Menyusuri jalanan komplek, menjauh dari truk pindahan yang mesinnya masih menyala, menjauh dari kami semua yang ternganga. Ia berjalan dengan langkah mantap, gulungan tikar di sisinya, seperti seorang samurai modern yang membawa pedang pusakanya. Ia menghilang di tikungan jalan, meninggalkan kami dalam keheningan yang canggung dan truk pindahan yang tampak sama bingungnya.
+
+Apa yang terjadi selanjutnya adalah anti-klimaks paling membingungkan dalam sejarah drama pertetanggaan. Truk itu ternyata hanya mengangkut beberapa perabot lama ke tempat penampungan barang bekas. Rumah Pak Broto disegel, tapi bukan karena disita bank, melainkan karena sedang direnovasi total oleh pemilik barunya—seorang pengusaha muda yang berencana mengubahnya menjadi kafe *instagrammable*.
+
+Lalu, kemana Pak Broto pergi? Nah, di sinilah letak keindahan (atau keabsurdan) cerita ini. Tidak ada yang tahu pasti. Versi pertama, yang disebarkan oleh keponakannya yang bekerja di pabrik kerupuk, menyebutkan Pak Broto bergabung dengan komunitas pengrajin tikar semi-nomaden di pelosok Jawa Barat, hidup menyatu dengan alam dan serat pandan. Versi kedua, yang lebih masuk akal tapi kurang menarik, datang dari Pak RT (yang jelas berusaha menyelamatkan mukanya setelah teori iuran sampahnya gagal total), mengatakan Pak Broto hanya menyewa paviliun kecil di blok G, dua gang dari sini, sambil menunggu renovasi rumah warisan ibunya di kampung selesai. Versi ketiga, yang paling aneh dan mungkin paling mendekati kebenaran gaya Pak Broto, adalah bahwa ia tidak benar-benar pergi ke mana-mana. Ia hanya ingin membuat pintu keluar yang dramatis karena ia bosan dan merasa kehidupan komplek ini kurang "bumbu". Mungkin ia sedang bersembunyi di rumah temannya, tertawa terbahak-bahak sambil membaca grup WhatsApp RT yang penuh spekulasi.
+
+Saya? Saya tetap berpegang pada teori awal saya: semua ini ada hubungannya dengan penjual tanaman hias itu. Mungkin mereka kawin lari, membuka toko bunga-dan-tikar di kota lain. Itu jauh lebih puitis daripada sekadar renovasi rumah atau iuran sampah, bukan? Lagipula, dalam anyaman kehidupan yang rumit ini, bukankah kita berhak memilih pola cerita yang paling kita sukai? Pak Broto, dengan gulungan terakhirnya, telah memberi kita semua teka-teki itu. Dan sejujurnya, lingkungan ini terasa sedikit lebih hampa tanpanya. Dan tanpa tikarnya.
+
+---
+**Illustration:** "A middle-aged man in slightly flamboyant clothes solemnly walking down a suburban street, carrying a large rolled-up traditional woven mat under his arm like a samurai sword, ignoring a confused-looking moving truck and a crowd of bewildered neighbors peering from behind curtains and fences. The style should be quirky and cartoonish, capturing the absurd drama of the moment."

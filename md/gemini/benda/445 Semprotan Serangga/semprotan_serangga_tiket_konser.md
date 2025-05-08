@@ -1,0 +1,60 @@
+# Manual Pengusiran Serangga Nada Tinggi
+
+## Prolog: Sebuah Ambisi dan Serangga yang Tak Diundang
+
+Budi Santoso adalah pria yang hidupnya bisa digambarkan sebagai simfoni warna krem pucat. Pekerjaannya di Divisi Pengarsipan Entitas Kurang Penting di sebuah lembaga pemerintah yang namanya terlalu panjang untuk diingat melibatkan tugas-tugas mendebarkan seperti memastikan klip kertas menghadap ke arah yang benar dan menyusun ulang dokumen berdasarkan tingkat kebosanan isinya. Namun, di balik fasad monoton ini, bersemayam sebuah hasrat membara: Budi adalah penggemar berat, mungkin satu-satunya di radius 50 kilometer, dari band rock eksperimental ultra-progresif bernama "Harmoni Kecoak Terbang".
+
+Musik Harmoni Kecoak Terbang bukanlah jenis yang bisa dinikmati sambil menyeruput teh sore. Itu adalah perpaduan antara solo drum yang terdengar seperti mesin cuci rusak berkelahi dengan sekawanan kucing, melodi gitar yang sengaja dimainkan dalam kunci yang salah, dan vokal yang lebih mirip suara pintu berderit di rumah angker daripada nyanyian manusia. Justru karena keanehannya inilah Budi tergila-gila. Baginya, itu adalah seni tingkat tinggi, sebuah pemberontakan terhadap harmoni konvensional.
+
+Maka, ketika Harmoni Kecoak Terbang mengumumkan konser reuni satu malam mereka—yang pertama dalam lima belas tahun setelah bubar karena perselisihan sengit tentang apakah nada G# minor lebih 'eksistensial' daripada F# mayor—Budi merasa alam semesta akhirnya memberinya tujuan hidup selain memisahkan formulir A dari formulir B. Mendapatkan tiket menjadi misi sucinya.
+
+Sayangnya, alam semesta juga memiliki selera humor yang kejam. Tepat seminggu sebelum penjualan tiket dibuka, apartemen Budi yang sudah sempit diserbu oleh spesies ngengat baru yang belum pernah dia lihat sebelumnya. Ngengat ini tidak seperti ngengat biasa yang tertarik pada cahaya atau wol mahal. Mereka tertarik pada kesunyian. Semakin sunyi sebuah ruangan, semakin banyak ngengat berkumpul, mengeluarkan suara dengungan kolektif yang anehnya mirip intro lagu Harmoni Kecoak Terbang yang berjudul "Ratapan Debu di Bawah Sofa". Ini membuat tidur menjadi tantangan, dan konsentrasi Budi dalam merencanakan strategi perburuan tiket menjadi buyar.
+
+## Babak I: Perburuan Tiket dan Senjata Kimia Rumah Tangga
+
+Perjuangan mendapatkan tiket konser itu sendiri adalah sebuah epopeya kecil yang melibatkan antrian selama 17 jam di depan toko musik independen yang ternyata hanya menjual kaset ukulele bekas, kesalahpahaman fatal dengan sistem pemesanan online yang terus mengira Budi ingin membeli tiket pertunjukan balet angsa, dan akhirnya, sebuah transaksi menegangkan di lorong belakang sebuah kedai kopi dengan seorang pria bernama "Sam" yang lebih mirip agen rahasia gagal daripada calo tiket. Tapi Budi berhasil. Selembar tiket berwarna kuning pudar dengan gambar kecoak bersayap sedang memainkan terompet kini tersimpan aman di dompetnya, diapit oleh kartu anggota perpustakaan dan kupon diskon sabun cuci yang sudah kedaluwarsa.
+
+Kemenangan ini sedikit ternoda oleh invasi ngengat yang semakin parah. Mereka kini mulai berdengung dalam pola ritmis yang mengganggu, seolah sedang latihan band di langit-langit kamar Budi. Putus asa, Budi pergi ke supermarket terdekat dan, setelah menimbang-nimbang antara merek "Pembasmi Biasa Saja" dan "Anti-Serangga Aroma Lavender yang Menenangkan", matanya tertuju pada sebuah kaleng aerosol berwarna hitam mengkilap dengan tulisan mencolok: "Pembasmi Senyap 9000: Solusi Akhir untuk Semua yang Berkaki Enam (atau Lebih)". Harganya sedikit lebih mahal dari anggaran belanja mingguannya, tapi labelnya menjanjikan "pembasmian total dan permanen dengan teknologi sonik-disruptif yang dipatenkan". Budi, yang terkesan dengan istilah "sonik-disruptif" (meskipun tidak tahu artinya), langsung membelinya.
+
+Malam itu, Budi melancarkan serangan preemptif. Mengenakan kacamata renang dan syal yang dililitkan di wajahnya (karena petunjuk keamanan di kaleng ditulis dalam font ukuran 2 yang membutuhkan mikroskop elektron untuk dibaca), dia menyemprotkan Pembasmi Senyap 9000 ke setiap sudut apartemennya. Cairan itu keluar dengan desisan yang nyaris tak terdengar, meninggalkan aroma samar seperti ozon dan kaus kaki basah. Ajaibnya, dengungan ngengat langsung berhenti. Kesunyian total yang aneh menyelimuti apartemen. Budi, merasa seperti pahlawan perang kimia skala kecil, akhirnya bisa tidur nyenyak untuk pertama kalinya dalam seminggu.
+
+## Babak II: Efek Samping yang Tidak Tercantum dalam Brosur
+
+Keesokan paginya, Budi terbangun dengan perasaan segar dan kemenangan. Dia mengeluarkan tiket konsernya dari dompet untuk mengaguminya sekali lagi. Saat itulah hal aneh pertama terjadi. Begitu jarinya menyentuh kertas tiket, telinganya menangkap suara dengungan lembut, sangat mirip dengan dengungan ngengat kemarin, tapi kali ini terdengar lebih... teratur? Seperti metronom yang sedikit rusak. Budi mengira itu hanya imajinasinya, sisa-sisa stres ngengat.
+
+Namun, kejadian serupa terus berulang. Setiap kali Budi melihat atau menyentuh tiketnya, dengungan itu kembali. Kadang disertai sensasi geli di ujung jarinya, seolah ada listrik statis kecil yang menari-nari di permukaan tiket. Dia memeriksa tiket itu dengan seksama. Tampak normal. Kertas kuning pudar, tinta hitam, gambar kecoak main terompet yang sama absurdnya.
+
+Kecurigaan mulai merayap. Jangan-jangan Sam si calo misterius memberinya tiket palsu berteknologi tinggi yang dirancang untuk menyiksa penggemar sejati? Atau lebih buruk lagi, jangan-jangan Pembasmi Senyap 9000 itu telah merusak sistem sarafnya? Dia mencoba membaca kembali label kaleng semprotan. Di bagian "Efek Samping yang Mungkin Terjadi (dalam kondisi laboratorium terkontrol dengan partisipan tikus albino yang secara sukarela setuju)", tertulis daftar panjang gejala medis yang membingungkan, mulai dari "sedikit pusing jika terhirup sambil berdiri dengan satu kaki" hingga "kemungkinan spontan mengembangkan apresiasi terhadap puisi Vogon" (Budi tidak tahu apa itu Vogon, tapi kedengarannya tidak menyenangkan). Tidak ada yang menyebutkan dengungan terkait tiket konser.
+
+Dia memutuskan untuk menelepon nomor layanan pelanggan yang tertera di kaleng. Setelah melewati labirin otomatis yang memintanya menekan angka 1 untuk bahasa Indonesia, 2 untuk bahasa Inggris, dan 3 jika dia adalah serangga yang ingin mengajukan keluhan, dia akhirnya terhubung dengan suara manusia yang terdengar sangat bosan.
+
+"Layanan Pelanggan Pembasmi Senyap, nama saya Dinda, ada yang bisa dibantu selain mengeluh tentang harga?"
+"Ya, halo," kata Budi gugup. "Saya menggunakan produk Anda semalam, dan sekarang tiket konser saya berdengung."
+Hening sejenak di ujung telepon. "Maaf, Pak? Tiket konsernya... berdengung?"
+"Iya. Setiap kali saya pegang."
+"Apakah Bapak yakin bukan Bapak yang berdengung karena terlalu bersemangat mau nonton konser?" tanya Dinda, nadanya menyiratkan keraguan mendalam akan kewarasan Budi.
+"Saya yakin sekali!" tegas Budi. "Ini hanya terjadi dengan tiket ini setelah saya menyemprot."
+"Baik, Pak. Bisa sebutkan nomor batch produknya? Dan jenis tiket konser apa itu? Mungkin ada interaksi kimia tak terduga antara polimer perekat tiket dan formula sonik-disruptif kami..."
+
+Percakapan berlanjut selama dua puluh menit yang terasa seperti dua abad, melibatkan pertanyaan-pertanyaan aneh tentang jenis kertas tiket (Budi ingat ada logo daur ulang kecil di belakangnya), frekuensi dengungan (Budi mencoba menirunya, menghasilkan suara yang lebih mirip orang tersedak), dan apakah Budi baru-baru ini mengonsumsi keju berjamur. Hasilnya nihil. Dinda menyarankan Budi untuk "mengangin-anginkan tiketnya" dan "berkonsultasi dengan ahli THT jika dengungannya menetap".
+
+## Babak III: Penemuan Absurd dan Konser yang Riuh
+
+Semakin mendekati hari konser, dengungan pada tiket semakin keras. Budi hampir menyerah ketika sebuah insiden kecil memberikan pencerahan. Saat sedang mendengarkan lagu klasik Harmoni Kecoak Terbang, "Simfoni Sendok Garpu Jatuh", melalui headphone-nya sambil memegang tiket, tiba-tiba seekor ngengat—satu-satunya yang selamat dari pembasmian massal, tampaknya—terbang masuk melalui jendela dan langsung menuju tiket di tangan Budi, mendarat tepat di gambar kecoak bertrompet. Ngengat itu tidak menyerang, hanya duduk diam, sayapnya bergetar lembut seirama dengan *riff* gitar yang sumbang.
+
+Sebuah ide gila, sangat gila sehingga mungkin benar, muncul di benak Budi. Dia mengambil kaleng Pembasmi Senyap 9000 dan menyemprotkannya sedikit ke udara dekat ngengat itu. Anehnya, ngengat itu tidak mati atau kabur. Justru, dengungannya menjadi lebih keras, hampir selaras dengan musik yang didengar Budi.
+
+Budi mulai menghubungkan titik-titik absurd itu. Pembasmi Senyap 9000 tidak membunuh ngengat. Teknologi "sonik-disruptif" itu rupanya adalah frekuensi tinggi yang tidak disukai kebanyakan serangga, *kecuali* spesies ngengat spesifik yang menyerbu apartemennya. Bagi mereka, frekuensi itu justru menarik, seperti panggilan sirene. Dan tiket konser itu? Terbuat dari kertas daur ulang khusus yang, entah bagaimana, ketika terpapar residu kimia Pembasmi Senyap 9000, bertindak sebagai amplifier mini untuk frekuensi tersebut, mengubah tiket menjadi suar pemanggil ngengat musikal. Semprotan itu bukan pembasmi, tapi *manajer tur* tak resmi untuk ngengat penggemar Harmoni Kecoak Terbang.
+
+Hari konser tiba. Budi menghadapi dilema: pergi ke konser dan berisiko menjadi pusat perhatian kawanan ngengat, atau tinggal di rumah dan meratapi nasib sambil mendengarkan rekaman live bajakan. Tentu saja, dia memilih yang pertama. Dengan membawa tiket di satu saku dan kaleng Pembasmi Senyap 9000 di saku lain (sebagai alat "pengendalian massa ngengat", pikirnya), Budi berangkat menuju venue.
+
+Konser itu sendiri adalah kekacauan yang mulia. Musiknya lebih keras dan lebih sumbang dari yang pernah Budi bayangkan. Dan benar saja, begitu band memulai lagu pembuka mereka ("Overture Kaus Kaki Hilang"), ngengat-ngengat mulai berdatangan. Awalnya hanya beberapa, tertarik pada tiket Budi. Tapi begitu musik menggelegar, semakin banyak yang muncul, beterbangan di sekitar lampu panggung, membentuk pusaran-pusaran kecil di udara, sayap mereka berkilauan dalam sorotan lampu warna-warni.
+
+Penonton lain awalnya bingung, lalu mulai menganggapnya sebagai bagian dari pertunjukan—efek visual avant-garde yang jenius. Budi, terjebak di tengah kerumunan manusia dan serangga, mencoba menikmati musik sambil sesekali menyemprotkan Pembasmi Senyap 9000 ke udara, yang ironisnya hanya membuat ngengat-ngengat itu semakin bersemangat dan terbang dalam formasi yang lebih kompleks.
+
+Di akhir pertunjukan, sang vokalis—seorang pria kurus dengan kacamata tebal dan jaket kulit yang terlihat dua ukuran terlalu besar—berterima kasih kepada penonton. "Dan tepuk tangan meriah untuk tim efek spesial kami malam ini!" katanya, menunjuk ke arah awan ngengat yang kini berdengung puas di atas panggung. "Inovasi serangga terbang ini sungguh brilian! Siapapun Anda, hubungi manajer kami!"
+
+Budi berdiri terpaku, kaleng semprotan di tangannya, dikelilingi dengungan lembut. Dia tidak yakin apakah dia baru saja mengalami konser rock terbaik atau infestasi hama terburuk dalam hidupnya. Tapi satu hal yang pasti, prospek karirnya di bidang pengarsipan tiba-tiba terasa sedikit... kurang menarik dibandingkan kemungkinan menjadi "Konsultan Serangga Sonik Profesional". Alam semesta memang bekerja dengan cara yang misterius, dan seringkali, sedikit lengket.
+
+---
+**Illustration:** "A nerdy man in glasses awkwardly standing in the middle of a chaotic rock concert crowd, holding a can of bug spray defensively as swarms of large, colourful moths flutter enthusiastically around him and the stage lights, mimicking the beat of the bizarre-looking band playing noisy instruments on stage. The man looks utterly confused yet strangely triumphant."

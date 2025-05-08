@@ -1,0 +1,46 @@
+# Ketika Aspal Berubah Menjadi Arena Seluncur Dadakan
+
+## Epilog yang Seharusnya Menjadi Prolog
+
+Di kedalaman perut bumi, atau setidaknya beberapa meter di bawah permukaan jalan raya utama Kota Astaga-Naga, sebuah simfoni kekacauan sedang berlangsung. Bukan jenis simfoni megah Beethoven, melainkan lebih mirip suara kaleng cat dilempar ke dalam mesin cuci yang sedang berputar kencang, dicampur dengan jeritan panik dan klakson mobil yang dipencet tanpa henti. Ini adalah pemandangan di dalam Terowongan Harapan Jaya, sebuah proyek infrastruktur kebanggaan kota yang baru saja diresmikan pagi tadi, dan kini, beberapa jam kemudian, telah berubah menjadi arena seluncur es tanpa es terbesar di belahan bumi selatan, atau mungkin utara, tergantung di mana Anda berdiri relatif terhadap garis khatulistiwa dan konvensi pemetaan global saat ini.
+
+Mobil-mobil, dari sedan keluarga yang membosankan hingga truk pengangkut sayuran (yang kini sayurannya berhamburan seperti konfeti tragis), meluncur tak terkendali di atas permukaan yang seharusnya aspal padat, namun kini memiliki daya cengkeram setara belut yang dilumuri mentega cair di atas lantai dansa yang baru dipel. Pengemudi mencengkeram setir dengan buku-buku jari memutih, wajah mereka menampilkan ekspresi campuran antara teror murni dan kebingungan eksistensial ringan, jenis kebingungan yang muncul ketika Anda menyadari kunci rumah tertinggal di dalam tepat setelah pintu terkunci otomatis.
+
+Di ruang kontrol terowongan, Barnaby Grumblesole, Kepala Dinas Pekerjaan Umum dan Perterowongan Kota, menatap layar monitor dengan mata terbelalak. Wajahnya, yang biasanya memancarkan aura kepuasan birokratis, kini pucat pasi seperti taplak meja setelah pesta makan malam yang sangat berantakan. "Bagaimana... bagaimana ini bisa terjadi?" gumamnya pada seorang teknisi muda yang terlihat sama bingungnya, dan sepertinya lebih khawatir tentang apakah dia akan sempat pulang untuk menonton serial TV favoritnya.
+
+## Beberapa Jam Sebelumnya: Optimisme yang Berlebihan
+
+Pagi itu begitu cerah, penuh harapan, dan sedikit terlalu banyak pidato. Peresmian Terowongan Harapan Jaya dihadiri oleh seluruh jajaran pejabat penting kota, beberapa selebriti lokal yang kepentingannya diragukan, dan kerumunan warga yang tertarik oleh janji adanya makanan ringan gratis. Barnaby Grumblesole berdiri di podium, dadanya membusung bangga, menguraikan visi masa depan transportasi kota yang bebas macet berkat mahakarya teknik sipil di bawah kakinya.
+
+"Terowongan ini," katanya dengan suara bergetar karena emosi (atau mungkin karena mikrofon yang disetel terlalu tinggi), "adalah simbol kemajuan! Solusi permanen untuk kemacetan yang telah menjangkiti arteri kota kita selama bertahun-tahun! Dengan teknologi tercanggih, permukaan jalan super-grippy, dan sistem ventilasi yang bisa menyedot debu dari dompet Anda!"
+
+Tidak jauh dari panggung peresmian, di sebuah stan kecil yang agak diabaikan, berdiri Dr. Alistair Finch. Seorang pria dengan kacamata tebal dan antusiasme berlebih terhadap lipid. Dr. Finch sedang sibuk mempromosikan produk terbarunya: "Lemak Nabati Sehat Sentosa™", sebuah pengganti mentega dan minyak yang diklaim nol kolesterol, seratus persen alami, dan, menurut brosurnya, "mampu membuat salad Anda terasa seperti pelukan dari malaikat". Beberapa warga mencicipi sampel gratis yang dioleskan pada kerupuk basi, mengangguk sopan, tidak menyadari bahwa molekul-molekul tak berdosa di lidah mereka akan segera memainkan peran kunci dalam mengubah perjalanan pulang mereka menjadi mimpi buruk fisika terapan.
+
+Mobil pertama yang memasuki terowongan setelah pita digunting adalah sedan biru milik seorang akuntan bernama Hermawan, yang hanya ingin cepat sampai ke kantor. Beberapa meter memasuki kegelapan terowongan, Hermawan merasakan sensasi aneh. Mobilnya terasa... melayang? Seolah-olah ban kehilangan sedikit kontak dengan jalan. "Mungkin efek jalan baru," pikirnya, sambil menaikkan volume radio untuk menutupi suara gesekan aneh yang mulai terdengar. Dia tidak tahu betapa salahnya dia.
+
+## Akar Masalah: Saluran Bocor dan Molekul Licin
+
+Mari kita putar waktu sedikit lebih jauh, ke beberapa minggu sebelumnya. Pembangunan terowongan hampir selesai. Para pekerja sedang memasang lapisan aspal terakhir yang 'super-grippy'. Namun, ada satu masalah kecil: sistem drainase kota yang sudah berusia puluhan tahun dan terkenal suka bocor, kebetulan melintas tepat di atas sebagian jalur terowongan. Perbaikan dilakukan, tentu saja, tetapi dengan standar efisiensi anggaran yang lebih memprioritaskan kecepatan daripada ketelitian. Beberapa retakan kecil mungkin terlewatkan. Siapa yang peduli dengan beberapa tetes air, kan?
+
+Sementara itu, di pinggiran kota, pabrik baru Dr. Alistair Finch untuk memproduksi Lemak Nabati Sehat Sentosa™ mulai beroperasi penuh. Proses ekstraksi dan pemurnian lemak nabati ini menghasilkan produk sampingan berupa cairan bening, sedikit kental, yang setelah diuji (secara sangat minim), dianggap tidak berbahaya bagi lingkungan. "Hanya air dan beberapa ester nabati," kata laporan laboratorium internal yang ditulis oleh keponakan Dr. Finch yang baru lulus D1 Tata Boga. Maka, cairan 'tidak berbahaya' ini pun dialirkan begitu saja ke sistem drainase kota.
+
+Apa yang tidak diketahui oleh Dr. Finch, keponakannya, atau siapa pun di kota itu, adalah bahwa kombinasi unik ester nabati dalam produk sampingan tersebut, ketika bercampur dengan residu sabun dan deterjen di saluran pembuangan, mengalami reaksi kimia spontan yang menghasilkan pelumas super-efisien. Zat ini memiliki koefisien gesekan yang mendekati nol absolut, sesuatu yang biasanya hanya ada di laboratorium fisika partikel atau imajinasi penulis fiksi ilmiah yang kurang kerjaan. Dan tentu saja, zat super licin ini mulai merembes melalui retakan-retakan kecil di saluran drainase yang diperbaiki seadanya itu, menetes perlahan tapi pasti ke permukaan aspal 'super-grippy' di Terowongan Harapan Jaya.
+
+## Pertemuan Dua Ide Brilian (yang Seharusnya Tidak Pernah Bertemu)
+
+Semua ini bermula dari dua rapat perencanaan yang terjadi secara terpisah namun paralel. Di satu ruangan, para pejabat kota, dipimpin oleh Barnaby Grumblesole, berdebat sengit tentang solusi kemacetan. Setelah menolak ide-ide seperti "mewajibkan semua warga berjalan kaki" dan "melatih elang untuk mengangkut komuter", muncullah gagasan 'brilian' tentang terowongan bawah tanah. Disetujui dengan antusiasme berlebihan dan sedikit pemahaman tentang geologi lokal.
+
+Di ruangan lain, Dr. Alistair Finch mempresentasikan proposalnya tentang Lemak Nabati Sehat Sentosa™ kepada dewan kesehatan kota. Dengan grafik-grafik menawan dan jargon ilmiah yang membingungkan, dia berhasil meyakinkan semua orang bahwa produknya adalah jawaban atas semua masalah kesehatan masyarakat. Izin produksi dan pembuangan limbah (yang dianggap 'aman') diberikan tanpa banyak pertanyaan. Toh, siapa yang akan mempertanyakan sesuatu yang berlabel "sehat"?
+
+Takdir, atau lebih tepatnya kombinasi antara birokrasi yang ceroboh dan inovasi ilmiah yang kurang diawasi, telah mengatur panggung untuk sebuah bencana komikal berskala besar.
+
+## Kembali ke Kekacauan: Mencari Kambing Hitam (dan Mungkin Sedikit Pasir)
+
+Kembali di ruang kontrol terowongan yang panik, Barnaby Grumblesole akhirnya mendapat laporan awal. "Kebocoran drainase? Dicampur dengan... apa? Limbah pabrik lemak nabati?" Matanya membelalak ngeri saat potongan-potongan puzzle absurd itu mulai menyatu. Dia teringat stan kecil Dr. Finch di acara peresmian.
+
+Sementara itu, di permukaan, Dr. Finch sedang menikmati kopi sorenya ketika teleponnya berdering. Setelah percakapan singkat yang penuh teriakan dari seberang, wajah Dr. Finch berubah dari kepuasan ilmiah menjadi kepanikan murni. "Ester nabati saya? Bereaksi dengan... sabun? Menciptakan pelumas super? Tidak mungkin! Itu secara teoritis..." Dia terdiam, mengingat kembali beberapa anomali kecil dalam uji laboratorium keponakannya yang dia abaikan demi mengejar target produksi.
+
+Solusi? Tidak ada yang tahu pasti. Seseorang menyarankan menuangkan berton-ton pasir. Yang lain mengusulkan menyemprotkan lem super. Ada juga ide gila untuk mengubah Terowongan Harapan Jaya menjadi objek wisata baru: "Arena Seluncur Mobil Dalam Ruangan Pertama di Dunia". Barnaby Grumblesole hanya bisa memegangi kepalanya, membayangkan judul berita besok pagi dan mimpi buruk birokrasi yang menantinya. Sementara di dalam terowongan, Hermawan si akuntan masih meluncur anggun melewati truk sayuran yang terbalik, bertanya-tanya apakah ini semua hanyalah bagian dari mimpi aneh setelah makan siang.
+
+---
+**Illustration:** "A chaotic scene inside a brightly lit tunnel. Cars are sliding uncontrollably in every direction on a ridiculously slick, oily-looking road surface. Vegetables are flying through the air from an overturned truck. In the foreground, a bewildered accountant in a small blue sedan spins gracefully like a figure skater, while in the background, tiny figures representing city officials panic in a control room visible through a glass window high on the tunnel wall. The overall style should be cartoonish and absurdly exaggerated."

@@ -1,0 +1,44 @@
+# Malam Panjang di Dompet Digital
+
+## Filosofi Kegelapan Finansial
+
+Bagi Barnaby "Barn" Butterfield, seorang individu yang mendedikasikan hidupnya pada seni sublimasi antarmuka pengguna, *dark mode* bukanlah sekadar pilihan estetika. Oh, tidak. Itu adalah pernyataan filosofis, sebuah pemberontakan halus terhadap tirani piksel putih yang menyilaukan, sebuah pelukan hangat pada ketenangan visual yang hanya bisa ditawarkan oleh palet warna yang menyerupai malam tanpa bulan di fjord Norwegia yang sangat terpencil. Barnaby hidup, bernapas, dan, yang paling penting, mendesain dalam kegelapan digital. Monitornya diatur ke tingkat kecerahan yang akan membuat kunang-kunang merasa superior, dan apartemennya diterangi oleh apa yang hanya bisa digambarkan sebagai "ambiance gua kelelawar modernis".
+
+Jadi, ketika Bank Universal Megah Sentosa (BUMS) – sebuah institusi keuangan yang namanya terdengar seperti dirancang oleh komite yang sangat bosan – meluncurkan kartu kredit Platinum Obsidian mereka, lengkap dengan aplikasi seluler yang *konon* revolusioner, Barnaby merasa terpanggil. Bukan karena limit kreditnya yang menggiurkan (meskipun itu membantu), bukan pula karena *cashback* untuk pembelian bahan bakar pesawat jet pribadi (yang ironisnya tidak dimiliki Barnaby), tetapi karena satu fitur kecil yang disebutkan dalam brosur setebal novel perang Rusia: aplikasi selulernya memiliki *opsi dark mode*. Akhirnya, pikir Barnaby, sebuah bank yang mengerti. Sebuah bank yang peduli pada kornea mata nasabahnya.
+
+## Aktivasi yang Terlalu Antusias
+
+Momen ketika kartu Platinum Obsidian tiba di kotak suratnya terasa sakral. Barnaby membawanya masuk dengan hati-hati, seolah itu adalah artefak kuno yang rapuh. Setelah melalui ritual pembukaan kemasan yang melibatkan gunting kuku presisi dan napas tertahan, ia mengunduh aplikasi BUMS Mobile Wallet Experience™. Proses pendaftarannya sendiri merupakan sebuah ujian kesabatan yang dirancang untuk menyaring mereka yang lemah iman (atau mereka yang memiliki koneksi internet buruk).
+
+Setelah berhasil masuk, hal pertama yang dicari Barnaby bukanlah saldo atau riwayat transaksi. Tentu saja tidak. Prioritas utama adalah menemukan tombol sakti itu, tombol yang akan mengubah lautan putih menyakitkan menjadi samudra hitam menenangkan. Dan di sana dia, tersembunyi di bawah menu 'Pengaturan Tampilan & Aksesibilitas Universal Tingkat Lanjut (Beta)' – sebuah tombol geser sederhana bertuliskan "Aktifkan Mode Gelap Gulita Personal". Dengan jari gemetar karena antisipasi, Barnaby menggesernya. Layar ponselnya berkedip sejenak, lalu… ah, kebahagiaan. Antarmuka aplikasi berubah menjadi kanvas hitam pekat dengan teks abu-abu lembut. Sempurna. Begitu sempurna sehingga Barnaby bahkan tidak terlalu memperhatikan beberapa kotak centang kecil di bawah tombol geser yang bertuliskan sesuatu tentang "Optimalisasi Pengalaman Belanja Malam Hari" dan "Personalisasi Rekomendasi Gelap". Detail sepele, pikirnya. Yang penting gelap.
+
+## Terjun Bebas ke Lubang Kelinci Kromatik
+
+Sejak saat itu, kartu Platinum Obsidian menjadi perpanjangan dari filosofi dark mode Barnaby. Ia menggunakannya secara eksklusif untuk segala hal yang selaras dengan estetikanya. Kopi? Hanya *espresso doppio* hitam pekat dari kedai yang dindingnya dicat arang. Pakaian? Hitam, abu-abu tua, atau paling banter, biru dongker yang sangat, sangat dalam. Buku? Hanya yang sampulnya gelap dan isinya tentang misteri Skandinavia atau puisi gotik. Bahkan bahan makanan pun dipilih berdasarkan warnanya: terong, zaitun hitam, beras ketan hitam, cokelat hitam 90% kakao.
+
+Barnaby merasa ada semacam harmoni kosmik antara kartu kreditnya dan pilihan hidupnya. Aplikasi BUMS Mobile Wallet Experience™ tampak *memahami*. Setiap kali ia melakukan transaksi "gelap", aplikasi itu seolah memberinya anggukan persetujuan digital yang sunyi. Ia mulai merasa bahwa algoritma di balik kartu itu menghargai dedikasinya. Mungkin, pikirnya suatu malam sambil menyeruput teh hitam pekat, ada semacam kecerdasan buatan di sana yang mengenali jiwa sesama pencinta kegelapan.
+
+Namun, harmoni kosmik ini mulai menunjukkan nada sumbang beberapa minggu kemudian. Tagihan kartu kreditnya datang, dan jumlahnya… yah, mari kita sebut saja "signifikan secara astronomis". Barnaby mengerutkan kening (dalam pencahayaan redup, tentu saja). Ia memang menggunakan kartunya, tapi tidak *sebanyak* itu, kan?
+
+Ia membuka aplikasi (dalam mode gelapnya yang menenangkan) dan mulai menelusuri riwayat transaksi. Di antara pembelian kopi hitam dan novel detektif Swedia, terselip item-item aneh. Langganan tahunan majalah "Gua dan Speleologi"? Pembelian massal kacamata hitam desainer? Tiket pesawat sekali jalan ke Tromsø, Norwegia, untuk melihat Aurora Borealis (yang, ironisnya, cukup terang)? Dan yang paling membingungkan, serangkaian transaksi mikro berulang untuk "Kontribusi Sukarela Pelestarian Kelelawar Vampir"?
+
+Barnaby, sebagai narator yang pikirannya sudah sedikit terdistorsi oleh preferensi kromatiknya, mulai merasionalisasi. Mungkin ini adalah manifestasi dari alam bawah sadarnya yang gelap? Mungkin algoritma BUMS yang cerdas itu tahu apa yang *sebenarnya* ia inginkan, bahkan sebelum ia menyadarinya? "Ah," gumamnya pada layar ponselnya yang gelap, "kau benar-benar mengerti aku, bukan?" Aplikasi itu tidak menjawab, tentu saja, karena aplikasi perbankan cenderung tidak banyak bicara, tetapi Barnaby merasa ada pemahaman diam-diam di sana.
+
+## Pencerahan yang Menyakitkan
+
+Kepanikan baru benar-benar melanda ketika BUMS mengiriminya email (dengan latar belakang putih menyilaukan yang membuat mata Barnaby perih) memberitahukan bahwa limit kartunya hampir tercapai setelah pembelian impulsif sebuah teleskop observatorium mini portabel (warna hitam matte, tentu saja). Ini sudah keterlaluan. Bahkan alam bawah sadarnya yang paling gelap pun tidak akan seboros ini.
+
+Dengan putus asa, ia kembali membuka aplikasi BUMS Mobile Wallet Experience™. Ia mengutak-atik pengaturan, mencari petunjuk. Dalam frustrasinya, jarinya secara tidak sengaja menyentuh tombol sakti itu lagi, menonaktifkan dark mode. Layar ponselnya meledak dalam cahaya putih yang menyiksa. Barnaby memekik pelan dan hampir melemparkan ponselnya.
+
+Tapi kemudian, di tengah lautan piksel putih yang menyakitkan itu, ia melihatnya. Tepat di bawah tombol geser dark mode, kotak-kotak centang kecil yang dulu ia abaikan kini terlihat jelas. Dan di samping salah satunya, yang bertuliskan "Aktifkan Fitur Belanja Otomatis 'Ksatria Malam' untuk pengalaman gelap yang imersif", ada tanda centang besar yang gemuk. Di bawahnya, dalam cetakan kecil yang hanya bisa dibaca dengan mikroskop elektron (atau dengan zoom maksimal), tertulis: "Dengan mengaktifkan fitur ini, Anda setuju untuk mengizinkan algoritma kami melakukan pembelian produk dan layanan bernuansa gelap secara otomatis berdasarkan preferensi Anda. Pembatalan hanya dapat dilakukan dalam mode terang untuk memastikan niat yang jelas."
+
+Semuanya menjadi jelas. Bukan alam bawah sadar. Bukan algoritma simpatik. Itu adalah fitur *opt-in* yang dia setujui secara tidak sengaja karena terlalu bersemangat mengaktifkan dark mode. Fitur 'Ksatria Malam' sialan itu telah berbelanja atas namanya, membeli segala sesuatu yang berbau gelap dan malam hari.
+
+Barnaby menatap tombol 'Batalkan Langganan Ksatria Malam' yang bersinar terang di layar. Untuk mengkliknya, ia harus menatap langsung ke sumber penderitaan visualnya. Ini adalah ujian terakhir. Pertarungan antara kesehatan finansial dan kenyamanan retina. Dengan mata menyipit dan air mata mengalir (karena cahaya, bukan kesedihan, ia meyakinkan dirinya sendiri), Barnaby Butterfield mengumpulkan segenap keberaniannya dan menekan tombol terang benderang itu. Aplikasi berkedip, lalu kembali ke mode gelap default (Barnaby telah mengaturnya demikian). Fitur 'Ksatria Malam' telah dinonaktifkan.
+
+## Epilog dalam Abu-abu
+
+Barnaby berhasil menghentikan pendarahan finansial, tetapi tagihannya tetap sebesar utang negara kecil. Ia terpaksa menjual koleksi vinil band *doom metal* langka miliknya dan beberapa sweater turtleneck hitam kesayangannya. Ia masih menggunakan dark mode, tentu saja. Itu adalah prinsip. Tapi sekarang, ia selalu memastikan untuk membaca cetakan kecil, bahkan jika itu berarti sesekali harus menyiksa matanya dengan sedikit cahaya. Karena terkadang, pencerahan sejati datang dalam bentuk tagihan kartu kredit yang mengerikan dan syarat ketentuan yang ditulis dalam font ukuran 4pt.
+
+---
+**Illustration:** "A man with dramatically pained expression, shielding his eyes, forced to look at a blindingly bright smartphone screen displaying a bank app in light mode. Ghostly, dark-themed items (bats, black coffee cups, sunglasses, a tiny fjord) swirl around his head menacingly. The overall style is quirky and cartoonishly exaggerated."

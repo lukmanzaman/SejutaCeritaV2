@@ -1,0 +1,48 @@
+# Kepadatan Folikel dan Kegelisahan Dekoratif
+
+## Sebuah Krisis di Garis Depan Kepala
+
+Barnaby Buttercup adalah pria yang hidupnya ditentukan oleh geografi kepalanya sendiri. Bukan dalam artian filosofis yang mendalam, tentu saja tidak. Barnaby tidak punya waktu untuk filsafat; dia terlalu sibuk memantau garis pantainya yang terus terkikis – garis rambutnya, maksudnya. Setiap pagi, ritualnya sama: berdiri di depan cermin dengan pencahayaan yang diatur sedemikian rupa (tidak terlalu terang, agar tidak terlalu menyakitkan; tidak terlalu gelap, agar ilusi tidak sepenuhnya menguasai), dan menghitung dengan cermat jumlah helai rambut yang tampaknya memutuskan untuk mengakhiri hubungan kerja sama dengannya semalam. Angkanya selalu lebih tinggi dari yang diharapkan, memicu desahan yang bisa menggerakkan kincir angin kecil.
+
+Apartemen Barnaby, sebuah kotak sempit yang terjepit di antara toko reparasi mesin fotokopi kuno dan tempat kursus merajut bagi mereka yang kehilangan arah, adalah museum pribadi bagi selera aneh mendiang Bibi Mildred. Dindingnya tidak kosong, oh tidak. Dindingnya adalah kanvas bagi koleksi hiasan yang membuat pengunjung (jika ada) mengerutkan kening dan bertanya-tanya apakah Bibi Mildred pernah memenangkan lotre di toko barang antik yang sedang bangkrut. Ada piringan hitam yang dilukis menyerupai telur mata sapi, jam kukuk yang burungnya diganti dengan patung hamster kecil berpakaian Napoleon, dan yang paling membingungkan, sebuah benda yang diklaim Bibi Mildred sebagai "Peta Konstelasi Alternatif dari Dimensi yang Sedikit Miring ke Kiri". Benda itu tampak seperti seseorang mencoba menggambar Bima Sakti setelah menenggak tiga botol sirup obat batuk – titik-titik acak yang dihubungkan garis-garis tak beraturan pada sebidang kayu lapuk. Barnaby membiarkannya tergantung, lebih karena malas menurunkannya daripada alasan sentimental.
+
+## Intervensi Cair Berbau Aneh
+
+Suatu Selasa malam yang lembap, ketika keputusasaan Barnaby mencapai titik nadir setelah menemukan helai rambut ke-73 (angka sial, menurut kalender astrologi pribadinya) di bantalnya, ia menyerah pada godaan iklan tengah malam. Iklan itu menampilkan seorang pria dengan senyum terlalu lebar dan rambut yang tampak seperti karpet tebal hasil photoshop, mempromosikan "RambutMax 9000: Solusi Akhir Kebotakan! Pertumbuhan Dijamin atau Kepala Anda Kami Ganti dengan Kelapa Muda Segar!" (Ada catatan kaki kecil yang menyebutkan penawaran kelapa muda hanya berlaku di planet Zargonia).
+
+Barnaby memesannya. Paket tiba tiga hari kemudian, dibungkus kertas cokelat kusam yang seolah menyiratkan "kami tahu ini keputusan yang buruk, tapi hei, uangmu sudah kami terima". Botolnya berwarna hijau lumpur, dan isinya... oh, isinya. Cairan itu memiliki konsistensi seperti madu yang menyerah pada kehidupan dan berbau seperti kombinasi kaus kaki pemain sepak bola setelah pertandingan ekstra panjang, kubis yang dilupakan di lemari es selama sebulan, dan sedikit aroma keputusasaan murni. Instruksinya sederhana: "Oleskan secukupnya pada area yang membutuhkan intervensi folikuler. Hindari kontak dengan mata, logika, dan hewan peliharaan yang sensitif terhadap bau tragis."
+
+Malam itu, Barnaby mengoleskan Ramuan Ajaib (atau Bencana Cair, tergantung sudut pandang) itu ke kulit kepalanya yang merana. Rasanya dingin, lengket, dan entah kenapa, sedikit geli. Dia tidur dengan harapan setinggi menara transmisi radio, memimpikan rambut lebat bak hutan Amazon.
+
+## Simfoni Bisikan dan Pertumbuhan yang Salah Alamat
+
+Minggu pertama berlalu tanpa insiden, kecuali fakta bahwa Barnaby mulai dijauhi oleh tukang pos karena aroma aneh yang menguar dari apartemennya. Rambutnya tetap stagnan, seperti ekonomi negara berkembang. Frustrasi, pada malam kedelapan, Barnaby memutuskan untuk melanggar instruksi "secukupnya" dan mengoleskan cairan itu dengan kemurahan hati seorang sultan yang baru menang perang.
+
+Malam itu, sesuatu terjadi. Bukan pertumbuhan rambut di kepala, tentu saja tidak. Itu terlalu mudah. Barnaby mulai mendengar bisikan. Awalnya samar, seperti dengungan nyamuk yang sedang berfilsafat tentang makna keberadaan. Tapi lama-kelamaan, bisikan itu menguat, terdengar seperti seseorang mencoba memberikan arahan peta harta karun melalui radio rusak yang terendam air. "Sedikit ke kiri... tidak, terlalu kiri... geser bintang Kaprikornus di sebelah Kuda Nil Merah Muda... putar nebula Spons Mandi tiga derajat searah jarum jam..."
+
+Barnaby yakin dia mulai gila. Mungkin efek samping Ramuan Ajaib itu bukan hanya bau menyengat, tapi juga halusinasi auditori bertema astronomi kacau. Namun, bisikan itu konsisten, dan anehnya, selalu terdengar lebih jelas ketika ia berada di dekat dinding tempat Peta Konstelasi Alternatif Bibi Mildred tergantung.
+
+Lalu datanglah keanehan berikutnya. Saat sedang menggaruk telinganya yang gatal (efek samping lain yang tidak tercantum di botol), Barnaby merasakan sesuatu yang halus. Bulu. Bulu halus tumbuh di daun telinganya. Panik, ia memeriksa ujung jarinya. Ada juga di sana! Seperti lumut lembut yang tumbuh di batu nisan. Ketakutan terbesar datang ketika ia, dengan gemetar, mendekati Peta Konstelasi Bibi Mildred. Di sepanjang bingkai kayu lapuknya, rambut-rambut halus berwarna cokelat keabu-abuan mulai tumbuh subur, berkilauan samar di bawah cahaya lampu apartemennya yang redup. Hiasan dindingnya kini memiliki... rambut.
+
+Bisikan semakin keras, kini terdengar mendesak. "Penataannya salah! Orion seharusnya tidak bersebelahan dengan Rasi Bebek Karet! Betelgeuse terlalu dekat dengan Lubang Kunci Universal! Perbaiki!"
+
+## Pengungkapan Lumut, Cat, dan Obsesi Bibi
+
+Barnaby berada di ambang kehancuran saraf. Dia mencoba berhenti menggunakan RambutMax 9000, tetapi rambut di hiasan dinding itu terus tumbuh, kini membentuk jambul-jambul kecil yang aneh di beberapa titik bintang. Bisikan tak henti-hentinya menuntut penataan ulang kosmik. Dalam keputusasaan total, didorong oleh bau kubis busuk yang masih melekat dan suara bisikan yang kini terdengar seperti paduan suara nenek-nenek galak, Barnaby mengambil pensil dan mulai mengikuti instruksi dari dinding.
+
+Dia menggeser paku-paku kecil yang menandai bintang, mencoret garis-garis lama dan menggambar yang baru sesuai arahan bisikan. Proses itu anehnya menenangkan, seperti merapikan kamar yang sangat berantakan, hanya saja kamar ini adalah representasi kacau dari alam semesta versi Bibi Mildred.
+
+Ketika titik terakhir dipindahkan dan garis penghubung terakhir digambar, sesuatu yang menakjubkan (menurut standar Barnaby yang sudah sangat rendah) terjadi. Bisikan berhenti. Keheningan menyelimuti apartemen, hanya menyisakan suara detak jantung Barnaby dan dengungan samar dari lemari es. Dan kemudian, dia merasakannya. Sensasi geli yang familiar, tapi kali ini... di kepalanya!
+
+Dia berlari ke cermin. Di tengah hamparan kulit kepala yang selama ini tandus, tepat di puncak kepalanya, tumbuh sekelompok kecil rambut. Mungkin hanya selusin helai, berdiri tegak seperti antena serangga yang kebingungan. Bukan hutan Amazon yang diimpikannya, lebih seperti bonsai yang salah potong. Tapi itu rambut. Di kepalanya.
+
+Penjelasan datang beberapa hari kemudian ketika Barnaby, didorong oleh rasa ingin tahu yang kini mengalahkan rasa takutnya, mengirim sampel Ramuan Ajaib dan serpihan cat dari hiasan dinding ke laboratorium seorang kenalan eksentrik yang berutang budi padanya (cerita panjang melibatkan hamster yang hilang dan konspirasi keju). Hasilnya sungguh... adamsian.
+
+Ternyata, RambutMax 9000 mengandung ekstrak lumut *Folliculus Inexpectatus*, spesies yang hanya tumbuh di gua vulkanik bawah laut di Palung Mariana yang hanya bisa diakses saat gerhana bulan kembar. Lumut ini, ketika dikombinasikan dengan pigmen berbasis protein ikan paus purba yang kebetulan digunakan Bibi Mildred untuk melukis Peta Konstelasi Alternatifnya (karena "memberi getaran kosmik yang tepat"), menciptakan medan bio-resonansi harmonik tingkat rendah. Medan ini tidak hanya merangsang pertumbuhan keratin secara acak (di jari, telinga, dan bingkai lukisan), tetapi juga secara tidak sengaja menangkap dan memperkuat jejak psiko-akustik residual dari obsesi terakhir Bibi Mildred sebelum meninggal: keyakinan bahwa jika dia bisa menata ulang peta bintangnya agar lebih "seimbang secara feng shui kosmik", dia akan menemukan resep kue bolu pandan terlezat di galaksi. Bisikan itu adalah gema keinginan bibinya, disalurkan melalui lumut, cat, dan keputusasaan Barnaby. Dan kebetulan, penataan ulang "seimbang" itu secara vibrasi mirip dengan pola folikel rambut yang sehat.
+
+## Antena Baru dan Dekorasi Berbulu
+
+Barnaby menatap antena kecil di kepalanya di cermin. Dia menghela napas panjang, bukan lagi desahan keputusasaan, tapi lebih seperti penerimaan yang lelah. Dia memutuskan untuk tidak mencukur antena itu. Mungkin itu bisa menangkap sinyal Wi-Fi lebih baik. Hiasan dinding Bibi Mildred kini tergantung dengan tenang, sedikit lebih berbulu dari sebelumnya, tampak puas dalam keharmonisan barunya yang aneh. Barnaby mempertimbangkan untuk membeli topi. Atau mungkin helm. Ya, helm sepertinya lebih aman. Siapa tahu obsesi Bibi Mildred berikutnya yang akan disiarkan oleh lumut dan cat.
+
+---
+**Illustration:** "A humorous scene depicting a bewildered middle-aged man, Barnaby Buttercup, staring into a mirror at a single, tiny tuft of hair sticking straight up like an antenna on his otherwise bald head. In the background, hanging crookedly on the wall, is a bizarre star map frame that now has noticeable patches of fine, fuzzy hair growing on it. An empty, muddy-green bottle labeled 'RambutMax 9000' lies discarded on the floor nearby, emanating faint green fumes."

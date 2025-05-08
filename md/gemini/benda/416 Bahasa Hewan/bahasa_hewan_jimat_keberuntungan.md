@@ -1,0 +1,50 @@
+# Benda Aneh di Bawah Kaktus yang Merana
+
+Barnaby Buttercup menjalani hidup yang, jika dibandingkan dengan grafik denyut jantung pasien koma, akan terlihat sedikit lebih monoton. Sebagai seorang akuntan junior di firma "Angka & Ketidakpastian Ltd.", hari-harinya dihabiskan untuk menatap layar yang memancarkan cahaya biru pucat, mencoba menyeimbangkan neraca klien yang tampaknya memiliki bakat alami untuk membuat pengeluaran mereka terlihat seperti teka-teki silang yang ditulis dalam bahasa Sansekerta kuno oleh seseorang yang mabuk. Satu-satunya variasi dalam rutinitasnya adalah jenis noda kopi yang menghiasi kemeja putihnya setiap pagi dan tingkat kemurungan kaktus kesayangannya, Sigmund, yang duduk di sudut mejanya seperti filsuf berduri yang merenungkan kesia-siaan eksistensi dalam pot terakota.
+
+Suatu Selasa pagi yang sama kelabunya dengan Senin atau Rabu, Barnaby, saat mencoba menyiram Sigmund dengan sisa teh paginya (dia pernah membaca di blog gaya hidup obskur bahwa tanin baik untuk jiwa kaktus), menyenggol pot itu. Di bawahnya, tersembunyi dari pandangan dunia yang tidak peduli, tergeletak sesuatu yang aneh. Benda itu tampak seperti gumpalan bulu kucing yang telah melalui proses pemadatan misterius, mungkin melibatkan tekanan geologis skala kecil atau sekadar diabaikan terlalu lama di bawah pot. Bentuknya tidak beraturan, menyerupai... yah, tidak menyerupai apa pun yang dikenal Barnaby, kecuali mungkin awan kecil yang sangat kecewa dengan arah angin.
+
+Normalnya, Barnaby akan membuang benda itu ke tempat sampah terdekat dengan efisiensi seorang akuntan yang membuang kuitansi tidak relevan. Namun, malam sebelumnya, karena kebosanan akut, ia secara impulsif mengklik artikel berjudul "10 Benda Sehari-hari yang Mungkin Adalah Portal Menuju Kekayaan Tak Terhingga (Nomor 7 Akan Mengejutkan Anda!)". Meskipun artikel itu lebih banyak membahas kristal dan susunan feng shui yang rumit, gagasan tentang benda biasa yang memiliki kekuatan luar biasa tertanam di benaknya seperti lagu pop yang buruk. Sambil mengangkat gumpalan bulu itu dengan hati-hati menggunakan ujung penanya, Barnaby memutuskan, dengan logika yang hanya bisa dipahami oleh orang yang terlalu lama menatap angka, bahwa ini pastilah jimat keberuntungannya. Dia memasukkannya ke dalam saku rompinya, di sebelah kalkulator cadangan dan sebungkus permen mint rasa lumut (edisi terbatas yang gagal total).
+
+## Percakapan Lintas Spesies yang Agak Satu Arah
+
+Keajaiban, atau setidaknya sesuatu yang mendekati keajaiban dalam standar hidup Barnaby yang rendah, mulai terjadi. Saat makan siang di taman kota, mencoba menikmati sandwich selai kacang yang rasanya seperti penyesalan, ia mendengar suara-suara. Bukan suara lalu lintas atau obrolan pejalan kaki yang biasa, tetapi sesuatu yang lain.
+
+"Remah ini? Lagi? Apakah manusia ini tidak punya imajinasi kuliner sama sekali?" gerutu sebuah suara serak di dekat kakinya. Barnaby menunduk dan melihat seekor merpati gemuk menatap remah roti yang baru saja ia jatuhkan dengan ekspresi jijik yang biasanya hanya ditujukan untuk politisi.
+
+Di perjalanan pulang, saat menunggu bus yang selalu terlambat seolah-olah memiliki dendam pribadi padanya, suara lain terdengar. "Pipa ini... astaga, benar-benar bencana. Aku bersumpah, terakhir kali dibersihkan zaman dinosaurus." Kali ini sumbernya adalah seekor kecoa yang sedang merayap keluar dari selokan dengan gaya seorang inspektur bangunan yang sangat pesimis.
+
+Barnaby, bukannya ngeri atau mempertanyakan kewarasannya, malah merasa tercerahkan. Jimat itu bekerja! Dia bisa memahami bahasa hewan! Tentu saja, percakapan mereka tidak sedalam yang ia bayangkan – lebih banyak keluhan tentang makanan dan infrastruktur daripada diskusi tentang makna hidup atau apresiasi seni. Tapi ini adalah kemajuan! Untuk pertama kalinya dalam hidupnya, Barnaby merasa terhubung dengan makhluk hidup lain, meskipun makhluk itu memiliki enam kaki atau sayap dan cenderung makan sampah.
+
+Dia mulai mencoba membalas. "Maaf soal remahnya," katanya pada merpati lain keesokan harinya. Merpati itu hanya memiringkan kepalanya, tampak bingung, lalu terbang menjauh, mungkin untuk mencari sumber makanan yang lebih beradab. Dia mencoba memperingatkan seekor lalat tentang bahaya kaca jendela. "Jangan ke sana! Itu jebakan!" serunya. Lalat itu, tentu saja, menabrak jendela dengan bunyi 'tuk' yang menyedihkan. Komunikasinya jelas masih satu arah, tapi Barnaby yakin ini hanya masalah latihan. Hewan-hewan ini mungkin hanya sedikit pemalu atau terlalu sibuk dengan urusan mereka sendiri.
+
+## Jimat, Keberuntungan, dan Seekor Kucing Pemikir
+
+Bersamaan dengan kemampuan barunya yang agak meragukan ini, serangkaian keberuntungan kecil mulai menghampiri Barnaby. Dia menemukan koin dua puluh lima sen di trotoar (cukup untuk membeli permen karet setengah batang), bosnya secara misterius lupa memberinya setumpuk laporan mendesak sebelum pulang, dan mesin kopi di kantor yang biasanya hanya mengeluarkan air panas berwarna coklat samar tiba-tiba menghasilkan sesuatu yang nyaris bisa disebut kopi.
+
+Barnaby, dengan keyakinan penuh, mengatribusikan semua ini pada jimat bulu di sakunya. Benda itu bukan hanya kamus hewan, tapi juga magnet keberuntungan! Logika ini, tentu saja, mengabaikan fakta bahwa menemukan koin adalah kejadian umum, bosnya terkenal pelupa, dan mesin kopi itu mungkin baru saja diperbaiki oleh petugas kebersihan yang bosan. Tapi bagi Barnaby, semuanya saling terkait dalam sebuah permadani kosmik keberuntungan yang ditenun oleh gumpalan bulu misterius.
+
+Puncak keyakinannya datang dalam bentuk Gembul, kucing oranye gembul milik tetangganya, Mrs. Higgins. Gembul adalah makhluk filosofis yang menghabiskan sebagian besar waktunya tidur di bawah sinar matahari atau menatap dinding dengan intensitas seorang ahli strategi militer. Suatu sore, saat Barnaby sedang mencoba memahami gerutuan seekor cacing tanah (yang terdengar seperti keluhan tentang kurangnya kelembaban tanah), Gembul mendekat, duduk di pangkuannya, dan mulai mendengkur dengan keras.
+
+"Grrr... purrr... zzzt... pasar naik... teknologi... grrr... beli rendah..."
+
+Atau setidaknya, itulah yang Barnaby *dengar*. Dengkuran Gembul, yang biasanya hanya suara getaran monoton, kini terdengar seperti sandi morse pasar saham di telinganya. Ditambah dengan kedipan mata Gembul yang lambat, yang Barnaby tafsirkan sebagai konfirmasi penuh keyakinan, dia merasa mendapatkan pencerahan finansial. Gembul, si kucing bijak, sedang memberinya tips saham!
+
+Dengan semangat seorang penjudi yang baru saja melihat pertanda di dasar cangkir tehnya, Barnaby menguras tabungan hidupnya – sejumlah uang yang tidak terlalu mengesankan tetapi cukup untuk membeli mobil bekas yang sangat meragukan – dan menginvestasikannya pada saham perusahaan teknologi obskur bernama "Inovasi Kuantum Semu Inc." berdasarkan 'analisis mendalam' dari dengkuran seekor kucing.
+
+## Realitas Menggigit, Tapi Tidak Terlalu Keras
+
+Tentu saja, pasar saham tidak beroperasi berdasarkan dengkuran kucing, tidak peduli seberapa filosofis kucing itu terlihat. Saham "Inovasi Kuantum Semu Inc." anjlok seperti batu bata yang dijatuhkan dari gedung pencakar langit, membawa serta tabungan Barnaby yang malang. Keberuntungan jimat itu tampaknya telah menguap lebih cepat daripada embun pagi di gurun Sahara.
+
+Dalam keputusasaannya, Barnaby akhirnya benar-benar *memeriksa* jimat bulu itu. Dengan bantuan kaca pembesar yang biasa ia gunakan untuk memeriksa cetakan kecil pada kontrak asuransi, ia melihat sesuatu yang terlewatkan sebelumnya: beberapa helai bulu oranye yang identik dengan bulu Gembul. Dan bau samar... makanan kucing rasa tuna.
+
+Kebenaran, ketika akhirnya datang, tidak spektakuler atau mistis, hanya sedikit menjijikkan. Jimat itu tidak lebih dari gumpalan bulu yang tidak sengaja tertelan Gembul dan kemudian dimuntahkan di bawah pot kaktus Sigmund. 'Suara hewan' yang didengar Barnaby? Kemungkinan besar adalah kombinasi dari suara perutnya sendiri yang keroncongan, suara lingkungan yang disalahartikan oleh otaknya yang kesepian, dan mungkin dengkuran Gembul yang memang agak aneh karena gangguan pencernaan akibat menelan bulu. 'Keberuntungan' sebelumnya? Murni kebetulan acak yang disaring melalui lensa harapan palsu.
+
+Namun, cerita ini tidak berakhir dengan Barnaby yang bangkrut dan kembali ke kehidupan monotonnya. Saat panik karena investasinya gagal, Barnaby secara tidak sengaja merekam dengkuran Gembul yang 'memberi nasihat' itu di ponselnya. Iseng-iseng, karena sudah tidak ada lagi yang bisa hilang, dia mengunggahnya ke forum online tentang 'Suara-Suara Aneh yang Menenangkan'.
+
+Dalam semalam, rekaman itu viral. Ternyata, frekuensi aneh dengkuran Gembul yang sedang sakit perut memiliki efek menenangkan yang luar biasa pada bayi manusia yang sedang rewel. Email membanjiri kotak masuk Barnaby dari orang tua yang putus asa di seluruh dunia, memohon lebih banyak rekaman 'Dengkuran Ajaib'.
+
+Barnaby Buttercup, sang akuntan yang gagal menjadi pialang saham hewan, secara tidak sengaja menjadi sensasi internet sebagai 'Pembisik Bayi Profesional Melalui Rekaman Kucing Sakit Perut'. Dia masih belum sepenuhnya yakin bagaimana semua itu terjadi, dan kadang-kadang masih mencoba bertanya pada Sigmund si kaktus tentang arah pasar properti. Tapi setidaknya, hidupnya tidak lagi semonoton grafik denyut jantung pasien koma. Mungkin sedikit lebih absurd, tapi jelas tidak monoton. Gembul? Setelah berhasil memuntahkan masalahnya, ia kembali menjadi kucing biasa yang tidak peduli pada apa pun kecuali jadwal makan siangnya. Jimat bulu itu hilang, mungkin tersapu angin atau dimakan merpati yang kurang pilih-pilih.
+
+---
+**Illustration:** "A slightly bewildered accountant, Barnaby Buttercup, wearing a slightly stained waistcoat, earnestly holding a toy stethoscope to the belly of a very fluffy, very unimpressed orange cat (Gembul) who is fast asleep on a pile of financial newspapers under a perpetually gloomy-looking potted cactus. The scene is slightly chaotic, with random coins scattered nearby and a single, sad-looking sock hanging off the corner of the desk."

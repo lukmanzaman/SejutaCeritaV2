@@ -1,0 +1,75 @@
+# Kisah Gumpalan Merah Muda di Zaman Batu Ceper
+
+Di sebuah tikungan jalan berlubang yang bahkan dilupakan oleh Google Maps dan aplikasi ojek online paling nekat sekalipun, tersembunyi dusun kecil bernama Kampung Batu Ceper. Penduduknya, keturunan langsung dari garis silsilah yang lebih sering menghiasi buku teks paleoantropologi daripada buku telepon, adalah kaum Neanderthal yang beradaptasi—atau lebih tepatnya, *gagal* beradaptasi dengan cara yang spektakuler—dengan dunia modern. Kehidupan mereka adalah perpaduan unik antara berburu cicak raksasa (yang entah bagaimana hanya ada di sekitar Batu Ceper) dan kebingungan kolektif saat mencoba mengoperasikan remote TV universal yang baterainya sudah habis sejak zaman Pliosen. Namun, ketenangan relatif mereka terusik oleh kedatangan sebuah artefak modern yang jauh lebih membingungkan daripada pajak bumi dan bangunan: permen karet.
+
+## Babak Pertama: Penemuan yang Melekit
+
+Semua bermula ketika Oogah Perkasa, tokoh yang dianggap paling bijak karena mampu mengikat tali sepatu tanpa tersandung (meskipun ia lebih sering memakai sandal jepit), kembali dari "perburuan"—yang dalam terminologi Batu Ceper berarti berjalan kaki ke warung terdekat milik Bu Ida, sekitar lima kilometer melewati hutan karet sintetis dan sawah yang ditanami singkong ungu berpendar. Biasanya, Oogah hanya membeli sebungkus kerupuk kulit badak imitasi dan sebotol limun cap Dinosaurus Ngantuk. Tapi hari itu, Bu Ida, dengan senyum penuh teka-teki (atau mungkin hanya sakit gigi), menyelipkan bonus: sebungkus kecil berisi lima lempengan berwarna merah muda menyala, beraroma buah yang susunan kimianya mungkin bisa membuat pusing ahli parfum paling ulung sekalipun.
+
+"Ini, Mas Oogah," kata Bu Ida, nadanya datar seperti permukaan meja biliar yang baru disetrika. "Lagi promo. Namanya permen karet. Dikunyah, jangan ditelan. Bisa bikin balon."
+
+Oogah menerima bungkusan itu dengan tatapan curiga. 'Permen'? Kata itu terdengar familiar, biasanya merujuk pada bongkahan gula batu keras yang bisa dipakai untuk menimpuk tupai. Tapi 'karet'? Satu-satunya karet yang ia kenal adalah ban bekas truk yang kadang menggelinding masuk ke desa dan dianggap sebagai pertanda kosmik (biasanya pertanda ban serep Pak Lurah sebelah hilang lagi). 'Bikin balon'? Balon satu-satunya yang ia tahu adalah perutnya setelah kebanyakan makan ubi rebus fermentasi.
+
+Kembali ke kampung, Oogah mempresentasikan temuannya di depan sidang adat darurat yang diadakan di bawah pohon Beringin Purba yang akarnya mencengkeram batu nisan leluhur tak dikenal (yang belakangan diketahui adalah patok batas tanah era kolonial). Bungkusan dibuka dengan hati-hati menggunakan ujung tombak yang baru diasah. Lima lempengan merah muda itu diletakkan di atas sehelai daun talas raksasa.
+
+Gruk Cerdas, sang filsuf kampung yang terkenal karena kemampuannya menatap dinding gua selama tiga hari sambil merenungkan makna bayangan capung, mendekat. Ia mengendus lempengan itu. "Aromanya... kompleks," gumamnya. "Seperti perpaduan antara bunga matahari transgenik dan kaus kaki basah yang dijemur di bawah sinar bulan purnama."
+
+Blerg Trendi, pemuda Neanderthal yang selalu berusaha tampil *up-to-date* dengan cara menempelkan stiker hologram bekas bungkus deterjen di jidatnya, langsung menyambar satu lempengan. "Ini pasti makanan para dewa dari kota!" serunya, mencoba membuka bungkus aluminium foil dengan giginya, sebuah proses yang berakhir dengan foil menempel di langit-langit mulutnya dan Blerg mengeluarkan suara seperti kucing tersedak kelereng.
+
+Setelah beberapa saat berjibaku (dan hampir menelan foilnya), Blerg berhasil memasukkan lempengan merah muda itu ke mulutnya. Ia mulai mengunyah. Ekspresinya berubah dari antusiasme menjadi kebingungan, lalu perlahan-lahan menjadi ekstasi murni. "Rasanya... seperti mimpi!" serunya dengan mulut penuh. "Manis, kenyal, dan... semakin dikunyah, semakin banyak!"
+
+Penduduk kampung yang lain menatap dengan kagum bercampur iri. Oogah, sebagai pemimpin de facto, merasa perlu mencoba juga. Dengan hati-hati, ia memasukkan satu lempengan ke mulutnya. Sensasi awal manisnya stroberi sintetis meledak, diikuti tekstur kenyal yang aneh. Ia mengunyah perlahan, merasakan bagaimana substansi itu berubah bentuk namun tidak hancur. Ini berbeda dari daging cicak raksasa yang alot atau akar tanaman yang berserat. Ini... *berbeda*.
+
+"Ini... aneh," kata Oogah, nadanya serius. "Tapi aneh yang menyenangkan. Seperti menemukan batu yang pas untuk menggaruk punggung, tapi di dalam mulut."
+
+Gruk Cerdas, setelah berhasil membuka bungkusnya dengan bantuan cungkil gigi prasejarah, juga mulai mengunyah. Wajahnya langsung mengernyit dalam konsentrasi mendalam. "Teksturnya... menimbulkan pertanyaan fundamental," katanya sambil terus mengunyah. "Bagaimana sesuatu bisa ada dan tiada secara bersamaan? Ia berubah bentuk, kehilangan rasa manisnya, namun esensinya sebagai 'sesuatu yang dikunyah' tetap ada. Ini adalah metafora untuk siklus kehidupan itu sendiri!"
+
+Perdebatan filosofis tentang sifat permen karet pun dimulai, sementara Blerg Trendi sudah mencoba instruksi Bu Ida yang paling membingungkan: 'bikin balon'. Setelah beberapa kali percobaan yang menghasilkan ludah berhamburan dan suara decakan aneh, Blerg secara tidak sengaja berhasil meniup gelembung kecil berwarna merah muda dari mulutnya. Gelembung itu mengembang sedikit, lalu meletus dengan suara 'plop' yang lembut, meninggalkan residu lengket di sekitar bibirnya.
+
+Seluruh kampung terdiam. Hening. Lalu, sorak-sorai pecah. Mereka baru saja menyaksikan keajaiban. Sebuah 'balon' telah lahir dari mulut Blerg! Ini jelas lebih hebat daripada ban bekas Pak Lurah.
+
+## Babak Kedua: Kegilaan Rasa Stroberi Sintetis
+
+Dalam beberapa hari, Kampung Batu Ceper dilanda demam permen karet. Bu Ida, yang kebingungan dengan peningkatan drastis permintaan "barang merah muda kenyal yang bisa bikin balon itu, Mbak," mulai memesan permen karet dalam jumlah kartonan. Merk "Permen Kenyal Rasa Stroberi Cap Badak Terbang" menjadi komoditas paling dicari, mengalahkan popularitas batu akik bercorak tapak kaki Trilobita.
+
+Penggunaan permen karet berkembang pesat melampaui sekadar dikunyah.
+Oogah Perkasa mencoba menggunakan permen karet bekas yang sudah hilang manisnya sebagai perekat darurat untuk memperbaiki gagang kapak batunya. Hasilnya? Kapak itu memang menempel sesaat, tapi saat diayunkan untuk membelah kelapa, kepala kapak justru melayang dan menancap di atap ijuk balai desa, sementara permen karetnya menempel erat di tangan Oogah, menciptakan situasi lengket yang membutuhkan intervensi kolektif dan seember minyak kelapa murni.
+
+Gruk Cerdas menghabiskan waktunya bermeditasi sambil mengunyah, mencoba memahami "jiwa" permen karet. Ia mulai mengembangkan teori bahwa setiap gelembung yang berhasil ditiup adalah manifestasi dari pikiran bawah sadar kolektif kampung. Gelembung besar berarti keharmonisan, gelembung kecil menandakan gosip, dan gelembung yang langsung pecah adalah pertanda ada yang lupa mematikan kompor di rumah (meskipun rumah mereka belum tentu punya kompor). Ia bahkan mulai mencatat ukuran dan durasi setiap gelembung dalam sebuah jurnal kulit kayu, menciptakan sistem ramalan berbasis permen karet yang rumit dan sama sekali tidak akurat.
+
+Blerg Trendi, sang pelopor balon, membawa penggunaan permen karet ke level berikutnya. Ia tidak hanya mahir membuat gelembung-gelembung raksasa yang kadang menarik perhatian burung-burung eksotis (yang kemudian terjebak dalam letusannya yang lengket), tetapi ia juga mulai menggunakan permen karet bekas sebagai produk penata rambut. Dengan mengoleskan gum yang sudah dikunyah ke rambutnya yang tebal dan kaku, ia berhasil menciptakan gaya rambut "landak terkejut" yang membuatnya tampak lebih modern, setidaknya menurut standarnya sendiri. Efek sampingnya adalah rambutnya menjadi magnet debu, serangga kecil, dan sesekali, daun kering yang tertiup angin.
+
+Persaingan pun muncul. Kontes meniup balon permen karet diadakan setiap sore di alun-alun desa (sebidang tanah lapang berumput liar di depan gua terbesar). Kriteria penilaiannya absurd: ukuran gelembung, durasi sebelum meletus, warna (meskipun semua permen karetnya sama-sama merah muda), dan "gaya artistik saat meletus" (yang biasanya berarti seberapa spektakuler permen karet itu menempel di wajah si peniup). Rekor dipegang oleh seorang Neanderthal wanita bernama Ugga Lincah, yang berhasil meniup gelembung sebesar buah nangka mini sebelum akhirnya meletus dan menutupi seluruh wajahnya seperti topeng horor berwarna pink.
+
+Namun, tidak semua berjalan mulus. Masalah baru muncul: sampah permen karet. Karena instruksi Bu Ida hanya "dikunyah, jangan ditelan," tidak ada yang tahu apa yang harus dilakukan dengan permen karet setelah kehilangan rasanya. Solusi awal adalah meludahkannya begitu saja. Akibatnya, jalanan setapak di Batu Ceper menjadi ranjau darat lengket. Sandal jepit sering kali menempel permanen di tanah, ayam peliharaan berjalan dengan gaya aneh karena kakinya terbalut permen karet, dan beberapa batu kerikil mulai terlihat memiliki lapisan glasir merah muda yang berkilauan di bawah sinar matahari.
+
+Oogah Perkasa, setelah sepatunya sendiri menjadi korban kelengketan massal, mengadakan musyawarah lagi. "Saudara-saudara," katanya dengan nada prihatin, sambil mencoba melepaskan seekor kumbang badak yang malang dari sol sepatunya yang lengket. "Gumpalan merah muda ini membawa kebahagiaan, tapi juga kelengketan yang tidak terduga. Kita butuh solusi!"
+
+Gruk Cerdas mengusulkan agar permen karet bekas dikumpulkan dan dibangun menjadi monumen untuk menghormati "Entitas Kenyal Agung." Blerg Trendi menyarankan agar permen karet bekas digunakan sebagai bahan bangunan alternatif untuk menambal lubang di dinding gua. Usulan yang paling masuk akal (dalam konteks Batu Ceper) datang dari seorang Neanderthal tua pendiam bernama Krek Pelan: "Bagaimana kalau kita tempelkan saja di bawah kursi?"
+
+Meskipun Batu Ceper tidak memiliki kursi dalam pengertian modern, ide itu diadopsi dengan modifikasi: permen karet bekas mulai ditempelkan di bagian bawah batu-batu datar tempat mereka biasa duduk, atau di batang pohon terdekat. Dalam waktu singkat, bagian bawah lanskap Batu Ceper mulai menyerupai bagian bawah meja di bioskop murah.
+
+## Babak Ketiga: Krisis Balon dan Pencerahan Lengket
+
+Popularitas permen karet mencapai puncaknya saat Pesta Panen Cicak Raksasa tahunan tiba. Acara utamanya, selain lomba menangkap cicak dengan tangan kosong dan kontes melukis dinding gua menggunakan jus buah bit, adalah "Parade Balon Permen Karet Terbesar." Seluruh penduduk, dari anak-anak Neanderthal yang giginya baru tumbuh hingga tetua yang giginya sudah tanggal semua (dan menggunakan permen karet sebagai pengganti lem gigi palsu darurat), berbaris sambil meniup balon sebesar mungkin.
+
+Namun, di tengah kemeriahan parade, bencana terjadi. Blerg Trendi, dalam usahanya memecahkan rekor Ugga Lincah, meniup balon dengan sekuat tenaga. Gelembung merah muda itu mengembang, terus mengembang, menjadi lebih besar dari kepala Blerg sendiri, lalu lebih besar dari seekor kambing gunung ukuran sedang. Penonton menahan napas. Gruk Cerdas mencatat dengan panik di jurnal kulit kayunya. Oogah Perkasa menggenggam tombaknya erat-erat, siap menghadapi kemungkinan terburuk (apapun itu).
+
+Dan kemudian, dengan suara ledakan yang lebih mirip ban truk pecah daripada letusan permen karet biasa, balon raksasa itu meletus. Tapi kali ini, permen karetnya tidak hanya menempel di wajah Blerg. Ledakan itu begitu kuat sehingga serpihan-serpihan lengket berwarna merah muda menyebar ke segala arah, mengenai penonton terdekat, menempel di dinding gua, bahkan melapisi sebagian Patung Leluhur (yang sebenarnya tiang listrik tua peninggalan proyek desa yang gagal).
+
+Kekacauan terjadi. Orang-orang saling menempel. Ayam-ayam berlarian panik dengan bulu berwarna pink. Patung Leluhur kini terlihat seperti baru saja diserang oleh pasukan flamingo bersenjata lem. Blerg Trendi sendiri tidak terlihat, tertutup sepenuhnya oleh lapisan permen karet yang mengeras dengan cepat di bawah terik matahari.
+
+Butuh waktu berjam-jam untuk membersihkan kekacauan itu. Proses penyelamatan Blerg melibatkan penggunaan pahat batu, minyak kelapa dalam jumlah industri, dan kesabaran tingkat dewa. Ketika Blerg akhirnya berhasil diekstraksi, ia tampak sedikit trauma dan jauh lebih lengket dari sebelumnya. Rambut gaya "landak terkejut"-nya kini menjadi helm permanen berwarna merah muda.
+
+Insiden "Letusan Besar Stroberi" ini menjadi titik balik bagi Kampung Batu Ceper. Oogah Perkasa, dengan wajah serius (dan sedikit permen karet menempel di alisnya), mengumumkan dekrit baru. "Permen karet ini," katanya sambil menunjuk sisa-sisa kekacauan, "Adalah berkah sekaligus kutukan lengket. Kita harus menggunakannya dengan bijak!"
+
+Gruk Cerdas menambahkan, "Memang benar. Seperti dualitas alam semesta, permen karet memiliki sisi terang (rasa manis dan balon) dan sisi gelap (kelengketan dan insiden Blerg). Kita harus mencapai keseimbangan."
+
+Sejak saat itu, penggunaan permen karet diatur lebih ketat. Kontes meniup balon dibatasi ukurannya (maksimal sebesar buah kelapa). Tempat khusus untuk membuang permen karet bekas disediakan (sebuah lubang besar di belakang kampung yang diberi nama "Lembah Kenyal Abadi"). Penggunaan permen karet sebagai bahan bangunan atau produk penata rambut sangat tidak dianjurkan, meskipun Blerg masih sesekali terlihat mencoba gaya baru dengan sisa-sisa gum di rambutnya.
+
+Namun, permen karet tidak pernah benar-benar ditinggalkan. Ia telah menjadi bagian dari budaya Batu Ceper, sebuah simbol absurd dari pertemuan antara masa lalu yang sangat lampau dan masa kini yang membingungkan. Mereka mungkin tidak sepenuhnya memahami dunia modern, tapi mereka telah menemukan cara unik untuk berinteraksi dengannya, satu kunyahan lengket pada satu waktu.
+
+Bu Ida di warungnya tetap tidak menyadari dampak kultural masif dari promo permen karetnya. Baginya, orang-orang aneh dari Batu Ceper itu hanyalah pelanggan setia yang punya selera unik terhadap permen rasa stroberi sintetis. Ia bahkan mulai menyimpan stok rasa baru: "Permen Karet Rasa Durian Cap Kucing Terbang," yang potensinya untuk menciptakan kekacauan absurd baru di Batu Ceper sungguh tak terbatas. Tapi itu, tentu saja, adalah cerita untuk hari lain.
+
+---
+**Illustration:** "An Indonesian village scene with oddly shaped huts made of stone and thatch. In the center, several Neanderthal-looking figures with confused but amazed expressions are gathered around one Neanderthal (Blerg Trendi) who has just blown a small, bright pink bubble gum bubble that popped, leaving sticky pink residue around his mouth. Another Neanderthal (Oogah Perkasa) suspiciously holds an unwrapped piece of pink bubble gum like a strange artifact. A third Neanderthal (Gruk Cerdas) is intensely staring at a piece of gum on a leaf, looking philosophical. In the background, chickens with small pieces of pink gum stuck to their feet wander around. The overall style is absurdist and colorful."

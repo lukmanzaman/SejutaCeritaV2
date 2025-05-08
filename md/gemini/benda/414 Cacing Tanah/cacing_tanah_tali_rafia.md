@@ -1,0 +1,52 @@
+# Gulungan Benang Kusut Bumi
+
+### Memo yang Mengguncang Meja
+
+Barnaby Puddlewick menatap memo di mejanya dengan ekspresi yang biasanya hanya diperuntukkan bagi pajak tak terduga atau penemuan teh basi di dasar cangkir favoritnya. Memo itu, dicetak di atas kertas berwarna kuning pucat yang menyiratkan urgensi tingkat menengah-ke-bawah, penuh dengan akronim yang mengintimidasi dan jargon birokrasi yang begitu padat sehingga hampir memiliki medan gravitasinya sendiri. Intinya, sejauh yang bisa Barnaby pahami setelah membaca ketiga kalinya sambil memijat pelipisnya, adalah adanya potensi pelanggaran serius terhadap "Persetujuan Rafia-Cacing" (PRC) edisi revisi 4.2b. Secara spesifik, menyangkut penggunaan ilegal Tali Rafia Tipe-7B Biru Azure di dalam Zona Observasi Cacing Tanah Tak Sah (ZOCTTS).
+
+Barnaby bekerja di Departemen Koordinasi Fauna Subterania Minor dan Regulasi Material Pengikat Fleksibel (DKFSMRMPF), sebuah lembaga yang keberadaannya sering dipertanyakan, bahkan oleh para pegawainya sendiri saat jam makan siang. Tugasnya sebagian besar melibatkan pengarsipan laporan tentang pola migrasi siput kebun dan memastikan formulir permintaan staples diisi rangkap tiga. Pelanggaran PRC, apalagi yang melibatkan rafia berwarna spesifik dan zona cacing ilegal, terasa seperti peningkatan tanggung jawab yang tidak diinginkan dan berpotensi membuat pusing. Ia menghela napas, aroma samar debu arsip dan keputusasaan memenuhi udara kantornya yang remang-remang.
+
+### Investigasi di Zona Cacing Tak Sah (dan Sedikit Lembap)
+
+ZOCTTS yang dimaksud ternyata adalah sepetak tanah berlumpur di belakang pusat kebun yang sudah lama ditinggalkan, terjepit di antara tumpukan pot pecah dan pagar kawat berkarat. Tempat itu berbau tanah basah, jamur, dan ambisi yang terlupakan. Dengan sepatu pantofelnya yang jelas tidak dirancang untuk medan seperti ini, Barnaby melangkah hati-hati, mencoba menghindari genangan air yang tampak mencurigakan.
+
+Dan di sanalah mereka: potongan-potongan tali rafia Tipe-7B Biru Azure, persis seperti yang dijelaskan memo itu. Beberapa tergeletak begitu saja di permukaan lumpur, sementara yang lain tampak sengaja diikatkan pada ranting-ranting kecil yang mencuat dari tanah, seolah-olah menandai sesuatu. Tapi apa? Jalur balap cacing? Perbatasan antar koloni cacing yang sedang bersengketa? Barnaby mencatat temuan itu di buku catatannya dengan tulisan tangan yang gemetar, merasa semakin jauh dari secangkir teh hangat dan biskuit jahe yang menenangkannya. Ia juga melihat beberapa lekukan aneh di tanah dekat salah satu simpul rafia, terlalu rapi untuk sekadar jejak binatang biasa. Dan sesekali, ia seperti mendengar dengungan samar, sangat pelan, nyaris tak terdengar. Mungkin hanya imajinasinya, atau suara lemari es tua di pusat kebun itu.
+
+### Pertemuan Antara Rafia dan Kegilaan Ilmiah
+
+Satu-satunya nama yang muncul dalam arsip departemen terkait interaksi rafia dan cacing tanah adalah Profesor Quentin Quibble, seorang ahli biologi eksentrik yang penelitiannya berfokus pada "Lokomosi Lumbricus Terrestris sebagai Ekspresi Filosofis Pra-Verbal". Barnaby mengunjunginya di laboratoriumnya yang berantakan, yang lebih mirip sarang burung raksasa yang terbuat dari tabung reaksi dan tumpukan jurnal ilmiah yang belum disampul.
+
+"Rafia Biru Azure? Tipe-7B?" Profesor Quibble mendengus, menyesuaikan kacamata tebalnya yang bertengger di ujung hidung. "Omong kosong, anak muda! Semua orang tahu cacing tanah merespons paling baik terhadap spektrum warna Chartreuse Hijau, Tipe-9G! Itu warna kontemplasi cacing! Biru Azure terlalu... asertif. Mengganggu aliran pemikiran sub-permukaan mereka."
+
+Profesor itu kemudian meluncurkan penjelasan panjang lebar tentang bagaimana simpul dan panjang rafia Tipe-9G dapat digunakan untuk memetakan "dialog internal" koloni cacing, yang menurutnya sering berkisar pada kualitas kelembaban tanah dan puisi Vogonik (sebuah referensi yang membuat Barnaby mengerutkan kening, samar-samar teringat sesuatu dari buku fiksi ilmiah lama). Meskipun Profesor Quibble tampak sama sekali tidak terlibat dengan rafia biru, kegigihannya pada rafia hijau membuat Barnaby curiga. Mungkinkah ini pengalihan? Sebuah kedok untuk eksperimen rahasia yang melibatkan rafia biru dan, entah kenapa, pelanggaran PRC?
+
+### Amarah Sang Ratu Rafia
+
+Kecurigaan Barnaby terhadap Profesor Quibble segera teralihkan oleh kedatangan Agnes Periwinkle, Kepala Sindikat Standardisasi Rafia Global (SSRG), yang menyerbu kantor Barnaby seperti badai kecil yang terbuat dari kekesalan dan aroma samar plastik berkualitas tinggi. Agnes adalah wanita tangguh yang tampaknya hidup dan bernapas demi tali rafia; bahkan bros di kerah bajunya tampak terbuat dari gulungan rafia mini yang dipernis.
+
+"Tipe-7B Biru Azure!" desisnya, menunjuk memo di meja Barnaby seolah-olah itu adalah bukti kejahatan keji. "Rafia premium! Dibuat dengan standar ketahanan tarik tertinggi! Dan sekarang saya dengar benda itu digunakan secara serampangan di... di *zona cacing*? Ini penghinaan! Sebuah penodaan! Saya curiga ini adalah sabotase industri! Seseorang mencoba menjatuhkan harga rafia biru dengan membanjiri pasar—atau dalam hal ini, *lumpur*—dengan pasokan ilegal!"
+
+Agnes menuntut penyelidikan penuh, yakin bahwa ini adalah bagian dari konspirasi rumit yang melibatkan pesaing SSRG atau mungkin mata-mata industri yang menyamar sebagai pengamat cacing. Barnaby kini terjebak di antara seorang profesor gila yang berbicara tentang puisi cacing dan seorang ratu rafia yang paranoid tentang spionase plastik. Kepalanya mulai berdenyut. Teh dan biskuit terasa semakin jauh.
+
+### Nightingale yang Tak Pernah Berkicau (Tapi Mungkin Menggeliat)
+
+Di tengah kekacauan birokrasi dan teori konspirasi, satu detail kecil terus mengusik Barnaby: nomor *batch* spesifik Tipe-7B Biru Azure yang disebutkan dalam memo awal. Itu tampak tidak relevan di antara semua drama cacing dan rafia, detail kecil yang mudah diabaikan. Namun, didorong oleh keputusasaan dan keinginan untuk segera menyelesaikan masalah ini sebelum waktu minum teh, Barnaby memutuskan untuk memeriksanya.
+
+Dengan enggan, Agnes Periwinkle memberinya akses terbatas ke database inventaris SSRG. Setelah beberapa jam menavigasi antarmuka yang tampaknya dirancang oleh seseorang yang membenci pengguna akhir, Barnaby menemukan kecocokan. Nomor batch itu... aneh. Itu tidak cocok dengan pesanan Profesor Quibble (yang memang hanya memesan Tipe-9G Hijau Chartreuse dalam jumlah besar) atau catatan distribusi komersial mana pun yang bisa memicu kecurigaan spionase industri.
+
+Sebaliknya, nomor batch itu terhubung ke sebuah proyek pemerintah yang dibatalkan dan sangat rahasia bernama "Proyek Nightingale". Barnaby menggali lebih dalam, melewati lapisan-lapisan redaksi dan klasifikasi "Sangat Tidak Penting Tapi Rahasia". Proyek Nightingale, ternyata, adalah upaya ambisius (dan, mari kita jujur, benar-benar gila) untuk menciptakan jaringan komunikasi bawah tanah berteknologi rendah. Rencananya adalah menggunakan cacing tanah yang dilatih khusus untuk menarik tali rafia berwarna melalui tabung-tabung kecil yang terkubur, dengan warna dan urutan tarikan yang berbeda mewakili huruf atau kode. Tujuannya? Untuk memungkinkan transmisi pola rajutan penting secara nasional jika terjadi pemadaman internet total.
+
+Proyek itu dibatalkan setelah fase uji coba awal menunjukkan bahwa cacing tanah adalah komunikator yang sangat tidak dapat diandalkan, lebih tertarik pada kelembaban tanah daripada sintaks kode rajutan, dan bahwa seluruh konsep itu "secara spektakuler tidak praktis bahkan menurut standar pemerintah". Namun, satu pengiriman terakhir rafia Tipe-7B Biru Azure, yang entah bagaimana lolos dari pembatalan birokrasi, secara keliru dikirim ke koordinat ZOCTTS.
+
+Dengungan samar yang didengar Barnaby? Sisa daya dari drone pengiriman otonom yang baterainya hampir habis. Lekukan aneh di tanah? Jejak pendaratan drone tersebut. Dan rafia biru yang terpasang di mana-mana? Rupanya, populasi cacing tanah lokal, yang tidak tahu apa-apa tentang PRC atau Proyek Nightingale, hanya... menyukai warnanya. Mereka mulai menyeret potongan-potongan rafia itu ke dalam liang mereka, menggunakannya sebagai semacam dekorasi interior cacing, atau mungkin bentuk seni instalasi subterania spontan.
+
+### Sebuah Resolusi yang Licin
+
+Kenyataan itu menghantam Agnes Periwinkle seperti gulungan rafia seberat satu ton. Rafia Tipe-7B premiumnya yang berharga digunakan sebagai hiasan liang oleh invertebrata! Dia tampak di ambang kehancuran rafia-sentris. Profesor Quibble, di sisi lain, sangat gembira. "Luar biasa! Preferensi estetika pada *Lumbricus*! Ini membuka bidang penelitian baru! Apakah biru melambangkan langit yang tak terjangkau bagi mereka? Atau mungkin hanya cocok dengan warna lendir mereka?"
+
+Barnaby, merasa lelah namun lega, menulis laporan akhirnya. Ia merekomendasikan agar ZOCTTS didesain ulang menjadi "Zona Apresiasi Seni Invertebrata Spontan (ZASIS)" dan agar semua penyelidikan lebih lanjut mengenai pelanggaran PRC dihentikan karena "kurangnya niat jahat dari pihak cacing tanah". Kasus ditutup.
+
+Saat Barnaby akhirnya duduk dengan secangkir teh hangat (meskipun sedikit dingin) dan biskuit jahe yang agak basi, ia merenungkan absurditas itu semua. Seluruh kepanikan birokrasi, kecurigaan spionase, dan teori ilmiah gila, semuanya disebabkan oleh sekelompok cacing tanah yang kebetulan menyukai warna biru. Sebuah catatan kaki terakhir dalam laporan Proyek Nightingale yang dibatalkan menyebutkan bahwa analisis post-mortem terhadap pola rajutan yang dimaksudkan untuk ditransmisikan mengungkapkan cacat desain fundamental yang akan menghasilkan epidemi kaus kaki miring secara nasional jika proyek itu pernah berhasil. Mungkin, pikir Barnaby, cacing-cacing itu telah menyelamatkan bangsa dari bencana fesyen yang tak terkatakan.
+
+---
+**Illustration:** "A slightly overwhelmed man in ill-fitting office attire (Barnaby) standing ankle-deep in mud in a dreary patch of land behind a derelict building. Bright blue plastic strings (rafia) are inexplicably strung between wormholes in the mud like tiny, bizarre festival decorations. A stern-looking woman in a business suit adorned with rafia (Agnes) looks utterly horrified at the sight, while an eccentric, wild-haired professor with thick glasses (Quibble) peers intently at a wormhole with a magnifying glass, looking fascinated. A small, official-looking metal signpost nearby reads 'ZOCTTS - Unauthorized Entry Prohibited (Especially by Worms with Aesthetic Preferences)'."

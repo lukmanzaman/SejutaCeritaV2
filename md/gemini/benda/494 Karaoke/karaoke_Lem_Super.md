@@ -1,0 +1,84 @@
+# Elegi Satu Tangan dan Mikrofon Abadi
+
+Bambang Suaramerdu, seorang pria yang namanya ironisnya lebih sering diasosiasikan dengan volume daripada kualitas vokal, sedang menatap objek di tangannya dengan intensitas seorang filsuf yang merenungkan misteri alam semesta. Objek tersebut bukanlah artefak kuno atau rumus fisika kuantum, melainkan sebuah tube kecil berwarna perak menyilaukan bertuliskan "Lem Super Rekat Sejagad: Merekatkan Apapun, Kecuali Mungkin Hati yang Patah (Hasil Bervariasi)". Di sampingnya tergeletak mikrofon kesayangannya, sebuah relik berkilauan yang ia juluki "Si Emas Menggelegar", yang baru saja kehilangan penutup busa hitamnya untuk kesekian kali. Bambang yakin, nasibnya di Kompetisi Karaoke Tahunan Kota Gema Riang bergantung pada integritas struktural mikrofon ini. Dan ia baru saja mendapatkan ide paling cemerlang, atau mungkin paling nekat, dalam sejarah persiapan kompetisi tersebut.
+
+## Bab I: Ilham yang Melekat
+
+Kota Gema Riang adalah sebuah tempat di mana antusiasme terhadap karaoke melebihi kebutuhan dasar seperti trotoar yang rata atau jadwal angkutan umum yang bisa diandalkan. Di kota ini, Bambang Suaramerdu adalah seorang legenda lokal, meskipun status legendanya lebih banyak diperdebatkan daripada diakui secara aklamasi. Ia percaya sepenuh hati bahwa "Si Emas Menggelegar" memiliki semacam aura keberuntungan. Masalahnya, penutup busa mikrofon itu sering sekali lepas pada momen-momen krusial, seolah-olah ia memiliki kesadaran sendiri dan menderita demam panggung akut.
+
+Hari itu, setelah tukang reparasi keran misterius (yang datang dan pergi secepat kilat, meninggalkan aroma ozon dan tagihan yang ditulis dalam aksara tak dikenal) secara tidak sengaja meninggalkan Lem Super Rekat Sejagad di meja dapurnya, Bambang mendapatkan pencerahan. "Bagaimana jika," pikirnya, sambil memutar-mutar tube lem itu di jarinya, "aku dan Si Emas menjadi satu? Secara harfiah?"
+
+Logika absurd mulai terbentuk di benaknya. Jika tangannya menyatu permanen dengan mikrofon, maka ia akan mencapai tingkat simbiosis penyanyi-alat yang belum pernah terjadi sebelumnya. Tidak ada lagi penutup busa yang jatuh. Tidak ada lagi momen kikuk mencari pegangan yang pas. Hanya ada aliran murni energi vokal dari jiwa ke pengeras suara, tanpa hambatan fana. Itu adalah visi yang begitu agung, begitu revolusioner, hingga Bambang bahkan tidak sempat mempertimbangkan konsekuensi praktisnya.
+
+Dengan tekad membara seorang martir seni, Bambang mengoleskan Lem Super Rekat Sejagad dalam jumlah yang sangat murah hati ke telapak tangan kanannya dan ke badan Si Emas Menggelegar. Bukan hanya pada bagian penutup busanya, oh tidak, ia ingin ikatan yang total. Ia menempelkan mikrofon itu ke tangannya, menahannya dengan tekanan kuat selama tiga puluh detik sesuai instruksi (yang anehnya juga memuat peringatan samar tentang "kemungkinan fusi antar-dimensi pada aplikasi berlebihan").
+
+Hasilnya instan dan absolut. Mikrofon itu kini menjadi perpanjangan permanen dari lengan kanannya. Terpaku. Tak terpisahkan. Seutuhnya menyatu. Bambang mencoba menggoyangkannya sedikit. Tidak bergerak. Ia mencoba menariknya. Sia-sia. Lem Super Rekat Sejagad benar-benar memenuhi janjinya. Bambang tersenyum puas. "Sekarang," gumamnya pada bayangannya di jendela dapur yang sedikit berdebu, "Kompetisi Karaoke Kota Gema Riang akan menyaksikan kekuatan sejati." Ia belum menyadari bahwa kekuatan sejati itu mungkin akan lebih banyak berkaitan dengan kemampuan membuka sekaleng sarden daripada memenangkan trofi.
+
+## Bab II: Simbiosis yang Kikuk dan Keseharian yang Rumit
+
+Optimisme Bambang mulai terkikis sekitar lima belas menit kemudian, ketika ia mencoba menggaruk hidungnya yang gatal. Upaya itu berakhir dengan ujung mikrofon yang dingin menempel di pipinya. Makan siang menjadi sebuah petualangan. Menyendok nasi dengan tangan kiri ternyata lebih sulit dari yang ia bayangkan, sementara tangan kanannya yang kini ber-mikrofon terasa canggung dan selalu menghalangi. Ia mencoba makan mi instan dan hampir saja mencolok matanya sendiri dengan antena mini mikrofon nirkabel yang terintegrasi (sebuah fitur canggih yang ia banggakan, kini menjadi potensi bahaya).
+
+Aktivitas sehari-hari lainnya berubah menjadi komedi slapstick. Mengetik pesan di ponsel memerlukan manuver akrobatik jari-jari tangan kiri sambil menyeimbangkan mikrofon agar tidak membentur layar. Mandi adalah sebuah opera tersendiri, melibatkan kantong plastik besar, selotip kedap air (yang ironisnya tidak sekuat Lem Super Rekat Sejagad), dan doa agar Si Emas Menggelegar tidak mengalami korsleting eksistensial karena kelembaban. Tidur pun menjadi tantangan. Ia harus menemukan posisi yang tidak membuat mikrofon menekan wajahnya atau menusuk kasur. Ia akhirnya tidur miring ke kiri, dengan tangan kanan terentang canggung di atas bantal tambahan, seolah sedang mempersembahkan mikrofon itu kepada dewa mimpi.
+
+Namun, di tengah segala kerepotan ini, keyakinan Bambang pada keputusannya tidak goyah. Malah, semakin menguat. Setiap kali ia berlatih vokal (yang kini bisa dilakukannya kapan saja, di mana saja, karena mikrofon selalu siap sedia), ia merasa ada sesuatu yang berbeda. Suaranya terdengar... lebih bergema? Atau mungkin itu hanya efek akustik dari mikrofon yang kini begitu dekat dengan sumber suaranya secara permanen? Terkadang, saat ia mencapai nada tinggi, ia bersumpah mendengar dengungan elektronik samar, seperti suara modem dial-up dari masa lalu yang mencoba menyanyikan lagu cinta.
+
+"Ini dia!" serunya pada suatu sore saat berlatih lagu andalannya, "Balada Panci Bocor" (sebuah lagu melankolis tentang kesedihan peralatan dapur). "Ada resonansi baru! Ini pasti efek fusi tangan-mikrofon!" Tetangganya, Pak Broto, seorang pensiunan guru fisika yang kini beternak jangkrik aduan, hanya bisa menggelengkan kepala dari balik jendela dapurnya. "Resonansi baru, atau sekadar umpan balik akustik karena mikrofonnya terlalu dekat mulutmu, Bambang?" gumam Pak Broto pada jangkrik kesayangannya, Si Kaki Emas.
+
+Bambang juga mulai memperhatikan efek samping lain. Entah kenapa, burung-burung merpati di sekitar kompleks perumahannya tampak sangat tertarik pada tangan mikrofonnya. Mereka sering hinggap di dekatnya, mematuk-matuk pelan bagian logam mikrofon seolah-olah itu adalah dispenser biji-bijian berteknologi tinggi. Selain itu, radio AM di rumahnya seringkali menangkap siaran aneh berbahasa antah berantah setiap kali ia menggerakkan tangan kanannya terlalu cepat. Bambang menganggap ini semua sebagai tanda-tanda bahwa ia berada di jalur yang benar menuju kejayaan karaoke.
+
+## Bab III: Rivalitas Melodi dan Upaya Pemisahan yang Sia-sia
+
+Kompetisi Karaoke Tahunan Kota Gema Riang semakin dekat, dan kabar tentang "Bambang Tangan Mic" mulai menyebar seperti gosip terbaru di grup WhatsApp ibu-ibu kompleks. Tentu saja, ini menarik perhatian rival abadinya, Renata "Ratu Melodi" Irama. Renata adalah antitesis Bambang. Ia memiliki teknik vokal yang sempurna, kontrol nada yang presisi, dan penampilan panggung yang selalu terkonsep matang (meskipun seringkali terasa dingin dan terlalu diperhitungkan).
+
+"Jadi, Bambang," ujar Renata suatu hari ketika mereka kebetulan bertemu di toko kelontong Pak Udin (Bambang sedang kesulitan memilih antara dua merek kecap manis dengan satu tangan), "Aku dengar kau sekarang punya aksesori permanen baru? Sedang mencoba gaya *cyberpunk* atau memang lemnya terlalu kuat?" Suaranya penuh sarkasme halus yang bisa memotong kaca.
+
+Bambang, sambil berusaha menyeimbangkan sebotol kecap di lekukan sikunya, menjawab dengan bangga, "Ini bukan aksesori, Renata. Ini adalah evolusi. Simbiosis antara seniman dan alatnya. Kau tidak akan mengerti."
+
+"Oh, aku mengerti," balas Renata, matanya meneliti tangan mikrofon Bambang dengan tatapan campuran geli dan jijik. "Aku mengerti bahwa kau mungkin akan kesulitan bertepuk tangan untuk penampilanku nanti." Ia lalu berbalik dengan anggun, keranjang belanjanya yang berisi bahan-bahan organik dan air mineral impor berdesir pelan.
+
+Pertemuan itu, alih-alih menyurutkan semangat Bambang, justru memicunya. Namun, di malam-malam yang sepi, ketika rasa gatal di telapak tangan kanannya tak tertahankan atau ketika ia merindukan sensasi sederhana memegang garpu dengan benar, keraguan mulai merayap. Mungkin, hanya mungkin, ide ini tidak sepenuhnya brilian.
+
+Ia pun memulai serangkaian upaya pemisahan rahasia. Pertama, ia mencoba merendam tangannya dalam mentega cair semalaman, berharap sifat licinnya bisa melonggarkan ikatan lem. Hasilnya hanya tangan yang berminyak dan berbau seperti roti bakar gosong, sementara mikrofon tetap menempel erat. Kemudian, ia berkonsultasi dengan Mbah Jum, seorang sesepuh lokal yang konon bisa menyembuhkan segala penyakit, dari masuk angin hingga kesurupan jin penunggu pohon mangga. Mbah Jum menatap tangan mikrofon Bambang selama lima menit penuh, lalu menyarankannya untuk memperbanyak makan sayur kangkung dan mengurangi pikiran negatif. Saran yang bijak, tapi tidak banyak membantu masalah lem.
+
+Upaya terakhirnya melibatkan pencarian di forum daring obskur bernama "Pecinta Rekat Merekat". Di sana, ia menemukan saran untuk menggunakan pelarut industri berbasis aseton murni. Dengan hati-hati (dan memakai masker serta kacamata renang), ia mencoba mengoleskan sedikit pelarut ke celah antara kulit dan mikrofon menggunakan *cotton bud*. Efeknya instan: kulitnya terasa terbakar, ruangan dipenuhi bau kimia menyengat, dan lemnya? Tidak bergeming sedikit pun. Malah, sepertinya lapisan terluar mikrofon sedikit meleleh dan menyatu lebih erat dengan pori-pori kulitnya.
+
+Bambang menyerah pada upaya pemisahan. Takdirnya jelas: ia dan Si Emas Menggelegar kini adalah satu kesatuan yang tak terpisahkan, setidaknya sampai kompetisi berakhir (atau sampai ia menemukan pelarut antar-dimensi yang direkomendasikan oleh tukang reparasi keran misterius itu, mana saja yang lebih dulu).
+
+## Bab IV: Malam Puncak Gema Riang
+
+Malam Kompetisi Karaoke Tahunan Kota Gema Riang akhirnya tiba. Atmosfer di Balai Serbaguna Kelurahan Mekar Jaya terasa semarak, bercampur antara aroma parfum murah, keringat antisipasi, dan bau samar popcorn mentega. Panggung sederhana dihiasi lampu kelap-kelip dan spanduk bertuliskan "SUARAKAN BAKATMU, RAIH MIMPIMU!" (dengan font Comic Sans yang agak miring).
+
+Renata Irama tampil memukau seperti biasa. Ia menyanyikan lagu balada pop standar dengan teknik vokal tanpa cela, mengenakan gaun perak berkilauan yang membuatnya tampak seperti robot penyanyi dari masa depan yang sedikit melankolis. Penonton bertepuk tangan sopan, mengagumi keahliannya, meskipun beberapa terlihat mulai menguap di bagian *bridge* lagu.
+
+Lalu, tibalah giliran Bambang Suaramerdu. Saat namanya dipanggil, ia melangkah ke panggung dengan gaya yang agak aneh karena harus menyeimbangkan mikrofon permanen di tangannya. Ada gumaman dan bisikan dari penonton saat mereka melihat pemandangan itu dari dekat.
+
+"Hadirin sekalian," Bambang memulai, suaranya sedikit bergetar karena gugup dan posisi mikrofon yang agak terlalu dekat dengan mulutnya, menciptakan efek *proximity* yang berlebihan. "Malam ini... saya tidak hanya akan bernyanyi. Saya akan... bersatu dengan musik!"
+
+Ia memilih lagu yang mengejutkan: sebuah lagu rock energik dari band legendaris lokal "Kecoak Terbang" berjudul "Lepaskan Aku!". Ironi pilihan lagu ini tampaknya luput dari perhatian Bambang sendiri. Musik dimulai, dan Bambang mencoba melakukan gerakan panggung khasnya. Namun, dengan mikrofon menempel di tangan, gerakannya menjadi serangkaian manuver kikuk yang nyaris berbahaya. Ia hampir menyandung kabel monitor, sikunya menyenggol tiang penyangga lampu sorot, dan pada satu titik, ia mencoba mengangkat tangan kanannya untuk memberi isyarat dramatis, hanya untuk menyadari bahwa ia sedang mengangkat mikrofonnya sendiri ke udara seperti sedang menawarkan es krim pada langit-langit.
+
+Anehnya, di tengah kekacauan fisik itu, sesuatu yang ajaib (atau setidaknya aneh) terjadi pada vokalnya. Dengungan elektronik samar yang pernah ia dengar saat latihan kini terdengar lebih jelas, memberikan semacam efek *autotune* organik yang tidak stabil pada suaranya. Di bagian reff, ketika ia berteriak "LEPASKAN AKUUU!", Lem Super Rekat Sejagad di tangannya mulai berpendar dengan cahaya hijau redup di bawah sorotan lampu panggung. Beberapa penonton di barisan depan mengira itu bagian dari efek khusus, sementara yang lain mulai bertanya-tanya apakah popcorn yang mereka makan tadi mengandung zat halusinogen ringan.
+
+Penampilannya berakhir dengan Bambang yang sedikit terengah-engah, mikrofon hijaunya masih berpendar samar, dan keheningan canggung dari penonton yang bingung harus bereaksi bagaimana. Itu adalah penampilan yang tak terlupakan, meskipun mungkin bukan karena alasan yang diharapkan Bambang. Para juri terlihat saling berbisik, ekspresi mereka campuran antara geli, bingung, dan sedikit khawatir.
+
+## Bab V: Penghargaan Simbiosis dan Kehidupan Baru
+
+Pengumuman pemenang adalah momen yang menegangkan. Juara ketiga diraih oleh seorang bapak-bapak yang menyanyikan lagu dangdut klasik dengan cengkok yang solid. Juara kedua jatuh pada seorang remaja putri dengan suara merdu yang membawakan lagu pop akustik. Renata Irama, seperti yang sudah diduga banyak orang, meraih juara pertama berkat teknik vokalnya yang superior dan penampilannya yang tanpa cela (meskipun sedikit membosankan).
+
+Bambang sudah mulai merasakan kekecewaan merayap ketika pembawa acara berdehem. "Dan tahun ini, para juri memutuskan untuk memberikan sebuah penghargaan khusus... Penghargaan untuk kategori baru: 'Simbiosis Artistik Paling Total'!"
+
+Semua mata tertuju pada Bambang. Ia terkejut. Pembawa acara melanjutkan, "Penghargaan ini diberikan kepada peserta yang menunjukkan dedikasi luar biasa dan persatuan yang... uh... literal dengan medium seninya. Pemenangnya adalah... Bambang 'Tangan Mic' Suaramerdu!"
+
+Tepuk tangan bergemuruh, kali ini lebih antusias, bercampur tawa dan rasa heran. Bambang, dengan senyum lebar (dan sedikit bingung), maju ke depan untuk menerima piala kecil berbentuk mikrofon emas yang menempel pada sebuah tangan plastik. Ia mencoba menerima piala itu dengan tangan kirinya, sementara tangan kanannya yang ber-mikrofon terangkat canggung.
+
+Renata menatap Bambang dengan ekspresi yang tak terbaca. Mungkin sedikit kesal karena perhatian teralih padanya, tapi lebih dominan rasa bingung yang mendalam. Persaingan mereka seolah menguap begitu saja di hadapan absurditas situasi Bambang.
+
+Setelah kompetisi, kehidupan Bambang tidak kembali normal, karena "normal" adalah konsep yang relatif baginya sekarang. Ia menerima julukan "Bambang Tangan Mic" dengan lapang dada. Ia menjadi selebriti lokal jenis baru. Orang-orang tidak lagi hanya membicarakan volume suaranya, tetapi juga appendage uniknya.
+
+Ia belajar beradaptasi. Ia menemukan cara-cara kreatif untuk melakukan tugas sehari-hari. Ia menjadi sangat mahir menggunakan kaki untuk mengambil barang-barang di lantai. Ia bahkan menemukan bahwa mikrofon di tangannya bisa berfungsi ganda sebagai pemecah kemiri atau pengetuk pintu darurat.
+
+Terinspirasi oleh penghargaan barunya, Bambang memutuskan untuk memanfaatkan keunikannya. Ia membuka sebuah layanan konsultasi daring yang aneh: "Kiat Harmonis Hidup Bersama Benda yang Terlanjur Menempel Permanen pada Tubuh Anda". Klien pertamanya adalah seorang wanita yang secara tidak sengaja mengelem topi ulang tahun ke kepalanya saat pesta kantor, dan seorang pria yang jari telunjuknya menyatu dengan remot TV setelah insiden perbaikan DIY yang gagal.
+
+Bambang Suaramerdu mungkin tidak memenangkan trofi utama karaoke, tetapi ia menemukan sesuatu yang lebih aneh dan mungkin lebih berharga: sebuah identitas unik dan cara untuk mengubah kemalangan absurd menjadi sumber penghasilan (dan cerita). Ia tidak pernah tahu pasti asal-usul Lem Super Rekat Sejagad itu, atau mengapa lem itu berpendar hijau di bawah lampu sorot. Ia hanya menerimanya sebagai bagian dari takdirnya yang penuh gema dan sedikit lengket. Sore itu, saat mencoba high-five dengan Pak Broto di depan rumah, ia hanya bisa menyodorkan mikrofonnya, menghasilkan bunyi *klang* yang canggung namun entah kenapa terasa pas dengan irama hidupnya yang baru.
+
+---
+**Illustration:** "A slightly frazzled Indonesian man, Bambang, stands on a brightly lit but cheap-looking karaoke stage. His right hand is permanently fused with a classic silver microphone, which is glowing with a faint, eerie green light under the spotlight. He's wearing a slightly-too-tight batik shirt and attempting a dramatic rock star pose, but looks awkward due to the microphone hand. In the background, judges look baffled, and the audience wears mixed expressions of amusement and confusion. A banner reading 'SUARAKAN BAKATMU, RAIH MIMPIMU!' hangs crookedly behind him."

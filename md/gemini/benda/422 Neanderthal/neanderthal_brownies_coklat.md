@@ -1,0 +1,42 @@
+# Balada Batu Coklat dan Perut Keroncongan
+
+## Di Mana Mamut Berkeliaran dan Perut Menggerutu
+
+Lembah yang kemudian dikenal (oleh tidak seorang pun, karena tulisan belum ditemukan dan peta masih berupa goresan acak di dinding gua) sebagai Lembah Nyaman yang Mencurigakan, adalah rumah bagi Suku Gnar. Suku Gnar adalah sekumpulan Neanderthal yang menjalani kehidupan yang, terus terang saja, agak monoton. Rutinitas mereka melibatkan bangun, menggerutu tentang cuaca (bahkan jika cerah), berburu sesuatu yang besar dan berbulu (mamut lebih disukai, badak berbulu diterima dengan enggan), menyeretnya kembali ke gua, memakannya mentah (memasak dianggap sebagai hobi yang berbahaya dan tidak perlu), tidur, dan mengulangi siklus tersebut. Inovasi terbesar mereka dalam seribu tahun terakhir adalah menemukan bahwa memukul batu dengan batu lain terkadang menghasilkan percikan api, sebuah penemuan yang segera mereka lupakan karena lebih mudah mengunyah daging dingin.
+
+Di tengah-tengah rutinitas yang membosankan ini hiduplah seorang Neanderthal bernama Gronk. Gronk sedikit berbeda. Bukan dalam artian dia tiba-tiba menemukan relativitas umum atau mulai menulis puisi soneta (konsep-konsep ini masih beberapa ratus ribu tahun lagi dan memerlukan perkembangan lobus frontal yang signifikan), tetapi dia memiliki kebiasaan aneh: dia suka *memikirkan* hal-hal. Sementara Neanderthal lain puas dengan siklus berburu-makan-tidur, Gronk sering kali duduk di atas batu, memegang dagunya (gestur yang dia tiru dari seekor monyet yang sangat kontemplatif yang pernah dilihatnya), dan bertanya-tanya tentang hal-hal seperti, "Mengapa langit berwarna biru?" atau "Apakah mamut punya perasaan?" atau, yang paling sering, "Apakah benar-benar tidak ada yang bisa dimakan selain daging mentah dan akar pahit?"
+
+## Penemuan yang Mengguncang Zaman Batu (Secara Harfiah, Hampir)
+
+Suatu hari, saat sedang merenungkan potensi kuliner lumut gua (kesimpulan sementara: tidak menjanjikan), Gronk tersandung sesuatu yang tidak biasa. Bukan batu biasa, bukan akar, bukan tulang belulang hewan yang kurang beruntung. Itu adalah batu-batu kecil, berwarna coklat tua, dan mengeluarkan aroma yang aneh namun menarik – semacam campuran tanah basah, bunga yang sudah lama layu, dan sedikit kepahitan yang menggoda. Batu-batu ini, yang sebenarnya adalah biji kakao purba yang terbawa arus dari hutan tropis nan jauh di selatan oleh serangkaian kebetulan geologis yang sangat tidak mungkin, langsung menarik perhatian Gronk.
+
+Dia membawanya kembali ke guanya, mengabaikan dengusan skeptis dari Ugg, kepala suku yang filosofi hidupnya adalah "Jika tidak bisa dipukul sampai mati dan dimakan, itu tidak berguna." Gronk, didorong oleh rasa ingin tahu yang biasanya hanya muncul saat melihat mamut terjebak di lumpur, mulai bereksperimen. Dia menumbuk batu-batu coklat itu dengan batu lain (kali ini dia ingat tentang percikan api, tapi untungnya tidak terjadi apa-apa). Bubuk coklat yang dihasilkan berbau lebih kuat. Dia mencicipinya. Pahit. Sangat pahit. Bahkan lebih pahit dari akar yang biasa mereka makan saat mamut sedang langka.
+
+"Hm," gumam Gronk, sebuah suara yang biasanya menandakan antara pemikiran mendalam atau sakit perut. Kali ini, mungkin keduanya. Dia tidak menyerah. Dia ingat pernah melihat lebah raksasa (semuanya raksasa di zaman itu, tampaknya) meninggalkan zat lengket berwarna emas di sarang mereka. Madu. Dia juga punya sisa lemak mamut dari perburuan terakhir. Dengan dorongan inspirasi yang setara dengan penemuan roda (yang, omong-omong, masih beberapa milenium lagi dan akan dianggap tidak praktis karena jalanan yang buruk), Gronk mencampur bubuk coklat pahit, lemak mamut, dan madu lebah raksasa. Hasilnya adalah gumpalan coklat tua, lengket, dan berminyak. Tidak terlalu menarik secara visual, bahkan menurut standar Neanderthal.
+
+Tapi aromanya... oh, aromanya berbeda. Ada sedikit kepahitan, tapi diimbangi manisnya madu dan aroma gurih lemak. Dengan gemetar, Gronk mencicipinya. Matanya melebar. Itu... enak. Aneh, tidak seperti apa pun yang pernah dia makan, tapi enak. Rasanya kaya, kompleks, dan memberikan sensasi hangat yang aneh di perutnya. Dia menyebutnya "Gumpalan Coklat Kebahagiaan."
+
+## Revolusi Brownies yang Tertunda
+
+Gronk, dipenuhi antusiasme penemu, membawa Gumpalan Coklat Kebahagiaan ke hadapan suku. Dia menyajikannya di atas daun pakis besar (presentasi adalah segalanya, bahkan di Zaman Batu). Reaksi suku bisa diringkas dalam tiga tahap: kebingungan, kecurigaan, dan penolakan total.
+
+"Itu bukan daging," gerutu Ugg sambil menusuk gumpalan itu dengan jarinya. "Terlalu lembek."
+"Warnanya aneh," tambah Oona, seorang Neanderthal perempuan yang dikenal karena koleksi tulang rusuknya yang mengesankan. "Seperti lumpur."
+"Baunya aneh," simpul seorang Neanderthal lain, yang kemudian mencoba menjilatnya dan langsung meludahkannya. "Pahit!"
+
+Gronk mencoba menjelaskan sensasi rasa yang kompleks, kehangatan di perut, potensi revolusioner dari makanan baru ini. Tapi dia hanya disambut dengan tatapan kosong dan gerutuan tentang perburuan mamut berikutnya. Ugg, dalam kebijaksanaannya yang tak terbatas, mendeklarasikan Gumpalan Coklat Kebahagiaan sebagai "benda aneh yang tidak boleh dimakan" dan melarang Gronk membuatnya lagi. Birokrasi, bahkan dalam bentuk paling primitifnya, selalu menang.
+
+Namun, Gronk tidak mudah menyerah. Dia mulai membuat Gumpalan Coklat Kebahagiaan secara diam-diam di sudut guanya. Dia terus bereksperimen. Terlalu banyak lemak membuatnya terlalu berminyak. Terlalu banyak madu membuatnya terlalu lengket. Suatu kali, dia mencoba memanggangnya di atas api kecil (percobaan memasak pertamanya!), menghasilkan sesuatu yang keras seperti batu dan hampir mematahkan giginya. Di lain waktu, dia menambahkan beberapa jamur bercahaya lokal, menghasilkan brownies yang bersinar dalam gelap dan menarik perhatian segerombolan ngengat seukuran burung unta.
+
+Masalah terbesar muncul ketika persediaan "batu coklat berbau aneh" mulai menipis. Arus sungai purba rupanya tidak bisa diandalkan sebagai pemasok tetap bahan kue. Gronk harus melakukan ekspedisi berbahaya ke hulu sungai, melewati rawa-rawa beruap dan menghindari kucing bergigi pedang yang tampak kesal, hanya untuk menemukan beberapa biji kakao lagi yang tersangkut di antara akar pohon pakis raksasa. Perjalanan ini memberinya bekas luka baru di lengannya dan apresiasi yang lebih dalam terhadap kehidupan menetap yang membosankan.
+
+## Penerimaan yang Setengah Hati
+
+Entah bagaimana, mungkin karena Gronk secara tidak sengaja menjatuhkan beberapa Gumpalan Coklat Kebahagiaan (versi yang sedikit lebih baik, tidak terlalu keras atau berminyak) ke dalam persediaan daging kering suku, beberapa Neanderthal lain mulai mencicipinya. Perlahan, sangat perlahan, seperti gletser yang merayap, opini mulai berubah. Bukan menjadi antusiasme liar, tentu saja tidak. Tapi lebih ke arah "Yah, ini tidak seburuk akar pahit" atau "Lumayan untuk mengganjal perut saat mamut sulit ditemukan."
+
+Ugg masih skeptis, tetapi dia mengizinkan Gronk untuk membuat Gumpalan Coklat Kebahagiaan sesekali, terutama setelah Gronk meyakinkannya bahwa memakannya dapat meningkatkan keberuntungan dalam berburu (klaim yang sama sekali tidak berdasar, tetapi Ugg menyukai ide keberuntungan ekstra).
+
+Jadi, brownies, atau setidaknya nenek moyangnya yang sangat primitif, masuk ke dalam diet Suku Gnar. Bukan sebagai hidangan penutup yang lezat, tetapi lebih sebagai suplemen darurat yang aneh. Gronk tidak pernah benar-benar diakui sebagai inovator kuliner. Dia tetaplah Gronk, si aneh yang suka memikirkan hal-hal dan membuat gumpalan coklat lengket. Tapi sesekali, ketika bulan purnama bersinar di Lembah Nyaman yang Mencurigakan, dan aroma samar coklat panggang (atau lebih tepatnya, coklat yang sedikit hangat) tercium dari gua Gronk, beberapa Neanderthal akan saling memandang dan menggerutu, "Mungkin Gumpalan Coklat Kebahagiaan tidak terlalu buruk malam ini." Dan untuk Gronk, itu sudah cukup. Setidaknya sampai dia mulai bertanya-tanya tentang potensi kuliner telur Pterodactyl.
+
+---
+**Illustration:** "A bewildered-looking Neanderthal chieftain (Ugg) suspiciously sniffing a lumpy, dark brown brownie offered by another, slightly more thoughtful-looking Neanderthal (Gronk), set against a backdrop of a prehistoric valley with a vaguely confused woolly mammoth in the distance. The style should be cartoonish and whimsical, capturing a moment of profound culinary misunderstanding."

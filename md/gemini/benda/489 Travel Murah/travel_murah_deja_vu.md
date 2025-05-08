@@ -1,0 +1,46 @@
+# Tiket Murah Menuju Kemarin Sore
+
+## Obsesi Angka dan Pulau Antah Berantah
+
+Barnaby Buttercup bukanlah tipe orang yang akan Anda ingat setelah bertemu dengannya. Bahkan jika Anda bertemu dengannya dua kali, kemungkinan besar Anda akan mengira itu adalah dua orang berbeda yang kebetulan memiliki tingkat kebosanan yang sama persis terpancar dari wajahnya. Pekerjaannya sebagai akuntan junior di firma "Hitung Mundur & Rekan" (sebuah nama yang ironisnya terasa terlalu optimis) hanya memperkuat aura ketidakpentingannya. Namun, di balik kacamata tebal dan dasi kupu-kupu yang sedikit miring, bersemayam sebuah gairah membara: menemukan tiket perjalanan yang harganya lebih murah dari biaya administrasi bank untuk menanyakan kenapa saldo rekeningnya selalu mendekati nol.
+
+Suatu Selasa pagi yang muram, saat Barnaby sedang menenggelamkan diri dalam lautan spreadsheet diskon penerbangan, sebuah iklan muncul. Bukan iklan biasa yang menawarkan diskon 5% untuk penerbangan jam 3 pagi ke kota yang bahkan tidak ingin Anda kunjungi saat terjaga. Bukan. Iklan ini menjanjikan surga: "Liburan Ekonomis Tak Terlupakan (Secara Literal) ke Pulau Placidia - 3 Hari 2 Malam Hanya Rp99.000,- Nett!" Agennya? "Destinasi Déjà Vu".
+
+Barnaby mengerjap. Rp99.000? Itu lebih murah dari biaya langganan streaming yang dia lupa batalkan tiga bulan lalu. Pulau Placidia? Nama itu terdengar seperti obat penenang, yang sebenarnya sangat dibutuhkan Barnaby. Dia mencoba mencari Pulau Placidia di peta digital, peta konvensional, bahkan di globe antik berdebu milik kakeknya. Nihil. Satu-satunya referensi adalah situs web "Destinasi Déjà Vu" yang desainnya tampak seperti dibuat oleh seseorang yang baru belajar HTML pada tahun 1998. Tapi harga itu... oh, harga itu menyanyikan lagu sirene yang merdu di telinga seorang pemburu diskon. Tanpa pikir panjang (sebuah kebiasaan yang sering membawanya ke masalah, atau setidaknya ke restoran dengan ulasan higienitas yang meragukan), Barnaby memesan tiketnya.
+
+## Perjalanan Pertama: Aroma Kelapa yang Familiar
+
+Penerbangan ke Pulau Placidia terasa... aneh. Bukan aneh karena pesawatnya terlihat seperti gabungan antara bus kota dan mesin pemotong rumput terbang, atau karena pramugarinya, seorang wanita bernama Debby dengan senyum permanen yang tampak dipahat di wajahnya, menyajikan kacang yang rasanya seperti kardus daur ulang. Aneh karena Barnaby merasa *pernah* mengalami ini. Senyum Debby, pengumuman kapten tentang "turbulensi kecil yang sebenarnya adalah cara alam menyapa" tepat di atas koordinat yang tidak diketahui, bahkan koktail kelapa hambar yang disajikannya – semuanya terasa familiar, seperti gema samar dari mimpi yang terlupakan.
+
+Pulau Placidia sendiri persis seperti di brosur (yang dicetak dengan kualitas rendah sehingga pantai terlihat seperti tumpukan pasir kotor). Pasir putih (agak kekuningan), air laut biru (lebih ke hijau keruh), dan pohon kelapa melambai (beberapa tampak miring secara mencurigakan). Pemandu wisatanya, Pak Wayan Yang Selalu Tersenyum (nama aslinya mungkin bukan itu, tapi senyumnya begitu lebar dan konstan sehingga nama lain terasa salah), menyambut rombongan dengan antusiasme yang sedikit berlebihan. Barnaby menghabiskan tiga hari berikutnya dengan perasaan gelisah yang samar. Dia merasa bisa menebak kapan burung camar akan menyambar roti isi tuna-nya (tepat saat gigitan kedua), atau kapan Pak Wayan akan menceritakan lelucon yang sama tentang kera mencuri kacamata turis (tidak lucu pertama kali, semakin tidak lucu ketika terasa familiar). Dia pulang dengan perasaan lega bercampur bingung, seperti baru saja menonton film yang bagus tapi lupa judulnya.
+
+## Perjalanan Kedua: Kalkulator yang Hilang dan Jus Nanas Aneh
+
+Dua minggu kemudian, email dari "Destinasi Déjà Vu" datang lagi. "Promo Kembali! Pulau Placidia Hanya Rp89.000,-! Karena Anda Layak Mendapatkan Pengulangan yang Menyenangkan!" Barnaby ragu sejenak. Pengalaman sebelumnya meninggalkan rasa aneh. Tapi Rp89.000? Itu bahkan lebih murah dari ongkos taksi ke bandara! Logika akuntannya menang. Dia memesan lagi.
+
+Kali ini, deja vu menghantamnya seperti ombak pasang. Senyum Debby terasa seperti salinan karbon dari senyum sebelumnya. Pengumuman kapten tentang turbulensi? Persis. Koktail kelapa? Dia menghindarinya, memesan jus nanas sebagai gantinya. Anehnya, jus nanas itu rasanya *persis* seperti koktail kelapa hambar yang dia ingat. Di pulau, prediksinya menjadi kenyataan dengan akurasi yang menakutkan. Burung camar menyambar sandwich-nya tepat di gigitan kedua. Pak Wayan menceritakan lelucon kera yang sama (Barnaby bahkan menggumamkan punchline-nya sepersekian detik sebelumnya).
+
+Puncaknya terjadi di hari kedua. Saat Barnaby sedang duduk di bawah pohon kelapa (yang miringnya tampak semakin parah), mencoba menghitung ulang potensi keuntungan agen perjalanan dari paket super murah ini dengan kalkulator saku kesayangannya (model Casio antik yang bisa bertahan dari ledakan nuklir kecil), seekor monyet lincah turun dari pohon dan *menyambar* kalkulator itu. Barnaby *tahu* ini akan terjadi. Dia bahkan ingat pernah *membayangkan* skenario persis ini di perjalanan pertama. Kepanikan mulai menjalari tulang punggungnya. Dia mencoba menyimpang dari jadwal tur, menyelinap pergi saat rombongan mengagumi "batu berbentuk wajah politisi lokal yang kurang terkenal", tetapi setiap jalan setapak yang dia ambil secara misterius membawanya kembali ke rombongan, tepat saat Pak Wayan mengumumkan "atraksi spesial: ritual kuno pengusir deja vu!" yang melibatkan menari seperti ayam kejang sambil minum air dari batok kelapa berbentuk aneh. Barnaby menolak ikut serta, yang hanya membuatnya menjadi pusat perhatian yang canggung.
+
+## Perjalanan Ketiga: Selamat Datang di Gelembung Waktu Diskon
+
+Barnaby bersumpah tidak akan kembali. Tapi sebulan kemudian, datang lagi email itu. "Penawaran Terakhir! Pulau Placidia Hanya Rp79.000,-! Kesempatan Emas Sebelum Kami Menaikkan Harga (Mungkin)!" Rp79.000... Harga itu seperti bisikan iblis di telinga seorang santo penghematan. Kewarasan Barnaby runtuh. Dia *harus* tahu apa yang terjadi. Dia memesan, kali ini membawa buku catatan untuk mencatat setiap kejanggalan.
+
+Perjalanan ketiga adalah neraka komedi. Dia tahu nomor kamarnya (13B, di hotel yang papan namanya jelas bertuliskan "12 Lantai Kenyamanan Tropis"). Dia tahu menu sarapan hari Selasa (sosis Jerman berkualitas rendah yang dikeluhkan oleh turis Jerman bernama Gunther). Dia tahu kapan monyet akan mencuri sesuatu darinya – kali ini dia menyembunyikan kalkulatornya dan monyet itu malah mencuri dasi kupu-kupunya. Dia mencoba memperingatkan Gunther tentang sosis itu, yang hanya membuatnya dianggap gila.
+
+Saat ritual "pengusir deja vu", Barnaby tidak tahan lagi. Dia berteriak, "Ini semua bohong! Kita mengulang waktu! Aku sudah di sini tiga kali! Monyet itu selalu mencuri sesuatu! Dan sosisnya memang mengerikan!"
+
+Keheningan melanda. Pak Wayan berhenti tersenyum sesaat, tampak bingung. Lalu, dari belakang kerumunan turis, muncul seorang pria tua dengan jas lab putih yang bernoda saus tomat. Dia adalah Dr. Phileas Foggerty, salah satu pendiri "Destinasi Déjà Vu".
+
+"Ah, Tuan Buttercup," kata Dr. Foggerty dengan tenang, seolah menjelaskan resep kue. "Anda menyadarinya. Selamat. Anda adalah pelanggan ketiga yang cukup... gigih... untuk sampai pada kesimpulan ini."
+
+Ternyata, "Destinasi Déjà Vu" dijalankan oleh sekumpulan pensiunan fisikawan kuantum eksentrik yang menemukan cara menciptakan "Anomali Temporal Lokal Berbiaya Rendah" di sekitar Pulau Placidia. Mereka pada dasarnya menciptakan gelembung waktu 3 hari yang terus berulang. Ini memungkinkan mereka memaksimalkan keuntungan dari properti pulau mereka dengan biaya operasional minimal. Setiap siklus sedikit berbeda karena "fluktuasi kuantum acak" (atau, seperti yang diakui Dr. Foggerty, karena petugas kebersihan mereka, Kevin, sering lupa di siklus mana dia terakhir kali membersihkan kamar 13B). Harga murah itu? Karena mereka secara harfiah menjual pengalaman yang sama berulang kali.
+
+"Jadi," kata Barnaby, otaknya mencoba memproses informasi ini sambil secara refleks menghitung potensi penghematan biaya dari model bisnis ini, "ini... ini nyata?"
+
+"Sangat nyata, dan sangat efisien secara fiskal," kata Dr. Foggerty sambil tersenyum, senyum yang anehnya mengingatkan Barnaby pada senyum Debby si pramugari. "Ingin memesan untuk siklus berikutnya? Ada diskon khusus untuk pelanggan tetap yang sudah 'tercerahkan'. Hanya Rp69.000,-."
+
+Barnaby menatap tiket promo di tangannya, lalu ke monyet yang sedang mencoba memakai dasi kupu-kupunya di puncak pohon kelapa. Dia terjebak. Antara keinginan irasional untuk menghemat Rp10.000 lagi dan keinginan yang sangat rasional untuk lari sejauh mungkin dari pulau terkutuk ini. Mungkin dia akan mencoba agen perjalanan lain kali ini. Sesuatu yang menjanjikan "Petualangan Spontan Tak Terduga". Dia punya firasat buruk tentang itu juga.
+
+---
+**Illustration:** "A frantic, skinny man with thick glasses (Barnaby) running on a tropical beach, chased by a monkey wearing a bow tie and holding a calculator. In the background, a group of confused tourists are doing a ridiculous chicken dance led by a guide with an unnervingly wide grin. A giant, shimmering soap bubble floats in the sky with '69% OFF!' written on it. The style should be cartoonish and absurd."

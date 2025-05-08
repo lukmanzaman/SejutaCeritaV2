@@ -1,0 +1,46 @@
+# Tirta Pamit Tanpa Permisi
+
+## Pertemuan yang Agak Basah
+
+Bambang Prakoso menjalani hidup yang, jika digambarkan dalam grafik, akan terlihat seperti garis lurus yang sangat membosankan di atas kertas grafik yang sama membosankannya. Profesinya sebagai Pustakawan Spesialis Katalogisasi Jamur Langka di Perpustakaan Daerah Sektor 7B mungkin terdengar eksotis bagi mereka yang belum pernah menghabiskan delapan jam sehari membedakan antara *Mycena interrupta* dan *Entoloma hochstetteri* berdasarkan tingkat kebiruan tudungnya dalam foto hitam putih tahun 1978. Baginya, itu hanyalah rutinitas yang melibatkan debu buku, aroma kapur barus, dan sesekali perdebatan sengit via email tentang penggunaan titik koma dalam sub-kategori jamur beracun non-halusinogen.
+
+Hidup Bambang berubah dari datar menjadi, katakanlah, sedikit bergelombang dan lembap, pada suatu sore yang hujannya turun seperti konspirasi langit untuk menenggelamkan pot-pot kaktus di balkonnya. Di tengah genangan air yang mencurigakan di depan pintu apartemennya (yang seharusnya tidak ada di lantai tiga), ia menemukan sesuatu yang menyerupai gumpalan cat air yang lupa dibersihkan oleh seniman yang sangat ceroboh dan agak pelupa. Gumpalan itu bergerak. Dan mendengkur dengan suara mirip gelembung udara dalam botol soda yang hampir habis.
+
+Itulah Tirta. Setidaknya, nama itu yang diberikan Bambang, karena makhluk itu tampak cair, berwarna-warni seperti palet cat air yang diaduk secara acak (dominan biru kehijauan dengan bercak jingga dan ungu), dan jelas-jelas bukan berasal dari katalog jamur mana pun. Bambang, setelah memastikan makhluk itu tidak beracun (dengan menusuknya pelan menggunakan ujung payung lipatnya dan menunggu reaksi alergi yang tidak kunjung datang), memutuskan untuk mengadopsinya. Mungkin karena kasihan, mungkin karena bosan, atau mungkin karena Tirta adalah hal paling menarik yang terjadi padanya sejak insiden salah cetak pada sampul buku "Atlas Jamur Payung Mematikan Jilid III".
+
+Kehidupan bersama Tirta berjalan dengan ritme yang aneh. Tirta tidak melakukan hal-hal yang biasa dilakukan kucing. Ia tidak menggaruk sofa (karena tidak punya cakar, hanya semacam pseudopodia berwarna-warni), tidak mengejar benang (lebih tertarik pada tetesan air dari keran bocor), dan tidak tidur di bawah sinar matahari (lebih suka berendam dalam baskom berisi air mineral *sparkling* dengan suhu presisi 22.7 derajat Celsius). Makanannya adalah plankton kering impor dari Islandia yang harganya membuat Bambang mempertimbangkan kembali hobinya mengoleksi perangko bergambar jamur.
+
+## Gejala Kepergian yang Artistik
+
+Semua berjalan relatif normal—jika kata "normal" bisa diaplikasikan pada situasi memelihara gumpalan cat air hidup—sampai suatu Selasa pagi. Tirta menolak sarapan planktonnya. Ini aneh, karena biasanya ia melahapnya dengan antusiasme yang hanya bisa disaingi oleh Bambang saat menemukan edisi pertama buku panduan jamur kancing tahun 1952. Alih-alih makan, Tirta menghabiskan waktu berjam-jam meliuk-liuk di lantai kamar mandi, meninggalkan jejak samar berwarna biru dan ungu yang tampak seperti lukisan abstrak yang sangat, sangat basah dan licin.
+
+Bambang, dengan logika pustakawannya, mencoba mendiagnosis masalah. Sakit? Mungkin terlalu banyak minum air mineral bersoda? Bosan? Ia mencoba membacakan daftar isi terbaru jurnal mikologi internasional, tapi Tirta hanya mengeluarkan bunyi gelembung pelan yang terdengar skeptis. Musik klasik? Hanya komposisi Vivaldi yang menggunakan terompet yang mendapat respons—Tirta akan bergetar sedikit, seolah sedang mengapresiasi nada tinggi.
+
+Kecurigaan Bambang kemudian beralih pada Bu Retno dari apartemen sebelah. Wanita paruh baya itu selalu mengeluhkan suara "gemericik air misterius" dari unit Bambang pada pukul tiga dini hari (yang sebenarnya adalah suara Tirta sedang melakukan senam air nokturnalnya). Jangan-jangan Bu Retno telah menyelinap masuk dan membisikkan hal-hal negatif pada Tirta? Mungkin tentang bahaya jamur dalam ruangan lembap? Ini terdengar masuk akal bagi Bambang, setidaknya lebih masuk akal daripada kemungkinan Tirta sedang mengalami krisis identitas semi-cair.
+
+## Momen Puncak yang Licin
+
+Drama sesungguhnya terjadi pada hari Jumat. Bambang bangun dengan perasaan tidak enak, seperti firasat yang biasanya ia rasakan ketika ada revisi mendadak pada sistem katalogisasi perpustakaan. Perasaannya terbukti benar. Baskom tempat Tirta biasa tidur (atau bermeditasi cair, Bambang tidak pernah yakin) kosong melompong. Benar-benar kosong, kecuali selembar daun talas kering yang entah dari mana asalnya, tergeletak di dasar baskom. Di atas daun itu, terdapat sebuah "lukisan" abstrak berwarna biru kehijauan dan ungu pekat, jelas dibuat oleh Tirta sendiri. Mungkin semacam pesan perpisahan? Atau hanya coretan iseng makhluk cair?
+
+Jejak basah berwarna-warni, khas Tirta, terlihat mengular dari baskom, melintasi lantai kamar mandi, dan berhenti tepat di bawah jendela ventilasi yang sedikit terbuka. Ini bukan sekadar kabur. Ini adalah *dramatic exit*. Sebuah pernyataan artistik yang meninggalkan lebih banyak pertanyaan daripada jawaban, mirip kebanyakan seni modern.
+
+Bambang panik dengan cara yang tenang dan terstruktur, seperti yang biasa ia lakukan saat kehilangan kartu katalog penting. Ia memeriksa setiap sudut apartemen, termasuk tempat-tempat yang secara logis tidak mungkin dimasuki makhluk semi-cair, seperti di dalam oven (yang tidak pernah dipakai) dan di balik tumpukan jurnal mikologi (yang sangat kering). Ia bahkan, dengan sangat enggan dan bermodalkan senter serta sarung tangan karet, memeriksa lubang saluran pembuangan di kamar mandi, khawatir Tirta memutuskan untuk menempuh jalur bawah tanah. Hasilnya nihil, kecuali penemuan beberapa helai rambut tak dikenal dan koin 100 rupiah tahun 1995.
+
+## Penjelasan yang Tidak Membantu Sama Sekali
+
+Setelah pencarian yang sia-sia dan secangkir kopi instan yang terasa hambar, Bambang kembali ke kamar mandi, menatap nanar baskom kosong itu. Matanya menangkap sesuatu yang tersembunyi di bawah baskom: selembar brosur kusam yang terlipat rapi. Brosur itu, dicetak pada kertas tahan air dengan kualitas rendah, mengiklankan acara bertajuk: "Konferensi Internasional Spesies Semi-Cair tentang Krisis Eksistensial Plankton Kutub Selatan: Mengapa Mereka Penting dan Bagaimana Cara Menjelaskannya pada Spesies Padat".
+
+Bambang membaca daftar pembicara utama. Di antara nama-nama seperti "Profesor Blobbins" dan "Dr. Aqueous Ph.D.", terdapat sebuah sketsa kasar makhluk berwarna-warni yang sangat, sangat mirip Tirta. Di bawah sketsa itu tertulis: "Tirta Aqua-Prisma: Aktivis Plankton Independen & Seniman Performa Cair".
+
+Semua menjadi jelas, atau setidaknya, menjadi lebih membingungkan dengan cara yang baru. Lukisan di daun talas itu bukan sekadar coretan, mungkin itu peta menuju Antartika? Atau setidaknya denah menuju halte bus terdekat yang melayani rute antar-benua khusus makhluk semi-cair? Kepergian Tirta bukanlah karena Bu Retno atau kualitas plankton Islandia yang menurun. Tirta punya misi. Misi yang melibatkan plankton, eksistensialisme, dan kemungkinan besar, suhu air yang sangat dingin.
+
+Bambang mencoba menghubungi nomor kontak darurat di brosur. Setelah nada tunggu yang anehnya mirip suara paus bernyanyi sumbang, sebuah suara otomatis menjawab, "Selamat datang di saluran bantuan Spesies Semi-Cair. Untuk pertanyaan tentang makna kehidupan dalam bentuk cair, tekan 1. Untuk melaporkan insiden penguapan mendadak, tekan 2. Untuk informasi keberangkatan konferensi plankton, harap celupkan perangkat komunikasi Anda ke dalam air laut terdekat dan tunggu instruksi selanjutnya berupa gelembung." Bambang menutup telepon. Informasi ini sama sekali tidak membantu.
+
+## Hidup Setelah Kelembapan Artistik
+
+Hidup Bambang kembali ke garis lurusnya, namun kini dengan sedikit noda berwarna permanen di lantai kamar mandi dan tingkat kebingungan yang lebih tinggi dari biasanya. Ia kembali mengkatalogisasi jamur, tetapi pikirannya sering melayang pada Tirta. Apakah konferensi plankton berjalan lancar? Apakah presentasi Tirta mendapat tepuk tangan (atau tepukan pseudopodia)? Apakah ia akan kembali?
+
+Setiap kali hujan turun, Bambang akan menatap genangan air di jalan dengan sedikit harapan, setengah berharap melihat gumpalan berwarna-warni muncul dari selokan. Ia bahkan mulai mengembangkan hobi baru yang aneh: melukis abstrak di atas kertas tisu menggunakan air bekas cucian piring. Ia berharap, dengan cara ini, ia bisa mengirim pesan telepatik antar-cairan kepada Tirta. Sejauh ini belum berhasil, tapi setidaknya dapurnya kini memiliki nuansa artistik yang samar dan sedikit berbau sabun lemon. Kehidupan mungkin kembali datar, tapi setidaknya sekarang ada misteri cair yang mewarnainya.
+
+---
+**Illustration:** "A very ordinary, slightly bewildered librarian type man (Bambang) standing in a very clean but unremarkable bathroom, staring forlornly at an empty plastic basin on the floor. Next to the basin is a single taro leaf with a small, abstract watercolor-like smear of blue and purple on it. A faint, colorful, wet trail leads from the basin towards a slightly ajar high window vent. The overall mood should be mundane yet absurdly melancholic."

@@ -1,0 +1,42 @@
+# Algoritma Hoki Tujuh Turunan Digital
+
+## Bab Satu: Di Mana Realitas Finansial Bertemu Fantasi Fiskal (dan Sedikit Kebingungan Geometris)
+
+Baskoro Hadiningrat—sebuah nama yang terdengar jauh lebih megah daripada kondisi rekening banknya yang menyerupai lanskap gurun setelah badai debu berkepanjangan—memandang layar ponselnya dengan intensitas yang biasanya hanya diperuntukkan bagi penonton final Piala Dunia Kelereng Antar-RT. Ponsel itu sendiri adalah model tiga tahun lalu yang baterainya mengembung seperti katak bunting, tapi di layarnya terpampang harapan: aplikasi "FortunaMax 7.0: Sinkronisasi Hoki Instan".
+
+Bukan, ini bukan pesugihan model lama yang melibatkan kembang tujuh rupa, menyan arab kualitas ekspor, atau negosiasi alot dengan entitas astral yang selera fashionnya mentok di era Majapahit. Ini adalah pesugihan *modern*. Pesugihan 2.0. Pesugihan yang, menurut deskripsi aplikasi yang ditulis dengan campuran jargon teknologi dan kalimat motivasi ala motivator gagal, bekerja berdasarkan "prinsip resonansi kuantum-finansial yang diselaraskan melalui algoritma numerologi probabilistik". Baskoro tidak paham satu katapun dari kalimat itu, tapi kata "kuantum" dan "algoritma" terdengar cukup canggih untuk membuatnya yakin ini bukan tipuan murahan. Setidaknya, bukan tipuan murahan *biasa*.
+
+Inti dari FortunaMax 7.0 adalah konsep "Angka Keberuntungan Pribadi" atau AKP. Setiap pengguna, setelah melalui serangkaian tes psikometrik absurd (seperti memilih bentuk awan favorit atau menentukan tingkat kesedihan eksistensial seekor capung), akan diberikan AKP unik mereka. Angka Baskoro adalah 38.17. Bukan 38, bukan 39, tapi presisi hingga dua desimal. Ini, menurut aplikasi, adalah frekuensi vibrasi keberuntungannya. Tugasnya? "Menyinkronkan" realitas sehari-harinya dengan angka ini melalui serangkaian "Misi Sinkronisasi Harian".
+
+## Bab Dua: Misi, Kucing Skeptis, dan Dilema Sandal Jepit
+
+Misi pertama Baskoro cukup sederhana: "Ukur keliling topi baseball milik orang asing secara diam-diam. Target presisi: mendekati 38.17 cm." Ini segera menimbulkan masalah logistik. Pertama, menemukan orang asing bertopi baseball di jam 7 pagi di lingkungan padat penduduk yang mayoritas warganya lebih suka memakai peci atau tidak memakai apa-apa sama sekali di kepala. Kedua, bagaimana mengukur keliling topi tanpa menimbulkan kecurigaan atau, lebih buruk lagi, bogem mentah?
+
+Setelah dua jam bersembunyi di balik pot kembang bugenvil tetangga (yang membuatnya dicurigai sebagai pengintai profesional oleh ibu-ibu arisan), Baskoro akhirnya menemukan target: seorang kurir paket yang sedang sibuk mencatat alamat. Dengan kelincahan seekor tapir yang mencoba balet, Baskoro menyelinap, mengeluarkan pita ukur mini yang selalu dibawanya (warisan dari kakeknya yang seorang penjahit obsesif-kompulsif), dan berhasil mendapatkan angka: 58 cm. Jauh dari 38.17. "Algoritma perlu kalibrasi," gumam Baskoro, mengabaikan tatapan aneh si kurir.
+
+Misi berikutnya lebih aneh: "Nyanyikan lagu 'Baby Shark' dengan nada minor kepada seekor kucing berwarna oranye tepat pukul 15:38:17." Kucing oranye milik Bu RT, seekor mahluk gempal bernama Oyen yang terkenal karena tatapan sinisnya, menjadi target. Tepat pada waktunya, Baskoro mendekati Oyen yang sedang tidur di atas pagar, dan mulai menyanyikan lagu anak-anak itu dengan nada paling menyayat hati yang bisa dia kerahkan. Oyen membuka satu mata, menatap Baskoro seolah sedang mempertimbangkan apakah manusia di depannya ini sudah kehilangan akal sehatnya atau hanya sekadar idiot, lalu mendengus dan kembali tidur. Misi ini, menurut aplikasi, "menyelaraskan frekuensi bio-sonik Anda dengan matriks keberuntungan felin". Baskoro merasa lebih seperti orang bodoh daripada orang beruntung.
+
+Hari-hari berikutnya diisi dengan misi-misi yang semakin membingungkan: membeli persis 38.17 ons kangkung (yang membuat penjual sayur menatapnya curiga), berjalan mundur sejauh 381.7 meter di pusat perbelanjaan sambil memakai sandal jepit beda warna (kanan hijau, kiri biru), dan mencoba membayar tagihan listrik dengan koin senilai Rp 3817,- (yang ditolak mentah-mentah oleh petugas loket).
+
+Anehnya, beberapa hal "beruntung" mulai terjadi. Dia menemukan uang Rp 2.000 di saku celana lama, mendapat tempat parkir tepat di depan kantor (meski harus datang 2 jam lebih awal), dan bosnya, Pak Herman yang terkenal pelit, secara tidak sengaja memberinya dua lembar voucher makan siang gratis alih-alih satu. "Lihat! Algoritmanya bekerja!" seru Baskoro pada ponselnya, mengabaikan fakta bahwa keberuntungan ini lebih mirip remah-remah roti daripada hujan emas. Aplikasi itu sendiri hanya merespon dengan notifikasi: "Sinkronisasi parsial terdeteksi. Lanjutkan misi untuk optimasi hoki maksimal. Tingkat keberuntungan saat ini: 3.817%". Persentase yang mencurigakan, pikir sebagian kecil otaknya yang masih waras, tapi bagian yang lebih besar terlalu sibuk merencanakan misi berikutnya: "Menyusun ulang 38 buku di perpustakaan umum berdasarkan warna sampul, dari magenta ke cyan, dalam waktu kurang dari 17 menit."
+
+## Bab Tiga: Pencerahan di Lorong Mi Instan dan Kesimpulan yang Tidak Terlalu Menguntungkan
+
+Puncak dari kegilaan ini datang seminggu kemudian. Misi hari itu: "Berdiri di lorong mi instan supermarket terdekat tepat pukul 19:38:17, pegang dua bungkus mi rasa kari ayam di tangan kiri dan tiga bungkus mi rasa soto di tangan kanan, lalu putar badan berlawanan arah jarum jam sebanyak 3.817 kali (atau sampai pusing, mana yang lebih dulu)."
+
+Baskoro, dengan tekad membara (atau mungkin hanya efek kurang tidur), melaksanakan misi ini dengan khidmat. Para pengunjung supermarket lain menatapnya dengan campuran antara kasihan dan ngeri. Sekitar putaran ke-30 (dia kehilangan hitungan setelah putaran ke-12 karena disorientasi spasial akut), seorang petugas keamanan mendekat.
+
+"Mas, ada yang bisa dibantu?" tanya petugas itu dengan nada datar yang menyiratkan 'sebelum saya panggil bala bantuan'.
+"Saya sedang... menyelaraskan... frekuensi..." jawab Baskoro terengah-engah, masih mencoba berputar sambil memegangi mi instan.
+Ponselnya tiba-tiba bergetar hebat. Bukan notifikasi misi berhasil, tapi sebuah pesan *error* besar berwarna merah menyala:
+
+`FATAL ERROR 3817: Algoritma Sinkronisasi Gagal. Penyebab: Terdeteksi Aktivitas Absurd Berlebihan di Lokasi Publik. Sistem Memutuskan Anda Mungkin Membutuhkan Bantuan Profesional, Bukan Keberuntungan Instan. Memulai Protokol Deaktivasi Akun Permanen. Terima kasih telah berpartisipasi dalam Beta Test 'Studi Perilaku Manusia di Bawah Tekanan Ekspektasi Tidak Realistis v.3.8.17'. Saldo Keberuntungan Anda: Nihil.`
+
+Di bawah pesan error itu, ada tautan kecil bertuliskan "Tentang Kami". Dengan jari gemetar, Baskoro menekannya. Muncul halaman web sederhana berisi logo startup bernama "Eksperimen Edan Labs" dan sebuah paragraf: "FortunaMax 7.0 adalah bagian dari proyek riset independen kami untuk memahami sejauh mana manusia bersedia melakukan hal-hal aneh demi harapan perbaikan nasib instan, terutama jika dibungkus jargon teknologi canggih dan angka acak dengan desimal. Semua data bersifat anonim dan hanya digunakan untuk tujuan akademis (dan sedikit hiburan di kantor). Jika Anda merasa dirugikan, kami sarankan untuk lebih skeptis terhadap aplikasi yang menjanjikan kekayaan tanpa usaha. Oh, dan angka 38.17? Itu nomor apartemen salah satu programmer kami."
+
+Baskoro terdiam di tengah lorong mi instan, dikelilingi tatapan aneh dan aroma kaldu bubuk. Dia tidak kaya. Dia tidak beruntung. Dia hanya seorang pria yang baru saja menyadari telah menghabiskan seminggu menyanyikan lagu anak-anak ke kucing dan mengukur topi orang asing demi sebuah proyek iseng mahasiswa IT. Petugas keamanan menepuk pundaknya. "Sudah selesai, Mas? Mau dibantu ke pintu keluar?"
+
+Baskoro mengangguk pelan. Mungkin ini bukan akhir yang dia harapkan, tapi setidaknya, dia sekarang punya cerita yang sangat, sangat aneh untuk diceritakan. Dan mungkin, sedikit lebih banyak ruang di ponselnya setelah menghapus FortunaMax 7.0. Keberuntungan sejati, pikirnya sambil berjalan gontai melewati rak diskon biskuit, mungkin adalah tidak lagi harus menghitung keliling benda-benda secara acak.
+
+---
+**Illustration:** "A man in a slightly disheveled office shirt attempting to stealthily measure the circumference of a courier's baseball cap using a tailor's tape measure, while hiding behind a ridiculously small potted plant. The courier looks back with extreme suspicion. In the background, a digital display shows the number '38.17' flashing erratically."

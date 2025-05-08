@@ -1,0 +1,42 @@
+# Prosedur Penempelan Satwa Liar
+
+## Perihal Seekor Babi dan Selembar Kertas Berperekat
+
+Cuthbert Coggle bukanlah tipe orang yang Anda harapkan menemukan dirinya berjongkok di balik semak berduri di Hutan Grimpen Mire yang terkenal lembap, memegang alat aneh yang tampak seperti persilangan antara stapler industri dan penangkap kupu-kupu yang terlalu ambisius. Cuthbert lebih cocok berada di balik meja, di bawah cahaya lampu neon yang menenangkan, memilah formulir rangkap tiga atau menyusun memo tentang penggunaan klip kertas yang benar (hanya ukuran standar, terima kasih banyak).
+
+Namun, di sinilah dia, menggigil bukan hanya karena embusan angin pagi yang menusuk tapi juga karena prospek misinya yang, terus terang saja, terdengar jauh lebih masuk akal ketika dijelaskan dalam presentasi PowerPoint dengan diagram alir berwarna pastel. Cuthbert adalah Petugas Lapangan Junior (Tingkat Percobaan) untuk Departemen Kuantifikasi Aset Lingkungan (DKAL), sebuah badan pemerintah yang baru dibentuk dengan antusiasme birokratis yang berlebihan dan anggaran yang mencurigakan. Tugas terbaru DKAL, yang tertuang dalam Proyeksi Skema Valuasi Satwa Liar (PSVSL), adalah untuk secara akurat—dan kata 'akurat' ditekankan dalam setidaknya empat memo terpisah—menilai nilai moneter dari setiap makhluk hidup signifikan di wilayah tersebut. Dan 'menilai' dalam jargon DKAL berarti 'menempelkan label harga resmi yang dilaminasi'.
+
+Target Cuthbert hari ini: *Sus scrofa*, spesimen 001, area Grimpen Mire. Atau, dalam bahasa awam, seekor babi hutan pemarah yang kebetulan menghuni petak hutan yang paling sulit dijangkau dan paling berlumpur. Di tangannya tergenggam Label Valuasi Resmi #WB-GM-001, sebuah mahakarya laminasi yang menampilkan serangkaian perhitungan rumit melibatkan 'Kontribusi Ekologis', 'Faktor Gangguan Publik', 'Potensi Pariwisata Alam Liar (Teoretis)', dan 'Biaya Pembersihan Kotoran (Estimasi)', yang semuanya menghasilkan angka akhir yang tampak arbitrer: Rp 1.743.892,50 (belum termasuk PPN). Di tangan lainnya, ia memegang Perangkat Aplikasi Label Fauna (PALF) Mark IV, alat yang menurut manualnya mampu menempelkan label dengan aman dari jarak hingga tiga meter dengan presisi laser (meskipun Cuthbert curiga 'presisi laser' lebih merupakan istilah pemasaran).
+
+## Upaya Pendekatan dan Dilema Prosedural
+
+Perjalanan ke lokasi target telah menjadi serangkaian bencana kecil. Pertama, sepatu botnya yang disetujui DKAL ternyata lebih menyerap daripada menolak lumpur Grimpen Mire. Kedua, kompasnya tampaknya memiliki ketertarikan magnetis yang tak dapat dijelaskan pada kaleng biskuit kosong yang dibawanya untuk makan siang. Ketiga, ia menghabiskan dua puluh menit berdebat dengan seekor burung pelatuk tentang apakah ketukannya merupakan pelanggaran tingkat kebisingan lokal sesuai Ordonansi Ketenangan Hutan 7-Gamma.
+
+Akhirnya, melalui kombinasi keberuntungan dan keputusasaan, dia melihatnya. Target #WB-GM-001 sedang asyik menggali tanah dengan semangat yang hanya bisa ditandingi oleh seorang arkeolog yang baru saja menemukan peti harta karun berisi voucher diskon. Babi hutan itu besar, berbulu kasar, dan memancarkan aura "jangan-ganggu-saya-atau-saya-akan-mempertimbangkan-ulang-posisi-Anda-dalam-rantai-makanan".
+
+Cuthbert menelan ludah, memeriksa kembali manual PALF halaman 47, sub-bagian C: "Pendekatan Optimal Terhadap Subjek Non-Kooperatif". Manual itu menyarankan "gerakan lambat, suara menenangkan, dan penawaran makanan ringan yang sesuai secara ekologis". Cuthbert tidak yakin apakah biskuit jahe setengah remuknya memenuhi syarat, dan gagasan untuk mencoba berbicara menenangkan pada makhluk yang tampak seperti persilangan antara keset kamar mandi marah dan dua buah gading tampak menggelikan.
+
+Dia mencoba pendekatan diam-diam, merayap dari pohon ke pohon, PALF terangkat seperti persembahan yang aneh. Setiap ranting yang patah terdengar seperti ledakan meriam di telinganya. Babi hutan itu mendengus, mengangkat moncongnya yang berlumpur, matanya yang kecil dan manik-manik menatap lurus ke arah Cuthbert. Cuthbert membeku, jantungnya berdebar seperti genderang suku yang terlalu bersemangat.
+
+"Permisi," bisik Cuthbert secara naluriah, lalu mengutuk dirinya sendiri karena kebodohannya. Babi hutan itu mendengus lagi, kali ini dengan nada yang jelas-jelas tidak sabar. Cuthbert memutuskan untuk mempercepat proses. Mengangkat PALF, dia membidik sisi tubuh babi hutan yang berlumpur, mencoba mengingat urutan tombol yang benar untuk mengaktifkan mekanisme penempelan. Jempolnya yang gemetar meleset dari tombol 'Aktifkan' dan malah menekan tombol 'Pelepasan Darurat Label'.
+
+Dengan bunyi *'plink'* yang antiklimaks, Label Valuasi Resmi #WB-GM-001 melesat dari PALF, bukan ke arah babi hutan, tetapi melengkung anggun di udara sebelum mendarat dengan sempurna di tengah kubangan lumpur paling besar dan paling menjijikkan di antara mereka.
+
+## Interpretasi Keberhasilan yang Fleksibel
+
+Babi hutan itu tampak sama terkejutnya dengan Cuthbert. Ia menatap label yang mengambang sesaat di permukaan lumpur sebelum perlahan tenggelam, lalu kembali menatap Cuthbert, lalu ke PALF di tangan Cuthbert. Ada jeda yang aneh, seolah-olah alam semesta sendiri sedang mencoba memahami absurditas situasi tersebut.
+
+Cuthbert panik. Misinya gagal. Labelnya hilang di lumpur abadi. Dia membayangkan laporan insiden yang harus dia tulis, rapat evaluasi kinerja, kemungkinan penurunan pangkat menjadi Petugas Junior (Tingkat Sangat Percobaan).
+
+Namun, saat itulah secercah harapan birokratis muncul di benaknya. Dia teringat pada sebuah klausa yang tersembunyi di lampiran manual PSVSL, catatan kaki nomor 23b, yang menyatakan: "Dalam situasi di mana aplikasi label fisik secara langsung ke subjek terbukti tidak praktis atau berisiko tinggi (lihat Formulir Risiko 88-Delta), tindakan 'upaya penempelan yang terdokumentasi dengan baik' dapat dianggap sebagai pemenuhan parsial dari target penugasan, menunggu tinjauan komite."
+
+'Upaya penempelan yang terdokumentasi dengan baik!' pikir Cuthbert. Dia *telah* berupaya. Label *telah* diluncurkan ke arah umum subjek. Dan yang terpenting, ada saksi! Seekor tupai, yang sejak tadi mengamatinya dari dahan pohon terdekat dengan rasa ingin tahu yang jelas, pasti bisa memberikan kesaksian jika diperlukan (meskipun Cuthbert menduga mendapatkan pernyataan tertulis dari tupai mungkin memerlukan formulir tambahan).
+
+Babi hutan itu, tampaknya bosan dengan drama manusia yang tidak kompeten, mendengus sekali lagi dan kembali menggali tanah, mengabaikan Cuthbert sepenuhnya. Ini adalah kesempatan Cuthbert.
+
+Mundur perlahan, lalu berbalik dan berlari secepat yang dimungkinkan oleh sepatu botnya yang penuh lumpur, Cuthbert mulai menyusun laporan di kepalanya. "Subjek #WB-GM-001 berhasil diidentifikasi dan didekati sesuai protokol. Perangkat PALF Mark IV diaktifkan. Karena manuver mengelak tak terduga dari subjek (diklasifikasikan sebagai 'Non-Kooperatif Tingkat Tinggi'), label mendarat di lokasi proksimal. Upaya penempelan disaksikan oleh fauna lokal (identifikasi spesies menunggu konfirmasi). Misi diklasifikasikan sebagai 'Keberhasilan Parsial - Keterlibatan Aset Tercapai'. Merekomendasikan pemantauan jarak jauh untuk penilaian depresiasi nilai aset karena penundaan aplikasi label."
+
+Kembali di kantor, beberapa minggu kemudian, Cuthbert menerima memo pujian atas "pemikiran inovatif dan penerapan prosedur birokrasi yang fleksibel dalam kondisi lapangan yang menantang". Tidak ada yang bertanya tentang nasib Label Valuasi Resmi #WB-GM-001, yang sekarang perlahan terurai di dasar kubangan lumpur Grimpen Mire, nilai Rp 1.743.892,50-nya sama tidak relevannya dengan upaya manusia untuk menempelkan harga pada sesuatu yang liar dan bebas. Sementara itu, DKAL sudah merencanakan fase berikutnya: Skema Valuasi Emisi Metana Cacing Tanah. Cuthbert berharap dia tidak ditugaskan untuk menempel label pada mereka.
+
+---
+**Illustration:** "A nervous, nerdy-looking bureaucrat in slightly muddy office attire, holding a ridiculously complex stapler-like device (the FLAD), hiding poorly behind a small bush. In the foreground, a large, grumpy wild boar ignores him completely, digging in the mud. A laminated price tag is visibly sinking into a particularly gloopy mud puddle between them. A curious squirrel watches from a tree branch above, looking like an official observer."

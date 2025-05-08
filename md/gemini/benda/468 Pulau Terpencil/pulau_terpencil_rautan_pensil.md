@@ -1,0 +1,50 @@
+# Ketajaman di Ujung Dunia yang Tumpul
+
+### Prolog yang Lembab dan Sedikit Asin
+
+Barnaby Buttercup bukanlah tipe pria yang Anda harapkan terdampar di pulau terpencil. Tipe pria yang Anda *harapkan* terdampar biasanya adalah mantan anggota pasukan khusus dengan rahang persegi dan kemampuan membuat api dari tatapan mata tajam. Barnaby, sebaliknya, memiliki rahang yang lebih mirip bantal sofa yang sudah lama tidak ditepuk dan keahlian utamanya terletak pada kemampuannya membedakan dua puluh tiga jenis serutan pensil berdasarkan tekstur dan aroma (sebuah keahlian yang, sejujurnya, kurang diminati di pasar kerja modern, apalagi di tengah Samudra Pasifik yang maha luas dan basah).
+
+Penyebab keterdamparannya pun jauh dari heroik. Kapal pesiar mewah yang ditumpanginya, "SS Serendipity yang Dipertanyakan", tenggelam bukan karena badai dahsyat atau gunung es nakal, melainkan akibat insiden diplomatik antar-spesies yang melibatkan seekor pelikan pencuri dendeng, kesalahpahaman fatal mengenai kepemilikan sebiji kacang macadamia, dan kapten kapal yang memutuskan bahwa saat genting seperti itu adalah waktu yang tepat untuk berlatih manuver parkir paralel antar karang. Barnaby selamat hanya karena kebetulan sedang berada di sekoci darurat, mencoba menjelaskan kepada seorang turis Jerman tentang superioritas sudut kemiringan 23.5 derajat pada rautan pensil buatan Bavaria dibandingkan model Swedia yang populer namun, menurut Barnaby, "terlalu demokratis dalam desain pisaunya".
+
+Ketika ombak akhirnya menghempaskannya ke pantai berpasir putih yang tampak curiga mirip gambar di kalender murahan, Barnaby melakukan inventarisasi cepat. Pakaiannya basah kuyup dan penuh pasir (yang menurutnya adalah varietas *arenicola granulosus*, butirannya agak kasar), dompetnya hilang ditelan lautan (bersama kartu anggota klub penggemar alat tulis), dan satu-satunya barang bawaan yang berhasil ia peluk erat sepanjang cobaan berat itu adalah benda paling berharga miliknya: Rautan Pensil "Apex Predator X-1000".
+
+Ini bukan sembarang rautan. Ini adalah edisi kolektor, terbuat dari paduan titanium-magnesium yang dikabarkan ditemukan di lokasi jatuhnya meteorit (meskipun rumor lain menyebutkan itu hanya aluminium daur ulang dari kaleng minuman soda), dengan bilah *obsidian* sintetis yang diasah menggunakan laser presisi tinggi oleh biarawan pertapa di pegunungan Alpen Swiss (atau mungkin oleh robot industri di pabrik dekat Cikarang, brosurnya agak ambigu). Bagi Barnaby, Apex Predator X-1000 bukan sekadar alat, melainkan puncak peradaban manusia, simbol ketertiban di tengah kekacauan entropi alam semesta. Dan sekarang, benda itu ada di pulau antah berantah bersamanya. Prioritasnya jelas: rautan itu harus selamat, bahkan jika Barnaby sendiri harus berakhir sebagai menu makan siang kepiting lokal.
+
+### Kelangsungan Hidup yang Dipertanyakan Secara Estetis
+
+Pulau itu, yang kemudian secara sepihak dinamai Barnaby sebagai "Pulau Serutan Terakhir", ternyata cukup kaya sumber daya alam, jika Anda menganggap lumut berwarna aneh dan kelapa yang keras kepala sebagai sumber daya. Tantangan pertama Barnaby adalah membuat api. Ia teringat pernah membaca di suatu tempat bahwa gesekan kayu bisa menghasilkan api. Dengan semangat membara (secara metaforis, tentu saja), ia mencari ranting kering. Masalahnya, semua ranting di pulau itu tampak lembek dan tidak bersemangat, seolah-olah mereka sudah menyerah pada kehidupan tropis.
+
+Namun, Barnaby punya ide cemerlang. Mengapa menggesek kayu jika ia punya alat presisi seperti Apex Predator X-1000? Ia akan *meraut* ujung ranting hingga sangat tipis dan runcing, lalu... entah bagaimana, itu akan menghasilkan api. Logikanya mungkin sedikit goyah, seperti jembatan gantung yang dibangun oleh insinyur sipil mabuk, tapi Barnaby yakin.
+
+Hasilnya? Ranting itu memang menjadi sangat runcing, begitu runcing hingga bisa digunakan untuk menusuk nyamuk individual dari jarak tiga meter (jika nyamuknya mau bekerja sama dan berdiri diam). Tapi api? Tidak ada. Yang ada hanyalah tumpukan serutan kayu halus yang tampak sangat artistik namun sama sekali tidak berguna untuk memasak atau menghangatkan badan. Rautan itu, ternyata, terlalu efisien. Terlalu presisi. Ia meraut tanpa menghasilkan panas gesekan yang cukup. Sebuah ironi tragis yang hanya bisa dipahami oleh sesama kolektor rautan.
+
+Frustrasi, Barnaby mengalihkan perhatiannya pada tugas lain: membangun tempat berlindung. Ia mengumpulkan daun kelapa besar, mencoba menirukan desain atap bungalow yang pernah ia lihat di majalah perjalanan. Namun, daun-daun itu tampaknya memiliki kehendak sendiri, atau mungkin hanya sangat tidak menyukai Barnaby. Setiap kali ia berhasil menyusunnya, angin laut sepoi-sepoi (yang terasa seperti tamparan basah di wajah) akan menerbangkannya kembali, seolah berkata, "Tidak, tidak, bentuknya kurang aerodinamis." Akhirnya, Barnaby menyerah dan memutuskan tidur di bawah naungan batu besar yang bentuknya samar-samar mirip mesin tik tua.
+
+### Simposium Kesunyian dan Ancaman Primata
+
+Hari-hari berlalu dalam rutinitas yang aneh. Pagi hari dimulai dengan ritual membersihkan Apex Predator X-1000 menggunakan embun pagi yang dikumpulkan di daun talas (setelah memastikan tidak ada serangga mikroskopis yang ikut terminum dan mencemari bilah obsidian). Kemudian dilanjutkan dengan ekspedisi mencari makanan (biasanya berakhir dengan mengunyah akar-akaran yang rasanya seperti kaus kaki bekas) dan sesi kontemplasi tentang filosofi ketajaman sambil memandangi cakrawala.
+
+Kesepian mulai merayap, tetapi Barnaby menemukan cara mengatasinya. Ia mulai "berkonsultasi" dengan rautannya. "Menurutmu, Apex," katanya pada suatu sore, sambil memoles badan titanium rautan dengan sehelai lumut kering, "apakah sudut serutan ini sudah optimal untuk pensil jenis 2B? Atau mungkin terlalu agresif?" Rautan itu, tentu saja, tidak menjawab, tetapi keheningannya yang berkilauan terasa penuh pemahaman bagi Barnaby. Ini bukan kegilaan, tegasnya pada diri sendiri, ini adalah dialog intelektual dengan satu-satunya entitas di pulau itu yang menghargai presisi.
+
+Namun, kedamaian relatif ini segera terganggu oleh kehadiran seekor kera – spesies lokal yang tampak terlalu cerdas untuk kebaikannya sendiri, dengan tatapan mata yang seolah berkata, "Aku tahu di mana kau simpan pisangmu." Kera ini, yang oleh Barnaby dijuluki "Si Pengacau Berbulu", menunjukkan minat yang tidak sehat pada Apex Predator X-1000. Mungkin karena kilaunya, mungkin karena ia mengira itu adalah jenis kacang baru yang eksotis.
+
+Barnaby melihat ini sebagai ancaman eksistensial terhadap ketertiban yang coba ia pertahankan. Pertempuran antara Manusia & Alat Presisinya melawan Kekacauan Primata harus dimenangkan. Ia merancang serangkaian jebakan rumit menggunakan tali liana, batu pemberat, dan umpan berupa buah beri berwarna mencurigakan. Jebakan pertama gagal total ketika kera itu hanya mengambil buah berinya dan melambaikan tangan dengan sopan sebelum pergi. Jebakan kedua, yang melibatkan simpul kompleks dan mekanisme katrol darurat, malah berakhir dengan Barnaby tergantung terbalik di dahan pohon, sementara Si Pengacau Berbulu duduk di bawahnya, mengupas buah beri dengan santai sambil seolah-olah menonton komedi situasi.
+
+### Penyelamatan yang Kurang Tepat Waktu
+
+Setelah enam jam tergantung terbalik (yang memberinya perspektif baru tentang aliran darah ke otak dan betapa menyebalkannya gravitasi), Barnaby berhasil membebaskan diri, hanya untuk melihat pemandangan yang luar biasa: sebuah kapal di cakrawala! Penyelamatan!
+
+Reaksi pertama orang normal adalah kegembiraan liar. Reaksi Barnaby adalah kepanikan. Bukan karena takut diselamatkan, tetapi karena ia belum sempat melakukan sesi pemolesan mingguan pada Apex Predator X-1000! Bagaimana jika udara laut selama perjalanan pulang membuatnya berkarat? Bagaimana jika para penyelamat yang ceroboh itu tidak sengaja menjatuhkannya? Ia buru-buru menyembunyikan rautan kesayangannya di dalam batok kelapa kosong, menutupinya dengan pasir dan daun.
+
+Ketika sekoci penyelamat mendarat di pantai, para kru mendapati Barnaby sedang panik menggali pasir seperti anjing yang kehilangan tulangnya. "Anda baik-baik saja, Pak?" tanya seorang petugas berwajah ramah.
+
+"Rautannya! Rautannya!" seru Barnaby, akhirnya menemukan batok kelapa itu dan memeluknya erat. "Dia aman! Syukurlah!"
+
+Para penyelamat saling pandang. Mereka sudah sering melihat korban terdampar yang sedikit terguncang, tetapi obsesi pada alat tulis adalah hal baru.
+
+Di atas kapal, dalam perjalanan kembali ke peradaban (atau setidaknya tempat dengan Wi-Fi dan toilet duduk), Barnaby tidak bisa berhenti bicara. Bukan tentang pengalamannya, bukan tentang rasa terima kasihnya, melainkan tentang keajaiban Apex Predator X-1000. Ia menjelaskan kepada kapten kapal (yang tampak sangat ingin berada di tempat lain, mungkin bertarung lagi dengan pelikan) tentang pentingnya sudut mata pisau yang konsisten, tentang keindahan serutan yang simetris, tentang bagaimana rautan itu adalah metafora sempurna untuk... yah, dia belum yakin untuk apa, tapi dia yakin itu metafora yang bagus.
+
+Apakah Barnaby benar-benar 'selamat'? Sulit dikatakan. Jiwanya mungkin masih tertinggal di Pulau Serutan Terakhir, memoles metafora dan merenungkan ketajaman. Pikirannya kini setajam bilah obsidian rautannya, begitu fokus pada satu titik hingga dunia luar tampak sedikit... tumpul. Saat kapal merapat ke pelabuhan, ia sudah menyusun rencana bisnis: Ekspedisi kembali ke pulau itu, bukan untuk bertahan hidup, tetapi untuk mendirikan "Museum Rautan Internasional dan Pusat Studi Ketajaman". Investor pasti antre, pikirnya optimistis. Atau mungkin tidak. Sulit untuk meraut masa depan.
+
+---
+**Illustration:** "A man, Barnaby Buttercup, hanging upside down from a poorly constructed vine trap on a tropical island, desperately clutching a shiny, overly engineered pencil sharpener (Apex Predator X-1000), while a smug-looking monkey sits below peeling a berry and watching him with amusement. The background shows a ramshackle shelter made of mismatched leaves and a vast, indifferent ocean."

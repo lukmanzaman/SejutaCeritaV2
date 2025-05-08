@@ -1,0 +1,94 @@
+# Melodi Mesin Jahit dan Harmoni Kayu Sengon
+
+Di Kota Ukirseni, sebuah tempat di mana debu serbuk gergaji dianggap sebagai parfum alami dan benang kusut adalah bentuk seni abstrak yang dihargai, kehidupan berjalan dengan ritme pahat dan ketukan jarum rajut. Kota ini tidak terkenal karena pemandangannya yang spektakuler atau masakannya yang menggugah selera—kecuali jika Anda penggemar berat keripik singkong rasa terpentin—tetapi karena obsesinya yang nyaris patologis terhadap segala bentuk kerajinan tangan. Dari tatakan gelas bermotif konstelasi bintang yang salah hingga patung ayam jago seukuran manusia yang terbuat dari tutup botol bekas, Ukirseni adalah surga sekaligus neraka bagi para perajin.
+
+Di tengah hiruk-pikuk kreatif inilah hidup Pak Basirun, seorang maestro pembuat gramafon yang karyanya lebih sering menghasilkan suara dengkuran kucing tetangga atau dialog film India lawas ketimbang simfoni Mozart. Beliau juga terkenal karena pendengarannya yang selektif, sebuah kemampuan yang ia klaim sebagai "filter kebisingan artistik". Lalu ada Bu Wati, ketua paguyuban perajin "Benang Emas Kusut Maksimal", yang rajutannya konon bisa membuat pemakainya paham bahasa keluh kesah cicak di dinding. Dan tak ketinggalan Joko Pelor, pemuda ambisius pembuat gerabah yang tembikar-tembikarnya punya kecenderungan aneh untuk berjalan-jalan sendiri di malam hari, seringkali ditemukan keesokan paginya sedang mengantri di warung bubur kacang hijau. Kisah ini berputar di sekitar sebuah gramafon legendaris dan kekacauan yang menyertainya.
+
+## Bab 1: Gramafon Pembawa Ketenangan (yang Tertukar)
+
+Pak Basirun, dengan kacamata tebal bertengger di ujung hidungnya yang lebih mirip paruh burung pelatuk, sedang khusyuk mengamplas sepotong kayu jati Belanda. Bukan sembarang kayu, ini adalah Kayu Bisik—sejenis kayu langka yang tumbuh hanya di lereng Gunung Merepet, terkenal karena kemampuannya menyerap suara sekitar dan membisikkannya kembali di saat-saat paling tak terduga. "Hampir selesai," gumamnya pada diri sendiri, atau mungkin pada debu kayu yang beterbangan. "Gramafon 'Harmoni Ketenangan Hakiki'. Pesanan khusus Bu Wati untuk menenangkan rapat paguyuban yang selalu ricuh gara-gara debat warna benang mana yang paling 'menyentuh jiwa'."
+
+Gramafon itu berbentuk unik, menyerupai siput raksasa yang sedang merenung, dengan piringan hitam terbuat dari lempengan batu akik tipis. Pak Basirun yakin, jika diputar, gramafon ini akan mengeluarkan melodi yang mampu membuat perajin paling kompetitif sekalipun merasa damai dan ingin berbagi pola rajutan terbaru mereka. Setidaknya, itulah yang ia *pikir* didengarnya saat Bu Wati memesan. Kenyataannya, Bu Wati hanya meminta gramafon yang bisa memainkan lagu keroncong lawas kesukaannya dengan volume cukup keras untuk menyaingi suara mesin jahit Bu Parmi di sebelah.
+
+Sore itu, setelah menyelesaikan sentuhan akhir berupa ukiran kecil berbentuk capung sedang bermeditasi, Pak Basirun meletakkan gramafon mahakaryanya di meja kerja. Tepat di sebelahnya, tergeletak gramafon lain yang hampir identik, hasil kerja Bejo, murid magangnya yang pelupa. Gramafon buatan Bejo ini, alih-alih dirancang untuk memainkan melodi ketenangan, secara tidak sengaja tersetel untuk memainkan satu suara rekaman berulang-ulang: suara Pak Basirun sendiri yang sedang panik mencari kacamatanya. "Dimana kacamata saya? Tadi di sini... apa jatuh ke kolong ya? Astaga..." begitu terus-menerus.
+
+Ketika Bejo datang untuk mengantar makan siang berupa nasi bungkus dengan lauk tempe orek dan sambal terasi super pedas (yang menurut Pak Basirun "kurang menantang lidah"), terjadilah kekacauan kecil. Bejo, yang pikirannya sedang dipenuhi khayalan tentang bagaimana cara membuat pot bunga yang bisa menyiram tanamannya sendiri, tanpa sengaja menyenggol kedua gramafon itu. Dalam ketergesa-gesaannya membereskan kembali, ia menukar posisi keduanya. Pak Basirun, yang sedang sibuk meniup-niup cabai rawit di sambalnya, tidak memperhatikan. Ia hanya mengambil gramafon yang kini berada di posisi semula—yang sebenarnya adalah gramafon pencari kacamata—membungkusnya dengan kain batik motif parang rusak, dan menyerahkannya pada Bejo. "Antarkan ini ke Bu Wati. Bilang padanya, kunci ketenangan paguyuban ada di sini," pesannya dengan nada agung.
+
+Bejo mengangguk patuh, meskipun dalam hati bertanya-tanya mengapa kunci ketenangan terdengar seperti suara mentornya yang sedang kehilangan orientasi spasial. Ia pun bergegas menuju kediaman Bu Wati, membawa serta gramafon yang salah, sementara gramafon 'Harmoni Ketenangan Hakiki' yang asli kini teronggok di bengkel Pak Basirun, siap membisikkan rahasia Kayu Bisik pada siapa saja yang cukup dekat.
+
+## Bab 2: Ambisi Tembikar dan Syal Merpati
+
+Di sudut lain Kota Ukirseni, Joko Pelor sedang menatap nanar ke arah deretan pot tanah liat buatannya. Beberapa di antaranya tampak normal, tetapi sebagian besar menunjukkan tanda-tanda kehidupan yang mengganggu. Sebuah vas bunga berbentuk angsa tiba-tiba meregangkan leher keramiknya, sementara sebuah guci besar perlahan-lahan menggeser posisinya lebih dekat ke jendela, seolah ingin melihat pemandangan luar. "Diam kalian!" bentak Joko frustrasi. "Piala Kriya Kencana tidak akan dimenangkan oleh tembikar yang punya keinginan bebas!"
+
+Piala Kriya Kencana adalah penghargaan kerajinan tangan paling bergengsi di Ukirseni. Tahun ini, tema penjuriannya adalah "Keteraturan dalam Kreativitas", sebuah konsep yang membuat Joko pusing tujuh keliling. Bagaimana ia bisa menunjukkan keteraturan jika karya-karyanya sendiri lebih suka berpindah tempat daripada diam di rak pameran?
+
+Berita tentang gramafon baru Pak Basirun yang konon bisa menciptakan ketenangan absolut sampai ke telinga Joko melalui gosip pasar pagi (disampaikan oleh seorang penjual sayur yang juga seorang perajin makrame handal). "Gramafon Harmoni Ketenangan Hakiki!" mata Joko berbinar. "Itu dia! Jika aku bisa meminjam gramafon itu dan memainkannya di dekat tembikar-tembikarku saat penjurian, juri pasti akan terkesan dengan aura keteraturan yang terpancar! Mereka tidak akan curiga kalau pot-pot ini sebenarnya sedang dipaksa diam oleh kekuatan sonik misterius!"
+
+Sementara itu, Bu Wati sedang menghadapi dilema berbeda di markas besar "Benang Emas Kusut Maksimal", yang sebenarnya adalah ruang tamu rumahnya yang dipenuhi gulungan benang dan contoh rajutan gagal. Ia baru saja menyelesaikan sebuah syal pesanan khusus dari Pak Lurah. Syal itu dirajut dengan pola rumit yang ia sebut "Simpul Pemahaman Fauna Urban". Menurut legenda urban Ukirseni (yang kemungkinan besar dimulai oleh Bu Wati sendiri), syal itu memungkinkan pemakainya mengerti bahasa binatang kota, terutama merpati.
+
+"Ini dia," kata Bu Wati bangga, memegang syal berwarna abu-abu trotoar dengan aksen hijau lumut. "Semoga Pak Lurah bisa menggunakannya untuk bernegosiasi dengan merpati-merpati di alun-alun agar tidak lagi menjadikan patung pahlawan sebagai toilet umum mereka." Ia melipat syal itu dengan hati-hati, tidak menyadari bahwa sehelai benang dari Kayu Bisik (sisa proyek Pak Basirun yang tercecer dan dipungut Bu Wati karena warnanya cantik) ikut terajut di dalamnya. Benang ini, tentu saja, membawa serta bisikan-bisikan yang diserapnya dari bengkel Pak Basirun, termasuk gumaman tentang lokasi kacamata dan resep rahasia sambal terasi.
+
+Tiba-tiba, Bejo muncul di pintu, terengah-engah sambil membawa bungkusan kain batik. "Bu Wati, ini... gramafon... dari Pak Basirun," katanya sambil menyerahkan benda itu. "Katanya... kunci ketenangan..."
+
+Bu Wati menerima bungkusan itu dengan antusias. "Ah, akhirnya! Alat untuk membungkam perdebatan sengit tentang superioritas tusuk jarum nomor 5 dibanding nomor 6!" Ia segera membuka bungkusan itu dan menatap gramafon berbentuk siput dengan takjub. "Indah sekali! Mari kita coba!"
+
+Ia meletakkan piringan batu akik (yang sebenarnya hanya batu kali pipih yang dipoles Bejo) di atasnya dan memutar engkolnya. Alih-alih melodi surgawi, yang terdengar adalah suara parau Pak Basirun, "Dimana kacamata saya? Tadi di sini..."
+
+Bu Wati mengerutkan kening. "Aneh. Ketenangan macam apa ini? Terdengar seperti kepanikan lansia." Ia memutar engkolnya lagi. "Apa jatuh ke kolong ya? Astaga..."
+
+Bejo menelan ludah. "Mungkin... ini semacam metafora, Bu? Ketenangan sejati baru datang setelah kita menemukan apa yang hilang?"
+
+Bu Wati menatap Bejo, lalu ke gramafon, lalu kembali ke Bejo. "Metafora atau bukan, ini tidak akan menghentikan Bu Parmi dari pamer teknik sulam silang terbarunya di tengah rapat penting." Ia menghela napas. "Baiklah, simpan saja dulu. Mungkin perlu waktu untuk memahami 'kedalaman artistik'-nya." Tanpa mereka sadari, gramafon itu kini menjadi objek keinginan Joko Pelor, yang sedang menyusun rencana licik untuk mendapatkannya.
+
+## Bab 3: Formulir Daun Pisang dan Pameran yang Kacau
+
+Menjelang Pameran Kriya Tahunan Kota Ukirseni, sebuah peraturan baru yang aneh diumumkan oleh panitia (yang sebagian besar terdiri dari pensiunan pegawai kelurahan yang menemukan hobi baru dalam membuat birokrasi sekecil mungkin menjadi serumit mungkin): setiap peserta wajib menyertakan replika Formulir Pendaftaran Ulang Kependudukan (Form F1.02) yang dibuat dari bahan alami sebagai bagian dari karya mereka. Tujuannya, menurut edaran resmi, adalah untuk "menjembatani kesenjangan antara seni adiluhung dan administrasi publik yang efisien".
+
+Kontan saja peraturan ini menimbulkan kehebohan. Para perajin yang biasanya berdebat soal teknik ukir atau jenis lem terbaik, kini berdiskusi panas tentang cara terbaik mengeringkan daun pisang agar tidak mudah sobek saat dibentuk menjadi kolom-kolom formulir, atau jenis getah pohon apa yang paling mirip tinta stempel kelurahan. Bu Wati menggerutu, "Lebih mudah merajut potret Bupati dari benang wol bekas daripada membuat replika formulir ini!"
+
+Joko Pelor, di sisi lain, melihat ini sebagai kesempatan. "Aha! Jika aku bisa membuat replika formulir paling detail dan rapi, ditambah dengan aura ketenangan dari gramafon Pak Basirun, kemenangan sudah di depan mata!" Ia pun mulai bereksperimen dengan daun lontar, kulit jagung, bahkan kelopak bunga sepatu kering, mencoba menciptakan mahakarya birokrasi alaminya.
+
+Hari Pameran Kriya pun tiba. Alun-alun kota berubah menjadi lautan stan-stan kerajinan yang penuh warna dan keanehan. Ada patung kucing dari sabut kelapa yang matanya bisa berkedip (berkat mekanisme jam weker bekas), selimut batik tulis dengan motif peta saluran irigasi desa, dan tentu saja, berbagai interpretasi Formulir F1.02 dari bahan alami.
+
+Joko Pelor berhasil menyelinap ke rumah Bu Wati sehari sebelumnya (dengan alasan ingin meminjam pola rajut "untuk inspirasi tembikar") dan diam-diam menukar gramafon 'pencari kacamata' dengan kotak musik rusak miliknya. Ia kini berdiri di stannya dengan bangga. Di satu sisi, berjejer pot-pot tembikarnya yang (untuk sementara) tampak tenang dan patuh. Di sisi lain, terpajang replika formulir F1.02 buatannya yang terbuat dari lapisan tipis kulit salak, tampak sangat resmi dan sedikit berduri. Dan di tengah-tengah, duduk manis gramafon curiannya, siap dinyalakan saat juri mendekat.
+
+Bu Wati, sementara itu, sedang sibuk di stan Paguyuban "Benang Emas Kusut Maksimal". Ia memutuskan untuk memakai syal "Simpul Pemahaman Fauna Urban" buatannya sendiri, berharap bisa mendengar komentar para merpati tentang karya-karya rajutan yang dipamerkan. Pak Lurah, yang memesan syal itu, ternyata tidak bisa hadir karena terjebak dalam rapat alot membahas standar ukuran lubang kancing seragam hansip.
+
+Saat dewan juri—terdiri dari seorang kritikus seni dari ibu kota yang tampak bosan, seorang profesor antropologi budaya yang lebih tertarik pada tekstur daun pisang di replika formulir, dan Pak Basirun sendiri (yang diundang sebagai juri kehormatan dan tampak agak bingung)—mendekati stan Joko Pelor, Joko dengan sigap memutar engkol gramafonnya.
+
+"Dimana kacamata saya?" suara Pak Basirun menggema dari corong gramafon.
+
+Para juri berhenti. Kritikus seni mengangkat alis. Profesor antropologi mencatat sesuatu di buku kecilnya. Pak Basirun sendiri bergumam, "Lho, kok suara saya? Dan benar juga, dimana kacamata saya?" Ia mulai meraba-raba saku dan kepalanya.
+
+Joko panik. "Eh, ini... ini adalah instalasi seni suara konseptual!" serunya gugup. "Melambangkan pencarian identitas dalam masyarakat modern yang... eh... sering kehilangan arah?"
+
+Tiba-tiba, salah satu pot angsa buatan Joko mulai mengepak-ngepakkan sayap keramiknya. Guci besarnya mulai bergeser pelan menuju stan penjual es dawet. Efek 'ketenangan' gramafon itu jelas tidak bekerja, malah sepertinya suara panik Pak Basirun memicu sifat pemberontak para tembikar.
+
+Di saat yang sama, di stan Bu Wati, syal Kayu Bisik mulai bereaksi terhadap keramaian. Syal itu tidak hanya menangkap keluh kesah merpati ("Lagi-lagi nasi aking? Kapan kita dapat croissant?"), tetapi juga membisikkan gumaman-gumaman yang diserapnya dari bengkel Pak Basirun. "Sambal terasinya kurang pedas..." bisik syal itu ke telinga Bu Wati. Lalu, lebih jelas, "Gramafon 'Harmoni Ketenangan Hakiki' yang asli? Oh, itu kujadikan ganjal pintu bengkel belakang. Lebih berguna."
+
+Bu Wati terbelalak. "Ganjal pintu?!" pekiknya, cukup keras untuk menarik perhatian beberapa pengunjung.
+
+Kekacauan mulai merebak. Pot-pot Joko Pelor kini berlarian di antara kerumunan, menyebabkan beberapa ibu-ibu menjerit dan seorang bapak-bapak terjatuh ke dalam tumpukan bantal anyaman pandan. Gramafon di stan Joko terus meraung-raung tentang kacamata yang hilang. Pak Basirun, setelah akhirnya menemukan kacamatanya tersangkut di blangkonnya, kini mencoba menenangkan para juri dengan menjelaskan filosofi di balik suara rekaman itu (yang sebenarnya tidak ada).
+
+Profesor antropologi tampak gembira. "Fenomenal! Interaksi dinamis antara artefak kinetik, seni suara eksistensial, dan kepanikan administratif!" catatnya dengan penuh semangat. Kritikus seni hanya menghela napas dan memeriksa jadwal kereta kembali ke ibu kota.
+
+## Bab 4: Ketenangan yang Tak Terduga dan Ayam Goreng Tepung
+
+Di tengah kekacauan Pameran Kriya, Bu Wati, dipandu oleh bisikan syal ajaibnya, bergegas menuju bengkel Pak Basirun. Ia menemukan gramafon asli berbentuk siput itu persis seperti yang dibisikkan syal: menyangga pintu belakang bengkel yang sedikit reyot agar tetap terbuka, membiarkan angin semilir masuk membawa aroma serbuk kayu dan misteri.
+
+Ia mengangkat gramafon itu dengan hati-hati, membersihkannya dari debu dan sarang laba-laba kecil. Penasaran, ia mencoba memutarnya. Sebuah melodi yang aneh mulai mengalun. Bukan simfoni agung atau keroncong merdu. Bukan pula suara panik mencari kacamata. Yang terdengar adalah suara dentingan lembut dan teratur, seperti... ya, seperti suara tumpukan wadah penyimpanan makanan plastik (merk Tupperwer?) yang ditumpuk dengan sempurna. Rapi, monoton, dan entah mengapa, menenangkan. Itulah "Melodi Ketenangan Hakiki" versi Pak Basirun: harmoni keteraturan domestik yang paling puncak.
+
+Bu Wati tertawa kecil. Absurd, tapi entah bagaimana, cocok dengan Kota Ukirseni. Ia membawa gramafon itu kembali ke alun-alun, tepat saat Joko Pelor sedang berusaha menangkap kembali pot angsanya yang mencoba terbang rendah di atas stan replika formulir daun pisang.
+
+Bu Wati meletakkan gramafon asli di tengah alun-alun dan memutarnya. Suara dentingan wadah plastik yang teratur memenuhi udara. Anehnya, kekacauan mulai mereda. Pot-pot Joko Pelor berhenti berlarian, tampak terpaku oleh ritme monoton itu. Para pengunjung yang panik berhenti berteriak, kepala mereka miring, mencoba mengidentifikasi suara aneh namun familiar itu. Bahkan merpati-merpati di atap balai kota berhenti mengeluh sejenak.
+
+Piala Kriya Kencana tahun itu, secara mengejutkan, tidak dimenangkan oleh siapa pun. Dewan juri memutuskan bahwa tingkat "keteraturan dalam kreativitas" yang ditampilkan terlalu... dinamis. Namun, mereka memberikan penghargaan khusus "Inovasi Absurditas Terapan" kepada Joko Pelor atas "pertunjukan tembikar berjalan dan instalasi suara yang membingungkan secara mendalam". Joko menerima penghargaan itu dengan perasaan campur aduk, sambil mengawasi guci besarnya yang kini tampak sedang mengobrol akrab dengan mesin pembuat arum manis.
+
+Pak Basirun mendapatkan kembali gramafon pencari kacamatanya, yang ia putuskan untuk tidak diperbaiki karena suara itu ternyata membantunya mengingat di mana ia meletakkan barang-barangnya. Bejo, sang murid pelupa, justru mendapat banyak pesanan untuk membuat gramafon serupa, karena beberapa warga merasa suara orang panik mencari barang hilang itu "relatable" dan punya efek katarsis.
+
+Bu Wati menyimpan gramafon 'Harmoni Ketenangan Hakiki' (alias Gramafon Tupperwer) di ruang rapat paguyuban. Ternyata, suara dentingan wadah plastik itu cukup efektif meredam perdebatan sengit, bukan karena membawa kedamaian, tapi karena membuat semua orang mengantuk. Syal 'Simpul Pemahaman Fauna Urban' miliknya menjadi artefak legendaris di Ukirseni, meskipun ia lebih sering mendengar keluhan merpati tentang kualitas remah roti daripada rahasia alam semesta.
+
+Kehidupan di Kota Ukirseni kembali normal, atau setidaknya, kembali ke tingkat keanehan yang biasa. Para perajin kembali ke pahat, benang, dan tanah liat mereka, menciptakan karya-karya baru yang indah, aneh, atau kadang-kadang keduanya. Dan di suatu tempat di bengkel Pak Basirun, Kayu Bisik terus menyerap suara-suara kota—dengkuran kucing, keluhan merpati, debat warna benang, dentingan wadah plastik, dan tentu saja, pencarian abadi akan kacamata yang hilang—siap membisikkannya kembali di saat yang paling tidak terduga, menambah lapisan absurditas pada melodi kehidupan kota kecil itu. Kadang, ketenangan sejati bukanlah ketiadaan suara, melainkan penerimaan terhadap harmoni aneh dari kekacauan yang teratur, mungkin sambil menikmati sepiring ayam goreng tepung dari warung depan alun-alun.
+
+---
+**Illustration:** "A chaotic craft fair scene in the town square of Ukirseni. In the center, Joko Pelor is frantically chasing terracotta pots that have grown legs and are running wildly. One pot shaped like a goose is trying to fly low over a stall displaying intricate replicas of bureaucratic forms made from dried banana leaves. Nearby, an old man (Pak Basirun) is confusedly looking for his glasses while standing next to a gramophone shaped like a giant snail that's loudly playing the sound of someone searching for glasses. Bu Wati stands slightly apart, wearing a strange grey scarf, looking bewildered as pigeons on a nearby roof seem to be arguing. Another identical snail gramophone sits propped against a door in the background, playing the faint, rhythmic clinking sound of stacking plastic containers."

@@ -1,0 +1,74 @@
+# Balada Kambing Pengunyah Teori Relativitas
+
+Di Desa Gembiraloka, sebuah tempat yang eksistensinya hanya dikonfirmasi oleh peta yang digambar tangan di belakang kalender kedaluwarsa dan desas-desus para pedagang terasi keliling, hiduplah seekor kambing yang sedikit keluar dari cetakan ke-kambing-an standar. Namanya Mbek Umbra. Pemiliknya, Pak Solehudin Lentera, seorang pria yang mendekati usia pensiun dari profesi yang tidak pernah jelas—kadang petani singkong, kadang penjual obat kuat dari ekstrak lintah sawah, kadang penafsir mimpi berdasarkan pola awan kumulonimbus—menganggap Mbek Umbra sebagai aset sekaligus sumber kekhawatiran konstan, seperti memiliki rekening bank di negara antah-berantah yang bunganya tinggi tapi rawan skandal internasional.
+
+## ## Anomali di Bawah Sinar Rembulan Penuh Teka-Teki
+
+Semuanya dimulai pada suatu malam ketika bulan purnama menggantung di langit Desa Gembiraloka seperti koin perak raksasa yang dijatuhkan oleh dewa yang ceroboh. Malam itu, Pak Solehudin sedang menikmati ritual malamnya: menyeruput kopi tubruk cap "Obor Padam" sambil mencoba memecahkan teka-teki silang di koran lokal "Suara Kandang Ayam" yang isinya lebih banyak iklan jual beli jangkrik daripada berita. Tiba-tiba, dari arah kandang belakang, terdengar bukan suara mengembik biasa, melainkan serangkaian bunyi klik ritmis yang aneh, disusul gumaman monoton yang nadanya mirip orang menghafal tabel perkalian, tapi dalam bahasa yang tidak dikenalinya. Mungkin bahasa Isyarat Internasional untuk Unggas Air, pikirnya sekilas.
+
+Penasaran bercampur sedikit waswas (jangan-jangan kambingnya kemasukan roh penunggu pohon nangka di ujung desa yang terkenal suka iseng memindahkan sandal jepit), Pak Solehudin beranjak ke belakang. Di bawah cahaya bulan yang keperakan, Mbek Umbra tidak sedang mengunyah rumput atau menatap kosong ke kejauhan seperti kambing waras pada umumnya. Tidak. Kambing itu berdiri tegak dengan dua kaki belakangnya, sementara dua kaki depannya dengan cekatan mencoba membuka tutup toples kaca berisi rengginang sisa Lebaran tahun lalu yang ditaruh Pak Solehudin di atas tumpukan bata. Gerakannya presisi, seolah sedang melakukan operasi bedah mikro pada sebuah kacang polong.
+
+"Mbek? Kamu ngapain?" tanya Pak Solehudin, nadanya datar, sudah terlalu sering menyaksikan keanehan di Desa Gembiraloka untuk bisa benar-benar terkejut. Yang lebih aneh, Mbek Umbra berhenti sejenak, menoleh, lalu mengembik pelan dengan nada yang terdengar seperti, "Sedang menguji hipotesis torsi pada objek silindris berulir, Pak. Mohon jangan ganggu." Tentu saja, itu hanya interpretasi Pak Solehudin, karena yang keluar tetaplah suara "Mbeeekkk" standar, meskipun dengan intonasi yang terasa... lebih terpelajar?
+
+Sejak malam itu, perilaku Mbek Umbra di bawah sinar bulan menjadi semakin eksentrik. Pernah suatu kali Pak Solehudin memergokinya sedang mengatur kerikil-kerikil kecil membentuk diagram yang mirip sekali dengan struktur molekul kafein. Di lain waktu, kambing itu terlihat sedang menatap bayangannya sendiri di genangan air sambil sesekali mengangguk seolah sedang berdebat sengit tentang dualisme partikel-gelombang dengan refleksi dirinya. Yang paling mengganggu Pak Solehudin adalah ketika Mbek Umbra mulai menolak makan rumput gajah biasa dan hanya mau menyentuh makanannya jika disajikan dalam pola fraktal Mandelbrot.
+
+"Ini kambing apa kalkulator berjalan?" keluh Pak Solehudin kepada Bu Susi, tetangganya yang ahli membuat dodol dari bahan apa saja, termasuk ban dalam bekas (rasanya, kata Pak Solehudin, "cukup kenyal"). Bu Susi hanya menyarankan agar Mbek Umbra diberi jamu tolak bala dari tujuh jenis bunga kamboja yang dipetik saat gerhana matahari cincin. Pak Solehudin memutuskan untuk mencoba solusi yang lebih rasional: mengganti jenis rumputnya. Mungkin kambingnya salah makan rumput halusinogen yang tumbuh di dekat kuburan tua.
+
+## ## Kedatangan Sang Ilmuwan Nyentrik dan Teori Jamur Kosmik
+
+Usaha mengganti pakan terbukti sia-sia. Mbek Umbra tetap menunjukkan perilaku anehnya setiap kali bulan mencapai fase tertentu, terutama purnama. Kambing itu bahkan mulai mengeluarkan cahaya kehijauan samar dari bulunya saat sinar bulan paling terang, mirip stiker fosfor murahan yang dijual di pasar malam. Kabar tentang kambing bercahaya yang gemar filsafat ini akhirnya sampai ke telinga Profesor Rembulan Tertawa, seorang akademisi independen (baca: tidak terafiliasi dengan universitas manapun karena dianggap terlalu... imajinatif) yang mendedikasikan hidupnya untuk meneliti "Fenomena Lunatik Non-Manusiawi".
+
+Profesor Rembulan Tertawa tiba di Desa Gembiraloka dengan sebuah sepeda motor modifikasi yang dilengkapi antena parabola mini, tabung reaksi berbagai ukuran yang diikat dengan karet ban, dan sebuah alat yang disebutnya "Detektor Gelombang Emosi Herbivora Berbasis Arduino". Penampilannya tak kalah eksentrik: jas lab putih yang sudah agak kusam, kacamata dengan satu lensa bulat dan satu lensa kotak, serta rambut putih acak-acakan yang seolah habis tersambar petir saat mencoba mengecas ponsel dengan energi statis dari bulu kucing.
+
+"Pak Solehudin Lentera, saya presumsi?" sapanya dengan nada bersemangat, mengulurkan tangan yang masih berbau ozon samar. "Saya Profesor Rembulan Tertawa. Saya dengar Anda memiliki spesimen kambing dengan anomali kuantum lunar yang signifikan!"
+
+Pak Solehudin, yang sedang mencoba mengajari Mbek Umbra cara membedakan uang asli dan palsu (sebagai tindakan pencegahan kalau-kalau kambing itu memutuskan kabur dan mencoba hidup mandiri di kota), hanya bisa mengangguk pasrah.
+
+Profesor segera memasang peralatan anehnya di sekitar kandang Mbek Umbra. Ada sensor gerak yang dimodifikasi dari bel pintu bekas, mikrofon parabola yang dibuat dari wajan penggorengan, dan sebuah teleskop tua dengan lensa retak yang katanya bisa "melihat spektrum emosi cahaya bulan". Teorinya bermacam-macam dan berubah setiap jam. Awalnya ia menduga ini akibat radiasi partikel langka dari bulan yang hanya bereaksi dengan enzim pencernaan Capra aegagrus hircus. Kemudian ia beralih ke hipotesis resonansi psikis antara kesadaran kolektif kambing dengan medan magnet bulan.
+
+"Atau mungkin," katanya suatu sore sambil mengamati Mbek Umbra yang sedang mencoba menyusun daun singkong berdasarkan urutan Fibonacci, "ini semua karena jamur! Jamur kosmik!" Ia menunjuk sekelompok jamur kecil berwarna ungu berpendar yang tumbuh di sudut lembap kandang. "Jamur ini mungkin berasal dari spora meteorit yang jatuh jutaan tahun lalu, bermutasi, dan hanya aktif jika terpapar spektrum cahaya bulan purnama tertentu! Kambing Anda memakannya, dan voilà! Kambing super cerdas!"
+
+Ini terdengar seperti penjelasan yang masuk akal bagi Pak Solehudin. Setidaknya lebih masuk akal daripada kambingnya tiba-tiba mengerti kalkulus. Ia ingat pernah melihat Mbek Umbra mengunyah jamur aneh itu beberapa minggu sebelum keanehan dimulai. Ini pasti jawabannya! Sebuah kasus keracunan jamur eksotis. Kasus ditutup. Ia hampir merasa lega.
+
+## ## Rasi Bintang Sendok Garpu dan Simfoni Mengembik
+
+Namun, Profesor Rembulan Tertawa belum puas. Ia terus melakukan observasi, mencatat setiap kedipan mata Mbek Umbra, mengukur tingkat kelembapan udara di sekitar bulunya, dan bahkan mencoba menganalisis komposisi kimia kotoran kambing tersebut menggunakan alat pemanggang roti yang dimodifikasi. Pak Solehudin sendiri mulai terbiasa dengan kehadiran sang profesor dan peralatan anehnya, sesekali menawarkan kopi tubruk cap "Obor Padam" yang selalu ditolak halus oleh Profesor ("Terlalu banyak kafein, bisa mengganggu pembacaan medan bio-elektrik saya," katanya).
+
+Suatu malam, saat bulan hampir purnama lagi, Profesor Rembulan Tertawa tampak gelisah. Ia terus memeriksa peta bintang yang dicetaknya dari situs "AstroNomiUntukPemula.blogsyot.kom".
+"Menurut perhitungan saya," gumamnya sambil menunjuk ke langit dengan penggaris kayu, "malam ini tidak hanya bulan purnama, tapi juga puncak konjungsi antara bulan dengan Rasi Bintang Sendok Garpu!"
+
+Pak Solehudin mengernyit. "Rasi Bintang Sendok Garpu?"
+"Ah, itu nama lokal," jawab Profesor. "Secara astronomi formal, namanya Konstelasi Peralatan Makan Minor CX-7. Hanya terlihat jelas dari beberapa lokasi spesifik di bumi, termasuk Desa Gembiraloka ini, setiap 17,3 tahun sekali. Kombinasi energi bulan purnama dan radiasi unik dari konstelasi ini... wah, ini bisa jadi momen pencerahan bagi Mbek Umbra!"
+
+Dan benar saja. Saat bulan mencapai puncaknya, dan gugusan bintang yang samar-samar memang terlihat seperti sendok dan garpu raksasa menggantung di langit, Mbek Umbra mulai bertingkah lebih aneh dari biasanya. Cahaya kehijauan di bulunya kini berpendar terang, menerangi seisi kandang. Ia tidak lagi mencoba membuka toples atau menyusun kerikil. Kambing itu berdiri tegak, menatap lurus ke arah Rasi Bintang Sendok Garpu, lalu mulai mengembik.
+
+Tapi ini bukan mengembik biasa. Ini adalah simfoni mengembik. Nadanya naik turun dengan harmoni yang kompleks, kadang terdengar seperti Koor Gregorian, kadang seperti nyanyian tradisional suku pedalaman Amazon yang belum pernah ditemukan, kadang seperti suara modem dial-up yang mencoba menyanyikan lagu kebangsaan. Profesor Rembulan Tertawa pontang-panting, mencoba merekam suara itu dengan mikrofon wajannya, sementara alat detektor emosinya berkedip-kedip liar seperti lampu diskotik.
+
+"Luar biasa! Frekuensinya... polanya... ini bukan sekadar suara! Ini... ini transmisi data!" seru Profesor, matanya berbinar. "Dia sedang mengunduh... atau mengunggah... sesuatu dari atau ke konstelasi itu!"
+
+Pak Solehudin tidak peduli soal transmisi data. Yang ia lihat adalah kambingnya kini mulai menggerak-gerakkan kaki depannya seperti seorang dirigen orkestra, dan kerikil-kerikil di tanah mulai bergetar dan melayang-levitasi kecil mengikuti irama embikannya. Beberapa ekor ayam di kandang sebelah mulai berputar-putar panik, sementara cicak di dinding tampak membeku, terpaku oleh pertunjukan kosmik tersebut.
+
+"Mbek! Sudah, Mbek! Nanti masuk angin!" teriak Pak Solehudin, lebih karena refleks daripada keyakinan bahwa itu akan berhasil.
+
+Tiba-tiba, Mbek Umbra berhenti mengembik. Hening. Kambing itu menoleh pelan ke arah Pak Solehudin dan Profesor. Lalu, dengan suara yang jernih dan jelas—bukan mengembik, tapi suara bariton yang tenang dan berwibawa—ia berkata dalam Bahasa Indonesia baku yang sempurna: "Teori jamur kosmik itu keliru. Ini murni resonansi astrofisika-biologis yang dimodulasi oleh gravitasi kuantum lokal. Dan, Pak Solehudin, kopi Anda terlalu pahit pagi ini."
+
+Pak Solehudin dan Profesor Rembulan Tertawa hanya bisa melongo. Mulut mereka terbuka cukup lebar untuk menangkap laron jika musimnya tiba.
+
+## ## Pasca Pencerahan dan Kehidupan Normal yang Absurd
+
+Setelah malam puncak konjungsi Rasi Bintang Sendok Garpu itu, Mbek Umbra tidak pernah lagi berbicara dalam bahasa manusia. Kemampuan telekinesis kerikilnya juga lenyap seiring memudarnya cahaya konstelasi di langit. Cahaya kehijauan di bulunya meredup menjadi pendaran samar yang hanya terlihat jika lampu dimatikan total dan mata sudah beradaptasi dengan gelap selama minimal 15 menit.
+
+Namun, ia tidak sepenuhnya kembali normal. Mbek Umbra kini memiliki preferensi yang aneh. Ia menolak minum dari ember biasa dan hanya mau minum jika airnya disajikan dalam cangkir teh porselen bermotif bunga mawar milik almarhumah istri Pak Solehudin. Ia juga sering kedapatan sedang bersenandung pelan, nada-nadanya mirip komposisi Vivaldi atau Mozart, terutama saat sedang mencerna makanannya. Dan yang paling membingungkan Pak Solehudin, kambing itu kini bisa memprediksi cuaca dengan akurasi 98%, seringkali hanya dengan mengendus arah angin atau mengamati pola terbang capung.
+
+Profesor Rembulan Tertawa mendeklarasikan ekspedisinya sebagai "sukses besar yang ambigu". Ia mengemas kembali peralatan anehnya, meninggalkan setumpuk grafik dan diagram rumit yang tidak dimengerti siapa pun, termasuk dirinya sendiri. "Data ini akan merevolusi pemahaman kita tentang interaksi fauna terestrial dengan fenomena selestial minor!" katanya penuh semangat sebelum pergi, berjanji akan kembali dalam 17,3 tahun dengan "Spektrometer Kesadaran Kambing Generasi Berikutnya". Ia juga meninggalkan sebuah catatan kecil untuk Mbek Umbra, berisi persamaan matematika kompleks yang ia harap bisa "dibalas" oleh sang kambing pada konjungsi berikutnya.
+
+Pak Solehudin, setelah beberapa hari mencoba memahami apa yang terjadi, akhirnya mengangkat bahu. Hidup di Desa Gembiraloka memang penuh kejutan. Memiliki kambing yang pernah berbicara, mengerti fisika kuantum, dan kini menjadi ahli meteorologi swasta hanyalah satu lagi keanehan dalam daftar panjang. Ia memutuskan untuk menerima Mbek Umbra apa adanya. Setidaknya, prediksi cuaca kambing itu sangat berguna untuk menentukan kapan harus menjemur kerupuk atau kapan sebaiknya membawa payung saat pergi ke warung kopi.
+
+Teori jamur kosmik Profesor Rembulan Tertawa terbukti salah. Jamur ungu berpendar itu, setelah dianalisis lebih lanjut oleh Pak Solehudin (dengan cara mencicipi sedikit dan menyimpulkan rasanya "seperti kaus kaki basah"), ternyata hanyalah jamur biasa yang kebetulan tumbuh di tempat yang lembap dan disinari bulan. Keanehan Mbek Umbra murni disebabkan oleh kombinasi unik cahaya bulan purnama dan energi misterius dari Rasi Bintang Sendok Garpu.
+
+Kehidupan di Desa Gembiraloka kembali berjalan seperti biasa, atau setidaknya, senormal yang bisa diharapkan dari tempat itu. Pak Solehudin tetap menyeruput kopi tubruknya, Mbek Umbra tetap memberikan prediksi cuaca sambil sesekali bersenandung klasik, dan penduduk desa lainnya tetap sibuk dengan urusan mereka masing-masing yang tak kalah absurdnya.
+
+Suatu pagi, Pak Solehudin menemukan sebuah objek aneh di dekat kandang Mbek Umbra. Sebuah bongkahan keju kambing—yang entah bagaimana dibuat oleh Mbek Umbra sendiri—terukir dengan presisi luar biasa membentuk miniatur wajah Pak Solehudin, lengkap dengan kerutan di dahi dan ekspresi bingung yang khas. Mbek Umbra sendiri sedang asyik mengunyah rumput, menatap ke langit timur seolah menunggu sesuatu. Mungkin menunggu sarapan, atau mungkin menunggu kembalinya Rasi Bintang Sendok Garpu 17 tahun lagi. Siapa tahu? Di Desa Gembiraloka, apa saja bisa terjadi.
+
+---
+**Illustration:** "An Indonesian goat named Mbek Umbra glowing faintly green under a bright full moon and a constellation shaped like a giant spoon and fork. The goat is standing on its hind legs, arranging small pebbles into a complex geometric pattern on the ground with its front hooves. Nearby, its owner, Pak Solehudin (an older Indonesian man in sarong and peci), looks bewildered, holding an empty coffee cup. Next to him, Profesor Rembulan Tertawa (eccentric scientist with mismatched glasses and wild white hair) excitedly adjusts a bizarre antenna made of spoons and wires pointed at the goat."

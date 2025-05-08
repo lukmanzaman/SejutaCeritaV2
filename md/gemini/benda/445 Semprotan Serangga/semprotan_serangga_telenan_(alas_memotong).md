@@ -1,0 +1,42 @@
+# Opera Sabun di Atas Serat Kayu
+
+## Epidemi Kecil di Zona Steril
+
+Barnaby Grumple bukanlah tipe orang yang bisa diajak kompromi soal kebersihan. Dapurnya bukan sekadar bersih; ia mencapai tingkat kemurnian yang membuat laboratorium penelitian terlihat seperti tempat pembuangan akhir. Debu tidak berani masuk tanpa izin tertulis, dan bakteri hanya diizinkan melintas jika mereka mengenakan sepatu bot mini steril. Pusat dari kuil kebersihan ini adalah sebuah telenan kayu. Bukan sembarang telenan, tentu saja. Ini adalah "Mahakarya Ketenangan", begitu Barnaby menyebutnya, terbuat dari kayu eksotis yang diklaim penjualnya berasal dari Pohon Bisikan Kalimantan—pohon yang, menurut legenda (yang kemungkinan besar diciptakan oleh penjual itu sendiri saat makan siang), hanya berbisik ketika tidak ada orang yang mendengarkan.
+
+Masalah dimulai pada suatu Selasa pagi yang cerah dan steril. Seekor serangga. Bukan serangga biasa yang menjijikkan seperti kecoak atau lalat buah yang setidaknya punya kesopanan untuk terlihat bersalah saat terciduk. Serangga ini kecil, berwarna perak metalik, dan bergerak dengan pola zig-zag yang membingungkan, seolah-olah sedang mencoba mengingat di mana ia memarkir pesawat mikroskopisnya. Dan yang paling aneh, serangga itu tampaknya hanya tertarik pada satu hal: telenan Mahakarya Ketenangan milik Barnaby.
+
+Barnaby, setelah pulih dari kejutan awal (yang melibatkan serangkaian tarikan napas dalam dan pemeriksaan denyut nadi), segera mengambil senjata andalannya: sekaleng semprotan serangga "Anti-Ants Annihilator 3000". Slogan di kaleng itu menjanjikan "pemusnahan total bagi semua yang merayap, merangkak, atau sekadar tampak mencurigakan". Barnaby menyemprotkan awan kimia beraroma lemon agresif ke arah makhluk kecil itu. Serangga itu berhenti sejenak, tampak mempertimbangkan situasinya, lalu melanjutkan pola zig-zagnya seolah-olah semprotan itu hanyalah embun pagi yang menyegarkan.
+
+## Konsultasi dan Kebingungan Profesional
+
+Hari-hari berikutnya menjadi siklus yang membuat frustrasi. Semakin banyak serangga perak muncul, semuanya berpatroli di sekitar atau di atas telenan kayu itu, mengabaikan setiap jebakan lem, semprotan beracun, dan bahkan tatapan mengancam dari Barnaby. Mereka seolah kebal, mungkin bahkan sedikit terhibur.
+
+Dalam keputusasaan, Barnaby berkonsultasi dengan Brenda, tetangga sebelah rumahnya yang pendapatnya tentang segala hal biasanya sama bermanfaatnya dengan instruksi perakitan furnitur dalam bahasa Swedia Kuno. "Oh, Barnaby," kata Brenda sambil menyeruput teh herbal yang baunya seperti kaus kaki basah, "Itu pasti energi negatif. Telenanmu mungkin terletak di garis ley yang buruk. Coba pindahkan tiga sentimeter ke kiri dan taburi garam Himalaya." Barnaby, meskipun skeptis, mencoba saran itu. Hasilnya? Serangga-serangga itu sekarang berzig-zag tiga sentimeter ke kiri.
+
+Langkah berikutnya adalah memanggil profesional. Pak Slamet dari "Basmi Tuntas Jaya Abadi" tiba dengan seragam yang sedikit kusut dan ekspresi wajah yang menunjukkan bahwa ia lebih suka berada di tempat lain, mungkin di planet lain. Setelah pemeriksaan singkat yang melibatkan lebih banyak mendesah daripada mengamati, Pak Slamet menyatakan, "Hmm, ini aneh. Belum pernah lihat yang seperti ini." Ia kemudian menyemprotkan sesuatu dari tabung logam besar yang berbau seperti campuran pemutih dan penyesalan. Serangga-serangga itu, sekali lagi, tampak tidak terpengaruh. Mereka malah terlihat sedikit lebih berkilau. "Mungkin mereka mutan," gumam Pak Slamet, lebih tertarik pada toples kue kering di meja Barnaby. "Atau mungkin telenan Anda mengandung feromon serangga alien. Pernah coba dicuci pakai cuka?" Setelah menghabiskan setengah toples kue kering dan memberikan tagihan yang jumlahnya bisa membeli telenan baru (yang terbuat dari emas solid, mungkin), Pak Slamet pergi, meninggalkan Barnaby dengan lebih banyak pertanyaan daripada jawaban, dan dapur yang berbau seperti salad dressing yang salah.
+
+## Eksperimen Putus Asa dan Pencerahan yang Berdengung
+
+Barnaby mulai curiga pada telenannya. Mungkinkah kayu Pohon Bisikan Kalimantan ini memang memiliki sifat aneh? Mungkinkah ia diam-diam menyiarkan undangan pesta ke komunitas serangga perak metalik intergalaksi? Teori-teori semakin liar.
+
+Suatu malam, didorong oleh kurang tidur dan terlalu banyak kafein, Barnaby memutuskan untuk melakukan tindakan drastis. Dia mengambil kaleng "Anti-Ants Annihilator 3000" yang setia namun tidak efektif itu. "Baiklah, Mahakarya Ketenangan," bisiknya pada telenan, "Jika kau tidak bisa mengusir mereka, mungkin kau bisa menyerap mereka!" Dengan tekad seorang ilmuwan gila yang kehabisan pilihan, dia menyemprotkan seluruh isi kaleng langsung ke permukaan kayu telenan itu.
+
+Awalnya tidak terjadi apa-apa. Kemudian, sesuatu yang aneh terjadi. Serangga-serangga perak itu tidak mati. Mereka tidak lari. Sebaliknya, mereka tampak... meleleh? Mereka bergetar hebat, lalu perlahan-lahan terserap ke dalam serat kayu telenan, meninggalkan kilauan samar di permukaannya. Dan kemudian, telenan itu mulai mengeluarkan suara. Dengungan lembut, bernada rendah, seperti kulkas yang sedang bermeditasi. Disertai aroma pinus sintetis yang sangat kuat, jauh lebih kuat dari aroma lemon semprotan itu.
+
+Tepat pada saat itu, bel pintu berbunyi. Itu Pak Slamet, kembali dengan ekspresi malu-malu. "Maaf, Pak Barnaby," katanya, "Saya rasa saya ketinggalan... topi saya..." Matanya kemudian tertuju pada telenan yang kini berdengung dan beraroma aneh di atas meja. Ekspresi kebingungannya berubah menjadi pencerahan yang tiba-tiba, seolah bola lampu kartun baru saja meledak di atas kepalanya.
+
+"Astaga!" seru Pak Slamet, lupa soal topinya. "Saya ingat sekarang! Ada memo internal yang saya abaikan minggu lalu! Anti-Ants Annihilator 3000—mereka baru saja mengubah formulanya! Ada peringatan kecil tentang efek samping yang sangat langka jika digunakan secara berlebihan pada jenis kayu tertentu, terutama kayu eksotis yang memiliki struktur selular... unik."
+
+Dia mendekati telenan itu, mengendusnya dengan hati-hati. "Ini dia! Formula baru itu mengandung 'Partikel Perak Stabilisasi Nano'. Pada sebagian besar permukaan, tidak apa-apa. Tapi pada kayu seperti... seperti ini,"—dia menunjuk telenan itu—"kayu yang punya resonansi bio-elektrik aneh seperti Pohon Bisikan Kalimantan, partikel nano itu bereaksi dengan debu organik mikroskopis di udara. Ia tidak membunuh serangga, Pak Barnaby. Ia *menciptakan* mereka! Pseudo-serangga fotokimiawi! Dan mereka tertarik pada frekuensi dengungan kayu ini!"
+
+Barnaby menatap telenannya, lalu ke kaleng semprotan yang kosong, lalu ke Pak Slamet. Serangga itu tidak pernah nyata. Mereka adalah produk sampingan dari usahanya sendiri untuk mencapai kebersihan absolut. Semprotan itu adalah masalah sekaligus solusi yang gagal total.
+
+## Epilog Beraroma Pinus
+
+Jadi, Barnaby Grumple dihadapkan pada pilihan. Membuang telenan Mahakarya Ketenangan kesayangannya, artefak dari Pohon Bisikan Kalimantan yang kini berdengung lembut dan berfungsi ganda sebagai pengharum ruangan beraroma pinus abadi, atau hidup selamanya dengan pengetahuan bahwa dapurnya yang steril pernah menjadi tuan rumah bagi opera sabun partikel nano.
+
+Dia menyimpan telenan itu. Kadang-kadang, di malam yang sunyi, dia bersumpah bisa mendengar dengungan itu membentuk melodi samar, mungkin sebuah lagu tentang ironi, kebersihan, dan serangga yang tidak pernah ada. Atau mungkin itu hanya suara kulkasnya. Sulit untuk membedakannya sekarang. Brenda, tentu saja, mengklaim itu adalah arwah pohon yang akhirnya menemukan suaranya, tetapi Barnaby tahu lebih baik. Atau setidaknya, dia pikir dia tahu. Dengan telenan yang berdengung, sulit untuk yakin tentang apa pun lagi.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Grumple, looking utterly bewildered in his hyper-clean kitchen, staring at a wooden cutting board (telenan) that is visibly humming with faint concentric circles radiating from it. Tiny, shimmering silver pseudo-insects hover above the board like a miniature galaxy. Behind him, a pest control guy, Pak Slamet, wearing a slightly askew hat, is scratching his head with a look of dawning, comical realization, holding an empty can of 'Anti-Ants Annihilator 3000'."

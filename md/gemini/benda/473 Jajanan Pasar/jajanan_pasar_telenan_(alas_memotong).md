@@ -1,0 +1,46 @@
+# Papan Keramat dan Kue Ajaib Pak Bejo
+
+### Di Sudut Pasar yang Dilupakan Waktu dan Sanitasi
+
+Pasar Sumber Waras adalah anomali geografis dan temporal. Terjepit di antara gedung pencakar langit yang menjulang angkuh dan sungai keruh yang mengalir lesu membawa beban dosa perkotaan, pasar ini seolah menolak mengakui keberadaan abad ke-21. Di sudutnya yang paling remang, diapit oleh penjual terasi yang aromanya bisa melumpuhkan seekor badak dan kios reparasi jam dinding yang semua jamnya menunjukkan waktu berbeda (dan semuanya salah), berdirilah lapak sederhana milik Pak Bejo.
+
+Pak Bejo adalah spesialis jajanan pasar. Bukan sembarang jajanan pasar, melainkan jenis yang membuat lidah Anda menyanyikan opera tiga babak sementara otak Anda merasa seperti baru saja diajak berdansa waltz oleh seekor alpaka berpakaian tuksedo. Ada klepon yang ledakan gula merahnya terasa seperti supernova mini di mulut, getuk lindri yang lembutnya mengalahkan awan kumulonimbus paling manja, dan yang paling legendaris, kue lupis segitiga yang dibalut parutan kelapa segar. Semuanya tampak biasa saja, bahkan cenderung agak... membosankan. Tapi rasanya? Ah, rasanya adalah argumen paling kuat untuk mempertanyakan realitas itu sendiri.
+
+Rahasia Pak Bejo, demikian bisik-bisik para pelanggan tetapnya yang jumlahnya sedikit tapi fanatik, terletak pada telenan kayu usang yang selalu digunakannya. Telenan itu berwarna cokelat tua, permukaannya penuh goresan pisau yang tak terhitung jumlahnya, dan dihiasi ukiran simbol-simbol aneh yang tampak seperti persilangan antara aksara Kawi kuno dan coretan anak TK yang sedang kesal. Pak Bejo sendiri, seorang pria paruh baya dengan kacamata tebal dan kebiasaan bersiul sumbang lagu dangdut lawas, hanya tersenyum misterius jika ditanya soal telenan itu. "Warisan," jawabnya singkat, sebelum kembali fokus memotong daun pisang dengan presisi seorang ahli bedah saraf.
+
+### Sang Auditor dan Ibu Ketua RT yang Penuh Curiga
+
+Bambang adalah pelanggan setia lupis Pak Bejo. Sebagai seorang auditor junior di Direktorat Jenderal Pajak, hidup Bambang dipenuhi angka, formulir, dan rasa putus asa yang samar-samar. Kue lupis Pak Bejo adalah satu-satunya pelariannya, momen singkat di mana spreadsheet dan peraturan perpajakan terasa jauh seperti galaksi lain. Namun, ada sesuatu tentang lupis itu. Selain rasa manis gurih yang adiktif, ada semacam... efek susulan. Setelah melahap tiga potong lupis (dosis standarnya), Bambang akan merasa sangat rileks, dunia tampak lebih berwarna, dan ia sering lupa di mana memarkir motornya. Efek yang aneh untuk sebuah kue ketan.
+
+Di sisi lain spektrum kewaspadaan, ada Bu Susi, Ketua RT setempat yang menjalankan wilayahnya dengan efisiensi tangan besi seorang diktator negara kecil. Bu Susi tidak percaya pada hal-hal mistis, tapi sangat percaya pada bakteri E. coli. Telenan kayu Pak Bejo yang tampak purba itu adalah duri dalam daging program "Pasar Bersih Bebas Kuman" miliknya. "Itu tidak higienis!" pekiknya suatu pagi sambil menunjuk telenan itu dengan gagang sapu ijuknya. "Kayunya pasti sudah lapuk dan jadi sarang kuman! Jangan-jangan itu kayu dari kuburan!"
+
+Rumor pun menyebar secepat gosip di grup WhatsApp ibu-ibu kompleks. Telenan Pak Bejo bukan sekadar warisan, tapi artefak keramat yang terbuat dari pohon Bodhi tempat Buddha bersemedi, atau mungkin kayu dari bahtera Nabi Nuh, atau (versi paling populer) kayu pohon keramat dari hutan terlarang yang ditebang secara ilegal. Pak Bejo hanya menanggapi rumor itu dengan dengusan geli.
+
+Bambang, dengan naluri auditornya yang terlatih untuk mencium ketidakberesan (biasanya dalam bentuk penggelapan pajak, bukan kekuatan mistis jajanan pasar), mulai melakukan "investigasi" kecil-kecilan. Dia memperhatikan pola: lapak Pak Bejo selalu buka jam 6 pagi dan ludes terjual sebelum jam 7. Para pembelinya, setelah menyantap jajanan, tampak berjalan dengan langkah ringan dan senyum kosong, seolah baru saja mendapat pencerahan spiritual atau sekadar lupa alamat rumah.
+
+Suatu hari, saat Pak Bejo sedang sibuk melayani pelanggan lain, Bambang tanpa sengaja melihat secarik kertas lusuh terjatuh dari saku celemek Pak Bejo. Itu adalah catatan resep, ditulis dengan tangan gemetar, sebagian besar berisi instruksi standar (santan, gula merah, daun pandan), tapi ada beberapa baris yang ditulis menggunakan simbol-simbol aneh, persis seperti ukiran di telenan keramat itu. Jantung Bambang berdegup lebih kencang. Ini lebih menarik daripada mengaudit laporan keuangan perusahaan impor-ekspor ikan beku.
+
+### Bunga Bangkai, Sandi Kuno, dan Kebenaran yang Agak Antiklimaks
+
+Berbekal foto ukiran telenan yang diambilnya diam-diam (menggunakan aplikasi *spy cam* murahan di ponselnya) dan catatan resep yang dipungutnya, Bambang menghabiskan akhir pekannya mencoba memecahkan sandi. Setelah berjam-jam membandingkan simbol dengan berbagai aksara kuno, hieroglif Mesir, dan bahkan pola rajutan neneknya, dia akhirnya menemukan kecocokan yang aneh: sandi itu mirip dengan diagram struktur molekul kompleks yang pernah dilihatnya sekilas di jurnal ilmiah online yang tidak sengaja terbuka saat dia mencari "cara menghindari pajak tanpa ketahuan".
+
+Dengan bantuan Google Lens dan sedikit keberuntungan, Bambang berhasil menerjemahkan sandi tersebut. Hasilnya membuatnya ternganga. Bahan rahasia yang membuat jajanan Pak Bejo begitu fenomenal bukanlah sihir atau kayu keramat. Itu adalah... serbuk sari dari bunga *Amorphophallus titanum*, alias Bunga Bangkai Raksasa.
+
+Resep itu, yang ternyata ditulis oleh kakek buyut Pak Bejo (seorang botanis eksentrik yang menghabiskan hidupnya meneliti flora aneh di pedalaman Sumatera), menjelaskan dengan detail cara mengolah serbuk sari tersebut agar aman dikonsumsi dalam dosis mikro. Efeknya? Euforia ringan, relaksasi otot, peningkatan persepsi warna, dan amnesia jangka pendek ringan. Persis seperti yang Bambang rasakan setelah makan lupis.
+
+Dan telenan itu? Bukan keramat. Bukan mistis. Itu hanyalah contekan visual. Ukiran-ukiran aneh itu adalah panduan mnemonik yang dibuat si kakek buyut agar Pak Bejo (yang mewarisi sifat pelupa kakek buyutnya) tidak salah menakar dosis serbuk sari bunga bangkai. Satu ukiran spiral berarti sejumput kecil untuk adonan klepon, dua garis sejajar berarti dua jumput untuk getuk, dan simbol segitiga rumit itu? Dosis khusus untuk lupis, takaran yang paling "nendang". Pak Bejo sendiri tidak tahu menahu soal efek psikoaktif itu; dia hanya tahu resep warisan ini menghasilkan jajanan terenak di dunia. Dia pikir serbuk sari itu semacam penyedap rasa eksotis saja.
+
+### Audit Rasa dan Akhir yang Biasa Saja
+
+Saat Bu Susi akhirnya berhasil menggalang kekuatan penuh (terdiri dari dua petugas kesehatan magang yang tampak bosan dan seorang polisi lalu lintas yang nyasar), penggerebekan lapak Pak Bejo berakhir antiklimaks. Lapaknya, meskipun sederhana, ternyata bersih luar biasa. Pak Bejo, dengan polosnya, menunjukkan semua bahan-bahannya, termasuk toples kecil berisi "bumbu rahasia warisan" (serbuk sari bunga bangkai) yang diberi label "Tepung Ketan Super Spesial". Petugas kesehatan hanya mengangguk-angguk, tidak melihat ada yang aneh.
+
+Bambang, yang menyaksikan drama itu dari kejauhan sambil mengunyah onde-onde (yang untungnya tidak mengandung serbuk sari), mendekati Pak Bejo setelah suasana reda. Dia tidak tega melaporkan kakek tua baik hati itu. Sebagai auditor, dia tahu ada cara lain untuk "menyelesaikan" masalah ini.
+
+"Pak," kata Bambang hati-hati, "Resep warisan Bapak ini... mungkin perlu sedikit 'penyesuaian' agar sesuai standar keamanan pangan modern."
+
+Setelah penjelasan panjang lebar (yang disederhanakan agar tidak membuat Pak Bejo panik), Pak Bejo setuju untuk mengganti serbuk sari bunga bangkai dengan bahan lain yang legal dan aman, meskipun harganya jauh lebih mahal. Bambang menyarankan ekstrak vanila organik dari perkebunan terpencil di Papua yang konon hanya dipanen saat bulan purnama oleh biarawan bisu. Pak Bejo setuju saja, yang penting dia bisa terus berjualan tanpa diganggu Bu Susi.
+
+Jajanan Pak Bejo kini rasanya sedikit berbeda. Tetap enak, sangat enak malah, tapi tanpa tendangan euforia dan efek lupa parkir motor. Bu Susi masih sesekali melirik curiga ke arah telenan kayu itu, yakin ada sesuatu yang belum terungkap. Bambang, meskipun lega telah melakukan "audit" yang benar, kadang-kadang masih berdiri termangu di depan lapak Pak Bejo, merindukan sensasi waltz bersama alpaka imajiner setelah menyantap lupis spesial versi lama. Hidup di kota metropolitan memang penuh tekanan, dan kadang, sedikit serbuk sari bunga bangkai adalah yang kita butuhkan. Tapi tentu saja, itu ilegal dan mungkin tidak higienis. Mungkin.
+
+---
+**Illustration:** "An old, eccentric Indonesian street food vendor (Pak Bejo) absentmindedly using a heavily carved, ancient-looking wooden cutting board (telenan) to prepare colorful traditional snacks (jajanan pasar), while a skeptical-looking junior tax auditor (Bambang) stares intensely at a piece of lupis cake as if trying to audit its ingredients, and a stern neighborhood chief (Bu Susi) watches from the background holding a broom like a weapon. The market stall is slightly chaotic and dimly lit, with bizarre symbols subtly glowing on the cutting board."

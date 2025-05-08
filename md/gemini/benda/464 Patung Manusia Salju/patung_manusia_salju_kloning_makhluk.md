@@ -1,0 +1,42 @@
+# Proyeksi Artik Pak Puddleton
+
+## Tentang Kedinginan, Ketenaran Fana, dan Teknologi Reproduksi yang Meragukan
+
+Bernard Puddleton bukanlah tipe orang yang mudah menyerah pada entropi, terutama jika entropi itu mengancam karya agung musiman miliknya: sesosok manusia salju yang ia beri nama, dengan sedikit ironi yang hanya dipahami dirinya sendiri, Percival. Percival berdiri tegak di halaman depan rumah Bernard yang terawat rapi (meskipun sedikit terlalu simetris untuk selera kebanyakan orang), sebuah monumen fana untuk kesabaran, seni menggulung bola salju, dan ketersediaan wortel berkualitas baik untuk hidung. Masalahnya, tentu saja, adalah matahari. Benda langit pengganggu itu punya kebiasaan buruk muncul setelah badai salju, memancarkan foton-fotonnya yang melelehkan dengan sembrono, seolah tidak peduli pada kerapuhan seni krio-struktural.
+
+Di sinilah letak dilema Bernard. Setiap tahun, ia menciptakan Percival yang sempurna, hanya untuk menyaksikan peluruhan lambatnya menjadi genangan air yang menyedihkan. Itu adalah tragedi tahunan yang membuatnya mempertimbangkan untuk pindah ke Antartika, seandainya saja properti di sana tidak begitu sulit dijangkau dan tetangganya tidak cenderung berbulu dan bersirip. Namun, tahun ini berbeda. Bernard memiliki solusi. Solusi itu datang dalam kotak kardus berwarna coklat kusam bertuliskan "Unit Replikasi Personal Kwik-Kopy 3000 – Untuk Keperluan Duplikasi Domestik Non-Esensial". Ia membelinya dari katalog online yang tampaknya lebih mengkhususkan diri pada penjepit kertas berpola flamingo dan kaus kaki yang bisa menyala dalam gelap. Instruksi manualnya, yang diterjemahkan dengan buruk dari bahasa yang mungkin bahkan belum ditemukan, menjanjikan kemampuan untuk menduplikasi "objek berukuran sedang dengan tingkat akurasi yang… memadai". Bernard awalnya berniat menggunakannya untuk mengkloning kaus kaki kirinya yang selalu hilang secara misterius (ia curiga mesin cucinya memiliki portal mini ke dimensi khusus kaus kaki ganjil), tetapi kini ia melihat potensi yang jauh lebih besar.
+
+## Upaya Pertama dan Penyimpangan Protokol Pendinginan
+
+Saat sinar matahari pertama yang berbahaya mulai menjilat topi Percival, Bernard beraksi. Ia menyeret Kwik-Kopy 3000 ke halaman depan, mengabaikan pandangan bingung dari Nyonya Higgins di seberang jalan yang sedang memangkas bunga mawarnya yang entah bagaimana selalu mekar bahkan di tengah musim dingin (Bernard punya teori tentang pupuk radioaktif, tapi itu cerita lain). Dengan hati-hati, ia memindai Percival dari setiap sudut, kabel-kabel berdengung pelan, lampu indikator berkedip dalam pola yang tampaknya acak tetapi, menurut manual, berarti "Pemrosesan Data Kristal Heksagonal Sedang Berlangsung".
+
+Setelah beberapa menit yang menegangkan, diiringi suara mirip kucing tersedak bola rambut, sebuah replika Percival muncul di platform keluaran mesin. Percival II, begitu Bernard langsung menamainya, tampak identik. Mungkin *terlalu* identik. Matanya yang terbuat dari batu bara menatap lurus ke depan dengan intensitas yang sedikit mengganggu, dan senyum rantingnya tampak membeku dalam ekspresi kepuasan diri yang tidak wajar untuk gumpalan salju beku. Lebih aneh lagi, Percival II mulai *menggigil*. Bukan getaran halus, tetapi getaran hebat seolah-olah ia baru saja minum tiga liter espresso dingin.
+
+"Aneh," gumam Bernard. "Manual tidak menyebutkan efek samping termal tak terduga." Ia memutuskan bahwa mungkin ada sedikit kontaminasi data dari termos teh panas yang ia letakkan terlalu dekat dengan pemindai.
+
+## Eskalasi Replikasi dan Krisis Identitas Krio
+
+Hari berikutnya, matahari bersinar lebih terang. Percival asli mulai menunjukkan tanda-tanda pelunakan struktural di sekitar area hidung wortelnya. Bernard, merasa Percival II tidak cukup mewakili visi artistiknya (dan sedikit terganggu oleh gigilannya yang konstan), memutuskan untuk mencoba lagi. Kali ini, ia memastikan tidak ada minuman panas di dekatnya. Namun, ia lupa memindahkan patung kurcaci taman favoritnya, Gnorman, yang berdiri tak jauh dari sana.
+
+Hasilnya adalah Percival III. Secara umum ia mirip Percival asli, tetapi ada sesuatu yang salah dengan proporsi kepalanya. Sedikit terlalu... runcing. Dan jika Bernard tidak salah lihat, ada pola samar topi kerucut merah yang tercetak di saljunya, seolah-olah mesin Kwik-Kopy 3000 telah memutuskan untuk menambahkan sedikit "karakter" pada duplikat tersebut. Percival III tidak menggigil, tetapi ia memiliki kecenderungan yang mengkhawatirkan untuk perlahan-lahan memutar kepalanya menghadap rumah Nyonya Higgins, terlepas dari bagaimana Bernard memposisikannya.
+
+Masalah sebenarnya dimulai ketika Bernard mencoba membuang Percival II dan III. Ia menghancurkan mereka dengan sekop (proses yang terasa salah secara etis), tetapi keesokan paginya, mereka kembali, berdiri berdampingan di halaman, yang satu menggigil hebat, yang lain menatap tajam ke arah petunia Nyonya Higgins. Bernard memeriksa manual lagi dan menemukan catatan kaki kecil yang terlewatkan: "Fitur Auto-Restore™ aktif secara default untuk mencegah kehilangan data objek berharga (misalnya: kaus kaki favorit). Nonaktifkan melalui menu sub-rutin Z-81 Gamma (memerlukan kata sandi pabrik, dijual terpisah)."
+
+Panik mulai merayap masuk. Setiap upaya untuk memperbaiki situasi hanya memperburuknya. Percobaan kloning keempat menghasilkan Percival IV yang ukurannya hanya separuh tetapi memiliki dua hidung wortel. Percobaan kelima menciptakan gumpalan salju abu-abu yang tampak sedih dan mengeluarkan suara mendesis samar. Halaman depan Bernard kini mulai menyerupai pameran seni avant-garde yang gagal total, menampilkan berbagai interpretasi eksentrik tentang konsep manusia salju.
+
+## Festival Musim Dingin dan Apoteosis Absurditas
+
+Puncaknya datang pada hari Festival Musim Dingin Tahunan Kompleks Perumahan Maple Creek. Panitia festival, yang dipimpin oleh Nyonya Higgins yang selalu curiga, dijadwalkan mengunjungi rumah Bernard untuk menilai "dekorasi musiman" miliknya. Dalam keputusasaan terakhir untuk menciptakan satu saja replika Percival yang sempurna dan normal, Bernard mengutak-atik panel kontrol Kwik-Kopy 3000, secara tidak sengaja menekan tombol besar berwarna merah bertuliskan "Mode Produksi Massal Berkelanjutan – JANGAN DITEKAN KECUALI ANDA BENAR-BENAR YAKIN".
+
+Mesin itu berdengung keras, lampu-lampunya berkedip seperti diskotik mini, dan mulai memuntahkan manusia salju. Lusinan. Semuanya adalah variasi dari Percival III yang berkepala runcing dan menatap tajam, meskipun beberapa di antaranya kini memiliki ukuran yang bervariasi secara acak, dari setinggi lutut hingga hampir setinggi Bernard sendiri. Mereka memenuhi halaman depan, sebuah pasukan beku yang aneh dan tidak serasi, semuanya menatap ke arah yang berbeda (kecuali yang menatap petunia Nyonya Higgins, mereka sangat konsisten).
+
+Tepat pada saat itulah mobil panitia festival berhenti di depan rumah Bernard. Nyonya Higgins keluar, diikuti oleh dua anggota panitia lainnya, wajah mereka berubah dari antisipasi meriah menjadi kebingungan total, lalu horor samar.
+
+"Bernard," kata Nyonya Higgins, suaranya tegang. "Apa... *ini*?"
+
+Bernard, dikelilingi oleh pasukan klon manusia saljunya yang absurd, hanya bisa tersenyum lemah. "Ah, ini? Ini... eh... instalasi seni kinetik es interaktif," katanya, mencoba terdengar meyakinkan. "Menjelajahi tema multiplisitas identitas dalam lanskap perkotaan yang dingin. Sangat metaforis."
+
+Salah satu Percival mini berkepala runcing tiba-tiba jatuh dan pecah berkeping-keping di trotoar. Nyonya Higgins pingsan. Percival asli, yang asli dan satu-satunya, telah meleleh menjadi genangan air yang tenang di bawah sinar matahari musim dingin, sama sekali tidak menyadari kekacauan eksistensial yang disebabkan oleh upaya untuk melestarikannya. Bernard menghela napas. Mungkin tahun depan ia akan mencoba membuat patung es saja. Atau mungkin pindah ke tempat yang tidak ada musim dinginnya. Dan jelas, membuang Kwik-Kopy 3000 itu. Jika bisa.
+
+---
+**Illustration:** "A suburban front lawn overrun by dozens of slightly malformed snowmen of varying sizes. One snowman shivers violently, another has a faint imprint of a gnome hat, another has two carrot noses. In the middle stands a bewildered man in a thick sweater next to a bizarre, boxy machine labeled 'Kwik-Kopy 3000' with blinking lights. A woman has fainted dramatically on the sidewalk in the foreground. The overall style should be humorous and slightly chaotic, capturing the absurdity of the scene in a cartoonish way."

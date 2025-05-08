@@ -1,0 +1,78 @@
+# Ode untuk Termos Ungu dan Ekor Berang-Berang Sintetis
+
+Di Kota Riuh Rendah, sebuah metropolis yang terkenal karena trotoarnya yang secara misterius berpindah tempat setiap Selasa ketiga dan sistem penomoran rumah yang tampaknya didasarkan pada konstelasi bintang yang belum ditemukan, hiduplah seekor maskot. Bukan sembarang maskot, melainkan Bram si Berang-Berang, perwakilan resmi dari Selai Kacang Cap Jempol Kaki, sebuah merek yang popularitasnya bersaing ketat dengan kaus kaki bekas dan air keran rasa timah. Di dalam kostum berang-berang berwarna cokelat kusam itu ada Agus, seorang pria paruh baya yang mulai curiga bahwa puncak kariernya adalah berkeringat di dalam kepala hewan pengerat raksasa sambil membagikan sampel selai kacang yang agak terlalu asin.
+
+Hari itu, seperti banyak hari lainnya, Agus (atau Bram, tergantung tingkat dehidrasi dan disosiasi yang dialaminya) berdiri di dekat persimpangan paling terkenal di kota: Zebra Cross Tak Kasat Mata. Nama itu tidak sepenuhnya metaforis; cat putihnya memang cenderung memudar menjadi ketiadaan di bawah terik matahari tropis, hanya untuk muncul kembali secara ajaib setelah hujan gerimis singkat atau ketika seorang pejabat kota membutuhkan pembenaran anggaran cat jalan. Agus, melalui mata jala di kepala Bram, menyaksikan arus pejalan kaki yang tak henti-hentinya, masing-masing dengan gaya menyeberang yang unik, mulai dari lari panik hingga gaya berjalan santai yang menantang maut. Dia kadang-kadang merasa, mungkin karena kekurangan oksigen di dalam kostum, bahwa ekor sintetisnya memberinya semacam intuisi samar tentang niat pejalan kaki yang paling gegabah. Sebuah kedutan di ujung ekor busa, misalnya, mungkin menandakan seseorang akan melompat ke jalan mengejar topi yang tertiup angin.
+
+## ## Pertemuan Pertama di Aspal Ambigu
+
+Di tengah kerumunan itulah Bu Siti muncul. Seorang wanita tua dengan sanggul perak rapi dan tatapan mata yang setajam pisau cukur yang baru diasah, Bu Siti adalah legenda lokal di antara para pengamat pejalan kaki (sebuah kelompok hobi yang anehnya cukup populer di Kota Riuh Rendah). Keahliannya bukanlah kecepatan atau kelincahan, melainkan semacam ketidakpedulian transendental terhadap lalu lintas. Mobil dan motor tampak melambat atau berbelok secara naluriah di sekitarnya, seolah-olah dia memancarkan medan gaya anti-tabrakan yang ditenagai oleh keyakinan mutlak pada haknya untuk berada di mana saja dia mau, kapan saja dia mau.
+
+Ciri khas Bu Siti lainnya adalah termos ungu metalik yang selalu dibawanya. Termos itu tampak biasa saja, sedikit penyok di satu sisi dan dengan goresan samar di tutupnya yang menyerupai peta Sungai Amazon jika dilihat dari sudut yang sangat spesifik saat bulan purnama. Narator cerita ini merasa perlu menekankan warna ungu termos tersebut – bukan lavender, bukan nila, tetapi ungu yang dalam dan memuaskan, seperti warna terong yang baru saja memenangkan kontes kecantikan sayuran. Penyoknya juga penting; itu bukan penyok biasa akibat jatuh, melainkan penyok yang memiliki karakter, seolah-olah termos itu pernah terlibat dalam duel eskrim melawan teko teh yang terlalu percaya diri.
+
+Hari itu, saat Bram si Berang-Berang sedang merenungkan apakah serat poliester di kostumnya bisa terurai secara hayati atau akan tetap utuh hingga akhir zaman, Bu Siti memutuskan untuk menyeberang Zebra Cross Tak Kasat Mata. Ekor busa Bram berkedut hebat. Agus, di dalam, merasakan firasat buruk – bukan firasat tabrakan (Bu Siti kebal terhadap itu), tetapi firasat yang lebih aneh, sesuatu yang melibatkan selai kacang dan kesalahpahaman antarspesies (maskot dan manusia).
+
+"Hati-hati, Bu!" seru Agus, suaranya teredam oleh kepala berang-berang dan terdengar seperti seseorang mencoba berbicara melalui bantal bulu angsa. Ia mencoba memberi isyarat dengan cakarnya yang besar dan empuk, sebuah gerakan yang lebih mirip upaya menepuk lalat raksasa daripada peringatan.
+
+Bu Siti, tentu saja, mengabaikannya sepenuhnya. Dengan ketenangan seorang biksu Zen yang baru saja menemukan tempat parkir strategis, dia melangkah ke jalan. Sebuah truk pengangkut ayam melaju kencang, klaksonnya meraung seperti dinosaurus yang sakit gigi. Truk itu mengerem mendadak, menghasilkan bunyi decitan yang memekakkan telinga dan kepulan asap dari ban. Ayam-ayam di belakang berkotek panik, mungkin mengira kiamat unggas telah tiba. Bu Siti, tanpa menoleh, terus berjalan, langkahnya mantap dan teratur. Dia mencapai seberang jalan tepat saat lampu lalu lintas (yang sering dianggap sebagai hiasan belaka oleh penduduk setempat) berubah merah padam.
+
+Agus, alias Bram, hanya bisa menganga di dalam kostumnya. Ekornya berhenti berkedut. Firasatnya salah? Atau mungkin... mungkin firasat itu bukan tentang Bu Siti, tapi tentang ayam-ayam yang trauma di dalam truk? Pertanyaan filosofis ini membuatnya pusing, menambah efek sauna di dalam kostum berang-berangnya.
+
+## ## Interupsi Merpati Kompetitif dan Polisi Peluit
+
+Suasana kembali normal (atau senormal mungkin di Kota Riuh Rendah) selama beberapa menit. Bram membagikan beberapa sampel selai kacang lagi, mencoba menjelaskan keunggulan rasa "sedikit gosong" sebagai fitur, bukan bug. Lalu lintas mengalir dengan tingkat kekacauan yang biasa. Tiba-tiba, dari ujung jalan terdengar suara riuh rendah yang berbeda – bukan suara mesin atau klakson, melainkan kepakan sayap kolektif yang memekakkan telinga.
+
+Parade Merpati Balap Tahunan Kota Riuh Rendah sedang berlangsung. Ratusan merpati, beberapa mengenakan helm mini yang dibuat khusus dan nomor balap di punggung mereka, terbang rendah di atas jalan raya, dipandu oleh pemiliknya yang berteriak-teriak memberi semangat dari trotoar. Ini adalah acara besar, setara dengan pacuan kuda bagi mereka yang lebih menyukai unggas yang cenderung buang kotoran di patung pahlawan.
+
+Kehadiran merpati-merpati aerodinamis ini, tentu saja, menyebabkan kekacauan lalu lintas total. Pengemudi melambat untuk menonton, beberapa mencoba memberi makan merpati dari jendela mobil mereka (sebuah praktik yang sangat tidak dianjurkan oleh panitia lomba), yang lain membunyikan klakson dalam upaya sia-sia untuk menakut-nakuti burung-burung itu agar terbang lebih tinggi. Dalam sekejap, Zebra Cross Tak Kasat Mata menjadi zona bencana aviary-otomotif.
+
+Di tengah kekacauan inilah Polisi Cecep muncul. Cecep adalah seorang petugas lalu lintas yang dedikasinya pada pekerjaannya hanya dilampaui oleh obsesinya pada peluitnya. Dia tidak terlalu peduli pada pelanggaran lalu lintas atau keselamatan pejalan kaki; fokus utamanya adalah memastikan peluit logamnya selalu mengkilap, bebas sidik jari, dan mampu menghasilkan nada siulan yang sempurna secara akustik. Hari ini, dia tampak sangat sibuk. Bukan mengatur lalu lintas, tetapi meniup-niup debu imajiner dari peluitnya dan sesekali mendekatkannya ke telinga, seolah-olah mendengarkan rahasia alam semesta yang hanya bisa dibisikkan oleh logam berlubang itu.
+
+Dia melihat Bram si Berang-Berang, lalu ke arah Bu Siti yang entah bagaimana sudah berhasil kembali ke sisi jalan tempat Bram berada, menunggu kesempatan lain untuk menyeberang. Polisi Cecep meniup peluitnya – bukan untuk mengatur lalu lintas, tetapi lebih sebagai semacam salam sonik yang ambigu. Bunyinya melengking dan agak sumbang, mungkin karena terlalu banyak dipoles. Kemudian, dia kembali fokus pada inspeksi peluitnya, mengabaikan kemacetan total yang disebabkan oleh merpati-merpati berhelm.
+
+## ## Misi Penyelamatan yang Tidak Diminta
+
+Agus, terperangkap dalam kostum Bram, mulai merasa kepanasan dan sedikit putus asa. Parade merpati tidak menunjukkan tanda-tanda akan segera berakhir. Matahari bersinar semakin terik, mengubah kostum berang-berangnya menjadi oven portabel berbulu. Di seberang jalan, dia melihat toko es krim favoritnya. Bayangan es krim rasa durian yang dingin dan lembut menari-nari di benaknya. Tapi di antara dia dan surga beku itu ada Bu Siti, yang berdiri dengan tenang di tepi trotoar, memeluk termos ungunya seolah itu adalah artefak suci.
+
+Sebuah ide gila – atau mungkin hanya delirium akibat panas – muncul di benak Agus. Dia adalah Bram si Berang-Berang, maskot Selai Kacang Cap Jempol Kaki! Bukankah tugas maskot untuk membantu masyarakat? Bukankah berang-berang dikenal sebagai pembangun bendungan yang handal, pengatur aliran air yang ulung? Mungkin, hanya mungkin, dia bisa menggunakan "keahlian" berang-berangnya (yang sepenuhnya fiktif dan hanya ada dalam materi promosi selai kacang) untuk membantu Bu Siti menyeberang jalan yang kini menyerupai sungai mobil dan motor yang tersumbat. Ini akan menjadi tindakan kepahlawanan! Atau setidaknya alasan untuk bergerak dan mendapatkan sedikit angin.
+
+"Bu Siti!" teriak Agus lagi, suaranya masih teredam. "Biar saya bantu menyeberang!"
+
+Dia melangkah maju dengan langkah berang-berang yang canggung, cakarnya yang empuk terulur. Niatnya adalah untuk menciptakan semacam "bendungan" manusia (atau lebih tepatnya, berang-berang-manusia) untuk menghentikan arus lalu lintas sejenak.
+
+Bu Siti menoleh padanya, ekspresinya datar. "Tidak perlu, Nak," katanya dengan suara tenang yang anehnya terdengar jelas di tengah kebisingan. "Saya sedang menunggu konfigurasi warna mobil yang tepat."
+
+Agus/Bram berhenti. "Konfigurasi... warna mobil?"
+
+"Ya," jawab Bu Siti dengan sabar, seolah menjelaskan hal yang paling logis di dunia. "Saya hanya menyeberang jika ada setidaknya dua mobil merah, satu mobil biru langit, dan tidak ada mobil kuning lemon dalam jarak pandang dua puluh meter. Hari ini agak sulit karena banyak merpati menghalangi pandangan."
+
+Agus terdiam. Logika Bu Siti begitu spesifik dan absurd sehingga otaknya yang kepanasan tidak mampu memprosesnya. Apakah ini semacam kode rahasia? Ritual mistik? Atau hanya preferensi estetika yang sangat, sangat khusus dalam menghadapi potensi kematian di jalan raya?
+
+Sementara Agus merenungkan misteri kromatik Bu Siti, parade merpati mulai bubar. Burung-burung terakhir melesat pergi, meninggalkan jalanan yang masih macet parah tetapi setidaknya bebas dari unggas terbang rendah. Ini adalah kesempatan!
+
+Tanpa menunggu persetujuan Bu Siti, Bram si Berang-Berang melompat ke depan, mengayunkan lengannya yang besar dalam gerakan "berhenti" yang agung. "BERHENTI!" raungnya, berharap otoritas kostumnya akan dihormati.
+
+Beberapa pengemudi memang sedikit melambat, lebih karena kebingungan melihat berang-berang raksasa melompat ke jalan daripada karena patuh. Namun, sebuah sepeda motor matic berwarna pink permen, yang dikendarai oleh seorang pemuda yang tampaknya terlambat untuk kelas aerobik, tidak melihat Bram. Atau mungkin melihatnya, tetapi menganggapnya sebagai halusinasi panas.
+
+## ## Klimaks Kelereng dan Kesalahpahaman Heroik
+
+Sepeda motor itu meliuk untuk menghindari Bram, tetapi dalam prosesnya menyenggol lengan Bu Siti yang sedang memegang termos ungunya. Termos itu terlepas dari genggamannya, terbang sejenak di udara dalam gerakan lambat yang dramatis (setidaknya menurut narator yang cenderung melebih-lebihkan hal-hal sepele), sebelum mendarat dengan bunyi 'klang' yang keras di tengah Zebra Cross Tak Kasat Mata.
+
+Tutupnya terlepas.
+
+Namun, yang keluar bukanlah teh panas, kopi, atau bahkan air putih. Yang keluar dari termos ungu metalik Bu Siti adalah rentetan kelereng. Puluhan, mungkin ratusan, kelereng kaca berwarna-warni yang mengkilap tumpah ruah ke aspal, memantul dan menggelinding ke segala arah seperti pasukan mini yang menyerbu persimpangan.
+
+Efeknya seketika. Ban depan sepeda motor matic pink itu mengenai beberapa kelereng, menyebabkan pengendara kehilangan keseimbangan dan tergelincir dengan anggun (jika tergelincir bisa dianggap anggun) ke tumpukan karung berisi gabah yang secara kebetulan diletakkan di pinggir jalan oleh pedagang yang tidak diketahui. Mobil di belakangnya mengerem mendadak untuk menghindari kelereng, menyebabkan reaksi berantai pengereman mendadak. Klakson bersahut-sahutan. Dalam beberapa detik, seluruh persimpangan terhenti total, bukan karena Bram si Berang-Berang, tetapi karena invasi kelereng yang tak terduga.
+
+Di tengah kekacauan itu, Bu Siti, dengan ketenangan yang sama seperti sebelumnya, melangkah maju. Dia dengan hati-hati melangkahi kelereng-kelereng yang bertebaran, seolah-olah itu adalah bagian dari permainan lompat tali kosmik. Dia mencapai sisi jalan yang lain tanpa cedera, bahkan tanpa sehelai rambut pun keluar dari sanggul peraknya. Dia berhenti sejenak, melihat kembali ke arah termosnya yang tergeletak di jalan, lalu mengangkat bahu sedikit dan melanjutkan perjalanannya, mungkin menuju toko yang menjual kelereng pengganti. Keberadaan kelereng di termosnya tidak pernah dijelaskan dan mungkin memang tidak memerlukan penjelasan dalam logika Kota Riuh Rendah. Narator menduga itu adalah bagian dari sistem pemberat pribadi atau mungkin hobi rahasia mengoleksi kelereng dengan tingkat kemulusan tertentu.
+
+Sementara itu, Bram si Berang-Berang berdiri terpaku di tengah jalan, dikelilingi oleh mobil-mobil yang berhenti dan kelereng-kelereng yang berkilauan. Beberapa pengemudi, yang tidak melihat insiden termos dengan jelas, mulai bertepuk tangan. "Hidup Berang-Berang!" teriak seseorang dari dalam bajaj. "Dia menghentikan lalu lintas untuk menyelamatkan nenek itu!"
+
+Polisi Cecep, yang akhirnya terusik dari ritual pembersihan peluitnya oleh suara decitan ban dan rentetan kelereng, mendekat. Dia tidak menilang siapa pun. Sebaliknya, dia berjongkok dan mulai memunguti kelereng satu per satu dengan sangat hati-hati, memasukkannya ke dalam kantong plastik bening yang entah dari mana munculnya. "Barang bukti," gumamnya pada dirinya sendiri, meskipun tidak jelas kejahatan apa yang sedang diselidiki. Mungkin kejahatan terhadap fisika gesekan.
+
+Agus, di dalam kostum Bram, merasa sangat bingung. Dia tidak melakukan apa-apa, namun sekarang dia dianggap pahlawan lokal. Perwakilan dari Selai Kacang Cap Jempol Kaki datang tergopoh-gopoh, memberinya bonus berupa voucher selai kacang senilai satu bulan (yang ironisnya tidak terlalu diinginkan Agus) dan menepuk-nepuk kepala berang-berangnya dengan bangga.
+
+Saat matahari mulai terbenam, mewarnai langit Kota Riuh Rendah dengan nuansa ungu yang mengingatkan pada termos Bu Siti, Agus/Bram berdiri di trotoar, memegang voucher selai kacangnya. Dia menatap Zebra Cross Tak Kasat Mata, yang kini sebagian besar sudah bersih dari kelereng berkat ketekunan Polisi Cecep. Dia merenungkan hari itu: firasat ekor busa, parade merpati, logika warna mobil Bu Siti, dan klimaks kelereng yang absurd. Mungkin, pikirnya, menjadi maskot berang-berang untuk selai kacang yang biasa-biasa saja tidaklah seburuk itu. Setidaknya, tidak pernah membosankan. Dan siapa tahu, mungkin besok ekornya akan memberinya firasat tentang harga saham atau pemenang lomba makan kerupuk berikutnya. Kemungkinan-kemungkinan di Kota Riuh Rendah selalu tak terbatas dan seringkali tidak masuk akal.
+
+---
+**Illustration:** "A slightly heat-exhausted person in a large, slightly shabby beaver mascot costume (Bram si Berang-Berang) standing awkwardly in the middle of a chaotic Indonesian street crossing (Zebra Cross Tak Kasat Mata). Colorful glass marbles are scattered all over the asphalt. In the background, an elderly woman (Bu Siti) calmly walks away on the sidewalk holding nothing, while a traffic police officer (Polisi Cecep) is meticulously picking up the marbles one by one, ignoring the mild traffic jam caused by stopped, confused vehicles and a few stray pigeons wearing tiny helmets."

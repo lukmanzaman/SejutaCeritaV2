@@ -1,0 +1,36 @@
+# Nusantara Cacing Sentosa Jaya
+
+## Di Mana Kenang-kenangan Bertemu Kegemburan
+
+Pusat Oleh-Oleh Khas Nusantara Gemah Ripah Loh Jinawi Jaya Abadi Sentosa Selamanya (atau disingkat POKNGRJAS untuk kemudahan birokrasi dan kesulitan penyebutan) terletak persis di tikungan jalan yang sepertinya sengaja dirancang oleh dewan tata kota yang sedang mengalami krisis paruh baya. Bangunannya sendiri tampak seperti hasil perselingkuhan arsitektur antara rumah joglo yang lelah dan gudang seng yang ambisius. Di dalamnya, berjajar rak-rak reyot yang memamerkan koleksi kenang-kenangan yang tampaknya dikurasi oleh seseorang yang memiliki pemahaman unik tentang apa yang diinginkan turis: gantungan kunci berbentuk cabai rawit ukuran jumbo, kaos oblong bertuliskan "Saya ke [Nama Kota Terdekat] dan yang Saya Dapatkan Hanyalah Kaos Oblong Payah Ini", dan serangkaian patung tanah liat yang bentuknya ambigu antara hewan ternak lokal dan hasil kecelakaan industri keramik.
+
+Penanggung jawab tunggal atas kerajaan cinderamata ini adalah Barnabas Puspito, seorang pria yang pembawaannya mengingatkan pada bantal sofa yang sudah terlalu lama diduduki. Hari-harinya dihabiskan dengan rutinitas yang presisi nan membosankan: membuka toko tepat pukul 08:17 (karena angka 17 dianggap membawa hoki secara marjinal), mengelap debu dari patung-patung ambigu dengan lap yang ambigu pula kebersihannya, dan menatap nanar ke arah jalanan, menunggu bus pariwisata yang entah kenapa selalu memilih berhenti di toko sebelah yang menjual es kelapa muda dengan sedotan warna-warni.
+
+Namun, di balik fasad kelesuan dan debu abadi, POKNGRJAS menyimpan rahasia yang jauh lebih licin dan menggeliat daripada sekadar manajemen inventaris yang buruk. Rahasia itu berdenyut pelan di bawah lantai keramik pecah-pecah toko, sebuah aktivitas terorganisir yang membuat kerumitan birokrasi pengadaan barang dan jasa pemerintah tampak seperti permainan congklak anak TK.
+
+## Simfoni Subterranean dan Keluhan Pelanggan
+
+Barnabas sering mendengar suara dengungan rendah dari bawah tanah. Awalnya ia mengira itu suara kulkas minuman tua di pojok, atau mungkin pipa ledeng yang sedang merencanakan pemberontakan. Tapi suara itu terlalu ritmis, terlalu... terstruktur. Kadang disertai getaran halus yang membuat miniatur candi Borobudur dari resin di rak paling atas bergoyang seirama mars pemakaman. "Pasti tikus," gumam Barnabas pada suatu Selasa pagi yang gerah, sambil menyemprotkan cairan pembasmi serangga aroma melati ke kolong rak display batik tulis motif mega mendung versus parang rusak. Ia tidak tahu betapa jauhnya ia dari kebenaran, secara harfiah dan kiasan.
+
+Pelanggan yang sesekali mampir pun seringkali berperilaku ganjil. Mereka bukan turis biasa yang mencari magnet kulkas atau topi pantai murahan. Seorang wanita paruh baya berpenampilan necis pernah bertanya dengan nada mendesak, "Apakah Anda punya sampel tanah dari kedalaman tepat 1.7 meter di bawah pohon beringin alun-alun? Saya butuh yang kandungan humusnya di atas 32.4%." Barnabas, yang pengetahuan agrikulturnya terbatas pada membedakan kangkung dan bayam (itupun sering salah), hanya bisa menyodorkan sekantong kecil pasir pantai berglitter yang diberi label "Tanah Ajaib Pengusir Galau". Anehnya, wanita itu membelinya tanpa protes.
+
+Di lain waktu, seorang pria berjanggut lebat yang mengaku sebagai ahli feng shui geologi menghabiskan dua jam mengetuk-ngetuk lantai toko dengan tongkat bambu, sesekali bergumam tentang "resonansi cacing yang tidak harmonis". Ia akhirnya membeli sebuah asbak keramik berbentuk kura-kura, mengklaim bahwa lekukan cangkangnya sempurna untuk "menyeimbangkan aliran energi tanah" di kantornya. Barnabas hanya mengangguk sopan, menghitung uang kembalian, dan menambahkan "Konsultasi Feng Shui Geologi" ke dalam daftar layanan tak resmi toko.
+
+## Penemuan di Balik Rak Kecap Manis Botol Kaca
+
+Semua keanehan ini mencapai puncaknya ketika Barnabas, dalam upaya membersihkan tumpahan kecap manis (botol kaca edisi kolektor, tentu saja), terpaksa menggeser rak paling berat di sudut belakang toko. Rak itu, yang selama ini dianggap menyatu dengan dinding karena usia dan kemalasan, ternyata menutupi sebuah pintu terowongan kecil yang dilapisi lendir tipis berkilauan. Bau tanah basah yang pekat menguar dari lubang tersebut, bersamaan dengan dengungan ritmis yang kini terdengar jelas.
+
+Penasaran (dan sedikit takut kecapnya merembes lebih jauh), Barnabas mengintip ke dalam. Bukan sarang tikus raksasa atau pipa ledeng bocor yang ia temukan. Melainkan sebuah ruang kontrol mini yang dindingnya dilapisi pola-pola rumit dari tanah liat basah. Di tengah ruangan, ribuan cacing tanah bergerak serempak dalam formasi yang membingungkan, menghasilkan dengungan kolektif melalui getaran tubuh mereka. Beberapa cacing tampak sibuk 'mengetik' pada panel kontrol yang terbuat dari jamur berpendar, sementara yang lain menarik tuas-tuas kecil dari akar tanaman. Sebuah layar besar dari lumut yang dirangkai menampilkan data fluktuasi kelembaban tanah regional dan peta pergerakan lempeng tektonik skala mikro.
+
+Ini bukan sekadar koloni cacing biasa. Ini adalah markas besar operasi bawah tanah, sebuah sindikat anelida yang berdedikasi pada... entah apa. Barnabas mundur perlahan, otaknya mencoba memproses pemandangan surealis itu. Gantungan kunci cabai rawit jumbo tiba-tiba terasa sangat, sangat normal.
+
+## Birokrasi Lintas Spesies dan Makna Baru Cinderamata
+
+Keesokan harinya, sebuah catatan ditemukan di meja kasir Barnabas, ditulis dengan tinta lendir di atas daun pisang kering. Isinya instruksi detail dalam bahasa yang tampak seperti campuran sandi morse dan jejak kaki serangga: "Permintaan Mendesak: Tingkatkan pasokan pupuk kompos Grade B+. Koordinat Pengiriman: Di bawah rak kartu pos matahari terbenam. Catatan: Hindari varian dengan kandungan nitrogen berlebih. Hormat Kami, Divisi Aerasi Sektor 7G."
+
+Barnabas menghela napas panjang. Rupanya, jabatannya bukan sekadar penjaga toko oleh-oleh. Ia adalah penghubung antarspesies, fasilitator logistik untuk peradaban cacing tanah yang obsesif terhadap kualitas tanah. Patung-patung ambigu itu? Mungkin alat pemantau seismik. Kaos oblong payah? Kamuflase untuk antena mikro. Dan gantungan kunci cabai? Siapa tahu, mungkin detonator kompos tingkat lanjut.
+
+Hidup Barnabas tidak lagi sama. Ia masih mengelap debu dan menatap jalanan, tapi kini dengan kesadaran baru. Dengungan di bawah lantai bukan lagi gangguan, melainkan irama kerja rekan-rekan bawah tanahnya. Pelanggan aneh bukan lagi sumber kebingungan, melainkan agen lapangan atau kurir antar-dimensi (atau setidaknya, antar-lapisan tanah). POKNGRJAS bukan sekadar toko oleh-oleh; ia adalah kedutaan besar, pusat komando, sekaligus satu-satunya distributor resmi pupuk kompos Grade B+ untuk Sindikat Cacing Tanah Sektor 7G. Dan entah kenapa, pengetahuan ini membuatnya merasa sedikit lebih... gembur.
+
+---
+**Illustration:** "An earthworm wearing a tiny, ill-fitting manager's name tag labeled 'Barnabas' peering confusedly over the counter of a dusty, cluttered Indonesian souvenir shop. Behind the counter, visible through a cracked floor tile, thousands of other earthworms operate a bizarre control panel made of glowing mushrooms and tangled roots, displaying complex soil data charts. The overall style is whimsical, slightly grimy, and absurdly bureaucratic."

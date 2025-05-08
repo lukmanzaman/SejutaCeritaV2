@@ -1,0 +1,48 @@
+# Kromosom Kuskus Kebingungan
+
+## Di Mana Krom Bertemu Fauna (Secara Tidak Sengaja)
+
+Kromoburg bukanlah kota yang akan Anda temukan dalam brosur pariwisata yang menjanjikan pantai berpasir putih atau pegunungan megah yang diselimuti kabut mistis. Tidak, daya tarik utama Kromoburg, jika kata 'daya tarik' bisa digunakan tanpa ironi yang menyakitkan, adalah Pabrik Pelapis Krom Megah Jaya Sentosa (PPKMJS) dan Festival Maskot Tahunan-nya. Keduanya, anehnya, saling terkait dalam ekosistem ekonomi dan sosial kota dengan cara yang hanya bisa dipahami oleh penduduk setempat atau ahli antropologi yang sangat bosan.
+
+Pabrik tersebut, sebuah bangunan bata merah kusam yang terus-menerus mengeluarkan uap berbau samar-samar seperti logam dan penyesalan, adalah jantung industri kota. Ia melapisi segala sesuatu mulai dari bumper mobil hingga sendok garpu edisi terbatas dengan lapisan krom yang, menurut iklan lokal, "lebih berkilau dari masa depan Anda." Festival Maskot, di sisi lain, adalah acara di mana perwakilan fauna lokal (atau setidaknya interpretasi yang sangat longgar tentang fauna lokal) diwujudkan dalam kostum bulu sintetis murahan dan berlomba dalam serangkaian tantangan absurd seperti "Lari Karung Tiga Kaki Sambil Menyeimbangkan Nampan Puding Krom" atau "Tebak Aroma Logam."
+
+Protagonis kita dalam kekacauan berkilauan ini adalah Budi Santoso. Budi bukanlah pahlawan dalam arti tradisional. Dia bahkan bukan karakter pendukung yang menarik. Dia adalah seorang akuntan paruh waktu yang nasib buruknya, dikombinasikan dengan kesalahan birokrasi tingkat kelurahan yang melibatkan formulir pendaftaran yang salah tempat dan cap stempel yang terlalu antusias, membuatnya terjebak dalam peran Maskot Kuskus Berkilau untuk tim Kecamatan Kromojaya Tengah.
+
+Kostum Kuskus Berkilau itu sendiri adalah sebuah tragedi tekstil. Terbuat dari bahan yang terasa seperti campuran karpet bekas dan kesedihan, dengan mata kancing yang juling dan ekor yang terkulai lesu, kostum itu berbau seperti kapur barus dan harapan yang pupus. Budi membencinya dengan intensitas yang biasanya ia simpan untuk audit pajak akhir tahun.
+
+## Insiden Mengkilap yang Tak Terhindarkan
+
+Hari naas itu dimulai seperti hari festival lainnya: dengan Budi menggerutu saat mencoba memasukkan dirinya ke dalam kostum kuskus terkutuk itu, sementara di luar jendela, suara genderang dan pengumuman dari pengeras suara yang pecah sudah mulai mencemari udara pagi. Jadwal hari itu termasuk parade keliling alun-alun dan babak penyisihan "Lempar Gelang Krom ke Tiang Bendera."
+
+Entah bagaimana, di tengah hiruk pikuk persiapan—mungkin karena mencoba menghindari badut lokal yang terkenal suka menyemprotkan air asam krom (lelucon yang tidak pernah lucu)—Budi tersesat. Satu belokan salah di belakang panggung membawanya ke sebuah koridor yang asing, yang kemudian membawanya ke pintu tanpa tanda yang, tentu saja, tidak terkunci. Pintu itu terbuka ke sebuah ruangan yang luas, penuh dengan mesin-mesin mendesis dan tangki-tangki besar yang mengeluarkan uap: jantung operasi PPKMJS, area pelapisan krom.
+
+Sebelum Budi sempat memproses kesalahannya atau bertanya-tanya mengapa keamanan pabrik sepenting ini begitu longgar, seekor kucing—makhluk oranye berbulu lebat yang tampaknya menjadi satu-satunya penjaga keamanan tidak resmi pabrik—melintas, mengejar sesuatu yang tampak seperti tikus berukuran tidak wajar. Dalam kejar-kejaran berkecepatan tinggi itu, si kucing melompat ke panel kontrol yang penuh tombol dan lampu berkedip. Alarm meraung. Lengan robotik raksasa berputar hidup. Dan Budi, si Kuskus Berkilau yang malang, mendapati dirinya disemprot oleh pancaran cairan perak berkilauan dari nosel otomatis.
+
+Ketika kepanikan mereda dan semprotan berhenti, Budi berdiri terpaku. Setengah bagian depan kostum kuskusnya—dari hidung kancing hingga ujung ekornya yang lesu—kini terlapisi lapisan krom yang sempurna dan menyilaukan. Dia tampak seperti hasil persilangan yang mengerikan antara hewan pengerat nokturnal dan pemanggang roti mewah.
+
+## Birokrasi Berkilau dan Kepanikan Logam
+
+Berita tentang "Kuskus Krom" menyebar lebih cepat dari diskon akhir tahun di toko krom lokal. Reaksi awal adalah campuran antara kebingungan, kekhawatiran, dan—di sudut-sudut tertentu kota—sedikit kekaguman yang salah tempat.
+
+Ibu Susi Pelapiswati, manajer pabrik yang rambutnya disasak setinggi menara krom, adalah orang pertama yang tiba di tempat kejadian. Kekhawatiran utamanya bukanlah kondisi Budi (yang sekarang berjuang untuk bergerak di bawah beban tambahan lapisan logam), melainkan potensi tuntutan hukum atas "kerusakan properti maskot" dan kemungkinan kontaminasi silang antara krom industri dan serat kostum murahan. "Apakah asuransi pabrik menanggung insiden terkait fauna palsu?" gumamnya cemas, membolak-balik buku panduan keselamatan kerja yang jelas tidak pernah mengantisipasi skenario seperti ini.
+
+Walikota Herman Kromodiharjo, seorang pria berperut buncit dengan kecintaan yang tidak sehat pada segala sesuatu yang berkilau, justru melihat peluang. "Ini... ini inovasi!" serunya dengan antusiasme yang dibuat-buat. "Kuskus Krom! Simbol sempurna perpaduan antara warisan alam Kromoburg dan keunggulan industri kita! Kita bisa menjadikannya duta krom!"
+
+Sementara itu, para rival Budi di arena maskot mulai menyebarkan rumor. Maskot Belut Listrik (yang kostumnya dilengkapi baterai mobil bekas dan terkenal sering memicu pemadaman listrik lokal) menyarankan bahwa ini adalah aksi publisitas murahan. Maskot Tapir Meragu (yang diperankan oleh seorang filsuf paruh waktu yang selalu mempertanyakan makna eksistensial menjadi tapir) berteori bahwa lapisan krom mungkin memiliki efek psikotropika pada pemakainya. Ini adalah umpan palsu klasik Kromoburg: mengalihkan perhatian dari ketidakbecusan umum ke teori konspirasi yang menarik.
+
+Perdebatan sengit pun terjadi di Balai Kota: apakah Kuskus Krom masih memenuhi syarat untuk berkompetisi? Buku Peraturan Resmi Festival Maskot Kromoburg—sebuah volume setebal batu nisan yang tidak pernah dibaca siapa pun—dibawa keluar dari lemari arsip berdebu. Para pejabat mulai membolak-balik halaman-halamannya yang menguning, mencari pasal yang relevan dengan "modifikasi metalurgi tak terduga pada representasi fauna berlisensi."
+
+## Klausul Terlupakan dan Kemenangan Berat
+
+Setelah berjam-jam perdebatan yang melibatkan argumen tentang definisi "keaslian fauna," persentase cakupan krom yang dapat ditoleransi, dan apakah kuskus secara alami bersifat magnetis (jawabannya tidak), seseorang akhirnya menemukan catatan kaki kecil di halaman 742, bagian XIV, sub-bagian Zeta-9: "Dalam kasus keadaan darurat kilap tak terduga yang tidak disengaja, modifikasi metalik pada eksterior kostum dapat diterima, asalkan formulir persetujuan kontingensi kilap 7B-Krom diajukan dalam waktu 24 jam setelah insiden."
+
+Tentu saja, tidak ada yang pernah mendengar tentang formulir 7B-Krom. Formulir itu mungkin tidak pernah ada. Tapi itu tidak menghentikan Walikota Kromodiharjo. Dengan kecepatan yang mengagumkan, stafnya berhasil merancang, mencetak, dan bahkan memberi materai pada Formulir 7B-Krom dalam waktu kurang dari satu jam. Alasan insiden itu sendiri? Setelah penyelidikan lebih lanjut (yang melibatkan interogasi intensif terhadap kucing pabrik, yang hanya menanggapi dengan mengeong dan meminta makanan), penyebab sebenarnya terungkap: tombol aktivasi darurat mesin pelapis krom secara tidak sengaja ditekan oleh ekor si kucing saat mengejar tikus. Bukan sabotase, bukan aksi publisitas, hanya kekacauan kucing biasa.
+
+Dengan demikian, secara teknis dan birokratis, Kuskus Krom dinyatakan legal. Budi, yang sekarang bergerak dengan kaku seperti ksatria abad pertengahan yang kelebihan berat badan, dipaksa untuk melanjutkan kompetisi. Dia tampil buruk di hampir setiap tantangan. Dia terlalu berat untuk Lari Karung, terlalu kaku untuk Menari Hula Krom, dan pantulan cahayanya menyilaukan juri selama babak "Tatapan Paling Intens."
+
+Namun, di akhir festival, sebuah kejutan terjadi. Para juri, yang mungkin sedikit terpesona oleh kilauan yang tak henti-hentinya atau hanya lelah setelah seharian penuh menilai maskot-maskot aneh, memutuskan untuk menciptakan penghargaan baru di tempat: "Penghargaan Inovasi Maskot Paling Membingungkan dan Berkilau." Dan pemenangnya, tentu saja, adalah Kuskus Krom.
+
+Budi menerima piala (yang, ironisnya, juga dilapisi krom murahan) dengan ekspresi kosong. Dia membenci kemenangannya. Dia membenci krom. Dia membenci kuskus. Dan dia terutama membenci kucing pabrik itu. Saat festival berakhir dan kerumunan bubar, Budi ditinggalkan sendirian di alun-alun, berkilauan di bawah cahaya lampu jalan yang redup, merenungkan nasibnya sebagai maskot logam yang tidak disengaja, terjebak dalam kemuliaan krom yang tidak diinginkan, setidaknya sampai lapisan itu akhirnya terkelupas. Yang menurut Ibu Susi, bisa memakan waktu beberapa abad.
+
+---
+**Illustration:** "A comical scene inside a chaotic chrome plating factory. In the center, a person wearing a very cheap, sad-looking cuscus mascot costume is half-covered in shiny, reflective chrome, looking utterly bewildered. A mischievous orange cat is seen scampering away from a control panel with flashing lights. Steam rises from vats, and stray chrome-plated objects (like a wrench and a rubber chicken) litter the floor. The overall style should be cartoonish and absurd, emphasizing the contrast between the cheap costume and the high-tech (but malfunctioning) environment."

@@ -1,0 +1,42 @@
+# Misteri Lumut Hijau Dan Prediksi Bola Kaca
+
+## Ketika Teknologi Kuno Bertemu Akuakultur Skala Kecil
+
+Pak Bejo menatap keramba ikannya dengan sorot mata yang bisa menyaingi intensitas tatapan elang kelaparan memandang anak ayam yang lengah. Bukan karena ikannya—sekumpulan lele gemuk yang tampak sama bosannya dengan lanskap sekitar empang—melainkan karena prospek bisnisnya terasa sama mengambangnya dengan eceng gondok yang menyumbat saluran irigasi di ujung desa. Lele-lele itu, makhluk berkumis yang seharusnya menjadi tulang punggung ekonomi keluarga, lebih sering terlihat seperti sedang merenungkan makna kehidupan daripada bertambah berat badannya.
+
+Di tengah keputusasaan finansial yang mulai terasa seperti lumut licin di dasar keramba, sebuah cahaya harapan muncul. Bukan dari langit, bukan pula dari program bantuan pemerintah yang formulirnya lebih rumit dari silsilah kerajaan Jawa kuno, melainkan dari layar televisi tabung 14 inci miliknya, tepatnya pada pukul dua dini hari. Sebuah iklan menampilkan pria berjas mengkilap menjajakan "Bola Kristal Keberuntungan Ikan Tropis 9000" (selanjutnya disebut BKKT9000), sebuah perangkat revolusioner—menurut iklan tersebut—yang dapat memprediksi tren pasar ikan, cuaca akuatik lokal, bahkan suasana hati individual setiap ikan dalam radius lima puluh meter. Dengan garansi uang kembali jika ikan Anda tidak mencapai pencerahan finansial dalam 30 hari (syarat dan ketentuan berlaku, tertulis dalam font ukuran 2 yang hanya bisa dibaca oleh semut rabun dekat), Pak Bejo merasa ini adalah investasi yang lebih menjanjikan daripada membeli bibit lele unggul dari peternak sebelah yang kumisnya lebih lebat dari lelenya sendiri.
+
+Maka, dengan semangat seorang penjelajah yang baru menemukan benua hilang di balik lemari dapurnya, Pak Bejo memesan BKKT9000. Barang itu tiba seminggu kemudian, dikemas dalam kotak kardus yang lebih tipis dari keyakinan Pak Bejo pada politisi, bersama instruksi manual setebal brosur pinjaman online yang ditulis dalam bahasa yang tampaknya merupakan campuran antara Bahasa Sansekerta pasar malam dan istilah teknis pabrik bola lampu.
+
+## Sesi Konsultasi Pertama Dengan Gumpalan Kaca Berkilau
+
+BKKT9000 itu sendiri, sejujurnya, agak mengecewakan. Ia lebih mirip pemberat kertas dari toko suvenir murahan daripada artefak mistis. Ada beberapa gelembung udara terperangkap di dalamnya, membuatnya tampak seperti minuman soda yang kehilangan semangat hidup. Namun, Pak Bejo, didorong oleh optimisme (atau keputusasaan, sulit dibedakan kadang-kadang), menempatkannya dengan khidmat di atas meja reyot di samping keramba.
+
+Setelah membakar tiga batang dupa aroma melati (tidak ada dalam instruksi, tapi Pak Bejo merasa ini menambah efek dramatis) dan menggumamkan beberapa harapan tentang harga lele yang meroket, ia menatap ke dalam bola. Awalnya tak terjadi apa-apa, selain pantulan wajahnya sendiri yang tampak lebih lelah dari biasanya. Lalu, perlahan, sebuah kabut tipis muncul di dalam bola, membentuk tulisan acak-acakan: "AWAS TOPI TERBANG DARI BARAT DAYA".
+
+Pak Bejo mengerutkan kening. Topi terbang? Apa hubungannya dengan lele? Apakah ini metafora? Mungkin predator udara? Elang? Atau drone pengintai dari Dinas Perikanan yang menyamar? Mengambil tindakan pencegahan ekstrem, ia menghabiskan sore itu memasang jaring bekas penangkap burung di atas keramba, membuat struktur itu kini lebih mirip instalasi seni kontemporer yang gagal daripada tempat budidaya ikan. Lelenya tampak tidak terkesan.
+
+## Interpretasi Liar dan Kebetulan Kosmik yang Meresahkan
+
+Ramalan kedua muncul keesokan harinya: "ANGKA TUJUH MEMBAWA SUKACITA BERLIPAT GANDA". Kali ini Pak Bejo merasa mendapat pencerahan. Angka tujuh! Pasti ini petunjuk strategi penjualan. Mulai hari itu, ia menolak menjual lele dalam jumlah lain kecuali kelipatan tujuh. Pembeli yang ingin membeli sepuluh ekor disuruh pulang dan berpikir ulang tentang numerologi. Pasar lokal gempar. Ibu-ibu yang ingin memasak pecel lele untuk arisan dibuat pusing.
+
+Anehnya, strategi ini berhasil. Bukan karena angka tujuh memiliki kekuatan mistis, tapi karena seorang kolektor barang antik eksentrik dari kota kebetulan lewat dan tertarik dengan aturan aneh Pak Bejo. Pria itu, yang tanggal lahirnya 7 Juli dan nomor plat mobilnya B 777 LUCKY, merasa ini adalah takdir. Ia membeli 77 ekor lele dengan harga tiga kali lipat harga pasar untuk dijadikan "hiasan keberuntungan" di kolam koi mewahnya (nasib lele-lele itu selanjutnya mungkin lebih baik tidak dibahas). Dompet Pak Bejo menebal, dan keyakinannya pada BKKT9000 melambung setinggi layangan putus.
+
+Ramalan ketiga lebih spesifik: "PRIA BERKUMIS TEBAL DENGAN JAKET KULIT COKLAT AKAN MEMBAWA PERUBAHAN BESAR". Pak Bejo langsung siaga satu. Setiap pria berkumis yang mendekati radius sepuluh meter dari kerambanya dipelototi dengan penuh curiga. Puncaknya adalah ketika Pak RT, Pak Sanusi, seorang pria terhormat dengan kumis tebal warisan leluhur dan jaket kulit coklat favoritnya (imitasi, tapi cukup meyakinkan), datang berkunjung. Sebelum Pak RT sempat membuka mulut—kemungkinan besar untuk membahas iuran kebersihan atau jadwal ronda—Pak Bejo sudah mengacungkan pengki bambu dan berteriak, "Pergi kau, agen perubahan tak diundang! Lelenya tidak dijual untuk eksperimenmu!" Pak RT mundur teratur, wajahnya menunjukkan campuran antara bingung dan tersinggung. Hubungan Pak Bejo dengan perangkat desa mencapai titik terendah baru.
+
+## Kehancuran Orbular dan Realitas yang Menyakitkan
+
+Ramalan terakhir datang beberapa hari kemudian, lebih puitis dan mengkhawatirkan: "KILAUAN MEMBUTAKAN MENDAHULUI KEHENINGAN". Pak Bejo panik. Ini pasti pertanda kematian massal! Kiamat lele! Mungkin penyakit misterius atau pencemaran air skala industri! Dengan energi seorang atlet olimpiade yang kelebihan kafein, ia mulai memindahkan lele-lelenya ke beberapa ember dan bak plastik darurat, menciptakan kekacauan akuatik di halaman belakang rumahnya.
+
+Di tengah hiruk-pikuk pemindahan ikan yang panik, kakinya tersandung akar pohon mangga yang entah sejak kapan memutuskan untuk tumbuh melintang di jalan setapak. Pak Bejo terjatuh. BKKT9000, yang tadi diletakkannya di pinggir keramba untuk "memantau situasi", ikut terguling dan jatuh ke tanah berbatu dengan bunyi "PRAK!" yang memilukan.
+
+Pak Bejo duduk tertegun di antara ember-ember berisi lele yang meronta. Matahari sore menyinari pecahan kaca BKKT9000, menciptakan kilauan acak yang menyilaukan matanya. Dan setelah kilauan itu, yang ada hanyalah keheningan—keheningan canggung saat Pak Bejo menyadari ramalan terakhir bola itu ternyata tentang nasibnya sendiri yang pecah berkeping-keping. Lelenya baik-baik saja, hanya sedikit stres karena dipindahkan mendadak.
+
+Beberapa hari kemudian, kabar tersiar. Ternyata, Pak RT datang waktu itu bukan untuk menagih iuran atau membawa perubahan misterius, melainkan untuk memberitahu bahwa ada lomba masak lele tingkat kabupaten dengan hadiah uang tunai yang cukup untuk membeli keramba baru berlapis emas (mungkin sedikit berlebihan). Pak RT tadinya ingin merekomendasikan lele gemuk Pak Bejo sebagai bahan baku unggulan. Kesempatan emas itu kini lenyap bersama kepercayaan Pak Bejo pada bola kristal murah.
+
+Dan topi terbang? Oh, itu hanya topi fedora milik Pak Lurah yang tertiup angin kencang dari arah barat daya seminggu sebelumnya dan tersangkut di dahan pohon nangka, tepat di atas keramba ikan Pak Bejo.
+
+Pak Bejo kembali menatap lele-lelenya. Mereka masih tampak sama bosannya. Mungkin, pikirnya, tidak semua jawaban ada di dalam bola kaca atau layar televisi. Mungkin beberapa jawaban hanya mengambang di air keruh keramba, menunggu untuk dipanen dengan cara kuno: kerja keras dan sedikit keberuntungan biasa. Atau mungkin dia hanya perlu menunggu iklan penawaran "Pendulum Pendeteksi Potensi Perikanan Platinum Plus" berikutnya. Siapa tahu?
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Bejo) sitting dejectedly on the ground next to a muddy fish farm pond (keramba), surrounded by buckets overflowing with confused catfish. He's staring at the shattered pieces of a cheap-looking crystal ball on the ground, which are reflecting the afternoon sun blindingly. In the background, a fedora hat is comically stuck high up in a nearby tree branch. The overall mood is absurdly tragicomic."

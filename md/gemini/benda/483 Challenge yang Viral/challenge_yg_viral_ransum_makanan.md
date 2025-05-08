@@ -1,0 +1,68 @@
+# Paket Misterius Pencerna Semangat
+
+Joko "Jokoplo" Pringgodani menatap kotak logam kusam di depannya dengan pandangan nanar. Ini hari ketiga Tantangan Ransum Riang Gembira 3000, dan antusiasmenya sudah menguap secepat embun pagi di knalpot bajaj yang terlalu panas. Tantangan daring yang sedang viral di seantero Kota Ketimun Busuk ini mengharuskan pesertanya untuk bertahan hidup hanya dengan mengonsumsi ransum harian yang dikirim oleh entitas misterius bernama "Korporasi Katering Kosmik"—sebuah nama yang terdengar seperti dicetuskan oleh komite pemasaran yang terdiri dari alien pemabuk dan penyair gagal. Tentu saja, semua penderitaan ini harus didokumentasikan dan diunggah ke media sosial, karena penderitaan tanpa penonton hanyalah kesedihan biasa.
+
+## ## Kotak Pandora Rasa MSG
+
+Jokoplo menusuk segel vakum Paket Nomor Tiga dengan ujung sendok—satu-satunya alat makan yang diizinkan selain sumpit bambu yang bisa berubah warna sesuai suhu makanan (fitur yang sama sekali tidak berguna tapi terdengar canggih). Udara berdesis keluar, membawa aroma aneh yang merupakan perpaduan kompleks antara kapur barus, kuah soto basi, dan optimisme yang dipaksakan.
+
+Di dalam kotak, tersusun rapi beberapa bungkusan aluminium foil dengan label samar-samar: "Bubur Instan Kebahagiaan Semu", "Dendeng Sintetis Bentuk Ikan Koi", "Minuman Elektrolit Rasa Nostalgia Masa Kecil yang Tidak Pernah Ada", dan yang paling mencurigakan, sekantong kecil "Krupuk Udang Rasa Semangka Asam". Jokoplo bergidik. Siapa, dalam kondisi mental yang waras, yang mengira kombinasi udang, semangka, dan asam adalah ide bagus untuk sebuah kerupuk? Mungkin orang yang sama yang menamai kota ini Kota Ketimun Busuk.
+
+Tantangan ini meledak di jagat maya Ketimun Busuk beberapa minggu lalu. Berawal dari beberapa *influencer* gaya hidup absurd yang memamerkan kotak-kotak logam mengkilap mereka, tantangan ini menyebar seperti gosip di arisan ibu-ibu PKK. Hadiahnya? Tidak ada yang tahu pasti. Ada yang bilang suplai ransum seumur hidup (yang terdengar lebih seperti kutukan), ada yang bilang perjalanan ke dimensi lain (yang mungkin menjelaskan rasa Krupuk Semangka Asam itu), ada juga yang bilang hanya berupa sertifikat digital bertuliskan "Anda Berhasil Tidak Mati Kelaparan Dengan Gaya". Jokoplo ikut serta murni karena dorongan impulsif setelah melihat Mbak Susi Susanti Susanto, tetangga sebelah rumahnya yang kompetitif secara patologis, memamerkan kotak pertamanya dengan senyum penuh kemenangan palsu.
+
+"Ini bukan sekadar makanan, Mas Jokoplo," kata Mbak Susi kemarin sore, sambil mengatur pencahayaan ring light-nya untuk merekam prosesi membuka Paket Nomor Dua. "Ini adalah *perjalanan kuliner transendental*." Ia mengucapkan "transendental" dengan penekanan aneh, seolah kata itu sendiri memiliki rasa seperti keju biru yang sudah melewati tanggal kedaluwarsa. Jokoplo hanya bisa mengangguk sambil diam-diam bertanya-tanya apakah efek samping ransum ini termasuk delusi keagungan.
+
+## ## Drama Dapur dan Dendeng Ikan Koi
+
+Jokoplo memutuskan untuk memulai dengan Bubur Instan Kebahagiaan Semu. Petunjuknya sederhana: "Tambahkan air panas secukupnya, aduk hingga semu, nikmati selagi hangat." Kata "secukupnya" dan "semu" membuatnya ragu. Berapa banyak air yang "cukup"? Dan apa definisi "semu" dalam konteks bubur? Apakah bubur ini akan menghilang jika diaduk terlalu kencang?
+
+Ia menuangkan air panas dari termosnya yang bergambar bebek antariksa (suvenir dari pekan raya kota tahun lalu). Bubuk putih keabu-abuan itu segera berubah menjadi gumpalan lengket berwarna krem pucat. Aromanya kini lebih jelas: sedikit bau kertas basah, sedikit bau vanili sintetis, dan jejak samar harapan yang pupus. Setelah diaduk beberapa saat, teksturnya memang menjadi agak tembus pandang di bagian pinggir mangkuk. Semu. Luar biasa.
+
+Rasanya? Hambar. Seperti makan awan mendung yang diberi sedikit pemanis buatan. Jokoplo mengunyah dengan enggan, membayangkan Mbak Susi mungkin sedang melakukan yoga khusus pencernaan ransum atau merapal mantra agar metabolismenya bekerja lebih efisien. Persaingan tak kasat mata ini mulai menggerogoti kewarasannya.
+
+Selanjutnya, Dendeng Sintetis Bentuk Ikan Koi. Bungkusan foilnya bergambar ikan koi yang tersenyum aneh. Ketika dibuka, isinya adalah lempengan tipis berwarna coklat kemerahan, memang samar-samar berbentuk ikan koi jika dilihat dari sudut tertentu sambil sedikit menyipitkan mata. Teksturnya kenyal seperti karet penghapus yang sudah lama disimpan di laci. Rasanya... kompleks. Ada rasa manis, asin, sedikit pedas, dan sentuhan akhir rasa plastik terbakar yang samar namun persisten. "Mungkin ini bagian dari 'kosmik'-nya," gumam Jokoplo. Mungkin di galaksi lain, plastik terbakar adalah bumbu penyedap yang lezat.
+
+Ia mencoba mencelupkan dendeng koi itu ke dalam sisa Bubur Kebahagiaan Semu. Kombinasi itu menghasilkan sensasi rasa baru yang sulit dideskripsikan, mungkin paling dekat dengan "kesalahan eksprimen laboratorium kimia yang tidak disengaja". Jokoplo memutuskan untuk mengunggah foto kombinasi aneh ini ke akun media sosialnya dengan keterangan: "Fusion cuisine antar-dimensi. Atau mungkin hanya sarapan yang menyedihkan. #RansumRiangGembira3000 #KulinerKosmik #PerutkuBingung". Dalam lima menit, Mbak Susi berkomentar dengan emoji muntah diikuti tiga emoji piala emas. Kompetitif sekali.
+
+## ## Krupuk Ajaib dan Konspirasi Katering
+
+Tibalah saatnya menghadapi Krupuk Udang Rasa Semangka Asam. Jokoplo membuka kantong kecil itu dengan perasaan campur aduk antara rasa ingin tahu dan firasat buruk. Isinya adalah kerupuk-kerupuk kecil berwarna merah muda pucat dengan bintik-bintik hijau aneh. Aromanya menusuk hidung: bau amis udang yang kuat berkelahi dengan aroma manis semangka buatan dan sengatan asam sitrat.
+
+Dengan enggan, Jokoplo memasukkan sepotong ke mulutnya. Rasanya... persis seperti namanya. Aneh, tidak harmonis, dan sedikit membingungkan. Seperti sebuah lagu yang dimainkan oleh orkestra yang semua musisinya membaca partitur yang berbeda. Ia hampir memuntahkannya, tapi kemudian sesuatu yang aneh terjadi. Setelah beberapa saat dikunyah, kerupuk itu meninggalkan sensasi dingin yang aneh di lidah, diikuti rasa geli seperti disetrum listrik statis dosis rendah. Dan... apakah kerupuk itu sedikit berpendar dalam cahaya remang-remang dapurnya?
+
+Jokoplo mematikan lampu. Benar saja! Kerupuk-kerupuk di dalam kantong itu memancarkan cahaya hijau pucat yang samar. Ini jelas bukan fitur kerupuk biasa. Ia mengambil satu keping lagi dan memperhatikannya di bawah cahaya lampu. Tidak ada yang aneh pada permukaannya, hanya bintik-bintik hijau itu. Ia teringat pada cerita-cerita konspirasi yang beredar di forum daring Ketimun Busuk tentang Korporasi Katering Kosmik. Ada yang bilang mereka adalah cabang dari perusahaan teknologi raksasa yang sedang menguji coba suplemen peningkat kognitif melalui makanan. Ada yang bilang mereka adalah kultus pecinta makanan aneh. Ada juga teori yang lebih liar, melibatkan reptilian yang menyamar dan rencana menguasai dunia melalui ransum bercita rasa ganjil.
+
+Kerupuk berpendar ini sepertinya menambah bahan bakar pada teori konspirasi. Jokoplo menahan diri untuk tidak langsung mengunggah penemuannya. Ia merasa ini mungkin sesuatu yang lebih besar. Mungkin ini adalah kunci tersembunyi, petunjuk rahasia dalam tantangan ini. Ia menyimpan kantong kerupuk itu dengan hati-hati di tempat tersembunyi, di belakang toples acar bawang merah peninggalan neneknya yang tidak pernah berani ia buka.
+
+Hari-hari berikutnya berlalu dalam kabut rasa aneh dan kelelahan mental. Paket Nomor Empat berisi "Mi Instan Rasa Kenangan Indah yang Dipalsukan" dan "Jeli Probiotik Berbentuk Bintang Jatuh". Paket Nomor Lima memperkenalkan "Sosis Kedelai dengan Isian Selai Kacang Pedas" dan "Air Mineral dari Sumber Mata Air Gunung Fiktif". Jokoplo semakin terbiasa dengan keanehan ini, meskipun perutnya terus-menerus mengeluarkan bunyi-bunyian aneh yang mirip rekaman suara paus yang diputar terbalik.
+
+Kompetisinya dengan Mbak Susi mencapai puncaknya. Mbak Susi mulai mengunggah video tutorial cara menikmati ransum dengan "kesadaran penuh", lengkap dengan musik meditasi dan gerakan tangan yang anggun saat menyuap "Pasta Protein Rasa Sabun Mandi Lavender". Jokoplo membalas dengan video parodi, makan ransum sambil mengenakan helm panci dan kacamata renang, dengan latar belakang suara klakson metromini. Video Jokoplo secara tak terduga mendapat lebih banyak *like*. Mbak Susi tidak berkomentar, tapi Jokoplo bisa merasakan aura ketidaksenangan memancar dari rumah sebelah.
+
+## ## Hari Terakhir dan Kepingan Semangka Asam
+
+Hari ketujuh, hari terakhir tantangan. Paket Nomor Tujuh tiba dengan instruksi khusus: "Gunakan sisa bahan dari paket-paket sebelumnya untuk menciptakan Mahakarya Ransum Terakhir Anda. Kreativitas adalah kunci. Keberanian adalah bonus." Di dalamnya hanya ada satu item baru: sekantong kecil bumbu tabur berwarna perak mengkilap bernama "Debu Bintang Kejora (Rasa Umami Universal)".
+
+Jokoplo menatap sisa-sisa ransumnya: sedikit Bubur Kebahagiaan Semu yang sudah mengeras, beberapa keping Dendeng Koi, sepotong Sosis Kedelai Selai Kacang, ujung Mi Instan Kenangan Palsu, dan tentu saja, kantong Krupuk Udang Rasa Semangka Asam yang berpendar. Otaknya, yang selama seminggu terakhir hanya dipenuhi kabut MSG dan kebingungan kuliner, tiba-tiba bekerja.
+
+Ia ingat cahaya aneh dari kerupuk itu. Ia mengambil kantongnya lagi. Di bawah cahaya terang, ia melihat sesuatu yang terlewatkan sebelumnya. Di bagian belakang kantong, tercetak dengan tinta yang nyaris tak terlihat, ada serangkaian simbol aneh. Simbol-simbol itu tidak masuk akal, sampai ia menyadari bahwa cahaya hijau dari kerupuk itu mungkin bisa mengungkap sesuatu.
+
+Dengan hati-hati, Jokoplo mengeluarkan beberapa keping kerupuk dan menatanya di atas simbol-simbol itu di ruangan gelap. Cahaya hijau pucat dari kerupuk itu berinteraksi dengan tinta aneh di kemasan, dan tiba-tiba, simbol-simbol itu berubah menjadi huruf-huruf yang bisa dibaca: sebuah alamat situs web. `www.masbrambanggepukvirtual.kp.kb`. KP.KB? Ketimun Busuk?
+
+Lupakan Mahakarya Ransum Terakhir. Ini jauh lebih menarik. Jokoplo segera menyalakan komputernya yang agak lambat (model lama yang masih menggunakan hamster sebagai unit pemrosesan pusat, mungkin). Ia mengetikkan alamat web itu.
+
+Situs web yang muncul jauh dari kesan kosmik atau korporat. Tampilannya sederhana, seperti blog pribadi yang dibuat tahun 2005. Judulnya besar-besar: "Dapur Eksperimen Mas Brambang - Meraih Bintang Melalui Perut!" Di bawahnya ada foto seorang pria kurus berkacamata tebal, tersenyum canggung sambil memegang sendok kayu besar. Itu Mas Brambang.
+
+Di bagian "Tentang Kami", tertulis: "Korporasi Katering Kosmik adalah proyek gairah pribadi saya, Brambang Suryopranoto, seorang penggemar teknologi pangan dan pemasaran viral dari kamar tidur saya di Kelurahan Pisang Kipas, Kota Ketimun Busuk. Terinspirasi oleh video *unboxing* dan ransum militer, saya menciptakan Ransum Riang Gembira 3000 sebagai eksperimen sosial dan, jujur saja, untuk mencoba menjual sisa stok Krupuk Udang Rasa Semangka Asam saya yang produksinya agak berlebihan. Kerupuk berpendar? Efek samping tak terduga dari resep rahasia (baca: kesalahan mencampur bahan fosfor). Tidak ada hadiah besar, maaf. Tapi terima kasih sudah berpartisipasi!"
+
+Jokoplo terdiam. Jadi, tidak ada Korporasi Katering Kosmik? Tidak ada reptilian? Tidak ada perjalanan antar-dimensi? Hanya Mas Brambang dari Kelurahan Pisang Kipas yang kelebihan stok kerupuk aneh? Rasa kecewa bercampur dengan geli yang tak tertahankan. Semua drama, semua kompetisi dengan Mbak Susi, semua spekulasi konspirasi... hanya karena seorang pria bernama Brambang ingin menjual kerupuk semangka asamnya. Ini adalah puncak absurditas Kota Ketimun Busuk.
+
+Ia melihat ke tumpukan sisa ransum di mejanya. Mahakarya Ransum Terakhir? Ia mengambil semua sisa makanan itu, mencampurkannya dalam satu mangkuk besar, menaburkan Debu Bintang Kejora Rasa Umami Universal, dan sebagai sentuhan akhir, menancapkan beberapa keping Krupuk Udang Rasa Semangka Asam di atasnya seperti lilin ulang tahun yang aneh. Ia memotretnya.
+
+Judul unggahannya: "Mahakarya Ransum Terakhir: Ode untuk Mas Brambang dan Kerupuk Semangka Asamnya yang Berpendar. Ternyata, kosmik itu ada di hati (atau di perut yang bingung). #RansumRiangGembira3000 #AkhirnyaSelesai #MasBrambangAndaJeniusAbsurd #KetimunBusukPride".
+
+Beberapa menit kemudian, notifikasi muncul. Komentar dari Mbak Susi Susanti Susanto: "MAS BRAMBANG SIAPA?? HADIAHNYA MANA?? SAYA SUDAH MENYIAPKAN PIDATO KEMENANGAN!" diikuti seratus emoji marah.
+
+Jokoplo tersenyum tipis. Setidaknya ia punya cerita bagus. Dan anehnya, ia merasa sedikit kangen dengan rasa Dendeng Koi Sintetis. Mungkin sedikit saja. Tiba-tiba terdengar kepakan sayap di luar jendela. Seekor merpati mendarat di kusen, menatap lurus ke arah Jokoplo, lalu ke arah sisa Krupuk Udang Rasa Semangka Asam di meja. Merpati itu berkoak pelan, suara yang anehnya terdengar seperti permintaan. Sepertinya efek samping ransum ini belum berakhir.
+
+---
+**Illustration:** "A slightly bewildered man (Jokoplo) sitting in a dimly lit, quirky Indonesian kitchen, staring at a bowl containing a bizarre mix of colorful, oddly shaped ration food items. Several small, sour watermelon-flavored shrimp crackers stuck on top glow with a faint, eerie green light. Outside the window, a pigeon is peering in expectantly, with a comical look of demand on its face. The overall mood is absurdly mundane despite the strange food."

@@ -1,0 +1,44 @@
+# Balada Peranti Dapur Bernada Sumbang
+
+### Tentang Seorang Akuntan dan Ambisi Vokalnya yang Meragukan
+
+Budi Santoso adalah seorang pria yang rutinitasnya bisa membuat kalender merasa monoton. Setiap pagi, dia menghitung angka. Setiap siang, dia menghitung lebih banyak angka. Setiap sore, dia pulang untuk, bisa ditebak, bersiap menghitung angka lagi keesokan harinya. Satu-satunya percikan warna dalam kanvas kehidupannya yang berwarna beige adalah ambisinya yang baru tumbuh: memenangkan Lomba Karaoke Tahunan Antar-RT Perumahan Griya Asri Sejahtera Sentosa III. Kompetisi ini terkenal bukan karena kualitas vokal pesertanya, melainkan karena tingkat keseriusan para kontestan yang mendekati level negosiasi perjanjian nuklir antarnegara.
+
+Motivasi Budi agak kabur, bahkan bagi dirinya sendiri. Mungkin ini adalah pemberontakan bawah sadar terhadap tirani spreadsheet, atau mungkin dia hanya ingin piala plastik berlapis emas imitasi yang ditawarkan sebagai hadiah utama. Apapun alasannya, Budi berlatih dengan kesungguhan yang biasanya hanya ia tunjukkan saat mencari selisih satu rupiah dalam laporan keuangan akhir tahun. Dan di sinilah masalah dimulai, bukan dengan pita suaranya, melainkan dengan peranti dapurnya yang paling setia: *rice cooker* merek 'Nasi Pulen Jaya'.
+
+### Anomali Pada Alat Pemasak Nasi
+
+Semua berawal ketika nasi yang dimasak Budi mulai menunjukkan pola-pola yang membingungkan. Bukan sekadar kerak gosong biasa, tapi formasi geometris yang rumit. Suatu hari nasinya berbentuk seperti peta Newfoundland yang digambar oleh seseorang yang hanya pernah mendengar deskripsinya lewat telepon rusak. Keesokan harinya, menyerupai diagram sirkuit yang gagal total. Budi, sebagai akuntan, terbiasa dengan pola, tapi pola pada nasi? Ini di luar kolom debit dan kreditnya.
+
+Lebih aneh lagi, *rice cooker* itu mulai mengeluarkan dengungan halus. Dengungan bernada rendah yang seolah beresonansi dengan tulang pipinya, terutama saat ia mencoba mencapai nada tinggi dalam lagu "Madu dan Racun". Awalnya Budi mengira itu hanya suara listrik statis atau mungkin tikus yang sedang mengadakan rapat dewan di balik dinding dapurnya. Namun, dengungan itu tampaknya semakin keras setiap kali ia menyalakan mikrofon karaokenya – sebuah mikrofon nirkabel murah yang dibelinya dari obralan toko elektronik.
+
+### Intrik Tingkat Rukun Tetangga
+
+Persiapan lomba karaoke semakin intens. Saingan terberat Budi adalah Ibu Puspita, seorang wanita paruh baya yang memiliki keyakinan vokal berbanding terbalik dengan kemampuannya, didukung oleh pasukan ibu-ibu arisan yang loyalitasnya membuat prajurit Sparta terlihat seperti sekumpulan oportunis. Panitia lomba, yang diketuai oleh Pak RT Sugeng – seorang pensiunan insinyur telekomunikasi yang kini mendedikasikan hidupnya untuk merakit robot penyiram tanaman dari suku cadang radio bekas – menambah lapisan kekacauan. Aturan lomba berubah setiap hari: satu hari penilaian berdasarkan "penjiwaan patriotik", hari berikutnya "keselarasan warna baju dengan tema lagu", dan pada hari Kamis, sempat diusulkan "kemampuan menyanyikan lirik mundur sambil juggling tiga buah alpukat". Untungnya, proposal terakhir ditolak karena kelangkaan alpukat matang serempak.
+
+Budi semakin paranoid. Dengungan *rice cooker* itu pasti bukan kebetulan. Pola nasi yang aneh itu pasti pesan tersembunyi. Mungkinkah Ibu Puspita menyabotase peranti dapurnya? Atau jangan-jangan Pak RT Sugeng sedang menguji coba senjata sonik rahasia dan *rice cooker* Budi secara tidak sengaja menjadi penerimanya? Logika akuntansinya berusaha keras mencari penjelasan rasional, tetapi semesta tampaknya sedang tidak berminat pada rasionalitas. Dia bahkan mencoba 'menginterogasi' *rice cooker* itu, menatap tajam pada lampu indikator 'cook' dan 'warm', berharap mendapatkan pengakuan. Hasilnya nihil, kecuali tagihan listrik yang sedikit membengkak.
+
+Tetangganya, Pak Bejo, seorang filsuf jalanan yang mengaku pernah menjadi roadie band rock legendaris (meskipun band mana selalu berubah setiap kali cerita), mencoba memberi nasihat. "Bro Budi," katanya sambil mengunyah kuaci, "kadang, mesin itu punya jiwa. Mungkin *rice cooker*-mu itu sedang mencoba berkomunikasi. Coba nyanyikan lagu buat dia. Lagu yang tulus." Budi mencoba menyanyikan "Bengawan Solo" untuk *rice cooker*-nya malam itu. Dengungannya malah semakin keras, dan nasi paginya berbentuk seperti amuba yang sedang mengalami krisis identitas.
+
+### Klimaks di Panggung Aula Serbaguna
+
+Malam final lomba tiba. Aula Serbaguna RT penuh sesak oleh warga yang haus hiburan atau sekadar ingin melihat siapa yang akan mempermalukan diri kali ini. Suasananya tegang, bukan jenis ketegangan premier film Hollywood, tapi lebih mirip ketegangan menunggu hasil undian arisan dengan hadiah utama sebuah dispenser.
+
+Budi, dengan tekad bulat yang mengabaikan semua sinyal kewarasan, memutuskan membawa 'tersangka' utama bersamanya. Ya, dia membawa *rice cooker* 'Nasi Pulen Jaya' ke atas panggung, meletakkannya dengan hati-hati di sebelah stand mikrofon. "Sebagai jimat keberuntungan," jelasnya pada MC yang tampak bingung, yang hanya bisa mengangguk pelan sambil memeriksa apakah asuransi jiwanya masih aktif.
+
+Ketika giliran Budi tiba, dia mengambil mikrofon nirkabelnya. Saat musik pengantar lagu pilihannya – sebuah nomor dangdut koplo energetik – mulai mengalun, dengungan familiar itu kembali, kali ini terasa lebih kuat, seolah *rice cooker* itu sedang melakukan pemanasan vokal juga. Budi mulai menyanyi. Anehnya, suaranya terdengar... berbeda. Lebih bergetar, sedikit melengking, dan ada nuansa statis radio rusak yang samar-samar terdengar. Penonton saling berpandangan. Ibu Puspita tersenyum penuh kemenangan.
+
+Namun, sesuatu yang lebih aneh terjadi. Saat Budi mencapai bagian reffrain, lampu-lampu panggung mulai berkedip tak menentu. Sistem suara mengeluarkan bunyi 'kresek-kresek' hebat. Dan *rice cooker* di sebelahnya mulai mengeluarkan uap berbau ozon samar, lampu 'warm'-nya berkedip-kedip mengikuti irama musik seperti sedang disko sendirian. Penampilan Budi berakhir bukan dengan tepuk tangan meriah, melainkan keheningan canggung yang dipecah oleh suara Pak RT Sugeng yang tiba-tiba berteriak dari meja juri.
+
+### Penjelasan yang Tidak Kalah Anehnya
+
+"Astaga! Itu dia!" seru Pak RT Sugeng sambil berlari ke panggung, mengabaikan tatapan heran semua orang. Dia menunjuk *rice cooker* Budi dengan jari gemetar. "Prototipe saya yang hilang!"
+
+Ternyata, *rice cooker* itu bukanlah alat masak nasi biasa. Itu adalah prototipe ke-17 dari 'Pengusir Tikus Ultrasonik Gelombang Omega 3000' ciptaan Pak RT Sugeng, yang dirakitnya dari bagian-bagian pemutar kaset tua, modem dial-up antik, dan, tentu saja, sebuah *rice cooker* bekas. Alat itu dirancang untuk mengeluarkan gelombang ultrasonik yang (secara teori) akan membuat tikus lari tunggang langgang sambil mempertanyakan pilihan hidup mereka. Sayangnya, prototipe ini gagal total; frekuensinya tidak stabil dan lebih efektif mengganggu sinyal radio AM serta, tampaknya, pita suara manusia dalam jarak dekat yang menggunakan mikrofon nirkabel dengan frekuensi serupa.
+
+*Rice cooker* itu tidak sengaja tertukar dengan milik Budi beberapa minggu lalu saat acara kerja bakti, ketika Pak RT menitipkan 'eksperimennya' di dekat tumpukan barang sumbangan, persis di sebelah kardus *rice cooker* cadangan Budi. Dengungan itu adalah gelombang ultrasonik yang kacau. Pola nasi? Efek getaran frekuensi tinggi pada butiran beras yang sedang memasak, atau sekadar imajinasi Budi yang terlalu aktif. Pengaruh pada suara Budi? Kombinasi antara interferensi frekuensi mikrofon dan efek plasebo paranoia tingkat lanjut.
+
+Lomba karaoke berakhir dengan kekacauan. Juara tidak pernah diumumkan secara resmi karena sebagian besar juri sibuk membantu Pak RT membongkar 'Pengusir Tikus Ultrasonik' di atas panggung. Budi tidak mendapatkan piala, tetapi dia mendapatkan sesuatu yang mungkin lebih berharga: penjelasan logis (walaupun sangat aneh) atas kegilaan beberapa minggu terakhir. Dia dan Pak RT Sugeng kemudian terlihat akrab membahas kemungkinan memodifikasi *rice cooker* itu menjadi mesin karaoke portabel dengan efek suara ultrasonik. Mungkin hidup Budi tidak akan kembali normal seperti dulu, tapi setidaknya sekarang dia tahu mengapa nasinya kadang berbentuk seperti peta pulau terpencil. Dan itu, dalam skema besar kehidupan yang absurd, sudah cukup melegakan.
+
+---
+**Illustration:** "A slightly frazzled man in an ill-fitting suit standing on a makeshift community hall stage, nervously clutching a cheap wireless microphone in one hand and protectively holding a steaming, oddly vibrating rice cooker in the other. In front of him, a small, bewildered audience stares, while one judge, an elderly man wearing thick glasses and a lab coat over his batik shirt, points excitedly at the rice cooker."

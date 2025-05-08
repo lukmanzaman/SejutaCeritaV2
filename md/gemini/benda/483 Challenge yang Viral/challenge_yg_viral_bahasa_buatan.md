@@ -1,0 +1,50 @@
+# Fenomena Fonetik Fungsionalitas Fiktif
+
+## Epilog Sebelum Prolog
+
+Letnan Arman menatap pemandangan di hadapannya dengan ekspresi yang biasanya hanya ia pasang saat mencoba merakit perabot Swedia tanpa instruksi. Di tengah ruang tamu yang interiornya tampak seperti persilangan antara toko barang antik yang meledak dan laboratorium bahasa yang sedang diskon besar-besaran, duduklah seorang pria paruh baya bernama Barnaby Klump. Barnaby bertengger dengan tidak nyaman di atas tumpukan kamus tebal berbahasa Glibberflot – sebuah bahasa yang, menurut catatan awal yang buru-buru dibuat Sersan Wati, "terdengar seperti mesin kopi rusak sedang berdebat dengan seekor bebek".
+
+Lebih penting lagi, Barnaby sedang terlibat dalam percakapan satu arah yang intens dengan seekor kucing berwarna jahe yang tampak bosan luar biasa. Percakapan itu melibatkan serangkaian bunyi klik lidah yang kompleks, desisan bernada tinggi, dan sesekali bunyi "plok" yang basah, semuanya bagian dari kosakata Glibberflot tingkat lanjut. Kucing itu, yang tampaknya bernama Fluffy berdasarkan kalung namanya (yang ironisnya tidak berbulu sama sekali), hanya balas menatap dengan tatapan kosong yang bisa diartikan sebagai "Apakah sudah waktunya makan malam?" atau "Aku mempertimbangkan kembali pilihan hidupku yang membawaku ke ruangan ini."
+
+Di luar jendela apartemen Barnaby, pemandangan tidak kalah membingungkan. Beberapa tetangga terlihat berjalan mundur sambil menyanyikan lagu iklan deterjen tahun 90-an, sementara yang lain mencoba berkomunikasi hanya menggunakan gerakan alis. Ini semua, entah bagaimana, terkait dengan Glibberflot Challenge yang sedang viral. Letnan Arman menghela napas. Ini akan menjadi laporan yang panjang dan sulit dijelaskan kepada atasannya, yang masih belum pulih dari insiden "Perang Sendok Sup" minggu lalu.
+
+## Dentang Lonceng Kebahasaan
+
+Hanya beberapa jam sebelumnya, internet sedang bergolak – bukan karena skandal politik atau foto anak anjing lucu, melainkan karena puncak dari "Glibberflot Grandiloquence Gauntlet", atau yang lebih dikenal sebagai Glibberflot Challenge. Tantangan ini, yang dipopulerkan oleh influencer media sosial dengan nama panggung Brenda "Bling" Flanagan (yang selera fesyennya digambarkan oleh seorang kritikus sebagai "ledakan di pabrik glitter"), melibatkan upaya mengucapkan frasa terpanjang dan paling rumit dalam bahasa Glibberflot.
+
+Frasa tersebut, *“Klik’tak’plok’nggggg-zizzle-bop’flooOOOOooorm’snick’thwump,”* secara kasar diterjemahkan (oleh satu-satunya program penerjemah Glibberflot online, yang keakuratannya sangat diragukan) sebagai "Saya dengan hormat meminta agar marmut kosmik Anda berhenti memakan kaus kaki saya yang berharga." Mengapa ada orang yang perlu mengatakan ini adalah misteri yang sama besarnya dengan mengapa Glibberflot ada.
+
+Di seluruh dunia, orang-orang merekam diri mereka sendiri mencoba mengucapkan monster linguistik ini. Efek sampingnya mulai bermunculan, meskipun tidak ada yang bersifat supernatural, lebih ke arah kekacauan sosial-psikologis. Beberapa orang melaporkan kehilangan kemampuan sementara untuk membentuk kalimat tanya. Yang lain mendapati diri mereka secara kompulsif menyusun ulang perabotan sesuai dengan prinsip-prinsip feng shui Glibberflotik yang tidak ada. Barnaby Klump, tentu saja, termasuk di antara para penantang, bertekad untuk tidak ketinggalan kereta tren terbaru, meskipun kereta itu tampaknya menuju ke stasiun bernama "Kebingungan Massal". Brenda Bling, sementara itu, sedang live streaming kegilaan itu dari penthouse mewahnya, menghitung jumlah *likes* dengan antusiasme seorang Firaun menghitung bata piramida.
+
+## Terjebak Jaring Jargon
+
+Perjalanan Barnaby menuju puncak tumpukan kamus Glibberflot dimulai, seperti kebanyakan bencana modern, dengan rasa bosan dan tekanan teman sebaya. Teman-temannya di grup obrolan "Para Pecinta Pangsit Senior" terus-menerus mengirim video orang-orang yang gagal total dalam Glibberflot Challenge, tertawa terbahak-bahak. Barnaby, yang merasa harga dirinya sedikit terusik karena tidak tahu apa itu Glibberflot, memutuskan untuk ikut serta. "Seberapa sulitkah itu?" pikirnya naif, sebuah pertanyaan yang sering kali mendahului penyesalan mendalam.
+
+Dia menemukan serangkaian tutorial Glibberflot di situs web yang tampak mencurigakan bernama "BelajarBahasaAnehCepat.geocities.biz.ly". Tutorial tersebut, yang dinarasikan oleh suara robotik monoton yang kadang-kadang diselingi suara statis dan tawa jahat yang samar, sangat tidak membantu. Pelajaran pertama berjudul "Bunyi Klik Dasar dan Mengapa Lidah Anda Mungkin Kram". Barnaby menghabiskan tiga hari mencoba menghasilkan bunyi klik dental-retroflex yang benar, hanya untuk berakhir dengan lidah yang terasa seperti baru saja lari maraton dan kemampuan bicara bahasa Indonesianya sendiri menurun drastis. Namun, didorong oleh keinginan irasional untuk membuktikan sesuatu (dia tidak yakin apa), dia terus maju, mengunduh kamus-kamus Glibberflot bajakan yang memenuhi hard drive komputernya.
+
+## Sang Maestro Monosilabel (atau Bukan)
+
+Menurut legenda urban internet (sumber informasi paling andal kedua setelah tulisan di dinding toilet umum), Glibberflot adalah ciptaan Profesor Alistair Quibble, seorang ahli linguistik eksentrik dari Universitas St. Nigel yang Kurang Dikenal. Profesor Quibble, seorang pria yang kacamata tebalnya membuatnya tampak seperti sedang melihat dunia melalui dasar botol selai, konon telah menciptakan Glibberflot sebagai bagian dari proyek ambisiusnya: berkomunikasi dengan jamur lendir.
+
+Beberapa tahun lalu, Profesor Quibble mempresentasikan Glibberflot di Konferensi Tahunan Linguistik Komparatif Interspesies yang ke-37, sebuah acara yang dihadiri oleh total tujuh orang, termasuk Quibble sendiri dan petugas kebersihan. Presentasinya, yang berjudul "Fonologi Miselium: Sebuah Pendekatan Glibberflotik", disambut dengan kesunyian yang canggung dan pertanyaan sopan tentang di mana letak toilet.
+
+Rekaman video berkualitas rendah dari presentasi ini entah bagaimana bocor ke internet. Brenda Bling menemukannya saat sedang mencari video kucing lucu secara acak. Menemukan Profesor Quibble yang gagap menjelaskan konjugasi kata kerja jamur sangat lucu, Brenda memutuskan untuk mengubahnya menjadi challenge. Dia sama sekali tidak peduli dengan asal-usul atau tujuan bahasa itu; baginya, itu hanyalah konten. Profesor Quibble, di sisi lain, sama sekali tidak menyadari ketenaran barunya, terlalu sibuk mencoba mencari tahu apakah jamur lendir di halaman belakang rumahnya lebih suka bunyi *'plok'* atau *'thwump'*. Ini adalah contoh klasik bagaimana niat akademis yang paling aneh sekalipun dapat dibajak oleh mesin ketenaran internet yang tak kenal ampun, sebuah umpan palsu yang sempurna bagi mereka yang mencari makna di balik kegilaan.
+
+## Misteri Manisan Karet
+
+Namun, seperti kebanyakan hal yang melibatkan Profesor Quibble dan internet, kebenarannya jauh lebih aneh dan jauh lebih tidak memuaskan. Ketika seorang jurnalis investigasi (yang sebenarnya hanya blogger gosip yang sedang kehabisan bahan) berhasil melacak Profesor Quibble, sang profesor, setelah ditawari sebungkus biskuit jahe, mengakui semuanya.
+
+Dia *bukan* pencipta Glibberflot. Dia menemukannya. Tertulis dengan rapi, dalam huruf-huruf kecil yang nyaris tak terbaca, di bagian belakang bungkus permen karet rasa blueberry asam merek "Kapten Komet" edisi terbatas tahun 1978 yang ia beli di sebuah toko barang antik yang berdebu. Dia berasumsi itu adalah semacam kode rahasia atau mungkin resep yang sangat rumit untuk membuat permen karet yang lebih enak. Teorinya tentang komunikasi jamur lendir hanyalah upaya putus asa untuk mendapatkan dana penelitian.
+
+Jadi, Glibberflot, bahasa yang menyebabkan kekacauan ringan di seluruh dunia, kemungkinan besar hanyalah coretan iseng dari seorang desainer grafis permen karet yang bosan, atau mungkin instruksi perakitan untuk mainan gratis yang sudah lama hilang. Tidak ada makna tersembunyi, tidak ada konspirasi jamur. Efek samping aneh yang dialami para penantang? Kemungkinan besar kombinasi dari sugesti massa, kurang tidur akibat mencoba mengucapkan *'nggggg-zizzle-bop'*, dan mungkin frekuensi audio aneh yang secara tidak sengaja tertanam dalam tutorial online murahan itu. Kebenaran, seperti sering terjadi, jauh lebih membosankan dan konyol daripada fiksi.
+
+## Percakapan Antarspesies yang Gagal Total
+
+Kembali ke apartemen Barnaby Klump. Setelah serangkaian klik dan desisan terakhir yang sangat rumit, yang menurut kamus berarti "Wahai makhluk agung berbulu, apakah kau merenungkan sifat fana dari keberadaan atau hanya menunggu makanan?", Barnaby menatap penuh harap pada Fluffy.
+
+Kucing itu menguap lebar, memamerkan gigi taring kecilnya, lalu melompat turun dari tumpukan kamus dengan kelincahan yang menyangkal kebosanannya beberapa saat lalu. Ia berjalan ke mangkuk makannya yang kosong, menatapnya penuh arti, lalu menatap Barnaby. Pesannya jelas, dan tidak memerlukan Glibberflot: "Isi ini, manusia."
+
+Barnaby merosot di atas kamusnya. Dia telah menghabiskan seminggu terakhir mempelajari bahasa yang mungkin diciptakan oleh pabrik permen karet, mengikuti tantangan yang dipopulerkan oleh seseorang bernama Bling, hanya untuk diabaikan oleh seekor kucing. Absurditas situasi itu akhirnya menghantamnya seperti truk berisi pai lemon. Dia mulai tertawa, tawa lelah yang bergema di ruangan penuh kamus tak berguna itu. Di luar, tetangganya masih berjalan mundur, tetapi sekarang setidaknya satu orang di gedung itu mulai melihat sisi lucunya. Mungkin Glibberflot tidak sepenuhnya sia-sia. Setidaknya itu memberikan cerita yang bagus, meskipun tidak ada yang akan percaya.
+
+---
+**Illustration:** "A man in pajamas sitting atop a messy pile of dictionaries, attempting to speak complex clicking sounds to an unimpressed ginger cat licking its paw. Outside the window, neighbors are visible walking backwards and arranging garden gnomes in bizarre patterns. The style is cartoonish and absurd, reminiscent of vintage British humor illustrations."

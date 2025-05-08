@@ -1,0 +1,44 @@
+# Festival Tepung Berdiri dan Kayu Hangus
+
+## Awal Mula Kegilaan yang Terorganisir
+
+Plintiran Bawah bukanlah tempat yang akan Anda temukan di brosur pariwisata gemerlap, kecuali jika brosur tersebut secara spesifik menargetkan para kolektor lumut langka atau penggemar berat cuaca mendung permanen. Kota kecil yang terjepit di antara perbukitan yang selalu basah dan sungai yang tampak bosan ini memiliki satu klaim ketenaran: Festival Kreativitas Material Terbalik tahunan. Sebuah acara yang lahir dari kesalahpahaman komite kota puluhan tahun lalu (rinciannya melibatkan notulen rapat yang ditulis di serbet basah dan interpretasi serampangan kata "inovatif"), festival ini kini menjadi institusi yang dihormati sekaligus dihindari.
+
+Kategori paling bergengsi, yang paling banyak menarik kerutan dahi dan gumaman "apa gunanya?", adalah "Bangun dari Tepung, Panggang dari Kayu". Aturannya, seperti kebanyakan hal di Plintiran Bawah, tampak sederhana namun menyembunyikan jurang kerumitan birokratis. Peserta harus membangun struktur yang berdiri bebas menggunakan hanya tepung terigu (perekat alami seperti air dan optimisme diizinkan) dan, secara terpisah, memanggang sesuatu yang secara teoritis dapat dimakan dari serutan kayu murni.
+
+Tahun ini, sorotan tertuju pada dua kontestan utama. Pertama, Algernon "Algy" Puspawinata, seorang mantan juru arsip Divisi Pengaduan Publik yang menghabiskan masa pensiunnya mencoba membenarkan pembelian satu set pahat ukir Swedia seharga ginjalnya. Kemenangan di festival ini, pikirnya, akan membungkam suara sinis di kepalanya (dan suara istrinya) tentang investasi tersebut. Kedua, Seraphina Guntur, pemilik toko "Sabun Harmoni & Akar Wangi", seorang wanita tangguh yang mendekati kompetisi dengan intensitas seorang jenderal yang merencanakan invasi, yakin bahwa kayu memiliki "vibrasi nutrisi" yang dapat dibuka melalui pemanggangan yang tepat. Dia adalah juara bertahan kategori kayu, tahun lalu memukau (dan sedikit melukai) juri dengan "biskuit mahoni meditatif"-nya.
+
+## Pertarungan Dimulai: Debu dan Serbuk Gergaji
+
+Lapangan kota, yang biasanya menjadi tempat parkir informal dan ajang gosip para pensiunan, kini telah berubah menjadi zona bencana kuliner-konstruksi. Karung-karung tepung terigu – dari jenis protein tinggi untuk kekuatan struktural hingga gandum utuh untuk daya tarik estetika pedesaan – ditumpuk seperti barikade yang sia-sia melawan kenyataan. Udara dipenuhi debu tepung halus yang membuat semua orang terlihat seperti baru saja bergulat dengan hantu pembuat roti, bercampur dengan aroma tajam serbuk gergaji segar dan, secara berkala, bau kayu hangus yang mengkhawatirkan.
+
+Algy, dengan celemek yang tampak lebih siap menghadapi tumpahan kopi daripada adonan struktural, sedang berjuang. Rencananya adalah membangun replika miniatur lumbung padi tradisional dari tepung serbaguna. Masalahnya, tepung serbaguna, meskipun namanya menjanjikan, ternyata sangat tidak serbaguna dalam hal menentang gravitasi. Dinding lumbungnya terus melorot dengan desahan pelan dan menyedihkan, lebih mirip puding yang menyerah pada nasib daripada arsitektur. Dia melirik pahatnya yang berkilauan, teronggok tak berguna di tasnya. Mungkin dia bisa mengukir tepungnya? Ide itu dibuangnya secepat munculnya.
+
+Di seberang lapangan, Seraphina bekerja dengan efisiensi dingin. Dia tidak membangun; dia *mewujudkan*. Menggunakan campuran tepung bebas gluten dan semolina yang dirahasiakan, dia membentuk sebuah yurt megah yang tampak kokoh secara mencurigakan. Untuk kategori panggangan kayu, dia dengan hati-hati menaburkan serutan kayu jati pilihan di atas loyang, sesekali menyenandungkan nada rendah yang menurutnya "menyelaraskan frekuensi selulosa".
+
+Para juri duduk di panggung kayu reyot, tampak sama basahnya dengan sisa kota. Profesor Sudiro, ahli teori arsitektur mikro, membawa jangka sorong dan tatapan menilai. Madam Laras, seorang kritikus makanan lokal yang terkenal karena deskripsi "mouthfeel" yang berbunga-bunga (dan seringkali tidak dapat dipahami), tampak siap mengunyah apa saja. Dan Pak Budi, yang kehadirannya di setiap komite kota merupakan misteri abadi, sudah tertidur lelap di kursinya, topi miring menutupi wajahnya. Satu detail kecil yang sering diabaikan semua orang di Plintiran Bawah, karena sudah begitu biasa, adalah kelembaban udara yang konstan. Udara di sini tidak pernah benar-benar kering; ia membawa tingkat kejenuhan air yang samar namun gigih, seperti handuk yang lupa dijemur.
+
+## Tragedi Tepung dan Keajaiban Kayu
+
+Saat waktu penjurian mendekat, sesuatu yang subtil namun tak terhindarkan mulai terjadi. Kelembaban Plintiran Bawah yang legendaris (disebut 'Embun Abadi' oleh penduduk setempat yang puitis, atau 'Neraka Lembab' oleh mereka yang lebih jujur) mulai menunjukkan pengaruhnya. Tepung, sebagai zat higroskopis alami, mulai menyerap molekul-molekul H2O yang melayang bebas di udara.
+
+Lumbung padi Algy, yang tadinya hanya melorot, kini mulai menggelembung di tempat-tempat aneh, mengeluarkan erangan samar seolah-olah sedang mengalami krisis pencernaan. Yurt Seraphina yang tampak kokoh tiba-tiba mengeluarkan suara retakan tajam, seperti es yang pecah, saat lapisan luar tepungnya mulai mengembang tidak merata. Kepanikan halus menyebar di antara para kontestan. Upaya panik untuk menopang struktur dengan lebih banyak tepung kering atau doa-doa putus asa terbukti sia-sia melawan hukum fisika dan iklim lokal.
+
+Tepat ketika para juri bangkit (kecuali Pak Budi, yang hanya sedikit mengubah posisi dengkurannya), yurt Seraphina ambruk dengan suara 'flump' yang basah dan menyedihkan, mengirimkan awan tepung lembab ke udara yang langsung menempel di segala sesuatu, termasuk Profesor Sudiro yang malang. Lumbung Algy, secara ajaib, masih berdiri, meskipun sekarang lebih mirip gundukan adonan sedih dengan atap miring daripada sebuah bangunan. Struktur-struktur lain bernasib serupa, menyerah pada kelembaban dalam berbagai tingkat keruntuhan yang menyedihkan.
+
+Profesor Sudiro, setelah membersihkan tepung dari kacamatanya, menyatakan kategori bangunan tepung "secara teknis dimenangkan oleh struktur yang paling tidak gagal," yang, setelah perdebatan sengit tentang definisi "gagal", jatuh ke lumbung Algy.
+
+Kemudian tiba saatnya mencicipi panggangan kayu. Seraphina menyajikan "Scone Cemara Pencerahan"-nya. Madam Laras mengambil satu, mengunyahnya dengan penuh pertimbangan selama hampir satu menit penuh, lalu menyatakan, "Teksturnya... menantang. Memiliki kualitas abrasif yang jujur, namun dengan sentuhan akhir resin yang membingungkan. Mungkin memerlukan konsultasi periodontal pasca-konsumsi."
+
+Algy, dengan putus asa, menyajikan tumpukan kecil serutan pinus yang telah dipanggangnya dengan hati-hati hingga berwarna cokelat keemasan. "Ini... keripik hutan dekonstruksi," gumamnya. Madam Laras mengambil sejumput, memasukkannya ke mulut dengan keraguan yang jelas. Dia mengunyah perlahan, matanya menyipit. "Hmm," katanya akhirnya. "Sangat... berserat. Dengan karakter kayu yang tak tersangkal. Sebuah pernyataan yang berani."
+
+Entah karena kelelahan, kebingungan, atau mungkin karena keripik Algy secara teknis lebih mudah dikunyah daripada scone Seraphina, Madam Laras (dengan anggukan konfirmasi dari Profesor Sudiro yang masih berdebu dan dengkuran Pak Budi yang stabil) memberikan kemenangan kategori kayu kepada Algy.
+
+## Pencerahan Pasca-Festival
+
+Algernon Puspawinata pulang sebagai juara ganda yang tidak disengaja, memegang dua piala berbentuk aneh (satu menyerupai gumpalan adonan, satu lagi potongan kayu hangus). Dia merasa hampa. Kemenangan itu tidak terasa seperti pembenaran atas pahat mahalnya; itu terasa seperti lelucon kosmik yang rumit.
+
+Malam itu, dia duduk di garasinya, menatap pahat Swedianya yang berkilauan. Dia mengambil sepotong kayu bekas. Bukan untuk dipanggang. Bukan untuk festival. Tapi untuk diukir. Dia mulai membuat bentuk burung kecil, merasakan gigitan logam presisi pada serat kayu. Mungkin, pikirnya, ada kegunaan yang lebih masuk akal untuk alat-alat ini. Dan mungkin, hanya mungkin, kegilaan terorganisir Plintiran Bawah telah, secara tidak sengaja, mengarahkannya ke sana. Sementara itu, komite festival sudah merencanakan kategori tahun depan: "Merajut dengan Kabut, Memahat Asap."
+
+---
+**Illustration:** "An absurdly slumped, damp flour barn structure barely standing next to a completely collapsed flour yurt in a muddy town square under grey, drizzly skies. A judge covered in flour dust stares blankly while another judge sleeps soundly in his chair. In the foreground, a man nervously presents a small plate of toasted wood shavings to a skeptical-looking judge holding a single shaving delicately."

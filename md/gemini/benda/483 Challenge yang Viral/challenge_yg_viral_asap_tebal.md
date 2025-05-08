@@ -1,0 +1,42 @@
+# Kota Yang Mendadak Berkabut Dan Terobsesi Tarikan Napas
+
+## Awal Mula Kegelapan (Yang Baunya Agak Seperti Roti Gosong)
+
+Blubuk Selatan bukanlah kota yang terkenal karena banyak hal. Sejujurnya, ia lebih dikenal karena ketidak-terkenalannya. Sebuah tempat di mana peristiwa paling menarik dalam setahun adalah ketika mesin fotokopi di kantor kelurahan akhirnya bisa mencetak dua sisi tanpa macet. Namun, pada suatu Selasa pagi yang seharusnya biasa saja—yang berarti membosankan dalam skala kosmik—sesuatu yang luar biasa terjadi. Atau lebih tepatnya, sesuatu yang luar biasa tebal terjadi.
+
+Asap. Bukan asap tipis romantis yang melayang di atas cangkir teh atau asap dramatis dari cerobong pabrik (Blubuk Selatan bahkan tidak punya pabrik yang cukup signifikan untuk menghasilkan asap dramatis). Ini adalah jenis asap yang solid, pekat, dan abu-abu seperti kaus kaki kakek-kakek yang sudah dipakai seminggu. Asap ini turun seperti selimut basah, mengurangi jarak pandang hingga sekitar... yah, ujung hidung Anda sendiri, jika Anda cukup beruntung masih bisa melihatnya.
+
+Bersamaan dengan fenomena atmosferik yang membingungkan ini, muncul pula fenomena sosial yang lebih membingungkan lagi: #TantanganSinkronisasiNapasKabut, atau #TSNK bagi mereka yang jari-jarinya terlalu kedinginan untuk mengetik panjang di tengah kabut. Tantangan ini, yang menyebar lebih cepat dari gosip tentang perselingkuhan Pak RT dengan pot bunga kesayangannya, mengharuskan pesertanya untuk berdiri di tengah asap, mengambil napas dalam-dalam secara bersamaan pada jam-jam tertentu, dan memposting video wajah khusyuk mereka ke media sosial dengan tagar tersebut. Tujuannya? Tidak ada yang benar-benar tahu. Mungkin untuk menunjukkan solidaritas dalam ketidakjelasan, atau mungkin hanya karena internet adalah tempat di mana kewarasan pergi untuk berlibur permanen.
+
+## Birokrasi Menghadapi Yang Tak Terlihat (Tapi Sangat Tercium)
+
+Di jantung kekacauan berasap ini duduklah Barnabas Purbawijaya, Kepala Sub-Direktorat Komunikasi Strategis, Pencitraan Proaktif, dan Penjelasan Fenomena Aneh Kota Blubuk Selatan. Barnabas adalah pria yang percaya bahwa tidak ada masalah yang tidak bisa diselesaikan dengan siaran pers yang ditulis dengan baik dan beberapa infografis berwarna pastel. Asap tebal ini, baginya, bukanlah bencana, melainkan "peluang unik untuk meningkatkan narasi ketahanan komunal".
+
+"Tenang, tenang," katanya dalam rapat darurat yang diadakan di ruang rapat yang juga penuh asap, membuat semua peserta terlihat seperti siluet misterius dalam film noir anggaran rendah. "Ini bukan krisis. Ini adalah... *event* atmosferik tak terduga yang menguji kohesi sosial kita. Dan tantangan #TSNK itu? Luar biasa! Ini menunjukkan semangat inovatif dan kemampuan adaptasi warga kita dalam menghadapi... ee... kondisi visibilitas rendah."
+
+Sementara Barnabas sibuk menyusun kalimat-kalimat berbunga untuk siaran pers berikutnya ("Blubuk Selatan: Bernapas Bersama Menuju Masa Depan Cerah, Meski Agak Berkabut"), Dinas Lingkungan Hidup, Sanitasi, dan Penghitungan Partikel Debu Mengganggu sedang dalam kebingungan total. Mereka mengirim tim lapangan yang terdiri dari dua orang pegawai magang dan satu alat pengukur kualitas udara yang baterainya habis tiga tahun lalu. Laporan awal mereka sangat tidak membantu: "Terdapat substansi gas berwarna abu-abu di udara. Baunya... agak mirip sarapan yang gagal. Rekomendasi: Buka jendela, tapi jangan terlalu lebar."
+
+Teori-teori liar mulai bermunculan di grup WhatsApp warga. Ada yang bilang ini serangan senjata biologis dari kota tetangga, Blubuk Utara (yang terkenal karena tim sepak bolanya yang payah dan kecemburuan abadi mereka terhadap Blubuk Selatan yang entah kenapa dianggap lebih superior). Ada yang yakin ini adalah efek samping dari percobaan rahasia pemerintah untuk membuat awan rasa permen kapas. Yang paling populer, tentu saja, adalah bahwa asap ini disebabkan oleh para peserta #TSNK itu sendiri, yang entah bagaimana napas kolektif mereka menciptakan reaksi kimia aneh di atmosfer. Ini adalah teori yang sangat disukai Barnabas karena terdengar ilmiah dan menyalahkan warga, dua hal favorit birokrasi.
+
+## Sang Pahlawan Yang Tak Terduga (Dan Sapunya)
+
+Di tengah hiruk-pikuk kepanikan yang terorganisir dan antusiasme tantangan yang tidak jelas, ada satu orang yang tidak peduli sama sekali: Junaedi, petugas kebersihan junior di Dinas Pertamanan dan Penyapuan Trotoar. Junaedi hanya ingin menyelesaikan pekerjaannya menyapu dedaunan kering yang kini bercampur dengan lapisan debu abu-abu lengket. Asap ini menyulitkannya melihat daun, dan tantangan itu hanya membuatnya kesal karena orang-orang terus berdiri menghalangi jalannya sambil menarik napas dengan dramatis.
+
+Sambil menggerutu tentang "orang-orang aneh zaman sekarang" dan mencoba membersihkan selokan yang tersumbat di dekat Balai Kota, sapu Junaedi membentur sesuatu yang keras dan panas. Penasaran (dan sedikit berharap itu adalah harta karun yang hilang, atau setidaknya dompet yang jatuh), dia menyibakkan tumpukan sampah basah dan menemukan sumber masalahnya.
+
+Bukan senjata biologis. Bukan awan permen kapas. Bukan pula efek samping pernapasan sinkron. Itu adalah tumpukan roti bakar. Tumpukan roti bakar yang sangat, sangat besar. Gunung roti gosong setinggi manusia dewasa, membara pelan seperti neraka karbohidrat, mengeluarkan asap pekat langsung ke saluran ventilasi utama Balai Kota, yang kemudian dengan efisien menyebarkannya ke seluruh penjuru Blubuk Selatan.
+
+Usut punya usut, pabrik roti lokal "Manis Legit Roti Kita" (yang baru-baru ini mengubah slogan menjadi "Kadang Gosong, Kadang Nggak") sedang mencoba resep baru roti gandum utuh super sehat yang gagal total. Alih-alih membuangnya dengan benar, mereka menumpuknya di belakang pabrik, tepat di sebelah saluran pembuangan yang tersumbat, dan entah bagaimana, tumpukan itu terbakar sendiri tiga hari lalu dan terus membara tanpa ada yang menyadari karena tertutup asapnya sendiri. Sebuah contoh sempurna dari masalah yang menciptakan solusi kamuflasenya sendiri.
+
+## Akhir Dari Sebuah Era (Berkabut)
+
+Penemuan Junaedi, yang awalnya diabaikan karena dianggap "tidak relevan dengan narasi strategis kota", akhirnya sampai ke telinga seseorang yang memiliki selang air. Dengan semprotan air yang antiklimaks (dan beberapa teriakan panik ketika api sedikit membesar sebelum akhirnya padam), sumber asap itu berhasil diatasi.
+
+Perlahan tapi pasti, kabut roti gosong mulai menipis. Warga Blubuk Selatan bisa kembali melihat tetangga mereka, trotoar, dan kekecewaan di wajah mereka sendiri saat menyadari betapa konyolnya mereka terlihat menarik napas dalam-dalam di tengah asap selama tiga hari. Tantangan #TSNK lenyap secepat kemunculannya, digantikan oleh tren baru: memotret sisa-sisa gunung roti gosong dengan filter dramatis (#TragediRotiBakar).
+
+Barnabas Purbawijaya, tentu saja, tidak kehilangan momentum. Siaran pers terakhirnya berbunyi: "Pemkot Blubuk Selatan, melalui tindakan cepat dan investigasi mendalam yang dipimpin oleh visi strategis, berhasil mengidentifikasi dan menetralisir anomali atmosferik lokal. Insiden ini menyoroti pentingnya regulasi keamanan pangan dan manajemen limbah industri roti, sekaligus mengapresiasi partisipasi aktif warga dalam menjaga semangat komunal melalui aktivitas pernapasan inovatif selama periode visibilitas terbatas."
+
+Tidak ada yang benar-benar mengerti apa artinya, tapi itu terdengar penting. Junaedi mendapat bonus kecil berupa voucher makan gratis di "Manis Legit Roti Kita" (yang langsung dia buang). Kota Blubuk Selatan kembali ke ketidak-terkenalannya, sedikit lebih bijak, mungkin, tapi yang pasti, masih berbau samar seperti roti bakar yang terlalu lama dipanggang. Dan di suatu tempat di internet, seseorang mungkin sudah memulai #TantanganMeniupAbuRotiGosong. Karena begitulah dunia bergulir, atau setidaknya, begitulah Blubuk Selatan bergulir.
+
+---
+**Illustration:** "A panicked bureaucrat in a foggy office, wearing a gas mask incorrectly over his eyes, trying to dictate a press release into a disconnected telephone, while outside the window, ordinary citizens are dramatically inhaling thick grey smoke that smells suspiciously like burnt toast, striking yoga poses for a viral internet challenge."

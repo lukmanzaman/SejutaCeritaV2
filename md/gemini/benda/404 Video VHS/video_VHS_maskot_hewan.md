@@ -1,0 +1,46 @@
+# Kaset Tua dan Musang Kurang Ajar
+
+## Sebuah Perayaan yang Seharusnya Tidak Pernah Terjadi
+
+Balai Komunitas Kelurahan Mekar Jaya sedang bersiap merayakan ulang tahunnya yang ke-empat puluh dua setengah. Bukan yang keempat puluh dua, pikiran Anda, karena tanggal itu jatuh pada hari Selasa yang sangat lembap dan semua orang sepakat bahwa merayakannya terasa seperti sebuah kewajiban yang suram. Bukan pula yang keempat puluh tiga, karena itu terasa terlalu jauh dan optimisme kolektif warga Mekar Jaya memiliki rentang perhatian setara ikan mas koki yang baru saja minum kopi espresso ganda. Jadi, empat puluh dua setengah adalah kompromi yang sempurna, dicapai setelah rapat komite yang berlangsung selama enam jam, tiga teko kopi basi, dan kehilangan satu anggota komite yang memutuskan karier di bidang pemeliharaan lumut lebih menjanjikan.
+
+Penanggung jawab acara tahun ini, atau lebih tepatnya orang yang tidak cukup cepat menghindar ketika tugas dibagikan, adalah Pak Budi Santoso. Pak Budi adalah pria yang rambutnya menipis dengan kecepatan yang berbanding lurus dengan tingkat stresnya, yang berarti pada titik ini, kepalanya mulai menyerupai landasan pacu darurat bagi serangga berukuran sedang. Tugas utamanya: memastikan puncak acara, yakni pemutaran video promosi legendaris Balai Komunitas dari tahun 1980-an dan penampilan maskot kesayangan, Miko si Musang Ceria, berjalan lancar. Tentu saja, "lancar" di Mekar Jaya adalah istilah yang sangat relatif, sering kali berarti "tidak ada kebakaran besar yang dilaporkan."
+
+## Teknologi Usang dan Kostum yang Dipertanyakan
+
+Masalah pertama adalah video promosi tersebut. Ia tersimpan dalam format yang kini dianggap artefak prasejarah: kaset Video Home System, atau VHS. Satu-satunya salinan yang ada telah menghabiskan dua dekade terakhir di dalam kotak kardus lembap di gudang, terjepit di antara tumpukan brosur kampanye lurah yang gagal dan sebuah properti panggung berbentuk terong raksasa dari pentas drama tahun 1997 yang tidak pernah ada yang mengerti. Kaset itu sendiri menunjukkan tanda-tanda pernah dikunyah oleh sesuatu yang memiliki gigi lebih kuat dari kritikus film paling sinis sekalipun. Labelnya, yang ditulis tangan dengan spidol permanen yang sudah tidak permanen lagi, hanya terbaca samar: "MK JAYA - MIKO FUN?". Tanda tanya di akhir terasa sedikit mengkhawatirkan.
+
+Mesin pemutar VHS satu-satunya milik balai komunitas adalah sebuah unit bermerek "PANASONGLAP" (mungkin plesetan, mungkin memang mereknya begitu) yang mengeluarkan suara seperti kucing tercekik setiap kali tombol 'Play' ditekan. Pak Budi telah menghabiskan pagi itu membujuk mesin tersebut dengan kombinasi pukulan strategis di bagian samping dan doa-doa putus asa kepada dewa-dewi teknologi terlupakan.
+
+Masalah kedua, dan berpotensi lebih eksplosif, adalah Miko si Musang Ceria. Kostum maskot itu sendiri adalah sebuah keajaiban desain yang mengerikan. Dibuat pada era ketika estetika tampaknya melibatkan banyak bulu sintetis berwarna cokelat lumpur dan mata plastik yang menatap kosong ke cakrawala dengan ekspresi teror eksistensial ringan, Miko lebih mirip korban kecelakaan laboratorium daripada duta keceriaan komunitas. Yang lebih mengkhawatirkan adalah individu di dalam kostum tersebut: Doni, seorang mahasiswa magang jurusan Filsafat Timur yang setuju melakukan pekerjaan itu dengan imbalan akses tak terbatas ke mesin fotokopi balai komunitas (dia sedang menyusun tesis tentang dualitas dalam manual instruksi perakitan furnitur).
+
+Bu Ratih, sukarelawan abadi yang antusiasmenya hanya bisa disaingi oleh ketidakmampuannya membaca situasi sosial, bertanggung jawab atas Doni-dalam-Miko. "Pastikan dia terhidrasi, Budi!" serunya riang, sambil menyodorkan botol air ke arah kepala musang yang besar itu. "Dan jangan lupa, Miko harus selalu tersenyum!" Bu Ratih tampaknya lupa bahwa satu-satunya ekspresi Miko adalah kengerian bisu yang terpahat permanen. Doni, dari dalam perut bulu sintetis yang panas dan berbau seperti kapur barus dan keputusasaan, hanya bisa mengeluarkan suara mendengus teredam yang bisa diartikan sebagai apa saja dari persetujuan hingga permohonan untuk dikeluarkan segera.
+
+## Momen Kebenaran (atau Sesuatu yang Mendekatinya)
+
+Setelah perjuangan heroik yang melibatkan banyak kabel kusut dan sumpah serapah pelan, mesin PANASONGLAP akhirnya menyerah dan setuju untuk memutar kaset VHS itu. Gambar berkedip muncul di layar proyektor tua, menampilkan kualitas visual yang membuat filter Instagram paling retro pun tampak seperti definisi ultra-tinggi. Awalnya, video itu persis seperti yang diharapkan: montase canggung warga tersenyum (beberapa terlihat seperti disandera), rekaman lomba makan kerupuk yang diedit dengan buruk, dan narasi suara berat yang memuji "semangat gotong royong" Mekar Jaya dengan nada datar yang menunjukkan semangatnya mungkin sedang cuti sakit.
+
+Penonton, yang sebagian besar terdiri dari pensiunan dan orang-orang yang tidak punya tempat lain untuk dituju pada Rabu sore, mulai mengantuk. Bu Ratih menyikut Pak Budi, menunjuk ke arah Miko si Musang yang berdiri kaku di sudut ruangan. "Sudah waktunya dia beraksi!"
+
+Namun, tepat ketika Miko/Doni mulai melakukan gerakan tarian kikuk yang seharusnya terlihat ceria tapi lebih mirip musang yang mencoba melepaskan diri dari perangkap lem, gambar di layar tiba-tiba berubah. Suara narator menghilang, digantikan oleh suara statis dan kemudian… rekaman yang sama sekali berbeda.
+
+Ini bukanlah video promosi. Ini tampak seperti rekaman mentah, mungkin dari acara internal. Di layar, tampak beberapa orang berdebat sengit di sekitar prototipe awal kostum Miko. Kostum itu terlihat lebih menyeramkan, dengan cakar yang lebih tajam dan seringai yang lebih mirip predator. Seorang pria berjas, yang kemudian dikenali sebagai Pak Hardiman, ketua komite pendiri balai komunitas yang terkenal pelit, sedang berbicara dengan marah.
+
+"Saya tidak peduli dia terlihat 'ceria'!" bentak Pak Hardiman dalam rekaman itu. "Maskot ini harus melambangkan *ketangguhan*! Ingat, sponsor utama kita adalah 'Basmi Hama Mandiri'! Miko ini harusnya mewakili kemampuan kita memberantas… masalah!"
+
+Kamera bergoyang, lalu fokus pada detail label di prototipe kostum: "MIKO - Musang Inspeksi Keganasan Organisme."
+
+Keheningan melanda ruangan. Jadi, Miko si Musang Ceria pada awalnya dirancang sebagai simbol pembasmian hama yang efisien? Maskot yang seharusnya membawa tawa anak-anak ternyata adalah perwujudan alegoris dari insektisida? Label di kaset VHS itu, "MIKO FUN?", tiba-tiba terasa jauh lebih ironis. Tanda tanya itu bukan pertanyaan tentang kesenangan; itu adalah keraguan mendalam tentang seluruh konsep.
+
+## Epilog yang Tidak Terlalu Ceria
+
+Efek pengungkapan ini pada Doni, yang terperangkap dalam perut simbol pembasmian hama yang berkeringat, sangat cepat. Mungkin karena kekurangan oksigen, mungkin karena pencerahan filosofis mendadak tentang sifat asli keberadaannya sebagai maskot, atau mungkin dia hanya benar-benar perlu ke kamar kecil, Doni-sebagai-Miko mengeluarkan suara geraman rendah yang sama sekali tidak ceria.
+
+Dia mulai bergerak, bukan lagi dengan tarian kikuk, tetapi dengan langkah mengancam ke arah mesin pemutar VHS, cakarnya yang terbuat dari kain terulur. Pak Budi berteriak. Bu Ratih pingsan (dengan anggun, harus diakui). Penonton terbangun dengan kaget. Terjadilah kekacauan tingkat rendah yang melibatkan seorang musang maskot yang mencoba menyerang sebuah mesin VCR, seorang manajer acara yang panik mencoba melindunginya dengan sapu, dan beberapa pensiunan yang mengira ini adalah bagian dari pertunjukan interaktif.
+
+Pada akhirnya, kaset VHS itu berhasil diselamatkan, meskipun sedikit lebih terinjak-injak dari sebelumnya. Doni berhasil dibujuk keluar dari kostum dengan janji pizza gratis dan tidak ada pertanyaan yang diajukan. Perayaan ulang tahun ke-empat puluh dua setengah secara resmi dinyatakan sebagai "sukses yang tak terlupakan," terutama oleh Pak Budi, yang merasa bahwa menghindari tuntutan hukum massal sudah cukup bisa disebut sukses.
+
+Sejak hari itu, kostum Miko si Musang disimpan kembali di gudang, kali ini di dekat sebuah kotak bertuliskan "Ide Buruk Lainnya." Dan setiap kali seseorang menyebut Balai Komunitas Mekar Jaya, mereka akan selalu teringat pada hari ketika maskot ceria mereka hampir saja memulai perang melawan teknologi usang, semuanya karena sebuah kaset video tua dan kebenaran yang sedikit kurang ajar tentang pembasmian hama.
+
+---
+**Illustration:** "A chaotic scene inside a drab community hall. In the center, a person in a slightly terrifying, badly made badger mascot costume (labelled 'MIKO') is menacingly approaching an old VCR player balanced precariously on a table. A flustered man with thinning hair is trying to fend off the mascot with a broom. An overly cheerful woman has fainted dramatically nearby. In the background, confused elderly people watch from plastic chairs, and a projector screen shows a glitchy image of the same mascot prototype with the words 'MUSANG INSPEKSI KEGANASAN ORGANISME' visible underneath. The overall style is whimsical, slightly absurd, and uses muted, slightly depressing colors typical of old community halls."

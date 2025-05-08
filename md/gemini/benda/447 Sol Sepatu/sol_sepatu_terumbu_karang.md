@@ -1,0 +1,42 @@
+# Alas Kaki Akuatik Tak Disengaja
+
+## Tentang Sepasang Sepatu dan Sedikit Masalah Ekologis Lokal
+
+Wati Setyawati bukanlah tipe orang yang mudah mengeluh. Dia menjalani hidupnya dengan filosofi "terima saja dan lanjutkan", sebuah pendekatan yang sangat berguna ketika berurusan dengan antrean bank yang bergerak mundur atau acara televisi realitas tentang orang-orang yang berdebat mengenai warna cat dinding. Namun, bahkan kesabaran Wati yang setingkat biksu Tibet pun mulai menipis ketika sepatunya mulai terasa... lembab. Dan sedikit berpasir. Dan, yang paling aneh, mengeluarkan aroma samar air laut meskipun ia tinggal ratusan kilometer dari pantai terdekat.
+
+Sepatu itu adalah model terbaru dari Solusi Tapak Berkelanjutan Global (STBG), sebuah perusahaan dengan nama yang terdengar sangat penting dan membosankan, yang menjanjikan "Revolusi Alas Kaki Ramah Bumi". Namanya "AquaStep 3000", dan brosurnya menampilkan gambar-gambar orang tersenyum berjalan di pantai yang indah, menyiratkan bahwa sepatu ini akan membuat Anda merasa satu dengan alam, atau setidaknya tidak menambah tumpukan sampah plastik global secara signifikan. Brosur itu juga menyebutkan bahan sol revolusioner bernama "BioKarang-X7", yang diklaim "terurai secara hayati dalam harmoni dengan ekosistem laut". Wati, yang peduli lingkungan tapi juga suka sepatu baru, merasa ini adalah kompromi yang bagus.
+
+Masalahnya, "harmoni dengan ekosistem laut" tampaknya diinterpretasikan sedikit terlalu harfiah oleh BioKarang-X7. Setelah beberapa minggu pemakaian, terutama setelah kehujanan saat pulang kerja, sol sepatu Wati tidak hanya terasa lembab, tapi juga mulai menumbuhkan sesuatu yang tampak mencurigakan seperti... polip karang mini. Awalnya hanya bintik-bintik kecil berwarna-warni, tapi lama-kelamaan mulai membentuk struktur tiga dimensi yang rumit, lengkap dengan anemon kecil (atau setidaknya sesuatu yang mirip anemon) yang bergoyang lembut setiap kali Wati melangkah.
+
+"Ini pasti jamur jenis baru," pikir Wati awalnya, mencoba membersihkannya dengan sikat gigi bekas dan cairan pemutih. Hasilnya nihil. Struktur itu malah tampak lebih bersemangat setelah dibersihkan, seolah-olah pemutih adalah pupuk bagi mereka. Puncaknya adalah ketika ia melihat sesuatu yang kecil, oranye, dan bergaris-garis putih berenang keluar dari salah satu celah sol sepatunya saat ia sedang menunggu bus. Seekor ikan badut. Miniatur. Di sepatunya. Di tengah kota metropolitan yang udaranya lebih banyak mengandung karbon monoksida daripada oksigen.
+
+## Departemen Keluhan Pelanggan dan Misteri Memo Internal
+
+Wati memutuskan sudah waktunya mengeluh. Perjalanan ke layanan pelanggan STBG adalah sebuah pengalaman tersendiri, sebuah labirin birokrasi yang dirancang untuk menguji ketahanan mental siapa pun. Setelah mengisi formulir rangkap lima (tiga di antaranya tampak identik), menunggu tiga jam di ruang tunggu yang memutar musik lift versi instrumental lagu-lagu pop yang sudah dilupakan orang, dan menjelaskan masalahnya kepada tiga orang berbeda yang semuanya tampak lebih tertarik pada pola langit-langit daripada sepatunya yang kini jelas-jelas merupakan habitat laut berjalan, Wati akhirnya bertemu dengan seseorang yang tampak berwenang. Namanya Pak Haryono, Kepala Divisi Kepuasan Pelanggan (sebuah jabatan yang ironisnya tampak tidak membawa kepuasan apa pun baginya).
+
+"Jadi," kata Pak Haryono, menatap sepatu Wati dengan ekspresi campuran antara jijik dan kebingungan ilmiah, "Anda mengklaim bahwa sepatu kami... menumbuhkan terumbu karang?"
+
+"Bukan hanya mengklaim, Pak," balas Wati, menunjuk pada ikan badut mini yang baru saja mengintip dari balik anemon di ujung sepatunya. "Lihat sendiri."
+
+Pak Haryono menyipitkan mata. "Hmm, menarik. Mungkin itu bagian dari fitur 'Pengalaman Laut Imersif' kami? Saya harus cek memo."
+
+Sementara Pak Haryono sibuk mencari memo yang mungkin tidak pernah ada, di sudut lain gedung STBG yang megah dan berkilauan, seorang ilmuwan muda bernama Budi Prakoso sedang mengalami krisis kepanikan eksistensial ringan. Budi adalah orang yang bertanggung jawab atas pengembangan BioKarang-X7. Dalam upaya menciptakan polimer yang bisa terurai sempurna di air laut, dia mungkin, secara tidak sengaja, telah memasukkan beberapa urutan DNA dari alga simbiotik dan beberapa nanopartikel kalsium karbonat yang terlalu reaktif. Hasilnya adalah sol sepatu yang tidak hanya terurai, tetapi juga secara aktif *membangun* struktur mirip karang ketika bertemu dengan air yang memiliki kadar salinitas tertentu – sesuatu yang, berkat polusi garam jalan dan hujan asam, kini dimiliki oleh hampir setiap genangan air di kota.
+
+Yang lebih buruk, Budi baru saja menemukan memo internal dari CEO STBG, seorang pria eksentrik bernama Tuan Besar Winoto, yang terkenal karena obsesinya pada kehidupan laut dan koleksi akuariumnya yang memenuhi separuh lantai kantor pusat. Memo itu, yang ditandai "SANGAT RAHASIA: Proyek Poseidon Internal", berisi instruksi samar tentang "mempercepat kolonisasi ekosistem laut ke lingkungan urban melalui vektor alas kaki". Budi menyadari dengan ngeri: ini bukan kecelakaan. Ini adalah rencana gila yang disengaja. Kesalahannya bukanlah kesalahan, melainkan keberhasilan yang tidak diinginkannya.
+
+## Sebuah Fenomena Global (di Kaki Orang)
+
+Keluhan Wati ternyata hanyalah puncak gunung es (atau mungkin lebih tepatnya, puncak terumbu karang). Laporan serupa mulai bermunculan dari seluruh penjuru negeri, bahkan dunia. Orang-orang melaporkan menemukan kepiting pertapa kecil di sepatu lari mereka, bintang laut mini menempel di sandal jepit mereka, dan dalam satu kasus yang sangat aneh di Skotlandia, seekor gurita miniatur yang tampaknya mencoba membuka kaleng soda yang terjatuh di dekat sepatu pemiliknya.
+
+Media menyebutnya "Fenomena Kaki Karang". Para ilmuwan kelautan bingung. Para aktivis lingkungan terpecah antara mengutuk STBG karena menciptakan kekacauan ekologis atau memujinya karena secara tidak sengaja menciptakan terumbu karang bergerak yang mungkin bisa membantu memulihkan lautan (meskipun dalam skala yang sangat, sangat kecil dan merepotkan). Pemerintah membentuk Komite Antar-Departemen Penanganan Insiden Alas Kaki Akuatik (KADPIMAKA), yang rapat pertamanya membahas tentang jenis biskuit apa yang harus disajikan dalam rapat-rapat selanjutnya.
+
+Tuan Besar Winoto, sang CEO, mengadakan konferensi pers. Dengan senyum lebar dan mata berbinar-binar di balik kacamata berlensa tebal, dia mengumumkan bahwa ini semua adalah bagian dari "Visi Biru" perusahaannya. "Kita tidak hanya menjual sepatu," katanya dengan bangga, "Kita menjual ekosistem portabel! Bayangkan, setiap langkah Anda adalah kontribusi bagi keanekaragaman hayati laut!" Dia kemudian meluncurkan lini produk baru: "Perlengkapan Perawatan Karang Sepatu", termasuk pipet mini untuk memberi makan plankton dan sikat lembut untuk membersihkan alga.
+
+## Resolusi yang Basah dan Agak Licin
+
+Pada akhirnya, tidak ada solusi yang benar-benar memuaskan. KADPIMAKA masih memperdebatkan jenis biskuit. Budi Prakoso mengundurkan diri dan pindah ke pegunungan, sejauh mungkin dari air asin. STBG, meskipun menghadapi beberapa tuntutan hukum, justru mengalami peningkatan penjualan karena orang-orang penasaran ingin mencoba "sepatu akuarium" mereka sendiri.
+
+Wati Setyawati? Dia memutuskan untuk menerima nasibnya. Dia memberi nama ikan badut di sepatunya "Nemo Kecil" dan bahkan mulai menaruh sedikit remah roti di solnya sesekali (meskipun dia tidak yakin apakah ikan karang makan roti). Dia menjadi semacam selebriti lokal, "Wanita dengan Sepatu Karang". Terkadang, ketika berjalan di trotoar dan merasakan sensasi lembab dan berpasir yang familiar di kakinya, dia hanya tersenyum. Mungkin, pikirnya, memiliki sedikit lautan di bawah kakinya tidak terlalu buruk. Setidaknya, itu membuat perjalanan hariannya jauh lebih menarik daripada sekadar berurusan dengan lalu lintas atau antrean bank. Dan siapa tahu, mungkin suatu hari nanti sepatunya akan menumbuhkan mutiara. Harapan, seperti terumbu karang di sepatunya, bisa tumbuh di tempat yang paling tidak terduga.
+
+---
+**Illustration:** "A close-up cartoon illustration of a pair of stylish city shoes resting on a pavement puddle. Tiny, colorful coral structures, complete with miniature anemones and a comically small clownfish peeking out, are visibly growing from the shoe soles. The shoe owner's legs (only calves visible) show a slight expression of weary acceptance. The overall mood is absurdly mundane yet vibrant."

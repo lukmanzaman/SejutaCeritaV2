@@ -1,0 +1,72 @@
+# Elegi Bulu dan Kuah di Kota Unggas Gemilang
+
+Di Republik Agrikoria Absurda, sebuah negeri yang indeks kebahagiaan nasionalnya secara aneh berkorelasi positif dengan kepadatan populasi kalkun per kilometer persegi, persaingan antar lembaga pemerintah adalah sebuah seni. Bukan seni lukis atau pahat, melainkan seni lempar tanggung jawab berbalut senyum diplomatik dan sabotase halus menggunakan unggas sebagai pion utama. Fokus utama persaingan tahun ini, seperti tahun-tahun sebelumnya, adalah supremasi kalkun.
+
+## Babak Satu: Kementerian yang Terobsesi Unggas
+
+Dua kementerian berdiri sebagai titan dalam arena perpolitikan perunggasan ini: Kementerian Gastronomi dan Urusan Keriaan (KemenGUK), dipimpin oleh Bapak Purnomo Gembul, seorang pria yang lingkar pinggangnya menjadi barometer kesuksesan diplomasi makan malam kenegaraan; dan Kementerian Harmonisasi Unggas dan Estetika Bulu (KemenHUEB), di bawah arahan Ibu Seruni Elokbulu, wanita anggun yang percaya bahwa pola bulu kalkun menyimpan rahasia alam semesta dan kunci perdamaian dunia.
+
+KemenGUK memandang kalkun sebagai puncak evolusi kuliner, kanvas sempurna untuk bumbu rendang eksperimental atau isian tape ketan yang revolusioner. Bagi mereka, kalkun ideal adalah kalkun yang montok, berdaging tebal, dan memiliki potensi rasa umami yang mengguncang jiwa. Staf KemenGUK menghabiskan hari-hari mereka memperdebatkan suhu pemanggangan optimal, viskositas kuah kalkun yang ideal, dan apakah kulit kalkun lebih renyah jika direndam air garam atau larutan cuka apel semalaman. Rapat mingguan mereka seringkali berakhir dengan sesi pencicipan buta varian kalkun panggang yang berbeda.
+
+Sebaliknya, KemenHUEB melihat kalkun sebagai mahakarya estetika alam. Ibu Seruni dan para bawahannya terobsesi dengan kilau bulu, keanggunan langkah, simetri pial (lipatan kulit di bawah paruh), dan yang terpenting, kualitas sonoritas dan timbre dari suara *glogok-glogok* sang kalkun. Mereka percaya bahwa kalkun yang bahagia dan selaras secara spiritual akan menghasilkan bulu yang lebih berkilau dan *glogok* yang lebih merdu. Proyek unggulan mereka termasuk pengembangan spa lumpur khusus kalkun, kelas yoga untuk unggas, dan simposium internasional tentang "Psikoanalisis Suara *Glogok*: Memahami Diri Melalui Unggas".
+
+Di antara kedua kementerian ini, terbentang jurang filosofis yang lebih dalam dari Palung Mariana dan lebih sengit dari perdebatan antara penggemar bubur diaduk dan tidak diaduk. Puncak persaingan mereka termanifestasi dalam acara tahunan paling bergengsi di Republik Agrikoria Absurda: Grand Prix Kalkun Kencana.
+
+## Babak Dua: Grand Prix Kalkun Kencana dan Sang Bintang Berbulu
+
+Grand Prix Kalkun Kencana bukanlah sekadar kontes kecantikan unggas. Ini adalah olimpiade kalkun, gabungan antara peragaan busana, tes IQ, dan konser akapela unggas. Penilaiannya rumit, melibatkan kategori seperti "Keindahan Postur Saat Mematuk Jagung", "Kompleksitas Melodi *Glogok*", "Ketahanan Terhadap Godaan Biji Bunga Matahari Palsu", dan tentu saja, "Potensi Kuliner Pasca-Pensiun" (poin ini selalu menjadi sumber perdebatan sengit antara juri KemenGUK dan KemenHUEB).
+
+Tahun ini, kedua kementerian memiliki jagoan andalan. KemenGUK mengusung "Puding", seekor kalkun jantan jenis Bronze Berdada Lebar yang bobotnya mendekati bobot rata-rata sepeda motor bebek. Puding adalah manifestasi fisik dari filosofi KemenGUK: besar, gempal, dan tampak lezat bahkan saat masih hidup. Tim Puding fokus pada diet tinggi kalori dan latihan minimalis untuk memaksimalkan kemontokannya. Rumor mengatakan Puding diberi makan adonan kue bolu setiap pagi.
+
+Sementara itu, KemenHUEB menjagokan "Aristoteles", seekor kalkun jenis Narragansett yang ramping, anggun, dengan bulu berpola rumit yang berkilauan seperti lukisan impresionis. Aristoteles dilatih secara intensif dalam seni berjalan anggun, meditasi pagi menghadap matahari terbit, dan teknik vokal *glogok* tingkat lanjut. Ibu Seruni secara pribadi mengawasi perawatan bulu Aristoteles menggunakan serum minyak argan organik dan sisir berbahan tulang ikan paus purba (yang keasliannya diragukan banyak pihak). Sebuah bulu ekor Aristoteles yang berwarna-warni seperti pelangi secara tidak sengaja terjatuh saat sesi latihan yoga dan disimpan oleh seorang staf junior KemenHUEB sebagai kenang-kenangan, tanpa menyadari signifikansinya kelak. Bulu itu memiliki corak unik, perpaduan warna yang mustahil secara biologis, hampir seperti cat air yang tumpah di atas kanvas putih.
+
+Persiapan Grand Prix selalu diwarnai intrik. Tahun lalu, pasokan jagung premium KemenHUEB tiba-tiba terkontaminasi bubuk cabai super pedas, membuat kalkun mereka *glogok* dengan nada panik selama seminggu. Di tahun sebelumnya, resep rahasia kuah kalkun KemenGUK bocor ke publik dalam bentuk pamflet berjudul "Rahasia Kuah Lezat yang Disembunyikan Pemerintah!", menyebabkan skandal kecil yang reda setelah terungkap bahwa resep itu sebenarnya identik dengan resep di belakang kemasan bumbu instan populer.
+
+## Babak Tiga: Intrik Bulu dan Bumbu
+
+Menjelang Grand Prix tahun ini, ketegangan meningkat. Bapak Purnomo Gembul dari KemenGUK mulai menyebarkan desas-desus bahwa keanggunan Aristoteles adalah hasil dari "operasi plastik unggas" ilegal yang melibatkan penarikan kulit dan implan bulu sintetis. "Lihat saja cara berjalannya," gumam Pak Purnomo dalam sebuah wawancara televisi sambil mengunyah stik drum kalkun, "terlalu luwes untuk seekor unggas. Pasti ada campur tangan teknologi!"
+
+Tidak mau kalah, Ibu Seruni Elokbulu dari KemenHUEB membalas dengan mengadakan konferensi pers mendadak. Di depan para wartawan yang kebingungan, ia mempresentasikan analisis spektrogram suara *glogok* Puding. "Perhatikan frekuensi rendah yang monoton ini," jelasnya sambil menunjuk grafik berwarna-warni di layar besar, "ini adalah indikasi jelas dari depresi unggas kronis, kemungkinan disebabkan oleh diet yang tidak seimbang dan kurangnya stimulasi intelektual. Kalkun ini jelas tidak bahagia!" Ia juga menyiratkan bahwa ukuran Puding yang masif mungkin bukan karena genetik atau diet, tapi karena disuntik larutan tepung kanji secara diam-diam.
+
+Di tengah perang kata-kata ini, insiden-insiden aneh mulai terjadi. Suatu pagi, tim KemenGUK menemukan kandang Puding dipenuhi ratusan buku filsafat mini, seolah-olah ada yang mencoba "mencerahkan" sang kalkun semalaman. Puding tampak bingung dan sedikit kembung, mungkin karena mencoba memakan salah satu buku berjudul "Meditasi Metafisik Pencerahan Unggas".
+
+Beberapa hari kemudian, sesi latihan yoga Aristoteles diinterupsi oleh drone tak dikenal yang menjatuhkan brosur-brosur berisi resep kalkun panggang ala KemenGUK tepat di depan mata sang kalkun. Aristoteles, yang sedang dalam posisi "Salam Matahari Terbit Versi Unggas", tampak terguncang secara psikologis dan menolak melanjutkan latihannya hari itu.
+
+Sebuah subplot yang membingungkan muncul ketika seorang pegawai magang dari Kementerian Statistik Perunggasan (sebuah lembaga kecil yang sering dilupakan) mengklaim memiliki bukti bahwa kedua kementerian sebenarnya berkolusi untuk menaikkan harga kalkun nasional menjelang Grand Prix. Buktinya? Sebuah memo internal yang membahas "strategi penetapan harga bulu premium" dan "optimalisasi margin keuntungan kuah". Namun, memo ini ternyata salah cetak dan sebenarnya membahas harga bulu kemoceng dan kuah soto ayam untuk kafetaria kementerian. Pegawai magang itu kemudian dipindahkan ke divisi penghitungan jumlah kedipan mata ikan lele. Ini adalah contoh klasik pengalihan isu yang sering terjadi di Republik Agrikoria Absurda.
+
+Staf junior KemenHUEB yang menyimpan bulu pelangi Aristoteles, bernama Dodo, mulai merasa gelisah. Ia mendengar bisik-bisik tentang kemungkinan sabotase yang lebih serius. Ia teringat bagaimana bulu itu berkilau aneh di bawah lampu kantor. Mungkinkah bulu ini... istimewa? Tapi itu hanya bulu, pikirnya, sambil menyimpannya lebih dalam di laci mejanya, di antara tumpukan formulir izin pemeliharaan parkit dan proposal festival lagu burung perkutut.
+
+## Babak Empat: Hari H: Arena Glogok dan Kilau Bulu
+
+Hari Grand Prix Kalkun Kencana tiba. Atmosfer di Stadion Unggas Nasional begitu tegang hingga Anda bisa memotongnya dengan pisau mentega (atau mungkin pisau ukir kalkun). Penonton dari seluruh penjuru negeri memadati tribun, membawa spanduk dukungan untuk Puding ("Puding: Makin Gembul Makin Mantap!") dan Aristoteles ("Aristoteles: Glogokmu Menggetarkan Jiwaku!").
+
+Acara dimulai dengan kategori "Parade Keanggunan". Aristoteles meluncur anggun di atas catwalk berumput, bulunya berkilauan di bawah sorotan lampu, setiap langkahnya adalah puisi gerak. Penonton KemenHUEB bertepuk tangan meriah. Kemudian giliran Puding. Ia berjalan dengan gaya yang lebih... berwibawa. Setiap langkahnya terasa solid dan meyakinkan, seolah menegaskan eksistensinya sebagai calon hidangan utama yang superior. Penonton KemenGUK bersorak sorai.
+
+Selanjutnya adalah "Tes Kecerdasan Navigasi Labirin". Sebuah labirin mini yang terbuat dari tumpukan jerami diletakkan di tengah arena. Aristoteles, dengan kecerdasannya yang terlatih, berhasil menemukan jalan keluar dalam waktu singkat, hanya sedikit terdistraksi oleh poster Albert Einstein berkumis kalkun yang dipasang iseng oleh panitia. Puding, di sisi lain, tampaknya menganggap labirin sebagai prasmanan jerami. Ia mulai memakan dinding labirin dengan antusias, menciptakan jalan pintasnya sendiri. Juri KemenGUK berargumen bahwa ini adalah bukti kecerdasan praktis dan kemampuan *problem-solving* yang luar biasa. Juri KemenHUEB menyebutnya sebagai tindakan vandalisme kuliner.
+
+Kategori paling ditunggu adalah "Konser Glogok Harmonis". Aristoteles maju ke tengah panggung, mengambil napas dalam-dalam (sejauh kalkun bisa melakukannya), dan mulai mengeluarkan serangkaian *glogok* yang kompleks dan merdu. Nadanya bervariasi, temponya dinamis, seolah menceritakan kisah epik tentang perjuangan seekor ulat bulu mendaki gunung. Penonton terhipnotis. Ibu Seruni tampak meneteskan air mata haru.
+
+Kemudian giliran Puding. Ia melangkah maju, tampak sedikit gugup (atau mungkin kekenyangan). Ia membuka paruhnya, dan yang keluar bukanlah *glogok* biasa. Suaranya terdengar aneh, seperti campuran antara suara klakson truk rusak dan kaset dangdut yang diputar mundur. Penonton KemenGUK terdiam. Bapak Purnomo Gembul memucat. Jelas ada yang tidak beres.
+
+Tiba-tiba, Puding mengeluarkan suara *glogok* terakhir yang sangat keras dan sumbang, lalu... ambruk. Bukan pingsan karena tekanan, tapi karena kekenyangan ekstrem. Ternyata, dalam upaya sabotase terakhir yang kikuk, seseorang (identitasnya tidak pernah terungkap, tapi kecurigaan mengarah pada seorang fanatik KemenHUEB tingkat rendah yang salah menginterpretasi instruksi "buat dia tidak bisa bersuara merdu") telah mengganti makanan terakhir Puding dengan adonan roti super mengembang dalam jumlah masif.
+
+KemenGUK sontak menuduh KemenHUEB melakukan sabotase keji. KemenHUEB membalas, menuduh KemenGUK sengaja membuat kalkunnya sakit perut untuk mencari simpati juri. Situasi memanas. Para pendukung kedua kubu mulai saling lempar kulit kacang dan argumen tidak logis. Grand Prix terancam berakhir ricuh.
+
+## Babak Lima: Resolusi Berbulu Pelangi
+
+Di tengah kekacauan, Dodo, staf junior KemenHUEB, tiba-tiba teringat bulu pelangi Aristoteles yang disimpannya. Didorong oleh intuisi aneh (atau mungkin karena terlalu banyak minum kopi tubruk pagi itu), ia berlari ke depan, melewati barikade keamanan yang lebih fokus menenangkan seorang penonton yang menangis karena Puding gagal *glogok*.
+
+Dodo mengangkat bulu pelangi itu tinggi-tinggi. Entah bagaimana, di bawah cahaya lampu stadion yang dramatis, bulu itu mulai bersinar dengan cahaya lembut berwarna-warni. Semua mata tertuju padanya. Kekacauan mereda.
+
+Aristoteles, melihat bulunya yang hilang, mendekati Dodo dengan rasa ingin tahu. Ia mematuk bulu itu dengan lembut. Ajaibnya, saat paruh Aristoteles menyentuh bulu itu, ia mengeluarkan suara *glogok* yang belum pernah terdengar sebelumnya. Bukan sekadar merdu, tapi harmonis, menenangkan, dan entah bagaimana... bijaksana. Suara itu bergema di seluruh stadion, menenangkan saraf semua orang, termasuk Puding yang perlahan mulai sadar dari pingsan kekenyangannya.
+
+Bapak Purnomo Gembul dan Ibu Seruni Elokbulu saling pandang. Untuk pertama kalinya, mereka melihat sesuatu selain lawan. Mereka melihat keajaiban kalkun yang melampaui urusan gastronomi atau estetika semata.
+
+Dipicu oleh momen surealis itu, dan mungkin sedikit malu dengan perilaku kekanak-kanakan mereka, kedua menteri sepakat untuk menyatakan Grand Prix tahun ini sebagai hasil imbang. Mereka memutuskan untuk membentuk komite gabungan baru: Komite Apresiasi Holistik Kalkun (KAHLUN), yang bertujuan untuk menghargai kalkun baik dari segi kelezatan maupun keindahan bulunya. Proyek pertama mereka adalah mengembangkan "Kalkun Panggang Estetik" – hidangan yang tidak hanya lezat tapi juga disajikan dengan tata letak bulu artistik di sekeliling piring.
+
+Bulu pelangi Aristoteles menjadi artefak nasional, dipajang di Museum Nasional Perunggasan di sebelah fosil telur ayam purba dan resep asli opor ayam pertama. Dodo dipromosikan menjadi Kepala Divisi Artefak Bulu Berkilau. Puding pulih sepenuhnya dan menjadi duta kampanye "Makan Secukupnya, Glogok Sepuasnya". Aristoteles terus berlatih yoga dan kadang-kadang memberikan ceramah motivasi unggas.
+
+Persaingan antar kementerian di Republik Agrikoria Absurda tentu tidak berakhir di situ. Tahun depan, mungkin mereka akan berdebat tentang efisiensi aerodinamis itik atau potensi terapeutik kotoran merpati. Tapi setidaknya, untuk sementara waktu, kedamaian berbulu telah tercapai, semua berkat seekor kalkun filsuf dan sehelai bulu pelangi yang mustahil.
+
+---
+**Illustration:** "An opulent, slightly surreal stadium scene. In the center arena, a sleek, elegant turkey (Aristoteles) with iridescent rainbow feathers is gently pecking at a single glowing rainbow feather held up by a nervous junior official (Dodo). Nearby, a massively plump turkey (Puding) is just starting to wake up from a food coma, looking confused. In the background, two ministry officials (one portly, one severely elegant) look at each other with grudging respect amidst a crowd throwing peanut shells."

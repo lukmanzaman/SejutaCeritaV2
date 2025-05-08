@@ -1,0 +1,81 @@
+# Kaset Lawas dan Peristiwa Aneh di Ujung Gang Buntu
+
+Libur nasional yang awalnya disambut gempita sorak-sorai warga Perumahan Griya Puspita Kencana Asri Sejahtera Sentosa (nama yang, harus diakui, lebih panjang dari kesabaran bankir menagih cicilan) mulai terasa janggal ketika memasuki minggu ketiga. Budi Warsono, seorang pria paruh baya dengan dedikasi pada koleksi kaset video Beta dan VHS yang nyaris setara dengan dedikasi seorang pertapa pada pencerahan, justru merasa inilah puncak kenikmatan hidup. Akhirnya, waktu yang cukup untuk menuntaskan seluruh koleksi film silat klasik, sinetron lawas yang dialognya lebih kaku dari kanebo kering, dan rekaman pernikahan tetangga yang ia sendiri lupa kenapa menyimpannya.
+
+## Awal Mula Keanehan dan VCR Cap Jangkrik Emas
+
+Semua bermula secara halus, seperti bisikan angin di lubang kunci atau suara perut keroncongan di tengah rapat penting. Pengumuman di televisi—satu-satunya saluran yang masih berfungsi selain siaran ulang lomba makan kerupuk tingkat RT tahun lalu—mulai berulang dengan variasi aneh. "Selamat menikmati libur panjang," kata penyiar berita dengan senyum yang terlalu lebar, "yang akan terus berlangsung... sampai pemberitahuan lebih lanjut, atau sampai stok mi instan di warung sebelah habis, mana saja yang lebih dulu." Awalnya lucu, lalu sedikit membingungkan, dan akhirnya menjadi latar suara yang sama alaminya dengan dengkuran Pak RT Sutrisno saat rapat warga.
+
+Budi, bagaimanapun, terlalu sibuk dengan ritualnya. Membersihkan *head* pemutar video Cap Jangkrik Emas kesayangannya dengan cairan khusus yang baunya seperti campuran alkohol dan kenangan masa lalu. Menggulung pita kaset yang sedikit kusut dengan pensil 2B—sebuah keahlian yang, menurutnya, harus dimasukkan dalam kurikulum sekolah dasar. Memilih kaset pertama untuk hari itu: "Jampang Melawan Badai Meteor," sebuah film laga fiksi ilmiah anggaran rendah dari tahun 80-an yang efek spesialnya melibatkan lemparan kerikil ke arah kamera dan kilatan lampu senter.
+
+Pemutar video Cap Jangkrik Emas miliknya bukanlah barang sembarangan. Budi yakin VCR itu memiliki semacam kesadaran rudimentary. Kadang ia menolak memutar kaset tertentu dengan mengeluarkan suara mendesis seperti kucing tidak suka dibelai, di lain waktu ia akan mempercepat adegan romantis yang canggung seolah-olah ikut merasa malu. Budi memperlakukannya seperti anggota keluarga, lengkap dengan mengajaknya bicara saat sedang macet. "Ayolah, Jangkrik Emas," bujuknya suatu sore, "putar dong kaset Rhoma Irama ini. Masa kalah sama pemutar DVD murahan zaman sekarang?" Anehnya, setelah dibujuk, VCR itu seringkali menurut.
+
+Di hari kesekian belas libur—Budi sudah kehilangan hitungan, kalender di dinding sepertinya mulai mengulang tanggal yang sama—ia menemukan sebuah kaset VHS tanpa label yang jelas, hanya tulisan tangan agak miring: "Rekaman Spesial Libur Panjang." Kaset itu terselip di antara koleksi tutorial merajut dan rekaman acara lawak Srimulat. Ia sama sekali tidak ingat pernah memiliki kaset ini. Penasaran, seperti biasa, mengalahkan rasa curiga. Kaset itu dimasukkannya ke dalam mulut lapar Cap Jangkrik Emas.
+
+## Rekaman yang Mengamati Balik
+
+Layar televisi tabung 21 inci milik Budi berkedip, menampilkan semut berlarian—istilah teknis untuk *static* yang Budi anggap sebagai bentuk meditasi visual—sebelum akhirnya menampilkan gambar. Awalnya biasa saja. Rekaman suasana Perumahan Griya Puspita Kencana Asri Sejahtera Sentosa. Anak-anak bermain kelereng di jalanan (yang anehnya sangat sepi), Ibu-ibu bergosip di depan tukang sayur keliling (yang wajahnya tidak jelas), Pak RT Sutrisno sedang memimpin rapat koordinasi penanggulangan serangan hama ulat bulu imajiner. Semuanya tampak normal, sedikit membosankan, persis seperti rekaman amatir biasa.
+
+Tapi kemudian Budi menyadari sesuatu. Tanggal dan waktu yang tertera di pojok kanan bawah layar—fitur standar kamera video zaman itu—menunjukkan *hari ini*. Bahkan jamnya pun akurat. Ia melongok ke luar jendela. Di ujung jalan, Pak RT *memang* sedang berdiri dengan pose orator ulung, meskipun tidak ada warga lain di sekitarnya. Kamera di rekaman itu sepertinya diletakkan di suatu tempat yang tidak terlihat, merekam aktivitas kompleks secara *real-time* atau setidaknya, sangat baru.
+
+Keanehan tidak berhenti di situ. Saat Budi iseng menekan tombol *fast forward* pada remot VCR yang beberapa tombolnya sudah aus, gambar di layar melesat cepat, namun bukan hanya mempercepat adegan yang sama. Ia melihat adegan-adegan yang *belum* terjadi. Ia melihat dirinya sendiri, beberapa menit dari sekarang, bangkit dari sofa untuk membuat kopi. Ia melihat Ibu Jamilah, tetangga sebelah yang terkenal dramatis, akan keluar rumah mengenakan kebaya lengkap dengan sanggul megah hanya untuk menyiram tanaman kaktusnya.
+
+Budi tertegun. Ia coba memundurkan (*rewind*) kaset itu. Gambar kembali ke adegan sebelumnya, normal. Ia putar lagi. Rekaman itu kembali menunjukkan kejadian biasa di kompleks. Tapi setiap kali ia membiarkannya berjalan cukup lama, atau memainkannya dengan kecepatan, anomali subtil muncul. Seekor kucing berjalan mundur. Asap dari tukang sate di ujung gang mengalir kembali ke dalam panggangan. Warna langit berubah dari biru cerah menjadi jingga lalu ungu dalam hitungan detik, sebelum kembali normal.
+
+Kaset ini bukan sekadar rekaman. Ia terasa seperti jendela bengkok ke dalam realitas kompleks perumahan itu sendiri. Atau mungkin, pikir Budi dengan sedikit ngeri, jendela *dari* realitas lain yang mengintip ke kompleks mereka. Ia mencoba mengeluarkan kaset itu, tapi Cap Jangkrik Emas mendesis keras dan menolak. Lampu indikator VCR berkedip-kedip dengan pola aneh, seolah sedang mengirimkan pesan dalam kode Morse yang hanya dimengerti oleh peralatan elektronik uzur lainnya.
+
+## Efek Samping Kolektif dan Aerobik Sinkron
+
+Hari-hari berikutnya, efek tontonan Budi mulai merembes ke lingkungan sekitar, atau setidaknya, Budi mulai *merasa* begitu. Setelah ia marathon tiga kaset sinetron laga era 90-an yang menampilkan aktor laga Willy Dozan (atau mungkin parodinya, "Wolly Gozan"? Sulit dibedakan di resolusi VHS), keesokan paginya ia melihat beberapa bapak-bapak kompleks mencoba melakukan gerakan salto kikuk saat hendak mengambil koran di depan pagar. Gagal total, tentu saja, dan berakhir dengan encok berjamaah.
+
+Ketika Budi memutar kaset lawas berisi tutorial senam aerobik "Sehat Bugar Ceria Bersama Mbak Pur" yang gerakannya lebih mirip orang kesetrum daripada olahraga, Pak RT Sutrisno tiba-tiba mendapat ilham. Sore harinya, ia mengumumkan melalui pengeras suara mushola (yang entah kenapa diizinkan untuk pengumuman non-religius seperti ini) bahwa akan diadakan senam aerobik massal setiap pagi "untuk menjaga semangat di tengah libur panjang yang... panjang ini." Yang membuat Budi merinding adalah, koreografi yang diajarkan Pak RT persis sama dengan gerakan Mbak Pur di kaset VHS-nya, lengkap dengan teriakan "HOS HOS HOS! SEMANGAT!" yang parau. Warga yang ikut senam bergerak serempak, namun dengan tatapan kosong, seolah dikendalikan oleh instruksi tak terlihat dari kaset butut di ruang tamu Budi.
+
+Efek paling kentara menimpa Ibu Jamilah. Setelah Budi tanpa sengaja memutar ulang kaset sinetron "Derita Tiada Akhir Seorang Janda Muda Kaya Raya" selama tiga hari berturut-turut (karena ia tertidur di sofa dan VCR-nya memiliki fitur *auto-repeat* yang bandel), Ibu Jamilah mulai berbicara hanya menggunakan dialog-dialog melodramatis dari sinetron tersebut.
+
+"Oh, angin malam," keluhnya saat menyapu teras, "sampaikan rinduku pada Mas Parjo yang entah di mana!" (Suaminya, Pak Jamil, sedang duduk santai membaca koran di sebelahnya).
+"Cukup, wanita ular!" bentaknya pada tukang sayur yang menawarkan diskon kangkung. "Kau kira aku bisa dibeli dengan harta duniamu?"
+
+Pak Jamil hanya bisa menghela napas dan sesekali membekali istrinya dengan tisu, karena Ibu Jamilah juga mulai sering menangis tersedu-sedu tanpa alasan jelas, persis seperti protagonis sinetron kesayangannya itu.
+
+Budi mulai curiga. Apakah ini semua karena kaset-kasetnya? Atau hanya kebetulan kosmik yang absurd? Atau mungkin libur panjang ini benar-benar membuat semua orang sedikit... sinting? Ia mencoba memutar kaset dokumenter alam tentang kehidupan semut rangrang. Hasilnya? Keesokan harinya, separuh warga kompleks terlihat berjalan beriringan dalam satu barisan rapi menuju warung kelontong, membeli gula secara kolektif, lalu kembali ke rumah masing-masing tanpa bicara sepatah kata pun.
+
+Kaset "Rekaman Spesial Libur Panjang" menjadi semakin aneh. Kini ia tidak hanya menampilkan kejadian saat ini atau masa depan dekat. Ia mulai menampilkan versi *alternatif* dari kejadian. Budi melihat rekaman dirinya memutuskan untuk tidak membuat kopi, dan sebagai gantinya ia malah menari cha-cha di ruang tamu. Ia melihat Pak RT membatalkan senam aerobik dan malah mengumumkan lomba memancing lele di selokan depan. Rekaman itu seperti memainkan skenario "bagaimana jika".
+
+Budi merasa seperti dalang yang kehilangan kendali atas bonekanya, atau lebih buruk lagi, ia adalah boneka yang menyadari keberadaan benang-benang tak terlihat yang menggerakkannya, yang ironisnya berasal dari hobinya sendiri. Ia mencoba merekam sesuatu di atas kaset spesial itu—acara masak-memasak di TV (satu-satunya acara baru yang muncul sporadis). Gagal. VCR berdengung marah, dan rekaman spesial itu tetap utuh. Ia mencoba merusaknya—menggores pitanya, memukul cangkangnya—tapi keesokan paginya, kaset itu kembali utuh di tempatnya semula, seolah mengejek usahanya. Kaset itu sepertinya bagian dari libur panjang ini, bagian dari keanehan Griya Puspita Kencana Asri Sejahtera Sentosa.
+
+## Klimaks Statis dan Keheningan Mendadak
+
+Libur memasuki minggu kelima, atau mungkin keenam? Waktu terasa cair dan tidak relevan. Budi, didorong oleh campuran rasa ingin tahu dan keputusasaan, memutuskan untuk menonton kaset "Rekaman Spesial Libur Panjang" dari awal hingga akhir tanpa henti. Mungkin ada petunjuk, sebuah pola, sebuah penjelasan di balik semua kegilaan ini.
+
+Ia menyiapkan camilan (keripik singkong dan teh tawar hangat), mematikan lampu, dan menekan tombol *play* pada Cap Jangkrik Emas. Layar berkedip hidup. Awalnya pemandangan kompleks yang familiar, lalu mulai muncul distorsi-distorsi halus. Warna menjadi jenuh, suara lingkungan terdengar melengking atau melambat secara acak.
+
+Kemudian, rekaman itu mulai mempercepat dirinya sendiri. Bukan karena Budi menekan tombol *fast forward*. Kaset itu seolah-olah menggulung waktu dengan sendirinya. Ia melihat kilasan cepat dari hari-hari libur yang telah berlalu: senam aerobik massal, Ibu Jamilah berdialog sinetron, bapak-bapak mencoba salto, barisan warga menuju warung gula. Semua terkompresi menjadi rentetan gambar kabur yang memusingkan.
+
+Kecepatan terus meningkat hingga gambar menjadi garis-garis warna abstrak. Suara dari speaker TV berubah menjadi dengungan bernada tinggi yang menyakitkan telinga. Cap Jangkrik Emas mulai bergetar hebat di atas meja, mengeluarkan asap tipis berbau ozon dan plastik terbakar. Budi ingin mematikannya, tapi tubuhnya kaku, terpaku pada layar.
+
+Tiba-tiba, di tengah kekacauan visual itu, muncul satu gambar yang jernih namun mengerikan: Rekaman itu menunjukkan ruang tamu Budi sendiri, dari sudut yang mustahil. Di layar televisi dalam rekaman itu, terlihat Budi sedang menonton televisi. Dan di layar televisi dalam rekaman di dalam rekaman itu... terlihat Budi yang sedang menonton... terus menerus, menciptakan efek cermin tak terbatas, sebuah *loop* visual yang membuat kepala Budi pening.
+
+Saat itulah lampu di seluruh rumah berkedip-kedip liar. Dari luar jendela, Budi bisa melihat lampu-lampu di rumah tetangga dan lampu jalanan juga ikut berkedip tak menentu. Lalu, keheningan. Total. Dengungan VCR berhenti. Suara televisi mati. Lampu padam sepenuhnya. Kegelapan total menyelimuti Perumahan Griya Puspita Kencana Asri Sejahtera Sentosa.
+
+Budi duduk dalam gelap, jantungnya berdebar kencang. Ia mendengar suara *klik* lembut dari VCR. Dengan gerakan otomatis, tangannya meraba dan menemukan tombol *eject*. Cap Jangkrik Emas mengeluarkan kaset spesial itu dengan enggan. Kaset itu terasa panas di tangannya.
+
+Perlahan, satu per satu, lampu di kompleks mulai menyala kembali, stabil. Budi mengintip keluar jendela. Di lapangan kecil tempat senam biasa diadakan, warga yang tadi pagi masih bergerak kaku kini berdiri membeku dalam pose-pose aerobik yang aneh. Ibu Jamilah termangu di depan pagar rumahnya, tangan terangkat dramatis, mulut setengah terbuka. Tukang sayur membeku dengan tangan sedang menimbang kangkung. Seluruh kompleks seperti di-pause.
+
+Lalu, sama mendadaknya dengan keheningan tadi, terdengar suara dari televisi Budi yang tiba-tiba menyala sendiri. Bukan gambar statis atau rekaman aneh. Itu adalah siaran berita nasional biasa. Penyiar yang sama, dengan senyum normal (tidak terlalu lebar), mengumumkan, "Dan demikianlah pemirsa, libur panjang nasional telah resmi berakhir hari ini. Selamat kembali beraktivitas seperti sedia kala."
+
+Di luar jendela, orang-orang mulai bergerak lagi. Mereka tampak bingung, mengucek mata, melihat sekeliling seolah baru saja terbangun dari tidur yang sangat aneh. Pak RT menurunkan tangannya yang tadi teracung ke udara, berdehem, lalu membubarkan 'senam' dengan nada datar. Ibu Jamilah menutup mulutnya, melihat tangannya sendiri dengan heran, lalu masuk ke rumah dengan langkah biasa. Perlahan, kehidupan di Griya Puspita Kencana Asri Sejahtera Sentosa kembali normal. Atau setidaknya, versi normal yang mereka kenal.
+
+## Pasca-Liburan dan Ensiklopedia Siput
+
+Budi memeriksa kaset "Rekaman Spesial Libur Panjang" yang masih di tangannya. Sekarang kaset itu benar-benar kosong. Tidak ada label, tidak ada tulisan tangan. Pitanya terlihat bersih, mulus, seolah tidak pernah merekam apa pun. Ia mencoba memasukkannya lagi ke Cap Jangkrik Emas. VCR itu menerimanya dengan mulus, memutarnya sebentar, lalu menampilakan layar biru kosong. Kaset itu kini hanyalah plastik dan pita magnetik biasa.
+
+Cap Jangkrik Emas, secara ajaib, berfungsi kembali dengan sempurna. Namun, ada satu perubahan kecil. Ia kini menolak memutar kaset film laga, sinetron, atau rekaman pernikahan. Satu-satunya jenis kaset yang mau diputarnya adalah kaset-kaset dokumenter alam dan pendidikan. Terutama, ia sangat menyukai koleksi Budi tentang "Kehidupan Menakjubkan Siput Darat dan Air Tawar." Setiap kali Budi menyalakan VCR itu sekarang, ia disambut dengan narasi monoton tentang sistem reproduksi *Achatina fulica* atau pola makan *Pomacea canaliculata*.
+
+Budi menyimpan kaset spesial yang kini kosong itu di laci paling bawah, sebagai pengingat bisu akan libur panjang teraneh dalam hidupnya. Ia tidak yakin apa yang sebenarnya terjadi. Apakah itu halusinasi massal yang dipicu oleh kebosanan ekstrem? Efek samping dari kue lapis buatan Bu RT yang resepnya memang agak eksperimental? Atau apakah VCR Cap Jangkrik Emas dan kaset misterius itu benar-benar membuka celah keanehan sementara di kompleks mereka?
+
+Ia tidak pernah mendapatkan jawaban pasti. Warga kompleks lainnya juga sepertinya memilih untuk melupakan kejadian-kejadian ganjil selama liburan. Ibu Jamilah kembali berbicara normal, meskipun kadang-kadang masih menyelipkan dialog sinetron tanpa sadar saat tawar-menawar harga cabai. Pak RT tidak pernah lagi mengusulkan senam aerobik massal.
+
+Budi Warsono, kini seorang ahli amatir dalam bidang malakologi (ilmu tentang moluska) berkat tontonan barunya, menemukan kedamaian dalam rutinitas normal. Namun, sesekali, saat ia membersihkan *head* VCR Cap Jangkrik Emas, ia merasa alat itu mengeluarkan dengungan pelan yang hampir terdengar seperti... tawa kecil. Dan ia akan buru-buru mengganti topik pembicaraan internalnya kembali ke kebiasaan makan siput kebun. Lebih aman begitu.
+
+---
+**Illustration:** "A slightly dusty, retro living room in an Indonesian house. A man (Budi Warsono) sits on a worn sofa, staring intently at an old CRT TV. On the screen is a recursive image: the man watching the TV, which shows the man watching the TV, infinitely looping. An old VCR labeled 'Cap Jangkrik Emas' sits below the TV, emitting a thin wisp of smoke. Outside the window, neighbors are frozen mid-pose in strange, synchronized aerobic stances under a slightly purple twilight sky."

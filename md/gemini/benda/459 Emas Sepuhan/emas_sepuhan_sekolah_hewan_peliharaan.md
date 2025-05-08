@@ -1,0 +1,46 @@
+# Akademi Kucing Kuning Kilauan Palsu
+
+## Prolog yang Sedikit Mengilap
+
+Semua ini dimulai karena Reginald, hamster Siria saya, menunjukkan bakat yang mengkhawatirkan dalam hal menatap dinding. Bukan sembarang dinding, tapi dinding spesifik di sudut ruang tamu yang, sejujurnya, tidak memiliki apa pun yang menarik kecuali mungkin noda samar bekas tumpahan teh chamomile tiga bulan lalu. Sebagai pemilik yang bertanggung jawab (dan seseorang yang baru saja membaca artikel daring berjudul "10 Tanda Hamster Anda Diam-diam Merencanakan Pengambilalihan Dunia"), saya merasa perlu memberinya stimulasi intelektual. Pilihan jatuh pada Akademi Pendidikan Hewan Peliharaan Cemerlang Dr. Finnegan, satu-satunya institusi di kota kami yang berani memasang tarif setara cicilan hipotek rumah mungil untuk kursus "Menemukan Jati Diri Melalui Kunyahan Biji Bunga Matahari".
+
+Brosurnya saja sudah mencurigakan. Dicetak di atas kertas yang terasa seperti beludru yang dimandikan mentega, dengan huruf-huruf timbul berwarna emas yang menyilaukan. *Terlalu* emas. Emas yang berteriak, "Saya mungkin tidak asli, tapi saya sangat mahal!" Ini adalah tanda bahaya pertama. Tentu saja, Bu Susi dari seberang jalan, yang mendaftarkan pudelnya, Princess Fluffybutt III, ke kelas "Etiket Menggonggong Tingkat Lanjut", hanya tertawa ketika saya menyuarakan kecurigaan saya. "Oh, Budi," katanya, sambil mengelus bulu Princess Fluffybutt III yang entah kenapa selalu terlihat lebih rapi dari rambut saya, "Itu kan namanya *branding*. Mewah!" Saya hanya mengangguk, tetapi dalam hati, roda gigi konspirasi saya mulai berputar lebih cepat dari roda lari Reginald setelah diberi setetes madu.
+
+## Investigasi Awal dan Secangkir Kopi Dingin
+
+Hari pertama Reginald di akademi adalah bencana pribadi bagi saya. Saya mengantarnya (dalam kandang travel berlapis satin yang direkomendasikan akademi – tentu saja), dan langsung disambut oleh Dr. Alistair Finnegan sendiri. Pria itu adalah perwujudan kilauan. Setelan jasnya memantulkan cahaya seperti bola disko, giginya terlalu putih untuk dianggap alami, dan cincin di jari kelingkingnya berkilauan dengan apa yang *katanya* batu biduri laut, tapi mata saya yang terlatih oleh puluhan film detektif murahan melihatnya sebagai potongan kaca berwarna biru yang dipoles dengan baik.
+
+"Selamat datang, Tuan Santoso! Dan selamat datang, Maestro Reginald!" sapanya, suaranya sehalus sutra tetapi dengan nada dasar seperti penjual mobil bekas. Dia membungkuk sedikit ke arah kandang Reginald. "Kami sangat senang memiliki pikiran cemerlang seperti Anda di antara kami." Reginald merespons dengan menguap lebar, memperlihatkan dua gigi seri oranyenya yang perkasa. Mungkin itu kode.
+
+Saat Dr. Finnegan menjelaskan kurikulum absurd – "Meditasi Transendental untuk Reptil", "Analisis Mimpi Buruk Anjing Pasca-Trauma Petir", dan tentu saja, kelas andalan Reginald, "Filsafat Roda Lari: Menuju Ketiadaan dan Kembali Lagi" – mata saya berkeliling. Staf akademi, semuanya mengenakan seragam putih bersih yang anehnya kaku, memakai sarung tangan katun putih. *Selalu*. Bahkan saat menyajikan biskuit ikan salmon organik untuk kucing Persia di lobi. Mengapa? Untuk menyembunyikan noda kimia dari proses penyepuhan emas, tentu saja! Sangat jelas.
+
+Saya mencoba bertanya pada Bu Susi lagi saat menjemput Reginald (yang tampak sama bingungnya seperti saat berangkat, hanya sedikit lebih bau serbuk gergaji pinus). "Sarung tangan itu? Oh, itu standar kebersihan, Budi. Supaya tidak ada kuman yang menempel di bulu anak-anak kita," jawabnya enteng. Kuman? Atau bukti? Saya meneguk kopi dingin sisa pagi tadi. Rasanya pahit, seperti kebenaran yang coba disembunyikan dunia dari saya.
+
+## Petunjuk yang Semakin Mengkilap (dan Semakin Merah)
+
+Minggu-minggu berikutnya, saya mendedikasikan diri untuk mengungkap kebenaran di balik fasad mewah Akademi Dr. Finnegan. Saya mulai mencatat pola. Setiap hari Selasa dan Kamis sore, sebuah van tanpa jendela dengan logo samar perusahaan pembersih karpet (yang, setelah saya cek, tidak ada dalam daftar perusahaan terdaftar) akan parkir di belakang akademi selama tepat dua jam. Cukup waktu untuk transaksi ilegal batangan emas sepuhan, bukan?
+
+Lalu ada "Ruang Relaksasi Akuatik Khusus" yang selalu terkunci. Pintunya terbuat dari kayu ek tebal dengan plakat emas (lagi-lagi!) bertuliskan "Privasi Mutlak". Ketika saya bertanya kepada salah satu staf bersarung tangan apa isinya, dia hanya tersenyum kaku dan berkata, "Oh, itu tempat khusus untuk sesi terapi hidro-aromaterapi ikan koi. Sangat menenangkan." Ikan koi? Terapi? Omong kosong. Itu pasti ruang penyepuhan mereka! Mungkin lengkap dengan tangki asam dan alat elektroda. Saya bisa membayangkannya.
+
+Bukti paling memberatkan datang dari Dr. Finnegan sendiri. Saya beberapa kali memergokinya (saat saya pura-pura menunggu Reginald selesai kelas "Memahat Patung dari Wortel") membawa tas koper kulit buaya yang tampak sangat berat keluar dari pintu belakang menuju mobil mewahnya yang juga, tentu saja, berwarna emas sampanye. Isinya? Batangan-batangan logam murah yang disulap menjadi emas palsu, siap didistribusikan ke jaringan penipuannya yang luas!
+
+Saya mencoba menginterogasi Reginald. Saya menatap matanya yang kecil dan hitam, mencoba mengirimkan pesan telepati. "Reginald," saya berbisik intens suatu malam, "Apakah kau melihat sesuatu? Batangan berkilau? Bau kimia aneh? Pria bersarung tangan yang bertingkah mencurigakan?" Reginald hanya berkedip pelan, lalu mulai membersihkan kumisnya dengan kedua kaki depannya. Jelas, dia telah diintimidasi untuk tetap diam. Atau mungkin dia bagian dari konspirasi itu. Hamster bisa sangat licik.
+
+## Kebenaran yang Lebih Aneh dari Emas Palsu
+
+Puncaknya terjadi saat "Pameran Bakat Tahunan" akademi. Saya datang dengan kamera tersembunyi (pulpen yang saya beli dari toko mata-mata daring yang meragukan) dan tekad baja. Acara itu sendiri adalah parade kekonyolan: seekor beo menyanyikan lagu opera sumbang, seekor kelinci mencoba melukis abstrak dengan kakinya (hasilnya lebih mirip jejak kaki berlumpur), dan Princess Fluffybutt III mendemonstrasikan cara duduk diam selama lima menit penuh (yang disambut tepuk tangan meriah dari Bu Susi).
+
+Giliran Reginald. Dia ditempatkan di depan sebuah miniatur podium emas (tentu saja!). Tugasnya: menyampaikan pidato inspiratif tentang makna hidup hamster (yang ditulis oleh Dr. Finnegan, dibacakan melalui pengeras suara tersembunyi saat Reginald hanya berdiri diam, sesekali mengendus mikrofon). Saat itulah terjadi kekacauan. Mikrofon itu tiba-tiba mengeluarkan suara mendesis, lalu meledak dalam hujan percikan api kecil dan confetti emas murahan.
+
+Dalam kepanikan berikutnya, pintu "Ruang Relaksasi Akuatik Khusus" terdorong terbuka oleh seekor anjing golden retriever yang ketakutan. Dan di dalamnya... bukanlah tangki asam atau batangan emas palsu. Melainkan sebuah panggung kecil lengkap dengan tirai beludru merah, lampu sorot mini, dan puluhan properti sulap murahan: topi tinggi dengan kelinci palsu, tongkat sihir yang bisa memanjang, dan – ya ampun – tumpukan koin emas plastik raksasa.
+
+Dr. Finnegan, wajahnya pucat pasi di bawah lapisan *bronzer*-nya, berlari ke arah panggung. "Tidak, tidak! Pertunjukan besarnya belum siap!" teriaknya panik.
+
+Ternyata, Dr. Alistair Finnegan adalah Al "The Glimmer" Finnegan, mantan pesulap panggung yang kariernya hancur setelah insiden "Menghilangkan Gajah dan Lupa Cara Mengembalikannya" di sebuah kasino di Atlantic City. Akademi ini adalah upaya terakhirnya untuk menggabungkan dua hasratnya: hewan peliharaan dan ilusi panggung murahan. Sarung tangan putih? Untuk trik sulap kartu. Van tanpa jendela? Membawa properti panggung besar. Koper berat? Isinya buku-buku sulap tebal dan kostum berkilauan. Dan emas? Oh, dia hanya *sangat* menyukai segala sesuatu yang berkilauan murahan. Itu obsesinya. Biaya sekolah yang selangit? Untuk mendanai ambisi panggungnya yang gagal dan fasilitas seperti air mancur emas palsu di toilet anjing.
+
+Tidak ada konspirasi emas sepuhan. Hanya seorang pria paruh baya dengan mimpi yang hancur dan selera dekorasi yang buruk. Saya merasa... sedikit kempis. Semua teori saya, semua catatan saya, semua kecurigaan saya... menguap begitu saja seperti trik asap murahan.
+
+Reginald, di tengah kekacauan, telah menemukan sepotong confetti emas dan mulai mengunyahnya dengan penuh perhatian. Mungkin dia memang tahu sesuatu selama ini. Atau mungkin, dia hanya seekor hamster yang menyukai hal-hal berkilauan. Kadang, kebenaran memang lebih aneh – dan jauh lebih tidak menguntungkan – daripada konspirasi terliar sekalipun.
+
+---
+**Illustration:** "A bewildered hamster wearing a tiny graduation cap stands on a miniature gold-painted podium amidst a chaotic pet talent show. In the background, a flamboyant man in a shiny gold suit (Dr. Finnegan) frantically tries to catch plastic gold coins raining down from an exploding microphone, while other pets (a poodle in a tutu, a rabbit covered in paint) look on in confusion. The setting is overly decorated with cheap, glittery props."

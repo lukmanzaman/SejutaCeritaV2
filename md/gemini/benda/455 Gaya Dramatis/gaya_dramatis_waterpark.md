@@ -1,0 +1,38 @@
+# Tragedi Magnum di Tepi Gelombang Buatan
+
+## Sebuah Pengantar yang Lembab nan Melodramatis
+
+Namaku Budi. Tugasku mulia, meskipun seringkali kurang dihargai dan basah. Aku adalah Penjaga Pantai Senior (gelar yang kuberikan pada diriku sendiri, karena manajemen lebih suka menyebut kami "Operator Peluit Kolam") di Aquatopia Megah Jaya Sentosa. Jangan tertipu namanya. Tempat ini lebih banyak sentosa daripada megah, dan kejayaannya mungkin pernah terjadi di era ketika celana renang model lonceng masih dianggap modis. Dari singgasanaku, sebuah kursi plastik putih tinggi yang sedikit reyot, aku mengawasi lautan manusia yang mencari kebahagiaan fana dalam klorin dan seluncuran fiberglas. Tapi hari ini, di antara riuh tawa dan cipratan air, aku menyaksikan sebuah drama. Sebuah tragedi yang begitu nyata, begitu menusuk, hingga membuat air mata buaya di kolam sebelah tampak seperti embun pagi.
+
+## Adegan Pertama: Hati yang Remuk di Bawah Siraman Matahari Tropis Palsu
+
+Di tepi Kolam Ombak Buatan Manusia (yang ombaknya lebih mirip riak akibat bebek karet kelebihan berat badan), berdiri sepasang jiwa yang terluka. Ibu Ratna, seorang wanita paruh baya dengan topi pantai selebar payung golf, bahunya bergetar hebat. Isak tangisnya, meskipun samar tertelan suara mesin ombak yang batuk-batuk, terdengar seperti melodi keputusasaan yang paling murni. Di sampingnya, Pak Herman, pria berkemeja Hawaii yang warnanya menyaingi burung beo mabuk, berdiri kaku. Tatapannya kosong, menerawang ke arah papan peringatan "Dilarang Menyelam" seolah mencari jawaban atas kerumitan alam semesta di sana.
+
+Ah, aku tahu pemandangan ini. Ini bukan sekadar sengatan matahari atau iritasi kaporit. Ini adalah puncak dari sebuah kisah cinta yang salah arah, pengkhianatan yang menusuk lebih dalam dari pecahan keramik di dasar kolam anak-anak. Aku bisa merasakannya di udara, di antara aroma tabir surya dan kentang goreng yang terlalu matang. Ini adalah momen krusial, titik balik sebuah narasi emosional yang kompleks. Ibu Ratna pasti baru saja menemukan kenyataan pahit. Mungkin Pak Herman mengakui perselingkuhan dengan instruktur aerobik air, atau mungkin ia lupa tanggal ulang tahun pernikahan mereka yang ke-25 (sebuah dosa yang, dalam kitab drama rumah tangga, setara dengan penggelapan dana pensiun).
+
+## Intrik yang Mengental: Petunjuk dan Kesalahpahaman yang Disengaja
+
+Aku mempertajam pandanganku, mengabaikan sejenak anak kecil yang mencoba menggunakan pelampung flamingo sebagai kapal selam. Ibu Ratna meraih handuk dengan gerakan dramatis, menyeka air mata (atau mungkin keringat, cuaca memang terik). Bagiku, handuk itu adalah metafora. Simbol perpisahan, upaya untuk mengeringkan sisa-sisa harapan dari hubungan mereka yang basah kuyup oleh duka. Pak Herman, setelah beberapa saat membeku, berjalan gontai ke kios minuman. Dia memesan es kelapa muda. Jelas sekali, sebuah upaya menyedihkan untuk menenggelamkan rasa bersalahnya dalam manisnya air kelapa. Tindakan pengecut, tapi bisa dimaklumi dalam badai emosi seperti ini.
+
+Lalu, muncullah dia. Dito. Petugas penyewaan ban dalam yang senyumnya terlalu lebar untuk ukuran orang yang pekerjaannya hanya memompa udara ke dalam karet. Dia mendekati Ibu Ratna, menawarkan sebuah ban berwarna kuning cerah. Ibu Ratna menerimanya dengan anggukan lemah. Tapi aku melihatnya! Senyum Dito saat berbalik! Itu bukan senyum keramahan petugas. Itu adalah senyum kemenangan yang licik! Dialah orangnya! Sang perusak rumah tangga, penabur benih perpecahan dalam balutan seragam biru muda dan celana pendek. Drama ini semakin rumit. Sebuah segitiga cinta yang tragis di tengah hiruk pikuk waterpark. Aku merasa perlu melakukan sesuatu. Dengan penuh perasaan, aku meniup peluitku – bukan tiupan peringatan biasa, tapi sebuah nada panjang nan melankolis, sebuah *requiem* untuk cinta yang hilang. Beberapa pengunjung menoleh bingung, tapi aku tahu Ibu Ratna mengerti pesanku. Atau mungkin tidak. Sulit dibedakan dari jarak ini.
+
+Aku bahkan sempat menggunakan pengeras suara, menyisipkan pesan terselubung di antara pengumuman tentang anak hilang dan promo paket keluarga. "Perhatian kepada seluruh pengunjung," kataku dengan suara serak menahan emosi, "harap berhati-hati dengan hati yang mungkin tercecer di sekitar area kolam ombak. Kehilangan bisa datang dalam berbagai bentuk, kadang sedingin es..." Aku berhenti, merasa pesanku sudah cukup puitis.
+
+## Pembukaan Tabir: Realitas yang Jauh Lebih Lengket dan Manis
+
+Investigasiku yang penuh dedikasi (baca: mengamati dari kejauhan sambil sesekali mengusir remaja yang mencoba berselancar di papan boogie) mencapai klimaksnya. Tiba-tiba, seorang anak kecil, mungkin berusia lima tahun, berlari tergopoh-gopoh ke arah Ibu Ratna. Dia menangis meraung-raung, lebih keras dari mesin ombak itu sendiri. Di tangannya tergenggam sebuah stik kayu kosong, ujungnya masih menyisakan sedikit lelehan cokelat. Dan di pasir, tak jauh dari kaki Pak Herman, tergeletak bukti kejahatan yang sesungguhnya: sebongkah es krim magnum *limited edition* rasa durian montong, kini lebih mirip abstraksi surealis yang menyedihkan, sebagian besar sudah menyatu dengan pasir pantai buatan.
+
+"Mamaaaa... es krimku... Huwaaaaa!" raung si bocah.
+
+Ibu Ratna langsung berjongkok, memeluk si anak. "Ya ampun, Nak! Sayang sekali! Padahal Mama baru belikan tadi! Mahal lagi!" rengeknya, kali ini tangisannya jelas bukan karena patah hati romantis, melainkan patah hati finansial dan kuliner.
+
+Pak Herman akhirnya bergerak. "Maaf, Ma. Tadi Papa nggak sengaja kesenggol pas mau ambil kacamata..." katanya dengan nada bersalah yang akut.
+
+Jadi... begitu? Seluruh bangunan drama yang kubangun dengan susah payah di benakku, fondasinya adalah sebatang es krim durian? Handuk itu bukan simbol perpisahan, tapi alat untuk membersihkan tangan lengket si anak. Es kelapa Pak Herman bukan pelarian, tapi karena dia memang haus. Dan Dito? Dia hanya petugas ban yang kebetulan ramah, senyumnya mungkin karena dia senang akhirnya ada yang menyewa ban kuning cerah itu setelah berbulan-bulan teronggok di gudang.
+
+## Epilog: Pencarian Drama yang Tak Kunjung Usai
+
+Aku menghela napas panjang, merasakan sedikit kekecewaan. Drama magnum durian ini tidak memiliki kedalaman tragis yang kuharapkan. Tidak ada pengkhianatan, tidak ada air mata penyesalan abadi, hanya kesedihan sementara atas hilangnya hidangan penutup beku yang terlalu mahal. Tapi, hei, beginilah hidup di Aquatopia Megah Jaya Sentosa. Satu drama berakhir, drama lain menanti. Aku memutar kursiku sedikit, mataku menangkap seorang pria panik yang sedang mengobrak-abrik tasnya dengan wajah pucat. Ah, kehilangan kunci loker! Simbol keterkungkungan, metafora jiwa yang terperangkap tanpa akses menuju kebebasan (atau setidaknya menuju dompet dan ponselnya). Ini dia! Panggung baru telah disiapkan. Aku meraih peluitku, siap menyumbangkan nada melankolis berikutnya untuk tragedi kecil kehidupan sehari-hari. Tugasku belum selesai.
+
+---
+**Illustration:** "A slightly overweight, overly-dramatic waterpark lifeguard named Budi sitting high on a wobbly plastic chair, blowing his whistle with intense melancholy towards a woman sobbing hysterically over a melting durian magnum ice cream dropped on the fake sand by the wave pool. Her husband stands beside her looking utterly confused and guilty, holding a coconut drink. In the background, a grinning pool attendant offers a bright yellow rubber ring. The scene is chaotic, colourful, and absurdly tragicomic under a bright, artificial sun."

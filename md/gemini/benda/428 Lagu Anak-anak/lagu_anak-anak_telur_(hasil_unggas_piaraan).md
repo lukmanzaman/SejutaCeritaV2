@@ -1,0 +1,54 @@
+# Omelan Unggas Berirama Pagi Hari
+
+## Perihal Sarapan Pagi dan Simfoni Cangkang
+
+Pak Mulyono adalah tipe pria yang menganggap ketidakteraturan sebagai serangan pribadi terhadap alam semesta. Pensiunan pegawai bagian pengarsipan dokumen rahasia tingkat kecamatan ini menjalani masa tuanya dengan dedikasi yang sama seperti saat ia memastikan formulir KTP tersusun alfabetis berdasarkan nama gadis ibu kandung pemohon. Fokus barunya: lima ekor ayam betina di halaman belakang rumahnya, sebuah unit hunian sederhana di pinggiran kota yang tingkat kehebohannya setara dengan perpustakaan yang sedang tutup. Setiap ayam memiliki nama Latin yang ia pilih dengan cermat dari buku ornitologi bekas, dan suhu kandang dicatatnya tiga kali sehari dalam buku catatan bersampul kulit imitasi.
+
+Kehidupan Pak Mulyono yang terstruktur rapi mulai menunjukkan keretakan halus pada suatu Selasa pagi yang cerah, tepat setelah ia selesai mengukur kelembapan udara di dekat tempat minum *Gallus Domesticus Numbero Dua* (atau "Si Coklat," begitu istrinya yang lebih pragmatis menyebutnya). Sumber keretakan itu adalah sebutir telur. Bukan sembarang telur, tentu saja. Telur ini, hasil produksi *Gallusina Melodia* (ayam primadona dengan kecenderungan melankolis), memiliki pola aneh di cangkangnya. Bukan sekadar bintik-bintik cokelat biasa, melainkan serangkaian garis dan titik yang, jika Pak Mulyono memiringkan kepalanya 37 derajat ke kiri sambil sedikit menyipitkan mata (dan mengabaikan fakta bahwa ia belum minum kopi paginya), tampak mencurigakan mirip not balok.
+
+"Mustahil," gumamnya, sambil memutar-mutar telur itu di bawah lampu teras. "Mungkin hanya efek cahaya... atau sisa pakan semalam yang menempel." Namun, rasa penasarannya, sebuah sifat yang selama puluhan tahun terpendam di bawah tumpukan map berwarna krem, mulai bangkit. Ia membawa telur itu masuk, meletakkannya dengan hati-hati di atas piano tua peninggalan mendiang istrinya – sebuah instrumen yang lebih sering berfungsi sebagai tempat menaruh tumpukan koran bekas daripada menghasilkan musik.
+
+Dengan jari telunjuk yang sedikit gemetar karena kombinasi usia dan antisipasi yang tidak masuk akal, Pak Mulyono mencoba menekan tuts piano sesuai "not" pada cangkang telur. Satu nada, dua nada... lalu sebuah melodi sederhana yang familier mulai terbentuk. Sangat familier. Itu adalah nada pembuka lagu "Tek Kotek Kotek". Pak Mulyono terdiam, tangannya membeku di atas tuts. Seekor ayam bertelur dengan partitur lagu tentang anak ayam di cangkangnya? Ini melanggar setidaknya tiga hukum fisika dan satu peraturan tata tertib kompleks perumahan tentang kebisingan hewan peliharaan.
+
+## Eskalasi Musikal di Kandang Ayam
+
+Keesokan harinya, *Gallusina Melodia* kembali beraksi. Telur kali ini menampilkan pola yang sedikit lebih kompleks. Dengan jantung berdebar, Pak Mulyono kembali ke piano. Hasilnya? "Naik Naik ke Puncak Gunung". Hari berikutnya, "Balonku Ada Lima". Dalam seminggu, ayam-ayam Pak Mulyono (karena rupanya fenomena ini menular, atau mungkin mereka mengadakan rapat koordinasi unggas di malam hari) telah menghasilkan repertoar lengkap lagu anak-anak populer era 80-an. Kandang ayamnya berubah menjadi pabrik telur musikal.
+
+Pak Mulyono panik. Bukan karena takut pada kekuatan supranatural (ia adalah pria yang logis, meskipun logikanya kini sedang diuji habis-habisan oleh unggas), melainkan karena takut pada Bu Siti. Bu Siti adalah tetangga sebelah rumahnya, seorang janda dengan kemampuan mendengar setajam radar militer dan kecepatan menyebarkan informasi yang membuat jaringan 5G terlihat lamban. Jika Bu Siti tahu tentang telur musikal ini, dalam hitungan jam, seluruh kompleks perumahan, bahkan mungkin kantor kelurahan, akan membahas "ayam ajaib Pak Mulyono". Ia membayangkan liputan media lokal, wawancara canggung, dan potensi eksploitasi ayamnya oleh produser musik yang oportunis. Mimpi buruk.
+
+Ia mulai membuang telur-telur berpola itu diam-diam di malam hari, berharap tidak ada yang memperhatikan. Namun, suara dentingan piano yang kini rutin terdengar dari rumahnya ("Hanya latihan jari," alasannya pada Bu Siti yang bertanya lewat pagar bambu) dan tumpukan cangkang telur berpola aneh di tempat sampah (yang entah bagaimana selalu berhasil diendus oleh anjing liar setempat yang kemudian memamerkannya ke seluruh penjuru jalan) mulai menarik perhatian.
+
+"Pak Mul," kata Bu Siti suatu sore, matanya menyipit penuh selidik, "Kok akhir-akhir ini rumah Bapak sering bunyi *ting tang ting tung* kayak orang main angklung pakai garpu? Terus itu telur-telur di sampah kok kayak ada peta harta karunnya?"
+
+Pak Mulyono menelan ludah. "Oh, itu... ee... seni cangkang telur, Bu. Hobi baru. Mengukir pola... ya, pola abstrak." Ia berusaha terdengar meyakinkan, meskipun ia sadar penjelasannya sama kredibelnya dengan politisi yang berjanji tidak akan korupsi.
+
+## Investigasi Ilmiah (yang Gagal Total)
+
+Bertekad menemukan penjelasan rasional, Pak Mulyono meluncurkan investigasi pribadinya. Hipotesis pertama: pakan ayam. Ia baru saja mengganti merek pakan ayamnya ke produk baru yang diklaim mengandung "Ekstrak Sinar Matahari Pagi dan Keceriaan Alami™". Mungkinkah keceriaan alami itu termanifestasi dalam bentuk notasi musik? Ia mengganti pakan kembali ke merek lama yang membosankan. Hasilnya? Tetap "Pelangi Pelangi".
+
+Hipotesis kedua: radio di kandang. Sejak lama ia memasang radio kecil di kandang, menyetelnya ke saluran musik klasik 24 jam, berharap Mozart bisa meningkatkan kualitas telur (sebuah teori yang ia baca di majalah pertanian obskur). Mungkinkah frekuensi radio berinterferensi dengan proses biologis ayam? Ia mengganti saluran ke stasiun rock alternatif yang memutar lagu-lagu penuh distorsi. Ia membayangkan telur dengan pola lirik lagu tentang pemberontakan atau kehampaan urban. Yang keluar keesokan paginya? "Cicak Cicak di Dinding". Rupanya, selera musik ayamnya sangat konservatif dan menolak keras pengaruh grunge.
+
+Sementara itu, Bu Siti, yang tidak pernah menyerah pada misteri sekecil apa pun, merekrut keponakannya, Roni, seorang remaja kurus berkacamata tebal yang lebih fasih berbahasa Python daripada bahasa Indonesia baku. Roni membawa *smartphone* canggih dan aplikasi pemindai not balok yang ia unduh dari sumber yang meragukan. Mereka mencoba memindai cangkang telur dari jarak jauh (menggunakan tongkat selfie yang dimodifikasi). Aplikasi itu terus-menerus mengidentifikasi pola tersebut sebagai "Error 404: Musik Tidak Ditemukan" atau, pada satu kesempatan, sebagai kode batang diskon supermarket. Usaha teknologi tinggi mereka berakhir dengan kegagalan spektakuler dan Roni yang mengomel tentang kualitas optik kamera ponsel murahan milik tantenya.
+
+## Eureka di Tengah Kicauan Sumbang
+
+Pak Mulyono hampir menyerah. Mungkin ia memang ditakdirkan untuk hidup dengan ayam-ayam musikal. Mungkin ini adalah cara alam semesta memberinya hiburan di masa tua. Lalu, pada suatu sore yang mendung, saat ia sedang merenungi nasibnya di teras sambil mengamati ayam-ayamnya mematuk-matuk tanah dengan irama yang mencurigakan, sebuah ingatan melintas. Ingatan tentang cucunya, Dinda.
+
+Dinda, bocah lima tahun yang energinya setara dengan reaktor nuklir mini, beberapa minggu lalu sering bermain di halaman belakang, tepat di dekat kandang ayam. Dan Dinda punya kebiasaan: menyanyikan lagu anak-anak yang sama berulang-ulang dengan volume maksimal dan nada yang... yah, mari kita sebut saja "unik". Lagu favoritnya? "Tek Kotek Kotek", "Naik Naik ke Puncak Gunung", "Balonku Ada Lima". Persis seperti repertoar telur ayamnya.
+
+Sebuah teori gila tapi entah bagaimana terasa masuk akal mulai terbentuk di benak Pak Mulyono. Mungkinkah getaran dari suara Dinda yang melengking dan konstan itu, yang menembus dinding kandang tipis, secara tidak sengaja memengaruhi ayam-ayamnya, terutama *Gallusina Melodia* yang sensitif? Mungkinkah getaran itu, pada tingkat mikro-vibrasional yang hanya bisa dipahami oleh ahli bio-akustik unggas (jika profesi semacam itu ada), mengganggu proses pembentukan kalsium karbonat pada cangkang telur, menciptakan pola resonansi yang kebetulan menyerupai not balok lagu yang sedang dinyanyikan?
+
+Ini adalah penjelasan yang absurd, melibatkan fisika suara, biologi unggas, dan nyanyian sumbang seorang anak kecil. Tapi dalam dunia di mana ayam bisa bertelur mengikuti *playlist*, penjelasan ini terasa... pas. Itu bukan sihir, bukan pakan ajaib, bukan radio terkutuk. Itu hanyalah kombinasi aneh dari keadaan yang sangat spesifik. Pak Mulyono tertawa, tawa lega seorang pria yang baru saja menemukan penjelasan paling tidak masuk akal namun paling mungkin untuk masalah paling aneh dalam hidupnya. Ia telah begitu fokus mencari jawaban rumit hingga melewatkan petunjuk paling jelas: seorang anak kecil yang bernyanyi terlalu keras.
+
+## Konser Kandang dan Akhir yang Biasa Saja
+
+Pak Mulyono memutuskan untuk merangkul keanehan ini. Toh, tidak ada yang terluka, dan ayam-ayamnya tampak bahagia (atau setidaknya, bersuara seperti biasa). Ia mulai mengumpulkan telur-telur musikal itu, tidak lagi untuk dibuang, tetapi untuk "dibaca". Ia bahkan mencoba membuat aransemen sederhana di pianonya, sebuah kolaborasi unik antara manusia dan unggas.
+
+Suatu akhir pekan, ia menggelar "Konser Telur Perdana" di halaman belakang rumahnya. Penonton satu-satunya adalah Dinda, yang duduk manis di kursi plastik kecil, memegang jus kotak. Pak Mulyono, dengan beberapa cangkang telur berpola diletakkan hati-hati di atas piano sebagai partitur, memainkan medley lagu anak-anak. Dinda bertepuk tangan riang, tidak menyadari bahwa ia adalah inspirasi tak langsung di balik pertunjukan itu.
+
+Bu Siti, setelah menyadari bahwa telur musik tidak memiliki potensi komersial ("Siapa yang mau beli telur kalau musiknya gratis di YouTube?" keluh Roni), kehilangan minat dan kembali pada aktivitas favoritnya: mengawasi jadwal tukang sampah dan mengomentari pertumbuhan rumput liar di taman tetangga lain.
+
+Kehidupan di pinggiran kota kembali normal, atau senormal mungkin ketika ayam-ayam Anda secara rutin bertelur dengan irama "Bintang Kecil". Pak Mulyono belajar menerima bahwa kadang-kadang, logika harus memberi jalan pada absurditas, terutama jika absurditas itu datang dalam bentuk telur berpola not balok. Setidaknya, sarapan paginya kini selalu diiringi musik latar yang menarik, meskipun ia harus memainkannya sendiri.
+
+---
+**Illustration:** "A slightly bewildered elderly man in pajamas (Pak Mulyono) attempting to play an old dusty piano, using several eggs with musical notes drawn on their shells as sheet music, while a single, rather smug-looking hen (Gallusina Melodia) peers through the window behind him with intense curiosity."

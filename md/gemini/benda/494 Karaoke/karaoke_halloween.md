@@ -1,0 +1,50 @@
+# Suara Sumbang di Malam Menyeramkan
+
+### Aula Gema yang Sedikit Lembap
+
+Bar Karaoke "Gema Gulita" bukanlah tempat yang akan Anda temukan di brosur pariwisata kota, kecuali mungkin di bagian "Tempat-tempat yang Sebaiknya Anda Hindari Jika Memiliki Telinga Sensitif atau Alergi Debu Abad Pertengahan". Terletak di sebuah gang yang bahkan para tikus pun berpikir dua kali untuk melewatinya, Gema Gulita adalah monumen hidup untuk kejayaan tahun 80-an yang menolak untuk mati, atau setidaknya, menolak untuk dibersihkan secara menyeluruh. Malam ini, bagaimanapun, adalah malam spesial. Malam Halloween. Yang berarti dekorasi tambahan berupa jaring laba-laba palsu yang terlihat mencurigakan mirip dengan jaring laba-laba asli yang sudah ada di sana sejak pembukaan bar, serta beberapa labu plastik yang menyeringai dengan ekspresi seseorang yang baru saja menyadari telah meninggalkan dompetnya di taksi.
+
+Pemilik, pengelola, dan kadang-kadang satu-satunya pelanggan bar ini adalah Pak Karyo, seorang pria yang tampaknya terjebak secara permanen dalam mode "cemas tingkat rendah". Teorinya, yang sering ia bagikan kepada siapa saja yang tidak cukup cepat menghindar, adalah bahwa bar tersebut dihantui oleh arwah penyanyi bernama Bambang yang meninggal karena kombinasi tragis antara nada fals yang mematikan dan tersedak keripik singkong pada malam final kompetisi karaoke tahun 1987. Setiap kali mikrofon mengeluarkan suara statis atau lampu berkedip tak menentu, Pak Karyo akan bergumam, "Itu Bambang lagi, minta lagu dangdut koplo," seolah itu penjelasan paling logis di alam semesta.
+
+Malam Halloween di Gema Gulita berarti satu hal: Kompetisi Karaoke Kostum Tahunan, sebuah acara yang popularitasnya berbanding terbalik dengan kualitas vokal para pesertanya. Hadiah utamanya? Voucher makan gratis di Gema Gulita senilai jumlah yang kebetulan sama persis dengan harga minuman paling mahal di menu. Sebuah mahakarya efisiensi ekonomi, menurut Pak Karyo.
+
+### Parade Peserta yang Membingungkan
+
+Di antara kerumunan yang tipis – terdiri dari beberapa individu yang tampak seperti baru saja melarikan diri dari konvensi penggemar film horor anggaran rendah dan beberapa orang yang jelas hanya tersesat mencari toilet – dua sosok menonjol seperti jempol kaki yang terantuk di tengah malam gelap.
+
+Yang pertama adalah Barnaby Bumble, seorang pria yang tampaknya memutuskan bahwa puncak kengerian Halloween adalah akuntansi forensik. Ia mengenakan kostum kalkulator raksasa yang dibuat dengan cermat dari kardus dan cat perak. Lengkap dengan tombol-tombol besar yang bisa ditekan (meskipun tidak terhubung ke apa pun, setidaknya secara teori) dan layar LCD palsu yang menampilkan angka "80085" secara permanen – sebuah lelucon yang hanya dipahami oleh mereka yang menghabiskan masa remaja mereka dengan kalkulator ilmiah, yang sayangnya, tidak banyak terdapat di Gema Gulita. Barnaby, dengan kacamata tebalnya bertengger di hidung, memandang sekeliling dengan ekspresi seseorang yang mencoba menghitung probabilitas kesenangan dalam logaritma natural. Misinya malam ini, seperti yang ia jelaskan kepada bartender yang tampak bosan, adalah "mengukur korelasi antara kostumasi horor dan deviasi standar nada vokal." Bartender itu hanya mengangguk pelan, mungkin sedang menghitung jumlah hari sampai gajian.
+
+Yang kedua adalah Seraphina Spangle. Jika Barnaby adalah perwujudan logika yang kaku, Seraphina adalah antitesisnya yang berkilauan. Kostumnya, yang ia deskripsikan sebagai "Entitas Opera Interdimensional yang Sedang Mencari Kunci Nada G Minor Miliknya", terdiri dari gaun beludru compang-camping, riasan pucat yang dramatis, dan sebuah tiara miring yang terbuat dari sendok bengkok. Ia membawa-bawa sebuah *tuning fork* (garpu tala) yang sesekali ia ketukkan ke permukaan acak, lalu menempelkannya ke telinga dengan ekspresi ekstasi atau sakit perut – sulit dibedakan. "Frekuensi di tempat ini kacau," gumamnya pada sebuah pot tanaman plastik yang tampak tidak tertarik. "Terlalu banyak residu emosi dari… *keripik singkong*." Rupanya, ia sudah mendengar teori Pak Karyo.
+
+### Mesin Karaoke Pemberi Mimpi Buruk
+
+Fokus utama ruangan, selain tumpahan misterius di karpet, adalah Mesin Karaoke "Nyanyi Atau Mati 3000". Mesin ini adalah keajaiban teknologi usang, dengan layar yang kadang-kadang menampilkan lirik, kadang-kadang menampilkan pola geometris acak, dan seringkali hanya menampilkan pesan galat dalam bahasa yang tidak dikenal manusia atau mesin. Buku lagunya setebal batu nisan dan tampaknya disusun berdasarkan kriteria yang hanya diketahui oleh penciptanya yang mungkin sudah lama pensiun ke dimensi lain.
+
+Kompetisi dimulai dengan antusiasme yang setara dengan menunggu giliran di kantor pajak. Peserta pertama, seorang pria berkostum vampir yang giginya terus melorot, mencoba menyanyikan lagu rock klasik. Namun, "Nyanyi Atau Mati 3000" memutuskan untuk memainkan musik latar dari lagu anak-anak ceria. Hasilnya adalah pengalaman audiovisual yang membingungkan, seperti menonton film Dracula yang disulih suara oleh karakter kartun tupai. Pak Karyo menghela napas. "Bambang sedang iseng malam ini."
+
+Kemudian giliran Barnaby. Dengan langkah kaku dalam kostum kalkulatornya, ia mendekati panggung. "Saya akan mempersembahkan sebuah interpretasi ulang dari lagu cinta populer," katanya ke mikrofon, suaranya sedikit teredam oleh kardus. "Dengan fokus pada amortisasi aset tak berwujud." Ia mulai bernyanyi. Atau lebih tepatnya, ia mulai membacakan definisi akuntansi dengan nada monoton yang aneh, sementara mesin karaoke, mungkin merasakan aura matematisnya, memutuskan untuk menampilkan grafik batang fluktuasi pasar saham alih-alih lirik. Penonton bertepuk tangan sopan, lebih karena lega itu sudah berakhir daripada apresiasi.
+
+### Frekuensi Gaib dan Kabel Longgar
+
+Seraphina melayang ke panggung berikutnya. Ia mengabaikan mikrofon standar dan menuntut untuk menggunakan mikrofon tua berkabel yang tergeletak di sudut, yang menurut Pak Karyo "sudah tidak berfungsi sejak Bambang terakhir kali menggunakannya untuk menggaruk punggung." Seraphina mengklaim mikrofon itu "beresonansi dengan *ectoplasmic residue*." Ia mulai menyanyikan aria opera yang menyayat hati. Anehnya, suaranya terdengar cukup bagus, meskipun sedikit bergetar. Namun, "Nyanyi Atau Mati 3000", seolah tersinggung oleh kompetensi vokal yang tiba-tiba muncul, mulai mengeluarkan suara statis keras yang diselingi dengan apa yang terdengar seperti resep kue bolu dalam bahasa Swedia.
+
+"Dia mencoba berkomunikasi!" seru Seraphina, membelakangi penonton dan berbicara langsung ke mikrofon seolah sedang menenangkan bayi yang rewel. "Tenang, Bambang! G Minor-mu ada di suatu tempat!"
+
+Pada titik inilah Barnaby, yang naluri akuntannya terusik oleh ketidakteraturan sistem, mendekati *sound system*. "Mungkin ada masalah impedansi pada konektor XLR," gumamnya, lebih pada dirinya sendiri. Ia mulai menekan-nekan tombol di kostum kalkulatornya, seolah berharap salah satunya adalah tombol 'Perbaiki Suara'. Iseng, atau mungkin karena jari kardusnya terpeleset, ia menekan tombol besar bertanda "√" (akar kuadrat).
+
+Tiba-tiba, semua suara aneh berhenti. Musik latar menjadi jernih. Mikrofon Seraphina berfungsi sempurna (meskipun ia tampak kecewa karena "koneksinya terputus"). Mesin karaoke kembali menampilkan lirik (kali ini lagu yang benar, meskipun dengan beberapa kesalahan ketik yang spektakuler).
+
+Keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh Pak Karyo yang bergumam, "Aneh... Bambang tidak pernah semudah ini dibujuk."
+
+Barnaby merapikan kostum kardusnya. "Saya menduga ada interferensi frekuensi radio minor yang tidak terduga, kemungkinan berasal dari osilator kristal kuarsa berkualitas rendah dalam sirkuit kostum ini," jelasnya kepada siapa saja yang mau mendengarkan (tidak ada). "Menekan tombol akar kuadrat tampaknya secara tidak sengaja mengubah harmonik frekuensi menjadi pita yang tidak mengganggu sistem nirkabel bar. Hipotesis awal, tentu saja. Perlu data lebih lanjut."
+
+### Penutup yang Tidak Klimaks
+
+Tidak ada yang benar-benar mengerti penjelasan Barnaby, tapi karena *sound system* sudah normal, suasana pesta yang sudah tipis itu menguap sepenuhnya. Kompetisi dibubarkan begitu saja tanpa pengumuman pemenang. Orang-orang mulai pulang, membawa serta kebingungan dan sedikit bau apek dari Gema Gulita.
+
+Barnaby meninggalkan bar dengan perasaan puas seorang ilmuwan yang telah memecahkan teka-teki alam semesta, meskipun teka-teki itu melibatkan mikrofon karaoke dan kostum kalkulator. Seraphina melayang keluar, tampak murung karena kehilangan kontak spiritualnya, sesekali mengetukkan garpu talanya ke tiang lampu jalan. Pak Karyo ditinggal sendirian, menyapu lantai sambil bertanya-tanya apakah Bambang hanya sedang cuti malam itu.
+
+Malam Halloween di Gema Gulita berakhir bukan dengan ledakan seram, tapi dengan desisan kebingungan yang samar. Yang mana, jika dipikir-pikir, mungkin jauh lebih sesuai dengan semangat tempat itu. Dan di suatu tempat di alam baka (atau mungkin hanya di gudang belakang), arwah Bambang si penyanyi fals mungkin sedang tersenyum – atau mungkin hanya tersedak keripik singkong lagi. Siapa yang tahu?
+
+---
+**Illustration:** "A dimly lit, slightly grimy karaoke bar stage on Halloween. Center stage, a man in a giant, clunky cardboard calculator costume (reading '80085' on the fake screen) is awkwardly holding a microphone, looking perplexed. To his side, a woman in a tattered velvet gown and a crooked spoon tiara is dramatically trying to 'listen' to an old-fashioned microphone as if it's a seashell, while sparks of static electricity crackle around it. In the background, a flickering karaoke machine screen displays mathematical formulas instead of lyrics. The bar owner, looking anxious, peeks from behind a curtain decorated with fake cobwebs."

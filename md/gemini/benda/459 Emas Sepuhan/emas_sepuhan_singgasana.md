@@ -1,0 +1,44 @@
+# Tahta Murah Meriah Berkilau Megah
+
+## Tentang Sebuah Kursi yang Terlalu Berkilau untuk Kebaikan Pantat Penguasanya
+
+Di sudut dunia yang sering terlewat oleh pembuat peta yang kurang teliti dan agen perjalanan yang lebih waras, terhampar Kerajaan Mikro Pasir Putih. Kerajaan ini, yang luasnya kira-kira setara dengan tiga lapangan badminton standar internasional ditambah satu warung kopi kecil, diperintah oleh Raja Arnold VII. Raja Arnold bukanlah tipe penguasa yang haus darah atau gemar menaklukkan negeri tetangga (terutama karena negeri tetangga terdekat adalah peternakan kambing milik Pak Bejo yang terkenal galak), melainkan tipe yang terobsesi dengan satu hal: Citra. Dan pusat dari citra agungnya adalah Singgasana Agung Berlapis Emas Sepuhan Murni. Setidaknya, begitulah brosur pariwisata kerajaan (yang dicetak satu lembar bolak-balik) menggambarkannya.
+
+Kenyataannya, singgasana itu adalah mahakarya ketidaknyamanan yang dilapisi sesuatu berwarna emas. Entah mengapa, para leluhur Raja Arnold VII, dalam kebijaksanaan mereka yang tak terbatas (atau mungkin hanya karena kehabisan anggaran), memutuskan bahwa singgasana yang ideal harus memiliki sudut-sudut tajam di tempat yang paling tidak diharapkan dan sandaran punggung yang melengkung dengan cara yang secara anatomis mustahil bagi tulang belakang manusia normal. Namun, setiap hari, Raja Arnold VII akan duduk di sana dengan senyum kaku, sementara para pejabat istana – termasuk Penasihat Agung Budi, seorang pria yang tingkat sinismenya hanya bisa disaingi oleh tingkat kelelahannya – berpura-pura terpesona oleh kilauannya. Budi sering berpikir bahwa kilauan itu lebih mirip pantulan lampu neon murah daripada emas murni, tapi ia cukup bijak untuk menyimpan pendapat itu bersama dengan koleksi keluh kesahnya yang terus bertambah.
+
+## Insiden Pengelupasan yang Mengguncang Fondasi Kerajaan (atau Setidaknya Sandaran Tangan Kiri)
+
+Suatu Selasa pagi yang cerah dan membosankan seperti Selasa pagi lainnya, bencana melanda. Atau lebih tepatnya, secuil bencana. Seukuran kuku jempol kelingking. Di sandaran tangan kiri Singgasana Agung, lapisan emas sepuhan itu mulai mengelupas, memperlihatkan lapisan kayu lapis murahan di bawahnya. Bagi orang normal, ini mungkin hanya masalah sepele. Tapi bagi Raja Arnold VII, ini adalah krisis nasional.
+
+"Sabotase!" pekiknya, melompat dari singgasana (dengan sedikit ringisan karena punggungnya terkilir akibat desain kursi yang ergonomisnya nol besar). "Pasti ada pengkhianat di istana ini! Atau... atau ini pertanda kosmik! Mungkin bintang-bintang sedang tidak sejajar! Budi, panggil ahli nujum!"
+
+Penasihat Agung Budi menghela napas panjang, suara yang sudah sangat familiar di aula istana. "Yang Mulia, ahli nujum kita sedang cuti sakit. Katanya dia salah meramal cuaca dan kehujanan kemarin. Mungkin kita panggil saja Pak Karyo, pengrajin istana?"
+
+Pak Karyo, seorang pria paruh baya yang selalu tampak seolah-olah baru saja dikejar anjing galak, dipanggil menghadap. Tangannya gemetar saat memeriksa bagian yang terkelupas. Matanya melirik gugup ke arah botol lem berukuran besar yang selalu diselipkannya di pinggang, sebuah merek lokal bernama "Lem Super Cap Badak Ngamuk". "Ti-tidak apa-apa, Yang Mulia," gagapnya. "Hanya... hanya aus karena pemakaian. Bisa saya perbaiki."
+
+Tapi Raja Arnold VII tidak puas. "Aus? Singgasana Agung tidak pernah 'aus'! Ini pasti konspirasi! Budi, bentuk komite investigasi!"
+
+## Komite Pencari Kambing Hitam yang Sangat Kompeten (dalam Hal Lain)
+
+Maka, terbentuklah "Komite Investigasi Pengelupasan Sepuhan Singgasana Agung", atau disingkat KIPSSA, sebuah nama yang terdengar jauh lebih megah daripada kenyataannya. Anggotanya dipilih secara acak oleh Raja berdasarkan siapa saja yang kebetulan berada dalam jangkauan pandangnya saat itu: Kepala Kebun Istana, Pak Tarno, yang lebih paham soal pupuk kandang daripada intrik politik; Ibu Juju, Juru Masak Roti Gosong kerajaan, yang keahlian utamanya adalah menciptakan varian baru dari arang; dan seekor kucing istana bernama Pus Pus, yang tampaknya lebih tertarik pada benang lepas di karpet daripada mencari kebenaran.
+
+Rapat pertama KIPSSA berlangsung dengan tingkat kekacauan yang bisa diprediksi. Pak Tarno mengusulkan agar singgasana diberi pupuk kompos untuk "memperkuat strukturnya". Ibu Juju bertanya apakah lapisan emas itu bisa dimakan jika dikikis halus. Pus Pus tidur di atas tumpukan dokumen investigasi (yang hanya berisi satu lembar kertas bertuliskan "Siapa Pelakunya?" dengan tanda tanya besar). Penasihat Agung Budi mencoba mengarahkan diskusi, tapi usahanya sia-sia seperti mencoba mengajari ikan berenang di darat. Fokus investigasi terus bergeser dari teori sabotase mata-mata asing (yang bahkan tidak tahu Kerajaan Mikro Pasir Putih itu ada) hingga kemungkinan adanya rayap emas pemakan sepuhan.
+
+Sementara itu, Pak Karyo tampak semakin gelisah setiap kali KIPSSA mendekati bengkelnya, memeluk botol Lem Super Cap Badak Ngamuk-nya seolah itu adalah harta karun terakhir di dunia. Detail kecil yang sempat disebutkan Pak Karyo saat pertama kali membuat singgasana – bahwa ia menggunakan "perekat super kuat formula keluarga rahasia" untuk menempelkan lapisan sepuhan – seolah terlupakan di tengah hiruk-pikuk investigasi yang absurd. Detail ini, seperti banyak detail kecil lainnya dalam sejarah, menunggu saat yang tepat untuk menjadi sangat, sangat relevan.
+
+## Kebenaran yang Melekat dan Tidak Bisa Dielakkan
+
+Setelah berminggu-minggu tanpa hasil (kecuali penemuan bahwa Pus Pus alergi debu arsip), Raja Arnold VII menjadi frustrasi. "Cukup!" serunya. "Jika komite tidak bisa melindungi singgasana, maka aku sendiri yang akan melakukannya!"
+
+Dengan tekad bulat, ia memutuskan untuk duduk di singgasananya tanpa henti, siang dan malam, untuk mengawasi setiap jengkal lapisan emas yang tersisa. Ia makan di sana, tidur (dengan posisi yang sangat tidak nyaman) di sana, bahkan mengadakan rapat kabinet di sana. Penasihat Agung Budi hanya bisa pasrah, memesan lebih banyak bantal untuk sang Raja dan lebih banyak kopi untuk dirinya sendiri.
+
+Puncaknya terjadi pada hari ketiga penjagaan nonstop. Saat jam makan siang tiba, Raja Arnold VII, yang perutnya sudah keroncongan meminta jatah nasi rendang kesukaannya, mencoba berdiri. Ia mendorong. Ia menarik. Ia menggeliat. Tapi ia tidak bergerak satu inci pun. Jubah kebesarannya yang terbuat dari beludru sintetik murahan terasa menempel erat pada permukaan singgasana.
+
+Panik melanda istana (lagi). Kali ini, penyebabnya bukan pengelupasan, tapi Raja yang secara harfiah terpaku pada tahtanya. Pak Karyo dipanggil (lagi), dan kali ini, dengan wajah pucat pasi, ia akhirnya mengaku. Ternyata, saat proses penyepuhan ulang beberapa bulan lalu, ia tanpa sengaja menumpahkan sedikit (atau mungkin agak banyak) Lem Super Cap Badak Ngamuk di permukaan kursi. Khawatir dimarahi Raja karena ceroboh, ia hanya mengelapnya sekadarnya dan berharap tidak ada yang menyadarinya. Pengelupasan yang terjadi sebelumnya bukan sabotase, melainkan akibat Raja yang terus-menerus gelisah dan menggeser posisi duduknya di atas kursi yang tidak nyaman itu, sehingga jubahnya yang sudah mulai lengket menarik lapisan sepuhan tipis tersebut.
+
+Ahli lem terbaik di kerajaan (yang secara kebetulan adalah istri Pak Karyo, Ibu Karyo, yang sehari-hari berjualan Gado-gado Super Pedas) dipanggil untuk melakukan operasi penyelamatan. Dengan bersenjatakan sebotol besar cuka dapur, spatula kue, dan serangkaian doa-doa khusus pengusir lem, ia bekerja keras selama dua hari untuk membebaskan sang Raja.
+
+Pada akhirnya, Raja Arnold VII berhasil dilepaskan, meskipun sebagian kecil jubahnya harus rela ditinggalkan sebagai kenang-kenangan permanen di singgasana. Singgasana itu sendiri, kini dengan beberapa bekas lem dan area kayu lapis yang terekspos, tampak lebih jujur dari sebelumnya. Raja, setelah merenung (sambil mengolesi bagian belakangnya dengan salep pereda nyeri), memutuskan bahwa citra mungkin tidak sepenting kemampuan untuk berdiri saat jam makan siang tiba. Singgasana itu tetap digunakan, tetapi dengan tambahan bantalan empuk yang sangat tebal. Dan sejarah Kerajaan Mikro Pasir Putih akan selamanya mencatat periode singkat namun tak terlupakan ketika penguasa mereka dikenal sebagai "Raja yang Melekat pada Tahtanya", sebuah gelar yang, sejujurnya, jauh lebih menarik daripada sekadar "Raja Arnold VII".
+
+---
+**Illustration:** "A comical scene inside a slightly shabby throne room. A king in an overly ornate but slightly tacky robe is visibly stuck to a cheap-looking gold-painted throne. His face shows panic and frustration. Around him, incompetent-looking committee members (a gardener holding a rake, a cook covered in flour, a cat sleeping on documents) look confused. A nervous craftsman clutches a giant glue bottle labeled 'Lem Super Cap Badak Ngamuk'. The overall mood is absurdly chaotic yet mundane."

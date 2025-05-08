@@ -1,0 +1,44 @@
+# Manual Menggerutu Universal
+
+## Tentang Hari Pertama dan Ambisi yang Salah Tempat
+
+Nama saya Barnaby Pringle, biasa dipanggil Barney, dan saya selalu percaya bahwa takdir saya adalah melakukan sesuatu yang, jika tidak spektakuler, setidaknya cukup aneh untuk diceritakan di pesta makan malam tanpa membuat orang tertidur sebelum hidangan penutup disajikan. Itulah mengapa saya, dengan antusiasme seorang anak anjing yang baru menemukan tulang mainan yang bisa berdecit, melamar posisi Asisten Riset Junior di Departemen Linguistik Komparatif Absurditas, Universitas Puddleton. Departemen ini, yang gedungnya terjepit di antara Fakultas Teknik Perpipaan Kuno dan Pusat Studi Kebosanan Terapan, dipimpin oleh sosok semi-mitologis bernama Profesor Quentin Quibble.
+
+Profesor Quibble, menurut brosur universitas yang tampak dicetak menggunakan mesin stensil dari era Perang Dingin, adalah seorang visioner. Seorang jenius yang nyaris gila, atau mungkin sudah sepenuhnya melewati batas kewarasan tapi terlalu sopan untuk mengakuinya. Proyek seumur hidupnya adalah penciptaan "Glibberish," sebuah bahasa buatan yang, menurut klaimnya yang agak berani, dirancang untuk melampaui keterbatasan komunikasi manusia, alien, dan kemungkinan besar, jamur yang bisa berpikir (meskipun keberadaan jamur ini masih dalam perdebatan sengit di departemen sebelah). Glibberish, katanya, adalah kunci menuju pemahaman universal, atau setidaknya cara yang sangat efisien untuk memesan teh tanpa menimbulkan kesalahpahaman tentang kadar susu. Tugas saya? Mendokumentasikan, mengkatalogkan, dan pada dasarnya menjadi kelinci percobaan pertama untuk kurikulum Glibberish yang sedang disusun Profesor. Kedengarannya persis seperti jenis keanehan yang saya cari.
+
+## Struktur Kata yang Goyah dan Fonetik yang Mencurigakan
+
+Minggu-minggu pertama saya dihabiskan dalam kabut kebingungan linguistik. Glibberish bukanlah bahasa yang mudah dipelajari. Tata bahasanya tampak berubah tergantung pada fase bulan, tekanan udara, dan apakah Profesor Quibble sudah minum teh paginya atau belum. Misalnya, kata untuk "kursi" bisa jadi "Floob," "Glarp," atau "Wibble-pip," tergantung pada apakah Anda berniat duduk di atasnya, mengaguminya dari jauh, atau menggunakannya untuk menahan pintu yang reyot.
+
+"Anda harus *merasakan* niat di balik kata itu, Barney," Profesor Quibble akan menjelaskan dengan sabar, matanya berbinar di balik kacamata setebal dasar botol soda. "Glibberish itu intuitif! Seperti... seperti mencoba menjelaskan warna biru kepada seseorang yang hanya pernah melihat hitam dan putih menggunakan tarian interpretatif." Penjelasan itu sama sekali tidak membantu, tapi saya mengangguk dengan sungguh-sungguh, takut dianggap tidak cukup intuitif untuk memahami bahasa masa depan.
+
+Ada juga masalah fonetik. Beberapa suara dalam Glibberish terdengar seperti kombinasi antara dengkuran kucing, suara modem dial-up yang sedang sekarat, dan seseorang yang mencoba menelan sendok garpu utuh. Dr. Reginald Snodgrass dari Departemen Filologi Sinis, yang kantornya bersebelahan dengan kami dan tampaknya memiliki alergi kronis terhadap optimisme, sering berkomentar keras dari balik dinding tipis, "Kedengarannya seperti ada paus terdampar yang mencoba belajar yodel di kantor sebelah!" Profesor Quibble hanya akan mengabaikannya dengan lambaian tangan meremehkan, menggumamkan sesuatu dalam Glibberish yang mungkin berarti "Dasar filistin" atau "Saya lupa di mana saya meletakkan teko saya."
+
+Satu-satunya sumber kewarasan (relatif) adalah Agnes Periwinkle, pustakawan arsip universitas yang tampak setua bangunan itu sendiri. Dia bergerak tanpa suara di antara rak-rak berdebu, dan kadang-kadang, ketika saya terlihat sangat putus asa, dia akan menyelipkan buku atau catatan ke tangan saya. Suatu hari, dia memberiku sebuah jurnal botani tua yang compang-camping, penuh dengan sketsa tanaman merambat aneh dan catatan tentang ekspedisi yang gagal ke "Area Konservasi Puddletonian Belakang." "Mungkin relevan," bisiknya, sebelum menghilang kembali ke dalam bayang-bayang seperti ninja kutu buku. Saya mengabaikannya saat itu, berpikir itu hanya salah satu keeksentrikan Puddleton lainnya. Betapa naifnya saya.
+
+## Kecurigaan, Taman Belakang, dan Epifani Biskuit
+
+Seiring waktu, keanehan Profesor Quibble semakin menjadi-jadi. Saya pernah memergokinya sedang bercakap-cakap serius dalam Glibberish dengan tanaman ficus di sudut kantornya. Di lain waktu, dia bersikeras bahwa sistem kata ganti Glibberish harus menyertakan bentuk khusus untuk "objek tak bergerak yang diam-diam menghakimi pilihan hidup Anda," yang tampaknya terinspirasi oleh tatapan kosong dari mesin fotokopi departemen.
+
+Kecurigaan saya memuncak pada suatu Selasa malam yang lembap. Saya sedang bekerja lembur, mencoba memahami mengapa kata Glibberish untuk "selai" identik dengan kata untuk "invasi antarplanet skala kecil," ketika saya mendengar suara-suara aneh dari luar jendela. Itu adalah Profesor Quibble, berdiri di tepi Area Konservasi Puddletonian Belakang – sepetak lahan liar yang diabaikan di belakang perpustakaan – berbicara Glibberish dengan fasih. Tapi dia tidak sendirian.
+
+Saya menyelinap keluar, bersembunyi di balik semak rhododendron yang terlalu besar (yang mungkin juga diam-diam menghakimi pilihan hidup saya). Di sana, di bawah cahaya bulan yang redup, Profesor Quibble sedang melakukan percakapan yang hidup dengan sekelompok... orang? Makhluk? Mereka kecil, berbulu halus seperti lumut, dan mengenakan topi yang terbuat dari tutup botol bekas. Dan mereka menjawab Profesor Quibble dalam Glibberish yang sempurna. Lebih sempurna, bahkan, daripada Profesor sendiri.
+
+Salah satu makhluk kecil itu menunjuk ke arah Profesor dan berkata sesuatu yang terdengar seperti, "Glarg-snout wibble pop?" yang diterjemahkan Profesor dengan gugup kepada dirinya sendiri (dia punya kebiasaan menerjemahkan dengan keras saat panik), "Dia bertanya apakah aku membawa biskuit jahe yang kujanjikan."
+
+Saat itulah semuanya menjadi jelas, seperti teka-teki silang yang tiba-tiba terpecahkan setelah Anda menumpahkan teh di atasnya. Jurnal botani Agnes. Kegagalan Profesor menjelaskan aturan tata bahasa yang konsisten. Suara-suara aneh. Glibberish bukanlah bahasa *buatan*. Itu adalah bahasa *alami*. Bahasa Suku Puddletonian Tersembunyi, penduduk asli taman belakang universitas yang selama ini dianggap mitos atau, paling banter, sejenis tupai yang sangat berisik. Profesor Quibble tidak *menciptakan* Glibberish; dia hanya *menemukannya* dan, dengan kelicikan akademis yang mengagumkan, mengklaimnya sebagai miliknya untuk mendapatkan dana penelitian, prestise, dan mungkin pasokan teh tanpa batas dari ruang dosen.
+
+## Akhir Kata Tentang Biskuit dan Kesalahpahaman Antarspesies
+
+Konfrontasi yang terjadi setelahnya kurang dramatis dan lebih canggung. Profesor Quibble, ketika dihadapkan dengan penemuan saya (dan ancaman halus saya untuk memberi tahu Dr. Snodgrass), mencoba membela diri dengan argumen yang berbelit-belit tentang "penyebaran budaya" dan "simbiosis linguistik."
+
+"Saya hanya membantu mereka, Barney!" serunya, sambil tanpa sadar memberikan sekantong biskuit jahe kepada pemimpin suku kecil itu (yang menerimanya dengan anggukan puas). "Bahasa mereka hampir punah! Saya... saya mempopulerkannya! Memberinya panggung dunia!"
+
+Anehnya, Suku Puddletonian tampak tidak terlalu peduli dengan pencurian kekayaan intelektual ini. Pemimpin mereka, setelah menghabiskan biskuitnya, mengeluarkan serangkaian bunyi klik dan siulan yang saya duga berarti, "Selama pasokan biskuit lancar dan tidak ada yang menginjak petak jamur bercahaya kami, kami tidak masalah."
+
+Jadi, begitulah akhir dari ambisi saya untuk mendokumentasikan bahasa universal. Ternyata, bahasa itu sudah ada, diucapkan oleh makhluk setinggi lutut di belakang perpustakaan yang sangat menyukai penganan manis. Profesor Quibble, meskipun reputasinya sedikit ternoda (terutama setelah Dr. Snodgrass berhasil menyebarkan gosip), diizinkan melanjutkan "kolaborasinya" dengan suku tersebut, sekarang di bawah pengawasan Komite Etika Antarspesies dan Biskuit Universitas.
+
+Saya? Saya dipindahkan ke proyek baru: mencoba menguraikan pola dengkuran merpati pos universitas. Setidaknya kali ini, tidak ada yang mengharapkan saya untuk *merasakan* niat di balik setiap "grrrrooo." Dan biskuitnya, syukurlah, jauh lebih sederhana.
+
+---
+**Illustration:** "A slightly disheveled university professor (Quentin Quibble) nervously offering a ginger biscuit to a small, moss-covered creature wearing a bottle cap hat, standing in a patch of overgrown garden behind a stern-looking university library at dusk. The professor is sweating, while the creature looks expectantly at the biscuit. In the background, another student (Barney Pringle) peers suspiciously from behind an oversized rhododendron bush. The style should be whimsical, slightly absurd, reminiscent of British comic illustrations."

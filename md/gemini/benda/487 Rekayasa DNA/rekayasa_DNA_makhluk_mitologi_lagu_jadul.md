@@ -1,0 +1,44 @@
+# Melodi Molekuler Mencari Makna
+
+## Laboratorium yang Lebih Praktis Daripada Namanya
+
+Di balik fasad sebuah toko reparasi jam tangan yang secara konsisten gagal memperbaiki jam tangan apa pun—bahkan jam pasir sekalipun—terletak markas besar Pusat Riset Aplikasi Kriptozoologi Terpadu, atau yang lebih dikenal dengan akronim yang menipu, PRAKTIS. Nama ini dipilih bukan karena kepraktisannya, yang nihil, melainkan karena terdengar meyakinkan di formulir aplikasi pendanaan. PRAKTIS didedikasikan untuk satu tujuan mulia yang secara spektakuler meleset dari definisi "praktis": merekayasa ulang DNA makhluk-makhluk mitologi yang keberadaannya bahkan diragukan oleh para pendiri PRAKTIS sendiri.
+
+Kepala proyek, Dr. Bramantyo Wiguno, adalah seorang pria yang kecemerlangannya hanya bisa disaingi oleh ketidakmampuannya menemukan kacamata yang sedang bertengger di dahinya. Ia percaya, dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menemukan teori konspirasi tentang kadal luar angkasa, bahwa kunci untuk menstabilkan heliks DNA mitologis yang temperamental terletak pada frekuensi sonik spesifik dari lagu-lagu lawas era kakek-neneknya. Teorinya melibatkan resonansi harmonik, medan bio-akustik, dan sesuatu tentang bagaimana nada G minor dapat mempengaruhi sintesis protein pada makhluk bersayap—sebuah teori yang ia sendiri sering lupakan detailnya setelah tegukan ketiga kopi instan paginya yang selalu suam-suam kuku.
+
+Asistennya, Arini, adalah jangkar kewarasan di lautan absurditas Dr. Bramantyo. Tugas utamanya bukan sekadar mencatat data atau membersihkan tabung reaksi, melainkan mencegah Dr. Bramantyo secara tidak sengaja menciptakan Naga Komodo yang bisa menyanyikan lagu keroncong atau memastikan subjek eksperimen terbaru mereka tidak memakan kabel server lagi. Ia menjalani hari-harinya dengan kombinasi unik antara kepasrahan eksistensial dan tatapan mata datar yang bisa membekukan nitrogen cair.
+
+Subjek eksperimen terbaru itu, yang diberi kode "Subjek 7G" namun lebih sering dipanggil "Gatot" oleh Arini (karena ia terlihat lebih mirip adonan gagal daripada ksatria perkasa), adalah hasil ambisius Dr. Bramantyo untuk merekonstruksi Garuda. Sayangnya, akibat insiden yang melibatkan dana riset yang dialihkan secara diam-diam untuk membeli piringan hitam langka dan kontaminasi tak sengaja dari koleksi CD disko Barry Manilow milik Dr. Bramantyo yang tertinggal di inkubator, Gatot lebih menyerupai seekor ayam kalkun berukuran besar dengan bulu yang berkilauan samar-samar saat terkena cahaya lampu neon kantor, serta memiliki ketertarikan yang mengganggu pada irama empat perempat. Komunikasinya terbatas pada kibasan sayap yang kikuk dan tarian interpretatif yang membingungkan.
+
+## Krisis Frekuensi dan Jarum Gramofon
+
+Semua berjalan seperti biasa—artinya, kacau balau terkendali—hingga datang surat pemberitahuan: Komite Tinjauan Pendanaan akan datang berkunjung. Komite ini adalah entitas birokrasi legendaris yang ditakuti bukan karena taring atau cakarnya, melainkan karena kemampuannya mengubah proposal riset paling inovatif sekalipun menjadi tumpukan formulir rangkap tiga yang membosankan. Mereka butuh "hasil nyata".
+
+Dr. Bramantyo, dalam kepanikan kreatifnya, menyatakan bahwa momennya telah tiba. Ia yakin bahwa memainkan lagu "Bengawan Solo" karya Gesang, *harus* dari piringan hitam asli keluaran tahun 1958, pada kecepatan tepat 78 RPM, akan mengaktifkan "matriks kemegahan" dalam DNA Gatot. Ini, menurutnya, akan mengubah Gatot dari unggas disko-bingung menjadi simbol keagungan nasional yang layak dipajang di brosur pariwisata.
+
+Masalahnya? Pemutar piringan hitam antik satu-satunya di laboratorium—yang dibeli menggunakan dana untuk mikroskop elektron—tiba-tiba memutuskan untuk pensiun dini. Jarumnya patah. Dr. Bramantyo hampir pingsan. "Tidak, tidak! Frekuensi digital tidak sama!" serunya ketika Arini menyarankan memutar MP3. "Vibrasi analognya, Arini! Jiwa lagunya ada di alur vinil itu!"
+
+Maka dimulailah sebuah ekspedisi urban yang absurd. Dr. Bramantyo dan Arini menyisir toko-toko barang antik yang lebih mirip museum debu, pasar loak yang menjual segala sesuatu mulai dari gigi palsu bekas hingga kenangan masa lalu yang meragukan, dan forum online tempat para audiophile ekstremis berdebat sengit tentang keunggulan kabel speaker berlapis emas murni. Mencari jarum gramofon spesifik tipe "Sonata-7B" dan piringan hitam "Bengawan Solo" edisi pertama ternyata lebih sulit daripada mencoba menjelaskan konsep fisika kuantum pada seekor marmut.
+
+Sementara itu, di laboratorium, Gatot mulai menunjukkan gejala putus zat Barry Manilow. Ia mencoba membangun sarang dari kabel jaringan, mematuki tombol-tombol di panel kontrol dengan irama yang samar-samar mirip "Stayin' Alive," dan sesekali mencoba melakukan gerakan *moonwalk* yang berakhir dengan ia tersandung kakinya sendiri. Pak Bejo, penjaga keamanan yang dedikasinya pada teka-teki silang hanya bisa disaingi oleh kecintaannya pada mi instan rasa kari ayam, mengamati semua ini sambil bersenandung lirih lagu "Copacabana," sama sekali tidak menyadari potensi krisis unggas mitologis di hadapannya. "Burung aneh," gumamnya, lalu kembali mengisi kolom "Menurun: Sungai terpanjang di Jawa."
+
+## Simfoni Tak Terduga dan Mi Instan Penyelamat
+
+Tepat lima menit sebelum Tuan Hartono dari Komite Tinjauan Pendanaan tiba—seorang pria dengan wajah sekeras batu granit dan aura seseorang yang menganggap spreadsheet sebagai puncak pencapaian peradaban manusia—Arini berhasil mendapatkan jarum replika Sonata-7B dari seorang kolektor eksentrik yang hanya mau barter dengan satu set lengkap perangko seri kupu-kupu langka (yang secara kebetulan dimiliki Dr. Bramantyo, terselip di antara catatan riset tentang DNA Minotaur).
+
+Dengan tangan gemetar, Dr. Bramantyo memasang jarum dan meletakkan piringan hitam "Bengawan Solo" yang didapat dari pasar loak (setelah negosiasi alot yang melibatkan penjelasan singkat tentang teori dawai). Tuan Hartono masuk, tatapannya menyapu ruangan, berhenti sejenak pada Gatot yang sedang mencoba mematuki bayangannya sendiri, lalu kembali ke clipboard-nya. Aura ketidaksetujuan begitu pekat hingga hampir bisa dibotolkan dan dijual sebagai parfum "Eau de Bureaucracy."
+
+Arini berusaha mengalihkan perhatian dengan penjelasan antusias tentang potensi bio-luminesensi bulu Gatot. Gagal total. Pak Bejo, dalam momen inspirasi yang tak terduga, menawarkan semangkuk mi instan panas pada Tuan Hartono. "Biar semangat, Pak," katanya tulus.
+
+Akhirnya, musik mengalun. Nada-nada syahdu "Bengawan Solo" memenuhi ruangan. Dr. Bramantyo menahan napas, menunggu transformasi agung. Gatot membeku. Lalu, alih-alih mengembangkan sayap emas atau memancarkan aura mistis, ia perlahan mengangkat satu kaki, lalu kaki lainnya, dan mulai melakukan... waltz. Gerakannya agak kaku, tentu saja, lebih mirip robot yang belajar menari daripada angsa anggun, tetapi tidak diragukan lagi, itu adalah waltz.
+
+Keheningan canggung menyelimuti ruangan. Dr. Bramantyo tampak hancur. Arini memijat pelipisnya. Lalu, sesuatu yang aneh terjadi. Tuan Hartono, pria batu granit itu, tersenyum. Senyum tipis, tapi nyata. "Waltz," bisiknya. Ia menatap Gatot dengan ekspresi yang melembut. "Mendiang istri saya... kami dulu suka berdansa waltz diiringi lagu ini." Ia lalu mengambil clipboard-nya, mencoret beberapa bagian, menulis sesuatu yang baru, dan berkata, "Pendanaan disetujui. Tapi fokusnya kita ubah. Ada potensi besar di bidang 'Pertunjukan Tari Terapeutik Kriptozoologi'. Kirim proposal lengkapnya minggu depan."
+
+## Arah Baru yang Berirama
+
+Dr. Bramantyo masih bingung, tetapi kata "pendanaan disetujui" cukup untuk membuatnya mengangguk setuju. Arini hanya bisa menghela napas, sudah terlalu lelah untuk terkejut. Pak Bejo dengan bangga merasa mi instannya telah menyelamatkan hari.
+
+Dan Gatot? Ia berhenti waltz, menelengkan kepalanya, lalu mulai menghentak-hentakkan kakinya pelan, seolah meminta lagu berikutnya. Samar-samar terdengar seperti intro lagu ABBA. Rupanya, makhluk mitologi hasil rekayasa genetika pun punya selera musik yang eklektik. PRAKTIS mungkin tidak akan pernah menghasilkan Garuda yang megah, tapi setidaknya mereka punya penari waltz berbulu paling unik di dunia. Dan anggaran baru untuk koleksi piringan hitam Dr. Bramantyo. Semua berakhir baik-baik saja, dalam artian yang sangat, sangat aneh.
+
+---
+**Illustration:** "A large, slightly goofy-looking bird resembling a cross between a turkey and a peacock with faint iridescent feathers, awkwardly performing a waltz in a cluttered, slightly retro-futuristic laboratory. A stern-looking bureaucrat in a suit smiles faintly while holding a cup of instant noodles, watching the bird. A bewildered scientist in a lab coat looks on in confusion, while a deadpan lab assistant sighs beside him. In the background, a security guard happily eats noodles and works on a crossword puzzle. The overall style is whimsical and comedic."

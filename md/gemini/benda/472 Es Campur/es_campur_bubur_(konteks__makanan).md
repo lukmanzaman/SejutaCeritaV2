@@ -1,0 +1,40 @@
+# Perang Dingin Tekstur
+
+## Insiden Sendok Pembawa Petaka Tekstural
+
+Bagi Budi Purnomo, seorang pria yang hidupnya diatur oleh spreadsheet dan rutinitas makan siang yang sakral, kehilangan sendok bukanlah perkara sepele. Terutama bukan *sendok itu*. Sendok stainless steel dengan lekukan presisi 37,8 derajat di cekungannya, yang menurut perhitungan Budi (dilakukan selama tiga jam lembur yang membosankan), adalah alat optimal untuk mencapai rasio es serut : sirup cocopandan : cincau : alpukat : nangka yang sempurna dalam semangkuk es campur. Kehilangan sendok itu setara dengan kehilangan kompas moral di lautan ketidakpastian kuliner. Hari itu, keseimbangan alam semesta Budi—atau setidaknya keseimbangan jam makan siangnya—terancam runtuh. Dan ini semua terjadi tepat sebelum jadwal mingguan konsumsi es campurnya. Sebuah bencana berskala personal yang monumental.
+
+"Ini pasti ulah mereka," gumam Budi, matanya menyipit penuh curiga ke arah jendela kantornya yang menghadap ke gang sempit tempat dua titan kuliner lokal beradu strategi. Di satu sisi, Pak Karso dengan gerobak "Simfoni Kres", sebuah kuil berjalan bagi para pemuja sensasi kriuk, kres, dan krotak dari es campur super dinginnya. Di sisi lain, Bu Lilis, sang ratu kelembutan, dengan kedai "Harmoni Lembek", surga bagi mereka yang mencari pelukan hangat semangkuk bubur sumsum atau bubur ketan hitam yang lumer di lidah. Budi yakin, sendoknya telah menjadi korban terbaru dalam Perang Dingin Tekstur yang telah membekukan (dan melembekkan) suasana kota selama berbulan-bulan.
+
+## Teori Konspirasi dan Lorong Aroma Misterius
+
+Pencarian sendoknya membawa Budi menyusuri jalan-jalan belakang kota yang jarang dilalui, tempat aroma gula merah cair bercampur dengan bau samar santan yang terlalu matang. Dia mendengar bisik-bisik. Ada yang bilang Pak Karso menyewa detektif swasta khusus tekstur untuk menyabotase pasokan tepung beras Bu Lilis, membuatnya terlalu kasar. Ada pula desas-desus Bu Lilis menggunakan gelombang ultrasonik frekuensi rendah untuk mencairkan es serut Pak Karso sebelum sempat disajikan. Semua terdengar gila, tapi di dunia di mana sendok makan siang bisa menjadi pion dalam konflik geopolitik gerobak dorong, apa pun mungkin terjadi.
+
+Budi bahkan menemukan selembar pamflet kumal tertempel di tiang listrik, di antara iklan sedot WC dan lowongan kerja mencurigakan. Judulnya: *AWAS! Invasi Senyap Kaum Lembek!* Isinya menguraikan teori pseudo-ilmiah yang mengkhawatirkan: bahwa bubur, dalam segala bentuknya, adalah agen rahasia dari entitas cair primordial yang bertujuan mengembalikan seluruh materi padat di alam semesta ke kondisi awalnya yang lembek dan tak berbentuk. Es campur, dengan kristal esnya yang tajam dan isiannya yang bertekstur, adalah benteng pertahanan terakhir umat manusia melawan ancaman homogenitas lembek ini. "Mereka mengincar sendokmu sebagai langkah pertama!" begitu bunyi salah satu kalimat yang digarisbawahi. Budi, yang biasanya sangat rasional (kecuali dalam hal penjadwalan makan), mulai merasa sedikit paranoid. Mungkin sendoknya bukan sekadar sendok. Mungkin itu adalah artefak perlawanan.
+
+## Birokrasi Tekstur dan Fobia Tak Terduga
+
+Dalam keputusasaannya, Budi memutuskan untuk melaporkan kehilangan sendoknya ke otoritas terkait. Bukan polisi, tentu saja. Mereka hanya akan menertawakannya. Tapi ke Departemen Klasifikasi Sensasi Oral (DKSO), sebuah lembaga pemerintah baru yang dibentuk dengan tujuan mulia (dan sangat tidak jelas) untuk "meningkatkan pengalaman makan warga melalui standarisasi tekstural". Kantor DKSO terletak di sebuah gedung tua yang pengap, diapit oleh toko reparasi jam dan agen perjalanan umroh.
+
+Kepala DKSO, Bapak Haryono, adalah seorang pria paruh baya dengan kumis tebal dan tatapan mata yang tampak terus-menerus terkejut oleh dunia di sekitarnya. Setelah mendengarkan keluhan Budi dengan penuh perhatian (atau mungkin kebingungan), Bapak Haryono menjelaskan dengan suara bergetar bahwa DKSO sedang menyusun Regulasi Tekstur Nasional (RTN). "Kita tidak bisa membiarkan anarki tekstural ini berlanjut, Pak Budi," katanya, sambil tanpa sadar merapikan tumpukan formulir berjudul "Analisis Tingkat Kekenyalan Jeli". "Bayangkan kekacauan jika seseorang secara tidak sengaja mencampurkan kerupuk ke dalam puding sutra! Atau, Tuhan melarang, menaburkan kacang atom di atas bubur bayi!" Jelas terlihat, Bapak Haryono memiliki ketakutan mendalam terhadap tekstur yang tidak harmonis. Sendok Budi, sebagai alat pengaduk potensial, dianggap sebagai "elemen disruptif tekstural". Laporan Budi dicatat dalam formulir rangkap tujuh berwarna pastel.
+
+## Konfrontasi Klimaks di Festival Makanan Tahunan
+
+Puncak pencarian Budi terjadi di Festival Makanan Tahunan Kota, sebuah acara meriah di mana aroma sate ayam bersaing dengan bau durian dan musik dangdut koplo menggelegar dari pengeras suara yang terlalu besar. Di sana, di bawah terik matahari dan spanduk sponsor minuman bersoda, gerobak Pak Karso dan kedai Bu Lilis berdiri berhadap-hadapan seperti dua gladiator kuliner. Budi memutuskan inilah saatnya konfrontasi.
+
+"Siapa di antara kalian yang mengambil sendok saya?" teriak Budi, suaranya nyaris tenggelam oleh lagu "Kereta Malam".
+
+Pak Karso, sambil dengan cekatan menyerut sebongkah es seukuran kepala bayi, mendengus. "Sendok? Aku tidak butuh sendokmu, Nak. Karyaku adalah simfoni kontras! Ledakan dingin yang diikuti kerenyahan tak terduga! Itu seni! Bukan sekadar mengaduk-aduk seperti..." dia melirik ke arah Bu Lilis, "...sup hangat."
+
+Bu Lilis, dengan ketenangan seorang biksu Zen yang sedang menanak nasi, membalas lembut, "Kelembutan adalah kekuatan sejati, Pak Karso. Ia menyelimuti, menenangkan, menyatukan. Tidak seperti serpihan es kasarmu yang melukai lidah." Perdebatan sengit tentang filsafat tekstur pun terjadi, melibatkan metafora aneh tentang gunung es, lautan santan, dan makna hidup yang ditemukan dalam kekenyalan cendol. Pengunjung festival mulai berkumpul, mengira itu bagian dari pertunjukan.
+
+## Resolusi yang Agak Lembek dan Sedikit Kres
+
+Tiba-tiba, di tengah perdebatan sengit itu, Budi merasakan sesuatu yang keras di saku jaket olahraganya yang sudah setahun tidak dicuci. Dia merogohnya. Dan di sanalah ia. Sendok keramatnya. Terselip di antara kuitansi lama dan sebungkus permen mint yang sudah membatu.
+
+Wajah Budi memerah. Pak Karso dan Bu Lilis berhenti berdebat dan saling pandang, lalu tertawa terbahak-bahak. Ternyata, "Perang Dingin Tekstur" hanyalah sandiwara kolaboratif mereka. Sebuah strategi pemasaran gerilya yang brilian untuk menarik perhatian media lokal dan, yang lebih penting, untuk memprotes Regulasi Tekstur Nasional Bapak Haryono yang mereka anggap konyol. Pamflet konspirasi bubur itu? Dicetak oleh keponakan Bu Lilis yang kuliah DKV dan sedang bosan. DKSO sendiri dibubarkan seminggu kemudian setelah Bapak Haryono mengalami serangan panik saat dihadapkan pada semangkuk es campur Hong Kong yang berisi jeli aneka bentuk dan tekstur.
+
+Merasa luar biasa bodoh namun anehnya tercerahkan, Budi melakukan sesuatu yang tak terpikirkan sebelumnya. Dia membeli semangkuk es campur dari Pak Karso dan semangkuk kecil bubur sumsum dari Bu Lilis. Dengan sendok kesayangannya, dia mengambil sedikit bubur dan mencampurkannya ke dalam es campur. Dia mencicipinya. Tidak ada ledakan. Tidak ada invasi lembek. Hanya rasa manis, dingin, lembut, dan kres yang anehnya... harmonis. Mungkin, pikir Budi, keseimbangan sejati tidak terletak pada pemisahan tekstur yang kaku, tetapi pada keberanian untuk mencampurkannya. Atau mungkin dia hanya lapar. Sulit untuk membedakannya.
+
+---
+**Illustration:** "A man in an office shirt (Budi) looking utterly bewildered as he holds his 'sacred' slightly bent spoon, found in his dusty sports jacket pocket, while in the background two food vendors (Pak Karso with a ridiculously decorated ice cart labelled 'Simfoni Kres' and Bu Lilis with a serene stall labelled 'Harmoni Lembek') are laughing heartily at him amidst the chaos of a local food festival."

@@ -1,0 +1,50 @@
+# Perang Saus Kacang Permanen
+
+## Kota yang Terlalu Bersih untuk Kewarasan
+
+Gemerlap Raya bukanlah kota biasa. Ia adalah monumen berkilauan bagi efisiensi, kuil suci bagi higienitas, dan mimpi buruk bagi siapa saja yang punya keterikatan sentimental pada barang bekas. Di sini, konsep "menyimpan" dianggap sebagai kelainan mental ringan, dan "barang sekali pakai" bukan sekadar pilihan gaya hidup, melainkan doktrin fundamental yang menopang seluruh struktur sosial. Jalanannya dipelitur oleh armada robot pembersih yang berdengung tanpa henti, udaranya disaring hingga steril seperti ruang operasi, dan warganya didorong (jika tidak diwajibkan secara halus) untuk menggunakan sarung tangan disinfektan sekali pakai bahkan saat bersalaman dengan bayangan mereka sendiri.
+
+Di tengah utopia steril inilah Budi Prakoso menjalani hidupnya. Profesinya, menurut kartu nama holografik yang akan hancur sendiri setelah lima detik dibaca, adalah "Penstabil Lingkungan Kuliner Tingkat II". Terjemahan bebasnya: tukang angkut sampah khusus area makan yang dibayar sedikit di atas rata-rata untuk memastikan tidak ada remah roti atau tetes saus yang berani mengotori kesempurnaan Gemerlap Raya lebih dari 3,7 detik. Rutinitas Budi monoton: kumpulkan "residu konsumsi temporer" (baca: piring kertas, sendok plastik, gelas kumur sekali pakai), masukkan ke dalam "Unit Disintegrasi Materi Organik Portabel" (baca: tempat sampah canggih), ulangi. Sampai suatu Selasa pagi yang anomali.
+
+Semua dimulai dari gado-gado. Spesifiknya, gado-gado legendaris Bu Tumini, satu-satunya penjaja makanan jalanan yang entah bagaimana berhasil mempertahankan izin usahanya di tengah gempuran regulasi sanitasi kota. Gado-gado Bu Tumini terkenal enak, sayurannya segar (meskipun dibungkus plastik vakum individual per helai daun selada), lontongnya kenyal (dicetak mesin presisi), dan saus kacangnya… ah, saus kacangnya adalah mahakarya. Namun, belakangan, sesuatu yang aneh terjadi pada para pelanggannya. Bukan keracunan makanan biasa. Bukan pula kepuasan kuliner yang meluap-luap. Ini sesuatu yang jauh lebih… aneh.
+
+Laporan pertama datang dari Pak RT Kompleks Cemara Indah VII, seorang pria paruh baya yang biasanya hanya mengeluh soal jadwal pengangkutan sampah robotik. Kali ini, keluhannya berbeda. "Warga saya menolak membuang bungkus lontongnya, Bud!" serunya panik melalui komunikator pergelangan tangan Budi. "Mereka bilang bungkusnya 'memahami' mereka! Ada yang menamainya 'Lonty'! Ini sudah tidak waras!"
+
+## Investigasi Aroma Kacang dan Plastik
+
+Keanehan tidak berhenti di situ. Segera, laporan serupa membanjiri Departemen Eliminasi Sisa Kehidupan (nama departemen yang dipilih karena terdengar lebih penting daripada "Dinas Kebersihan"). Orang-orang yang menyantap gado-gado Bu Tumini dalam beberapa hari terakhir mulai menunjukkan gejala "Keterikatan Emosional Permanen" pada barang-barang sekali pakai yang mereka gunakan saat makan. Sendok plastik dianggap sahabat pena, piring kertas dipuja bak relik suci, gelas bekas es teh manis diberi nama kehormatan keluarga. Gemerlap Raya, kota yang membanggakan ketidakmelekatan materialnya, kini menghadapi ancaman tumpukan sampah pribadi yang dijaga dengan fanatisme mengkhawatirkan.
+
+Bapak Suprapto, Kepala Departemen Eliminasi Sisa Kehidupan – seorang pria yang ekspresi wajahnya sepermanen taplak meja plastik sekali pakai – memanggil Budi ke kantornya yang steril. "Prakoso," katanya datar, menunjuk layar data yang menampilkan grafik peningkatan volume sampah non-terkelola. "Ada… anomali. Sumbernya terlacak ke unit kuliner nomaden 7B-Tumini. Tugasmu: identifikasi penyebab, netralisir sumber, kembalikan parameter kebersihan ke tingkat optimal. Lakukan dengan efisien."
+
+Maka dimulailah investigasi Budi. Wawancara pertamanya adalah dengan Ibu Ratih, seorang akuntan publik yang kini menggendong sendok plastiknya di dalam gendongan bayi. "Ini Sendy," bisik Ibu Ratih penuh kasih, mengelus gagang sendok itu. "Dia pendengar yang baik. Tidak seperti suami saya yang hanya peduli fluktuasi saham." Budi mencoba bertanya kapan gejala ini mulai muncul. "Sejak kami berbagi gado-gado terakhir," jawab Ibu Ratih, matanya berkaca-kaca menatap Sendy. "Dia begitu rapuh, begitu… sekali pakai. Aku harus melindunginya."
+
+Korban berikutnya, Bapak Joko, seorang programmer, lebih ekstrem. Dia membangun altar kecil di sudut apartemennya yang minimalis, lengkap dengan dupa elektrik dan bunga plastik, untuk memuja piring kertas bekas gado-gadonya. "Namanya Plato Sang Pencerah," jelas Pak Joko khidmat. "Dia menunjukkan padaku kekosongan eksistensi material… eh, maksudku, betapa enaknya saus kacang Bu Tumini."
+
+Kecurigaan Budi mulai mengarah pada Bu Tumini. Apakah wanita tua itu sengaja menambahkan zat adiktif aneh ke dalam saus kacangnya? Motifnya apa? Balas dendam pada masyarakat yang terlalu steril? Atau jangan-jangan ini konspirasi yang lebih besar? Teori liar bermunculan. Di dekat gerobak Bu Tumini yang (kebetulan?) sedang tutup karena pemiliknya "retret botani", Budi menemukan brosur Perusahaan Plastik Abadi Jaya (PAJ), produsen utama barang sekali pakai di kota itu. Mungkinkah PAJ bekerja sama dengan Bu Tumini untuk menciptakan loyalitas pelanggan level baru? Sebuah umpan palsu yang cukup meyakinkan di kota yang terobsesi profit.
+
+Dengan izin khusus dari Bapak Suprapto (yang didapat setelah mengisi formulir K-77b rangkap tiga), Budi memasuki area gerobak Bu Tumini. Di antara tumpukan resep tradisional yang ditulis tangan di atas daun lontar digital, dia menemukan catatan aneh tentang "formula keabadian kacang" dan sebuah buku usang berjudul *Ensiklopedia Kacang-kacangan Intergalaksi dan Aplikasinya dalam Kehidupan Sehari-hari*. Semakin aneh. Budi juga menyadari satu detail kecil: hampir semua korban awal yang gejalanya paling parah menggunakan sendok plastik merek "Kilap Abadi" tipe X-7, produk unggulan PAJ. Sebuah petunjuk yang nyaris tak terlihat.
+
+## Misteri Terpecahkan di Laboratorium dan Kebun Kacang
+
+Budi membawa sampel saus kacang Bu Tumini dan sebuah sendok Kilap Abadi X-7 ke Laboratorium Analisis Kontaminan Tak Terduga (LAKTA), sebuah fasilitas bawah tanah yang dijaga oleh ahli kimia pemurung berjubah putih. Hasilnya datang lebih cepat dari perkiraan (efisiensi adalah segalanya).
+
+"Menarik," gumam Dr. Arifin, kepala lab, sambil menatap layar spektrum massa. "Saus kacang ini mengandung senyawa yang belum pernah teridentifikasi sebelumnya. Kami menamakannya *Aeternium Affinitas*. Tampaknya senyawa ini, ketika berkontak dengan polimer spesifik – seperti yang digunakan pada sendok Kilap Abadi X-7 Anda – melepaskan partikel psikoaktif sub-sonik yang beresonansi dengan lobus temporal bagian korteks keterikatan objek. Sederhananya, itu membuat Anda jatuh cinta pada sendok Anda."
+
+Penjelasan itu begitu absurd namun ilmiah, sangat khas Gemerlap Raya. Tapi itu mengubah segalanya. Bukan konspirasi PAJ. Bukan niat jahat Bu Tumini. Ini adalah… kecelakaan botani?
+
+Budi segera menemui Bu Tumini yang baru saja kembali dari "retret botani"-nya, tampak segar bugar dan sedikit berbau kompos. Ketika dihadapkan dengan temuan lab, wanita tua itu tampak bingung, lalu sedih. "Oh, tidak! Pasti karena kacang hibrida saya!" ratapnya. "Saya hanya mencoba membuat varietas kacang yang tahan hama wereng nano dan bisa disimpan lebih lama! Saya silangkan kacang lokal dengan spora jamur dari remah meteorit yang saya temukan waktu camping di Kawah Putih dimensi sebelah… Saya pikir berhasil karena kacangnya jadi awet sekali! Catatan 'formula keabadian' itu ya untuk kacangnya, Nak, bukan untuk bikin orang hidup selamanya nempel sama sendok!"
+
+Semua menjadi jelas dalam sekejap. Obsesi Bu Tumini pada keawetan, ironisnya, malah menciptakan keterikatan emosional paling intens pada simbol kefanaan terbesar di Gemerlap Raya: barang sekali pakai. Sendok Kilap Abadi X-7 hanyalah katalis yang sempurna secara kebetulan.
+
+## Operasi Senyap Pengembalian Kewarasan
+
+Laporan Budi disambut dengan keheningan efisien oleh Bapak Suprapto. Setelah rapat darurat Komite Penanggulangan Anomali Perilaku Konsumen (KPAPK), keputusan pun diambil: Gado-gado Bu Tumini dilarang edar tanpa batas waktu. Varietas kacang *Aeternium Affinitas* diklasifikasikan sebagai Tanaman Berpotensi Mengganggu Ketertiban Umum Tingkat 3 dan dikarantina di fasilitas penelitian botani keamanan maksimum.
+
+Tugas terakhir Budi dan timnya: "Operasi Senyap Pemulihan Aset Sekali Pakai". Mereka menyebar ke seluruh kota, secara diam-diam (dan terkadang tidak terlalu diam-diam, melibatkan kejar-kejaran komikal dengan Pak Joko yang histeris melindungi "Plato Sang Pencerah") mengumpulkan sendok, piring, gelas, dan bungkus lontong yang telah menjadi objek pemujaan.
+
+Perlahan tapi pasti, warga Gemerlap Raya kembali normal. Keterikatan emosional memudar seiring hilangnya objek afeksi mereka. Meskipun beberapa orang dilaporkan masih sering melirik curiga ke arah Unit Disintegrasi Materi Organik Portabel di sudut jalan, seolah mencari sosok yang hilang.
+
+Budi Prakoso dipromosikan menjadi "Koordinator Utama Stabilitas Emosional Saniter". Bapak Suprapto memujinya karena menyelesaikan krisis dengan "tingkat efisiensi yang memuaskan". Suatu sore, saat sedang mengawasi pemusnahan sampah rutin, Budi mengambil sebuah sendok Kilap Abadi X-7 bekas dari tumpukan. Untuk sesaat, dia ragu. Ada sebersit keinginan aneh untuk menyimpannya, memberinya nama… mungkin "Sendy II"? Dia menggelengkan kepala, membuang sendok itu ke dalam mesin disintegrasi, dan kembali bekerja. Di Gemerlap Raya, keterikatan adalah kemewahan yang terlalu mahal.
+
+---
+**Illustration:** "A slightly frazzled sanitation worker in a sleek, overly-designed futuristic uniform (Budi) cautiously approaching a middle-aged man (Pak Joko) who is hysterically clutching a plain paper plate like a sacred relic. Pak Joko is kneeling before a makeshift shrine built from cardboard boxes and decorated with plastic flowers and battery-operated candles. In the background, the hyper-sterile, metallic cityscape of Gemerlap Raya gleams under artificial lights. The overall mood is comedic and absurd."

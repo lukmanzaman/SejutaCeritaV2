@@ -1,0 +1,50 @@
+# Algoritma Gua Zaman Batu
+
+## Suara yang Mengganggu Meditasi Mammoth
+
+Grok adalah seorang Neanderthal yang, menurut standar Zaman Pleistosen Tengah, bisa dibilang seorang pemikir. Bukan pemikir jenis Plato atau Descartes, tentu saja. Lebih ke arah pemikir tentang 'apakah batu ini lebih aerodinamis untuk dilempar ke arah *megaloceros* daripada batu yang kemarin?' atau 'awan itu bentuknya seperti mammoth atau hanya gumpalan uap air biasa yang membosankan?'. Hari-harinya dihabiskan dalam kontemplasi mendalam seperti ini, diselingi dengan kegiatan Neanderthal standar seperti menggerutu, mencari kutu di punggung Oog si kepala suku, dan mencoba tidak dimakan.
+
+Namun, ketenangan relatif kehidupan guanya baru-baru ini terusik oleh suara yang paling tidak Neanderthalistik yang bisa dibayangkan. Suara itu berasal dari sudut tergelap gua, tempat biasanya hanya laba-laba seukuran kepalan tangan dan lumut berwarna mencurigakan yang berani tinggal. Suaranya adalah simfoni mekanis yang mengerikan: *kzzzt-kzzzt-keretek-DANG! Kzzzt-kzzzt-DANG! Ziiiiip!*
+
+Klan Grok, tentu saja, bereaksi dengan cara yang paling logis: panik total. Oog, dengan kebijaksanaan seorang pemimpin yang lebih banyak mengandalkan volume suara daripada intelek, menyatakan bahwa itu adalah Roh Gua Baru yang mungkin sedikit kesal. Mungkin karena persembahan buah beri minggu lalu agak terlalu lembek. Upaya menenangkan roh ini melibatkan lebih banyak beri (kali ini dipilih yang paling keras), beberapa tulang misterius (mungkin milik sepupu jauh Oog, tak ada yang berani bertanya), dan tarian ritual yang lebih mirip orang kejang-kejang karena terlalu banyak makan jamur aneh. Semua upaya ini hanya dibalas dengan *kzzzt-kzzzt-DANG!* yang lebih antusias.
+
+## Benda Aneh dan Upaya Diplomasi Antar Zaman
+
+Grok, didorong oleh kombinasi langka antara rasa ingin tahu dan kebosanan akut menunggu giliran mencari kutu, memutuskan untuk menyelidiki. Dengan berbekal keberanian seorang Neanderthal (yang sebagian besar adalah ketidakmampuan untuk membayangkan konsekuensi buruk) dan tulang paha rusa sebagai alat persuasi universal, dia mendekati sumber suara itu.
+
+Di hadapannya berdiri sebuah objek yang membingungkan. Kotak batu berwarna krem pucat, lebih halus dari batu manapun yang pernah ia lihat. Benda itu memiliki 'gigi-gigi' aneh di bagian belakang yang mencengkeram 'lidah' putih panjang yang menjulur keluar dari perutnya. Lidah ini memiliki lubang-lubang kecil di tepinya, seolah-olah pernah digigit oleh serangga geometris yang sangat presisi. Dan tentu saja, benda itu terus mengeluarkan suara 'marah'-nya.
+
+Interaksi pertama Grok bersifat tentatif. Dia menyodoknya dengan tulang. Benda itu hanya ber- *kzzzt* sebagai jawaban. Dia mencoba memberinya makan lumut favoritnya. Benda itu tidak tertarik. Merasa sedikit frustrasi, Grok menepuk bagian atas kotak itu agak keras. Secara tidak sengaja, tangannya menekan sebuah tombol besar bertuliskan sesuatu yang tidak bisa ia baca (karena konsep tulisan baru akan ditemukan sekitar 30.000 tahun lagi, dan itupun bukan dalam bahasa Inggris).
+
+Tiba-tiba, benda itu menjadi hidup dengan cara baru. Gigi-giginya mulai bergerak, menarik lidah putih itu ke dalam, dan sebuah 'kepala' kecil di dalamnya mulai bergerak maju mundur dengan kecepatan panik, meninggalkan jejak titik-titik hitam sambil mengeluarkan suara *DANG! DANG! DANG!* yang memekakkan telinga. Selembar lidah putih dengan coretan aneh muncul dari sisi lain.
+
+Klan yang mengintip dari jauh tersentak. "Pesan!" teriak Oog. "Roh Gua berbicara!" Perdebatan sengit pun terjadi. Apa arti titik-titik dan garis-garis aneh itu? Ug si dukun mengklaim itu adalah peta menuju kawanan bison legendaris. Grunt si pemburu bersikeras itu adalah peringatan akan datangnya zaman es mini. Zog si pesimis hanya yakin itu pertanda buruk, mungkin semacam kutukan pencernaan massal. Tak ada yang mempertimbangkan kemungkinan bahwa itu hanyalah halaman *self-test* printer Epson LX-300.
+
+## Seni Pixelated dan Krisis Tinta Purba
+
+Entah bagaimana, melalui serangkaian tepukan, sodokan, dan mungkin sedikit liur Neanderthal yang tidak sengaja menetes ke tombol 'Line Feed', Grok berhasil membuat mesin itu mencetak sesuatu yang samar-samar menyerupai... mammoth? Mungkin jika mammoth itu terbuat dari balok-balok kecil dan baru saja mengalami kecelakaan geometris yang parah. Tapi bagi klan, itu adalah mahakarya. Bukti definitif bahwa Roh Gua menyukai mammoth. Mungkin sebagai menu makan malam. Perburuan mammoth pun segera direncanakan.
+
+Sementara itu, Grok menemukan fungsi lain dari teknologi purba ini. Lubang-lubang di pinggir 'lidah' putih itu ternyata pas untuk dirangkai dengan serat tumbuhan. Dia membuat kalung kertas pertama di dunia, yang segera menjadi tren fashion paling panas di gua tersebut, mengalahkan popularitas kalung gigi beruang gua. Lebih penting lagi, suara *kzzzt-kzzzt-DANG!* yang memekakkan telinga itu ternyata memiliki efek samping yang berguna: hyena gua membencinya. Sejak mesin itu aktif, tidak ada lagi hyena yang berani mencuri sisa makanan mereka. Mesin itu adalah sistem keamanan tercanggih di Zaman Batu.
+
+Namun, bencana melanda. Cetakan mammoth berikutnya tampak lebih pucat. Garis-garisnya memudar. Klan panik. "Roh Gua melemah!" seru Oog. "Dia butuh makan!" Mereka mencoba menyuapinya dengan berbagai hal: oker merah, lumpur hitam dari rawa, bahkan darah hasil perburuan (yang hanya membuat bagian dalam mesin menjadi lengket dan berantakan). Upaya 'mengisi ulang tinta' ini, tentu saja, gagal total. Mesin itu terus memudar menuju keheningan.
+
+## Ketika Teknologi Usang Bertemu Kebrutalan Klasik
+
+Pada titik inilah narator merasa perlu menyela dengan sedikit konteks yang sama sekali tidak dimiliki oleh Grok dan kawan-kawan. Printer dot matrix Epson LX-300 dan generator kecil bertenaga lumut eksperimental (sebuah ide brilian yang gagal total dari divisi R&D universitas antah berantah) adalah peninggalan dari Ekspedisi Antropologi Lintas Waktu Universitas Grebulon Selatan pada tahun 1987. Ekspedisi ini berakhir prematur ketika Dr. Penelope Higgins, seorang ahli paleo-linguistik yang lebih peduli pada koleksi kaset New Kids on the Block-nya daripada protokol keamanan perjalanan waktu, secara tidak sengaja membiarkan portal waktunya terbuka terlalu lama saat sedang mencari sinyal radio. Akibatnya, seekor *Smilodon* yang sangat ingin tahu, tertarik oleh bau pengharum mobil rasa pinus milik Dr. Higgins, masuk ke dalam portal. Dalam kepanikannya, Dr. Higgins dan timnya kabur kembali ke tahun 1987, meninggalkan beberapa peralatan, termasuk printer yang dianggapnya "sudah usang toh" dan generator lumut yang "tidak pernah benar-benar berfungsi dengan baik". Mereka yakin tak ada makhluk Zaman Batu yang cukup pintar untuk menyalakannya. Mereka salah besar.
+
+Kembali ke Zaman Pleistosen, masalah Grok bukan hanya tinta yang habis. Klan tetangga, yang dipimpin oleh Grak si Iri Hati (yang selalu kesal karena gua klan Grok memiliki sumber air yang lebih baik dan lebih sedikit kecoa), mendengar tentang "Kotak Ramalan Ajaib" dan memutuskan mereka juga menginginkannya. Penyerbuan pun dimulai, lengkap dengan teriakan perang dan lemparan batu yang tidak akurat.
+
+Grok, dalam momen inspirasi yang mungkin dipicu oleh kekurangan oksigen di gua yang pengap, memutuskan untuk menggunakan satu-satunya senjata teknologi tingginya. Dia mulai memukuli tombol-tombol printer secara acak. Mesin itu, yang tintanya hampir habis tapi mekanismenya masih berfungsi, mengeluarkan rentetan *kzzzt-DANG!* paling keras yang pernah ada. Suara itu, yang sudah cukup untuk menakuti hyena, ternyata lebih efektif lagi pada Neanderthal yang tidak terbiasa dengan kebisingan industrial. Beberapa penyerang langsung mundur, mengira langit runtuh.
+
+Grok kemudian merobek sisa 'lidah' putih bergambar mammoth pixelated dan melemparkannya ke arah Grak. Kertas itu melayang tak berdaya dan mendarat dengan lembut di kaki Grak. Tapi Grak, yang melihat 'gambar kutukan' dari Roh Gua musuh, menjadi pucat pasi dan memerintahkan pasukannya mundur. Pertempuran dimenangkan bukan dengan tombak atau batu, tapi dengan cetakan berkualitas rendah dan kebisingan yang mengganggu.
+
+## Legenda Kotak Berisik dan Akhir Sebuah Era Cetak
+
+Tak lama setelah kemenangan itu, printer dot matrix itu akhirnya benar-benar mati. Kertas terakhir telah digunakan, pita tinta benar-benar kering, dan generator lumut akhirnya menyerah pada nasibnya menjadi kompos. Keheningan yang aneh kembali menyelimuti sudut gua itu.
+
+Klan Grok merasa sedikit kecewa karena dewa mereka yang berisik dan suka meludah gambar telah diam. Tapi mereka juga lega tidak perlu lagi mencari 'makanan' aneh untuknya. Kehidupan kembali normal. Hampir.
+
+Grok, yang kini terinspirasi, mulai mengukir di dinding gua. Gayanya baru: gambar-gambar bison dan rusa dibuat dengan goresan-goresan pendek dan sudut-sudut kaku, seolah-olah terdiri dari titik-titik kecil. Seni pixelated telah lahir, puluhan ribu tahun sebelum komputer pertama. Dan kalung kertas berlubang? Itu tetap menjadi aksesori paling modis hingga Zaman Es berikutnya tiba dan selera fashion berubah lagi. Legenda tentang Roh Gua yang Berisik yang Meludahi Gambar Aneh diceritakan dari generasi ke generasi, menjadi semakin dibesar-besarkan setiap kalinya, hingga akhirnya printer dot matrix itu dianggap sebagai naga mekanik yang bisa meramal cuaca dan mengubah batu menjadi daging panggang. Yang, tentu saja, sedikit berlebihan.
+
+---
+**Illustration:** "A bewildered Neanderthal wearing a necklace made of perforated printer paper stares intently at an old, beige dot-matrix printer spitting out a blocky, pixelated image of a mammoth inside a dimly lit cave. Other Neanderthals in the background are awkwardly trying to offer the printer a large bone and some wilted berries as a sacrifice. The scene is chaotic and absurdly anachronistic."

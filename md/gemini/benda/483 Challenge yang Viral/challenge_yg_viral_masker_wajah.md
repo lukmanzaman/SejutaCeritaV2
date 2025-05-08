@@ -1,0 +1,54 @@
+# Operasi Kecantikan Kosmik Kelurahan Tegal Alang
+
+## Perkenalan pada Kehidupan yang Biasa Saja, Nyaris
+
+Barnaby Puspawijaya adalah pria yang definisinya bisa ditemukan di kamus di bawah entri "biasa-biasa saja", mungkin dengan catatan kaki kecil yang berbunyi: "lihat juga: membosankan, dapat diprediksi". Hari-harinya dihabiskan di Kantor Kecamatan Tegal Alang, mengelola tumpukan arsip yang tampaknya berkembang biak di malam hari. Tegal Alang sendiri adalah kelurahan yang reputasinya dibangun di atas fondasi yang agak lembek; satu-satunya klaim ketenarannya adalah insiden tiga hari pada tahun 1998 ketika semua keran air di wilayah itu secara misterius mengeluarkan jus jeruk nipis berkualitas sedang. Teori berkisar dari sabotase industri minuman hingga lelucon mahasiswa tingkat akhir yang sangat rumit, tetapi seperti kebanyakan hal di Tegal Alang, kebenaran akhirnya tenggelam dalam lautan ketidakpedulian kolektif.
+
+Namun, di balik fasad kesederhanaan Barnaby, berdenyut sebuah ambisi rahasia: menjadi viral. Bukan viral jenis "menemukan obat kanker" atau "menyelamatkan anak kucing dari pohon", tetapi jenis viral internet yang dangkal dan berumur pendek. Keinginannya adalah merasakan sorotan digital, walau hanya sekejap, sebelum kembali ke pelukan nyaman anonimitas arsipnya.
+
+## Tantangan yang Menggoda dan Racikan yang Meragukan
+
+Kesempatan emas Barnaby datang dalam bentuk *challenge* terbaru yang menyapu jagat maya: "Masker Wajah Cahaya Nebula". Dipopulerkan oleh sosok daring enigmatik yang menamakan dirinya "Ratu Andromeda", tantangan ini menjanjikan kulit secerah gugusan bintang bagi siapa saja yang berani membuat dan memakai masker wajah DIY berbahan rumah tangga selama 72 jam tanpa henti. Videonya menampilkan wajah-wajah berkilauan (yang mencurigakan mirip filter aplikasi ponsel) dengan latar belakang musik *synthesizer* yang terdengar seperti direkam di dalam kaleng biskuit.
+
+Barnaby, dengan semangat membara dan logika yang agak redup, memutuskan inilah tiketnya menuju ketenaran 15 detik. Mengabaikan resep asli yang menyarankan bahan-bahan membosankan seperti alpukat dan madu, dia memutuskan untuk berimprovisasi. Di dapur apartemennya yang sempit, dia mencampur adonan yang terdiri dari: tepung tapioka (untuk kekentalan), ekstrak kunyit (untuk warna keemasan kosmik), sedikit lem kertas cair (dengan asumsi berani bahwa label "non-toxic" juga berarti "aman untuk pori-pori wajah"), dan – sebagai sentuhan akhir – segenggam *glitter* perak yang dia temukan di dasar kotak sepatu berisi memorabilia ibunya. Dia ingat ibunya pernah menyebut *glitter* itu berasal dari kartu ucapan selamat atas partisipasinya di Pameran Sains Amatir tahun 1985, sesuatu tentang "Polimer Pengikat Cahaya". Detail sepele, pikir Barnaby, yang penting berkilau.
+
+Dengan optimisme buta, dia mengoleskan ramuan kental berwarna kuning-oranye berbintik perak itu tebal-tebal ke seluruh wajahnya, menyisakan lubang kecil untuk mata dan hidung. Rasanya sedikit hangat dan berbau seperti kombinasi aneh antara ubi rebus dan toko alat tulis.
+
+## Ketika Kecantikan Menjadi Belenggu Tepung
+
+Masalah dimulai sekitar satu jam kemudian. Masker itu tidak hanya mengering, tetapi juga mengeras. Mengeras dengan tingkat soliditas yang biasanya diasosiasikan dengan proyek konstruksi jembatan. Wajah Barnaby kini terbungkus dalam cangkang tapioka-kunyit-lem-glitter yang kaku dan tidak bisa digerakkan. Dia tidak bisa tersenyum, mengerutkan kening, atau bahkan membuka mulut cukup lebar untuk mengunyah kerupuk (sebuah tragedi pribadi).
+
+Panik mulai merayap. Air hangat? Tidak mempan. Minyak goreng? Hanya membuat maskernya jadi licin tapi tetap keras. Palu kecil dari kotak peralatan? Ide itu cepat dibuang setelah percobaan ketukan pertama menghasilkan getaran yang tidak menyenangkan di tengkoraknya. Barnaby Puspawijaya, calon bintang internet, kini adalah tahanan di balik topeng buatannya sendiri.
+
+Namun, pekerjaan tetaplah pekerjaan. Arsip tidak akan mengelola dirinya sendiri. Maka, keesokan harinya, Barnaby muncul di Kantor Kecamatan Tegal Alang dengan penampilan yang, bisa dibilang, unik. Wajahnya adalah dataran kuning kaku berbintik perak, matanya berkedip cemas dari dua lubang kecil.
+
+Reaksi rekan-rekannya bervariasi. Pak Lurah, seorang pria yang prioritas hidupnya adalah menjaga agar turnamen catur antar kelurahan berjalan lancar, hanya melirik sekilas, bergumam sesuatu tentang "seni pertunjukan modern", dan kembali mempelajari buku strategi pembukaan Sisilia. Bu Retno, kepala bagian umum yang memiliki bakat alami untuk mencium konspirasi di balik tumpukan kertas fotokopi, langsung menyipitkan mata. "Itu bukan sekadar masker, kan, Barnaby?" desisnya curiga. "Ini pasti ada hubungannya dengan tender pengadaan ATK bulan lalu. Atau alien. Aku selalu bilang, nama 'Ratu Andromeda' itu mencurigakan."
+
+Barnaby mencoba menjelaskan situasinya melalui serangkaian gerakan tangan panik dan catatan-catatan yang ditulis tergesa-gesa di memo kuning. Sayangnya, keterampilannya dalam pantomim sama terbatasnya dengan pengetahuannya tentang perawatan kulit yang aman. Ketika dia mencoba memberi isyarat "tolong bantu lepaskan ini", gerakannya disalahartikan oleh Pak Lurah sebagai anggukan setuju untuk proposal pemotongan anggaran dana kebersihan taman kelurahan. Sebuah kesalahpahaman yang kelak akan menyebabkan insiden kecil melibatkan tumpukan sampah misterius dan sekelompok angsa yang sangat tidak senang.
+
+## Teori Konspirasi dan Kilauan yang Mencurigakan
+
+Teori Bu Retno tentang konspirasi masker menyebar lebih cepat dari gosip potongan harga di pasar pagi. Diskusi di ruang istirahat tidak lagi tentang sinetron terbaru, tetapi tentang apakah Ratu Andromeda adalah agen rahasia dari perusahaan kosmetik multinasional yang ingin menghancurkan industri jamu lokal, atau mata-mata antarplanet yang menggunakan *challenge* viral sebagai kedok untuk memetakan kelemahan pertahanan bumi. Masker Barnaby menjadi pusat perhatian, bukan karena potensi pencerahannya, tetapi sebagai artefak misterius dalam dugaan plot global (atau intergalaksi). Ini adalah pengalihan isu yang sempurna, mengaburkan fakta sederhana bahwa Barnaby hanyalah korban dari ambisinya sendiri dan pilihan bahan yang sangat buruk.
+
+Sementara itu, detail kecil tentang *glitter* dari kartu ucapan Pameran Sains Amatir 1985 terkubur di bawah lapisan spekulasi liar. Tidak ada yang ingat – termasuk Barnaby sendiri dalam kepanikannya – bahwa *glitter* itu bukan sekadar hiasan plastik murahan. Itu adalah serbuk "Polimer Pengikat Cahaya", sebuah eksperimen sains gagal yang seharusnya menyerap cahaya dan melepaskannya perlahan, tetapi karena kesalahan formula, malah cenderung berinteraksi aneh dengan frekuensi radio tertentu jika dicampur dengan pati dan asam lemah (seperti yang terkandung dalam lem kertas dan kunyit).
+
+## Klimaks Radio Statis dan Bekicot yang Menawan
+
+Tepat 72 jam setelah aplikasi, momen kebenaran tiba. Wajah Barnaby tidak bersinar seperti nebula. Tidak ada cahaya surgawi, tidak ada aura kosmik. Yang terjadi justru lebih aneh. Masker itu mulai mengeluarkan dengungan samar, hampir tak terdengar. Lalu, di seluruh Kelurahan Tegal Alang, televisi mulai bertingkah aneh. Siaran berita malam tiba-tiba berganti menjadi dokumenter tentang pola migrasi ikan salmon. Pertandingan sepak bola krusial terputus oleh tayangan ulang kontes merajut tingkat provinsi tahun 1992. Dan yang paling menjengkelkan, semua *remote control* di kelurahan itu tampaknya hanya bisa mengakses satu *channel*: sebuah program edukasi Jerman (dengan teks bahasa Indonesia yang buruk) tentang siklus reproduksi bekicot kebun.
+
+Kekacauan ringan melanda. Warga menggedor-gedor televisi mereka. Perusahaan TV kabel dibanjiri keluhan. Turnamen catur Pak Lurah terancam batal karena pesertanya tidak bisa berhenti menonton bekicot.
+
+Adalah Rudi, keponakan Pak Lurah yang secara teknis menganggur tetapi memiliki hobi sebagai teknisi radio amatir, yang akhirnya memecahkan misteri. Dengan antena rakitan dari gantungan baju dan kaleng bekas biskuit, dia melacak sumber gangguan frekuensi rendah yang aneh itu. Sinyal terkuat? Berasal dari Kantor Kecamatan, tepatnya dari arah meja Barnaby Puspawijaya.
+
+Dengan peralatan yang lebih mirip properti film fiksi ilmiah anggaran rendah (kombinasi pembuka kaleng listrik yang dimodifikasi dan osiloskop tua), Rudi berhasil 'membuka' masker beton Barnaby. Prosesnya melibatkan banyak percikan api kecil dan bau hangus yang samar, tetapi akhirnya, cangkang itu retak dan terlepas.
+
+Di baliknya, wajah Barnaby tampak... biasa saja. Sedikit merah karena iritasi, mungkin sedikit lebih halus karena efek pengelupasan paksa, dan yang paling mencolok, beberapa bintik *glitter* perak kini tampak tertanam permanen di pipi kirinya, berkilauan samar di bawah lampu neon kantor.
+
+## Kebenaran yang Jauh Lebih Konyol
+
+Penyelidikan lebih lanjut (yang sebagian besar dilakukan oleh Rudi karena dia bosan) mengungkap kebenaran di balik Ratu Andromeda dan *challenge* Cahaya Nebula. Tidak ada konspirasi kosmetik, tidak ada invasi alien. Ratu Andromeda adalah *bot* sederhana yang diciptakan oleh seorang remaja di Estonia yang sedang belajar koding dan ingin menguji seberapa jauh orang mau melakukan hal konyol demi tren internet. Resep aslinya memang aman (jika membosankan). Bencana kecil di Tegal Alang murni disebabkan oleh improvisasi Barnaby yang melibatkan Polimer Pengikat Cahaya dari era 80-an. Kebenaran, seperti sering kali terjadi, jauh lebih absurd dan kurang menarik daripada teori konspirasi Bu Retno.
+
+Barnaby tidak pernah menjadi viral karena kulitnya yang bercahaya. Dia menjadi legenda lokal yang singkat sebagai "Pria Penyebab Kekacauan Bekicot TV". Pak Lurah memberinya teguran tertulis (lebih karena hampir menggagalkan turnamen catur daripada membahayakan diri sendiri), dan *glitter* permanen di pipinya menjadi pengingat abadi akan ambisinya yang gagal dan bahaya mencampur aduk sains amatir dengan perawatan kulit DIY. Hidup kembali normal di Tegal Alang, kecuali sesekali, ketika cahaya lampu jatuh dengan sudut tertentu, pipi Barnaby akan memancarkan kilauan perak yang samar dan agak menyedihkan.
+
+---
+**Illustration:** "A man in a drab office setting, his face encased in a thick, cracked, yellow-orange mask speckled with glitter. He's trying to gesture frantically with his hands while his boss, an older man obsessed with a chessboard, ignores him. In the background, another office worker squints suspiciously at the masked man. On a nearby malfunctioning TV screen, an image of a snail is visible. The overall mood is bureaucratic absurdity mixed with low-grade panic."

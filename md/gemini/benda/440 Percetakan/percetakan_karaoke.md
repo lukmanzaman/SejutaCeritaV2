@@ -1,0 +1,46 @@
+# Mesin Cetak Bernyanyi Sumbang
+
+## Awal Mula Keganjilan yang Lengket
+
+Bekerja di percetakan bernama "Cetak Ceria Selalu" sejujurnya tidak seceria namanya. Setidaknya tidak bagi Bagus, seorang pemuda yang menganggap puncak kegembiraan adalah menemukan kaus kaki yang pasangannya tidak hilang ditelan mesin cuci. Pekerjaan Bagus sebagian besar melibatkan memastikan mesin cetak raksasa—yang mengeluarkan suara mirip paus terdampar saat beroperasi—tidak menelan kertas lebih banyak dari yang seharusnya, atau, yang lebih penting, tidak menelan jarinya.
+
+Pemilik percetakan, Pak Rudiman, adalah pria paruh baya dengan antusiasme berlebih terhadap kimia terapan dan rambut yang seolah-olah baru saja mengalami ledakan statis permanen. Sebelum membuka percetakan, beliau konon adalah seorang ilmuwan—atau setidaknya, seseorang yang pernah memakai jas lab putih dan sesekali menyebabkan alarm kebakaran berbunyi di laboratorium lamanya. Kini, energinya tercurah untuk menciptakan formula tinta baru yang, menurutnya, akan "merevolusi cara manusia berinteraksi dengan materi tercetak". Sejauh ini, revolusi terbesar yang dihasilkannya adalah noda ungu misterius di langit-langit kantor yang tidak bisa hilang meskipun sudah digosok dengan cairan pembersih paling keras sekalipun.
+
+Keanehan "Cetak Ceria Selalu" tidak berhenti di situ. Setiap malam, setelah jam kerja usai dan mesin cetak raksasa itu akhirnya terdiam (meskipun masih sesekali mendengkur pelan), dari ruang belakang terdengar suara yang sangat kontras: alunan musik karaoke yang hingar bingar, diselingi vokal yang kualitasnya bervariasi dari "lumayan merdu" hingga "kucing terjepit pintu". Ruang belakang itu, yang seharusnya gudang kertas, telah disulap Pak Rudiman menjadi semacam kuil pribadi untuk karaoke, lengkap dengan bola disko retak dan mikrofon yang dilapisi selotip.
+
+## Insiden Tinta Euforia dan Ambisi Vokal
+
+Suatu Selasa pagi yang cerah—atau setidaknya, tidak terlalu mendung—segalanya berjalan seperti biasa. Artinya, mesin cetak mengeluarkan suara seperti sedang sakit perut, dan Pak Rudiman sedang asyik mencampur cairan berwarna mencolok dalam gelas kimia, bergumam tentang "viskositas optimal untuk penetrasi sub-kutikular serat kertas". Bagus sedang berusaha keras untuk tidak tertidur sambil menyortir pesanan cetak kartu nama untuk seorang "Konsultan Feng Shui Kucing".
+
+Tiba-tiba, sebuah pesanan mendesak datang. Kliennya adalah Ibu Sunarti, seorang wanita paruh baya yang energinya bisa menyalakan sebuah kota kecil dan memiliki ambisi terpendam untuk memenangkan lomba karaoke tingkat RT. Beliau memesan cetakan lirik lagu dangdut klasik dalam jumlah besar, dengan instruksi spesifik: "Hurufnya harus besar-besar, Mas Bagus, biar kelihatan dari panggung nanti!"
+
+Saat itulah bencana—atau mungkin, keajaiban absurd—terjadi. Pak Rudiman, dalam euforia penemuan formula tinta terbarunya (yang diberi nama kode "Tinta Euforia Magenta"), tanpa sengaja menyenggol gelas kimianya. Cairan magenta itu tumpah, sebagian besar mengenai tumpukan kertas pesanan Ibu Sunarti, sebelum akhirnya meresap dengan kecepatan mengkhawatirkan. Pak Rudiman hanya mengangkat bahu. "Ah, sedikit warna tidak akan menyakiti siapa pun," katanya, lalu kembali ke eksperimennya. Bagus, yang sudah terlalu lelah untuk berdebat, memutuskan untuk tetap mencetak pesanan Ibu Sunarti dengan kertas yang sudah terkontaminasi itu. Toh, warnanya cukup cerah, mungkin Ibu Sunarti malah suka.
+
+Malam harinya, suara karaoke dari ruang belakang terdengar berbeda. Biasanya, vokal Ibu Sunarti berada di spektrum "antusias tapi fals". Namun malam itu, suaranya terdengar… luar biasa. Nada tinggi dicapainya dengan mudah, vibrato-nya sempurna, seolah-olah pita suaranya baru saja di-upgrade oleh malaikat musik dangdut. Bagus, yang sedang membereskan sisa pekerjaan, mengernyit. Aneh.
+
+Keesokan harinya, Ibu Sunarti datang mengambil pesanannya dengan senyum lebar. "Mas Bagus, tidak tahu kenapa, semalam suara saya bagus sekali! Latihan jadi lancar!" serunya riang, sama sekali tidak menyadari noda magenta samar di lirik lagunya.
+
+## Misteri Nada Tinggi dan Petunjuk Palsu Berbulu
+
+Fenomena suara emas Ibu Sunarti berlanjut. Setiap kali beliau berlatih menggunakan lirik yang dicetak dengan "Tinta Euforia Magenta", penampilannya nyaris tanpa cela. Namun, saat mencoba menyanyi tanpa lirik tersebut, suaranya kembali ke standar "antusias tapi fals". Ibu Sunarti mulai curiga pada kertas liriknya. Beliau bahkan mencoba menjilat ujung kertas itu, berpikir mungkin ada semacam ramuan rahasia di dalamnya (untungnya, Pak Rudiman tidak menambahkan rasa stroberi pada tintanya).
+
+Bagus, sebagai satu-satunya saksi mata insiden tumpahan tinta, mulai menghubungkan titik-titik. Mungkinkah tinta Pak Rudiman penyebabnya? Ia mencoba bertanya pada bosnya, namun Pak Rudiman hanya memberikan penjelasan ilmiah yang panjang lebar dan membingungkan tentang "resonansi frekuensi molekuler" dan "interferensi gelombang sonik partikel nano". Intinya, Pak Rudiman sendiri tidak tahu pasti apa efek tintanya, tapi ia sangat bangga karenanya.
+
+Di tengah kebingungan ini, muncul sebuah petunjuk palsu yang sangat meyakinkan: Roro, burung beo peliharaan Pak Rudiman. Roro memiliki kebiasaan menirukan suara apa saja, termasuk suara mesin cetak dan, yang lebih relevan, suara orang bernyanyi. Suatu sore, Bagus mendengar Roro menirukan suara Ibu Sunarti dengan sempurna, lengkap dengan cengkok dangdutnya. "Aha!" pikir Bagus dalam hati. "Jadi bukan tintanya! Pasti Roro yang diam-diam mengajari Ibu Sunarti bernyanyi dengan benar!" Teori ini, tentu saja, sama sekali tidak masuk akal, tapi entah kenapa terasa lebih nyaman diterima daripada ide tentang tinta ajaib. Bagus pun mulai mengamati gerak-gerik Roro dengan saksama, mencoba menangkap basah saat beo itu sedang memberikan les vokal rahasia. Ini adalah contoh klasik bagaimana otak manusia akan memilih penjelasan paling rumit dan tidak mungkin, hanya untuk menghindari kebenaran yang lebih aneh.
+
+## Klimaks di Panggung RT dan Kebenaran yang (Tidak Terlalu) Mengejutkan
+
+Hari H lomba karaoke tingkat RT tiba. Panggung sederhana didirikan di lapangan voli kompleks perumahan. Ibu Sunarti, dengan percaya diri menggenggam lembaran lirik berwarna magenta samar, bersiap menampilkan performa terbaiknya. Pak Rudiman hadir untuk memberi dukungan, sambil membawa sebotol kecil "Tinta Euforia Magenta" cadangan—untuk jaga-jaga, katanya. Bagus juga ada di sana, lebih karena penasaran daripada antusiasme, sambil tetap mengawasi Roro yang bertengger tenang di bahu Pak Rudiman.
+
+Saat giliran Ibu Sunarti tiba, ia melangkah ke panggung. Musik dimulai. Ia membuka mulut untuk menyanyikan nada pertama… dan yang keluar adalah suara serak mirip kodok kejepit. Penonton terdiam. Ibu Sunarti panik. Ia melirik lirik di tangannya, lalu ke arah Pak Rudiman, lalu ke arah Roro.
+
+Pada saat itulah kebenaran—atau setidaknya, versi kebenaran yang paling mendekati—terungkap. Roro, yang rupanya bosan atau mungkin hanya iseng, tiba-tiba terbang dari bahu Pak Rudiman, menyambar lembaran lirik dari tangan Ibu Sunarti, dan terbang kembali ke bahu tuannya, sambil berteriak, "Magenta! Magenta! Bukan nyanyi, tapi lihat! Lihat Magenta!"
+
+Semua mata tertuju pada lirik yang kini dipegang Roro. Ternyata, efek "Tinta Euforia Magenta" bukanlah pada suara penyanyi, melainkan pada persepsi pendengar. Tinta itu, dengan komposisi kimianya yang aneh, memancarkan semacam gelombang subliminal yang membuat siapa saja yang *melihat* tulisan magenta itu *mendengar* suara yang sempurna, terlepas dari kualitas vokal aslinya. Ketika Roro merebut lirik itu, efeknya hilang seketika, dan suara asli Ibu Sunarti yang "antusias tapi fals" kembali terdengar.
+
+Pak Rudiman tampak kecewa. "Yah, setidaknya tintanya berfungsi," gumamnya. "Hanya saja fungsinya sedikit berbeda dari hipotesis awal." Ibu Sunarti, setelah syok beberapa saat, akhirnya tertawa. "Tidak apa-apa, yang penting semangat!" katanya, lalu melanjutkan nyanyiannya dengan suara aslinya yang sumbang namun penuh percaya diri. Penonton bertepuk tangan, lebih karena kelegaan daripada kekaguman.
+
+Bagus hanya bisa menggelengkan kepala. Bekerja di "Cetak Ceria Selalu" memang tidak pernah membosankan, meskipun tingkat keceriaannya masih bisa diperdebatkan. Setidaknya, hari itu ia belajar satu hal: jangan pernah meremehkan kekuatan tinta magenta dan seekor burung beo yang banyak bicara. Dan mungkin, kaus kakinya yang hilang sebenarnya tidak ditelan mesin cuci, tapi sedang ikut lomba karaoke di dimensi lain. Siapa tahu? Di dunia ini, segalanya mungkin saja terjadi, terutama jika melibatkan percetakan dan karaoke.
+
+---
+**Illustration:** "A chaotic karaoke contest scene at a neighborhood block party. An enthusiastic middle-aged woman sings terribly off-key on a makeshift stage, while a quirky inventor type looks disappointed beside her. In the foreground, a young, bewildered print shop employee watches as a brightly colored parrot flies away, clutching a sheet of paper printed with magenta ink, shouting 'Magenta! Look at Magenta!' The atmosphere is absurdly cheerful despite the awful singing."

@@ -1,0 +1,46 @@
+# Pil Pencerah Dompet Digital
+
+## Bab Satu: Di Mana Sebuah Keputusan Meragukan Diambil Atas Dasar Keputusasaan Finansial dan Iklan Berwarna Cerah
+
+Barnaby Wisesa menatap layar komputernya dengan intensitas yang biasanya hanya diperuntukkan bagi final kejuaraan dunia catur atau diskon besar-besaran di toko elektronik. Namun, yang terpampang di layarnya bukanlah bidak raja yang terancam atau televisi layar datar 8K, melainkan sebuah iklan *pop-up* yang menjengkelkan sekaligus... menarik. Iklan itu menampilkan gambar tumpukan koin emas berkilauan (yang secara mencurigakan terlihat seperti hasil *render* 3D yang buruk) di samping sebotol kapsul berwarna hijau zamrud. Judulnya berbunyi: "Kapsul KayaRaya™: Solusi Pesugihan Modern Tanpa Ribet! Hasil Instan, Risiko Minimal!"
+
+Barnaby, yang kondisi finansialnya saat itu bisa digambarkan sebagai 'sedikit di atas kritis' atau 'setara dengan kantong debu vacuum cleaner setelah membersihkan gudang', merasa ada secercah harapan—atau mungkin hanya pantulan cahaya monitor di matanya yang lelah. Pesugihan, pikirnya. Kata yang biasanya diasosiasikan dengan ritual tengah malam yang melibatkan kembang tujuh rupa, menyan yang baunya bikin pusing, dan kemungkinan bertemu makhluk halus dengan selera humor yang buruk. Tapi ini? Kapsul? Seberapa modern memangnya? Apakah ada uji klinisnya? Apakah sudah terdaftar di BPOM (Badan Pengawas Obat Mistis)?
+
+Iklan itu menjanjikan kekayaan tanpa perlu tumbal hewan (atau, lebih buruk, tetangga yang berisik), tanpa puasa mutih tujuh hari tujuh malam, dan yang paling penting, tanpa perlu berinteraksi dengan entitas gaib yang mungkin meminta bunga pinjaman yang lebih tinggi dari bank konvensional. Cukup telan satu kapsul sehari setelah sarapan (sarapan tidak termasuk dalam paket pembelian). "Risiko Minimal," klaim iklan itu lagi, dengan tanda bintang kecil di sebelahnya. Barnaby tahu dia seharusnya mengabaikannya, menganggapnya sebagai penipuan digital murahan lainnya. Tapi saldo rekeningnya baru saja mengiriminya notifikasi yang bunyinya mirip suara decitan tikus terjepit. Keputusan pun dibuat.
+
+## Bab Dua: Pertemuan dengan Konsultan Kemakmuran Kapsuler
+
+Mengikuti tautan di iklan (setelah mematikan tiga lapis antivirus yang menjerit-jerit protes), Barnaby diarahkan ke sebuah situs web yang desainnya seperti perpaduan antara toko obat herbal online dan presentasi PowerPoint seorang motivator tahun 90-an. Di sana, ia membuat janji temu virtual dengan "Konsultan Kemakmuran Kapsuler" bernama Pak Suryo Mentari.
+
+Pak Suryo muncul di layar dengan senyum selebar jalan tol dan kemeja batik yang warnanya bisa membuat burung beo merasa minder. "Selamat datang, calon miliarder!" sapanya, suaranya mengandung optimisme yang biasanya hanya ditemukan pada orang yang baru saja memenangkan lotre atau belum membaca berita pagi ini. Pak Suryo menjelaskan cara kerja Kapsul KayaRaya™ dengan jargon-jargon yang terdengar ilmiah tapi sama sekali tidak berarti. "Ini bukan sihir, Pak Barnaby," katanya dengan nada konspiratif, "Ini adalah *bio-quantum entanglement* yang diselaraskan dengan frekuensi resonansi kemakmuran universal, dikemas dalam matriks gelatin yang mudah dicerna!"
+
+Barnaby, yang nilai Fisikanya dulu pas-pasan, hanya bisa mengangguk-angguk bingung. Yang penting baginya adalah bagian "kekayaan instan". Pak Suryo meyakinkannya bahwa efeknya akan terasa dalam 24-72 jam kerja (alam semesta rupanya juga mengenal jam kerja). Harganya? Cukup untuk membuat dompet Barnaby batuk-batuk, tapi Pak Suryo menyebutnya "investasi awal untuk kebebasan finansial seumur hidup". Ada juga brosur digital yang dikirimkan, penuh dengan testimoni (yang fotonya tampak diambil dari stok foto gratis) dan penjelasan lebih lanjut dalam huruf yang sangat, sangat kecil. Barnaby, terlalu bersemangat (atau putus asa), hanya meliriknya sekilas sebelum mentransfer sejumlah uang yang membuatnya harus makan mi instan selama sebulan ke depan.
+
+Sebotol Kapsul KayaRaya™ tiba keesokan harinya melalui jasa kurir ekspres, dikemas dalam kotak beludru imitasi yang agak norak. Isinya 30 kapsul hijau berkilauan. Dengan tangan sedikit gemetar, Barnaby menelan kapsul pertamanya bersama segelas air keran. Rasanya? Seperti harapan palsu yang dilapisi mint.
+
+## Bab Tiga: Efek Samping yang Tidak Tercantum (Atau Mungkin Tercantum, Tapi Siapa yang Baca Tulisan Kecil?)
+
+Hari pertama, tidak terjadi apa-apa. Hari kedua, juga tidak. Barnaby mulai merasa seperti korban penipuan paling modern abad ini. Namun, di hari ketiga, sesuatu yang aneh mulai terjadi. Saat berjalan ke kantor, ia menemukan uang Rp 50.000,- tergeletak di trotoar. "Berhasil!" pikirnya gembira. Tapi hanya itu. Tidak ada hujan uang, tidak ada telepon dari pengacara yang memberitahukan warisan dari paman jauh yang tidak pernah ia kenal.
+
+Keanehan berlanjut. Setiap kali Barnaby ingin menyeberang jalan, semua kendaraan mendadak berhenti, memberinya jalan seolah ia adalah pejabat penting atau sedang membawa bom waktu. Lalu, semua mesin penjual otomatis yang ia temui selalu mengeluarkan dua minuman atau makanan ringan padahal ia hanya membayar satu. Kemudian, ia menyadari bahwa semua kucing liar di kompleks perumahannya mulai mengikutinya pulang, mengeong dengan nada yang terdengar seperti permintaan nasihat keuangan.
+
+Ini bukan kekayaan seperti yang ia bayangkan. Ini lebih mirip serangkaian kebetulan aneh yang sangat spesifik dan tidak terlalu menguntungkan. Ia memang menghemat sedikit uang dari mesin penjual otomatis, tapi pengeluaran untuk makanan kucing melonjak drastis. Ia tidak pernah terlambat menyeberang jalan, tapi perjalanan pulangnya selalu diiringi oleh konser mengeong yang memilukan.
+
+Puncaknya adalah ketika ia mencoba peruntungan membeli tiket lotre gosok. Ia menang! Hadiahnya? Sebuah sertifikat yang menyatakan bahwa ia adalah "Pelanggan Paling Beruntung Ke-1.000.000" dan berhak mendapatkan pasokan plester luka bergambar kartun selama setahun penuh. Barnaby menatap tumpukan plester dengan nanar. Ini pasti bukan bagian dari *bio-quantum entanglement* yang dijelaskan Pak Suryo.
+
+## Bab Empat: Membaca Syarat dan Ketentuan Adalah Kunci (Yang Sering Hilang)
+
+Dengan frustrasi yang mencapai titik didih, Barnaby menghubungi Pak Suryo lagi. "Pak Suryo!" serunya, nyaris putus asa. "Kapsul ini tidak bekerja! Saya tidak kaya! Saya hanya jadi idola para kucing dan punya persediaan plester yang cukup untuk menutup luka seluruh korban Perang Dunia!"
+
+Pak Suryo di seberang layar tampak tenang, bahkan sedikit geli. "Ah, Pak Barnaby," katanya dengan nada sabar, seolah berbicara pada anak kecil yang baru belajar naik sepeda. "Sudahkah Bapak membaca *disclaimer* di bagian bawah halaman 7 brosur digital kami?"
+
+Barnaby mengerutkan kening. Ia membuka kembali file brosur itu, memperbesar tampilannya hingga 500%. Di sana, dengan huruf yang ukurannya mungkin hanya bisa dibaca oleh semut yang memakai kacamata baca, tertulis:
+
+*"Peringatan: 'Kekayaan' adalah istilah relatif. Efek Kapsul KayaRaya™ dapat bermanifestasi dalam berbagai bentuk keberuntungan non-moneter, termasuk namun tidak terbatas pada: peningkatan kharisma terhadap fauna urban tertentu (khususnya Felis catus dan Columba livia domestica), akurasi parkir paralel yang mendekati sempurna, kemampuan menemukan barang hilang milik orang lain (tapi bukan milik sendiri), diskon tak terduga untuk produk-produk yang tidak terlalu Anda butuhkan, dan potensi memenangkan hadiah hiburan dalam undian skala kecil. Efek samping tambahan mungkin mencakup rasa gatal ringan di daun telinga kiri saat bulan purnama dan keinginan tak tertahankan untuk merapikan rak supermarket. Produsen tidak bertanggung jawab atas interpretasi keliru mengenai 'kekayaan instan'. Tidak ada pengembalian uang."*
+
+Barnaby ternganga. Jadi, ini maksudnya "risiko minimal"? Bukan risiko kehilangan jiwa atau tumbal, tapi risiko menjadi magnet kucing profesional dan ahli parkir paralel yang bangkrut? Pak Suryo, sang narator kemakmuran yang tidak bisa dipercaya itu, hanya tersenyum simpul. "Lihat, Pak? Semuanya sudah dijelaskan. Bapak sekarang kaya akan pengalaman unik! Itu juga bentuk kekayaan, kan?"
+
+Barnaby menutup panggilan video itu dengan perasaan campur aduk antara marah, geli, dan keinginan kuat untuk membuka praktik konsultasi bagi orang-orang yang kehilangan kunci motor, karena entah kenapa, sejak menelan kapsul itu, ia selalu tahu di mana kunci motor orang lain berada. Kekayaan memang datang dalam bentuk yang paling tak terduga, terutama jika Anda membeli solusi instan dari iklan *pop-up*.
+
+---
+**Illustration:** "A bewildered man in a cheap office shirt, Barnaby, standing awkwardly on a busy city sidewalk while being inexplicably swarmed by dozens of cooing pigeons and stray cats rubbing against his legs, as confused pedestrians hurry past. One pigeon is attempting to perch on his head, holding a tiny, rolled-up scroll that looks suspiciously like a miniature financial report, while a cat proudly drops a lost car key at his feet. The overall mood is mundane chaos mixed with profound confusion."

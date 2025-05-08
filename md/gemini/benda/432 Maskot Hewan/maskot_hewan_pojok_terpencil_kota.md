@@ -1,0 +1,46 @@
+# Barnaby dan Takdir Lobak yang Terlupakan
+
+## Tentang Sudut yang Lebih Suka Dilupakan
+
+Di sebuah kota yang namanya, sejujurnya, tidak terlalu penting karena toh tidak ada yang akan mencarinya di peta wisata (kecuali mungkin kolektor perangko yang sangat spesifik mencari edisi terbatas bergambar pabrik pengolahan acar lobak lokal), terdapat sebuah sudut. Sudut ini bukanlah sudut yang menarik, seperti sudut jalan tempat kafe trendi berada atau sudut taman dengan patung pahlawan berkuda yang gagah (meskipun kudanya terlihat sedikit bosan). Tidak, ini adalah jenis sudut yang lahir dari perencanaan kota yang ceroboh dan kemudian ditinggalkan begitu saja, seperti anak tidak sah dari perselingkuhan antara departemen tata ruang dan departemen kebersihan yang sedang bertengkar.
+
+Secara resmi, tempat itu bernama "Plaza Aspirasi Milenial", sebuah nama yang dipilih oleh komite yang terdiri dari orang-orang yang terakhir kali merasa milenial adalah ketika mereka mencoba memahami cara kerja mesin faks. Namun, oleh segelintir penduduk lokal yang cukup sial untuk tinggal di dekatnya, tempat itu lebih dikenal sebagai "Lubang Kekecewaan" atau, lebih singkatnya, "Di Situ Tuh". Tempat ini memiliki satu bangku reyot yang secara permanen diduduki oleh lumut agresif, beberapa petak rumput yang menyerah pada kehidupan, dan sebuah plakat perunggu kecil yang memperingati "Insiden Lobak Terbang Tahun 1978"—sebuah peristiwa yang detailnya hilang ditelan waktu dan keengganan kolektif untuk mengingatnya.
+
+## Munculnya Mamalia yang Meragukan
+
+Ke dalam vakum eksistensial inilah Dewan Kota, dalam kebijaksanaannya yang tak terbatas (dan didorong oleh sisa anggaran akhir tahun yang harus dihabiskan sebelum hangus), memutuskan untuk menyuntikkan... kehidupan. Atau setidaknya, sesuatu yang menyerupainya dalam bentuk kostum bulu sintetis. Mereka memutuskan bahwa Plaza Aspirasi Milenial membutuhkan maskot. Setelah perdebatan sengit yang melibatkan argumen tentang relevansi historis, daya tarik universal, dan ketersediaan kostum ukuran dewasa dengan harga diskon, pilihan jatuh pada seekor berang-berang.
+
+Mengapa berang-berang? Tidak ada yang tahu pasti. Kota itu tidak memiliki sungai yang signifikan, bendungan terdekat adalah bendungan imajiner di pikiran seorang insinyur pensiunan, dan satu-satunya hubungan kota dengan air adalah genangan misterius yang muncul di depan kantor pos setiap kali gerimis. Tapi, berang-beranglah yang terpilih. Namanya Barnaby si Berang-berang Bimbang. Kebimbangan itu bukan bagian dari karakter resminya, melainkan hasil dari desain kepala kostum yang buruk, membuatnya tampak selalu menunduk dengan ekspresi ragu-ragu yang permanen, seolah sedang mempertimbangkan kembali semua pilihan hidupnya hingga saat itu.
+
+Di dalam kostum Barnaby ada seorang pria bernama Kevin. Kevin bukanlah orang yang optimis secara alami. Pekerjaan sebelumnya termasuk penguji ketahanan sofa (yang berakhir dengan cedera punggung ringan dan kebencian mendalam pada pola bunga-bunga) dan penulis slogan untuk perusahaan biskuit anjing (yang membuatnya mempertanyakan arti komunikasi). Menjadi Barnaby si Berang-berang Bimbang di Plaza Aspirasi Milenial terasa seperti puncak logis dari serangkaian keputusan karier yang meragukan.
+
+## Rutinitas yang Menghancurkan Jiwa
+
+Hari-hari Kevin sebagai Barnaby diisi dengan... kehampaan. Dia akan berdiri di tengah plaza, kadang-kadang melambai dengan lesu ke arah mobil yang lewat terlalu cepat untuk menyadari kehadirannya, kadang-kadang mencoba menari kecil (sebuah aktivitas yang sangat dibatasi oleh desain kostum yang kaku dan martabatnya yang tersisa). Satu-satunya interaksi regulernya adalah dengan Nyonya Periwinkle, seorang wanita tua yang setiap sore datang untuk memberi makan merpati-merpati tak kasatmata dengan remah-remah roti yang juga tak kasatmata.
+
+"Burung-burung ini sangat menghargaimu, Nak Berang-berang," kata Nyonya Periwinkle suatu hari, sambil melemparkan sejumput udara ke arah kaki Kevin. "Mereka bilang bulumu terlihat sangat lembut hari ini."
+
+Kevin, dari dalam kepala berang-berang yang pengap dan berbau seperti kaus kaki bekas, hanya bisa bergumam sesuatu yang terdengar seperti persetujuan yang tercekik. Dia tidak yakin apakah harus lebih khawatir tentang kondisi mental Nyonya Periwinkle atau fakta bahwa dia mulai memahami apa yang 'dikatakan' merpati imajiner itu.
+
+Namun, bukan kesepian atau percakapan dengan lansia yang agak eksentrik yang menjadi sumber utama kegelisahan Kevin. Bukan pula fakta bahwa gajinya nyaris tidak cukup untuk menutupi biaya sewa dan kecintaannya pada keripik kentang rasa keju impor. Masalah sebenarnya, yang menggerogoti jiwanya sedikit demi sedikit setiap hari, terletak sekitar satu meter di bawah dagu kostumnya. Ritsletingnya macet.
+
+Ini bukan ritsleting biasa. Ini adalah ritsleting industrial besar yang dirancang untuk menahan tekanan menjadi maskot kota, tapi entah bagaimana macet tepat di posisi paling canggung: setengah terbuka di bagian selangkangan. Setiap gerakan, setiap lambaian, setiap tarian kecil yang dipaksakan, membawa risiko bencana ritsleting total. Kevin hidup dalam ketakutan konstan bahwa suatu hari, di depan... yah, di depan Nyonya Periwinkle dan merpati-merpati halusinatifnya, ritsleting itu akan menyerah, memperlihatkan celana dalamnya kepada dunia (atau setidaknya kepada sudut dunia yang sangat tidak peduli itu).
+
+## Klimaks Lobak yang Tak Terhindarkan
+
+Hari itu dimulai seperti hari-hari lainnya: langit kelabu, aroma samar acar lobak dari pabrik di kejauhan, dan perasaan putus asa yang familier. Kevin, sebagai Barnaby, berdiri di posnya, mencoba mengabaikan rasa gatal di bawah ekor palsunya dan ketakutan yang mengintai di ritsletingnya. Nyonya Periwinkle sedang bercakap-cakap dengan penuh semangat dengan seekor merpati imajiner yang tampaknya baru saja kembali dari liburan panjang di selatan.
+
+Tiba-tiba, Kevin merasakannya. Sensasi kecil yang mengerikan. Gigi ritsleting itu bergeser sepersekian milimeter ke bawah. Panik melandanya. Dia harus memperbaikinya. Sekarang. Dengan gerakan yang kikuk dan putus asa, dia mencoba meraih ritsleting itu melalui lapisan bulu tebal, membungkuk dengan cara yang tidak mungkin dilakukan oleh berang-berang sungguhan (atau manusia yang menghargai tulang punggungnya).
+
+Dan saat itulah takdir—atau mungkin hanya hukum gravitasi dan keseimbangan yang buruk—turut campur. Kakinya tersandung sesuatu yang keras dan rendah. Plakat perunggu "Insiden Lobak Terbang Tahun 1978". Dengan pekikan tertahan yang hilang di dalam kepala kostum, Barnaby si Berang-berang Bimbang jatuh tersungkur ke depan.
+
+Ada suara robekan yang memilukan. Bukan hanya kain, tapi juga sisa-sisa harga diri Kevin. Kostum itu robek tepat di bagian yang paling dia takuti. Dan saat dia terbaring di tanah, seperti mamalia semi-akuatik yang terdampar di lautan kekecewaan, celana dalamnya—celana boxer berwarna cerah dengan motif... lobak kecil yang ceria—terpampang jelas bagi siapa saja yang kebetulan melihat.
+
+Dan kebetulan, ada yang melihat. Bartholomew Quill, satu-satunya jurnalis dari "The Daily Mundane", surat kabar lokal yang oplahnya terus menurun, sedang berada di sana. Mobilnya mogok tepat di depan Plaza Aspirasi Milenial. Awalnya dia mengabaikan maskot berang-berang itu, menganggapnya sebagai halusinasi akibat terlalu banyak minum kopi basi. Tapi pemandangan berang-berang raksasa yang jatuh dan memperlihatkan celana dalam bermotif lobak? Itu berita.
+
+Keesokan harinya, "The Daily Mundane" terbit dengan berita utama yang sensasional: "MASKOT KOTA TERSANDUNG SEJARAH LOBȦK, MEMPERLIHATKAN... AKAR MASALAHNYA?". Foto Barnaby yang terkapar dengan celana dalam lobaknya menjadi viral (setidaknya dalam skala kota kecil itu). Plaza Aspirasi Milenial mendadak ramai dikunjungi orang-orang yang ingin berfoto selfie dengan plakat keramat itu dan mencoba membayangkan pemandangan celana dalam yang kini legendaris.
+
+Kevin dipecat, tentu saja. Tapi anehnya, dia tidak merasa terlalu sedih. Ada semacam kelegaan dalam bencana publik itu. Setidaknya sekarang dia tidak perlu khawatir tentang ritsleting sialan itu lagi. Dan siapa tahu, mungkin ada pasar untuk mantan maskot berang-berang yang terkenal karena celana dalam lobaknya. Dunia ini, bagaimanapun juga, adalah tempat yang sangat, sangat aneh.
+
+---
+**Illustration:** "A wide, slightly distorted angle view of a desolate, poorly maintained city square named 'Plaza Aspirasi Milenial'. In the center, a man in a slightly shabby, perpetually worried-looking beaver mascot costume (Barnaby) has tripped over a small bronze plaque on the ground. He's sprawled face-down, the back of his costume ripped open, revealing brightly colored boxer shorts covered in a pattern of cheerful little radishes. An elderly lady nearby (Nyonya Periwinkle) is obliviously scattering imaginary crumbs for imaginary pigeons. In the background, a lone, bewildered-looking journalist with a notepad is staring at the scene, his broken-down car visible at the edge of the frame. The overall mood is absurdly pathetic and comical, with a slightly grey, mundane color palette except for the shockingly vibrant radish boxers."

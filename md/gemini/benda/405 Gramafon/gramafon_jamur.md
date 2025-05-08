@@ -1,0 +1,52 @@
+# Piringan Hitam Berjamur Bernyanyi Lirih
+
+## Sebuah Penemuan yang Mengganggu Harmoni Pagi
+
+Barnaby Klump adalah tipe pria yang jadwal paginya lebih kaku daripada kemeja baru yang disetrika dengan uap dari ketel lokomotif. Pukul 06:17, teh Earl Grey (dua gula, sedikit susu, diaduk tiga kali searah jarum jam, satu kali berlawanan arah). Pukul 06:28, menyemir sepatu pantofel cokelatnya (yang kiri dulu, selalu). Dan tepat pukul 07:00, momen sakral: memutar piringan hitam di gramofon His Master's Voice model 1927 kesayangannya. Gramofon itu bukan sekadar benda, itu adalah mesin waktu yang hanya bisa memutar satu arah: menuju nostalgia yang mahal dan sedikit berdebu.
+
+Pagi itu, pilihan jatuh pada Simfoni Kelima Beethoven, direkam oleh Orkestra Pensiunan Tukang Ledeng Berlin pada tahun 1931. Rekaman langka yang ia dapatkan setelah mengalahkan seorang duda kaya raya dalam lelang online yang sengit, menggunakan taktik psikologis tingkat tinggi (yaitu, menawar satu sen lebih tinggi di detik terakhir sambil menahan napas). Namun, saat jarum gramofon hendak menyentuh alur hitam mengkilap itu, sesuatu yang mengerikan merusak ritual paginya. Sesuatu yang berwarna kehijauan, sedikit berlendir, dan tampak sangat, sangat tidak pada tempatnya.
+
+Di permukaan piringan hitam kesayangannya, tepat di antara *Allegro con brio* dan *Andante con moto*, tumbuh sepetak... jamur. Bukan jamur portobello yang ramah untuk sarapan, atau jamur truffle yang dihargai lebih mahal dari organ dalam manusia di pasar gelap, melainkan jenis jamur yang tampak seperti hasil eksperimen sains yang gagal total di laboratorium sekolah menengah yang kekurangan dana.
+
+Barnaby membeku. Otaknya, yang biasanya beroperasi dengan presisi jam Swiss murahan, kini terasa seperti bubur gandum yang terlalu lama dimasak. Jamur? Di piringan hitamnya? Ini adalah pelanggaran terhadap segala sesuatu yang ia yakini suci. Ini seperti menemukan coretan spidol permanen di Mona Lisa, atau kecoak menari tango di atas kue pengantin kerajaan. Kepanikan mulai menjalari pembuluh darahnya seperti miselium jamur itu sendiri.
+
+## Misteri Miselium Musikal
+
+Setelah fase penyangkalan ("Ini pasti hanya debu... debu yang agak bertekstur... dan hidup"), Barnaby mencoba membersihkannya. Dengan hati-hati, menggunakan kuas bulu unta yang biasa ia gunakan untuk membersihkan debu imajiner dari tutup gramofon, ia menyapu permukaan piringan hitam. Hasilnya? Jamur itu tampak sedikit terganggu, mungkin tersinggung, lalu entah bagaimana terlihat *lebih besar*.
+
+Logika Barnaby, yang sudah terlanjur keluar jalur, kini memutuskan untuk mengambil jalan memutar yang sangat aneh. "Mungkin," pikirnya, dengan tingkat keyakinan yang mengkhawatirkan, "jika aku memutarnya, getarannya akan... mengusir jamur itu?" Ini adalah jenis pemikiran yang biasanya muncul tepat sebelum seseorang secara tidak sengaja membakar dapur atau meluncurkan dirinya ke orbit dengan kursi kantor yang dimodifikasi.
+
+Dengan tangan gemetar, ia meletakkan jarum gramofon di atas piringan hitam berjamur itu. Bukannya ledakan simfoni agung Beethoven yang ia harapkan, yang keluar dari corong kuningan gramofon adalah suara yang sama sekali berbeda. Suara dengungan rendah, beresonansi, hampir seperti paduan suara biarawan Gregorian yang sedang mencoba meniru suara mesin pemotong rumput rusak, atau mungkin sekumpulan lebah yang mengikuti audisi untuk opera tapi lupa liriknya. Suara itu aneh, sedikit melankolis, dan sama sekali bukan karya Ludwig van Beethoven, kecuali jika sang komposer legendaris itu diam-diam memiliki hobi sampingan sebagai peniru suara dengungan interdimensional.
+
+Putus asa, Barnaby mencari bantuan profesional. Bukan detektif swasta atau pengusir hantu, melainkan Dr. Renata Spore, seorang ahli mikologi lokal yang reputasinya dibangun di atas kemampuannya mengidentifikasi jamur pada keju basi dari jarak lima meter. Kantor Dr. Spore lebih mirip gudang kompos daripada laboratorium ilmiah, dipenuhi toples-toples berisi gumpalan berbulu aneka warna yang mungkin suatu hari akan menyelamatkan dunia atau sekadar menyebabkan wabah baru.
+
+"Jamur... di piringan hitam?" tanya Dr. Spore, menatap Barnaby seolah dia baru saja mengaku bahwa hamster peliharaannya bisa meramal cuaca. "Menarik. Maksudku, secara teoritis mungkin saja spora mendarat di sana, tapi biasanya mereka lebih suka tempat lembap seperti kaus kaki bekas atau sudut kamar mandi yang terlupakan."
+
+Setelah memeriksa sampel jamur dengan mikroskop yang tampaknya disatukan dari suku cadang radio transistor bekas, Dr. Spore mendecakkan lidahnya. "Hmm, ini aneh. Strukturnya tidak dikenal. Mungkin spesies baru. Bagaimana kalau kita namai *Mycena phonographica*? Kedengarannya ilmiah." Dia tampak lebih tertarik pada prospek menamai spesies baru daripada misteri suara aneh itu. "Mengenai suara itu," lanjutnya sambil menguap, "mungkin getaran dari gramofon beresonansi dengan struktur sel jamur. Atau mungkin Anda hanya perlu membersihkan telinga Anda."
+
+## Masyarakat Pelestari Harmoni Fungal
+
+Merasa tidak puas dengan penjelasan yang terlalu rasional (dan sedikit menghina pendengarannya), Barnaby kembali ke satu-satunya tempat di mana kegilaannya mungkin bisa dipahami: internet. Di sebuah forum kolektor gramofon antik yang begitu terpencil hingga lalu lintas hariannya terdiri dari Barnaby sendiri, satu pengguna anonim bernama "VinylVortex", dan sekitar dua puluh bot spam yang menawarkan pil pembesar bagian tubuh acak, ia menemukan sebuah utas samar berjudul "Fenomena Fungal Akustik".
+
+Utas itu membawanya ke sebuah situs web yang dirancang dengan estetika Geocities tahun 1998, lengkap dengan teks berkedip dan gambar jamur animasi yang berputar-putar. Situs itu milik "Masyarakat Pelestari Harmoni Fungal" (MPHF), sebuah kelompok yang mengklaim mempelajari "interaksi sonik antara miselium dan media rekaman analog." Kedengarannya seperti sesuatu yang ditemukan di bagian fiksi ilmiah toko buku bekas yang berjamur.
+
+Dengan rasa ingin tahu yang kini mengalahkan rasa jijiknya pada jamur, Barnaby menghadiri pertemuan mingguan MPHF. Pertemuan itu diadakan di ruang bawah tanah sebuah toko reparasi radio tua yang baunya seperti campuran debu, solder timah, dan keputusasaan samar. Ruangan itu diterangi oleh beberapa bola lampu pijar redup yang sepertinya akan segera menyerah pada kehidupan. Anggota MPHF adalah kumpulan individu yang membuat para peserta konvensi penggemar fiksi ilmiah terlihat seperti bankir Wall Street. Ada seorang wanita paruh baya yang mengenakan topi berbentuk jamur payung, seorang pria muda dengan kacamata tebal yang terus bergumam tentang "frekuensi miselial", dan pemimpin mereka, seorang pria jangkung kurus dengan janggut runcing bernama Profesor Alistair Grimfang (Barnaby sangat curiga nama aslinya adalah Kevin dan dia bekerja di bagian pajak).
+
+"Ah, Tuan Klump!" sambut Profesor Grimfang dengan antusiasme yang sedikit berlebihan. "Kami mendengar tentang spesimen *phonographica* Anda! Sungguh penemuan yang luar biasa!"
+
+Menurut Profesor Grimfang dan pengikutnya yang sama eksentriknya, *Mycena phonographica* bukanlah jamur biasa. Itu adalah 'bio-akustik resonator' – organisme yang menyerap dan menyimpan getaran suara dari lingkungannya, lalu 'memainkannya kembali' dalam bentuk dengungan harmonik ketika dirangsang oleh frekuensi yang tepat, seperti getaran jarum gramofon. "Jamur Anda tidak hanya tumbuh di piringan hitam Beethoven," jelas Grimfang dengan mata berbinar, "ia *mengingat* suara-suara lain yang pernah direkam atau diputar di dekatnya! Mungkin suara pemilik sebelumnya, percakapan di ruangan itu, bahkan... oh, kemungkinannya tak terbatas!"
+
+MPHF ingin 'memanen' suara dari jamur Barnaby, menggunakan peralatan aneh yang melibatkan garpu tala raksasa, mikrofon yang terbuat dari kaleng biskuit, dan sesuatu yang tampak mencurigakan seperti pengering rambut yang dimodifikasi.
+
+## Simfoni yang Hilang dan Keraguan yang Tersisa
+
+Barnaby berada di persimpangan jalan. Di satu sisi, piringan hitam Beethoven-nya yang berharga. Di sisi lain, kemungkinan bahwa jamur di piringan hitamnya adalah semacam perpustakaan suara supernatural yang dikelola oleh sekelompok orang aneh di ruang bawah tanah. Pilihan yang sulit, terutama sebelum sarapan.
+
+Kembali ke rumah, Barnaby memutuskan untuk melakukan satu percobaan terakhir. Dia meletakkan piringan hitam itu di gramofon, menarik napas dalam-dalam, dan menurunkan jarumnya. Dengungan aneh itu kembali memenuhi ruangan. Tapi kali ini, Barnaby mendengarkan dengan saksama. Sangat saksama. Dan di tengah dengungan rendah itu, dia bersumpah... dia bersumpah dia mendengar sesuatu yang lain. Gumaman samar, hampir tak terdengar. Mirip suara kakek buyutnya, Archibald Klump, pria yang awalnya membeli gramofon ini pada tahun 1928 dan memiliki kebiasaan bergumam tentang harga teh dan politisi yang tidak kompeten. Apakah ini nyata? Atau apakah pikirannya, yang sudah tertekan oleh jamur dan perkumpulan aneh, akhirnya memutuskan untuk berlibur permanen dari kenyataan?
+
+Dengan berat hati, Barnaby membuat keputusan. Dia tidak bisa menyerahkan piringan hitamnya – atau kewarasannya – kepada MPHF. Menggunakan ramuan ampuh yang terdiri dari cuka apel organik, air mineral dari mata air pegunungan terpencil (yang sebenarnya air keran biasa), dan beberapa tetes air mata penyesalan kolektor, dia dengan hati-hati membersihkan jamur itu hingga tak bersisa.
+
+Dia memutar piringan hitamnya lagi. Kali ini, Simfoni Kelima Beethoven mengalun dengan megah, tanpa gangguan dengungan misterius. Semuanya kembali normal. Atau hampir. Karena sekarang, setiap kali Barnaby mendengarkan orkestra agung itu, dia merasa ada sesuatu yang hilang. Kekosongan sonik di tempat dengungan itu dulu berada. Dan terkadang, di tengah malam yang sunyi, ketika dia melirik ke sudut kamar mandinya di mana sedikit jamur hitam biasa tumbuh di nat keramik, dia tidak bisa menahan perasaan bahwa jamur itu sedang... mendengarkan. Atau mungkin, hanya mungkin, bersiap untuk menyanyikan sebuah lagu.
+
+---
+**Illustration:** "A quirky, slightly distressed man in old-fashioned pajamas (Barnaby Klump) nervously peering at a vintage gramophone. On the spinning vinyl record, a small patch of bizarre, glowing green mushroom is growing. The gramophone's horn emits faint, wavy sound lines that look suspiciously like musical notes mixed with fungal spores. The room is cluttered with vinyl records and antique furniture, casting long, slightly eerie shadows. The overall style is whimsical and absurd, reminiscent of a slightly unsettling storybook."

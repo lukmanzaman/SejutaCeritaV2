@@ -1,0 +1,42 @@
+# Risalah Bawah Tanah Tentang Cacing dan Pipa Bocor
+
+## Mengenai Spesies yang Kurang Dihargai dan Habitatnya yang Lembap
+
+Profesor Alistair Crumble, seorang pria yang dedikasinya pada studi invertebrata tanah hanya disaingi oleh kecenderungannya menumpahkan teh di atas catatan penelitiannya yang paling penting, berpendapat bahwa gorong-gorong kota adalah ekosistem yang paling diremehkan di planet ini. Tentu, tempat itu bau, gelap, dan secara umum dianggap sebagai tempat di mana harapan dan kaus kaki yang hilang pergi untuk mati. Tapi bagi Profesor Crumble, itu adalah laboratorium raksasa yang penuh keajaiban berlumpur. Terutama, keajaiban itu berbentuk *Lumbricus cloacae metropolitanus*, atau yang ia sebut dengan penuh kasih sayang (dan sedikit tidak akurat secara taksonomi) sebagai "Cacing Selokan Agung".
+
+Spesies ini, menurut catatan Crumble yang sebagian besar bernoda teh, unik. Tidak seperti sepupu mereka yang lebih beruntung dan menghirup udara segar di taman pinggiran kota, Cacing Selokan Agung telah beradaptasi dengan kehidupan di tengah aliran limbah domestik, sisa-sisa makanan cepat saji yang dipertanyakan, dan sesekali ban sepeda yang entah bagaimana berhasil sampai di sana. Mereka memiliki kulit yang lebih tebal, selera makan yang lebih... eklektik, dan, menurut teori terbaru Crumble yang belum teruji (karena siapa yang mau mendanai penelitian cacing selokan?), kemampuan navigasi sonik rudimenter menggunakan getaran pipa.
+
+"Mereka bukan sekadar cacing," gumam Profesor Crumble pada dirinya sendiri suatu Selasa pagi yang lembap, saat ia menggantung terbalik di lubang got di Jalan Kenanga nomor 7, dilengkapi dengan helm penambang, jaring kupu-kupu (untuk alasan yang hanya dia yang tahu), dan antusiasme yang menular (setidaknya bagi dirinya sendiri). "Mereka adalah arsitek senyap dunia bawah kita, insinyur ekologi yang bekerja tanpa lelah di kedalaman yang terlupakan!" Kameranya, yang tahan air dan mungkin tahan kiamat kecil, berkedip, mengabadikan gumpalan coklat menggeliat yang bagi orang lain mungkin tampak seperti... yah, gumpalan coklat menggeliat.
+
+## Fenomena Gerombolan Sinkron dan Bau Aneh yang Tak Terjelaskan
+
+Penelitian Profesor Crumble memasuki fase menarik ketika ia mulai mengamati apa yang disebutnya "Fenomena Gerombolan Sinkron". Pada waktu-waktu tertentu, biasanya antara pukul 02:00 dan 03:00 dini hari (saat lalu lintas pipa sedang sepi), Cacing Selokan Agung akan berkumpul dalam formasi spiral yang anehnya presisi di sekitar sambungan pipa tertentu. Mereka akan menggeliat serempak, hampir seperti sedang melakukan tarian ritual yang lambat dan berlumpur.
+
+"Luar biasa!" seru Crumble, nyaris menjatuhkan buku catatannya ke dalam aliran yang meragukan di bawah. "Apakah ini bentuk komunikasi? Pertukaran feromon kompleks? Atau mungkin... semacam parlemen cacing?" Imajinasinya, yang sudah cukup liar, mulai berpacu lebih kencang dari aliran air setelah hujan deras.
+
+Bersamaan dengan pengamatan ini, muncul gelombang keluhan dari penduduk di atas tanah. Bukan keluhan biasa tentang tagihan pajak atau tetangga yang memutar musik dangdut terlalu keras. Ini adalah keluhan tentang bau. Bau aneh, manis yang memuakkan, seperti campuran buah busuk dan kaus kaki basah yang dilupakan di tas olahraga selama sebulan. Bau itu tampaknya paling kuat di sekitar area di mana Crumble mengamati Gerombolan Sinkron.
+
+Tentu saja, Departemen Sanitasi dan Tata Saluran Kota (DSPSK), sebuah entitas birokrasi yang bergerak dengan kecepatan lempeng tektonik yang sedang malas, menanggapi keluhan tersebut dengan efisiensi khas mereka. Mereka mengirim tim inspeksi yang terdiri dari dua orang: Pak Budi, yang lebih tertarik pada teka-teki silang di koran paginya, dan Pak Joko, yang tampaknya percaya bahwa semua masalah gorong-gorong dapat diselesaikan dengan menyemprotkan lebih banyak pewangi beraroma pinus. Mereka kembali dengan laporan setebal dua halaman (termasuk halaman sampul dan daftar isi) yang menyimpulkan bahwa baunya "tidak dapat ditentukan sumbernya" dan mungkin disebabkan oleh "faktor musiman tak terduga" atau "kemungkinan kelelawar yang salah belok".
+
+## Terobosan Jamur dan Kebenaran yang Lengket
+
+Profesor Crumble, tentu saja, tidak puas. Dia tahu cacing-cacingnya terlibat, entah bagaimana. Dia kembali ke catatan-catatannya, mengabaikan noda teh dan coretan-coretan tak terbaca. Di salah satu catatan kaki yang hampir terlupakan, yang ditulisnya berbulan-bulan lalu saat meneliti komposisi dinding gorong-gorong, ada penyebutan singkat tentang *Mycelium fetidus subterraneus*, sejenis jamur lendir berwarna oranye terang yang tumbuh subur pada endapan lemak dan sabun. Detail ini tampak tidak penting saat itu, hanya satu lagi organisme aneh di habitat yang aneh.
+
+Namun, sekarang, sesuatu mengkliknya di benak Crumble yang dipenuhi cacing. Dia ingat pernah melihat lapisan tipis jamur oranye ini di dekat area Gerombolan Sinkron. Bagaimana jika... bagaimana jika jamur itu bereaksi terhadap sesuatu yang baru di lingkungan gorong-gorong? Sesuatu yang juga menarik perhatian para cacing?
+
+Dengan semangat baru (dan sepasang sepatu bot karet baru), Crumble kembali ke bawah tanah. Kali ini, dia membawa peralatan pengambil sampel. Dia dengan hati-hati mengumpulkan sampel jamur oranye, lumpur di sekitarnya, dan beberapa Cacing Selokan Agung yang tampak sangat sibuk (atau setidaknya, menggeliat dengan tujuan tertentu).
+
+Analisis di laboratorium daruratnya (yang juga berfungsi sebagai dapur dan kadang-kadang kamar tidur) mengungkapkan kebenaran yang lengket dan agak berbau. Jamur *Mycelium fetidus subterraneus* biasanya tidak berbahaya, bahkan mungkin sedikit membosankan dalam skala keanehan gorong-gorong. Namun, ketika terpapar pada senyawa kimia tertentu – senyawa yang tidak biasa ditemukan di limbah domestik normal – jamur itu mengalami reaksi metabolisme yang eksplosif. Ia mulai mengeluarkan gas volatil dengan bau manis yang memuakkan. Senyawa kimia pemicu itu? Pelarut industri ilegal yang, setelah ditelusuri lebih lanjut oleh Crumble (dengan bantuan peta saluran pembuangan tua dan sedikit keberuntungan), ternyata bocor dari pipa pembuangan tersembunyi milik sebuah pabrik tekstil di dekatnya yang selama ini mengklaim hanya memproduksi taplak meja ramah lingkungan.
+
+Dan para cacing? Mereka tidak sedang menari atau berparlemen. Mereka tertarik pada produk sampingan reaksi jamur, semacam nektar kimiawi bagi selera mereka yang aneh. Gerombolan Sinkron bukanlah ritual cerdas, melainkan pesta pora cacing yang tak disengaja, dipicu oleh polusi industri. Mereka bukan penyebab masalah, melainkan indikatornya – bel alarm berlumpur yang menggeliat.
+
+## Kesimpulan yang Tidak Terlalu Memuaskan
+
+Profesor Crumble, dengan data tak terbantahkan (meskipun sedikit berlendir), mempresentasikan temuannya kepada DSPSK. Dia membayangkan dirinya sebagai pahlawan tanpa tanda jasa, penyelamat ekologi bawah tanah.
+
+Respons DSPSK sungguh... birokratis. Setelah rapat internal selama tiga minggu dan pertukaran memo antar departemen yang melibatkan setidaknya lima jenis formulir berbeda, mereka memutuskan tindakan. Bukan dengan menutup pabrik ilegal itu (itu akan melibatkan terlalu banyak dokumen hukum). Bukan dengan membersihkan kebocoran (itu terlalu mahal). Sebaliknya, mereka memutuskan untuk meluncurkan "Program Pengendalian Jamur Gorong-gorong Skala Kota" menggunakan fungisida baru yang kuat, yang menurut brosurnya, "efektif membunuh 99,9% kehidupan jamur" (dan mungkin juga 99,9% kehidupan lainnya secara tidak sengaja).
+
+Profesor Crumble hanya bisa menghela napas saat melihat truk-truk penyemprot besar berbaris di sepanjang Jalan Kenanga. Di bawah sana, di kegelapan yang lembap, Cacing Selokan Agung, yang tidak menyadari drama birokrasi di atas mereka, mungkin bertanya-tanya ke mana perginya "nektar" oranye favorit mereka. Mereka kembali menggali lumpur, memproses limbah, menjadi arsitek senyap dunia bawah, tidak peduli pada bau, kebocoran, atau fungisida baru yang aneh. Bagi mereka, itu hanyalah hari Selasa lainnya di gorong-gorong.
+
+---
+**Illustration:** "A slightly mad-looking elderly professor in a stained lab coat and miner's helmet, peering excitedly into a manhole. Below, in the dimly lit sewer pipe filled with murky water and strange orange fungi, several large, earthworm-like creatures are depicted gathering in a comical spiral formation around a leaking pipe joint, oblivious to the absurdity of their situation."

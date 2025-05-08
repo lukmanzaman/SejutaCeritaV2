@@ -1,0 +1,52 @@
+# Kayu Keramat Pengusir Sendawa
+
+### Prolog Mengenai Angin dan Akar-akaran
+
+Di Desa Sukasendawa, sebuah tempat yang namanya terdengar seperti keluhan pencernaan kronis, angin bukan sekadar fenomena meteorologi. Angin di sini adalah entitas dengan kepribadian kompleks, kadang berhembus sepoi-sepoi menggoda jemuran, kadang meraung seperti kerbau salah makan cabai, dan yang paling sering, menyelinap masuk ke tubuh warga tanpa permisi, menyebabkan kondisi yang secara medis dikenal sebagai "masuk angin", namun oleh warga Sukasendawa dianggap sebagai kutukan leluhur yang lupa diberi sesajen kopi pahit.
+
+Penangkal utama fenomena gaib-tapi-sebenarnya-biasa-saja ini adalah jamu. Bukan sembarang jamu, melainkan Jamu Anti-Masuk Angin Cap Angin Ribut racikan Pak Bejo. Pak Bejo, seorang pria paruh baya yang senyumnya selebar daun talas dan keyakinannya pada jamu lebih kokoh dari pondasi kantor kelurahan, mewarisi resep ini dari kakek buyutnya, yang konon mendapatkan ilham setelah tersesat di hutan selama tiga hari dan hanya makan lumut serta harapan. Resep ini tertulis dalam sebuah kitab lontar usang yang separuh halamannya sudah dimakan rayap sastrawan, menyisakan instruksi samar dan gambar-gambar yang lebih mirip coretan anak TK ketimbang panduan medis.
+
+Masalahnya, kitab tersebut (atau sisa-sisa kejayaannya) menegaskan satu hal dengan sangat jelas: jamu ini hanya akan mencapai potensi maksimalnya—mengusir angin hingga ke akar-akarnya dan mungkin mengembalikan ingatan masa lalu yang terlupakan—jika direbus menggunakan kayu bakar spesifik. Bukan sembarang kayu, tapi Kayu Sengon Berbisik. Kayu ini, menurut legenda desa yang lebih sering direvisi daripada anggaran belanja negara, hanya tumbuh di lereng Gunung Merdu yang curam, dijaga oleh sekawanan monyet pencinta dangdut koplo yang terkenal galak jika playlist mereka diganggu.
+
+### Ekspedisi Tutup Botol dan Birokrasi Stempel
+
+Pak Bejo menatap gentong jamunya yang kosong dengan tatapan seorang jenderal yang kehabisan amunisi di tengah perang melawan sendawa. Stok Kayu Sengon Berbisiknya sudah ludes. Para pelanggan, terutama Bu Susi—wanita yang volume keluhannya bisa menyaingi pengeras suara masjid—mulai menunjukkan gejala putus jamu: bersendawa lebih sering, mengeluh pusing tujuh keliling (meski baru berjalan tiga langkah), dan menyalahkan konstelasi bintang atas nasib buruk mereka.
+
+"Ini darurat nasional, eh, darurat kedesaan!" gumam Pak Bejo pada dirinya sendiri, sambil memoles koleksi tutup botol limun soda cap Badak Ngamuk miliknya. Koleksi ini, yang ia kumpulkan sejak masa mudanya yang penuh gejolak hormonal dan minuman bersoda, adalah satu-satunya harta berharga yang ia miliki selain kitab lontar yang hampir punah itu. Menurut seorang petualang eksentrik yang pernah singgah di desa (dan kemudian menghilang setelah mencoba berenang di sumur tua), monyet-monyet Gunung Merdu memiliki ketertarikan aneh pada benda-benda berkilau dan bulat, terutama jika bunyinya *'cesss'* saat dibuka.
+
+Maka, dimulailah ekspedisi paling absurd dalam sejarah Desa Sukasendawa. Pak Bejo, berbekal sekarung tutup botol limun, seutas tali tambang yang lebih sering dipakai menjemur kasur, dan doa restu dari kucing belangnya, mendaki Gunung Merdu. Perjalanan itu sendiri layak menjadi epik tersendiri, melibatkan adu pandang dengan ular sawah yang sedang meditasi, tersandung akar pohon yang dendam kesumat, dan nyaris tergelincir ke jurang gara-gara menginjak kulit pisang yang—anehnya—bermerek impor.
+
+Pertemuannya dengan monyet-monyet penjaga kayu berlangsung lebih mirip negosiasi pasar loak daripada konfrontasi epik. Pak Bejo meletakkan sekarung tutup botol di depan pemimpin monyet (yang dikenali dari jambulnya yang paling necis), lalu mundur perlahan sambil bersiul lagu "Kopi Dangdut". Ajaibnya, para monyet tampak tertarik. Mereka memeriksa tutup botol itu satu per satu, memutarnya, menggigitnya, lalu saling berbisik (atau mungkin hanya saling garuk kutu) sebelum akhirnya membiarkan Pak Bejo mengambil beberapa potong Kayu Sengon Berbisik yang tergeletak tak berdaya. Kayu itu sendiri tampak biasa saja, sedikit lebih pucat dari kayu sengon biasa, dan jika didekatkan ke telinga, terdengar suara *'ssshhh'* samar, mirip suara radio rusak atau bisikan konspirasi antar rayap.
+
+Namun, rintangan belum berakhir. Membawa kayu bakar dari hutan memerlukan izin resmi dari kantor kelurahan, lengkap dengan stempel basah berbentuk terong penyet. Pak Lurah, seorang pria yang menganggap birokrasi sebagai bentuk seni tertinggi, memeriksa kayu bawaan Pak Bejo dengan curiga. "Kayu Sengon Berbisik?" tanyanya, alis terangkat. "Belum ada formulir khusus untuk jenis kayu ini. Bagaimana kalau kita kategorikan saja sebagai 'Kayu Lain-lain Dengan Potensi Bunyi Mencurigakan'?" Setelah perdebatan sengit mengenai klasifikasi kayu dan tiga kali ganti materai, Pak Bejo akhirnya mendapatkan surat izin yang lebih mirip sertifikat tanah daripada izin angkut kayu bakar.
+
+### Pesta Rebus dan Efek Samping Linguistik
+
+Kembali ke gubuk jamunya, Pak Bejo memulai ritual merebus dengan khidmat. Api dari Kayu Sengon Berbisik menyala dengan warna jingga keunguan yang aneh, mengeluarkan asap yang berbau seperti campuran lavender, kaus kaki basah, dan sedikit penyesalan masa lalu. Suara *'ssshhh'* dari kayu itu kini terdengar lebih jelas, seolah-olah kayu itu sedang membocorkan rahasia alam semesta atau sekadar mengeluhkan nasibnya menjadi bahan bakar jamu.
+
+Gentong jamu bergolak. Aroma rempah-rempah—jahe, kunyit, temulawak, dan beberapa akar tak dikenal yang instruksinya tertulis di bagian kitab yang dimakan rayap—bercampur dengan asap ungu misterius. Pak Bejo mengaduk ramuannya sambil menggumamkan mantra dari kitab (yang sebagian besar isinya ia improvisasi karena tulisannya sudah pudar).
+
+Gelas pertama ia teguk sendiri, sebagai uji coba dan bentuk dedikasi pada profesinya. Rasanya… aneh. Seperti minum air hangat yang baru dipakai merendam kaos kaki bekas, tapi dengan sentuhan akhir rasa mint dan sedikit sengatan listrik di ujung lidah. Efeknya tidak langsung terasa. Namun, lima menit kemudian, saat Bu Susi datang dengan keluhan masuk angin level siaga satu, Pak Bejo menyapanya bukan dengan "Selamat pagi, Bu," melainkan dengan, *"Salve, matrona! Quid novi sub sole?"* (Halo, Nyonya! Ada apa yang baru di bawah matahari?) dalam bahasa Latin Klasik yang fasih.
+
+Bu Susi, yang bahasa asing satu-satunya adalah "oke" dan "yes", melongo. Tapi karena ia lebih peduli pada angin di perutnya daripada kewarasan penjual jamunya, ia tetap memesan segelas. Setelah menenggak habis jamu berwarna keruh itu, Bu Susi tiba-tiba berdiri tegak, matanya bersinar, dan mulai mendeklamasikan puisi-puisi berbahasa Sansekerta kuno tentang siklus reinkarnasi dan pentingnya menjaga kebersihan cakra. Beberapa pelanggan lain yang ikut mencoba mengalami efek serupa: ada yang tiba-tiba mahir bermain ukulele tanpa pernah belajar, ada yang merasa bisa berkomunikasi dengan cicak di dinding, dan ada pula yang sekujur tubuhnya gatal-gatal tapi hanya di bagian siku kiri.
+
+### Misteri Terpecahkan (Secara Ilmiah, Mungkin)
+
+Desa Sukasendawa gempar. Jamu Pak Bejo yang biasanya hanya mengusir sendawa kini malah mengundang bahasa asing dan bakat terpendam. Pak Bejo sendiri bingung. Ia memeriksa kitab lontarnya lagi, mencoba menerjemahkan ulang bagian yang tersisa dengan bantuan kamus Jawa Kuno-Indonesia yang ia pinjam dari perpustakaan desa (dan belum dikembalikan sejak tiga tahun lalu). Hasilnya nihil.
+
+Pencerahan datang dari sumber tak terduga: seorang mahasiswa botani dari kota yang sedang melakukan penelitian tentang "Pengaruh Kelembaban Udara Terhadap Pola Migrasi Kupu-kupu Malam Genit" di sekitar Gunung Merdu. Mahasiswa bernama Dimas ini, yang lebih tertarik pada lumut daripada drama desa, secara kebetulan melihat asap ungu dari gubuk Pak Bejo dan mengidentifikasi Kayu Sengon Berbisik.
+
+"Ah, *Lignum susurrans*!" seru Dimas, matanya berbinar seperti baru menemukan spesies baru jamur bercahaya. "Kayu ini unik. Mengandung senyawa *alkaloid pseudo-linguistik* yang sangat jarang. Jika dibakar pada suhu spesifik—sekitar suhu untuk merebus jamu—dan asapnya bereaksi dengan senyawa tertentu dari famili *Zingiberaceae* (jahe-jahean), ia bisa memicu bagian otak yang bertanggung jawab atas bahasa dan memori auditori secara acak. Efeknya sementara, mirip halusinasi linguistik. Leluhur Anda mungkin hanya mencatat efek 'menenangkan' atau 'membuka pikiran', Pak, tanpa tahu mekanisme neurokimianya."
+
+Pak Bejo manggut-manggut, pura-pura paham istilah *alkaloid pseudo-linguistik*. Jadi, bukan kekuatan magis leluhur, tapi sekadar reaksi kimia aneh antara kayu langka dan jahe? Rasanya sedikit antiklimaks, tapi juga… menarik.
+
+### Epilog: Jamu Edukasi Bahasa Kuno
+
+Alih-alih kecewa, Pak Bejo melihat peluang baru. Ia mengganti nama jamunya menjadi "Jamu Lingua Franca Cap Angin Ribut: Solusi Masuk Angin Sekaligus Kursus Kilat Bahasa Kuno". Anehnya, popularitas jamu ini malah meroket. Orang-orang dari desa sebelah berdatangan, bukan hanya untuk menyembuhkan masuk angin, tapi juga karena penasaran ingin mencoba sensasi tiba-tiba fasih berbahasa Latin atau Sansekerta, meskipun hanya untuk beberapa jam.
+
+Bu Susi kini menjadi pelanggan tetap, berharap suatu hari jamu itu akan membuatnya bisa berbicara bahasa Prancis agar bisa mengerti resep masakan di majalah impor. Pak Lurah bahkan mempertimbangkan untuk membuat formulir baru: "Izin Pengalaman Linguistik Temporer Akibat Konsumsi Herbal".
+
+Hidup di Desa Sukasendawa kembali normal, dalam artian tetap absurd. Angin masih suka menyelinap masuk, tapi kini warga punya cara unik untuk menghadapinya: dengan segelas jamu hangat dan potensi untuk tiba-tiba mengutip Cicero di tengah percakapan tentang harga cabai. Dan Kayu Sengon Berbisik? Stoknya menipis lagi, tapi kali ini Pak Bejo sudah menyiapkan strategi baru untuk bernegosiasi dengan monyet-monyet Gunung Merdu: menukar tutup botol limun dengan kaset dangdut koplo terbaru.
+
+---
+**Illustration:** "A slightly frazzled Indonesian man in traditional Javanese attire (Pak Bejo) nervously offering a shiny bottle cap to a skeptical-looking monkey wearing a tiny Javanese blangkon headress, sitting atop a pile of pale-looking firewood on a misty mountainside. In the background, faint purple smoke curls up from a small hut. The scene should be humorous and slightly surreal."

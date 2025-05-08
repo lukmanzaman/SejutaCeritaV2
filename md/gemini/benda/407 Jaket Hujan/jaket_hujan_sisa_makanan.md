@@ -1,0 +1,46 @@
+# Mantel Hujan Warna Optimisme Pudar
+
+## Departemen Kegelisahan Sisa Santap dan Perlengkapan Musim Hujan
+
+Di sudut kota yang terkenal bukan karena keindahannya, melainkan karena efisiensinya dalam menciptakan antrean panjang untuk hal-hal sepele, berdirilah sebuah gedung berwarna abu-abu yang bahkan lebih muram dari prospek ekonomi jangka pendek. Gedung ini adalah rumah bagi Kementerian Urusan Minoritas Meteorologi dan Sisa Kuliner (KUMMSK), sebuah entitas birokrasi yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri. Di sinilah Budi Santoso menghabiskan sebagian besar jam bangunnya, mengabdikan hidupnya pada tugas-tugas yang terdengar penting jika diucapkan dengan nada yang tepat, tetapi pada dasarnya melibatkan banyak kertas dan sedikit sekali kepuasan kerja.
+
+Pagi itu dimulai seperti pagi-pagi lainnya: dengan secangkir kopi yang rasanya seperti harapan yang telah lama menyerah dan setumpuk formulir yang tampaknya berkembang biak di malam hari. Namun, hari ini ada yang berbeda. Di sudut ruang istirahat, tersampir di kursi dengan gaya acuh tak acuh yang menyinggung kerapian, tergantung sebuah jaket hujan. Bukan sembarang jaket hujan. Warnanya adalah beige yang begitu agresif hingga nyaris menyerang indra penglihatan, jenis warna yang dipilih orang ketika mereka ingin menghilang ke dalam latar belakang dinding kantor yang sama membosankannya. Jaket itu jelas bukan milik Budi, yang preferensi warnanya berkisar antara abu-abu arang hingga abu-abu merpati.
+
+Rasa ingin tahu—sebuah emosi berbahaya di lingkungan KUMMSK—menggelitik Budi. Dia mendekati jaket itu dengan hati-hati, seolah-olah benda itu bisa tiba-tiba menanyakan nomor induk pegawainya. Tangannya merogoh saku, sebuah tindakan impulsif yang langsung disesalinya. Bukan dompet atau kunci yang ditemukannya, melainkan sebuah kotak plastik bening berisi sesuatu yang dulunya mungkin makanan. Itu adalah sisa makanan, tetapi bukan jenis sisa makanan biasa yang Anda lupakan di bagian belakang kulkas. Ini tampak kuno, terawetkan dengan cara yang mengkhawatirkan, dan memancarkan aura misteri yang biasanya hanya ditemukan pada artefak museum atau politisi yang sedang berjanji. Yang lebih aneh lagi, di tutup kotak itu tertempel label tulisan tangan yang rapi: "Eksperimen 7C - Jangan Dimakan (Serius)".
+
+## Investigasi Interdepartemen yang Tak Perlu
+
+Penemuan ini, seperti halnya penemuan apa pun yang menyimpang dari rutinitas monoton, segera memicu kepanikan birokrasi skala penuh. Ibu Ratmi, Kepala Sub-Bagian Penanganan Objek Tak Teridentifikasi (sebuah posisi yang dia ciptakan sendiri setelah insiden stapler hilang tahun lalu), segera membentuk gugus tugas. Gugus tugas ini terdiri dari Budi (karena dialah yang menemukannya, jadi jelas dia yang paling bertanggung jawab), Pak Joko dari Keamanan Internal (seorang pria yang mencurigai bayangannya sendiri melakukan spionase), dan Dr. Arifin, pseudo-ilmuwan residen KUMMSK yang klaim keahliannya meliputi segala hal mulai dari psikologi jamur hingga dinamika fluida teh tumpah.
+
+"Ini jelas bukan sekadar sisa makanan," ujar Pak Joko dengan mata menyipit, menatap kotak plastik itu seolah-olah benda itu baru saja menghina ibunya. "Ini bisa jadi pesan berkode. Mungkin dari agen kompetitor yang mencoba mencuri data pola curah hujan mikro kita. Atau... sebuah senjata biologis yang disamarkan sebagai nasi goreng kemarin."
+
+Dr. Arifin, sementara itu, sudah mengeluarkan kaca pembesar dan sebuah alat yang tampak seperti persilangan antara termometer daging dan detektor logam. "Menarik," gumamnya, mendekatkan alat itu ke kotak. Alat itu mengeluarkan bunyi 'bip' yang tidak meyakinkan. "Tingkat kelembaban internal konsisten dengan lingkungan kantor rata-rata, tetapi ada anomali termal minor di kuadran tiga. Dan... apakah saya mendeteksi jejak samar saus kacang?"
+
+Budi hanya bisa menghela napas. Dia tahu ini akan menjadi hari yang panjang, penuh dengan rapat, memo, dan formulir baru yang harus diisi rangkap tiga. Formulir 12/SJ/SM: Laporan Penemuan Sisa Makanan Mencurigakan di Fasilitas Pemerintah. Dia bisa membayangkannya sekarang.
+
+Jaket hujan berwarna beige agresif itu sendiri menjadi subjek penyelidikan terpisah. Siapa pemiliknya? Mengapa mereka meninggalkannya? Dan yang terpenting, apakah warna beige itu memiliki signifikansi strategis? Pak Joko bersikeras bahwa itu adalah kamuflase perkotaan tingkat lanjut, sementara Dr. Arifin berteori bahwa bahan jaket itu mungkin dilapisi polimer anti-pengawasan yang belum ditemukan. Budi hanya berpikir mungkin pemiliknya punya selera fesyen yang buruk.
+
+## Petunjuk Tersembunyi di Antara Nasi dan Formalitas
+
+Hari-hari berlalu menjadi minggu. Sisa makanan itu sekarang disimpan di lemari besi khusus ("Untuk mencegah kontaminasi silang... atau ledakan spontan," kata Pak Joko). Jaket hujan itu digantung di manekin di sudut kantor Ibu Ratmi, diawasi 24 jam oleh kamera keamanan yang baru dipasang (yang ironisnya, sering rusak). Gugus tugas bertemu setiap hari, menghasilkan lebih banyak teori daripada kemajuan.
+
+Budi, di tengah kebosanan mengisi Formulir Revisi 7G untuk Laporan Kemajuan Investigasi Sisa Makanan, mulai memperhatikan detail kecil yang terlewatkan oleh yang lain. Label "Eksperimen 7C" itu. Itu bukan sekadar nomor acak. Budi teringat sesuatu. Di lorong dekat mesin penjual otomatis yang terkenal sering menelan koin tanpa memberikan minuman, ada daftar kode stok yang ditempel di dinding. Kode untuk minuman soda rasa jeruk adalah... 7C.
+
+Sebuah teori gila mulai terbentuk di benak Budi. Bagaimana jika sisa makanan itu bukanlah senjata biologis atau pesan rahasia, melainkan... sesuatu yang jauh lebih absurd? Dia memutuskan untuk melakukan penyelidikan independen, sebuah tindakan pemberontakan kecil dalam dunia birokrasi KUMMSK.
+
+Menggunakan alasan perlu "mengkalibrasi ulang sensor kelembaban udara di dekat mesin penjual otomatis" (alasan yang cukup teknis untuk tidak menimbulkan kecurigaan), Budi mendekati area terlarang tersebut. Dia memeriksa mesin itu. Tampak normal, kecuali satu hal: slot koinnya macet. Dan di sebelahnya, ada catatan kecil yang hampir tak terlihat, ditulis dengan tulisan tangan yang sama dengan label di kotak sisa makanan: "Mesin rusak. Soda 7C gagal keluar. Terpaksa makan bekal. Lagi."
+
+## Kebenaran yang Mengecewakan (dan Sedikit Lapar)
+
+Budi kembali ke ruang rapat gugus tugas dengan penemuannya. Dia menjelaskan teorinya dengan hati-hati, menyadari bahwa kebenaran yang sederhana seringkali lebih sulit diterima daripada konspirasi yang rumit di KUMMSK.
+
+"Jadi," kata Budi, menunjuk pada diagram alir yang dia buat dengan tergesa-gesa di belakang formulir laporan cuaca, "pemilik jaket hujan ini kemungkinan adalah pegawai biasa seperti kita. Dia mencoba membeli soda 7C dari mesin. Mesinnya rusak. Kecewa, dia terpaksa memakan bekalnya, yang mungkin tidak terlalu dia sukai, sehingga dia menyebutnya 'Eksperimen 7C' sebagai lelucon sarkastik. Dia meninggalkan sisa makanannya di ruang istirahat, mungkin berniat membuangnya nanti, tapi lupa. Lalu dia juga lupa jaket hujannya."
+
+Keheningan menyelimuti ruangan. Pak Joko tampak kecewa berat; tidak ada spionase internasional. Dr. Arifin terlihat bingung; tidak ada fenomena ilmiah baru. Ibu Ratmi mengetuk-ngetukkan jarinya di meja.
+
+"Teori yang... menarik, Budi," kata Ibu Ratmi akhirnya. "Tapi kurang memiliki kompleksitas birokrasi yang memuaskan. Namun, karena kita sudah menghabiskan anggaran tiga bulan untuk investigasi ini, kita perlu sebuah kesimpulan." Dia berhenti sejenak, lalu melanjutkan, "Baiklah. Kita akan mengklasifikasikan kasus ini sebagai 'Anomali Kuliner Minor dengan Implikasi Keamanan Tingkat Rendah'. Sisa makanan akan diarsipkan sesuai Prosedur 4B. Jaket hujan akan dimasukkan ke dalam daftar barang hilang dan ditemukan. Buatkan memo ringkasan, Budi. Rangkap lima."
+
+Budi mengangguk pasrah. Di KUMMSK, bahkan kebenaran yang paling membosankan pun harus melalui jalur birokrasi yang berbelit-belit. Saat dia berjalan kembali ke mejanya, dia melirik jaket hujan beige itu. Mungkin pemiliknya tidak akan pernah kembali. Mungkin dia sudah pindah ke departemen lain yang mesin penjual otomatisnya berfungsi. Atau mungkin, dia hanya memutuskan bahwa menghadapi hujan tanpa jaket lebih baik daripada menghadapi satu hari lagi di KUMMSK. Budi tidak bisa menyalahkannya. Dia sendiri kadang-kadang berpikir hal yang sama, terutama saat melihat tumpukan formulir yang menunggunya. Setidaknya, misteri sisa makanan itu terpecahkan, meskipun jawabannya jauh lebih membosankan—dan entah bagaimana, lebih lucu—daripada yang pernah dibayangkan siapa pun.
+
+---
+**Illustration:** "A ridiculously cluttered office scene inside a drab government building. In the center, a security guard wearing a tinfoil hat suspiciously examines a plastic container of old leftovers with tongs. A scientist in a lab coat points a strange contraption resembling a hairdryer with antennae at it. Another bored office worker is meticulously filling out a mountain of forms nearby. Hanging prominently on a mannequin in the background is an aggressively beige raincoat."

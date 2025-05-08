@@ -1,0 +1,42 @@
+# Perebutan Takhta Sofa Butut Nusantara
+
+## Terjebaknya Seorang Arsiparis di Pusaran Absurditas
+
+Barnaby Kuncoro menganggap pekerjaannya sebagai arsiparis junior di Perpustakaan Daerah Suka Cita sebagai puncak karier yang… yah, cukup. Cukup tenang, cukup teratur, dan cukup jauh dari interaksi manusia yang tidak perlu. Namun, alam semesta, dalam kebijaksanaannya yang sering kali membingungkan dan cenderung iseng, punya rencana lain. Rencana itu melibatkan sebuah acara televisi dari era ketika warna masih merupakan konsep teoretis bagi sebagian besar layar kaca, dan sebuah kursi yang lebih mirip tumpukan kain perca yang menyerah pada gravitasi daripada simbol kekuasaan.
+
+Semua bermula ketika Barnaby, dalam misinya mencari rol film dokumenter langka tentang evolusi teknik membatik motif parang rusak (sebuah pencarian yang jauh lebih mendebarkan daripada kedengarannya, percayalah), tersasar ke sub-basement perpustakaan. Area ini tidak terdaftar di denah resmi, kemungkinan karena petugas pemetaan menganggapnya terlalu lembap atau hanya lupa. Di sanalah dia menemukan mereka: Perkumpulan Pelestari Gempita Nusantara Sore, atau PGNS, sebuah kelompok yang dedikasinya pada acara TV obskur berjudul "Gempita Nusantara Sore" melampaui batas kewajaran dan menari-nari dengan gembira di wilayah obsesi klinis.
+
+"Gempita Nusantara Sore" sendiri adalah sebuah anomali pertelevisian. Disiarkan sebentar pada awal 1970-an, acara ini mencoba memadukan segmen kuis pengetahuan umum tentang sejarah kabupaten terpencil, tutorial merangkai bunga melati yang rumit, pembacaan puisi bertema panen padi, dan – entah mengapa – ramalan cuaca mingguan yang didasarkan pada pola terbang burung gereja. Acara ini gagal total, hanya bertahan enam belas episode sebelum dibatalkan karena rating yang bahkan lebih rendah dari jumlah kru produksinya. Namun, bagi PGNS, acara ini adalah Injil, kitab suci, dan manual kehidupan sekaligus.
+
+## Singgasana Gempita dan Aturan Main yang Tidak Masuk Akal
+
+Fokus pertemuan PGNS hari itu adalah "Upacara Suksesi Agung Singgasana Gempita". Singgasana yang dimaksud adalah sebuah kursi malas berlengan, berbahan beludru warna mustard pudar yang di beberapa bagian sudah menipis hingga memperlihatkan busa kecokelatan di dalamnya. Kaki-kakinya goyah, salah satunya diganjal tumpukan majalah wanita lawas. Namun, bagi anggota PGNS, kursi itu adalah simbol tertinggi kepemimpinan, kehormatan, dan – yang paling penting – hak untuk memilih episode mana yang akan ditonton dan didiskusikan minggu depan.
+
+Perebutan takhta tahun ini berlangsung sengit antara dua faksi utama: Ibu Laksmi Pusponegoro, sang petahana, seorang wanita paruh baya dengan sanggul kokoh dan tatapan mata yang bisa membekukan lahar panas, melawan Pak Budi Santosa, pensiunan pegawai pos yang mengklaim memiliki interpretasi "lebih murni" tentang pesan tersembunyi di segmen merangkai bunga. Barnaby, yang hanya ingin bertanya di mana arsip film dokumenter batik, kini mendapati dirinya didapuk sebagai "Pengamat Netral Independen"—sebuah gelar yang terdengar jauh lebih penting daripada tugasnya, yaitu memastikan tidak ada yang melempar gulungan mikrofilm ke arah lawan.
+
+Aturan suksesi, seperti yang dijelaskan Ibu Laksmi dengan keseriusan seorang jenderal merencanakan invasi, didasarkan pada Episode ke-11: "Teka-Teki Warisan Nenek Sumbi". Ini melibatkan serangkaian pertanyaan trivia yang luar biasa sulit tentang detail paling minor dari acara tersebut (misalnya, "Apa merek pupuk yang secara tidak sengaja terlihat di belakang pembawa acara segmen pertanian pada menit ke-7 detik ke-34?") dan tugas praktik yang membingungkan, seperti mendemonstrasikan cara melipat serbet makan persis seperti yang dilakukan oleh karakter figuran pembantu rumah tangga dalam sebuah sketsa komedi singkat yang hanya muncul sekali.
+
+"Perhatikan baik-baik, Nak Barnaby," desis Ibu Laksmi, matanya menyipit ke arah Pak Budi yang sedang sibuk menyusun puzzle peta pembagian kecamatan tahun 1968. "Integritas proses ini adalah segalanya. Gempita Nusantara Sore mengajarkan kita tentang ketelitian dan kehormatan!" Ironisnya, acara tersebut lebih sering mengajarkan pemirsa tentang pentingnya mengganti saluran TV.
+
+## Kecurangan, Teh Melati, dan Wahyu yang Mengejutkan
+
+Ketegangan memuncak ketika Pak Budi, setelah bersusah payah menjawab pertanyaan tentang warna gorden di latar belakang segmen pembacaan puisi, dituduh curang oleh Ibu Laksmi. "Saya melihatnya!" seru Ibu Laksmi, menunjuk jari telunjuknya yang dihiasi cincin batu akik besar. "Dia melirik catatan kecil yang disembunyikan di dalam lipatan celananya! Itu melanggar Ayat 5 Peraturan Suksesi yang terinspirasi dari semangat kejujuran Ki Lurah dalam Episode ke-5!"
+
+Ruangan menjadi riuh. Anggota lain mulai berdebat, sebagian membela Pak Budi, sebagian mendukung Ibu Laksmi, dan sebagian lagi hanya bingung mengapa mereka mengorbankan Minggu sore mereka untuk hal ini. Barnaby, yang sejak tadi hanya berdiri canggung di sudut sambil memeluk gulungan film tentang batik, tiba-tiba menyadari sesuatu. Sesuatu yang kecil, sepele, tapi dalam konteks absurditas PGNS, mungkin sangat penting. Dia memperhatikan Pak Budi, yang di tengah kekacauan itu, dengan tenang mengeluarkan termos kecil dan mulai menyeduh teh melati. Aromanya yang khas menguar samar di udara lembap sub-basement.
+
+Itu adalah detail kecil, sebuah kebiasaan Pak Budi yang sering dilakukan saat stres. Tapi Barnaby, dengan ingatannya yang anehnya tajam untuk hal-hal tidak berguna, teringat sebuah footnote dalam risalah rapat PGNS tahun lalu yang pernah ia baca sekilas saat mencari dokumen lain. Risalah itu membahas interpretasi ulang "Aturan Tambahan Tak Tertulis" yang terinspirasi dari segmen favorit semua orang (relatif): "Sore Santai Bersama Teh Melati".
+
+"Permisi," sela Barnaby, suaranya terdengar lebih nyaring dari yang ia duga. Semua mata tertuju padanya. "Saya rasa... saya rasa ada kesalahpahaman tentang aturan suksesi ini."
+
+Dia menjelaskan, dengan sedikit tergagap, merujuk pada risalah rapat yang kemungkinan besar hanya dia yang pernah membacanya secara tidak sengaja. Menurut interpretasi terbaru yang disepakati (setelah perdebatan sengit selama tiga jam tentang kualitas air seduhan yang ideal), pemenang sesungguhnya bukanlah dia yang paling banyak menjawab benar atau paling akurat meniru lipatan serbet. Bukan. Pemenangnya adalah kandidat yang, pada saat-saat paling genting dalam proses suksesi, mampu menyajikan secangkir teh melati yang "cita rasanya paling mendekati semangat ketenangan dan kearifan lokal yang dipancarkan oleh Nyonya Pembawa Acara dalam segmen Sore Santai".
+
+Keheningan melanda ruangan. Lalu, semua mata tertuju pada cangkir teh melati yang baru saja selesai diseduh oleh Pak Budi. Aromanya kini terasa begitu signifikan, begitu menentukan.
+
+## Takhta Baru, Arsiparis yang Trauma
+
+Pak Budi Santosa, yang bahkan tidak menyadari bahwa ritual menenangkan dirinya adalah kunci kemenangan, dinobatkan sebagai Ketua Agung PGNS yang baru. Dia duduk di Singgasana Gempita dengan ekspresi bingung, cangkir teh masih di tangannya. Ibu Laksmi menerima kekalahan dengan gerutuan tertahan, segera mengeluarkan buku catatan kecil dan mulai merencanakan strategi untuk suksesi tahun depan, yang kabarnya akan didasarkan pada Episode ke-3: "Filosofi di Balik Lomba Balap Karung Tingkat RW".
+
+Barnaby Kuncoro berhasil menyelinap keluar dari sub-basement itu, membawa serta gulungan film dokumenter batiknya dan sebuah trauma ringan terhadap acara TV jadul, kursi reyot, dan teh melati. Dia bersumpah tidak akan pernah lagi menjelajahi bagian perpustakaan yang tidak terdaftar di denah. Namun, entah mengapa, dia merasa perlu menyimpan salinan digital Episode ke-11 "Gempita Nusantara Sore" di komputernya. Hanya untuk arsip, tentu saja. Bukan karena dia mulai berpikir ada pesan tersembunyi di segmen ramalan cuaca berbasis burung gereja. Tentu saja tidak.
+
+---
+**Illustration:** "A dimly lit, cluttered basement archive room. In the center, a ridiculously ornate but visibly collapsing mustard-yellow armchair (the 'throne') is occupied by a bewildered elderly man holding a teacup. A formidable middle-aged woman with a severe bun glares at him, while a handful of other eccentric individuals look on with mixed expressions. A confused young archivist in glasses is seen awkwardly trying to sneak away in the background, clutching a film reel. The style should be whimsical and darkly comedic, like a Quentin Blake illustration for a bureaucratic nightmare."

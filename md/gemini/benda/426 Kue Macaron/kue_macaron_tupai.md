@@ -1,0 +1,44 @@
+# Operasi Almond Amarah Membara
+
+## Tentang Agnes dan Ambisi Ungu Lembayung
+
+Agnes Puspita bukanlah sekadar pembuat kue. Ia adalah seorang alkemis gula, seorang maestro mentega, seorang penyihir vanila yang beroperasi dari benteng mungilnya yang bernama "Kelopak Rasa". Toko kue kecilnya, yang terjepit di antara toko reparasi jam antik dan tempat kursus merajut bagi mereka yang kelebihan waktu luang, adalah laboratorium pribadinya. Dan proyek terbarunya, obsesi terkininya, adalah menciptakan Macaron Ungu Lembayung Sempurna. Bukan ungu biasa, bukan lembayung murahan. Haruslah warna senja di planet asing yang belum ditemukan, warna impian seekor ubur-ubur filosofis, warna yang mampu membuat pelanggan berhenti sejenak dan merenungkan makna eksistensi—atau setidaknya, makna membayar harga premium untuk sebuah kue kecil.
+
+Setelah berbulan-bulan gagal—menghasilkan warna-warna yang lebih mirip memar terong atau kesedihan lavender—Agnes akhirnya menemukan katalisnya. Bukan pewarna makanan biasa, oh tidak. Agnes, dalam pencariannya yang fanatik, menemukan pemasok bahan eksotis daring yang menjual ekstrak *Bunga Nokturnal Phlox*. Deskripsinya samar-samar menyebutkan bahwa bunga ini hanya mekar di lereng gunung terpencil saat bulan purnama membentuk sudut presisi 3,7 derajat terhadap rasi bintang Biduk Kecil, dan konon memiliki "efek menenangkan yang belum terpetakan pada sistem saraf mamalia kecil". Agnes mengabaikan bagian terakhir itu, lebih fokus pada klaim bahwa ekstraknya menghasilkan pigmen ungu lembayung paling stabil di alam semesta yang diketahui (atau setidaknya, di bagian alam semesta yang peduli pada warna macaron).
+
+Dengan tangan gemetar karena antisipasi (dan mungkin sedikit kafein), Agnes mencampurkan beberapa tetes ekstrak ajaib itu ke dalam adonan almondnya. Hasilnya? Spektakuler. Macaron itu bersinar dengan warna ungu lembayung yang begitu dalam, begitu memesona, seolah-olah menatap balik ke arah Agnes dengan pengetahuan rahasia kosmik. Puas, ia meletakkan beberapa sampel di etalase jendela, tepat di bawah sinar matahari pagi yang malu-malu. Sebuah mahakarya telah lahir. Agnes belum tahu, ia juga telah membuka Kotak Pandora beraroma almond.
+
+## Invasi Miniatur Berbulu Ekor
+
+Keesokan paginya, Agnes mendapati pemandangan yang tidak biasa. Bukan antrean pelanggan yang lapar, melainkan komite penyambutan yang terdiri dari sekitar selusin tupai. Mereka tidak sekadar lewat. Mereka duduk berjajar rapi di trotoar di depan "Kelopak Rasa", menatap etalase dengan intensitas yang biasanya hanya ditemukan pada auditor pajak atau penggemar fanatik opera sabun yang ketinggalan episode penting. Mata hitam kecil mereka terpaku pada Macaron Ungu Lembayung.
+
+Awalnya Agnes menganggapnya lucu. "Ah, penikmat seni berbulu," gumamnya. Tapi kelucuan itu menguap secepat embun pagi ketika jumlah tupai berlipat ganda keesokan harinya. Dan mereka mulai bertingkah aneh. Satu tupai terlihat mencoba membuka paksa ventilasi udara menggunakan ranting yang diasah. Yang lain membentuk piramida manusia—atau lebih tepatnya, piramida tupai—untuk mencapai gagang pintu. Seekor tupai yang tampak lebih tua dan berwibawa (Agnes kemudian menjulukinya Barnaby Si Otak) terlihat mengarahkan operasi itu dengan serangkaian decitan dan kibasan ekor yang tampak sangat terstruktur.
+
+Warga kota mulai resah. Tabloid lokal "Suara Gang Senggol" menurunkan berita utama: "TEROR TUPAI MELANDA KOTA! APAKAH INI AKHIR ZAMAN (VERSI MINI)?". Teori konspirasi bermunculan liar: pemerintah melakukan eksperimen kontrol pikiran pada tupai, alien menyamar sebagai tupai, atau ini hanyalah karma kolektif karena terlalu sering mengumpat saat macet.
+
+## Sang Pakar dan Teori yang Lebih Rumit dari Benang Kusut
+
+Di tengah kepanikan massal inilah Profesor Alistair Bumble dipanggil. Profesor Bumble adalah Kepala Departemen Perilaku Fauna Urban Komparatif Minor di Universitas Lokal Cabang Pembantu, seorang pria dengan kacamata setebal dasar botol soda dan keyakinan tak tergoyahkan pada kompleksitas segala sesuatu. Setelah observasi intensif selama tiga jam—yang melibatkan pengukuran sudut kibasan ekor tupai, analisis sonogram decitan mereka, dan pengumpulan sampel udara di sekitar toko Agnes—Profesor Bumble menggelar konferensi pers darurat.
+
+"Setelah analisis mendalam," ia memulai, membersihkan tenggorokannya dengan bunyi yang mirip kerikil diaduk dalam kaleng, "saya menyimpulkan bahwa kita menyaksikan fenomena langka yang saya sebut 'Sindrom Agitasi Sciuridae Sinkronisasi'. Ini kemungkinan besar dipicu oleh fluktuasi medan geomagnetik lokal yang berinteraksi dengan resonansi feromon spesifik spesies, diperparah oleh anomali siklus bintik matahari kuartal ini. Solusinya jelas: kita perlu menerapkan penghalang sonik frekuensi tinggi yang dikalibrasi dengan hati-hati dan, sebagai tindakan pencegahan sekunder, menyebarkan aroma jeruk bali busuk yang difermentasi secara khusus."
+
+Penjelasan Profesor Bumble disambut dengan keheningan bingung, diikuti tepuk tangan sopan dari beberapa orang yang terlalu takut untuk mengakui bahwa mereka tidak mengerti sepatah kata pun. Tentu saja, penghalang sonik dan aroma jeruk busuk hanya membuat tupai-tupai itu bersin sebentar sebelum melanjutkan pengepungan mereka dengan semangat baru.
+
+## Epifani Beraroma Almond
+
+Agnes, di ambang keputusasaan (dan kehabisan stok gula halus), memutuskan untuk mengabaikan keributan di luar dan kembali bekerja. Saat ia hendak membuat batch macaron baru, ia menyadari botol kecil ekstrak *Bunga Nokturnal Phlox* miliknya hampir kosong. Dengan enggan, ia membuat macaron ungu biasa menggunakan pewarna makanan standar. Anehnya, saat ia meletakkan macaron ungu pucat itu di dekat jendela, para tupai hanya melirik sekilas dengan jijik sebelum kembali menatap rak tempat Macaron Ungu Lembayung Sempurna pernah berada.
+
+Sebuah bola lampu metaforis—dan mungkin sedikit beraroma almond—meledak di atas kepala Agnes. Ia mengumpulkan sisa-sisa ekstrak *Phlox* yang berharga, cukup untuk membuat tiga macaron kecil. Dengan hati-hati, ia meletakkannya di luar pintu.
+
+Reaksi para tupai seketika dan dramatis. Mereka berhenti mencoba membobol toko. Barnaby Si Otak maju, mengendus macaron itu dengan hati-hati, lalu mengambil satu dengan lembut. Ia memakannya dengan khidmat, matanya setengah terpejam seperti seorang sommelier mencicipi anggur langka. Tupai-tupai lain menunggu giliran dengan sabar yang tidak wajar. Setelah ketiga macaron habis, Barnaby menatap Agnes, menganggukkan kepalanya sedikit (atau mungkin itu hanya angin), lalu memimpin pasukannya mundur dengan tertib ke pepohonan terdekat.
+
+## Gencatan Senjata Pastri
+
+Agnes kini memiliki dilema baru: ia adalah pemasok tunggal untuk kecanduan macaron paling aneh dalam sejarah kota. Setelah beberapa negosiasi tanpa kata (yang sebagian besar melibatkan Agnes meletakkan macaron di tempat berbeda dan mengamati reaksi tupai), sebuah kesepakatan tak tertulis tercapai. Setiap Selasa pagi dan Jumat sore, Agnes akan meletakkan sepiring kecil Macaron Ungu Lembayung Sempurna di bangku taman seberang jalan. Sebagai imbalannya, para tupai tidak hanya berhenti meneror tokonya, tetapi juga secara aktif mengusir gangguan lain, seperti merpati pencuri remah roti dan bahkan seorang petugas penagih pajak yang terlalu bersemangat yang kebetulan lewat.
+
+Profesor Alistair Bumble, tentu saja, menerbitkan makalah setebal kamus tentang "Resolusi Konflik Antarspesies Melalui Diplomasi Sonik dan Olfaktori Termodifikasi", yang sama sekali mengabaikan penjelasan Agnes tentang ekstrak bunga misterius. Ia memenangkan penghargaan "Ilmuwan Paling Inovatif (dan Tidak Dapat Dipahami)" tahun itu.
+
+Agnes melanjutkan hidupnya, kini dengan penjaga keamanan berbulu yang tidak biasa dan tanggung jawab baru sebagai Ratu Macaron bagi kerajaan tupai lokal. Kadang-kadang, saat melihat Barnaby dan kawan-kawan mengunyah macaron ungu lembayungnya dengan penuh penghargaan, ia bertanya-tanya apakah *Bunga Nokturnal Phlox* itu benar-benar hanya pewarna. Mungkin saja para tupai tahu sesuatu yang tidak ia ketahui. Mungkin ini baru permulaan. Mungkin suatu hari nanti, mereka tidak hanya menginginkan macaron, tetapi juga kunci kota, atau mungkin, kendali atas pasar saham global. Tapi untuk saat ini, selama pasokan almond dan ekstrak *Phlox* aman, perdamaian—yang rapuh dan beraroma manis—tetap terjaga di sudut kecil kota yang aneh itu.
+
+---
+**Illustration:** "A slightly frazzled female baker in a pristine white apron nervously offering a single, glowing purple macaron on a tiny silver platter to a stern-looking squirrel wearing a miniature monocle and sitting regally on a park bench, surrounded by a dozen other squirrels sitting in unnervingly perfect rows, all staring intently at the macaron. In the background, a confused-looking professor with thick glasses is measuring wind speed with a complex-looking gadget."

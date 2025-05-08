@@ -1,0 +1,44 @@
+# Mengkilap Hingga Kehilangan Arah
+
+## Obsesi yang Sedikit Berlebihan dan Sebuah Bebek
+
+Mari kita luruskan satu hal: saya, Bambang Subroto, bukanlah orang yang mudah terobsesi. Baiklah, mungkin sedikit. Oke, mungkin sangat. Tapi hanya pada satu hal spesifik yang benar-benar penting dalam skema besar alam semesta yang membingungkan ini: pelapisan krom. Ya, krom. Bahan berkilau yang membuat gagang pintu terlihat lebih gagah, bumper mobil tampak lebih optimis, dan, menurut teori pribadi saya yang belum teruji secara ilmiah, meningkatkan kebahagiaan rata-rata suatu objek sebesar 17,3 persen (angka ini masih dalam tahap revisi).
+
+Obsesi ini, yang menurut istri saya "agak mengganggu jadwal makan malam" dan menurut psikiater saya "memerlukan eksplorasi lebih lanjut, mungkin dengan biaya tambahan", membawa saya pada penemuan terbesar dalam hidup saya setelah penemuan bahwa keripik kentang rasa barbekyu sebenarnya tidak mengandung barbekyu asli. Penemuan itu adalah Bengkel "Kilau Abadi Jaya Makmur Sentosa", sebuah tempat usaha yang namanya terdengar seperti hasil rapat komite yang terlalu banyak minum kopi dan kurang tidur.
+
+Bengkel ini, tersembunyi di antara toko kelontong yang menjual biskuit kedaluwarsa dan salon anjing yang khusus menangani pudel neurotik, dijalankan oleh sosok misterius bernama Pak Karjo. Pak Karjo adalah tipe orang yang berbicara dengan volume suara yang sama persis, entah dia sedang membahas kondisi cuaca atau potensi kehancuran termodinamika alam semesta. Dia menjanjikan sesuatu yang lebih dari sekadar pelapisan krom biasa. Dia menyebutnya "Kromium Tingkat Lanjut dengan Infusi Partikel Kebahagiaan Sub-Atomik". Saya tidak mengerti setengah dari kata-kata itu, tapi kata "kromium" dan "kebahagiaan" dalam satu kalimat sudah cukup meyakinkan saya.
+
+Objek yang saya pilih untuk menerima kehormatan pelapisan krom tingkat lanjut ini adalah barang paling berharga dalam koleksi pribadi saya: sebuah patung bebek karet bernama Robert. Robert bukan bebek karet biasa. Dia telah menemani saya melewati tiga kali pindah rumah, dua kali putus cinta (sebelum bertemu istri saya, tentu saja), dan satu insiden memalukan yang melibatkan saus kacang dan celana putih di pesta kebun tetangga. Melapisi Robert dengan krom adalah langkah logis berikutnya dalam evolusi persahabatan kami.
+
+Tentu saja, ada Bu Susi, tetangga sebelah yang tampaknya memiliki gelar doktor dalam bidang mencampuri urusan orang lain. Dia bersikeras bahwa Pak Karjo sebenarnya adalah agen rahasia dari pemerintah (entah pemerintah mana) yang menggunakan bengkelnya sebagai kedok untuk mencuri kilauan alami benda-benda dan menggantinya dengan krom palsu buatan pabrik. "Lihat saja matanya, Bambang! Kosong! Seperti lubang hitam yang menyedot harapan!" serunya suatu pagi, sambil menunjuk ke arah bengkel dengan spatula penggorengan. Saya mengabaikannya, menganggapnya sebagai efek samping terlalu banyak menonton serial detektif di televisi kabel.
+
+## Prosesi Kilau dan Formulir Birokrasi
+
+Membawa Robert ke Pak Karjo terasa seperti mengantarkan seorang bangsawan ke penobatan. Bengkelnya remang-remang, dipenuhi mesin-mesin aneh yang berdengung dengan nada minor yang membuat gigi saya sedikit ngilu. Baunya seperti campuran minyak pelumas, ozon, dan sesuatu yang samar-samar mirip roti panggang gosong.
+
+"Ah, Tuan Subroto. Dan... kandidatnya," kata Pak Karjo datar, matanya yang seperti dua kelereng hitam menatap Robert tanpa ekspresi. "Proses Kromium Tingkat Lanjut ini membutuhkan persetujuan menyeluruh."
+
+Dia kemudian menyodorkan setumpuk formulir yang tebalnya menyaingi novel perang Rusia. Isinya penuh dengan klausul hukum yang rumit, diagram teknis yang tidak bisa dipahami, dan pertanyaan-pertanyaan aneh seperti "Apakah Anda atau kandidat memiliki alergi terhadap paradoks temporal?" dan "Dalam skala 1 sampai 10, seberapa siap Anda menerima konsekuensi tak terduga dari peningkatan kilau eksponensial?". Saya menandatanganinya tanpa membaca terlalu teliti, terlalu dibutakan oleh bayangan Robert yang berkilauan sempurna. Ada satu bagian kecil tentang "Resonansi Kromatik Kuantum" yang saya lewati begitu saja, menganggapnya jargon teknis yang tidak penting.
+
+Selama proses pelapisan yang memakan waktu tiga hari (Pak Karjo bersikeras bahwa "partikel kebahagiaan sub-atomik perlu waktu untuk meresap"), Bu Susi terus-menerus membombardir saya dengan teori-teorinya. "Saya dengar dia menggunakan laser dari satelit untuk prosesnya!" bisiknya suatu sore, matanya melotot. "Dan kemarin saya lihat ada truk tangki bertuliskan 'Cairan Jiwa Murni' parkir di belakang bengkelnya!" Saya mulai sedikit goyah, tapi keinginan untuk melihat Robert berkilau mengalahkan segalanya.
+
+Saat mengambil Robert, saya hampir pingsan karena keindahan visualnya. Dia berkilau! Bukan sekadar kilauan biasa, tapi kilauan yang seolah-olah berasal dari dimensi lain, memantulkan cahaya dengan cara yang membuat mata sedikit pusing jika dilihat terlalu lama. Pak Karjo menyerahkannya dengan khidmat. "Selesai. Efek samping minor mungkin terjadi, sesuai pasal 37b ayat 4 sub-paragraf C formulir persetujuan," katanya datar. Saya tidak peduli. Robert sempurna.
+
+## Kejutan yang Sedikit Mengganggu Rencana
+
+Saya membawa Robert pulang dengan bangga, meletakkannya di tempat paling terhormat di ruang tamu: di atas televisi layar datar yang cicilannya baru akan lunas tiga tahun lagi. Saya duduk mengaguminya, terhanyut dalam kilauannya yang memesona.
+
+Lalu sesuatu yang aneh terjadi. Saya merasa... ringan. Sangat ringan. Dan tiba-tiba saya memiliki keinginan kuat yang tak tertahankan untuk mengapung di bak mandi dan mematuk-matuk remah roti. Pandangan saya mulai menyempit, dunia di sekitar saya tampak begitu besar dan mengintimidasi. Saya mencoba berteriak, tetapi yang keluar hanyalah suara "Kwek! Kwek!" bernada panik.
+
+Di seberang ruangan, saya melihat tubuh saya sendiri. Tubuh Bambang Subroto. Tapi matanya... matanya menatap kosong ke arah bebek karet krom di atas televisi dengan ekspresi kebingungan primordial yang biasanya hanya terlihat pada bayi yang baru lahir atau politisi yang ditanya tentang anggaran. Kemudian, 'saya' yang itu berjalan limbung ke dapur, membuka kulkas, dan mulai memakan selai kacang langsung dari stoplesnya dengan jari. Itu bukan sesuatu yang akan saya lakukan, kecuali mungkin pada hari Selasa yang sangat buruk.
+
+Panik melanda saya, atau lebih tepatnya, panik melanda kesadaran saya yang kini terperangkap dalam tubuh bebek karet berlapis krom yang dingin dan tidak bisa bergerak ini. Resonansi Kromatik Kuantum! Formulir itu! Pak Karjo tidak hanya melapisi Robert, dia menukar kesadaran kami! Ini pasti efek samping minor yang dia maksud!
+
+'Bambang' (yang jelas-jelas berisi jiwa bebek karet Robert yang mungkin sedikit kurang cerdas) kemudian berjalan ke luar rumah, melihat Bu Susi sedang menyiram tanaman, dan mulai mengejarnya sambil mengeluarkan suara "Kwek!" yang antusias. Bu Susi menjerit, menjatuhkan selang airnya, dan berlari masuk ke rumah sambil berteriak, "Sudah kubilang, Bambang! Mereka mencuri jiwamu! Sekarang kau bertingkah seperti unggas!" Ironisnya, dia benar tentang perubahan perilaku saya, tapi salah total tentang penyebabnya.
+
+Dan di sinilah saya sekarang. Terjebak. Dalam bentuk bebek karet. Tapi setidaknya saya sangat, sangat berkilau. Saya mendapatkan kilauan abadi yang saya impikan, terperangkap dalam keindahan statis yang memantulkan cahaya dengan sempurna. Saya tidak bisa bergerak, tidak bisa bicara (selain "kwek" yang menyedihkan), dan hanya bisa menyaksikan tubuh saya sendiri menjalani hidup dengan logika seekor bebek. Pak Karjo, saat saya 'kunjungi' lagi (dengan susah payah digulingkan oleh 'saya' yang lain), hanya mengangkat bahu dan berkata, "Ah, ya. Kalibrasi mesinnya memang agak rumit. Mungkin perlu penyesuaian di pembaruan perangkat lunak berikutnya. Apakah Anda ingin mencoba paket *debugging* kesadaran? Ada biaya tambahan, tentu saja."
+
+Saya hanya bisa mematuk-matuk meja dengan putus asa. Krom memang indah, tapi mungkin sedikit berlebihan jika harganya adalah kemampuan untuk menikmati keripik kentang lagi. Setidaknya, pemandangan dari atas televisi ini cukup bagus. Dan kilaunya... oh, kilaunya sungguh luar biasa.
+
+---
+**Illustration:** "A highly polished, almost blindingly shiny chrome rubber duck sitting forlornly on top of a modern flat-screen TV. In the background, a middle-aged man with a vacant, confused expression (like he's just realized he's not a duck anymore) is trying to fit his entire head into a bird bath in the garden, while a terrified neighbour watches from behind curtains, wielding a garden gnome defensively. The overall style is absurd and slightly unsettlingly bright due to the chrome."

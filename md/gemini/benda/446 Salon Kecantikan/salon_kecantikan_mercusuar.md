@@ -1,0 +1,46 @@
+# Kilau di Ketinggian yang Memusingkan
+
+## Tanjung Tempat Angin Mencari Keributan
+
+Tanjung Senggol Angin adalah jenis tempat yang hanya muncul di peta jika pembuat petanya sedang iseng atau dibayar per kilometer garis pantai yang berkelok-kelok. Tempat ini terkenal karena tiga hal: anginnya yang seolah punya dendam pribadi pada topi, populasi burung camar yang perilakunya lebih mirip preman pasar daripada unggas laut, dan sebuah mercusuar. Mercusuar itu sendiri adalah bangunan yang solid, dibangun pada era ketika 'keselamatan maritim' berarti menaruh lampu yang sangat besar di atas tumpukan batu yang sangat tinggi, berharap kapal-kapal cukup pintar untuk tidak menabraknya.
+
+Namun, yang membuat Tanjung Senggol Angin benar-benar tercatat dalam annal absurditas lokal (sebuah buku catatan tak resmi yang disimpan di laci kasir sebuah warung kopi terdekat) adalah keberadaan "Pancaran Purnama", sebuah salon kecantikan eksklusif yang entah bagaimana, melawan segala hukum fisika, logika, dan selera yang baik, berhasil menempel di puncak mercusuar tersebut. Bayangkan sebuah parasit glamor yang menempel pada kerang tua yang pemarah, dan Anda mulai mendapatkan gambaran yang samar-samar akurat. Interiornya adalah bentrokan keras antara krom berkilauan, kursi kulit imitasi warna flamingo, dan dinding batu asli mercusuar yang lembap dan berbau garam.
+
+## Para Penghuni Menara Aneh
+
+Operasional harian anomali arsitektural ini dipimpin oleh Madam Esmeralda, seorang wanita yang gaya busananya terjebak di antara ratu disko dan penyihir laut. Sebelum terjun ke dunia tata rambut ketinggian, ia adalah pembawa acara ramalan cuaca di saluran TV kabel regional yang karirnya tamat setelah ia salah memprediksi hujan meteor sebagai "gerimis berkilauan". Keyakinan terbarunya adalah bahwa kombinasi unik antara ketinggian, semprotan garam laut, dan medan magnet mercusuar dapat "membangkitkan kutikula rambut yang tertidur" – sebuah teori yang sama ilmiahnya dengan mengatakan bahwa keju bisa menyembuhkan kesedihan.
+
+Di sisi lain spektrum antusiasme adalah Pak Bronto, penjaga mercusuar generasi ketiga yang wajahnya permanent terukir ekspresi seseorang yang baru saja menemukan kaus kakinya basah. Tugasnya, yang dulu hanya seputar memoles lensa raksasa dan memastikan lampu berputar dengan kecepatan yang tepat untuk mencegah hipnosis massal pada ikan teri, kini telah berkembang menjadi menjaga agar kabel *hair dryer* berlapis platina tidak tersangkut di roda gigi lampu sorot dan sesekali mengusir burung camar yang mencoba bersarang di alat pengeriting rambut ionik.
+
+Hari itu, seperti banyak hari lainnya, diwarnai oleh kedatangan Nyonya Agripina Puspawangi III, seorang wanita yang kekayaannya hanya bisa ditandingi oleh volume rambutnya (yang dicurigai merupakan entitas semi-independen). Ia tiba, seperti biasa, dengan helikopter pribadi berwarna *shocking pink* yang suara baling-balingnya cukup untuk membuat paus sperma di lepas pantai mempertimbangkan kembali pilihan jalur migrasinya. Kedatangannya nyaris meniup wig Pak Bronto (yang ia pakai bukan karena botak, tapi karena ia merasa kepalanya "terlalu aerodinamis" saat angin kencang) langsung ke Selat Malaka.
+
+## Drama di Atas Awan (Rendah)
+
+"Esmeralda, sayang!" seru Nyonya Agripina saat melangkah masuk, mengabaikan Pak Bronto yang sedang berjuang menutup pintu melawan angin yang tampaknya ingin ikut *creambath*. "Burung-burung camar itu! Frekuensi sonik mereka benar-benar mengganggu *chi* rambutku hari ini! Aku butuh perawatan 'Kilau Aurora Borealis' dosis ganda!"
+
+Madam Esmeralda, yang sedang mengkalibrasi sebuah alat aneh yang tampak seperti persilangan antara helm penyelam dan sangkar burung, mengangguk dengan serius. "Tentu saja, Agripina darling. Frekuensi camar sub-harmonik memang terkenal jahat pada lapisan keratin. Kita akan menetralisirnya dengan serum rumput laut ultra-konsentrat."
+
+Sementara percakapan absurd ini berlangsung, Pak Bronto sedang berjuang di ruang kontrol mercusuar. Lampu utama mulai berkedip-kedip seperti lampu disko murahan, kemungkinan besar karena Nyonya Agripina bersikeras menyalakan tiga alat pengering rambut sekaligus untuk "efek angin puyuh lembut" pada poninya. Sambil mengencangkan baut dengan kunci Inggris yang sudah berkarat, ia hampir saja terpeleset tumpahan cairan ungu berkilauan yang bocor dari salah satu botol salon. "Serum penguat akar," gumamnya sinis. "Lebih mirip pelumas mesin."
+
+Di tengah kekacauan itu, Pak Bronto menyenggol sebuah laci tua yang jarang dibuka. Di dalamnya, terselip di antara buku catatan cuaca kakeknya dan koleksi perangko bergambar ikan buntal, ada sebuah peta yang digambar tangan dengan buruk di atas serbet kertas. Tanda 'X' besar ditandai di suatu tempat di dasar mercusuar, dengan tulisan samar: "Harta Karun Terpendam Keluarga Bronto". Seketika, visi emas batangan dan permata berkilauan (yang bisa digunakan untuk membeli mercusuar baru tanpa salon di atasnya) menari di kepalanya. Inikah alasan sebenarnya Madam Esmeralda memilih lokasi aneh ini? Apakah dia tahu tentang harta karun itu? Kecurigaan mulai tumbuh di benak Pak Bronto, seperti jamur di dinding mercusuar yang lembap.
+
+Tiba-tiba, jeritan melengking memecah konsentrasinya. Seekor burung camar, yang rupanya berhasil menyelinap masuk melalui jendela ventilasi yang sedikit terbuka, sedang berusaha keras mencabut salah satu *roll* rambut Nyonya Agripina yang berkilauan seperti umpan pancing disko. Kekacauan pun terjadi, melibatkan semprotan *hairspray*, teriakan dalam berbagai tingkat nada, dan Pak Bronto yang mencoba menghalau unggas itu dengan sapu ijuk.
+
+## Penyingkapan yang Agak Mengecewakan
+
+Setelah insiden camar berhasil diatasi (dengan *roll* rambut selamat, meski sedikit berlendir), Pak Bronto, didorong oleh visinya tentang kekayaan dan kebebasan dari aroma *hairspray*, memutuskan untuk mengikuti peta harta karun itu. Ia menyelinap menuruni tangga spiral yang curam, melewati ruang mesin yang berisik, menuju bagian mercusuar yang jarang dikunjungi.
+
+Peta itu membawanya bukan ke ruang bawah tanah rahasia yang penuh peti kayu, melainkan ke sebuah lemari penyimpanan kecil yang berdebu di dekat fondasi. Tanda 'X' menunjuk ke sebuah kotak logam tua. Dengan jantung berdebar, Pak Bronto membukanya. Isinya? Bukan emas. Bukan permata. Melainkan setumpuk kertas vergeelde berisi resep-resep tulisan tangan yang rapi. Judul di halaman pertama: "Rahasia Acar Timun Legendaris Buatan Eustace Bronto (JANGAN SAMPAI JATUH KE TANGAN YANG SALAH, TERUTAMA KEPONAKANMU SI BEDUL)". Rupanya, "harta karun" keluarga Bronto adalah resep acar timun yang sangat terkenal di kalangan klub pecinta acar lokal, yang konon rasanya bisa membuat orang melupakan segala masalah eksistensialnya sejenak.
+
+Di lantai atas, Madam Esmeralda, setelah menenangkan Nyonya Agripina dengan kompres wajah rumput laut, secara kebetulan mengungkapkan alasan sebenarnya ia mendirikan salon di mercusuar. "Oh, harta karun?" tawanya ringan saat Pak Bronto kembali dengan wajah kecewa sambil memegang resep acar. "Tidak, tidak, sayang. Aku memilih tempat ini karena aku sangat alergi pada radiasi Wi-Fi tingkat rendah yang ada di mana-mana di kota. Di sini, di puncak dunia, sinyalnya cukup lemah sehingga aku bisa melakukan *highlight* tanpa bersin-bersin hebat. Sungguh melegakan!"
+
+## Kembali ke Kenormalan yang Absurd
+
+Nyonya Agripina akhirnya selesai. Rambutnya memang berkilauan seperti tumpahan minyak di bawah lampu neon, meskipun ada sedikit aroma amis yang samar dari pertarungannya dengan camar tadi. Helikopter *pink*-nya menderu, membawanya kembali ke peradaban (atau setidaknya, ke tempat di mana orang tidak menganggap acar timun sebagai harta karun).
+
+Pak Bronto kembali ke posnya di ruang lampu, kini memikul beban pengetahuan tentang resep acar legendaris. Ia menatap laut, lalu ke resep di tangannya. Mungkin... mungkin bisnis sampingan tidak terlalu buruk? "Acar Bronto: Mencerahkan Harimu, Satu Gigitan Asam," gumamnya, mencoba slogan.
+
+Madam Esmeralda sudah sibuk mempersiapkan klien berikutnya, sambil sedikit menggerutu karena stasiun radio favoritnya yang memutar musik jazz era 80-an tidak bisa tertangkap dengan jelas di ketinggian ini. Mercusuar terus berputar, cahayanya menyapu lautan gelap. Salon terus beroperasi, memancarkan aroma kimiawi dan ambisi ke udara asin. Dan narator cerita ini? Yah, dia hanya bisa menyimpulkan bahwa dunia adalah tempat yang sangat aneh, dan mungkin itu tidak apa-apa, selama masih ada acar timun yang enak dan tempat untuk menjauh dari sinyal Wi-Fi. Absurditas, tampaknya, akan selalu menemukan jalannya.
+
+---
+**Illustration:** "A comedic scene inside a lighthouse lantern room converted into a hair salon. An eccentric female stylist with wild hair (Madam Esmeralda) is attending to a wealthy, overly-coiffed client (Nyonya Agripina) sitting in a chrome salon chair. A grumpy, balding lighthouse keeper (Pak Bronto) in uniform is reluctantly sweeping up feathers while dodging hairspray fumes. Outside the large windows, a helicopter hovers precariously close, and seagulls are dive-bombing the glass. The giant lighthouse lamp mechanism is visible in the background, slightly tangled with hairdryer cords. The overall style is whimsical and chaotic, reminiscent of a Douglas Adams book cover."

@@ -1,0 +1,48 @@
+# Piramid Kecil di Tengah Percakapan Sengit Para Pemulung Berbulu
+
+## Mengenai Struktur Geometris yang Meresahkan dan Spesies yang Lebih Meresahkan Lagi
+
+Di sudut Taman Kota Asteroid Biru—dinamai demikian bukan karena pernah ada asteroid biru yang jatuh di sana, melainkan karena dewan kota kehabisan ide nama yang lebih masuk akal setelah menolak "Taman Rumput Hijau"—berdiri sebuah struktur yang oleh sebagian besar orang dianggap sebagai kesalahan arsitektur atau lelucon mahasiswa seni yang sangat tidak lucu. Struktur itu berbentuk piramid, terbuat dari campuran semen kasar dan pecahan genteng, dan tingginya mencapai, yah, kira-kira setinggi lutut orang dewasa yang sedang berbaik hati membungkuk sedikit. Bagi kebanyakan pejalan kaki, piramid mini ini hanyalah gundukan aneh yang bagus untuk dihindari agar tidak tersandung.
+
+Namun, bagi Profesor Alistair Finch, seorang pria yang koleksi dasi kupu-kupunya lebih banyak daripada jumlah interaksi sosial sukses yang pernah ia lakukan dalam setahun terakhir, piramid itu adalah pusat alam semesta linguistik. Profesor Finch adalah ahli dalam bidang yang ia sebut "Linguistik Interspesies Terapan," sebuah disiplin ilmu yang belum diakui oleh universitas mana pun, termasuk universitas tempat ia secara teknis masih digaji (meskipun bagian administrasi sering lupa mengirim slip gajinya). Obsesinya saat ini adalah membuktikan bahwa koloni luwak (Paradoxurus hermaphroditus) yang mendiami sekitar Taman Kota Asteroid Biru tidak hanya berkomunikasi, tetapi juga menggunakan piramid mini tersebut sebagai semacam Batu Rosetta versi mamalia pemakan segala.
+
+"Mereka punya sintaksis, Barnaby! Sintaksis!" seru Profesor Finch suatu malam kepada satu-satunya makhluk yang mau mendengarkannya tanpa menyela, yaitu pot tanaman kaktus kesayangannya yang ia beri nama Barnaby. "Bukan sekadar geraman atau desisan acak. Ada pola! Dan pola itu, entah bagaimana, berhubungan dengan sudut-sudut piramid aneh ini!" Barnaby, tentu saja, tidak berkomentar, hanya berdiri tegak dengan duri-durinya yang mengancam, sebuah sikap yang sering disalahartikan Profesor Finch sebagai persetujuan yang mendalam.
+
+## Operasi Penyadapan Nokturnal dan Kegagalan Teknologi Murah
+
+Berbekal dana penelitian yang ia kumpulkan dari menjual koleksi perangko langka bergambar capung salah cetak, Profesor Finch merakit alat penyadap paling canggih yang bisa dibeli dengan anggaran terbatas: sebuah mikrofon parabola yang terbuat dari tutup wajan bekas, disambungkan ke perekam kaset model lama yang ia temukan di pasar loak, dan ditenagai oleh serangkaian baterai alkaline yang meragukan. Setiap malam, ketika taman mulai sepi dan hanya diterangi cahaya bulan yang pucat serta lampu jalan yang berkedip-kedip seperti sedang mengirim pesan morse putus asa, Profesor Finch akan memasang peralatannya di dekat piramid, lalu bersembunyi di balik bangku taman dengan antusiasme seorang mata-mata internasional yang menyamar sebagai pria paruh baya yang kedinginan.
+
+Hasil rekamannya, sejujurnya, lebih mirip suara statis radio rusak yang diselingi bunyi kresek-kresek misterius dan gelegar sesekali dari knalpot motor yang lewat. Namun, Profesor Finch, dengan keyakinan teguh seorang nabi yang baru saja mendapat wahyu (atau seseorang yang terlalu banyak minum kopi instan), berhasil mengidentifikasi apa yang ia sebut "fonem luwak." Ada suara "kriiik" yang menurutnya berarti bahaya, "ngeeek" yang menandakan makanan, dan serangkaian bunyi klik-klik ritmis yang ia yakini sebagai diskusi filosofis tentang sifat eksistensi atau, setidaknya, tentang lokasi tempat sampah dengan sisa makanan terbaik.
+
+Teorinya yang paling ambisius adalah bahwa orientasi piramid terhadap bintang-bintang tertentu (yang ia hitung menggunakan aplikasi ponsel gratis dengan akurasi yang dipertanyakan) mempengaruhi "tata bahasa kosmik" para luwak. "Mereka tidak hanya bicara soal makanan, Barnaby," jelasnya pada kaktusnya suatu pagi setelah sesi penyadapan yang melelahkan. "Mereka membahas... hal-hal besar! Mungkin asal-usul alam semesta! Atau setidaknya, bagaimana cara membuka bungkus keripik kentang yang ditinggalkan pengunjung taman."
+
+Masalah muncul ketika suatu malam, alat perekamnya ditemukan dalam kondisi lebih rusak dari biasanya. Tutup wajan parabolanya penyok, dan pita kasetnya kusut seperti spageti yang terlalu matang. Investigasi Profesor Finch—yang melibatkan pemeriksaan sidik jari kaki hewan di lumpur sekitar—menyimpulkan bahwa pelakunya adalah salah satu subjek penelitiannya sendiri. Seekor luwak, kemungkinan besar, telah salah mengira alat perekam canggih itu sebagai tempat penyimpanan buah nangka yang sangat aneh bentuknya.
+
+## Terobosan (atau Sesuatu yang Mirip Itu) dan Interupsi dari Sumber Tak Terduga
+
+Tidak putus asa, Profesor Finch memutuskan untuk melakukan observasi langsung. Ia menghabiskan waktu berjam-jam bersembunyi di balik semak-semak, mengenakan jaket kamuflase yang membuatnya lebih mirip gundukan daun kering yang sangat gugup. Dengan teropong dan buku catatan, ia mencatat setiap interaksi luwak di sekitar piramid mini. Ia melihat mereka saling mendesis, menggesekkan badan ke sudut piramid, dan sesekali terlibat dalam apa yang tampak seperti perkelahian sengit memperebutkan hak untuk duduk di puncak piramid (yang hanya muat untuk satu luwak berukuran sedang).
+
+Setelah berminggu-minggu pengamatan intensif yang membuatnya dicurigai oleh petugas keamanan taman sebagai "orang aneh pengamat semak," Profesor Finch merasa telah membuat terobosan. Bunyi klik-klik ritmis itu! Bukan diskusi filosofis, melainkan sistem penandaan teritorial yang kompleks, dipicu oleh sudut spesifik piramid yang terkena cahaya lampu jalan! Itu pasti jawabannya!
+
+Dengan penuh semangat, ia mempersiapkan presentasi untuk pertemuan bulanan "Komunitas Pecinta Hal-Hal Aneh Lokal" (satu-satunya kelompok yang mau memberinya panggung). Di sebuah ruang serbaguna kelurahan yang berbau campuran disinfektan dan kue basi, di depan audiens yang terdiri dari tiga pensiunan, seorang remaja goth yang tersesat, dan seekor anjing pudel bernama Fifi, Profesor Finch memaparkan teorinya dengan slide proyektor model kuno yang sesekali menampilkan gambar terbalik.
+
+"Dan di sinilah," katanya sambil menunjuk grafik rumit yang menghubungkan fase bulan, sudut piramid, dan frekuensi bunyi klik, "kita melihat bukti tak terbantahkan dari sistem komunikasi proto-astronomis..."
+
+Tepat pada saat itu, pintu ruang serbaguna terbuka sedikit. Seekor luwak—dengan belang khas di ekornya yang dikenali Profesor Finch sebagai "Subjek Alfa"—menyelinap masuk, berdiri di dekat podium, dan mengeluarkan serangkaian bunyi klik-klik yang familiar.
+
+"Ah!" seru Profesor Finch, wajahnya berseri-seri. "Contoh langsung! Dia sedang... dia sedang mengkomunikasikan posisi gugus bintang Pleiades relatif terhadap..."
+
+"Oh, itu si Belang," tiba-tiba terdengar suara dari pintu. Seorang pria berseragam petugas kebersihan taman berdiri di sana, memegang sapu. "Dia cuma mau ngasih tahu teman-temannya kalau gerobak kebab Pak Udin tadi ninggalin banyak sisa kulit ayam di tong sampah dekat gerbang barat. Biasa, dia yang nemu duluan."
+
+Ruangan hening. Anjing pudel Fifi menggonggong sekali, seolah mengerti ironi situasi tersebut.
+
+## Epilog Tentang Kebab dan Kebenaran yang Lebih Prosaik
+
+Profesor Alistair Finch butuh waktu beberapa saat untuk memproses informasi tersebut. Teori agungnya tentang bahasa kosmik luwak dan misteri piramid runtuh berkeping-keping, digantikan oleh kenyataan yang jauh lebih... berbau kebab. Piramid itu? Ternyata memang proyek gagal mahasiswa seni jurusan patung tiga tahun lalu yang tidak pernah dibongkar. Bunyi klik-klik? Petugas kebersihan itu menjelaskan bahwa si Belang belajar meniru suara kunci mobil otomatis untuk menakut-nakuti kucing liar yang jadi saingannya dalam perebutan sisa makanan.
+
+Namun, anehnya, Profesor Finch tidak merasa hancur. Ada semacam keindahan dalam absurditas itu. Luwak-luwak itu memang punya sistem komunikasi yang rumit, lengkap dengan hierarki sosial (berdasarkan siapa yang pertama kali menemukan sumber makanan enak), penandaan teritorial (menggunakan sudut piramid sebagai patokan strategis), dan gosip (kemungkinan besar tentang kualitas kebab Pak Udin malam itu).
+
+Beberapa bulan kemudian, Profesor Alistair Finch menerbitkan sebuah makalah di jurnal "Catatan Observasi Zoologi Minor dan Fenomena Pinggiran Kota," sebuah publikasi yang dibaca oleh segelintir orang dan mungkin beberapa hewan pengerat yang cerdas. Judulnya: "Analisis Pragmatik Komunikasi Vokasional pada *Paradoxurus hermaphroditus* Urban dalam Konteks Kompetisi Sumber Daya Kuliner Sekunder: Studi Kasus Piramid Taman Kota Asteroid Biru." Makalah itu tidak mengguncang dunia sains, tapi bagi Profesor Finch, itu adalah pencapaian yang memuaskan. Ia telah menemukan kebenaran, meskipun kebenaran itu lebih banyak melibatkan sisa kulit ayam daripada rahasia bintang-bintang. Dan Barnaby, kaktus setianya, tampak setuju—atau setidaknya, masih berdiri tegak seperti biasa.
+
+---
+**Illustration:** "A comical scene at night in a dimly lit city park. Professor Alistair Finch, a nerdy man wearing a ridiculously leafy camouflage jacket, hides awkwardly behind a small bush, peering through large binoculars. In the foreground, a small, crudely made pyramid (about knee-high) made of cement and broken tiles stands absurdly. Several mischievous-looking civets (luwak) are gathered around the pyramid, one is perched on top, seemingly lecturing the others who look bored or distracted by a discarded kebab wrapper nearby. The overall mood is quirky and humorously futile."

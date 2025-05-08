@@ -1,0 +1,58 @@
+# Gagang Telepon Berbisik Genom
+
+## Tugas Suci Sang Kolektor Serpihan
+
+Barnaby "Barns" Featherstonehaugh (diucapkan 'Fenshaw', karena dunia memang gemar mempersulit hal-hal sepele seperti nama keluarga) memiliki pekerjaan yang, jika dijelaskan kepada orang awam, kemungkinan besar akan menghasilkan tatapan kosong diikuti pertanyaan sopan mengenai kewarasannya. Barns adalah seorang Kolektor Sampel Lapangan Tingkat Tiga untuk Institut Kodifikasi Silsilah Nasional, atau IKSN—sebuah lembaga pemerintah yang keberadaannya sama misteriusnya dengan tujuan akhir alam semesta, namun jauh lebih membosankan.
+
+Tugas harian Barns melibatkan perjalanan khusyuk ke berbagai telepon umum yang tersebar seperti jamur keras kepala di sudut-sudut kota Bleakminster yang muram. Berbekal tas kulit usang berisi pinset steril, kantong plastik zip-lock ukuran mini, dan sejumlah kapas penyeka yang mencurigakan, Barns akan mendekati setiap bilik telepon dengan keseriusan seorang arkeolog yang baru saja menemukan makam firaun yang belum terjamah, padahal yang dihadapinya hanyalah kotak logam berbau samar disinfektan dan keputusasaan.
+
+Prosedurnya, sebagaimana diatur dalam Manual Operasional IKSN edisi 1973 (belum pernah diperbarui), sangatlah spesifik: seka gagang telepon dengan kapas (gerakan searah jarum jam), amati sisa residu dengan kaca pembesar (standar 3x), kumpulkan serpihan apa pun yang tampak "signifikan secara genealogis" (istilah yang tidak pernah dijelaskan lebih lanjut) dengan pinset, masukkan ke dalam kantong zip-lock, beri label tanggal, waktu, lokasi (Kode Telepon: BLK-07b), dan deskripsi singkat ("serat biru muda, kemungkinan wol"; "remah tak dikenal, beraroma apel samar"; "partikel berkilauan, ungu"). Semua ini dilakukan Barns dengan keyakinan teguh bahwa dia sedang berkontribusi pada sesuatu yang monumental, meskipun dia sama sekali tidak tahu apa itu.
+
+Atasannya, Brenda Putterworth, Kepala Divisi Akuisisi Data Publik, adalah wanita yang hidup dalam keyakinan bahwa puncak inovasi teknologi tercapai sekitar tahun 1968 dan segala sesuatu setelahnya hanyalah penurunan standar yang menyedihkan. Memo-memo darinya ditulis dengan mesin ketik Underwood tua, penuh dengan koreksi Tipp-Ex yang tebal, dan sering kali berisi instruksi samar seperti, "Tingkatkan diversitas sampel audio-genetik dari kuadran selatan," yang membuat Barns hanya bisa menggaruk-garuk kepalanya sebelum memutuskan untuk menyeka mikrofon telepon dengan lebih bersemangat.
+
+## Misteri Residu dan Temuan Revolusioner (yang Mungkin Keliru)
+
+Belakangan ini, sampel-sampel yang dikumpulkan Barns menjadi semakin aneh. Bukan lagi sekadar sidik jari samar atau helaian rambut tak dikenal. Suatu Selasa, dia menemukan bulu halus berwarna krem yang, setelah konsultasi singkat dengan ensiklopedia hewan di perpustakaan kota, diidentifikasinya sebagai bulu llama. Bagaimana bulu llama bisa berakhir di gagang telepon umum di Jalan Puddle Lane masih menjadi misteri yang Barns putuskan untuk tidak terlalu dipikirkan; Manual Operasional tidak mencakup skenario llama. Lalu ada serpihan pai apel yang ditemukan di bilik telepon dekat pabrik biskuit, dan yang paling membingungkan, serbuk glitter berwarna pelangi yang tampaknya melapisi hampir seluruh permukaan telepon umum di depan klub malam "Disco Inferno" (yang sudah tutup sejak 1982).
+
+Sementara Barns sibuk mengumpulkan harta karun mikro ini, di kedalaman laboratorium IKSN yang remang-remang, Dr. Quentin Quibble sedang mengalami momen pencerahan ilmiah—atau setidaknya, sesuatu yang dia yakini sebagai pencerahan. Dr. Quibble, seorang pria dengan kacamata setebal dasar botol soda dan antusiasme yang berbanding terbalik dengan akurasi ilmiahnya, bertugas menganalisis sampel-sampel yang dikirim Barns dan rekan-rekannya.
+
+Menggunakan mesin sekuensing DNA rakitan sendiri yang diberi nama "Genomator 5000" (yang sebagian besar terdiri dari blender dapur bekas dan komputer Commodore 64), Dr. Quibble mulai mempublikasikan temuan-temuan yang menggemparkan komunitas ilmiah—setidaknya komunitas ilmiah internal IKSN yang terdiri dari dirinya sendiri dan seekor tikus laboratorium bernama Algernon.
+
+"Penelitian terbaru kami," tulis Dr. Quibble dalam buletin internal IKSN (dicetak stensil), "menunjukkan adanya korelasi genetik yang kuat antara populasi Bleakminster selatan dan spesies *Lama glama*. Implikasinya sungguh luar biasa! Mungkin nenek moyang kita adalah penggembala llama?" Temuan lain yang lebih sensasional adalah "identifikasi jejak genetik unik pada sampel pai apel, yang kami sebut *Homo Pielus*, menandakan kemungkinan adanya subspesies manusia yang berevolusi dengan simbiosis pastry." Temuan tentang glitter diabaikan sementara waktu karena Genomator 5000 cenderung bersin setiap kali menganalisisnya.
+
+Brenda Putterworth, tentu saja, sangat gembira. "Luar biasa, Quibble! Terus kumpulkan data itu! Ini akan menempatkan IKSN di peta!" katanya melalui interkom kantornya, suaranya berderak seperti kertas amplas. Dia segera mengeluarkan memo baru: "Perhatian Semua Kolektor Lapangan: Prioritaskan pengumpulan sampel dari area dengan aktivitas llama dan/atau pastry yang tinggi." Barns hanya bisa menghela napas dan menambahkan jaring penangkap kupu-kupu kecil ke dalam tasnya, untuk berjaga-jaga.
+
+## Percakapan Kode dan Biskuit Jahe
+
+Suatu sore yang basah kuyup khas Bleakminster, saat Barns sedang khusyuk menyeka gagang telepon di sudut taman kota yang sepi (Kode Telepon: BLK-12d, "noda lumpur, kemungkinan anjing"), dia mendengar suara dari bilik telepon di sebelahnya. Biasanya dia akan mengabaikannya—privasi pengguna telepon umum adalah hal yang sakral, setidaknya menurut Bab 4, Ayat 7b Manual Operasional. Tapi kali ini, percakapan itu terlalu aneh untuk diabaikan.
+
+"Operasi 'Kue Kering' siap diluncurkan," bisik suara serak. "Paket jahe sudah dienkripsi. Ingat, kayu manis adalah sinyal bahaya. Ulangi, kayu manis!" Ada jeda, lalu suara itu menambahkan, "Dan jangan lupa bawa susu."
+
+Barns membeku, pinsetnya melayang di udara. Operasi Kue Kering? Enkripsi jahe? Sinyal bahaya kayu manis? Ini jelas bukan percakapan biasa tentang tagihan listrik atau keluhan tentang cuaca. Dia melirik ke bilik sebelah. Seorang wanita tua dengan topi berbulu ungu sedang berbicara dengan penuh semangat ke gagang telepon, sambil sesekali mengangguk setuju pada dirinya sendiri. Setelah menutup telepon, wanita itu berjalan pergi sambil bersenandung riang, meninggalkan aroma samar kapulaga. Barns mencatatnya dalam lognya: "Aktivitas mencurigakan, melibatkan rempah-rempah dan kemungkinan spionase pastry." Dia memutuskan ini di luar lingkup tugasnya, meskipun sedikit menggoda untuk menyeka gagang telepon wanita itu untuk mencari "jejak kode".
+
+## Ledakan Glitter dan Kebenaran yang Mengetik
+
+Klimaks dari semua absurditas ini terjadi pada hari Kamis berikutnya. Dr. Quibble, dalam upaya ambisiusnya untuk membuktikan teori "Manusia Glitter Pelangi", memutuskan untuk memasukkan seluruh sampel glitter yang dikumpulkan dari depan bekas klub malam "Disco Inferno" ke dalam Genomator 5000. Hasilnya bisa ditebak oleh siapa saja yang memiliki pemahaman dasar tentang fisika dan peralatan dapur yang disalahgunakan.
+
+Dengan suara *WHOMP* yang diikuti oleh hujan partikel berkilauan yang spektakuler, Genomator 5000 meledak, melapisi seluruh laboratorium—termasuk Dr. Quibble dan Algernon—dengan lapisan glitter multi-warna yang tebal. Alarm kebakaran meraung-raung (lebih karena terkejut daripada karena api), dan kekacauan pun melanda markas IKSN.
+
+Di tengah kepanikan, Barns, yang kebetulan sedang mengantarkan sampel terbarunya ("lendir tak dikenal, hijau neon"), tersandung rak arsip tua di lorong belakang. Sebuah map tebal jatuh, menyebarkan kertas-kertas menguning ke lantai. Salah satu kertas itu menarik perhatiannya. Kertas itu berasal dari tahun 1958, memo pendirian IKSN, diketik dengan mesin yang jelas-jelas bermasalah.
+
+Di bagian tujuan lembaga, tertulis: "Tujuan utama Institut adalah untuk mengumpulkan *jejak sel* rakyat Bleakminster demi pemetaan silsilah nasional yang komprehensif melalui analisis telepon umum..." Tunggu sebentar. Barns melihat lebih dekat. Huruf 's' pada kata 'sel' tampak aneh, sedikit terangkat dan tidak sejajar. Di bawahnya, samar-samar terlihat bekas huruf lain yang dihapus dengan Tipp-Ex kuno. Huruf 'u'. Lalu huruf 'a', 'r', 'a'. Astaga. Memo itu seharusnya berbunyi: "mengumpulkan *rekaman suara* rakyat"! Kesalahan ketik sederhana, diperparah oleh birokrasi yang terlalu kaku untuk bertanya, telah menciptakan misi pengumpulan DNA via telepon umum selama puluhan tahun! Seluruh keberadaan IKSN didasarkan pada kesalahan ketik!
+
+Tiba-tiba, telepon merah darurat di dinding berdering nyaring. Itu adalah telepon khusus yang terhubung langsung ke... yah, tidak ada yang benar-benar yakin ke mana. Brenda Putterworth, wajahnya pucat pasi di balik lapisan debu glitter tipis, meraih gagang telepon itu. "Halo! Markas Besar? Ini Putterworth! Ada insiden... insiden glitter! Kirim bantuan! Dan mungkin beberapa lap basah!"
+
+Namun, telepon itu tidak terhubung ke Markas Besar (yang mungkin juga tidak ada). Itu adalah telepon yang sama dengan yang digunakan wanita tua bertopi ungu beberapa hari lalu. Saat Brenda menyebut kata "insiden", diikuti dengan kepanikannya, dia tanpa sadar mengaktifkan protokol darurat jaringan mata-mata kue jahe. Di ujung lain, seorang operator menjawab dengan tenang, "Kode 'Kayu Manis' diterima. Tim ekstraksi kue kering sedang menuju lokasi Anda. Tetap tenang dan siapkan resep rahasia." Brenda hanya bisa melongo, gagang telepon di tangannya terasa sangat berat.
+
+## Epilog Roti Jahe dan Peninggalan Teleponik
+
+IKSN, seperti yang bisa diduga, tidak bertahan lama setelah Insiden Glitter Besar. Penyelidikan pemerintah (yang sama bingungnya) menyimpulkan bahwa lembaga itu "secara operasional tidak relevan dan secara ilmiah meragukan," lalu membubarkannya dengan memo singkat yang, ironisnya, juga memiliki beberapa kesalahan ketik.
+
+Dr. Quibble, setelah dibersihkan dari glitter, memutuskan untuk mengejar panggilan sejatinya dan membuka toko roti bernama "Teori Pai Terpadu," yang menjual pai apel "berdasarkan data empiris" dan roti llama (yang ternyata hanya roti gandum biasa berbentuk llama).
+
+Brenda Putterworth menghabiskan masa pensiunnya mencoba memahami dunia spionase internasional berbasis pastry, menghadiri pertemuan rahasia di toko-toko kue, dan selalu membawa sekaleng kayu manis bubuk untuk keadaan darurat.
+
+Dan Barnaby "Barns" Featherstonehaugh? Dia ditawari pekerjaan oleh jaringan mata-mata kue jahe. Tugasnya: mengantarkan pesan-pesan terenkripsi yang disamarkan sebagai biskuit jahe ke seluruh penjuru kota. Pekerjaan itu aneh, tentu saja, tapi setidaknya dia tahu *mengapa* dia melakukannya. Dan kadang-kadang, dia masih mampir ke telepon umum tua di Jalan Puddle Lane, bukan untuk mengumpulkan sampel, tapi sekadar bernostalgia tentang masa ketika dunia terasa sedikit lebih... lengket. Telepon-telepon umum itu sendiri kini menjadi objek wisata aneh, tempat orang meninggalkan permen karet bekas atau catatan kecil, berharap menjadi bagian dari legenda urban tentang lembaga pemerintah yang mencoba memetakan silsilah bangsa melalui residu telepon.
+
+---
+**Illustration:** "A slightly bewildered man in an old-fashioned trench coat (Barnaby) standing inside a classic red British telephone box, meticulously using tweezers to pick up a single, brightly colored llama hair from the telephone receiver, while outside the booth, a llama casually peers in with mild curiosity. The scene has a gloomy, slightly absurd Bleakminster atmosphere, maybe with a faint shimmer of glitter on the phone booth floor."

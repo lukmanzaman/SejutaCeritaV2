@@ -1,0 +1,47 @@
+# Sonata Sumbang Patung Kurcaci
+
+## Prolog yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Barnaby Buttercup meyakini bahwa hidupnya adalah sebuah opera megah yang ditulis oleh komponis kosmik yang sayangnya agak tuli nada. Setiap pagi, ia tidak sekadar bangun; ia *memulai babak baru*. Sarapan bukanlah sekadar roti panggang; itu adalah *adegan pengisian bahan bakar jiwa*. Dan tetangganya, Agnes Periwinkle, bukanlah sekadar wanita paruh baya yang hobi berkebun; ia adalah *antagonis tragis* dalam epopeya pribadinya, seorang Ratu Malam versi kompleks perumahan yang bersenjatakan sekop dan tatapan menghakimi.
+
+Pusat alam semesta Barnaby, jantung dari segala melodrama panggung kehidupannya, bukanlah hatinya sendiri (yang ia yakini terbuat dari beludru dan senar biola), melainkan sebuah gramafon antik bernama "Maestro". Maestro bukanlah sekadar pemutar piringan hitam. Oh, tidak. Maestro adalah artefak sonik, sebuah portal menuju era keemasan di mana emosi masih diekspresikan melalui getaran jarum pada alur vinil, bukan emoji kedip mata. Wujudnya sendiri dramatis: terbuat dari kayu mahoni yang warnanya mengingatkan pada teh tubruk terlalu lama, dengan corong kuningan raksasa yang bentuknya mirip terompet malaikat yang sedang masuk angin. Maestro ditempatkan dengan khidmat di dekat jendela ruang tamu Barnaby, posisi yang strategis untuk menyiarkan simfoni (atau lebih sering, simfoni-desis-dan-lompatan-jarum) perasaannya kepada dunia luar, atau setidaknya kepada petak mawar milik Agnes Periwinkle.
+
+## Insiden Kertas Terbang dan Deklarasi Perang Musikal
+
+Konflik, sebagaimana layaknya dalam opera agung, tak terhindarkan. Suatu Selasa pagi yang cerah dan sama sekali tidak puitis, seekor merpati pos (Barnaby bersumpah itu merpati pos, meski Agnes kemudian mengklaim itu hanya burung dara biasa yang kebetulan membawa secarik kertas tagihan listrik yang tertiup angin) menjatuhkan sebuah catatan di depan pintu Barnaby. Catatan itu, ditulis dengan mesin tik yang ketukannya rapi dan tanpa ampun, berasal dari Agnes. Isinya? Sebuah permintaan sopan – terlalu sopan, menurut Barnaby, yang mencurigai kesopanan sebagai kedok agresi pasif terburuk – agar Barnaby mempertimbangkan volume Maestro, terutama saat memutar rekaman *castrato* favoritnya yang melengking di nada G kres tinggi.
+
+Bagi orang normal, ini mungkin sekadar keluhan kebisingan. Bagi Barnaby Buttercup, ini adalah *casus belli*. Sebuah tantangan dilemparkan. Sarung tangan metaforis telah mengenai wajah artistiknya. Agnes Periwinkle, si Ratu Malam dari rumah nomor 7, telah menabuh genderang perang. Bukan perang biasa, tentu saja. Ini adalah Perang Estetika Agung Gang Melati.
+
+Barnaby merespons dengan satu-satunya cara yang ia tahu: melalui drama dan volume. Ia mulai memutar Maestro hanya pada saat-saat yang ia anggap memiliki signifikansi puitis mendalam. Misalnya, ketika seekor kucing melintas dengan gaya malas yang eksistensial, ia akan memutar *Adagio in G Minor*. Ketika tukang pos salah memasukkan surat ke rumahnya, *Lacrimosa* dari Mozart akan mengalun (dengan desisan ekstra). Tujuannya bukan sekadar membalas, tapi untuk *mengedukasi* Agnes tentang kedalaman jiwa manusia yang bisa terkandung dalam musik, bahkan jika musik itu terdengar seperti kucing berkelahi di dalam tong sampah kaleng.
+
+Agnes, yang sistem kekebalan emosionalnya telah ditempa oleh bertahun-tahun bertetangga dengan Barnaby, membalas dengan caranya sendiri. Ia mulai menyiangi rumput liar dengan intensitas seorang gladiator tepat di bawah jendela Barnaby setiap kali Maestro berbunyi. Kadang, ia akan menyetel radio tuanya ke saluran musik polka Bavaria dengan volume cukup keras untuk menyaingi *Overture 1812* versi Maestro yang serak. Ini adalah umpan palsu yang sempurna; pertarungan seolah-olah tentang kebisingan versus kebisingan, polka versus opera, padahal intinya jauh lebih... aneh.
+
+Di tengah perseteruan sonik ini, Maestro mulai menunjukkan tanda-tanda kelelahan tempur. Jarumnya melompat lebih sering, dan kenop volumenya kadang macet di posisi "Agak Terlalu Keras untuk Pukul Sebelas Malam". Barnaby, tentu saja, menyalahkan "aura negatif filistin" yang dipancarkan oleh Agnes. Ia bahkan melihat ada retakan kecil baru di dekat tepi corong kuningan Maestro – sebuah luka perang, pikirnya heroik. Ini hanya memperkuat tekadnya: ia harus menggelar sebuah pertunjukan pamungkas, sebuah konser terbuka yang akan menghancurkan benteng pertahanan ketidakpedulian Agnes.
+
+## Konser Taman dan Kejatuhan Keramik yang Tak Terduga
+
+Maka, pada suatu senja yang warnanya cukup dramatis (jingga, ungu, dengan sedikit semburat kelabu yang menurut Barnaby melambangkan keputusasaan universal), Barnaby memindahkan Maestro ke taman depannya. Dengan hati-hati, ia meletakkan piringan hitam paling tragis miliknya – sebuah aria opera Italia yang begitu menyayat hati hingga Barnaby yakin rumput pun ikut menangis saat mendengarnya. Piringan hitam ini istimewa, bukan hanya karena kontennya, tetapi karena memiliki goresan khas di bagian klimaks yang selalu menghasilkan suara "SKREEEETCH!" yang spektakuler (ini adalah detail yang tampak sepele, seperti remah roti di atas permadani Persia, namun takdir punya cara aneh untuk memanfaatkan remah).
+
+Barnaby menyalakan Maestro. Musik mengalun, meliuk-liuk di udara senja, bercampur dengan suara jangkrik dan dengung samar mobil di kejauhan. Ia berdiri di samping Maestro, satu tangan di dada, ekspresinya campuran antara penderitaan agung dan harapan agar Agnes mengintip dari balik tirainya. Musik mencapai bagian klimaks, bagian dengan goresan legendaris itu... "SKREEEETCH!"
+
+Getaran dari suara sumbang itu, ditambah dengan usia Maestro dan retakan kecil yang sudah ada, ternyata menjadi batas akhir ketahanan corong kuningan. Sepotong kecil kuningan di tepi corong – bagian yang retak itu – patah. Benda itu tidak jatuh begitu saja. Tidak, ini adalah opera Barnaby, di mana fisika pun harus tunduk pada narasi. Potongan kuningan itu *terbang*, melesat seperti peluru nyasar dengan lintasan balistik yang hanya bisa dihitung oleh seorang ahli matematika yang juga penggemar berat komedi slapstick.
+
+Targetnya? Patung kurcaci taman milik Agnes. Bukan sembarang kurcaci. Ini adalah kurcaci dengan ekspresi terkejut permanen, memegang pancing mini, dan mengenakan topi kerucut merah yang posisinya agak miring secara provokatif. Potongan kuningan menghantam topi kerucut itu dengan suara "KLANG!" yang antiklimaks, membuat sang kurcaci terpelanting dan jatuh telentang dengan gaya yang sama sekali tidak heroik.
+
+## Intermezzo Tawa dan Gencatan Senjata Tak Resmi
+
+Keheningan turun. Bukan keheningan penuh kekaguman pasca-pertunjukan, tapi keheningan canggung yang biasanya mengikuti suara piring pecah di pesta makan malam. Maestro terus mendesis pelan. Barnaby menatap kurcaci yang terkapar, lalu ke potongan kuningan di rumput, lalu ke Maestro yang kini tampak sedikit... compong. Kengerian memenuhi dirinya, bukan karena kerusakan properti, tapi karena *ketidaksesuaian dramatis*. Kurcaci jatuh? Ini bukan tragedi Yunani, ini komedi situasi!
+
+Pintu rumah Agnes terbuka. Ia melangkah keluar, tatapannya menyapu pemandangan: Barnaby yang membeku, Maestro yang mendesis, dan kurcaci kesayangannya yang tergeletak tak berdaya. Barnaby menahan napas, siap menerima omelan epik, mungkin kutukan dalam bahasa Latin, atau setidaknya tatapan sedingin es.
+
+Sebaliknya, Agnes Periwinkle mulai tertawa. Bukan tawa mengejek, tapi tawa geli yang meledak-ledak, jenis tawa yang muncul ketika Anda menyadari betapa absurdnya seluruh situasi. Ia tertawa sampai air matanya keluar, menunjuk ke arah kurcaci dan potongan kuningan dengan jari gemetar.
+
+Tawa Agnes adalah pemecah mantra. "Perang Estetika Agung" menguap begitu saja. Barnaby, untuk pertama kalinya dalam waktu yang lama, merasa bingung harus bereaksi seperti apa. Tidak ada naskah untuk ini. Dengan kikuk, ia melangkah mendekat dan membantu Agnes menegakkan kembali kurcaci itu, yang topinya kini penyok sedikit.
+
+"Maaf soal... uh... kurcacinya," gumam Barnaby, merasa sangat tidak dramatis.
+"Tidak apa-apa," kata Agnes, masih sedikit terkikik. "Kurasa Percy (nama kurcacinya) memang butuh sedikit petualangan."
+
+Mereka berdiri di sana sejenak dalam keheningan yang anehnya nyaman. Maestro tetap diam, corongnya yang terluka tampak seperti seringai sedih. Untuk sementara, tidak ada opera, tidak ada polka, hanya suara senja dan kesadaran bersama akan absurditas pertengkaran mereka. Barnaby mendapati keheningan itu... menenangkan. Mungkin, pikirnya sejenak, ada drama tersendiri dalam kesunyian. Mungkin ia akan mencoba mendengarkan kesunyian lebih sering. Atau mungkin ia hanya perlu membeli lem super untuk Maestro. Opera harus terus berjalan, bukan? Meski mungkin dengan sedikit improvisasi keramik di babak berikutnya.
+
+---
+**Illustration:** "A slightly disheveled man in a velvet smoking jacket (Barnaby) standing frozen in horror in a suburban garden at twilight. Next to him is a large, antique brass gramophone with a noticeable piece broken off its horn. In mid-air, the broken brass piece is frozen just inches away from hitting the ridiculously pointy hat of a startled-looking garden gnome holding a tiny fishing rod. In the background, a neighbour woman (Agnes) peeks from her window, initially looking annoyed but just starting to break into a surprised laugh. The style is quirky, slightly exaggerated, and captures the absurd moment of impact."

@@ -1,0 +1,40 @@
+# Flamingo Butuh Kehangatan
+
+## Sebuah Ambisi Viral dan Sebotol Minyak Esensial Meragukan
+
+Barnaby Flutterwing menatap layar ponselnya dengan intensitas yang biasanya hanya ia berikan pada tanggal kedaluwarsa susu di kulkas. Di layar, seorang wanita bernama Brenda Gasket, dengan senyum yang tampak dipaksakan dan latar belakang tirai motif bunga matahari yang mencurigakan, sedang mempromosikan #AromaZenChallenge. Tantangannya sederhana, atau begitulah kelihatannya: oleskan campuran minyak esensial Lavender-Peppermint-KausKakiBekas (nama merek dagang terdaftar, rupanya) ke titik-titik nadi sambil melakukan pose yoga "Bangau Mabuk Mencari Kunci". Tujuannya? Mencapai pencerahan instan, kedamaian batin, dan tentu saja, potensi viral tak terbatas.
+
+Barnaby, seorang pria yang puncak pencapaian sosial medianya adalah foto roti bakar gosong yang mendapat tiga 'likes' (salah satunya dari ibunya), merasa terpanggil. Ketenangan jiwa terdengar bagus, tapi potensi menjadi sensasi internet? Itu adalah panggilan jiwa yang sebenarnya. Ia segera memesan paket pemula "AromaZen Starter Kit" seharga ginjal kecil, yang tiba dalam kemasan mencurigakan berbau kapur barus dan optimisme palsu. Botol minyak esensialnya terasa agak lengket dan labelnya tampak seperti dicetak menggunakan kentang. Tapi hei, demi pencerahan!
+
+## Ketika Kucing Tetangga Menjadi Mata-mata
+
+Percobaan pertama Barnaby dengan #AromaZenChallenge tidak berjalan mulus. Campuran Lavender-Peppermint-KausKakiBekas ternyata menghasilkan aroma yang, alih-alih menenangkan, justru mengingatkannya pada kompartemen sarung tangan mobil kakeknya yang telah lama hilang, dicampur dengan sedikit bau keju basi. Pose "Bangau Mabuk Mencari Kunci" lebih sulit dari kelihatannya; ia lebih mirip flamingo kejang mencoba mengusir lalat.
+
+Alih-alih pencerahan, Barnaby mulai mengalami halusinasi ringan. Ia bersumpah melihat sekawanan penguin menari salsa di atas mesin cuci. Lebih mengkhawatirkan lagi, ia mulai curiga bahwa Muffin, kucing gemuk milik tetangganya, Ny. Higginsworth, sebenarnya adalah agen rahasia yang dikirim untuk memantau konsumsi teh herbalnya. Muffin hanya duduk di pagar, menjilat cakarnya, tapi Barnaby yakin ia melihat sandi morse dalam kedipan mata si kucing. "Dia tahu aku tidak memilah sampah daur ulang dengan benar," gumam Barnaby panik, sambil mengoleskan lebih banyak minyak berbau aneh itu ke pelipisnya. Mungkin ini bagian dari proses pencerahan? Meragukan tetangga berbulu Anda?
+
+## Formulir 7B-Omega dan Ancaman Durian Sintetis
+
+Ternyata, Barnaby bukan satu-satunya yang mencoba tantangan ini. #AromaZenChallenge meledak seperti popcorn dalam microwave yang rusak. Internet dipenuhi video orang-orang yang terhuyung-huyung dalam pose yoga aneh sambil mengeluh tentang mencium bau brokoli panggang atau mendengar bisikan resep sup bawang. Popularitas ini menarik perhatian entitas yang keberadaannya tidak diketahui siapa pun sampai saat itu: Departemen Regulasi Sensasi Olfaktori dan Fenomena Viral (DRSOFV).
+
+Suatu pagi, bel pintu Barnaby berdering. Di luar berdiri seorang pria berkacamata tebal dengan setelan abu-abu yang tampak kaku, memegang papan klip dan alat aneh yang mirip pengocok telur elektronik. "Reginald Piffle, DRSOFV," katanya datar. "Kami menerima laporan tentang aktivitas olfaktori yang tidak sesuai standar di properti ini. Saya di sini untuk melakukan Inspeksi Kepatuhan Aroma berdasarkan Formulir 7B-Omega, sub-bagian 12, paragraf C."
+
+Petugas Piffle menghabiskan dua jam berikutnya mengukur "partikel aroma per meter kubik" di ruang tamu Barnaby, mengeluh tentang "tingkat peppermint yang berpotensi mengganggu pola tidur regional", dan menanyakan apakah Barnaby memiliki izin untuk "emisi aroma kaus kaki bekas di atas ambang batas perumahan". Barnaby hanya bisa mengangguk bingung, merasa seperti karakter dalam novel birokrasi yang sangat membosankan.
+
+Situasi menjadi lebih rumit ketika Brenda Gasket sendiri muncul di depan pintu Barnaby, beberapa hari setelah inspeksi Piffle. Ia kini mempromosikan minyak esensial edisi terbatas "Pencerahan Instan Plus". "Ini mengandung energi kuantum aroma, Barnaby!" serunya antusias. "Dan sedikit tambahan aroma durian sintetis untuk membuka cakra kebahagiaanmu yang paling dalam!" Barnaby, yang membenci durian lebih dari tagihan pajak, mulai merasa pencerahan semakin jauh. Sementara itu, Petugas Piffle mengirim surat peringatan baru tentang "potensi interferensi frekuensi durian dengan sinyal televisi tetangga".
+
+## Fenomena Rajutan Massal Spontan
+
+Terjebak di antara instruksi Brenda yang semakin mistis ("Visualisasikan aroma lavender sebagai jembatan menuju kesadaran kosmik alpaka!") dan regulasi Piffle yang makin mustahil ("Dilarang keras menggunakan aroma peppermint bersamaan dengan siaran berita cuaca antara pukul 18:03 dan 18:07"), Barnaby mencapai titik puncaknya. Dalam keputusasaan, ia mencampur *semua* sisa minyak esensialnya – Lavender-Peppermint-KausKakiBekas, Pencerahan Instan Plus (dengan durian sintetisnya), ditambah sedikit minyak kayu putih sisa obat masuk angin – ke dalam diffusernya, sambil tanpa sengaja menyemprotkan semprotan anti-serangga milik Petugas Piffle yang tertinggal saat inspeksi terakhir.
+
+Hasilnya sungguh di luar dugaan. Tidak ada pencerahan. Tidak ada penguin menari. Sebaliknya, gelombang energi aneh menyebar dari rumah Barnaby. Dalam radius satu kilometer, orang-orang tiba-tiba merasakan dorongan yang tak tertahankan untuk mulai merajut. Bukan sembarang rajutan, tapi syal. Syal berwarna cerah untuk flamingo. Para tetangga, tukang pos, bahkan Muffin si kucing (yang ternyata sedang tidur, bukan memata-matai) terlihat sibuk dengan benang wol dan jarum rajut, bergumam tentang betapa kedinginannya flamingo-flamingo malang itu. Fenomena Rajutan Massal Spontan, begitu media menjulukinya.
+
+## Staples, Balas Dendam, dan Takdir Seekor Flamingo
+
+Kebenaran akhirnya terungkap, bukan melalui pencerahan spiritual, tetapi melalui memo internal DRSOFV yang bocor (rupanya dicetak di kertas yang salah karena kehabisan staples). Ternyata, DRSOFV tidak pernah benar-benar peduli tentang regulasi aroma. Departemen itu diciptakan sebagai pengalih perhatian besar-besaran dari skandal pemerintah terkait pembelian staples emas murni senilai miliaran untuk kantor pajak. #AromaZenChallenge hanyalah kambing hitam yang sempurna.
+
+Dan Brenda Gasket? Dia adalah mantan kepala akuntan di proyek staples emas itu, yang dipecat karena mempertanyakan mengapa staples perlu dilapisi emas 24 karat. #AromaZenChallenge adalah bentuk balas dendamnya yang aneh dan pasif-agresif, meskipun ia sendiri tidak menyangka akan se-viral itu. Campuran minyak esensialnya memang aneh, tapi tidak berbahaya. Efek "ingin merajut untuk flamingo"? Itu murni hasil reaksi kimia tak terduga antara durian sintetis dalam "Pencerahan Instan Plus" dan bahan aktif dalam semprotan anti-serangga murahan milik Petugas Piffle. Sebuah kebetulan kosmik yang absurd.
+
+Barnaby Flutterwing tidak pernah mencapai pencerahan. Namun, ia menjadi viral. Video dirinya yang sedang panik mencoba merajut syal flamingo sambil dikejar oleh Ny. Higginsworth (yang ingin meminjam benang wol pink) menjadi meme global. Ia terkenal sebagai "Pria Rajut Flamingo". Kedamaian batin mungkin masih jauh, tapi setidaknya ia punya koleksi syal mini yang sangat banyak, kalau-kalau ia bertemu flamingo yang kedinginan. Dan Muffin? Kucing itu tetap duduk di pagar, menjilati cakarnya, mungkin diam-diam menilai teknik rajutan Barnaby. Atau mungkin, hanya menjadi kucing. Siapa yang tahu pasti di dunia yang absurd ini?
+
+---
+**Illustration:** "A middle-aged man, Barnaby Flutterwing, looking utterly bewildered, frantically knitting a tiny, brightly colored scarf while surrounded by imaginary, slightly transparent pink flamingos wearing concerned expressions. In the background, a grumpy-looking bureaucrat, Reginald Piffle, is trying to measure the air with a bizarre contraption resembling an egg whisk attached to a Geiger counter. The setting is a slightly messy living room with a faint, colorful haze."

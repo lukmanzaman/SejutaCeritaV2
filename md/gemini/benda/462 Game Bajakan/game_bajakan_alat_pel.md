@@ -1,0 +1,42 @@
+# Pembersih Piksel Pengacau Galaksi
+
+## Babak Satu: Euforia Digital dan Ancaman Serat Mikro
+
+Budi Susanto adalah seorang pria yang keyakinannya pada supremasi harga murah hanya bisa ditandingi oleh keyakinannya bahwa debu adalah konspirasi yang diciptakan oleh produsen penyedot debu. Koleksi game bajakannya, yang tersimpan rapi (menurut standarnya yang agak longgar) dalam tumpukan DVD-R berwarna pelangi di sudut kamarnya yang remang-remang, adalah bukti nyata filosofi hidupnya. Hari itu adalah hari besar. "Penakluk Galaksi 7: Edisi Pembalasan Dendam Kuih Lapis," judul yang entah bagaimana berhasil terdengar epik sekaligus membingungkan, akhirnya berhasil ia dapatkan dari langganan tetapnya, seorang pria bernama Pak Kumis yang berjualan di lorong belakang pusat perbelanjaan dengan aura misterius seorang filsuf yang kebetulan juga menjual perangkat lunak ilegal.
+
+Namun, euforia Budi sedikit ternoda. Pagi itu, ibunya, seorang wanita yang energinya berbanding terbalik dengan toleransinya terhadap kekacauan domestik, telah menitahkan pembelian alat pel baru. Alat pel lama, menurutnya, lebih mirip gumpalan rambut monster rawa daripada alat pembersih. Maka, dengan berat hati dan dompet yang lebih ringan, Budi pulang membawa dua benda: sebuah cakram berkilauan berisi petualangan antarplanet ilegal dan sebatang tongkat dengan kepala berumbai serat mikro modern yang menjanjikan lantai bersih tanpa noda (janji yang Budi anggap sangat mencurigakan).
+
+Ia meletakkan alat pel itu dengan canggung di sudut, seolah benda itu adalah artefak alien yang bisa meledak jika disentuh. Kemudian, dengan ritual khidmat seorang penyembah teknologi gelap, ia memasukkan DVD "Penakluk Galaksi 7" ke dalam komputernya yang sudah uzur namun setia. Proses instalasi berjalan lancar, sebuah keajaiban kecil mengingat reputasi Pak Kumis yang kadang kala menyertakan *malware* sebagai bonus tak terduga. Layar monitor menyala, menampilkan logo game yang megah – sebuah kapal induk luar angkasa raksasa melayang di atas galaksi spiral, diiringi musik orkestra yang heroik. Budi menyeringai. Saatnya menaklukkan semesta (dengan anggaran terbatas).
+
+## Babak Dua: Ketika Kapten Kapal Jadi Petugas Kebersihan
+
+Beberapa jam kemudian, seringai Budi telah berubah menjadi kerutan dahi yang dalam. Sesuatu yang sangat, sangat aneh sedang terjadi di "Penakluk Galaksi 7". Kapten Rex Nebula, protagonis berotot dengan rahang baja dan tatapan membara yang seharusnya memimpin serangan ke jantung Kekaisaran Zargonian, malah terlihat… sibuk. Bukan sibuk merencanakan strategi atau menembakkan laser penghancur planet, melainkan sibuk membersihkan lantai jembatan komando kapalnya. Dengan apa? Dengan sebuah objek virtual yang sangat mirip alat pel.
+
+Awalnya Budi mengira ini semacam *easter egg* konyol, lelucon tersembunyi dari para pengembang (atau pembajak). Tapi Kapten Rex tidak berhenti. Misi pertama, "Menyusup ke Stasiun Luar Angkasa Musuh," berubah menjadi "Menggosok Noda Kopi Alien di Koridor Utama." Misi kedua, "Menyelamatkan Putri Andromeda dari Cengkeraman Robot Pembunuh," malah menjadi "Memastikan Lantai Ruang Singgasana Bebas Debu Sebelum Putri Tiba." Setiap kali Budi mencoba mengarahkan Kapten Rex untuk menembak alien kadal bermata tiga yang menyerbu, sang kapten malah bergumam tentang noda membandel di langit-langit dan mengeluarkan alat pel virtualnya lagi.
+
+"Ini tidak benar," gumam Budi pada dirinya sendiri, menggaruk kepalanya yang tidak gatal. "Pasti ada *bug*. Atau mungkin *glitch*. Atau jangan-jangan ini fitur tersembunyi yang sangat canggih untuk mengajarkan nilai-nilai kebersihan pada generasi muda?" Ia mencoba me-restart game. Tidak berhasil. Ia mencoba menginstal ulang. Hasilnya sama. Kapten Rex tetap pada misinya yang baru: menjadikan galaksi tempat yang lebih bersih, satu lantai demi satu lantai.
+
+Frustrasi, Budi menendang udara. Matanya tanpa sengaja menangkap alat pel baru yang masih terbungkus plastik di sudut ruangan. Sebuah ide gila, begitu absurd hingga terasa mungkin benar dalam alam semesta Budi yang sering kali berjalan miring, mulai terbentuk. Mungkinkah? Mungkinkah ada koneksi antara game bajakan ini dan alat pel sungguhan yang baru dibelinya?
+
+## Babak Tiga: Investigasi Serat Mikro dan Konspirasi Piksel
+
+Teori Budi, yang ia sebut sebagai "Hipotesis Keterkaitan Kausal Alat Pel dan Perangkat Lunak Curian," berkembang pesat dalam beberapa jam berikutnya. Ia mulai melihat pola di mana-mana. Warna serat mikro alat pel barunya – biru elektrik – sama persis dengan warna energi yang keluar dari alat pel virtual Kapten Rex. Gagang aluminium alat pel itu terasa dingin saat disentuh, sama seperti deskripsi medan gaya pelindung kapal luar angkasa dalam manual game (yang ia unduh secara ilegal, tentu saja).
+
+"Ini bukan kebetulan," bisik Budi pada poster grup musik K-Pop di dindingnya, seolah mencari konfirmasi. "Pak Kumis pasti telah melakukan sesuatu. Mungkin dia menyematkan semacam kode nano-bot pembersih ke dalam DVD bajakan ini, yang secara tidak sengaja teraktivasi oleh medan energi statis dari alat pel baru!" Logikanya mungkin terdengar seperti plot film fiksi ilmiah kelas B yang ditulis oleh seseorang yang terlalu banyak minum kopi, tapi bagi Budi, itu masuk akal.
+
+Ia memutuskan untuk melakukan eksperimen. Dengan hati-hati, ia mengambil alat pel baru itu. Ia meletakkannya di samping CPU komputernya. Tidak ada perubahan. Kapten Rex masih asyik memoles panel kontrol dengan kain lap virtual. Kemudian, Budi mencoba menggerakkan alat pel itu, meniru gerakan mengepel lantai kamarnya sendiri, sambil matanya terpaku pada layar.
+
+Ajaib! Setiap kali Budi mengayunkan alat pel asli ke kiri, Kapten Rex di layar juga mengayunkan alat pel virtualnya ke kiri. Ketika Budi menggosok lebih keras pada noda imajiner di lantai kamarnya, Kapten Rex juga tampak lebih bersemangat membersihkan tumpahan oli mesin alien di game. Alien kadal yang mencoba menyerang kini hanya diabaikan, atau lebih buruk lagi, disemprot dengan cairan pembersih virtual oleh Kapten Rex yang bergumam, "Minggir kau, makhluk kotor! Aku sedang bekerja!"
+
+"Eureka!" seru Budi, nyaris menjatuhkan alat pelnya. "Aku menemukannya! Game ini tidak rusak! Ini adalah... ini adalah *Realitas Teraugmentasi Tingkat Lanjut* yang tidak sengaja terpasang! Alat pel ini adalah *controller*-nya!"
+
+## Babak Empat: Harmoni Mengepel Lintas Dimensi (Semacam)
+
+Sejak penemuan itu, cara Budi bermain "Penakluk Galaksi 7" berubah drastis. Ia tidak lagi duduk manis di kursinya. Ia berdiri, alat pel di tangan, bergerak mengelilingi kamarnya seolah sedang melakukan tarian perang yang aneh. Untuk mengalahkan bos terakhir Kekaisaran Zargonian (yang menurut game adalah noda kerak kapur raksasa di ruang mesin), Budi harus melakukan gerakan mengepel yang rumit dan penuh tenaga di dunia nyata. Kamarnya tidak pernah sebersih ini. Ibunya, meskipun bingung dengan perilaku putranya yang tiba-tiba rajin bersih-bersih sambil berteriak "Mati kau, noda jahat!", diam-diam merasa senang.
+
+Budi berhasil menamatkan game itu, bukan dengan tembakan laser, tapi dengan lantai kapal luar angkasa virtual yang paling berkilau di seluruh kuadran Alfa. Ia merasa puas, lelah, dan lengannya pegal. Ia meletakkan alat pelnya dengan hormat di sudut. Mungkin membajak game tidak selalu buruk, pikirnya. Kadang-kadang, itu bisa mengarah pada penemuan diri dan lantai yang higienis.
+
+Namun, ada satu hal kecil yang mengganggunya. Malam itu, saat ia mencoba memainkan game bajakan lain ("Simulator Beternak Llama di Pegunungan Andes"), ia mendapati dirinya tanpa sadar meraih alat pel di sudut ruangan. Llama-llama virtualnya mungkin tidak butuh lantai yang dipel, tapi entah kenapa, Budi merasa lebih tenang jika alat pel itu ada di dekatnya. Seolah-olah serat mikro biru elektrik itu kini menjadi bagian tak terpisahkan dari pengalaman digitalnya, sebuah pengingat bisu akan petualangan membersihkan galaksi yang absurd. Atau mungkin, hanya saja lantai kamarnya memang cepat kotor. Siapa yang tahu?
+
+---
+**Illustration:** "A young man with messy hair and overly intense eyes playing a computer game in a dimly lit room. He's standing, awkwardly holding a real-life blue mop like a weapon, mimicking movements. On the computer screen, a muscular space hero character is vigorously mopping the shiny floor of a spaceship bridge, ignoring attacking green aliens in the background. The overall mood is comically serious and absurd."

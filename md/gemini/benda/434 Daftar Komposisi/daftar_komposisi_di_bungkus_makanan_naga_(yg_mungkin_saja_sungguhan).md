@@ -1,0 +1,56 @@
+# Konservan Naga Atau Apa Sajalah
+
+## Pengungkapan Pertama yang Renyah
+
+Budi Santoso menjalani hidupnya dengan ketelitian seorang akuntan yang menghitung butir debu di keyboard-nya. Rutinitas adalah agamanya, dan kejutan adalah bid'ah terbesar. Suatu Selasa sore yang unremarkable, dalam perjalanan pulang dari pekerjaan yang melibatkan pemindahan angka dari satu kolom ke kolom lain (sebuah proses yang, menurut deskripsi pekerjaannya, "penting bagi kelangsungan ekosistem finansial modern"), Budi mampir ke minimarket lokal untuk membeli pelipur lara standar: camilan. Matanya tertumbuk pada produk baru dengan kemasan mencolok berwarna oranye neon dan ungu elektrik: "Keripik Jagung Rasa Keju Supernova Meledak (Dengan Percikan Teka-teki Alam Semesta)". Nama yang cukup ambisius untuk jagung gepeng yang digoreng.
+
+Tentu saja, sebagai penganut aliran kehati-hatian ekstrem, Budi tidak akan memasukkan sesuatu ke dalam tubuhnya tanpa terlebih dahulu melakukan audit mendalam terhadap daftar komposisi. Dia membalik kemasan dengan gerakan seremonial. Daftar itu panjang. Sangat panjang. Cukup panjang untuk membuat epik Mesopotamia tampak seperti catatan belanja singkat. Di sana tertera: Jagung Pilihan (dipilih oleh siapa? tidak dijelaskan), Minyak Kelapa Sawit Berkelanjutan (berkelanjutan sampai kapan?), Bumbu Rasa Keju Supernova (terdiri dari: Bubuk Keju Sintetis, Garam Himalaya yang Mungkin Pernah Mendaki Gunung, Monosodium Glutamat E621 – Sahabat Lidah Anda, Dinatrium Guanilat E627, Dinatrium Inosinat E631 – Duo Dinamis Peningkat Rasa), Gula (karena kenapa tidak?), Pengemulsi Lesitin Kedelai (Ditanam di Bawah Pengawasan Ketat Tim Ahli Botani yang Sedang Bosan), Pewarna Tartrazin CI 19140 (Dapat Menyebabkan Hiperaktivitas pada Anak-Anak dan Keinginan Mendadak untuk Mengecat Ulang Ruang Tamu pada Orang Dewasa), Antioksidan TBHQ (Nama yang Terdengar Seperti Nama Robot Pembantu dari Tahun 1950-an), dan kemudian, terselip di antara asam sitrat dan bubuk bawang putih, sebuah entri yang membuat alis Budi bertaut: ***Asap Cair Aroma Sisik Reptil Purba (Sumber Tidak Dapat Dikonfirmasi Secara Independen, Namun Kami Yakin Rasanya Otentik)***.
+
+Reptil Purba? Sisik? Asap Cair? Budi membaca ulang. Tiga kali. Otaknya, yang biasanya sibuk mengkategorikan klip kertas berdasarkan ukuran, kini berputar dengan kecepatan yang mengkhawatirkan. Reptil Purba. Satu-satunya reptil purba yang cukup terkenal untuk memiliki aroma sisik yang khas, menurut pengetahuannya yang terbatas dari dokumenter alam yang ditontonnya setengah sadar, adalah... naga?
+
+## Penampakan di Taman Kota atau Ilusi Optik Semata
+
+Sejak insiden daftar komposisi itu, dunia Budi terasa sedikit... bergeser. Warna-warna tampak lebih tajam (mungkin efek Tartrazin), dan sudut matanya mulai menangkap gerakan-gerakan aneh. Saat berjalan melewati Taman Kota Cendrawasih dalam perjalanan paginya (sebuah deviasi dari rute biasanya, entah kenapa), dia melihat kilatan hijau zamrud di balik rumpun bougenville yang terlalu lebat. Terlalu besar untuk seekor kucing, terlalu berkilau untuk tumpukan sampah plastik. Dia berhenti, memicingkan mata. Kilatan itu hilang.
+
+"Pak Budi?" Suara Wati, rekan kerjanya yang selalu ceria dan praktis, menyentakkannya. "Ngelamunin cicilan, Pak?"
+"Wati," Budi berbisik, matanya masih menyapu rumpun bougenville, "Saya rasa... saya baru saja melihat... sesuatu."
+"Sesuatu seperti diskon sepatu di mal seberang?" tanya Wati penuh harap.
+"Bukan. Sesuatu yang... bersisik. Dan besar. Dan... mungkin sedikit berasap?"
+Wati menatapnya dengan tatapan yang biasa dia berikan pada mesin fotokopi kantor yang lagi-lagi macet. "Pak Budi, mungkin Bapak kebanyakan makan keripik jagung itu? Yang bungkusnya bikin sakit mata?" Dia menepuk pundak Budi. "Coba minum air putih yang banyak. Atau mungkin periksa mata? Siapa tahu minusnya nambah."
+
+Budi menghela napas. Orang-orang tidak mengerti. Mereka dibutakan oleh kepraktisan dan kurangnya paparan terhadap bahan kimia makanan yang meragukan. Tapi Budi tahu apa yang dia lihat. Atau setidaknya, dia *merasa* tahu. Dan perasaan itu didorong oleh keyakinan yang tumbuh subur, dipupuk oleh setiap keripik rasa keju supernova yang dikunyahnya.
+
+## Investigasi Amatir yang Dipicu Karbohidrat
+
+Budi memutuskan untuk bertindak. Investigasi harus dilakukan. Langkah pertama: riset. Dia menghabiskan malamnya menjelajahi internet, membuka tab demi tab berisi artikel tentang "Mitologi Naga Asia Tenggara", "Senyawa Kimia dalam Asap Cair", "Efek Samping Pengemulsi Makanan yang Jarang Dibahas", dan "Forum Online Pecinta Reptil Purba". Riwayat pencariannya kini tampak seperti naskah film fiksi ilmiah yang ditulis oleh koki gila.
+
+Langkah kedua: menghubungi sumbernya. Dia menelepon nomor layanan pelanggan yang tertera di kemasan keripik. Setelah melewati labirin menu otomatis yang tampaknya dirancang untuk menguji kesabaran seorang santo ("Untuk pertanyaan tentang kandungan nutrisi, tekan bintang. Untuk keluhan tentang kerenyahan produk, tekan pagar. Jika Anda merasa produk kami secara tidak sengaja membuka portal ke dimensi lain atau menarik perhatian makhluk mitologis, mohon tetap di jalur dan seorang operator spesialis paranoia akan segera melayani Anda dalam waktu 90 hari kerja."), dia akhirnya menyerah.
+
+Langkah ketiga: observasi lapangan. Berbekal teropong tua peninggalan ayahnya (yang biasanya digunakan untuk mengamati burung gereja di halaman belakang) dan sebungkus besar keripik jagung supernova ("Sebagai umpan," bisiknya pada diri sendiri, meskipun tidak yakin apakah naga tertarik pada aroma keju sintetis), dia kembali ke Taman Kota Cendrawasih. Dia bersembunyi di balik patung pahlawan lokal yang tampak bosan. Berjam-jam dia menunggu. Matahari mulai terbenam, nyamuk mulai berpesta di pergelangan kakinya. Dia melihat seorang pria berjalan dengan seekor iguana raksasa di bahunya ("Peliharaan eksotis," gumam Budi, sedikit kecewa), beberapa remaja bermain skateboard dengan ceroboh, dan petugas kebersihan taman yang menyapu dedaunan dengan ekspresi kekalahan eksistensial. Tapi tidak ada naga. Mungkin naga adalah makhluk nokturnal? Atau mungkin mereka hanya muncul pada hari Selasa ketiga setiap bulan ganjil?
+
+## Teori Konspirasi Rasa Keju
+
+Kegagalan observasi hanya memperkuat kecurigaan Budi. Jika naga itu tidak mudah ditemukan, pasti ada sesuatu yang disembunyikan. Sebuah teori mulai terbentuk di benaknya, sebuah teori yang serumit dan sekonyol daftar komposisi keripik itu sendiri. Bagaimana jika perusahaan keripik itu *tidak* menggunakan sisik naga asli (seperti yang tersirat dalam klausul "Sumber Tidak Dapat Dikonfirmasi")? Bagaimana jika "Asap Cair Aroma Sisik Reptil Purba" itu sebenarnya adalah feromon sintetis yang dirancang untuk *menarik* naga? Mungkin untuk studi rahasia? Atau, kemungkinan yang lebih mengerikan, sebagai bagian dari skema pemasaran viral yang sangat tidak konvensional? ("Beli Keripik Kami, Dapatkan Kesempatan Langka Diganggu Naga Lokal!")
+
+Dipenuhi semangat konspirasi dan sisa-sisa monosodium glutamat, Budi mendatangi Pak Joko, manajer minimarket tempat dia membeli artefak penyebab kegelisahannya. Pak Joko sedang sibuk mengatur tumpukan sabun cuci piring diskon.
+"Pak Joko!" seru Budi, sedikit terengah. "Keripik jagung rasa keju supernova itu! Ada hubungannya dengan naga!"
+Pak Joko menoleh perlahan, ekspresinya datar. "Naga, Pak Budi? Maksudnya merek minuman energi baru itu? Stoknya habis, Pak."
+"Bukan! Naga sungguhan! Reptil purba! Bersisik! Mungkin menyemburkan api! Semua karena aroma di keripik ini!" Budi mengacungkan sebungkus keripik sebagai barang bukti.
+Pak Joko menghela napas panjang, terdengar seperti ban kempes. "Pak Budi, masalah terbesar saya hari ini adalah menempatkan 50 karton deterjen aroma lemon ini sebelum inspeksi mendadak dari kantor pusat. Kalau Bapak melihat naga, coba tawarkan dia diskon deterjen. Siapa tahu sisiknya kotor."
+
+## Klimaks yang Tidak Terlalu Klimaks dan Sedikit Lembek
+
+Budi sadar dia harus mengambil tindakan drastis. Dia membeli lima bungkus besar keripik jagung supernova (Pak Joko memberinya diskon kecil, mungkin karena kasihan). Malam itu, dia melaksanakan rencananya: membuat jejak keripik dari sudut Taman Kota Cendrawasih yang paling mencurigakan menuju... tempat pembuangan sampah komunal di belakang kompleks apartemennya. Logikanya sederhana: semua makhluk, mitologis atau tidak, pasti tertarik pada tempat sampah yang melimpah.
+
+Dia menunggu di jendela apartemennya, teropong siap sedia. Bulan purnama menerangi malam dengan cahaya pucat yang membuat segalanya tampak sedikit tidak nyata. Satu jam berlalu. Dua jam. Hanya seekor kucing belang tiga yang tampak menikmati jejak keripik itu, mengunyahnya satu per satu dengan khidmat. Budi hampir menyerah ketika... BRAKKK! GEDUBRAK! Suara keras datang dari arah tempat sampah.
+
+Jantung Budi berdebar kencang. Ini dia! Dia bergegas turun, menuruni tangga dua-dua. Setibanya di sana, pemandangannya adalah kekacauan total. Tempat sampah terguling, isinya berhamburan – kantong plastik robek, sisa makanan, kertas bekas. Dan di udara, tercium aroma yang tidak salah lagi: campuran bau sampah yang menusuk hidung dan... ya, aroma samar "Asap Cair Sisik Reptil Purba". Tapi tidak ada naga. Hanya kekacauan dan bau. Apakah naga itu datang, membuat keributan, lalu pergi? Atau itu hanya sekawanan anjing liar yang sedang mencari makan malam? Atau mungkin Pak RT yang tersandung dalam gelap saat melakukan ronda malam? Buktinya ambigu, interpretasinya terbuka lebar.
+
+## Kesimpulan yang Mungkin Mengandung Kacang
+
+Budi berdiri termangu di tengah kekacauan sampah, memeluk bungkus keripik kosong terakhirnya. Dia tidak mendapatkan jawaban pasti. Naga itu tetap menjadi teka-teki, sebuah kemungkinan yang menggantung di udara seperti aroma keju sintetis. Dia menatap kembali daftar komposisi di bungkus yang remuk itu. Sebuah kalimat kecil di bagian paling bawah, yang sebelumnya dia abaikan, kini menarik perhatiannya: "*Peringatan Alergen: Diproduksi menggunakan peralatan yang juga memproses kacang tanah, susu, telur, gluten gandum, dan kemungkinan sisa-sisa harapan palsu serta ekspektasi yang tidak realistis.*"
+
+Budi mengangkat bahu. Mungkin Wati benar. Mungkin dia hanya perlu tidur yang cukup dan mengurangi konsumsi zat aditif dengan nama yang terdengar seperti mantra sihir. Atau mungkin... hanya mungkin... naga itu memang ada, tapi ia lebih suka keripik rasa rumput laut. Siapa yang tahu? Misteri itu tetap ada, sekrispi keripik jagung terakhir yang tersisa di dasar bungkus.
+
+---
+**Illustration:** "A slightly disheveled man in mundane office clothes (Budi Santoso) peering suspiciously from behind a ridiculously oversized potted plant at a suburban park trash bin that has been knocked over, spilling cartoonishly drawn garbage. In the air above the bin, faint, shimmering, heat-haze-like outlines vaguely suggest the shape of a large, serpentine creature, barely visible. A single, bright orange cheese puff snack lies prominently near the bin. The overall mood is mundane absurdity."

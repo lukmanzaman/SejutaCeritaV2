@@ -1,0 +1,50 @@
+# Musik Bahari Mengapung di Antara Rongsokan
+
+### Warisan yang Agak Berisik
+
+Barnaby Buttercup III mewarisi dua hal dari Kakek Buyutnya yang eksentrik, Kapten Ahab Buttercup (yang ironisnya tidak pernah melihat paus putih seumur hidupnya, tapi sangat membenci ikan teri kalengan): pertama, kecenderungan untuk memakai topi bowler miring ke kiri tepat 3,7 derajat, dan kedua, sebuah gramafon mahoni yang tampak muram dengan tanduk kuningan sebesar terompet malaikat yang sedang masuk angin. Gramafon ini punya satu keanehan: ia hanya mau memainkan satu piringan hitam, yang itu-itu saja, sebuah lagu bahari berjudul "Balada Gurita Mabuk Laut dan Kekasihnya si Kerang Bambu".
+
+Lagu itu sendiri cukup mengerikan. Nadanya sumbang, liriknya tidak masuk akal (bait ketiga membahas dilema eksistensial seekor plankton), dan dinyanyikan oleh seseorang yang suaranya mirip perpaduan antara kucing terjepit pintu dan mesin cuci rusak. Namun, Kakek Buyut Ahab, dalam surat wasiatnya yang ditulis di belakang peta harta karun palsu, bersikeras bahwa piringan hitam itu adalah kunci menuju "harta karun terbesar yang pernah terapung di tujuh samudera busuk". Tentu saja, Barnaby awalnya mengira harta karun itu adalah koin emas atau permata, mungkin peti berisi resep acar timun legendaris keluarga Buttercup. Kenyataannya, seperti yang akan segera ia temukan, jauh lebih... aneh.
+
+Gramafon itu, yang oleh Barnaby dijuluki "Si Sumbang", punya keanehan lain. Terkadang, di akhir lagu, setelah suara serak penyanyi memudar, terdengar suara *klik* lembut diikuti serangkaian derit dan kertak halus. Barnaby, yang punya pendengaran setajam kelelawar yang baru saja minum kopi dobel espreso, menyadari itu bukan sekadar kerusakan mekanis. Itu adalah pola. Setelah tiga minggu mendengarkan "Balada Gurita Mabuk Laut" (yang membuatnya mulai bersimpati pada penderitaan gurita tersebut), dan mencatat setiap derit dan kertak dengan cermat menggunakan diagram alir yang rumit dan spidol warna-warni, Barnaby memecahkan kodenya. Itu adalah koordinat. Koordinat menuju tempat yang dikenal sebagai Pantai Karang Gigi Hiu – sebuah kuburan kapal legendaris di lepas pantai yang terkenal karena arusnya yang ganas dan populasi camar pencuri dompet yang meresahkan.
+
+### Menuju Pantai Karang Gigi Hiu
+
+Perjalanan menuju Pantai Karang Gigi Hiu bukanlah perkara mudah. Pertama, Barnaby harus menyewa perahu. Masalahnya, tidak ada nelayan waras yang mau mendekati area itu. Mereka bilang tempat itu dikutuk, dihantui arwah pelaut yang kesal karena kaus kaki mereka selalu hilang sebelah saat dicuci, atau sekadar terlalu banyak bangkai kapal berkarat yang siap merobek lambung perahu seperti kertas tisu basah. Akhirnya, Barnaby berhasil meyakinkan seorang pria bernama Silas "Si Satu Mata Kaki" (karena ia kehilangan satu mata dan satu kaki dalam insiden terpisah yang melibatkan seekor kepiting raksasa dan kompetisi dansa limbo yang terlalu ambisius) untuk mengantarnya. Silas setuju dengan bayaran yang cukup untuk membeli pulau kecil atau setidaknya persediaan rum berkualitas selama setahun, mana saja yang lebih murah.
+
+Pantai Karang Gigi Hiu persis seperti namanya, hanya saja tanpa pantai dan kemungkinan besar tanpa gigi hiu sungguhan (meskipun Barnaby tidak berani memeriksa). Itu adalah pemandangan mengerikan dari logam bengkok, tiang patah, dan lambung kapal berkarat yang mencuat dari air keruh seperti kerangka monster laut purba yang menyerah pada tagihan pajak. Udara dipenuhi bau garam, karat, dan sesuatu yang samar-samar seperti ikan basi yang mencoba belajar bermain biola.
+
+Di tengah kekacauan itu, berdiri sebuah menara reyot yang terbuat dari potongan-potongan kapal yang diselamatkan, diatapi oleh corong kabut raksasa. Di balkon menara, sesosok bayangan tampak mengamati kedatangan mereka. Ini adalah Penjaga Kuburan Kapal, seorang pria misterius yang dikenal hanya sebagai "Pak Tua Peluit". Konon, ia tidak pernah berbicara sepatah kata pun, berkomunikasi hanya melalui serangkaian tiupan peluit yang rumit dan membingungkan.
+
+### Komunikasi Peluit dan Misteri yang Semakin Dalam
+
+Silas, setelah menerima pembayarannya (yang segera ia gunakan untuk membeli rum secara daring dari perahunya), menurunkan Barnaby di dermaga darurat yang terbuat dari papan selancar tua dan peti kemas bocor, lalu segera berbalik pergi secepat perahunya yang batuk-batuk mengizinkan. Barnaby ditinggalkan sendirian, hanya ditemani Si Sumbang yang ia bawa dengan hati-hati, dan tatapan (atau mungkin hanya arah hadap kepala) Pak Tua Peluit dari menara.
+
+Barnaby mencoba menyapa. "Permisi, Tuan Peluit?"
+Sebagai jawaban, serangkaian tiupan peluit terdengar: *Priiit... priit-priit... Preeeeet!*
+Barnaby, yang pernah mengikuti kursus kilat bahasa Isyarat Peluit Burung Unta selama liburan musim panas yang membosankan, mencoba mengartikannya. Sepertinya itu berarti, "Selamat datang di neraka logam berkarat, apa keperluanmu, wahai makhluk darat berpakaian aneh?" atau mungkin "Awas, ada camar mau mencuri topimu." Sulit untuk memastikan.
+
+Dengan susah payah, menggunakan kombinasi bahasa isyarat tangan yang kikuk dan menunjuk-nunjuk gramafon, Barnaby mencoba menjelaskan tujuannya: mencari sebuah kapal spesifik berdasarkan koordinat dari lagu bahari terkutuk itu. Pak Tua Peluit mendengarkan (atau setidaknya berdiri diam), lalu meniup serangkaian nada yang lebih kompleks: *Prit-prit-prooot... priiit-priit... twiiit!*
+
+Barnaby mengernyit. Kali ini ia cukup yakin artinya adalah, "Ah, kapal 'Putri Duyung Merana'. Bangkai kapal paling menyedihkan di sektor tiga. Ikuti jalan setapak yang terbuat dari pelampung pecah, belok kiri di tiang layar yang dihuni keluarga burung Dara Laut neurotik, lalu lurus sampai kau mencium bau keputusasaan yang lebih pekat dari biasanya. Kapal itu ada di sana."
+
+### Penemuan yang Tidak Terduga
+
+Mengikuti instruksi peluit yang samar-samar, Barnaby berjalan terseok-seok melintasi labirin logam berkarat. Udara semakin berat, dan suara ombak yang menghantam bangkai kapal terdengar seperti desahan lelah dunia. Akhirnya, ia menemukannya: sebuah kapal kargo tua yang miring menyedihkan, sebagian besar lambungnya sudah menyerah pada korosi, namanya "Putri Duyung Merana" masih samar terbaca di buritan yang berlumut.
+
+Dengan hati berdebar (karena antisipasi atau mungkin tetanus), Barnaby naik ke geladak yang licin. Di tengah puing-puing, di sebuah kabin yang secara ajaib masih agak utuh, ia menemukannya. Bukan peti emas. Bukan permata berkilauan. Bukan resep acar timun.
+
+Melainkan rak demi rak, peti demi peti, berisi piringan hitam. Ratusan, mungkin ribuan. Semuanya adalah rekaman lagu-lagu bahari. Ada "Ratapan Pelaut Tanpa Kopi", "Polka Paus Bungkuk Patah Hati", "Mazurka Monster Laut yang Alergi Udang", dan tentu saja, puluhan salinan "Balada Gurita Mabuk Laut dan Kekasihnya si Kerang Bambu". Rupanya, Kapten kapal Putri Duyung Merana adalah seorang kolektor lagu bahari paling obsesif dalam sejarah maritim. Harta karun Kakek Buyut Ahab adalah... koleksi musik folk kelautan terbesar di dunia.
+
+Barnaby termangu. Inikah harta karun itu? Koleksi musik yang mungkin hanya menarik bagi segelintir akademisi musikologi kelautan atau orang-orang yang kalah taruhan parah? Ia merasa sedikit... antiklimaks.
+
+Saat ia hendak mengambil salah satu piringan hitam (judulnya "Ketika Buritan Kapalku Bertemu Karang Cinta"), ia mendengar suara *klik* dari gramafon Si Sumbang yang ia letakkan di dekat pintu kabin. Bukan suara kode koordinat kali ini. Jarum gramafon itu bergerak sendiri, bukan oleh mekanisme pegas, tapi oleh getaran halus dari kapal. Getaran itu, yang disebabkan oleh arus pasang yang unik di sekitar bangkai Putri Duyung Merana, membuat jarum itu menyentuh sebuah alur tersembunyi di piringan hitam "Balada Gurita Mabuk Laut".
+
+Sebuah suara baru terdengar dari tanduk kuningan Si Sumbang. Bukan nyanyian serak, tapi rekaman suara Kakek Buyut Ahab. "Barnaby, cucuku," suara itu berderak, "Jika kau mendengar ini, berarti kau berhasil menemukan koleksi ini. Harta sesungguhnya bukanlah piringan hitam ini, Nak. Itu hanya umpan." Suara itu berhenti sejenak, digantikan suara camar di latar belakang rekaman. "Harta sesungguhnya adalah gramafon itu sendiri! Si Sumbang! Jarumnya terbuat dari logam Neptunium-Plutonium langka yang hanya ditemukan di meteorit yang jatuh di Segitiga Bermuda! Benda itu bisa memprediksi cuaca, menenangkan bayi rewel, dan yang terpenting... membuat roti panggang terenak di galaksi! Jual piringan hitam itu ke kolektor gila mana pun, tapi JANGAN PERNAH lepaskan gramafon itu!"
+
+Rekaman berakhir dengan suara Kakek Buyut Ahab tertawa terbahak-bahak, yang kemudian terputus oleh suara sesuatu yang jatuh dan umpatan tentang mentega tumpah.
+
+Barnaby menatap Si Sumbang dengan pandangan baru. Roti panggang terenak di galaksi? Prediksi cuaca? Ini jauh lebih baik daripada lagu bahari. Ia menyeringai, topi bowlernya miring 3,8 derajat – sedikit melenceng karena terlalu bersemangat. Mungkin warisan ini tidak terlalu buruk. Sekarang, masalahnya adalah bagaimana membawa gramafon ajaib dan dirinya keluar dari kuburan kapal ini tanpa dimakan camar atau ditenggelamkan oleh pasang. Dan mungkin, ia akan menyimpan satu atau dua piringan hitam. Siapa tahu, "Polka Paus Bungkuk Patah Hati" bisa jadi hits di pesta berikutnya.
+
+---
+**Illustration:** "A bewildered man wearing a tilted bowler hat (Barnaby) standing on the deck of a rusty, half-submerged ship in a ship graveyard, surrounded by stacks and crates overflowing with vinyl records labeled with absurd sea shanty titles. He's staring in disbelief at an oversized, ornate gramophone ('Si Sumbang') which is glowing faintly and possibly emitting a smell-line indicating delicious toast. In the background, a quirky, one-eyed, one-legged pirate (Silas) is speeding away in a sputtering motorboat, while a lone figure on a distant scrap-metal tower (Pak Tua Peluit) blows a ridiculously complex series of notes from a giant foghorn-like whistle. Annoying seagulls are attempting to steal Barnaby's hat and wallet."

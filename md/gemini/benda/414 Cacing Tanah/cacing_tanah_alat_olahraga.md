@@ -1,0 +1,74 @@
+# Kegilaan Kebugaran di Bawah Lapisan Humus
+
+Di Desa Cacing Bugar, sebuah pemukiman yang namanya lebih merupakan aspirasi ketimbang deskripsi akurat kondisi warganya (yang sebagian besar lebih memilih bergelung malas daripada melakukan *burpee*), tersembunyi sebuah komunitas yang tak biasa. Jauh di bawah permukaan tanah yang diinjak sandal jepit Pak Broto sang pensiunan guru olahraga, para cacing tanah menjalani kehidupan rahasia yang penuh dengan ambisi atletik yang membingungkan dan interpretasi unik terhadap konsep "tubuh ideal". Mereka adalah pelopor kebugaran subterania, pahlawan tanpa tanda jasa di dunia peristaltik.
+
+## ## Penemuan Alat Aneh dan Awal Mula Obsesi
+
+Semuanya dimulai beberapa musim hujan yang lalu. Seekor cacing muda yang penuh rasa ingin tahu, Cacingko Prima—saat itu belum menyandang gelar 'Prima' dan masih dipanggil Cacingko Saja—secara tidak sengaja menggali terlalu dekat ke permukaan di dekat tempat pembuangan sampah desa. Di sana, tersangkut di akar singkong, ia menemukan sebuah benda ajaib: sebuah *dumbbell* plastik berwarna merah muda cerah, ukuran 1 kg, yang mungkin ditinggalkan oleh seorang warga yang semangat kebugarannya hanya bertahan tiga hari.
+
+Bagi Cacingko, benda ini adalah artefak dari peradaban atas yang misterius. Ia tidak tahu apa fungsinya, tapi bentuknya yang kokoh dan warnanya yang mencolok membuatnya tampak penting. Dengan susah payah, dibantu beberapa rekan cacing yang sama penasarannya, *dumbbell* itu diseret ke terowongan utama komunitas mereka. Penemuan ini memicu revolusi. Tak lama kemudian, ekspedisi penggalian rutin tidak lagi hanya mencari sisa makanan lezat (definisi 'lezat' bagi cacing mungkin sedikit berbeda dari standar manusia), tetapi juga mencari "Artefak Kebugaran".
+
+Mereka menemukan pegas dari pulpen bekas (dianggap sebagai alat peregangan resistensi tinggi), tutup botol plastik (dijadikan piringan lempar mini), sedotan bengkok (pipa pernapasan untuk latihan aerobik bawah tanah?), dan yang paling berharga, sebuah ban dalam sepeda bocor yang dianggap sebagai trek lari melingkar portabel. Namun, primadona koleksi mereka tetaplah *dumbbell* merah muda itu, yang kini dipajang di alun-alun utama liang mereka, diterangi oleh jamur berpendar. Cacingko Prima, sebagai penemu, didapuk menjadi Kepala Departemen Interpretasi Alat Kebugaran, sebuah posisi yang ia emban dengan keseriusan yang agak berlebihan untuk seekor invertebrata.
+
+## ## Cacingko Prima dan Rezim Latihan Geliat
+
+Cacingko Prima tumbuh menjadi cacing yang sangat berbeda dari rekan-rekannya. Sementara yang lain puas dengan menggeliat santai dan mengurai bahan organik, Cacingko terobsesi dengan "Optimalisasi Gerak Peristaltik". Ia mempelajari *dumbbell* merah muda itu siang dan malam (konsep siang dan malam agak kabur di bawah tanah, tapi ia punya jam biologis internal yang sangat disiplin). Ia mencoba mendorongnya, menariknya, melilitnya, bahkan mencoba menggigitnya (yang hanya menghasilkan rasa plastik yang tidak memuaskan).
+
+Akhirnya, ia sampai pada kesimpulan revolusioner: benda itu pasti untuk melatih kekuatan segmen tubuh! Ia mulai mengembangkan serangkaian latihan yang ia sebut "Senam Geliat Berbeban". Ini melibatkan upaya kolektif beberapa cacing untuk sedikit menggeser *dumbbell* tersebut beberapa milimeter ke kiri, lalu ke kanan, diiringi dengungan ritmis yang dianggap sebagai musik motivasi. Latihan lain termasuk "Seluncur Lumpur Cepat" di sepanjang permukaan licin ban dalam sepeda, dan "Angkat Kerikil Presisi" menggunakan kerikil-kerikil kecil yang diikat dengan lendir sebagai beban mikro.
+
+Cacingko menjadi pelatih yang keras. Ia sering terdengar meneriakkan slogan-slogan seperti, "Rasakan pembakaran di segmen ke-14!" atau "Kontraksi annularmu kurang mantap!" kepada para pengikutnya yang tampak bingung tapi patuh. Beberapa cacing, seperti Cacingwati yang lebih filosofis, mempertanyakan tujuan semua ini. "Bukankah esensi kecacingan adalah menerima kelembekan kita?" tanyanya suatu hari, sambil mengunyah sepotong daun busuk.
+
+"Omong kosong!" balas Cacingko. "Kebugaran adalah kunci evolusi! Suatu hari nanti, kita akan menggeliat melintasi benua, melompat antar lapisan tanah dengan kekuatan yang belum pernah terbayangkan! *Dumbbell* ini adalah buktinya!" Argumennya tidak terlalu logis, tapi disampaikan dengan keyakinan yang begitu membara sehingga sebagian besar cacing hanya bisa mengangguk pelan dan kembali mencoba mengangkat kerikil mereka. Di sudut lain, Cacingtong, seekor cacing yang terkenal kikuk, secara tidak sengaja menjatuhkan kerikil latihannya ke kepala cacing di sebelahnya, menyebabkan keributan kecil yang segera diredam oleh tatapan tajam Cacingko.
+
+Sebuah artefak lain yang membingungkan namun penting adalah kok bulu tangkis bekas yang ditemukan Cacingtong. Bagian kepalanya yang terbuat dari gabus dan bulu-bulunya yang menyebar membuatnya tampak seperti hiasan kepala ritualistik atau mungkin alat komunikasi antar dimensi. Cacingko menyimpannya di tempat khusus, merasa benda itu memiliki signifikansi mendalam yang belum terpecahkan. Kadang ia menatapnya berjam-jam, mencoba menerjemahkan pesan bisu dari bulu-bulu ayam itu.
+
+## ## Pak Broto dan Pertemuan yang Tidak Disengaja
+
+Di atas permukaan, Pak Broto menjalani masa pensiunnya dengan rutinitas yang tenang: menyiram tanaman bonsai, membaca koran bekas, dan sesekali mengenang masa jayanya sebagai guru olahraga yang ditakuti (karena peluitnya yang sangat nyaring). Suatu sore, saat sedang mencabuti rumput liar di dekat tempat pembuangan sampah—aktivitas yang ia anggap sebagai bentuk latihan kelenturan—tanah di bawah kakinya tiba-tiba amblas sedikit.
+
+Penasaran, Pak Broto berjongkok dan mengintip ke lubang kecil yang terbentuk. Apa yang dilihatnya membuatnya mengucek matanya, lalu melepas kacamatanya, membersihkannya dengan ujung bajunya, dan memakainya lagi. Di bawah sana, diterangi cahaya jamur berpendar yang aneh, tampak pemandangan yang luar biasa: puluhan cacing tanah sedang melakukan sesuatu yang mirip… senam pagi?
+
+Ia melihat sekelompok cacing berusaha keras mendorong sebuah benda merah muda yang ia kenali sebagai *dumbbell* murahan. Cacing lain meluncur berputar-putar di dalam sesuatu yang tampak seperti ban dalam sepeda. Dan yang paling aneh, ada satu cacing yang tampak memberi instruksi dengan menggeliat-geliat energik di depan yang lain. Itu adalah Cacingko Prima yang sedang memimpin sesi latihan sore.
+
+Pak Broto tertegun. Sebagai seorang guru olahraga veteran, instingnya langsung bekerja. "Gerakan mereka kurang efisien!" gumamnya pada diri sendiri. "Sudut dorongnya salah. Dan tempo geliatannya tidak konsisten!" Ia merasa terpanggil. Ini adalah kesempatan emas untuk menerapkan ilmu kepelatihannya pada spesies yang benar-benar baru. Ia tidak tahu bagaimana cacing bisa memahami konsep *push-up* atau *interval training*, tapi ia bertekad untuk mencoba.
+
+## ## Pelatihan Lintas Spesies: Kesalahpahaman dan Kemajuan Aneh
+
+Keesokan harinya, Pak Broto kembali ke lubang itu, membawa beberapa peralatan mini yang ia buat semalam: gawang sepak bola dari tusuk sate, bola dari kelereng kecil, dan ring basket mini dari tutup toples selai. Ia menurunkan peralatan itu dengan hati-hati ke dalam lubang menggunakan seutas tali rafia.
+
+Di bawah tanah, kedatangan benda-benda baru ini menimbulkan kehebohan. Cacingko Prima mendekati gawang tusuk sate dengan curiga. Setelah memeriksanya dari berbagai sudut, ia menyimpulkan bahwa itu adalah alat untuk melatih akurasi meludah—keterampilan yang, sejujurnya, tidak terlalu berguna bagi cacing. Kelereng dianggap sebagai alat pijat refleksi segmen, sementara ring tutup toples disalahartikan sebagai topi kehormatan untuk cacing tercepat.
+
+Pak Broto, yang mengamati dari atas, merasa frustrasi. "Bukan begitu caranya!" serunya ke dalam lubang, suaranya teredam oleh tanah. Para cacing mendongak ke arah suara gemuruh itu dengan bingung. Cacingko menganggapnya sebagai "Suara Motivasi dari Atas" dan menyuruh semua orang untuk menggeliat lebih keras.
+
+Selama beberapa minggu berikutnya, terjadi serangkaian kesalahpahaman komedi. Pak Broto mencoba mendemonstrasikan dribbling bola menggunakan jarinya di permukaan tanah, berharap para cacing meniru dengan kelereng. Cacingko menginterpretasikannya sebagai latihan getaran tanah untuk memanggil pasangan. Pak Broto mencoba mencontohkan lompat gawang menggunakan ranting kecil; para cacing menganggapnya sebagai ritual aneh untuk menenangkan Dewa Hujan.
+
+Namun, secara tidak sengaja, beberapa "latihan" Pak Broto membawa hasil yang aneh. Upayanya untuk membuat mereka merayap zig-zag di antara batu-batu kecil (latihan kelincahan, menurutnya) secara tak terduga meningkatkan kemampuan navigasi terowongan para cacing. Sarannya untuk "mengangkat beban" (ia menurunkan kerikil yang lebih besar dengan tali) membuat Cacingko mengembangkan teknik baru menggunakan lendir super lengket untuk memindahkan objek yang lebih berat. Para cacing menjadi lebih kuat dan lebih terkoordinasi, meskipun untuk alasan yang sama sekali berbeda dari yang dibayangkan Pak Broto.
+
+Mereka bahkan mulai mengintegrasikan beberapa "teknik" Pak Broto ke dalam persiapan mereka untuk acara tahunan terbesar di komunitas mereka: Olimpiade Geliat Tanah. Acara ini adalah puncak dari kalender sosial dan atletik cacing, sebuah kompetisi yang menguji kecepatan menggali, kekuatan menarik daun, dan, tentu saja, elegansi dalam menggeliat.
+
+## ## Olimpiade Geliat Tanah: Puncak Absurditas Atletik
+
+Hari Olimpiade Geliat Tanah akhirnya tiba. Atmosfer di bawah tanah terasa tegang dan penuh antisipasi. Alun-alun utama liang telah diubah menjadi arena multiguna. Jamur-jamur berpendar bersinar lebih terang dari biasanya. Para cacing penonton berkerumun di dinding terowongan, mengeluarkan dengungan rendah yang bersemangat. Juri-juri—tiga cacing tertua dan paling berlendir di komunitas—duduk di atas gundukan tanah khusus, tampak bijaksana dan sedikit mengantuk.
+
+Cacingko Prima, sebagai bintang utama, merasa sangat percaya diri. Berkat "latihan" dari Pak Broto (meskipun ia tidak menyadarinya), ia merasa berada di puncak performa fisiknya. Ia bahkan mengenakan hiasan kepala khusus: kok bulu tangkis yang ditemukan Cacingtong, yang ia yakini memberinya kekuatan aerodinamis tambahan saat menggali.
+
+Cabang olahraga pertama adalah "Gali Cepat Panik". Para kontestan harus menggali terowongan baru secepat mungkin sejauh tiga puluh sentimeter. Cacingko melesat seperti torpedo cokelat, teknik zig-zag barunya (yang ia pelajari dari demonstrasi "kelincahan" Pak Broto) memungkinkannya menghindari akar-akar kecil dengan efisiensi yang belum pernah terjadi sebelumnya. Ia memenangkan cabang ini dengan mudah, meninggalkan Cacingtong yang malang terjebak di akarnya sendiri.
+
+Selanjutnya adalah "Tarik Daun Sinkron". Tim yang terdiri dari lima cacing harus bekerja sama menarik sehelai daun mangga kering melintasi garis finis. Tim Cacingko, menggunakan teknik lendir super lengket yang terinspirasi dari "latihan beban" Pak Broto, berhasil menarik daun itu dengan formasi yang hampir sempurna, hanya sedikit goyah ketika salah satu anggota timnya terganggu oleh aroma kompos yang sangat menggoda di dekat garis finis.
+
+Cabang terakhir dan paling bergengsi adalah "Geliat Gaya Bebas Artistik". Di sinilah para atlet cacing menunjukkan keindahan dan kerumitan gerakan peristaltik mereka. Cacingwati, dengan gaya filosofisnya, melakukan serangkaian geliatan lambat dan meditatif yang diberi judul "Perenungan Tentang Kelembaban Tanah". Penampilannya dihargai dengan dengungan sopan.
+
+Kemudian giliran Cacingko Prima. Dengan kok bulu tangkis bertengger miring di kepalanya, ia memulai rutinitasnya. Ia menggabungkan kecepatan gali paniknya, kekuatan tarik daunnya, dan gerakan-gerakan baru yang terinspirasi secara tidak sengaja oleh demonstrasi Pak Broto—termasuk getaran tanah ritmis (interpretasinya terhadap dribbling) dan lompatan-lompatan kecil vertikal (interpretasinya terhadap lompat gawang). Penampilannya benar-benar aneh, campuran antara atletisitas cacing yang serius dan parodi olahraga manusia yang tidak disengaja. Para penonton terdiam, bingung tetapi terkesan. Para juri saling berbisik, lendir mereka bergetar karena perdebatan internal.
+
+Di atas, Pak Broto mengamati melalui lubangnya, menggelengkan kepala. "Tekniknya masih kacau," gumamnya. "Tapi semangatnya... semangatnya luar biasa."
+
+Tiba-tiba, terjadi sesuatu yang tak terduga. Saat Cacingko melakukan gerakan pamungkasnya—putaran cepat yang membuat kok di kepalanya berputar—kok itu terlepas dan terbang melayang, secara kebetulan sempurna, mendarat tepat di ring tutup toples selai yang dulu diturunkan Pak Broto dan kini berfungsi sebagai "Topi Kehormatan".
+
+Keheningan pecah. Para cacing ternganga (sebisa mungkin seekor cacing ternganga). Para juri berdiri (atau lebih tepatnya, menegakkan segmen depan mereka). Ini adalah momen yang belum pernah terjadi sebelumnya dalam sejarah Olimpiade Geliat Tanah. Mendaratkan Artefak Suci (kok) ke dalam Lingkaran Kehormatan (tutup toples) dianggap sebagai pertanda kosmik, sebuah pencapaian yang melampaui semua kategori penilaian yang ada.
+
+Cacingko Prima dinyatakan sebagai juara absolut, bukan hanya karena penampilannya, tetapi karena "Keberuntungan Intervensi Ilahi". Ia diarak keliling alun-alun di atas daun teratai sambil tetap memakai kok bulu tangkisnya yang kini dianggap keramat. Pak Broto, dari atas, hanya bisa tersenyum tipis. Mungkin ia tidak berhasil mengajarkan mereka sepak bola atau basket, tapi entah bagaimana, ia telah berkontribusi pada momen paling absurd dan paling gemilang dalam sejarah olahraga cacing tanah.
+
+Sejak hari itu, Desa Cacing Bugar menjadi lebih bersemangat dalam latihan kebugarannya, meskipun pemahaman mereka tentang olahraga tetap unik. *Dumbbell* merah muda masih menjadi pusat pemujaan, kok bulu tangkis menjadi relik suci, dan ring tutup toples menjadi target paling bergengsi dalam cabang olahraga baru yang disebut "Lempar Artefak Presisi". Pak Broto sesekali masih menurunkan "alat latihan" baru—seperti karet gelang (dianggap sabuk gulat) atau kancing baju (cakram mini)—sambil terus menggelengkan kepala dan bergumam tentang teknik yang salah, namun diam-diam merasa bangga pada murid-muridnya yang paling aneh dan paling tidak terduga. Kehidupan di bawah lapisan humus tidak pernah sama lagi.
+
+---
+**Illustration:** "An earthworm wearing a slightly battered badminton shuttlecock like a hat, wriggling triumphantly on a small podium made of packed dirt inside a dimly lit burrow illuminated by glowing mushrooms. Around the podium, other earthworms are cheering (depicted as rhythmic wiggling). In the background, a tiny pink plastic dumbbell leans against the burrow wall, and a jam jar lid hangs from a root, acting as a strange trophy."

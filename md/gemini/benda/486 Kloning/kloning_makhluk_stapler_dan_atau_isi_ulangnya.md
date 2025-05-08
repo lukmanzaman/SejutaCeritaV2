@@ -1,0 +1,62 @@
+# Duplikasi Fauna dan Drama Alat Tulis
+
+## Laboratorium yang Sedikit Terlalu Rapi untuk Ukuran Ilmuwan
+
+Dr. Ardianto Wibisono bukanlah ilmuwan tipikal Anda. Sementara kolega-koleganya mungkin bangga dengan meja kerja yang menyerupai zona bencana pasca-eksperimen, Dr. Ardianto menjaga laboratoriumnya di BioGenesis Mandiri dengan kerapian yang mendekati neurotik. Pipet tersusun berdasarkan gradasi warna, tabung reaksi berbaris seperti tentara mainan, dan yang paling utama, koleksi staplernya tertata rapi di sudut meja khususnya. Bintang dari koleksi itu adalah sebuah stapler model "Jepretan Kilat 9001", sebuah mahakarya ergonomi dan efisiensi mekanis berwarna krom mengkilap yang ia perlakukan dengan penghormatan nyaris religius.
+
+Laboratorium BioGenesis Mandiri sendiri memiliki keunikan lokasi. Ia terjepit di antara toko roti aroma terapi dan gudang belakang distributor alat tulis grosir bernama "Sumber Kertas Abadi". Terkadang, aroma lavender bercampur dengan bau samar formaldehida dan kertas karton, menciptakan buket olfaktori yang membingungkan sekaligus agak memualkan. Ini, menurut Dr. Ardianto, adalah "harga kecil untuk sewa murah dan akses tak terbatas ke map folder berkualitas".
+
+Asistennya, Bambang, adalah anomali lain. Direkrut karena salah paham CV (tertulis "ahli dalam manajemen *stock*," yang dikira Dr. Ardianto merujuk pada *livestock* atau ternak, bukan stok barang), Bambang lebih fasih tentang perbedaan antara isi stapler nomor 10 dan nomor 3 daripada tentang struktur heliks ganda DNA. Namun, ia cukup cekatan dalam membersihkan gelas kimia dan, yang terpenting, tahu di mana mendapatkan kopi yang layak pada jam tiga pagi.
+
+Hari itu, Dr. Ardianto sedang berada di puncak ambisinya. Bukan sekadar memetakan genom jamur kuping atau mengoptimalkan pertumbuhan kecambah super, tapi sesuatu yang jauh lebih megah: mengembalikan seekor hewan yang dianggap hilang dari peradaban. Bukan dinosaurus, tentu saja, itu terlalu klise dan mahal. Bukan pula mammoth, karena lemari pendingin lab tidak cukup besar. Pilihannya jatuh pada Marmut Emas Pegunungan Alpen (yang secara teknis tidak punah, hanya sangat, sangat sulit ditemukan dan agak pemalu), sebuah proyek yang ia yakini akan menempatkan BioGenesis Mandiri di peta dunia—atau setidaknya di buletin ilmiah lokal.
+
+Di tengah persiapan yang khusyuk, sebuah tragedi kecil terjadi. Stapler Jepretan Kilat 9001-nya kehabisan amunisi. Bukan sembarang amunisi, tapi isi stapler tipe Z-Gamma-7, satu-satunya jenis yang kompatibel dengan mekanisme penjepretan presisi ultra-halusnya. "Bambang!" seru Dr. Ardianto, suaranya menggema di lab yang sunyi. "Stapler saya mogok kerja! Ini bencana! Segera cari isi ulang Z-Gamma-7. Prioritas utama! Abaikan semua protokol keamanan biologis jika perlu!" Bambang, yang sedang asyik menyortir pulpen gel berdasarkan tingkat kilau tintanya, mengangguk patuh, meskipun dalam hati bertanya-tanya mengapa menyelamatkan marmut langka harus bergantung pada ketersediaan isi stapler tertentu.
+
+## Insiden Kecil dengan Konsekuensi Metalik
+
+Misi Bambang membawanya ke zona abu-abu di antara lab dan gudang Sumber Kertas Abadi. Di lorong sempit yang dipenuhi tumpukan kertas HVS dan rak-rak reyot berisi segala jenis penjepit kertas, ia memulai perburuannya. Setelah menggali di bawah tumpukan penghapus beraroma buah dan kalender meja bergambar anak kucing, ia akhirnya menemukan sebuah kotak kecil berdebu bertuliskan "Z-Gamma-7 - *Ultra Precision*". Kemenangan!
+
+Dengan hati riang, ia kembali ke lab. Namun, dalam euforia penemuannya, ia tersandung kabel alat sentrifus yang tergeletak sembarangan (satu-satunya benda tak rapi di lab itu, ironisnya). Kotak Z-Gamma-7 terlempar dari tangannya, melayang sejenak di udara dalam gerakan slow-motion dramatis yang hanya terjadi di film dan laboratorium yang kurang beruntung, sebelum akhirnya mendarat dengan bunyi *plop* yang mencurigakan tepat ke dalam tangki reaktor bio-kloning yang sedang terbuka dan memproses sampel DNA Marmut Emas Pegunungan Alpen.
+
+Panik melanda Bambang. Ia mencoba meraih kotak itu dengan penjepit tabung reaksi, tapi tangannya gemetar. Dalam kepanikannya, sikunya malah menyenggol tombol besar berwarna merah bertuliskan "AKTIVASI SEKUENS PENJEP... eh, PENYATUAN CEPAT". Lampu-lampu mulai berkedip, mesin berputar lebih kencang, dan terdengar bunyi *dengung-klik-klak* yang sangat tidak ilmiah dari dalam tangki. Bambang memutuskan, dengan kearifan yang hanya dimiliki oleh asisten lab yang ketakutan, bahwa tidak memberi tahu Dr. Ardianto adalah pilihan terbaik. Ia hanya akan membersihkan kekacauan itu nanti. *Mungkin*. Toh, apa hal terburuk yang bisa terjadi dari sebiji kotak isi stapler?
+
+## Kelahiran Sang Marmut Logam
+
+Beberapa jam kemudian, proses kloning selesai. Alarm berbunyi merdu, menandakan subjek baru siap dikeluarkan. Dr. Ardianto mendekati tangki dengan antisipasi seorang ayah menunggu kelahiran anak pertamanya (jika anak itu berbulu dan cenderung menggali lubang). Pintu tangki terbuka dengan desisan hidrolik.
+
+Di dalamnya, duduk seekor marmut. Bulunya memang emas berkilauan seperti yang diharapkan. Ukurannya pas. Matanya bulat dan ingin tahu. Tapi ada sesuatu yang... salah. Sangat salah. Ketika marmut itu membuka mulutnya untuk menguap (atau mungkin mencicit), yang terlihat bukanlah gigi seri marmut yang normal, melainkan dua bilah logam pipih dan mengkilap, persis seperti ujung isi stapler Z-Gamma-7. Dan setiap kali ia bergerak, terdengar bunyi *klik* lembut yang familier.
+
+Marmut itu (yang kemudian secara impulsif dinamai "Jepret" oleh Bambang, sebelum buru-buru dikoreksi menjadi "Logamulya" oleh Dr. Ardianto yang berusaha menjaga wibawa ilmiah) menunjukkan perilaku yang semakin aneh. Ia tidak tertarik pada biji bunga matahari atau wortel. Sebaliknya, ia mulai menggerogoti tumpukan kertas catatan di meja Bambang, melipatnya dengan rapi menggunakan gigi logamnya. Ia mencoba "menjepret" ujung jari Bambang saat ia mencoba memberinya makan. Puncaknya, ia terlihat duduk terpaku di depan stapler Jepretan Kilat 9001, menatapnya dengan tatapan memuja yang biasanya hanya diperuntukkan bagi dewa-dewi atau diskon besar-besaran alat tulis.
+
+Dr. Ardianto, setelah melewati fase kebingungan dan penyangkalan, akhirnya mengkonfrontasi Bambang. "Bambang," katanya dengan nada tertahan, "Apakah ada *sesuatu* yang tidak biasa terjadi saat kau mencari isi stapler itu? Sesuatu yang mungkin melibatkan, katakanlah, gravitasi dan tangki bio-kloning yang terbuka?" Bambang hanya bisa memasang wajah paling polos yang bisa ia kumpulkan, sambil diam-diam menyembunyikan selembar kertas yang baru saja 'dijepret' oleh Logamulya di sakunya.
+
+## Eskalasi Kekacauan dan Misteri Birokrasi
+
+Logamulya, atau Jepret saat Dr. Ardianto tidak melihat, tumbuh dengan kecepatan yang mengkhawatirkan. Obsesinya pada penjepretan semakin menjadi. Kabel-kabel komputer mulai menunjukkan bekas gigitan logam aneh. Laporan penelitian ditemukan dengan sudut-sudut yang terjepret rapi tanpa staples. Situasi memuncak ketika Logamulya berhasil menyelinap ke kantor Dr. Ardianto dan "menjepret" dasi kupu-kupu kesayangannya ke bantalan kursi.
+
+Di tengah kekacauan domestik ini, muncul gangguan eksternal yang lebih aneh. Memo-memo mulai berdatangan dari departemen yang belum pernah mereka dengar sebelumnya: "Divisi Sinergi Alat Tulis dan Replikasi Biologis". Memo-memo ini, dicetak di atas kertas berwarna salmon yang mencolok dan dijepret dengan staples berwarna emas mawar, meminta laporan terperinci tentang "tingkat efisiensi penjepretan subjek M-01" (kode untuk Logamulya) dan "potensi aplikasi komersial untuk perangkat penjilidan biologis portabel". Dr. Ardianto yakin ini lelucon, sampai seorang pria berjas abu-abu kusam dengan tatapan kosong muncul, mengukur Logamulya dengan pita ukur, mencatat sesuatu di clipboard, lalu pergi tanpa sepatah kata pun. Sumber Kertas Abadi tampaknya memiliki divisi R&D yang jauh lebih menyeramkan daripada yang terlihat.
+
+Dr. Ardianto mulai curiga. Ini bukan sekadar kontaminasi acak. Isi stapler Z-Gamma-7 itu pasti memiliki sesuatu yang istimewa. Sesuatu yang, mungkin, tidak seharusnya ada di dekat materi genetik marmut.
+
+## Penemuan dan Solusi Absurd
+
+Dengan semangat detektif yang baru ditemukan (dan didorong oleh keputusasaan), Dr. Ardianto mulai menginvestigasi kotak Z-Gamma-7 yang berhasil diselamatkan Bambang dari dasar tangki (setelah dibersihkan diam-diam). Di bawah label "Ultra Precision", ia menemukan tulisan kecil yang hampir tak terlihat: "Prototipe SKU# B1O-ST4PL3R. Properti Bio-Integratif Eksperimental. Jangan Dicampur Dengan Materi Organik. Atau Dengan Kopi Pagi Anda. Serius."
+
+Ternyata, Sumber Kertas Abadi, dalam upaya mereka yang tak kenal lelah untuk merevolusi dunia alat tulis, telah menciptakan "Staples Bio-Aktif". Tujuannya adalah agar staples ini bisa menyatu secara organik dengan kertas, menciptakan ikatan permanen tanpa logam. Eksperimen itu gagal total—staples itu malah cenderung bereaksi tak terduga dengan protein dan asam amino, yang menjelaskan mengapa Logamulya memiliki gigi logam dan obsesi menjepret. Kotak itu jelas salah kirim, seharusnya masuk ke tempat pembuangan limbah berbahaya, bukan ke gudang belakang.
+
+Sebuah ide gila terlintas di benak Dr. Ardianto. Jika staples bio-aktif menyebabkan masalah, mungkin staples kuno bisa menyelesaikannya? Ia teringat pada stapler tua model "Jagoan Kertas 200" yang disimpannya di laci paling bawah, peninggalan era pra-Jepretan Kilat. Stapler itu menggunakan isi tipe Alfa-Beta-2, jenis logam standar tanpa embel-embel bio-aktif. Teorinya: mungkin frekuensi resonansi logam kuno itu bisa menetralkan efek aneh dari Z-Gamma-7. Itu adalah teori yang sangat tidak ilmiah, tapi pada titik ini, ia bersedia mencoba apa saja.
+
+Klimaksnya adalah perburuan liar di sekitar lab. Logamulya, merasakan ancaman terhadap gaya hidup penjepretannya, berlarian liar, menjepret apa saja yang bergerak dan tidak bergerak. Bambang ditugaskan mencari stapler Jagoan Kertas 200 dan isi Alfa-Beta-2 di antara tumpukan jurnal ilmiah usang dan prototipe kecambah gagal. Dr. Ardianto, bersenjatakan setumpuk formulir pajak yang belum diisi, mencoba mengalihkan perhatian sang marmut logam. "Lihat, Logamulya! Kertas! Banyak kertas! Jepret ini! Jepret semuanya!"
+
+## Resolusi yang Tidak Terlalu Rapi
+
+Dengan sebuah manuver akrobatik yang mengejutkan dari Bambang (melibatkan lompatan di atas meja dan pendaratan ala ninja), dan bidikan presisi dari Dr. Ardianto menggunakan Jagoan Kertas 200 (yang diarahkan bukan untuk menjepret Logamulya, tapi untuk menjepret udara di dekatnya, menciptakan "gelombang sonik logam" – penjelasan Dr. Ardianto), Logamulya tiba-tiba berhenti. Ia berkedip beberapa kali, menggoyangkan kepalanya, dan bunyi *klik* yang konstan menghilang. Gigi logamnya tetap ada, tapi obsesi menjepretnya tampak lenyap, digantikan oleh ketertarikan yang lebih normal pada seledri.
+
+Memo-memo dari Divisi Sinergi berhenti datang seolah tak pernah ada. Pria berjas abu-abu tak pernah terlihat lagi. Misteri birokrasi alat tulis itu tetap tak terpecahkan.
+
+Dr. Ardianto memutuskan bahwa ambisi mengembalikan hewan punah mungkin terlalu merepotkan. Ia beralih ke proyek yang lebih aman: mengembangkan selada air yang bisa bersinar dalam gelap (untuk salad tengah malam). Bambang, atas jasanya dalam "Manajemen Krisis Alat Tulis", secara resmi diangkat menjadi Kepala Divisi Perlengkapan dan Inventaris Stapler. Logamulya, dengan gigi logamnya sebagai pengingat permanen akan keajaiban (dan bahaya) sains yang serampangan, menjadi maskot lab yang populer, meskipun sesekali masih terdengar bunyi *klik* samar saat ia tertidur.
+
+Dr. Ardianto sering terlihat menatap curiga pada Jepretan Kilat 9001 kesayangannya. Ia mulai bertanya-tanya, benda kantor mana lagi yang diam-diam menyimpan potensi untuk mengacaukan hukum alam semesta? Penggaris? Klip kertas? Atau mungkin... mesin fotokopi? Pikiran itu membuatnya bergidik.
+
+---
+**Illustration:** "A frantic scientist in a lab coat trying to lure a golden hamster that has shiny metal staples for teeth using a stack of tax forms, while his clumsy assistant trips over a centrifuge, sending a box of staples flying towards an open bio-cloning tank amidst general lab chaos. The hamster looks oddly proud of its metallic modification. The style should be whimsical and slightly absurd, reminiscent of quirky comic book art."

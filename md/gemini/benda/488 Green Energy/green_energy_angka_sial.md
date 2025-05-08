@@ -1,0 +1,42 @@
+# Energi Terbarukan Empat Sudut Pandang
+
+### Desa yang Hampir Maju dan Kincir Angin Bertenaga Umbi
+
+Desa Suka Maju Mundur adalah tempat yang unik. Namanya saja sudah menyiratkan ambivalensi kronis terhadap konsep kemajuan. Terletak di lembah yang secara geografis berbentuk seperti mangkuk sup yang sedikit penyok, desa ini memiliki reputasi menghasilkan dua hal: ubi jalar berkualitas medioker dan rapat desa yang bisa berlangsung selama tiga hari hanya untuk memutuskan warna cat gapura (akhirnya diputuskan tidak dicat sama sekali karena kehabisan anggaran debat).
+
+Baru-baru ini, Desa Suka Maju Mundur memutuskan untuk melompat—atau lebih tepatnya, tersandung—ke abad ke-21 dengan proyek mercusuar: Kincir Angin Tenaga Ubi Jalar (KATUJ). Ide ini lahir dari kepala desa yang, setelah menonton dokumenter tentang energi terbarukan sambil mengunyah keripik ubi, mendapat ilham yang diragukan banyak orang. Proyek ini diserahkan kepada Pak Budi, seorang pria paruh baya yang keahlian utamanya adalah mengisi formulir dalam rangkap tiga dan terlihat cemas secara permanen. Pak Budi kini menjabat sebagai Ketua Komite Energi Hijau dan Angka Keberuntungan Desa Suka Maju Mundur, sebuah jabatan yang diciptakan khusus untuk menampung kompleksitas proyek KATUJ.
+
+Mesin KATUJ itu sendiri adalah sebuah keajaiban rekayasa... dalam artian, adalah sebuah keajaiban bahwa benda itu bisa berdiri. Didesain oleh Mas Joko, insinyur muda lulusan universitas lokal yang tesisnya berjudul "Optimalisasi Penggunaan Selotip dalam Konstruksi Skala Besar," kincir angin ini tampak seperti persilangan antara kerangka payung raksasa dan alat pembuat jus yang terlalu ambisius. Sumber tenaganya? Ubi jalar. Secara teori, ubi jalar difermentasi dalam sebuah tangki besar, menghasilkan gas metana yang kemudian (lagi-lagi secara teori) memutar turbin mini yang terhubung ke generator. Praktiknya sedikit lebih... organik. Seringkali, satu-satunya hasil yang terlihat adalah bau samar tape ubi dan dengungan rendah yang membuat anjing-anjing di desa melolong pada jam-jam ganjil.
+
+### Angka Empat dan Konspirasi Kentang Manis
+
+Masalah dimulai sekitar empat minggu setelah peresmian KATUJ (yang dihadiri empat pejabat kecamatan dan menghasilkan energi cukup untuk menyalakan empat bola lampu selama empat menit). Kincir angin mulai bertingkah aneh. Baling-balingnya—yang berjumlah empat, tentu saja—berputar tersendat-sendat seolah menderita artritis. Tangki fermentasi mengeluarkan bunyi gemericik misterius yang tidak tercantum dalam manual setebal empat halaman (ditulis tangan oleh Mas Joko). Puncaknya adalah ketika mesin itu, pada tanggal empat bulan keempat, tiba-tiba berhenti total, diiringi kepulan asap berwarna ungu samar yang berbau seperti kaus kaki basah yang dilupakan di dasar tas olahraga.
+
+Di sinilah Bu Siti memasuki panggung. Bu Siti adalah ketua Gerakan Anti Angka Empat Desa Suka Maju Mundur (GAAMDSM), sebuah organisasi yang didirikannya sendiri setelah kucing kesayangannya yang keempat hilang pada jam empat sore. Baginya, semua keanehan KATUJ jelas bukan masalah teknis. Ini adalah kutukan. Kutukan Angka Empat.
+
+"Sudah saya bilang!" serunya dalam rapat desa darurat yang diadakan di balai desa (yang memiliki empat pilar utama dan jendela menghadap empat penjuru mata angin). "Angka empat itu sial! Kenapa kincir anginnya punya empat baling-baling? Kenapa diresmikan tanggal empat? Kenapa insinyurnya tinggal di rumah nomor empat di Jalan Buntu nomor empat?" Mas Joko, yang memang tinggal di alamat tersebut, hanya bisa menunduk sambil menggambar denah turbin yang tidak relevan di buku catatannya.
+
+Argumen Bu Siti, meskipun secara logis sama stabilnya dengan menara kartu di atas mesin cuci yang menyala, ternyata sangat populer. Warga desa, yang lebih akrab dengan konsep santet daripada persamaan Bernoulli, mulai mengangguk setuju. Teori konspirasi beredar: jangan-jangan ubi jalar yang digunakan berasal dari ladang angker nomor empat? Atau mungkin ada sabotase dari desa tetangga yang iri (yang kebetulan berjarak empat kilometer)?
+
+Pak Budi, terjebak di antara tekanan teknis dan histeria numerologis, merasa seperti sedang mencoba menenangkan badai dengan sendok teh. Rapat Komite Energi Hijau dan Angka Keberuntungan menjadi ajang perdebatan sengit antara solusi teknis ("Mungkin kita perlu memeriksa katup pelepas tekanan metana?") dan solusi mistis ("Bagaimana kalau kita ganti salah satu baling-balingnya dengan yang terbuat dari bambu kuning bertuah?").
+
+### Penyelidikan yang Tidak Sengaja dan Kebenaran yang Mengecewakan
+
+Dalam keputusasaannya, Pak Budi memutuskan melakukan investigasi independen. Ia mulai meneliti segala sesuatu yang berhubungan dengan angka empat dalam proyek KATUJ. Ia memeriksa ulang tanggal-tanggal penting, jumlah baut pada setiap sambungan (ternyata kelipatan empat!), bahkan jumlah huruf dalam nama "Ubi Jalar" (delapan, yang merupakan dua kali empat!). Semua terasa sangat signifikan dan sangat tidak membantu.
+
+Terobosan datang secara tidak sengaja. Saat sedang memeriksa tumpukan nota pembelian bahan baku di kantornya yang sempit (berukuran empat kali empat meter, tentu saja), secarik kertas terlepas. Itu adalah nota pembelian untuk jenis ubi jalar khusus, *Ubi Ungu Super*, yang direkomendasikan Mas Joko karena kandungan patinya yang tinggi. Pak Budi memperhatikan detail kecil yang selama ini terabaikan: ubi jenis ini hanya dijual oleh satu-satunya pemasok dalam kemasan karung 4 kilogram. Tidak ada pilihan lain. Dan Mas Joko, dalam semangat efisiensi (atau kemalasan), selalu memesan dalam kelipatan empat karung.
+
+Iseng, Pak Budi mengirim sampel *Ubi Ungu Super* ini ke laboratorium pertanian di kota (yang ironisnya terletak di Gedung Nomor 44). Hasilnya datang empat hari kemudian. Ternyata, *Ubi Ungu Super* memiliki tingkat keasaman yang luar biasa tinggi. Ketika difermentasi dalam jumlah besar, ia menghasilkan bukan hanya metana, tetapi juga senyawa korosif sekunder yang perlahan-lahan menggerogoti bagian dalam tangki fermentasi dan pipa-pipa logam halus KATUJ. Asap ungu? Itu bukan pertanda mistis, melainkan uap asam ringan. Bunyi gemericik? Itu suara logam yang terkorosi. Kinerja yang buruk? Akibat sistem yang bocor dan tersumbat oleh residu asam.
+
+Kebenaran itu, seperti kebanyakan kebenaran di dunia nyata, ternyata sangat membosankan dan tidak melibatkan kutukan sama sekali. Hanya soal kimia sederhana dan pilihan ubi yang buruk.
+
+### Resolusi yang Agak Anti-Klimaks
+
+Pak Budi mempresentasikan temuannya dalam rapat desa berikutnya. Suasana hening sejenak. Bu Siti tampak kecewa berat; teori konspirasi angka empatnya runtuh seperti souffle yang dikeluarkan terlalu cepat dari oven. Mas Joko, di sisi lain, tampak lega sekaligus malu. "Saya... saya kira itu hanya varian warna saja," gumamnya tentang ubi ungu tersebut.
+
+Apakah Desa Suka Maju Mundur belajar dari pengalaman ini? Mungkin. Proyek KATUJ diperbaiki dengan mengganti beberapa komponen dengan bahan anti-asam dan beralih ke jenis ubi jalar lain yang lebih netral (dan kebetulan dijual dalam kemasan 5 kilogram). Kincir angin itu sekarang berfungsi sedikit lebih baik, cukup untuk menyalakan lampu teras balai desa dan sesekali mengisi daya ponsel kepala desa.
+
+Namun, Komite Energi Hijau dan Angka Keberuntungan tidak dibubarkan. Namanya diubah menjadi Komite Energi Terbarukan dan Manajemen Risiko Tak Terduga. Pak Budi tetap menjadi ketuanya, kini dengan tugas tambahan memastikan semua proyek masa depan tidak secara tidak sengaja melibatkan angka empat dalam kapasitas apa pun, hanya untuk berjaga-jaga. Karena di Desa Suka Maju Mundur, lebih baik aman daripada logis. Dan siapa tahu, mungkin angka empat memang sedikit... merepotkan. Setidaknya, begitulah yang masih dipercaya oleh Bu Siti dan empat pengikut setianya.
+
+---
+**Illustration:** "A ridiculously complex windmill made of scrap metal and bicycle parts, powered by a giant vat bubbling with purple sweet potatoes, standing precariously in a slightly dilapidated village square. Four anxious-looking villagers, including a stressed man in a formal shirt (Pak Budi) and a fierce-looking woman holding an 'Anti-4' protest sign (Bu Siti), are staring at the sputtering windmill under a sky with exactly four clouds."

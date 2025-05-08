@@ -1,0 +1,70 @@
+# Hikayat Butir Padi yang Berdansa di Bawah Purnama
+
+Di Desa Karungputih, yang terkenal bukan karena karung berasnya benar-benar lebih putih (itu hanya strategi pemasaran leluhur yang entah bagaimana keterusan), tapi karena ayam-ayamnya berkokok dengan aksen priyayi dan kalender dindingnya sering tertukar antara bulan Masehi dan kalender tanam kuno yang melibatkan konstelasi Pleiades dan pola terbang capung, hiduplah seorang wanita bernama Bu Suminah. Bu Suminah adalah lambang kepraktisan di tengah desa yang kadang terlalu puitis untuk kebaikannya sendiri. Setiap pagi, ia memastikan dapurnya mengepulkan aroma nasi hangat yang pas pulennya, tidak terlalu lembek seperti bubur sumsum politikus, tidak pula terlalu keras seperti hati mantan pacar.
+
+## Malam Purnama yang Aneh dan Secanting Beras yang Terlupakan
+
+Suatu malam, bulan purnama bersinar dengan intensitas yang tak biasa. Bukan sekadar terang, tapi cahayanya terasa... kental. Seperti susu kental manis merek "Cap Onta Terbang" yang tumpah di langit. Angin malam pun berembus aneh, membawa aroma melati campur bau sangit ban bekas terbakar. Bu Suminah, setelah seharian berjibaku dengan mesin jahitnya yang rewel—mesin itu punya preferensi benang berdasarkan suasana hati operatornya—merasa terlalu lelah untuk membereskan secanting beras yang baru saja ia cuci dan tiriskan di atas tampah bambu di teras belakang. "Ah, sudahlah," gumamnya, "besok pagi saja. Toh wereng juga pasti sudah tidur jam segini."
+
+Wereng, khususnya spesies lokal yang oleh ahli entomologi amatir desa dijuluki *wereng gosong metalik* karena kilau aneh pada punggungnya saat terkena sinar matahari sore, memang menjadi momok musiman. Tapi malam itu, Bu Suminah yakin mereka sedang sibuk nonton sinetron di saluran televisi khusus serangga yang hanya bisa ditangkap dengan antena dari lidi aren pilihan.
+
+Paginya, saat matahari baru mengintip malu-malu di balik Gunung Klepon (yang puncaknya selalu tertutup awan berbentuk kue klepon raksasa), Bu Suminah menyeret langkah ke teras. Matanya yang masih separuh terpejam langsung terbelalak. Beras di tampah itu... bercahaya! Bukan cahaya menyilaukan, tapi pendar lembut keperakan kehijauan, seolah setiap butir beras menelan kunang-kunang semalam suntuk.
+
+"Astaga," bisik Bu Suminah, mencolek sebutir. Hangat. Dan pendarannya sedikit menari-nari di ujung jarinya. Ia mendekatkan hidungnya. Aromanya seperti... nasi biasa, tapi dengan hint aroma rumput setelah hujan dan sedikit bau ozon. "Ini pasti gara-gara bulan semalam," pikirnya, teringat cahaya kental aneh itu. Praktis seperti biasa, pikiran pertamanya bukanlah tentang keajaiban atau alien, melainkan, "Sayang kalau dibuang. Coba dimasak saja."
+
+## Eksperimen Dapur dan Efek Samping yang Tak Terduga
+
+Dengan sedikit waswas, Bu Suminah memasak beras bercahaya itu di dandang kesayangannya (dandang yang sama yang pernah dipakai untuk merebus batu akik saat demam batu melanda desa beberapa tahun lalu). Anehnya, saat dimasak, pendarannya meredup, tapi tidak hilang sama sekali. Nasi yang dihasilkan tampak normal, hanya saja warnanya sedikit lebih putih dari biasanya, hampir transparan di beberapa bagian. Aromanya pun normal.
+
+"Halah, paling cuma ilusi optik semalam," gumam Bu Suminah, menyendok sesuap nasi hangat itu ke mulutnya. Rasanya... enak. Sangat enak. Lebih pulen, lebih gurih, dengan aftertaste yang unik, seperti perpaduan antara kelapa muda dan angin pagi.
+
+Lima menit kemudian, keanehan dimulai. Saat ia melihat ke arah kebun singkongnya, semua warna kuning tampak... hilang. Daun singkong yang biasanya hijau kekuningan kini tampak biru kehijauan. Baju daster kuning favoritnya yang tergantung di jemuran tampak seperti kain putih kusam. "Lho? Aku buta warna kuning?" serunya panik. Ia berlari ke cermin, memeriksa matanya. Normal. Tapi saat melihat pisang di meja makan, pisang itu berwarna abu-abu pucat.
+
+Efek buta warna kuning itu hanya berlangsung sekitar satu jam. Setelahnya, warna kuning kembali normal, tapi digantikan efek lain: selama lima belas menit berikutnya, setiap kali ia mencoba mengucapkan kata yang mengandung huruf 'R', lidahnya otomatis menggantinya dengan bunyi 'L'. "Algh, nasi ini benal-benal aneh!" keluhnya, yang terdengar seperti logat baru yang diciptakan khusus untuknya.
+
+Karena penasaran, ia memberikan sepiring nasi itu kepada Pak Bejo, tetangga sebelah yang sedang lewat mencari ayam jagonya yang kabur (lagi). Pak Bejo, tanpa curiga, melahapnya. Sepuluh menit kemudian, Pak Bejo tiba-tiba bisa memahami ocehan ayam jagonya yang ternyata sedang protes karena jadwal makannya terlambat lima menit dan kualitas dedaknya menurun. Pak Bejo dan ayamnya terlibat percakapan serius di pinggir jalan, membuat warga lain yang lewat mengira Pak Bejo sudah terlalu banyak menghirup asap knalpot sepeda motor bututnya.
+
+Kabar tentang nasi ajaib Bu Suminah menyebar lebih cepat dari gosip terbaru tentang Lurah desa sebelah yang diduga memakai susuk agar pidatonya memukau (padahal ia hanya sering minum jamu kunyit asam). Desa Karungputih pun gempar.
+
+## Demam Nasi Sinar Rembulan Melanda Karungputih
+
+Pak Dibyo, Kepala Desa Karungputih yang ambisius dan selalu mencari cara agar desanya masuk berita—entah itu lewat lomba layangan raksasa berbentuk ikan lele atau festival kentongan terpanjang—melihat ini sebagai peluang emas. "Ini dia! Karungputih akan terkenal sebagai Desa Penghasil Nasi Sinar Rembulan!" serunya dalam rapat dadakan di balai desa yang dihadiri oleh perangkat desa, tokoh masyarakat, dan beberapa ekor kucing kampung yang selalu hadir di setiap rapat penting.
+
+Joko Pring, pemuda desa yang bercita-cita menjadi ilmuwan tapi alat-alatnya kebanyakan terbuat dari batok kelapa, bambu runcing, dan dinamo bekas mainan Tamiya, langsung menawarkan diri untuk "menganalisis secara ilmiah" fenomena ini. Dengan alat "Spektrometer Cahaya Fotonik Sederhana" (baca: kotak kardus bekas mi instan dengan lubang kecil dan prisma kaca dari lampu gantung rusak), Joko Pring mengumumkan temuannya: "Berdasarkan pembiasan cahaya dan resonansi frekuensi alfa-beta-gama... beras ini telah menyerap energi bulan tingkat tinggi! Mungkin setara dengan energi kinetik seratus kunang-kunang yang sedang jatuh cinta!" Penjelasan yang tidak menjelaskan apa-apa itu disambut anggukan kepala penuh kekaguman oleh warga desa.
+
+Malam purnama berikutnya ditunggu dengan antusiasme melebihi malam takbiran. Hampir setiap rumah menjemur beras di halaman, berharap mendapat berkah sinar rembulan ajaib. Tampah, baskom, bahkan tutup panci, semua dipenuhi beras. Suasana desa mirip persiapan hajatan besar, hanya saja yang dijemur bukan kerupuk, melainkan bahan makanan pokok.
+
+Hasilnya? Beragam! Ada yang berasnya hanya sedikit berpendar, ada yang terang benderang. Efek samping setelah dikonsumsi pun semakin bervariasi dan absurd:
+*   Pak Sastro, penjual bakso, tiba-tiba bisa berbicara dengan fasih dalam bahasa Isyarat Capung selama dua jam. Sangat tidak berguna karena tidak ada capung yang mampir ke warungnya.
+*   Ibu Wati, guru TK, mendadak bisa melayang sekitar lima sentimeter dari tanah setiap kali ia bersin. Anak-anak didiknya menganggap itu atraksi baru.
+*   Mbah Karto, sesepuh desa, mengklaim bisa melihat masa depan, tapi hanya masa depan acara gosip di televisi satu jam ke depan.
+*   Beberapa warga melaporkan kemampuan sementara untuk mengubah warna kaus kaki mereka hanya dengan berpikir keras, tapi hanya terbatas pada warna-warna pastel.
+
+Sementara itu, *wereng gosong metalik* yang biasanya hanya mengganggu tanaman padi, mulai menunjukkan perilaku aneh. Mereka terlihat berkumpul di sekitar sawah atau halaman yang berasnya dijemur di bawah sinar bulan. Mereka tidak makan beras itu, hanya... berdengung. Dengungan mereka terdengar lebih melodius dari biasanya, seperti paduan suara serangga dengan aransemen minimalis. Joko Pring mencoba merekam dengungan itu dengan "Perekam Suara Ultra-Sensitif" (baca: kaleng biskuit kosong dengan corong kertas), tapi hasilnya hanya suara statik dan dengungan biasa yang membuatnya pusing. Wereng-wereng itu, yang sebelumnya hanya hama, kini menjadi subjek spekulasi baru. Apakah mereka penjaga energi bulan? Atau hanya serangga biasa yang kebetulan suka musik ambient?
+
+## Festival Nasi Sinar Rembulan dan Orkestra Wereng
+
+Pak Dibyo, didorong oleh potensi wisata dan ketenaran (dan mungkin sedikit efek samping nasi bulan yang membuatnya merasa sangat optimis), memutuskan untuk menggelar "Festival Akbar Nasi Sinar Rembulan Karungputih". Acara ini dijadwalkan pada malam purnama berikutnya, puncak dari segala kehebohan.
+
+Persiapan berlangsung meriah dan agak kacau. Ada lomba memasak nasi bulan terenak (kriteria penilaian termasuk tingkat kepulenan, intensitas pendaran sisa, dan efek samping paling menghibur). Ada kontes "Kostum Inspirasi Cahaya Bulan" (juaranya adalah seorang bapak yang datang hanya berbalut kain sarung perak mengkilat dan lampu senter di kepala). Ada juga panggung hiburan dengan bintang tamu penyanyi dangdut lokal yang suaranya, setelah tak sengaja makan nasi bulan, berubah menjadi sopran koloratura yang hanya bisa menyanyikan lirik tentang resep pecel lele.
+
+Puncak acara adalah saat Pak Dibyo, dengan pidato berapi-api (dan sesekali melayang sedikit karena ia juga sarapan nasi bulan), mengumumkan peluncuran "Produk Unggulan Desa: Beras Sinar Rembulan Kemasan Eksklusif". Kemasannya berupa kantong kain beludru ungu dengan tali emas imitasi. Harganya? "Hanya seratus ribu rupiah per kilogram! Investasi untuk kesehatan dan keajaiban sehari-hari!" serunya.
+
+Saat itulah keanehan mencapai puncaknya. Entah karena konsentrasi begitu banyak beras bercahaya di satu tempat, atau karena pidato Pak Dibyo yang getarannya pas, ribuan *wereng gosong metalik* tiba-tiba terbang dari sawah-sawah di sekitar lapangan desa. Mereka tidak menyerang, tapi membentuk formasi-formasi aneh di udara, berpendar lebih terang dari biasanya karena memantulkan cahaya bulan dan lampu festival. Dengungan mereka kini terdengar harmonis, kompleks, seperti orkestra serangga minimalis yang memainkan komposisi avant-garde.
+
+Kerumunan terdiam, terpana. Formasi wereng itu berubah-ubah, dari spiral, kubus, hingga bentuk-bentuk abstrak yang menyerupai lukisan surealis. Pendaran metalik mereka, dikombinasikan dengan cahaya bulan dan lampu panggung, menciptakan pertunjukan cahaya alami yang jauh lebih indah daripada kembang api murahan yang disiapkan panitia.
+
+Di tengah kekaguman itu, Joko Pring menyadari sesuatu. "Perekam Suara Ultra-Sensitif"-nya yang tadi hanya menghasilkan statik, kini menangkap melodi dengungan wereng itu dengan jernih. Lebih aneh lagi, suara statik dari radio butut di pos ronda dekat lapangan, yang sudah rusak selama bertahun-tahun, tiba-tiba menghilang, digantikan oleh siaran stasiun radio dari kota sebelah yang memutar lagu keroncong lawas. Entah bagaimana, frekuensi dengungan harmonis wereng-wereng itu secara kolektif telah memperbaiki gelombang radio yang kusut di sekitar pos ronda. Itu adalah satu-satunya 'keajaiban' nyata dan bermanfaat yang dihasilkan malam itu, meskipun tidak ada yang benar-benar butuh mendengarkan keroncong di tengah festival nasi ajaib.
+
+## Kepulenan yang Kembali Normal
+
+Pertunjukan orkestra wereng itu berlangsung sekitar lima belas menit. Setelah itu, seolah mendapat aba-aba tak terlihat, formasi mereka buyar. Wereng-wereng itu terbang kembali ke sawah, dengungan mereka kembali menjadi suara latar biasa. Cahaya pada tubuh mereka meredup kembali ke kilau metalik standar.
+
+Festival pun berakhir dengan suasana campur aduk antara takjub, bingung, dan sedikit kecewa karena tidak ada lagi yang melayang atau berbicara dengan capung. Keesokan harinya, dan pada malam-malam purnama berikutnya, fenomena beras bercahaya itu mulai memudar. Cahaya bulan kembali normal, tidak lagi kental seperti susu. Beras yang dijemur hanya menjadi beras biasa yang kering. Efek samping aneh setelah makan nasi pun menghilang. Pak Bejo tidak lagi bisa curhat dengan ayam jagonya. Bu Wati tidak lagi melayang saat bersin. Kehidupan di Desa Karungputih perlahan kembali normal. Atau senormal mungkin untuk desa yang ayamnya beraksen priyayi.
+
+Beras Sinar Rembulan Kemasan Eksklusif Pak Dibyo tidak laku keras. Orang-orang lebih tertarik membeli beras biasa yang harganya masuk akal. Namun, desa itu kini punya cerita baru yang jauh lebih menarik daripada karung beras putih atau kalender tanam capung. Mereka punya kenangan tentang malam-malam ketika nasi mereka bercahaya, ketika tetangga bisa melayang, dan ketika hama wereng menggelar konser simfoni dadakan yang memperbaiki radio rusak.
+
+Bu Suminah kembali pada rutinitasnya, memastikan nasinya pulen sempurna setiap pagi. Kadang, saat bulan purnama bersinar terang (meski tak lagi kental), ia sengaja meninggalkan secanting beras di teras belakang. Bukan mengharapkan keajaiban, tapi lebih sebagai bentuk penghormatan pada keanehan yang pernah singgah sebentar di desanya. Ia juga sesekali menyisihkan sedikit nasi untuk *wereng gosong metalik* di sawah belakang rumahnya, hanya untuk berterima kasih atas pertunjukan musik singkat tempo hari. Wereng-wereng itu, tentu saja, tidak peduli. Mereka sibuk menjadi hama biasa lagi, mungkin sambil bersenandung kecil lagu keroncong yang pernah mereka dengar dari radio pos ronda. Desa Karungputih mungkin tidak jadi terkenal di seluruh negeri, tapi mereka punya sesuatu yang lebih berharga: sebuah kisah absurd yang membuat hidup sedikit lebih... berpendar.
+
+---
+**Illustration:** "An Indonesian woman (Bu Suminah) in a simple batik dress stands on her back porch at dawn, looking utterly bewildered at a bamboo tray (tampah) filled with rice grains that are glowing with a soft, greenish-silver light. Some grains seem to subtly pulse. In the background, a slightly strange, overly large full moon is setting behind a mountain shaped like a giant Indonesian 'klepon' cake. A single 'wereng gosong metalik' (metallic brown planthopper) with an iridescent sheen sits on the edge of the tray, seemingly observing the glowing rice."

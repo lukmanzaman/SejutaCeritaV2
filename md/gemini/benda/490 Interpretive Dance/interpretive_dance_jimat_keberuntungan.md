@@ -1,0 +1,42 @@
+# Tarian Keju Tua Pengatur Semesta
+
+## Departemen Keluhan Ringan dan Koreografi Wajib
+
+Barnaby Buttercup, seorang pria yang namanya terdengar jauh lebih ceria daripada penampilannya yang selalu tampak seperti baru saja diberitahu bahwa persediaan teh favoritnya di dunia telah habis secara permanen, bekerja di Departemen Keluhan Ringan dan Urusan Sepele (DKRUS). Ini bukan departemen yang menangani keluhan *tentang* urusan sepele, melainkan departemen yang *bertanggung jawab* memastikan adanya tingkat dasar gangguan minor yang konstan dalam kehidupan sehari-hari warga kota. Hal-hal seperti lampu lalu lintas yang hijaunya 0,3 detik lebih pendek dari yang seharusnya, atau formulir pemerintah yang kolom isiannya selalu kurang satu baris dari yang dibutuhkan. Pekerjaan yang, terus terang, membutuhkan tingkat dedikasi pada keputusasaan yang jarang ditemukan di luar dunia birokrasi tingkat menengah.
+
+Hari itu adalah hari yang ditakuti Barnaby lebih dari audit mendadak atau rapat evaluasi kinerja triwulanan: Lokakarya Sinergi Gerak Ekspresif Wajib Tahunan. Sebuah acara di mana pegawai DKRUS diharapkan untuk, melalui gerakan tubuh yang canggung dan sering kali menyakitkan, mengekspresikan nuansa halus dari pekerjaan mereka. Instrukturnya, seorang wanita bernama Seraphina Flutterwing yang berbicara seolah-olah setiap suku kata adalah kupu-kupu yang baru menetas, percaya bahwa menari dapat menyalurkan "energi frustrasi laten menjadi produktivitas pasif-agresif."
+
+Di saku celananya, Barnaby merasakan tonjolan keras yang familiar. Itu bukan dompetnya (yang isinya terlalu tipis untuk membuat tonjolan berarti), melainkan jimat keberuntungannya: sepotong keripik keju yang telah membatu. Benda itu diberikan oleh tetangganya, Eustace Piffle, seorang pria yang yakin bahwa topi aluminium foilnya tidak hanya melindunginya dari sinyal pengendali pikiran pemerintah tetapi juga meningkatkan penerimaan sinyal radio untuk acara berkebun favoritnya. Eustace bersumpah bahwa keripik keju itu, yang dia temukan terjepit di antara bantal sofa setelah gerhana bulan parsial yang aneh, memiliki kekuatan untuk menangkis nasib buruk skala kecil, seperti tersandung tali sepatu sendiri atau menerima surat yang salah alamat. Barnaby menyimpannya lebih karena takut menyinggung Eustace daripada karena percaya pada kekuatannya.
+
+## Gerakan Canggung dan Konsekuensi Tak Terduga
+
+Lokakarya dimulai di aula serbaguna yang berbau campuran pembersih lantai beraroma pinus dan keputusasaan kolektif. Seraphina Flutterwing, mengenakan legging berwarna jingga menyala dan senyum yang tampaknya menentang hukum gravitasi, meminta mereka untuk memulai dengan "menemukan pusat ketidaknyamanan birokrasi" mereka.
+
+Barnaby, yang pusat ketidaknyamanannya terletak kira-kira di seluruh tubuhnya setiap kali dia berada dalam jarak sepuluh meter dari Seraphina, mencoba meniru gerakan rekan-rekannya. Mereka meliuk, membungkuk, dan sesekali berjinjit, mencoba menerjemahkan hal-hal seperti "penolakan formulir aplikasi B-12 karena tinta tidak berwarna hitam pekat" atau "siklus lift yang secara misterius selalu berhenti di setiap lantai kecuali lantai tujuan Anda" ke dalam bahasa tari interpretatif.
+
+Saat giliran Barnaby untuk menampilkan "solo ekspresif", tema yang diberikan adalah "Beban Eksistensial Menunggu Persetujuan Lintas Departemen." Ini adalah tugas yang berat. Barnaby, dengan kepanikan murni sebagai koreografernya, mulai bergerak. Gerakannya lebih mirip orang yang mencoba melepaskan diri dari jaring laba-laba tak terlihat sambil secara bersamaan mencoba mengingat apakah dia mematikan keran di rumah. Tangannya tanpa sadar meremas keripik keju di sakunya.
+
+Dan saat itulah hal-hal aneh mulai terjadi. Bukan di aula serbaguna itu sendiri, melainkan di tempat lain di gedung dan, yang lebih aneh lagi, di seluruh kota. Di lantai tiga DKRUS, mesin penjual kopi otomatis tiba-tiba mulai mengeluarkan air soda hangat dengan rasa samar-samar seperti kaus kaki basah. Di kantor catatan sipil di seberang jalan, sistem pengarsipan digital mengalami gangguan singkat, menukar tanggal lahir semua orang yang bernama Brian dengan tanggal kedaluwarsa sekotak susu. Di perpustakaan kota, semua buku tentang sejarah pembuatan keju tiba-tiba melompat dari rak secara serempak.
+
+Tak satu pun dari kejadian ini cukup besar untuk menimbulkan alarm besar, tetapi cukup untuk menciptakan gelombang kecil kebingungan dan gangguan—jenis gangguan yang, ironisnya, merupakan spesialisasi DKRUS. Barnaby, tentu saja, sama sekali tidak menyadari peran sentralnya dalam kekacauan minor ini. Dia terlalu sibuk mencoba untuk tidak jatuh saat melakukan gerakan yang seharusnya mewakili "keputusasaan formulir rangkap tiga."
+
+## Investigasi Absurd dan Keju Beresonansi
+
+Beberapa hari kemudian, sebuah memo internal dari Departemen Investigasi Keanehan Prosedural (DIKP)—sebuah departemen yang keberadaannya bahkan tidak disadari oleh sebagian besar pegawai DKRUS—mendarat di meja kepala departemen Barnaby. Memo itu merinci serangkaian "anomali operasional tingkat rendah yang berkorelasi secara temporal" yang terjadi selama lokakarya tari.
+
+Penyelidik DIKP, sekelompok individu pucat yang tampak hidup hanya dengan kafein dan teori konspirasi birokrasi, telah melacak sumber gangguan tersebut. Bukan melalui sihir atau teknologi canggih, melainkan melalui analisis data yang membosankan tentang fluktuasi konsumsi daya gedung dan laporan insiden minor dari berbagai departemen kota. Polanya, meskipun absurd, tidak dapat disangkal: semua gangguan terjadi tepat ketika Barnaby Buttercup melakukan gerakan tariannya yang menyedihkan, dan pusat energinya terdeteksi di saku celananya.
+
+Setelah interogasi yang lebih menyerupai sesi terapi kelompok yang canggung daripada penyelidikan formal, keripik keju Barnaby disita. Analisis laboratorium DIKP (yang sebagian besar melibatkan seorang teknisi yang menusuknya dengan berbagai benda tumpul) mengungkapkan fakta yang luar biasa. Keripik keju tersebut, produk dari batch eksperimental yang gagal dari pabrik makanan ringan lokal yang menggunakan akselerator partikel yang dibeli dari obralan militer (jangan tanya), memiliki struktur molekul yang unik. Struktur ini, ketika dikenai getaran frekuensi rendah yang spesifik—seperti yang dihasilkan oleh gerakan seseorang yang mengekspresikan kecemasan birokrasi ekstrem melalui tarian yang buruk—beresonansi dengan kabel tembaga tua di gedung-gedung era tertentu di kota, menyebabkan gangguan elektronik minor yang acak namun terhubung.
+
+Jimat Eustace Piffle memang memiliki kekuatan, tetapi bukan untuk menangkis nasib buruk. Kekuatannya adalah secara tidak sengaja mengacaukan infrastruktur kota tingkat rendah ketika pemiliknya merasa sangat, sangat canggung.
+
+## Kesimpulan yang Tidak Memuaskan Seperti Biasanya
+
+Barnaby tidak dihukum. Sulit untuk menghukum seseorang karena memiliki keripik keju yang beresonansi aneh saat menari dengan buruk. Sebaliknya, dia dipindahkan ke divisi pengujian furnitur kantor, di mana gerakan satu-satunya adalah duduk dan sesekali bergoyang sedikit. Pekerjaan itu membosankan, tetapi secara signifikan lebih kecil kemungkinannya menyebabkan pemadaman listrik sporadis di departemen sanitasi.
+
+Keripik keju itu sendiri diarsipkan di bawah kategori "Artefak Makanan Berpotensi Mengganggu Ketenangan Sipil, Sub-kategori: Produk Susu." Eustace Piffle diberitahu bahwa jimatnya telah "dinetralkan secara aman" dan diberi kupon untuk sekaleng semir sepatu sebagai kompensasi, yang dia yakini sebagai pesan berkode tentang invasi alien yang akan datang.
+
+Dan di DKRUS, kehidupan kembali normal, atau setidaknya senormal mungkin di departemen yang tugasnya membuat hidup sedikit lebih menyebalkan bagi semua orang. Lokakarya tari tahunan berikutnya dibatalkan dan diganti dengan seminar tentang penggunaan staples yang benar, yang dianggap jauh lebih aman, meskipun sama membosankannya.
+
+---
+**Illustration:** "A bewildered office worker in a drab suit attempting interpretive dance in a bland office hall, accidentally causing chaos. In the background, a coffee machine spurts wildly, files fly out of a cabinet, and a petrified cheese curl in his pocket glows faintly with bizarre energy. The dance instructor claps enthusiastically, oblivious."

@@ -1,0 +1,46 @@
+# Prosedur Operasional Standar Lorong Bawah Tanah Nomor Tujuh
+
+## Sebuah Keputusan yang Tampak Logis di Permukaan
+
+Bagi Barnabas “Barnie” Sudiro, seorang pria yang hidupnya lebih banyak dihabiskan untuk memastikan kolom debit dan kredit seimbang daripada memastikan kaus kakinya serasi, efisiensi adalah segalanya. Efisiensi adalah dewa yang ia sembah setiap pagi sebelum menyeruput kopi instan yang rasanya seperti harapan yang pupus. Maka, ketika aplikasi peta di ponsel pintarnya yang sedikit retak menyarankan rute pulang tercepat melalui Terowongan Pejalan Kaki Subteranian Nomor Tujuh – sebuah konstruksi beton lembap yang reputasinya lebih buruk dari masakan kantin kantor – Barnie tidak ragu sedetik pun. Tiga menit lebih cepat! Itu setara dengan satu iklan komersial penuh di serial detektif favoritnya, "Inspektur Kumis Melintir Menyelesaikan Kasus". Sebuah penghematan waktu yang monumental.
+
+Terowongan Nomor Tujuh, secara resmi dikenal sebagai Fasilitas Akses Pejalan Kaki Sektor 7B/Sub-Alpha, adalah produk sampingan dari proyek pembangunan jalur kereta super cepat yang, ironisnya, tidak pernah selesai karena komite perencanaannya terjebak dalam perdebatan sengit selama sebelas tahun mengenai warna kursi penumpang yang paling ergonomis dan menenangkan secara psikologis. Hasilnya adalah sebuah lorong beton panjang, remang-remang, berbau seperti campuran jamur, keputusasaan, dan cairan pembersih lantai murah, yang kini berfungsi sebagai jalan pintas bagi mereka yang cukup berani atau cukup putus asa.
+
+## Interupsi Resmi di Tengah Kelembapan
+
+Barnie melangkah masuk, kerah kemejanya sedikit terangkat seolah bisa menangkal aura kesuraman tempat itu. Gema langkah kakinya terdengar menyedihkan di lorong yang sepi. Lampu neon di langit-langit berkedip-kedip dengan ritme yang tidak menentu, seolah sedang mencoba mengirim pesan Morse tentang pajak properti yang belum dibayar. Tepat di tikungan ketiga, di bawah poster pudar yang mengiklankan liburan ke planetarium lokal (“Lihatlah bintang-bintang! Jauh lebih menarik daripada kehidupan Anda!”), Barnie mendapati jalannya terhalang.
+
+Penghalangnya adalah seorang pria berperawakan sedang, mengenakan seragam berwarna beige yang tampak lelah, dilengkapi dengan lencana pinus murahan bertuliskan "Petugas Otoritas Terowongan – Jaga Kebersihan & Kewajaran". Kumisnya, yang dipangkas rapi namun sedikit miring ke kiri, bergetar saat ia berbicara. "Selamat sore, Tuan Pengguna Fasilitas," sapanya dengan nada datar yang menyiratkan bahwa 'selamat' adalah konsep yang relatif. "Saya Sujatmiko, Petugas Jaga Sesi Gamma. Sesuai dengan Regulasi Penggunaan Terowongan Pasal 14 Ayat 7b sub-ayat Kucing, Anda diwajibkan menyelesaikan Misi Verifikasi Minor sebelum melanjutkan perjalanan."
+
+Barnie mengerjap. "Misi... Verifikasi?" tanyanya, otaknya yang terbiasa dengan angka mencoba memproses kata-kata yang terasa asing seperti brokoli di dalam es krim. "Saya hanya ingin lewat. Pulang."
+
+"Ah, 'hanya ingin lewat'," Sujatmiko mendesah, seolah Barnie baru saja mengucapkan kata-kata paling naif di alam semesta. "Itu yang mereka semua katakan. Tapi prosedur, Tuan Pengguna Fasilitas, adalah prosedur. Ini demi menjaga ketertiban ekosistem subteranian dan memastikan kelayakan pengguna jangka panjang. Anggap saja ini... sebuah *side quest*." Sujatmiko mengucapkan kata 'side quest' dengan penekanan aneh, seolah baru mempelajarinya dari kamus istilah populer kemarin sore.
+
+## Ekspedisi Kancing yang Tak Terhindarkan
+
+"Jadi," lanjut Sujatmiko, mengeluarkan sebuah papan klip reyot dari balik meja lipat yang entah muncul dari mana, "Misi Verifikasi Minor Anda adalah: menemukan dan mengembalikan tiga buah kancing seragam resmi Petugas Otoritas Terowongan. Spesifikasi: warna biru samudra tenang setelah gerimis, diameter 1,7 sentimeter, empat lubang jahit presisi. Terakhir terlihat di sekitar Sektor Ventilasi 3 Delta tiga minggu lalu, kemungkinan terjatuh saat saya melakukan inspeksi rutin terhadap tingkat kelembapan lumut dinding."
+
+Barnie menatap Sujatmiko, lalu ke lorong gelap di depannya, lalu kembali ke Sujatmiko. "Kancing?" ulangnya, tidak yakin apakah ia salah dengar atau kewarasannya mulai tergerus oleh bau jamur. "Anda ingin saya mencari kancing Anda yang hilang tiga minggu lalu?"
+
+"Tepat sekali!" seru Sujatmiko riang. "Ini bagian krusial dari pemeliharaan integritas properti terowongan. Kehilangan kancing dapat menyebabkan penurunan moral petugas, yang berpotensi mengganggu alur lalu lintas pejalan kaki dan stabilitas struktural jangka menengah. Ini semua ada di memo internal nomor 47-Omega. Sangat jelas." Ia menyodorkan selembar kertas buram yang tampak seperti peta harta karun yang digambar oleh anak TK dengan krayon patah. "Ini denah area pencarian. Semoga berhasil, Tuan Pengguna Fasilitas. Waktu optimal penyelesaian: 15 menit standar terowongan."
+
+Merasa tidak punya pilihan lain – berdebat dengan birokrasi, bahkan birokrasi terowongan bawah tanah, adalah usaha yang sia-sia seperti mencoba mengajari ikan mas bermain catur – Barnie mengambil peta itu dan berjalan gontai menuju Sektor Ventilasi 3 Delta. Lorong itu semakin gelap dan bercabang menjadi koridor-koridor kecil yang tidak tercantum di aplikasi petanya. Di dinding, ia melihat grafiti aneh: "Di mana kaus kaki kiriku?", "Realitas adalah ilusi yang disebabkan oleh kekurangan kafein," dan sebuah persamaan matematika kompleks yang hasilnya adalah gambar seekor kucing tersenyum. Ia melewati seorang wanita yang sedang khusyuk bermeditasi di depan pintu baja bertuliskan "Ruang Kontemplasi Kelembapan", dan seorang pria yang sedang berdebat sengit dengan mesin penjual otomatis yang menolak mengeluarkan permen karet rasa acar timun yang dijanjikannya. Tempat ini jelas bukan sekadar terowongan. Ini adalah purgatorium bagi jiwa-jiwa yang sedikit lelah.
+
+## Penemuan dan Pencerahan (Semu)
+
+Setelah meraba-raba di sudut-sudut gelap, menyingkirkan tumpukan formulir keluhan tentang gema yang terlalu bergema, dan hampir menginjak sesuatu yang mungkin dulunya sandwich keju, Barnie akhirnya melihat secercah harapan – atau lebih tepatnya, tiga kilatan biru samudra tenang setelah gerimis. Di celah antara dua ubin lantai yang longgar, tergeletak tiga buah kancing yang persis seperti deskripsi Sujatmiko. Sebuah kemenangan kecil yang terasa luar biasa besar di tengah absurditas ini.
+
+Dengan langkah penuh semangat baru, Barnie kembali ke pos jaga Sujatmiko, mempersembahkan hasil buruannya seperti seorang ksatria mempersembahkan kepala naga (meskipun ini hanya kancing, dan naganya mungkin hanya petugas birokratis yang terlalu bersemangat).
+
+Sujatmiko mengambil kancing-kancing itu, memeriksanya dengan saksama menggunakan kaca pembesar yang salah satu lensanya diganti selotip. "Hmm, ya. Sesuai spesifikasi," gumamnya. Ia memasukkan kancing-kancing itu ke dalam saku seragamnya yang, Barnie baru sadari, sudah lengkap kancingnya. Bahkan ada satu kancing cadangan yang dijahit di dekat kerah.
+
+"Jadi... ini penting?" tanya Barnie hati-hati.
+
+"Penting?" Sujatmiko tampak terkejut. "Oh, tentu saja! Prosedur Verifikasi Minor ini sangat penting untuk... ee... statistik kepatuhan pengguna fasilitas! Ya, itu dia. Statistik! Angka-angka ini akan terlihat bagus di laporan bulanan saya kepada Komite Pengawas Terowongan Sektor 7." Ia mengeluarkan stempel karet besar berbentuk tupai memegang obor. "Ngomong-ngomong, seragam saya yang ini baru. Yang kancingnya hilang itu sudah saya donasikan ke museum tekstil minggu lalu. Tapi aturan tetaplah aturan!" Dengan itu, ia membubuhkan stempel tupai di punggung tangan Barnie dengan tinta ungu cerah. "Selamat, Tuan Pengguna Fasilitas! Anda telah diverifikasi secara minor. Silakan lanjutkan perjalanan Anda. Hati-hati di jalan, tingkat kelembapan agak naik hari ini."
+
+## Epilog di Permukaan
+
+Barnie Sudiro akhirnya muncul di ujung lain Terowongan Nomor Tujuh, sepuluh menit lebih lambat dari rute biasanya, dengan cap tupai ungu di tangannya dan perasaan aneh campur aduk antara jengkel dan... geli? Ia melewatkan awal serial detektifnya. Namun, saat ia melangkah ke trotoar dan menghirup udara kota yang (relatif) segar, kemacetan lalu lintas di depannya tampak sedikit kurang mengintimidasi. Dibandingkan dengan logika melingkar dan misi mencari kancing di perut bumi, menunggu lampu merah terasa seperti liburan spa. Mungkin, pikir Barnie sambil menggosok cap tupai di tangannya, efisiensi bukanlah segalanya. Terkadang, sedikit absurditas adalah bumbu yang dibutuhkan kehidupan. Atau mungkin ia hanya terlalu banyak menghirup spora jamur.
+
+---
+**Illustration:** "A dimly lit, slightly damp concrete tunnel. In the center, a bewildered office worker in a slightly rumpled suit (Barnie) is hesitantly handing over three small blue buttons to a bored-looking official (Sujatmiko) in a faded beige uniform with an ill-fitting pine badge. Sujatmiko is standing behind a comically small foldable desk with a large rubber stamp shaped like a squirrel holding a torch resting on it. Graffiti on the tunnel wall behind them includes a complex math equation ending in a smiley cat face and the question 'Where is my left sock?'. The overall mood is bureaucratic absurdity mixed with mild despair."

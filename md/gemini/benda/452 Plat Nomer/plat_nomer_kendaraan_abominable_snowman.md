@@ -1,0 +1,48 @@
+# Registrasi Raksasa Salju Rese
+
+## Di Mana Plat Bertemu Kaki Besar
+
+Upper Piddlington adalah jenis tempat yang peta abaikan demi ruang ekstra untuk legenda yang tidak jelas atau peringatan tentang kondisi jalan yang buruk. Kota ini terjepit di antara dua gunung yang tampak curiga, seolah-olah lanskap itu sendiri sedang mencoba menyembunyikan sesuatu yang memalukan. Satu-satunya klaim ketenaran kota itu adalah Kantor Fenomena Gunung Aneh dan Kaus Kaki Hilang (KFMAKHKH), sebuah lembaga yang didanai sangat minim sehingga kepala departemennya, Agnes Periwinkle, juga merangkap sebagai petugas kebersihan paruh waktu dan juara bertahan kompetisi merajut syal tingkat kecamatan.
+
+Kehidupan di Upper Piddlington biasanya berjalan dengan kecepatan glasial, terganggu hanya oleh perdebatan sengit tentang metode terbaik untuk mencairkan pipa beku atau argumen tahunan mengenai apakah rusa kutub liar benar-benar menikmati topi Santa yang dipakaikan padanya setiap Desember. Namun, ketenangan yang membekukan ini baru-baru ini terusik oleh serangkaian insiden yang bahkan menurut standar Upper Piddlington pun aneh: plat nomor kendaraan menghilang. Bukan dicuri dengan kasar, tetapi lenyap begitu saja, sering kali digantikan oleh replika es yang diukir dengan sangat indah yang, sayangnya, meleleh sebelum bisa dijadikan barang bukti yang sah.
+
+Agnes Periwinkle, dengan pragmatisme yang lahir dari anggaran yang ketat dan paparan berlebihan terhadap laporan orang hilang yang ternyata hanya tersesat di gudang anggur mereka sendiri, menepisnya sebagai ulah remaja lokal yang terlalu banyak mengonsumsi minuman bersoda dan memiliki akses ke mesin pembuat es. "Anak-anak zaman sekarang," gerutunya sambil memoles plakat "Pegawai Bulan Ini" miliknya sendiri untuk bulan ke-37 berturut-turut. "Tidak punya rasa hormat terhadap properti logam berstempel pemerintah."
+
+Di tengah kebingungan administratif inilah Barnaby Footle tiba. Barnaby adalah tipe turis yang koleksi brosur perjalanannya lebih tebal dari kamus standar dan antusiasmenya terhadap hal-hal biasa-biasa saja nyaris tak terbatas. Dia menyewa mobil – sebuah sedan berwarna beige yang begitu membosankan hingga bisa digunakan sebagai alat bantu tidur – dengan plat nomor standar "RNT 123", sebuah kombinasi alfanumerik yang begitu hambar sehingga hampir tidak terlihat.
+
+## Birokrasi Bertemu Bulu Putih
+
+Tentu saja, dalam waktu 24 jam, plat nomor RNT 123 lenyap. Sebagai gantinya, tergantung seutas lumut beku yang tampak sedih di bemper belakang. Barnaby, yang menganggap plat nomor sebagai bagian penting dari pengalaman menyewa mobil (dia suka memotretnya untuk album liburannya), merasa sangat terganggu. Dia melaporkan kehilangan tersebut ke KFMAKHKH.
+
+Agnes menyambutnya dengan tumpukan formulir. "Ah, kehilangan plat nomor," katanya, seolah itu adalah kejadian sehari-hari seperti salju turun di bulan Juli (yang, di Upper Piddlington, kadang-kadang terjadi). "Anda perlu mengisi Formulir 734-B/Garis Miring/9, Lampiran Sub-Arktik untuk Anomali Identifikasi Kendaraan. Pastikan menggunakan pena tinta biru atau hitam, huruf kapital, dan jangan melipat di garis putus-putus. Ada denda untuk lipatan yang tidak sah."
+
+Sementara Barnaby berjuang memahami mengapa kehilangan plat nomor memerlukan tiga salinan, laporan saksi mata (dari dirinya sendiri), dan diagram posisi terakhir plat tersebut relatif terhadap konstelasi bintang terdekat, petunjuk-petunjuk aneh mulai muncul di sekitar kota. Tumpukan kerikil yang ditata dengan presisi geometris ditemukan di dekat lokasi plat nomor yang hilang. Suara dengungan rendah, seperti lemari es yang sangat puas, terdengar dari balik tumpukan salju pada malam hari. Dan yang paling meresahkan, sehelai rambut putih besar, tebal, dan jelas bukan milik manusia atau beruang lokal (kecuali jika beruang itu baru saja melakukan perawatan keratin yang mahal), ditemukan menempel di antena mobil Walikota.
+
+Agnes tetap skeptis. "Mungkin itu serat dari jaket ski baru," katanya, menunjuk pada formulir Barnaby. "Anda belum mengisi bagian 'Warna Dominan Lingkungan Sekitar Saat Kejadian'. Ini penting untuk konteks."
+
+Barnaby, yang mulai merasa bahwa birokrasi Upper Piddlington lebih membingungkan daripada hilangnya plat nomor itu sendiri, memutuskan untuk melakukan penyelidikan sendiri. Saat berkeliaran di dekat tempat mobilnya diparkir, dia menemukan sesuatu yang tersembunyi di bawah semak berduri: sebuah buku panduan tua, sampulnya kaku karena embun beku, halamannya dipenuhi pola-pola rumit yang tampak seperti kombinasi antara diagram sirkuit dan seni es abstrak. Judulnya, sejauh yang bisa dia terka dari kristal es yang menempel, tampak seperti "Prosedur Operasional Standar: Registrasi Entitas Bergerak di Lereng Dingin".
+
+## Departemen Kendaraan Bermotor Versi Yeti
+
+Dipersenjatai dengan buku panduan beku yang membingungkan dan firasat buruk, Barnaby mengikuti jejak kaki samar (yang ukurannya membuat sepatunya terlihat seperti mainan anak-anak) dan jejak samar-samar aroma seperti anjing basah dan pinus segar. Jejak itu membawanya – diikuti dengan enggan oleh Agnes yang bersikeras membawa "Perlengkapan Investigasi Lapangan Standar" (termos teh, biskuit jahe, dan semprotan anti-beruang yang kedaluwarsa) – ke sebuah gua es tersembunyi yang pintu masuknya disamarkan dengan cerdik oleh tirai сосульки (itu bahasa Rusia untuk stalaktit es, Barnaby baru saja membacanya di salah satu brosurnya).
+
+Di dalam gua, pemandangannya sungguh... administratif. Tidak ada tulang belulang korban yang malang atau tumpukan harta karun curian. Sebaliknya, gua itu dipenuhi dengan rak-rak es yang dipahat dengan cermat, masing-masing berisi plat nomor yang hilang, disusun rapi berdasarkan urutan abjad dan numerik. Di tengah ruangan, sesosok makhluk besar berbulu putih – tidak diragukan lagi Sang Manusia Salju yang Menjijikkan, atau setidaknya sepupu jauhnya yang terobsesi dengan keteraturan – sedang sibuk memoles plat nomor "HDR 78Z" dengan sepotong kulit rusa kutub. Makhluk itu mendengung puas, suara yang sama yang terdengar di kota.
+
+Dinding gua ditutupi ukiran es yang rumit, tampak seperti diagram alur organisasi raksasa. Ada bagian berlabel (dalam pola embun beku yang elegan) "Plat Nomor Tertunda Verifikasi Pola Migrasi Burung Camar Artik" dan "Divisi Plat Ganjil/Genap Berdasarkan Fase Bulan Purnama".
+
+Yeti itu – yang oleh Agnes langsung diberi nama panggilan mental 'Reginald' karena tampak begitu metodis – melihat para penyusup. Ia tidak menggeram atau menyerang. Sebaliknya, ia berjalan dengan tenang ke sebuah rak, mengambil plat RNT 123 milik Barnaby, lalu menunjuk ke arahnya, lalu ke bagian dinding berlabel "Tertunda: Kategori Alfanumerik Kurang Menarik". Rupanya, plat nomor Barnaby terlalu membosankan untuk sistem pengarsipan Yeti. Buku panduan yang ditemukan Barnaby? Itu jelas manual DMV versi Yeti.
+
+Agnes, otaknya yang terlatih birokrasi langsung mengambil alih meskipun menghadapi makhluk mitos. "Permisi, Tuan... Reginald?" sapanya, mengeluarkan formulir baru dari tasnya. "Saya dari KFMAKHKH. Untuk memproses transfer antar-spesies dari aset kendaraan terdaftar ini, Anda harus melengkapi Formulir 88-C rangkap empat. Mohon tunjukkan bukti tempat tinggal glasial yang sah."
+
+Yeti itu memiringkan kepalanya, jelas memahami konsep formulir tetapi tidak isinya. Ia mengambil sebongkah es dan, dengan kecepatan dan ketepatan yang mencengangkan, memahat replika sempurna Formulir 88-C. Namun, alih-alih kolom untuk alamat dan nomor jaminan sosial, formulir es itu meminta "Rute Aliran Es Primer", "Musim Longsoran Salju Pilihan", dan "Jumlah Segel yang Terlihat Minggu Ini".
+
+Barnaby tiba-tiba mendapat ide. Dia ingat memiliki plat nomor kesayangan di rumah: "LUV CATS". "Bagaimana kalau barter?" tawarnya pada Yeti, menunjuk plat RNT 123 lalu menirukan gerakan mengetik di keyboard imajiner. "Saya kirimkan plat nomor yang lebih... menarik. Sebagai 'biaya administrasi'?"
+
+Yeti itu tampak mempertimbangkan tawaran itu. Ia menggeram pelan – suara yang anehnya terdengar seperti mesin fotokopi tua – lalu mengangguk. Ia mengambil RNT 123 dan dengan hati-hati memasukkannya ke dalam slot berlabel "Terselesaikan – Menunggu Afirmasi Kucing". Kemudian, ia mengambil plat lain dari rak "Sementara/Tidak Diklasifikasikan" – sebuah plat tua bertuliskan "OLD B3N" – dan menyerahkannya kepada Barnaby.
+
+## Epilog Beku
+
+Barnaby meninggalkan Upper Piddlington keesokan harinya dengan mobil sewaan berplat OLD B3N dan sebuah cerita yang dijamin akan membuatnya dikira terlalu banyak menghirup udara tipis pegunungan. Agnes Periwinkle, setelah pulih dari keterkejutan administratifnya, segera memperbarui Formulir 734-B/Garis Miring/9 untuk menyertakan kotak centang baru: "Tindakan Administratif oleh Kriptid Lokal". Kehidupan di kota kecil itu kembali normal, kecuali sesekali ada mobil yang ditemukan terparkir dengan plat nomornya diganti plat baru yang terbuat dari salju padat bertuliskan "GRR 451" atau "FRZ 888". Rupanya, Reginald masih menjalankan departemen registrasi alternatifnya dengan efisiensi yang dingin.
+
+---
+**Illustration:** "A large, fluffy white Yeti wearing reading glasses and a green accountant's visor, meticulously filing license plates into shelves carved into an ice cave wall. A bewildered tourist (Barnaby) and a stern-looking woman in a parka (Agnes) holding a giant stack of official forms watch him. The Yeti is currently polishing a license plate that reads 'RNT 123' with a rag, looking dissatisfied. Scattered around are ice sculptures resembling bureaucratic rubber stamps."

@@ -1,0 +1,48 @@
+# Fenomena Dingin Ramalan Cuaca Jiwa
+
+## Sebuah Kota yang Basah dan Seorang Peramal yang... Yah, Begitulah
+
+Kota Gerimis Abadi adalah sebuah anomali geografis yang namanya lebih merupakan harapan pesimis daripada deskripsi akurat. Terletak nyaman di garis khatulistiwa, satu-satunya bentuk presipitasi yang dikenal warganya adalah hujan tropis yang turun dengan antusiasme salesman asuransi jiwa yang mengejar target akhir bulan. Salju? Itu adalah konsep sefantastis naga bernyanyi opera atau politisi yang menepati janji kampanye.
+
+Di tengah kelembaban abadi ini, hiduplah Barnaby Flutterwing, seorang pria yang mengklaim profesi sebagai Astrolog Terkemuka Kota Gerimis Abadi. Klaim ini didukung oleh fakta bahwa dia satu-satunya astrolog di kota itu, dan kolom ramalan bintangnya, "Bisikan Bintang Barnaby," dimuat setiap hari di halaman belakang koran lokal, "Suara Gerimis"—tepat di sebelah iklan obat pembasmi kecoa dan teka-teki silang yang jawabannya selalu "pisang". Ramalan Barnaby biasanya berkisar pada nasihat samar seperti "Taurus: Hari ini Anda mungkin akan makan sesuatu" atau "Gemini: Udara akan terlibat dalam proses pernapasan Anda." Tingkat akurasinya setara dengan melempar dadu untuk memprediksi hasil pemilu, tapi setidaknya konsisten dalam ketidakjelasan. Satu-satunya pelanggan setia Barnaby adalah Walikota Reginald Piffle, seorang pria yang percaya bahwa posisi planet Neptunus memiliki pengaruh langsung pada anggaran pemeliharaan selokan kota.
+
+Sementara itu, di sudut lain kota, Agnes Periwinkle, seorang ilmuwan-paruh-waktu-merangkap-kolektor-lumut-langka, sedang sibuk di atap Balai Kota. Dia tidak sedang mengagumi arsitektur kolonial yang mulai lapuk, melainkan memasang perangkat aneh yang tampak seperti saringan teh raksasa yang terhubung ke tabung reaksi dan sebuah alat perekam data bertenaga baterai hamster. "Untuk menangkap partikel atmosfer tak dikenal," gumamnya pada seekor cicak yang kebetulan lewat, yang hanya mengedipkan mata—respons standar makhluk hidup terhadap obsesi ilmiah Agnes. Tanpa disadarinya, koran "Suara Gerimis" hari itu, yang tergeletak di dekat kakinya karena tertiup angin, memuat ramalan Barnaby yang luar biasa spesifik: "Sagitarius: Peluang finansial tak terduga akan muncul jika Anda berhasil meyakinkan seekor mamalia pengerat lokal untuk menukar aset alaminya dengan surat berharga negara." Kebanyakan orang Sagitarius yang membacanya hanya mendengus geli sebelum kembali mengeluhkan harga cabai.
+
+## Ketika Langit Memutuskan untuk Melakukan Hal yang Sangat Tidak Tropis
+
+Lalu, terjadilah. Sesuatu yang seharusnya tidak mungkin, bahkan dalam standar absurditas Kota Gerimis Abadi. Langit yang biasanya hanya menurunkan air dalam bentuk cair, tiba-tiba memutuskan untuk berimprovisasi. Bukan hujan es, bukan embun beku, tapi salju. Salju sungguhan. Turun dengan lembut, menutupi atap-atap seng, pohon-pohon kelapa, dan patung Walikota Piffle yang sedang menunjuk entah ke mana.
+
+Tapi ini bukan salju biasa seperti yang digambarkan di kartu pos atau film Natal murahan. Kristal-kristalnya berbentuk geometris yang rumit, berkilauan dengan cahaya internal yang aneh, seperti disko mikro untuk para peri. Bentuknya bukan heksagonal standar, melainkan dodekahedron, oktahedron, bahkan beberapa yang tampak seperti miniatur Menara Eiffel yang terbuat dari es. Dan yang paling aneh, rasanya... hangat saat disentuh, sebelum menghilang tanpa meninggalkan bekas basah.
+
+Keanehan tidak berhenti di situ. Seiring salju mulai menumpuk—jika tumpukan debu berkilauan bisa disebut salju—ramalan Barnaby Flutterwing yang biasanya diabaikan mulai menjadi kenyataan. Tapi bukan dengan cara yang halus atau metaforis. Tidak. Ini terjadi secara brutal, kikuk, dan sangat harfiah.
+
+## Kekacauan Astrologis Literal
+
+Seorang akuntan Sagitarius bernama Pak Budi terlihat berlutut di taman kota, terlibat dalam negosiasi alot dengan seekor tupai yang jelas-jelas bingung. "Dengar, Tuan Tupai," kata Pak Budi, mengacungkan selembar obligasi pemerintah, "Ini investasi jangka panjang! Pikirkan masa depan! Kacangmu itu... inflasi bisa menggerogotinya!" Tupai itu hanya memiringkan kepala, mungkin mempertimbangkan apakah obligasi itu bisa dimakan.
+
+Di pasar, seorang ibu rumah tangga Pisces menjerit histeris dan berlari menjauh dari kios buah, menunjuk-nunjuk tumpukan jeruk sankis. "Benda oranye! Ramalannya bilang hindari percakapan mendalam dengan benda oranye!" teriaknya, membuat penjual jeruk menggaruk-garuk kepala.
+
+Walikota Piffle, seorang Leo yang taat pada ramalan ("Leo: Energi negatif dari konstelasi Andromeda dapat ditangkal dengan memakai hiasan kepala berbentuk buah tropis"), muncul di depan publik dengan nanas utuh bertengger canggung di kepalanya, memberikan pidato tentang pentingnya mengikuti petunjuk kosmik di masa krisis salju tropis ini.
+
+Kota Gerimis Abadi berubah menjadi panggung teater absurd. Orang-orang mulai bertingkah sesuai ramalan bintang mereka dengan kepatuhan membabi buta. Barnaby Flutterwing mendadak menjadi selebriti. Orang-orang mengelu-elukannya, meminta nasihat pribadi, bahkan menawarkan untuk menamai anak mereka "Barnaby" (sebuah tawaran yang ditolaknya dengan sopan, karena merasa nama itu sudah cukup menderita dengan dirinya sendiri). Barnaby, tentu saja, menikmati perhatian itu, meskipun jauh di lubuk hatinya dia sama bingungnya dengan orang lain. Dia hanya menulis omong kosong seperti biasa; bagaimana bisa tiba-tiba menjadi begitu akurat?
+
+## Penjelasan yang Lebih Aneh dari Masalahnya
+
+Di tengah hiruk-pikuk astrologis ini, Agnes Periwinkle hampir tidak menyadarinya. Dia terlalu terpesona oleh kristal-kristal salju aneh yang tertangkap di saringan teh raksasanya. Dia menelitinya di bawah mikroskop darurat (kaca pembesar yang dipinjam dari detektif mainan keponakannya). Pola-pola geometris itu... familiar. Dia mencocokkannya dengan coretan-coretan di buku catatannya—catatan tentang simbol-simbol kuno, pola fraktal, dan... tunggu sebentar... simbol-simbol astrologi?
+
+Sebuah ide gila, bahkan menurut standarnya, mulai terbentuk. Dia mengambil salah satu kristal berbentuk aneh, meletakkannya di dekat seekor kecoa yang sedang sial melintas di laboratorium daruratnya (sudut dapur yang jarang dipakai), lalu membacakan ramalan untuk Scorpio dari koran kemarin ("Scorpio: Dorongan untuk merapikan lingkungan sekitar akan sangat kuat"). Ajaibnya, kecoa itu berhenti, tampak berpikir sejenak (jika kecoa bisa berpikir), lalu mulai mendorong remah roti ke sudut dengan kaki-kaki kecilnya.
+
+Eureka! Atau mungkin lebih tepatnya, "Astaga!" Agnes menyadari kebenarannya. Kristal salju ini bukanlah pembawa pesan kosmik atau pengabul ramalan. Mereka adalah semacam *amplifier* psikis pasif. Mereka tidak menciptakan apa pun, hanya menguatkan apa yang sudah ada di pikiran kolektif. Dan apa yang ada di pikiran kolektif setiap pagi di Kota Gerimis Abadi? Omong kosong astrologi dari kolom Barnaby Flutterwing! Salju itu hanya mengambil sugesti bawah sadar yang paling umum—ramalan bintang harian—dan membuatnya *terwujud* dalam bentuk paling harfiah dan kacau. Bukan takdir yang bekerja, tapi histeria massa yang dipicu oleh partikel atmosfer aneh.
+
+## Mencairnya Kegilaan
+
+Agnes bergegas ke Balai Kota untuk menjelaskan temuannya. Dia mendapati Walikota Piffle sedang mencoba menandatangani dokumen penting sambil menjaga keseimbangan nanas di kepalanya. Penjelasan Agnes tentang resonansi psiko-kristalin hanya dibalas dengan tatapan kosong dan gumaman tentang apakah nanas ini cocok dengan dasinya.
+
+Sementara itu, Barnaby Flutterwing duduk di kantornya yang baru mewah (sumbangan dari warga yang berterima kasih), menatap bola kristal (yang sebenarnya hanya pemberat kertas berbentuk bola salju). Dia merasa hampa. Kejeniusannya ternyata hanya kebetulan kosmik yang dipicu oleh cuaca aneh. Rasanya seperti mengetahui bahwa mahakaryamu sebenarnya dilukis oleh seekor monyet yang tidak sengaja menumpahkan cat.
+
+Untungnya, seperti semua hal baik (atau aneh) di dunia, badai salju itu tidak berlangsung lama. Iklim tropis Kota Gerimis Abadi akhirnya menang. Kristal-kristal aneh itu mulai mencair, menguap menjadi udara lembab tanpa meninggalkan jejak, kecuali genangan kebingungan dan rasa malu kolektif. Pak Budi menatap obligasi pemerintah di tangannya dan tupai yang sudah lama kabur, bertanya-tanya apa yang baru saja terjadi. Ibu rumah tangga Pisces menatap jeruk di keranjang belanjanya dengan penuh curiga.
+
+Kota kembali normal, atau senormal Kota Gerimis Abadi biasanya. Walikota Piffle mengembangkan fobia baru terhadap buah nanas dan mamalia pengerat. Agnes menulis makalah ilmiah yang brilian tentang temuannya, yang ditolak oleh setiap jurnal ilmiah dengan catatan sopan yang menyarankan agar dia "beristirahat dan mungkin mencoba hobi baru seperti merajut." Barnaby kembali menulis ramalan yang aman dan membosankan ("Virgo: Anda akan berkedip beberapa kali hari ini"). Kolomnya kembali menjadi pengisi halaman belakang yang sempurna, diabaikan oleh semua orang kecuali Walikota Piffle, yang sekarang membacanya bukan untuk panduan, tapi untuk mencari tanda-tanda potensi kekacauan buah-buahan tropis berikutnya. Dan di suatu tempat di taman kota, seekor tupai menatap selembar kertas berharga dengan bingung, bertanya-tanya apakah benda ini bisa ditukar dengan kacang yang lebih enak.
+
+---
+**Illustration:** "An utterly confused squirrel sitting on a park bench, holding a rolled-up government bond certificate in its tiny paws, looking back and forth between the bond and a half-eaten acorn on the ground. In the background, a man in a business suit (Pak Budi) is facepalming dramatically. The setting is a tropical park with palm trees inexplicably dusted with sparkling, geometrically complex snowflakes."

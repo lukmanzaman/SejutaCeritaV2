@@ -1,0 +1,48 @@
+# Delapan Lengan Mengaduk Semesta
+
+## Tentang Debu dan Mimpi yang Terlupakan
+
+Di sudut paling terlupakan dari gedung stasiun televisi nasional yang dulunya megah—sekarang lebih mirip monumen kebosanan birokratis—terdapat sebuah ruangan bernama "Arsip Audio Visual Divisi Hiburan Masa Lalu Sekali". Nama yang panjang dan membosankan itu, tentu saja, adalah hasil rapat komite selama enam bulan yang bertujuan mencari nama yang paling tidak menarik agar tidak ada yang mau repot-repot masuk. Ruangan itu sendiri adalah perwujudan fisik dari kata 'terlupakan'. Udara di dalamnya beraroma debu kuno, keputusasaan ringan, dan kemungkinan spora jamur tak dikenal yang mungkin suatu hari nanti akan mengembangkan kesadaran dan menuntut hak pilih.
+
+Penjaga tunggal kerajaan debu ini adalah Pak Barnabas, seorang pria yang antusiasmenya terhadap pekerjaan berbanding terbalik dengan laju pertumbuhan koleksi jamur di langit-langit kantornya. Tugas utamanya adalah memastikan rak-rak berisi kaset video format usang tidak runtuh menimpa dirinya sendiri, sebuah tugas yang ia jalankan dengan dedikasi minimal. Suatu Selasa pagi yang luar biasa membosankan, ketika satu-satunya suara adalah dengungan samar lampu neon dan tikus yang sedang bernegosiasi sewa di balik dinding, Pak Barnabas, dalam upaya epik melawan kantuk, memutuskan untuk melakukan sesuatu yang radikal: melihat isi salah satu kaset secara acak. Pilihannya jatuh pada sebuah kaset Betamax berlabel tulisan tangan yang nyaris tak terbaca: "Dapur 8 Lgn - Eps 3 - JANGAN TAYANGKAN!!!". Tiga tanda seru itu cukup menggelitik rasa ingin tahunya yang biasanya tertidur.
+
+## Pertunjukan yang Seharusnya Tetap Terkubur
+
+Dengan perjuangan heroik melawan mesin pemutar Betamax yang rewel—mesin itu mengeluarkan suara seperti kucing tersedak bola wol—Pak Barnabas akhirnya berhasil memutar kaset itu. Layar televisi tabung tua berkedip-kedip, menampilkan logo stasiun versi purba yang tampak seperti digambar oleh anak TK dengan krayon patah, diikuti oleh jingle pembuka yang nadanya sumbang dan liriknya tidak jelas, mungkin tentang manfaat margarin atau bahaya komunisme, sulit dibedakan.
+
+Lalu muncullah dia: Bintang acara, seorang pria bernama Renggo "Cetar" Pamungkas, dengan rambut mengembang yang menentang gravitasi dan kemeja polyester berwarna oranye menyala yang bisa menyebabkan kebutaan sementara. "Selamat datang kembali di Dapur Delapan Lengan!" seru Renggo dengan antusiasme yang terasa dipaksakan, senyumnya begitu lebar hingga tampak menyakitkan. "Program masak satu-satunya yang akan membuat Anda bertanya-tanya... kenapa?"
+
+Dan kemudian, kamera bergeser ke samping, fokus pada bintang tamu utama, sang koki maestro. Bukan manusia. Bukan primata terlatih. Bukan robot dapur futuristik (teknologi saat itu belum secanggih itu, paling banter hanya bisa membuat roti panggang gosong). Bintang tamu itu adalah seekor gurita. Ya, gurita Pasifik biasa, berukuran cukup besar, duduk dengan canggung di atas bangku tinggi yang dimodifikasi, mengenakan celemek koki mini dan topi koki putih yang terus melorot menutupi salah satu matanya yang besar dan tampak bosan. Di depannya, tertata rapi (atau sekacau mungkin) berbagai bahan masakan: tepung terigu, telur, beberapa ikan mati yang tampak curiga, dan sebotol saus tiram.
+
+"Dan inilah dia, maestro kita, Chef Oktopus!" pekik Renggo. Gurita itu, yang tampaknya tidak diberi nama panggung yang lebih menarik, hanya menggeliat sedikit, mungkin mencoba menyesuaikan posisi celemeknya atau sekadar mengungkapkan ketidakpuasan eksistensialnya berada di bawah sorotan lampu studio yang panas.
+
+Episode itu seharusnya menampilkan pembuatan "Sup Ikan Revolusioner ala Chef Oktopus". Apa yang terjadi selanjutnya adalah kekacauan murni yang difilmkan dengan buruk. Chef Oktopus, dengan delapan lengannya yang jelas lebih cocok untuk membuka kerang atau memeluk karang daripada mengocok telur, berusaha mengikuti instruksi Renggo. Satu lengan menjatuhkan sekantong tepung, menciptakan awan putih pekat. Lengan lain secara tidak sengaja menampar ikan mati hingga terbang mengenai lensa kamera. Dua lengan lain tampak sibuk berkelahi satu sama lain memperebutkan pengocok telur. Satu lengan lagi mencoba membuka botol saus tiram dengan cara memelintirnya ke arah yang salah. Sisanya tampak pasrah, hanya melambai-lambai tak tentu arah.
+
+Renggo, sang pembawa acara, berusaha keras mempertahankan profesionalisme. "Ah, lihat teknik unik Chef Oktopus dalam mengaerasi tepung!" katanya ketika awan tepung menyelimuti studio. "Dan perhatikan presisi lemparan ikannya, sungguh sebuah metafora tentang kesia-siaan eksist... eh, maksud saya, kesegaran bahan!" komentarnya ketika ikan menempel di kamera. Sepanjang acara, Chef Oktopus tidak mengeluarkan suara apa pun, hanya tatapan datar dan sesekali semburan tinta kecil karena stres (yang oleh Renggo disebut sebagai "saus rahasia khas Chef").
+
+Pak Barnabas terpaku. Ini bukan sekadar acara TV buruk. Ini adalah mahakarya absurditas, sebuah monumen kegagalan kreatif yang begitu spektakuler hingga nyaris puitis. Kenapa ada gurita memasak di televisi nasional? Siapa yang menyetujui ide ini? Dan yang terpenting, bagaimana nasib Chef Oktopus setelah ini?
+
+## Birokrasi vs Tentakel
+
+Kegembiraan Pak Barnabas atas penemuan absurd ini tidak berlangsung lama. Keesokan harinya, datanglah Pak Hardiman, kepala bagian "Optimalisasi Aset Non-Produktif" (nama lain untuk tukang buang barang). Pak Hardiman adalah tipe orang yang menganggap imajinasi sebagai penyakit menular dan efisiensi adalah satu-satunya dewa yang layak disembah.
+
+"Barnabas," kata Pak Hardiman tanpa basa-basi, menunjuk rak-rak kaset dengan dagunya yang berlipat tiga. "Ruangan ini terlalu penuh. Tidak efisien. Saya sudah dapat memo dari atas. Semua format Betamax dan U-matic harus dimusnahkan minggu depan. Buat ruang untuk koleksi DVD seminar motivasi terbaru."
+
+"Tapi, Pak!" protes Pak Barnabas, memeluk kaset "Dapur 8 Lgn" seolah itu adalah bayi panda langka. "Ada harta karun di sini! Saya menemukan acara masak yang dibintangi gurita!"
+
+Pak Hardiman menatapnya seolah Pak Barnabas baru saja mengusulkan agar rapat anggaran berikutnya diadakan dalam bahasa lumba-lumba. "Gurita? Memasak? Barnabas, kau kurang tidur atau terlalu banyak menghirup debu arsip? Itu tidak sesuai dengan SOP nomor 34B ayat 7 tentang Konten Layak Siar Era Orde Lama. Tidak relevan. Tidak efisien. Bakar saja semua."
+
+Pak Barnabas mencoba berargumen tentang nilai sejarah, tentang keunikan, tentang potensi menjadi viral di era internet jika saja ada yang mau mendigitalkannya. Tapi Pak Hardiman hanya mengibaskan tangannya. "Viral? Yang viral itu seminar motivasi saya tentang 'Meningkatkan Sinergi Melalui Optimalisasi Diagram Alir'. Gurita masak? Itu hanya akan jadi bahan tertawaan. Musnahkan!"
+
+Putus asa, Pak Barnabas melakukan satu-satunya hal yang bisa dilakukan oleh seorang arsiparis rendahan yang cintanya pada absurditas baru saja terancam: dia melakukan riset. Menggali tumpukan dokumen tua yang berbau lebih parah dari kasetnya, dia menemukan memo internal dari tahun produksi acara itu. Ternyata, "Dapur Delapan Lengan" adalah ide brilian (atau gila) dari seorang produser muda yang dipecat seminggu setelah episode ketiga direkam. Gurita itu sendiri, menurut catatan samar, adalah "pinjaman" dari departemen biologi kelautan universitas terdekat, dengan catatan tambahan "Cenderung melankolis dan mudah stres oleh lampu terang. Kembalikan dalam kondisi utuh, atau ganti rugi dengan tiga ekor cumi-cumi segar." Tidak ada catatan lebih lanjut tentang nasib Chef Oktopus setelah acara dibatalkan secara mendadak. Mungkin dia kembali ke universitas, mungkin berakhir di restoran seafood, mungkin dia berhasil kabur dan memulai hidup baru sebagai penasehat investasi bawah laut. Siapa tahu?
+
+## Epilog di Lorong Berdebu
+
+Hari pemusnahan tiba. Truk pengangkut barang rongsokan sudah menunggu di luar. Pak Hardiman mengawasi dengan senyum puas. Pak Barnabas berdiri di sudut, tampak kalah. Kaset-kaset Betamax, termasuk "Dapur 8 Lgn", ditumpuk di troli menuju kehancurannya.
+
+Namun, saat troli itu didorong melewati pintu, salah satu rodanya tersangkut kabel longgar yang menjuntai dari langit-langit (kabel yang sama yang mungkin memberi daya pada jamur berpikiran tadi). Troli itu terguncang hebat. Beberapa kaset jatuh. Para petugas kebersihan, yang dibayar per jam dan tidak peduli pada sejarah pertelevisian maupun gurita, hanya mengangkat bahu, mengambil kaset-kaset yang mudah dijangkau, dan meninggalkan beberapa yang terlempar ke sudut gelap di bawah rak paling bawah.
+
+Di antara kaset yang selamat, tersembunyi di balik tumpukan katalog suku cadang AC tahun 1978, adalah kaset "Dapur 8 Lgn - Eps 3 - JANGAN TAYANGKAN!!!". Pak Barnabas, melihat kesempatan dalam kekacauan birokratis itu, tidak berkata apa-apa. Dia hanya tersenyum tipis. Mungkin suatu hari nanti, ketika Pak Hardiman sudah pensiun dan digantikan oleh seseorang yang setidaknya bisa menghargai seekor gurita yang mencoba membuat sup ikan di televisi, dia akan menunjukkan harta karun itu. Atau mungkin dia akan menyimpannya untuk dirinya sendiri, sebuah rahasia kecil yang absurd di tengah lautan kebosanan. Chef Oktopus, di mana pun kau berada sekarang, legasimu (yang sangat aneh) aman. Untuk saat ini.
+
+---
+**Illustration:** "A large, slightly panicked-looking octopus wearing a tiny, askew chef's hat and a small apron, standing awkwardly on a stool in a brightly lit, chaotic 1970s TV kitchen set. Flour dust hangs in the air, a dead fish is stuck to the camera lens in the foreground, and a human host with overly enthusiastic hair and a garish orange shirt gestures wildly beside the octopus. The overall mood is hilariously disastrous and vintage."

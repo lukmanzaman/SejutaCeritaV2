@@ -1,0 +1,88 @@
+# Misteri Pecahan Gelas Teh di Tengah Hiruk Pikuk Fauna Urban
+
+Profesor Agastya Purnomo, seorang pria yang dedikasinya pada sejarah lokal hanya dilampaui oleh koleksi dasi kupu-kupunya yang meragukan, tengah berlutut di Taman Kembang Sepatu Abadi. Bukan untuk berdoa atau mencari lensa kontaknya yang sering hilang, melainkan untuk mengamati sepetak tanah lembap di dekat bangku taman paling tidak populer. Di tangannya tergenggam sebuah artefak yang akan merevolusi pemahaman kita tentang… yah, sesuatu. Setidaknya, itulah yang Profesor Agastya yakini, sambil membersihkan tanah dari pecahan keramik kusam berwarna biru kehijauan yang aneh.
+
+## Penemuan yang (Mungkin) Mengubah Segalanya
+
+Taman Kembang Sepatu Abadi, jantung hijau Kotaraya Megapolitan Sentosa, adalah tempat percampuran aroma bunga sepatu yang terlalu antusias dan knalpot angkutan kota yang pasrah. Di sinilah Profesor Agastya, di sela-sela upayanya menghindari lemparan frisbee liar dan tatapan kasihan dari para *jogger*, menemukan pecahan itu. "Luar biasa," gumamnya, matanya berkilat di balik kacamata tebalnya. "Gaya glasirnya, tekstur tanah liatnya... ini jelas bukan produk massal abad ke-21. Ini... ini pasti peninggalan Dinasti Sungkono!"
+
+Dinasti Sungkono, bagi yang belum tahu (dan itu berarti hampir semua orang, termasuk sebagian besar sejarawan), adalah sebuah dinasti mikro yang eksis selama kurang lebih tiga minggu pada abad ke-14 di wilayah yang sekarang menjadi tempat parkir sebuah pusat perbelanjaan modern. Mereka terkenal karena dua hal: obsesi membuat peralatan minum teh yang sengaja dibuat tidak simetris dan kejatuhan mereka yang spektakuler akibat perselisihan internal mengenai resep sambal terasi yang paling otentik. Menemukan artefak mereka di taman kota, ratusan kilometer dari pusat perbelanjaan tersebut, adalah sebuah anomali yang membuat hati Profesor Agastya berdebar kencang seperti genderang mau perang (versi mini, tentu saja).
+
+Pecahan keramik itu sendiri tidak terlalu mengesankan bagi mata awam. Ukurannya tak lebih besar dari tutup botol limun, dengan lengkungan ganjil yang menyiratkan bahwa cangkir aslinya mungkin lebih cocok digunakan sebagai alat penyiksa ketimbang wadah minuman. Namun, Profesor Agastya melihat lebih dari itu. Ia melihat sejarah, ia melihat intrik, ia melihat alasan untuk menulis makalah akademis yang panjang dan kemungkinan besar hanya akan dibaca oleh editor jurnal dan ibunya sendiri.
+
+"Ini akan menggemparkan!" serunya pada seekor tupai yang kebetulan lewat, sibuk dengan urusan kacangnya. Tupai itu berhenti sejenak, menatap Profesor dengan tatapan yang anehnya terasa menilai, lalu kembali mengurus kacangnya seolah baru saja menyaksikan kegilaan manusia yang paling banal. Profesor Agastya, terlalu tenggelam dalam euforianya, tidak menyadari bahwa tatapan tupai itu adalah awal dari sesuatu yang jauh lebih aneh daripada sekadar pecahan keramik kuno.
+
+## Fauna Taman Mulai Berperilaku Ganjil
+
+Beberapa hari setelah penemuan monumental (menurut Profesor Agastya) itu, keanehan mulai merayap di sudut-sudut Taman Kembang Sepatu Abadi. Bukan keanehan biasa seperti pedagang balon yang bisa menirukan suara tujuh jenis burung eksotis atau badut yang diam-diam menangis di balik pohon beringin. Ini adalah keanehan yang lebih… terstruktur.
+
+Semuanya dimulai dengan tupai. Tupai-tupai yang biasanya sibuk berebut remah roti atau berlomba memanjat pohon palem kini tampak sering berkumpul dalam kelompok-kelompok kecil. Mereka tidak lagi bercicit riang, melainkan terlibat dalam semacam debat sengit yang melibatkan gestur ekor yang kompleks dan decitan yang terdengar mencurigakan seperti argumen filosofis. Profesor Agastya, yang kini menjadikan bangku dekat lokasi penemuan sebagai pos observasi tetapnya, mencatat dengan saksama.
+
+"Observasi hari ke-3," tulisnya di buku catatannya yang sudah lecek. "Subjek T (Tupai) menunjukkan perilaku teritorial yang tidak biasa. Kelompok A (berkumpul di bawah pohon mangga) tampak memperdebatkan superioritas ontologis biji kenari dibandingkan kacang tanah. Kelompok B (di dekat tempat sampah daur ulang) tampaknya sedang menyusun manifesto tentang hak-hak arboreal. Korelasi dengan artefak Sungkono semakin kuat."
+
+Tentu saja, hipotesis Profesor Agastya disambut dengan skeptisisme dingin dari kolega akademisnya, terutama Dr. Rukmini Serundeng. Dr. Rukmini, seorang sejarawan pragmatis yang percaya bahwa misteri terbesar dalam sejarah lokal adalah bagaimana resep soto di kantin universitas tidak pernah berubah selama 30 tahun, menganggap teori Profesor Agastya sebagai "fantasi yang dipicu oleh terlalu banyak minum kopi dan kurangnya dana penelitian."
+
+"Agastya, yang benar saja," kata Dr. Rukmini melalui telepon, suaranya terdengar datar seperti jalan tol yang baru diaspal. "Itu mungkin pecahan asbak dari tahun 80-an. Atau mainan anak-anak. Dinasti Sungkono? Mereka bahkan tidak tercatat di buku pelajaran SD. Dan tupai berfilsafat? Mungkin mereka hanya keracunan pestisida, atau lebih mungkin lagi, Anda yang keracunan harapan palsu."
+
+Profesor Agastya menutup telepon dengan gusar. "Mereka tidak mengerti," gumamnya pada pecahan keramik yang kini disimpannya dalam kotak beludru kecil. "Mereka tidak melihat potensi historis yang terpancar darimu, wahai saksi bisu Dinasti Sungkono." Pecahan keramik itu tidak menjawab, hanya memantulkan cahaya lampu taman dengan cara yang agak muram.
+
+## Bu Susi dan Merpati Sinkronisasi
+
+Di tengah meningkatnya ketegangan tupai dan skeptisisme akademis, ada satu konstanta di Taman Kembang Sepatu Abadi: Bu Susi dan merpati-merpatinya. Bu Susi adalah seorang wanita paruh baya dengan senyum sehangat selimut di musim hujan dan tas jinjing yang tampaknya tak berdasar, selalu penuh dengan remah roti dan biji-bijian spesial. Setiap sore, tepat pukul empat, ia akan duduk di bangku favoritnya (yang secara kebetulan tidak terlalu jauh dari lokasi penemuan Profesor Agastya) dan memulai ritual memberi makan merpati.
+
+Namun, ini bukan sekadar memberi makan biasa. Bu Susi tampaknya melatih merpati-merpatinya dalam seni yang menyerupai renang indah, tetapi versi udara. Dengan lambaian tangan yang anggun dan siulan dengan nada-nada spesifik, ia bisa membuat kawanannya membentuk formasi spiral, menukik serempak, atau bahkan melakukan gerakan yang mirip *pirouette* di udara sebelum mendarat dengan presisi luar biasa untuk mematuk biji-bijian. Para pengunjung taman biasa menganggapnya sebagai atraksi lokal yang eksentrik, seperti air mancur yang kadang menyala kadang tidak.
+
+Profesor Agastya awalnya mengabaikan Bu Susi, menganggapnya sebagai bagian dari lanskap taman yang tidak relevan dengan penelitiannya. Namun, seiring perilaku tupai yang semakin aneh, ia mulai memperhatikan hal-hal kecil. Misalnya, bagaimana tupai-tupai dari faksi yang berbeda tampak berhenti berdebat sejenak ketika Bu Susi memulai "pertunjukan" merpatinya. Atau bagaimana beberapa merpati, setelah mematuk biji-bijian spesial Bu Susi, tampak mengangguk-angguk dengan gaya yang mengingatkan Profesor pada potret (yang dibayangkannya sendiri) bangsawan Dinasti Sungkono.
+
+"Mungkinkah ada hubungannya?" Profesor Agastya mencoret-coret di buku catatannya. "Apakah remah roti Bu Susi mengandung semacam katalisator temporal? Atau apakah ini hanya efek plasebo kolektif yang dipicu oleh kehadiran artefak? Perlu investigasi lebih lanjut." Ia kemudian menghabiskan dua jam berikutnya mencoba menganalisis komposisi remah roti yang tercecer di dekat bangku Bu Susi, sebuah tugas yang terbukti sulit karena terus-menerus diganggu oleh semut yang tampaknya juga mulai membentuk serikat pekerja.
+
+Sementara itu, tupai-tupai telah memformalkan perpecahan mereka. Kelompok Pohon Mangga menamakan diri mereka "Hegemoni Biji Keras," mengadvokasi kembali ke tradisi pengumpulan makanan murni tanpa kontaminasi modern. Kelompok Tempat Sampah menamakan diri "Konfederasi Sumber Daya Alternatif," berpendapat bahwa adaptasi dan pemanfaatan sumber daya manusia (seperti sisa bungkus keripik) adalah kunci evolusi tupai modern. Pemimpin mereka, seekor tupai jantan gempal dengan bekas luka di hidungnya yang dijuluki "Jenderal Kacang Polong" oleh Profesor Agastya (karena obsesinya pada kacang polong yang sering dibawa pengunjung piknik), mulai mengeluarkan dekrit-dekrit yang ditempelkan (menggunakan getah pohon) di batang pohon tertentu. Dekrit tersebut, sejauh yang bisa diterjemahkan Profesor Agastya dari kombinasi decitan dan jejak cakaran, berbicara tentang "reklamasi teritori leluhur" dan "pajak ranting."
+
+## Bangku yang Terlupakan dan Eskalasi Konflik
+
+Di tengah taman, agak tersembunyi di balik rumpun bunga kertas yang meriah, berdiri sebuah bangku taman yang aneh. Tidak seperti bangku-bangku lain yang terbuat dari besi cor standar atau kayu jati imitasi, bangku ini sebagian terbuat dari semen kasar yang dicat hijau lumut, dengan satu bagian dudukannya diganti oleh lempengan batu pipih yang bentuknya tidak beraturan. Kebanyakan orang menghindarinya karena tidak nyaman dan agak menyeramkan di malam hari. Profesor Agastya sendiri hanya pernah meliriknya sekilas, menganggapnya sebagai hasil proyek perbaikan taman yang gagal.
+
+Namun, seiring penelitiannya yang mandek dan perilaku fauna taman yang semakin membingungkan, Profesor Agastya mulai memperhatikan detail-detail kecil yang sebelumnya ia abaikan. Salah satunya adalah bagaimana Jenderal Kacang Polong sering terlihat mengadakan rapat strategis di dekat bangku aneh tersebut. Awalnya ia mengira itu hanya kebetulan, mungkin karena lokasinya yang terpencil.
+
+Sementara itu, Dr. Rukmini Serundeng, yang semakin jengkel dengan liputan media lokal kecil-kecilan tentang "tupai filsuf" (berkat bocoran anonim yang mungkin berasal dari Profesor Agastya sendiri), memutuskan untuk mengambil tindakan. Ia mengumumkan akan mengadakan demonstrasi ilmiah di taman untuk membuktikan sekali dan untuk selamanya bahwa pecahan keramik Profesor Agastya adalah sampah modern dan perilaku tupai disebabkan oleh jamur halusinogenik pada kacang yang difermentasi secara tidak sengaja.
+
+Hari demonstrasi tiba. Dr. Rukmini datang dengan peralatan canggih (sebuah kaca pembesar besar dan alat tes pH tanah yang dibelinya dari toko perkebunan), diikuti oleh beberapa mahasiswa magang yang tampak lebih tertarik pada potensi konten media sosial daripada sains. Ia memilih lokasi demonstrasi tepat di dekat bangku aneh itu, dengan alasan ingin "menetralisir medan energi pseudohistoris" yang mungkin dipancarkan oleh imajinasi Profesor Agastya.
+
+Secara kebetulan (atau mungkin tidak), hari itu juga merupakan hari di mana Jenderal Kacang Polong dan Konfederasi Sumber Daya Alternatif merencanakan "Operasi Apel Emas," sebuah upaya besar-besaran untuk menguasai pohon apel langka di sudut taman yang selama ini dikuasai oleh Hegemoni Biji Keras. Operasi ini, menurut catatan Profesor Agastya yang didasarkan pada interpretasi decitan dan pola lari tupai, merupakan cerminan modern dari "Perang Suksesi Apel Manalagi" yang legendaris dalam sejarah (yang sangat singkat) Dinasti Sungkono.
+
+Taman menjadi panggung bagi tiga pertunjukan absurd yang berlangsung serempak: Dr. Rukmini mencoba mengukur pH tanah di sekitar bangku sambil mengomel tentang standar akademis yang menurun; Profesor Agastya bersembunyi di balik semak-semak, mencatat "pertempuran" tupai dengan antusiasme seorang komentator perang; dan Bu Susi, tepat pukul empat sore, memulai ritual merpatinya, kali ini dengan variasi baru yang melibatkan formasi menukik tajam ke arah pohon apel.
+
+## Klimaks Kacang, Keramik, dan Kebingungan
+
+Situasi memuncak ketika salah satu mahasiswa magang Dr. Rukmini, dalam upayanya mendapatkan sudut foto yang dramatis, tidak sengaja menyenggol bagian batu pipih di bangku aneh itu. Batu itu bergeser sedikit, memperlihatkan lapisan di bawahnya. Profesor Agastya, yang kebetulan mengalihkan pandangannya dari pertempuran tupai sejenak, terkesiap.
+
+Di bawah lapisan lumut dan semen kasar pada batu pipih itu, terlihat pola glasir biru kehijauan yang familier. Lengkungannya… lengkungannya tampak melengkapi pecahan keramik yang disimpannya! Bangku aneh itu bukanlah hasil perbaikan gagal; bagian dudukannya adalah fragmen keramik Sungkono yang jauh lebih besar!
+
+Pada saat yang hampir bersamaan, Bu Susi melemparkan segenggam biji-bijian spesialnya ke udara dengan siulan melengking. Merpati-merpatinya menukik, tetapi kali ini tidak hanya ke arah pohon apel. Sebagian besar biji-bijian itu, entah karena angin atau takdir absurdis, mendarat tepat di tengah-tengah medan "pertempuran" tupai dan di sekitar Dr. Rukmini yang sedang berlutut.
+
+Efeknya seketika dan membingungkan. Tupai-tupai dari kedua faksi mendadak berhenti berkelahi. Mereka mulai memunguti biji-bijian Bu Susi dengan khidmat, lalu secara serempak melakukan gerakan membungkuk aneh ke arah bangku taman. Jenderal Kacang Polong bahkan terlihat mencoba menata beberapa biji menjadi pola yang samar-samar menyerupai lambang kerajaan (versi tupai).
+
+Dr. Rukmini, yang ikut terkena hujan biji-bijian, mendongak dengan bingung. "Apa-apaan ini? Apakah ini bagian dari trikmu, Agastya?" teriaknya. Tapi Profesor Agastya tidak mendengarkan. Ia berlari ke arah bangku, mengeluarkan pecahan keramik kecilnya dari kotak beludru.
+
+"Ini dia! Jawabannya!" serunya, mencoba mencocokkan pecahan kecilnya dengan fragmen besar di bangku. Saat kedua bagian itu bersentuhan, sebuah getaran halus terasa di udara, disertai aroma samar teh melati dan sambal terasi. Selama beberapa detik, terjadi fenomena yang lebih aneh lagi: merpati-merpati Bu Susi mulai mencoba mengubur biji-bijian seperti tupai, sementara tupai-tupai mencoba berjalan dengan gaya mengangguk-angguk seperti merpati. Bu Susi hanya tersenyum simpul, seolah ini adalah bagian dari rutinitas sorenya.
+
+Dr. Rukmini ternganga, alat tes pH tanahnya jatuh dari genggaman. Mahasiswa magangnya sibuk merekam dengan ponsel mereka, lupa pada tujuan awal demonstrasi.
+
+## Keseimbangan Aneh Kembali Pulih
+
+Fenomena pertukaran perilaku fauna itu hanya berlangsung sesaat. Begitu Profesor Agastya, sedikit panik melihat kekacauan mini yang ditimbulkannya, menarik kembali pecahan kecilnya, semuanya kembali normal. Atau setidaknya, kembali ke tingkat keanehan *sebelumnya*. Merpati kembali terbang, tupai kembali bercicit (meskipun sekarang dengan nada yang sedikit lebih berwibawa).
+
+Profesor Agastya menatap kedua pecahan keramik itu – yang satu kecil di tangannya, yang satu besar tertanam di bangku. Ia menyadari sesuatu. Mungkin, hanya mungkin, kedua bagian ini memang seharusnya tidak disatukan. Mungkin Dinasti Sungkono runtuh bukan hanya karena resep sambal, tapi juga karena ketidakstabilan inheren dari keramik mereka yang terlalu kuat (atau terlalu aneh).
+
+"Mungkin beberapa misteri lebih baik dibiarkan terpisah," gumamnya, lebih pada dirinya sendiri daripada pada Dr. Rukmini yang masih tampak syok. Ia dengan hati-hati menyimpan kembali pecahan kecilnya.
+
+Dr. Rukmini akhirnya berhasil menguasai diri. "Ini… ini pasti halusinasi massal," katanya, mencoba terdengar ilmiah meskipun suaranya bergetar. "Jamur. Ya, pasti jamur di biji-bijian itu. Atau gas rawa dari selokan." Ia buru-buru mengumpulkan peralatannya dan menggiring mahasiswa magangnya pergi, berjanji akan menulis artikel blog yang mengungkap "histeria kolektif di taman kota."
+
+Pertempuran tupai berakhir dengan gencatan senjata yang dimediasi oleh aroma biji-bijian Bu Susi. Hegemoni Biji Keras dan Konfederasi Sumber Daya Alternatif setuju untuk berbagi pohon apel, dengan jadwal akses yang diatur berdasarkan fase bulan (sebuah sistem yang anehnya mirip dengan kalender pertanian Dinasti Sungkono). Jenderal Kacang Polong kini sering terlihat duduk termenung di atas bangku keramik, seolah merenungkan beban kekuasaan dan pasokan kacang musim dingin.
+
+Profesor Agastya Purnomo akhirnya menulis makalahnya, "Pengaruh Fragmen Keramik Dinasti Sungkono Terhadap Struktur Sosio-Politik Tupai Urban: Studi Kasus di Taman Kembang Sepatu Abadi." Makalah itu ditolak oleh tujuh jurnal akademis sebelum akhirnya diterbitkan di buletin komunitas pecinta bonsai lokal (yang editornya adalah keponakan Profesor Agastya).
+
+Taman Kembang Sepatu Abadi kembali ke rutinitasnya yang ganjil. Pengunjung datang dan pergi, frisbee tetap terbang liar, dan badut masih sesekali menangis di balik pohon beringin. Namun, bagi mereka yang memperhatikan, ada sesuatu yang berbeda. Tupai-tupai tampak sedikit lebih bijaksana, merpati-merpati Bu Susi kini kadang menyertakan gerakan 'mengubur kacang' dalam koreografi udaranya, dan bangku aneh di sudut taman memancarkan aura sejarah yang absurd dan tak terucapkan. Profesor Agastya sering kembali ke sana, bukan untuk meneliti, tapi hanya untuk duduk dan mengamati, sesekali tersenyum pada tupai yang lewat, seolah berbagi rahasia kecil tentang dinasti yang terlupakan dan keajaiban aneh yang bisa ditemukan di tempat paling biasa sekalipun. Bu Susi, seperti biasa, hanya tersenyum misterius sambil menebar remah rotinya, penjaga harmoni absurd di jantung Kotaraya Megapolitan Sentosa.
+
+---
+**Illustration:** "An Indonesian city park scene: an elderly professor (Profesor Agastya) wearing a questionable bow tie kneels excitedly beside an odd park bench made partially of a large, greenish-blue ceramic fragment. Nearby, squirrels wearing tiny, makeshift leaf crowns (like Jenderal Kacang Polong) are holding a serious debate, using acorns as pointing sticks. In the background, an old lady (Bu Susi) smiles knowingly as her pigeons perform synchronized aerial loops around a startled, official-looking woman (Dr. Rukmini) holding a giant magnifying glass."
