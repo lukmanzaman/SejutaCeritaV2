@@ -1,0 +1,50 @@
+# Ode untuk Sebatang Pring dan Seekor Binatang Pengerat Berbulu
+
+## Prolog: Di Mana Rumput Lebih Hijau dan Bambu Lebih Ambigu
+
+Taman Kota Harapan Jaya bukanlah tempat yang terkenal karena kejadian luar biasa. Sejujurnya, ia lebih terkenal karena bangku-bangkunya yang dicat dengan warna hijau yang secara agresif optimis dan peraturan ketat mengenai tingkat kekerasan suara tawa anak-anak (maksimal 45 desibel, diukur dari jarak tiga meter). Namun, di sudut terpencil dekat rumpun bambu hias yang perawatannya sering terlupakan, sebuah drama kosmik skala kecil sedang berlangsung, meskipun para partisipannya mungkin tidak akan menggambarkannya demikian. Satu partisipan, karena keterbatasan kosakata, mungkin hanya akan menggambarkannya dengan serangkaian kedutan hidung yang rumit. Partisipan lainnya kemungkinan besar akan menggambarkannya dengan gerutuan dan keinginan kuat untuk segera pensiun.
+
+Partisipan pertama adalah seekor kelinci jenis Dutch Lop bernama Klevin. Klevin bukanlah kelinci biasa. Tentu, dia melakukan hal-hal kelinci seperti mengunyah semanggi dan meninggalkan pelet kecil di tempat-tempat yang paling tidak nyaman bagi petugas kebersihan taman. Tapi Klevin juga memiliki Tatapan. Tatapan tajam yang seolah menembus realitas permukaan taman dan merenungkan misteri yang lebih dalam – atau mungkin dia hanya mencoba mengingat di mana dia mengubur wortel setengah pakai dari kemarin sore. Sulit untuk memastikannya.
+
+Fokus Tatapan Klevin saat ini, dan selama tiga minggu tujuh jam empat puluh dua menit terakhir (menurut jam tangan internal Klevin yang akurasinya sangat dipertanyakan), adalah sebatang bambu tunggal. Bukan sembarang bambu dari rumpun yang luas itu, oh tidak. Spesimen khusus ini, yang oleh Pak Bejo sang petugas kebersihan disebut sebagai "Pring Sialan Itu", berdiri sedikit terpisah, seolah-olah sedang merajuk atau mempertimbangkan karier solo. Bagi Klevin, batang bambu ini – mari kita sebut saja Bambudi, demi kemudahan naratif – bukanlah sekadar tanaman. Itu adalah Kunci. Kunci menuju apa, Klevin sendiri tidak sepenuhnya yakin, tetapi dia memiliki keyakinan membara yang biasanya hanya dimiliki oleh para penemu menjelang ledakan laboratorium atau para politisi sebelum pemilu.
+
+## Babak Pertengahan: Strategi Bambu dan Dilema Petugas Kebersihan
+
+Pak Bejo, partisipan kedua dalam drama ini, memandang Bambudi dengan cara yang sangat berbeda. Baginya, Bambudi adalah penyimpangan. Sebuah anomali dalam simetri taman yang susah payah dijaganya. Bambudi tumbuh beberapa sentimeter lebih tinggi dari rekan-rekannya minggu lalu, melanggar Peraturan Taman Pasal 17 Ayat C tentang "Keseragaman Tinggi Vegetasi Hias". Lebih buruk lagi, Bambudi tampaknya menarik perhatian Klevin, yang berarti lebih banyak galian kecil misterius di sekitar pangkalnya dan tumpukan kerikil yang disusun dalam pola-pola yang Pak Bejo curigai sebagai semacam kode kelinci yang menghina.
+
+Interaksi antara Klevin dan Bambudi adalah studi dalam kesalahpahaman lintas spesies. Klevin akan mendekati Bambudi dengan hati-hati, telinganya terkulai dalam mode konsentrasi penuh. Dia akan mengendus pangkalnya, mengitari batangnya beberapa kali, lalu duduk menghadapnya, hidungnya berkedut seirama dengan algoritma internal yang hanya diketahui olehnya dan mungkin oleh beberapa fisikawan kuantum yang sedang bosan. Kadang-kadang, dia akan mencoba mendorong Bambudi dengan lembut menggunakan hidungnya, sebuah manuver yang lebih mirip upaya seekor semut mendorong lemari es daripada tindakan rekayasa presisi.
+
+Pak Bejo, di sisi lain, akan mendekati Bambudi dengan sapu lidi dan ekspresi lelah. Usahanya untuk "mengelola" Bambudi (baca: menebangnya saat tidak ada yang melihat) selalu digagalkan oleh kemunculan Klevin yang tiba-tiba, yang akan duduk tepat di jalur ayunan sapu dengan tatapan menantang. Pak Bejo pernah mencoba memasang pagar kecil di sekitar Bambudi, terbuat dari ranting-ranting. Klevin memandangnya sebagai tantangan arsitektural dan membongkarnya dalam waktu kurang dari satu jam, menggunakan ranting-ranting itu untuk membangun sesuatu yang samar-samar menyerupai Stonehenge skala mikro di dekatnya. Pak Bejo kemudian mencoba menaburkan pupuk kandang yang sangat bau di sekitar Bambudi, berharap aromanya akan menghalangi Klevin. Klevin tampaknya menganggapnya sebagai *potpourri* yang menyegarkan dan mulai menghabiskan lebih banyak waktu di sana.
+
+Sementara itu, narator cerita ini (yang saat ini sedang menikmati secangkir teh dan biskuit jahe) hanya bisa berspekulasi tentang motivasi Klevin. Apakah Bambudi memancarkan frekuensi subsonik yang hanya bisa didengar oleh kelinci Dutch Lop yang tercerahkan? Apakah batangnya mengandung jenis selulosa langka yang penting untuk pencernaan kelinci filosofis? Ataukah Klevin hanya bosan? Mungkin teori terakhir ini yang paling mendekati kebenaran, tetapi kurang dramatis.
+
+## Klimaks yang Kurang Klimaktik: Malam Solstis dan Kepastian yang Goyah
+
+Obsesi Klevin mencapai puncaknya menjelang titik balik matahari musim panas. Entah bagaimana, melalui osmosis informasi dari kalender taman yang dibuang atau getaran kosmik tertentu, Klevin tampaknya tahu bahwa malam ini adalah malam yang penting. Dia menghabiskan sepanjang hari mempersiapkan diri, yang sebagian besar melibatkan tidur siang di bawah semak rhododendron dan mengunyah rumput dengan intensitas termenung.
+
+Saat senja mulai turun, mengubah warna hijau optimis bangku taman menjadi nuansa melankolis, Klevin memulai misinya. Dia mendekati Bambudi bukan dengan dorongan hidung yang ragu-ragu, tetapi dengan tekad yang baru ditemukan. Pak Bejo, yang merasakan adanya aktivitas kelinci yang tidak biasa (atau mungkin hanya firasat buruk karena makan siang rendang yang agak meragukan), juga berjaga di dekatnya, bersenjatakan penyemprot air genggam yang diisinya dengan air keran biasa tapi dia pegang seolah itu adalah peluncur partikel.
+
+Apa yang terjadi selanjutnya bukanlah pertempuran epik. Itu lebih seperti balet canggung antara seekor kelinci yang sangat fokus dan seorang pria paruh baya yang lebih suka berada di rumah menonton sinetron. Klevin menggali sedikit tanah di satu sisi pangkal Bambudi. Pak Bejo menyemprotkan air ke arah galian itu. Klevin melompat ke sisi lain dan menggigit lembut kulit batang Bambudi. Pak Bejo mengarahkan semprotannya ke sana. Selama beberapa menit, pemandangan itu adalah kabur dari bulu abu-abu putih, semburan air yang tidak efektif, dan batang bambu yang bergoyang sedikit, mungkin karena geli atau hanya karena angin malam.
+
+Kemudian, dengan satu dorongan terakhir yang terkonsentrasi dari bahu berbulunya (sebuah manuver yang secara anatomis mengejutkan untuk seekor kelinci), Klevin berhasil. Bambudi bergeser. Mungkin hanya satu milimeter. Mungkin kurang. Tapi itu bergeser, tepat saat sinar matahari pertama dari titik balik matahari menembus cakrawala dan menyinari ujung batangnya.
+
+Baik Klevin maupun Pak Bejo menahan napas, menunggu. Menunggu apa? Portal terbuka? Simfoni surgawi? Penjelasan mengapa kaus kaki selalu hilang saat dicuci?
+
+Tidak ada yang terjadi. Sama sekali tidak ada. Matahari terus naik. Burung-burung mulai berkicau dengan nada pagi yang agak menjengkelkan. Dunia tetap berjalan seperti biasa.
+
+Klevin menatap Bambudi, lalu ke arah matahari terbit. Telinganya terkulai sedikit lebih rendah dari biasanya. Dia tampak... kempes. Pak Bejo menurunkan penyemprot airnya, merasakan campuran antara kelegaan dan kekecewaan yang aneh. Setidaknya tidak ada ledakan bambu.
+
+Tepat pada saat itu, sesuatu yang sangat kecil terjadi. Seekor kepik mungil, yang rupanya sedang tidur siang di salah satu ruas Bambudi, merangkak keluar ke ujung batang yang baru saja disinari matahari. Ia meregangkan sayapnya yang berbintik-bintik dua kali, seolah melakukan yoga serangga pagi, lalu terbang dengan anggun ke langit fajar yang cerah.
+
+Klevin memperhatikan kepik itu terbang menjauh. Kemudian, dia melakukan sesuatu yang tidak terduga. Dia menghentakkan kaki belakangnya sekali – bukan hentakan peringatan atau kemarahan, tetapi hentakan yang tenang dan penuh kepuasan. Lalu, seolah-olah seluruh drama bambu selama tiga minggu terakhir tidak pernah terjadi, dia berbalik dan mulai mengunyah sepetak semanggi terdekat dengan santai. Obsesinya tampak lenyap secepat kepik itu terbang.
+
+## Epilog: Tentang Kepik, Kelinci, dan Kebingungan yang Tersisa
+
+Pak Bejo berdiri di sana selama beberapa saat, memegang penyemprot airnya, menatap Bambudi yang sekarang tampak sangat, sangat biasa. Lalu dia menatap Klevin yang sedang sarapan dengan damai. Dia menggelengkan kepalanya, menggumamkan sesuatu tentang perlunya liburan panjang, dan berjalan pergi untuk memulai rutinitas paginya.
+
+Sejak hari itu, Klevin tidak pernah lagi menunjukkan minat khusus pada Bambudi. Batang bambu itu akhirnya dipangkas oleh Pak Bejo beberapa minggu kemudian (sesuai Peraturan Taman Pasal 17 Ayat C) tanpa ada insiden kelinci. Taman Kota Harapan Jaya kembali ke ketenangannya yang biasa-biasa saja.
+
+Namun, terkadang, ketika Pak Bejo melihat seekor kepik melintas, dia akan berhenti sejenak, menyipitkan matanya, dan bertanya-tanya. Bertanya-tanya tentang kedalaman motivasi kelinci, tentang tujuan tersembunyi dari batang bambu yang tumbuh sedikit miring, dan tentang apakah rendang kemarin benar-benar aman untuk dimakan. Misteri-misteri kecil kehidupan, yang seringkali jauh lebih membingungkan daripada yang besar. Dan mungkin, hanya mungkin, Klevin tahu lebih banyak daripada yang dia tunjukkan. Atau mungkin dia hanya kelinci yang kebetulan menyukai kepik. Siapa yang tahu? Yang pasti, semanggi di Taman Kota Harapan Jaya rasanya cukup enak pagi itu.
+
+---
+**Illustration:** "A slightly bewildered Dutch Lop rabbit (Klevin) watching intently as a single, tiny ladybug takes flight from the very tip of a lone bamboo stick bathed in the first rays of sunrise. In the background, a weary park groundskeeper (Pak Bejo) stands frozen, holding a garden water sprayer like a weapon he forgot how to use, looking utterly confused. The park setting is neat but slightly absurd."

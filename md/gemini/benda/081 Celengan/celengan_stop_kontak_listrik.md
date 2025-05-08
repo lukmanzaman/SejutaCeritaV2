@@ -1,0 +1,46 @@
+# Deposit Listrik Misterius
+
+## Celengan Berkabung dan Konspirasi Recehan
+
+Barnaby Kliwon adalah pria yang hidupnya berputar di sekitar dua kutub kepastian: pajak kematian dan koleksi celengannya. Bukan sembarang celengan babi merah muda gemuk yang tersenyum naif, oh tidak. Koleksi Barnaby adalah penghormatan yang sungguh-sungguh, jika sedikit berdebu, kepada spesies-spesies yang telah menyerah pada tekanan evolusi atau, lebih sering, pada kecerobohan murni. Ada celengan berbentuk Dodo, lengkap dengan ekspresi bingung permanen seolah baru saja menyadari ia tidak bisa terbang *dan* lupa di mana menaruh kunci rumahnya. Ada juga Mammoth Wol yang tampak kedinginan meskipun terbuat dari keramik tebal, mungkin karena trauma leluhur akan zaman es atau tagihan pemanas yang belum dibayar.
+
+Ritual menabung Barnaby adalah simfoni presisi dan takhayul. Koin harus dimasukkan hanya saat bulan purnama sedang memuncak di kuartal ketiga langit barat daya, dengan syarat angin bertiup lembut dari arah dapur tetangga (yang biasanya berbau seperti kubis rebus dan kekecewaan). Namun, belakangan ini, sebuah anomali mengganggu harmoni finansialnya. Celengan Dodo kesayangannya, tempat ia menyimpan koin-koin bernilai paling sentimental (seperti koin 500 perak yang pernah ia gunakan untuk membeli permen karet yang rasanya hilang dalam tiga detik), mulai mengalami deflasi misterius. Bukan perampokan besar-besaran, lebih seperti... audit internal yang dilakukan oleh entitas tak terlihat dengan preferensi pada logam murah.
+
+Bersamaan dengan krisis moneter mikro ini, sebuah fenomena lain muncul. Stop kontak di dinding, yang terletak dengan canggung tepat di bawah rak tempat Dodo merenungi nasibnya, mulai menunjukkan kepribadian. Kadang ia mengeluarkan percikan biru kecil, seperti sedang bersin listrik. Di lain waktu, ia berdengung dengan nada rendah yang monoton, seolah sedang merenungkan makna keberadaan atau sekadar menahan sendawa arus pendek.
+
+## Investigasi Bertegangan Tinggi
+
+Barnaby, yang otaknya bekerja seperti mesin Rube Goldberg yang dirakit dalam gelap oleh seekor luwak yang terlalu banyak minum kopi, segera merumuskan teori. Awalnya, ia mencurigai tikus. Bukan tikus biasa, tentu saja, tapi spesies urban baru yang berevolusi dengan gigi baja dan kecanduan nikel. Untuk mengujinya, ia menaburkan lapisan tepung terigu halus di sekitar rak celengan, berharap menangkap jejak kaki kecil berkomplot. Hasilnya nihil, kecuali lantai dapurnya kini tampak seperti lokasi syuting film tentang pembuat roti yang sangat ceroboh.
+
+Teori kedua melibatkan Pak Hardiman, tetangga sebelahnya, seorang pensiunan akuntan yang memiliki hobi mengumpulkan tutup botol dan memandang dunia dengan kecurigaan umum. Mungkin, pikir Barnaby, Pak Hardiman telah meningkatkan permainannya ke ranah koin antik melalui semacam magnet super yang dioperasikan dari balik dinding? Barnaby mencoba menginterogasi Pak Hardiman secara tidak langsung dengan bertanya, "Apakah Anda belakangan ini merasa tertarik pada... logam?" yang hanya dijawab dengan tatapan kosong dan gumaman tentang harga pupuk kandang. Umpan palsu ini tidak membuahkan hasil.
+
+Frustrasi, Barnaby beralih ke tersangka yang paling tidak mungkin namun paling menarik: stop kontak itu sendiri. Mungkin ia adalah portal mini ke dimensi lain di mana koin receh adalah mata uang universal? Atau mungkin ia adalah agen tidur dari Perusahaan Listrik Negara yang bertugas mengumpulkan 'pajak infrastruktur' secara diam-diam? Barnaby mencoba bernegosiasi. "Dengar, sobat," katanya pada stop kontak, "Aku tahu kau hanya menjalankan tugas, tapi bisakah kita mencapai kesepakatan? Mungkin kau bisa mengambil koin 100-an saja? Yang 500-an itu punya nilai sentimental." Stop kontak merespons dengan dengungan yang lebih keras dan percikan api yang lebih semangat, yang Barnaby tafsirkan sebagai penolakan mentah-mentah terhadap proposal damainya.
+
+Ia mulai membuat grafik. Sumbu X adalah fase bulan (karena semua hal penting berhubungan dengan fase bulan, menurut bibinya yang juga percaya bahwa kucing bisa meramal cuaca). Sumbu Y adalah jumlah koin yang hilang, dengan warna berbeda untuk denominasi yang berbeda. Garis ketiga, berliku-liku seperti ular kekenyangan, mewakili intensitas dengungan stop kontak (diukur dengan skala subjektif dari "dengungan lebah malas" hingga "gergaji mesin mini"). Grafiknya tampak seperti peta harta karun yang digambar oleh seseorang yang tidak yakin di mana harta itu berada, atau bahkan seperti apa bentuk harta itu.
+
+## Penemuan yang Menyetrum
+
+Dalam puncak keputusasaan, yang biasanya terjadi pada Barnaby sekitar pukul tiga sore setelah makan siang yang terlalu banyak karbohidrat, ia meraih celengan Dodo dan mengguncangnya dengan frustrasi. "Ayolah, bicara padaku!" serunya, lupa sejenak bahwa ia sedang berbicara pada sebongkah keramik berbentuk burung yang punah.
+
+Dan kemudian, sesuatu yang tak terduga terjadi. Sebuah koin 500 perak meluncur keluar, bukan dari lubang celengan standar di punggungnya, tapi dari sebuah retakan halus yang nyaris tak terlihat di dekat salah satu kakinya yang kokoh namun tragis. Retakan itu, yang selama ini tersembunyi di bawah lapisan debu dan kelalaian, adalah Detail Kecil Tak Terlihat yang Sering Diabaikan Namun Krusial Dalam Cerita Semacam Ini™.
+
+Koin itu jatuh ke lantai, memantul sekali dengan bunyi *ting* yang ceria, lalu, seolah ditarik oleh takdir atau medan magnet aneh, menggelinding dengan lintasan yang mustahil secara fisika langsung menuju salah satu lubang stop kontak.
+
+*ZZZAAPP!*
+
+Stop kontak mengeluarkan percikan api paling dramatis sejauh ini, seperti kembang api mini yang merayakan gol bunuh diri. Lalu hening. Keheningan yang menegangkan, jenis keheningan yang biasanya mendahului tagihan tak terduga atau penjelasan mengapa paketmu terlambat tiga minggu. Dan kemudian, dari dalam dinding, terdengar bunyi *cling* yang sangat pelan, sangat halus, seperti mesin penjual minuman ringan di ujung koridor yang baru saja menerima pembayaran terakhir untuk sebotol soda rasa anggur yang sebenarnya tidak terlalu enak.
+
+Eureka! Atau lebih tepatnya, Volt-eka! Barnaby, dalam kilatan pemahaman yang menyilaukan (dan sedikit menyakitkan di mata), akhirnya mengerti. Stop kontak itu, entah karena kesalahan pemasangan oleh teknisi yang sedang melamun tentang liburan atau karena cacat produksi kosmik yang langka, memiliki semacam mekanisme internal aneh. Mekanisme ini, yang dipicu oleh getaran (seperti langkah kaki Barnaby yang bersemangat saat menabung, atau guncangan frustrasinya barusan) dan diperkuat oleh medan listrik statis yang entah bagaimana berinteraksi dengan paduan logam koin, secara efektif *menyedot* koin-koin kecil yang berada cukup dekat. Dengungan dan percikan api hanyalah efek samping dari proses elektro-finansial yang absurd ini. Koin-koinnya tidak dicuri; mereka hanya... bermigrasi ke dalam dinding.
+
+## Hidup Berdampingan dengan Soket Penghisap Uang
+
+Kini Barnaby menghadapi dilema eksistensial baru. Haruskah ia memanggil tukang listrik (dan mungkin tim arkeologi kecil) untuk membongkar dinding dan menyelamatkan tabungannya yang terperangkap? Biayanya mungkin akan melebihi nilai total koin itu. Atau haruskah ia menerima kenyataan bahwa ia kini berbagi rumah dengan celengan dinding otomatis yang paling tidak praktis dan berpotensi berbahaya di dunia?
+
+Ia memilih jalan yang lebih aneh. Barnaby memutuskan untuk berdamai dengan stop kontak itu. Ia mulai menganggapnya sebagai semacam hewan peliharaan listrik yang temperamental. Sesekali, ia akan dengan sengaja menjatuhkan koin 100 perak di dekatnya, hanya untuk mendengar bunyi *cling* puas dari dalam dinding. "Makan yang banyak, ya," gumamnya, menepuk-nepuk dinding dengan lembut.
+
+Narator cerita ini, yang kredibilitasnya mungkin sedikit diragukan seperti ramalan cuaca jangka panjang, suka berfantasi bahwa stop kontak itu sedang menabung. Mungkin untuk upgrade ke model yang lebih baru dengan fitur Wi-Fi, atau mungkin untuk pensiun dini di sebuah gardu induk mewah di pinggiran kota, tempat ia bisa berdengung sepuasnya tanpa diganggu oleh manusia dan koin-koin receh mereka.
+
+Barnaby sendiri membeli celengan baru, kali ini berbentuk Platipus yang menurutnya memiliki profil aerodinamis yang lebih baik dan kurang rentan terhadap gangguan listrik tak terduga. Ia menempatkannya di sudut ruangan yang paling jauh dari stop kontak mana pun, di atas tumpukan buku tentang fisika dasar yang belum pernah ia buka. Ia telah belajar pelajaran berharga: menabung itu penting, tapi memahami hukum-hukum alam semesta yang aneh dan seringkali tidak masuk akal – terutama yang berkaitan dengan listrik dan koin receh – mungkin sama pentingnya.
+
+---
+**Illustration:** "A slightly disheveled man (Barnaby Kliwon) looking utterly bewildered as a silver coin magically arcs from a crack in a dodo-shaped piggy bank directly into a sparking electrical wall socket. The room is cluttered, with complex, nonsensical charts pinned to the wall behind him showing moon phases versus coin denominations. The overall style is quirky, cartoonish, and absurdly detailed."

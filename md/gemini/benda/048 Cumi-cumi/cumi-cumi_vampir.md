@@ -1,0 +1,106 @@
+# Balada Tinta Abadi dan Gigi Taring yang Kelaparan Tepung
+
+Count Vladimirescu Tentakulus, seorang vampir bangsawan dengan preferensi dietetik yang agak menyimpang dari norma kaumnya—ia lebih mendambakan tinta cumi-cumi ketimbang plasma merah manusia—tiba di kota pesisir nan eksentrik, Kota Karang Tinta. Kedatangannya yang teatrikal, lengkap dengan peti mati berlapis beludru yang anehnya beraroma amis, memicu serangkaian kesalahpahaman kocak. Ia berpapasan dengan Doktor Oktopodia Nusantra, seekor gurita ilmuwan yang skeptis namun penasaran, dan Kapten Sotardi, nelayan veteran yang koleksi cerita anehnya bertambah satu bab. Sementara Tentakulus berburu resep calamari sempurna dan rahasia "keabadian sefalopoda," Kota Karang Tinta tanpa sadar mempersiapkan panggung untuk pertunjukan paling absurd dalam sejarah festival tahunannya.
+
+## Peti Mati Beraroma Amis dan Teori Konspirasi Kapten Sotardi
+
+Matahari baru saja menguap dari ufuk timur, mewarnai langit Kota Karang Tinta dengan semburat jingga dan nila yang, menurut para pelukis lokal yang sering nongkrong di Kedai Kopi "Buih Laut", kurang memiliki "kedalaman emosional". Kapten Sotardi "Si Raja Jala", pria yang janggutnya lebih banyak menyimpan cerita daripada garam laut, sedang menyesap kopi pahitnya ketika matanya menangkap sesuatu yang janggal di dermaga. Bukan ikan duyung yang sedang berlatih yoga (itu hari Selasa), bukan pula kepiting raksasa yang mencoba mencuri jangkar (itu sudah kejadian minggu lalu). Kali ini, adalah sebuah peti mati.
+
+Peti mati itu elegan, terbuat dari kayu eboni yang dipoles mengkilap, dengan pahatan gurita kecil yang melingkar di gagangnya – detail yang agak spesifik untuk sebuah perabot peristirahatan terakhir. Yang lebih aneh, peti itu tidak kosong. Ketika Kapten Sotardi, dengan bantuan dua buruh pelabuhan yang selalu ingin tahu, membukanya dengan linggis (karena penasaran mengalahkan sopan santun, apalagi jika menyangkut peti mati misterius), mereka tidak menemukan jenazah pucat pasi. Isinya: tumpukan cumi-cumi goreng tepung yang masih hangat, beberapa botol saus sambal, dan sebuah kartu nama bertuliskan: "Count Vladimirescu Tentakulus. Ahli Gastronomi Nokturnal dan Penggemar Sefalopoda." Di bawahnya, tertulis kecil, "Mohon jangan diganggu sebelum senja. Alergi serbuk gergaji dan sinar matahari pagi."
+
+"Nah, kan!" seru Kapten Sotardi kepada kerumunan kecil yang mulai terbentuk, yang terdiri dari beberapa pedagang ikan, seekor pelikan yang tampak bijaksana, dan seorang turis yang salah mengira ini bagian dari pertunjukan budaya. "Ini pasti ulah sindikat penyelundup cumi-cumi impor ilegal yang menyamar jadi vampir! Mereka mencoba mengelabui kita dengan kemewahan palsu!" Teorinya disambut dengan anggukan skeptis. Pelikan itu, misalnya, berkedip lambat, seolah mempertimbangkan implikasi pajak dari skema penyelundupan semacam itu.
+
+Di sudut lain dermaga, dari jendela kabin sebuah kapal karam yang telah diubah menjadi laboratorium canggih, Doktor Oktopodia Nusantra mengamati pemandangan itu dengan tujuh dari delapan matanya. Lengan-lengannya yang lain sibuk mengetik laporan, meracik formula anti-karat untuk periskopnya, dan, yang paling penting, menyiapkan sarapan berupa plankton organik bersertifikat. "Hmm, menarik," gumamnya ke layar tablet kedap airnya. "Spesimen baru untuk observasi. Atau mungkin hanya kasus salah alamat yang sangat, sangat rumit." Ia kemudian mengirim pesan singkat ke asistennya, seekor ikan buntal yang bernama Buntolo, untuk menyiapkan "Protokol Kedatangan Entitas Asing Skala Kecil, Revisi 3.B."
+
+Sementara itu, di dalam peti mati yang kini sedikit terbuka, Count Tentakulus mendengus dalam tidurnya, memimpikan lautan tinta cumi yang tak bertepi dan calamari yang renyahnya abadi. Ia sama sekali tidak sadar bahwa kedatangannya telah memicu perdebatan sengit tentang tarif impor dan kualitas tepung panir lokal. Ia juga membawa sebotol kecap hitam pekat bermerek "Malam Pekat", yang ia yakini sebagai konsentrat tinta cumi purba, diselipkan di samping bantal beludrunya. Benda itu tampak biasa saja, namun seperti banyak hal di Kota Karang Tinta, penampilan bisa sangat menipu.
+
+## Perkenalan yang Agak Lengket dan Krisis Identitas Kuliner
+
+Senja akhirnya tiba, dan bersamaan dengan itu, Count Vladimirescu Tentakulus terbangun dengan perasaan segar, jika sedikit berbau adonan tepung. Ia meregangkan tubuhnya yang kaku, jubah hitamnya sedikit kusut, dan mendapati dirinya menjadi pusat perhatian. Kapten Sotardi masih di sana, kini didampingi oleh Kepala Keamanan Pelabuhan, Pak Ranjau (dinamai demikian bukan karena profesinya, melainkan karena kecenderungannya untuk "meledak" dalam argumen sepele).
+
+"Selamat malam, Tuan-tuan!" sapa Count Tentakulus dengan suara bariton yang dalam dan aksen Eropa Timur yang kental, seolah baru saja menelan kamus bahasa Indonesia dan beberapa kelelawar. "Maaf atas ketidaknyamanan ini. Peti mati saya tampaknya salah parkir. Apakah ada yang tahu di mana saya bisa menemukan penginapan yang... kondusif untuk metabolisme saya?"
+
+Pak Ranjau, yang belum pernah berurusan dengan vampir sebelumnya (ia lebih sering menangani kasus pencurian rumput laut), hanya bisa menggaruk kepalanya yang tidak gatal. "Metabolisme, Tuan...?"
+
+"Ya, yang melibatkan kegelapan total, kelembapan terkontrol, dan suplai cumi-cumi segar tanpa batas," jawab Count Tentakulus dengan santai, seolah itu adalah permintaan paling wajar di dunia. Ia mengeluarkan sebuah monocle dan mengamati sekeliling. "Kota ini... menarik. Ada aroma garam, petualangan, dan... apakah itu... saus tiram kualitas prima?"
+
+Di sinilah Doktor Oktopodia Nusantra memutuskan untuk campur tangan, meluncur anggun dari laboratorium kapalnya menggunakan sistem katrol yang ia rancang sendiri. "Selamat datang di Kota Karang Tinta, Count Tentakulus," sapanya, suaranya disintesis melalui tabletnya menjadi nada yang tenang dan berwibawa. Delapan lengannya bergerak harmonis, satu menawarkan jabat tangan (atau lebih tepatnya, jabat tentakel), satu lagi memegang payung untuk melindungi sang Count dari sisa-sisa cahaya senja, dan sisanya mencatat reaksi sang vampir.
+
+Count Tentakulus tampak terpesona. "Seekor sefalopoda! Dan begitu... terpelajar! Sungguh suatu kehormatan!" Ia membungkuk dalam-dalam, hampir menumpahkan sebotol kecil kecap "Malam Pekat" yang ia bawa. "Anda pasti memahami hasrat saya. Hasrat akan... tinta! Cairan kehidupan yang sesungguhnya!"
+
+Doktor Oktopodia mengangkat salah satu alisnya (jika gurita memilikinya, tentu saja). "Saya lebih condong pada teori bahwa darah adalah cairan kehidupan bagi spesies Anda, Count. Berdasarkan literatur klasik dan beberapa dokumenter yang agak dramatis dari daratan Rumania."
+
+"Ah, propaganda!" sergah Count Tentakulus. "Nenek moyang saya, Bangsawan Malam dari Pegunungan Kertaz yang legendaris itu, memang punya selera primitif. Tapi saya? Saya telah berevolusi! Saya menemukan pencerahan dalam gurihnya tentakel goreng dan dalamnya misteri tinta hitam. Darah itu... terlalu mainstream. Dan jujur saja, kandungan zat besinya membuat gigi taring saya ngilu." Ia menghela napas. "Masalahnya, resep calamari sempurna itu sulit sekali ditemukan. Saya berkelana dari satu pesisir ke pesisir lain, mencari tekstur yang tepat, kerenyahan yang surgawi, dan saus cocolan yang... ilahi."
+
+Kapten Sotardi, yang sedari tadi menyimak dengan mulut ternganga, akhirnya menemukan suaranya. "Jadi... Tuan ini bukan penyelundup? Hanya... turis kuliner dengan peti mati?"
+
+"Tepat sekali!" sahut Count Tentakulus riang. "Dan saya dengar, kota ini akan mengadakan Festival Gurita Menggoda? Pasti ada ahli masak cumi-cumi yang handal di sini!" Matanya berbinar dengan cahaya merah yang aneh, bukan karena haus darah, melainkan karena antisipasi akan hidangan laut yang lezat.
+
+## Intrik Dapur dan Misteri Tepung Sagu Ajaib
+
+Kabar tentang vampir pencinta calamari menyebar lebih cepat daripada gosip tentang siapa yang memenangkan kontes memancing ikan teri tahunan. Kota Karang Tinta, yang sudah terbiasa dengan keanehan (bulan lalu, walikota mereka adalah seekor kura-kura bijak yang berkomunikasi lewat ketukan morse di tempurungnya), menerima Count Tentakulus dengan campuran antara kebingungan dan rasa ingin tahu yang besar. Penginapan "Karang Berbisik" memberinya kamar paling gelap di ruang bawah tanah, yang sebelumnya digunakan untuk menyimpan acar teripang fermentasi. Count Tentakulus mendekorasinya dengan jaring laba-laba sintetis dan beberapa poster cumi-cumi raksasa bergaya art nouveau.
+
+Fokus utama sang Count, tentu saja, adalah Chef Cumi Garing, pemilik restoran "Sotong Sentosa" dan juara bertahan Festival Gurita Menggoda selama lima tahun berturut-turut. Chef Cumi Garing adalah pria berperawakan tambun dengan kumis melintang yang ujungnya bisa dipakai untuk mengaduk adonan. Ia terkenal karena calamari-nya yang begitu renyah hingga bunyinya bisa membangunkan ikan paus yang tidur nyenyak, dan saus tintanya yang begitu kaya rasa hingga para kritikus makanan kehabisan kata-kata (dan biasanya hanya bisa mengerang keenakan).
+
+Count Tentakulus mendekati Chef Cumi Garing bukan sebagai pesaing, melainkan sebagai seorang pemuja. Ia sering terlihat mengintai di luar jendela dapur "Sotong Sentosa" pada malam hari, mencatat dengan seksama setiap gerakan sang chef, setiap taburan bumbu, setiap desisan minyak panas. Jubah hitamnya seringkali beraroma bawang putih dan merica.
+
+"Chef yang terhormat," kata Count Tentakulus suatu malam, memberanikan diri masuk ke dapur setelah jam tutup, membawa sebotol anggur darah... eh, maksudnya, jus bit fermentasi sebagai persembahan. "Saya telah mengamati teknik Anda. Sungguh luar biasa! Terutama cara Anda melapisi cumi-cumi dengan tepung. Ada... sihir di dalamnya."
+
+Chef Cumi Garing, yang sedang membersihkan wajan raksasanya, menatap sang vampir dengan curiga. "Sihir? Tidak ada sihir, Tuan Count. Hanya kerja keras, dedikasi, dan resep rahasia keluarga yang melibatkan sejumput... yah, itu rahasia." Ia menunjuk ke sebuah karung tepung di sudut. "Mungkin ini yang Anda maksud? Tepung Sagu 'Delima Terbang'? Ini memang memberikan tekstur yang unik."
+
+Count Tentakulus mendekati karung tepung itu seolah mendekati artefak suci. Ia mengambil sejumput, merasakannya di antara jari-jarinya yang pucat. "Luar biasa... Ada semacam... resonansi purba di dalamnya." Ia tidak tahu bahwa Tepung Sagu "Delima Terbang" dinamai demikian karena pabriknya dulu bersebelahan dengan kebun delima yang sering diserbu kawanan kelelawar buah, bukan karena kualitas mistis apapun.
+
+Sementara itu, Doktor Oktopodia terus memantau Count Tentakulus dari jauh. Ia memasang beberapa sensor mini berbentuk kerang di sekitar penginapan sang Count dan restoran Chef Cumi Garing. "Subjek menunjukkan obsesi yang meningkat terhadap proses pembuatan calamari," catatnya. "Ada kemungkinan ia memproyeksikan pencarian keabadiannya pada objek kuliner. Atau mungkin ia hanya sangat, sangat lapar." Buntolo, asistennya, menggelembung setuju, hampir menumpahkan teh alga yang sedang disiapkannya.
+
+Kapten Sotardi, di sisi lain, mulai mengembangkan teori baru. "Vampir ini bukan mau makan cumi-cumi," bisiknya pada pelanggan di Kedai Kopi "Buih Laut". "Dia mau *belajar* dari cumi-cumi! Dia mau jadi... Cumi-Cumi Vampir! Bayangkan, bisa menyemprotkan tinta dan menghisap... eh, rasa gurih dari mangsanya!" Teorinya kali ini disambut dengan tatapan kosong, kecuali dari pelikan bijaksana yang mengangguk perlahan, mungkin sudah mengantisipasi hak adaptasi filmnya.
+
+## Persiapan Festival dan Sabotase yang Tidak Disengaja
+
+Festival Gurita Menggoda semakin dekat. Suasana Kota Karang Tinta menjadi semakin meriah. Lampion berbentuk ubur-ubur digantung di sepanjang jalan, patung gurita raksasa dari pasir dibangun di pantai, dan aroma berbagai masakan laut mulai memenuhi udara. Puncak acara, tentu saja, adalah kompetisi memasak "Calamari Supremasi Alam Semesta", di mana Chef Cumi Garing akan mempertahankan gelarnya.
+
+Count Tentakulus, setelah observasi intensif dan beberapa kali "konsultasi" larut malam dengan Chef Cumi Garing (yang lebih mirip interogasi halus tentang proporsi tepung dan telur), memutuskan untuk ikut serta dalam kompetisi. "Ini adalah takdir saya!" serunya di ruang bawah tanah penginapannya, sambil berlatih mengiris cumi-cumi dengan presisi bedah menggunakan pisau perak antik peninggalan leluhurnya (yang biasanya dipakai untuk memotong roti bawang putih, ironisnya). "Jika saya bisa menciptakan calamari yang melampaui mahakarya Chef Cumi Garing, saya akan membuka rahasia keabadian sefalopoda!"
+
+Doktor Oktopodia melihat ini sebagai kesempatan emas untuk penelitian lebih lanjut. "Partisipasi subjek dalam kompetisi akan memberikan data perilaku yang signifikan dalam kondisi stres dan persaingan," tulisnya dalam jurnalnya. Ia bahkan mempertimbangkan untuk menjadi salah satu juri, menyamar sebagai kritikus makanan dari "Jurnal Kelautan Dalam dan Resep Nenek Moyang".
+
+Namun, tidak semua orang senang dengan partisipasi Count Tentakulus. Ada beberapa koki lokal lain yang merasa terintimidasi oleh kehadirannya yang eksentrik dan reputasinya yang (salah kaprah) menyeramkan. Salah satunya adalah Chef Gurita Gosong, rival abadi Chef Cumi Garing, yang terkenal dengan hidangan cumi bakar yang gosongnya pas (menurutnya) dan saus kacangnya yang terlalu pedas. Chef Gurita Gosong, yang memiliki temperamen sepedas sausnya, melihat Count Tentakulus sebagai ancaman.
+
+Suatu malam, Chef Gurita Gosong menyelinap ke area persiapan kontestan di balai kota, berniat menyabotase bahan-bahan Count Tentakulus. Ia membawa sekantong bubuk cabai paling mematikan dari kebun belakangnya. Namun, dalam kegelapan, ia salah meja. Alih-alih meja Count Tentakulus, ia malah mendekati meja yang penuh dengan bahan-bahan aneh: rumput laut kering, fosfor plankton bubuk, dan sebotol besar kecap "Malam Pekat" milik sang Count.
+
+Mengira kecap itu adalah semacam pewarna makanan eksotis, Chef Gurita Gosong dengan ceroboh menumpahkan sebagian besar bubuk cabainya ke dalam botol kecap tersebut, lalu mengocoknya dengan penuh kemenangan sebelum menyelinap pergi. Ia tidak tahu bahwa ia baru saja menciptakan saus cocolan paling tak terduga dalam sejarah kuliner.
+
+Count Tentakulus, keesokan harinya, menemukan botol kecapnya sedikit lebih ringan dan beraroma... tajam. "Hmm, konsentrat tinta purba ini tampaknya mengalami fermentasi lebih lanjut," gumamnya. "Pasti akan menambah tendangan rasa yang unik pada calamari saya!"
+
+## Klimaks Renyah dan Tinta yang Mengejutkan
+
+Hari Festival Gurita Menggoda akhirnya tiba. Lapangan utama Kota Karang Tinta dipenuhi penonton yang antusias. Aroma minyak panas, bumbu rempah, dan harapan (serta sedikit keputusasaan dari kontestan yang kurang percaya diri) menguar di udara. Chef Cumi Garing tampak tenang dan fokus, celemek putihnya berkilau di bawah sinar matahari (yang untungnya tidak mengenai area kompetisi yang beratap). Count Tentakulus, dengan jubah hitamnya yang sedikit bertepung dan kacamata hitam untuk melindungi matanya dari pantulan cahaya, tampak bersemangat sekaligus gugup.
+
+Kompetisi dimulai. Para koki bergerak cepat, memotong, mencampur, menggoreng. Chef Cumi Garing bekerja dengan keanggunan seorang maestro. Count Tentakulus, meskipun sedikit canggung dengan peralatan dapur modern, menunjukkan ketelitian yang mengesankan. Ia bahkan bersenandung lagu rakyat Transilvania versi instrumental sambil mencelupkan potongan cumi ke dalam adonan tepung sagu "Delima Terbang" yang telah ia "berkati" dengan beberapa mantra kuno (yang mungkin hanya gumaman tak jelas).
+
+Doktor Oktopodia, yang berhasil menyusup sebagai juri dengan nama samaran "Profesor Kraken von Kuttelfisch", mengamati dengan seksama. Ia mencatat denyut nadi para kontestan (secara telemetri, tentu saja) dan menganalisis komposisi kimia uap masakan mereka. Kapten Sotardi, yang menjadi komentator dadakan untuk stasiun radio lokal "Suara Karang", memberikan laporan pandangan mata yang penuh drama dan hiperbola. "Lihatlah Count itu! Gerakannya seperti drakulor... eh, maksud saya, penari balet yang sedang menyiapkan hidangan terakhirnya! Apakah ini akan menjadi calamari keabadian?"
+
+Waktu hampir habis. Chef Cumi Garing menyajikan calamari emasnya dengan saus tinta klasik andalannya. Para kontestan lain juga mulai menata hidangan mereka. Count Tentakulus, dengan tangan sedikit gemetar, meletakkan calamari buatannya di atas piring porselen hitam. Sebagai sentuhan akhir, ia menuangkan kecap "Malam Pekat" yang telah "terfermentasi" itu ke dalam mangkuk kecil sebagai saus cocolan.
+
+Para juri, termasuk Profesor Kraken von Kuttelfisch (alias Doktor Oktopodia), mulai mencicipi. Calamari Chef Cumi Garing, seperti biasa, sempurna. Renyah di luar, lembut di dalam, dengan rasa yang seimbang. Kemudian, giliran hidangan Count Tentakulus. Para juri mengambil sepotong calamari, mencelupkannya ke dalam saus hitam pekat itu, dan...
+
+Ekspresi mereka tak ternilai. Mata mereka terbelalak. Beberapa terbatuk. Beberapa berkeringat. Profesor Kraken von Kuttelfisch bahkan menjatuhkan salah satu dari delapan penanya. Saus itu... pedasnya luar biasa! Pedas yang membakar, namun anehnya... nikmat. Pedas yang mengejutkan, yang kemudian disusul oleh rasa gurih manis dari kecap dan sedikit aroma misterius dari bubuk cabai Chef Gurita Gosong. Dikombinasikan dengan calamari Count Tentakulus yang, secara mengejutkan, sangat renyah dan enak (berkat Tepung Sagu "Delima Terbang" dan mungkin sedikit "sihir" pemula), hasilnya adalah sensasi rasa yang belum pernah ada sebelumnya.
+
+"Ini... ini..." salah satu juri, seorang kritikus makanan terkenal yang biasanya pelit pujian, tergagap, "Ini... revolusioner! Brutal! Tapi... jenius!"
+
+Chef Cumi Garing, yang ikut mencicipi, mengangguk perlahan. "Saya... saya tidak tahu harus berkata apa. Pedasnya seperti tamparan naga, tapi setelah itu... ada kedamaian."
+
+Count Tentakulus sendiri terkejut. Ia mencicipi sausnya. "Astaga! Kekuatan tinta purba ini... lebih dahsyat dari yang kuduga!"
+
+## Epilog Beraroma Laut dan Sedikit Pedas
+
+Count Tentakulus tidak memenangkan kompetisi "Calamari Supremasi Alam Semesta". Gelar itu tetap di tangan Chef Cumi Garing, yang konsistensi dan kehalusan tekniknya tak tertandingi. Namun, Count Tentakulus mendapatkan "Penghargaan Inovasi Rasa Paling Mengejutkan" dan kontrak untuk memasok "Saus Tinta Infernal"-nya (demikian julukan yang diberikan warga) ke beberapa restoran pemberani di kota. Ternyata, kecap "Malam Pekat" yang terkontaminasi bubuk cabai itu menjadi hit. Chef Gurita Gosong, yang awalnya ingin sabotase, malah secara tidak sengaja menciptakan tren kuliner baru, meskipun ia tidak pernah mengakuinya.
+
+Count Tentakulus tidak lagi terobsesi mencari keabadian lewat calamari. Ia menemukan sesuatu yang lebih baik: gairah baru dalam bereksperimen dengan rasa. Ia membuka sebuah kedai kecil bernama "Gigitan Nokturnal", yang menyajikan berbagai hidangan fusi Transilvania-Karang Tinta, dengan menu andalan "Calamari Kejutan Count" yang disajikan dengan saus tinta super pedasnya. Peti matinya kini berfungsi sebagai meja kasir yang sangat gotik.
+
+Doktor Oktopodia Nusantra menerbitkan sebuah makalah berjudul "Analisis Psikokuliner Entitas Mitologis: Studi Kasus Vampir dengan Preferensi Sefalopoda dan Implikasinya pada Gastronomi Interspesies". Makalah itu menjadi bestseller di kalangan akademisi kelautan dan chef petualang. Ia tetap berteman baik dengan Count Tentakulus, sering bertukar resep dan teori tentang asal-usul gurita raksasa.
+
+Kapten Sotardi mendapatkan banyak materi baru untuk cerita-ceritanya. Kisah tentang vampir yang datang dengan peti penuh calamari dan menciptakan saus terpedas di dunia menjadi legenda di Kedai Kopi "Buih Laut". Pelikan bijaksana masih menunggu tawaran adaptasi film.
+
+Kota Karang Tinta kembali ke ritme normalnya yang abnormal. Festival Gurita Menggoda tahun depan sudah direncanakan, dengan kategori baru: "Saus Cocolan Paling Menantang Maut". Count Tentakulus sudah pasti akan ikut. Dan mungkin, hanya mungkin, ia akan menemukan bahwa keabadian sejati bukanlah tentang hidup selamanya, tetapi tentang menciptakan sesuatu yang akan diingat orang – bahkan jika itu adalah saus yang membuat lidah serasa terbakar oleh seribu matahari kecil. Atau mungkin ia hanya akan menikmati prosesnya, satu gigitan calamari pedas pada satu waktu. Bagaimanapun, di Kota Karang Tinta, hal-hal aneh adalah bumbu kehidupan.
+
+---
+**Illustration:** "A dimly lit, gothic-style kitchen where a pale vampire with fangs, Count Tentakulus, wearing a chef's hat askew over his slicked-back dark hair and a black apron over his traditional vampire attire, is nervously presenting a plate of perfectly golden calamari rings to a panel of bizarre judges. One judge is an octopus in a lab coat, Doktor Oktopodia, with multiple spectacles on its eyes, meticulously taking notes with several tentacles. Another judge is a portly human chef with a huge mustache, Chef Cumi Garing, looking impressed. In the foreground, a small bowl of extremely dark, almost black sauce (the 'Malam Pekat' soy sauce mixed with chili) has a tiny wisp of infernal red steam coming off it."

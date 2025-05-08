@@ -1,0 +1,44 @@
+# Geometri Jiwa Yang Agak Miring
+
+## Awal Mula Ketidakseimbangan Akuntansi Budi
+
+Budi Santoso menjalani hidup yang bisa digambarkan sebagai puncak dari keteraturan yang membosankan. Hari-harinya diukur dalam satuan entri jurnal, rekonsiliasi bank, dan sesekali, sensasi liar memesan kopi dengan tambahan satu *shot* espreso. Keseimbangan adalah agamanya, tetapi keseimbangan yang ia kenal adalah antara debit dan kredit, bukan chakra atau aura. Sampai suatu Selasa pagi yang cerah dan tidak menyenangkan, ketika Pak Jajang, tetangganya yang antusiasmenya berbanding terbalik dengan volume rambutnya yang tersisa, menyerbu pagarnya dengan brosur berwarna norak.
+
+"Budi! Jiwamu miring!" seru Pak Jajang, mengibarkan brosur itu seolah-olah itu adalah bendera kemenangan atas ketidakberuntungan universal. Brosur itu menampilkan gambar piramida berkilauan yang dikelilingi oleh apa yang tampak seperti percikan cat air ungu dan kutipan inspirasional dari seseorang bernama Madame Esmeralda Zirconia. Judulnya menjanjikan: "Piramida Harmoni Sentosa: Luruskan Kembali Sumbu Kosmik Anda!"
+
+Budi, yang sumbu kosmiknya terasa cukup lurus selama ini (atau setidaknya sejajar dengan garis kolom di buku besarnya), mencoba menolak dengan sopan. Namun, Pak Jajang memiliki kegigihan seorang penagih utang yang dilatih oleh seekor anjing terrier. Setengah jam kemudian, Budi mendapati dirinya telah mendaftar untuk sesi percobaan "Terapi Geometris Keseimbangan Jiwa", lebih karena ingin Pak Jajang berhenti bicara daripada keyakinan pada kekuatan segitiga plastik.
+
+## Pertemuan Dengan Yang Mulia Madame Zirconia
+
+Pusat Terapi Piramida Harmoni Sentosa terletak di sebuah ruko yang terjepit di antara toko ban bekas dan warung pecel lele yang asapnya beraroma mistis tersendiri. Interiornya adalah perpaduan membingungkan antara dekorasi spa murah, kuil New Age, dan obral barang antik yang gagal. Udara dipenuhi aroma minyak esensial yang tampaknya merupakan campuran lavender, kapur barus, dan kecurigaan samar akan adanya kabel yang terbakar.
+
+Madame Esmeralda Zirconia sendiri adalah sebuah mahakarya kontradiksi. Dia melayang ke dalam ruangan (atau setidaknya berjalan dengan gaya yang menyarankan kurangnya gesekan dengan lantai) mengenakan kaftan ungu mengkilap dan perhiasan yang begitu besar hingga Budi bertanya-tanya apakah wanita itu memiliki medan gravitasinya sendiri. Aksentnya berpindah-pindah antara Prancis samar, Inggris bangsawan palsu, dan logat Jawa yang kental setiap kali dia lupa diri.
+
+"Ah, jiwa yang mencari keselarasan!" sambut Madame Esmeralda, suaranya seperti bel angin yang sedikit penyok. "Energi Anda... agak... *off-balance sheet*, Tuan..." Dia berhenti, mencari nama Budi di formulir pendaftaran yang ditulis dengan pulpen bocor. "...Tuan Santoso. Tapi jangan khawatir! Piramida akan menyeimbangkan kembali aset spiritual Anda!"
+
+Sesi dimulai. Budi disuruh duduk di kursi plastik yang tidak nyaman sambil memegang piramida kecil berwarna hijau neon yang terasa mencurigakan ringan. Madame Esmeralda kemudian menyalakan musik relaksasi yang terdengar seperti paus terdampar mencoba menyanyikan lagu kebangsaan, dan mulai melantunkan serangkaian kata-kata yang tampaknya diambil secara acak dari kamus fisika, buku resep masakan India, dan manual perbaikan sepeda motor.
+
+Anehnya, setelah dua puluh menit mendengarkan "resonansi kuantum berpadu dengan energi kundalini melalui matriks kristal primordial" dan merasakan getaran samar dari truk yang lewat di luar, Budi mulai merasa... *sesuatu*. Bukan pencerahan ilahi, lebih seperti kesemutan ringan di ujung jari dan keinginan kuat untuk tidur siang. Apakah ini energi piramida? Atau hanya efek dari kurang tidur karena lembur menghitung penyusutan aset tetap?
+
+## Investigasi Canggung Seorang Akuntan
+
+Pak Jajang, tentu saja, mengalami transformasi dramatis. Sakit pinggang kronisnya (yang biasanya kambuh setiap kali diminta membantu mengangkat galon air) mendadak "lenyap". Dia bahkan mengklaim bisa merasakan warna dan mendengar bentuk setelah sesi terapinya. Kucingnya, si Meong, yang terkenal sebagai teroris ikan asin di kompleks perumahan, kini dilaporkan lebih sering merenung di bawah pohon pepaya.
+
+Budi, sang akuntan skeptis, mulai curiga. Perasaan 'sesuatu' yang dialaminya menguap secepat anggaran perjalanan dinas yang tidak disetujui. Dia mencoba bertanya kepada Madame Esmeralda tentang mekanisme ilmiah di balik piramida. Jawabannya adalah badai jargon yang lebih membingungkan dari sebelumnya, melibatkan medan Higgs, frekuensi Solfeggio, dan pengaruh rasi bintang Pleiades pada pencernaan. Ketika Budi menanyakan bahan pembuat piramida itu, Madame Esmeralda menjawab dengan samar, "Oh, itu adalah polimer energi kosmik yang dipanen secara etis dari... eh... dimensi kelima."
+
+Didorong oleh ketidaksesuaian data ini, Budi melakukan apa yang paling ia kuasai: audit. Bukan audit keuangan, tapi audit kebenaran. Investigasinya yang canggung membawanya pada penemuan-penemuan kecil. Pertama, 'lenyapnya' sakit pinggang Pak Jajang secara ajaib bertepatan dengan jadwal minum obat anti-nyeri dosis tinggi yang baru diresepkan dokternya. Kedua, setelah analisis sampel rahasia (Budi menyelipkan serpihan kecil dari piramida Pak Jajang ke dalam tasnya saat mereka minum teh), seorang teman ahli kimia di kantornya mengidentifikasi bahan tersebut sebagai... resin akrilik standar industri, kemungkinan sisa dari produksi mainan atau gantungan kunci.
+
+Puncak investigasi Budi adalah kunjungannya yang menyamar (dengan memakai topi dan kacamata hitam yang membuatnya terlihat seperti mata-mata amatir dalam film komedi) ke alamat 'pabrik dimensi kelima' yang tertera samar di bagian bawah brosur. Ternyata itu adalah sebuah gudang kecil di kawasan industri Cikarang, diapit oleh pabrik biskuit dan bengkel las. Di dalamnya, beberapa pekerja dengan santai mencetak ratusan piramida hijau neon dari mesin cetak injeksi yang berisik, sementara tumpukan mainan bebek karet cacat produksi menumpuk di sudut. Udara berbau samar seperti permen karet stroberi. Rupanya, 'polimer energi kosmik' lebih banyak berhutang pada industri petrokimia daripada kosmos.
+
+## Kebenaran yang Tidak Menguntungkan dan Resolusi yang Ambigu
+
+Budi kini memiliki bukti. Piramida itu hanyalah plastik. Efeknya, jika ada, adalah produk dari sugesti, harapan, dan mungkin sedikit efek plasebo yang diperkuat oleh aroma minyak esensial yang memabukkan dan karisma aneh Madame Esmeralda. Dia bisa saja membongkar semuanya, menjadi pahlawan kebenaran, menyelamatkan dompet para pencari keselarasan jiwa.
+
+Tapi kemudian dia melihat Pak Jajang, yang kini dengan ceria menyirami tanaman sambil bersenandung, punggungnya tampak lebih tegak dari biasanya. Dia melihat senyum tulus di wajah para peserta lain saat keluar dari ruko Madame Esmeralda, membawa piramida plastik mereka seolah-olah itu adalah artefak suci. Kebohongan ini, betapapun konyolnya, tampaknya *berfungsi* bagi sebagian orang. Mungkin keseimbangan debit dan kredit bukanlah satu-satunya jenis keseimbangan yang penting, pikir Budi, sebuah pemikiran yang begitu tidak akuntanistik hingga membuatnya sedikit pusing.
+
+Pada akhirnya, Budi melakukan kompromi. Dia tidak mengkonfrontasi Madame Esmeralda atau menghancurkan ilusi Pak Jajang. Sebaliknya, dia menyusun laporan setebal 15 halaman, lengkap dengan lampiran analisis kimia, diagram alir proses produksi, dan perbandingan biaya bahan baku versus harga jual, lalu mengirimkannya secara anonim ke Badan Perlindungan Konsumen Nasional. Laporan itu sangat detail, sangat kering, dan sangat membosankan, sehingga kemungkinan besar akan langsung terkubur di bawah tumpukan formulir keluhan lain tentang garansi pemanggang roti yang tidak berlaku atau ukuran keripik kentang yang tidak konsisten.
+
+Madame Esmeralda Zirconia, tanpa menyadari audit diam-diam yang menimpanya, dilaporkan sedang mengembangkan produk baru: "Kubus Ketenangan Finansial", yang diklaim dapat menyelaraskan arus kas pribadi dengan vibrasi kemakmuran universal. Dan Budi? Dia kembali ke dunianya yang penuh angka, merasa sedikit tidak seimbang, tetapi dengan pemahaman baru bahwa terkadang, jawaban yang paling benar bukanlah jawaban yang paling berguna, terutama jika menyangkut geometri jiwa yang agak miring.
+
+---
+**Illustration:** "A slightly bewildered accountant character, wearing a comically ill-fitting spy disguise (fedora hat and dark sunglasses), peeking through the grimy window of a small, chaotic factory warehouse. Inside, workers nonchalantly operate noisy injection molding machines churning out cheap, neon green plastic pyramids, while piles of rejected rubber ducks sit in the corner. The overall mood should be absurdly mundane yet suspicious."

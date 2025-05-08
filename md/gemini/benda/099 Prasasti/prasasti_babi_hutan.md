@@ -1,0 +1,48 @@
+# Batu Bertulis dan Hewan Berkaki Empat yang Keras Kepala
+
+## Desa yang Nyaris Tenang dan Masalah Klasik
+
+Lembah Dengkur adalah tipe desa yang mungkin akan Anda temukan jika Anda sengaja tersesat cukup jauh dari jalan raya utama, lalu memutuskan untuk bertanya arah pada seekor tupai yang kebetulan sedang melamun. Desa ini dikelilingi perbukitan hijau yang menawan, dialiri sungai kecil yang airnya (konon) bisa menyembuhkan pegal linu tapi lebih sering digunakan warga untuk mencuci motor, dan dihuni oleh penduduk yang ramah selama Anda tidak menginjak petak sawi mereka yang baru tumbuh. Secara umum, Lembah Dengkur adalah tempat yang damai, kecuali untuk dua hal: suara dengkuran kolektif yang misterius setiap malam (asal muasal nama desa ini masih menjadi perdebatan sengit antara teori angin gunung dan tuduhan bahwa Pak Lurah mendengkur terlalu keras) dan, yang lebih penting, invasi rutin babi hutan yang memperlakukan ladang warga seperti prasmanan gratisan.
+
+Pak Bejo, sang kepala desa yang rambutnya mulai memutih lebih cepat dari jadwal akibat stres menghadapi hama berkaki empat tersebut, menganggap babi hutan sebagai ujian kesabaran kosmik. Setiap musim tanam adalah perjudian melawan moncong-moncong lapar yang tampaknya memiliki kecerdasan taktis setingkat jenderal perang gerilya. Namun, masalah klasik ini mendadak menjadi lebih rumit ketika salah seorang warganya, Mbah Karto, saat sedang mencari jamur (atau mungkin menghindari tagihan listrik, tidak ada yang yakin), tersandung sebuah batu besar dengan ukiran aneh di pinggir hutan keramat. Batu itu, yang kemudian dengan penuh semangat disebut "Prasasti Lembah Dengkur", mengubah dinamika desa dari sekadar perang agraria menjadi misteri arkeologi amatir yang membingungkan.
+
+## Kedatangan Ahli dan Teori yang Semakin Liar
+
+Berita penemuan prasasti menyebar lebih cepat daripada gosip tentang siapa yang diam-diam menambah porsi nasi saat hajatan. Tak lama kemudian, datanglah Profesor Alistair Crumble, seorang ahli epigrafi dari universitas di kota yang reputasinya sedikit ternoda sejak insiden "Ramalan Kue Bolu". Profesor Crumble tiba dengan kacamata tebal, semangat membara, dan sebuah tas kulit yang tampak lebih tua dari prasasti itu sendiri.
+
+"Luar biasa! Fenomenal!" seru Profesor Crumble sambil mengelap keringat di dahinya dengan saputangan bermotif peta bintang kuno (atau mungkin hanya noda kopi, sulit dibedakan). "Ukiran ini... gaya pahatannya... ini jelas pra-Majapahit, mungkin bahkan berhubungan dengan peradaban Atlantis cabang Asia Tenggara yang hilang!"
+
+Pak Bejo hanya bisa menggaruk kepalanya yang tidak gatal. Atlantis? Di Lembah Dengkur? Satu-satunya hal yang hilang di desa ini biasanya adalah sandal jepit di depan masjid atau harapan panen utuh. Sementara Profesor Crumble sibuk mengukur, memotret, dan menggumamkan istilah-istilah seperti "paleografi komparatif" dan "simbolisme zoomorfik terenkripsi", Pak Bejo punya masalah yang lebih mendesak. Sejak prasasti itu ditemukan, serangan babi hutan meningkat drastis. Mereka tidak hanya menyerbu ladang jagung dan ubi, tapi juga mulai berani mendekati permukiman, bahkan ada laporan seekor babi terlihat mencoba mengintip lewat jendela warung kopi Bu Susi.
+
+"Ini pasti gara-gara batu itu, Prof," kata Pak Bejo suatu sore, menunjuk prasasti dengan dagunya. "Sejak Mbah Karto nemu itu, babi-babi jadi makin *ndugal*."
+
+Profesor Crumble menaikkan alisnya. "Ah, Pak Kades, itu hanya koinsidensi. Namun," tambahnya, matanya berbinar, "perhatikan simbol ini!" Ia menunjuk sebuah ukiran yang memang samar-samar mirip siluet babi hutan. "Ini bisa jadi bukti kultus pemujaan babi purba! Mungkin mereka adalah hewan suci, penjaga gerbang menuju... sesuatu yang luar biasa!"
+
+Teori Profesor Crumble semakin hari semakin fantastis. Ia mulai mencocokkan pola ukiran dengan konstelasi bintang yang hanya terlihat setiap 700 tahun sekali, mengaitkannya dengan legenda lokal tentang "Raja Babi Putih" (yang menurut Pak Bejo hanyalah julukan untuk babi albino yang pernah kabur dari peternakan tetangga desa), dan bahkan berspekulasi bahwa prasasti itu adalah peta menuju harta karun berupa resep pupuk organik super yang hilang. Warga desa terbelah; sebagian mulai ikut antusias, membayangkan Lembah Dengkur masuk buku sejarah, sebagian lagi tetap menyalahkan batu itu atas kerusakan tanaman mereka dan mulai menaruh sesajen berupa singkong rebus di dekat prasasti, berharap para "penunggu" babi tidak marah.
+
+## Petunjuk Palsu dan Babi yang Gatal
+
+Situasi diperparah oleh beberapa "bukti" pendukung yang aneh. Beberapa warga melaporkan melihat babi hutan sering menggesek-gesekkan badannya ke permukaan prasasti. "Mereka menghormatinya, Pak Kades! Mereka tahu batu ini sakral!" klaim Profesor Crumble. Pak Bejo lebih curiga babi-babi itu hanya gatal atau mencoba menandai wilayah dengan cara yang paling tidak sopan.
+
+Lalu ada simbol kecil di sudut prasasti yang, setelah dibersihkan dari lumut, tampak mencurigakan mirip logo "Pupuk Cap Jempol", merek pupuk subsidi yang biasa dipakai warga. Profesor Crumble menepisnya sebagai "kemiripan arketipal universal", sementara Pak Bejo mulai curiga jangan-jangan ini ada hubungannya dengan distributor pupuk yang sering telat mengirim barang. Teori konspirasi pupuk ini, jujur saja, terasa lebih masuk akal bagi Pak Bejo daripada Atlantis.
+
+Usaha mengusir babi pun semakin kreatif sekaligus putus asa. Warga mencoba memasang orang-orangan sawah yang didandani mirip Profesor Crumble (tidak berhasil, babi-babi itu tampaknya tidak terintimidasi oleh akademisi), menyetel musik dangdut koplo sepanjang malam di perbatasan ladang (hanya membuat warga desa kurang tidur), hingga mencoba taktik Pak Bejo yang melibatkan semprotan air cabai raksasa hasil modifikasi alat semprot pestisida (yang berakhir dengan separuh desa bersin-bersin selama dua hari).
+
+## Kebenaran yang Lebih Absurd dari Fiksi
+
+Titik terang datang bukan dari analisis paleografi mendalam atau ritual pengusiran hama yang rumit, melainkan dari seorang pemuda bernama Dito, keponakan Bu Susi yang baru pulang liburan kuliah dari kota. Dito, seorang mahasiswa Desain Komunikasi Visual (DKV) yang lebih sering terlihat membawa tablet gambar daripada cangkul, kebetulan melihat foto prasasti yang dipajang di balai desa.
+
+"Lho, ini kan tugas kuliah semester tiga saya sama teman-teman!" seru Dito tiba-tiba, membuat seisi balai desa terdiam.
+
+Butuh waktu beberapa saat dan penjelasan yang agak terbata-bata dari Dito untuk merangkai kebenaran yang sesungguhnya. "Prasasti" itu ternyata adalah properti untuk acara orientasi mahasiswa baru (ospek) jurusan DKV tiga tahun lalu. Temanya adalah "Mencari Jejak Peradaban Hilang di Alam Liar". Mereka membuat beberapa "artefak palsu", termasuk batu bertulis itu, dan menyembunyikannya di area perkemahan dekat Lembah Dengkur sebagai bagian dari permainan mencari harta karun. Sayangnya, setelah acara selesai dan hujan deras turun, batu yang lumayan berat itu tertinggal dan terlupakan.
+
+Ukiran "babi hutan" itu? Itu adalah logo tim futsal fakultas mereka, "The Barbarian Boars". Tulisan "kuno" yang membuat Profesor Crumble pusing tujuh keliling? Itu adalah lirik lagu mars tim mereka ("*Gempur Lawan, Jangan Kasih Kendor, Babi Liar Pantang Mundur!*") yang ditulis menggunakan *font custom* hasil kreasi iseng salah satu teman Dito yang terobsesi dengan aksara Kawi. Dan kenapa babi hutan suka menggosokkan badan ke batu itu? Ternyata, untuk membuatnya tahan cuaca, Dito dan kawan-kawan melapisinya dengan pernis kayu merek "Kilap Abadi" yang, entah bagaimana, mengeluarkan aroma samar mirip fermentasi buah kesukaan babi hutan. Peningkatan serangan babi? Murni kebetulan, memang sedang musimnya mereka turun gunung mencari makan. Logo mirip Pupuk Cap Jempol? Kebetulan murni, atau mungkin desainer logo pupuk itu juga alumni DKV yang sama.
+
+## Epilog yang Biasa Saja
+
+Profesor Alistair Crumble mengemasi tas kulit tuanya dengan kecepatan yang mengagumkan, menggumamkan sesuatu tentang konferensi mendadak di Ulan Bator, dan menghilang dari Lembah Dengkur sebelum matahari terbenam. Warga desa merasa campur aduk antara lega, malu, dan sedikit kecewa karena misteri besar mereka ternyata hanyalah hasil keteledoran mahasiswa.
+
+Pak Bejo, meskipun sempat merasa dongkol, akhirnya bisa tertawa. Prasasti palsu itu kini dipajang di depan balai desa, lengkap dengan plakat penjelasan singkat dari Dito. Babi hutan masih menjadi masalah, tentu saja. Tapi setidaknya sekarang mereka tahu bahwa hewan-hewan itu hanya lapar, bukan sedang menjalankan misi mistis dari leluhur atau Atlantis. Kehidupan di Lembah Dengkur kembali normal, atau setidaknya, senormal desa yang penduduknya mendengkur serempak dan ladangnya menjadi target rutin hewan berkaki empat yang keras kepala. Kadang, kebenaran memang jauh lebih aneh, dan jauh lebih biasa, daripada yang kita bayangkan.
+
+---
+**Illustration:** "A slightly stressed village chief (Pak Bejo) looking bewilderedly at a large, obviously fake ancient stone tablet propped up in front of his simple village hall. The tablet has crude carvings of a vaguely boar-like creature wearing a tiny football helmet and some nonsensical 'ancient' script. In the background, a group of actual wild boars are nonchalantly munching on prize-winning pumpkins from a nearby garden, completely ignoring the 'sacred' stone. One boar is casually scratching its back against the tablet. The scene has a bright, slightly chaotic, rural Indonesian setting."

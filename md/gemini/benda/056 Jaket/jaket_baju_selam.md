@@ -1,0 +1,48 @@
+# Misteri Hidrofobik Tingkat Lanjut
+
+## Akuisisi Garmen Ajaib
+
+Barnaby Buttercup (nama yang, dalam retrospeksi, terasa kurang maskulin untuk seorang pria yang menghabiskan sebagian besar waktunya menghindari embun) memiliki ketakutan irasional yang mendalam terhadap segala sesuatu yang bahkan samar-samar menyerupai air. Bukan ketakutan akan tenggelam atau badai tsunami—itu terlalu dramatis dan kurang personal. Fobianya lebih kepada sensasi lengket yang mengerikan dari setetes kondensasi di gelas minuman dingin, atau kengerian eksistensial dari handuk yang tidak sepenuhnya kering. Baginya, kelembapan adalah musuh peradaban nomor satu, sebuah ancaman licik yang menyusup ke dalam pori-pori kehidupan sehari-hari.
+
+Pencariannya akan kekeringan absolut membawanya ke sudut-sudut tergelap internet, melewati forum-forum penggemar silika gel dan grup dukungan bagi mereka yang trauma oleh genangan air. Hingga pada suatu Kamis pagi yang mengancam gerimis, dia menemukan situs web berkilauan bernama "Tekno-Garmen Kuantum Nexus". Di antara iklan celana panjang yang bisa mendeteksi kebohongan dan syal yang bisa menerjemahkan gonggongan anjing, matanya tertuju pada sebuah mahakarya: Jaket "Atacama Personal" Seri 7.
+
+Deskripsinya adalah simfoni hiperbola teknobabel yang memusingkan. "Memanfaatkan medan defleksi hidrodinamik sub-molekuler," bunyinya, "jaket ini tidak menolak air, ia *meniadakan konsep kebasahan* dalam radius operasionalnya. Dilengkapi dengan prosesor mikro-iklim internal yang menjaga tingkat kelembapan nol absolut di sekitar pemakai." Garansi menjanjikan "pengalaman kekeringan setara dengan berjalan di permukaan matahari bagian dalam, tanpa efek terbakar yang tidak menyenangkan." Barnaby, yang imajinasinya kini dipenuhi visi berjalan menembus hujan badai tanpa setetes pun menyentuhnya, segera mengklik "Beli Sekarang", mengabaikan harga yang setara dengan PDB sebuah negara kecil di Pasifik.
+
+## Efek Samping Tak Terduga
+
+Paket tiba dalam sebuah peti logam yang disegel dengan baut-baut heksagonal dan dihiasi peringatan dalam setidaknya dua belas bahasa intergalaksi yang tidak dikenal. Di dalamnya, terlipat rapi, adalah jaket berwarna krem pucat yang tampak sangat biasa. Manualnya, setebal batu bata, tampaknya ditulis oleh komite filsuf yang mabuk berat, dengan bab-bab seperti "Paradoks Kuantum Kekeringan" dan "Implikasi Ontologis dari Nol Persen Kelembapan". Barnaby, mengikuti tradisi umat manusia sejak penemuan roda, melemparkan manual itu ke sudut ruangan.
+
+Dia mengenakan jaket itu. Seketika, udara di sekelilingnya terasa aneh—kering, statis, dan sedikit berderak, seolah-olah atmosfer lokalnya baru saja disetrika. Dia melangkah keluar ke halaman belakang, di mana sistem irigasi otomatisnya baru saja mulai menyiram petunia kesayangannya. Hasilnya spektakuler. Tetesan air yang meluncur ke arahnya berhenti mendadak di udara, sekitar satu meter jauhnya, lalu menguap dengan desisan lembut, meninggalkan aroma ozon yang samar dan sedikit bau seperti sirkuit terbakar. Barnaby tertawa penuh kemenangan. Perangnya melawan kelembapan akhirnya dimenangkan!
+
+Namun, kemenangan itu berumur pendek. Membuat kopi pagi menjadi sebuah tantangan baru. Uap dari cangkir kopinya membentuk kubah tak terlihat di sekitar jaket, menolak untuk mendekat. Dia harus minum kopinya menggunakan sedotan ekstra panjang yang biasanya dia gunakan untuk menyedot debu di bawah sofa. Lebih buruk lagi, tanaman hiasnya mulai layu secara dramatis setiap kali dia berjalan melewatinya, daun-daunnya mengerut seolah-olah baru saja melihat hantu gurun pasir.
+
+Masalah sebenarnya muncul saat dia memutuskan untuk mandi. Dia berpikir, dengan cerdas, untuk melepas jaketnya *sebelum* masuk ke kamar mandi. Namun, saat dia melangkah melintasi ambang pintu kamar mandi yang lembap, medan defleksi jaket yang masih aktif (rupanya perlu waktu untuk "mendingin") bereaksi hebat terhadap perubahan kelembapan mendadak. Terjadi ledakan udara kering yang mendorongnya mundur dengan kekuatan yang mengejutkan, membuatnya terlempar kembali ke lorong dan mendarat di tumpukan cucian kotor. Mandi hari itu dibatalkan.
+
+## Solusi yang Lebih Basah
+
+Hari berikutnya membawa komplikasi baru. Tingkat kelembapan udara pagi itu, menurut aplikasi cuaca di ponselnya, mencapai 78.4% (tingkat yang oleh Barnaby dianggap setara dengan tinggal di dalam paru-paru ikan paus). Saat dia mencoba bangkit dari tempat tidur, sesuatu yang aneh terjadi. Kakinya tidak menyentuh lantai. Faktanya, seluruh tubuhnya—terbungkus dalam Jaket Atacama Personal—melayang sekitar setengah meter di atas permukaan karpet.
+
+Tampaknya, pada tingkat kelembapan tertentu, medan defleksi hidrodinamik sub-molekuler itu tidak hanya meniadakan kebasahan tetapi juga berinteraksi aneh dengan medan gravitasi lokal, menciptakan efek daya apung yang tidak diinginkan. Barnaby kini menjadi balon udara manusia yang sangat kering. Dia mencoba meraih gagang pintu, tetapi setiap gerakan hanya membuatnya berputar perlahan di udara seperti daun kering tertiup angin.
+
+Dalam keputusasaannya, matanya tertuju pada artefak lain dari perang salib anti-basahnya: Baju Selam Eksplorasi Palung Mariana "Kedap Total" model Nautilus XII. Dia membelinya beberapa bulan lalu dari katalog surplus militer angkatan laut yang sudah bangkrut, berpikir itu mungkin berguna untuk memperbaiki keran bocor di ruang bawah tanah. Baju selam itu, terbuat dari paduan titanium-keramik berwarna abu-abu kusam dan dilengkapi helm observasi berkubah tebal, berdiri tegak di sudut kamarnya, memancarkan aura ketidakpraktisan yang mengesankan.
+
+Sebuah ide yang sangat buruk, tetapi satu-satunya yang tersedia, terbentuk di benak Barnaby yang mulai pusing karena berputar. Baju selam itu pasti berat. Sangat berat. Mungkin cukup berat untuk menetralkan efek anti-gravitasi jaket terkutuk itu.
+
+Dengan serangkaian manuver udara yang tidak anggun—melibatkan banyak pantulan dari dinding dan langit-langit serta beberapa kata kasar yang ditujukan kepada Isaac Newton—Barnaby berhasil mencapai baju selam itu. Memasuki baju selam sambil melayang adalah pengalaman yang sebanding dengan mencoba memasukkan kucing yang sangat marah ke dalam botol susu. Setelah perjuangan epik yang membuatnya berkeringat (keringat yang segera diuapkan oleh jaket di dalamnya), dia akhirnya berhasil menyegel dirinya di dalam baju selam Nautilus XII.
+
+Dia jatuh ke lantai dengan bunyi *gedebuk* yang menggema. Gravitasi kembali berkuasa. Namun, dia sekarang terperangkap di dalam penjara logamnya sendiri. Di luar, jaket Atacama terus bekerja, menciptakan zona kekeringan absolut di dalam baju selam yang sudah kedap udara. Sensasinya mirip seperti dipanggang perlahan di dalam oven konveksi sambil mengenakan lapisan pakaian musim dingin.
+
+## Kebenaran yang Sedikit Lembap
+
+Dalam keheningan yang pengap dan panas di dalam helmnya, Barnaby memutuskan sudah waktunya menghadapi iblisnya: manual jaket. Dengan susah payah, menggunakan penjepit barbekyu yang kebetulan ada di dekatnya, dia berhasil mengambil buku tebal itu. Dia menemukan bagian dalam Bahasa Inggris (terselip di antara bab tentang etiket makan malam alien dan panduan perbaikan reaktor warp mini).
+
+Setelah beberapa saat membaca dengan saksama (dan berkeringat deras), kebenaran yang mengerikan terungkap. Jaket Atacama Personal Seri 7 *tidak pernah* dimaksudkan untuk pasar konsumen. Itu adalah bagian dari seragam eksperimental yang dirancang untuk tim terraforming yang bekerja di bulan-bulan gas raksasa dengan atmosfer amonia korosif. "Nol persen kelembapan" adalah untuk mencegah seragam larut dalam hitungan detik. Efek anti-gravitasi adalah bug yang tidak terdokumentasi yang terjadi ketika medan defleksi berinteraksi dengan medan magnet planet berbasis silikon seperti Bumi.
+
+Adapun baju selam Nautilus XII? Lampiran kecil di bagian belakang manual (ditulis dalam kode biner yang dapat dibaca mesin) mengungkapkan bahwa baju selam itu adalah perangkat penahanan darurat untuk spesimen biologis berbahaya yang ditemukan di ventilasi hidrotermal laut dalam. Beratnya yang ekstrem dan lapisannya yang tebal bukan untuk tekanan air, tetapi untuk menahan ledakan bio-energi atau tentakel yang meronta-ronta.
+
+Barnaby kini duduk di lantai kamarnya, terbungkus jaket anti-amonia luar angkasa di dalam baju selam penahan monster laut dalam. Dia 100% kering, tidak diragukan lagi. Dia juga tidak bisa bergerak, nyaris tidak bisa bernapas, dan memiliki peluang bagus untuk mati karena sengatan panas sebelum makan siang.
+
+Ironi situasi itu begitu pekat hingga hampir bisa dirasakan—sebuah sensasi yang, pikir Barnaby dengan getir, setidaknya tidak lembap. Mungkin, hanya mungkin, sedikit basah di sana-sini bukanlah akhir dunia. Dia mulai bertanya-tanya apakah Tekno-Garmen Kuantum Nexus memiliki kebijakan pengembalian yang mencakup "produk secara tidak sengaja mengubah Anda menjadi balon udara kering yang terperangkap dalam baju selam monster laut". Itu mungkin tidak tercakup dalam garansi standar.
+
+---
+**Illustration:** "A man floating horizontally near the ceiling of a suburban bedroom, awkwardly encased in a bulky, grey deep-sea diving suit (Nautilus XII model) over a beige jacket. He's desperately trying to read a ridiculously thick technical manual using long barbecue tongs. The room looks slightly distorted due to the anti-gravity effect, with small objects like pencils hovering nearby. The overall mood is comedic desperation."

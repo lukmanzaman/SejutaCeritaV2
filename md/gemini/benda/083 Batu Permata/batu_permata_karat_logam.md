@@ -1,0 +1,48 @@
+# Hikayat Karat Keramat dan Kilau Kesumat
+
+## Kota yang Terlalu Bersih untuk Kebaikan Sendiri
+
+Kota Klirong adalah sebuah anomali geografis dan, terus terang saja, sosial. Terletak terjepit di antara pabrik acar terbesar se-provinsi dan tempat pembuangan akhir ban bekas yang secara misterius selalu berbau seperti lavender, Klirong membanggakan dirinya bukan pada pemandangan alamnya (yang sebagian besar tertutup kabut acar asam) atau udaranya (yang, mari kita jujur, memerlukan filter industri hanya untuk dianggap ‘hirup-able’), melainkan pada tingkat kekilapan logamnya yang obsesif. Di Klirong, gagang pintu yang sedikit kusam adalah skandal, pagar besi yang menunjukkan tanda-tanda oksidasi adalah alasan untuk rapat darurat dewan kota, dan karat… oh, jangan mulai bicara soal karat. Karat adalah kata empat huruf yang diucapkan dengan nada berbisik penuh kengerian, seolah-olah menyebut namanya saja bisa membuat sendok teh Anda berubah menjadi serbuk coklat kemerahan.
+
+Di tengah masyarakat yang mengagungkan semir logam dan membenci entropi ini, hiduplah Barnaby "Besi" Baskoro. Barnaby, bagi standar Klirong, adalah seorang pemberontak, seorang paria, seorang… yah, seorang pria yang mengoleksi karat. Ya, Anda tidak salah baca. Di apartemennya yang remang-remang, yang sengaja ia biarkan lembab dengan humidifier yang disetel ke 'Rawa Amazon', Barnaby merawat koleksi artefak berkaratnya dengan cinta yang biasanya hanya diperuntukkan bagi anak anjing atau saham yang sedang naik daun. Baginya, bercak oranye, coklat, dan bahkan kehijauan pada logam bukanlah aib, melainkan patina waktu, sidik jari kimia, sebuah puisi visual tentang ketidakkekalan yang indah. Tentu saja, dia tidak pernah mengatakan ini keras-keras di depan umum. Di Klirong, mengakui kekaguman pada karat sama saja dengan mengaku menikmati pajak atau menyukai musik akordeon polka.
+
+## Batu yang Membawa Berkah (Bagi Sebagian Kecil Orang)
+
+Kehidupan Barnaby yang relatif tenang (jika menggosok pipa berkarat dengan sikat gigi bekas bisa disebut tenang) berubah drastis ketika sebuah batu permata aneh ditemukan di taman kota. Batu itu, sebuah opal api raksasa dengan kilauan oranye-merah yang membingungkan, ditemukan oleh petugas kebersihan taman yang awalnya mengira itu adalah sisa makan siang kari yang membatu. Setelah dibersihkan (dengan lima jenis semir logam berbeda, tentu saja), batu itu dipajang di alun-alun kota sebagai simbol baru kemakmuran Klirong – atau setidaknya, sebagai sesuatu yang cukup mengkilap untuk dipamerkan.
+
+Namun, keanehan dimulai segera setelah batu itu, yang dijuluki "Kilau Klirong", dipasang. Logam di sekitarnya – bangku taman, tiang lampu, bahkan ritsleting celana orang yang kebetulan duduk terlalu dekat – mulai menunjukkan bercak karat dengan kecepatan yang mengkhawatirkan. Bukan sembarang karat kusam biasa, tetapi karat dengan warna-warna cerah yang hampir psikedelik: oranye menyala, ungu pekat, bahkan biru elektrik. Kepanikan, seperti yang sering terjadi di Klirong jika menyangkut noda, menyebar lebih cepat dari diskon roti kemarin sore di supermarket ujung jalan, yang mana penyebarannya sudah cukup mengkhawatirkan bagi standar epidemiologi roti tawar.
+
+## Profesor Melawan Patina
+
+Panggung utama kepanikan ini segera diduduki oleh Profesor Reginald Kilap, ahli gemologi lokal dan presiden seumur hidup Klub Anti-Oksidasi Klirong. Profesor Kilap, seorang pria kurus dengan kacamata yang selalu tampak baru dipoles dan keyakinan teguh bahwa karat adalah bentuk fisik dari kemalasan moral, segera menyatakan "Kilau Klirong" sebagai biang keladi.
+
+"Jelas sekali!" serunya dalam sebuah konferensi pers darurat, sambil menunjuk-nunjuk batu itu dengan tongkat penunjuk berlapis krom. "Batu ini memancarkan apa yang saya sebut sebagai 'radiasi feroksidatif maligna'! Molekul besinya, ketika terstimulasi oleh matriks silika hidrat amorf batu ini, memasuki kondisi hiper-oksidasi spontan! Ini sains dasar, orang-orang!"
+
+Tidak ada yang mengerti apa artinya itu, tetapi kedengarannya cukup ilmiah dan menakutkan untuk membuat semua orang semakin panik. Tuntutan untuk menghancurkan, melenyapkan, atau setidaknya menyemir batu itu sampai tidak berwarna lagi menggema di seluruh kota.
+
+Sementara itu, Barnaby Baskoro menyaksikan semua ini dengan perasaan campur aduk. Di satu sisi, dia ngeri melihat massa yang histeris ingin menghancurkan sesuatu hanya karena berbeda (dan, dalam kasus ini, menyebabkan munculnya spesimen karat yang sangat indah). Di sisi lain, dia diam-diam sangat gembira. Karat berwarna ungu? Biru elektrik? Ini adalah penemuan abad ini dalam dunia koleksi karat! Dia mulai menyelinap keluar malam-malam, bukan untuk berbuat jahat, tetapi untuk dengan hati-hati mengikis sampel karat baru yang eksotis dari berbagai permukaan logam menggunakan spatula kue mini.
+
+Dia juga mulai menyebarkan desas-desus tandingan, sekadar untuk mengacaukan suasana. "Saya dengar ini semua karena polusi dari pabrik acar," bisiknya pada tetangganya. "Asam asetat di udara bereaksi dengan ion logam bebas, tahu?" Atau, "Ini pasti ulah burung camar. Mereka membawa garam laut ke daratan." Teorinya tidak masuk akal, tapi cukup untuk membuat beberapa orang ragu dan memberi Barnaby lebih banyak waktu untuk 'penelitian' malam harinya.
+
+## Kebenaran yang Mengecewakan (dan Agak Lengket)
+
+Situasi memuncak ketika Walikota Licin, seorang pria yang karirnya dibangun di atas janji "Klirong Lebih Berkilau", mengumumkan solusi akhir: seluruh kota akan disemprot dengan produk anti-karat terbaru dan terhebat, "Kilap Maksimal!", sebuah produk yang kebetulan diproduksi oleh perusahaan milik sepupu jauhnya. Profesor Kilap mendukung penuh inisiatif ini, bahkan ikut serta dalam demonstrasi penyemprotan pertama di alun-alun.
+
+Barnaby, yang mengamati dari kejauhan (sambil memegang toples kecil berisi sampel karat ungu), merasakan ada sesuatu yang tidak beres. Dia ingat melihat beberapa kaleng "Kilap Maksimal!" yang dibuang di dekat taman beberapa hari *sebelum* batu permata itu ditemukan. Dia juga ingat petugas kebersihan mengeluh bahwa semprotan baru itu membuat tangan mereka terasa aneh dan lengket.
+
+Dengan firasat buruk yang jarang ia rasakan (biasanya firasatnya hanya seputar kapan pipa ledeng di kamar mandinya akan bocor lagi), Barnaby menyelinap ke gudang penyimpanan kota tempat kaleng-kaleng "Kilap Maksimal!" disimpan. Dengan menggunakan keahliannya dalam membuka kunci berkarat (sebuah keterampilan yang mengejutkan berguna), dia berhasil masuk dan mengambil satu kaleng sampel.
+
+Di apartemennya yang remang-remang, di bawah cahaya lampu neon yang berkedip-kedip, Barnaby melakukan eksperimen sederhana. Dia menyemprotkan sedikit "Kilap Maksimal!" ke sepotong seng tua. Alih-alih melindunginya, cairan itu justru mengeluarkan desisan pelan dan dalam hitungan detik, seng itu ditutupi lapisan karat berwarna oranye-ungu yang kini begitu familiar.
+
+Kebenarannya, seperti yang sering terjadi, jauh lebih konyol dan kurang dramatis daripada radiasi feroksidatif maligna. "Kilap Maksimal!" ternyata memiliki formula yang salah racik. Alih-alih mencegah karat, salah satu bahan kimianya (kemungkinan besar zat pengental yang murah) bertindak sebagai katalisator super untuk jenis oksidasi tertentu, menciptakan karat berwarna-warni yang spektakuler namun tidak diinginkan. Batu permata itu? Hanya kebetulan yang tidak beruntung, berada di tempat yang sering disemprot atau dekat kaleng yang bocor.
+
+## Epilog yang Sedikit Berkilau dan Banyak Berkarat
+
+Barnaby, dalam sebuah tindakan yang tidak biasa baginya, memutuskan untuk membocorkan temuannya – secara anonim, tentu saja, melalui selebaran yang dicetak buruk dan disebarkan di malam hari. Skandal "KilapGate" mengguncang Klirong. Profesor Kilap menghilang dari peredaran, kabarnya pindah ke daerah terpencil untuk mempelajari lumut (yang setidaknya tidak berkarat). Walikota Licin berhasil mempertahankan jabatannya, tetapi reputasinya sedikit ternoda (seperti gagang pintu yang belum disemir).
+
+Produksi "Kilap Maksimal!" dihentikan, dan karat berwarna-warni perlahan menghilang dari kota, digantikan oleh kusamnya logam biasa yang membosankan. Kota Klirong kembali menjadi dirinya yang terobsesi pada kilap, meskipun sedikit lebih waspada terhadap produk pembersih baru.
+
+Dan Barnaby? Dia duduk di apartemennya, tersenyum puas. Koleksi karatnya kini memiliki beberapa spesimen paling langka dan berwarna-warni di dunia. Dia bahkan berhasil menyelundupkan "Kilau Klirong" keluar dari gudang barang bukti kota (jangan tanya bagaimana) dan kini menggunakannya sebagai pemberat kertas yang sangat indah di atas tumpukan katalog lelang karatnya. Terkadang, dia memoles batu itu sedikit, bukan karena menyukai kilapnya, tetapi karena kontrasnya membuat karat di sekelilingnya terlihat lebih megah. Di Klirong, mungkin hanya Barnaby yang mengerti bahwa terkadang, keindahan sejati terletak pada ketidaksempurnaan yang berwarna-warni.
+
+---
+**Illustration:** "A slightly dishevelled middle-aged man in a tweed jacket (Barnaby) lovingly admiring a patch of vibrant orange-purple rust on a doorknob with a magnifying glass, while in the chaotic background, a frantic academic type (Professor Kilap) scrubs a small bronze statue with a slice of bread, and a slick politician (Mayor Licin) nervously wipes his brow with a microfiber cloth. The town square looks obsessively polished except for the spreading rust patches. Whimsical, slightly cynical British cartoon style."

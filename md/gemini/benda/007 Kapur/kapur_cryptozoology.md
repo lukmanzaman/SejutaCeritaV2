@@ -1,0 +1,44 @@
+# Catatan Kaki Kapur Kriptozoologi
+
+## Pengantar yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Nama saya Barnaby Saputra, tapi panggil saja Barn. Saya adalah Asisten Junior Kurator Bidang Palaeo-Administratif dan Manajemen Debu di Museum Sejarah Alam & Keanehan Lokal Kota Ini (nama resminya agak lebih panjang dan membosankan, jadi kita singkat saja). Pekerjaan saya sebagian besar melibatkan memastikan fosil gigi berang-berang prasejarah tidak tertukar dengan kerikil biasa dan bahwa debu di diorama zaman es tetap terlihat otentik—tugas yang membutuhkan ketelitian tingkat tinggi dan toleransi terhadap kebosanan yang nyaris supranatural. Namun, di balik fasad arsip dan katalogisasi, saya menyimpan sebuah keyakinan—sebuah teori agung yang menghubungkan dua bidang studi yang tampaknya tidak berhubungan sama sekali: kapur tulis dan kriptozoologi.
+
+Ya, Anda tidak salah baca. Kapur. Benda putih (atau kadang berwarna-warni, jika Anda suka yang mewah) yang digunakan guru untuk mencorat-coret papan tulis dan oleh anak-anak untuk menggambar roket yang bentuknya lebih mirip wortel di trotoar. Dan kriptozoologi, studi tentang makhluk-makhluk legendaris atau tersembunyi yang keberadaannya belum diakui secara ilmiah, seperti Bigfoot, Nessie, atau, dalam kasus lokal kita, sesuatu yang jauh lebih aneh dan, terus terang, lebih berkapur.
+
+## Misteri Serbuk Putih dan Jejak Kaki yang Ganjil
+
+Semuanya dimulai beberapa bulan lalu. Barang-barang kecil mulai hilang dari meja staf—penghapus, klip kertas, sesekali sebungkus biskuit jahe. Awalnya kami menyalahkan tikus, tapi tikus macam apa yang meninggalkan jejak serbuk kapur halus di tempat kejadian? Kemudian, Pak Ujang, penjaga malam kami yang terhormat—seorang pria yang filosofi hidupnya tampaknya berkisar pada tidur siang strategis dan keyakinan bahwa semua suara aneh adalah "angin"—mulai melaporkan penampakan.
+
+"Semalam saya lihat lagi, Barn," katanya suatu pagi, matanya menyipit seolah mencoba mengingat mimpi yang samar. "Besar... atau mungkin kecil? Agak bersisik, tapi juga berbulu di bagian kuping. Jalannya... nah, itu yang aneh. Kayak kepiting lagi senam aerobik. Dan dia ninggalin ini." Pak Ujang menunjuk gumpalan serbuk kapur di dekat kerangka Diplodocus.
+
+Deskripsi Pak Ujang berubah setiap kali dia bercerita. Suatu hari makhluk itu "seperti biawak pakai topi fedora," hari berikutnya "mirip koala tapi bisa terbang rendah," dan pernah sekali dia bersumpah melihat "udang raksasa naik sepeda roda tiga mini." Satu-satunya konstanta adalah serbuk kapur. Dan bukan sembarang kapur. Setelah analisis mendalam (yang melibatkan saya menjilat sedikit serbuk itu saat tidak ada yang melihat—rasanya, terus terang, mengecewakan), saya yakin itu adalah kapur merek "Gajah Terbang."
+
+## Obsesi Kapur dan Skeptisisme Kuratorial
+
+Kapur "Gajah Terbang" bukan kapur biasa. Itu adalah legenda di kalangan penggemar alat tulis purba (ya, kami ada). Diproduksi oleh perusahaan kecil yang bangkrut di tahun 70-an, kapur ini terkenal karena kepadatannya yang luar biasa dan warnanya yang putih cemerlang, nyaris membutakan. Museum kami kebetulan memiliki stok terakhir yang diketahui ada, sumbangan dari seorang kolektor eksentrik bernama Profesor Alistair Finch—seorang pria yang juga menghabiskan kekayaannya untuk mendanai ekspedisi mencari "Cacing Tanah Bernyanyi" di Kalimantan, yang tentu saja berakhir dengan timnya hanya menemukan banyak sekali cacing tanah biasa yang, sejauh ini, menolak untuk bernyanyi.
+
+Teori saya sederhana: Makhluk kriptid yang berkeliaran di museum—kita sebut saja *Kapurornis Nocturnus*—tertarik secara magnetis, atau mungkin secara kimiawi, pada komposisi unik kapur "Gajah Terbang." Mungkin ia memakannya sebagai suplemen kalsium eksotis? Atau menggunakannya untuk menandai wilayah? Atau mungkin ia hanya makhluk dengan selera estetika yang sangat spesifik?
+
+Tentu saja, atasan saya, Dr. Isabella Pratiwi, seorang wanita yang rasionalitasnya begitu kuat hingga bisa membengkokkan sendok hanya dengan tatapan skeptis, menganggap teori saya omong kosong. "Barnaby," katanya suatu hari, nadanya setajam pecahan obsidian, "fokusmu adalah mengkatalog ulang koleksi amonit periode Kapur. Bukan mengejar fantasi tentang monster yang terobsesi kapur. Lagipula, serbuk itu mungkin hanya dari... yah, dari kapur biasa yang dipakai petugas kebersihan."
+
+"Tapi ini 'Gajah Terbang', Dok! Teksturnya beda! Dan petugas kebersihan kita pakai merek 'Pelangi Ceria' yang mudah rapuh!" bantah saya, mungkin dengan semangat yang sedikit berlebihan.
+
+Dr. Pratiwi hanya menghela napas, jenis helaan napas yang biasanya diperuntukkan bagi orang yang mencoba menjelaskan relativitas umum kepada seekor hamster. "Kerjakan saja tugasmu, Barnaby."
+
+## Perangkap Kapur dan Kebenaran yang Mengecewakan (Tapi Tetap Aneh)
+
+Saya tidak menyerah. Jika sains arus utama menolak saya, saya akan menempuh jalur independen. Malam itu, dengan berbekal sekotak penuh kapur "Gajah Terbang" yang saya 'pinjam' dari ruang penyimpanan artefak minor, saya memasang perangkap. Bukan perangkap sungguhan dengan jaring atau lubang, tentu saja. Itu akan merusak lantai marmer museum yang bersejarah. Perangkap saya lebih bersifat psikologis—dan berkapur. Saya menaburkan garis-garis kapur strategis di lorong paleontologi, menciptakan pola geometris rumit yang, menurut buku teori kriptozoologi obskur yang saya temukan di toko buku bekas, seharusnya menarik perhatian entitas nokturnal berbasis kalsium karbonat.
+
+Saya bersembunyi di balik replika Archaeopteryx, jantung berdebar kencang karena antisipasi dan mungkin sedikit karena kafein dari enam cangkir kopi instan. Jam berdetak melewati tengah malam. Sunyi. Lalu, saya mendengarnya. Suara langkah kaki yang lembut, diselingi suara gesekan ritmis... suara kapur di atas lantai.
+
+Sesosok bayangan muncul dari balik kerangka Stegosaurus. Tidak bersisik, tidak berbulu aneh, tidak naik sepeda roda tiga. Sosok itu... Dr. Isabella Pratiwi.
+
+Dia berjalan pelan, matanya setengah terpejam, dalam keadaan yang jelas-jelas *sleepwalking*. Di tangannya, tergenggam sebatang kapur "Gajah Terbang." Dengan gerakan yang anehnya anggun, dia mulai menggambar di lantai—bukan sembarang coretan, tapi diagram anatomi yang sangat detail dari... sesuatu yang tampak seperti persilangan antara gurita dan burung dodo, lengkap dengan label-label dalam bahasa Latin yang tampak dibuat-buat. *Viscera Tentaculata*, *Os Cranium Absurdum*. Dia menggambar dengan konsentrasi penuh, sesekali berhenti untuk mengagumi karyanya, lalu melanjutkan, meninggalkan jejak serbuk kapur di belakangnya.
+
+Ternyata, "makhluk kriptid" itu adalah kurator museum kami yang sangat rasional, yang diam-diam memiliki kebiasaan berjalan sambil tidur yang sangat artistik dan spesifik pada kapur warisan kakeknya (Profesor Alistair Finch, tentu saja). Dan Pak Ujang? Ketika dikonfrontasi keesokan harinya (setelah Dr. Pratiwi terbangun dengan kebingungan di tengah 'sarang' kapurnya), dia mengaku hanya mengarang cerita karena malam-malamnya terasa "agak sepi" dan deskripsi makhluknya didasarkan pada kombinasi acak dari acara dokumenter alam dan poster film B yang pernah dilihatnya.
+
+Jadi, tidak ada *Kapurornis Nocturnus*. Hanya seorang ilmuwan yang stres dengan mimpi buruk anatomi dan seorang penjaga malam yang kesepian. Kekecewaan menyelimuti saya seperti debu museum yang tebal. Namun, saat saya membantu Dr. Pratiwi (yang wajahnya memerah padam) membersihkan lantai, saya memperhatikan sesuatu pada kapur "Gajah Terbang" yang tersisa. Ada ukiran sangat kecil di pangkalnya, nyaris tak terlihat. Bukan logo Gajah Terbang. Itu... simbol aneh yang tidak saya kenali. Mungkin hanya cacat produksi. Mungkin. Tapi entah kenapa, rasanya kapur itu *memperhatikan* saya. Atau mungkin itu hanya efek kurang tidur dan terlalu banyak teori konspirasi kapur. Siapa tahu? Di museum ini, batas antara yang biasa dan yang benar-benar aneh seringkali setipis selembar kertas arsip.
+
+---
+**Illustration:** "A highly detailed, slightly cartoonish illustration in the style of Quentin Blake meets anatomical drawings. In the dimly lit hall of a natural history museum, surrounded by dinosaur skeletons, a stern-looking woman in pajamas (Dr. Pratiwi) is sleepwalking and intensely drawing a bizarre, nonsensical anatomical diagram of a mythical creature (part octopus, part dodo bird) on the marble floor using a large piece of glowing white chalk. A nervous-looking young man (Barnaby) peeks from behind a fossil display, holding a box labeled 'Gajah Terbang Chalk - Extremely Rare!'. A sleepy, bored-looking night guard (Pak Ujang) yawns widely in the background near a Diplodocus leg. The overall mood is absurdly serious yet comical."

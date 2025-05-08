@@ -1,0 +1,48 @@
+# Manifesto Kapur yang Terlupakan
+
+### Kedatangan Sang Pengganti dan Teka-teki Permukaan Hitam
+
+Barnaby Clutterbuck bukanlah tipe orang yang mudah terkejut. Setidaknya, itulah yang selalu ia yakinkan pada dirinya sendiri setiap pagi sebelum meneguk kopi instan yang rasanya seperti harapan yang telah lama pupus. Namun, hari pertamanya sebagai guru sejarah pengganti di Akademi Persiapan Unggul St. Fibula (sebuah nama yang terdengar jauh lebih megah daripada kondisi bangunannya yang sedikit miring ke kiri) berhasil menguji batas ketidakmudahterkejutannya. Masalahnya bukan pada murid-murid yang tampak normal-normal saja dalam kebosanan remaja mereka, bukan pula pada Kepala Sekolah Agnes Periwinkle yang berkomunikasi utamanya melalui memo internal bercap "SANGAT SEGERA SEKALI", melainkan pada papan tulis di Kelas 3B.
+
+Papan tulis itu sendiri tampak cukup biasa pada pandangan pertama: besar, hitam pekat, dibingkai kayu solid berwarna cokelat gelap yang tampak terlalu tua untuk gedung yang baru direnovasi (atau setidaknya, itulah klaim brosur sekolah yang mengkilap). Namun, di sudut kanan bawah, tergores sebuah simbol aneh yang tidak menyerupai huruf, angka, atau bahkan coretan iseng siswa. Simbol itu lebih mirip persilangan antara cumi-cumi yang sedang mencoba bermain suling dan diagram sirkuit yang digambar oleh seseorang yang sangat bingung. Barnaby mencoba menghapusnya, tetapi kapur seolah menolak bekerja sama di area itu, meninggalkan simbol tersebut tetap utuh dengan keangkuhan yang mengganggu. Ini adalah detail kecil, tentu saja, tetapi bagi Barnaby, seorang pria yang menyusun kaos kakinya berdasarkan hari dalam seminggu, detail kecil yang tidak pada tempatnya adalah awal dari potensi keruntuhan tatanan alam semesta.
+
+"Papan tulis standar, Tuan Clutterbuck," jawab Kepala Sekolah Periwinkle ketika Barnaby memberanikan diri bertanya, tanpa mengalihkan pandangan dari tumpukan formulir permintaan alat tulis baru yang tingginya menyaingi Menara Pisa versi kertas. "Sesuai dengan regulasi pengadaan barang inventaris sekolah nomor SK/XII/PB/1978, pasal 3, ayat 4b, sub-bagian 'Permukaan Tulis Vertikal Non-Elektronik'." Penjelasan itu sama sekali tidak membantu, malah menimbulkan lebih banyak pertanyaan, seperti mengapa regulasi tahun 1978 masih relevan dan apakah ada sub-bagian untuk permukaan tulis horizontal.
+
+### Investigasi Kayu dan Serbuk Gergaji Misterius
+
+Hari-hari berlalu. Barnaby mencoba fokus pada Revolusi Industri, Perang Dunia, dan mengapa topi Napoleon terlihat konyol, tetapi matanya selalu kembali ke sudut papan tulis itu. Simbol aneh itu sepertinya... berdenyut? Tidak, itu tidak mungkin. Pasti hanya efek pencahayaan atau kopi instan yang mulai berhalusinasi. Namun, kegelisahannya diperparah oleh observasi lain: semua perabotan kayu di sekolah – meja, kursi, pintu, bahkan gagang sapu yang selalu dibawa Pak Muldono, petugas kebersihan sekolah yang irit bicara – terbuat dari jenis kayu yang sama dengan bingkai papan tulis. Kayu itu memiliki serat yang aneh, berputar-putar seperti sidik jari kosmik, dan mengeluarkan aroma samar seperti hutan pinus setelah hujan gerimis dicampur sedikit aroma roti panggang yang terlalu lama di oven.
+
+Pak Muldono sendiri adalah teka-teki berjalan. Dia muncul entah dari mana, menyapu tumpukan serbuk gergaji halus yang selalu ada di sudut-sudut koridor (meskipun tidak ada aktivitas pertukangan yang terlihat), dan menjawab pertanyaan dengan gumaman yang ambigu. Ketika Barnaby bertanya tentang kayu itu, Pak Muldono hanya mengangkat bahu, menyapu lebih keras, dan bergumam, "Kayu dengar, Tuan. Kayu ingat."
+
+Didorong oleh rasa penasaran yang kini mengalahkan kecintaannya pada keteraturan, Barnaby mengambil sampel kecil serutan kayu dari bawah meja guru (sebuah tindakan yang membuatnya merasa seperti mata-mata kelas teri) dan mengirimkannya melalui jasa kurir burung merpati terlatih (layanan internet sekolah sedang mengalami "gangguan tupai kabel musiman") ke Profesor Alistair Woodknot, seorang dendrologis semi-pensiunan yang dikenal eksentrik dan tinggal di pedalaman hutan.
+
+Jawaban Profesor Woodknot datang beberapa hari kemudian, tertulis di selembar kulit kayu (karena ia kehabisan kertas dan menganggap email "kurang otentik"): "Spesimen menarik, Tuan Clutterbuck! Ini *Lignum Absurdia*, spesies yang dianggap punah seratus tahun lalu! Legenda menyebut kayu ini memiliki resonansi simpatik terhadap emosi kolektif di sekitarnya. Omong kosong, tentu saja. Tapi seratnya memang indah, bukan? Bagus untuk membuat kotak tembakau."
+
+### Pengungkapan Papan Manifesto
+
+Resonansi simpatik? Emosi kolektif? Barnaby merasa otaknya mulai menyerupai telur orak-arik. Informasi ini, alih-alih menjelaskan, malah membuka pintu ke koridor kebingungan yang lebih panjang. Dia memutuskan untuk menghadapi sumber potensial semua jawaban (atau setidaknya sumber serbuk gergaji): Pak Muldono.
+
+Setelah dibujuk dengan sebungkus biskuit jahe favoritnya, Pak Muldono akhirnya buka mulut, meskipun suaranya tetap lirih seolah takut didengar oleh gagang sapunya. "Itu bukan papan tulis biasa, Tuan," bisiknya, mata tuanya menatap lekat pada simbol di sudut papan. "Itu Papan Manifesto. Pusatnya."
+
+Menurut Pak Muldono, pendiri sekolah ini, seorang industrialis kayu bernama Ebenezer Splinterwick yang sedikit gila, percaya bahwa lingkungan fisik dapat secara halus membentuk jiwa penghuninya. Dia membangun seluruh sekolah menggunakan *Lignum Absurdia* dengan teori bahwa kayu itu akan menyerap semua energi negatif – frustrasi ujian, kebosanan pelajaran, keluhan tentang makanan kantin – dan mengubahnya menjadi semacam harmoni pasif. Teori yang bagus, kecuali kayu itu punya efek samping.
+
+"Semua keluhan, semua gerutuan, semua harapan pupus... kayu menyerapnya," lanjut Pak Muldono. "Dan Papan Manifesto... dia menunjukkannya." Simbol aneh itu, ternyata, adalah akumulasi visual dari ribuan keluhan tak terucap selama puluhan tahun. Representasi grafis dari kolektif "Aduh, Senin lagi," "Saya tidak mengerti aljabar," dan "Apakah bel istirahat rusak?". Goresan itu adalah semacam grafiti jiwa.
+
+Informasi ini menghantam Barnaby seperti ensiklopedia yang dijatuhkan dari lantai tiga. Semua kegelisahannya, semua observasi aneh, kini terlihat dalam cahaya yang sama sekali baru. Papan tulis itu bukan sekadar alat bantu mengajar; itu adalah barometer emosional sekolah. Meja dan kursi bukan sekadar perabotan; mereka adalah spons psikis. Dan Pak Muldono bukan sekadar petugas kebersihan; dia adalah penjaga rahasia kayu yang absurd.
+
+### Ledakan Kapur dan Kesimpulan yang Tidak Memuaskan
+
+Puncak dari kegilaan ini terjadi pada hari Kamis sore, saat ujian matematika dadakan diumumkan. Seorang siswa bernama Kevin, yang tampaknya memiliki hubungan yang sangat buruk dengan angka, menatap papan tulis dengan intensitas putus asa yang begitu kuat hingga simbol di sudut papan mulai bergetar hebat. Tiba-tiba, dengan suara 'POOF!' yang lebih mirip bantal sofa bersin daripada ledakan, simbol itu meletus, menyemburkan awan kapur berwarna pelangi ke seluruh kelas. Kapur itu tidak jatuh begitu saja; ia melayang di udara, membentuk rumus-rumus matematika yang rumit namun salah secara spektakuler (seperti π = 3 persis, atau √-1 = ikan teri).
+
+Kekacauan pun terjadi. Siswa-siswa berteriak (sebagian karena takut, sebagian karena gembira ujian dibatalkan). Kepala Sekolah Periwinkle muncul, wajahnya lebih merah dari tinta koreksi, menuntut penjelasan dan Formulir Laporan Insiden Darurat Bencana Kapur (rangkap lima, tentu saja).
+
+Di tengah kebingungan, Pak Muldono dengan tenang menyerahkan sebatang kapur putih bersih kepada Barnaby. "Tulis permintaan maaf," bisiknya. "Yang tulus. Atas nama semua orang."
+
+Dengan ragu, Barnaby mendekati Papan Manifesto yang kini tenang namun tertutup debu kapur warna-warni. Dia menulis, "Kami mohon maaf atas semua keluhan, stres, dan kebingungan rumus. Kami akan mencoba lebih baik (mungkin)." Ajaibnya, atau mungkin hanya kebetulan yang sangat tepat waktu, sisa-sisa kapur di udara perlahan turun dan simbol di sudut papan kembali tenang, meskipun tampak sedikit lebih besar dari sebelumnya.
+
+Kepala Sekolah Periwinkle, setelah melihat kerumitan birokrasi yang terlibat dalam melaporkan "ledakan kapur simpatik yang dipicu oleh stres matematika", memutuskan bahwa insiden itu lebih baik diklasifikasikan sebagai "gangguan ventilasi ringan" dan kembali mengurus audit pengadaan penjepit kertas.
+
+Barnaby Clutterbuck menyelesaikan hari itu dengan perasaan aneh. Dia selamat dari hari pertamanya, bahkan minggu-minggu pertamanya. Dia telah mengungkap rahasia kayu aneh dan papan tulis yang bisa ngambek. Dia sekarang memandang meja gurunya bukan sebagai seonggok kayu mati, tetapi sebagai pendengar setia keluh kesahnya tentang kopi instan. Mungkin mengajar sejarah tidak akan pernah sama lagi. Dan mungkin, hanya mungkin, itu bukan hal yang buruk. Setidaknya, lebih menarik daripada menyusun kaos kaki.
+
+---
+**Illustration:** "A bewildered, slightly disheveled teacher in a tweed jacket staring in disbelief at a large, dark wooden blackboard inside a classroom. Multicolored chalk dust erupts from a weird symbol in the corner of the blackboard, forming floating, hilariously incorrect mathematical equations like '2+2 = fish'. Students are in comical states of panic and amusement. In the background, a stern-looking headmistress is nearly buried under a mountain of paperwork, while an old janitor nonchalantly sweeps up inexplicable piles of sawdust nearby. The scene has a quirky, absurd British humor vibe."

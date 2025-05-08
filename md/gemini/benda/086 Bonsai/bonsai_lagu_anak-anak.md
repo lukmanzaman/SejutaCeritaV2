@@ -1,0 +1,44 @@
+# Senandung Dahan Kerdil
+
+## Tentang Tetangga dan Tragedi Tanaman
+
+Barnaby Buttercup menganggap dirinya seorang pria dengan kesabaran yang setidaknya setingkat di atas rata-rata jamur tiram. Namun, kesabaran itu sedang diuji hingga ke batas molekulernya oleh kombinasi dua hal: kondisi kesehatan pohon bonsai kesayangannya yang berusia 75 tahun, Goliath, dan kebiasaan musikal tetangga sebelahnya, Nyonya Periwinkle. Goliath, sebuah Juniperus Chinensis yang bentuknya telah ia pahat dengan cinta dan pinset selama lima belas tahun terakhir hingga menyerupai miniatur pegunungan Alpen yang sedang merajuk, kini tampak lesu. Daun-daunnya terkulai seperti kumis seekor walrus yang baru saja diberitahu bahwa persediaan ikan favoritnya telah habis secara global.
+
+Sementara itu, Nyonya Periwinkle, seorang wanita yang tampaknya hidup dalam realitas di mana semua komunikasi verbal harus disalurkan melalui melodi lagu anak-anak yang dimodifikasi secara serampangan, terus-menerus bersenandung. Bukan sekadar bersenandung, tapi menyanyikan lirik-lirik ciptaannya sendiri dengan nada-nada yang sepertinya sengaja dipilih untuk mengganggu keseimbangan kosmik. Pagi itu, misalnya, ia sedang menyanyikan lagu "Naik-Naik ke Puncak Gunung" dengan lirik tentang betapa sulitnya mencari kaus kaki yang serasi, dinyanyikan dengan nada minor yang depresif. Barnaby yakin, seyakin ia bahwa pajak itu menyebalkan, bahwa frekuensi sonik yang dihasilkan oleh vokal Nyonya Periwinkle itulah yang menyebabkan Goliath merana.
+
+"Ini pasti sabotase sonik," gumam Barnaby pada Goliath, sambil dengan hati-hati memeriksa sehelai daun yang tampak lebih sedih dari biasanya. "Dia iri dengan simetrimu yang agung, keindahanmu yang terstruktur. Dia mencoba menghancurkan semangatmu dengan lagu tentang kehilangan kaus kaki." Goliath, tentu saja, tidak menjawab, karena ia adalah pohon. Tapi Barnaby merasa ada getaran pemahaman di antara mereka.
+
+## Investigasi Interpersonal dan Intrik Hortikultura
+
+Berbekal tekad seorang detektif swasta yang dibayar per jam (meskipun dalam kasus ini ia tidak dibayar sama sekali dan hanya didorong oleh keputusasaan), Barnaby memulai penyelidikannya. Langkah pertama adalah mencoba melindungi Goliath dari serangan akustik. Ia mencoba memasangkan penyumbat telinga kapas kecil di dahan-dahan Goliath, sebuah tindakan yang membuatnya merasa sangat konyol dan mungkin sedikit gila. Hasilnya nihil, kecuali beberapa semut yang tampak kebingungan mencoba menggunakan kapas itu sebagai kasur.
+
+Langkah kedua adalah konsultasi. Ia menghubungi satu-satunya "Psikiater Bonsai" yang bisa ia temukan di buku telepon (yang ternyata adalah seorang pria bernama Kevin yang juga menjalankan bisnis reparasi mesin pemotong rumput). Kevin mendengarkan keluhan Barnaby dengan saksama melalui telepon, sesekali menyela dengan suara gerinda. Sarannya? "Coba ajak bonsai Anda bicara. Mungkin dia hanya kesepian. Atau coba pupuk baru. Yang warna biru biasanya bagus." Barnaby menutup telepon dengan perasaan bahwa ia baru saja membuang-buang pulsa dan sel-sel otaknya.
+
+Frustrasi, Barnaby kembali mengamati Goliath. Kali ini, ia memperhatikan sesuatu yang aneh. Di beberapa helai daun, ada pola-pola kecil yang hampir tak terlihat. Bentuknya... aneh. Seperti... not balok mini? Atau mungkin hanya kotoran burung puyuh yang artistik? Ia mengabaikannya, menganggapnya sebagai tipuan mata atau efek samping dari kurang tidur akibat terlalu khawatir. Ia kembali fokus pada Nyonya Periwinkle. Hari itu, wanita itu menyanyikan "Balonku Ada Lima", tapi liriknya diubah menjadi daftar belanjaan yang panjang, dinyanyikan dengan tempo *allegro* yang panik. "Pasti ini," pikir Barnaby. "Ketidakstabilan ritmis ini pasti mengganggu *chi* pohonku!"
+
+Ia bahkan mencoba mengonfrontasi Nyonya Periwinkle secara tidak langsung. "Hari yang indah untuk berkebun, bukan, Nyonya?" sapanya, berusaha terdengar ramah.
+Nyonya Periwinkle, yang sedang memangkas bunga petunianya yang juga tampak agak muram, menoleh dan menyanyikan balasan dengan nada "Twinkle Twinkle Little Star": *"Oh yaaa, tetanggaaa... Tapi awan kelabuuu... Mungkin akan hujannn... Atau mungkin tiddaakkk..."*
+Barnaby menyerah. Berbicara dengan Nyonya Periwinkle sama efektifnya dengan mencoba mengajari ikan mas bermain catur.
+
+## Sebuah Penemuan Jamur dan Jawabannya
+
+Merasa buntu, Barnaby memutuskan untuk melakukan riset mendalam di perpustakaan lokal, sebuah bangunan kuno yang berbau debu dan pengetahuan yang terlupakan. Ia membenamkan diri dalam buku-buku tentang hortikultura, mikologi, dan bahkan akustik tanaman (sebuah bidang studi yang ternyata benar-benar ada, meskipun hanya diisi oleh tiga peneliti eksentrik di Finlandia). Setelah berjam-jam menelusuri teks-teks berdebu, ia menemukan sebuah catatan kaki kecil di buku berjudul "Flora Aneh dan Fauna Lebih Aneh Lagi".
+
+Catatan kaki itu merujuk pada sebuah spesies jamur parasit yang sangat langka: *Mycosonus melodicus*. Jamur ini, menurut teks tersebut, memiliki metabolisme yang unik. Ia tidak memakan materi organik secara langsung, melainkan menyerap energi dari getaran suara dengan frekuensi dan pola melodi yang sangat spesifik. Dan pola yang paling disukainya? Melodi lagu anak-anak yang dinyanyikan *sumbang* atau dengan modifikasi lirik dan nada yang signifikan. Jamur ini melepaskan spora mikroskopis ke udara, menempel pada tanaman inang, dan secara perlahan menyedot energi kehidupan tanaman tersebut, seringkali meninggalkan residu berpola yang samar-samar menyerupai... not balok.
+
+Semuanya tiba-tiba menjadi jelas. Pola di daun Goliath! Kelesuan pohon itu! Keadaan petunia Nyonya Periwinkle yang juga menyedihkan! Nyonya Periwinkle bukanlah penjahat sonik; dia adalah inang tak sadar, seorang petani jamur parasit akustik yang tidak disengaja! Lagu-lagunya yang sumbang dan dimodifikasi adalah pupuk sonik bagi *Mycosonus melodicus*. Barnaby telah fokus pada Nyonya Periwinkle sebagai sumber masalah (sebuah umpan palsu yang lezat), padahal masalah sebenarnya adalah organisme mikroskopis yang berpesta pora karena selera musik wanita itu yang buruk. Informasi ini mengubah segalanya; setiap interaksi, setiap lagu sumbang, kini memiliki makna yang sama sekali baru dan jauh lebih menyeramkan (secara hortikultura).
+
+## Harmoni Penyembuhan dan Harapan Hortikultura
+
+Sekarang Barnaby tahu musuh sebenarnya. Bukan Nyonya Periwinkle, tapi jamur pemakan melodi. Buku itu juga menyebutkan cara membasminya: paparan pada harmoni sonik yang murni dan stabil. Lagu anak-anak standar yang dinyanyikan dengan *benar* dan tanpa modifikasi lirik konon bisa mengganggu siklus hidup jamur tersebut.
+
+Dengan pengetahuan baru ini, Barnaby mengambil napas dalam-dalam. Ia berdiri di depan Goliath, memejamkan mata, dan mulai menyanyikan "Cicak Cicak di Dinding" dengan nada paling murni dan tempo paling stabil yang bisa ia kerahkan. Suaranya, sejujurnya, tidak lebih baik dari Nyonya Periwinkle, tapi setidaknya ia mengikuti melodi aslinya.
+
+Awalnya tidak terjadi apa-apa. Lalu, ia melihatnya. Pola-pola kecil di daun Goliath tampak bergetar, kemudian perlahan memudar, seolah-olah cat air yang terkena hujan. Ia terus bernyanyi, lagu demi lagu, "Pelangi Pelangi", "Bintang Kecil", "Topi Saya Bundar" – repertoar lengkap masa kecilnya.
+
+Nyonya Periwinkle, yang sedang menyanyikan lagu tentang pajak penghasilan dengan nada "Kalau Kau Suka Hati Tepuk Tangan", berhenti sejenak, tampak bingung oleh konser dadakan Barnaby. Ia melihat ke arah petunianya, lalu ke arah Goliath, lalu kembali ke Barnaby yang sedang berkeringat menyanyikan lagu anak-anak. Entah bagaimana, wanita itu tampaknya mengerti. Ia mengangguk pelan, lalu mulai bersenandung – kali ini bukan lagu anak-anak, melainkan melodi instrumental yang tenang dan tanpa lirik.
+
+Perlahan tapi pasti, selama beberapa hari berikutnya, Goliath mulai menunjukkan tanda-tanda pemulihan. Daun-daunnya mulai tegak kembali, warnanya lebih cerah. Barnaby merasa lega, meskipun sedikit trauma karena harus menyanyikan begitu banyak lagu anak-anak. Hubungannya dengan Nyonya Periwinkle juga membaik; mereka sekarang bertukar anggukan sopan, sebuah kemajuan signifikan dari komunikasi satu arah berbasis lagu. Barnaby bahkan mulai berpikir, mungkin sedikit harmoni, bahkan yang dipaksakan, bisa menyembuhkan lebih dari sekadar pohon bonsai. Mungkin juga bisa menyembuhkan hubungan antar tetangga, asalkan tidak ada yang mulai menyanyikan lagu tentang pajak lagi.
+
+---
+**Illustration:** "A slightly panicked man in gardening gloves desperately singing 'Twinkle Twinkle Little Star' perfectly in tune towards a sickly-looking bonsai tree on a pedestal. Tiny, faded musical notes are peeling off the bonsai's leaves. Next door, a quirky elderly woman looks confused while gently humming a Barry Manilow tune to her equally sad-looking petunia plant. The style should be whimsical and slightly absurd, reminiscent of British humorous book covers."

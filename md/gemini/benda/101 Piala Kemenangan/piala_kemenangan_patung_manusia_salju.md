@@ -1,0 +1,46 @@
+# Trofi Dingin Kepala Batu
+
+## Urusan Salju yang Terlambat Mencair
+
+Barnaby Puttergill, Asisten Deputi Urusan Hal-Hal Musiman yang Tidak Mendesak di Kotapraja Lower Fenwick, sedang mengalami hari yang buruk. Bukan jenis hari buruk di mana kopi Anda tumpah ke laporan penting atau atasan Anda tiba-tiba ingat nama Anda setelah enam bulan, tapi jenis hari buruk yang lebih bersifat meteorologis dan, terus terang, jauh lebih menyebalkan. Masalahnya adalah musim semi. Atau lebih tepatnya, ketiadaannya.
+
+Kalender bersikeras bahwa ini adalah akhir April, waktu ketika bunga seharusnya mulai mempertimbangkan untuk mekar dan burung-burung kembali dari liburan musim dingin mereka yang tampaknya sangat mewah. Namun, Lower Fenwick masih diselimuti hawa dingin yang menusuk, seolah musim dingin memutuskan untuk memperpanjang masa tinggalnya tanpa pemberitahuan, seperti kerabat jauh yang muncul di depan pintu Anda dengan tiga koper dan ekspresi penuh harap. Penyebabnya, menurut konsensus lokal yang anehnya bulat, adalah Si Putih Keras Kepala.
+
+Si Putih Keras Kepala bukanlah nama politisi lokal yang keras kepala (meskipun Lower Fenwick punya beberapa), melainkan patung manusia salju pemenang Kontes Manusia Salju Tahunan ke-117. Berdiri dengan angkuh—atau setidaknya sedingin es—di alun-alun kota, ia menolak untuk melakukan apa yang seharusnya dilakukan manusia salju pada akhir April: mencair dengan anggun menjadi genangan air yang menyedihkan. Di sebelahnya, berkilauan dingin di bawah sinar matahari yang tampak ragu-ragu, adalah Piala Kemenangan Atas Ketidakpastian Musim Dingin, hadiah utama kontes tersebut.
+
+Masalahnya, menurut Peraturan Daerah Kotapraja Lower Fenwick Bab 7, Sub-bagian 12, Paragraf 3a (revisi 1888), "Awal Resmi Musim Semi" secara hukum terkait langsung dengan "pelelehan total dan menyeluruh dari entitas beku pemenang Kontes Manusia Salju Tahunan". Dengan kata lain, selama Si Putih Keras Kepala tetap berdiri kokoh, Lower Fenwick secara teknis masih terjebak dalam musim dingin abadi yang birokratis. Dan tugas Barnaby, sebagai Asisten Deputi Urusan Hal-Hal Musiman yang Tidak Mendesak (yang tiba-tiba menjadi sangat mendesak), adalah "memfasilitasi transisi musiman yang tertunda."
+
+## Upaya Birokratis Melawan Kebekuan
+
+Pendekatan pertama Barnaby, seperti biasa, adalah melalui jalur administrasi. Ia dengan cermat menyusun "Pemberitahuan Perintah Pelelehan Segera" dan mencoba menyerahkannya kepada Si Putih Keras Kepala. Manusia salju itu, tidak mengejutkan, tidak memberikan tanggapan, atau bahkan tanda terima. Upaya Barnaby berikutnya adalah mengajukan permintaan anggaran darurat untuk "Alat Pemanas Atmosfer Skala Besar" (yang pada dasarnya adalah pengering rambut raksasa), tetapi ditolak oleh Departemen Keuangan dengan alasan "pengeluaran yang tidak perlu untuk manipulasi iklim spekulatif."
+
+Frustrasi, Barnaby memutuskan untuk berkonsultasi dengan satu-satunya otoritas lokal dalam hal tradisi aneh dan peraturan usang: Agnes Periwinkle. Agnes, seorang wanita dengan usia yang tidak dapat ditentukan dan kecenderungan untuk memakai terlalu banyak bros sekaligus, adalah penjaga arsip kota dan sumber pengetahuan tentang segala hal mulai dari resep acar bit abad ke-19 hingga protokol yang benar untuk menenangkan tupai yang marah.
+
+"Ah, Piala dan Manusia Salju," gumam Agnes, matanya bersinar di balik kacamata tebalnya. "Ini bukan sekadar kontes, Tuan Puttergill. Ini adalah ritual kuno. Dulu, kita harus menenangkan... yah, sebut saja 'entitas dingin' yang tinggal di bawah lapisan es. Piala itu sendiri tidak ajaib, tentu saja tidak. Tapi *keyakinan* bahwa piala itu menstabilkan pemenang, itulah kuncinya. Semacam plasebo termodinamika."
+
+Agnes kemudian mulai menjelaskan teori rumit yang melibatkan garis ley, frekuensi resonansi wortel, dan pentingnya simetri dalam konstruksi salju. "Lihat kancingnya?" tanya Agnes, menunjuk ke arah Si Putih Keras Kepala. "Yang satu kancing mantel standar, yang satu lagi... yah, sepertinya kancing dari celana pelaut. Ketidakseimbangan ini, menurut catatan kaki di buku harian Walikota Phileas Grumbles tahun 1892, bisa menjadi 'titik kerentanan' atau 'celah kosmik'. Tapi siapa yang percaya catatan kaki lagi zaman sekarang?"
+
+Barnaby, yang otaknya mulai terasa seperti es serut, mencoba fokus pada piala itu. Mungkin jika piala itu dipindahkan, keyakinan kolektif akan goyah, dan manusia salju itu akan menyerah pada tekanan musim semi. Dia mencoba mengangkat piala itu, tetapi benda itu menempel kuat ke tanah beku di sebelah Si Putih Keras Kepala, seolah dilas oleh embun beku yang sangat gigih. Ini jelas jalan buntu. Atau, seperti yang akan dicatat Barnaby dalam laporannya, "upaya realokasi artefak seremonial terhambat oleh adhesi kriogenik yang tidak terduga."
+
+Warga kota lainnya juga mencoba membantu, dengan hasil yang sama menyedihkannya. Paduan suara gereja menyanyikan lagu-lagu musim panas dengan penuh semangat di depan manusia salju itu, berharap nada-nada ceria akan melelehkannya (hasilnya hanya beberapa anggota paduan suara yang masuk angin). Beberapa anak mencoba memantulkan sinar matahari ke arahnya menggunakan cermin saku, yang hanya membuat Si Putih Keras Kepala tampak sedikit lebih berkilau. Seseorang bahkan mencoba menawarinya secangkir cokelat panas, yang langsung membeku menjadi lapisan cokelat aneh di sisinya.
+
+## Kancing Menuju Kehangatan
+
+Barnaby berdiri di depan Si Putih Keras Kepala, merasakan keputusasaan yang dingin merayapinya. Musim semi tertahan, karirnya dipertaruhkan, dan semua itu karena sebongkah salju yang terlalu kompeten dan sepasang kancing yang tidak serasi. Kancing... Tunggu sebentar.
+
+Dia teringat gumaman Agnes tentang simetri dan catatan kaki Walikota Grumbles. Itu konyol, tentu saja. Sepenuhnya tidak rasional. Tapi pada titik ini, rasionalitas telah meninggalkan gedung, mungkin mencari iklim yang lebih hangat. Barnaby merogoh sakunya. Kebetulan sekali, salah satu kancing mantelnya sendiri baru saja lepas pagi itu. Dan kancing itu... hampir identik dengan kancing mantel yang lebih besar pada Si Putih Keras Kepala.
+
+Sebuah ide gila, sebuah tindakan birokrasi yang absurd, mulai terbentuk di benaknya. Dengan kesungguhan seorang pria yang tidak punya pilihan lain, Barnaby kembali ke kantornya dan menghabiskan dua puluh menit berikutnya mengisi "Formulir Permintaan Penggantian Kancing Rangka Tiga untuk Patung Musiman," lengkap dengan diagram skematik dan justifikasi kebutuhan mendesak.
+
+Berbekal formulir yang disetujui (oleh dirinya sendiri, karena tidak ada orang lain yang cukup peduli atau bingung untuk menolaknya) dan kancing mantelnya, Barnaby kembali ke alun-alun. Dengan hati-hati, seolah sedang menjinakkan bom yang sangat dingin, dia mencabut kancing celana pelaut yang lebih kecil dari dada Si Putih Keras Kepala dan menggantinya dengan kancing mantelnya. Sekarang, kedua mata kancing itu identik. Simetris. Seimbang.
+
+Hening sejenak. Lalu, terdengar bunyi *plink* yang samar dan hampir tidak kentara. Anehnya, suara itu bukan berasal dari manusia salju, melainkan dari Piala Kemenangan di sebelahnya. Piala itu sedikit bergoyang, lalu terlepas dari cengkeraman es di tanah. Pada saat yang hampir bersamaan, hembusan angin hangat yang jelas terasa menyapu alun-alun. Si Putih Keras Kepala tidak langsung runtuh dalam genangan dramatis, tetapi tetesan air yang jelas mulai mengalir dari hidung wortelnya dengan kecepatan yang jauh lebih meyakinkan.
+
+## Musim Semi yang Sedikit Terlambat
+
+Barnaby menatap pemandangan itu, tercengang tapi entah bagaimana merasa puas. Dia telah menang. Bukan melawan salju, tapi melawan absurditas birokrasi dan tradisi kuno melalui absurditas birokrasi yang lebih besar. Dia kembali ke kantornya dan menulis laporan akhir: "Transisi Musiman Berhasil Difasilitasi Melalui Harmonisasi Simetris Ikonografi Musiman via Rektifikasi Kancing. Direkomendasikan Amandemen Peraturan Daerah untuk Memasukkan Pemeriksaan Kesesuaian Kancing Wajib."
+
+Musim semi akhirnya tiba di Lower Fenwick, sedikit terlambat dan mungkin sedikit bingung mengapa kedatangannya bergantung pada sepasang kancing. Barnaby menerima pujian resmi untuk "Pemecahan Masalah Inovatif dalam Kondisi Iklim yang Merugikan," meskipun tidak ada seorang pun, termasuk Barnaby sendiri, yang bisa menjelaskan *bagaimana* tepatnya itu berhasil. Agnes Periwinkle hanya tersenyum penuh arti, menggumamkan sesuatu tentang kekuatan pernak-pernik yang tepat dalam menjaga keseimbangan kosmik. Dan sejak saat itu, Kontes Manusia Salju Tahunan Lower Fenwick memiliki aturan tambahan yang sangat spesifik tentang jenis dan kesamaan kancing yang harus digunakan. Karena di Lower Fenwick, Anda tidak pernah tahu kapan detail kecil bisa menahan seluruh musim sebagai sandera.
+
+---
+**Illustration:** "A slightly panicked looking bureaucrat in an ill-fitting suit, Barnaby Puttergill, meticulously replacing a mismatched button eye on a stubborn snowman with a perfectly matching button using tweezers, while the 'Trophy of Victory Over Wintery Uncertainty' next to it visibly loosens from the icy ground, all under a hesitant sun in a late spring setting. Agnes Periwinkle watches approvingly in the background, adjusting one of her many brooches."

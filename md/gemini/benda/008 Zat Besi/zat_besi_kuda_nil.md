@@ -1,0 +1,42 @@
+# Misteri Anemia dan Mamalia Air Tawar Gempal
+
+## Di Mana Zat Besi Bertemu Binatang Berkulit Tebal
+
+Barnaby Finch adalah tipe pria yang sarapannya terdiri dari sereal yang diperkaya zat besi ganda, jus jeruk yang diperas di atas sendok besi (untuk penyerapan maksimal, katanya), dan renungan mendalam tentang kadar feritin rata-rata populasi komuter pinggiran kota. Bekerja di Departemen Kesehatan Lingkungan dan Hewan Peliharaan Eksotis—sebuah entitas birokrasi yang namanya terdengar seperti hasil kompromi antara pecinta kucing dan ahli limbah industri—memberinya platform, walau agak reyot, untuk menyalurkan obsesinya pada mineral esensial tersebut.
+
+Masalah terbaru yang mengganggu tidur Barnaby (selain mimpi buruk tentang karat) adalah lonjakan misterius kasus anemia ringan di Distrik Melati, sebuah area perumahan yang terkenal karena tamannya yang terawat sempurna dan keheningannya yang nyaris mencurigakan. Penduduknya tiba-tiba merasa lesu, pucat, dan memiliki keinginan aneh untuk menjilat pagar besi. Barnaby yakin ini adalah krisis zat besi berskala mikro. Ia sudah menyiapkan presentasi PowerPoint setebal 80 slide tentang bahaya kekurangan hemoglobin.
+
+Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan sering kali membingungkan, memutuskan untuk menambahkan kerutan pada plot. Di tengah kepanikan Barnaby tentang eritrosit yang menyusut, muncul laporan—awalnya dianggap sebagai lelucon atau halusinasi massal akibat terlalu banyak menonton dokumenter alam—tentang seekor kuda nil. Bukan sembarang kuda nil, tapi seekor kuda nil *dewasa*, berukuran penuh, yang entah bagaimana caranya telah menjadikan kolam teratai di taman utama Distrik Melati sebagai tempat tinggal barunya. Teori tentang asal-usulnya berkisar dari pelarian sirkus hingga kesalahan pengiriman kargo eksotis (seseorang memesan flamingo plastik, tapi malah dapat mamalia seberat dua ton). Kuda nil ini, yang oleh penduduk setempat dijuluki "Harold" (karena tampak seperti pria paruh baya yang bosan menunggu istrinya selesai berbelanja), terlihat sama lesunya dengan para penderita anemia. Ia lebih banyak menguap daripada berendam.
+
+## Pertemuan Dua Filsafat yang Berbeda
+
+Dalam misinya untuk menyelamatkan Distrik Melati dari cengkeraman defisiensi zat besi, Barnaby, berbekal brosur informatif dan sampel bayam organik, berpapasan dengan sosok eksentrik di tepi kolam Harold. Pria itu, yang memperkenalkan diri sebagai Reginald Puddlewick, "Konsultan Perilaku Kuda Nil Lepas dan Pengamat Fenomena Basah," sedang mencoba menenangkan Harold dengan memainkan nada-nada sumbang pada okarina berbentuk ikan buntal.
+
+"Anemia, katamu?" Reginald mendengus, setelah Barnaby menjelaskan teorinya. "Omong kosong. Makhluk agung ini tidak kekurangan zat besi. Dia kekurangan *joie de vivre*! Kehilangan percikan eksistensialnya! Jiwanya kering kerontang seperti dasar sungai di musim kemarau."
+
+Barnaby, yang menganggap *joie de vivre* sebagai konsep yang tidak dapat diukur dan oleh karena itu tidak relevan secara ilmiah, mencoba menawarkan seikat kangkung kepada Harold. Kuda nil itu hanya menatapnya dengan mata yang menyiratkan kebosanan kosmik, lalu menguap begitu lebar hingga Barnaby bisa melihat sisa sarapan daun eceng gondoknya. Reginald, di sisi lain, mulai membacakan puisi haiku tentang kegembiraan berkubang di lumpur hangat. Harold merespons dengan mengeluarkan suara dengkuran rendah yang bisa diartikan sebagai "Tolong hentikan" atau "Apakah ada camilan?". Sulit untuk memastikannya.
+
+## Birokrasi Mengambil Alih (dan Memesan Kopi)
+
+Berita tentang kuda nil yang murung dan penduduk yang anemis akhirnya sampai ke telinga Ibu Agnes Periwinkle, kepala departemen Barnaby. Ibu Periwinkle adalah seorang wanita yang efisiensinya berbanding terbalik dengan jumlah kata yang diucapkannya per hari. Setelah menerima memo setebal tiga halaman (yang intinya bisa diringkas menjadi "Ada kuda nil. Urus."), dia segera membentuk "Satuan Tugas Penanganan Mamalia Air Tawar Gempal Tak Diundang," atau STPMATGTD.
+
+Rapat perdana STPMATGTD berlangsung selama tiga jam. Hasilnya? Keputusan bulat untuk memesan kopi dan kue sus, pembentukan tiga sub-komite (Sub-Komite Logistik Penangkapan, Sub-Komite Hubungan Masyarakat dan Pengendalian Rumor Kuda Nil, dan Sub-Komite Desain Kaos Seragam Satgas), dan penjadwalan rapat berikutnya. Masalah kuda nil dan anemia tetap menggantung di udara, seperti bau samar ikan lele di ruang rapat ber-AC.
+
+## Sebuah Terobosan Ilmiah yang Aneh (dan Sedikit Bau)
+
+Frustrasi oleh kelambanan birokrasi dan kegagalan okarina Reginald, Barnaby mengubur dirinya dalam jurnal-jurnal ilmiah yang lebih obskur dari menu restoran vegan di Antartika. Di sanalah, dalam sebuah artikel tentang metabolisme wombat yang stres, dia menemukan catatan kaki yang mengubah segalanya. Catatan itu, ditulis oleh seorang peneliti Australia yang tampaknya memiliki terlalu banyak waktu luang, menyebutkan fenomena langka: mamalia besar tertentu, ketika mengalami stres berkepanjangan atau kebosanan ekstrem (seperti terjebak di taman pinggiran kota alih-alih sungai Zambezi), dapat melepaskan feromon unik melalui kelenjar keringat mereka. Feromon ini, dalam kondisi atmosferik yang tepat—misalnya, kelembaban tinggi dan sedikit angin, persis seperti pagi hari di Distrik Melati—dapat secara *temporer* dan *subtil* mengganggu kemampuan mamalia lain (termasuk manusia) di sekitarnya untuk menyerap zat besi secara efisien dari makanan mereka.
+
+Eureka! Atau lebih tepatnya, "Astaga, ini aneh sekali!" Harold si Kuda Nil, dalam kebosanannya yang monumental, tanpa sadar telah mengubah Distrik Melati menjadi zona rendah zat besi melalui emisi feromon stresnya. Dia adalah biang keladi anemia, bukan karena niat jahat, tapi karena dia benar-benar, sangat, *sangat* bosan. Reginald benar tentang *joie de vivre*, hanya saja dia tidak tahu betapa literalnya efek kekurangan *joie de vivre* itu.
+
+## Solusi yang Lebih Aneh dari Masalahnya
+
+Berbekal penemuan baru ini, Barnaby mendekati Reginald. "Feromon penghambat zat besi!" seru Barnaby. Reginald mengangguk perlahan. "Ah, ya. Puisi kimiawi dari jiwa yang resah. Masuk akal."
+
+Menyadari bahwa suplemen zat besi massal atau jaring raksasa tidak akan mengatasi akar masalah (yaitu, kuda nil yang suntuk), Reginald memutuskan pendekatan baru. Dia menukar okarinanya dengan trombon tua yang dipinjamnya dari keponakannya. Malam itu, di bawah cahaya bulan purnama yang tampak sama terkejutnya dengan penduduk Distrik Melati, Reginald memainkan melodi jazz blues yang lembut dan penuh perasaan di tepi kolam. Dia menyelanya dengan membacakan ulasan bintang lima tentang rawa-rawa ideal dari edisi terbaru majalah "Habitat Hippopotamus Internasional."
+
+Anehnya, Harold merespons. Kepalanya terangkat. Telinganya bergerak-gerak mengikuti irama trombon. Dia mengeluarkan suara gemuruh rendah yang kali ini jelas bukan keluhan. Perlahan, kabut feromon tak terlihat di atas Distrik Melati mulai menipis. Keesokan paginya, warga melaporkan merasa sedikit lebih berenergi, dan keinginan untuk menjilat pagar besi berkurang secara signifikan.
+
+Harold akhirnya dipindahkan ke suaka margasatwa beberapa minggu kemudian, sebuah operasi yang melibatkan tim STPMATGTD (yang lebih sibuk memperbarui status media sosial mereka daripada membantu), sebuah derek industri, lima galon pelumas berbahan dasar alga, dan banyak sekali teriakan instruksi yang saling bertentangan. Barnaby menerima anggukan singkat dari Ibu Periwinkle, penghargaan tertinggi di departemen itu. Reginald Puddlewick menjadi bintang tamu di acara bincang-bincang pagi, mempromosikan bukunya "Harmoni Hewani: Menemukan Ketenangan Batin Bersama Mamalia Menguap." Distrik Melati kembali normal, meskipun sesekali, di pagi yang berkabut, beberapa penduduk bersumpah masih bisa mencium bau samar kuda nil yang sedang bosan.
+
+---
+**Illustration:** "A bored-looking hippopotamus wearing tiny reading glasses is half-submerged in a ridiculously small ornamental pond in a suburban park. Beside the pond, a man in a tweed jacket (Barnaby) nervously holds out a spinach leaf, while another man with wild hair (Reginald) plays a soulful jazz tune on a trombone towards the hippo. In the background, a group of clueless bureaucrats in ill-fitting 'STPMATGTD' t-shirts are taking selfies. The overall mood is absurdly calm despite the giant hippo."

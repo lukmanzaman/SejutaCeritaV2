@@ -1,0 +1,42 @@
+# Tabungan Gemetar Bola Berputar
+
+### Ihwal Celengan dan Kegelisahan yang Tidak Perlu
+
+Barnabas Pringgodani bukanlah tipe pria yang mudah gelisah. Ia bisa menghadapi tagihan listrik yang membengkak dengan ketenangan seorang biksu Zen, atau antrean di kantor pos yang meliuk seperti ular kekenyangan dengan kesabaran Ayub. Namun, ada satu hal yang bisa meruntuhkan benteng ketabahannya: Penelope. Penelope bukanlah kekasih gelapnya, bukan pula nama kucing kesayangannya yang hilang. Penelope adalah sebuah celengan terakota berbentuk babi, berwarna merah jambu pudar, dengan tatapan mata keramik yang kosong namun, bagi Barnabas, penuh makna.
+
+Masalahnya, Penelope sedang tidak baik-baik saja. Biasanya, koin-koin yang dimasukkan Barnabas ke dalam slot sempit di punggungnya akan meluncur turun dengan bunyi *plink-plonk* yang merdu dan memuaskan. Namun, beberapa hari terakhir, setiap koin yang coba dimasukkan Barnabas mendapat penolakan halus, seolah Penelope sedang diet ketat atau, lebih buruk lagi, memendam dendam kesumat terhadap denominasi rupiah tertentu. Selain itu, Penelope mulai mengeluarkan suara gemeretak aneh saat digoyangkan, bukan bunyi koin beradu yang familiar, melainkan sesuatu yang lebih mirip... kerikil di dalam kaleng biskuit kosong yang sedang diguncang oleh tupai hiperaktif.
+
+Bagi orang normal, ini mungkin pertanda bahwa celengan tersebut sudah penuh atau ada sesuatu yang menyumbat slotnya. Tapi Barnabas bukan orang normal jika menyangkut Penelope. Ia segera berkonsultasi dengan kitab sucinya: "Manual Prosedur Standar Pemeliharaan Celengan Terakota Seri-P (Edisi Revisi ke-7)". Buku setebal kamus telepon itu, yang sebagian besar isinya adalah diagram alir birokratis dan peringatan hukum dalam tiga bahasa, memiliki satu bab samar berjudul "Penanganan Anomali Akustik dan Penolakan Input Moneter". Setelah menelaah selama tiga jam, dibantu secangkir kopi kental dan kaca pembesar, Barnabas menemukan satu sub-pasal yang relevan: Pasal 117, Ayat 3b, yang menyatakan, "Dalam kasus disfungsi internal yang tidak teridentifikasi, disarankan melakukan 'Ritual Keseimbangan Kinetik Minor' untuk mereset matriks tabungan internal."
+
+"Ritual Keseimbangan Kinetik Minor," gumam Barnabas. Istilah itu terdengar sangat penting dan ilmiah. Setelah melakukan pencarian silang ke indeks manual yang tebalnya mengalahkan bantal sofa, ia menemukan definisinya: bermain bekel. Ya, permainan anak-anak yang melibatkan bola karet dan beberapa biji logam itu, entah bagaimana, dianggap sebagai solusi teknis untuk masalah celengan babinya. Logikanya mungkin sama bengkoknya dengan politisi yang baru terpilih, tapi manual itu tidak pernah salah (atau setidaknya, belum ada yang berhasil membuktikan kesalahannya dan selamat dari gugatan hukum dari Asosiasi Pecinta Terakota Nasional).
+
+### Pertarungan Sengit di Arena Bekel Kotamadya
+
+Masalah berikutnya: Barnabas tidak bisa sekadar bermain bekel sendirian di ruang tamu. Manual (Lampiran C, Sub-bagian Protokol Ritual) menegaskan bahwa ritual harus dilakukan dalam format kompetitif melawan "entitas eksternal yang kompeten" untuk memastikan "transferensi energi kinetik yang optimal". Ini berarti Barnabas harus mencari lawan.
+
+Pencarian lawan yang "kompeten" membawanya ke satu nama legendaris di dunia perbekelan lokal: Brenda Kapulaga. Brenda adalah mantan juara bekel tingkat kecamatan tiga kali berturut-turut di masa kecilnya, yang kini bekerja sebagai Kepala Pengawas Petugas Parkir Zona 3B. Reputasinya mendahuluinya: seorang wanita tanpa basa-basi dengan tatapan setajam elang dan pengetahuan ensiklopedis tentang Peraturan Bekel Internasional edisi 1978 (beserta seluruh amandemennya).
+
+Negosiasi untuk pertandingan berlangsung alot selama dua hari melalui serangkaian memo internal dan panggilan telepon yang menegangkan. Mereka memperdebatkan segalanya: jenis permukaan bermain (lantai keramik vs. karpet tipis), diameter bola bekel yang diizinkan (plus minus 0.5mm), hingga merk air mineral resmi untuk wasit. Akhirnya, disepakati pertandingan akan diadakan di Aula Serbaguna Kelurahan Mekar Jaya, diawasi oleh Pak Sutisna dari Asosiasi Pecinta Terakota Nasional (yang tampak lebih tertarik pada teka-teki silang di korannya daripada prospek menyaksikan permainan bekel). Penelope sendiri akan ditempatkan di meja khusus di sisi lapangan sebagai "Fokus Energetik Ritual".
+
+Barnabas datang membawa senjata andalannya: satu set bekel antik dari kuningan peninggalan nenek buyutnya, yang ia sebut "Konstelasi Orion". Set ini terdiri dari satu bola karet berwarna oranye pudar dan tujuh biji bekel berbentuk unik. Satu detail kecil, yang bahkan Barnabas sendiri jarang perhatikan, adalah adanya goresan tipis hampir tak terlihat di salah satu biji bekel berbentuk bintang segi lima. Sebuah cacat produksi minor yang selama ini dianggapnya tidak penting.
+
+### Manuver Kelereng Tergelincir dan Resolusi Keramik
+
+Pertandingan dimulai. Brenda bermain dengan presisi dingin seorang ahli bedah saraf yang sedang membedah kacang polong. Biji-biji bekel itu menari di bawah jemarinya yang cekatan, mematuhi setiap perintahnya seolah terhipnotis. Skor Brenda meroket, sementara Barnabas bermain gugup, tangannya sedikit gemetar, matanya terus melirik ke arah Penelope yang masih bergemeretak misterius di mejanya.
+
+Situasi tampak suram. Barnabas tertinggal jauh. Manual tidak menyebutkan apa yang terjadi jika ia kalah dalam ritual. Apakah Penelope akan meledak? Atau lebih buruk, mulai menagih bunga atas koin-koin yang pernah dimasukkan? Pikiran-pikiran buruk berkecamuk di kepalanya.
+
+Di ronde terakhir, dalam keputusasaan, Barnabas mengambil biji-biji bekel untuk lemparan penentuan. Secara kebetulan—atau mungkin takdir terakota—biji bekel dengan goresan kecil itu berada di posisi paling atas. Saat ia melemparkannya, goresan itu menyangkut sedikit di serat kain celananya, memberikan putaran ekstra yang tak terduga. Biji bekel itu mendarat di lantai dengan sudut aneh, memantul tak terduga, dan menyenggol dua biji bekel lain ke posisi yang—menurut Bab 42, Klausul 7, Paragraf C Peraturan Bekel Internasional 1978—dikenal sebagai "Formasi Kelereng Tergelincir Ganda Tak Sengaja", sebuah manuver langka yang secara otomatis memberikan kemenangan instan kepada pemain, terlepas dari skor sebelumnya.
+
+Keheningan melanda aula. Brenda ternganga, matanya membelalak tak percaya. Pak Sutisna menurunkan korannya, mengerutkan kening, lalu dengan enggan membuka buku peraturan setebal batu bata. Setelah lima menit membolak-balik halaman dengan jari telunjuk yang dibasahi ludah, ia mengumumkan dengan suara monoton, "Menurut peraturan... manuver tersebut sah. Barnabas Pringgodani dinyatakan sebagai pemenang."
+
+Brenda melolong protes, mengutip pasal-pasal obskur tentang "interferensi serat tekstil" dan "momentum putaran ilegal", tapi keputusan Pak Sutisna sudah final. Ia mengemasi buku peraturannya dan bergegas pergi, mungkin takut Brenda akan melemparkan bola bekel ke arahnya.
+
+Dengan langkah gemetar, Barnabas mendekati Penelope. Ia mengeluarkan koin seratus perak dari sakunya. Dengan doa singkat kepada dewa-dewi terakota (jika memang ada), ia memasukkan koin itu ke dalam slot.
+
+*Plink-plonk.*
+
+Bunyi yang merdu dan familiar itu kembali. Barnabas menggoyangkan Penelope dengan lembut. Suara gemeretak aneh itu hilang, digantikan oleh denting koin yang menenangkan. Ritual itu berhasil. Entah bagaimana, permainan bekel yang absurd, yang dimenangkan oleh kecelakaan akibat goresan kecil di biji kuningan tua, telah memperbaiki celengan babinya. Barnabas tidak tahu persis bagaimana atau mengapa, dan ia memutuskan bahwa itu tidak penting. Yang penting, Penelope sudah kembali normal, dan keseimbangan fiskal serta kosmiknya (setidaknya dalam lingkup rumah tangganya) telah pulih. Ia tersenyum puas, mengelus punggung keramik Penelope, siap untuk kembali menabung dengan ketenangan seorang pria yang baru saja memenangkan pertarungan eksistensial melawan celengan dan permainan masa kecil.
+
+---
+**Illustration:** "A slightly overweight, middle-aged man in overly formal clothes (Barnabas) nervously playing jackstones (bekel) on a community hall floor, opposite a stern-looking woman in a parking attendant supervisor uniform (Brenda). In the background, a terracotta piggy bank (Penelope) sits on a small table, vibrating slightly. An incredibly bored official (Pak Sutisna) looks up from his crossword puzzle with weary resignation. The style should be cartoonish, emphasizing the absurdity and the characters' expressions."

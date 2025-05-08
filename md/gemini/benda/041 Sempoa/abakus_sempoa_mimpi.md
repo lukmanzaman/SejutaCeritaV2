@@ -1,0 +1,81 @@
+# Petualangan Aritmetika Tidur Pak Basuki
+
+Pak Basuki Sempoa, seorang pensiunan juru hitung yang kini mendedikasikan hidupnya pada seni melipat kertas tisu bekas menjadi bentuk angsa yang meragukan secara anatomis, menemukan bahwa sempoa warisan kakek buyutnya memiliki fungsi sampingan yang tidak tercantum dalam buku manual manapun: memanipulasi dan mengkalkulasi mimpi. Petualangan aritmetika tidurnya membawanya pada pemahaman baru tentang angka, kesadaran, dan betapa merepotkannya jika mimpi tentang makan durian tanpa henti ternyata memiliki konsekuensi matematis di dunia nyata.
+
+## Babak Pertama: Kalibrasi Manik-Manik Kesadaran
+
+Semuanya dimulai pada suatu Selasa Kliwon yang lembap di Kota Kalkulasi, sebuah kota yang terkenal karena tata ruangnya yang secara mencurigakan mengikuti pola fraktal dan warganya yang gemar memperdebatkan probabilitas hujan menggunakan dadu bukan ramalan cuaca. Pak Basuki, setelah gagal untuk kelima kalinya menciptakan angsa tisu yang tidak tampak seperti ayam penyet abstrak, memutuskan untuk membersihkan gudang. Di sanalah ia menemukan pusaka keluarga: sebuah sempoa kayu jati tua, sedikit berdebu, dengan manik-manik yang warnanya sudah agak pudar, kecuali satu manik di baris kedua dari atas, kolom ketiga dari kanan, yang berwarna hijau kekuningan aneh dan mengeluarkan aroma samar seperti… durian matang?
+
+Awalnya Pak Basuki hanya membersihkannya sebagai pengisi waktu. Iseng, ia menggerakkan beberapa manik, menghitung ulang pengeluaran bulan lalu yang hasilnya tetap saja membuatnya ingin kembali bekerja. Malamnya, ia bermimpi. Bukan mimpi biasa tentang dikejar penagih utang sambil naik sepeda roda satu, tapi mimpi yang sangat terstruktur. Ia berada di sebuah pasar malam kosmik, di mana setiap wahana adalah representasi fungsi matematika dan hadiahnya adalah pemahaman instan tentang teorema bilangan prima. Yang paling aneh, ia merasa bisa *mengendalikan* arus mimpi itu dengan membayangkan menggeser manik-manik sempoa. Jika ia membayangkan menggeser manik ke atas, gravitasi di pasar malam mimpi itu berkurang. Geser ke bawah, tiba-tiba semua penjual makanan berbicara dalam bahasa pemrograman C++.
+
+Paginya, Pak Basuki terbangun dengan perasaan segar dan secarik kertas berisi rumus aneh tertempel di dahinya. Ia menatap sempoa di meja kerjanya. Mungkinkah? Ia mencoba mengingat-ingat. Semalam sebelum tidur, ia memang iseng menggerakkan manik-manik sempoa itu, mencoba menghitung "kemungkinan mimpi indah jika makan malam nasi goreng petai". Hasilnya adalah 7.34, sebuah angka yang tidak berarti apa-apa sampai ia bermimpi pasar malam kosmik itu.
+
+Eksperimen pun dimulai. Pak Basuki mulai mencatat. Menggeser manik merah di baris atas tampaknya berhubungan dengan intensitas warna dalam mimpi. Manik biru di baris tengah mempengaruhi kehadiran elemen air (dari gerimis romantis hingga tsunami es teh manis). Dan manik hijau kekuningan beraroma durian itu… nah, yang ini agak rumit. Setiap kali manik itu digeser, elemen durian menyusup ke dalam mimpinya. Mimpi rapat dewan direksi? Tiba-tiba semua direktur berdiskusi sambil memegang durian montong. Mimpi terbang di atas awan? Awan-awannya terbuat dari daging durian lembut.
+
+Masalahnya, kalkulasi ini tidak selalu presisi. Kadang, alih-alih mimpi indah makan sate kambing sepuasnya (hasil perhitungan: geser 5 manik kuning, 2 manik coklat, lalu bagi dengan akar kuadrat dari jumlah utang tetangga), ia malah bermimpi menjadi seekor kambing yang dikejar-kejar tusuk sate raksasa. Sempoa ini, tampaknya, memiliki selera humornya sendiri. Atau mungkin, ini ada hubungannya dengan manik durian yang misterius itu, yang posisinya sepertinya sedikit ‘melenceng’ dari jalur seharusnya, seolah-olah ia punya agendanya sendiri.
+
+## Babak Kedua: Kebocoran Logika dan Intervensi Tetangga
+
+Kabar tentang kemampuan aneh Pak Basuki mulai menyebar, seperti biasa di Kota Kalkulasi, melalui jaringan gosip antaribu-ibu kompleks yang efisiensinya mengalahkan serat optik kuantum. Adalah Ibu Ratna Gosip, tetangga sebelah rumah Pak Basuki yang hobinya mengoleksi tutup botol langka dan mengetahui jadwal buang air besar seluruh warga RT 03, yang pertama kali curiga. Ia memperhatikan Pak Basuki tampak lebih ceria, sering bersenandung lagu-lagu dari tahun 70-an yang liriknya ia ganti dengan rumus matematika, dan—yang paling mencurigakan—tidak pernah lagi mengeluh soal mimpi buruk dikejar cicak terbang raksasa.
+
+Suatu sore, dengan membawa sepiring *risoles isi ragout* yang teksturnya mengingatkan pada karet penghapus, Ibu Ratna bertamu.
+"Pak Basuki," mulainya, setelah basa-basi tentang cuaca yang probabilistik dan harga cabai yang fluktuatif, "Saya dengar Bapak sekarang ahli mimpi, ya? Bisa pesen mimpi gitu?"
+Pak Basuki, yang sedang mencoba mengkalkulasi mimpi liburan ke pantai di mana pasirnya terbuat dari gula halus dan ombaknya berupa sirup melon, sedikit terkejut. "Ah, Ibu Ratna bisa saja. Saya cuma iseng mainan sempoa tua, Bu."
+"Sempoa?" Mata Ibu Ratna berbinar. "Wah, kebetulan sekali! Sempoa itu kan alat hitung. Saya ini lagi pusing, Pak. Semalam mimpi dapat nomor togel jitu, tapi pas bangun lupa. Kira-kira, bisa nggak ya, Bapak hitungkan pakai sempoa itu, biar saya mimpi nomor yang sama lagi malam ini?"
+
+Pak Basuki menelan ludah. Ini permintaan berbahaya. Menggunakan sempoa untuk lotere mimpi? Itu seperti menggunakan kalkulator ilmiah untuk menghitung jumlah semut di teras. Bisa, tapi sangat tidak disarankan dan berpotensi mengundang paradox temporal minor.
+"Wah, Bu Ratna," Pak Basuki mencoba berkelit, "Sempoa saya ini agak unik. Kadang hasil hitungannya suka ngaco. Kemarin saya hitung mimpi makan enak, malah jadi mimpi dikejar piring terbang."
+"Tidak apa-apa, Pak!" seru Ibu Ratna antusias. "Saya siap menanggung risiko! Siapa tahu piring terbangnya itu bawa nomor keberuntungan? Tolong ya, Pak? Nanti kalau tembus, Bapak saya kasih komisi… sepuluh persen dari mimpi indahnya!"
+
+Dengan berat hati, dan iming-iming *risoles* tambahan (yang sayangnya sama kenyalnya), Pak Basuki setuju mencoba. Ia menatap sempoanya. Bagaimana cara menghitung 'nomor togel dari mimpi'? Ini memerlukan variabel baru. Mungkin melibatkan manik ungu yang jarang disentuh (yang diduga berhubungan dengan konsep keberuntungan abstrak) dan, tentu saja, manik durian itu, karena durian sering dianggap membawa 'rezeki' oleh sebagian orang. Pak Basuki mulai menggeser manik-manik dengan hati-hati, rumusnya terasa seperti campuran aljabar, takhayul, dan resep masakan gagal. Hasilnya: 42.01 D (D untuk Durian?).
+
+Malam itu, Ibu Ratna memang bermimpi lagi. Bukan tentang nomor togel, tapi tentang dirinya terjebak di dalam buah durian raksasa bersama band legendaris Kuin menyanyikan lagu *Bohemian Rhapsody* versi keroncong. Paginya, ia datang lagi ke rumah Pak Basuki, tidak marah, tapi malah tampak tercerahkan. "Pak Basuki, terima kasih! Saya tidak dapat nomor, tapi saya jadi sadar, hidup itu bukan soal menang lotere, tapi soal menemukan keindahan dalam situasi absurd, seperti menyanyi keroncong di dalam durian bersama Fredi Merkuri KW."
+
+Namun, efek samping kalkulasi mimpi Ibu Ratna mulai terasa. Pak Basuki mendapati beberapa benda di rumahnya mulai beraroma durian samar. Remote TV-nya, gagang pintu kamar mandi, bahkan angsa tisu karyanya. Dan yang lebih aneh, semut-semut di dapurnya mulai berjalan membentuk formasi angka 4, 2, 0, 1 sebelum akhirnya bubar ketika ia mendekat. Kebocoran logika dari Alam Mimpi Paralel Hitungan tampaknya mulai merembes ke realitas Kota Kalkulasi.
+
+## Babak Ketiga: Munculnya Tuan Angka Samar
+
+Keanehan tidak berhenti di situ. Suatu malam, ketika Pak Basuki sedang mencoba menghitung probabilitas mimpi bertemu filsuf Yunani kuno yang bisa menjelaskan kenapa kaus kakinya selalu hilang sebelah di mesin cuci, ia merasa diawasi. Di luar jendela, dalam remang lampu jalan yang berkedip-kedip seperti kode morse putus asa, berdiri sesosok pria jangkung kurus berjas hujan (padahal malam itu cerah berbulan sabit), memakai topi fedora yang terlalu lebar, dan wajahnya selalu tertutup bayangan, seolah-olah ia membawa sumber kegelapannya sendiri.
+
+Pria itu tidak mendekat, hanya berdiri mematung, tatapannya (yang tak terlihat) terasa menusuk ke arah sempoa di meja Pak Basuki. Setiap malam ia muncul, seperti konstanta dalam persamaan hidup Pak Basuki yang semakin rumit. Warga sekitar menjulukinya Tuan Angka Samar, karena ia hanya muncul di tempat-tempat yang berhubungan dengan perhitungan aneh atau anomali statistik minor (seperti di depan toko yang menjual donat berbentuk segi lima).
+
+Suatu hari, Tuan Angka Samar akhirnya memberanikan diri mengetuk pintu rumah Pak Basuki. Suaranya rendah dan bergema, seolah berasal dari dasar sumur yang sangat dalam dan penuh dengan angka-angka pecahan.
+"Selamat petang, Tuan Basuki Sempoa," sapanya, tanpa melepas topi atau keluar dari bayangannya. "Saya datang untuk sebuah artefak. Sebuah kalkulator primordial. Sempoa Mimpi Unggul."
+Pak Basuki mengerutkan dahi. "Sempoa Mimpi Unggul? Maksud Anda sempoa tua saya ini?"
+Tuan Angka Samar mengangguk perlahan, anggukannya tampak mengganggu aliran udara di sekitarnya. "Benda itu bukan sekadar alat hitung mimpi pribadi, Tuan Basuki. Ia adalah kunci. Kunci untuk mengakses dan menstabilkan Alam Mimpi Paralel Hitungan. Di tangan yang salah—atau tangan yang hanya ingin menghitung mimpi makan martabak manis—ia bisa menyebabkan ketidakstabilan realitas."
+
+"Ketidakstabilan realitas?" Pak Basuki teringat semut-semut formasi angka dan aroma durian di remote TV-nya. "Maksud Anda seperti… gagang pintu bau durian?"
+Tuan Angka Samar tampak (sejauh yang bisa dilihat dari bayangannya) menghela napas. "Itu baru permulaan, Tuan Basuki. Kebocoran minor. Disebabkan oleh penggunaan yang serampangan dan… sebuah anomali. Sebuah manik yang tidak seharusnya ada di sana." Matanya (yang tersembunyi) seolah melirik ke arah manik durian.
+"Manik durian ini?" tanya Pak Basuki.
+"Manik Disrupsi Aromatik," koreksi Tuan Angka Samar. "Sebuah kesalahan kalibrasi kuno. Ia mengganggu persamaan mimpi, memasukkan variabel chaos beraroma tajam. Serahkan sempoa itu pada saya, Tuan Basuki. Saya akan mengembalikannya ke tempat semestinya, atau setidaknya, menyimpannya di dimensi penyimpan barang bukti matematis."
+
+Pak Basuki ragu. Sempoa ini, meskipun merepotkan, telah memberinya petualangan aritmetika yang tak terduga. Menyerahkannya pada sosok misterius berjas hujan ini terasa… antiklimaks.
+"Bagaimana saya tahu Anda bisa dipercaya?" tanya Pak Basuki. "Anda bahkan tidak mau menunjukkan wajah Anda."
+Tuan Angka Samar terdiam sejenak. "Wajah saya adalah sebuah persamaan diferensial parsial yang belum terpecahkan, Tuan Basuki. Melihatnya bisa menyebabkan pusing tujuh keliling dan keinginan mendadak untuk belajar kalkulus. Percayalah, lebih baik begini."
+
+## Babak Keempat: Duel Kalkulasi di Ambang Kesadaran
+
+Tentu saja, Pak Basuki tidak menyerahkan sempoa itu. Ia merasa memiliki tanggung jawab—atau setidaknya, rasa penasaran—untuk memahami alat ini sepenuhnya. Tuan Angka Samar tidak memaksa, namun ia meninggalkan sebuah kartu nama yang hanya bertuliskan: "Jika terjadi anomali kuantum berlebihan atau mimpi Anda mulai melibatkan faktur pajak, hubungi nomor ini." Nomor teleponnya terdiri dari simbol-simbol matematika yang belum pernah Pak Basuki lihat sebelumnya.
+
+Malam itu, Pak Basuki memutuskan untuk melakukan eksperimen paling berani: mencoba menghitung mimpi tentang *tidak bermimpi sama sekali*. Sebuah kekosongan murni. Ia menggeser manik-manik dengan konsentrasi penuh, berusaha menciptakan persamaan nihilistik. Namun, manik durian itu lagi-lagi berulah. Ia bergetar pelan, lalu dengan sendirinya meluncur ke posisi paling kanan, seolah menyatakan 'Durian = Tak Terhingga'.
+
+Hasilnya adalah bencana kalkulasi. Pak Basuki tidak mendapatkan kekosongan, melainkan *superposisi* mimpi. Ia secara bersamaan bermimpi sedang minum kopi tubruk dengan Plato di warung tenda pinggir jalan tol Cipularang, dikejar oleh rumus Pythagoras yang hidup dan membawa pentungan, *dan* menjadi juri lomba makan kerupuk durian tingkat RT. Ketiga mimpi itu tumpang tindih, bocor satu sama lain, menciptakan lanskap sureal yang membingungkan. Plato mengutip filsafat sambil mengunyah kerupuk durian, rumus Pythagoras berteriak-teriak dalam bahasa Yunani kuno tentang hipotenusa yang tidak seimbang, dan Pak Basuki sendiri merasa terbelah tiga.
+
+Di tengah kekacauan mimpi itu, Tuan Angka Samar muncul. Bukan di dunia nyata, tapi *di dalam* mimpi Pak Basuki. Ia berdiri di persimpangan antara warung Plato dan arena lomba kerupuk, memegang sempoa miliknya sendiri—sebuah sempoa obsidian yang manik-maniknya berpendar redup.
+"Sudah saya duga," kata Tuan Angka Samar, suaranya kini terdengar di ketiga lapisan mimpi secara bersamaan. "Manik Disrupsi Aromatik itu mencapai titik kritis. Anda mengancam integritas matriks mimpi lokal, Tuan Basuki."
+"Saya hanya ingin tidur nyenyak tanpa mimpi!" balas Pak Basuki, sambil mencoba menghindar dari serpihan kerupuk durian yang beterbangan.
+"Kekosongan adalah konsep matematis yang berbahaya jika didekati dengan sembrono," Tuan Angka Samar menjelaskan dengan nada datar. "Satu-satunya cara menstabilkan ini adalah melalui duel kalkulasi. Sempoa Anda melawan sempoa saya. Kita hitung ulang realitas mimpi ini."
+
+Maka dimulailah duel aritmetika paling absurd dalam sejarah Kota Kalkulasi (setidaknya dalam radius mimpi Pak Basuki). Pak Basuki, dengan sempoa kayu jatinya, mencoba memasukkan variabel "kopi tubruk" dan "akal sehat" untuk menenangkan Plato dan rumus Pythagoras. Tuan Angka Samar, dengan sempoa obsidiannya, melakukan perhitungan kompleks untuk 'mengisolasi anomali durian' dan 'melipat dimensi mimpi yang tumpang tindih'.
+
+Manik-manik bergeser dengan kecepatan cahaya imajiner. Angka-angka melayang di udara mimpi seperti kunang-kunang matematis. Pertarungan itu sengit. Pak Basuki unggul dalam perhitungan probabilitas sederhana dan logika warung kopi, sementara Tuan Angka Samar mahir dalam manipulasi konstanta kosmik dan aljabar trans-dimensional. Kuncinya tetap pada manik durian. Pak Basuki, dalam momen inspirasi (atau keputusasaan), memutuskan untuk tidak melawannya, tetapi *menggunakannya*. Ia memasukkan 'faktor durian' ke dalam persamaan Plato, membuatnya berargumen tentang 'Republik Ideal Rasa Durian'. Ia juga menambahkan aroma durian ke rumus Pythagoras, membuatnya melunak dan mulai berdansa salsa.
+
+Tuan Angka Samar terkejut. Kalkulasinya goyah. "Anda… Anda mengintegrasikan chaos?"
+"Kadang," kata Pak Basuki, sambil menggeser manik terakhir, "Jawaban paling elegan bukanlah menghilangkan variabel pengganggu, tapi memberinya tempat duduk di meja makan."
+
+Perlahan, superposisi mimpi itu mereda. Plato kembali ke guanya (yang kini beraroma durian), rumus Pythagoras meminta maaf dan kembali menjadi teorema statis, dan lomba makan kerupuk berakhir damai. Pak Basuki terbangun dengan keringat dingin, namun merasa… menang? Di samping tempat tidurnya, tergeletak sebuah durian mini seukuran bola pingpong, yang ketika disentuh, berbisik, "Integral tak tentu itu indah, bukan?"
+
+Tuan Angka Samar tidak pernah muncul lagi di dunia nyata. Mungkin ia kembali ke dimensi asalnya, atau mungkin ia sedang sibuk menulis disertasi tentang aplikasi filosofis durian dalam kalkulasi mimpi. Sempoa Mimpi Unggul masih bersama Pak Basuki, namun ia kini menggunakannya dengan lebih bijak. Ia tidak lagi mencoba menghitung mimpi sempurna, melainkan hanya menggunakannya sesekali untuk menambahkan sedikit 'bumbu' tak terduga, seperti mimpi berjalan di bulan sambil ditemani penguin yang bisa bermain ukulele. Manik durian itu? Tetap di tempatnya, sebagai pengingat bahwa bahkan dalam logika ketat angka, selalu ada ruang untuk sedikit kekacauan yang harum. Dan angsa tisu buatannya? Entah kenapa, sekarang bentuknya lebih mirip buah durian bersayap.
+
+---
+**Illustration:** "A slightly bewildered Indonesian man in pajamas (Pak Basuki) standing in a dreamscape where Plato (in a toga) and a giant, angry Pythagoras Theorem formula (with arms and a club) are arguing intensely inside a giant, cracked-open Durian fruit shell, while tiny mathematical symbols float around like fireflies. The scene has a surreal, overlapping quality."

@@ -1,0 +1,42 @@
+# Seni Putaran Kuteks Angin
+
+## Desa dengan Preferensi Aneh
+
+Di sebuah lembah yang terjepit di antara perbukitan yang tampak bosan dan sungai yang mengalir dengan antusiasme seorang pegawai negeri menjelang pensiun, terletaklah desa Angin-Angin Sepoi Kuku. Nama ini, harus diakui, terdengar seperti hasil kompromi panitia yang sudah terlalu lelah berdebat. Desa ini memiliki dua ciri khas utama: sebuah kincir angin kayu raksasa yang usianya mungkin lebih tua dari konsep pajak penghasilan, dan obsesi kolektif warganya terhadap seni menghias kuku, atau yang lebih dikenal dengan istilah kerennya, *nail art*.
+
+Kincir angin itu, bernama "Si Tua Berderit" (nama yang jauh lebih jujur), berdiri gagah—atau setidaknya, berusaha terlihat gagah—di puncak bukit tertinggi. Fungsinya vital: menggiling gandum jenis *Triticum Dramaticus*, gandum langka yang hanya tumbuh di lembah itu dan konon membuat roti terasa sedikit melodramatis. Tanpa Si Tua Berderit, pasokan roti desa akan terhenti, menyebabkan krisis karbohidrat yang bisa berujung pada keluhan massal dan penurunan produktivitas dalam merajut.
+
+Sementara itu, obsesi *nail art* merajalela bak jamur di musim hujan (jamur yang, tentu saja, kukunya dihias dengan motif polkadot). Di Angin-Angin Sepoi Kuku, status sosial tidak diukur dari luas lahan atau jumlah ternak, melainkan dari kerumitan desain kuteks di sepuluh (atau kadang sebelas, bagi mereka yang punya jari ekstra karena alasan genetis yang tak pernah dibahas) jari tangan. Para wanita, pria, anak-anak, bahkan beberapa kucing desa yang kooperatif, terlihat bangga memamerkan kuku berhias pemandangan mini, replika lukisan terkenal, atau sekadar glitter yang menyilaukan.
+
+## Sang Penjaga dan Kedatangan Sang Ratu Kilau
+
+Penjaga Si Tua Berderit adalah Barnaby Putterpul, pria paruh baya dengan kumis lebat yang tampak berpikir independen dari wajahnya. Barnaby adalah generasi ketujuh penjaga kincir, sebuah pekerjaan yang diwarisinya bersama dengan koleksi kunci pas berkarat dan pandangan skeptis terhadap segala sesuatu yang lebih baru dari mesin uap. Namun, ada satu rahasia kecil yang disimpannya rapat-rapat: Barnaby diam-diam adalah penggemar berat *nail art*. Tangannya yang kapalan karena mengurus mesin kincir selalu memiliki kuku yang terawat sempurna, seringkali dengan lapisan *top coat* bening yang diaplikasikan secara presisi di malam hari, diterangi cahaya bulan dan rasa bersalah.
+
+Kehidupan desa yang relatif monoton (jika Anda mengabaikan perdebatan sengit mingguan tentang apakah warna *nude beige* lebih elegan dari *champagne shimmer*) tiba-tiba terguncang oleh kedatangan Felicity Blingworth. Felicity adalah maestro *nail art* dari kota besar, seorang wanita yang pakaiannya tampak terbuat dari kristal Swarovski cair dan yang memandang dunia melalui kacamata berbingkai emas berbentuk hati. Dia datang ke Angin-Angin Sepoi Kuku mencari "inspirasi pedesaan otentik" dan membawa serta koper penuh botol kuteks dengan nama-nama seperti "Debu Peri Tengah Malam" dan "Ledakan Supernova Fuchsia". Dia juga membawa sebotol kuteks edisi super terbatas bernama "Galaksi Berputar dalam Toples"—sebuah campuran glitter holografik yang konon dibuat dari meteorit asli (klaim yang diragukan, tapi labelnya sangat meyakinkan).
+
+Tak lama setelah kedatangan Felicity, keanehan mulai terjadi pada Si Tua Berderit. Putarannya menjadi tidak menentu. Terkadang terlalu cepat hingga menghasilkan tepung yang terlalu halus dan roti yang terlalu cemas, terkadang melambat hingga nyaris berhenti, seolah sedang merenungkan makna kehidupan atau sekadar kehabisan angin. Warga desa mulai resah. Perdebatan sengit pecah: Apakah ini masalah mekanis? Apakah anginnya sedang bertingkah aneh? Atau, seperti usul Nenek Agnes (yang kukunya selalu dihias motif kalender), apakah ini pertanda bahwa dunia akan segera berakhir, dimulai dari pasokan roti?
+
+## Investigasi Berbasis Kuteks
+
+Sebuah komite investigasi darurat dibentuk, terdiri dari kepala desa (yang kukunya dihias bendera desa), Barnaby (yang menyembunyikan tangannya di saku), dan Felicity (yang menawarkan diri sebagai "konsultan estetika kincir angin"). Investigasi berjalan lambat, sebagian besar karena anggota komite lebih sering membahas tren warna musim gugur daripada memeriksa roda gigi kincir.
+
+Barnaby, merasa bertanggung jawab, mencoba melakukan perbaikan diam-diam di malam hari. Dia mengencangkan baut, memberi oli pada engsel, bahkan membisikkan kata-kata penyemangat pada poros utama. Namun, kincir angin itu tetap bertingkah seperti remaja labil.
+
+Suatu sore, saat matahari terbenam mewarnai langit dengan gradasi oranye dan ungu (warna yang menurut Felicity akan cocok untuk desain *ombre nails*), sesuatu yang aneh terlihat. Ketika baling-baling kincir berputar lambat, pantulan cahaya aneh berkilauan dari permukaannya. Bukan pantulan kayu tua biasa, melainkan kilauan multi-warna yang mencurigakan. Felicity memekik gembira, "Astaga! Itu kan efek holografik dari 'Galaksi Berputar dalam Toples'! Sungguh inspiratif!"
+
+Barnaby membeku. Kepala desa menyipitkan mata. Kilauan itu memang tampak familiar. Dengan bantuan teropong pinjaman dari pengamat burung lokal (yang kukunya dihias motif burung hantu), mereka melihat lebih jelas. Permukaan baling-baling raksasa itu... dihiasi pola-pola rumit. Ada garis-garis presisi, titik-titik kecil, bahkan bentuk-bentuk geometris abstrak. Singkatnya, baling-baling Si Tua Berderit telah menjadi korban *nail art* skala monumental.
+
+## Pengakuan yang Mengilap dan Solusi Berbau Tajam
+
+Di bawah interogasi lembut (yang melibatkan teh chamomile dan pertanyaan tentang teknik *dotting tool*), Barnaby akhirnya mengaku. Dalam kesendirian malam-malamnya, didorong oleh hasrat terpendam dan mungkin sedikit kebosanan, dia mulai "mempercantik" baling-baling kincir menggunakan koleksi kuteks rahasianya. Dia memulainya sebagai proyek kecil, hanya sedikit aksen di ujung baling-baling.
+
+Kemudian, Felicity, dalam pencarian "kanvas"-nya, melihat baling-baling itu sebagai media ekspresi yang sempurna. Mengira pola awal Barnaby adalah "seni rakyat yang belum selesai", dia melanjutkan pekerjaan itu di siang hari, menambahkan lapisan glitter "Galaksi Berputar dalam Toples" dan detail-detail rumit lainnya, berpikir bahwa dia sedang berkontribusi pada keindahan desa.
+
+Masalahnya, lapisan cat kuku yang tebal, terutama glitter meteorit palsu Felicity yang berat, telah mengubah keseimbangan dan aerodinamika baling-baling secara signifikan. Berat tambahan dan permukaan yang tidak rata membuat putaran kincir menjadi tidak stabil, kacau, dan benar-benar tidak bisa diandalkan untuk menggiling *Triticum Dramaticus*. Misteri terpecahkan: bukan angin, bukan mesin, tapi ambisi artistik yang kebablasan.
+
+Kepanikan sesaat melanda desa. Roti! Bagaimana dengan roti? Solusinya jelas, meskipun agak memalukan: *nail art* raksasa itu harus dihapus. Operasi pembersihan besar-besaran pun diluncurkan. Warga desa, bersenjatakan kapas seukuran bantal dan jeriken-jeriken aseton (yang untungnya selalu tersedia banyak di desa pencinta kuteks), bahu-membahu menggosok baling-baling kincir. Udara lembah dipenuhi aroma tajam pembersih cat kuku, mengalahkan aroma gandum dan tanah basah.
+
+Akhirnya, Si Tua Berderit kembali ke penampilan kayu tuanya yang polos. Putarannya kembali stabil, gandum tergiling dengan sempurna, dan roti yang sedikit dramatis kembali tersedia di meja makan. Barnaby, alih-alih dihukum, justru mendapat ide bisnis baru: dia membuka salon "Kuku Kuat Lelaki" di bekas gudang gandum. Felicity, setelah sedikit trauma dengan pengalaman "seni kinetik"-nya, menemukan inspirasi baru pada tekstur karat traktor kepala desa. Angin-Angin Sepoi Kuku kembali normal, meskipun kini dengan sedikit aroma aseton permanen dan apresiasi baru terhadap kesederhanaan kayu polos.
+
+---
+**Illustration:** "A giant, old wooden windmill whose massive blades are haphazardly covered in incredibly detailed, sparkly, multi-colored nail art designs, including tiny flowers, geometric patterns, and way too much glitter. At the base of the windmill, several villagers wearing confused expressions are attempting to clean the blades using giant cotton balls and oversized acetone bottles, looking utterly bewildered. One man with a magnificent mustache (Barnaby) is sneakily admiring his own perfectly manicured thumbnail."

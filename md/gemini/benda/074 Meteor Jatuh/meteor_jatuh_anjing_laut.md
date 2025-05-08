@@ -1,0 +1,70 @@
+# Kilauan di Dermaga Mentimun Asin
+
+Di kota pesisir Blumbang Asin, yang terkenal karena tiga hal: produksi acar mentimun terenak se-provinsi (bahkan mungkin se-konstelasi minor terdekat), populasi camar yang secara kolektif menderita amnesia jangka pendek, dan seekor anjing laut bernama Reginald, hari itu dimulai seperti biasa, yaitu dengan ketidakbiasaan yang sudah menjadi norma. Reginald, atau lebih tepatnya Sir Reginald von Flapperington III menurut akta kelahiran tak resmi yang ia simpan di bawah batu favoritnya, sedang sibuk menata koleksi tutup botol soda langka di ujung dermaga kayu yang reyot. Bukan sembarang tutup botol, tentu saja. Ini adalah koleksi edisi terbatas 'Pahlawan Lokal yang Terlupakan', menampilkan wajah-wajah seperti Pak Kumis, penemu sisir anti kusut untuk rumput laut, dan Nyonya Jengkol, juara bertahan lomba makan kerupuk tingkat kecamatan selama tujuh belas tahun.
+
+## ## Senandung dari Angkasa dan Kegelisahan Batin Seekor Mamalia Laut
+
+Reginald adalah seekor anjing laut dengan standar tinggi. Ia hanya mau menyantap ikan teri yang ditangkap pada hari Selasa ganjil dan memiliki apresiasi mendalam terhadap musik kazoo klasik, terutama karya-karya maestro anonim dari abad ke-18 yang ditemukan terdampar dalam botol bersama resep acar yang kini legendaris itu. Pagi itu, konsentrasinya pada penataan tutup botol bergambar 'Bocah Penjual Koran yang Selalu Tahu Cuaca Esok Hari (dan Selalu Salah)' sedikit terganggu. Bukan oleh teriakan camar yang lupa di mana mereka meletakkan sarapan semenit yang lalu, bukan pula oleh suara serak nelayan Gugun yang sedang mengajari kepiting cara bermain catur (sebuah usaha sia-sia yang telah berlangsung selama tiga tahun), melainkan oleh sebuah senandung.
+
+Senandung itu tipis, nyaris tak terdengar di antara deburan ombak dan keluhan para pensiunan tentang harga garam. Namun, bagi telinga Reginald yang terlatih menangkap frekuensi desahan plankton yang sedang patah hati, senandung itu terdengar jelas. Semakin lama semakin keras, seperti paduan suara teko bersiul yang sedang mendekat dari ketinggian yang mengkhawatirkan. Reginald mendongak, matanya yang bulat dan lembap menyipit. Di langit biru yang biasanya hanya dihiasi awan berbentuk sayuran kemarin sore, kini tampak setitik cahaya yang bergerak dengan kecepatan tidak sopan.
+
+Sementara itu, di Balai Kota Blumbang Asin yang sedikit miring ke kiri sejak insiden 'Pemasangan Lonceng Terlalu Antusias' tahun lalu, Walikota Pustule Gribble sedang memimpin rapat darurat Komite Estetika Bencana Alam. "Baiklah, hadirin sekalian," katanya sambil mengetuk-ngetuk meja dengan penggaris berbentuk ikan buntal. "Pertanyaan krusial hari ini: jika, dan ini hanya jika, objek misterius yang dilaporkan oleh menara pengawas pantai (yang kebetulan sedang digunakan sebagai jemuran oleh istri penjaga menara) itu ternyata adalah benda angkasa yang jatuh, palet warna apa yang paling sesuai untuk observasi resmi? Saya pribadi condong ke arah kombinasi biru telur asin dan jingga matahari terbenam, tapi terbuka untuk masukan."
+
+Dr. Ambrosia Ficklebottom, ilmuwan residen kota yang laboratoriumnya ditenagai oleh hamster berlari di atas treadmill mini (sebuah sistem yang seringkali terganggu jika hamster memutuskan untuk mogok kerja menuntut biji bunga matahari premium), mengangkat tangan. "Walikota Gribble, analisis awal saya berdasarkan data seismik dari mesin pembuat kopi saya yang bergetar aneh pagi ini menunjukkan bahwa itu kemungkinan besar hanyalah gas rawa yang terperangkap dalam anomali cuaca berbentuk perasaan Selasa sore."
+
+"Selasa sore?" tanya seorang anggota komite, seorang pensiunan pembuat peti mati yang kini menekuni seni melipat serbet. "Apakah itu warna krem atau lebih ke abu-abu pucat?"
+
+Perdebatan sengit tentang nuansa kesuraman Selasa sore pun dimulai, sama sekali tidak menyadari bahwa senandung di langit telah berubah menjadi siulan keras yang membuat bulu kuduk camar berdiri (meskipun mereka langsung lupa kenapa).
+
+## ## Pendaratan yang Kurang Dramatis dan Obsesi Reginald
+
+Objek langit itu, yang kini terlihat jelas sebagai bongkahan batu berpendar kehijauan dengan bentuk mirip teko penyiram tanaman raksasa, tidak menghantam Blumbang Asin dengan ledakan dahsyat seperti yang mungkin diharapkan oleh penggemar film-film "Star Battles". Sebaliknya, ia melambat secara signifikan saat mendekati permukaan laut, seolah-olah ragu-ragu, sebelum akhirnya mendarat dengan bunyi 'plop' yang agak antiklimaks di perairan dangkal sekitar dua puluh meter dari ujung dermaga tempat Reginald berada.
+
+Air terciprat sedikit, beberapa ikan terlempar ke udara dengan ekspresi terkejut, dan kemudian... hening. Meteorit—jika memang itu meteorit—itu mengapung dengan tenang, separuh terendam, memancarkan cahaya hijau lembut yang membuat air di sekitarnya berkilauan seperti limun. Tidak ada gelombang pasang, tidak ada kawah membara, hanya sebuah batu angkasa berbentuk aneh yang mendinginkan dirinya di laut Blumbang Asin.
+
+Reginald, yang sempat meringkuk ngeri di balik tong acar kosong (sisa sarapannya), kini mengintip dengan hati-hati. Rasa takutnya dengan cepat tergantikan oleh rasa ingin tahu yang luar biasa, sebuah sifat yang seringkali membuatnya terlibat dalam situasi sulit, seperti saat ia mencoba 'meminjam' topi nelayan Gugun untuk dijadikan tempat tidur siang. Ia mengendus udara. Ada aroma aneh yang terpancar dari batu itu, campuran ozon, debu bintang, dan... sesuatu yang samar-samar mengingatkannya pada acar mentimun favoritnya, varietas 'Ekstra Pedas dengan Sedikit Aroma Penyesalan'.
+
+Ini menarik. Reginald terkenal di kalangan biota laut lokal karena kecintaannya yang nyaris obsesif pada acar mentimun Blumbang Asin. Ia bisa membedakan acar yang dibuat pada hari Senin dari yang dibuat pada hari Rabu hanya dari tingkat kerenyahannya. Dan batu angkasa ini berbau seperti versi kosmik dari camilan kesukaannya? Logika anjing lautnya mulai bekerja. Mungkin batu ini adalah pengiriman khusus? Mungkin ini adalah prototipe acar mentimun antarplanet?
+
+Dengan tekad bulat, Reginald meluncur dari dermaga ke dalam air, siripnya mengayuh dengan kecepatan yang mengejutkan untuk makhluk seukuran itu. Ia berenang mendekati batu hijau tersebut, mengabaikan teriakan panik dari beberapa warga yang akhirnya menyadari ada sesuatu yang tidak biasa terjadi di dekat dermaga (sesuatu yang lebih tidak biasa dari Gugun yang mencoba mengajari ubur-ubur bermain sulap kartu).
+
+## ## Interaksi Antarspesies (dan Antar-Objek)
+
+Reginald mengitari batu angkasa itu beberapa kali. Batu itu hangat saat disentuh siripnya, dan getaran halus terasa menjalari tubuhnya, seperti dengkuran kucing kosmik raksasa. Cahaya hijaunya berdenyut lembut. Reginald mencoba berkomunikasi dengan cara terbaik yang ia tahu: serangkaian klik, siulan, dan tamparan sirip di permukaan air yang, jika diterjemahkan, kira-kira berarti, "Permisi, Tuan Batu Angkasa, apakah Anda membawa sampel acar gratis?"
+
+Anehnya, batu itu tampak merespons. Denyut cahayanya menjadi sedikit lebih cepat, dan terdengar suara mendengung rendah dari dalamnya, seperti lemari es tua yang sedang merenungkan makna keberadaannya. Reginald mencoba lagi, kali ini dengan gerakan kepala yang lebih kompleks yang biasanya ia gunakan untuk meminta porsi kedua ikan teri. Batu itu sedikit bergoyang di air, dan sebuah tonjolan kecil di permukaannya terbuka, memperlihatkan rongga gelap di dalamnya.
+
+Sementara itu, di dermaga, kekacauan mulai terjadi. Walikota Gribble tiba dengan pengeras suara berbentuk kerang, didampingi oleh Dr. Ficklebottom yang membawa alat pendeteksi anomali buatannya (yang sebagian besar terdiri dari saringan teh dan antena radio rusak). "Warga Blumbang Asin!" seru Walikota. "Harap tenang! Komite Estetika sedang bekerja keras menentukan protokol pengamatan yang paling menyenangkan secara visual! Jangan mendekati objek tak dikenal itu! Mungkin warnanya tidak serasi dengan lanskap pantai kita!"
+
+Nelayan Gugun, melihat peluang, mencoba melemparkan jaringnya ke arah batu angkasa. "Mungkin ini jenis ikan baru!" teriaknya. "Ikan batu hijau! Pasti harganya mahal di pasar!" Jaringnya jatuh beberapa meter dari sasaran, malah menangkap seekor camar yang kebingungan yang langsung lupa bagaimana cara terbang.
+
+Dr. Ficklebottom mengarahkan saringan tehnya ke arah batu. "Indikasi awal menunjukkan adanya... partikel subatomik yang sangat membingungkan," gumamnya. "Dan mungkin sedikit aroma acar. Ini aneh. Hamster saya tidak meramalkan adanya acar dalam model kosmik mereka."
+
+Reginald, tidak terpengaruh oleh drama manusia, kini sepenuhnya terfokus pada rongga yang terbuka di batu itu. Dengan hati-hati, ia menjulurkan moncongnya ke dalam. Di sana, di tengah kegelapan yang berdenyut, ada sebuah objek kecil berbentuk silinder yang berkilauan. Reginald mengendusnya. Baunya persis seperti acar mentimun 'Ekstra Pedas dengan Sedikit Aroma Penyesalan'. Itu adalah toples acar. Sebuah toples acar kosmik.
+
+## ## Acar Sebagai Kunci Universal
+
+Reginald, dengan kecekatan yang mengejutkan, menggunakan siripnya untuk menarik toples acar itu keluar dari rongga batu. Toples itu terasa dingin dan permukaannya halus, terbuat dari bahan yang tidak dikenali Reginald – mungkin semacam kaca galaksi atau plastik surgawi. Di dalamnya, mengambang dalam cairan hijau keruh, adalah beberapa potong mentimun acar yang tampak sangat menggiurkan.
+
+Begitu toples itu keluar sepenuhnya, batu angkasa itu berhenti berdenyut. Cahaya hijaunya meredup menjadi pendaran lembut, dan suara mendengungnya berhenti. Ia tampak... puas? Lelah? Reginald tidak yakin. Batu itu kini hanya mengapung diam, seperti teko penyiram tanaman raksasa yang kelelahan setelah perjalanan jauh.
+
+Di dermaga, keheningan melanda. Semua mata tertuju pada Reginald dan toples acar misteriusnya. Walikota Gribble menurunkan pengeras suaranya. Dr. Ficklebottom menjatuhkan saringan tehnya. Nelayan Gugun berhenti mencoba melepaskan camar dari jaringnya.
+
+"Seekor... anjing laut... dengan acar... dari luar angkasa?" bisik Walikota Gribble, suaranya penuh kekaguman dan kebingungan. "Apakah ini... pertanda? Apakah kita harus mengubah logo kota menjadi gambar anjing laut memegang acar?"
+
+Dr. Ficklebottom buru-buru mencatat. "Hipotesis baru: Objek antarbintang ini adalah semacam mekanisme pengiriman otomatis untuk produk fermentasi tingkat lanjut. Kemungkinan besar, ia salah alamat. Atau mungkin anjing laut ini adalah pelanggan tetap."
+
+Reginald, memegang toples acar kosmiknya dengan bangga, melakukan serangkaian gerakan sirip yang rumit ke arah batu angkasa, yang bisa diartikan sebagai ucapan terima kasih atau permintaan resep. Batu itu tidak merespons, hanya mengapung dengan damai. Kemudian, dengan sangat perlahan, batu itu mulai tenggelam. Bukan dengan cara yang mengkhawatirkan, tetapi lebih seperti ia memang berniat untuk menetap di dasar laut Blumbang Asin yang nyaman. Dalam beberapa menit, batu itu lenyap di bawah permukaan, hanya menyisakan beberapa gelembung dan aroma samar ozon bercampur acar.
+
+## ## Legenda Baru dan Rutinitas yang Kembali Aneh
+
+Kehidupan di Blumbang Asin perlahan kembali normal, atau setidaknya, kembali ke tingkat keanehan yang biasa. Batu angkasa itu kini menjadi bagian dari cerita rakyat lokal, disebut sebagai 'Teko Ajaib Penjaga Acar'. Beberapa nelayan mengklaim mendengar dengkuran lembut dari dasar laut di area tersebut pada malam bulan purnama. Komite Estetika Bencana Alam akhirnya memutuskan palet warna resmi untuk mengenang peristiwa itu: Hijau Meteorit, Biru Laut Dalam, dan Cokelat Acar Klasik.
+
+Nelayan Gugun menyerah mengajari kepiting bermain catur dan beralih mencoba mengajari bintang laut cara merajut. Dr. Ficklebottom menerbitkan makalah ilmiah berjudul "Studi Kasus Potensi Peran Mamalia Pinniped dalam Logistik Fermentasi Interstellar: Sebuah Analisis Awal Berbasis Aroma". Makalah itu ditolak oleh semua jurnal ilmiah terkemuka, tetapi menjadi bacaan populer di klub buku perpustakaan keliling Blumbang Asin.
+
+Dan Reginald? Ia menjadi pahlawan lokal. Warga kota memberinya pasokan acar mentimun seumur hidup (termasuk varietas 'Ekstra Pedas dengan Sedikit Aroma Penyesalan' favoritnya). Toples acar kosmik itu menjadi pusat perhatian di koleksi tutup botolnya di dermaga, diletakkan di atas tumpuan khusus yang terbuat dari kerang langka. Kadang-kadang, pada sore hari yang tenang, Reginald akan membuka toples itu (setelah berjuang keras dengan tutupnya yang aneh) dan menikmati sepotong acar surgawi, sambil menatap ke laut tempat Teko Ajaib itu beristirahat, mungkin bertanya-tanya apakah ada layanan pengiriman ulang.
+
+Ia tidak pernah tahu pasti apa sebenarnya batu angkasa itu atau mengapa ia membawa acar. Mungkin itu benar-benar pengiriman yang salah alamat. Mungkin itu adalah duta besar dari peradaban jauh yang berkomunikasi melalui makanan fermentasi. Atau mungkin, seperti banyak hal lain di Blumbang Asin, itu hanyalah salah satu keanehan acak alam semesta yang kebetulan mampir untuk mencicipi air laut lokal dan meninggalkan oleh-oleh. Bagi Reginald, yang penting adalah ia mendapatkan acar terenak yang pernah ia cicipi, dan itu sudah cukup untuk membuatnya bahagia, setidaknya sampai pengiriman acar mingguan berikutnya tiba. Ia kembali menata tutup botolnya, sesekali bersiul nada-nada dari kazoo klasik favoritnya, seekor anjing laut yang puas di tengah absurditas dunianya.
+
+---
+**Illustration:** "A slightly chubby seal named Reginald, wearing an imaginary tiny monocle, proudly balancing a glowing, otherworldly jar of pickles on his nose while floating next to a pier. In the background, a giant, green, teapot-shaped meteorite is calmly sinking into the slightly sparkling sea water. On the pier, a confused fisherman is trying to untangle a seagull from a fishing net, while a mayor figure in an ill-fitting suit shouts into a seashell-shaped megaphone."

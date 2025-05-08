@@ -1,0 +1,76 @@
+# Kalkulator Bambu Pembawa Rejeki yang Agak Nyeleneh
+
+Pak Bejo Susanto tidak pernah menyangka bahwa warisan paling berharga dari kakek buyutnya, seorang filsuf paruh waktu dan peternak jangkrik profesional, bukanlah petak sawah di ujung desa atau koleksi perangko langka bergambar capung bersin, melainkan sebuah sempoa tua yang terbuat dari bambu kuning dan biji-bijian dari buah yang tidak diketahui namanya. Sempoa itu, yang kini tergeletak di meja ruang tamunya di Kampung Semut Merayap, lebih sering berfungsi sebagai ganjalan pintu atau tempat laba-laba iseng membangun apartemen jaring mewah ketimbang alat hitung.
+
+## Bab Satu: Sempoa Berbisik dan Misteri Ikan Asin
+
+Kampung Semut Merayap bukanlah kampung biasa. Namanya saja sudah cukup membingungkan; tidak ada populasi semut yang signifikan merayap di sana, setidaknya tidak lebih banyak dari kampung-kampung lain yang lebih jujur dalam penamaan, seperti Kampung Pisang Rebus atau Desa Angin Sejuk Sepoi-sepoi Basa-basi. Keunikan Kampung Semut Merayap terletak pada penduduknya dan kejadian-kejadian kecil yang selalu terasa sedikit miring dari poros realitas. Di sini, ayam jago bisa berkokok dalam tiga bahasa daerah (meski sering salah tata bahasa), dan layangan putus konon kadang mendarat di bulan sabit (menurut penuturan Pak Sastro, penjual es cincau yang kredibilitasnya setipis lapisan gula di cincaunya).
+
+Pak Bejo sendiri adalah produk sempurna dari lingkungannya. Pria paruh baya dengan kumis yang selalu tampak seperti baru saja kalah berdebat dengan sisir, ia menjalani hidup dengan filosofi "mengalir saja seperti air comberan di musim kemarau"—pelan, sedikit berbau, dan penuh kejutan tak terduga. Sempoa warisan kakek buyutnya, yang oleh keluarga dinamai "Si Kliwir" karena salah satu bilah bambunya sedikit melengkung seperti rambut keriting, adalah salah satu keanehan yang ia terima begitu saja.
+
+Keanehan Si Kliwir bukan hanya pada tampilannya yang antik atau materialnya yang eksotis. Sempoa itu... hidup. Bukan hidup dalam artian biologis, tentu saja. Ia tidak butuh makan nasi uduk atau nonton sinetron azab. Tapi, biji-bijiannya sering bergerak sendiri. *Kletek... kletek... tak!* Suara itu kadang terdengar di malam hari, atau saat Pak Bejo sedang khusyuk menyeruput kopi paginya. Awalnya ia mengira itu tikus, atau mungkin roh penasaran kakek buyutnya yang ingin mengingatkan cucunya untuk tidak lupa menyiram tanaman bonsai. Tapi suara itu terlalu teratur, terlalu... matematis.
+
+Suatu sore, ketika Pak Bejo sedang meratapi nasib dompetnya yang setipis keripik singkong menjelang akhir bulan, Si Kliwir berbunyi. *Kletek... tak... kletek-kletek... tak!* Lima biji di baris atas bergeser ke kiri, dua di bawah ke kanan. Pak Bejo, karena iseng, mencatat konfigurasinya di secarik kertas bekas bungkus gorengan. Lima menit kemudian, Bu Rumi, tetangga sebelah rumah yang terkenal dengan kemampuan tawar-menawarnya yang setajam silet dan volume suaranya yang bisa menyaingi pengeras suara masjid, datang tergopoh-gopoh.
+
+"Pak Bejo! Pak Bejo! Liat kucing saya, si Bleki, nggak?" tanyanya dengan napas tersengal. "Tadi saya jemur ikan asin lima biji, tahu-tahu tinggal dua! Pasti dicolong si Bleki lagi!"
+
+Pak Bejo terdiam, menatap catatan konfigurasi Si Kliwir: Lima geser kiri, dua geser kanan. Kebetulan? Mungkin. Tapi kejadian serupa terus berulang. Si Kliwir berbunyi *kletek-tak*, dan tak lama kemudian tukang pos datang membawa surat tagihan listrik. *Kletek-kletek-tak-tak*, dan anak Pak RT jatuh dari sepeda persis di depan rumah Pak Bejo. Sempoa itu tampak seperti sedang menghitung probabilitas kejadian-kejadian trivial di Kampung Semut Merayap. Namun, Pak Bejo, dengan kearifannya yang setara dengan air teh tawar, memutuskan bahwa itu mungkin hanya imajinasinya saja, atau efek samping dari terlalu banyak makan singkong rebus.
+
+## Bab Dua: Demam Emas (atau Paling Tidak, Demam Sendal Jepit Bekas)
+
+Suatu pagi, Kampung Semut Merayap diguncang oleh berita yang lebih heboh daripada gosip perselingkuhan antara ketua arisan RT 03 dengan tukang kredit panci keliling. Pak Sastro si penjual es cincau, dalam keadaan setengah sadar antara tidur dan menghitung laba rugi penjualan cincau kemarin, mengklaim telah bermimpi didatangi sosok berjubah hitam yang memberitahukan lokasi harta karun peninggalan zaman kerajaan entah-berantah di bawah pohon nangka tua di belakang balai desa.
+
+Dalam sekejap, Kampung Semut Merayap dilanda demam pencarian harta karun. Cangkul, sekop, linggis, bahkan sendok makan dan centong nasi dikeluarkan dari persembunyian. Warga, dari yang muda hingga yang giginya tinggal dua, berbondong-bondong menuju pohon nangka keramat itu. Logika dan akal sehat tampaknya menguap lebih cepat daripada embun pagi di bawah terik matahari khatulistiwa. Bu Rumi, yang biasanya sangat perhitungan, bahkan terlihat ikut menggali dengan semangat '45, berbekal sutil penggorengan kesayangannya.
+
+"Siapa tahu isinya emas batangan, Pak Bejo!" serunya ketika melihat Pak Bejo hanya termangu di teras rumahnya. "Nanti kalau dapat, saya mau beli mesin cuci otomatis 10 tabung!"
+
+Pak Bejo hanya tersenyum tipis. Di dalam rumah, Si Kliwir mulai beraksi. Bukan sekadar *kletek-kletek* biasa, kali ini bunyinya lebih riuh, lebih heboh, seolah sedang menghitung transaksi di bursa saham Tokyo saat jam makan siang. Biji-bijiannya bergerak liar, naik turun, kiri kanan, seperti sedang menari jaipong diiringi musik tekno. Suaranya begitu keras hingga Pak Bejo harus menutup telinga.
+
+Merasa terganggu dan sedikit kasihan pada sempoa tua itu, Pak Bejo mendekat. Ia teringat pesan samar kakek buyutnya dalam sebuah surat lusuh yang ia temukan terselip di buku resep masakan (di antara resep rendang jengkol dan oseng pare): "Jika Si Kliwir bernyanyi terlalu keras, tenangkan ia dengan sentuhan angka prima dan bisikan arah angin barat daya."
+
+Entah apa maksudnya, tapi Pak Bejo, dalam keisengannya yang legendaris, mulai menggeser-geser biji sempoa itu. Ia mencoba mengingat-ingat pelajaran matematika SD tentang bilangan prima: dua, tiga, lima, tujuh, sebelas... Ia menggeser dua biji, lalu tiga, lalu lima, sambil sesekali melirik ke arah barat daya, seolah arah angin punya pengaruh pada algoritma sempoa itu. Setelah beberapa menit melakukan ritual absurd tersebut, Si Kliwir akhirnya tenang. Biji-bijiannya berhenti bergerak dalam konfigurasi yang aneh: 4, 8, 15, 16, 23, 42. Pak Bejo mengangkat bahu, menganggap tugasnya selesai, lalu kembali menyeruput kopinya yang sudah dingin.
+
+Sementara itu, di bawah pohon nangka, para pemburu harta karun hanya menemukan seonggok sampah peradaban: beberapa botol limun jadul, tulang belulang yang diduga milik ayam panggang sisa piknik zaman baheula, dan koleksi sendal jepit bekas berbagai merek dan ukuran. Kekecewaan melanda kampung. Pak Sastro nyaris digantung di pohon nangka itu jika tidak segera kabur sambil mendorong gerobak cincaunya dengan kecepatan yang memecahkan rekor lari sprint tingkat RW.
+
+## Bab Tiga: Angka Misterius dan Tiket Lotere yang Terlupakan
+
+Keesokan harinya, suasana Kampung Semut Merayap kembali normal, atau setidaknya senormal mungkin untuk ukuran kampung tersebut. Warga kembali pada rutinitas mereka, melupakan mimpi harta karun dan kembali pada kenyataan tagihan bulanan dan cicilan motor. Pak Bejo, saat sedang membersihkan meja ruang tamunya dari debu dan remah-remah kerupuk, menemukan secarik kertas lotere yang ia beli iseng beberapa minggu lalu dari seorang penjual keliling yang tampak meyakinkan karena memakai kacamata hitam di malam hari.
+
+Iseng (kata kunci dalam hidup Pak Bejo), ia mengambil koran bekas kemarin yang ia gunakan untuk membungkus biji salak. Di halaman belakang, terpampang pengumuman hasil undian lotere nasional "Rejeki Gampang Tanpa Mikir Panjang". Pak Bejo membandingkan angka di tiket loterenya dengan angka pemenang di koran.
+
+Matanya membelalak. Jantungnya berdegup lebih kencang daripada genderang mau perang. Kumisnya bergetar hebat. Angka di tiket loterenya: 4, 8, 15, 16, 23, 42. Persis sama dengan konfigurasi akhir Si Kliwir kemarin sore!
+
+Pak Bejo Susanto, pria sederhana dari Kampung Semut Merayap, pemilik sempoa bambu antik, telah memenangkan hadiah utama lotere nasional. Jumlahnya? Cukup untuk membeli seluruh Kampung Semut Merayap, termasuk pohon nangkanya, gerobak cincau Pak Sastro, dan mungkin sisa sendal jepit bekas di bawah pohon itu. Ia mendapatkan rejeki nomplok, sebuah keberuntungan mendadak yang skalanya bahkan tidak bisa dihitung oleh Si Kliwir dalam kondisi paling prima sekalipun.
+
+## Bab Empat: Filantropi Absurd dan Kolam Renang Ikan Mas
+
+Berita kemenangan Pak Bejo menyebar lebih cepat daripada api membakar ilalang kering di musim kemarau yang disponsori oleh diskon minyak tanah. Kampung Semut Merayap gempar (lagi). Kali ini bukan karena harta karun fiktif, tapi karena kekayaan nyata salah satu warganya. Bu Rumi adalah orang pertama yang datang, kali ini tidak mencari kucingnya, tapi membawa proposal setebal kamus bahasa Inggris-Indonesia untuk program "Pemberdayaan Ibu-Ibu PKK Melalui Pelatihan Merajut Sarung Bantal Berteknologi Nano".
+
+Tapi Pak Bejo punya rencana lain. Alih-alih membeli mobil mewah, rumah megah, atau berlibur ke "Negri Menara Eifel" (seperti yang ia lihat di poster kalender), ia memutuskan untuk menginvestasikan uangnya pada proyek-proyek yang menurutnya "penting bagi kemajuan peradaban umat manusia (dan hewan)".
+
+Proyek pertamanya adalah mendanai penelitian mendalam tentang "Sifat Aerodinamis Kerupuk Udang dan Potensinya Sebagai Alat Transportasi Jarak Dekat". Ia menyewa seorang profesor fisika pensiunan yang menghabiskan hari-harinya mencoba membuktikan bahwa bumi itu sebenarnya berbentuk seperti buah belimbing wuluh. Bersama-sama, mereka menghabiskan berminggu-minggu melemparkan berbagai jenis kerupuk dari atap rumah Pak Bejo, mencatat waktu terbang, sudut luncur, dan tingkat kerenyahannya saat mendarat.
+
+Proyek kedua adalah membangun kolam renang ukuran semi-olimpiade di halaman belakang rumahnya. Bukan untuk dirinya, tapi untuk koleksi ikan mas koki miliknya. Kolam itu dilengkapi dengan sistem tata suara bawah air yang memutar musik gamelan Jawa 24 jam sehari dan papan loncat mini. Pak Bejo bahkan mencoba melatih ikan-ikan mas itu untuk melakukan formasi renang indah, meski hasilnya lebih mirip kepanikan massal saat waktu makan tiba.
+
+Proyek ketiga, dan mungkin yang paling ambisius, adalah mendirikan "Akademi Debat Merpati". Ia percaya bahwa merpati memiliki potensi intelektual yang belum tergali. Ia membangun podium-podium kecil di atap rumahnya dan mencoba mengajarkan dasar-dasar logika dan retorika kepada burung-burung itu menggunakan remah-remah roti sebagai insentif. Hasilnya? Merpati-merpati itu menjadi lebih gemuk dan lebih berani buang kotoran di kepala Pak Bejo saat ia sedang memberikan "kuliah".
+
+Bu Rumi hanya bisa menggeleng-gelengkan kepala melihat kelakuan tetangganya itu. "Uang banyak kok malah dipakai buat ngurusin kerupuk terbang sama ikan mas disko," gumamnya sambil terus mengawasi kucingnya, si Bleki, yang tampak tertarik mengamati properti aerodinamis kerupuk udang yang berjatuhan.
+
+## Bab Lima: Teori Probabilitas Kecoak Terbang dan Ketenangan Sempoa
+
+Tentu saja, Pak Bejo mencoba mengulang keberuntungannya. Ia membeli lusinan tiket lotere setiap minggu. Ia mencoba berbagai kombinasi angka prima, arah angin, bahkan mencoba "menenangkan" Si Kliwir sambil membacakan puisi Chairil Anwar atau menyanyikan lagu dangdut koplo. Tapi sempoa itu tetap diam, atau paling banter hanya mengeluarkan bunyi *kletek* pelan yang memprediksi kapan lalat akan mendarat di cangkir kopinya.
+
+Setelah berbulan-bulan mencoba tanpa hasil, dan setelah dana penelitian kerupuk mulai menipis (ternyata kerupuk udang kualitas super itu mahal juga), Pak Bejo akhirnya duduk termenung di depan Si Kliwir. Ia memandangi biji-bijian tua itu, bilah bambu yang melengkung, dan debu yang menempel di celah-celahnya.
+
+Perlahan, sebuah pemahaman absurd mulai terbentuk di benaknya. Mungkin Si Kliwir bukanlah mesin prediksi masa depan atau kalkulator keberuntungan. Mungkin ia adalah semacam... antena kosmik yang sangat sensitif terhadap fluktuasi probabilitas kuantum lokal. Kemenangan loterenya bukanlah hasil perhitungan murni Si Kliwir.
+
+Ia teringat kembali hari ketika ia memenangkan lotere. Saat itu, seluruh Kampung Semut Merayap sedang dilanda demam harta karun. Energi kolektif, harapan, dan sedikit ketamakan warga terfokus pada satu titik: "menemukan keberuntungan" di bawah pohon nangka. Mungkin energi mental kolektif yang kuat dan terfokus itulah yang "mengganggu" medan probabilitas lokal. Dan Si Kliwir, dengan kepekaannya yang aneh, menangkap "gema" dari gangguan itu. Ritual "menenangkan" sempoa dengan angka prima dan arah angin barat daya yang ia lakukan secara iseng itu, secara kebetulan, bertepatan dengan momen puncak fluktuasi probabilitas tersebut, menghasilkan konfigurasi angka yang kemudian muncul di undian lotere. Ditambah lagi, mungkin ada faktor lain, seperti posisi planet Jupiter yang sedikit bergeser karena terdorong mikro-meteoroid, atau seekor kecoak yang memutuskan terbang ke arah timur laut pada pukul 15:07 WIB, yang semuanya berkontribusi pada anomali statistik tersebut. Itu adalah badai sempurna kebetulan kosmik yang disaring melalui sempoa bambu tua.
+
+Kesimpulan ini, tentu saja, sama sekali tidak ilmiah dan sangat absurd. Tapi bagi Pak Bejo, itu terasa masuk akal dalam konteks Kampung Semut Merayap dan sempoa warisan kakek buyutnya. Rejeki nomplok itu bukanlah sesuatu yang bisa diprediksi atau direplikasi, melainkan sebuah anomali indah dalam tarian acak alam semesta.
+
+Pak Bejo tersenyum. Ia tidak lagi terobsesi mencari cara memenangkan lotere lagi. Uangnya memang tidak sebanyak dulu, tapi cukup untuk melanjutkan proyek-proyek anehnya dalam skala yang lebih kecil. Penelitian kerupuk kini fokus pada kerenyahan, kolam ikan masnya menjadi akuarium biasa (meski musik gamelan kadang masih diputar), dan akademi debat merpati dibubarkan (meski merpati-merpati itu masih sering nongkrong di atap rumahnya, mungkin menunggu sesi kuliah berikutnya).
+
+Si Kliwir kembali menjadi penghuni meja ruang tamu yang tenang. Sesekali ia masih berbunyi *kletek-kletek*, tapi kini Pak Bejo tahu itu mungkin hanya prediksinya tentang kapan gerobak tukang somay langganannya akan lewat di depan rumah. Dan entah kenapa, pengetahuan itu terasa lebih menenangkan daripada memenangkan lotere lagi. Kampung Semut Merayap pun kembali pada ritme absurdnya, sedikit lebih kaya dalam hal cerita aneh, dan dengan seorang warga yang kini dikenal sebagai "Juragan Kerupuk Terbang dan Pelatih Ikan Mas Disko". Bu Rumi masih skeptis, tapi diam-diam ia mulai mengamati arah terbang kecoak di rumahnya. Siapa tahu.
+
+---
+**Illustration:** "A humorous scene set in a quirky Indonesian village yard. In the center, Pak Bejo, a middle-aged man with a confused-looking mustache, is earnestly showing a complex aerodynamic diagram drawn on a large banana leaf to a skeptical-looking pigeon perched on a small wooden podium. Nearby, several goldfish wearing tiny party hats swim in a small, ornate inflatable pool. In the background, an old bamboo abacus sits on a table, its beads arranged in the sequence 4, 8, 15, 16, 23, 42, glowing faintly."

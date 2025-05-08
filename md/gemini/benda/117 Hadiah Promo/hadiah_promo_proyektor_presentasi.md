@@ -1,0 +1,44 @@
+# Benda Optik Pemberian Cuma Cuma
+
+## Ihwal Stapler dan Konsekuensi Optiknya
+
+Budi Santoso bukanlah tipe orang yang sengaja mencari masalah. Masalah, tampaknya, memiliki semacam sistem navigasi internal yang secara spesifik menargetkan individu-individu seperti Budi: pegawai tingkat menengah yang niatnya baik tapi koordinasi tangan-matanya sering kali berselisih paham dengan hukum fisika dasar, terutama yang melibatkan cairan panas dan alat elektronik kantor. Namun, masalah kali ini datang bukan karena kopi tumpah atau insiden pemanggang roti di ruang rapat (jangan tanya), melainkan karena kesepakatan promosi yang tampak terlalu bagus untuk dilewatkan.
+
+Departemennya, Divisi Penataan Ulang Arsip dan Dokumentasi Berkala (DPUADB), baru saja kehabisan stapler. Bukan satu atau dua, tapi secara misterius, *semua* stapler di lantai itu lenyap dalam kurun waktu 24 jam. Teori konspirasi bermunculan: sabotase dari Divisi Sebelah (yang terkenal licik dalam perebutan anggaran teh celup), fenomena alamiah migrasi stapler musiman, atau mungkin Pak Herman dari akunting diam-diam membangun replika Menara Eiffel dari logam kantor. Apa pun penyebabnya, Budi, sebagai kepala sub-bagian yang paling dekat dengan lemari suplai, ditugaskan untuk restorasi persenjataan penjepret kertas.
+
+Di sinilah promosi itu masuk. Toko "Sumber Berkah Alat Tulis & Aneka Kebutuhan Absurd" sedang mengadakan promo: beli seratus stapler tipe XB-7 Heavy Duty (yang menurut brosur mampu menjepret "hingga 150 lembar kertas atau satu buku telepon ukuran sedang"), dapatkan hadiah langsung berupa proyektor presentasi merek "Cap Semesta Prima". Logika Budi, yang saat itu sedikit terganggu oleh aroma disinfektan dari pembersihan insiden pemanggang roti, berkata: *Seratus stapler mungkin sedikit berlebihan untuk dua belas staf, tapi proyektor gratis? Kapan lagi? Proyektor lama toh sudah menjadi artefak arkeologi setelah insiden teh chamomile tempo hari.*
+
+Maka, seratus stapler pun dibeli. Kardusnya memenuhi separuh kubikel Budi, menciptakan benteng pertahanan mini yang membuatnya merasa sedikit seperti raja di kastil kardusnya. Dan proyektor itu? Benda itu datang dalam kotak polos dengan instruksi manual setebal pamflet: satu halaman berisi diagram colokan listrik, satu halaman berisi daftar peringatan samar ("Jangan arahkan ke formasi awan kumulonimbus selama badai petir," "Hindari kontak visual berkepanjangan jika Anda memiliki kecenderungan filosofis," dan "Jauhkan dari jangkauan hamster peliharaan yang ambisius"), dan sisanya kosong.
+
+## Presentasi Penentu Nasib (dan Kewarasan)
+
+Kesempatan untuk menggunakan hadiah promo itu datang lebih cepat dari dugaan. Ibu Ratna Wulandari, Direktur Regional Divisi Operasional Belahan Bumi Utara Bagian Tengah (atau jabatannya semacam itulah, Budi tidak pernah yakin), mengumumkan inspeksi mendadak dan meminta presentasi tentang "Sinergitas Progresif dalam Optimalisasi Alur Kerja Dokumentatif Menyongsong Era Disrupsi 4.0". Budi, sebagai satu-satunya orang di DPUADB yang tahu cara membuat *bullet points* di PowerPoint, otomatis menjadi tumbal.
+
+Ruang rapat terasa dingin, bukan hanya karena AC yang disetel pada suhu "Antartika Ringan", tapi juga karena tatapan Ibu Ratna yang memiliki kemampuan membekukan antusiasme pada radius sepuluh meter. Budi, dengan gugup, menyambungkan proyektor "Cap Semesta Prima" ke laptopnya. Benda itu menyala dengan dengungan rendah yang aneh, seperti paduan suara lebah yang sedang bermeditasi.
+
+Slide pertama muncul di dinding: "Selamat Datang di Masa Depan Efisiensi!" Tulisannya jelas, gambarnya standar – orang-orang tersenyum memakai jas sambil menunjuk grafik yang naik. Namun, Budi merasa ada yang aneh. Udara di ruangan terasa... lebih optimis? Pak Herman dari akunting, yang biasanya memasang ekspresi seolah baru saja menelan kamus, tiba-tiba tersenyum lebar tanpa alasan jelas.
+
+Budi mengabaikannya, menganggapnya sebagai efek plasebo dari judul slide. Ia melanjutkan ke slide kedua: "Target Audiens: Profesional Muda Bersemangat." Seketika, Ibu Ratna, wanita paruh baya yang gaya busananya lebih condong ke arah "konservatif era kolonial", mulai mengetuk-ngetukkan kakinya mengikuti irama yang hanya bisa didengarnya sendiri. Di sudut lain, beberapa staf muda mulai berbisik tentang rencana *start-up* aplikasi penjadwalan rapat berbasis *blockchain*.
+
+Slide ketiga: "Analisis SWOT: Mengidentifikasi Kekuatan Internal." Proyektor berdengung sedikit lebih keras. Tiba-tiba, semua orang di ruangan itu secara naluriah menegakkan punggung, membusungkan dada, dan merasa sangat kompeten dalam segala hal. Budi sendiri merasa yakin bisa menyelesaikan Rubik's Cube sambil melakukan *juggling* tiga buah nanas, padahal kemampuan motorik halusnya biasanya setara dengan sarung tangan oven yang mencoba merajut.
+
+Keganjilan mencapai puncaknya pada slide keempat: "Grafik Proyeksi Pertumbuhan Pendapatan." Grafik batang berwarna biru cerah muncul di dinding. Bersamaan dengan itu, cangkir-cangkir kopi di atas meja mulai bergetar. Perlahan, tapi pasti, permukaan kopi di dalamnya mulai naik, meluap, dan membentuk miniatur grafik batang identik di atas tatakan cangkir. Beberapa staf ternganga. Pak Herman malah mencatatnya di buku agenda.
+
+Budi mulai panik. Ini jelas bukan bagian dari fitur standar proyektor. Ia melirik manual yang tergeletak di meja. Tidak ada bagian "Troubleshooting: Jika Proyektor Mulai Memanifestasikan Konsep Abstrak Secara Fisik". Ia mencoba mempercepat presentasi.
+
+Slide kelima: "Menyelami Tantangan Pasar." Lantai di bawah kaki Budi terasa... lembap? Aroma samar kaporit tercium. Ibu Ratna mengernyit, mungkin mengira ada kebocoran pipa.
+
+Slide keenam: "Solusi *Out-of-the-Box*." Ini adalah slide pamungkas Budi, berisi ide-ide briliannya (atau setidaknya ide yang terdengar brilian setelah tiga cangkir kopi instan). Proyektor "Cap Semesta Prima" tampaknya sangat antusias dengan konsep ini. Cahayanya berkedip liar. Dinding tempat gambar diproyeksikan mulai beriak seperti permukaan air. Lalu, dengan bunyi *plop* yang lembut dan membingungkan, Budi mendapati dirinya tidak lagi berdiri di depan meja rapat.
+
+Ia berada *di luar* jendela ruang rapat, di lantai tujuh, berpegangan pada tepian jendela yang sempit, dengan angin sore meniup dasinya ke samping. Di dalam, slide "Solusi *Out-of-the-Box*" masih terpampang di dinding, kini memproyeksikan gambar kantor kosong tempat Budi seharusnya berdiri. Laptopnya masih di meja, terhubung ke proyektor yang berdengung puas. Orang-orang di dalam menatap dinding, lalu ke jendela tempat Budi menggantung seperti hiasan gedung yang salah pasang, lalu kembali ke dinding, dengan ekspresi campuran antara ngeri, bingung, dan sedikit penasaran apakah ini bagian dari presentasi interaktif.
+
+## Epilog di Ketinggian dan Gudang Barang Aneh
+
+Evakuasi Budi melibatkan petugas keamanan, tangga darurat, dan banyak teriakan yang tidak profesional. Presentasi dibatalkan. Anggaran tidak disetujui. Proyektor "Cap Semesta Prima" segera disita dan dikarantina oleh tim yang biasanya menangani kebocoran bahan kimia atau penampakan hantu di toilet lantai tiga. Budi mendapat surat peringatan resmi karena "Menciptakan Situasi Kerja Berbahaya yang Melibatkan Gravitasi dan Metafora yang Diambil Terlalu Harfiah" serta cuti paksa selama seminggu untuk "refleksi diri dan pemeriksaan ketinggian".
+
+Belakangan, sebuah memo internal beredar (dicetak, bukan diproyeksikan, untungnya) yang menyatakan bahwa proyektor "Cap Semesta Prima" adalah bagian dari *batch* promosi yang ditarik kembali karena "efek samping visualisasi konseptual yang tidak terduga". Rupanya, pabriknya juga memproduksi generator lubang cacing saku dan alat pembuat teh otomatis yang bisa memprediksi harga saham (dengan akurasi yang meragukan).
+
+Budi kembali bekerja seminggu kemudian, sedikit lebih pucat dan dengan keengganan baru terhadap jendela dan kata "kotak". Seratus stapler masih menumpuk di kubikelnya, saksi bisu dari ambisi promosi yang berakhir di luar nalar. Setidaknya, ia kini punya cerita yang tak terkalahkan di acara kumpul-kumpul kantor, meskipun ia lebih suka melupakannya. Terutama bagian menggantung di lantai tujuh.
+
+---
+**Illustration:** "A slightly panicked, mediocre office worker in a cheap suit clinging precariously to the outside ledge of a seventh-floor office window. Inside the brightly lit meeting room, a projector beams the words 'Out-of-the-Box Solutions!' onto the wall where the worker *should* be standing. Colleagues inside stare with baffled expressions, one stern-looking boss taps her foot impatiently, and tiny coffee cups on the table are overflowing in the shape of bar graphs. The style is cartoonishly absurd with a touch of mundane office horror."

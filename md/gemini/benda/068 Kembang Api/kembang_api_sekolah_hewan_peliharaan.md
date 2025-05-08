@@ -1,0 +1,48 @@
+# Simfoni Serutan Kayu dan Kepanikan Terstruktur
+
+## Akademi dan Ambisinya yang Agak Lembab
+
+Akademi Prestisius Pelatihan Peliharaan Prima, atau yang lebih dikenal oleh para staf kebersihannya sebagai AP4 (karena menyebut nama lengkapnya akan memotong waktu istirahat minum teh mereka yang berharga), bukanlah sekolah biasa untuk hewan kesayangan Anda. Terletak di sebuah bangunan bergaya Victoria yang sedikit miring—hasil dari kesalahan perencanaan fondasi yang melibatkan terlalu banyak antusiasme dan terlalu sedikit semen—akademi ini bertujuan mulia: mengubah gumpalan bulu menggemaskan Anda menjadi anggota masyarakat yang tertib, sopan, dan, yang paling penting, mampu mengisi formulir pajak mereka sendiri jika diperlukan (meskipun kurikulum bagian terakhir ini masih dalam tahap uji coba yang sangat teoretis).
+
+Kepala Sekolahnya adalah Barnaby Buttercup, seekor marmut berperawakan gempal dengan obsesi patologis terhadap efisiensi birokrasi. Meja kerjanya, yang secara proporsional lebih besar dari rata-rata habitat marmut di alam liar, dipenuhi tumpukan formulir yang dikategorikan dengan sistem yang hanya dipahami olehnya dan mungkin oleh beberapa jenis jamur langka yang tumbuh di sudut ruang arsip. Ambisi terbesar Buttercup bukanlah menghasilkan lulusan yang bahagia, tetapi lulusan yang datanya terkelola dengan rapi dalam sistem pengarsipan tiga salinan miliknya.
+
+## Pelajaran Tentang Ledakan yang Tidak Meledak (Pada Awalnya)
+
+Menjelang musim perayaan tahunan, di mana langit malam akan dihiasi oleh apa yang oleh manusia disebut "pertunjukan kembang api spektakuler" dan oleh sebagian besar hewan disebut "serangan mendadak dari neraka yang berisik dan berwarna-warni", AP4 memperkenalkan mata pelajaran wajib: Manajemen Ledakan Auditif Tingkat Dasar. Kelas ini diajarkan oleh Profesor Quentin Quibble, seekor kakaktua berjambul sulfur yang kecintaannya pada teori akademis hanya dilampaui oleh ketakutannya yang tersembunyi pada suara keras mendadak, sebuah ironi yang tampaknya luput dari perhatian dewan pengawas akademi.
+
+Sesi pertama dimulai dengan apa yang disebut Profesor Quibble sebagai "Pendekatan Desensitisasi Bertahap". Ini melibatkan pemutaran rekaman suara kembang api Level 1, yang terdengar mencurigakan seperti seseorang menjatuhkan biskuit jahe ke lantai keramik dari ketinggian lutut. Reaksi para siswa bervariasi. Fido, seekor Golden Retriever yang optimisme abadinya hanya bisa disaingi oleh ketidakmampuannya memahami konsep bahaya, mencoba melakukan perintah "duduk" setiap kali suara biskuit itu terdengar. Chairman Meow, kucing Siam aristokratik yang percaya bahwa kehadirannya di akademi adalah hasil dari konspirasi rendahan, hanya mendesis pelan pada speaker murahan di sudut ruangan. Shelly, kura-kura yang mengukur waktu dalam skala geologis, tampaknya tidak menyadari apa pun yang terjadi. Sementara itu, di sudut lain, Sparky si hamster, makhluk kecil dengan energi kinetik yang mengkhawatirkan dan obsesi pada gesekan, terlihat asyik mengumpulkan serutan kayu menjadi tumpukan kecil yang rapi, sesekali menggosok-gosokkannya dengan semangat yang agak berlebihan. Ini adalah detail yang, seperti kebanyakan detail kecil dalam kehidupan, akan segera menjadi sangat, sangat penting.
+
+## Eskalasi Akustik dan Birokrasi Preventif
+
+Minggu berikutnya, Profesor Quibble, dengan sedikit gemetar pada jambulnya, mengumumkan peningkatan ke Level 2: "Popcorn Meletus dalam Panci Baja Tahan Karat dengan Tutup Sedikit Terbuka". Suara ini sedikit lebih meyakinkan, cukup untuk membuat Fido mencoba berguling dan Chairman Meow mempertimbangkan untuk menulis surat keluhan resmi kepada Perserikatan Bangsa-Bangsa Kucing (jika organisasi semacam itu ada, dan dia cukup yakin seharusnya ada).
+
+Kegelisahan yang meningkat di antara para siswa (dan pengajar) tidak luput dari perhatian Kepala Sekolah Buttercup. Sebagai tanggapan, ia segera mengeluarkan memo setebal tiga halaman, dicetak rangkap empat, berjudul "Protokol Standar Operasional Tanggap Darurat untuk Insiden Akustik Tak Terduga Tingkat Wortel atau Lebih Tinggi". Memo tersebut berisi diagram alur yang rumit, instruksi evakuasi bertahap yang melibatkan pembentukan garis lurus berdasarkan panjang ekor (diskriminatif, menurut Chairman Meow), dan lampiran formulir laporan insiden awal (Formulir IA-01a) yang harus diisi *sebelum* mengevakuasi diri.
+
+Sementara itu, Sparky si hamster telah berhasil membangun gundukan serutan kayu yang mengesankan, hampir setinggi rumah miniaturnya. Aktivitas menggosoknya menjadi lebih intens, menghasilkan dengungan rendah yang nyaris tak terdengar di tengah suara popcorn meletus dari speaker.
+
+## Klimaks yang Tidak Direncanakan dan Kepanikan yang Sangat Terstruktur
+
+Tibalah hari penentuan: pemutaran rekaman Level 3, yang dijanjikan Profesor Quibble akan mensimulasikan "Ledakan Balon Ulang Tahun Berukuran Sedang di Dalam Ruang Gema Katedral". Profesor Quibble, tampak lebih pucat dari biasanya di balik bulu-bulunya, mendekati pemutar kaset dengan langkah ragu-ragu. Para siswa menahan napas (kecuali Shelly, yang mungkin sedang menahan napas untuk alasan lain, atau mungkin hanya tidur).
+
+Tepat ketika jari gemetar Quibble hendak menekan tombol 'Play', sebuah suara ledakan yang sangat *nyata*—serangkaian letupan tajam dan cepat—terdengar dari luar jendela. Ini bukan simulasi. Ini bukan Level 3. Ini bahkan bukan Level 4 ("Sekawanan Merpati Terkejut Lepas Landas dari Atap Seng"). Ini adalah suara petasan korek murahan, jenis yang biasanya dinyalakan anak-anak iseng di gang belakang.
+
+Kekacauan yang terjadi kemudian adalah contoh sempurna dari teori chaos yang diterapkan pada fauna domestik. Fido, dalam kebingungannya, mencoba melakukan kombinasi "duduk", "berguling", dan "ambil" secara bersamaan, menghasilkan gerakan memutar yang membingungkan. Chairman Meow melesat ke atas tirai beludru lusuh dengan kecepatan yang menentang hukum fisika kucing. Shelly, secara naluriah, menarik kepala dan kakinya ke dalam cangkangnya, keputusan paling rasional yang dibuat di ruangan itu hari itu.
+
+Dan Profesor Quibble? Instruktur Manajemen Ledakan Auditif itu memekik dengan nada oktaf yang jauh melampaui kapasitas pita suara kakaktua normal dan menyelam mencari perlindungan di bawah meja kerjanya yang reyot, menggigil hebat. Ternyata, sang ahli lebih takut pada ledakan kecil daripada murid-muridnya. Ironi ini begitu kental hingga Anda hampir bisa mengoleskannya pada roti panggang.
+
+Kekacauan semakin menjadi ketika alarm kebakaran ultra-sensitif di lorong, yang dirancang untuk mendeteksi peningkatan suhu sepersekian derajat akibat seekor lalat bersin terlalu keras, mulai melolong. Suaranya tidak seperti alarm biasa; lebih mirip paduan suara paus beluga yang sedang mengalami krisis paruh baya.
+
+## Penjelasan yang Mengecewakan dan Formulir yang Memuaskan
+
+Investigasi segera diluncurkan, dipimpin langsung oleh Kepala Sekolah Buttercup yang melihat ini sebagai kesempatan emas untuk menguji efektivitas Formulir Laporan Insiden Lengkap (Formulir LI-KP2b, revisi ketiga). Penyebab ledakan itu ternyata jauh lebih biasa dan jauh lebih hamster-sentris daripada yang diperkirakan.
+
+Sparky si hamster, dalam puncak obsesi gesekannya, telah menggosok tumpukan serutan kayunya begitu kuat hingga menghasilkan percikan api statis. Percikan ini, secara kebetulan yang sangat disayangkan, mendarat tepat di atas tumpukan kecil petasan korek mainan yang tergeletak di dekat kandangnya. Petasan ini seharusnya menjadi properti demonstrasi "tidak berbahaya" untuk kelas minggu depan, tetapi petugas kebersihan yang agak pelupa (dan mungkin sedikit rabun) telah meletakkannya terlalu dekat dengan sumber panas laten yang ternyata adalah seekor hamster hiperaktif.
+
+Akibatnya, serangkaian ledakan kecil memicu kepanikan massal, memicu alarm kebakaran super sensitif, yang pada gilirannya memicu Kepala Sekolah Buttercup untuk mengeluarkan setumpuk formulir baru. Lingkaran kehidupan birokrasi AP4.
+
+Profesor Quibble segera diberi cuti stres berbayar dan paket terapi intensif yang melibatkan mendengarkan suara hujan lembut dan afirmasi positif yang dibisikkan oleh burung parkit. Chairman Meow berhasil menegosiasikan kompensasi berupa pasokan tuna sirip biru kalengan selama sebulan penuh atas "trauma emosional dan penghinaan terhadap martabat felin". Fido, secara mengejutkan, mendapat nilai A+ untuk "Kepatuhan Teladan di Tengah Kekacauan Tak Terduga". Sparky dipindahkan ke kandang beton bertulang mini di ruang bawah tanah dengan label "Potensi Piromania Pengerat – Awasi Dengan Ketat" dan persediaan serutan kayunya dibatasi secara ketat.
+
+AP4 mengeluarkan pernyataan resmi yang menyalahkan insiden tersebut pada "anomali elektrostatik atmosferik lokal yang tidak terduga" dan mengumumkan penambahan mata pelajaran baru yang mendesak: "Teknik Pernapasan Dalam dan Penerimaan Zen dalam Menghadapi Kejutan Sensorik Mendadak". Pelajaran pertama dijadwalkan minggu depan, dengan asumsi Kepala Sekolah Buttercup selesai merancang formulir pendaftarannya.
+
+---
+**Illustration:** "A chaotic classroom scene in a slightly tilted Victorian building. A panicked sulphur-crested cockatoo professor is hiding under a desk. A golden retriever dog is spinning in confused circles. A Siamese cat is clinging dramatically to a velvet curtain. In the corner, a hamster cage contains a hamster looking innocently at a small pile of smoking toy firecrackers. Presiding over the chaos, a plump guinea pig headmaster wearing tiny spectacles is diligently filling out a ridiculously long form amidst floating feathers and wood shavings. The style should be whimsical and absurdly detailed."

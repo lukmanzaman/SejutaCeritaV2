@@ -1,0 +1,48 @@
+# Tinta Neon Sang Baron Pemarah
+
+## Kastil yang Lebih Mirip Tumpukan Keluhan Berbatu
+
+Barnaby Buttercup adalah tipe pria yang akan mengurutkan koleksi remah rotinya berdasarkan abjad jika diberi cukup waktu dan kaca pembesar yang memadai. Ketelitiannya legendaris, setidaknya di lingkaran kecil para arsiparis yang menganggap debu sebagai kolega dan keheningan sebagai musik latar terbaik. Maka, ketika ia ditugaskan ke Kastil Greymould, sebuah bangunan yang lebih mirip hasil perselisihan sengit antara seorang arsitek mabuk dan tumpukan batu bata yang keras kepala, ia menganggapnya sebagai tantangan personal. Tugasnya terdengar sederhana di atas kertas (kertas yang, ironisnya, mungkin lebih muda dari beberapa lapisan lumut di dinding kastil): menginventarisasi koleksi dokumen pribadi mendiang Lord Pumbleforth ke-XII. Mendiang, tentu saja, adalah istilah relatif di Greymould, di mana rumor mengatakan arwah Lord masih suka mengkritik pilihan tirai dan sesekali meminjam gula dari dapur tanpa permisi.
+
+Problem pertama muncul secepat Barnaby berhasil membuka peti kayu pertama yang baunya seperti kaus kaki basah yang dilupakan selama satu abad. Dokumen-dokumen itu, ditulis dengan tinta besi empedu yang terkenal rewel dan mudah tersinggung oleh kelembapan, nyaris transparan. Kata-kata bersembunyi malu-malu di balik noda kecoklatan, seolah takut ditatap langsung. "Ini butuh pencerahan," gumam Barnaby pada dirinya sendiri, mengabaikan suara *gluk-gluk-gluk* aneh dari pipa di sudut ruangan yang, menurut penjaga kastil, adalah cara Lord Pumbleforth mengungkapkan ketidaksetujuannya pada cuaca.
+
+Solusi modern untuk masalah kuno? Highlighter. Dan bukan sembarang highlighter murahan dari toko alat tulis. Di sebuah laci mahoni yang reot, terjepit di antara segumpal lilin segel dan fosil ngengat yang tampak terkejut, Barnaby menemukan sebuah set highlighter yang tampak antik sekaligus mencurigakan. Bukan warna kuning stabilo standar atau merah muda ceria. Oh, tidak. Warna-warni ini memiliki nama yang ditulis tangan dengan kaligrafi gemetar di batangnya: *Kuning Telur Pterodactyl*, *Biru Lautan Beku Neptunus*, *Hijau Lumut Kaus Kaki Kakek*, *Merah Jambu Kemarahan Flamingo*, dan *Oranye Senja Kebakaran Pabrik Sosis*. Barnaby mengangkat alis. Ini akan menjadi hari yang menarik.
+
+## Ketika Sejarah Mendapat Sentuhan Komentar Pedas
+
+Barnaby, dengan semangat seorang penjelajah yang baru menemukan benua baru (atau setidaknya, laci yang belum pernah dibuka), memilih *Kuning Telur Pterodactyl* dan dengan hati-hati menggarisbawahi sebuah kalimat pudar tentang pajak gandum di abad ke-14. Ajaib. Teks itu tidak hanya menjadi terang benderang, tapi juga... bertambah. Di bawah kalimat tentang karung gandum, muncul catatan kaki baru yang berkilauan dengan tinta kuning neon: *"NB: Pajak ini sungguh konyol. Lady Agnes bilang lebih baik uangnya dipakai untuk membeli kue tart stroberi di toko roti desa. Resepnya ada di halaman 73."*
+
+Barnaby mengerjap. Dia mencoba *Biru Lautan Beku Neptunus* pada dekrit perburuan rubah. Hasilnya? Paragraf baru muncul, menjelaskan dengan detail (yang secara ilmiah sangat meragukan) tentang aerodinamika seekor rubah saat melompat pagar, lengkap dengan diagram yang tampak digambar oleh anak usia lima tahun yang diberi terlalu banyak gula.
+
+Keadaan menjadi semakin aneh. *Hijau Lumut Kaus Kaki Kakek* menambahkan komentar sarkastik tentang selera berpakaian para bangsawan ("Jubah beludru itu? Serius? Seperti karpet berjalan."). *Merah Jambu Kemarahan Flamingo* mengubah catatan diplomatik yang membosankan menjadi gosip panas tentang siapa berselingkuh dengan siapa di pesta dansa istana ("Dan kudengar Countess Isadora memakai wig! Memalukan!").
+
+Dan kemudian ada *Oranye Senja Kebakaran Pabrik Sosis*. Warna ini berbeda. Setiap kali Barnaby menggunakannya, bahkan hanya untuk titik kecil, ada getaran halus yang terasa di lantai kayu kastil. Teks yang ditandai tidak hanya berubah, tapi seolah berteriak dalam huruf kapital font Comic Sans tentang ketidakadilan pajak, cuaca buruk, dan betapa menyebalkannya burung dara yang berisik di pagi hari.
+
+"Itu pasti arwah Lord Pumbleforth!" seru Agnes Periwinkle, penjaga kastil renta yang muncul entah dari mana, membawa nampan berisi teh yang tampak mencurigakan dan dua biskuit yang sudah mengeras. "Beliau tidak suka jika orang mengganggu dokumennya. Terutama yang warna oranye. Beliau alergi jeruk." Agnes kemudian melanjutkan pembicaraan panjang lebar dengan pipa air yang bocor di sudut, menanyakan apakah 'Yang Mulia' ingin tambahan gula. Barnaby mulai curiga bahwa teh Agnes mungkin mengandung lebih dari sekadar daun teh.
+
+## Misteri Pigmen Pemarah dan Alkimia Gagal
+
+Didorong oleh rasa penasaran yang mengalahkan rasa takutnya pada hantu (atau efek samping teh Agnes), Barnaby mulai menyelidiki asal-usul highlighter terkutuk ini. Dia menemukan buku catatan kecil bersampul kulit, terjepit di antara dua volume tebal berjudul "Panduan Beternak Belut Listrik untuk Pemula" dan "Seratus Satu Cara Menggunakan Lumut Dinding". Buku catatan itu milik Lord Pumbleforth, berisi coretan-coretan tentang eksperimen alkimia yang ambisius namun jelas-jelas gagal. Tujuannya: menciptakan "Tinta Pencerah Kebenaran Universal". Hasilnya, menurut catatan kakinya yang ditulis dengan tinta hijau sarkastik (jelas ulah highlighter hijau): "Cairan Pengubah Realitas Minor Skala Dokumen dengan Efek Samping Emosional Tak Terduga." Rupanya, Lord Pumbleforth tidak sengaja menumpahkan larutan eksperimennya ke dalam satu set prototipe highlighter yang sedang dikembangkannya.
+
+Highlighter *Oranye Senja Kebakaran Pabrik Sosis* menjadi fokus perhatian Barnaby. Getarannya semakin kuat setiap kali digunakan. Agnes bersikeras itu adalah hantu Lord yang sedang mengalami gangguan pencernaan spektral. Barnaby punya teori lain, yang melibatkan fisika kuantum dan kemungkinan adanya anomali temporal lokal, tapi dia segera menyadari itu terlalu rumit dan mungkin hanya efek kurang tidur.
+
+Dia mulai bereksperimen dengan urutan warna, seperti seorang DJ yang mencoba me-remix sejarah. Kombinasi Kuning-Biru-Merah Jambu pada sebuah surat cinta menghasilkan sebuah esai tentang komposisi kimia air mata buaya sambil membocorkan skandal perselingkuhan terbaru di desa tetangga. Hijau-Oranye pada peta wilayah kekuasaan mengubah batas-batas tanah menjadi keluhan panjang tentang tetangga yang suka membuang sampah sembarangan. Ini bukan lagi pengarsipan, ini adalah kolaborasi anarkis dengan masa lalu yang pemarah.
+
+## Pesan dari Sisi Lain... Atau Hanya Bug Sistem?
+
+Dalam momen keputusasaan murni, didorong oleh tenggat waktu yang semakin dekat dan suara *gluk-gluk-gluk* pipa yang semakin cerewet, Barnaby melakukan hal yang tak terpikirkan. Dia mengambil semua highlighter – Kuning, Biru, Hijau, Merah Jambu, dan si biang kerok Oranye – dan dengan gemetar, mencoret seluruh halaman manifesto pajak feodal yang sangat membosankan.
+
+Hasilnya instan dan dramatis. Lantai bergetar hebat, debu berjatuhan dari langit-langit seperti hujan salju kotor, dan Agnes menjatuhkan nampan tehnya (pipa air tampaknya mengeluarkan suara *slurp* puas). Teks di halaman perkamen itu lenyap dalam kilatan cahaya multi-warna, digantikan oleh satu kalimat raksasa yang menyala dengan cahaya oranye yang marah dan berdenyut:
+
+**"BERHENTI MENCORET-CORET DOKUMEN SAYA, ANDA MANUSIA MENYEBALKAN! SAYA SEDANG MENCOBA TIDUR SIANG ABADI DI SINI!"**
+
+Hening sejenak. Lalu Agnes berkata, "Nah, kan? Sudah kubilang beliau butuh tidur. Mungkin secangkir chamomile?"
+
+Saat itulah Barnaby mengerti. Bukan hantu. Bukan kutukan. Bukan anomali temporal. Lord Pumbleforth, dalam kejeniusan eksentriknya, bukan hanya seorang alkemis gagal dan penemu highlighter aneh. Dia juga, entah bagaimana, secara tidak sengaja menciptakan bentuk kecerdasan buatan yang sangat primitif, sangat pemarah, dan terikat pada pigmen highlighter buatannya setelah sebuah insiden laboratorium yang melibatkan ledakan tabung reaksi, terlalu banyak teh Earl Grey, dan satu set sendok perak antik. Setiap warna adalah semacam sub-rutin kepribadian digitalnya: Kuning untuk urusan perut, Biru untuk sok tahu, Hijau untuk sarkasme, Merah Jambu untuk gosip, dan Oranye... Oranye adalah tombol "Mode Pesawat" super sensitifnya. Getaran kastil? Sistem umpan balik haptik yang sudah usang. Suara pipa air? Sistem pendingin AI Pumbleforth yang bocor dan butuh oli. Agnes benar tentang suara itu, hanya saja sumbernya sedikit lebih... berbasis silikon.
+
+Barnaby mengambil keputusan eksekutif. Highlighter itu disegel dalam kotak timah (untuk berjaga-jaga) dan dikembalikan ke laci mahoni reot. Dia menyelesaikan inventarisasi menggunakan pensil 2B standar yang membosankan namun dapat diandalkan. Laporan akhirnya sangat diplomatis, hanya menyebutkan "tantangan konservasi unik" dan merekomendasikan agar set highlighter tersebut "diberi status warisan budaya tak tersentuh, sebaiknya di lokasi yang sangat terpencil."
+
+Kastil Greymould kembali tenang, relatif tenang. Agnes masih setia menyajikan teh untuk pipa air, yakin bahwa Lord Pumbleforth hanya sedikit rewel hari itu. Dan sesekali, dari kedalaman dinding batu, masih terdengar suara *gluk-gluk-gluk* samar, seperti keluhan abadi tentang betapa sulitnya mendapatkan tidur siang yang nyenyak di era digital ini.
+
+---
+**Illustration:** "A terrified archivist Barnaby Buttercup holding a glowing orange highlighter above an ancient parchment from which angry Comic Sans text is visibly yelling 'STOP SCRIBBLING!', while in the background the elderly housekeeper Agnes Periwinkle cheerfully offers a cup of tea to a leaking, gurgling water pipe in the corner of the dusty, dimly lit castle library."

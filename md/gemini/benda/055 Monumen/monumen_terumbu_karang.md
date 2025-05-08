@@ -1,0 +1,48 @@
+# Ode Batu untuk Karang yang Enggan Kembali
+
+## Upacara Peresmian yang Lebih Licin dari Belut Dilumuri Oli
+
+Di pesisir Pantai Karangsong, yang ironisnya lebih terkenal karena ketiadaan karangnya daripada keberadaannya, berdiri sebuah objek yang membuat burung camar pun berhenti mengepakkan sayap sejenak hanya untuk memproses apa yang mereka lihat. Itu adalah sebuah monumen. Bukan monumen biasa yang terbuat dari perunggu gagah atau marmer elegan. Oh, bukan. Monumen ini terbuat dari batu granit kasar, dipahat dengan dedikasi yang membingungkan menjadi bentuk... setrika uap raksasa. Lengkap dengan lubang-lubang uap imitasi dan pegangan yang tampak kokoh, seolah siap merapikan lipatan di permukaan Samudra Hindia.
+
+Peresmiannya adalah acara yang basah, bukan hanya karena lokasinya yang persis di batas pasang surut, tapi juga karena pidato-pidato yang disampaikan. Bapak Bupati, seorang pria yang senyumnya tampak terpaku permanen dan lebih sering melihat arlojinya daripada audiens, berbicara panjang lebar tentang "simbol ketahanan ekosistem maritim" dan "penghargaan terhadap keindahan bawah laut yang telah sirna." Tak seorang pun berani bertanya apa hubungan setrika raksasa dengan ekosistem maritim, mungkin karena takut jawabannya akan lebih membingungkan daripada pertanyaannya.
+
+Di sudut kerumunan, berdiri sang maestro di balik karya monumental ini, Bambang "Batu" Santoso. Seorang pria dengan janggut yang lebih mirip sarang burung tekukur dan tatapan mata yang seolah sedang merenungkan misteri alam semesta melalui medium batu granit. Dia mengangguk-angguk khidmat setiap kali setrika raksasanya disebut, seolah itu adalah Pieta karya Michelangelo, bukan alat rumah tangga versi Godzilla. Baginya, ini bukan sekadar batu berbentuk setrika; ini adalah "manifestasi perjuangan melawan kekusutan entropi universal yang tercermin dalam degradasi terumbu karang." Setidaknya, itulah yang dia katakan kepada wartawan lokal yang tampak sama bingungnya dengan ikan buntal yang baru saja menelan bola golf.
+
+## Protes Ilmiah yang Menggelegak di Laboratorium
+
+Sementara tepuk tangan (yang agak setengah hati dan teredam suara debur ombak) menggema di pantai, beberapa kilometer dari sana, di sebuah laboratorium yang aromanya merupakan perpaduan unik antara air laut, formalin, dan kekecewaan mendalam, Profesor Arifin "Gelembung" Wibowo sedang menatap layar komputernya dengan ekspresi mirip orang yang baru saja diberitahu bahwa plankton favoritnya memutuskan untuk pindah karir menjadi influencer media sosial.
+
+Profesor Arifin adalah ahli biologi kelautan terkemuka di wilayah itu, atau setidaknya satu-satunya yang cukup peduli untuk secara rutin mengukur tingkat keasaman air laut menggunakan peralatan yang disumbangkan oleh universitas luar negeri pada tahun 1987. Baginya, monumen setrika itu bukan hanya absurd, tapi sebuah penghinaan terhadap ilmu pengetahuan dan akal sehat.
+
+"Setrika! Dari semua benda di dunia, mereka memilih setrika!" geramnya pada asistennya, seorang mahasiswa bernama Doni yang lebih tertarik pada kemungkinan menemukan spesies kepiting baru yang bisa diajak main catur. "Area itu adalah lokasi prioritas untuk restorasi terumbu karang! Kita sudah menyiapkan modul beton ramah lingkungan, bibit karang unggul, bahkan tim relawan penyelam yang bersedia bekerja hanya dengan imbalan makan siang gratis! Dan apa yang mereka lakukan? Mereka menanam setrika batu raksasa di sana!"
+
+Profesor Arifin punya teori. Ini pasti ulah pengembang properti licik yang ingin memastikan area itu tidak akan pernah menjadi zona konservasi yang dilindungi, sehingga mereka bisa membangun resor mewah bertema "Atlantis yang Disetrika". Dia membayangkan Bambang "Batu" Santoso sebagai kaki tangan bayaran, seorang seniman yang menjual jiwanya demi beberapa truk batu granit dan kesempatan untuk mengukir sesuatu yang monumental dan sama sekali tidak berguna. Dia bahkan sudah menyiapkan presentasi PowerPoint berjudul "Dampak Negatif Setrika Batu Raksasa terhadap Regenerasi Polip Karang: Sebuah Tragedi Ekologis dan Estetika."
+
+## Perspektif Gorengan dan Teori Konspirasi Lokal
+
+Di sisi lain spektrum pemahaman, ada Mak Sumi, pemilik warung gorengan legendaris di Pantai Karangsong yang warungnya secara strategis menghadap langsung ke monumen setrika. Baginya, monumen itu adalah berkah terselubung. Sejak benda aneh itu muncul, jumlah turis yang mampir membeli bakwan dan tempe mendoannya meningkat tiga kali lipat.
+
+"Oh, itu?" katanya kepada seorang turis yang bertanya sambil menunjuk ke arah monumen dengan mulut penuh bakwan. "Itu 'Batu Setrika Keramat', Mas. Katanya sih, dulu Nyi Roro Kidul pernah kehilangan setrika kesayangannya di sini waktu lagi mau ngelurusin selendangnya habis berenang. Jadi, Pak Bupati bikin itu buat menghormati beliau."
+
+Teori Mak Sumi berubah setiap minggu, tergantung pada siapa yang bertanya dan seberapa banyak gosip yang dia dengar pagi itu. Minggu lalu, monumen itu adalah penanda harta karun peninggalan VOC. Minggu sebelumnya, itu adalah antena kuno untuk berkomunikasi dengan paus sperma. Apapun teorinya, intinya sama: monumen itu membawa rezeki, dan itu sudah cukup baginya. Dia bahkan punya kecurigaan sendiri. Dia sering melihat seorang pria bule tua yang aneh, selalu memakai topi fedora dan kacamata hitam bahkan saat mendung, mondar-mandir di sekitar monumen sambil membawa alat seperti detektor logam, tapi lebih besar dan mengeluarkan bunyi 'ping' yang aneh. "Pasti pemburu harta karun!" bisiknya pada pelanggannya.
+
+## Kebenaran yang Lebih Kusut dari Benang Layangan Putus
+
+Beberapa bulan berlalu. Monumen setrika menjadi ikon lokal yang aneh. Turis berfoto selfie dengan pose seolah sedang menyetrika ombak. Profesor Arifin masih menggerutu di laboratoriumnya, sementara Mak Sumi terus menggoreng dan berteori. Bambang "Batu" Santoso sendiri menghilang dari peredaran, kabarnya sedang mengerjakan proyek baru: replika mesin jahit raksasa untuk taman kota sebelah.
+
+Kebenaran terungkap bukan melalui investigasi mendalam atau dokumen rahasia, melainkan melalui sebuah wawancara eksklusif di majalah gaya hidup obskur berjudul "Kolektor Eksentrik Bulanan." Artikel itu menampilkan profil seorang miliarder Swiss bernama Jean-Pierre Dubois, yang kekayaannya berasal dari warisan pabrik keju dan kecintaannya yang fanatik pada... setrika antik.
+
+Ternyata, Jean-Pierre adalah seorang penyelam amatir. Dua puluh tahun yang lalu, saat berlibur di Pantai Karangsong (yang saat itu masih memiliki sedikit karang), dia mengalami momen pencerahan spiritual saat melihat seekor ikan badut berenang keluar dari anemon untuk pertama kalinya. Di saat yang hampir bersamaan, karena terlalu gembira, dia secara tidak sengaja menjatuhkan setrika mini antik berbahan kuningan yang selalu dibawanya di kantong celana renangnya sebagai jimat keberuntungan (jangan tanya mengapa).
+
+Bertahun-tahun kemudian, didorong oleh nostalgia dan terlalu banyak uang, Jean-Pierre memutuskan untuk mengabadikan momen magis itu. Dia menghubungi pemerintah daerah, menawarkan donasi besar dengan satu syarat: sebuah monumen harus dibangun di lokasi perkiraan dia kehilangan setrika mininya. Dan karena obsesi utamanya adalah setrika, dia *bersikeras* monumen itu harus berbentuk setrika uap raksasa model klasik tahun 1950-an, terbuat dari granit agar tahan lama. Bambang "Batu" Santoso hanyalah seniman yang ditugaskan untuk mewujudkan visi absurd ini. Pria bule tua yang sering dilihat Mak Sumi? Itu adalah Jean-Pierre sendiri, yang sesekali datang berkunjung dengan detektor logam canggih, masih berharap menemukan setrika kuningan mininya yang hilang. Terumbu karang? Itu sama sekali tidak ada dalam benak Jean-Pierre.
+
+## Epilog: Tetap Kusut Seperti Semula
+
+Ketika berita ini sampai ke telinga Profesor Arifin, dia tidak marah. Dia hanya duduk terdiam selama sepuluh menit, lalu tertawa terbahak-bahak hingga Doni khawatir dia perlu dipapah ke unit gawat darurat terdekat. Kebenaran ternyata jauh lebih absurd dan menyedihkan daripada teori konspirasi pengembang properti mana pun.
+
+Di Pantai Karangsong, tidak banyak yang berubah. Monumen setrika raksasa tetap berdiri kokoh, kini menjadi latar belakang foto pre-wedding favorit. Mak Sumi, setelah mendengar cerita versi majalah, kini punya teori baru: Jean-Pierre adalah reinkarnasi Nyi Roro Kidul yang sedang mencari setrika lamanya. Turis tetap datang, membeli gorengan, dan berfoto.
+
+Dan batu granit berbentuk setrika itu terus menatap lautan, sebuah monumen abadi bukan untuk terumbu karang yang hilang, bukan untuk dewi laut, bukan untuk harta karun, melainkan untuk kebetulan kosmik, obsesi manusia yang aneh, dan fakta bahwa terkadang, penjelasan paling absurd adalah satu-satunya penjelasan yang ada. Sebuah ode batu yang megah untuk kekusutan eksistensi itu sendiri.
+
+---
+**Illustration:** "A giant, weathered granite steam iron monument standing awkwardly half-submerged in turquoise water near a tropical beach. A comically serious-looking sculptor (Bambang 'Batu' Santoso) with a wild beard proudly gestures towards it. Nearby, a frustrated scientist (Professor Arifin 'Gelembung' Wibowo) in a lab coat holds up a graph showing declining coral health, looking exasperated. In the background, a woman (Mak Sumi) cheerfully sells fried snacks from a small stall to oblivious tourists taking selfies with the bizarre iron statue. The overall style is quirky, detailed, and humorously absurd, capturing the Douglas Adams-esque vibe."

@@ -1,0 +1,42 @@
+# Misteri Manisan Beku Puncak Mengkilap
+
+## Resor yang Terlalu Bagus untuk Menjadi Dingin
+
+Resor Puncak Mengkilap berdiri angkuh di lereng Gunung Garam Manis, sebuah nama yang sebenarnya cukup harfiah, meskipun tidak ada yang menyadarinya saat itu. Resor ini membanggakan dua hal: salju abadi yang menutupi lerengnya sepanjang tahun, bahkan saat musim panas mencoba memanggang dataran rendah dengan semangat barbekyu yang berlebihan, dan dekorasi interior yang seluruhnya, ya, *seluruhnya*, dilapisi emas sepuhan. Kilauannya begitu menyilaukan hingga para tamu disarankan memakai kacamata hitam di dalam ruangan, sebuah saran yang dianggap sebagai bagian dari kemewahan eksklusif, bukan karena pemiliknya membeli cat emas murah dalam jumlah industri.
+
+Pemilik resor, Barnaby Flutterwing, adalah seorang pria yang antusiasmenya hanya bisa disaingi oleh pola dasi kupu-kupunya yang tampak berubah setiap kali Anda berkedip. Dia menyambut setiap tamu dengan jabat tangan yang terlalu erat dan senyum yang menyiratkan dia tahu lelucon yang belum Anda dengar. "Selamat datang di surga beku kami!" serunya kepada Profesor Quentin Quibble, seorang ahli meteorologi yang datang dengan misi serius: meneliti anomali kristal salju Puncak Mengkilap. Profesor Quibble, pria yang menganggap awan kumulonimbus sebagai teman ngobrol yang menarik, hanya mengangguk kaku, kacamatanya sedikit melorot karena silau emas di lobi.
+
+Di sudut lain, Agnes Periwinkle mendengus. Dia adalah tipe wanita yang bisa menemukan cacat pada sebongkah berlian sempurna dan akan menuliskannya dalam surat keluhan tiga halaman. "Sepuhan," gumamnya pada tas tangan kulit buayanya (yang mungkin juga sepuhan, pikir Profesor Quibble sejenak sebelum kembali fokus pada data higrometer sakunya). "Aku bisa mencium bau murahnya dari jarak seratus meter. Seperti... keju?"
+
+## Investigasi yang Membingungkan dan Sedikit Lengket
+
+Profesor Quibble segera memulai penelitiannya. Dengan peralatan canggih yang tampak seperti koleksi saringan teh dan antena radio tua, dia mengumpulkan sampel "kristal salju" yang lembut dan berkilauan itu. Hasil awal membingungkan. Struktur kristalnya terlalu sempurna, terlalu simetris, hampir seperti... diproduksi massal? Dan yang lebih aneh, saat sedikit sampel tak sengaja mendarat di lidahnya (kecelakaan murni, dia bersumpah), rasanya samar-samar manis. "Aneh," gumamnya. "Aku tidak ingat pernah membaca tentang presipitasi fruktosa di jurnal ilmiah mana pun."
+
+Sementara itu, Agnes Periwinkle memulai investigasinya sendiri terhadap kemewahan resor. Berbekal kaca pembesar dan sikap skeptis yang diasah selama bertahun-tahun berurusan dengan kontraktor dapur, dia memeriksa setiap permukaan emas. Di balik sebuah pot tanaman pakis palsu (yang daunnya juga dicat emas), dia menemukan apa yang dicarinya: serpihan kecil cat emas terkelupas, memperlihatkan lapisan di bawahnya yang berwarna oranye pucat dan berpori. Dia mengendusnya. "Aku tahu itu!" pekiknya tertahan. "Cheddar! Cheddar tua!"
+
+Barnaby Flutterwing, merasakan atmosfer penyelidikan yang tidak diinginkan mulai mengganggu aura kemewahannya, berusaha mengalihkan perhatian. Dia mengumumkan "Festival Salju Kejutan" dadakan, lengkap dengan lomba memahat patung dari bongkahan mentega raksasa ("Ini melambangkan kehangatan hati di tengah dinginnya alam!" serunya, mengabaikan fakta bahwa mentega mulai meleleh di bawah lampu sorot emas) dan sesi ski wajib mengenakan sepatu bot ukuran 48 berwarna pelangi. Profesor Quibble, yang dipaksa ikut serta, mendapati papan skinya terasa anehnya lengket di "salju".
+
+Di tengah kekacauan terorganisir ini, Gary si tukang bersih-bersih bergerak tanpa suara, mengepel lantai emas dengan ekspresi datar. Dia adalah tipe orang yang menyatu dengan latar belakang, seperti perabotan yang sangat efisien. Ketika Profesor Quibble bertanya tentang sejarah salju aneh itu, Gary hanya mengangkat bahu. "Orang tua bilang gunung ini dikutuk oleh Peri Gula," katanya datar, sebelum menambahkan dengan nada konspiratif, "Mereka bilang emas di sini sebenarnya harta karun yang dikutuk, berubah jadi... yah, sesuatu yang kurang berharga jika disentuh orang serakah." Dia melirik ke arah Agnes yang sedang mengikis gagang pintu dengan kuku jarinya. Sebuah umpan palsu yang dilemparkan dengan ahli.
+
+## Kebenaran yang Manis dan Agak Tengik
+
+Malam itu, Profesor Quibble tidak bisa tidur. Rasa manis aneh dari "salju" dan sifat lengketnya terus mengganggunya. Dia memutuskan untuk mendaki sedikit ke arah puncak, mengikuti arah angin yang membawa butiran "salju" itu. Semakin tinggi dia mendaki, semakin kuat aroma manis itu tercium, bercampur dengan dengungan mesin samar. Di balik punggungan batu, di bawah cahaya bulan purnama yang membuat "salju" berkilauan seperti berlian murah, dia menemukannya: sebuah bangunan industrial kecil yang disamarkan dengan buruk, dengan cerobong asap yang mengepulkan bubuk putih halus ke udara malam yang dingin. Di dindingnya terpampang logo yang pudar: "Pabrik Pemanis Alternatif Flutterwing - Membuat Hidup Sedikit Lebih Manis, Secara Harfiah!"
+
+Profesor Quibble ternganga. Salju abadi itu... adalah produk sampingan industri? Pemanis buatan super halus yang mengkristal di udara dingin? Ini menjelaskan segalanya: simetri kristal, rasa manis, sifat lengket saat suhu sedikit naik. Ini adalah penemuan meteorologi yang absurd!
+
+Hampir bersamaan, di lobi resor, Agnes Periwinkle berhasil mencungkil sepotong besar "emas" dari kaki meja kopi. Dia mengangkatnya ke hidung. Tidak salah lagi. Bau tajam keju cheddar tua yang difermentasi dengan baik menyeruak. "Jadi ini kemewahannya!" dia berseru kepada resepsionis yang tampak ketakutan. "Hotel ini dibangun dari keju!"
+
+Barnaby Flutterwing muncul, dasi kupu-kupunya kini menampilkan pola kepingan salju dan potongan keju. "Ah, Nyonya Periwinkle, Profesor Quibble! Kalian telah menemukan... *ahem*... rahasia kecil kami." Dia mencoba tersenyum menawan. "Salju itu, yah, inovasi pemanis terbaru kami! Dan emas... pikirkan saja sebagai dekorasi yang bisa dimakan dan berkelanjutan! Daur ulang keju tua menjadi kemewahan! Jenius, bukan?"
+
+## Konsekuensi yang Tidak Terduga (Seperti Biasanya)
+
+Profesor Quibble, bukannya merasa tertipu, malah bersemangat. "Pemanis kristal atmosferik! Fenomena baru! Saya harus menerbitkan ini!" Dia sudah membayangkan judul makalahnya: "Studi tentang Presipitasi Sukralosa Tidak Sengaja di Lingkungan Alpin Buatan."
+
+Agnes Periwinkle, di sisi lain, merasa sangat jijik. Dia menghabiskan malam itu menulis ulasan satu bintang yang sangat pedas di situs perjalanan populer, merinci "Konspirasi Keju Emas" dan "Lereng Gula Lengket". Sayangnya, karena jarinya gemetar karena marah (dan mungkin sedikit kedinginan karena AC resor disetel terlalu rendah untuk mengawetkan keju), dia salah mengetik nama resor menjadi "Puncak Mengkilat" dan mengunggah foto buram jempol kakinya sendiri. Ulasannya dengan cepat tenggelam di antara ribuan keluhan tentang handuk hotel yang kurang lembut.
+
+Barnaby Flutterwing, alih-alih menghadapi kebangkrutan atau tuntutan hukum karena penipuan properti berbasis produk susu, justru melihat peluang baru. Keesokan paginya, toko suvenir resor sudah menjual "Salju Gula™ Puncak Mengkilap" dalam kantong-kantong kecil dengan harga selangit dan "Bongkahan Emas™ Keju Cheddar Antik" sebagai oleh-oleh unik.
+
+Dan Gary si tukang bersih-bersih? Dia terlihat sedang bersiul sambil menyapu serpihan "salju" gula di teras, sesekali membungkuk untuk mengambil "bongkahan emas" kecil yang terkelupas dari pegangan tangga. Mungkin untuk koleksi pribadinya. Atau mungkin hanya camilan untuk nanti. Dengan resor seperti ini, siapa yang bisa tahu?
+
+---
+**Illustration:** "A whimsical scene at a ski resort lodge. A flustered scientist in a lab coat (Professor Quibble) is examining a snowflake under a magnifying glass that looks suspiciously like a sugar crystal. In the background, a wealthy, skeptical woman (Agnes Periwinkle) is scraping gold paint off a statue, revealing bright orange cheese underneath. The eccentric hotel owner (Barnaby Flutterwing) beams proudly, wearing a bowtie patterned with snowflakes and cheese wedges. The entire lodge interior is excessively decorated in peeling gold paint. A janitor (Gary) nonchalantly mops the floor in the corner, subtly pocketing a flake of 'gold cheese'. The overall style is absurd and slightly chaotic, reminiscent of cartoonish exaggeration."

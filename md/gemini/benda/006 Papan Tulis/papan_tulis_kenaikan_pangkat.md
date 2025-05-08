@@ -1,0 +1,44 @@
+# Nubuat Kapur Dan Misteri Meja Sudut
+
+## Korporasi Dengan Nama Yang Jujur
+
+Bekerja di Korporasi Global Maju Mundur (KGMM) adalah sebuah pengalaman yang... yah, unik. Nama perusahaan ini, dipilih dalam rapat dewan direksi yang berlangsung selama tiga hari penuh perdebatan sengit mengenai penggunaan koma, sebenarnya cukup akurat. Kemajuan sering kali terasa seperti sebuah konsep teoritis, sementara kemunduran adalah rutinitas harian yang dipraktikkan dengan efisiensi yang menakutkan. Saya, Budi Pranoto, Analis Data Junior Tingkat Menengah (gelar yang terdengar lebih penting daripada kenyataannya), telah mengabdikan lima tahun hidup saya untuk menavigasi labirin birokrasi KGMM, dengan satu tujuan mulia: kenaikan pangkat. Bukan karena saya ambisius, tentu saja tidak. Lebih karena meja saya saat ini memiliki satu kaki yang sedikit lebih pendek, menyebabkan ketidakstabilan fundamental yang mengganggu konsentrasi saya saat mencoba menghitung berapa banyak klip kertas yang hilang dari departemen akunting minggu lalu. Kenaikan pangkat, saya dengar, datang dengan fasilitas meja yang memiliki empat kaki dengan panjang yang sama. Sebuah kemewahan yang layak diperjuangkan.
+
+Namun, jalan menuju meja berkaki empat yang stabil itu tidaklah mudah. Di KGMM, promosi bukanlah hasil dari kerja keras atau kompetensi. Oh, tidak, itu terlalu... logis. Di sini, kenaikan pangkat adalah sebuah seni gelap, sebuah misteri yang terpusat pada artefak paling dihormati di seluruh gedung: papan tulis di ruang rapat lantai tujuh.
+
+## Oracle Berdebu di Lantai Tujuh
+
+Papan tulis itu sendiri bukanlah sesuatu yang istimewa. Sebuah persegi panjang berwarna hijau kusam, sedikit melengkung di bagian tengah seperti punggung seekor paus tua yang lelah, dengan bingkai kayu yang beberapa bagiannya sudah terkelupas. Debu kapur abadi menempel di tepian bawahnya, membentuk lanskap mini pegunungan putih yang bisu. Namun, di mata para penghuni KGMM (setidaknya di mata mereka yang mendambakan meja yang tidak goyang), papan tulis ini adalah Oracle Delphi versi korporat.
+
+Setiap pagi, sebelum rapat evaluasi mingguan yang terkenal karena kemampuannya menyedot jiwa, para calon penerima promosi akan berkumpul di depan papan tulis, menatap dengan khusyuk pada coretan-coretan samar yang entah bagaimana muncul di permukaannya semalam. Coretan itu bisa berupa apa saja: diagram alir yang tidak mengarah ke mana pun, serangkaian angka acak, gambar seekor kucing yang tampak terkejut, atau kadang-kadang hanya sebuah kata tunggal seperti "Selasa" atau "Mentega". Interpretasinya beragam dan sering kali penuh semangat. Pak Joko dari Pemasaran, misalnya, bersikeras bahwa gambar kucing itu adalah metafora untuk kelincahan pasar, sementara Bu Ratmi dari HRD yakin itu adalah simbol pentingnya tidur siang dalam produktivitas (sebuah teori yang sangat populer). Saya sendiri lebih cenderung pada pendekatan analitis, mencatat setiap goresan dalam buku catatan kecil saya, mencoba menemukan pola tersembunyi, semacam Kode Da Vinci versi kapur tulis.
+
+## Anomali Bernama Wati
+
+Obsesi kolektif kami mencapai puncaknya ketika Wati dari divisi Logistik Internal tiba-tiba mendapatkan promosi menjadi Supervisor Pengadaan Stapler dan Barang Sejenis. Ini adalah peristiwa yang mengguncang fondasi keyakinan kami. Wati adalah... yah, Wati. Seorang wanita yang baik hati, tentu saja, tapi kemampuannya yang paling menonjol adalah kemampuannya untuk secara konsisten membuat teh yang rasanya seperti air bekas cucian kaus kaki dan secara tidak sengaja mengirim email berisi resep kue bolu ke seluruh daftar kontak perusahaan, termasuk CEO. Bagaimana mungkin *Wati*?
+
+Jawabannya, menurut konsensus umum yang terbentuk di sekitar mesin kopi pagi itu, pastilah terletak pada papan tulis. Seminggu sebelum pengumuman promosinya, sebuah gambar spiral ganda yang rumit muncul di papan tulis. Wati, yang biasanya tidak pernah mendekati lantai tujuh karena alergi terhadap debu (atau mungkin terhadap rapat), terlihat hari itu sedang bersin-bersin di dekat ruang rapat. Pasti saat itulah dia melihat spiral itu dan entah bagaimana memecahkan kodenya! Teori ini, meskipun tidak memiliki dasar logis apa pun, diterima secara luas karena alternatifnya – bahwa promosi di KGMM mungkin bersifat acak atau, lebih buruk lagi, nepotisme – terlalu mengerikan untuk dibayangkan.
+
+Keyakinan saya pada kekuatan papan tulis semakin dalam. Saya mulai menghabiskan jam makan siang saya di lantai tujuh, berpura-pura membaca laporan anggaran sambil mengamati papan tulis dari sudut mata. Saya bahkan mencoba menyelinap masuk setelah jam kerja, berharap bisa menangkap momen keramat ketika pesan-pesan itu muncul. Suatu malam, saya hampir berhasil, tetapi malah memergoki Pak Slamet, petugas kebersihan malam kami, sedang asyik menggambar sesuatu yang tampak seperti diagram mesin warp di papan tulis. Ketika saya mendekat, dia hanya tersenyum penuh arti, menyapu debu kapur dengan kemocengnya seolah sedang menghapus rahasia alam semesta, lalu bergumam sesuatu tentang "fluktuasi temporal di sektor Gamma-7" sebelum melanjutkan pekerjaannya. Jelas, dia adalah penjaga papan tulis ini, seorang guru Zen yang menyamar, memberikan petunjuk samar kepada mereka yang cukup tercerahkan untuk melihat.
+
+## Pencerahan di Antara Anyelir
+
+Putus asa karena meja saya semakin goyang (saya curiga salah satu kakinya berencana untuk memisahkan diri), saya memutuskan untuk mengambil langkah drastis: bertanya langsung kepada Wati. Saya mencegatnya di dekat dispenser air, jantung berdebar kencang seolah hendak membongkar konspirasi tingkat tinggi.
+
+"Wati," saya memulai dengan suara bergetar, "Selamat atas promosinya. Luar biasa. Pasti... papan tulis itu, ya? Spiral itu? Apa artinya?"
+
+Wati menatap saya dengan tatapan bingung yang sama seperti saat dia mencoba mencari tombol 'Send' di program emailnya. "Papan tulis? Spiral? Oh, maksudmu gambar obat nyamuk bakar itu? Aku tidak tahu, Bud. Aku naik pangkat karena mengirim karangan bunga anyelir ke istri Pak Direktur pas ulang tahunnya. Rupanya itu bunga kesukaan beliau sejak kencan pertama mereka di Taman Mini." Dia berhenti sejenak, lalu menambahkan dengan nada konspirasi, "Dan aku dengar Pak Direktur sangat benci dengan orang yang mejanya goyang. Katanya itu mengganggu *feng shui* kantor."
+
+Dunia saya runtuh. Bukan karena papan tulis, bukan karena kode rahasia, tapi karena... anyelir? Dan *feng shui*? Rasanya seperti baru saja diberitahu bahwa jawaban atas pertanyaan tentang Kehidupan, Alam Semesta, dan Segalanya bukanlah 42, melainkan "coba periksa sambungan Wi-Fi Anda".
+
+Malam itu, dengan langkah gontai, saya kembali ke lantai tujuh. Ruang rapat kosong kecuali Pak Slamet, yang sekali lagi sedang asyik di depan papan tulis. Kali ini, dia sedang menggambar peta bintang yang rumit, lengkap dengan label seperti "Lubang Cacing Nebula Kentang" dan "Planet Para Birokrat Malas".
+
+"Pak Slamet," saya bertanya dengan suara lirih, "Apa sebenarnya yang Bapak lakukan dengan papan tulis ini?"
+
+Pak Slamet menoleh, senyum ramah di wajahnya. "Oh, ini, Mas Budi? Saya lagi nulis novel fiksi ilmiah. Tentang petualangan antar galaksi seorang petugas kebersihan. Papan tulis ini enak buat corat-coret ide kasar sebelum saya ketik di komputer rumah." Dia menunjuk sebuah coretan rumit yang saya yakini sebagai formula kenaikan pangkat super rahasia. "Ini desain reaktor antimateri untuk pesawat saya, 'Sapu Jagad'. Keren, kan?"
+
+Saya terduduk di kursi rapat terdekat. Jadi, selama ini, nubuat yang saya puja, oracle korporat yang saya analisis dengan susah payah, hanyalah papan corat-coret seorang novelis fiksi ilmiah paruh waktu yang menyamar sebagai petugas kebersihan? Semua diagram aneh, kata-kata acak, bahkan gambar kucing yang terkejut itu... hanyalah plot point dan sketsa karakter?
+
+Sebuah tawa kecil, kering, dan sedikit histeris keluar dari tenggorokan saya. Mungkin meja yang goyang tidak terlalu buruk. Setidaknya, itu nyata. Dan mungkin, hanya mungkin, saya akan mulai membaca novel Pak Slamet jika sudah terbit nanti. Siapa tahu, mungkin ada petunjuk di dalamnya tentang cara memperbaiki kaki meja.
+
+---
+**Illustration:** "A slightly disheveled office worker (Budi) staring in disbelief at an old, dusty chalkboard in a corporate meeting room. On the chalkboard, instead of business charts, there's a complex, hand-drawn diagram of a spaceship labeled 'Sapu Jagad' and a crudely drawn star map with fantastical names like 'Nebula Kentang'. A friendly-looking janitor (Pak Slamet) is happily drawing on it with chalk, oblivious to the worker's existential crisis. The overall mood is absurdly mundane yet cosmic."

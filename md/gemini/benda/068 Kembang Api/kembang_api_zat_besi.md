@@ -1,0 +1,48 @@
+# Ledakan Karat di Langit Little Puddleton
+
+### Sebuah Festival yang Mendesis Alih-alih Meledak
+
+Little Puddleton adalah tipe desa yang, jika Anda berkedip terlalu cepat saat melewatinya, Anda mungkin akan melewatinya sama sekali, lalu berkedip lagi, dan bertanya-tanya apakah Anda baru saja membayangkan sebuah desa atau hanya gangguan pencernaan visual akibat makan siang sandwich keju basi di pom bensin terakhir. Namun, setahun sekali, Little Puddleton berusaha keras untuk tidak dilewatkan. Ini terjadi selama Festival Kembang Api Agung tahunan, sebuah acara yang dibanggakan penduduk desa dengan intensitas yang biasanya hanya diperuntukkan bagi tim sepak bola pemenang piala dunia atau penemuan obat penyembuh kebotakan.
+
+Tahun ini, antisipasinya lebih tinggi dari harga real estat di orbit Pluto. Walikota Agnes Periwinkle, seorang wanita yang energinya bisa menyalakan kota kecil jika saja bisa diarahkan dengan benar (dan jika peraturan keselamatan kelistrikan sedikit lebih longgar), telah menjanjikan pertunjukan "paling spektakuler, paling memukau, paling... meledak-ledak" dalam sejarah Little Puddleton. Penduduk berkumpul di lapangan desa, leher mendongak, napas tertahan, siap untuk diterangi oleh keajaiban piroteknik.
+
+Roket pertama meluncur dengan desisan penuh harapan. Ia naik, naik, mencapai puncaknya di langit malam yang beludru... lalu melakukan sesuatu yang sangat tidak diharapkan dari sebuah kembang api. Alih-alih meledak menjadi semburan warna-warni cemerlang seperti pelangi yang bersin, ia hanya... *pfft*. Seperti balon yang kehilangan semangat hidupnya, ia mengeluarkan percikan api berwarna oranye kusam yang menyedihkan, mirip karat pada pagar taman yang sudah lama dilupakan. Keheningan canggung menyelimuti kerumunan, hanya dipecah oleh suara jangkrik yang tampaknya ikut bingung.
+
+Roket kedua. *Pfft*. Karat. Roket ketiga. *Pfft*. Lebih banyak karat. Segera, langit di atas Little Puddleton dipenuhi oleh semburan-semburan menyedihkan berwarna coklat kemerahan, seolah-olah seseorang mencoba merayakan dengan melemparkan sekrup berkarat ke udara. Walikota Periwinkle tampak pucat pasi, ekspresinya campuran antara horor, ketidakpercayaan, dan keinginan kuat untuk mencekik pembuat kembang api dengan tangan kosong.
+
+### Investigasi yang Lebih Banyak Teh Daripada Petunjuk
+
+Keesokan paginya, Little Puddleton dilanda kepanikan massal skala kecil. Teori konspirasi menyebar lebih cepat daripada gosip di kedai teh lokal. Jelas, ini adalah sabotase! Desa tetangga, Great Snoring – sebuah tempat yang terkenal karena penduduknya yang tidur siang berkepanjangan dan kompetisi merajut tahunan yang menegangkan – pasti berada di baliknya. Mereka selalu iri dengan kembang api Little Puddleton!
+
+Walikota Periwinkle segera membentuk Komite Investigasi Darurat Kembang Api Gagal (KIDKAG), yang sebagian besar anggotanya dipilih berdasarkan ketersediaan mereka untuk minum teh dan makan biskuit pada pemberitahuan singkat. Pertemuan pertama KIDKAG menghasilkan banyak tuduhan sengit terhadap Great Snoring, beberapa gumaman tidak jelas tentang "fase bulan yang salah," dan konsumsi teh dalam jumlah yang mengkhawatirkan, tetapi tidak ada kemajuan nyata.
+
+Sementara itu, Barnaby "Barn" Grumblesole, penduduk desa yang terkenal karena kemampuannya mengeluh tentang segala hal mulai dari cuaca hingga cara burung camar memandangnya, memiliki teorinya sendiri. "Pembuat kembang api itu jelas tidak kompeten," gerutunya kepada kucing tetangga yang kebetulan lewat. "Menggunakan bubuk mesiu murahan, saya yakin. Mungkin bahkan didaur ulang dari petasan tahun baru yang gagal." Barnaby tidak terlalu peduli tentang festival – dia lebih suka ketenangan – tetapi kegagalan total seperti ini memberinya alasan baru untuk mengomel, dan itu adalah sesuatu yang dia nikmati.
+
+Saat sedang menyeduh teh paginya (karena bahkan seorang penggerutu pun butuh kafein), Barnaby memperhatikan sesuatu yang aneh. Keran dapurnya, yang biasanya mengeluarkan air dengan kejernihan yang biasa-biasa saja, kini meninggalkan noda tipis berwarna... karat... di dasar cangkir putihnya. "Huh," gumamnya. "Pipa ledeng sialan ini. Mungkin sudah waktunya mengeluh ke dewan desa lagi." Dia hampir melupakan noda itu, tetapi ketika dia secara tidak sengaja menumpahkan sedikit teh ke tumpukan brosur kembang api yang ditinggalkan Walikota di depan pintunya, dia melihat warna karat yang sama persis muncul di kertas saat teh mengering. Sebuah ide samar, sangat tidak diinginkan, mulai terbentuk di benaknya yang biasanya dipenuhi keluhan.
+
+### Ketika Sains Bertemu Pipa Berkarat
+
+Barnaby, didorong oleh rasa kesal yang samar-samar diarahkan pada ketidakkompetenan universal, memutuskan untuk melakukan beberapa "eksperimen". Ini sebagian besar melibatkan pencampuran berbagai zat rumah tangga secara acak di wastafel dapur, sebuah proses yang menghasilkan lebih banyak bau aneh dan potensi kebakaran daripada pencerahan ilmiah. Namun, secara kebetulan, ketika dia mencoba membersihkan sisa bubuk mesiu dari salah satu kembang api gagal (yang dia pungut dari lapangan untuk "bukti") dengan air keran, dia melihat reaksi desisan kecil dan munculnya warna karat yang familiar.
+
+Merasa telah menemukan sesuatu yang lebih penting daripada sekadar pipa berkarat, Barnaby melakukan sesuatu yang jarang dia lakukan: dia mencari bantuan dari luar. Dia menelepon Profesor Quentin Quibble, seorang kenalan lama dari klub pengamat jamur lokal yang juga kebetulan seorang ahli kimia eksentrik dengan spesialisasi dalam "fenomena anomali berbasis air".
+
+Setelah penjelasan Barnaby yang berbelit-belit dan penuh keluhan, Profesor Quibble terdiam sejenak, hanya terdengar suara kunyahan biskuit di ujung telepon. Lalu, dia berkata, "Ah, ya. Fenomena klasik oksidasi piroteknik yang dikatalisis oleh ion ferri tingkat tinggi. Kemungkinan besar disebabkan oleh konsentrasi isotop besi ferrioksida heptahidrat yang tidak biasa dalam akuifer lokal Anda. Pernah ada meteorit jatuh di sana? Atau mungkin pabrik paku tua yang terkubur? Atau bisa jadi hanya pipa ledeng yang *sangat*, *sangat* tua dan berkarat yang meluruhkan partikel besinya ke dalam pasokan air dengan kecepatan yang mengkhawatirkan."
+
+Barnaby tidak mengerti separuh dari apa yang dikatakan Profesor, tetapi dia menangkap kata kunci: "besi" dan "air". Jadi, bukan pembuat kembang api yang tidak kompeten? Bukan sabotase dari Great Snoring? Tapi... air keran? Ini terasa sangat... antiklimaks.
+
+### Merangkul Keanehan Berwarna Karat
+
+Malam puncak festival semakin dekat. Walikota Periwinkle hampir menangis di atas tumpukan laporan KIDKAG yang tidak berguna. Dengan enggan, Barnaby menyampaikan temuannya kepada komite. Reaksi mereka bisa ditebak: skeptis, bingung, dan beberapa bahkan curiga Barnaby adalah mata-mata dari Great Snoring yang mencoba mengalihkan perhatian.
+
+Untuk membuktikan teorinya, Barnaby melakukan demonstrasi sederhana. Dia mengambil dua gelas air – satu dari keran Little Puddleton, satu lagi diselundupkan dari air mancur di Great Snoring (sebuah misi berbahaya yang melibatkan penyamaran sebagai tukang kebun yang terlalu antusias). Dia menaburkan sedikit bubuk kembang api ke masing-masing gelas. Air Great Snoring menghasilkan desisan kecil dan warna hijau kebiruan yang samar. Air Little Puddleton? Meletup-letup kecil dengan percikan berwarna karat yang jelas. Keheningan menyelimuti ruangan komite, kali ini bukan karena canggung, tetapi karena kesadaran yang lambat dan membingungkan.
+
+Walikota Periwinkle menatap gelas berkarat itu, lalu ke langit-langit, lalu kembali ke gelas. Roda gigi di otaknya berputar dengan kecepatan yang mengkhawatirkan. Tiba-tiba, matanya berbinar dengan cahaya yang biasanya hanya terlihat pada penemu gila atau agen pemasaran yang terlalu bersemangat.
+
+"Kita tidak akan membatalkannya," katanya dengan suara penuh keyakinan baru. "Kita akan... mengubah citranya! Umumkan! Little Puddleton mempersembahkan... Festival Kembang Api Berwarna Karat *Pertama di Dunia*! Sebuah pengalaman piroteknik unik yang merayakan keindahan tak terduga dari oksidasi alami!"
+
+Anehnya, ide gila itu berhasil. Berita tentang "kembang api karat" yang unik menyebar. Para turis, yang selalu mencari hal baru dan aneh, berdatangan. Mereka mengagumi semburan warna coklat kemerahan di langit, mengambil foto selfie dengan latar belakang ledakan yang tampak seperti pipa knalpot tua, dan membeli kaos bertuliskan "Saya Selamat dari Ledakan Karat Little Puddleton". Great Snoring hanya bisa melihat dengan bingung dari seberang lembah, bertanya-tanya apakah mereka ketinggalan tren aneh terbaru.
+
+Barnaby Grumblesole berdiri di belakang kerumunan, menggerutu tentang kebisingan turis dan kurangnya apresiasi terhadap sains di balik itu semua. Tapi jauh di lubuk hatinya, ada sedikit rasa bangga yang tidak mau dia akui. Masalah air berkarat yang mungkin tidak sehat? Ah, itu bisa menunggu. Untuk saat ini, Little Puddleton punya festival unik untuk dirayakan, berkat sedikit zat besi yang salah tempat dan banyak kepanikan kreatif.
+
+---
+**Illustration:** "A quaint village square at night, filled with bewildered onlookers staring up at fireworks exploding not in vibrant colors, but in sad, rusty-brown puffs resembling old metal dust. A flustered mayor in a slightly-too-fancy hat is trying to spin the disaster enthusiastically to a confused tourist holding a brochure upside down. In the corner, a grumpy man (Barnaby) is examining a dripping tap with a magnifying glass, looking vaguely satisfied amidst the chaos."

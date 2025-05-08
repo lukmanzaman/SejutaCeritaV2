@@ -1,0 +1,38 @@
+# Komplotan Piksel Gelap dan Seekor Hewan Pengerat
+
+## Di Mana Kegelapan Bertemu Kekacauan Kabel
+
+Barnaby Buttercup, seorang individu yang namanya terdengar jauh lebih ceria daripada perangai malamnya, adalah penganut fanatik Kultus Kegelapan Digital. Bukan, bukan sekte pemuja setan daring yang menukar jiwa dengan kecepatan internet lebih tinggi (meskipun Barnaby mungkin akan mempertimbangkannya jika tawarannya bagus), melainkan pengabdian total pada *layout dark mode*. Baginya, layar putih terang adalah serangan pribadi terhadap kornea mata, sebuah kejahatan visual yang setara dengan memakai kaus kaki dengan sandal. Setiap aplikasi, setiap situs web, bahkan sistem operasinya sendiri, harus tunduk pada keagungan hitam pekat berpadu teks abu-abu lembut. Ini bukan preferensi; ini adalah gaya hidup.
+
+Di tengah surga monokromatiknya, hiduplah Profesor Waffles. Nama yang terdengar akademis ini disematkan pada seekor kelinci jenis Lop dengan telinga terkulai yang memberinya ekspresi kebingungan permanen, seolah baru saja diberi tahu bahwa wortel sebenarnya bukan akar tapi konspirasi pemerintah. Profesor Waffles memiliki dua minat utama dalam hidup: mengunyah benda-benda yang secara eksplisit bukan makanan, dan menatap layar monitor Barnaby dengan intensitas yang membuat Barnaby curiga kelinci itu diam-diam sedang mengunduh pembaruan firmware untuk otaknya. Terutama saat *dark mode* sedang berjaya. "Dia pasti menghargai kontrasnya," gumam Barnaby pada dirinya sendiri, merasa bangga memiliki hewan peliharaan dengan selera estetika digital yang tinggi.
+
+## Anomali Algoritmik atau Sabotase Berbulu
+
+Masalah dimulai pada Selasa malam yang biasa-biasa saja, saat Barnaby sedang berpacu dengan tenggat waktu proyek coding yang tingkat kerumitannya setara dengan merakit furnitur Swedia tanpa instruksi sambil digelitik. Tepat ketika dia mengaktifkan *dark mode* kesayangannya di editor kode—sebuah ritual sakral sebelum menyelami baris-baris sintaks—laptopnya memutuskan untuk memberontak. Kursor mulai menari tango liar di layar, karakter-karakter muncul secara acak seolah sedang bermain tebak kata, dan sesekali muncul pesan *error* dengan nuansa filosofis yang meresahkan: "Void menatap balik... dan ia lapar akan RAM."
+
+"Pasti pembaruan sistem terbaru," gerutu Barnaby, menyalahkan entitas tak berwajah di markas besar perusahaan teknologi. Dia mencoba segalanya: memindai virus (tidak ada), mengorbankan biskuit ke dewa Wi-Fi (tidak efektif), bahkan, dengan berat hati, beralih ke *light mode*. Pengalaman itu begitu menyiksa secara visual sehingga dia merasa perlu memakai kacamata hitam di dalam ruangan. Anehnya, di bawah cahaya terang yang menyilaukan itu, laptopnya berperilaku normal. Kembali ke *dark mode*, kekacauan kembali berkuasa.
+
+Sementara Barnaby terjebak dalam lingkaran setan *reboot* dan sumpah serapah, Profesor Waffles tampak menikmati pertunjukan. Kelinci itu akan melompat ke meja, mengendus-endus kabel USB dengan semangat seorang ahli anggur mencium *bouquet* anggur langka, lalu melakukan serangkaian lompatan kecil yang aneh di sekitar *keyboard*. "Lihat dia, terpesona oleh tarian piksel gelap," pikir Barnaby, masih belum menyadari bahwa dia sedang menyaksikan pelaku kejahatan, bukan penonton yang terpesona.
+
+## Jejak Kaki Kecil di Jalur Data
+
+Kecurigaan Barnaby mulai tumbuh, bukan karena logika deduktif yang cemerlang, melainkan karena keputusasaan murni. Dia memperhatikan pola yang mengganggu: anomali laptop hanya muncul ketika dua kondisi terpenuhi secara bersamaan—*dark mode* aktif dan Profesor Waffles berada dalam radius satu meter dari perangkat kerasnya. Mungkinkah? Mungkinkah hewan pengerat kesayangannya, yang puncak pencapaian teknologinya adalah menemukan cara membuka pintu lemari makanan, entah bagaimana mengganggu operasi digitalnya?
+
+Dia teringat sebuah artikel *clickbait* absurd yang pernah dia baca tentang bagaimana gelombang elektromagnetik frekuensi rendah dari layar OLED tertentu dalam mode gelap dapat, secara teori, beresonansi dengan sistem saraf kelinci, menyebabkan perilaku tak terduga. "Omong kosong," pikirnya saat itu. Tapi sekarang, di tengah malam yang diterangi hanya oleh cahaya redup monitor dan pesan *error* yang semakin puitis ("Entropi menggerogoti file sementaramu..."), teori paling gila pun tampak masuk akal.
+
+"Apakah kau, Profesor," Barnaby bertanya pada kelinci yang kini sedang asyik menjilati kabel *mouse* seolah itu adalah es loli rasa karet, "seorang agen rahasia yang dikirim oleh Lobi *Light Mode* untuk menyabotase produktivitasku?" Profesor Waffles hanya mengedipkan mata perlahan, sebuah gestur yang bisa berarti apa saja dari "Ya, tentu saja" hingga "Apakah ada peterseli?".
+
+## Pengungkapan Melalui Lensa Kamera Tersembunyi
+
+Didorong oleh campuran antara rasa ingin tahu ilmiah dan keinginan membara untuk menyelesaikan pekerjaannya sebelum kliennya mengirim tim penagih utang bergaya Viking, Barnaby memasang kamera *webcam* lamanya, mengarahkannya ke medan perang digital di mejanya. Dia membiarkannya merekam semalaman, dengan *dark mode* menyala sebagai umpan.
+
+Keesokan paginya, dengan secangkir kopi yang lebih mirip lumpur panas, Barnaby meninjau rekaman itu. Awalnya, tidak ada yang luar biasa. Hanya pantulan layar gelap di mata Profesor Waffles yang mengilat. Lalu, sekitar pukul 02:17, aksinya dimulai. Dengan kelincahan yang mengejutkan untuk makhluk yang sebagian besar waktunya dihabiskan untuk tidur siang, Profesor Waffles mendekati bagian belakang laptop. Dia tidak tertarik pada layar atau frekuensinya. Targetnya jauh lebih duniawi: kabel USB *keyboard*.
+
+Rekaman itu menunjukkan Profesor Waffles, dengan presisi seorang ahli bedah saraf yang bosan, menggigit-gigit isolasi kabel dengan lembut, tepat di titik sambungan. Bukan untuk merusaknya, sepertinya, tapi lebih seperti... menyesuaikannya? Setiap kali giginya menyentuh bagian tertentu, kursor di layar (terlihat di pantulan) melompat, atau serangkaian karakter omong kosong muncul di editor kode. Pesan *error* puitis? Ternyata itu adalah hasil dari kombinasi tombol acak—Alt, Shift, F7, beberapa huruf Yunani, dan mungkin tombol 'Any Key' yang legendaris—yang tertekan akibat 'pijatan' gigi kelinci pada sirkuit *keyboard*.
+
+Dan alasannya? Bukan sabotase *dark mode* atau resonansi frekuensi misterius. Kabel USB itu, dalam konfigurasi saat ini, sedikit menghalangi rute paling efisien bagi Profesor Waffles untuk mencapai simpanan pelet kesukaannya yang tersembunyi di balik tumpukan buku manual yang tidak pernah dibaca Barnaby. *Dark mode* hanya membuatnya lebih mudah bagi kelinci itu untuk melihat kontur kabel sialan itu dalam keremangan kamar.
+
+Barnaby menatap rekaman itu, lalu pada Profesor Waffles yang sedang tidur pulas di kandangnya, tampak sangat polos. Dia tidak sedang melawan *bug* kosmik atau konspirasi industri teknologi. Dia hanya kalah perang teritorial melawan seekor kelinci yang sangat peduli pada efisiensi rute ngemilnya. Solusinya bukanlah kode yang rumit atau ritual pengusiran setan digital, melainkan selotip dan penataan ulang kabel yang strategis. Alam semesta memang bekerja dengan cara yang misterius, dan seringkali, cara itu melibatkan seekor hewan pengerat yang gigih.
+
+---
+**Illustration:** "A fluffy lop-eared rabbit, looking intensely focused like a hacker, meticulously nibbling on a USB keyboard cable connected to a laptop displaying dark mode code editor with nonsensical poetic error messages like 'Entropy gnaws at your temporary files...' The scene is dimly lit, emphasizing the glow of the dark mode screen and the rabbit's determined expression, comic book style exaggeration."

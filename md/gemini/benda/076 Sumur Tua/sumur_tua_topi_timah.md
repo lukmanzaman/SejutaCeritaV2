@@ -1,0 +1,44 @@
+# Misteri Frekuensi Bawah Tanah Desa Sukamundur
+
+## Mengenai Kepala dan Pelindungnya
+
+Di Desa Sukamundur, yang ironisnya tidak pernah benar-benar mundur ke mana pun karena terjepit di antara perbukitan kapur yang keras kepala dan sungai yang alirannya berubah pikiran setiap musim hujan, hiduplah seorang pria bernama Pak Suroto. Pak Suroto bukanlah tokoh penting dalam arti tradisional. Ia tidak memegang jabatan kepala desa, tidak memiliki ladang terluas, dan jelas tidak pernah memenangkan lomba makan kerupuk tingkat kecamatan. Namun, Pak Suroto memiliki satu hal yang membuatnya menonjol: sebuah topi. Bukan sembarang topi, melainkan sebuah mahakarya aerodinamis yang terbuat dari beberapa lapis aluminium foil, selotip bening, dan apa yang tampak seperti antena radio mobil bekas yang dipasang agak miring. Ia menyebutnya "Perisai Gelombang Sub-Audibel Versi 3.7".
+
+Topi timah ini, begitu penduduk desa yang kurang imajinatif menyebutnya, jarang sekali lepas dari kepala Pak Suroto. Ia memakainya saat menyiangi kebun begoniasnya yang terkenal rewel, saat mengantre minyak tanah bersubsidi, bahkan saat tidur (yang ini berdasarkan desas-desus dari keponakannya yang suka mengintip, sumber yang kredibilitasnya setara ramalan cuaca berbasis arah terbang capung). Menurut Pak Suroto, topi itu bukan sekadar aksesori fesyen avant-garde, melainkan sebuah perangkat pertahanan krusial. Ia mengklaim bahwa desa Sukamundur, khususnya area di sekitar sumur tua peninggalan zaman entah kapan, merupakan pusat emisi frekuensi sub-audibel yang sangat berbahaya. "Frekuensi ini," jelasnya suatu kali kepada sekelompok ayam yang tampak tidak tertarik, "tidak bisa didengar telinga biasa, tapi bisa membuat pikiran kacau, tanaman layu secara presisi geometris, dan, yang paling parah, menyebabkan rasa gatal di sela-sela jari kaki kiri tepat saat sedang rapat desa."
+
+## Sumur Tua dan Teori Konspirasi Bunga
+
+Sumur tua itu sendiri adalah sebuah struktur batu bata lumutan yang terletak di ujung desa, dekat rumpun bambu yang selalu mengeluarkan suara-suara aneh saat angin bertiup (yang oleh Pak Suroto dikaitkan dengan resonansi frekuensi tadi, bukan sekadar angin melewati lubang bambu seperti yang dipikirkan orang waras). Sumur itu sudah lama tidak berfungsi, airnya keruh dan berbau seperti kaus kaki basah yang terlupakan. Kebanyakan orang menghindarinya, bukan karena takut frekuensi sub-audibel, tapi lebih karena khawatir terperosok atau digigit sesuatu yang mungkin hidup di dasarnya.
+
+Namun, bagi Pak Suroto, sumur itu adalah Ground Zero. Episentrum dari segala keanehan desa. Bukti terbesarnya adalah kebun begoniasnya. Tanaman-tanaman ini, yang ia rawat dengan dedikasi seorang ilmuwan nuklir yang merawat reaktornya, mulai menunjukkan pola layu yang aneh. Bukan layu biasa karena kurang air atau terlalu banyak pupuk kandang (kesalahan yang pernah ia lakukan tahun lalu, mengakibatkan insiden ledakan kompos minor). Tidak, ini layu yang terstruktur. Begonia di sudut barat laut layu membentuk pola spiral Fibonacci yang nyaris sempurna. Sementara yang di sisi tenggara tampak menguning dalam formasi segitiga sama kaki. "Ini jelas pekerjaan frekuensi!" seru Pak Suroto, sambil mengetuk-ngetuk topi timahnya seolah sedang mengirim kode Morse ke markas besar perlawanan bawah tanah. "Hanya gelombang sub-audibel yang mampu menginduksi apoptosis seluler terprogram dalam pola matematis seperti ini!"
+
+## Investigasi Amatir yang Rumit dan Tidak Perlu
+
+Penduduk desa, yang pada dasarnya adalah orang-orang baik hati dengan tingkat kebosanan yang cukup tinggi, memutuskan untuk membentuk "Komite Investigasi Fenomena Frekuensi Sumur Tua dan Dampaknya Terhadap Hortikultura Lokal," atau KIFSTDDHL, sebuah akronim yang bahkan Pak Suroto kesulitan mengingatnya. Komite ini diketuai oleh Pak Lurah, seorang pria gempal yang lebih tertarik pada prospek makan-makan setelah rapat daripada mengungkap misteri sonik. Anggotanya termasuk Bu Retno, guru SD yang membawa papan tulis kecil untuk mencatat "temuan signifikan"; Mang Udin, tukang reparasi segala macam barang yang datang membawa osiloskop rakitan sendiri dari radio rusak dan blender bekas; dan tentu saja, Pak Suroto sebagai "Konsultan Ahli Bidang Frekuensi dan Proteksi Kepala".
+
+Pertemuan pertama komite diadakan di balai desa. Pak Suroto mempresentasikan teorinya menggunakan diagram rumit yang digambar di belakang kalender bekas bergambar artis dangdut. Ia menjelaskan tentang bagaimana sumur tua itu mungkin terhubung dengan jaringan gua bawah tanah yang bertindak sebagai resonator alami, memperkuat gelombang bumi tertentu menjadi frekuensi sub-audibel yang destruktif. Mang Udin mencoba mengukur frekuensi di sekitar sampel tanah yang dibawa dari dekat sumur menggunakan osiloskop rakitannya, yang layarnya hanya menampilkan garis bergelombang tak menentu yang lebih mirip hasil tes kebohongan yang gagal. Bu Retno dengan tekun mencatat: "Temuan 1: Garis bergelombang. Signifikansi: Belum diketahui. Mungkin penting."
+
+Investigasi lapangan dilakukan keesokan harinya. Komite, dipimpin oleh Pak Suroto yang topi timahnya berkilauan di bawah sinar matahari pagi, mendekati sumur tua dengan hati-hati. Mang Udin mengarahkan antena blendernya ke lubang sumur. Osiloskopnya kembali menampilkan garis bergelombang, kali ini sedikit lebih intens. "Ada peningkatan amplitudo!" seru Mang Udin. Pak Suroto mengangguk puas. "Sudah kuduga! Frekuensinya semakin kuat saat mendekati sumber!"
+
+Bu Retno mencatat dengan antusias. Pak Lurah bertanya apakah sudah waktunya makan siang.
+
+## Kebenaran yang Mengecewakan (Seperti Biasanya)
+
+Selama beberapa hari, komite terus melakukan "penelitian". Mereka mengukur getaran tanah dengan aplikasi seismograf di ponsel pintar (yang hasilnya lebih banyak dipengaruhi oleh truk pengangkut singkong yang lewat), mewawancarai saksi mata (seekor kambing yang hanya mengembik), dan bahkan mencoba menurunkan mikrofon ke dalam sumur (yang talinya putus dan mikrofonnya hilang selamanya di kedalaman keruh). Teori semakin berkembang liar. Ada yang menduga ini terkait aktivitas alien, proyek rahasia pemerintah yang terlupakan, atau bahkan kutukan dari penunggu sumur yang kesal karena tidak pernah diberi sesajen kopi pahit.
+
+Namun, kebenaran, seperti yang sering terjadi dalam urusan manusia (dan sumur), ternyata jauh lebih membosankan dan sedikit memalukan.
+
+Semua terungkap ketika Bejo, anak Pak Lurah yang baru pulang kuliah jurusan Pertanian dari kota, datang berkunjung. Ia melihat kebun begonia Pak Suroto yang berpola aneh itu. Setelah mengamati selama sekitar lima menit – waktu yang jauh lebih singkat dari total jam rapat KIFSTDDHL – Bejo menunjuk ke pohon mangga besar di halaman tetangga Pak Suroto. "Pak," katanya dengan sopan, "Itu dahan pohon mangganya kan baru dipangkas minggu lalu? Bentuk pangkasannya bikin pola bayangan baru di kebun Bapak pas matahari sore. Yang kena bayangan terus jadi lebih lembap, makanya agak kuning. Yang kena matahari langsung jadi agak kering, makanya layu. Pola layunya ngikutin pola bayangan dahan pohon itu."
+
+Hening sejenak. Pak Suroto menatap pohon mangga, lalu ke kebun begoniasnya, lalu kembali ke pohon mangga. Roda gigi di otaknya berputar pelan, mencoba mencocokkan data baru ini dengan teori frekuensi sub-audibelnya. Mang Udin memandangi osiloskopnya seolah alat itu telah mengkhianatinya. Bu Retno diam-diam menghapus catatan tentang "garis bergelombang signifikan" di papan tulis kecilnya. Pak Lurah melihat ini sebagai kesempatan bagus untuk segera membubarkan komite dan menuju warung soto terdekat.
+
+Pak Suroto perlahan melepas topi timahnya. Ia menggaruk kepalanya yang ternyata tidak gatal sama sekali. "Jadi... bukan frekuensi?" tanyanya pelan, lebih pada dirinya sendiri.
+
+"Sepertinya cuma soal bayangan pohon, Pak," kata Bejo lembut.
+
+Pak Suroto memandangi topi timahnya sejenak, lalu memakainya kembali dengan mantap. "Hmm, begitu," gumamnya. "Tapi topi ini tetap berguna. Setidaknya bisa menghalau sinar matahari sore yang terik. Dan mungkin... mungkin saja bayangan pohon itu dimanipulasi oleh frekuensi untuk membuat kita lengah! Ya! Teorinya masih berlaku!"
+
+Komite dibubarkan dengan tidak resmi. Sumur tua kembali dilupakan. Dan Pak Suroto terus merawat begoniasnya, sesekali melirik curiga ke arah pohon mangga tetangga, sambil memastikan topi timahnya terpasang dengan kencang. Karena di Desa Sukamundur, kewaspadaan terhadap ancaman tak terlihat (atau sekadar bayangan pohon) adalah hal yang sangat penting.
+
+---
+**Illustration:** "A quirky, slightly anxious man in an elaborate tinfoil hat meticulously tending to geometrically wilting begonias next to a mossy old well, while a large, oddly shaped shadow from an unseen tree falls across the garden. In the background, a small committee with comical expressions looks bewildered, one holding a bizarre contraption made of a blender and radio parts."

@@ -1,0 +1,46 @@
+# Kamus Kerenyahan Kosmik
+
+## Tentang Profesor, Sayuran, dan Ambisi Linguistik yang Meragukan
+
+Namaku Barnaby Higgins, dan pekerjaanku, secara teknis, adalah Asisten Peneliti di Departemen Linguistik Terapan yang Kurang Diminati di Universitas St. Grizelda. Secara praktis, pekerjaanku adalah memastikan Profesor Alistair Crumblebottom memiliki pasokan seledri segar tanpa henti. Bukan sembarang seledri, tapi varietas spesifik dengan tingkat kerenyahan yang, menurut Profesor, "beresonansi pada frekuensi fonologis yang tepat." Aku tidak tahu apa artinya itu, tapi kedengarannya penting, seperti halnya sebagian besar hal yang diucapkan Profesor dengan kening berkerut dan remah roti menempel di janggutnya.
+
+Profesor Crumblebottom sedang mengerjakan proyek mahakaryanya: penciptaan dan dokumentasi *Lingua Apium*, sebuah bahasa buatan yang, dia yakini, akan merevolusi cara kita memahami komunikasi itu sendiri. Aku pribadi berpikir bahasa yang sudah ada cukup merepotkan, tapi Profesor punya antusiasme menular yang membuatmu ingin percaya bahwa masa depan umat manusia bergantung pada pemahaman mendalam tentang interaksi antara email gigi geraham dan serat selulosa. Laboratorium kami—sebuah ruangan sempit di ruang bawah tanah yang berbau seperti kompos yang ambisius—dipenuhi mikrofon ultra-sensitif, tumpukan batang seledri dalam berbagai tingkat kesegaran, dan grafik rumit yang menghubungkan suara "krek" dengan apa yang Profesor sebut sebagai "morfem kerenyahan." Tugasku adalah menjaga agar seledri tetap segar (tantangan logistik yang tak bisa diremehkan) dan mengganti kabel mikrofon yang sering putus karena digigiti Profesor dalam "momen Eureka fonologis."
+
+## Intrik Sayuran dan Kunjungan Misterius
+
+Hari-hari berlalu dalam rutinitas yang aneh. Pagi hari diisi dengan "sesi perekaman vokal," di mana Profesor akan duduk di depan mikrofon seharga mobil bekas layak pakai dan mengunyah seledri dengan konsentrasi seorang ahli bedah saraf yang sedang membedah atom. Ada kunyahan cepat dan pendek ("letupan velar-selulosa," catat Profesor), kunyahan panjang dan berserat ("frikatif interdental-klorofil"), dan momen hening tegang yang diikuti patahan dramatis batang seledri ("klik glotal-hidrasi puncak"). Aku mencatat semuanya di buku log, meskipun sebagian besar catatanku lebih mirip daftar belanjaan: "Seledri Batch #47B: Kerenyahan 8/10, sedikit layu di ujung, menghasilkan 'kres' yang kurang memuaskan."
+
+Situasi menjadi semakin membingungkan dengan kunjungan rutin Agnes Periwinkle. Agnes adalah pustakawan kepala universitas, seorang wanita dengan tatapan setajam peniti dan kesukaan pada kardigan berwarna lumut. Dia akan muncul tanpa pemberitahuan, membawa kotak kardus berisi seledri yang tampak sangat biasa bagiku, tapi yang disebut Profesor sebagai "spesimen warisan pusaka." Mereka berdua akan berbisik-bisik di sudut, sesekali menunjuk ke grafik atau batang seledri tertentu. Aku curiga Agnes mencoba mengambil alih proyek ini, mungkin memanfaatkannya untuk tujuan pustaka yang jahat, seperti menciptakan sistem katalogisasi desimal berbasis kerenyahan.
+
+Profesor sendiri mulai menyusun apa yang dia sebut "Kamus Definitif Lingua Apium." Aku mengintip beberapa halaman saat dia pergi ke kamar kecil (kegiatan yang sering terjadi berkat konsumsi seledri berlebihan). Isinya bukan daftar kata dan terjemahan yang kuharapkan. Alih-alih, aku menemukan diagram batang seledri dengan panah-panah aneh, resep jus detoksifikasi, dan catatan kaki panjang tentang kandungan air optimal untuk "artikulasi sub-lingual yang jernih." Ini pasti bagian dari metodologi ilmiah yang terlalu canggih untuk kupahami, pikirku, sambil memastikan tidak ada ulat pada batch seledri terbaru.
+
+## Ancaman Birokrasi dan Puncak Kebingungan
+
+Bencana datang dalam bentuk Tuan Reginald Piffle dari Departemen Audit Hibah Riset Nasional. Tuan Piffle adalah pria yang tampak seolah dilahirkan mengenakan setelan abu-abu yang terlalu ketat dan ekspresi tidak setuju permanen. Dia datang untuk meninjau kemajuan proyek *Lingua Apium*, yang didanai oleh hibah besar yang entah bagaimana berhasil didapatkan Profesor dengan proposal berjudul "Menjembatani Kesenjangan Komunikasi Antarspesies Melalui Analisis Fonosemantik *Apium graveolens*."
+
+"Jadi, Profesor Crumblebottom," kata Piffle, suaranya sekering roti panggang yang ditinggalkan semalaman. "Tunjukkan padaku bahasa buatan ini. Aku ingin mendengar beberapa kalimat."
+
+Profesor, dengan semangat membara, meraih sebatang seledri segar (Batch #51F: Kerenyahan 9.5/10, sangat menjanjikan) dan mulai mengunyahnya di depan Tuan Piffle. *Krek... krok... kres-kres-kres... patah!* Profesor menatap Piffle penuh harap.
+
+Piffle mengedipkan matanya perlahan. "Itu... suara orang makan seledri, Profesor."
+
+"Tepat!" seru Profesor. "Tapi perhatikan modulasinya! Urutan patahannya! Itu adalah kalimat kompleks yang berarti, kira-kira, 'Entitas birokratis yang terhormat, potensi penemuan ini melampaui pemahaman duniawi Anda yang terbatas!'"
+
+Tuan Piffle memijat pelipisnya. "Profesor, hibah ini untuk pengembangan *bahasa*. Bukan untuk... pencernaan simfoni." Dia memberi ultimatum: bukti konkret dalam 24 jam, atau dana ditarik dan Profesor mungkin akan dipindahkan ke departemen pengarsipan abadi.
+
+Profesor panik. Tepat saat itu, Agnes Periwinkle muncul lagi, kali ini membawa seledri dengan daun yang tampak sangat rimbun. Percakapan tegang terjadi. Aku hanya menangkap beberapa kata: "...pertemuan darurat PPRS...", "...protokol kerenyahan dilanggar...", "...resep jus rahasia bocor?"
+
+## Terungkapnya Misteri Perkumpulan Pelestari Renyahnya Seledri
+
+Dan kemudian, kebenaran terungkap, bukan melalui ledakan dramatis, tetapi melalui serangkaian kesalahpahaman yang saling terkait dan penjelasan yang gagap dari Profesor dan Agnes. Ternyata, *Lingua Apium* bukanlah bahasa buatan dalam arti akademis. Itu adalah sistem kode rahasia yang digunakan oleh Perkumpulan Pelestari Renyahnya Seledri (PPRS), sebuah kelompok bawah tanah yang sangat rahasia (dan sangat aneh) yang didedikasikan untuk... yah, melestarikan kerenyahan seledri. Agnes adalah Ketua Agungnya.
+
+Bahasa kode mereka tidak didasarkan pada *suara* mengunyah, seperti yang Profesor (dan aku) yakini, tetapi pada *pola* mematahkan, mengupas, dan mengunyah batang seledri dengan cara tertentu. Setiap kombinasi menghasilkan "pesan" yang berbeda, mulai dari "Varietas Pascal tahun ini mengecewakan" hingga "Waspada! Ada diskon besar untuk blender di Toko Peralatan Dapur Megah!" Profesor Crumblebottom, dalam kehausannya akan penemuan linguistik baru, telah salah menafsirkan kode PPRS sebagai bahasa proto-manusia yang revolusioner saat dia secara tidak sengaja menghadiri salah satu pertemuan rahasia mereka (dia mengira itu adalah seminar tentang kompos organik).
+
+Dia bergabung dengan PPRS dengan antusias, mengira dia telah menemukan kunci evolusi bahasa, sementara Agnes dan anggota lainnya hanya senang memiliki seorang akademisi di pihak mereka untuk memberikan lapisan legitimasi (dan akses ke dana hibah) pada obsesi mereka terhadap sayuran. "Kamus" yang sedang ditulis Profesor sebenarnya adalah upayanya untuk mendokumentasikan kode PPRS secara ilmiah, lengkap dengan resep jus (yang merupakan bagian penting dari budaya PPRS) dan analisis kerenyahan (karena dia *masih* berpikir suara itu penting).
+
+Tuan Piffle, setelah mendengar penjelasan yang campur aduk ini, hanya berdiri diam selama satu menit penuh, ekspresinya kosong. Lalu dia berbalik dan pergi tanpa sepatah kata pun, mungkin memutuskan bahwa tingkat keanehan ini berada di luar lingkup pekerjaannya, atau mungkin dia tiba-tiba merasa ingin makan salad.
+
+Jadi, di sinilah aku sekarang. Masih menjadi Asisten Peneliti, masih bertanggung jawab atas pasokan seledri. Profesor dan Agnes terus "berkolaborasi," kini mendokumentasikan "dialek regional kerenyahan" dari seledri yang ditanam di berbagai jenis tanah. Aku masih tidak sepenuhnya mengerti, tapi aku mulai memperhatikan pola. Kemarin, saat aku sangat lapar menunggu jam makan siang, aku tanpa sadar mematahkan batang seledriku menjadi tiga bagian pendek dan satu bagian panjang. Profesor menatapku, matanya berbinar. "Ah, Barnaby," katanya. "Permintaan yang sangat fasih untuk sandwich keju ekstra. Akan segera kusiapkan." Mungkin ada sesuatu dalam bahasa seledri ini. Atau mungkin aku hanya perlu makan siang.
+
+---
+**Illustration:** "A frantic, wild-eyed professor in a messy lab coat chewing celery intensely into a ridiculously large, old-fashioned microphone, while his bored assistant meticulously logs the crunch sounds on a clipboard titled 'Celery Log Batch #51F'. In the background, a stern-looking librarian type (Agnes) is secretly exchanging a particularly crisp-looking celery stalk with the professor, while a bewildered bureaucrat in a tight grey suit (Piffle) stares in disbelief. The lab is cluttered with celery stalks, complicated (and nonsensical) charts about 'crunch frequencies', and maybe a small, unnoticed sign that reads 'PPRS Meeting - Thursdays'."

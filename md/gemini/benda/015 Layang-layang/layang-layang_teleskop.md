@@ -1,0 +1,42 @@
+# Observatorium Benang Kusut
+
+## Perihal Angin dan Ambisi Optik
+
+Barnaby Butterfield memiliki keyakinan teguh, jenis keyakinan yang biasanya hanya dimiliki oleh orang-orang yang salah paham tentang cara kerja alam semesta atau mereka yang baru saja membeli peralatan yang sangat mahal. Keyakinan Barnaby adalah bahwa layang-layang, benda-benda tipis dari plastik dan bambu yang dipercaya orang awam hanya sebagai hiburan anak-anak atau penyebab utama kusutnya kabel listrik, sebenarnya adalah pembawa pesan kosmik tersembunyi. Dan dia, Barnaby Butterfield, dengan bantuan teleskop "SkySpy Extreme" miliknya (yang mampu melihat kawah di bulan seolah-olah itu lubang di jalan depan rumahnya, sesuatu yang sering ia lakukan untuk mengeluh kepada dewan kota), adalah satu-satunya orang di planet ini yang cukup cerdas untuk menyadarinya.
+
+Teleskop itu sendiri adalah sebuah keajaiban teknologi yang meragukan. Dibeli dari katalog "Gadget Spektakuler yang Mungkin Tidak Anda Butuhkan Tapi Pasti Akan Membuat Tetangga Iri", SkySpy Extreme lebih mirip meriam antipesawat kecil daripada alat observasi astronomi. Barnaby telah memasangnya secara permanen di balkon lantai atas rumahnya, mengarah bukan ke langit berbintang seperti yang diharapkan orang waras, melainkan ke Taman Kota Hazelwood, episentrum aktivitas layang-layang lokal.
+
+"Lihat manuvernya?" gumam Barnaby pada suatu Selasa sore yang berangin, matanya terpaku pada lensa okuler. "Perhatikan sudut kemiringan ekor Naga Meraksasa itu! Itu bukan sekadar respons terhadap turbulensi atmosferik tingkat rendah. Itu adalah sandi! Jelas sekali sandi!" Di ujung lain teleskop, sebuah layang-layang naga murahan seharga lima belas ribu rupiah sedang berjuang melawan hembusan angin yang agak kencang, ditarik oleh seorang anak berusia delapan tahun yang lebih tertarik pada es krim yang meleleh di tangannya.
+
+## Sonata Senar dan Spekulasi Sonik
+
+Masalahnya, Barnaby tidak sendirian dalam obsesinya terhadap fenomena layang-layang Taman Kota Hazelwood. Di seberang taman, di sebuah bungalow yang dicat warna lavender yang mencolok, tinggal Henrietta Higgins. Henrietta juga percaya pada signifikansi layang-layang yang mendalam, tetapi pendekatannya berbeda secara fundamental, dan terus terang, lebih berisik.
+
+Henrietta adalah penganut Teori Resonansi Kito-Akustik. Dia percaya bahwa layang-layang tidak mengirim pesan visual, melainkan simfoni sonik yang kompleks, getaran halus yang merambat melalui benang dan hanya dapat dideteksi oleh telinga yang terlatih dan, yang lebih penting, oleh susunan parabola mikrofon buatannya yang tampak seperti instalasi seni avant-garde yang gagal. Setiap akhir pekan, Henrietta akan menyeret perangkatnya yang rumit ke taman, memasang mikrofonnya dengan hati-hati di dekat para pelayang layang-layang, dan duduk dengan headphone besar, matanya terpejam dalam konsentrasi yang khusyuk, seolah-olah sedang mendengarkan orkestra filharmonik terbaik dunia, padahal yang terdengar hanyalah suara angin, tawa anak-anak, dan sesekali teriakan frustrasi ketika sebuah benang putus.
+
+Persaingan antara Barnaby dan Henrietta adalah perang dingin pinggiran kota yang paling absurd. Mereka tidak pernah berbicara langsung. Komunikasi mereka terjadi melalui manuver layang-layang yang semakin kompetitif (dalam kasus anak-anak yang tidak menaruh curiga yang layang-layangnya mereka 'amati') dan peningkatan teknologi observasi yang semakin menggelikan. Barnaby menambahkan filter polarisasi multispektral ke SkySpy Extreme-nya; Henrietta meng-upgrade mikrofon parabolanya dengan amplifier tabung vakum pra-Perang Dunia II yang dia temukan di pasar loak. Keduanya yakin bahwa Lomba Layang-layang Tahunan Kota Hazelwood yang akan datang akan menjadi momen pembuktian teori mereka masing-masing.
+
+## Hari Penghakiman Plastik dan Poliester
+
+Lomba Layang-layang Tahunan adalah acara yang ditunggu-tunggu, terutama oleh penjual es krim dan plester luka. Langit di atas Taman Kota Hazelwood dipenuhi warna-warni cerah – bentuk-bentuk geometris sederhana, hewan-hewan fantastis, bahkan satu layang-layang yang sangat ambisius berbentuk replika Menara Eiffel skala 1:500 yang terbang dengan keanggunan batu bata.
+
+Barnaby berada di pos observasinya, balkonnya kini lebih mirip pusat kendali misi daripada tempat bersantai. Keringat membasahi dahinya saat dia memutar kenop fokus halus. "Itu dia! Layang-layang 'Berlian Biru' milik Tuan Henderson! Perhatikan osilasinya saat memasuki kuadran angin barat daya! Frekuensi 3.7 Hz! Itu pasti... pasti..."
+
+Sementara itu, di taman, Henrietta sedang mengalami momen pencerahannya sendiri. Dia telah memasang mikrofon terbarunya – sebuah unit seismik sensitif yang biasanya digunakan untuk mendeteksi gempa bumi minor – tepat di bawah gulungan benang super kuat milik seorang peserta bernama Kevin, yang layang-layangnya yang berbentuk gurita raksasa tampak mendominasi langit. "Harmoninya!" bisik Henrietta, matanya terbelalak di balik headphone. "Sungguh murni! Nada G kres yang beresonansi dengan..."
+
+Tiba-tiba, layar di salah satu monitor Barnaby mulai menampilkan data aneh. Bukan pola visual yang rumit yang dia harapkan, melainkan semburan energi elektromagnetik yang aneh, berdenyut dalam pola yang teratur. Dia memeriksa ulang kalibrasinya. SkySpy Extreme seharusnya tidak bisa mendeteksi hal seperti itu. Kecuali... kecuali jika sumbernya sangat kuat dan sangat dekat. Matanya mengikuti garis pandang teleskop, melewati layang-layang gurita milik Kevin, turun... ke benang layang-layang itu. Benang yang sama yang sedang 'didengarkan' oleh Henrietta.
+
+"Tunggu sebentar," gumam Barnaby, alisnya berkerut. Dia menyesuaikan filter sekundernya, yang secara tidak sengaja dia pasang terbalik bulan lalu saat mencoba melihat apakah burung dara tetangga mencuri kacangnya. Filter itu, karena kesalahan pemasangan, sekarang sangat sensitif terhadap emisi radio frekuensi rendah. Dan benang layang-layang Kevin, yang ternyata adalah benang eksperimental yang dibeli Henrietta secara online dari surplus militer Uzbekistan (diklaim terbuat dari serat karbon yang diperkaya plutonium ringan), memancarkan sinyal seperti mercusuar kecil.
+
+## Wahyu Radio dan Resep Rahasia
+
+Barnaby mengarahkan teleskopnya langsung ke Henrietta. Dia tidak lagi mendengarkan dengan khusyuk. Dia sedang berbicara ke mikrofon kecil yang terhubung ke gulungan benang. Melalui pembaca bibir darurat yang dia pelajari dari film mata-mata tahun 70-an (dan kemampuan zoom SkySpy Extreme yang luar biasa), Barnaby berhasil menguraikan beberapa kata: "...dua kaleng tomat... jangan lupa daun bawang... dan pastikan kejunya jenis cheddar tua, bukan yang muda..."
+
+Henrietta Higgins tidak sedang mendengarkan simfoni kosmik. Dia menggunakan layang-layang Kevin dan benang Uzbekistan super-konduktifnya sebagai antena raksasa untuk mengirimkan daftar belanjaannya ke... yah, Barnaby tidak tahu ke mana, dan terus terang, dia mulai kehilangan minat. Pesan kosmik tersembunyi yang dia cari selama bertahun-tahun ternyata adalah permintaan untuk membeli lebih banyak biskuit dan keluhan tentang harga alpukat.
+
+Malam itu, angin di Taman Kota Hazelwood bertiup seperti biasa. Layang-layang pemenang (sebuah desain kotak sederhana yang diterbangkan oleh seorang pensiunan pustakawan) sudah lama diturunkan. Barnaby menatap SkySpy Extreme-nya dengan perasaan campur aduk antara kekecewaan dan kelegaan yang aneh. Mungkin tidak ada sandi rahasia di langit. Mungkin layang-layang hanyalah layang-layang.
+
+Di seberang taman, Henrietta sedang menyesap teh chamomile, sedikit kesal karena transmisi daftar belanjaannya mungkin terganggu. Dia bertanya-tanya apakah 'mereka' di gugus bintang NGC 253 akan mengerti instruksi tentang tingkat kematangan pisang yang tepat. Mungkin lain kali dia harus menggunakan layang-layang yang lebih besar.
+
+---
+**Illustration:** "A man with intense concentration peering through an oversized, complicated telescope aimed ridiculously low at a small, cheap kite flying in a park, while nearby, a woman wearing huge headphones adjusts bizarre antenna-like microphones pointed at the kite string, oblivious to the man with the telescope. The scene should feel suburban yet absurdly high-tech in a Heath Robinson/Rube Goldberg sort of way, bright afternoon lighting."

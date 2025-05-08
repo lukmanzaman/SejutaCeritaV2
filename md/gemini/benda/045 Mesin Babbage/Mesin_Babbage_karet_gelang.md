@@ -1,0 +1,48 @@
+# Episode Pelik Perhitungan Karet
+
+### Di Mana Karet Gelang Menemukan Takdir (dan Beberapa Memo Tidak Penting)
+
+Departemen Klasifikasi Benda-Benda yang Tidak Perlu Dikelasifikasikan (selanjutnya disingkat DKBTYPTD, karena bahkan akronimnya pun harus terasa tidak perlu dan sedikit membengkak) bukanlah tempat di mana sejarah besar ditulis. Sejarah, jika boleh jujur, cenderung menghindarinya sama sekali, mungkin karena takut terjebak dalam rapat komite tentang penomoran standar untuk remah roti atau terjepit di antara tumpukan formulir pengajuan cuti yang telah membatu. Namun, di sudut kantor yang diterangi lampu gas yang berkedip-kedip sedih, duduklah Barnaby Crumple, seorang pria yang garis rambutnya surut berbanding lurus dengan antusiasmenya terhadap kehidupan. Pekerjaan Barnaby, yang didefinisikan secara longgar dalam memo bernomor 7B/Sub-Bagian Karet/Paragraf 3a, adalah memastikan bahwa pasokan karet gelang departemen tetap tertata, terkatalog, dan, yang terpenting, tidak menimbulkan ancaman strategis bagi Kerajaan.
+
+Masalahnya, karet gelang di DKBTYPTD memiliki kebiasaan buruk untuk menghilang. Bukan sekadar hilang biasa seperti kaus kaki di mesin cuci atau harapan di hari Senin pagi, tapi menghilang dengan cara yang sugestif, hampir seperti mereka memiliki agenda rahasia. Beberapa ditemukan meregang secara mencurigakan di sekitar gagang pintu, yang lain terputus dengan presisi bedah di laci meja yang terkunci. Ini adalah jenis misteri yang biasanya diabaikan oleh orang waras, tetapi di DKBTYPTD, ini adalah Krisis Skala Penuh yang memerlukan pembentukan Sub-Komite Investigasi Karet Gelang (SKIKG).
+
+Kepala SKIKG, yang juga merangkap sebagai atasan Barnaby, adalah Tuan Reginald Piffle. Tuan Piffle adalah tipe pria yang percaya bahwa efisiensi dapat dicapai dengan menambahkan lebih banyak lapisan birokrasi. Dia memiliki kumis yang dirawat dengan sangat cermat sehingga tampak seperti dua ulat bulu yang sedang melakukan negosiasi perbatasan yang tegang di atas bibir atasnya. "Crumple," katanya pada suatu Selasa pagi yang suram, suaranya bergema seolah-olah berasal dari dasar sumur yang dilapisi beludru, "Situasi karet gelang ini tidak dapat ditoleransi! Ini menunjukkan keruntuhan total dalam disiplin elastisitas! Kita memerlukan solusi... solusi *analitis*."
+
+Dan dengan itu, Tuan Piffle, setelah melalui serangkaian memo internal yang melibatkan tidak kurang dari tujuh belas tanda tangan dan tiga stempel berbeda, menugaskan Profesor Quentin Quibble untuk mengatasi masalah ini. Profesor Quibble adalah seorang penemu yang reputasinya dibangun di atas fondasi kokoh dari mesin-mesin yang hampir berfungsi dan teori-teori yang sangat tidak mungkin. Dia tiba di DKBTYPTD dengan membawa cetak biru seukuran taplak meja dan tatapan mata yang menunjukkan bahwa dia baru saja berdebat sengit dengan sebuah teko.
+
+"Solusinya jelas, Piffle!" seru Profesor Quibble, membentangkan cetak birunya di atas tumpukan laporan tentang penggunaan klip kertas yang tidak efisien. "Kita perlu... Mesin Analitik Karet Gelang Babbage!"
+
+### Sebuah Mesin untuk Mengatur Segalanya (Terutama Karet Berwarna Merah Jambu)
+
+Mesin Analitik Karet Gelang Babbage (selanjutnya disebut MAKGB, karena Profesor Quibble suka akronim yang terdengar seperti batuk) bukanlah mesin Babbage biasa. Yang ini dimodifikasi secara khusus. Alih-alih hanya menghitung tabel logaritma atau lintasan artileri, MAKGB dirancang untuk menganalisis *setiap* aspek dari *setiap* karet gelang di DKBTYPTD. Ini akan menghitung modulus Young, ketahanan terhadap sinar ultraviolet, potensi kinetik saat dilontarkan, dan, yang paling penting menurut Tuan Piffle, "Indeks Ketidakpatuhan Elastis"-nya.
+
+Tugas Barnaby Crumple menjadi lebih buruk. Dia sekarang harus secara pribadi mengukur diameter, ketebalan, dan tingkat kelesuan setiap karet gelang baru yang masuk, lalu memasukkan data tersebut ke dalam MAKGB melalui serangkaian tuas, engkol, dan kartu pons yang tampaknya sengaja dirancang untuk menjepit jari. Mesin itu sendiri adalah monster perunggu dan besi yang mendesis, berputar, dan sesekali mengeluarkan kepulan uap beraroma kubis rebus. Mesin itu memenuhi separuh ruang arsip dan mengeluarkan suara seperti seratus kerangka sedang bermain bowling.
+
+Selama beberapa minggu, Barnaby dengan patuh memberi makan data karet gelang ke MAKGB. Awalnya, mesin itu hanya mengeluarkan laporan-laporan yang membosankan tentang "Varian Tegangan Optimal pada Karet Gelang Berwarna Beige" atau "Analisis Komparatif Kekuatan Tarik Antara Karet Gelang Buatan Lokal dan Impor". Tuan Piffle sangat senang. Dia akan membacakan laporan-laporan ini dengan keras dalam rapat staf, menyebabkan tingkat narkolepsi massal yang belum pernah terjadi sebelumnya.
+
+Namun, kemudian, MAKGB mulai bertingkah aneh. Ia mulai mengklasifikasikan karet gelang dengan cara yang tidak ada dalam manual instruksi setebal batu bata. Karet gelang kuning diberi label "Berpotensi Licik", yang biru "Cenderung Melankolis", dan yang hijau "Secara Inheren Tidak Dapat Dipercaya". Dan kemudian ada karet gelang merah jambu. Menurut MAKGB, karet gelang merah jambu adalah biang keladi dari semua masalah, pusat dari konspirasi elastis yang gelap, dan kemungkinan besar agen rahasia dari kekuatan asing yang bermaksud menggulingkan pemerintahan melalui ketegangan permukaan yang tidak diatur.
+
+"Luar biasa!" seru Profesor Quibble ketika Barnaby melaporkan anomali ini. "Mesin ini telah mencapai kesadaran elastis! Ia melihat pola-pola yang tidak bisa kita lihat! Karet gelang merah jambu itu... mereka merencanakan sesuatu, Crumple! Sesuatu yang mengerikan!"
+
+Barnaby, sementara itu, mulai memperhatikan hal lain. Dia memperhatikan bagaimana Tuan Piffle, setiap kali dia merasa stres karena memo yang sangat mendesak tentang penempatan tempat tinta yang benar, akan tanpa sadar mengambil karet gelang dari wadah di mejanya, meregangkannya... dan melontarkannya dengan akurasi yang mengejutkan ke tempat sampah di seberang ruangan. Jumlah karet gelang yang hilang tampaknya berkorelasi langsung dengan tingkat stres Tuan Piffle.
+
+### Pemberontakan Elastis yang Tak Terhindarkan
+
+Barnaby mencoba menyampaikan pengamatannya kepada Profesor Quibble, tetapi sang profesor terlalu sibuk mengembangkan "Detektor Niat Jahat Karet Gelang" (pada dasarnya garpu tala besar yang akan bergetar jika didekatkan pada karet gelang merah jambu). Dia juga mencoba memberi tahu Tuan Piffle, tetapi atasannya hanya melambai tidak sabar. "Omong kosong, Crumple! Mesin tidak berbohong! Fokus pada input data! Kita hampir memecahkan konspirasi ini!"
+
+Puncaknya datang pada suatu Kamis sore. Barnaby baru saja memasukkan data untuk karet gelang terakhir dari pengiriman terbaru – sebuah karet gelang merah jambu yang sangat besar dan tampak sangat menantang. Begitu kartu pons terakhir masuk, MAKGB mulai bergetar hebat. Roda gigi berputar tak terkendali, tuas bergerak liar, dan lampu-lampu di panel kontrolnya berkedip seperti pohon Natal yang mengalami kejang.
+
+"Dia melakukannya!" teriak Profesor Quibble dengan gembira. "Dia memproses data akhir! Kebenaran akan terungkap!"
+
+Kebenaran, seperti yang sering terjadi, ternyata jauh lebih lengket dan menyakitkan daripada yang diharapkan. Dengan suara *twang* yang memekakkan telinga, diikuti oleh ribuan *twang* kecil lainnya, MAKGB meledak. Bukan ledakan api dan logam bengkok, tetapi ledakan karet gelang. Ribuan karet gelang – kuning licik, biru melankolis, hijau tidak dapat dipercaya, dan terutama, merah jambu subversif – ditembakkan ke segala arah dengan kecepatan tinggi.
+
+Kantor DKBTYPTD berubah menjadi medan perang elastis. Pegawai negeri sipil yang biasanya tenang menjerit dan merunduk di bawah meja saat rentetan karet gelang menghujani mereka. Tumpukan formulir beterbangan. Potret Ratu Victoria terkena karet gelang tepat di hidungnya. Tuan Piffle, yang terjebak di tengah baku tembak, secara naluriah mulai melontarkan karet gelang kembali ke mesin, hanya untuk mendapati serangannya tidak berarti melawan badai karet itu.
+
+Di tengah kekacauan, Barnaby Crumple hanya berdiri diam, mengamati pemandangan itu dengan ekspresi pasrah yang telah diasahnya selama bertahun-tahun bekerja di DKBTYPTD. Profesor Quibble berlarian sambil mengacungkan garpu talanya, berteriak, "Aku tahu! Aku tahu mereka akan memberontak!"
+
+Ketika hujan karet gelang akhirnya mereda, kantor itu tampak seperti pesta ulang tahun anak-anak yang berakhir buruk. Tuan Piffle duduk di lantai, terjerat dalam jaring karet gelang, kumisnya miring. Profesor Quibble sedang mencoba mewawancarai karet gelang merah jambu yang tersangkut di telinganya.
+
+MAKGB terdiam, mengeluarkan kepulan asap terakhir yang berbau seperti karet terbakar dan ambisi yang gagal. Barnaby menghela napas panjang. Dia berjalan melewati puing-puing, mengambil karet gelang merah jambu yang tergeletak di dekat kakinya, dan diam-diam memasukkannya ke dalam saku rompinya. Mungkin, pikirnya, sedikit potensi kejahatan tidak ada salahnya di tempat seperti ini. Lagi pula, besok adalah hari Jumat, dan dia curiga akan ada memo baru tentang prosedur pembersihan pasca-pemberontakan elastis.
+
+---
+**Illustration:** "An oversized, clunky steampunk Babbage Engine made of brass and iron, violently spewing thousands of colorful rubber bands in every direction inside a stuffy Victorian office. Panicked clerks in bowler hats and stiff collars dive under desks while one pompous man with an elaborate mustache is tangled in rubber bands, looking bewildered. A mad scientist type with goggles gleefully waves a giant tuning fork amidst the chaos."

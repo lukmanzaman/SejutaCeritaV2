@@ -1,0 +1,46 @@
+# Aroma Alas Kaki Amorfofalus
+
+## Di Kota yang Tiba-tiba Berbau Aneh
+
+Lower Crumpling adalah kota yang biasanya hanya dikenal karena dua hal: festival tahunan lobak raksasa (yang secara konsisten dimenangkan oleh lobak yang sama selama tujuh tahun terakhir, menimbulkan rumor kecurangan lobak yang sengit) dan fakta bahwa semua rambu jalannya sedikit miring ke kiri, hasil dari proyek pemasangan yang dilakukan oleh kontraktor yang ternyata memegang peta terbalik. Namun, suatu Selasa pagi yang cerah, Lower Crumpling mendadak terkenal karena hal ketiga: bau yang tak terlukiskan.
+
+Bau itu bukan sekadar bau busuk biasa. Ia memiliki kompleksitas yang membingungkan, palet aroma yang tampaknya dirancang oleh komite iblis yang sedang bosan. Ada nuansa kaos kaki gym yang terlupakan, sedikit aroma keju yang dibiarkan berjemur di bawah terik matahari gurun, diselingi hembusan samar ikan yang sedang mempertimbangkan pilihan hidupnya di darat, dan semuanya dibungkus dalam selimut tebal keputusasaan basah. Bau itu begitu kuat hingga burung-burung dara terlihat terbang mundur, tampak bingung dan sedikit mual. Warga kota mulai berjalan membungkuk, seolah-olah bobot bau itu menekan pundak mereka. Penjualan penjepit jemuran dan penyumbat hidung melonjak drastis.
+
+Di tengah kekacauan olfaktori ini, di tokonya yang bernama "Kilau Abadi Alas Kaki", Bartholomew "Barty" Higgins sedang khusyuk memoles sepasang sepatu kulit Oxford. Barty adalah pria yang menganggap noda kecil di ujung sepatu sebagai penghinaan pribadi. Baginya, dunia terbagi menjadi dua: permukaan yang berkilau cemerlang dan permukaan yang menyedihkan yang belum tersentuh semir sepatu berkualitas. Bau mengerikan yang merayap masuk melalui celah pintu tokonya adalah gangguan tingkat kosmik. "Bagaimana orang bisa mengapresiasi keindahan pantulan cahaya pada kulit sepatu Italia yang disemir sempurna," keluhnya pada sepasang sepatu pantofel di rak, "jika hidung mereka diserang oleh aroma yang mengingatkan pada bangkai paus yang meledak di pabrik pupuk?"
+
+## Tersangka Utama dan Bunga Kesayangannya
+
+Secara alami, dalam situasi krisis komunal seperti ini, diperlukan kambing hitam. Dan Lower Crumpling dengan cepat menemukannya dalam diri Reginald Piffle dan teman serumahnya yang tidak biasa: sebuah tanaman *Amorphophallus titanum*, atau yang lebih dikenal sebagai bunga bangkai. Reginald, seorang pria paruh baya dengan kecenderungan memakai rompi rajut bermotif geometris yang membingungkan dan kacamata yang selalu melorot, adalah satu-satunya penduduk kota yang memiliki spesimen tanaman eksotis tersebut. Ia menamainya "Mekari", meskipun tanaman itu belum pernah mekar sepanjang hidupnya yang relatif singkat di pot raksasa di ruang tamu Reginald.
+
+Fakta bahwa Mekari terkenal karena mengeluarkan bau busuk yang legendaris saat mekar (yang konon akan segera terjadi) sudah cukup bagi warga Lower Crumpling untuk menyalakan obor metaforis mereka. "Pasti si Piffle dan bunganya itu!" geram Walikota Crumplington dalam rapat darurat dewan kota yang diadakan di ruang bawah tanah balai kota (satu-satunya tempat yang baunya sedikit tertahankan, berkat aroma kapur barus yang dominan). "Tanaman itu ancaman bagi kesehatan hidung masyarakat! Kita harus membentuk Komite Investigasi Aroma Tak Sedap Segera!"
+
+Reginald, tentu saja, merasa sangat tersinggung. "Mekari belum mekar!" protesnya dalam pertemuan warga yang penuh amarah di alun-alun kota (semua peserta memakai masker gas pinjaman dari museum perang lokal). "Aromanya, ketika waktunya tiba, adalah simfoni alam yang kompleks! Sebuah buket olfaktori yang canggih! Bau yang kalian cium ini... ini kasar! Tidak beradab! Seperti bau kaus kaki kritikus seni setelah berjalan kaki sepuluh mil!" Pembelaannya tenggelam dalam geraman kolektif dan lambaian penjepit jemuran.
+
+## Obsesi Semir dan Penemuan Tak Sengaja
+
+Sementara kota sibuk menyalahkan tanaman yang bahkan belum sempat membuktikan reputasinya, Barty Higgins berjuang mempertahankan kewarasannya di benteng keharuman semir sepatunya. Bau dari luar semakin menusuk, mengancam integritas kilau pada sepatu-sepatu kesayangannya. Ia bahkan mulai berpikir bahwa partikel bau itu mungkin menempel pada permukaan kulit, merusak hasil polesannya yang susah payah. Ini adalah pemikiran yang mengerikan.
+
+Suatu sore, frustrasi oleh invasi aroma tersebut, Barty memutuskan untuk mencari udara segar – atau setidaknya, udara yang *kurang* ofensif. Ia membawa sepasang sepatu *brogue* baru yang membutuhkan penilaian kilau di bawah cahaya alami yang tidak tercemar. Instingnya (atau mungkin hanya keinginan bawah sadar untuk menjauh dari kerumunan yang marah pada Reginald) membawanya ke pinggiran kota, dekat sebuah gudang tua yang ditinggalkan milik perusahaan "Lenyaplah Merpati Semir Co." yang telah bangkrut bertahun-tahun lalu.
+
+Anehnya, semakin dekat ia ke gudang, bau mengerikan itu semakin pekat. Bukan sekadar pekat, tapi *memuncak*. Seolah-olah sumber segala kesengsaraan hidung kota itu berdenyut di dalam bangunan reyot tersebut. Didorong oleh rasa penasaran (dan sedikit keinginan untuk membuktikan bahwa sepatu *brogue*-nya tetap berkilau bahkan dalam kondisi ekstrem), Barty mengintip melalui jendela yang pecah.
+
+Di dalamnya, di tengah debu dan sarang laba-laba seukuran piring makan, tergeletak beberapa drum logam berkarat. Salah satunya terguling, dan dari lubang di sisinya merembes cairan hitam kental yang mengeluarkan uap kehijauan yang tampak jahat. Cairan itulah sumber baunya. Di drum itu terdapat label yang sebagian terkelupas, bertuliskan: "Formula Eksperimental 7-B: Pengusir Merpati Super Efektif – Aroma 'Kematian Kecil yang Terlupakan di Selokan'. PERINGATAN: Jangan sampai tertelan, terhirup, atau terpikirkan terlalu keras."
+
+## Kebenaran yang Licin dan Berbau
+
+Barty tertegun. Bukan bunga bangkai. Bukan konspirasi tanaman eksotis. Penyebab penderitaan Lower Crumpling adalah semir sepatu – atau lebih tepatnya, produk sampingan mengerikan dari industri pengilap alas kaki yang dirancang untuk membuat merpati mempertimbangkan kembali keberadaan mereka. Semir sepatu, elemen fundamental dalam alam semesta Barty yang teratur dan berkilau, adalah biang keladi kekacauan bau ini. Ironi ini begitu pekat, hampir sama pekatnya dengan bau itu sendiri.
+
+Dengan langkah berat (namun sepatunya tetap terjaga dari kontak langsung dengan tanah yang berpotensi kotor), Barty kembali ke pusat kota. Ia menerobos rapat Komite Investigasi Aroma Tak Sedap (yang sedang memperdebatkan apakah aroma itu lebih mirip sigung basah atau durian kadaluwarsa) dan mempresentasikan penemuannya.
+
+Awalnya, ada keheningan yang tak percaya. Dewan kota, yang sudah begitu nyaman menyalahkan Reginald dan Mekari, enggan menerima bahwa solusi masalah mereka melibatkan semir sepatu basi dan gudang terlantar. "Semir sepatu?" tanya Walikota Crumplington, mengernyitkan hidung (di balik maskernya). "Mana mungkin semir sepatu bisa berbau seperti... seperti ini?"
+
+"Ini bukan semir biasa, Tuan Walikota," jelas Barty dengan sabar. "Ini adalah senjata kimia kelas merpati yang disamarkan sebagai produk perawatan sepatu. Formula 7-B."
+
+Butuh beberapa jam, sampel yang diambil dengan hati-hati (oleh petugas kebersihan kota yang kalah dalam undian), dan kesaksian dari seorang mantan karyawan "Lenyaplah Merpati Semir Co." yang kebetulan sedang mengantri membeli lobak raksasa palsu, untuk meyakinkan dewan kota.
+
+Tepat ketika Reginald Piffle secara resmi dibebaskan dari segala tuduhan dan menerima permintaan maaf yang agak canggung dari walikota, sebuah peristiwa penting terjadi di ruang tamunya. Mekari, sang *Amorphophallus titanum*, akhirnya memutuskan inilah saatnya untuk bersinar – atau lebih tepatnya, berbau. Kelopaknya yang besar mulai terbuka, melepaskan aromanya yang khas. Dibandingkan dengan bau Formula 7-B yang telah menyelimuti kota, bau Mekari yang asli terasa... mengecewakan. Sedikit amis, memang, tapi tidak ada nuansa keputusasaan atau kaos kaki gym. Beberapa warga bahkan menggambarkannya sebagai "cukup menyegarkan" jika dibandingkan.
+
+Pembersihan gudang menjadi mimpi buruk birokrasi berikutnya bagi Lower Crumpling. Barty Higgins kembali ke tokonya, "Kilau Abadi Alas Kaki". Dunia kembali teratur, setidaknya dalam batas-batas tokonya. Ia mengambil sekaleng semir netral, mengoleskannya pada kain lembut, dan mulai memoles sepasang sepatu bot. Di luar, aroma samar Formula 7-B masih tercium, perlahan memudar, bercampur dengan aroma Mekari yang baru lahir dan bau lobak raksasa yang biasa. Barty tersenyum tipis. Setidaknya, sepatunya tetap berkilau.
+
+---
+**Illustration:** "A comical scene in the town square of Lower Crumpling. Confused pigeons are flying backwards away from a leaking, ominous-looking barrel labeled 'Formula 7-B: Pigeon Repellent - DO NOT THINK ABOUT IT'. In the foreground, Barty Higgins proudly polishes a shoe that shines brighter than the sun, oblivious to the chaos. In the background, Reginald Piffle stands next to his blooming, slightly underwhelming corpse flower 'Mekari', looking vindicated while townsfolk sniff the air suspiciously, still wearing gas masks."

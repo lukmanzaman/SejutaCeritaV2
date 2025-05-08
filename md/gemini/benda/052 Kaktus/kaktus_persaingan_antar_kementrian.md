@@ -1,0 +1,72 @@
+# Pertarungan Duri Demi Gengsi Antar Departemen
+
+Di Republik Absurdistan Tropis (RAT), sebuah negeri di mana ramalan cuaca didasarkan pada pola kerutan daun talas dan mata uangnya bergambar tapir mengenakan kacamata baca, persaingan antar lembaga pemerintahan bukanlah sekadar adu program atau anggaran. Ini adalah pertarungan sengit penuh intrik, spionase kelas teri, dan terkadang melibatkan flora yang sangat tidak kooperatif. Kisah ini berpusat pada dua kementerian yang egonya setinggi pohon kelapa tersambar petir: Kementerian Pengembangan Flora Ganjil (KPFLORA) dan Kementerian Estetika Lingkungan & Tata Ruang Tak Biasa (KELTRUT).
+
+## ## Kemunculan Kaktus Legendaris yang Merepotkan
+
+Semua bermula di laboratorium lembap milik Profesor Bambang Sukulen, Kepala Divisi Spesies Berduri dan Keras Kepala di KPFLORA. Profesor Bambang, seorang pria yang lebih nyaman berdiskusi tentang fotosintesis dengan sukulen daripada memesan kopi, secara tidak sengaja berhasil mengembangbiakkan spesies kaktus yang sebelumnya hanya ada dalam mitos dan buku dongeng anak-anak yang dilarang beredar karena dianggap terlalu optimis. Kaktus itu dinamainya *Cactaceae Aurum Argenteus Spina*, atau lebih dikenal sebagai Kaktus Emas Berduri Perak.
+
+Kaktus ini tidak seperti kaktus lainnya. Batangnya memang berwarna emas mengkilap, namun duri-durinya terbuat dari perak murni yang anehnya fleksibel dan mengeluarkan dengungan lembut jika disentuh dengan jari telunjuk kaki kiri tepat pada pukul tiga dini hari. Lebih aneh lagi, kaktus ini memiliki kemampuan mengubah warna bunganya sesuai dengan sentimen pasar saham lokal—merah jika indeks turun, hijau jika naik, dan ungu polkadot jika terjadi anomali data karena ada pialang saham yang bersin terlalu keras.
+
+"Luar biasa, Profesor!" seru Menteri KPFLORA, Bapak Djoko Prasojo Kembangsepatu, saat pertama kali melihat kaktus itu. Pak Djoko adalah pria berperawakan sedang dengan kumis yang selalu tampak seperti baru saja selesai berdebat sengit dengan sisir. Ambisinya hanya satu: memenangkan penghargaan "Flora Fantastis" tahunan dan membuat Menteri KELTRUT menangis tersedu-sedu di pojokan sambil memeluk tanaman hiasnya yang biasa-biasa saja. "Ini... ini adalah kunci kemenangan kita! Kaktus ini akan menjadi bintang pameran! KELTRUT tidak akan punya kesempatan!"
+
+Profesor Bambang hanya mengangguk pelan, lebih tertarik mengamati seekor semut yang tampak kebingungan mencoba memanjat duri perak. "Yang penting nutrisinya terjaga, Pak Menteri. Dan jangan terlalu sering diajak bicara politik, nanti bunganya berubah jadi abu-abu kusam."
+
+Berita tentang Kaktus Emas Berduri Perak seharusnya dirahasiakan dengan ketat. KPFLORA bahkan mengeluarkan memo internal yang ditulis menggunakan tinta cumi-cumi di atas daun lontar kering, memerintahkan semua staf untuk berpura-pura tidak tahu apa-apa tentang "spesies berduri dengan nilai intrinsik logam mulia". Sandi operasinya adalah "Operasi Sukulen Senyap".
+
+## ## Bisikan Angin dan Ambisi Estetika KELTRUT
+
+Namun, di Republik Absurdistan Tropis, rahasia memiliki kecenderungan untuk bocor seperti teko tanah liat retak yang diisi kuah soto. Entah bagaimana, kabar tentang kaktus ajaib itu sampai ke telinga Ibu Ratna Cempaka Adiwarna, Menteri KELTRUT. Ibu Ratna adalah antitesis Pak Djoko. Orangnya flamboyan, selalu mengenakan syal sutra berwarna cerah yang sering kali tersangkut di gagang pintu, dan percaya bahwa estetika adalah segalanya, bahkan jika estetika itu melibatkan penataan ulang trotoar jalan menggunakan batu apung atau membangun air mancur yang menyemprotkan air kelapa muda rasa pandan.
+
+"Kaktus Emas Berduri Perak?" desis Ibu Ratna di ruangannya yang dipenuhi maket-maket kota impiannya—semuanya menampilkan patung-patung abstrak dari bahan daur ulang dan jalur sepeda yang meliuk-liuk seperti ular kekenyangan. Matanya berbinar penuh ambisi. "Kaktus itu... kaktus itu adalah elemen kunci yang hilang dari proyek mercusuarku: 'Urban Prickly Design'! Bayangkan, kaktus-kaktus emas di sepanjang median jalan, duri peraknya berkilauan di bawah lampu jalan tenaga surya berbentuk buah naga! Ini revolusioner! Ini... ini harus menjadi milik KELTRUT!"
+
+Ibu Ratna segera memanggil tim intelijen andalannya: Agen Rahasia Seruni dan Melati. Mereka bukanlah agen rahasia biasa. Seruni ahli dalam menyamar menggunakan kostum hewan pengerat, sementara Melati memiliki kemampuan unik untuk menirukan suara gemericik air dan desiran angin, yang ternyata sangat berguna untuk menguping pembicaraan di dekat pendingin air kantor.
+
+"Tugas kalian jelas," kata Ibu Ratna sambil mengetuk-ngetukkan ujung penanya yang berbentuk bunga teratai ke peta kantor KPFLORA yang ia dapatkan dari penjual peta loak (yang kebetulan juga menjual resep rahasia acar bawang). "Observasi, infiltrasi, dan jika perlu... 'pinjam' Kaktus Emas itu. Demi estetika nasional! Demi trotoar yang lebih berkilau!"
+
+Seruni dan Melati saling pandang, lalu mengangguk serempak. Misi terbaru mereka, setelah sebelumnya gagal dalam misi "Operasi Anggrek Berbisik" karena Seruni alergi serbuk sari dan Melati terlalu fokus menirukan suara pendingin ruangan yang rusak, kini dimulai.
+
+## ## Perang Dingin Florikultura Dimulai
+
+Persaingan antara KPFLORA dan KELTRUT pun memasuki babak baru yang lebih absurd. Pak Djoko, paranoid bahwa KELTRUT akan mencoba mencuri Kaktus Emasnya, memerintahkan pemasangan sistem keamanan canggih di sekitar laboratorium Profesor Bambang. Sistem ini melibatkan sensor gerak yang akan memicu suara rekaman tawa kuntilanak jika ada penyusup, jaring laba-laba sintetis super lengket, dan seekor beo penjaga bernama Kapten Kicau yang dilatih untuk meneriakkan pasal-pasal hukum tentang pencurian aset negara dengan aksen Batak.
+
+Sementara itu, KELTRUT melancarkan serangan psikologis. Mereka menyebarkan gosip bahwa kaktus-kaktus di KPFLORA mengeluarkan radiasi negatif yang menyebabkan sinyal Wi-Fi melemah dan membuat kopi terasa lebih pahit. Poster-poster propaganda mulai bermunculan di sudut-sudut kota, menampilkan gambar Kaktus Emas Berduri Perak dengan tulisan: "Kaktus Ini Lebih Cocok Menghiasi Bundaran Kota Daripada Terkurung di Lab Membosankan! Pilih KELTRUT untuk Keindahan Maksimal!"
+
+Agen Seruni dan Melati mencoba melakukan infiltrasi. Upaya pertama Seruni, menyamar sebagai tikus got raksasa untuk menyelinap melalui saluran ventilasi, gagal total ketika kostumnya tersangkut dan ia harus diselamatkan oleh petugas kebersihan yang mengira ia adalah maskot restoran cepat saji yang tersesat. Upaya kedua Melati, mencoba memikat Kapten Kicau dengan menirukan suara beo betina genit, juga gagal karena Kapten Kicau ternyata lebih tertarik pada suara mesin fotokopi.
+
+Di tengah kekacauan ini, Profesor Bambang mulai menunjukkan perilaku aneh. Ia terlihat sering mengumpulkan kerikil-kerikil berbentuk bulat sempurna dari sekitar pot Kaktus Emas. Ia mengukurnya dengan jangka sorong, menimbangnya dengan timbangan digital super sensitif, dan mencatat hasilnya dalam buku catatan tebal berjudul "Studi Komparatif Kelonjongan Kerikil di Sekitar Flora Berlogam Mulia". Ini membuat Agen Seruni dan Melati curiga. Apakah kerikil ini sumber kekuatan kaktus? Apakah ini kode rahasia? Mereka menghabiskan dua hari penuh mencoba memecahkan "kode kerikil", bahkan sampai menyewa ahli numerologi paruh waktu yang biasanya meramal nasib lewat pola ampas kopi. Ternyata, Profesor Bambang hanya sedang bosan dan menemukan bahwa kerikil bulat sempurna itu menenangkan sarafnya. Sebuah jalan buntu yang membuang-buang anggaran operasional intelijen KELTRUT.
+
+## ## Sabotase Tingkat Rendah dan Eskalasi Konyol
+
+Persaingan semakin memanas menjelang Pameran Flora Fantastis Nasional. KPFLORA memamerkan koleksi tanaman karnivora mereka yang diberi makan sosis koktail mini, sementara KELTRUT membalas dengan instalasi seni dari lumut yang bisa menyala dalam gelap dan membentuk wajah-wajah politisi terkenal (tergantung sudut pandang dan kadar kafein dalam darah pengamat).
+
+Sabotase kecil-kecilan mulai terjadi. Tim KPFLORA menemukan bahwa pupuk cair super mereka tiba-tiba berbau seperti durian busuk dicampur terasi. Mereka mencurigai KELTRUT. Sebaliknya, tim KELTRUT mendapati bahwa semua gunting tanaman mereka telah diganti dengan gunting kertas tumpul bergagang plastik warna-warni. Mereka menyalahkan KPFLORA.
+
+Puncaknya adalah "Insiden Siput Misterius". Suatu pagi, staf KPFLORA menemukan jejak lendir perak berkilauan menuju laboratorium Profesor Bambang. Beberapa pot tanaman hias di koridor ditemukan dalam keadaan sedikit tergigit di bagian pinggirnya. Pak Djoko murka. "Ini pasti ulah KELTRUT! Mereka mengirim pasukan siput terlatih untuk memakan Kaktus Emas kita!" teriaknya sambil mengacung-acungkan buku panduan hama tanaman.
+
+Investigasi internal KPFLORA (yang melibatkan analisis DNA lendir oleh divisi biokimia mereka yang biasanya menganalisis komposisi sambal terasi) tidak menemukan keterlibatan KELTRUT. Ternyata, lendir perak itu berasal dari salah satu eksperimen gagal Profesor Bambang lainnya: mencoba menciptakan siput yang bisa memoles perak secara alami. Eksperimen itu menghasilkan siput yang memang bisa memoles perak, tapi juga memiliki nafsu makan tak terkendali terhadap tanaman apa saja yang ada di dekat benda berkilau. Siput itu, yang diberi nama "Si Kinclong", berhasil kabur dari kandangnya dan hanya ingin mencicipi duri perak Kaktus Emas sebelum akhirnya tertangkap basah sedang mengunyah bros perak milik sekretaris Pak Djoko.
+
+Sementara itu, KELTRUT juga tidak tinggal diam. Mereka mencoba menyewa seorang *hacker* lepas untuk meretas sistem penyiraman otomatis KPFLORA dan mengganti airnya dengan air soda rasa jeruk. Rencana ini gagal karena *hacker* tersebut salah memasukkan alamat IP dan malah menyirami taman kantor Kementerian Agama sebelah dengan air soda, menyebabkan kehebohan kecil tentang "keajaiban mata air berkarbonasi".
+
+## ## Pameran Flora Fantastis dan Anti-Klimaks yang Membingungkan
+
+Hari Pameran Flora Fantastis Nasional akhirnya tiba. Suasananya tegang. Stan KPFLORA dan KELTRUT diposisikan berseberangan, dipisahkan oleh air mancur kecil yang menyemburkan air beraroma melati (sumbangan dari Kementerian Pariwisata dan Wewangian). Kaktus Emas Berduri Perak menjadi pusat perhatian di stan KPFLORA, diletakkan di dalam etalase kaca anti peluru (dan anti siput) yang dijaga oleh dua petugas keamanan berwajah datar yang memegang semprotan pembasmi serangga ukuran jumbo.
+
+Ibu Ratna mondar-mandir di depan stan KELTRUT, syalnya berkibar dramatis. Rencana B-nya (setelah rencana A, C, D, hingga G gagal) adalah mencoba menghipnotis Kaktus Emas dari jauh menggunakan liontin kristal berputar dan mantra estetika dalam bahasa Latin campur Sunda. Hasilnya nihil, kaktus itu tetap khusyuk memancarkan warna hijau stabil, menandakan pasar saham sedang baik-baik saja.
+
+Pak Djoko berdiri gagah di samping etalase Kaktus Emas, kumisnya disisir rapi membentuk pola gelombang sinus. Ia siap menerima trofi Flora Fantastis. Para juri, yang terdiri dari pensiunan ahli botani, seorang selebriti pencinta tanaman bonsai, dan seekor orangutan Kalimantan yang konon memiliki indra keenam untuk menilai keindahan flora, mulai berkeliling.
+
+Saat para juri mendekati stan KPFLORA, tiba-tiba terjadi kepanikan kecil. Profesor Bambang, yang seharusnya memberikan penjelasan ilmiah tentang Kaktus Emas, malah terlihat asyik menyusun kerikil-kerikil bulatnya menjadi menara kecil di sudut etalase. Ketika ditegur Pak Djoko, ia menjawab, "Keseimbangan, Pak Menteri. Semua tentang keseimbangan. Dan kerikil ini... mereka nyaris sempurna."
+
+Tepat ketika juri utama (sang orangutan) hendak memberikan penilaiannya dengan menunjuk salah satu stan menggunakan jari kakinya yang panjang, Kaktus Emas Berduri Perak melakukan sesuatu yang tidak terduga. Alih-alih memamerkan bunganya yang berubah warna atau durinya yang berdengung, kaktus itu tiba-tiba mengeluarkan suara... bersiul. Bukan siulan merdu, melainkan nada sumbang lagu mars nasional Republik Absurdistan Tropis, tapi dengan tempo yang salah dan beberapa nada fals.
+
+Semua orang terdiam. Pak Djoko pucat. Ibu Ratna mengerutkan kening, mencoba memahami nilai estetika dari siulan kaktus yang fals. Profesor Bambang hanya mengangkat bahu. "Ah, efek samping tak terduga dari pupuk eksperimental Z-78. Seharusnya hanya meningkatkan kilau emasnya, tapi sepertinya juga mengaktifkan mode patriotik musikalnya. Agak sumbang, memang."
+
+Para juri tampak bingung. Orangutan itu menggaruk-garuk kepalanya. Setelah berunding singkat (yang sebagian besar melibatkan suara decakan dan tunjuk-menunjuk antar juri manusia, sementara sang orangutan asyik memakan pisang), mereka membuat keputusan yang mengejutkan.
+
+Penghargaan Flora Fantastis tahun itu tidak diberikan kepada KPFLORA ataupun KELTRUT. Trofi emas berbentuk daun suplir itu diberikan kepada stan Kementerian Urusan Hal-Hal Sepele dan Mundan (KUHSM), yang hanya memamerkan sepetak rumput gajah biasa yang dipotong sangat rapi. Alasan juri: "Menunjukkan konsistensi, ketahanan, dan tidak berusaha terlalu keras untuk jadi aneh. Sangat menenangkan di tengah kekacauan florikultura ini."
+
+Pak Djoko dan Ibu Ratna sama-sama tercengang. Mereka saling pandang melintasi air mancur aroma melati. Untuk pertama kalinya, ada ekspresi yang sama di wajah mereka: kekecewaan yang absurd. Kaktus Emas Berduri Perak terus bersiul fals, bunganya kini berubah menjadi oranye pudar—mungkin menandakan kebingungan pasar saham atau sekadar kebosanan kaktus itu sendiri. Persaingan sengit berakhir bukan dengan kemenangan gemilang atau kekalahan telak, melainkan dengan anti-klimaks yang dibumbui siulan sumbang dan kemenangan rumput gajah. Republik Absurdistan Tropis memang tempat yang aneh.
+
+---
+**Illustration:** "A brightly lit exhibition hall. Center stage is a large glass case containing a shiny golden cactus with flexible, silvery spines. The cactus is whistling badly, indicated by musical notes drawn awkwardly around it. Standing dumbfounded on either side are two rival ministers: one, a man with a shocked expression and a wildly perturbed mustache (Pak Djoko), the other, a flamboyant woman in a colorful scarf, looking utterly bewildered (Ibu Ratna). In the foreground, judges (including a large orangutan wearing a judge's bib and eating a banana) are awarding a trophy shaped like a fern leaf to a man standing next to a simple, perfectly manicured patch of grass."

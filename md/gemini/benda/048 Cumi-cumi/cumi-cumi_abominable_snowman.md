@@ -1,0 +1,44 @@
+# Misteri Moluska di Ketinggian Mencurigakan
+
+## Sebuah Pendakian yang Secara Statistik Mustahil
+
+Profesor Quentin Quibble adalah tipe orang yang akan berdebat sengit dengan pemandu gunung tentang kemungkinan keberadaan penguin di puncak Everest, bukan karena dia percaya ada penguin di sana, tetapi lebih karena dia menikmati proses argumentasi itu sendiri. Saat ini, bagaimanapun, obsesinya jauh lebih spesifik dan, menurut standar ilmiah mana pun (termasuk standar yang sangat longgar yang kadang-kadang dia gunakan sendiri), jauh lebih tidak masuk akal: *Cephalopodus nivalis*, atau yang lebih dikenal dalam lingkaran ilmiah imajiner Profesor Quibble sebagai Cumi-Cumi Salju Himalaya.
+
+Hipotesisnya, yang telah ditolak oleh setidaknya tujuh belas jurnal ilmiah terkemuka dan satu majalah memancing lokal, menyatakan bahwa di suatu tempat di ceruk terpencil Himalaya, terdapat kolam air asin super-dingin yang dihangatkan oleh aktivitas geotermal yang belum ditemukan, yang menjadi rumah bagi spesies cumi-cumi purba yang beradaptasi dengan ketinggian ekstrem dan suhu beku. "Omong kosong," kata Dr. Penelope Prattle dari Universitas Oxbridge. "Secara geologis tidak mungkin dan secara biologis menggelikan." Profesor Quibble menanggapi ini dengan mengirimkan kartu pos bergambar yeti sedang bermain ski, dengan tulisan tangan: "Mereka juga bilang *ini* tidak mungkin!"
+
+Maka, di sinilah Profesor Quibble berada, terengah-engah di ketinggian yang bahkan elang pun akan berpikir dua kali untuk terbang, ditemani oleh seorang Sherpa bernama Tenzing yang wajahnya menunjukkan ekspresi campuran antara kebingungan profesional dan kepasrahan eksistensial. Tenzing telah melihat banyak pendaki aneh, tetapi seorang pria paruh baya yang membawa jaring ikan besar dan seember umpan sarden beku ke ketinggian 5.000 meter adalah pemandangan baru yang membuatnya mempertanyakan pilihan karirnya.
+
+"Anda yakin ini jejaknya, Profesor?" tanya Tenzing, menunjuk ke noda biru kehitaman yang membeku di atas salju. Noda itu tampak mencurigakan seperti lelehan selai blueberry dari roti lapis seorang pendaki Jerman yang lewat kemarin, tetapi Profesor Quibble melihatnya dengan mata seorang visioner (atau mungkin hanya mata yang kurang oksigen).
+"Tanpa ragu, Tenzing!" seru Quibble, berlutut dan mengendus noda itu dengan antusiasme seekor anjing pelacak yang baru saja menemukan sofa baru untuk dikencingi. "Aroma khas amonia dan... petrichor beku! Ini tinta *Cephalopodus nivalis*, aku yakin!"
+Tenzing menghela napas. Bayarannya hari ini sepertinya tidak sepadan.
+
+## Pertemuan dengan Penduduk Lokal yang Berbulu (dan Sedikit Pemalu)
+
+Jejak "tinta" itu membawa mereka ke sebuah lembah tersembunyi yang anehnya tidak tertutup salju tebal, melainkan lumut kehijauan yang mengeluarkan uap tipis. Di tengah lembah itu, tersembunyi di balik formasi batuan aneh yang menyerupai tumpukan mesin cuci raksasa, terdengar suara samar seperti jarum rajut yang beradu. Penasaran, Quibble memberi isyarat kepada Tenzing untuk diam dan mengendap-endap mendekat.
+
+Apa yang mereka lihat selanjutnya membuat Tenzing menjatuhkan termos tehnya (yang mengeluarkan bunyi denting menyedihkan di keheningan alpine) dan Profesor Quibble ternganga begitu lebar hingga kacamata saljunya melorot ke ujung hidung. Di sana, duduk bersila di atas batu datar, adalah sesosok makhluk besar berbulu putih lebat yang jelas-jelas bukan beruang kutub yang tersesat. Makhluk itu, yang tidak lain adalah Abominable Snowman, atau Yeti, sedang asyik merajut sesuatu yang tampak seperti syal dengan pola *fair isle* yang rumit menggunakan benang wol berwarna magenta cerah.
+
+Yeti itu, yang kita sebut saja Bartholomew (karena semua makhluk mitos mungkin punya nama yang membosankan), mendongak kaget mendengar suara termos jatuh. Matanya yang bulat dan berwarna cokelat lembut melebar ngeri. Dia buru-buru menyembunyikan rajutannya di balik punggungnya, seolah tertangkap basah sedang melakukan sesuatu yang ilegal, seperti mencoba menyelundupkan yak melintasi perbatasan tanpa paspor yang sah.
+
+"Eh... permisi?" kata Quibble, membenarkan kacamatanya, mencoba terdengar santai meskipun jantungnya berdebar seperti drum band yang sedang latihan. "Apakah Anda kebetulan melihat... eh... cumi-cumi lewat sini?"
+Bartholomew hanya menatapnya, lalu ke Tenzing, lalu kembali ke Quibble. Dia membuka mulutnya, lalu menutupnya lagi. Akhirnya, dengan suara serak yang terdengar seperti kerikil digiling, dia berkata, "Cumi... cumi? Di sini? Anda pasti bercanda."
+"Tidak sama sekali!" balas Quibble bersemangat. "Saya mengikuti jejak tintanya sampai ke sini! *Cephalopodus nivalis*! Spesies yang luar biasa!"
+Ekspresi Bartholomew berubah dari kaget menjadi panik. Dia melirik ke arah kolam air kecil yang menguap di belakangnya, sebuah anomali geologis yang disebutkan Profesor Quibble dalam tesisnya yang ditolak itu sebagai 'kemungkinan habitat cumi-cumi hipotetis'. "Tidak ada cumi-cumi di sini!" kata Bartholomew sedikit terlalu cepat. "Hanya... eh... batu. Dan lumut. Dan... udara dingin. Sangat dingin."
+
+## Kekacauan Akuatik di Ketinggian
+
+Tepat saat Bartholomew berbicara, sesuatu yang panjang, licin, dan berwarna merah muda pucat dengan bintik-bintik biru menyembul dari kolam di belakangnya, melambai-lambai malas di udara sebelum menghilang kembali ke dalam air keruh. Itu jelas bukan batu. Itu juga jelas bukan lumut.
+"AHA!" teriak Quibble, matanya berbinar. "Tentakel! Aku melihatnya! Itu dia!"
+Dia menerjang maju, mengabaikan protes panik Bartholomew dan teriakan hati-hati Tenzing. Bartholomew, dalam upaya putus asa untuk melindungi rahasia kecilnya (atau lebih tepatnya, cumi-cumi peliharaannya yang bernama Cecil), mencoba menghalangi Quibble. Apa yang terjadi selanjutnya adalah pemandangan yang membingungkan: seorang profesor gemuk berlari zig-zag menghindari Yeti yang mencoba menangkapnya dengan lembut (karena Bartholomew pada dasarnya adalah makhluk yang sopan), sementara Tenzing berdiri di pinggir, bertanya-tanya apakah ini saat yang tepat untuk meminta kenaikan gaji.
+
+Dalam kekacauan itu, Quibble terpeleset lumut licin dan, dengan teriakan yang tidak bermartabat, jatuh tercebur ke dalam kolam air hangat itu. Airnya ternyata tidak terlalu dalam, hanya sepinggang, tetapi cukup untuk membuatnya basah kuyup dan kedinginan. Saat dia mencoba berdiri, sesuatu yang lembut dan kenyal melilit kakinya. Dia melihat ke bawah dan mendapati dirinya bertatapan dengan sepasang mata besar tanpa ekspresi milik seekor cumi-cumi seukuran anjing Labrador, yang tampaknya lebih penasaran daripada terancam.
+"Cecil! Jangan ganggu tamunya!" tegur Bartholomew dari tepi kolam, terdengar seperti seorang ibu yang memarahi anaknya karena bermain dengan makanan.
+
+Profesor Quibble hanya bisa menatap, basah kuyup, kedinginan, tetapi penuh kemenangan. Dia menemukannya. *Cephalopodus nivalis*. Cumi-Cumi Salju Himalaya. Itu nyata. Dan tampaknya, dia sedikit nakal.
+Bartholomew menghela napas panjang, suara yang menyapu lembah seperti angin musim dingin. Dia mengulurkan tangannya yang besar dan berbulu untuk membantu Quibble keluar dari kolam. "Baiklah, Anda menemukannya," katanya pasrah. "Namanya Cecil. Dia satu-satunya. Tolong jangan beritahu siapa pun. Dia sangat pemalu."
+Quibble, menggigil tetapi berseri-seri, mengangguk setuju. Dia mungkin tidak akan mendapatkan Hadiah Nobel, atau bahkan pengakuan dari jurnal ilmiah mana pun. Tapi dia telah bertatap muka dengan cumi-cumi gunung dan berjabat tangan (atau tentakel) dengan Yeti. Itu sudah cukup.
+
+Ketika Tenzing akhirnya berhasil menarik perhatian Profesor Quibble kembali ke dunia nyata (dengan menawarinya cokelat panas dari termos cadangannya), mereka membuat kesepakatan aneh. Profesor Quibble berjanji menjaga rahasia Cecil dan Bartholomew. Sebagai gantinya, Bartholomew berjanji akan mengirimi Quibble syal rajutannya setelah selesai, dan mungkin, sesekali, mengirim foto Cecil lewat pos elang (jika elangnya sedang mood). Perjalanan kembali menuruni gunung terasa jauh lebih ringan, meskipun Profesor Quibble harus menjelaskan mengapa dia sekarang hanya memakai satu sepatu bot dan celananya berbau samar seperti ikan sarden dan lumut hangat.
+
+---
+**Illustration:** "A comical scene in a snowy Himalayan valley, featuring a flustered, large, fluffy white Yeti (Bartholomew) trying to hide a knitting project behind his back, while a soaking wet, bespectacled professor (Quentin Quibble) emerges dripping from a steaming geothermal pool, being gently nudged by a curious, Labrador-sized squid (Cecil) with big, innocent eyes. A Sherpa (Tenzing) stands nearby looking utterly bewildered, holding a thermos. The background shows bizarre rock formations resembling washing machines. Use a whimsical, cartoonish style."

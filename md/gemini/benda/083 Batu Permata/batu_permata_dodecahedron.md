@@ -1,0 +1,45 @@
+# Permata yang Sebaiknya Tidak Ditemukan
+
+## Sebuah Paket dan Kesalahpahaman Geometris
+
+Budi Santoso adalah pria yang menyukai keteraturan dalam skala yang hampir patologis. Laporan keuangannya tersusun rapi berdasarkan abjad klien, tanggal transaksi, dan tingkat potensi menyebabkan sakit kepala. Kaus kakinya disortir berdasarkan warna, tekstur, dan hari dalam seminggu yang paling cocok untuk dikenakan (Senin adalah hari katun abu-abu solid, jangan tanya kenapa). Jadi, ketika sebuah paket tiba di apartemennya yang mungil dan steril, berisi bukan pemberat kertas berbentuk kubus pesananannya, melainkan sebuah dodecahedron logam kusam seukuran jeruk bali kecil, keteraturan Budi sedikit terganggu. Hanya sedikit, pikirnya, mungkin kesalahan pengiriman biasa.
+
+Dodecahedron itu sendiri, harus diakui, cukup menarik. Dua belas sisi pentagonalnya menyatu dengan presisi yang memuaskan sisi akuntan Budi, meskipun bahannya terasa aneh—dingin saat disentuh bahkan di ruangan yang hangat, dan memancarkan dengungan samar yang hanya bisa didengar jika Anda menempelkan telinga sangat dekat, sesuatu yang Budi lakukan selama lima belas menit sebelum menyadari betapa anehnya perilakunya. Dia meletakkannya di meja kerjanya, di sebelah kalkulator setianya (model Casio FX-991ID PLUS, tentu saja), berniat menghubungi layanan pelanggan toko online besok pagi. Itu adalah rencana yang teratur. Alam semesta, tampaknya, punya rencana lain, yang melibatkan lebih sedikit spreadsheet dan lebih banyak kepanikan murni.
+
+## Manifestasi Berkilau yang Merepotkan
+
+Malam itu, saat Budi sedang mencocokkan data pengeluaran bulanannya dengan tingkat kebahagiaan pribadinya (korelasinya, seperti biasa, negatif), dodecahedron di mejanya mulai bersinar. Bukan sinar terang yang menyilaukan, melainkan cahaya lembut berwarna biru kehijauan yang anehnya mengingatkan Budi pada layar *error* komputer lama. Dengungan samar itu meningkat menjadi getaran pelan. Lalu, dengan bunyi *'plink'* yang halus, sebuah benda kecil berkilau jatuh dari salah satu sisi dodecahedron ke atas tumpukan kuitansi Budi.
+
+Benda itu tampak seperti batu permata. Lebih spesifik lagi, seperti safir biru laut yang indah, berkilauan di bawah cahaya lampu meja. Budi, yang pengetahuannya tentang perhiasan terbatas pada iklan pegadaian, terpesona sejenak. Mungkinkah ini hadiah bonus? Kompensasi atas kesalahan pengiriman? Pikiran rasionalnya segera menepis kemungkinan itu sebagai hal yang sangat tidak mungkin terjadi dalam sistem kapitalisme modern.
+
+Tepat ketika dia hendak mengambil 'safir' itu, terdengar suara gemericik keras dari arah kamar mandi. Lalu suara semburan air yang tak salah lagi. Pipa di bawah wastafelnya meledak, menyemburkan air dengan antusiasme seorang politisi yang baru terpilih. Apartemen Budi mulai tergenang air berwarna keruh yang sama sekali tidak seindah 'safir' di mejanya. Kebetulan? Budi tidak percaya kebetulan, terutama yang melibatkan kerusakan properti dan potensi klaim asuransi yang rumit. Dia menatap dodecahedron yang kini kembali kusam, lalu pada genangan air yang meninggi. Keteraturan hidupnya baru saja ditenggelamkan.
+
+## Sang Profesor dan Teori Batu Aneh
+
+Setelah menghabiskan pagi dengan tukang ledeng yang memasang tarif per jam setara PDB negara kecil dan mengeringkan karpet dengan pengering rambut (sebuah proses yang membuat Budi mempertanyakan seluruh pilihan hidupnya), dia memutuskan untuk mencari tahu lebih banyak tentang dodecahedron misterius itu. Pencarian online membawanya ke forum-forum gelap internet yang membahas "Artefak Geometris Probabilistik" dan "Objek Poligon Pengubah Nasib Minor", diselingi iklan obat pembesar hal-hal yang tidak ingin Budi perbesar. Satu nama terus muncul: Profesor Alamsyah Purbawinata, seorang ahli geologi eksentrik dari universitas lokal yang spesialisasinya terdaftar sebagai "Struktur Kristal Non-Euklidian dan Implikasinya pada Keberuntungan Pribadi". Kedengarannya cukup gila untuk menjadi relevan.
+
+Profesor Alamsyah ternyata adalah pria kurus dengan kacamata setebal dasar botol soda dan antusiasme yang menular terhadap segala sesuatu yang berbentuk aneh dan berasal dari bawah tanah (atau, dalam kasus ini, dari paket kurir yang salah alamat). Ketika Budi menjelaskan situasinya, sang profesor lebih tertarik pada 'safir' yang berhasil Budi selamatkan dari banjir kecil itu daripada cerita tentang pipa meledak.
+
+"Luar biasa!" seru Profesor Alamsyah, mengamati batu biru itu di bawah kaca pembesar portabelnya. "Struktur inklusinya konsisten dengan endapan mineral dalam sistem perpipaan galvanis berusia lanjut! Ini bukan safir, Nak Budi, ini adalah manifestasi terkristalisasi dari masalah ledeng Anda! Sebuah 'Safir Air Keran Bocor', jika boleh saya usulkan nomenklaturnya!"
+
+Sebelum Budi bisa memproses implikasi mengerikan dari penemuan itu, dodecahedron di meja bergetar lagi. Kali ini, cahaya berwarna putih menyilaukan, seperti debu yang tertimpa sinar matahari pagi. Bunyi *'pfff'* lembut terdengar, dan segumpal materi berkilauan seperti berlian mendarat di atas keyboard Budi.
+
+"Ah, fenomena baru!" Profesor Alamsyah tampak gembira. Budi mulai bersin tak terkendali. Gumpalan itu memang berkilau, tetapi juga memicu alergi debunya yang parah.
+"Saya duga," kata Profesor di antara suara bersin Budi, "ini adalah 'Berlian Debu Rumah Terkonsentrasi'. Mungkin terkait dengan sistem ventilasi apartemen Anda yang, saya perhatikan, cukup... berdebu."
+
+Ternyata, dodecahedron itu bukanlah mesin penghasil permata ajaib, melainkan semacam katalisator kesialan. Ia tidak menciptakan masalah, tetapi mengambil masalah-masalah kecil yang sudah ada di sekitar Budi—pipa tua, debu menumpuk, mungkin pajak yang belum dibayar—dan memberinya bentuk fisik yang berkilau dan sangat merepotkan. Ia adalah "Penyortir Masalah Universal Berbasis Bentuk Geometris", sebuah konsep yang membuat kepala Budi sakit lebih parah daripada alergi debunya.
+
+## Solusi Birokratis dan Pemberat Kertas yang Ditunggu
+
+Hari-hari berikutnya menjadi kabur oleh manifestasi 'permata' yang semakin absurd. Muncul "Batu Ginjal Zamrud" kecil (yang untungnya bukan milik Budi, tapi mungkin milik kucing pemarah di lantai atas), "Topaz Tagihan Listrik Tertunggak" berwarna kuning pucat, dan "Amethyst Kecemasan Eksistensial Ringan" berwarna ungu samar yang membuat Budi merasa ingin meringkuk di bawah selimut sambil mempertanyakan makna segalanya (lebih dari biasanya).
+
+Profesor Alamsyah, alih-alih membantu, sibuk membuat katalog 'permata' baru ini, menggambar diagram strukturnya, dan merencanakan makalah ilmiah berjudul "Analisis Petrologi Kesialan Sehari-hari: Studi Kasus Dodecahedron Anomalistik".
+
+Solusi datang bukan dari sains atau akal sehat, melainkan dari sumber yang paling tidak terduga: birokrasi. Pemberitahuan pengiriman asli untuk pemberat kertas kubus Budi akhirnya tiba, terselip di antara tagihan dan surat penawaran kartu kredit. Ternyata ada kesalahan sistem di pusat distribusi. Paket dodecahedron itu seharusnya dikirim ke alamat lain, kemungkinan besar ke seseorang yang memang memesan "Penyortir Masalah Universal Berbasis Bentuk Geometris" (orang seperti apa yang memesan benda seperti itu adalah pertanyaan untuk hari lain).
+
+Proses pengembaliannya melibatkan pengisian formulir setebal novel perang dan damai, yang meminta detail seperti "Nomor Seri Entitas Probabilistik" (Budi mengisinya dengan nomor NPWP-nya) dan "Alasan Pengembalian dalam Skala Likert Satu sampai Tujuh Belas" (Budi melingkari 'Menyebabkan Ketidaknyamanan Eksistensial Minor hingga Moderat'). Ajaibnya, setelah formulir dikirim (via pos biasa, karena sistem kurir antar-dimensi sedang diperbaiki), seorang kurir yang tampak sangat bosan datang mengambil dodecahedron itu, menukarnya dengan pemberat kertas kubus pesanan Budi. Kubus itu terasa solid, membosankan, dan sangat, sangat melegakan.
+
+Hidup Budi kembali normal. Laporan tersusun rapi, kaus kaki tersortir, dan satu-satunya hal berkilau di mejanya adalah layar kalkulatornya. Namun, kadang-kadang, saat larut malam mencocokkan angka, dia melirik pemberat kertas kubus barunya. Apakah permukaannya yang datar dan sudutnya yang tajam menyembunyikan potensi kekacauan geometrisnya sendiri? Mungkin tidak. Tapi Budi Santoso, pria yang mencintai keteraturan, kini tahu bahwa alam semesta memiliki selera humor yang sangat aneh dan cenderung menyukai bentuk-bentuk polihedron.
+
+---
+**Illustration:** "A comically panicked accountant in a slightly flooded, messy apartment, surrounded by small, glowing, oddly shaped 'gemstones' (one blue dripping water, one dusty white, one sickly green). A strange metallic dodecahedron glows faintly on his desk. Beside him, an eccentric, glasses-wearing professor ignores the chaos, intently examining one of the 'gemstones' with a magnifying glass. Cartoonish, absurdist style with a hint of retro sci-fi."

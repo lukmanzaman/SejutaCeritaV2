@@ -1,0 +1,48 @@
+# Bunga Maut Berputar Nasib
+
+## Perangkat Aneh dari Pasar Gelap Hortikultura
+
+Barnaby Buttercup adalah pria yang hidupnya, jika dianalogikan dengan spektrum warna, mungkin berada di antara abu-abu kusam dan beige pucat. Sebagai seorang ahli botani yang mendedikasikan hidupnya pada studi komparatif pola pertumbuhan lumut kerak di tembok lembap, sensasi terbesarnya biasanya datang dari penemuan varietas baru *Cladonia rangiferina* atau diskon musiman di toko pupuk langganannya. Semua berubah pada suatu Selasa pagi yang sangat tidak Selasa, ketika ia tersandung pada sebuah kios reyot di sudut pasar loak yang menjual barang-barang yang tampaknya diselamatkan dari tempat sampah peradaban yang sedikit lebih eksentrik.
+
+Di sana, di antara jamur kuping kering yang diawetkan dalam stoples acar dan koleksi sendok garpu yang semuanya bengkok ke kiri, ia menemukan sebuah artefak yang menarik perhatiannya: "Roda Nasib Florikultura". Benda itu tampak seperti roda keberuntungan karnaval murahan yang dicat ulang dengan motif daun pakis dan bunga-bunga aneh. Penjualnya, seorang pria tua dengan janggut seputih awan kumulus dan aroma teh kamomil yang menyengat, menjelaskan dengan nada bersekongkol bahwa roda itu, "Secara hipotetis, tentu saja," dapat memprediksi pasang surut nasib seseorang berdasarkan aroma flora dominan di sekitarnya saat diputar. Barnaby, yang kadar skeptisismenya biasanya setara dengan kadar air di gurun Gobi, entah mengapa merasa tergelitik. Mungkin karena harga roda itu hanya setara dengan sebungkus benih lobak unggul. Ia membelinya.
+
+Oh, satu detail kecil yang mungkin relevan nanti, atau mungkin juga tidak (hidup ini penuh ketidakpastian, bukan?): Barnaby memiliki alergi yang cukup parah terhadap aroma *Amorphophallus titanum*, atau yang lebih dikenal sebagai Bunga Bangkai. Bukan alergi bersin-bersin biasa, tapi jenis alergi yang bisa membuatnya merasa seperti kepalanya baru saja dipakai latihan genderang oleh sepasukan babon. Ironisnya, ia menyimpan satu spesimen kecil tanaman ini di sudut rumah kacanya yang berantakan. Itu adalah warisan dari Paman Herbert, seorang petualang sekaligus kolektor tanaman eksentrik yang terakhir terlihat mencoba menyeberangi Selat Malaka menggunakan rakit yang terbuat dari labu siam raksasa. Bunga itu belum pernah mekar selama bertahun-tahun Barnaby merawatnya (atau lebih tepatnya, mengabaikannya).
+
+## Putaran Roda dan Aroma Meragukan
+
+Sore harinya, terdorong oleh kombinasi kebosanan tingkat lanjut dan rasa ingin tahu yang biasanya hanya ia alokasikan untuk spora jamur, Barnaby membawa Roda Nasib Florikultura ke rumah kacanya. Tempat itu dipenuhi aroma tanah lembap, pupuk organik, dan sedikit aroma melati dari tanaman rambat di dekat pintu. Ia memutar roda kayu itu dengan sedikit usaha. Roda berderit seperti pintu rumah hantu yang kekurangan pelumas, berputar beberapa kali, lalu berhenti dengan bunyi 'klik' yang tidak meyakinkan. Jarum penunjuk berhenti tepat di sektor bertuliskan: "KEMAKMURAN TAK TERDUGA BERAROMA BUSUK".
+
+"Busuk?" gumam Barnaby pada koleksi kaktusnya. "Aroma paling dominan di sini jelas melati. Atau mungkin pupuk kompos baru itu agak... terlalu antusias." Ia mengendus udara. Memang ada aroma samar yang aneh, seperti kaus kaki basah yang dilupakan di dasar keranjang cucian selama seminggu. Ia mengangkat bahu. Mungkin hanya imajinasinya, atau efek samping dari membaca jurnal mikologi terlalu lama.
+
+## Serangkaian Kebetulan Berbau Aneh
+
+Namun, keesokan harinya, hal-hal aneh mulai terjadi. Saat mengambil celana panjang dari mesin cuci, ia menemukan koin perak kuno peninggalan Hindia Belanda terselip di saku belakang – koin yang jelas bukan miliknya. Lalu, saat sarapan sambil mendengarkan radio, ia secara impulsif mengikuti kuis telepon tentang "Sejarah dan Aplikasi Pupuk Kandang di Eropa Abad Pertengahan" dan, entah bagaimana, memenangkan hadiah utama: voucher belanja pupuk senilai satu juta rupiah. Sorenya, teleponnya berdering. Seorang produser TV dengan suara terlalu bersemangat dari acara realitas berjudul "Tukang Kebun Paling Nyentrik Se-Jawa Barat" ingin menjadwalkan wawancara dan tur rumah kaca Barnaby.
+
+Semua keberuntungan kecil yang ganjil ini datang bersamaan dengan semakin kuatnya aroma aneh di rumah kacanya. Aroma itu kini bukan lagi seperti kaus kaki basah, tapi lebih mirip campuran bangkai tikus, ikan busuk, dan sedikit sentuhan keju limburger yang dibiarkan di bawah terik matahari.
+
+"Barnaby!" Suara melengking Nyonya Higgins, tetangga sebelah yang tampaknya memiliki misi hidup untuk mengomentari setiap aspek kehidupan Barnaby yang tidak sesuai standarnya (standar yang, sejujurnya, tampak berubah-ubah tergantung suasana hatinya), terdengar dari balik pagar. "Bau apa itu dari tempatmu? Kau memelihara sigung ilegal atau sedang mencoba membuat parfum dari durian basi?"
+
+"Hanya kompos baru, Nyonya Higgins," jawab Barnaby, mencoba terdengar santai sambil diam-diam bertanya-tanya apakah mungkin ada musang yang tersesat dan menemui ajalnya di bawah tumpukan pot terakota. Tuduhan Nyonya Higgins menanamkan benih kecurigaan – umpan palsu yang sempurna. Mungkin sumber bau dan keberuntungan aneh ini memang sesuatu yang lebih menyeramkan atau sekadar konyol?
+
+## Eskalasi Aroma dan Absurditas
+
+Hari-hari berikutnya menjadi semakin absurd. Aroma busuk itu kini begitu kuat hingga Barnaby harus menyemprotkan pewangi ruangan beraroma pinus setiap setengah jam hanya agar bisa bernapas di rumah kacanya sendiri. Namun, keberuntungannya juga meroket, meskipun dengan cara yang semakin aneh. Ia memenangkan lotre lingkungan – hadiahnya bukan uang tunai, melainkan pasokan kompos premium selama lima tahun. Saat mencoba menggali lubang untuk menanam varietas mawar baru yang ia pesan secara online ('Mawar Berbisik Misteri'), sekopnya membentur sesuatu yang keras. Bukan batu, melainkan fosil gigi *Tyrannosaurus Rex* yang hampir utuh. Museum lokal heboh. Produser TV semakin tidak sabar. Nyonya Higgins mengancam akan melapor ke Departemen Kesehatan Lingkungan, Badan Konservasi Sumber Daya Alam, dan mungkin juga PBB jika perlu.
+
+Barnaby mulai panik. Jadwal syuting tinggal dua hari lagi. Bagaimana ia bisa menjelaskan bau mengerikan ini kepada kru TV nasional? Bagaimana jika Nyonya Higgins benar dan ada sesuatu yang sangat salah di rumah kacanya? Bagaimana jika keberuntungannya hanyalah efek samping dari paparan gas metana dari tumpukan kompos raksasa yang membusuk secara tidak wajar?
+
+## Ledakan Florikultura dan Alergi Finansial
+
+Dalam keputusasaan, Barnaby memutuskan untuk melakukan investigasi menyeluruh di rumah kacanya, mengenakan masker gas peninggalan Perang Dunia II milik kakeknya. Ia memeriksa setiap sudut, setiap tumpukan pot, setiap kantong pupuk. Tidak ada bangkai hewan. Tidak ada kompos yang meledak. Lalu, matanya tertuju pada sudut tergelap, tempat spesimen *Amorphophallus titanum* warisan Paman Herbert berdiri.
+
+Tanaman yang selama ini hanya berupa batang hijau kaku itu kini telah berubah. Sebuah kuncup raksasa, sebesar kepala manusia dewasa, telah mekar sempurna. Kelopak bunga berwarna merah marun kehitaman terbuka lebar, memperlihatkan tongkol kuning pucat di tengahnya. Dan dari sanalah sumber aroma luar biasa busuk itu berasal. Bunga Bangkai kecilnya, yang diabaikannya selama bertahun-tahun, memutuskan untuk menunjukkan pesonanya yang mematikan (bagi hidung) tepat setelah ia memutar Roda Nasib Florikultura. Inilah "aroma busuk" itu. Inilah kunci "kemakmuran tak terduga".
+
+Tepat saat kesadaran itu menghantamnya, alergi Barnaby pun bereaksi. Bersin-bersin hebat mengguncang tubuhnya. Matanya berair deras. Kepalanya terasa seperti baru saja dihantam gong raksasa. Ironi yang sungguh, yah, ironis.
+
+Keesokan harinya, rumah kaca Barnaby menjadi pusat perhatian. Kru TV dengan antusias merekam Bunga Bangkai langka yang sedang mekar sempurna (ternyata nilai jualnya sangat tinggi di kalangan kolektor tanaman eksotis). Nyonya Higgins, yang awalnya datang untuk melayangkan protes resmi, kini berdiri terpaku di dekat pagar, ekspresinya campuran antara jijik mutlak dan kekaguman yang tak bisa disembunyikan. Barnaby, sambil terus bersin dan menyeka hidungnya dengan saputangan sebesar taplak meja kecil, mencoba menjawab pertanyaan wartawan tentang "inspirasi di balik kesuksesan florikulturanya".
+
+Di tengah kekacauan itu, seorang pria kecil berkacamata tebal dan setelan safari khaki muncul entah dari mana (mungkin mengikuti aroma?). Ia memperkenalkan diri sebagai kolektor tanaman langka dari Liechtenstein dan menawarkan harga yang sangat fantastis untuk Bunga Bangkai tersebut. Barnaby, yang sudah muak dengan bau busuk, bersin tak henti-hentinya, dan perhatian media yang tiba-tiba, langsung setuju.
+
+Dengan uang hasil penjualan bunga berbau mengerikan itu, Barnaby membeli sebuah apartemen minimalis di pusat kota dengan sistem ventilasi terbaik. Roda Nasib Florikultura? Ia membuangnya tanpa perasaan ke tempat sampah daur ulang, tepat di atas tumpukan katalog tanaman Nyonya Higgins yang secara misterius juga berakhir di sana. Mungkin ia akan mencari roda nasib baru, yang didasarkan pada aroma kue jahe atau buku-buku tua. Sesuatu yang tidak mencoba membunuhnya dengan keberuntungan.
+
+---
+**Illustration:** "A man in old-fashioned gardening clothes sneezing violently in front of a giant, blooming Corpse Flower inside a cluttered greenhouse. A TV crew with large cameras films him enthusiastically. A nosy neighbour woman peeks over the fence with a mixed expression of disgust and awe. In the background, a cheap-looking fortune wheel lies discarded, its pointer aimed at a sector labelled 'UNEXPECTED STINKY PROSPERITY'."

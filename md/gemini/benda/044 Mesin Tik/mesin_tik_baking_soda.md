@@ -1,0 +1,48 @@
+# Manual Tipografi Natrium Bikarbonat
+
+## Sebuah Permulaan yang Rapi dan Berderit
+
+Barnaby Wipple bukanlah tipe orang yang sengaja mencari petualangan. Petualangan, menurut definisinya yang cermat dan telah direvisi tiga kali, adalah sesuatu yang terjadi pada orang lain, biasanya melibatkan peta yang digambar buruk, topi fedora, dan kemungkinan tetanus yang tidak dapat diabaikan. Barnaby lebih menyukai ketenangan kantor, aroma samar penghapus pensil, dan kepastian bahwa cangkir tehnya akan berada tepat di tempat ia meninggalkannya, dikelilingi oleh zona demiliterisasi remah biskuit selebar tiga sentimeter.
+
+Namun, takdir, dalam kemurahan hatinya yang seringkali disalahartikan sebagai keisengan murni, memutuskan bahwa Barnaby harus bergabung dengan Perhimpunan Rahasia Pemelihara Kerapian Tipografi Global (disingkat, dengan desahan lelah, menjadi PRPKTG). Perhimpunan ini, yang kantor pusatnya tersembunyi di balik pintu tanpa tanda di sebuah lorong yang bahkan perusahaan pemetaan paling teliti pun tandai sebagai "Mungkin Hanya Tembok", memiliki satu tujuan agung: memastikan bahwa setiap dokumen resmi di planet ini menggunakan tanda baca yang benar dan spasi antar kata yang konsisten. Ini adalah pekerjaan yang mulia, melelahkan, dan hampir seluruhnya tidak dihargai.
+
+Inti dari operasi PRPKTG adalah sebuah mesin tik. Bukan sembarang mesin tik, tetapi "Si Tua Setia", sebuah artefak berderit berwarna krem pudar yang konon pernah digunakan oleh nenek moyang pendiri perhimpunan untuk mengetik resep acar bawang pertama yang benar-benar tahan lama. Mesin tik ini dianggap sakral, dirawat dengan ritual yang lebih rumit daripada penobatan raja kecil di negara antah berantah.
+
+## Misteri Bubuk Putih Ajaib
+
+Bagian terpenting dari ritual perawatan Si Tua Setia bukanlah minyak pelumas eksotis atau kain lap sutra yang ditenun oleh biarawati tunanetra (meskipun itu juga ada), melainkan baking soda. Bukan baking soda biasa yang bisa dibeli di supermarket untuk membersihkan noda kopi atau membuat kue bantat. Oh, tidak. Ini adalah *Baking Soda Spesial Tingkat Tertinggi*, sebuah varian natrium bikarbonat yang dipanen dari mata air geyser langka di Islandia oleh para penambang bertopi bulu anjing laut yang bersumpah untuk menjaga kerahasiaannya.
+
+Menurut legenda perhimpunan (yang tercatat dalam jilid setebal batu bata dan sama menariknya), hanya baking soda inilah yang mampu membersihkan residu tinta metafisik yang menumpuk di tuas-tuas huruf Si Tua Setia. Residu ini, jika dibiarkan, konon bisa menyebabkan kesalahan tipografi spontan dalam skala global – koma yang hilang di perjanjian damai, tanda seru berlebih di resep sup tomat, atau, yang paling ditakuti, penggunaan semikolon yang serampangan.
+
+Masalahnya, persediaan Baking Soda Spesial Tingkat Tertinggi mulai menipis. Dan tugas yang menegangkan untuk memesan batch baru jatuh ke tangan Barnaby, sang anggota terbaru yang masih mencoba menghafal sandi rahasia untuk masuk toilet pria (sandi itu melibatkan urutan ketukan yang meniru ritme puisi Vogon tertentu, sebuah detail yang membuat Barnaby curiga bahwa pendiri perhimpunan memiliki selera humor yang sangat, sangat kering).
+
+## Kode, Kepanikan, dan Kesalahan Kalkulasi Karbonat
+
+Proses pemesanan bukanlah sekadar mengisi formulir online. Tentu saja tidak. Itu akan terlalu sederhana, terlalu… *tidak rahasia*. Pemesanan dilakukan menggunakan Si Tua Setia itu sendiri, dengan mengetikkan pesan berkode yang rumitnya minta ampun. Kode tersebut melibatkan substitusi huruf berdasarkan berat atom unsur-unsur yang (secara teoretis) terkandung dalam baking soda, dikalikan dengan jumlah lubang pada kancing rompi Ketua Perhimpunan saat itu, dibagi dengan fase bulan saat ini, dan kemudian disesuaikan dengan indeks pasar saham lokal untuk keamanan tambahan.
+
+Barnaby, dengan tangan berkeringat dan jantung berdebar lebih kencang daripada drum solo di konser rock progresif, duduk di depan Si Tua Setia. Di sebelahnya tergeletak instruksi setebal novel perang-dan-damai versi ringkas. Ia harus memesan satu kantong kecil – cukup untuk kebutuhan enam bulan ke depan.
+
+Ia mulai mengetik. Huruf 'S' diganti dengan 'Pb' (Timbal? Mengapa timbal?), 'O' menjadi 'Kr' (Kripton? Sejak kapan baking soda mengandung gas mulia?), dan seterusnya. Prosesnya lambat dan menyiksa. Di suatu tempat antara menghitung ulang valensi oksigen dan mencoba mengingat apakah Pluto masih dianggap planet (ini entah bagaimana relevan dengan huruf 'P'), Barnaby melakukan kesalahan. Kesalahan kecil. Satu desimal yang salah tempat dalam konversi berat atom natrium. Kesalahan yang tampaknya sepele, seperti lupa mematikan lampu teras.
+
+Dia menyelesaikan pesan itu, menarik napas lega, dan mengirimkannya melalui sistem tabung pneumatik kuno yang mendesis dan bergetar seperti penderita asma yang mencoba meniup terompet. Dia yakin dia telah memesan "SATU KANTONG KECIL".
+
+## Banjir Bikarbonat yang Tak Terduga
+
+Tiga hari kemudian, kekacauan melanda. Bukan kekacauan tipografi global, tetapi jenis kekacauan yang jauh lebih putih, lebih bubuk, dan lebih sulit dibersihkan. Serangkaian truk pengangkut raksasa, jenis yang biasanya digunakan untuk mengangkut gandum atau batu bara, mulai berdatangan di lorong sempit markas PRPKTG. Satu per satu, mereka memuntahkan muatan mereka: baking soda. Bukan Baking Soda Spesial Tingkat Tertinggi dari Islandia, tetapi baking soda industrial kualitas standar, jenis yang digunakan untuk menetralisir tumpahan asam atau membersihkan cerobong asap pabrik.
+
+Dalam beberapa jam, pintu masuk markas PRPKTG terkubur di bawah gunung baking soda setinggi tiga meter. Para anggota terperangkap di dalam, menatap nanar pada longsoran putih yang menghalangi jalan keluar mereka. Kepanikan segera menyusul, tetapi karena ini adalah PRPKTG, kepanikan itu terorganisir dengan baik. Komite Darurat Penanganan Surplus Natrium Bikarbonat segera dibentuk. Sub-komite Investigasi Kesalahan Pemesanan menyusul tak lama kemudian. Memo-memo internal mulai beredar (ditulis tangan, karena Si Tua Setia kini terisolasi di balik barikade baking soda), memperdebatkan prosedur yang benar untuk meminta pengadaan sekop darurat.
+
+Barnaby, tentu saja, menjadi pusat perhatian. Ketua Perhimpunan, seorang pria bernama Eustace Pumble, yang rompinya (dan jumlah kancingnya yang krusial) kini tertutup debu putih halus, menatap Barnaby dengan tatapan yang bisa membekukan lahar panas. "Wipple," katanya dengan suara serak, "perhitungan Anda tampaknya... sedikit meleset dari target." Sedikit meleset adalah ungkapan yang sangat sopan untuk menggambarkan pesanan sepuluh ribu metrik ton baking soda alih-alih satu kantong seberat lima ratus gram.
+
+## Penyelamatan yang Tidak Disengaja
+
+Saat komite-komite berdebat dan jari-jari saling menunjuk (dengan sangat hati-hati agar tidak meninggalkan bekas di debu baking soda), sesuatu yang aneh terjadi. Tanah di bawah markas PRPKTG mulai berdeguk pelan. Ternyata, gedung di sebelahnya adalah pabrik acar mentimun yang sudah lama ditinggalkan, dan selama bertahun-tahun, tong-tong cuka super-konsentrat yang bocor telah merembes ke dalam tanah, menciptakan danau asam bawah tanah yang sangat korosif. Danau asam ini perlahan-lahan menggerogoti fondasi kedua gedung dan hanya tinggal beberapa hari lagi sebelum menyebabkan bencana struktural yang spektakuler.
+
+Namun, sepuluh ribu ton baking soda yang dipesan Barnaby secara tidak sengaja meresap ke dalam tanah melalui celah-celah dan saluran drainase yang terlupakan. Terjadilah reaksi kimia skala besar yang mendesis dan menggelegak di bawah tanah. Baking soda itu menetralisir danau asam tersebut, mengubahnya menjadi genangan air asin yang relatif tidak berbahaya dan sedikit berbau acar. Bencana lingkungan dan struktural berhasil dihindari, murni karena kesalahan perhitungan seorang pegawai baru yang gugup.
+
+Ketika fakta ini terungkap (melalui laporan Sub-komite Investigasi Geologi Tak Terduga), suasana di markas PRPKTG berubah drastis. Barnaby Wipple, dari paria pemesan berlebih, mendadak menjadi pahlawan tanpa disadari. Eustace Pumble menepuk punggung Barnaby (meninggalkan bekas tangan putih di jasnya). "Kerja bagus, Wipple! Inisiatif yang luar biasa! Tentu saja, kami semua tahu Anda merencanakannya sejak awal!"
+
+Barnaby dipromosikan menjadi Kepala Departemen Manajemen Risiko Alkali dan Tindakan Pencegahan Asidosis Struktural, sebuah jabatan yang baru saja diciptakan dan terdengar sangat penting. Si Tua Setia akhirnya dibebaskan dari kepungan baking soda (setelah tiga hari kerja keras menggunakan sendok sup sebagai sekop darurat) dan dibersihkan, kali ini dengan baking soda industrial biasa karena persediaan yang spesial masih tertahan di bea cukai Islandia. Anehnya, tidak ada bencana tipografi global yang terjadi. Mungkin legenda itu sedikit dibesar-besarkan. Atau mungkin, hanya mungkin, alam semesta memiliki cara yang sangat aneh untuk menyeimbangkan kesalahannya sendiri, seringkali dengan bantuan bubuk putih serbaguna.
+
+---
+**Illustration:** "An overhead view of a cramped, old-fashioned office completely buried inside by a massive avalanche of white baking soda powder spilling from numerous giant dump trucks parked haphazardly outside a tiny, unmarked door in a dingy alleyway. Tiny figures of office workers in suits are visible peering out from small gaps in the powder mountain with bewildered expressions, one holding a teacup precariously. The style is whimsical and slightly chaotic."

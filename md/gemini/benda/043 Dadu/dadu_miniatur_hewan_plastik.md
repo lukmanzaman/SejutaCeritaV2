@@ -1,0 +1,74 @@
+# Riwayat Getas Miniatur dan Probabilitas Aneh di Gembrolania
+
+Pak Bejo Untung adalah pria yang hidupnya diatur oleh keteraturan katalog dan presisi pinset. Di apartemennya yang terletak di Distrik Angka Ganjil, Kota Gembrolania—sebuah kota yang terkenal karena standar arsitekturnya yang secara obsesif mengikuti rasio emas dan jadwal busnya ditentukan oleh lemparan koin antar-dimensi—Pak Bejo mengabdikan hidupnya pada koleksi miniatur hewan plastik. Koleksinya bukan sembarang koleksi; setiap item diklasifikasikan berdasarkan taksonomi, warna Pantone™, dan potensi aerodinamis jika tak sengaja terjatuh dari rak paling atas. Ia memiliki segalanya, mulai dari replika anoa albino skala 1:72 hingga miniatur paus biru yang, ironisnya, cukup kecil untuk muat di dalam sendok teh.
+
+Namun, ketenangan terstruktur hidup Pak Bejo mulai retak ketika ia mewarisi satu set dadu antik dari Paman Jauhnya yang eksentrik, seorang pria yang dikabarkan menghabiskan masa tuanya mencoba mengajari burung beo bahasa pemrograman COBOL. Dadu itu bukan dadu biasa. Terdiri dari enam buah kubus gading imitasi yang agak menguning, masing-masing sisi diukir dengan titik-titik yang tampak berdenyut samar di bawah cahaya lampu neon hemat energi Pak Bejo. Ia menamai mereka secara kolektif, dalam hati, "Si Enam Sisi Bersaudara," meskipun ia tidak tahu mengapa ia merasa perlu memberi nama pada benda mati. Bersama dadu itu, ada sebuah benda aneh lain: dadu tunggal berbentuk oktagon (delapan sisi) yang terbuat dari batu giok palsu, dengan satu sisi sedikit terkelupas. Pak Bejo tidak menyukainya; bentuknya mengganggu simetri koleksi dadu enam sisinya. Ia menyimpannya di laci paling bawah, di antara kuitansi lama dan peniti berkarat.
+
+## ## Pertemuan Pertama yang Menggelitik Statis
+
+Suatu Selasa sore yang membosankan, saat Pak Bejo sedang melakukan ritual pembersihan mingguan rak koleksinya (menggunakan kuas bulu unta sintetis dan larutan pembersih berbasis cuka apel organik), salah satu dari Si Enam Sisi Bersaudara terguling dari meja kerjanya. Dadu itu mendarat dengan bunyi 'klik' lembut tepat di depan kandang kaca berisi koleksi Antartikanya. Angka yang muncul adalah tiga.
+
+Tiba-tiba, Kapten Pingu, miniatur pinguin Kaisar plastik kebanggaannya yang biasanya berdiri tegak dengan stoikisme glasial, mulai bergerak. Gerakannya kaku, seperti animasi stop-motion yang dibuat oleh animator yang kurang tidur. Kapten Pingu mencoba mengepakkan sayap plastiknya yang kaku, lalu dengan susah payah melompat-lompat kecil di tempat, seolah sedang mencoba melakukan tarian tap yang sangat buruk. Setelah sekitar lima detik, ia kembali diam membeku dalam pose aslinya, seolah tidak terjadi apa-apa.
+
+Pak Bejo mengerjap. Ia menyalahkan debu atau mungkin efek samping dari larutan cuka apel. Ia mengambil dadu itu dan, tanpa berpikir panjang, menggulirkannya lagi di dekat kandang sabana Afrika. Kali ini angka empat yang muncul. Seketika, miniatur jerapah plastiknya, Gira Raffi, menekuk lehernya yang panjang dengan sudut yang mustahil secara anatomis, mencoba menjilat miniatur badak di sebelahnya. Badak itu, sebut saja Badak Keras Kepala, tidak bereaksi. Gira Raffi terus berusaha selama beberapa detik sebelum kembali kaku, lehernya kembali lurus sempurna.
+
+"Aneh," gumam Pak Bejo. Ia mengambil dadu lain dari set Si Enam Sisi Bersaudara dan menggulirkannya dekat miniatur flamingo merah muda terang bernama Flo Rida (nama yang diberikan oleh Paman Jauhnya, mungkin dalam momen delirium saat mencoba debug kode COBOL). Angka enam muncul. Flo Rida seketika mengangkat satu kakinya, meregangkan lehernya ke langit-langit miniatur, dan mengeluarkan suara 'kriiik' melengking yang aneh dari plastiknya, seolah mencoba menyanyikan aria opera versi bisu. Pak Bejo hampir menjatuhkan kuasnya. Ini bukan debu. Ini bukan cuka apel. Ini... probabilistik?
+
+## ## Eksperimen Terkendali dan Logika Internal yang Absurd
+
+Sebagai pria yang terobsesi dengan keteraturan, Pak Bejo tidak bisa membiarkan fenomena aneh ini tanpa investigasi. Ia mendekati masalah ini dengan metode ilmiah yang ketat, meskipun subjeknya adalah miniatur hewan plastik yang bergerak karena dadu. Ia menyiapkan buku catatan, membuat tabel, dan mulai bereksperimen.
+
+Ia menemukan pola. Angka satu seringkali memicu tindakan yang sia-sia atau mustahil (Kapten Pingu mencoba terbang, miniatur kura-kura mencoba berlari cepat). Angka dua memicu interaksi sosial yang canggung (Gira Raffi menjilat Badak Keras Kepala, miniatur monyet mencoba menggaruk punggung miniatur landak). Angka tiga memicu gerakan ritmis atau tarian aneh (Kapten Pingu menari tap, miniatur ular kobra bergoyang seperti sedang mendengarkan musik dangdut tak terdengar). Angka empat memicu tindakan yang berkaitan dengan makanan atau kebersihan (Gira Raffi menjilat, miniatur babi hutan mencoba menggali lantai kaca). Angka lima memicu ekspresi emosi yang dilebih-lebihkan (miniatur singa mengaum tanpa suara dengan dramatis, miniatur kelinci tampak gemetar ketakutan tanpa alasan). Angka enam memicu pertunjukan bakat yang absurd (Flo Rida bernyanyi opera bisu, miniatur beruang mencoba juggling buah beri imajiner).
+
+Durasi animasi selalu singkat, sekitar lima hingga sepuluh detik. Hanya miniatur yang berada dalam radius sekitar tiga puluh sentimeter dari dadu yang bergulir yang terpengaruh. Dan yang paling aneh, Si Enam Sisi Bersaudara tampak memiliki... preferensi. Terkadang, dadu yang sama dengan angka yang sama menghasilkan variasi kecil pada tindakan. Pak Bejo bersumpah ia merasakan getaran samar dari dadu-dadu itu ketika ia mencoba membuat miniatur sloth kesayangannya, Tiga Jari Lamban, melakukan sesuatu yang energik dengan angka enam. Hasilnya? Tiga Jari Lamban hanya mengedipkan satu matanya dengan sangat, sangat lambat, seolah-olah itu adalah upaya maksimal yang bisa ia kerahkan untuk sebuah 'pertunjukan bakat'. Dadu itu seolah bergumam, "Baiklah, ini yang terbaik yang bisa kita dapatkan darinya."
+
+Pak Bejo mulai mencatat 'mood' dadu berdasarkan bagaimana mereka bergulir atau getaran halus yang kadang ia rasakan. "Dadu #1 tampaknya lebih menyukai drama (angka 5)," tulisnya di buku catatannya. "Dadu #4 cenderung praktis (angka 4). Dadu #6 jelas seorang penghibur (angka 6)." Ia merasa sedikit gila menulis ini, tetapi data tidak berbohong. Atau setidaknya, data menyajikan narasi yang sangat aneh.
+
+Salah satu entri jurnalnya berbunyi: *Selasa, 14:32. Menggulirkan Dadu #3 (angka 3) dekat Kapten Pingu. Hasil: Tarian tap standar. Menggulirkan Dadu #3 (angka 3) lagi setelah memujinya karena ukirannya yang rapi. Hasil: Tarian tap dengan putaran ekstra dan sedikit anggukan kepala imajiner. Kesimpulan: Pujian meningkatkan performa tarian pinguin plastik via mediasi dadu probabilistik? Perlu penelitian lebih lanjut.*
+
+## ## Kecurigaan Ibu Gosip dan Teori Pipa Bocor
+
+Kehidupan terstruktur Pak Bejo mungkin telah terusik oleh miniatur yang menari dan dadu yang moody, tetapi setidaknya itu terjadi dalam privasi apartemennya. Namun, Gembrolania tidak akan menjadi Gembrolania tanpa adanya pengawasan ketat dari para tetangga. Ibu Gosip Tetangga, yang tinggal di unit sebelah dan memiliki pendengaran supersonik yang dikalibrasi khusus untuk mendeteksi skandal sekecil apa pun, mulai curiga.
+
+Ia mendengar suara 'klik' aneh pada jam-jam ganjil, diikuti oleh suara gesekan plastik samar dan kadang-kadang, jika angin bertiup ke arah yang benar, ia bersumpah mendengar sesuatu yang terdengar seperti opera bisu versi flamingo. Ia melaporkan kepada suaminya, Bapak Diam Seribu Bahasa, bahwa Pak Bejo pasti sedang menjalankan bisnis ilegal reparasi mainan rusak atau, lebih buruk lagi, melatih pasukan hewan peliharaan mini untuk tujuan yang tidak diketahui.
+
+"Semalam aku dengar suara ketukan ritmis, seperti pinguin sedang latihan baris-berbaris!" bisiknya pada suaminya saat sarapan roti gambang dan teh tubruk. Bapak Diam hanya mengangkat alis sambil terus membaca koran Gembrolania Hari Ini (yang kolom beritanya ditentukan oleh algoritma prediksi cuaca).
+
+Ibu Gosip memutuskan untuk mengumpulkan bukti. Ia mulai mengintip melalui lubang kunci (yang ironisnya berbentuk seperti angka delapan), mencatat waktu suara-suara aneh itu muncul. Ia bahkan mencoba menempelkan gelas ke dinding untuk mendengar lebih jelas, sebuah teknik yang ia pelajari dari menonton serial detektif populer "Inspektur Kumat dan Misteri Sambal Basi." Tentu saja, yang ia dengar hanyalah dengungan samar kulkas Pak Bejo dan kadang-kadang gumaman Pak Bejo sendiri yang berkata, "Menarik... jadi angka dua pada Dadu #5 memicu interaksi antarspesies yang cenderung canggung jika fasenya bulan purnama..."
+
+Ibu Gosip menyimpulkan teorinya sendiri: pipa air di apartemen Pak Bejo pasti bocor parah, menyebabkan suara-suara aneh dan mungkin halusinasi pendengaran akibat jamur dinding yang tumbuh subur. Ia merasa kasihan sekaligus sedikit puas dengan penjelasannya yang rasional.
+
+## ## Insiden Oktagon dan Kekacauan Plastik Skala Mikro
+
+Pak Bejo, tidak menyadari sedang diawasi atau bahwa pipa airnya telah menjadi tersangka utama dalam drama domestik tetangganya, terus melanjutkan eksperimennya. Ia menjadi semakin terobsesi untuk memahami batasan sistem aneh ini. Bagaimana jika ia menggulirkan semua enam dadu sekaligus? Bagaimana jika ia menggulirkannya di dekat koleksi reptil prasejarahnya?
+
+Suatu Kamis malam, didorong oleh rasa ingin tahu ilmiah (dan mungkin sedikit kebosanan), ia memutuskan untuk mencoba sesuatu yang lebih radikal. Ia mengeluarkan dadu oktagon giok palsu yang terkelupas dari laci bawah. Si Enam Sisi Bersaudara, yang tergeletak di atas meja, tampak bergetar sedikit lebih keras dari biasanya. Pak Bejo mengabaikannya sebagai getaran sisa dari truk pengangkut tahu bulat yang baru saja lewat di jalan.
+
+Dengan tangan yang sedikit gemetar, ia mengumpulkan Si Enam Sisi Bersaudara dan dadu oktagon itu di telapak tangannya. Ia menarik napas dalam-dalam, seperti seorang fisikawan partikel yang akan menekan tombol akselerator, dan melemparkan ketujuh dadu itu ke lantai di tengah ruang tamunya, tempat sebagian besar koleksinya dipajang di rak-rak terbuka.
+
+Dadu-dadu itu berguling dan berhenti. Enam dadu kubus menunjukkan kombinasi angka acak: 1, 3, 3, 4, 5, 6. Dadu oktagon menunjukkan angka 7.
+
+Keheningan sesaat.
+
+Lalu... kekacauan.
+
+Bukan kekacauan apokaliptik, melainkan kekacauan skala mikro yang sangat, sangat Gembrolanian. Seluruh koleksi miniatur hewan plastik Pak Bejo menjadi hidup serentak. Kapten Pingu tidak hanya mencoba terbang, ia benar-benar meluncur beberapa sentimeter di udara sebelum jatuh dengan bunyi 'pluk' yang menyedihkan. Flo Rida tidak hanya bernyanyi opera bisu, ia melakukannya sambil melakukan gerakan balet yang rumit di atas satu kaki. Tiga Jari Lamban tiba-tiba bergerak dengan kecepatan kilat (relatif, untuk seekor sloth), berlari mengelilingi miniatur pohon baobab plastiknya tiga kali sebelum kembali melambat drastis. Miniatur Tyrannosaurus Rex mencoba melakukan push-up. Miniatur lumba-lumba mencoba berenang di udara.
+
+Tapi tidak berhenti di situ. Efeknya tampaknya menyebar keluar dari apartemen Pak Bejo, tetapi hanya mempengaruhi *objek plastik kecil lainnya*. Di jalan di bawah, tutup botol plastik mulai berguling-guling sendiri membentuk pola spiral. Sedotan plastik di kafe seberang jalan tiba-tiba berdiri tegak di gelasnya masing-masing. Di apartemen Ibu Gosip, koleksi tutup toples plastiknya mulai bergetar dan berdenting di dalam laci. Ia langsung menyalahkan pipa air lagi, kali ini yakin bahwa tekanannya sudah mencapai tingkat kritis. Garpu plastik yang dibuang di tempat sampah di ujung gang mulai berbaris rapi seolah menunggu instruksi. Beberapa mainan bebek karet di kamar mandi anak-anak di seluruh Distrik Angka Ganjil dilaporkan mulai berenang dengan semangat di bak mandi kosong.
+
+Seluruh fenomena berlangsung selama tepat tujuh detik, sesuai dengan angka pada dadu oktagon. Kemudian, sama tiba-tibanya saat dimulai, semuanya berhenti. Miniatur hewan Pak Bejo kembali menjadi plastik yang kaku dan diam. Tutup botol berhenti berguling. Sedotan terkulai. Garpu plastik kembali menjadi sampah.
+
+Pak Bejo berdiri terpaku di tengah ruang tamunya, dikelilingi oleh koleksinya yang kini sedikit berantakan. Si Enam Sisi Bersaudara tergeletak diam, tampak... lelah? Dadu oktagon, bagaimanapun, memancarkan cahaya hijau samar selama sepersekian detik sebelum kembali normal.
+
+## ## Kembali ke Keteraturan yang Sedikit Retak
+
+Dengan hati-hati, Pak Bejo mengumpulkan dadu-dadu itu. Ia mengambil dadu oktagon dan, tanpa ragu-ragu, membungkusnya dengan beberapa lapis kain flanel, memasukkannya ke dalam kotak timah kecil, dan menguburnya di bagian paling belakang lemari pakaiannya, di bawah tumpukan sweter wol yang tidak pernah ia pakai.
+
+Ia menghabiskan sisa malam itu untuk menata ulang koleksinya dengan presisi yang nyaris panik. Ia membersihkan Kapten Pingu yang sedikit lecet akibat upaya terbangnya. Ia meluruskan kembali leher Gira Raffi. Ia menempatkan Tiga Jari Lamban kembali ke posisi meditatifnya yang biasa.
+
+Kehidupan di Gembrolania kembali normal, atau setidaknya senormal mungkin di kota di mana probabilitas adalah kekuatan alam yang nyata dan sedikit usil. Ibu Gosip Tetangga berhasil meyakinkan petugas gedung untuk memeriksa pipa air Pak Bejo (mereka tidak menemukan apa pun, tentu saja). Bapak Diam Seribu Bahasa terus membaca korannya.
+
+Pak Bejo tidak pernah lagi menggulirkan Si Enam Sisi Bersaudara di dekat koleksinya. Dadu-dadu itu kini disimpan di kotak beludru terpisah di laci meja kerjanya. Terkadang, ketika ia membuka laci itu, ia merasa dadu-dadu itu bergetar sangat halus, seolah sedang bertukar gosip bisu tentang hari ketika flamingo bernyanyi opera dan pinguin menari tap. Pak Bejo hanya akan menutup laci itu perlahan, lebih memilih keteraturan katalog daripada kekacauan probabilistik, meskipun ia diam-diam merindukan sedikit absurditas yang pernah menghidupkan koleksi plastiknya yang sunyi. Ia bahkan mulai berpikir, mungkin sedikit gerakan acak sesekali tidak terlalu buruk, asalkan tidak melibatkan dadu delapan sisi dan garpu plastik yang berbaris.
+
+---
+**Illustration:** "A meticulously organized room filled with shelves of plastic animal miniatures. In the center, a slightly panicked man in glasses (Pak Bejo) stares wide-eyed as a plastic penguin attempts to awkwardly flap its stiff wings mid-air, a plastic flamingo dramatically raises one leg like an opera singer, and a plastic sloth blurs past in surprising speed around a tiny plastic tree. On the floor nearby, six antique-looking dice show various numbers, while a single, slightly chipped octagonal jade-colored die glows faintly."

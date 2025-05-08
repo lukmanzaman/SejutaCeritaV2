@@ -1,0 +1,40 @@
+# Riwayat Mesin Pengguncang Nasib Bertenaga Batubara
+
+## Perihal Profesor Alistair dan Penemuan yang Agak Terlalu Bersemangat
+
+Profesor Alistair Bumbleworth adalah tipe pria yang akan membangun reaktor fusi mini hanya untuk memanggang roti paginya, bukan karena efisiensi, tetapi karena, yah, kenapa tidak? Laboratoriumnya, yang terletak di ruang bawah tanah sebuah toko buku bekas yang menjual buku-buku tentang penyakit jamur langka pada abad ke-17, lebih mirip tumpukan barang rongsokan yang secara ajaib diberi kesadaran daripada tempat kerja ilmiah. Di tengah kekacauan kabel tembaga, tabung reaksi yang berlumuran zat tak dikenal, dan tumpukan jurnal ilmiah yang digunakan sebagai tatakan gelas teh, berdirilah mahakarya terbarunya: Mesin Penentu Takdir Deterministik Acak Bertenaga Uap Mark IV (atau MP TDRBUS Mark IV, karena Profesor Bumbleworth menyukai akronim yang tidak praktis).
+
+Mesin ini, sebuah monster berbahan kuningan dan besi tuang yang mendesis dan berdeguk seperti seekor naga perunggu yang sedang sakit perut, pada dasarnya adalah pengocok dadu paling rumit di dunia. Bukan sembarang dadu, tentu saja. Profesor Bumbleworth telah merancang serangkaian dadu polihidronik khusus, masing-masing dengan jumlah sisi yang membingungkan dan simbol-simbol yang lebih membingungkan lagi. Ada Dadu Keputusan Sarapan (sisi-sisinya termasuk "Telur Orak-arik", "Sereal Kering Tanpa Susu", "Martabak Semalam", dan "Penyesalan"), Dadu Pilihan Kaus Kaki ("Bergaris Merah", "Polos Hitam Sebelah", "Bolong di Jempol Kiri", "Mungkin Sebaiknya Tidak Usah Pakai"), dan yang paling sering digunakan, Dadu Kemungkinan Umum, sebuah ikosahedron berkilauan dengan pilihan seperti "Ya", "Tidak", "Mungkin, Tapi Jangan Berharap", "Tanyakan Lagi Setelah Minum Teh", dan "Hasil Tidak Relevan Akibat Fluktuasi Kuantum Minor".
+
+Pengoperasian mesin ini membutuhkan ritual tersendiri. Pertama, batubara berkualitas (Profesor bersikeras hanya menggunakan batubara dari lapisan geologi era Karbon tertentu yang ditambang oleh biarawan tunanetra) harus disekop ke dalam tungku yang menderu. Kemudian, serangkaian tuas ditarik, katup diputar, dan pengukur tekanan diperiksa dengan cermat. Akhirnya, dadu yang relevan dimasukkan ke dalam ruang pengocok berlapis beludru, dan dengan desisan uap yang dramatis serta bunyi *gedebuk-klontang-kring* yang memekakkan telinga, mesin akan mengeluarkan hasilnya melalui corong perak kecil. Profesor Bumbleworth menggunakan mesin ini untuk hampir setiap keputusan dalam hidupnya, mulai dari memilih rute jalan kaki sore hingga menentukan apakah sudah waktunya untuk membersihkan tumpukan tabung reaksi yang kini mulai mengembangkan ekosistemnya sendiri.
+
+## Kedatangan Tuan Piffle dan Rencana Besarnya
+
+Masalah dimulai ketika Tuan Reginald Piffle, seorang pejabat menengah dari Departemen Urusan Sepele dan Peraturan Berlebihan Kota Praja, mendengar tentang penemuan Profesor Bumbleworth. Tuan Piffle adalah tipe pria yang percaya bahwa alam semesta akan berjalan jauh lebih lancar jika semuanya diatur oleh formulir rangkap tiga dan rapat komite yang berkepanjangan. Baginya, ketidakpastian adalah musuh, dan mesin Profesor Bumbleworth tampak seperti solusi sempurna untuk memberantas kekacauan acak dari kehidupan kota.
+
+"Profesor Bumbleworth, saya datang dengan proposal yang sangat menarik!" seru Tuan Piffle suatu sore, menerobos masuk ke laboratorium tanpa permisi, nyaris tersandung tumpukan roda gigi cadangan. Ia mengenakan setelan abu-abu yang begitu kaku hingga tampak bisa berdiri sendiri, dan membawa sebuah map tebal bertuliskan "Rencana Induk Efisiensi Takdir Kota Praja".
+
+Profesor, yang sedang berkonsultasi dengan MP TDRBUS Mark IV mengenai apakah sebaiknya ia mengganti bohlam lampu yang berkedip atau membiarkannya sebagai "pencahayaan atmosferik", mendongak dengan heran. "Proposal? Menarik? Tuan Piffle, terakhir kali Anda datang dengan proposal menarik, kita berakhir dengan peraturan wajib mengenakan topi berbentuk teko teh setiap hari Selasa."
+
+"Ah, ya, itu sedikit... prematur," Tuan Piffle mengakui dengan batuk kecil. "Tapi kali ini berbeda! Mesin Anda ini, Profesor! Jenius! Bayangkan kemungkinannya! Kita bisa menggunakannya untuk menentukan segalanya! Jadwal kereta uap! Alokasi anggaran taman kota! Bahkan menu makan siang di kantin balai kota!"
+
+Profesor Bumbleworth mengelus dagunya, tampak ragu. "Mesin ini dirancang untuk keputusan pribadi, Tuan Piffle. Skalanya tidak... sebesar itu. Selain itu, bahan bakarnya agak spesifik."
+
+"Omong kosong!" Tuan Piffle menepis keraguan itu. "Kita akan sediakan batubara terbaik! Kita akan buatkan dadu khusus! Dadu Kebijakan Transportasi! Dadu Alokasi Anggaran! Dadu Menu Kantin!" Matanya berbinar dengan semangat birokratis. "Tidak akan ada lagi perdebatan! Tidak ada lagi ketidakpastian! Semuanya akan ditentukan oleh... oleh..." Ia menunjuk mesin dengan penuh kemenangan, "...benda berisik Anda ini!"
+
+## Kekacauan yang Dapat Diprediksi Secara Acak
+
+Melawan penilaiannya yang lebih baik (dan hasil lemparan Dadu Kemungkinan Umum yang menunjukkan "Bencana Tak Terhindarkan"), Profesor Bumbleworth setuju untuk meminjamkan mesinnya kepada pemerintah kota. Sebuah dadu baru yang sangat besar, Dadu Kebijakan Kota Praja 100-sisi (D KKP-100), dibuat khusus, dengan sisi-sisi yang mencakup opsi seperti "Naikkan Pajak Anjing Peliharaan Sebesar 314%", "Wajibkan Semua Patung Memakai Topi Rajut", "Ganti Air Mancur Kota dengan Air Soda", "Adakan Parade Bebek Setiap Jam", dan tentu saja, "Batalkan Semua Kebijakan Sebelumnya".
+
+Hari pertama implementasi adalah kekacauan total. MP TDRBUS Mark IV, yang kini dipasang di tengah alun-alun kota dan dioperasikan oleh tim berseragam khusus, memutuskan bahwa kereta uap pagi tujuan pinggiran kota seharusnya berangkat pukul 03:17 pagi dan berjalan mundur. Kemudian, diputuskan bahwa semua taman kota harus ditanami lobak secara eksklusif. Puncaknya adalah ketika D KKP-100, setelah berputar-putar dengan bunyi yang sangat mengkhawatirkan, mendarat di sisi bertuliskan "Semua Warga Wajib Berkomunikasi Hanya Menggunakan Bahasa Isyarat Selama 24 Jam Ke Depan".
+
+Kota Praja lumpuh total. Para komuter yang marah mencoba memberi isyarat kemarahan mereka kepada masinis kereta yang sama bingungnya. Petugas taman kota saling memandang dengan putus asa ke arah ribuan bibit lobak. Di balai kota, rapat anggaran berubah menjadi pantomim yang canggung dan tidak produktif.
+
+Profesor Bumbleworth, yang mengamati kekacauan dari jendela laboratoriumnya sambil menyeruput teh (yang jenisnya ditentukan oleh Dadu Pilihan Minuman Pagi), hanya bisa menggelengkan kepala. Sementara itu, Tuan Piffle, berdiri di samping mesin yang terus mendesis dan mengeluarkan kepulan uap, dengan bangga menyatakan kepada pers (yang berkomunikasi melalui coretan-coretan panik di buku catatan), "Lihat? Efisiensi! Tidak ada lagi perdebatan!"
+
+Mesin itu sendiri, tampaknya merasakan ironi situasi, mengeluarkan bunyi *klontang-desis-PUFF* yang keras, dan melontarkan dadu D KKP-100 keluar dari corongnya. Dadu itu mendarat tepat di atas topi berbentuk teko teh milik Tuan Piffle (kebetulan hari itu Selasa), sebelum bergulir dan berhenti di sisi bertuliskan: "Kembalikan Mesin Ini ke Profesor dan Berpura-puralah Semua Ini Tidak Pernah Terjadi".
+
+Untuk sekali ini, seluruh kota setuju dengan kebijakan yang dihasilkan mesin uap tersebut.
+
+---
+**Illustration:** "A ridiculously complex brass and iron steam-powered machine, puffing smoke and covered in gauges and levers, sits in a town square. A small, bespoke polyhedral die with strange symbols has just shot out of a silver funnel and landed perfectly balanced on the overly formal hat of a flustered-looking bureaucrat in a stiff grey suit. Confused townspeople in the background are attempting to communicate using awkward sign language, while a lone professor sips tea contentedly watching from a nearby window overflowing with bizarre contraptions."

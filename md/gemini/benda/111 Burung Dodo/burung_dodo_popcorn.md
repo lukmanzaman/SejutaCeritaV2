@@ -1,0 +1,56 @@
+# Kepunahan Ternyata Cukup Renyah
+
+## Seekor Unggas dan Dilema Aroma Mentega
+
+Barnaby bukan tipe burung yang suka keramaian. Sejujurnya, spesiesnya, *Raphus cucullatus*, lebih dikenal karena ketidaksukaan kolektif mereka pada keramaian, pemangsa, pelaut Belanda, dan konsep evolusi yang agak terburu-buru. Namun, di sinilah Barnaby sekarang, berdiri dengan canggung di tengah lobi multipleks Cineplex Megah Sentosa XII yang hingar bingar, tepat di antara poster film aksi terbaru yang menampilkan aktor dengan otot lebih besar dari anggaran pertahanan negara kecil dan antrean orang-orang yang tampak bertekad menukar uang hasil jerih payah dengan dua jam kegelapan dan kursi lengket.
+
+Apa yang membawa makhluk malang dari halaman buku sejarah ini ke kuil hiburan modern? Bukan pencarian pencerahan sinematik atau keinginan mendadak untuk memahami mengapa manusia menikmati menonton ledakan fiksi. Tidak, motivasi Barnaby jauh lebih mendasar, lebih purba, lebih... bermentega. Itu adalah aroma. Aroma popcorn yang menyengat, campuran surgawi—atau setidaknya, campuran kimiawi yang sangat meyakinkan—dari jagung meletus, garam industri, dan sesuatu yang secara hukum nyaris tidak bisa disebut mentega, tetapi baunya sungguh menggoda.
+
+Dia berdiri di sana, Dodo setinggi lutut orang dewasa, dengan paruh besar berwarna pelangi kusam yang tampak lebih cocok untuk memecahkan kelapa daripada mematuk tiket. Matanya, dua manik hitam bundar, memancarkan kebingungan eksistensial yang biasanya hanya terlihat pada mahasiswa filsafat setelah tiga malam tanpa tidur atau siapa saja yang mencoba merakit perabot IKEA tanpa instruksi. Bulu abu-abunya yang acak-acakan lebih mirip keset selamat datang yang sudah terlalu sering diinjak daripada mahkota kemuliaan unggas ikonik. Anehnya, tidak ada yang terlalu peduli. Seorang wanita melewatinya sambil mengomel ke ponsel tentang harga alpukat, seorang anak kecil menunjuk sebentar sebelum perhatiannya teralih oleh mesin capit boneka yang jelas-jelas curang, dan seorang petugas keamanan hanya mengangguk sopan, seolah Dodo adalah pemandangan sehari-hari di antara para penonton film larut malam. Mungkin memang begitu. Dunia adalah tempat yang aneh.
+
+Narator cerita ini, yang keandalannya bisa diperdebatkan seperti ramalan cuaca atau janji politisi, cenderung berspekulasi bahwa Barnaby mungkin tersandung melalui semacam anomali temporal saat sedang mencari buah beri yang sangat enak di Mauritius abad ke-17. Atau mungkin dia hanya berjalan kaki. Jaraknya memang cukup jauh, tapi Dodo terkenal keras kepala dan mungkin saja tidak ada yang benar-benar memperhatikannya di jalan raya. Orang-orang cenderung tidak memperhatikan hal-hal yang tidak mereka harapkan, seperti Dodo di trotoar atau pajak baru yang diam-diam disahkan.
+
+## Negosiasi Tingkat Paruh
+
+Dipandu oleh hidungnya (atau lebih tepatnya, lubang di paruhnya yang berfungsi sebagai hidung), Barnaby terhuyung-huyung menuju sumber aroma surgawi: konter makanan dan minuman. Di baliknya berdiri seorang pria bernama Gary. Gary memiliki kumis lebat yang tampaknya memiliki kehidupan sendiri dan tatapan mata kosong yang menyiratkan bahwa dia telah menyaksikan kengerian kosmik yang tak terkatakan, atau mungkin hanya shift kerja dua belas jam berturut-turut. Dia menatap Barnaby tanpa ekspresi yang berlebihan. Mungkin Dodo bahkan tidak masuk dalam daftar sepuluh besar hal teraneh yang dia lihat minggu ini.
+
+"Selamat datang di Cineplex Megah Sentosa XII," kata Gary dengan nada monoton yang dipoles oleh ribuan interaksi pelanggan yang identik. "Mau coba paket kombo terbaru kami? Popcorn ukuran Jumbo Jupiter plus minuman soda ukuran Galaksi Andromeda, hanya Rp 99.999,-, belum termasuk pajak tontonan dan iuran kebersihan paruh."
+
+Barnaby, yang konsep mata uangnya terbatas pada kerang berkilau dan buah beri yang sangat menarik, hanya bisa memiringkan kepalanya dan mengeluarkan suara serak rendah, "Kruuk?"
+
+Gary mengangguk seolah mengerti sepenuhnya. "Ah, pilihan klasik. Popcorn saja, ya? Kami punya Caramel Cosmos, ledakan manis antar bintang; Cheesy Cheddar Catastrophe, bencana keju yang memuaskan; atau Salty Singularity, rasa asin orisinal yang tak terbatas." Dia menunjuk papan menu digital dengan gambar-gambar popcorn yang tampak jauh lebih mengembang dan keemasan daripada produk aslinya. Ini adalah hukum universal pemasaran.
+
+Barnaby mematuk-matuk meja kaca konter beberapa kali. Narator kita, dalam kebijaksanaannya yang meragukan, menafsirkan ini bukan sebagai upaya kikuk untuk menunjuk, melainkan sebagai serangkaian pertanyaan filosofis yang mendalam: "Apa hakikat kerenyahan? Apakah jagung memiliki kesadaran sebelum diletuskan? Mengapa mentega palsu ini begitu adiktif?"
+
+Gary mengerutkan kening. "Hmm, pertanyaan bagus. Menurut manual operasional standar pasal 17, sub-pasal 4b, mengenai interaksi dengan fauna non-standar atau kemungkinan entitas temporal..." Dia mulai membolak-balik buku manual tebal yang bisa digunakan untuk menahan pintu atau melumpuhkan kuda nil kecil. Sementara itu, di sudut lain lobi, terjadi sedikit keributan. Seorang pria berdebat sengit dengan petugas keamanan karena mencoba menyelundupkan buah durian ke dalam studio 4. "Ini durian terapi emosional!" teriaknya. Perhatian sejenak teralih, memberi Barnaby jendela kesempatan yang sempit.
+
+## Misi Jagung Meletus
+
+Mengabaikan kompleksitas birokrasi antar-spesies dan aroma durian yang mulai menyaingi popcorn, Barnaby memanfaatkan momen ketika Gary tenggelam dalam diagram alir berjudul "Prosedur Identifikasi Spesies Punah yang Tidak Terduga". Dengan kelincahan yang mengejutkan untuk makhluk yang terkenal kikuk, Barnaby melompat kecil, paruhnya yang besar berhasil menyambar ember popcorn ukuran paling kecil—Salty Singularity. Ukuran yang, secara teori, paling tidak mungkin menyebabkan insiden diplomatik antar-era.
+
+Di sinilah perlu disebutkan sebuah detail kecil, fakta sepele yang biasanya hilang dalam hiruk pikuk kehidupan modern, tetapi mungkin relevan. Popcorn di Cineplex Megah Sentosa XII tidak dibuat dari jagung biasa. Oh, tidak. Mereka menggunakan Jagung Hibrida Eksperimental Z-7, sebuah varietas yang dikembangkan oleh divisi agrikultur sebuah perusahaan teknologi yang juga membuat pemanggang roti pintar dan sistem panduan rudal (diversifikasi adalah kunci). Rumor—yang disebarkan oleh blog konspirasi dan mungkin Gary saat bosan—menyebutkan bahwa Jagung Z-7 memiliki efek samping ringan yang tidak terdokumentasi. Efeknya bervariasi, mulai dari perasaan euforia ringan, persepsi warna yang sedikit berubah, hingga keinginan tiba-tiba dan tak tertahankan untuk melakukan tarian rakyat Bulgaria. Tentu saja, ini hanya rumor. Mungkin.
+
+## Konsekuensi Renyah
+
+Barnaby mundur ke sudut yang relatif tenang di dekat tempat sampah berbentuk roket (desain interior bioskop seringkali merupakan misteri tersendiri) dan mulai melahap harta karunnya. Dia makan dengan antusiasme putus asa seekor makhluk yang secara genetik diprogram untuk tidak terlalu memikirkan konsekuensi jangka panjang. Rasa asin, kerenyahan, kehangatan mentega palsu—itu adalah simfoni sensori bagi unggas yang makanannya biasanya terdiri dari buah jatuh dan serangga malang.
+
+Dan kemudian, sesuatu mulai terjadi. Bukan tarian rakyat Bulgaria (itu akan terlalu mudah ditebak). Mata Barnaby yang biasanya bulat dan agak kosong mulai berputar perlahan, seperti galaksi mini yang malas. Dia mulai mengeluarkan serangkaian suara baru: campuran antara klakson kapal tanker yang jauh, dengkuran lembut mesin pemotong rumput, dan mungkin sedikit suara modem dial-up yang sedang menyambung. Paruhnya membuka dan menutup tanpa tujuan jelas.
+
+Narator kita, tentu saja, punya teori. Mungkin Jagung Z-7 memicu semacam kesadaran leluhur? Mungkin Barnaby tiba-tiba memahami diagram sirkuit mesin penjual otomatis di dekatnya? Atau mungkin dia hanya mengalami gangguan pencernaan unggas purba yang spektakuler? Kebenaran, seperti biasa, mungkin jauh lebih membosankan, tetapi jauh lebih tidak menyenangkan untuk diceritakan.
+
+## Jalan Keluar yang Licin
+
+Kekacauan ringan menarik perhatian Manajer Bioskop, Ibu Irma. Ibu Irma adalah wanita dengan sanggul rambut begitu ketat sehingga tampak menantang hukum gravitasi dan kesabaran. Dia berjalan dengan langkah efisien yang bisa membelah kerumunan atau lautan, tergantung pada tingkat urgensinya. Dia melihat Barnaby, bukan dengan kengerian atau keheranan, tetapi dengan tatapan tajam seorang akuntan yang melihat potensi biaya tak terduga. Fokusnya bukan pada anomali zoologi di hadapannya, tetapi pada kemungkinan remah-remah popcorn mengotori karpet berpola bintang baru yang harganya setara dengan PDB sebuah negara kecil. Prioritas.
+
+"Kode Oranye! Potensi kontaminasi karpet!" serunya ke walkie-talkie, memicu serangkaian tindakan panik dari staf kebersihan berseragam.
+
+Barnaby, yang kini berada dalam kondisi euforia asin dan kebingungan ringan, mulai melakukan manuver aneh. Dia berjalan mundur dalam pola spiral yang semakin ketat, meninggalkan jejak popcorn seperti komet yang kehilangan arah. Beberapa pengunjung, yang selalu siap untuk tren viral berikutnya, mulai meniru gerakannya, mengira itu adalah *flash mob* bertema unggas atau semacam ritual pemujaan popcorn modern.
+
+Di tengah kebingungan ini, takdir—atau lebih tepatnya, genangan soda yang tumpah dari seorang remaja yang terlalu bersemangat—turut campur. Kaki bersisik Barnaby kehilangan cengkeraman pada lantai linoleum yang licin. Dengan serangkaian putaran tak terkendali yang akan membuat penari balet iri (atau ngeri), Barnaby meluncur tak terkendali, menabrak pintu keluar darurat dengan bunyi "gedebuk" yang memuaskan, dan melesat keluar ke malam kota yang basah oleh gerimis.
+
+Dia menghilang ke dalam hutan beton, meninggalkan lobi Cineplex Megah Sentosa XII dalam keadaan sedikit lebih kacau dari biasanya. Ember popcornnya kosong, tertinggal di dekat tempat sampah roket. Gary akhirnya menemukan Formulir Akuisisi Kudapan Antar-Spesies 7B dan menyimpannya dengan hati-hati, kalau-kalau ada Stegosaurus yang ingin mencoba Cheesy Cheddar Catastrophe. Ibu Irma mengawasi pembersihan karpet dengan intensitas seorang jenderal yang merencanakan serangan.
+
+Barnaby sendiri? Mungkin dia menemukan jalan kembali ke Mauritius abad ke-17, atau mungkin dia hanya menemukan taman kota terdekat dan memutuskan untuk menetap, mencoba menjelaskan kepada merpati lokal tentang keajaiban rasa asin buatan. Dia tidak lagi punya popcorn, tapi dia punya cerita. Dan mungkin sedikit sakit kepala akibat Jagung Z-7. Kepunahan, tampaknya, tidak selalu berarti akhir. Kadang-kadang, itu hanyalah awal dari petualangan yang sangat, sangat aneh. Dan sedikit renyah.
+
+---
+**Illustration:** "A bewildered Dodo bird, wearing a tiny discarded cinema ticket stub like a hat, slipping comically on a puddle of soda in a brightly lit, chaotic cinema lobby. Popcorn is scattered everywhere, and in the background, a stern-looking cinema manager with an extremely tight hair bun shouts into a walkie-talkie while oblivious moviegoers attempt to mimic the Dodo's accidental spiral dance moves."

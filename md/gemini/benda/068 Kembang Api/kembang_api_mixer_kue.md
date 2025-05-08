@@ -1,0 +1,44 @@
+# Resep Nenek Moyang Agak Berbahaya
+
+## Tentang Tetangga Sebelah dan Ambisi Kulinernya yang Mencurigakan
+
+Mari kita luruskan satu hal sejak awal: Saya, Susi, bukanlah tipe orang yang suka ikut campur urusan tetangga. Sungguh. Saya hanya... observan. Sangat observan. Terutama ketika tetangga sebelah, Pak Bejo—seorang pria dengan antusiasme yang berbanding terbalik dengan kesadarannya akan lingkungan sekitar—memutuskan bahwa puncak perayaan Hari Kemerdekaan tahun ini adalah dengan menciptakan mahakarya kuliner yang ia sebut "Kue Merdeka". Kedengarannya patriotik, bukan? Sampai Anda menyadari bahan-bahannya melibatkan tujuh belas lapis rasa yang meragukan dan, yang paling mengkhawatirkan, *kembang api*. Miniatur, katanya. Aman dimakan, klaimnya. Tapi sejak kapan kembang api masuk kategori 'makanan'? Itu pertanyaan yang menggelitik saraf keingintahuan saya (dan sedikit saraf ketakutan).
+
+Kegelisahan saya tidak terbantu oleh fakta bahwa satu-satunya alat yang tampaknya dimiliki Pak Bejo untuk mewujudkan ambisi piroteknik-kulinernya adalah sebuah mixer kue peninggalan kakek buyutnya. Bukan mixer biasa, tentu saja. Benda itu tampak seperti hasil kawin silang antara peralatan dapur standar dan sesuatu yang dicuri dari laboratorium ilmuwan gila yang kekurangan dana. Berkarat di beberapa bagian, berkilauan aneh di bagian lain, dan mengeluarkan dengungan rendah bahkan ketika tidak dicolokkan ke listrik. Kata Pak Bejo, kakek buyutnya adalah seorang "inovator". Saya lebih curiga beliau adalah orang yang namanya sering muncul dalam laporan berita lokal dengan judul "Ledakan Misterius Guncang Kampung".
+
+## Aroma Belerang dan Opera Klingon di Siang Bolong
+
+Proses pembuatan Kue Merdeka dimulai dua minggu sebelum tanggal tujuh belas Agustus. Dan sejak saat itu, kehidupan di kompleks perumahan kami yang biasanya tenang berubah menjadi semacam eksperimen sosial yang tidak diinginkan. Setiap kali Pak Bejo menyalakan mixer antik itu—yang suaranya lebih mirip traktor sedang batuk daripada alat pengocok telur—serangkaian peristiwa aneh terjadi.
+
+Pertama, lampu-lampu di rumah saya mulai berkedip-kedip genit, seolah-olah mencoba berkomunikasi dalam kode Morse tentang resep rahasia atau, kemungkinan besar, tentang korsleting listrik yang akan segera terjadi. Kemudian, sinyal televisi di seluruh blok menghilang. Bukan sekadar gangguan semut biasa, oh tidak. Layar kami tiba-tiba menayangkan opera sabun berbahasa Klingon, lengkap dengan subtitle Bahasa Jawa Kuno yang sama sekali tidak membantu. Pak RT, seorang pria yang menganggap masalah terbesar dunia adalah jadwal ronda yang tidak sinkron, sampai membentuk satuan tugas khusus untuk menyelidiki "anomali siaran intergalaksi" ini. Tentu saja, kecurigaan saya langsung tertuju pada dapur berasap Pak Bejo.
+
+Belum lagi soal kucing-kucing. Biasanya makhluk-makhluk penyendiri yang agung, kini mereka berkumpul di depan selokan utama kompleks, melakukan gerakan renang gaya kupu-kupu tersinkronisasi yang anehnya anggun. Itu pemandangan yang meresahkan. Saya mencoba melaporkannya ke Pak RT, tapi beliau terlalu sibuk menyusun proposal untuk membeli antena TV anti-Klingon.
+
+Saya mulai mengumpulkan "bukti". Potongan kecil logam aneh yang terlempar ke halaman saya (mungkin pecahan mixer?), bau belerang samar yang tercium setiap jam 3 sore (jelas bukan dari pabrik tahu sebelah), dan catatan pengiriman paket berisi "Bubuk Glitter Aman Dikonsumsi" dan "Magnesium Kadar Rendah untuk Efek Dramatis". Semuanya mengarah pada satu kesimpulan: Pak Bejo tidak sedang membuat kue. Dia sedang membangun sesuatu yang jauh lebih... eksplosif. Mungkin semacam senjata pemusnah massal berbasis adonan. Saya bahkan sempat berpikir untuk menelepon pihak berwenang, tapi saluran telepon juga terganggu, hanya bisa tersambung ke layanan otomatis yang menawarkan langganan majalah memancing di Antartika.
+
+## Penemuan di Balik Resep Lapis Legit yang Terlalu Rumit
+
+Tepat ketika saya hampir yakin bahwa akhir dunia akan dimulai dari dapur Pak Bejo, sebuah kebetulan (atau mungkin campur tangan kosmik yang bosan) terjadi. Saat sedang menyiram tanaman (dan secara tidak sengaja mengarahkan selang ke jendela dapur Pak Bejo yang terbuka), saya melihat Pak Bejo sedang frustrasi membolak-balik buku resep tua yang sampulnya terbuat dari bahan yang tampak seperti kulit imitasi kadal. Angin (atau mungkin getaran aneh dari mixer yang sedang istirahat) meniup beberapa halaman.
+
+Dari sudut pandang saya yang terbatas (dan sedikit basah), saya melihat diagram-diagram aneh. Bukan diagram bom, tapi... diagram frekuensi suara? Ada catatan-catatan tentang "resonansi gula", "vibrasi vanila", dan "ledakan sonik terkontrol untuk mengaktifkan umami tersembunyi". Di bawah gambar mixer antik itu, tertulis: "Mesin Harmonisasi Kuliner Mk. II - Awas! Jangan digunakan dekat perangkat telekomunikasi atau makhluk berbulu."
+
+Saat itulah potongan puzzle yang salah tempat di kepala saya tiba-tiba bergeser. Kakek buyut Pak Bejo bukanlah piroteknik gagal atau teroris kue. Dia adalah anggota—mungkin satu-satunya anggota—dari perkumpulan rahasia para pencinta makanan penutup ekstrem yang percaya bahwa cara terbaik mengeluarkan rasa adalah dengan mengguncangnya pada frekuensi subsonik yang biasanya hanya bisa didengar oleh lumba-lumba dan teknisi sound system konser rock. Kembang api itu? Bukan untuk ledakan visual, tapi ledakan *rasa*. Mixer itu bukan alat pemusnah, tapi alat... musik kuliner? Konsep ini begitu absurd sehingga entah bagaimana terasa masuk akal di dunia Pak Bejo. Kecurigaan saya tentang bom kue runtuh, digantikan oleh pemahaman baru yang tak kalah anehnya.
+
+## Klimaks Rasa dan Kewajiban Pajak yang Tiba-Tiba
+
+Hari Kemerdekaan tiba. Malam tasyakuran RT diadakan di lapangan voli kompleks. Setelah pidato Pak RT yang terlalu panjang tentang pentingnya kerukunan dan antena anti-Klingon, tibalah momen puncak: pemotongan Kue Merdeka karya Pak Bejo.
+
+Kue itu sendiri tampak... ambisius. Tujuh belas lapis warna-warni menjulang seperti menara miring yang menantang gravitasi. Di puncaknya, bertengger beberapa benda kecil berbentuk kerucut yang berkilauan—kembang api mini yang dijanjikan. Dengan senyum bangga, Pak Bejo menyalakan sumbu miniatur itu menggunakan korek api yang panjangnya tidak wajar.
+
+Tidak ada ledakan dahsyat. Tidak ada hujan api. Yang ada hanyalah bunyi *'pfft'* lembut, diikuti kepulan asap berwarna pelangi yang anehnya berbau seperti perpaduan vanila, bubuk mesiu, dan sedikit aroma penyesalan. Asap itu melayang perlahan di atas kerumunan warga yang menunggu dengan napas tertahan.
+
+Kemudian, kue itu dipotong dan dibagikan. Saya, demi menjaga hubungan baik bertetangga (dan didorong rasa ingin tahu yang tak tertahankan), ikut mencicipi sepotong kecil. Rasanya... aneh. Seperti semua rasa yang pernah ada dan tidak pernah ada, meledak bersamaan di lidah. Tapi bukan itu efek utamanya.
+
+Tiba-tiba, Pak Anton yang terkenal pelit mendadak mengumumkan niatnya untuk menyumbang tiga kali lipat iuran kas RT. Bu Lilik yang selalu lupa membayar tagihan listrik berjanji akan melunasinya besok pagi. Bahkan anak-anak remaja yang biasanya cuek mulai memunguti sampah di sekitar lapangan. Saya sendiri merasakan dorongan kuat yang tak bisa dijelaskan untuk segera pulang dan merapikan laci kaus kaki saya berdasarkan warna. Seolah-olah ledakan asap pelangi itu telah mengaktifkan bagian otak yang bertanggung jawab atas ketertiban sipil dan tanggung jawab fiskal.
+
+Di tengah kebingungan kolektif itu, mixer antik di dapur Pak Bejo—yang rupanya ikut merasakan getaran klimaks—mengeluarkan bunyi *'keronconk'* terakhir, lalu meledak dengan anggun, menyebarkan confetti berbentuk bintang dan bulan sabit ke seluruh dapur. Tugasnya telah selesai.
+
+Pak Bejo tampak puas, meskipun sedikit bingung mengapa semua orang tiba-tiba membicarakan SPT Tahunan. Saya? Saya kembali ke pos pengamatan saya di balik tirai, tidak lagi curiga, tapi tetap sangat, sangat observan. Dunia ini memang tempat yang aneh, terutama jika tetangga Anda mewarisi peralatan dapur dari seorang audiophile kuliner yang eksentrik.
+
+---
+**Illustration:** "A slightly frazzled man in an apron (Pak Bejo) proudly presenting a wobbly, seventeen-layer cake topped with tiny, fizzling sparklers emitting rainbow smoke. Around him, neighbours look bewildered but suddenly very civic-minded, one eagerly calculating taxes on a napkin, another picking up imaginary litter. In the background, through a window, a vintage, steampunk-ish kitchen mixer explodes softly, showering the kitchen in star and crescent confetti. Cats in the distance are inexplicably attempting synchronized swimming in a puddle."

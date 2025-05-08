@@ -1,0 +1,40 @@
+# Riwayat Karat dan Kaporit
+
+## Sebuah Proyek Ambisius (Atau Sekadar Putus Asa)
+
+Kota Pasir Besi, sebuah nama yang lebih terdengar seperti deskripsi kondisi sanitasinya ketimbang destinasi wisata, memiliki dua aset utama: garis pantai yang dipenuhi karat dan sejarah maritim yang sebagian besar terdiri dari kapal-kapal yang memutuskan untuk mengakhiri karirnya di sana. Selama bertahun-tahun, Pemakaman Kapal Pasir Besi lebih banyak menarik perhatian burung camar pencari rongsokan dan remaja lokal yang mencari tempat untuk menguji keberanian (dan kekebalan tetanus mereka) daripada turis berduit.
+
+Namun, harapan muncul dalam bentuk ide cemerlang—atau mungkin hanya sedikit kurang gila dari ide-ide sebelumnya—yang dicetuskan oleh Walikota Bambang "Optimis Sampai Maut" Prakoso. Idenya: mengubah sebagian area pemakaman kapal yang paling fotogenik (baca: paling lapuk tapi belum sepenuhnya ambruk) menjadi kompleks kolam renang bertema unik. Nama proyeknya: "Tirta Karat Bahari" – Kolam Renang Sejarah Maritim Pasir Besi. Publik lebih mengenalnya sebagai "Kolam Kena Tetanus".
+
+Saya, Tjokroaminoto Wibisono, sejarawan lokal paruh waktu dan pengamat skeptis penuh waktu, ditugaskan (lebih tepatnya, dipaksa dengan ancaman pemotongan dana arsip kota) untuk menjadi konsultan sejarah proyek ini. Tugas saya adalah memastikan "keaslian pengalaman maritim" tetap terjaga, sebuah frase yang tampaknya berarti memastikan pengunjung sesekali tergores logam berkarat asli abad ke-19.
+
+## Konstruksi yang Membingungkan Secara Struktural dan Filosofis
+
+Proses pembangunannya adalah sebuah epik tersendiri dalam sejarah ketidakbecusan rekayasa sipil. Bagaimana cara mengintegrasikan standar kebersihan kolam renang modern dengan ekosistem mikroba yang telah berkembang biak di lambung kapal karam selama delapan puluh tahun? Bagaimana memastikan tangga kolam tidak runtuh karena korosi tepat saat seorang turis Jerman berbobot 120 kilogram sedang menggunakannya? Pertanyaan-pertanyaan ini dijawab dengan kombinasi antara mengangkat bahu, penggunaan selotip industri secara berlebihan, dan doa-doa khusyuk dari departemen keselamatan kota.
+
+Kolam utama, yang dijuluki "Laguna Lunas", dibangun di sekitar bangkai kapal kargo Belanda, *De Roestige Haring* (Herring Berkarat). Struktur bajanya yang keropos berfungsi ganda sebagai dinding kolam dan, menurut brosur pariwisata, "elemen dekoratif otentik yang menceritakan kisah perjuangan maritim." Beberapa bagian lambung kapal dibiarkan menjorok ke dalam kolam, menciptakan apa yang disebut arsitek sebagai "interaksi dinamis antara air dan relik sejarah," atau apa yang saya sebut sebagai "bahaya sundulan kepala bagi perenang gaya punggung."
+
+Ada juga "Seluncuran Jangkar", sebuah seluncuran air yang dimulai dari dek sebuah kapal tanker tua dan berakhir—setelah melalui serangkaian tikungan tajam yang tampaknya dirancang oleh seseorang yang membenci tulang ekor manusia—di kolam yang lebih kecil bernama "Kubangan Baling-Baling". Ironisnya, tidak ada baling-baling di kubangan itu; benda tersebut rupanya sudah lama dijual sebagai besi tua oleh nelayan lokal.
+
+Detail sejarah yang saya coba suntikkan sering kali diabaikan demi kepraktisan (atau kemalasan). Misalnya, saya menyarankan plakat informatif tentang *De Roestige Haring*. Yang dipasang malah papan bertuliskan "Awas Licin! Manajemen Tidak Bertanggung Jawab Atas Kehilangan Anggota Tubuh atau Martabat."
+
+## Misteri Cahaya Hijau yang Mencurigakan
+
+Pembukaan Tirta Karat Bahari disambut dengan antusiasme yang campur aduk. Ada turis yang penasaran, ada penduduk lokal yang bertaruh kapan kolam itu akan ditutup karena wabah penyakit misterius, dan ada saya, yang duduk di pojok kafe "Buritan Bar" sambil mencatat potensi pelanggaran keselamatan dalam buku catatan kecil saya.
+
+Masalah pertama muncul di "Kolam Tujuh," sebuah kolam yang dibangun di dekat bangkai kapal paling misterius di pemakaman itu, *Kapal Kargo Keberuntungan*—sebuah kapal yang tenggelam dalam kondisi cuaca sempurna tanpa alasan jelas pada tahun 1952, membawa muatan yang tidak pernah teridentifikasi secara resmi (gosip lokal menyebutkan isinya mulai dari emas batangan hingga pasokan seumur hidup petis udang kualitas ekspor).
+
+Pengunjung mulai melaporkan adanya cahaya kehijauan aneh yang berdenyut lembut di dasar Kolam Tujuh pada malam hari. Awalnya, ini dianggap sebagai bagian dari "efek pencahayaan bawah air yang dramatis," meskipun tidak ada seorang pun di departemen teknis yang ingat pernah memasang lampu di sana. Teori berkembang liar. Ada yang menyalahkan kabel listrik bawah air yang bocor (sebuah kemungkinan yang sangat nyata mengingat standar konstruksi proyek ini), hantu pelaut yang kesepian (favorit penduduk lokal), atau, menurut seorang turis penggemar teori konspirasi, alien bawah air yang tertarik pada konsentrasi ion besi di air kolam.
+
+Walikota Bambang, khawatir publisitas buruk akan menenggelamkan proyek kesayangannya (secara finansial, bukan literal, meskipun kemungkinan kedua juga tidak bisa dikesampingkan), memerintahkan penyelidikan. Departemen teknis mengobrak-abrik sistem kelistrikan tanpa hasil. Tim pemburu hantu lokal melakukan ritual pengusiran yang hanya berhasil mengusir beberapa ekor kepiting dari pipa filter.
+
+Di sinilah peran saya sebagai sejarawan menjadi relevan secara tidak sengaja. Saat meneliti catatan lama tentang *Kapal Kargo Keberuntungan* untuk mencari petunjuk tentang muatannya (saya masih berharap menemukan bukti tentang petis udang legendaris itu), saya menemukan sebuah catatan kaki kecil dalam laporan investigasi awal tahun 1950-an. Laporan itu menyebutkan tentang observasi "lumut bercahaya aneh" yang menempel pada beberapa bagian lambung kapal yang berhasil diangkat sesaat setelah tenggelam. Deskripsinya samar, menyebut fenomena itu sebagai *Noctiluca Ferruginea*, sejenis alga bioluminesen langka yang secara teori hanya bisa bertahan hidup di lingkungan dengan konsentrasi logam tertentu dan kondisi tekanan spesifik—kondisi yang secara kebetulan tercipta kembali ketika Kolam Tujuh dibangun dan diisi air berkaporit di sebelah bangkai kapal itu.
+
+Ternyata, cahaya hijau misterius itu bukanlah hantu, alien, atau korsleting listrik. Itu hanyalah alga. Alga yang sangat pemilih tempat tinggal dan kebetulan menyukai kombinasi unik antara air kolam renang dan karat berusia puluhan tahun.
+
+Saya menyampaikan temuan ini kepada Walikota. Alih-alih lega, wajahnya justru bersinar lebih terang dari alga itu sendiri. "Alga bercahaya? Langka? Ini brilian, Tjokro! Bukan masalah, ini fitur! Kita bisa jual tiket malam khusus 'Berenang Bersama Keajaiban Bioluminesen'! Kita akan ganti nama Kolam Tujuh jadi 'Teluk Cahaya Ajaib'!"
+
+Dan begitulah, misteri cahaya hijau dipecahkan, bukan dengan teknologi canggih atau keberanian paranormal, tetapi dengan catatan kaki dalam laporan investigasi berdebu. Tirta Karat Bahari, alih-alih menjadi bencana kesehatan masyarakat, secara tidak sengaja menjadi rumah bagi fenomena alam langka. Para turis kini berbondong-bondong datang untuk berenang di malam hari, mengagumi cahaya hijau lembut yang berasal dari organisme mikroskopis yang mungkin sedang berpikir keras mengapa lingkungan mereka tiba-tiba berbau kaporit. Saya? Saya kembali ke arsip saya, merasa sedikit puas karena sejarah (dan catatan kaki) sekali lagi terbukti lebih aneh dan lebih berguna daripada yang dibayangkan siapa pun, sambil diam-diam berharap alga itu tidak bermutasi dan mulai menuntut hak sewa.
+
+---
+**Illustration:** "A slightly dilapidated swimming pool complex built amidst the rusting hulls of old ships in a ship graveyard. Lifeguards in full hazmat suits watch over swimmers cautiously navigating around jagged metal protrusions. In one pool, a faint, eerie green glow emanates from the bottom, while nearby, a sign reads 'Magic Glow Bay - Swim with the Wonder Algae! (Management not responsible for unexpected mutations)' in quirky, hand-painted letters. A historian type character nervously takes notes in the background."

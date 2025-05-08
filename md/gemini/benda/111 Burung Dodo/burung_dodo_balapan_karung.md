@@ -1,0 +1,52 @@
+# Perlombaan Paling Ganjil Little Puddleton
+
+## Perihal Karung dan Kedatangan Tak Terduga
+
+Di desa Little Puddleton, yang terkenal bukan karena pemandangannya yang spektakuler atau penduduknya yang waras, melainkan karena obsesinya yang hampir patologis terhadap kompetisi antarwarga yang tidak jelas tujuannya, persiapan sedang mencapai puncaknya. Acara tahunan yang paling dinantikan, Balapan Karung Tradisional Little Puddleton Ke-117 (disponsori secara tidak sengaja oleh Pabrik Biskuit Gosong Nyonya Higgins), akan segera dimulai. Taruhannya tahun ini, seperti biasa, sangat tinggi: sebuah piala perak yang sedikit penyok dan hak untuk menyombongkan diri selama setahun penuh, yang di Little Puddleton dianggap setara dengan gelar kebangsawanan minor.
+
+Bertanggung jawab atas kelancaran acara (sebuah konsep yang sangat relatif di Little Puddleton) adalah Barnaby Witherbottom, sekretaris Komite Perlombaan Desa dan seorang pria yang hidupnya diatur oleh buku peraturan setebal kamus besar yang sebagian besar ia tulis sendiri. Barnaby sedang dalam kondisi cemas tingkat tinggi, bukan karena potensi kecurangan atau cuaca buruk, tetapi karena kiriman karung balap standar kompetisi yang baru belum juga tiba. Karung-karung lama, menurut inspeksi terakhirnya, memiliki "tingkat kelenturan serat rami yang tidak konsisten," sebuah pelanggaran fatal terhadap Regulasi 42, Ayat 7b.
+
+Tepat ketika Barnaby mulai mempertimbangkan untuk mengeluarkan memo darurat tentang penggunaan sarung bantal sebagai alternatif (sebuah tindakan yang akan memerlukan setidaknya tiga rapat komite dan pemungutan suara), sebuah truk pengiriman reyot berderak memasuki alun-alun desa. Pengemudinya, seorang pria dengan ekspresi wajah yang menyiratkan bahwa ia telah melihat terlalu banyak hal aneh dalam hidupnya, menurunkan sebuah peti kayu besar bertuliskan "KEPERLUAN BALAP – PENTING & MENDESAK" di satu sisi, dan "AWAS! ISI MUDAH BINGUNG" di sisi lain.
+
+Dengan penuh semangat, Barnaby membongkar peti itu, mengharapkan tumpukan karung goni baru yang segar. Yang ia temukan, bagaimanapun, bukanlah karung. Itu adalah seekor burung. Burung yang besar, gemuk, berbulu kelabu kecokelatan, dengan paruh besar melengkung dan ekspresi kebingungan permanen yang tampak familier bagi siapa saja yang pernah mencoba memahami jadwal kereta api Inggris. Burung itu menatap Barnaby. Barnaby menatap burung itu. Keheningan yang canggung menyelimuti alun-alun, hanya dipecah oleh suara jam menara yang batuk dan suara burung itu mematuk sepotong kecil kerikil seolah-olah itu adalah camilan gourmet.
+
+"Ini," kata Barnaby pelan pada dirinya sendiri, membolak-balik buku peraturannya dengan panik, "tidak tercakup dalam Ayat 12 tentang 'Fauna Lokal yang Mengganggu'."
+
+## Dilema Administratif dan Seekor Dodo
+
+Burung itu, seperti yang kemudian diidentifikasi dengan enggan oleh Penelope Pringle (petani labu pemenang penghargaan desa dan satu-satunya penduduk dengan langganan majalah ornitologi), adalah seekor Dodo. Spesies yang seharusnya sudah punah selama beberapa abad. Fakta ini tampaknya tidak terlalu mengganggu Barnaby dibandingkan kenyataan bahwa tidak ada formulir pendaftaran yang sesuai untuk peserta non-manusia, apalagi yang secara teknis tidak seharusnya ada.
+
+"Masalahnya," jelas Barnaby kepada Penelope, sambil mengabaikan Dodo yang kini mencoba memakan gesper sepatunya, "adalah preseden. Jika kita mengizinkan seekor Dodo berpartisipasi tanpa dokumentasi yang tepat, apa selanjutnya? Bajing ikut lomba lari tiga kaki? Sekelompok luak menggelar kompetisi tarik tambang mereka sendiri? Ini akan menjadi anarki!"
+
+Penelope, yang lebih peduli pada kondisi labu raksasanya daripada integritas birokrasi desa, hanya mendengus. "Mungkin sebaiknya kau kirim saja dia kembali, Barnaby?"
+
+"Tidak bisa!" seru Barnaby, hampir menjatuhkan buku peraturannya. "Label pengirimannya tidak jelas. Ada noda saus tomat tepat di alamat pengirim. Dan lagi pula, Peraturan 78c dengan jelas menyatakan bahwa 'semua kiriman yang diterima oleh Komite Perlombaan menjadi properti Komite sampai disposisi lebih lanjut ditentukan melalui mosi yang disahkan secara kuorum'. Kita terjebak dengannya."
+
+Dan terjebaklah mereka. Setelah rapat darurat Komite (yang dihadiri oleh Barnaby, dua pensiunan yang tertidur, dan Dodo yang berhasil menyelinap masuk dan memakan notulen rapat sebelumnya), sebuah keputusan diambil. Keputusan itu, seperti kebanyakan keputusan di Little Puddleton, adalah hasil dari kelelahan, kebingungan, dan keinginan kolektif untuk segera pulang minum teh. Dodo itu, yang untuk sementara diberi nama "Dave" karena tidak ada yang punya ide lebih baik, akan diikutsertakan dalam balapan. Barnaby berargumen bahwa ini adalah satu-satunya cara untuk mematuhi Peraturan 78c sambil menunggu klarifikasi lebih lanjut, yang kemungkinan akan tiba sekitar waktu yang sama dengan kedatangan kedua kalinya Komet Halley.
+
+Usaha untuk "melatih" Dave adalah sebuah studi kasus dalam kesia-siaan. Mencoba menjelaskan konsep melompat di dalam karung kepada seekor burung yang strategi evolusionernya adalah berjalan perlahan dan dimakan tampaknya sia-sia. Dave lebih tertarik pada kancing berkilau di rompi Barnaby dan potensi serangga lezat di bawah rumput alun-alun. Satu-satunya kemajuan terjadi ketika Barnaby secara tidak sengaja menjatuhkan sekantong biji bunga matahari ke dalam salah satu karung balap. Dave, dengan antusiasme yang belum pernah terlihat sebelumnya, segera melompat ke dalam karung dan mulai mematuk-matuk dasarnya.
+
+"Eureka!" seru Barnaby. "Motivasi berbasis benih! Ini revolusioner!"
+
+## Hari Perlombaan dan Kekacauan yang Tak Terhindarkan
+
+Hari perlombaan tiba dengan langit kelabu khas Inggris dan tingkat antisipasi yang hampir sama kelabunya. Penduduk desa berkumpul, lebih karena kebiasaan daripada antusiasme murni. Dave si Dodo, dimasukkan ke dalam karung terbesar yang bisa ditemukan (karung kentang tua milik Penelope, yang ia relakan dengan sangat enggan), berdiri di garis start dengan ekspresi kosong yang sama. Di dalam karungnya, tersembunyi sekantong biji bunga matahari sebagai "sistem pemandu internal".
+
+Pistol start, yang sebenarnya adalah Barnaby yang meneriakkan "SIAP... SEDIA... MULAI!" dengan suara melengking, ditembakkan. Para peserta melompat maju dengan berbagai tingkat keanggunan dan koordinasi. Dave, merasakan keberadaan biji-bijian di dasar karungnya, mulai mematuk-matuk dengan gembira, menyebabkan karung itu bergoyang sedikit ke depan. Lalu ke samping. Lalu berputar-putar.
+
+Balapan dengan cepat berubah menjadi kekacauan. Beberapa peserta tersandung tali sepatu mereka sendiri. Yang lain salah mengira garis finish dan berlari ke arah kedai teh. Dave, dalam upayanya mengejar biji terakhir di sudut karungnya, secara tidak sengaja menabrak kaki Tuan Abernathy, pensiunan pustakawan, yang kemudian jatuh menimpa Nyonya Higgins, yang menjatuhkan nampan biskuit gosongnya, menyebabkan reaksi berantai yang berakhir dengan tiga orang terjerat dalam satu karung dan seekor anjing terrier kecil menggonggong penuh kemenangan di atas tumpukan itu.
+
+Di tengah keributan, Dave berhasil melepaskan diri dari karungnya (lebih karena karungnya menyerah daripada usaha sadar dari pihaknya) dan mulai berjalan santai melintasi garis finish, tampaknya untuk menyelidiki bunga aster yang menarik.
+
+Barnaby, yang buku peraturannya terbuka di halaman tentang "Keadaan Tak Terduga Melibatkan Unggas Non-Standar", mengamati pemandangan itu dengan campuran kengerian dan kebingungan birokrasi. Secara teknis, Dave adalah peserta pertama yang melintasi garis finish, meskipun ia tidak lagi berada di dalam karung dan kemungkinan besar tidak menyadari bahwa ia sedang berlomba.
+
+Saat Barnaby hendak mengumumkan hasil yang membingungkan ini, sebuah mobil hitam ramping melaju ke alun-alun. Seorang pria berjas mahal melangkah keluar, diikuti oleh dua orang bertampang sangar. Pria itu berjalan langsung ke arah Dave, mengabaikan kekacauan di sekitarnya.
+
+"Ah, Spesimen 7-B," kata pria itu, mengeluarkan alat pemindai kecil. "Terlambat satu hari dari jadwal, tapi setidaknya kau berhasil menyebabkan gangguan yang diharapkan. Pengiriman ke alamat yang salah berhasil dengan sempurna."
+
+Ternyata, kedatangan Dave bukanlah kecelakaan pengiriman biasa yang melibatkan saus tomat. Itu adalah bagian dari skema rumit yang dirancang oleh Sir Reginald Piffle, tokoh terkemuka dari desa tetangga, Upper Snoddisham. Mengetahui obsesi Barnaby terhadap peraturan, Sir Reginald telah mengatur agar Dodo (hasil kloning dari proyek sampingan rahasianya) dikirim ke Little Puddleton tepat sebelum balapan, bertaruh bahwa Barnaby akan merasa terdorong untuk memasukkan burung itu ke dalam perlombaan, sehingga menjamin kekacauan dan kemenangan mudah bagi Upper Snoddisham dalam kompetisi piala antar-desa yang lebih besar. Pengiriman itu sengaja dibuat ambigu untuk mencegah pelacakan. Biji bunga matahari di dalam karung? Itu ide brilian dari asisten Sir Reginald yang kurang dibayar.
+
+Dave si Dodo, sang senjata biologis birokrasi yang tidak disengaja, hanya berkedip pada pria berjas itu sebelum kembali mematuk bunga aster. Barnaby Witherbottom menutup buku peraturannya dengan bunyi *klik* pelan. Ada perasaan aneh yang merayapinya bahwa mungkin, hanya mungkin, beberapa hal dalam hidup tidak dapat dijelaskan atau diatur oleh peraturan, tidak peduli seberapa tebal buku itu. Perasaan itu berlalu dengan cepat, tentu saja. Ia sudah memikirkan draf untuk peraturan baru: Ayat 118 – Prosedur Penanganan Unggas Punah yang Dikirim Secara Sengaja untuk Tujuan Sabotase Kompetitif.
+
+---
+**Illustration:** "A comical scene of the Little Puddleton sack race finish line: a bewildered-looking Dodo bird has just casually walked across the finish line, having escaped its sack which lies discarded nearby. In the background, several villagers are tangled in their sacks in a heap, one villager is running towards a tea shop instead of the finish line, and a man in a suit (Sir Reginald's henchman) is trying to discreetly scan the Dodo with a peculiar device amidst the chaos. Barnaby Witherbottom stands nearby, looking utterly perplexed while consulting a ridiculously thick rulebook. The overall style should be whimsical, slightly chaotic, and reminiscent of British eccentricity."

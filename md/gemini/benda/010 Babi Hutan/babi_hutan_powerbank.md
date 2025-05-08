@@ -1,0 +1,48 @@
+# Perangkat Pengisi Daya Hutan Belantara
+
+## Mengenai Jamur dan Kegelisahan Elektronik
+
+Barnaby Buttercup bukanlah tipe petualang. Sejujurnya, petualangan terakhirnya adalah mencoba varian baru teh chamomile yang menjanjikan "ketenangan revolusioner," yang berakhir dengan dia terjaga semalaman, gelisah memikirkan apakah revolusi benar-benar bisa dicapai melalui seduhan herbal. Namun, Barnaby memiliki satu gairah yang membara, sebuah obsesi yang membuatnya rela meninggalkan zona nyaman sofa beludrunya: jamur. Bukan jamur kancing biasa yang bisa kau temukan di supermarket terdekat dengan diskon akhir pekan, tetapi jamur-jamur langka, eksotis, dan sering kali berlendir yang tumbuh di kedalaman Hutan Belukar Hitam yang terkenal membingungkan.
+
+Untuk ekspedisi terbarunya mencari *Mycena Interrupta Neonatica* (sejenis jamur yang, menurut buku panduan Barnaby yang meragukan, bersinar biru pucat saat mendengar musik polka), Barnaby mempersenjatai diri. Bukan dengan parang atau kompas kuno, melainkan dengan gawai terbaru dari ZapHappy Inc.: Powerbank 'UltraCharge Gigantum X-9000'. Benda ini bukan sekadar pengisi daya portabel. Menurut brosurnya yang ditulis dengan antusiasme berlebihan dan tanda seru yang mencurigakan, ia juga berfungsi sebagai hotspot Wi-Fi darurat, pemancar sinyal SOS berkekuatan nuklir (hiperbola, semoga), pemanas tangan, dan, dalam keadaan darurat absolut, alat pengusir nyamuk sonik (efektivitas belum teruji pada nyamuk yang tuli nada). Yang terpenting bagi Barnaby, benda itu menyimpan satu-satunya salinan digital dari *Magnum Opus*-nya yang hampir selesai: "Ensiklopedia Komprehensif Fungi Menggelikan di Tiga Kecamatan Terdekat." Kehilangan ini akan lebih buruk daripada kehabisan teh chamomile revolusioner.
+
+Satu fitur kecil, yang terkubur di halaman 47 manual pengguna dalam cetakan mikroskopis di bawah diagram tentang cara mengisi daya jam tangan pintar yang belum ditemukan, menyebutkan bahwa X-9000 memancarkan "sinyal penarik suar frekuensi rendah" yang dirancang untuk memanggil drone pengiriman ZapHappy jika pengguna membutuhkan baterai tambahan di lokasi terpencil. Fitur ini dianggap Barnaby sama relevannya dengan instruksi merakit pesawat ulang-alik menggunakan tusuk gigi.
+
+## Pertemuan yang Kurang Ajar dan Berbulu
+
+Jauh di dalam Hutan Belukar Hitam, di mana sinar matahari menyerah dan memutuskan untuk berlibur di tempat lain, Barnaby sedang berlutut, kaca pembesarnya terfokus pada sesuatu yang tampak seperti gumpalan ingus berwarna ungu di atas tunggul pohon lapuk. "Ah, *Phlegmarius Disgustus*," gumamnya penuh penghargaan. "Teksturnya sungguh... menantang."
+
+Saat itulah dia mendengarnya. Bukan suara musik polka, sayangnya, tetapi suara dengusan keras dan derap kaki yang mantap. Seekor babi hutan seukuran lemari es kecil muncul dari balik semak pakis raksasa. Babi hutan ini, yang kita sebut saja Cuthbert demi narasi yang lebih beradab, tidak terlihat terkesan dengan *Phlegmarius Disgustus*. Matanya yang kecil dan manik-manik tertuju pada sesuatu yang jauh lebih menarik: Powerbank UltraCharge Gigantum X-9000 yang tergeletak di samping ransel Barnaby, bersinar lembut dengan cahaya LED biru yang menenangkan.
+
+Bagi Cuthbert, yang dunianya sebagian besar terdiri dari akar, lumpur, dan sesekali pertengkaran teritorial dengan luwak pemarah, benda bersinar ini adalah anomali yang paling menarik sejak ia menemukan kaleng biskuit kosong tahun lalu. Ia mendekat, hidungnya yang basah berkedut penasaran.
+
+Barnaby, yang membeku karena campuran antara ketakutan dan kekesalan karena momen jamurnya terganggu, hanya bisa menonton dengan ngeri saat Cuthbert menyenggol powerbank itu dengan moncongnya. Mungkin babi itu mengira itu semacam umbi futuristik. Atau mungkin ia hanya tertarik pada benda berkilau, seperti beberapa jenis burung gagak kelas berat. Apapun alasannya, Cuthbert memutuskan bahwa benda ini adalah miliknya. Dengan satu sentakan cepat, ia menggigit tali pengikatnya dan berlari kembali ke dalam hutan, meninggalkan Barnaby dengan mulut ternganga dan hati yang tenggelam lebih cepat dari batu bata di kolam jeli. Ensiklopedianya! Data jamurnya! Kemampuannya untuk memeriksa cuaca setiap lima menit! Semuanya hilang, dibawa lari oleh seekor hewan liar berkaki empat yang mungkin akan mencoba mengisi daya biji ek menggunakan port USB-C.
+
+## Kepanikan, Pengejaran, dan Fauna yang Tak Diundang
+
+"Tidak, tidak, tidak!" seru Barnaby, melompat berdiri dan mengabaikan *Phlegmarius Disgustus* yang sekarang tampak sangat tidak penting. Dia berlari mengejar babi hutan itu, meneriakkan hal-hal seperti, "Kembalikan properti intelektual saya!" dan "Apakah Anda sadar itu memiliki garansi terbatas?!" Hutan Belukar Hitam, yang sudah membingungkan dalam kondisi terbaik, menjadi labirin hijau yang mustahil saat Barnaby tersandung akar, menabrak pohon, dan sesekali berhenti untuk memastikan tidak ada jamur langka yang terinjak dalam kepanikannya.
+
+Sementara itu, Powerbank UltraCharge Gigantum X-9000, yang kini terguncang-guncang di mulut Cuthbert, mulai melakukan tugasnya yang tidak terdokumentasi. Sinyal penarik suar frekuensi rendah mulai berdenyut, tidak memanggil drone ZapHappy (yang jangkauannya jelas tidak mencakup hutan antah berantah ini), tetapi malah menarik perhatian setiap makhluk hidup dalam radius satu kilometer yang memiliki rasa ingin tahu atau sekadar bosan.
+
+Hal-hal aneh mulai terjadi. Sekawanan tupai tiba-tiba berkumpul di sekitar jalur yang dilalui Cuthbert, tampak berdebat sengit dalam bahasa tupai tentang kekuatan sinyal Wi-Fi yang tidak ada. Seekor burung hantu, yang seharusnya tidur di siang bolong, terbang rendah dengan ekspresi bingung, seolah mencoba mengingat apakah ia memesan paket baterai AA secara online. Bahkan koloni semut terdekat tampak berbaris dengan formasi yang anehnya teratur menuju arah umum Cuthbert, mungkin berharap menemukan sumber energi baru untuk proyek sarang ambisius mereka.
+
+Barnaby, yang masih melacak jejak lumpur yang ditinggalkan Cuthbert, mulai memperhatikan keanehan ini. "Sungguh tidak biasa," gumamnya, saat seekor kelinci melompat melewatinya sambil membawa kabel charger ponsel yang entah didapat dari mana. "Mungkin ada festival hewan liar yang tidak kumasukkan dalam agendaku?" Dia sempat mencurigai Dr. Phileas Foggarty, rivalnya dalam dunia perjamuran, mungkin memasang semacam alat pemikat hewan untuk menyabotase ekspedisinya. Itu adalah penjelasan yang jauh lebih masuk akal daripada seekor babi hutan yang secara tidak sengaja mengaktifkan fitur penarik fauna pada sebuah powerbank.
+
+## Negosiasi Antar Spesies dan Akhir yang Hampir Rapi
+
+Akhirnya, setelah pengejaran yang terasa seperti berlangsung selama beberapa dekade evolusi, Barnaby menemukan Cuthbert. Babi hutan itu berdiri di tengah-tengah tanah lapang kecil, tampak sama bingungnya dengan Barnaby oleh kerumunan yang berkumpul di sekelilingnya. Powerbank itu tergeletak di tanah di depannya, masih berkedip biru. Seekor luwak mencoba mencolokkan buah beri ke port USB-nya, sementara beberapa ekor tikus tanah berkerumun di dekatnya, seolah mengharapkan pembaruan perangkat lunak.
+
+Barnaby mendekat perlahan, tangannya terulur. "Baiklah, Tuan Babi," katanya dengan nada yang dia harap menenangkan tapi mungkin terdengar seperti orang yang mencoba bernegosiasi dengan mesin fotokopi yang macet. "Saya mengerti Anda tertarik pada teknologi modern. Tapi benda itu... benda itu adalah hidupku. Yah, sebagian besar hidupku yang berhubungan dengan jamur."
+
+Cuthbert mendengus, yang bisa berarti apa saja dari "Penawaran yang menarik" hingga "Aku ingin lebih banyak akar."
+
+Dalam momen inspirasi (atau keputusasaan), Barnaby merogoh ranselnya dan mengeluarkan satu-satunya hal lain yang mungkin menarik bagi seekor babi: sebungkus biskuit jahe setengah dimakan yang dia simpan untuk keadaan darurat teh chamomile. Dia melemparkannya ke dekat Cuthbert.
+
+Perhatian babi hutan itu langsung teralih. Teknologi memang menarik, tetapi biskuit jahe adalah biskuit jahe. Sementara Cuthbert sibuk mengunyah biskuit dengan suara kertakan yang memuaskan, Barnaby menyambar powerbank-nya. Dia buru-buru menekan tombol off, berharap itu akan mematikan sinyal aneh itu.
+
+Ajaibnya, berhasil. Perlahan, kerumunan hewan itu mulai kehilangan minat. Tupai-tupai kembali ke urusan tupai mereka, burung hantu itu terbang kembali ke tempat bertenggernya dengan tatapan 'sudah kubilang ini ide buruk', dan luwak itu tampak kecewa karena buah berinya tidak terisi daya.
+
+Barnaby memeriksa powerbank-nya. Ensiklopedia jamurnya aman. Dia menghela napas lega. Mungkin ada pelajaran yang bisa dipetik di sini tentang ketergantungan pada teknologi, atau tentang komunikasi antarspesies, atau tentang bahaya fitur tersembunyi pada gawai murah. Tapi kemungkinan besar, Barnaby hanya akan menulis ulasan pedas di situs ZapHappy Inc. tentang fitur penarik hewan yang tidak diinginkan, sebelum kembali merencanakan ekspedisi berikutnya untuk mencari jamur yang bisa bersiul lagu kebangsaan. Hutan Belukar Hitam kembali tenang, atau setidaknya, setenang tempat yang penuh dengan babi hutan pencuri gawai dan fauna yang mudah terdistraksi.
+
+---
+**Illustration:** "A comical scene in a dim forest clearing: a fat wild boar (Cuthbert) happily munching ginger biscuits, oblivious to the chaos around it. A flustered man in hiking gear (Barnaby) snatches back a glowing blue powerbank from the ground. Surrounding them is a bizarre gathering of confused animals: squirrels arguing near the powerbank, an owl looking bewildered mid-air, a badger trying to plug a berry into the device, and organized ants marching towards it, all rendered in a whimsical, slightly absurd cartoon style."

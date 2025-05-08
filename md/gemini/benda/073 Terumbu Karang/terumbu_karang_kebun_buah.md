@@ -1,0 +1,42 @@
+# Agronomi Subaquatik yang Sangat Tidak Direkomendasikan
+
+## Proyek Pensiun yang Agak Basah
+
+Pak Bambang Sutisna selalu membayangkan masa pensiunnya diisi dengan kegiatan damai seperti menyiram koleksi bonsai kesayangannya, membaca koran pagi dengan secangkir teh melati hangat, dan sesekali menggerutu tentang politisi di televisi. Apa yang tidak pernah terlintas dalam benaknya, bahkan dalam mimpi paling aneh yang diinduksi oleh makan malam rendang terlalu larut, adalah menghabiskan sebagian besar waktunya mengenakan pakaian selam yang ketat, berdebat dengan seekor ikan kakatua tentang hak teritorial atas tunas mangga muda, di kedalaman lima belas meter di bawah permukaan Laut Jawa.
+
+Semua ini adalah kesalahan Ibu Ratna Perwitasari. Atau lebih tepatnya, kesalahan warisan tak terduga Ibu Ratna Perwitasari dan interpretasinya yang sangat liberal terhadap konsep "pertanian berkelanjutan". Ibu Ratna, seorang sosialita eksentrik yang berkomunikasi hampir secara eksklusif melalui kartu pos bergambar flamingo yang mengenakan kacamata hitam, telah memutuskan bahwa dunia—atau setidaknya, portofolio investasinya yang unik—membutuhkan sebuah kebun buah tropis yang tumbuh subur di atas terumbu karang hidup. Pak Bambang, yang malang, pernah secara tidak sengaja memuji kebun mawarnya di sebuah pesta amal lima tahun lalu, sebuah tindakan sopan santun yang kini menghantuinya dalam bentuk kontrak konsultasi yang secara hukum sangat mengikat dan secara praktis benar-benar gila.
+
+Kontrak tersebut, yang tampaknya ditulis oleh pengacara yang berspesialisasi dalam hukum kelautan dan fiksi fantasi, menguraikan tugas Pak Bambang: "Mengawasi pendirian dan pemeliharaan kebun buah percontohan, menggabungkan praktik hortikultura terestrial terbaik dengan ekosistem terumbu karang yang semarak, demi masa depan pangan yang... lembab."
+
+## Tantangan Teknis dan Fauna yang Tidak Kooperatif
+
+Hari pertama Pak Bambang di "lokasi proyek"—sepetak terumbu karang yang indah namun sama sekali tidak cocok untuk menanam durian—dimulai dengan kesadaran yang mengerikan. Masalahnya bukan hanya salinitas air laut yang jelas-jelas tidak ramah terhadap akar apel. Atau tekanan air yang membuat bibit pepaya tampak seperti sedotan yang kempes. Atau kurangnya lebah secara signifikan di lingkungan bawah air untuk melakukan penyerbukan. Masalah utamanya, Pak Bambang menyadari saat seekor belut moray mengintip curiga dari balik pot bibit rambutan, adalah bahwa seluruh konsep itu bertentangan dengan setiap hukum fisika, biologi, dan akal sehat yang pernah ia pelajari selama empat puluh tahun karirnya sebagai ahli hortikultura.
+
+Ibu Ratna, tentu saja, punya solusi. Melalui serangkaian kartu pos yang semakin mendesak, ia menyarankan "inovasi". Untuk masalah salinitas, ia mengirimkan berton-ton garam penyeimbang pH yang, menurut catatan pengiriman, lebih cocok untuk kolam renang Olimpiade. Untuk tekanan air, ia menyarankan "rumah kaca bawah air individual" yang terbuat dari akrilik tebal, membuat setiap pohon tampak seperti spesimen langka di museum yang sangat basah.
+
+Masalah penyerbukan adalah yang paling pelik. Ibu Ratna awalnya menyarankan penggunaan drone bawah air kecil yang dimodifikasi untuk membawa serbuk sari. Ini berakhir bencana ketika drone pertama, yang dirancang menyerupai lebah bionik, disalahartikan sebagai camilan lezat oleh sekawanan ikan barakuda. Rencana B melibatkan pelatihan udang. Ya, udang. Tim khusus didatangkan untuk melatih udang sentadu agar membawa kantong serbuk sari mini dari bunga jantan ke bunga betina. Hasilnya dapat diprediksi: udang-udang itu dengan cepat menyadari bahwa serbuk sari tidak bisa dimakan dan kembali ke hobi mereka yang lebih menarik, yaitu meninju kepiting kecil.
+
+Fauna lokal adalah tantangan tersendiri. Ikan kakatua, dengan paruh kuat mereka, mengembangkan selera untuk kulit kayu pohon jeruk. Penyu laut, dalam keanggunan mereka yang lamban, secara teratur menabrak "rumah kaca" akrilik, menyebabkan retakan mikro yang memerlukan perbaikan mahal. Dan kemudian ada gurita. Pak Bambang bersumpah bahwa satu gurita tertentu, yang ia juluki "Si Cerdik", telah belajar cara membuka katup sistem irigasi air tawar eksperimental, tampaknya hanya untuk melihat ekspresi panik di wajah Pak Bambang melalui kaca maskernya.
+
+## Interaksi dengan Spesies Terestrial
+
+Interaksi dengan dunia permukaan tidak kalah anehnya. Ada Dr. Arifin, seorang ahli biologi kelautan yang ditugaskan oleh universitas lokal untuk "mempelajari dampak ekologis proyek inovatif ini" (kode untuk: "mencari tahu seberapa cepat kegilaan ini akan merusak terumbu karang"). Dr. Arifin menghabiskan sebagian besar waktunya menggelengkan kepala perlahan, menggumamkan sesuatu tentang rantai makanan dan fotosintesis, dan sesekali bertanya kepada Pak Bambang apakah ia sudah mempertimbangkan untuk mencari bantuan profesional.
+
+Lalu ada Joko, nelayan lokal yang perahunya disewa untuk mengangkut pasokan dan Pak Bambang ke lokasi. Joko adalah pria yang tidak banyak bicara, tetapi tatapannya ketika melihat peti berisi pupuk kandang sapi diturunkan dengan hati-hati ke laut mengatakan lebih banyak daripada seribu kata. Suatu pagi, Joko menunjukkan kepada Pak Bambang sebuah kepiting yang ia temukan di jalanya. Kepiting itu, entah bagaimana, berhasil mengenakan kelopak bunga mangga yang layu sebagai topi. "Dia pikir dia mau ke pesta," kata Joko datar, sebelum melemparkan kepiting itu kembali ke laut dengan ekspresi lelah.
+
+Birokrasi juga menjadi rintangan yang tak terduga. Mengurus izin untuk "instalasi pertanian bawah air non-konvensional" melibatkan formulir yang tampaknya dirancang untuk membingungkan filsuf eksistensialis. Salah satu pertanyaan di formulir berbunyi: "Apakah tanaman Anda berpotensi mengembangkan kesadaran diri dan membentuk peradaban bawah air yang dapat menyaingi ekonomi lokal? (Lingkari Ya/Tidak/Mungkin Tergantung Mood Tanaman)". Pak Bambang memilih untuk mengosongkannya.
+
+## Titik Balik yang Gurih
+
+Titik terendah—atau mungkin titik tertinggi absurditas—datang ketika Ibu Ratna, dalam kartu pos terbaru yang menampilkan flamingo bermain ski air, mengumumkan "Solusi Hama Terpadu". Seminggu kemudian, sebuah kapal tanker kecil tiba, membawa apa yang diklaim sebagai "ekstrak rumput laut terkonsentrasi yang tidak disukai hama". Cairan itu dipompa ke sistem fertigasi.
+
+Dalam beberapa jam, terumbu karang berubah menjadi hiruk-pikuk. Ternyata, "ekstrak rumput laut" itu adalah bentuk yang sangat poten dari makanan ikan. Ribuan ikan dari segala bentuk dan ukuran mengerumuni kebun buah bawah air itu, bukan untuk memakan hama, tetapi untuk berpesta pora. Pak Bambang dan Dr. Arifin hanya bisa menonton dari perahu Joko saat ikan-ikan itu melahap bukan hanya hama, tapi juga daun, tunas, dan beberapa rumah kaca akrilik yang lebih kecil. Seekor hiu paus bahkan terlihat mencoba mengunyah pohon belimbing wuluh.
+
+Anehnya, inilah yang menyelamatkan Pak Bambang. Kerusakan ekologis (sementara) begitu spektakuler sehingga semua izin ditarik seketika. Proyek itu dinyatakan sebagai "eksperimen berani yang memberikan data berharga tentang apa yang sebaiknya tidak dilakukan".
+
+Ibu Ratna, melalui kartu pos terakhir (kali ini flamingo sedang melakukan bungee jumping), menyatakan proyek itu sebagai "sukses besar dalam mengidentifikasi batasan" dan mengalihkan perhatiannya ke usaha baru: mengembangkan wol tahan air dari bulu berang-berang laut.
+
+Pak Bambang kembali ke masa pensiunnya yang damai, meskipun sekarang ia sedikit tersentak setiap kali melihat akuarium. Terkadang, saat menyiram bonsainya, ia bersumpah bisa merasakan sedikit rasa asin di udara dan mendengar suara samar ikan kakatua yang menggerutu. Kebun buah bawah air itu mungkin gagal, tetapi ia telah meninggalkan bekas yang tak terhapuskan, seperti garam pada luka, di jiwanya yang lelah.
+
+---
+**Illustration:** "A slightly bewildered man in an old-fashioned, ill-fitting scuba suit, floating amidst a coral reef. Around him are small, transparent acrylic domes covering stunted fruit trees (apple, mango). A parrotfish is actively nibbling on a tree trunk inside one dome. A curious moray eel peeks from behind a potted sapling. In the background, a school of frantic fish swarm around a leaking pipe labeled 'Fish Fiesta Fluid', creating chaos. The overall mood is colourful, chaotic, and deeply absurd, rendered in a slightly cartoonish, whimsical style."

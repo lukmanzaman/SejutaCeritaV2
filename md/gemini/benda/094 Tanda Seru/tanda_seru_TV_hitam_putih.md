@@ -1,0 +1,42 @@
+# Pudar Antusiasme Monokrom
+
+## Departemen Kurang Penting yang Terlalu Sibuk
+
+Barnabas Pujo adalah tipe pria yang namanya terdengar seperti seharusnya diukir di plakat kuningan sebuah firma hukum yang sangat membosankan, tetapi kenyataannya, ia bekerja di tempat yang lebih aneh lagi: Sub-Direktorat Pelestarian Konsistensi Tipografi Perkotaan (Subdit PKTP), sebuah cabang birokrasi yang keberadaannya sering dilupakan bahkan oleh mereka yang menggajinya. Tugas utamanya? Memastikan bahwa semua tanda baca di ruang publik—mulai dari koma di plang nama jalan hingga titik di akhir pengumuman pasar swalayan—sesuai dengan standar yang ditetapkan dalam Buku Panduan Setebal Bantal Guling Edisi ke-17.
+
+Hari itu, seperti hari-hari lainnya yang berjalan dalam gradasi abu-abu birokratis, Barnabas sedang meneliti fenomena yang menurutnya sangat mengkhawatirkan: penurunan drastis penggunaan tanda seru (!) pada pamflet-pamflet promosi toko elektronik lokal. "Ini gejala dekadensi antusiasme!" gumamnya pada tumpukan formulir Z-78b (Laporan Ketidaksesuaian Tanda Baca Minor). Rekan kerjanya, perempuan bernama Laksmi yang tugasnya mengukur kerataan sudut tanda tanya (?), hanya mendengus pelan, sebuah suara yang bisa berarti apa saja dari "Saya setuju sepenuhnya" hingga "Tolong berhenti bicara agar saya bisa fokus pada kurva interogatif ini."
+
+Kehidupan Barnabas yang teratur dalam ketidakteraturan tanda baca tiba-tiba terguncang oleh warisan tak terduga dari Paman Gideon, seorang kolektor barang elektronik uzur yang keyakinannya pada teknologi analog hanya bisa disaingi oleh ketidakpercayaannya pada roti tawar kemasan. Warisan itu berupa sebuah televisi hitam putih merek "Radiola Sonora Vizion", sebuah kotak kayu berpernis kusam dengan layar cembung seperti mata ikan paus yang terdampar dan antena mirip tanduk rusa yang kebingungan.
+
+## Siaran dari Masa Lalu yang Merusak Masa Kini
+
+Dengan semangat seorang arkeolog yang menemukan pot tanah liat utuh, Barnabas membawa pulang televisi itu. Setelah perjuangan heroik melawan kabel-kabel yang tampak sengaja dirancang untuk menjerat pergelangan kaki dan tombol-tombol yang menolak ditekan, televisi itu akhirnya menyala. Layarnya berkedip, menampilkan semut berlarian dalam formasi yang membingungkan, disusul oleh gambar hitam putih buram dari sebuah acara—tampaknya—kuis pengetahuan umum tahun 1960-an yang pembawa acaranya memiliki senyum kaku dan rambut klimis yang bisa membelah lautan.
+
+Awalnya semua tampak normal, atau setidaknya, senormal menonton siaran dari zaman dinosaurus televisi. Namun, keanehan mulai terjadi keesokan harinya. Saat Barnabas sedang membaca koran pagi sambil menyeruput kopi pahitnya (dia bersikeras kepahitan kopi harus sesuai standar ISO 9001: Pahit Optimal), dia menyadari sesuatu yang ganjil. Artikel utama tentang skandal korupsi dana pembangunan jembatan, yang seharusnya penuh dengan kutipan pejabat yang berapi-api menyangkal (lengkap dengan tanda seru), kini hanya berisi kalimat-kalimat datar yang diakhiri titik. Atau, lebih buruk lagi, tanda tanya. "Walikota menyatakan dengan tegas bahwa tuduhan itu tidak benar?" baca Barnabas, alisnya berkerut.
+
+Di kantor, kekacauan telah mencapai level yang membuat Laksmi akhirnya mengangkat kepala dari penggaris busurnya. Semua tanda seru di formulir Z-78b milik Barnabas telah lenyap, digantikan oleh tanda tanya yang tampak mengejek. Papan pengumuman "DILARANG MEROKOK!" kini terbaca "DILARANG MEROKOK?". Bahkan poster motivasi murahan di dinding, "SEMANGAT PAGI!", telah berubah menjadi pertanyaan filosofis "SEMANGAT PAGI?".
+
+"Ini bencana tipografis!" seru Barnabas, lupa bahwa seruannya sendiri kini mungkin terdengar seperti pertanyaan di telinga orang lain.
+
+## Investigasi Absurd dan Teori Konspirasi Tipografis
+
+Barnabas, dengan naluri birokratnya yang terlatih untuk mencari kambing hitam dalam tumpukan kertas, segera mencurigai berbagai pihak. Mungkinkah ini ulah kelompok bawah tanah "Aliansi Purist Titik Koma" yang terkenal radikal? Atau sabotase dari Subdit sebelah, Sub-Direktorat Harmonisasi Huruf Kapital Awal Kalimat (Subdit HHKAK), yang selalu iri dengan anggaran riset pensil Subdit PKTP?
+
+Penyelidikan Barnabas membawanya ke lorong-lorong arsip yang berdebu dan percakapan-percakapan aneh. Ia mewawancarai petugas kebersihan gedung, Pak Mamat, yang mengaku melihat "cahaya aneh seperti televisi rusak" dari jendela apartemen Barnabas malam sebelumnya. Pak Mamat, seorang filsuf paruh waktu dan penggemar teori konspirasi, segera menyimpulkan bahwa ini adalah bagian dari rencana pemerintah untuk mengurangi tingkat stres nasional dengan menghilangkan semua bentuk penekanan emosi dalam tulisan. "Mereka mulai dari tanda seru, Barnabas? Besok lusa, mungkin huruf 'E' yang dilarang?" katanya dengan nada penuh rahasia. Ini adalah umpan palsu yang sempurna bagi pikiran Barnabas yang sudah cenderung paranoid.
+
+Sementara itu, efek "pemudaran antusiasme" semakin meluas. Novel-novel roman kehilangan gregetnya ("Aku mencintaimu?"). Iklan obral besar terdengar ragu-ragu ("DISKON HINGGA 90%? BELI SEKARANG?"). Bahkan peringatan di kebun binatang ("AWAS BINATANG BUAS?") kini terdengar seperti ajakan untuk berdiskusi santai dengan seekor harimau. Kota itu perlahan tenggelam dalam lautan keraguan tipografis.
+
+Barnabas mencoba berkonsultasi dengan satu-satunya teknisi reparasi TV tabung yang tersisa di kota, seorang pria tua bernama Pak Sobirin yang berkomunikasi lebih banyak melalui dengusan dan anggukan daripada kata-kata. Setelah memeriksa Radiola Sonora Vizion dengan kaca pembesar dan obeng antik, Pak Sobirin hanya mengangkat bahu. "Tabungnya aneh," gumamnya, lebih mirip diagnosis medis daripada analisis teknis. "Seperti... menyedot semangat." Ini tentu saja tidak membantu sama sekali, tapi menambah lapisan misteri yang disukai Barnabas.
+
+## Penemuan yang Tidak Terlalu Mengejutkan (Sebenarnya)
+
+Putus asa, Barnabas kembali ke apartemennya, menatap televisi hitam putih itu dengan curiga. Ia memperhatikan sesuatu yang sebelumnya terlewatkan: seonggok debu yang aneh di belakang tabung gambar. Bukan debu biasa, melainkan lapisan halus berwarna keperakan yang berpendar samar ketika televisi dinyalakan. Dan ada suara dengung rendah yang konstan, hampir tak terdengar, seperti dengungan seekor lebah filosofis yang sedang merenungkan makna keraguan.
+
+Dengan keberanian yang lahir dari keputusasaan birokratis, Barnabas mengambil kemoceng bulu ayam (sesuai standar kebersihan Subdit PKTP, tentu saja) dan dengan hati-hati membersihkan debu aneh itu. Seketika, dengungan berhenti. Layar televisi berkedip liar, menampilkan serangkaian tanda seru (!) yang berputar-putar seperti konfeti digital, sebelum akhirnya kembali ke siaran kuis jadulnya.
+
+Keesokan paginya, dunia kembali normal. Tanda seru muncul kembali di tempatnya semula! Koran pagi penuh dengan berita heboh! Iklan-iklan kembali berteriak! Bahkan Laksmi terlihat sedikit lebih antusias saat mengukur sudut tanda tanya (meskipun itu mungkin hanya karena kopi paginya lebih kuat dari biasanya). Ternyata, "debu" itu adalah sejenis jamur simbiosis langka yang tumbuh subur di medan elektromagnetik televisi tabung era tertentu dan, karena alasan yang hanya diketahui oleh evolusi jamur yang aneh, memiliki kemampuan menyerap frekuensi energi kuantum yang terkait dengan tanda seru (!). Atau setidaknya, itulah teori yang Barnabas tulis dalam laporan insiden setebal 50 halaman (lengkap dengan lampiran dan diagram alir yang membingungkan) untuk Subdit PKTP. Laporan itu, tentu saja, langsung diarsipkan dan dilupakan.
+
+Barnabas menyimpan Radiola Sonora Vizion itu, tetapi tidak pernah menyalakannya lagi. Kadang-kadang, ketika dunia terasa terlalu riuh dan penuh penekanan, ia menatap layar gelapnya dan bertanya-tanya apakah sedikit keraguan tipografis bukanlah hal yang buruk sama sekali? Mungkin tidak. Titik. Atau mungkin tanda tanya? Ah, sudahlah.
+
+---
+**Illustration:** "A slightly disheveled man in a drab office suit (Barnabas Pujo) peering confusedly at a vintage black-and-white TV set. The TV screen shows a blurry game show host, but strange, faint question marks (?) are floating out of the screen and replacing exclamation points (!) on documents scattered around the desk and on a 'DILARANG MEROKOK!' sign on the wall behind him. The overall mood is absurdly bureaucratic yet subtly chaotic."

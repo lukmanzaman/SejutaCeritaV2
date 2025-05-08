@@ -1,0 +1,44 @@
+# Riwayat Terbang Seekor Unggas Darat
+
+### Tentang Kepunahan yang Sedikit Terlambat
+
+Ada sebuah fakta yang jarang diketahui tentang kepunahan: ia seringkali kurang terorganisir. Spesies tidak mengisi formulir keluar rangkap tiga atau memberikan pemberitahuan dua minggu sebelumnya. Mereka cenderung menghilang begitu saja, seringkali pada saat yang paling tidak nyaman, seperti tepat sebelum waktu minum teh atau ketika seseorang baru saja menemukan resep yang sempurna untuk mereka. Burung Dodo adalah contoh klasik dari kepunahan yang agak tidak sopan ini. Ia menghilang dari Mauritius sebelum sebagian besar dunia bahkan tahu cara mengeja 'Mauritius', meninggalkan hanya beberapa sketsa yang meragukan dan reputasi sebagai unggas yang kepalanya lebih banyak berisi udara daripada otaknya.
+
+Profesor Alistair Finchwick, seorang pria yang mendedikasikan hidupnya untuk mempelajari sesuatu yang jauh lebih anggun dan secara signifikan lebih mampu terbang – yaitu kupu-kupu – tidak pernah menyangka akan berurusan dengan warisan kikuk Dodo. Spesialisasinya adalah *Danaus plexippus*, Kupu-kupu Monarch, makhluk yang migrasinya merupakan salah satu keajaiban alam yang paling puitis dan, menurut perhitungan Alistair, sangat kurang dihargai dibandingkan, katakanlah, migrasi para akuntan ke kedai kopi terdekat setiap pagi. Alistair tinggal di sebuah rumah pinggiran kota yang tenang, di mana satu-satunya drama biasanya berkisar pada tempat sampah mana yang lupa dikeluarkan ke jalan. Sampai suatu Selasa pagi yang cerah.
+
+### Penampakan yang Kurang Ajar
+
+Saat sedang mengagumi formasi presisi sekelompok Monarch yang hinggap di semak buddleja kesayangannya, Alistair melihat sesuatu yang salah. Sangat salah. Di antara kepakan sayap oranye dan hitam yang halus, ada gumpalan abu-abu kecoklatan seukuran kalkun obesitas yang sedang melakukan semacam tarian interpretatif yang menyedihkan. Makhluk itu melompat-lompat dengan kaki pendeknya yang gemuk, mengepakkan sayap kecilnya yang tampak lebih cocok untuk mengipas sup daripada menentang gravitasi. Dan ia sedang *melihat* kupu-kupu itu. Dengan intensitas yang biasanya hanya ditemukan pada kolektor perangko yang melihat Prangko Biru Mauritius Dua Penny.
+
+Itu adalah Dodo. Atau setidaknya, sesuatu yang sangat, sangat mirip Dodo. Seekor Dodo yang tampaknya telah melewatkan memo tentang kepunahan massal dan memutuskan untuk muncul di taman belakang seorang ahli entomologi di Hertfordshire.
+
+Alistair, yang otaknya terlatih untuk mengenali pola sayap yang rumit dari jarak lima puluh meter, butuh beberapa saat untuk memproses anomali berbulu ini. Reaksi pertamanya adalah memeriksa teko tehnya, curiga ada jamur psikedelik yang tumbuh di dalamnya. Reaksi keduanya adalah panik dalam diam, sebuah keterampilan yang ia asah selama bertahun-tahun menghadiri konferensi akademik. Seekor Dodo. Di tamannya. Mencoba meniru tarian kawin Kupu-kupu Monarch. Situasi ini jelas tidak tercakup dalam buku panduan mana pun.
+
+Dodo itu, yang kemudian secara mental dinamai Alistair sebagai 'Reginald' (karena tampak seperti seseorang yang akan dipanggil Reginald), sama sekali tidak peduli pada kebingungan Profesor. Ia terus melompat, mengepak, dan sesekali tersandung kakinya sendiri, matanya terpaku pada kupu-kupu yang beterbangan, seolah-olah mencoba memecahkan kode rahasia penerbangan mereka. Kupu-kupu itu, di sisi lain, tampak sama bingungnya dengan Alistair, terbang dalam pola zig-zag yang tidak menentu seolah-olah berkata, "Apa-apaan makhluk itu?"
+
+### Logistik Menjaga Dodo Rahasia
+
+Menyembunyikan seekor burung seukuran anak kecil yang seharusnya sudah punah selama tiga abad ternyata lebih rumit daripada yang dibayangkan Alistair. Pertama, ada masalah makanan. Apa yang dimakan Dodo? Alistair samar-samar ingat pernah membaca sesuatu tentang buah-buahan dan kacang-kacangan. Dia mencoba menawarkan Reginald semangkuk buah beri impor yang mahal dan kacang kenari organik. Reginald menatapnya dengan tatapan kosong, lalu dengan hati-hati mematuk ulat bulu gemuk dari daun mawar terdekat dan menelannya bulat-bulat. Jelas, selera Reginald lebih proletar.
+
+Masalah kedua adalah Nyonya Periwinkle dari sebelah. Nyonya Periwinkle memiliki mata setajam elang (ironisnya, dia membenci elang karena mereka menakuti burung robin kesayangannya) dan rasa ingin tahu yang bisa menggerakkan gunung – atau setidaknya, mengintip melalui pagar tanaman. Alistair menghabiskan beberapa hari berikutnya mencoba menggiring Reginald ke bagian taman yang kurang terlihat setiap kali dia mendengar suara pintu belakang Nyonya Periwinkle terbuka. Ini melibatkan banyak bisikan mendesak ("Reginald, ke sini! Cepat! Dia membawa teropongnya!") dan sogokan berupa ulat bulu tambahan.
+
+Sementara itu, perilaku Reginald menjadi semakin aneh. Obsesinya pada Kupu-kupu Monarch meningkat. Dia akan duduk berjam-jam, hanya menonton mereka, kepalanya miring, seolah-olah mendengarkan musik yang tidak bisa didengar orang lain. Lompatan menirunya menjadi lebih sering, meskipun tidak lebih anggun. Itu lebih mirip gabungan antara penguin yang mencoba breakdance dan karung kentang yang jatuh dari tangga. Yang lebih aneh lagi, Kupu-kupu Monarch di area itu mulai bertingkah aneh. Pola terbang mereka menjadi tidak teratur. Mereka tampak gelisah, seolah-olah mencoba menghindari sesuatu. Migrasi tahunan mereka, yang biasanya merupakan proses yang tertib, tampak kacau balau.
+
+### Pengungkapan yang Tidak Terlalu Mengejutkan (Jika Anda Memikirkannya)
+
+Jawaban datang bukan dari jurnal ilmiah atau ensiklopedia kuno, tetapi dari sebuah van putih tanpa tanda yang muncul di jalan Alistair pada suatu malam. Dua pria berjas laboratorium yang tampak gugup (lengkap dengan noda yang mencurigakan dan ekspresi 'kami-seharusnya-tidak-berada-di-sini') mendekati rumah Alistair.
+
+Ternyata, Reginald bukanlah Dodo purba yang secara ajaib selamat. Dia adalah 'Aset Rekonstruksi Paleo-Avian Eksperimental #7', atau 'Reggie' bagi tim di BioNostalgia Inc., sebuah startup bioteknologi yang ambisius (dan sangat ilegal) yang mencoba menciptakan kembali hewan peliharaan dari masa lalu. Reggie adalah prototipe Dodo mereka, yang secara tidak sengaja melarikan diri saat truk pengiriman menabrak lubang di jalan.
+
+Dan obsesinya pada kupu-kupu? Itu bukan obsesi. Itu adalah bug. Secara harfiah. Dalam upaya mereka untuk memberi Reggie semacam 'kecerdasan adaptif', para ilmuwan secara tidak sengaja menghubungkan sistem sarafnya untuk merespons frekuensi ultrasonik halus yang dipancarkan oleh kepakan sayap Kupu-kupu Monarch saat mereka berkomunikasi dan bernavigasi. Reggie tidak mencoba menari; otaknya secara paksa membuatnya meniru sinyal yang dia terima, seperti radio yang terjebak di antara stasiun. Lompatannya yang kikuk adalah terjemahan fisik yang kacau dari percakapan sonik kupu-kupu. Kupu-kupu itu tidak takut padanya; mereka terganggu oleh "umpan balik" aneh yang diciptakan oleh tarian neurologis Reggie, yang mengacaukan GPS internal mereka.
+
+Para ilmuwan BioNostalgia datang bukan untuk mengambil Reggie kembali (terlalu banyak dokumen), tetapi untuk "menginstal patch firmware". Solusinya sangat berteknologi tinggi dan sama sekali konyol: sepasang headphone peredam bising mini yang dirancang khusus untuk memblokir frekuensi kupu-kupu.
+
+### Kehidupan Pasca-Kupu-Kupu
+
+Dengan headphone terpasang (yang membuatnya tampak seperti DJ unggas yang sangat serius), Reggie menjadi Dodo yang jauh lebih tenang. Dia berhenti melompat dan mulai berkonsentrasi pada hal-hal yang lebih penting dalam kehidupan Dodo, seperti tidur siang di bawah sinar matahari dan mencoba mencari cara membuka kaleng makanan ulat tanpa ibu jari yang berlawanan. Kupu-kupu Monarch kembali ke keanggunan migrasi mereka yang biasa. Nyonya Periwinkle berhenti mengeluh tentang "guncangan seismik aneh" dari taman sebelah.
+
+Alistair kembali ke pengamatan kupu-kupunya, meskipun sekarang dengan kesadaran baru yang sedikit menyedihkan bahwa keajaiban alam terkadang bisa menjadi bug perangkat lunak biologis. Dia sesekali melihat Reggie, yang berkeliaran di taman dengan headphone-nya, tampak puas dengan dunianya yang sunyi. Mungkin, pikir Alistair, kepunahan bukanlah akhir yang buruk. Setidaknya Anda tidak perlu memakai headphone untuk mengabaikan obrolan tak henti-hentinya dari kupu-kupu.
+
+---
+**Illustration:** "A comical, slightly overweight Dodo bird wearing tiny, brightly colored noise-canceling headphones, looking utterly bored while completely ignoring a swirling cloud of beautiful Monarch butterflies fluttering right next to its head in a suburban garden setting. The Dodo has a vacant expression, maybe holding a half-eaten garden worm."

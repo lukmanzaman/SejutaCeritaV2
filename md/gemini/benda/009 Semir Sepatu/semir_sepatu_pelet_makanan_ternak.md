@@ -1,0 +1,44 @@
+# Sepatu Bersinar Ayam Berpendar
+
+## Sebuah Misteri Lokal yang Kurang Mendesak
+
+Kota kecil Prigelan, sebuah tempat yang lebih dikenal karena kegigihannya menolak keberadaan internet daripada pencapaian warganya, sedang dilanda fenomena yang membuat alis terangkat—setidaknya bagi mereka yang peduli. Ayam-ayam kampung, bebek-bebek yang biasanya cuek, bahkan kambing milik Pak RT yang terkenal pemalas, tiba-tiba memiliki bulu dan rambut yang berkilauan dengan intensitas yang mencurigakan. Bukan kilauan sehat biasa, tapi lebih mirip kilauan mobil baru yang baru keluar dari *showroom*, lengkap dengan efek *bling-bling* saat terkena sinar matahari sore. Dan yang lebih aneh, pada malam hari, mereka memancarkan cahaya redup kehijauan, seperti kunang-kunang kelebihan kafein.
+
+Tentu saja, warga Prigelan, yang naluri pertamanya adalah menghubungkan segala sesuatu dengan pertanda baik atau buruk (tergantung mood hari itu), awalnya menyambut fenomena ini dengan antusiasme hati-hati. "Wah, ayamku jadi *glow in the dark*," seru Bu Parmi di pasar, seolah itu adalah fitur terbaru dari unggas peliharaannya. Namun, kegembiraan itu perlahan memudar ketika ayam-ayam mulai berkokok di jam tiga pagi dengan nada opera, bebek-bebek berenang mundur, dan telur-telur yang dihasilkan memiliki cangkang sekeras batu kali. Ada sesuatu yang tidak beres, sesuatu yang melampaui sekadar "berkah ilahi" atau "mutasi acak yang menguntungkan".
+
+## Sang Detektif Amatir dengan Obsesi Berlebih pada Kilap
+
+Di tengah kebingungan komunal ini, hiduplah Agus Setiawan, satu-satunya penyemir sepatu profesional di Prigelan. Agus bukan sekadar penyemir sepatu; ia menganggap dirinya seniman, filsuf kilap, penjaga terakhir martabat alas kaki. Baginya, sepatu yang kusam adalah cerminan jiwa yang redup. Ia memiliki ramuan semir rahasia bernama "Kilau Abadi"—campuran lilin lebah, minyak kemiri pilihan, dan sesuatu yang ia sebut "ekstrak harapan pagi"—yang konon bisa membuat sepatu kulit paling usang pun tampak seperti baru saja turun dari surga alas kaki.
+
+Namun, belakangan ini, Agus mulai terusik. Kaleng-kaleng "Kilau Abadi" miliknya mulai menghilang secara misterius dari rak di bengkel kecilnya. Bukan satu atau dua, tapi lusinan. Awalnya ia mengira itu ulah tikus (tikus Prigelan memang terkenal punya selera aneh), tapi tikus tidak mungkin membawa pergi kaleng semir tanpa meninggalkan jejak atau catatan terima kasih. Dengan semangat detektif swasta yang terinspirasi dari novel picisan yang ia baca di waktu senggang, Agus memutuskan untuk menyelidiki kasus ini. Tentu saja, metode investigasinya melibatkan banyak pengamatan pada sepatu orang yang lewat dan kesimpulan-kesimpulan prematur yang dibisikkan hanya pada kucing liar yang sering nongkrong di depan bengkelnya. "Lihat, Mpus," katanya pada si kucing suatu sore, "Sol sepatunya agak miring ke kiri. Jelas dia menyembunyikan sesuatu... mungkin kaleng semirku!" Si kucing hanya mengeong bosan.
+
+Penyelidikan Agus (yang lebih mirip acara jalan-jalan sambil menuduh dalam hati) akhirnya membawanya pada satu tersangka utama: Pak Budiman Santoso. Pak Budiman adalah pemilik satu-satunya pabrik pelet makanan ternak di Prigelan, seorang pria tambun berkumis tebal yang sepatunya selalu—dan ini yang mencurigakan—berkilat membutakan. Terlalu berkilat, bahkan untuk standar Agus. "Aha!" pikir Agus, "Dia pasti mencuri 'Kilau Abadi' untuk membuat sepatunya tampak superior! Motif klasik: iri hati pada kilap!" Agus menghabiskan beberapa hari berikutnya menguntit Pak Budiman, mencatat waktu kapan ia keluar rumah, berapa kali ia mengedipkan mata, dan jenis pelet apa yang ia berikan pada burung perkututnya—semua data yang sama sekali tidak relevan, tapi membuatnya merasa seperti detektif sungguhan.
+
+## Kebenaran yang Lebih Aneh dari Ayam Berpendar
+
+Sementara Agus sibuk membangun kasus (yang sebagian besar didasarkan pada asumsi dan kebencian pribadi terhadap kumis Pak Budiman), kebenaran sesungguhnya sedang berfermentasi di tempat lain. Jauh dari sorotan, di sebuah gubuk reyot di belakang kandang kambing yang terlupakan, tinggallah Dr. Irvan Kusuma, seorang ilmuwan gagal yang pernah bercita-cita memenangkan Nobel di bidang "Gastro-luminasi Unggas". Dr. Irvan percaya bahwa masa depan peternakan terletak pada hewan yang bisa berfungsi ganda sebagai sumber protein dan lampu taman.
+
+Selama berbulan-bulan, Dr. Irvan telah bereksperimen dengan berbagai formula pelet, mencoba menciptakan makanan yang akan membuat ayam tidak hanya sehat, tapi juga bersinar. Setelah ratusan kegagalan (termasuk pelet yang membuat ayam transparan sesaat dan pelet lain yang menyebabkan ayam hanya bisa berjalan mundur), ia menemukan bahan kunci yang hilang secara tidak sengaja: semir sepatu "Kilau Abadi" milik Agus. Entah bagaimana, kombinasi unik antara lilin lebah, minyak kemiri, dan "ekstrak harapan pagi" bereaksi sempurna dengan formula peletnya, menghasilkan "Pelet LuminousMax 3000".
+
+Setiap malam, dengan berbekal karung goni dan rasa bersalah yang minimal, Dr. Irvan menyelinap ke bengkel Agus, mengambil beberapa kaleng semir, lalu kembali ke laboratorium daruratnya untuk mencampurkannya ke dalam adonan pelet. Pelet-pelet inilah yang kemudian ia sebarkan secara diam-diam di halaman belakang rumah warga pada malam hari, sebagai bagian dari "uji coba lapangan skala besar" versinya. Ia adalah dalang di balik semua kekacauan berkilauan ini, seorang *puppet master* dengan motif yang absurd: menciptakan ayam disko.
+
+## Penyingkapan yang Kurang Dramatis
+
+Puncak penyelidikan Agus terjadi bukan karena kehebatan deduksinya, melainkan karena kebetulan murni. Saat sedang mengikuti Pak Budiman (yang ternyata hanya pergi membeli lotre), Agus tersesat dan tanpa sengaja berakhir di belakang kandang kambing tempat gubuk Dr. Irvan berada. Terdorong oleh bau aneh—campuran antara kemiri sangrai dan bahan kimia pembersih lantai—Agus mengintip ke dalam.
+
+Pemandangan di dalamnya sungguh... tak terduga. Tumpukan kaleng kosong "Kilau Abadi" menggunung di sudut. Sebuah mesin penggiling tua berputar pelan, mengeluarkan pelet-pelet kecil berwarna kehijauan yang berpendar. Dan di tengah ruangan, dikelilingi oleh grafik-grafik rumit tentang "indeks luminasi unggas", berdirilah Dr. Irvan, sedang memberikan ceramah penuh semangat pada seekor ayam yang tampak sangat bosan namun sangat berkilau.
+
+"Dan lihatlah, subjek tes 7-B!" seru Dr. Irvan, tidak menyadari kehadiran Agus. "Dengan Pelet LuminousMax 3000, kau tidak hanya akan menjadi primadona kandang, tapi juga solusi pencahayaan ramah lingkungan untuk masa depan!"
+
+Agus, yang otaknya berusaha keras memproses informasi ini, hanya bisa bergumam, "Jadi... bukan Pak Budiman?"
+
+Dr. Irvan akhirnya menoleh, terkejut. Setelah beberapa saat canggung, ia mencoba menjelaskan penemuannya pada Agus dengan jargon ilmiah yang campur aduk dan metafora yang tidak nyambung. "Ini revolusi, Pak Agus! Bayangkan dunia di mana kita tidak perlu lagi senter saat mencari telur di malam hari! Ayam kita akan menjadi pemandu jalan!"
+
+## Epilog yang Biasa Saja
+
+Kisah ini tidak berakhir dengan ledakan dramatis atau penangkapan spektakuler. Dr. Irvan, setelah menyadari bahwa efek samping Pelet LuminousMax 3000 termasuk membuat ayam kecanduan musik dangdut koplo, memutuskan untuk menghentikan proyeknya secara sukarela. Ia meminta maaf kepada Agus (dengan memberikan kompensasi berupa seekor ayam berpendar yang kini berfungsi sebagai lampu tidur di bengkel Agus) dan berjanji akan fokus pada penemuan yang lebih aman, seperti roti tawar yang bisa bersulang sendiri.
+
+Warga Prigelan perlahan melupakan fenomena ayam berpendar, menganggapnya sebagai salah satu keanehan lokal yang akan diceritakan turun-temurun. Pak Budiman tetap tidak tahu bahwa ia pernah menjadi tersangka utama dalam kasus pencurian semir sepatu. Dan Agus? Ia kembali ke rutinitasnya menyemir sepatu, kini dengan sedikit rasa bangga yang aneh. Semir sepatunya, "Kilau Abadi", ternyata memiliki potensi tersembunyi yang luar biasa—meskipun ia masih belum yakin apakah membuat ayam berpendar adalah potensi yang ia inginkan. Tapi setidaknya, sepatunya tetap paling berkilau di seluruh Prigelan. Dan bagi Agus, itulah yang terpenting.
+
+---
+**Illustration:** "A dimly lit, cluttered shed where a slightly mad scientist in a stained lab coat enthusiastically presents a glowing green chicken pellet to a brilliantly shining, yet utterly bored-looking chicken. In the background, piles of empty shoe polish tins ('Kilau Abadi' brand) are stacked haphazardly next to a clunky, retro-looking pellet-making machine. Agus the bewildered shoe shiner peeks through a crack in the wooden wall, his face a mixture of confusion and revelation."

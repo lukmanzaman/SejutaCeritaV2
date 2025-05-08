@@ -1,0 +1,48 @@
+# Manik Manik Matematika Melata
+
+## Institusi Pendidikan Paling Tidak Mungkin
+
+Di sebuah sudut kota yang lebih dikenal karena populasi merpati yang kelebihan berat badan daripada terobosan pedagogisnya, berdirilah sebuah bangunan batu bata sederhana yang menampung ambisi yang luar biasa besar dan sama sekali tidak masuk akal: Akademi Fauna Berhitung Cepat (AFBC). Ini bukan sekolah biasa. Di sini, kurikulumnya tidak melibatkan pengejaran bola atau mengunyah tulang (meskipun kegiatan ekstrakurikuler semacam itu kadang-kadang diizinkan, jika tidak terlalu mengganggu pelajaran). Fokus utama AFBC adalah seni kuno berhitung menggunakan sempoa, yang diajarkan kepada klien yang biasanya lebih tertarik pada isi mangkuk makanan mereka daripada properti komutatif penjumlahan. Ya, AFBC adalah sekolah hewan peliharaan yang mengkhususkan diri pada abakus.
+
+Pendirinya, Profesor Quentin Quibble, adalah seorang pria dengan dasi kupu-kupu yang sedikit miring dan keyakinan teguh bahwa jika seekor tupai bisa merencanakan logistik penyimpanan kacang untuk musim dingin, maka seekor anjing Labrador pasti bisa diajari cara menghitung penyusutan aset tidak lancar menggunakan kerangka kayu dengan manik-manik berwarna. Keyakinan ini tidak didukung oleh data empiris apa pun, tetapi Profesor Quibble bukanlah orang yang membiarkan fakta menghalangi teori yang elegan.
+
+## Peserta Didik yang Penuh Semangat (dan Air Liur)
+
+Kelas pagi di AFBC selalu dimulai dengan hiruk-pikuk yang terorganisir. Di barisan depan, duduk Barnaby, seekor Golden Retriever dengan antusiasme yang hanya bisa disaingi oleh ketidakmampuannya yang total untuk memahami konsep "satu ditambah satu". Sempoa di depannya lebih sering berfungsi sebagai tempat meneteskan air liur daripada alat hitung. Barnaby sangat ingin menyenangkan Profesor Quibble dan, yang lebih penting, pemiliknya yang selalu memberinya bisikan motivasi sebelum berangkat, "Tunjukkan pada mereka, Nak! Hitunglah seperti belum pernah menghitung sebelumnya!" Barnaby tidak yakin apa artinya itu, tapi dia mengibas-ngibaskan ekornya dengan penuh semangat.
+
+Di sudut ruangan, meringkuk di atas sempoa mahoni yang tampak terlalu mewah untuk kelas ini, adalah Mittens. Seekor kucing Siam dengan tatapan menghina yang permanen, Mittens memandang seluruh usaha pendidikan ini sebagai pemborosan waktu tidurnya yang berharga. Namun, ada desas-desus—bisikan di antara hamster dan gumaman dari parkit—bahwa Mittens sebenarnya adalah seorang jenius sempoa tersembunyi. Kadang-kadang, ketika Profesor Quibble membalikkan badan untuk menulis rumus yang rumit (dan mungkin salah) di papan tulis, sebuah cakar anggun akan keluar dari bawah bulu Mittens, menggeser manik-manik dengan kecepatan dan presisi yang membingungkan, sebelum kembali ke posisi tidur yang pura-pura tidak tahu apa-apa.
+
+Dan jangan lupakan Gerald. Gerald adalah hamster. Obsesinya pada sempoa bukanlah tentang akurasi, melainkan kecepatan murni. Kakinya yang kecil bergerak begitu cepat di atas manik-manik sehingga sering kali menghasilkan kepulan asap kecil dan bau kayu terbakar samar. Hasil perhitungannya hampir selalu salah—salah dengan angka yang sangat besar—tetapi kecepatannya tidak tertandingi. Profesor Quibble pernah mencoba memasangkannya dengan dinamo kecil, berharap bisa menghasilkan listrik gratis untuk akademi, tetapi proyek itu ditinggalkan setelah Gerald secara tidak sengaja menghitung tagihan listrik bulan depan menjadi tujuh belas triliun rupiah.
+
+## Menuju Puncak Prestasi Hewani
+
+Saat ini, suasana di AFBC lebih tegang dari biasanya. Olimpiade Aritmatika Antar-Spesies Tahunan sudah di depan mata. Ini adalah acara puncak tahun ajaran, momen di mana reputasi AFBC—dan kewarasan Profesor Quibble—dipertaruhkan. Tekanan terasa nyata, terutama pada Barnaby, yang latihannya semakin putus asa. Dia mencoba berbagai teknik: mendorong manik-manik dengan hidungnya (yang mengakibatkan sempoa tertutup lendir), mencoba menggesernya dengan kibasan ekor (yang menjatuhkan tiga sempoa lainnya), dan bahkan mencoba menggonggong pada angka-angka dengan harapan mereka akan bergeser sendiri karena takut. Semuanya gagal total.
+
+Sementara itu, Profesor Quibble mondar-mandir di kantornya, yang dipenuhi dengan diagram alir yang rumit tentang "Psikologi Matematika Anjing" dan tumpukan buku berjudul "Sempoa untuk Unggas: Sebuah Pendekatan Revolusioner". Di mejanya, berkilauan di bawah cahaya lampu neon yang berkedip-kedip, tergeletak Sempoa Emas Archimedes—sebuah artefak legendaris (menurut brosur AFBC) yang dikabarkan dapat memberikan kebijaksanaan numerik instan kepada makhluk apa pun yang menyentuhnya. Quibble sering memandanginya dengan penuh harap, meskipun dia belum pernah benar-benar melihatnya melakukan apa pun selain mengumpulkan debu dengan cara yang sangat mengkilap. Ini adalah umpan palsu termanisnya, setidaknya untuk moralnya sendiri.
+
+Dari sudut pandang pemilik hewan, situasinya membingungkan. Nyonya Higgins, pemilik Barnaby, memperhatikan bahwa anjing kesayangannya pulang setiap hari dengan tatapan kosong yang biasanya hanya muncul setelah mencoba memahami mengapa bola yang dilempar selalu kembali. Tuan Tanaka, pemilik Mittens, menemukan catatan perhitungan depresiasi aset yang sangat akurat terselip di bawah tempat tidur kucingnya, ditulis dengan cakar yang rapi di belakang tanda terima restoran sushi. Dan keluarga Peterson, pemilik Gerald, harus mengganti roda hamster mereka tiga kali minggu ini karena Gerald terus mencoba "mengoptimalkan kecepatan rotasi" menggunakan prinsip-prinsip gesekan manik-manik sempoa.
+
+## Hari Perhitungan Agung
+
+Akhirnya, tibalah hari Olimpiade. Udara dipenuhi antisipasi, bau desinfektan ringan, dan aroma samar makanan anjing rasa salmon. Para kontestan—termasuk seekor kakatua yang bersikeras meneriakkan jawaban yang salah dengan keyakinan penuh, seekor kelinci yang tampak lumpuh karena demam panggung, dan seekor iguana yang sepertinya tidak menyadari bahwa dia sedang berkompetisi—duduk di depan sempoa masing-masing.
+
+Soal pertama diberikan: "Jika seekor anjing mengejar ekornya sendiri dengan kecepatan 3 putaran per detik, dan ekornya memiliki panjang 0,5 meter, berapa jarak total yang ditempuh ujung ekornya dalam 10 detik?"
+
+Barnaby menatap sempoanya dengan panik. Dia mulai mendorong manik-manik secara acak dengan hidungnya. Gerald mulai menggeser manik-maniknya dengan kecepatan kilat, menghasilkan suara mendesing yang mengganggu. Mittens, seperti biasa, tampak tertidur lelap.
+
+Lalu, soal terakhir yang menentukan: "Sebuah toko hewan peliharaan memiliki 15 bola benang. Jika 3 kucing masing-masing mengambil 2 bola, dan seekor hamster secara tidak sengaja menggelindingkan 4 bola ke bawah lubang ventilasi, berapa persen bola benang yang tersisa?"
+
+Keheningan melanda ruangan, hanya dipecah oleh desingan manik-manik Gerald dan dengkuran lembut Mittens. Barnaby, dalam upaya terakhir yang putus asa, mencoba mengguncang sempoanya. Tiba-tiba, dia bersin—bersin dahsyat seekor Golden Retriever yang menahan alergi terhadap kapur tulis sepanjang pagi. Sempoa itu terbang dari meja, berputar di udara dalam gerakan lambat yang dramatis, dan mendarat kembali dengan bunyi gedebuk.
+
+Profesor Quibble mendekat dengan hati-hati. Dia menatap sempoa Barnaby. Manik-maniknya, secara kebetulan yang murni statistik dan sangat tidak mungkin, telah jatuh ke posisi yang menunjukkan jawaban yang benar: 40%.
+
+Sebuah kejutan kolektif menyapu ruangan. Barnaby, bingung tetapi senang melihat Profesor Quibble tersenyum untuk pertama kalinya hari itu, mulai mengibas-ngibaskan ekornya, menjatuhkan piala juara kedua (yang secara default akan diberikan kepada Gerald karena kecepatannya, bukan akurasinya).
+
+Namun, saat Profesor Quibble hendak mengumumkan kemenangan Barnaby yang tidak disengaja, Mittens menguap lebar. Dengan gerakan malas yang nyaris tak terlihat, cakarnya menggeser satu manik-manik di Sempoa Emas Archimedes (yang ternyata hanya hiasan meja berlapis cat emas murahan) di meja juri. Seketika, papan skor digital (yang dipasang Quibble sebagai cadangan, meskipun dia membencinya) berkedip dan menunjukkan bahwa *semua* kontestan, termasuk iguana yang tidak bergerak, telah menjawab *semua* soal dengan benar.
+
+Profesor Quibble menatap papan skor, lalu ke Mittens yang kini menjilati cakarnya dengan acuh tak acuh, lalu ke Sempoa Emas palsu. Sebuah kesadaran baru (dan agak menakutkan) menyingsing padanya. Mungkin bukan sempoa yang penting. Mungkin bukan metodenya. Mungkin seluruh usahanya didasarkan pada premis yang salah. Atau mungkin... mungkin kucing memang diam-diam menjalankan dunia, dimulai dari kompetisi matematika hewan peliharaan tingkat rendah.
+
+Olimpiade berakhir dengan kebingungan massal, piala yang dibagikan kepada semua orang (termasuk petugas kebersihan), dan Profesor Quibble memutuskan bahwa tahun depan, mungkin lebih mudah jika mereka semua mencoba belajar catur. Barnaby mendapatkan camilan ekstra, Gerald akhirnya berhasil membakar sempoanya, dan Mittens kembali tidur, mungkin memimpikan persamaan diferensial atau cara terbaik untuk mencuri tuna dari kaleng. Dunia terus berputar, tidak lebih bijaksana, tetapi jelas sedikit lebih absurd berkat Akademi Fauna Berhitung Cepat.
+
+---
+**Illustration:** "A chaotic classroom scene where a Golden Retriever dog sneezes forcefully onto an abacus, sending beads flying everywhere. In the background, a smug Siamese cat naps atop a cheap golden-painted abacus on a judge's table, while a hamster runs frantically on its own abacus, creating tiny puffs of smoke. The eccentric Professor Quibble looks on with bewildered horror. The style should be whimsical and slightly cartoonish, capturing the absurdity."

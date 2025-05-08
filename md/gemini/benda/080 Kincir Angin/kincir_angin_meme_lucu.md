@@ -1,0 +1,46 @@
+# Opera Angin Puyuh Digital dan Dendam Tetangga
+
+## Babak Satu: Di Mana Sebuah Struktur Raksasa Mengganggu Jam Minum Teh
+
+Di sebuah sudut dunia yang begitu biasa hingga peta pun sering lupa mencantumkannya, tepatnya di Lower Crumpling—sebuah pinggiran kota yang keunggulannya hanya terletak pada kemampuannya untuk tidak menonjol—berdirilah sebuah anomali. Anomali ini bukan berupa lubang hitam mini atau portal ke dimensi tempat kaus kaki hilang berkumpul, melainkan sebuah kincir angin. Bukan kincir angin Belanda yang imut untuk foto turis, tapi sebuah monster logam dan kayu yang sedang dalam proses perakitan di halaman belakang rumah keluarga Puttering.
+
+Barnaby Puttering, sang arsitek sekaligus buruh proyek tunggal, adalah pria paruh baya dengan antusiasme yang berbanding terbalik dengan kepraktisan. Setiap pagi, ia keluar dengan topi keras yang agak miring dan tatapan mata yang menerawang jauh, seolah sedang merenungkan misteri alam semesta, padahal kemungkinan besar ia hanya lupa di mana meletakkan kunci inggris ukuran 14. Proyek kincir anginnya, yang ia sebut "Aerogenerator Harmoni Orbital V.1," sudah mencapai ketinggian yang cukup untuk membuat burung gereja mempertimbangkan rute penerbangan alternatif dan tetangga sebelah, Reginald Wiffle, mempertimbangkan pembunuhan yang sah secara hukum.
+
+Reginald, seorang pria dengan kumis yang dirawat lebih baik daripada hubungan sosialnya, menganggap kincir angin itu sebagai penghinaan pribadi. "Benda itu," geramnya pada pot bunga marigold miliknya (karena hanya marigold yang mau mendengarkan), "menghalangi sinar matahari soreku! Teh Earl Grey-ku jadi kurang berkesan tanpa semburat jingga yang pas!" Keluhannya kepada Asosiasi Pemilik Rumah (HOA) Lower Crumpling—sebuah entitas yang keberadaannya sama misteriusnya dengan fungsi kincir angin Barnaby—selalu dijawab dengan surat-surat yang diketik rapi pada kertas berwarna krem pucat, berisi peringatan samar tentang "pelanggaran estetika komunal tingkat tujuh" dan ancaman denda dalam mata uang yang sudah tidak berlaku.
+
+Sementara Barnaby sibuk menyatukan bilah kincir yang ukurannya menyaingi sayap pesawat kecil, istrinya, Agnes Puttering, menjalani kehidupan yang tampak kontras. Agnes adalah perwujudan ketenangan; wanita yang mampu merajut sambil menonton debat politik tanpa menaikkan alis. Namun, di balik fasad damainya, Agnes adalah KucingMelayang69, operator akun meme internet paling berpengaruh di belahan bumi itu. Setiap hari, ia menciptakan dan menyebarkan gambar-gambar kucing dengan teks absurd yang entah bagaimana berhasil menangkap *zeitgeist* kolektif pengguna internet global, menghasilkan tawa dan, yang lebih penting, pendapatan iklan yang diam-diam cukup untuk mendanai obsesi suaminya yang semakin mahal. Barnaby, tentu saja, tidak tahu apa-apa. Dia hanya menganggap Agnes luar biasa hemat.
+
+## Babak Dua: Eskalasi Keluhan, Meme yang Meresahkan, dan Polisi yang Terdistraksi
+
+Proyek Aerogenerator Harmoni Orbital V.1 terus berkembang. Suara deritnya kini bisa membangunkan orang dari koma ringan, dan bayangannya pada pukul empat sore mampu menelan seluruh taman mawar Reginald. Reginald, didorong oleh teh sore yang semakin muram dan surat HOA yang semakin aneh (surat terakhir menyinggung "dampak negatif pada frekuensi resonansi lempung taman regional"), memutuskan untuk meningkatkan tekanannya.
+
+Dia mulai meninggalkan catatan-catatan pasif-agresif di kotak surat Puttering ("Semoga harimu secerah sisi rumahku yang kini permanen dalam bayangan"). Dia bahkan mencoba sabotase kecil-kecilan, seperti melempar tupai ke arah struktur kincir (tupai itu mendarat dengan selamat dan tampak bingung).
+
+Sementara itu, di dunia maya, Agnes tanpa sengaja memposting sebuah meme: seekor kucing yang menatap skeptis pada tumpukan balok kayu dengan tulisan, "Proyek Ambisius Ayah yang Mungkin Akan Memanggil Makhluk Antar Dimensi." Meme itu viral. Reginald, yang kebetulan melihatnya saat sedang mencari cara legal untuk menggugat angin, yakin meme itu ditujukan padanya dan Barnaby. Kemarahannya mencapai tingkat baru.
+
+Panggilan ke polisi menjadi lebih sering. Petugas Kevin, seorang pria muda yang tampaknya menganggap seragamnya lebih sebagai saran daripada kewajiban, akan datang, mendengarkan omelan Reginald dengan separuh telinga, lalu mengobrol dengan Barnaby tentang perkembangan kincir angin. "Jadi, Pak Puttering," katanya suatu kali, sambil menunjukkan layar ponselnya, "Anda harus lihat meme kucing ini. Dia terbang pakai roti panggang! KucingMelayang69 memang jenius!" Barnaby hanya mengangguk sopan, pikirannya sibuk menghitung rasio torsi bilah terhadap kecepatan angin rata-rata bulan April. Dia sama sekali tidak menyadari bahwa "jenius" yang dimaksud sedang membuatkannya secangkir teh di dapur.
+
+Masalah baru muncul: tagihan listrik. Menggerakkan alat-alat berat dan lampu sorot untuk kerja malam hari ternyata membutuhkan daya yang setara dengan sebuah desa kecil. Barnaby mulai cemas, tapi Agnes dengan tenang berkata, "Jangan khawatir, Sayang. Aku menemukan beberapa kupon diskon online yang luar biasa." Kupon diskon itu, tentu saja, adalah transfer dana dari akun PayPal KucingMelayang69.
+
+## Babak Tiga: Di Mana Kebenaran Terungkap Seperti Gulungan Kabel yang Kusut
+
+Klimaksnya datang bukan dengan ledakan, tapi dengan serangkaian pengungkapan yang canggung. Reginald, dalam upaya terakhirnya, mencoba menyelinap ke halaman Puttering di malam hari untuk melonggarkan beberapa baut penting. Dia tersandung kabel ekstensi dan jatuh tepat di depan Petugas Kevin, yang kebetulan sedang patroli sambil *scrolling* akun KucingMelayang69.
+
+Saat itulah Petugas Kevin melihatnya: mesin tik tua merek Olympia di garasi Reginald yang setengah terbuka, jenis yang sama persis dengan yang digunakan untuk mengetik surat-surat HOA misterius itu. "Tunggu sebentar," kata Kevin, matanya menyipit. "Bukankah font ini..."
+
+Di saat yang sama, Barnaby sedang menjelaskan teorinya kepada Agnes. "Kau tahu, Sayang," katanya dengan sungguh-sungguh, "aku membaca di sebuah forum diskusi daring yang sangat kredibel—yah, mungkin blog—bahwa kincir angin dengan resonansi harmonik yang tepat dapat menarik dan memperkuat gelombang kreativitas kosmik. Aku membangun ini untukmu, untuk membantumu dengan... yah, apa pun kegiatan kreatif yang kau lakukan."
+
+Agnes menatap kincir angin raksasa itu, lalu ke layar laptopnya yang menampilkan saldo akun KucingMelayang69 yang cukup untuk membeli pulau kecil. Dia menghela napas. "Barnaby," katanya lembut, "ada sesuatu yang harus kukatakan padamu tentang kucing dan internet."
+
+Pengungkapan mengalir deras. Agnes adalah KucingMelayang69. Uang meme mendanai kincir angin. Kincir angin dibangun berdasarkan kesalahpahaman Barnaby tentang "meme kosmik". Surat HOA adalah palsu, diketik oleh Reginald yang frustrasi. Petugas Kevin hampir pingsan karena berada begitu dekat dengan idolanya di internet. Reginald hanya bisa tergagap, rencananya hancur berantakan.
+
+## Babak Empat: Resolusi yang Agak Berangin dan Sedikit Digital
+
+Setelah kebingungan awal mereda (yang memakan waktu cukup lama dan melibatkan banyak teh), keluarga Puttering mencapai semacam pemahaman. Barnaby merasa sedikit konyol karena teori meme kosmiknya, tapi juga bangga karena "secara tidak langsung" berkontribusi pada kesuksesan istrinya. Agnes memutuskan sudah waktunya untuk sedikit mengurangi skala operasi meme-nya, mungkin cukup untuk biaya hidup dan sesekali membeli benang rajut mewah.
+
+Mereka setuju untuk mengecilkan Aerogenerator Harmoni Orbital V.1. Mungkin tidak cukup untuk menangkap gelombang kosmik, tapi setidaknya bisa menyalakan lampu senar di teras belakang dan berhenti membuat teh Reginald terasa getir. Uang sisa dari kerajaan meme digunakan untuk sesuatu yang jauh lebih masuk akal: liburan panjang ke tempat yang datar, tanpa angin, dan benar-benar bebas dari tetangga yang suka mengetik surat ancaman palsu.
+
+Reginald, setelah diperingatkan keras oleh Petugas Kevin (yang kini lebih sibuk meminta selfie dengan Agnes), mencoba meluncurkan akun meme balasannya, @KincirAnginPembawaSial. Isinya hanya foto-foto buram kincir angin Puttering dengan teks marah yang tidak lucu sama sekali. Akun itu hanya mendapatkan tiga pengikut: ibunya, dirinya sendiri (dengan akun palsu), dan seekor bot spam dari Nigeria. Lower Crumpling kembali tenang, meskipun sedikit lebih aneh dari sebelumnya, dengan sebuah kincir angin berukuran sedang yang sesekali berputar pelan, seolah sedang memikirkan lelucon kucing berikutnya.
+
+---
+**Illustration:** "A ridiculously oversized, ramshackle windmill built in a suburban backyard, dwarfing the small house next to it. A man in a slightly-too-small hard hat (Barnaby) proudly gestures towards it. Next door, another man (Reginald) glares furiously from his window, holding a teacup shaking with rage. Floating subtly above the house, barely visible, is a ghost-like image of a cat riding a toaster, representing the meme influence. The style should be cartoonish and absurd, capturing a mundane setting invaded by sheer ridiculousness."

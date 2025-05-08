@@ -1,0 +1,50 @@
+# Patung Yang Mengulang Dirinya Sendiri
+
+## Sebuah Struktur yang Cukup Mengganggu
+
+Di pusat kota Krumpetville, sebuah kota yang terkenal karena tiga hal: lalu lintasnya yang secara konsisten lebih lambat dari siput yang sedang merenung, koleksi tutup botol terbesar kedua di provinsi itu, dan Monumen Agung Untuk Sesuatu Yang Mungkin Pernah Penting (atau disingkat MAGUSYMPP), berdiri sebuah struktur yang membuat para arsitek menggaruk-garuk kepala dan para merpati merasa bingung harus mendarat di mana.
+
+MAGUSYMPP bukanlah monumen biasa. Ia tidak seperti patung pahlawan gagah berani yang menunggang kuda (yang biasanya kudanya terlihat lebih heroik daripada penunggangnya), atau obelisk geometris sederhana yang membuat orang bertanya-tanya apakah itu seni atau sisa proyek konstruksi yang terlupakan. Tidak, MAGUSYMPP adalah perpaduan yang membingungkan antara logam bengkok, beton asimetris, dan beberapa pipa tembaga yang tampak mencuat di sudut-sudut ganjil, seolah-olah seorang tukang ledeng raksasa bersin saat sedang mengerjakannya. Tidak ada plakat yang menjelaskan apa yang diperingatinya, yang mana, menurut rumor lokal, justru itulah intinya: sebuah peringatan akan ketidakpastian makna itu sendiri, atau mungkin hanya karena komite perencanaan kehabisan anggaran sebelum sempat memesan plakat.
+
+Namun, keanehan MAGUSYMPP tidak berhenti pada desainnya yang, katakanlah, menantang secara estetika. Ada fenomena lain yang lebih membingungkan yang melekat padanya seperti lumut pada batu lembab: deja vu. Bukan deja vu biasa yang membuat Anda merasa pernah melihat kucing hitam yang sama melintas dua kali. Ini adalah deja vu *spesifik*, deja vu *lokal*, deja vu yang hanya menyerang orang-orang dalam radius dua puluh meter dari alas monumen yang retak itu. Orang-orang melaporkan perasaan kuat dan tak tergoyahkan bahwa mereka baru saja melakukan persis apa yang sedang mereka lakukan beberapa detik sebelumnya – mengikat tali sepatu, memeriksa ponsel, atau bahkan berpikir tentang betapa anehnya monumen itu.
+
+## Munculnya Seorang Profesional Pengisi Formulir
+
+Keluhan tentang fenomena ini mulai menumpuk di Balai Kota Krumpetville, bukan karena menyebabkan kepanikan massal (warga Krumpetville terlalu sibuk mengeluh tentang lalu lintas untuk panik tentang hal lain), tetapi karena formulir keluhan tentang deja vu tidak cocok dengan kategori mana pun dalam sistem pengarsipan kota yang terkenal rumit dan kaku. Formulir-formulir itu terus berpindah dari satu departemen ke departemen lain – dari Departemen Keluhan Umum ke Departemen Fenomena Tak Terjelaskan (yang ternyata hanya berisi satu meja kosong dan setumpuk majalah lama), lalu ke Departemen Pemeliharaan Taman, dan akhirnya mendarat dengan bunyi *plop* yang menyedihkan di meja Barnaby Putter.
+
+Barnaby Putter adalah seorang pria yang kariernya bisa diringkas sebagai "eksistensi birokratis". Pekerjaan resminya adalah Spesialis Reklasifikasi Dokumentasi Tingkat III, yang pada dasarnya berarti dia menghabiskan hari-harinya memutuskan apakah formulir keluhan tentang lampu jalan yang berkedip lebih cocok dimasukkan ke dalam kategori "Infrastruktur Minor" atau "Gangguan Visual Publik". Dia adalah tipe orang yang menganggap staples sebagai puncak teknologi perkantoran dan melihat rapat sebagai bentuk petualangan.
+
+Surat tugas yang menyertainya, yang ditulis dengan gaya birokrasi yang begitu padat hingga hampir bisa digunakan sebagai pemberat kertas, menugaskan Barnaby untuk "Menyelidiki dan Mengklasifikasikan Insiden Sensasi Pengulangan Temporal di Sekitar Aset Kota Nomor 47-B (MAGUSYMPP)". Barnaby membaca surat itu tiga kali, merasakan sedikit deja vu tentang proses membacanya, dan menghela napas. Ini jelas di luar lingkup keahliannya dalam memilih kode warna map arsip.
+
+## Serangkaian Teori yang Semakin Aneh
+
+Investigasi Barnaby dimulai dengan mewawancarai para "korban" deja vu. Orang pertama adalah seorang wanita bernama Doris Periwinkle (tidak ada hubungan dengan Agnes Periwinkle, Kepala Departemen Taman Kota, meskipun keduanya berbagi ketidaksukaan yang sama terhadap dandelion), yang bersikeras bahwa deja vu itu disebabkan oleh "getaran spiritual yang tidak selaras" dari logam monumen. "Setiap kali saya lewat," katanya sambil menyesuaikan topi berhias buah plastiknya, "saya merasa seperti baru saja mengatakan 'Setiap kali saya lewat'. Ini sangat mengganggu rutinitas jalan pagi saya!"
+
+Selanjutnya adalah Profesor Quentin Quibble, seorang ahli semiotika terapan dari Universitas Lokal Krumpetville (yang gedungnya berbagi tempat dengan arena bowling). Profesor Quibble memiliki teori yang jauh lebih rumit, melibatkan apa yang disebutnya "dislokasi sintaksis temporal". "Anda lihat, Tuan Putter," jelasnya sambil menggambar diagram rumit di serbet kertas, "monumen itu, dalam keambiguan strukturalnya, menciptakan semacam 'kesalahan tata bahasa' dalam aliran waktu lokal. Pikiran kita, yang terbiasa dengan narasi linier, mencoba 'mengoreksi' kesalahan ini dengan mengulang momen sebelumnya. Ini bukan deja vu, ini *kritik editorial* temporal!" Barnaby hanya mengangguk, merasa otaknya mencoba mengklasifikasikan penjelasan itu ke dalam kategori "Omong Kosong Akademis".
+
+Bahkan Agnes Periwinkle, Kepala Departemen Taman Kota yang terhormat, memiliki pandangannya sendiri, meskipun lebih praktis. "Deja vu? Omong kosong," katanya ketus saat Barnaby mencoba mewawancarainya di dekat MAGUSYMPP. "Itu pasti karena orang-orang ini tidak memperhatikan jalan mereka. Mereka hampir menginjak petunia langka saya *dua kali* minggu ini! Kalau mereka terus begitu, saya akan memasang pagar listrik di sekitar monumen ini, fenomena temporal atau tidak!"
+
+Barnaby sendiri mulai merasakan efeknya. Saat dia berdiri mencatat di buku catatannya di dekat monumen, dia tiba-tiba terserang perasaan kuat bahwa dia baru saja menulis kata "monumen". Dia memeriksa catatannya. Dia memang baru saja menulisnya. Lalu dia merasa seperti baru saja memeriksa catatannya. Dia melihat lagi. Sensasi itu berulang, seperti kaset rusak yang memutar bagian paling membosankan dari sebuah lagu.
+
+## Penemuan yang Tidak Terlalu Monumental
+
+Putus asa dan merasa dirinya sendiri mulai terulang, Barnaby memutuskan untuk melakukan sesuatu yang sangat tidak birokratis: dia mengabaikan Peraturan Kota Pasal 17, Sub-bagian C, Ayat 4b (tentang larangan memanjat aset kota tanpa formulir izin rangkap tiga) dan mulai memanjat MAGUSYMPP. Logamnya dingin dan licin, betonnya kasar, dan pipa-pipa tembaga itu tampak seperti sengaja ditempatkan untuk membuat pendakian menjadi lebih canggung.
+
+Dia tidak mengharapkan portal waktu atau alien yang sedang minum teh. Dia hanya berharap menemukan sesuatu, apa saja, yang bisa menjelaskan kegilaan ini. Di puncak struktur yang aneh itu, tersembunyi di balik lapisan lumut dan kotoran merpati yang mengeras, dia menemukan sebuah plakat kecil, nyaris tak terlihat. Bukan plakat peringatan heroik, tapi plakat yang tampak seperti label instruksi pada peralatan rumah tangga yang terlalu rumit.
+
+Tulisannya kecil dan pudar, tetapi masih terbaca: **"Proyek Percontohan: Generator Kebosanan Akustik Subsonik Mark II (GKAS Mk.II). Tujuan: Meningkatkan kepuasan warga dengan menumbulkan rasa familiaritas ringan terhadap lingkungan sekitar. Efek samping yang diketahui: dapat menyebabkan sensasi pengulangan ringan dan sementara pada individu yang rentan secara neurologis atau sedang memikirkan formulir. Harap abaikan & teruskan aktivitas."**
+
+Barnaby menatap plakat itu. Jadi, seluruh fenomena "temporal" ini... hanyalah efek samping dari proyek birokrasi gagal untuk membuat orang merasa *lebih* bosan? Sebuah generator kebosanan? Itu adalah tingkat ironi birokrasi yang bahkan melampaui sistem pengarsipan tiga warna di kantornya. Monumen itu, pada dasarnya, adalah mesin yang dirancang untuk membuat Anda merasa seperti Anda sudah pernah merasa bosan sebelumnya.
+
+## Resolusi yang Sangat Krumpetville
+
+Barnaby turun dengan hati-hati, membawa penemuannya yang absurd. Dia melaporkannya ke atasannya, yang setelah beberapa kali membaca laporan Barnaby (dan mungkin mengalami sedikit deja vu sendiri), meneruskannya ke komite antar-departemen.
+
+Hasilnya? Sangat Krumpetville. Tidak ada yang tahu bagaimana cara mematikan GKAS Mk.II tanpa membongkar seluruh monumen, dan anggaran untuk "Pembongkaran Aset Kota yang Menyebabkan Kebosanan Akustik" jelas tidak ada. Agnes Periwinkle lebih marah karena Barnaby menginjak petak bunga barunya saat turun daripada tentang generator kebosanan.
+
+Solusi akhirnya adalah puncak dari penyelesaian masalah birokratis: mereka memutuskan untuk memasang tanda peringatan baru di dekat MAGUSYMPP. Tanda itu, yang dirancang oleh komite desain tanda kota (setelah enam pertemuan dan perdebatan sengit tentang jenis huruf), berbunyi: **"PERHATIAN: Berada di dekat area ini dapat menyebabkan perasaan bahwa Anda baru saja membaca tanda ini. Terima kasih atas pengertian Anda. Nikmati Hari Anda (Lagi?)."**
+
+Barnaby Putter kembali ke mejanya, ke tumpukan formulir yang menunggunya. Saat dia meraih staples, dia berhenti sejenak, dilanda perasaan samar bahwa dia baru saja akan meraih staples itu. Dia mengangkat bahu. Setidaknya sekarang dia tahu kenapa. Dan entah bagaimana, itu membuatnya merasa sedikit lebih... familiar.
+
+---
+**Illustration:** "A comically large, abstract, and slightly lopsided monument made of bent metal and concrete stands in a dull city park. A small, bewildered man in a cheap suit (Barnaby Putter) is clinging precariously near the top, peering at a tiny, almost invisible instruction plaque, while below him, several citizens look confusedly at their own feet or phones, seemingly experiencing deja vu. In the background, a stern-looking woman in gardening gloves (Agnes Periwinkle) is angrily pointing at some trampled flowers. The overall style should be quirky and slightly absurd, reminiscent of bureaucratic inefficiency meeting strange phenomena."

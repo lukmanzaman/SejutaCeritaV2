@@ -1,0 +1,42 @@
+# Kekacauan Terorganisir Di Bawah Peraduan
+
+## Wilayah Kekuasaan Pribadi Bernama Kolong
+
+Barnaby Buttercup memandang kolong tempat tidurnya bukan sekadar sebagai ruang kosong berdebu tempat kaus kaki ganjil berpulang atau monster imajiner berkumpul saat lampu padam. Oh, tidak. Bagi Barnaby, area semi-gelap di bawah spring bed tuanya yang melenguh setiap kali ia berbalik badan itu adalah benteng terakhir peradaban. Atau, lebih tepatnya, benteng terakhir *persediaan* peradaban versinya, yang disiapkan untuk menghadapi serangkaian skenario kiamat yang, harus diakui, agak spesifik. Bukan sekadar gempa bumi atau banjir. Barnaby bersiap untuk hal-hal seperti pemberontakan mesin pembuat kopi serentak sedunia, atau kemungkinan hujan meteorit yang secara eksklusif terbuat dari keju cheddar basi.
+
+Kolong tempat tidurnya adalah sebuah ekosistem mikro yang kompleks. Di sana, di antara gumpalan debu seukuran hamster kecil dan jaring laba-laba yang strukturnya menyaingi jembatan gantung terkenal, tersimpan harta karun Barnaby: tumpukan kaleng sarden (yang katanya bisa jadi mata uang pasca-apokalips), beberapa gulung lakban aluminium (untuk menambal lubang ozon pribadi, mungkin?), sebotol saus Worcestershire ukuran industri (karena bahkan di akhir dunia, rasa itu penting), dan yang paling berharga, koleksi lengkap 12 jilid ensiklopedia cara merajut pola rumit menggunakan spageti kering. Anda tidak pernah tahu kapan keterampilan itu dibutuhkan.
+
+Semua diatur dengan sistem pengarsipan yang hanya bisa dipahami oleh Barnaby sendiri – kombinasi antara metode perpustakaan Dewey Decimal, feng shui amatir, dan lemparan dadu acak. Setiap barang memiliki tempatnya, posisinya diukur dengan presisi menggunakan penggaris plastik anak-anak yang sudah pudar angkanya. Keharmonisan ini adalah segalanya bagi Barnaby.
+
+## Anomali Dalam Tatanan Suci
+
+Masalah dimulai pada suatu Selasa pagi yang cerah dan sama sekali tidak mencurigakan. Saat melakukan inspeksi rutin (yang melibatkan merangkak dengan senter kepala dan kacamata renang untuk melindungi mata dari serangan debu tak terduga), Barnaby merasakan ada yang janggal. Getaran di ujung jari kakinya memberitahunya – naluri purba yang diwarisi dari nenek moyangnya yang mungkin pernah berburu mammoth dengan tusuk gigi – bahwa tatanan sucinya telah dilanggar.
+
+Kaleng sarden ketiga dari kiri di baris kedua seharusnya menghadap tepat 17 derajat ke arah barat laut. Sekarang? Mungkin 19 derajat. Dan yang lebih mengerikan, satu dari dua belas botol kecil berisi udara pegunungan Alpen murni (dikumpulkan sendiri saat liburan hemat tahun 1998) tampak sedikit lebih kosong dari kemarin. Atau mungkin hanya imajinasinya? Tidak, Barnaby tidak percaya pada imajinasi jika menyangkut persediaan darurat. Imajinasi adalah kemewahan yang tidak bisa dimiliki saat peradaban runtuh dan satu-satunya harapanmu adalah udara pegunungan berusia dua dekade.
+
+Kecurigaan pertama jatuh pada Nyonya Higgins dari sebelah. Wanita itu memiliki kebiasaan mengintip dari balik tirai renda jendelanya dengan tatapan yang menurut Barnaby terlalu penuh minat pada jadwal pengangkutan sampahnya. Mungkinkah dia, dengan kelincahan yang tak terduga untuk usianya, menyelinap masuk di malam hari, merayap di bawah tempat tidur, dan menggeser kaleng sarden hanya untuk menguji kewarasan Barnaby? Atau lebih buruk lagi, menghirup sedikit udara Alpen yang berharga itu? Teori ini tampak masuk akal, jika Anda mengabaikan fakta bahwa pintu depan Barnaby selalu terkunci tiga kali dan Nyonya Higgins menderita linu panggul yang parah.
+
+## Operasi Pengintaian Kolong Ranjang
+
+Dipersenjatai dengan notes kecil, pensil yang ujungnya dikunyah, dan determinasi seorang pria yang merasa persediaan saus Worcestershire-nya terancam, Barnaby memulai investigasi. Langkah pertama adalah memasang 'sistem keamanan'. Ini melibatkan benang jahit tipis yang direntangkan rendah melintasi pintu masuk kolong, terhubung ke lonceng kecil yang diambil dari mainan kucingnya. Kucingnya, Schrödinger – dinamai demikian karena status keberadaannya di dalam atau di luar rumah seringkali tidak pasti sampai pintu dibuka – memandang proses ini dengan ekspresi bosan yang hanya bisa ditampilkan oleh seekor kucing yang telah melihat terlalu banyak keanehan manusia.
+
+Malam pertama, tidak ada yang terjadi. Lonceng tetap diam. Udara Alpen tampak stabil. Kaleng sarden mempertahankan sudut 19 derajatnya yang menyebalkan. Barnaby, yang berjaga sepanjang malam dengan sekaleng minuman energi rasa acar dan topi aluminium foil buatannya sendiri (untuk menangkal gelombang pikiran jahat Nyonya Higgins), mulai meragukan teorinya.
+
+Mungkin bukan Nyonya Higgins. Mungkin sesuatu yang lebih... internal? Dia menatap Schrödinger, yang sedang asyik menjilati cakarnya di atas tumpukan ensiklopedia merajut spageti. Mungkinkah si kucing? Dengan kelicikan alaminya? Tapi apa motifnya? Apakah kucing memiliki ketertarikan tersembunyi pada udara pegunungan atau posisi kaleng sarden? Pertanyaan itu terlalu filosofis untuk dijawab pada pukul tiga pagi.
+
+## Penemuan Yang Tidak Terlalu Mengejutkan
+
+Investigasi berlanjut selama beberapa hari. Barnaby mulai mencatat pola pergerakan debu, mengukur tingkat kelembaban relatif di bawah tempat tidur (menggunakan alat yang tampak mencurigakan mirip termometer daging), dan bahkan mencoba berkomunikasi dengan laba-laba penghuni sudut terjauh, berharap mendapat kesaksian. Laba-laba itu, tentu saja, tidak kooperatif.
+
+Terobosan datang secara tidak sengaja. Suatu sore, saat sedang berusaha menjangkau gulungan lakban aluminium yang terguling ke bagian paling belakang, Barnaby menyenggol salah satu kaki tempat tidur. Terdengar bunyi *klunting* samar. Bukan dari lonceng jebakannya. Bunyi itu datang dari… dalam kaki tempat tidur?
+
+Dengan rasa ingin tahu yang mengalahkan paranoia sesaat, Barnaby memeriksa lebih dekat. Kaki tempat tidur itu terbuat dari logam berongga, dan di bagian bawahnya ada penutup plastik yang sedikit longgar. Dia mencungkilnya. Dan di dalamnya… oh, kejutan yang tidak terlalu mengejutkan. Bersembunyi di sana, aman dari debu dan pengawasan Barnaby, adalah beberapa tutup botol, sebuah kelereng, beberapa karet gelang, dan – tunggu dulu – tutup botol udara Alpen miliknya! Dan terselip di sampingnya, sebuah kaleng sarden kecil, jenis miniatur yang kadang ia beli sebagai 'camilan darurat'.
+
+Tiba-tiba sebuah ingatan samar muncul. Beberapa minggu lalu, saat sedang setengah tertidur dan bermimpi dikejar oleh roti panggang raksasa, ia samar-samar ingat menyembunyikan 'harta karun' di tempat yang aman. Rupanya, 'tempat aman' dalam alam bawah sadarnya adalah kaki tempat tidur berongga. Dan 'harta karun' itu termasuk beberapa persediaan daruratnya. Udara Alpen yang tampak berkurang? Mungkin hanya efek cahaya, atau dia memang sedikit haus malam itu. Kaleng sarden yang bergeser? Mungkin tersenggol saat dia merangkak keluar masuk.
+
+Barnaby menatap rongga kaki tempat tidur itu, lalu ke arah Schrödinger yang kini tidur pulas di atas bantal dengan ekspresi paling polos di dunia. Dia menghela napas panjang, menghirup udara kamar yang pengap dan berdebu, yang jelas kalah kualitas dibanding udara Alpen tahun 1998. Misteri terpecahkan. Pelakunya adalah dirinya sendiri, dibantu oleh alam bawah sadar yang memiliki selera humor aneh dan kebiasaan menimbun barang di tempat tak terduga.
+
+Apakah Barnaby merasa lega? Sedikit. Apakah dia merasa konyol? Tentu saja tidak. Ini jelas merupakan ujian kesiapan yang dirancang oleh alam semesta (atau mungkin alam bawah sadarnya). Dia dengan hati-hati mengembalikan tutup botol udara Alpen ke tempatnya semula, memutuskan kaleng sarden miniatur boleh tetap di kaki tempat tidur sebagai 'umpan' atau 'cadangan ultra-rahasia'. Misteri kolong tempat tidur mungkin telah terpecahkan untuk saat ini, tetapi kewaspadaan tidak boleh kendur. Siapa tahu kapan pemberontakan mesin kopi benar-benar akan terjadi?
+
+---
+**Illustration:** "A man wearing a bicycle helmet and swimming goggles peering cautiously under a high spring bed, shining a flashlight. Under the bed is a chaotic but organized hoard of bizarre supplies: oversized Worcestershire sauce bottle, cans labeled 'Apocalypse Sardines', rolls of aluminum tape, stacks of spaghetti knitting encyclopedias. Dust bunnies the size of small pets lurk in the shadows. In the foreground, a nonchalant cat (Schrödinger) is casually batting a tiny sardine can towards a hollow bed leg, where other small trinkets are visible inside."

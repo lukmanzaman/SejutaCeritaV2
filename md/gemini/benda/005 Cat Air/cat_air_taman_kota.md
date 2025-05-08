@@ -1,0 +1,50 @@
+# Pigmen Pembawa Petaka di Plaza Publik
+
+## Awal Mula Obsesi Basah
+
+Barnaby Figglesworth adalah pria yang hidupnya didedikasikan pada satu tujuan mulia: menangkap esensi ketenangan menipu dari Taman Kota Harmoni Semu menggunakan medium yang paling cair dan paling rentan terhadap kecelakaan cat tumpah—cat air. Baginya, taman itu bukan sekadar hamparan rumput dengan beberapa bangku dan air mancur yang sesekali menyemburkan sesuatu yang mencurigakan mirip limun basi. Tidak, taman itu adalah kanvas eksistensi urban yang rapuh, sebuah simfoni kebosanan yang hanya bisa diabadikan dengan sapuan kuas yang basah dan pigmen yang mudah luntur.
+
+Setiap pagi, tepat pukul 07:17—karena Barnaby percaya angka ganjil membawa keberuntungan artistik, kecuali angka 13 yang jelas-jelas dirancang untuk kesialan—ia akan mendirikan easel lipatnya di sudut taman yang sama. Sudut ini strategis: cukup dekat untuk menangkap detail patung perunggu Walikota Purnatugas ke-7 (yang ekspresinya selalu terlihat seperti baru saja menelan lalat), namun cukup jauh untuk menghindari percakapan dengan Nyonya Periwinkle, seorang wanita tua yang hobi merajut syal tak berujung yang lebih mirip tumpukan benang kusut daripada aksesori fesyen.
+
+Masalahnya, Taman Kota Harmoni Semu memiliki reputasi yang... unik. Penduduk setempat sering berbisik tentang burung dara yang kadang berjalan mundur, atau bunga mawar yang kelopaknya tiba-tiba berubah warna dari merah menjadi biru kehijauan tepat saat matahari terbenam. Tentu saja, semua orang menganggapnya sebagai efek samping dari polusi udara atau mungkin halusinasi massal akibat terlalu banyak mengonsumsi jajanan pinggir jalan. Tapi Barnaby, dengan kepekaan artistiknya yang (menurutnya) setajam silet, merasa ada sesuatu yang lebih. Sesuatu yang cair dan berwarna.
+
+## Palet Penuh Keanehan
+
+Semuanya dimulai ketika Barnaby memutuskan untuk menggunakan set cat air warisan kakek buyutnya, seorang alkemis gagal yang banting setir menjadi pelukis lanskap (dengan hasil yang sama-sama meragukan). Set cat air itu terbuat dari bahan-bahan yang namanya terdengar lebih cocok untuk ramuan penyihir daripada alat seni: "Biru Kobalt Kegelisahan", "Kuning Kadmium Kecurigaan", dan favorit pribadi Barnaby, "Hijau Zamrud Ketidakpedulian".
+
+Hari itu, Barnaby sedang mencoba menangkap nuansa muram awan mendung menggunakan "Abu-abu Kesalahpahaman". Saat kuasnya menyentuh kertas, tiba-tiba semua burung dara di taman berhenti beraktivitas. Mereka membeku di tempat, kepala miring ke satu sisi, seolah sedang mendengarkan siaran radio antarplanet yang hanya bisa mereka dengar. Barnaby mengernyit. Mungkin hanya kebetulan. Ia melanjutkan melukis, menambahkan sedikit "Ungu Penyesalan" pada bayangan pepohonan. Seketika, air mancur di tengah taman menyemburkan gelembung-gelembung berwarna pelangi yang berbau seperti permen karet basi.
+
+"Aneh," gumam Barnaby, sambil mencelupkan kuasnya ke dalam "Merah Jambu Optimisme Semu". Begitu warna itu diaplikasikan pada kelopak mawar digitalis yang sedang dilukisnya, Nyonya Periwinkle di seberang taman tiba-tiba berdiri, mengangkat rajutannya tinggi-tinggi, dan mulai melakukan tarian yang menyerupai interpretasi bebas dari tarian balet angsa yang sedang kejang.
+
+Barnaby menjatuhkan kuasnya. Ini bukan lagi kebetulan. Ini adalah pola. Pola yang sangat spesifik dan semakin absurd. Mungkinkah cat air warisan kakek buyutnya ini bukan sekadar pigmen biasa? Mungkinkah ini... cat air yang bisa mempengaruhi realitas? Pikiran itu begitu menggelikan sekaligus begitu menarik sehingga Barnaby hampir lupa bahwa ia belum sarapan.
+
+## Interogasi Sang Penjaga Taman
+
+Barnaby memutuskan untuk mencari sumber informasi yang paling mungkin—atau paling tidak mungkin—yaitu Pak Sudarsono, penjaga taman yang selalu tampak waspada secara berlebihan. Pak Sudarsono adalah pria gempal dengan kumis melintang yang ujungnya selalu berkedut-kedut seirama dengan detak jantungnya yang mungkin terlalu cepat. Ia selalu membawa buku catatan kecil dan pensil tumpul, konon untuk mencatat "anomali flora dan fauna", meskipun Barnaby curiga isinya lebih banyak tentang skor pertandingan sepak bola antar kelurahan.
+
+"Pak Sudarsono," panggil Barnaby, mendekati pria itu yang sedang mengamati sekelompok semut berbaris dengan intensitas seorang jenderal perang. "Apakah Anda memperhatikan sesuatu yang... tidak biasa... di taman ini akhir-akhir ini?"
+
+Pak Sudarsono mendongak, matanya menyipit curiga. "Tidak biasa? Maksud Anda selain tupai yang mencoba menjual asuransi jiwa kemarin? Atau angsa yang bersikeras hanya mau makan keripik kentang rasa barbekyu? Semuanya normal dan terkendali, Pak Barnaby. Sepenuhnya normal." Ujung kumisnya berkedut hebat. Dari saku kemejanya, tercium aroma samar minuman energi rasa buah naga.
+
+"Tapi burung-burung dara berjalan mundur!" seru Barnaby. "Dan air mancurnya berbau permen karet!"
+
+"Ah, itu," kata Pak Sudarsono, melambaikan tangannya dengan santai, nyaris mengenai seekor lebah yang sedang terbang santai. "Itu hanya... uh... program pengayaan perilaku unggas terbaru. Dan air mancur itu, kami sedang mencoba sistem aromaterapi baru untuk meningkatkan mood pengunjung. Efek samping kecil, tidak perlu dikhawatirkan." Ia menepuk pundak Barnaby dengan kekuatan yang mengejutkan. "Sekarang, jika Anda permisi, saya harus memastikan bebek-bebek itu tidak mencoba membentuk serikat pekerja lagi."
+
+Barnaby ditinggalkan dengan lebih banyak pertanyaan daripada jawaban. Penjelasan Pak Sudarsono terdengar sangat tidak masuk akal, bahkan untuk standar Taman Kota Harmoni Semu. Kecurigaannya semakin kuat: ada sesuatu yang disembunyikan, dan entah bagaimana, cat airnya adalah kuncinya. Mungkin Pak Sudarsono adalah bagian dari konspirasi besar untuk menjaga rahasia taman ini? Mungkin cat air itu adalah alat kontrol pikiran yang dibuat oleh pemerintah bayangan?
+
+## Terkuaknya Misteri Warna-warni
+
+Selama beberapa hari berikutnya, Barnaby melakukan eksperimen terkontrol. Ia melukis objek yang sama berulang kali menggunakan cat air biasa dan cat air warisan. Hasilnya konsisten: cat air biasa hanya menghasilkan lukisan biasa (yang cenderung membosankan), sementara cat air warisan selalu memicu rentetan kejadian aneh di sekitarnya. "Biru Kobalt Kegelisahan" membuat lampu taman berkedip-kedip, "Kuning Kadmium Kecurigaan" menyebabkan semua kucing di taman mengejar ekor mereka sendiri secara bersamaan, dan "Hijau Zamrud Ketidakpedulian" secara misterius membuat ponsel semua orang kehilangan sinyal selama lima menit.
+
+Puncaknya terjadi ketika Barnaby, dalam momen frustrasi artistik, secara tidak sengaja mencampurkan semua warna warisan itu menjadi satu gumpalan cokelat keruh yang ia beri nama "Kekacauan Eksistensial Ringan". Saat ia menyapukan warna itu ke kanvas untuk melukis batang pohon ek tua, seluruh taman bergetar. Patung Walikota Purnatugas ke-7 tiba-tiba berputar 180 derajat, menghadap ke arah berlawanan. Nyonya Periwinkle menjerit (meskipun sulit membedakan apakah itu jeritan ngeri atau gembira) saat rajutannya tiba-tiba terurai dengan sendirinya. Dan Pak Sudarsono, yang sedang mencoba menenangkan seekor angsa pemarah, terpeleset genangan air mancur (yang kini berwarna ungu dan berbau lavender) dan mendarat dengan posisi yang sangat tidak anggun.
+
+Saat itulah sebuah buku catatan kecil terlepas dari saku Pak Sudarsono dan mendarat di dekat kaki Barnaby. Penasaran, Barnaby memungutnya. Isinya bukan skor sepak bola atau catatan anomali. Halaman-halaman itu dipenuhi coretan-coretan panik tentang kadar kafein, jadwal minum minuman energi, dan keluhan tentang efek samping seperti "tangan gemetar tak terkendali", "halusinasi visual minor (melihat tupai berjualan asuransi?)", dan "keinginan kuat untuk mengatur ulang semua kerikil di jalur setapak berdasarkan ukuran". Di halaman terakhir tertulis besar-besar: "HARUS BERHENTI MINUM ENAM KALENG SEHARI!!!"
+
+Sebuah kesadaran menghantam Barnaby seperti sapuan kuas cat air yang terlalu basah. Bukan taman yang aneh. Bukan konspirasi penjaga taman. Bukan cat air pengendali pikiran. Semua keanehan itu... sebagian besar adalah persepsi Barnaby sendiri yang diperkuat oleh kecemasannya, ditambah dengan perilaku Pak Sudarsono yang memang eksentrik akibat overdosis kafein kronis. Dan cat air warisan itu? Kemungkinan besar, kakek buyutnya yang eksentrik hanya menggunakan pigmen berkualitas rendah yang kebetulan bereaksi aneh terhadap kelembaban udara atau mungkin memiliki efek plasebo yang sangat kuat pada pikiran Barnaby yang terlalu imajinatif. Burung dara berjalan mundur? Mungkin hanya kebetulan optik. Air mancur berbau aneh? Mungkin memang ada masalah pipa.
+
+Kenyataan itu terasa... antiklimaks. Jauh lebih membosankan daripada teori konspirasi cat air ajaib. Tapi di sisi lain, ada kelegaan tertentu. Setidaknya ia tidak secara tidak sengaja bertanggung jawab atas potensi kekacauan realitas berskala kecil.
+
+Barnaby menatap paletnya, lalu ke arah taman yang kini tampak sedikit lebih normal (meskipun patung walikota masih menghadap ke arah yang salah). Ia tersenyum kecil. Mungkin cat air itu tidak ajaib, tapi setidaknya mereka membuat paginya di taman jauh lebih menarik. Ia mengambil kuasnya lagi, mencelupkannya ke dalam "Biru Kobalt Kegelisahan", dan mulai melukis langit. Kali ini, ia memutuskan untuk menambahkan beberapa awan berbentuk flamingo. Hanya untuk iseng. Toh, siapa yang tahu? Mungkin kali ini benar-benar berhasil.
+
+---
+**Illustration:** "A frantic-looking park keeper with a twitching mustache slipping on a puddle of purple fountain water, his notebook flying open revealing scribbles about caffeine intake, while in the foreground, a nervous painter (Barnaby) accidentally mixes all his strange watercolor paints into a muddy brown blob on his palette, causing park pigeons to walk backward and a nearby statue to spin around."

@@ -1,0 +1,44 @@
+# Manifesto Moncong di Bidang Tulis
+
+### Sebuah Pengantar yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Peristiwa yang akan saya ceritakan ini, sejujurnya, masih menjadi perdebatan hangat di warung kopi Bu Laksmi, yang selain menjual gorengan tempe berukuran ambisius, juga merangkap sebagai pusat gosip dan analisis semi-filosofis Desa Sumber Makmur Sekali. Nama desa kami, perlu dicatat, dipilih oleh panitia pembentukan desa yang tampaknya memiliki selera humor yang kering atau harapan yang sangat, sangat tinggi. Kenyataannya, kemakmuran kami lebih bersifat musiman, tergantung pada harga jual ubi jalar dan mood angin muson. Fokus utama cerita ini, bagaimanapun, bukan pada fluktuasi ekonomi agraria kami, melainkan pada sebuah papan tulis dan seekor babi hutan. Kombinasi yang, saya akui, terdengar seperti judul eksperimen seni pertunjukan yang gagal.
+
+Papan tulis yang dimaksud bukanlah sembarang papan tulis. Ia adalah Papan Tulis Agung Balai Desa, sebuah artefak legendaris yang konon dibuat dari kayu pohon Sono Keling yang tumbuh miring karena tersambar petir tepat pada malam gerhana bulan parsial seratus tahun lalu. Atau mungkin hanya kayu lapis biasa yang dibeli dengan diskon dari toko bangunan di kota sebelah. Sejarahnya agak kabur, tergantung siapa yang Anda tanya dan berapa banyak kopi yang sudah mereka minum. Yang pasti, papan tulis ini berukuran monumental, mendominasi salah satu dinding balai desa seperti monolit hitam yang merenungkan nasib buruk kapur tulis.
+
+### Rapat Penting dan Intrusi Berkaki Empat
+
+Hari itu adalah Selasa Kliwon, hari yang menurut Bu Laksmi (selain ahli gorengan, beliau juga astrolog amatir paruh waktu) kurang kondusif untuk pengambilan keputusan penting. Namun, Kepala Desa Sudarmin, seorang pria dengan kumis yang lebih tebal dari kesabarannya, bersikeras mengadakan rapat koordinasi percepatan program penanaman sejuta bibit singkong unggul (atau sesuatu yang serupa membosankannya).
+
+Saya, Barnabas, selaku sekretaris desa yang tugas utamanya adalah memastikan kopi Kepala Desa selalu panas dan notulen rapat terdengar lebih penting dari kenyataannya, duduk di dekat Papan Tulis Agung. Kepala Desa Sudarmin sedang bersemangat menjelaskan diagram alir distribusi pupuk kompos menggunakan kapur berwarna biru langit yang ironisnya tampak suram di permukaan papan yang legendaris itu. Beliau baru saja mencapai poin krusial tentang "optimalisasi logistik jalur tikus" ketika suara mendengus keras memecah kesunyian yang hanya diselingi dengkuran halus Pak Sastro di barisan belakang.
+
+Awalnya kami mengira itu hanya Pak Sastro yang mimpi buruk dikejar tenggat pajak. Tapi suara mendengus itu semakin dekat, diikuti bunyi kuku beradu dengan lantai ubin balai desa yang retak di beberapa bagian. Lalu, sesosok makhluk berbulu kasar, bermoncong panjang, dan beraroma tanah basah serta ambisi liar, menerobos masuk melalui pintu belakang yang engselnya memang sudah lama mengeluh. Seekor babi hutan. Bukan sembarang babi hutan, tapi Guntur – ya, babi hutan itu punya nama, entah siapa yang cukup berani mendekat untuk menamainya – seekor spesimen jantan dewasa yang reputasinya di desa kami setara dengan selebriti lokal yang sering bikin onar.
+
+### Kekacauan Terstruktur dan Observasi Ilmiah (Semu)
+
+Kepanikan yang terjadi selanjutnya bisa digambarkan sebagai kekacauan yang terstruktur. Beberapa warga berteriak, beberapa mencoba memanjat kursi (yang jelas tidak cukup tinggi), dan Pak Sastro terbangun dengan kaget lalu langsung bertanya apakah rapat sudah selesai dan ada pembagian konsumsi. Kepala Desa Sudarmin, dalam upaya mempertahankan wibawanya (dan mungkin diagram alir pupuknya), hanya membeku sesaat sebelum melanjutkan penjelasannya dengan suara sedikit bergetar, seolah kehadiran seekor babi hutan seberat 100 kilogram di tengah rapat adalah hal yang lumrah terjadi setiap Selasa Kliwon.
+
+"Jadi... eh... seperti yang bisa Bapak-Ibu lihat," katanya, menunjuk diagram dengan kapur birunya yang gemetar, sementara Guntur mendengus-dengus penasaran di dekat kakinya, "jalur distribusi... eh... perlu diversifikasi... untuk menghindari... eh... *bottleneck*... atau... atau gangguan tak terduga..."
+
+Di sinilah observasi saya dimulai. Sebagai seorang yang percaya pada metode ilmiah (atau setidaknya suka terdengar begitu), saya mencatat perilaku Guntur dengan seksama. Alih-alih menyerang warga atau mengacak-acak tumpukan proposal anggaran desa di sudut ruangan (yang sejujurnya lebih menakutkan daripada babi hutan manapun), Guntur tampak... tertarik pada Papan Tulis Agung.
+
+Ia mendekat perlahan, mengendus-endus bagian bawah papan dengan moncongnya yang basah. Lalu, dengan gerakan yang hampir bisa disebut artistik jika Anda sedang dalam mood yang sangat murah hati, Guntur mulai menggosok-gosokkan moncongnya ke permukaan papan, meninggalkan jejak lumpur coklat yang abstrak. Ia bergerak dari kiri ke kanan, lalu sedikit ke atas, seolah sedang menulis sesuatu yang hanya bisa dipahami oleh filsuf babi atau ahli semiotika lumpur.
+
+Kepala Desa Sudarmin terdiam, kapurnya menggantung di udara. Warga desa berhenti panik dan mulai berbisik-bisik. "Apa yang dia lakukan?" tanya seseorang. "Mungkin dia mau protes soal harga singkong," sahut yang lain. Bu Laksmi bergumam tentang pertanda alam dan perlunya sesajen kopi hitam tanpa gula.
+
+Saya, tentu saja, punya teori sendiri. Saya menduga ada interaksi kimiawi antara residu kapur tulis (yang mungkin mengandung kalsium sulfat dihidrat dengan jejak mineral langka dari kayu Sono Keling legendaris itu) dan sekresi kelenjar penciuman *Sus scrofa* (nama Latin babi hutan, terdengar lebih ilmiah, bukan?). Mungkin aroma kapur itu, entah bagaimana, meniru feromon babi betina atau bau umbi-umbian lezat yang tersembunyi. Ini adalah hipotesis kerja saya, yang saya catat dengan rapi di buku notes saya, mengabaikan fakta bahwa Guntur sekarang mencoba menjilat bekas tulisan "Optimalisasi Logistik".
+
+### Resolusi yang Aneh dan Kesimpulan yang Lebih Aneh Lagi
+
+Kekacauan berakhir secepat dimulainya. Setelah beberapa menit "berkarya" di papan tulis, Guntur tampaknya bosan. Mungkin inspirasi artistiknya sudah habis, atau mungkin dia mencium aroma gorengan Bu Laksmi dari kejauhan. Dengan satu dengusan terakhir yang terdengar seperti desahan kekecewaan eksistensial (atau mungkin hanya kekenyangan udara), ia berbalik dan berlari keluar balai desa, meninggalkan jejak kaki berlumpur dan sekelompok manusia yang bingung.
+
+Rapat dibubarkan secara tidak resmi. Kepala Desa Sudarmin hanya bisa menatap nanar pada Papan Tulis Agung yang kini dihiasi "lukisan" lumpur karya Guntur. Perdebatan sengit kemudian terjadi, bukan tentang bagaimana mencegah babi hutan masuk lagi, tapi tentang siapa yang harus membersihkan papan tulis dan apakah karya seni lumpur itu harus dilestarikan sebagai monumen "Intervensi Alam Liar dalam Birokrasi Desa".
+
+Saya sendiri, setelah merenung panjang sambil menyeruput sisa kopi Kepala Desa (beliau terlalu syok untuk menyadarinya), sampai pada sebuah kesimpulan yang lebih... berani. Bagaimana jika Guntur tidak sekadar tertarik pada bau kapur atau tekstur papan? Bagaimana jika jejak lumpur itu bukan sekadar coretan acak?
+
+Lihatlah baik-baik, saya menjelaskan kepada siapa saja yang mau mendengarkan (kebanyakan hanya tiang balai desa dan seekor cicak yang skeptis), bentuk-bentuk itu! Bukankah garis melengkung itu menyerupai diagram siklus air? Dan noktah-noktah acak itu, bukankah bisa diinterpretasikan sebagai representasi konstelasi bintang Ursa Mayor jika dilihat dari sudut tertentu setelah sedikit memiringkan kepala dan menyipitkan mata?
+
+Mungkin, hanya mungkin, Guntur sedang mencoba menyampaikan sesuatu. Sebuah manifesto. Sebuah peringatan. Atau mungkin hanya daftar belanjaan umbi-umbian. Pesan dari alam liar, tertulis bukan dengan tinta, tapi dengan lumpur di atas papan tulis legendaris kita. Tentu saja, tidak ada yang percaya teori saya. Mereka lebih sibuk menyalahkan Pak Sastro karena tidak menutup pintu belakang dengan benar. Tapi saya tahu apa yang saya lihat. Atau setidaknya, saya *pikir* saya tahu. Papan tulis itu sekarang terasa lebih misterius dari sebelumnya, seolah menyimpan rahasia yang hanya bisa diungkap oleh moncong babi atau sekretaris desa yang terlalu banyak minum kopi. Dan itu, saya kira, adalah kemakmuran tersendiri di Desa Sumber Makmur Sekali.
+
+---
+**Illustration:** "A ridiculously large, ancient-looking blackboard dominates a humble village hall meeting room. In front of it, a panicked village chief with a thick mustache holds a piece of chalk mid-air, frozen. A massive wild boar is enthusiastically rubbing its muddy snout all over the blackboard, creating abstract muddy patterns, while villagers in the background react with comical panic and confusion – one trying to climb a chair, another looking utterly bewildered. The scene should feel chaotic yet strangely mundane, in a quirky, slightly desaturated color palette."

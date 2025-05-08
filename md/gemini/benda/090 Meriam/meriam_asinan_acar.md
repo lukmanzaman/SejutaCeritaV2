@@ -1,0 +1,46 @@
+# Proyektil Paling Renyah Sedunia
+
+### Sebuah Desa dan Obsesi Anehnya Pada Sayuran Fermentasi
+
+Desa Sukamundur bukanlah tempat yang akan Anda temukan di peta wisata kuliner dunia, atau peta mana pun sebenarnya, kecuali mungkin peta yang digambar oleh seorang kartografer yang sedang sangat bosan atau sedikit mabuk tuak aren. Desa ini terjepit di antara lembah curam yang secara geologis tidak mungkin ada dan hutan lebat yang bahkan monyet pun ragu untuk memasukinya karena khawatir tersesat dan harus bertanya arah pada jamur bercahaya yang terkenal suka memberi petunjuk menyesatkan.
+
+Namun, Sukamundur punya satu hal yang membuatnya (secara lokal dan sangat terbatas) terkenal: Festival Lontaran Asinan Keberuntungan Tahunan. Ya, Anda tidak salah baca. Setiap tahun, pada hari ketiga setelah bulan purnama keempat (atau kelima jika tahun sebelumnya hujan deras di hari kedua, aturan yang rumit dan hanya dipahami sepenuhnya oleh satu orang, yang sayangnya sudah pindah ke kota dan bekerja sebagai penagih utang), warga desa berkumpul untuk menyaksikan sebuah meriam antik melontarkan guci-guci berisi asinan ke tengah lapangan desa. Logikanya sederhana, setidaknya bagi warga Sukamundur: guci asinan siapa yang mendarat paling dekat dengan tiang bendera kayu reyot di tengah lapangan, dialah yang akan mendapat keberuntungan melimpah sepanjang tahun. Keberuntungan ini biasanya berbentuk panen timun yang sedikit lebih banyak dari tetangga atau ayam yang bertelur dengan kuning telur ganda selama seminggu. Standar keberuntungan di Sukamundur memang agak rendah.
+
+### Tokoh-tokoh Kunci dan Secarik Kertas Resep yang Meragukan
+
+Pusat dari segala kemeriahan (atau kekacauan, tergantung sudut pandang Anda) ini adalah tiga sosok kunci. Pertama, Pak Broto, Kepala Desa yang antusiasmenya jauh melampaui pemahamannya tentang fisika dasar, keamanan publik, atau bahkan cara kerja ritsleting celananya sendiri. Kedua, Mbah Karto, seorang pria renta dengan kacamata setebal dasar botol kecap, yang memegang dua gelar tidak resmi sekaligus: ahli meriam tunggal desa dan pembuat asinan paling legendaris se-Sukamundur (dan mungkin satu-satunya). Ketiga, Joko, seorang pemuda yang tampaknya alergi terhadap optimisme berlebihan dan memiliki hobi aneh mengutak-atik barang mekanik dengan kunci Inggris yang ukurannya tidak proporsional dengan kebutuhannya.
+
+Tahun ini, persiapan festival berjalan seperti biasa, yang artinya sedikit kacau. Pak Broto sibuk berpidato di depan kerumunan ayam dan bebek tentang pentingnya tradisi dan aerodinamika acar mentimun. Sementara itu, Mbah Karto khusyuk di dapur reyotnya, mengaduk tong besar berisi calon asinan. Di sebelahnya, tergeletak buku catatan tebal berlapis kulit kambing yang sudah lapuk. Buku ini adalah pusaka keluarga Mbah Karto, berisi tidak hanya resep asinan turun-temurun yang legendaris itu, tapi juga, di halaman-halaman belakang yang jarang dibuka, catatan kakek buyutnya tentang cara meramu bubuk mesiu yang ‘nendang’ untuk meriam kesayangan desa, "Si Jegur". Batas antara resep asinan dan formula mesiu di buku itu agak kabur, terutama karena tulisan tangan leluhur Mbah Karto mirip ceker ayam yang baru belajar menulis setelah minum kopi terlalu banyak. Mbah Karto sesekali bergumam, "Hmm, sejumput belerang... atau ketumbar ya? Ah, sama saja, yang penting rasanya kuat!"
+
+Joko, di sisi lain, terlihat mondar-mandir di sekitar Si Jegur, meriam perunggu kusam yang tampak lebih cocok jadi pajangan museum daripada alat pelontar sayuran fermentasi. Dengan senyum tipis yang sulit diartikan, ia terlihat mengencangkan beberapa baut, melonggarkan yang lain, dan sesekali mengetuk-ngetuk laras meriam seolah sedang memeriksa kematangan buah semangka. Tak ada yang benar-benar tahu apa yang dilakukannya, dan tak ada yang berani bertanya, terutama setelah tahun lalu ia 'memperbaiki' mesin giling padi desa hingga malah bisa memproduksi popcorn rasa rendang.
+
+### Hari H: Ketika Cuka Bertemu Belerang (Secara Tidak Sengaja, Mungkin)
+
+Hari festival tiba. Langit cerah membiru, pertanda sempurna untuk melontarkan sayuran basah ke udara. Warga desa berkumpul di lapangan, menjaga jarak aman (atau setidaknya jarak yang mereka anggap aman) dari Si Jegur. Guci-guci tanah liat berisi asinan warna-warni buatan Mbah Karto sudah dijejer rapi, mengeluarkan aroma cuka dan rempah yang cukup kuat untuk membuat mata berair dan hidung berpikir untuk mengundurkan diri.
+
+Pak Broto naik ke podium darurat (tumpukan karung goni), memperbaiki posisi pecinya, dan memulai pidatonya yang seperti biasa, terlalu panjang dan sedikit melenceng dari topik. Ia bicara tentang semangat gotong royong, pentingnya serat dalam diet, masa depan pariwisata asinan Sukamundur, hingga teori konspirasi bahwa pemerintah sengaja menyembunyikan eksistensi varietas timun raksasa.
+
+Sementara Pak Broto masih asyik dengan dunianya sendiri, Mbah Karto, dibantu beberapa pemuda desa (termasuk Joko yang kini berdiri dengan tampang polos), memasukkan guci pertama ke dalam mulut Si Jegur. Guci itu tampak sedikit lebih berat dari biasanya, dan mengeluarkan desisan samar saat dimasukkan. Mbah Karto menyalakan sumbu panjang dengan obor yang menyala ragu-ragu.
+
+Sumbu mendesis, merayap mendekati lubang sulut Si Jegur. Warga menahan napas. Pak Broto akhirnya mengakhiri pidatonya dengan pekikan, "MERDEKA... eh, SELAMAT BERFESTIVAL!"
+
+Yang terjadi selanjutnya bukanlah dentuman keras yang biasa mereka dengar, diikuti lengkungan parabola anggun sebuah guci asinan. Alih-alih, terjadi serangkaian bunyi *'plop-plop-keretak-DHUARRR!'* yang membingungkan. Si Jegur tidak melontarkan satu guci. Ia malah memuntahkan semburan dahsyat berisi ribuan potongan timun, wortel, cabai rawit, dan entah sayuran apa lagi, yang melesat ke segala arah seperti confetti dalam pesta ulang tahun dewa kehancuran yang sedang bersin. Hujan asinan turun deras, melapisi warga, rumah, pohon kelapa, bahkan seekor kerbau yang kebetulan lewat dengan lapisan cuka dan sayuran berwarna-warni. Lapangan desa dalam sekejap berubah menjadi salad raksasa yang berantakan.
+
+### Pengungkapan yang Lebih Aneh dari Kejadiannya
+
+Setelah kepanikan awal (yang lebih banyak diisi tawa tertahan dan upaya menyelamatkan potongan acar favorit dari rambut tetangga) mereda, investigasi dadakan pun digelar. Semua mata tertuju pada Mbah Karto.
+
+"Mbah," kata Pak Broto, sambil membersihkan irisan bengkuang dari telinganya, "Apa yang Mbah masukkan ke asinan itu? Rasanya... sedikit... meledak-ledak?"
+
+Mbah Karto, dengan wajah bingung, membuka buku catatannya. "Saya hanya ikut resep, Pak Kades. Tambah sedikit... 'penyedap rasa spesial' warisan leluhur. Katanya biar ada *tendangan*-nya." Ia menunjuk satu baris di halaman resep asinan yang bertuliskan: *'Tambahkan sejumput bubuk hitam halus untuk aroma smoky yang khas'*. Di bawahnya, dengan tulisan yang berbeda tapi sama-sama sulit dibaca, ada catatan kecil: *'PS: Jangan dipakai dekat api!'*. Ternyata, Mbah Karto tanpa sadar telah menciptakan asinan dengan kadar eksplosif rendah.
+
+Namun, itu belum menjelaskan semburan mirip confetti. Saat itulah Joko angkat bicara, sambil menyeringai lebar. "Sebenarnya, Pak, Mbah," katanya, mengeluarkan sebuah remote kontrol kecil dari sakunya, "Saya pikir festival ini butuh sedikit *pizzazz*. Jadi, saya pasang pelontar confetti bertenaga pegas di dalam laras Si Jegur. Saya isi dengan potongan kertas warna-warni tadinya. Tapi sepertinya tekanan dari... uh... *asinan bertenaga* Mbah Karto memicu pelontarnya lebih awal dan mencabik-cabik isinya jadi proyektil sayuran."
+
+Keheningan melanda lapangan, hanya dipecah oleh suara kerbau yang masih sibuk menjilati acar dari punggungnya sendiri. Pak Broto memandang Joko, lalu Mbah Karto, lalu ke lapangan yang kini mirip medan perang salad. Akhirnya, ia tersenyum lebar.
+
+"Luar biasa!" serunya. "Festival tahun ini benar-benar tak terlupakan! Penuh kejutan, penuh warna, dan... sangat interaktif! Ini adalah inovasi tradisi!"
+
+Mbah Karto manggut-manggut, sudah memikirkan potensi bisnis "Asinan Petasan Si Jegur". Joko hanya mengangkat bahu, dihukum membersihkan lapangan, tapi otaknya sudah merancang ide untuk tahun depan yang melibatkan ketapel raksasa dan durian. Tradisi Lontaran Asinan Keberuntungan di Sukamundur tidak hanya selamat, tapi berevolusi menjadi sesuatu yang jauh lebih absurd dan, sejujurnya, sedikit lebih berbahaya. Tapi hei, setidaknya tidak membosankan.
+
+---
+**Illustration:** "A whimsical, chaotic village festival scene. An antique bronze cannon ('Si Jegur') is firing a massive, colorful explosion of pickled vegetables (cucumbers, carrots, chilies) like confetti into the air. Villagers in traditional clothes are running around laughing and covered in bits of pickles. In the foreground, an old man with thick glasses (Mbah Karto) proudly holds a bubbling jar of pickles next to a young man (Joko) holding a ridiculously large wrench and a small remote control, both looking slightly mischievous. A village chief (Pak Broto) stands on a makeshift podium made of sacks, beaming proudly amidst the vegetable shower, with a slice of cucumber stuck to his forehead. The overall style should be comical, slightly surreal, and vibrant, capturing the Douglas Adams-esque absurdity."

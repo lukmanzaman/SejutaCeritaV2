@@ -1,0 +1,34 @@
+# Logam Mulia Basah Kuyup
+
+## Tentang Tetangga dan Tekanan Barometrik
+
+Agnes Periwinkle memegang higrometer digitalnya seolah-olah itu adalah artefak suci yang baru saja digali dari makam firaun yang sangat peduli pada kelembapan. Angka di layar berkedip: 98%. "Ah," desahnya puas, "kondisi sempurna untuk sporulasi *Bryum argenteum* di gnome nomor tiga." Gnome nomor tiga, yang bernama Cecil, memang tampak lebih hijau pagi itu, sehijau iri hati seorang bankir yang baru saja melihat laporan bonus koleganya.
+
+Kehidupan Agnes berjalan dalam siklus kelembapan yang teratur dan pengamatan meteorologi skala mikro di kebun belakangnya. Namun, keteraturan ini sering kali terganggu oleh anomali yang tinggal di sebelah: Barnaby Klump. Barnaby adalah pria yang baik hati, jika sedikit... tidak sinkron dengan frekuensi realitas standar. Sumber utama ketidaksinkronan ini sering kali bertengger di kepalanya.
+
+Hari itu, awan menggantung rendah seperti perut paus kekenyangan plankton. Tetesan pertama jatuh dengan suara 'plink' yang nyaring di atas tutup tempat sampah aluminium Agnes, sebuah suara yang biasanya menandakan dimulainya prosedur evakuasi darurat untuk koleksi sukulennya. Tapi sebelum Agnes sempat meraih terpal anti-airnya, pemandangan di halaman sebelah menarik perhatiannya. Barnaby Klump keluar dari pintu belakangnya, mengenakan jas hujan kuning cerah yang membuatnya tampak seperti kenari raksasa, dan di atas kepalanya... benda itu.
+
+Mahkota. Bukan mahkota mainan dari plastik murahan, tapi sebuah benda logam berkilauan yang rumit, bertatahkan batu-batu yang tampak mencurigakan seperti kaca berwarna mahal, dan memiliki tonjolan-tonjolan runcing yang bisa membuat elang botak berpikir dua kali sebelum mendarat. Barnaby mewarisinya dari Paman Aloysius, seorang pria yang menghabiskan masa pensiunnya mencoba membuktikan bahwa tupai adalah agen rahasia pemerintah yang menyamar. Mahkota itu, menurut surat wasiat Paman Aloysius, "harus diudarakan secara berkala, terutama saat tekanan barometrik mengalami fluktuasi signifikan." Barnaby menanggapi instruksi ini dengan keseriusan yang biasanya hanya diberikan pada peringatan kedaluwarsa produk susu.
+
+## Ritual Gerimis dan Resonansi Aneh
+
+Hujan kini turun deras, bukan lagi 'plink' tapi 'gedebuk-gedebuk' ritmis yang membuat selokan bernyanyi opera tenor. Barnaby berdiri di tengah hamparan rumputnya yang terawat sempurna, kepala mendongak, membiarkan air hujan membasuh mahkota berkilaunya. Dia mulai bergerak. Bukan menari, lebih seperti... interpretasi antusias terhadap gerakan molekul air yang tidak teratur. Satu langkah maju yang goyah, putaran pelan, sedikit lompatan yang hampir membuatnya kehilangan keseimbangan.
+
+Agnes, dari balik jendela ruang tamunya yang berembun, mengamati dengan campuran antara kengerian seorang ahli hortikultura dan keingintahuan seorang ilmuwan amatir. "Luar biasa," gumamnya, bukan pada tarian Barnaby, tapi pada fakta bahwa pria itu tampaknya tidak peduli pada potensi korosi logam mulia akibat paparan air H2O yang tidak terdistilasi. Dia mencatat dalam buku observasinya: *Subjek B.K. menunjukkan perilaku bermain air yang tidak lazim saat mengenakan perhiasan kepala berisiko tinggi. Hipotesis awal: Gangguan sementara akibat perubahan tekanan atmosfer pada lobus temporal.*
+
+Tapi kemudian, sesuatu yang aneh terjadi. Mahkota itu, yang tadinya hanya berkilau basah, mulai mengeluarkan dengungan rendah. Sangat rendah, nyaris tak terdengar di tengah deru hujan, tapi Agnes, yang telinganya terlatih menangkap bisikan jamur kuping yang baru tumbuh, mendengarnya. Dengungan itu berfluktuasi nadanya seiring dengan intensitas hujan. Dan batu-batu di mahkota itu... apakah mereka tampak sedikit lebih terang? Mungkin hanya pantulan cahaya dari genangan air, pikir Agnes, mencoba mempertahankan rasionalitas ilmiahnya.
+
+Barnaby, tampaknya tidak menyadari (atau mungkin justru *karena* menyadari) dengungan itu, meningkatkan intensitas gerakannya. Dia sekarang melakukan sesuatu yang mirip dengan cha-cha yang sangat canggung dengan genangan air sebagai pasangan dansanya. Seekor kucing liar yang sedang berteduh di bawah semak-semak Agnes menatap Barnaby dengan ekspresi yang jelas-jelas mengatakan, "Dan mereka bilang *aku* yang aneh."
+
+## Penjelasan Ilmiah yang Kurang Memuaskan
+
+"Mungkin semacam resonansi piezoelektrik?" Agnes berteori pada Cecil si gnome, yang tetap diam membisu (seperti biasanya). "Atau mungkin paduan logamnya bereaksi secara galvanik dengan mineral dalam air hujan? Paman Aloysius memang terkenal eksentrik dalam pemilihan material." Dia ingat pernah membaca catatan kaki dalam surat wasiat Paman Aloysius yang menyebutkan bahwa mahkota itu dibuat oleh "seorang pandai besi Wallachia yang buta sebelah dan memiliki teori aneh tentang frekuensi logam dan cuaca." Saat itu, Agnes menganggapnya sebagai bualan orang tua. Sekarang... dia tidak begitu yakin.
+
+Tiba-tiba, dengungan itu berhenti. Hujan mulai mereda menjadi gerimis halus. Barnaby berhenti bergerak, berdiri tegak, dan menghela napas panjang penuh kepuasan, seolah baru saja menyelesaikan tugas kosmik yang sangat penting. Dia melepas mahkota itu dengan hati-hati, mengeringkannya dengan saputangan besar bermotif bebek, dan masuk kembali ke rumahnya, meninggalkan jejak kaki basah dan keheningan yang sedikit membingungkan.
+
+Agnes menatap halaman kosong Barnaby, lalu kembali ke higrometernya. 99%. Dia mencatat lagi: *Fenomena auditif dan visual teramati pada artefak kepala subjek B.K. selama periode curah hujan tinggi. Korelasi dengan fluktuasi tekanan barometrik dan komposisi mineral air hujan perlu diteliti lebih lanjut. Kemungkinan keterlibatan paduan logam non-standar sangat tinggi. Perlu meminjam spektrometer massa.*
+
+Dia menghela napas. Mungkin lebih mudah menerima bahwa tetangganya memang sedikit aneh dan mahkotanya mungkin hanya... mahkota. Tapi di mana kesenangan ilmiahnya dalam penjelasan sesederhana itu? Dia melirik Cecil. "Besok," katanya pada gnome itu, "kita akan menganalisis sampel air hujan dari halaman sebelah. Diam-diam, tentu saja." Cecil, seperti biasa, tampak setuju dalam keheningan hijaunya yang lembap. Di dunia yang penuh ketidakpastian, setidaknya pertumbuhan lumut masih bisa diandalkan. Dan tetangga aneh dengan mahkota berdengung, rupanya.
+
+---
+**Illustration:** "A man in a bright yellow raincoat and a ridiculously ornate, slightly glowing crown dancing awkwardly in a heavy downpour in a suburban backyard. A woman peers out from a nearby window, holding a digital hygrometer and looking scientifically perplexed. A garden gnome wearing a tiny tin foil hat watches the scene with stoic silence. The style should be quirky and cartoonish, reminiscent of British humour illustrations."

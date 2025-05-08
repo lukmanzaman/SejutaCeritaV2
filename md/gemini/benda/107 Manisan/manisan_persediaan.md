@@ -1,0 +1,48 @@
+# Krisis Gula Gula Kota Garam
+
+## Awal Mula Kegelisahan Karamel
+
+Kota Garam Sari, sebuah anomali geografis dan leksikal, sedang berada di ambang bencana yang lebih lengket dari karamel tumpah di hari yang panas. Namanya memang menipu. Alih-alih menjadi pusat industri garam atau destinasi spa air asin, Garam Sari justru memiliki obsesi kolektif yang nyaris patologis terhadap segala sesuatu yang manis. Permen, kue, cokelat, sirup, madu—jika mengandung gula lebih banyak dari udara yang mereka hirup, penduduk Garam Sari akan memujanya. Dan kini, pujaannya menghilang.
+
+Persediaan manisan kota, yang diatur (atau lebih tepatnya, *salah* diatur) oleh Departemen Pengelolaan Persediaan Manisan Nasional (DPPMN) cabang Garam Sari, dilaporkan menipis dengan kecepatan yang mengkhawatirkan. Bukan sekadar menipis seperti kesabaran menunggu antrean di kantor pos, tapi menipis seperti rambut di kepala pria paruh baya yang baru saja menemukan tagihan kartu kreditnya. Kepanikan pun merebak lebih cepat dari gosip di arisan ibu-ibu.
+
+Di tengah kekacauan inilah kita menemukan Budi Pektay. Budi bukanlah pahlawan. Dia bahkan bukan protagonis yang menarik. Dia adalah pegawai rendahan di DPPMN, Divisi Dokumentasi dan Pengarsipan Formulir Permintaan Permen Jahe (Sub-seksi C). Pekerjaannya sehari-hari melibatkan pemindahan tumpukan kertas dari satu sisi meja ke sisi lain, sesekali mengutuk mesin fotokopi yang sepertinya memiliki dendam pribadi padanya. Namun, takdir (atau lebih tepatnya, kesalahan administrasi) punya rencana lain untuk Budi.
+
+## Investigasi yang Lebih Kusut dari Benang Layangan
+
+Karena Kepala Departemen, Pak Kardi, sedang sibuk menghadiri seminar tiga hari tentang "Optimalisasi Penggunaan Stapler dalam Konteks Krisis Suplai Gula Tingkat Regional", dan wakilnya sedang cuti sakit (diduga karena overdosis gula kapas pada pesta ulang tahun keponakannya), tugas penyelidikan kasus hilangnya manisan ini secara ajaib mendarat di meja Budi. Atau lebih tepatnya, memo penugasan itu terselip di antara Formulir 7B/Lampiran 3 (Permohonan Penggantian Bola Lampu Ruang Arsip) dan katalog terbaru diskon penjepit kertas.
+
+Budi, dengan semangat setara keong mabuk, memulai investigasinya. Tempat pertama yang ia kunjungi adalah toko manisan tertua di kota, "Manisan Abadi Nyonya Laksmi". Nyonya Laksmi, seorang wanita sepuh yang matanya berkilat-kilat seperti permen keras dan berbicara dalam perumpamaan yang membingungkan, hanya berkata, "Angin membawa bisikan tebu, Tuan Muda. Tapi kadang, angin hanya meniup debu dari rak yang kosong." Budi mencatatnya di formulir investigasi Bagian 3, sub-bagian "Keterangan Saksi Tidak Langsung/Metaforis".
+
+Selanjutnya, Budi mencoba menemui kelompok aktivis "Gigi Sehat, Hidup Nikmat", sebuah organisasi anti-manisan yang anehnya tidak merayakan krisis ini. Pemimpin mereka, seorang pria kurus dengan tatapan fanatik bernama Surya Gigih, justru tampak lebih muram dari biasanya. "Ini bencana!" serunya. "Tanpa godaan manisan, bagaimana kami bisa membuktikan kekuatan tekad kami? Bagaimana kami bisa merasa superior secara moral? Ini menghancurkan tujuan hidup kami!" Budi memutuskan untuk tidak memasukkan ini ke dalam laporan, khawatir akan memerlukan formulir tambahan untuk analisis psikologis.
+
+Sementara itu, kantor DPPMN sendiri lebih kacau dari dapur setelah pesta anak-anak. Pak Kardi, yang entah bagaimana berhasil kembali lebih awal dari seminarnya (diduga karena kehabisan *slide* presentasi tentang jenis-jenis staples), segera mengadakan rapat darurat. Agenda utamanya: menentukan warna kertas memo yang paling tepat untuk menyebarkan informasi krisis agar tidak menimbulkan kepanikan berlebih. Setelah perdebatan sengit selama empat jam antara "Kuning Menenangkan" dan "Biru Otoritatif", mereka memutuskan untuk membentuk panitia khusus guna meneliti dampak psikologis warna kertas pada persepsi krisis suplai gula.
+
+Di tengah semua ini, Budi terus menggali. Dia menemukan laporan inventaris DPPMN yang luar biasa rumit dan penuh anomali. Salah satu yang paling membingungkan adalah entri yang selalu muncul di setiap laporan bulanan: "Satu Toples Manisan Misterius Tak Teridentifikasi". Tidak ada deskripsi, tidak ada lokasi, tidak ada tanggal akuisisi. Hanya nama itu, tercetak tebal, seolah menantang siapa pun yang berani mempertanyakan keberadaannya. Budi pernah bertanya pada seniornya, dan jawabannya hanya, "Oh, itu? Itu *selalu* ada di sana. Jangan dipikirkan."
+
+## Cahaya di Ujung Terowongan (yang Ternyata Lampu Mesin Fotokopi)
+
+Kepanikan di Garam Sari mencapai puncaknya. Harga permen lolipop di pasar gelap meroket. Terjadi kerusuhan kecil di depan pabrik sirup mapel karena isu penimbunan (yang ternyata hanya truk pengiriman yang mogok). Teori konspirasi semakin liar: ada yang bilang ini ulah kartel brokoli internasional, ada yang menyalahkan medan magnet bumi yang bergeser, ada pula yang yakin ini hukuman karena kota itu berani menamai dirinya Garam Sari padahal jelas-jelas lebih cocok dinamai Gula Jawa.
+
+Budi, yang semakin frustrasi dan sangat membutuhkan secangkir teh manis (ironisnya), kembali ke mejanya yang penuh tumpukan kertas. Dia memutuskan untuk melakukan satu-satunya hal yang dia kuasai: mengisi formulir. Kali ini, Formulir Keluhan Kinerja Inventaris Elektronik (Formulir 99-Z). Saat dia mengetik keluhannya tentang bagaimana sistem inventaris lebih lambat dari siput yang sedang meditasi, jarinya terpeleset di *keyboard* yang lengket (mungkin bekas tumpahan limun).
+
+Entah kombinasi tombol apa yang dia tekan – mungkin Alt+Ctrl+Permen Kapas atau Shift+Tab+Gula Aren – layar komputernya berkedip liar. Grafik pai, diagram batang, dan angka-angka menari-nari seperti sedang disko. Lalu, semuanya kembali normal. Tapi ada yang berbeda. Sangat berbeda.
+
+Di layar inventaris, angka-angka yang tadinya menunjukkan "NOL BESAR" atau "MINUS TAK TERHINGGA" (sistem ini memang punya selera humor yang gelap), kini menampilkan jumlah yang masuk akal. Gudang A: 500 peti permen keras. Gudang B: 2.000 karung gula pasir. Gudang C: Entah berapa juta butir cokelat meses. Persediaan manisan kota tidak pernah hilang.
+
+Budi menatap layar, lalu menatap formulir keluhannya, lalu kembali menatap layar. Dia tidak mengerti.
+
+Kemudian, matanya tertuju pada satu baris di bagian bawah log sistem yang baru muncul: `Error Code 404: Manisan Not Found - Resolved by User Input Sequence 'ASDFGHJKL-Manis!'. Weather Module Override Activated. Initiating Inventory Recalculation.` Di bawahnya lagi, ada catatan kecil: `Item 'Satu Toples Manisan Misterius Tak Teridentifikasi' status changed to 'System Default Placeholder - Ignore'.`
+
+Ternyata, krisis ini disebabkan oleh *bug* spektakuler dalam sistem inventaris DPPMN. Sistem yang dirancang oleh seorang programmer lepas yang dibayar separuh harga dengan janji pasokan permen jelly seumur hidup ini memiliki fitur aneh: setiap kali sensor cuaca eksternal mendeteksi awan mendung dengan tingkat kelembapan di atas 78,3%, sistem akan secara otomatis menandai *seluruh* inventaris manisan sebagai "kosong" – mungkin sebagai tindakan pencegahan agar permen tidak melempem, atau mungkin programmernya hanya iseng. Entri "Satu Toples Manisan Misterius Tak Teridentifikasi" hanyalah *placeholder* sistem yang salah diterjemahkan oleh birokrat literal menjadi item nyata. Dan Budi, dengan ketidaksengajaannya yang brilian, berhasil memasukkan semacam kode *override* darurat saat jarinya terpeleset.
+
+## Kembalinya Rasa Manis (dan Birokrasi)
+
+Berita "kembalinya" persediaan manisan menyebar lebih cepat dari lelehan es krim di trotoar. Budi Pektay, si pegawai rendahan, mendadak dielu-elukan sebagai pahlawan. Pak Kardi memberinya penghargaan "Pegawai Paling Proaktif dalam Resolusi Krisis Gula Non-Eksistensial Tingkat Kota". Tentu saja, tidak ada yang benar-benar mengerti apa yang terjadi. Penjelasan resmi DPPMN adalah "terjadi anomali logistik sementara yang berhasil diatasi melalui sinergi interdepartemental dan pendekatan proaktif berbasis data"—kalimat yang tidak berarti apa-apa tapi terdengar sangat penting.
+
+Kehidupan di Garam Sari kembali normal, yang artinya kembali pada obsesi manis yang tidak sehat dan birokrasi yang membingungkan. Pak Kardi segera memerintahkan pembuatan formulir baru (Formulir 101-X: Prosedur Pencegahan Anomali Inventaris Akibat Faktor Klimatologis Tak Terduga) yang lima kali lebih rumit dari sebelumnya.
+
+Budi kembali ke mejanya, kini dengan tumpukan formulir yang lebih tinggi. Dia menatap keluar jendela, melihat warga Garam Sari kembali mengantre dengan gembira di toko-toko manisan. Dia menghela napas, lalu diam-diam membuka laci mejanya. Di dalamnya, tersimpan persediaan pribadinya: sebungkus permen karet rasa buah-buahan tropis. Sesuatu yang tidak pernah ia laporkan dalam sistem inventaris mana pun. Kadang, solusi paling manis adalah yang paling sederhana. Dan yang paling dirahasiakan.
+
+---
+**Illustration:** "A chaotic office scene in the 'Department of National Confectionery Supply Management'. An overwhelmed, ordinary-looking clerk (Budi Pektay) sits at a desk overflowing with bizarrely labeled forms like 'Ginger Candy Request Form 7B/Appendix 3'. In the background, eccentric bureaucrats are having a heated debate over the color of memo paper (one holding a bright yellow sheet, another a stern blue one) while a complex, nonsensical flowchart about sugar logistics covers a wall. A single, mysterious, empty glass jar labeled 'One Unidentified Mysterious Candy Jar' sits prominently on a shelf, glowing faintly. The overall mood is absurd bureaucratic comedy."

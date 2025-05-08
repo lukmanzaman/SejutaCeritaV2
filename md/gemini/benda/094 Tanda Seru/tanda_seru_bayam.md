@@ -1,0 +1,58 @@
+# Perkara Genting Sayuran Hijau Berdaun
+
+## Di Mana Sebuah Memo Memulai Segalanya (Atau Tidak Juga)
+
+Barnaby Flutterwing menjalani hidup yang bisa digambarkan sebagai "cukup". Cukup datar, cukup rutin, dan cukup bebas dari kejutan-kejutan yang tidak perlu, seperti invasi alien skala kecil atau penemuan bahwa kucing peliharaannya sebenarnya adalah agen rahasia dari dinasti Feline yang terlupakan. Pekerjaannya di Divisi Arsip Pengarsipan Dokumen Terarsip, sebuah departemen yang namanya saja sudah cukup membuat orang menguap, melibatkan pemindahan tumpukan kertas dari satu rak berdebu ke rak berdebu lainnya. Ini adalah pekerjaan yang membutuhkan tingkat kesabaran seorang biksu Zen dan antusiasme sebongkah batu sedimen.
+
+Hari itu, bagaimanapun, ketenangan sedimen Barnaby terusik. Sebuah memo internal mendarat di mejanya dengan bunyi *plop* yang lebih dramatis dari biasanya. Memo itu berasal dari Agnes Periwinkle, Kepala Departemen Korespondensi, Komunikasi, dan Koreksi Tanda Baca – sebuah jabatan yang dia emban dengan keseriusan seorang jenderal yang merencanakan invasi benua. Judul memo itu, dicetak tebal dan digarisbawahi tiga kali, berbunyi: "PERIHAL: PENYALAHGUNAAN TANDA SERU YANG MENGANCAM INTEGRITAS PERADABAN KITA!!!".
+
+Isi memo tersebut merupakan rentetan kalimat panjang yang menguraikan bahaya penggunaan tanda seru yang sembrono, gegabah, dan, menurut Agnes, "secara moral tercela". Ironisnya, setiap kalimat dalam memo itu diakhiri dengan tanda seru, bahkan kalimat-kalimat yang jelas-jelas merupakan pertanyaan atau pernyataan datar. Contohnya: "Apakah Anda menyadari dampak psikologis dari tanda seru yang tidak pada tempatnya pada pikiran bawah sadar kolektif kita!". Atau, "Studi terbaru (yang saya lakukan sendiri di waktu makan siang) menunjukkan korelasi langsung antara penggunaan tanda seru berlebihan dan penurunan kualitas teh di pantry!". Barnaby membaca memo itu dua kali, mencoba memahami apakah ini semacam lelucon meta-tekstual yang canggih atau Agnes benar-benar kehilangan akal sehatnya. Dia memutuskan kemungkinan kedua lebih masuk akal, mengingat reputasi Agnes yang mampu mendeteksi koma yang salah tempat dari jarak dua puluh meter.
+
+## Konspirasi Klorofil dan Interpunksi
+
+Beberapa hari kemudian, suasana di kantor menjadi lebih aneh dari biasanya. Dimulai dengan desas-desus di sekitar mesin pendingin air (yang sering mengeluarkan suara seperti paus terdampar) tentang lonjakan misterius dalam konsumsi bayam di kantin. Bayam, sayuran hijau berdaun yang biasanya hanya disentuh oleh karyawan yang sedang diet ketat atau mereka yang kalah taruhan, tiba-tiba menjadi primadona. Salad bayam ludes terjual sebelum jam makan siang berakhir. Sup krim bayam menjadi menu andalan. Bahkan ada eksperimen kuliner yang mengerikan bernama "Es Krim Rasa Bayam Manis Pedas" yang untungnya segera ditarik dari peredaran setelah menyebabkan beberapa kasus cegukan berkepanjangan.
+
+Secara bersamaan, terjadi epidemi penggunaan tanda seru yang salah dalam komunikasi email internal. Email-email yang seharusnya berisi laporan penjualan kuartalan yang membosankan kini dipenuhi tanda seru di tempat-tempat yang paling tidak terduga. "Berikut adalah laporan penjualan bulan lalu!". "Mohon segera ditindaklanjuti!". "Saya akan mengambil cuti besok!". Seolah-olah seluruh korps karyawan tiba-tiba memutuskan bahwa setiap pernyataan, sekecil apa pun, adalah pengumuman yang paling mendebarkan dalam sejarah umat manusia.
+
+Agnes Periwinkle, tentu saja, tidak tinggal diam. Dengan mata menyipit penuh kecurigaan dan pensil merah tergenggam erat seperti belati, dia mulai menghubungkan kedua fenomena tersebut. "Ini bukan kebetulan, Flutterwing!" desisnya pada Barnaby suatu sore, menyudutkannya di dekat rak arsip kasus pajak tahun 1987 yang sangat tidak menarik. "Bayam! Tanda seru! Ada hubungan gelap di sini! Aku bisa merasakannya di ujung saraf tata bahasaku!"
+
+Barnaby, yang satu-satunya hubungan gelap yang dia ketahui adalah antara dirinya dan mesin fotokopi yang sering macet, hanya bisa mengangguk bingung. Entah bagaimana, dia mendapati dirinya secara tidak resmi direkrut sebagai asisten penyelidik dalam "Operasi Klorofil-Interpunksi", nama sandi yang diciptakan Agnes sendiri. Tugas pertamanya adalah mengamati pola makan siang kolega dan mencatat frekuensi penggunaan tanda seru dalam email mereka setelah mengonsumsi bayam. Itu adalah pekerjaan yang bahkan lebih membosankan daripada mengarsipkan arsip, tetapi tatapan mata Agnes yang membara membuatnya tidak berani menolak.
+
+## Sang Profesor dan Hipotesis Hijau Daun
+
+Untuk menambah lapisan keabsurdan pada situasi yang sudah cukup absurd ini, Agnes memutuskan untuk memanggil seorang ahli. Bukan sembarang ahli, tetapi Profesor Quentin Quibble, seorang ahli linguistik semi-pensiunan yang terkenal karena teorinya yang, katakanlah, "tidak konvensional". Profesor Quibble pernah menerbitkan sebuah makalah yang mengklaim bahwa aksen daerah tertentu sebenarnya disebabkan oleh paparan medan magnetik dari jenis keju lokal.
+
+Profesor Quibble tiba di kantor dengan mengenakan setelan tweed yang sedikit kusut dan membawa tas kulit yang menggembung penuh buku-buku dengan judul seperti "Semiotika Sayuran" dan "Pengaruh Fonetik Akar Bit pada Struktur Kalimat Kompleks". Setelah mendengarkan penjelasan Agnes yang penuh semangat (dan tanda seru), Profesor Quibble mengelus-elus janggutnya yang tipis dan mengemukakan hipotesisnya.
+
+"Hmm, sangat menarik! Sangat menarik!" gumamnya. "Saya menduga kita sedang berhadapan dengan fenomena resonansi psiko-linguistik yang dipicu oleh senyawa spesifik dalam *Spinacia oleracea*! Bayam, Anda tahu! Kemungkinan besar, getaran sub-sonik yang dipancarkan oleh klorofil saat proses pencernaan mengganggu lobus temporal bagian kiri, area otak yang bertanggung jawab atas pemrosesan nuansa tanda baca! Ini menyebabkan dorongan tak terkendali untuk menggunakan tanda seru sebagai katarsis linguistik!"
+
+Barnaby mencoba memproses informasi ini. Getaran sub-sonik dari klorofil? Mengganggu lobus temporal? Katarsis linguistik? Kedengarannya seperti sesuatu yang akan Anda dengar dari seorang penjual minyak ular di pasar malam antar galaksi. Namun, Agnes tampak sangat terkesan.
+
+Investigasi pun berlanjut dengan semangat baru. Barnaby dan Agnes, kini didampingi Profesor Quibble, mulai melakukan "observasi lapangan" di kantin. Mereka duduk di pojok, berpura-pura membaca laporan anggaran yang sangat tebal, sambil diam-diam mengamati siapa saja yang memesan bayam dan bagaimana ekspresi wajah mereka berubah saat mengunyah. Profesor Quibble bahkan membawa alat aneh yang katanya bisa mendeteksi "fluktuasi energi linguistik" di sekitar pemakan bayam. Alat itu sebagian besar hanya mengeluarkan bunyi *bip* acak dan sesekali menyetrum jari Profesor.
+
+## Perang Dingin di Koridor Kantor
+
+Situasi di kantor semakin memanas, atau mungkin lebih tepatnya, semakin menghijau. Dua faksi utama mulai terbentuk. Di satu sisi adalah "Kaum Ortodoks Tanda Seru", pengikut setia Agnes yang memandang bayam sebagai agen subversif yang mengancam tatanan tata bahasa. Mereka mulai menghindari kantin dan membawa bekal makan siang sendiri, yang isinya dipastikan bebas dari sayuran hijau berdaun.
+
+Di sisi lain adalah "Aliansi Bayam Liberal", sekelompok karyawan yang merasa bahwa makan bayam dan menggunakan tanda seru sesuka hati adalah hak asasi fundamental. Mereka dengan sengaja memesan porsi salad bayam ganda dan mengirim email-email yang penuh dengan tanda seru yang provokatif. "Selamat pagi!!! Semoga harimu menyenangkan!!!" tulis salah satu anggota aliansi dalam email ke seluruh staf, termasuk Agnes.
+
+Perang dingin pun pecah. Memo-memo balasan yang ditulis dengan nada pasif-agresif (dan tentu saja, penuh tanda seru yang disengaja atau tidak disengaja) beredar liar. Mesin fotokopi ditemukan tersumbat oleh sesuatu yang tampak mencurigakan seperti jus bayam. Stapler menghilang secara misterius dari meja anggota Kaum Ortodoks. Barnaby, yang tidak memihak siapa pun dan hanya ingin kembali ke arsipnya yang damai, merasa terjepit di tengah baku tembak tanda baca dan sayuran. Dia bahkan mulai mempertimbangkan untuk mengambil cuti sakit jangka panjang dengan alasan alergi mendadak terhadap udara kantor.
+
+## Ketika Titik Bertemu Seru (Secara Literal)
+
+Puncak krisis terjadi pada suatu Senin pagi yang kelabu. Seluruh sistem email kantor lumpuh total. Bukan karena sabotase bayam, melainkan karena departemen IT akhirnya menemukan sumber masalah yang sebenarnya. Ternyata, semua kekacauan ini disebabkan oleh kombinasi dua faktor yang sangat, sangat biasa.
+
+Pertama, vendor katering baru memang sedang mengadakan promo "Makan Bayam Sepuasnya" selama sebulan untuk memperkenalkan menu sehat mereka. Ini menjelaskan lonjakan konsumsi bayam. Kedua, dan ini adalah kuncinya, pembaruan perangkat lunak email terbaru yang baru saja diinstal memiliki *bug* kecil yang sangat spesifik. Fitur *auto-correct*-nya, dalam upaya yang terlalu bersemangat untuk memperbaiki kesalahan ketik, secara keliru sering mengganti tanda titik (.) di akhir kalimat dengan tanda seru (!), terutama jika kata terakhir dalam kalimat itu mengandung huruf 'a' atau 'm'. Kata seperti "bayam", misalnya. Atau "lapora**n**", "kemudi**an**", "segala**m**ac**am**".
+
+Seluruh teori konspirasi Agnes, hipotesis getaran klorofil Profesor Quibble, perang faksi tanda seru dan bayam – semuanya hanyalah hasil dari paranoia birokratis, imajinasi berlebihan, dan sebuah *bug* pemrograman yang konyol. Tidak ada resonansi psiko-linguistik. Tidak ada ancaman terhadap peradaban. Hanya kesalahan kode sederhana.
+
+## Sebuah Akhir yang Tidak Terlalu Mengejutkan Tapi Cukup Melegakan
+
+Pengungkapan ini disambut dengan keheningan yang canggung di seluruh kantor, diikuti oleh tawa tertahan yang menyebar seperti virus. Agnes Periwinkle, wajahnya memerah padam seperti buah bit (bukan bayam), segera mengajukan permohonan mutasi ke Departemen Pengelolaan Alat Tulis Kantor, di mana ancaman terbesar adalah kehabisan isi stapler.
+
+Profesor Quibble, sedikit kecewa karena teorinya terbantahkan, tetap bersikeras bahwa ada "sesuatu" di balik bayam. Dia kemudian mencoba menerbitkan makalah berjudul "Potensi Interferensi Elektromagnetik Sayuran Berdaun Gelap pada Perangkat Lunak Korporat: Studi Kasus Awal", yang ditolak mentah-mentah oleh setiap jurnal ilmiah (dan bahkan beberapa majalah memasak).
+
+Dan Barnaby Flutterwing? Dia kembali ke dunianya yang tenang di antara rak-rak arsip. Namun, sesuatu telah berubah. Setiap kali dia melihat tanda seru, atau mencium aroma bayam dari kantin, dia merasakan sedikit getaran aneh. Mungkin hanya paranoia sisa, atau mungkin, hanya mungkin, Profesor Quibble tidak sepenuhnya salah. Tapi dia memutuskan lebih baik tidak memikirkannya terlalu dalam. Ada tumpukan dokumen tahun 1988 yang menunggu untuk diarsipkan, dan itu sudah cukup menjadi petualangan baginya hari ini.
+
+---
+**Illustration:** "A chaotic office scene where employees are divided into two factions: one group sternly holding punctuation signs like shields, glaring at the other group who are defiantly eating large bowls of spinach and throwing exclamation marks like confetti. In the middle, a confused man in a slightly-too-small suit (Barnaby) looks bewildered. In the background, a quirky professor fiddles with a bizarre contraption emitting tiny green sparks near a spinach plant. The overall style is whimsical and cartoonishly absurd."

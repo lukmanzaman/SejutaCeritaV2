@@ -1,0 +1,62 @@
+# Balada Folikel Bermagnet dan Separuh Botol Suplemen
+
+Di Kota Gempita Tropis, sebuah kota yang terkenal karena cuacanya yang selalu bimbang antara ingin hujan lebat atau panas menyengat dalam lima menit yang sama, sebuah fenomena baru telah mencengkeram imajinasi (dan kadang-kadang perabotan logam) warganya. Ini bukan soal politik lokal yang rumit atau diskon terbaru di toko swalayan, melainkan hubungan aneh antara asupan zat besi dan gaya potongan rambut. Semuanya dimulai ketika sebuah perusahaan farmasi lokal, Kembang Gula Medika Sejahtera, meluncurkan produk andalan mereka: Pil Magnetik Rambut 'Ferrum Forte Plus Ultra Maxima'.
+
+## ## Awal Mula Kekacauan Ferromagnetik
+
+Profesor Klembak Menyan, seorang ilmuwan lokal dengan spesialisasi di bidang biokimia eksentrik dan hobi mengumpulkan tutup botol langka, adalah orang pertama yang secara tidak sengaja menemukan korelasi aneh ini. Awalnya, beliau hanya mencoba menciptakan suplemen zat besi super-efisien untuk mengatasi masalah anemia laten yang menghantui para pekerja kantoran pemakan mi instan di Kota Gempita Tropis. Rumusannya melibatkan campuran unik dari besi sulfat, ekstrak bayam gunung pilihan, serbuk meteorit halus (karena kedengarannya keren), dan sedikit pemanis buatan rasa durian montong.
+
+Hasilnya di luar dugaan. Pasien uji coba pertama Profesor Klembak, Pak Sobirin, seorang akuntan paruh baya yang rambutnya mulai menipis, melaporkan peningkatan kadar hemoglobin yang signifikan. Namun, ia juga melaporkan efek samping yang tidak terduga: rambutnya yang tersisa tiba-tiba menjadi kaku seperti kawat, sedikit berkilau metalik, dan memiliki daya tarik magnetis yang cukup kuat untuk mengangkat penjepit kertas dari jarak tiga sentimeter. Pak Sobirin juga mengeluh bahwa kompasnya selalu menunjuk ke arah kepalanya, membuat hobinya sebagai navigator amatir menjadi sangat membingungkan.
+
+Profesor Klembak, alih-alih panik, justru melihat peluang. "Eureka!" serunya di laboratoriumnya yang penuh dengan tabung reaksi bernoda dan poster tabel periodik yang ditempel terbalik. "Ini bukan efek samping, ini fitur!" Dengan sedikit penyesuaian dosis dan penambahan aroma lavender sintetis untuk menutupi bau besi samar, lahirlah Ferrum Forte Plus Ultra Maxima. Perusahaan Kembang Gula Medika Sejahtera, yang awalnya skeptis, segera melihat potensi pasarnya ketika beberapa selebgram lokal mulai memamerkan rambut magnetik mereka yang bisa digunakan untuk menempelkan catatan pengingat atau bahkan sebagai antena radio darurat.
+
+## ## Salon Aurora Borealis Minus Utara dan Maestro Sisir Magnetik
+
+Seiring popularitas Ferrum Forte Plus Ultra Maxima yang meroket, industri tata rambut di Kota Gempita Tropis mengalami revolusi. Salon-salon konvensional mendapati gunting dan alat pengeriting mereka sering menempel secara acak ke kepala pelanggan. Ini membuka jalan bagi generasi baru penata rambut yang berspesialisasi dalam menangani folikel bermagnet. Salah satu yang paling terkenal adalah Bambang Keriting Abadi, pemilik Salon Aurora Borealis Minus Utara.
+
+Salon milik Bambang tidak seperti salon biasa. Dindingnya dilapisi bahan anti-magnetik (campuran timah dan adonan dodol garut, menurut rumor). Alat-alatnya pun khusus: gunting keramik anti-lengket, pengering rambut dengan teknologi ion negatif pembalik kutub, dan tentu saja, andalannya: Sisir Magnetik Raksasa 'Penakluk Medan Gaya'. Sisir ini, menurut legenda salon, dibuat dari velg bekas truk tronton yang tersambar petir tiga kali di malam Jumat Kliwon dan kemudian ditempa oleh pandai besi tunarungu yang berkomunikasi hanya melalui ketukan palu.
+
+Bambang sendiri adalah sosok yang tenang dan penuh perhitungan. Dengan kacamata tebal dan celemek kulit yang dipenuhi serpihan logam halus, ia mendekati setiap kepala klien seolah-olah sedang menjinakkan medan gaya kuantum. "Rambut bermagnet ini punya kepribadian," jelas Bambang kepada Bu Warsih Anemia Elegan, salah satu pelanggan setianya. "Ada yang kutub utaranya di poni, ada yang kutub selatannya di jambul. Salah potong sedikit, bisa-bisa seluruh gaya rambutnya kolaps menjadi sanggul acak-acakan yang menarik semua sendok di ruangan."
+
+Bu Warsih menghela napas, menyebabkan beberapa jepit rambut cadangan yang menempel di poninya bergetar. "Itulah masalahnya, Mas Bambang. Sejak minum pil itu, saya tidak bisa lagi dekat-dekat kulkas. Kemarin pintu freezer terbuka sendiri dan sekotak es krim durian jatuh menimpa kucing tetangga. Belum lagi kalau saya emosi, semua koin di dompet suami saya terbang menempel ke kepala saya. Sangat tidak praktis saat arisan."
+
+Bambang mengangguk penuh pengertian. "Tenang, Bu Warsih. Untuk kasus Ibu, saya rekomendasikan gaya 'Pusaran Netral Equatorial'. Potongan ini akan menyeimbangkan medan magnet di sekitar kepala Ibu, mengurangi tarikan pada objek ferromagnetik di bawah satu kilogram. Tapi konsekuensinya, rambut Ibu mungkin akan sedikit berdengung saat bulan purnama."
+
+Bu Warsih menimbang-nimbang. "Berdengung? Seperti nyamuk atau lebih seperti trafo listrik?"
+"Lebih ke arah dengungan puas seekor lebah madu yang baru menemukan ladang bunga matahari," jawab Bambang dengan presisi puitis.
+"Baiklah," putus Bu Warsih. "Asal jangan sampai menarik perhatian tawon saja."
+
+## ## Kompetisi Gaya Rambut Termagnetik Tahunan
+
+Fenomena rambut bermagnet ini mencapai puncaknya dalam Kompetisi Gaya Rambut Termagnetik Tahunan Kota Gempita Tropis (KGRTT-KGT), sebuah ajang bergengsi yang disponsori bersama oleh Kembang Gula Medika Sejahtera dan Perhimpunan Kolektor Magnet Kulkas Lokal. Acara ini diadakan di stadion kota yang telah dimodifikasi khusus dengan lantai berlapis karet tebal dan zona aman bebas logam sejauh 50 meter dari panggung.
+
+Tahun ini, tema kompetisinya adalah "Fauna Fantastis Ferromagnetik". Para kontestan, yang telah berbulan-bulan mengonsumsi Ferrum Forte Plus Ultra Maxima dengan dosis yang diatur ketat (dan berkonsultasi dengan ahli gizi dan ahli fisika), berlomba menciptakan gaya rambut paling spektakuler yang terinspirasi dari hewan, baik nyata maupun mitos, menggunakan sifat magnetik rambut mereka.
+
+Salah satu finalis, Jajang Gulung Dinamo, mencoba menciptakan gaya "Naga Komodo Berkilau". Rambutnya yang panjang dan kaku dibentuk menjadi sisik-sisik metalik yang berkilauan di bawah lampu sorot, dengan beberapa helai di ujungnya dibentuk seperti lidah bercabang yang bisa menarik penjepit kertas kecil yang dilempar juri. Sayangnya, saat ia mencoba menambahkan efek 'semburan api' menggunakan serbuk besi yang ditaburkan dan percikan api kecil (sebuah manuver berisiko tinggi), medan magnetnya secara tidak sengaja menarik mikrofon juri, menyebabkan suara lengkingan feedback yang memekakkan telinga dan diskualifikasi instan.
+
+Finalis lainnya, Siti Kawat Berduri, menampilkan gaya "Landak Laut Elektromagnetik". Ratusan helai rambutnya berdiri tegak lurus, masing-masing ujungnya dihiasi bola logam kecil. Dengan konsentrasi tinggi, Siti berhasil membuat bola-bola itu berputar pelan, menciptakan efek visual yang memukau sekaligus sedikit mengganggu sinyal ponsel penonton di barisan depan. Penampilannya nyaris sempurna, sampai seekor merpati yang kebetulan terbang terlalu rendah tersangkut di salah satu 'duri' rambutnya dan mulai mengepak-ngepak panik, merusak keseluruhan komposisi estetikanya.
+
+Namun, bintang malam itu adalah Bambang Keriting Abadi sendiri, yang memutuskan untuk turun gunung dari salonnya dan ikut berkompetisi. Gayanya, yang diberi nama "Burung Cendrawasih Kutub Utara Menari Aurora", adalah sebuah mahakarya keseimbangan dan kontrol magnetik. Helai-helai rambutnya yang berwarna-warni (hasil sampingan dari interaksi Ferrum Forte dengan pewarna rambut organik berbahan dasar kunyit dan buah bit) melengkung dan mengalir di udara, membentuk siluet burung eksotis yang seolah hidup. Puncaknya adalah ketika Bambang, dengan sedikit anggukan kepala, membuat 'bulu-bulu' rambutnya memancarkan cahaya redup berpola mirip aurora borealis, hasil dari interaksi medan magnet rambutnya dengan partikel debu kosmik halus yang (entah bagaimana) selalu ada di udara Kota Gempita Tropis.
+
+Penonton terkesima. Para juri, yang kini menggunakan megafon setelah insiden mikrofon Jajang, tampak sangat terkesan. Kemenangan sudah di depan mata Bambang.
+
+## ## Intervensi Unggas Tak Terduga dan Akhir yang Lengket
+
+Tepat ketika ketua juri hendak mengumumkan kemenangan Bambang, sebuah peristiwa yang bahkan lebih absurd dari keseluruhan kompetisi terjadi. Langit di atas stadion tiba-tiba menjadi gelap. Bukan karena mendung (meskipun itu juga mungkin terjadi kapan saja di Kota Gempita Tropis), melainkan karena kedatangan ribuan, mungkin puluhan ribu, burung gereja.
+
+Kawanan burung itu terbang dalam formasi pusaran yang rapat, mengeluarkan suara decitan kolektif yang mengalahkan suara sorak-sorai penonton. Mereka tampaknya tertarik oleh sesuatu. Sesuatu yang kuat. Sesuatu yang bersifat magnetis secara massal. Ya, medan magnet gabungan dari rambut para kontestan dan mungkin juga sisa-sisa serbuk besi dari penampilan Jajang yang gagal.
+
+Burung-burung itu berputar semakin rendah, seperti tornado berbulu. Kemudian, dengan presisi yang menakutkan, mereka menukik. Bukan untuk menyerang, melainkan seolah-olah sedang melakukan misi pengambilan terkoordinasi. Dalam sekejap, mereka menyambar semua benda berkilau di area panggung: trofi emas berbentuk sisir raksasa, medali perak bergambar magnet tapal kuda, bahkan wig platinum milik salah satu juri yang ternyata mengandung kawat penyangga.
+
+Yang paling tragis bagi Bambang, kawanan burung itu juga tampak sangat tertarik pada kilauan metalik gaya rambut "Burung Cendrawasih Kutub Utara Menari Aurora" miliknya. Beberapa ratus burung hinggap di mahakaryanya, mengira itu adalah sarang kolektif paling mewah yang pernah mereka lihat. Gaya rambut Bambang yang tadinya anggun kini lebih mirip gumpalan sarang burung raksasa yang berdecit.
+
+Kompetisi berakhir dalam kekacauan. Panitia mencoba mengusir burung-burung itu dengan suara keras dan semprotan air, tetapi kawanan itu terlalu banyak dan terlalu terpesona oleh medan magnet. Akhirnya, burung-burung itu terbang pergi secepat mereka datang, membawa serta semua hadiah dan meninggalkan panggung yang penuh dengan bulu, kotoran burung, dan para kontestan yang rambutnya kini lebih mirip instalasi seni abstrak yang gagal.
+
+Bambang Keriting Abadi hanya bisa menatap nanar ke langit, merasakan beberapa burung gereja kecil masih mencoba bersarang di dekat telinganya. Ia tidak memenangkan trofi, tetapi ia mendapatkan cerita yang jauh lebih absurd untuk diceritakan kepada pelanggannya.
+
+Di sudut lain stadion, Profesor Klembak Menyan mencatat dengan antusias di buku catatannya. "Menarik," gumamnya. "Interaksi tak terduga antara medan magnet folikular tingkat tinggi dengan avifauna urban. Mungkin ada potensi untuk suplemen baru? Ferrum Forte Plus Ultra Maxima versi 'Pengusir Hama Burung'?" Ide-ide baru mulai bermekaran di kepalanya, sama liarnya dengan gaya rambut para kontestan beberapa saat yang lalu.
+
+Kehidupan di Kota Gempita Tropis kembali normal, atau setidaknya senormal mungkin di kota di mana orang mungkin perlu memeriksa ramalan cuaca dan medan magnet sebelum memutuskan gaya rambut hari itu. Penjualan Ferrum Forte Plus Ultra Maxima sedikit menurun setelah insiden burung, tetapi segera pulih ketika Kembang Gula Medika Sejahtera meluncurkan varian baru: "Ferrum Forte Lite - Magnetisme Rendah, Gaya Rambut Lebih Jinak, Dijamin 90% Bebas Insiden Unggas". Dan di Salon Aurora Borealis Minus Utara, Bambang Keriting Abadi kini menambahkan layanan baru: "Detangling Profesional Pasca-Invasi Burung", dengan sedikit biaya tambahan untuk menghilangkan aroma khas unggas. Karena di Kota Gempita Tropis, bahkan masalah rambut paling aneh pun harus dihadapi dengan gaya dan sedikit humor magnetis.
+
+---
+**Illustration:** "A chaotic scene at an outdoor hair competition stage. In the center, a hairdresser (Bambang) with an elaborate, metallic, aurora-like hairstyle resembling a bird of paradise is covered in dozens of small, chirping sparrows trying to nest in his hair. Other contestants nearby have equally bizarre magnetic hairstyles (one shaped like a spiky sea urchin, another like a droopy dragon) looking dismayed. In the air, a swirling vortex of thousands more sparrows flies away, carrying shiny objects like a large golden comb trophy and a judge's platinum wig. The setting is a tropical city stadium with palm trees visible beyond the stands, under a sky that looks both sunny and about to rain."

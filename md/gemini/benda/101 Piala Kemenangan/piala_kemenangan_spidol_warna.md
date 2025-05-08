@@ -1,0 +1,106 @@
+# Trofi Berkilau dan Misteri Spidol Magenta
+
+Republik Glumph dikenal karena banyak hal yang membingungkan, tetapi yang paling utama adalah dedikasinya pada Olahraga Nasional Paling Statis Sedunia: Bersepeda Stasioner Sinkron Sambil Melantunkan Puisi Langka (BSSSSMPL). Puncak dari olahraga ini adalah perebutan Piala Kemenangan Gemilang Warna-Warni Agung, sebuah trofi yang konon bisa berubah warna sesuai emosi pemenang, asalkan emosi tersebut diselaraskan dengan benar menggunakan Spidol Spektral Harmonis. Kisah ini mengikuti sang juara bertahan, Brenda Klembak, dan penantangnya, Rudolfo Glimmer, dalam pertarungan sengit yang melibatkan lebih banyak spidol daripada yang masuk akal.
+
+## Republik Glumph dan Olahraga Paling Statis di Dunia
+
+Republik Glumph adalah negeri yang aneh. Bukan aneh dalam artian gunungnya terbalik atau sungainya mengalir ke hulu (meskipun ada rumor tentang Distrik Tujuh), tetapi aneh dalam apresiasinya terhadap keheningan yang terorganisir. Di Glumph, kompetisi lari dianggap terlalu gegabah, sepak bola terlalu riuh, dan catur? Terlalu banyak pergerakan mendadak. Karena itulah, Profesor Agamemnon Splork, seorang visioner lokal dengan kecenderungan pada jaket lab yang sedikit ternoda tinta, menciptakan BSSSSMPL.
+
+Konsepnya sederhana namun pelaksanaannya rumit. Peserta duduk di sepeda stasioner yang dimodifikasi khusus—sepeda yang tidak bergerak seinci pun, tentu saja. Mereka harus mengayuh dengan irama yang ditentukan (biasanya sangat lambat, seperti detak jantung kura-kura yang sedang bermeditasi), menjaga sinkronisasi sempurna dengan peserta lain (jika ada kompetisi tim, yang bahkan lebih lambat dan statis), sambil melantunkan puisi-puisi dari penyair Glumphian abad ke-14 yang karyanya hanya tersisa dalam bentuk fragmen pada nota cucian. Penilaian didasarkan pada tiga hal utama: kehalusan kayuhan (getaran minimal), keakuratan pelantunan puisi (intonasi harus datar secara emosional), dan yang paling penting, tingkat keheningan pribadi yang dicapai (diukur dengan alat pendeteksi kegelisahan kuantum ciptaan Profesor Splork).
+
+Hadiah utamanya adalah Piala Kemenangan Gemilang Warna-Warni Agung. Trofi ini, juga dirancang oleh Profesor Splork setelah ia tak sengaja menumpahkan teh kamomil ke prototipe generator medan kuantumnya, bukanlah piala biasa. Terbuat dari logam alloy misterius yang disebut 'Splorkonium', permukaannya dilapisi kristal cair bio-reaktif. Menurut teori Profesor (yang selalu berubah setiap Selasa ketiga), kristal ini dapat merasakan 'frekuensi emosional halus' sang pemenang dan mengubah warna trofi sesuai suasana hati tersebut. Biru tenang untuk kedamaian batin, hijau untuk harmoni puitis, kuning cerah untuk kepuasan intelektual. Namun, ada syaratnya: frekuensi emosional ini harus 'diselaraskan' atau 'dikalibrasi' menggunakan Spidol Spektral Harmonis, diaplikasikan pada panel kecil tersembunyi di dasar piala sesaat setelah kemenangan. Tanpa kalibrasi spidol yang tepat, trofi itu hanya akan menampilkan warna abu-abu kusam yang membosankan, warna kekecewaan birokratis.
+
+## Sang Juara Bertahan dan Koleksi Spidolnya
+
+Brenda Klembak adalah perwujudan idealisme Glumphian. Gerakannya hemat, bicaranya terukur, dan koleksi spidolnya legendaris. Selama tiga tahun berturut-turut, ia berhasil mempertahankan gelar juara BSSSSMPL, bukan hanya karena kayuhannya yang nyaris tak terlihat atau lantunan puisinya yang monoton sempurna, tetapi karena pemahamannya yang mendalam tentang Spidol Spektral Harmonis.
+
+Bagi Brenda, spidol bukanlah sekadar alat tulis. Mereka adalah konduktor emosi, kunci untuk membuka potensi penuh Piala Kemenangan Gemilang Warna-Warni Agung. Di apartemennya yang minimalis (hanya berisi sepeda stasioner latihan, rak buku puisi langka, dan lemari spidol dengan pengatur suhu), ia menyimpan ratusan Spidol Spektral Harmonis. Bukan spidol biasa yang bisa dibeli di toko alat tulis mana pun yang menjual pernak-pernik kantor dan harapan palsu. Ini adalah spidol khusus, dibuat oleh serikat pengrajin spidol buta warna yang mengklaim dapat menyuling esensi emosi murni ke dalam tinta berbasis alga langka.
+
+Setiap warna memiliki fungsi spesifik dalam teori Profesor Splork (yang Brenda anggap sebagai Injil Kromatik). Biru Laut Dalam (#005f73) untuk menenangkan 'fluktuasi ketidakpastian pasca-kompetisi'. Hijau Lumut Tenang (#8fbc8f) untuk menyelaraskan 'resonansi puitis laten'. Kuning Mentega Pagi (#fffacd) untuk mengaktifkan 'sirkuit kepuasan subliminal'. Brenda menghabiskan waktu berjam-jam tidak hanya berlatih mengayuh dan menghafal puisi tentang kesia-siaan eksistensi kaus kaki (tema populer di abad ke-14 Glumph), tetapi juga bermeditasi sambil memegang spidol yang berbeda, mencoba 'merasakan' frekuensi mereka.
+
+Latihannya seringkali melibatkan sesi kalibrasi spidol pada replika piala skala kecil yang diberikan Profesor Splork. Ia akan mengayuh selama satu jam, melantunkan "Ode untuk Debu di Ambang Jendela", lalu dengan hati-hati memilih spidol yang tepat. Misalnya, jika puisinya tentang kesepian seekor kepik, ia mungkin akan menggunakan kombinasi Biru Langit Pudar (#add8e6) dan sedikit sentuhan Ungu Lavender (#e6e6fa) untuk menangkap nuansa melankolis yang terkendali. Proses ini dianggapnya sama pentingnya dengan kondisi fisik dan mental.
+
+Dalam koleksinya, ada satu spidol yang sangat berharga dan jarang digunakan: Magenta Melankolis (#8b008b, tapi sedikit lebih pudar). Konon, spidol ini disuling dari air mata filsuf yang merenungkan paradoks pilihan warna cat dinding. Profesor Splork memperingatkan bahwa warna ini memiliki frekuensi yang sangat tidak stabil dan hanya boleh digunakan dalam keadaan 'disonansi emosional ekstrem yang terkendali'. Brenda menyimpannya di kotak terpisah, dilapisi beludru hitam, hampir tidak pernah menyentuhnya. Benda itu adalah senjata rahasia kromatiknya, atau mungkin hanya sebuah spidol ungu mahal yang ceritanya terlalu dibesar-besarkan.
+
+## Ambisi Berotot dan Ketidaktahuan Kromatik
+
+Di sudut lain arena BSSSSMPL Glumph, berdiri figur yang kontras dengan ketenangan Brenda: Rudolfo "Rudi" Glimmer. Rudi adalah pendatang baru yang meroket popularitasnya bukan karena kehalusan, tapi karena... yah, kekerasan yang terkendali dalam konteks olahraga statis. Kayuhannya cepat dan bertenaga (relatif, tentu saja; mungkin setara dengan kecepatan siput yang sedikit terburu-buru), dan lantunan puisinya lebih mirip teriakan deklaratif daripada bisikan kontemplatif. Para juri sering dibuat bingung; di satu sisi, ia melanggar etos keheningan, tapi di sisi lain, volume dan intensitasnya menunjukkan 'komitmen emosional yang tak terbantahkan', sebuah celah dalam buku peraturan yang belum ditambal Profesor Splork.
+
+Rudi memandang Brenda dengan campuran kekaguman dan kejengkelan. Ia menghormati rekornya, tetapi menganggap seluruh 'ritual spidol' itu omong kosong belaka. "Piala itu piala," gerutunya pada pelatihnya, seekor mantan atlet angkat beban yang mencoba menerapkan prinsip 'angkat lebih berat' pada puisi. "Kau menang, kau angkat pialanya. Apa susahnya? Warna? Siapa peduli warnanya apa? Yang penting berkilau!"
+
+Pelatihnya, Boris "Bahu" Bulkoff, hanya mengangguk setuju. "Betul, Rudi! Fokus pada kekuatan kayuhan! Biarkan otot betismu yang berbicara! Spidol itu untuk anak-anak TK yang mencoba mewarnai di luar garis!"
+
+Metode latihan Rudi sangat berbeda dari Brenda. Ia tidak bermeditasi dengan spidol. Ia melakukan *push-up* di antara sesi mengayuh. Ia tidak merenungkan makna puisi; ia meneriakkannya sambil membayangkan sedang memenangkan argumen sengit dengan penyairnya. Baginya, BSSSSMPL adalah tentang dominasi fisik dan vokal, bukan tentang nuansa warna ungu lavender atau hijau lumut.
+
+Namun, ia tidak bodoh. Ia melihat bagaimana para juri dan penonton (yang biasanya terdiri dari pustakawan senior dan ahli kaligrafi) terpesona oleh piala berwarna-warni Brenda setiap tahun. Ia mendengar bisik-bisik tentang 'keajaiban kromatik' dan 'harmoni spektral'. Meskipun ia tak percaya, ia mulai curiga bahwa spidol-spidol itu mungkin *memang* memiliki semacam pengaruh psikologis pada juri atau bahkan pada piala itu sendiri, betapapun tidak masuk akalnya. Jika ia tidak bisa mengalahkan Brenda dengan kekuatan murni, mungkin ia bisa mengacaukan 'senjata rahasia' anehnya itu. Sebuah rencana jahat, atau setidaknya sedikit nakal dan tidak sportif, mulai terbentuk di benaknya yang lebih fokus pada otot daripada molekul tinta.
+
+## Malam Sebelum Final: Intrik di Gudang Spidol
+
+Udara di Glumph City terasa lebih kental dari biasanya. Bukan karena polusi—industri utama Glumph adalah penerbitan buku puisi dan pembuatan teh herbal, keduanya tidak menghasilkan banyak asap—tetapi karena antisipasi final BSSSSMPL. Di kedai-kedai teh, orang-orang berdebat sengit (dengan suara berbisik, tentu saja) tentang peluang Brenda mempertahankan gelarnya versus kemungkinan Rudi Glimmer menghancurkan tradisi dengan kayuhan kasarnya. Taruhan dipasang, bukan dengan uang, tetapi dengan edisi langka buku puisi atau kupon diskon untuk kelas kaligrafi.
+
+Sementara itu, di kompleks stadion BSSSSMPL yang sunyi senyap, Rudi Glimmer sedang menjalankan misi rahasianya. Ia berhasil menyelinap ke ruang penyimpanan peralatan atlet, tempat Brenda menyimpan kotak spidol utamanya untuk kompetisi. Ia tidak berniat mencuri; itu terlalu vulgar dan tidak sportif menurut standarnya yang aneh. Ia hanya ingin... 'mengkalibrasi ulang' sedikit.
+
+Dengan senter kecil yang cahayanya diredam kain beludru (ia belajar sesuatu tentang keheningan, rupanya), Rudi membuka kotak spidol Brenda. Ratusan spidol tersusun rapi berdasarkan spektrum warna, masing-masing dengan label tulisan tangan yang rapi. "Biru Ketenangan Samudra Pasifik," "Hijau Harapan Tunas Bambu," "Kuning Optimisme Anak Ayam." Rudi mendengus. Omong kosong.
+
+Rencananya sederhana: menukar tutup beberapa spidol warna yang mirip tapi berbeda frekuensi. Merah Jambu Keberanian ia tukar tutupnya dengan Merah Muda Kepasrahan. Biru Langit Ceria dengan Biru Laut Dalam. Ia bahkan meneteskan sedikit air ke dalam spidol Hijau Lumut Tenang, berharap membuatnya sedikit 'kurang tenang'. Ia tidak tahu apa efek pastinya, tapi ia berharap itu akan mengganggu konsentrasi Brenda atau, lebih baik lagi, membuat piala itu menampilkan warna cokelat lumpur yang memalukan.
+
+Saat sedang asyik menukar tutup spidol Kuning Mentega Pagi dengan Kuning Keju Cheddar (warna yang tidak ada dalam daftar Profesor Splork, mungkin spidol imitasi), ia mendengar suara gumaman dari lorong. "Integritas kromatik... fluktuasi kuantum... konstanta Planck perlu disesuaikan untuk kelembaban..." Itu suara Profesor Splork, yang sering berkeliaran di stadion pada malam hari, memeriksa keakuratan sensor keheningan atau sekadar merenungkan misteri Splorkonium.
+
+Rudi cepat-cepat menutup kotak spidol, hampir menjatuhkan spidol Magenta Melankolis yang terpisah. Ia melirik spidol ungu gelap itu sejenak. "Warna aneh," gumamnya, lalu buru-buru menyelinap keluar, meninggalkan kotak spidol Brenda tampak normal di permukaan, tetapi secara kromatik sudah terganggu. Ia merasa cukup puas dengan sabotase kecilnya, yakin bahwa detail kecil seperti warna spidol tidak akan berarti apa-apa melawan kekuatan kayuhannya. Dia salah besar.
+
+## Pertandingan Puncak: Sinkronisasi, Puisi, dan Spidol yang Aneh
+
+Stadion BSSSSMPL dipenuhi penonton yang duduk dalam keheningan khusyuk. Satu-satunya suara adalah dengungan rendah dari sensor keheningan kuantum dan sesekali batuk tertahan yang langsung diredam. Di tengah arena, dua sepeda stasioner berkilauan di bawah sorotan lampu lembut. Brenda Klembak, dengan pakaian kompetisi berwarna krem netral, duduk dengan postur sempurna. Di sebelahnya, Rudi Glimmer, dalam balutan warna merah menyala yang sedikit mencolok, tampak tegang, otot-otot lengannya berkedut.
+
+Gong pembuka berbunyi—suara dentingan lonceng kuningan kecil yang lembut. Pertandingan dimulai. Brenda mulai mengayuh dengan keanggunan yang nyaris tak terlihat, pedalnya berputar dengan irama metronom yang lambat dan stabil. Suaranya melantunkan bait pertama "Ratapan untuk Sendok yang Hilang" dengan nada monoton yang menghipnotis. Area di sekitar sepedanya mulai memancarkan cahaya biru lembut, tanda awal harmoni antara atlet dan mesin (dan puisi).
+
+Rudi, di sisi lain, memulai dengan kayuhan yang lebih bertenaga, sedikit mengguncang sepedanya. Lantunannya lebih keras, hampir seperti proklamasi kehilangan sendok tersebut. Sensor keheningan di dekatnya berkedip oranye sesaat, tanda peringatan. Tapi anehnya, beberapa juri tampak terkesan dengan 'intensitas emosional' yang ia tunjukkan. Area sepedanya tetap redup.
+
+Babak pertama berlalu dengan Brenda memimpin tipis dalam skor kehalusan dan sinkronisasi, sementara Rudi unggul dalam 'ekspresi puitis' (jika ekspresi bisa diartikan sebagai volume). Sekarang tiba saat krusial: jeda kalibrasi piala mini. Setiap finalis diberikan replika piala skala kecil dan waktu dua menit untuk melakukan 'penyelarasan frekuensi emosional' menggunakan spidol mereka, sebagai persiapan untuk potensi kemenangan.
+
+Brenda membuka kotak spidolnya dengan tenang. Ia meraih spidol Biru Ketenangan Samudra Pasifik untuk menetralisir residu emosi dari puisi sendok yang hilang. Namun, saat ia membuka tutupnya, ia mengerutkan kening. Warnanya... sedikit terlalu kehijauan? Ia mencoba spidol lain, Hijau Harapan Tunas Bambu. Tutupnya terasa longgar, dan tintanya tampak encer. Seketika ia sadar. Sabotase!
+
+Sejenak, kepanikan melanda—sesuatu yang sangat tidak Glumphian. Tapi Brenda adalah seorang profesional. Ia menarik napas dalam-dalam (sangat pelan, agar tidak mengganggu sensor keheningan), dan menatap koleksi spidolnya yang kini meragukan. Rencananya yang cermat kini berantakan. Ia tidak punya waktu untuk menguji ulang setiap spidol. Ia harus berimprovisasi.
+
+Sementara itu, Rudi Glimmer hanya mencoret-coret replika pialanya dengan spidol hitam tebal. "Ini emosiku!" gumamnya. "Hitam. Kuat. Menang." Ia sama sekali tidak peduli dengan warna.
+
+Brenda mengambil keputusan berani. Ia melihat spidol Magenta Melankolis di kotaknya yang terpisah. Spidol yang tidak stabil, yang dihindarinya. Tapi sekarang, dalam situasi yang tidak stabil ini, mungkin hanya ketidakstabilan yang bisa menyelamatkannya. Ia mengambil spidol itu, bersama beberapa spidol lain yang tutupnya tampak mencurigakan. Waktu kalibrasi habis. Pertandingan dilanjutkan ke babak penentuan.
+
+## Kekacauan Warna dan Kemenangan Tak Terduga
+
+Babak kedua dimulai dengan puisi yang lebih kompleks: "Meditasi tentang Bentuk Awan Kumulonimbus di Atas Pabrik Selai Kacang". Brenda, meskipun batinnya sedikit terguncang oleh sabotase spidol, tetap mempertahankan kayuhan dan lantunannya yang sempurna. Namun, kali ini, ada sesuatu yang berbeda. Karena ia telah 'mengkalibrasi' dengan spidol yang salah dan tinta yang encer, ditambah sentuhan Magenta Melankolis yang tak terduga, medan energi di sekitar sepedanya mulai berfluktuasi dengan cara yang aneh.
+
+Bukan lagi cahaya biru tenang atau hijau harmonis. Area di sekelilingnya mulai berkilauan dengan warna-warna yang tidak ada dalam palet standar Profesor Splork. Ada semburat oranye kejinggaan yang berdenyut pelan, diselingi kilatan ungu kehijauan dan pusaran biru muda yang berbintik-bintik kuning. Penonton terkesiap (dengan sangat pelan). Para juri saling pandang, bingung.
+
+Rudi, melihat kekacauan warna di sekitar Brenda, menyeringai. Sabotasenya berhasil! Ia meningkatkan kecepatan kayuhannya, meneriakkan bait terakhir tentang selai kacang dengan penuh kemenangan. Tapi area di sekitarnya tetap redup, hanya sesekali berkedip merah kusam karena sensor keheningan mendeteksi getaran berlebih.
+
+Di pinggir lapangan, Profesor Splork, yang tadinya mencatat dengan tenang, tiba-tiba melompat (gerakan yang sangat tidak biasa baginya). Matanya terpaku pada warna-warni aneh di sekitar Brenda. Ia mengeluarkan kalkulator ilmiahnya dan mulai menghitung dengan panik, sesekali menggumamkan, "Frekuensi sub-harmonik... resonansi kromatik kuantum... ini di luar dugaan! Ini... ini indah!"
+
+Saat puisi berakhir dan kayuhan berhenti, semua mata tertuju pada panel skor dan pada Profesor Splork. Keheningan total menyelimuti stadion. Profesor Splork melangkah maju, wajahnya berseri-seri.
+
+"Saudara-saudara penggemar keheningan dan puisi!" suaranya bergetar karena kegembiraan. "Kita baru saja menyaksikan sesuatu yang luar biasa! Biasanya, kemenangan ditentukan oleh harmoni warna yang stabil. Biru, hijau, kuning. Tapi hari ini..." Ia menunjuk ke arah Brenda, yang dikelilingi aura warna-warni yang masih berputar liar. "...kita melihat manifestasi dari apa yang hanya bisa saya sebut sebagai 'Kemenangan Kuantum Kromatik'!"
+
+Ia menjelaskan (dengan banyak istilah teknis yang tidak dipahami siapa pun) bahwa kombinasi warna yang kacau dan tidak stabil yang dihasilkan oleh spidol yang 'terganggu' secara tidak sengaja telah beresonansi dengan frekuensi Splorkonium yang sangat langka dan terlupakan, yang ia sendiri program ke dalam piala bertahun-tahun lalu sebagai 'fitur keamanan teoretis'. Itu adalah tingkat pencapaian yang lebih tinggi, melampaui harmoni sederhana menuju... sesuatu yang lain. Sesuatu yang lebih absurd.
+
+"Oleh karena itu," Profesor Splork mengumumkan, "berdasarkan penemuan kromatik yang menakjubkan ini, pemenangnya adalah... Brenda Klembak!"
+
+Penonton bertepuk tangan (dengan sangat sopan dan terkendali). Brenda tampak sedikit bingung tetapi menerima kemenangannya dengan anggun. Rudi Glimmer berdiri membatu, rahangnya ternganga. "Tapi... warnanya kacau! Itu tidak masuk akal!" protesnya.
+
+Profesor Splork menepuk pundaknya. "Anak muda," katanya dengan bijak, "dalam dunia mekanika kuantum dan puisi abad ke-14, 'masuk akal' adalah konsep yang sangat fleksibel. Kadang-kadang, kekacauan adalah bentuk harmoni tertinggi."
+
+Saat Brenda menyentuhkan spidol Magenta Melankolis (dan beberapa spidol lain yang tutupnya tertukar) ke panel kalibrasi Piala Kemenangan Gemilang Warna-Warni Agung yang asli, trofi itu tidak berubah menjadi biru atau hijau. Sebaliknya, ia meledak dalam kaleidoskop warna yang sama liarnya seperti yang terlihat di sekitar sepedanya, berputar dan berubah dalam pola yang memukau dan sama sekali tidak dapat diprediksi. Itu adalah piala kemenangan paling aneh dan paling spektakuler dalam sejarah Glumph.
+
+## Epilog: Trofi Baru, Warna Baru, dan Spidol yang Tetap Penting
+
+Kehidupan di Republik Glumph kembali normal, atau setidaknya senormal mungkin di tempat di mana olahraga nasionalnya melibatkan sepeda tak bergerak dan puisi tentang sendok. Brenda Klembak dielu-elukan sebagai pahlawan inovasi kromatik. Piala Kemenangan Gemilang Warna-Warni Agung miliknya kini menjadi atraksi utama di Museum Keheningan Nasional, warnanya terus berubah dalam pola psikedelik yang membingungkan para kurator.
+
+Rudi Glimmer menghabiskan beberapa minggu berikutnya mengeluh kepada siapa saja yang mau mendengarkan (dengan suara sedikit lebih pelan sekarang) tentang 'ketidakadilan spidol' dan 'sihir warna murahan'. Akhirnya, ia menyerah dan memutuskan untuk fokus pada aspek lain dari BSSSSMPL: ia mulai mengambil kelas kaligrafi, berharap bisa mengesankan juri dengan keindahan tulisan tangannya di formulir pendaftaran tahun depan.
+
+Profesor Agamemnon Splork berada di surga ilmiahnya. Ia menerbitkan serangkaian makalah tentang 'Implikasi Resonansi Kuantum Kromatik dalam Aplikasi Olahraga Stasioner' dan 'Teori Medan Terpadu Tinta Spidol dan Emosi Puitis'. Ia bahkan mulai mengembangkan lini baru Spidol Spektral Harmonis, kali ini dengan sengaja memasukkan 'elemen ketidakstabilan terkontrol', seperti 'Biru Kobalt Gugup' dan 'Hijau Alpukat Ambigu'.
+
+Dan Brenda? Ia menemukan apresiasi baru terhadap kekacauan. Ia tidak lagi hanya mengumpulkan spidol dengan warna murni dan frekuensi stabil. Ia mulai secara aktif mencari spidol yang rusak, yang tintanya encer, yang tutupnya tertukar. Ia bahkan mendirikan sebuah studio seni kecil di apartemennya, menciptakan karya seni abstrak menggunakan spidol-spidol 'gagal' ini, yang ia sebut sebagai 'Ekspresionisme Kromatik Kebetulan'.
+
+Ironisnya, sabotase Rudi yang bertujuan meremehkan pentingnya spidol justru melambungkan status benda-benda itu ke tingkat yang lebih tinggi lagi di masyarakat Glumph. Pasar gelap untuk spidol dengan 'cacat spesifik' bermunculan. Orang-orang berbisik tentang spidol legendaris yang tutupnya tertukar antara Magenta Melankolis dan Kuning Keju Cheddar pada malam final itu, menganggapnya sebagai artefak keberuntungan kromatik. Di Glumph, tampaknya, bahkan cara paling absurd untuk menang pun bisa menjadi tradisi baru, selama melibatkan spidol warna yang tepat (atau salah).
+
+---
+**Illustration:** "A slightly bewildered but composed woman (Brenda) sits on a stationary bike, surrounded by swirling, chaotic lights in impossible colors like pulsing orange-magenta and speckled turquoise-yellow. Next to her, a muscular man (Rudi) on another stationary bike looks utterly baffled and angry. In the background, an elderly scientist in a lab coat (Prof. Splork) excitedly scribbles notes while looking at a large, ornate trophy that is glowing with the same wild, psychedelic color patterns."

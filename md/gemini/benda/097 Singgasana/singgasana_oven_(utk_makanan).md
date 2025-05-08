@@ -1,0 +1,50 @@
+# Monarki Panggang Setengah Matang
+
+## Tentang Takhta dan Termostat
+
+Kerajaan Kecil Tepian Roti, sebuah negara yang namanya lebih sering mengundang tawa daripada rasa hormat di peta-peta internasional (jika saja kartografer repot-repot memasukkannya), diperintah oleh Raja Theobald IV. Raja Theobald adalah pria yang baik hati, sedikit gempal, dan memiliki kecenderungan mengkhawatirkan hal-hal yang seharusnya tidak perlu dikhawatirkan, seperti apakah semut di tamannya mendapatkan cukup sinar matahari atau apakah awan kumulonimbus di kejauhan tampak sedikit menghakimi. Namun, kekhawatiran terbesarnya saat ini berpusat pada dua objek warisan kerajaan: Singgasana Seribu Duri dan Oven Agung Nenek Moyang.
+
+Singgasana Seribu Duri, bertentangan dengan namanya yang mengintimidasi, sebenarnya tidak terbuat dari duri sungguhan. Nama itu lebih merupakan metafora yang diciptakan oleh seorang penyair istana yang dibayar terlalu mahal pada abad ke-12, merujuk pada betapa tidak nyamannya benda itu untuk diduduki dalam waktu lama. Terbuat dari kayu eboni langka yang dipoles hingga berkilauan dan dihiasi permata seukuran telur puyuh, singgasana itu memang tampak megah. Masalahnya, desainernya jelas lebih memprioritaskan estetika daripada ergonomi tulang belakang kerajaan. Setiap kali Raja Theobald duduk di atasnya untuk urusan kenegaraan, ia harus menahan keinginan untuk menggeliat seperti cacing kepanasan, sebuah tindakan yang dianggap tidak pantas bagi seorang raja, terutama ketika sedang membahas pajak gandum atau invasi belalang sembah musiman.
+
+Lalu ada Oven Agung Nenek Moyang. Tersembunyi di ruang bawah tanah yang lembap dan berbau ragi samar-samar, oven ini adalah monstrositas berbahan bakar batu bara dan misteri. Ukurannya sebesar kuda poni dewasa, terbuat dari besi tuang tebal yang dihiasi ukiran rumit menggambarkan adegan perburuan mitologis dan, anehnya, beberapa resep pai apel yang instruksinya ditulis dalam dialek yang sudah punah seribu tahun lalu. Tak seorang pun di kerajaan yang benar-benar tahu cara mengoperasikannya dengan benar. Panel kontrolnya dipenuhi tuas, kenop, dan pengukur tekanan yang tampaknya tidak terhubung satu sama lain, dan manual instruksinya, yang ditulis tangan di atas kulit perkamen kambing, lebih mirip kumpulan teka-teki silang filosofis daripada panduan pengguna.
+
+## Tantangan Roti Kerajaan
+
+Masalahnya bukan hanya pada ketidaknyamanan singgasana atau kerumitan oven. Ada sebuah legenda kuno, yang dibisikkan turun-temurun oleh para bangsawan dan tukang gosip istana, yang mengikat kedua benda pusaka ini. Konon, hanya penguasa sejati Kerajaan Kecil Tepian Roti yang mampu memanggang *Brioche Keagungan Abadi* menggunakan Oven Agung Nenek Moyang. Brioche ini, menurut legenda, tidak hanya harus mengembang sempurna dengan warna keemasan surgawi, tetapi juga harus memiliki aroma yang bisa menenangkan bayi naga yang sedang marah dan rasa yang membuat malaikat pun rela menukar harpa mereka demi sepotong. Kegagalan dalam tugas ini, kata legenda itu dengan nada dramatis, akan menandakan akhir dari garis keturunan penguasa dan mungkin menyebabkan kutukan panen buruk selama tujuh generasi.
+
+Raja Theobald, yang kemampuan memasaknya terbatas pada merebus air untuk teh dan sesekali berhasil membuat telur mata sapi tanpa membakar wajannya, tentu saja sangat tertekan oleh legenda ini. Selama bertahun-tahun, ia berhasil mengabaikannya, menganggapnya sebagai cerita rakyat konyol. Namun, belakangan ini, seorang sepupu jauh yang ambisius, Duke Reginald si Hidung Mancung (begitu julukannya karena hidungnya memang sangat mancung dan ia sangat bangga akan hal itu), mulai menyebarkan desas-desus bahwa Raja Theobald mungkin bukanlah "pemanggang sejati" yang diramalkan legenda. Duke Reginald, yang memiliki kepercayaan diri sebesar balon udara dan kemampuan diplomasi seekor badak pemarah, mulai menggalang dukungan di kalangan bangsawan yang bosan dan mudah terpengaruh.
+
+"Raja kita," kata Duke Reginald dalam sebuah jamuan makan malam, sambil mengacungkan kaki ayam panggang dengan gaya seorang orator ulung, "memang baik hati. Tapi apakah hatinya sepanas api Oven Agung? Apakah jiwanya semengembang adonan Brioche Keagungan? Saya ragu!"
+
+Ucapan ini, ditambah dengan fakta bahwa panen gandum tahun itu memang sedikit di bawah rata-rata (kemungkinan besar karena kurangnya curah hujan, bukan karena ketidakmampuan raja memanggang roti mistis), membuat Raja Theobald panik. Ia merasa tak punya pilihan lain. Ia harus menghadapi oven itu. Ia harus memanggang Brioche Keagungan Abadi.
+
+## Ekspedisi ke Ruang Bawah Tanah
+
+Maka dimulailah persiapan yang paling kacau dalam sejarah Kerajaan Kecil Tepian Roti. Pertama, menemukan resep Brioche Keagungan Abadi. Setelah pencarian panik selama tiga hari di perpustakaan kerajaan, yang melibatkan debu tebal, laba-laba seukuran kepalan tangan, dan seorang pustakawan tua yang lebih tertarik pada katalogisasi jamur langka daripada resep kuno, resep itu akhirnya ditemukan terselip di dalam buku tentang pemeliharaan baju zirah. Resep itu ditulis dalam campuran bahasa Latin Klasik, Piktogram Zaman Batu, dan beberapa simbol yang tampaknya hanya dipahami oleh oven itu sendiri.
+
+Bahan-bahannya pun tak kalah absurd. Selain tepung, telur, dan ragi biasa, resep itu meminta "sejumput debu bintang jatuh (opsional, tapi sangat disarankan)", "ekstrak kesabaran seorang birokrat", dan yang paling membingungkan, "mentega yang diaduk di bawah sinar bulan purnama oleh yak perawan yang hanya mengonsumsi bunga dandelion biru dari lereng utara Gunung Menguap". Mendapatkan bahan terakhir ini membutuhkan ekspedisi kecil yang melibatkan tiga pemandu gunung, seekor yak yang sangat pemilih, dan banyak sekali bunga dandelion biru (yang ternyata warnanya lebih ke ungu pucat, tapi para anggota ekspedisi memutuskan untuk tidak mempermasalahkannya).
+
+Sementara itu, tim insinyur kerajaan (yang terdiri dari satu orang tua bernama Horace yang biasanya bertugas memperbaiki jam menara) berusaha memahami Oven Agung Nenek Moyang. Setelah beberapa hari mengetuk-ngetuk pipa, memutar kenop secara acak, dan berkonsultasi dengan manual instruksi yang membingungkan, Horace melaporkan bahwa oven itu tampaknya "berfungsi... semacamnya". Ia juga menemukan sebuah kompartemen tersembunyi yang berisi satu tombol merah besar dengan tulisan "JANGAN DITEKAN KECUALI DALAM KONDISI KEGEMBIRAAN EKSTREM ATAU KEPUTUSASAAN TOTAL". Mereka memutuskan untuk mengabaikan tombol itu untuk saat ini.
+
+## Hari Pemanggangan Agung
+
+Hari pemanggangan tiba. Suasana di istana tegang. Para bangsawan berkumpul di ruang bawah tanah, berdesakan di antara tong-tong anggur tua dan jaring laba-laba antik. Duke Reginald berdiri di sudut, menyeringai dengan hidung mancungnya terangkat tinggi. Raja Theobald, mengenakan celemek kerajaan khusus (yang ironisnya bergambar bebek karet), tampak pucat pasi.
+
+Dengan tangan gemetar, ia memasukkan adonan brioche ke dalam oven. Horace, setelah perdebatan sengit dengan manual instruksi dan lemparan koin, menarik beberapa tuas secara acak. Oven itu bergemuruh, mengeluarkan kepulan asap hitam, lalu terdiam. Kemudian, serangkaian lampu mulai berkedip dengan pola yang tidak teratur, dan oven mulai mengeluarkan suara mendengung aneh yang diselingi bunyi 'ping' sesekali, mirip suara mesin kasir yang sedang mengalami krisis identitas.
+
+Waktu terasa berjalan lambat. Aroma roti panggang mulai tercium, awalnya menyenangkan, lalu sedikit terlalu kuat, dan akhirnya… sedikit gosong. Raja Theobald menutupi wajahnya dengan tangan. Duke Reginald terkekeh penuh kemenangan.
+
+Saat itulah Pustakawan Tua, Tuan Abernathy, yang entah bagaimana tersesat dari perpustakaan dan berakhir di ruang bawah tanah, terbatuk pelan. Ia memegang selembar perkamen kecil yang tampak lebih tua dari oven itu sendiri. "Maaf mengganggu, Yang Mulia," katanya dengan suara serak, "Saya menemukan catatan kaki ini di bagian paling bawah resep. Tampaknya terlewatkan."
+
+Raja Theobald mengambil perkamen itu. Tulisannya kecil dan hampir pudar. Bunyinya: *"P.S. Oven ini dirancang oleh Ratu Esmeralda yang Eksentrik. Ia percaya bahwa pemimpin sejati bukanlah mereka yang bisa mengikuti resep dengan sempurna, melainkan mereka yang tetap tenang, berpikir jernih, dan tidak menekan tombol merah besar itu ketika oven mulai bertingkah aneh untuk menguji kesabaran mereka. Brioche yang sempurna hanyalah bonus. Atau mungkin umpan. Sulit mengingatnya sekarang."*
+
+Semua mata tertuju pada Raja Theobald, lalu ke oven yang masih berkedip dan mendengung, lalu ke Duke Reginald yang wajahnya kini memerah karena marah melihat rencananya berantakan. Raja Theobald menarik napas dalam-dalam. Ia tidak panik. Ia tidak menyalahkan Horace. Ia bahkan tidak tergoda untuk menekan tombol merah besar itu (meskipun sedikit penasaran). Ia hanya mengangkat bahu.
+
+"Baiklah," katanya. "Sepertinya brioche-nya sedikit gosong. Ada yang mau teh?"
+
+Saat itulah oven berhenti berkedip dan mendengung. Sebuah laci kecil terbuka di sisinya, mengeluarkan sertifikat berbingkai emas bertuliskan: "Selamat! Anda Telah Menunjukkan Kesabaran Kerajaan. Hak Anda Atas Takhta Dikonfirmasi. (P.S. Jangan terlalu khawatir soal briochenya, oven ini memang agak temperamental)."
+
+Duke Reginald hanya bisa melongo, hidungnya tampak sedikit kurang mancung karena kaget. Raja Theobald, merasa beban seberat gunung terangkat dari pundaknya, tersenyum. Mungkin Singgasana Seribu Duri tidak akan terasa begitu tidak nyaman lagi. Dan Oven Agung Nenek Moyang? Mungkin lebih cocok jadi instalasi seni modern di taman istana.
+
+---
+**Illustration:** "A plump, slightly flustered king in a crown and a comical rubber ducky apron nervously peering into a gigantic, overly complicated cast-iron oven that's emitting strange flashing lights and puffs of smoke. Beside him, an old, dusty librarian type is holding up a tiny, ancient scroll with a look of mild discovery. In the background, a nobleman with an absurdly long nose looks utterly flabbergasted. The setting is a damp, cluttered royal basement."

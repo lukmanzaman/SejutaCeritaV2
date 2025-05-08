@@ -1,0 +1,42 @@
+# Misteri Lensa di Mata Meong
+
+## Perpustakaan yang Lebih Banyak Kucing Daripada Pengunjung
+
+Perpustakaan Kota Tua tempat saya mengabdikan sebagian besar usia produktif saya, dan beberapa tahun yang kurang produktif setelahnya, bukanlah tempat yang bisa Anda temukan dengan mudah di peta wisata. Bukan karena tersembunyi, tapi lebih karena para pembuat peta tampaknya sepakat bahwa keberadaannya tidak cukup signifikan untuk dicantumkan, mungkin terjepit di antara "Toko Kelontong Pak Asep (Cadangan Tusuk Gigi Terlengkap Se-Kelurahan)" dan "Lubang Jalan Misterius #3". Perpustakaan ini memiliki dua ciri khas utama: koleksi buku-buku yang sampulnya lebih sering dibelai oleh debu daripada jari manusia, dan populasi kucing yang berkembang biak dengan antusiasme yang biasanya hanya ditemukan pada politisi menjelang pemilu.
+
+Saya, Barnaby Pustakawan Utama (gelar yang saya sematkan sendiri karena tidak ada orang lain yang cukup peduli untuk memprotes), mengelola tempat ini dengan perpaduan unik antara ketidakpedulian filosofis dan kepanikan laten akan potensi kekacauan. Aturan utama di sini sederhana: jangan berisik, kembalikan buku (idealnya dalam abad yang sama saat dipinjam), dan yang terpenting, jangan pernah, dalam kondisi apa pun, mencoba mengajari kucing-kucing di sini cara menggunakan sistem katalog digital. Percobaan terakhir berakhir dengan tiga keyboard rusak dan seekor kucing jahe yang yakin dia adalah Ernest Hemingway reinkarnasi.
+
+Di antara fauna felin yang menghuni rak-rak berdebu ini, ada satu individu yang belakangan ini menjadi pusat perhatian yang agak mengganggu: seekor kucing jantan belang tiga dengan tatapan arogan bernama Si Kilat. Nama itu diberikan bukan karena kecepatannya menangkap tikus (dia lebih suka bernegosiasi), melainkan karena sepasang matanya yang, dalam beberapa minggu terakhir, mulai bersinar dengan intensitas yang membuat lampu neon di langit-langit tampak redup dan kurang bersemangat.
+
+## Fenomena Optik atau Pertanda Kiamat Skala Kecil?
+
+Awalnya, saya mengabaikannya sebagai tipuan cahaya atau mungkin efek samping dari diet Si Kilat yang sebagian besar terdiri dari sisa roti lapis keju milik pengunjung dan sesekali serangga malang yang tersesat. Namun, cahaya itu semakin terang. Bukan sekadar pantulan biasa; ini adalah cahaya yang stabil, kehijauan, yang memancar bahkan di sudut tergelap perpustakaan, membuat Si Kilat tampak seperti mercusuar mini berbulu yang sedang merenungkan makna hidup atau, lebih mungkin, kapan waktu makan berikutnya.
+
+Kegemparan kecil pun dimulai. Bu Retno, pelanggan tetap yang teorinya tentang konspirasi pemerintah melibatkan alien reptil dan resep rahasia rendang, bersikeras bahwa mata Si Kilat adalah portal menuju dimensi lain, atau setidaknya indikator kuat bahwa harga bawang akan segera naik drastis. "Ini pertanda, Pak Barnaby!" bisiknya suatu sore, matanya berbinar sama terangnya dengan mata Si Kilat, mungkin karena terlalu banyak minum kopi tubruk. "Kucing adalah penjaga alam gaib! Mungkin ada arwah penasaran penulis roman picisan yang gentayangan di bagian fiksi!"
+
+Di sisi lain spektrum skeptisisme, ada Agus, mahasiswa fisika yang menghabiskan lebih banyak waktu di perpustakaan untuk menghindari tugas kuliah daripada benar-benar belajar. Dia mencoba menjelaskan fenomena itu dengan diagram rumit tentang refraksi cahaya, sudut insiden, dan sesuatu yang melibatkan boson Higgs yang entah bagaimana relevan dengan retina kucing. Penjelasannya begitu padat dan membingungkan sehingga saya lebih memilih teori portal dimensi Bu Retno; setidaknya itu lebih dramatis.
+
+Masalahnya adalah, mata bercahaya Si Kilat mulai mengganggu ketertiban. Pengunjung berbisik-bisik, beberapa mencoba mengambil foto (yang selalu menghasilkan gambar buram atau kucing yang tampak sangat kesal), dan seorang turis Jerman bahkan bertanya apakah Si Kilat adalah bagian dari "instalasi seni interaktif" perpustakaan. Ini tidak bisa dibiarkan. Reputasi perpustakaan ini mungkin tidak cemerlang, tapi setidaknya harus tetap… normal. Atau senormal mungkin untuk tempat yang mempekerjakan saya dan dihuni selusin kucing sinis.
+
+## Investigasi Gaya Perpustakaan: Debu, Deduksi, dan Sedikit Keputusasaan
+
+Saya memutuskan untuk melakukan investigasi pribadi. Langkah pertama: observasi. Saya mengikuti Si Kilat selama sehari penuh, sebuah tugas yang ternyata lebih sulit dari kedengarannya. Kucing, terutama Si Kilat, memiliki kemampuan luar biasa untuk tidak melakukan apa-apa dengan cara yang sangat mencurigakan. Dia tidur di atas ensiklopedia, menatap dinding seolah sedang menerima instruksi rahasia, dan sesekali membersihkan diri dengan konsentrasi seorang ahli bedah saraf. Matanya terus bersinar.
+
+Petunjuk pertama datang secara tidak sengaja. Saat mencoba meraih buku di rak paling atas (sesuatu tentang sejarah penjepit kertas, sungguh memikat), saya menyenggol sebuah kotak kardus tua berisi barang-barang sumbangan yang belum sempat disortir selama, yah, beberapa dekade. Di antara tumpukan majalah wanita tahun 70-an dan koleksi kaset lagu-lagu disko yang terlupakan, tergeletak sebuah proyektor slide tua. Model kuno, berat, dengan lensa besar yang tampak sedikit tergores. Saya ingat pernah melihat Si Kilat bermain-main di sekitar area ini beberapa minggu lalu, mungkin tertarik pada kabelnya yang menjuntai atau sekadar mencari tempat baru untuk tidur siang yang strategis.
+
+Saya mengangkat proyektor itu, meniup debu tebal yang menyelimutinya seperti selimut sejarah. Dan saat itulah saya melihatnya. Sebuah cuilan kecil hilang dari tepi lensa kaca tebal itu. Bentuknya tidak beraturan, seperti pecahan kaca kecil. Sebuah ide gila, yang lahir dari keputusasaan dan terlalu banyak menghirup debu buku, mulai terbentuk di benak saya.
+
+Saya mencari Si Kilat, yang sedang asyik menjilati cakarnya di bawah meja referensi, matanya bersinar seperti lampu sorot mini. Dengan hati-hati (dan sedikit rasa takut digigit), saya mencoba memeriksa area di sekitar matanya. Tentu saja, dia tidak kooperatif. Kucing menganggap pemeriksaan fisik sebagai penghinaan pribadi tingkat tertinggi. Namun, setelah beberapa bujukan berupa sisa ikan asin dari makan siang saya, saya berhasil melihat sesuatu yang berkilauan tepat di bawah kelopak mata kirinya. Sangat kecil, hampir tak terlihat.
+
+## Solusi yang Kurang Dramatis Namun Tetap Absurd
+
+Dengan bantuan pinset alis milik Bu Retno (yang selalu dibawanya untuk "keadaan darurat kosmetik atau investigasi paranormal") dan kesabaran seorang santo yang kurang tidur, saya berhasil mengambil benda kecil itu. Itu adalah pecahan kaca kecil, persis seperti yang hilang dari lensa proyektor tua.
+
+Jadi, inilah misteri besar mata bercahaya Si Kilat: bukan portal dimensi, bukan pertanda mistis, bukan pula anomali fisika kuantum. Itu hanyalah sepotong kecil lensa proyektor tua yang entah bagaimana tersangkut di dekat matanya, memantulkan cahaya dengan cara yang spektakuler namun sama sekali tidak supernatural. Seluruh kegemparan, teori konspirasi, dan diagram fisika Agus, semuanya disebabkan oleh kecerobohan seekor kucing dan sebuah proyektor usang.
+
+Saya menyampaikan temuan ini kepada Bu Retno dan Agus. Bu Retno tampak kecewa berat; teori portal dimensinya jauh lebih menarik. Agus, di sisi lain, mulai merumuskan teori baru tentang bagaimana koefisien refraksi pecahan lensa itu berinteraksi dengan cairan vitreous mata kucing, sebuah penjelasan yang segera saya potong sebelum dia sempat mengeluarkan papan tulis mini.
+
+Si Kilat, setelah benda asing itu diambil (dan setelah kunjungan singkat ke dokter hewan untuk memastikan tidak ada infeksi), kembali menjadi kucing normal yang arogan dengan mata yang bersinar sewajarnya di bawah cahaya lampu. Perpustakaan kembali tenang, atau setidaknya setenang tempat yang dihuni belasan kucing dan seorang pustakawan yang diam-diam sedikit merindukan drama mata bercahaya itu. Setidaknya itu memberi sedikit warna pada rutinitas katalogisasi dan perang melawan debu. Dan siapa tahu? Mungkin besok salah satu kucing akan mulai menulis novel. Di perpustakaan ini, segalanya mungkin terjadi. Hampir segalanya.
+
+---
+**Illustration:** "A slightly disheveled librarian in a dusty, cat-filled library, nervously examining the eye of an arrogant-looking tabby cat using tweezers under the beam of an old, clunky slide projector. Another eccentric old lady nearby looks disappointed, while a nerdy student tries to explain physics using hand gestures. The cat's eye has a tiny, almost invisible glint."

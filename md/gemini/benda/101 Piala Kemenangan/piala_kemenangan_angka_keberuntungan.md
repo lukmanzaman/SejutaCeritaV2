@@ -1,0 +1,74 @@
+# Balada Angka Ganjil dan Tapir Emas di Kota Kerupuk Renyah
+
+Di Kota Kerupuk Renyah, sebuah metropolis yang terkenal karena industri kerupuk udangnya yang secara misterius selalu sedikit terlalu asin dan trotoarnya yang terbuat dari permen jahe yang mengeras, acara tahunan paling bergengsi bukanlah festival kuliner atau parade busana, melainkan Lomba Prediksi Angka Keramat. Lomba ini, yang puncaknya adalah perebutan Piala Tapir Emas Berkilau Sambil Pegang Kalkulator Rusak, merupakan ajang adu gengsi, logika bengkok, dan pembuktian absurditas numerologi lokal. Tahun ini, tensi terasa lebih pekat dari kuah rendang kemarin sore, terutama antara dua kontestan paling gigih: Pak Sugondo, pensiunan penjual kaus kaki kiri motif ikan lele, dan Ibu Romlah, pengusaha batu akik pengusir nyamuk yang ambisius.
+
+## ## Angka Sakral Tiga Puluh Tujuh dan Obsesi Kaus Kaki
+
+Pak Sugondo adalah seorang pria paruh baya dengan kumis yang arah tumbuhnya selalu menentang gravitasi. Hidupnya didedikasikan untuk satu keyakinan fundamental: angka 37 adalah kunci alam semesta, atau setidaknya kunci keberuntungannya yang selama ini macet. Ia tidak sampai pada kesimpulan ini melalui perhitungan rumit atau wangsit ilahi, melainkan karena suatu hari ia secara tidak sengaja menjatuhkan tepat 37 butir kacang goreng ke dalam sepatunya saat mencoba mengusir seekor kecoa terbang dengan gulungan koran bekas. Sejak saat itu, 37 menjadi mantranya.
+
+Setiap pagi, Pak Sugondo memulai ritualnya. Ia akan menyeduh kopi dengan takaran 37 sendok teh bubuk kopi (hasilnya adalah cairan hitam pekat yang lebih cocok untuk melumasi engsel pintu), melakukan 37 kali *push-up* separuh jalan, dan menghabiskan 37 menit menatap awan, mencari pola yang menyerupai angka 3 atau 7, atau idealnya, keduanya sedang berpegangan tangan. Toko kelontongnya yang kini beralih fungsi menjadi markas besar kampanye 37, hanya menjual barang-barang dalam kelipatan atau yang berhubungan secara absurd dengan angka tersebut. Kaus kaki kiri motif ikan lele andalannya, misalnya, selalu dijual dalam kemasan berisi 3 atau 7 pasang (yang berarti pembeli selalu mendapatkan jumlah kaus kaki kiri yang ganjil dan tidak berguna secara simetris). Harganya? Tentu saja Rp 3.700,- per pasang, atau diskon spesial jika membeli 37 pasang sekaligus, yang belum pernah terjadi.
+
+Menjelang Lomba Prediksi Angka Keramat, obsesi Pak Sugondo mencapai level baru. Ia mulai mengukur bayangan tiang listrik pada pukul 3:07 sore, mengklaim bahwa sudutnya yang 37 derajat (hasil pengukuran dengan busur derajat mainan anaknya) adalah bukti kosmik. Ia mengumpulkan 37 jenis daun kering berbeda dari halaman rumah Walikota, Tuan Proklamator III, dan mencoba menyusunnya menjadi potret abstrak tapir emas yang memegang kalkulator. Hasilnya lebih mirip tumpukan sampah organik yang artistik, tetapi Pak Sugondo yakin para juri akan melihat "getaran 37" di dalamnya.
+
+## ## Pi, Batu Akik, dan Perhitungan Tak Terhingga
+
+Di sudut lain kota, Ibu Romlah mencibir upaya Pak Sugondo. Baginya, 37 adalah angka amatir, angka rakyat jelata yang tidak memahami keanggunan matematis sejati. Angka keberuntungan Ibu Romlah adalah Pi (π). Ya, konstanta matematika itu. Alasannya? Karena suatu ketika, saat sedang menghitung laba penjualan batu akik pengusir nyamuknya (yang bekerja dengan prinsip sugesti dan aroma lavender samar yang disemprotkan diam-diam), ia tidak sengaja menumpahkan tinta di atas kertas catatan, membentuk simbol π yang hampir sempurna. Sejak saat itu, ia meyakini bahwa takdirnya terjalin dengan rasio keliling lingkaran terhadap diameternya.
+
+Persiapan Ibu Romlah jauh lebih metodologis, meskipun tidak kalah absurd. Ia menghabiskan waktu berjam-jam menggambar lingkaran-lingkaran konsentris menggunakan bubuk kunyit di lantai ruang tamunya, lalu mencoba menghitung nilai π berdasarkan rasio luas area antar lingkaran. Hasilnya selalu sedikit melenceng (sekitar 4.2), tapi ia menyalahkan kelembaban udara dan kualitas kunyit. Ia membawa kemana-mana lembaran kertas laminating berisi 100 digit pertama π, sering kali membacanya keras-keras kepada kucing tetangga atau pot bunga kaktusnya, berharap energi kosmik π meresap.
+
+Untuk Lomba Prediksi Angka Keramat, Ibu Romlah menyiapkan presentasi yang melibatkan penggunaan gamelan mini yang katanya telah disetel untuk menghasilkan frekuensi resonansi berdasarkan digit-digit π. Ia juga berencana menampilkan koleksi batu akiknya yang disusun membentuk spiral Fibonacci (yang, menurutnya, adalah "sepupu dekat" π dalam keluarga angka-angka elegan). "Ini bukan sekadar angka," katanya kepada siapa saja yang mau mendengarkan (biasanya hanya tiang telepon di depan rumahnya), "Ini adalah harmoni alam semesta yang terwujud dalam bentuk desimal tak berujung. Jauh lebih berkelas daripada... 37." Ia mengucapkan angka terakhir itu dengan nada jijik, seolah menyebut nama serangga menjijikkan.
+
+## ## Peraturan Absurd dan Walikota Bertopi Pandan
+
+Lomba Prediksi Angka Keramat Kota Kerupuk Renyah bukanlah sekadar adu tebak angka. O, tidak. Itu terlalu sederhana untuk kota yang bahkan memiliki peraturan tidak tertulis tentang sudut kemiringan optimal saat menyantap kerupuk (yaitu 23.5 derajat, untuk memaksimalkan renyah dan meminimalkan remah). Aturan lomba, yang tertulis dalam gulungan daun lontar sepanjang 12 meter dan dibacakan setiap tahun oleh Tuan Walikota Proklamator III (yang selalu mengenakan topi tinggi dari anyaman daun pandan sebagai simbol jabatannya), menyatakan bahwa kontestan tidak hanya harus memilih satu angka, tetapi juga harus *membuktikan* mengapa angka tersebut adalah yang paling beruntung dan paling keramat untuk tahun itu.
+
+Metode pembuktiannya sangat fleksibel dan sangat absurd. Peserta didorong untuk menggunakan segala cara: mulai dari analisis statistik pola jatuhnya cicak dari langit-langit selama setahun terakhir, interpretasi mimpi kolektif warga RW 03, pembacaan garis tangan patung pahlawan lokal (yang tangannya terbuat dari semen kasar), hingga pertunjukan seni interpretatif yang menggambarkan "jiwa" angka pilihan mereka. Semakin rumit, semakin tidak masuk akal, semakin tinggi poin yang didapat dari dewan juri.
+
+Dewan juri tahun ini terdiri dari tiga entitas terhormat: dua pensiunan wasit bulutangkis nasional yang terkenal karena keputusan *fault* mereka yang seringkali kontroversial dan tidak dapat diprediksi, serta satu buah durian jenis Montong yang secara aklamasi dianggap memiliki kebijaksanaan mendalam (dan aroma yang kuat). Keputusan durian biasanya diinterpretasikan berdasarkan jumlah duri yang menghadap ke arah kontestan saat presentasi selesai.
+
+Tuan Walikota Proklamator III sendiri memandang lomba ini dengan sangat serius. Baginya, ini bukan sekadar tradisi, tetapi juga cara unik untuk menjaga semangat "kegilaan terkontrol" yang menjadi ciri khas Kota Kerupuk Renyah. Ia sering memberikan wejangan kepada para kontestan, "Ingat, angka itu seperti kerupuk. Ada yang renyah di awal tapi melempem di akhir, ada yang butuh dicelup dulu baru terasa nikmatnya. Temukan kerenyahan kosmik angka pilihanmu!" Wejangan ini biasanya disambut dengan tatapan bingung, yang oleh Walikota diartikan sebagai pemahaman mendalam.
+
+## ## Duel Presentasi: Tarian Lele dan Spiral Kunyit
+
+Hari H Lomba Prediksi Angka Keramat tiba. Lapangan kota dipenuhi warga yang antusias, membawa bekal kerupuk dan teropong mainan. Panggung utama dihiasi dengan untaian bawang merah dan lampion berbentuk angka-angka acak. Piala Tapir Emas Berkilau Sambil Pegang Kalkulator Rusak diletakkan di tengah panggung, memantulkan sinar matahari dengan kemegahan yang sedikit berlebihan untuk sebuah piala yang menggambarkan seekor tapir tampak kaget memegang alat hitung yang jelas-jelas rusak (layarnya retak dan beberapa tombolnya hilang).
+
+Pak Sugondo tampil pertama. Dengan percaya diri yang bergetar, ia memulai presentasinya. Pertama, ia menunjukkan tumpukan 37 kaus kaki kiri motif ikan lele yang disusun membentuk piramida. "Lihatlah kesempurnaan struktur ini!" serunya. "Piramida melambangkan stabilitas, lele melambangkan kelihaian dalam lumpur kehidupan, dan 37... adalah fondasinya!" Para juri tampak berpikir keras, atau mungkin hanya mencium aroma kaus kaki yang samar.
+
+Puncak presentasi Pak Sugondo adalah tarian interpretatif berjudul "Gejolak Jiwa Angka 37". Mengenakan kostum yang terbuat dari karung goni dan topi berbentuk angka 3, ia bergerak meliuk-liuk menirukan gerakan ikan lele yang sedang mencari makan, sesekali berhenti untuk melakukan pose yang membentuk angka 7 dengan tubuhnya. Musik pengiringnya adalah suara ketukan sendok pada 37 kaleng biskuit kosong yang berbeda ukuran. Penonton terbagi antara yang terpukau oleh keberaniannya dan yang menahan tawa. Salah satu wasit bulutangkis terlihat mencatat sesuatu dengan serius, sementara durian Montong tampak... tidak bergerak, seperti biasa.
+
+Selanjutnya giliran Ibu Romlah. Dengan langkah anggun dan membawa diagram π raksasa yang digambar di atas spanduk bekas iklan obat kuat, ia memulai argumennya. "Saudara-saudara," katanya dengan suara lantang, "Kita tidak bisa lagi terjebak dalam angka-angka finit yang membosankan! Kita butuh aspirasi tak terhingga! Kita butuh π!" Ia kemudian memaparkan teorinya tentang bagaimana pola penerbangan burung gereja di atas alun-alun kota jika dianalisis selama 3.14159 hari akan membentuk fraktal yang berhubungan dengan π. Ia menunjukkan batu akiknya yang disusun spiral, mengklaim bahwa energi π dapat dirasakan jika kita meletakkan telinga cukup dekat (beberapa penonton mencoba dan hanya melaporkan mendengar suara dengungan samar AC gedung sebelah).
+
+Sebagai penutup, Ibu Romlah memainkan gamelan mininya. Nada yang keluar lebih mirip suara kaleng dipukul secara acak daripada harmoni matematis, tetapi ia memainkannya dengan penuh penghayatan, sesekali meneriakkan digit-digit π: "Tiga koma satu empat satu lima sembilan... rasakan getarannya!" Kedua wasit saling berpandangan, sementara durian Montong masih diam membisu. Tampaknya, ia tidak terkesan oleh desimal tak berujung.
+
+## ## Angka Pemenang dan Kejutan Kambing Seremonial
+
+Setelah semua kontestan (termasuk seorang pemuda yang mencoba membuktikan keberuntungan angka 8 dengan menyeimbangkan delapan buah kelapa di kepalanya sambil menyanyikan lagu dangdut) selesai, tiba saatnya pengumuman yang ditunggu-tunggu. Tuan Walikota Proklamator III naik ke panggung, topi pandannya sedikit miring.
+
+"Warga Kota Kerupuk Renyah yang berbahagia dan sedikit aneh!" serunya. "Dewan juri telah berunding melalui metode tatapan intens dan interpretasi jumlah duri durian. Proses penentuan Angka Keramat tahun ini melibatkan mekanisme terbaru kami!"
+
+Ia memberi isyarat. Dua petugas berseragam biru langit membawa sebuah kandang berisi seekor kambing putih yang tampak bosan. Kambing ini adalah Kambing Seremonial Kota, yang tugas utamanya adalah memakan salah satu dari puluhan wortel bernomor yang diletakkan di hadapannya. Angka pada wortel yang pertama kali dimakan habis akan menjadi Angka Keramat tahun itu. Ini dianggap metode paling adil dan paling tidak dapat diprediksi.
+
+Kambing itu dilepaskan. Ia mengendus beberapa wortel bernomor besar (termasuk 37 dan sebuah wortel yang diukir simbol π oleh Ibu Romlah dengan susah payah). Penonton menahan napas. Pak Sugondo menggenggam erat kaus kaki lele cadangannya. Ibu Romlah memejamkan mata, menggumamkan digit π.
+
+Kambing itu ragu sejenak, lalu dengan santai berjalan ke arah wortel bernomor... 4. Ia mengunyahnya dengan cepat dan lahap.
+
+Hening sejenak. Lalu Tuan Walikota berseru, "Angka Keramat tahun ini adalah... EMPAT! Angka yang melambangkan stabilitas meja, jumlah kaki hewan berkaki empat yang dapat diandalkan seperti kambing ini, dan tentu saja, jumlah sudut pada kerupuk persegi!"
+
+Penonton bersorak, sebagian karena lega ketegangan berakhir, sebagian lagi karena memang menyukai angka empat. Pak Sugondo tertegun. Empat? Angka yang begitu... biasa? Ibu Romlah membuka matanya, wajahnya menunjukkan kekecewaan mendalam. Empat bahkan bukan bilangan prima!
+
+## ## Kemenangan Tak Terduga dan Pasta Gigi Rasa Durian
+
+Pak Sugondo merasa dunianya runtuh. Usahanya sia-sia. Angka 37 sekali lagi gagal membuktikan keajaibannya. Ia duduk lemas di pinggir panggung, menatap nanar pada sisa-sisa presentasinya. Namun, saat ia merenungi nasibnya, sesuatu yang aneh terjadi. Tarian interpretatifnya tadi, yang diiringi musik kaleng biskuit, rupanya memiliki efek tak terduga.
+
+Seekor burung bangau besar, bagian dari kawanan yang kebetulan sedang migrasi melintasi Kota Kerupuk Renyah, tiba-tiba menukik turun dan mendarat dengan anggun di depan Pak Sugondo. Lalu satu lagi, dan satu lagi. Dalam beberapa menit, sekitar tiga puluh tujuh (tentu saja!) bangau berkumpul di sekitar Pak Sugondo, menatapnya dengan penuh rasa ingin tahu, seolah terhipnotis oleh aura absurditas yang dipancarkannya.
+
+Pemandangan ini begitu aneh dan tak terduga sehingga menarik perhatian semua orang, termasuk Tuan Walikota. "Luar biasa!" seru Walikota. "Meskipun angka 37 tidak terpilih sebagai Angka Keramat, Pak Sugondo telah menunjukkan kemampuan luar biasa untuk berkomunikasi dengan fauna migrasi melalui seni pertunjukan numerologis! Ini pantas mendapatkan penghargaan khusus!"
+
+Maka, meskipun Piala Tapir Emas jatuh ke tangan seorang bocah yang secara asal menebak angka 4 karena itu adalah nomor rumahnya, Pak Sugondo dianugerahi Penghargaan Spesial Harmoni Antarspesies Melalui Angka Ganjil. Hadiahnya? Medali berbentuk capung terbuat dari tutup botol bekas dan persediaan pasta gigi rasa durian untuk seumur hidup.
+
+Pak Sugondo menerima hadiahnya dengan perasaan campur aduk. Ia tidak mendapatkan piala utama, tetapi ia mendapatkan pengakuan – dan banyak sekali pasta gigi yang mungkin tidak akan pernah ia gunakan. Sementara itu, Ibu Romlah terlihat sibuk mengumpulkan remah-remah kerupuk di tanah, mencoba menyusunnya menjadi pola π yang baru, yakin bahwa perhitungannya hanya sedikit meleset.
+
+Kota Kerupuk Renyah kembali tenang, atau setidaknya setenang kota yang trotoarnya terbuat dari permen jahe. Lomba Prediksi Angka Keramat selesai, meninggalkan jejak tarian lele, spiral kunyit, dan pertanyaan abadi tentang apakah durian benar-benar bisa menjadi juri yang kompeten. Dan di suatu tempat, seekor tapir emas memegang kalkulator rusak, selamanya tampak kaget oleh absurditas itu semua.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man, Pak Sugondo, wearing a costume made of burlap sacks and a hat shaped like the number 3, is surrounded by exactly 37 large, elegantly posed storks on a town square stage. In the background, an eccentric mayor in a pandan-leaf top hat beams, while a large, golden tapir statue holding a broken calculator looks on. The scene feels surreal and humorously chaotic."

@@ -1,0 +1,42 @@
+# Ode Untuk Kain Pel Berdawai Enam
+
+## Prolog yang Sebenarnya Tidak Perlu Tapi Tetap Ditulis
+
+Di sudut kota yang terkenal bukan karena keindahannya, melainkan karena kemampuannya menghasilkan kemacetan bahkan saat hari libur nasional, berdirilah sebuah monumen kebosanan arsitektural bernama Gedung Wira Waskita Graha Sentosa. Gedung ini, jika dilihat dari jauh, tampak seperti tumpukan kotak sepatu raksasa yang ditinggalkan oleh dewa yang sedang pindahan dan lupa membawanya. Namun, di balik fasadnya yang monoton, gedung ini menyimpan sebuah obsesi yang hampir patologis: kebersihan. Bukan sekadar bersih biasa, tapi bersih level "Anda bisa makan sup langsung dari lantai lobi, meskipun tak seorang pun pernah benar-benar mencobanya karena takut ditangkap satpam".
+
+Penjaga kuil kebersihan ini adalah seorang pria bernama Barnabas Sudiro, atau Barnie bagi mereka yang cukup berani memanggilnya demikian (jumlahnya: nol). Barnie bukanlah petugas kebersihan biasa. Dia adalah maestro kain pel, virtuoso ember, dan filsuf sabun lantai. Senjata andalannya adalah sebuah alat pel model "Kilau Abadi 7000", yang ia rawat lebih baik daripada kebanyakan orang merawat hewan peliharaan atau hubungan percintaan mereka. Gagangnya terbuat dari paduan titanium ringan (setidaknya itulah yang Barnie katakan pada siapa saja yang mau mendengarkan), dan kain pelnya ditenun dari serat mikro bambu karbon hibrida yang diklaim dapat menyerap dosa-dosa kecil sekalipun.
+
+## Munculnya Disrupsi Musikal
+
+Kehidupan Barnie yang teratur dan berkilau (secara harfiah) mulai terusik oleh kehadiran entitas baru di trotoar depan gedung: seorang pria bernama Guntur Wicaksono. Guntur bukanlah ancaman konvensional seperti tumpahan kopi atau jejak sepatu berlumpur. Guntur adalah seorang pemain seruling. Bukan sembarang seruling, tapi seruling bambu sederhana yang ia mainkan dengan semangat yang berbanding terbalik dengan apresiasi penonton (yang sebagian besar terdiri dari tiang lampu dan tempat sampah).
+
+Setiap pagi, tepat pukul 09:17 (tidak pernah lebih cepat, tidak pernah lebih lambat, menimbulkan spekulasi liar di kalangan pegawai kantoran tentang kemungkinan Guntur memiliki jam atom pribadi), Guntur akan duduk di bangku beton yang sama dan mulai meniupkan melodi-melodi yang terdengar seperti campuran antara lagu daerah yang dimainkan mundur dan kucing yang terjepit pintu. Bagi Barnie, suara seruling itu bukan sekadar gangguan; itu adalah serangan sonik terhadap kesucian lantainya. Getaran udaranya, menurut teori Barnie, dapat "mengganggu tatanan molekuler lapisan pelindung lilin" yang baru saja ia aplikasikan dengan susah payah.
+
+Manajemen Gedung Wira Waskita Graha Sentosa, yang dipimpin oleh Ibu Larasati Pusponegoro (seorang wanita yang gaya rambutnya tampaknya menentang hukum gravitasi dan kesopanan), setuju dengan Barnie, meskipun alasannya lebih pragmatis. Suara seruling itu membuat para klien penting mengernyitkan dahi, dan lebih buruk lagi, mengganggu tidur siang kolektif para manajer tingkat menengah.
+
+## Upaya Pengusiran yang Berakhir Aneh
+
+Ibu Larasati mengerahkan seluruh artileri birokrasi untuk mengusir Guntur. Surat peringatan resmi (dicetak di atas kertas paling tebal dengan tinta emas) dikirimkan. Satpam (yang dilatih dalam seni menatap tajam dan bergumam tidak jelas) dikerahkan. Bahkan ada upaya menyewa pemain akordeon saingan untuk "menenggelamkan" suara seruling Guntur, yang berakhir dengan perkelahian musikal sengit yang melibatkan nada-nada sumbang dan beberapa lemparan partitur. Semuanya gagal. Guntur, dengan ketenangan seorang biksu yang baru saja memenangkan lotre, tetap kembali setiap pagi pukul 09:17.
+
+Sementara itu, Barnie mulai memperhatikan sesuatu yang aneh. Setiap kali Guntur memainkan nada tertentu – sebuah rangkaian nada melengking yang terdengar seperti alarm mobil sekarat – alat pel "Kilau Abadi 7000" miliknya akan bergetar samar. Awalnya ia mengira itu hanya imajinasinya, mungkin efek samping dari terlalu banyak menghirup uap pembersih. Namun, getaran itu semakin jelas. Suatu hari, saat Guntur mencapai klimaks nada sumbangnya, gagang alat pel Barnie tiba-tiba memanjang sekitar lima sentimeter dengan bunyi *'zwiiip'* pelan, sebelum kembali ke ukuran semula. Barnie menatap alat pelnya dengan curiga. Mungkinkah alat pel kesayangannya ini lebih dari sekadar alat pembersih lantai?
+
+## Simfoni Kebersihan yang Tak Terduga
+
+Kecurigaan Barnie terbukti benar pada suatu Selasa pagi yang mendung. Saat Guntur memainkan lagu andalannya (yang berjudul, menurut secarik kertas kumal di dekatnya, "Ratapan Pipa Bocor di Malam Hari"), Barnie sedang mengepel area lobi dengan semangat membara. Tepat ketika nada tinggi yang familiar itu mengalun, Barnie, dalam gerakan mengepel yang dramatis, tanpa sengaja menekan sebuah tonjolan kecil di gagang alat pelnya yang selama ini ia kira hanya cacat produksi.
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan kosakata manusia normal. Alat pel itu mengeluarkan dengungan bernada rendah. Lantai marmer di depannya, alih-alih menjadi lebih bersih, mulai bergetar hebat. Debu dan kotoran yang tak terlihat oleh mata biasa tiba-tiba terangkat ke udara, berputar-putar seperti tornado mini, lalu dengan anggun membentuk formasi yang sangat mirip... logo perusahaan pembuat sereal sarapan yang sudah bangkrut dua dekade lalu. Barnie dan beberapa pegawai yang kebetulan lewat hanya bisa melongo. Guntur, tak menyadari kekacauan sonik yang baru saja ia bantu ciptakan, terus memainkan serulingnya dengan khidmat.
+
+## Penjelasan yang Lebih Aneh dari Masalahnya
+
+Ibu Larasati, yang dipanggil ke tempat kejadian perkara (atau TKP – Tempat Kekacauan Pel), wajahnya memucat bukan karena debu berbentuk logo sereal, tetapi karena pengakuan. Ternyata, Gedung Wira Waskita Graha Sentosa dulunya adalah fasilitas riset rahasia untuk perusahaan "Solusi Higienis Futuristik" (anak perusahaan gagal dari produsen sereal yang sama). Alat pel "Kilau Abadi 7000" adalah prototipe "Pembersih Resonansi Akustik" yang dirancang untuk membersihkan menggunakan gelombang suara. Proyek itu gagal total karena alat tersebut hanya merespons frekuensi yang sangat spesifik dan tidak stabil, kadang membersihkan, kadang malah mengatur ulang debu menjadi bentuk-bentuk aneh, dan pernah sekali, mengubah seluruh persediaan kopi kantor menjadi jeli rasa anggur.
+
+Alat pel Barnie adalah satu-satunya prototipe yang selamat, secara keliru terjual sebagai surplus kantor. Dan seruling Guntur, yang ia beli seharga dua ribu rupiah di pasar loak karena "terlihat artistik", secara kebetulan sempurna menghasilkan frekuensi aktivasi yang hilang tersebut. Obsesi kebersihan gedung ini bukan sekadar kebijakan, tapi upaya panik untuk menutupi kegagalan teknologi pembersih sonik yang memalukan (dan berpotensi berbahaya jika debu mulai membentuk opini politik).
+
+## Epilog yang Mungkin Juga Tidak Perlu
+
+Situasi berakhir dengan antiklimaks yang membingungkan. Manajemen gedung, alih-alih mengusir Guntur, justru menawarinya kontrak sebagai "Konsultan Akustik Kebersihan", dengan tugas memainkan nada aktivasi tersebut setiap Selasa dan Jumat (di bawah pengawasan ketat Barnie, tentu saja). Barnie kini bukan lagi sekadar petugas kebersihan; ia adalah operator alat sonik presisi tinggi, sebuah peran yang ia jalani dengan keseriusan seorang kapten kapal selam nuklir.
+
+Lantai lobi Gedung Wira Waskita Graha Sentosa kini tidak hanya bersih, tetapi juga secara berkala dihiasi oleh patung-patung debu temporer yang artistik – kadang berbentuk logo sereal, kadang angsa, kadang potret samar wajah Ibu Larasati (yang terakhir ini biasanya segera 'dibersihkan' kembali oleh Barnie dengan metode konvensional). Guntur terus bermain, Barnie terus mengepel (atau mengoperasikan), dan kehidupan di gedung itu kembali normal, jika 'normal' bisa diartikan sebagai hidup berdampingan dengan alat pel sonik dan musisi jalanan yang secara kolektif dapat mengatur ulang debu di tingkat molekuler. Setidaknya, lantainya selalu bersih. Mungkin terlalu bersih.
+
+---
+**Illustration:** "A janitor in a pristine but absurdly shiny office lobby, holding a mop that has a complex-looking, slightly glowing control panel on its handle. He looks alarmed as tiny dust bunnies swirl in the air, forming the shape of a goofy cereal box mascot. Outside the glass door, a serene-looking man plays a simple bamboo flute, completely oblivious to the sonic cleaning chaos he's causing inside. The overall style should be cartoony and exaggeratedly clean, reminiscent of retro-futuristic optimism gone slightly wrong."

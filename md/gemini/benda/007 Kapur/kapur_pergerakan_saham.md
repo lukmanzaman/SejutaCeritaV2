@@ -1,0 +1,38 @@
+# Debu Putih dan Angka Merah Hijau
+
+## Tentang Batuan Sedimen dan Kegelisahan Finansial
+
+Barnaby Butterfield adalah tipe pria yang namanya terdengar seperti karakter dari buku anak-anak yang kurang laku, tetapi obsesinya jauh dari dunia dongeng yang ceria. Hidupnya berputar pada dua kutub yang tampaknya tidak berhubungan: kapur tulis—khususnya varietas *Cretaceous Chalk Dust Deluxe* yang menurutnya memiliki tekstur paling memuaskan—dan pergerakan grafik saham yang berkedip-kedip panik di layar ponsel pintarnya yang retak. Ponsel itu retak bukan karena jatuh, melainkan karena pernah dilempar Barnaby ke dinding saat mencoba menjelaskan korelasi antara indeks FTSE 100 dan pola cuaca kapur Kambrium kepada kucing tetangga yang tampak skeptis.
+
+"Lihat, Fluffy," Barnaby sering memulai monolognya di pagi hari, sambil mengamati aplikasi sahamnya dan mengelus sebatang kapur *Deluxe* miliknya, "Ini bukan sekadar angka acak. Ini adalah simfoni kosmik dari penawaran dan permintaan, yang, jika kau perhatikan baik-baik, beresonansi sempurna dengan struktur mikro-kristalin kalsium karbonat ini." Fluffy biasanya hanya mengeong, yang diartikan Barnaby sebagai persetujuan penuh.
+
+Dunia Barnaby terguncang—lebih tepatnya, bergetar lembut seperti kapur yang baru saja diketuk—ketika sebuah perusahaan baru bernama "ChalkCorp" muncul entah dari mana dan langsung melakukan IPO. ChalkCorp mengklaim telah merevolusi industri tulis-menulis dengan produk andalan mereka: "ChalkXtraordinaire," kapur yang diklaim anti-patah, bebas debu seratus persen, dan secara ilmiah (menurut brosur mereka yang penuh warna cerah dan font Comic Sans) dapat meningkatkan IQ pengguna sebesar 7 poin per goresan. Tentu saja, klaim terakhir ini tidak pernah diverifikasi oleh lembaga independen mana pun, kecuali mungkin oleh bagian pemasaran ChalkCorp sendiri.
+
+Saham ChalkCorp, dengan kode ticker CHLK, melesat seperti roket yang bahan bakarnya terbuat dari harapan dan gelembung spekulatif. Para analis di televisi, dengan setelan mahal dan rambut tertata kaku, mencoba menjelaskan fenomena ini dengan istilah-istilah seperti "disrupsi pasar," "potensi pertumbuhan eksponensial," dan "sinergi strategis berbasis silika." Barnaby hanya mendengus. "Amatir," gumamnya sambil memutar-mutar kapur *Deluxe*-nya. "Mereka tidak mengerti. Ini semua tentang frekuensi vibrasi kapur purba yang ditambang ChalkCorp. Aku bisa merasakannya."
+
+## Misteri di Balik Pergerakan Liar CHLK
+
+Pergerakan saham CHLK memang membingungkan. Suatu hari bisa naik 30% hanya karena rumor bahwa CEO mereka, seorang pria eksentrik bernama Reginald Piffle (yang menurut rumor lain dulunya adalah badut sirkus bernama "Piffle the Peculiar"), terlihat sedang sarapan sereal dengan susu almond. Keesokan harinya, sahamnya bisa anjlok 20% karena berita bahwa truk pengangkut kapur mereka salah belok dan berakhir di festival musik tekno.
+
+Barnaby, tentu saja, punya teorinya sendiri. Dia percaya bahwa setiap batang kapur ChalkXtraordinaire memancarkan "aura energetik" yang unik, yang secara kolektif mempengaruhi sentimen pasar. Dia mulai melakukan riset mendalam. Ini melibatkan kunjungan ke berbagai toko alat tulis, memegang setiap batang kapur ChalkXtraordinaire yang bisa dia temukan, menutup matanya, dan bergumam tentang "pola resonansi harmonik." Para penjaga toko biasanya hanya menyingkir pelan-pelan.
+
+Sebagai bagian penting dari risetnya, Barnaby selalu membawa kapur *Cretaceous Chalk Dust Deluxe* kesayangannya. Kapur ini, yang dia beri nama "Cecil," dianggapnya sebagai barometer pribadi. "Ketika CHLK naik, Cecil terasa sedikit hangat," catatnya di buku harian berlapis kulit imitasi. "Ketika turun, ada sedikit sensasi dingin. Dan kadang-kadang, tepat sebelum pergerakan besar, Cecil bergetar! Seperti... seperti sedang mencoba memberitahuku sesuatu!" Fakta bahwa getaran itu mungkin disebabkan oleh tangannya yang gemetar karena terlalu banyak kopi atau kecemasan finansial tidak pernah terpikir olehnya.
+
+Dia bahkan mencoba menghubungi Reginald Piffle. Setelah berhari-hari menelepon nomor layanan pelanggan ChalkCorp dan selalu disambungkan ke musik tunggu yang berupa rekaman suara orang mengunyah keripik kentang, Barnaby akhirnya berhasil mendapatkan alamat email kantor pusat. Dia mengirim email panjang lebar yang menjelaskan teori "vibrasi kapur kosmik"-nya, lengkap dengan diagram yang digambar tangan menggunakan—tentu saja—kapur. Dia tidak pernah mendapat balasan, kecuali email otomatis yang mengatakan, "Terima kasih atas masukan Anda. Pesan Anda penting bagi kami (tapi mungkin tidak terlalu penting)."
+
+## Keretakan di Fondasi Kapur
+
+Suatu Selasa pagi yang kelabu, pasar saham dibuka dengan kepanikan. Saham CHLK terjun bebas, anjlok 70% dalam hitungan menit. Telepon Barnaby berdering tanpa henti—notifikasi dari aplikasi sahamnya yang menjerit-jerit seperti alarm kebakaran di pabrik terompet. Para analis di TV, yang kemarin masih memuji-muji ChalkCorp, kini memasang wajah muram dan berbicara tentang "koreksi pasar yang tak terhindarkan" dan "penyesuaian valuasi fundamental."
+
+Barnaby berlari ke mejanya, tangannya meraih Cecil. Saat itulah terjadi. Dengan suara retakan kecil yang menyedihkan, hampir tak terdengar di tengah hiruk-pikuk notifikasi ponsel, Cecil patah menjadi dua bagian di tangannya.
+
+Barnaby terkesiap. Dia menatap dua potongan kapur putih itu, lalu ke grafik merah darah di layar ponselnya. Matanya melebar. "Sudah kuduga!" serunya ke ruangan kosong (Fluffy sedang tidur siang di bawah sofa). "Getarannya! Getarannya berhenti! Cecil tahu! Kapurnya retak! Ini pertanda kehancuran!"
+
+Di dunia luar, berita mulai menyebar. Ternyata, "revolusi" ChalkCorp hanyalah fasad. Kapur ChalkXtraordinaire sebenarnya adalah kapur murah dari pemasok generik yang dicelupkan ke dalam pengharum ruangan beraroma lavender dan dikemas ulang dalam kotak mewah. Laporan keuangan mereka lebih fiktif daripada novel fantasi epik. Dan Reginald Piffle? Dia terakhir terlihat di bandara, mengenakan hidung badut dan wig warna-warni, membeli tiket sekali jalan ke negara kecil yang tidak memiliki perjanjian ekstradisi dan terkenal dengan populasi alpaka liarnya yang besar.
+
+Namun, bagi Barnaby Butterfield, kebenaran duniawi itu tidak relevan. Baginya, penjelasannya jauh lebih mendalam, lebih... berkapur. Jatuhnya ChalkCorp adalah bukti tak terbantahkan dari teori besarnya: pasar saham dan dunia kapur terhubung dalam tarian kosmik yang tak terlihat. Cecil, kapur kesayangannya, adalah oracle-nya.
+
+Malam itu, Barnaby tidak tidur. Dia dengan hati-hati menempelkan kembali dua bagian Cecil menggunakan lem super. Kemudian, dia mengeluarkan seluruh koleksi kapurnya—berbagai merek, warna, dan tingkat kekerasan—dan menyusunnya di lantai seperti papan Ouija versi geologi. Dia mengambil buku catatan baru dan pena. Di halaman pertama, dia menulis dengan huruf kapital: "KONSULTASI SAHAM BERBASIS KAPUROLOGI: Membaca Masa Depan Finansial Melalui Debu Waktu." Dia merasa tercerahkan, siap menawarkan kebijaksanaan kapurnya kepada dunia yang bingung. Di luar jendelanya, pasar saham terus bergejolak, sama sekali tidak menyadari kekuatan prediktif yang tersembunyi dalam sebongkah kalsium karbonat.
+
+---
+**Illustration:** "A slightly disheveled man, Barnaby Butterfield, sitting cross-legged on the floor surrounded by dozens of chalk sticks of various colors arranged in a complex, mystical-looking pattern. He is holding a broken piece of white chalk to his ear like a phone, listening intently, while a stock market graph showing a dramatic crash is displayed on a cracked smartphone screen nearby. A confused cat watches him from under a sofa. The overall mood is absurdly serious yet comical."

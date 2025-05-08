@@ -1,0 +1,72 @@
+# Kala Tinta Melilit Kursi Kehormatan
+
+Okto Puspitaraga bukanlah anggota dewan perwakilan rakyat biasa Anda. Untuk permulaan, beliau memerlukan tangki air asin berkapasitas 3.000 liter yang dipasang khusus di sudut ruang sidang utama Gedung Paripurna Samudra Raya, lengkap dengan sistem filtrasi canggih dan pengatur suhu otomatis. Kedua, proses pengambilan sumpahnya melibatkan delapan tentakel yang diangkat secara khidmat (meskipun sedikit licin) dan suara 'blub blub' penuh wibawa yang diterjemahkan oleh ahli komunikasi interspesies yang berdiri di sampingnya. Okto adalah gurita Pasifik raksasa pertama—dan sejauh ini satu-satunya—yang berhasil menduduki kursi di lembaga legislatif terhormat Kota Pesisir Imajinatif, sebuah fakta yang masih membuat beberapa anggota dewan veteran sesekali mengucek mata atau mengecek resep kacamata mereka.
+
+## ## Babak Pertama: Adaptasi Akuatik di Lingkungan Darat
+
+Hari-hari pertama Okto di parlemen adalah sebuah simfoni kekikukan yang megah. Logistik saja sudah menjadi mimpi buruk bagi Sekretaris Jenderal Paripurna, Bapak Suryo Pranoto, seorang pria dengan garis rambut surut yang tampaknya berbanding lurus dengan tingkat stresnya. Memastikan suhu tangki Okto tetap stabil di angka 12 derajat Celcius saat AC gedung disetel untuk kenyamanan mamalia darat adalah tantangan tersendiri. Belum lagi masalah transportasi Okto dari kediaman akuatiknya ke gedung parlemen setiap hari—sebuah proses yang melibatkan truk tangki yang dimodifikasi khusus, pengawalan polisi lalu lintas (yang sirenenya terkadang membuat Okto berubah warna menjadi ungu gelap karena terkejut), dan tim khusus beranggotakan delapan orang untuk memindahkan Okto dengan hati-hati menggunakan tandu hidrolik.
+
+"Ini demi kemajuan demokrasi dan representasi lintas spesies," ujar Ibu Elara Suminar, anggota dewan muda dari partai Progresif Bahari, dengan antusias kepada wartawan yang mengerumuninya di lobi. "Kehadiran Bapak Okto membuka cakrawala baru dalam politik kita!"
+
+Di belakangnya, Bapak Drs. Bambang Widyatmoko, politisi senior dari partai Konservatif Pesisir, terlihat bergumam pelan sambil mengelap kacamatanya yang entah kenapa terasa lembap. "Cakrawala baru, atau sekadar potensi lantai becek?" bisiknya kepada ajudannya, yang hanya bisa mengangkat bahu dengan ekspresi pasrah.
+
+Di dalam ruang sidang, keberadaan Okto mengubah dinamika. Debat-debat yang biasanya panas dan penuh interupsi kini memiliki elemen tambahan yang tak terduga. Ketika sebuah argumen memanas, Okto seringkali akan mengubah pola warna kulitnya menjadi mosaik psikedelik yang membingungkan, sebuah taktik yang secara tidak sengaja seringkali berhasil meredakan ketegangan karena semua orang berhenti berteriak untuk mencoba menguraikan apa arti pola tersebut.
+
+Penerjemah Okto, seorang wanita muda bernama Larasati yang memiliki gelar ganda dalam biologi kelautan dan linguistik komparatif, melakukan pekerjaan heroik. Menerjemahkan kibasan tentakel yang rumit, semburan gelembung udara yang penuh makna, dan perubahan warna subtil menjadi bahasa parlementer yang sopan bukanlah tugas mudah.
+
+"Yang Terhormat Bapak Okto Puspitaraga," Larasati akan menerjemahkan dengan suara tenang setelah Okto melakukan serangkaian gerakan tentakel yang menyerupai tarian balet bawah air, "menyatakan keprihatinannya yang mendalam mengenai alokasi dana untuk infrastruktur pengolahan limbah di zona pesisir utara. Beliau menekankan bahwa kualitas air secara langsung memengaruhi kesejahteraan konstituennya... dan juga persediaan kerang tiram favoritnya."
+
+Kadang-kadang, terjemahannya menjadi sedikit lebih... interpretatif. Suatu kali, ketika seorang anggota dewan dari faksi lawan menyampaikan pidato yang sangat panjang dan membosankan, Okto terlihat menyemprotkan sedikit tinta ke sudut tangkinya. Larasati, setelah sejenak mengamati, mengumumkan, "Yang Terhormat Bapak Okto Puspitaraga ingin menyampaikan... kritik konstruktif mengenai efisiensi retorika." Anggota dewan yang bersangkutan tampak sedikit tersinggung tetapi tidak berani membantah interpretasi tersebut. Bagaimanapun, berdebat dengan gurita adalah wilayah politik yang belum terpetakan.
+
+## ## Intermezzo Tinta dan Benda Mengkilap
+
+Salah satu kebiasaan Okto yang paling menarik—dan terkadang merepotkan—adalah ketertarikannya pada benda-benda kecil yang berkilauan. Ini adalah sifat alami gurita, tentu saja, tetapi dalam konteks gedung parlemen, ini bisa menimbulkan situasi yang unik. Pulpen mewah yang terjatuh, pin kerah yang terlepas, bahkan sesekali kancing manset emas, secara misterius akan menghilang jika berada terlalu dekat dengan jangkauan salah satu tentakel Okto yang selalu ingin tahu, yang seringkali menyelinap keluar dari tangki ketika tidak ada yang memperhatikan.
+
+Bapak Bambang Widyatmoko pernah kehilangan kacamata bacanya selama rapat komisi yang krusial. Setelah pencarian panik selama lima belas menit, kacamata itu ditemukan bertengger dengan elegan di atas salah satu katup filter di dalam tangki Okto, berkilauan tertimpa cahaya lampu akuarium. Okto, ketika ditanya (melalui Larasati), hanya berkedip dengan matanya yang besar dan cerdas, seolah berkata, "Benda ini tampak lebih baik di sini, bukan?"
+
+Sekretaris Jenderal Suryo Pranoto harus mengeluarkan memo internal yang mengingatkan semua staf dan anggota dewan untuk "menjaga barang-barang pribadi yang berkilau dan berukuran kecil saat berada di sekitar area tangki Yang Terhormat Bapak Okto Puspitaraga." Memo itu juga menyarankan agar tidak memakai perhiasan yang terlalu mencolok saat berinteraksi langsung dengan sang anggota dewan cephalopoda tersebut.
+
+Kebiasaan ini, bagaimanapun, memiliki sisi positif yang tak terduga. Suatu hari, terjadi kepanikan kecil ketika sebuah flash drive berisi draf final RUU Perikanan Berkelanjutan yang sangat penting hilang tepat sebelum voting. Tuduhan saling dilontarkan, jari-jari menunjuk, dan suasana menjadi tegang. Ibu Elara Suminar tampak putus asa. Bapak Bambang Widyatmoko mengusulkan pembentukan panitia khusus investigasi kehilangan flash drive.
+
+Di tengah kekacauan itu, Larasati mendekati Ketua Sidang dengan ragu. "Permisi, Bapak Ketua," bisiknya. "Yang Terhormat Bapak Okto sepertinya ingin menunjukkan sesuatu."
+
+Semua mata tertuju pada tangki Okto. Dengan gerakan lambat dan penuh makna, salah satu tentakelnya terangkat dari balik sebuah batu karang dekoratif, memegang sebuah benda kecil berwarna perak yang berkilauan: flash drive yang hilang. Rupanya, benda itu terjatuh dari saku seorang staf yang sedang bersandar di tangki beberapa jam sebelumnya, dan naluri kolektor Okto segera mengambil alih.
+
+Keheningan melanda ruangan, diikuti oleh tawa lega dan tepuk tangan meriah (yang disambut Okto dengan perubahan warna menjadi semburat merah muda cerah, yang menurut Larasati adalah ekspresi kepuasan). RUU tersebut akhirnya berhasil divoting tepat waktu. Sejak saat itu, beberapa anggota dewan secara diam-diam mulai 'menjatuhkan' barang-barang kecil yang hilang di dekat tangki Okto, berharap naluri sang gurita bisa membantu menemukannya. Efektivitas metode ini, bagaimanapun, masih diperdebatkan.
+
+## ## Diplomasi Delapan Lengan dan Lobi Krill
+
+Okto Puspitaraga ternyata bukan hanya anggota dewan yang unik, tetapi juga seorang politisi yang cukup lihai dalam caranya sendiri. Beliau dengan cepat mempelajari seni lobi-lobi politik, meskipun metodenya sedikit berbeda dari rekan-rekannya. Alih-alih jamuan makan malam mewah atau pertemuan di kedai kopi, lobi ala Okto seringkali melibatkan undangan untuk 'mengamati sesi makan'-nya.
+
+Menyaksikan gurita raksasa dengan anggun menangkap dan melahap kepiting atau udang segar pilihan ternyata memiliki efek menenangkan yang aneh pada beberapa politisi yang stres. Ibu Elara Suminar mengklaim bahwa sesi mengamati Okto makan memberinya inspirasi untuk beberapa proposal kebijakan terbaiknya. Bapak Bambang Widyatmoko, meskipun awalnya enggan, mengakui bahwa ada "semacam ketenangan primordial" dalam menyaksikan proses tersebut, asalkan ia tidak berdiri terlalu dekat dengan zona cipratan air asin.
+
+Okto juga menggunakan 'diplomasi tinta' dengan sangat efektif. Semburan tinta kecil yang terkontrol bisa menandakan ketidaksetujuan yang halus, sementara semburan yang lebih besar (meskipun jarang terjadi dan selalu diikuti permintaan maaf yang diterjemahkan oleh Larasati) bisa menjadi tanda penolakan yang tegas. Suatu kali, ketika negosiasi anggaran untuk subsidi pakan krill impor berkualitas tinggi menemui jalan buntu, Okto melepaskan awan tinta hitam pekat yang memenuhi hampir separuh tangkinya. Pesan itu jelas: masalah ini tidak bisa ditawar. Anehnya, komite anggaran segera menemukan dana tambahan tak lama setelah insiden tersebut. Mungkin mereka hanya tidak ingin melihat demonstrasi tinta yang lebih besar lagi.
+
+Partisipasi Okto dalam pemungutan suara juga merupakan pemandangan tersendiri. Sebuah sistem tombol khusus yang tahan air dan cukup besar untuk ditekan dengan ujung tentakel dipasang di sisi tangkinya. Untuk suara 'setuju', Okto akan menekan tombol hijau. Untuk 'tidak setuju', tombol merah. Untuk 'abstain', dia akan menekan kedua tombol secara bersamaan, menghasilkan bunyi 'bloop-bloop' yang khas. Proses ini terkadang memakan waktu sedikit lebih lama, karena Okto tampaknya suka mempertimbangkan pilihannya dengan hati-hati, seringkali mengetuk-ngetuk kaca tangki dengan tentakelnya seolah sedang berpikir keras.
+
+Kehadirannya juga memicu beberapa perubahan kecil namun signifikan dalam tata tertib parlemen. Amandemen ditambahkan untuk mengakomodir "kebutuhan fisiologis unik anggota dewan non-mamalia," termasuk jeda sidang khusus untuk penggantian air tangki dan larangan penggunaan lampu kilat kamera di dekat area tangki Okto (karena bisa membuatnya stres dan berubah warna menjadi pola kotak-kotak yang membingungkan).
+
+## ## Skandal Kecil dan Resolusi yang Licin
+
+Tentu saja, karier politik Okto tidak sepenuhnya mulus. Sebuah 'skandal' kecil meletus ketika sebuah tabloid lokal, "Suara Pantai Sensasional," menerbitkan berita utama berjudul: "SKANDAL! Anggota Dewan Gurita Terlibat Cinta Segitiga dengan Dua Lobster Hias Milik Kolega?!"
+
+Berita itu, yang didasarkan pada pengamatan seorang staf kebersihan yang melihat Okto 'berinteraksi secara intens' dengan dua lobster yang disimpan di akuarium lobi milik anggota dewan lain, menyebabkan kegemparan sesaat. Konferensi pers darurat diadakan.
+
+"Yang Terhormat Bapak Okto Puspitaraga ingin mengklarifikasi," Larasati mengumumkan dengan wajah datar, sementara Okto di dalam tangkinya tampak sedikit memerah (atau mungkin itu hanya efek pencahayaan), "bahwa interaksi tersebut murni bersifat keingintahuan ilmiah dan apresiasi estetika terhadap krustasea. Tidak ada unsur romantis atau niat untuk mengganggu properti kolega."
+
+Untuk membuktikan ketulusannya, Okto kemudian 'memberikan hadiah' kepada pemilik lobster tersebut: sebuah kerang nautilus yang sangat indah dan langka, yang entah bagaimana muncul di dalam tangkinya keesokan harinya (dan kebetulan sangat mirip dengan salah satu koleksi pribadi Sekretaris Jenderal Suryo Pranoto, yang kemudian terlihat menghela napas panjang). Skandal itu mereda secepat kemunculannya, digantikan oleh berita tentang kenaikan harga ikan teri.
+
+Insiden lain melibatkan kunjungan delegasi dari negara tetangga. Kepala delegasi, seorang duta besar yang sangat formal dan agak kaku, bersikeras untuk berjabat tangan dengan semua anggota dewan, termasuk Okto. Larasati mencoba menjelaskan bahwa jabat tangan tradisional agak sulit dilakukan, tetapi sang duta besar bersikeras.
+
+Dengan enggan, Okto mengulurkan salah satu tentakelnya keluar dari tangki. Sang duta besar, sedikit ragu, menyambutnya. Apa yang terjadi selanjutnya digambarkan oleh saksi mata sebagai "jabat tangan yang paling lembap dan paling banyak lengan dalam sejarah diplomasi." Tentakel Okto, dengan ratusan pengisapnya yang sensitif, tampaknya 'memeriksa' tangan sang duta besar dengan sangat teliti, membuatnya sedikit pucat. Pertemuan itu berlangsung singkat setelahnya. Hubungan diplomatik, untungnya, tetap utuh, meskipun ada rumor bahwa sang duta besar kemudian sering terlihat memakai sarung tangan.
+
+## ## Warisan Cephalopoda: Lebih dari Sekadar Tinta di Atas Kertas
+
+Kehadiran Okto Puspitaraga di Gedung Paripurna Samudra Raya mungkin dimulai sebagai sebuah keanehan, sebuah eksperimen politik yang absurd. Namun, seiring berjalannya waktu, ia menjadi lebih dari sekadar itu. Debat-debat menjadi sedikit lebih berwarna (secara harfiah), fokus pada isu-isu lingkungan dan kelautan meningkat secara signifikan, dan entah bagaimana, efisiensi parlemen sedikit meningkat—mungkin karena tidak ada yang mau berlama-lama berdebat jika ada risiko terkena semburan tinta atau kehilangan benda berkilau.
+
+Okto mungkin tidak memberikan pidato-pidato yang menggelegar atau manuver politik yang rumit dalam arti tradisional. Komunikasinya mungkin membutuhkan penerjemah dan pemahaman yang lebih dalam. Namun, kehadirannya sendiri adalah sebuah pernyataan. Sebuah pengingat bahwa perspektif bisa datang dari tempat yang paling tak terduga, bahwa solusi bisa muncul dari pemikiran (atau tentakel) yang berbeda, dan bahwa politik, pada intinya, bisa menjadi jauh lebih aneh—dan mungkin sedikit lebih menarik—daripada yang kita bayangkan.
+
+Di sudut ruang sidang, di dalam tangki air asinnya yang berkilauan, Okto Puspitaraga terus mengamati, berubah warna, sesekali menyemprotkan tinta, dan mungkin, diam-diam mengumpulkan beberapa benda berkilau lagi. Dunia politik Kota Pesisir Imajinatif tidak akan pernah sama lagi, dan mungkin, itu adalah hal yang baik. Setidaknya, rapat-rapat kini jarang membosankan.
+
+---
+**Illustration:** "A slightly chaotic parliamentary chamber. In the corner, a large, sophisticated glass tank houses a giant octopus (Okto Puspitaraga), who is using one tentacle to casually press a large green 'YES' button on a waterproof panel attached to the tank. Another tentacle subtly snakes out of the tank, reaching towards a shiny gold pen lying on a nearby desk belonging to a flustered-looking politician in a suit (Bapak Bambang). The octopus is changing colors in a dizzying psychedelic pattern. A young woman (Larasati) stands beside the tank with a microphone, looking slightly overwhelmed. Other politicians in the background look on with expressions ranging from amusement to utter bewilderment."

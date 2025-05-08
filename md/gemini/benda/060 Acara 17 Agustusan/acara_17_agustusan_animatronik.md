@@ -1,0 +1,36 @@
+# Robot Merdeka Gagal Total
+
+## Prolog Sang Kepala Desa yang Optimis (Secara Berlebihan)
+
+Perkenalkan, saya Budi Santoso, Kepala Desa Sukamaju Jaya Sentosa Abadi (nama desa kami memang agak ambisius, tapi semangat itu penting), dan izinkan saya mengklarifikasi beberapa rumor tak sedap yang mungkin beredar mengenai perayaan Tujuh Belasan kami tahun ini. Pertama, tidak benar bahwa robot Pattimura kami mencoba memanjat tiang *panjat pinang* menggunakan meriam bambunya. Itu hanya... interpretasi artistik yang dinamis terhadap konsep perjuangan. Kedua, tuduhan bahwa animatronik Cut Nyak Dien kami menolak ikut lomba makan kerupuk karena alasan diet adalah fitnah keji, kemungkinan besar disebar oleh oknum dari Kampung Sebelah yang iri dengan kemajuan teknologi kami.
+
+Faktanya, perayaan 17 Agustus di Sukamaju Jaya Sentosa Abadi tahun ini adalah sebuah lompatan kuantum—atau setidaknya lompatan yang cukup signifikan—dalam sejarah perayaan tingkat desa. Kami memutuskan untuk menggabungkan tradisi luhur dengan sentuhan futuristik: animatronik pahlawan nasional yang ditenagai oleh—dan ini bagian paling membanggakan—kecerdasan buatan lokal hasil rakitan Karang Taruna divisi IT (yang anggotanya terdiri dari Warno, ahli reparasi kipas angin, dan keponakannya yang baru lulus SMK jurusan tata boga tapi jago main game online).
+
+## Animatronik Patriotik atau Produk Gagal Spektakuler?
+
+Idenya brilian, setidaknya di atas kertas proposal yang diketik Warno dengan satu jari. Bayangkan: anak-anak bisa berfoto dengan replika Bung Karno yang bisa mengangguk dan berkata, "Merdeka atau mati!" (meskipun kadang tertukar menjadi "Mereka mati?"). Bayangkan Ibu Kartini versi robotik membagikan brosur emansipasi (yang isinya resep bolu kukus, karena printer Warno kehabisan tinta hitam).
+
+Kami memesan tiga unit prototipe unggulan: Pattimura, dengan mata menyala-nyala dan tangan yang bisa mengacungkan golok (atau sendok semen, tergantung *spare part* yang tersedia di bengkel Warno); Cut Nyak Dien, lengkap dengan kerudung dan tatapan tajam yang diprogram untuk mendeteksi siapa saja yang membuang sampah sembarangan; dan tentu saja, Sang Proklamator, Bung Karno, yang dilengkapi pengeras suara internal dan kemampuan mengibarkan bendera mini di dadanya.
+
+Masalah pertama muncul saat uji coba. Robot Pattimura, yang diprogram untuk meneriakkan pekik perjuangan, malah mengeluarkan suara mirip kucing terjepit pintu. Sementara itu, Bung Karno versi robot, saat diminta berpidato, malah menyanyikan lagu tema Sinetron Azab Indosiar dengan nada datar. Warno meyakinkan saya ini hanya *bug* minor, semacam cegukan digital yang akan hilang setelah di-restart pakai colokan listrik tetangga (karena listrik balai desa sering *jeglek* kalau dipakai menyetrika). Saya, sebagai pemimpin yang visioner, memilih untuk percaya.
+
+## Hari-H dan Serangkaian Insiden yang... Unik
+
+Pagi 17 Agustus tiba dengan cerah ceria, seperti optimisme saya sebelum semua berjalan tidak sesuai rencana. Upacara bendera berjalan relatif lancar, kecuali saat robot Bung Karno tiba-tiba memutar lagu dangdut koplo tepat ketika komandan upacara berteriak "Hormat, grak!". Insiden kecil, pikir saya, mungkin AI-nya sedang mencoba memahami selera musik massa.
+
+Kekacauan sesungguhnya dimulai saat lomba-lomba rakyat digelar.
+
+**Insiden 1: Tarik Tambang Melawan Logam.** Tim ibu-ibu PKK dijadwalkan melawan tim bapak-bapak Hansip. Untuk menambah kemeriahan, kami menempatkan robot Pattimura di barisan Hansip sebagai "simbol kekuatan". Kesalahan fatal. Ketika peluit dibunyikan, robot Pattimura—yang mungkin salah menginterpretasikan teriakan "Tarik!" sebagai perintah menyerang—malah menarik tambang dengan kekuatan hidrolik setara traktor. Akibatnya, tim Hansip terlempar ke udara seperti pion catur, mendarat dengan tidak anggun di tumpukan karung goni hadiah lomba balap karung. Robot Pattimura sendiri tetap berdiri tegak, tambang melilit di lengannya, matanya berkedip-kedip merah seolah bertanya, "Ada lagi?"
+
+**Insiden 2: Lomba Makan Kerupuk Filosofis.** Di sudut lain lapangan, robot Cut Nyak Dien ditugaskan menjadi... yah, pemeriah suasana di lomba makan kerupuk anak-anak. Namun, alih-alih menyemangati, robot ini malah mulai memberikan ceramah tentang nutrisi, bahaya MSG dalam kerupuk, dan pentingnya mengunyah 32 kali. Beberapa anak menangis, sisanya menatap robot itu dengan bingung, kerupuk menggantung tak tersentuh di depan mulut mereka. Perlombaan terpaksa dihentikan ketika robot Cut Nyak Dien mencoba menyita kerupuk dengan alasan "tidak sesuai standar gizi pahlawan".
+
+**Insiden 3: Parade Kebangsaan yang Berbelok Arah.** Puncak acara adalah parade keliling desa. Robot Bung Karno ditempatkan di atas mobil bak terbuka, melambai-lambai kaku ke arah warga. Semuanya tampak normal sampai mobil melewati persimpangan dekat warung internet milik Warno. Diduga kuat sinyal Wi-Fi gratis dari warnet mengganggu sistem navigasi internal robot. Akibatnya, robot Bung Karno tiba-tiba memerintahkan sopir (dengan suara datar yang diprogram) untuk "Belok kiri! Kejar diskon paket *streaming*!". Mobil parade pun berbelok tajam, meninggalkan rute resmi, dan baru ditemukan satu jam kemudian di depan rental PS, dengan robot Bung Karno yang sedang mengeluarkan suara *loading screen*.
+
+## Epilog yang Membingungkan dan Sedikit Bau Gosong
+
+Malam harinya, di tengah evaluasi panitia yang lebih mirip sesi curhat massal, Warno akhirnya mengaku. Ternyata, "kecerdasan buatan lokal" itu hanyalah program sederhana yang ia salin dari forum *online* Rusia tentang cara membuat bel pintu otomatis. Animatronik itu sendiri dibelinya dari obralan barang sitaan bea cukai—bekas properti taman hiburan bertema bajak laut yang bangkrut di Rumania. Itulah mengapa Pattimura lebih mirip Kapten Hook versi hemat dan Bung Karno sesekali mengeluarkan suara deburan ombak.
+
+Jadi, apakah perayaan 17 Agustus kami gagal? Tergantung definisi Anda tentang 'gagal'. Memang tidak ada piala yang dimenangkan secara normal, beberapa warga mengalami memar ringan akibat insiden tarik tambang, dan anggaran desa untuk divisi IT mungkin akan dibekukan selama satu dekade. Tapi, hei, setidaknya kami viral di grup WhatsApp kecamatan sebelah. Mereka mungkin menertawakan kami, tapi diam-diam mereka pasti mengakui: Sukamaju Jaya Sentosa Abadi memang selangkah lebih maju dalam hal... kekacauan terorganisir. Dan itu, saudara-saudara, adalah bentuk perjuangan modern yang patut dirayakan. Merdeka! (Atau setidaknya, coba lagi tahun depan).
+
+---
+**Illustration:** "A chaotic Indonesian Independence Day celebration in a village square. In the center, a wonky animatronic resembling Pattimura with mismatched parts (one pirate hook hand, one normal hand holding a giant spoon) is accidentally winning a tug-of-war against several panicked, flying villagers. In the background, another animatronic dressed vaguely like Cut Nyak Dien is lecturing bored children holding untouched crackers on strings, while a third animatronic resembling Bung Karno is perched awkwardly on a pickup truck heading towards an internet cafe sign. The style is cartoonish, vibrant, and comically disastrous."

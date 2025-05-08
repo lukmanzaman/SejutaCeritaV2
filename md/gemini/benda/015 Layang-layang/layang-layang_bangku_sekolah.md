@@ -1,0 +1,42 @@
+# Riwayat Angin dari Kursi Pojok Belakang
+
+## Prolog yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Anda tahu, ada hal-hal tertentu dalam hidup yang menempel lebih lekat dari permen karet di bawah bangku sekolah. Bagi saya, salah satunya adalah kenangan tentang Sekolah Menengah Atas Pangeran Diponegoro Cabang Pinggiran Tol, atau yang kami singkat SMPADPCPT, sebuah institusi pendidikan yang lebih terkenal karena arah anginnya yang membingungkan ketimbang prestasi akademiknya. Dan tentu saja, Kompetisi Layang-Layang Tahunan "Angin Pembawa Reputasi". Lupakan ujian nasional atau debat bahasa Inggris, di SMPADPCPT, harga diri Anda diukur dari seberapa tinggi layang-layang Anda bisa menari di angkasa, atau lebih tepatnya, seberapa lihai Anda mengakali peraturan nomor 37b ayat 4 tentang "Penggunaan Benang Gelasan yang Disahkan Secara Notariil oleh Kucing Kantin".
+
+Saya sendiri, Budi Angkasa (nama yang ironisnya sangat cocok, meskipun orang tua saya bersumpah itu hanya kebetulan), bukanlah penerbang layang-layang legendaris. Saya lebih dikenal sebagai penghuni tetap Bangku Sekolah Nomor Seri AX-78/III/Koridor Belakang/DekatPotKaktusYangSelaluHaus. Bangku ini, oh, jangan remehkan bangku ini. Ini bukan sekadar kayu dan besi lapuk tempat menaruh bokong saat guru menjelaskan—lagi-lagi—tentang perbedaan antara mitosis dan meiosis seolah itu adalah kunci kebahagiaan universal. Bangku AX-78/III adalah episentrum bisikan strategi layang-layang, tempat transaksi gelap benang cap ikan lele skerosis, dan, yang paling penting, satu-satunya bangku di seluruh sekolah yang memiliki ukiran samar berbentuk konstelasi Orion jika dilihat saat bulan purnama melalui jendela yang retakannya pas membentuk teleskop darurat. Setidaknya, itulah yang saya yakini.
+
+## Kurikulum Aerodinamika dan Filsafat Kayu Lapuk
+
+Pendidikan di SMPADPCPT berjalan sedikit berbeda. Fisika lebih banyak membahas sudut elevasi optimal untuk layang-layang jenis "koang modifikasi knalpot" agar tidak tersangkut di kabel listrik tegangan rendah milik Pak RT sebelah. Kimia fokus pada pembuatan perekat super dari campuran nasi basi dan getah nangka muda—resep rahasia yang dijaga ketat oleh geng "Sayap Malam". Biologi? Kami mempelajari pola migrasi capung sebagai indikator arah angin terbaik, meskipun capung-capung itu tampaknya lebih tertarik pada aroma misterius dari laboratorium Tata Boga.
+
+Kompetisi itu sendiri adalah sebuah mahakarya birokrasi absurd. Peraturan setebal kamus telepon (benda yang mungkin tidak Anda kenali jika lahir setelah era internet merajalela) mencakup segalanya. Ukuran layang-layang tidak boleh melebihi "rentang sayap elang Jawa yang sedang merenung," sebuah satuan ukur yang definisinya berubah setiap tahun tergantung mood kepala sekolah, Bapak Sanusi Wijaya. Bapak Sanusi adalah sosok misterius yang hanya berkomunikasi lewat interkom dengan suara yang terdengar seperti kaleng kerupuk digelindingkan menuruni tangga. Pengumumannya selalu samar: "Perhatian... siswa-siswi... angin... mungkin... bertiup... harap... waspada... terhadap... tupai..."
+
+Kompetisi ini melahirkan legenda dan rivalitas. Ada Siti "Angin Puyuh" Nurjanah, yang mampu membuat layang-layang dari struk belanja ibunya dan menerbangkannya hanya dengan kekuatan tatapan tajam. Saingan abadinya adalah Joko "Halilintar Senja" Prakoso, yang benangnya konon direndam dalam air mata kekecewaan guru matematika. Saya? Saya punya Bangku AX-78/III dan keyakinan naif bahwa ukiran konstelasi Orion itu akan memberi saya semacam pencerahan kosmik.
+
+## Bangku Keramat dan Insiden Benang Kusut Universal
+
+Tahun itu, saya bertekad untuk menang. Bukan demi piala berbentuk layang-layang emas imitasi yang catnya mudah luntur, tapi demi membuktikan bahwa penghuni bangku pojok belakang juga bisa mencapai langit. Bahan layang-layang saya, sesuai peraturan 12c, terbuat dari kertas ulangan Matematika tahun lalu (nilai C-, cukup aerodinamis menurut perhitungan saya) dan rangkanya dari lidi sapu ijuk yang saya "pinjam" dari gudang. Benangnya? Saya berhasil menukar bekal makan siang saya selama seminggu untuk mendapatkan segulung benang "Naga Terbang Menyulam Takdir" dari seorang senior misterius yang hanya muncul saat gerhana matahari parsial.
+
+Hari H tiba. Lapangan sekolah penuh sesak. Udara berbau persaingan, keringat, dan sedikit aroma hangus dari kantin (mereka mencoba resep baru: "Nugget Kejutan Arang"). Bapak Sanusi memberikan pidato pembukaan melalui interkom, yang sebagian besar isinya terdengar seperti "Khrrr... shhh... layangan... jangan... lupa... bayar... SPP... gluduk... khrrr..."
+
+Saya duduk sejenak di Bangku AX-78/III sebelum menuju lapangan, menyentuh ukiran Orion itu untuk keberuntungan. Anehnya, ukiran itu terasa sedikit longgar hari ini. Saya mengabaikannya, menganggapnya sebagai getaran kosmik pra-kompetisi.
+
+Pertandingan dimulai. Layang-layang beterbaran seperti konfeti warna-warni yang mencoba kabur dari pesta yang membosankan. Siti Nurjanah melesat tinggi dengan layang-layang struknya. Joko Prakoso melepaskan benang air matanya dengan raungan dramatis. Saya, dengan penuh keyakinan, melepaskan layang-layang kertas ulangan saya. Ajaib! Dia naik! Lebih tinggi! Melewati layang-layang lain! Orion pasti mendengar doa saya!
+
+Saat layang-layang saya mencapai titik tertinggi, tepat ketika saya merasa kemenangan sudah di depan mata, sesuatu yang aneh terjadi. Benang saya terasa berat. Sangat berat. Seperti menarik seekor gajah yang sedang mogok makan. Lalu, terdengar suara *KREEEKKK* yang mengerikan dari arah gedung sekolah.
+
+Semua mata tertuju ke sana. Jendela di dekat Bangku AX-78/III pecah berantakan. Dan dari lubang itu, terulur... sebuah antena parabola mini, yang tersangkut di benang layang-layang saya! Antena itu terhubung ke sebuah perangkat reyot yang sekarang tergantung miring di bekas tempat ukiran Orion di bangku saya.
+
+## Wahyu dari Balik Kayu Lapuk
+
+Kekacauan meletus. Guru-guru berlarian. Bapak Sanusi mengeluarkan suara "Gluduk-gluduk-PANIK!" dari interkom. Ternyata, Bangku AX-78/III bukanlah portal kosmik. Ukiran Orion itu hanyalah penutup darurat untuk perangkat ilegal penangkap sinyal TV kabel milik Pak Amat, penjaga sekolah, yang diam-diam menyalurkannya ke ruang guru agar mereka bisa menonton sinetron India saat jam istirahat. Layang-layang saya, dengan ketinggiannya yang fenomenal, secara tidak sengaja telah "menangkap" antena penyelundup sinyal itu.
+
+Kompetisi dibatalkan. Pak Amat diskors (tapi tetap bisa menonton TV di rumah). Saya? Saya mendapat detensi selama sebulan karena "membahayakan infrastruktur penyiaran ilegal sekolah" dan "penyalahgunaan kertas ulangan bernilai historis rendah." Tapi anehnya, saya tidak merasa kalah.
+
+Informasi baru ini mengubah segalanya. Kompetisi layang-layang itu, dengan segala peraturannya yang gila, mungkin hanyalah pengalih perhatian besar-besaran agar tidak ada yang curiga dengan bisnis TV kabel bawah tanah Pak Amat. Atau mungkin, Bapak Sanusi sengaja membuat peraturan serumit itu agar semua orang sibuk dan tidak menyadari bahwa anggaran sekolah lebih banyak dialokasikan untuk perbaikan interkom daripada buku pelajaran. Siapa tahu? Perspektif saya tentang SMPADPCPT, tentang layang-layang, bahkan tentang makna ukiran di bangku sekolah, berubah total. Semua kerumitan itu, semua drama itu, ternyata dipicu oleh keinginan kolektif para guru untuk tidak ketinggalan episode terbaru "Mahabharata Remastered".
+
+Saya tidak pernah memenangkan kompetisi layang-layang. Tapi saya belajar sesuatu yang jauh lebih berharga hari itu, meskipun saya tidak yakin apa tepatnya. Mungkin tentang bagaimana hal-hal besar sering kali memiliki penjelasan yang sangat sepele dan agak memalukan. Atau mungkin hanya tentang betapa pentingnya memeriksa bagian bawah bangku Anda sesekali. Anda tidak pernah tahu antena apa yang mungkin Anda temukan.
+
+---
+**Illustration:** "An absurdly high kite made of old math test papers accidentally snagging a rusty mini satellite dish antenna that has just burst out from a dilapidated wooden school desk (desk AX-78/III specifically visible), causing chaos among students and teachers in a schoolyard below during a kite festival. The school building looks slightly run-down, and the sky is filled with other bizarre kites. One teacher is facepalming dramatically while holding a rulebook thicker than a brick."

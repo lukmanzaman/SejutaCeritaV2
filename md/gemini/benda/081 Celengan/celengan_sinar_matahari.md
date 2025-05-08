@@ -1,0 +1,42 @@
+# Fenomena Fotosintesis Finansial Porcelino
+
+## Tentang Seorang Pria dan Babinya yang Statis
+
+Pak Wiryo Hadiningrat, seorang pria yang namanya terdengar jauh lebih megah daripada kehidupannya yang berkisar pada jadwal minum teh sore dan misteri kaus kaki yang hilang sebelah di mesin cuci, memiliki satu konstanta dalam hidupnya yang bergejolak oleh ketidakpastian diskon supermarket: sebuah celengan keramik berbentuk babi. Babi ini, yang secara tidak imajinatif namun penuh kasih sayang ia panggil Porcelino, bukanlah sekadar wadah recehan. Bagi Pak Wiryo, Porcelino adalah simbol stabilitas fiskal, benteng terakhir melawan inflasi tak terlihat yang menggerogoti daya beli uang pensiunnya seperti rayap kelaparan di perpustakaan kayu.
+
+Porcelino duduk dengan anggun (sejauh babi keramik bisa anggun) di atas meja kecil dekat jendela, tempat ia bisa menikmati pemandangan monoton tembok rumah tetangga dan, yang lebih penting, bermandikan cahaya keemasan matahari pagi setiap hari antara pukul 07:13 hingga 08:02, tergantung pada kemiringan aksis bumi dan apakah awan kumulonimbus sedang berkonspirasi untuk merusak harinya. Pak Wiryo percaya, dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja memenangkan lotre atau salah membaca tanggal kedaluwarsa yogurt, bahwa sinar matahari pagi ini memberikan semacam 'energi positif' pada tabungannya.
+
+## Anomali Gravitasi Lokal atau Pencurian Skala Mikro?
+
+Masalah dimulai pada suatu Rabu pagi yang cerah, hari yang biasanya ditandai dengan kedatangan tukang roti keliling dan keputusan sulit antara rasa cokelat atau keju. Saat melakukan ritual mingguannya—mengangkat Porcelino untuk merasakan 'berat kemakmuran'—Pak Wiryo merasakan sesuatu yang salah. Sangat salah. Porcelino terasa... lebih ringan. Tidak secara dramatis, bukan seperti tiba-tiba isinya berubah menjadi kapas atau harapan politisi, tetapi cukup ringan untuk membuat alis Pak Wiryo bertaut seperti dua ulat bulu yang sedang berdebat sengit.
+
+Pikiran pertamanya adalah pencurian. Tapi siapa? Rumahnya terkunci rapat seperti brankas bank Swiss (meskipun isinya jauh lebih sedikit menarik). Hantu? Terlalu klise. Tikus? Mereka lebih tertarik pada sisa remah biskuit daripada logam bernikel. Mungkin semut? Pak Wiryo pernah membaca artikel (di blog yang sangat tidak kredibel) tentang koloni semut super yang mampu membangun peradaban berbasis logam. Dia menghabiskan setengah jam berikutnya mencoba menginterogasi barisan semut di dekat kaki meja, menggunakan kaca pembesar dan nada suara yang ia harap terdengar mengintimidasi. Hasilnya nihil; semut-semut itu tampaknya lebih sibuk dengan urusan internal mereka yang rumit.
+
+## Hipotesis Heliosentris yang Meragukan
+
+Setelah menyingkirkan kemungkinan invasi artropoda metalurgi, pikiran Pak Wiryo melayang ke satu-satunya variabel lain yang berinteraksi secara teratur dengan Porcelino: sinar matahari. Mungkinkah? Mungkinkah energi fotonik dari matahari, dalam konsentrasi tertentu pada pagi hari, memiliki efek samping yang tidak terdokumentasi pada paduan logam recehan? Mungkin semacam 'penguapan dingin' atau transmutasi alkimia yang mengubah tembaga dan nikel menjadi gas tak terlihat beraroma ozon?
+
+Teori ini, meskipun terdengar seperti sesuatu yang akan diusulkan setelah terlalu banyak minum kopi dan membaca komik fisika kuantum, mulai mengakar di benak Pak Wiryo. Dia mulai mencatat durasi dan intensitas paparan sinar matahari Porcelino setiap pagi, bahkan mencoba menghitung sudut datang foton menggunakan busur derajat sekolah tua dan aplikasi ponsel yang akurasinya meragukan. Dia merasa seperti Galileo yang sedang menyelidiki konspirasi kosmik, hanya saja objek studinya adalah babi keramik dan beberapa ratus koin receh.
+
+## Konsultasi dengan Orakel Kompleks Perumahan
+
+Merasa menemui jalan buntu dalam penelitian solarnya, Pak Wiryo memutuskan untuk mencari pendapat kedua. Pilihannya jatuh pada Bu Laksmi, tetangga sebelah yang reputasinya sebagai sumber informasi (dan gosip) tak tertandingi di kompleks perumahan itu. Bu Laksmi mendengarkan teori fotosintesis finansial Pak Wiryo dengan saksama, sesekali mengangguk sambil menyeruput teh melati dari cangkir bergambar kucing lucu yang sedang naik sepeda.
+
+"Sinar matahari, Pak Wiryo?" Bu Laksmi meletakkan cangkirnya. "Bisa jadi, bisa jadi. Tapi saya punya teori lain." Dia mencondongkan tubuhnya, menurunkan suaranya seolah-olah hendak membocorkan rahasia negara. "Saya dengar dari keponakan teman saya yang kerja di pabrik keramik... katanya, beberapa celengan babi itu sebenarnya punya *portal mini* di dalamnya. Untuk mengirim uang ke dimensi lain. Mungkin Porcelino Anda sedang mengirim sumbangan untuk pembangunan jembatan antar-realitas?"
+
+Pak Wiryo menatap Bu Laksmi. Dibandingkan dengan portal dimensi, teorinya tentang sublimasi logam akibat sinar matahari tiba-tiba terdengar sangat masuk akal dan membosankan. Dia berterima kasih atas 'wawasan' Bu Laksmi dan kembali ke rumah, merasa lebih bingung dari sebelumnya.
+
+## Eksperimen Epik dengan Hasil Antiklimaks
+
+Bertekad untuk membuktikan teorinya sendiri (dan mengabaikan kemungkinan Porcelino adalah duta besar antar-dimensi), Pak Wiryo merancang sebuah eksperimen. Dia memindahkan Porcelino ke sudut ruangan yang paling gelap, jauh dari jangkauan sinar matahari pagi yang licik itu. Sebagai kontrol, dia menempatkan segenggam koin receh di piring kecil persis di tempat Porcelino biasa berjemur. Dia akan memantau berat kedua sampel selama seminggu penuh.
+
+Minggu berlalu dengan lambat, diisi dengan penimbangan koin yang cermat dan pengamatan intensif terhadap piring receh (yang, sejauh ini, tidak menunjukkan tanda-tanda penguapan fotonik). Pada hari ketujuh, Pak Wiryo menimbang Porcelino di tempat gelapnya. Anehnya, beratnya *masih* berkurang, meskipun dengan laju yang sedikit lebih lambat. Sementara itu, koin di piring tetap stabil beratnya. Teorinya runtuh seperti rumah kartu di tengah angin topan.
+
+Frustrasi, Pak Wiryo mengangkat Porcelino, mungkin sedikit terlalu kasar. Celengan itu terlepas dari tangannya, jatuh ke lantai keramik dengan bunyi 'KRAK!' yang memilukan dan final. Hati Pak Wiryo ikut retak. Namun, di antara pecahan keramik berwarna merah muda itu, tergeletak sebuah benda kecil yang aneh: sebuah modul getar mini, seperti yang biasa ditemukan di ponsel murah atau mainan anak-anak yang menyebalkan, terhubung dengan kabel tipis ke panel surya seukuran prangko yang terlepas dari bagian punggung dalam celengan.
+
+Sebuah bola lampu imajiner (bertenaga surya, tentu saja) menyala di atas kepala Pak Wiryo. Sinar matahari itu *memang* penyebabnya, tetapi bukan melalui fisika eksotis. Sinar matahari itu hanya mengisi daya panel surya mini, yang kemudian mengaktifkan motor getar. Getaran konstan inilah yang secara perlahan tapi pasti 'menggiring' koin-koin paling atas untuk meluncur keluar melalui slot koin yang sama tempat mereka dimasukkan, terutama jika celengan itu sedikit miring karena permukaan meja yang tidak rata. Koin-koin itu jatuh tanpa suara ke karpet tebal di bawah meja, dan kemudian secara tidak sengaja tersapu oleh robot penyedot debu otomatis Pak Wiryo (yang ia beri nama Debu Destroyer 3000) dan berakhir di kantong debunya yang gelap dan terlupakan.
+
+Pak Wiryo menatap pecahan Porcelino, panel surya mungil, dan motor getarnya. Ini bukan konspirasi kosmik atau fisika aneh. Ini hanyalah hasil dari desain produk yang buruk, kemungkinan besar dirancang oleh seorang insinyur magang yang terlalu antusias dengan energi terbarukan dan lupa hukum dasar gravitasi dan gesekan. Misteri logam lenyap itu ternyata hanyalah kasus keteledoran teknologi tingkat rendah. Sambil menghela napas panjang, Pak Wiryo memutuskan bahwa metode menabung paling aman mungkin adalah menyimpannya di kaleng biskuit kosong. Setidaknya kaleng biskuit tidak punya ambisi bertenaga surya.
+
+---
+**Illustration:** "A whimsical cartoon scene depicting a slightly frazzled elderly man (Pak Wiryo) staring in bewildered horror at the scattered pink ceramic shards of a broken piggy bank on the floor. Among the shards, a tiny solar panel and a miniature vibrating motor with wires are clearly visible. In the background, sunlight streams through a window, perfectly illuminating a small pile of coins that have subtly vibrated out of the piggy bank's slot onto the floor, unnoticed until now. A small, sleek robot vacuum cleaner is nearby, looking innocently complicit."

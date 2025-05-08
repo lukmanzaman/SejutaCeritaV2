@@ -1,0 +1,38 @@
+# Hortikultura Histeria Hipotesis Hijau
+
+## Tentang Paman Bejo dan Kegilaan Vegetatifnya
+
+Paman Bejo saya adalah tipe pria yang percaya bahwa rumput tetangga tidak hanya lebih hijau, tetapi juga mungkin berkomplot melawannya. Kebun buahnya, yang terletak di petak tanah yang secara geografis seharusnya tidak mampu menumbuhkan apa pun selain kekecewaan dan tagihan air yang membengkak, adalah pusat alam semestanya. Mangga-mangganya bukan sekadar buah; mereka adalah duta besar diplomatik rasa manis. Jambu bijinya bukanlah sekadar jambu; mereka adalah bola-bola kesempurnaan berwarna merah muda yang mengandung lebih banyak vitamin C daripada apotek kecil. Dan duriannya... oh, duriannya adalah legenda. Buah berduri itu, yang oleh sebagian besar peradaban dianggap sebagai senjata biologis yang menyamar menjadi makanan penutup, di tangan Paman Bejo berubah menjadi simfoni krim vanila dengan sedikit aroma kaos kaki bekas pakai atlet maraton—dalam artian yang paling positif, tentu saja.
+
+Namun, di samping kebun buah yang epik ini, terdapat obsesi Paman Bejo yang lain, sebuah dunia miniatur yang membutuhkan tingkat perhatian yang biasanya hanya diberikan pada kode peluncuran nuklir atau resep rahasia minuman bersoda. Koleksi bonsainya. Lusinan pohon kecil yang dipelintir, dipangkas, dan dibentuk menjadi versi miniatur dari keagungan alam, berdiri dalam pot-pot keramik mahal di teras belakang. Ada pinus kerdil yang tampak merenungkan makna kehidupan, maple mungil yang daunnya berubah warna dengan keanggunan seorang diva opera, dan—ini yang paling penting, meskipun saya tidak menyadarinya saat itu—replika pohon duriannya sendiri, tidak lebih tinggi dari botol kecap, namun memancarkan aura penting yang sama sekali tidak proporsional dengan ukurannya. Paman menyebutnya "Proyeksi Arboreal Simpatetik," sebuah istilah yang saya anggap sebagai cara mewah untuk mengatakan "pohon kecil yang lucu." Betapa naifnya saya.
+
+## Misteri Durian yang Menghilang dan Tetangga yang Terlalu Santai
+
+Masalah dimulai pada suatu Selasa pagi yang cerah, jenis pagi yang biasanya hanya menandakan kemungkinan sengatan matahari dan penyesalan karena tidak membawa topi. Paman Bejo keluar untuk ritual paginya—menyapa setiap pohon secara individu, mungkin menanyakan kabar akar-akar mereka—ketika dia mengeluarkan pekikan yang bisa memecahkan kaca di tiga kabupaten. Salah satu durian Montongnya yang paling berharga, buah seukuran bola boling kecil yang kemarin sore masih menggantung dengan agung, telah lenyap. Bukan jatuh. Bukan dicuri dengan cara konvensional yang melibatkan tangga dan kurangnya moral. Lenyap begitu saja. Seolah-olah alam semesta memutuskan durian itu terlalu sempurna untuk dunia ini dan menariknya kembali ke dimensi buah surgawi.
+
+Kecurigaan Paman Bejo langsung tertuju pada Bu Susi, tetangga sebelah yang memandang kompetisi berkebun dengan semangat seorang gladiator yang bosan. Bu Susi, seorang wanita yang hobi utamanya adalah menyeruput teh melati sambil mengkritik pilihan pupuk orang lain, hanya mengangkat bahu ketika ditanya. "Durian? Ah, buah yang baunya seperti mimpi buruk malaikat pencabut nyawa itu?" katanya, mengipasi dirinya dengan majalah gosip. "Mungkin dia memutuskan untuk pergi mencari petualangan, Bejo. Beberapa buah memang terlahir bebas."
+
+Investigasi pun dimulai, dipimpin oleh Paman Bejo dengan intensitas seorang detektif film noir yang kehabisan kopi, dan saya sebagai asistennya yang lebih banyak bingung daripada membantu. Kami memeriksa tanah (tidak ada jejak kaki), pagar (tidak ada kerusakan), dan bahkan mewawancarai seekor kucing liar yang kebetulan lewat (dia hanya mengeong ambigu dan meminta dielus). Teori-teori liar bermunculan: tupai ninja, burung hantu dengan daya angkut super, atau mungkin—ini favorit saya—konspirasi jamur bawah tanah yang cemburu.
+
+## Bonsai Durian dan Bantuan yang Tidak Diminta
+
+Sementara Paman Bejo menyusun diagram alir yang rumit tentang kemungkinan jalur pelarian durian, perhatian saya—atau lebih tepatnya, kebosanan saya—tertarik pada koleksi bonsai. Mereka tampak begitu tenang, begitu damai, kontras dengan kekacauan durian yang melanda. Dan di sana, di tengah-tengah mereka, adalah bonsai durian mungil itu. Paman sangat protektif terhadapnya, selalu bergumam tentang "keseimbangan energetik" dan "resonansi kutikula." Bagi saya, beberapa rantingnya tampak sedikit tidak rapi.
+
+Sore itu, ketika Paman Bejo sedang tidur siang—sebuah proses yang melibatkan dengkuran keras dan mimpi tentang pH tanah yang ideal—saya memutuskan untuk 'membantu'. Berbekal gunting kuku (karena gunting bonsai Paman terkunci di brankas kecil), saya mendekati bonsai durian itu. "Hanya merapikan sedikit," gumam saya pada diri sendiri. Saya memotong satu daun kecil yang tampak sedikit cokelat di ujungnya, lalu sepotong ranting kecil yang tumbuh ke arah yang 'salah'. Saya merasa sangat produktif. Sangat membantu.
+
+Keesokan paginya, pekikan Paman Bejo membuat burung-burung terbang panik sejauh lima kilometer. Durian legendaris lainnya, yang paling besar dan paling berbau kaos kaki atlet, telah lenyap. Kali ini, Paman Bejo tidak menuduh Bu Susi. Dia hanya berdiri terpaku, menatap ruang kosong di dahan pohon, lalu matanya perlahan beralih ke teras belakang, ke koleksi bonsainya. Khususnya, ke bonsai durian mungil itu.
+
+## Penjelasan yang Sama Sekali Tidak Masuk Akal
+
+Apa yang terjadi selanjutnya adalah campuran antara kuliah fisika kuantum yang disederhanakan secara berlebihan, ceramah botani esoterik, dan pengakuan dosa yang canggung. Ternyata, "Proyeksi Arboreal Simpatetik" Paman Bejo bukanlah sekadar nama keren. Melalui kombinasi okulasi yang rumit, pupuk yang diseduh di bawah sinar bulan purnama (saya tidak bercanda), dan sesuatu yang dia sebut "penyelarasan frekuensi klorofil," Paman Bejo secara tidak sengaja (atau mungkin setengah sengaja, kegilaannya memang setingkat itu) telah menciptakan hubungan simpatetik antara bonsai durian dan pohon induknya.
+
+Secara sederhana: apa yang terjadi pada bonsai, dalam skala mikro, akan tereplikasi pada pohon besar. Jika bonsai sehat dan 'bahagia', pohon besar akan menghasilkan buah yang luar biasa. Jika bonsai stres atau—dan ini intinya—*dipangkas secara tidak benar*, buah yang paling matang di pohon besar akan mengalami "dekomposisi molekuler spontan." Dengan kata lain, lenyap menjadi ketiadaan beraroma samar durian.
+
+Guntingan saya yang bermaksud baik dengan gunting kuku telah memicu bencana hortikultura. Saya telah, secara efektif, menghapus dua durian paling berharga di planet ini dari keberadaan.
+
+Paman Bejo tidak marah. Dia hanya tampak sangat, sangat lelah, seolah-olah beban pengetahuan absurd ini terlalu berat untuk ditanggung. "Yah, Dodo," katanya sambil menepuk bahu saya, "setidaknya kita tahu ini bukan ulah tupai ninja. Itu akan jauh lebih rumit administrasinya."
+
+Bu Susi, ketika mendengar penjelasan (yang sangat disensor) tentang insiden itu, hanya menyesap tehnya. "Sudah kubilang," gumamnya, cukup keras untuk didengar, "pohon-pohon kecil itu berisik. Mengganggu keseimbangan alam semesta, mungkin." Dia mungkin tidak tahu seberapa dekat tebakannya dengan kebenaran yang menggelikan itu. Dan sejujurnya, lebih baik begitu. Beberapa hal memang sebaiknya tetap menjadi misteri, terutama jika melibatkan durian yang bisa menghilang dan bonsai yang terlalu sensitif.
+
+---
+**Illustration:** "An elderly man in gardening clothes looking utterly defeated, staring at a tiny, meticulously crafted bonsai durian tree on a pedestal. Next to him, a nervous young man sheepishly holds up a pair of nail clippers. In the background, a large durian tree has noticeable empty spots where fruit should be, and a neighbour woman sips tea smugly over the fence."

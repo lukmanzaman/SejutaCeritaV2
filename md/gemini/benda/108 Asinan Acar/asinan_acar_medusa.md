@@ -1,0 +1,46 @@
+# Balada Cuka Tua dan Rambut yang Melata
+
+## Tentang Kepanikan Terstruktur dan Fermentasi Berbahaya
+
+Barnaby Buttercup bukanlah tipe pria yang mudah terkejut. Hidupnya diatur dengan presisi yang akan membuat seorang ahli bedah saraf merasa sedikit ceroboh. Jadwal paginya, misalnya, dicetak laminasi dan ditempel di pintu kulkas, lengkap dengan alokasi waktu tiga menit untuk menggaruk bagian belakang lutut kirinya (hanya jika gatal, tentu saja; efisiensi adalah segalanya). Namun, kedatangan tetangga barunya, seorang wanita bernama Medea Jones, telah memasukkan sejumlah variabel tak terduga ke dalam algoritma kehidupannya yang rapi, seperti menambahkan cabai Carolina Reaper ke dalam semangkuk yoghurt tawar.
+
+Medea Jones—atau "Medy", begitu ia memperkenalkan diri dengan senyum yang sedikit terlalu lebar dan tersembunyi di balik kacamata hitam seukuran piring makan—agak... eksentrik. Dia selalu mengenakan topi floppy besar, bahkan di dalam ruangan, dan ada desisan lembut yang konstan terdengar dari arah kepalanya, mirip suara ban sepeda yang bocor perlahan atau sekumpulan ular yang sangat sopan sedang berdiskusi tentang cuaca. Barnaby, yang kebetulan memiliki ensiklopedia mitologi edisi kolektor (karena katalogisasi pengetahuan adalah hobinya yang lain), memiliki kecurigaan yang cukup spesifik tentang identitas asli Medy, kecurigaan yang membuatnya selalu memastikan tali sepatunya terikat erat setiap kali berpapasan dengannya di jalan. Kau tahu, untuk berjaga-jaga jika perlu lari cepat.
+
+Masalah sebenarnya dimulai bukan dengan potensi membatu spontan, tetapi dengan sesuatu yang jauh lebih domestik dan, dalam pandangan Barnaby, jauh lebih mengerikan: sebotol acar buatan rumah. Medy memberikannya pada suatu sore yang cerah, mengetuk pintu Barnaby dengan buku-buku jarinya yang anehnya dingin. "Sebagai tanda persahabatan, Barnaby," katanya, suaranya sedikit serak, sementara desisan dari balik topinya terdengar seperti tepuk tangan kecil yang antusias. "Resep keluarga."
+
+Barnaby menerima toples kaca berisi irisan timun dan beberapa benda tak teridentifikasi yang mengambang dalam cairan keruh itu dengan senyum yang terasa seperti plester yang ditarik dari kulit berbulu. Di bawah toples, tertempel secarik kertas kecil bertuliskan: *Hati-hati saat membuka. Sangat kuat.* "Sangat kuat," gumam Barnaby pada dirinya sendiri setelah menutup pintu dengan hati-hati (dan menguncinya tiga kali). "Seberapa kuat? Tingkat 'membuat sendawamu bau bawang' kuat, atau tingkat 'mengubah tukang pos menjadi patung taman' kuat?"
+
+## Investigasi Cairan Keruh dan Konsekuensi Tak Terduga
+
+Minggu-minggu berikutnya adalah siksaan bagi Barnaby. Toples acar itu duduk di meja dapurnya, memancarkan aura ancaman laten yang lebih buruk daripada tagihan pajak yang jatuh tempo. Dia tidak berani membukanya. Dia tidak berani membuangnya (bagaimana jika Medy bertanya?). Dia bahkan tidak berani melihatnya terlalu lama, kalau-kalau cairan itu memiliki semacam efek hipnotis jarak jauh.
+
+Barnaby melakukan apa yang selalu dilakukan oleh pria terstruktur dalam menghadapi ketidakpastian: riset. Dia menghabiskan malam-malamnya menjelajahi sudut-sudut internet yang paling aneh, mencari kata kunci seperti "efek samping acar buatan Gorgon", "apakah tatapan membatu bisa menular lewat fermentasi?", dan "cara menetralisir acar mitologis secara diam-diam". Hasilnya, seperti yang bisa diduga, adalah campuran resep acar biasa, teori konspirasi tentang reptilian, dan forum diskusi orang-orang yang percaya bahwa Elvis masih hidup dan bekerja di toko donat di Poughkeepsie. Sama sekali tidak membantu.
+
+Sementara itu, hal-hal aneh mulai terjadi di sekitar properti Barnaby. Tanaman petunianya yang berharga layu dalam semalam. Patung kurcaci taman kesayangannya, Norman, tiba-tiba memiliki retakan misterius di topinya. Bahkan kucing tetangga, Ginger, yang biasanya tak kenal takut, menolak mendekati tempat sampah Barnaby, hanya mendesis dari jarak aman. Barnaby yakin ini semua ada hubungannya dengan toples acar terkutuk itu. Itu pasti memancarkan semacam energi negatif, atau mungkin spora pembatu mikroskopis.
+
+Kecurigaannya semakin dalam ketika dia, dalam sebuah misi pengintaian yang melibatkan teropong dan menyamar sebagai semak-semak (yang tidak terlalu meyakinkan, mengingat dia memakai rompi kuning neon), melihat Medy di halaman belakangnya. Wanita itu sedang mengaduk tong besar berisi... sesuatu, sementara beberapa ular kecil di kepalanya (yang terlihat jelas saat topinya sedikit miring) tampak mencelupkan diri ke dalam cairan itu, mendesis setuju. Salah satu ular bahkan tampak seperti sedang memegang sendok kecil. Atau mungkin itu hanya imajinasi Barnaby yang terlalu aktif, didorong oleh kurang tidur dan terlalu banyak membaca tentang makhluk mitologi.
+
+Puncak kepanikan Barnaby datang bersamaan dengan pengumuman Kontes Acar Tahunan Kompleks Perumahan "Harmoni Asri". Medy, tentu saja, mendaftar. Barnaby membayangkan skenario terburuk: Medy memenangkan kontes, acar terkutuknya diproduksi massal, dan seluruh populasi kompleks perumahan perlahan berubah menjadi pajangan batu yang sangat realistis. Dia harus bertindak.
+
+## Klimaks Fermentasi dan Anti-Klimaks Batu
+
+Hari kontes tiba, membawa serta aroma cuka yang menyengat dan ketegangan yang bisa diiris dengan pisau roti. Barnaby, dengan wajah pucat dan tangan berkeringat, membawa toples acar pemberian Medy (masih tersegel rapat) ke meja juri. "Saya... saya ingin ini diuji," katanya tergagap kepada Nyonya Higgins, pensiunan guru kimia yang memimpin penjurian dengan kacamata setebal dasar botol soda. "Untuk... kontaminan."
+
+Medy berdiri di dekatnya, tampak luar biasa gugup. Ular-ular di kepalanya berputar gelisah, mendesis pelan seperti radio yang kehilangan sinyal. Nyonya Higgins mengangkat toples itu, mengamatinya dengan tatapan profesional. "Hmm, terlihat cukup standar," komentarnya. "Sedikit keruh, mungkin terlalu banyak dill?"
+
+Saat Nyonya Higgins hendak memutar tutupnya, terjadilah hal yang tak terduga. Salah satu ular Medy—yang paling gemuk, dengan corak belang-belang yang mencolok—tiba-tiba mengeluarkan suara *HAT-CHOOO!* yang mengejutkan. Bersin itu begitu keras hingga membuat kacamata hitam Medy terlepas, melayang di udara sejenak sebelum jatuh ke tanah.
+
+Untuk sepersekian detik yang membekukan waktu, mata Medy yang bersinar aneh bertemu langsung dengan... Tuan Henderson, salah satu juri lainnya. Barnaby menahan napas, menunggu jeritan ngeri dan suara retakan batu. Tapi tidak terjadi apa-apa. Tuan Henderson hanya mengerjap.
+
+Lalu, dengan suara *gedebuk* pelan, Tuan Henderson jatuh ke samping. Ternyata, Tuan Henderson *sudah* menjadi patung batu selama ini. Itu adalah patung kakek buyutnya yang selalu dia bawa ke mana-mana untuk keberuntungan, didudukkan di kursi juri sebagai lelucon pribadi yang tidak pernah lucu bagi siapa pun kecuali dirinya sendiri (atau setidaknya, begitulah menurut keluarganya). Tatapan Medy hanya mengenai batu yang memang sudah batu. Anti-klimaks terbesar dalam sejarah kontes acar.
+
+Di tengah kebingungan (Barnaby sempat pingsan selama beberapa detik, Medy panik mencoba memasang kembali kacamatanya), Nyonya Higgins, yang tidak terpengaruh oleh drama patung jatuh, akhirnya berhasil membuka toples acar Medy. Seketika, aroma yang luar biasa *kuat* menyebar ke seluruh area. Itu bukan bau sihir jahat atau kutukan kuno. Itu adalah bau cuka yang difermentasi selama... yah, mari kita bilang saja resep keluarga Gorgon melibatkan proses penuaan yang sangat, sangat lama. Sangat kuat, memang. Catatan itu ternyata adalah peringatan yang sangat literal tentang potensi serangan olfaktori.
+
+Acar Medy didiskualifikasi. Bukan karena berbahaya secara mitologis, tetapi karena baunya begitu menusuk hingga membuat semua acar lain di meja penjurian terasa seperti air mentah.
+
+Barnaby, setelah sadar dan menyadari kesalahannya, merasa sangat malu. Dia meminta maaf kepada Medy, yang masih sedikit terguncang karena ularnya yang kurang ajar dan fakta bahwa acar andalannya ternyata lebih cocok sebagai senjata kimia daripada hidangan pendamping. Mereka berdamai, dihubungkan oleh pengalaman traumatis bersama yang melibatkan fermentasi ekstrim dan patung batu yang jatuh.
+
+Hidup di Kompleks Perumahan Harmoni Asri kembali normal—atau senormal mungkin ketika salah satu penghuninya secara teknis adalah monster mitologi dengan masalah alergi musiman pada ular di kepalanya dan koleksi cuka antik yang mematikan. Barnaby belajar pelajaran berharga hari itu: terkadang, ancaman terbesar bukanlah tetangga dengan rambut reptil, melainkan imajinasimu sendiri. Dan, tentu saja, bahaya laten yang selalu mengintai di setiap kontes acar pinggiran kota.
+
+---
+**Illustration:** "A middle-aged Medusa wearing a large floppy hat and huge sunglasses, nervously presenting a jar of murky pickles at a suburban bake-off style contest. One tiny snake peeking from under her hat is sneezing violently, causing the sunglasses to fly off. Next to her, a prim man in a yellow safety vest (Barnaby) is fainting dramatically. In the background, a stone garden gnome looks on judgmentally, while a judge (a stern old lady) wrinkles her nose at the pickle jar, oblivious to the chaos."

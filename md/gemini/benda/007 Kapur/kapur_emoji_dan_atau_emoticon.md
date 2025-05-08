@@ -1,0 +1,44 @@
+# Debu Purbakala Senyuman Digital
+
+## Departemen yang Sebaiknya Dilupakan dan Beban Kapur Sejarah
+
+Di sudut paling berdebu dari gedung pemerintahan yang bahkan lebih berdebu, terjepit di antara kantor pengarsipan formulir pajak tahun 1973 dan ruang istirahat yang keran airnya hanya mengeluarkan suara mendesis sedih, berdirilah Departemen Klasifikasi Ekspresi Mikro (DKEM). Jika Anda bertanya pada petugas informasi di lobi tentang DKEM, kemungkinan besar Anda akan diberi tatapan kosong, diikuti saran samar untuk mencoba lantai empat setengah (yang, tentu saja, tidak ada). DKEM adalah jenis lembaga yang keberadaannya lebih merupakan hasil dari kesalahan birokrasi purba daripada kebutuhan nyata.
+
+Protagonis kita dalam pusaran ketidakjelasan ini adalah Barnaby Clutterbuck. Barnaby adalah tipe pemuda yang namanya terdengar lebih penting daripada jabatannya: Asisten Junior Arsiparis Bahan Tulis Berbasis Kalsium Sulfat Dihidrat – atau lebih sederhana, tukang sortir kapur tulis. Namun, ini bukan kapur tulis biasa yang Anda gunakan untuk menggambar roket di papan tulis saat guru lengah. Oh, tidak. Ini adalah kapur *bersejarah*. Setidaknya, begitulah klaim brosur internal DKEM yang dicetak miring pada kertas berwarna krem pucat. Kapur-kapur ini, konon, adalah artefak berharga yang menyimpan jejak pertama umat manusia dalam mengekspresikan sesuatu yang samar-samar mirip senyuman, kerutan dahi, atau mungkin hanya coretan acak saat bosan menunggu mamut panggang matang.
+
+Kepala departemen, seorang pria bernama Reginald Piffle yang kumisnya tampak hidup mandiri dan sering bergerak-gerak bahkan ketika dia diam, sangat yakin akan pentingnya misi DKEM. "Barnaby," katanya pada suatu Selasa pagi yang kelabu, suaranya seperti kerikil yang digiling, "kita sedang di ambang krisis eksist... eh, maksud saya, krisis klasifikasi!"
+
+## Misteri Kapur yang Tertukar dan Ancaman Emoji
+
+Masalahnya, menurut memo internal yang ditulis dengan tinta yang warnanya tidak bisa ditentukan antara ungu tua atau coklat putus asa, terjadi insiden mengerikan. Sekotak penuh kapur Kategori KPSMP-7b ("Potensi Senyum Miring Prasejarah - Varian Ambigu") secara tidak sengaja – atau mungkin sengaja, memo itu tidak jelas – tercampur dengan pasokan kapur tulis biasa yang ditujukan untuk Sekolah Dasar Negeri 13 Harapan Bangsa.
+
+"Ini bencana!" seru Pak Piffle, mengacak-acak rambutnya yang sudah berantakan (kumisnya bergetar setuju). "Bagaimana jika seorang anak menggambar matahari ceria menggunakan artefak yang mungkin pernah digoreskan oleh leluhur kita untuk mengekspresikan ketidakpuasan halus terhadap kualitas perburuan hari itu? Kontaminasi sejarah, Barnaby! Kontaminasi!"
+
+Tugas Barnaby: menemukan kembali kapur-kapur berharga itu dari tumpukan kapur biasa yang menggunung di gudang penyimpanan DKEM (yang juga berfungsi ganda sebagai tempat menyimpan sapu rusak dan kalender kadaluwarsa). Masalah utamanya? Tidak ada yang tahu pasti seperti apa rupa kapur KPSMP-7b itu. Panduan resmi hanya menyatakan: "Memiliki kelengkungan halus di salah satu ujung, memancarkan aura kepuasan yang tertahan, dan jika didekatkan ke telinga, mungkin terdengar bisikan samar tentang makna kehidupan (catatan: poin terakhir belum terverifikasi secara ilmiah)."
+
+Di tengah kekacauan ini, muncul Dr. Araminta Quibble, satu-satunya "Paleo-Emotikolog" di planet ini (gelar yang ia anugerahkan sendiri setelah membaca terlalu banyak buku filsafat dan menemukan sekotak kapur tua di loteng neneknya). Dr. Quibble berteori bahwa emoji modern – ya, wajah-wajah kuning ceria atau sedih yang menghiasi pesan digital kita – adalah evolusi langsung dari goresan kapur prasejarah ini. "Semuanya terhubung, Barnaby!" serunya dengan antusias, sambil mengendus sebatang kapur dengan penuh penghayatan. "Ini nenek moyang dari emoji mengangkat bahu 🤷‍♀️! Aku bisa merasakannya!" Metodenya yang melibatkan "dialog batin dengan mineral" tidak banyak membantu Barnaby.
+
+Keadaan semakin rumit dengan kedatangan Brenda Slick, agen muda nan ambisius dari Departemen Standarisasi Emoji Digital (DSED). DSED, dengan kantor berkilauan, kursi ergonomis, dan mesin kopi yang bisa membuat latte art berbentuk panda, memandang DKEM sebagai fosil hidup yang memalukan. Brenda ditugaskan untuk "mengobservasi", yang dalam bahasa birokrasi berarti "mencari alasan untuk menutup tempat ini dan menghemat anggaran". Dia mengamati Barnaby menyortir kapur dengan tatapan campuran antara geli dan jijik, seolah sedang menonton siput mencoba menyelesaikan teka-teki silang.
+
+## Penemuan Mengejutkan di Antara Debu Kapur
+
+Barnaby, di ambang keputusasaan dan mulai mencurigai kewarasannya sendiri, mencoba pendekatan baru. Dia mengeluarkan ponsel pintarnya – sebuah perangkat yang tampak sangat futuristik di tengah tumpukan kapur – dan mulai membandingkan goresan-goresan aneh pada kapur dengan katalog emoji. Dia menunjukkan gambar emoji berpikir 🤔 pada sebatang kapur yang bentuknya agak meliuk. Kapur itu, tentu saja, tidak merespons (meskipun Barnaby, dalam narasinya yang semakin tidak dapat diandalkan, *bersumpah* dia merasakan getaran pemahaman samar).
+
+Kemudian, tangannya menyentuh sebatang kapur yang terasa berbeda. Lebih halus, dan saat diangkat, meninggalkan jejak debu berkilauan tipis di jarinya. Kilauan itu mengingatkannya pada deskripsi samar di bagian bawah memo internal yang hampir tidak terbaca: "...satu spesimen mungkin menunjukkan sifat luminesensi residual..." Ini dia! Bukan kapur KPSMP-7b, tapi sesuatu yang lain. Sesuatu yang seharusnya *tidak* ada di tumpukan ini.
+
+Pada saat itulah kebenaran, seperti debu kapur yang terhirup, mulai menyesakkan dada Barnaby. Dia menyadari inkonsistensi dalam cerita Pak Piffle, antusiasme Dr. Quibble yang agak dibuat-buat, dan fakta bahwa tidak ada seorang pun di DKEM yang benar-benar peduli pada "senyum miring prasejarah". Ini semua hanyalah kedok.
+
+Pak Piffle tidak tertarik pada sejarah ekspresi manusia. Dia terobsesi dengan legenda urban di kalangan kolektor kapur (ya, itu ada): "Kapur Euforia". Sebatang kapur mitos yang konon berasal dari deposit mineral langka, yang jika digunakan untuk menggambar, bisa memicu gelombang kebahagiaan murni pada siapa saja yang melihatnya. Sebuah emoji senyum 😊 dalam bentuk fisik, tapi seribu kali lebih kuat. Kekacauan kapur yang tertukar adalah rekayasanya untuk mencari Kapur Euforia itu di antara pasokan kapur biasa, menggunakan dana departemen dan antusiasme keponakannya, Dr. Quibble.
+
+## Resolusi Datar dan Masa Depan Ambigu
+
+Brenda Slick, si agen DSED yang sinis, bukannya melaporkan ketidakbecusan ini, malah matanya berbinar. "Kapur Euforia? Ini bisa merevolusi industri emoji! Bayangkan: Emoji Kebahagiaan Premium™! Pengguna harus membayar ekstra untuk merasakannya!" Logika korporat memang tak kenal batas.
+
+Barnaby, merasa lucu sekaligus sedikit mual dengan semua intrik ini, memutuskan tindakan paling waras dalam situasi paling tidak waras. Dia mengambil sebatang kapur tulis biasa – jenis yang paling membosankan – berjalan ke dinding kantor Pak Piffle yang dilapisi panel kayu imitasi, dan dengan hati-hati menggambar sebuah emoji wajah datar raksasa: 😐.
+
+Ketika Pak Piffle kembali dari rapat (tentang pentingnya standarisasi warna penjepit kertas, kemungkinan besar), dia berhenti di depan gambar itu. Dia menatapnya lama. Kumisnya berhenti bergetar. Ekspresi aneh melintas di wajahnya. Bukan euforia. Bukan kekecewaan. Hanya... datar. Sangat, sangat datar. Mungkin kapur biasa punya kekuatan tak terduga? Atau mungkin dia hanya lelah dengan semua omong kosong ini.
+
+Pada akhirnya, DKEM tidak dibubarkan. Berkat lobi Brenda (yang melihat potensi komersial dalam "mineral pemicu emosi"), departemen itu diubah namanya menjadi "Departemen Riset Efek Psikologis Goresan Mineral dan Piktogram Digital" – nama yang lebih panjang, lebih membingungkan, tapi entah bagaimana terdengar lebih sah. Barnaby Clutterbuck dipromosikan menjadi Arsiparis Senior Kapur dengan Makna Ambigu. Pekerjaannya tidak banyak berubah, tapi setidaknya sekarang dia punya plakat nama yang lebih mengesankan di mejanya yang reyot. Dan di gudang, tumpukan kapur terus menunggu, menyimpan potensi senyum, kerutan, atau mungkin hanya debu.
+
+---
+**Illustration:** "A bewildered young man in a slightly-too-large suit (Barnaby) staring intensely at a pile of dusty chalk sticks, holding a smartphone displaying various emojis for comparison. Beside him, an eccentric woman with wild hair (Dr. Quibble) is sniffing a piece of chalk with ecstatic concentration. In the background, a stern-looking woman in a sharp business suit (Brenda) observes them with a mix of disdain and sudden avarice, while a large, perfectly drawn flat-face emoji 😐 looms on the office wall behind them. The office itself is cluttered, dimly lit, and looks forgotten by time."

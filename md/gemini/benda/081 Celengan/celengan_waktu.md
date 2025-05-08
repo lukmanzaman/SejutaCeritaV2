@@ -1,0 +1,70 @@
+# Tabungan Melintasi Hari Selasa yang Terlupakan
+
+Di Kota Alun-Alun Terbalik, di mana arah mata angin seringkali bertukar tempat sekadar untuk iseng dan kalender dinding terkenal suka melompati hari Rabu jika cuaca sedang mendung, hiduplah seorang pensiunan petugas pengatur lampu lalu lintas bernama Pak Agus Setir Kanan. Pak Agus bukanlah kolektor perangko, bukan pula penggemar batu akik. Hobinya jauh lebih... efemeral. Pak Agus adalah seorang penabung waktu ulung, dan instrumen keuangannya bukanlah bank digital mutakhir, melainkan sebuah celengan keramik berbentuk burung dodo yang ia beri nama Dodo.
+
+Dodo bukanlah celengan biasa. Terbuat dari material langka yang disebut "Kaolin Kronologis"—sebuah jenis tanah liat yang menurut brosur penjualnya (yang ditulis dalam bahasa yang tampak seperti campuran Bahasa Sansekerta dan resep kue bolu) memiliki kemampuan unik untuk menyerap dan menyimpan momentum temporal—celengan ini adalah wadah bagi ambisi terbesar Pak Agus: mengumpulkan cukup banyak detik, menit, dan jam untuk satu tujuan mulia yang hanya dipahami oleh dirinya sendiri. Yakni, memiliki waktu luang selama tepat tujuh puluh dua jam tanpa henti untuk mengamati cat di pagar rumahnya mengering. Sebuah kegiatan yang dianggapnya puncak dari ketenangan meditatif.
+
+## ## Dodo dan Koin Pi-Detik
+
+Proses menabung waktu ala Pak Agus terbilang rumit dan memerlukan ketelitian seorang ahli bedah saraf yang sedang merakit miniatur kapal layar di dalam botol. Ia tidak bisa begitu saja memasukkan sembarang potongan waktu. Oh, tidak. Pak Agus hanya mengumpulkan apa yang ia sebut "detik-detik sisa" atau "momen-momen canggung yang tak terpakai". Misalnya, jeda tiga detik antara pertanyaan basa-basi tetangga dan jawaban Pak Agus yang dipikirkannya terlalu lama, atau sepersekian detik ketika ia hampir terpeleset kulit pisang tapi berhasil menjaga keseimbangan dengan gaya yang kurang elegan.
+
+Momen-momen ini, yang dianggap orang lain sebagai sampah temporal, oleh Pak Agus dikonversi menjadi bentuk fisik menggunakan alat ciptaannya sendiri: Mesin Konversi Detik Residual (MKDR) Mark II. Mesin ini, yang tampak seperti pemanggang roti yang disilangkan dengan jam kukuk antik, akan mengeluarkan koin-koin aneh setiap kali Pak Agus 'menyetorkan' momen canggungnya. Koin-koin ini bukan Rupiah, bukan Dolar, melainkan koin perunggu kusam dari negara mikro yang telah lama bubar dan terlupakan, Republik Pisang Kipas. Nilainya? Tepat 3.14 detik per koin. Ya, Pi-detik. Mengapa Pi? "Karena waktu itu irasional dan tak berujung, sama seperti Pi," jelas Pak Agus kepada Dodo suatu sore, yang tentu saja hanya diam membisu dengan kearifan keramiknya.
+
+Memasukkan koin Pi-detik ke dalam Dodo adalah sebuah ritual tersendiri. Harus dilakukan tepat pukul 15:14 (tentu saja, mengacu pada Pi lagi), menghadap ke arah Barat Daya (yang pada hari itu kebetulan sedang berada di posisi Tenggara karena keisengan mata angin), sambil menggumamkan tiga fakta tidak penting tentang sejarah pembuatan acar timun. Konon katanya, vibrasi gumaman fakta acar timun membantu Kaolin Kronologis membuka pori-pori temporalnya untuk menerima setoran Pi-detik. Apakah ini benar-benar bekerja secara ilmiah? Pak Agus tidak terlalu peduli. Baginya, yang penting adalah rutinitas dan keyakinan bahwa ia sedang melakukan sesuatu yang monumental.
+
+Setiap koin yang masuk ke dalam slot di punggung Dodo akan mengeluarkan bunyi 'plink' yang aneh, bukan seperti koin jatuh ke keramik, melainkan lebih mirip suara gelembung udara yang pecah di dalam segelas minuman bersoda yang sudah kehilangan semangatnya. Di dalam perut Dodo, Pi-detik ini tidak tersusun rapi. Mereka berputar, bertabrakan, dan kadang-kadang membentuk pusaran temporal kecil yang membuat Dodo sedikit bergetar dan mengeluarkan aroma samar seperti ozon bercampur roti panggang gosong.
+
+## ## Rivalitas Temporal dan Sambal Terasi Paradox
+
+Dunia penabungan waktu, meskipun tampak sunyi dan individual, ternyata memiliki dinamikanya sendiri. Di seberang kompleks perumahan Pak Agus, hiduplah Ibu Jamilah Kipas Angin, seorang pensiunan pustakawati yang terkenal dengan koleksi kipas angin antiknya yang bisa berputar melawan arah jarum jam jika diberi teka-teki silang yang cukup sulit. Rumor yang beredar di antara para pengantar susu dan tukang pos (yang seringkali bertukar rute karena instruksi dari merpati pos yang pelupa) menyebutkan bahwa Ibu Jamilah juga seorang penabung waktu.
+
+Namun, metode Ibu Jamilah konon berbeda. Ia tidak menggunakan koin atau celengan keramik. Ia diduga menyimpan waktu dalam stoples-stoples acar bawang buatannya. Semakin lama acar itu disimpan, semakin banyak 'waktu berkualitas'—seperti momen kepuasan setelah menyelesaikan teka-teki silang sulit atau sensasi lega saat hujan reda tepat sebelum jemuran diangkat—yang terperangkap di dalamnya.
+
+Pak Agus mencurigai Ibu Jamilah. Beberapa kali ia merasa ada anomali di sekitar Dodo. Pernah suatu pagi, ia memasukkan koin Pi-detik yang mewakili momen canggung saat ia salah menyebut nama kucing tetangga, namun Dodo malah mengeluarkan suara 'meong' lirih yang sangat mirip suara si kucing yang salah nama itu. Di lain waktu, setelah memasukkan beberapa koin dari jeda iklan acara kuis televisi favoritnya, Dodo malah memancarkan aroma samar sambal terasi, yang kebetulan adalah bumbu andalan dalam acar bawang Ibu Jamilah.
+
+"Ini pasti ulah Jamilah!" gerutu Pak Agus sambil mengelap Dodo dengan kain mikrofiber khusus anti-paradoks. "Dia mencoba menyabotase tabungan waktuku! Mungkin dia iri dengan kemurnian Kaolin Kronologis milik Dodo, tidak seperti acar bawangnya yang temporalitasnya pasti sudah terkontaminasi bakteri asam laktat!"
+
+Kecurigaan ini memuncak ketika suatu Selasa sore, Pak Agus mendapati Dodo sedikit hangat saat disentuh dan mengeluarkan dengungan rendah. Lebih aneh lagi, beberapa koin Pi-detik yang baru saja ia masukkan terasa seperti bergetar ingin keluar lagi. Ketika ia mendekatkan telinganya ke slot koin, ia bersumpah mendengar gumaman lirih yang berulang-ulang, "Jangan lupa beli... terasi... diskon..."
+
+Pak Agus langsung menyimpulkan ini adalah serangan temporal jarak jauh menggunakan frekuensi sambal terasi. Ia bahkan sempat menyusun rencana pembalasan: mengirimkan gelombang 'waktu bosan menunggu antrian di kelurahan' ke arah rumah Ibu Jamilah, berharap itu akan membuat acar bawangnya terasa hambar. Ini adalah sebuah bentuk perang dingin temporal yang hanya terjadi di Kota Alun-Alun Terbalik, di mana logika seringkali mengambil cuti panjang.
+
+## ## Kebocoran Kronologis dan Aroma Roti Gosong
+
+Namun, masalah sebenarnya ternyata lebih subtil dan tidak ada hubungannya dengan sambal terasi atau ambisi acar bawang Ibu Jamilah. Masalahnya ada pada Dodo sendiri, atau lebih tepatnya, pada jenis waktu yang ditabung oleh Pak Agus.
+
+Selama berbulan-bulan, Pak Agus sangat rajin mengumpulkan 'detik-detik canggung' dan 'momen-momen sisa'. Ia telah mengumpulkan waktu dari keheningan lift yang penuh orang, waktu menunggu lampu merah yang terasa abadi, bahkan waktu beberapa detik saat ia lupa mengapa ia berjalan ke dapur. Tanpa disadarinya, ia telah mengisi Dodo dengan kuantitas waktu yang besar, namun kualitasnya sangat spesifik: waktu-waktu yang agak negatif, canggung, atau membosankan.
+
+Kaolin Kronologis, material pembuat Dodo, ternyata memiliki batas toleransi terhadap jenis 'rasa' waktu tertentu. Seperti halnya perut yang bisa kembung jika terlalu banyak makan makanan bergas, perut temporal Dodo mulai 'tidak nyaman' karena terlalu jenuh dengan detik-detik canggung. Material keramik itu mulai bereaksi secara tak terduga.
+
+Kebocoran mulai terjadi. Bukan kebocoran fisik, melainkan kebocoran temporal. Di sekitar Dodo, waktu mulai berkelakuan aneh. Secangkir teh yang diletakkan di dekatnya tiba-tiba menjadi dingin dalam sekejap, seolah melewati beberapa jam pendinginan. Lalat yang terbang terlalu dekat dengan Dodo tampak bergerak dalam gerakan patah-patah super lambat, terjebak dalam loop mikro-temporal. Dan aroma ozon campur roti panggang gosong semakin kuat, pertanda adanya gesekan antar-dimensi skala kecil.
+
+Gumaman "Jangan lupa beli... terasi... diskon..." yang didengar Pak Agus bukanlah kiriman dari Ibu Jamilah. Itu adalah gema dari salah satu momen canggung yang ia tabung: saat ia berada di kasir supermarket, menyadari dompetnya tertinggal, sementara di belakangnya antrian mengular dan kasir mengumumkan diskon terasi dengan pengeras suara. Dodo, dalam keadaan jenuhnya, secara acak 'memutar ulang' serpihan memori temporal yang tersimpan di dalamnya.
+
+Pak Agus, yang terlalu fokus pada rivalitas imajinernya, butuh waktu cukup lama untuk menyadari hal ini. Pencerahan datang ketika ia mencoba memasukkan koin Pi-detik yang mewakili lima detik kekagumannya pada pola awan yang indah. Dodo serta-merta 'memuntahkan' koin itu kembali dengan bunyi 'plop' basah, diikuti semburan aroma samar seperti udara setelah hujan. Seolah Dodo menolak waktu yang terlalu positif atau menyenangkan.
+
+"Astaga," gumam Pak Agus, akhirnya memahami. "Kau... kau kebanyakan menelan waktu canggung, ya Dodo?" Dodo hanya diam, namun getaran rendahnya terasa sedikit lebih sedih sekarang.
+
+## ## Dekantasi Temporal dan Selasa yang Terstruktur Ulang
+
+Menyadari masalahnya, Pak Agus dihadapkan pada dilema baru. Ia membutuhkan total waktu 72 jam untuk proyek pengamatan cat keringnya. Tabungannya di Dodo, meskipun penuh dengan waktu berkualitas rendah, secara kuantitas sudah hampir mencapai target. Jika ia mengeluarkan waktu-waktu canggung itu, ia akan kehilangan kuantitas yang telah susah payah ia kumpulkan.
+
+Setelah semalaman merenung sambil meminum teh chamomile (yang secara misterius tetap hangat selama tiga jam karena efek residual Dodo), Pak Agus menemukan solusi yang terinspirasi dari teknik dekantasi anggur. Ia tidak perlu membuang semua waktu canggung itu. Ia hanya perlu 'mengendapkannya' dan dengan hati-hati 'menuang' waktu yang lebih stabil di atasnya.
+
+Di sinilah koin Pi-detik kembali berperan. Pak Agus menyadari bahwa koin-koin ini, dengan nilai irasionalnya, mungkin memiliki properti stabilisasi temporal. Ia mengeluarkan beberapa koin Pi-detik terlama yang ia miliki, yang berasal dari awal mula hobinya menabung waktu. Koin-koin ini mewakili momen-momen yang lebih netral, seperti waktu menunggu air mendidih atau jeda antar lagu di radio.
+
+Dengan ketelitian seorang pustakawan yang menyusun ulang buku-buku yang berantakan, Pak Agus mulai melakukan 'dekantasi temporal'. Ia tidak memasukkan koin baru, melainkan menggunakan koin Pi-detik lama sebagai semacam 'jangkar'. Ia memegang satu koin Pi-detik lama di dekat slot Dodo, sambil berkonsentrasi membayangkan momen netral yang diwakilinya. Secara perlahan, getaran Dodo mulai mereda. Aroma roti gosong memudar, digantikan bau samar tanah basah setelah hujan, indikasi bahwa Kaolin Kronologis mulai tenang.
+
+Proses ini memakan waktu hampir sepanjang hari Selasa (hari yang ironisnya sering terlupakan oleh kalender di kota itu). Pak Agus harus sangat berhati-hati. Jika ia terlalu cepat atau menggunakan koin yang salah, ia berisiko melepaskan semburan waktu canggung yang tak terkendali. Ia bisa saja tiba-tiba terjebak dalam loop temporal memalukan dari masa lalunya selama beberapa menit.
+
+Ia berhasil 'mengendapkan' sebagian besar waktu canggung di dasar Dodo, menyisakan ruang di bagian atas untuk waktu yang lebih stabil yang sudah ada, serta sedikit ruang untuk tambahan baru. Namun, proses ini tidak sempurna. Sejumlah kecil waktu, sekitar satu jam empat puluh dua menit dan beberapa Pi-detik, hilang dalam proses dekantasi, menguap ke atmosfer sebagai anomali temporal minor yang mungkin hanya akan menyebabkan seekor kucing mengejar ekornya sendiri sedikit lebih lama dari biasanya di ujung jalan.
+
+## ## Tujuh Puluh Jam Kurang Sedikit dan Kepuasan Mengamati Cat
+
+Dengan Dodo yang kini lebih stabil, meskipun sedikit berkurang isinya, Pak Agus menghitung ulang total tabungan waktunya. Ia kehilangan hampir dua jam. Totalnya kini hanya sekitar 70 jam lebih sedikit. Mimpinya akan 72 jam pengamatan cat tanpa henti tampak terancam.
+
+Namun, saat ia menatap Dodo yang kini tenang, lalu ke kaleng cat baru di sudut ruangan, dan ke pagar rumahnya yang memang sudah waktunya dicat ulang, Pak Agus merasakan sesuatu yang baru: fleksibilitas. Mungkin, pikirnya, 72 jam itu terlalu kaku. Mungkin 70 jam kurang sedikit sudah cukup memuaskan. Toh, esensi dari pengamatan cat mengering adalah prosesnya, bukan durasi absolutnya yang harus presisi hingga ke detik terakhir.
+
+Ia tersenyum tipis. Ia mengambil kuas. Ia membuka kaleng cat berwarna biru langit yang menenangkan. Dan dengan Dodo yang berdiri tenang di ambang jendela, memancarkan aura temporal yang kini lebih damai (meskipun masih ada sedikit aroma samar ozon jika kau mendekat), Pak Agus memulai proyek meditatifnya. Ia mungkin tidak mendapatkan tepat 72 jam, tapi ia mendapatkan pemahaman baru tentang waktu: kadang-kadang, sedikit kekurangan justru membuatnya lebih berharga. Dan di Kota Alun-Alun Terbalik, di mana waktu seringkali berkelakar, bisa mengamati cat mengering selama hampir tiga hari tanpa gangguan besar sudah merupakan sebuah pencapaian monumental tersendiri. Ibu Jamilah Kipas Angin, dengan acar bawangnya, mungkin takkan pernah paham kepuasan sederhana ini. Atau mungkin ia paham, dengan caranya sendiri, sambil menyeruput teh di kelilingi kipas angin antiknya yang berputar melawan arah jarum jam.
+
+---
+**Illustration:** "A whimsical, slightly melancholic scene in a room with oddly angled walls. An elderly Indonesian man, Pak Agus, wearing glasses and a neat batik shirt, carefully uses tweezers to drop a small, dull bronze coin (labeled 3.14) into a ceramic piggy bank shaped like a Dodo bird. The Dodo piggy bank, made of 'Kaolin Kronologis' clay, sits on a windowsill and glows faintly with a subtle internal light, emitting wisps of smoke that smell faintly of ozone and burnt toast. Outside the window, the town square ('Alun-Alun Terbalik') is visible with buildings tilted at strange angles and a clock tower whose hands are pointing in opposite directions."

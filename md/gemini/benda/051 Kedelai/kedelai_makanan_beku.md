@@ -1,0 +1,44 @@
+# Operasi Kacang Es Batu
+
+## Sebuah Ketakutan Sedalam Lautan Beku
+
+Barnaby Button menjalani hidupnya dengan keyakinan teguh bahwa kedelai adalah akar dari segala kesalahpahaman di alam semesta. Bukan kejahatan, bukan ketidaktahuan, bukan pula pajak penghasilan—tapi kedelai. Tanaman polong sederhana ini, dalam pandangan Barnaby yang agak miring, adalah agen kekacauan yang menyamar, menyusup ke dalam makanan kita, ke dalam pikiran kita, dan mungkin, jika teorinya benar, ke dalam struktur ruang-waktu itu sendiri. Untungnya, Barnaby menemukan pelipur lara di tempat yang paling tidak mungkin: dunia makanan beku. Baginya, freezer bukan sekadar kotak dingin; itu adalah benteng pertahanan terakhir melawan invasi kedelai yang tak terhindarkan, sebuah katedral es yang didedikasikan untuk menunda pembusukan dan, yang lebih penting, menunda kehadiran kedelai dalam rantai makanannya.
+
+Pekerjaannya di "Es Abadi Logistik", sebuah gudang pendingin seukuran negara kecil yang suhunya bisa membuat beruang kutub mengenakan jaket tambahan, adalah puncak karirnya. Dia adalah Penjaga Sektor Dingin Tingkat Tiga, sebuah jabatan yang kedengarannya jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan pemeriksaan suhu dan memastikan tidak ada yang mencuri es batu untuk pesta pribadi. Namun, hari itu, ketenangan bekunya terusik. Satu palet penuh berisi "Nugget Ayam Kejutan Bahagia"—nama merek yang ironisnya tidak membuat Barnaby bahagia sama sekali karena dia curiga ada jejak kedelai di dalamnya—hilang dari Freezer Zona 7. Zona 7 bukan sembarang zona; itu adalah area yang dijauhi oleh karyawan waras karena sering terdengar suara-suara aneh, seperti rintihan mesin cuci yang sedang mengalami krisis paruh baya.
+
+## Penyelidikan Dingin dan Petunjuk Licin
+
+Kehilangan palet nugget mungkin tampak sepele bagi dunia luar, tapi bagi Barnaby, ini adalah pelanggaran tingkat kosmik. Didorong oleh paranoia kedelainya yang membara (yang dia yakini sebagai intuisi superior) dan keinginan samar untuk membuat Pak Herman Helium terkesan—bosnya yang percaya bahwa freezer adalah portal interdimensional yang dijaga oleh penguin spektral—Barnaby memutuskan untuk bertindak. Dia akan memecahkan misteri ini, bahkan jika itu berarti harus menghadapi kemungkinan terburuk: konspirasi kedelai terorganisir.
+
+Penyelidikannya membawanya ke sudut-sudut terdingin dan teraneh Es Abadi Logistik. Pertama, dia mewawancarai Fiona Frost, petugas kebersihan paruh waktu yang memiliki hobi aneh mengumpulkan formasi es langka dari dinding freezer, yang dia sebut "bunga kristal abadi". Fiona, dengan tatapan menerawang, hanya berkomentar, "Dingin itu menyimpan rahasia, Tuan Button. Kadang rahasia itu berbentuk seperti ayam, kadang seperti... yah, kedelai." Komentar yang sama sekali tidak membantu.
+
+Selanjutnya adalah Gary Glacier, penjaga malam yang lebih mirip filsuf yang tersesat daripada petugas keamanan. Gary menghabiskan malam-malamnya menulis puisi haiku tentang kebekuan jiwa dan sifat fana dari es loli. Ketika ditanya tentang nugget yang hilang, Gary menghela napas panjang yang membeku di udara. "Kehilangan," gumamnya, "hanyalah ketiadaan yang menemukan bentuk. Mungkin nugget itu tidak hilang, Tuan Button. Mungkin mereka hanya... bertransendensi." Lagi-lagi, sangat tidak membantu.
+
+Namun, Barnaby tidak menyerah. Dia menemukan petunjuk-petunjuk kecil yang aneh. Sejumlah kecil saus teriyaki—saus yang mencurigakan karena sering diasosiasikan dengan produk kedelai!—membeku di lantai dekat lokasi palet terakhir terlihat. Lalu, secarik kertas tisu toilet (merek "Lembut Tapi Kuat, Seperti Argumen yang Baik") dengan tulisan samar: "Kacang tahu jalannya". Kacang? Kode untuk kedelai? Atau hanya catatan pengingat untuk membeli kacang? Dan yang paling membingungkan, label peringatan pada palet kosong *lain* dari produk yang sama: "Peringatan: Konsumsi berlebihan pada suhu di bawah -18°C dapat menyebabkan kebingungan identitas sementara dan keinginan tak terkendali untuk menari cha-cha." Ini pasti kuncinya! Atau mungkin hanya tipuan cerdas dari sindikat kedelai?
+
+## Pesta Teh di Suhu Nol Mutlak
+
+Dengan jantung berdebar (yang anehnya terasa hangat di tengah dingin yang menggigit), Barnaby mengikuti jejak saus teriyaki yang membeku ke bagian terdalam Zona 7, sebuah gua es yang jarang dijamah manusia. Di sana, di bawah cahaya lampu neon yang berkedip-kedip seperti bintang sekarat, dia menemukan pemandangan yang paling tidak terduga.
+
+Bukan markas rahasia konspirasi kedelai. Bukan portal antar dimensi yang dijaga penguin spektral. Tapi Fiona Frost dan Gary Glacier, duduk di atas peti kemas beku, mengelilingi meja darurat yang terbuat dari balok es. Di atas meja itu, tersaji dengan rapi di piring kertas (yang juga mulai membeku), adalah Nugget Ayam Kejutan Bahagia yang hilang. Mereka sedang mengadakan apa yang tampak seperti... pesta teh beku.
+
+"Oh, Tuan Button!" seru Fiona, sedikit terkejut tapi tidak tampak bersalah. "Anda datang tepat waktu! Kami baru saja akan menyeduh batch kedua... yah, bukan teh, lebih seperti mencairkan kaldu ayam beku. Mau bergabung?"
+
+Gary mengangguk setuju. "Kami hanya sedikit bosan, Tuan Button," jelasnya dengan nada puitis. "Dingin bisa membuat jiwa monoton. Sedikit nugget hangat—atau setidaknya tidak terlalu beku—dan percakapan filosofis bisa mencerahkan hari."
+
+Barnaby terdiam. Jadi, ini dalangnya? Bukan sindikat kedelai, bukan vegan radikal, hanya dua karyawan yang mencari sedikit kehangatan (secara metaforis dan harfiah) di tengah kebekuan? Tapi bagaimana dengan suara rintihan itu? Bagaimana dengan label peringatan cha-cha?
+
+Tepat saat Barnaby hendak menanyakan hal itu, suara rintihan itu terdengar lagi, lebih keras dari sebelumnya. Bukan dari Fiona atau Gary, tapi dari dinding di belakang mereka. Sebuah panel terbuka, memperlihatkan unit pendingin kuno yang bergetar hebat, mengeluarkan suara persis seperti seseorang yang mencoba menjelaskan aturan offside dalam sepak bola kepada seekor kucing.
+
+## Resolusi yang Mencairkan Suasana (Sedikit)
+
+Ternyata, suara aneh di Zona 7 hanyalah sistem pendingin tua yang protes karena harus bekerja terlalu keras. Tidak ada misteri supranatural, hanya pipa-pipa lelah dan termostat yang rewel. Dan label peringatan cha-cha? Sebuah telepon singkat ke pabrik nugget mengkonfirmasi bahwa itu adalah lelucon internal dari departemen desain label yang sedang mengalami minggu yang sangat, sangat panjang.
+
+Barnaby merasa lega, sekaligus sedikit kecewa. Tidak ada konspirasi besar yang harus diungkap. Kedelai, untuk saat ini, tampaknya tidak berencana mengambil alih dunia melalui makanan beku. Namun, saat dia melihat Fiona dan Gary dengan canggung mencoba mencelupkan nugget beku ke dalam kaldu setengah cair, sebuah kesadaran baru muncul. Mungkin masalahnya bukan kedelai. Mungkin masalahnya adalah mencari koneksi dan sedikit kehangatan di tempat yang paling dingin sekalipun.
+
+Saat itulah Pak Herman Helium muncul, tertarik oleh keributan itu. Alih-alih marah karena nuggetnya digunakan untuk pesta teh ilegal, matanya berbinar. "Pesta teh beku!" serunya. "Brilian! Ini bisa menjadi kegiatan *team building* bulanan kita! Bayangkan! Meningkatkan moral! Mengakrabkan karyawan! Dan mungkin kita bisa membuka portal dimensi secara tidak sengaja!"
+
+Pada akhirnya, palet nugget (yang isinya sudah berkurang drastis) dikembalikan. Fiona dan Gary mendapat teguran tertulis yang sangat formal, diikuti dengan promosi menjadi "Koordinator Acara Sub-Zero" dengan tugas merencanakan pesta teh beku resmi pertama perusahaan. Barnaby kembali ke posnya, sedikit kurang paranoid tentang kedelai, tetapi sekarang sedikit khawatir tentang prospek harus menari cha-cha di suhu di bawah nol bersama rekan-rekannya. Es Abadi Logistik kembali ke rutinitas normalnya—yang, tentu saja, tidak pernah benar-benar normal. Dan di suatu tempat, sebutir kedelai mungkin sedang tertawa kecil. Atau mungkin tidak. Sulit untuk mengatakannya dengan kedelai.
+
+---
+**Illustration:** "A surreal, comedic scene inside a vast, icy industrial freezer. Two bored-looking employees, a woman in a cleaner's uniform collecting frost like flowers and a man in a security guard uniform looking philosophical, are having a 'frozen tea party' around a makeshift ice block table. They are awkwardly dipping frozen chicken nuggets into steaming mugs. In the background, a neurotic man in a thick parka (Barnaby) stares in disbelief, while an old, anthropomorphized cooling unit on the wall behind them groans dramatically. Floating, spectral penguins are subtly hinted at in the icy mist, reflecting the boss's weird beliefs. The lighting is stark industrial fluorescent."

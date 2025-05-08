@@ -1,0 +1,44 @@
+# Seekor Celeng Dan Kotak Berdengung
+
+## Mengenai Hobi Tak Lazim di Alam Liar
+
+Pak Barnabas menjalani hidup yang, jika digambarkan dalam spektrum warna, akan berada di ujung abu-abu pucat yang berdekatan dengan krem kusam. Bukan karena hidupnya menyedihkan, oh tidak sama sekali. Hidupnya tertata rapi, terprediksi, dan—jujur saja—membosankan dengan standar kosmik manapun. Puncak kegembiraannya adalah ketika jadwal pembuangan sampah daur ulang jatuh tepat pada hari Selasa ketiga setiap bulan, sebuah peristiwa yang ia tandai di kalender dengan spidol berwarna oranye terang (warna paling liar yang ia izinkan masuk dalam hidupnya). Satu-satunya noda dalam kanvas keabu-abuannya adalah sebuah televisi hitam putih tua bermerek "Sonarama", peninggalan kakek buyutnya yang tampaknya percaya bahwa warna adalah penemuan fana yang tidak perlu. TV itu hanya bisa menangkap satu saluran yang menayangkan—sejauh yang bisa Pak Barnabas simpulkan—dokumenter tanpa henti tentang pola migrasi lumut kerak di Antartika, diselingi iklan layanan masyarakat tentang bahaya tersedak permen karet rasa durian. Ia menyimpannya lebih karena rasa bersalah historis daripada nilai hiburan.
+
+Rutinitas abu-abunya mulai menunjukkan percikan warna—warna coklat berlumpur, tepatnya—ketika seekor babi hutan memutuskan bahwa halaman belakang Pak Barnabas adalah lokasi premier terbaru untuk pertunjukan individualnya. Ini bukan sembarang babi hutan. Yang ini memiliki tatapan mata yang menyiratkan pemahaman mendalam tentang krisis ekonomi global dan preferensi pribadi terhadap jenis umbi-umbian tertentu. Dan yang paling aneh, ia hanya muncul ketika TV Sonarama itu menyala. Bukan sekadar muncul, tapi berdiri dengan khidmat di luar jendela ruang tamu, moncongnya hampir menempel ke kaca, matanya terpaku pada layar monokrom yang berkedip-kedip. Seolah-olah ia sedang menyerap kebijaksanaan kuno dari dokumenter lumut kerak tersebut.
+
+## Upaya Diplomatik dan Strategi Lain yang Gagal Total
+
+Pak Barnabas, sebagai pria yang percaya pada prosedur dan tata krama, awalnya mencoba pendekatan diplomatis. Ia menempelkan catatan di pagar belakangnya yang berbunyi: "Kepada Babi Hutan yang Terhormat, dimohon untuk tidak mengganggu properti pribadi. Dengan Hormat, B. Barnabas." Keesokan harinya, catatan itu hilang, dan ada bekas gigitan di tiang pagar.
+
+Strategi berikutnya melibatkan eskalasi. Ia mencoba memutar musik opera dengan volume maksimal, berharap suara sopran yang melengking akan membuat makhluk itu lari tunggang langgang. Babi hutan itu hanya memiringkan kepalanya, seolah sedang mengapresiasi vibrato penyanyi tersebut, sebelum kembali fokus pada layar TV.
+
+Tetangganya, Bu Endang—seorang wanita yang keyakinannya pada pengobatan alternatif hanya dilampaui oleh koleksi topi rajutnya yang luar biasa banyak—memberikan saran. "Itu pasti roh leluhur yang mencoba berkomunikasi lewat frekuensi televisi, Pak," katanya dengan yakin, sambil menyerahkan seikat bawang putih dan instruksi untuk menggantungnya di antena TV sambil melantunkan lirik lagu pop tahun 80-an secara terbalik. Pak Barnabas, dalam keputusasaan level menengah, mencobanya. Hasilnya adalah halaman belakang yang berbau seperti restoran Italia yang gagal dan babi hutan yang tampak sedikit bingung tetapi tetap setia pada tontonannya. Bawang putih itu kemudian lenyap keesokan paginya, mungkin dianggap sebagai camilan pembuka sebelum pertunjukan utama lumut kerak dimulai.
+
+Inilah bagian yang paling membingungkan Pak Barnabas: babi hutan itu tidak merusak apa pun secara signifikan (selain harga diri pagar dan mungkin bawang putih Bu Endang). Ia hanya datang, menonton, dan pergi ketika TV dimatikan atau ketika iklan permen karet durian muncul—rupanya bahkan babi hutan pun punya standar. Ada semacam ketertiban dalam kekacauan ini, sebuah pola yang membuat otak Pak Barnabas yang terstruktur itu berdenyut tidak nyaman.
+
+## Penyelidikan Frekuensi dan Kebenaran yang Lebih Aneh dari Fiksi
+
+Hari demi hari berlalu dengan ritual yang sama. Pak Barnabas menyalakan TV (lebih karena kebiasaan sekarang), babi hutan muncul, mereka berdua menonton lumut kerak bermigrasi dalam nuansa abu-abu. Pak Barnabas mulai memperhatikan detail. Babi hutan itu tidak hanya menonton. Kadang-kadang, ketika pola tertentu muncul di layar—garis-garis statis yang aneh atau kilatan putih mendadak—babi hutan itu akan mendengus dengan irama tertentu atau menggaruk tanah dengan kakinya seolah sedang mengirim pesan dalam kode Morse versi babi.
+
+"Ini tidak masuk akal," gumam Pak Barnabas pada suatu sore, sambil menyeruput teh chamomile-nya (minuman paling menegangkan yang ia konsumsi). "Tidak mungkin seekor babi tertarik pada geologi glasial."
+
+Didorong oleh logika yang mulai terkikis dan rasa penasaran yang aneh, ia mulai mengutak-atik Sonarama tuanya. Bukan tombol volume atau kontras, tapi antena. Antena berbentuk telinga kelinci yang sudah agak bengkok itu adalah satu-satunya bagian TV yang tampaknya merespons dunia luar. Ia memutarnya sedikit ke kiri, sedikit ke kanan. Tiba-tiba, gambar lumut kerak tergantikan oleh serangkaian titik dan garis yang berkedip cepat, mirip dengan... kode?
+
+Dan saat itulah babi hutan di luar jendela menjadi sangat bersemangat. Ia mulai berlari berputar-putar kecil, mendengus keras, dan menabrak-nabrakkan moncongnya ke jendela dengan antusiasme yang mengkhawatirkan.
+
+Pak Barnabas, dengan firasat yang terasa seperti campuran antara pencerahan dan gangguan pencernaan, menyadari sesuatu. TV ini, benda kuno yang seharusnya hanya menangkap siaran paling membosankan di planet ini, entah bagaimana menangkap sinyal lain. Sinyal yang sangat spesifik. Ia teringat cerita samar dari kakek buyutnya tentang "proyek pemerintah aneh" di hutan sekitar puluhan tahun lalu. Sesuatu tentang pelacakan hewan menggunakan frekuensi radio ultra-rendah yang teknologinya dianggap gagal total dan ditinggalkan begitu saja.
+
+Sonarama tua itu, dengan komponen tabungnya yang sudah uzur dan sirkuitnya yang unik, secara tidak sengaja menjadi penerima sempurna untuk sinyal pelacak yang sudah lama terlupakan ini. Dan babi hutan itu? Kemungkinan besar ia adalah keturunan dari salah satu subjek tes asli, atau mungkin ia secara tidak sengaja menelan salah satu pelacak tua saat menggali mencari umbi-umbian dekade lalu. Pelacak itu masih aktif, mengirimkan ping sesekali, dan menerima instruksi dasar dari sinyal aneh yang hanya bisa ditangkap oleh Sonarama Pak Barnabas. Dokumenter lumut kerak itu hanyalah *carrier wave*, pembawa sinyal yang sebenarnya. Apa instruksinya? Mungkin "belok kiri di pohon besar berikutnya" atau "gali di sini untuk truffle hipotetis". Siapa yang tahu logika birokrasi proyek gagal dari tahun 1970-an?
+
+## Resolusi Monokromatik
+
+Dengan pemahaman baru ini, Pak Barnabas menghadapi dilema. Haruskah ia mematikan TV selamanya, mengakhiri satu-satunya hiburan (betapapun anehnya) bagi babi hutan itu? Haruskah ia mencoba berkomunikasi dengannya menggunakan antena?
+
+Ia memilih solusi paling pragmatis yang bisa dipikirkan oleh otaknya yang terstruktur: ia sedikit menggeser posisi antena TV, hanya beberapa milimeter. Cukup untuk mengganggu penerimaan sinyal aneh itu, tetapi masih memungkinkan dokumenter lumut kerak untuk tayang (demi menjaga rutinitas).
+
+Malam itu, babi hutan datang seperti biasa. Ia berdiri di depan jendela, menunggu. Layar menunjukkan pemandangan tundra yang monoton. Tidak ada titik. Tidak ada garis. Tidak ada instruksi tersembunyi. Babi hutan itu menunggu beberapa menit, tampak bingung, seolah saluran favoritnya tiba-tiba diganti dengan acara masak yang membosankan. Ia mendengus kecewa, mengitari halaman sekali lagi seolah mencari sinyal yang hilang, lalu berlari kembali ke dalam hutan, mungkin untuk mencari sumber hiburan atau instruksi lain yang lebih dapat diandalkan.
+
+Pak Barnabas mematikan TV Sonarama. Keheningan kembali menyelimuti rumahnya, tetapi kali ini terasa berbeda. Lebih... kosong. Ia memandang TV hitam putih itu. Benda itu bukan lagi sekadar peninggalan usang. Itu adalah artefak dari era absurditas teknologi, sebuah jendela ke dunia di mana babi hutan memiliki jadwal menonton TV dan lumut kerak adalah bintangnya. Hidupnya mungkin kembali ke nuansa abu-abu, tapi sekarang ia tahu ada frekuensi lain di luar sana, berdenyut dengan kemungkinan-kemungkinan aneh. Dan Bu Endang? Ia bersumpah bahwa lantunan lirik terbaliknya akhirnya berhasil mengusir "roh leluhur babi" itu. Pak Barnabas hanya tersenyum dan mengangguk. Beberapa kebenaran memang lebih aneh—dan lebih lucu—daripada fiksi.
+
+---
+**Illustration:** "A large, slightly muddy wild boar standing on its hind legs, snout pressed against a windowpane, intently watching a fuzzy black and white TV screen inside a dimly lit living room. The TV screen shows static interspersed with vague shapes resembling moss. Outside the window, several strands of garlic hang limply from the TV antenna, looking completely ignored."

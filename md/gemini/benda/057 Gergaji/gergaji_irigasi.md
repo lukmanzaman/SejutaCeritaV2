@@ -1,0 +1,48 @@
+# Pusaka Pemotong Aliran Rezeki
+
+## Sebuah Desa dan Kegelisahan Hidroliknya
+
+Desa Sumber Makmur, sebuah nama yang dipilih dengan optimisme berlebihan oleh komite penamaan desa generasi pertama yang tampaknya lebih ahli dalam harapan ketimbang hidrologi, adalah tempat di mana air mengalir dengan jadwal yang lebih tak terduga daripada mood seekor kucing yang baru saja kehilangan mainan favoritnya di bawah sofa. Sumber air utama mereka, Sungai Seret, seringkali lebih mirip jalur kerikil basah daripada arteri kehidupan pertanian. Oleh karena itu, nasib perut dan dompet seluruh desa bergantung sepenuhnya pada sistem irigasi peninggalan zaman entah kapan, sebuah mahakarya teknik sipil yang terdiri dari parit-parit tanah liat, beberapa pipa bambu yang meragukan, dan doa-doa kolektif.
+
+Namun, elemen terpenting dari keseluruhan sistem yang rapuh ini bukanlah bendungan mini yang selalu bocor atau katup air yang macet di posisi setengah terbuka. Bukan. Elemen krusialnya, menurut kepercayaan turun-temurun yang dipegang teguh seperti orang memegang tiket lotre pemenang, adalah Gergaji Pusaka Mbah Pringgodani. Ini bukan gergaji biasa. Oh, tentu saja tidak. Gergaji berkarat dengan gagang kayu lapuk ini disimpan di kotak kaca antipeluru (yang sebenarnya hanya akrilik tebal) di balai desa, dan konon memiliki kekuatan mistis untuk memastikan air terus mengalir. Bagaimana cara kerjanya? Tidak ada yang tahu persis, tapi semua setuju lebih baik tidak mempertanyakannya, sama seperti orang tidak mempertanyakan kenapa donat punya lubang di tengah.
+
+Di tengah masyarakat yang sangat bergantung pada keseimbangan antara debit air dan kepercayaan mistis ini, hadirlah Budi Santoso. Budi adalah pendatang baru, seorang tukang serabutan yang naif dengan spesialisasi memperbaiki apa saja yang bisa diperbaiki dengan lakban dan optimisme. Kedatangannya bertepatan dengan musim kemarau yang sedikit lebih parah dari biasanya, membuatnya secara otomatis dicap sebagai pembawa pertanda buruk, semacam kambing hitam berjalan yang kebetulan pandai mengganti genteng bocor.
+
+## Ketika Kekeringan Menjadi Krisis Eksistensial (dan Gergaji)
+
+Hari itu dimulai seperti hari-hari kering lainnya di Sumber Makmur: matahari bersinar terik, tanah merekah seperti bibir pecah-pecah, dan para petani menatap saluran irigasi dengan tatapan penuh harap cemas yang biasanya hanya ditujukan pada pengumuman hasil ujian nasional. Namun, kali ini berbeda. Air tidak hanya kecil; air benar-benar *tidak ada*. Saluran irigasi utama, yang biasanya minimal mengalirkan cukup air untuk membuat kecebong mabuk, kini kering kerontang seperti dompet di akhir bulan.
+
+Kepanikan menyebar lebih cepat dari gosip terbaru tentang perselingkuhan ayam Pak RT. Teriakan, keluhan, dan tuduhan acak mulai beterbangan. Dan seolah-olah dewa kekeringan sedang ingin menambahkan sedikit drama, kabar buruk kedua datang dari balai desa: Gergaji Pusaka Mbah Pringgodani HILANG! Kotak akriliknya kosong melompong, hanya menyisakan debu dan aura kekecewaan.
+
+Desa Sumber Makmur kini menghadapi krisis ganda: krisis hidrologi dan krisis ikonografi. Situasi ini jelas membutuhkan tindakan cepat dan, tentu saja, pembentukan komite. Maka, dengan kecepatan birokrasi yang mengejutkan (artinya butuh waktu tiga jam rapat alot hanya untuk menyepakati nama), lahirlah "Tim Investigasi Gaib dan Teknis Terpadu Pencarian Gergaji dan Penyebab Kemacetan Irigasi", atau yang lebih sering disebut TIGATTPGPSKI karena akronim adalah puncak efisiensi administratif.
+
+## Perburuan Petunjuk di Tengah Padang Ilalang Logika
+
+Fokus investigasi TIGATTPGPSKI langsung tertuju pada Budi Santoso. Mengapa? Karena kemarin sore, dia terlihat di sekitar balai desa. Apa yang dilakukannya? Memperbaiki engsel pintu ruang arsip yang berdecit seperti tikus terjepit. Motifnya? Tidak jelas, tapi dalam situasi panik, ketidakjelasan adalah bukti paling memberatkan. Budi, yang hanya ingin membantu agar rapat desa tidak terganggu suara engsel, kini menjadi tersangka utama pencurian benda pusaka dan sabotase irigasi.
+
+Sementara Budi mencoba menjelaskan alibinya yang membosankan ("Saya cuma bawa obeng dan sekaleng pelumas, Pak Kades, sumpah!"), sebagian warga lain, dipimpin oleh Mbah Tralala, sang Dukun Spesialis Irigasi (gelar yang diciptakannya sendiri), memutuskan untuk mengambil jalur spiritual. Ritual pemanggilan air dan gergaji pun digelar di tepi saluran irigasi yang kering. Ritual ini melibatkan tarian-tarian aneh yang gerakannya meniru aliran air (yang sedang tidak ada), pembakaran dupa beraroma kampas rem bekas, dan peletakan sesajen berupa koleksi baut dan mur paling berkarat yang bisa ditemukan di desa. Efektivitasnya masih dipertanyakan, tapi setidaknya itu membuat semua orang merasa sibuk.
+
+Merasa namanya tercoreng lebih parah dari panci gosong, Budi memutuskan melakukan investigasi sendiri. Berbekal senter redup dan tekad membara (serta sedikit rasa takut dituduh yang tidak-tidak lagi), dia menyusuri saluran irigasi utama. Dia melewati katup yang macet, pipa bambu yang bocor di tempat yang salah, hingga akhirnya sampai di sebuah tikungan tajam dekat jembatan desa. Di sanalah dia menemukan sumber masalahnya: saluran tersumbat total oleh sesuatu yang lembek dan berwarna kusam.
+
+Pada saat yang sama, TIGATTPGPSKI sedang sibuk mewawancarai saksi-saksi potensial lainnya. Kecurigaan sempat beralih pada Doni, anak Pak Lurah yang terkenal jahil dan pernah mencoba mengecat kambing tetangga menjadi warna pelangi. Lalu pada Pak Bejo, pedagang perabot keliling yang rutenya kebetulan melewati desa kemarin, meskipun sulit membayangkan bagaimana dia bisa menyembunyikan gergaji besar di antara tumpukan panci dan wajan. Logika, seperti air di Sumber Makmur, tampaknya sedang menguap.
+
+## Pencerahan di Dasar Saluran dan Kembalinya Sang Pusaka
+
+Dengan sebatang bambu panjang dan segala kekuatannya, Budi mulai mengorek sumbatan itu. Dengan susah payah, gumpalan lembek itu mulai terurai. Dan apa yang muncul? Bukan sampah biasa, bukan bangkai hewan sial, melainkan bertumpuk-tumpuk kertas formulir yang basah kuyup. Setelah diperiksa lebih dekat, itu adalah Formulir Pendaftaran Program Bantuan Kekeringan Desa Sumber Makmur – ironis sekali – yang tampaknya dibuang begitu saja. Budi teringat keluhan sekretaris desa beberapa hari lalu tentang betapa merepotkannya formulir-formulir ini, terutama karena tintanya mudah luntur jika terkena sedikit saja kelembapan. Tampaknya sekretaris desa, dalam momen frustrasi birokratis, telah menemukan solusi cepat untuk masalah penyimpanan arsipnya.
+
+Begitu gumpalan formulir terakhir berhasil disingkirkan, terdengar suara gemericik yang merdu. Air! Air mulai mengalir kembali ke saluran irigasi. Para petani yang mengamati dari kejauhan bersorak sorai. Namun, bersamaan dengan aliran air pertama, muncul sesuatu yang keras dan berkarat, tersangkut di antara sisa-sisa formulir. Itu adalah Gergaji Pusaka Mbah Pringgodani!
+
+Ternyata, tidak ada pencurian sama sekali. Gantungan kayu tempat gergaji itu dipajang di balai desa sudah lapuk dimakan usia. Malam sebelumnya, gantungan itu patah, gergaji jatuh, terguling keluar melalui pintu ruang arsip yang kebetulan sedikit terbuka (karena engselnya rusak sebelum diperbaiki Budi), dan meluncur mulus ke dalam lubang inspeksi saluran irigasi yang penutupnya juga kebetulan sedang longgar. Sebuah rangkaian kebetulan yang sangat tidak beruntung, atau sangat beruntung, tergantung sudut pandang.
+
+## Epilog yang Agak Lembab
+
+Air kembali mengalir, gergaji pusaka ditemukan, dan Desa Sumber Makmur bisa bernapas lega, meskipun udaranya masih terasa kering. Kepala Desa, dengan bakat improvisasi seorang politisi ulung, segera mengumumkan kepada warga bahwa Gergaji Pusaka tidak hilang, melainkan sedang melakukan "meditasi akuatik" di dalam saluran irigasi untuk mencari solusi spiritual atas masalah kekeringan, dan kemunculannya kembali adalah tanda restu leluhur.
+
+Budi Santoso dibebaskan dari segala tuduhan, meskipun beberapa warga masih menatapnya dengan curiga, seolah-olah dia punya kemampuan magis untuk membuat benda-benda jatuh dan saluran air tersumbat. Merasa bahwa tingkat keanehan di Sumber Makmur sedikit di atas ambang batas toleransinya, Budi mulai mempertimbangkan untuk mencari peruntungan di desa lain, mungkin desa yang sumber airnya hanya bergantung pada pipa PDAM biasa dan tidak memerlukan benda tajam keramat.
+
+Sekretaris desa, setelah sesi interogasi singkat yang lebih banyak diisi dengan permintaan maaf dan penjelasan tentang tekanan kerja, dipindahkan tugasnya menjadi Koordinator Kebersihan dan Pengawasan Aliran Lancar Saluran Irigasi Desa. Mbah Tralala, tentu saja, mengklaim keberhasilan ritualnya sebagai penyebab utama kembalinya air dan gergaji, dan mendapatkan sumbangan sukarela berupa beberapa karung beras sebagai ucapan terima kasih.
+
+Dan begitulah kehidupan di Sumber Makmur kembali normal, atau setidaknya senormal mungkin untuk sebuah desa yang nasibnya ditentukan oleh kombinasi curah hujan, formulir birokrasi yang dibuang sembarangan, dan sebilah gergaji tua yang reputasinya jauh lebih besar dari kegunaan sebenarnya. Air mungkin mengalir lagi, tapi kerumitan hubungan antara teknologi, takhayul, dan sifat manusia yang cenderung panik tetap menjadi bagian tak terpisahkan dari lanskap desa itu.
+
+---
+**Illustration:** "A chaotic village scene in exaggerated cartoon style. In the foreground, a rusty old saw is triumphantly held aloft by a frantic-looking village chief, emerging dripping wet from a muddy irrigation ditch filled with soggy paper forms. In the background, villagers are performing a bizarre ritual dance involving garden hoses and offerings of nuts and bolts, while one man (Budi) looks on with a bewildered expression, holding a plunger."

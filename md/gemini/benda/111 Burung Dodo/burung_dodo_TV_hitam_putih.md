@@ -1,0 +1,42 @@
+# Riwayat Singkat Seekor Unggas Purba Pecinta Tabung Katoda
+
+## Ketika Elektron Menari dan Bulu Berdebu Bertemu
+
+Barnaby "Barney" Finch adalah pria yang hidupnya seabu-abu layar televisi hitam putih yang sedang tidak menangkap sinyal. Profesinya—jika memperbaiki barang elektronik uzur yang seharusnya sudah jadi pajangan museum bisa disebut profesi—membawanya pada berbagai artefak teknologi terlupakan. Hari itu, kliennya bukan sekadar kolektor, tapi seseorang yang deskripsinya hanya bisa disimpulkan sebagai "sangat antusias terhadap ketiadaan warna dalam penyiaran". Tugas Barney: menghidupkan kembali sebuah Philco Predicta keluaran 1958 yang rewelnya minta ampun, mirip balita kebanyakan gula di pesta ulang tahun.
+
+Di tengah kepungan kabel berserabut, kapasitor bocor, dan aroma debu berusia puluhan tahun yang khas, Barney bergumam pada tabung gambar yang menatapnya kosong. "Ayolah, nenek tua," bisiknya, sambil menepuk lembut sasis logamnya. "Tunjukkan sedikit semangat. Setidaknya berpura-puralah kau masih relevan." Tiba-tiba, setelah mengganti sebuah resistor yang bentuknya mencurigakan mirip permen mint basi, layar itu berkedip hidup. Bukan dengan gambar siaran—tentu saja tidak, antena di atap apartemen Barney bahkan mungkin sudah jadi sarang spesies baru jamur perkotaan—tapi dengan statis yang berdesis riuh.
+
+Dan pada saat itulah keanehan terjadi. Bukan keanehan biasa seperti tagihan listrik yang tiba-tiba membengkak, atau menemukan kaus kaki kiri yang hilang muncul di dalam kulkas. Ini adalah keanehan level evolusi-mundur. Dari sudut mata Barney, sesuatu yang besar, bulat, dan berbulu abu-abu kecoklatan bergoyang kikuk masuk dari arah dapur, tempat yang sebelumnya hanya berisi tumpukan piring kotor dan ambisi kuliner Barney yang gagal. Makhluk itu memiliki paruh besar yang tampak tidak praktis, mata kecil yang terlihat permanen bingung, dan sepasang sayap menyedihkan yang jelas lebih cocok untuk mengelap debu daripada terbang. Seekor Dodo. Di apartemen lantai tiga Barney Finch.
+
+## Seekor Penonton yang Sangat Spesifik
+
+Reaksi pertama Barney bukanlah panik. Bukan juga takjub. Reaksi pertamanya adalah kekesalan murni. "Oh, bagus," gumamnya. "Pasti salah satu lelucon rumit dari Kevin di toko sebelah. Aku bersumpah, kalau ini melibatkan gelatin lagi..." Tapi Kevin tidak mungkin bisa mendapatkan kostum Dodo seakurat ini. Dan kostum tidak biasanya meninggalkan jejak kotoran burung asli di linoleum dapurnya.
+
+Dodo itu, mengabaikan Barney sepenuhnya, berjalan—lebih tepatnya, terhuyung-huyung—mendekati televisi Philco yang kini berdengung puas. Ia memiringkan kepalanya, paruhnya hampir menyentuh layar panas. Desisan statis tampak memikatnya seperti diskon besar-besaran memikat para ibu rumah tangga. Barney, perlahan mundur, mencoba memproses absurditas situasi sambil secara naluriah mencari benda tumpul terdekat (yang ternyata adalah obeng minus berukuran janggal).
+
+Hari-hari berikutnya menjadi serangkaian eksperimen aneh. Barney, setelah menerima kenyataan bahwa ia kini berbagi apartemen dengan ikon kepunahan, mencoba memahami preferensi tontonan teman barunya. Film berwarna? Dodo itu mendengus tidak setuju dan berjalan ke sudut, mematuk-matuk kaki meja dengan kesal. Acara berita modern? Ia tampak tertidur dalam dua menit, kepalanya terkulai dengan gaya yang mengkhawatirkan. Tapi putarlah dokumenter hitam putih tentang migrasi kepiting di Pulau Christmas (ironisnya, tempat lain yang terkenal dengan kepunahan), atau acara kuis jadul di mana kontestan memenangkan setrika uap, dan Dodo itu akan duduk terpaku, mengeluarkan suara "kluk-kluk" pelan yang mungkin bisa diartikan sebagai apresiasi.
+
+Menyembunyikan Dodo ternyata lebih sulit dari dugaan. Makhluk itu tidak berisik secara konstan, tapi suara langkah kakinya yang berat di lantai kayu terdengar seperti seseorang mencoba memindahkan lemari es pada jam tiga pagi. Belum lagi kebutuhan pakannya yang... aneh. Setelah menolak berbagai biji-bijian dan buah-buahan modern, Barney secara tidak sengaja menemukan bahwa Dodo itu sangat menyukai keripik kentang rasa keju dan bawang bombay (hanya merek tertentu, tentu saja).
+
+## Mata-Mata di Balik Tirai Renda
+
+Masalah terbesar Barney datang dalam wujud Mrs. Prudence Higginsbottom, tetangga sebelah yang memiliki indra pendengaran setajam elang dan rasa ingin tahu sebesar lubang hitam. Mrs. Higginsbottom yakin ada sesuatu yang tidak beres di apartemen 3B. "Barnaby, sayang," katanya suatu sore di lorong, suaranya berbisik konspiratif, "Apakah kau memelihara... kalkun? Aku mendengar suara 'gluk-gluk' yang sangat mencurigakan. Dan baunya agak... unggas museum?"
+
+Barney mencoba berbagai alasan: pipa air bermasalah ("suara 'gluk-gluk' itu aliran air, Prudence"), proyek pertukangan baru ("bau serbuk kayu, kau tahu"), bahkan eksperimen kuliner yang gagal ("mencoba membuat soufflé kalkun, hasilnya bencana"). Tapi Mrs. Higginsbottom, yang pernah sekali mengklaim melihat alien mengendarai sepeda roda tiga di taman kota, tidak mudah dibujuk.
+
+Puncaknya terjadi pada suatu Selasa malam. Barney sedang mencoba menjelaskan konsep iklan deterjen tahun 50-an kepada Dodo (yang tampaknya lebih tertarik pada gelembung sabun daripada klaim pemutihan superior) ketika bel pintunya berbunyi dengan insistensi seorang penagih utang yang sangat sabar. Itu Mrs. Higginsbottom, memegang sepiring biskuit jahe sebagai dalih. Sebelum Barney bisa mengarang alasan baru tentang serangan jamur pembunuh di apartemennya, Dodo itu, mungkin terganggu oleh interupsi siaran favoritnya, terhuyung keluar dari balik sofa, paruhnya penuh remah keripik.
+
+Hening sejenak. Barney menahan napas. Mrs. Higginsbottom menatap Dodo. Dodo menatap Mrs. Higginsbottom, lalu kembali menatap layar TV yang menampilkan seorang wanita tersenyum lebar sambil memegang sekaleng semir furnitur.
+
+Kemudian, Mrs. Higginsbottom berkata, "Astaga, Barnaby! Philco Predicta! Aku tidak tahu kau punya yang model *itu*! Tabungnya masih asli? Luar biasa! Aku punya kenalan di klub pelestari tabung katoda yang pasti ingin sekali melihatnya!"
+
+## Penjelasan yang Lebih Aneh dari Masalahnya
+
+Ternyata, resistor aneh yang diganti Barney bukanlah resistor biasa. Itu adalah inti dari "Modulator Gelombang Nostalgia Fauna v.0.2", sebuah penemuan gagal dari Paman Aloysius Barney yang eksentrik. Tujuannya, menurut catatan samar yang ditemukan Barney di kotak perkakas lama, adalah untuk "memproyeksikan citra habitat asli kepada hewan peliharaan yang kesepian guna meningkatkan kesejahteraan psikologis mereka". Sepertinya, alih-alih memproyeksikan citra Mauritius *ke* hewan peliharaan, alat itu malah salah kalibrasi parah dan menarik satu penghuni asli Mauritius *dari* suatu tempat yang tidak ingin Barney pikirkan, langsung ke ruang tamunya yang sempit. Dan kebetulan, makhluk itu sangat menyukai teknologi tahun 50-an.
+
+Resolusinya tidak dramatis. Mrs. Higginsbottom lebih terobsesi dengan televisi antik itu daripada keberadaan Dodo. Dia bahkan menawarkan diri untuk membantu Barney mencari suku cadang asli jika diperlukan. Dodo itu, tampaknya puas dengan layanan televisi kabel prasejarahnya, menetap. Barney menerima takdirnya sebagai penjaga burung punah sekaligus teknisi TV pribadinya.
+
+Malam itu, Barney dan Dodo duduk bersama di depan Philco Predicta yang berdesis. Di layar, seorang koki hitam putih sedang mendemonstrasikan cara membuat telur dadar sempurna. Dodo itu memiringkan kepalanya, lalu dengan kikuk mencoba mematuk gambar telur di layar kaca, meninggalkan sedikit bekas keripik keju di permukaannya. Barney hanya menghela napas. Setidaknya, ini lebih menarik daripada memperbaiki pemutar kaset delapan-track. Mungkin.
+
+---
+**Illustration:** "A dimly lit, cluttered living room where a large, clumsy-looking Dodo bird is mesmerized by the static flickering on an antique 1950s Philco Predicta television. Beside it, a middle-aged man in a slightly stained work shirt (Barnaby) stares blankly ahead with a look of resigned absurdity. In the doorway, an elderly woman with overly curious eyes (Mrs. Higginsbottom) peers in, but her gaze is fixed entirely on the vintage television, completely ignoring the extinct bird. The scene is rendered in a quirky, slightly exaggerated cartoon style."

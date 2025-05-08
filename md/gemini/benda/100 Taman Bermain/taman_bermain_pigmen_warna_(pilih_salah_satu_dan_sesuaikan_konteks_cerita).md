@@ -1,0 +1,51 @@
+# Krisis Kromatik Pak Karmin
+
+## Sebuah Obsesi Bernama Magenta
+
+Barnaby Karmin bukanlah pria yang rumit. Setidaknya, itulah yang akan dia katakan jika Anda bertanya padanya, mungkin sambil menyipitkan mata curiga ke arah dasi Anda yang berwarna biru laut, seolah-olah warna itu baru saja menghina leluhurnya. Bagi Barnaby, dunia dibagi menjadi dua kategori sederhana: Magenta, dan semua warna lain yang secara menyedihkan berusaha menjadi Magenta tetapi gagal total. Bekerja di pabrik cat "Spektrum Jaya Sentosa"—sebuah nama yang menurut Barnaby terlalu optimistis untuk perusahaan yang berani memproduksi warna seperti *Mustard* atau, astaga, *Hijau Alpukat*—memberinya akses tak terbatas ke sumber kebahagiaan satu-satunya: pigmen Magenta murni. Baginya, Magenta bukanlah sekadar warna; itu adalah kondisi keberadaan, puncak evolusi spektral, jawaban atas pertanyaan-pertanyaan besar kehidupan yang tidak pernah berani ditanyakan oleh filsuf mana pun karena mereka terlalu sibuk merenungkan warna *Abu-abu Batu*.
+
+Hidupnya berjalan dalam harmoni Magenta yang tenang, sampai suatu Selasa pagi yang naas. Selasa selalu menjadi hari yang mencurigakan; terlalu jauh dari akhir pekan sebelumnya dan terlalu dekat dengan pertengahan minggu yang melelahkan. Bencana dimulai dengan suara "gedebuk" yang diikuti oleh seruan panik dari Burhan, operator mesin pencampur junior yang memiliki kecenderungan untuk tersandung kakinya sendiri bahkan di lantai yang rata sempurna. Sebuah tong pigmen Biru Ultramarine, warna yang menurut Barnaby "terlalu sombong untuk kebaikannya sendiri", terguling dan isinya tumpah, bercampur genangan pigmen Kuning Lemon yang tumpah beberapa menit sebelumnya (Burhan benar-benar sedang tidak beruntung hari itu). Hasilnya adalah genangan besar berwarna hijau. Bukan hijau daun yang menenangkan atau hijau zamrud yang megah, tetapi hijau yang, di mata Barnaby, tampak seperti hasil persilangan brokoli basi dengan kaus kaki olahraga yang terlupakan. "Sebuah penghinaan visual!" gumamnya, merasakan migrain berwarna Magenta mulai berdenyut di pelipisnya.
+
+## Ketika Dunia Kehilangan Warnanya (Menurut Barnaby)
+
+Insiden hijau yang menjijikkan itu tampaknya membuka portal ke dimensi ketidakstabilan kromatik dalam pikiran Barnaby. Keesokan harinya, sesuatu terasa... salah. Matahari terbit, seperti biasa, tetapi semburat jingga di ufuk timur tampak lebih mirip warna labu yang terlalu matang. Langit, yang seharusnya menjadi kanvas Biru Langit yang menenangkan, malah terlihat seperti dicat tipis-tipis dengan warna *Teal* yang meragukan. Barnaby mencoba mengabaikannya, menyalahkan kurang tidur atau kualitas kopi pagi yang merosot.
+
+Namun, keanehan terus berlanjut. Mobil sedan merah menyala milik Bu Laksmi, tetangganya yang cerewet, tiba-tiba terlihat berwarna Oranye Terakota yang kusam. Bunga mawar di tamannya yang seharusnya berwarna Merah Merekah tampak seperti baru saja menyerah pada kehidupan dan memutuskan untuk menjadi Cokelat Kemerahan. Kepanikan mulai merayap di benak Barnaby. Mungkinkah? Mungkinkah dunia sedang mengalami degradasi warna massal? Apakah ini semacam konspirasi global oleh lobi warna *Beige* yang kuat dan tak terlihat untuk membuat dunia menjadi lebih membosankan?
+
+Puncaknya terjadi pada akhir pekan. Berbekal sekaleng cat Magenta kualitas premium yang baru dibelinya—dia bahkan mencium kalengnya untuk memastikan keaslian aromanya—Barnaby memutuskan untuk mengecat dinding ruang tamunya. Ini adalah ritual tahunannya, cara untuk menegaskan kembali supremasi Magenta di alam semesta pribadinya. Dengan hati-hati, dia membuka kaleng itu, mengaduknya dengan penuh hormat, dan mulai menguaskannya ke dinding. Namun, yang muncul bukanlah rona Magenta yang agung dan bersemangat. Yang muncul adalah... *Beige*. Bukan sembarang *Beige*, tapi *Beige* yang paling hambar, paling tidak bersemangat, paling mirip warna perban bekas yang bisa dibayangkan. Barnaby mundur selangkah, kuas terjatuh dari tangannya yang gemetar. Ini bukan sekadar kesalahan produksi. Ini adalah serangan langsung terhadap jiwanya.
+
+## Sebuah Investigasi Penuh Warna (dan Kesalahpahaman)
+
+Didorong oleh keyakinan bahwa fondasi realitas warna sedang runtuh, Barnaby memulai investigasi pribadinya yang agak serampangan. Target pertamanya adalah Pak Sian, kepala bagian kontrol kualitas pabrik. Nama "Sian" (Cyan) sendiri sudah cukup mencurigakan bagi Barnaby.
+"Pak Sian," kata Barnaby dengan nada menuduh, "apakah Anda memperhatikan adanya penurunan saturasi pada pigmen Biru kita belakangan ini? Semacam pergeseran halus ke arah... kehijauan?"
+Pak Sian, seorang pria sabar yang telah mendengar keluhan Barnaby tentang warna selama dua dekade, hanya menghela napas. "Barnaby, pigmen kita baik-baik saja. Mungkin pencahayaan di ruangan Anda?"
+"Pencahayaan? Omong kosong!" balas Barnaby. "Ini lebih dalam dari itu! Ini konspirasi! Saya curiga ada sabotase pigmen!"
+
+Tidak puas, Barnaby mengunjungi toko cat saingan di seberang jalan, membawa sampel cat *Beige* yang seharusnya Magenta. Dia membanting sampel itu ke meja kasir. "Lihat ini!" serunya kepada penjaga toko yang tampak bosan. "Mereka menjual ini sebagai Magenta! Ini penipuan! Ini penghinaan terhadap spektrum!"
+Penjaga toko itu mengambil sampel, memeriksanya di bawah cahaya, dan mengangkat bahu. "Kelihatannya Magenta bagi saya, Pak. Mungkin sedikit lebih pucat?"
+"Pucat? Ini *Beige*! Apakah Anda buta warna?" teriak Barnaby sebelum diusir dengan sopan dari toko.
+
+Barnaby bahkan menghabiskan satu malam mencoba mencari nomor telepon "Komite Warna Internasional" di buku telepon (yang tentu saja tidak ada), bertekad melaporkan krisis global ini. Dia hanya menemukan nomor telepon layanan pengaduan saluran air dan asosiasi penggemar kaktus lokal. Dunia tampak acuh tak acuh terhadap bencana kromatik yang sedang berlangsung. Satu detail kecil yang mungkin relevan, atau mungkin juga tidak sama sekali: Barnaby selalu memakai kacamata. Bukan kacamata biasa, tetapi kacamata dengan lensa berwarna *rose* yang sangat tipis. Dia memakainya bertahun-tahun lalu karena seorang artikel majalah (yang mungkin dibacanya salah) mengklaim bahwa melihat dunia melalui lensa *rose* dapat meningkatkan optimisme dan menghargai nuansa warna yang lebih hangat. Dia tidak pernah melepasnya, bahkan saat tidur.
+
+## Malam Penciptaan Super Magenta (dan Kekacauan Total)
+
+Merasa putus asa dan ditinggalkan oleh dunia yang buta warna (secara harfiah, menurutnya), Barnaby memutuskan untuk mengambil tindakan sendiri. Jika dunia tidak bisa menyediakan Magenta yang layak, dia akan menciptakannya sendiri. Super Magenta! Sebuah warna yang begitu kuat, begitu murni, hingga kehadirannya saja akan mengkalibrasi ulang seluruh spektrum visual planet ini.
+
+Pada suatu malam yang gelap dan mendung (yang menurut Barnaby berwarna *Ungu Tua Kusam*), dia menyelinap kembali ke pabrik "Spektrum Jaya Sentosa". Dengan pengetahuan bertahun-tahun tentang lokasi penyimpanan pigmen, dia mulai mencampur berbagai warna dalam sebuah tong besar yang biasanya digunakan untuk cat eksterior tahan cuaca. Sedikit Merah Kardinal, sejumput Biru Prusia, beberapa sendok Ungu Kerajaan, dan tentu saja, inti dari semuanya, beberapa liter Magenta murni (atau apa yang dia yakini sebagai Magenta). Dia mengaduk ramuan itu dengan sebuah sapu yang ditemukannya di sudut, bergumam tentang rasio emas dan harmoni warna.
+
+Hasilnya, tentu saja, bukanlah Super Magenta. Hasilnya adalah gumpalan kental berwarna coklat keabu-abuan yang tak terdefinisi, dengan bercak-bercak hijau dan oranye yang tampak sakit, dan mengeluarkan bau samar seperti kaus kaki basah dan ambisi yang gagal. Kekacauan itu meluap dari tong, mengalir ke lantai, menciptakan pemandangan yang akan membuat seniman abstrak paling berani pun merasa mual.
+
+## Realitas Melalui Lensa (atau Tanpanya?)
+
+"Pak Karmin! Apa yang Anda lakukan?!" Suara itu menggelegar, memecah konsentrasi Barnaby. Itu adalah Pak Jaga, penjaga malam pabrik, seorang pria kekar dengan kumis tebal yang tampaknya selalu terkejut melihat ada orang lain di pabrik selain dirinya.
+
+Terkejut, Barnaby tersandung mundur, menabrak rak kaleng cat kosong. Dalam kekacauan itu, kacamatanya terlepas dari wajahnya dan mendarat dengan bunyi "klik" lembut di lantai yang bersih dari tumpahan cat (satu-satunya area yang bersih). Untuk pertama kalinya dalam mungkin satu dekade, Barnaby Karmin melihat dunia tanpa filter *rose*-nya.
+
+Dia mengerjap. Lantai pabrik yang biasanya abu-abu kusam tampak... abu-abu kusam. Dinding putih tampak... putih. Dan genangan cat mengerikan yang baru saja dia ciptakan tampak... persis seperti genangan cat mengerikan berwarna coklat keabu-abuan. Dia menoleh ke jendela. Langit malam tampak hitam, dengan kerlip bintang putih. Tidak ada jejak *Ungu Tua Kusam*.
+
+Pak Jaga mendekat, menatap genangan cat dengan ngeri, lalu menatap Barnaby. "Astaga, Pak Karmin," katanya, mengernyitkan kumisnya. "Kenapa Anda mencampur semua warna ini? Dan... aneh," dia memiringkan kepalanya, "kenapa gumpalan coklat ini jadi kelihatan seperti... ungu terang di bawah lampu ini?"
+
+Barnaby terpaku. Dia melihat ke arah kacamatanya yang tergeletak di lantai, lalu kembali ke dunia di sekitarnya, lalu ke wajah Pak Jaga yang tampak bingung dengan warna gumpalan cat itu. Apakah dia yang salah selama ini, terperangkap dalam delusi Magenta yang diciptakan oleh kacamatanya? Ataukah dunia memang baru saja memutuskan untuk melakukan kalibrasi warna besar-besaran tepat saat kacamatanya terlepas? Mungkinkah kacamata itu adalah satu-satunya hal yang membuatnya melihat warna dengan benar di dunia yang secara inheren tidak stabil secara kromatik? Krisis kromatik Pak Karmin tampaknya belum berakhir; mungkin baru saja dimulai.
+
+---
+**Illustration:** "A middle-aged man in a paint-splattered apron standing bewildered in a chaotic paint factory at night. His rose-tinted glasses lie on the clean floor nearby. Around him are overflowing vats of bizarrely colored, sludgy paint, primarily a nondescript brownish-grey. A large, mustachioed security guard stands beside him, squinting quizzically at the sludge, making it look slightly purplish under the factory lights. The overall mood is absurdly colorful yet confusing."

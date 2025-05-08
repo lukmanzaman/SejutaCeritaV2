@@ -1,0 +1,50 @@
+# Serangan Balistik Berbulu di Halaman Belakang
+
+## Episentrum Keteraturan yang Terancam
+
+Barnabas Putterman bukanlah tipe orang yang membiarkan sehelai daun jatuh sembarangan di halaman rumputnya, apalagi di dalam perimeter suci kebun buah miniaturnya. Kebun itu bukan sekadar kumpulan pohon apel, pir, dan ceri; itu adalah monumen hidup bagi keteraturan kosmik, sebuah bantahan keras terhadap entropi yang, menurut Barnabas, terus-menerus menggerogoti tepi-tepi peradaban yang rapuh (dimulai dari halaman tetangga sebelah yang rumputnya tumbuh seenaknya). Setiap pohon ditanam dengan presisi geometris yang akan membuat Euclid meneteskan air mata haru, dipisahkan oleh jarak yang dihitung secara cermat—1.78 meter, tidak kurang, tidak lebih—angka yang didapat Barnabas setelah tiga minggu perhitungan intensif menggunakan spreadsheet dan data curah hujan rata-rata selama lima dekade terakhir. Rumput di bawahnya dipotong dua kali seminggu dengan mesin potong presisi laser (sebenarnya hanya mesin potong biasa, tapi Barnabas suka membayangkannya begitu) hingga ketinggian seragam 2.3 sentimeter. Bagi Barnabas, kebun buahnya adalah benteng terakhir kewarasan di dunia yang semakin serampangan.
+
+## Penyusup Berbulu: Sebuah Deklarasi Perang Skala Mikro
+
+Lalu, pada suatu Selasa pagi yang cerah dan, hingga saat itu, sangat teratur, bencana melanda. Bukan meteorit, bukan serangan alien (meskipun Barnabas selalu curiga pada van pos yang terlalu sering berhenti di ujung jalan), melainkan sesuatu yang jauh lebih kecil, lebih berbulu, dan, dalam pandangan Barnabas, jauh lebih jahat: seekor ulat bulu.
+
+Ini bukan ulat bulu biasa yang mungkin Anda temui sedang menikmati piknik santai di daun selada. Oh, tidak. Yang ini, dengan bulu-bulunya yang berwarna oranye menyala diselingi garis-garis hitam pekat yang mengancam, tampak seperti miniatur tank punk-rock yang siap meluncurkan serangan habis-habisan terhadap dedaunan apel Fuji kesayangannya. Barnabas, yang naluri akuntannya langsung mengambil alih, mengklasifikasikannya sebagai *Inimicus hortulanus horribilis*—Musuh Kebun yang Mengerikan—sebuah spesies yang (ia yakini setelah lima menit riset panik di forum daring yang meragukan) memiliki nafsu makan tak terpuaskan dan kemampuan berkembang biak melebihi kelinci yang terlalu banyak minum kopi espresso. Invasi telah dimulai. Pertahanan harus segera didirikan.
+
+## Operasi Anti-Infiltrasi Lepidoptera
+
+Maka dimulailah "Operasi Anti-Infiltrasi Lepidoptera", sebuah kampanye militer skala mikro yang dirancang dan dilaksanakan oleh Barnabas sendiri. Fase pertama melibatkan pembangunan sistem pertahanan berlapis. Parit mini digali di sekitar pohon apel yang terinfeksi (diisi dengan air sabun lavender, berdasarkan artikel yang mengklaim ulat membenci aroma menenangkan). Perangkap lengket yang terbuat dari selotip dua sisi dan selai kacang (Barnabas berasumsi ulat, seperti kebanyakan makhluk hidup, menyukai selai kacang) dipasang di batang pohon. Sistem peringatan dini—serangkaian kaleng minuman kosong yang dihubungkan dengan benang nilon—dipasang untuk mendeteksi getaran sekecil apa pun dari pergerakan musuh.
+
+Namun, upaya heroik Barnabas segera mendapat tantangan dari front yang tak terduga: Mrs. Higgins dari rumah sebelah. Mrs. Higgins adalah seorang wanita dengan kecenderungan memakai topi berhias buah-buahan plastik dan keyakinan teguh bahwa semua makhluk merayap adalah jiwa-jiwa tua yang sedang dalam perjalanan pencerahan.
+
+"Oh, Barnabas, sayang," katanya suatu sore, melongok dari balik pagar tanaman yang tumbuh liar (sebuah pelanggaran keteraturan yang membuat Barnabas bergidik), "Apakah Anda sedang mencoba berkomunikasi dengan roh daun itu? Saya lihat Anda menyiapkan persembahan selai kacang."
+
+"Ini bukan persembahan, Esmeralda," balas Barnabas dengan gigi terkatup. "Ini adalah tindakan pertahanan strategis terhadap hama perusak."
+
+"Hama? Oh, jangan begitu," cicit Mrs. Higgins, matanya berkaca-kaca. "Makhluk kecil berbulu itu mungkin saja reinkarnasi dari Percy Bysshe Shelley. Dia tampak begitu puitis saat merayap di daun apel Anda. Mungkin dia sedang mencari inspirasi untuk ode berikutnya. Sudahkah Anda mencoba menawarinya secangkir teh chamomile?"
+
+Barnabas hanya bisa menatapnya, mulutnya ternganga. Berdebat dengan Mrs. Higgins tentang strategi pemusnahan hama sama efektifnya dengan mencoba menjelaskan teori relativitas kepada seekor hamster.
+
+Sementara itu, sang ulat bulu—atau Shelley, jika Anda lebih suka—tampaknya sama sekali tidak terkesan dengan benteng pertahanan Barnabas. Ia dengan santai melintasi selotip lengket (rupanya bulunya memberikan lapisan anti-lengket alami), mengabaikan parit lavender, dan bahkan tampak menikmati goyangan kaleng peringatan dini seolah itu adalah ayunan pribadi. Barnabas mulai curiga. Ini bukan sekadar ulat. Ini adalah agen provokator yang sangat terlatih. Mungkin dikirim oleh asosiasi pemilik rumah sebelah yang iri dengan kesempurnaan kebunnya. Atau mungkin Mrs. Higgins adalah dalangnya, menggunakan ulat sebagai senjata biologis terselubung untuk memaksakan filosofi "biarkan-saja-tumbuh"-nya.
+
+Kecurigaan Barnabas semakin dalam ketika ia menemukan anomali lain: jejak lendir berwarna pelangi di dekat pohon pir (yang tidak mungkin berasal dari ulat berbulu), beberapa buah ceri hilang secara misterius, dan suara "kriuk-kriuk" aneh di malam hari yang jelas bukan suara angin atau kucing tetangga yang biasa mencuri ikan hiasnya. Ini adalah konspirasi. Skalanya jauh lebih besar dari yang ia bayangkan.
+
+## Pengungkapan yang Merajut Kebenaran
+
+Putus asa mencari bukti, Barnabas melakukan investasi teknologi tinggi: kamera pengintai mini seukuran kancing baju, disamarkan di antara buah apel palsu yang ia pasang untuk menakut-nakuti burung (yang ternyata lebih tertarik pada kamera daripada buah apel asli). Malam itu, ia duduk di depan monitornya, secangkir cokelat panas (dengan rasio kakao dan susu yang dihitung sempurna) di tangan, siap mengungkap komplotan jahat itu.
+
+Apa yang terekam di kamera membuatnya menjatuhkan cangkirnya (melanggar protokol kebersihan dapurnya sendiri). Memang ada ulat bulu. Banyak sekali. Lusinan. Tapi mereka tidak sedang makan. Mereka tampak sedang... sibuk. Dengan gerakan terkoordinasi yang aneh, mereka mengumpulkan serat-serat halus dari tepi daun, mencampurnya dengan tetesan embun pagi, dan dengan cekatan *merajut* sesuatu. Struktur kecil, rumit, menyerupai topi beanie mini berwarna-warni.
+
+Sebuah pencarian internet yang lebih teliti (kali ini di situs web entomologi yang sebenarnya, bukan forum "Pecinta Ulat Misterius Dunia") mengungkapkan kebenaran yang jauh lebih aneh daripada fiksi konspirasi Barnabas. Ulat-ulat itu adalah larva dari *Bombyx filamentum mirabilis*, spesies ngengat yang baru ditemukan kembali, terkenal karena kepompongnya yang menyerupai hasil kerajinan tangan miniatur. Mereka sama sekali tidak berbahaya bagi pohon buah-buahan; sebaliknya, kotoran mereka yang kaya nitrogen adalah pupuk organik paling kuat yang dikenal sains (atau setidaknya sains versi situs web itu). Jejak lendir pelangi? Itu dari siput taman biasa yang kebetulan lewat. Buah ceri yang hilang? Seekor tupai gemuk tertangkap kamera sedang melakukan pencurian terang-terangan. Suara "kriuk-kriuk"? Ternyata itu suara Barnabas sendiri yang mengertakkan gigi dalam tidurnya karena stres memikirkan ulat.
+
+Mrs. Higgins, ketika dikonfrontasi dengan bukti video ini, hanya tersenyum penuh arti. "Sudah kubilang, Barnabas," katanya lembut, "Mereka adalah jiwa-jiwa kreatif. Percy mungkin sedang merajut sampul untuk koleksi puisinya." Ternyata, Mrs. Higgins telah membaca artikel tentang ngengat langka itu di majalah berkebun spiritualnya, tetapi penjelasannya yang penuh metafora tentang "penenun benang kosmik" hanya dianggap Barnabas sebagai ocehan eksentrik.
+
+## Audit Hortikultura dan Koeksistensi Rajutan
+
+Barnabas Putterman kini menghadapi dilema akuntansi terbesar dalam hidupnya. Di satu sisi neraca: hama perusak imajiner yang harus dibasmi demi keteraturan absolut. Di sisi lain: koloni pengrajin kepompong langka yang secara tidak sengaja mengubah kebunnya menjadi keajaiban ekologis. Setelah semalaman melakukan analisis biaya-manfaat yang melibatkan grafik pai dan proyeksi pertumbuhan pohon apel dengan dan tanpa pupuk super ulat, ia mencapai kesimpulan.
+
+Keesokan paginya, Barnabas terlihat di kebunnya, bukan dengan penyemprot insektisida, melainkan dengan setumpuk diagram pola rajutan. Dia mencoba "berkomunikasi" dengan para ulat, menempelkan gambar pola garis-garis dan kotak-kotak di dekat tempat mereka bekerja. Para ulat, tentu saja, mengabaikannya, terus merajut topi beanie acak mereka.
+
+Akhirnya, Barnabas menyerah pada kekacauan terstruktur itu. Kebun buahnya tidak lagi menjadi monumen keteraturan yang kaku, melainkan sebuah galeri seni kepompong yang hidup dan sedikit absurd. Berita menyebar, dan segera "Kebun Buah Bertopi Rajut" menjadi atraksi lokal. Mrs. Higgins mulai memandu tur "meditasi bersama penenun sutra surgawi", sementara Barnabas dengan enggan menjual kepompong kosong sebagai "artefak alam edisi terbatas" di pasar petani (lengkap dengan sertifikat keaslian yang ia desain sendiri). Dia bahkan mulai menulis memoarnya, dengan judul kerja tentatif: *Neraca Alam: Laba, Rugi, dan Lepidoptera di Halaman Belakang Saya*. Keteraturan mungkin bagus, pikirnya, tapi kekacauan yang menghasilkan pupuk gratis dan topi rajut mini mungkin tidak terlalu buruk juga.
+
+---
+**Illustration:** "A meticulously neat garden with fruit trees planted in perfect rows. In the foreground, an exasperated man in a crisp shirt (Barnabas) stares bewilderedly at dozens of brightly coloured fuzzy caterpillars knitting tiny, intricate woolen beanies on apple leaves. Nearby, an eccentric old lady (Mrs. Higgins) wearing a hat decorated with plastic fruit beams approvingly while offering a miniature teacup towards one of the caterpillars."

@@ -1,0 +1,52 @@
+# Kepala Berhias dan Perut Berlemak
+
+## Ambisi Mentega dan Mimpi Ramping
+
+Barnaby Buttondown memiliki sebuah mimpi. Mimpi ini tidak melibatkan penjelajahan samudra atau penemuan obat mujarab. Mimpi Barnaby jauh lebih bersahaja, lebih... licin oleh lemak. Dia bermimpi tentang mencapai nirwana metabolik yang dikenal sebagai ketosis. Ya, keadaan fisiologis yang namanya terdengar seperti penyakit tropis langka ini telah mencengkeram imajinasinya setelah ia terpapar pada sebuah infomersial larut malam. Infomersial tersebut menampilkan seorang pria dengan bisep sebesar melon dan senyum yang memancarkan keyakinan (atau mungkin hanya efek pencahayaan studio), yang menjanjikan perut six-pack dan vitalitas seekor kuda pacu hanya dengan menukar karbohidrat dengan lemak. Diet keto, demikian jargonnya, tampak seperti solusi ilahi untuk perjuangan abadi Barnaby melawan kancing celananya yang semakin hari semakin menolak bekerja sama.
+
+## Ritual Pagi yang Tidak Biasa
+
+Maka, dimulailah revolusi kuliner di kediaman Buttondown. Roti panggang digantikan oleh telur dadar yang berenang dalam lautan mentega. Sereal ditukar dengan kopi hitam pekat yang diperkaya dengan sesendok minyak kelapa murni – sebuah minuman yang menurut Barnaby terasa seperti menelan lilin cair beraroma tropis. Kadang-kadang, sebagai suguhan istimewa, ada beberapa lembar bacon yang digoreng hingga mencapai tingkat kerenyahan yang membuatnya lebih cocok dipajang di museum daripada dimakan. Penelope, istrinya, seorang wanita yang memandang tren kesehatan terbaru dengan skeptisisme yang diasah oleh pengalaman buruk dengan diet sup kubis (yang membuat rumah mereka beraroma seperti ruang ganti tim sepak bola selama seminggu), hanya bisa mengamati dengan campuran antara geli dan ngeri.
+
+"Kau yakin ini berkelanjutan, Barnaby?" tanyanya suatu pagi, menatap genangan minyak berkilauan di piring suaminya seolah-olah itu adalah tumpahan minyak industri.
+
+"Tentu saja, cintaku!" balas Barnaby dengan antusiasme yang dipaksakan, suaranya sedikit teredam oleh gumpalan keju. "Ini adalah puncak ilmu nutrisi! Tubuhku sedang bertransformasi menjadi tungku pembakar lemak! Aku bahkan menambahkan suplemen 'Keto-Dominator Xtreme' ini ke dalam rutinitasku. Direkomendasikan oleh 'Guru Gavin' di saluran YouTube-nya. Katanya mengandung 'esensi alam murni' untuk 'kinerja puncak'." Dia menunjuk dengan bangga ke arah sebotol pil raksasa berwarna coklat kusam yang tampak mencurigakan. Penelope hanya bisa bergumam. 'Guru Gavin' terdengar seperti nama samaran untuk seseorang yang menjual jimat keberuntungan di pasar malam.
+
+## Gejala Aneh di Atas Dahi
+
+Minggu-minggu berlalu dalam kabut keton dan perhitungan makronutrien yang melelahkan. Barnaby memang merasa... berbeda. Bukan ledakan energi yang dijanjikan Guru Gavin, melainkan semacam kejernihan mental yang aneh, dibarengi dengan napas yang beraroma seperti penghapus cat kuku. Berat badannya memang turun beberapa kilogram, kemungkinan besar karena ia menghabiskan lebih banyak waktu menimbang makanan daripada benar-benar memakannya. Lalu, pada suatu pagi Rabu yang suram dan tidak penting, sesuatu yang benar-benar di luar dugaan terjadi. Saat sedang menyisir sisa-sisa rambutnya yang menipis, Barnaby merasakan dua benjolan kecil dan keras tepat di bawah garis rambutnya, simetris sempurna. "Aneh," pikirnya. "Mungkin reaksi alergi terhadap alpukat." Dia mengabaikannya, menganggapnya sebagai salah satu misteri kecil kehidupan atau efek samping keto yang tidak terdokumentasi.
+
+## Ketika Topi Menjadi Kebutuhan Pokok
+
+Namun, benjolan itu menolak untuk diabaikan. Mereka memiliki agendanya sendiri. Perlahan, tapi dengan ketekunan yang mengkhawatirkan, mereka mulai memanjang ke atas. Dalam waktu seminggu, mereka tidak lagi bisa disembunyikan. Dua tonjolan runcing berwarna tulang kini mencuat dari dahinya, menyerupai tunas pohon yang tumbuh di tempat yang paling tidak terduga. Kepanikan mulai menggantikan ketenangan keto Barnaby. Upaya putus asa untuk menyamarkannya dengan gaya rambut 'poni lempar' hanya membuatnya tampak seperti landak yang baru saja mengalami kecelakaan listrik. Akhirnya, dengan berat hati, dia mulai mengenakan topi beanie – aksesori yang agak aneh untuk dipakai di dalam ruangan pada puncak musim panas.
+
+"Barnaby, ada alasan khusus mengapa kau memakai topi rajut saat suhu di luar tiga puluh derajat?" tanya Penelope suatu malam, nadanya setajam pisau steak.
+
+Barnaby menelan ludah, otaknya berpacu mencari alasan yang masuk akal. "Eh... termoregulasi? Aku baca di forum keto, ketosis bisa mengacaukan termostat internal tubuh?"
+
+Penelope tidak tertipu. Dengan gerakan cepat, dia menarik topi itu dari kepala suaminya. Keheningan yang canggung memenuhi ruangan saat mereka berdua menatap pantulan di cermin lorong. Di dahi Barnaby, kini bertengger sepasang tanduk rusa yang masih muda tapi tak salah lagi bentuknya, masing-masing sepanjang jari telunjuk. "Astaga, Barnaby," bisik Penelope, matanya melebar. "Kau menumbuhkan rak topi permanen."
+
+## Konsultasi dengan Para Ahli (dan Tetangga Sebelah)
+
+Kepanikan eskalasi menjadi krisis eksistensial ringan (dan masalah logistik yang nyata – bagaimana cara memakai helm sepeda sekarang?). Kunjungan ke dokter keluarga mereka, Dr. Mildew, seorang pria yang tampaknya sudah menyerah pada keajaiban medis sejak tahun 1998, terbukti sia-sia. Setelah mengukur tanduk dengan penggaris dan mengetuknya dengan refleks hammer (yang menghasilkan bunyi 'klonk' yang aneh), Dr. Mildew hanya bisa bergumam, "Hmm, tidak biasa. Sangat tidak biasa. Mungkin kondisi dermatologis langka? Atau... stres? Sudah coba yoga?"
+
+Perhentian berikutnya adalah kantor Brenda Bovine, sang ahli gizi keto yang sama fanatiknya dengan pengikut sekte. Alih-alih ngeri, Brenda justru berseri-seri. "Fenomenal!" pekiknya, hampir melompat dari kursinya. "Ini adalah manifestasi fisik dari kekuatan primal yang dilepaskan oleh ketosis! Rusa adalah simbol... yah, sesuatu yang kuat dan bertanduk! Tubuhmu sedang menyalurkan energi leluhurnya! Mungkin kau perlu menambahkan lebih banyak sumsum tulang rusa ke dalam dietmu? Kebetulan aku punya produk baru..." Barnaby dan Penelope berhasil melarikan diri sebelum Brenda sempat mengeluarkan brosur.
+
+Sebagai upaya terakhir, mereka berkonsultasi dengan Profesor Alistair Fumble, pensiunan ahli kriptozoologi yang tinggal di ujung jalan dan terkenal karena koleksi fosil trilobitnya yang luas. Profesor Fumble memeriksa tanduk Barnaby dengan minat akademis yang dingin, mengikis sedikit sampel dengan kikir kuku, dan bahkan menjilatnya sekilas (membuat Barnaby merasa mual). "Menarik sekali," katanya akhirnya. "Struktur tulangnya konsisten dengan *Cervidae*, tapi tingkat pertumbuhannya belum pernah terjadi sebelumnya di luar paparan radiasi gamma tingkat tinggi atau kutukan dukun kuno. Apakah kau baru-baru ini mengganggu situs pemakaman keramat atau minum dari sumber air terkontaminasi limbah nuklir?" Ketika Barnaby dengan gugup menyangkal kedua kemungkinan tersebut, Profesor Fumble kehilangan minat dan kembali menata koleksi amonitnya.
+
+## Misteri Pil Coklat Kusam
+
+Malam itu, saat Barnaby duduk termenung di sofa, secara naluriah menggaruk sisi tanduknya yang mulai gatal, Penelope melakukan penyelidikan independen. Dia mengambil botol 'Keto-Dominator Xtreme' yang hampir kosong dan, dengan bantuan kaca pembesar pinjaman dari Profesor Fumble, mulai menguraikan daftar bahan yang tercetak dalam ukuran font yang tampaknya dirancang untuk semut. Di antara daftar panjang vitamin, mineral, dan ekstrak herbal yang terdengar ambigu, terselip satu baris: "Kompleks Peningkat Pertumbuhan Propietari: Bubuk Tanduk Rusa Beludru (dari sumber berkelanjutan di pegunungan Andes... mungkin), Faktor Pertumbuhan Rekombinan RX-7 (eksperimental, hasil lelang likuidasi BioGen Corp)."
+
+"Barnaby," panggil Penelope pelan, suaranya datar. "Aku pikir 'Guru Gavin' mungkin sedikit... kurang transparan tentang 'esensi alam murni'-nya."
+
+Ternyata, suplemen ajaib itu tidak hanya mengandung tanduk rusa yang digiling halus, tetapi juga dicampur dengan sisa-sisa formula regenerasi jaringan yang gagal total dari sebuah perusahaan bioteknologi yang ambisius namun bangkrut. Formula RX-7, yang seharusnya menumbuhkan kembali rambut pada tikus laboratorium yang botak, memiliki efek samping yang sangat spesifik dan tidak terduga pada manusia yang menjalani diet tinggi lemak dan mengonsumsi bubuk tanduk: ia merangsang pertumbuhan pelengkap kranial bertulang.
+
+## Menerima Takdir Beranting
+
+Menghentikan konsumsi 'Keto-Dominator Xtreme' memang menghentikan pertumbuhan tanduk lebih lanjut, tetapi tidak membuatnya menghilang. Mereka tetap ada, sebuah monumen permanen untuk pencarian Barnaby akan perut rata melalui cara-cara yang meragukan. Setelah melewati fase kemarahan (yang ditandai dengan seringnya pintu lemari tertanduk) dan tawar-menawar (mencoba menjualnya sebagai karya seni abstrak di Etsy), Barnaby mulai berdamai dengan fitur barunya. Dia menemukan bahwa tanduk itu sangat berguna untuk menjemur kaus kaki atau sebagai pegangan darurat di bus yang penuh sesak. Dia bahkan menemukan sebuah komunitas online yang suportif, "Klub Pertumbuhan Tak Terduga," di mana dia bertukar tips perawatan tanduk dengan seorang pria yang menumbuhkan sirip punggung kecil setelah mencoba suplemen "pembangkit energi berbasis plankton."
+
+Diet keto? Itu sudah menjadi sejarah. Barnaby kini menganut filosofi makan yang lebih moderat, yang sesekali masih melibatkan keju dalam jumlah yang tidak masuk akal, tetapi juga mengizinkan karbohidrat yang menyenangkan jiwa. Suatu malam, sambil menikmati semangkuk besar pasta carbonara (dengan ekstra parmesan, tentu saja), dia menoleh ke Penelope, tanduknya sedikit bergoyang. "Kau tahu," katanya sambil merenung, "aku berpikir untuk memasang beberapa lampu peri di tanduk ini untuk Natal." Penelope hanya menggelengkan kepalanya dan tersenyum. Hidup mungkin tidak berjalan sesuai rencana, tetapi setidaknya, tidak pernah membosankan di rumah Buttondown.
+
+---
+**Illustration:** "A slightly overweight, balding middle-aged man with noticeable, albeit modest, deer antlers sprouting from his forehead, cheerfully eating a large bowl of pasta carbonara in a cozy, average-looking dining room. His wife sits opposite him, rolling her eyes good-naturedly. An empty, suspicious-looking supplement bottle labelled 'Keto-Dominator Xtreme' sits on the table near a block of parmesan cheese."

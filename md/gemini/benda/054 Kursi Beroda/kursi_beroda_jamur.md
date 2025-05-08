@@ -1,0 +1,50 @@
+# Balada Jamur Beroda di Lorong Tujuh
+
+## Tentang Kursi Roda yang Merasa Sedikit Fungal
+
+Barnaby Butterfield, seorang pria yang kariernya di Kementerian Urusan Hal-Hal Sepele tampaknya sama stagnannya dengan genangan air di tempat parkir basement, pertama kali menyadari ada yang tidak beres dengan kursi roda di ujung Lorong Tujuh pada suatu Selasa pagi yang kelabunya sama persis dengan Senin sebelumnya, dan kemungkinan besar akan sama dengan Rabu sesudahnya. Kursi roda itu sendiri adalah artefak zaman baheula, sebuah relik berlapis krom kusam dan vinil retak-retak yang telah menghuni sudut itu lebih lama dari ingatan pegawai paling senior sekalipun—bahkan lebih lama dari mesin faks yang konon masih menerima pesan dari peradaban yang telah lama punah.
+
+Yang menarik perhatian Barnaby bukanlah kursi rodanya, melainkan gumpalan berwarna jingga kehijauan yang mencurigakan, yang tampak sedang melakukan upaya berani namun agak lamban untuk menaklukkan sandaran lengannya yang sebelah kanan. Gumpalan itu memiliki tekstur seperti spons yang menyerah pada kehidupan dan mengeluarkan aura samar ketidakpastian eksistensial—atau mungkin itu hanya bau debu dan keputusasaan khas Lorong Tujuh. Barnaby mendekat, memiringkan kepalanya seperti seekor anjing yang mencoba memahami konsep pajak penghasilan. "Hmm," gumamnya, sebuah kontribusi verbal yang mendalam dan penuh wawasan.
+
+## Investigasi Mikologi Amatir dan Peraturan Nomor 3B
+
+Dengan semangat seorang detektif yang baru saja menenggak kopi instan tiga kali lipat dosis normal, Barnaby memutuskan untuk melakukan investigasi. Berbekal penggaris plastik dan kaca pembesar yang biasanya ia gunakan untuk memeriksa serat di karpet kantornya (sebuah hobi yang tidak seorang pun tanyakan), ia mulai mengamati gumpalan tersebut. Tampaknya itu memang sejenis jamur, tapi tidak seperti jamur mana pun yang pernah ia lihat di buku panduan berkebun ibunya atau, yang lebih relevan, di roti lapis tuna yang terlupakan di laci mejanya selama tiga minggu.
+
+"Jamur aneh di kursi roda tua," lapor Barnaby kepada Brenda, Kepala Divisi Sanitasi dan Pengendalian Aroma Tak Diinginkan, yang ditemuinya sedang terlibat perdebatan sengit dengan mesin penjual otomatis tentang definisi 'segar'.
+Brenda menatapnya dengan pandangan kosong yang biasanya ia cadangkan untuk keluhan tentang tisu toilet yang terlalu kasar. "Jamur? Di properti bergerak milik Kementerian? Barnaby, kau tahu Peraturan Nomor 3B, sub-pasal 7, paragraf 12a, bukan? Tentang Pelaporan Flora Tak Dikenal di Properti Bergerak Milik Kementerian yang Tidak Secara Eksplisit Ditanam untuk Tujuan Estetika atau Eksperimental?"
+Barnaby menganga. Tentu saja dia tidak tahu. Tidak ada yang tahu Peraturan Nomor 3B, kemungkinan besar karena penyusunnya sendiri tertidur saat menuliskannya.
+"Harus mengisi formulir KMR-JMR-004 rangkap tujuh," lanjut Brenda, "Disertai sampel jamur dalam wadah steril yang disetujui—lihat lampiran C, daftar wadah yang disetujui—dan pernyataan tertulis dari minimal dua saksi yang tidak memiliki hubungan darah atau ikatan emosional dengan kursi roda tersebut."
+Barnaby merasa kepalanya mulai berputar. Birokrasi di Kementerian ini bisa membuat labirin Minotaur terlihat seperti jalan lurus yang membosankan. Sementara itu, jamur di kursi roda tampaknya tidak peduli pada peraturan. Ia terus tumbuh dengan gembira, kini mulai merambah ke bagian dudukan dan mengeluarkan aroma yang merupakan campuran membingungkan antara roti panggang yang agak gosong dan parfum lavender nenek-nenek.
+
+## Spekulasi Liar dan Secangkir Teh yang Meragukan
+
+Berita tentang "Jamur Kursi Roda Lorong Tujuh" menyebar seperti gosip murahan di ruang istirahat. Teori-teori bermunculan, masing-masing lebih fantastis dari sebelumnya. Tono, rekan kerja Barnaby yang percaya bahwa mesin fotokopi diam-diam mencuri ide-ide briliannya, bersikeras bahwa jamur itu adalah manifestasi fisik dari semua rapat membosankan yang pernah diadakan di gedung itu. Ada pula yang menyalahkan sisa makan siang Pak Herman dari Divisi Pengadaan, seorang pria yang kebersihan pribadinya menjadi legenda urban di Kementerian.
+
+Barnaby sendiri punya teori lain. Ia teringat cerita tentang Dr. Alistair Purnama, seorang ilmuwan eksentrik yang pernah menyewa laboratorium di lantai atas sebelum menghilang secara misterius bertahun-tahun lalu, hanya meninggalkan catatan samar tentang "prototipe transportasi berbasis miselium" dan tagihan listrik yang belum dibayar. Kursi roda ini, menurut rumor yang beredar di antara para petugas kebersihan veteran, adalah salah satu barang peninggalan Dr. Purnama, yang konon telah ia modifikasi secara aneh. Satu-satunya modifikasi yang terlihat jelas adalah sandaran tangannya yang tampak sedikit lebih tebal dari biasanya, detail yang selama ini dianggap sebagai pilihan desain yang buruk. Detail ini, tentu saja, tampak sangat tidak penting saat itu.
+
+## Eskalasi Fungal dan Rencana Evakuasi yang Rumit
+
+Dalam beberapa hari, jamur itu bukan lagi sekadar gumpalan. Ia telah berkembang menjadi struktur tiga dimensi yang rumit, menyerupai peta topografi negeri dongeng yang dirancang oleh arsitek yang sedang mabuk berat. Pola spiral berwarna jingga, hijau, dan sedikit ungu kini menutupi hampir seluruh kursi roda, bersinar lembut dalam cahaya lampu neon Lorong Tujuh yang redup. Baunya pun semakin kompleks, kini mengingatkan pada campuran hutan pinus setelah hujan, keju tua, dan sedikit nada keputusasaan birokratis.
+
+Akhirnya, Pak Agung, Kepala Departemen Urusan Segalanya Yang Tidak Terlalu Mendesak, memutuskan untuk bertindak—terutama karena warna jamur itu bentrok dengan skema warna karpet baru yang baru saja disetujuinya setelah perdebatan enam bulan. Rencana evakuasi kursi roda pun disusun. Rencana ini melibatkan formulir berlapis sebanyak pohon kecil di hutan Amazon, tim ahli beranggotakan orang-orang yang tampak sama bingungnya dengan Barnaby, dan rapat selama tiga jam untuk menentukan sudut optimal mendorong kursi roda agar tidak melanggar Peraturan Keselamatan Koridor Nomor 11C.
+
+## Kebenaran yang Licin dan Agak Lengket
+
+Saat tim evakuasi yang gugup akhirnya mendekati objek yang diselimuti jamur itu, salah satu anggota tim, seorang pemuda bernama Kevin yang lebih terbiasa menangani masalah tikus di ruang arsip, tanpa sengaja menyenggol sandaran tangan kursi roda yang tebal itu. Ada bunyi *klik* lembut yang nyaris tak terdengar di tengah dengungan lampu neon.
+
+Dan kemudian, hal yang paling tidak mungkin terjadi. Kursi roda itu bergetar hebat, seperti baru saja menenggak espresso dosis tinggi. Jamur di permukaannya mulai berpendar lebih terang, mengeluarkan semburan spora berwarna-warni yang melayang di udara seperti konfeti psikedelik. Dengan dengungan rendah, kursi roda itu mulai bergerak. Sendiri.
+
+Ia tidak melaju kencang, melainkan bergerak dengan keanggunan yang aneh, mengikuti pola spiral jamur yang menutupi permukaannya. Roda-rodanya berputar tanpa suara di atas lantai linoleum yang kusam. Tim evakuasi terpaku di tempat, mulut mereka menganga seperti ikan mas yang baru saja menyadari bahwa akuariumnya terlalu kecil.
+
+Barnaby tiba-tiba teringat detail tentang sandaran tangan yang tebal dan catatan Dr. Purnama tentang transportasi berbasis miselium. Mungkinkah? Mungkinkah jamur ini bukan sekadar penumpang gelap, melainkan... sistem operasinya? Apakah Dr. Purnama yang eksentrik itu, dalam upaya terakhir menghindari tagihan listrik dan alergi jamurnya yang parah, berhasil... entah bagaimana... menyatukan dirinya dengan kursi roda ini? Pikiran itu begitu absurd sehingga terasa sangat mungkin terjadi di Kementerian Urusan Hal-Hal Sepele. Kursi roda itu terus melaju pelan menyusuri lorong, berbelok di tikungan dengan presisi yang menakutkan, meninggalkan jejak spora berkilauan dan sekelompok pegawai negeri sipil yang sangat bingung.
+
+## Epilog di Ruang Fotokopi
+
+Kehidupan di Kementerian, seperti jamur itu sendiri, menemukan cara untuk terus berjalan, meskipun dengan cara yang semakin aneh. Kursi Roda Berjamur (atau "Kursi Roda Dr. Purnama," tergantung siapa yang Anda tanya) kini menjadi bagian dari lanskap Lorong Tujuh, kadang-kadang terlihat bergerak perlahan dari satu ujung ke ujung lain, seolah sedang merenungkan makna keberadaannya atau sekadar mencari sinyal Wi-Fi yang lebih baik.
+
+Barnaby, dalam sebuah ironi nasib yang hanya bisa diciptakan oleh alam semesta yang memiliki selera humor yang aneh, menemukan secarik kertas verge kekuningan terselip di bawah mesin fotokopi beberapa minggu kemudian. Itu adalah catatan tulisan tangan Dr. Purnama, berisi instruksi perawatan terperinci untuk "spesimen miselium simbiosis Tipe-7," keluhan tentang kualitas teh celup merek Kementerian, dan permintaan samar untuk sesekali diajak jalan-jalan ke taman.
+
+Tak lama kemudian, sebuah memo internal diedarkan, menunjuk Barnaby Butterfield sebagai "Petugas Penghubung dan Perawatan Aset Bergerak Berbasis Fungi Eksperimental," sebuah jabatan baru yang diciptakan khusus di bawah sub-sub-sub-pasal terbaru dari Peraturan Nomor 3B. Tugas pertamanya: mencari tahu jenis pupuk organik apa yang disukai oleh kursi roda yang setengah hidup dan mungkin setengah sadar itu. Barnaby hanya bisa menghela napas dan bertanya-tanya apakah ada formulir untuk meminta kenaikan gaji karena bahaya spora psikedelik.
+
+---
+**Illustration:** "A dimly lit, excessively bureaucratic office corridor. In the center, an old, chrome wheelchair completely overgrown with bizarre, spiraling, slightly glowing orange and green fungi is slowly rolling away on its own. A bewildered office worker in a cheap suit (Barnaby) stands frozen, holding a magnifying glass and a ridiculously long multi-part form. Another office worker (Tono) peeks from behind a filing cabinet, pointing frantically at the wheelchair with a look of 'I told you so!' on his face. Rainbow-colored spores gently float in the air."

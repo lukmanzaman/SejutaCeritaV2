@@ -1,0 +1,40 @@
+# Misteri Optik Prasejarah yang Agak Mengganggu
+
+## Mengenai Penemuan yang Lebih Baik Dibiarkan di Dalam Gua
+
+Dr. Alistair Crumblehorn bukanlah tipe antropolog yang fotonya akan Anda temukan di sampul majalah ilmiah bergengsi. Fotonya lebih mungkin ditemukan tertempel di pintu lemari es departemen sebagai pengingat lembut untuk tidak lagi mencoba "merekonstruksi" menu kafetaria prasejarah menggunakan bahan-bahan dari mesin penjual otomatis. Namun, Alistair memiliki satu obsesi yang membara: membuktikan bahwa Neanderthal tidak hanya bertahan hidup, tetapi juga berevolusi menjadi sesuatu yang... yah, sedikit berbeda. Teorinya, yang sebagian besar dianggap oleh rekan-rekannya sebagai akibat terlalu banyak mengonsumsi minuman energi kedaluwarsa, membawanya ke Pegunungan Kusam yang Terpencil, sebuah tempat yang namanya terdengar seperti sengaja dirancang untuk mencegah turis datang.
+
+Ekspedisi ini didanai dengan jumlah yang sangat minimalis oleh Universitas St. Etheldreda yang Agung Namun Agak Pelit, setelah Alistair berhasil meyakinkan dewan peninjau (melalui presentasi PowerPoint sepanjang empat jam yang melibatkan banyak grafik pai yang tidak relevan dan satu insiden kecil dengan proyektor terbakar) bahwa penemuannya akan "mengguncang fondasi pemahaman kita tentang evolusi manusia, atau setidaknya memberikan alasan bagus untuk meminta dana tambahan tahun depan." Bersamanya adalah Brenda Piffle, asisten peneliti yang sangat kompeten namun secara kronis kurang beruntung, yang setuju ikut serta terutama karena pilihan lainnya adalah menyortir koleksi fosil siput laut milik Profesor Fumbleton yang terkenal membosankan.
+
+Setelah tiga minggu bertahan hidup dengan biskuit energi rasa debu dan air hujan yang rasanya samar-samar seperti kekecewaan, mereka menemukannya. Bukan fosil, bukan artefak, tetapi seorang individu hidup yang meringkuk di sudut gua yang lembap dan berbau seperti kaus kaki basah yang dilupakan. Sosok itu, yang kemudian mereka panggil "Gronk" (karena upaya awal untuk berkomunikasi hanya menghasilkan serangkaian gerutuan yang terdengar seperti itu), memiliki dahi menonjol khas Neanderthal, bahu lebar, dan postur yang menunjukkan bahwa konsep "berdiri tegak" adalah inovasi modern yang agak berlebihan. Tapi bukan itu yang membuat Alistair nyaris menelan peluitnya sendiri karena kaget. Itu adalah matanya. Mata Gronk tidak bulat seperti manusia biasa. Pupilnya vertikal, seperti kucing, dan dalam cahaya redup gua, mata itu memancarkan pendar hijau yang samar dan agak menghakimi.
+
+## Kehidupan Baru, Keluhan Lama, dan Misteri Pupil Vertikal
+
+Membawa Gronk kembali ke peradaban—atau lebih tepatnya, ke laboratorium bawah tanah Universitas St. Etheldreda yang sama lembapnya dengan gua asalnya—terbukti lebih mudah dari yang diperkirakan. Gronk tampak pasrah, seolah diculik oleh ilmuwan aneh adalah gangguan kecil dibandingkan, katakanlah, kehabisan lumut kering favoritnya.
+
+Di lingkungan barunya, Gronk menunjukkan kemampuan adaptasi yang mengejutkan. Dia belajar menggunakan remote TV dalam hitungan jam (dan mengembangkan ketertarikan mendalam pada acara reality show tentang renovasi rumah), menguasai seni menyeduh teh celup (meskipun dia bersikeras bahwa rasanya "kurang berlumut"), dan bahkan mulai memahami konsep ironi sarkastik, yang sering dia gunakan untuk mengomentari kualitas kopi instan laboratorium.
+
+Namun, mata kucing itu tetap menjadi misteri. Alistair, dalam euforia ilmiahnya, mulai mengembangkan teori-teori yang semakin liar. "Mungkin itu adaptasi untuk melihat dalam gelap total gua!" serunya pada suatu pagi, sambil menumpahkan sereal ke dasinya. "Atau mungkin itu bukti adanya perkawinan silang kuno antara hominid dan... yah, kucing besar purba? Atau mungkin mereka berkomunikasi secara telepati dengan populasi kucing liar setempat?"
+
+Brenda, yang sedang mencoba mengajari Gronk cara menggunakan mesin fotokopi tanpa menyebabkannya mengeluarkan asap, hanya mendesah. "Alistair," katanya sabar, "apakah Anda sudah mempertimbangkan kemungkinan bahwa itu hanyalah mutasi genetik acak yang aneh?"
+
+"Omong kosong, Brenda!" balas Alistair. "Di mana sensasi ilmiahnya dalam 'mutasi genetik acak yang aneh'? Tidak ada yang akan mendanai penelitian tentang itu! Kita butuh sesuatu yang lebih... menggugah imajinasi! Seperti portal antar-dimensi yang hanya bisa dilihat oleh mata kucing Neanderthal!"
+
+Sementara itu, Gronk mulai menunjukkan perilaku aneh lainnya. Dia sering mengeluh tentang "suara-suara kecil yang mengganggu" di malam hari dan menghabiskan waktu berjam-jam menatap langit-langit laboratorium dengan intensitas yang biasanya hanya diperuntukkan bagi episode terakhir acara renovasi rumah favoritnya. Dia juga mengembangkan obsesi aneh pada pena laser pointer milik Alistair, sering kali memintanya untuk "membuat titik merah menari" di dinding.
+
+## Jawaban yang Mengecewakan (Tapi Tetap Aneh)
+
+Sir Reginald Fumbleton, kepala departemen yang lebih tertarik pada potensi publisitas daripada kebenaran ilmiah, sangat gembira dengan penemuan ini. "Neanderthal bermata kucing! Luar biasa!" serunya saat konferensi pers dadakan. "Ini akan menempatkan St. Etheldreda di peta! Bayangkan liputannya! Mungkin kita bisa membuat maskot?"
+
+Namun, kebenaran, seperti yang sering terjadi dalam urusan ilmiah yang melibatkan Dr. Crumblehorn, ternyata jauh lebih biasa, meskipun tetap saja aneh. Suatu malam, ketika Brenda bekerja lembur (mencoba mencari tahu mengapa mesin kopi sekarang hanya mengeluarkan cairan berwarna coklat muda yang rasanya seperti keputusasaan), dia melihatnya. Sesosok makhluk kecil berbulu melesat melintasi lantai laboratorium, dikejar dengan sigap oleh... Gronk, yang bergerak dengan kelincahan mengejutkan untuk seseorang dengan postur tubuh seperti itu, matanya yang berpendar hijau terkunci pada targetnya.
+
+Ternyata, "suara-suara kecil yang mengganggu" itu adalah koloni tikus gua super cerdas dan sangat gesit—spesies endemik dari Pegunungan Kusam yang Terpencil—yang secara tidak sengaja ikut terbawa dalam sampel tanah yang dikumpulkan Alistair. Dan mata kucing Gronk? Itu adalah adaptasi evolusioner yang sangat spesifik, dikembangkan selama ribuan tahun, semata-mata untuk tujuan berburu makhluk-makhluk kecil menyebalkan ini di kegelapan total gua asal mereka. Tidak ada hubungannya dengan alien, sihir kuno, atau bahkan telepati kucing. Itu hanyalah kasus evolusi konvergen yang sangat, sangat spesifik dan agak antiklimaks.
+
+Penjelasan ini, tentu saja, sangat mengecewakan Alistair. "Hanya tikus?" keluhnya. "Bagaimana saya bisa mendapatkan dana hibah besar dari tikus?"
+
+Gronk, setelah berhasil menangkap seekor tikus dengan cakarnya (dan kemudian melepaskannya karena dia lebih tertarik pada biskuit yang ditawarkan Brenda), hanya mengangkat bahu. Dia kemudian menggunakan penemuan ini untuk menegosiasikan kondisi kehidupan yang lebih baik: pasokan kopi premium tanpa batas, langganan saluran memasak premium, dan pena laser pointer pribadinya sendiri.
+
+Alistair akhirnya menerbitkan makalah, meskipun judulnya diubah menjadi sesuatu yang lebih membosankan seperti "Observasi Adaptasi Optik Nokturnal pada Spesimen Hominid Pleistosen Akhir dalam Menanggapi Stimulus Rodentia Spesifik Gua". Sir Reginald mendapatkan liputannya, meskipun sebagian besar artikel lebih fokus pada permintaan aneh Gronk akan merek biskuit tertentu. Dan Brenda? Dia akhirnya mengadopsi salah satu tikus gua yang tampak paling tidak bermusuhan, memberinya nama "Newton", dan memutuskan bahwa setidaknya Newton lebih mudah diprediksi daripada bosnya. Dunia ilmiah mungkin tidak terguncang, tetapi setidaknya laboratorium sekarang sedikit lebih bersih dari tikus. Dan kopi instan tetap terasa mengerikan.
+
+---
+**Illustration:** "A slightly bewildered-looking Neanderthal man with glowing vertical cat pupils, wearing a modern bathrobe, sitting in a cluttered university lab, intently aiming a red laser pointer at a very small, very fast-moving cave mouse scurrying across the floor near discarded coffee cups and scientific equipment. The overall mood is comically mundane despite the bizarre subject."

@@ -1,0 +1,42 @@
+# Ode untuk Rongga Dada yang Beraroma Rempah
+
+## Perihal Torso dan Tragedi Pendidikan Modern
+
+SMA Harapan Bangsa Sejahtera (selanjutnya disebut HBS, karena nama lengkapnya terlalu optimis untuk sebuah institusi yang cat temboknya sudah mengelupas sejak era Kabinet Pembangunan IV) sedang dilanda demam persiapan. Bukan demam berdarah, meskipun nyamuk di toilet guru tampaknya punya ambisi pribadi untuk itu, melainkan demam "Pekan Sains dan Kuliner Terpadu". Sebuah ide brilian dari Kepala Sekolah, Drs. Pranoto Adiningrat, M.Pd., M.Si., M.M. (gelar-gelar yang dikumpulkan seperti perangko langka, lebih untuk dipajang daripada digunakan), yang percaya bahwa menggabungkan Ledakan Gunung Berapi dari Cuka dan Soda Kue dengan Lomba Menghias Tumpeng adalah puncak inovasi pedagogis.
+
+Di tengah pusaran antusiasme yang dipaksakan ini, hiduplah Pak Budi Santoso, guru Biologi yang mencintai pekerjaannya lebih dari ginjalnya sendiri (yang, ironisnya, sering ia tunjukkan lokasinya menggunakan alat peraga). Pak Budi baru saja menerima kiriman berharga: sebuah torso anatomi manusia model terbaru, lengkap dengan organ dalam yang bisa dibongkar-pasang seperti mainan balok untuk anak-anak yang terlalu pintar (atau terlalu ingin tahu). Torso ini, yang dinamainya "Si Anatolius", adalah mahakarya plastik realistik seharga anggaran ekstrakurikuler Paskibra selama setahun penuh. Kegelisahan Pak Budi sebanding dengan volume perut Anatolius; ia khawatir torso kesayangannya akan menjadi korban antusiasme siswa yang salah arah, atau lebih buruk lagi, korban keisengan guru lain yang kurang menghargai keindahan interior manusia buatan.
+
+Sementara Pak Budi memeluk Anatolius secara metaforis (dan kadang harfiah ketika tidak ada yang melihat), di ujung koridor lain, Ibu Retno Wulandari, guru Tata Boga yang memiliki semangat baja namun memori setipis kertas tisu, sedang berada di ambang krisis eksistensial kuliner. Beliau ditugaskan memasak hidangan pamungkas untuk malam puncak Pekan Sains dan Kuliner: Gulai Kambing Legendaris Khas HBS. Masalahnya, resep legendaris itu membutuhkan panci yang juga legendaris besarnya, dan satu-satunya panci raksasa milik sekolah sedang dipinjam oleh tim Pramuka untuk merebus tali simpul (sebuah kegiatan yang logikanya hanya bisa dipahami oleh pembina Pramuka itu sendiri).
+
+## Misteri Menghilangnya Interior Plastik
+
+Hari H semakin dekat. Aroma aneh mulai tercium samar di sekitar laboratorium Tata Boga – bukan aroma gulai yang menggoda, melainkan semacam perpaduan antara kapur barus, pemutih, dan… entah kenapa, sedikit bau daging kambing mentah. Pak Budi, yang indra penciumannya terlatih untuk mendeteksi formalin dari jarak sepuluh meter, merasa ada yang tidak beres, tapi terlalu sibuk mengelap sidik jari imajiner dari permukaan Anatolius.
+
+Lalu, terjadilah bencana. Suatu pagi, Pak Budi memasuki laboratorium Biologi dengan senyum cerah, siap menyapa Anatolius, hanya untuk menemukan… kekosongan. Bukan kekosongan filosofis, tapi kekosongan harfiah di tempat Anatolius biasa berdiri. Yang tersisa hanyalah dudukannya yang berdebu dan secarik catatan bertuliskan: "Dipinjam sebentar. Mendesak. Akan dikembalikan secepatnya." Tanpa tanda tangan.
+
+Panik melanda Pak Budi seperti tsunami melanda pantai yang lengah. Ia berlari menyusuri koridor, matanya liar, menanyai setiap makhluk hidup (dan beberapa benda mati, untuk jaga-jaga) tentang keberadaan torso kesayangannya. Kecurigaan pertama jatuh pada Jaka, siswa kelas XI IPA 2 yang terkenal memiliki hobi aneh mengoleksi benda-benda acak, mulai dari tutup botol hingga rambu lalu lintas mini. Jaka, tentu saja, menyangkal dengan wajah polos yang mencurigakan.
+
+Kepala Sekolah, Drs. Pranoto, bukannya membantu, malah menambah tekanan. "Budi," katanya dengan nada yang mencoba terdengar simpatik tapi gagal total, "Citra sekolah dipertaruhkan. Torso itu *harus* ditemukan sebelum para tamu undangan dari Dinas Pendidikan datang. Bayangkan kalau mereka tahu kita kehilangan organ dalam manusia, meskipun hanya replika! Bisa jadi berita utama di koran lokal!" Logika Kepala Sekolah, seperti biasa, berkelok-kelok seperti usus dua belas jari Anatolius yang hilang.
+
+Fokus investigasi dadakan ini sepenuhnya tertuju pada pencurian atau vandalisme. Teori-teori liar bermunculan: Anatolius diculik geng motor, dijual di pasar gelap organ plastik, atau bahkan digunakan sebagai properti untuk video musik band indie sekolah. Tak seorang pun menaruh curiga pada Ibu Retno, yang tampak semakin sibuk dan tertutup di dapur Tata Boga, hanya sesekali keluar dengan celemek penuh noda misterius dan senyum letih yang dipaksakan. Jaka sempat melihat Ibu Retno menyeret sesuatu yang besar dan ditutupi kain putih ke arah dapur malam sebelumnya, tapi ia mengira itu hanya karung berisi kentang atau sejenisnya. Toh, siapa yang akan mencurigai seorang guru Tata Boga berkonspirasi dengan organ dalam plastik?
+
+## Klimaks Berbumbu Santan dan Plastik
+
+Malam puncak tiba. Aula sekolah didekorasi seadanya dengan balon-balon sisa perayaan 17 Agustus dan poster-poster rumus kimia yang dilaminating. Para tamu undangan duduk dengan kaku, mencoba menikmati pertunjukan tari Saman yang temponya terlalu cepat dan demonstrasi gunung meletus cuka-soda yang lebih mirip air mancur bersendawa.
+
+Puncak acara adalah penyajian hidangan utama: Gulai Kambing Legendaris Khas HBS oleh Ibu Retno Wulandari. Dengan penuh kebanggaan, Ibu Retno mendorong troli berisi sebuah wadah besar yang ditutupi kain satin berwarna emas. Aroma gulai yang kaya dan menggoda akhirnya memenuhi ruangan, mengalahkan bau kapur barus yang samar. Para tamu bertepuk tangan. Drs. Pranoto tersenyum lebar, citra sekolah tampak aman.
+
+Pak Budi, yang masih berduka atas kehilangan Anatolius, duduk di sudut dengan muram. Namun, ketika Ibu Retno membuka penutup wadah gulai dengan gerakan teatrikal, sesuatu dalam bentuk wadah itu menarik perhatian Pak Budi. Bentuknya… familier. Sangat familier. Warnanya memang agak kecoklatan karena bumbu, tapi lekukannya… konturnya…
+
+Dengan langkah gontai seperti zombie yang baru bangkit, Pak Budi mendekati troli. Matanya membelalak ngeri. Itu bukan panci. Itu bukan baskom. Itu adalah… rongga dada Anatolius! Dipenuhi kuah gulai kuning kemerahan, dengan potongan daging kambing dan kentang mengambang di antara sisa-sisa tempat paru-paru dan jantung seharusnya berada.
+
+"I-Ibu Retno…?" Suara Pak Budi bergetar. "I-itu… Anatolius?"
+
+Ibu Retno menoleh, sedikit terkejut. "Oh, Pak Budi! Iya, ini dia! Maaf ya pinjamnya agak lama. Saya kehabisan panci besar, dan bentuk ini pas sekali untuk menampung bumbu gulai biar meresap sempurna sebelum dipindahkan ke wadah saji. Cukup kreatif, kan? Darurat memang memicu inovasi!" katanya dengan bangga, seolah baru saja memenangkan Nobel bidang Kuliner Alternatif.
+
+Kekacauan tak terhindarkan. Para tamu undangan saling pandang dengan ekspresi campuran antara geli, jijik, dan bingung. Drs. Pranoto wajahnya berubah pucat pasi, membayangkan headline koran besok: "SMA HBS Sajikan Gulai Kambing dalam Torso Manusia Plastik". Jaka, yang berdiri di dekatnya, hanya bisa menggelengkan kepala sambil bergumam, "Sudah kuduga ada yang aneh dengan bau dapur itu."
+
+Gulai kambingnya sendiri? Konon rasanya tidak buruk, meskipun beberapa orang bersumpah ada sedikit aftertaste plastik yang samar. Anatolius akhirnya dikembalikan ke Pak Budi, meskipun sekarang ia permanen beraroma rempah dan membutuhkan sesi pembersihan intensif menggunakan bahan kimia yang mungkin dilarang Konvensi Jenewa. Pekan Sains dan Kuliner Terpadu HBS tahun itu dikenang bukan karena inovasinya, tapi karena demonstrasi paling absurd tentang bagaimana kepanikan, kekurangan panci, dan organ dalam plastik bisa berpadu menciptakan sebuah legenda kuliner yang sangat, sangat dipertanyakan.
+
+---
+**Illustration:** "A comical scene in a school hall during a culinary event. A horrified biology teacher (Pak Budi) stares wide-eyed at a human anatomy torso model whose chest cavity is filled to the brim with steaming goat curry (gulai kambing). A proud-looking, slightly flustered female culinary teacher (Ibu Retno) stands beside it holding a ladle, while the school principal (Drs. Pranoto) facepalms in the background amidst confused and disgusted guests. The torso has a faint brownish stain from the curry. The overall style should be cartoonish and absurd, reminiscent of Douglas Adams' book covers."

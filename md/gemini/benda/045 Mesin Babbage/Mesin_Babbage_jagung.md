@@ -1,0 +1,38 @@
+# Analisis Komputasi Tongkol Jagung
+
+## Epilog yang Basah dan Lengket
+
+Langit di atas desa Puddlington-on-the-Mire hari itu tidak berwarna biru cerah seperti yang dijanjikan ramalan cuaca radio lokal (yang notabene punya akurasi setara melempar dadu berkaki tiga). Sebaliknya, langit berwarna kuning pucat dan mengeluarkan rentetan benda-benda kecil, bulat, dan kenyal yang mendarat dengan bunyi *'plop'* lembut di atap rumah, topi penduduk, dan, secara khusus, di dalam secangkir teh milik Nyonya Higgins yang sedang menikmati sorenya di teras. Benda-benda itu adalah jagung rebus. Ribuan, mungkin jutaan, butir jagung rebus menghujani desa seolah malaikat pelindung agrikultur sedang bersin hebat.
+
+Di tengah kekacauan beraroma mentega ini, fokus utama adalah Balai Desa Puddlington. Di dalamnya, sebuah mesin raksasa dari kuningan dan besi, yang tampak seperti persilangan antara lokomotif uap dan lemari arsip yang sangat marah, berderak dan bergetar hebat. Mesin itu, yang dikenal penduduk sebagai "Mesin Komputasi Analitik Profesor Babbage yang Agak Rewel", mengeluarkan suara ritmis yang aneh, mirip suara seseorang mengunyah keripik kentang dengan sangat antusias di perpustakaan.
+
+Di samping mesin neraka jagung ini, berdirilah Barnaby Futterworth, seorang pria dengan kacamata setebal dasar botol soda dan antusiasme yang biasanya hanya ditemukan pada tupai yang baru saja menemukan timbunan kacang seumur hidup. Barnaby memegang kunci pas berukuran gargantuan, ekspresinya campuran antara kepanikan murni dan kebingungan seorang filsuf yang baru menyadari celananya terbalik. "Seharusnya tidak begini," gumamnya pada roda gigi yang berputar acuh tak acuh. "Resepnya bilang 'putar tuas perlahan untuk tekstur yang diinginkan'. Aku yakin tidak ada kata 'hujan jagung apokaliptik' di dalamnya."
+
+## Beberapa Jam Sebelum Banjir Jagung
+
+Mari kita putar waktu sedikit, ke saat langit Puddlington masih normal dan satu-satunya hal yang jatuh dari atas adalah kotoran burung sesekali. Barnaby Futterworth sedang berlutut di depan Mesin Babbage yang diam membisu, dikelilingi oleh tumpukan buku dan diagram yang tampak rumit. Salah satu "diagram" itu, jika dilihat lebih dekat, sebenarnya adalah halaman dari "Buku Resep Warisan Nenek Futterworth: Kue dan Kudapan yang Mungkin Bisa Dimakan".
+
+"Aha!" seru Barnaby, menunjuk sebuah gambar skematis yang mencurigakan mirip cetakan kue bundt. "Jadi, roda gigi diferensial nomor tujuh ini harus dilumasi dengan... oh, *buttercream*? Aneh sekali. Tapi Profesor Babbage memang jenius eksentrik."
+
+Tujuan mulia Barnaby hari itu adalah menghidupkan kembali Mesin Babbage yang legendaris. Bukan untuk menghitung tabel logaritma atau memecahkan kode rumit, tentu saja tidak. Barnaby punya ide yang jauh lebih... praktis. Ia ingin mengubah mesin komputasi abad ke-19 itu menjadi mesin pembuat popcorn otomatis tercanggih di dunia. Proyek ini adalah entri resminya untuk Lomba Inovasi Desa Puddlington tahunan, yang kategori tahun ini adalah "Menggunakan Kembali Barang Tua untuk Tujuan yang Sama Sekali Tidak Dimaksudkan".
+
+Dengan keyakinan teguh pada interpretasinya atas resep neneknya (yang ia yakini sebagai manual operasi Mesin Babbage yang hilang), Barnaby mulai menyambungkan kabel-kabel acak, memutar sekrup yang tampak penting, dan sesekali mengoleskan *buttercream* pada bagian-bagian mesin yang berderit. Ia bahkan berhasil menghubungkan sebuah pipa karet besar dari mesin ke sesuatu yang ia yakini sebagai "unit pemanas eksternal", yang sebenarnya adalah saluran utama sistem penyiram air desa yang menuju menara air tua di bukit.
+
+## Akar Masalah yang Manis dan Terlupakan
+
+Menara air tua Puddlington bukanlah menara air biasa. Selain menampung pasokan air darurat desa, selama beberapa dekade terakhir, menara itu juga menjadi tempat penyimpanan sesuatu yang sangat spesifik: ribuan kaleng jagung manis. Sumbangan massal ini berasal dari pabrik pengalengan jagung lokal "Pip's Golden Kernels" pada tahun 1970-an sebagai bagian dari kampanye promosi yang gagal total ("Jagung Manis Kalengan: Untuk Saat-Saat Ketika Anda Lupa Membeli Sayuran Segar!"). Sejak saat itu, kaleng-kaleng itu terlupakan, diam-diam menunggu takdir mereka yang aneh.
+
+Dan Mesin Babbage itu sendiri? Mesin itu tiba di Puddlington puluhan tahun lalu, dibawa oleh seorang kolektor barang antik bernama Lord Piffle, yang percaya bahwa mesin itu bisa digunakan untuk memprediksi harga jagung di pasar berjangka London dengan akurasi sempurna. Karir mesin sebagai peramal agrikultur berakhir prematur ketika seekor ayam milik Nyonya Higgins (ya, Nyonya Higgins yang sama yang tehnya kini penuh jagung) secara tidak sengaja menjatuhkan seember jagung manis kalengan Pip's Golden Kernels ke dalam mekanisme internalnya saat Lord Piffle mencoba "mengkalibrasi input jagungnya". Mesin itu macet total, mengeluarkan suara kertakan terakhir yang menyedihkan sebelum terdiam selama beberapa dekade. Sampai Barnaby Futterworth dan buku resep neneknya datang.
+
+## Kembali ke Kekacauan Berbutir
+
+Jadi, inilah yang terjadi: Barnaby, dalam usahanya membuat mesin popcorn otomatis, secara keliru menghubungkan Mesin Babbage ke sistem penyiram air desa. Ketika ia memutar "tuas tekstur" (yang sebenarnya mengaktifkan pompa air utama), mesin itu mulai menyedot air dari menara. Namun, karena insiden ayam dan jagung kalengan puluhan tahun lalu, mekanisme internal mesin dilapisi residu sirup jagung yang lengket.
+
+Alih-alih memanaskan udara untuk membuat popcorn (sesuatu yang secara mekanis tidak mungkin dilakukan mesin itu), Mesin Babbage yang kini aktif kembali mulai "memasak" ribuan kaleng jagung manis Pip's Golden Kernels yang terlupakan di menara air menggunakan panas gesekan dari roda giginya yang berjuang melawan sirup lengket. Air bertekanan tinggi kemudian mendorong bubur jagung panas ini melalui sistem pipa desa, dan akhirnya menyemburkannya keluar melalui setiap kepala penyiram, keran, dan lubang pipa lainnya di Puddlington, menciptakan hujan jagung rebus skala besar.
+
+Suara mengunyah yang didengar Barnaby? Itu adalah suara roda gigi Mesin Babbage yang dengan susah payah menggiling sisa-sisa jagung kalengan dan sirup yang melapisi bagian dalamnya. Kunci pas raksasa di tangan Barnaby? Sama sekali tidak berguna, kecuali mungkin untuk membuka kaleng jagung lagi, jika ada yang masih tersisa.
+
+Sementara Barnaby Futterworth menatap kosong pada mahakaryanya yang salah arah, penduduk Puddlington mulai melihat sisi baiknya. Mereka keluar rumah membawa ember, baskom, dan bahkan topi terbalik, mengumpulkan panen jagung tak terduga yang jatuh dari langit. Mungkin Mesin Babbage Profesor Babbage, dengan caranya yang sangat aneh dan tidak terduga, akhirnya berhasil memenuhi takdir agrikulturnya. Bukan sebagai peramal harga, tetapi sebagai penyedia makan malam gratis yang sangat, sangat aneh. Nyonya Higgins bahkan terlihat tersenyum sambil menyendok jagung dari cangkir tehnya. "Lumayan," katanya. "Hanya perlu sedikit garam."
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene in an English village square. A massive, overly complicated brass and iron Babbage Engine sits steaming in the center, spewing cooked corn kernels from various pipes like a fountain. Confused villagers in tweed jackets and hats are looking up as corn rains down from a grey sky, some trying to catch kernels in buckets and teacups. A man resembling a bewildered scientist (Barnaby) stands next to the machine holding a giant wrench, covered in corn syrup, looking utterly perplexed. The style should be reminiscent of quirky British cartoons, absurd and detailed."

@@ -1,0 +1,48 @@
+# Operasi Pengasapan Hawa Negatif Skala Rukun Tetangga
+
+## Sebuah Pagi yang Aromatik dan Agak Mencurigakan
+
+Di kompleks perumahan Griya Asri Sejahtera Abadi Selamanya – nama yang dipilih oleh developer dengan optimisme berlebihan yang nyaris kriminal – udara pagi biasanya diisi aroma standar pinggiran kota: campuran asap knalpot motor bebek dua-tak yang belum lunas cicilannya, wangi masakan Bu RT yang selalu sedikit gosong di bagian bawang merahnya, dan desas-desus tetangga yang menyebar lebih cepat dari koneksi internet gratis di balai warga. Namun, pagi ini berbeda. Ada aroma tambahan yang menusuk hidung, sesuatu yang kuno, berat, dan mengingatkan pada lemari nenek yang sudah seratus tahun tidak dibuka tapi entah kenapa masih menyimpan koleksi perangko zaman Belanda. Ini adalah aroma kemenyan. Bukan sembarang kemenyan, tapi Kemenyan Pelacak Entitas Negatif Kualitas Super Premium™ (label merek dagang ditambahkan sendiri oleh pemasangnya).
+
+Pemasangnya adalah Pak Broto, seorang pria paruh baya yang menghabiskan tiga puluh tahun kariernya sebagai staf administrasi di kantor kelurahan, mengurus hal-hal krusial seperti memastikan klip kertas tidak bercampur dengan staples dan bahwa mesin fotokopi selalu diberi makan kertas dengan sisi yang benar. Setelah pensiun, alih-alih menikmati masa tuanya dengan bermain catur atau mengomentari berita politik di warung kopi, Pak Broto memutuskan untuk mengejar panggilan jiwa yang baru: menjadi Konsultan Feng Shui Aroma. Sebuah profesi yang ia ciptakan sendiri setelah membaca tiga artikel daring dan sebuah pamflet promosi dupa dari toko kelontong India di kota sebelah. Keahliannya, menurut pengakuannya sendiri, adalah "membaca aliran energi melalui partikel-partikel wewangian di udara". Tetangganya lebih suka menyebutnya "orang yang suka membakar barang-barang aneh di depan rumah".
+
+## Mandat dari Otoritas Tertinggi (Kompleks)
+
+Tugas membakar kemenyan pagi ini datang langsung dari otoritas tertinggi di Griya Asri Sejahtera Abadi Selamanya: Ibu Laksmi, Ketua RT yang merangkap sebagai Komandan Pasukan Ibu-Ibu PKK dan Hakim Agung Gosip Pagi. Ibu Laksmi, seorang wanita dengan sanggul permanen yang menentang hukum gravitasi dan tatapan mata yang bisa membuat cicak jatuh dari dinding karena gugup, sedang menghadapi krisis eksistensial skala kompleks. Serangkaian peristiwa ganjil telah melanda wilayah kekuasaannya: sandal jepit kiri Pak Agus hilang tiga kali dalam seminggu (selalu yang kiri, yang kanan aman sentosa), keran di rumah Bu Wati mengeluarkan air panas ketika seharusnya dingin (sangat tidak membantu saat ingin menyeduh es teh), dan yang paling mengkhawatirkan, Meow Tse Tung, kucing persia blasteran kampung milik Pak RT, mulai menunjukkan perilaku aneh seperti mengejar ekornya sendiri sambil mengeluarkan suara mirip sirine ambulans rusak.
+
+Setelah rapat darurat yang melibatkan teh hangat, kue lapis legit, dan perdebatan sengit mengenai apakah ini ulah jin penunggu pohon mangga atau sekadar efek samping sinetron azab terbaru, Ibu Laksmi memutuskan bahwa biang keladinya adalah "akumulasi hawa negatif". Dan satu-satunya orang di kompleks yang (mengaku) mampu menangani entitas tak kasat mata semacam itu adalah Pak Broto, sang Konsultan Feng Shui Aroma.
+
+"Pak Broto," titah Ibu Laksmi dengan nada yang tidak menerima bantahan, sambil menunjuk sebatang kemenyan berwarna hitam legam yang tergeletak di atas meja seperti sosis gosong, "Saya ingin Bapak memasang perangkap. Tangkap hawa negatif itu! Gunakan... ilmu Bapak."
+
+Pak Broto, merasa tersanjung karena keahliannya akhirnya diakui secara resmi (meskipun hanya oleh RT), mengangguk khidmat. "Serahkan pada ahlinya, Bu RT," katanya, berusaha terdengar seperti detektif film noir padahal lebih mirip penjual obat kuat di pasar malam. "Dengan Kemenyan Pelacak Entitas Negatif Kualitas Super Premium™ ini, tak ada energi jahat yang bisa lolos. Ini diracik khusus berdasarkan manuskrip kuno yang saya temukan..." (Sebenarnya ia membelinya kiloan dari seorang pedagang barang antik yang juga menjual gigi palsu bekas dan koleksi kaset dangdut koplo lawas).
+
+## Jebakan Aroma dan Efek Samping yang Tak Terduga
+
+Maka dimulailah Operasi Pengasapan Hawa Negatif. Pak Broto, dengan seragam safari khaki kebesarannya (warisan dari paman yang pernah bekerja di taman safari), memasang rangkaian jebakan kemenyan di titik-titik strategis yang ia sebut "pusat vortex energi negatif" (yang secara mencurigakan selalu berdekatan dengan tempat sampah atau selokan mampet). Prosesinya melibatkan banyak gumaman mantra yang terdengar seperti daftar belanjaan dalam bahasa Sansekerta palsu dan gerakan tangan yang lebih cocok untuk mengusir nyamuk daripada entitas gaib.
+
+Awalnya, tidak terjadi apa-apa. Udara hanya semakin pekat oleh bau kemenyan yang aneh. Namun, menjelang sore, laporan-laporan ganjil mulai bermunculan, jauh lebih ganjil dari sekadar sandal hilang atau kucing bertingkah aneh.
+
+Pak Bejo, satpam kompleks yang biasanya tabah menghadapi segala situasi (termasuk dikejar anjing galak sambil membawa pentungan), melaporkan bahwa ia melihat pot bunga bougenville di depan pos jaga tiba-tiba bergoyang salsa, padahal tidak ada angin sama sekali. Ia bersumpah pot itu bahkan sempat mengedipkan kelopaknya.
+
+Ibu Susi, yang sedang menjemur pakaian, tiba-tiba merasa sangat ingin mengungkapkan teori konspirasi tentang hubungan antara bentuk awan kumulonimbus dan harga cabai rawit di pasar kepada tiang jemurannya. Ia baru sadar setelah lima belas menit berceramah tanpa henti.
+
+Bahkan Meow Tse Tung, si kucing biang kerok, terlihat duduk termenung di atas genteng, menatap langit dengan tatapan filsuf, seolah sedang merenungkan makna keberadaan semesta atau mempertimbangkan untuk beralih profesi menjadi penyair.
+
+Situasi memuncak ketika rapat evaluasi mingguan PKK diadakan. Di tengah pembahasan alot mengenai iuran kas dan jadwal arisan, seluruh ibu-ibu yang hadir tiba-tiba serempak berdiri dan mulai melakukan gerakan tarian poco-poco massal tanpa musik, mata mereka berkaca-kaca seolah sedang mengalami pencerahan spiritual tingkat tinggi. Mereka baru berhenti ketika kemenyan terakhir yang dibakar Pak Broto habis menjadi abu.
+
+## Sebuah Pencerahan Berbau Kapur Barus
+
+Kecurigaan mulai tumbuh. Seorang remaja bernama Dito, yang lebih percaya pada logika sains daripada Feng Shui Aroma (karena ia baru saja dapat nilai A di pelajaran Kimia), iseng mengambil sampel abu kemenyan Pak Broto dan membawanya ke laboratorium sekolah (dengan sedikit menyuap penjaga lab menggunakan sisa uang jajannya).
+
+Hasilnya mengejutkan, bahkan untuk standar Griya Asri Sejahtera Abadi Selamanya. Kemenyan "Super Premium" Pak Broto ternyata sama sekali bukan kemenyan. Analisis kimia menunjukkan campuran serbuk kayu manis yang sudah melewati tanggal kedaluwarsa, sedikit serbuk gergaji (mungkin untuk menambah volume), dan yang paling dominan, kapur barus kualitas rendah yang biasanya digunakan untuk mengusir ngengat dari lemari pakaian. Kombinasi ini, ketika dibakar, melepaskan senyawa volatil yang secara kebetulan memiliki efek psikoaktif ringan, menyebabkan halusinasi auditori dan visual minor, serta dorongan tak terkendali untuk melakukan aktivitas ritmis seperti menari atau berbicara dengan benda mati.
+
+Lalu, bagaimana dengan sandal hilang dan keran air aneh? Jawabannya datang dari CCTV mini yang dipasang Dito di dekat tempat sampah (sebagai bagian dari proyek sains lainnya tentang pola migrasi kecoa). Rekaman menunjukkan Meow Tse Tung dengan santainya membawa sandal jepit kiri Pak Agus ke sarang rahasianya di bawah tumpukan kardus bekas, dan kemudian bermain-main dengan tuas keran air di halaman Bu Wati karena... yah, karena dia kucing dan dia bosan.
+
+## Resolusi yang Sedikit Mengecewakan (dan Bau)
+
+Ketika kebenaran terungkap, Pak Broto berusaha membela diri dengan argumen bahwa "efek samping tak terduga adalah bagian dari proses pengusiran energi negatif tingkat lanjut", tetapi tidak ada yang percaya. Ibu Laksmi, merasa malu karena telah mempercayai Konsultan Feng Shui Aroma abal-abal, segera mencabut mandat Pak Broto dan menggantinya dengan solusi yang lebih pragmatis: memasang kawat berduri di sekitar tempat sampah dan membelikan Meow Tse Tung mainan tikus baru.
+
+Pak Broto kembali ke rutinitas pensiunannya, meskipun sesekali masih terlihat mencoba menjual "Air Mineral Berenergi Pelangi" kepada tetangga yang lengah. Kehidupan di Griya Asri Sejahtera Abadi Selamanya kembali normal, atau setidaknya senormal mungkin untuk sebuah kompleks yang namanya terdengar seperti janji palsu kampanye politik. Sandal jepit kiri masih kadang hilang (Meow Tse Tung ternyata tidak terlalu terkesan dengan mainan barunya), tapi setidaknya tidak ada lagi warga yang mencoba berdiskusi filsafat dengan tiang listrik atau melakukan tarian poco-poco spontan berkat kemenyan palsu. Aroma pagi kembali ke campuran standar asap knalpot, masakan gosong, dan desas-desus – sebuah simfoni urban yang, meskipun tidak se-"aromatik" sebelumnya, setidaknya jauh lebih bisa diprediksi.
+
+---
+**Illustration:** "A chaotic suburban neighborhood scene. In the foreground, an elderly man in an oversized khaki safari suit (Pak Broto) is proudly holding a smoking incense stick that emits swirling, rainbow-colored smoke. Around him, neighbors are experiencing mild hallucinations: one person is seriously talking to a fire hydrant, another is attempting to tango with a garden gnome, and a cat wearing a tiny philosopher's beret sits on a rooftop gazing thoughtfully at the sky. The overall mood is brightly colored, absurd, and slightly manic, in a whimsical cartoon style."

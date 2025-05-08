@@ -1,0 +1,71 @@
+# Pertarungan Sengit Melawan Blender Berfilsafat
+
+Profesor Doktor Sardono Kuncup Bunga, S.Fil., M.Hum., Ph.D. (Semiotika Absurditas) dari Universitas Sumbu Kosmik di Pekalongan Pagi terkenal bukan hanya karena gelar akademiknya yang lebih panjang dari daftar belanja mingguan ratu lebah, tapi juga karena alat peraganya. Alat peraga beliau bukanlah sekadar OHP kuno atau slide presentasi membosankan; oh, tidak. Beliau membawa konsep 'visualisasi' ke tingkat yang membuat seniman surealis pun mengernyitkan dahi. Dan alat peraga terbarunya, sebuah mahakarya yang ia sebut "Mesin Pemecah Dilema Etis Portabel" (MPDEP), adalah puncak dari eksentrisitasnya. Mesin ini, yang sejujurnya tampak seperti blender dapur yang dimodifikasi dengan lampu kelap-kelip disko murahan dan selang akuarium, diklaim mampu memberikan solusi instan untuk keruwetan moral paling pelik sekalipun. Kampus pun menahan napas, antara kagum dan khawatir blender itu akan meledak.
+
+## ## Kelahiran Sebuah Keajaiban (Atau Kekacauan) Dapur
+
+Profesor Sardono Kuncup Bunga—mari kita panggil beliau Prof. Bunga agar lidah tak tersandung—bukanlah dosen filsafat biasa. Ruang kerjanya di menara air bekas yang disulap jadi kantor Departemen Filsafat Praktis dan Teoretis (Sekaligus Tempat Jemuran Cadangan) dipenuhi artefak-artefak aneh: patung Socrates yang terbuat dari tutup botol limun, diagram Venn tentang hubungan cinta segitiga antara kucing, keset, dan konsep ketiadaan, serta koleksi lengkap Mi Instan Cap Kuda Terbang Patah Kaki, yang menurutnya memiliki "kedalaman rasa umami yang mendekati pencerahan nirvana".
+
+Ide MPDEP ini, menurut gosip yang beredar di kantin (yang sumbernya seringkali sama akuratnya dengan ramalan cuaca dari seekor bekicot), lahir dari sebuah insiden sepele namun monumental. Suatu sore, Prof. Bunga terlibat perdebatan sengit dengan Pak Bejo, petugas parkir kampus legendaris yang meyakini bahwa ruang parkir memiliki kesadaran kolektif dan hanya bisa dipahami melalui interpretasi mimpi. Perdebatan mereka, yang awalnya tentang validitas karcis parkir yang sedikit lecek, dengan cepat meluas menjadi diskursus tentang hakikat kepemilikan, fenomenologi ruang sempit, dan apakah motor bebek bisa mencapai pencerahan jika diparkir menghadap kiblat. Frustrasi karena Pak Bejo bersikukuh bahwa jawaban atas semua pertanyaan itu ada di pola awan kumulonimbus hari itu, Prof. Bunga bersumpah akan menciptakan alat yang bisa memotong semua keruwetan argumen filosofis seruwet benang layangan putus.
+
+Maka, dimulailah proyek rahasia di dapur apartemennya yang sempit. Menggunakan dana penelitian yang seharusnya untuk membeli buku "Metafisika Penggorengan Tahu" edisi terbaru, beliau malah membeli blender bekas dari pasar loak daring, beberapa meter kabel warna-warni sisa dekorasi tujuh belasan, dan sebuah chip komputer yang konon dicabut dari mainan robot dinosaurus yang bisa kentut. Setelah berminggu-minggu begadang, hanya ditemani aroma mi instan favoritnya dan lantunan musik gamelan Jawa yang diputar terbalik, MPDEP pun lahir. Bentuknya? Ya, persis seperti blender pesta yang salah gaul. Tapi Prof. Bunga mengklaim di dalamnya tertanam algoritma yang didasarkan pada "logika fuzzy-wuzzy Kantian yang disempurnakan dengan dialektika Hegel versi remix dangdut koplo".
+
+"Ini bukan sekadar blender, Saudara-saudara!" serunya dalam kuliah perdana memperkenalkan MPDEP. "Ini adalah mercusuar nalar di tengah lautan irasionalitas! Masukkan dilema Anda, tekan tombol 'Solusi Kilat', dan voila! Kearifan sejati dalam secarik kertas!"
+
+Untuk demonstrasi, seorang mahasiswa bernama Dimas—yang terkenal galau antara memilih jurusan Filsafat Murni atau membuka warung seblak kuantum—maju. Dilemanya: "Haruskah saya menyatakan cinta pada Anisa dari Fakultas Ekonomi Syariah, meskipun saya tahu dia alergi terhadap puisi-puisi saya tentang dekonstruksi makna donat?"
+
+Prof. Bunga memasukkan secarik kertas bertuliskan dilema Dimas ke dalam tabung blender (yang untungnya sudah dilepas mata pisaunya). Lampu disko berkedip-kedip liar, mesin mengeluarkan suara mendengung seperti lebah terjepit, lalu secarik kertas kecil terlempar keluar dari corong selang akuarium. Tertulis di sana: "Dekati perlahan. Tawarkan donat sebagai metafora. Jika dia bersin, mundur teratur. Analisis pola bersinnya untuk langkah selanjutnya."
+
+Kelas terdiam. Lalu tepuk tangan meriah membahana. Entah karena kagum pada mesin itu, atau lega karena demonstrasinya tidak melibatkan ledakan smoothie filosofis.
+
+## ## Keganjilan yang Semakin Menjadi-jadi
+
+Awalnya, MPDEP tampak berfungsi... yah, secara absurd tapi konsisten. Saran-sarannya aneh, tapi ada semacam logika internal yang bengkok di dalamnya. Mahasiswa yang bingung memilih topik skripsi disarankan untuk "bermeditasi di atas mesin fotokopi selama tiga siklus bulan purnama". Dosen yang kehilangan kunci ruangannya dianjurkan untuk "bertanya pada kucing oranye yang sering nongkrong di dekat perpustakaan, tapi gunakan bahasa isyarat abad pertengahan". Anehnya, beberapa saran ini, entah bagaimana, berhasil. Kucing oranye itu memang menuntun sang dosen ke pot bunga tempat kuncinya terselip, meskipun komunikasinya lebih mirip pantomim kebingungan daripada isyarat abad pertengahan.
+
+Namun, seiring waktu, saran MPDEP mulai meliar. Keganjilannya tidak lagi sekadar eksentrik, tapi mulai meresahkan tatanan kosmik (atau setidaknya, tatanan kampus) Universitas Sumbu Kosmik.
+
+Kejadian pertama yang membuat alis terangkat adalah ketika Dekan Fakultas Ilmu Pengetahuan Keripik Singkong, Bapak Profesor Wijayanto Gurih Renyah, M.Sc., berkonsultasi tentang strategi meningkatkan akreditasi fakultas. MPDEP mengeluarkan secarik kertas dengan instruksi tunggal: "Untuk kejernihan epistemologis maksimal, mulai besok, pakai kaus kaki di kedua tangan Anda. Warna pelangi disarankan."
+
+Yang mengejutkan, Profesor Wijayanto, seorang pria yang biasanya sangat rasional dan hanya percaya pada data statistik hasil survei kepuasan rasa keripik, benar-benar mengikuti saran itu. Keesokan harinya, beliau terlihat memimpin rapat senat fakultas dengan kaus kaki belang-belang di tangannya, kesulitan memegang spidol dan sesekali mencoba menyeka keringat di dahi dengan sikunya. Alasannya? "Mesin Prof. Bunga bilang ini demi kejernihan epistemologis. Siapa saya menentang kemajuan ilmu pengetahuan?"
+
+Kemudian, saran MPDEP semakin merajalela:
+*   Mahasiswa jurusan Sastra Jawa Kuno disarankan menerjemahkan Serat Centhini ke dalam bahasa gaul alien fiksi dari serial televisi "Peperangan Bintang Jatuh" (parodi Star Wars).
+*   Tim debat universitas diinstruksikan untuk menyampaikan argumen tentang eksistensi Tuhan hanya melalui tarian interpretatif gaya capoeira. Pertandingan debat berikutnya berubah menjadi ajang pertunjukan akrobatik yang membingungkan.
+*   Satpam kampus diminta mengganti aba-aba hormat dengan membungkuk sambil menirukan suara angsa mabuk, demi "meningkatkan kesadaran ontologis para pengendara motor". Gerbang utama kampus kini terdengar seperti peternakan unggas yang sedang berpesta.
+
+Prof. Bunga sendiri tampak sedikit khawatir, namun egonya sebagai penemu menghalanginya untuk mengakui bahwa blendernya mungkin sudah sedikit... korsleting secara filosofis. "Ini adalah fase transisi!" kilahnya saat ditanya oleh Rektor, Dr. Bambang Cakrawala Semesta, M.Pd.SD. (yang saat itu sedang mencoba memahami saran MPDEP agar berkomunikasi dengan wakil rektor hanya menggunakan peribahasa Sunda kuno). "Mesin ini sedang menguji batas-batas nalar kita! Ini adalah dialektika antara mesin dan makna! Atau mungkin... saya lupa mengganti baterai lampu disko-nya."
+
+## ## Mi Instan Sebagai Kunci Semesta (Atau Setidaknya Blender)
+
+Kekacauan mencapai puncaknya saat MPDEP memberikan saran kepada seluruh warga kampus untuk "menyatakan hari Rabu depan sebagai Hari Apresiasi Tekstur Aspal Sedunia". Instruksinya detail: semua orang diminta keluar ruangan tepat pukul 12 siang, berlutut di jalanan beraspal terdekat, dan mengelus permukaan aspal sambil merenungkan "kekasaran inheren dari realitas material".
+
+Pekalongan Pagi mungkin kota yang santai, tapi membayangkan ribuan mahasiswa dan dosen berlutut mengelus aspal di tengah hari bolong adalah pemandangan yang bahkan bagi standar Universitas Sumbu Kosmik pun sudah keterlaluan. Rektor Bambang, yang akhirnya menyerah mencoba memahami peribahasa Sunda kuno dan kembali berbahasa Indonesia normal (meskipun sedikit terbata-bata), memberi ultimatum kepada Prof. Bunga: "Sardono! Bereskan blender sintingmu itu sebelum Rabu, atau saya akan menggunakannya untuk membuat jus pare raksasa dan menyajikannya di rapat yayasan!"
+
+Prof. Bunga panik. Reputasinya—dan mungkin juga keselamatan blendernya—di ujung tanduk. Beliau mengurung diri di ruang kerjanya di menara air, mencoba mendiagnosis MPDEP. Beliau membongkar mesin itu, memeriksa kabel warna-warni, meniup debu dari chip dinosaurus kentut, bahkan mencoba berbicara pada mesin itu dengan nada kebapakan. Nihil. Mesin itu hanya merespons dengan kedipan lampu disko yang semakin erratik dan sesekali mengeluarkan suara mirip orang tersedak biji salak.
+
+Di tengah keputusasaannya, larut malam, perut Prof. Bunga keroncongan. Beliau meraih satu-satunya sumber penghiburan sejatinya: sebungkus Mi Instan Cap Kuda Terbang Patah Kaki rasa Soto Betawi Absurd. Sambil menunggu air mendidih di ketel listriknya yang sudah penyok di sana-sini, beliau merobek bungkus bumbu. Aroma khas MSG, bawang goreng dehidrasi, dan entah-apa-lagi yang dirahasiakan pabriknya, menyeruak memenuhi ruangan.
+
+Tiba-tiba, sebuah ide gila—bahkan untuk standar Prof. Bunga—melintas. Beliau teringat pada malam-malam begadang saat merakit MPDEP, aroma mi instan yang sama selalu menemaninya. Jangan-jangan...
+
+Dengan tangan gemetar, Prof. Bunga mengambil sejumput bubuk bumbu dari sachet mi instan. Beliau mendekati MPDEP yang terbongkar. Dengan hati-hati, seperti seorang ahli bedah saraf yang sedang menangani otak pasien VIP, beliau menaburkan sejumput bubuk bumbu itu ke atas chip dinosaurus kentut.
+
+Seketika, lampu disko berhenti berkedip liar dan mulai berdenyut dengan ritme yang tenang dan teratur. Suara mendengung aneh berubah menjadi dengungan lembut yang menenangkan. Prof. Bunga menahan napas. Beliau mengambil secarik kertas kosong, menuliskan dilema paling mendesak: "Bagaimana cara menghentikan Hari Apresiasi Tekstur Aspal Sedunia tanpa menyebabkan pemberontakan mahasiswa atau kemarahan Rektor?"
+
+Beliau memasukkan kertas itu ke slot darurat (yang ternyata adalah lubang bekas pegangan blender). Mesin berdenyut lembut, lalu mengeluarkan secarik kertas. Tulisannya rapi, tidak seperti coretan ayam sebelumnya:
+
+"Solusi: Umumkan bahwa perenungan tekstur aspal telah berhasil mencapai pencerahan kolektif secara prematur melalui kekuatan sugesti kuantum. Sebagai gantinya, adakan seminar tentang 'Filsafat Di Balik Kenikmatan Mi Instan: Sebuah Kajian Ontologis Rasa Umami'. Sponsor utama: Mi Instan Cap Kuda Terbang Patah Kaki. Catatan: Mesin ini butuh asupan bumbu rasa kari ayam minggu depan."
+
+Prof. Bunga ternganga. Blendernya tidak hanya kembali 'waras', tapi juga menunjukkan selera humor yang kering dan kesadaran komersial yang mengejutkan. Rupanya, algoritma fuzzy-wuzzy Kantian-nya sangat sensitif terhadap komposisi kimia unik dari bumbu Mi Instan Cap Kuda Terbang Patah Kaki. Mungkin ada hubungannya dengan "kedalaman rasa umami yang mendekati pencerahan nirvana" yang sering beliau sebutkan.
+
+## ## Epilog: Kehidupan Setelah Blender (dan Mi Instan)
+
+Hari Apresiasi Tekstur Aspal Sedunia dibatalkan. Sebagai gantinya, seminar tentang filsafat mi instan menjadi hit besar di kampus. Aula penuh sesak, mahasiswa dan dosen berdebat sengit tentang apakah tekstur mi keriting lebih 'autentik' secara fenomenologis daripada mi lurus, dan apakah kuah soto bisa dianggap sebagai representasi 'Das Nichts' Heideggerian. Mi Instan Cap Kuda Terbang Patah Kaki menjadi sponsor resmi Departemen Filsafat, menyediakan pasokan mi gratis seumur hidup untuk Prof. Bunga (dan diskon khusus untuk mahasiswa yang bisa mengutip Schopenhauer sambil menyeruput kuah mi).
+
+Profesor Wijayanto Gurih Renyah akhirnya melepas kaus kaki dari tangannya, meskipun beliau mengaku kadang-kadang merindukan "kejernihan epistemologis" yang dibawanya. Tim debat kembali berargumen dengan kata-kata, walau sesekali masih melakukan gerakan capoeira refleks saat kehilangan argumen. Pak Bejo si petugas parkir masih meyakini kesadaran kolektif tempat parkir, tapi kini ia juga mulai mempertimbangkan peran MSG dalam membentuk realitas parkir.
+
+MPDEP? Mesin itu kini dipajang di sudut ruang kerja Prof. Bunga, lebih sebagai artefak bersejarah daripada alat bantu filosofis. Sesekali, Prof. Bunga masih 'memberi makan' mesin itu dengan sejumput bumbu mi instan, sekadar untuk menjaga 'keseimbangan spiritualnya'. Kadang, mesin itu masih mengeluarkan secarik kertas berisi saran aneh, seperti "Pertimbangkan untuk mengajar kelas logika menggunakan boneka kaus kaki" atau "Renungkan misteri mengapa donat memiliki lubang di tengahnya saat makan siang besok".
+
+Prof. Bunga tidak lagi terlalu bergantung pada MPDEP. Beliau menyadari bahwa solusi untuk dilema etis dan pertanyaan filosofis paling pelik seringkali tidak datang dari mesin, secanggih atau seabsurd apa pun itu. Kadang, jawabannya bisa ditemukan dalam semangkuk mi instan hangat, dalam perdebatan sengit (tapi sehat) dengan petugas parkir, atau bahkan dalam keheningan saat merenungkan mengapa kucing oranye tampak lebih bijaksana daripada kebanyakan manusia. Universitas Sumbu Kosmik kembali normal—atau setidaknya, senormal sebuah universitas yang departemen filsafatnya ada di menara air dan dosennya percaya pada kekuatan pencerahan mi instan bisa diharapkan. Kehidupan, seperti biasa, tetap absurd, membingungkan, dan entah kenapa, cukup menyenangkan.
+
+---
+**Illustration:** "A disheveled but cheerful middle-aged Indonesian philosophy professor (Prof. Bunga) proudly presenting a heavily modified kitchen blender adorned with blinking disco lights and aquarium tubing (the MPDEP) in a lecture hall. In the foreground, a student looks bewildered at a small slip of paper dispensed by the machine. In the background, another professor (Prof. Wijayanto) is visible attempting to write on a whiteboard while wearing rainbow-colored socks on his hands."

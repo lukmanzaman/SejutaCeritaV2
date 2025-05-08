@@ -1,0 +1,40 @@
+# Bunga Merah Muda Ikan Air Tawar
+
+## Fenomena Pinggir Danau yang Meresahkan Nalar
+
+Di sudut sebuah danau yang airnya tenang seperti ekspresi politisi saat ditanya soal anggaran, berdirilah sebuah anomali botanikal-akuatik yang cukup untuk membuat ahli biologi manapun mempertimbangkan kembali pilihan karirnya. Di sana, mengapung dengan anggun yang dipaksakan di atas rakit bambu reyot, tumbuh sebatang pohon sakura. Ya, pohon sakura asli, lengkap dengan bunga-bunga merah muda pucat yang sesekali berguguran seperti harapan palsu di pagi hari. Yang lebih membingungkan lagi, rakit sakura ini tertambat erat di samping serangkaian keramba ikan yang tampak biasa saja, berisi ikan mas koki yang berenang dalam ketidaktahuan yang membahagiakan.
+
+Inisiator keajaiban (atau kekacauan, tergantung sudut pandang Anda) ini adalah Pak Sobirin, seorang pria yang menghabiskan tiga puluh tahun hidupnya menyusun arsip di kantor kelurahan dengan ketelitian yang hanya bisa ditandingi oleh semut yang membangun sarang di dalam server komputer. Setelah pensiun, alih-alih menikmati masa tuanya dengan bermain catur atau mengeluhkan generasi muda, Pak Sobirin memutuskan untuk mengabdikan dirinya pada proyek yang ia sebut, dengan nada penuh keyakinan, "Simbiosis Estetika Akuakultur".
+
+## Teori Ambisius dan Pupuk yang Mencurigakan
+
+Menurut teori Pak Sobirin, yang ia kembangkan setelah membaca artikel setengah halaman di majalah pertanian edisi lama yang ia temukan sebagai pembungkus kacang rebus, paparan konstan terhadap keindahan efemeral bunga sakura akan meningkatkan *joie de vivre* ikan mas koki. Peningkatan *joie de vivre* ini, logikanya berlanjut seperti kereta api tanpa rem, akan secara signifikan meningkatkan kualitas daging ikan, membuatnya lebih lembut, lebih gurih, dan mungkin, sedikit puitis.
+
+"Ini bukan sekadar budidaya, Nak," jelas Pak Sobirin kepada seorang pemuda desa yang kebetulan lewat dan membuat kesalahan dengan bertanya, "Ini adalah... penempaan jiwa kuliner. Ikan yang bahagia adalah ikan yang lezat. Dan apa yang lebih membahagiakan daripada kontemplasi keindahan fana di bawah naungan sakura?" Pemuda itu hanya mengangguk pelan, otaknya berusaha keras memproses kata 'kontemplasi' sambil bertanya-tanya apakah Pak Sobirin sudah terlalu banyak menghirup udara danau.
+
+Untuk memastikan pohon sakuranya tumbuh subur di lingkungan yang jelas-jelas tidak dirancang untuknya, Pak Sobirin menggunakan pupuk super organik bernama "Fotosintesis Kilat 5000". Pupuk ini ia pesan dari iklan baris di bagian belakang majalah yang sama, yang menjanjikan "pertumbuhan eksplosif bahkan di kondisi paling mustahil sekalipun!" dengan testimoni dari "Petani Anonim Bahagia dari Lokasi Tak Diketahui". Kemasan pupuk itu sendiri menampilkan gambar lobak seukuran mobil kecil dan tidak memberikan daftar bahan sama sekali, hanya peringatan samar untuk "menggunakan dengan optimisme terkendali". Ini adalah detail kecil yang, seperti banyak detail kecil dalam hidup, akan menjadi sangat penting nantinya, meskipun saat itu tampak tidak lebih signifikan daripada warna kaus kaki Pak Sobirin.
+
+## Ikan-Ikan yang Terlalu Bersemangat
+
+Kehidupan di sekitar keramba sakura Pak Sobirin berjalan dengan ritme yang aneh. Para tetangga awalnya menganggapnya sebagai bentuk kegilaan pasca-pensiun yang tidak berbahaya. Ada desas-desus liar yang beredar – sebagian menduga Pak Sobirin sedang mencoba melatih ikan mas koki untuk pertunjukan balet air, sementara yang lain berspekulasi ia menyembunyikan resep rahasia pakan ikan berbahan dasar kelopak bunga. Teori-teori ini berfungsi sebagai pengalih perhatian yang efektif, persis seperti trik pesulap yang membuat Anda fokus pada merpati padahal dompet Anda sedang berpindah tangan.
+
+Namun, beberapa minggu setelah aplikasi pertama "Fotosintesis Kilat 5000", sesuatu yang aneh mulai terjadi. Ikan-ikan mas koki di keramba Pak Sobirin mulai menunjukkan tingkat energi yang biasanya hanya terlihat pada balita setelah mengonsumsi satu liter minuman bersoda. Mereka berenang dengan kecepatan yang mengkhawatirkan, melompat-lompat kecil keluar dari air, dan tampak menatap kelopak sakura yang jatuh dengan intensitas seorang kolektor perangko yang menemukan edisi langka.
+
+Pak Sobirin, tentu saja, menganggap ini sebagai bukti keberhasilan teorinya. "Lihat! Mereka menari! Jiwa mereka tersentuh oleh keindahan!" serunya penuh kemenangan kepada siapa saja yang mau mendengarkan (biasanya hanya bebek-bebek danau yang lewat). Ia mulai mencatat perilaku ikan dengan cermat dalam buku catatan bersampul kulit imitasi, menggunakan istilah-istilah seperti "Peningkatan Apresiasi Estetika Akuatik" dan "Manifestasi Kegembiraan Sirip".
+
+## Klimaks Kelopak dan Kepanikan Jaring Kupu-Kupu
+
+Puncaknya terjadi pada suatu sore yang cerah ketika angin sepoi-sepoi membawa hujan kelopak sakura melintasi permukaan danau. Ikan-ikan mas koki Pak Sobirin, seolah dikomando oleh dirigen tak terlihat, serentak meluncur ke permukaan. Mereka melompat lebih tinggi dari sebelumnya, mulut ternganga, mencoba menangkap kelopak-kelopak merah muda itu seolah-olah itu adalah tiket emas menuju surga ikan.
+
+Aktivitas frenetik ini menyebabkan rakit sakura bergoyang hebat. Pohon sakura yang malang itu miring pada sudut yang berbahaya, mengancam akan menumpahkan seluruh proyek "Simbiosis Estetika Akuakultur" ke dalam danau. Pak Sobirin, yang sedang duduk di tepi danau sambil merajut penutup teh berbentuk ikan, melompat berdiri dengan kelincahan yang mengejutkan untuk usianya.
+
+Dalam kepanikan murni, ia meraih alat terdekat yang bisa ia temukan: sebuah jaring kupu-kupu besar berwarna pelangi yang ia gunakan untuk menangkap serangga langka (atau lalat biasa yang terbang terlalu lambat). Dengan jaring itu, ia berusaha melakukan manuver mustahil – menstabilkan pohon sakura sambil mencoba menggiring ikan-ikan yang histeris kembali ke ketenangan keramba. Pemandangan seorang pensiunan pegawai kelurahan yang mengayunkan jaring kupu-kupu ke arah ikan mas koki yang melompat-lompat di bawah pohon sakura yang hampir tumbang adalah sebuah mahakarya absurditas yang bahkan surealis paling berdedikasi pun akan kesulitan membayangkannya.
+
+## Kebenaran di Balik Kegilaan Fotosintesis
+
+Setelah kekacauan mereda (dengan bantuan beberapa pemuda desa yang akhirnya mengerti arti kata 'kontemplasi' sebagai 'segera bantu orang tua ini sebelum dia jatuh ke danau'), misteri perilaku ikan yang terlalu bersemangat itu akhirnya terpecahkan. Bukan karena apresiasi estetika atau *joie de vivre*. Ternyata, "Fotosintesis Kilat 5000" mengandung konsentrasi tinggi dari stimulan nabati yang tidak teridentifikasi – pada dasarnya, kopi super untuk tanaman yang bocor ke dalam air keramba. Kelopak sakura yang jatuh hanyalah pemicu visual yang kebetulan ada saat ikan-ikan itu sedang dalam kondisi 'terlalu bersemangat'.
+
+Apakah Pak Sobirin kecewa karena teorinya runtuh? Sama sekali tidak. Dengan semangat wirausaha yang baru ditemukan, ia segera mengganti nama proyeknya menjadi "Budidaya Ikan Mas Koki Hiperaktif Organik Beraroma Sakura". Ia bahkan mulai merancang brosur pemasaran yang menampilkan ikan mas koki mengenakan ikat kepala olahraga mini. Dunia mungkin belum siap untuk ikan yang puitis, pikirnya, tapi siapa yang bisa menolak ikan yang penuh energi dan sedikit beraroma bunga? Jawabannya, seperti banyak hal dalam hidup Pak Sobirin, mungkin lebih aneh dari yang kita duga.
+
+---
+**Illustration:** "A frantic, elderly man in a slightly-too-small fishing vest (Pak Sobirin) wildly swinging a large, rainbow-colored butterfly net from the shore towards a precariously tilting cherry blossom tree planted on a rickety raft next to a fish pen in a calm lake. Goldfish are leaping energetically out of the water in the pen, mouths open as if trying to catch the falling pink petals. The scene should look chaotic yet brightly colored and absurdly picturesque."

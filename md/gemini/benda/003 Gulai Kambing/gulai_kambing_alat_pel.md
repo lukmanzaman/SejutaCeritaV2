@@ -1,0 +1,50 @@
+# Santapan Berujung Pelik Di Gang Sempit
+
+## Sebuah Obsesi Berkuah Santan
+
+Pak Bejo adalah seorang pria yang hidupnya berputar pada dua kutub magnetik yang sama kuatnya: kenikmatan tak terperi dari semangkuk gulai kambing buatan Warung Legenda Mbok Darmi, dan kengerian absolut terhadap lantai yang bahkan sedikit saja terasa lengket atau berdebu. Dua hasrat ini biasanya berjalan paralel, jarang bersinggungan, sampai suatu Selasa sore yang naas.
+
+Selasa itu istimewa. Bukan hanya karena merupakan hari ketiga dalam seminggu kerja (yang secara statistik kurang menarik dibandingkan Senin atau Jumat), tetapi karena Mbok Darmi, sang maestro gulai, hanya memasak hidangan legendarisnya itu seminggu sekali, dan porsinya selalu terbatas. Mendapatkan semangkuk gulai kambing Mbok Darmi adalah pencapaian yang setara dengan menemukan tempat parkir kosong di depan pusat perbelanjaan saat diskon besar-besaran. Dan sore itu, Pak Bejo berhasil! Ia menggenggam bungkusan plastik berisi kuah santan kental berwarna kuning keemasan, potongan daging kambing empuk, dan aroma rempah yang bisa membuat malaikat meneteskan air liur, sebagai pembeli terakhir. Kebahagiaan murni.
+
+Perjalanan pulang membawa Pak Bejo melewati Gang Mawar Melati III, sebuah lorong sempit yang namanya jauh lebih indah dari kenyataannya. Gang itu terkenal karena dua hal: pertama, sebagai jalan pintas tercepat menuju rumah Pak Bejo; kedua, permukaannya yang secara permanen dilapisi kombinasi misterius antara debu halus, lumut tipis, dan entah-apa-lagi yang membuatnya licin bahkan saat musim kemarau paling kering sekalipun.
+
+Dan terjadilah tragedi itu. Mungkin karena terlalu fokus membayangkan sensasi kuah gulai hangat membanjiri lidahnya, mungkin karena sebutir kerikil kecil yang posisinya sangat tidak strategis, atau mungkin alam semesta memang sedang ingin sedikit iseng, kaki Pak Bejo kehilangan pijakan. Dalam sepersekian detik yang terasa seperti keabadian, bungkusan gulai itu terlepas dari genggamannya, melayang sejenak di udara seolah mempertimbangkan nasibnya, sebelum akhirnya mendarat dengan suara *'plop'* basah yang memilukan di tengah gang. Gulai kambing legendaris itu kini menjadi lukisan abstrak berwarna kuning di atas kanvas semen abu-abu. Mimpi buruk Pak Bejo ganda: makan malamnya lenyap, dan lantai – oh, lantai itu! – kini menjadi monumen kekacauan berlemak.
+
+## Eskalasi Krisis Lendir Kuning
+
+Masalahnya, ini bukan sekadar tumpahan biasa. Lemak dari gulai kambing Mbok Darmi, yang terkenal kaya dan gurih itu, ketika bertemu dengan lapisan debu misterius Gang Mawar Melati III, mengalami reaksi kimia yang tidak pernah diprediksi oleh buku teks mana pun. Campuran itu berubah menjadi substansi lengket, super licin, dan menolak dibersihkan dengan cara-cara konvensional. Itu bukan lagi sekadar noda; itu adalah ancaman eksistensial bagi keselamatan pejalan kaki.
+
+Dalam hitungan jam, gang itu menjadi zona bencana lokal. Ibu-ibu yang pulang dari pasar tergelincir. Anak-anak yang bermain petak umpet mendadak melakukan gerakan *breakdance* tak terduga. Tukang pos hampir berakhir di selokan. Keluhan mulai mengalir deras ke ponsel Pak Broto, Ketua RT setempat yang memiliki kecintaan mendalam pada rapat, formulir, dan singkatan birokratis.
+
+Pak Broto, mencium adanya peluang untuk membentuk komite baru, segera bertindak. Malam itu juga, diadakanlah Rapat Darurat Koordinasi Penanggulangan Insiden Tumpahan Kuliner Berbasis Lemak Hewani (RDKPITKBH). Rapat berlangsung alot selama tiga jam, menghasilkan keputusan krusial: membentuk Komite Penanggulangan Krisis Gulai Tumpah (KPKGT), dengan Pak Broto sebagai ketua merangkap juru bicara, bendahara, dan seksi konsumsi (yang ironisnya tidak menyediakan konsumsi apa pun).
+
+Upaya pembersihan dimulai keesokan harinya dengan semangat gotong royong yang membara, namun padam dengan cepat. Air hanya menyebarkan lapisan licin itu lebih merata. Sabun cuci piring menghasilkan gelembung setinggi lutut yang sama licinnya. Pemadam kebakaran datang dengan truk besar mereka, menyemprotkan air bertekanan tinggi, yang sukses memindahkan sebagian besar lendir kuning itu ke dinding rumah warga, menciptakan efek dekoratif yang tidak diinginkan. Pasir dan serbuk gergaji hanya menambah tekstur pada kelicinan itu. Seorang profesor kimia dari universitas lokal diundang, tetapi terpaksa mundur teratur setelah mengalami reaksi alergi hebat hanya karena mencium aroma samar kambing dari jarak sepuluh meter.
+
+Sementara itu, teori konspirasi mulai merebak seperti jamur di musim hujan. Ada yang bilang Mbok Darmi sengaja meracik gulainya agar super lengket untuk menurunkan harga properti di gang itu. Ada yang menuduh warung soto saingan di ujung jalan melakukan sabotase. KPKGT bahkan sempat membahas kemungkinan keterlibatan alien yang tertarik pada senyawa lemak kompleks. Pak Bejo, diliputi rasa bersalah, mencoba berbagai metode pembersihan rahasia di rumahnya, mengorbankan beberapa handuk bagus dan keset kamar mandi. Di sudut ruang penyimpanan, teronggok alat pel lamanya – sebuah artefak dari masa lalu dengan kepala spons besar berwarna biru pudar yang sudah agak kempes. Ia memandangnya sekilas, lalu mengabaikannya. Benda itu tampak terlalu sederhana untuk masalah sekompleks ini.
+
+## Momen Pencerahan Beraroma Cuka
+
+Rapat KPKGT yang ke-17 sedang berlangsung, kali ini membahas urgensi pengadaan serbet kertas multi-lapis sebagai bagian dari protokol pembersihan standar (jika metode pembersihan itu sendiri sudah ditemukan). Suasana tegang, penuh perdebatan tentang daya serap optimal versus biaya per lembar. Tiba-tiba, pintu ruang rapat terbuka. Pak Bejo berdiri di sana, sedikit terengah-engah, memegang alat pel spons biru pudar kesayangannya.
+
+Semua mata tertuju padanya. Hening. Pak Broto baru saja akan menegur Pak Bejo karena menginterupsi pembahasan krusial tentang gramasi serbet, ketika Pak Bejo mengangkat alat pel itu tinggi-tinggi.
+
+"Saya rasa... saya punya solusinya," ujar Pak Bejo, suaranya agak ragu namun penuh harapan.
+
+Ia kemudian menjelaskan penemuannya yang tidak disengaja. Saat mencoba membersihkan tumpahan saus tomat di dapurnya tadi pagi, ia kehabisan cairan pembersih serbaguna. Dalam keputusasaan, ia mencoba campuran air dan cuka apel yang biasa ia gunakan untuk membersihkan kerak di keran. Secara iseng, ia menggunakan alat pel spons lamanya untuk mengelap tumpahan cuka itu. Dan ia melihat sesuatu yang ajaib: spons itu menyerap cairan dengan sangat efisien, dan entah bagaimana, lantai di bawahnya terasa kesat, tidak lengket sama sekali.
+
+Dengan semangat ilmuwan gila, ia berlari ke Gang Mawar Melati III, membawa seember kecil larutan cuka apel encer dan alat pelnya. Ia mencelupkan spons, memerasnya sedikit, lalu menggosokkannya pada salah satu titik paling licin di gang. Hasilnya instan. Lapisan lemak kuning itu terangkat, menempel pada spons, meninggalkan permukaan semen yang relatif bersih dan – yang terpenting – tidak licin.
+
+Kembali ke ruang rapat, Pak Bejo mendemonstrasikan temuannya menggunakan sampel kecil lendir gulai yang berhasil ia kerok dari dinding rumah Bu Sumi. Keheningan berganti menjadi gumaman takjub, lalu tepuk tangan meriah.
+
+## Epilog Berbau Asam
+
+Operasi pembersihan besar-besaran pun diluncurkan. Warga berbondong-bondong menyumbangkan alat pel berspons dari seluruh penjuru kota. Dengan komando dari Pak Bejo (yang mendadak menjadi ahli strategi pembersihan), dan pasokan cuka apel yang diborong dari toko kelontong terdekat, Gang Mawar Melati III perlahan tapi pasti dibebaskan dari cengkeraman lemak gulai.
+
+Belakangan, setelah analisis lebih lanjut oleh satu-satunya mahasiswa kimia tingkat akhir yang tidak alergi kambing, terungkaplah kebenaran yang absurd. Kelicinan ekstrem itu bukan semata-mata salah lemak gulai Mbok Darmi. Itu adalah hasil reaksi kimia langka antara senyawa unik dalam rempah rahasia Mbok Darmi (sejenis kapulaga hutan dari lereng gunung yang hanya tumbuh saat bulan purnama) dengan residu debu alkali sisa proyek pembangunan pabrik deterjen yang gagal lima puluh tahun lalu, yang entah bagaimana hanya terakumulasi di Gang Mawar Melati III. Kombinasi spons selulosa tua dan asam asetat dari cuka apel ternyata adalah satu-satunya formula yang mampu memecah ikatan molekuler aneh tersebut. Ini bukan konspirasi, bukan sabotase, hanya sebuah kebetulan fisika-kimia yang sangat, sangat tidak beruntung (atau beruntung, tergantung sudut pandang).
+
+Pak Bejo, sang pahlawan tak terduga, dianugerahi gelar kehormatan "Pahlawan Pel Penyelamat Gang". Mbok Darmi, merasa sedikit bersalah sekaligus bangga karena gulainya terbukti memiliki kekuatan kimiawi dahsyat, memberinya pasokan gulai gratis seumur hidup, disajikan dalam wadah Tupperware berlapis baja dengan kunci kombinasi tiga angka.
+
+Gang Mawar Melati III kini bersih, meskipun menguarkan aroma samar cuka apel yang persisten. Pak Broto segera membubarkan KPKGT dan membentuk komite baru: Komite Pencegahan Insiden Kuliner di Ruang Publik (KPIKRP), yang rapat perdananya membahas standarisasi ketebalan dinding wadah makanan bawa pulang. Pak Bejo, di teras rumahnya, menikmati semangkuk gulai hangat dari wadah barunya, sambil sesekali melirik penuh sayang pada alat pel spons biru pudar yang kini terpajang gagah di atas rak buku di ruang tamunya, sebuah monumen bisu untuk hari ketika gulai kambing hampir melumpuhkan sebuah gang sempit.
+
+---
+**Illustration:** "A slightly frantic middle-aged man (Pak Bejo) triumphantly holding an old-fashioned sponge mop aloft like Excalibur, standing amidst a chaotic neighborhood alleyway splattered with yellow curry stains. Surrounding him are bewildered neighbors, some slipping comically, others applauding cautiously. In the background, a bureaucratic figure (Pak Broto) is seen consulting a ridiculously large flowchart titled 'Gulai Spill Response Protocol'. The overall mood is absurdly heroic and messy."

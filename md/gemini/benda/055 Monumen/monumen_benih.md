@@ -1,0 +1,46 @@
+# Tugu Ambisius dan Tragedi Tauge
+
+## Sebuah Kota yang Membutuhkan Sesuatu untuk Dibanggakan (dan Mendapatkannya, Semacam)
+
+Ponggok Selatan adalah jenis kota yang peta geografis pun sepertinya sering lupa mencantumkannya, bukan karena ukurannya yang kecil – meskipun memang kecil – tetapi lebih karena tingkat keberadaannya yang nyaris transparan. Kota ini begitu biasa-biasa saja sehingga burung-burung yang bermigrasi sering kali terbang melewatinya tanpa sadar, menganggapnya sebagai jeda yang agak membosankan antara dua hamparan sawah yang lebih menarik. Penduduknya menjalani hidup dengan tingkat kedataran yang membuat garis EKG pasien koma tampak seperti pesta dansa liar. Sampai, tentu saja, datanglah Monumen Ambisi Kolektif.
+
+Tidak ada yang benar-benar tahu apa yang direpresentasikan oleh monumen itu. Bentuknya menyerupai perpaduan antara alat pembuka kaleng raksasa yang gagal desain dan seekor gurita yang mencoba melakukan yoga yang sangat rumit. Terbuat dari beton poles dan baja tahan karat (yang mulai menunjukkan bercak-bercak karat halus setelah tiga minggu), monumen itu berdiri menjulang – setidaknya setinggi dua bus tingkat yang ditumpuk – di alun-alun kota yang sebelumnya hanya ditumbuhi rumput liar dan nostalgia samar akan pasar malam yang pernah ada di tahun 1987.
+
+Walikota Barnabas Puddlewick, seorang pria yang antusiasmenya jauh melampaui pemahamannya tentang seni publik atau, terus terang, sebagian besar hal lainnya, adalah penggagas utama proyek ini. "Ini," katanya dalam pidato peresmian yang dihadiri oleh sekitar 37 orang (termasuk kru pembuat monumen yang menunggu bayaran terakhir), "adalah simbol... *sesuatu*! Sesuatu yang besar! Sesuatu yang... tumbuh!" Ia mengakhiri pidatonya dengan lambaian tangan dramatis ke arah monumen, yang hampir membuatnya kehilangan keseimbangan dan jatuh ke dalam kolam air mancur (yang airnya belum dialirkan).
+
+## Benih Masalah yang Ditanam Secara Harfiah
+
+Masalahnya, seperti sering terjadi dalam urusan manusia yang melibatkan beton dalam jumlah besar dan ambisi yang tidak jelas, dimulai dengan sesuatu yang jauh lebih kecil. Sesuatu seukuran, katakanlah, sebuah benih. Atau, lebih tepatnya, beberapa ribu benih langka dan agak dipertanyakan legalitasnya.
+
+Profesor Alistair Finch, ahli botani lokal yang reputasinya terbagi rata antara kejeniusan eksentrik dan kecenderungan untuk menyimpan spesimen jamur beracun di kotak makan siangnya, tiba-tiba menyadari bahwa koleksi benih *Seminus Mirabilis* miliknya telah hilang. Koleksi ini, yang dikumpulkannya selama ekspedisi yang sangat tidak resmi ke wilayah hutan hujan yang bahkan belum dipetakan oleh satelit mata-mata paling canggih sekalipun, adalah kebanggaan dan potensial sumber masalah hukum internasional baginya.
+
+Setelah pencarian panik yang melibatkan pemeriksaan ulang setiap saku jas labnya (menghasilkan tiga biskuit basi, sebuah kunci Allen yang tidak diketahui asalnya, dan seekor kumbang yang tampak bingung), Profesor Finch teringat. Dengan kengerian yang membekukan darah (atau setidaknya membuatnya sedikit lebih dingin dari suhu ruangan), ia ingat di mana ia 'menyimpan sementara' kantong beludru berisi benih-benih berharga itu saat lemari arsipnya di universitas sedang penuh sesak oleh koleksi kartu pos bergambar mercusuar miliknya. Ya, dia menitipkannya pada mandor proyek pembangunan monumen, dengan instruksi samar untuk "menyimpannya di tempat yang aman dan terlindung dari cuaca." Mandor itu, yang lebih terbiasa mengamankan semen dan baja daripada flora eksotis, rupanya menganggap rongga internal Monumen Ambisi Kolektif sebagai tempat yang paling logis.
+
+Sementara itu, Agnes Periwinkle, pensiunan pustakawan yang kini mendedikasikan hidupnya untuk mengamati keanehan Ponggok Selatan (sebuah pekerjaan penuh waktu yang mengejutkan), mulai menyebarkan desas-desus. "Monumen itu bergerak," bisiknya kepada siapa saja yang mau (atau tidak mau) mendengarkan di pasar pagi. "Saya melihatnya sendiri. Bergeser tiga sentimeter ke barat daya setiap Rabu ketiga bulan ganjil. Dan mengeluarkan suara mendengkur!"
+
+## Pertumbuhan yang Tak Terduga dan Kepanikan yang Sangat Terduga
+
+Awalnya, tidak ada yang memperhatikan. Tunas kecil berwarna hijau pucat yang menyembul dari celah halus di dasar monumen dianggap sebagai lumut biasa, atau mungkin permen karet yang dibuang sembarangan dan mengalami mutasi aneh. Timotius "Timmy" Tiddler, petugas kebersihan alun-alun yang filosofinya dalam hidup adalah "sapu dulu, tanya nanti (jika perlu)," beberapa kali mencoba mencabutnya, tetapi tunas itu tampak memiliki daya tahan yang luar biasa.
+
+Kemudian, tunas itu mulai tumbuh. Dan tumbuh. Dan tumbuh dengan kecepatan yang membuat pertumbuhan ekonomi negara berkembang terlihat lesu. Dalam seminggu, tanaman merambat yang aneh, dengan daun berbentuk seperti telinga kelinci dan bunga yang mengeluarkan aroma samar seperti keju parmesan dan kaus kaki basah, mulai melilit Monumen Ambisi Kolektif. Retakan mulai muncul di beton poles. Baja tahan karat (yang ternyata tidak begitu tahan) mulai melengkung.
+
+Walikota Puddlewick memasuki mode panik penuh. Monumen kebanggaannya, simbol *sesuatu* yang besar itu, kini lebih mirip salad raksasa yang gagal. Profesor Finch, di sisi lain, berada dalam dilema. Di satu sisi, *Seminus Mirabilis*-nya tumbuh subur. Di sisi lain, tanaman itu tumbuh *di* dan *merusak* satu-satunya landmark kota yang mungkin bisa menarik perhatian turis selain pabrik pengolahan limbah di pinggir kota.
+
+Debat publik meledak. Haruskah monumen diselamatkan dengan mengorbankan tanaman langka (yang baunya mulai menyengat)? Atau haruskah tanaman dibiarkan tumbuh, mengubah monumen menjadi taman vertikal paling aneh di dunia? Agnes Periwinkle mengusulkan teori ketiga: monumen itu adalah entitas hidup yang sedang memakan benih untuk mendapatkan kekuatan, dan segera akan bangkit untuk menaklukkan Ponggok Selatan, lalu dunia. Teorinya tidak terlalu populer, tetapi cukup membuat beberapa orang mulai menimbun makanan kaleng.
+
+## Klimaks Kacau dan Kebenaran yang Lebih Aneh dari Fiksi
+
+Upaya penyelamatan adalah contoh sempurna dari kekacauan terorganisir yang salah arah. Tim pemadam kebakaran mencoba menyemprot tanaman dengan air, yang tampaknya hanya membuatnya tumbuh lebih cepat. Seorang ahli struktur bangunan didatangkan dari kota besar, menatap monumen yang dililit tanaman selama sepuluh menit, bergumam tentang "tegangan geser yang tidak masuk akal," lalu pergi untuk minum teh kental. Sekelompok sukarelawan pecinta botani mencoba memanjat monumen untuk mengambil sampel, tetapi mundur karena aroma keju yang semakin kuat.
+
+Di tengah kekacauan itu, Profesor Finch, didorong oleh rasa bersalah dan ketakutan akan tuntutan hukum dari pemerintah kota (dan mungkin beberapa negara asing), akhirnya membuat pengakuan. Benih itu bukanlah *Seminus Mirabilis* yang eksotis. Dalam ketergesaannya saat 'mengamankan' benih di monumen, ia secara tidak sengaja tertukar kantong. Yang tertanam di dalam monumen adalah koleksi *Herba Celeritas Absurda*, alias Gulma Super Cepat Tumbuh Varietas Ponggok, hasil eksperimen sampingannya untuk menciptakan tanaman yang bisa menutupi halaman rumah tetangganya yang menyebalkan dalam semalam. Eksperimen itu, bisa dibilang, sukses besar. Terlalu besar.
+
+## Akhir dari Sebuah Era (Monumen) dan Awal dari Era Baru (Gulma)
+
+Monumen Ambisi Kolektif tidak pernah punya kesempatan. Dalam semalam, gulma super itu menelannya sepenuhnya, meninggalkan gundukan hijau raksasa yang berdenyut samar dan mengeluarkan aroma keju tua yang kini bisa tercium hingga ke kecamatan sebelah. Ponggok Selatan, yang gagal menjadi terkenal karena monumennya, kini menjadi terkenal karena Gulma Raksasa Misteriusnya.
+
+Ajaibnya, Walikota Puddlewick berhasil memutarbalikkan bencana ini. "Ini bukan kehancuran!" serunya dalam konferensi pers darurat (dihadiri oleh lebih banyak orang kali ini, termasuk beberapa kru berita nasional yang tertarik oleh laporan tentang 'tanaman pemakan monumen'). "Ini adalah fase kedua! Transformasi! Potensi Pertumbuhan yang sesungguhnya telah terwujud!"
+
+Profesor Finch menghilang secara misterius, meninggalkan catatan samar di laboratoriumnya yang menyatakan bahwa ia sedang dalam misi mencari benih legendaris yang konon bisa menghasilkan selai kacang langsung dari tanah. Agnes Periwinkle, merasa visinya terbukti benar (setidaknya sebagian), membuka bisnis tur "Jelajahi Keajaiban Gulma Ponggok Selatan," yang secara mengejutkan laris manis. Timmy Tiddler, sang petugas kebersihan, menemukan panggilan hidup barunya sebagai satu-satunya orang di kota yang tahu cara memangkas (sedikit) pertumbuhan gulma super itu, menjadikannya ahli hortikultura paling dicari (dan mungkin satu-satunya) di Ponggok Selatan. Kota itu mungkin telah kehilangan monumennya, tetapi mereka mendapatkan sesuatu yang jauh lebih... berkesan. Dan jauh lebih bau.
+
+---
+**Illustration:** "A comical scene depicting the grand unveiling ceremony of a bizarre, abstract monument in a dull town square. Mayor Barnabas Puddlewick is dramatically gesturing, nearly falling into an empty fountain, while a small, unenthusiastic crowd looks on. In the foreground, unnoticed, Professor Alistair Finch nervously shoves a velvet bag of seeds into a crevice of the monument base, watched suspiciously by Agnes Periwinkle."

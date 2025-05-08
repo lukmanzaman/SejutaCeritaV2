@@ -1,0 +1,44 @@
+# Riwayat Getar Sang Mahapatih Kapur Barus
+
+## Museum di Ujung Keputusasaan (dan Lorong Berbau Aneh)
+
+Budi Santoso adalah seorang pria yang nasibnya, seperti banyak hal dalam hidup, terasa seperti sebuah eksperimen yang sedikit salah arah. Pekerjaannya sebagai 'Staf Dokumentasi dan Penjaga Artefak Multifungsi' di Museum Sejarah Lokal yang Hampir Terlupakan (disingkat MSLHT) lebih banyak melibatkan kegiatan mengusir debu daripada mendokumentasikan sejarah gemilang. Museum itu sendiri adalah sebuah bangunan tua yang tampaknya bertahan hidup lebih karena keras kepala arsitektural daripada sumbangan pengunjung, yang jumlahnya bisa dihitung dengan jari satu tangan—itu pun jika tangan tersebut milik seekor kungkang yang baru saja menjalani operasi amputasi.
+
+Satu-satunya 'bintang' museum, jika istilah itu bisa diterapkan pada sesuatu yang dilapisi debu setebal buku telepon era pra-internet, adalah sebuah animatronik Gajah Mada. Bukan Gajah Mada yang gagah perkasa seperti di buku sejarah, melainkan versi yang tampak sedikit lelah, mungkin karena terlalu lama berdiri di sudut ruangan yang sama sambil memegang keris replika yang agak bengkok. Animatronik ini seharusnya bisa menggerakkan tangan dan kepalanya sedikit, diiringi rekaman suara monoton tentang Sumpah Palapa, tetapi belakangan ini lebih sering hanya berkedip satu mata secara sporadis, seolah sedang merencanakan sesuatu yang licik atau hanya mengalami korsleting ringan.
+
+Penanggung jawab utama animatronik (dan segala hal lain yang berbau ilmiah atau sekadar aneh di museum) adalah Profesor Larasati Widyastuti. Seorang wanita paruh baya dengan antusiasme yang berbanding terbalik dengan anggaran museum, Profesor Larasati memiliki teori unik tentang perawatan animatronik: kapur barus. Bukan sekadar satu atau dua butir untuk mengusir ngengat dari kostum Gajah Mada, tetapi dalam jumlah industrial. Ia bersikeras bahwa "emanasi kamferik murni" sangat penting untuk "menstabilkan matriks polimer internal" sang animatronik dan "menyelaraskan frekuensi osilasinya dengan medan energi historis lokal." Budi curiga itu hanyalah cara ilmiah untuk mengatakan bahwa kapur barus membuat ruangan tidak terlalu bau oli mesin tua, tetapi ia dibayar bukan untuk berdebat, melainkan untuk mengangguk dan sesekali menyapu lantai.
+
+## Getaran Janggal dan Konspirasi Kamper
+
+Semuanya dimulai pada suatu Selasa pagi yang membosankan, hari di mana bahkan debu pun tampak enggan bergerak. Profesor Larasati baru saja menyelesaikan ritual 'pengisian ulang emanasi kamferik' mingguan, yang pada dasarnya melibatkan menaburkan sekotak besar kapur barus di sekitar kaki animatronik Gajah Mada. Udara di ruangan itu kini begitu pekat dengan aroma kapur barus hingga Budi merasa hidungnya mulai mempertimbangkan untuk mengundurkan diri dari wajahnya.
+
+Saat itulah keanehan terjadi. Animatronik Gajah Mada, yang biasanya hanya berkedip malas, tiba-tiba menggerakkan kepalanya—bukan gerakan kaku terprogram, melainkan putaran 45 derajat yang mulus, seolah sedang melirik tumpukan kapur barus dengan minat yang tak wajar. Lalu, tangannya yang memegang keris bergetar pelan.
+
+"Ah, lihat!" seru Profesor Larasati, matanya berbinar di balik kacamata tebalnya. "Resonansi positif! Medan kamferik sedang menstimulasi sirkuit memori kinetiknya!"
+
+Budi hanya bisa bergumam setuju, meskipun dalam hatinya ia lebih curiga bahwa animatronik itu mungkin hanya alergi kapur barus. Namun, kejadian serupa terus berulang. Semakin banyak kapur barus yang diletakkan Profesor Larasati (ia bahkan mulai bereksperimen dengan 'formasi geometris kamferik' untuk 'memaksimalkan aliran energi'), semakin sering Gajah Mada menunjukkan gerakan-gerakan aneh. Suatu kali, ia mengangkat kerisnya seolah hendak menusuk brosur museum yang tergeletak di lantai. Kali lain, kepalanya mengangguk-angguk dengan ritme yang mencurigakan mirip lagu dangdut populer.
+
+Di tengah kebingungan ini, muncul masalah baru. Museum Sejarah Regional Tetangga (yang reputasinya hanya sedikit lebih baik dari MSLHT, mungkin karena mereka punya toilet yang berfungsi) tiba-tiba menyatakan minat untuk 'mengakuisisi' animatronik Gajah Mada. Mereka mengirim delegasi yang terdiri dari seorang pria berkumis tebal bernama Pak Djatmiko, yang senyumnya tampak dipaksakan seperti plester pada tembok retak. Pak Djatmiko terus berbicara tentang 'nilai historis' dan 'potensi edukatif', tetapi matanya lebih sering tertuju pada mekanisme internal Gajah Mada yang sedikit terbuka di bagian belakang. Budi mencium bau persaingan museum yang sengit, atau mungkin itu hanya bau kapur barus yang semakin menyengat.
+
+## Puncak Kamferik dan Goyangan Sang Mahapatih
+
+Profesor Larasati melihat kunjungan delegasi Museum Tetangga sebagai kesempatan emas untuk mendemonstrasikan 'keajaiban kamferik'-nya. Ia memutuskan untuk melakukan 'sesi penguatan emanasi total' tepat saat Pak Djatmiko dan asistennya yang tampak gugup sedang melakukan inspeksi. Ini melibatkan penggunaan tidak kurang dari lima kotak kapur barus ukuran jumbo, yang ditata dalam pola bintang lima yang rumit di sekitar animatronik.
+
+"Perhatikan baik-baik," bisik Profesor Larasati penuh semangat kepada Pak Djatmiko, sementara Budi berdiri di sudut, mencoba bernapas melalui mulut. "Anda akan menyaksikan harmonisasi sempurna antara teknologi kuno—yah, teknologi tahun 80-an—dan kekuatan alam!"
+
+Awalnya, tidak terjadi apa-apa. Gajah Mada hanya berdiri diam, berkedip satu mata seperti biasa. Pak Djatmiko mulai terlihat tidak sabar. Lalu, udara terasa bergetar. Bau kapur barus mencapai intensitas yang hampir bisa diraba. Tiba-tiba, animatronik Gajah Mada tersentak hidup.
+
+Namun, ini bukan gerakan kaku yang biasa. Dengan keanggunan yang mengejutkan, Gajah Mada mengangkat satu kaki, lalu kaki yang lain. Tangannya bergerak dalam putaran yang luwes. Musik tak terdengar seolah mengalun di udara yang pekat aroma kamper. Dalam keheningan museum yang berdebu, di bawah tatapan terperangah Budi, Profesor Larasati, Pak Djatmiko, dan asistennya, animatronik Gajah Mada—Mahapatih Majapahit yang agung—melakukan serangkaian gerakan *breakdance* yang rumit dan sama sekali tidak ada dalam buku sejarah manapun. Ia melakukan *moonwalk* singkat, putaran kepala di lantai (untungnya kepalanya terpasang kuat), dan mengakhiri penampilannya dengan membeku dalam pose dramatis yang mirip burung bangau kehilangan keseimbangan.
+
+Keheningan yang mengikuti hanya dipecahkan oleh suara Profesor Larasati yang terengah-engah penuh kemenangan. "Sudah saya bilang! Ini bukan malfungsi! Ini adalah pelepasan memori kinetik laten yang dipicu oleh resonansi kamferik terkonsentrasi! Luar biasa!"
+
+Pak Djatmiko dan asistennya saling pandang, wajah mereka pucat pasi—entah karena kaget atau karena menghirup terlalu banyak kapur barus. Tanpa berkata apa-apa lagi, mereka berbalik badan dan berjalan cepat keluar museum, seolah dikejar oleh arwah penari disko Majapahit. Tawaran akuisisi itu menguap lebih cepat dari kapur barus di bawah terik matahari.
+
+## Dokumentasi Baru dan Pertanyaan Lama
+
+Kini, Budi Santoso memiliki tugas baru: mendokumentasikan 'Fenomena Memori Kinetik Terinduksi Kamferik pada Animatronik Gajah Mada'. Ia duduk di mejanya yang reyot, dikelilingi tumpukan kapur barus cadangan, mencoba menulis laporan ilmiah tentang bagaimana sebuah animatronik tua bisa melakukan *windmill* karena pengaruh bola-bola anti ngengat. Ia masih tidak yakin apakah Profesor Larasati seorang jenius gila atau hanya sangat pandai mencari pembenaran untuk hobinya yang aneh.
+
+Animatronik Gajah Mada sendiri kini lebih sering diam, meskipun sesekali Budi bersumpah melihat bahunya sedikit bergoyang mengikuti irama radio butut di kantor. Mungkin kapur barus memang membuka sesuatu di dalam sirkuitnya. Atau mungkin, seperti Budi, ia hanya mencoba mencari cara untuk bertahan di tengah absurditas museum yang hampir terlupakan ini, satu kedipan mata (dan mungkin satu gerakan *breakdance* kecil) pada satu waktu. Pertanyaan yang tersisa di benak Budi bukanlah 'bagaimana' atau 'mengapa', melainkan apakah asuransi kerjanya mencakup terapi untuk trauma akibat menyaksikan tokoh sejarah melakukan tarian modern di bawah pengaruh kapur barus. Jawabannya, ia curiga, mungkin lebih absurd dari pertanyaannya itu sendiri.
+
+---
+**Illustration:** "An old, slightly rusty animatronic figure resembling the historical figure Gajah Mada, wearing traditional Javanese attire but frozen mid-breakdance move (specifically a comical one-handed freeze pose) on a dusty museum floor. Surrounding its feet is an excessive, almost ritualistic arrangement of white camphor balls (kapur barus). In the background, a woman in a lab coat (Professor Larasati) beams with pride, while a bewildered man in a cheap suit (Pak Djatmiko) stares in horror, and another man (Budi) looks on with weary resignation, pinching the bridge of his nose amidst visible camphor fumes."

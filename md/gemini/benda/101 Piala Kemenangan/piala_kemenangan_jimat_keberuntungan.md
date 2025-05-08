@@ -1,0 +1,48 @@
+# Ode untuk Kaus Kaki Kanan dan Kerikil Ajaib
+
+## Perihal Kompetisi yang Mungkin Sebaiknya Tidak Pernah Ada
+
+Di sudut alam semesta yang sering diabaikan oleh peta galaksi mana pun, tepatnya di sebuah kompleks perumahan bernama Griya Asri Sejahtera Lestari Damai Sentosa (nama yang seolah dirancang oleh komite yang sangat optimis namun kurang imajinatif), terdapat sebuah tradisi tahunan yang tingkat kepentingannya berbanding terbalik dengan tingkat kewarasannya: Kompetisi Merapikan Koleksi Kaus Kaki Tingkat RT 05. Acara ini adalah gagasan brilian, atau mungkin hanya gagasan saja tanpa embel-embel brilian, dari Pak RT Wibowo, seorang pria yang antusiasmenya terhadap tata kelola lingkungan sering kali meluber ke area-area yang, sejujurnya, lebih baik dibiarkan tidak terkelola.
+
+Piala kemenangan tahun ini, seperti tahun-tahun sebelumnya, adalah sebuah objek seni—jika 'seni' diartikan sebagai upaya putus asa untuk menyatukan benda-benda tak berguna menjadi sesuatu yang samar-samar berbentuk piala. Terbuat dari serangkaian tutup botol limun aneka warna yang direkatkan dengan lem super yang aromanya bisa membuat lalat pingsan di udara, piala tersebut berdiri dengan canggung di atas tatakan kayu lapuk yang—menurut gosip yang beredar di antara ibu-ibu arisan—pernah menjadi bagian dari kaki meja rias almarhumah nenek buyut Pak RT.
+
+Di tengah antisipasi yang aneh ini (aneh karena siapa yang benar-benar peduli soal kerapian kaus kaki?), hiduplah Budi Santoso. Budi adalah definisi berjalan dari kata 'biasa', kecuali untuk dua hal: obsesinya yang nyaris patologis terhadap simetri lipatan kaus kaki dan keyakinannya yang tak tergoyahkan pada kekuatan sebuah jimat. Jimat tersebut bukanlah kristal berkilauan atau koin kuno bertuah, melainkan sebuah kerikil kecil berwarna abu-abu kusam yang ia temukan di tempat parkir supermarket sepuluh tahun lalu, tepat sebelum ia menemukan troli belanja terakhir yang rodanya tidak macet sebelah. Sejak saat itu, kerikil tersebut dianggap sebagai pembawa keberuntungan tertinggi dalam hierarki benda-benda acak milik Budi.
+
+## Ketegangan yang Melibatkan Benang dan Batu
+
+Hari kompetisi tiba, membawa serta aura ketegangan yang biasanya hanya terasa saat ada diskon besar-besaran minyak goreng atau ketika sinetron favorit terancam tamat. Balai RT 05, sebuah bangunan yang arsitekturnya tampak seperti hasil kompromi antara gaya joglo dan bunker anti-nuklir, dipenuhi warga yang pura-pura tertarik. Di satu sudut, Budi Santoso, dengan dahi berkerut penuh konsentrasi, sedang mengatur koleksi kaus kakinya di atas meja lipat. Setiap pasang dilipat dengan presisi geometris yang akan membuat Pythagoras bangga, dipisahkan berdasarkan warna, bahan, dan—ini bagian pentingnya—tingkat kelenturan karet bagian atas. Di sakunya, ia bisa merasakan kehadiran dingin dan menenangkan (setidaknya baginya) dari sang kerikil abu-abu.
+
+Di seberang ruangan, Bu Retno, saingan abadi Budi dalam segala hal yang melibatkan kompetisi tingkat RT (mulai dari lomba menghias gapura hingga adu cepat mengupas bawang), menatap tajam. Matanya menyipit, seolah mencoba menggunakan telepati untuk mengacaukan gradasi warna kaus kaki Budi. Rumor mengatakan Bu Retno pernah mencoba menyuap juri lomba tumpeng tahun lalu dengan rendang buatannya yang legendaris (juri tersebut kemudian dilaporkan mengalami gangguan pencernaan selama seminggu, namun menyangkal adanya kaitan).
+
+Kompetisi dimulai. Pak RT Wibowo, dengan mikrofon yang sesekali mengeluarkan bunyi mendengung seperti lebah terjebak di kaleng, memberikan instruksi yang membingungkan tentang kriteria penilaian, yang mencakup hal-hal absurd seperti "keharmonisan antara kaus kaki kiri dan kanan" dan "potensi estetika tumpukan saat dilihat dari sudut 47 derajat".
+
+Saat itulah bencana (skala kecil, tentu saja) terjadi. Budi menyadari sepasang kaus kaki motif kucing angora kesayangannya telah lenyap, digantikan oleh sepasang kaus kaki belang-belang oranye-hijau yang sangat norak, yang jelas-jelas bukan miliknya. Matanya melirik ke arah Bu Retno, yang sedang tersenyum penuh arti sambil pura-pura merapikan lipatan kaus kaki polkadotnya. Kepanikan mulai menjalar di dada Budi. Tangannya secara refleks merogoh saku, menggenggam erat kerikil abu-abu itu. Anehnya, rasa dingin batu itu sedikit menenangkannya, atau mungkin hanya mengalihkan perhatiannya dari potensi kekalahan memalukan.
+
+Sementara itu, narator cerita ini (yang kebetulan sedang menikmati secangkir teh sambil bertanya-tanya mengapa ia harus menulis tentang kaus kaki) ingin menambahkan sedikit informasi latar belakang mengenai piala tutup botol tersebut. Konon, setiap pemenang kompetisi ini akan mengalami nasib sial ringan: kehilangan satu kaus kaki secara misterius dalam waktu seminggu setelah kemenangan. Teori konspirasi bermunculan, mulai dari ulah jin penunggu Balai RT hingga sabotase antar peserta. Kebenaran, seperti biasa, jauh lebih membosankan dan sedikit berbau kayu lapuk.
+
+## Klimaks Tutup Botol dan Reaksi Kimia Tak Terduga
+
+Setelah melalui penilaian yang alot dan penuh perdebatan subjektif mengenai "jiwa" dari setiap tumpukan kaus kaki, Pak RT Wibowo akhirnya mengumumkan pemenangnya. Dengan selisih poin yang tipis (dan mungkin sedikit dipengaruhi oleh fakta bahwa juri terakhir adalah keponakan Budi), Budi Santoso dinyatakan sebagai Juara Merapikan Koleksi Kaus Kaki RT 05 Tahun Ini!
+
+Sorak-sorai (yang terdengar agak dipaksakan) membahana. Budi, dengan wajah campuran antara bangga dan bingung karena masih memikirkan nasib kaus kaki kucing angoranya, maju menerima piala tutup botol legendaris itu. Saat tangannya yang satu memegang piala yang lengket oleh lem super, tangannya yang lain masih menggenggam erat kerikil keberuntungannya di dalam saku.
+
+Dan saat itulah terjadi. Bukan ledakan dahsyat atau portal ke dimensi lain. Hanya sebuah… desisan pelan. Asap tipis berwarna keputihan mulai mengepul dari titik pertemuan antara piala dan tangan Budi (yang masih ada di dalam saku, dekat kerikil). Bau aneh mulai tercium, campuran antara asam cuka, telur busuk, dan sesuatu yang samar-samar seperti kaus kaki basah yang terlupakan di dasar keranjang cucian.
+
+Warga mulai berbisik-bisik. Bu Retno tampak puas, seolah ini adalah bukti kutukan piala itu nyata. Pak RT mulai panik, khawatir lem super murahnya menimbulkan reaksi alergi massal.
+
+Namun, di tengah kebingungan itu, sesuatu yang lain terjadi. Dari sudut-sudut Balai RT, terdengar suara berkeresek panik, diikuti oleh eksodus massal makhluk-makhluk kecil berwarna pucat yang berlarian keluar dari celah-celah dinding dan lantai kayu. Rayap. Ratusan, mungkin ribuan, rayap yang selama ini diam-diam menggerogoti fondasi bangunan itu, kini kabur tunggang langgang, jelas terusik oleh aroma neraka yang baru saja tercipta.
+
+## Epilog Rayap dan Kerikil Penyelamat
+
+Setelah beberapa saat yang canggung dan penuh bau, seorang ahli biologi amatir (yang kebetulan adalah guru IPA di SMP setempat dan hadir hanya karena istrinya ikut lomba) memberikan penjelasan. Kerikil abu-abu Budi, setelah dianalisis sekilas (dibantu cahaya senter ponsel), ternyata bukanlah kerikil biasa. Itu adalah batu baterai jam tangan alkaline model lama yang sudah bocor parah. Cairan kimia korosif dari baterai tersebut, saat bersentuhan (melalui panas tangan Budi dan kain sakunya) dengan senyawa kimia volatil dari lem super murah di piala tutup botol, menghasilkan reaksi eksotermik tak terduga yang melepaskan gas sulfurik ringan dengan aroma pembasmi serangga alami yang sangat efektif.
+
+Pak RT Wibowo ternganga. Ia baru sadar. "Kutukan" piala yang membuat pemenang kehilangan kaus kaki! Itu bukan kutukan! Itu karena rayap-rayap sialan ini telah membuat lubang-lubang kecil di lantai kayu dekat lemari penyimpanan piala. Kaus kaki para pemenang sebelumnya pasti terjatuh ke salah satu lubang itu saat mereka meletakkannya di dekat piala!
+
+Mendadak, Budi Santoso bukan lagi sekadar juara merapikan kaus kaki. Ia adalah pahlawan! Penyelamat Balai RT! Sang Maestro Batu Baterai Bocor! Warga yang tadinya mencibir kini mengelu-elukannya (kali ini lebih tulus, karena tidak ada yang mau Balai RT ambruk saat sedang senam poco-poco). Piala tutup botol itu segera dilupakan, statusnya turun dari trofi kemenangan menjadi sekadar katalisator kimia tak sengaja. Jimat kerikil Budi, benda remeh yang selalu diejek, kini menjadi pusat perhatian.
+
+Budi sendiri masih terlihat bingung, memandangi kerikil (atau lebih tepatnya, baterai bocor) di tangannya seolah baru pertama kali melihatnya. Ia hanya ingin kaus kaki kucing angoranya kembali. Bu Retno, di sisi lain, tampak semakin curiga, mungkin sudah merencanakan strategi untuk mendapatkan batu baterai bocor versinya sendiri untuk kompetisi tahun depan.
+
+Pak RT, setelah memastikan Balai RT aman dari keruntuhan struktural, mengumumkan bahwa mulai tahun depan, piala kompetisi akan diganti dengan sesuatu yang lebih praktis dan relevan: sebuah plakat kayu jati yang telah dilapisi cairan anti-rayap paling mutakhir. Hidup di RT 05 kembali normal, atau setidaknya, senormal mungkin di tempat di mana kompetisi merapikan kaus kaki dianggap sebagai acara penting dan batu baterai bocor bisa menjadi pahlawan tanpa tanda jasa.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man, Budi, awkwardly holding a trophy made of glued-together bottle caps in one hand, while his other hand, slightly smoking, holds up a dull grey pebble (leaking battery). Tiny cartoon termites are seen fleeing in panic from the base of the trophy and the surrounding floorboards of a community hall. In the background, a stout community leader (Pak RT) looks astonished, and a suspicious woman (Bu Retno) squints judgmentally. The overall mood is absurdly heroic yet mundane."

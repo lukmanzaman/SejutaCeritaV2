@@ -1,0 +1,54 @@
+# Wahana Peluncur Preferensi Pribadi
+
+## Kedatangan Seorang Birokrat Muda yang Malang
+
+Barnaby Potts menatap Perosotan Spiral Raksasa berwarna ungu neon itu dengan perasaan yang campur aduk antara mual dan kebingungan profesional. Perasaan mual mungkin karena sarapan roti lapis keju basi yang dipaksanya masuk pagi itu, tetapi kebingungan profesional jelas berasal dari tugas barunya di Departemen Tata Kelola Fasilitas Publik yang Terabaikan (DTKFPT). Sebuah departemen yang namanya saja sudah terdengar seperti lelucon birokrasi yang kelewat panjang dan mungkin memang benar adanya. Tugas pertamanya, setelah bertahun-tahun mengarsipkan keluhan tentang bunyi tetesan air dari keran yang bocor di apartemen subsidi pemerintah, adalah menyelidiki "anomali perilaku pasca-peluncuran" yang dilaporkan terjadi di Taman Harmoni Abadi. Nama taman itu sendiri adalah sebuah ironi pahit, mengingat kondisinya yang lebih mirip tempat uji coba bom skala kecil daripada surga urban.
+
+Perosotan itu, objek investigasinya, menjulang seperti cacing tanah raksasa yang sedang melakukan yoga akrobatik yang sangat ambisius. Warnanya ungu terang, jenis ungu yang biasanya hanya ditemukan pada minuman energi murah atau kaus kaki pesulap gagal. Dan yang lebih aneh lagi, pangkal perosotan itu dikelilingi oleh rumpun bunga matahari yang tingginya melampaui batas kewajaran botani, mungkin setinggi rata-rata pemain basket junior. Bunga-bunga raksasa ini, bukannya menghadap matahari seperti bunga matahari normal yang punya harga diri, malah serempak menatap ke arah perosotan dengan intensitas yang mengganggu, seolah menunggu giliran meluncur atau mungkin sedang menilai teknik pendaratan para pengunjung.
+
+"Jadi," Barnaby bergumam pada buku catatannya yang masih kosong, "Objek: Perosotan Ungu Menyala. Fitur Tambahan: Bunga Matahari Voyeuristik Raksasa." Dia merasa ini akan menjadi hari yang panjang.
+
+## Laporan-Laporan Ganjil dan Penjaga Taman Apatis
+
+Laporan yang menumpuk di mejanya (sebelum dipindahkan ke tas kerjanya yang sudah usang) memang terdengar seperti plot episode serial komedi situasi yang ditulis oleh penulis yang sedang mabuk berat. Ada laporan tentang Budi Santoso, seorang rocker gondrong penggemar musik death metal paling brutal, yang setelah satu kali meluncur, tiba-tiba terobsesi mengoleksi album lagu anak-anak tahun 80-an dan menolak memakai kaus hitam lagi. Lalu ada Ibu Retno Wulandari, aktivis vegan paling militan di kota itu, yang keesokan harinya ditemukan sedang mengantri di warung sate kambing paling terkenal sambil membawa spanduk bertuliskan "Daging adalah Teman!". Dan yang paling membingungkan, Pak Wijaya, seorang akuntan senior yang terkenal kaku dan hanya bicara jika benar-benar perlu, kini dilaporkan mulai menyapa kliennya dengan pantun spontan dan sering tertangkap basah sedang berlatih tarian salsa di ruang fotokopi.
+
+Barnaby mendekati satu-satunya figur otoritas lain yang terlihat di taman itu: seorang pria tua kurus kerontang yang sedang bersandar di sebuah sapu lidi dengan kemalasan yang nyaris artistik. Namanya Pak Suroto, penjaga taman yang menurut rumor telah bekerja di sana sejak taman itu masih berupa rawa-rawa prasejarah.
+
+"Permisi, Pak Suroto," Barnaby memulai dengan nada paling resmi yang bisa dia kerahkan. "Saya dari DTKFPT, sedang menyelidiki laporan tentang efek samping aneh dari perosotan itu." Barnaby menunjuk ke arah monster ungu tersebut.
+
+Pak Suroto memandang Barnaby, lalu ke perosotan, lalu kembali ke Barnaby, dengan kecepatan yang membuat pergerakan lempeng tektonik terlihat seperti balapan Formula 1. "Oh, yang itu," katanya datar, seolah Barnaby baru saja menanyakan jam. "Yang bikin orang jadi suka hal aneh? Biasa itu, Mas. Anggap saja semacam... kalibrasi ulang selera. Kadang berhasil, kadang sedikit melenceng."
+
+"Melenceng?" ulang Barnaby. "Seorang penggemar metal jadi suka lagu anak-anak itu bukan melenceng, Pak. Itu seperti tikungan 180 derajat di jalan tol sambil tutup mata!"
+
+Pak Suroto hanya mengangkat bahu, sebuah gerakan yang melibatkan begitu sedikit energi sehingga nyaris tak terlihat. "Yaah, selera kan dinamis, Mas. Mungkin Pak Budi itu diam-diam memang menyimpan jiwa penyanyi cilik di dalam dirinya."
+
+Barnaby memutuskan bahwa mewawancarai Pak Suroto sama produktifnya dengan mencoba mengajari ikan mas bermain catur. Dia mengalihkan perhatiannya kembali ke bunga matahari raksasa itu. Ada sesuatu yang aneh pada warnanya, bukan kuning cerah yang ceria, tapi lebih ke oranye neon yang sedikit mengancam. Dan saat seorang anak kecil dengan tawa riang meluncur menuruni perosotan ungu itu, Barnaby menyadari sesuatu: bunga-bunga itu tampak *berdengung*. Sangat samar, seperti suara lemari es tua yang sedang merenungkan makna kehidupan, tapi jelas ada. Kelopaknya juga sedikit bergetar. Ini jelas bukan perilaku bunga matahari yang normal.
+
+## Eksperimen Pribadi dan Penemuan Arsip
+
+Dengan keberanian yang didorong oleh keputusasaan profesional dan sedikit sisa kafein dari kopi paginya, Barnaby memutuskan untuk mencoba sendiri perosotan itu. Toh, bagaimana dia bisa menulis laporan yang kredibel tanpa pengalaman langsung? Dia menaiki tangga spiral yang terasa sedikit licin dan bergoyang mencurigakan, mencapai puncak, menarik napas dalam-dalam, dan meluncur.
+
+Sensasinya... biasa saja. Hanya perosotan yang cukup cepat dan berliku. Tidak ada kilatan cahaya, tidak ada suara aneh (selain dengungan bunga matahari yang kini terdengar lebih jelas dari atas), tidak ada perasaan tercerahkan atau ter-kalibrasi ulang. Dia mendarat dengan sedikit kurang anggun di tumpukan pasir di bawah. Kecewa, dia membersihkan celananya. Mungkin semua laporan itu hanya kebetulan atau imajinasi berlebihan.
+
+Malam itu, saat mencoba bersantai di apartemennya yang sempit, Barnaby tiba-tiba merasakan dorongan yang sangat kuat. Dorongan yang tidak bisa dijelaskan dan sama sekali tidak sesuai dengan karakternya yang cenderung membosankan. Dia *harus*, benar-benar *harus*, makan acar bawang bombay dalam jumlah besar sambil menonton maraton serial telenovela Meksiko berjudul "Cinta di Ladang Agave" yang dulu selalu diejeknya. Setelah menghabiskan stoples kedua acar bawang dan mulai menangis tersedu-sedu saat karakter utama, Esmeralda, dituduh mencuri alpukat langka, Barnaby sadar: perosotan itu memang melakukan sesuatu. Sesuatu yang aneh, spesifik, dan sangat personal.
+
+Keesokan harinya, dengan mata bengkak karena menangis dan napas beraroma cuka, Barnaby menggali arsip DTKFPT yang berdebu. Di antara tumpukan laporan pipa bocor dan keluhan tentang lampu jalan yang berkedip secara provokatif, dia menemukan sebuah map tipis berlabel "Proyek Resonansi Psiko-Floralis - DIBATALKAN". Isinya adalah serangkaian memo dan diagram yang tampak gila. Rupanya, beberapa dekade lalu, seorang ilmuwan eksentrik di departemen (sebelum departemen itu direduksi menjadi pengurus fasilitas terabaikan) mencoba menciptakan cara untuk "menyelaraskan preferensi publik" demi "efisiensi sosial" menggunakan kombinasi medan bio-resonansi dan flora yang dimodifikasi secara genetik. Perosotan itu adalah amplifier medan, dan bunga matahari (jenis spesial, "Helianthus Resonatus Giganteus") adalah transceiver frekuensi preferensi. Proyek itu dibatalkan karena hasilnya "terlalu berhasil secara tak terduga dan sangat tidak dapat diprediksi", yang dalam bahasa birokrasi berarti: proyek itu menjadi kacau balau dan membuat subjek uji coba mulai menginginkan hal-hal absurd.
+
+## Solusi Cair dan Akhir yang Birokratis
+
+Barnaby kembali ke taman, kini dengan teori yang jelas, meskipun terdengar gila. Perosotan memperkuat sesuatu, dan bunga matahari mengirim atau menerima frekuensi selera acak ini. Mungkin mereka menyerap "keinginan" dari atmosfer? Atau siaran radio dangdut dari warung sebelah? Pertanyaannya, bagaimana menghentikannya?
+
+Dia mencoba mematikan panel listrik lampu taman terdekat, berpikir mungkin itu sumber dayanya. Tidak ada efek. Perosotan tetap ungu menyala, bunga matahari tetap berdengung mengancam. Dia putus asa. Lalu dia teringat ucapan Pak Suroto yang paling tidak membantu: "Bunga matahari itu kadang kelihatan haus, Mas."
+
+Haus? Bunga? Itu ide paling bodoh yang pernah didengarnya. Tapi dia sudah kehabisan ide lain. Satu-satunya cairan yang dibawanya adalah sebotol besar limun bersoda rasa stroberi sisa piknik kantor yang gagal minggu lalu. Dengan perasaan konyol yang luar biasa, Barnaby mendekati rumpun bunga matahari terbesar dan menyiramkan seluruh isi botol limun ke pangkal batangnya.
+
+Reaksinya instan dan dramatis. Bunga matahari raksasa itu tampak tersedak, kelopaknya yang oranye neon bergetar hebat, lalu layu dengan kecepatan seperti adegan film time-lapse yang dipercepat. Dengungan samar itu berhenti mendadak. Lampu ungu di perosotan meredup menjadi warna lavender pucat yang tampak malu-malu. Keheningan yang aneh menyelimuti area itu, hanya dipecah oleh suara Barnaby yang terengah-engah dan aroma stroberi artifisial yang menyengat.
+
+Laporan Barnaby, yang detail menjelaskan tentang Proyek Resonansi Psiko-Floralis, efek limun pada flora hasil rekayasa genetika, dan teori tentang penyerapan preferensi acak, diterima dengan sopan oleh atasannya, lalu segera ditolak dengan memo resmi yang menyatakan temuannya "kurang memiliki dasar fiskal yang kuat untuk tindakan lebih lanjut" dan "terlalu imajinatif untuk formulir laporan standar nomor 27B/Revision 4".
+
+Perosotan Ungu ditutup sementara dengan alasan resmi "perbaikan struktural minor pada sambungan bagian tengah". Bunga matahari oranye neon raksasa diganti dengan jenis petunia biasa yang tampak bosan. Barnaby Potts dipindahkan kembali ke divisi pengarsipan keluhan keran bocor, namun kini dengan hobi baru yang membingungkan: mengoleksi perangko langka bergambar spesies jamur bioluminesen.
+
+Di Taman Harmoni Abadi, kehidupan kembali normal, atau setidaknya senormal mungkin untuk taman itu. Hanya Pak Suroto yang terlihat sesekali menyirami sebuah pot kecil di pos jaganya, yang berisi bibit tanaman yang tampak mencurigakan mirip bunga matahari oranye neon, sambil bersenandung pelan lagu tema telenovela Meksiko.
+
+---
+**Illustration:** "A ridiculously tall, neon purple spiral slide in a slightly run-down park, surrounded by giant, unnaturally orange sunflowers that are all facing the slide instead of the sun. A bewildered office worker in a cheap suit (Barnaby Potts) is cautiously pouring bright pink strawberry soda onto the base of one giant sunflower, which is visibly wilting in an exaggerated, comical manner. In the background, an old, bored-looking park keeper (Pak Suroto) leans on a broom, watching with mild amusement."

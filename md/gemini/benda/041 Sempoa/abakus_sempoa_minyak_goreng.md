@@ -1,0 +1,42 @@
+# Gesekan Manik Manik Mengubah Dunia Penggorengan
+
+## Departemen yang Sangat Diperlukan Namun Jarang Dibicarakan
+
+Di jantung ibu kota, terjepit di antara gedung pencakar langit yang berlomba menuju angkasa dan warung tenda yang gigih menolak tergusur, berdirilah sebuah bangunan berwarna krem pucat yang menampung entitas birokrasi yang sangat penting namun jarang terdengar: Direktorat Jenderal Standardisasi Viskositas Minyak Goreng Nasional, atau DJSVMGN. Namanya saja sudah cukup untuk membuat kelopak mata terasa berat dan pikiran melayang ke daftar belanjaan yang belum terbeli.
+
+Fungsi DJSVMGN, sederhananya, adalah memastikan bahwa setiap tetes minyak goreng yang diproduksi di negeri ini memiliki tingkat kekentalan yang tepat. Tidak terlalu encer sehingga membuat ikan goreng terasa seperti direbus, tidak terlalu kental sehingga menyerupai lem kayu yang enggan berpisah dari wajan. Ini adalah pekerjaan mulia, meskipun kurang glamor dibandingkan, katakanlah, meluncurkan satelit atau meresmikan jalan tol baru.
+
+Pusat operasi DJSVMGN bukanlah laboratorium canggih berisi laser dan spektrometer massa. Tidak, jantungnya adalah sebuah ruangan besar, remang-remang, yang didominasi oleh sebuah objek kolosal yang tampak seperti alat peraga dari film sejarah yang salah kostum: Sempoa Viskositas Nasional Mark IV. Ini bukan sempoa saku biasa. Ukurannya memenuhi hampir seluruh ruangan, terbuat dari kayu jati berusia ratusan tahun dan manik-manik sebesar bola boling yang terbuat dari batu giok burma asli (setidaknya itu yang tertera di plakat tembaga kecil di sudutnya).
+
+## Sang Maestro Manik Manik
+
+Operator tunggal Sempoa Viskositas Nasional Mark IV adalah Pak Hardiman. Seorang pria paruh baya dengan kumis terpangkas rapi, kacamata berbingkai tebal yang selalu melorot ke ujung hidung, dan dedikasi pada pekerjaannya yang mendekati fanatisme religius. Setiap pagi, tepat pukul 07:00, Pak Hardiman akan memasuki ruangan sempoa, mengenakan sarung tangan katun putih, dan memulai ritualnya. Dengan keanggunan seorang pianis konser dan ketelitian seorang ahli bedah saraf, ia akan menggeser manik-manik raksasa itu melintasi batang-batang kayu, menghasilkan serangkaian bunyi 'klak-klok' yang merdu dan, yang terpenting, menentukan standar viskositas minyak goreng untuk hari itu.
+
+Tidak ada yang tahu persis *bagaimana* sempoa itu bekerja. Manual operasinya, yang ditulis dalam aksara kuno pada gulungan kulit kambing, lebih menyerupai teks filsafat daripada panduan teknis. Tapi itu bekerja. Selama Pak Hardiman melakukan ritualnya, minyak goreng di seluruh negeri mengalir dengan kekentalan yang sempurna. Bu Retno, Kepala DJSVMGN yang selalu tampak di ambang krisis saraf, tahu betul untuk tidak mempertanyakan metode Pak Hardiman. "Selama keripik kentang saya renyah," sering katanya kepada Jaka, sang intern muda yang naif, "saya tidak peduli apakah dia menggunakan sempoa, ramalan cuaca, atau tarian ritual."
+
+## Bencana Bersin yang Mengguncang Fondasi Kuliner Nasional
+
+Masalah dimulai pada suatu Selasa pagi yang lembap. Musim pancaroba membawa serta serbuk sari dan virus flu, dan Pak Hardiman, meskipun dedikasinya luar biasa, hanyalah manusia biasa. Di tengah-tengah konfigurasi manik-manik yang sangat krusial untuk varian minyak goreng "Super Renyah Spesial Lebaran", sebuah bersin dahsyat meledak darinya. Itu bukan bersin biasa; itu adalah jenis bersin seismik yang bisa membuat burung-burung terbang dari pohon dan alarm mobil berbunyi.
+
+Dalam sepersekian detik yang malang itu, hembusan napas Pak Hardiman yang tak terkendali menggeser tiga manik-manik giok di baris ketujuh dari atas, dua posisi ke kiri. "Oh, tidak," gumam Pak Hardiman, wajahnya pucat pasi di balik kacamatanya. Ia segera mencoba mengembalikan manik-manik ke posisi semula, tetapi kerusakan telah terjadi. Sesuatu yang fundamental di alam semesta minyak goreng telah bergeser.
+
+Efeknya tidak langsung terasa. Namun, menjelang makan siang, laporan-laporan aneh mulai masuk. Di Medan, seorang pedagang gorengan melaporkan bahwa pisang gorengnya menyerap minyak seperti spons, menjadi lembek dan menyedihkan. Di Surabaya, koki sebuah restoran mewah mengeluh bahwa minyaknya terlalu encer, membuat *tempura*-nya matang tidak merata. Di Jakarta, seorang ibu rumah tangga menelepon saluran siaga DJSVMGN sambil menangis karena telur mata sapinya meluncur keluar wajan seperti sedang bermain seluncur es.
+
+Kekacauan melanda. Harga saham produsen minyak goreng anjlok. Tagar #MinyakAneh menjadi trending topic. Teori konspirasi bermunculan, mulai dari sabotase industri hingga pengaruh medan magnet bumi yang bergeser. Bu Retno mondar-mandir di kantornya, menggigit kukunya dan sesekali melirik foto Pak Hardiman dengan tatapan yang merupakan campuran antara kepanikan dan keinginan untuk mencekik.
+
+## Pengungkapan yang Mengubah Segalanya (Terutama Cara Anda Melihat Minyak)
+
+Jaka, sang intern, yang awalnya menganggap seluruh operasi DJSVMGN sebagai lelucon birokrasi yang berlebihan, mulai curiga. Dia melihat rekaman CCTV (yang secara mengejutkan berfungsi) saat Pak Hardiman bersin. Dia mencocokkan waktu insiden itu dengan gelombang pertama laporan minyak aneh. Dia kemudian melakukan sesuatu yang tidak terpikirkan oleh siapa pun di DJSVMGN selama bertahun-tahun: dia mencoba membaca manual sempoa.
+
+Setelah berjam-jam berjuang dengan aksara kuno dan diagram yang membingungkan, dibantu oleh aplikasi terjemahan eksperimental dan banyak kopi, Jaka menemukan sebuah catatan kaki kecil di halaman terakhir. Catatan itu, yang diterjemahkan secara kasar, berbunyi: "Penting: Konfigurasi manik-manik tidak *mengukur* viskositas yang ada, melainkan *menetapkan* frekuensi harmonik sub-resonansi yang menginstruksikan molekul trigliserida dalam radius 2.500 kilometer untuk mengatur diri mereka ke tingkat kekentalan yang diinginkan. Hindari bersin di dekat perangkat."
+
+Jaka ternganga. Sempoa itu bukan alat ukur. Itu adalah... pemancar. Semacam remote control kosmik untuk kekentalan minyak goreng. Pak Hardiman bukanlah seorang kalkulator; dia adalah seorang DJ molekuler. Bersinnya telah mengubah 'playlist' molekuler nasional, menciptakan kekacauan di setiap wajan dari Sabang sampai Merauke.
+
+Dengan penemuan ini, Jaka berlari ke kantor Bu Retno, yang saat itu sedang mencoba menenangkan Menteri Perindustrian di telepon sambil menahan keinginan untuk melempar stapler ke dinding. Setelah Jaka menjelaskan temuannya, keheningan canggung menyelimuti ruangan, hanya dipecahkan oleh suara Bu Retno yang perlahan meletakkan gagang telepon. "Jadi," katanya pelan, "selama ini kita tidak menstandardisasi... kita menyetel?"
+
+Perlombaan melawan waktu dimulai. Pak Hardiman, Jaka, dan Bu Retno (yang sekarang terlihat sepuluh tahun lebih tua) bekerja sama, menggunakan diagram dari manual kuno dan ingatan Pak Hardiman yang sedikit terguncang, untuk mengembalikan manik-manik ke konfigurasi pra-bersin yang benar. Setelah beberapa jam tegang yang dipenuhi bunyi 'klak-klok' panik dan sesekali isak tangis Bu Retno, sempoa itu akhirnya kembali ke pengaturan semula.
+
+Perlahan, laporan mulai berbalik. Gorengan kembali renyah. Minyak kembali berperilaku normal. Krisis nasional berhasil dihindari, berkat keberanian seorang intern, ketelitian (dan bersin) seorang operator sempoa, dan penemuan bahwa fisika kuantum ternyata berperan penting dalam pembuatan bakwan yang sempurna. DJSVMGN kembali ke rutinitasnya, meskipun sekarang dengan kebijakan baru: semua personel diwajibkan memakai masker N95 di dalam radius lima puluh meter dari Sempoa Viskositas Nasional Mark IV. Dan Pak Hardiman? Dia sekarang selalu membawa obat anti-alergi dosis tinggi, untuk jaga-jaga. Karena stabilitas penggorengan nasional bergantung padanya.
+
+---
+**Illustration:** "A vast, dimly lit room dominated by a ridiculously oversized wooden abacus with jade beads the size of bowling balls. A small, bespectacled man in a pristine white lab coat and cotton gloves (Pak Hardiman) is frozen mid-sneeze, sending a few giant beads flying comically off their rods. In the background, a stressed-looking woman in a business suit (Bu Retno) throws her hands up in despair, while a young intern (Jaka) stares wide-eyed at an ancient scroll covered in bizarre diagrams and glowing molecular structures resembling fried snacks. The style should be detailed yet absurdly bureaucratic and slightly retro-tech."

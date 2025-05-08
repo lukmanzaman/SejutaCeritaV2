@@ -1,0 +1,38 @@
+# Petualangan Kertas yang Terjepit Nasib
+
+## Krisis Alat Tulis Tingkat Kotamadya
+
+Semua berawal dari staples. Bukan sembarang staples, tentu saja. Ini adalah staples *emas* 24 karat, edisi kolektor terbatas, yang secara pribadi saya, Barnaby Putterman, Arsiparis Junior Urusan Dokumen Kurang Penting Namun Berpotensi Menjadi Penting Suatu Hari Nanti, pesan khusus dari sebuah katalog di negara yang namanya sulit diucapkan dan ongkos kirimnya lebih mahal dari staplesnya sendiri. Kegunaannya? Untuk menjilid salinan ketiga dari notulen rapat komite perencanaan pembangunan air mancur baru – dokumen yang, saya yakini, akan menjadi artefak krusial bagi peradaban masa depan yang ingin memahami mengapa air mancur di alun-alun kota kita berbentuk seperti brokoli raksasa yang sedang bersin.
+
+Masalahnya, kotak berisi seribu keping kilauan kecil nan agung itu lenyap. Hilang. Menguap dari meja saya yang biasanya tertata dengan presisi geometris yang akan membuat seorang ahli matematika menitikkan air mata haru. Dan yang lebih parah, "Si Penjepit Kebenaran"—stapler kesayangan saya, model ergonomis Swedia yang mampu menjilid hingga 50 lembar kertas HVS 80gsm tanpa mengeluh—turut serta dalam konspirasi penghilangan ini. Ini bukan sekadar kehilangan alat tulis; ini adalah serangan terhadap fondasi keteraturan birokrasi!
+
+Pikiran saya langsung melayang ke daftar tersangka. Ada Pak Joko, petugas kebersihan yang selalu bersiul fals saat menyapu dekat meja saya, mungkin sebagai taktik pengalihan perhatian. Atau Bu Retno, Kepala Arsip, yang tatapannya selalu menyiratkan kecemburuan laten setiap kali saya memoles Si Penjepit Kebenaran dengan kain mikrofiber khusus. Bahkan Walikota Sudarman, yang pidato pembukaan festival kulinernya minggu lalu butuh tiga kali isi ulang staples biasa untuk dijilid, tidak luput dari radar kecurigaan saya. Mungkin beliau menginginkan kekuatan jilid superior Si Penjepit Kebenaran untuk pidato berikutnya tentang pentingnya efisiensi anggaran sambil meresmikan patung perunggu dirinya sendiri.
+
+## Ekspedisi ke Beton Agung
+
+Pencarian saya dimulai dari lorong-lorong kantor arsip yang berbau debu dan keputusasaan, melewati tumpukan dokumen yang nasibnya lebih tidak pasti dari ramalan cuaca. Nihil. Si Penjepit Kebenaran dan muatan emasnya tidak ditemukan di antara map-map berwarna beige yang monoton. Logika (atau mungkin kepanikan) menuntun saya keluar, menuju jantung kota: Alun-alun Merdeka, tempat Monumen Persatuan Bangsa berdiri menjulang seperti tanda seru raksasa yang mengingatkan semua orang untuk... yah, bersatu, mungkin?
+
+Hari ini adalah hari peringatan pendirian monumen tersebut, sebuah acara tahunan yang melibatkan pidato panjang, paduan suara anak-anak yang sedikit fals, dan pelepasan balon yang pasti akan menyangkut di antena TV warga. Persiapan sedang berlangsung kacau balau. Petugas dekorasi, dengan tingkat kompetensi yang meragukan, berusaha memasang spanduk "Dirgahayu Persatuan!" menggunakan gulungan selotip coklat murahan. Hati saya mencelos. Selotip? Untuk acara sepenting ini? Di mana standar profesionalisme? Di mana keindahan jepitan staples yang rapi dan tegas?
+
+Saya mengamati kerumunan dengan mata setajam elang (yang mungkin baru saja kehilangan kacamatanya). Seorang bocah cilik tertawa cekikikan sambil melemparkan sesuatu yang berkilauan ke udara. Jantung saya berdegup kencang. Emas? Bukan, hanya kancing seragam sekolahnya yang lepas. Di sudut lain, seorang aktivis berambut gimbal sedang menempelkan poster "Hentikan Pemborosan Kertas!" ke badan monumen menggunakan lem kanji buatan sendiri yang menetes-netes. Ironi situasi ini begitu kental, hampir bisa dijilid. Tapi tidak ada tanda-tanda stapler saya.
+
+## Wahyu di Ketinggian
+
+Saat itulah saya melihatnya. Di puncak monumen, di antara ukiran elang simbolik dan antena penangkal petir, sesuatu berkilau tertimpa sinar matahari sore. Kilauan yang familier. Kilauan *emas*. Tanpa pikir panjang, mengabaikan larangan "Dilarang Memanjat" yang ditulis dengan spidol permanen yang mulai luntur, saya menyelinap ke tangga darurat di bagian belakang monumen. Tangga itu berderit seperti sedang menceritakan kisah sedih tentang karat dan pengabaian. Petugas keamanan? Sedang asyik menyeruput teh botol di pos jaga, mungkin merenungkan makna persatuan atau sekadar menunggu jam pulang.
+
+Dengan napas terengah-engah dan lutut gemetar (lebih karena takut ketinggian daripada semangat patriotik), saya mencapai puncak. Pemandangan kota terhampar di bawah, tapi mata saya hanya tertuju pada satu hal. Di sana, di ceruk kecil dekat kepala sang elang batu, tergeletak Si Penjepit Kebenaran. Tergeletak begitu saja, seolah habis digunakan untuk keperluan sepele, seperti... menahan ranting?
+
+Dan di sebelahnya... oh, pemandangan itu akan menghantui mimpi-mimpi arsiparis saya selamanya. Seekor merpati gemuk berwarna abu-abu kusam sedang sibuk menata sarangnya. Bahan bangunannya terdiri dari ranting kering, beberapa helai rumput liar, serpihan koran bekas, dan—saya harus menahan diri untuk tidak pingsan—seluruh isi kotak staples emas 24 karat edisi kolektor terbatas saya! Berkilauan mewah di antara material rendahan lainnya. Merpati itu, sang arsitek tak diundang, mematuk-matuk sebatang staples emas, mencoba menyelipkannya di antara dua ranting dengan ketelitian yang biasanya saya cadangkan untuk melubangi dokumen penting. Stapler saya rupanya digunakan sebagai penahan angin sementara.
+
+## Negosiasi Antar Spesies dan Epilog yang Terjepit
+
+"Permisi," kata saya kepada merpati itu, dengan suara serak. "Itu... itu properti milik pemerintah kota, bisa dibilang."
+
+Merpati itu memiringkan kepalanya, menatap saya dengan mata hitam kecilnya yang kosong, seolah berkata, "Pemerintah kota mana yang peduli pada sarang saya?" Ia lalu ber-kukur-kukur pelan, yang saya terjemahkan sebagai penolakan sopan namun tegas.
+
+Terjadilah pergulatan singkat nan absurd di puncak monumen kebanggaan kota. Saya, seorang arsiparis junior, melawan seekor merpati urban demi sebuah stapler dan tumpukan logam mulia kecil. Ada kepakan sayap, bulu beterbangan, dan beberapa kali saya nyaris kehilangan keseimbangan. Akhirnya, dengan manuver cerdik (atau mungkin hanya keberuntungan), saya berhasil merebut kembali Si Penjepit Kebenaran. Namun, staples emas itu sudah menjadi bagian tak terpisahkan dari struktur sarang mewah sang merpati. Mungkin sarang termahal dalam sejarah perburungan kota ini.
+
+Saya turun kembali ke bumi pertiwi alun-alun, memeluk Si Penjepit Kebenaran erat-erat, tetapi hati saya terasa kosong tanpa kilauan emas di dalamnya. Upacara peringatan dimulai. Walikota berpidato (kali ini dijilid dengan staples biasa, saya perhatikan dengan getir), paduan suara bernyanyi, balon dilepaskan. Tak seorang pun menyadari drama kecil yang baru saja terjadi ratusan kaki di atas kepala mereka. Kecuali, mungkin, seekor merpati yang kini tidur di atas tumpukan emas, mungkin bermimpi tentang cacing atau supremasi unggas atas alat tulis kantor. Hidup memang kadang terasa seperti dokumen yang salah jilid.
+
+---
+**Illustration:** "A comical scene atop a large, grey stone monument. A flustered man in slightly-too-formal office attire (Barnaby Putterman) is awkwardly trying to retrieve a stapler from a large pigeon sitting proudly on a nest. The nest is ridiculously adorned with thousands of tiny, shiny gold staples, glittering in the sunlight. The city stretches out below. Barnaby has a look of desperate exasperation, while the pigeon looks completely unfazed, perhaps even smug."

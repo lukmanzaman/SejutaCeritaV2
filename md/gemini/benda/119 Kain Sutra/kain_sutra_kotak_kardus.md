@@ -1,0 +1,52 @@
+# Lipatan Takdir Dalam Kardus Bekas
+
+### Babak Pertama: Di Mana Sebuah Instruksi Lebih Rumit Daripada Manual Perakitan Lemari Pakaian Bahasa Asing
+
+Barnaby Buttercup adalah pria yang menyukai keteraturan. Bukan sekadar menyukai, ia memujanya. Kaus kakinya diurutkan berdasarkan gradasi warna dan tingkat keausan tumit. Remah roti di mejanya akan menyebabkan krisis mikro yang memerlukan intervensi segera dengan penyedot debu genggam yang memiliki tiga tingkat daya isap berbeda. Jadi, ketika sebuah paket misterius tiba di depan pintunya—sebuah paket yang dibungkus kertas cokelat standar tanpa alamat pengirim yang jelas, hanya cap pos samar dari kota yang namanya terdengar seperti kombinasi acak konsonan—Barnaby merasa sedikit terusik.
+
+Di dalam paket itu ada dua benda. Yang pertama adalah selembar kain. Tapi ini bukan kain sembarangan. Ini adalah sutra jenis *Sericum Magnificum Ultimum*, spesies ulat sutra langka yang konon hanya makan kelopak bunga mawar yang disiram dengan embun pagi pegunungan Himalaya dan dibelai oleh angin sepoi-sepoi yang membisikkan puisi cinta abad pertengahan. Kain itu berkilauan dengan cahaya yang seolah berasal dari dimensi lain (meskipun Barnaby, sebagai orang yang sangat logis, menolak kemungkinan itu dan menganggapnya sebagai efek pencahayaan yang sangat bagus di apartemennya yang remang-remang). Kelembutannya membuat kapas terasa seperti amplas kasar. Warnanya adalah perpaduan antara matahari terbenam di Mars dan mata seekor kucing Persia yang sedang jatuh cinta. Singkatnya, kain itu sangat, sangat mewah dan mungkin berharga lebih mahal dari seluruh isi apartemen Barnaby, termasuk Barnaby sendiri jika ia memutuskan untuk menjual organ tubuhnya di pasar gelap (sebuah opsi yang ia pertimbangkan sebentar saat tagihan listrik datang bulan lalu).
+
+Benda kedua adalah selembar kertas instruksi yang diketik dengan mesin tik tua yang tampaknya salah satu tombolnya sedikit miring. Instruksinya singkat, membingungkan, dan sangat spesifik:
+
+1.  Bawa Kain Sutra *Sericum Magnificum Ultimum* (selanjutnya disebut "Aset Berharga") ke Gudang Penyimpanan Mandiri "Pelican Kabur", yang terletak di belakang pabrik biskuit anjing tua di Distrik Industri Nomor 7 (Abaikan bau aneh. Itu normal. Mungkin).
+2.  Temukan Unit Penyimpanan Nomor 3B-Alpha-Parakeet. Kunci ada di bawah pot kaktus palsu ketiga dari kiri di lobi (Kaktus yang terlihat paling menyedihkan. Anda akan tahu saat melihatnya).
+3.  Di dalam unit, cari Kotak Kardus Spesifik (selanjutnya disebut "Wadah Final"). Deskripsi Wadah Final: Ukuran standar pengiriman sepatu bot musim dingin, merek "DurablePak", sedikit penyok di sudut kiri atas, ada noda samar berbentuk seperti negara bagian Idaho, dan memiliki aroma samar seperti kapur barus dan kekecewaan. JANGAN gunakan kotak kardus lain. Ini penting. Sangat penting. Lebih penting dari, katakanlah, mengingat hari ulang tahun pasangan Anda.
+4.  Masukkan Aset Berharga ke dalam Wadah Final dengan hati-hati. Lipat dengan metode KonMari vertikal, lalu gulung searah jarum jam sebanyak tiga kali.
+5.  Tutup Wadah Final. Rekatkan dengan selotip bening standar, tiga lapis menyilang.
+6.  Tinggalkan Wadah Final di tengah ruangan unit penyimpanan. Kunci kembali unit tersebut. Letakkan kunci kembali di bawah kaktus palsu yang sama.
+7.  Pulanglah. Bayaran Anda akan ditransfer secara anonim ke rekening bank Anda dalam 24 jam kerja intergalaksi (atau setara waktu Bumi, kurang lebih). Jangan bertanya. Jangan mencari tahu. Anggap saja Anda baru saja melakukan pelayanan publik yang sangat aneh.
+
+Barnaby membaca instruksi itu tiga kali. Otaknya yang terstruktur rapi mencoba memproses absurditas situasi tersebut. Sutra paling berharga di dunia dimasukkan ke dalam kotak kardus bekas yang bau kapur barus? Di gudang penyimpanan di belakang pabrik biskuit anjing? Mengapa? Untuk tujuan apa? Apakah ini semacam lelucon rumit? Atau tes inisiasi untuk perkumpulan rahasia para kolektor barang aneh?
+
+Namun, jumlah bayaran yang disebutkan (di bagian catatan kaki yang hampir tidak terbaca) cukup untuk melunasi hipoteknya dan membeli penyedot debu genggam generasi terbaru dengan lima tingkat daya isap. Jadi, dengan sedikit keraguan dan banyak kebingungan, Barnaby melipat sutra itu dengan hati-hati (walaupun ia tidak yakin metode KonMari vertikal itu apa, jadi ia hanya melipatnya dengan sangat rapi), memasukkannya ke dalam tas jinjing berlapis beludru (yang biasanya ia gunakan untuk membawa bekal makan siangnya), dan menuju Distrik Industri Nomor 7.
+
+### Bagian Kedua: Perburuan Kardus yang Secara Statistik Meragukan
+
+Gudang Penyimpanan Mandiri "Pelican Kabur" ternyata lebih menyedihkan daripada namanya. Bangunan itu tampak seperti seseorang mencoba membangun bunker kiamat tapi kehabisan dana di tengah jalan dan memutuskan untuk menyewakannya sebagai ruang penyimpanan. Lobinya remang-remang, berdebu, dan memang, di sudut ruangan, berjajar pot-pot kaktus palsu yang terlihat sangat sedih. Kaktus ketiga dari kiri tampak begitu putus asa hingga Barnaby hampir ingin menepuk duri plastiknya dan berkata, "Tidak apa-apa, Sobat." Di bawahnya, seperti yang dijanjikan, ada sebuah kunci berkarat.
+
+Unit 3B-Alpha-Parakeet terletak di koridor panjang yang diterangi lampu neon berkedip yang mengeluarkan suara mendengung seperti lebah sekarat. Udara di dalamnya terasa pengap, campuran antara debu, kelembapan, dan ya, aroma samar biskuit anjing. Barnaby membuka pintu unit dengan kunci berkarat itu.
+
+Isi unit itu... mengecewakan sekaligus menakutkan. Ruangan kecil itu dipenuhi tumpukan kotak kardus. Bukan hanya beberapa tumpukan. Tapi tumpukan setinggi langit-langit, memenuhi hampir seluruh ruang. Ratusan, mungkin ribuan, kotak kardus berbagai ukuran dan tingkat kerusakan. Semuanya tampak kurang lebih sama: cokelat, berdebu, dan anonim.
+
+"Wadah Final," gumam Barnaby, membaca kembali deskripsi di instruksi. Ukuran sepatu bot musim dingin, merek "DurablePak", penyok di kiri atas, noda Idaho, bau kapur barus dan kekecewaan. Mencari satu kotak spesifik di tumpukan ini seperti mencari jarum di tumpukan jerami, jika jerami itu terbuat dari kardus dan jarumnya juga terbuat dari kardus dengan sedikit perbedaan minor.
+
+Barnaby, didorong oleh prospek penyedot debu baru dan keteraturan finansial, mulai bekerja. Ia memeriksa kotak demi kotak. DurablePak? Cek. Ukuran sepatu bot? Cek. Penyok? Banyak yang penyok. Noda Idaho? Ini bagian yang sulit. Ada noda berbentuk Florida, Texas, bahkan satu yang mirip wajah Elvis Presley, tapi Idaho sangat sulit ditemukan. Dan bau? Semuanya berbau debu dan keputusasaan generik.
+
+Jam-jam berlalu. Barnaby memeriksa ratusan kotak. Ia mulai mengembangkan teori konspirasi. Mungkin tidak ada Wadah Final. Mungkin ini adalah eksperimen psikologis untuk melihat berapa lama seseorang akan mencari kotak kardus tak berguna sebelum menyerah dan mempertanyakan pilihan hidupnya. Mungkin sutra itu sendiri adalah ilusi, produk dari halusinasi akibat menghirup terlalu banyak debu gudang.
+
+Tepat ketika ia hampir menyerah dan memutuskan untuk menggunakan kotak terdekat yang cukup mirip (dan berharap siapapun yang memberinya tugas ini tidak terlalu teliti), matanya menangkap sesuatu. Di sudut terjauh, di bawah tumpukan kotak yang berisi mainan tiup kempes dan koleksi perangko Monako yang tidak lengkap, ada sebuah kotak. DurablePak. Ukuran sepatu bot. Penyok di kiri atas. Dan di sisinya, samar tapi pasti, ada noda cokelat yang, jika Anda memicingkan mata dan memiliki imajinasi geografis yang cukup baik, memang mirip garis besar negara bagian Idaho. Barnaby mendekat dan mengendusnya. Ya Tuhan. Kapur barus. Dan sesuatu yang samar, menyedihkan, seperti harapan yang pupus. Itu dia. Wadah Final.
+
+### Konklusi yang Agak Mengecewakan, Sejujurnya
+
+Dengan tangan gemetar karena kelelahan dan kelegaan yang aneh, Barnaby mengeluarkan sutra *Sericum Magnificum Ultimum* dari tas beludrunya. Kain itu tampak hampir menghina berada di lingkungan yang begitu kumuh. Dengan hati-hati, ia melipatnya (masih ragu dengan metode KonMari) dan menggulungnya tiga kali searah jarum jam. Ia memasukkan gulungan sutra itu ke dalam Wadah Final. Rasanya salah. Seperti memasukkan mahkota permata ke dalam tempat sampah daur ulang.
+
+Ia menutup kotak itu, merekatkannya dengan selotip bening (tiga lapis menyilang, sesuai instruksi), dan meletakkannya di tengah lantai unit yang kosong (setelah menyingkirkan beberapa debu kelinci seukuran kelinci sungguhan). Ia mengunci pintu, mengembalikan kunci ke bawah kaktus yang tampak semakin sedih, dan meninggalkan Gudang Penyimpanan Mandiri "Pelican Kabur" tanpa menoleh ke belakang. Bau biskuit anjing dan kekecewaan menempel di pakaiannya.
+
+Keesokan harinya, sejumlah besar uang secara misterius muncul di rekening banknya. Tidak ada pesan, tidak ada penjelasan. Barnaby membeli penyedot debu baru itu. Lima tingkat daya isap. Sangat memuaskan.
+
+Ia tidak pernah tahu mengapa ia harus memasukkan sutra termahal di dunia ke dalam kotak kardus bekas di gudang terlantar. Mungkin itu adalah bagian dari rantai pasokan klandestin untuk miliarder eksentrik yang suka barang mewahnya datang dalam kemasan yang paling tidak mencolok. Mungkin kotak itu adalah semacam artefak kuno yang hanya bisa diaktifkan oleh sentuhan sutra *Sericum Magnificum Ultimum*. Mungkin itu hanya permintaan iseng dari seseorang dengan terlalu banyak waktu dan uang.
+
+Barnaby tidak peduli. Apartemennya sekarang bebas remah roti, dan ia punya cerita aneh untuk diceritakan di pesta (jika ia pernah diundang ke pesta). Kadang-kadang, saat ia menyedot debu di bawah sofa, ia bertanya-tanya apa yang terjadi pada kotak itu. Tapi kemudian ia akan menemukan sehelai benang yang tidak pada tempatnya, dan pikiran tentang sutra dan kardus akan menguap, digantikan oleh kebutuhan mendesak akan keteraturan. Dunia mungkin tidak masuk akal, tapi setidaknya karpetnya bisa bersih sempurna. Dan bagi Barnaby Buttercup, itu sudah cukup. Mungkin.
+
+---
+**Illustration:** "A ridiculously meticulous man, Barnaby Buttercup, wearing a perfectly ironed but slightly dusty suit, is shown meticulously folding an absurdly shimmering, opalescent silk cloth using a geometry protractor inside a dimly lit, grimy self-storage unit packed floor-to-ceiling with identical, battered cardboard boxes. One specific box, labeled 'Wadah Final' with a crudely drawn map of Idaho stained on it, sits expectantly on the floor. A single, depressed-looking fake cactus is visible just outside the unit door under a flickering fluorescent light."

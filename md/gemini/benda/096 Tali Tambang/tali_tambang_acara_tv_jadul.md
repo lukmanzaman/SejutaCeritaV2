@@ -1,0 +1,50 @@
+# Kompetisi Tarik Ulur Realitas
+
+### Sebuah Penemuan di Lorong Waktu Pasar Loak
+
+Budi Santosa adalah pria yang hidupnya diatur oleh spreadsheet. Setiap detik terjadwal, setiap kalori terhitung, bahkan helaan napasnya tampak mengikuti metronom internal yang membosankan. Suatu Sabtu pagi, dalam sebuah penyimpangan jadwal yang nyaris menyebabkan sistem sarafnya *error*, Budi tersesat ke bagian paling berdebu di pasar loak—sebuah area yang tampaknya lebih banyak dihuni oleh tungau daripada manusia. Di sanalah, terjepit di antara kaki palsu manekin dan tumpukan majalah gosip era Orde Baru, dia melihatnya: sebuah gulungan tali tambang.
+
+Ini bukan tali tambang biasa yang mungkin Anda gunakan untuk mengikat kambing atau, dalam keadaan darurat, improvisasi jemuran. Tali ini berwarna ungu terang yang memusingkan, dihiasi bintik-bintik oranye neon yang seolah berdenyut samar. Ketika Budi menyentuhnya, rasanya aneh—kenyal namun padat, dingin namun seperti menyimpan kehangatan laten, mirip sensasi memegang jeli rasa anggur yang sedang sedikit kesal karena tidak jadi dimakan.
+
+Penjualnya, Pak Karman, seorang pria tua dengan kumis yang tumbuh menentang hukum fisika dan memakai kacamata yang salah satu lensanya adalah dasar botol soda, hanya mendengus ketika ditanya asal-usul tali itu. "Oh, yang ungu itu?" katanya, sambil mengorek telinga dengan kunci Inggris kecil. "Peninggalan studio TV lama. Dulu dipakai buat acara... apa ya namanya... 'Genggam Erat Asa', kayaknya. Konon katanya, bikin yang megang jadi lebih... *optimis*." Pak Karman mengucapkan kata 'optimis' seolah itu adalah penyakit menular yang langka. Budi, yang konsep optimismenya terbatas pada kemungkinan laporannya selesai lima menit sebelum tenggat waktu, merasa tertarik secara irasional. Dia membelinya seharga tiga lembar uang kertas bergambar pahlawan yang tampak sama bingungnya dengan Budi.
+
+### Ketika Jadwal Mulai Mengalami Distorsi
+
+Membawa pulang tali ungu itu adalah awal dari keretakan halus dalam realitas Budi yang terstruktur rapi. Spreadsheet-nya mulai menunjukkan anomali—angka-angka tampak menari salsa, rumus-rumus menolak bekerja sama. Jadwal paginya kacau balau ketika dia tanpa sadar menghabiskan dua puluh menit mencoba mengikat dasinya dengan simpul pelaut yang rumit, sebuah keterampilan yang tidak pernah dia pelajari.
+
+Lebih aneh lagi, dunia di sekelilingnya mulai tampak berbeda. Warna-warna sedikit memudar, seolah dilihat melalui filter sepia permanen seperti di sinetron-sinetron keluarga yang tayang pukul tujuh malam di era televisi tabung. Di tengah rapat dewan direksi yang sangat penting membahas fluktuasi pasar kuartal ketiga, Budi tiba-tiba berdiri dan berseru, "Jawaban Anda... SALAH! Silakan coba lagi setelah jeda iklan!" diikuti kedipan mata teatrikal yang membuat CEO tersedak kopinya.
+
+Tetangganya, Bu Laksmi, seorang wanita pensiunan yang mendedikasikan sisa hidupnya untuk memata-matai aktivitas kompleks apartemen dari balik tirai renda jendela dapurnya, melaporkan kepada ketua RT (melalui surat resmi bersampul coklat) bahwa dia melihat Budi pada pukul 2 pagi mencoba melakukan adu tarik tambang yang sengit melawan tiang listrik di depan gedung. Menurut Bu Laksmi, tiang listrik itu tampak tidak terkesan.
+
+### Misi Pencarian Episode yang Hilang
+
+Budi, menyadari bahwa kewarasannya sedang ditarik ke arah yang sangat tidak efisien oleh seutas tali ungu, memutuskan untuk melakukan sesuatu yang tidak ada dalam spreadsheet-nya: investigasi. Berbekal kata kunci "Genggam Erat Asa" dan secangkir kopi instan yang terlalu manis, dia menyelami kedalaman internet yang paling aneh. Dia menemukan forum daring usang bernama "Pecinta Nostalgia TV Kabel Analog" di mana anggotanya masih berdebat tentang akhir cerita serial silat tahun 80-an.
+
+Informasi yang didapat samar-samar. 'Genggam Erat Asa' adalah acara permainan fisik yang tayang singkat di stasiun TV lokal yang sudah lama bangkrut, "Citra Pelangi Televisi" (CPTV), terkenal karena logonya yang berupa pelangi dengan warna yang secara matematis mustahil. Acara itu dibatalkan mendadak setelah beberapa episode karena "insiden teknis yang melibatkan properti dan tingkat antusiasme peserta yang tidak terduga."
+
+Pencarian Budi membawanya ke arsip mikrofilm perpustakaan kota, dijaga oleh seorang pustakawan tua bernama Pak Seno yang berkomunikasi secara eksklusif melalui serangkaian batuk sandi yang rumit (batuk pendek dua kali berarti "ya", batuk panjang menggelegar berarti "toilet di ujung koridor"). Setelah sesi batuk-batuk yang menegangkan, Budi menemukan artikel koran vergeelde tentang pembatalan acara tersebut, menyebutkan "efek psikologis tak terduga pada pemirsa dan kru".
+
+Akhirnya, petunjuk mengarah ke sebuah gudang reyot di pinggiran kota, bekas penyimpanan aset CPTV. Di dalamnya, di antara tumpukan kostum badut yang berjamur dan kamera Betacam seberat bayi badak, Budi menemukan harta karunnya: sebuah kaset Betamax dengan label tulisan tangan yang panik: "Genggam Erat Asa - Eps. Final - DILARANG KERAS DITAYANGKAN KEMBALI!!!" Di dekatnya, tergeletak sebuah buku catatan produksi lusuh. Budi membukanya pada halaman yang ditandai dengan noda kopi kuno. Tertulis: *Properti #7 - Tali Euforia Ungu/Oranye. Peringatan: Dapat menyebabkan koneksi empatik residual dengan konsep abstrak yang dilombakan. Gunakan dengan risiko ditanggung kru.* Di ujung tali tambang ungu miliknya, samar-samar terlihat logo pelangi mustahil CPTV yang mulai pudar.
+
+### Kebenaran yang Lebih Absurd dari Fiksi
+
+Dengan susah payah (melibatkan tawar-menawar sengit dengan seorang kolektor barang antik eksentrik untuk meminjam pemutar Betamax satu-satunya yang masih berfungsi di kota, dengan jaminan koleksi lengkap tutup botol limun edisi terbatas miliknya), Budi akhirnya memutar kaset terkutuk itu.
+
+Apa yang dilihatnya melampaui segala ekspektasi absurdnya. 'Genggam Erat Asa' bukanlah sekadar acara permainan fisik biasa. Para kontestan, dengan senyum tegang dan keringat bercucuran, memang melakukan tarik tambang. Tapi lawan mereka bukanlah tim lain. Lawan mereka adalah... konsep. Papan skor elektronik menampilkan nama-nama seperti: "Tim Merah vs. KERAGUAN DIRI", "Tim Biru vs. INFLASI TAK TERKENDALI", "Babak Bonus: Tarik Tambang Melawan RASA MALU SETELAH LUPA ULANG TAHUN PASANGAN". Tali ungu berbintik oranye itu adalah medianya, sebuah konduktor aneh yang entah bagaimana memanifestasikan konsep-konsep ini menjadi kekuatan fisik yang harus dilawan.
+
+Episode final yang tidak tayang itu menunjukkan kekacauan total. Seorang kontestan, setelah kalah melawan "KEINGINAN MEMBELI BARANG DISKON YANG TIDAK DIBUTUHKAN", tiba-tiba mulai memborong semua properti studio, termasuk pot kaktus palsu dan rambut palsu pembawa acara. Yang lain, yang menang melawan "KETAKUTAN AKAN KOMITMEN", langsung melamar kameramen di tempat.
+
+Budi akhirnya mengerti. Tali itu bukanlah peningkat optimisme. Tali itu adalah antena empatik residual, menyerap sisa-sisa energi absurd dari pertarungan konseptual tersebut. Siapa pun yang memegangnya akan secara acak 'terhubung' dan tanpa sadar 'bertanding' melawan konsep-konsep sisa itu dalam kehidupan sehari-hari. Filter sepia? Dia sedang melawan 'Nostalgia yang Berlebihan'. Jargon kuis saat rapat? Melawan 'Dorongan untuk Selalu Tampak Pintar'. Tarik tambang melawan tiang listrik? Itu jelas pertarungannya melawan 'Kekakuan Struktural Masyarakat Modern', atau mungkin hanya 'Kekesalan Karena Internet Lambat'.
+
+### Pertandingan Final Melawan Keseriusan
+
+Menghancurkan tali itu tampak mustahil. Bahannya terasa seperti campuran serat harapan palsu, nilon industri, dan sedikit kekecewaan metafisik. Budi menyadari satu-satunya cara untuk menetralkannya adalah dengan 'memenangkan' pertandingan terakhir melawan konsep paling kuat yang masih tersimpan di dalamnya, konsep yang mungkin menjadi inti dari masalah Budi sendiri: 'Kecenderungan untuk Menganggap Segalanya Terlalu Serius'.
+
+Bagaimana cara melawan konsep seperti itu dengan tarik tambang? Budi, dalam momen inspirasi yang sama sekali tidak terjadwal, memutuskan untuk melakukan hal paling tidak serius yang bisa dia pikirkan. Keesokan paginya, pada puncak jam sibuk, Budi menggelar pesta teh dadakan di tengah perempatan jalan paling padat di kota. Dia menggunakan tali ungu itu, bukan untuk menarik, tapi sebagai garis pembatas elegan untuk area pikniknya, lengkap dengan taplak meja kotak-kotak, teko porselen (yang dia pinjam dari Bu Laksmi dengan janji akan melaporkan setiap gerakan mencurigakan di lorong lantai tiga), dan setumpuk biskuit jahe.
+
+Kekacauan pun terjadi, tetapi bukan kekacauan yang marah. Pengemudi berhenti, bukan karena macet, tapi karena kebingungan murni. Klakson tidak berbunyi karena marah, tapi lebih seperti pertanyaan musikal yang bingung. Beberapa pengendara motor bahkan turun dan bertanya apakah tehnya masih hangat. Entah bagaimana, tingkat absurditas dan ketidakseriusan absolut dari situasi itu berhasil 'menguras' energi terakhir dari tali tersebut. Warnanya memudar menjadi ungu kusam yang menyedihkan, dan bintik oranyenya padam.
+
+Budi kembali ke kehidupan normalnya, atau setidaknya versi normal yang sedikit lebih longgar. Spreadsheet-nya masih rapi, tapi sekarang ada kolom tambahan untuk "Waktu Spontanitas". Dia menyimpan tali yang kini tampak biasa saja itu di loteng, di sebelah koleksi tutup botol limunnya yang berharga. Kadang-kadang, Bu Laksmi masih bersumpah melihat tali itu sedikit menggeliat saat malam bulan purnama, seolah sedang pemanasan untuk pertandingan ulang melawan 'Biaya Layanan Bank yang Tidak Masuk Akal'. Budi hanya tersenyum dan memilih untuk tidak memasukkannya ke dalam jadwal. Beberapa hal memang lebih baik dibiarkan tidak terstruktur.
+
+---
+**Illustration:** "A slightly bewildered man in office attire (Budi) hosting a whimsical tea party in the middle of a busy city intersection, using a dull purple rope with faded orange spots as a picnic area boundary. Cars are stopped around him, drivers looking utterly confused rather than angry. A tiny porcelain teapot sits on a checkered blanket, emphasizing the absurdity against the urban chaos."

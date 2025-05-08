@@ -1,0 +1,86 @@
+# Tugu Peringatan Lipatan Halaman yang Tak Disengaja
+
+Di Kotapralina, sebuah kota yang trotoarnya terbuat dari nougat keras dan lampu jalannya berbentuk lolipop raksasa, gagasan tentang keabadian seringkali diukur dalam satuan kilogram gula. Kota ini terkenal bukan karena sejarah militernya yang gemilang (tidak ada) atau penemuan ilmiahnya yang revolusioner (paling banter resep baru permen jahe), melainkan karena obsesinya pada monumen-monumen sentimental berskala absurd. Monumen terbaru yang direncanakan akan melampaui Tugu Sendok Sup Terakhir Nenek Walikota dan Air Mancur Kenangan Rasa Jeruk Nipis adalah sebuah proyek ambisius: Monumen Penanda Buku Universal Yang Hilang. Sebuah tugu peringatan untuk setiap penanda buku yang pernah terselip, jatuh, atau sengaja ditinggalkan di antara halaman-halaman buku yang belum selesai dibaca di seluruh dunia.
+
+## ## Profesor Pustakawala dan Trauma Lobak Tersenyum
+
+Profesor Aldebaran Pustakawala adalah pensiunan kepala perpustakaan kota yang kini menghabiskan hari-harinya menyusun koleksi debu berdasarkan tahun pengendapan dan mengklasifikasikan remah roti di sofanya berdasarkan bentuk geometris. Masa pensiunnya tenang, hanya sedikit terusik oleh kenangan samar namun persisten tentang sebuah penanda buku spesifik yang hilang puluhan tahun lalu: sebuah kartu tipis bergambar lobak aneh yang tersenyum lebar, seolah mengetahui rahasia alam semesta yang hanya bisa dipahami oleh umbi-umbian. Kehilangan itu meninggalkan lubang kecil berbentuk lobak di hatinya, sebuah kekosongan yang tidak bisa diisi bahkan oleh katalogisasi paling teliti sekalipun.
+
+Ia sedang asyik menyempurnakan teorinya tentang "Aerodinamika Lipatan Halaman Tak Disengaja" ketika sebuah amplop berwarna merah muda permen karet, beraroma vanila, dan distempel dengan cap resmi Balai Kota (yang berbentuk kue jahe raksasa) tiba di apartemennya yang penuh buku. Isinya adalah surat penunjukan resmi dari Walikota Ambrosius Manisan. Profesor Pustakawala, pakar lipatan halaman dan penggemar berat kesunyian, secara mengejutkan diangkat menjadi Kepala Arsitek Proyek Monumen Penanda Buku Universal Yang Hilang. Alasannya, menurut surat itu, adalah "pemahaman mendalam Profesor mengenai penderitaan benda-benda tipis yang terjepit" dan karyanya yang kurang dikenal mengenai aerodinamika tersebut. Profesor Pustakawala membaca ulang surat itu tiga kali, bertanya-tanya apakah ini semacam lelucon rumit atau efek samping dari teh kamomil yang diseduhnya terlalu pekat.
+
+## ## Visi Walikota Manisan: Air Mancur Sirup dan Fondasi Nougat
+
+Walikota Ambrosius Manisan adalah seorang pria dengan antusiasme meluap-luap dan kecintaan pada segala sesuatu yang manis, lengket, dan bisa dijadikan proyek mercusuar. Dalam pertemuan pertama mereka di kantor Walikota (yang didekorasi seperti bagian dalam kue lapis legit raksasa), ia memaparkan visinya untuk monumen itu kepada Profesor Pustakawala.
+
+"Profesor," kata Walikota Manisan, sambil menunjuk sebuah maket kasar yang terbuat dari permen jeli dan biskuit wafer, "Saya membayangkannya megah! Menjulang tinggi seperti... seperti permen tongkat raksasa! Dan di puncaknya," matanya berbinar, "kita pasang replika penanda buku itu, tapi terbuat dari marmer Italia berwarna merah muda stroberi! Dan mungkin," ia menambahkan dengan nada konspiratif, "ada air mancur kecil di bawahnya, menyemprotkan sirup mawar?"
+
+Profesor Pustakawala, yang membayangkan sesuatu yang lebih... halus, mungkin sebuah lempengan logam tipis nan elegan yang menangkap cahaya senja dengan cara yang melankolis, hanya bisa mengangguk pelan. Ia mencoba menyela untuk menyarankan material yang lebih konvensional seperti perunggu atau granit, tapi Walikota sudah beralih ke topik fondasi.
+
+"Dan fondasinya, Profesor, harus kokoh! Saya sudah berbicara dengan Bu Rengginang Krenyes dari Serikat Beton dan Manisan Kotapralina. Dia menyarankan campuran beton berkekuatan tinggi dengan... minimal 30% nougat artisanal!"
+
+"Nougat?" Profesor Pustakawala akhirnya berhasil menyuarakan keraguannya. "Apakah... apakah itu stabil secara struktural, Pak Walikota?"
+
+"Tentu saja!" seru Walikota Manisan dengan ceria. "Nougat itu keras! Coba saja gigit kalau tidak percaya. Lagipula, ini Kotapralina! Sedikit rasa manis dalam infrastruktur kita adalah ciri khas!"
+
+Profesor Pustakawala mulai curiga bahwa proyek ini akan lebih rumit daripada sekadar mendesain tugu. Ini adalah pertempuran antara estetika subtil pustakawan dan antusiasme membara seorang penggemar gula-gula. Ditambah lagi, ada faktor Bu Rengginang Krenyes.
+
+## ## Bu Rengginang Krenyes dan Politik Permen Keras
+
+Bu Rengginang Krenyes adalah wanita tangguh yang bisa membengkokkan batang besi dengan tatapan matanya dan menegosiasikan harga grosir permen keras dengan kegigihan seorang jenderal perang. Pertemuan dengan Bu Rengginang di kantor serikat (yang berbau aneh campuran semen basah dan karamel gosong) menegaskan ketakutan Profesor Pustakawala.
+
+"Jadi, Profesor," kata Bu Rengginang, sambil mengetuk-ngetuk meja dengan buku jarinya yang sekeras batu bata, "Tiga puluh persen nougat, tidak bisa ditawar. Itu standar serikat untuk proyek monumen sentimental. Kami juga merekomendasikan penggunaan marmalade jeruk impor untuk lapisan pelindung cuaca. Viskositasnya tepat untuk menahan hujan asam... atau sirup mawar yang mungkin tumpah dari atas."
+
+"Tapi, Bu Rengginang," Profesor Pustakawala mencoba berargumen dengan hati-hati, "Bagaimana dengan daya tahan jangka panjang? Bagaimana jika nougatnya menarik... serangga?"
+
+Bu Rengginang tertawa, suara tawanya seperti kerikil yang digiling. "Serangga? Profesor, ini nougat kualitas ekspor! Kerasnya minta ampun! Paling banter semut raksasa, tapi mereka biasanya sibuk mengurus serikat mereka sendiri. Jangan khawatir, kami punya lapisan anti-semut berbahan dasar kayu manis. Efektif."
+
+Profesor Pustakawala merasa sakit kepala. Ia membayangkan monumennya, yang seharusnya menjadi simbol kehilangan dan kenangan, malah menjadi prasmanan raksasa bagi fauna lokal. Belum lagi perdebatan yang tak kunjung usai mengenai detail Penanda Buku Universal Yang Hilang itu sendiri. Setiap anggota komite pembangunan punya teorinya masing-masing. Ada yang bersikeras penanda buku itu bergambar anak kucing bermain benang wol. Ada yang yakin itu adalah pemandangan matahari terbenam di pantai dengan pohon kelapa miring. Seorang anggota bahkan mengusulkan pola geometris rumit yang berubah warna tergantung suasana hati orang yang melihatnya.
+
+"Sebenarnya," Profesor Pustakawala memberanikan diri berkata dalam salah satu rapat komite yang penuh perdebatan sengit (dan aroma kuat gula bakar dari sistem ventilasi), "Bukankah inti dari penanda buku *yang hilang* adalah bahwa kita tidak ingat persis seperti apa rupanya? Mungkin... mungkin monumen ini tidak perlu menggambarkan satu bentuk spesifik?"
+
+Saran logisnya disambut keheningan canggung, seolah ia baru saja menyarankan agar Kotapralina berhenti menggunakan gula dalam pembuatan roti. Walikota Manisan menepuk pundaknya dengan lembut. "Profesor, Profesor... Anda ini lucu sekali. Tentu saja harus ada gambarnya! Bagaimana orang tahu apa yang mereka rindukan jika kita tidak menunjukkannya?"
+
+Profesor Pustakawala menghela napas. Logika Kotapralina memang seunik rasa permen asam pedasnya.
+
+## ## Konstruksi Absurd dan Motif Lobak Tersembunyi
+
+Konstruksi dimulai di alun-alun utama kota, tepat di sebelah Patung Donat Keberuntungan Abadi. Prosesnya adalah sebuah simfoni kekacauan yang manis. Truk-truk pengaduk beton datang silih berganti dengan truk tangki berisi marmalade jeruk panas. Para pekerja, yang mengenakan helm pengaman berbentuk mangkuk es krim terbalik, berjuang menuangkan campuran beton-nougat ke dalam cetakan raksasa berbentuk penanda buku.
+
+Masalah mulai muncul sejak hari pertama. Sekawanan merpati, yang tampaknya salah mengira kilau marmalade sebagai genangan nektar, mencoba mendarat di lapisan pelindung yang masih basah, meninggalkan jejak kaki kecil yang lengket dan beberapa bulu sebagai kenang-kenangan. Kemudian, seperti yang dikhawatirkan Profesor Pustakawala, semut-semut raksasa dari hutan permen di pinggir kota mulai menunjukkan minat pada fondasi nougat. Mereka tidak memakannya, tetapi mereka mulai membangun terowongan-terowongan rumit di sekitarnya, seolah sedang melakukan studi kelayakan untuk koloni baru. Lapisan anti-semut kayu manis tampaknya hanya membuat mereka bersin sesekali.
+
+Di tengah kekacauan itu, Profesor Pustakawala menemukan pelipur lara kecil dalam tindakan sabotase artistik yang halus. Karena tidak ada yang bisa menyepakati gambar apa yang harus ada di monumen penanda buku itu, ia mengambil kebebasan kreatif. Di sela-sela pengawasan campuran beton-nougat dan negosiasi alot dengan mandor mengenai rasio kismis dalam adukan (entah bagaimana kismis masuk ke dalam spesifikasi), Profesor Pustakawala mulai diam-diam mengukir motif-motif kecil dan samar di permukaan monumen yang belum mengeras. Motif lobak. Lobak tersenyum, lobak merenung, lobak bergaya art deco. Cukup kecil sehingga tidak terlihat dari jauh, tetapi cukup jelas bagi siapa saja yang tahu apa yang harus dicari. Itu adalah penghormatan pribadinya pada penanda buku lobak yang hilang, sebuah rahasia kecil di tengah kemegahan yang lengket.
+
+Ia sering mendapati dirinya melamun di lokasi konstruksi pada sore hari, memandangi struktur aneh yang perlahan menjulang. Campuran aroma semen, nougat panggang, marmalade jeruk, dan kayu manis terasa memualkan sekaligus... khas Kotapralina. Ia teringat hari ketika ia kehilangan penanda buku lobaknya. Ia sedang membaca buku tebal berjudul "Flora dan Fauna Imajinatif Pulau Sebelah Tenggara Mimpi", sebuah ensiklopedia tentang makhluk-makhluk fantastis seperti Kucing Berkumis Spiral dan Ubur-ubur Beraroma Melati. Ia tertidur di taman kota, dan ketika bangun, buku itu masih ada, tetapi penanda buku lobak tersenyumnya telah lenyap. Mungkin tertiup angin, mungkin diambil oleh tupai yang penasaran, mungkin memutuskan untuk memulai petualangannya sendiri di dunia nyata. Sejak saat itu, setiap buku yang dibacanya terasa sedikit kurang lengkap.
+
+Mungkin, pikirnya sambil mengamati para pekerja menyemprotkan lapisan pernis gula tahan cuaca ke bagian bawah monumen, proyek gila ini ada benarnya juga. Mungkin kita semua memang perlu sebuah monumen untuk hal-hal kecil yang hilang, pengingat akan kekosongan-kekosongan sepele yang entah bagaimana membentuk kita. Bahkan jika monumen itu terbuat dari nougat dan berisiko digerogoti semut raksasa.
+
+## ## Upacara Peresmian dan Keajaiban Kertas Lipat
+
+Hari peresmian Monumen Penanda Buku Universal Yang Hilang tiba bersamaan dengan gelombang panas yang tidak biasa di Kotapralina. Matahari bersinar terik, memantul dari trotoar nougat dan membuat lampu jalan lolipop tampak sedikit meleleh. Alun-alun dipenuhi warga kota yang antusias, banyak di antaranya membawa penanda buku favorit mereka sebagai tanda penghormatan. Walikota Manisan, mengenakan setelan berwarna ungu terong dengan dasi kupu-kupu berbentuk permen pita, tampak bersemangat di podium.
+
+Profesor Pustakawala berdiri di samping podium, merasa cemas. Ia bisa merasakan panas matahari memanggang fondasi nougat di bawah kakinya. Ada suara retakan halus sesekali, yang coba ia abaikan sebagai suara es batu di gelas limun salah seorang pejabat. Bu Rengginang Krenyes berdiri di sisi lain, wajahnya sekeras permen batu, matanya menyipit menilai integritas struktural mahakaryanya yang lengket.
+
+Walikota Manisan memulai pidatonya yang panjang dan bertele-tele, penuh metafora manis dan anekdot tentang permen masa kecilnya. "Saudara-saudara sekalian, warga Kotapralina yang saya cintai!" suaranya menggema melalui pengeras suara berbentuk corong es krim. "Hari ini, kita tidak hanya meresmikan sebuah monumen! Kita meresmikan sebuah... sebuah pelukan hangat untuk semua kenangan yang terselip! Sebuah suar harapan bagi setiap pembaca yang pernah kehilangan jejak di tengah bab yang menegangkan!"
+
+Saat Walikota sedang berfilsafat tentang hubungan antara kehilangan penanda buku dan pencarian jati diri, Profesor Pustakawala melihatnya. Retakan kecil di dasar monumen. Bukan lagi retakan halus, tapi celah yang perlahan melebar. Nougatnya melunak! Marmalade mulai mengalir keluar seperti lava jeruk yang lamban. Ia melirik Bu Rengginang, yang wajahnya kini berubah pucat pasi di balik lapisan bedaknya yang tebal.
+
+Kepanikan mulai terasa di udara, bercampur dengan aroma nougat yang meleleh. Walikota, yang tidak menyadari bencana yang membayang, melanjutkan pidatonya dengan antusiasme yang sama. "...dan karena itu, marilah kita mengenang setiap pita sutra, setiap kartu pos, setiap sobekan tiket bioskop yang pernah berjasa..."
+
+Tiba-tiba, langit yang tadinya biru cerah berubah menjadi keruh oleh ribuan titik putih yang bergerak. Bukan awan, bukan burung. Itu adalah... bangau kertas. Ribuan, mungkin jutaan, bangau origami yang terbuat dari halaman-halaman buku tua berwarna kekuningan, terbang dalam formasi yang rumit dan senyap. Mereka turun dari langit seperti hujan salju yang terstruktur.
+
+Kerumunan terdiam, menatap keajaiban tak terduga itu. Walikota Manisan berhenti berbicara, mulutnya ternganga. Bangau-bangau kertas itu tidak mendarat di kerumunan. Mereka terbang langsung menuju monumen yang mulai miring. Dengan ketepatan yang aneh dan naluriah, mereka mulai mendarat di retakan-retakan, melipat diri mereka sendiri menjadi penyangga-penyangga kecil yang rumit, menempel pada marmalade yang lengket, memperkuat struktur nougat yang melemah dengan lapisan-lapisan kertas yang dipadatkan oleh lipatan presisi. Dalam hitungan menit, monumen yang tadinya bergoyang itu berdiri tegak kembali, kini dihiasi oleh ribuan bangau kertas yang bergetar lembut tertiup angin.
+
+Di tengah keheningan yang takjub itu, sesuatu yang kecil dan datar melayang turun dari langit, terlepas dari formasi bangau. Benda itu berputar-putar pelan sebelum mendarat dengan lembut tepat di sepatu Profesor Pustakawala. Ia membungkuk dan memungutnya. Warnanya pudar, ujung-ujungnya sedikit usang, tapi gambarnya tidak salah lagi. Seekor lobak aneh yang tersenyum lebar, seolah baru saja kembali dari petualangan panjang antar dimensi. Penanda buku lobaknya yang hilang.
+
+## ## Epilog: Tempat Ziarah Para Pelupa
+
+Monumen Penanda Buku Universal Yang Hilang, yang kini secara permanen dihiasi oleh kawanan bangau kertas origami yang hidup (mereka tampaknya hanya perlu sesekali dibasahi dengan embun pagi untuk mempertahankan bentuk), menjadi atraksi turis paling aneh dan paling populer di Kotapralina. Walikota Manisan, tentu saja, mengklaim kedatangan bangau kertas itu sebagai bagian dari rencana awalnya ("Sentuhan artistik spontan," katanya dalam konferensi pers). Bu Rengginang Krenyes meyakinkan semua orang bahwa kombinasi nougat, marmalade, dan kertas buku tua adalah formula struktural revolusioner yang akan ia patenkan.
+
+Orang-orang mulai datang dari jauh dan dekat, bukan hanya untuk mengagumi monumen yang absurd itu, tetapi juga untuk melakukan ziarah kecil. Mereka akan membawa penanda buku mereka sendiri yang sudah usang atau rusak, atau bahkan sobekan kertas yang pernah mereka gunakan untuk menandai halaman, dan meninggalkannya di kaki monumen, seolah menitipkan kenangan kecil mereka pada struktur raksasa yang lengket itu.
+
+Profesor Aldebaran Pustakawala sering mengunjungi monumen itu di sore hari yang tenang. Ia tidak lagi merasa perlu mengukir lobak tersembunyi. Monumen itu, dengan segala keanehannya, lapisan nougatnya yang perlahan mengeras kembali, marmaladenya yang berkilauan, dan ribuan bangau kertasnya yang bergetar, telah menjadi sesuatu yang lebih dari sekadar tugu peringatan. Itu adalah perayaan absurditas kehilangan itu sendiri, pengakuan bahwa hal-hal kecil yang hilang seringkali meninggalkan jejak terbesar dalam ingatan kita.
+
+Ia mengeluarkan penanda buku lobak tersenyum dari sakunya. Setelah bertahun-tahun, benda itu kembali padanya, dibawa oleh keajaiban kertas lipat yang tak dapat dijelaskan. Ia tidak meninggalkannya di monumen. Sebaliknya, ia pulang ke apartemennya, mengambil novel favoritnya ("Petualangan Sebiji Kacang Polong di Negeri Garam"), dan dengan hati-hati menyelipkan penanda buku lobak itu di antara halaman tempat ia terakhir kali berhenti membaca. Beberapa hal, pikirnya, memang lebih baik tetap kecil, pribadi, dan siap untuk ditemukan kembali di tempat yang tak terduga, bahkan di kota semanis dan semegah Kotapralina. Lobak itu tampak tersenyum setuju dari tempatnya yang baru di antara kata-kata.
+
+---
+**Illustration:** "An absurdly large bookmark-shaped monument made of nougat and strawberry-pink marble, slightly melting under a hot sun in a town square paved with nougat tiles. The monument is covered in thousands of origami paper cranes made from old book pages, which seem to be holding the cracking structure together. At the base, tiny figures leave small, real bookmarks. In the foreground, an elderly, bespectacled man (Profesor Pustakawala) looks down in mild surprise at a small, worn bookmark shaped like a smiling turnip that has just landed at his feet."

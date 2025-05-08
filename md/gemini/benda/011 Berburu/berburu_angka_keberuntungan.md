@@ -1,0 +1,40 @@
+# Ekspedisi Tujuh Tiga Empat Mencari Fungi Filosofis
+
+## Prolog Tentang Angka dan Ketidakpastiannya
+
+Budi Cokrosentono adalah pria yang hidupnya, bisa dibilang, sedikit terlalu terstruktur oleh sebuah angka: 734. Bukan karena angka itu adalah PIN ATM-nya (dia sudah menggantinya tiga kali minggu ini karena lupa), bukan juga tanggal lahirnya (yang selalu dia rayakan dua hari lebih awal karena, menurutnya, "antisipasi lebih meriah daripada realita"). Angka 734 adalah Angka Keberuntungannya. Bagaimana dia tahu? Sebuah aplikasi ponsel generik memberitahunya tiga tahun lalu saat dia sedang bosan menunggu lampu merah yang tampaknya berlangsung selama era geologis kecil. Sejak saat itu, 734 menjadi kompas moral, panduan diet, dan terkadang, alasan mengapa dia memakai kaus kaki belang sebelah.
+
+Hari ini, angka 734 memiliki misi khusus untuk Budi. Sebuah misi yang melibatkan hutan, perburuan, dan sesuatu yang disebut Jamur Kaki Tiga Berwarna Lembayung Senja. Menurut sebuah forum daring yang kredibilitasnya setara dengan ramalan cuaca dari seekor marmut mabuk, jamur ini, jika diseduh dengan benar (menggunakan air embun pagi yang dikumpulkan dari daun talas oleh seorang kidal), dapat memberikan pencerahan singkat namun mendalam tentang mengapa sendok garpu selalu hilang lebih cepat daripada pasangannya. Sebuah misteri yang telah menghantui Budi selama bertahun-tahun. Dan angka 734, dengan caranya yang misterius, telah "membisikkan" (melalui serangkaian kebetulan yang Budi rangkai dengan benang logika tipis) bahwa jamur itu menunggunya di Hutan Kota Samping Kompleks.
+
+## Manuver Angka Tujuh di Medan Berlumpur
+
+Hutan Kota Samping Kompleks bukanlah Amazon. Ia lebih mirip taman yang sedikit terlalu malas dirawat, dengan beberapa pohon yang tampak bosan dan jalan setapak yang lebih sering digunakan oleh kucing liar daripada petualang sejati. Namun, bagi Budi, dipersenjatai dengan ransel berisi biskuit, kompas mainan, dan keyakinan buta pada angka 734, tempat ini adalah belantara penuh teka-teki.
+
+Interpretasi pertama datang dari angka 7. "Jelas," gumam Budi pada dirinya sendiri, menyibak ranting yang sebenarnya tidak menghalangi jalannya, "Aku harus melewati tujuh rintangan air." Dia segera menemukan "rintangan" pertamanya: genangan air hujan selebar dua langkah kaki orang dewasa. Dengan khidmat, dia melompatinya, merasa seperti penjelajah legendaris. Rintangan kedua hingga keenam serupa, hanya ukurannya bervariasi dari "sepatu basah sedikit" hingga "oh tidak, lumpur masuk ke dalam sepatu". Rintangan ketujuh adalah yang paling menantang: selokan kecil yang mengalirkan air berwarna coklat mencurigakan. Budi menatapnya, lalu menatap langit, seolah meminta konfirmasi kosmik dari angka 734. Setelah tidak mendapat jawaban selain suara klakson dari jalan raya terdekat, dia memutuskan untuk mengambil jalan memutar yang lebih panjang, karena "keberanian sejati adalah tahu kapan harus menghindari selokan misterius."
+
+## Dilema Tiga Arah dan Filosofi Persimpangan
+
+Setelah selokan (yang dihindari), Budi sampai pada sebuah persimpangan dengan tiga jalur setapak yang tampak identik. Di sinilah angka 3 dari 734 berperan. "Tiga jalur," renung Budi, menggaruk dagunya yang tidak gatal. "Satu melambangkan masa lalu, satu masa kini, satu masa depan? Atau mungkin pilihan antara logika, intuisi, dan keinginan untuk makan biskuit di ransel?"
+
+Dia berdiri di sana selama sepuluh menit, menganalisis sudut kemiringan tanah, pola jatuhnya sinar matahari (yang terhalang mendung), dan bahkan mencoba "merasakan" energi dari masing-masing jalur. Seekor tupai muncul, menatap Budi dengan ekspresi yang bisa diartikan sebagai campuran antara penasaran dan kasihan. Budi mencoba bertanya pada tupai itu, "Menurutmu, jalur mana yang paling menjanjikan secara fungi-ologis?" Tupai itu hanya mengedipkan mata lalu kabur membawa sebiji kacang yang jatuh dari saku Budi. Akhirnya, Budi menutup mata, berputar tiga kali (tentu saja), dan berjalan lurus ke depan, yang secara kebetulan membawanya ke jalur tengah. "Takdir," bisiknya puas, meskipun dia curiga takdir sedikit banyak dibantu oleh fakta bahwa jalur tengah adalah yang paling tidak berlumpur.
+
+## Empat Pohon Beringin dan Relativitas Arah
+
+Angka terakhir, 4, adalah yang paling membingungkan. Instruksi dari forum (yang mungkin ditulis oleh seseorang yang sedang mencoba menjelaskan mimpi demamnya) menyebutkan jamur itu tumbuh "di bawah pohon beringin keempat dari arah matahari terbenam." Masalahnya, sekarang tengah hari, mendung, dan Budi sudah berputar-putar cukup sering sehingga konsep "arah" menjadi cair seperti agar-agar di suhu ruang.
+
+"Baiklah, 734," kata Budi pada udara tipis. "Mari kita rasional. Empat. Mungkin pohon beringin dengan empat cabang utama? Atau pohon yang dikelilingi empat jenis rumput liar?" Dia mulai berjalan tanpa tujuan, menepuk-nepuk setiap pohon beringin yang ditemuinya seolah sedang memilih melon di pasar. Pohon pertama terlalu kurus. Pohon kedua akarnya terlalu menonjol. Pohon ketiga... yah, pohon ketiga tampak seperti pohon beringin biasa. Pohon keempat yang dia temui memiliki ukiran nama "Tina + Jojo" di batangnya. "Apakah ini pertanda?" gumam Budi. "Mungkin jamurnya hanya tumbuh di tempat romansa remaja pernah bersemi?" Dia mulai menggali-gali tanah di bawah pohon itu dengan ranting, hanya untuk menemukan tutup botol limun tua.
+
+Dia melanjutkan pencariannya, menghitung pohon beringin secara serampangan. Pohon ke-17, pohon ke-42, pohon ke-111... dia kehilangan hitungan. Dia mulai curiga angka 4 mungkin merujuk pada jam 4 sore, atau mungkin dia harus menemukan empat jenis serangga berbeda sebelum jamur itu muncul.
+
+## Pencerahan (atau Sesuatu yang Mirip Itu) di Bawah Pohon ke-Entah-Berapa
+
+Lelah, sedikit lapar (biskuitnya sudah habis), dan mulai meragukan kebijaksanaan aplikasi angka keberuntungan, Budi bersandar pada sebuah pohon beringin yang tampak sangat biasa. Dia menunduk, bukan untuk mencari jamur, tetapi untuk mengikat tali sepatunya yang lepas. Dan di sanalah, tepat di sebelah kakinya, bukan Jamur Kaki Tiga Berwarna Lembayung Senja, melainkan sebuah jamur payung berwarna coklat kusam yang tampak sangat... biasa. Di sebelahnya, tergeletak sebuah benda kecil berwarna kuning cerah. Bebek karet.
+
+Budi menatap jamur biasa itu. Lalu menatap bebek karet itu. Lalu kembali ke jamur. Tidak ada kaki tiga. Tidak ada warna lembayung senja. Tidak ada aura pencerahan filosofis. Hanya jamur dan bebek. Dia mengambil bebek karet itu. Bebek itu membalas tatapannya dengan mata plastik yang kosong dan bijaksana.
+
+"Mungkin," Budi bergumam pelan, "angka 734 tidak pernah tentang jamur. Mungkin ini tentang perjalanan. Tentang melewati genangan air, memilih jalur tengah, dan menepuk pohon." Dia meremas bebek karet itu. Bunyinya *kwek* pelan. "Atau mungkin," lanjutnya, "angka 734 adalah jumlah langkah yang kubutuhkan untuk menemukan bebek karet ini." Dia memasukkan bebek karet itu ke sakunya. Rasanya lebih memuaskan daripada menemukan jamur hipotetis mana pun.
+
+Saat dia berjalan keluar dari Hutan Kota Samping Kompleks, matahari akhirnya mengintip dari balik awan. Budi tidak mendapatkan jawaban tentang sendok dan garpu, tetapi dia mendapatkan bebek karet dan sebuah kesadaran baru: angka keberuntungan mungkin tidak memberitahu Anda apa yang *akan* terjadi, tetapi ia ahli dalam memberi Anda alasan yang sangat bagus untuk melakukan hal-hal aneh. Dan terkadang, itu sudah cukup. Mungkin besok, 734 akan berarti dia harus mencoba membuat roti menggunakan tepung jagung dan saus tomat. Siapa tahu? Petualangan menanti.
+
+---
+**Illustration:** "A slightly disheveled man, Budi, stands bewildered at a three-way fork in a mundane forest path. Each path looks identical. He is scratching his chin thoughtfully. Beside him, a squirrel sits on its hind legs, holding a nut, looking utterly unimpressed at the man's indecision. The scene has a slightly absurd, overly serious tone for such a simple dilemma."

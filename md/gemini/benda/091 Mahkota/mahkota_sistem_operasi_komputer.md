@@ -1,0 +1,48 @@
+# Perangkat Lunak Pewaris Takhta
+
+## Krisis Komputasi Kerajaan Krokodil Kecil
+
+Kerajaan Krokodil Kecil, sebuah monarki konstitusional yang terjepit di antara pabrik pengalengan sarden dan tempat penampungan limbah industri yang antusias, sedang menghadapi krisis suksesi yang unik. Raja Archibald III, penguasa yang lebih dikenal karena koleksi perangko bergambar jamurnya daripada kebijakan luar negerinya, mulai menua. Lebih mengkhawatirkan lagi, sistem operasi yang menopang seluruh infrastruktur kerajaan, yang dikenal sebagai RegalSys 7.0 (sebuah mahakarya *coding* yang dirancang oleh Pangeran Kevin semasa liburan musim panasnya di tahun 1998 menggunakan tiga cangkir kopi kental dan buku "HTML untuk Patung Taman"), mulai menunjukkan tanda-tanda kelelahan akut.
+
+Sistem ini, yang bertanggung jawab atas segalanya mulai dari jadwal penyiraman kaktus kerajaan hingga sistem peringatan dini serangan camar agresif, kini lebih sering menampilkan layar biru kematian daripada bendera kerajaan. Dekrit kerajaan tertunda karena *buffer overflows*, kas negara tidak dapat diakses karena *firewall* yang tiba-tiba memutuskan untuk mengembangkan kesadaran diri dan menolak semua *login* kecuali yang disertai puisi haiku tentang keju, dan merpati pos otomatis kerajaan mulai mengirimkan tagihan pajak ke tupai. Situasi ini, seperti yang dicatat oleh Perdana Menteri dalam memo internal yang bocor (melalui merpati pos manual yang kebingungan), "agak kurang ideal".
+
+Pengganti Raja Archibald III tidak akan ditentukan oleh garis keturunan atau pertarungan pedang seremonial di alun-alun kota (meskipun tradisi terakhir ini sempat diusulkan kembali oleh Menteri Pariwisata yang putus asa). Tidak, di Kerajaan Krokodil Kecil yang anehnya berpikiran maju (atau mungkin hanya putus asa), pewaris takhta akan ditentukan oleh siapa yang dapat menciptakan Sistem Operasi Kerajaan (SOK) yang paling stabil, efisien, dan (yang terpenting) tidak mudah *crash* saat digunakan untuk memesan pizza secara daring. Mahkota, dalam hal ini, lebih merupakan metafora untuk *root access* tertinggi ke server kerajaan daripada hiasan kepala berkilauan (meskipun ada juga hiasan kepala berkilauan yang berfungsi sebagai antena Wi-Fi cadangan).
+
+## Parade Para Pengembang Pewaris
+
+Kontes SOK pun dimulai, menarik perhatian sejumlah kandidat yang... beragam.
+
+Pertama, ada Putri Esmeralda, anak sulung Raja Archibald III. Sistem operasinya, "MajestyX", dirancang dengan antarmuka pengguna yang sangat ramping, penuh dengan animasi *gradient* halus dan efek suara *ambient* yang menenangkan. Presentasinya melibatkan demonstrasi bagaimana MajestyX dapat mengatur ulang jadwal penyiraman kaktus kerajaan berdasarkan fase bulan dan *mood* kaktus yang dideteksi oleh sensor kelembaban tanah yang terhubung ke algoritma *deep learning*. Masalahnya, di balik fasad cantiknya, MajestyX cenderung mengonsumsi sumber daya sistem seperti sekawanan belalang kelaparan di ladang gandum. Menjalankannya membutuhkan *server farm* seukuran lapangan sepak bola, yang agak sulit disediakan oleh Kerajaan Krokodil Kecil yang anggaran tahunannya setara dengan biaya perawatan rambut seekor pudel juara.
+
+Lalu ada Baron von Pixelheim, seorang bangsawan jauh dengan aksen yang tidak dapat ditentukan dan kecintaan pada *coding* dalam bahasa assembly. Sistemnya, "Thronebuntu" (nama yang dia klaim datang dalam mimpi setelah makan malam sarden kalengan basi), sangat efisien dan stabil. Saking stabilnya, sistem ini menolak melakukan pembaruan apa pun sejak tahun 2003, menganggap fitur-fitur modern seperti "grafis berwarna" dan "mouse" sebagai gangguan borjuis yang tidak perlu. Thronebuntu mungkin bisa menjalankan sistem peringatan serangan camar, tapi hanya akan menampilkannya dalam format teks hijau monokrom di layar *dot matrix*.
+
+Kandidat ketiga adalah Gregor, mantan kepala teknisi istana yang dipecat karena mencoba mengintegrasikan pemanggang roti ke jaringan internal kerajaan (dia bersikeras itu untuk "efisiensi sarapan terdistribusi"). Sistemnya, "KrownKernel 2.0 Electric Boogaloo", adalah tambal sulam dari berbagai *open-source project*, kode curian, dan beberapa baris yang dia tulis sendiri di belakang serbet kertas saat menunggu bus. Anehnya, sistem ini tampak berfungsi, meskipun tidak ada yang tahu persis bagaimana caranya. Dokumentasinya hanya terdiri dari satu kalimat: "Semoga berhasil".
+
+## Komite Penjurian yang Kebingungan
+
+Proses penjurian dilakukan oleh Dewan Tetua Kerajaan, sebuah kelompok terhormat yang terdiri dari individu-individu yang terakhir kali berinteraksi dengan teknologi adalah ketika mereka secara tidak sengaja menggunakan *remote control* TV sebagai telepon. Dipimpin oleh Lady Agatha Periwinkle, yang percaya bahwa "cloud" adalah fenomena cuaca dan "bug" adalah sesuatu yang harus disemprot dengan insektisida, sesi penjurian menjadi tontonan komedi tersendiri.
+
+Putri Esmeralda mencoba menjelaskan konsep *virtual machine* kepada dewan. Lady Agatha bertanya apakah mesin itu perlu oli. Baron von Pixelheim memaparkan keunggulan *command-line interface*, yang ditanggapi oleh salah satu tetua dengan pertanyaan apakah itu semacam kode morse baru. Gregor hanya menyalakan sistemnya, yang secara ajaib menampilkan gambar kucing lucu di layar utama, dan langsung mendapat nilai tinggi dari Lady Agatha yang kebetulan sangat menyukai kucing.
+
+Barnaby, sang Juru Tulis Kerajaan, berusaha mencatat semua ini dengan pena bulu angsanya di atas perkamen. Catatannya penuh dengan istilah-istilah yang salah dengar dan interpretasi yang liar. "Putri menjelaskan tentang 'mesin maya' yang rupanya tidak kasat mata," tulisnya. "Baron menganjurkan penggunaan 'garis perintah', mungkin untuk mendisiplinkan staf. Tuan Gregor menunjukkan 'anak kucing digital', sebuah bentuk sihir baru yang mengkhawatirkan." Catatan Barnaby, yang seharusnya menjadi dokumentasi resmi proses suksesi, lebih mirip draf awal novel fantasi yang buruk.
+
+## Sabotase atau Sekadar Ketidakbecusan?
+
+Di tengah kontes, RegalSys 7.0 milik Raja Archibald III mengalami *crash* total. Sistem peringatan camar membisu, menyebabkan insiden diplomatik kecil ketika seekor camar mencuri topi Duta Besar negara tetangga. Kaktus kerajaan mulai layu karena jadwal penyiramannya terhapus. Kecurigaan segera tertuju pada para kandidat. Apakah ini sabotase?
+
+Putri Esmeralda dicurigai karena MajestyX-nya membutuhkan lebih banyak sumber daya; mungkin dia sengaja membebani sistem lama. Baron von Pixelheim dicurigai karena ketidaksukaannya pada teknologi modern; mungkin dia melepaskan virus gaya retro. Gregor dicurigai karena... yah, karena dia Gregor.
+
+Detektif kerajaan, Inspektur Clueless (nama asli, bukan julukan), melakukan investigasi. Dia mengumpulkan "bukti digital" berupa remah-remah biskuit di dekat *server* utama dan sidik jari berminyak di tombol *reset*. Setelah berminggu-minggu penyelidikan intensif yang melibatkan wawancara dengan semua staf kebersihan dan analisis mendalam terhadap pola migrasi semut di ruang server, Inspektur Clueless tidak menemukan apa-apa.
+
+## Kebenaran yang Absurd dan Mahkota Baru
+
+Kebenaran terungkap secara tidak sengaja. Saat Raja Archibald III sedang mencoba memperbaiki RegalSys 7.0 sendiri (mengikuti tutorial video yang dia temukan di platform berbagi video bernama "YeOldeTube"), dia tanpa sengaja menumpahkan teh manisnya ke *motherboard* utama. Namun, bukan itu penyebab *crash* totalnya. Penyebabnya jauh lebih sederhana.
+
+Saat membersihkan tumpahan teh, sang Raja menemukan kabel jaringan utama terlepas dari *port*-nya. Di ujung kabel itu, ada bekas gigitan kecil. Investigasi lebih lanjut (kali ini melibatkan ahli biologi kerajaan) mengungkapkan bahwa pelakunya adalah seekor tikus got yang sangat ambisius yang mencoba membangun sarang di dalam unit *power supply*. Tikus itu rupanya tidak sengaja mencabut kabel jaringan saat sedang mengumpulkan bahan bangunan. Seluruh krisis kerajaan disebabkan oleh seekor pengerat dengan aspirasi arsitektural.
+
+Pada akhirnya, tidak ada kandidat yang benar-benar memenangkan kontes SOK. MajestyX terlalu boros, Thronebuntu terlalu kuno, dan KrownKernel milik Gregor, meskipun berfungsi, mulai menunjukkan efek samping aneh (seperti sesekali mengganti lagu kebangsaan dengan musik disko tahun 70-an).
+
+Dalam sebuah langkah yang mengejutkan semua orang, Raja Archibald III memutuskan untuk tidak pensiun. Sebaliknya, dia mempekerjakan kembali Gregor (dengan syarat tidak ada lagi integrasi pemanggang roti) dan menugaskannya untuk menambal RegalSys 7.0 dengan apa pun yang dia bisa temukan, termasuk plester dan doa. Mahkota *root access* tetap berada di tangan Raja, setidaknya sampai tikus berikutnya memutuskan untuk merenovasi ruang server. Kerajaan Krokodil Kecil kembali ke kondisi normal yang sedikit disfungsional, membuktikan sekali lagi bahwa masalah paling rumit sering kali memiliki solusi (atau penyebab) yang paling absurd.
+
+---
+**Illustration:** "A comical scene inside a medieval castle's server room. An elderly king in a robe accidentally spills tea on a sparking motherboard while watching a DIY repair video on a YeOldeTube interface displayed on an old CRT monitor. In the foreground, a determined-looking rat is chewing on a brightly colored network cable. Include confused knights looking at blue screens of death displayed on tapestries. Style should be whimsical, slightly chaotic, reminiscent of Terry Gilliam's animations."

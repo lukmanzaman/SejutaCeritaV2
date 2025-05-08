@@ -1,0 +1,46 @@
+# Festival Tahunan Keceriaan Unggas Desa
+
+## Sebuah Pagi yang Dipenuhi Semangat (dan Sedikit Kegelisahan Finansial)
+
+Desa Suka Makmur Yang Kadang-Kadang Saja Makmur sedang bersiap menyambut hari paling penting dalam kalender nasional, sekaligus hari paling menegangkan bagi bendahara panitia: Tujuh Belas Agustus. Udara dipenuhi aroma patriotisme yang samar-samar bercampur dengan bau sangit dari percobaan pertama pembuatan tumpeng raksasa yang gagal total. Di pusat segala hiruk-pikuk ini adalah Budi Santoso, atau yang lebih dikenal sebagai Pak Bejo Selalu Sial, ketua panitia tahun ini yang wajahnya menunjukkan kombinasi unik antara semangat ’45 dan kepanikan akut melihat saldo kas panitia yang lebih tipis dari kerupuk lomba.
+
+Target tahun ini ambisius: membuat acara 17an paling meriah se-kecamatan, atau setidaknya lebih meriah dari desa sebelah, Suka Maju Yang Entah Kapan Majunya, yang tahun lalu berhasil mendatangkan badut dengan tiga kaki (meskipun kaki ketiganya ternyata hanya tongkat yang dicat). Dana terbatas, tapi semangat tak boleh padam, begitu motto yang terus diulang Pak Bejo, terutama saat melihat daftar proposal pengeluaran yang terus membengkak.
+
+Di tengah kesibukan panitia menyiapkan lapangan desa—memasang bendera-bendera plastik yang warnanya sudah agak pudar dan mencoba meluruskan tiang pinang yang miring secara misterius setiap tahun—seorang figur penting lainnya sedang sibuk dengan proyeknya sendiri. Profesor (meskipun status keprofesorannya lebih bersifat self-proclaimed setelah mengikuti kursus online tiga minggu) Herman Susilo, tetangga sebelah dapur umum panitia, sedang berada di puncak penemuan ilmiahnya. Di garasinya yang lebih mirip gudang barang bekas daripada laboratorium, ia sedang mengagumi mahakaryanya: Pelet Peningkat Kebahagiaan Unggas V.2.0. Formula revolusioner ini, klaimnya, tidak hanya membuat ayam lebih produktif bertelur, tapi juga membuat mereka menjalani hidup dengan tingkat kepuasan yang biasanya hanya bisa dicapai oleh biksu di puncak Himalaya atau kucing yang baru saja menemukan kardus kosong.
+
+"Ini akan mengubah industri perunggasan!" seru Profesor Herman pada dirinya sendiri, sambil menepuk-nepuk karung pelet berwarna coklat keemasan yang diberi label "EKSPERIMEN - JANGAN DIMAKAN MANUSIA (Kecuali Darurat Kebahagiaan)". Sialnya, karung itu diletakkan persis di sebelah karung tepung bumbu serbaguna milik panitia yang juga berwarna coklat, meskipun tidak keemasan dan jelas tidak menjanjikan kebahagiaan level unggas. Sebuah kecerobohan kecil—mungkin saat Profesor Herman terlalu bersemangat menjelaskan teorinya pada seekor cicak yang kebetulan lewat—membuat sebagian isi karung peletnya tumpah dan tercampur ke dalam wadah besar berisi adonan untuk Lomba Makan Gorengan Aneka Rasa, primadona acara 17an Desa Suka Makmur.
+
+## Perlombaan Dimulai, Keanehan Menyusul
+
+Acara dimulai dengan gegap gempita standar: sambutan Pak Lurah yang lebih panjang dari sejarah desa itu sendiri, disusul lomba tarik tambang antar RT yang selalu berakhir dengan perdebatan sengit tentang siapa yang curang menginjak garis batas. Semuanya tampak normal, dalam artian normal untuk standar Desa Suka Makmur.
+
+Lalu tibalah saatnya Lomba Makan Gorengan Aneka Rasa. Sepuluh kontestan paling berani (atau paling lapar) duduk berjejer di depan piring-piring berisi gorengan misterius—bakwan, tahu isi, tempe mendoan, dan sesuatu yang bentuknya tidak jelas tapi baunya cukup menggoda. Pak Bejo, dengan senyum terpaksa karena memikirkan biaya minyak goreng, meniup peluit tanda lomba dimulai.
+
+Para peserta melahap gorengan dengan kecepatan luar biasa. Penonton bersorak. Namun, beberapa menit kemudian, suasana mulai berubah. Dimulai dari Pak Somad, juara bertahan tiga tahun berturut-turut, yang tiba-tiba berhenti mengunyah, mendongakkan kepalanya, dan mengeluarkan suara kokok yang sangat merdu, nyaris seindah biduan dangdut lokal. Penonton terdiam sejenak, lalu tertawa, mengira itu bagian dari strategi untuk mengganggu lawan.
+
+Tapi kemudian, Ibu Wati, yang terkenal kalem, mulai mematuk-matuk meja di depannya dengan ritme yang aneh, seolah mencari sesuatu yang tersembunyi di serat kayu. Di ujung lain, Pak RT 03, Bapak Sanusi, terlihat tersenyum lebar, matanya berbinar penuh kebahagiaan yang tak terlukiskan, lalu dengan santai mulai mencabuti rumput hias di pot dekat panggung dan mengunyahnya dengan nikmat. "Hmm, segar sekali," gumamnya di antara kunyahan, "Teksturnya mengingatkan pada masa muda."
+
+Pak Bejo merasakan firasat buruk yang biasa menghampirinya tepat sebelum kesialan terjadi. Ia melirik ke arah dapur umum, lalu ke garasi Profesor Herman yang pintunya sedikit terbuka, memperlihatkan kekacauan eksperimen di dalamnya.
+
+## Teori Konspirasi dan Penjelasan Ilmiah (Versi Profesor Herman)
+
+Kepanikan mulai menyebar. Beberapa warga berbisik tentang guna-guna dari desa sebelah. Yang lain menyalahkan kualitas minyak goreng curah. Mbah Karto, sesepuh desa yang selalu punya penjelasan mistis untuk segala hal, menyatakan bahwa ini adalah pertanda alam bahwa para leluhur tidak senang dengan pilihan warna umbul-umbul tahun ini.
+
+Di tengah kekacauan itu, Profesor Herman Susilo berjalan mendekat, awalnya dengan ekspresi bangga melihat "efek positif" dari inovasinya pada semangat warga. Namun, ketika melihat Pak Lurah mencoba bertengger di atas tiang bendera sambil mengepak-ngepakkan lengan kemeja batiknya, Profesor Herman mulai curiga. Pola perilakunya terlalu familiar. Mirip sekali dengan uji coba Pelet V.2.0 pada sekelompok ayam kalkun yang didiagnosis mengalami krisis paruh baya.
+
+Dengan langkah cepat (yang sedikit terhambat karena sandalnya tersangkut kabel sound system), Profesor Herman berlari ke dapur umum. Matanya terbelalak ngeri saat melihat sisa adonan gorengan yang beraroma khas... formula rahasianya: Serotonin Sintetis Plus Ekstrak Jangkrik Fermentasi. Karung tepung bumbu serbaguna masih utuh, sementara karung Pelet Peningkat Kebahagiaan Unggas V.2.0 miliknya tampak lebih kempes dari seharusnya.
+
+"Astaga!" pekik Profesor Herman, menarik perhatian semua orang yang belum terlalu sibuk berkokok atau mencari cacing. "Terjadi kontaminasi silang antara nutrisi unggas dan jajanan pasar!"
+
+Ia kemudian mencoba menjelaskan kepada kerumunan yang bingung (dan sebagian mulai menggaruk-garuk tanah dengan kaki). "Pelet saya ini dirancang untuk membanjiri otak unggas dengan hormon kebahagiaan ekstrem! Tujuannya agar mereka lupa akan kesedihan eksist... maksud saya, kesedihan karena tidak bisa terbang jauh, dan fokus bertelur! Pada manusia, tampaknya efeknya memicu... eh... ekspresi kebahagiaan primordial yang paling mendasar menurut cetak biru genetik unggas purba! Seperti berkokok saat fajar, mematuk makanan, atau... ya, menikmati rerumputan segar!" Penjelasannya disambut dengan tatapan kosong dan satu atau dua suara "kukuruyuk" tambahan dari arah penonton.
+
+## Aftermath: Hari Kemerdekaan yang Tak Terlupakan
+
+Butuh waktu beberapa jam, segalon es teh manis (tanpa tambahan pelet, sudah dipastikan), dan intervensi dari bidan desa (yang hanya bisa menyarankan istirahat dan minum air putih yang banyak) untuk menenangkan situasi. Efek pelet perlahan memudar, meninggalkan para korban dengan sakit perut ringan, rasa malu yang luar biasa, dan dorongan aneh untuk tidur sambil berdiri dengan satu kaki.
+
+Lomba 17an tahun itu resmi dibubarkan lebih awal. Tidak ada pemenang yang diumumkan untuk Lomba Makan Gorengan, meskipun secara teknis Pak RT 03 bisa dibilang menang dalam kategori "Kebahagiaan Paling Murni". Profesor Herman dijatuhi sanksi sosial berupa larangan mendekati area publik dengan membawa sampel penelitian apa pun, termasuk pupuk kompos eksperimentalnya. Pak Bejo Selalu Sial, sesuai namanya, harus menanggung malu dan menjelaskan insiden "Unggasifikasi Massal" ini dalam laporan pertanggungjawaban ke kecamatan.
+
+Setahun berlalu. Desa Suka Makmur Yang Kadang-Kadang Saja Makmur kembali bersiap merayakan 17 Agustus. Kali ini, dengan protokol keamanan pangan yang setara dengan persiapan kunjungan presiden. Semua makanan diperiksa, dicicipi (oleh orang yang ditunjuk khusus dan bersedia menanggung risiko), dan dijaga ketat. Namun, di sudut lapangan, Mbah Karto terlihat tersenyum misterius sambil diam-diam menuangkan serbuk berwarna kehijauan dari kantong kecil ke dalam termos besar berisi es teh untuk panitia. "Sedikit ramuan penambah semangat," gumamnya pada seekor kupu-kupu yang hinggap di dekatnya. "Biar kerjanya lebih cekatan. Efek sampingnya paling hanya sedikit mengepakkan tangan kalau terlalu gembira."
+
+---
+**Illustration:** "A chaotic village festival scene during an Indonesian Independence Day celebration. Several contestants in a fried-food eating contest are behaving like chickens: one man is crowing triumphantly, a woman is pecking at the table, and the village chief is happily munching on decorative grass from a pot. In the background, a panicked man in a lab coat (Professor Herman) realizes his bag of experimental 'Happy Chicken Feed' has been mixed into the food. Other villagers look on in bewildered amusement. The style should be absurd and cartoonishly exaggerated, capturing the essence of Douglas Adams' humor."

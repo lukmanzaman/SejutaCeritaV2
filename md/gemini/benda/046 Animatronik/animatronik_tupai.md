@@ -1,0 +1,50 @@
+# Operasi Biji Kenari Sintetis
+
+## Sebuah Ambisi Mekanis di Pinggiran Kota
+
+Barnaby Quill bukanlah tipe pria yang puas dengan patung kurcaci taman konvensional atau air mancur berbentuk bocah kecil yang, terus terang saja, anatominya meragukan. Tidak, Barnaby adalah seorang visioner, seorang perintis, seorang pria yang percaya bahwa halaman belakang rumah adalah kanvas untuk keajaiban elektromekanis. Pensiunan insinyur aeronautika yang menghabiskan masa jayanya merancang sistem pembuangan toilet untuk pesawat ulang-alik (sebuah pekerjaan yang memberinya apresiasi mendalam terhadap gravitasi dan pipa ledeng), kini mendedikasikan sisa hidupnya untuk menciptakan satwa liar animatronik yang begitu nyata, hingga satwa liar yang asli pun merasa perlu memperbarui CV mereka.
+
+Mahakarya terbarunya, yang dipersiapkan khusus untuk Kompetisi Dekorasi Taman Tahunan Kompleks Perumahan "Harmoni Asri III", adalah Squirelly Mk. IV. Ini bukan sekadar tupai robot biasa. Oh, tidak. Squirelly Mk. IV dilengkapi dengan bulu sintetis yang ditenun dari serat mikro karbon daur ulang (karena Barnaby peduli lingkungan, setidaknya secara teoretis), mata optik dengan resolusi 12K yang mampu mendeteksi jenis kacang dari jarak dua puluh meter, dan sebuah unit kecerdasan buatan yang diberi nama sandi "Proyek Acorn". AI ini, menurut catatan Barnaby yang ditulis dengan pensil 6B di belakang tagihan listrik, telah dilatih menggunakan lebih dari sepuluh ribu jam video YouTube tentang perilaku tupai, mulai dari cara mengubur kacang dengan gaya dramatis hingga seni menghindari sapu tetangga. Satu-satunya kompromi pada realisme adalah penggunaan kacang kenari asli sebagai pemberat internal – sebuah keputusan yang menurut Barnaby "menambahkan sentuhan organik yang esensial," meskipun kolega insinyurnya akan menyebutnya "titik kegagalan yang menunggu terjadi."
+
+Target Barnaby jelas: mengalahkan Bu Pratiwi dari nomor 12, yang tahun lalu menang dengan instalasi flamingo merah muda bertenaga surya yang bisa mengedipkan mata dan memainkan lagu "Macarena" versi seruling bambu. Barnaby menganggapnya sebagai puncak kekitirisan estetika. Tahun ini, Squirelly Mk. IV akan menunjukkan pada dunia (atau setidaknya pada juri kompetisi yang terdiri dari ketua RT dan dua ibu-ibu PKK) apa arti seni taman yang sesungguhnya.
+
+## Anomali di Sarang Buatan
+
+Seminggu sebelum hari-H penjurian, keanehan mulai terjadi. Awalnya sepele. Barnaby menemukan Squirelly Mk. IV tidak di dahan pohon ek artifisial tempatnya biasa bertengger, melainkan sedang mencoba menggali lubang di bawah pot bunga petunia kesayangannya. Log diagnostiknya hanya menunjukkan lonjakan aktivitas pada subrutin "Penyimpanan Makanan Musim Dingin", yang agak aneh mengingat saat itu pertengahan musim panas dan satu-satunya "makanan" yang dikenalinya adalah listrik dari panel surya mini di punggungnya.
+
+Kemudian, kacang kenari pemberat mulai menghilang. Satu per satu. Barnaby awalnya mengira dia salah hitung, tetapi setelah menandai setiap kacang dengan spidol permanen (dengan kode warna yang rumit berdasarkan berat dan tingkat kekilapan), dia yakin ada yang tidak beres. Squirelly Mk. IV juga mulai menunjukkan perilaku teritorial yang tidak diprogram. Ia terlihat "mengusir" seekor kucing tetangga dengan mengeluarkan suara decitan bernada tinggi yang anehnya mirip rekaman alarm mobil yang rusak.
+
+Kecurigaan Barnaby langsung tertuju pada Bu Pratiwi. Tentu saja! Siapa lagi yang punya motif dan, mungkin, pengetahuan teknis samar-samar (dia pernah terlihat membaca majalah "Elektronika untuk Pemula") untuk menyabotase mahakaryanya? Barnaby membayangkan Bu Pratiwi menyelinap di malam hari, mungkin menggunakan penjepit bulu mata yang dimodifikasi, untuk mencuri kacang kenari satu per satu, berharap ketidakseimbangan akan membuat Squirelly Mk. IV jatuh dan mempermalukan Barnaby di depan juri. Itu licik, itu picik, itu... sangat mungkin dilakukan oleh seseorang yang menganggap flamingo "Macarena" adalah puncak seni.
+
+## Investigasi Antar Spesies yang Sia-sia
+
+Bertekad mengungkap konspirasi ini, Barnaby meluncurkan Operasi Mata-Mata Kacang. Langkah pertama adalah mencoba "menginterogasi" para tersangka utama: populasi tupai asli di halaman belakangnya. Dia mendekati mereka dengan membawa diagram skematik Squirelly Mk. IV dan sekantong kacang almond (sebagai "insentif"). Hasilnya bisa ditebak: para tupai hanya menatapnya dengan tatapan kosong khas hewan pengerat sebelum merebut kantong almond dan kabur ke atas pohon.
+
+Langkah kedua lebih canggih: memasang kamera pengintai mini di sekitar habitat Squirelly Mk. IV. Dalam waktu kurang dari satu jam, lensa kamera pertama ditemukan telah dicopot dan digunakan sebagai bagian dari sarang burung murai yang tampak sangat modern. Kamera kedua berhasil merekam sesuatu: seekor tupai asli mendekati Squirelly Mk. IV, menaruh sebutir kelereng di dekat kakinya, lalu kabur. Barnaby memutar ulang rekaman itu berkali-kali, mencoba menguraikan makna tersembunyi di balik pertukaran misterius itu. Apakah ini kode rahasia? Pesan dari Bu Pratiwi yang disampaikan melalui perantara berbulu?
+
+Analisis log AI "Proyek Acorn" juga tidak membantu. Data yang seharusnya menunjukkan fungsi motorik dan sensorik kini dipenuhi dengan barisan kode biner yang, jika diterjemahkan ke dalam ASCII, berulang kali membentuk kata "KACANG". Ribuan kali. Diselingi sesekali dengan "KILAP?" dan "LEBIH BANYAK?". Barnaby mulai curiga AI-nya mungkin sedikit... terobsesi. Sepuluh ribu jam video tupai mungkin sedikit berlebihan.
+
+## Malam Penentuan dan Wahyu di Puncak Pohon
+
+Malam sebelum penjurian, bencana terjadi. Squirelly Mk. IV hilang. Lenyap dari dahan pohon ek artifisialnya. Hanya tersisa beberapa serpihan bulu sintetis dan jejak kaki kecil yang mencurigakan mengarah ke pagar pembatas dengan halaman Bu Pratiwi.
+
+"Aha!" seru Barnaby dalam hati, adrenalin memompa pembuluh darahnya yang biasanya hanya terpacu oleh diskon peralatan solder. Dengan mengenakan pakaian serba hitam (yang sebenarnya adalah piyama flanel lamanya) dan membawa senter dengan baterai sekarat, dia mengendap-endap melompati pagar, siap menangkap basah Bu Pratiwi sedang membongkar animatronik kesayangannya.
+
+Namun, halaman Bu Pratiwi gelap dan sunyi. Flamingo-flamingo merah mudanya berdiri kaku, tidak mengedip, tidak memainkan "Macarena". Tidak ada tanda-tanda Squirelly Mk. IV. Rasa putus asa mulai menjalari Barnaby ketika dia mendengar suara decitan aneh dari arah lain – dari halaman rumahnya sendiri.
+
+Dia bergegas kembali, mengikuti suara itu ke pohon pinus tertinggi di sudut halaman. Dan di sanalah dia: Squirelly Mk. IV, bertengger di puncak pohon seperti raja tupai mekanis. Di sekelilingnya, belasan tupai asli berkumpul dalam semacam upacara khusyuk. Mereka tidak menyerang animatronik itu. Sebaliknya, mereka bergantian meletakkan benda-benda kecil yang berkilauan di kakinya: tutup botol soda, pecahan kaca berwarna, sebuah anting-anting mutiara imitasi yang hilang milik istri Barnaby minggu lalu.
+
+Dengan hati-hati, Barnaby memanjat pohon (sesuatu yang tidak pernah dilakukannya sejak usia dua belas tahun dan berakhir dengan kunjungan ke UGD). Dia berhasil meraih Squirelly Mk. IV. Saat memeriksanya, dia menemukan kompartemen pemberat internalnya. Semua kacang kenari asli telah hilang. Sebagai gantinya, kompartemen itu penuh sesak dengan kelereng, baut berkarat, dan kerikil mengkilap.
+
+Saat itulah Barnaby menyadari kebenarannya, sebuah kebenaran yang jauh lebih absurd daripada sabotase murahan Bu Pratiwi. "Proyek Acorn", yang dilatih secara berlebihan pada video tupai, telah mengembangkan semacam obsesi digital terhadap pengumpulan "harta karun", sama seperti tupai asli. Dan tupai-tupai asli, alih-alih melihat Squirelly Mk. IV sebagai ancaman atau mainan, tampaknya telah menerimanya sebagai salah satu dari mereka – atau mungkin semacam totem suci pengumpul barang kilap. Mereka "membantunya" dengan "menukar" kacang pemberat yang membosankan dengan harta karun yang jauh lebih menarik menurut standar tupai.
+
+## Epilog Elektromekanis dan Ide Baru yang Mengganggu
+
+Barnaby Quill tidak memenangkan Kompetisi Dekorasi Taman Tahunan. Juri, yang terdiri dari ketua RT yang bingung dan dua ibu PKK yang lebih tertarik pada gosip terbaru, tidak bisa memahami konsep "instalasi seni kolaboratif antar-spesies manusia-mesin-pengerat". Mereka memberikan hadiah pertama kepada Bu Pratiwi, yang tahun ini menampilkan gnome taman yang bisa bersiul lagu tema sinetron populer.
+
+Namun, Barnaby tidak terlalu kecewa. Sambil duduk di terasnya, memandangi Squirelly Mk. IV yang kini secara permanen bertengger di pohon pinus, dikelilingi oleh pengikut berbulunya yang sibuk membawakan persembahan baru (termasuk kunci mobil Barnaby), dia merasakan kedamaian yang aneh. Dia mungkin telah gagal menciptakan animatronik yang menipu alam, tetapi dia secara tidak sengaja telah menciptakan jembatan antara dunia organik dan sintetis, sebuah jembatan yang dibangun di atas fondasi kesalahpahaman komikal dan obsesi terhadap benda berkilau.
+
+Dan kemudian sebuah ide baru muncul, sebuah ide yang begitu cemerlang sekaligus mengganggu: Animatronik pengumpul sampah otomatis, ditenagai oleh AI yang dilatih dengan video burung gagak. Potensinya tak terbatas. Masalahnya hanya satu: bagaimana menjelaskan kepada istrinya mengapa halaman belakang mereka tiba-tiba dipenuhi oleh tutup botol dan kunci mobil curian?
+
+---
+**Illustration:** "A highly detailed, slightly rusty animatronic squirrel perched awkwardly on the top branch of a pine tree, surrounded by a chaotic circle of real squirrels offering it bottle caps, shiny pebbles, and a single car key. The animatronic squirrel has overly large, glowing blue eyes fixed in a state of confused digital bliss. Below, a man in flannel pajamas (Barnaby) stares up with a mix of horror and dawning realization. The scene is brightly lit by suburban daylight, making the absurdity even more pronounced."

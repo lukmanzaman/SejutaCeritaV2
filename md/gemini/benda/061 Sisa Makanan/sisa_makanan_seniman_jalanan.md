@@ -1,0 +1,84 @@
+# Elegi Sepiring Nasi Kemarin Sore
+
+Di sudut Kota Buaya Tersenyum yang ramai namun menyimpan keanehan di tiap lekuk gangnya, hiduplah seorang visioner kuliner yang disalahpahami, atau mungkin lebih tepatnya, seorang seniman jalanan dengan medium yang tidak konvensional. Namanya Bang Kumis Mengkilap, bukan karena kumisnya terbuat dari logam mulia, melainkan karena kebiasaannya mengoleskan sedikit minyak jelantah bekas menggoreng tempe sebagai pomade alami. Ia percaya bahwa sisa makanan bukanlah sampah, melainkan kanvas bisu yang menyimpan jeritan artistik terakhir dari bahan-bahan yang pernah berjaya di piring makan.
+
+## Pertemuan di Bawah Lampu Neon Kedai Martabak
+
+Malam itu, udara Kota Buaya Tersenyum terasa lembap, membawa aroma campuran antara knalpot metromini, bunga melati dari penjual kalung, dan tentu saja, bau khas got mampet yang entah kenapa selalu lebih pekat di hari Selasa. Bang Kumis Mengkilap sedang melakukan patroli rutinnya di sekitar Gang Kecap Manis Nomor Pi, sebuah lorong sempit yang terkenal karena genangan airnya secara misterius selalu beraroma kecap manis, bahkan saat musim kemarau panjang sekalipun. Matanya yang terlatih, mampu membedakan antara sampah organik biasa dan potensi mahakarya, tertuju pada sebuah bungkusan kertas minyak kusam di dekat tempat sampah kedai martabak "Terang Bulan Menggoda Iman".
+
+Bungkusan itu tidak seperti sisa makanan lainnya. Ada aura... keagungan yang memancar darinya. Bukan sekadar nasi goreng sisa, ini adalah *Nasi Goreng Sisa Semalam* (yang kemudian disingkat NGS oleh Bang Kumis demi efisiensi artistik). Warnanya tidak pucat pasi seperti sisa makanan pada umumnya, melainkan memiliki gradasi cokelat keemasan yang kompleks, diselingi butiran nasi yang tampak berkilauan terkena pantulan lampu neon kedai. Beberapa potong acar timun tergeletak dengan komposisi yang seolah disengaja, membentuk konstelasi minor di atas lautan karbohidrat. Dan yang paling menarik perhatian Bang Kumis adalah sebutir kacang polong tunggal yang tampak... mengawasinya. Ya, setiap kali Bang Kumis bergeser sedikit, kacang polong itu seolah ikut bergerak, mempertahankan kontak mata imajiner.
+
+"Ah, calon kolaborator," gumam Bang Kumis, kumisnya berkedut penuh antisipasi. Ia membungkuk, bukan dengan rasa jijik, melainkan dengan hormat layaknya seorang kurator museum menemukan artefak langka. Dibukanya bungkusan itu dengan hati-hati. Aroma bawang putih yang telah layu berpadu dengan semburat bau telur dadar yang mulai lelah, menciptakan buket olfaktori yang bagi Bang Kumis adalah simfoni potensi kreatif. Di dalam gundukan NGS itu, tersembunyi sepotong irisan wortel dengan bentuk yang aneh, hampir menyerupai profil samping seseorang yang sedang berpikir keras, atau mungkin hanya sedang menahan bersin. Bang Kumis memutuskan untuk mengabaikan interpretasi terakhir. Ini jelas pertanda.
+
+## Aspirasi Artistik Sebongkah Karbohidrat
+
+Kolaborasi antara Bang Kumis Mengkilap dan NGS bukanlah proses yang mudah dipahami oleh logika awam. Komunikasi mereka berlangsung dalam ranah subtil yang melampaui kata-kata. Bang Kumis akan duduk bersila di depan NGS yang telah diletakkan di atas selembar koran bekas (halaman iklan properti, karena NGS tampaknya memiliki selera humor ironis), lalu mulai bermeditasi. Ia mengklaim bisa merasakan "getaran emosional" dari NGS. Jika suhu NGS terasa sedikit lebih hangat di bagian tertentu, itu artinya ia setuju dengan ide artistik Bang Kumis. Jika beberapa butir nasi tampak mengering lebih cepat, itu tandanya NGS sedang ragu.
+
+NGS, menurut interpretasi Bang Kumis, memiliki ambisi yang besar. Ia tidak ingin sekadar menjadi pajangan statis. Ia ingin menjadi sebuah mural epik di dinding Gang Kecap Manis Nomor Pi. Sebuah karya yang menceritakan kisah heroik perjalanan sebutir nasi, dari sawah hingga wajan penggorengan, melewati drama percintaan dengan bumbu dapur, hingga akhirnya mencapai pencerahan sebagai sisa makanan yang bermartabat. Judul tentatifnya: "Dari Gabah Menjadi Gundukan: Sebuah Odisei Gastronomi".
+
+Bang Kumis bekerja dengan tekun. Dinding bata merah yang lembap menjadi kanvasnya. Dengan spatula kecil yang biasa digunakan untuk mencongkel kerak gosong di wajan, ia mulai mengaplikasikan NGS ke dinding. Setiap butir nasi ditempatkan dengan presisi. Potongan telur dadar digunakan untuk menciptakan efek chiaroscuro. Acar timun menjadi aksen warna yang menyegarkan. Dan irisan wortel berbentuk aneh itu? Bang Kumis menyimpannya untuk momen puncak, sebuah *pièce de résistance* yang akan mengunci keagungan karya tersebut. Ia merasa wortel itu menyimpan makna mendalam, mungkin representasi dari konsumen terakhir yang menikmati hidangan ini sebelum NGS memulai perjalanan artistiknya.
+
+Tentu saja, proses ini memiliki tantangan teknis. Gravitasi adalah musuh bebuyutan seni sisa makanan vertikal. Bang Kumis harus mengembangkan teknik perekat alami menggunakan campuran air tajin sisa dan getah nangka (yang didapatnya setelah bernegosiasi alot dengan pohon nangka di ujung gang). Proses ini lambat, meditatif, dan seringkali diganggu oleh kucing gang yang salah mengira mural tersebut sebagai prasmanan gratis.
+
+## Rivalitas Aroma dan Estetika
+
+Tidak semua orang di komunitas seni jalanan Kota Buaya Tersenyum menghargai visi Bang Kumis. Rival utamanya adalah seorang seniman bernama Mbak Brokoli Puitis. Sesuai namanya, Mbak Brokoli hanya bekerja dengan bahan-bahan segar, organik, dan seringkali berwarna hijau. Karyanya berupa instalasi temporer di taman-taman kota, patung-patung abstrak yang terbuat dari kangkung ikat, mozaik dari biji quinoa warna-warni, atau relief dinding yang dipahat dari bongkahan tahu sutra. Ia menganggap metode Bang Kumis sebagai "nekromansi kuliner" yang tidak higienis dan secara estetika ofensif.
+
+Suatu sore di Taman Kota Beraroma Petai (nama taman ini cukup literal), keduanya tak sengaja bertemu. Bang Kumis sedang mencari inspirasi dari komposisi kulit petai yang berserakan, sementara Mbak Brokoli sedang menyusun ulang instalasi terbarunya yang berjudul "Ratapan Seikat Bayam Organik".
+
+"Ah, Maestro Daur Ulang," sapa Mbak Brokoli dengan nada yang setajam irisan pisau keramiknya. "Masih bermain-main dengan fosil makanan?"
+
+Bang Kumis Mengkilap hanya tersenyum tipis, kumisnya berkilau di bawah sinar matahari sore. "Setiap sisa memiliki cerita, Mbak Brokoli. Saya hanya penerjemahnya. Berbeda dengan sayuran segar yang, yah, terus terang, agak cerewet dan belum punya banyak pengalaman hidup."
+
+Mbak Brokoli mendengus, ujung hidungnya sedikit berkerut seolah mencium bau basi dari jarak sepuluh meter. "Seni itu tentang kehidupan, pertumbuhan, vitalitas! Bukan tentang pembusukan dan bakteri patogen. Karyamu itu, maaf saja, lebih cocok jadi kompos daripada dipajang di ruang publik."
+
+"Kompos juga bagian dari siklus kehidupan, Mbak," balas Bang Kumis dengan tenang. "Mungkin suatu hari nanti, kompos dari karya saya akan menyuburkan bayam organik untuk instalasi Mbak selanjutnya. Kita semua terhubung dalam jaring-jaring nutrisi universal."
+
+Mbak Brokoli Puitis hanya bisa memutar bola matanya dan kembali fokus merapikan sehelai daun kale yang sedikit layu, bergumam tentang betapa rendahnya standar artistik di kota ini. Pertemuan itu berakhir dengan keheningan canggung yang hanya dipecah oleh suara pedagang es potong yang lewat.
+
+## Inspeksi Mendadak Pak Tertib
+
+Kabar tentang mural nasi goreng di Gang Kecap Manis Nomor Pi akhirnya sampai ke telinga pihak berwenang, dalam hal ini, Departemen Kebersihan dan Pertamanan Kota Buaya Tersenyum. Petugas yang ditugaskan untuk melakukan inspeksi adalah Pak Tertib Basuki, seorang pria paruh baya dengan seragam khaki yang selalu licin dan ekspresi wajah yang sulit ditebak antara bosan dan prihatin.
+
+Pak Tertib dikenal sebagai petugas yang tegas namun diam-diam memiliki jiwa seni yang terpendam. Di waktu luangnya, ia gemar membuat miniatur perahu layar dari kulit jeruk bali sisa. Ia tiba di Gang Kecap Manis Nomor Pi dengan membawa formulir teguran standar (dicetak di atas kertas daur ulang berwarna krem pucat) dan sebuah semprotan disinfektan berukuran jumbo.
+
+Saat melihat mural NGS yang sudah separuh jadi itu, Pak Tertib berhenti sejenak. Ia mendekat, bukan untuk langsung menyemprotnya, tapi untuk mengamati detailnya. Harus diakuinya, ada sesuatu yang... memikat. Komposisi acar timunnya mengingatkannya pada lukisan gaya pointilisme. Gradasi warna nasi gorengnya memiliki kedalaman yang tak terduga. Dan aroma bawang putih yang mulai menua itu, entah kenapa, membangkitkan nostalgia masa kecilnya saat ibunya sering memasak nasi goreng sisa untuk sarapan.
+
+Namun, tugas adalah tugas. Kebersihan kota adalah prioritas. Mural yang terbuat dari bahan organik yang mudah membusuk jelas melanggar beberapa peraturan daerah sekaligus. Pak Tertib menghela napas. Ia mengeluarkan formulirnya. Tapi sebelum mulai menulis, matanya tertumbuk pada irisan wortel berbentuk aneh yang disimpan Bang Kumis di dekat mural, menunggu giliran untuk dipasang. Pak Tertib memicingkan mata. Bentuk itu... sangat familiar. Mirip sekali dengan profil samping Pak Walikota Widagdo Kusumojoyo yang sering muncul di koran lokal. Apakah ini sebuah kebetulan? Atau sindiran politik yang cerdas tersembunyi dalam medium yang absurd?
+
+Pak Tertib merasakan dilema. Di satu sisi, peraturan harus ditegakkan. Di sisi lain, ia merasa karya ini memiliki nilai lebih dari sekadar tumpukan sisa makanan. Ia memutuskan untuk memberi Bang Kumis peringatan lisan terlebih dahulu, memberinya waktu 2x24 jam untuk "membersihkan instalasi seni temporernya" sebelum tindakan lebih lanjut diambil. Sebuah kompromi yang ia harap cukup adil, meskipun ia tahu Bang Kumis mungkin akan menganggapnya sebagai sensor artistik.
+
+## Krisis Kreatif dan Ancaman Penggusuran
+
+Peringatan dari Pak Tertib membuat Bang Kumis Mengkilap sedikit gusar, namun NGS-lah yang tampaknya paling terpengaruh. Bang Kumis merasakan "getaran pesimisme" dari kolaborator karbohidratnya. Beberapa bagian mural mulai terlihat lebih lembap dari biasanya, seolah NGS sedang menangis dalam diam. Cuaca mendung yang menggantung di atas Kota Buaya Tersenyum juga tidak membantu. Kelembapan udara yang tinggi mengancam integritas perekat air tajin dan getah nangka.
+
+Seolah itu belum cukup, Mbak Brokoli Puitis tampaknya tidak bisa menahan diri untuk tidak ikut campur. Bang Kumis menemukan beberapa spora jamur berwarna hijau cerah yang tampak asing tumbuh di sudut bawah mural. Ia curiga ini adalah sabotase halus dari rivalnya, upaya untuk mempercepat proses pembusukan alami dengan memperkenalkan 'elemen kehidupan' versi Mbak Brokoli.
+
+Bang Kumis merasa tertekan. Waktu hampir habis. Karyanya terancam oleh alam, birokrasi, dan intrik dunia seni. Ia menatap NGS, mencoba mencari inspirasi terakhir. "Bertahanlah, kawan," bisiknya pada gundukan nasi goreng itu. "Mahakarya butuh perjuangan." NGS merespons dengan mengeluarkan sedikit uap air, yang diinterpretasikan Bang Kumis sebagai anggukan setuju yang penuh determinasi. Saat itulah ia memutuskan untuk memasang irisan wortel berbentuk profil walikota itu sebagai klimaks karyanya, tepat di tengah mural. Sebuah langkah berani, mungkin sedikit provokatif, tapi ia merasa NGS menginginkannya.
+
+## Intervensi Unggas dan Aroma Soto Tak Terduga
+
+Hari H penggusuran tiba. Pak Tertib Basuki datang tepat waktu, kali ini membawa serta dua orang staf kebersihan dengan sapu lidi dan karung goni besar. Wajahnya tampak lebih tegas dari sebelumnya. Bang Kumis Mengkilap berdiri pasrah di depan muralnya yang hampir selesai, hanya tinggal sentuhan akhir pada irisan wortel sentral.
+
+Tepat ketika Pak Tertib mengangkat tangannya, memberi isyarat kepada stafnya untuk mulai membersihkan, terjadilah serangkaian peristiwa absurd yang hanya mungkin terjadi di Kota Buaya Tersenyum. Pertama, sekawanan burung merpati, yang entah kenapa hari itu tampak lebih gemuk dan terorganisir dari biasanya, menukik turun menuju mural. Mereka tidak terlihat seperti merpati biasa yang mencari remah-remah; mereka bergerak dengan formasi yang aneh, seolah menjalankan misi terstruktur untuk mematuk bagian-bagian tertentu dari mural NGS. Bang Kumis menduga ini adalah campur tangan terakhir Mbak Brokoli Puitis, mungkin merpati-merpati ini telah dilatih dengan diet ketat quinoa dan jus kale.
+
+Kedua, tepat di saat kritis tersebut, seorang penjual soto gerobak yang sedang terburu-buru karena dikejar waktu setoran, tersandung akar pohon beringin tua yang mencuat di trotoar Gang Kecap Manis Nomor Pi. Gerobaknya oleng, dan meskipun tidak sampai terguling, sebagian besar kuah soto panas yang beraroma sedap muncrat ke udara, menciptakan kabut gurih sesaat dan mendarat *di dekat* mural, bukan tepat mengenainya. Aroma soto yang kuat dan mendadak itu rupanya cukup untuk mengacaukan konsentrasi para merpati terlatih. Mereka berhenti mematuk, tampak bingung antara misi artistik destruktif dan insting dasar untuk mencari sumber aroma lezat.
+
+Ketiga, Pak Tertib Basuki, yang terkejut oleh insiden kuah soto terbang dan invasi merpati yang tiba-tiba, secara refleks meniup peluitnya untuk mengendalikan situasi. Namun, karena panik (dan mungkin karena peluitnya sudah lama tidak diservis), suara yang keluar bukanlah tiupan nyaring standar, melainkan bunyi melengking yang aneh, sangat mirip dengan suara kucing marah. "Meooooowww!"
+
+Kombinasi aroma soto yang membingungkan dan suara kucing dari seorang petugas berseragam khaki sudah cukup untuk membuat kawanan merpati itu kabur tunggang-langgang, melupakan misi mereka dan mungkin mempertanyakan kembali realitas eksistensi mereka sebagai unggas urban.
+
+## Karya Agung yang Fana dan Secercah Pengakuan
+
+Kekacauan singkat itu memberi Bang Kumis Mengkilap kesempatan emas. Dengan gerakan cepat dan terampil, ia mengambil irisan wortel berbentuk profil walikota – yang kini sedikit terkukus oleh uap soto – dan menempelkannya dengan mantap di pusat mural NGS. Karya itu kini lengkap. "Dari Gabah Menjadi Gundukan: Sebuah Odisei Gastronomi" telah mencapai bentuk finalnya, lengkap dengan sentuhan politis yang ambigu.
+
+Pak Tertib Basuki, setelah berhasil menguasai diri (dan peluitnya), menatap mural yang kini utuh. Ia melihat irisan wortel itu, yang kini tampak lebih jelas profilnya setelah sedikit terkena uap panas. Ia melihat kekacauan yang baru saja terjadi. Ia melihat ekspresi puas di wajah Bang Kumis. Sesuatu dalam dirinya bergeser. Mungkin ini memang bukan sekadar sampah. Mungkin ini adalah bentuk ekspresi yang aneh, fana, tapi tulus.
+
+"Baiklah," kata Pak Tertib akhirnya, suaranya kembali datar namun ada sedikit nada berbeda. "Mengingat insiden barusan... dan nilai... artistik... temporer... dari instalasi ini, saya akan mengklasifikasikannya sebagai 'pertunjukan seni jalanan spontan'. Anda punya waktu 24 jam penuh terhitung sejak sekarang sebelum jadwal pembersihan rutin berlaku." Ia memberi hormat singkat, lalu berbalik dan pergi bersama stafnya yang tampak kebingungan, meninggalkan Bang Kumis dan NGS dalam keheningan yang hampir sakral.
+
+Di ujung gang, Mbak Brokoli Puitis, yang rupanya mengamati dari kejauhan, hanya bisa menghela napas kecewa sambil meremas sehelai daun arugula organik hingga layu di tangannya.
+
+Bang Kumis Mengkilap menepuk lembut bagian mural yang terbuat dari telur dadar. "Kita berhasil, kawan," bisiknya. NGS tidak merespons secara fisik, tapi Bang Kumis bisa merasakan gelombang kepuasan yang hangat memancar dari setiap butir nasinya. Karya mereka mungkin hanya akan bertahan sehari, sebuah elegi singkat untuk sepiring nasi kemarin sore, tapi ia telah ada, telah dilihat, dan telah membingungkan sekawanan merpati. Bagi Bang Kumis, itu sudah cukup. Ia pun mulai melirik tempat sampah di seberang gang, matanya menangkap kilau menarik dari bungkus lontong sayur sisa. Kanvas baru telah memanggil.
+
+---
+**Illustration:** "A detailed, slightly grimy street art mural in an Indonesian alleyway ('Gang Kecap Manis Nomor Pi'). The mural is made entirely of glistening, textured leftover fried rice, peas, scallions, fragments of fried egg, and strategically placed cucumber pickles. Its centerpiece is a carrot slice shaped uncannily like a local mayor's profile, slightly steamed. Standing beside it proudly is a quirky Indonesian street artist with a ridiculously shiny mustache ('Bang Kumis Mengkilap') holding a small spatula. A stern-looking sanitation officer ('Pak Tertib Basuki') is walking away, looking conflicted, holding a whistle that seems to have malfunctioned. In the background, pigeons are flying away chaotically, confused by the lingering steam from spilled soto broth (cart barely visible) and the sound of a cat's meow."

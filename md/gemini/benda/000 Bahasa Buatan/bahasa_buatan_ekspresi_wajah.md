@@ -1,0 +1,40 @@
+# Manual Wajah Universal Hampir Gagal
+
+## Laboratorium Linguistik yang Agak Runtuh
+
+Di sudut kota yang lebih terkenal karena kemacetan lalu lintasnya yang legendaris daripada inovasi linguistiknya, berdiri megah (jika 'megah' bisa berarti 'miring sedikit ke kiri dan kehilangan beberapa genteng') Institut Pengembangan Bahasa Sintetis Terpadu, atau disingkat IDBST. Institut ini bertempat di bekas pabrik biskuit era Victoria yang aromanya samar-samar masih mengingatkan pada mentega tengik dan ambisi yang gagal. Misi utama institut ini, yang dipimpin oleh Dr. Althea Grimstone yang tatapannya bisa membekukan kopi panas dari jarak sepuluh meter, adalah menciptakan "Globavox," bahasa buatan yang dirancang untuk menyatukan umat manusia dalam harmoni komunikasi yang sempurna. Atau setidaknya, memungkinkan orang memesan roti panggang di negara asing tanpa secara tidak sengaja menyinggung ibu mertua pelayan.
+
+Proyek ini dipelopori oleh Dr. Barnaby Quill, seorang pria yang antusiasmenya terhadap tata bahasa hanya bisa disaingi oleh kecintaannya pada sweter berpola argyle yang meragukan. Barnaby percaya Globavox adalah puncak evolusi linguistik. Bahasa itu logis, efisien, dan sama sekali tidak memiliki ambiguitas yang mengganggu bahasa alami seperti, misalnya, mencoba memahami apakah "ya" benar-benar berarti "ya" atau "mungkin jika bintang-bintang sejajar dan saya sudah minum kopi ketiga saya." Masalahnya, Globavox *terlalu* efisien. Ia begitu bersih dari nuansa emosional sehingga mengucapkan "Aku mencintaimu" dalam Globavox terdengar seperti membacakan daftar belanjaan untuk bahan pembersih industri. Pernyataan perang terdengar seperti pengumuman jadwal kereta api yang sedikit tertunda. Ini menjadi masalah.
+
+## Solusi yang Mengernyitkan Dahi
+
+"Kita butuh... ekspresi," geram Dr. Grimstone suatu Selasa pagi yang suram, setelah mendengar Barnaby mencoba menyampaikan simpati atas kematian hamster peliharaan kolega menggunakan Globavox, yang hasilnya terdengar seperti instruksi perakitan perabotan Swedia. "Standar. Terukur. Tidak ambigu."
+
+Maka, lahirlah Proyek Pelengkap Ekspresi Wajah Terstandardisasi (PPEWT). Dan untuk memimpin proyek ambisius ini, mereka mempekerjakan satu-satunya orang yang tampaknya memenuhi syarat (atau setidaknya, satu-satunya yang menjawab iklan lowongan kerja yang agak aneh itu): seorang mantan seniman pantomim bernama Monsieur Antoine Dubois, yang bersikeras dipanggil "Pip". Pip adalah pria kurus dengan kumis yang tampak seperti dua ulat bulu yang berkelahi di atas bibir atasnya, dan dia mengklaim memiliki "kendali penuh atas setiap otot wajah, bahkan yang belum ditemukan oleh ilmu kedokteran."
+
+Sesi pelatihan PPEWT dengan cepat berubah menjadi mimpi buruk komedi. Pip, dengan semangat seorang martir artistik, mencoba mendemonstrasikan "Senyum Tulus Tingkat 3 (Untuk Kolega yang Baru Dipromosikan)". Hasilnya lebih mirip seringai seseorang yang baru saja menelan tawon hidup. Ketika dia mencoba mengajarkan "Kekecewaan Ringan (Versi Birokratis)", beberapa peserta pelatihan tampak seperti sedang mengalami serangan stroke ringan, sementara yang lain terlihat seperti baru saja mengingat bahwa mereka lupa mematikan setrika di rumah tiga hari yang lalu.
+
+Barnaby Quill, yang selalu bersemangat, mencoba meniru "Ketertarikan Sopan" yang didemonstrasikan Pip. Sayangnya, kombinasi alis terangkat dan sudut mulut yang sedikit turun secara universal diinterpretasikan oleh rekan-rekannya sebagai "Sinyal Bahaya: Keracunan Makanan Segera Terjadi." Upaya Dr. Grimstone untuk menampilkan "Kepemimpinan yang Mengayomi" secara tidak sengaja menghasilkan ekspresi yang biasanya diasosiasikan dengan penjahat super yang baru saja mengungkapkan rencana jahatnya untuk mengubah semua persediaan teh dunia menjadi sup kental rasa brokoli.
+
+## Komplikasi Internasional Berbasis Kedutan
+
+Situasi mencapai titik kritis selama kunjungan delegasi penting dari Federasi Filateli Internasional (jangan tanya). Barnaby ditugaskan untuk menyambut mereka menggunakan kombinasi Globavox dan PPEWT. Dia dengan hati-hati mengucapkan salam selamat datang yang sempurna secara gramatikal dalam Globavox, sambil secara bersamaan mencoba menampilkan "Keramahan Profesional Tingkat 5".
+
+Sayangnya, dalam konsentrasinya yang intens, otot pipi kirinya mulai berkedut tak terkendali. Menurut manual PPEWT, kedutan spesifik itu (Kedutan Sub-Orbital Tipe Gamma) secara resmi berarti "Antusiasme Terkendali Terhadap Prospek Perdagangan yang Saling Menguntungkan". Namun, bagi ketua delegasi, seorang pria bernama Günther, yang kebetulan berasal dari daerah kecil di Bavaria di mana kedutan pipi kiri yang tak disengaja secara turun-temurun dianggap sebagai penghinaan terburuk yang mungkin terjadi pada koleksi perangko seseorang, itu adalah deklarasi perang filateli.
+
+Insiden itu membutuhkan waktu tiga minggu, lima permintaan maaf diplomatik yang ditulis dalam Globavox (yang hanya memperburuk keadaan), dan pengiriman darurat satu set perangko langka bergambar burung dodo yang sedang bermain ski untuk meredakan ketegangan. Dr. Grimstone mulai mempertimbangkan kembali seluruh konsep standardisasi.
+
+## Epifani di Tengah Reruntuhan Biskuit
+
+Saat itulah Barnaby mengalami pencerahan. Itu terjadi bukan di ruang rapat yang steril, tetapi di lorong belakang institut yang lembap, di mana sepotong plester langit-langit baru saja jatuh dan nyaris mengenai kepalanya. Dia menatap remah-remah plester itu, lalu pada salinan manual PPEWT setebal 800 halaman yang dibawanya.
+
+"Masalahnya bukan bahasanya," gumamnya pada seekor laba-laba yang sedang sibuk menenun jaring di sudut. "Atau wajahnya. Masalahnya adalah... *kita*."
+
+Dia menyadari bahwa upaya untuk menstandardisasi ekspresi manusia sama absurdnya dengan mencoba membuat semua kucing mengeong dalam kunci C mayor. Kekacauan, ambiguitas, alis yang terangkat secara spontan, senyum yang sedikit miring – itulah yang membuat komunikasi manusia... manusiawi. Bahasa buatan yang sempurna dan ekspresi wajah yang diatur seperti termostat mungkin efisien, tetapi juga menghilangkan jiwa dari interaksi.
+
+Dengan semangat baru, Barnaby menyerbu kantor Dr. Grimstone. Dia tidak repot-repot menggunakan Globavox atau PPEWT. Dia hanya berbicara, dengan sedikit gagap dan antusiasme yang meluap-luap, menjelaskan teorinya bahwa mungkin, hanya mungkin, cara terbaik untuk berkomunikasi adalah dengan benar-benar mencoba memahami satu sama lain, dengan segala kekacauan dan ketidaksempurnaan yang menyertainya.
+
+Dr. Grimstone menatapnya lama, ekspresinya tidak terbaca (dia telah menyerah pada PPEWT setelah insiden filateli). Akhirnya, dia berkata, "Quill, itu adalah gagasan paling tidak ilmiah, paling tidak efisien, dan paling... masuk akal yang pernah saya dengar sepanjang minggu ini." Dia tidak memecatnya. Sebaliknya, dia membubarkan Proyek PPEWT dan mengalihkan dananya untuk menyelidiki apakah aroma biskuit tua yang samar-samar di gedung itu dapat dikemas dan dijual sebagai parfum nostalgia. Globavox tetap ada, tetapi lebih sebagai keingintahuan akademis daripada solusi universal. Dan Pip? Dia kembali ke dunia pantomim, di mana setidaknya ketika dia berpura-pura terjebak dalam kotak tak terlihat, orang-orang mengerti maksudnya.
+
+---
+**Illustration:** "A chaotic classroom scene inside a crumbling Victorian biscuit factory. A skinny mime instructor with a frantic expression and an exaggerated mustache (Pip) is trying to teach awkward academics in tweed jackets how to make standardized facial expressions. One academic (Barnaby) is accidentally pulling a face of extreme indigestion while aiming for 'Polite Interest'. Another stern-looking academic (Dr. Grimstone) accidentally looks like a cartoon villain revealing a master plan. Floating chalk diagrams illustrate horrifyingly complex facial muscle movements labeled 'Joy Level 7' and 'Bureaucratic Annoyance'. A lone spider weaves a web in the corner, looking unimpressed."

@@ -1,0 +1,44 @@
+# Pelabuhan Riang Gembira Kapal Karam
+
+## Konsultan Kesialan dan Teluk yang Meragukan
+
+Barnaby Buttercup bukanlah tipe orang yang Anda harapkan muncul di sebuah teluk terpencil yang lebih mirip tempat peristirahatan terakhir bagi kapal-kapal bernasib buruk daripada tujuan wisata populer. Dulunya seorang akuntan yang hidupnya diatur oleh spreadsheet dan tenggat waktu pajak, Barnaby kini menyandang gelar yang ia ciptakan sendiri: "Konsultan Kesialan Maritim". Pekerjaan ini, sejujurnya, lebih sering melibatkan kesialan daripada konsultasi, dan membawanya ke tempat-tempat yang bahkan peta paling optimis pun enggan menandainya.
+
+Tempat terbaru ini adalah Teluk Bangkai Riang, sebuah nama yang ironisnya seperti lelucon kosmik. Teluk itu adalah kuburan kapal yang sesungguhnya, di mana rangka-rangka berkarat mencuat dari air seperti jari-jari keriput raksasa yang menunjuk ke langit, seolah menyalahkan nasib buruk atau mungkin navigasi yang ceroboh. Anehnya, di tengah pemandangan suram ini, persiapan untuk acara tahunan "Karnaval Karam" sedang berlangsung meriah. Bendera warna-warni berkibar di tiang-tiang yang miring, lampu-lampu kelap-kelip dililitkan pada cerobong asap yang berlubang, dan di kejauhan, terdengar suara palu memaku sesuatu yang tampak seperti stan lempar gelang ke pelampung penyelamat.
+
+Barnaby datang bukan untuk kemeriahan absurd ini. Kliennya, sebuah perusahaan asuransi yang lebih memilih berkomunikasi melalui teka-teki daripada email langsung, menugaskannya untuk menemukan sisa-sisa kapal yang hilang bernama "Si Lumba-lumba Sial". Menurut dokumen yang diterima Barnaby (yang lebih mirip coretan anak TK daripada laporan resmi), kapal ini lenyap di sekitar Teluk Bangkai Riang beberapa dekade lalu, membawa muatan yang… yah, dokumen itu hanya menyebutnya "sangat penting dan mungkin sedikit licin".
+
+Barnaby menghela napas, menyesuaikan topi fedora-nya yang sedikit penyok, dan mengeluarkan buku catatannya. Item pertama yang ia tulis: "Catatan untuk diri sendiri: Tanyakan pada klien apa definisi 'licin' dalam konteks maritim."
+
+## Warga Lokal yang Lebih Aneh dari Muatan Hilang
+
+Menjelajahi Teluk Bangkai Riang seperti berjalan di dalam mimpi demam seorang perancang taman hiburan yang kehabisan ide. Barnaby melewati bangkai kapal tanker yang sebagian lambungnya telah diubah menjadi panggung musik dadakan, lengkap dengan drum set yang terbuat dari drum minyak bekas. Di sebelahnya, sebuah kapal penangkap ikan tua kini menjadi rumah bagi wahana "Pancing Bebek Logam", di mana bebek mainan yang berkarat mengapung di genangan air laut yang keruh.
+
+Upaya Barnaby untuk mengumpulkan informasi tentang Si Lumba-lumba Sial membawanya pada serangkaian pertemuan yang semakin membingungkan. Pertama, ia bertemu Agnes Periwinkle, mantan penyanyi opera bertubuh besar yang kini mengoperasikan kincir ria reyot yang entah bagaimana terpasang di menara pengawas sebuah kapal kargo tua. Agnes, sambil menyenandungkan aria dari opera yang tidak dikenal, memberitahu Barnaby bahwa Si Lumba-lumba Sial "dikutuk oleh nyanyian putri duyung yang sumbang" dan tenggelam saat mencoba "mengangkut keju paling bau di dunia".
+
+Selanjutnya, ada Jasper Jettison, seorang pria kurus dengan pakaian selam yang penuh tambalan, yang tampaknya menghabiskan sebagian besar waktunya menyelam di sekitar bangkai kapal, bukan untuk mencari harta karun, tetapi untuk "kacamata sebelah kiri yang hilang saat insiden gurita tahun lalu". Menurut Jasper, Si Lumba-lumba Sial adalah "kapal penyelundup kaus kaki bermotif flamingo" dan tenggelam karena "kaptennya alergi warna pink".
+
+Terakhir, Barnaby berbincang dengan Silas Stern, penjaga mercusuar yang berdiri di atas menara yang anehnya tidak memancarkan cahaya sama sekali. Silas hanya berbicara dalam bentuk peribahasa laut yang membingungkan. Ketika ditanya tentang Si Lumba-lumba Sial, ia hanya menjawab, "Angin laut tak pernah bertanya arah pada kerang," sebelum menawarkan Barnaby secangkir teh yang rasanya mencurigakan seperti air laut hangat.
+
+Barnaby mencatat semua kesaksian yang saling bertentangan ini. Buku catatannya kini lebih mirip naskah komedi absurd daripada catatan investigasi. Satu hal yang ia temukan, sebuah baterai tua berukuran aneh yang terdampar di pantai dekat mercusuar Silas, tampak tidak relevan, namun ia tetap menyimpannya di saku – kebiasaan lama dari masa akuntansinya untuk menyimpan kuitansi yang tidak jelas.
+
+## Malam Karnaval dan Kebenaran yang Lebih Licin dari Belut
+
+Malam Karnaval Karam tiba dengan kemeriahan yang kacau balau. Musik yang memekakkan telinga dari panggung kapal tanker beradu dengan derit kincir ria Agnes dan teriakan orang-orang yang mencoba memenangkan boneka ikan buntal di stan lempar jangkar. Di tengah hiruk-pikuk, Barnaby merasa ada sesuatu yang tidak beres. Bukan hanya fakta bahwa wahana "Balap Perahu Bocor" benar-benar bocor dan para pesertanya kini berenang menuju garis finis, tetapi ada perasaan diawasi.
+
+Mengikuti intuisinya (atau mungkin hanya karena ingin menghindari kerumunan yang mencoba menari polka di atas geladak yang licin), Barnaby menyelinap ke arah mercusuar Silas yang gelap. Ia memperhatikan bahwa baterai tua yang ia temukan cocok dengan slot aneh di dasar mercusuar. Iseng, ia memasukkannya. Mercusuar tidak menyala, tetapi sebuah panel tersembunyi di dinding batu terbuka dengan bunyi mendesis.
+
+Di dalamnya bukanlah tangga menuju puncak, melainkan sebuah lorong sempit yang menurun. Lorong itu membawanya ke sebuah ruangan kontrol kecil yang dipenuhi tombol dan tuas berkarat, dan di tengah ruangan, sebuah periskop. Melalui periskop itu, Barnaby melihat pemandangan bawah air teluk – dan di sanalah ia, tersembunyi di bawah lapisan lumpur dan alga: Si Lumba-lumba Sial.
+
+Tapi itu bukan kapal biasa. Bentuknya memang seperti lumba-lumba, tetapi terbuat dari logam, dan jelas sekali itu adalah sebuah *kapal selam*. Dan muatannya? Setelah berhasil membuka palka darurat (yang secara mengejutkan mudah dibuka dengan pembuka kaleng Swiss Army Knife miliknya), Barnaby menemukan ribuan, mungkin jutaan, *kalkulator* tua bermerek "Abacus Amfibi".
+
+Saat itulah kebenaran menghantamnya seperti ombak besar yang tidak terduga. Karnaval ini. Kesaksian yang saling bertentangan. Keanehan warga lokal. Semuanya adalah pengalih perhatian raksasa. Agnes, Jasper, dan Silas (yang nama belakangnya ternyata bukan Stern, melainkan Submersible) adalah kru asli – atau setidaknya keturunan kru – kapal selam penyelundup kalkulator ini. Mereka menciptakan seluruh persona dan karnaval gila ini untuk melindungi rahasia aneh mereka dari dunia luar, terutama dari orang-orang seperti Barnaby. Kacamata Jasper yang hilang? Mungkin saja lensa periskop cadangan. Nyanyian putri duyung Agnes? Kode rahasia. Peribahasa Silas? Manual pengoperasian kapal selam yang disamarkan.
+
+## Epilog yang Dapat Dikalkulasikan
+
+Barnaby menyusun laporannya dengan sangat rinci, menjelaskan tentang kapal selam berbentuk lumba-lumba, muatan kalkulatornya, dan konspirasi karnaval yang rumit. Klien asuransinya merespons dengan mengirimkan sebuah telegram singkat yang berbunyi: "BERHENTI. LAPORAN ANDA DISIMPAN DI BAWAH KATEGORI 'IMAJINASI TERLALU AKTIF DAN KEMUNGKINAN KONSUMSI KERANG MERAGUKAN'. KONTRAK DIBATALKAN."
+
+Anehnya, Barnaby tidak terlalu kecewa. Ia mulai menyukai Teluk Bangkai Riang. Ia memutuskan untuk tinggal, menerima tawaran pekerjaan dari Agnes untuk mengelola wahana baru karnaval: "Tebak Fungsi Tombol Kapal Selam Misterius (Hadiah: Kalkulator Bekas!)". Ia bahkan kadang-kadang membantu Silas menyeduh teh rasa air lautnya. Kehidupan mungkin tidak dapat diprediksi seperti neraca keuangan, tetapi setidaknya, tidak pernah membosankan. Dan kalkulator-kalkulator tua itu? Ternyata sangat berguna untuk menghitung keuntungan dari penjualan tiket Karnaval Karam setiap tahunnya. Semuanya berjalan sesuai perhitungan, dengan caranya sendiri yang aneh.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene at the 'Karnaval Karam' set in a bay filled with rusty shipwrecks. In the foreground, Barnaby Buttercup, a man in a slightly-too-small fedora and trench coat, looks bewildered while holding an old, oversized battery. Behind him, a rusty Ferris wheel is precariously attached to a ship's mast, operated by a large woman in an opera gown (Agnes). A skinny man in a patched-up diving suit (Jasper) is peering into a bucket labeled 'Lost Eyeglass Finder'. In the distance, a lighthouse keeper (Silas) stands atop a dark lighthouse, stirring a teacup. The overall style is cartoonish, absurd, and reminiscent of Douglas Adams' book covers, with bright, clashing colours amidst the decay."

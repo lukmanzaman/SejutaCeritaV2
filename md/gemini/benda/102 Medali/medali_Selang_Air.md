@@ -1,0 +1,78 @@
+# Hikayat Medali Selang dan Orkestra Kebun Basah
+
+Pak Tejo memandang medali di tangannya dengan khidmat yang biasanya hanya diperuntukkan bagi relikui suci atau potongan terakhir martabak spesial. Medali itu tidak terbuat dari emas, perak, atau perunggu. Bentuknya aneh, menyerupai simpul pretzel yang rumit, dan permukaannya berkilauan seperti sisik ikan koi yang baru saja diberi makan pelet premium. Bahan pembuatnya, konon kabarnya, adalah material selang air pilihan yang dipadatkan melalui proses kuantum-hidro-kompresi rahasia—sebuah teknologi yang hanya dikuasai oleh Komite Lomba Siram Kampung Selang Berbunga. Medali ini adalah lambang supremasi, bukti sahih bahwa tahun lalu, Pak Tejo adalah Maestro Penyiraman Paling Sinkron se-RW 07.
+
+Di sudut halaman, tergulung dengan kemalasan yang disengaja, adalah instrumen kemenangannya: Si Kobra Melingkar. Itu bukan sekadar selang air biasa. Pak Tejo yakin seyakin-yakinnya bahwa selang hijau lumut sepanjang dua puluh meter itu memiliki kesadaran—atau setidaknya, semacam kepribadian reptil yang cemberut. Si Kobra Melingkar terkenal temperamental. Kadang ia mengalirkan air dengan keanggunan balerina, kadang menyemprot secara acak seperti pemuda mabuk kepayang di pesta dangdut, dan seringkali, ia menekuk dirinya sendiri di saat-saat paling krusial, memotong aliran air tepat ketika Pak Tejo sedang mencapai klimaks artistik penyiramannya. Memoles medali adalah ritual wajib Pak Tejo sebelum latihan, semacam upaya menenangkan dewa-dewi per-selang-an dan, tentu saja, Si Kobra Melingkar itu sendiri.
+
+## ## Medali Berkilau dan Sejarah Penyiraman Agung
+
+Lomba Siram Sinkronisasi Antar Tetangga bukanlah sekadar acara iseng pengisi waktu luang di Kampung Selang Berbunga. Oh, bukan. Ini adalah ajang prestisius yang sejarahnya, menurut Pak RT yang gemar melebih-lebihkan, dapat ditelusuri kembali hingga era kerajaan-kerajaan kuno yang raja-rajanya menyelesaikan sengketa wilayah melalui adu keindahan menyiram taman istana. Tentu saja, tidak ada bukti arkeologis yang mendukung klaim ini, kecuali sebuah batu bertulis aksara tak dikenal yang ditemukan Pak RT di belakang pos ronda, yang kemudian diinterpretasikannya sebagai "Manual Penyiraman Gaya Majapahit Klasik."
+
+Kompetisi ini menilai bukan hanya efisiensi penyiraman (tanaman harus basah merata tanpa genangan berlebih), tetapi juga aspek estetika, sinkronisasi gerakan penyiram dengan selangnya, dan—ini yang paling penting—interpretasi jiwa tanaman melalui pola semprotan air. Tahun lalu, Pak Tejo memukau dewan juri (yang terdiri dari Pak RT, seekor kucing kampung bernama Belang yang kebetulan lewat, dan Ibu Inggit, pensiunan guru tari yang sangat kritis terhadap postur tubuh) dengan penampilannya yang berjudul "Ratapan Anggrek Bulan di Senja Hari." Ia berhasil membuat Si Kobra Melingkar menari, meliuk, menyemprotkan tirai air halus yang menangkap cahaya matahari sore, menciptakan pelangi mini tepat di atas pot anggrek kesayangannya. Medali simpul pretzel berkilauan itu adalah ganjarannya.
+
+Namun, kemenangan itu bukannya tanpa kontroversi. Rival abadinya, Bu Retno dari blok sebelah, hanya kalah tipis. Bu Retno, dengan selang kebanggaannya yang berwarna merah menyala bernama "Si Naga Penyembur," menampilkan karya berjudul "Amarah Kaktus Gurun Pasca Kemarau Panjang." Semprotannya kuat, tegas, dan penuh drama, namun menurut Ibu Inggit, "kurang ada kelembutan transendental." Bu Retno menerima kekalahannya dengan senyum tipis yang menyimpan dendam kesumat setajam duri kaktus andalannya. Sejak saat itu, perang dingin selang air pun dimulai.
+
+## ## Latihan Intensif dan Filosofi Aliran Air
+
+Persiapan Pak Tejo untuk mempertahankan gelarnya tahun ini jauh lebih intens. Ia percaya bahwa kunci kemenangan terletak pada pemahaman mendalam terhadap filosofi aliran air dan, tentu saja, membujuk Si Kobra Melingkar agar mau bekerja sama. Setiap pagi, saat matahari baru mengintip malu-malu, Pak Tejo sudah berada di halaman, melakukan serangkaian gerakan pemanasan yang ia sebut "Yoga Selang Dinamis." Gerakan ini melibatkan peregangan sambil melilitkan Si Kobra Melingkar di tubuhnya, meditasi sambil mendengarkan suara gemericik air dari keran, dan latihan pernapasan yang disinkronkan dengan denyut selang (meskipun ia tidak yakin apakah selang benar-benar berdenyut atau itu hanya imajinasinya).
+
+"Kau harus merasakan jiwa air, Jo," nasihat Pak RT suatu ketika, sambil menyeruput kopi jahe di teras rumah Pak Tejo. "Air itu fleksibel tapi kuat. Lembut tapi bisa mengikis batu. Ia mengalir mengikuti wadahnya, tapi juga bisa meluap melampaui batas. Begitu pula seni menyiram. Kau harus menjadi air itu sendiri."
+
+Pak Tejo mengangguk khusyuk, mencatat petuah itu dalam buku catatan kecilnya yang bersampul gambar ikan lele sedang tersenyum. Ia kemudian mencoba menerapkan filosofi tersebut dalam latihannya. Ia tidak lagi sekadar mengarahkan selang, tetapi mencoba 'berdialog' dengannya.
+
+"Bagaimana perasaanmu hari ini, Kobra?" bisiknya pada ujung selang. Si Kobra Melingkar hanya diam, tergeletak lemas di rumput. "Kau ingin menyiram mawar dulu atau melati? Katakan padaku."
+
+Tentu saja, selang itu tidak menjawab. Namun, Pak Tejo merasa ada semacam pemahaman non-verbal yang terjalin. Kadang, ketika ia sedang dalam *mood* yang tepat, Si Kobra Melingkar terasa lebih lentur, semprotannya lebih terkontrol, seolah-olah ia mengerti koreografi rumit yang ada di kepala Pak Tejo. Di hari lain, selang itu terasa kaku dan bandel, menyemprotkan air ke arah jendela tetangga atau bahkan ke wajah Pak Tejo sendiri, seolah sedang mengejek usahanya.
+
+Pak Tejo juga bereksperimen dengan musik. Ia percaya bahwa irama dapat mempengaruhi aliran air. Ia mencoba menyiram sambil mendengarkan gamelan Jawa, keroncong, bahkan lagu-lagu pop dari grup musik "Gigi Tiruan" yang sedang naik daun. Hasilnya bervariasi. Gamelan membuat aliran air terasa lebih tenang dan meditatif, sementara lagu pop Gigi Tiruan cenderung membuat Si Kobra Melingkar menyemprot dengan ritme yang kacau balau, nyaris mengenai pot bonsai kesayangan Pak Tejo. Akhirnya, ia menemukan bahwa Si Kobra Melingkar paling 'responsif' terhadap suara tiupan kazoo-nya yang sumbang, yang ia mainkan sambil melakukan gerakan-gerakan aneh menyerupai capoeira versi lambat.
+
+## ## Sabotase Halus dan Perang Psikologis Selang
+
+Seminggu sebelum hari H kompetisi, keanehan mulai terjadi. Suatu pagi, Pak Tejo menemukan Si Kobra Melingkar terikat simpul mati yang mustahil dilepas tanpa bantuan tang dan doa khusus. Di hari lain, ujung *nozzle* selangnya tiba-tiba mengeluarkan suara mendesis aneh, seperti ular kobra sungguhan yang sedang kesal karena jatah tikusnya dikurangi. Puncaknya adalah ketika ia menemukan jejak kaki mencurigakan di dekat keran airnya, dan setangkai bunga kaktus berduri (jenis yang sama dengan milik Bu Retno) tergeletak di sampingnya.
+
+"Ini pasti ulah Bu Retno!" geram Pak Tejo dalam hati. Ia yakin rivalnya itu sedang mencoba melakukan sabotase halus dan perang psikologis. Ia tidak punya bukti, tentu saja, tapi insting penyiramnya berkata demikian.
+
+Pak Tejo memutuskan untuk membalas. Bukan dengan sabotase fisik—itu terlalu rendahan baginya—tetapi dengan unjuk kebolehan yang halus. Setiap kali Bu Retno terlihat mengintai dari balik tirai jendelanya, Pak Tejo sengaja melakukan latihan paling spektakuler. Ia membuat Si Kobra Melingkar meliuk-liuk di udara, menciptakan formasi air mancur mini yang kompleks, bahkan sesekali berhasil membuat selang itu tampak seperti sedang memberi hormat. Ia ingin menunjukkan bahwa ancaman tidak akan menggoyahkan mental juaranya.
+
+Sementara itu, Bu Retno juga tidak tinggal diam. Ia terlihat sering bercakap-cakap dengan Si Naga Penyembur, kadang sambil mengoleskan semacam minyak beraroma melati ke permukaan selang merahnya. Desas-desus beredar bahwa Bu Retno sedang mencoba teknik "Sinkronisasi Aroma," meyakini bahwa wangi-wangian tertentu dapat meningkatkan performa selang dan menenangkan jiwa tanaman.
+
+Ketegangan di Kampung Selang Berbunga semakin terasa. Para tetangga mulai memasang taruhan (biasanya berupa gorengan atau es teh manis) tentang siapa yang akan menang. Pak RT, sebagai ketua panitia, berusaha menenangkan suasana dengan mengumumkan tema baru untuk kompetisi tahun ini: "Simfoni Hidrasi: Harmoni Antara Manusia, Selang, dan Klorofil." Tema ini disambut dengan kebingungan massal, tetapi menambah lapisan absurditas yang justru membuat kompetisi semakin dinantikan.
+
+## ## Hari Kompetisi: Simfoni Hidrasi Dimulai
+
+Hari yang ditunggu-tunggu tiba. Halaman balai RW sudah disulap menjadi arena kompetisi. Pot-pot bunga beraneka ragam ditata rapi, membentuk labirin mini yang harus dilalui oleh aliran air para kontestan. Dewan juri sudah siap di posisi mereka: Pak RT dengan buku catatan tebal dan ekspresi serius, Ibu Inggit dengan kacamata kuda untuk fokus maksimal, dan Belang si kucing yang tampak lebih tertarik pada seekor capung yang terbang rendah.
+
+Bu Retno tampil pertama. Mengenakan pakaian serba merah menyala yang senada dengan Si Naga Penyembur, ia melangkah anggun ke tengah arena. Dengan penuh percaya diri, ia memulai penampilannya yang berjudul "Tarian Kaktus Berdendang." Si Naga Penyembur bergerak lincah di tangannya, menyemprotkan air dengan presisi tinggi, membasahi setiap tanaman kaktus tanpa setetes pun mengenai durinya. Gerakannya teatrikal, penuh hentakan, sesuai dengan judul karyanya. Penonton (yang sebagian besar adalah tetangga yang penasaran dan beberapa pedagang asongan yang nyasar) bertepuk tangan sopan. Ibu Inggit mencatat sesuatu sambil mengerutkan kening, mungkin tentang 'kurangnya dinamika emosional dalam transisi antar sukulen.'
+
+Kemudian, tibalah giliran Pak Tejo. Dengan pakaian batik motif parang rusak yang sedikit kebesaran, ia melangkah gugup sambil menyeret Si Kobra Melingkar yang tampak lesu. Ia mengambil napas dalam-dalam, mencoba mengingat semua latihan dan filosofi air yang telah dipelajarinya. Ia membisikkan kata-kata penyemangat kepada Si Kobra Melingkar, "Ayo, Kawan. Tunjukkan pada mereka Simfoni Hidrasi yang sesungguhnya."
+
+Pak Tejo memulai penampilannya yang ia beri judul "Bisikan Embun Pagi pada Kelopak Melati." Awalnya semua berjalan lancar. Si Kobra Melingkar mengalirkan air dengan lembut, membentuk kabut tipis di sekitar tanaman melati. Gerakan Pak Tejo mengalir, hampir puitis. Namun, tiba-tiba, ketika ia mencoba melakukan gerakan melingkar yang kompleks sambil meniup kazoo-nya, Si Kobra Melingkar seolah memiliki pikirannya sendiri.
+
+Selang itu mulai bergetar hebat. Aliran air yang tadinya lembut berubah menjadi semprotan kuat yang tak terduga. Si Kobra Melingkar meliuk liar, lepas dari kendali Pak Tejo. Ia menyemprot ke segala arah—mengenai penonton di barisan depan (yang ternyata menikmatinya karena cuaca sedang panas), membentuk pola abstrak di dinding balai RW, dan bahkan secara tidak sengaja menyiram Belang si kucing juri, yang langsung melompat kaget dan lari tunggang langgang.
+
+Pak Tejo panik, berusaha mengendalikan Si Kobra Melingkar yang mengamuk. Ia mencoba menerapkan teknik Yoga Selang Dinamis, tetapi selang itu malah melilit kakinya, membuatnya tersandung dan hampir jatuh. Di tengah kekacauan itu, sesuatu yang aneh terjadi. Semprotan liar Si Kobra Melingkar secara tidak sengaja menghantam sebuah lubang pembuangan air di sudut halaman yang sudah bertahun-tahun tersumbat. Tekanan air yang kuat berhasil membersihkan sumbatan itu, mengeluarkan gumpalan lumut dan dedaunan busuk.
+
+Dan dari dalam lubang yang kini lancar itu, mengalir air jernih yang kemudian menyirami sepetak tanaman aneh di dekatnya—tanaman yang selama ini dianggap sebagai gulma tak berguna, kering kerontang dan tak pernah berbunga. Ajaibnya, setelah tersiram air dari lubang pembuangan itu, tanaman tersebut perlahan-lahan mulai menunjukkan tanda kehidupan. Kuncup-kuncup kecil bermunculan, dan dalam hitungan menit, bunga-bunga berwarna ungu berpendar dengan cahaya lembut mekar, mengeluarkan aroma harum yang unik, campuran antara tanah basah dan vanila.
+
+## ## Juara Tak Terduga dan Medali Lumut Bercahaya
+
+Arena menjadi hening. Penampilan Pak Tejo jelas merupakan bencana dari segi teknis dan estetika Lomba Siram Sinkronisasi. Si Kobra Melingkar akhirnya tenang, tergeletak di tanah seolah kelelahan setelah mengamuk, meninggalkan genangan air di mana-mana. Pak Tejo berdiri termangu, basah kuyup dan pasrah menerima kekalahan.
+
+Pak RT dan Ibu Inggit berunding dengan wajah bingung. Penampilan Bu Retno sempurna secara teknis, tetapi penampilan Pak Tejo, meskipun kacau, secara tidak sengaja menghasilkan sesuatu yang luar biasa: membersihkan saluran air yang tersumbat dan membuat tanaman misterius berbunga untuk pertama kalinya dalam sejarah Kampung Selang Berbunga. Belang si kucing, setelah pulih dari keterkejutannya, mendekati tanaman berbunga itu dan mengendus-endusnya dengan penuh minat.
+
+Setelah perdebatan sengit (dan beberapa kali interupsi dari Belang yang mengeong seolah memberi pendapat), dewan juri mencapai keputusan yang tidak konvensional.
+
+"Saudara-saudara sekalian," umum Pak RT dengan suara berwibawa. "Setelah mempertimbangkan semua aspek—teknis, estetika, filosofis, dan dampak lingkungan tak terduga—kami memutuskan bahwa juara Lomba Siram Sinkronisasi tahun ini adalah... Bu Retno, atas presisi dan kontrolnya yang mengagumkan!"
+
+Bu Retno tersenyum puas, menerima medali berbentuk keran bocor (desain baru tahun ini) dengan bangga.
+
+"Namun," lanjut Pak RT, mengangkat tangannya. "Kami juga merasa perlu memberikan penghargaan khusus. Kepada Pak Tejo, atas kontribusinya yang tidak disengaja namun signifikan terhadap ekosistem mikro kampung kita, dan atas keberaniannya dalam menghadapi ketidakpastian aliran hidrodinamika..."
+
+Pak RT kemudian maju, bukan dengan medali resmi, melainkan dengan segumpal lumut bercahaya yang ia ambil dari dekat lubang pembuangan yang baru dibersihkan. Lumut itu berkilauan dengan cahaya kehijauan yang lembut. Dengan khidmat, Pak RT mengalungkan untaian lumut itu ke leher Pak Tejo.
+
+"...Kami anugerahkan Medali Kehormatan Lumut Bercahaya!"
+
+Pak Tejo tertegun. Ia kalah dalam lomba utama, tetapi mendapatkan penghargaan yang jauh lebih aneh dan, entah kenapa, terasa lebih bermakna. Ia memegang medali lumutnya yang dingin dan sedikit lembab. Di sudut lain, Si Kobra Melingkar tampak sedikit menggeliat, seolah tersenyum puas. Medali simpul pretzel dari tahun lalu masih berkilauan di saku Pak Tejo, kini ditemani oleh cahaya lembut dari lumut ajaib. Kampung Selang Berbunga mungkin tidak mendapatkan juara penyiraman sinkron yang diharapkan, tetapi mereka mendapatkan saluran air yang lancar dan spesies bunga baru yang misterius. Dan bagi Pak Tejo, itu adalah simfoni hidrasi yang paling merdu. Bu Retno? Ia sudah terlihat merencanakan strategi tahun depan, mungkin melibatkan selang yang ditenagai oleh energi piramida mini.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Tejo) wearing an oversized batik shirt, looking bewildered but pleased, with a glowing green moss medal around his neck. Beside him lies a green garden hose (Si Kobra Melingkar) coiled loosely, looking slightly smug. In the background, a bizarre, newly bloomed purple flower glows faintly near a recently cleared drainpipe, while another woman (Bu Retno) in red glares from a distance next to her red hose. The scene is chaotic yet strangely beautiful, set in a typical Indonesian neighborhood yard during daytime."

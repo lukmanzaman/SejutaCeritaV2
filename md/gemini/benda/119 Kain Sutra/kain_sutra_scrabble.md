@@ -1,0 +1,44 @@
+# Benang Kusut di Papan Permainan
+
+### Warisan yang Licin dan Sedikit Merepotkan
+
+Barnaby Buttercup adalah tipe pria yang menganggap puncak kegembiraan dalam hidup adalah menemukan sepasang kaus kaki yang serasi di laci tanpa harus melakukan ekspedisi arkeologi. Hidupnya berjalan dengan kecepatan glasial yang nyaman, sampai suatu hari Selasa yang sangat biasa, seorang kurir dengan seragam yang mencurigakan bersih mengantarkan sebuah tabung bambu panjang berukir rumit. Isinya adalah Gulungan Sutra Zenobia, warisan dari Bibi Buyut Agnetta, seorang wanita yang dikenal keluarga karena koleksi topiary berbentuk hewan mitologisnya dan keyakinannya bahwa teh chamomile dapat menyembuhkan patah tulang.
+
+Bersama gulungan sutra halus berwarna krem pucat itu, terselip secarik kertas perkamen yang ditulis tangan dengan tinta sepia: "Untuk Barnaby tersayang. Gulungan ini menyimpan rahasia kebahagiaan sejati (dan mungkin resep acar mentimun terbaik di kuadran ini). Namun, ia hanya boleh dibuka setelah kau memenangkan Turnamen Scrabble Sutra Tahunan ke-73. Jangan kecewakan aku. Salam sayang, Bibi Agnetta (P.S. Hati-hati dengan huruf Q)."
+
+Barnaby menatap gulungan itu. Sutra. Scrabble. Dua kata yang dalam benaknya hanya pernah bersinggungan ketika seseorang secara tidak sengaja menumpahkan teh ke papan permainan saat mengenakan piyama sutra. Pengetahuan Scrabble Barnaby terbatas pada kata-kata seperti "DAN", "ITU", dan sesekali "MEJA" jika bintang-bintang sedang sejajar. Menang turnamen? Ini pasti lelucon anumerta Bibi Agnetta yang paling rumit. Saat memeriksa gulungan itu lebih dekat, sehelai benang tipis berwarna ungu kehijauan yang aneh terlepas dan menempel di jarinya. Dia menyimpannya di saku kemejanya, berpikir mungkin bisa digunakan untuk membersihkan kacamata nanti.
+
+### Memasuki Sarang Penggemar Kata dan Benang
+
+Pencarian informasi tentang "Turnamen Scrabble Sutra Tahunan ke-73" membawanya ke sudut-sudut internet yang paling berdebu dan akhirnya ke sebuah forum daring bernama "Serat & Suku Kata". Di sinilah dia menemukan bahwa turnamen itu nyata, sangat rahasia, dan akan diadakan dalam tiga hari di lokasi yang hanya akan diumumkan melalui teka-teki silang yang dikirim via pos merpati.
+
+Lokasi tersebut ternyata adalah sebuah gudang tekstil tua di pinggiran kota, tempat yang aromanya merupakan campuran kompleks antara kapur barus, debu sejarah, dan ambisi yang tidak sehat. Pesertanya adalah kumpulan individu paling eksentrik yang pernah Barnaby temui di luar pesta kostum Halloween kantor. Ada Nyonya Esmeralda Periwinkle, seorang wanita tua dengan kacamata berlensa tebal yang membawa kotak kecil berisi ulat sutra peliharaannya, yang diajaknya bicara sesekali. Ada Profesor Quentin Quibble, seorang pria kurus kering dengan janggut runcing yang sepertinya secara fisik tidak mampu membentuk kata yang diciptakan setelah tahun 1750. Lalu ada Flick dan Flack, kembar identik yang mengenakan rompi sulam yang serasi dan berkomunikasi secara eksklusif melalui anagram yang dibisikkan satu sama lain. Dan, karena alasan yang tidak dapat dijelaskan oleh hukum fisika maupun logika, seekor llama bernama Reginald berdiri dengan tenang di sudut, mengunyah seikat jerami dengan tatapan penuh teka-teki.
+
+Pertandingan dimulai. Papan Scrabble yang digunakan tampak standar, tetapi Barnaby merasa ada yang aneh dengan permukaannya—terlalu halus, hampir seperti... sutra? Aturannya, seperti yang dijelaskan oleh seorang panitia bermata juling yang memperkenalkan dirinya sebagai "Penjaga Huruf Vokal", memang ganjil. Poin ganda untuk kata-kata yang berhubungan dengan lepidoptera (Barnaby harus mencarinya: ordo serangga yang mencakup kupu-kupu dan ngengat). Penalti lima poin untuk setiap kata yang mengandung lebih dari dua konsonan berturut-turut ("Karena itu tidak mengalir sehalus sutra," jelas si Penjaga Huruf Vokal). Dan yang paling aneh, bonus 50 poin misterius jika berhasil menempatkan huruf 'X' di kotak merah muda pucat di tengah papan, yang disebut "Titik Kepompong". Kamus resmi mereka adalah volume setebal batu bata berjudul "Leksikon Tekstil & Trivialitas: Edisi Revisi ke-12, Dengan Lampiran Khusus tentang Noda Teh yang Membandel".
+
+Barnaby terseok-seok. Kata-kata seperti "ULAT" memberinya poin lumayan, tetapi lawannya dengan mudah membentuk kata-kata seperti "SERIKULTUR" (budidaya ulat sutra) dan "FIBROIN" (protein utama sutra). Nyonya Periwinkle bahkan berhasil membentuk "BOMBYX MORI" (nama ilmiah ulat sutra) melintasi dua kotak Tiga Kali Skor Kata, membuatnya memimpin jauh. Semua orang tampak terobsesi dengan skor, saling melirik dengan curiga, namun Barnaby memperhatikan sesuatu yang lain: setiap kali seseorang menyebut "Gulungan Zenobia", ruangan menjadi hening sesaat, dan mata semua orang (termasuk Reginald si llama, atau Barnaby hanya berhalusinasi?) tertuju padanya.
+
+### Ketika Benang Menyatukan Semuanya (Secara Harfiah)
+
+Tibalah babak final. Entah bagaimana, Barnaby berhasil mencapai final melawan Nyonya Periwinkle. Mungkin karena lawannya yang lain didiskualifikasi—Profesor Quibble karena mencoba menggunakan kata Latin abad pertengahan yang tidak ada dalam kamus, dan si kembar Flick dan Flack karena terjebak dalam perdebatan anagram tanpa akhir tentang kata "SUTRA".
+
+Barnaby gugup. Tangannya berkeringat. Saat mencoba menempatkan huruf 'L' untuk membentuk kata "HALUS", dia secara tidak sengaja menyenggol benang ungu-hijau yang masih tersimpan di sakunya. Benang itu jatuh tepat di atas "Titik Kepompong" di tengah papan.
+
+Seketika, papan Scrabble itu mulai bergetar pelan, mengeluarkan dengungan rendah. Warna kotak-kotak di papan tampak berdenyut lembut. Nyonya Periwinkle menjatuhkan rak hurufnya dengan bunyi gedebuk, wajahnya sepucat kain sutra mentah.
+
+"Tidak mungkin!" bisiknya, matanya terpaku pada benang ungu-hijau itu. "Benang Pelangi... setelah sekian lama!"
+
+Kekacauan meletus. Penjaga Huruf Vokal melompat ke atas meja. Profesor Quibble (yang ternyata belum pergi) mengeluarkan kaca pembesar dari sakunya. Flick dan Flack berhenti beranagram dan mulai berbicara serempak, "Kuncinya! Itu kuncinya!"
+
+Ternyata, Turnamen Scrabble Sutra hanyalah sandiwara rumit yang berlangsung selama 73 tahun. Gulungan Sutra Zenobia bukanlah hadiah utama; ia adalah kunci. Benang ungu-hijau itu, yang berasal dari Ulat Sutra Pelangi Legendaris yang terakhir terlihat dua abad lalu, adalah satu-satunya yang bisa mengaktifkan mekanisme tersembunyi *di bawah* papan Scrabble sutra itu. Dan apa yang tersembunyi di bawahnya? Bukan resep acar mentimun, melainkan peta yang ditenun dari sutra laba-laba emas, menunjukkan lokasi kepompong terakhir Ulat Sutra Pelangi. Sutranya, menurut legenda (dan catatan kaki di halaman 472 Leksikon Tekstil & Trivialitas), bisa digunakan untuk membuat pakaian yang membuat pemakainya tidak hanya kebal terhadap kritik fashion, tetapi juga mampu memahami lelucon sarkastik dalam lima bahasa berbeda. Turnamen ini dirancang untuk menemukan pewaris yang cukup 'murni hatinya' (baca: ceroboh) untuk secara tidak sengaja mengaktifkan peta tersebut. Semua pemain elite adalah anggota rahasia "Ordo Penjaga Kepompong".
+
+### Epilog yang Sedikit Tercabik-cabik
+
+Di tengah hiruk-pikuk anggota Ordo yang mencoba membongkar papan Scrabble, Barnaby melihat kesempatannya. Dia dengan cepat meletakkan huruf-huruf yang tersisa di raknya: K-A-B-U-R. Skornya mungkin menyedihkan, tapi pesannya jelas.
+
+Saat para anggota Ordo berebut peta yang mulai terlihat di bawah papan, Reginald si llama, yang selama ini diamati semua orang sebagai bagian dari dekorasi eksentrik, melangkah maju dengan anggun yang mengejutkan dan dengan tenang menggigit sudut peta yang paling penting, lalu mengunyahnya perlahan seolah itu hanyalah camilan sore biasa.
+
+Barnaby menyelinap keluar dari gudang, hanya membawa sebagian kecil dari Gulungan Zenobia (yang kemudian ia gunakan sebagai lap kacamata yang sangat mewah) dan sebuah pemahaman baru tentang betapa rumitnya dunia ini bisa terjadi hanya karena sehelai benang dan permainan papan. Dia memutuskan bahwa lain kali jika dia mewarisi sesuatu yang aneh, dia akan langsung menjualnya di eBay. Mungkin dia akan mencoba Monopoli lain kali. Setidaknya di sana, satu-satunya sutra yang terlibat adalah dasi si bankir mainan.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a dusty textile warehouse during a Scrabble tournament. In the center, a glowing silk Scrabble board is being pried open by eccentric elderly figures in ornate robes (the Order members). Scrabble tiles fly through the air. A man (Barnaby) is sneaking away in the background, looking bewildered. In the foreground, a smug-looking llama (Reginald) is calmly chewing on a corner of a shimmering map emerging from the board. One old lady (Mrs. Periwinkle) has fainted dramatically near a small box of silkworms. The style should be whimsical cartoonish, reminiscent of quirky British humor."

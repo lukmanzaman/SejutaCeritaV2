@@ -1,0 +1,50 @@
+# Kegemilangan Tekstil Optik Barnaby
+
+## Sebuah Insiden Peluncuran yang Kurang Bercahaya
+
+Simon Periwinkle bukan tipe orang yang mengharapkan banyak dari hidup, kecuali mungkin kopi paginya tidak terlalu pahit dan tagihan internetnya terbayar tepat waktu. Bekerja sebagai penulis lepas untuk blog teknologi yang pembacanya mungkin bisa dihitung dengan jari-jari satu tangan (jika tangan itu milik seekor kapibara yang sangat ceroboh), Simon sering mendapati dirinya meliput acara-acara yang bahkan lalat buah pun enggan menghadirinya. Malam ini adalah salah satunya: peluncuran mahakarya terbaru dari desainer eksentrik Barnaby "Buzz" Butterfield, sebuah jaket bernama "LuminaCoat™".
+
+Buzz Butterfield adalah tipe pria yang percaya bahwa masa depan fesyen terletak pada pengintegrasian teknologi yang sama sekali tidak perlu. Koleksi sebelumnya termasuk topi yang bisa memesan pizza (hanya pepperoni, dan sering salah alamat) dan sepatu kets yang menyala mengikuti irama detak jantung pemakainya (yang ternyata sangat mengganggu saat mencoba tidur). LuminaCoat™, menurut brosur mengkilap yang dicetak pada kertas yang terlalu mahal, adalah puncak pencapaiannya: sebuah jaket yang ditenun dengan "serat optik bio-luminisen revolusioner" yang dirancang untuk "berdenyut lembut selaras dengan aura pemakainya", atau, jika aura sedang tidak kooperatif, setidaknya mengikuti pola cuaca lokal.
+
+Acara peluncuran diadakan di sebuah galeri seni yang baru saja direnovasi, yang berarti catnya masih sedikit basah dan bau terpentin bersaing sengit dengan aroma keju brie murahan di meja prasmanan. Buzz, mengenakan setelan berwarna oranye menyala yang tampaknya ditenun dari bahan yang sama dengan karpet pesawat tahun 70-an, berbicara dengan antusiasme seorang misionaris yang baru saja menemukan kafein.
+
+"LuminaCoat™ bukan sekadar jaket!" serunya ke kerumunan kecil yang terdiri dari Simon, beberapa blogger fesyen lain yang tampak bosan, dan seorang wanita tua yang jelas tersesat mencari toilet. "Ini adalah pernyataan! Sebuah kanvas berjalan! Sebuah simfoni cahaya pribadi!"
+
+Tepat saat Buzz hendak mendemonstrasikan bagaimana jaket itu seharusnya "merespons suasana hati", terjadi kekacauan kecil. Seorang pelayan magang, yang jelas kewalahan oleh tugas membawa nampan berisi minuman bersoda berwarna aneh, tersandung kabel mikrofon. Minuman tumpah, mengenai satu-satunya prototipe LuminaCoat™ yang dipajang di manekin. Dalam kepanikan berikutnya, saat Buzz menjerit seperti mandrill yang terjepit pintu, dan pelayan magang mencoba membersihkan kekacauan dengan serbet kertas yang menyedihkan, Simon, yang hanya ingin mengambil beberapa foto dan pulang, secara tidak sengaja menyambar jaket prototipe itu dari manekin, mengira itu miliknya yang ia letakkan di dekat situ. Tak seorang pun memperhatikan di tengah hiruk-pikuk.
+
+## Jaket yang Terlalu Cerdas untuk Kebaikannya Sendiri
+
+Keesokan paginya, Simon, masih setengah tidur dan tidak menyadari kesalahannya, mengenakan jaket tersebut untuk membeli koran. Jaket itu terasa sedikit aneh – lebih berat dari jaket denim biasanya dan mengeluarkan dengungan samar yang hampir tak terdengar. Saat ia berjalan menyusuri jalan, ia memperhatikan hal-hal aneh mulai terjadi. Lampu lalu lintas di persimpangan tiba-tiba berkedip serempak seperti sedang disko. Seekor merpati mendarat di bahunya dan menatapnya dengan intensitas yang biasanya hanya diperuntukkan bagi remah roti terakhir di taman. Wi-Fi di kedai kopi langganannya tiba-tiba mati total saat ia masuk, membuat barista dan pelanggan lainnya menatapnya dengan curiga.
+
+"Aneh," gumam Simon, menyesap kopinya yang pagi ini terasa lebih pahit dari biasanya. Ia melirik jaketnya. Serat-serat optik di dalamnya memang berkilauan lembut, tetapi polanya tampak... acak. Kadang berkedip cepat, kadang lambat, kadang menampilkan warna yang mengingatkannya pada layar komputer yang rusak.
+
+Baru pada sore hari, ketika ia mencoba menggunakan ponselnya dan mendapati sinyalnya melonjak secara liar sebelum mati sama sekali, Simon mulai curiga. Ia memeriksa label jaket itu. Tidak ada merek, hanya tulisan tangan kecil di bagian dalam kerah: "Protipe #1 - JANGAN DICUCI, JANGAN DIPAKAI DEKAT PEMANCAR RADIO, JANGAN DIGUNAKAN UNTUK MENYELAMATKAN DUNIA (BELUM)."
+
+Dengan firasat buruk, Simon mulai melakukan riset online (menggunakan koneksi tetangganya yang tidak aman, karena Wi-Fi-nya sendiri masih padam). Ia menemukan forum daring yang didedikasikan untuk "Tekno-Fesyen Gagal" dan, setelah beberapa jam menggali, menemukan utas tentang proyek rahasia Buzz Butterfield. Ternyata, serat optik di LuminaCoat™ bukan sekadar dekorasi. Buzz, dalam upaya brilian (atau gilanya) untuk membuat jaket itu "interaktif", secara tidak sengaja telah menciptakan perangkat yang secara pasif menyerap dan memancarkan ulang gelombang radio dan data nirkabel di sekitarnya melalui pulsa cahaya. Jaket itu, pada dasarnya, adalah pengulang sinyal berjalan yang sangat tidak efisien dan benar-benar kacau. Ia tidak "membaca aura", ia membaca cache browser orang lain.
+
+Kepanikan mulai menjalari Simon. Ia sekarang berjalan-jalan dengan perangkat yang mungkin secara ilegal mengganggu komunikasi publik. Di saat yang sama, Buzz Butterfield menyadari prototipenya hilang dan memulai pencarian panik, bertanya kepada setiap orang yang ditemuinya apakah mereka melihat "jaket bercahaya yang mungkin terlihat sedikit temperamental".
+
+## Konvergensi Birokrasi dan Kekacauan Tekstil
+
+Pencarian Buzz tidak luput dari perhatian. Aktivitas sinyal aneh yang berasal dari jaket Simon juga telah menarik perhatian entitas yang jauh lebih terorganisir (meskipun tidak kalah absurdnya): Departemen Interferensi Komunikasi (DIK). Seorang agen lapangan bernama Agnes Pumble, seorang wanita dengan tatapan setajam formulir pajak dan kesabaran setipis kertas karbon, ditugaskan untuk menyelidiki "anomali elektromagnetik sporadis" yang dilaporkan di area tempat tinggal Simon.
+
+Agnes Pumble adalah tipe birokrat yang percaya bahwa tidak ada masalah di dunia ini yang tidak dapat diselesaikan dengan formulir yang tepat (dalam rangkap tiga). Berbekal detektor sinyal genggam yang tampak seperti pengering rambut dari tahun 1980-an dan setumpuk formulir "Laporan Insiden Interferensi Tak Terduga", ia mulai melacak sumber kekacauan.
+
+Ketiga pihak – Simon yang panik, Buzz yang putus asa, dan Agnes yang metodis – akhirnya bertemu di tempat yang paling tidak terduga: konvensi tahunan para penggemar merpati pos lokal, yang kebetulan diadakan di perpustakaan kota. Simon ada di sana mencoba mencari buku tentang Faraday Cage darurat, Buzz mengikuti jejak sinyal samar jaketnya (yang secara keliru ia yakini sebagai "resonansi auratik"), dan Agnes mengikuti pembacaan sinyalnya yang semakin kuat.
+
+Saat ketiganya berada dalam jarak beberapa meter satu sama lain, dikelilingi oleh pria-pria paruh baya yang berdebat sengit tentang aerodinamika burung, LuminaCoat™ mencapai puncak malfungsinya. Serat optik di jaket Simon mulai berkedip liar, memproyeksikan fragmen data yang ditangkapnya ke dinding perpustakaan dalam pertunjukan cahaya yang membingungkan: resep pai apel Nenek Ethel, cuplikan video kucing bermain piano, log obrolan tentang teori konspirasi reptilian, dan – yang paling memalukan – riwayat pencarian internet seorang pustakawan tentang "apakah lumut bisa dimakan".
+
+Kekacauan meletus. Para penggemar merpati berteriak, mengira itu semacam serangan sonik yang dirancang untuk membingungkan unggas mereka. Buzz mencoba "menyetel ulang" jaket itu dengan memukulnya menggunakan buku panduan merpati yang tebal. Agnes Pumble, dengan tenang di tengah badai, mencoba mengeluarkan formulir "Perintah Penghentian Aktivitas Elektromagnetik Sementara" kepada Simon.
+
+## Akibat yang Dijahit Rapi
+
+Insiden itu berakhir ketika seorang pustakawan yang gesit, muak dengan keributan itu, menyiram Simon (dan jaketnya) dengan seember air yang entah dari mana ia dapatkan (beberapa menduga itu untuk menyiram tanaman perpustakaan yang tampak murung). Air menyebabkan korsleting, dan LuminaCoat™ akhirnya padam dengan desisan terakhir yang menyedihkan.
+
+Buzz Butterfield sangat terpukul, bukan karena potensi tuntutan hukum atas gangguan komunikasi, tetapi karena prototipe kesayangannya rusak karena air. "Serat optik ini sangat sensitif terhadap kelembaban!" ratapnya. Agnes Pumble, setelah mengisi selusin formulir, menyimpulkan insiden itu disebabkan oleh "kombinasi unik dari aktivitas burung yang tidak biasa dan anomali atmosfer minor," sebuah penjelasan yang cukup kabur untuk menghindari dokumen lebih lanjut.
+
+Simon Periwinkle, basah kuyup tetapi selamat, pulang dan menuliskan seluruh pengalaman itu di blognya. Artikel berjudul "Bagaimana Sebuah Jaket Mencoba Mengungkap Rahasia Terdalam Perpustakaan Lokal (dan Gagal Total)" menjadi viral, memberinya lebih banyak pembaca dalam satu hari daripada yang ia dapatkan sepanjang karirnya. Ia tidak kaya, tetapi setidaknya sekarang orang tahu siapa dia – pria dengan jaket korslet.
+
+Buzz segera melupakan LuminaCoat™ dan mulai merancang proyek berikutnya: dasi kupu-kupu yang bisa memprediksi harga saham (hasilnya sejauh ini sangat tidak akurat). Agnes kembali ke kantornya, puas bahwa ketertiban birokrasi telah ditegakkan. Dan Simon? Ia kembali ke kehidupannya yang relatif tenang, meskipun sekarang ia selalu memeriksa label pakaiannya dua kali dan sedikit gugup setiap kali melihat merpati. Terkadang, kemajuan teknologi memang lebih baik dibiarkan di laboratorium, atau setidaknya, jauh dari lemari pakaian.
+
+---
+**Illustration:** "A panicked man (Simon) wearing a ridiculously glowing, glitching fiber-optic jacket stands amidst chaos in a library. Pigeons are flapping wildly, an eccentric designer (Buzz) is trying to 'fix' the jacket with a thick book, and a stern-looking woman in a suit (Agnes) is trying to hand the man a ridiculously long official form. Fragments of cat videos and pie recipes are projected onto the bookshelves."

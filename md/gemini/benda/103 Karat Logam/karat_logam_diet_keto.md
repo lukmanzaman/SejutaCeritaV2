@@ -1,0 +1,52 @@
+# Panduan Praktis Mengilapkan Besi dengan Alpukat
+
+## Tentang Kegelisahan Gastronomis dan Oksidasi Tak Diundang
+
+Reginald Pumble adalah seorang pria yang hidupnya, hingga titik ini, dapat digambarkan sebagai rangkaian kekecewaan ringan yang diselingi oleh momen-momen kebingungan sedang. Penemuan terbarunya adalah bahwa tubuhnya sendiri, wadah fana yang selama ini dia anggap cukup bisa diandalkan (jika sedikit membosankan), telah memutuskan untuk berkomplot melawannya melalui medium yang sangat tidak sopan: diet. Atas rekomendasi Dokter Fitzwilliam – seorang pria yang diagnosisnya sering kali terdengar seperti ramalan cuaca yang samar ("Saya melihat kemungkinan peningkatan asam urat dengan peluang 60% peradangan sendi di kemudian hari") – Reginald memulai perjalanan mengerikan ke dunia Diet Ketogenik.
+
+Diet Keto, sebagaimana dijelaskan Dokter Fitzwilliam dengan antusiasme yang biasanya hanya diperuntukkan bagi penemuan jenis jamur baru, melibatkan penipuan metabolisme tubuh Anda untuk membakar lemak alih-alih karbohidrat. Ini, menurut sang dokter, akan mengubah Reginald menjadi mesin pembakar lemak yang efisien, meskipun Reginald curiga itu lebih mungkin mengubahnya menjadi seseorang yang diam-diam mendambakan sepotong roti panggang di tengah malam. Untuk dukungan moral, atau mungkin hanya untuk memastikan ada orang lain yang sama sengsaranya, Dokter Fitzwilliam menyarankan Reginald bergabung dengan grup lokal: "Ketosis Kinetik & Kolektor Karat" (KKKK). Nama itu sendiri seharusnya sudah menjadi peringatan.
+
+Pertemuan pertama KKKK diadakan di lokasi yang hanya bisa digambarkan sebagai Katedral Korosi. Itu adalah gudang tua milik Barnaby Buttersworth, pemimpin kelompok yang bersemangat dan kolektor segala sesuatu yang terbuat dari besi dan sedang dalam proses kembali menjadi debu merah-coklat. Barnaby, seorang pria dengan energi seorang penjual minyak ular dan keyakinan seorang nabi yang baru saja menerima wahyu (kemungkinan besar tentang manfaat mentega pada suhu kamar), menyambut Reginald dengan jabat tangan yang terlalu kuat dan ceramah spontan tentang bagaimana karbohidrat adalah "karat jiwa". Gudang itu sendiri dipenuhi rak-rak reyot yang menampung koleksi kunci pas berkarat, engsel pintu berpenyakit, bemper mobil era Victoria yang tampak sedih, dan berbagai macam artefak logam tak teridentifikasi yang mengeluarkan aura tetanus yang samar namun gigih. Udara terasa berat dengan aroma debu, minyak tua, dan – Reginald bersumpah – keputusasaan logam.
+
+Satu-satunya keluhan Reginald saat itu, selain kerinduan mendalam akan kentang tumbuk, adalah rasa logam yang aneh dan persisten di mulutnya. Rasanya seperti dia baru saja menjilat baterai sembilan volt, sebuah aktivitas yang tidak pernah dia lakukan tetapi bisa bayangkan dengan jelas. Barnaby menepisnya. "Ah, itu! Nafas keto, kawan! Tanda pasti tubuhmu sedang memakan lemaknya sendiri! Indah, bukan?" Reginald tidak yakin kata "indah" adalah pilihan yang tepat.
+
+## Manifestasi Metabolik yang Meresahkan
+
+Minggu-minggu berlalu dalam kabut alpukat, keju, dan daging asap. Reginald kehilangan beberapa kilogram dan kemampuan untuk menikmati percakapan tentang pasta. Pertemuan KKKK menjadi rutinitas yang aneh. Mereka akan memulai dengan sesi "aerobik keto" yang dipimpin oleh Barnaby, yang sebagian besar melibatkan gerakan mengayunkan lengan secara sporadis di antara tumpukan rongsokan sambil meneriakkan afirmasi seperti "Lemak adalah teman!" dan "Ucapkan tidak pada glukosa!". Sesi ini tak pelak membuat semua orang berkeringat, termasuk Reginald, yang keringatnya kini tampak memiliki kualitas yang agak… mengganggu.
+
+Dia pertama kali menyadarinya pada sebuah kunci inggris tua yang sangat berkarat yang dia senggol secara tidak sengaja saat melakukan gerakan "lompatan pembakar lemak" (yang lebih mirip tersandung panik). Beberapa tetes keringatnya mendarat di permukaan logam yang kasar itu. Keesokan harinya, saat kembali untuk pertemuan berikutnya, Reginald melihat sesuatu yang aneh. Area tempat keringatnya jatuh tampak... *lebih* berkarat. Bukan hanya itu, karatnya memiliki semburat oranye yang tidak menyenangkan, seolah-olah logam itu sendiri menderita penyakit kuning.
+
+Awalnya, dia mengabaikannya. Mungkin hanya pencahayaan gudang yang suram, atau mungkin otaknya yang kekurangan karbohidrat sedang mempermainkannya. Tapi kemudian itu terjadi lagi. Sebuah engsel pintu yang dia pegang untuk menjaga keseimbangan saat mencoba "jongkok keto" menunjukkan pola karat baru yang mencurigakan keesokan harinya, tepat di tempat jari-jarinya yang berkeringat mencengkeram. Dia mulai bereksperimen secara diam-diam. Di rumah, dia mengorbankan sendok garpu perak warisan bibinya (yang toh tidak pernah dia sukai) dengan menggosokkannya sedikit setelah sesi jalan cepat. Benar saja, keesokan paginya, sendok itu memiliki bercak-bercak coklat kemerahan yang tidak salah lagi.
+
+"Barnaby," kata Reginald ragu-ragu di pertemuan berikutnya, menunjuk ke arah kunci inggris yang malang itu. "Apakah menurutmu... err... keringatku membuat benda itu lebih berkarat?"
+
+Barnaby memandangnya dengan mata berbinar. "Luar biasa, Reginald! Luar biasa! Itu dia! Bukti nyata! Tubuhmu sedang mengeluarkan racun karbohidrat dengan begitu kuatnya sehingga termanifestasi secara fisik! Oksidasi internalmu meluap ke dunia eksternal! Kau adalah mercusuar ketosis!"
+
+Reginald tidak merasa seperti mercusuar. Dia merasa seperti ancaman berjalan bagi industri logam. Kepanikan mulai muncul. Apakah dia akan berkarat dari dalam ke luar? Akankah dia secara tidak sengaja melarutkan Menara Eiffel jika dia berkeringat terlalu banyak saat liburan di Paris? Dia mulai menghindari gagang pintu logam dan membawa sapu tangan ekstra kemana-mana. Dia bahkan mulai mempertimbangkan untuk memakai sarung tangan karet setiap saat, sebuah pilihan mode yang pasti akan menimbulkan pertanyaan. Sebuah pikiran mengerikan melintas: Mungkinkah ini tetanus yang tertunda dari gudang Barnaby? Mungkin dia tidak hanya berkarat, tapi juga sekarat secara perlahan dan menyakitkan.
+
+## Diagnosis yang Aneh dan Enzimatis
+
+Putus asa, Reginald mencari bantuan di luar lingkaran KKKK. Dia menemukan Dr. Phileas Foggerty, seorang ahli kimia semi-pensiunan yang reputasinya dibangun di atas kemampuannya untuk memecahkan masalah kimia yang tidak jelas dan keengganannya untuk menggunakan pintu depan (dia lebih suka memanjat melalui jendela laboratoriumnya di lantai dua).
+
+Setelah Reginald, dengan susah payah memanjat teralis mawar yang berduri, menjelaskan situasinya (sambil hati-hati menyeka keringat dari kusen jendela logam), Dr. Foggerty hanya bergumam, "Menarik. Sangat tidak higienis, tapi menarik." Tes diagnostiknya sangat tidak konvensional. Dia meminta Reginald menjilat berbagai benda logam di laboratoriumnya ("Hanya sedikit saja, jangan serakah"), meniup gelembung ke dalam tabung reaksi berisi lemak bacon cair ("Untuk menangkap esensi keto Anda"), dan akhirnya, berlari di tempat selama lima menit sambil memegang sebatang besi murni ("Kita butuh sampel segar, Nak!").
+
+Setelah serangkaian dengusan, gumaman, dan sesekali ledakan kecil dari sudut laboratorium, Dr. Foggerty memberikan diagnosisnya. "Ini bukan tetanus, Pumble, syukurlah untuk karpet persia saya. Ini adalah kasus klasik *Oxidatio Acceleratus Keto-Fungalis*."
+
+Reginald hanya bisa menatap kosong.
+
+"Sederhananya," lanjut Foggerty, tampak bosan karena harus menjelaskan, "ketosis ekstrem Anda, dikombinasikan dengan paparan terus-menerus terhadap strain jamur karat tertentu yang tampaknya tumbuh subur di gudang kolektor aneh Anda itu – *Ferrobacillus Buttersworthii*, saya akan menyebutnya – telah memicu produksi enzim yang sangat spesifik dalam kelenjar keringat Anda. Enzim ini, mari kita sebut saja *Rust-o-zyme*, bertindak sebagai katalis super untuk proses oksidasi besi. Anda, Tuan Pumble, secara biokimia, adalah semprotan pemacu karat berjalan."
+
+Rasa logam di mulutnya? "Ah, itu," kata Foggerty sambil melambai santai. "Produk sampingan minor dari *Rust-o-zyme* yang masuk ke aliran darah Anda. Tidak berbahaya, hanya sedikit tidak enak. Anggap saja sebagai pengingat permanen akan keunikan biokimia Anda."
+
+## Resolusi Rendah Karbohidrat dan Penemuan Tak Sengaja
+
+Jadi, Reginald tidak sekarat. Dia hanya secara tidak sengaja dipersenjatai dengan kemampuan untuk mempercepat pelapukan infrastruktur berbasis besi di planet ini melalui pori-porinya. Pilihan terbentang di hadapannya: melanjutkan diet keto dan berisiko menimbulkan korosi massal, atau kembali ke pelukan karbohidrat yang menenangkan.
+
+Dia memilih jalan tengah. Diet rendah karbohidrat yang moderat, cukup untuk menenangkan Dokter Fitzwilliam tetapi tidak cukup ekstrem untuk mengubah keringatnya menjadi senjata kimia tingkat rendah. Dia dengan sopan (dan cepat, sebelum dia sempat berkeringat di gagang pintu gudang) mengundurkan diri dari KKKK. Barnaby tampak kecewa sesaat, tetapi segera menemukan pengganti Reginald dalam diri seorang wanita yang mengklaim diet keto telah memberinya kemampuan untuk berkomunikasi dengan peralatan dapur berkarat.
+
+Reginald Pumble kembali ke kehidupan kekecewaan ringan yang akrab, meskipun sekarang dengan kewaspadaan baru terhadap benda-benda logam dan persediaan pembersih karat yang banyak. Dia menemukan kenyamanan dalam hal-hal sederhana: secangkir teh hangat (dengan sedikit gula, jangan bilang siapa-siapa) dan sesekali biskuit gandum utuh.
+
+Bertahun-tahun kemudian, sebuah perusahaan kimia secara tidak sengaja mensintesis *Rust-o-zyme* saat mencoba mengembangkan pelumas baru. Mereka memasarkannya sebagai pembersih karat paling kuat di dunia, menghasilkan miliaran. Reginald, saat membaca berita itu sambil mengoleskan lapisan pelindung pada pemanggang rotinya, hanya bisa menghela nafas dan bertanya-tanya apakah dia seharusnya mematenkan keringatnya.
+
+---
+**Illustration:** "A quirky, slightly panicked middle-aged man (Reginald Pumble) wearing workout clothes, sweating profusely onto a rusty old wrench held by an overly enthusiastic, beaming man (Barnaby Buttersworth) surrounded by piles of junk metal in a dim, cluttered warehouse. The sweat droplets visibly cause the rust on the wrench to glow an angry orange. Style: Whimsical, cartoonish, reminiscent of Quentin Blake."

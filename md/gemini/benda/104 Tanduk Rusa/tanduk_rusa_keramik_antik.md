@@ -1,0 +1,42 @@
+# Ornamen Organik dan Obsesi Porselen
+
+## Sebuah Dilema Bertanduk
+
+Barnaby Quill adalah pria yang hidupnya berputar, tidak seperti planet mengelilingi matahari yang membosankan itu, tetapi lebih seperti ngengat panik mengelilingi bola lampu 100 watt yang baru saja dinyalakan: penuh semangat, sedikit tidak terarah, dan berisiko tinggi berakhir dengan hangus. Pusat gravitasinya bukanlah bintang gas raksasa, melainkan koleksi keramik antiknya yang rapuh dan luar biasa mahal (setidaknya menurut faktur yang dia sembunyikan dari petugas pajak). Koleksinya, yang menempati sebagian besar ruang tamunya yang terlalu sempit, adalah alasannya bernapas, makan (biskuit tawar di atas piring kertas, agar tidak mengotori porselen), dan sesekali berteriak pada tukang pos karena membanting pintu gerbang terlalu keras.
+
+Masalah dimulai pada suatu Selasa pagi yang cerah, hari yang biasanya dicadangkan Barnaby untuk mengelap debu mikroskopis dari Vas Bunga Naga-Berkepala-Tiga era Qianlong (yang keasliannya sering diperdebatkan oleh siapa saja yang cukup berani mendekat). Alih-alih debu, Barnaby menemukan sesuatu yang jauh lebih mengganggu, jauh lebih organik, dan jelas-jelas bukan porselen: sebuah tanduk rusa. Bukan tanduk mainan, bukan replika resin murahan, tapi tanduk asli, lengkap dengan sedikit lumut kering di pangkalnya, bertengger dengan gaya yang hampir bisa disebut angkuh di samping vas kesayangannya.
+
+Reaksi pertama Barnaby adalah campuran antara panik akut dan kebingungan eksistensial ringan. Bagaimana bisa? Siapa? Dan yang lebih penting, apakah ini akan menurunkan nilai vasnya jika partikel tanduk mikroskopis berhasil menempel? Setelah lima belas menit hiperventilasi terkontrol (teknik yang dia pelajari dari seminar online "Mengelola Stres Kolektor Benda Antik"), dia sampai pada satu-satunya kesimpulan logis yang bisa dipikirkan oleh otaknya yang dipenuhi porselen: sabotase. Dan hanya ada satu orang yang cukup picik, cukup iri, dan cukup aneh untuk melakukan hal ini: Reginald Piffle.
+
+Reginald Piffle adalah duri dalam daging Barnaby, serpihan di bawah kuku kolektornya, noda teh permanen di taplak meja kehidupannya. Mereka adalah rival bebuyutan di dunia lelang keramik lokal yang suram. Barnaby curiga Reginald, dengan kumisnya yang selalu tampak mencemooh dan kegemarannya pada rompi wol bermotif geometris yang memusingkan, telah menyelinap masuk dan menempatkan ornamen hutan yang tidak pada tempatnya itu sebagai bentuk perang psikologis tingkat rendah.
+
+## Intervensi Fenomena Janggal
+
+Merasa ancaman ini melampaui kemampuan polisi setempat (yang terakhir kali dipanggil hanya menertawakan keluhannya tentang "getaran negatif" dari patung porselen tetangga), Barnaby memutuskan untuk memanggil bantuan profesional. Bukan detektif swasta biasa, tentu saja tidak. Masalah seunik ini membutuhkan solusi yang sama uniknya. Dia menghubungi Esmeralda Twitch, seorang "Konsultan Fenomena Janggal dan Ketidaksesuaian Domestik". Nomornya dia dapatkan dari pamflet yang terselip di majalah "Filateli Mingguan".
+
+Esmeralda tiba dengan sepeda roda tiga bertenaga uap (yang mengeluarkan bunyi desisan aneh dan bau kubis rebus) dan membawa tas kulit usang yang tampaknya berisi lebih banyak pertanyaan daripada jawaban. Dia memiliki rambut berwarna oranye terang yang ditata menyerupai sarang burung yang sedang mengalami krisis identitas, dan kacamata berlensa tebal yang membuatnya tampak seperti sedang mengamati dunia melalui dasar botol selai.
+
+"Ah, Tuan Quill," katanya, suaranya serak seperti kerikil yang digiling. "Saya merasakan... gangguan. Energi yang tidak harmonis. Dan bau samar... rusa?"
+
+Esmeralda memulai "investigasinya" dengan metode yang akan membuat ilmuwan mana pun menangis tersedu-sedu. Dia menggunakan garpu tala untuk "mengukur frekuensi vibrasi" tanduk tersebut, mengamati pola debu di bawah sofa dengan kaca pembesar seukuran piring makan (mengklaim debu menyimpan "memori residu"), dan mencoba berkomunikasi dengan potret Ratu Victoria di dinding, menanyakan apakah beliau melihat sesuatu yang mencurigakan tadi malam. Barnaby mengawasinya dengan campuran harapan dan ketakutan bahwa dia mungkin baru saja menghabiskan tabungan pensiunnya untuk seorang wanita yang berbicara dengan debu.
+
+Sementara itu, tanduk itu mulai berpindah tempat. Suatu hari ia ditemukan menyeimbangkan diri di atas teko perak era George III. Keesokan harinya, ia terselip di antara dua piring Imari. Setiap penemuan baru membuat Barnaby semakin yakin bahwa Reginald Piffle adalah dalang jenius yang jahat, mampu menembus keamanan rumahnya (yang terdiri dari kunci pintu standar dan harapan sia-sia) sesuka hati. Esmeralda hanya bergumam tentang "vorteks spasial minor" dan "kemungkinan interferensi hewan pengerat psikis".
+
+## Kebenaran yang Mengejutkan dan Sedikit Berbulu
+
+Petunjuk pertama yang sesungguhnya, yang ironisnya diabaikan oleh Barnaby dan Esmeralda, adalah laporan dari tetangga sebelah, Nyonya Higgins, seorang wanita yang menghabiskan sebagian besar waktunya mengintip dari balik tirai renda. Dia mengeluh tentang seekor "rusa muda yang sangat kurang ajar" yang sering terlihat mengunyah mawar di tamannya dan sesekali menatap jendela ruang tamu Barnaby dengan tatapan yang menurut Nyonya Higgins "terlalu ingin tahu untuk seekor hewan". Barnaby menganggapnya sebagai gangguan yang tidak relevan; Esmeralda menganggapnya sebagai "manifestasi totemik dari konflik batin Anda".
+
+Puncaknya terjadi pada malam badai. Esmeralda telah memasang "perangkap energi psikis" yang rumit, melibatkan benang wol berwarna pelangi, beberapa sendok perak, dan semangkuk air garam, di sekitar koleksi keramik paling berharga Barnaby. Mereka berdua bersembunyi di balik lemari pajangan, Barnaby gemetar, Esmeralda mendengkur pelan.
+
+Sekitar pukul dua pagi, terdengar suara pecahan kaca yang tidak terlalu keras, diikuti oleh bunyi gedebuk lembut. Bukan Reginald Piffle yang menyeringai licik yang muncul, melainkan seekor rusa muda yang tampak bingung, basah kuyup, dan salah satu tanduknya jelas-jelas hilang. Rusa itu berjalan terhuyung-huyung ke arah sebuah vas retak yang baru saja diperbaiki Barnaby minggu lalu, dan mulai menjilatinya dengan penuh semangat.
+
+Barnaby, terlalu kaget untuk berteriak, hanya bisa menunjuk. Esmeralda terbangun, menyesuaikan kacamatanya. "Ah," katanya dengan nada puas. "Seperti yang kuduga. Medan energi lem keramik organik Anda menarik entitas berbasis hutan."
+
+Ternyata, lem khusus yang digunakan Barnaby untuk memperbaiki vas retaknya terbuat dari resep kuno yang melibatkan ekstrak lumut tertentu – lumut yang sama yang merupakan camilan favorit rusa lokal. Hewan malang itu, tertarik oleh aroma lezat yang samar-samar tercium melalui jendela ruang tamu yang selalu lupa dikunci Barnaby dengan benar, telah menyelinap masuk beberapa kali selama seminggu terakhir. Tanduknya yang pertama kali ditemukan Barnaby rupanya tanggal dan tersangkut di gorden tebal saat ia mencoba keluar dengan panik pada kunjungan sebelumnya. Kaca pecah malam itu adalah hasil dari upaya masuk yang sedikit kurang anggun saat badai.
+
+Barnaby menatap rusa itu, lalu ke tanduk di tangannya, lalu ke Esmeralda yang sedang mencatat sesuatu di buku catatannya dengan judul "Studi Kasus: Afinitas Rusa terhadap Perekat Berbasis Lumut". Perasaan lega bercampur dengan tingkat kekonyolan yang luar biasa menyelimutinya. Reginald Piffle mungkin masih menjadi rival yang menyebalkan, tapi setidaknya dia tidak bersalah atas invasi tanduk.
+
+Esmeralda mengemasi peralatannya, menagih Barnaby biaya konsultasi yang jumlahnya cukup untuk membeli teko porselen kelas menengah, dan pergi dengan sepeda roda tiga bertenaga uapnya, meninggalkan Barnaby untuk berurusan dengan rusa yang masih asyik menjilati vasnya dan pertanyaan yang lebih besar: bagaimana cara menjelaskan ini kepada perusahaan asuransinya?
+
+---
+**Illustration:** "A bewildered young deer, dripping wet from rain, stands inside a cluttered antique shop-like living room, enthusiastically licking a cracked ceramic vase. In the background, a neurotic man in pajamas (Barnaby) stares wide-eyed, holding a single deer antler, while a woman with wild orange hair and thick glasses (Esmeralda) smugly writes in a notebook amidst a bizarre setup of rainbow yarn and silver spoons. The scene is lit dimly, emphasizing the absurdity and chaos."

@@ -1,0 +1,52 @@
+# Proyek Ambisius Si Pipi Gembul
+
+## Sebuah Institusi Pendidikan yang, Jujur Saja, Agak Berlebihan
+
+Di sudut kota yang lebih terkenal karena kemacetan lalu lintas daripada pencapaian akademisnya, berdiri sebuah bangunan yang tidak akan Anda temukan di brosur pariwisata mana pun. Akademi Perkembangan Perilaku Peliharaan (atau A3P, bagi mereka yang menghargai efisiensi suku kata) adalah institusi pendidikan swasta yang sangat eksklusif, begitu eksklusifnya hingga beberapa orang berteori bahwa bangunan itu sendiri mungkin hanya ilusi optik massal. A3P melayani klien yang sangat spesifik: hewan peliharaan dari keluarga berada yang menunjukkan perilaku… yah, mari kita sebut saja *unik*.
+
+Kepala sekolahnya adalah Dr. Petronella Purboningrat, seorang wanita dengan gaya rambut yang menentang gravitasi dan kecintaan pada bros berkilauan yang bisa membuat burung murai paling berpengalaman pun merasa minder. Beliau memimpin staf pengajar yang terdiri dari para ahli perilaku hewan yang mungkin sedikit terlalu banyak menghabiskan waktu menganalisis mengapa seekor pudel menolak makan brokoli kukusnya. Institusi ini berjalan dengan presisi yang membingungkan, sebuah orkestra ketenangan yang diatur dengan hati-hati, setidaknya sampai kedatangan Horatio.
+
+Horatio bukanlah singa sirkus yang kabur atau elang botak yang salah belok. Horatio adalah seekor hamster. Seekor hamster Siria berwarna krem, dengan pipi yang secara permanen terlihat seperti baru saja menelan dua bola golf kecil. Masalah Horatio, seperti yang tertulis dalam formulir pendaftaran setebal ensiklopedia mini, adalah kecenderungannya untuk "terlibat dalam aktivitas konstruksi non-konvensional dengan implikasi artileri yang meresahkan." Terjemahan bebasnya: Horatio suka membangun miniatur meriam dari apa pun yang bisa dijangkau oleh cakarnya yang mungil.
+
+## Konstruksi yang Meresahkan dan Konseling Kelinci
+
+Awalnya, staf A3P menganggapnya lucu. "Ah, lihat si kecil ini, sungguh kreatif!" seru Profesor Pipit, guru kelas 'Ekspresi Diri Melalui Roda Lari'. Namun, ketika struktur Horatio mulai berevolusi dari tumpukan serutan kayu acak menjadi replika meriam pengepungan Gribeauval abad ke-18 yang akurat secara mengejutkan – lengkap dengan biji bunga matahari sebagai amunisi tiruan – suasana menjadi sedikit tegang.
+
+Dr. Petronella, yang memegang teguh prinsip bahwa tidak ada masalah perilaku yang tidak bisa diselesaikan dengan grafik pai dan sesi terapi kelompok, mencoba berbagai pendekatan. Horatio menjalani meditasi kesadaran hamster (yang sebagian besar melibatkan dia tertidur di tumpukan serbuk gergaji), sesi berbagi perasaan dengan sekelompok kelinci percobaan yang tampak bosan secara permanen, dan bahkan satu sesi hipnoterapi singkat yang gagal total karena penghipnotisnya terus-menerus terganggu oleh keinginan untuk mencubit pipi Horatio.
+
+Kegemparan ini tidak luput dari perhatian Barnaby, seekor kucing Persia dengan bulu seputih salju dan ego sebesar balon udara kecil. Barnaby, yang menganggap seluruh akademi sebagai panggung pribadinya, melihat proyek konstruksi Horatio sebagai serangan pribadi terhadap estetika minimalis ruang komunal. "Sungguh vulgar!" desisnya kepada siapa saja yang mau (atau tidak mau) mendengarkan, sambil mengibaskan ekornya yang megah. "Merusak feng shui! Dan serutan kayunya masuk ke buluku!"
+
+Di tengah kebingungan ini, muncullah Profesor Quentin Quibble, seorang pria kurus dengan kacamata setebal dasar botol soda, yang memperkenalkan dirinya sebagai satu-satunya ahli terakreditasi di dunia dalam bidang "Sejarah Militer Miniatur Hewan Pengerat." (Sebuah bidang studi yang, harus diakui, tidak memiliki banyak persaingan). Profesor Quibble menghabiskan waktu berjam-jam mengamati Horatio, membuat catatan rapi, dan mengajukan teori-teori yang semakin fantastis. "Perhatikan sudut elevasi laras tiruannya!" serunya suatu sore, nyaris menjatuhkan buku catatannya karena terlalu bersemangat. "Ini jelas menunjukkan pengaruh doktrin artileri Prusia pasca-Perang Tujuh Tahun! Mungkin leluhurnya bertugas di bawah Frederick Agung?" Ini menjadi fokus utama penyelidikan – sebuah umpan palsu yang lezat. Semua orang mulai bertanya-tanya tentang silsilah militer Horatio.
+
+Sementara itu, sebuah detail kecil nyaris tak diperhatikan. Di papan pengumuman dekat kantor Dr. Petronella, di antara jadwal makan dan pengumuman tentang sesi pedikur kucing terbaru, tergantung sebuah pamflet mengkilap tentang Kompetisi "Peliharaan Paling Berbakat" tingkat kota. Detail lain yang tampaknya tidak relevan adalah keberadaan gudang penyimpanan barang sitaan di ruang bawah tanah, tempat barang-barang terlarang (seperti mainan berdecit yang terlalu berisik atau camilan ilegal) disimpan di bawah pengawasan ketat Sersan Brutus, seekor Bulldog Inggris dengan ekspresi permanen seperti baru saja menggigit lemon. Peraturan sekolah sangat jelas: "Proyek konstruksi tidak sah yang melibatkan lebih dari lima biji bunga matahari atau satu tabung karton tisu akan disita tanpa pemberitahuan lebih lanjut." Peraturan ini, seperti kebanyakan peraturan, sebagian besar diabaikan sampai seseorang memutuskan untuk tidak mengabaikannya.
+
+## Eskalasi Pipi dan Misteri Biji Labu
+
+Horatio, yang tampaknya tidak terpengaruh oleh sesi terapi atau analisis sejarah militer, mulai meningkatkan operasinya. Dia terlihat 'berbisik' (sejauh hamster bisa berbisik) dengan hamster lain selama waktu bermain bebas. Tiba-tiba, bahan bangunan baru mulai muncul di lokasi konstruksi miniaturnya: biji labu yang mencurigakan, potongan tabung karton yang diselundupkan, dan karet gelang yang tampaknya hilang dari meja Dr. Petronella.
+
+Struktur itu tumbuh. Sekarang tidak hanya satu meriam, tetapi baterai artileri mini yang mengesankan, mengarah dengan strategis ke arah… yah, tidak ada yang yakin ke arah mana, tapi itu tampak mengancam. Barnaby hampir mengalami gangguan saraf kucing. Profesor Quibble merevisi teorinya untuk memasukkan pengaruh taktik pengepungan Ottoman. Dr. Petronella mulai mempertimbangkan opsi yang lebih drastis, mungkin melibatkan pemindahan Horatio ke kelas 'Manajemen Kemarahan Melalui Mengunyah Kardus'.
+
+Puncaknya datang pada suatu sore yang tenang. Horatio dan 'krunya' (terdiri dari dua hamster lain yang tampak sama bingungnya) berhasil menyelesaikan mahakarya mereka: sebuah meriam miniatur yang terlihat sangat fungsional, dengan laras tabung karton yang diperkuat, roda biji bunga matahari yang kokoh, dan mekanisme peluncuran karet gelang yang tampak berbahaya. Biji labu 'bola meriam' dimuat. Suasana tegang.
+
+## Peluncuran yang Tidak Terduga dan Wahyu Wortel
+
+Saat itulah Dr. Petronella, didampingi oleh Sersan Brutus yang mendengus berat, memutuskan bahwa kesabaran ada batasnya. "Cukup sudah!" serunya, brosnya berkilauan mengancam. "Bongkar benda ini!"
+
+Namun, tepat ketika Sersan Brutus hendak menginjakkan kakinya yang besar ke struktur rapuh itu, sesuatu yang tidak terduga terjadi. Horatio, dengan kelincahan yang mengejutkan untuk makhluk berbentuk bola, melompat ke 'kursi pelontar' meriam (yang dibuat dari tutup botol plastik). Salah satu hamster krunya menarik karet gelang... dan *TWANG!*
+
+Horatio meluncur di udara. Tapi bukan ke arah Barnaby atau Profesor Quibble. Bukan pula ke arah jendela. Lintasan terbangnya, yang dihitung dengan presisi luar biasa, membawanya melewati kepala Dr. Petronella yang terkejut, melewati Sersan Brutus yang bingung, dan langsung menuju... pintu gudang penyimpanan barang sitaan yang sedikit terbuka.
+
+Dalam sekejap, konteks berubah total. Meriam itu bukan senjata. Itu adalah alat transportasi. Proyek konstruksi itu bukan obsesi militer. Itu adalah pengalihan perhatian paling rumit dalam sejarah A3P. Semua teori Profesor Quibble runtuh seperti rumah kartu yang terbuat dari serutan kayu. Fokus pada leluhur militer? Umpan palsu yang sempurna.
+
+Horatio mendarat dengan bunyi 'buk' lembut di atas tumpukan selimut sitaan, tepat di sebelah target sebenarnya: sebuah *kue wortel raksasa*. Kue ini adalah hadiah utama yang disita dari seekor kelinci obesitas minggu lalu, kue yang sama yang akan diperebutkan dalam Kompetisi "Peliharaan Paling Berbakat" – kompetisi yang pamfletnya telah dilihat Horatio setiap hari. Obsesinya bukanlah Napoleon, melainkan nutrisi berbasis akar manis.
+
+## Keadilan Karbohidrat dan Kesimpulan yang Gembul
+
+Keheningan menyelimuti A3P. Dr. Petronella menatap hamster yang kini sibuk menggigiti sudut kue wortel raksasa itu. Kemudian, dia tertawa. Bukan tawa meremehkan, tetapi tawa kekaguman yang tulus. "Baiklah, Horatio," katanya, "Kau mendapatkannya. Kecerdikan seperti ini patut dihargai."
+
+Horatio, setelah diyakinkan bahwa tidak ada tuntutan pidana yang akan diajukan (dan setelah Sersan Brutus memastikan tidak ada kerusakan struktural pada pintu gudang), diizinkan menikmati sepotong kecil (relatif) dari rampasan wortelnya. Barnaby, tidak mampu memproses drama tersebut, pingsan dengan anggun di atas karpet Persia. Profesor Quibble diam-diam mengemas catatannya, mungkin mempertimbangkan untuk beralih ke bidang studi yang kurang ambigu, seperti perilaku mengumpulkan kacang pada tupai.
+
+Akademi Perkembangan Perilaku Peliharaan kembali ke keadaan normalnya yang tidak normal. Horatio menjadi legenda, kisahnya diceritakan dalam bisikan kagum di antara roda lari dan tempat minum. Dan Dr. Petronella? Dia dilaporkan terlihat membuat catatan tentang potensi penambahan mata pelajaran baru ke dalam kurikulum: "Dasar-dasar Balistik Karet Gelang dan Lintasan Antar-Ruang untuk Hewan Pengerat Ambisius." Karena di A3P, pendidikan tidak pernah berhenti berevolusi, terutama jika melibatkan kue.
+
+---
+**Illustration:** "A comical scene inside a brightly lit, overly sterile pet academy classroom. In the center, a fat Syrian hamster wearing a tiny makeshift military helmet is being launched from a miniature cannon constructed from cardboard tubes, rubber bands, and sunflower seeds. The hamster is flying towards a slightly ajar vault door labeled 'Confiscated Goods Storage', inside which a comically oversized carrot cake is visible. A fluffy white Persian cat faints dramatically in the foreground, while a stern-faced woman in a lab coat with gravity-defying hair and a bulldog wearing a sergeant's hat watch in stunned silence. A skinny professor with thick glasses drops his notepad in astonishment."

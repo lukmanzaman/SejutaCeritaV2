@@ -1,0 +1,48 @@
+# Misteri Kapur Terbang Penghilang Layangan
+
+### Babak Penyisihan Kapur dan Angin
+
+Barnaby Puttergill, seorang pria yang masa produktifnya dihabiskan untuk memastikan angka-angka di kolom debit sama persis dengan angka-angka di kolom kredit (sebuah pekerjaan yang, ironisnya, seringkali membuatnya merasa tidak seimbang), menemukan pelipur lara di usia senjanya dalam bentuk layang-layang. Bukan sembarang layang-layang, tentu saja. Barnaby mendekati hobi barunya ini dengan ketelitian yang sama seperti saat dia memburu selisih 0,01 Rupiah dalam laporan keuangan kuartalan. Baginya, menerbangkan layang-layang bukanlah sekadar menarik benang; itu adalah simfoni aerodinamika, perpaduan mistis antara angin, geometri, dan, yang terbaru, kapur.
+
+Ya, kapur. Bukan kapur tulis biasa yang dipakai anak-anak untuk menggambar rumah kotak dengan matahari tersenyum di sudut. Ini adalah Kapur Aerodinamis Ultra™, setidaknya begitu label mengkilap yang tertempel di kotak beludru kecil itu mengklaim. Sumbernya? Profesor Quentin Quibble dari Departemen Studi Kemustahilan Praktis, Universitas Lokal Pinggiran Kota—sebuah departemen yang keberadaannya sering diperdebatkan bahkan oleh dekan fakultasnya sendiri. Profesor Quibble meyakinkan Barnaby bahwa partikel sub-atomik dalam kapur ini, jika digosokkan dengan benar pada benang layang-layang, akan menciptakan 'lorong gesekan rendah' di atmosfer, memungkinkan layang-layang mencapai ketinggian yang sebelumnya hanya bisa diimpikan oleh burung elang yang ambisius atau balon cuaca yang kesasar. Harganya? Cukup untuk membuat Barnaby harus menunda rencananya membeli teko teh listrik baru yang bisa bersiul lagu kebangsaan.
+
+Aktivitas ganjil di halaman belakang rumah Barnaby ini tidak luput dari perhatian Agnes Periwinkle, tetangga sebelahnya. Agnes adalah tipe wanita yang menganggap tirai jendela diciptakan bukan untuk privasi, melainkan sebagai pos observasi permanen. Baginya, Barnaby yang berlutut di rumput, menggosok-gosokkan sebongkah kapur putih pada gulungan benang dengan ekspresi konsentrasi bak seorang ahli bedah saraf, adalah pemandangan yang jauh lebih mencurigakan daripada gerombolan tupai yang secara rutin mencuri kacang dari tempat makan burungnya. "Pasti ada udang di balik batu," gumamnya pada kucingnya yang gemuk, Sir Reginald Fluffington III, yang hanya mendengkur acuh tak acuh. "Atau kapur di balik benang."
+
+### Ritual Pra-Penerbangan dan Insiden Menghilangnya Si Merah Melambung
+
+Hari itu adalah hari yang sempurna untuk sebuah eksperimen penerbangan kapur, menurut perhitungan Barnaby yang melibatkan arah angin, kelembaban udara, dan fase bulan (meskipun Profesor Quibble tidak pernah menyebutkan bulan, Barnaby merasa lebih baik aman daripada menyesal). Ia mengeluarkan layang-layang kebanggaannya, sebuah delta kite berwarna merah menyala yang ia beri nama 'Si Merah Melambung'.
+
+Proses pengaplikasian kapur adalah sebuah ritual tersendiri. Dengan sarung tangan katun putih (agar minyak jari tidak mengkontaminasi partikel sub-atomik, katanya), Barnaby dengan hati-hati menggerus sedikit Kapur Aerodinamis Ultra™ menjadi bubuk halus menggunakan alu dan lesung porselen yang biasanya ia gunakan untuk menghaluskan merica. Bubuk kapur itu kemudian, dengan kuas bulu unta yang lembut, dioleskan tipis-tipis di sepanjang 50 meter pertama benang layang-layang. Setiap sentimeter persegi harus terlapisi sempurna. Proses ini memakan waktu hampir satu jam dan melibatkan beberapa kali helaan napas dalam dan gumaman mantra-mantra teknis yang ia kutip dari brosur kapur.
+
+Akhirnya, saatnya tiba. Dengan angin sepoi-sepoi yang ideal, Barnaby mulai melepaskan Si Merah Melambung. Layang-layang itu naik dengan anggun, seolah ditarik oleh tangan tak terlihat. Semakin tinggi, semakin cepat. Benang berkapur itu meluncur mulus melalui jemarinya. Barnaby tersenyum puas. Profesor Quibble benar! Kapur ini bekerja! Si Merah Melambung terus menanjak, melewati puncak pohon tertinggi, melewati awan tipis yang mengambang, hingga menjadi titik merah kecil di angkasa biru yang luas.
+
+Lalu, sesuatu yang aneh terjadi. Titik merah itu berkedip sejenak, seolah ragu-ragu, dan kemudian... *lenyap*. Bukan mengecil hingga tak terlihat, tapi benar-benar lenyap. Seperti dihapus dari kanvas langit. Benang di tangan Barnaby terasa kendur seketika. Ia menariknya kembali dengan panik, hanya untuk menemukan ujung benang yang putus, bersih, tanpa bekas sobekan. Si Merah Melambung telah hilang.
+
+Dari balik tirainya, Agnes Periwinkle menjatuhkan cangkir tehnya. "Sudah kuduga!" pekiknya pada Sir Reginald, yang kini terbangun kaget. "Orang tua itu membuka portal! Atau semacam lubang cacing antar-lingkungan! Langit kita tidak aman lagi!"
+
+### Investigasi Atmosferik Tingkat Rukun Tetangga
+
+Agnes, didorong oleh keyakinan bahwa stabilitas atmosfer lokal kini terancam, tidak tinggal diam. Ia segera menghubungi entitas yang ia yakini paling kompeten menangani masalah ini: Dewan Pengawas Langit Lokal dan Fenomena Aneh Tetangga Sebelah (DPSLFATS), sebuah badan semi-resmi yang sebagian besar anggotanya adalah pensiunan yang bosan dan memiliki terlalu banyak waktu luang.
+
+Dua 'investigator' dari DPSLFATS, Pak Hardiman yang perutnya membuncit dan Bu Lilik yang selalu membawa tas rajut berisi persediaan permen jahe, tiba keesokan harinya. Mereka mendengarkan dengan seksama (atau setidaknya tampak begitu) laporan Agnes yang dramatis tentang 'anomali spasial berwarna merah' dan 'aktivitas kapur subversif'. Fokus utama investigasi mereka, bagaimanapun, tampaknya lebih tertuju pada biskuit mentega dan teh melati yang disajikan Agnes.
+
+Sementara itu, Barnaby dilanda kepanikan. Mungkinkah kapur Profesor Quibble itu ilegal? Barang selundupan dari dimensi lain? Atau lebih buruk lagi, senjata rahasia yang tidak sengaja ia aktifkan? Ia mencoba menghubungi Profesor Quibble, tetapi nomor teleponnya selalu sibuk atau dijawab oleh suara mesin yang mengatakan bahwa profesor sedang 'tidak tersedia karena terlibat dalam perhitungan kritis mengenai probabilitas kaus kaki yang hilang saat dicuci'.
+
+Pak Hardiman dan Bu Lilik akhirnya mengunjungi Barnaby. Setelah basa-basi yang canggung dan pemeriksaan halaman belakang yang lebih mirip acara piknik santai, mereka mewawancarai Barnaby tentang layang-layang dan kapurnya. Barnaby, tergagap dan berkeringat, mencoba menjelaskan konsep 'lorong gesekan rendah' sebaik mungkin, yang hanya disambut dengan tatapan kosong oleh Pak Hardiman dan tawaran permen jahe dari Bu Lilik.
+
+### Terkuaknya Kebenaran Kapur dan Pohon Ek Raksasa
+
+Putus asa, Barnaby kembali ke kotak beludru Kapur Aerodinamis Ultra™ miliknya. Mungkin ada petunjuk yang terlewat? Ia mengeluarkan bongkahan kapur yang tersisa, memeriksanya di bawah cahaya lampu meja. Saat itulah ia melihatnya. Di bagian bawah bongkahan kapur, tersembunyi di balik lapisan tipis beludru palsu wadahnya, ada sebuah stiker kecil yang nyaris tak terlihat. Dengan kuku jarinya, Barnaby mengupas stiker itu. Tulisannya sederhana: "Kapur Tulis Merek Cap Gajah Duduk. Kualitas Sekolah Dasar. Dipaket ulang untuk tujuan penggalangan dana riset siput."
+
+Barnaby tertegun. Jadi... selama ini... hanya kapur biasa? Profesor Quibble, si jenius eksentrik itu, telah menjualnya kapur tulis seharga teko teh lagu kebangsaan untuk mendanai penelitiannya tentang pola kawin siput kebun? Rasa marah, malu, dan sedikit geli bercampur aduk dalam dirinya. 'Lorong gesekan rendah' hanyalah omong kosong.
+
+Tepat saat Barnaby sedang merenungi betapa mudahnya ia tertipu oleh jargon ilmiah dan kemasan mewah, terdengar teriakan dari halaman sebelah. Bukan teriakan Agnes, melainkan suara anak kecil. "Ayah! Lihat! Ada layang-layang merah nyangkut di pohon Ek!"
+
+Barnaby bergegas keluar. Di halaman rumah sebelah, yang jarang ia perhatikan karena tertutup oleh pohon ek raksasa yang menjulang tinggi—pohon yang sama yang menghalangi pandangan langsung Agnes ke titik langit tempat Si Merah Melambung terakhir terlihat—tampaklah layang-layang merahnya. Tersangkut dengan anggun di salah satu dahan tertinggi, benangnya yang putus melambai-lambai ditiup angin. Rupanya, 'lenyap' hanyalah istilah teknis untuk 'tersangkut di tempat yang tidak terlihat dari sudut pandang tertentu'.
+
+Agnes, yang juga keluar karena keributan itu, berdiri mematung, wajahnya memerah. Para investigator DPSLFATS, yang kebetulan sedang berpamitan, hanya bisa bertukar pandang dan mengangkat bahu sebelum menerima satu kantong biskuit lagi dari Agnes sebagai 'biaya penutupan kasus'. Profesor Quibble? Tidak pernah terdengar kabarnya lagi, meskipun rumor mengatakan ia terlihat di konferensi moluska internasional di Jenewa, mempresentasikan makalah berjudul "Pengaruh Musik Klasik terhadap Kecepatan Reproduksi Helix Pomatia".
+
+Barnaby Puttergill memutuskan bahwa dunia penerbangan layang-layang terlalu penuh dengan ketidakpastian dan potensi penipuan berbasis kapur. Ia kembali ke hobi lamanya yang lebih bisa diandalkan: menyusun tutup botol berdasarkan warna dan tahun produksi. Setidaknya, tutup botol tidak pernah berjanji untuk mencapai Lapisan Udara Kelima.
+
+---
+**Illustration:** "A bewildered-looking elderly man in a slightly-too-small gardening apron staring up at a gigantic oak tree where a bright red kite is tangled ridiculously high in the branches. Next to him, a stern-looking elderly woman peers suspiciously through binoculars from behind her curtains, while a fat, unimpressed cat sits on the windowsill. In the foreground, a ridiculously fancy velvet box labeled 'Ultra Aerodynamic Chalk™' lies open, revealing a very ordinary stick of white chalk."

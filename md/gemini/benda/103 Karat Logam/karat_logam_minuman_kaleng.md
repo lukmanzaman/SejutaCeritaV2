@@ -1,0 +1,44 @@
+# Logam Letih di Kota Lemony
+
+## Di Mana Aluminium Bertemu Aib
+
+Kota Lemony, sebuah nama yang ironisnya tidak ada sangkut pautnya sama sekali dengan buah sitrus berwarna kuning cerah tersebut. Nama itu melekat karena satu-satunya industri yang menopang ekonomi kota—selain, tentu saja, industri gosip yang dijalankan secara mandiri oleh Ibu Ratmi dari warung kelontongnya—adalah pabrik minuman soda "Lemony Fizz". Soda ini, yang rasanya lebih mirip air gula dengan sedikit sengatan listrik daripada lemon, entah bagaimana berhasil menjadi kebanggaan lokal. Sampai, tentu saja, hari ketika kaleng-kalengnya mulai menunjukkan gejala pubertas yang aneh: bintik-bintik oranye kecoklatan yang tidak sedap dipandang, terutama di sekitar area vital tempat sedotan seharusnya melakukan tugas mulianya. Karat. Pada aluminium. Sebuah konsep yang secara metalurgi sama masuk akalnya dengan ikan paus yang mencoba bermain catur kuantum.
+
+Kepanikan, dalam skala kota kecil yang sopan, mulai merebak. Penjualan Lemony Fizz merosot. Ibu Ratmi, dengan mata berbinar karena prospek narasi baru, mulai menyebarkan teori tentang kutukan jin penunggu tangki fermentasi soda yang marah karena kurangnya sesajen berupa keripik kentang rasa barbekyu. Di tengah kekacauan yang tertata rapi ini, muncullah Agus Santoso, Kepala Departemen Kontrol Kualitas PT Segar Jaya Abadi, produsen Lemony Fizz. Agus adalah tipe pria yang percaya bahwa semua masalah di dunia dapat diselesaikan dengan formulir yang tepat, diisi rangkap tiga, dan disertai lampiran yang relevan. Sayangnya, belum ada formulir standar untuk mengatasi aluminium yang tiba-tiba memutuskan untuk berkarat.
+
+## Investigasi yang Sangat Prosedural dan Sama Sekali Tidak Berguna
+
+Agus memulai investigasinya dengan semangat birokrat yang baru saja menemukan klip kertas jenis baru. Langkah pertamanya adalah membentuk "Tim Investigasi Fenomena Oksidasi Anomali pada Kemasan Aluminium" (TIFOAAPKA), yang anggotanya hanya dia sendiri, karena semua orang terlalu sibuk panik atau mendengarkan teori Ibu Ratmi. Agenda pertama TIFOAAPKA adalah melakukan "inspeksi lapangan komprehensif". Ini melibatkan Agus berjalan mondar-mandir di gudang, memegang clipboard, dan sesekali menusuk kaleng berkarat dengan pulpen sambil bergumam, "Hmm, menarik."
+
+Dia mencoba mewawancarai beberapa kaleng yang terkena dampak paling parah. Tentu saja, kaleng-kaleng itu tetap diam membisu, yang oleh Agus dicatat dalam laporannya sebagai "tingkat kerjasama subjek investigasi: rendah hingga non-eksisten." Dia kemudian mencoba mengukur tingkat kelembaban udara menggunakan metode ilmiah yang dipelajarinya dari sebuah artikel online yang meragukan: menjulurkan hidung dan merasakan tingkat kebasahan lubang hidungnya. Hasilnya tidak meyakinkan.
+
+Frustrasi, Agus memutuskan untuk mencari bantuan eksternal. Pilihan pertama, Ibu Ratmi, hanya memberinya daftar sesajen yang diperlukan untuk menenangkan jin (rupanya jin tersebut kini juga menginginkan acar bawang). Pilihan kedua, yang jauh lebih tidak menarik tetapi secara teoritis lebih ilmiah, adalah Profesor Zulkifli. Pensiunan ahli metalurgi ini tinggal di sebuah rumah reyot di pinggir kota, di mana garasinya telah diubah menjadi laboratorium yang tampak seperti tempat seorang ilmuwan gila dan tukang loak memutuskan untuk berkolaborasi dalam proyek seni instalasi.
+
+Profesor Zulkifli, seorang pria dengan kacamata setebal dasar botol soda dan rambut yang tampaknya menentang gravitasi sebagai bentuk protes pribadi, mendengarkan penjelasan Agus dengan penuh perhatian. Setelah memeriksa sampel kaleng berkarat di bawah mikroskop elektron buatannya sendiri (yang sebagian besar terbuat dari suku cadang mesin cuci bekas dan selotip), dia mengemukakan teorinya. "Ini jelas kasus," katanya dengan nada serius, "kelelahan logam resonansi simpatetik akibat paparan frekuensi elektromagnetik sub-harmonik yang tidak stabil!"
+
+Agus hanya bisa mengangguk, sama sekali tidak mengerti tetapi terkesan oleh jumlah suku kata dalam penjelasan itu. Dia mencatatnya dengan cermat di formulir "Catatan Konsultasi Ahli Eksternal", meskipun dia harus bertanya tiga kali cara mengeja "simpatetik".
+
+Sementara itu, Pak Waluyo, Walikota Lemony, yang lebih peduli pada popularitasnya daripada fisika partikel atau jin pemarah, memutuskan untuk mengatasi masalah ini dengan cara politisi klasik: pengalihan isu. Dia mengumumkan "Festival Hari Tanpa Karat Kota Lemony", lengkap dengan lomba mewarnai gambar kaleng soda (warna oranye dilarang), parade kostum kaleng (yang ironisnya banyak terbuat dari kardus yang mulai lepek karena gerimis), dan pidato panjang lebar tentang semangat gotong royong dalam menghadapi "tantangan logam sementara". Festival itu berakhir prematur ketika balon gas raksasa berbentuk kaleng Lemony Fizz tersangkut di menara gereja dan mulai kempis dengan suara yang sangat memalukan.
+
+## Frekuensi Fatal dan Putra Walikota yang Terlalu Antusias
+
+Kecurigaan sempat diarahkan pada "Soda Ceria", pabrik minuman saingan dari kota sebelah yang produknya memiliki rasa yang secara konsisten digambarkan sebagai "sedikit kurang menyengat daripada Lemony Fizz". Agus bahkan menghabiskan dua hari mencoba menyusup ke pabrik mereka dengan menyamar sebagai petugas kebersihan, sebuah upaya yang gagal total ketika dia secara tidak sengaja menyapu bersih tumpukan tutup botol langka milik direktur utama.
+
+Terobosan datang secara tidak sengaja, seperti kebanyakan terobosan dalam sejarah penemuan (dan beberapa bencana). Saat sedang mengisi formulir keluhan tentang kualitas sinyal radio di kantornya (karena siaran dangdut favoritnya terus-menerus terganggu oleh suara statis aneh), Agus tanpa sengaja melihat ke luar jendela, ke arah Balai Kota. Di atapnya, bertengger sebuah antena baru yang mencolok, tampak seperti karya seni instalasi logam yang gagal. Dia ingat pernah mendengar bahwa putra Pak Waluyo yang berusia enam belas tahun, Dimas, baru saja mendapatkan lisensi radio amatir dan sangat antusias dengan hobi barunya.
+
+Sebuah ide gila, lebih gila dari teori jin Ibu Ratmi atau penjelasan Profesor Zulkifli, mulai terbentuk di benak Agus. Dia bergegas kembali ke laboratorium Profesor Zulkifli. "Frekuensi radio!" seru Agus, nyaris kehabisan napas. "Bagaimana jika sumbernya... dekat?"
+
+Profesor Zulkifli, yang sedang mencoba mengajari hamster peliharaannya cara menyolder, mendongak. "Mungkin saja," katanya. "Resonansi simpatetik sangat bergantung pada kedekatan sumber dan komposisi material target. Apakah ada perubahan dalam komposisi kaleng Lemony Fizz baru-baru ini?"
+
+Dan saat itulah kepingan puzzle terakhir jatuh ke tempatnya. Agus teringat memo internal beberapa bulan lalu tentang peralihan ke pemasok aluminium baru yang "lebih ekonomis", yang komposisi campurannya sedikit berbeda. Pabrik, dalam upaya menghemat beberapa rupiah per kaleng, secara tidak sengaja telah menciptakan wadah yang sempurna untuk beresonansi dengan frekuensi spesifik yang dipancarkan oleh hobi baru putra walikota. Karat itu bukanlah kutukan, sabotase, atau fenomena fisika kuantum yang rumit. Itu hanyalah hasil dari kombinasi sial antara penghematan biaya korporat dan antusiasme remaja terhadap gelombang radio.
+
+## Kembali Normal, Secara Relatif
+
+Antena radio amatir Dimas segera dibongkar (disertai sedikit drama remaja dan ancaman mogok makan). Profesor Zulkifli menggerutu bahwa perhitungannya "hampir sempurna", hanya salah sumber frekuensinya saja. Ibu Ratmi bersikeras bahwa jin itu pasti telah diusir oleh suara statis radio Dimas. Pak Waluyo dengan cepat mengklaim bahwa pemindahan antena adalah bagian dari "rencana strategis revitalisasi atap Balai Kota".
+
+PT Segar Jaya Abadi diam-diam kembali menggunakan pemasok aluminium lama yang lebih mahal. Karat-karat misterius itu menghilang secepat kemunculannya. Agus Santoso menulis laporan akhir setebal 50 halaman, lengkap dengan grafik, diagram alir, dan lampiran formulir, yang menyimpulkan bahwa masalah telah diselesaikan melalui "implementasi prosedur investigasi multi-cabang yang komprehensif dan sinergis". Dia mendapat bonus kecil.
+
+Kota Lemony kembali tenang. Penduduknya perlahan mulai membeli Lemony Fizz lagi, meskipun banyak yang masih memeriksa bagian atas kaleng dengan curiga sebelum membukanya. Dimas diberi hobi baru yang dianggap lebih aman: mengumpulkan perangko. Dan di suatu tempat di garasinya, Profesor Zulkifli mulai mengerjakan teori baru tentang bagaimana getaran dari koleksi perangko Dimas mungkin mempengaruhi pola migrasi burung walet. Hidup terus berjalan, dengan tingkat keabsurdan yang biasa.
+
+---
+**Illustration:** "A slightly stressed man in a cheap suit (Agus Santoso) is shown earnestly interviewing a rusty soda can sitting on an office desk. He holds a clipboard and pen, looking intently at the can, which remains silent and rusty. The office background is mundane and bureaucratic, adding to the absurdity. Use a slightly cartoonish, exaggerated style."

@@ -1,0 +1,38 @@
+# Seekor Babi Memiliki Agendanya Sendiri
+
+## Mengenai Ketidaknyamanan Florikultural dan Seekor Binatang Berkuku Belah
+
+Barnaby Grumblesnatch bukanlah tipe orang yang mudah terkesan oleh keajaiban alam, kecuali keajaiban itu melibatkan kelopak bunga yang lebih kuning dari rompi keselamatan lalu lintas dan diameter kepala bunga yang bisa menyaingi piring makan malam ukuran keluarga. Dengan kata lain, Barnaby terobsesi dengan bunga mataharinya. Bukan sembarang bunga matahari, tentu saja, tetapi varietas *Gigantus Maximus Solemnis* yang ia kembangkan sendiri melalui proses pemuliaan selektif yang melibatkan banyak gumaman pada larut malam dan ancaman terselubung terhadap lebah yang kurang kooperatif.
+
+Kebunnya, yang terletak persis di tepi Hutan Whispering Gloom—nama yang terdengar jauh lebih dramatis daripada kenyataannya, yang sebagian besar berisi tupai bingung dan beberapa pohon oak tua—adalah benteng pertahanannya melawan kekacauan dunia luar. Setiap bunga matahari berdiri tegak laksana penjaga istana, menghadap matahari dengan kesetiaan yang membuat Barnaby sedikit iri.
+
+Masalah dimulai pada suatu Selasa pagi yang cerah dan tidak menaruh curiga. Salah satu bunga matahari kebanggaannya, Helianthus Prime VII, ditemukan miring pada sudut yang sangat tidak estetis, sekitar 37,2 derajat ke barat daya. Ini bukan kemiringan alami karena angin atau kelelahan tangkai. Ini adalah kemiringan yang disengaja, kemiringan yang *diatur*. Dan di tanah lembap di sekitarnya terdapat jejak kaki yang jelas bukan milik tukang pos atau tetangga sebelah yang suka mengintip (walaupun Barnaby tetap mencurigainya). Jejak itu milik seekor babi hutan.
+
+## Invasi Porcine dan Eskalasi Persenjataan Taman
+
+Barnaby, setelah pulih dari serangan panik ringan yang melibatkan teh kamomil dan sumpah serapah yang ditujukan pada seluruh kerajaan hewan, mendeklarasikan perang. Musuhnya, seekor babi hutan yang kemudian ia beri nama internal "Hortensius si Mengerikan," jelas-jelas memiliki dendam pribadi terhadap tatanan florikultural.
+
+Malam berikutnya, Hortensius kembali. Kali ini, ia tidak hanya memiringkan Helianthus Prime VII, tetapi juga sedikit menggeser posisi Helianthus Minor III dan IV, seolah-olah sedang mengatur ulang furnitur di ruang tamu yang sangat spesifik. Tidak ada yang dimakan. Tidak ada yang dirusak secara brutal. Hanya... diatur ulang. Ini lebih membingungkan daripada destruktif, yang bagi Barnaby, jauh lebih buruk.
+
+Tindakan pertama Barnaby adalah memasang pagar kawat berduri rendah. Hortensius melangkahinya seolah itu adalah saran sopan yang ia pilih untuk diabaikan. Tindakan kedua melibatkan serangkaian kaleng penyok yang digantung pada tali, dirancang untuk membuat keributan. Hortensius tampaknya menganggapnya sebagai semacam instalasi seni kinetik yang menarik dan menghabiskan waktu sepuluh menit mengendus-endusnya sebelum kembali menata ulang bunga matahari dengan fokus seorang seniman avant-garde.
+
+Barnaby menaikkan taruhannya. Ia membeli alat pengusir hama ultrasonik yang diklaim dapat membuat telinga babi hutan bergetar seperti jeli di atas mesin cuci yang tidak seimbang. Malam itu, Barnaby duduk di dekat jendela, menyeringai penuh kemenangan. Suara mendengung bernada tinggi (yang hanya bisa didengar oleh anjing dan, rupanya, keponakannya yang berusia tujuh tahun) memenuhi udara. Hortensius tiba, berhenti sejenak, memiringkan kepalanya seolah sedang mendengarkan simfoni yang rumit, lalu dengan hati-hati menyesuaikan sudut Helianthus Prime VII beberapa derajat lagi ke utara. Alat itu jelas hanya berfungsi sebagai musik latar untuk kegiatan penataan ulangnya.
+
+Frustrasi, Barnaby menggunakan langkah terakhir: sistem penyiram otomatis yang dimodifikasi, dilengkapi sensor gerak dan diisi dengan air yang dicampur sedikit saus Tabasco (versi ramah lingkungan, tentu saja). Rencananya sempurna. Saat Hortensius mendekat, ia akan disemprot dengan kejutan pedas yang akan membuatnya lari kembali ke Hutan Whispering Gloom sambil mempertanyakan pilihan hidupnya.
+
+## Sebuah Epifani Tengah Malam (dan Sedikit Jamur)
+
+Malam penentuan tiba. Barnaby, bersembunyi di balik tirai dengan teropong malam pinjaman (dari sumber yang lebih baik tidak ditanyakan), menyaksikan Hortensius mendekat. Sensor gerak berkedip. Penyiram menyala dengan desisan dramatis. Hortensius, alih-alih melarikan diri dalam kepanikan pedas, justru mundur selangkah, mengamati semprotan itu dengan minat akademis, lalu berjalan mengitarinya dengan lengkungan lebar sebelum melanjutkan misinya yang membingungkan: memutar sedikit Helianthus Prime II agar menghadap sedikit lebih ke atas.
+
+Saat itulah Barnaby memperhatikan sesuatu yang aneh. Pola penataan ulang Hortensius tidak acak. Bunga-bunga matahari itu, terutama yang terbesar, tampaknya diarahkan ke satu titik spesifik di tanah, sebuah area kecil yang agak kosong di antara barisan Helianthus. Dan di area itu, diterangi oleh cahaya bulan purnama yang kebetulan bersinar malam itu, Barnaby melihat sesuatu yang sebelumnya ia abaikan sebagai jamur aneh: beberapa gundukan kecil berwarna gelap.
+
+Dia ingat pernah membaca artikel samar-samar tentang jamur truffle langka yang tumbuh liar di beberapa bagian wilayah itu, jamur yang sangat berharga dan, yang terpenting, hanya bisa dideteksi oleh hewan dengan indra penciuman luar biasa, seperti babi. Dia juga samar-samar ingat pernah membaca (kemungkinan besar di bagian "Fakta Aneh Hari Ini" di kalender lamanya) bahwa beberapa jenis jamur tertentu hanya melepaskan spora atau aroma terkuatnya di bawah sinar bulan langsung.
+
+Sebuah gagasan yang begitu absurd hingga terasa masuk akal mulai terbentuk di benak Barnaby. Bunga matahari raksasa itu, dengan kepala bunganya yang besar dan sedikit cekung, berfungsi seperti... piringan satelit alami. Hortensius tidak merusak atau menata ulang demi estetika babi yang tidak dapat dipahami. Ia *mengkalibrasi* bunga-bunga matahari itu. Ia menggunakan kepala bunga raksasa untuk memfokuskan cahaya bulan yang tersebar ke titik tumbuhnya truffle, mungkin untuk memaksimalkan aroma atau memicu semacam respons biologis jamur yang hanya diketahui oleh babi hutan ahli mikologi.
+
+Barnaby menurunkan teropongnya, mulutnya sedikit terbuka. Perang ini bukanlah tentang perusakan taman. Ini adalah tentang perebutan sumber daya alam yang sangat spesifik, yang melibatkan astrofisika amatir, botani terapan, dan seekor babi hutan yang, harus diakui Barnaby dengan enggan, jauh lebih cerdas daripada yang terlihat.
+
+Dia memandang ke arah Hortensius, yang kini tampak puas dengan pengaturannya dan mulai mengendus-endus tanah di titik fokus cahaya bulan dengan penuh semangat. Barnaby mendesah. Mungkin besok ia akan memindahkan pagar kawat berdurinya sedikit lebih jauh. Seekor babi yang bisa menggunakan bunga matahari sebagai instrumen ilmiah mungkin pantas mendapatkan sedikit ruang gerak. Dan mungkin, hanya mungkin, beberapa truffle sebagai imbalan atas kerumitan ini tidak akan terlalu buruk.
+
+---
+**Illustration:** "A comical scene set at night in a garden full of ludicrously large sunflowers. A grumpy-looking man (Barnaby) peeks from behind a curtain with night-vision goggles. In the garden, a slightly smug-looking wild boar (Hortensius) is carefully adjusting the angle of a giant sunflower head. Moonlight dramatically focuses from several sunflower heads onto a tiny patch of glowing mushrooms on the ground. A malfunctioning, sparking ultrasonic pest repeller sits uselessly nearby."

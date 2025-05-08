@@ -1,0 +1,46 @@
+# Revolusi Kuteks Siklonik
+
+## Di Mana Angin Bertemu Cat Kuku
+
+Barnaby Puttergill memiliki dua gairah hidup yang, menurut standar kewarasan umum, seharusnya tidak pernah bertemu dalam satu individu, apalagi menghuni ruang tengkorak yang sama secara bersamaan. Gairah pertama adalah meteorologi amatir, sebuah hobi yang ia tekuni dengan dedikasi seorang biarawan pertapa, meskipun peralatannya sebagian besar terdiri dari barometer retak peninggalan kakek buyutnya dan seekor katak peliharaan bernama Reginald yang konon bisa memprediksi hujan (meskipun seringnya salah dan hanya memprediksi waktu makan siangnya sendiri). Gairah kedua, yang jauh lebih rahasia dan dijaga ketat seperti resep saus rahasia Ratu, adalah *nail art*. Ya, seni menghias kuku. Di ruang bawah tanahnya yang lembap, di antara grafik tekanan udara dan peta awan kumulonimbus yang digambar tangan, tersimpan koleksi cat kuku, glitter, stiker mungil, dan kuas setipis kumis semut yang akan membuat salon kecantikan paling mewah pun iri.
+
+Desa tempat Barnaby tinggal, Dusun Tepian Angin, adalah tempat yang aneh. Bukan aneh karena dihuni makhluk intergalaksi atau portal waktu (meskipun ada rumor tentang sumur tua di belakang balai desa), tetapi aneh karena obsesi kolektif warganya terhadap Kompetisi Nail Art Tahunan. Acara ini dianggap lebih penting daripada pemilihan kepala desa, panen raya, atau bahkan kenyataan bahwa satu-satunya jembatan penghubung ke dunia luar terbuat dari bambu lapuk dan doa.
+
+Pagi itu dimulai seperti biasa. Reginald si katak mendengkur di bawah lampu pemanas, barometer retak menunjukkan tekanan yang ambigu (seperti biasa), dan Barnaby sedang mengagumi hasil karyanya semalam: desain galaksi mini di kuku jempol kakinya, lengkap dengan nebula berbahan glitter holografik. Tiba-tiba, radio tua di sudut ruangan berderak hidup, menyiarkan berita pagi dengan nada monoton seorang pembawa acara yang jelas lebih memilih berada di tempat tidur. Di antara berita harga bawang merah dan skandal kecil di kantor kecamatan, terselip berita singkat tentang sebuah truk pengangkut "bahan kosmetik cair berkilauan" yang terguling di jalan tol antarkota, sekitar lima puluh kilometer ke arah barat. "Lalu lintas dialihkan," kata penyiar itu, sebelum beralih ke laporan cuaca yang sama sekali tidak akurat. Barnaby hanya mengangguk samar, lebih fokus pada bagaimana cahaya lampu memantul dari glitter di jempol kakinya. Sebuah detail yang, jika saja alam semesta punya selera humor yang lebih jelas (dan ternyata punya), seharusnya ia perhatikan lebih saksama.
+
+## Ketika Langit Memutuskan Ikut Berdandan
+
+Menjelang siang, langit mulai menunjukkan tanda-tanda ketidaksenangan. Awan yang tadinya putih gembul berubah menjadi abu-abu muram seperti wajah pejabat yang baru saja ketahuan korupsi. Angin, yang biasanya bertiup sepoi-sepoi dengan sopan, mulai bersiul dengan nada mengancam, seolah sedang berlatih untuk audisi paduan suara badai.
+
+Barnaby, dengan insting meteorologinya yang kadang-kadang berfungsi, keluar rumah. Ia mendongak, mengerutkan kening. "Hmm, formasi awan *arcus* dengan potensi *supercell*," gumamnya pada Reginald yang entah bagaimana sudah bertengger di bahunya. "Atau mungkin hanya sekumpulan awan yang sedang bad mood."
+
+Namun, kepanikan mulai menjalar di Dusun Tepian Angin. Bukan karena potensi angin puting beliung yang bisa meratakan rumah mereka dalam hitungan detik, tetapi karena Kompetisi Nail Art Tahunan dijadwalkan dimulai pukul dua siang. Di balai desa, Bu Laksmi, juara bertahan lima tahun berturut-turut, sedang berkonsentrasi penuh pada kuku palsu sepanjang sepuluh senti yang sedang ia hias dengan replika Menara Eiffel menggunakan kristal Swarovski asli (dan selundupan, menurut gosip).
+
+"Tidak ada tornado yang akan menghentikan seni saya!" pekiknya pada Pak RT yang menyarankan evakuasi. "Karya ini membutuhkan stabilitas tangan dan pencahayaan alami yang sempurna!" Pak RT, seorang pria yang lebih takut pada amukan Bu Laksmi daripada amukan alam, hanya bisa mundur perlahan sambil memegangi topi anyamnya yang terancam terbang.
+
+Barnaby, sementara itu, terjebak dalam dilema internal yang menyiksa. Di satu sisi, ia harus memperingatkan warga tentang potensi bahaya nyata. Di sisi lain, ia baru saja mengoleskan *top coat* super kilap terbaru yang diklaim tahan gores, tahan air, dan mungkin tahan serangan nuklir skala kecil. Apakah lapisan pelindung ini juga tahan terhadap angin berkecepatan 200 kilometer per jam? Pertanyaan ini terasa jauh lebih mendesak daripada keselamatan kolektif dusun.
+
+Kemudian, sesuatu yang benar-benar aneh terjadi. Corong angin raksasa mulai terbentuk di kejauhan. Tapi warnanya... salah. Bukan abu-abu gelap atau hitam pekat yang biasa menghiasi sampul majalah bencana. Warnanya berputar-putar antara merah muda permen, biru langit cerah, dan ungu lavender, dengan kilauan aneh yang membuatnya tampak seperti dekorasi pesta ulang tahun raksasa yang lepas kendali.
+
+"Itu... itu bukan tornado biasa," bisik Barnaby, matanya menyipit. "Warna pigmennya tidak konsisten dengan partikel debu dan uap air standar. Dan indeks bias cahayanya... hampir seperti... *glitter*?" Reginald hanya bisa berkuak pelan, yang bisa berarti setuju atau sekadar minta jangkrik.
+
+## Final Kompetisi yang Tak Terduga
+
+Tornado berkilauan itu mendekat dengan kecepatan mengerikan, meraung seperti ribuan pengering rambut yang disetel maksimal. Warga berlarian panik, meskipun beberapa terlihat sempat menyelamatkan botol-botol kuteks kesayangan mereka sebelum mengamankan anak-anak atau hewan peliharaan. Prioritas di Dusun Tepian Angin memang selalu sedikit... unik.
+
+Bu Laksmi, dengan keras kepala yang hanya bisa disaingi oleh keledai, masih terpaku di depan meja kerjanya di panggung balai desa yang semi-terbuka. "Sedikit lagi! Tinggal menempelkan bendera Prancis mikro di puncaknya!" teriaknya, mengabaikan angin yang sudah menerbangkan taplak meja dan brosur kompetisi.
+
+Barnaby, didorong oleh campuran rasa tanggung jawab sipil dan rasa ingin tahu ilmiah (terutama soal ketahanan *top coat*-nya), berlari menuju balai desa. Ia melihat pusaran angin berwarna-warni itu semakin dekat, dan sesuatu yang luar biasa terjadi. Alih-alih menyedot dan menghancurkan, tornado itu tampak... *menyemprotkan* sesuatu. Debu halus berkilauan dalam berbagai warna menghujani dusun, menempel di atap rumah, pepohonan, jalanan, bahkan di wajah Pak RT yang ternganga.
+
+Ketika tornado itu akhirnya mencapai balai desa, ia tidak merobohkannya. Sebaliknya, ia berputar dengan anggun di atas panggung, menyelimuti Bu Laksmi dan karya Menara Eiffel-nya dalam kabut glitter warna-warni, sebelum akhirnya menghilang secepat kemunculannya, meninggalkan jejak kilauan halus di udara.
+
+Keheningan melanda. Lalu, satu per satu, warga keluar dari tempat persembunyian mereka, menatap takjub pada pemandangan baru dusun mereka. Semuanya—dari kandang ayam hingga antena TV—kini berkilauan lembut di bawah sinar matahari yang kembali muncul malu-malu. Seolah-olah seorang dewi kecantikan raksasa baru saja menggunakan dusun mereka sebagai kanvas *nail art* dadakan.
+
+Bu Laksmi berdiri kaku di panggung, tertutup lapisan glitter dari ujung rambut hingga ujung sepatu. Replika Menara Eiffel-nya kini tampak seperti baru saja selamat dari ledakan di pabrik disko. Anehnya, ia tidak marah. Matanya berbinar. "Ini... ini bukan bencana," bisiknya. "Ini... inspirasi!"
+
+Kompetisi Nail Art Tahunan hari itu berakhir dengan cara yang tidak terduga. Juri, setelah berdiskusi singkat (dan membersihkan glitter dari kacamata mereka), memutuskan untuk memberikan penghargaan khusus kepada Bu Laksmi untuk kategori baru: "Instalasi Seni Kuku Spontan Skala Besar Akibat Fenomena Meteorologi Abnormal".
+
+Barnaby Puttergill berdiri di tengah alun-alun desa yang kini berkilauan. Ia memeriksa kuku jempol kakinya. *Top coat* super kilap itu bertahan sempurna. Tidak ada satu goresan pun. Sebuah senyum tipis tersungging di bibirnya. Ia mendongak ke langit yang kini cerah, membayangkan kemungkinan warna baru untuk koleksinya: "Badai Merah Muda Permen", "Siklon Biru Langit", dan tentu saja, edisi terbatas "Debu Tornado Berkilau". Dunia mungkin baru saja selamat dari bencana aneh, tapi bagi Barnaby, ini adalah awal dari sebuah era baru dalam seni menghias kuku. Reginald berkuak setuju di bahunya. Atau mungkin ia hanya melihat seekor lalat berkilauan. Sulit untuk memastikannya.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene in a village square littered with sparkling glitter. In the center, a ridiculously large, colorful, glittery tornado is just dissipating above a small wooden stage. On the stage, a stern-looking woman covered head-to-toe in glitter stands frozen next to a table displaying excessively long fake nails decorated like the Eiffel Tower, also covered in glitter. Villagers, looking bewildered but unharmed, emerge from quirky houses, some clutching bottles of nail polish. A man with glasses (Barnaby) examines his own thumbnail with intense focus amidst the sparkling chaos, while a small frog sits on his shoulder. The style should be cartoonish, absurd, and reminiscent of Douglas Adams' book covers, emphasizing the bizarre juxtaposition of a natural disaster and nail art obsession."

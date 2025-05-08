@@ -1,0 +1,48 @@
+# Insiden Ikan Terbang di Festival Bunga
+
+## Perihal Kelopak yang Terlalu Sempurna dan Bahaya Wasabi Palsu
+
+Barnaby Flutterwing bukanlah tipe orang yang menikmati keramaian. Terutama keramaian yang melibatkan kemungkinan tak terduga bersentuhan dengan orang lain, atau lebih buruk lagi, dengan serbuk sari yang tidak teridentifikasi. Namun, Festival Bunga Sakura Tahunan di kota kecil Prefektur Gifu-yang-Tak-Terlalu-Terkenal adalah pengecualian. Bukan karena keindahan bunganya yang memesona—meskipun Barnaby mengakui, secara objektif, kelopaknya memang memiliki gradasi warna merah muda yang cukup memuaskan—tetapi karena festival ini adalah ajang perburuan tahunannya untuk *Kelopak Sakura Paling Simetris Secara Matematis*.
+
+Obsesinya ini, yang dimulai setelah ia membaca pamflet wisata yang salah cetak tentang "geometri sakral bunga sakura", telah membawanya pada petualangan yang sebagian besar melibatkan penggaris presisi, jangka sorong digital, dan tatapan aneh dari penduduk lokal. Tahun ini, ia bertekad memecahkan rekor pribadinya: menemukan kelopak dengan deviasi simetri kurang dari 0.003 mikron. Tugas yang, harus diakui, sedikit terhambat oleh fakta bahwa ia juga menderita alergi parah terhadap isothiocyanate, senyawa kimia yang memberi tendangan pedas pada wasabi dan, yang lebih relevan dengan situasi Barnaby, juga ditemukan dalam konsentrasi mikro pada beberapa varietas ikan mentah tertentu. Reaksi alerginya tidak biasa: bukan gatal-gatal atau sesak napas, melainkan halusinasi visual singkat yang spesifik melibatkan objek-objek kecil tak berdaya yang tampak menentang gravitasi. Biasanya penjepit kertas atau remah roti. Tapi di festival ini, bahaya laten berbentuk sushi dan sashimi mengintai di setiap sudut.
+
+Di sisi lain lapangan festival, di bawah pohon sakura tertua yang cabangnya melengkung seperti lengan seorang filsuf yang lelah, berdiri Chef Kenji "Pisau Terbang" Tanaka. Bukan karena pisaunya benar-benar terbang—meskipun beberapa rumor di kedai teh lokal bersikeras demikian setelah insiden lobak tahun lalu—tetapi karena kecepatan tangannya dalam mengiris ikan begitu cepat sehingga tampak seperti bilahnya berteleportasi dari satu titik ke titik lain. Chef Kenji sedang mempersiapkan ritual tahunannya: "Sinkronisasi Harmonis Frekuensi Rendah antara Tuna Sirip Biru dan Jiwa Pohon Sakura". Ritual ini melibatkan penataan sashimi dengan pola geometris yang rumit sambil menyenandungkan nada-nada bass yang menurutnya selaras dengan "dengungan kosmik" pohon. Kebanyakan orang menganggapnya eksentrik, tetapi sushinya luar biasa enak, jadi mereka membiarkannya saja, asalkan ia tidak mulai menyenandungkan nada-nada itu terlalu dekat dengan pengeras suara acara.
+
+Dan kemudian, ada Agnes Periwinkle. Seorang turis dari Chipping Sodbury, Inggris, yang datang ke Jepang untuk mencari "ketenangan Zen" tetapi sejauh ini hanya menemukan kebingungan mengenai sistem tiket kereta api dan fakta mengejutkan bahwa tidak semua teh hijau rasanya sama. Berbekal payung polkadot besar (meskipun matahari bersinar cerah, karena "kau tak pernah tahu"), peta yang terlipat salah, dan keyakinan teguh bahwa pasta hijau pedas di stan Chef Kenji adalah varian eksotis dari selai alpukat, Agnes sedang menuju bencana kecil dengan antusiasme yang mengkhawatirkan.
+
+## Kekacauan yang Dimulai dari Satu Colekan Kecil
+
+Semua elemen untuk sebuah sore yang benar-benar aneh sudah berada di tempatnya. Barnaby, setelah menemukan pohon sakura yang menjanjikan (Indeks Simetri Awal: 98.7%), sedang menyiapkan peralatannya, sesekali melirik gugup ke arah stan Chef Kenji yang berjarak hanya beberapa meter. Aroma samar ikan mentah membuatnya sedikit pusing, penglihatannya mulai berdenyut di tepian.
+
+Sementara itu, Chef Kenji memulai ritualnya. Ia menata irisan tuna, salmon, dan hamachi dengan presisi seorang ahli bedah saraf yang sedang menyusun puzzle tiga dimensi. Gumaman frekuensi rendah mulai terdengar, getarannya hampir tak terasa di udara, tetapi cukup untuk membuat seekor kucing belang di dekatnya mengangkat sebelah alis dengan curiga sebelum kembali tidur.
+
+Di sinilah Agnes masuk. Tertarik oleh warna hijau cerah di salah satu mangkuk kecil di meja Chef Kenji, ia mendekat. "Oh, selai alpukat Jepang!" serunya riang, dalam bahasa Inggris yang hanya dipahami oleh payungnya. Sebelum Chef Kenji yang sedang khusyuk bisa bereaksi, Agnes mencolek sejumlah besar wasabi dengan jari telunjuknya dan—dengan keyakinan penuh seorang martir kuliner—memasukkannya ke mulut.
+
+Reaksi yang terjadi selanjutnya bukanlah ledakan rasa atau penyesalan instan yang biasanya menyertai konsumsi wasabi murni dalam jumlah besar. Sebaliknya, terjadi keheningan sesaat. Lalu, mata Agnes melebar. Bukan karena pedas, tetapi karena ia tiba-tiba menyadari bahwa ia baru saja mencolek makanan orang asing tanpa izin. Dalam kepanikannya untuk memperbaiki situasi, ia mundur beberapa langkah, tersandung akar pohon sakura yang menonjol (yang ironisnya sangat tidak simetris), dan secara tidak sengaja menyenggol nampan berisi sashimi pilihan Chef Kenji yang telah ditata dengan susah payah untuk ritual.
+
+## Gravitasi Adalah Konsep yang Fleksibel Rupanya
+
+Bagi sebagian besar penonton, yang terjadi hanyalah nampan jatuh, ikan berhamburan, dan seorang turis asing yang tampak sangat menyesal sambil mencoba membersihkan kekacauan dengan saputangan bordir. Tapi bagi Barnaby, yang alerginya kini berkobar hebat karena kedekatannya dengan begitu banyak isothiocyanate yang beterbangan, pemandangannya jauh lebih dramatis.
+
+Saat nampan itu jatuh, beberapa irisan sashimi—khususnya sepotong toro berlemak dan dua udang amaebi—tidak jatuh ke tanah seperti seharusnya. Sebaliknya, mereka tampak *melayang*. Mereka berputar perlahan di udara, sekitar tiga puluh sentimeter di atas rumput, berkilauan sesaat di bawah sinar matahari sebelum akhirnya menyerah pada hukum fisika yang membosankan dan jatuh dengan bunyi *plop* yang lembap.
+
+"Mereka terbang!" pekik Barnaby, menjatuhkan jangka sorongnya dan menunjuk dengan jari gemetar. "Ikannya terbang!"
+
+Orang-orang menoleh padanya, lalu ke ikan di tanah, lalu kembali padanya. Ada keheningan canggung. Seorang pria tua dengan ramah menawarkan sebotol air kepada Barnaby, menyarankan mungkin ia terlalu banyak terkena sinar matahari.
+
+Chef Kenji, ritualnya terganggu dan sushinya ternoda, tidak marah. Sebaliknya, matanya berbinar. "Ah, berhasil!" gumamnya. "Resonansinya sempurna! Sinkronisasi tercapai! Getaran jiwa pohon telah mengangkat esensi ikan!" Ia mengabaikan ikan yang tergeletak di tanah dan mulai mencatat sesuatu dengan antusias di buku catatan kecilnya.
+
+Agnes, yang kini benar-benar bingung dan yakin telah menyebabkan insiden diplomatik kecil, memutuskan bahwa tindakan terbaik adalah mencoba membantu. Ia membuka payung polkadotnya—entah untuk apa—dan mulai mencoba "menggembalakan" kelopak-kelopak sakura yang mulai berguguran dari pohon (mungkin karena getaran gumaman Chef Kenji, atau mungkin hanya karena angin sepoi-sepoi) kembali ke arah dahan. Usahanya ini hanya menambah kekacauan visual.
+
+## Akhir yang Tidak Memuaskan Tapi Cukup Lucu
+
+Insiden itu segera dilupakan oleh sebagian besar pengunjung festival, yang lebih tertarik pada kompetisi minum teh atau pertunjukan drum taiko. Barnaby menghabiskan sisa sore itu mencoba meyakinkan siapa saja yang mau mendengarkan (yang ternyata hanya seekor merpati yang tampak bosan) tentang fenomena ikan terbang yang disaksikannya. Ia bahkan mencoba merekonstruksi kejadian itu menggunakan daun maple sebagai pengganti sashimi, tetapi hasilnya kurang meyakinkan.
+
+Chef Kenji menyatakan ritual tahun ini sebagai "sukses besar secara sonik, meskipun sedikit berantakan secara visual". Ia memutuskan untuk menambahkan catatan kaki dalam resep rahasianya tentang potensi efek levitasi ringan pada ikan dengan kandungan lemak omega-3 tinggi jika disinkronkan dengan benar pada frekuensi 12 Hz.
+
+Agnes Periwinkle akhirnya menemukan kedai teh yang tenang, memesan secangkir Earl Grey (yang untungnya rasanya persis seperti yang ia harapkan), dan memutuskan bahwa Zen mungkin sedikit terlalu rumit untuknya. Ia bersumpah akan menjauhi semua makanan berwarna hijau cerah selama sisa perjalanannya.
+
+Apakah sashimi itu benar-benar terbang? Apakah itu hanya halusinasi Barnaby yang dipicu alergi? Ataukah gumaman frekuensi rendah Chef Kenji secara tidak sengaja menciptakan anomali gravitasi lokal berskala mikro yang hanya memengaruhi ikan mentah berlemak? Dunia mungkin tidak akan pernah tahu. Dan sejujurnya, itu mungkin yang terbaik. Beberapa misteri lebih baik dibiarkan terbungkus nori dan disajikan dengan sedikit kecap, tanpa perlu penjelasan fisika yang rumit. Yang penting, tidak ada yang terluka parah, kecuali mungkin ego beberapa potong tuna.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene under a blooming cherry blossom tree. In the foreground, a man in a lab coat (Barnaby) points frantically with a caliper at several pieces of sashimi (tuna, shrimp) that appear to be subtly floating a few inches off the grass. Nearby, a Japanese chef (Kenji) in traditional attire strikes a dramatic pose with a sushi knife, seemingly oblivious to the mess, while jotting notes in a tiny notebook. An utterly confused British tourist (Agnes) with a large polka-dot umbrella tries awkwardly to sweep fallen cherry blossoms back towards the tree. The overall style is cartoonish and absurd, capturing a moment of delightful confusion."

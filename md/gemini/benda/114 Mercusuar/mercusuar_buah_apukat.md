@@ -1,0 +1,116 @@
+# Cahaya Hijau Lembut Pulau Alpukaria
+
+Di Pulau Alpukaria, sebuah daratan yang bentuknya jika dilihat dari angkasa menyerupai biji alpukat yang terbelah dua secara presisi oleh pisau kosmik yang sedang iseng, berdiri sebuah mercusuar yang tidak biasa. Bukan hanya karena catnya yang berwarna hijau alpukat matang dengan bintik-bintik coklat seperti memar lembut, tetapi karena cahaya yang dipancarkannya. Cahaya itu bukan kuning terang atau putih menyilaukan, melainkan hijau lembut, selembut daging buah alpukat yang baru dikerok. Penjaganya, Pak Bronto Saurus, seorang pria dengan postur sedikit lebih besar dari pintu standar dan kumis yang melengkung seperti senyum kucing Cheshire, percaya bahwa mercusuar itu berkomunikasi melalui rona hijaunya, seringkali tentang cuaca, kadang tentang resep acar timun yang sempurna. Kehidupan di pulau itu berjalan dalam ritme yang ditentukan oleh pasang surut air laut dan musim panen alpukat, sebuah simfoni sederhana yang hanya sesekali diganggu oleh kedatangan kapal yang mencari buah paling sempurna di dunia.
+
+## ## Pagi yang Agak Licin di Alpukaria
+
+Pagi di Mercusuar Alpukaria selalu dimulai dengan ritual yang sama bagi Pak Bronto Saurus. Pertama, ia akan meregangkan tubuh, persendiannya berderak seperti kerikil yang digeser di pantai. Kedua, ia akan membuat secangkir teh dari daun alpukat muda yang dikeringkan (rasanya, terus terang, agak mirip kaus kaki basah, tapi Pak Bronto bersikeras itu bagus untuk sirkulasi humornya). Ketiga, dan ini yang paling penting, ia akan mengelap lantai ruang lantera dengan kain yang dibasahi minyak alpukat murni hasil perasan pertama.
+
+Lantainya memang menjadi agak licin, seringkali membuat Pak Bronto harus bergerak seperti penari balet yang kelebihan berat badan untuk menghindari terpeleset. Tapi kilauannya, oh, kilauannya! Lantai itu memantulkan cahaya hijau lembut dari lensa raksasa di atasnya, menciptakan suasana tenang yang menurut Pak Bronto sangat kondusif untuk berpikir tentang teka-teki silang dan misteri mengapa sendok selalu hilang tepat saat dibutuhkan untuk menggaruk punggung.
+
+Hari itu, seperti biasa, lantai berkilauan sempurna. Namun, ada sesuatu yang berbeda. Cahaya hijau dari lensa tampak sedikit lebih... kental? Sulit dijelaskan. Biasanya ia seperti kabut tipis, hari ini lebih mirip jeli alpukat yang belum sepenuhnya set. Pak Bronto mengernyit, kumisnya berkedut. Ia mendekati panel kontrol kuningan yang penuh tuas dan kenop berlabel aneh seperti "Intensitas Mentega", "Frekuensi Getar Biji", dan "Mode Guacamole Darurat". Semuanya tampak normal.
+
+"Hmm," gumam Pak Bronto pada dirinya sendiri, atau mungkin pada pantulan dirinya yang sedikit terdistorsi di kuningan yang mengkilap. "Mungkin hanya kelembaban atmosferik, atau mungkin alpukat-alpukat di gudang bawah sedang bermimpi kolektif tentang roti panggang." Ia mengangkat bahu. Di Alpukaria, penjelasan semacam itu sudah cukup masuk akal.
+
+Ia kemudian mengeluarkan koleksi alpukat pribadinya – lima buah alpukat dengan berbagai tingkat kematangan, masing-masing diberi nama berdasarkan filsuf Yunani Kuno yang ia kagumi (ada Plato yang agak keras, Socrates yang mulai keriput, Aristoteles yang sempurna untuk dimakan, Diogenes yang penyok di satu sisi, dan Heraclitus yang selalu tampak sedikit terlalu matang). Ia meletakkannya berjajar di dekat jendela dan mulai melakukan ritual paginya yang lain: mengetuk-ngetuk kulit alpukat dengan jari telunjuknya dalam pola ritmis yang rumit. Bum-tak-tak-bum-tssk. Bum-bum-tak. Setiap alpukat memiliki resonansi unik, dan Pak Bronto mengklaim bisa merasakan "denyut nadi kosmik buah" melalui ketukan ini. Itu adalah hobinya, semacam meditasi perkusi alpukat yang membantunya tetap waras di tengah kesunyian (dan kelicinan) mercusuar. Ia belum tahu bahwa hari itu, ritme ketukannya akan menjadi lebih penting dari sekadar hobi.
+
+## ## Ritme Alpukat dan Lensa yang Berkilau
+
+Menjaga Mercusuar Alpukaria bukanlah pekerjaan biasa. Selain tugas standar seperti memastikan lampu menyala dan tidak ada burung camar yang mencoba membangun sarang di dalam mekanisme putar lensa Fresnel raksasanya, ada tugas spesifik Alpukaria: menjaga "Keseimbangan Energi Alpukat". Legenda pulau (yang ditulis di atas lembaran kulit alpukat kering yang rapuh) menyatakan bahwa mercusuar itu sendiri ditenagai oleh esensi kolektif dari setiap pohon alpukat di pulau itu, yang terhubung melalui jaringan akar bawah tanah yang rumit dan sedikit mistis.
+
+Lensa kristal raksasa di puncak menara, yang konon dipoles hingga sempurna oleh generasi penjaga sebelumnya menggunakan campuran rahasia debu meteorit dan minyak alpukat perasan dingin, berfungsi sebagai fokus energi ini. Tugas Pak Brontolah untuk memastikan lensa itu tidak hanya bersih secara fisik, tetapi juga "selaras secara energetik".
+
+Di sinilah minyak alpukat dan ketukan ritmis berperan. Minyak alpukat murni, yang disuling dari buah-buah pilihan yang tumbuh di lereng Gunung Guacamole di tengah pulau, bukan hanya pembersih. Menurut Pak Bronto, minyak itu bertindak sebagai konduktor, memungkinkan energi halus dari jaringan akar meresap ke dalam kristal lensa. Setiap hari, ia akan menghabiskan satu jam penuh memoles lensa dengan gerakan melingkar yang presisi, sambil menggumamkan lagu-lagu pelaut tua yang liriknya telah ia modifikasi untuk memasukkan kata "alpukat" sebanyak mungkin ("Yo ho ho, dan sebotol... jus alpukat!").
+
+Setelah pemolesan selesai, ritual ketukan dimulai. Ini bukan sekadar hobi iseng. Pak Bronto percaya bahwa getaran dari ketukan jarinya pada kulit alpukat pilihan (hari ini giliran Aristoteles yang tampak paling resonan) membantu menyelaraskan frekuensi energi yang dipancarkan lensa. "Setiap alpukat memiliki lagunya sendiri," jelasnya pada seekor kepiting yang kebetulan mampir ke ruang lantera, "dan tugas saya adalah menemukan harmoni di antara mereka, seperti seorang dirigen orkestra simfoni buah."
+
+Ketukan itu bervariasi tergantung pada banyak faktor: fase bulan (bulan purnama membutuhkan ritme yang lebih lambat dan dalam), aktivitas seismik minor di bawah pulau (getaran kecil membutuhkan ketukan sinkopasi yang kompleks), dan bahkan mood kolektif burung camar (jika mereka tampak terlalu gelisah, Pak Bronto akan memainkan ritme yang menenangkan, mirip lagu pengantar tidur, tetapi dengan lebih banyak 'tak' dan 'dum'). Hari ini, dengan cahaya yang terasa lebih kental, Pak Bronto mencoba ritme baru, sesuatu yang ia sebut "Andante Avocadissimo". Ia mengetuk dengan konsentrasi penuh, jari-jarinya menari di atas kulit hijau tua Aristoteles, mencoba merasakan respons dari lensa raksasa di atasnya. Cahaya hijau tampak berdenyut lembut seirama dengan ketukannya, sedikit melembut dari kekentalan paginya. Pak Bronto mengangguk puas. Keseimbangan untuk hari ini, tampaknya, telah tercapai.
+
+## ## Kapal 'Pemburu Mentega Alam' Tiba
+
+Namun, ketenangan pagi itu segera terusik oleh siluet sebuah kapal yang muncul di cakrawala. Bukan kapal nelayan biasa atau feri antar pulau yang sesekali mampir. Kapal ini besar, agak reyot, dan dicat dengan warna hijau alpukat yang terlalu mencolok, seolah-olah seseorang mencoba menyamarkannya di tengah lautan... pohon alpukat? Di tiang utamanya berkibar bendera bergambar sendok perak yang sedang mengeruk separuh buah alpukat dengan ekspresi serakah. Nama kapal itu terpampang jelas di lambungnya dalam huruf-huruf kapital yang sedikit miring: "PEMBURU MENTEGA ALAM".
+
+Kapten kapal ini adalah sosok legendaris (atau setidaknya terkenal eksentrik) di perairan sekitar: Kapten Gurita Merah. Bukan karena ia memiliki tentakel atau berwarna merah, tetapi karena temperamennya yang meledak-ledak seperti gurita yang baru saja kecopetan dompetnya, dan obsesinya yang membara terhadap satu hal: menemukan Alpukat Primordial.
+
+Menurut rumor yang beredar di kedai-kedai tepi pantai (yang seringkali dibumbui cerita tentang Kraken yang bermain catur dan duyung yang mengeluh tentang harga properti bawah laut), Alpukat Primordial adalah buah alpukat pertama yang pernah ada, sumber dari semua alpukat di dunia, dan konon memiliki rasa yang bisa membuat dewa-dewa menangis karena bahagia, serta memberikan kebijaksanaan tak terbatas (terutama tentang cara membuat guacamole yang sempurna). Kapten Gurita Merah telah mendedikasikan hidupnya untuk mencari artefak kuliner ini, dan petunjuk terakhirnya (sebuah peta yang digambar di belakang resep roti panggang alpukat yang ia temukan di botol bekas saus pedas) menunjuk ke satu tempat: Pulau Alpukaria. Ia yakin bahwa cahaya hijau aneh dari mercusuar itu adalah kunci, semacam suar yang hanya bisa dilihat oleh mereka yang benar-benar 'memahami' alpukat.
+
+Kapal Pemburu Mentega Alam lego jangkar di teluk kecil dekat mercusuar dengan suara gemerincing rantai yang terdengar seperti seratus dapur sedang menjatuhkan semua panci mereka sekaligus. Sesosok tubuh tegap dengan janggut merah menyala (nah, inilah alasan julukannya) dan topi kapten yang agak miring melompat ke sekoci kecil dan mulai mendayung ke arah pantai, matanya tertuju pada mercusuar dengan intensitas seorang kolektor perangko yang baru saja melihat edisi langka bergambar tupai bermain ukulele. Kedatangannya tidak luput dari perhatian Pak Bronto, yang mengamati dari jendela ruang lantera sambil menghentikan sejenak ketukan alpukatnya. "Tamu," gumamnya. "Dan sepertinya bukan tipe yang datang untuk meminjam gula."
+
+## ## Dialog di Kaki Menara
+
+Kapten Gurita Merah menyerbu pantai seperti gelombang pasang yang sedang marah, pasir beterbangan di belakang sepatu botnya yang berat. Ia langsung menuju kaki mercusuar, mengabaikan keindahan unik arsitektur Alpukaria atau sekawanan kepiting yang sedang bermain kartu di bawah pohon kelapa. Ia mendongak, menyipitkan matanya ke arah puncak menara di mana Pak Bronto kini berdiri di balkon luar, menyeka sedikit minyak alpukat dari tangannya.
+
+"Hei, kau! Penjaga Menara Alpukat!" teriak Kapten Gurita Merah, suaranya serak seperti engsel pintu karatan. "Aku datang untuk Buah Itu! Alpukat Primordial! Di mana kau menyembunyikannya?"
+
+Pak Bronto Saurus mengerjapkan matanya perlahan. Ia tidak terbiasa dengan teriakan, kecuali teriakan burung camar yang berebut ikan sisa. "Selamat siang, Tuan Kapten," jawabnya dengan tenang, suaranya yang dalam dan lembut hampir tidak terdengar di atas deburan ombak. "Alpukat Primordial, katamu? Itu cerita lama. Seperti legenda tentang Spons Laut Filosofis atau Udang Karang Penulis Puisi."
+
+"Jangan main-main denganku, Pak Tua!" bentak Kapten Gurita Merah, menunjuk-nunjuk ke arah mercusuar. "Cahaya hijau itu! Itu tandanya! Aku tahu itu dihasilkan oleh kekuatan Buah Itu! Peta ku tidak mungkin salah! Peta itu memiliki noda guacamole otentik!"
+
+Pak Bronto mengelus kumisnya sambil berpikir. "Cahaya ini," katanya perlahan, "berasal dari harmoni pulau ini, Tuan Kapten. Dari pohon-pohon, dari tanah, dari laut, dan ya, dari alpukat-alpukatnya. Bukan dari satu buah saja, tetapi dari semuanya."
+
+"Omong kosong!" Kapten Gurita Merah menghentakkan kakinya. "Pasti ada satu yang spesial! Yang paling kuat! Yang paling... *alpukat*! Aku sudah berkeliling separuh dunia mencarinya. Aku pernah bertarung dengan bajak laut pisang di Laut Karibia Susu! Aku pernah bernegosiasi dengan walrus penjual es krim di Kutub Utara Rasa Vanila! Aku tidak akan menyerah sekarang!"
+
+Pak Bronto memandang kapten yang gelisah itu dengan sorot mata yang sulit diartikan, campuran antara geli dan kasihan. "Mungkin," sarannya lembut, "Anda tidak perlu mencari satu buah spesifik, Tuan Kapten. Mungkin Anda hanya perlu... mendengarkan. Dengarkan apa yang ingin dikatakan oleh alpukat-alpukat biasa di sekitar Anda."
+
+"Mendengarkan alpukat?" Kapten Gurita Merah tampak terkejut, lalu curiga. "Apa ini semacam trik? Semacam teka-teki buah? Aku benci teka-teki buah! Terakhir kali aku mencoba memecahkan teka-teki jeruk, aku berakhir terjebak di dalam peti kemas penuh kulit limau selama tiga hari!"
+
+"Bukan trik," kata Pak Bronto sambil tersenyum tipis. "Hanya saran. Terkadang, jawaban yang kita cari tidak sebesar atau semegah yang kita bayangkan. Terkadang, ia sehalus bisikan kulit alpukat yang matang."
+
+Kapten Gurita Merah mendengus, jelas tidak puas. Tapi ia tidak bisa memaksa masuk ke mercusuar yang tampaknya hanya memiliki satu pintu masuk yang dijaga oleh tatapan tenang Pak Bronto (dan mungkin potensi lantai yang sangat licin di dalamnya). Ia memutuskan untuk mencari sendiri 'Buah Itu' di pulau, yakin bahwa penjaga tua itu hanya mencoba menyesatkannya. "Baiklah! Aku akan menemukannya sendiri!" geramnya, sebelum berbalik dan mulai melangkah masuk ke hutan alpukat lebat yang menutupi sebagian besar pulau, sambil sesekali menendang akar pohon yang menghalangi jalannya.
+
+## ## Cahaya Hijau Semakin Intens
+
+Sepeninggal Kapten Gurita Merah yang menghilang ke dalam kerimbunan hijau, Pak Bronto kembali ke ruang lantera. Ia merasakan ada sesuatu yang tidak beres. Udara terasa lebih berat, dan dengungan halus yang biasanya hanya ia rasakan jika menempelkan telinga ke dinding menara, kini terdengar jelas. Cahaya hijau dari lensa tidak lagi hanya kental, tapi mulai berdenyut dengan intensitas yang mengkhawatirkan.
+
+Warnanya menjadi hijau zamrud yang pekat, begitu kuat hingga menerangi awan-awan rendah di atasnya, memberi mereka semburat warna seperti brokoli kukus raksasa. Burung-burung camar yang biasanya terbang dengan anggun kini mulai melakukan gerakan aneh di udara – kepakan sayap yang tidak sinkron, manuver berputar yang kikuk, beberapa bahkan tampak mencoba melakukan gerakan tari tango berpasangan di udara, yang tentu saja berakhir dengan tabrakan canggung dan jatuhnya bulu-bulu.
+
+Pak Bronto bergegas ke panel kontrol. Jarum penunjuk pada meteran berlabel "Indeks Kematangan Cahaya" bergetar hebat di zona merah. Tuas "Mode Guacamole Darurat" tampak bergetar.
+
+"Oh, tidak baik," gumam Pak Bronto. "Ini pasti karena 'kerapatan alpukat atmosferik' yang tidak biasa hari ini. Mungkin kedatangan kapal tadi membawa semacam 'medan gangguan alpukat'." Ia tahu ini bukan sekadar masalah teknis biasa. Ini adalah masalah keseimbangan energetik yang serius. Jika cahaya menjadi terlalu intens atau tidak stabil, ia bisa memiliki efek yang tidak terduga. Ia pernah mendengar cerita dari penjaga sebelumnya tentang suatu waktu ketika cahaya menjadi terlalu biru (karena infestasi kumbang biru langka di perkebunan alpukat), yang menyebabkan semua kerang di pantai mulai menyanyikan opera dalam nada tinggi.
+
+Ia mengambil alpukat Plato yang keras dan mulai mengetuknya dengan ritme yang berbeda, lebih cepat dan lebih kompleks, mencoba menenangkan denyutan liar cahaya itu. Bum-chik-a-dum-dum-chik! Bum-chik! Tapi cahaya itu seolah memiliki kemauannya sendiri. Ia bahkan mulai memproyeksikan pola-pola samar ke awan – bentuk-bentuk yang anehnya menyerupai roti panggang dengan lapisan alpukat yang tebal. Laporan dari beberapa kapal yang lewat kemudian hari akan menyebutkan bahwa seluruh awak kapal tiba-tiba mengalami mimpi kolektif tentang resep roti panggang alpukat yang sempurna, lengkap dengan instruksi langkah demi langkah yang dibisikkan oleh suara yang mirip Pak Bronto Saurus.
+
+"Ini lebih serius dari yang kukira," kata Pak Bronto pada Aristoteles yang masih berada di dekat jendela. "Kita butuh sesuatu yang lebih kuat. Mungkin... mungkin sudah waktunya untuk Sonata Alpukat." Ia menarik napas dalam-dalam. Sonata Alpukat dalam G Mayor adalah teknik ketukan paling rumit yang ia kuasai, biasanya hanya digunakan saat badai alpukat terburuk (fenomena cuaca langka di mana angin kencang disertai hujan buah alpukat kecil).
+
+## ## Pencarian Sia-sia Sang Kapten
+
+Sementara Pak Bronto berjuang dengan krisis cahaya hijau di mercusuar, Kapten Gurita Merah tersesat di hutan alpukat Alpukaria. Baginya, setiap pohon tampak sama, setiap buah menggoda dengan janji kematangan sempurna, namun tak satu pun yang terasa seperti 'Alpukat Primordial' yang legendaris.
+
+Ia mencoba berbagai metode pencarian yang ia yakini ilmiah. Pertama, ia menggunakan kompas alpukatnya (sebuah kompas biasa yang ia modifikasi dengan menempelkan irisan alpukat kering di atas jarum utara, dengan teori bahwa jarum itu akan menunjuk ke arah konsentrasi energi alpukat terbesar). Kompas itu hanya berputar-putar tak menentu, mungkin bingung oleh kelimpahan alpukat di sekelilingnya.
+
+Kedua, ia mencoba berbicara dengan flora lokal. "Hei, kau, pohon tua!" teriaknya pada sebatang pohon alpukat raksasa yang tampak bijaksana (atau setidaknya sangat tua). "Kau tahu di mana Buah Itu? Yang Pertama? Yang Asli?" Pohon itu hanya menjawab dengan gemerisik daun yang tertiup angin, yang oleh Kapten Gurita Merah diartikan sebagai jawaban samar atau keengganan bekerja sama.
+
+Ia bahkan mencoba menginterogasi beberapa buah alpukat yang jatuh. Ia mengambil satu buah yang tampak cukup matang, menempelkannya ke telinga, dan berbisik, "Di mana Bos besarmu? Di mana Sang Leluhur?" Buah alpukat itu, tentu saja, tetap diam membisu, menyimpan rahasia (atau ketiadaan rahasia) di balik kulitnya yang tebal.
+
+Frustrasinya memuncak. Ia menendang batu (yang ternyata adalah alpukat yang sangat keras dan belum matang, membuat kakinya sakit) dan meraung ke langit hijau yang kini tampak lebih pekat karena cahaya mercusuar. "Ini tidak mungkin! Pasti ada di sini! Aku bisa merasakannya... semacam rasa gurih yang samar di udara!"
+
+Ia mulai melihat tanda-tanda di mana-mana. Pola lumut di batang pohon ia yakini sebagai peta tersembunyi. Formasi awan berbentuk seperti sendok raksasa ia anggap sebagai petunjuk surgawi. Seekor tupai yang berlari membawa biji alpukat ia curigai sebagai kurir rahasia yang membawa pesan dari Alpukat Primordial. Setiap kejadian biasa diinterpretasikan melalui lensa obsesinya, mengubah hutan yang tenang menjadi labirin konspirasi alpukat. Ia semakin jauh tersesat, baik secara fisik maupun kiasan, dalam pencariannya yang sia-sia akan buah mitos yang mungkin hanya ada dalam legenda dan imajinasinya yang terlalu bersemangat.
+
+## ## Ketukan Penyelamat (dan Resep Guacamole Rahasia)
+
+Di puncak mercusuar, Pak Bronto Saurus mengambil posisi. Ia meletakkan kelima alpukat filsufnya dalam formasi pentagram di atas meja kayu kecil. Ia memejamkan mata, mengambil napas dalam-dalam yang beraroma samar minyak alpukat dan garam laut, lalu mulai.
+
+Ini bukan ketukan biasa. Ini adalah Sonata Alpukat dalam G Mayor. Jari-jarinya bergerak dengan kecepatan dan presisi yang mengejutkan bagi pria seukurannya. Ketukan, gesekan, tepukan lembut, bahkan sesekali ia menggunakan buku jarinya untuk menghasilkan nada bass yang dalam dari kulit Plato yang keras. Ritme yang dihasilkan kompleks dan berlapis-lapis, perpaduan antara polka cepat, mars khidmat, dan sedikit irama jazz improvisasi.
+
+Ruang lantera dipenuhi suara perkusi alpukat yang aneh namun menghipnotis. Bum-tak-a-tak-swish-dum-dum! Chk-chk-chk-brrrrap-tak! Cahaya hijau dari lensa raksasa mulai merespons. Denyutan liarnya melambat, menjadi lebih teratur. Warna hijau zamrud yang pekat mulai melembut kembali ke rona hijau alpukat matang yang familiar. Pola-pola roti panggang di awan memudar, digantikan oleh bentuk-bentuk awan biasa yang membosankan seperti kelinci atau naga (tergantung imajinasi pengamat).
+
+Burung-burung camar di luar jendela berhenti mencoba menari tango. Mereka tampak sedikit bingung, menggelengkan kepala seolah baru saja terbangun dari mimpi aneh, lalu kembali ke pola terbang normal mereka, mungkin sedikit kecewa karena pesta dansa udaranya berakhir begitu cepat.
+
+Pak Bronto terus memainkan sonatanya selama hampir lima belas menit, keringat membasahi dahinya, kumisnya sedikit lepek. Akhirnya, dengan ketukan terakhir yang lembut pada Socrates yang mulai keriput, ia berhenti. Keheningan yang nyaman kembali memenuhi ruang lantera, hanya dipecah oleh desisan lembut mekanisme putar lensa dan dengungan energi halus yang kini stabil. Cahaya hijau bersinar tenang dan lembut, menyinari lautan dengan cahayanya yang menenangkan.
+
+Ia menyeka keringatnya dengan saputangan bermotif alpukat. "Kerja bagus, teman-teman," katanya pada kelima alpukat itu. Ia menyadari sesuatu. Mungkin Kapten Gurita Merah tidak sepenuhnya salah. Memang ada kekuatan dalam alpukat. Tapi bukan kekuatan satu buah super, melainkan kekuatan harmoni kolektif, energi gabungan dari ribuan buah biasa yang bekerja bersama. Dan mungkin, pikir Pak Bronto sambil tersenyum, rahasia sebenarnya bukanlah Alpukat Primordial, melainkan resep guacamole yang benar-benar bagus, yang bisa menyatukan semua rasa dalam harmoni yang sempurna. Ia mencatat dalam hati untuk mencoba menambahkan sedikit jinten panggang pada resep rahasianya nanti malam.
+
+## ## Kepergian dan Ketenangan (Sementara)
+
+Menjelang senja, Kapten Gurita Merah muncul dari hutan, tampak lelah, kotor, dan sedikit kecewa. Ia tidak menemukan Alpukat Primordial. Ia hanya menemukan banyak sekali pohon alpukat, beberapa serangga aneh, dan kesadaran yang samar bahwa berbicara dengan buah mungkin bukanlah strategi pencarian yang paling efektif.
+
+Ia melihat cahaya mercusuar yang kini bersinar lembut dan stabil. Ada sesuatu yang menenangkan dalam cahaya hijau itu sekarang, tidak lagi mengancam atau menjanjikan rahasia besar. Ia berjalan kembali ke sekocinya tanpa berkata apa-apa pada Pak Bronto yang mengawasinya dari balkon.
+
+Saat ia mendayung kembali ke Pemburu Mentega Alam, ia melihat sebuah batu yang sangat halus dan berbentuk agak lonjong di dasar sekocinya. Ia mengambilnya. Batu itu dingin dan berat. "Mungkin..." gumamnya pada dirinya sendiri, matanya berbinar sejenak, "...mungkin ini benih Alpukat Primordial yang membatu?" Ia menyelipkan batu itu dengan hati-hati ke dalam sakunya, secercah harapan (atau delusi) kembali menyala.
+
+Kapal Pemburu Mentega Alam mengangkat jangkar dan perlahan berlayar menjauh dari Pulau Alpukaria, menghilang ke cakrawala jingga. Pak Bronto Saurus menghela napas lega. Pulau itu kembali tenang. Ia kembali ke tugas rutinnya, memoles lensa dengan minyak alpukat, dan sesekali mengetuk buah-buah filsufnya dengan ritme yang santai.
+
+Kehidupan di Alpukaria kembali normal, atau senormal mungkin di sebuah pulau dengan mercusuar bertenaga alpukat. Cahaya hijau lembut terus berputar setiap malam, memandu kapal-kapal (dan mungkin sesekali menginspirasi mimpi tentang roti panggang). Terkadang, pada malam yang sangat cerah, jika diamati dengan sangat teliti, beberapa bintang di kejauhan tampak berkelip dengan rona hijau mentega yang sangat, sangat samar. Tapi itu mungkin hanya imajinasi, atau mungkin hanya efek samping dari terlalu banyak minum teh daun alpukat. Siapa yang tahu pasti di Pulau Alpukaria?
+
+---
+**Illustration:** "A slightly overweight man with a grand mustache, Pak Bronto Saurus, is performing a complex rhythmic tapping ritual on five avocados arranged in a pentagram inside a lighthouse lantern room. The giant Fresnel lens behind him glows with an intense but soft green light, casting geometric patterns on the walls. Outside the window, over a calm sea, several seagulls look confused, some still awkwardly attempting tango mid-air, feathers slightly ruffled."

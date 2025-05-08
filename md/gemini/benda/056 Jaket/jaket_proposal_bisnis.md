@@ -1,0 +1,42 @@
+# Manuver Tekstil Menuju Kesuksesan Finansial
+
+## Bab Satu: Di Mana Semuanya Dimulai (Dengan Resleting Macet)
+
+Budi Prakoso menatap layar komputernya dengan intensitas yang biasanya hanya diperuntukkan bagi teka-teki silang tingkat dewa atau diskon besar-besaran di toko elektronik. Di hadapannya terbentang dokumen kosong berjudul "Proposal Bisnis Revolusioner Abad Ini_V.12_FINAL_BENERANFINAL_REVISI TERAKHIR(sumpah).docx". Dokumen ini adalah tiketnya menuju kekayaan, ketenaran, dan kemampuan untuk membeli lebih banyak jaket aneh. Ironisnya, jaket aneh inilah yang saat ini menjadi sumber utama penderitaannya.
+
+Jaket yang dimaksud bukanlah sembarang jaket. Ia adalah prototipe pertama dari lini bisnis yang Budi coba luncurkan: "Sandang Sangsi", sebuah merek yang berdedikasi pada pakaian yang secara aktif menantang kenyamanan dan akal sehat. Jaket spesifik ini, yang diberi nama internal "Simpul Kehidupan 3000", adalah sebuah mahakarya kekacauan tekstil. Terbuat dari bahan yang tampak seperti campuran parasut bekas dan taplak meja nenek, jaket ini memiliki jumlah resleting yang secara matematis tidak mungkin, kantong-kantong yang tampaknya mengarah ke dimensi saku alternatif (atau mungkin hanya lapisan furing yang sangat dalam), dan kerah yang bisa berdiri dengan tingkat kekakuan yang mengkhawatirkan. Salah satu fitur paling membingungkan adalah sebuah kantong super kecil di bagian dalam lengan kiri, nyaris tak terlihat, yang sepertinya tidak memiliki fungsi apa pun selain menjebak debu dan harapan palsu. Budi bersikeras memakainya saat bekerja, meyakini bahwa jaket itu adalah *muse*-nya, sumber inspirasinya. Kenyataannya, jaket itu lebih mirip kutukan mode yang licik.
+
+"Baiklah, proposal," gumam Budi pada layar, mencoba menyalurkan aura profesionalisme yang sangat kontras dengan jaketnya. "Kita mulai dengan visi dan misi." Ia mulai mengetik: "Visi kami adalah untuk..." Tiba-tiba, salah satu dari tujuh belas resleting di lengan kanannya (yang fungsinya masih menjadi misteri besar, mungkin untuk menyimpan tusuk gigi atau rahasia negara kecil) tersangkut di tombol 'Caps Lock'. Hasilnya: "ViSI KaMi aDALah UNTuK MENCIPTAKaN DUNia di MaNa paKaiaN TiDaK LaGi MeMBoSaNKaN TaPi MeNJADi SuMBeR..." Budi mengerang. Melepaskan resleting dari keyboard membutuhkan manuver yang melibatkan dua tangan, konsentrasi penuh, dan sedikit doa.
+
+## Bab Dua: Prokrastinasi, Kafein, dan Konspirasi Kantong
+
+Beberapa jam dan beberapa cangkir kopi kemudian (yang salah satunya hampir tumpah karena ujung jaket yang terlalu antusias menyenggol cangkir), proposal Budi baru mencapai paragraf kedua. Jaket Simpul Kehidupan 3000 tampaknya memiliki agendanya sendiri. Setiap kali Budi mencoba fokus, jaket itu akan melakukan sesuatu. Entah itu kerahnya yang tiba-tiba menusuk dagunya, atau salah satu kantongnya yang secara misterius menelan pulpen favoritnya (pulpen ketiga hari ini), atau sekadar mengeluarkan bunyi gemerisik aneh setiap kali ia bergerak, seolah-olah jaket itu sedang bergosip tentang pilihan hidupnya.
+
+"Mungkin aku butuh suasana baru," putus Budi. Ia memutuskan pindah ke kedai kopi lokal, berharap keramaian dan aroma biji kopi panggang bisa menenangkan jaketnya (dan sarafnya). Kesalahan besar. Jaket itu, dalam keagungan absurdnya, berhasil menyangkut di gagang pintu saat ia masuk, menyebabkan efek domino kecil yang melibatkan nampan seorang pelayan, secangkir latte art berbentuk angsa yang kini abstrak, dan tatapan tajam dari barista yang jelas-jelas tidak menghargai seni tekstil avant-garde.
+
+Duduk di sudut kedai, Budi mencoba lagi. Kali ini ia fokus pada bagian analisis pasar. "Target pasar kami adalah individu yang..." Jaket itu berdesir. "...individu yang berani tampil beda, yang..." Jaket itu terasa sedikit lebih ketat di bagian bahu. "...yang menghargai..." Tiba-tiba, ponselnya berdering dari dalam salah satu kantong jaket. Masalahnya, jaket itu memiliki setidaknya dua belas kantong yang berpotensi menjadi tempat persembunyian ponsel. Pencarian panik pun dimulai, menepuk-nepuk setiap jengkal jaket dengan panik, tampak seperti sedang melakukan tarian ritual aneh untuk dewa serat sintetis. Akhirnya ketemu, di kantong yang paling tidak mungkin, di dekat siku. Panggilan tak terjawab dari nomor tak dikenal. Mungkin investor? Mungkin penagih utang? Mungkin jaket itu sendiri yang menelepon? Budi tidak ingin tahu.
+
+Frustrasi, ia menyandarkan kepalanya ke meja. Proposal bisnis ini terasa seperti mencoba menjelaskan warna kepada seseorang yang lahir tanpa mata, sambil mengenakan jaket yang secara aktif mencoba mencekiknya. Mungkin ide ini memang gila. Mungkin dunia belum siap untuk jaket yang membutuhkan manual instruksi setebal novel Rusia.
+
+## Bab Tiga: Iluminasi Rasa Terasi
+
+Malam semakin larut. Budi kembali ke apartemennya, dikalahkan oleh kombinasi kafein, keputusasaan, dan gesekan konstan dari bahan jaket yang aneh. Proposalnya masih jauh dari selesai. Batas waktu pengiriman adalah besok pagi. Dalam gerakan putus asa, ia melepas Jaket Simpul Kehidupan 3000 dan melemparkannya ke kursi.
+
+Jaket itu mendarat dengan cara yang aneh, terlipat pada dirinya sendiri seperti origami yang gagal total. Saat itulah Budi melihatnya. Kantong super kecil di lengan kiri bagian dalam, yang selama ini ia abaikan, sedikit terbuka. Didorong oleh rasa ingin tahu yang sama yang mungkin membuat kucing terjebak di dalam mesin cuci, Budi memeriksanya. Di dalamnya, ia menemukan secarik kertas kecil, tergulung rapat seperti pesan rahasia dari mata-mata yang sangat pelit kertas.
+
+Dengan jari gemetar (karena kopi atau antisipasi, ia tak yakin), Budi membuka gulungan itu. Apakah ini akan menjadi kunci kesuksesan? Formula rahasia? Kata-kata bijak dari desainer misterius jaket ini? Di atas kertas itu tertulis, dengan tulisan tangan yang agak miring:
+
+*Jangan lupa beli terasi.*
+
+Budi terdiam. Terasi. Bumbu dapur fundamental. Bukan pencerahan bisnis. Bukan peta harta karun. Hanya pengingat belanja yang entah bagaimana bisa berakhir di dalam prototipe jaket revolusionernya.
+
+Untuk sesaat, Budi ingin tertawa, atau menangis, atau mungkin melempar jaket itu ke luar jendela. Tapi kemudian, sesuatu terjadi. Absurditas situasi itu – jaket yang menyiksa, proposal yang mandek, dan pesan terasi yang aneh – terasa begitu... tepat. Begitu sesuai dengan semangat merek "Sandang Sangsi" itu sendiri.
+
+Hidup itu tidak terduga. Penuh dengan resleting macet, kantong yang menelan barang, dan pengingat acak untuk membeli bumbu udang. Mengapa pakaian harus berbeda? Mengapa proposal bisnis harus kaku dan formal?
+
+Sebuah energi baru menjalari Budi. Ia kembali ke komputernya. Menghapus sebagian besar teks formal yang sudah ia tulis. Ia mulai mengetik lagi, kali ini dengan kecepatan dan keyakinan yang didorong oleh absurditas kosmik (dan mungkin sisa kafein). Proposalnya kini tidak lagi berbicara tentang target pasar dan proyeksi pendapatan dengan grafik yang membosankan. Ia menulis tentang kekacauan yang indah, tentang merangkul ketidaknyamanan, tentang jaket yang bukan sekadar jaket tapi metafora untuk perjalanan hidup yang penuh simpul dan kejutan tak terduga. Ia bahkan memasukkan anekdot tentang pesan terasi itu sebagai studi kasus tentang "elemen kejutan bawaan".
+
+Apakah proposal ini akan diterima? Budi tidak tahu. Mungkin investor akan menganggapnya gila. Mungkin mereka akan menyukainya justru karena kegilaannya. Yang jelas, ia merasa telah menciptakan sesuatu yang jujur, sesuatu yang aneh, sesuatu yang sangat "Sandang Sangsi". Dan Jaket Simpul Kehidupan 3000, yang kini teronggok di kursi, tampak sedikit kurang mengancam, seolah-olah ia juga setuju. Atau mungkin hanya kelelahan setelah seharian penuh menyiksa Budi. Siapa yang tahu pasti dengan jaket seperti itu?
+
+---
+**Illustration:** "A man in an absurdly complex jacket with far too many zippers and pockets looking utterly defeated in front of a laptop displaying a mostly blank document titled 'Proposal_FINAL_FINAL(really)'. One zipper is visibly snagged on the keyboard's Caps Lock key. A tiny, almost invisible note saying 'Jangan lupa beli terasi' (Don't forget shrimp paste) is peeking out from a ridiculously small pocket on the jacket's sleeve. The scene has a slightly chaotic, caffeinated energy, set in a dimly lit room."

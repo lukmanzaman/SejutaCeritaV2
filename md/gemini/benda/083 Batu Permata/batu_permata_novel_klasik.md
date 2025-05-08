@@ -1,0 +1,90 @@
+# Kilau Aksara di Dasar Delima
+
+Di Kota Kinyang Kindang, sebuah tempat yang namanya terdengar seperti hasil ketukan sendok pada gelas kristal yang sedikit retak, batu permata bukanlah sekadar perhiasan. Oh, tentu saja, mereka tetap berkilau dan mahal, cukup untuk membuat dompet menjerit pilu atau mertua tersenyum simpul. Namun, di sini, batu-batu itu memiliki fungsi tambahan yang, harus diakui, agak… spesifik. Warga Kinyang Kindang, terutama mereka yang tergabung dalam Persekutuan Penggemar Faset dan Fiksi (PPFF), memiliki tradisi unik: menanamkan esensi novel-novel klasik ke dalam kristal mulia. Bukan ringkasan cerita, bukan pula kutipan terkenal, melainkan *getaran emosional* murni dari karya sastra tersebut. Prosesnya rumit, melibatkan frekuensi suara tertentu, meditasi mendalam sambil memegang buku edisi pertama (atau setidaknya edisi bajakan yang sangat meyakinkan), dan sejumput debu meteorit opsional. Hasilnya adalah batu permata yang tidak hanya indah dipandang, tetapi juga mampu membuat pemegangnya merasakan, katakanlah, keputusasaan mendalam ala protagonis novel Rusia abad ke-19 hanya dengan menyentuhnya sambil minum teh pagi.
+
+## ## Kedatangan Pak Agat dan Permata Anehnya
+
+Tokoh utama kita dalam pusaran absurditas ini adalah Pak Agat Budiarjo. Seorang pria paruh baya dengan kumis yang dipilin rapi menyerupai antena capung dan kecintaan yang berlebihan pada rompi rajut, bahkan saat cuaca sedang terik menyengat. Pak Agat adalah seorang gemolog terhormat, setidaknya di lingkaran kenalannya sendiri, yang baru saja pindah ke Kinyang Kindang setelah mewarisi sebuah toko batu permata kecil dari paman buyutnya yang eksentrik (paman buyut yang sama yang pernah mencoba mengajari seekor musang cara bermain catur, dengan hasil yang bisa ditebak).
+
+Pak Agat, awalnya, menganggap tradisi lokal ini sebagai lelucon yang terlalu rumit. "Menanamkan novel ke batu? Omong kosong," gumamnya pada Koret, musang peliharaannya yang kini bertugas sebagai pemoles batu permata semi-profesional, menggunakan lap khusus yang direndam dalam Semir Delima Durian Fermentasi—ramuan rahasia keluarga yang baunya mampu mengusir nyamuk sekaligus pelanggan potensial. Koret hanya mencicit sebagai jawaban, lebih tertarik pada kilau sebuah batu kecubung daripada perdebatan filosofis tentang sastra dan mineralogi.
+
+Namun, pandangan Pak Agat berubah drastis ketika ia menemukan sebuah batu aneh di laci tersembunyi meja kerja paman buyutnya. Batu itu sebesar telur puyuh, berwarna kelabu kusam seperti langit mendung yang lupa caranya menangis, namun memancarkan aura dingin yang ganjil. Terlampir secarik kertas vergeelde perkamen bertuliskan: "Permata Perenungan. Isi: *Kesedihan Seribu Siput*. Hati-hati, efek samping termasuk keinginan mendadak untuk menulis puisi sedih dan mengoleksi perangko bergambar awan."
+
+Pak Agat mengerutkan kening. *Kesedihan Seribu Siput*? Ia samar-samar ingat pernah mendengar judul itu. Sebuah novel klasik fiksi yang terkenal sangat, sangat, *sangat* depresif. Konon, penulisnya sendiri mengakhiri hidupnya dengan cara tersedak air matanya sendiri setelah menyelesaikan bab terakhir (meskipun sumber lain yang lebih kredibel menyebutkan penyebabnya adalah alergi udang yang parah). Dengan rasa ingin tahu yang mengalahkan kewaspadaan (dan sedikit kebosanan karena Koret sedang tidur siang setelah menghabiskan setengah botol semir durian), Pak Agat mengambil Permata Perenungan itu.
+
+Seketika, dunia Pak Agat berubah menjadi monokrom. Warna-warna cerah di tokonya—hijau zamrud, biru safir, merah delima—semua tampak pudar menjadi berbagai gradasi abu-abu. Secangkir teh melati yang baru diseduhnya tiba-tiba terasa hambar, mengingatkannya pada kehampaan harapan dalam eksistensi fana. Ia merasakan dorongan kuat untuk menatap kosong ke luar jendela, merenungkan ketidakadilan alam semesta dan betapa sia-sianya menyemir kumis setiap pagi. Koret, yang terbangun oleh aura kesuraman yang tiba-tiba menyelimuti ruangan, menatap Pak Agat dengan pandangan bingung, lalu kembali meringkuk, seolah berkata, "Sudah kubilang, Bos, jangan sentuh barang aneh."
+
+Efek itu berlangsung selama sekitar lima belas menit, sebelum perlahan memudar, meninggalkan Pak Agat dengan rasa lemas dan sedikit pusing, seolah baru saja maraton menonton serial drama Korea paling menyedihkan. "Luar biasa," bisiknya, matanya kini berbinar bukan karena kesedihan, melainkan karena potensi absurd yang baru saja terungkap. Batu ini bukan sekadar perhiasan. Batu ini adalah… pengalaman sastra terkonsentrasi.
+
+## ## Ibu Intan dan Manifesto Batu Ceria
+
+Tentu saja, di dunia yang penuh dengan karakter eksentrik, penemuan Pak Agat tidak mungkin luput dari perhatian. Rival utamanya di Kota Kinyang Kindang adalah Ibu Intan Puspitarini, seorang wanita paruh baya yang selalu berpakaian serba pink menyala dan menganggap dirinya sebagai penjaga moralitas literatur-gemologi. Ibu Intan adalah presiden cabang lokal PPFF dan penganut fanatik aliran "Batu Ceria"—sebuah filosofi yang menyatakan bahwa batu permata hanya boleh diisi dengan esensi buku-buku motivasi, panduan self-help, atau maksimal, ringkasan komedi romantis dengan akhir bahagia yang dijamin.
+
+"Batu permata itu seharusnya mengangkat semangat, Pak Agat!" seru Ibu Intan suatu sore, saat ia menyerbu toko Pak Agat tanpa diundang, didampingi oleh dua pengikut setianya yang membawa contoh "Batu Semangat Pagi" (sebuah kuarsa mawar yang diisi getaran buku *7 Kebiasaan Manusia Super Efektif Sekali*) dan "Kristal Optimisme Abadi" (topaz kuning berisi kutipan-kutipan inspiratif dari kalender meja). "Bukan malah membuat orang ingin bergabung dengan klub puisi pesimis atau mempertanyakan makna menyetrika kemeja!"
+
+Ibu Intan telah mendengar desas-desus tentang Permata Perenungan. Baginya, batu itu adalah sebuah anomali, sebuah penistaan terhadap tujuan mulia penyatuan sastra dan mineral. Sebuah batu yang mengandung *Kesedihan Seribu Siput*? Itu seperti menyajikan sambal terasi di pesta teh bangsawan Inggris! Tidak pantas! Merusak suasana! Berpotensi menyebabkan orang lupa membayar iuran PPFF tepat waktu!
+
+"Novel-novel depresif macam itu tempatnya di rak buku berdebu, Pak Agat, bukan di dalam batu mulia yang indah!" lanjut Ibu Intan, dagunya terangkat angkuh. "Bayangkan jika seseorang secara tidak sengaja memegang batu itu sebelum wawancara kerja? Atau sebelum kencan pertama? Bencana! Kita harus memikirkan kesehatan mental masyarakat!"
+
+Pak Agat, yang baru saja pulih dari sesi singkat memegang Permata Perenungan untuk 'riset' (yang membuatnya mempertimbangkan untuk mengganti warna cat tokonya menjadi hitam pekat), hanya tersenyum tipis. "Tapi, Ibu Intan," ujarnya dengan nada tenang yang dibuat-buat, "Bukankah sastra sejati itu mencakup seluruh spektrum emosi manusia? Termasuk kesedihan? Bukankah *Romo dan Yulieti* juga berakhir tragis? Atau bagaimana dengan penderitaan si Kapten Ahap dalam *Moby Bebek*?"
+
+Ibu Intan mendengus. "Itu berbeda! Itu... klasik! Ada nilai seninya! Sedangkan *Kesedihan Seribu Siput* itu... itu eksploitasi kesuraman! Lagi pula, saya lebih suka versi *Moby Bebek* yang bebeknya berhasil mendirikan restoran itik panggang yang sukses."
+
+Perdebatan itu tidak menghasilkan apa-apa, kecuali memperjelas jurang filosofis di antara keduanya. Ibu Intan pergi dengan gerutuan tentang standar moral yang merosot dan ancaman akan melaporkan Pak Agat ke Komite Etik Gemologi Sastra (sebuah badan yang keberadaannya diragukan, kemungkinan besar hanya ada dalam imajinasi Ibu Intan). Pak Agat, di sisi lain, semakin yakin bahwa Permata Perenungan adalah artefak penting yang harus dilindungi dan dipelajari, bukan disembunyikan atau dihancurkan.
+
+## ## Eksperimen Emosional dan Semir Durian
+
+Pak Agat memutuskan untuk melakukan serangkaian eksperimen terkontrol dengan Permata Perenungan. Tentu saja, 'terkontrol' dalam konteks Pak Agat berarti melibatkan Koret si musang dan secangkir teh melati sebagai konstanta.
+
+Percobaan pertama: Memegang permata sambil mencoba membaca buku komik *Kapten Halilintar Melawan Monster Keju*. Hasilnya: Pak Agat tertawa getir pada lelucon-lelucon di komik tersebut, melihatnya sebagai metafora tragis atas perjuangan sia-sia melawan absurditas kehidupan. Ia bahkan menulis sebuah haiku sedih tentang nasib si Monster Keju.
+
+Percobaan kedua: Memegang permata sambil mendengarkan musik dangdut koplo yang ceria. Hasilnya: Musik itu terdengar seperti tangisan pilu alam semesta yang menyamar dalam irama cepat. Pak Agat merasa ingin berdansa dengan gaya melankolis yang aneh, gerakannya lambat dan penuh perenungan, seolah sedang menarikan kesedihan eksistensial itu sendiri (walaupun ia tidak akan pernah menggunakan kata itu). Koret menatapnya dengan iba.
+
+Percobaan ketiga: Meminta Koret memoles Permata Perenungan dengan Semir Delima Durian Fermentasi. Ini adalah momen krusial. Pak Agat berteori bahwa aroma kuat dan komposisi kimia unik dari semir itu mungkin bisa menetralkan atau setidaknya mengubah efek permata. Koret, yang tampaknya merasakan pentingnya momen ini (atau mungkin hanya mencium bau durian yang memikat), bekerja dengan tekun.
+
+Setelah dipoles, batu itu tampak sedikit lebih berkilau, dan aroma durian samar menguar darinya. Dengan hati-hati, Pak Agat mengambilnya lagi. Anehnya, gelombang kesedihan yang biasanya langsung menerjang kini terasa... berbeda. Masih ada kesuraman, ya, tetapi kini bercampur dengan sensasi absurd yang menggelitik. Ia masih merasa ingin merenung, tetapi kali ini tentang hal-hal seperti mengapa siput berjalan begitu lambat atau apakah durian benar-benar buah atau konspirasi alien. Kesedihan itu kini memiliki sentuhan humor gelap yang tak terduga.
+
+"Koret, kau jenius!" seru Pak Agat. Ternyata, Semir Delima Durian Fermentasi, ramuan aneh peninggalan paman buyutnya, adalah kunci untuk memodulasi efek Permata Perenungan. Ini adalah penemuan besar! Setidaknya, dalam skala Kota Kinyang Kindang.
+
+## ## Tantangan Terbuka dan Perpustakaan Berbisik
+
+Berita tentang 'Permata Perenungan yang Dimodifikasi Durian' menyebar dengan cepat di kalangan PPFF, sebagian berkat Ibu Intan yang terus-menerus mengeluhkannya dalam setiap pertemuan ("Sekarang batu terkutuk itu berbau seperti pasar buah busuk! Ini penghinaan berlapis!"). Namun, alih-alih menimbulkan kecaman universal, penemuan Pak Agat justru memicu rasa ingin tahu. Beberapa anggota PPFF yang lebih berani (atau hanya bosan dengan Batu Semangat Pagi) mulai berbisik-bisik tentang potensi terapeutik dari 'kesedihan yang dikelola'.
+
+Merasa terpojok namun juga sedikit terhibur oleh perkembangan ini, Ibu Intan memutuskan untuk mengambil langkah drastis. Ia mengumumkan "Kompetisi Ketahanan Emosi Sastra-Gemologi Tahunan Kota Kinyang Kindang" (nama yang jelas baru diciptakan saat itu juga). Tujuannya? Untuk membuktikan secara publik bahwa batu-batu 'ceria' miliknya lebih unggul dan lebih aman daripada Permata Perenungan yang aneh dan berbau itu. Tantangan utamanya adalah: peserta harus memegang berbagai batu permata berisi novel dan mendeskripsikan perasaan mereka, dengan poin diberikan untuk stabilitas emosi dan optimisme. Pak Agat, tentu saja, diundang (atau lebih tepatnya, ditantang) untuk membawa Permata Perenungan-nya.
+
+Pak Agat menerima tantangan itu. Ia merasa ini adalah kesempatan untuk menunjukkan bahwa spektrum emosi yang lebih luas, bahkan yang suram sekalipun, memiliki tempatnya sendiri. Sebelum kompetisi, ia memutuskan untuk melakukan riset tambahan tentang *Kesedihan Seribu Siput*. Ia mengunjungi perpustakaan kota, sebuah bangunan tua berdebu yang dijaga oleh Nona Senja Merana, seorang pustakawati yang hanya berkomunikasi melalui kutipan-kutipan puisi obskur dan tatapan mata penuh makna yang sulit diinterpretasikan.
+
+"Permisi, Nona Senja," sapa Pak Agat. "Saya mencari informasi tentang *Kesedihan Seribu Siput*."
+
+Nona Senja menatapnya lama, lalu berbisik dengan suara serak seperti daun kering yang tertiup angin, "'Di kedalaman keputusasaan,' katanya, 'terkadang kita menemukan bintang yang paling terang... atau hanya lebih banyak keputusasaan. Rak tiga, lorong empat, di belakang ensiklopedia jamur beracun.'"
+
+Pak Agat menemukan buku itu, sebuah volume tebal bersampul kulit yang tampak sama lelahnya dengan isinya. Membacanya (tanpa memegang permata) sudah cukup membuatnya merasa sedikit muram. Ceritanya tentang seorang penjaga mercusuar yang berteman dengan seribu siput dan perlahan-lahan kehilangan kewarasannya karena kesepian dan terlalu banyak merenungkan pola cangkang siput. Sungguh bacaan yang 'menyegarkan'.
+
+Namun, di halaman terakhir, terselip catatan kecil tulisan tangan, kemungkinan dari paman buyut Pak Agat: "PS: Siput ke-743 sebenarnya menemukan peta harta karun, tapi dia terlalu lambat untuk memberitahu siapa pun. Ironis, bukan?"
+
+Sebuah kilatan pemahaman (atau mungkin hanya efek samping dari debu perpustakaan) melintas di benak Pak Agat. Mungkin novel itu tidak sepenuhnya tentang kesedihan. Mungkin ada lapisan humor absurd yang tersembunyi, yang baru terungkap ketika dikombinasikan dengan… ya, Semir Delima Durian Fermentasi.
+
+## ## Final Kompetisi: Siput, Durian, dan Optimisme Paksa
+
+Hari kompetisi tiba. Alun-alun Kota Kinyang Kindang dipenuhi oleh anggota PPFF, warga biasa yang penasaran, dan beberapa turis yang tersesat mencari toilet umum. Panggung kecil didirikan, dihiasi dengan untaian bunga kertas dan beberapa batu akik ukuran besar (yang untungnya tidak diisi novel apa pun). Ibu Intan, dalam balutan gaun pink paling menyilaukan, bertindak sebagai pembawa acara sekaligus juri utama.
+
+Kontestan pertama mencoba memegang "Batu Kebijaksanaan Finansial" (giok berisi ringkasan buku perencanaan keuangan). Ia langsung mulai memberikan nasihat investasi yang tidak diminta kepada penonton. Kontestan kedua memegang "Kristal Cinta Sejati Abadi" (berlian imitasi berisi plot *Rasa Gengsi dan Prasangka Buruk* versi sangat disingkat dan optimis). Ia segera melamar seorang petugas kebersihan yang kebetulan lewat. Semuanya berjalan sesuai 'standar' Ibu Intan.
+
+Lalu, tibalah giliran Pak Agat. Dengan hati-hati, ia mengeluarkan Permata Perenungan yang sudah dipoles semir durian. Udara di sekitar panggung seolah menjadi sedikit lebih berat, dan aroma samar durian bercampur dengan bau bunga kertas.
+
+"Pak Agat Budiarjo," kata Ibu Intan dengan nada skeptis. "Akan mendemonstrasikan... 'artefak'-nya. Silakan, Pak Agat. Coba jangan membuat penonton menangis massal."
+
+Pak Agat menarik napas dalam-dalam, lalu menggenggam Permata Perenungan. Keheningan menyelimuti alun-alun. Semua mata tertuju padanya. Ia merasakan gelombang itu datang—kesedihan sang penjaga mercusuar, kesepiannya, obsesinya pada siput—tetapi kali ini, berkat lapisan durian, ada sesuatu yang lain. Sebuah kesadaran akan absurditas situasi. Ia melihat Ibu Intan, para penonton, bahkan Koret yang duduk di barisan depan sambil mengunyah bros miliknya, dan ia tidak bisa menahan senyum tipis.
+
+"Saya merasakan..." Pak Agat memulai, suaranya tenang namun jelas. "Saya merasakan beratnya isolasi. Kesunyian yang menggema seperti cangkang kosong. Tapi..." Ia berhenti sejenak, matanya berkeliling. "...saya juga merasakan ironi kosmik yang luar biasa. Bayangkan, seribu siput! Mengapa seribu? Mengapa bukan sembilan ratus sembilan puluh sembilan? Atau seribu satu? Dan siput ke-743 itu! Menemukan harta karun tapi terlalu lambat! Itu bukan tragedi, Ibu Intan. Itu... komedi gelap yang ditulis oleh alam semesta yang sedang iseng!"
+
+Ia tertawa kecil, tawa yang bukan tawa gembira, tapi juga bukan tawa sedih. Itu adalah tawa seseorang yang baru saja memahami lelucon kosmik yang sangat rumit dan sedikit aneh. "Kesedihan ini," lanjutnya, mengangkat permata itu. "Tidak harus melumpuhkan. Ia bisa menjadi pengingat akan keunikan hidup, akan betapa absurdnya kita semua mencoba mencari makna di antara cangkang-cangkang siput metaforis kita. Dan kadang-kadang," ia menambahkan sambil mengendus permata itu sedikit, "ia hanya butuh sedikit aroma durian untuk membuatnya lebih… tertahankan."
+
+Penonton terdiam, lalu beberapa orang mulai bertepuk tangan perlahan, diikuti oleh yang lain. Mereka mungkin tidak sepenuhnya mengerti, tetapi mereka merasakan sesuatu yang baru—sesuatu yang lebih kompleks daripada optimisme paksa atau kesedihan murni. Ibu Intan tampak bingung, mulutnya membuka dan menutup seperti ikan mas koki yang kehabisan kata-kata (atau mungkin sedang memproses aroma durian).
+
+Pak Agat tidak memenangkan kompetisi versi Ibu Intan (gelar itu diberikan kepada seorang pria yang memegang batu berisi resep kue lapis legit dan langsung merasa sangat puas dengan hidupnya). Namun, ia telah mencapai sesuatu yang lebih penting. Ia telah menunjukkan bahwa bahkan emosi yang paling sulit pun bisa memiliki nilai, kedalaman, dan bahkan, jika dilihat dari sudut yang tepat (dan mungkin dengan sedikit bantuan durian), sentuhan humor absurd.
+
+Sejak hari itu, Kota Kinyang Kindang menjadi sedikit lebih toleran terhadap novel-novel yang tidak selalu berakhir bahagia. Toko Pak Agat mulai dikunjungi oleh orang-orang yang mencari 'pengalaman sastra yang lebih bernuansa'. Dan Permata Perenungan? Ia tetap menjadi koleksi pribadi Pak Agat, sesekali dipegang saat ia ingin merenungkan misteri kehidupan, atau sekadar ingin merasakan dorongan aneh untuk menulis puisi tentang siput dan durian. Koret, tentu saja, terus setia memoles batu dengan semir andalannya, memastikan bahwa setiap kilau permata di Kinyang Kindang membawa sedikit aroma... kontemplasi fermentasi.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Pak Agat, with a meticulously curled mustache resembling dragonfly antennae and wearing a knitted vest despite the heat, holds a dull grey gemstone (the Permata Perenungan). He has a look of profound yet slightly amused melancholy. Next to him, his pet mongoose, Koret, is diligently polishing another gemstone with a cloth dripping a yellowish paste, emanating faint green stink lines labelled 'Fermented Durian Polish'. In the background, the slightly surreal town square of Kota Kinyang Kindang features whimsical buildings and a confused-looking crowd watching the scene."

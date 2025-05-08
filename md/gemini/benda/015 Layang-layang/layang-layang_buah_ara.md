@@ -1,0 +1,108 @@
+# Angin Membawa Pesan Manis Dari Ketinggian
+
+Di Desa Awan Bergulir, angin bukanlah sekadar fenomena cuaca; ia adalah denyut nadi kehidupan, pengantar gosip antar-dusun, dan kadang-kadang, pencuri jemuran yang ulung. Di sini, layang-layang bukan mainan anak-anak sore hari, melainkan infrastruktur vital, karya seni terbang, dan alat komunikasi yang sedikit lebih lambat dari merpati pos tapi jauh lebih artistik. Dan di desa inilah tinggal Pak Rutilius, seorang maestro layang-layang yang karyanya lebih sering menimbulkan kerutan dahi daripada tepuk tangan, serta Bu Puspita, penjaga kebun ara yang buahnya legendaris seantero kecamatan, bahkan mungkin sampai ke kabupaten sebelah jika angin sedang berbaik hati menyebarkan aromanya. Kisah ini adalah tentang bagaimana ambisi aerodinamis yang ganjil dan sebongkah buah ara istimewa bertemu di angkasa, menghasilkan sesuatu yang… lengket dan mencerahkan.
+
+## Desa Di Bawah Langit Yang Lapar Angin
+
+Desa Awan Bergulir terletak di sebuah lembah yang anehnya selalu dilewati angin kencang dari berbagai arah, seolah-olah lembah itu sendiri adalah sebuah lorong angin raksasa yang sengaja dipasang oleh entitas kosmik yang sedang iseng. Rumah-rumah penduduknya memiliki baling-baling cuaca di atap bukan untuk gaya, tapi sebagai sistem peringatan dini agar tidak ada yang menjemur pakaian dalam saat angin puting beliung mini memutuskan untuk mampir sarapan debu. Anak-anak di desa ini belajar menerbangkan layang-layang sebelum bisa mengikat tali sepatu dengan benar. Layang-layang digunakan untuk mengusir burung pemakan padi, mengirim pesan singkat antar tetangga ("Bu, garam habis!"), bahkan ada yang mencoba menggunakannya untuk memancing ikan di sungai (hasilnya lebih sering menangkap ranting pohon atau topi pak lurah).
+
+Di tengah keriuhan angin ini, hiduplah Pak Rutilius. Usianya sudah tidak muda lagi, rambutnya putih seperti awan kumulonimbus sebelum badai, dan matanya memiliki kilau aneh yang sama seperti lembaran kertas minyak yang baru saja diolesi lem kanji. Bengkel kerjanya dipenuhi kerangka bambu berbagai ukuran, gulungan benang gelasan aneka warna, dan sketsa-sketsa layang-layang yang desainnya tampak seperti hasil kolaborasi antara insinyur penerbangan dan pelukis surealis yang sedang demam. Karyanya terkenal bukan hanya karena bentuknya yang unik (pernah ia membuat layang-layang berbentuk teko penyiram tanaman raksasa yang bisa mengeluarkan suara siulan merdu), tetapi juga karena kestabilannya yang hampir supranatural di tengah angin paling ganas sekalipun. Rahasianya? Tidak ada yang tahu pasti, tapi rumor mengatakan ia berbicara dengan angin atau menggunakan lem perekat yang resepnya didapat dari mimpi bertemu capung raksasa. Belakangan ini, Pak Rutilius sedang terobsesi dengan ide baru: menggabungkan elemen organik ke dalam desain layang-layangnya. Bukan sekadar motif daun atau bunga, tapi komponen *fisik* dari tumbuhan.
+
+Di sisi lain desa, di lahan yang sedikit lebih terlindung dari amukan angin utama, berdirilah kebun ara milik Bu Puspita. Bu Puspita adalah antitesis Pak Rutilius. Orangnya membumi, logis, dan memandang segala sesuatu yang terbang lebih tinggi dari lututnya dengan kadar skeptisisme yang sehat. Baginya, keajaiban sejati bukanlah layang-layang yang menari di angkasa, melainkan proses sabar menunggu buah ara matang di pohon, berubah warna dari hijau keras menjadi ungu lembut yang merekah manis. Kebunnya adalah oase ketenangan, dipenuhi pohon-pohon ara yang rindang dan terawat. Bu Puspita mengenal setiap pohonnya seperti mengenal anak sendiri. Ada si Gembul yang buahnya besar-besar, si Ungu Manja yang rasanya paling legit, dan yang paling istimewa: sebatang pohon tunggal yang menghasilkan *Ara Bulan Sabit*. Buah ini bentuknya sedikit melengkung seperti bulan sabit muda, kulitnya berwarna ungu keperakan, dan konon, jika dipetik pada malam bulan purnama tertentu, daging buahnya akan berpendar lembut. Tentu saja, Bu Puspita menganggap cerita pendaran itu omong kosong, tapi ia mengakui rasa *Ara Bulan Sabit* memang tiada duanya.
+
+## Ambisi Aerodinamis Pak Rutilius
+
+Suatu pagi yang cerah namun berangin (seperti biasa), Pak Rutilius berdiri di lapangan desa, memandang hasil karya terbarunya dengan sorot mata penuh harap sekaligus frustrasi. Di hadapannya terhampar layang-layang raksasa, mungkin yang terbesar yang pernah ia buat. Bentuknya menyerupai daun ara kolosal, lengkap dengan urat-urat daun yang dibuat dari bilah bambu tipis dan lentur. Kertas minyaknya berwarna hijau tua dengan semburat keemasan. Pak Rutilius menamakannya "Si Daun Ara Raksasa". Ambisinya kali ini tidak main-main: ia ingin menciptakan layang-layang kargo pertama di Desa Awan Bergulir, yang mampu mengangkut beban signifikan melintasi lembah.
+
+Masalahnya, Si Daun Ara Raksasa ini bandelnya minta ampun. Ia terbang oleng, menukik tiba-tiba, atau berputar-putar seperti sedang mabuk udara. Pak Rutilius sudah mencoba berbagai jenis pemberat: kantong pasir, botol berisi air, bahkan sebongkah batu apung yang ia temukan di tepi sungai (yang anehnya malah membuat layang-layang itu terbang mundur). Tidak ada yang berhasil menstabilkannya. "Ada yang kurang," gumam Pak Rutilius sambil mengelus dagunya yang ditumbuhi janggut tipis. "Bukan sekadar berat. Aku butuh sesuatu... sesuatu yang memiliki 'resonansi' dengan bentuknya. Sesuatu yang organik, dengan kepadatan spesifik dan... jiwa."
+
+Dan saat itulah matanya tertuju ke arah kebun Bu Puspita di kejauhan. Sebuah ide gila, absurd, namun terasa begitu tepat mulai terbentuk di benaknya. Bagaimana jika pemberatnya adalah... buah ara? Bukan sembarang buah ara, tapi buah ara asli, yang tumbuh dari tanah Desa Awan Bergulir. Dengan langkah tegap yang dibuat-buat untuk menyembunyikan keraguannya sendiri, Pak Rutilius berjalan menuju kebun Bu Puspita, membawa serta gulungan sketsa dan argumen pseudo-ilmiah yang sudah ia siapkan di kepala.
+
+## Buah Ara dan Logika Terbang
+
+Bu Puspita sedang telaten membersihkan gulma di bawah pohon ara favoritnya ketika Pak Rutilius tiba, terengah-engah membawa semangat dan setumpuk kertas. "Bu Puspita, selamat pagi! Saya datang membawa proposal revolusioner yang akan mengubah wajah transportasi antar-dusun kita!" seru Pak Rutilius.
+
+Bu Puspita menegakkan badan, menyeka keringat di dahi dengan punggung tangannya, dan menatap Pak Rutilius dengan tatapan 'apa-lagi-kali-ini'. "Revolusioner, Pak Rutilius? Terakhir kali Bapak bilang begitu, layang-layang 'penyiram otomatis' Bapak malah menyiram kebun Pak Lurah pakai air comberan."
+
+"Ah, itu insiden kecil, masalah kalibrasi," kilah Pak Rutilius, sedikit tersipu. "Tapi kali ini berbeda! Saya butuh bantuan Ibu. Lebih tepatnya, bantuan... buah ara Ibu."
+
+Alis Bu Puspita terangkat sebelah. "Buah ara saya? Untuk apa? Mau Bapak jadikan motif di layang-layang lagi?"
+
+"Bukan motif, Bu! Sebagai komponen fungsional! Sebagai pemberat aerodinamis!" Pak Rutilius membentangkan sketsa Si Daun Ara Raksasa. "Lihat, layang-layang ini butuh keseimbangan alami. Saya yakin, kepadatan unik dan 'energi hayati' dari buah ara akan memberikan stabilitas yang tidak bisa diberikan oleh benda mati!"
+
+Bu Puspita menatap sketsa itu, lalu ke wajah Pak Rutilius, lalu kembali ke pohon-pohon aranya yang damai. Ekspresinya datar. "Pak Rutilius yang terhormat," ujarnya dengan nada sabar yang dipaksakan. "Buah ara itu untuk dimakan. Untuk dibuat selai. Untuk dinikmati kesegarannya. Mereka tumbuh dari tanah, menyerap sinar matahari, bukan untuk digantung di layang-layang lalu diombang-ambingkan angin setinggi menara masjid."
+
+"Tapi ini demi ilmu pengetahuan, Bu! Demi kemajuan desa!" Pak Rutilius mulai mengeluarkan argumennya. Ia berbicara tentang koefisien gesek udara, pusat gravitasi organik, dan bagaimana tekstur kulit ara mungkin berinteraksi dengan mikro-turbulensi udara. Bu Puspita mendengarkan dengan sopan, sesekali mengangguk, meskipun dalam hati ia lebih tertarik mengamati seekor ulat bulu yang sedang merayap di daun ara di dekatnya.
+
+"Jadi, Pak Rutilius," potong Bu Puspita setelah Pak Rutilius selesai dengan penjelasannya yang melibatkan istilah-istilah seperti 'vektor gaya' dan 'momentum angular buah', "Intinya Bapak mau menggantung buah ara saya di mainan terbang Bapak itu?"
+
+"Bukan mainan, Bu! Ini purwarupa sistem kargo udara pedesaan!" protes Pak Rutilius. "Dan bukan sembarang ara. Saya sudah hitung-hitung, berdasarkan bentuk dan perkiraan aliran angin di ketinggian tertentu... saya butuh ara dengan karakteristik yang sangat spesifik. Bentuknya agak... melengkung. Warnanya... mungkin ungu keperakan?" Ia melirik ke arah pohon *Ara Bulan Sabit* satu-satunya di kebun itu.
+
+Mata Bu Puspita menyipit. "Ara Bulan Sabit? Bapak mau pakai buah paling langka dan berharga saya sebagai pemberat layang-layang?" Suaranya meninggi satu oktaf. "Tidak akan! Itu sama saja dengan menggunakan mahkota ratu sebagai ganjal pintu! Absurd!"
+
+Pak Rutilius mencoba membujuk, merayu, bahkan menawarkan barter dengan layang-layang mini berbentuk capung buatannya. Tapi Bu Puspita tetap teguh. Buah ara adalah buah ara, layang-layang adalah layang-layang. Keduanya punya tempat dan fungsi masing-masing, dan tempat buah ara jelas bukan di ketinggian 50 meter, terikat pada seutas benang. Pak Rutilius pulang dengan lesu, Si Daun Ara Raksasa masih teronggok bisu di lapangan.
+
+## Layang-layang Yang Mulai Beropini
+
+Merasa putus asa dan dikejar tenggat waktu Festival Angin Manis yang semakin dekat, Pak Rutilius memutuskan untuk mengabaikan 'perhitungan ilmiah'-nya. Ia membeli sekarung buah ara biasa dari pasar desa (kualitasnya, menurutnya, jauh di bawah standar Bu Puspita) dan mulai mengikatkannya sebagai pemberat pada Si Daun Ara Raksasa.
+
+Hasilnya aneh. Sangat aneh. Layang-layang itu memang terbang, tapi perilakunya semakin ganjil. Ia tidak lagi oleng tak beraturan, tapi seolah-olah memiliki kemauan sendiri. Kadang ia terbang lurus dengan stabil, tapi kemudian tiba-tiba berbelok tajam ke arah kebun Bu Puspita, menarik benangnya kuat-kuat seolah ingin kabur ke sana. Di lain waktu, ia melayang rendah di atas tanah, kertas minyaknya berdesir-desir dengan cara yang tidak biasa, menghasilkan suara yang samar-samar mirip gumaman tidak puas. Suatu sore, saat angin bertiup sangat lembut, Pak Rutilius bersumpah mendengar suara mendesis dari arah layang-layang itu, bunyinya seperti, "Bu... kan... i... ni..."
+
+Narator cerita ini (yaitu saya, yang berusaha keras menjaga netralitas di tengah absurditas ini) harus mengakui, sulit untuk menentukan apakah ini hanya imajinasi Pak Rutilius yang terlalu bersemangat, ataukah Si Daun Ara Raksasa, yang dibuat dengan bentuk organik dan kini dibebani buah organik (meski salah jenis), benar-benar mulai mengembangkan semacam kesadaran rudimenter dan preferensi kuliner. Mungkin angin lembah itu memang membawa serbuk sari aneh tahun ini?
+
+Festival Angin Manis tinggal seminggu lagi. Festival tahunan ini adalah ajang paling ditunggu di Desa Awan Bergulir. Puncaknya adalah lomba layang-layang kargo, di mana peserta harus menerbangkan layang-layang yang mampu membawa beban tertentu (tahun ini ditetapkan sekeranjang anak itik yang baru menetas – jangan tanya kenapa) melintasi lembah menuju tiang penanda di seberang. Hadiahnya? Setahun penuh pasokan gula aren kualitas super dari Koperasi Tani Manis Sejahtera. Pak Rutilius, yang persediaan gula arennya menipis dan sangat membutuhkan pemanis untuk kopi paginya, merasa tekanan semakin berat. Si Daun Ara Raksasa yang rewel ini adalah satu-satunya harapannya.
+
+## Negosiasi Antara Benang dan Akar
+
+Dengan berat hati dan sedikit rasa malu, Pak Rutilius memutuskan untuk mencoba pendekatan terakhir. Kali ini, ia tidak datang sendiri. Ia membawa serta Si Daun Ara Raksasa, yang harus ditarik paksa karena layang-layang itu tampak enggan meninggalkan lapangan, seolah tahu akan dibawa ke mana.
+
+Bu Puspita sedang menyiram pohon *Ara Bulan Sabit* kesayangannya ketika duo aneh itu tiba. Pak Rutilius berdiri canggung, sementara Si Daun Ara Raksasa tergeletak di tanah di belakangnya, kertasnya sedikit lecek, tampak... merajuk?
+
+"Bu Puspita," mulai Pak Rutilius dengan suara pelan. "Saya tahu ini kedengaran gila, tapi... layang-layang saya... dia... dia *menginginkan* Ara Bulan Sabit Ibu."
+
+Bu Puspita meletakkan gembornya. "Menginginkan? Pak Rutilius, itu seonggok kertas dan bambu."
+
+"Saya tidak yakin lagi, Bu," kata Pak Rutilius, tampak lelah. "Sejak saya coba pakai ara biasa, dia jadi aneh. Menarik-narik benang ke arah sini terus. Dan tadi pagi... benangnya bergetar dengan pola tertentu. Saya coba terjemahkan... bunyinya seperti... A... ra... Bu... lan... Sa... bit..."
+
+Tepat saat Pak Rutilius mengucapkan nama itu, angin sepoi-sepoi bertiup, menggerakkan Si Daun Ara Raksasa. Kertasnya berdesir lembut, menghasilkan suara yang memang, jika didengarkan dengan seksama dan sedikit imajinasi, bisa terdengar seperti bisikan nama buah istimewa itu.
+
+Bu Puspita terdiam. Ia menatap layang-layang yang tergeletak itu, lalu ke pohon *Ara Bulan Sabit* miliknya yang buahnya mulai menunjukkan semburat keperakan. Absurditas situasi ini begitu kental hingga hampir bisa dirasakan. Seekor layang-layang menginginkan buah aranya? Ini lebih aneh dari cerita suaminya yang mengaku pernah melihat kunang-kunang bermain catur. Namun, ada sesuatu yang menggelitik rasa penasarannya. Ditambah lagi, tatapan memelas Pak Rutilius (dan entah bagaimana, tatapan 'memelas' dari layang-layang itu sendiri) mulai meluluhkan hatinya.
+
+"Baiklah, Pak Rutilius," kata Bu Puspita akhirnya, membuat Pak Rutilius terlonjak kaget. "Satu buah. Hanya untuk festival. Dengan syarat: buah itu harus kembali ke saya tanpa cacat sedikit pun setelah lomba selesai. Kalau ada lecet atau penyok sedikit saja, Bapak harus menggantinya dengan setahun penuh membantu saya menyiangi gulma di kebun ini."
+
+Pak Rutilius setuju dengan antusias. Ia hampir saja memeluk Bu Puspita saking gembiranya, tapi berhasil menahan diri. Sebuah perjanjian ganjil telah disepakati antara pembuat layang-layang, penjaga kebun ara, dan sebuah layang-layang yang diduga memiliki selera tinggi.
+
+## Festival Angin Manis dan Beban Berharga
+
+Hari Festival Angin Manis tiba. Langit Desa Awan Bergulir penuh warna seperti pasar malam yang tumpah ke angkasa. Layang-layang berbagai bentuk dan ukuran menari-nari ditiup angin: ada yang berbentuk ikan mas raksasa dengan sisik berkilauan, ada yang seperti naga panjang meliuk-liuk, bahkan ada satu yang berbentuk persis seperti replika kantor kepala desa, lengkap dengan jendela-jendela kecil. Suasana riuh rendah oleh sorak-sorai penonton, bunyi peluit panitia, dan tentu saja, suara desau angin yang tak pernah berhenti.
+
+Di tengah keramaian itu, Pak Rutilius dengan hati-hati mempersiapkan Si Daun Ara Raksasa. Ia mengambil satu buah *Ara Bulan Sabit* yang telah dipetik Bu Puspita pagi itu. Buah itu memang istimewa; kulitnya berkilau lembut di bawah sinar matahari pagi, dan bentuk sabitnya sempurna. Dengan benang sutra halus, Pak Rutilius mengikat buah ara itu pada titik persimpangan kerangka bambu utama layang-layang, tepat di 'jantung' Si Daun Ara Raksasa.
+
+Seketika, sesuatu terjadi. Layang-layang yang tadinya tampak lesu itu seolah hidup. Kertasnya menegang, warnanya tampak lebih cerah. Ketika Pak Rutilius mulai mengulur benangnya, Si Daun Ara Raksasa naik ke udara dengan mulus, tanpa oleng sedikit pun. Ia terbang tinggi dengan anggun, jauh melampaui layang-layang lainnya, seolah menemukan keseimbangan sempurna yang selama ini hilang. Bahkan dari bawah, Pak Rutilius merasa layang-layangnya terlihat... puas?
+
+Tibalah saatnya lomba kargo. Sekeranjang anak itik yang tampak sedikit bingung tapi tenang (mungkin karena terhipnotis keanggunan terbang Si Daun Ara Raksasa) diikatkan pada layang-layang. Dengan sedikit tarikan lembut, Pak Rutilius mengarahkan layang-layangnya melintasi lembah. Si Daun Ara Raksasa melaju dengan kecepatan stabil, mengabaikan hembusan angin samping yang membuat layang-layang lain kesulitan. Ia terbang lurus menuju tiang penanda, seolah ditarik oleh kekuatan tak terlihat. Anak-anak itik di keranjang hanya mencicit pelan sesekali, mungkin menikmati pemandangan dari ketinggian.
+
+## Pesan Dari Ketinggian (Yang Agak Lengket)
+
+Pak Rutilius sudah hampir yakin akan kemenangan saat sesuatu yang lebih aneh terjadi. Ketika Si Daun Ara Raksasa mencapai titik tertinggi lintasannya, tepat di atas pusat keramaian festival, *Ara Bulan Sabit* yang terikat padanya mulai bereaksi terhadap sinar matahari dan angin dengan cara yang tak terduga. Buah itu berpendar lebih terang, memancarkan cahaya ungu keperakan yang lembut.
+
+Kemudian, di langit di bawah layang-layang, sebuah proyeksi samar mulai terbentuk. Bukan gambar atau tulisan biasa, melainkan pola-pola geometris rumit yang berkilauan, berubah-ubah bentuk seperti kaléidoskop kosmik. Beberapa penonton yang jeli (dan mungkin memiliki imajinasi yang sama aktifnya dengan Pak Rutilius) menyadari bahwa pola-pola itu tampak seperti... diagram? Atau mungkin instruksi? Seseorang di kerumunan, seorang ibu rumah tangga yang terkenal jago masak, tiba-tiba berseru, "Itu kan... takaran tepung? Dan itu... cara mengaduk?"
+
+Benar saja. Pola-pola itu perlahan-lahan menjadi lebih jelas, menyerupai resep masakan yang sangat tidak biasa. Ada gambar buah ara, tentu saja, tapi juga simbol-simbol aneh yang mungkin mewakili bahan-bahan seperti 'intisari cahaya bulan', 'embun pagi yang disuling', dan 'sejumput tawa angin'. Itu adalah resep selai ara, tapi bukan selai ara biasa. Ini adalah selai ara versi intergalaktik, atau setidaknya, versi antar-dimensi angin.
+
+Setelah menampilkan resep aneh itu selama beberapa menit, Si Daun Ara Raksasa melakukan hal terakhir yang mengejutkan. Dengan gerakan mengayun lembut, ia 'mengirimkan' pesan itu dengan cara yang paling harfiah: dari *Ara Bulan Sabit* yang berpendar, jatuhlah butiran-butiran kecil, seperti biji ara yang sangat mungil, masing-masing terbungkus lapisan tipis zat lengket berwarna keemasan. Biji-biji itu melayang turun seperti hujan gerimis manis dan mendarat di antara para penonton festival.
+
+Pak Rutilius, meskipun sama bingungnya dengan orang lain, berhasil mengendalikan layang-layangnya untuk menyelesaikan lomba dan mendaratkannya dengan selamat (anak-anak itik tampak sedikit lengket tapi tidak terluka). Ia dinyatakan sebagai pemenang lomba kargo, tapi sorak-sorai kemenangan tenggelam oleh kehebohan orang-orang yang berebut mengumpulkan biji-biji lengket misterius dan mendiskusikan resep selai ara surgawi yang baru saja mereka saksikan.
+
+## Konsekuensi Manis dan Sedikit Lengket
+
+Sesuai perjanjian, Pak Rutilius mengembalikan *Ara Bulan Sabit* kepada Bu Puspita. Buah itu sedikit lengket oleh residu keemasan, tapi utuh dan masih memancarkan pendar lembut. Bu Puspita menerimanya dengan perasaan campur aduk antara lega, bingung, dan sejumput rasa bangga yang aneh. Ia membersihkan buah itu dengan hati-hati. Malamnya, didorong rasa penasaran yang tak tertahankan, ia mencoba membuat selai berdasarkan ingatan samar tentang resep yang diproyeksikan di langit, menggunakan sebagian kecil daging *Ara Bulan Sabit* dan bahan-bahan paling mendekati yang bisa ia temukan (ia mengganti 'intisari cahaya bulan' dengan air perasan jeruk bali dan 'tawa angin' dengan sedikit ekstrak vanila). Hasilnya adalah selai ara yang warnanya ungu keperakan, berpendar sangat redup dalam gelap, dan rasanya... sulit dideskripsikan. Seperti campuran antara nostalgia masa kecil, harapan optimis akan masa depan, dan sedikit rasa debu bintang.
+
+Pak Rutilius mendadak terkenal seantero desa, bahkan sampai ke desa-desa tetangga. Bukan hanya sebagai pembuat layang-layang ulung, tapi sebagai "Kurir Resep Kosmik". Ia bahkan dengan jenaka memulai layanan baru bernama "Kite-o-Gram Kuliner", menawarkan jasa menerbangkan layang-layang (meski tanpa jaminan proyeksi resep) untuk mengirim pesan atau hadiah kecil. Gula aren hadiah kemenangannya terasa lebih manis dari biasanya.
+
+Si Daun Ara Raksasa menjadi selebriti lokal. Ia tidak lagi diterbangkan setiap hari, tapi sesekali, pada hari-hari berangin khusus, Pak Rutilius akan menerbangkannya lagi dengan *Ara Bulan Sabit* (Bu Puspita setuju meminjamkannya untuk 'sesi update resep', dengan bayaran sebotol selai ara ajaib). Layang-layang itu kini tampak memiliki preferensi angin tertentu dan akan terbang paling anggun jika angin bertiup dari arah timur laut dengan kecepatan tepat 15 knot.
+
+Desa Awan Bergulir pun menerima takdir barunya sebagai sumber selai ara paling aneh dan paling dicari di jagat raya (atau setidaknya di kecamatan itu). Orang-orang mulai mencoba menanam biji-biji lengket yang jatuh saat festival, meskipun sejauh ini belum ada yang tumbuh menjadi pohon ara penghasil resep. Narator cerita ini masih belum sepenuhnya paham bagaimana seutas benang layang-layang bisa terhubung begitu erat dengan akar pohon ara, tapi di Desa Awan Bergulir, di mana angin selalu lapar dan layang-layang bisa punya opini tentang buah, logika biasa memang seringkali terbang terbawa angin. Yang penting, semuanya berakhir manis, meskipun sedikit lengket.
+
+---
+**Illustration:** "An enormous kite shaped like a slightly wilted, giant green fig leaf soars high in a blue sky over a whimsical village. Tied prominently to the kite's center is a single, crescent-shaped fig glowing with a soft, silvery-purple light. Below the kite, shimmering, translucent geometric patterns resembling abstract recipe instructions float in the air above a crowd of amazed villagers wearing colorful traditional Indonesian attire at a bustling festival ground."

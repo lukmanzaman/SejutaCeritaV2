@@ -1,0 +1,40 @@
+# Senggolan Elektrik Para Pengerat
+
+## Mengenai Peraturan dan Hewan Pengerat yang Tak Terduga
+
+Taman Hiburan "Gembira Ria Selalu Ceria" (nama yang dipilih oleh komite pemasaran yang jelas-jelas dibayar per kata) bukanlah tempat yang akan Anda temukan di brosur pariwisata gemerlap. Catnya sedikit mengelupas di sana-sini, musik kalengannya terdengar seperti dimainkan melalui saringan teh bekas, dan atraksi utamanya, "Senggol Gembira"—serangkaian mobil bemper yang tampak lelah—memiliki reputasi lebih karena sengatan listrik statisnya daripada kesenangannya. Mengawasi semua kelesuan terorganisir ini adalah Barnaby Botton, manajer taman, seorang pria yang keyakinannya pada kekuatan laminasi hanya dilampaui oleh ketidakmampuannya memahami mengapa orang tidak membaca peraturan dengan saksama.
+
+Peraturan adalah jangkar Barnaby di lautan ketidakpastian kehidupan taman hiburan. Ada peraturan untuk tinggi minimal, peraturan untuk tinggi maksimal (yang anehnya hanya berlaku pada hari Selasa ketiga setiap bulan ganjil), peraturan tentang jenis alas kaki yang dapat diterima di Kincir Ria (sandal jepit dilarang keras, kecuali disertai surat keterangan dokter yang menyatakan kondisi kaki kronis), dan tentu saja, peraturan yang sangat spesifik mengenai konsumsi makanan dan minuman di wahana Senggol Gembira. Peraturan 11-C, Sub-bagian 4a, dengan jelas menyatakan: "Dilarang membawa makanan atau minuman ke dalam area wahana Senggol Gembira, termasuk namun tidak terbatas pada: popcorn, permen kapas, minuman bersoda dalam kemasan apa pun, dan/atau kacang-kacangan yang diperoleh dari sumber tidak resmi taman." Barnaby sangat bangga dengan klausul kacang-kacangan itu; itu ditambahkan setelah insiden tahun lalu yang melibatkan seorang pengunjung dan sekantong pistachio.
+
+Hari itu berjalan seperti biasa—artinya, sedikit membosankan dan diwarnai aroma samar minyak mesin yang terlalu panas. Pengunjung datang dan pergi, beberapa tampak agak kecewa, yang lain hanya lega karena selamat dari wahana Cangkir Muter tanpa muntah. Lalu, sekitar pukul 14:37 (Barnaby selalu mencatat waktu insiden dengan presisi obsesif), anomali pertama terjadi di arena Senggol Gembira.
+
+## Observasi Awal Terhadap Fenomena Tupai
+
+Agnes Periwinkle, seorang wanita paruh baya yang hanya ingin sedikit kesenangan nostalgia sebelum jadwal minum teh sorenya, sedang mengemudikan mobil bemper berwarna biru pudar dengan semangat yang dipaksakan. Tiba-tiba, sebuah tupai—makhluk kecil berbulu coklat yang biasanya sibuk mengubur kacang di petak bunga dekat pintu masuk—terlihat berlari gesit di sepanjang pagar pembatas arena. Ini tidak biasa, tetapi tidak sepenuhnya di luar ranah kemungkinan. Namun, yang terjadi selanjutnya *adalah* di luar ranah kemungkinan, setidaknya menurut pemahaman Barnaby tentang fisika dan perilaku hewan pengerat standar.
+
+Tupai itu, dengan kelincahan yang biasanya diasosiasikan dengan ninja atau akuntan yang menghindari auditor pajak, melompat ke kap mobil bemper merah yang kosong di dekatnya. Ia kemudian tampak... memanipulasi sesuatu di dekat kolom kemudi dengan cakarnya yang kecil. Beberapa detik kemudian, mobil bemper merah itu tersentak hidup dan mulai bergerak perlahan, tanpa pengemudi manusia. Barnaby, yang mengamati dari bilik kontrolnya, mengedipkan mata. Mungkin dia kurang tidur. Mungkin kopi paginya terlalu encer.
+
+Namun, sebelum Barnaby bisa merasionalisasi kejadian itu sebagai halusinasi akibat kelelahan, tupai kedua muncul. Dan ketiga. Dan keempat. Dalam beberapa menit, arena Senggol Gembira bukan lagi sekadar tempat tabrakan antarmanusia yang kikuk; itu telah menjadi medan pertempuran strategis yang dikendalikan oleh skuadron hewan pengerat yang terkoordinasi secara membingungkan.
+
+## Eskalasi Taktis dan Kebingungan Birokratis
+
+Para tupai bekerja dengan efisiensi yang menakutkan. Beberapa melompat ke mobil yang sedang dikendarai pengunjung, menjatuhkan biji ek (jelas melanggar Peraturan 11-C, Sub-bagian 4a!) ke pedal gas pada saat-saat strategis, menyebabkan lonjakan kecepatan yang tak terduga. Yang lain tampak menarik-narik setir, mengarahkan mobil ke jalur tabrakan yang rumit. Agnes Periwinkle mendapati dirinya berputar tak terkendali setelah seekor tupai menggunakan ekornya yang lebat untuk menyapu setirnya. Mobil lain bertabrakan dengan presisi yang hampir baletis, seolah-olah mengikuti koreografi yang tak terlihat.
+
+Barnaby panik. Dia meraih manual operasionalnya, setebal batu bata dan sama-sama menghiburnya. Dia membolak-balik halaman dengan jari gemetar. Bab tentang "Kerusakan Mekanis"? Ada. Bab tentang "Prosedur Evakuasi Darurat"? Ada. Bab tentang "Pengunjung Mabuk Berusaha Mengendarai Mobil Bumper Mundur Sambil Menyanyikan Lagu Kebangsaan"? Anehnya, ada. Tapi tidak ada satu pun bagian, sub-bagian, atau bahkan catatan kaki tentang "Invasi Tupai Terkoordinasi yang Mengambil Alih Wahana Secara Taktis." Ini adalah kelalaian yang mengerikan dalam perencanaan.
+
+Dia mencoba menggunakan pengeras suara. "Perhatian," suaranya bergetar sedikit. "Kepada... eh... para tupai... Anda melanggar Peraturan Taman Hiburan pasal... eh..." Dia terdiam. Tidak ada pasal untuk ini. Para tupai, tentu saja, mengabaikannya. Seekor tupai bahkan tampak sejenak berhenti dari tugasnya mengutak-atik kabel di bawah salah satu mobil, menatap bilik kontrol dengan ekspresi yang hanya bisa digambarkan sebagai penghinaan berbulu, sebelum kembali bekerja.
+
+Kekacauan mencapai puncaknya ketika para tupai, dalam manuver terakhir yang brilian, berhasil menggiring semua mobil bemper—baik yang berawak maupun yang kosong—ke tengah arena. Mereka bertabrakan dalam tumpukan logam dan percikan api yang berantakan. Di puncak tumpukan itu, seekor tupai—mungkin sang pemimpin, pikir Barnaby dengan ngeri—berdiri tegak, mengangkat sebuah konektor kabel kecil yang tampak penting, seolah-olah itu adalah piala kemenangan.
+
+## Resolusi yang Tidak Memuaskan dan Catatan Kaki Baru
+
+Dan kemudian, secepat mereka datang, para tupai menghilang. Mereka melompat dari tumpukan mobil, berlari melintasi arena, memanjat pagar, dan lenyap ke semak-semak, meninggalkan Barnaby, Agnes yang terguncang, beberapa pengunjung lain yang bingung, dan tumpukan mobil bemper yang rusak parah.
+
+Di atas panel kontrol yang sekarang sunyi, tergeletak sebuah kacang kenari yang telah dikupas dengan rapi. Apakah ini pesan? Sebuah peringatan? Sebuah ejekan? Barnaby tidak tahu. Yang dia tahu hanyalah bahwa dia perlu membuat peraturan baru. Sesuatu yang sangat spesifik. Sesuatu yang dilaminasi dengan sangat baik.
+
+"Pasal 17," gumamnya pada dirinya sendiri sambil meraih pena. "Sub-bagian Q: Partisipasi aktif oleh fauna lokal, khususnya dari ordo Rodentia, dalam pengoperasian wahana mekanis dilarang keras tanpa persetujuan tertulis sebelumnya dari setidaknya tiga departemen komite taman yang berbeda, dan hanya jika hewan pengerat tersebut dapat memberikan bukti asuransi tanggung gugat yang memadai." Ya, itu terdengar cukup komprehensif. Mungkin perlu ditambahkan klausul tentang biji ek.
+
+Agnes Periwinkle hanya ingin uangnya kembali dan secangkir teh yang sangat kuat. Dia tidak peduli tentang peraturan atau tupai atau mengapa mereka tampak begitu tertarik pada konektor kabel. Dia hanya tahu bahwa hari nostalgia di taman hiburan telah berubah menjadi sesuatu yang jauh lebih aneh, dan mungkin sedikit lebih menarik, daripada yang pernah dia bayangkan. Dan di suatu tempat di bawah arena Senggol Gembira, mungkin ada plot tersembunyi untuk kacang terbaik di taman itu, sebuah plot yang baru saja berhasil dipertahankan dengan cara yang paling tidak terduga.
+
+---
+**Illustration:** "A chaotic scene inside a run-down bumper car arena. Several vintage bumper cars are piled in the center, sparking slightly. A single squirrel stands triumphantly atop the pile, holding a small, greasy machine part like a trophy. Other squirrels are seen scrambling away over the arena barriers. In the background, a flustered park manager in a slightly-too-small uniform consults a thick, laminated rulebook with a look of utter bewilderment. The overall style is cartoonish, absurd, and slightly grimy."

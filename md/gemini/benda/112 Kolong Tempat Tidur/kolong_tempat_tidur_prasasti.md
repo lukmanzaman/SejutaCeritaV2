@@ -1,0 +1,32 @@
+# Batu Bertuah Bawah Ranjang
+
+## Ekspedisi di Alam Debu
+
+Reginald Buttercup bukanlah orang yang mudah terkesan oleh hal-hal remeh seperti penemuan benua baru atau teori fisika kuantum yang merevolusi pemahaman kita tentang alam semesta. Tidak, ambisi Reginald jauh lebih… spesifik. Dia adalah seorang pakar, mungkin satu-satunya di dunia, dalam bidang taksonomi debu rumah tangga. Baginya, gumpalan serat kelabu yang bersembunyi di sudut-sudut terlupakan bukanlah sekadar kotoran, melainkan ekosistem miniatur yang menyimpan sejarah bisu sebuah hunian. Dan laboratorium utamanya? Kolong tempat tidurnya.
+
+Kolong tempat tidur Reginald adalah sebuah lanskap yang epik dalam skala mikroskopis. Di sana, terdapat ‘Pegunungan Serat Karpet’, ‘Lembah Rambut Rontok’, dan ‘Danau Tungau Mati’ yang luas. Selama bertahun-tahun, Reginald telah memetakan wilayah ini dengan ketelitian seorang kartografer kerajaan, menggunakan peralatan canggih hasil modifikasi sendiri: sebuah penyedot debu mini dengan ujung selang yang dilengkapi kamera endoskopi dan penjepit presisi yang dioperasikan dengan remote control Wii bekas. Oh, dan jangan lupakan lemari es di dapurnya, sebuah artefak peninggalan era Perang Dingin yang memiliki kebiasaan membekukan isinya menjadi bongkahan es Antartika mini setiap dua minggu sekali, sebuah fakta yang tampak tidak relevan saat ini, namun seperti halnya debu, ketidakrelevanan seringkali hanya masalah perspektif.
+
+Suatu Selasa sore yang cerah, saat sedang melakukan survei rutin di ‘Kawasan Perbatasan Kaus Kaki Hilang’, kamera endoskopi Reginald menangkap anomali. Di antara gumpalan debu yang menyerupai awan kumulonimbus skala kecil, tampak sebuah pola yang tidak biasa. Bukan sekadar kumpulan debu acak, melainkan seperti… tulisan. Reginald menahan napas, jantungnya berdegup kencang menggetarkan debu-debu halus di sekitarnya. Dengan tangan gemetar (yang sedikit menyulitkan pengoperasian remote Wii), dia mengarahkan penjepit presisi ke objek tersebut.
+
+## Prasasti dari Zaman Kapuk Bocor
+
+Setelah perjuangan heroik melawan seekor laba-laba berukuran sedang yang tampaknya menganggap objek itu sebagai miliknya, Reginald berhasil mengangkat penemuannya. Itu adalah sebuah lempengan batu pipih, tidak lebih besar dari sabun batangan, berwarna abu-abu kusam. Permukaannya terukir dengan simbol-simbol aneh yang tampak kuno dan penuh makna. Sebuah prasasti! Di kolong tempat tidurnya!
+
+Reginald, dengan napas tersengal oleh debu dan kegembiraan, membawa artefak itu ke meja kerjanya (yang juga merupakan meja makannya, meja setrikanya, dan kadang-kadang, alas tidurnya saat dia terlalu lelah merangkak kembali ke ranjang). Dia membersihkannya dengan sikat gigi bekas yang lembut, memperlihatkan ukiran-ukiran itu dengan lebih jelas. Simbol-simbol itu tidak menyerupai aksara mana pun yang pernah ia lihat. Bukan Sansekerta, bukan Hieroglif, apalagi Klingon. Ini jelas sesuatu yang lebih tua, lebih fundamental. Mungkin peninggalan peradaban pra-manusia yang mendiami apartemen ini sebelum disewakan?
+
+Selama berhari-hari, Reginald terobsesi. Dia membandingkan simbol-simbol itu dengan pola retakan di langit-langit, bentuk noda kopi di taplak meja, bahkan konstelasi bintang yang terlihat dari jendela kamar mandinya yang berembun. Dia berkonsultasi dengan forum-forum online yang paling obscur: "Pecinta Kode Rahasia Bawah Tanah", "Grup Studi Pola Jamur Dinding", dan "Komunitas Dekripsi Resep Nenek yang Sulit Dibaca". Tak ada hasil. Prasasti itu tetap menjadi misteri yang membisu. Dia mulai curiga, mungkinkah ini pesan dari leluhur debu itu sendiri? Sebuah nubuat yang terukir oleh entitas mikroskopis?
+
+## Wahyu Kulkas dan Kebijaksanaan Kuno
+
+Pada hari kelima pencariannya, ketika lemari es di dapur mulai mengeluarkan suara gemuruh pertanda pembekuan total akan segera terjadi, Reginald mengalami pencerahan. Dia sedang menatap salah satu simbol – sebuah garis bergelombang di atas tiga titik – ketika dia secara tidak sengaja menyenggol kalender di mejanya. Tanggal 15. Hari di mana dia biasanya, dengan enggan, mencabut paksa steker kulkas dan menunggu es mencair sambil mengumpat pelan.
+
+Tiba-tiba, segalanya menjadi jelas. Garis bergelombang itu… bukankah mirip simbol bunga es di tombol termostat kulkas? Dan tiga titik itu… mungkin mewakili siklus tiga mingguan? Dia buru-buru mencocokkan simbol-simbol lain dengan ikon-ikon samar pada manual kulkas tua yang dia temukan terselip di belakang laci peralatan makan. Cocok! Semuanya cocok!
+
+Prasasti kuno dari kolong tempat tidurnya, artefak misterius yang dia yakini menyimpan kunci rahasia alam semesta, ternyata berbunyi: "PERIKSA KULKAS. SAATNYA DEFROST LAGI, BODOH."
+
+Ada jeda panjang yang hanya diisi oleh suara gemuruh kulkas dan detak jantung Reginald yang kembali normal. Kekecewaan? Sedikit. Tapi kemudian, sebuah kesadaran baru menyelimutinya. Ini bukan sekadar instruksi perawatan alat rumah tangga. Ini adalah kebijaksanaan kuno! Sebuah pengingat abadi, diukir di batu agar tak lekang oleh waktu (atau tungau), tentang tugas domestik yang paling sering dilupakan umat manusia. Siapa pun yang mengukir ini – mungkin penyewa sebelumnya yang sama pelupanya dengan Reginald – telah meninggalkan warisan yang benar-benar praktis.
+
+Dengan rasa hormat yang baru ditemukan, Reginald meletakkan kembali prasasti itu ke tempatnya semula di kolong tempat tidur, di antara sejarah debu dan kaus kaki yang hilang. Dia kini memandang wilayah itu bukan hanya sebagai laboratorium, tetapi juga sebagai kuil kebijaksanaan sehari-hari. Dia mungkin tidak menemukan Atlantis, tetapi dia telah menemukan pengingat abadi untuk mencairkan bunga es. Dan dalam dunia Reginald Buttercup, itu adalah penemuan yang jauh lebih berguna. Dia bahkan mulai mempertimbangkan untuk menulis makalah ilmiah tentang "Epigrafi Elektromekanis dalam Konteks Domestik Prasejarah".
+
+---
+**Illustration:** "A slightly disheveled man wearing thick glasses, Reginald Buttercup, lying half under a messy bed. He's peering intently through a jury-rigged vacuum cleaner hose that has a tiny camera taped to the end, aimed at a small, soap-sized stone tablet covered in crude, cryptic symbols resting amongst enormous dust bunnies. One hand nervously clutches a dusty Wii remote. The scene is illuminated by the beam from the vacuum-camera contraption, giving it a mock-dramatic archaeological feel. Visible in the background, slightly out of focus, is an ancient-looking refrigerator covered in frost."

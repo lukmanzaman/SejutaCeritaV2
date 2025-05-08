@@ -1,0 +1,40 @@
+# Hikayat Lentera Manis Kembang Sore
+
+## Desa yang Sedikit Terlalu Terang dan Agak Renyah
+
+Di peta mana pun yang waras, Desa Kembang Sore mungkin hanya akan ditandai sebagai titik kecil yang tidak signifikan, terjepit di antara perkebunan karet yang monoton dan sungai yang alirannya tampak ragu-ragu. Namun, bagi penghuninya, Kembang Sore adalah pusat alam semesta, sebuah episentrum budaya yang berputar pada dua pilar peradaban yang tak tergoyahkan: lampion kertas dan kue macaron. Mengapa kombinasi spesifik ini? Tidak ada yang benar-benar tahu, dan bertanya dianggap tidak sopan, setara dengan mempertanyakan hukum gravitasi atau manfaat sarapan pagi.
+
+Setiap tahun, desa ini menyelenggarakan Festival Cahaya Renyah, sebuah perayaan di mana puncak kreativitas lampion bertemu dengan obsesi kolektif terhadap kue mungil berwarna pastel asal Prancis itu. Kompetisi lampion adalah acara utamanya, sebuah ajang adu gengsi yang aturannya lebih rumit daripada diagram sirkuit pesawat ruang angkasa dan sama membingungkannya. Dan tahun ini, awan gelap (secara metaforis, tentu saja, cuacanya cerah membosankan seperti biasa) menggantung di atas persiapan festival. Lampion Macaron Agung – mahakarya tahun lalu, sebuah konstruksi bambu dan kertas rumit yang secara misterius selalu beraroma badam panggang – telah lenyap. Hilang. Raib. Menguap seperti embun pagi di atas kue meringue yang terlalu lama dipanggang.
+
+## Sang Pustakawan Alergi dan Misteri Kertas Pastel
+
+Di tengah kepanikan komunal yang dimaniskan oleh aroma gula bubuk ini, tersebutlah Bambang Sutrisno. Bambang adalah pria dengan eksistensi ganda: separuh waktunya dihabiskan di perpustakaan desa yang sepi, menata buku-buku yang jarang dipinjam, dan separuh lainnya dihabiskan sebagai pembuat lampion amatir yang antusiasmenya jauh melampaui bakatnya. Ada satu lagi aspek penting dalam hidup Bambang: dia alergi parah terhadap badam. Sangat parah, sampai-sampai berada dalam radius lima meter dari macaron standar bisa memicu serangan bersin dahsyat yang mampu menggoyahkan rak buku terkuat sekalipun.
+
+Tentu saja, dalam putaran takdir yang hanya bisa dirancang oleh komite perencanaan yang sedikit mabuk, Ibu Ratmi, ketua panitia festival yang tatapannya setajam pisau palet dan obsesinya pada gradasi warna macaron mencapai tingkat klinis, menunjuk Bambang sebagai penyelidik utama kasus hilangnya Lampion Macaron Agung. Logikanya? "Kau satu-satunya yang tidak terlihat sibuk mengunyah, Bambang. Dan perpustakaan sepi, kan? Banyak waktu luang."
+
+Bambang, yang saat itu sedang berusaha keras merakit lampion berbentuk kelinci sambil menahan napas agar tidak menghirup partikel badam dari toko kue Bu Ningsih di seberang jalan, hanya bisa mengangguk pasrah. Penyelidikan pertamanya adalah mewawancarai Pak Bejo, penjaga malam desa yang jam biologisnya tampaknya sinkron dengan kelelawar nokturnal. Kesaksian Pak Bejo, seperti biasa, adalah campuran antara fakta, fiksi, dan sesuatu yang mungkin berasal dari mimpi demam. "Saya lihat, Nak Bambang," katanya dengan mata setengah terpejam, "cahaya... cahaya berjalan... bentuknya seperti... seperti kacang almond raksasa yang bersinar!"
+
+Bambang mencatatnya dengan enggan. Petunjuk berikutnya lebih konkret, meski sama anehnya: secarik kertas lampion berwarna *lilac* pucat ditemukan di dekat tempat lampion agung itu terakhir terlihat. Warnanya sangat spesifik, warna yang hanya bisa dicapai dengan tujuh lapis pewarna nabati dan doa khusyuk kepada dewi pelindung kue kering. Sementara itu, Gerombolan Pecinta Macaron Desa (GPMD), sebuah kelompok militan bersenjatakan kotak-kotak macaron, mulai menyebarkan teori liar. "Ini pasti ulah kolektor kue antarplanet!" seru ketua GPMD sambil menjejalkan macaron rasa *pistachio* ke mulutnya. "Mereka mengincar teknologi lampion beraroma kita!"
+
+Di tengah kekacauan ini, saat sedang merapikan bagian "Hobi dan Kerajinan Tangan" di perpustakaan, Bambang menemukan sesuatu yang aneh. Terselip di dalam buku berjudul "Seni Melipat Kertas Lampion Tingkat Lanjut: Edisi Revisi Ketujuh Belas", sebuah buku yang sampulnya lebih berdebu daripada artefak kuno, ada selembar kertas usang. Isinya bukan diagram lipatan, melainkan resep. Resep macaron. Tapi bukan sembarang resep. Judulnya tertulis dengan tinta yang memudar: "Macaron Istimewa Kakek Buyut: Tanpa Badam Sama Sekali!"
+
+## Kebenaran yang Agak Pudar dan Sedikit Memalukan
+
+Malam puncak festival tiba. Udara dipenuhi aroma gula, kertas yang sedikit terbakar, dan kepanikan laten. Bambang, membawa lampion kelincinya yang agak miring ke satu sisi, merasa pusing – entah karena alergi atau absurditas situasi. Tiba-tiba, matanya tertuju pada kertas *lilac* pucat yang ditemukannya. Warna itu... familier. Sangat familier. Dia menunduk melihat lampion kelincinya. Ya Tuhan. Itu warna yang sama persis. Dalam ketergesaannya, dia tidak sengaja menggunakan gulungan kertas *lilac* edisi terbatas milik Ibu Ratmi yang disimpannya untuk "proyek khusus".
+
+Pada saat yang hampir bersamaan, Pak Bejo, yang terbangun oleh keriuhan, menunjuk Bambang dengan jari gemetar. "Itu dia! Cahaya berjalan berbentuk almond! Tapi sekarang jadi kelinci!"
+
+Semua mata tertuju pada Bambang, lalu pada Ibu Ratmi, yang wajahnya kini semerah macaron rasa *raspberry*. Terpojok, Ibu Ratmi akhirnya mengaku. Lampion Macaron Agung tidak hilang. Ia hanya... disembunyikan sementara. "Warnanya," bisik Ibu Ratmi, suaranya bergetar karena malu, "sudah sedikit pudar. Tidak sesuai lagi dengan *Pantone Chart of Macaron Perfection* edisi terbaru! Saya hanya ingin menggantinya diam-diam sebelum ada yang sadar!"
+
+Kebenaran tentang resep macaron tanpa badam juga terungkap. Pendiri desa, Kakek Buyut Hardjo, ternyata juga seorang penderita alergi badam yang parah. Resep itu adalah warisan tersembunyi, sebuah rahasia yang sengaja dikubur oleh generasi penerus yang lebih menyukai rasa otentik (dan lebih mahal) dari badam impor. GPMD tampak sangat terpukul.
+
+## Epilog yang Manis Tanpa Kacang
+
+Anehnya, di tengah semua pengakuan dan kekecewaan, lampion kelinci Bambang yang sederhana dan sedikit penyok itu memenangkan hadiah utama. Juri tamu dari kota besar, seorang kritikus seni kuliner yang tampak sama bingungnya dengan semua orang, memujinya sebagai "sebuah pernyataan mendalam tentang kerapuhan eksistensi dalam masyarakat konsumeris, dibalut ironi visual yang menggugah." Bambang tidak yakin apa artinya itu, tapi piala berbentuk macaron emas (imitasi, tentu saja) terasa cukup berat di tangannya.
+
+Desa Kembang Sore, dalam kebijaksanaannya yang sering kali muncul secara tak terduga, memutuskan untuk mengubah tragedi kecil ini menjadi perayaan baru: "Hari Lampion Harmonis & Macaron Toleran Alergi". Ibu Ratmi ditugaskan membuat *chart* warna baru yang mengakomodasi resep tanpa badam. Pak Bejo diberi penghargaan khusus "Saksi Mata Paling Imajinatif".
+
+Bambang kembali ke perpustakaan keesokan harinya, meletakkan piala macaron emas di sebelah kamus tebal. Dia memandang ke luar jendela, ke arah balai desa di mana lampion kelincinya kini tergantung, sedikit miring, diterangi cahaya pagi. Semua keributan ini dimulai karena dia hanya ingin membuat lampion kelinci. Sungguh, alam semesta bekerja dengan cara yang aneh, sering kali melibatkan terlalu banyak gula dan kesalahpahaman tingkat tinggi. Tapi setidaknya, pikirnya sambil memastikan tidak ada remah kue di dekat buku filsafat, macaron tanpa badam itu rasanya tidak terlalu buruk. Cukup renyah, tanpa ancaman bersin yang mematikan. Mungkin Kakek Buyut Hardjo memang punya ide yang benar sejak awal.
+
+---
+**Illustration:** "A slightly bewildered man wearing a librarian's vest and thick glasses, holding a lopsided paper lantern shaped like a rabbit, stands amidst a chaotic village festival scene. Around him, eccentric villagers argue over Pantone color charts featuring macarons, while a sleepy night watchman points accusingly at the rabbit lantern. In the background, a giant, slightly faded lantern labeled 'Agung' peeks out from behind a curtain. The overall style is quirky, colourful, and absurd."

@@ -1,0 +1,42 @@
+# Insiden Jaket Cokelat di Pesta Ria yang Agak Lengket
+
+## Sebuah Akuisisi Garmen yang Kurang Dipertimbangkan
+
+Barnaby Buttercup bukanlah tipe orang yang sengaja mencari petualangan. Petualangan, menurut definisinya yang sangat hati-hati, melibatkan kemungkinan terjadinya hal-hal yang tidak terduga, dan Barnaby sangat menghargai keterdugaan. Rutinitas paginya melibatkan penghitungan jumlah helai sereal dalam mangkuknya (selalu 147, plus minus tiga untuk variasi statistik yang dapat diterima) dan memastikan tali sepatunya disimpul dengan sudut presisi 45 derajat. Namun, pada suatu Selasa pagi yang cerah dan sama sekali tidak mencurigakan, rutinitasnya terganggu oleh penemuan sebuah toko barang bekas baru yang muncul entah dari mana di antara toko roti langganannya dan kantor pos yang selalu kehabisan perangko.
+
+Didorong oleh impuls yang sangat tidak seperti dirinya (yang kemudian ia salahkan pada kadar gula darah yang sedikit di bawah rata-rata akibat hanya memakan 146 helai sereal), Barnaby masuk. Di sanalah ia menemukannya: sebuah jaket. Jaket itu berwarna cokelat. Bukan cokelat yang elegan seperti kayu mahoni atau cokelat yang menenangkan seperti secangkir kakao panas. Ini adalah cokelat yang tampaknya tidak bisa memutuskan apakah ia ingin menjadi warna lumpur setelah hujan atau warna puding karamel yang sedikit gosong. Harganya murah secara mencurigakan, dan satu-satunya fitur mencolok adalah sebuah kancing yang hilang di dekat kerah, meninggalkan bekas benang yang tampak seperti alis terangkat karena heran. Tanpa banyak berpikir (lagi-lagi, gula darah), Barnaby membelinya. Itu adalah kesalahan pertama dari serangkaian panjang kesalahan yang akan mewarnai (dengan warna cokelat aneh) sisa harinya.
+
+## Karnaval Tahunan dan Anomali Statistik
+
+Hari itu juga merupakan hari Karnaval Kegembiraan yang Meragukan, acara tahunan kota yang terkenal karena tiga hal: wahana bianglala yang berderit dengan nada mengancam, penjual gula kapas yang proporsi gulanya 99% terhadap kapasnya, dan kecenderungan umum untuk membuat orang merasa sedikit mual tetapi tetap bersenang-senang dengan cara yang membingungkan. Barnaby, dengan jaket barunya yang terasa sedikit gatal di bagian punggung, memutuskan untuk menghadirinya. Ini adalah keputusan kedua yang akan segera disesalinya.
+
+Keanehan dimulai di stan lempar gelang. Barnaby, yang koordinasi tangan-matanya setara dengan kucing yang mencoba merajut, biasanya hanya berhasil melempar gelang ke kaki operator stan atau ke kerumunan penonton yang tidak menaruh curiga. Tapi hari ini, dengan jaket cokelat itu terpasang di bahunya, setiap gelang yang dilemparkannya melayang di udara dengan keanggunan balerina yang tak terduga dan mendarat dengan sempurna di leher botol. Ia memenangkan hadiah. Bukan satu, tapi dua belas kali berturut-turut. Hadiahnya? Sekumpulan patung porselen kecil berbentuk tupai mengenakan topi fedora, satu set pembuka surat antik yang semuanya tumpul, dan persediaan seumur hidup saus tomat rasa stroberi. Operator stan, seorang pria bernama Gary yang wajahnya menunjukkan ekspresi kebosanan permanen, hanya mengangkat bahu. "Statistik memang aneh hari ini," gumamnya, sebelum kembali membaca pamflet tentang manfaat investasi pada peternakan ubur-ubur.
+
+## Daya Tarik Fauna dan Nubuat yang Meresahkan
+
+Masalah tidak berhenti di situ. Saat Barnaby berjalan melewati area *petting zoo* (yang lebih mirip area 'tolong-jangan-digigit-oleh-hewan-yang-tampak-agak-stres'), seekor llama bernama Leopold, yang biasanya dikenal karena sikap apatisnya yang mendalam, tiba-tiba menunjukkan minat yang luar biasa pada jaket Barnaby. Llama itu mulai mengikutinya, matanya yang besar menatap jaket cokelat itu dengan intensitas yang biasanya hanya diperuntukkan bagi seikat rumput alfalfa segar. Leopold bahkan mencoba beberapa kali untuk mengunyah kerah jaket, tepat di tempat kancing yang hilang. Barnaby mencoba menghindar, tetapi Leopold terbukti gesit secara mengejutkan untuk seekor hewan yang sebagian besar waktunya dihabiskan untuk merenungkan makna eksistensi sambil mengunyah.
+
+Situasi menjadi semakin aneh ketika seorang wanita tua dengan sapu di tangan (Barnaby curiga dia adalah petugas kebersihan yang sedang istirahat) tiba-tiba mencegatnya. "Jaket itu..." desisnya, matanya menyipit. "Kancingnya... oh, konsekuensinya! Alpaka tidak akan senang!"
+"Tapi itu llama," koreksi Barnaby, merasa perlu mempertahankan akurasi zoologi bahkan di tengah kepanikan yang meningkat.
+Wanita itu mendengus. "Llama, alpaka, semua sama saja kalau sudah menyangkut takdir dan serat wol. Hati-hati dengan seratnya, Nak. Seratnya tahu." Lalu ia kembali menyapu debu imajiner dengan semangat baru.
+
+## Eskalasi Kekacauan dan Teori Konspirasi Garmen
+
+Barnaby mulai panik. Jelas ada sesuatu yang salah dengan jaket ini. Itu pasti terkutuk, atau mungkin berhantu oleh roh penjahit yang frustrasi. Dia mencoba melepasnya, menyelipkannya di bawah lengannya. Seketika, awan gelap kecil terbentuk tepat di atas kepalanya dan mulai menurunkan hujan es seukuran kacang polong. Hanya di atas kepalanya. Orang-orang di sekitarnya menatap, tetapi tampaknya menganggap itu sebagai bagian dari atraksi karnaval yang baru dan agak menyedihkan. Dengan putus asa, Barnaby memakai jaket itu lagi. Hujan es berhenti. Leopold si llama kembali mendekat, mengeluarkan suara dengungan puas.
+
+Di stan berikutnya, seorang pria yang menjual "udara segar pegunungan dalam kaleng" (harga diskon jika Anda membeli tiga) menatap jaket Barnaby. "Ah, Jaket Ketenaran Sementara!" serunya. "Saya dengar itu membawa keberuntungan acak dan perhatian hewan berkuku belah yang tidak diinginkan. Legendaris!"
+"Legendaris?" tanya Barnaby, ngeri.
+"Tentu saja! Dulu milik Kazimierz Hebat, penjinak kutu sirkus paling terkenal di Eropa Timur pada tahun 1973. Ada insiden dengan seember larutan pemikat kutu dan seekor alpaka yang sangat ingin tahu di belakang panggung sirkus di Praha. Jaket itu tidak pernah sama lagi." Pria itu mengedip. "Atau mungkin saya mengarang cerita itu. Sulit mengingatnya akhir-akhir ini. Mau beli udara kalengan?"
+
+## Resolusi yang Tidak Memuaskan Secara Dramatis
+
+Akhirnya, Barnaby tidak tahan lagi. Dia harus menyingkirkan jaket ini. Di sudut terjauh karnaval, dekat tempat sampah yang meluap dengan kotak popcorn kosong dan harapan yang pupus, dia melihat Leopold si llama sedang mencoba membuka kunci sepeda dengan giginya. Dengan tekad bulat, Barnaby mendekat.
+"Leopold," katanya dengan sungguh-sungguh, "Saya rasa ini milikmu."
+Dia melepas jaket cokelat itu dan dengan hati-hati menyampirkannya di punggung llama. Leopold berhenti mengunyah sepeda. Ia menatap jaket itu, lalu menatap Barnaby. Kemudian, dengan anggukan kepala yang tampak hampir seperti ucapan terima kasih, ia mulai mengunyah lengan jaket dengan penuh semangat.
+
+Anehnya, dunia tidak berakhir. Tidak ada ledakan energi psikis. Tidak ada portal ke dimensi lain yang terbuka di tempat sampah. Hanya Barnaby, berdiri di sana tanpa jaket, merasa sedikit kedinginan dan sangat bingung. Awan hujan es kecilnya telah menghilang. Gary si operator stan lempar gelang melambai dari kejauhan, tampaknya lega karena anomali statistiknya telah berakhir. Wanita tua dengan sapu memberinya acungan jempol samar sebelum menghilang di balik wahana cangkir berputar.
+
+Barnaby berjalan pulang, sedikit basah, sedikit lelah, dan diikuti oleh seekor tupai yang tampaknya tertarik pada bau samar larutan pemikat kutu (atau mungkin hanya saus tomat rasa stroberi) yang masih menempel di celananya. Dia tidak mendapatkan pencerahan besar. Dia tidak memecahkan misteri kosmik. Dia hanya mengalami hari yang sangat, sangat aneh, kemungkinan besar karena kombinasi gula darah rendah, jaket bekas yang meragukan, dan hukum probabilitas yang sedang ingin bermain-main. Dan entah kenapa, itu terasa hampir... normal.
+
+---
+**Illustration:** "A slightly bewildered man in ordinary clothes standing in the middle of a chaotic carnival, being followed closely by a smug-looking llama wearing a slightly-too-small brown jacket with a missing button. Tiny hailstones fall only on the man's head from a small, personal cloud. In the background, a bored-looking carnival worker shrugs next to a stall overflowing with porcelain squirrel figurines wearing fedoras."

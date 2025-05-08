@@ -1,0 +1,46 @@
+# Kegemparan Cuka Di Kota Gulungan
+
+## Sebuah Pagi yang Tidak Biasa Atau Mungkin Biasa Saja
+
+Kota Ambigua, sebuah tempat yang namanya dipilih oleh komite penamaan kota yang terkenal karena ketidakmampuannya mengambil keputusan tegas, terbangun pada suatu Selasa pagi dengan perasaan kolektif bahwa ada sesuatu yang sangat, sangat salah. Perasaan ini bukanlah hal baru bagi warga Ambigua; mereka sering merasakannya setiap kali mencoba memahami jadwal bus kota atau mengisi formulir pajak penghasilan. Namun, kali ini berbeda. Kali ini, perasaan itu berpusat pada komoditas yang biasanya dianggap remeh temeh: tisu toilet.
+
+Desas-desus menyebar lebih cepat daripada selai kacang di atas roti panas (sebuah perumpamaan yang aneh, mengingat selai kacang sebenarnya tidak menyebar secepat itu, terutama jika baru keluar dari kulkas). Dikatakan bahwa pasokan tisu toilet kota telah menguap secara misterius. Rak-rak di supermarket yang biasanya menampung gulungan-gulungan lembut berwarna putih kini melompong seperti senyum ompong seorang filsuf yang kehabisan argumen. Kepanikan, seperti tamu tak diundang yang selalu membawa keripik basi, mulai merayap masuk ke rumah-rumah. Antrean mulai terbentuk di depan toko-toko kelontong, orang-orang saling menatap curiga, seolah tetangga sebelah mereka diam-diam menimbun harta karun berupa ribuan gulungan tisu tiga lapis.
+
+Budi Santoso, seorang pria yang pekerjaannya di Departemen Logistik dan Distribusi Kota terdengar jauh lebih penting daripada kenyataannya (ia pada dasarnya menghabiskan hari-harinya memastikan bahwa klip kertas tidak bercampur dengan staples), mendapati dirinya terjebak dalam pusaran ini. Telepon di mejanya berdering tanpa henti, seperti alarm kebakaran yang dipicu oleh roti panggang yang terlalu gosong. Setiap penelepon menanyakan hal yang sama: "Di mana tisu toiletnya, Budi? Demi semua yang suci dan dapat dilap, di mana tisu toiletnya?"
+
+## Gudang Kejutan yang Asam
+
+Merasa tertekan oleh tekanan publik (dan sedikit penasaran mengapa departemennya tiba-tiba menjadi pusat perhatian nasional, atau setidaknya tingkat kecamatan), Budi memutuskan untuk melakukan sesuatu yang jarang dilakukannya: mengunjungi gudang utama kota. Gudang ini adalah bangunan kolosal yang menyerupai katedral yang didedikasikan untuk birokrasi, penuh dengan lorong-lorong rak logam yang menjulang tinggi, menyimpan segala sesuatu mulai dari lampu jalan cadangan hingga persediaan spidol papan tulis seumur hidup.
+
+Saat Budi membuka pintu gudang yang berat dan berderit, ia tidak disambut oleh pemandangan rak kosong yang ia antisipasi. Sebaliknya, ia dihadapi oleh sebuah gunung. Bukan gunung biasa, tentu saja. Ini adalah gunung toples kaca berkilauan yang tak terhitung jumlahnya, menjulang hingga hampir menyentuh langit-langit gudang yang suram. Dan dari gunung ini terpancar aroma yang sangat khas, menusuk hidung, dan tak salah lagi: cuka.
+
+Budi mendekat dengan hati-hati, matanya menyipit. Toples-toples itu berisi… asinan. Berton-ton asinan. Acar timun, acar bawang, acar wortel, acar lobak, bahkan beberapa varian eksotis yang tampak seperti acar buah naga dan acar terong belanda. Jumlahnya sungguh astronomis, cukup untuk membuat seluruh populasi kota menderita sakit maag selama satu dekade. Di sudut lain gudang, memang ada tumpukan tisu toilet, jumlahnya cukup banyak, tapi tampak kerdil dan tidak signifikan dibandingkan lautan asinan yang mendominasi ruangan.
+
+"Apa-apaan ini?" gumam Budi pada dirinya sendiri, meskipun ia curiga tidak ada jawaban yang masuk akal.
+
+## Misteri Formulir Pesanan Nomor 7-Omega
+
+Penyelidikan Budi (yang sebagian besar melibatkan bertanya pada beberapa rekan kerja yang sama bingungnya) akhirnya membawanya ke sumber masalah: Formulir Pesanan Barang Kebutuhan Pokok Kota nomor 7-Omega. Formulir ini adalah produk terbaru dari Departemen Efisiensi dan Inovasi (sebuah departemen yang ironisnya terkenal paling tidak efisien dan inovatif). Formulir digital ini seharusnya menyederhanakan proses pemesanan, tetapi antarmukanya dirancang dengan kejelasan yang setara dengan instruksi perakitan perabotan dari bahasa Swedia yang diterjemahkan ke bahasa Klingon oleh Google Translate versi beta.
+
+Pelakunya, atau lebih tepatnya korban dari desain formulir yang buruk ini, adalah Pak Hardiman, Kepala Sub-Bagian Pengadaan Barang Sekunder dan Tersier. Pak Hardiman adalah pria paruh baya yang baik hati namun memiliki kecenderungan legendaris untuk tertidur setelah makan siang (menu favoritnya adalah gulai kepala ikan porsi jumbo). Sore itu, dalam kondisi setengah sadar antara dunia mimpi dan laporan inventaris, Pak Hardiman rupanya salah mengklik kolom "unit" pada formulir 7-Omega. Alih-alih memesan "10.000 pak" tisu toilet dan "1.000 toples" asinan (sebagai bagian dari program diversifikasi camilan pegawai negeri), ia secara tidak sengaja memesan "10.000 *rol jumbo* tisu toilet" dan "1.000 *palet* asinan". Sistem komputer, yang tidak diprogram untuk mempertanyakan kewarasan pesanan dalam jumlah sebesar itu, dengan patuh memprosesnya.
+
+Hasilnya adalah krisis ganda yang absurd: kelangkaan tisu toilet yang dirasakan publik (karena distribusinya terhambat oleh logistik pengiriman asinan yang memakan tempat) dan surplus asinan yang benar-benar nyata dan sangat asam di gudang kota.
+
+## Cuka Sebagai Solusi Universal?
+
+Berita tentang surplus asinan segera bocor ke publik, mengubah kepanikan tisu toilet menjadi kebingungan massal yang dibumbui aroma cuka. Media lokal meliputnya dengan antusiasme yang biasanya disediakan untuk skandal politik besar atau penampakan kucing berbicara. Judul-judul seperti "Kota Ambigua Tenggelam dalam Lautan Acar!" atau "Krisis Serat Digantikan Krisis Asam!" menghiasi halaman depan koran lokal. Protes spontan muncul di depan balai kota, bukan menuntut tisu toilet, melainkan menuntut penjelasan mengapa pajak mereka digunakan untuk membeli acar dalam jumlah yang cukup untuk mengawetkan seluruh kebun binatang.
+
+Pak Hardiman, yang kini terjaga penuh dan sangat panik, menghadapi ancaman pemecatan atau, lebih buruk lagi, dipaksa untuk memakan semua asinan itu sendirian. Departemen Logistik dan Distribusi mencoba segala cara untuk menyingkirkan asinan tersebut: menawarkannya sebagai bonus kepada pegawai, menyumbangkannya ke panti asuhan (yang menolaknya dengan sopan), bahkan mencoba skema "Beli Satu Gratis Sepuluh Toples Acar". Semuanya gagal.
+
+Di tengah keputusasaan itulah Budi Santoso, saat sedang mencoba membersihkan tumpahan acar bawang dari sepatunya dengan menggunakan tisu toilet (ironis, bukan?), secara tidak sengaja menyadari sesuatu. Cairan cuka dari acar bawang itu ternyata sangat efektif menghilangkan noda hijau kusam yang telah menodai Patung Bapak Pendiri Kota (yang terbuat dari perunggu campuran yang rewel) selama bertahun-tahun.
+
+Sebuah ide gila, jenis ide yang hanya bisa muncul di Kota Ambigua, mulai terbentuk di benak Budi. Ia menyampaikannya kepada Pak Hardiman, yang matanya berbinar seperti lampu sorot yang baru diganti bohlamnya.
+
+Beberapa hari kemudian, Walikota Ambigua, dalam konferensi pers yang disiarkan langsung (dan sedikit berbau cuka), mengumumkan "Gerakan Ambigua Bersih Berkilau Berbasis Kearifan Lokal". Ia, dengan wajah serius yang dipaksakan, menjelaskan bahwa surplus asinan bukanlah kesalahan, melainkan bagian dari rencana strategis jangka panjang untuk membersihkan dan meremajakan aset-aset kota menggunakan bahan alami yang ramah lingkungan. Pak Hardiman berdiri di sampingnya, mengangguk-angguk setuju, tampak seperti seorang visioner yang baru saja menyelamatkan dunia, bukan seorang birokrat yang salah klik.
+
+Kota Ambigua pun memulai era baru pembersihan. Pasukan pembersih kota, yang kini dilengkapi dengan ember-ember berisi acar bawang dan spons raksasa, menyebar ke seluruh penjuru kota, menggosok monumen, bangku taman, bahkan trotoar hingga berkilauan (dan sedikit lengket). Aroma cuka yang tajam menggantikan aroma knalpot sebagai ciri khas kota. Anehnya, warga kota menerimanya. Mungkin karena mereka terlalu lelah untuk protes lagi, atau mungkin karena patung-patung yang bersih mengkilap itu memang terlihat lebih bagus.
+
+Masalah tisu toilet perlahan terlupakan seiring dengan normalisasi pasokan (setelah palet-palet asinan akhirnya berhasil dipindahkan). Budi Santoso mendapat promosi menjadi "Kepala Divisi Pemanfaatan Cuka Strategis". Pak Hardiman menulis buku laris berjudul "Mengubah Krisis Asam Menjadi Peluang Emas: Filosofi Manajemen Cuka". Kehidupan di Kota Ambigua kembali normal, atau setidaknya, senormal versi Ambigua yang baru, yang sedikit lebih bersih, dan jelas jauh lebih berbau acar.
+
+---
+**Illustration:** "A chaotic city warehouse scene where a tiny, overwhelmed man in a worker's uniform (Budi) stands dwarfed by a ridiculously massive mountain range of glowing pickle jars reaching the ceiling. In a small corner, a comparatively tiny stack of toilet paper rolls looks neglected. The air seems thick with vinegar fumes, visualized perhaps as wavy green lines. Outside the warehouse window, a small crowd protests with signs like 'WE NEED FIBER NOT VINEGAR!' Style: Absurdist cartoon, reminiscent of quirky indie comics."

@@ -1,0 +1,78 @@
+# Monolog Sebuah Serat Kayu dan Lembaran Nihil
+
+Di Negeri Kembang Merah Jambu Semu, sebuah tempat yang namanya terdengar seperti deskripsi filter foto yang gagal, musim semi tidak selalu berarti ledakan warna merah jambu yang memabukkan. Terutama tidak di alun-alun utama, di mana berdiri sebatang Pohon Sakura Pragmatis. Pohon ini, alih-alih memamerkan kelopak bunga yang fana dan puitis, lebih memilih menumbuhkan gulungan-gulungan perkamen kecil berisi aforisme filosofis yang kadang pedas, kadang membingungkan, tapi selalu ditulis dengan tinta getah alami yang mengering sempurna. Warga kota sudah terbiasa; mereka sesekali memetik gulungan untuk bahan renungan pagi atau sekadar alasan memulai perdebatan sengit di kedai kopi tentang makna "kekosongan kuantum dalam secangkir teh basi". Namun, bagi Arsipadius Kertasputih, seorang arsiparis lepas dengan spesialisasi mendokumentasikan hal-hal yang *tidak* terjadi, pohon ini adalah sebuah anomali yang menggiurkan sekaligus menyebalkan. Arsipadius, yang namanya secara harfiah berarti "penjaga kertas putih", selalu membawa setumpuk kertas kosong—bukan untuk ditulis, melainkan sebagai wadah untuk menangkap esensi ketiadaan, potensi yang belum terwujud, atau sekadar getaran atmosferik yang menurutnya signifikan. Pohon Sakura Pragmatis dengan aforismenya yang sok tahu itu adalah antitesis dari kekosongan murni yang dijunjung tinggi oleh Arsipadius.
+
+## ## Pertemuan Pertama yang Canggung dan Berdaun
+
+Suatu pagi yang cerah namun penuh ironi (matahari bersinar riang, sementara pohon di tengah alun-alun merenungkan sifat fana dari keceriaan), Arsipadius mendekati Pohon Sakura Pragmatis. Ia membawa lembaran kertas kosong terbaiknya, yang terbuat dari serat kapas pilihan yang diproses tanpa pemutih kimiawi, hanya diputihkan oleh paparan sinar bulan purnama selama tiga siklus—setidaknya begitu klaim produsennya. Tujuannya hari ini: mendokumentasikan kondisi *tidak berbunga* pohon tersebut dalam segala kemegahan nihilistiknya.
+
+Dengan penuh khidmat, Arsipadius mengangkat selembar kertas kosongnya, menghadapkannya ke arah dahan-dahan pohon yang meranggas namun kokoh, seolah-olah kertas itu adalah cermin yang mampu menangkap jiwa pohon yang enggan berbunga. Angin sepoi-sepoi bertiup, membuat kertas itu bergetar lembut. Dari sudut pandang Arsipadius, ini adalah momen transendental; kertas itu sedang *menyerap* atmosfer unik di sekitar pohon.
+
+Pohon Sakura Pragmatis, yang tampaknya memiliki kesadaran yang jauh melampaui sekadar fotosintesis, merespons. Bukan dengan bunga, tentu saja. Beberapa daunnya yang masih tersisa berdesir dengan cara yang terdengar seperti dengusan meremehkan. Kemudian, sebuah gulungan perkamen kecil terlepas dari ranting terdekat dan jatuh dengan presisi yang mencurigakan tepat di kaki Arsipadius. Ia membukanya dengan hati-hati. Tulisannya rapi, sedikit kaku: *"Menatap kekosongan dengan harapan ia akan balas menatap adalah bentuk narsisme spasial."*
+
+Arsipadius mengerutkan kening. "Narsisme spasial? Itu bahkan bukan istilah yang nyata," gumamnya, merasa sedikit tersinggung atas nama kertas kosongnya. Ia mengambil lembarannya kembali, memeriksanya dengan cermat. Adakah jejak aforisme sinis itu tercetak di sana? Tidak. Kertas itu tetap kosong, murni, sebuah kanvas potensi yang belum ternoda oleh filsafat pohon yang rewel. Namun, Arsipadius merasa interaksi ini telah *mengubah* kekosongan kertas itu. Ini bukan lagi kekosongan pra-pertemuan; ini adalah kekosongan pasca-penghakiman-implisit-oleh-pohon. Ia melabelinya dalam hati: "Kertas Kosong Referensi Alfa-Pohon-Sinikal-001".
+
+## ## Eskalasi Kertas dan Kata
+
+Hari-hari berikutnya menjadi semacam tarian absurd antara Arsipadius dan pohon filosofis itu. Arsipadius mencoba berbagai teknik dokumentasi non-invasif. Ia mencoba menangkap bayangan pohon di atas kertas pada waktu yang berbeda-beda. Ia mencoba merekam suara desiran daun (yang sering kali terdengar seperti kritik terselubung) dengan menempelkan kertas ke batang pohon, berharap serat-seratnya akan menangkap getaran sonik ketiadaan bunga. Ia bahkan mencoba metode yang lebih esoteris: meletakkan kertas di bawah pohon semalaman, berharap embun pagi akan membawa serta "partikel filosofis non-mekar" dari pohon tersebut.
+
+Setiap upaya disambut dengan respons pasif-agresif dari Pohon Sakura Pragmatis. Gulungan-gulungan aforisme baru bermunculan setiap pagi, seringkali tampak ditujukan langsung pada Arsipadius. Beberapa contohnya: *"Potensi tak terwujud adalah saudara kembar kemalasan."*, *"Kertas hanya kosong sampai seseorang memproyeksikan maknanya padanya. Sungguh beban."*, dan favorit pribadi Arsipadius yang membuatnya merenung selama tiga jam: *"Jika pohon tumbang di hutan dan tak ada kertas kosong untuk mendokumentasikan kejatuhannya, apakah gravitasinya berkurang?"*
+
+Obsesi Arsipadius tumbuh seiring dengan tumpukan kertas kosongnya yang "terdokumentasi". Masing-masing lembar, meskipun tampak identik bagi mata awam, memiliki nuansa unik di mata Arsipadius. Yang satu memiliki bekas lipatan samar dari angin pagi, yang lain menangkap setitik debu kosmik (atau mungkin hanya kotoran burung), yang lain lagi terasa sedikit lebih dingin saat disentuh, menandakan penyerapan aura skeptis pohon tersebut. Koleksinya mulai memenuhi apartemen studionya yang kecil, ditumpuk rapi dengan label-label samar seperti "Kertas Kosong: Intervensi Angin Barat Laut, Pukul 14:03" atau "Kertas Kosong: Kontaminasi Aura Keraguan Pohon Tingkat 3".
+
+Di tengah kegilaannya yang sunyi ini, ia bertemu Nona Pensil Goyang. Ia adalah pedagang kaki lima yang mangkal tak jauh dari alun-alun, menjual pensil-pensil mekanik unik yang konon bisa mengasah dirinya sendiri dan kadang-kadang, jika suasana hati grafitnya sedang pas, memberikan nasihat hidup singkat. Gerobaknya dihiasi dengan ukiran-ukiran rumit berbentuk spiral dan tanda tanya.
+
+"Butuh alat tulis untuk mengisi kekosongan itu, Tuan?" tanya Nona Pensil Goyang suatu sore, matanya yang cerdas menatap tumpukan kertas yang dibawa Arsipadius. Pensil di tangannya tampak bergetar sedikit, seolah setuju.
+
+"Tidak, tidak," jawab Arsipadius cepat. "Kekosongan ini adalah tujuannya, bukan medium. Saya mendokumentasikan... ketiadaan."
+
+Nona Pensil Goyang manggut-manggut seolah paham betul. "Ah, dokumentasi ketiadaan. Pasar yang sulit. Tapi kadang, ketiadaan butuh sedikit definisi, sekadar garis batas tipis agar tidak tumpah ke mana-mana." Ia menyodorkan sebuah pensil berwarna perak kusam. "Pensil Paradoks 7B. Bisa menarik garis yang secara bersamaan ada dan tiada. Atau mungkin tidak. Tergantung interpretasi Anda. Diskon khusus untuk para dokumentator non-eksistensi."
+
+Arsipadius ragu-ragu. Menggunakan pensil terasa seperti pengkhianatan terhadap prinsip kertas kosongnya. Tapi tatapan Nona Pensil Goyang begitu meyakinkan, dan deskripsi pensil itu... menggelitik. "Baiklah," katanya, membeli pensil itu. "Tapi saya tidak janji akan menggunakannya."
+
+"Tentu saja tidak," sahut Nona Pensil Goyang sambil tersenyum penuh rahasia. "Pensil ini yang akan memutuskan kapan ia ingin digunakan."
+
+Sementara itu, seekor Burung Pelupa Melodi sering terlihat hinggap di dahan Pohon Sakura Pragmatis. Burung ini terkenal di Negeri Kembang Merah Jambu Semu karena ketidakmampuannya mengingat lagu secara utuh. Ia hanya bisa bersiul beberapa nada awal dari melodi yang indah dan kompleks, lalu berhenti mendadak, seolah lupa kelanjutannya, dan mengulanginya lagi dari awal. Siulan fragmentarisnya yang konstan menjadi latar suara yang aneh bagi drama sunyi antara Arsipadius dan pohon. Anehnya, siulan yang tak selesai itu tampak mengganggu keduanya; Arsipadius merasa itu merusak kemurnian atmosferik yang ingin ia tangkap, sementara pohon kadang menjatuhkan gulungan aforisme yang isinya hanya tanda baca koma atau elipsis, seolah ikut frustrasi oleh ketidaklengkapan melodi itu.
+
+## ## Festival Kertas dan Melodi yang Utuh
+
+Gosip mulai menyebar di kota. Ada yang bilang Arsipadius Kertasputih mencoba mencuri kebijaksanaan pohon dengan kertas saktinya. Ada yang bilang ia sedang melakukan ritual kuno untuk memaksa pohon berbunga, sebuah tindakan yang dianggap tidak sopan. Yang lain hanya menganggapnya eksentrik lokal yang tidak berbahaya, seperti jam kota yang selalu terlambat tujuh menit atau kucing walikota yang bersikeras hanya mau minum air soda.
+
+Semua ketegangan ini mencapai puncaknya saat "Festival Kertas Terbang Tak Bertuan" tahunan. Ini adalah perayaan unik di mana warga melepaskan lembaran-lembaran kertas—ada yang berisi harapan, ada yang berisi keluhan, ada yang sengaja dikosongkan—ke angkasa, membiarkan angin membawanya pergi sebagai simbol pelepasan beban atau penyebaran ide. Festival ini selalu diadakan di alun-alun utama, tepat di sekitar Pohon Sakura Pragmatis.
+
+Tahun ini, festival terasa berbeda. Angin bertiup lebih kencang dari biasanya, membawa aroma samar bunga yang tidak ada. Arsipadius, berdiri di tepi kerumunan dengan tumpukan kertas kosongnya yang kini berjumlah ratusan, merasa momennya telah tiba. Dalam sebuah lonjakan inspirasi yang berbatasan dengan keputusasaan, ia memutuskan untuk melakukan tindakan pamungkas. Bukan lagi dokumentasi pasif, tapi intervensi aktif.
+
+Ia mulai menyusun kertas-kertas kosongnya di sekitar pangkal pohon, mencoba membentuk semacam struktur—sebuah "patung potensi", begitu ia menyebutnya dalam hati. Ia ingin membungkus pohon itu dalam lapisan kekosongan murni, mungkin untuk melindunginya dari ekspektasi dunia, atau mungkin untuk menyerap seluruh filsafatnya sekaligus dan membuatnya... diam.
+
+Warga yang sedang bersiap melepaskan kertas mereka berhenti sejenak, menyaksikan pemandangan aneh ini. Angin semakin kencang, mengancam menerbangkan konstruksi rapuh Arsipadius. Pohon Sakura Pragmatis tampak bergetar, dahan-dahannya bergoyang hebat, menjatuhkan puluhan gulungan aforisme sekaligus, menciptakan hujan filsafat mini yang membingungkan.
+
+Tepat pada saat itu, sesuatu yang tak terduga terjadi. Burung Pelupa Melodi, yang bertengger di dahan tertinggi, tiba-tiba berhenti mengulang fragmen lagunya. Hening sejenak. Lalu, dengan suara yang jernih dan kuat, ia menyanyikan *seluruh* melodi itu. Ternyata itu adalah lagu yang sangat indah, kompleks, penuh liku-liku tak terduga, sedih sekaligus penuh harapan. Sebuah melodi yang terasa kuno dan baru pada saat bersamaan.
+
+Seluruh alun-alun terdiam, terpesona oleh nyanyian yang tak terduga itu. Bahkan angin seolah menahan napas. Pohon Sakura Pragmatis berhenti bergetar. Dalam keheningan pasca-melodi, saat nada terakhir masih menggantung di udara, sesuatu yang lebih ajaib terjadi.
+
+Dari salah satu dahan pohon itu, perlahan, satu kelopak bunga sakura yang sempurna, berwarna merah jambu pucat yang lembut, terlepas. Bukan gulungan perkamen. Kelopak sungguhan. Ia melayang turun dengan anggun, menari-nari dalam sisa-sisa tiupan angin.
+
+Semua mata mengikuti lintasannya. Arsipadius, terperangah, kehabisan kertas. Semua lembarannya telah ia gunakan untuk patung potensinya yang kini mulai runtuh ditiup angin. Namun, Nona Pensil Goyang, yang kebetulan sedang merapikan gerobaknya di dekat situ setelah menjual beberapa pensil "optimisme hati-hati", secara refleks mengulurkan tangannya. Di tangannya ada selembar kertas kosong—selembar contoh yang biasa ia gunakan untuk mendemonstrasikan pensilnya.
+
+Kelopak bunga sakura tunggal itu mendarat dengan sempurna tepat di tengah-tengah lembaran kertas kosong di tangan Nona Pensil Goyang.
+
+Pada saat yang sama, keajaiban lain terjadi pada pohon. Semua gulungan aforisme yang masih menempel di dahannya tiba-tiba kehilangan tintanya. Dalam sekejap, semuanya berubah menjadi gulungan perkamen kosong yang bergelantungan seperti hiasan aneh. Pohon itu kini diam, hanya menyisakan kuncup-kuncup normal yang tampak siap mekar.
+
+## ## Kekosongan Baru dan Lipatan di Saku
+
+Alun-alun masih membeku. Warga saling pandang, mencoba memproses apa yang baru saja terjadi. Patung kertas Arsipadius ambruk total, lembaran-lembaran kosongnya kini benar-benar menjadi bagian dari Festival Kertas Terbang Tak Bertuan, berputar-putar di udara sebelum akhirnya menghilang di kejauhan.
+
+Arsipadius mendekati Nona Pensil Goyang, matanya terpaku pada selembar kertas di tangannya, yang kini tidak lagi kosong. Di tengahnya, kelopak sakura tunggal itu beristirahat dengan tenang, sebuah titik warna dan kehidupan di atas latar belakang putih bersih. Apa yang telah ia dokumentasikan? Momen mekarnya bunga? Esensi dari kekosongan yang akhirnya terisi? Paradoks dari pohon filosofis yang memilih keindahan sederhana daripada kata-kata rumit setelah mendengar lagu yang utuh?
+
+Nona Pensil Goyang menatap kertas itu, lalu pada Arsipadius, lalu pada pohon yang kini sunyi. Ia mengangkat bahu dengan gaya khasnya yang santai namun penuh makna. "Yah," katanya sambil mengeluarkan Pensil Paradoks 7B dan mengasahnya—meskipun pensil itu seharusnya bisa mengasah diri sendiri. "Setidaknya kertasnya tidak kosong lagi. Atau... justru sekarang lebih kosong, ya? Kosong dari ekspektasi, mungkin?"
+
+Arsipadius tidak menjawab. Ia mengambil kertas itu dengan sangat hati-hati dari tangan Nona Pensil Goyang. Ia menatapnya lama, seolah mencoba membaca makna tersembunyi dalam kontras antara kelopak dan kertas. Lalu, dengan gerakan yang lambat dan penuh hormat, ia melipat kertas itu menjadi dua, lalu empat, dengan kelopak bunga aman di dalamnya. Ia memasukkan lipatan kecil itu ke dalam saku bagian dalam jaket arsiparisnya.
+
+Ia tidak lagi peduli pada ratusan lembar "Kertas Kosong Referensi Alfa-Pohon-Sinikal" atau "Kertas Kosong: Kontaminasi Aura Keraguan" yang kini terbang entah ke mana. Ia memiliki satu lembar ini. Satu-satunya dokumentasi yang tampaknya penting, meskipun ia tidak yakin apa sebenarnya yang telah terdokumentasi.
+
+Ia berbalik dan berjalan menjauh dari alun-alun, meninggalkan pohon yang kini mulai menunjukkan tanda-tanda kehidupan floral normal, meninggalkan Nona Pensil Goyang yang kembali menjajakan pensil dengan janji-janji absurd, dan meninggalkan warga Negeri Kembang Merah Jambu Semu yang kini punya topik baru untuk diperdebatkan di kedai kopi.
+
+Di dahan pohon, Burung Pelupa Melodi kembali bersiul. Beberapa nada awal dari melodi indah tadi, lalu berhenti. Lupa lagi. Negeri Kembang Merah Jambu Semu kembali pada ritme eksentriknya yang biasa. Arsipadius Kertasputih terus berjalan, satu tangannya tanpa sadar meraba saku jaketnya, merasakan lipatan kertas yang berisi satu kelopak dan sejuta pertanyaan tak terjawab. Mungkin, pikirnya samar-samar, kekosongan sejati bukanlah ketiadaan isi, melainkan ruang yang cukup luas untuk menampung sebuah paradoks. Atau mungkin ia hanya lapar. Sulit untuk membedakannya kadang-kadang.
+
+---
+**Illustration:** "An absurd scene in the whimsical town square of 'Negeri Kembang Merah Jambu Semu'. A stylized, slightly grumpy-looking Cherry Blossom Tree has just shed a single pink petal, while all the tiny philosophical scrolls previously hanging from its branches are now mysteriously blank white paper rolls. The single petal is landing perfectly in the center of a single sheet of blank paper held out by a quirky female street vendor ('Nona Pensil Goyang') with a cart full of strange mechanical pencils. In the foreground, a bewildered archivist character ('Arsipadius Kertasputih') watches, surrounded by hundreds of blank paper sheets blowing away in the wind from his collapsed 'sculpture of potential' around the tree base during the 'Festival of Ownerless Flying Paper'. A small, peculiar bird ('Burung Pelupa Melodi') sits on the tree branch above, looking confused. The overall style should be colorful, slightly surreal, and humorous."

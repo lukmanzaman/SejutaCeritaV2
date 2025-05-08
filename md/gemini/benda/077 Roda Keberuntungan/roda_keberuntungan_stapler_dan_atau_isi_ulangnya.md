@@ -1,0 +1,56 @@
+# Nasib yang Dijepret Rapat
+
+### Mengenai Birokrasi, Nasib, dan Alat Tulis yang Kurang Dihargai
+
+Di sudut kota yang terkenal bukan karena arsitekturnya yang megah atau tamannya yang asri, melainkan karena koleksi lubang jalannya yang paling beragam se-provinsi, berdirilah sebuah bangunan kelabu yang bahkan lebih kelabu dari langit mendung di hari Senin pagi. Di lantai empat setengah (liftnya sering berhenti di antara lantai), terdapat kantor Biro Klasifikasi Nasib yang Terlupakan (BKNT). Ini adalah departemen pemerintah yang tugasnya begitu kabur dan dampaknya begitu minimal sehingga keberadaannya sering kali hanya diketahui oleh petugas kebersihan yang sesekali salah masuk ruangan.
+
+Di dalam BKNT, di tengah lautan kertas yang menggunung laksana pegunungan Alpen versi selulosa, duduklah Barnaby Flutterwing. Barnaby adalah seorang Arsiparis Junior Tingkat II, sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya. Obsesinya bukan pada klasifikasi nasib—sebuah konsep yang menurutnya terlalu abstrak dan berantakan—melainkan pada keteraturan, presisi, dan di atas segalanya, pada stapler kesayangannya: sebuah Reliant Mark IV berwarna krem pudar, peninggalan dari era ketika alat tulis dibuat untuk bertahan dari kiamat kecil.
+
+Aset paling mencolok di kantor BKNT, selain tumpukan dokumen setinggi rata-rata pemain basket, adalah sebuah mesin reyot di sudut ruangan yang dikenal sebagai "Roda Keberuntungan Nasib Acak" (RKNA). Mesin ini, konon peninggalan dari era optimisme birokrasi yang naif, seharusnya bertugas mengalokasikan nasib-nasib minor kepada warga secara acak—hal-hal seperti "menemukan uang koin di saku celana lama" atau "sedikit kesandung tapi tidak jatuh". Namun, dalam praktiknya, RKNA lebih sering berfungsi sebagai gantungan jas darurat, tempat pengeringan kaus kaki Grizelda Pootle (rekan kerja Barnaby yang hidup dalam dunianya sendiri yang terbuat dari benang wol), atau sekadar monumen bisu bagi ketidakefisienan pemerintah. Roda besarnya yang berkarat sudah lama tidak berputar, tertidur dalam kelelahan mekanis.
+
+### Insiden Stapler dan Staples Berwarna Ungu Misterius
+
+Suatu Selasa pagi yang biasa-biasa saja (semua hari Selasa di BKNT memang biasa-biasa saja), terjadi sebuah tragedi skala mikro. Stapler Reliant Mark IV kesayangan Barnaby macet. Ini bukan sekadar macet biasa; ini jenis macet yang membuat seorang penggemar alat tulis merasakan sensasi dingin merayap di punggungnya. Dengan hati-hati seorang ahli bedah saraf, Barnaby membongkar mekanismenya. Di sanalah ia menemukannya: sebuah isi stapler (staples) yang terjepit, bukan berwarna perak standar yang menenangkan, melainkan ungu. Ungu terang, berkilauan, seolah-olah ia baru saja kabur dari pesta disko unicorn.
+
+Barnaby tidak ingat pernah mengisi staplernya dengan staples ungu. Ia adalah penganut aliran staples perak galvanis murni. Ia bertanya pada Grizelda, yang saat itu sedang asyik merajut sesuatu yang bentuknya ambigu antara syal dan ular boa. "Ungu?" tanya Grizelda, matanya tidak lepas dari jarum rajutnya. "Oh, cantik. Mungkin cocok untuk topi bayi yang sedang kubuat ini." Jelas tidak membantu.
+
+Kepala bagian mereka, Tuan Humphrey Grumblesole—seorang pria yang tampaknya menganggap antusiasme sebagai penyakit menular—hanya mendengus ketika Barnaby menunjukkan staples aneh itu. "Selama masih bisa menjepret formulir rangkap tiga, Flutterwing, saya tidak peduli warnanya pelangi sekalipun. Sekarang kembali bekerja, tumpukan Nasib Kucing Tersesat itu tidak akan mengklasifikasikan dirinya sendiri."
+
+Namun, Barnaby tidak bisa melepaskannya. Staples ungu itu terasa… signifikan. Ia menyimpannya, terpisah dari staples perak yang terhormat, dalam sebuah kotak klip kertas kosong yang ia beri label "Anomali Alat Tulis - Untuk Investigasi Lebih Lanjut".
+
+### Kebetulan yang Mencurigakan dan Manual yang Terlupakan
+
+Hari-hari berlalu. Barnaby kembali ke rutinitasnya, namun ia mulai memperhatikan pola aneh. Setiap kali ia *hampir* menggunakan staples ungu itu pada dokumen nasib seseorang (karena kecerobohan sesaat atau karena staples peraknya habis), sesuatu yang tidak terduga terjadi pada subjek dokumen tersebut.
+
+Contoh kasus: Formulir Nasib Ny. Pratiwi, seorang pensiunan guru yang nasib minornya hari itu adalah "kehabisan gula tepat saat ingin membuat teh sore". Barnaby, karena terburu-buru, hampir menjepretnya dengan staples ungu. Tepat pada saat itu, telepon berdering. Itu dari Ny. Pratiwi sendiri, mengabarkan dengan gembira bahwa tetangganya baru saja memberinya sekantong besar gula impor gratis. Kebetulan? Mungkin.
+
+Contoh lain: Dokumen Pak Budi, yang nasibnya adalah "mengalami cegukan tak terkendali selama rapat penting". Lagi-lagi, Barnaby hampir salah ambil staples. Beberapa jam kemudian, datang kabar bahwa rapat penting Pak Budi dibatalkan karena AC di ruang rapat meledak (untungnya tidak ada yang terluka, hanya sedikit basah dan kaget).
+
+Kecurigaan Barnaby tumbuh. Mungkinkah staples ungu ini... ajaib? Ide itu terasa absurd, bahkan untuk standar BKNT. Fokusnya beralih ke satu-satunya benda aneh lain di kantor: RKNA. Dengan susah payah, ia menggali tumpukan arsip di belakang mesin itu dan menemukan sebuah manual operasi yang sudah lapuk dan berbau seperti keju tua. Di dalamnya, di antara diagram-diagram rumit dan peringatan keselamatan yang tidak jelas, terdapat referensi samar tentang "Komponen Pengikat Takdir Berwarna" yang esensial untuk fungsi "Alokasi Keberuntungan Spontan". Komponen itu digambarkan sebagai staples kecil berwarna... ungu.
+
+Tepat ketika Barnaby merasa menemukan titik terang, Tuan Grumblesole mulai menunjukkan minat aneh pada stapler Reliant Mark IV miliknya. Ia sering mampir ke meja Barnaby, meminjam stapler itu untuk alasan-alasan sepele, seperti menjepret dua lembar memo kosong. "Bunyinya memuaskan, Flutterwing," gumamnya. "Klik yang solid. Tidak seperti stapler plastik murahan zaman sekarang." Barnaby menjadi paranoid. Apakah Grumblesole tahu tentang kekuatan staples ungu itu? Apakah ia mencoba merebutnya? (Kenyataannya, Tuan Grumblesole hanya benar-benar menyukai bunyi klik mekanis yang presisi).
+
+### Klimaks Jepretan Nasib dan Aroma Roti Panggang
+
+Puncaknya terjadi pada hari Jumat sore, tepat ketika semangat kerja di BKNT mencapai titik terendahnya (yang biasanya terjadi sekitar pukul 09:05 pagi hari Senin, tapi mencapai nadir absolut pada Jumat sore). Tuan Grumblesole sedang menyusun memo penting mengenai "Prosedur Standar Penggunaan Ulang Kantong Teh Celup untuk Efisiensi Anggaran Maksimal". Ia butuh stapler.
+
+Dengan tergesa-gesa, ia menyambar Reliant Mark IV dari meja Barnaby yang kebetulan sedang kosong (Barnaby sedang melakukan ritual pembersihan debu keyboard). Tanpa melihat, Tuan Grumblesole mengambil sebaris staples dari tempatnya. Itu adalah barisan staples ungu. Dengan bunyi "KLIK!" yang memuaskan, ia menjepret memo tiga lembarnya. Memo itu kebetulan diletakkan di atas formulir nasibnya sendiri, yang hari itu dijadwalkan untuk "terjebak di dalam lift kantor selama 45 menit dalam perjalanan pulang".
+
+Seketika, RKNA di sudut ruangan tersentak hidup. Roda besarnya mulai berputar dengan kecepatan yang mengkhawatirkan, mengeluarkan suara derit dan kertak seperti mesin cuci tua yang sedang mengalami krisis identitas. Lampu-lampu kecil di panelnya berkedip-kedip tak menentu, dan ruangan dipenuhi aroma samar ozon bercampur roti panggang gosong. Grizelda Pootle mendongak sejenak dari rajutannya, bergumam, "Oh, ada yang bikin roti bakar?" lalu kembali merajut.
+
+Tepat pada saat itu, telepon di meja Tuan Grumblesole berdering nyaring. Setelah percakapan singkat yang penuh dengan gumaman kaget ("Apa? Saya? Tapi... kenapa?"), Tuan Grumblesole meletakkan gagang telepon dengan wajah pucat pasi. "Saya... saya baru saja dipromosikan," katanya dengan suara tercekat. "Menjadi Kepala Divisi Pengawasan Penggunaan Alat Tulis Kantor Antar-Lembaga yang baru dibentuk. Mereka bilang kinerja saya dalam efisiensi... kantong teh... sangat menginspirasi."
+
+Bagi siapa pun yang mengenal Tuan Grumblesole, ini adalah nasib yang jauh lebih buruk daripada terjebak di lift. Posisi baru itu mengharuskannya untuk rapat, berkoordinasi, dan—mimpi terburuknya—berinteraksi secara proaktif dengan orang-orang dari departemen lain. Ia tampak seperti baru saja divonis hukuman seumur hidup di pesta koktail perusahaan.
+
+### Kesimpulan yang Rapi (dan Sedikit Mengecewakan)
+
+Barnaby menatap staples ungu yang tersisa di tangannya, lalu ke arah Tuan Grumblesole yang merosot di kursinya, dan akhirnya ke RKNA yang kini kembali diam, seolah tidak terjadi apa-apa. Semuanya menjadi jelas. Staples ungu itu memang Komponen Pengikat Takdir Berwarna. Mereka tidak *menciptakan* keberuntungan, tetapi *mengikat* atau *menjepret* nasib baik acak yang seharusnya dialokasikan oleh RKNA ke dokumen apa pun yang dijepretnya.
+
+Dengan kesadaran baru ini, Barnaby dihadapkan pada dilema. Ia bisa saja menggunakan sisa staples ungu itu untuk mengubah nasibnya sendiri, mungkin menjadi Kepala Arsiparis Tertinggi atau bahkan Manajer Kopi Kantor. Tapi pikiran tentang kekacauan potensial, ketidakrapian akibat nasib yang berubah-ubah, dan terutama pengawasan ketat dari Tuan Grumblesole yang kini memiliki jabatan baru yang mengerikan, membuatnya bergidik.
+
+Maka, dengan tekad bulat seorang birokrat sejati yang lebih memilih status quo daripada perubahan tak terduga, Barnaby mengambil sisa staples ungu itu. Ia tidak membuangnya, tidak juga menghancurkannya. Ia membawanya pulang dan menyembunyikannya di tempat paling aman dan paling tidak terduga yang bisa ia pikirkan: di dalam laci berisi koleksi kaus kakinya yang paling tidak serasi, terselip di antara kaus kaki bergaris hijau limau dan kaus kaki berpola argyle oranye.
+
+Kehidupan di BKNT kembali normal, atau setidaknya senormal mungkin di tempat seperti itu. Tuan Grumblesole menghabiskan hari-harinya meratapi nasib barunya, Grizelda Pootle terus merajut syal yang kini bisa melilit seluruh gedung dua kali, dan Barnaby Flutterwing kembali mengklasifikasikan Nasib Kucing Tersesat dengan stapler Reliant Mark IV-nya yang kini diisi ulang dengan staples perak standar yang membosankan namun dapat diandalkan. Terkadang, saat mengganti kaus kakinya di pagi hari, ia melirik ke arah staples ungu yang tersembunyi, bertanya-tanya tentang potensi nasib yang belum terjepret. Tapi kemudian ia akan mengingat betapa rapinya laci kaus kakinya sekarang, dan memutuskan bahwa beberapa misteri lebih baik dibiarkan tidak terikat. Lagi pula, kerapian adalah bentuk keberuntungan tersendiri, bukan? Mungkin.
+
+---
+**Illustration:** "An absurdly cluttered and grey government office. In the center, a large, rusty, steampunk-style Wheel of Fortune machine is spinning wildly, emitting sparks and smoke that smells faintly of burnt toast. A panicked, balding man in a drab suit (Mr. Grumblesole) clutches his chest near the machine. In the foreground, a meticulous young man in glasses (Barnaby) holds up a stapler with a single, glowing purple staple inside, looking utterly bewildered. Another woman (Grizelda) in the background knits obliviously, her scarf trailing across the floor and up the wall."

@@ -1,0 +1,46 @@
+# Konspirasi Licin Di Atas Persegi Empat
+
+## Tentang Ubin yang Berbisik dan Sarapan yang Salah Tempat
+
+Budi Prakoso bukanlah tipe orang yang mudah terganggu oleh hal-hal kecil. Setidaknya, itulah yang selalu ia katakan pada dirinya sendiri, biasanya sambil mengurut pelipis ketika tetangganya di lantai atas memutuskan bahwa pukul tiga pagi adalah waktu yang ideal untuk latihan tap dance atau ketika tagihan kartu kreditnya tiba-tiba menunjukkan pembelian tiga ratus bola pingpong berwarna magenta, sebuah transaksi yang ia sama sekali tidak ingat pernah lakukan (atau inginkan). Namun, kepindahannya ke Apartemen Menara Pelangi Indah Blok C Lantai 7 Nomor 12 mengubah segalanya. Bukan karena liftnya yang memiliki kecenderungan musikal untuk memainkan lagu dangdut koplo versi instrumental di volume memekakkan telinga, atau karena keran air panasnya yang hanya mengeluarkan air dengan suhu antara 'nyaris beku' dan 'siap menyeduh teh celup instan', tetapi karena ubin lantainya.
+
+Ubin di ruang tamunya, secara spesifik. Ubin keramik berwarna krem pucat dengan bintik-bintik abu-abu samar yang, jika dilihat dari sudut tertentu setelah minum kopi ketiga dan kurang tidur, tampak membentuk pola yang samar-samar menyerupai peta rasi bintang yang belum ditemukan atau, pada hari Selasa, wajah Paman Herman yang selalu mengeluh tentang asam uratnya. Budi yakin ubin-ubin ini mencoba berkomunikasi dengannya. Bukan dengan suara, tentu saja, itu akan terlalu klise dan mungkin memerlukan kunjungan ke profesional kesehatan mental. Tidak, ubin-ubin ini berkomunikasi melalui aura, melalui getaran halus yang hanya bisa dirasakan oleh seseorang yang cukup sensitif (atau cukup bosan) untuk memperhatikannya. Mereka berbisik tentang misteri alam semesta, tentang resep rahasia rendang terenak di galaksi Bima Sakti, dan terkadang, hanya sekadar mengingatkannya untuk membeli tisu toilet.
+
+Semua ini masih dalam batas kewajaran Budi (sebuah batas yang, harus diakui, cukup fleksibel). Masalah sebenarnya dimulai pada suatu Kamis pagi yang cerah dan menjanjikan. Saat Budi, dengan mata setengah terpejam dan rambut menyerupai sarang burung gereja yang baru saja terkena angin topan, melangkah ke dapur untuk memulai ritual sakral pembuatan kopi paginya, sesuatu menghentikan langkahnya. Di tengah salah satu ubin krem berbisik favoritnya, tepat di jalur strategis antara kamar tidur dan mesin kopi, terdapat... noda. Bukan noda biasa seperti tumpahan kopi kemarin atau jejak saus sambal misterius. Ini adalah noda kekuningan, berkilau, dan—Budi membungkuk untuk mengendus dengan hati-hati—beraroma khas mentega.
+
+Mentega. Di lantai dapurnya. Terkunci dari dalam. Tanpa ada tanda-tanda pesta roti panggang liar semalam suntuk. Ini anomali. Ini pelanggaran protokol kebersihan pribadi Budi. Ini, pikir Budi dengan firasat buruk yang menggelitik tengkuknya, adalah awal dari sesuatu yang jauh lebih besar dan jauh lebih licin.
+
+## Penyelidikan Mentega: Antara Deduksi dan Delusi
+
+Budi Prakoso mendekati misteri mentega ini dengan semangat seorang detektif swasta yang baru saja menonton maraton film noir dan terlalu banyak minum minuman berkafein. Tersangka utama segera diidentifikasi: Bu Rumi, tetangga sebelah yang ramah namun memiliki koleksi tanaman kaktus yang mencurigakan banyaknya, dan Pak Darmo, penjaga gedung bertampang lelah yang sepertinya tahu lebih banyak daripada yang ia katakan (meskipun biasanya yang ia katakan hanyalah "Sudah coba dimatikan dan dinyalakan lagi?" untuk segala jenis masalah, termasuk kebocoran pipa).
+
+"Pagi, Bu Rumi," sapa Budi dengan nada kasual yang dipaksakan, sambil matanya secara diam-diam memindai keranjang belanja Bu Rumi saat mereka bertemu di depan lift. "Sedang ada promo mentega di supermarket, ya?"
+
+Bu Rumi, yang sedang sibuk mencoba memasukkan sepotong talas bogor seukuran bayi ke dalam tas jinjingnya, hanya menatap Budi dengan bingung. "Mentega? Oh, tidak, Nak Budi. Saya lebih suka margarin, lebih sehat katanya. Walaupun rasanya seperti makan plastik rasa susu." Ia tersenyum ramah, tidak menyadari tatapan Budi yang kini penuh perhitungan. *Margarin? Sebuah pengalihan isu yang cerdik,* pikir Budi.
+
+Interogasi terhadap Pak Darmo juga tidak membuahkan hasil. "Noda mentega di lantai?" Pak Darmo menguap lebar, menunjukkan pemandangan rongga mulut yang kurang menarik. "Mungkin tikus, Pak Budi. Di sini banyak tikus seukuran anak kucing. Atau mungkin... hantu? Katanya dulu ada penghuni sini yang hobi bikin kue sus, terus arwahnya gentayangan sambil bawa-bawa mentega." Pak Darmo terkekeh, jelas tidak menganggap serius kepanikan Budi.
+
+Budi kembali ke apartemennya, frustrasi. Tikus? Hantu? Itu penjelasan yang terlalu mudah, terlalu... normal. Pasti ada sesuatu yang lebih dalam. Mungkin konspirasi perusahaan ubin yang diam-diam melapisi produk mereka dengan zat berbasis mentega untuk tujuan yang hanya diketahui oleh mereka (pengendalian pikiran? Pelumasan global?). Atau mungkin ini adalah pesan dari ubin itu sendiri, sebuah tangisan minta tolong dalam bentuk lemak susu.
+
+Setiap pagi, noda mentega baru muncul. Selalu di lokasi yang berbeda, tetapi selalu di atas ubin berpola 'wajah Paman Herman'. Ini tidak mungkin kebetulan. Budi mulai mencatat lokasi noda, jenis kilaunya (kadang matte, kadang glossy), dan bahkan mencoba menganalisis tingkat keasinannya (sebuah eksperimen yang segera ia sesali). Ia membeli buku tentang kriptografi, yakin bahwa pola noda mentega itu adalah kode rahasia. Ia bahkan mulai meninggalkan potongan roti panggang di berbagai sudut apartemen sebagai 'umpan', berharap bisa menangkap pelaku bermentega itu basah tangan (atau basah mentega).
+
+## Malam Pengintaian dan Wahyu yang Berminyak
+
+Setelah seminggu penuh intrik mentega dan kurang tidur, Budi memutuskan untuk mengambil tindakan drastis. Malam itu, ia tidak tidur. Berbekal sekaleng kopi instan super kuat, senter dengan baterai sekarat, dan tekad membara, ia bersembunyi di balik sofa ruang tamunya, siap menyergap entitas misterius yang bertanggung jawab atas kekacauan berbasis susu di apartemennya.
+
+Jam-jam berlalu dalam keheningan yang menegangkan, hanya diselingi oleh suara lift dangdut koplo dari lorong dan dengkuran halus dari apartemen Bu Rumi (yang terdengar mencurigakan mirip suara seseorang sedang mengoles sesuatu). Tepat ketika Budi hampir menyerah pada kantuk dan mulai mempertanyakan pilihan hidupnya, sebuah suara terdengar. Suara *kresk-kresk* lembut dari arah dapur.
+
+Dengan hati berdebar, Budi mengintip dari balik sofa. Sosok bayangan bergerak di dapur remang-remang. Pelakunya! Budi melompat keluar dari persembunyiannya, senter teracung seperti pedang cahaya murahan. "Aha! Kena kau, penjahat mentega!"
+
+Sosok itu membeku, lalu perlahan berbalik. Di bawah cahaya redup senter Budi, wajah pelaku terungkap. Itu adalah... Budi sendiri. Atau lebih tepatnya, Budi yang sedang tidur berjalan, dengan mata terpejam dan senyum damai di wajahnya, sambil tangannya dengan lihai mengoleskan sebongkah mentega langsung dari bungkusnya ke ubin berpola Paman Herman.
+
+Budi yang terjaga hanya bisa melongo, senternya terkulai lemas. Jadi, selama ini... dialah pelakunya? Konspirasi rumit, pesan ubin, hantu koki kue sus... semuanya hanyalah produk dari kebiasaan tidur berjalannya yang baru muncul, kemungkinan dipicu oleh stres pindahan dan konsumsi kafein berlebihan?
+
+Saat Budi yang tidur berjalan selesai dengan ritual anehnya dan kembali ke kamar tidur, Budi yang terjaga mendekati ubin yang baru saja 'dihias'. Ia memperhatikan bungkus mentega yang tergeletak di sampingnya. Mereknya "Mentega Cap Bintang Kejora - Ekstra Asin". Mentega yang sama persis dengan yang selalu digunakan almarhumah Neneknya untuk membuat kue nastar favorit Budi setiap Lebaran. Dan ubin berpola Paman Herman... jika dilihat lebih dekat lagi, dengan pencahayaan yang tepat dan tanpa asumsi konspiratif, pola bintik abu-abunya memang samar-samar menyerupai taburan keju di atas nastar.
+
+Wahyu itu menghantam Budi seperti satu ton mentega dingin. Ini bukan konspirasi. Ini bukan pesan kosmik. Ini hanyalah alam bawah sadarnya yang rindu pada kue nastar Nenek, yang termanifestasi dalam bentuk vandalisme mentega saat tidur. Sungguh sebuah penjelasan yang... mengecewakan sekaligus melegakan. Dan sedikit memalukan.
+
+Keesokan paginya, Budi membersihkan noda mentega terakhir dengan perasaan campur aduk. Ubin-ubin itu tidak lagi tampak berbisik misteri, hanya terlihat seperti keramik krem biasa. Mungkin ia akan mencoba membuat nastar sendiri akhir pekan ini. Atau mungkin ia hanya perlu mengurangi kopinya. Dan mungkin, hanya mungkin, ia akan mulai menghargai lift dangdut koplo itu sedikit lebih banyak. Setidaknya lift itu tidak membuatnya mengolesi lantai dengan produk susu di tengah malam.
+
+---
+**Illustration:** "A man in mismatched pajamas, sleepwalking with a blissful smile, is caught in the beam of a flashlight held by his identical, wide-awake self who looks utterly shocked. The sleepwalking man is meticulously buttering a floor tile that vaguely resembles a grumpy old man's face. The kitchen is dimly lit, and a wrapper of 'Mentega Cap Bintang Kejora - Ekstra Asin' lies discarded nearby. The overall mood is absurdly comical and slightly surreal."

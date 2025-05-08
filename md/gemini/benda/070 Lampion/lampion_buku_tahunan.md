@@ -1,0 +1,46 @@
+# Cahaya Redup di Halaman Paling Belakang
+
+## Awal Mula Kekacauan Kertas dan Lilin
+
+SMA Pelita Harapan Bangsa Nusantara Jaya Abadi, sebuah institusi pendidikan yang namanya lebih panjang dari rata-rata masa depan alumninya, sedang dilanda dua demam musiman sekaligus: demam buku tahunan dan demam festival lampion. Kedua acara ini, entah karena sinkronisitas kosmik atau kesalahan penjadwalan akut dari bagian administrasi yang terkenal lebih sering minum kopi daripada bekerja, jatuh pada minggu yang sama. Hasilnya adalah sebuah simfoni kekacauan yang melibatkan kilatan blitz kamera, guntingan kertas foto yang bertebaran, dan aroma samar lem kertas bercampur lilin panas.
+
+Di tengah pusaran pra-kelulusan ini, tersebutlah Budi Waluyo, seorang siswa kelas dua belas yang tingkat antusiasmenya terhadap kedua acara tersebut bisa disetarakan dengan seekor kungkang yang baru saja menelan pil tidur. Satu-satunya hal yang bisa membangkitkan minat Budi adalah koleksi tutup botol soda edisi terbatas miliknya, yang saat ini kekurangan satu varian rasa jeruk keprok langka. Namun, takdir, dalam bentuk surat keputusan OSIS yang salah alamat, menjebaknya dalam kepanitiaan gabungan Buku Tahunan dan Festival Lampion. Tugas spesifiknya: "Mengoptimalkan Sinergi Estetika Visual Antara Kenangan Tercetak dan Iluminasi Temporer," sebuah kalimat birokratis yang Budi terjemahkan sebagai "cari barang aneh di gudang buat properti foto dan dekorasi."
+
+Gudang sekolah adalah tempat di mana barang-barang terlupakan pergi untuk menjalani masa pensiun yang berdebu. Di antara tumpukan kursi patah, bola kempis, dan kerangka torso pelajaran biologi yang kehilangan beberapa organ vitalnya, Budi menemukan sebuah lampion. Bukan lampion kertas merah meriah biasa, tapi sebuah benda berbentuk segi delapan yang agak penyok, terbuat dari bahan seperti perkamen kaku berwarna kuning pucat, dan dihiasi simbol-simbol geometris aneh yang tampak seperti hasil corat-coret seorang matematikawan yang sedang bosan. Anehnya, lampion itu terasa sedikit hangat saat disentuh.
+
+"Ah, artefak kuno," gumam Profesor Sabarudin yang tiba-tiba muncul di belakang Budi, membuat pemuda itu nyaris menjatuhkan lampion antik tersebut. Profesor Sabarudin adalah entitas multi-fungsi di sekolah itu: Guru Fisika, Pembina OSIS, Penanggung Jawab Gudang, Ketua Klub Debat Bahasa Sansekerta, dan, yang paling relevan saat ini, Ahli Per-Lampion-an Amatir Bersertifikat (sertifikat yang ia cetak sendiri). "Mungkin peninggalan festival tahun kuda. Abaikan saja, Budi. Aerodinamikanya pasti sudah tidak optimal. Saya punya desain baru berdasarkan prinsip Bernoulli yang dimodifikasi dengan efek Coandă minor, dijamin terbang lebih stabil." Profesor itu kemudian menghilang secepat kemunculannya, meninggalkan Budi dengan lampion aneh dan perasaan bahwa fisika bisa jadi lebih rumit dari yang ia bayangkan.
+
+## Ambisi Mengkilap dan Dengungan Misterius
+
+Sementara Budi merenungkan nasib tutup botolnya, Siti "Si Ambisius" Lestari, ketua panitia buku tahunan yang energinya setara dengan reaktor nuklir mini, sedang merencanakan kudeta visual. Targetnya: memastikan fotonya terpampang paling megah, paling strategis, dan paling *viral* di buku tahunan. Dan yang lebih penting, fotonya harus dimasukkan ke dalam "Lampion Keberuntungan" legendaris yang akan diterbangkan pada malam puncak festival.
+
+Legenda Lampion Keberuntungan adalah cerita rakyat sekolah yang absurditasnya hanya bisa disaingi oleh menu makan siang kantin hari Selasa (nasi goreng rasa rendang). Konon, jika foto buku tahunan seseorang ditempel di lampion khusus ini saat diterbangkan, masa depan cerah gemilang penuh kemakmuran dan diskon belanja online akan terbentang di hadapannya. Tidak ada yang tahu pasti lampion mana yang "beruntung" itu, tapi rumor terbaru menunjuk pada sebuah lampion tua berbentuk aneh yang baru-baru ini terlihat di sekitar gudang. Siti, tentu saja, mencium peluang.
+
+Akibatnya, sesi foto buku tahunan berubah menjadi medan perang psikologis. Siti mencoba berbagai pose heroik, filter dramatis, dan properti aneh (termasuk meminjam kerangka torso biologi dari gudang) untuk memastikan fotonya paling menonjol. Kegaduhan ini menjadi pengalih perhatian yang sempurna dari keanehan-keanehan kecil yang mulai terjadi.
+
+Budi, yang ditugaskan menjaga lampion tua temuannya (karena tidak ada yang mau), mulai memperhatikan hal-hal ganjil. Lampion itu sesekali mengeluarkan dengungan rendah, nyaris tak terdengar, seperti kulkas yang sedang merenungi makna hidup. Cahaya lilin di dalamnya kadang berkedip dengan pola yang tidak acak – titik, garis, jeda – seolah sedang mencoba berkomunikasi dalam bahasa yang terlupakan. Saat iseng membuka buku tahunan angkatan 1987 yang ia temukan tergeletak di gudang (halamannya banyak yang hilang, mungkin dimakan rayap sastrawan), Budi menemukan coretan kecil di margin halaman terakhir: "Jika cahaya berbicara, dengarkan kodenya." Ia mengabaikannya sebagai coretan iseng siswa yang kelebihan hormon atau kekurangan kafein.
+
+Profesor Sabarudin, di sisi lain, terlalu sibuk menyalahkan kualitas kertas dan kelembaban udara atas performa lampion-lampion percobaannya yang lebih sering menukik ke tanah daripada terbang anggun. "Gravitasi tampaknya lebih agresif tahun ini," keluhnya sambil mencoret-coret rumus kompleks di papan tulis.
+
+## Malam Puncak Iluminasi dan Wahyu Tak Terduga
+
+Malam festival lampion tiba. Udara dipenuhi aroma jagung bakar dan ekspektasi berlebihan. Ratusan lampion berwarna-warni mulai menghiasi langit malam, menciptakan pemandangan yang cukup indah untuk sesaat mengalihkan perhatian dari fakta bahwa ujian akhir tinggal menghitung hari.
+
+Siti, dengan kelicikan seekor musang yang baru lulus kursus spionase, berhasil menyelinapkan fotonya – sebuah potret dramatis dengan latar belakang ledakan simulasi menggunakan tepung terigu – ke dalam lampion tua yang dijaga Budi. Dengan seringai penuh kemenangan, ia menyerahkan lampion itu kepada panitia penerbangan.
+
+Namun, lampion itu menolak bekerja sama. Alih-alih melesat ke angkasa seperti saudara-saudaranya yang lebih konformis, ia hanya melayang beberapa meter di atas tanah, berputar pelan, dan mulai memproyeksikan kedipan-kedipan cahayanya ke dinding gedung sekolah yang baru dicat ulang. Titik... Garis... Garis... Titik... Jeda...
+
+Kerumunan terdiam, bingung. Apakah ini bagian dari pertunjukan? Apakah lampion itu rusak? Apakah ini pertanda kiamat versi hemat energi?
+
+Hanya Budi yang otaknya tiba-tiba berputar lebih cepat. Dengungan... kedipan... catatan di buku tahunan tua... "Kode!" bisiknya. Ia mengeluarkan ponselnya, membuka aplikasi penerjemah Morse yang ia unduh iseng minggu lalu (karena siapa tahu suatu saat ia perlu berkomunikasi dengan kapal selam atau burung pelatuk).
+
+Hasil terjemahan muncul di layar: `LOKASI BRANKAS DARURAT KOORDINAT GUDANG BELAKANG RAK BESI KETIGA KOMBINASI TANGGAL PENDIRIAN SEKOLAH TERBALIK RESEP KUE SUS TERLAMPIR`
+
+Butuh beberapa saat bagi Budi – dan kemudian seluruh kerumunan yang mulai berbisik-bisik – untuk mencerna informasi ini. Lampion Keberuntungan itu bukanlah portal menuju masa depan gemilang. Ia adalah sistem komunikasi darurat super kuno, kemungkinan besar dibuat oleh kepala sekolah pertama yang paranoid, untuk menunjukkan lokasi brankas rahasia berisi dana talangan sekolah (dan, yang lebih penting bagi sebagian siswa, resep legendaris kue sus Bu Kantin yang selalu ludes sebelum jam istirahat kedua). Simbol-simbol aneh itu adalah petunjuk aktivasinya. "Keberuntungan" yang dimaksud adalah menemukan dana cadangan jika sekolah suatu hari nanti mengalami kebangkrutan finansial atau kehabisan kue sus.
+
+Kekacauan meletus dalam skala yang belum pernah terjadi sebelumnya. Kepala Sekolah saat ini, Bapak Sutisna, wajahnya memucat seperti kertas HVS. Profesor Sabarudin berdiri terpaku, menggumamkan sesuatu tentang anomali fisika dan kemungkinan medan magnet lokal yang tidak bersahabat. Siti Lestari menatap nanar ke arah lampion yang kini cahayanya meredup, impian masa depannya yang gemilang terdegradasi menjadi prospek mengetahui rasio tepung dan telur dalam adonan kue.
+
+Buku tahunan SMA Pelita Harapan Bangsa Nusantara Jaya Abadi tahun itu menjadi legendaris. Di halaman paling belakang, di bawah bagian "Kenangan Tak Terlupakan," terpampang foto Siti yang tampak sangat bingung, berdiri di sebelah lampion segi delapan yang memproyeksikan serangkaian titik dan garis samar ke dinding. Di sebelahnya, Budi Waluyo tersenyum tipis, bukan karena resolusi misteri itu, tapi karena ia baru saja menemukan tutup botol soda rasa jeruk keprok edisi terbatas yang terselip di dekat engsel brankas yang baru terbuka. Prioritas, bagaimanapun, adalah prioritas.
+
+---
+**Illustration:** "A bewildered high school student in an overly dramatic pose (from a yearbook photo attempt) is awkwardly taped onto a strange, slightly dented octagonal paper lantern that's hovering low to the ground, projecting Morse code dots and dashes onto a nearby school wall, while apathetic student Budi ignores the chaos, happily examining a bottle cap he just found near a ridiculously oversized, dusty old safe that has just swung open revealing stacks of cash and a single, handwritten recipe card labeled 'SECRET SUS CAKE'."

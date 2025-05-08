@@ -1,0 +1,38 @@
+# Orasi Sumbang Sang Maestro Flute
+
+## Pertemuan Tahunan yang Ditunggu-tunggu (Oleh Mungkin Tiga Orang)
+
+Aula Permata Senja di Hotel Melati Muram adalah tempat yang, secara teori, dirancang untuk perayaan. Namun, pada praktiknya, ia lebih sering menjadi saksi bisu pertemuan-pertemuan yang tingkat antusiasmenya bersaing ketat dengan rapat komite peninjauan standar ukuran baut metrik. Sore itu, Asosiasi Kolektor Perangko Langka dan Agak Terlupakan (AKPLAT) mengadakan pertemuan tahunan ke-37 mereka, sebuah acara yang secara konsisten berhasil menurunkan tingkat kafein kolektif di seluruh kota setiap kali digelar.
+
+Di tengah kerumunan yang didominasi oleh sweater rajut dan kacamata tebal, berdirilah Barnaby "Bunny" Wibisono. Bunny bukanlah kolektor perangko. Kehadirannya di sana adalah hasil dari serangkaian kesalahpahaman birokrasi dan janji yang dibuat saat ia sedang kurang fokus karena memikirkan aransemen ulang lagu "Cicak di Dinding" untuk instrumen tiup solo. Tugasnya hari ini: membacakan pidato pembukaan yang ditulis oleh ketua asosiasi, Bapak Haryanto Kertas Lakmus, seorang pria yang menganggap penggunaan koma yang berlebihan sebagai puncak pemberontakan pribadi.
+
+Namun, Bunny punya rencana. Di tangannya tergenggam dua benda: selembar kertas berisi pidato yang keringnya bisa menyerap kelembaban satu ruangan penuh, dan sebuah seruling. Bukan sembarang seruling, melainkan pusaka keluarga yang menurut legenda (yang kemungkinan besar diciptakan oleh kakek buyut Bunny sendiri setelah terlalu banyak minum tuak) terbuat dari tulang paha Dodo terakhir yang masih perawan. Secara fisik, benda itu lebih mirip pipa ledeng yang pernah coba dicat emas tapi gagal total.
+
+## Seni Pidato dan Tiupan Jiwa
+
+"Saudara-saudara filatelis yang terhormat," Bunny memulai, suaranya sedikit bergetar – bukan karena gugup, tapi karena antisipasi artistik. Ia menarik napas dalam, bukan untuk melanjutkan kalimat, tapi untuk meniup nada pertama dari seruling Dodo-nya. Nada yang keluar terdengar seperti kucing terjepit pintu mobil.
+
+Bunny mengabaikan kerutan kolektif di dahi para hadirin. Baginya, ini adalah *interpretasi*. "Kita berkumpul hari ini..." lanjutnya, diikuti oleh serangkaian nada tril cepat yang sepertinya dimaksudkan untuk mengekspresikan semangat kebersamaan, tapi lebih terdengar seperti alarm mobil rusak. "...untuk merayakan keindahan dan sejarah yang terkandung dalam secarik kertas berperekat." Kali ini, ia meniup nada panjang, melengking, dan sumbang yang membuat beberapa alat bantu dengar di barisan depan mengeluarkan bunyi *feedback* menyakitkan.
+
+Pidato Bapak Haryanto, seperti yang diduga, adalah sebuah mahakarya ketidakjelasan teknis. Isinya melompat dari "analisis mendalam tentang variasi warna tinta pada Perangko Merah Hindia Belanda 1864" ke "pentingnya menjaga tingkat kelembaban optimal untuk album perangko menggunakan silica gel merek ‘Anti Lembab Jaya’". Bunny, dengan keyakinan seorang seniman sejati yang karyanya disalahpahami, mencoba menerjemahkan setiap poin teknis ini ke dalam bahasa musik universal. Pembahasan tentang perforasi bergerigi 11½ diiringi dengan staccato cepat dan tidak beraturan. Bagian tentang lem perangko yang menguning karena usia mendapat sentuhan melodi minor yang sedih dan agak fals.
+
+Di sudut ruangan, seorang wanita tua bernama Ibu Puspita gelisah. Bukan hanya karena serangan sonik dari panggung, tapi karena bros "Blue Mauritius" palsu kesayangannya – sebuah replika yang dibuat dengan sangat buruk tapi memiliki nilai sentimental setara GDP negara kecil baginya – hilang dari tas tangannya. Kecurigaan mulai menyebar seperti jamur di musim hujan, melirik sinis ke arah Bunny yang tampak semakin larut dalam dunianya sendiri. Tentu saja, siapa lagi yang akan mencuri bros perangko palsu di acara seperti ini selain orang aneh yang meniup seruling tulang Dodo palsu? Ini adalah logika AKPLAT yang tak terbantahkan.
+
+## Sebuah Momen Pencerahan (atau Kebetulan Absurd Semata)
+
+Sementara Bunny mencapai bagian pidato tentang "keamanan berlapis dalam penyimpanan koleksi berharga, termasuk penggunaan brankas mini dengan kombinasi acak," ia memutuskan ini adalah momen untuk klimaks musikalnya. Ia mengambil napas paling dalam, membusungkan dada, dan meniupkan serangkaian nada paling kompleks dan – sejujurnya – paling menyakitkan telinga sepanjang penampilannya. Nada terakhir, sebuah tiupan panjang yang bergetar hebat dan berakhir dengan bunyi *plonk* aneh, adalah nada yang sering keluar tanpa diundang dari seruling keramatnya. Bunny menyebutnya "Nada Kejujuran Jiwa". Orang lain mungkin menyebutnya "Kerusakan Struktural Pipa".
+
+Tepat saat nada *plonk* itu bergema di keheningan aula yang canggung, terdengar bunyi *klik* mekanis yang cukup keras dari sudut tempat Ibu Puspita tadi duduk dengan gelisah. Sebuah brankas mini berwarna krem, yang selama ini tersembunyi di balik tumpukan majalah filateli usang, terbuka dengan sendirinya. Di dalamnya, berkilauan di bawah cahaya lampu neon yang redup, tergeletak bros "Blue Mauritius" palsu yang hilang.
+
+Keheningan pecah. Tapi bukan oleh tepuk tangan meriah untuk Bunny, melainkan oleh desahan lega kolektif dan gumaman kebingungan. Ibu Puspita berlari tergopoh-gopoh mengambil brosnya, sambil menatap Bunny dengan campuran rasa terima kasih dan ketakutan. Ternyata, kombinasi brankas mini miliknya adalah serangkaian angka yang secara akustik, entah bagaimana, setara dengan frekuensi nada sumbang terakhir yang legendaris dari seruling Bunny. Sebuah kebetulan yang begitu kosmik dan tidak masuk akal sehingga hanya bisa terjadi di pertemuan AKPLAT.
+
+## Gema Seruling di Lorong Kebetulan
+
+Bunny menurunkan serulingnya, wajahnya bersinar. "Anda lihat?" katanya pada hadirin yang masih terpana, "Musik! Musik membuka segalanya! Bahkan brankas!" Ia sama sekali tidak menyadari ironi atau kebetulan absolut dari situasi tersebut. Baginya, ini adalah validasi tertinggi atas filosofi hidupnya: bahwa tidak ada masalah, sekecil atau sebesar apa pun, yang tidak bisa diselesaikan dengan beberapa tiupan seruling yang (menurutnya) penuh perasaan.
+
+Pidato Bapak Haryanto Kertas Lakmus tidak pernah selesai dibacakan. Acara dilanjutkan dengan sesi minum teh dan biskuit jahe yang sedikit basi, di mana topik pembicaraan utama bukanlah perangko, melainkan kemungkinan adanya hubungan mistis antara seruling purba, frekuensi akustik, dan kunci kombinasi brankas murahan. Bunny Wibisono, sang maestro tak diundang, menghabiskan sisa sore itu menjelaskan teorinya tentang "resonansi simpatik filatelik" kepada siapa saja yang kurang cepat menghindar.
+
+Tidak ada yang benar-benar yakin apakah Bunny seorang jenius yang disalahpahami, orang paling beruntung di dunia, atau sekadar individu aneh yang kebetulan memiliki seruling dengan cacat produksi yang sangat spesifik. Tapi satu hal yang pasti: pertemuan tahunan AKPLAT ke-37 akan dikenang bukan karena perangkonya, tapi karena orasi sumbang yang secara tidak sengaja memecahkan kasus hilangnya bros palsu paling berharga di ruangan itu. Dan mungkin, hanya mungkin, tulang Dodo itu memang punya sedikit keajaiban. Atau mungkin itu hanya pipa PVC. Dunia ini penuh misteri yang aneh.
+
+---
+**Illustration:** "A middle-aged man in a slightly-too-tight suit stands awkwardly on a small stage in a dreary hotel ballroom, enthusiastically playing a wonky-looking flute made of what looks like painted plumbing pipe. In front of him, an audience of elderly people in knitted sweaters look bewildered, some asleep, one clutching a magnifying glass suspiciously. In the corner, a small, cheap-looking safe box has just clicked open, revealing a gaudy, obviously fake postage stamp brooch inside. The overall mood is surreal and comically underwhelming."

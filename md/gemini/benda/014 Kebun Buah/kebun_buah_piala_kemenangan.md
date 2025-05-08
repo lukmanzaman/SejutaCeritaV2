@@ -1,0 +1,48 @@
+# Trofi yang Terlalu Matang
+
+## Ambisi Renyah Seorang Pensiunan
+
+Reginald Puspawijaya, seorang pria yang menghabiskan empat puluh tahun hidupnya mengkategorikan buku berdasarkan sistem desimal Dewey yang rumit—sebuah pekerjaan yang memberinya kepuasan sunyi dan sedikit bintik-bintik di punggung tangannya—kini mendedikasikan masa pensiunnya pada sesuatu yang jauh lebih bergejolak: menanam apel. Bukan sembarang apel, tentu saja. Apel yang ditanamnya di petak tanah belakang rumahnya yang sempit, terjepit di antara bengkel las Pak Joko dan tempat penampungan kucing liar Bu Menik, adalah Apel Varietas Agung Ciptaning Gusti, atau setidaknya itulah nama yang tertera pada label benih yang dibelinya dari seorang pria mencurigakan di pasar malam yang juga menjual sisir yang bisa memprediksi cuaca (hasil prediksinya seringkali salah, tapi sisirnya memang bagus untuk merapikan rambut).
+
+Obsesi Reginald bukanlah pada apel itu sendiri, melainkan pada apa yang apel itu bisa raih: Piala Apel Emas Tahunan Desa Suka Makmur. Sebuah trofi yang, menurut legenda desa yang lebih sering dibisikkan daripada diceritakan, tidak hanya dilapisi emas (meskipun beberapa skeptis menduga itu kuningan yang dipoles dengan sangat rajin), tetapi juga memiliki kemampuan samar untuk membuat cucian lebih cepat kering jika diletakkan di dekat jemuran saat bulan purnama. Reginald sangat menginginkan piala itu. Keinginan itu membakar di dadanya seperti sambal terasi yang salah masuk tenggorokan.
+
+Setiap pagi, Reginald keluar ke kebunnya, mengenakan topi fedora yang agak miring dan sepatu bot karet berwarna kuning cerah, terlepas dari cuaca. Dia tidak hanya menyirami pohon-pohon apelnya; dia *berkomunikasi* dengan mereka. Komunikasinya berbentuk pembacaan puisi-puisi karyanya sendiri, yang sebagian besar berkisah tentang kesepian rak buku atau tragedi tinta pulpen yang habis di saat genting. Pohon-pohon apel itu, sejujurnya, tampak tidak terlalu terkesan, tetapi Reginald yakin ini memberikan 'kedalaman emosional' pada buah yang dihasilkan. Selain itu, dia juga menerapkan pupuk rahasia yang resepnya dia temukan terselip di dalam buku masak era kolonial milik nenek buyutnya, tepat di antara resep rendang tujuh hari dan cara mengawetkan tapir. Bahan utamanya, sejauh yang bisa Reginald terjemahkan dari tulisan tangan miring dan berlumut itu, adalah campuran ampas kopi, serbuk gergaji jati, dan—ini bagian yang paling membingungkan—tiga tetes air mata penyesalan sukarela. Mendapatkan bahan terakhir ini terbukti cukup menantang setiap minggunya.
+
+## Rivalitas Sunyi dan Sarung Tangan Ungu
+
+Tantangan terbesar Reginald bukanlah mendapatkan air mata penyesalan atau membuat pohon apelnya mengapresiasi metafora yang buruk. Tantangan terbesarnya adalah Bu Sulasmi. Seorang wanita bertubuh kecil dengan tatapan setajam pisau bedah dan kegemaran memakai sarung tangan berkebun berwarna ungu terang, apa pun aktivitasnya. Bu Sulasmi telah memenangkan Piala Apel Emas selama tujuh tahun berturut-turut. Apel-apelnya selalu sempurna secara geometris, berkilau tanpa cela, dan memiliki rasa yang... yah, seperti apel. Sangat apel. Tidak ada kejutan, tidak ada drama, hanya rasa apel yang solid dan dapat diandalkan. Justru kesempurnaan yang membosankan inilah yang membuat Reginald gemas.
+
+"Apel itu harus punya cerita, Bu Sulasmi!" seru Reginald suatu sore, ketika mereka kebetulan bertemu di dekat pagar pembatas kebun mereka yang reyot. "Apel Anda... mereka seperti pegawai negeri sipil yang mendekati pensiun. Bisa diandalkan, tapi kurang greget!"
+
+Bu Sulasmi, yang sedang memoles salah satu apelnya dengan kain flanel (tentu saja sambil mengenakan sarung tangan ungunya), hanya mengangkat sebelah alisnya. "Apel," katanya pelan, dengan suara seperti kerikil yang digelindingkan di atas sutra, "adalah apel." Lalu dia kembali memoles. Interaksi itu, seperti kebanyakan interaksi dengan Bu Sulasmi, berakhir begitu saja, meninggalkan Reginald dengan perasaan frustrasi dan keinginan mendadak untuk menulis haiku tentang kesia-siaan eksistensi.
+
+Ada desas-desus di desa. Beberapa mengatakan Bu Sulasmi menggunakan sihir kuno. Yang lain menduga dia menyuap juri dengan selai apel buatannya yang legendaris (yang ironisnya, tidak pernah dia ikutkan lomba). Reginald sendiri curiga Bu Sulasmi melakukan sesuatu yang lebih sederhana namun licik, seperti mengganti apelnya dengan model lilin yang sangat realistis pada detik-detik terakhir penjurian. Ini, tentu saja, adalah umpan palsu yang ditanam oleh pikirannya sendiri yang terlalu aktif.
+
+## Hari Penghakiman dan Gelembung Mikro yang Membingungkan
+
+Hari Kompetisi Apel Tahunan tiba dengan langit mendung yang mengancam namun tidak kunjung hujan, tipikal cuaca yang tampaknya dirancang khusus untuk meningkatkan kecemasan kolektif. Aula desa dipenuhi aroma apel, keringat gugup, dan semir furnitur (Pak Lurah bersikeras agar semua meja kayu mengkilap). Para kontestan berdiri di belakang meja mereka, menampilkan buah-buah unggulan mereka di atas tatakan beludru atau, dalam kasus Reginald, di atas tumpukan buku puisi bekas.
+
+Juri terdiri dari tiga orang: Pak Lurah sendiri (yang lebih tertarik pada potensi apel untuk dijadikan pai), Bu Retno (guru Biologi pensiun yang membawa mikroskop), dan seorang pria bernama Profesor Astrajingga (gelar profesornya diragukan, dan spesialisasinya konon adalah "Metafisika Hortikultura"). Penjurian berlangsung lambat dan penuh ritual aneh. Bu Retno mengamati setiap apel di bawah mikroskopnya, menggumamkan sesuatu tentang struktur selulosa. Pak Lurah mengetuk-ngetuk setiap apel, seolah memeriksa kematangan semangka. Profesor Astrajingga hanya menatap setiap apel dalam diam selama lima menit penuh sebelum mencatat sesuatu di buku catatannya dengan pena bulu angsa.
+
+Ketika giliran apel Reginald tiba, Profesor Astrajingga menatapnya lebih lama dari biasanya. Kemudian dia mendekat, menyipitkan matanya. "Menarik," gumamnya. "Ada... efervesensi subtil di permukaannya. Semacam... gelembung mikro yang membiaskan cahaya dengan cara yang... membangkitkan pertanyaan tentang dualitas partikel-gelombang."
+
+Reginald mengerutkan kening. Gelembung mikro? Satu-satunya hal tidak biasa yang dia ingat adalah minggu lalu, ketika dia kehabisan air dan, dalam kepanikan, menyiram salah satu pohon apelnya dengan sebotol soda rasa jeruk yang sudah agak kempes yang dia temukan di bawah kursi mobilnya. Mungkinkah itu?
+
+Apel Bu Sulasmi, seperti biasa, sempurna. Tidak ada gelembung mikro, tidak ada aura metafisika, hanya apel yang sangat apel.
+
+Pengumuman pemenang membuat seluruh aula menahan napas. Pak Lurah berdehem. "Setelah melalui pertimbangan mendalam dan perdebatan filosofis yang sengit mengenai ontologi keapelan," katanya, membaca dari secarik kertas dengan gaya seorang pembawa berita yang melaporkan invasi alien skala kecil, "juri telah memutuskan. Pemenang Piala Apel Emas tahun ini adalah... Reginald Puspawijaya!"
+
+Reginald tertegun. Bu Sulasmi hanya mengangguk samar, seolah sudah menduga hasil yang tidak terduga ini, lalu mulai membereskan apel-apelnya dengan ketenangan yang meresahkan. Saat Reginald maju untuk menerima piala emas (yang terasa agak lengket dan berbau samar seperti keju tua), Profesor Astrajingga menepuk pundaknya. "Gelembung mikro itu, Tuan Puspawijaya," bisiknya. "Sungguh sentuhan jenius. Mengubah persepsi kita tentang apa artinya menjadi sebuah apel." Rupanya, soda rasa jeruk kempes adalah kunci kemenangan yang absurd.
+
+## Konsekuensi Kemenangan yang Lengket
+
+Reginald membawa pulang Piala Apel Emas dengan perasaan campur aduk antara kemenangan dan kebingungan. Dia meletakkannya di rak buku, di antara ensiklopedia burung-burung langka dan novel detektif Skandinavia. Piala itu memang berkilau, meskipun kilauannya agak... tidak merata.
+
+Malam itu, saat Reginald sedang mencoba menulis puisi tentang kemenangan tak terduga dan soda jeruk, dia mendengar suara aneh dari arah rak buku. Semacam suara *kriuk-kriuk* pelan, diselingi desisan samar. Dia mendekat dengan hati-hati. Piala Apel Emas itu tampak sedikit berbeda. Warnanya sedikit lebih oranye, dan bentuknya... apakah tadi pagi bagian atasnya semancung itu?
+
+Terselip di bawah alas piala ada secarik kertas kecil, ditulis dengan tulisan tangan yang sama miring dan berlumutnya dengan resep pupuk nenek buyutnya. Bunyinya: *"Selamat! Untuk menjaga kilau dan integritas struktural Piala Apel Emas, harap olesi seluruh permukaan dengan selai nanas berkualitas baik setiap Selasa Kliwon tengah malam. Kegagalan untuk melakukan ini dapat mengakibatkan transformasi spontan menjadi flamingo taman plastik."*
+
+Reginald menatap piala itu, lalu ke kalender. Besok adalah Selasa Kliwon. Dia mendesah. Rupanya, memenangkan kompetisi apel paling bergengsi di desa hanyalah awal dari masalah yang jauh lebih lengket dan tropis. Dia bertanya-tanya apakah Bu Sulasmi tahu tentang ini. Mungkin itulah sebabnya wanita itu tampak begitu tenang saat kalah. Mungkin tujuh tahun merawat piala pemakan selai sudah cukup baginya.
+
+---
+**Illustration:** "A bewildered elderly man in a slightly-too-small fedora and bright yellow rubber boots stands in a tiny, cluttered garden, nervously offering a jar of pineapple jam to a golden apple trophy perched precariously on a stack of poetry books. The trophy seems to be faintly glowing and sweating cheese. In the background, a stern-looking old woman in purple gardening gloves watches disapprovingly over a rickety fence, holding a geometrically perfect apple."

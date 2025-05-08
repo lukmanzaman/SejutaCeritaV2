@@ -1,0 +1,42 @@
+# Manual Perawatan Kelinci Untuk Penjaga Kaktus
+
+## Di Mana Duri Lebih Berharga dari Emas (Setidaknya Menurut Beberapa Orang)
+
+Desa Sumber Duri bukanlah tempat yang akan Anda temukan di brosur pariwisata standar. Kecuali, tentu saja, brosur tersebut secara spesifik ditujukan untuk penggemar berat vegetasi sukulen yang memiliki kecenderungan masokistik ringan atau arsitek lanskap dengan selera humor yang sangat kering. Desa ini, yang terjepit di antara lembah yang udaranya berbau seperti kaus kaki basah dan perbukitan yang kemiringannya menentang hukum gravitasi dasar, memiliki satu klaim ketenaran: Kaktus Agung Reginald.
+
+Reginald bukanlah kaktus biasa. Tingginya menjulang seperti menara apartemen sederhana yang dibangun oleh kontraktor yang sedikit terlalu ambisius, dan lingkar pinggangnya cukup untuk membuat tiga pesumo kelas berat merasa minder. Tapi bukan ukurannya yang membuatnya istimewa. Bukan pula usianya, yang menurut legenda lokal lebih tua dari konsep ‘sarapan pagi’. Yang membuat Reginald istimewa adalah duri-durinya. Setiap duri berkilau dengan rona keemasan halus saat fajar dan senja, menghasilkan fenomena optik yang oleh penduduk setempat disebut "Kilau Reginald" dan oleh para ilmuwan disebut "pembiasan cahaya pada partikel debu yang kebetulan menempel, mungkin." Ekonomi Sumber Duri secara misterius bergantung pada Reginald, meskipun tidak ada yang benar-benar yakin bagaimana caranya. Ada teori tentang turis (yang jarang datang), penjualan duri yang rontok (ilegal menurut Perda No. 3), atau sekadar kebanggaan kolektif yang entah bagaimana bisa dikonversi menjadi gandum dan bahan bakar.
+
+Penjaga resmi Reginald adalah seorang pria bernama Albert Pumble. Albert adalah tipe orang yang menganggap instruksi perakitan furnitur sebagai bacaan ringan dan memiliki koleksi penjepit kertas yang dikategorikan berdasarkan tahun produksi dan tingkat kilap. Pekerjaannya, yang diwariskan turun-temurun seperti resep sup keluarga yang meragukan, melibatkan pemolesan duri Reginald (hanya yang mudah dijangkau), penyiraman terjadwal (setiap bulan purnama ketiga, kecuali jika bertepatan dengan hari diskon supermarket), dan yang paling penting, membaca *Manual Perawatan Kaktus Agung Sumber Duri Edisi ke-17 Revisi Tambahan Lampiran C*. Manual ini setebal batu nisan dan ditulis dalam prosa yang akan membuat pengacara pajak paling berpengalaman pun mengantuk.
+
+## Ancaman Berbulu dan Misteri Gigi Seri
+
+Kehidupan Albert yang teratur dan dapat diprediksi—seperti pola cuaca di gurun pasir yang sangat membosankan—mulai terusik oleh fenomena baru yang membingungkan: kelinci. Bukan sembarang kelinci, tapi gerombolan kelinci yang menunjukkan tingkat organisasi yang biasanya hanya terlihat pada semut pemotong daun atau tim akuntan menjelang akhir tahun fiskal.
+
+Awalnya, Albert mengabaikannya. Kelinci adalah bagian dari lanskap, seperti batu atau politisi lokal yang sesekali muncul untuk berfoto. Tapi kemudian, kelinci-kelinci itu mulai mendekati Reginald. Mereka tidak terlihat tertarik pada bagian hijau berdaging kaktus, yang melegakan Albert karena Bab 12 manual secara eksplisit melarang konsumsi bagian tanaman oleh mamalia pengerat. Sebaliknya, mereka tampak terpesona oleh duri-durinya.
+
+Mereka akan duduk berjam-jam, menatap duri-duri emas itu dengan tatapan yang Albert, dalam imajinasinya yang terlalu aktif setelah membaca Bab 23 tentang "Potensi Ancaman Psikis terhadap Sukulen", terjemahkan sebagai ‘kerinduan yang mendalam’. Lalu, suatu pagi, Albert menemukan bukti pertama: beberapa duri di bagian bawah Reginald tampak… terkikis? Seperti ada yang mencoba mengasahnya.
+
+"Tidak mungkin," gumam Albert pada dirinya sendiri, sambil membolak-balik manual ke bagian "Anomali Permukaan Duri". Manual itu menawarkan beberapa kemungkinan: erosi angin mikro, defisiensi mineral langka, atau aktivitas jamur intergalaksi (catatan kaki menyarankan untuk mengabaikan yang terakhir kecuali jika disertai dengan penampakan cahaya aneh dan bau belerang). Tidak ada satu kata pun tentang kelinci pengasah gigi.
+
+Invasi kelinci meningkat. Mereka datang dalam gelombang senyap saat fajar, masing-masing membawa—dan ini bagian yang membuat Albert mempertanyakan kewarasannya—serpihan batu kecil atau potongan logam berkarat. Mereka akan mendekati Reginald, memilih duri, dan mulai mengasah gigi seri mereka dengan semangat seorang pengrajin perhiasan yang sedang mengerjakan pesanan mendesak. Suara kikisan samar memenuhi udara pagi, suara yang membuat bulu kuduk Albert berdiri.
+
+Penduduk desa mulai panik. Ekonomi mereka yang rapuh (dan masih belum jelas) terancam. Kepala Desa, seorang wanita bernama Mildred Clutterbuck yang memerintah dengan kombinasi ketegasan dan kebingungan abadi, segera membentuk Komite Darurat Penanggulangan Ancaman Pengerat Berbulu (KDPAPB). Pertemuan pertama KDPAPB menghasilkan tiga proposal: membangun tembok raksasa di sekeliling Reginald (ditolak karena biaya dan fakta bahwa kelinci bisa melompat), menyewa elang penjaga (ditolak karena elang terakhir di area itu terlihat sedang berlibur di pantai), dan meminta Albert untuk "melakukan sesuatu" (disetujui dengan suara bulat).
+
+## Bab 37 Sub-bagian iv: Solusi yang Tidak Terduga
+
+Dibebani tanggung jawab dan didorong oleh kepanikan kolektif, Albert mengurung diri dengan Manual Edisi ke-17. Dia membaca bab demi bab, dari "Teknik Penyiraman Optimal Saat Gerhana Bulan Parsial" hingga "Prosedur Evakuasi Darurat Jika Kaktus Tiba-Tiba Mengembangkan Kecerdasan dan Meminta Kopi". Dia hampir menyerah ketika matanya tertumbuk pada sub-bagian yang terlupakan di Bab 37: "Interaksi Tak Terduga dengan Fauna Lokal (Catatan Tambahan)".
+
+Di sana, di antara paragraf tentang kumbang penggerek kayu dan potensi ancaman dari burung pelatuk yang terlalu antusias, ada satu kalimat aneh: *"...beberapa spesies Leporidae lokal mungkin menunjukkan ketertarikan pada struktur kristal duri karena kesamaannya dengan material abrasif alami yang digunakan untuk perawatan gigi seri. Solusi: sediakan alternatif yang lebih menarik."*
+
+Alternatif? Manual itu tidak merinci. Albert menatap keluar jendela, ke arah barisan kelinci yang dengan tekun mengasah gigi mereka pada warisan desanya. Sebuah ide, absurd dan tidak praktis, mulai terbentuk di benaknya. Ide yang melibatkan persediaan batu apung tua milik kakeknya dan beberapa botol lem super.
+
+Keesokan paginya, saat gerombolan kelinci tiba untuk ritual mengasah gigi harian mereka, mereka disambut pemandangan baru. Di sekeliling pangkal Reginald, Albert telah menancapkan ratusan batang kayu kecil. Di ujung setiap batang kayu, dilem dengan hati-hati, adalah sepotong kecil batu apung.
+
+Kelinci-kelinci itu berhenti. Ada keheningan yang tegang. Pemimpin mereka, seekor kelinci gemuk dengan bekas luka di telinganya yang oleh Albert dijuluki "Jenderal Fluffenstuff", maju perlahan. Ia mengendus salah satu batang kayu dengan batu apung. Kemudian, dengan ragu, ia mulai menggosokkan giginya pada batu apung itu. Matanya melebar—jika kelinci bisa melebarkan mata karena terkejut. Teksturnya sempurna! Jauh lebih memuaskan daripada duri emas yang keras kepala itu.
+
+Satu per satu, kelinci lain mengikuti. Suara kikisan yang memuaskan kini berasal dari batang-batang kayu, bukan dari Reginald. Invasi telah dialihkan. Desa Sumber Duri selamat, meskipun sekarang mereka memiliki masalah baru: bagaimana cara menjelaskan kepada turis (jika ada yang datang) mengapa kaktus keramat mereka dikelilingi oleh ratusan sikat gigi kelinci darurat.
+
+Albert Pumble, sang pahlawan tanpa disadari, kembali ke rutinitasnya, sesekali menambahkan "Manajemen Alternatif Pengasah Gigi Kelinci" ke dalam daftar tugasnya. Manual Edisi ke-17 tetap menjadi panduannya, sebuah bukti bahwa jawaban atas masalah paling absurd di dunia terkadang tersembunyi di tempat yang paling membosankan. Dan kelinci? Mereka mendapatkan gigi seri paling terawat di seluruh lembah, siap untuk menghadapi tantangan berikutnya, apa pun itu—mungkin mengunyah fondasi balai desa, siapa tahu?
+
+---
+**Illustration:** "A comically large, golden-spiked cactus named Reginald being meticulously 'groomed' by an army of fluffy bunnies wearing tiny construction helmets, each diligently filing their teeth on small pumice stones glued to sticks planted around the cactus base. In the background, a flustered man in an ill-fitting safari suit (Albert Pumble) consults an absurdly thick manual titled 'Reginald's Care Vol. XVII'. The overall style is whimsical and slightly chaotic."

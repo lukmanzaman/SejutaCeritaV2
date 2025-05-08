@@ -1,0 +1,56 @@
+# Operasi Zebra Kuning Menyala
+
+## Persimpangan Paling Fotogenik di Distrik Tujuh
+
+Di jantung Distrik Tujuh, sebuah area urban yang lebih terkenal karena jumlah komplain per kapita mengenai kebisingan klakson daripada keindahan arsitekturalnya, terdapat sebuah persimpangan. Bukan persimpangan biasa, tentu saja. Ini adalah Persimpangan Eksperimental Model 7-Gamma, buah dari inisiatif ambisius Dewan Kota yang bertajuk "Harmonisasi Lalu Lintas Melalui Flora Fotogenik". Tujuan program ini, setidaknya menurut brosur setebal 80 halaman yang dicetak di atas kertas daur ulang beraroma lavender, adalah untuk "meningkatkan pengalaman penyeberangan jalan warga sekaligus menyediakan konten Instagrammable yang berkelanjutan".
+
+Bagian terpenting dari program ini – atau setidaknya yang paling mencolok mata dan mahal – adalah penanaman Helianthus Experimentalis #7, varietas bunga matahari hasil rekayasa genetika canggih, tepat di pulau kecil pembatas jalan, persis di samping tiang lampu penyeberangan. Bunga ini, dengan kelopak kuning menyala yang hampir tidak wajar terangnya, dirancang khusus oleh para ilmuwan hortikultura kota (yang biasanya menghabiskan waktu mereka mengembangkan varietas kubis tahan siput) untuk memiliki satu kemampuan unik: ia akan selalu menghadap sumber cahaya terkuat. Teorinya sederhana, bahkan elegan: di siang hari, ia menghadap matahari; saat lampu hijau pejalan kaki menyala, ia akan berputar anggun menghadap para penyeberang, seolah-olah menyapa dengan senyum klorofilnya. Sebuah sentuhan kecil yang, menurut komite estetika, akan "merevolusi interaksi manusia-trotoar".
+
+## Kegelisahan Seorang Petugas Berompi Oranye
+
+Barnaby Puddlewick adalah seorang pria yang hidupnya diatur oleh garis-garis putih di aspal dan siklus tiga warna lampu lalu lintas. Sebagai petugas lalu lintas senior di Persimpangan 7-Gamma, ia menganggap dirinya sebagai benteng terakhir keteraturan di tengah kekacauan urban. Kehadiran Helianthus Experimentalis #7, atau yang diam-diam ia juluki "Si Kuning Hiperaktif", mulai menggerogoti benteng kewarasannya.
+
+Awalnya memang menggemaskan. Bunga itu melakukan persis seperti yang dijanjikan. Matahari terbit, ia menghadap timur. Matahari di atas kepala, ia mendongak. Lampu hijau pejalan kaki menyala, kepalanya yang besar berputar pelan, seolah mengangguk sopan. Turis menyukainya. Bloger gaya hidup memujinya. Dewan Kota menepuk punggung mereka sendiri.
+
+Namun, masalah mulai muncul ketika matahari terbenam. Ternyata, para ilmuwan hortikultura tidak memperhitungkan intensitas cahaya malam perkotaan. Lampu sorot dari mobil yang berhenti di lampu merah, papan iklan LED raksasa yang mempromosikan minuman bersoda terbaru di seberang jalan, bahkan lampu *flash* dari ponsel remaja yang mencoba mengambil *selfie* dramatis – semua itu adalah "sumber cahaya terkuat" bagi Si Kuning Hiperaktif.
+
+Hasilnya adalah pemandangan yang membingungkan. Kepala bunga itu kini bergerak seperti penari *breakdance* yang kelebihan kafein. Ia bisa berputar 180 derajat dalam sepersekian detik untuk mengikuti sorot lampu mobil, lalu tiba-tiba membanting kepalanya ke arah lain karena kilatan kamera, sebelum akhirnya terpaku pada cahaya hijau pejalan kaki yang menyala, hanya untuk tersentak lagi oleh lampu ambulans yang lewat. Gerakannya yang erratik dan cepat mulai mengalihkan perhatian pengemudi. Beberapa kali Barnaby harus meniup peluitnya lebih keras bukan untuk pelanggar lalu lintas, melainkan untuk pengemudi yang terhipnotis oleh tarian gila bunga matahari itu.
+
+"Ini tidak masuk akal," gumam Barnaby pada walkie-talkie-nya suatu malam, sambil menyaksikan bunga itu melakukan gerakan memutar kepala yang mustahil secara biologis. "Seharusnya ini menenangkan lalu lintas, bukan membuatnya terlihat seperti sedang menonton pertandingan tenis antar galaksi."
+
+Di ujung sana, suara atasannya, Pak Broto (yang komunikasinya 90% terdiri dari dengungan birokratis dan 10% desahan pasrah), menjawab, "Data awal menunjukkan peningkatan *engagement* media sosial sebesar 300%, Barnaby. Itu metrik keberhasilan utama. Tetap pantau saja situasinya." Barnaby curiga "metrik keberhasilan utama" Pak Broto lebih berkaitan dengan bonus akhir tahunnya daripada keselamatan lalu lintas.
+
+## Perspektif Sebuah Kelopak dan Secangkir Pupuk Ajaib
+
+Dari sudut pandang Helianthus Experimentalis #7 (mari kita panggil dia Sunny, demi kesederhanaan naratif, meskipun ia sendiri tidak punya nama dan mungkin tidak akan peduli jika punya), dunia adalah simfoni foton. Hidup itu sederhana: ikuti cahaya. Semakin terang, semakin baik. Tidak ada konsep "siang" atau "malam", hanya gradasi intensitas. Matahari itu sumber cahaya primer yang menyenangkan dan stabil. Lampu mobil itu seperti camilan cahaya cepat saji. Papan iklan LED adalah prasmanan cahaya yang tak berkesudahan.
+
+Namun, ada faktor lain yang berkontribusi pada semangat Sunny yang berlebihan. Setiap pagi, petugas pertamanan kota (seorang pria bernama Dodo yang lebih tertarik pada teka-teki silang di koran paginya daripada botani) akan menyiraminya dengan formula pupuk cair super rahasia. Formula ini, yang diberi nama kode "Sinar Pagi Plus", tidak hanya mengandung nutrisi standar NPK, tapi juga – dan ini detail yang entah bagaimana terlewat dalam rapat koordinasi antar departemen – stimulan fotosintesis eksperimental berbasis kafein sintetis murni. Tujuannya agar bunga tetap tampak "segar dan bersemangat" 24/7, bahkan di bawah tekanan polusi dan tatapan sinis pengendara. Efek sampingnya, tentu saja, adalah bunga matahari yang secara kimiawi didorong untuk bereaksi terhadap setiap kilatan cahaya dengan antusiasme seorang balita di toko permen.
+
+## Wanita Sepuh, Kuaci, dan Fenomena Berjalan Miring
+
+Agnes Periwinkle telah menyeberang di Persimpangan 7-Gamma setiap hari selama empat puluh tahun terakhir dalam perjalanannya ke toko kelontong langganannya untuk membeli sebungkus kuaci (hanya merek tertentu, yang bungkusnya berwarna ungu pudar) dan koran lokal. Ia telah melihat persimpangan itu berubah dari perempatan sederhana menjadi medan pertempuran klakson, dan sekarang, menjadi panggung untuk pertunjukan botani yang aneh.
+
+"Pemborosan uang pajak," gerutunya setiap kali melihat bunga itu berputar liar. "Lebih baik uangnya dipakai untuk memperbaiki trotoar yang retak itu. Bisa bikin orang tersandung."
+
+Namun, dalam beberapa minggu terakhir, Agnes mulai memperhatikan sesuatu yang lebih aneh dari sekadar bunga yang hiperaktif. Semakin banyak orang yang menyeberang bersamanya tampak sedikit... berbeda. Mereka tidak hanya berjalan lurus. Beberapa orang berjalan sedikit miring, seperti kepiting yang mencoba menyelinap ke pesta. Yang lain tiba-tiba berhenti di tengah zebra cross, menatap kosong ke arah bunga, lalu melanjutkan berjalan sambil menggumamkan sesuatu tentang "rasa asin yang samar" atau "keinginan mendadak untuk mencari tempat teduh". Dan yang paling aneh, hampir semua orang yang menunjukkan gejala ini kemudian terlihat berjalan menuju kios terdekat untuk membeli – ya, Anda bisa menebaknya – kuaci.
+
+Agnes sendiri tidak terpengaruh. Mungkin karena ia sudah membawa bekal kuaci sendiri, atau mungkin karena sistem pernapasannya sudah kebal setelah puluhan tahun menghirup asap knalpot Distrik Tujuh. Tapi ia memperhatikan.
+
+Ternyata, ini adalah efek samping kedua dari kombinasi rekayasa genetika dan pupuk berkafein. Sunny, dalam kondisi stimulasi konstan dan paparan berbagai frekuensi cahaya, mulai memproduksi serbuk sari dengan komposisi kimia yang sedikit melenceng dari norma bunga matahari biasa. Serbuk sari ini, ketika terhirup dalam dosis kecil oleh pejalan kaki yang menunggu lampu hijau, menyebabkan dua efek neurologis ringan tapi nyata: disorientasi spasial minor (menyebabkan gaya berjalan miring) dan peningkatan hasrat subkortikal terhadap biji *Helianthus annuus* yang dipanggang dan digarami (alias kuaci).
+
+## Sebuah Solusi Tak Terduga dengan Minuman Bersoda
+
+Barnaby Puddlewick berada di ambang keputusasaan. Laporan tentang "pejalan kaki berjalan aneh" mulai menumpuk di mejanya, di samping laporan tentang "pengemudi terdistraksi bunga berputar". Atasannya hanya menyuruhnya untuk "mengumpulkan lebih banyak data". Ia mencoba menutupi Sunny dengan jaket lalu lintasnya di malam hari, berharap kegelapan akan menenangkannya. Hasilnya hanya jaket oranye yang berputar-putar seperti penari sufi.
+
+Suatu sore yang terik, ketika bunga itu sedang melakukan gerakan putaran kepala 720 derajat karena pantulan sinar matahari dari jendela bus yang lewat, Agnes Periwinkle sedang menunggu untuk menyeberang. Ia merasa kasihan pada bunga itu. "Kasihan sekali, pasti kepanasan," gumamnya.
+
+Tanpa pikir panjang, didorong oleh naluri keibuan yang biasanya ia tujukan pada kucing liar di lingkungannya, Agnes membuka botol besar minuman soda diet rasa jeruk yang selalu dibawanya ("untuk menjaga kadar gula," katanya, meskipun ia tetap makan kuaci asin setiap hari) dan menyiramkan seluruh isinya ke pangkal batang Sunny.
+
+Terjadi sesuatu yang ajaib, atau setidaknya, sesuatu yang membingungkan secara kimiawi. Gelembung karbon dioksida dari soda itu bereaksi dengan residu pupuk kafein di tanah. Asam fosfat dalam soda menetralkan alkaloid stimulan tertentu. Pemanis buatan, entah bagaimana, menenangkan reseptor cahaya bunga itu.
+
+Perlahan tapi pasti, gerakan panik Sunny melambat. Putarannya menjadi lebih lembut, lebih tenang. Ia berhenti bereaksi terhadap setiap kilatan lampu mobil. Ia kembali menjadi bunga matahari yang (relatif) normal, hanya mengikuti lengkungan matahari di langit dengan anggun. Dan yang lebih penting, produksi serbuk sari aneh itu berhenti. Orang-orang mulai berjalan lurus lagi di zebra cross. Keinginan kompulsif untuk membeli kuaci di Distrik Tujuh menurun drastis, menyebabkan krisis kecil di kalangan pedagang asongan.
+
+Dewan Kota, tentu saja, segera mengklaim ini sebagai "fase penyesuaian ekologis yang direncanakan" dari Helianthus Experimentalis #7. Agnes Periwinkle diberi penghargaan kehormatan berupa voucher belanja kuaci gratis seumur hidup (merek ungu pudar favoritnya, untungnya). Barnaby Puddlewick mendapatkan cuti dua minggu untuk memulihkan diri dari "stres kerja terkait flora perkotaan". Dan Sunny? Ia tetap di sana, di Persimpangan 7-Gamma, sebuah monumen bisu untuk ambisi estetika kota yang sedikit terlalu bersemangat, kini hanya sebuah bunga matahari biasa yang kebetulan tumbuh di tempat yang sangat ramai.
+
+---
+**Illustration:** "A genetically engineered sunflower with overly bright yellow petals, planted next to a pedestrian crossing signal. The sunflower's head is comically spinning around wildly, eyes wide in a cartoonish frenzy, trying to follow multiple light sources at night (car headlights, street lamps, flashing billboards). A weary traffic warden in an orange vest looks on in exasperation, while an old lady nearby casually pours diet soda onto the sunflower's base. In the background, several pedestrians are walking sideways like crabs, looking confused but clutching bags of sunflower seeds."

@@ -1,0 +1,42 @@
+# Riwayat Aneh Kapur dan Pengaduk Adonan
+
+## Penemuan yang Tidak Disengaja dan Sedikit Berdebu
+
+Bambang Purnomo, seorang pria yang masa produktifnya dihabiskan untuk memastikan angka-angka di kolom kredit dan debit berjumlah sama (sebuah tugas yang seringkali lebih menantang secara filosofis daripada matematis), kini menikmati masa pensiunnya dengan tingkat antusiasme yang biasanya hanya diperuntukkan bagi penemuan varietas baru jamur kancing. Suatu Selasa pagi yang cerah, saat sedang mencoba menanam varietas tomat yang konon rasanya seperti nostalgia masa kecil—sebuah klaim pemasaran yang Bambang anggap sangat mencurigakan—cangkulnya membentur sesuatu yang keras. Bukan batu biasa, melainkan lapisan batuan berwarna putih pucat dengan kilau aneh, seperti debu bintang yang lupa jalan pulang. Itu kapur, tapi bukan kapur tulis biasa yang meninggalkan residu menyedihkan di jari. Kapur ini terasa... signifikan. Dengan cara yang sama sepotong roti panggang bisa terasa signifikan jika tiba-tiba mulai menyanyikan lagu kebangsaan.
+
+Di hari yang sama, sebuah paket tiba. Isinya adalah warisan dari Bibi buyutnya, Jemimah, seorang wanita yang dikenal suka merajut penutup teko berbentuk hewan laut dan memiliki pandangan yang sangat liberal tentang kapan waktu yang tepat untuk minum sherry. Warisan itu adalah sebuah *mixer* kue. Bukan *mixer* modern yang ramping dan efisien, melainkan sebuah monster krom era 50-an, beratnya setara kuda poni kecil, dengan tombol-tombol misterius berlabel seperti "Geraman Pelan", "Pusaran Nekat", dan "Entahlah, Coba Saja". Buku manualnya, jika pernah ada, telah lama hilang dimakan waktu atau mungkin ngengat yang sangat kritis terhadap tata bahasa.
+
+Bambang, didorong oleh kombinasi unik antara kebosanan pensiunan dan rasa ingin tahu yang biasanya hanya muncul setelah tiga cangkir kopi terlalu kental, memutuskan untuk melakukan eksperimen. Dia mengambil sebongkah kapur aneh itu, menumbuknya hingga menjadi bubuk halus (yang secara mengejutkan beraroma seperti ozon sebelum badai), dan menuangkannya ke dalam mangkuk *mixer* warisan tersebut. Dia ragu sejenak, memandang tombol-tombol itu. "Entahlah, Coba Saja" tampak paling menggoda. Dia menekannya.
+
+## Landmark Miniatur dan Kecemburuan Tetangga
+
+Mesin itu tidak berputar. Ia bergetar. Awalnya pelan, seperti dengkuran kucing raksasa, lalu meningkat menjadi raungan turbin pesawat yang sedang mengalami hari buruk. Rumah itu bergetar. Foto-foto di dinding miring. Seekor cicak jatuh dari langit-langit dengan ekspresi terkejut. Dan kemudian, sama mendadaknya getaran itu berhenti, *mixer* mengeluarkan bunyi 'plop' yang lembut. Di dalam mangkuk, bukan lagi bubuk kapur, melainkan serangkaian miniatur Candi Borobudur yang terbuat dari zat putih padat, berkilauan, dan anehnya, beraroma vanili samar.
+
+Bambang menatapnya. Dia mengambil satu miniatur candi, yang ukurannya pas di telapak tangannya, dan dengan hati-hati menggigit stupa puncaknya. Rasanya... manis. Seperti permen kapur, jika permen kapur adalah sesuatu yang ada dan rasanya enak. Dia mencoba tombol "Pusaran Nekat". Kali ini, *mixer* menghasilkan replika Menara Eiffel yang sangat detail, lengkap dengan lift mini yang tidak bergerak.
+
+Kegiatan aneh ini tidak luput dari perhatian Bu Retno, tetangga sebelah yang memiliki indra penglihatan setajam elang dan tingkat kecurigaan terhadap aktivitas tetangga yang biasanya hanya dimiliki oleh badan intelijen negara kecil. Dari balik tirai jendela dapurnya, dia melihat Bambang mengagumi miniatur Borobudur. Dia melihat kilauan aneh dari *mixer* itu. Bu Retno, yang kebetulan adalah ketua klub pembuat kue tingkat RT dan pemilik *mixer* digital terbaru dengan layar sentuh dan koneksi Wi-Fi (yang fungsinya belum pernah ia pahami), merasa tertantang.
+
+Keesokan harinya, Bu Retno mencoba meniru. Dia membeli kapur tulis paling mahal di toko alat tulis, menumbuknya dengan ulekan sambal, dan memasukkannya ke *mixer* canggihnya. Hasilnya adalah awan debu putih yang menyelimuti dapurnya seperti kabut London yang sangat lokal dan pribadi, serta suara *mixer*-nya yang terdengar seperti sedang tersedak.
+
+Sementara itu, Bambang terus bereksperimen. Tombol "Geraman Pelan" menghasilkan miniatur Stonehenge yang rasanya seperti mint. Mencampur bubuk kapur dengan sedikit tepung terigu dan air, lalu diproses dengan setelan "Entahlah, Coba Saja", menghasilkan sebongkah roti yang padat, agak putih, dan memiliki rasa samar seperti kekecewaan sejarah yang terlupakan. Berguna, mungkin, jika Anda ingin membuat tamu cepat pulang.
+
+## Operasi Malam Hari dan Pembalasan Merpati
+
+Bu Retno tidak bisa menerimanya. Pasti ada rahasia. Mungkin kapurnya? Mungkin *mixer*-nya? Kombinasi keduanya? Didorong oleh ambisi kompetitif yang membara dan keyakinan bahwa *mixer* warisan Bambang menyimpan semacam teknologi alien (atau setidaknya Jerman), dia merencanakan operasi senyap. Tengah malam, berbekal senter dan kunci inggris (untuk alasan yang tidak sepenuhnya jelas bahkan baginya), dia menyelinap ke halaman belakang Bambang.
+
+Pintu dapur tidak terkunci. Sebuah kelalaian yang akan Bambang sesali, atau mungkin syukuri, tergantung pada perspektif Anda tentang kekacauan unggas. Bu Retno menemukan *mixer* itu di meja dapur, tampak mengancam dalam cahaya remang-remang. Dia mencoba mengangkatnya, tetapi benda itu menolak bergerak, seolah berakar ke meja oleh gravitasi pribadi yang kuat. Tidak punya pilihan, dia memutuskan untuk mengoperasikannya di tempat.
+
+Dia menuangkan sisa bubuk kapur miliknya (yang dia bawa dalam kantong plastik) dan menekan tombol... dia tidak tahu yang mana, dalam kegelapan dia hanya menekan yang paling besar. Itu adalah kesalahan. *Mixer* itu, jelas tidak suka dibangunkan oleh orang asing dengan niat buruk, meraung lebih keras dari sebelumnya. Kali ini, ia tidak hanya bergetar; ia mulai berputar perlahan di atas meja, seperti penari perut logam yang kelebihan berat badan. Bukannya menghasilkan miniatur, ia malah menciptakan pusaran debu kapur yang berputar-putar di dapur, menyelimuti Bu Retno dalam badai putih.
+
+Dan kemudian, properti lain dari kapur aneh itu muncul. Sesuatu yang Bambang belum temukan karena dia hanya mengoperasikan mesin itu di siang hari. Getaran frekuensi tinggi dari *mixer* yang marah, dikombinasikan dengan partikel kapur yang berputar-putar, ternyata menghasilkan sinyal ultrasonik yang tak tertahankan bagi... merpati. Dalam hitungan detik, ratusan merpati turun dari langit malam, tertarik oleh panggilan misterius itu, dan mendarat—bukan di dapur Bambang—tetapi di halaman Bu Retno, tepat di atas petunia ungu kesayangannya yang baru memenangkan lomba "Tanaman Hias Paling Rapi Se-RT".
+
+## Kesimpulan yang Agak Lengket dan Berbulu
+
+Bambang terbangun oleh suara kepakan sayap kolektif dan rentetan makian teredam dari halaman sebelah. Dia menemukan dapurnya sedikit berdebu dan *mixer*-nya kembali tenang di tempatnya, meskipun sedikit miring. Di luar, Bu Retno sedang mencoba mengusir pasukan merpati dengan sapu lidi, sambil bergumam tentang konspirasi *mixer* antar-generasi.
+
+Setelah membersihkan debu dan menenangkan *mixer*-nya (dengan mengoleskan sedikit mentega pada engsel pengaduknya, sebuah ritual yang entah bagaimana dia rasa benar), Bambang memutuskan bahwa kombinasi kapur ajaib dan *mixer* temperamental ini terlalu banyak menimbulkan masalah. Dia menyimpan *mixer* itu untuk membuat kue bolu biasa (meskipun mesin itu masih sesekali melempar pengocok telur jika adonannya dianggap kurang berkualitas).
+
+Adapun kapur aneh itu? Bambang menemukan penggunaan yang jauh lebih aman. Dia menggunakannya untuk menggambar kotak-kotak engklek di trotoar depan rumahnya. Anehnya, garis-garis itu bersinar hijau redup di malam hari dan membuat siapa saja yang tidak sengaja menginjaknya bersenandung lagu "Maju Tak Gentar" dengan nada sumbang selama beberapa detik. Itu masih sedikit aneh, tapi setidaknya tidak melibatkan invasi merpati. Dan sejauh yang Bambang tahu, itu adalah tingkat keanehan yang bisa dia tangani di masa pensiunnya.
+
+---
+**Illustration:** "An old, chrome 1950s stand mixer violently vibrating on a kitchen counter, surrounded by swirling chalk dust. Miniature, perfectly formed edible sculptures of the Borobudur temple and Eiffel Tower are scattered around it. Outside the window, visible in the background, hundreds of pigeons are chaotically descending upon a meticulously kept flower garden belonging to a horrified-looking middle-aged woman holding a broom."

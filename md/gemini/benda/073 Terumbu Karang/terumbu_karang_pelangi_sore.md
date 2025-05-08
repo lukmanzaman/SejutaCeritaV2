@@ -1,0 +1,80 @@
+# Saga Lengkungan Warna-Warni yang Bisa Dijilat
+
+Di pesisir Teluk Sendawa Pelangi, sebuah tempat yang namanya konon berasal dari suara kolektif sendawa para nelayan setelah makan siang ikan bakar bumbu rujak, kehidupan berjalan dengan ritme yang agak miring. Matahari di sini tak hanya terbenam, ia seolah meleleh di ufuk barat, meninggalkan jejak warna yang anehnya, belakangan ini, mulai mengeras. Fenomena inilah yang mengubah teluk yang dulunya hanya terkenal karena kontes tahunan melempar sandal jepit terjauh, menjadi pusat perhatian para ilmuwan amatir dan pedagang es serut oportunis.
+
+## Bab Satu: Munculnya Pelangi Padat dan Es Krim Rasa Senja
+
+Semuanya dimulai pada suatu Selasa sore yang lembap, tepat setelah jam minum teh tapi sebelum waktu nyamuk mulai berpesta pora. Biasanya, pelangi sore di Teluk Sendawa Pelangi hanyalah pemandangan biasa, busur cahaya etereal yang membuat para turis ber-oh dan ber-ah sejenak sebelum kembali mengeluhkan harga kelapa muda. Namun, pada Selasa itu, pelanginya berbeda. Ia tidak pudar. Ia menggantung di langit seperti jembatan permen raksasa yang dibangun oleh malaikat yang sedang iseng.
+
+Pak Sobirin Penyelam Mutiara Pensiun adalah orang pertama yang menyadari keanehan ini secara komersial. Dulunya seorang penyelam ulung yang kini lebih banyak menghabiskan waktu merajut penutup galon air dari tali rapia bekas, Pak Sobirin sedang duduk di depan warungnya yang reyot, "Warung Sobirin: Segala Ada (Kecuali Uang Kembalian Pas)," ketika ia melihat pelangi itu tak kunjung hilang. Didorong oleh rasa penasaran dan insting bisnis yang terasah oleh pengalaman puluhan tahun menukar mutiara berkualitas meragukan dengan wisatawan naif, ia mendayung sampan kecilnya ke tengah teluk.
+
+Yang ditemukannya sungguh di luar nalar (meskipun di Teluk Sendawa Pelangi, 'nalar' adalah konsep yang fleksibel). Pelangi itu bukan sekadar cahaya. Ia padat. Rasanya dingin seperti es, tetapi tidak meleleh di bawah sinar matahari tropis. Warnanya solid, dan ketika Pak Sobirin, dalam sebuah tindakan impulsif yang berani, menjilat bagian hijaunya, ia merasakan sensasi rasa yang kompleks: perpaduan antara melon musim hujan, aroma tanah setelah badai, dan sedikit rasa penyesalan karena tidak membawa wadah lebih besar.
+
+Keesokan harinya, Warung Sobirin memiliki menu baru: "Es Pelangi Beku Asli Teluk Sendawa Pelangi." Dijual per potongan seukuran batu bata kecil, dengan varian rasa sesuai warna: Merah (Stroberi Campur Terasi), Jingga (Jeruk Keprok dengan Aftertaste Kayu Manis), Kuning (Pisang Ambon Beraroma Kemenyan), Hijau (Melon Tanah Basah), Biru (Permen Karet Rasa Laut Dalam), Nila (Anggur Dicampur Tinta Cumi), dan Ungu (Ubi Jalar dengan Sedikit Kejutan Listrik Statis). Anehnya, es ini laku keras. Orang-orang menyukainya, meskipun efek samping paling umum adalah sendawa berwarna-warni selama beberapa jam. Pak Sobirin, tentu saja, mengklaim ini adalah bagian dari pengalaman autentik "Sendawa Pelangi".
+
+## Bab Dua: Profesor Anemonia dan Teori Konspirasi Koral
+
+Berita tentang pelangi padat dan es krim eksotis Pak Sobirin akhirnya sampai ke telinga Profesor Doktor Anemonia Bintanglaut. Beliau adalah seorang ahli biologi kelautan yang brilian namun eksentrik, yang laboratoriumnya terletak di sebuah bunker bawah tanah bekas Perang Dunia II (yang menurut gosip lokal, sebenarnya dibangun tahun 1998 oleh seorang pengusaha gagal yang ingin beternak kepiting albino). Profesor Anemonia terkenal karena dua hal: kemampuannya berbicara dalam tujuh belas dialek ikan badut yang berbeda (klaim yang belum terverifikasi secara independen) dan keyakinannya bahwa terumbu karang memiliki kesadaran kolektif yang berkomunikasi melalui perubahan warna halus dan pola pertumbuhan alga.
+
+Ketika mendengar tentang pelangi padat, Profesor Anemonia segera mengabaikan penelitiannya saat ini—sebuah upaya ambisius untuk mengajari belut listrik bermain angklung—dan bergegas ke teluk. Setelah mengamati pelangi dari berbagai sudut, mengambil sampel (yang ternyata sangat sulit dipotong, membutuhkan gergaji berlian pinjaman dari tukang perhiasan lokal), dan mewawancarai beberapa ikan kakap yang tampak bingung, Profesor Anemonia merumuskan sebuah teori.
+
+"Ini bukan sekadar fenomena atmosferik biasa!" serunya dalam sebuah konferensi pers dadakan yang hanya dihadiri oleh tiga wartawan lokal (salah satunya tertidur) dan seekor kucing belang tiga yang tertarik pada bau amis sampel pelanginya. "Ini adalah bentuk komunikasi tingkat tinggi! Terumbu karang kita, Bapak-bapak, Ibu-ibu, dan Kucing Garong yang terhormat, sedang mencoba memberitahu kita sesuatu!"
+
+Menurut Profesor Anemonia, pola warna pada pelangi padat itu bukanlah acak. Itu adalah sandi. Sebuah pesan kompleks yang ia yakini berkaitan dengan perubahan iklim, filsafat kehidupan invertebrata, atau mungkin resep rahasia sambal matah terenak di alam semesta. Ia menghabiskan hari-harinya dengan memotret pelangi dari sudut yang berbeda, memasukkan data warna ke dalam superkomputer rakitannya sendiri (yang sebagian besar terdiri dari kalkulator bekas dan beberapa konsol permainan video lawas), dan mencoba mendekripsi pesan tersebut.
+
+Teori-teorinya berkembang liar. Mulai dari peringatan akan invasi ubur-ubur raksasa dari dimensi lain, hingga pengumuman bahwa terumbu karang secara kolektif telah memutuskan untuk pindah agama menjadi pemuja planktonisme radikal. Setiap teori baru diumumkan dengan semangat yang sama, membuat penduduk Teluk Sendawa Pelangi semakin bingung tetapi juga sedikit terhibur. Setidaknya, itu lebih menarik daripada kontes melempar sandal jepit.
+
+Narator cerita ini, yang kebetulan adalah seekor penyu bijak yang telah melihat pasang surut teluk selama ratusan tahun (dan memiliki akses Wi-Fi yang mengejutkan bagusnya di dasar laut), merasa skeptis. Pengalaman mengajarkan bahwa hal-hal besar seringkali memiliki penjelasan yang sangat, sangat sepele. Tapi, siapa yang mau mendengarkan penyu tua?
+
+## Bab Tiga: Komandan Kepitak dan Keresahan Bawah Laut
+
+Sementara manusia di darat sibuk menjilati pelangi dan merumuskan teori konspirasi, kehidupan di bawah permukaan Teluk Sendawa Pelangi juga mengalami gejolak. Terumbu karang, sang protagonis utama dalam teori Profesor Anemonia, sebenarnya tidak sedang mengirim pesan filosofis. Mereka lebih mirip sekelompok tetangga yang apartemennya tiba-tiba mulai mengeluarkan cahaya aneh dan agak lengket.
+
+Sumber keresahan utama di kalangan fauna laut adalah Komandan Kepitak Jepit Besi. Ia adalah seekor kepiting bakau berukuran impresif, dengan capit kiri yang lebih besar dari rata-rata (hasil dari latihan angkat beban kerang secara rutin, katanya) dan sebuah tutup botol limun bekas yang ia pakai sebagai helm. Komandan Kepitak memproklamirkan dirinya sebagai pemimpin de facto komunitas krustasea dan beberapa jenis ikan kecil yang mudah terpengaruh. Markas besarnya adalah sebuah sepatu bot karet usang yang tenggelam beberapa dekade lalu.
+
+Komandan Kepitak melihat pelangi padat itu bukan sebagai keajaiban atau pesan, melainkan sebagai ancaman strategis. "Ini jelas manuver ofensif!" teriaknya dalam sebuah rapat darurat yang diadakan di dalam sepatu bot. Peserta rapat termasuk beberapa udang pistol yang gugup, seekor teripang yang sepertinya tidak sadar sedang rapat, dan sekelompok ikan teri yang terus-menerus bertanya kapan camilan akan disajikan.
+
+"Cahaya solid ini," lanjut Komandan Kepitak, mengetuk-ngetuk peta terumbu karang yang digambar seadanya di pasir dengan capitnya, "Mengganggu jalur patroli kita! Menghalangi akses ke ladang alga terbaik! Dan yang paling parah, warnanya terlalu mencolok! Bagaimana kita bisa melakukan kamuflase efektif jika seluruh lingkungan sekitar bersinar seperti diskotek murahan?"
+
+Komandan Kepitak mencurigai semua pihak. Manusia ("Makhluk darat aneh yang suka menjilati pemandangan!"), ikan pari manta ("Terlalu besar, terlalu tenang, pasti menyembunyikan sesuatu!"), bahkan plankton ("Kecil, banyak, dan mencurigakan!"). Ia memerintahkan patroli ditingkatkan, pos-pos pengamatan didirikan di balik anemon laut yang strategis, dan latihan kesiapsiagaan militer diadakan setiap pagi (yang sebagian besar melibatkan baris-berbaris menyamping dan latihan capit-mencapit).
+
+Kegiatan militeristik Komandan Kepitak ini menyebabkan beberapa insiden kecil. Misalnya, ketika sekelompok udang penjaga salah mengira bayangan seekor penyu (ya, narator ini) sebagai kapal selam musuh dan meluncurkan serangan sonik mini yang hanya berhasil membuat penyu tersebut sedikit kaget dan menjatuhkan rumput laut yang sedang dikunyahnya. Atau ketika Komandan Kepitak sendiri mencoba 'menginterogasi' sepotong pelangi biru yang hanyut, yang berakhir dengan capitnya sedikit menempel karena lengket.
+
+## Bab Empat: Simfoni Misinterpretasi dan Misteri Disco Ball
+
+Situasi di Teluk Sendawa Pelangi semakin absurd. Di darat, Profesor Anemonia mengumumkan penemuan terbarunya: pola pada pelangi, jika diterjemahkan melalui algoritma kompleks yang melibatkan konstanta pi, siklus bulan, dan harga rata-rata ikan kembung di pasar lokal, membentuk lirik lagu pop tahun 80-an yang sangat sentimental. "Ini jelas metafora!" jelasnya pada konferensi pers berikutnya (kali ini dihadiri lima wartawan, karena ada rumor pembagian es pelangi gratis). "Terumbu karang sedang mengungkapkan kerinduan mendalam akan masa lalu yang lebih sederhana!"
+
+Sementara itu, Pak Sobirin mulai bereksperimen dengan produk turunan. Ia meluncurkan "Lilin Aroma Pelangi" (yang berbau seperti campuran buah-buahan dan ozon), "Batu Akik Pelangi" (yang sebenarnya hanya potongan pelangi padat yang dipoles), dan bahkan mencoba membuat "Sambal Pelangi" (eksperimen yang dihentikan setelah menyebabkan ledakan kecil di dapurnya dan membuat kucingnya bersin warna-warni selama tiga hari).
+
+Di bawah laut, Komandan Kepitak semakin paranoid. Ia mulai melihat pola-pola mencurigakan di mana-mana. Gelembung udara dari penyelam dianggapnya kode morse musuh. Gerakan rumput laut diartikannya sebagai sinyal serangan terkoordinasi. Ia bahkan mencurigai bintang laut karena bentuknya yang terlalu simetris. "Tidak ada yang secara alami sesimetris itu!" geramnya kepada ajudannya, seekor kepiting pertapa kecil yang tinggal di dalam cangkang keong berulir.
+
+Narator (penyu bijak ini lagi) mulai merasa lelah dengan semua drama ini. Rasanya seperti menonton opera sabun yang ditulis oleh seekor gurita yang sedang mabuk tinta. Kebenaran, seperti yang sering terjadi di alam semesta yang ironis ini, jauh lebih banal dan sedikit memalukan.
+
+Beberapa bulan sebelum fenomena pelangi padat dimulai, sebuah kapal pesiar bernama "MS Gemerlap Foya-Foya" mengadakan pesta tema disko di lepas pantai Teluk Sendawa Pelangi. Dalam puncak kemeriahan (atau mungkin karena kaptennya sedikit oleng setelah terlalu banyak menari gaya John Travolta), sebuah bola disko berukuran sedang, lengkap dengan lampu sorot mini bertenaga baterai, jatuh ke laut. Bola disko itu tenggelam dan mendarat dengan posisi sempurna di antara beberapa formasi karang otak yang unik.
+
+Cahaya matahari sore, ketika menembus air pada sudut tertentu, akan mengenai bola disko yang berputar perlahan karena arus bawah laut. Pantulan cahaya warna-warni dari ratusan cermin kecil di bola disko itu kemudian secara tidak sengaja terfokus pada satu jenis polip karang yang sangat langka dan sensitif terhadap spektrum cahaya tertentu—*Corallium lumos-solidus*, sebut saja begitu. Polip ini, ketika terstimulasi oleh cahaya disko yang terkonsentrasi, bereaksi dengan cara yang aneh: ia mengeluarkan semacam sekresi bio-luminescent yang mengeras seketika saat kontak dengan air laut bersalinitas tinggi di teluk, membentuk struktur pelangi padat tersebut. Proses ini hanya terjadi pada sore hari karena sudut matahari yang spesifik dan pasang surut air laut.
+
+Ini adalah kebetulan kosmik yang sangat spesifik, melibatkan fisika optik, biologi kelautan yang obskur, dan kecerobohan manusia dalam mengelola properti pesta. Tidak ada pesan filosofis, tidak ada ancaman militer, hanya sebuah bola disko yang hilang dan reaksi alergi cahaya dari sekelompok karang.
+
+## Bab Lima: Resolusi oleh Seekor Ikan Kakatua Pelupa
+
+Penyelesaian dari seluruh kekacauan ini datang bukan dari kecerdasan Profesor Anemonia, strategi Komandan Kepitak, atau inovasi bisnis Pak Sobirin. Penyelesaiannya datang dari seekor ikan kakatua bernama GIGI—singkatan dari "Gerombolan Ikan Gemar Inspeksi Gigi-karang"—yang terkenal di kalangan ikan lain karena sifatnya yang pelupa dan obsesinya membersihkan karang.
+
+Pada suatu sore yang cerah, GIGI sedang melakukan rutinitas hariannya: menggigiti alga dan parasit dari permukaan karang. Ia melakukannya dengan konsentrasi penuh, sesekali lupa mengapa ia ada di sana, lalu teringat lagi, lalu lupa lagi. Dalam keadaan setengah sadar inilah, ia sampai di area karang otak tempat bola disko itu tersangkut.
+
+Melihat benda berkilauan aneh yang dikelilingi oleh *Corallium lumos-solidus* yang sedang 'bersinar', GIGI menganggapnya sebagai jenis karang baru yang sangat kotor. Dengan semangat pembersihan yang membara (meskipun ia mungkin akan lupa alasannya lima detik kemudian), GIGI mulai menggigiti area sekitar bola disko. Gigitannya yang kuat secara tidak sengaja menyenggol bola disko tersebut, mengubah posisinya beberapa sentimeter.
+
+Pergeseran kecil ini sudah cukup. Cahaya matahari sore yang dipantulkan kini tidak lagi mengenai polip *Corallium lumos-solidus* dengan intensitas dan sudut yang tepat. Seketika, produksi sekresi pelangi padat berhenti. Pelangi yang sedang terbentuk di atas permukaan laut perlahan memudar, tidak lagi mengeras, kembali menjadi fenomena cahaya biasa yang fana.
+
+Di darat, orang-orang terkejut. Pak Sobirin panik karena sumber bahan baku utamanya tiba-tiba lenyap. Profesor Anemonia segera merumuskan teori baru: terumbu karang telah menyelesaikan pesannya dan kini memasuki fase meditasi diam. Ia mulai mencoba menafsirkan keheningan itu.
+
+Di bawah laut, Komandan Kepitak mengklaim kemenangan. "Manuver pertahanan kita berhasil!" umumnya kepada pasukannya. "Musuh telah mundur! Ini adalah bukti supremasi strategi krustasea!" Ia kemudian menganugerahkan medali kehormatan (terbuat dari sisik ikan yang mengkilap) kepada dirinya sendiri.
+
+Hanya GIGI si ikan kakatua yang tidak menyadari peran pentingnya. Setelah menyenggol bola disko, ia melihat sekeliling, bertanya-tanya apa yang sedang ia lakukan, lalu berenang pergi mencari karang lain untuk dibersihkan, mungkin sudah lupa tentang bola disko atau pelangi atau bahkan namanya sendiri.
+
+Teluk Sendawa Pelangi perlahan kembali normal, atau setidaknya, senormal tempat yang namanya berasal dari sendawa kolektif. Es Pelangi Beku menjadi barang langka yang legendaris. Teori Profesor Anemonia menjadi bahan cerita pengantar tidur untuk anak-anak nelayan. Komandan Kepitak terus mengadakan latihan militer, kini untuk mengantisipasi ancaman 'kehampaan berwarna' yang ditinggalkan pelangi.
+
+Dan narator ini? Penyu tua ini hanya tersenyum dalam hati (jika penyu bisa tersenyum), mengunyah rumput lautnya, dan merenungkan betapa seringnya hal-hal paling aneh di dunia ini disebabkan oleh kombinasi antara yang agung (cahaya matahari, keajaiban biologi laut) dan yang konyol (bola disko yang hilang, ikan pelupa). Sungguh, alam semesta memiliki selera humor yang sangat kering.
+
+---
+**Illustration:** "A slightly absurd underwater scene in Rainbow Belch Bay. In the foreground, Pak Sobirin, a retired Indonesian pearl diver wearing a diving helmet repurposed as a sun hat, cheerfully scoops tangible, solid rainbow chunks from the water into a bucket labelled 'Es Pelangi Rasa Senja'. The rainbow arcs solidly across the water surface. Nearby, partially hidden behind a large brain coral, Commander Kepitak, a large crab wearing a bottle cap helmet, glares suspiciously at the rainbow through a small, makeshift periscope crafted from a hollow seaweed stalk. Colorful, slightly confused fish swim around."

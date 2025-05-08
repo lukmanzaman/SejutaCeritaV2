@@ -1,0 +1,44 @@
+# Warisan Lembap dan Ambisi Peternakan
+
+## Kastil yang Lebih Mirip Tempat Sampah Bersejarah
+
+Kastil Blackwood-on-the-Mire, sebuah nama yang terdengar jauh lebih megah daripada kenyataannya, berdiri (atau lebih tepatnya, bersandar lemas) di atas bukit yang terkenal karena dua hal: lumpur abadi dan kecenderungannya untuk menarik kabut yang bisa membuat GPS paling canggih sekalipun menyerah dan menyarankan penggunanya untuk membaca puisi saja. Kastil itu sendiri adalah tumpukan batu-batu tua yang tampak lelah, seolah-olah mereka telah menyerah pada gravitasi berabad-abad yang lalu tetapi terlalu malas untuk benar-benar runtuh. Di dalamnya, permadani berharga tergantung compang-camping seperti handuk bekas pakai raksasa, dan hantu-hantu (jika memang ada) kemungkinan besar telah pindah ke tempat yang lebih kering dan tidak terlalu berangin.
+
+Pemilik saat ini, Archibald Flange ke-tujuh belas (atau mungkin kedelapan belas, silsilah keluarganya agak kabur seperti noda lembap di dinding ruang dansa), adalah seorang pria yang mewarisi kastil tersebut bukan karena garis keturunan bangsawan yang gagah berani, melainkan karena serangkaian kebetulan birokrasi yang melibatkan surat wasiat yang salah ketik dan petugas pos yang rabun dekat. Archibald, yang sebelum keberuntungan (atau kesialan) ini berprofesi sebagai penjual ensiklopedia pintu-ke-pintu (sebuah karir yang bahkan lebih usang daripada kastil itu sendiri), melihat potensi. Bukan potensi restorasi atau pariwisata, tentu saja tidak. Itu membutuhkan uang dan selera yang bagus, dua hal yang Archibald miliki dalam jumlah yang sangat terbatas. Tidak, Archibald melihat potensi... ternak.
+
+## Pasar Ternak Sabtu Pagi di Aula Agung
+
+"Begini, Binswanger," Archibald menjelaskan kepada pengurus kastilnya yang tampak putus asa, seorang pria bernama Binswanger yang wajahnya memiliki ekspresi permanen seolah-olah dia baru saja mencium kaus kaki basi, "Kunci sukses dalam bisnis properti adalah diversifikasi dan pemanfaatan aset. Aula Agung ini, luas, langit-langit tinggi... sempurna untuk lalu lintas padat!"
+
+Binswanger mengamati Aula Agung. Lantai marmernya yang retak dilapisi lapisan tipis jerami dan sesuatu yang lebih... organik. Potret leluhur Archibald yang bermuka masam menatap kosong ke arah seekor kambing yang dengan antusias mengunyah ujung jubah beludru di lukisan itu. Udara dipenuhi aroma khas yang merupakan campuran kompleks antara debu abad pertengahan, jamur, dan, yah, kotoran ternak segar. "Lalu lintas padat, Tuan?" Binswanger bergumam, suaranya nyaris tak terdengar di tengah paduan suara embikan, kokokan, dan lenguhan.
+
+"Tentu saja!" seru Archibald, menepuk perut seekor sapi gemuk yang baru saja meninggalkan 'kenang-kenangan' di dekat perapian batu raksasa. "Pasar Ternak Sabtu Kastil Blackwood! Brilian, kan? Kita menarik para petani dari seluruh penjuru lembah. Mereka butuh tempat untuk berdagang, kita punya tempat. Simbiosis mutualisme!"
+
+Binswanger tidak yakin apakah simbiosis mutualisme biasanya melibatkan domba yang mencoba kawin dengan patung ksatria lapis baja, tetapi dia sudah terlalu lelah untuk berdebat. Gajinya selalu terlambat tiga minggu, dan satu-satunya tunjangan adalah hak eksklusif untuk membersihkan kotoran angsa dari tangga utama.
+
+Pasar Ternak Sabtu pagi di Aula Agung Kastil Blackwood dengan cepat menjadi legenda lokal. Bukan karena kualitas ternaknya, yang rata-rata saja, tetapi karena tingkat kekacauan absolutnya. Para petani, orang-orang praktis yang menganggap kemegahan yang memudar sebagai latar belakang yang sedikit aneh namun fungsional, melakukan tawar-menawar sengit di bawah lampu gantung kristal (yang salah satu lengannya kini menjadi tempat bertengger favorit seekor ayam jago). Anak-anak mereka bermain petak umpet di antara kaki-kaki meja mahoni reyot yang dulunya mungkin digunakan untuk menandatangani perjanjian penting atau sekadar menumpahkan anggur mahal.
+
+Ada insiden mingguan. Suatu kali, seekor babi pemenang penghargaan berhasil menyelinap ke perpustakaan dan ditemukan sedang tertidur pulas di atas volume langka tentang puisi Latin abad ke-12 (buku itu, untungnya, sudah sangat membosankan sehingga bahkan jamur pun enggan memakannya). Di minggu lain, sekelompok bebek memutuskan bahwa air mancur di taman dalam (yang bocor dan lebih mirip rawa kecil) adalah tempat yang ideal untuk memulai keluarga, menyebabkan Binswanger harus melakukan operasi penyelamatan yang rumit melibatkan jaring ikan dan banyak umpatan tertahan.
+
+Archibald, tentu saja, menganggap semua ini sebagai "karakter" dan "suasana pedesaan otentik". Dia akan berjalan mondar-mandir di antara kerumunan, mengenakan topi bowler yang miring dan sepatu bot Wellington yang jelas terlalu besar, mencoba terlihat seperti seorang tuan tanah yang kompeten. Usahanya biasanya berakhir dengan dia terpeleset di sesuatu yang tidak ingin dia identifikasi atau terlibat dalam percakapan yang membingungkan tentang harga pupuk kandang dengan seorang petani yang tatapannya kosong.
+
+## Rahasia yang Tidak Begitu Rahasia dan Kambing yang Haus Seni
+
+Ada desas-desus, tentu saja. Setiap kastil tua harus punya desas-desus. Yang paling populer adalah bahwa Kastil Blackwood menyembunyikan harta karun peninggalan ksatria Templar, atau setidaknya simpanan anggur antik yang sangat besar. Ini adalah umpan palsu klasik; satu-satunya hal yang tersembunyi di Blackwood adalah lebih banyak kelembapan dan tagihan perbaikan yang belum dibayar. Archibald sesekali mencoba memicu rumor ini untuk menarik wisatawan (yang biasanya langsung berbalik begitu mencium bau Aula Agung), tetapi usahanya sia-sia.
+
+Namun, ada satu detail kecil yang sering terlewatkan di tengah hiruk-pikuk pasar. Di sudut terjauh Aula Agung, dekat jendela melengkung yang pecah sebagian, ada relief batu aneh yang menggambarkan seekor kambing sedang memakan gulungan perkamen. Kebanyakan orang menganggapnya sebagai ukiran abad pertengahan yang eksentrik lainnya. Binswanger tahu itu bukan bagian dari desain asli; itu tampak seperti tambahan yang ceroboh dan relatif baru.
+
+Suatu Sabtu yang sangat kacau, ketika seekor banteng muda memutuskan untuk menguji kekuatan dinding permadani dan Archibald sedang sibuk menjelaskan kepada seorang wanita tua mengapa ayamnya tidak bisa diberi diskon hanya karena ayam itu tampak "sedih", seekor kambing tertentu – kambing milik Petani McGregor yang terkenal karena nafsu makannya yang tidak pandang bulu – menemukan relief batu itu. Kambing itu, mungkin bosan dengan jerami biasa, mulai menjilati dan menggerogoti relief kambing batu itu dengan semangat yang mengkhawatirkan.
+
+Tiba-tiba, terdengar bunyi *klik* yang keras dan bagian relief itu terayun ke dalam, memperlihatkan sebuah tuas berkarat. Kambing itu, terkejut oleh gerakan mendadak itu, mundur beberapa langkah, mengembik bingung. Tidak ada yang memperhatikan kecuali Binswanger, yang kebetulan sedang menyapu (dengan sia-sia) di dekatnya.
+
+Dengan rasa ingin tahu yang mengalahkan keputusasaannya yang biasa, Binswanger mendekat dan, setelah ragu sejenak, menarik tuas itu. Tidak ada dinding rahasia yang terbuka atau peti harta karun yang muncul. Sebaliknya, terdengar suara gemericik keras dari atas, diikuti oleh semburan air berwarna kecoklatan yang deras dari mulut gargoyle besar di langit-langit Aula Agung, tepat di atas tempat Archibald sedang bernegosiasi harga seekor kalkun.
+
+Air bah yang tiba-tiba itu – yang ternyata berasal dari sistem drainase atap kuno yang salah sambung dan penuh dengan daun busuk serta misteri tak terkatakan lainnya – mengguyur Archibald dan kalkun itu, menyebabkan kekacauan total. Ternak panik, petani berteriak, dan Archibald berdiri basah kuyup, meneteskan air keruh, dengan ekspresi terkejut yang langka di wajahnya.
+
+"Luar biasa!" seru Archibald setelah beberapa saat terdiam, sambil menyeka daun busuk dari dahinya. "Fitur air! Binswanger, kau jenius! Ini akan menambah nilai properti! Pasar ternak dengan pertunjukan air mancur dadakan! Kita bisa menaikkan biaya sewa lapak!"
+
+Binswanger hanya menghela napas, mengambil sapunya, dan mulai memikirkan cara terbaik untuk mengeringkan seekor kalkun yang sangat marah dan basah kuyup. Di sudut, kambing Petani McGregor kembali mengunyah relief batu itu, seolah bertanya-tanya apakah ada tuas lain yang bisa ditarik. Kehidupan di Kastil Blackwood-on-the-Mire, seperti biasa, terus berjalan dengan absurditasnya yang lembap dan tak terhindarkan.
+
+---
+**Illustration:** "A chaotic scene inside a grand, dilapidated castle hall. Farmers haggle over livestock amidst crumbling statues and torn tapestries. Chickens roost on suits of armor. In the center, a portly man in a bowler hat (Lord Pumble) is being drenched by brown water gushing from a stone gargoyle on the ceiling, while holding a soggy turkey. A long-suffering caretaker (Binswanger) watches with weary resignation, holding a broom. A goat is nibbling curiously at a stone relief in the corner."

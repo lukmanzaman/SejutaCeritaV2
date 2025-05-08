@@ -1,0 +1,46 @@
+# Perang Nutrisi Kampung Sebelah
+
+## Epidemi Anemia yang Meragukan
+
+Kota Puddleton, secara geografis, tidak terletak di mana pun yang penting. Ia terjepit di antara sebuah pabrik pengolahan acar yang sudah bangkrut dan rawa yang menurut legenda setempat dihuni oleh seekor bangau pemarah yang memiliki gelar sarjana hukum. Namun, Puddleton baru-baru ini menjadi pusat perhatian, setidaknya di mata Departemen Keseimbangan Nutrisi Lokal (DKNL), sebuah badan yang keberadaannya baru disadari oleh sebagian besar warga ketika surat-surat berwarna kuning pucat mulai berdatangan.
+
+Barnaby Grumbleseed, pustakawan kota yang hidupnya berputar di sekitar katalogisasi buku-buku tentang jamur lumut dan memastikan tidak ada yang melipat halaman novel detektif, menerima salah satu surat tersebut. Isinya, dicetak dengan font yang tampak seperti dirancang oleh seseorang yang sangat membenci kegembiraan, memberitahukan bahwa analisis sampel udara di sekitar rumahnya (bagaimana mereka mendapatkannya adalah misteri yang lebih baik tidak dipecahkan) menunjukkan "tingkat paparan kedelai residu yang mengkhawatirkan" yang berasal dari konsumsi tahu gorengnya yang berlebihan. Surat itu dengan sopan, namun tegas, menyarankan agar Barnaby segera meningkatkan asupan zat besi untuk "mengembalikan integritas struktural kerangkanya yang terancam."
+
+Barnaby menatap surat itu, lalu pada sisa tahu goreng dingin di piring sarapannya. Kerangka integritas struktural? Seingatnya, tulang-tulangnya baik-baik saja, kecuali lutut kirinya yang suka berbunyi aneh saat cuaca lembap. Ini pasti ulah Dr. Alistair Pumble, kepala DKNL yang baru. Dr. Pumble adalah tipe orang yang percaya bahwa semua masalah dunia, mulai dari perang hingga kaus kaki yang hilang di mesin cuci, dapat diselesaikan dengan dosis kedelai yang tepat.
+
+## Dua Kubu dan Satu Pustakawan Bingung
+
+Tak lama kemudian, Puddleton terbelah menjadi dua kubu yang saling curiga. Di satu sisi, ada para pengikut Dr. Pumble yang antusias menelan pil suplemen kedelai seukuran kelereng dan melaporkan perasaan "lebih fleksibel secara spiritual." Mereka berkumpul di kedai kopi lokal, menyeruput latte kedelai dan membahas manfaat isoflavon dengan semangat yang biasanya hanya ditemukan pada penggemar sepak bola saat timnya mencetak gol.
+
+Di sisi lain, barisan perlawanan dipimpin oleh Agnes Ironclad, pemilik bengkel "Besi Perkasa & Perbaikan Umum" yang terletak di sebelah toko roti yang selalu berbau seperti kayu manis yang terbakar. Agnes, seorang wanita tegap yang lengannya tampak seperti bisa membengkokkan sendok hanya dengan tatapan tajam, menganggap kedelai sebagai "sayuran licik" yang dirancang untuk melemahkan semangat baja warga Puddleton. Ia menggelar rapat di bengkelnya, di antara tumpukan tapal kuda dan rantai berkarat, membagikan brosur berjudul "Zat Besi: Tulang Punggung Peradaban (dan Pencernaan Anda!)". Para pengikutnya mulai menyantap bayam mentah dengan agresif dan saling menantang panco di alun-alun kota.
+
+Barnaby Grumbleseed, tentu saja, tidak ingin terlibat. Yang ia inginkan hanyalah kedamaian, ketenangan, dan mungkin sesekali tahu goreng tanpa harus khawatir kerangkanya akan berubah menjadi jeli. Namun, takdir (atau lebih tepatnya, birokrasi) punya rencana lain. DKNL mengeluarkan memo lanjutan yang mewajibkan semua warga mengikuti "Tes Keseimbangan Besi-Kedelai" bulanan. Kegagalan untuk mematuhi akan mengakibatkan denda berupa keharusan mendengarkan rekaman Dr. Pumble membacakan komposisi kimia kedelai selama tiga jam tanpa henti.
+
+Untuk menghindari siksaan audio tersebut, Barnaby mencoba mencari formulir pengecualian. Menurut rumor yang beredar di antara para pegawai rendahan balai kota, ada Formulir 27B/6 yang legendaris, yang konon bisa membebaskan seseorang dari semua peraturan DKNL. Pencariannya membawanya ke labirin arsip bawah tanah balai kota, tempat dokumen-dokumen dilupakan beristirahat dalam damai berdebu.
+
+## Konspirasi Perpipaan dan Kedelai yang Disalahpahami
+
+Sementara Barnaby tersesat di antara tumpukan map berlabel "Lain-lain (Sangat Tidak Penting)" dan "Keluhan tentang Bebek Liar (1978-1982)", situasi di permukaan semakin absurd. Patung perunggu Walikota Puddleton Pertama, Josiah Puddle, tiba-tiba mulai menunjukkan tanda-tanda korosi yang parah, seolah-olah baru saja menghabiskan akhir pekan berendam di air garam. Agnes Ironclad langsung menyalahkan "aura negatif kedelai" yang dipancarkan oleh para pengikut Dr. Pumble. Dr. Pumble membalas dengan menyatakan bahwa karat itu jelas disebabkan oleh "defisiensi isoflavon struktural" pada logam patung, dan menyarankan agar patung itu segera diberi suplemen kedelai dosis tinggi.
+
+Di sisi lain kota, beberapa warga yang taat mengonsumsi suplemen kedelai dari DKNL melaporkan efek samping yang aneh. Seorang pensiunan guru mengaku bisa menekuk jari kakinya hingga menyentuh hidung, sementara seorang tukang pos bersumpah ia bisa melipat dirinya masuk ke dalam kotak surat standar. Dr. Pumble menyebutnya sebagai "peningkatan fleksibilitas holistik," sementara Agnes mendengus bahwa mereka hanya "melemah seperti tahu basah."
+
+Di kedalaman arsip, Barnaby, yang kini tertutup debu dan jaring laba-laba seperti artefak yang terlupakan, secara tidak sengaja menjatuhkan sebuah kotak kayu berat. Isinya bukan Formulir 27B/6, melainkan gulungan cetak biru tua dan sebuah buku catatan bersampul kulit. Cetak biru itu menunjukkan sistem perpipaan air Puddleton, sebuah jaringan rumit yang tampak seperti digambar oleh seekor cumi-cumi yang sedang mengalami kejang. Buku catatan itu milik kakek buyut Walikota Josiah Puddle, seorang penemu eksentrik bernama Ebenezer Puddle.
+
+Catatan Ebenezer mengungkapkan kebenaran yang jauh lebih aneh (dan lebih lembap) daripada perang nutrisi mana pun. Ternyata, Ebenezer, dalam upayanya menciptakan pipa yang "bisa membersihkan dirinya sendiri dengan getaran sonik frekuensi rendah," telah menggunakan paduan logam eksperimental yang sangat tidak stabil. Logam ini, yang ia sebut "Puddleonium," bereaksi secara dramatis terhadap perubahan mineral sekecil apa pun dalam air yang melewatinya.
+
+Zat besi dalam jumlah tinggi (didorong oleh Agnes dan para pengikutnya) menyebabkan Puddleonium berkarat dengan kecepatan yang mengkhawatirkan – menjelaskan nasib patung Walikota Josiah (yang fondasinya terhubung ke sistem pipa utama). Sebaliknya, mineral lain yang melimpah dalam kedelai (yang didorong oleh Dr. Pumble) menyebabkan Puddleonium menjadi sangat lentur dan licin – menjelaskan mengapa beberapa warga menjadi fleksibel secara tidak wajar setelah meminum air yang terkontaminasi residu logam aneh itu. Perang nutrisi hanyalah gejala, umpan palsu yang mengalihkan perhatian dari masalah infrastruktur yang jauh lebih mendasar dan menggelikan.
+
+## Gencatan Senjata yang Canggung dan Kembalinya Tahu Goreng
+
+Dengan bersenjatakan cetak biru berdebu dan catatan seorang penemu gila, Barnaby muncul dari arsip seperti nabi yang baru saja menerima wahyu tentang pipa ledeng. Ia menyajikan temuannya kepada Dr. Pumble dan Agnes Ironclad, yang kebetulan sedang terlibat dalam perdebatan sengit tentang apakah karat memiliki kandungan antioksidan atau tidak.
+
+Kedua pemimpin kubu itu terdiam, wajah mereka menunjukkan campuran antara ketidakpercayaan dan rasa malu yang mendalam. Teori nutrisi kesayangan mereka runtuh di hadapan kenyataan logam eksperimental yang rewel. Setelah beberapa saat hening yang canggung, dipecahkan hanya oleh suara keroncongan perut Barnaby, gencatan senjata yang tidak nyaman pun disepakati.
+
+Dr. Pumble dan Agnes, meskipun masih saling melirik dengan curiga, terpaksa bekerja sama. Mereka membentuk "Komite Darurat Perpipaan Puddleonium," sebuah nama yang terdengar jauh lebih penting daripada kenyataannya. Solusi mereka melibatkan penambahan zat penetralisir khusus ke dalam pasokan air (zat yang ironisnya berasal dari ekstrak rumput laut yang tidak disukai oleh kedua belah pihak) dan program penggantian pipa secara bertahap.
+
+Kota Puddleton perlahan kembali normal, atau setidaknya, tingkat keanehan yang dapat diterima. Surat-surat kuning pucat dari DKNL berhenti berdatangan. Agnes kembali fokus membuat tapal kuda, meskipun sesekali ia terlihat mengukur kadar besi di keran air bengkelnya. Dr. Pumble mulai meneliti potensi rumput laut, meskipun ia masih bersikeras bahwa kedelai memiliki "kualitas metafisik yang belum sepenuhnya dipahami."
+
+Dan Barnaby Grumbleseed? Ia kembali ke perpustakaan, ke dunianya yang tenang berupa buku dan kartu katalog. Ia akhirnya bisa menikmati tahu gorengnya lagi tanpa khawatir kerangkanya akan berkarat atau menjadi terlalu lentur. Meskipun, harus diakui, setiap kali ia membuka keran air sekarang, ia tidak bisa menahan diri untuk mendengarkan baik-baik, kalau-kalau pipa-pipa itu mulai menyanyikan lagu tentang isoflavon atau mengeluh tentang kadar besi.
+
+---
+**Illustration:** "A frantic scene in a dusty, cluttered basement archive. A bewildered librarian covered in cobwebs (Barnaby Grumbleseed) holds up an ancient blueprint of bizarrely complex pipes, looking shocked. In the background, shadowy figures representing Dr. Pumble (holding a giant soybean) and Agnes Ironclad (wielding a rusty wrench) are arguing fiercely, oblivious to the blueprint. The overall style is cartoonish and absurdly detailed."

@@ -1,0 +1,54 @@
+# Konspirasi Manik-Manik dan Benang Kusut
+
+## Sebuah Tragedi Tekstil dan Kebutuhan Mendesak akan Garmen Pelindung
+
+Budi Santoso adalah tipe pria yang jadwal hariannya bisa diprediksi dengan akurasi yang membosankan, lebih presisi daripada ramalan cuaca BMKG saat musim kemarau panjang yang tiba-tiba diselingi badai tropis lokal khusus di atas genteng rumahnya. Hidupnya adalah simfoni keteraturan—bangun, sarapan roti tawar dengan selai nanas (selalu nanas, karena stroberi terlalu flamboyan dan kacang terlalu… bertekstur), bekerja sebagai petugas input data junior di perusahaan yang memproduksi penjepit kertas dengan varian warna pastel yang membingungkan, pulang, makan malam, menonton siaran ulang berita semalam, tidur. Siklus ini hanya pernah terganggu oleh bencana kosmik skala kecil, seperti kehabisan selai nanas atau, seperti yang terjadi Selasa lalu, insiden mengerikan yang melibatkan jaket kesayangannya, mesin cuci yang tampaknya menyimpan dendam pribadi, dan sebungkus permen karet rasa mint kutub yang entah bagaimana menyelinap ke dalam saku. Hasilnya adalah sebuah abstraksi tekstil lengket yang lebih cocok dipajang di galeri seni kontemporer daripada dipakai untuk menahan angin malam yang menusuk.
+
+Kehilangan jaket—satu-satunya benteng pertahanannya melawan elemen dan tatapan penuh penilaian dari ibu-ibu kompleks saat ia lupa membuang sampah—menciptakan kekosongan eksistensial (atau setidaknya, kekosongan termal) dalam hidup Budi. Kebutuhan akan garmen pelindung baru menjadi prioritas utama, menggeser agenda penting lainnya seperti menyortir koleksi tutup botol berdasarkan tahun produksi atau merenungkan mengapa bungkus keripik singkong selalu berisi lebih banyak udara daripada keripik.
+
+Pencariannya membawanya ke sebuah toko di sudut jalan yang selama ini ia abaikan, terjepit di antara pegadaian yang tampak suram dan warung soto yang aromanya selalu terlalu optimis untuk ukuran jam tujuh pagi. Nama tokonya, "Sandang Pangan Papan Skor," tertera pada papan kayu lapuk dengan huruf-huruf yang sebagian sudah menyerah pada gravitasi. Di dalamnya, seorang pria dengan mata yang satu menatap lurus ke depan sementara yang satunya sibuk mengagumi langit-langit (atau mungkin lalat yang berdengung di sana), menyambut Budi dengan senyum yang menyimpan lebih banyak misteri daripada solusi.
+
+Setelah melalui proses tawar-menawar yang membingungkan—di mana Budi merasa lebih seperti sedang diinterogasi oleh agen rahasia daripada membeli pakaian—ia keluar membawa sebuah jaket. Warnanya adalah *beige* yang begitu netral hingga hampir tidak terlihat, sebuah kamuflase sempurna untuk seseorang yang bercita-cita menyatu dengan tembok. Harganya diskon 73.5%, angka yang ganjilnya saja sudah cukup mencurigakan. Dan pola jahitannya… oh, pola jahitannya. Alih-alih garis lurus yang menenangkan, jaket itu dihiasi sulaman benang kusut yang lebih mirip diagram pelarian dari penjara Alcatraz yang digambar oleh seekor cumi-cumi mabuk.
+
+## Intrusi Kalkulator Primitif ke dalam Kehidupan Modern
+
+Kembali di zona nyamannya—apartemen studionya yang rapi secara klinis—Budi mulai memeriksa akuisisi barunya. Jaket itu terasa… aneh. Kainnya halus tapi sedikit kaku, seolah-olah baru saja disetrika menggunakan batu bata panas. Saat itulah tangannya meraba sesuatu yang tidak biasa di lapisan dalam: sebuah saku tersembunyi, dijahit dengan begitu buruknya hingga jelas-jelas dimaksudkan untuk ditemukan oleh siapa saja yang memiliki kepekaan taktil lebih tinggi dari sepotong roti panggang.
+
+Di dalamnya, beristirahat dengan tenang seolah tak punya beban di dunia, adalah sebuah sempoa. Bukan sempoa plastik mainan anak-anak, tapi sebuah artefak mini yang tampak serius. Bingkainya terbuat dari kayu gelap yang bisa jadi eboni asli Afrika atau, lebih mungkin, triplek bekas peti kemas yang dipoles dengan semir sepatu. Manik-maniknya terbuat dari sesuatu yang menyerupai giok, kecuali warnanya lebih mirip permen mint basi, kecuali satu. Satu manik-manik di baris paling atas, kolom ketiga dari kanan, berwarna merah menyala seperti lampu rem darurat. Yang ini jelas bukan giok. Mungkin permen keras yang diawetkan dalam resin. (*Sebuah detail kecil, nyaris tak berarti, seperti peran figuran dalam film blockbuster yang ternyata adalah penjahat utamanya*).
+
+Kepanikan mulai merayap di pembuluh darah Budi seperti semut api yang menemukan jalan tol. Sempoa? Di dalam jaket? Apa artinya ini? Apakah ini pesan terenkripsi dari sindikat kejahatan internasional? Alat untuk menghitung bunga pinjaman online ilegal? Atau, pikiran terburuknya, apakah ini semacam *wearable device* versi analog yang mengharuskan penggunanya melakukan perhitungan manual untuk mengetahui detak jantung atau jumlah langkah harian? Dunia modern sudah cukup rumit tanpa harus belajar kembali cara menggunakan alat hitung dari zaman Dinasti Ming.
+
+Nalarnya, yang biasanya sekokoh jembatan Suramadu (sebelum ada berita retak), mulai goyah. Ia mulai merasa jaket itu bukan sekadar kain dan benang. Gesekan statis saat ia bergerak terdengar seperti bisikan kode morse. Kantongnya seolah memiliki medan gaya sendiri, menolak kunci rumahnya masuk. Sempoa itu, ia bersumpah, kadang terasa hangat dan berdenyut pelan, seolah menyimpan rahasia alam semesta atau setidaknya, nomor telepon tukang ledeng yang bisa diandalkan. Budi Santoso, pria paling biasa di blok paling biasa, kini yakin ia memiliki Garmen Berkesadaran yang ditenagai oleh Kalkulator Kayu Kuno.
+
+## Ketika Teori Konspirasi Bertemu Kepanikan Praktis
+
+Kabar tentang jaket baru Budi (lebih tepatnya, gumaman paniknya yang terdengar sampai ke unit sebelah) sampai ke telinga Pak Jatmiko. Pak Jatmiko adalah pensiunan akuntan yang menemukan panggilan hidup barunya dalam membongkar konspirasi global dari kenyamanan kursi goyangnya, sambil sesekali menyiram koleksi lumut bonsainya. Baginya, dunia adalah teka-teki raksasa yang potongan-potongannya sengaja disembunyikan oleh "Mereka" (siapa "Mereka" ini selalu berubah tergantung topik hari itu, bisa jadi pemerintah bayangan, alien kadal, atau produsen margarin).
+
+Melihat sempoa mini di tangan Budi yang gemetar, mata Pak Jatmiko berbinar seperti lampu sorot stadion. Ini bukan sekadar alat hitung! Ini pasti artefak canggih yang disamarkan! Dengan keyakinan seorang nabi yang baru saja menerima wahyu via sinyal Wi-Fi tetangga, Pak Jatmiko mendeklarasikan teorinya: itu adalah *Abakus Antikythera Portabel*, sebuah perangkat yang digunakan oleh peradaban Atlantis (atau mungkin Lemuria, ia masih menimbang bukti) untuk memprediksi pergerakan bintang, fluktuasi pasar saham global, dan kapan serial TV favoritnya akan menayangkan episode baru. Manik merah itu? Jelas tombol aktivasi utama, mungkin terhubung langsung ke satelit rahasia di orbit geostasioner.
+
+"Kau lihat, Budi," Pak Jatmiko berbisik, napasnya beraroma teh basi dan konspirasi, "Setiap manik ini mewakili konstanta kosmologis! Geser yang ini ke sini, lalu yang itu ke sana... voila! Kita bisa menghitung probabilitas hujan meteor besok atau, yang lebih penting, apakah harga telur akan naik lagi minggu depan!"
+
+Dimulailah sesi "kalibrasi" yang absurd. Budi, dengan jari-jari gemetar, mencoba mengikuti instruksi Pak Jatmiko yang melibatkan menggeser manik-manik dalam pola Fibonacci sambil melantunkan lirik lagu pop tahun 80-an secara terbalik. Hasilnya? Nol besar. Tidak ada portal terbuka, tidak ada pesan dari bintang, hanya jari telunjuk Budi yang terjepit cukup keras hingga ia yakin melihat konstelasi baru di depan matanya.
+
+Namun, kegagalan ini tidak menyurutkan semangat mereka. Justru sebaliknya. Mereka mulai melihat "pola" di mana-mana. Kucing hitam yang melintas dianggap sebagai pertanda buruk (atau mungkin hanya kucing hitam yang melintas). Tukang roti yang biasanya lewat jam 7 pagi baru muncul jam 7:03 dianggap sebagai penyimpangan temporal yang signifikan. Ritsleting jaket Budi yang kini benar-benar macet dianggap sebagai mekanisme pertahanan diri jaket itu untuk melindungi sempoa dari "pengaruh luar". Kegilaan itu menular lebih cepat daripada diskon akhir tahun.
+
+## Pencerahan yang Menyilaukan (Secara Harfiah)
+
+Di puncak delirium kolektif mereka, saat Pak Jatmiko sedang serius menggambar diagram hubungan antara fase bulan dan pola migrasi burung gereja di punggung Budi (menggunakan spidol permanen, tentu saja), Budi tanpa sengaja menyenggol jaketnya. Tangannya menekan manik merah menyala itu.
+
+Hening sejenak. Dunia tidak berakhir. Langit tidak terbelah. Tetangga sebelah tidak berhenti menyetel lagu dangdut koplo dengan volume maksimal.
+
+Namun, sesuatu *terjadi*.
+
+Jaket itu menyala.
+
+Bukan cahaya surgawi atau ledakan energi kuantum. Tapi serangkaian lampu LED murahan berwarna-warni yang tertanam di sepanjang kerah dan ujung lengan, berkedip-kedip dengan pola norak membentuk tulisan: "S-E-L-A-M-A-T! ANDA ADALAH PEMENANG KE-1000 JAKET DISKO INOVATIF KAMI!"
+
+Terungkaplah kebenaran yang jauh lebih banal daripada konspirasi antargalaksi. Jaket itu adalah prototipe gagal dari sebuah startup fesyen teknologi yang mencoba menggabungkan nostalgia tahun 70-an dengan kepraktisan (yang dipertanyakan) dari lampu sepeda. Sempoa itu? Hanya saklar on/off yang didesain secara eksentrik oleh seorang desainer magang yang terlalu banyak minum kopi dan membaca buku filsafat timur. Pola jahitan aneh itu adalah hasil mesin jahit yang rusak. Penjual bermata unik itu hanya karyawan toko yang putus asa ingin menyingkirkan stok gagal sebelum audit akhir tahun. Manik merah itu? Ya, itu tombol on/off-nya.
+
+Pak Jatmiko menatap jaket yang kini berkedip seperti papan iklan keliling itu dengan ekspresi kekecewaan mendalam, seolah baru saja diberitahu bahwa Pendaratan di Bulan hanyalah *setting* film yang dibuat di studio pinggiran Jakarta. Ia bergumam tentang konspirasi industri tekstil global sebelum akhirnya kembali ke terasnya, mungkin untuk mencari jawaban di pola pertumbuhan lumutnya.
+
+Budi Santoso berdiri termangu. Setelah beberapa menit mencerna antiklimaks terbesar dalam hidupnya, ia merasakan gelombang kelegaan. Ia mungkin tidak memegang kunci alam semesta, tapi ia punya jaket baru. Jaket yang hangat, meskipun sedikit memalukan. Dengan hati-hati, ia menekan manik merah itu lagi, mematikan lampu disko portabel tersebut. Setidaknya, jaket *beige* membosankan lebih sesuai dengan citra dirinya. Dan yang terpenting, selai nanasnya masih ada di lemari es. Keteraturan, akhirnya, kembali pulih.
+
+---
+**Illustration:** "A cartoonish scene inside a cluttered living room. A man (Budi), looking utterly bewildered, wears a beige jacket blinking with tacky colorful LED lights forming the word 'SELAMAT!'. Next to him, another older man (Pak Jatmiko) with wild hair stares disappointedly at a tiny abacus held by Budi, while diagrams of constellations and equations are nonsensically scribbled on the wall behind them with permanent marker. A potted moss bonsai sits sadly on a nearby table."

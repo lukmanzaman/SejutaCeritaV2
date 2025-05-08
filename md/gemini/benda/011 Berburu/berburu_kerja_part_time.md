@@ -1,0 +1,52 @@
+# Ekspedisi Kapas di Bawah Ranjang
+
+## Perihal Kebutuhan Finansial dan Serat yang Tersesat
+
+Budi Santoso adalah seorang pemuda yang berada pada titik persimpangan klasik dalam hidup: dompetnya lebih tipis dari kesabarannya menunggu bus kota di jam sibuk, dan kebutuhannya akan dana segar mendesak layaknya panggilan alam setelah minum kopi tiga gelas berturut-turut. Universitas menuntut uang kuliah dengan ketepatan waktu yang biasanya hanya dimiliki oleh penagih utang yang sangat termotivasi, dan perutnya menuntut asupan mi instan berkualitas premium (yang harganya, ironisnya, tidak premium sama sekali). Maka, Budi melakukan apa yang dilakukan oleh banyak jiwa muda yang terdesak: mencari kerja paruh waktu.
+
+Namun, pasar kerja paruh waktu di kota ini lebih kompetitif daripada lomba makan kerupuk tingkat RT dengan hadiah utama berupa dispenser bekas. Setelah ditolak menjadi penyortir tutup botol (kualifikasi: "harus bisa membedakan tutup botol soda dan tutup botol kecap dalam kondisi minim cahaya"), penjaga pintu putar otomatis (kualifikasi: "memiliki ritme putaran yang konsisten dengan standar ISO 9001: Pintu Putar"), dan penguji kekenyalan sofa bekas (kualifikasi: "mampu duduk selama delapan jam tanpa mengeluh"), Budi hampir putus asa.
+
+Hingga akhirnya ia menemukan sebuah iklan baris misterius di sudut koran lokal, terjepit di antara iklan sedot WC dan tawaran kursus merajut untuk hamster. Iklannya berbunyi: "Dibutuhkan: Spesialis Akuisisi Tekstil Domestik Malam Hari. Fleksibel. Diskresi Tinggi. Hubungi Singularitas Serat."
+
+Penasaran, dan lebih penting lagi, putus asa, Budi menghubungi nomor tersebut. Wawancara dilakukan di sebuah kantor yang tampak seperti gudang arsip yang baru saja mengalami ledakan kecil. Pewawancaranya adalah Pak Herman, seorang pria paruh baya dengan kumis yang tampaknya memiliki kehidupan sendiri dan hobi berpindah posisi tanpa sepengetahuan pemiliknya. Pak Herman menjelaskan pekerjaan itu dengan nada datar yang membuat instruksi evakuasi kebakaran terdengar seperti ajakan piknik.
+
+Pekerjaannya, secara sederhana, adalah "berburu". Bukan berburu rusa atau babi hutan, tentu saja. Itu terlalu… biasa. Budi ditugaskan untuk berburu kaus kaki. Lebih spesifik lagi, kaus kaki tunggal yang kehilangan pasangannya, yang menurut Pak Herman, memiliki "tendensi untuk berkumpul di lokasi-lokasi tersembunyi dengan tingkat entropi serat yang tinggi." Dengan kata lain: di bawah ranjang, di belakang mesin cuci, atau terselip di dalam sarung bantal cadangan yang sudah tiga tahun tidak dicuci.
+
+## Peralatan Pemburu Serat dan Medan Perburuan yang Gelap
+
+Singularitas Serat, ternyata, adalah sebuah lembaga semi-rahasia yang berdedikasi untuk mengumpulkan dan mengkatalogkan kaus kaki-kaus kaki yatim piatu ini. Mengapa? Pak Herman hanya bergumam sesuatu tentang "riset pasar serat fundamental" dan "analisis pola keausan benang katun versus poliester dalam kondisi minim ventilasi," yang sama sekali tidak menjawab pertanyaan Budi, tetapi berhasil membuatnya merasa terlalu bodoh untuk bertanya lagi.
+
+Budi dibekali seperangkat alat yang tampak seperti hasil persilangan antara peralatan tukang ledeng dan properti film fiksi ilmiah anggaran rendah. Ada "Detektor Getaran Serat Kesepian" (sebuah gagang sapu tua dengan garpu tala besar di ujungnya), "Jaring Kapas Elektromagnetik Mini" (saringan teh yang dimodifikasi dengan baterai jam dinding), dan "Penjepit Senyap Anti-Statik" (dua buah sumpit kayu yang dilapisi selotip hitam). Ia juga diberi seragam: sebuah jumpsuit hitam ketat yang membuatnya terlihat seperti ninja yang gagal audisi atau pesulap yang kehilangan kelincinya.
+
+Pekerjaannya dilakukan pada malam hari. Budi akan menerima daftar alamat dari Pak Herman (ditulis tangan di belakang struk belanjaan atau sobekan kalender bekas), lalu ia harus menyelinap masuk ke rumah target (yang sistem keamanannya, menurut Pak Herman, "cukup bisa dinegosiasikan dengan sedikit keberuntungan dan banyak keheningan"), menemukan lokasi persembunyian kaus kaki tunggal, menangkapnya dengan hati-hati menggunakan Penjepit Senyap, memasukkannya ke dalam kantong kedap bau (yang anehnya beraroma lavender), dan keluar tanpa meninggalkan jejak selain kebingungan ringan pada pemilik rumah keesokan paginya ("Kok perasaan kemarin kaus kaki bolong saya ada di sini, ya?").
+
+Misi pertamanya adalah sebuah rumah di pinggiran kota yang dijaga oleh seekor anjing pudel dengan tatapan menghakimi. Setelah lima belas menit merayap melewati pot-pot bunga kaktus yang tampak sengaja diletakkan untuk menjebak penyusup kikuk, Budi berhasil masuk melalui jendela dapur yang, untungnya, tidak dikunci (atau mungkin hanya macet). Detektor Getaran Serat Kesepian bergetar hebat saat diarahkan ke bawah sofa ruang tamu. Dengan hati-hati, menggunakan Penjepit Senyap, ia menarik keluar buruannya: sebuah kaus kaki berwarna abu-abu pudar dengan motif donat yang sudah agak kabur, jelas-jelas kehilangan pasangannya dalam tragedi mesin cuci yang tak terhindarkan. Misi sukses. Gajinya hari itu cukup untuk membeli tiga bungkus mi instan rasa rendang edisi spesial. Hidup terasa sedikit lebih baik.
+
+## Birokrasi Serat dan Kompetisi Tak Terduga
+
+Namun, pekerjaan ini tidak selamanya mulus. Suatu malam, saat sedang beraksi di sebuah apartemen studio yang lebih sempit dari lemari pakaian, Budi hampir menginjak seekor kucing Sphynx yang sedang tidur nyenyak di atas tumpukan majalah lama. Kucing itu terbangun, menatap Budi dengan pandangan penuh tuduhan filosofis, lalu menguap dan kembali tidur, seolah-olah melihat penyusup berpakaian ninja adalah kejadian sehari-hari. Budi merasa lega sekaligus sedikit tersinggung karena dianggap tidak cukup mengancam bahkan oleh seekor kucing tanpa bulu.
+
+Selain itu, ada birokrasi internal Singularitas Serat yang luar biasa rumit. Setiap kaus kaki yang ditangkap harus didokumentasikan dalam Formulir SS-KSK-007B ("Laporan Akuisisi Spesimen Serat Tunggal"), yang meminta detail seperti "tingkat kebolongan jempol kaki (skala 1-5)", "aroma dominan (pilih salah satu: lembap, tanah, keju tua, misterius)", dan "potensi nostalgia pemilik (perkiraan kasar dalam tahun)". Mengisi formulir ini seringkali memakan waktu lebih lama daripada misi perburuannya sendiri.
+
+Komplikasi lain muncul dalam bentuk persaingan. Suatu malam, saat sedang membidik kaus kaki flanel kotak-kotak di bawah tempat tidur susun anak-anak, Budi melihat kilatan cahaya dari sudut matanya. Sesosok bayangan lain, juga berpakaian hitam tapi dengan logo berbeda di dada (sebuah rajutan benang kusut), sedang mencoba meraih kaus kaki yang sama menggunakan alat penjepit yang tampak lebih canggih (dan mungkin terbuat dari logam, bukan kayu). Rupanya, ada pemain lain di industri perburuan kaus kaki hilang ini: "Kolektor Kelompo Kiri", rival abadi Singularitas Serat. Terjadi perebutan singkat yang sunyi senyap, melibatkan banyak gerakan mengendap-endap dan tatapan tajam, yang berakhir ketika Budi berhasil menyenggol kaki ranjang, menyebabkan getaran yang cukup untuk membuat pemburu saingan itu mundur teratur.
+
+## Pencerahan Beraroma Lavender
+
+Budi mulai curiga. Mengapa ada orang yang mau repot-repot mengumpulkan kaus kaki bekas? Apakah ini semacam skema pencucian uang yang sangat aneh? Atau mungkin Pak Herman diam-diam membangun pasukan boneka kaus kaki untuk menguasai dunia? Pertanyaan-pertanyaan ini menghantuinya setiap kali ia menyerahkan hasil buruannya, yang selalu diterima Pak Herman dengan anggukan singkat dan gumaman tentang "fluktuasi pasar serat global."
+
+Puncaknya terjadi ketika Budi berhasil menangkap spesimen langka: kaus kaki berbahan wol merino asli, berwarna hijau lumut, dengan lubang kecil di bagian tumit yang, menurut analisis Formulir SS-KSK-007B, "memiliki signifikansi artistik yang tak terbantahkan." Ia menyerahkannya kepada Pak Herman dengan perasaan campur aduk antara bangga dan bingung.
+
+Kali ini, Pak Herman tersenyum – sebuah peristiwa langka yang membuat kumisnya tampak terkejut. "Ah, spesimen sempurna!" serunya, mengangkat kaus kaki itu ke arah cahaya lampu neon kantor yang berkedip-kedip. "Dengan ini, kalibrasi akhir bisa dilakukan!"
+
+"Kalibrasi apa, Pak?" tanya Budi, akhirnya memberanikan diri.
+
+Pak Herman menunjuk ke sebuah mesin besar di sudut ruangan yang selama ini Budi kira adalah mesin fotokopi rusak parah. Mesin itu memiliki banyak pipa, tombol warna-warni, dan sebuah corong besar di atasnya. "Ini," kata Pak Herman dengan bangga, "adalah Proto-Teapotmatic 5000, mesin pembuat teh otomatis paling presisi di belahan bumi selatan. Tapi ia sangat sensitif. Ia hanya bisa menyeduh teh chamomile dengan sempurna jika 'atmosfer kesepian residual' di ruangan ini berada pada level optimal."
+
+Budi terdiam, mencoba memproses informasi itu. "Jadi... Bapak mengumpulkan kaus kaki hilang... untuk membantu mesin ini membuat teh?"
+
+"Tepat sekali!" kata Pak Herman ceria, melemparkan kaus kaki hijau lumut itu ke dalam corong mesin. Mesin itu bergetar, mengeluarkan bunyi mendesis, dan beberapa detik kemudian, secangkir teh chamomile panas mengepul keluar dari salah satu pipanya. "Partikel kesadaran kuantum sisa yang menempel pada serat kaus kaki tunggal ini, terutama yang berbahan wol merino, adalah katalisator sempurna untuk menyeimbangkan medan kuantum teh. Lihat? Sempurna!"
+
+Budi menatap cangkir teh itu, lalu ke tumpukan kantong kedap bau berisi kaus kaki di sudut ruangan, lalu ke jumpsuit hitamnya yang mulai terasa gatal. Ia baru saja mempertaruhkan kebebasannya (dan martabatnya) dengan menyelinap ke rumah orang asing demi secangkir teh chamomile yang sempurna untuk bosnya. Entah mengapa, gagasan itu terasa sangat logis dalam absurditasnya. Ia menerima gajinya – kali ini berupa voucer diskon 5% untuk pembelian semen di toko bangunan sebelah – dan berjalan pulang, merenungkan betapa anehnya cara alam semesta menyediakan dana untuk biaya kuliah dan mi instan.
+
+---
+**Illustration:** "A young man in a comically tight black ninja-like jumpsuit, awkwardly crawling under a bed in a dimly lit bedroom. He's holding a ridiculous contraption made of a broomstick handle with a large tuning fork attached, pointing it towards a single, sad-looking patterned sock peeking out from under the bed. A fluffy cat watches him with utter indifference from atop a dresser nearby. The overall style is quirky and cartoonish."

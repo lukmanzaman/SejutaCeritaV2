@@ -1,0 +1,40 @@
+# Kegagalan Mekanis Rasa Sayuran Hijau
+
+## Sebuah Sambutan yang Agak Berderit
+
+"Selamat datang di Seledri Sentosa!" Saya, Barnaby Buttercup, *maître d'* paling berdedikasi di sisi khatulistiwa ini (setidaknya menurut evaluasi diri saya sendiri, yang saya lakukan setiap tiga puluh menit untuk menjaga standar), menyapa pasangan itu dengan senyum selebar batang seledri impor pilihan. Restoran kami bukanlah sekadar tempat makan; ini adalah sebuah *pengalaman*, sebuah kuil yang didedikasikan untuk keajaiban sayuran yang paling sering disalahpahami di planet ini. Dan bintang utama kami, selain tentu saja hidangan-hidangan inovatif Chef Antoine LeCéleri (nama aslinya Bambang, tapi Tuan Piffle bersikeras pada *branding*), adalah Celestina.
+
+Ah, Celestina. Dia berdiri anggun di sudut ruangan, sebuah mahakarya animatronik setinggi dua meter yang dirancang oleh Tuan Piffle sendiri (dengan sedikit bantuan dari insinyur robotika yang kemudian mengundurkan diri karena "perbedaan filosofis mengenai fungsi sendi siku pada representasi botanikal"). Celestina adalah perwujudan Dewi Seledri, lengkap dengan gaun yang ditenun dari serat seledri sintetis (proses pembuatannya sangat rahasia dan melibatkan banyak lem) dan mahkota dari pucuk seledri perunggu. Tugasnya sederhana: menyapa tamu dengan anggukan mekanis yang anggun dan sesekali membisikkan fakta-fakta menarik tentang seledri melalui speaker kecil di dadanya. Kadang-kadang bisikannya terdengar seperti kucing terjepit, tapi Tuan Piffle meyakinkan saya itu adalah "interpretasi artistik dari suara angin yang berdesir di ladang seledri". Saya cenderung setuju. Seni memang subjektif.
+
+Malam ini istimewa. Kami kedatangan Kritikus Anonim yang Terkenal Itu – setidaknya, Tuan Piffle *yakin* pria berkacamata tebal di Meja 7 yang terus-menerus mencatat di buku kecilnya adalah dia. "Lihat tatapannya, Barnaby!" bisik Tuan Piffle dari balik pot seledri raksasa. "Penuh analisis mendalam! Dia pasti sedang mengagumi sinergi antara taplak meja hijau giok kita dan *consommé* seledri bening!" Saya mengangguk setuju, meskipun pria itu lebih terlihat seperti sedang mencoba memecahkan teka-teki silang yang sangat sulit.
+
+## Komplikasi dalam Krispi
+
+Semua berjalan lancar, dalam definisi 'lancar' ala Seledri Sentosa, yang biasanya melibatkan setidaknya satu insiden kecil yang bisa dijelaskan sebagai "bagian dari pesona rustik kami". Chef Antoine sempat keluar dari dapur dengan wajah merah padam, mengomel dalam campuran bahasa Prancis logat Tegal tentang kekurangan pasokan "seledri jenis *Apium graveolens var. dulce 'Golden Self-Blanching'*" yang krusial untuk hidangan andalannya, "Kejutan Seledri Tiga Tingkat". Saya menenangkannya dengan janji akan memeriksa inventaris (yang saya tahu kosong) dan memberinya sebatang seledri biasa sebagai "inspirasi". Dia menerimanya dengan dengusan sebelum kembali ke wilayah kekuasaannya yang beraroma kaldu seledri.
+
+Lalu, Celestina mulai menunjukkan... kepribadian. Anggukannya menjadi lebih mirip gerakan orang mencoba melepaskan lalat dari hidung. Bisikannya tentang kandungan vitamin K dalam seledri tiba-tiba diselingi oleh suara statis aneh dan desisan yang mirip ban kempes. Puncaknya adalah ketika dia, dalam upaya anggun untuk menyajikan *amuse-bouche* (tentu saja, mousse seledri mini), hampir saja melontarkan nampan peraknya ke pangkuan Nyonya Periwinkle di Meja 3. Untungnya, refleks saya yang terlatih (saya pernah menjadi penangkap bola profesional di liga kriket amatir desa) berhasil mencegat nampan itu di udara.
+
+"Sebuah demonstrasi interaktif tentang ketidakpastian hidup!" seru saya dengan ceria kepada Nyonya Periwinkle yang pucat pasi. "Tuan Piffle memang jenius!" Saya melirik Tuan Piffle, yang mengacungkan jempol dari balik tirai beludru hijau seledri. Dia tampak sama sekali tidak sadar ada yang salah, atau mungkin dia hanya sangat pandai berpura-pura.
+
+## Momen Puncak yang Berserat
+
+Saatnya hidangan utama untuk Meja 7, meja sang Kritikus Anonim (yang diduga). Chef Antoine, dengan ekspresi pasrah seorang martir kuliner, secara pribadi membawakan "Kejutan Seledri Tiga Tingkat", sebuah menara seledri rebus, panggang, dan goreng yang menjulang mengerikan. Semua mata tertuju pada meja itu. Dan saat itulah Celestina memutuskan untuk benar-benar mencuri perhatian.
+
+Dengan suara gerinda logam yang memilukan, dia berhenti total. Keheningan canggung menyelimuti restoran, hanya dipecahkan oleh suara kunyahan lambat Kritikus Anonim. Lalu, tanpa peringatan, lengan kanan Celestina – lengan yang memegang tongkat seledri seremonial – mulai bergerak liar, berputar seperti baling-baling helikopter yang lepas kendali. Tongkat seledri itu melesat, memantul dari lampu gantung kristal (yang berbentuk seperti tandan seledri raksasa), dan mendarat tepat di tengah-tengah "Kejutan Seledri Tiga Tingkat" di Meja 7, menyebabkan struktur itu runtuh dengan percikan saus seledri *velouté*.
+
+Kekacauan pecah. Beberapa tamu berteriak. Nyonya Periwinkle pingsan (lagi). Kritikus Anonim hanya mengangkat alis sedikit sebelum kembali mencatat di buku kecilnya. Di tengah keributan, saya melihat sesuatu yang aneh di mekanisme sendi siku Celestina yang sekarang terbuka: sebatang seledri. Bukan seledri hias biasa, tapi sebatang seledri *Apium graveolens var. dulce 'Golden Self-Blanching'* yang gemuk dan renyah, jenis yang sama yang dikeluhkan Chef Antoine karena langka. Seledri itu terjepit di antara roda gigi, jelas merupakan penyebab korsleting dan amukan mekanis barusan.
+
+## Sebuah Interpretasi Artistik
+
+Siapa yang melakukannya? Chef Antoine, dalam puncak frustrasinya? Salah satu tamu yang sudah muak dengan seledri? Mungkin Kritikus Anonim itu sendiri, sebagai bagian dari metode penilaiannya yang eksentrik?
+
+Tuan Piffle muncul dari balik tirai, wajahnya berseri-seri. "Luar biasa! Sungguh pertunjukan yang mendalam!" serunya, bertepuk tangan. "Barnaby, bukankah ini puncak dari teater pengalaman bersantap? Sebuah metafora tentang kerapuhan eksistensi kita, diwujudkan melalui sabotase sayuran pada sebuah robot!"
+
+Dan tiba-tiba saya mengerti. Tentu saja! Ini semua adalah bagian dari rencana Tuan Piffle yang brilian! Malfungsi Celestina, sabotase seledri yang cerdik – itu semua adalah *pertunjukan*! Sebuah instalasi seni pertunjukan yang dirancang untuk membuat para tamu mempertanyakan realitas dan peran seledri dalam skema besar kosmik. Orang yang menaruh seledri itu pastilah seorang aktor bayaran, seorang profesional yang berdedikasi pada seninya.
+
+Saya segera mengambil alih situasi. "Mohon tenang, para tamu yang terhormat!" suara saya menggelegar (dengan nada ceria, tentu saja). "Anda baru saja menyaksikan puncak dari *Avant-Garde Dining Performance* kami! Sebuah eksplorasi berani tentang hubungan antara teknologi, botani, dan jiwa manusia! Tepuk tangan untuk para seniman!"
+
+Anehnya, tidak ada yang bertepuk tangan. Kritikus Anonim itu hanya menutup buku catatannya, menggelengkan kepala, dan berjalan keluar tanpa membayar. Tapi saya tidak berkecil hati. Malam ini adalah sukses besar. Seledri Sentosa sekali lagi membuktikan dirinya sebagai yang terdepan dalam inovasi kuliner dan... ehm... pertunjukan mekanis. Masa depan tampak cerah, dan beraroma seledri.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene inside a ridiculously opulent celery-themed restaurant. A large, clunky animatronic celery goddess figure named Celestina is malfunctioning wildly, sparks flying from her joints, one arm flailing and having just smashed a tower of celery dishes on a nearby table. A terrified couple hides under their table, while the maître d', Barnaby Buttercup, beams proudly at the chaos, gesturing as if presenting a masterpiece. The restaurant owner, Mr. Piffle, peeks excitedly from behind a giant celery pot. Celery stalks are scattered everywhere. The style is absurd and comedic, reminiscent of quirky British humor."

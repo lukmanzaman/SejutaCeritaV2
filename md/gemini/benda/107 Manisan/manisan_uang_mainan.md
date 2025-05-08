@@ -1,0 +1,46 @@
+# Transaksi Terlezat Kota Ambigu
+
+## Obsesi Gula dan Kertas Tak Bernilai
+
+Barnaby Puttergill bukanlah orang yang mudah puas. Ketika orang lain mengoleksi perangko atau tutup botol limun edisi terbatas, Barnaby memiliki panggilan jiwa yang lebih... lengket. Ia adalah seorang Filatelis Fruktosa, seorang Numismatis Noga, seorang kolektor manisan langka yang dedikasinya hanya bisa disaingi oleh fanatisme orang yang mengantre berhari-hari untuk ponsel baru yang bentuknya nyaris sama dengan ponsel tahun lalu. Obsesinya saat ini adalah Permen Prisma Pelangi, sebuah penganan mitologis yang konon hanya diproduksi selama tiga minggu pada tahun 1978 oleh perusahaan permen obskur yang bangkrut karena manajernya kabur membawa seluruh aset perusahaan—termasuk mesin pembuat permen dan resep rahasianya—untuk memulai hidup baru sebagai penari latar di grup musik disko Estonia.
+
+Rumor di forum daring para penggila gula—sebuah sudut internet yang lebih aneh dari bagian komentar video kucing bermain piano—menyebutkan bahwa segelintir Permen Prisma Pelangi masih ada. Namun, mendapatkannya bukanlah perkara mudah. Penjualnya, sosok misterius yang hanya dikenal sebagai "Sang Konfeksionis," tidak menerima Rupiah, Dollar, Euro, atau bahkan barter dengan ginjal yang masih berfungsi baik. Tidak, Sang Konfeksionis hanya menerima satu jenis alat pembayaran: uang mainan spesifik dari permainan papan edisi ultra-terbatas bernama "Monopoli Kiamat: Edisi Inflasi Hiperbolik," yang ditarik dari peredaran setelah menyebabkan tiga perceraian dan satu insiden pelemparan papan permainan dari jendela lantai lima. Uang mainan ini, khususnya pecahan 500 "Dolar Kiamat" berwarna ungu pucat dengan gambar jamur atom yang tersenyum lebar, adalah satu-satunya kunci menuju Permen Prisma Pelangi.
+
+"Ini gila," gumam Barnaby pada kucingnya, Schrödinger (yang kadang ada, kadang tidak di pangkuannya), sambil menatap layar monitor yang menampilkan foto buram uang mainan tersebut. "Mencari kertas bergambar jamur tersenyum untuk ditukar dengan permen yang mungkin rasanya seperti kaus kaki basah. Karierku benar-benar mencapai puncak absurditas." Schrödinger hanya mendengkur, mungkin setuju, mungkin juga hanya menikmati getaran modem tua di dekatnya.
+
+## Perburuan di Pasar Gelap Kertas Fantasi
+
+Perjalanan Barnaby membawanya ke lorong-lorong belakang dunia kolektor yang lebih aneh dari perkumpulan penggemar konspirasi bentuk bumi datar yang mengadakan pertemuan di atas kapal pesiar. Ia menemukan pasar gelap uang mainan yang beroperasi di bawah naungan kedai fotokopi 24 jam yang terkenal karena mesinnya lebih sering rusak daripada berfungsi. Di sana, di antara aroma toner dan kertas HVS murah, para kolektor berbisik tentang nilai tukar uang "Kerajaan Mimpi" versus "Petualangan Luar Angkasa Palsu."
+
+Barnaby mendekati seorang pria berkacamata tebal dengan jaket kulit usang yang tampak seperti dipinjam permanen dari bintang rock dekade 80-an yang karirnya redup. "Permisi," sapa Barnaby hati-hati, "Saya mencari Dolar Kiamat. Pecahan 500."
+
+Pria itu menatap Barnaby dari atas kacamatanya. "Ah, Monopoli Kiamat. Edisi Inflasi Hiperbolik, 'kan? Barang langka. Sangat langka. Terakhir kali aku melihat satu lembar utuh, nilainya setara dengan tiga set lengkap uang mainan 'Bisnis Internasional Bajakan Edisi Taiwan'." Ia menghela napas dramatis. "Kau tahu, yang cetakannya miring dan ada gambar hamster alih-alih anjing Scottie."
+
+"Saya... saya bersedia membayar," kata Barnaby, mengeluarkan dompetnya yang berisi uang sungguhan, yang terasa sangat membosankan sekarang.
+
+"Uang sungguhan?" Pria itu tertawa, suara seraknya menggema di antara deru mesin fotokopi yang sedang sekarat. "Nak, di sini, uang sungguhanmu hanya bagus untuk mengganjal pintu. Apa yang kau punya untuk ditukar? Punya kartu 'Keluar Penjara Gratis' dari Monopoli edisi Cokelat Swiss? Atau mungkin pion Topi Tinggi dari edisi Titanium tahun '92?"
+
+Barnaby hampir putus asa ketika ia melihat secercah harapan. Di sudut ruangan, seorang wanita dengan rambut dicat warna permen kapas sedang memeriksa setumpuk uang mainan dengan kaca pembesar. Itu Brenda Fitzwilliam, rival bebuyutannya di dunia koleksi manisan. Brenda terkenal kejam; ia pernah menukar permen lolipop edisi terbatas milik seorang anak kecil dengan janji palsu akan seekor kuda poni tak terlihat.
+
+"Fitzwilliam," desis Barnaby.
+
+Brenda mendongak, senyumnya setajam pecahan kaca. "Puttergill. Mencari sesuatu yang manis? Kudengar Permen Prisma Pelangi bisa membuatmu melihat musik dan mendengar warna. Efek samping yang menarik untuk sebuah permen, bukan?"
+
+Sebuah petunjuk palsu yang menggoda. Barnaby tahu rumor itu, tapi ia lebih fokus pada tujuan utama. Ia harus mendapatkan uang mainan itu sebelum Brenda. Persaingan sengit pun dimulai, melibatkan tawar-menawar absurd menggunakan koin cokelat emas, kartu gosok bekas, dan bahkan janji untuk tidak memberitahu siapa pun tentang koleksi rahasia perangko bergambar sayuran milik pria jaket kulit. Akhirnya, setelah menukar koleksi langka tutup botol soda rasa leci miliknya, Barnaby berhasil mendapatkan selembar uang 500 Dolar Kiamat yang lecek namun asli. Gambar jamur atom tersenyum itu seolah mengejek usahanya.
+
+## Ledakan Rasa yang Tak Terduga
+
+Dengan tangan gemetar—lebih karena kafein dari kopi instan kedai fotokopi daripada antisipasi—Barnaby menghubungi Sang Konfeksionis melalui serangkaian instruksi rumit yang melibatkan meninggalkan pesan berkode di iklan baris koran lokal bagian "Hewan Peliharaan Hilang." Pertemuan diatur di taman bermain yang ditinggalkan pada tengah malam, di bawah ayunan berkarat yang berderit seperti jiwa yang tersiksa.
+
+Sosok berjubah (tentu saja berjubah, ini transaksi misterius!) muncul dari balik perosotan berbentuk dinosaurus. Tanpa sepatah kata, sosok itu mengambil uang Dolar Kiamat dari Barnaby, memeriksanya di bawah sinar bulan purnama yang kebetulan sedang dramatis, lalu menyerahkan sebuah kotak kecil beludru. Di dalamnya, berkilauan satu butir Permen Prisma Pelangi. Warnanya berubah-ubah seperti lampu disko murahan.
+
+Barnaby tidak menunggu. Ia memasukkan permen itu ke mulutnya. Rasanya? Manis. Sangat manis. Seperti... gula. Tidak ada ledakan rasa eksotis, tidak ada simfoni buah-buahan tropis langka, tidak ada bisikan malaikat di lidahnya. Hanya gula. Kekecewaan mulai menjalari Barnaby seperti lumut di dinding lembap.
+
+Tapi kemudian, sesuatu yang aneh terjadi. Bukan penglihatan akan musik atau pendengaran akan warna seperti rumor yang disebarkan Brenda. Tidak. Saat ia melihat lampu jalan di kejauhan, warnanya terasa... hangat. Bukan hanya kuning, tapi hangat seperti selimut di malam dingin. Suara derit ayunan di dekatnya tidak hanya berbunyi 'ngiiik', tapi terasa kasar di kulitnya, seperti amplas halus. Klakson mobil di kejauhan meninggalkan rasa asam samar di ujung lidahnya.
+
+Ia menatap tangannya yang tadi memegang uang mainan itu. Ada sedikit noda ungu pucat di ujung jarinya. Tiba-tiba sebuah kesadaran menghantamnya seperti lemari arsip yang jatuh dari lantai tiga. Uang mainan itu! Bukan kelangkaannya yang membuatnya berharga. Bukan sejarahnya. Tapi tintanya! Tinta ungu pucat itu, ia ingat membaca di sudut forum yang paling aneh, terbuat dari ekstrak jamur langka yang sama—atau setidaknya berkerabat dekat—dengan jamur yang digunakan sebagai *lapisan* tipis pada Permen Prisma Pelangi. Permennya sendiri hanyalah gula murni, katalisator yang tidak berbahaya. Tapi tinta dari uang mainan itu, yang terserap sedikit melalui kulit saat dipegang, mengandung senyawa psikoaktif ringan. Kombinasi keduanya—kontak kulit dengan tinta dan konsumsi permen berlapis ekstrak serupa—memicu sinestesia temporer yang aneh namun tidak berbahaya. Nilainya bukan pada permen atau uangnya, tapi pada *interaksi* keduanya. Monopoli Kiamat rupanya bukan sekadar permainan, tapi mungkin sisa-sisa eksperimen psikologi skala kecil yang gagal total.
+
+Barnaby tertawa, tawa yang terdengar seperti beludru biru tua dan terasa seperti jeruk nipis. Ia telah menghabiskan sumber dayanya untuk sebuah pengalaman sensorik aneh yang dipicu oleh uang mainan dan permen biasa. Ini bahkan lebih absurd dari yang ia bayangkan. Ia memandang langit malam yang kini terasa seperti kain sutra dingin bertabur kerikil hangat. Mungkin ia akan berhenti mengoleksi permen dan mulai melukis. Atau mungkin belajar memainkan terompet hanya untuk merasakan seperti apa warnanya. Schrödinger pasti akan mengerti. Atau tidak. Sulit ditebak dengan kucing itu.
+
+---
+**Illustration:** "A slightly disheveled man, Barnaby Puttergill, standing under a rusty, creaking swing set in a derelict playground at night. He has a look of bewildered wonder on his face as he stares at his hand, which has faint purple smudges on the fingertips. Around him, ordinary objects like a distant streetlamp and the moon seem to glow with unusual sensory qualities – the lamplight looks 'warm' like a texture, the moonlight feels 'cool' like silk. A single, multi-faceted candy wrapper lies discarded at his feet next to a crumpled piece of purple play money featuring a smiling atomic mushroom. The style is whimsical and slightly surreal."

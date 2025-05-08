@@ -1,0 +1,88 @@
+# Balada Edamame Berkilau dan Misteri Pandangan Kucing
+
+Kota Kembang Kedelai bukanlah kota metropolitan biasa. Tentu, ia punya pasar, alun-alun yang dikelilingi pohon-pohon aneh berbentuk tahu gejrot, dan sistem transportasi publik berbasis gerobak sapi yang dimodifikasi dengan mesin pembuat susu kedelai. Namun, yang membuatnya unik adalah obsesi kolektif warganya terhadap dua hal yang tampaknya tidak berhubungan: kedelai dalam segala bentuknya, dan kilauan misterius di mata kucing. Di kota ini, perdebatan filosofis tentang apakah tekstur tahu sutra lebih unggul dari tempe gembus bisa berlangsung berhari-hari, seringkali diakhiri dengan kesimpulan bahwa jawabannya mungkin tersembunyi di kedalaman pandangan seekor kucing Persia lokal yang bernama—tentu saja—Soya.
+
+## ## Awal Mula Kegilaan Leguminosa
+
+Semua bermula beberapa generasi lalu, ketika seorang ahli botani eksentrik, Profesor Agripinus Kedelaimanis, mengklaim telah menemukan korelasi kuantum antara getaran frekuensi rendah dengkuran kucing dan percepatan fermentasi kedelai. Teorinya, yang dipresentasikan dalam sebuah seminar berjudul "Dari Meong ke Miso: Sebuah Lompatan Kuantum", awalnya disambut dengan skeptisisme dan beberapa lemparan tahu basi. Namun, Profesor Kedelaimanis, dengan kegigihan yang hanya bisa disaingi oleh jamur tempe yang berjuang tumbuh di substrat yang kurang ideal, berhasil membuktikan sebagian kecil klaimnya: kucing yang mendengkur di dekat tong fermentasi memang menghasilkan tempe yang... sedikit lebih cepat matang. Mungkin hanya lima menit lebih cepat, tapi itu cukup untuk memicu imajinasi kolektif Kota Kembang Kedelai.
+
+Sejak saat itu, hubungan antara kucing dan kedelai menjadi tak terpisahkan. Festival Kedelai tahunan kini mencakup kontes "Tatapan Mata Kucing Paling Menginspirasi Pembuatan Kecap". Universitas lokal membuka Fakultas Feline-Leguminologi. Bahkan mata uang lokal, Keping Kedelai, menampilkan gambar siluet kucing yang sedang menatap sebutir edamame dengan penuh arti. Di tengah pusaran obsesi inilah Profesor Agripinus Kedelaimanis, atau lebih tepatnya, cicitnya yang mewarisi nama dan laboratoriumnya (beserta setumpuk catatan penelitian yang lebih mirip coretan resep masakan daripada sains), memulai pencarian termutakhirnya: menciptakan "Mata Kucing Kedelai Unggul".
+
+Profesor Agripinus Kedelaimanis IV (kita sebut saja Profesor Agri Empat agar lebih hemat napas) adalah pria berperawakan sedang dengan kacamata setebal dasar botol kecap dan antusiasme yang meluap-luap seperti susu kedelai yang dipanaskan terlalu lama. Tujuannya? Bukan sekadar kedelai biasa. Ia menginginkan sebutir kedelai yang tidak hanya bergizi tinggi dan lezat dibuat tahu, tetapi juga memiliki kilauan khas seperti mata kucing di malam hari. Mengapa? "Untuk keindahan!" serunya pada siapa saja yang mau mendengarkan (biasanya hanya asisten robotnya yang berbentuk dispenser air galon). "Bayangkan semangkuk sup miso dengan kedelai yang berkilauan lembut seperti konstelasi bintang di mata seekor Siam!"
+
+## ## Meong Sanjaya dan Kecap yang Mencurigakan
+
+Di sudut lain Kota Kembang Kedelai, hiduplah seekor kucing bernama Meong Sanjaya. Meong Sanjaya bukanlah kucing biasa. Ia memiliki bulu berwarna oranye pudar seperti tahu yang digoreng setengah matang dan sepasang mata hijau yang, menurut pengamat tertentu (biasanya setelah mengonsumsi terlalu banyak brem kedelai), kadang-kadang tampak berkilauan dengan cahaya keemasan samar, mirip... yah, Anda tahu. Meong Sanjaya menghabiskan sebagian besar harinya dengan tidur di atas tumpukan karung kedelai di gudang belakang toko kelontong "Sumber Rejeki Tahu", merenungkan makna hidup, atau setidaknya, makna keberadaan tikus di balik rak tepung tapioka.
+
+Suatu sore yang cerah beraroma sangit kedelai panggang, saat Meong Sanjaya sedang mempertimbangkan apakah tidur siang ketiganya akan lebih produktif jika dilakukan di bawah sinar matahari langsung atau di tempat teduh yang lebih sejuk, sebuah botol kecap manis menggelinding dan berhenti tepat di depan cakarnya. Botol itu bermerek "Kecap Tatapan Kucing", produk lokal yang terkenal karena rasanya yang legit dan iklannya yang menampilkan kucing-kucing dengan tatapan hipnotis. Meong Sanjaya, yang biasanya tidak tertarik pada produk olahan kedelai kecuali jika disajikan dalam bentuk ikan pindang yang dibumbui sedikit, mengendus botol itu dengan curiga. Ada aroma aneh yang samar, bukan hanya manis gula aren dan kedelai hitam, tapi juga... sesuatu yang lain. Sesuatu yang mengingatkannya pada bau ozon setelah badai petir kecil atau debu di loteng yang belum dibersihkan selama beberapa dekade. Ia mengangkat cakarnya, menyenggol botol itu sedikit, lalu kembali meringkuk, memutuskan bahwa misteri kecap manis tidak sebanding dengan kenikmatan tidur siang keempat. Dia tidak tahu bahwa botol kecap sederhana itu akan segera menyeretnya ke dalam pusaran ambisi Profesor Agri Empat.
+
+Sementara itu, di laboratoriumnya yang berantakan, Profesor Agri Empat sedang mengalami frustrasi. Eksperimen terbarunya, mencoba menyilangkan gen kunang-kunang dengan bibit kedelai unggul varietas "Japlak Emas", hanya menghasilkan kedelai yang berkedip-kedip sporadis dengan cahaya redup yang menyedihkan, lebih mirip lampu sein sepeda motor tua daripada mata kucing yang memesona. "Kurang percikan felin!" gumamnya, sambil menggaruk-garuk kepalanya dengan spatula laboratorium. "Aku butuh katalisator... sesuatu yang memiliki esensi tatapan kucing sejati!" Matanya kemudian tertuju pada sebotol Kecap Tatapan Kucing yang tergeletak di sudut meja, sisa dari makan siangnya yang terdiri dari tahu bacem dan nasi merah. Sebuah ide gila mulai terbentuk di benaknya.
+
+## ## Festival Kedelai dan Insiden Tofu Terbang
+
+Festival Kedelai Tahunan adalah acara puncak di Kota Kembang Kedelai. Alun-alun dipenuhi stan-stan yang menjual segala jenis produk kedelai, mulai dari es krim rasa kembang tahu hingga patung seukuran manusia yang diukir dari blok tempe raksasa. Puncak acara, tentu saja, adalah Lomba Tatapan Mata Kucing dan Pemilihan Kedelai Unggul. Tahun ini, rumor beredar bahwa Profesor Agri Empat akan mengungkap penemuan revolusionernya.
+
+Profesor Agri Empat, dengan setelan jas laboratoriumnya yang paling necis (yang masih memiliki beberapa noda kecap samar), berdiri di panggung utama. Di sebelahnya ada sebuah kubah kaca kecil yang tertutup kain beludru hitam. Di sisi lain panggung, Bapak Tahu Bulat Kosmik, walikota yang selalu mengenakan blangkon berbentuk tahu bulat dan percaya bahwa kebijaksanaan universal dapat ditemukan dalam pola fermentasi kedelai, duduk dengan khidmat. "Warga Kota Kembang Kedelai yang saya cintai dan hormati seperti saya menghormati proses penggumpalan dadih!" seru Walikota. "Hari ini, kita berkumpul untuk merayakan anugerah terbesar alam semesta: kedelai! Dan mungkin, hanya mungkin, kita akan menyaksikan terobosan yang akan mengubah cara kita memandang... yah, kedelai!"
+
+Profesor Agri Empat mengambil mikrofon. "Terima kasih, Bapak Walikota. Selama bertahun-tahun, saya telah mendedikasikan hidup saya untuk mengungkap potensi tersembunyi dari leguminosa sederhana ini. Hari ini, saya mempersembahkan..." Ia menarik kain beludru dengan dramatis. Di dalam kubah kaca, di atas bantal sutra kecil, terbaring... sebutir kedelai biasa. Penonton terdiam. Seseorang di barisan belakang batuk.
+
+"Err," Profesor melanjutkan, sedikit gugup. "Mungkin pencahayaannya kurang tepat." Ia menyalakan beberapa lampu sorot kecil yang diarahkan ke kedelai itu. Tetap saja, hanya kedelai biasa. Berwarna krem pucat, berbentuk oval. Tidak ada kilauan, tidak ada cahaya mistis. Walikota Tahu Bulat Kosmik tampak kecewa, alisnya yang tebal mengerut seperti kulit tahu yang dijemur terlalu lama.
+
+Tiba-tiba, dari arah penonton, terdengar suara mendesis. Meong Sanjaya, yang entah bagaimana bisa menyelinap ke area festival (kemungkinan besar tertarik oleh aroma stan ikan asin bumbu tauco), berjalan dengan santai melintasi panggung, tepat di depan kubah kaca. Saat ia melirik sekilas ke arah kedelai di dalam kubah, matanya menangkap cahaya dari lampu sorot Profesor. Untuk sesaat, mata hijaunya tampak berkilauan dengan intensitas yang tidak biasa, memantulkan cahaya ke arah kedelai di dalam kubah. Dan terjadilah keajaiban kecil. Kedelai itu mulai bersinar! Lembut pada awalnya, kemudian semakin terang, memancarkan cahaya keemasan yang hangat, persis seperti yang dibayangkan Profesor Agri Empat.
+
+Penonton menahan napas, lalu meledak dalam sorak-sorai. "Mata Kucing Kedelai Unggul!" teriak seseorang. Profesor Agri Empat terbelalak, lalu menyeringai lebar. "Berhasil! Katalisatornya... tatapan kucing asli!" Namun, kegembiraan itu tidak berlangsung lama. Seekor drone kecil berbentuk tahu goreng tiba-tiba melesat turun dari langit, menabrak kubah kaca, meraih kedelai bercahaya itu dengan capit mekanis kecil, dan terbang menjauh secepat kilat. "Pencuri!" raung Profesor. "Itu pasti ulah Nyonya Tempe Bacem!"
+
+Nyonya Tempe Bacem adalah rival abadi Profesor Agri Empat dalam dunia perkedelaian Kota Kembang Kedelai. Ia adalah seorang wanita misterius yang tinggal di sebuah rumah yang seluruhnya terbuat dari papan tempe yang diawetkan (sebuah keajaiban arsitektur dan sumber bau yang cukup menyengat) dan dikabarkan memiliki koleksi bibit kedelai langka dari seluruh penjuru dunia, termasuk kedelai yang bisa bernyanyi keroncong jika disiram dengan air tajin.
+
+## ## Pengejaran Beraroma Kecap
+
+Profesor Agri Empat, didorong oleh amarah dan keputusasaan ilmiah, segera melompat turun dari panggung. "Kita harus mengejarnya! Meong Sanjaya, kau ikut aku! Tatapanmu adalah kuncinya!" Meong Sanjaya, yang lebih tertarik untuk menyelidiki sisa-sisa tahu goreng dari drone yang jatuh daripada terlibat dalam pengejaran berkecepatan tinggi, hanya menatap Profesor dengan pandangan bosan. Namun, Profesor, dalam keadaan panik, salah mengartikan tatapan itu sebagai persetujuan antusias. Ia menyambar Meong Sanjaya dan berlari menuju gerobak sapi bermesin susu kedelai miliknya yang diparkir di dekat stan oncom.
+
+Pengejaran pun dimulai. Drone tahu goreng Nyonya Tempe Bacem meliuk-liuk di antara bangunan-bangunan kota, meninggalkan jejak remah-remah tahu. Profesor Agri Empat, dengan Meong Sanjaya yang menggerutu di pangkuannya, mengemudikan gerobaknya dengan kecepatan penuh, mesin susu kedelainya meraung-raung seperti sapi yang masuk angin. Mereka melewati Pasar Sentral Kedelai, nyaris menabrak tumpukan tahu sumedang, dan menyebabkan seorang penjual kembang tahu menjatuhkan seluruh dagangannya (yang secara ajaib mendarat tegak lurus di kepala patung pendiri kota, Raden Mas Edamame).
+
+"Lebih cepat!" teriak Profesor. "Kita hampir kehilangan jejaknya!" Ia melirik Meong Sanjaya. "Fokuskan tatapanmu, Kucing! Mungkin kau bisa mengganggu sinyal drone itu!" Meong Sanjaya hanya menguap, memamerkan gigi taringnya yang kecil. Ia sama sekali tidak tertarik pada drone, kedelai bercahaya, atau Nyonya Tempe Bacem. Ia hanya ingin kembali ke gudang Sumber Rejeki Tahu dan melanjutkan tidur siangnya.
+
+Saat mereka berbelok tajam di tikungan dekat Pabrik Kecap Manis Cap Menara Tauge, Profesor melihat sesuatu. Botol-botol Kecap Tatapan Kucing berjejer rapi di rak pengiriman. Tiba-tiba, sebuah ingatan melintas di benaknya. Catatan kakek buyutnya pernah menyebutkan sebuah "formula rahasia" dalam kecap itu, sesuatu tentang "resonansi okular felin" yang distabilkan dengan ekstrak bunga telang. Mungkinkah...
+
+"Aku punya ide!" seru Profesor. Ia menghentikan gerobaknya mendadak, menyebabkan beberapa kaleng susu kedelai di belakang terguling. Ia melompat keluar, menyambar sebotol Kecap Tatapan Kucing dari rak terdekat (meninggalkan beberapa Keping Kedelai sebagai pembayaran, tentu saja; dia ilmuwan gila, bukan pencuri kecap), dan kembali ke gerobak. "Pegang ini!" katanya pada Meong Sanjaya, menyodorkan botol itu. Meong Sanjaya menatap botol itu, lalu Profesor, lalu botol lagi, seolah mempertimbangkan apakah benda itu bisa dimakan.
+
+Profesor mengeluarkan sebuah perangkat aneh dari sakunya, tampak seperti pembuka kaleng yang dimodifikasi dengan antena parabola kecil. "Ini adalah Amplifier Frekuensi Feline-Leguminosa buatanku!" jelasnya dengan bangga. "Jika teoriku benar, kecap ini mengandung jejak energi tatapan kucing yang terkonsentrasi. Jika aku bisa memperkuatnya dan mengarahkannya ke drone itu..." Ia mulai mengutak-atik perangkatnya, sambil sesekali menuangkan sedikit kecap ke dalam wadah kecil di alat itu.
+
+## ## Konfrontasi di Kebun Tempe
+
+Drone tahu goreng akhirnya mendarat di halaman rumah Nyonya Tempe Bacem, sebuah tempat yang surealis di mana petak-petak tanaman kedelai tumbuh subur di samping patung-patung abstrak yang terbuat dari tempe busuk yang dipernis. Nyonya Tempe Bacem, seorang wanita dengan sanggul tinggi yang dihiasi biji kedelai hitam dan gaun bermotif spora Rhizopus, sudah menunggu di teras, tersenyum penuh kemenangan sambil memegang kedelai bercahaya di tangannya.
+
+"Selamat datang, Profesor," katanya dengan suara serak seperti gesekan papan tempe. "Aku tahu kau akan datang. Kedelai Mata Kucing ini terlalu berharga untuk dibiarkan di tangan amatir sepertimu."
+
+"Kembalikan kedelai itu, Nyonya!" tuntut Profesor Agri Empat, melompat dari gerobaknya, masih memegang Amplifier Frekuensi dan sebotol kecap. Meong Sanjaya, yang akhirnya diturunkan, segera mencari tempat teduh di bawah semak kacang panjang.
+
+"Oh, tidak secepat itu, Profesor," Nyonya Tempe Bacem terkekeh. "Aku punya rencana besar untuk kedelai ini. Bayangkan, tempe yang berkilauan! Oncom yang bersinar dalam gelap! Dunia kuliner akan merevolusi!" Ia mengangkat kedelai itu tinggi-tinggi. Cahayanya tampak semakin terang di tangannya.
+
+"Jangan paksa aku menggunakan ini!" ancam Profesor, mengarahkan Amplifier Frekuensinya.
+
+"Hahaha! Dengan apa? Pembuka kaleng dan kecap manis?" ejek Nyonya Tempe Bacem.
+
+Profesor menarik napas dalam-dalam. "Ini bukan sekadar kecap manis!" Ia menekan tombol di perangkatnya. Amplifier berdengung, memancarkan sinar biru redup ke arah Nyonya Tempe Bacem. Sinar itu mengenai kedelai di tangannya. Awalnya tidak terjadi apa-apa. Lalu, kedelai itu mulai berkedip-kedip tidak menentu. Cahayanya meredup, lalu menyala terang, lalu meredup lagi.
+
+"Apa yang kau lakukan?" seru Nyonya Tempe Bacem, tampak sedikit khawatir.
+
+"Aku mengganggu resonansi felinnya!" jawab Profesor. "Kecap Tatapan Kucing ini mengandung 'penstabil' yang sebenarnya adalah peredam frekuensi! Aku membalikkan polaritasnya!"
+
+Kedelai di tangan Nyonya Tempe Bacem berkedip semakin cepat, lalu tiba-tiba cahayanya padam total. Ia kembali menjadi sebutir kedelai biasa, berwarna krem pucat dan tampak sangat... membosankan. Nyonya Tempe Bacem menatap kedelai itu dengan tidak percaya, lalu menatap Profesor dengan marah. "Kau... kau merusaknya!"
+
+"Aku hanya mengembalikannya ke keadaan alaminya," kata Profesor, meskipun dalam hati ia sedikit kecewa karena tidak bisa lagi membuat sup miso bercahaya.
+
+Pertarungan tampaknya sudah berakhir. Nyonya Tempe Bacem, yang kehilangan sumber cahayanya, tampak kempis seperti balon tahu yang bocor. Profesor Agri Empat merasa sedikit hampa. Pencarian Mata Kucing Kedelai Unggul berakhir antiklimaks.
+
+Tiba-tiba, Meong Sanjaya, yang sudah bosan bersembunyi, berjalan keluar dari bawah semak kacang panjang. Ia meregangkan tubuh, menguap lebar, lalu berjalan santai ke arah Nyonya Tempe Bacem. Ia melompat ke pangkuan wanita itu, meringkuk, dan mulai mendengkur. Anehnya, saat Meong Sanjaya mendengkur, kedelai biasa di tangan Nyonya Tempe Bacem mulai mengeluarkan dengungan lembut dan permukaannya tampak sedikit lebih halus.
+
+Profesor Agri Empat dan Nyonya Tempe Bacem saling pandang. Mungkin Mata Kucing Kedelai Unggul bukanlah tentang cahaya visual. Mungkin itu tentang... sesuatu yang lain? Sesuatu yang lebih halus, lebih... nyaman?
+
+"Mungkin," kata Profesor perlahan, "fokusku selama ini salah. Mungkin bukan kilauannya yang penting, tapi... efek menenangkannya?"
+
+Nyonya Tempe Bacem mengelus bulu Meong Sanjaya. "Tempe yang dibuat dengan kedelai yang didengkurkan oleh kucing ini... mungkin rasanya akan luar biasa."
+
+Senyum tipis muncul di wajah keduanya. Persaingan sengit mereka seolah mencair seperti mentega di atas roti tawar kedelai hangat. Mereka mungkin belum menemukan kedelai ajaib, tapi mereka menemukan sesuatu yang lain: kemungkinan kolaborasi. Dan Meong Sanjaya? Ia akhirnya mendapatkan tempat yang nyaman untuk tidur siang kelimanya, di pangkuan seorang ahli tempe, dengan aroma samar kedelai fermentasi sebagai pengantar tidur. Botol Kecap Tatapan Kucing tergeletak tak terpakai di tanah, rahasianya mungkin tidak sepenting kedamaian yang dibawa oleh dengkuran seekor kucing biasa di kota yang luar biasa terobsesi dengan kedelai. Mungkin, hanya mungkin, kebijaksanaan sejati tidak terletak pada kedelai bercahaya, tetapi pada kemampuan untuk menghargai hal-hal sederhana, seperti dengkuran kucing dan rasa kecap manis yang pas. Atau mungkin tidak. Siapa yang tahu pasti di Kota Kembang Kedelai?
+
+---
+**Illustration:** "An absurd scene at the Soybean Festival in Kota Kembang Kedelai. Professor Agripinus Kedelaimanis, a man with thick glasses, beams proudly beside a glass dome containing a single, ordinary-looking soybean. Mayor Tahu Bulat Kosmik, wearing a turban shaped like a round tofu puff, looks visibly disappointed. In the foreground, Meong Sanjaya, an orange tabby cat, casually walks across the stage, his green eyes catching the spotlight and casting an accidental, intense glow onto the soybean in the dome, making the soybean suddenly emit a brilliant golden light, much to the surprise of the onlookers and the Professor."

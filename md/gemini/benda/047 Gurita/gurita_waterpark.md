@@ -1,0 +1,40 @@
+# Kekacauan Tentakel Di Kolam Anak
+
+## Sebuah Hari yang Luar Biasa Normal di AquaFantasia
+
+AquaFantasia Splash Kingdom bukanlah jenis tempat yang Anda harapkan akan mengubah hidup Anda, kecuali jika perubahan hidup yang Anda maksud adalah mendapatkan infeksi jamur ringan atau kehilangan kunci mobil di dasar Kolam Ombak "Tsunami Mini". Tempat itu adalah monumen ambisius untuk gagasan bahwa manusia akan membayar cukup mahal untuk berpura-pura tenggelam dalam air yang diklorinasi secara agresif. Manajernya, Pak Barnabas Tjitrosastro, seorang pria yang kemejanya selalu tampak satu ukuran terlalu kecil dan ekspresinya selalu menunjukkan seseorang yang baru saja menelan kamus peraturan, memandang kerajaannya yang basah dengan kepuasan yang dipaksakan. Hari itu berjalan seperti biasa: anak-anak menjerit, orang dewasa tampak menyesali pilihan hidup mereka, dan aroma samar kentang goreng basi melayang di udara. Secara sambil lalu, Pak Barnabas mencatat dalam agendanya, "Coba produk pembersih lantai baru, 'Glitzo-Max HyperShine', di area seluncuran. Peringatan: dapat menyebabkan efek cermin dan disorientasi ringan pada flamingo plastik." Detail yang tampak sepele, seperti kebanyakan detail dalam hidup, sampai tiba-tiba menjadi sangat tidak sepele.
+
+## Insiden Cephalopoda yang Tidak Terjadwal
+
+Kejadian itu dimulai bukan dengan ledakan atau pengumuman dramatis, melainkan dengan serangkaian pekikan bernada tinggi yang tidak biasa dari area Kolam Ceria Anak-Anak, tempat airnya hanya setinggi lutut orang dewasa yang pasrah. Sumber kehebohan itu adalah sesuatu yang berwarna ungu keabu-abuan, memiliki jumlah lengan yang secara matematis mengganggu (delapan, jika Anda harus tahu), dan tampaknya sedang mencoba melakukan sinkronisasi renang gaya bebas dengan patung lumba-lumba plastik yang tersenyum abadi. Seekor gurita. Bukan gurita mainan. Bukan ilusi optik akibat terlalu banyak kaporit. Seekor gurita sungguhan, atau setidaknya sesuatu yang sangat meyakinkan sebagai gurita, sedang menikmati hari di waterpark.
+
+Reaksi pengunjung terbagi dua: kelompok pertama panik seolah Kraken baru saja muncul dari saluran pembuangan, sementara kelompok kedua hanya menatap, mungkin berasumsi itu adalah bagian dari "atraksi interaktif" baru yang belum diumumkan, atau mungkin mereka hanya terlalu lelah untuk peduli. Pak Barnabas, setelah menerima laporan melalui walkie-talkie yang berbunyi seperti bebek tersedak, berlari ke lokasi dengan kecepatan yang mengejutkan untuk ukuran kemejanya. Manual Prosedur Operasional Standar AquaFantasia, setebal batu bata dan seberat tanggung jawab, tidak memiliki bab spesifik tentang "Penanganan Invertebrata Laut Tak Terduga di Fasilitas Rekreasi Air Tawar". Bab terdekat adalah 14C: "Protokol Evakuasi Serangan Angsa Agresif", yang jelas tidak membantu.
+
+## Investigasi Basah dan Spekulasi Liar
+
+"Paijo!" teriak Pak Barnabas pada petugas kebersihan terdekat, seorang pria kurus bernama Paijo Samudro yang memiliki tatapan filosofis seseorang yang telah menghabiskan terlalu banyak waktu merenungkan noda membandel. "Ada... ada makhluk laut di kolam anak-anak!"
+
+Paijo mengamati gurita itu dengan minat yang tenang. "Oh, yang itu, Pak? Saya kira dia cuma ingin mendinginkan diri. Cuaca memang agak panas hari ini," jawabnya, sebelum kembali fokus menggosok noda tak kasat mata di ubin dengan sikat gigi bekas. "Ngomong-ngomong, Pak, pembersih Glitzo-Max itu memang ampuh, tapi licinnya bukan main. Tadi Pak Udin dari bagian tiket hampir melakukan split yang tidak disengaja dekat loker."
+
+Pak Barnabas mengabaikan komentar tentang Glitzo-Max dan Udin. Pikirannya berpacu, membangun teori konspirasi yang semakin liar. Mungkinkah ini sabotase dari "WaterWorld Tirta Bahagia", pesaing mereka di seberang jalan tol? Atau mungkin hewan peliharaan eksotis seorang pengunjung eksentrik yang kabur? Atau, dan ini yang paling mengganggu, mungkinkah gurita ini adalah hasil mutasi dari ikan mas koki yang terlalu lama berendam di larutan pembersih filter? "Kita harus mengeluarkannya, Paijo! Secara prosedural!"
+
+"Prosedur yang mana, Pak?" tanya Paijo polos. "Yang untuk angsa atau yang untuk kehilangan kunci di Kolam Ombak?"
+
+## Operasi Jaring dan Kekacauan Licin
+
+Maka dimulailah "Operasi Pengusiran Tentakel", sebuah upaya yang melibatkan dua penjaga kolam yang tampak bingung, sebuah jaring kupu-kupu raksasa yang biasanya digunakan untuk mengambil daun, beberapa pelampung berbentuk flamingo sebagai barikade (yang segera diabaikan oleh gurita), dan instruksi panik dari Pak Barnabas. Gurita itu, yang oleh seorang anak kecil kini dijuluki "Ollie si Gurita Berlibur", terbukti sangat gesit dan cerdas, menghindari jaring dengan manuver yang anggun dan sesekali menyemprotkan air ke arah Pak Barnabas dengan ketepatan yang mencurigakan.
+
+Kekacauan memuncak ketika salah satu penjaga kolam, dalam upaya heroik namun salah perhitungan untuk menyudutkan Ollie, menginjak area yang baru saja dibersihkan dengan Glitzo-Max HyperShine. Hasilnya adalah tarian tak terkendali yang melibatkan lengan menggapai-gapai, teriakan terkejut, dan pendaratan spektakuler di tengah kolam, menciptakan cipratan yang cukup untuk membuat Ollie tampak bertepuk tangan (jika gurita bisa bertepuk tangan). Penjaga kedua, mencoba menolong rekannya, ikut terpeleset, menciptakan reaksi berantai komedi slapstick basah yang membuat beberapa pengunjung akhirnya tertawa.
+
+## Penemuan yang Sedikit Mengecewakan
+
+Di tengah hiruk-pikuk itu, Paijo, yang ditugaskan membersihkan tumpahan air Glitzo-Max, melihat sesuatu yang aneh tersangkut di dekat saluran filter utama kolam anak-anak. Itu bukan tentakel asli. Itu adalah kabel. Kabel yang terhubung ke... sebuah panel kontrol kecil yang kedap air. Dengan rasa ingin tahu yang tenang, Paijo menarik kabel itu. Dari balik patung lumba-lumba, "Ollie si Gurita Berlibur" tiba-tiba berhenti bergerak. Lampu kecil di salah satu matanya berkedip merah, lalu padam.
+
+Paijo memanggil Pak Barnabas. Setelah pemeriksaan lebih dekat, terungkaplah kebenaran yang jauh lebih membosankan namun secara birokratis lebih masuk akal daripada invasi cephalopoda. "Ollie" bukanlah gurita sungguhan. Ia adalah prototipe maskot animatronik super canggih yang dipesan oleh divisi marketing AquaFantasia ("Divisi Ide Liar dan Anggaran Tak Terbatas") tanpa memberitahu bagian operasional. Rupanya, sistem kendali jarak jauhnya mengalami gangguan akibat korsleting kecil (kemungkinan disebabkan oleh kelembaban berlebih atau sandwich tuna yang jatuh ke panel kontrol saat makan siang), membuatnya bergerak liar di kolam.
+
+## Akhir Hari yang Lembab
+
+Pak Barnabas menghabiskan sisa sore itu mencoba menjelaskan kepada segelintir pengunjung yang masih peduli bahwa insiden gurita itu hanyalah "simulasi darurat interaktif" yang "berjalan sangat sukses". Kebanyakan orang hanya mengangkat bahu dan kembali memesan es serut. Animatronik Ollie ditarik dari kolam dan dikirim kembali ke divisi marketing dengan memo pedas tentang pentingnya komunikasi antar departemen dan bahaya sandwich tuna di dekat peralatan elektronik canggih. Paijo Samudro menerima pujian resmi karena "menemukan aset taman yang hilang" dan bonus kecil berupa voucher makan gratis di kantin karyawan (yang ironisnya menyajikan calamari hari itu). Hari di AquaFantasia Splash Kingdom berakhir seperti biasanya: dengan lantai yang lengket, bau kaporit yang menyengat, dan perasaan samar bahwa alam semesta memiliki selera humor yang sangat aneh. Dan di suatu tempat, sebotol Glitzo-Max HyperShine berkilauan di bawah lampu neon, menyimpan potensi kekacauan licin berikutnya.
+
+---
+**Illustration:** "A stressed-out waterpark manager in a slightly-too-small shirt frantically waving a giant butterfly net at a highly advanced, slightly malfunctioning octopus animatronic chilling in a shallow kiddie pool, surrounded by confused toddlers and indifferent parents. Nearby, a janitor calmly mops a ridiculously shiny floor patch where another lifeguard is mid-slip, arms flailing wildly. The overall vibe is chaotic, brightly colored, and absurdly bureaucratic."

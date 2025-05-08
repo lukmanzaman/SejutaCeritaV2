@@ -1,0 +1,86 @@
+# Ode Tujuh Belas Kerucut Oranye
+
+Di kota Glunggung, di mana hukum fisika seringkali mengambil cuti sakit dan jam dinding lebih memilih untuk menampilkan resep sup daripada waktu, sedang berlangsung persiapan untuk acara paling bergengsi tahun ini: Kompetisi Harmoni Absolut. Ini bukan sekadar adu bakat musik biasa. Ini adalah perhelatan di mana definisi 'harmoni' bisa melibatkan suara dengkuran seekor tapir albino atau simfoni yang dimainkan pada perangkat dapur. Hadiah utamanya? Piala Gema Abadi, sebuah trofi legendaris yang konon terbuat dari air mata beku seorang filsuf yang terlalu banyak berpikir tentang bentuk sendok garpu, dan katanya mampu membuat melodi seruling pemenang bergema hingga ke dimensi tetangga (atau setidaknya, cukup keras untuk membangunkan kucing Pak Lurah yang terkenal tidur lelap).
+
+## Seruni dan Seruling Fosil
+
+Di tengah hiruk pikuk persiapan yang melibatkan pengecatan awan dengan warna jingga polka-dot dan pelatihan sekawanan bajing untuk menjadi usher, hiduplah seorang peniup seruling bernama Seruni Pringgading. Seruni bukanlah musisi biasa. Instrumennya adalah seruling yang terbuat dari bambu purba yang membatu, ditemukan di dekat sebuah kubangan air yang dikabarkan memiliki kesadaran kolektif dan preferensi kuat terhadap musik keroncong psikedelik. Seruling ini, dinamainya 'Si Purba', kadang mengeluarkan nada-nada yang tidak ada dalam tangga nada manapun, bahkan tangga nada yang digunakan oleh alien pecinta dangdut koplo di konstelasi Andromeda Seksi.
+
+Seruni, seorang wanita dengan rambut yang secara alami membentuk pola seperti peta jaringan kereta api bawah tanah London dan kacamata yang lensanya kadang menampilkan pemandangan pantai acak, sangat berambisi memenangkan Piala Gema Abadi. Bukan karena ingin musiknya bergema lintas dimensi (ia agak khawatir itu akan mengganggu jam tidur makhluk interdimensional), tetapi karena ia mendengar rumor bahwa piala itu bisa menyeduh teh tubruk paling nikmat secara otomatis. Teh tubruk adalah passion tersembunyinya, selain mencoba mengajarkan Si Purba lagu tema serial detektif era 80-an.
+
+Persiapan Seruni melibatkan latihan intensif di atap apartemennya, yang kebetulan miring 17 derajat ke arah barat daya karena kesalahan arsitektur minor (atau mungkin karena bangunan itu sendiri sedang mencoba pose yoga). Latihannya seringkali menarik perhatian yang tidak diinginkan, seperti sekawanan burung camar yang mencoba melakukan sinkronisasi gaya bebas dengan melodinya, atau tetangganya di lantai bawah, Pak Bejo, yang koleksi sendok antiknya akan bergetar harmonis setiap kali Seruni mencapai nada G kres minor yang agak sumbang.
+
+## Para Pesaing Eksentrik
+
+Kompetisi Harmoni Absolut selalu menarik kontestan paling aneh dari seluruh penjuru Glunggung dan sekitarnya. Tahun ini, dua nama besar menjadi buah bibir, selain Seruni tentunya.
+
+Pertama adalah Maestro Klakson Sengau. Namanya bukan sekadar julukan; ia benar-benar memiliki suara sengau alami yang bisa memecahkan gelas kristal dari jarak sepuluh meter. Alat musik andalannya adalah seruling raksasa yang dirakit dari pipa ledeng bekas, beberapa corong knalpot motor bebek, dan sebuah klakson kapal feri mini yang berfungsi sebagai *mouthpiece*. Musiknya keras, abrasif, dan entah bagaimana selalu terdengar seperti kombinasi antara alarm kebakaran dan sekawanan angsa yang sedang bertengkar soal remah roti terakhir. Meskipun demikian, ia memiliki pengikut setia yang menganggapnya sebagai visioner avant-garde. Ada desas-desus (yang disebarkan oleh seekor parkit gosip yang tinggal di kantor walikota) bahwa Maestro Klakson menggunakan teknologi penguat suara ilegal yang disembunyikan di dalam topi fedoranya yang kebesaran. Ini adalah sumber kekhawatiran besar bagi Seruni – bukan karena takut kalah, tapi karena khawatir frekuensi suaranya akan membuat Si Purba retak.
+
+Pesaing kedua adalah Nona Desis Pelan. Sosok misterius ini tidak pernah berbicara sepatah kata pun. Seluruh komunikasinya dilakukan melalui seruling peraknya yang mungil. Pesanannya di kedai kopi? Serangkaian nada tril cepat yang artinya "Kopi hitam, tanpa gula, sedikit ironi." Pendapatnya tentang politik lokal? Sebuah melodi melankolis dalam kunci D minor yang entah bagaimana menyiratkan ketidakpuasan terhadap kebijakan pajak properti terbaru. Musiknya sangat halus, nyaris tak terdengar, namun memiliki kekuatan aneh untuk membuat pendengarnya tiba-tiba merenungkan pilihan hidup mereka atau merasa ingin sekali merapikan laci kaus kaki. Tidak ada yang tahu nama aslinya atau dari mana ia berasal. Beberapa orang berspekulasi dia adalah agen rahasia dari dimensi lain yang menyamar, sementara yang lain berpikir dia hanya sangat pemalu dan memiliki akses ke seruling yang sangat bagus.
+
+## Ujian Pertama: Ninabobo untuk Siput Raksasa
+
+Babak penyisihan pertama kompetisi ini selalu dirancang untuk menguji aspek paling absurd dari musikalitas. Tahun ini, tantangannya adalah: memainkan lagu pengantar tidur yang efektif untuk membangunkan Gregor, seekor siput raksasa sebesar minibus yang telah tidur selama tujuh belas tahun di alun-alun kota. Upaya sebelumnya untuk membangunkannya, termasuk konser rock amal dan pembacaan puisi oleh penyair robotik, semuanya gagal total. Para juri – tiga kerucut lalu lintas oranye yang mendapatkan kesadaran setelah tersambar petir filosofis saat badai aneh tahun lalu, dan kini dikenal sebagai 'Juri Kerucut' – duduk dengan khidmat (sejauh kerucut bisa khidmat) di podium yang terbuat dari tumpukan ensiklopedia usang.
+
+Maestro Klakson Sengau tampil pertama. Dengan ledakan suara dari seruling pipa ledengnya, ia mencoba membangkitkan Gregor dengan versi heavy metal dari lagu "Nina Bobo". Hasilnya? Beberapa jendela di gedung sekitar pecah, sekawanan merpati mengalami krisis identitas sementara, tapi Gregor hanya mendengkur lebih keras, mengeluarkan gelembung lendir seukuran bola pantai.
+
+Nona Desis Pelan berikutnya. Ia memainkan melodi yang begitu halus dan kompleks, seolah-olah merajut jaring laba-laba sonik di udara. Musiknya begitu tenang, begitu introspektif, sehingga beberapa penonton tertidur, termasuk salah satu Juri Kerucut (yang kemudian dibangunkan dengan lembut menggunakan pengki). Gregor, bagaimanapun, tetap tak bergeming.
+
+Lalu tibalah giliran Seruni. Ia menarik napas dalam-dalam, menempelkan Si Purba ke bibirnya, dan mulai memainkan melodi yang ia improvisasi di tempat. Nada-nada yang keluar dari seruling fosil itu aneh, tidak terduga. Beberapa terdengar seperti desahan angin purba, yang lain seperti kerikil yang menggelinding menuruni bukit pasir waktu. Tiba-tiba, Si Purba mengeluarkan nada yang sangat rendah, bergetar, yang tampaknya tidak berasal dari bambu itu sendiri, melainkan dari inti bumi, atau mungkin dari lemari es di belakang panggung. Nada itu bergema, dan secara perlahan, sangat perlahan, salah satu antena mata Gregor mulai berkedut. Kemudian, dengan kecepatan glasial, siput raksasa itu membuka matanya yang sebesar piring makan, menguap (yang terdengar seperti pintu gudang berkarat dibuka), dan mulai merangkak pelan mencari sarapan (yang menurut rumor adalah patung perunggu walikota sebelumnya).
+
+Seruni lolos ke babak berikutnya, meskipun tidak ada yang yakin apakah dia membangunkan Gregor atau hanya secara kebetulan memainkan frekuensi resonansi alami dari lendir siput purba. Juri Kerucut memberikan anggukan serempak (yang terlihat seperti sedikit bergoyang).
+
+## Ujian Kedua: Himne untuk Debu Kolektif
+
+Tantangan kedua bahkan lebih aneh: menggubah dan memainkan lagu tema untuk Kolektif Debu Merdeka, sekelompok gumpalan debu di bawah sofa kantor Pak Lurah Cecep yang baru-baru ini mendeklarasikan kedaulatan dan menuntut perwakilan di dewan kota. Mereka dikenal sangat sensitif terhadap getaran dan memiliki selera musik yang sangat spesifik (menurut memo internal yang bocor dari salah satu tungau debu yang tidak puas).
+
+Maestro Klakson mencoba pendekatan patriotik, memainkan mars yang menggelegar yang dimaksudkan untuk membangkitkan semangat revolusioner debu. Sayangnya, getarannya terlalu kuat, menyebabkan sebagian besar Kolektif terlempar ke sudut ruangan dan mengajukan protes diplomatik resmi melalui seekor laba-laba kurir.
+
+Nona Desis Pelan memainkan komposisi minimalis yang terdiri dari jeda panjang dan bisikan udara melalui serulingnya. Itu sangat halus, mungkin terlalu halus. Tidak ada reaksi yang terlihat dari Kolektif Debu, meskipun seekor kecoa yang kebetulan lewat terlihat mengangguk-angguk setuju.
+
+Seruni merasa bingung. Bagaimana cara menulis musik untuk debu? Ia memutuskan untuk tidak memikirkannya terlalu keras. Sebaliknya, ia memainkan melodi acak yang terinspirasi dari pola retakan di langit-langit kantor Pak Lurah. Nada-nadanya melompat-lompat tak terduga, kadang cepat, kadang lambat, seperti partikel debu yang menari di seberkas cahaya matahari. Ajaibnya, Kolektif Debu bereaksi. Mereka berkumpul bersama, membentuk pola spiral yang samar, sebelum akhirnya menetap kembali dalam formasi yang tampak puas. Juri Kerucut, setelah berkonsultasi melalui serangkaian getaran frekuensi rendah yang hanya bisa didengar oleh anjing dan ahli seismologi, mengumumkan bahwa Seruni sekali lagi berhasil menangkap 'esensi' subjek.
+
+Namun, rumor tentang kecurangan Maestro Klakson semakin kencang. Seekor lalat buah yang mengaku bekerja paruh waktu sebagai informan mengklaim telah melihat Klakson menyetel perangkat aneh di topinya sebelum tampil. Seruni mulai terganggu. Haruskah dia melaporkannya? Apakah ini akan memengaruhi peluangnya mendapatkan teh tubruk otomatis dari piala itu? Obsesi pada piala dan rumor kecurangan mulai mengaburkan fokusnya.
+
+## Distraksi dan Topi Fedora
+
+Terbawa oleh paranoia dan bisikan dari sumber-sumber yang tidak dapat diandalkan (termasuk ramalan cuaca yang tiba-tiba berubah menjadi ulasan kritis tentang teknik vibrato Klakson), Seruni memutuskan untuk melakukan investigasi kecil-kecilan. Ini terbukti lebih sulit dari yang dibayangkan. Maestro Klakson sangat menjaga topi fedoranya. Ia memakainya saat makan, saat tidur (menurut pengakuan petugas kebersihan hotel tempatnya menginap), bahkan saat mandi (ini hanya spekulasi liar, tapi cukup dipercaya di Glunggung).
+
+Upaya Seruni untuk mendekati topi itu selalu gagal dengan cara yang absurd. Percobaan untuk 'secara tidak sengaja' menumpahkan jus markisa ke topi itu berakhir dengan jus tersebut menentang gravitasi dan terbang kembali ke gelas Seruni. Upaya untuk menggunakan magnet kuat (yang dipinjamnya dari laboratorium fisika lokal yang sedang meneliti efek magnet pada keju cheddar) hanya berhasil menarik semua sendok garpu dari radius lima puluh meter, menciptakan kekacauan kecil di sebuah kafe terdekat.
+
+Fokus Seruni terpecah. Latihannya menjadi tidak menentu. Si Purba tampaknya merasakan kegelisahannya, kadang-kadang mengeluarkan suara decitan protes atau memainkan nada sumbang yang sengaja untuk mengejeknya. Ia hampir lupa alasan sebenarnya ia mengikuti kompetisi ini – bukan hanya piala teh tubruk, tapi juga kegembiraan aneh dalam menciptakan musik di kota yang paling tidak logis di dunia. Rumor tentang Klakson telah menjadi pengalih perhatian yang sempurna, sebuah 'hering merah' dalam bentuk topi fedora.
+
+## Final: Duel di Hadapan Kerucut Oranye
+
+Akhirnya, tibalah babak final. Hanya Seruni dan Maestro Klakson Sengau yang tersisa. Nona Desis Pelan secara misterius mengundurkan diri pada menit terakhir, meninggalkan catatan berupa serangkaian nada staccato cepat yang diterjemahkan oleh ahli semiotika musik lokal sebagai "Saya ada janji temu mendesak dengan keheningan."
+
+Final ini adalah duel seruling murni, dinilai oleh kebijaksanaan kolektif Juri Kerucut. Suasana di aula konser utama Glunggung (sebuah bangunan yang atapnya bisa dibuka untuk mengamati pola migrasi awan kumulonimbus) terasa tegang, atau setidaknya sekental puding tapioka.
+
+Maestro Klakson naik ke panggung lebih dulu. Topi fedoranya tampak lebih besar dan lebih mencurigakan dari biasanya. Ia mengangkat seruling pipa ledengnya, menarik napas dalam (yang terdengar seperti penyedot debu industri), dan mengeluarkan rentetan nada yang memekakkan telinga. Musiknya, seperti biasa, adalah serangan sonik. Tapi kali ini, ada sesuatu yang berbeda. Suaranya tampak lebih... terfokus? Lebih menusuk? Penonton meringis. Beberapa mulai memeriksa telinga mereka untuk memastikan masih menempel di kepala.
+
+Seruni memperhatikan Juri Kerucut. Mereka tampak tidak terkesan, hanya bergetar sedikit karena volume suara. Lalu, saat Klakson mencapai crescendo yang menggetarkan tulang, sesuatu yang tidak terduga terjadi. Topi fedoranya terlepas karena getaran hebat dan jatuh ke panggung dengan bunyi 'plok' yang lembut. Tidak ada perangkat elektronik canggih di dalamnya. Tidak ada amplifier tersembunyi. Yang ada hanyalah... sebungkus besar permen pelega tenggorokan rasa mentol ekstra kuat dan catatan kecil bertuliskan "Jangan lupa beli tisu toilet."
+
+Kebenaran yang absurd terungkap: 'penguat suara' Maestro Klakson bukanlah teknologi, melainkan kombinasi dari sinusnya yang secara alami resonan dan ketergantungannya pada permen mentol untuk menjaga saluran udaranya tetap terbuka saat bermain. Seluruh rumor itu hanyalah asap tanpa api, gangguan yang hampir menggagalkan Seruni.
+
+Kini giliran Seruni. Merasa lega dan sedikit konyol karena telah begitu terobsesi dengan teori konspirasi topi fedora, ia merasa bebas. Ia menatap Juri Kerucut, tiga sosok oranye yang tak tergoyahkan. Apa yang mereka cari? Keindahan teknis? Emosi mentah? Atau sesuatu yang sama sekali berbeda?
+
+Ia memutuskan untuk tidak mencoba menebak. Ia hanya akan bermain. Bukan untuk piala, bukan untuk teh tubruk, bukan untuk mengalahkan Klakson. Ia bermain untuk kegembiraan aneh menjadi dirinya sendiri di kota Glunggung yang aneh. Ia memainkan melodi yang terinspirasi dari segalanya: dari siput raksasa yang menguap, dari kolektif debu yang berdaulat, dari burung camar penari gaya bebas, dari kemiringan apartemennya, dari rasa antisipasi teh tubruk nikmat. Si Purba bernyanyi di tangannya, nada-nadanya mengalir bebas, kadang harmonis, kadang disonan, kadang terdengar seperti seseorang mencoba menyetel radio antar dimensi. Musiknya tidak keras seperti Klakson, tidak halus seperti Nona Desis. Itu adalah musik Seruni Pringgading, unik dan sedikit membingungkan.
+
+Ketika nada terakhir memudar, keheningan menyelimuti aula. Juri Kerucut diam selama beberapa saat, yang dalam waktu kerucut bisa berarti apa saja dari lima detik hingga dua era geologis. Kemudian, serempak, mereka mulai bergoyang maju mundur dengan lembut, menghasilkan suara gesekan plastik yang samar namun jelas. Ini, menurut buku peraturan kompetisi halaman 734, sub-bagian Zeta, paragraf 12b, adalah tanda persetujuan tertinggi.
+
+## Gema Abadi (dan Teh Tubruk)
+
+Seruni Pringgading dinyatakan sebagai pemenang Harmoni Absolut. Pak Lurah Cecep menyerahkan Piala Gema Abadi dengan upacara megah yang melibatkan pelepasan balon berbentuk terong dan pidato sambutan yang sebagian besar berisi keluhan tentang harga pakan ikan koi.
+
+Piala itu sendiri tampak... antiklimaks. Itu memang berkilauan, tapi tidak tampak seperti bisa menyeduh teh, apalagi bergema lintas dimensi. Bentuknya agak mirip penguin yang sedang melakukan peregangan pagi. Seruni menerimanya dengan sopan, sedikit kecewa karena impian teh tubruk otomatisnya pupus.
+
+Malam itu, kembali di apartemennya yang miring, Seruni meletakkan piala itu di meja samping tempat tidurnya. Sambil iseng, ia memainkan beberapa nada lembut pada Si Purba. Tiba-tiba, piala itu mulai bersenandung pelan. Bukan gema musiknya, tapi suara dengungan mekanis yang samar. Sebuah lubang kecil terbuka di sisinya, dan lengan mekanis mini keluar, memegang saringan teh kecil. Lampu indikator berkedip hijau.
+
+Seruni ternganga. Piala itu memang bisa membuat teh! Bukan teh tubruk, tapi teh celup biasa. Dan tidak otomatis sepenuhnya; ia masih harus memasukkan air panas dan kantong teh sendiri. Tapi tetap saja! Itu adalah mesin pembuat teh berbentuk piala penguin peregangan!
+
+Saat ia menyesap teh pertamanya yang dibuat 'oleh' piala, ia mendengar suara aneh dari luar jendela. Musik lembut dari Si Purba, yang dimainkannya beberapa saat lalu, tampaknya tidak bergema ke dimensi lain. Sebaliknya, itu menyebabkan semua kaus kaki yang dijemur di tali jemuran tetangga secara spontan melipat diri dengan rapi dan berpasangan.
+
+Seruni tersenyum. Glunggung memang aneh. Tapi di tengah keanehan itu, ada semacam harmoni tersendiri. Dan teh celup yang dibuat oleh piala kemenangan berbentuk penguin? Itu cukup absolut baginya.
+
+---
+**Illustration:** "A woman with quirky glasses and hair like a subway map (Seruni) looking bewilderedly happy as she holds a strange, penguin-shaped trophy. A tiny mechanical arm with a tea strainer is emerging from the trophy's side. Outside her tilted apartment window, socks on a clothesline are magically folding themselves neatly into pairs, floating slightly in the air against the backdrop of the bizarre, leaning city of Glunggung."

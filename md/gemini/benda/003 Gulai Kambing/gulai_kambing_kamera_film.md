@@ -1,0 +1,38 @@
+# Aroma Optik dalam Genangan Santan
+
+## Pertemuan Takdir di Bawah Terik Matahari dan Kepulan Asap Sate
+
+Barnaby Finklehorn adalah tipe pria yang akan membawa kamera film seberat batu bata ke acara pemakaman hanya untuk menangkap "aura kesedihan transendental" pada lensa 50mm miliknya. Bukan karena dia tidak peka, oh tidak, Barnaby sangat peka. Saking pekanya, dia bisa merasakan getaran foton yang dipantulkan oleh sebutir nasi yang jatuh dari sendok di seberang ruangan. Obsesinya adalah menangkap *jiwa* sesuatu—bukan gambar permukaannya yang membosankan—melalui medium seluloid yang temperamental. Kamera digital? Itu untuk amatir yang puas dengan replika realitas murahan. Barnaby menginginkan kebenaran, bahkan jika kebenaran itu berbau seperti cairan *developer* dan memerlukan kesabaran seorang biksu Shaolin yang sedang menunggu tehnya dingin.
+
+Hari itu, takdir (atau mungkin hanya brosur acak yang tertiup angin ke wajahnya) membawanya ke Festival Kuliner Nusantara Merdeka Raya 2024, sebuah acara yang tingkat kekaotisannya hanya bisa disaingi oleh rapat dewan galaksi yang membahas peraturan parkir antarplanet. Di tengah hiruk-pikuk pedagang teriakan "Diskon, diskon!" dan suara anak-anak menangis karena balon heliumnya tersangkut di kipas angin raksasa, indra keenam Barnaby (yang biasanya hanya aktif saat ada diskon besar untuk rol film *expired*) bergetar hebat. Sumber getarannya? Sebuah kuali raksasa berwarna hitam legam yang mengeluarkan aroma surgawi yang begitu kompleks, seolah-olah malaikat agung Gabriel sendiri memutuskan untuk magang sebagai koki rendang.
+
+Itu adalah stand Gulai Kambing Pak Sobirin. Bukan sembarang gulai, menurut legenda urban setempat (yang biasanya disebarkan oleh Pak Sobirin sendiri saat pelanggan sedang lengah), gulai ini dimasak menggunakan resep warisan leluhur yang melibatkan fase bulan purnama, air mata kebahagiaan seekor kambing etawa perawan, dan sejumput bubuk meteorit yang ditemukan kakek buyutnya saat sedang mencari jamur di lereng Merapi. Barnaby tahu, *inilah* subjeknya. Jiwa gulai ini pasti lebih dalam dari sumur filsuf Yunani kuno dan lebih berwarna dari mimpi buruk seorang desainer interior.
+
+## Operasi Senyap Lensa dan Kuah
+
+Masalahnya, Pak Sobirin adalah benteng pertahanan berjalan. Wajahnya yang dipahat oleh waktu dan asap arang sate tetangganya (yang selalu dia anggap sebagai pesaing tidak sehat) memancarkan aura "jangan macam-macam atau sendok gulai ini akan menemukan jalan ke lubang hidungmu". Dia percaya bahwa kilatan blitz kamera bisa "mengganggu keseimbangan energi rempah" dalam gulainya, sebuah teori yang dia kembangkan setelah menonton terlalu banyak acara dokumenter pseudosains di televisi kabel.
+
+Barnaby, tentu saja, tidak gentar. Rencana pertama melibatkan penyamaran. Dia mencoba berbaur dengan kerumunan dengan mengenakan topi koki setinggi Menara Pisa dan kacamata hitam selebar kaca depan mobil. Hasilnya? Dia malah dikira maskot restoran cepat saji yang tersesat dan hampir dipaksa menari poco-poco oleh sekelompok ibu-ibu PKK.
+
+Rencana kedua lebih canggih: menggunakan drone kecil yang dimodifikasi menyerupai capung raksasa, lengkap dengan mata kamera tersembunyi. Drone itu berhasil terbang mendekati kuali, melayang seperti serangga prasejarah yang kebingungan, sebelum akhirnya—dengan akurasi yang hanya bisa dicapai oleh benda mati yang memiliki dendam pribadi—menukik tajam dan *plung*, mendarat dengan anggun di tengah lautan kuah gulai berwarna emas kecoklatan. Pak Sobirin hanya mendengus, mengambil drone itu dengan sendok sayurnya, dan melemparkannya ke tempat sampah sambil bergumam, "Serangga zaman sekarang, tidak punya sopan santun."
+
+Barnaby mulai putus asa. Dia bahkan mempertimbangkan untuk berpura-pura menjadi petugas sensus kambing nasional, tetapi menyadari dia tidak punya clipboard yang cukup meyakinkan. Sementara itu, seorang pria tua dengan obsesi aneh pada pola batik di tutup botol limun terus mengganggunya, menanyakan apakah lensa kameranya bisa digunakan untuk melihat "dimensi tersembunyi di balik desain Parang Rusak".
+
+## Senjata Pamungkas dari Kaleng Bekas
+
+Di tengah keputusasaan, ide brilian (atau mungkin hanya delusi akibat dehidrasi) muncul. Kamera *pinhole*! Dia mengumpulkan kaleng bekas rendang dari tempat sampah (setelah memastikan tidak ada sisa drone di dalamnya), melubanginya dengan hati-hati menggunakan pembuka surat pinjaman dari seorang petugas bank yang kebetulan sedang antre gulai, dan memasang lensa dari kacamata baca cadangannya yang selalu dia bawa untuk "melihat detail halus kehidupan". Sebagai pengganti film, dia menggunakan selembar kertas foto eksperimental yang konon katanya sensitif terhadap "gelombang emosi kuliner", hadiah dari seorang teman ilmuwan gila yang percaya bahwa saus tomat bisa digunakan sebagai bahan bakar roket.
+
+Saat lomba balap karung antar-RW mencapai klimaksnya (diwarnai insiden seorang peserta yang salah masuk karung berisi anak kucing), Barnaby melihat kesempatannya. Dia menyelinap ke dekat kuali, mengarahkan kamera kalengnya dengan gemetar, dan menahan napas—sebuah tindakan yang langsung dia sesali karena aroma gulai yang menusuk membuatnya hampir pingsan karena kenikmatan. Dia membuka 'rana' kaleng selama beberapa detik yang terasa seperti keabadian, lalu menutupnya dengan cepat sebelum Pak Sobirin menyadari ada kaleng rendang mencurigakan yang sedang mengintip dagangannya.
+
+## Hasil yang Berbau Rempah
+
+Dengan perasaan campur aduk antara kemenangan dan keracunan aroma, Barnaby berlari ke satu-satunya tempat yang menjanjikan kegelapan total untuk memproses 'film' kertas fotonya: toilet umum portabel berwarna biru cerah yang berdiri dengan angkuh di sudut area festival. Mengabaikan bau samar disinfektan dan keputusasaan, dia mulai bekerja.
+
+Namun, apa yang muncul di kertas foto itu bukanlah gambar gulai kambing yang menggoda selera. Tidak ada daging empuk, tidak ada kuah kental, tidak ada bawang goreng yang menari-nari. Alih-alih, yang terlihat adalah serangkaian pola spiral yang rumit, garis-garis bergelombang seperti grafik seismograf, dan simbol-simbol aneh yang tampak seperti persilangan antara aksara Jawa kuno dan diagram sirkuit elektronik. Dan yang paling aneh? Kertas foto itu mengeluarkan aroma samar… gulai kambing.
+
+Pintu toilet tiba-tiba terbuka. Di sana berdiri Pak Sobirin, senyum misterius tersungging di bibirnya yang berminyak. "Sudah kubilang," katanya dengan nada tenang yang mengerikan, "gulai saya itu punya *rasa*. Dan rasa tidak bisa kau tangkap dengan kacamu itu. Dia lebih suka bercerita lewat hidung."
+
+Barnaby menatap kertas foto beraroma itu, lalu ke Pak Sobirin, lalu kembali ke kertas foto. Dia tidak mendapatkan gambar gulai, tetapi dia mendapatkan cetak biru aromatiknya, sebuah resep visual yang lebih membingungkan daripada instruksi perakitan furnitur Swedia. Dia tidak tahu harus berbuat apa dengan penemuan ini, tapi satu hal yang pasti: pameran fotografi berikutnya akan menjadi pengalaman yang sangat, sangat berbeda. Dan mungkin sedikit lebih mengenyangkan.
+
+---
+**Illustration:** "A slightly frantic man (Barnaby) inside a cramped, blue portable toilet, holding up a piece of photo paper under the dim red light of a small bulb. The photo paper displays bizarre, glowing, spiral patterns and strange symbols that faintly resemble food ingredients. The man looks bewildered, and outside the slightly ajar door, the shadowy figure of an old man in a chef's hat (Pak Sobirin) is visible, smiling enigmatically. The portable toilet should look absurdly out of place."

@@ -1,0 +1,52 @@
+# Kepala Puyeng Tujuh Keliling Lautan
+
+## Perkenalan yang Agak Basah dan Pening
+
+Barnaby Buttercup adalah tipe pria yang namanya terdengar seperti karakter dari buku anak-anak yang terlalu optimis, tetapi kehidupannya lebih mirip skenario komedi situasi yang ditulis oleh seseorang yang baru saja minum terlalu banyak kopi pahit dan membaca manual perbaikan pipa ledeng. Ia tinggal di Port Puddle, sebuah kota pesisir yang terkenal karena tiga hal: bau ikannya yang khas, pasang laut yang seringkali lupa daratan, dan fakta bahwa tidak ada seorang pun yang benar-benar yakin di mana batas kota sebenarnya dimulai atau berakhir. Barnaby mengelola sebuah toko barang antik maritim bernama "Karang Karam & Kenangan", yang lebih sering dikunjungi debu daripada pelanggan.
+
+Suatu Selasa pagi yang mendung seperti suasana hati kasir minimarket di akhir bulan, hidup Barnaby berubah secara fundamental, melibatkan properti kamar mandinya dan seekor makhluk yang seharusnya berada ribuan meter di bawah permukaan laut, bukan di dalam bak porselen gaya Victoria miliknya. Seekor cumi-cumi. Bukan cumi-cumi biasa yang berakhir di piring saji dengan saus mentega lemon, tetapi seekor spesimen berukuran mengkhawatirkan yang tampaknya telah melakukan perjalanan mustahil melalui sistem perpipaan kota yang terkenal rumit dan bocor. Tukang ledeng lokal, Pak Slamet Pipa, hanya bisa menggaruk kepalanya (yang memang sudah gatal karena ketombe) dan berkata, "Secara hidrodinamika, ini absurd. Tapi, ya, ini Port Puddle."
+
+Cumi-cumi itu, yang kemudian Barnaby beri nama Cecil (karena terdengar cukup bermartabat untuk makhluk dengan delapan lengan dan tatapan kosong yang menghakimi), tampak tidak nyaman. Ia mengeluarkan suara mendesah pelan – suara yang anehnya mirip dengan bunyi teko teh yang hampir mendidih – dan sesekali memijat pelipisnya dengan salah satu tentakelnya. Ya, cumi-cumi itu tampak sakit kepala.
+
+## Diagnosa Cephalopoda dan Solusi Farmasi
+
+Awalnya, Barnaby mengira ia berhalusinasi akibat terlalu banyak menghirup uap dari cairan pembersih karat kuningan kapalnya. Namun, desahan Cecil yang semakin keras dan pijatan pelipis tentakelnya yang semakin panik meyakinkannya bahwa makhluk itu benar-benar menderita. Sebagai pria yang pernah mengalami migrain parah setelah mencoba memahami aturan pajak barang antik, Barnaby merasa simpatik.
+
+Ia teringat pada sebotol aspirin yang selalu ia simpan di lemari obat untuk keadaan darurat semacam itu – Aspirin Cap Gurita Tertawa, merek lokal yang kemasannya menampilkan gambar gurita yang, terus terang, tampak lebih meringis kesakitan daripada tertawa. Dengan ragu, Barnaby melarutkan dua tablet ke dalam segelas air (laut, tentu saja, ia mengambilnya dari ember di belakang toko) dan menawarkannya kepada Cecil.
+
+Ajaibnya, Cecil mengulurkan tentakel, mengambil gelas itu dengan hati-hati (untuk makhluk tanpa tulang, ia sangat cekatan), dan meminum isinya dalam sekali tegukan. Desahannya berhenti. Pijatan pelipisnya mereda. Cecil bahkan tampak sedikit mengedipkan salah satu matanya yang besar dan gelap, seolah mengucapkan terima kasih. Sejak saat itu, ritual pagi Barnaby bertambah: menyikat gigi, menyeduh teh encer, dan memberikan dosis harian aspirin kepada cumi-cumi raksasa di bak mandinya.
+
+## Teori Konspirasi Kelautan dan Birokrasi Basah
+
+Kabar tentang "pasien cephalopoda" Barnaby menyebar lebih cepat daripada gosip tentang diskon ikan teri di pasar pagi Port Puddle. Hal ini menarik perhatian Profesor Quentin Quibble, seorang ahli biologi kelautan yang reputasinya dibangun di atas teori-teori yang sangat orisinal dan hampir selalu salah. Profesor Quibble, dengan janggut lebat yang tampaknya memiliki ekosistemnya sendiri, muncul di depan pintu Barnaby sambil membawa jaring kupu-kupu (untuk berjaga-jaga) dan sebuah hipotesis yang menggelegar.
+
+"Tuan Buttercup!" seru Profesor Quibble, matanya berbinar seperti ikan lantera di kedalaman Palung Mariana. "Cumi-cumi Anda ini bukan sembarang *Teuthida*! Saya yakin dia adalah spesimen langka *Gigantocerebrus problematicus*, spesies purba yang otaknya mengalami percepatan evolusi! Sakit kepalanya adalah efek samping dari kesadarannya yang berkembang pesat! Aspirin itu... aspirin itu mungkin satu-satunya hal yang mencegahnya mencapai pencerahan cephalopoda penuh dan, yah, mungkin mengambil alih dunia atau setidaknya menuntut hak pilih untuk invertebrata!"
+
+Barnaby hanya bisa menatap Profesor Quibble dengan tatapan yang sama kosongnya dengan Cecil sebelum minum aspirin. Teori itu terdengar sangat... tidak mungkin. Tapi sekali lagi, ini Port Puddle.
+
+Masalah tidak berhenti di situ. Rutinitas pemberian aspirin Barnaby mulai menguras kantongnya. Aspirin Cap Gurita Tertawa, ironisnya, menjadi barang langka dan harganya meroket. Ditambah lagi, kehadiran Cecil yang sulit disembunyikan menarik perhatian Pak Reginald Pompom dari Departemen Pengawasan Fauna Akuatik Lokal (sebuah departemen yang dibentuk karena Pak Pompom bosan di bagian perizinan tempat parkir). Pak Pompom, seorang pria dengan kumis kaku dan kecurigaan yang lebih besar dari seekor paus biru, yakin Barnaby menyembunyikan "aset kelautan ilegal" untuk tujuan yang tidak jelas tapi pasti jahat. Inspeksi mendadaknya menjadi mimpi buruk baru bagi Barnaby, yang harus kreatif menyembunyikan Cecil – pernah sekali ia menyamarkannya sebagai tumpukan cucian kotor yang sangat besar dan agak licin.
+
+## Kebenaran yang Licin dan Berbau Amis
+
+Hari-hari berlalu dengan Barnaby semakin ahli dalam menyembunyikan cumi-cumi dan Profesor Quibble semakin bersemangat dengan teorinya (ia bahkan mulai menulis draf pidato sambutan untuk penguasa cephalopoda baru). Namun, suatu malam, ketika Barnaby sedang memberikan dosis aspirin malam Cecil, ia melihat sesuatu yang aneh. Setelah meminum aspirin, Cecil tidak hanya terlihat lega, tetapi juga mulai mengeluarkan semburan tinta. Bukan sembarang tinta, tetapi tinta hitam pekat yang berkilauan dengan cara yang tidak wajar, seperti beludru cair yang dicampur bubuk bintang.
+
+Penasaran, Barnaby mengumpulkan sedikit tinta itu di dalam toples selai bekas. Iseng, ia menunjukkannya kepada seorang seniman lokal eksentrik yang kebetulan mampir ke tokonya mencari jangkar bekas untuk dijadikan patung. Mata sang seniman terbelalak. "Ini... ini adalah Tinta Abyssal! Legenda di kalangan seniman bawah air! Konon hanya bisa dihasilkan oleh *Gigantocerebrus* yang mengonsumsi... sesuatu yang sangat spesifik."
+
+Sebuah bohlam imajiner (yang agak redup dan berkedip-kedip) menyala di atas kepala Barnaby. Aspirin itu! Bukan untuk sakit kepala! Profesor Quibble, seperti biasa, salah besar dengan cara yang spektakuler. Aspirin Cap Gurita Tertawa rupanya mengandung senyawa jejak langka – sisa dari proses manufaktur yang sudah lama dihentikan – yang bereaksi dengan biologi unik Cecil untuk menghasilkan Tinta Abyssal yang sangat berharga di pasar gelap seni bawah air (sebuah konsep yang baru Barnaby sadari keberadaannya). Cecil bukanlah makhluk yang tersiksa oleh evolusi, melainkan seniman tinta yang tidak disengaja, dan Barnaby adalah pemasok bahan bakunya.
+
+Narator (yaitu saya, yang mungkin sedikit bias karena menyukai cumi-cumi) ingin percaya bahwa Barnaby murni didorong oleh belas kasihan. Namun, kilatan di mata Barnaby saat memegang toples tinta itu menunjukkan kemungkinan lain. Mungkin ia melihat peluang bisnis yang lebih menguntungkan daripada menjual kompas rusak dan pelampung bocor.
+
+## Pelarian Bak Mandi dan Kesimpulan yang Mengapung
+
+Namun, sebelum Barnaby sempat menyusun rencana bisnis berbasis tinta cumi-cumi, lapisan misteri berikutnya terungkap. Saat sedang membersihkan filter pipa pembuangan bak mandinya (pekerjaan yang selalu ia tunda), Barnaby menemukan sumber masalah sebenarnya: tumpukan plankton aneh berwarna kehijauan yang bersinar redup. Plankton ini berasal dari pipa pembuangan pabrik Aspirin Cap Gurita Tertawa tua yang terbengkalai di hulu sungai, yang diam-diam masih bocor limbah radioaktif tingkat rendah.
+
+Ternyata, "sakit kepala" Cecil bukanlah sakit kepala evolusioner atau kebutuhan artistik, melainkan semacam gangguan sinyal telepatik yang disebabkan oleh konsumsi plankton radioaktif ini. Aspirin itu hanya berfungsi menetralkan efek radioaktif, secara tidak sengaja menghentikan "siaran" mental Cecil yang membuat kepalanya pening dan, sebagai efek samping, memicu produksi tinta aneh itu.
+
+Menghadapi kebenaran yang absurd ini, Barnaby membuat keputusan. Ia tidak akan mengeksploitasi Cecil untuk tinta atau menyerahkannya pada Profesor Quibble (yang kini sedang merancang helm khusus untuk berkomunikasi dengan cumi-cumi). Ia akan membantu Cecil. Dengan modifikasi darurat yang melibatkan beberapa drum minyak kosong, selotip tahan air dalam jumlah besar, dan mesin pemotong rumput tua untuk tenaga penggerak, Barnaby mengubah bak mandi porselennya menjadi kapal selam darurat.
+
+Malam itu, di bawah cahaya bulan sabit yang tampak menyeringai seperti Gurita Tertawa di botol aspirin, Barnaby dan Cecil meluncur ke laut lepas, meninggalkan Port Puddle dan segala kerumitannya. Mereka dikejar oleh Pak Pompom yang mengendarai perahu patroli sambil berteriak tentang "konspirasi cephalopoda" melalui megafon. Profesor Quibble, yang ketinggalan perahu (secara harfiah), memutuskan untuk fokus pada penemuan pabrik aspirin tua itu dan kemudian memenangkan Penghargaan Ig Nobel untuk makalahnya, "Studi tentang Interferensi Analgesik pada Komunikasi Neuro-Planktonik dalam Invertebrata Laut Berukuran Besar: Sebuah Kesalahpahaman yang Produktif".
+
+Barnaby dan Cecil tidak pernah terlihat lagi di Port Puddle. Beberapa nelayan mengaku melihat bak mandi terbang melintasi cakrawala saat fajar, sementara yang lain bersumpah mendengar suara desahan lega dari kedalaman laut, diikuti oleh bunyi samar seperti seseorang membuka botol aspirin. Ke mana pun mereka pergi, satu hal yang pasti: hidup Barnaby Buttercup tidak akan pernah sama, dan setidaknya, ia tidak perlu lagi khawatir kehabisan Aspirin Cap Gurita Tertawa.
+
+---
+**Illustration:** "A whimsical scene where a man in an old-fashioned bathtub converted into a makeshift submarine (with a lawnmower engine attached) is escaping out to sea at night. Inside the tub, a very large, slightly confused-looking squid (Cecil) is calmly accepting an aspirin tablet from the man. In the background, a small patrol boat with a frantic official (Pak Pompom) yelling into a megaphone gives chase under a crescent moon shaped like a grinning octopus."

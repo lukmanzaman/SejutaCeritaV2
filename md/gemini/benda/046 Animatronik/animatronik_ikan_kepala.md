@@ -1,0 +1,44 @@
+# Kepala Di Air Atau Sesuatu Yang Mirip
+
+## Perihal Baut Longgar dan Ambisi Basah
+
+Namaku Budi Santoso, dan pekerjaanku, secara sederhana, adalah memastikan robot tidak menggigit tangan yang memberi mereka oli. Lebih spesifik lagi, aku adalah Teknisi Animatronik Junior di "Samudra Seru", sebuah taman hiburan tepi pantai yang daya tarik utamanya adalah fakta bahwa ia belum sepenuhnya tenggelam ditelan ombak atau tuntutan hukum karena keracunan makanan ringan. Kebanyakan hari-hariku dihabiskan untuk mengencangkan baut pada gurita mekanik yang lengannya cenderung lemas secara sugestif di depan anak-anak, atau memprogram ulang ikan badut agar tidak menyanyikan lagu mars militer. Itu pekerjaan yang jujur, meskipun agak lengket karena percikan air asin artifisial.
+
+Semuanya berjalan normal—dalam artian Samudra Seru yang kacau balau—sampai Pak Wiryo, manajer baru kami yang memiliki antusiasme seorang penjual mobil bekas dan pemahaman teknologi seorang amuba, memutuskan bahwa "Terowongan Misteri Laut Dalam" butuh sentuhan… *avant-garde*. Aku curiga dia baru saja membaca artikel tentang "disrupsi" di majalah penerbangan murah. Ide briliannya? Sebuah animatronik bernama "Ikan Kepala".
+
+Jangan bayangkan ikan dengan dahi menonjol atau kecerdasan di atas rata-rata spesiesnya. Oh, tidak. Pak Wiryo berpikir secara harfiah. Dia menginginkan sebuah animatronik berbentuk ikan—ikan tropis generik berwarna norak—tetapi dengan kepala manusia. Manusia animatronik, tentu saja. Kami belum sampai pada tingkat transplantasi kepala sungguhan di Samudra Seru, meskipun aku tidak akan heran jika itu ada dalam rencana lima tahun Pak Wiryo berikutnya. Tugas implementasi dan perawatan mahakarya mengerikan ini? Jatuh ke tanganku, Budi Santoso, sang junior yang naif.
+
+## Ketika Kepala Mulai Mengamati
+
+Ikan Kepala itu sendiri adalah sebuah keajaiban teknik yang meragukan. Tubuh ikannya terbuat dari plastik murah yang akan kau temukan di toko mainan diskon, sementara kepalanya… yah, kepalanya tampak *terlalu* realistis. Dengan mata kaca yang bisa bergerak dan ekspresi netral permanen yang entah bagaimana terasa menghakimi, benda itu mengapung di dalam akuarium besar di tengah terowongan, diterangi lampu biru redup yang membuatnya tampak seperti arwah penasaran akuntan pajak.
+
+Awalnya, semuanya baik-baik saja. Ikan Kepala melakukan apa yang diprogram: menggerakkan siripnya sedikit, membuka dan menutup mulutnya seolah meniup gelembung (efek suara gelembung ditambahkan kemudian, dan sering kali tidak sinkron), dan memutar kepalanya perlahan untuk "berinteraksi" dengan pengunjung yang lewat di dalam kereta bawah air berbentuk kerang. Tapi kemudian, hal-hal aneh mulai terjadi.
+
+Pertama, ada tatapannya. Beberapa pengunjung mengeluh bahwa Ikan Kepala itu menatap mereka *terlalu* lama, bahkan setelah kereta mereka sudah bergerak jauh. Lalu, efek suara gelembungnya terkadang berganti menjadi suara dengkuran rendah, seolah-olah ia sedang tidur siang yang sangat tidak nyenyak. Puncaknya adalah ketika seorang anak kecil menjatuhkan es krimnya dan mulai menangis, dan beberapa saksi (termasuk petugas kebersihan yang sumpahnya biasanya hanya seputar merek pembersih lantai) bersumpah melihat Ikan Kepala itu menganggukkan kepalanya dengan simpatik. Ini aneh, bahkan untuk standar Samudra Seru.
+
+## Teori Konspirasi dan Kecurigaan yang Salah Alamat
+
+Secara alami, aku mulai curiga. Target pertamaku adalah Pak Joko, teknisi senior yang menghabiskan sebagian besar waktunya di ruang kontrol sambil menggerutu tentang betapa bodohnya ide-ide Pak Wiryo dan betapa enaknya kopi instan sasetan. Mungkinkah dia menyabotase proyek ini karena iri? Aku menghabiskan dua hari mengawasinya secara diam-diam, mencatat setiap kali dia bersin atau menggaruk hidungnya, berharap menemukan pola jahat. Hasilnya nihil, kecuali kesimpulan bahwa Pak Joko mungkin alergi terhadap debu atau udara di ruang kontrol.
+
+Kemudian, aku beralih ke teori yang lebih teknis. Sistem kelistrikan Samudra Seru terkenal sama stabilnya dengan suasana hati remaja. Mungkin lonjakan daya acak telah merusak chip logika Ikan Kepala? Atau, dan ini teori favoritku yang berkembang di jam 3 pagi setelah minum terlalu banyak minuman berenergi murahan, mungkin Ikan Kepala itu secara tidak sengaja terhubung ke jaringan WiFi taman (yang keamanannya mungkin bisa ditembus oleh pemanggang roti pintar) dan mulai menyerap data—keluhan pengunjung, ulasan buruk online, daftar belanjaan Pak Wiryo yang bocor. Mungkin ia sedang mengembangkan semacam kesadaran kolektif yang muram? Aku bahkan mencoba meninggalkan catatan berisi pesan-pesan positif di dekat akuariumnya, berharap bisa menyeimbangkan input negatif. Tidak berhasil. Kepala itu hanya menatap catatanku dengan ekspresi yang sama datarnya.
+
+## Asal Usul yang Lebih Aneh dari Fiksi
+
+Keganjilan terus berlanjut. Ikan Kepala mulai memiringkan kepalanya dengan cara tertentu setiap kali Pak Wiryo lewat, sebuah gerakan kecil yang entah kenapa terasa sangat sarkastik. Seorang wanita melaporkan bahwa Ikan Kepala itu "mengedipkan mata padanya," meskipun secara teknis kelopak matanya tidak dirancang untuk bisa berkedip. Situasi ini mencapai titik di mana Pak Wiryo, yang biasanya tidak peduli selama tiket terjual, mulai terlihat khawatir. Dia memanggilku ke kantornya, yang berbau campuran pemutih dan keputusasaan.
+
+"Budi," katanya, sambil mengetuk-ngetuk pena di atas laporan keluhan setebal buku telepon. "Ada apa dengan ikan sialan itu? Pengunjung mulai takut. Kemarin ada yang bilang dia mendengar ikan itu berbisik tentang harga saham!"
+
+Didorong oleh kepanikan (dan ancaman pemotongan gaji tersirat), aku memutuskan untuk melakukan penyelidikan mendalam—membongkar kepala ikan itu. Setelah pertarungan sengit dengan baut yang berkarat dan kabel yang kusut, aku berhasil mengakses panel kontrol di dalam kepala animatronik tersebut. Dan di sanalah aku menemukannya.
+
+Bukan sabotase. Bukan koneksi WiFi misterius. Bukan pula kesadaran yang bangkit dari silikon dan plastik. Jawabannya jauh lebih membosankan dan, dalam gaya Pak Wiryo, jauh lebih murah. Di dalam chip memori utama, terkubur di bawah lapisan kode pemrograman "ikan bahagia" yang kutulis dengan susah payah, ada fragmen kode sisa. Kode yang sangat, sangat berbeda. Setelah melacak nomor seri komponen, aku menemukan kebenarannya: Pak Wiryo, dalam usahanya menghemat anggaran, telah membeli kepala animatronik itu dari obralan barang sitaan sebuah studio film horor independen yang bangkrut. Kepala itu awalnya dirancang untuk film berjudul "Paman Alfred dan Liburan Terakhirnya", sebuah film slasher kelas B yang gagal total. Fragmen kode yang tersisa adalah sisa-sisa dari subrutin "tatapan mengancam", "dengkuran menyeramkan", dan, yang paling mengganggu, "anggukan simpatik palsu sebelum menyerang".
+
+## Solusi Dangdut untuk Masalah Robotik
+
+Jadi, Ikan Kepala itu tidak jahat, hanya... sedikit rusak secara tematik. Ia tidak hidup, hanya menjalankan sisa-sisa perintah dari peran sebelumnya yang mengerikan, yang secara acak aktif ketika berbenturan dengan programku yang ceria. Menghapus kode sisa itu terbukti mustahil tanpa merusak seluruh sistem. Jadi, aku melakukan hal terbaik berikutnya yang bisa dipikirkan oleh teknisi junior yang kurang tidur dan terlalu banyak kafein.
+
+Aku menambahkan beberapa baris kode lagi. Kode yang membuat Ikan Kepala itu, pada interval acak yang tidak dapat diprediksi, menyanyikan beberapa baris lagu dangdut populer dengan suara robotik yang datar dan sedikit fals. Logikaku? Jika kau tidak bisa menghilangkan keanehan, rangkullah.
+
+Ajaibnya, itu berhasil. Pengunjung tidak lagi takut; mereka malah penasaran. Keluhan berubah menjadi tawa. Orang-orang mulai datang ke Samudra Seru khusus untuk melihat "Ikan Kepala Dangdut". Pak Wiryo, melihat potensi pemasaran (atau mungkin hanya lega masalahnya selesai), mendeklarasikannya sebagai "fitur interaktif yang unik". Aku mendapat kenaikan gaji sebesar upah minimum regional dan voucher makan gratis di kantin selama seminggu. Makanan kantin masih sama meragukannya, tapi setidaknya aku tidak perlu khawatir Ikan Kepala itu akan mulai mengutip dialog film horor kepadaku. Ia terlalu sibuk berdendang tentang cinta dan patah hati dengan suara mesin. Dan entah kenapa, itu terasa jauh lebih normal di Samudra Seru.
+
+---
+**Illustration:** "A dimly lit, slightly grimy underwater tunnel scene inside an old amusement park ride. In the center, floating unnervingly in a large tank, is an animatronic figure: the body of a brightly colored tropical fish, but with a disturbingly realistic, human-like animatronic head attached. The head has a blank, judgmental expression and is tilted slightly, staring directly at the viewer. Bubbles rise around it, some looking suspiciously like musical notes. In the foreground, a small, rusty, shell-shaped ride vehicle passes by, empty. The overall mood is absurdly creepy yet comical."

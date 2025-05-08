@@ -1,0 +1,58 @@
+# Barnaby Dan Urusan Pupil Felin
+
+## Pagi yang Sama Seperti Seribu Pagi Lainnya Hanya Saja Lebih Buruk
+
+Barnaby Puttergill memulai harinya dengan cara yang sama seperti seribu hari kerja sebelumnya di Departemen Pengelolaan Barang Temuan dan Kehilangan Absurditas Kota (DPBTKA): dengan secangkir teh yang suhunya persis tiga derajat di bawah titik didih ideal dan sepotong roti panggang yang tingkat kegaringannya, menurut standar metrik internal departemen, berada di level "Cukup Renyah Namun Tidak Berisiko Menyebabkan Cedera Gusi Ringan". Pekerjaannya, secara garis besar, adalah menginventarisir hal-hal yang tidak ingin diinventarisir oleh orang waras.
+
+DPBTKA menempati sebuah bangunan yang terjepit di antara pabrik sosis skala kecil yang secara misterius hanya beroperasi pada malam bulan purnama dan sebuah toko yang menjual khusus penutup lubang kunci antik. Pintu masuknya menyamar sebagai kotak sumbangan pakaian bekas, sebuah trik cerdik yang dirancang bukan untuk keamanan, melainkan karena arsiteknya salah membaca denah dan keburu malu untuk mengakuinya. Di dalam, koridornya dilapisi karpet berpola geometris yang membuat siapa pun yang memandangnya lebih dari lima detik merasa mual ringan dan mempertanyakan pilihan hidup mereka.
+
+Inventori DPBTKA adalah sebuah legenda tersendiri. Di rak-rak logam yang berderit, berjejerlah artefak-artefak seperti "Satu Set Garpu yang Hanya Bisa Digunakan untuk Makan Jeli Rasa Anggur pada Hari Kamis Bergantian", "Sebuah Topi Fedora yang Tampaknya Menyimpan Dendam Pribadi terhadap Burung Dara", dan "Lima Kilogram Optimisme Murni (diperkirakan akan menguap dalam dua minggu)". Tugas Barnaby adalah memastikan setiap item diberi label dengan benar menggunakan Formulir XR-7alpha ("Formulir Identifikasi Benda Aneh Non-Ancaman Level Rendah hingga Menengah") dan disimpan sesuai dengan Prosedur Penyimpanan Barang Absurd Edisi ke-17 revisi ke-4.
+
+Pagi itu, sebuah kiriman baru tiba. Sebuah kotak kardus sederhana, ditandai dengan tulisan tangan yang agak miring: "Temuan – Kemungkinan Milik Seekor Kucing atau Seseorang yang Sangat Menyukai Kucing". Di dalamnya, terbungkus beludru usang, ada sepasang benda bulat, berkilauan, menyerupai kelereng besar atau mata boneka yang sangat realistis. Deskripsi pada formulir temuan hanya menulis: "Dua (2) unit Mata Kucing. Kondisi: Bekas. Warna: Hijau bercahaya samar. Bau: Seperti hujan dan sedikit rasa kecewa."
+
+"Mata Kucing, ya?" gumam Barnaby pada dirinya sendiri, sambil menyesap tehnya. "Harus dimasukkan ke sub-kategori 'Bagian Tubuh Hewan Imitasi atau Mungkin Asli tapi Sebaiknya Tidak Dipikirkan Terlalu Dalam'." Ia mulai mengisi Formulir XR-7alpha, sebuah proses yang melibatkan tidak kurang dari dua belas tanda tangan (termasuk satu tanda tangan tak terlihat dari 'Entitas Pengawas Non-Korporal', sesuai peraturan) dan cap stempel berbahan kentang. Saat itulah sistem inventori digital di komputernya berkedip aneh. Sebuah pesan muncul: *Peringatan Sistem 3B: Fluktuasi minor terdeteksi pada matriks deskripsi barang. Disarankan untuk mengabaikan dan melanjutkan minum teh.* Barnaby mengangkat bahu. Sistem itu sering bertingkah aneh, terutama setelah pembaruan terakhir yang dilakukan oleh tim IT yang terdiri dari tiga hamster yang sangat cerdas dan seorang pria bernama Kevin.
+
+## Ketika Sistem Berkata Meong
+
+Mengabaikan peringatan sistem, seperti yang disarankan, terbukti menjadi keputusan yang akan disesali Barnaby sekitar... yah, sekitar waktu makan siang. Kekacauan dimulai secara perlahan. Mula-mula, deskripsi untuk "Sebuah Jam Saku yang Selalu Terlambat Tepat 13 Menit" berubah menjadi "Jam Saku Antik, Mungkin Menyimpan Rahasia Alam Semesta atau Hanya Butuh Baterai Baru". Kemudian, "Sepasang Kaus Kaki Berbeda Warna yang Menolak Dipisahkan" tiba-tiba terdaftar sebagai "Duo Tekstil Pemberontak, Berpotensi Memulai Revolusi Laci".
+
+Situasi memburuk dengan cepat. Telepon mulai berdering tanpa henti. Petugas di bagian Klaim melaporkan bahwa seorang wanita tua datang untuk mengambil kembali payung hitamnya, namun sistem bersikeras bahwa payung tersebut kini terdaftar sebagai "Alat Pertahanan Diri Portabel Berbentuk Payung, Efektif Melawan Serangan Gerimis dan Birokrat yang Terlalu Antusias". Di gudang, sebuah patung taman berbentuk gnome dilaporkan oleh sistem telah "Mengembangkan Kesadaran Diri dan Meminta Dipindahkan ke Lokasi dengan Sinar Matahari Lebih Baik".
+
+Barnaby mencoba mengatasi masalah ini dengan tenang, menggunakan metode andalannya: mengisi lebih banyak formulir. Formulir Keluhan Sistem Error (F-KSE), Formulir Permintaan Investigasi Anomali Data (F-PIAD), dan favorit pribadinya, Formulir Pernyataan Ketidakpahaman Umum (F-PKU). Semuanya hanya menghasilkan pesan error baru di layar komputernya, kali ini berbunyi: *Error 404: Logika Tidak Ditemukan. Coba lagi setelah minum kopi atau menyerah saja.*
+
+Kepala Departemen, Agnes Periwinkle, yang terkenal karena metode komunikasinya yang eksentrik (hanya melalui memo yang ditulis dengan tinta cumi-cumi di atas roti panggang tipis), mengirimkan pesan darurat. Roti panggang itu tiba melalui tabung pneumatik internal kantor, sedikit hangus di pinggirnya. Pesannya berbunyi: "Barnaby, sistem meong. Audit IJK besok. Bereskan. Atau. Roti panggang. Gosong. Semua." Ancaman tersirat itu jelas: kegagalan berarti pasokan roti panggang kantor akan dikurangi kualitasnya. Sebuah prospek yang mengerikan.
+
+Kecurigaan Barnaby mulai tertuju pada temuan baru itu. Mata Kucing. Benda itu kini duduk di mejanya, memancarkan cahaya hijau lembut yang entah kenapa membuatnya ingin mengejar titik laser imajiner. Mungkinkah benda kecil aneh ini penyebab kekacauan sistemik berskala departemen? Itu tampak tidak masuk akal, bahkan menurut standar DPBTKA. Tapi di departemen ini, ketidakmasukakalan seringkali merupakan penjelasan yang paling logis.
+
+## Teori Konspirasi Teh Chamomile
+
+Bertekad untuk memecahkan misteri sebelum audit oleh Inspektur Jenderal Keganjilan (IJK) – sosok legendaris yang kabarnya bisa mendeteksi penyimpangan formulir dari jarak tiga blok dan hanya berkomunikasi melalui haiku – Barnaby memutuskan untuk melakukan sesuatu yang jarang ia lakukan: menyimpang dari prosedur. Ia mulai menggali arsip lama tentang sistem inventori itu sendiri.
+
+Di ruang arsip bawah tanah yang berdebu (dan dijaga oleh seekor kucing kantor bernama Schrödinger yang kadang ada kadang tidak), Barnaby menemukan manual asli sistem tersebut. Manual itu setebal batu bata, dijilid kulit imitasi, dan berbau seperti buku tua dan sedikit keputusasaan. Penulisnya adalah seorang insinyur legendaris bernama Alistair Finchbottom, seorang jenius eksentrik yang menghilang secara misterius setelah mencoba mengintegrasikan pemanggang roti ke dalam jaringan internet kantor pada tahun 1998.
+
+Manual itu penuh dengan diagram yang membingungkan, catatan kaki yang tidak relevan tentang kebiasaan makan burung hantu gudang, dan kode pemrograman yang diselingi resep kue jahe. Namun, satu bagian menarik perhatian Barnaby: bagian tentang "Antarmuka Pengguna Bio-Organik Opsi Tambahan". Finchbottom, ternyata, terobsesi dengan dua hal: efisiensi sistematis dan kucing. Ia juga sangat menyukai teh chamomile.
+
+Dalam catatan pinggir yang ditulis dengan pensil, Finchbottom menjelaskan sebuah prototipe perangkat antarmuka yang dirancang untuk "menenangkan sistem jika terjadi lonjakan data tak terduga", menggunakan "resonansi frekuensi felin yang disimulasikan dan diperkuat oleh senyawa aktif dalam *Matricaria chamomilla*". Dengan kata lain, perangkat itu bekerja lebih baik jika ada teh chamomile di dekatnya. Dan perangkat itu, menurut sketsa kasar Finchbottom, tampak mencurigakan mirip dengan... Mata Kucing yang ada di mejanya.
+
+Pada halaman terakhir bagian itu, ada peringatan kecil yang hampir terhapus: "PENTING: Jangan sekali-kali meletakkan perangkat di dekat sumber data inventori utama tanpa adanya seduhan chamomile yang kuat. Efek sampingnya bisa... tidak terduga dan mungkin melibatkan deskripsi barang yang menjadi terlalu puitis atau sarkastik."
+
+Barnaby terdiam. Ia melihat ke arah Mata Kucing di mejanya, lalu ke cangkir tehnya yang sudah dingin (bukan chamomile). Sebuah ide gila – ide yang sangat cocok untuk DPBTKA – mulai terbentuk di benaknya.
+
+## Menyelesaikan Kekacauan Dengan Secangkir Teh dan Sedikit Keberuntungan Kucing
+
+Dengan keyakinan yang goyah namun tidak punya pilihan lain, Barnaby bergegas ke dapur kantor. Ia melewati rak berisi "Stoples Selai yang Hanya Bisa Dibuka oleh Orang yang Benar-Benar Bahagia" dan "Teko Teh yang Hanya Bisa Mendidihkan Air Jika Dinyanyikan Lagu Kebangsaan Secara Terbalik". Ia menyeduh secangkir teh chamomile terkuat yang pernah dibuat dalam sejarah DPBTKA, aromanya memenuhi udara dengan ketenangan yang hampir agresif.
+
+Kembali ke mejanya, Barnaby meletakkan cangkir teh panas itu tepat di sebelah Mata Kucing. Seketika, cahaya hijau dari kedua benda itu berdenyut lebih terang, selaras. Layar komputernya berkedip hebat, menampilkan serangkaian simbol kucing dan daun chamomile yang berputar-putar sebelum akhirnya menampilkan pesan: *Sistem Ditenangkan. Matriks Deskripsi Direset ke Parameter Normal (Apa Pun Artinya Normal di Tempat Ini). Silakan Lanjutkan Pekerjaan Anda yang Tampaknya Sia-Sia.*
+
+Deskripsi barang di inventori kembali normal. Patung gnome kembali menjadi patung gnome biasa (meskipun Barnaby bersumpah ia melihatnya sedikit cemberut). Payung hitam kembali menjadi payung hitam. Telepon berhenti berdering. Keheningan yang relatif normal kembali menyelimuti kantor, hanya dipecah oleh suara dengkuran samar dari arah ruang arsip (Schrödinger pasti sedang ada).
+
+Tepat saat Barnaby menghela napas lega, pintu depan (yang menyamar sebagai tempat sampah) terbuka. Seorang pria berseragam petugas kebersihan masuk, membawa kantong sampah besar. "Pagi, Pak Barnaby," sapanya riang. "Ada sampah aneh hari ini? Kemarin saya nemu kaus kaki yang bisa bersiul."
+
+"Hanya hari biasa, Jamiludin," jawab Barnaby, menyadari bahwa sosok Inspektur Jenderal Keganjilan yang ditakuti itu mungkin hanyalah legenda kantor untuk membuat semua orang bekerja lebih giat. Atau mungkin Jamiludin adalah IJK yang menyamar. Di DPBTKA, segala kemungkinan selalu terbuka.
+
+Barnaby mengambil Mata Kucing itu. Ia memperbarui entri inventori di komputernya, memberikan deskripsi baru: "Perangkat antarmuka bio-organik felin reaktif-herbal. Fungsi: Stabilisator sistem berbasis teh. Kondisi: Stabil selama ada pasokan chamomile. Potensi bahaya: Rendah, kecuali Anda kehabisan teh." Ia meletakkannya di rak, di sebelah "Kumpulan Debu yang Diatur Secara Alfabetis".
+
+Hari kerja Barnaby berakhir seperti biasa. Ia pulang, merasa cukup puas telah mencegah kiamat birokratis kecil-kecilan. Sambil berjalan menuju halte bus, ia merenungkan sebuah pertanyaan penting: apakah benang yang terbuat dari spageti jenis *capellini* akan lebih cocok untuk merajut penutup radiator daripada *bucatini*? Pekerjaan di DPBTKA mungkin aneh, tapi setidaknya tidak pernah membosankan.
+
+---
+**Illustration:** "A cluttered, slightly surreal office scene. Barnaby Puttergill, a man in a drab suit looking utterly unfazed, is carefully placing two glowing green cat-eye marbles onto a shelf already crowded with bizarre items like a fedora hovering menacingly over a pigeon statue and a jar labeled 'Alphabetized Dust'. Next to him, a steaming mug of chamomile tea sits beside a clunky, old computer monitor displaying a calming image of a cat and chamomile flowers amidst system reset messages. In the background, a cleaning man (Jamiludin) cheerfully waves from a doorway disguised as a recycling bin."

@@ -1,0 +1,40 @@
+# Tabungan Tanah Liat Penghasil Terang
+
+## Misteri Gerabah Berkilau dari Desa Sukasimpan
+
+Di Desa Sukasimpan, yang namanya terdengar lebih seperti slogan bank daripada lokasi geografis, kehidupan berjalan dengan ritme yang bisa dibilang… datar. Satu-satunya hal yang sedikit menonjol adalah industri rumahan pembuatan celengan tanah liat. Bukan sembarang celengan, tentu saja. Ini adalah Celengan Merek Cap Kendi Makmur, terkenal karena glasirnya yang anehnya berkilauan bahkan di ruangan paling redup sekalipun. Penduduk desa menganggapnya biasa saja, seperti halnya mereka menganggap nyamuk atau politisi yang ingkar janji.
+
+Bambang Sutisna, seorang pria yang tingkat antusiasmenya biasanya hanya terpicu oleh diskon mi instan atau siaran ulang pertandingan bulu tangkis tahun 1992, tiba-tiba mendapati dirinya menjadi pusat perhatian. Bukan karena ia memenangkan lotre (ia tidak pernah beli) atau menemukan obat masuk angin (ia lebih sering masuk angin daripada menemukan apapun), tetapi karena celengannya. Celengan Cap Kendi Makmur warisan nenek buyutnya itu, secara misterius, mulai menyalakan lampu baca di samping tempat tidurnya. Tanpa dicolok. Tanpa baterai. Hanya dengan koin receh lima ratusan yang baru ia masukkan pagi itu.
+
+Awalnya Bambang mengira ia kurang tidur, atau mungkin efek samping dari makan keripik singkong rasa barbekyu kemarin malam yang warnanya agak mencurigakan. Namun, fenomena itu terus berlanjut. Setiap kali ia memasukkan koin, lampu bacanya menyala selama kurang lebih lima belas menit dengan cahaya hijau lembut yang anehnya menenangkan. Kabar ini menyebar lebih cepat dari gosip terbaru kepala desa, terutama setelah tetangganya, Bu Retno—wanita yang bisa mendengar semut bersin dari seberang jalan—menyaksikan sendiri keajaiban tersebut melalui jendela kamar Bambang yang kebetulan gordennya sedikit robek.
+
+## Kedatangan Korporasi dan Birokrasi Absurd
+
+Tak lama kemudian, Desa Sukasimpan yang biasanya sepi kedatangan tamu-tamu tak diundang. Pertama adalah serombongan pria berjas necis dari PT. Energi Cerah Nusantara (ECN), sebuah perusahaan yang namanya terdengar optimis tapi reputasinya lebih mirip mendung kelabu. Dipimpin oleh seorang pria bernama Pak Haryono—yang senyumnya tampak dipasang permanen dengan selotip tak terlihat—mereka datang membawa proposal setebal kamus Oxford untuk "mengoptimalisasi potensi energi terbarukan berbasis kearifan lokal". Terjemahan bebasnya: mereka ingin membeli semua celengan di desa itu dengan harga yang mungkin cukup untuk membeli satu bungkus permen karet.
+
+Pak Haryono menjelaskan dengan grafik-grafik rumit dan jargon-jargon yang membingungkan bahwa tanah liat dari Sukasimpan memiliki "matriks geo-termal piezoelektrik kuantum" yang unik. Ketika logam tertentu (seperti koin receh) dimasukkan, terjadi "resonansi friksional sub-atomik" yang menghasilkan "emisi foton hijau murni". Intinya, celengan itu adalah pembangkit listrik mini yang sangat efisien, sangat ramah lingkungan, dan sangat, sangat bisa dimonetisasi oleh ECN.
+
+"Ini adalah revolusi energi hijau, Bapak-bapak, Ibu-ibu!" seru Pak Haryono, menunjuk sebuah grafik berbentuk spiral warna-warni yang lebih mirip hiasan pesta ulang tahun daripada data ilmiah. "Bayangkan, energi bersih hanya dengan menabung! Solusi perubahan iklim ada di celengan Anda!"
+
+Penduduk desa, yang sebagian besar lebih khawatir tentang harga cabai yang naik daripada lapisan ozon, hanya mengangguk-angguk sopan sambil diam-diam bertanya-tanya apakah matriks geo-termal itu bisa dimakan.
+
+Masalah menjadi lebih rumit ketika Dinas Energi Alternatif dan Tabungan Warga (DEATW)—sebuah badan pemerintah yang keberadaannya baru diketahui semua orang hari itu—ikut campur. Mereka mengirim seorang inspektur bernama Ibu Larasati, seorang wanita dengan tatapan setajam silet dan kecintaan pada formulir rangkap tujuh. Ibu Larasati menyatakan bahwa semua celengan penghasil energi harus memiliki Sertifikat Kelayakan Emisi Foton Hijau (SKEFH) dan Nomor Pokok Wajib Celengan (NPWC).
+
+"Kami tidak bisa membiarkan energi hijau liar beredar tanpa regulasi," katanya tegas, sambil membagikan formulir aplikasi SKEFH setebal 50 halaman yang isinya kebanyakan adalah pertanyaan tentang warna favorit dan riwayat alergi nenek buyut pemilik celengan. "Bagaimana jika terjadi kelebihan produksi foton? Atau kebocoran energi tabungan? Ini demi keselamatan bersama!"
+
+## Perang Receh dan Dilema Bambang
+
+Desa Sukasimpan mendadak terbagi dua. Kubu pro-ECN, tergoda oleh janji manis kompensasi (yang detailnya ditulis dalam huruf sangat kecil di halaman terakhir proposal), mulai mengumpulkan celengan mereka. Kubu pro-DEATW, dipimpin oleh kepala desa yang takut jabatannya dicopot jika tidak patuh pada pemerintah, mulai sibuk mengisi formulir NPWC dan mencoba memahami apa bedanya antara "emisi terkontrol" dan "emisi tidak disengaja".
+
+Bambang Sutisna terjebak di tengah. Di satu sisi, ECN menawarinya sejumlah uang yang cukup untuk membeli motor baru (dan mungkin helm dengan lampu kelap-kelip). Di sisi lain, Ibu Larasati mengancam akan menyita celengannya jika ia tidak segera mengurus SKEFH, yang prosesnya melibatkan wawancara mendalam, tes psikologi untuk celengan (bagaimana caranya, Bambang tidak tahu), dan biaya administrasi yang ironisnya lebih mahal dari harga celengan itu sendiri.
+
+Yang membuat situasi makin absurd adalah kenyataan bahwa energi yang dihasilkan celengan itu sebenarnya sangat kecil. Cukup untuk menyalakan lampu baca, atau mungkin mengisi daya ponsel selama tiga menit. Klaim Pak Haryono tentang "revolusi energi" tampak sama masuk akalnya dengan gagasan bahwa memelihara kecoa bisa mengatasi kemacetan lalu lintas. Namun, baik ECN maupun DEATW tampak begitu yakin akan potensi luar biasa celengan tanah liat itu, seolah-olah benda itu bisa menyalakan seluruh kota hanya dengan beberapa koin seratusan.
+
+Malam itu, sambil menatap celengan nenek buyutnya yang berkilauan hijau lembut di meja, Bambang merenung. Ia memasukkan koin terakhirnya, sebuah koin Rp 1.000,- bergambar angklung. Lampu bacanya menyala lebih terang dari biasanya, hampir menyilaukan. Di tengah cahaya hijau itu, Bambang mendapat ide. Bukan ide cemerlang yang akan menyelamatkan dunia atau membuatnya kaya raya. Hanya sebuah ide sederhana khas Bambang.
+
+Keesokan harinya, ketika Pak Haryono dan Ibu Larasati datang lagi—kali ini nyaris terlibat adu mulut tentang siapa yang berhak "mengaudit potensi foton" celengan Bambang—mereka menemukan pintu rumah Bambang terkunci. Di depan pintu, tergantung sebuah papan kayu sederhana bertuliskan: "Maaf, Celengan Sedang Cuti. Butuh Istirahat dari Keributan Energi. Silakan Kembali Setelah Harga Cabai Turun."
+
+Di dalamnya, Bambang sedang menikmati secangkir kopi, diterangi oleh lampu baca yang kini ditenagai oleh panel surya mini seukuran tatakan gelas yang baru ia beli online. Celengan nenek buyutnya duduk manis di sebelahnya, tidak lagi memancarkan cahaya hijau, hanya menjadi celengan biasa. Ia telah dengan hati-hati menempelkan stiker kecil bergambar baterai dicoret di lubang koinnya. Kadang, solusi paling hijau adalah membiarkan segalanya berjalan seperti biasa, tanpa matriks kuantum atau formulir rangkap tujuh. Setidaknya, sampai koin di celengan itu cukup untuk membeli keripik singkong rasa baru.
+
+---
+**Illustration:** "A whimsical scene inside a dimly lit, cluttered room. A man resembling Bambang Sutisna sits drinking coffee, illuminated by a tiny solar panel powering a reading lamp. Next to him is an old-fashioned clay piggy bank with a sticker of a crossed-out battery over its coin slot. Outside the window, two comical figures in suits (representing ECN and DEATW) are arguing heatedly, oblivious to the simple solution inside. The piggy bank has a very faint, almost invisible green glow emanating from within, hinting at its dormant power."

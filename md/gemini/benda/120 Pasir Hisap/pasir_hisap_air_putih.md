@@ -1,0 +1,44 @@
+# Perkara Sedimentasi Partikulat dan Hidrasi Biasa
+
+### Babak Pertama: Di Mana Sebuah Hobi Aneh Bertemu Geologi yang Lebih Aneh
+
+Barnaby Bumble yaşıyordu, ya da lebih tepatnya, dia *melakukan* hidupnya dengan cara yang oleh sebagian besar orang dianggap sebagai bentuk hibernasi vertikal yang sangat lambat. Pekerjaannya, jika bisa disebut demikian, adalah sebagai Kurator Independen Objek Trotoar Terlantar untuk Distrik Metropolitan Sektor 7G. Ini pada dasarnya berarti dia menghabiskan hari-harinya mengumpulkan, mengkategorikan (berdasarkan bentuk, warna, dan potensi kesedihan yang tersirat), dan kadang-kadang, jika suasana hatinya sedang benar-benar liar, memoles barang-barang seperti kancing yang lepas, tutup botol yang penyok, dan sesekali, tiket lotre yang sudah kedaluwarsa.
+
+Hari itu adalah Selasa, yang menurut Almanak Fenomena Mikroskopis Pribadi Barnaby, adalah hari yang sangat baik untuk menemukan benda-benda dengan tepi yang agak melengkung. Berbekal tas ransel berisi bekal standar (setengah sandwich keju yang mulai melengkung karena usia, koleksi kerikil menarik yang sedang berkembang, dan sebotol air mineral bermerek "AquaEtherea: Air dari Mata Air yang Dibisiki oleh Peri Gunung"), Barnaby sedang menyusuri Taman Kota ketika matanya menangkap sesuatu yang luar biasa. Sebuah kaus kaki. Bukan sembarang kaus kaki, tetapi kaus kaki dengan pola argyle berwarna pastel yang nyaris sempurna simetrisnya. Ini adalah penemuan tingkat Hadiah Nobel dalam dunia perkauskakian Barnaby.
+
+Terlalu fokus pada keajaiban tekstil di depannya, Barnaby mengambil langkah fatal ke samping, melewati pembatas tali beludru usang yang jelas-jelas sudah menyerah pada nasib, dan langsung menginjak sepetak tanah yang tampak normal namun terasa salah secara fundamental. Dalam sekejap, tanah itu menyerah dengan desahan lembut yang terdengar seperti birokrat yang lelah, dan Barnaby mendapati dirinya tenggelam hingga sepinggang. Anehnya, proses tenggelamnya berhenti di situ. Tidak ada tarikan kuat ke bawah, tidak ada kepanikan ala film petualangan. Rasanya lebih seperti terjebak dalam jeli administrasi yang agak lembap.
+
+### Babak Kedua: Prosedur, Protokol, dan Penjual Perhiasan Lokal
+
+Barnaby mencoba menarik kakinya. Tanah itu bergetar sedikit, bukan dengan marah, tetapi lebih dengan cara yang menyiratkan, "Maaf, Anda memerlukan formulir yang tepat untuk tindakan tersebut." Dia melihat sekeliling dan menemukan sebuah plang kecil, separuh tertutup lumut dan kepasrahan, bertuliskan: "ZONA AMBLESAN BIROKRATIS: Sesuai Perda No. 1138/IX/Sub-Seksi C pasal 4a, pelepasan dari kondisi ini memerlukan pengajuan Formulir Pelepasan Segera (Formulir 7B, rangkap tiga, tinta biru) atau aplikasi agen penetral yang disetujui."
+
+"Formulir 7B?" gumam Barnaby. Dia memeriksa ranselnya. Ada formulir klaim garansi untuk pemanggang roti yang rusak tiga tahun lalu, pamflet seminar tentang "Menemukan Diri Anda Melalui Origami Kertas Toilet", tapi jelas tidak ada Formulir 7B. Ini adalah jenis masalah yang membuat pekerjaan mengkategorikan tutup botol tampak seperti liburan Karibia yang menegangkan.
+
+Tiba-tiba, sesosok wanita muncul dari balik semak-semak Bougainvillea yang terlalu antusias. Dia mengenakan rompi penuh lencana dan membawa nampan beludru berisi jimat-jimat berkilauan yang tampak mencurigakan. "Terjebak, ya?" katanya riang. "Brenda siap membantu! Saya punya Jimat Anti-Kerepotan Tingkat Menengah, diskon khusus hari ini! Dijamin 87% efektif melawan sebagian besar ketidaknyamanan minor hingga sedang, termasuk kemacetan lalu lintas, tagihan tak terduga, dan, tentu saja, amblesan geologis yang kurang kooperatif."
+
+Barnaby menjelaskan situasinya dan plang Formulir 7B. Brenda mendecakkan lidahnya. "Ah, yang itu. Ya, ya. Sedikit rumit. Formulir itu mitos, Nak. Tidak ada yang pernah melihatnya. Tapi ada cara lain. Kata orang tua dulu, air bisa menetralisirnya. Tapi harus air khusus. Air hujan yang ditampung saat bulan purnama tepat di malam solstis musim panas, kalau tidak salah ingat," katanya, sambil dengan lihai mencoba menyelipkan sebuah gelang manik-manik ke pergelangan tangan Barnaby. "Atau mungkin air mata seekor tapir yang sedang merenungkan makna hidup? Saya agak lupa detailnya."
+
+Sebelum Barnaby sempat mempertimbangkan kelogisan logistik air mata tapir, seorang pria berkacamata tebal dengan clipboard yang tampak lebih penting darinya mendekat dengan langkah-langkah terukur. Dia adalah Tuan Pribadi, Kepala Departemen Insiden Geologis Minor dan Fenomena Tanah yang Sedikit Mengganggu.
+
+"Selamat siang," kata Tuan Pribadi, tanpa sedikit pun nada selamat dalam suaranya. "Saya lihat kita mengalami situasi Amblesan Birokratis Tipe 3. Standar." Dia mengetuk-ngetuk plang dengan penanya. "Formulir 7B, ya. Atau Protokol Ekstraksi Resmi menggunakan Tim Geologi Khusus dan derek hidrolik. Biayanya cukup signifikan, tentu saja, dan ada daftar tunggu sekitar enam sampai delapan bulan kerja. Mengenai 'obat air' itu," dia mendengus, "itu hanya cerita rakyat, Tuan. Sama sekali tidak berdasar secara ilmiah maupun prosedural."
+
+Tuan Pribadi mulai membacakan daftar panjang peraturan dan sub-peraturan yang relevan, sementara Brenda mencoba meyakinkan Barnaby bahwa Jimat Keberuntungan Ekonomis miliknya juga bisa membantu mempercepat proses birokrasi. Barnaby mulai merasa bahwa tenggelam sepenuhnya mungkin bukan pilihan terburuk.
+
+### Babak Ketiga: Hidrasi Mundan Sebagai Solusi Universal
+
+Saat Tuan Pribadi mencapai pasal tentang "Penggunaan Alat Gali Non-Regulasi dalam Radius Lima Meter dari Zona Amblesan", sesuatu terlintas di benak Barnaby. Bukan wahyu ilahi, bukan pula kilasan jenius. Itu adalah ingatan tentang salah satu proyek sampingannya yang paling tidak menarik: "Analisis Komparatif Kandungan Mineral Air Keran Kota untuk Optimalisasi Parameter Pencucian Kaus Kaki". Dia ingat pernah mengambil sampel dari berbagai sumber. Dan di salah satu kantong ranselnya yang paling terlupakan, terselip sebuah botol kecil berlabel tulisan tangannya yang rapi: "PDAM Cawang Timur, Distrik 4. Selasa, 09:03 WIB".
+
+Itu hanya air keran biasa. Air putih yang membosankan. Jenis air yang bahkan tidak akan dilirik oleh peri gunung dari merek AquaEtherea. Tapi... bagaimana jika? Logika formal mengatakan ini konyol. Prosedur Tuan Pribadi mengatakan ini tidak mungkin. Cerita rakyat Brenda menyarankan sesuatu yang jauh lebih eksotis. Namun, dalam dunia di mana tanah bisa menjadi birokrat pasif-agresif, mungkin solusi paling absurd adalah yang paling masuk akal.
+
+Dengan susah payah, mengabaikan tatapan merendahkan Tuan Pribadi dan desakan Brenda untuk mencoba Jimat Pelindung Aura ("Hanya Rp 50.000!"), Barnaby mengeluarkan botol kecil itu. Air di dalamnya tampak... biasa saja. Tidak berkilau, tidak berdenyut dengan energi kosmik. Itu hanya air.
+
+Dia membuka tutupnya dan dengan hati-hati menuangkan isinya ke tanah di sekeliling pinggangnya. Tidak ada desisan dramatis. Tidak ada asap berwarna-warni. Tidak ada paduan suara malaikat. Yang ada hanyalah keheningan canggung, diikuti oleh suara *plop* yang sangat lembut, seolah-olah tanah itu baru saja melepaskan sesuatu yang selama ini dipegangnya dengan sopan tapi tegas. Perlahan, dengan keengganan yang terasa seperti formulir yang sedang diproses, cengkeraman tanah itu melonggar. Barnaby bisa menggerakkan kakinya.
+
+Dia melangkah keluar, sedikit basah dan berlumpur, tapi bebas. Tuan Pribadi menjatuhkan clipboard-nya. Mulutnya ternganga, kacamatanya melorot. "Tidak mungkin... itu... itu tidak sesuai prosedur!" gagapnya, sebelum buru-buru memungut clipboard dan mulai mencoret-coret dengan panik, menggumamkan sesuatu tentang "amandemen darurat" dan "kajian ulang kelayakan air keran".
+
+Brenda hanya mengangkat bahu. "Yah, mungkin Jimat Saya Membantu Secara Tidak Langsung?" tawarnya penuh harap.
+
+Barnaby tidak menjawab. Dia hanya membersihkan lumpur dari kaus kaki argyle yang berharga itu, memasukkannya dengan hati-hati ke dalam kantong spesimen, dan berjalan pergi. Dia menambahkan catatan mental baru: "Selalu bawa sampel air keran Cawang Timur. Untuk jaga-jaga. Dan mungkin periksa ulang validitas Almanak Fenomena Mikroskopis." Di belakangnya, Zona Amblesan Birokratis itu tampak tenang dan puas, seolah baru saja berhasil menutup satu kasus lagi tepat waktu.
+
+---
+**Illustration:** "A bewildered man (Barnaby) waist-deep in a patch of ordinary-looking ground, looking confusedly at a small, bureaucratic sign half-covered in moss. Next to him, a cheerful woman (Brenda) tries to sell him a tacky amulet from a velvet tray, while a stern official (Mr. Pribadi) in thick glasses consults a ridiculously oversized clipboard. The man is holding a tiny, unassuming bottle of tap water as if it's a magic potion. The overall style should be whimsical, slightly absurd, and reminiscent of a slightly mundane bureaucratic nightmare meeting mild peril."

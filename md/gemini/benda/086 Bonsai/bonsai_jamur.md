@@ -1,0 +1,38 @@
+# Seni Miniatur dan Misteri Miselium
+
+## Sebuah Pagi yang Tidak Biasa di Antara Dahan Ranting
+
+Agus Salim memandang mahakarya miniaturnya, sebuah bonsai Juniperus yang diberi nama—setelah melalui pertimbangan filosofis mendalam selama tiga setengah menit—Siril. Siril bukanlah sekadar pohon kerdil; ia adalah perwujudan dedikasi Agus selama lima belas tahun, simbol perjuangannya melawan entropi universal yang tak henti-hentinya berusaha membuat segala sesuatu menjadi sedikit lebih acak dan, terus terang, kurang tertata. Hari ini adalah hari besar. Bukan hari besar seperti penemuan obat penyembuh kebotakan atau kontak pertama dengan peradaban ekstraterestrial (meskipun Agus diam-diam berharap keduanya segera terjadi), melainkan hari penilaian awal untuk Kontes Bonsai Tahunan Tingkat Kecamatan. Dan Siril, menurut perhitungan Agus yang sangat presisi (melibatkan jangka sorong, aplikasi pengukur kelembaban daun, dan firasat), siap untuk menang.
+
+Namun, pagi itu, alam semesta memutuskan untuk menyuntikkan sedikit humor absurd ke dalam rutinitas Agus yang terstruktur rapi. Tepat di pangkal batang Siril yang kokoh, di antara hamparan lumut hijau zamrud yang dirawat dengan pinset dan kesabaran seorang santo, tumbuh sesuatu yang jelas-jelas *bukan* lumut. Sesuatu itu berbentuk payung kecil berwarna biru elektrik yang berdenyut lembut, seolah sedang mendengarkan musik tekno yang hanya bisa didengar oleh organisme bersel satu. Itu adalah jamur. Jamur yang sangat, sangat biru. Dan jelas tidak ada dalam daftar inventaris ekosistem Siril yang disetujui Agus.
+
+Kepala Agus mulai berdenyut, selaras dengan denyutan jamur sialan itu. Jamur! Di Siril! Ini bencana. Ini skandal hortikultura. Pak Harjo, ketua klub bonsai yang menjunjung tinggi tradisi seolah hidupnya bergantung padanya (dan mungkin memang begitu), akan langsung mendiskualifikasi Siril. Jamur, dalam kitab suci bonsai menurut Pak Harjo, setara dengan grafiti di Monas atau menambahkan saus tomat ke rendang. Tidak bisa dimaafkan.
+
+## Operasi Pengangkatan yang Gagal Total
+
+Dengan tekad seorang ahli bedah saraf yang menghadapi kasus rumit, Agus mengambil pinset kesayangannya. Operasi pengangkatan jamur biru harus dilakukan dengan cepat dan senyap. Ia mendekati Siril, menahan napas, dan mencoba mencabut penyusup miselium itu. Gagal. Jamur itu menempel erat seperti perangko pada amplop yang sangat penting dan sudah terlambat dikirim. Agus mencoba lagi, kali ini dengan sedikit lebih banyak tenaga, mengabaikan protes samar dari pergelangan tangannya. Jamur itu hanya berdenyut lebih cepat, seolah menertawakan usahanya.
+
+Pikiran Agus langsung tertuju pada satu tersangka utama: Ibu Puspita, tetangga sebelah rumahnya. Ibu Puspita adalah seorang mikologi amatir (atau mungkin profesional, sulit membedakannya) yang menghabiskan sebagian besar waktunya di kebun belakang, berbicara dengan spora dan menumbuhkan varietas jamur yang warnanya seharusnya tidak ada di alam. Kemarin sore, Agus melihatnya melakukan sesuatu yang tampak mencurigakan dengan tabung reaksi dan alat penyemprot yang tampak seperti senjata sinar dari film fiksi ilmiah murahan. Mungkinkah... mungkinkah ini sabotase jamur?
+
+Agus mengintip melalui celah pagar bambunya. Ibu Puspita sedang menyenandungkan lagu dangdut sambil menyirami koleksi jamur kuping raksasanya. Terlalu tenang. Terlalu damai. Jelas sebuah kedok. Tapi tanpa bukti, Agus tidak bisa berbuat apa-apa. Ia kembali ke Siril, kini menatap jamur biru itu dengan campuran antara kebencian dan keputusasaan yang biasanya hanya diperuntukkan bagi petugas pajak atau kerabat jauh yang datang tanpa pemberitahuan.
+
+Hari penilaian semakin dekat. Jamur biru itu, alih-alih layu dan mati seperti harapan Agus, justru tumbuh sedikit lebih besar dan mulai memancarkan cahaya biru redup yang aneh. Agus mencoba menutupinya dengan kerikil hias, tetapi cahaya itu tetap menembus, membuat Siril tampak seperti pohon Natal disko mini. Ketika Pak Harjo akhirnya datang untuk penilaian awal, Agus berhasil mengalihkan perhatiannya dengan diskusi panjang lebar tentang filosofi pemangkasan Zen sambil secara strategis menempatkan teko teh di depan jamur yang bersinar itu. Pak Harjo, yang lebih tertarik pada simetri dahan daripada potensi iluminasi jamur, tampak tidak menyadari apa pun. Lolos. Untuk sementara.
+
+## Hari Penghakiman dan Wahyu Berbau Aneh
+
+Hari kontes tiba. Perut Agus terasa seperti diaduk oleh pasukan monyet kecil yang hiperaktif. Jamur biru itu kini sebesar koin seratus rupiah lama dan cahayanya cukup terang untuk membaca label komposisi pupuk dalam gelap. Menyembunyikannya sudah tidak mungkin. Dengan bahu terkulai, Agus membawa Siril ke aula kontes, siap menerima nasib terburuk: diskualifikasi, cemoohan, dan mungkin pengucilan seumur hidup dari komunitas bonsai.
+
+Saat ia meletakkan Siril di meja pameran, terjadi sesuatu yang lebih aneh. Jamur itu mulai mengeluarkan aroma. Bukan aroma busuk seperti jamur pada umumnya, melainkan wangi yang kompleks, seperti campuran melati, tanah basah setelah hujan, dan sedikit bau ozon. Aroma itu menarik perhatian. Termasuk perhatian Ibu Puspita, yang kebetulan sedang memamerkan koleksi jamur tiram bioluminesennya di sudut lain aula.
+
+Ibu Puspita mendekat, hidungnya berkedut seperti kelinci yang mencium wortel berkualitas ekspor. Matanya membelalak saat melihat jamur biru di pot Siril. "Astaga, Agus!" serunya, nadanya penuh kekaguman, bukan tuduhan. "Ini kan *Lumina cyaneus*! Spesies yang saya coba kembangkan dari spora langka Pegunungan Cyclops! Pasti terbawa angin ke pot Anda!"
+
+Agus mengerjap. Sabotase? Bukan. Ini adalah... kecelakaan ilmiah?
+
+"Dan lihat," lanjut Ibu Puspita sambil menunjuk Siril dengan antusias, mengabaikan tatapan bingung Agus dan kerumunan yang mulai berkumpul. "Jamur ini hanya tumbuh pada inang dengan kondisi kesehatan *prima*! Ini simbiosis mutualisme yang luar biasa! Jamur ini menyerap polutan mikro dari tanah dan menghasilkan senyawa yang meningkatkan vitalitas pohon! Lihat saja daun Siril, lebih hijau dari biasanya, kan?"
+
+Pak Harjo mendekat, alisnya berkerut membentuk pola yang rumit. Ia mengendus jamur itu dengan hati-hati. Ia memeriksa daun Siril. Ia bergumam tentang tradisi, aturan, dan penyimpangan yang tidak dapat ditoleransi. Namun, bahkan dia tidak bisa menyangkal bahwa Siril, terlepas dari (atau mungkin karena) penumpang birunya yang bersinar, tampak luar biasa sehat dan hidup. Ada energi baru pada pohon tua itu.
+
+Pada akhirnya, Siril tidak memenangkan hadiah utama. Pak Harjo, sambil menghela napas panjang yang terdengar seperti katup uap lokomotif tua, memberikan gelar itu pada pohon pinus yang sangat tradisional dan, harus diakui, sedikit membosankan. Namun, Siril dan jamur birunya dianugerahi penghargaan khusus yang baru diciptakan saat itu juga: "Penghargaan Simbiosis Inovatif Paling Mengejutkan". Agus, yang masih agak bingung, menerima plakat kecil itu. Ia melirik Ibu Puspita yang tersenyum lebar, lalu pada Siril dan jamur birunya yang berdenyut puas. Mungkin, pikirnya, sedikit kekacauan miselium bukanlah akhir dari dunia. Mungkin itu hanyalah awal dari sesuatu yang... menarik. Dan jelas lebih berwarna.
+
+---
+**Illustration:** "A man in a slightly-too-tight gardening apron stares in horror at a tiny, electric-blue, faintly glowing mushroom growing at the base of his meticulously groomed bonsai tree. Next door, visible over a bamboo fence, a cheerful woman wearing large spectacles is spraying mysterious purple gas from a bizarre contraption onto giant ear mushrooms. The overall style is quirky, detailed, and slightly absurd."

@@ -1,0 +1,42 @@
+# Misteri Manggis Bersisik Emas
+
+## Di Mana Buah Tumbuh dan Rumor Berakar
+
+Kebun buah Pak Bronto adalah sebuah anomali geografis dan agrikultural. Terletak di lembah kecil yang secara geologis seharusnya tidak subur, kebun ini justru menghasilkan buah-buahan dengan kualitas dan kuantitas yang membuat iri Departemen Pertanian tingkat kabupaten hingga provinsi – jika saja mereka tahu keberadaannya, yang mana tidak, karena Pak Bronto adalah penganut paham "semakin sedikit birokrasi tahu, semakin bulat buah manggis saya". Pohon-pohonnya, mulai dari rambutan yang merahnya seperti bibir aktris film noir hingga durian yang aromanya bisa membuat pemandu wisata berpengalaman mempertanyakan pilihan karirnya, tumbuh subur dengan cara yang hampir mencurigakan.
+
+Anehnya, meskipun buah-buahnya tampak seperti hasil rekayasa genetika dewa-dewi panen yang sedang iseng, kebun ini relatif aman dari tangan-tangan jahil. Pencurian buah, momok bagi petani mana pun, hampir tidak ada. Alasannya? Rumor. Rumor yang beredar dengan kecepatan melebihi traktor tercepat di desa, yang menyatakan bahwa kebun Pak Bronto dijaga. Bukan oleh anjing galak atau satpam berkumis tebal, melainkan oleh sesuatu yang jauh lebih... bersisik. Sesuatu yang, menurut Bu Retno (sumber utama gosip desa yang akurasinya setara ramalan cuaca berbasis lemparan koin), adalah seekor naga. Naga sungguhan. Yang mungkin saja.
+
+"Saya lihat sendiri!" seru Bu Retno pada suatu sore di warung kopi Pak Gimin, sambil menunjuk ke arah lembah dengan dramatis, nyaris menumpahkan kopi jahenya. "Matanya merah menyala seperti lampu rem truk tronton, sisiknya berkilau seperti tumpahan oli di genangan air hujan, dan napasnya... baunya seperti kaus kaki basah yang difermentasi!" Deskripsi ini, meskipun spesifik secara aneh, cukup untuk membuat calon pencuri berpikir dua kali, atau setidaknya membawa penyegar napas ekstra.
+
+## Komite Penyelidikan Fenomena Reptil Ambigu
+
+Berita tentang 'Naga Kebun Bronto' akhirnya sampai ke telinga Profesor Alif Batasa, seorang pensiunan dosen botani yang kini mendedikasikan hidupnya untuk membuktikan bahwa segala sesuatu di dunia, termasuk cinta sejati dan rasa kecewa saat salah beli lotre, dapat dijelaskan dengan rumus kimia kompleks yang melibatkan klorofil dan fotosintesis. Profesor Alif, dengan kacamata setebal dasar botol kecap dan antusiasme yang biasanya hanya diperuntukkan bagi penemuan spesies jamur baru, memutuskan untuk melakukan investigasi ilmiah.
+
+"Nonsens!" katanya pada pertemuan darurat di balai desa yang dihadiri oleh Pak Bronto (yang tampak bosan), Bu Retno (yang tampak bersemangat), dan Badrun (seorang pemuda lokal yang dikenal karena kemampuannya memanjat pohon mangga secepat tupai panik, dan kini tampak pucat). "Secara biologis, eksistensi reptil terbang berukuran masif di ekosistem tropis subtropis seperti ini adalah... tidak mungkin. Kemungkinan besar ini adalah fenomena gas metana spontan yang timbul dari dekomposisi biomassa organik, mungkin kompos durian Pak Bronto, yang mengalami ionisasi atmosferis saat terjadi inversi suhu lokal, menciptakan ilusi optik menyerupai... yah, apa pun yang imajinasi kolektif Anda proyeksikan." Penjelasan ini disambut dengan keheningan yang sama bingungnya seperti saat seseorang mencoba merakit perabotan IKEA tanpa instruksi.
+
+Pak Bronto sendiri memiliki pandangan yang lebih pragmatis. "Naga atau bukan," gumamnya, "yang penting manggis saya aman." Diam-diam, ia sedikit menikmati status legendaris kebunnya. Ia bahkan pernah mempertimbangkan memasang lampu sorot merah di malam hari, tapi urung karena tagihan listriknya pasti akan lebih menakutkan daripada naga mana pun.
+
+Investigasi Profesor Alif menghasilkan serangkaian penemuan yang membingungkan. Jejak kaki besar ditemukan, yang setelah analisis mendalam, ternyata cocok dengan sepatu bot Pak Bronto ukuran 47 yang dibelinya saat diskon besar-besaran ("Agak kebesaran, tapi murah," akunya). 'Sisik emas' yang ditemukan Bu Retno di dekat pohon rambutan ternyata adalah bungkus permen cokelat impor murah. Versi saksi mata pun semakin beragam (efek Rashomon versi agrikultural): ada yang bilang naganya punya sayap seperti kelelawar raksasa, ada yang bilang lebih mirip ulat bulu obesitas, dan seorang anak kecil bersumpah baunya seperti brokoli rebus. Satu-satunya konsensus adalah bahwa *sesuatu* yang aneh memang ada di sana.
+
+## Malam Penuh Unggas dan Pipa Bocor
+
+Puncak penyelidikan terjadi pada suatu malam Jumat Kliwon, bukan karena alasan mistis, tapi karena itu satu-satunya malam Profesor Alif tidak ada jadwal menonton ulang serial dokumenter alam favoritnya. Berbekal senter, jaring penangkap kupu-kupu (milik Profesor Alif, "untuk sampel atmosfer," katanya), dan keberanian yang dipinjam dari beberapa gelas tuak (kontribusi Badrun), tim kecil yang terdiri dari Profesor Alif, Pak Bronto, Badrun yang gemetaran, dan beberapa sukarelawan desa, menyelinap ke dalam kebun.
+
+Suasana tegang. Suara jangkrik terdengar seperti gergaji mesin. Setiap desiran daun membuat Badrun melompat. Tiba-tiba, dari arah rumpun manggis tergelap, terdengar suara geraman rendah yang aneh, diikuti kilatan... sesuatu. Bukan merah menyala, lebih seperti kilatan hitam pekat yang menyerap cahaya. Lalu suara mengepak samar.
+
+"Itu dia!" bisik Bu Retno dari pinggir kebun (dia menolak masuk lebih jauh, dengan alasan "alergi sisik naga").
+
+Profesor Alif menyalakan senter terkuatnya, sinarnya menembus kegelapan. Kepanikan hampir pecah saat sesosok bayangan besar bergerak di dahan pohon manggis. Namun, saat cahaya menyorot tepat, 'naga' itu terungkap. Ia memang besar, hitam legam, dan memiliki tatapan yang bisa membekukan darah... jika Anda adalah seekor cacing tanah. Itu adalah seekor Ayam Cemani jantan super jumbo milik Haji Sobirin dari desa sebelah, yang rupanya menemukan tempat bersarang nyaman di antara buah manggis ranum. Ayam itu mendengkur – suara yang disalahartikan sebagai geraman – mungkin karena kekenyangan makan serangga malam. Kilatan hitam tadi? Hanya bulunya yang legam memantulkan cahaya bulan secara aneh.
+
+Dan suara napas seperti kaus kaki basah? Ternyata berasal dari pipa irigasi tua Pak Bronto yang bocor di dekatnya, mengeluarkan bunyi desisan basah dan bau lumut yang khas setiap kali tekanan air naik.
+
+## Status Quo yang Lebih Berbulu
+
+Kenyataan sering kali jauh lebih membosankan daripada fantasi, atau dalam kasus ini, lebih berbulu. Ayam Cemani itu dikembalikan ke Haji Sobirin (setelah negosiasi alot yang melibatkan pertukaran beberapa kilogram manggis kualitas super). Pipa irigasi diperbaiki seadanya oleh Pak Bronto. Profesor Alif mulai merancang makalah baru berjudul "Dispersi Akustik Nokturnal pada Sistem Irigasi Usang dan Korelasinya dengan Persepsi Fenomena Kriptozoologi Avian di Lingkungan Pedesaan".
+
+Namun, legenda Naga Kebun Bronto tidak mati begitu saja. Ia hanya bermetamorfosis. Kini, penduduk desa berbisik tentang 'Ayam Naga Hitam Penjaga Manggis', unggas mistis yang melindungi kebun dengan kekuatan gelapnya. Bu Retno bersikeras ayam itu hanyalah penyamaran, naga aslinya masih di sana, menunggu. Badrun masih bermimpi buruk dikejar ayam raksasa.
+
+Pak Bronto? Ia hanya tersenyum, mengganti plang lama "Dilarang Mencuri" dengan yang baru: "PERHATIAN: Kebun Ini Diawasi oleh Unggas dengan Masalah Manajemen Amarah dan Kemungkinan Kekuatan Supernatural. Risiko Tanggung Sendiri." Anehnya, itu bekerja lebih baik. Kebunnya tetap menjadi tempat buah tumbuh subur dan rumor berakar lebih dalam lagi, membuktikan bahwa terkadang, kesalahpahaman kolektif adalah sistem keamanan terbaik yang bisa dibeli (atau tidak dibeli) oleh uang. Dan di suatu tempat di lembah itu, mungkin saja, seekor ayam hitam legam sedang mendengkur puas di sarang barunya, tidak menyadari reputasi mengerikan yang baru saja ia sandang. Atau mungkin ia tahu. Siapa yang bisa benar-benar memahami pikiran seekor unggas super jumbo?
+
+---
+**Illustration:** "A ridiculously oversized, glossy black Cemani chicken perched menacingly on a branch laden with plump purple mangosteens in a lush orchard at night. Its eyes have a faint, almost intelligent gleam under a flashlight beam held by a terrified-looking man (Badrun) hiding behind a pragmatic-looking farmer (Pak Bronto). Nearby, a nerdy professor-type (Profesor Alif) is excitedly examining a leaky, mossy irrigation pipe with a magnifying glass, oblivious to the giant chicken. In the background, a woman (Bu Retno) peers dramatically from behind a tree, pointing accusingly at the chicken."

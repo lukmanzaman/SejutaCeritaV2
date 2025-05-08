@@ -1,0 +1,48 @@
+# Kejayaan Kecoa dan Kebingungan Abadi
+
+## Perihal Kompetisi yang Sebaiknya Tidak Ada
+
+Bambang Purbakala menatap formulir pendaftaran dengan ekspresi yang, jika bisa diawetkan, mungkin akan memenangkan hadiah utama dalam kategori "Kebingungan Eksistensial Tingkat Menengah". Formulir itu menjanjikan partisipasi dalam acara bergengsi: Kompetisi Tahunan ke-73 Pengawetan Ekspresi Wajah Paling Membingungkan. Bagaimana formulir ini bisa berakhir di tumpukan tagihan listrik dan brosur pijat refleksi di mejanya adalah misteri yang mungkin hanya bisa dipecahkan oleh detektif yang sangat bosan atau fisikawan kuantum yang sedang cuti.
+
+Masalahnya, Bambang sama sekali tidak tahu menahu tentang seni pengawetan, apalagi pengawetan ekspresi wajah yang membingungkan. Keahlian terdekat yang dimilikinya adalah kemampuannya mengawetkan sisa roti tawar di kulkas hingga mencapai tahap evolusi baru yang menarik bagi para ahli mikologi. Namun, ada catatan kecil di bagian bawah formulir, ditulis dengan tulisan tangan yang panik: "Bambang, ini kesempatan emas! Jangan sampai lolos! Ttd, Dirimu dari Masa Depan (yang sedikit menyesal tapi optimis)." Bambang tidak ingat pernah menulis catatan itu, tapi ia juga sering lupa di mana menaruh kunci motornya sendiri, jadi kemungkinan itu tetap terbuka.
+
+Maka, dengan keraguan yang lebih besar dari utang negara kecil, Bambang mendapati dirinya berdiri di depan gerbang Institut Riset Kelupaan Permanen (atau IRKP), tempat kompetisi akan digelar. Bangunan itu sendiri tampak seperti hasil persilangan yang tidak bahagia antara bunker Perang Dingin dan toko furnitur murah yang bangkrut. Catnya mengelupas dengan pola yang membingungkan, seolah mencoba mengekspresikan sesuatu yang tak terkatakan tentang kondisi anggaran institut.
+
+## Seni Mengawetkan Apa yang Tidak Bisa Dipahami
+
+Di dalam, suasana terasa seperti perpustakaan yang sedang mengadakan pesta kejutan untuk Schrödinger, dan tidak yakin apakah tamunya hidup atau mati. Udara berbau samar formalin, debu buku, dan ambisi yang dipertanyakan. Para peserta lain, sekumpulan individu yang tampak seperti baru saja keluar dari novel surealis yang ditulis oleh komputer mabuk, sibuk mempersiapkan spesimen mereka.
+
+Bambang mengintip ke meja sebelah. Seorang wanita dengan kacamata tebal dan rambut disanggul menyerupai sarang burung gereja yang kelebihan muatan, bernama Desidéria Termos, sedang memoles toples berisi seekor musang. Musang itu, meskipun jelas sudah tidak bernyawa, memiliki ekspresi yang luar biasa kompleks: campuran antara kemarahan karena baru saja kehilangan argumen filosofis dan kepuasan karena mengingat di mana ia menyembunyikan kacang terakhirnya. "Ini adalah 'Paradoks Musang'," bisik Desidéria dengan bangga kepada siapa saja yang tidak cukup cepat menghindar. "Menangkap momen tepat sebelum pencerahan, atau mungkin tepat sesudah salah belok di jalan tol."
+
+Kompetisi dibuka oleh Profesor Agastya Tremolo, direktur IRKP, seorang pria dengan kumis yang tampaknya memiliki kehidupan dan pendapatnya sendiri. Ia berbicara selama dua puluh menit penuh tentang "imperatif moral untuk mengabadikan ambiguitas fana dalam medium yang permanen," sebuah kalimat yang membuat sebagian besar hadirin mengangguk-angguk sambil diam-diam bertanya-tanya apakah sudah waktunya makan siang. Peraturan utama, seperti yang dijelaskan Profesor Tremolo dengan antusiasme seseorang yang baru saja menemukan jenis jamur baru di sepatunya, adalah bahwa spesimen harus menampilkan "setidaknya tiga emosi kontradiktif secara bersamaan, ditambah sedikit rasa ingin tahu tentang tren harga komoditas agrikultural minor."
+
+Panik mulai merayapi Bambang seperti lumut di dinding kamar mandi. Dia tidak punya spesimen. Dia tidak punya keahlian. Satu-satunya hal yang dimilikinya adalah formulir pendaftaran misterius dan rasa bingung yang semakin menjadi-jadi. Dalam keputusasaan, ia berlari ke toilet, berharap menemukan inspirasi di antara ubin retak dan dispenser sabun yang kosong. Di sana, di sudut dekat tempat sampah, tergeletak seekor ikan mas koki yang tampak sangat, sangat bosan dengan kematiannya. Mungkin bekas hewan peliharaan petugas kebersihan yang bernasib malang.
+
+Ide gila muncul. Bambang mengambil ikan mas itu (dengan sangat hati-hati, menggunakan tisu toilet berlapis-lapis), membawanya kembali ke mejanya, dan mulai bekerja. Dengan sumber daya terbatas (lem kertas, selotip, dan sisa kopi paginya sebagai 'larutan pengawet alternatif'), ia mencoba 'memahat' ekspresi ikan mas itu. Hasilnya? Sulit digambarkan. Ikan itu tampak seperti baru saja diberi tahu bahwa seluruh hidupnya adalah simulasi komputer yang dijalankan oleh seekor hamster, dan hamster itu baru saja menginjak tombol *delete*. Kebingungan? Pasti. Tiga emosi kontradiktif? Mungkin. Rasa ingin tahu tentang harga telur puyuh? Siapa tahu apa yang dipikirkan ikan mas koki yang sudah mati dan dilem?
+
+## Ketika Ikan Mas Bertanya Tentang Selai Nanas
+
+Penjurian dipimpin oleh Ibu Ratna Menganga, seorang wanita paruh baya yang ekspresi wajahnya sendiri tampak diawetkan dalam keadaan "terkejut permanen karena harga cabai". Beliau berkeliling dengan tatapan kritis, kadang-kadang menusuk spesimen dengan jarinya (tindakan yang membuat beberapa peserta hampir pingsan).
+
+Ketika tiba giliran spesimen Desidéria Termos, si "Paradoks Musang", terjadi insiden kecil. Mungkin karena kombinasi formalin dan ambisi Desidéria yang meluap-luap, toples itu mulai mengeluarkan gelembung-gelembung berwarna ungu dan berbau seperti kaus kaki basah yang dilupakan di bawah tempat tidur selama sebulan. Kepanikan ringan menyebar. Seseorang berteriak, "Musangnya berpikir!" yang tentu saja tidak benar, tapi cukup untuk membuat suasana semakin absurd.
+
+Di tengah kekacauan itu, Ibu Ratna Menganga, yang kacamatanya terlepas saat mencoba menghindari gelembung ungu, tersandung dan hampir jatuh ke meja Bambang. Matanya yang sekarang tidak fokus tertuju pada ikan mas koki yang diawetkan dengan buruk. Tanpa kacamatanya, detail mengerikan dari lem kertas dan noda kopi menjadi kabur, menyisakan hanya kesan ekspresi yang benar-benar tidak bisa dipahami.
+
+"Ini!" seru Ibu Ratna, suaranya bergetar karena penemuan (atau mungkin karena hampir jatuh). Tangannya menunjuk ke arah ikan mas itu. "Ini dia! Ekspresi kebingungan murni yang begitu mendalam! Ia seolah mempertanyakan fondasi realitas itu sendiri! Apakah selai nanas benar-benar ada, atau hanya konstruksi sosial yang dipaksakan oleh industri sarapan global? Jenius! Sungguh jenius!"
+
+Ruangan menjadi sunyi. Semua mata tertuju pada ikan mas koki Bambang. Profesor Tremolo mendekat, mengamati ikan itu dengan saksama melalui kaca pembesar seukuran piring makan. "Luar biasa," gumamnya. "Tingkat kebingungan yang belum pernah saya lihat sejak mahasiswa saya mencoba menjelaskan tesisnya tentang fisika kuantum menggunakan boneka jari."
+
+## Sebuah Medali yang Mungkin Menggigit
+
+Dan begitulah, secara resmi dan dengan banyak kebingungan di pihak semua orang (terutama Bambang), Bambang Purbakala dinyatakan sebagai pemenang Kompetisi Tahunan ke-73 Pengawetan Ekspresi Wajah Paling Membingungkan.
+
+Hadiahnya diserahkan langsung oleh Profesor Tremolo. Bukan piala emas atau cek raksasa. Hadiahnya adalah Medali Emas Kebingungan Abadi. Medali itu, seperti yang bisa diduga dari acara seaneh ini, bukanlah medali biasa. Itu adalah sebuah bongkahan resin akrilik bening seukuran kepalan tangan. Di dalamnya, terperangkap untuk selamanya, adalah seekor kecoa albino raksasa yang langka. Kecoa itu diawetkan dengan sempurna, kecuali antenanya yang telah dibentuk dengan hati-hati (atau mungkin tidak sengaja) menyerupai dua tanda tanya besar. Benda mengerikan ini digantung pada pita leher yang terbuat dari sesuatu yang sangat mirip dengan kain lap bekas laboratorium.
+
+"Selamat, Nak," kata Profesor Tremolo, menepuk pundak Bambang dengan antusiasme yang sedikit berlebihan. "Kebingunganmu, yang secara brilian tersalurkan melalui medium ikan mas koki itu, akan menjadi legenda! Medali ini adalah simbol pencapaian tertinggimu."
+
+Bambang menerima medali kecoa itu. Beratnya terasa aneh di tangannya. Ia menatap kecoa di dalam resin, dan kecoa itu seolah balas menatapnya dengan tatapan kosong yang membingungkan. Ekspresi wajah Bambang sendiri saat itu mungkin bisa memenangkan kompetisi tahun depan tanpa perlu diawetkan.
+
+Saat berjalan pulang, dengan medali kecoa berayun-ayun canggung di lehernya, Bambang Purbakala merenungkan hari itu. Apakah ini takdir? Kebetulan kosmik? Atau hanya hasil dari serangkaian keputusan buruk yang dimulai dengan formulir pendaftaran misterius? Ia tidak tahu. Satu hal yang pasti, ia sekarang memiliki medali yang mungkin perlu diberi makan sesekali dan cerita yang terlalu aneh untuk diceritakan kepada siapa pun. Pertanyaan terbesarnya sekarang bukanlah tentang selai nanas, tetapi apakah medali kecoanya akan cocok digantung di sebelah tagihan listriknya.
+
+---
+**Illustration:** "A comically bewildered man wearing a slightly-too-small lab coat stands on a makeshift podium made of stacked encyclopedias. Around his neck hangs a large, clunky acrylic medal containing a giant, preserved white cockroach with antennae shaped like question marks. He holds a jar with a very poorly preserved goldfish inside, which has a hilariously confused expression seemingly drawn on with marker pen. Eccentric, oddly dressed people clap politely in the background, inside a cluttered, dimly lit laboratory that looks like it hasn't been cleaned since the invention of the beaker. One old lady judge with thick glasses peers intently at the goldfish, looking deeply impressed."

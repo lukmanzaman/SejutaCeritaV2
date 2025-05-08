@@ -1,0 +1,80 @@
+# Misteri Kerikil Bernyanyi di Malam Oranye
+
+Kampung Kembang Goyang biasanya tenang, bahkan cenderung membosankan, kecuali untuk kompetisi sengit tahunan memperebutkan gelar "Tanaman Hias Paling Filosofis". Namun, setiap tanggal 31 Oktober, ketenangan itu sedikit terusik oleh kelakuan aneh Jalan Setapak Kenanga. Jalan setapak yang sehari-hari hanya berupa tanah dipadatkan dan kerikil acak ini, entah kenapa, memutuskan untuk menjadi pusat perhatian dengan cara yang paling ganjil dan, sejujurnya, agak mengganggu jadwal minum teh sore warga.
+
+## Malam Ketika Aspal Berbisik Manja
+
+Jalan Setapak Kenanga bukanlah jalan setapak biasa, setidaknya tidak pada malam Halloween. Jika di hari biasa ia hanyalah lintasan sepanjang lima puluh meter yang menghubungkan warung Bu Retno dengan pos ronda yang jarang difungsikan (lebih sering jadi tempat kucing kampung menggelar rapat internal), maka di malam keramat itu, ia bertransformasi. Transformasinya tidak spektakuler seperti di film-film murahan produksi "Sinema Kaki Lima". Tidak ada api biru atau gerbang ke dimensi lain yang dipenuhi makhluk bertentakel dengan selera humor buruk. Tidak. Jalan Setapak Kenanga jauh lebih subtil dan, karenanya, jauh lebih membingungkan.
+
+Dimulai tepat saat matahari terbenam, ketika langit mulai memajang gradasi warna oranye keunguan yang mengingatkan pada memar di buah mangga terlalu matang, kerikil-kerikil di jalan setapak itu mulai bergetar lembut. Getaran ini menghasilkan dengungan rendah, mirip suara lemari es tua yang sedang merenungi masa lalunya. Tak lama kemudian, dengungan itu akan bermodulasi menjadi alunan musik polka yang samar-samar, seolah dimainkan oleh orkes tikus tanah yang kurang latihan. Anehnya, sumber suara itu tidak pernah bisa ditemukan. Beberapa pemuda iseng pernah mencoba menggali, berharap menemukan pemutar kaset antik atau mungkin artefak peradaban yang hilang dengan selera musik aneh, tapi hasilnya nihil. Jalan setapak itu tetaplah tanah dan kerikil, hanya saja kini ia *bermusik*.
+
+Pak Blontang, sesepuh kampung yang janggutnya lebih terawat daripada taman balai desa, selalu menjadi orang pertama yang menggerutu. "Ah, mulai lagi dia," gumamnya setiap tahun dari teras rumahnya yang menghadap langsung ke jalan setapak laknat itu. "Seperti tidak ada genre musik lain saja. Kenapa harus polka? Kenapa bukan keroncong atau minimal musik relaksasi spa?" Pak Blontang adalah penganut paham pragmatisme ekstrem. Baginya, jalan setapak yang berpolka ria ini hanyalah bentuk gangguan properti minor, setara dengan lumut yang tumbuh terlalu subur atau tetangga yang menjemur pakaian dalam dengan warna terlalu mencolok.
+
+Selain musik polka, Jalan Setapak Kenanga juga punya kebiasaan lain: menata ulang kerikilnya sendiri. Bukan menjadi pola geometris indah atau pesan misterius, melainkan bentuk-bentuk ambigu yang memicu perdebatan. Kadang terlihat seperti profil samping seekor kapibara yang sedang mempertimbangkan pilihan hidupnya, di lain waktu menyerupai peta rute KRL Jabodetabek yang digambar oleh anak TK dengan krayon patah. Tidak ada yang tahu pasti apa maksudnya, dan mungkin memang tidak ada maksud apa-apa. Mungkin jalan setapak itu hanya sedang iseng, seperti kita yang suka menggambar asal di kertas saat rapat yang membosankan.
+
+## Fenomena Permen Keras Kedaluwarsa
+
+Reaksi warga Kampung Kembang Goyang terhadap fenomena tahunan ini beragam, namun semuanya dilandasi oleh kepasrahan yang hampir meditatif. Bu Retno, pemilik warung, adalah yang paling vokal menyuarakan ketidaksenangannya, tapi bukan karena aspek supranaturalnya. "Ini lihat!" keluhnya sambil menunjuk noda samar berwarna pelangi di salah satu daster batik jemurannya. "Kena pantulan cahaya aneh dari jalan itu semalam. Disikat tidak hilang, direndam pemutih malah jadi tambah belang. Ini pasti konspirasi produsen deterjen!"
+
+Anak-anak kampung, tentu saja, melihatnya sebagai peluang. Terinspirasi tradisi impor "trik atau traktir" yang mereka lihat di serial televisi sulih suara berkualitas rendah, mereka mencoba mendekati jalan setapak itu dengan kantong plastik di tangan. "Permen atau ku usili!" teriak salah satu bocah bernama Ujang Kribo, sambil mengancam akan mencabuti rumput liar di pinggir jalan setapak. Jalan setapak itu, seolah mengerti (atau mungkin hanya kebetulan), merespons dengan cara yang unik. Tiba-tiba, dari sela-sela kerikil, muncul beberapa butir permen. Bukan cokelat mahal atau permen jeli aneka rasa, melainkan permen keras merek "Gula Batu Cap Badak Ngamuk" yang jelas-jelas sudah melewati tanggal kedaluwarsa setidaknya lima tahun lalu. Kerasnya bukan main, lebih cocok digunakan sebagai pemberat kertas atau amunisi ketapel daripada dikonsumsi.
+
+"Lagi-lagi permen ini," keluh Ujang Kribo sambil membuang permen itu ke selokan. "Tahun lalu juga begini. Rasanya seperti kapur campur nostalgia pahit." Misteri permen kedaluwarsa ini menambah daftar keanehan Jalan Setapak Kenanga. Dari mana datangnya? Apakah jalan setapak ini memiliki akses rahasia ke gudang pabrik permen yang sudah bangkrut?
+
+Selain itu, ada efek samping lain yang lebih subtil bagi mereka yang berlama-lama berdiri atau melintasi jalan setapak saat ia sedang "aktif". Orang-orang melaporkan keinginan mendadak dan tak tertahankan untuk mengonsumsi *licorice*, khususnya jenis yang hitam dan rasanya paling mirip ban dalam bekas. Mengingat *licorice* bukanlah jajanan populer di Kampung Kembang Goyang (atau di Indonesia pada umumnya), fenomena ini dianggap sangat ganjil. Pak Blontang pernah mencoba berdiri di sana selama sepuluh menit penuh hanya untuk membuktikan bahwa itu omong kosong, namun kemudian terlihat buru-buru mengayuh sepeda ke kota kecamatan, mencari toko impor yang mungkin menjual akar manis aneh itu. Ia kembali dengan tangan hampa dan wajah masam, menyalahkan "globalisasi yang tidak merata".
+
+Di tengah kebingungan ini, Pak Blontang terlihat sibuk di garasi rumahnya. Bukan memperbaiki motor tuanya, melainkan memoles sesuatu yang tampak seperti gagang sapu panjang yang ujungnya dipasangi bola disko pecah. "Ini Sapu Anti-Lumut Gemerlap edisi terbatas," jelasnya kepada tetangga yang penasaran. "Warisan kakek buyut saya, seorang DJ paruh waktu dan ahli pertamanan. Katanya ampuh untuk masalah-masalah permukaan yang membandel." Entah mengapa ia merasa sapu disko itu relevan dengan jalan setapak berpolka, tapi di Kampung Kembang Goyang, logika seringkali mengambil cuti panjang.
+
+## Teori Konspirasi Seputar Alas Kaki
+
+Ketidakjelasan asal-usul dan tujuan kelakuan Jalan Setapak Kenanga memicu lahirnya berbagai teori di kalangan warga. Diskusi-diskusi sengit terjadi di warung Bu Retno, seringkali sambil menyeruput kopi yang terlalu manis dan mengomentari bentuk awan.
+
+Kelompok "Tradisionalis Mistis", yang dipimpin oleh Mbah Karso (yang mengklaim pernah berbincang dengan pohon nangka di belakang rumahnya), percaya bahwa jalan setapak itu dirasuki arwah penari polka asal Eropa Timur yang tersesat saat tur dunia pada abad ke-19 dan meninggal karena tersedak permen keras. "Musiknya itu jeritan jiwanya yang rindu kampung halaman!" seru Mbah Karso, yang langsung dibantah oleh kelompok lain.
+
+Kelompok "Tekno-Skeptis", yang anggotanya kebanyakan pemuda yang baru belajar coding dari tutorial daring gratis, menduga ada semacam instalasi seni interaktif bawah tanah yang gagal atau proyek rahasia pemerintah yang melibatkan frekuensi audio rendah untuk mengendalikan populasi walang sangit. "Pasti ada kabelnya di suatu tempat," ujar Dodo Elektron, sambil mengacungkan ponselnya yang layarnya retak seribu. "Atau mungkin ini teknologi alien yang menyamar jadi jalan setapak. Mereka sedang mempelajari respons kita terhadap polka dan permen kedaluwarsa."
+
+Ada pula teori yang lebih pragmatis, namun tak kalah absurd. Beberapa ibu-ibu mencurigai ini adalah ulah "Dunia Ceria Separuh Hati", taman bermain yang terletak di pinggir desa dan terkenal karena wahana komidi putarnya yang hanya berputar tiga perempat lingkaran sebelum macet. "Mungkin ini cara mereka promosi Halloween," usul Bu Retno. "Membuat jalanan aneh supaya orang penasaran lalu mampir ke taman bermain mereka yang sepi itu." Teori ini agak lemah, mengingat taman bermain itu sendiri lebih sering tutup daripada buka karena kekurangan pengunjung dan kelebihan masalah teknis.
+
+Pak Blontang menolak semua teori itu. Baginya, ini masalah kebersihan dan ketertiban. "Jalan setapak itu cuma kurang disapu," tegasnya. "Mungkin ada jamur jenis baru yang halusinogenik atau lumut yang bisa beresonansi dengan frekuensi tertentu. Solusinya sederhana: pembersihan menyeluruh!" Argumennya seringkali diakhiri dengan petuah tentang pentingnya memilih alas kaki yang tepat saat melintasi permukaan yang tidak stabil secara musikal. "Sandal jepit adalah pilihan bijak. Sepatu hak tinggi? Itu cari penyakit namanya."
+
+Narasinya, kalau boleh jujur, terasa sedikit memihak pada pandangan Pak Blontang yang terlalu menyederhanakan masalah. Mungkin karena fokus pada detail-detail remeh seperti jenis kerikil (andesit beku atau sekadar batuan sedimen biasa?) atau analisis statistik kemungkinan acak pembentukan pola kapibara terasa lebih 'ilmiah' dan menenangkan daripada mengakui bahwa sebuah jalan setapak bisa punya selera musik dan hobi membagikan permen basi.
+
+## Operasi Sapu Gemerlap
+
+Malam Halloween berikutnya datang lagi, membawa serta aroma khas tanah basah, bunga kenanga yang mekar terlalu antusias, dan tentu saja, alunan polka samar dari Jalan Setapak Kenanga. Kali ini, Pak Blontang sudah siap. Dengan tekad baja dan Sapu Anti-Lumut Gemerlap tergenggam erat, ia melangkah menuju pusat keanehan tersebut.
+
+"Sudah cukup main-mainnya, wahai permukaan pejalan kaki!" seru Pak Blontang dengan nada yang biasa ia gunakan saat menegur anak-anak yang bermain layangan terlalu dekat kabel listrik. Ia mulai menyapukan bola disko di ujung sapunya ke permukaan jalan setapak.
+
+Awalnya tidak terjadi apa-apa. Musik polka terus mengalun, kerikil-kerikil bergetar lembut. Namun, ketika sapuan Pak Blontang menjadi lebih bertenaga, jalan setapak itu seolah merespons. Musik polka tiba-tiba menjadi lebih keras, temponya lebih cepat, hampir hingar-bingar. Beberapa kerikil melompat kecil, seolah terganggu tidurnya. Lalu, sesuatu yang lengket dan tak terlihat menempel di bulu-bulu (atau pecahan kaca?) sapu disko itu. Rasanya seperti permen karet bekas yang sudah kehilangan rasa manisnya namun tidak kehilangan daya rekatnya.
+
+"Aha! Kena kau!" seru Pak Blontang, mengira ia berhasil mengangkat 'sumber masalah'. Tapi sapunya malah semakin lengket. Musik polka kini sudah mencapai volume yang membuat jendela rumah Bu Retno bergetar. Beberapa warga mulai keluar rumah, penasaran menyaksikan duel antara seorang pensiunan keras kepala dengan sebidang tanah yang tampaknya memiliki preferensi musik Eropa Timur.
+
+Pak Blontang tidak menyerah. Ia terus menyapu, menggerutu tentang kualitas perekat misterius itu, sambil sesekali mengeluhkan bagaimana musik polka yang terlalu kencang bisa merusak ritme pernapasan dan keseimbangan batin. Jalan setapak itu membalas dengan memunculkan lebih banyak permen kedaluwarsa di sekitar kaki Pak Blontang, seolah mengejek usahanya. Situasi menjadi semakin absurd. Seorang pria tua bersenjatakan sapu disko berusaha 'membersihkan' jalan setapak yang melawan dengan polka dan permen basi.
+
+## Klimaks Polka dan Pencerahan Licorice
+
+Pertarungan aneh itu mencapai puncaknya ketika bulan purnama, yang malam itu tampak luar biasa besar dan oranye seperti labu raksasa yang lupa dipanen, mencapai posisi tertingginya. Cahayanya yang terang menyinari Kampung Kembang Goyang, termasuk Jalan Setapak Kenanga dan Pak Blontang yang masih berjibaku dengan sapunya.
+
+Secara tidak sengaja, Pak Blontang mengangkat Sapu Anti-Lumut Gemerlapnya tinggi-tinggi, mungkin untuk menggaruk punggungnya yang gatal atau sekadar mengambil napas. Cahaya bulan purnama mengenai permukaan bola disko yang pecah itu, memantulkannya ke arah jalan setapak dalam pola cahaya warna-warni yang berkedip-kedip acak.
+
+Untuk sesaat, keajaiban terjadi. Musik polka mendadak berhenti total. Getaran kerikil mereda. Keheningan yang canggung menyelimuti area itu, hanya dipecah oleh suara napas Pak Blontang yang terengah-engah. Jalan setapak itu, seolah bingung atau terpesona oleh kilatan cahaya disko dadakan, tampak 'membeku'.
+
+Lalu, dengan bunyi 'plop' yang lembut dan sopan, sebuah benda kecil terlontar dari tengah jalan setapak dan mendarat tepat di depan kaki Pak Blontang. Bukan permen keras kedaluwarsa. Bukan pula kerikil berbentuk aneh. Melainkan sebungkus cokelat. Bukan cokelat batangan biasa, tapi cokelat *premium* impor berlapis kacang almond utuh, jenis yang harganya bisa untuk membeli pupuk NPK satu karung kecil. Bungkusnya masih utuh, tanggal kedaluwarsanya masih jauh di masa depan.
+
+Bersamaan dengan munculnya cokelat itu, hasrat aneh akan *licorice* yang biasanya menghinggapi orang di sekitar jalan setapak mendadak lenyap, digantikan oleh keinginan kolektif untuk mencicipi cokelat mahal tersebut. Bahkan Pak Blontang sejenak melupakan misinya menyapu jalanan, matanya terpaku pada hadiah tak terduga itu. Cahaya bulan masih memantul dari sapu diskonya, menciptakan suasana yang sureal.
+
+Seolah pertunjukannya sudah selesai, jalan setapak itu perlahan kembali normal. Tidak ada lagi musik, tidak ada getaran, tidak ada permen basi. Hanya jalan setapak biasa yang diterangi cahaya bulan.
+
+## Pagi Setelah Keganjilan Musiman
+
+Keesokan paginya, Jalan Setapak Kenanga kembali menjadi dirinya sendiri: membosankan, penuh kerikil biasa, dan sama sekali tidak musikal. Seolah kejadian semalam hanyalah mimpi kolektif yang disebabkan oleh makan malam yang terlalu pedas. Warga Kampung Kembang Goyang pun kembali ke rutinitas mereka. Bu Retno mengeluhkan tagihan listrik, anak-anak kembali bermain kelereng, dan para bapak mempersiapkan diri untuk rapat RT membahas jadwal ronda yang (lagi-lagi) tidak akan pernah ditepati.
+
+Kejadian semalam dibicarakan sambil lalu, seperti orang membahas cuaca atau harga cabai yang naik turun. Tidak ada yang berusaha mencari penjelasan ilmiah atau mistis lebih lanjut. Jalan setapak itu aneh setahun sekali? Ya sudahlah. Yang penting tahun ini ia memberikan 'hadiah' yang lebih baik dari biasanya.
+
+Cokelat premium itu? Setelah perdebatan singkat mengenai siapa yang paling berhak (apakah Pak Blontang sang 'penakluk', Bu Retno yang propertinya paling terdampak, atau Ujang Kribo yang paling gigih mencoba 'menraktir' jalanan), diputuskan secara mufakat untuk menyimpannya di balai desa sebagai 'Piala Bergilir Jalan Setapak Kenanga'. Ia diletakkan di sebelah piala lomba tanaman hias filosofis tahun lalu (yang dimenangkan oleh kaktus milik Pak Lurah yang bentuknya dianggap melambangkan ketabahan dalam kesendirian).
+
+Pak Blontang sendiri tampak puas, meski ia tidak berhasil 'membersihkan' jalan setapak itu secara permanen. Ia menyimpan kembali Sapu Anti-Lumut Gemerlapnya, mungkin untuk digunakan lagi tahun depan, atau mungkin hanya sebagai pajangan eksentrik di ruang tamu. "Yang penting," katanya sambil menyeruput kopi paginya, "tahun ini tidak ada yang keracunan permen kedaluwarsa. Itu sudah kemajuan."
+
+Dan begitulah, misteri Jalan Setapak Kenanga tetap tak terpecahkan, namun diterima sebagai bagian dari warna-warni kehidupan (atau keabu-abuan, tergantung tingkat kejenuhan warga) di Kampung Kembang Goyang. Mungkin memang tidak semua hal perlu dijelaskan. Kadang, sebuah jalan setapak yang suka polka dan punya persediaan permen basi tak terbatas adalah hal yang normal dalam ketidaknormalannya. Setidaknya, itu lebih menarik daripada sekadar jalan setapak biasa.
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Blontang, awkwardly sweeping a dusty footpath with a bizarre broom topped with a broken disco ball. The footpath subtly glows with faint musical notes floating above it, and several brightly wrapped, obviously expired hard candies are scattered around his feet under the eerie orange glow of a Halloween twilight."

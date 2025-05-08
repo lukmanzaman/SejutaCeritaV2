@@ -1,0 +1,62 @@
+# Arena Senggolan Para Legenda Lembam
+
+## Prolog Mengenai Kelistrikan dan Keputusasaan Ringan
+
+Wahana mobil senggol, atau *bumper cars* bagi mereka yang merasa perlu menyisipkan istilah asing di tengah percakapan sehari-hari seolah itu menambah kadar kecerdasan mereka (padahal seringnya hanya menambah durasi kalimat), adalah sebuah konsep yang secara fundamental aneh. Idenya adalah membayar sejumlah uang yang tidak bisa dibilang kecil untuk mengendarai kendaraan bertenaga listrik yang sengaja dirancang untuk menabrak kendaraan lain, dikemudikan oleh orang asing yang mungkin saja menyimpan dendam kesumat pada spesies manusia secara umum. Semua ini terjadi di dalam arena terbatas yang lantainya dialiri listrik cukup untuk membuat seekor tupai berpikir ulang tentang pilihan karirnya, diiringi musik pop tahun 80-an yang diputar dengan volume memekakkan telinga.
+
+Barnaby Buttercup, seorang pemuda yang nasibnya tampaknya ditentukan oleh kombinasi nama depan yang terlalu ceria dan nama belakang yang mengingatkan pada bunga liar rapuh, adalah operator wahana "Senggol Seru" di Taman Hiburan "Gemerlap Senja". Pekerjaannya melibatkan menukar lembaran uang kusut dengan token plastik, memastikan sabuk pengaman (yang lebih bersifat sugestif daripada fungsional) terpasang, dan sesekali meneriaki anak-anak agar tidak mencoba menjilat lantai arena yang dialiri listrik. Itu adalah eksistensi yang dibangun di atas keputusasaan ringan dan aroma samar karet terbakar. Malam itu, bagaimanapun, akan menjadi sedikit lebih... tidak biasa.
+
+## Kedatangan Rombongan yang Agak Janggal
+
+Semuanya dimulai sekitar pukul sembilan malam, ketika keramaian mulai menipis dan hanya menyisakan pasangan remaja yang terlalu sibuk berpegangan tangan untuk benar-benar menyetir, serta beberapa ayah yang mencoba menghidupkan kembali masa muda mereka dengan menabrak mobil anak-anak mereka sendiri sekeras mungkin. Lalu, mereka datang.
+
+Yang pertama mendekati loket adalah seorang wanita muda dengan rambut hitam legam, riasan mata tebal, dan ekspresi bosan yang seolah-olah telah dipatenkan. Dia mengenakan pakaian serba hitam yang tampak mahal namun sengaja disobek di beberapa bagian strategis. Yang membuatnya sedikit keluar dari pakem *goth* standar adalah sepasang tonjolan kecil yang samar-samar terlihat di dahinya, tertutup poni tebal, dan cara jalannya yang sedikit... melompat-lompat, seolah-olah dia kesulitan menahan keinginan untuk berlari riang di padang rumput sambil memainkan seruling. Dia meminta empat token dengan suara serak yang anehnya merdu. Barnaby, yang terlatih untuk tidak mempertanyakan apa pun selama pembayaran dilakukan, hanya mengangguk.
+
+Di belakangnya adalah seorang pria bertubuh luar biasa besar. Tingginya mungkin dua meter lebih, dengan bahu selebar pintu kulkas dua pintu. Dia mengenakan jaket kulit yang jelas terlalu kecil, memperlihatkan lengan berotot tebal yang ditumbuhi bulu kasar berwarna coklat kemerahan. Wajahnya sangar, dengan hidung pesek dan sepasang mata kecil yang menatap tajam dari balik alis tebal yang menyatu. Yang paling menarik perhatian (selain ukurannya yang mengintimidasi) adalah kepalanya yang tampak sedikit terlalu besar dan berbentuk aneh, seolah-olah seseorang mencoba memasang kepala banteng ke badan binaragawan. Dia harus membungkuk sangat rendah untuk berbicara melalui jendela loket, dan suaranya adalah geraman rendah yang membuat kaca bergetar. "Empat," geramnya, meletakkan beberapa koin perak besar yang aneh di konter. Barnaby tidak pernah melihat mata uang seperti itu, tapi dia terlalu takut untuk bertanya.
+
+Yang terakhir adalah sosok yang paling membingungkan. Dia tinggi kurus, mengenakan mantel parit panjang meskipun malam itu cukup gerah, dan topi fedora yang menutupi sebagian besar wajahnya. Dia bergerak dengan gaya berjalan yang anggun namun sedikit kaku, dan sesekali mengeluarkan suara KHKHKH pelan dari tenggorokannya. Ketika dia menoleh sekilas ke arah Barnaby, pemuda itu bisa bersumpah melihat paruh kuning besar dan sepasang mata bulat tajam yang berkedip dari sisi ke sisi. "Permisi, apakah ada diskon untuk akademisi yang sedang melakukan studi lapangan mengenai perilaku primata dalam kondisi stres terkontrol?" tanyanya dengan suara serak dan berwibawa, sedikit teredam oleh kerah mantelnya yang tinggi. Barnaby hanya menggeleng pelan, terlalu bingung untuk memproses pertanyaan itu sepenuhnya.
+
+"Ah, sayang sekali," kata sosok itu, lalu menyerahkan selembar uang kertas yang tampak normal. Barnaby, yang otaknya sudah mulai menyerah pada keanehan malam itu, hanya mengambil uang, memberikan token, dan menunjuk ke arah arena dengan gerakan lemas. Mungkin ini semacam pesta kostum perusahaan yang sangat spesifik temanya. Atau mungkin minuman bersoda murah yang dia tenggak tadi mengandung zat halusinogen yang tidak terdaftar.
+
+## Senggolan yang Sedikit Berlebihan
+
+Masalah dimulai segera setelah rombongan aneh itu memasuki arena. Pria besar (mari kita panggil dia Reg, karena nama itu terdengar cukup menggerutu) mengalami kesulitan luar biasa untuk masuk ke dalam mobil senggol standar. Setelah beberapa menit mengerang dan membenturkan lututnya, dia akhirnya berhasil masuk, meskipun kakinya terjulur keluar dan mobil itu tampak miring ke satu sisi seperti perahu yang kelebihan muatan.
+
+Wanita *goth* (kita sebut saja Brenda) melompat ke mobilnya dengan kelincahan yang mengejutkan, lalu segera mengeluarkan sesuatu yang tampak seperti seruling bambu dari tasnya dan mulai memainkannya dengan nada riang yang aneh, bertabrakan secara mengerikan dengan lagu disko yang sedang diputar.
+
+Sosok berparuh (Profesor Alistair, mungkin?) memilih mobil di sudut terjauh, mengeluarkan buku catatan kecil dan pena dari saku mantelnya, dan mulai menulis dengan cepat, sesekali mengangkat kepalanya untuk mengamati sekeliling dengan tatapan analitis.
+
+Ketika Barnaby menekan tombol untuk memulai wahana, kekacauan segera terjadi. Reg, tampaknya menafsirkan konsep "mobil senggol" secara harfiah, langsung menginjak pedal gas dan menabrak mobil terdekat (milik seorang anak berusia delapan tahun yang malang) dengan kekuatan sedemikian rupa sehingga mobil kecil itu terlempar beberapa meter ke udara sebelum mendarat dengan bunyi *KLANG* yang menyedihkan. Anak itu mulai menangis. Ayahnya mulai berteriak. Reg hanya mendengus puas.
+
+Sementara itu, nada yang dimainkan Brenda di serulingnya tampaknya memiliki efek aneh pada mobil-mobil di sekitarnya. Beberapa mobil mulai berputar tak terkendali di tempat, sementara yang lain bergerak mundur meskipun pengemudinya menginjak pedal gas. Barnaby bisa bersumpah melihat beberapa pengemudi mulai tersenyum lebar dan mengangguk-angguk mengikuti irama seruling, melupakan sepenuhnya tujuan awal mereka untuk saling menabrak.
+
+Profesor Alistair, tampaknya terganggu oleh kekacauan yang meningkat, mencoba bermanuver keluar dari sudutnya. Ketika sebuah mobil yang berputar di luar kendali meluncur ke arahnya, dia melakukan sesuatu yang sangat tidak biasa. Dengan kepakan sayap yang teredam di bawah mantelnya, mobilnya terangkat sedikit dari lantai, melayang beberapa sentimeter di udara untuk menghindari tabrakan, sebelum mendarat kembali dengan guncangan kecil. Beberapa orang menjerit. Yang lain hanya menatap kosong, tidak yakin apa yang baru saja mereka lihat.
+
+Barnaby, dari pos kontrolnya, mencoba mengembalikan ketertiban. "Harap tenang! Berkendara dengan aman! Jangan menabrak terlalu keras!" teriaknya ke mikrofon, tapi suaranya tenggelam oleh musik, tangisan anak-anak, geraman Reg, dan nada seruling Brenda yang semakin cepat. Dia mulai mencurigai bahwa ini bukan sekadar malam yang buruk. Ada sesuatu yang sangat, sangat salah.
+
+## Percakapan di Tengah Kekacauan dan Pengungkapan yang Tidak Disengaja
+
+Di tengah hiruk-pikuk, Barnaby secara tidak sengaja menangkap sepenggal percakapan antara Brenda dan Reg saat mobil mereka bersenggolan (lebih tepatnya, mobil Brenda memantul dari mobil Reg seperti bola karet dari dinding bata).
+
+"Reginald, demi janggut Zeus, kendalikan dirimu!" desis Brenda, serulingnya berhenti sejenak. "Kita di sini untuk observasi, bukan untuk memulai Perang Troya versi miniatur!"
+
+"Tapi dia menyenggol tandukku!" geram Reg, menunjuk dengan dagunya ke arah seorang remaja laki-laki yang mobilnya baru saja menyerempet sisi mobil Reg. Remaja itu tampak pucat pasi. "Tidak ada yang boleh menyenggol tandukku!"
+
+Observasi? Tanduk? Janggut Zeus? Otak Barnaby yang sudah kelebihan beban mulai memproses informasi ini dengan kecepatan glasier yang mencair. Mereka bukan peserta pesta kostum. Mereka... sesuatu yang lain. Sesuatu yang seharusnya hanya ada di buku dongeng atau vas Yunani kuno. Konteks malam itu tiba-tiba bergeser secara dramatis, seperti seseorang mengganti saluran TV dari sinetron menjadi film dokumenter tentang satwa liar yang sangat aneh. Mereka adalah makhluk mitologi yang sedang mencoba (dan gagal total) untuk berbaur di taman hiburan.
+
+Tiba-tiba, semua keanehan tadi masuk akal dengan cara yang paling tidak masuk akal. Tonjolan di dahi Brenda adalah tanduk Satyr. Ukuran dan geraman Reg adalah ciri khas Minotaur. Dan Profesor Alistair... yah, paruh dan kecintaannya pada observasi sangat cocok dengan Griffin. Pertanyaan yang lebih besar adalah: apa yang mereka lakukan di sini, bermain mobil senggol? Apakah Olympus sedang mengalami resesi? Apakah labirin kehabisan Wi-Fi?
+
+## Epilog Mengenai Kegelapan, Bulu Emas, dan Kembali ke Kebosanan
+
+Sebelum Barnaby sempat merenungkan implikasi filosofis dari makhluk mitologi yang bosan, kekacauan mencapai puncaknya. Reg, dalam upaya marah untuk mengejar remaja yang "menyenggol tanduknya", salah berbelok dan menabrak tiang logam besar di tengah arena yang menyalurkan listrik ke lantai. Ada percikan api yang spektakuler, diikuti oleh bunyi *ZZZAPP* keras dan kemudian... kegelapan total. Musik berhenti. Lampu padam. Satu-satunya suara adalah dengung listrik yang sekarat dan keluhan rendah Reg, "Oh, sial. Kurasa itu penting."
+
+Dalam kebingungan dan kegelapan, Barnaby mendengar suara kepakan sayap yang tergesa-gesa, langkah kaki yang melompat-lompat, dan langkah berat yang berlari menjauh. Ketika lampu darurat menyala beberapa saat kemudian, arena itu kosong dari trio aneh tersebut. Yang tersisa hanyalah mobil-mobil yang penyok, beberapa pengunjung yang menangis atau pingsan, dan Barnaby, berdiri terpaku di pos kontrolnya.
+
+Bosnya, Pak Henderson (seorang pria yang senyumnya tidak pernah mencapai matanya), tiba tak lama kemudian, wajahnya merah padam. "Buttercup! Apa yang kau lakukan kali ini?! Aku yakin kau menumpahkan soda lagi ke panel kontrol!"
+
+Barnaby mencoba menjelaskan tentang wanita bertanduk, pria berkepala banteng, dan burung besar berjaket, tapi Pak Henderson hanya melambai tidak sabar. "Cukup alasanmu, Buttercup! Bersihkan kekacauan ini! Dan potong gajimu bulan ini untuk kerusakan!"
+
+Malam itu berakhir seperti malam-malam lainnya: dengan Barnaby membersihkan kekacauan yang bukan salahnya, di bawah cahaya lampu darurat yang redup. Namun, saat menyapu lantai arena, dia menemukan dua hal: sehelai bulu besar berwarna emas berkilauan yang jelas bukan berasal dari burung merpati lokal, dan sebuah koin perak kuno bergambar labirin di satu sisi dan kepala banteng di sisi lain. Dia memasukkannya ke dalam saku, memutuskan bahwa beberapa hal lebih baik disimpan untuk diri sendiri. Hidupnya mungkin kembali ke rutinitas membosankan seperti biasa, tapi setidaknya sekarang dia tahu bahwa alam semesta jauh lebih aneh – dan jauh lebih buruk dalam mengemudikan mobil senggol – daripada yang pernah dia bayangkan.
+
+---
+**Illustration:** "A chaotic bumper car arena at night, dimly lit by emergency lights. In the center, a massive Minotaur (Reg) wearing a too-small leather jacket sheepishly looks at a sparking, broken central power pole he just crashed into. A Satyr girl (Brenda) in goth attire is quickly sneaking away, dropping an ancient silver coin. In the background, a Griffin (Professor Alistair) wearing a trench coat and fedora is awkwardly trying to fly away, tangled slightly in the overhead electrical grid. Scattered, dented bumper cars and confused, scared humans litter the arena. The overall tone is absurdly comical chaos."

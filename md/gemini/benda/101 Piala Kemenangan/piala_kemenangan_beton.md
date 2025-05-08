@@ -1,0 +1,38 @@
+# Gravitasi Trofi Abu-abu
+
+## Sebuah Penghargaan yang Membumi, Secara Literal
+
+Barnaby "Benny" Bumble tidak pernah benar-benar bercita-cita untuk unggul dalam bidang identifikasi lumut trotoar. Itu lebih merupakan hobi sampingan yang aneh, sesuatu untuk mengisi waktu di antara kegagalannya mencoba membuat roti sourdough yang layak dan upayanya yang sia-sia untuk memahami mengapa stasiun televisi lokal terus menayangkan ulang serial drama kepolisian tahun 80-an setiap Selasa ketiga. Namun, entah bagaimana, melalui kombinasi keberuntungan statistik yang membingungkan dan ketidakhadiran hampir semua peserta lain yang kompeten (mereka rupanya salah tanggal dan malah menghadiri konvensi filateli darurat di gedung sebelah), Benny dinyatakan sebagai Juara Utama Kompetisi Identifikasi Varietas Lumut Trotoar Tingkat Kecamatan Prambanan Selatan ke-37.
+
+Penghargaannya? Sebuah piala. Tapi bukan piala biasa yang berkilauan terbuat dari logam murah berlapis emas imitasi yang akan mengelupas dalam seminggu. Oh, tidak. Panitia tahun ini, di bawah kepemimpinan visioner (atau mungkin hanya kurang dana) Bapak Hardiman Keras Kepala, memutuskan untuk memberikan sentuhan "modernis industrialis brutalistis dengan penekanan pada keberlanjutan dan kejujuran material". Yang dalam bahasa awam berarti piala itu terbuat dari beton. Beton padat. Banyak sekali beton.
+
+Berdiri di panggung darurat yang terbuat dari palet kayu bekas, Benny menatap trofi di tangannya. Atau lebih tepatnya, trofi itu menekan tangannya ke bawah dengan kekuatan gravitasi yang terasa sangat pribadi dan dendam. Benda itu berbentuk seperti... yah, sulit digambarkan. Mungkin seperti upaya seorang anak TK yang sangat ambisius untuk membuat replika Menara Pisa menggunakan adukan semen sisa pembangunan selokan, lalu menyerah di tengah jalan dan memutuskan untuk menyebutnya "ekspresi spontan". Warnanya abu-abu. Abu-abu yang sangat tegas dan tidak kompromi. Abu-abu yang membuat warna abu-abu lainnya terlihat flamboyan. Beratnya? Mari kita katakan saja, Benny cukup yakin hukum fisika sedang mempertimbangkan untuk mengajukan keluhan resmi.
+
+"Sebuah simbol ketahanan!" gemuruh Bapak Hardiman ke mikrofon yang sesekali mengeluarkan suara mendesis seperti kucing kesal. "Seperti beton yang kokoh menahan beban zaman, demikian pula juara kita, Barnaby Bumble, telah menunjukkan ketahanan intelektual dalam menghadapi tantangan identifikasi *Bryum argenteum* dari *Hypnum cupressiforme*!" Hadirin (yang sebagian besar terdiri dari keluarga Bapak Hardiman dan beberapa pensiunan yang tersesat mencari toilet) bertepuk tangan dengan sopan, mungkin lebih karena lega pidato itu hampir selesai daripada apresiasi terhadap metafora beton.
+
+## Odisei Pengangkutan Trofi
+
+Masalah sebenarnya dimulai setelah seremoni selesai. Bagaimana cara membawa pulang benda padat yang memiliki kepadatan setara lubang hitam mini ini? Mobil Benny, sebuah hatchback kompak yang lebih terbiasa mengangkut belanjaan mingguan dan sesekali seekor anjing tetangga yang kabur, tampak menciut ketakutan saat melihat piala itu.
+
+"Tidak bisa, Pak," kata petugas parkir dengan tatapan kasihan. "Itu bisa merusak suspensi. Atau, Anda tahu, membuka portal ke dimensi lain karena terlalu berat. Kebijakan perusahaan."
+
+Benny mencoba memesan taksi. Tiga sopir berbeda menolak mentah-mentah setelah melihat ukuran dan material piala tersebut. Satu sopir bahkan tertawa terbahak-bahak sebelum melaju pergi, meninggalkan Benny dalam kepulan asap knalpot dan perasaan absurditas yang mendalam. Bus umum? Kondektur hanya melambaikan tangan dengan ekspresi yang mengatakan "Anda pasti bercanda".
+
+Saat itulah Benny memperhatikan detail kecil pada plakat logam tipis yang tertempel (agak miring) di dasar piala beton: "Dibuat dengan Campuran Beton Spesial Formula HK-7b (Edisi Eksperimental)". HK-7b? Kedengarannya seperti nama droid pembunuh dalam film fiksi ilmiah anggaran rendah. Benny mengangkat bahu. Mungkin hanya kode internal panitia untuk "semen murah dicampur pasir sungai".
+
+Putus asa, Benny akhirnya berhasil menyewa sebuah gerobak dorong dari seorang pedagang kaki lima yang menjual minuman es cincau, dengan jaminan akan mengembalikannya sebelum waktu maghrib. Mendorong piala beton dengan gerobak melintasi trotoar kota adalah pengalaman tersendiri. Orang-orang menatap. Beberapa menunjuk. Seorang anak kecil bertanya pada ibunya apakah itu batu nisan berjalan. Benny hanya tersenyum tipis dan terus mendorong, otot-ototnya berteriak protes dan harga dirinya perlahan menguap bersama keringat.
+
+## Kejutan dari Semen
+
+Setelah perjuangan epik yang melibatkan satu insiden hampir terguling ke selokan dan negosiasi alot dengan sekelompok merpati yang mengklaim wilayah trotoar tertentu, Benny akhirnya tiba di rumah. Dengan tenaga terakhir, dia berhasil mengangkat (atau lebih tepatnya, menyeret dan sedikit menggulingkan) piala itu ke teras depan rumahnya. Terdengar suara retakan yang mengkhawatirkan. Bukan dari ubin teras, tapi dari piala itu sendiri.
+
+Sebuah retakan halus muncul di sisi piala beton itu. Benny menghela napas. Hebat. Sekarang dia punya bongkahan beton retak seberat badak kecil sebagai hiasan teras. Dia masuk ke dalam untuk minum segelas air, berniat melupakan seluruh cobaan ini.
+
+Namun, ketika dia kembali beberapa jam kemudian, sesuatu yang luar biasa telah terjadi. Dari retakan di piala beton itu, tumbuh sesuatu. Bukan lumut, ironisnya. Tapi tunas hijau kecil yang tampak aneh dan bersemangat. Keesokan paginya, tunas itu telah tumbuh menjadi tanaman merambat setinggi satu meter dengan daun-daun ungu berpola spiral dan bunga-bunga kecil berwarna oranye neon yang mengeluarkan aroma samar seperti roti jahe dan oli mesin.
+
+Formula HK-7b rupanya bukan sekadar campuran semen murah. Bapak Hardiman, dalam upayanya yang keliru untuk menciptakan beton "ramah lingkungan", secara tidak sengaja telah mencampurkan formula pupuk super eksperimental yang gagal (dan sangat rahasia) ke dalam adukan semen piala tersebut. Pupuk yang seharusnya membuat mawar tumbuh seukuran kubis, malah menciptakan efek samping tak terduga ketika dikombinasikan dengan kalsium silikat hidrat dalam beton: kemampuan untuk menumbuhkan flora eksotis dalam semalam dari retakan sekecil apa pun.
+
+Dalam beberapa minggu, teras Benny menjadi daya tarik lokal. Tanaman aneh yang tumbuh dari piala beton itu terus berkembang biak, menghasilkan buah-buahan berbentuk segi delapan yang rasanya seperti perpaduan antara nanas dan kaus kaki bekas (menurut ulasan seorang blogger kuliner petualang). Benny, sang juara identifikasi lumut trotoar yang terlupakan, kini dikenal sebagai "Pria dengan Piala Beton Ajaib". Bapak Hardiman, tentu saja, mengklaim bahwa ini semua adalah bagian dari "visi artistik dinamis" miliknya sejak awal. Benny hanya bisa menggelengkan kepala, sambil bertanya-tanya apakah tanaman piala betonnya perlu dipangkas dan apakah dia harus mulai mengenakan biaya tiket masuk untuk melihatnya. Mungkin dia bisa menggunakan uang itu untuk memperbaiki suspensi mobilnya.
+
+---
+**Illustration:** "A bewildered man, Benny, struggling comedically to push an absurdly large, crude concrete trophy on a rickety pushcart down a city sidewalk. The trophy is grey, misshapen, and looks incredibly heavy. Passersby stare with amusement and confusion. From a small crack on the concrete trophy, a bizarre, brightly colored vine with neon orange flowers is starting to sprout vigorously, adding to the absurdity."

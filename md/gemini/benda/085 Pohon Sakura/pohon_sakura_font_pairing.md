@@ -1,0 +1,42 @@
+# Tipografi Pohon Merah Muda
+
+## Sebuah Memo dan Awal Mula Bencana Tipografis
+
+Semua berawal, seperti kebanyakan malapetaka kecil yang melibatkan formulir rangkap tiga dan keputusan komite yang meragukan, dari sebuah memo. Memo tersebut mendarat di meja Barnaby Tumpal, Kepala Sub-Asisten Divisi Tipografi pada Departemen Keindahan Kota, dengan bunyi 'plop' yang tidak memuaskan. Bunyi 'plop' itu sendiri sudah cukup untuk membuat Barnaby sedikit mengernyit. Memo yang baik, memo yang dirancang dengan benar, seharusnya mendarat dengan bunyi 'fwish' yang elegan, atau mungkin 'thwip' yang efisien. 'Plop' menyiratkan berat yang tidak perlu, marjin yang boros, dan kemungkinan besar, penggunaan font yang serampangan.
+
+Barnaby mengambil memo itu dengan hati-hati, seolah-olah memegang seekor katak yang sakit. Kecurigaannya terbukti benar. Judulnya, "PROYEK PENANAMAN POHON SAKURA SEREMONIAL", dicetak tebal menggunakan Arial Black. Teks isinya, entah mengapa, ditulis dalam Lucida Handwriting. Kombinasi itu begitu mengerikan, begitu menghina prinsip-prinsip dasar harmoni visual, sehingga Barnaby merasa mual sesaat. Ini bukan sekadar *font pairing* yang buruk; ini adalah kejahatan tipografis tingkat pertama.
+
+Memo itu, yang seharusnya menjadi pemberitahuan sederhana tentang tugas baru Barnaby—mengawasi penanaman pohon sakura simbolis di alun-alun kota—kini berubah menjadi artefak horor desain. Pikiran Barnaby langsung berputar, bukan pada logistik penanaman pohon, melainkan pada bagaimana caranya membalas memo ini dengan memo lain yang menunjukkan kesalahan fatal dalam pemilihan font tersebut. Mungkin sebuah esai singkat tentang pentingnya kontras dan keterbacaan? Atau diagram Venn yang menunjukkan irisan antara 'font yang dapat diterima' dan 'Lucida Handwriting' (spoiler: irisannya kosong)?
+
+## Pertimbangan Pohon vs Pertimbangan Huruf
+
+Sementara Barnaby tenggelam dalam perenungan tentang apakah Times New Roman terlalu klise untuk balasan resminya (mungkin Garamond lebih berkelas?), tim penanaman pohon yang sebenarnya sudah mulai bergerak. Mereka adalah sekelompok pria dan wanita yang tangguh, lebih terbiasa berurusan dengan cacing tanah dan pupuk kandang daripada *kerning* dan *leading*. Mereka menerima salinan memo yang sama mengerikannya, membacanya sekilas (mengabaikan sepenuhnya fontnya), dan mengangkat bahu. "Pohon sakura, ya? Oke. Lubang seberapa dalam?" tanya salah satu dari mereka, bernama Rudi, yang filosofi hidupnya sederhana: gali dulu, tanya nanti (kalau sempat).
+
+Instruksi kedalaman lubang—detail krusial yang tersembunyi di paragraf ketiga memo asli—sayangnya tertulis dalam Lucida Handwriting ukuran 9pt. Itu membuatnya tampak seperti coretan anak kecil yang sedang belajar menulis, atau mungkin catatan resep dokter yang terburu-buru. Tim tersebut, setelah berdebat singkat (lebih banyak tentang siapa yang membawa kopi daripada tentang kedalaman lubang), memutuskan untuk "kira-kira saja". Perkiraan mereka, seperti kebanyakan perkiraan yang dibuat di bawah pengaruh kafein murah dan ketidakpedulian birokratis, ternyata salah besar.
+
+Di kantornya, Barnaby sedang menyusun draf ketiga memo balasannya. Kali ini, ia mencoba pendekatan yang lebih agresif, menggunakan Comic Sans secara ironis untuk menyoroti betapa tidak profesionalnya memo asli. Dia menghabiskan dua jam hanya untuk memutuskan apakah tanda seru di akhir kalimat "Penggunaan Lucida Handwriting adalah Penghinaan Terhadap Peradaban!!!" terasa terlalu berlebihan atau justru *kurang* berlebihan. Dia sama sekali tidak menyadari bahwa di alun-alun kota, sebuah lubang dangkal yang menyedihkan sedang digali untuk pohon yang ditakdirkan menderita.
+
+## Sakura, Seminar, dan Salah Paham Skala Kecil
+
+Hari-hari berlalu. Barnaby berhasil mengirimkan memo balasannya (setelah memutuskan bahwa Optima adalah pilihan font yang paling pas untuk menyampaikan kekecewaan yang bermartabat). Dia kemudian menyibukkan diri dengan merencanakan seminar darurat selama setengah hari untuk seluruh departemen tentang "Bahaya Pemilihan Font yang Tidak Tepat dalam Komunikasi Internal". Dia bahkan membuat presentasi PowerPoint dengan transisi *wipe* yang dramatis dan *sound effect* 'whoosh' setiap kali dia menampilkan contoh *font pairing* yang buruk.
+
+Sementara itu, pohon sakura itu, yang entah bagaimana berhasil didatangkan dari tempat yang sangat jauh dengan biaya yang tidak kalah jauhnya dari kata 'masuk akal', ditanam di lubang yang salah ukuran. Akarnya yang seharusnya bisa menyebar dengan nyaman kini terhimpit, seperti penumpang di KRL jam sibuk yang dipaksa berdiri di sebelah orang yang membawa durian. Pohon itu tampak sedikit layu, sedikit miring, seolah sedang mempertimbangkan kembali pilihan hidupnya.
+
+Rudi dan timnya, setelah menyelesaikan tugas mereka (atau apa yang mereka anggap sebagai penyelesaian tugas), kembali ke markas untuk minum kopi lagi dan mengeluhkan betapa birokrasi selalu menyulitkan pekerjaan lapangan yang jujur. Tak satu pun dari mereka yang berpikir untuk memeriksa ulang memo atau kondisi pohon itu. Memo itu, bagi mereka, hanyalah selembar kertas lain yang harus segera dilupakan.
+
+Barnaby, di sisi lain, merasa puas. Seminarnya sukses besar (setidaknya menurut standarnya sendiri). Beberapa orang bahkan tampak mengangguk setuju, meskipun kemungkinan besar mereka hanya tertidur dengan mata terbuka. Dia merasa telah memberikan kontribusi signifikan bagi kemajuan estetika kota. Pohon itu? Ah, ya, pohon itu. Dia berasumsi semuanya berjalan lancar. Lagi pula, seberapa sulit sih menanam pohon? Jauh lebih mudah daripada memilih antara serif dan sans-serif untuk kop surat resmi, itu sudah pasti.
+
+## Hari Peresmian yang Goyah
+
+Hari peresmian tiba. Alun-alun dihias seadanya dengan pita-pita berwarna pastel yang sedikit pudar. Walikota, seorang pria tambun dengan setelan jas yang terlalu ketat, bersiap memberikan pidato tentang "simbolisme pertumbuhan dan keindahan alam di tengah hutan beton kita". Barnaby berdiri di barisan depan, kemejanya disetrika licin, dasinya (dengan pola titik-titik halus yang serasi dengan garis-garis tipis di kemejanya) terpasang sempurna. Dia merasa bangga, bukan karena pohon itu, tetapi karena dia yakin kehadirannya telah mencegah potensi bencana tipografis lebih lanjut di acara tersebut (dia secara pribadi telah memeriksa ulang font pada plakat peresmian).
+
+Saat Walikota mulai berbicara tentang "akar yang kuat menopang harapan masa depan", pohon sakura itu, yang tampaknya sudah muak dengan semua omong kosong metaforis dan tanah yang sempit, memutuskan untuk menyerah. Dengan erangan pelan yang nyaris tak terdengar di tengah pidato, pohon itu mulai miring. Perlahan pada awalnya, kemudian dengan kecepatan yang mengkhawatirkan.
+
+Orang-orang terkesiap. Walikota berhenti bicara, mulutnya masih terbuka. Barnaby Tumpal, alih-alih panik seperti orang normal, justru menyipitkan matanya. "Hmm," gumamnya pada diri sendiri, "Sudut kemiringan pohon itu... mengingatkanku pada *italic* yang dipaksakan pada font yang tidak dirancang untuk itu. Sangat tidak seimbang."
+
+Pohon itu akhirnya tumbang dengan bunyi 'gedebuk' yang jauh lebih memuaskan daripada bunyi 'plop' memo aslinya. Akarnya yang terhimpit tercabut dari tanah yang dangkal, memperlihatkan kesalahan fatal dalam penanamannya. Keheningan canggung menyelimuti alun-alun, hanya dipecahkan oleh suara Walikota yang bertanya kepada ajudannya apakah asuransi kota mencakup "pohon yang bunuh diri secara simbolis".
+
+Barnaby menghela napas. Bencana, tentu saja. Tapi setidaknya, plakat peresmiannya menggunakan Helvetica Neue yang elegan. Selalu ada sisi baik dalam setiap situasi, terutama jika kau tahu di mana harus mencari detail tipografisnya. Mungkin dia bisa menulis memo tentang pentingnya instruksi penanaman yang jelas, menggunakan font yang tepat kali ini. Georgia, mungkin? Terlihat solid dan dapat diandalkan. Ya, Georgia akan sempurna.
+
+---
+**Illustration:** "A comically lopsided cherry blossom tree collapsing onto a bewildered, overly formal mayor during an inauguration ceremony in a town square. In the foreground, a fussy bureaucrat in a crisp suit is meticulously examining the font on the commemorative plaque, completely oblivious to the arboreal disaster behind him. The style should be absurdist cartoon."

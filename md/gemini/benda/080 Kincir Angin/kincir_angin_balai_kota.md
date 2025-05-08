@@ -1,0 +1,46 @@
+# Rotasi Aneh di Atas Gempita Girang
+
+### Sebuah Pagi yang Sedikit Miring
+
+Pagi di Gempita Girang biasanya dimulai dengan tiga hal yang dapat diandalkan: kicauan burung pipit yang terdengar curiga mirip alarm mobil rusak, aroma samar roti gosong dari toko roti Pak Broto yang selalu *sedikit* terlalu bersemangat dengan ovennya, dan pemandangan Kincir Angin Raksasa Kebanggaan Kota yang berputar anggun di cakrawala, tepat di belakang siluet megah Balai Kota. Kincir angin itu bukan sembarang kincir; ia adalah simbol kemajuan, energi terbarukan, dan—yang paling penting—sesuatu yang bisa dipamerkan kepada delegasi dari kota tetangga, Ngantuk Jaya, yang sejauh ini prestasi terbesarnya hanyalah membangun tugu berbentuk jagung rebus raksasa.
+
+Namun, pagi ini, ada yang tidak beres. Bukan hanya roti Pak Broto yang aromanya lebih mirip ban terbakar, tetapi Kincir Angin Raksasa Kebanggaan Kota itu... berputar ke arah yang salah. Terbalik. Melawan arah jarum jam. Dan mengeluarkan suara mendecit yang aneh, seperti perpaduan antara biola sumbang dan bebek yang sangat tidak senang dengan kondisi kandangnya.
+
+Di dalam Balai Kota Gempita Girang, di lantai tiga, Departemen Urusan Benda-Benda yang Berputar dan Struktur Bangunan Bersejarah (sebuah departemen yang dibentuk setelah insiden komidi putar pasar malam yang lepas kendali tahun lalu), Barnaby Jangkrik sedang menatap keluar jendela dengan kening berkerut. Barnaby adalah tipe pria yang akan memeriksa apakah pintu sudah dikunci tiga kali sebelum tidur, dan kemudian bangun di tengah malam untuk memeriksanya lagi, jaga-jaga kalau ada maling yang ahli membuka kunci tapi lupa cara menutupnya kembali. Pekerjaannya sebagian besar melibatkan pengarsipan dokumen tentang engsel pintu berderit dan retakan mikro pada patung pendiri kota (yang anehnya mirip sekali dengan paman jauh Barnaby yang punya hobi mengoleksi tutup botol).
+
+"Aneh," gumam Barnaby pada pot kaktusnya, Reginald. Reginald adalah pendengar yang baik, terutama karena tidak punya mulut. "Sangat aneh."
+
+### Komite Khusus dan Kebingungan Kolektif
+
+Kabar tentang rotasi aneh kincir angin menyebar lebih cepat daripada gosip tentang warna rambut baru Ibu Sekretaris Walikota. Dalam hitungan jam, Walikota Purnomo Megaloman, seorang pria yang ukuran egonya hanya bisa disaingi oleh ukuran dasi kupu-kupunya, mengumumkan pembentukan Komite Investigasi Khusus Anomali Rotasi Kincir (KIKARK). Tujuannya? Mencari tahu mengapa kincir angin kesayangan kota berperilaku seperti remaja pemberontak.
+
+Barnaby, karena nasib buruk dan fakta bahwa dia satu-satunya yang terlihat tidak sibuk (dia sedang menyusun klip kertas berdasarkan warna), ditunjuk sebagai Sekretaris KIKARK. Ini berarti dia harus mencatat setiap kata yang diucapkan dalam rapat-rapat yang tak terhindarkan akan penuh dengan perdebatan sengit tentang jenis biskuit yang paling cocok disantap dengan teh sore.
+
+Anggota komite lainnya adalah kumpulan individu yang tampaknya dipilih secara acak dari buku telepon yang sudah kedaluwarsa. Ada Ibu Ratna Higienis, Kepala Departemen Kebersihan dan Pertamanan, yang lebih peduli pada sudut kemiringan bilah kincir yang tidak simetris daripada fakta bahwa benda itu berputar mundur. Lalu ada Pak Sentot Kipas, yang mengklaim sebagai "pakar energi kinetik angin terapan" tapi riwayat pekerjaannya hanya mencantumkan "Penjual Kipas Angin Bergaransi (kadang-kadang)". Terakhir, ada Profesor Bambang Linglung, sejarawan lokal yang bersikeras bahwa kincir angin itu dihantui oleh arwah Meneer Van Der Klompen, seorang pembuat keju asal Belanda yang konon menghilang secara misterius di lokasi itu dua abad lalu, mungkin karena alergi laktosa akut.
+
+Rapat pertama KIKARK adalah sebuah mahakarya kekacauan birokrasi. Diskusi dimulai dengan perdebatan lima belas menit tentang apakah "anomali" adalah kata yang tepat, atau apakah "keanehan rotasional" lebih akurat secara teknis. Pak Sentot menyarankan untuk meminyaki porosnya dengan minyak jelantah daur ulang (produk sampingan dari usaha sampingannya), sementara Ibu Ratna mengusulkan pengecatan ulang bilah kincir dengan warna hijau menenangkan untuk "menyelaraskan kembali chakranya". Profesor Linglung membawa papan ouija.
+
+Barnaby mencatat semuanya dengan cermat, meskipun dalam hatinya dia curiga solusi sebenarnya mungkin lebih sederhana, mungkin hanya sekrup longgar atau sesuatu yang dimakan burung camar yang sangat besar. Dia juga mencatat adanya desas-desus – yang dia sendiri mungkin tidak sengaja sebarkan – tentang kemungkinan sabotase oleh kelompok "Sahabat Baling-Baling", aktivis lingkungan yang pernah memprotes suara kincir angin dengan memainkan rekaman suara paus kawin dengan volume maksimal di depan Balai Kota. Atau mungkin ini ulah Ngantuk Jaya yang iri? Barnaby membayangkan agen rahasia dari Ngantuk Jaya menyelinap di malam hari dengan kunci inggris raksasa dan niat jahat. Kemungkinan ini terasa jauh lebih menarik daripada teori hantu pembuat keju.
+
+Di tengah kekacauan rapat, Barnaby menemukan sebuah dokumen tua saat mencari arsip tentang perawatan kincir angin. Dokumen itu menyebutkan bahwa Balai Kota dan area kincir angin dibangun di atas reruntuhan "Pabrik Permen Karet Rasa Buah Gempita", sebuah bisnis yang bangkrut secara spektakuler di era 70-an. Ada catatan kaki kecil tentang "sistem pipa bawah tanah untuk distribusi sirup rasa stroberi" yang dianggap tidak relevan dan dicoret dengan tinta merah. Barnaby mengangkat bahu dan memasukkan dokumen itu kembali ke tumpukan berdebu. Siapa yang peduli pipa stroberi tua?
+
+### Gelembung Kejutan Stroberi
+
+Hari-hari berlalu menjadi minggu. KIKARK mengadakan rapat, minum kopi, makan biskuit, dan menghasilkan laporan setebal batu bata yang kesimpulannya adalah "kincir angin berputar ke arah yang salah karena alasan yang belum diketahui, tapi kami yakin ini bukan karena hantu." Mereka bahkan sempat memperdebatkan font terbaik untuk halaman sampul laporan tersebut (setelah pemungutan suara yang sengit, Comic Sans kalah tipis dari Times New Roman).
+
+Tepat ketika Barnaby hendak membacakan notulen rapat sebelumnya (yang sebagian besar berisi daftar keluhan tentang suhu AC ruangan), suara mendecit dari kincir angin tiba-tiba berhenti. Hening sesaat. Lalu, dengan suara *plop* yang lembut dan memuaskan, puncak kincir angin mulai menyemburkan… gelembung? Bukan sembarang gelembung, tapi gelembung berwarna merah muda yang beraroma manis seperti stroberi sintetis murahan.
+
+Dalam sekejap, alun-alun kota di depan Balai Kota dipenuhi gelembung rasa stroberi. Anak-anak menjerit kegirangan. Orang dewasa menatap dengan bingung. Ibu Ratna Higienis pingsan karena potensi kekacauan lengket yang akan terjadi. Pak Sentot mencoba menangkap gelembung dengan kipas anginnya. Profesor Linglung menyatakan bahwa ini jelas ulah Meneer Van Der Klompen yang sedang merayakan ulang tahun hantunya.
+
+Barnaby, satu-satunya orang yang ingat catatan kaki tentang pipa sirup stroberi, merasakan sebuah bola lampu imajiner menyala di atas kepalanya. Suara bebek terjepit itu! Putaran terbalik! Itu bukan sabotase atau hantu! Itu adalah sistem pipa permen karet tua yang tersumbat, mencoba membersihkan dirinya sendiri, dan entah bagaimana terhubung ke mekanisme kincir angin! Dan mungkin, hanya mungkin, ke sistem ventilasi Balai Kota juga, mengingat aroma stroberi samar yang kini tercium di ruang rapat.
+
+Walikota Purnomo Megaloman, setelah pulih dari keterkejutannya, dengan cepat naik ke podium darurat (yang sebenarnya adalah meja piknik yang dipinjam dari taman) dan mengumumkan bahwa semburan gelembung stroberi ini adalah "atraksi kejutan interaktif" yang telah direncanakan sebagai bagian dari Festival Tahunan Gempita Girang. Publik menyambutnya dengan tepuk tangan meriah, sebagian besar karena mereka menyukai gelembung gratis.
+
+KIKARK dibubarkan secara diam-diam. Laporan tebal mereka digunakan sebagai pengganjal pintu perpustakaan kota.
+
+Beberapa hari kemudian, saat membereskan arsip di ruang bawah tanah Balai Kota yang lembap dan berbau seperti kertas tua dan penyesalan, Barnaby Jangkrik tersandung sebuah panel logam tersembunyi di dinding. Di baliknya, ada sebuah tombol merah besar dengan tulisan tangan yang pudar: "Sirup Stroberi: AKTIF/NONAKTIF". Dia menekan tombol itu. Di kejauhan, terdengar suara *plop* lembut dari arah kincir angin.
+
+Barnaby tersenyum tipis. Pekerjaannya mungkin membosankan, Balai Kota mungkin penuh dengan orang-orang aneh, dan kotanya mungkin punya kincir angin yang kadang-kadang ngambek dan menyemburkan gelembung. Tapi sekarang, setidaknya dia punya kendali atas sesuatu yang penting. Atau setidaknya, sesuatu yang beraroma stroberi. Siapa tahu kapan kemampuan untuk membanjiri alun-alun dengan gelembung manis bisa berguna? Mungkin saat rapat anggaran berikutnya terasa terlalu lama. Reginald si kaktus pasti setuju.
+
+---
+**Illustration:** "A comically large, slightly rusty windmill inexplicably spinning backwards while spewing bright pink, strawberry-scented bubbles over a bewildered crowd in front of an overly ornate, slightly crooked town hall. A flustered man in a cheap suit (Barnaby) is hiding behind a dusty filing cabinet in the foreground, secretly pushing a large red button labeled 'STRAWBERRY BUBBLES: ON/OFF'."

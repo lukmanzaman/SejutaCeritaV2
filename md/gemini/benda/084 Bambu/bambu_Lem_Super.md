@@ -1,0 +1,60 @@
+# Kisah Rekatan Abadi di Rumpun Goyang
+
+Di Desa Rumpun Goyang, sebuah pemukiman yang namanya terdengar lebih cocok untuk sanggar senam ketimbang tempat tinggal manusia, hiduplah seorang pria bernama Pak Tikno Seruling Sakti. Nama belakangnya bukan warisan keluarga, melainkan gelar yang ia sematkan sendiri setelah berhasil membuat seruling bambu yang bunyinya, menurut klaim sepihaknya, mampu membuat cicak di dinding menari salsa. Ambisi Pak Tikno tidak berhenti di reptil bergoyang; ia bercita-cita menciptakan seruling pamungkas dari Bambu Bisik Angin, yang konon bisa memanggil awan bernama Gunawan untuk sekadar ngopi bareng. Masalahnya, Bambu Bisik Angin terkenal rapuh dan memerlukan perekat legendaris yang resepnya hilang ditelan zaman—atau mungkin terselip di buku resep rendang nenek buyutnya, siapa tahu?
+
+## ## Penemuan Lem Kilat Petir dan Kegelisahan Jari Jemari
+
+Pencarian perekat legendaris membawa Pak Tikno bukan ke perpustakaan kuno atau puncak gunung keramat, melainkan ke toko kelontong Mak Erotika (nama tokonya murni kebetulan, Mak Erotika sendiri adalah janda salehah penjual kerupuk udang terenak se-kecamatan). Di sanalah, di antara tumpukan terasi dan obat nyamuk bakar, Pak Tikno menemukan sebuah tabung kecil berwarna perak menyilaukan dengan tulisan mencolok: "LEM KILAT PETIR: Merekatkan Apapun, Bahkan Kenangan Pahit Mantan Pacar (Garansi Seumur Hidup Alam Semesta)." Harganya murah meriah, setara dengan tiga ikat kangkung segar. Tanpa pikir panjang, Pak Tikno membelinya.
+
+Kembali ke bengkel kerjanya—sebuah gubuk reyot di belakang rumah yang lebih mirip sarang burung raksasa ketimbang tempat berkarya—Pak Tikno menatap tabung Lem Kilat Petir dengan penuh harap. Bambu Bisik Angin yang langka sudah di tangannya, siap dirangkai menjadi mahakarya. Bambu ini memang istimewa; warnanya hijau kebiruan seperti langit subuh dan jika diketuk pelan, mengeluarkan bisikan lirih yang terdengar seperti orang sedang mengeluh tentang harga cabai.
+
+Dengan hati-hati, Pak Tikno mulai mengoleskan Lem Kilat Petir pada sambungan bambu. Lem itu keluar dengan konsistensi aneh, seperti madu yang sedang merajuk—kental tapi enggan menetes. Seketika, aroma tajam menusuk hidung, campuran antara durian matang pohon dan kaus kaki pemain bola setelah pertandingan final. Detik berikutnya, kedua potongan bambu menyatu sempurna. Terlalu sempurna. Pak Tikno mencoba menariknya sedikit untuk penyesuaian. Tak bergerak. Ia mencoba lagi dengan tenaga lebih kuat. Hasilnya nihil. Bambu itu kini menyatu seolah terlahir dari pohon yang sama, menertawakan konsep sambungan.
+
+Kegelisahan mulai merayapi Pak Tikno. Ia menyentuh sisa lem yang sedikit menetes di ujung jarinya. Seketika, jari telunjuk dan jari tengahnya merekat erat, seolah sedang melakukan sumpah persaudaraan abadi. Panik, Pak Tikno mencoba memisahkannya. Tidak bisa. Rasanya seperti mencoba memisahkan politikus dari kursi jabatannya. Ia mencoba menggosoknya ke celana—celananya ikut menempel. Ia mencoba mencucinya dengan air—airnya malah membentuk lapisan tipis di atas lem, membuatnya berkilauan seperti perhiasan murahan. Jari-jarinya kini terikat dalam ikatan absurd yang tak terpisahkan, sebuah monumen kecil bagi kedahsyatan Lem Kilat Petir.
+
+## ## Seruling Permanen dan Ayam Terikat Takdir
+
+"Ini bukan lem biasa," gumam Pak Tikno pada dirinya sendiri, sambil menatap ngeri jari-jarinya yang menyatu dan celananya yang kini menjadi bagian permanen dari anatomi tangannya. "Ini semacam kutukan teknologi perekat!"
+
+Namun, seorang maestro seruling (samoproklamasi) tidak mudah menyerah. Dengan sisa jari yang masih bebas dan kelincahan yang dipaksakan, ia melanjutkan pembuatan serulingnya. Prosesnya menjadi jauh lebih rumit. Mengamplas bambu dengan dua jari menempel terasa seperti mencoba menggaruk punggung dengan sikat gigi. Melubangi bambu dengan posisi tangan aneh membuatnya terlihat seperti sedang melakukan ritual pemanggilan roh kesasar. Setiap kali ia tak sengaja menyentuh permukaan seruling dengan bagian tangan yang berlem, bagian itu ikut menempel permanen. Akhirnya, setelah perjuangan heroik yang melibatkan banyak umpatan tertahan dan posisi tubuh akrobatik, seruling itu selesai.
+
+Seruling Bambu Bisik Angin itu terlihat... unik. Beberapa bagian permukaannya menempel serpihan kain celana Pak Tikno. Di ujungnya, ada bekas sidik jari yang terperangkap abadi dalam lapisan lem transparan. Tapi yang terpenting, sambungannya kokoh luar biasa. Sekokoh janji kampanye sebelum pemilu.
+
+Pak Tikno mencoba meniupnya. Suara yang keluar bukanlah bisikan angin atau panggilan untuk awan Gunawan. Suara itu melengking tinggi, mirip suara kucing terjepit pintu, diselingi dengungan rendah seperti sekawanan lebah marah yang terjebak dalam kaleng biskuit. Anehnya, suara itu membuat seekor ayam jago milik tetangganya, Bu Siti—seekor ayam bernama Jengger Merapi karena jenggernya yang merah membara dan sifatnya yang mudah tersulut emosi—berlari mendekat dengan tatapan terhipnotis.
+
+Jengger Merapi, dalam kebingungan soniknya, menabrak sebatang bambu sisa proyek Pak Tikno yang tergeletak di tanah. Sialnya, di dekat bambu itu ada sisa Lem Kilat Petir yang tercecer. Dengan bunyi "PLEK!" yang memilukan, Jengger Merapi kini terikat takdir dengan sebatang bambu kuning. Ayam itu berusaha melepaskan diri, mengepakkan sayap dengan panik, namun bambu itu menempel erat di sisi tubuhnya seperti sahabat karib yang tak mau ditinggal. Bu Siti, yang datang mencari ayam kesayangannya, hanya bisa melongo melihat unggas juara kontes adu jengger itu kini memiliki aksesori bambu permanen.
+
+"Tikno! Apa yang kau lakukan pada Jengger Merapi-ku?!" jerit Bu Siti, lebih panik daripada ayamnya.
+
+Pak Tikno, dengan jari menempel dan seruling aneh di tangan, hanya bisa mengangkat bahu. "Saya rasa... ini seni performa?" jawabnya ragu, mencoba terdengar intelek di tengah kekacauan rekat.
+
+## ## Eskalasi Lengket di Desa Rumpun Goyang
+
+Berita tentang Lem Kilat Petir dan efeknya yang ajaib sekaligus merepotkan menyebar lebih cepat dari gosip artis terbaru di Desa Rumpun Goyang. Alih-alih takut, beberapa warga justru penasaran. Pak Bejo, seorang petani singkong yang selalu bermasalah dengan pagar bambunya yang reyot, memutuskan mencoba Lem Kilat Petir. Hasilnya? Pagarnya kini berdiri tegak sekokoh benteng pertahanan, namun cangkul kesayangannya ikut menempel permanen di salah satu tiang bambu, menjadi semacam artefak pertanian modern.
+
+Lain lagi dengan Mang Udin, penjual es cendol keliling. Ia menggunakan Lem Kilat Petir untuk memperbaiki roda gerobaknya yang goyang. Roda itu memang tak goyang lagi, tapi sandal jepit favoritnya yang tak sengaja tersenggol lem kini menjadi bagian integral dari roda tersebut, berputar-putar tanpa henti seperti roda hamster eksentrik. Setiap kali ia mendorong gerobaknya, terdengar bunyi "plok-plok-plok" ritmis dari sandal yang menampar aspal.
+
+Kekacauan rekat mencapai puncaknya saat acara lomba panjat pinang tujuh belasan. Panitia, yang kehabisan tali untuk mengikat hadiah di puncak, memutuskan menggunakan Lem Kilat Petir untuk menempelkan hadiah-hadiah—sepeda mini, televisi tabung bekas, dan beberapa sisir kutu—langsung ke batang pinang yang dilumuri oli. Masalahnya, mereka juga tak sengaja menempelkan tangga bambu yang digunakan untuk memasang hadiah. Walhasil, para pemanjat pinang harus berjuang ekstra keras, tidak hanya melawan licinnya oli tapi juga menghindari tangga bambu yang menempel di posisi ganjil, membuat jalur panjat menjadi labirin vertikal yang absurd. Beberapa pemanjat bahkan pulang dengan oleh-oleh tak terduga: sepotong bambu kecil atau bungkus permen yang menempel di punggung mereka.
+
+Desa Rumpun Goyang perlahan berubah menjadi museum terbuka benda-benda yang merekat secara permanen. Ada kucing yang ekornya menempel pada genteng rumah, topi petani yang menyatu dengan gagang sapu, bahkan seekor kambing ditemukan sedang merenung di tepi sungai dengan selembar daun talas raksasa menempel di tanduknya seperti payung alami. Semuanya gara-gara Lem Kilat Petir yang ajaib itu. Toko Mak Erotika kebanjiran pesanan, meskipun ia sendiri mulai khawatir melihat tingkat kelengketan desanya yang melampaui batas kewajaran.
+
+## ## Pak Tikno Mencari Solusi (dan Kehilangan Kopi)
+
+Pak Tikno, sang biang keladi tak sengaja, merasa bertanggung jawab. Dengan jari yang masih menyatu dan seruling permanen di genggamannya (yang sesekali ia tiup untuk mengusir nyamuk, dengan efek suara yang semakin aneh), ia kembali ke toko Mak Erotika.
+
+"Mak," katanya dengan nada serius, sambil berusaha menyembunyikan tangannya yang terikat celana di belakang punggung. "Lem Kilat Petir ini... apakah ada penawarnya? Semacam... Lem Kilat Halilintar Pembatal Rekatan?"
+
+Mak Erotika, yang sedang sibuk menempel label harga baru pada sebotol kecap menggunakan lem biasa (ia kapok pakai Lem Kilat Petir setelah toples kerupuknya menyatu permanen dengan meja kasir), menggeleng pelan. "Wah, ndak ada, Tikno. Di kemasannya cuma tertulis 'Garansi Seumur Hidup Alam Semesta'. Ndak ada klausul pembatalan."
+
+Pak Tikno menghela napas. Ia melirik serulingnya. Mungkin, jika ia bisa menyempurnakan suaranya, ia bisa memanggil awan Gunawan dan meminta bantuan? Mungkin awan punya semacam embun kosmik pelarut lem super? Ide itu terdengar sangat tidak masuk akal, bahkan untuk standar Desa Rumpun Goyang.
+
+Putus asa, Pak Tikno memutuskan untuk bermeditasi di bawah rumpun bambu paling besar di desa, berharap mendapat ilham. Ia duduk bersila, meletakkan serulingnya di samping. Ia mencoba fokus, mengabaikan jari-jarinya yang lengket dan celananya yang berkibar aneh. Ia memesan secangkir kopi dari warung terdekat, yang diantarkan oleh seorang bocah. Sialnya, saat menerima cangkir, sedikit kopi tumpah dan mengenai seruling bambunya yang tergeletak. Dengan bunyi "CESS" pelan, cangkir kopi itu menempel pada seruling.
+
+Pak Tikno menatap nanar. Kini, instrumen musiknya yang sudah aneh itu memiliki aksesori tambahan berupa cangkir kopi porselen motif kembang. Ia mencoba mengangkat serulingnya. Berat sebelah. Ia mencoba meniupnya lagi. Suara yang keluar kini lebih kompleks: lengkingan kucing terjepit, dengungan lebah marah, ditambah bunyi "slurrrp" samar seolah ada yang sedang menyeruput sisa kopi di dasar cangkir.
+
+"Baiklah," gumam Pak Tikno, menyerah pada absurditas situasi. "Mungkin ini takdir. Mungkin Desa Rumpun Goyang memang ditakdirkan menjadi desa paling lengket di galaksi Bima Sakti."
+
+Ia berdiri, seruling-bercangkir-kopi di satu tangan, jari menempel-bercelana di tangan lain. Ia berjalan kembali ke rumahnya, meninggalkan rumpun bambu besar yang bergoyang pelan, seolah menertawakan nasib manusia dan perekat super mereka. Di kejauhan, terdengar suara "plok-plok-plok" ritmis dari gerobak es cendol Mang Udin yang sandalnya masih setia menemani putaran roda. Jengger Merapi, dengan bambu di sisinya, terlihat sedang mencoba mematuk cacing tanah dengan gaya yang sangat tidak aerodinamis. Kehidupan di Desa Rumpun Goyang terus berjalan, sedikit lebih lengket dari biasanya. Pak Tikno, entah bagaimana, merasa bahwa mungkin, hanya mungkin, seruling barunya yang aneh ini punya potensi tersembunyi. Mungkin suara kucing-lebah-kopi ini adalah frekuensi yang tepat untuk memanggil sesuatu yang lebih menarik dari awan Gunawan. Mungkin... seekor platipus interdimensional? Siapa tahu. Di Desa Rumpun Goyang, apa pun bisa terjadi, selama ada bambu dan lem super yang cukup kuat.
+
+---
+**Illustration:** "An Indonesian man, Pak Tikno, looking bewildered, holds a bizarre bamboo flute that has a porcelain coffee cup permanently glued to its side near the mouthpiece. His index and middle fingers on his other hand are stuck together, and a piece of his trousers is also glued to that hand. In the background, a prize rooster (Jengger Merapi) with a large bamboo pole stuck to its side looks confused, and further away, a pushcart vendor's wheel has a flip-flop sandal glued to it, slapping the ground rhythmically. The setting is a slightly chaotic village scene with hints of bamboo structures."

@@ -1,0 +1,48 @@
+# Biji Geser Penyembuh Pusing
+
+## Manifestasi Migrain Metodis
+
+Budi Santoso adalah pria yang hidupnya diatur oleh keteraturan yang nyaris patologis. Jadwal harinya dicetak dalam font Times New Roman ukuran 12, dilaminasi, dan ditempel di tiga lokasi strategis di apartemennya: sebelah cermin kamar mandi, di pintu kulkas, dan di langit-langit di atas tempat tidurnya (untuk efisiensi perencanaan saat baru bangun). Setiap aspek kehidupannya, mulai dari jumlah langkah yang dia ambil menuju kantor hingga sudut kemiringan sendok saat mengaduk kopi paginya, telah dihitung dan dioptimalkan. Namun, ada satu variabel acak yang mengganggu persamaan sempurnanya: sakit kepala.
+
+Bukan sakit kepala biasa yang bisa diatasi dengan dua butir pereda nyeri dan tidur siang singkat. Ini adalah serangan migrain kolosal, simfoni denyutan menyiksa yang terasa seolah-olah ada orkestra perkusi mini sedang berlatih di dalam tengkoraknya, dipimpin oleh konduktor yang sangat antusias tetapi tuli nada. Yang lebih aneh lagi, obat-obatan modern, terutama aspirin andalannya yang bermerek "Cepat Lega Sekali", sama sekali tidak berpengaruh. Rasanya seperti mencoba memadamkan kebakaran hutan dengan pistol air. Satu-satunya hal—dan ini benar-benar satu-satunya hal—yang bisa meredakan penderitaan Budi adalah suara ritmis yang menenangkan dari biji-biji sempoa tua warisan kakek buyutnya, seorang pedagang rempah abad ke-19 yang legendaris (atau setidaknya, begitulah cerita keluarga). Suara *klik-klak-geser* yang monoton itu entah bagaimana berhasil menenangkan badai di kepalanya. Masalahnya? Sempoa itu hilang. Lenyap. Menguap dari tempat penyimpanannya yang telah ditentukan (rak ketiga dari atas, kompartemen kedua dari kiri, diapit oleh koleksi perangko edisi terbatas Kerajaan Absurdistan).
+
+## Aspirin dan Artefak Akustik
+
+Sakit kepala Budi kali ini mencapai level bencana. Orkestra perkusi di kepalanya tampaknya telah merekrut anggota baru—seksi trombon yang sangat sumbang. Aspirin "Cepat Lega Sekali" kembali gagal total, hanya meninggalkan rasa samar jeruk nipis di lidahnya. Dokter keluarganya, Dr. Wijaya, seorang pria dengan kumis yang tampak meragukan eksistensinya sendiri, hanya bisa mengangkat bahu setelah serangkaian tes yang tidak meyakinkan. "Mungkin stres, Pak Budi? Atau alergi terhadap angka ganjil? Terapi warna ungu muda kadang membantu," sarannya tanpa banyak keyakinan.
+
+Putus asa, Budi menyimpulkan bahwa satu-satunya jalan keluar adalah menemukan kembali artefak akustik penyelamatnya. Pencariannya dimulai dari tetangga sebelahnya, Ibu Ratmi, seorang wanita paruh baya eksentrik yang rumahnya lebih mirip museum barang-barang terlupakan daripada tempat tinggal. Ibu Ratmi percaya bahwa setiap objek memiliki "frekuensi numerik intrinsik" dan mengklaim bisa berkomunikasi dengan sendok garpu tua.
+
+"Ah, sempoa Kakek Buyutmu?" seru Ibu Ratmi, matanya berbinar di balik kacamata tebal berlensa tiga. "Benda dengan resonansi Pi yang kuat itu? Aku merasakan getarannya tempo hari, sedikit terdistorsi. Mungkin ia tersesat di... *Pasar Barang Lupa*."
+
+Pasar Barang Lupa, menurut legenda urban yang dibisikkan Ibu Ratmi, adalah pasar loak nomaden yang hanya muncul di lokasi acak saat terjadi fenomena langit yang cukup membingungkan (gerhana bulan parsial, hujan meteor minor, atau sekadar awan yang bentuknya mirip tapir). Pasar ini konon menjual barang-barang yang benar-benar telah dilupakan oleh pemilik aslinya, bukan sekadar hilang. "Kau perlu peta," kata Ibu Ratmi, lalu dengan sigap menggambar serangkaian garis berliku dan simbol aneh (termasuk gambar teko teh bersayap) di belakang struk belanjaan diskon deterjen miliknya. "Ikuti aroma nostalgia dan belok kiri di persimpangan penyesalan."
+
+Dengan peta yang meragukan dan kepala yang berdenyut hebat, Budi, entah bagaimana, berhasil menemukan pasar tersebut di sebuah gang buntu di belakang pabrik tahu yang sudah tidak beroperasi. Tempat itu persis seperti yang digambarkan: hiruk pikuk penjual aneh menjajakan barang-barang seperti koleksi lengkap kancing baju piama sebelah kiri, manual instruksi untuk perangkat yang tidak pernah ditemukan, dan toples berisi udara dari dekade yang berbeda (dengan label harga yang bervariasi).
+
+Di tengah kekacauan itu, dia menemukan sebuah kios reyot bertuliskan "Pak Jatmiko: Penyedia Solusi Akustik Kuno & Teka-teki Tidak Perlu". Pak Jatmiko, seorang pria kurus dengan rambut menyerupai sarang burung yang baru saja diterpa badai, mengklaim memiliki sempoa yang dicari Budi. "Ah, ya, si Penghitung Berhantu," gumam Pak Jatmiko, mengelus bingkai kayu sempoa itu. "Suaranya bisa menenangkan jiwa yang paling gelisah sekalipun, atau memulai perang saudara skala kecil, tergantung moodnya. Tapi aku tidak bisa memberikannya begitu saja."
+
+Tentu saja tidak. Pak Jatmiko hanya akan menyerahkan sempoa itu jika Budi bisa menyelesaikan teka-teki aritmatika super rumit—menghitung jumlah total kemungkinan permutasi dari semua biji beras dalam sekarung goni hipotetis—menggunakan sempoa lain yang jelas-jelas rusak. Beberapa bijinya macet total, sementara yang lain bergerak dengan keengganan yang dramatis.
+
+Saat Budi berjuang dengan sempoa rusak itu, sakit kepalanya mencapai crescendo. Dalam kabut penderitaan, sebuah kesadaran melintas. Rasa jeruk nipis dari aspirin tadi... dia ingat keponakannya yang berusia delapan tahun, si biang onar kecil bernama Dito, pernah "membantu" menyortir kotak obatnya minggu lalu. Mungkinkah? Dia merogoh sakunya, mengeluarkan sebutir "aspirin" lagi, dan mencicipinya dengan hati-hati. Benar saja. Itu bukan aspirin. Itu adalah permen pelega tenggorokan rasa jeruk nipis, jenis yang sering diberikan neneknya. Keponakannya pasti menukar isinya! Bertahun-tahun dia menelan permen sambil mengira itu obat!
+
+Gelombang campuran antara marah, geli, dan sakit kepala yang memuncak membuat tangannya gemetar. Sempoa rusak itu terlepas dari genggamannya, jatuh ke meja dengan bunyi *BRAK* yang keras. Ajaibnya, atau mungkin karena hukum fisika yang sedang cuti, benturan itu membuat biji-biji yang macet terlepas dan secara acak melompat ke posisi yang... entah bagaimana... merupakan jawaban yang benar untuk teka-teki Pak Jatmiko.
+
+## Audit Akustik Tak Terduga
+
+Pak Jatmiko menatap sempoa rusak itu, lalu ke Budi, lalu kembali ke sempoa. Alisnya yang lebat bertaut dalam kebingungan, atau mungkin kekaguman. "Luar biasa," bisiknya. "Teknik 'Gravitasi Terapan Acak'. Aku belum pernah melihatnya berhasil sebelumnya." Tanpa banyak kata lagi, dia menyerahkan sempoa warisan itu kepada Budi.
+
+Dengan tangan gemetar karena antisipasi, Budi mulai menggeser biji-biji sempoa warisannya. *Klik-klak-geser*. Ritme yang familier itu mengalir seperti balsam ke otaknya yang meradang. Seketika, orkestra perkusi di kepalanya mulai mengemasi instrumen mereka. Sakit kepalanya mereda, digantikan oleh keheningan yang membahagiakan.
+
+Namun, kebahagiaan itu berumur pendek. Suara klik-klak sempoa tampaknya telah memicu alarm yang tak terlihat. Dari sudut-sudut gelap Pasar Barang Lupa, muncul beberapa sosok—lima tepatnya—mengenakan setelan abu-abu yang identik dan kacamata hitam meskipun berada di dalam gang yang remang-remang. Mereka membawa perangkat aneh yang tampak seperti persilangan antara pengering rambut dan detektor logam.
+
+"Subjek teridentifikasi," kata salah satu dari mereka dengan suara monoton tanpa emosi. "Memancarkan frekuensi numerik sub-harmonik ilegal tingkat tujuh. Kami dari Divisi Audit Akustik Internal Semesta. Anda telah melanggar Peraturan Keseimbangan Kalkulasi Pasal 3 Ayat 14b. Serahkan artefak itu."
+
+## Pelarian dan Permen Jeruk Nipis
+
+Sebelum Budi bisa memproses absurditas situasi tersebut, Ibu Ratmi tiba-tiba muncul di sebelahnya, menyeret sebuah gerobak penuh jam weker antik yang berdentang dan berdering dengan hiruk-pikuk yang memekakkan telinga. "Lari, Budi!" teriaknya, sambil menyetel semua jam weker ke mode alarm paling keras secara bersamaan. Para Auditor Akustik tampak bingung oleh serangan sonik yang tidak terduga itu, perangkat mereka berputar tak menentu.
+
+Budi tidak perlu disuruh dua kali. Mencengkeram sempoa kesayangannya, dia berlari melalui labirin kios dan lorong pasar, dipandu oleh insting dan sisa-sisa peta Ibu Ratmi yang sekarang lebih mirip coretan abstrak. Dia berhasil keluar dari gang itu tepat saat suara jam weker mulai mereda, meninggalkan para Auditor Akustik menggosok telinga mereka yang berdengung.
+
+Kembali di apartemennya yang tenang dan teratur, Budi menatap sempoa di tangannya, lalu ke sekotak permen jeruk nipis yang menyamar sebagai aspirin. Sakit kepalanya hilang, setidaknya untuk saat ini. Mungkin memang ada hubungannya dengan suara sempoa. Mungkin juga hanya efek plasebo yang sangat kuat, diperparah oleh kesadaran bahwa dia telah menelan permen selama bertahun-tahun. Siapa yang peduli? Yang penting berhasil. Dia memutuskan untuk menyimpan sempoa itu di tempat yang lebih aman—brankas mini di bawah tumpukan laporan pajak tahunan—dan mungkin mulai membeli aspirin dari apotek yang berbeda. Keteraturan mungkin baik, tetapi sedikit kekacauan sonik sesekali ternyata bisa sangat menyembuhkan.
+
+---
+**Illustration:** "A man in a meticulously neat suit frantically clutching an old wooden abacus, running through a bizarre flea market filled with impossible objects (like socks for only left feet and jars of 'vintage air'). He's being chased by five stern-looking figures in identical grey suits holding strange hairdryer-like devices, while an eccentric old lady gleefully pushes a cart full of loudly ringing alarm clocks towards the pursuers. The overall style is whimsical, slightly chaotic, and cartoonishly absurd."

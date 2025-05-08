@@ -1,0 +1,44 @@
+# Saga Minyak Goreng dan Tanduk Absurd
+
+## Di Mana Tanduk Bertemu Penggorengan
+
+Di sebuah sudut peradaban yang secara geografis dikenal sebagai Perumahan Griya Asri Sejahtera Lestari VII (nama yang dipilih oleh komite yang jelas dibayar per huruf), hiduplah seorang pria bernama Bambang Prakoso. Bambang bukanlah tipe pahlawan epik. Dia lebih mirip karakter figuran yang secara tidak sengaja tersorot kamera terlalu lama. Pekerjaannya di departemen arsip sebuah instansi pemerintah yang mengurusi regulasi penomoran bantal nasional membuatnya ahli dalam hal-hal membosankan, namun sama sekali tidak siap menghadapi drama domestik skala kosmik—atau setidaknya, skala dapur.
+
+Obsesi terbaru Bambang adalah minyak goreng. Bukan sembarang minyak goreng, tentu saja. Ia sedang dalam misi suci menciptakan "Minyak Goreng Ultra-Sehat Anti-Gravitasi" (nama masih tentatif), sebuah ramuan ajaib yang ia yakini akan merevolusi dunia penggorengan, atau paling tidak, mengurangi tagihan listriknya sedikit. Proses pembuatannya melibatkan alpukat yang dipetik pada fase bulan tertentu, ekstrak lumut dari sisi utara pohon beringin keramat (menurut blog yang ia baca), dan—ini bagian penting—pemanasan dengan metode *sous-vide* menggunakan alat rakitan sendiri yang lebih mirip instalasi seni gagal daripada peralatan dapur.
+
+Masalahnya, Griya Asri Sejahtera Lestari VII memiliki peraturan yang jauh lebih aneh daripada obsesi minyak goreng Bambang. Setiap tahun, tepatnya pada tanggal 17 Agustus pukul 17:17, setiap rumah *wajib* memajang Tanduk Rusa Tiruan Terbaik di teras depan. Peraturan ini, yang dikenal sebagai "Regulasi Tanduk Agung", adalah warisan dari pendiri kompleks, seorang pensiunan eksentrik bernama Bapak Soewignyo, yang mengklaim dirinya keturunan bangsawan Skandinavia (meskipun aksen medoknya lebih kental daripada gudeg). Tidak ada yang tahu mengapa harus tanduk rusa, apalagi tiruan. Rumor mengatakan Bapak Soewignyo alergi terhadap binatang berbulu, termasuk rusa asli, tapi sangat menyukai estetika hutan pinus yang tidak ada di sekitar perumahan.
+
+## Ledakan Tak Terduga dan Kemarahan Bertanduk
+
+Suatu sore yang lembap, ketika matahari menggantung di langit seperti bola lampu 40 watt yang kelelahan, Bambang memutuskan untuk menguji coba prototipe Minyak Goreng Ultra-Sehat Anti-Gravitasi Mark III. Targetnya: tahu isi. Dengan penuh khidmat, ia menuangkan cairan kehijauan berbau samar lumut itu ke dalam wajan yang terhubung dengan alat *sous-vide*-nya.
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan hukum fisika konvensional, atau bahkan akal sehat. Alih-alih mendesis lembut, minyak itu mengeluarkan suara mirip kucing terjepit pintu, diikuti kilatan cahaya ungu, dan ledakan dahsyat yang mengguncang seluruh blok. Tahu isi melesat ke stratosfer (atau setidaknya ke atap tetangga), meninggalkan kawah kecil di wajan Bambang dan awan asap beraroma alpukat gosong plus lumut terbakar.
+
+Namun, kerusakan terparah terjadi di seberang jalan. Tanduk Rusa Tiruan Terbaik milik Pak Hartono, tetangga Bambang yang paling fanatik terhadap Regulasi Tanduk Agung, hancur berkeping-keping. Tanduk itu bukan sembarang tanduk; itu adalah model "Aristokrat Alpen Deluxe" edisi terbatas, lengkap dengan sertifikat keaslian (tiruan) dan plakat kuningan bertuliskan "Kebanggaan Keluarga Hartono".
+
+Pak Hartono, seorang pria yang struktur tulangnya tampak dirancang khusus untuk menyimpan kemarahan, muncul di depan pintu rumahnya seperti dewa murka versi pensiunan PNS. Wajahnya semerah bata, kumisnya bergetar hebat. "Bambang!" raungnya, suaranya memecah keheningan pasca-ledakan. "Tanduk saya! Pusaka keluarga saya! Anda... Anda... penggoreng tahu tak bertanggung jawab!"
+
+## Perburuan Tanduk dan Rahasia Pupuk Istri
+
+Panik, Bambang berjanji akan mengganti tanduk itu. Namun, masalah baru muncul. Satu-satunya toko di kota yang menjual Tanduk Rusa Tiruan Berkualitas™, "Sentosa Horn Emporium", tutup sementara. Papan pengumumannya bertuliskan: "Tutup untuk inventarisasi spiritual dan kalibrasi ulang aura tanduk. Kembali saat wangsit tiba." Ini sangat tidak membantu.
+
+Putus asa, Bambang mencoba mencari alternatif. Pasar loak hanya menawarkan tanduk kambing bekas dan hiasan dinding macrame usang. Internet penuh dengan penjual tanduk asli, yang jelas melanggar semangat Regulasi Tanduk Agung (dan mungkin hukum perlindungan satwa liar). Ia bahkan mempertimbangkan untuk memahatnya sendiri dari sabun batangan, tetapi keterampilan seninya terbatas pada menggambar manusia lidi.
+
+Sementara Bambang sibuk dengan perburuan tanduknya yang sia-sia, istrinya, Siti, tampak tenang berkebun di halaman belakang. Siti memiliki hobi baru: mengembangkan pupuk organik super. Ramuannya, yang disimpan dalam jeriken bekas minyak goreng (ironis, bukan?), berbau seperti kaus kaki basah yang difermentasi, tetapi tanamannya tumbuh subur secara mencurigakan. Mawar-mawarnya kini sebesar kepala manusia, dan pohon cabainya menghasilkan buah yang bisa membuat naga menangis. Siti, dalam ketidaktahuannya, kadang menggunakan jeriken bekas itu untuk menampung air siraman, tanpa menyadari ada residu pupuk super konsentrat yang tertinggal. Air siraman inilah yang kadang ia gunakan untuk mengisi ulang botol semprot air di dapur, yang *secara kebetulan* digunakan Bambang untuk membersihkan alat *sous-vide* minyak gorengnya pagi itu. Sedikit kontaminasi silang, sedikit panas dari alat rakitan Bambang, sedikit minyak alpukat-lumut yang tidak stabil... *boom*. Hukum kimia yang aneh memang bekerja dengan cara misterius.
+
+Pak Hartono, sementara itu, tidak tinggal diam. Ia mulai menggalang dukungan warga untuk menuntut Bambang atas "vandalisme bertanduk" dan "pelanggaran ketertiban umum melalui penggorengan eksotis". Ia bahkan menyebarkan pamflet berisi sketsa kasar wajah Bambang dengan tanduk patah di atas kepalanya.
+
+## Klimaks di Hari Tanduk dan Wahyu Minyak Goreng Nasional
+
+Hari penilaian Regulasi Tanduk Agung tiba. Suasana tegang. Pak Hartono berdiri di podium darurat di taman kompleks, siap membacakan tuntutannya terhadap Bambang, yang berdiri gemetar di sudut, tanpa tanduk pengganti.
+
+Tepat ketika Pak Hartono membuka mulutnya, terdengar ledakan kedua dari arah rumah Bu Laksmi di ujung blok. Beberapa detik kemudian, ledakan ketiga dari rumah Pak RT. Lalu keempat, kelima... Serangkaian ledakan kecil namun signifikan menggema di seluruh Griya Asri Sejahtera Lestari VII, masing-masing diikuti oleh suara pecahan plastik dan pekikan kaget. Ternyata, banyak warga lain yang tergiur harga murah "Minyak Goreng Curah Ekonomis Cap Roket" yang baru beredar di pasar keliling. Minyak ini, entah bagaimana, memiliki komposisi kimia yang sangat reaktif terhadap residu pupuk super Siti yang kini—tanpa disadari—telah mencemari sebagian kecil pasokan air kompleks melalui sistem drainase yang buruk.
+
+Kepanikan massal terjadi. Orang-orang berlarian keluar rumah, bukan karena takut pada ledakan kecil itu, tetapi karena prospek hidup tanpa Tanduk Rusa Tiruan Terbaik yang memenuhi standar Regulasi Tanduk Agung. Pak Hartono berdiri terpaku di podium, tuntutannya terlupakan, menyaksikan mimpinya tentang supremasi tanduk hancur berkeping-keping di seluruh kompleks.
+
+Di tengah kekacauan itu, Bambang menyadari sesuatu. Ledakan minyak gorengnya bukanlah aib pribadi, melainkan bagian dari fenomena kolektif yang jauh lebih absurd. Dia mungkin orang pertama, tetapi jelas bukan yang terakhir.
+
+Regulasi Tanduk Agung ditangguhkan tanpa batas waktu. Fokus warga beralih dari estetika tanduk ke keamanan minyak goreng dan kualitas air ledeng. Bambang tidak pernah berhasil menciptakan Minyak Goreng Ultra-Sehat Anti-Gravitasi, tetapi ia menemukan kedamaian dalam menggunakan minyak goreng biasa dari supermarket. Siti berjanji akan lebih berhati-hati dengan pupuk supernya. Dan Griya Asri Sejahtera Lestari VII? Yah, kompleks itu tetap sedikit aneh, tetapi setidaknya kini bebas dari tirani tanduk rusa tiruan—meskipun digantikan oleh paranoia kolektif terhadap wajan panas.
+
+---
+**Illustration:** "A chaotic suburban neighborhood scene in bright daylight. In the foreground, a man (Bambang) with singed hair and wide eyes stares blankly at a smoking frying pan containing only a tiny crater. Across the street, another man (Pak Hartono) with an impressively large mustache gestures furiously towards the shattered remains of an overly ornate plastic deer antler mounted on his porch. In the background, several small, comical explosions erupt from different houses, sending plastic antler fragments flying like confetti, while confused residents peek out from their windows. The overall style is whimsical and slightly exaggerated."

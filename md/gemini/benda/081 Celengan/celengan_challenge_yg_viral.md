@@ -1,0 +1,38 @@
+# Revolusi Finansial Ayam Jago Keramik
+
+## Munculnya Monumen Moneter Misterius
+
+Kampung Suka Gegep, sebuah pemukiman yang lebih terkenal karena insiden tahunan kabel listriknya yang selalu tersangkut layangan anak-anak daripada kontribusinya pada Produk Domestik Bruto nasional, tiba-tiba menjadi pusat perhatian jagat maya lokal. Bukan karena prestasi warganya dalam lomba panjat pinang antar-RW (yang selalu berakhir dengan semua peserta terjebak di puncak karena lupa cara turun), melainkan karena kemunculan mendadak sebuah entitas keramik kolosal berbentuk ayam jago di tengah lapangan voli satu-satunya.
+
+Ayam jago ini bukan sembarang ayam jago. Tingginya melampaui tiang listrik terdekat dan lebarnya cukup untuk menampung rapat RT yang biasanya hanya dihadiri lima orang (termasuk kucing Pak RT yang selalu dianggap kuorum). Warnanya merah menyala dengan bintik-bintik emas pudar yang membuatnya tampak seperti baru saja kalah taruhan dengan seniman grafiti lokal. Yang paling membingungkan, di punggungnya terdapat sebuah lubang seukuran kepala manusia dewasa, dengan plakat kecil bertuliskan: "Masukkan Koin Anda Di Sini. Jadilah Legenda Finansial!"
+
+Bambang Sukamto, seorang warga yang dedikasinya pada tren internet melebihi dedikasinya pada pekerjaan paruh waktunya sebagai penguji ketahanan sofa di toko mebel, adalah orang pertama yang menyadari potensi viral fenomena ini. Ponsel pintarnya, yang lebih sering menampilkan notifikasi dari aplikasi tari-tarian aneh daripada panggilan masuk, segera mengabadikan momen tersebut. Dalam hitungan jam, tagar #ChallengeCelenganAyamSukaGegep meledak, dipopulerkan oleh akun misterius bernama "@CelenganMaster69" yang menjanjikan "Hadiah Tak Terhingga" bagi siapa pun yang berhasil memasukkan koin terbanyak ke dalam perut sang ayam keramik raksasa dalam waktu satu bulan.
+
+## Demam Koin dan Konspirasi Tingkat Kampung
+
+Kampung Suka Gegep sontak dilanda demam koin. Kehidupan yang tadinya berjalan dengan ritme monoton—bangun pagi, mengeluh soal harga cabai, tidur siang, mengeluh soal sinetron malam—kini berubah menjadi perburuan koin receh yang fanatik.
+
+Ibu-ibu yang biasanya berkumpul untuk bergosip kini membentuk sindikat pencari koin, menyisir setiap sudut warung dan laci lemari dengan determinasi seorang arkeolog yang mencari peradaban hilang. Bapak-bapak mengubah garasi mereka menjadi bengkel modifikasi alat-alat rumah tangga agar bisa melontarkan koin ke lubang celengan dari jarak jauh (sebuah inovasi yang lebih sering mengakibatkan kaca jendela pecah daripada koin masuk). Anak-anak kecil, yang sebelumnya hanya mengenal nilai uang dari jajanan warung, kini fasih menghitung denominasi koin dan menegosiasikan tarif jasa "lempar koin profesional" dengan orang tua mereka.
+
+Bambang, tentu saja, berada di garis depan revolusi finansial ini. Ia menukar koleksi perangko langka peninggalan kakeknya (yang ternyata 90% palsu) dengan sekarung koin lima ratusan. Ia bahkan mengikuti kursus kilat "Yoga Koin" yang menjanjikan peningkatan akurasi lemparan melalui meditasi dan peregangan otot jari kelingking. Setiap malam, ia berdiri di depan ayam keramik itu, melakukan ritual lemparan yang rumit sambil menggumamkan mantra-mantra yang ia temukan di forum daring penggemar celengan.
+
+Namun, di tengah euforia kolektif ini, beberapa kejanggalan mulai terasa. Pertama, suara koin yang masuk ke dalam celengan terdengar aneh. Bukan bunyi denting logam bertemu keramik yang memuaskan, melainkan lebih mirip suara mesin penyedot debu yang sedang tersedak kaus kaki. Kedua, meskipun ribuan koin telah dilemparkan setiap hari, celengan itu tidak pernah tampak lebih penuh. Ketiga, beberapa warga melaporkan kehilangan koin-koin receh dari tempat-tempat yang tidak masuk akal, seperti dari dalam sepatu bot atau di balik lukisan pemandangan sawah yang tergantung miring di ruang tamu.
+
+Pak RT, seorang pria bernama Diman yang memelihara kumis lebih tebal dari kesabarannya, mencoba melakukan investigasi. Namun, usahanya selalu terhambat. Laporannya ke pihak kelurahan ditolak karena dianggap "kurang mendesak dibandingkan masalah got mampet". Upayanya menginterogasi ayam keramik itu hanya menghasilkan keheningan yang canggung dan pandangan kasihan dari warga yang lewat. Investigasinya terhadap akun @CelenganMaster69 menemui jalan buntu di firewall murahan warung internet lokal.
+
+## Hari Penghitungan dan Wahyu yang Mengecewakan
+
+Sebulan berlalu dalam kabut persaingan sengit dan aroma logam koin yang samar. Hari pengumuman pemenang tiba. Lapangan voli dipenuhi warga yang membawa harapan setinggi ayam keramik itu sendiri. Bambang berdiri paling depan, kemeja terbaiknya sedikit lusuh karena terlalu sering digunakan untuk mengelap koin.
+
+Tepat pukul dua siang, sebuah mobil van berwarna krem kusam berhenti di dekat celengan. Keluarlah sesosok pria kurus berkacamata tebal dengan rambut acak-acakan yang tampak seperti baru saja bergulat dengan konsep fisika kuantum. Ia memperkenalkan diri sebagai Profesor Edi Guntoro dari Departemen Sosiologi Eksperimental Universitas Entah Dimana.
+
+Dengan senyum lebar yang lebih menunjukkan antusiasme ilmiah daripada empati, Profesor Edi menjelaskan segalanya. Ternyata, #ChallengeCelenganAyamSukaGegep adalah bagian dari disertasinya yang berjudul: "Analisis Komparatif Pengaruh Gamifikasi Berbasis Keramik terhadap Perilaku Akumulasi Logam Berat Tingkat Komunitas Pinggiran dalam Menghadapi Ketidakpastian Ekonomi Mikro dan Makro: Studi Kasus Kampung Suka Gegep".
+
+Ayam keramik raksasa itu, lanjutnya, bukanlah celengan biasa. Itu adalah "Unit Pengumpulan dan Redistribusi Mikrofinansial Otomatis" (UPRMO). Setiap koin yang masuk langsung disortir berdasarkan ukuran dan berat oleh mekanisme internal yang rumit (yang menjelaskan suara aneh itu), lalu secara otomatis ditransfer melalui sistem pipa bawah tanah (yang dipasang diam-diam saat warga sibuk menonton final liga dangdut) ke rekening sebuah yayasan pelestarian bekicot langka di ujung pulau. Akun @CelenganMaster69 dijalankan oleh asistennya, seorang mahasiswa magang yang dibayar dengan voucher makan siang.
+
+Dan hadiahnya? Profesor Edi mengeluarkan setumpuk kertas dari tasnya. Bukan uang tunai, bukan mobil, bukan pula liburan ke pantai impian. Hadiahnya adalah sertifikat partisipasi yang dicetak di atas kertas daur ulang dengan tinta berbahan dasar kedelai, ditambah voucher diskon sebesar 3,75% (setelah pajak) untuk pembelian kerupuk udang di warung Mak Icih.
+
+Kerumunan terdiam. Keheningan yang pecah hanya oleh suara dengungan samar dari dalam perut ayam keramik dan decak kagum Profesor Edi saat melihat grafik partisipasi warga di tabletnya. Bambang menatap sertifikat di tangannya, lalu ke arah ayam jago keramik, lalu ke ponselnya yang baru saja bergetar menampilkan notifikasi challenge viral terbaru: #LombaMelipatSelimutDenganMataTertutup. Ia mengangkat bahu. Setidaknya, ia kini punya cerita absurd untuk dibagikan di grup WhatsApp keluarga. Revolusi finansial mungkin gagal, tapi konten selalu menang.
+
+---
+**Illustration:** "A ridiculously oversized ceramic rooster piggy bank standing tall in a humble village square, villagers are frantically throwing coins at it using absurd contraptions like catapults made from bamboo and slingshots powered by rubber chickens. One man in the foreground, Bambang, is doing a complicated yoga pose while aiming a coin. A thin, nerdy professor with wild hair stands beside the rooster, gleefully taking notes on a clipboard, oblivious to the chaos. The style should be comical and slightly surreal, reminiscent of cartoon absurdity."

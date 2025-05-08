@@ -1,0 +1,48 @@
+# Mesin Pengganda Kenyal Nan Absurd
+
+## Rutinitas yang Lebih Datar dari Kertas HVS
+
+Budi Santoso menjalani hidup yang, jika diukur dengan skala kegembiraan seismograf, akan menghasilkan garis lurus sempurna yang bahkan lebih membosankan daripada grafik penjualan pupuk kompos di musim kemarau. Setiap pagi, tepat pukul 07:59 (karena datang lebih awal adalah pemborosan waktu pribadi dan datang terlambat adalah pelanggaran disiplin minor yang tercatat di Formulir K-11/b), Budi sudah duduk manis di depan mesin fotokopi raksasa di Departemen Arsip dan Pengelolaan Dokumen Kurang Penting (DAPDKP). Mesin itu, sebuah artefak teknologi bernama bombastis "Xerxes 9000-XL Turbo Pro Max Plus Ultra", lebih sering berfungsi sebagai penghangat ruangan daripada alat pengganda dokumen. Konon, mesin ini dibeli dengan sisa anggaran akhir tahun dekade lalu, dipilih berdasarkan jumlah tombol terbanyak dan brosur paling mengkilap, bukan berdasarkan kebutuhan aktual departemen yang kerjaannya hanya mengarsipkan memo tentang memo rapat sebelumnya.
+
+Hidup Budi berputar di antara tiga titik: meja kerjanya yang dipenuhi tumpukan kertas berwarna krem kusam, mesin Xerxes 9000-XL yang mendengung misterius, dan satu sumber kebahagiaan kecil nan kenyal – kue mochi legendaris Bu Lilik dari kantin bawah tanah gedung. Mochi Bu Lilik bukanlah mochi biasa. Teksturnya pas, tidak terlalu lengket hingga membuat gigi palsu atasan lepas, namun juga tidak terlalu keras seperti kerikil berbalut tepung. Isian kacang merahnya, kata para penggemar fanatik (yang sebagian besar adalah pegawai DAPDKP yang kurang kerjaan), memiliki tingkat kemanisan yang tepat untuk mengimbangi kepahitan hidup sebagai abdi negara tingkat rendah. Masalahnya, mendapatkan mochi ini butuh perjuangan: antrean panjang saat jam makan siang, dan seringkali kehabisan jika Budi terlalu sibuk memilah formulir permohonan penggantian staples yang hilang.
+
+## Ketika Tombol Aneh Mengubah Segalanya
+
+Suatu Selasa yang gerimis dan sama sekali tidak istimewa, ketika Xerxes 9000-XL sedang dalam mode merajuk (menolak mencetak lebih dari tiga lembar tanpa jeda sepuluh menit untuk "kontemplasi termal," begitu menurut layar LCD-nya yang berkedip-kedip), Budi menemukan sesuatu. Di panel samping yang biasanya tertutup debu dan sarang laba-laba hipotetis, ada sebuah tombol kecil berwarna hijau giok yang tidak pernah ia perhatikan sebelumnya. Label di bawahnya ditulis tangan dengan spidol permanen yang hampir luntur: "Replikasi Objek Minor Skala 1:1 (Eksperimental - Gunakan dengan Risiko Sendiri & Jangan Lapor ke Bagian IT)".
+
+Rasa ingin tahu, sebuah emosi langka yang biasanya terkubur di bawah tumpukan formulir, menggelitik Budi. Dengan jantung berdebar sedikit lebih kencang dari biasanya (mungkin setara debaran saat melihat ada diskon 5% untuk pembelian pulsa di aplikasi), Budi melirik ke sekeliling. Sepi. Pak Harjono, atasannya yang terhormat, sedang mengikuti "Rapat Koordinasi Sinkronisasi Penyeragaman Warna Map Arsip Triwulan Keempat". Kesempatan emas.
+
+Dengan gemetar, Budi mengeluarkan mochi terakhirnya yang ia simpan dari kemarin (sudah agak keras, tapi masih layak). Ia meletakkannya di atas kaca pemindai, menutup penutupnya pelan-pelan seolah takut membangunkan dewa mesin fotokopi, lalu menekan tombol hijau giok itu. Mesin mendengung lebih keras dari biasanya, lampu-lampunya berkedip liar seperti diskotik tahun 80-an, lalu hening. Budi membuka penutup. Di sebelah mochi aslinya yang agak gepeng karena tekanan, tergeletak replika yang… nyaris sempurna. Warnanya sedikit lebih pucat, seperti mochi yang baru saja melihat hantu birokrasi, tapi bentuk dan ukurannya identik.
+
+Budi mengambil replika itu. Rasanya sedikit aneh, agak terlalu halus, seperti plastik murahan yang berusaha menyamar jadi sutra. Dengan ragu, ia menggigitnya. Rasanya… ada. Manisnya ada, tekstur kenyalnya ada, tapi terasa seperti gema dari rasa asli. Seperti mendengarkan lagu favoritmu melalui telepon kaleng. "Lumayan," gumam Budi, lebih untuk meyakinkan dirinya sendiri. "Hemat waktu antre." Dia tidak menyadari bahwa ini adalah awal dari sebuah obsesi yang sangat spesifik dan agak konyol.
+
+## Banjir Mochi dan Angka Misterius di Tagihan Listrik
+
+Hari-hari berikutnya, hidup Budi menjadi sedikit lebih berwarna. Atau lebih tepatnya, lebih beraroma mochi. Setiap ada kesempatan, ia akan "memfotokopi" mochi. Mochi kacang merah, mochi pandan, bahkan mochi isi durian (yang menghasilkan aroma aneh di ruang arsip selama tiga hari dan memicu memo internal tentang "Potensi Bahaya Gas Tidak Dikenal di Area Kerja"). Budi menjadi populer sesaat di kalangan rekan kerja level bawah, membagikan mochi replika dengan senyum misterius. Mereka memakannya tanpa banyak tanya, mungkin karena makanan gratis di lingkungan kantor adalah anomali yang patut disyukuri, bukan dipertanyakan.
+
+Namun, keanehan mulai muncul. Mochi replika, jika dibiarkan terlalu lama, cenderung kehilangan "integritas struktural"-nya, meleleh menjadi gumpalan lengket berwarna pucat yang meninggalkan noda samar di meja. Beberapa rekan kerja mengeluh sakit perut ringan, tapi menyalahkannya pada air galon kantor yang memang sudah lama dicurigai.
+
+Sementara itu, Pak Harjono, dengan insting birokratnya yang setajam silet tumpul, mulai mencium ada yang tidak beres. Bukan aroma mochi durian, tapi anomali pada laporan bulanan. "Santoso," panggilnya suatu pagi, matanya menyipit di balik kacamata berbingkai tebal. "Tagihan listrik bulan ini naik 0.0017 persen. Dan penggunaan toner warna hijau matcha melonjak secara tidak proporsional. Ada penjelasan logis untuk ini? Jangan bilang kau mencetak poster kampanye lingkungan secara diam-diam lagi."
+
+Budi menelan ludah, yang tiba-tiba terasa agak kenyal. "Tidak, Pak. Mungkin… mungkin mesinnya perlu *servis*? Pemanasan global?" kilahnya, berharap terdengar cukup bodoh untuk dipercaya. Pak Harjono menatapnya curiga, lalu kembali menatap angka-angka di laporannya, bergumam tentang perlunya membentuk "Tim Investigasi Ad-Hoc Penggunaan Sumber Daya Tidak Efisien".
+
+## Bencana Kenyal Bernama Formulir KB-7 Alpha
+
+Puncaknya datang pada hari Jumat keramat. Budi sedang dikejar tenggat waktu untuk menggandakan Formulir KB-7 Alpha, dokumen mahapenting yang berisi "Pedoman Klasifikasi Ulang Debu Arsip Berdasarkan Tingkat Keusangan Visual dan Potensi Alergi". Pak Harjono mondar-mandir seperti singa lapar di depan kandang zebra yang terbuat dari kertas. Di saat bersamaan, Bu Lilik baru saja mengeluarkan mochi kacang merah edisi terbatas dengan taburan wijen ekstra. Dilema!
+
+Dalam kepanikan, Budi membuat keputusan fatal. Dia meletakkan setumpuk Formulir KB-7 Alpha di *feeder* atas, lalu dengan cepat menyelipkan satu mochi kacang merah di kaca pemindai untuk "sekali jalan". Dia menekan tombol "Copy" dan tombol hijau giok hampir bersamaan.
+
+Xerxes 9000-XL mengeluarkan suara tersedak yang mengerikan, seperti robot yang mencoba menelan bola boling. Lampu-lampunya berkedip tak beraturan, lalu mengeluarkan asap tipis beraroma kertas terbakar dan… kacang merah manis. Kertas mulai keluar, tapi bukan salinan biasa. Lembar pertama adalah Formulir KB-7 Alpha yang sebagian transparan, dengan tekstur agak lengket dan aroma mochi yang samar. Lembar kedua menampilkan diagram alir klasifikasi debu yang tercetak di atas gambar mochi gepeng raksasa. Lembar ketiga kosong, tapi terasa kenyal saat disentuh. Lalu mesin mati total.
+
+Lebih buruk lagi, alarm sistem arsip digital berbunyi nyaring. Rupanya, saat mesin memindai mochi dan formulir bersamaan, metadata dokumen penting itu tercampur dengan deskriptor aneh: "Klasifikasi: Rahasia. Tingkat Keusangan: Visual Tinggi. Potensi Alergi: Debu & Kacang Merah. Tekstur: Kenyal. Rasa: Manis Dominan. Status: Perlu Segera Dikonsumsi Sebelum Melempem." Sistem menolak mengarsipkan dokumen dengan metadata yang dianggap "tidak koheren secara birokratis".
+
+## Solusi Absurd untuk Masalah yang Lebih Absurd
+
+Pak Harjono menyerbu masuk, wajahnya merah padam seperti map arsip kategori "Sangat Mendesak Sekali". Investigasi singkat (yang melibatkan interogasi intens gaya birokrat dan pemeriksaan noda lengket di mesin) dengan cepat mengungkap biang keroknya. Budi pasrah.
+
+Namun, alih-alih dipecat atau diturunkan pangkatnya menjadi "Pengawas Sudut Ruangan", solusi yang diambil DAPDKP sungguh di luar nalar. Setelah rapat darurat selama enam jam yang menghasilkan lima puluh halaman notulen dan selusin cangkir kopi basi, diputuskan bahwa insiden ini memerlukan prosedur baru. Lahirlah "Protokol Penanganan Dokumen Strategis Terkontaminasi Kudapan Berbasis Tepung Ketan (PPDS-TKBTK)" dan sebuah memo edaran tentang "Larangan Keras Melakukan Replikasi Non-Dokumenter Menggunakan Aset Kantor Tanpa Formulir Persetujuan Berlapis dari Tiga Departemen Terkait".
+
+Mesin Xerxes 9000-XL, setelah diperbaiki oleh teknisi yang tampak sangat bingung, kini ditempeli stiker peringatan besar: "AWAS! Dilarang Memfotokopi Makanan, Hewan Peliharaan Kecil, atau Ambisi Pribadi." Budi kembali ke rutinitasnya yang datar, namun sekarang setiap kali melihat mochi, ia merasakan sedikit getaran trauma pasca-replikasi. Hidupnya kembali lurus seperti garis di kertas HVS, tapi setidaknya, ia punya cerita aneh untuk diceritakan pada cucunya kelak. Jika ia ingat.
+
+---
+**Illustration:** "A frantic, wide-eyed office worker in a slightly messy uniform (Budi) panicking in front of a giant, overly complicated photocopier (Xerxes 9000-XL) that is spewing out semi-transparent, mochi-scented documents and slightly flattened mochi replicas. Behind him, a stern-looking boss in a formal suit (Pak Harjono) holds up one of the bizarre documents with a look of utter bewilderment. The scene has a slightly surreal, cartoonish style with exaggerated expressions."

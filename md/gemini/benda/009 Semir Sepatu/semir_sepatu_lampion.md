@@ -1,0 +1,44 @@
+# Kilau yang Memadamkan Semesta Lokal
+
+## Sebuah Obsesi Bernama Kemilau
+
+Barnaby Button bukan sekadar penyemir sepatu. Oh, bukan. Menganggapnya demikian sama saja dengan menganggap supernova sebagai sekadar kembang api yang agak kelewatan atau lubang hitam sebagai tempat sampah kosmik yang efisien. Barnaby adalah seorang *Maestro Kilau*, seorang *Virtuoso Permukaan*, seorang *Pujangga Pantulan*. Koleksi semir sepatunya, yang tertata rapi di rak-rak mahoni yang dibuat khusus (dan tentu saja, dipoles hingga membutakan mata), lebih mirip arsip alkimia daripada perlengkapan rumah tangga biasa. Ada semir dari lilin lebah Tibet yang hanya bisa dipanen saat bulan purnama gerhana, semir dari jelaga gunung berapi Islandia yang konon bisa membuat kulit badak sekalipun tampak seperti sutra cair, dan tentu saja, favorit pribadinya: sebotol kecil cairan keperakan misterius berlabel "Esensi Cahaya Bintang Dingin", yang rumornya dibuat oleh biarawan buta di puncak gunung yang bahkan tidak ada di peta.
+
+Obsesinya pada kilauan meluas ke seluruh aspek hidupnya. Gagang pintunya berkilau, keran airnya memantul, bahkan kucingnya, seekor makhluk berbulu hitam legam bernama Onyx, secara rutin menjalani sesi penyemiran bulu (menggunakan formula khusus yang aman untuk hewan, tentu saja – Barnaby mungkin obsesif, tapi dia bukan monster). Jadi, bisa dibayangkan betapa girangnya Barnaby ketika ia ditunjuk oleh Dewan Kota Grimsburg yang terkenal efisien (dalam hal menunda keputusan) sebagai Penanggung Jawab Estetika Visual untuk Festival Lampion Tahunan ke-107. Tugas utamanya: memastikan lampion-lampion kota bersinar dengan kemegahan yang belum pernah terjadi sebelumnya.
+
+## Lampion, Harapan, dan Kaleng yang Mencurigakan
+
+Festival Lampion Grimsburg adalah acara penting. Bukan karena spektakuler, tapi lebih karena tradisi. Setiap tahun, warga akan berkumpul di alun-alun, menatap lampion kertas warna-warni yang tergantung seadanya di antara dua tiang listrik reyot, berpura-pura terpesona, lalu pulang dengan perasaan sedikit antiklimaks. Barnaby bertekad mengubahnya tahun ini. Ia ingin kilauan yang sesungguhnya, kilauan yang akan membuat festival ini dikenang—atau setidaknya, membuat orang tidak langsung menguap saat mendengarnya.
+
+Di sinilah kaleng misterius itu masuk. Beberapa minggu sebelum festival, saat sedang berburu semir eksotis di sebuah toko barang antik yang dikelola oleh seorang pria tua yang matanya berkedip tidak sinkron, Barnaby menemukan sebuah kaleng logam tanpa merek yang hanya bertuliskan: "Kilau Abadi Plus™ - Aplikasi Sekali, Bersinar Selamanya (Syarat & Ketentuan Berlaku. Sangat Berlaku.)". Harganya pun mencurigakan murah. Pria tua itu hanya mengangkat bahu ketika ditanya, bergumam sesuatu tentang "eksperimen keponakan yang agak... ambisius" dan "sedikit insiden dengan hamster tetangga".
+
+Barnaby, yang otaknya sudah dipenuhi visi lampion yang bersinar lebih terang dari seribu matahari (versi miniatur, tentu saja), mengabaikan semua tanda bahaya. Ini dia! Solusi untuk festival yang membosankan! "Kilau Abadi Plus™"! Nama itu saja sudah menjanjikan.
+
+## Aplikasi dan Anomali Fotolistrik yang Tak Terduga
+
+Malam sebelum festival, Barnaby, dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju, mulai mengaplikasikan Kilau Abadi Plus™ ke Lampion Utama – sebuah monstrositas kertas berbentuk naga yang biasanya tampak lebih mirip ulat kekenyangan. Dia mengoleskannya dengan murah hati, memastikan setiap inci permukaan dilapisi cairan kental berwarna perak itu. Hasilnya instan dan... menakjubkan. Lampion naga itu mulai bersinar dengan cahaya internal yang lembut namun intens, seolah-olah menelan sepotong kecil nebula.
+
+"Sempurna!" gumam Barnaby, mundur selangkah untuk mengagumi karyanya. Namun, ada yang aneh. Lampu neon di bengkelnya tampak sedikit... redup. Dan lampion-lampion lain yang tergantung di dekatnya, yang belum tersentuh semir ajaib, seolah kehilangan semangat, warnanya memudar seperti kaus kaki tua. Barnaby menganggapnya hanya efek kontras, ilusi optik yang disebabkan oleh kilauan superior Lampion Naga. Logis, bukan?
+
+Keesokan harinya, saat festival dimulai, keanehan itu meningkat. Lampion Naga memang menjadi pusat perhatian, bersinar begitu cemerlang hingga orang-orang perlu menyipitkan mata. Tapi lampion-lampion lain di alun-alun tampak menyedihkan, cahayanya redup dan berkedip-kedip seolah hampir menyerah pada kehidupan. Bahkan lampu jalan di sekitar alun-alun tampak lebih muram dari biasanya. Anak-anak kecil mulai menangis, bukan karena takut pada naga kertas, tapi karena es krim mereka tiba-tiba kehilangan kilaunya.
+
+Walikota Reginald Pumble (seorang pria yang mengukur kesuksesan acara dari jumlah jabat tangan yang diterimanya) mulai panik. "Barnaby! Apa yang terjadi? Ini seperti menonton pemadaman listrik yang sangat lambat dan berwarna-warni!" serunya, wajahnya memerah padam kontras dengan cahaya alun-alun yang semakin suram.
+
+Barnaby memeriksa kabel, sakelar, bahkan menyalahkan kualitas udara malam itu. Tapi jauh di lubuk hatinya, kecurigaan mulai tumbuh. Dia teringat pada kaleng Kilau Abadi Plus™ dan peringatan samar tentang "Syarat & Ketentuan". Dia bergegas kembali ke bengkelnya, menemukan kaleng itu di bawah tumpukan kain lap berminyak. Di bagian paling bawah, dengan huruf super kecil yang membutuhkan mikroskop elektron (atau setidaknya kacamata baca yang sangat kuat) untuk dibaca, tertulis: *"Peringatan: Produk ini bekerja dengan menyerap energi fotonik sekitar untuk menghasilkan kilau berkelanjutan. Jangan gunakan di dekat sumber cahaya lain, makhluk hidup yang sensitif terhadap cahaya, atau harapan yang rapuh. Efek samping mungkin termasuk peredupan lokal, krisis eksistensial ringan pada kunang-kunang, dan keinginan tak terkendali untuk membeli lebih banyak produk kami."*
+
+"Oh, tidak," desah Barnaby. Semirnya tidak *menciptakan* cahaya, ia *mencurinya*. Lampion Naga bertindak seperti lubang hitam fotonik mini, menyedot cahaya dari segala sesuatu di sekitarnya.
+
+## Solusi Antiklimaks yang Mengilap (atau Tidak)
+
+Keputusasaan melanda Barnaby. Bagaimana cara menghentikan lampion pemakan cahaya ini? Mencucinya? Tidak mungkin, semir itu 'Abadi'. Menghancurkannya? Akan menyebabkan kepanikan massal dan kemungkinan Walikota Pumble akan meledak secara spontan karena stres.
+
+Lalu, matanya tertuju pada koleksi semirnya. Di rak paling bawah, berdebu dan hampir terlupakan, ada sebotol semir yang selalu ia hindari: "Kusam Instan Formula Militer". Dulu ia membelinya karena penasaran, konon digunakan untuk mengurangi kilau pada sepatu bot tentara agar tidak terlihat oleh musuh dari jarak jauh. Formulanya dirancang untuk menyerap kilau, membuatnya tampak... yah, kusam.
+
+Dengan tekad nekat, Barnaby mengambil botol Kusam Instan, berlari kembali ke alun-alun yang kini lebih mirip gua remang-remang daripada pusat perayaan, dan mulai mengoleskan cairan hitam pekat itu ke Lampion Naga yang masih bersinar congkak. Orang-orang menatapnya bingung. Walikota Pumble tampak siap pingsan.
+
+Ajaibnya, berhasil! Di mana pun semir kusam itu menyentuh, kilauan perak abnormal dari Kilau Abadi Plus™ meredup, dinetralkan. Perlahan tapi pasti, Lampion Naga kembali ke wujudnya yang semula—sedikit kusam, agak penyok, tapi tidak lagi mengancam pasokan foton Grimsburg. Cahaya dari lampion lain dan lampu jalan mulai kembali, meskipun sedikit ragu-ragu pada awalnya, seolah takut akan dicuri lagi.
+
+Festival itu diselamatkan, meskipun berakhir dengan catatan yang agak aneh. Lampion Naga kini memiliki bercak-bercak hitam kusam yang membuatnya tampak seperti menderita penyakit kulit reptil yang langka. Walikota Pumble, meskipun lega, menghabiskan sisa malam itu dengan mengeluh tentang potensi tuntutan hukum dari Asosiasi Produsen Bohlam Lokal. Barnaby Button, sang Maestro Kilau, belajar pelajaran berharga: terkadang, sedikit kusam adalah harga yang pantas untuk keseimbangan fotonik universal (atau setidaknya lokal). Dan mungkin, lain kali, ia akan membaca syarat dan ketentuan dengan lebih teliti. Atau setidaknya, menggunakan kacamata baca.
+
+---
+**Illustration:** "A panicked man in slightly-too-shiny clothes (Barnaby Button) frantically dabbing a giant, paper lantern shaped like a droopy dragon with a dark, gooey substance from a bottle labeled 'Instant Dullness Military Formula'. The dragon lantern is unnaturally bright in some spots but has dark, matte patches where the man has applied the substance. Around them, other smaller lanterns and streetlights look pathetically dim, and a portly mayor figure in the background looks like he's about to faint into a cotton candy machine. The overall mood is chaotic, dimly lit yet absurdly focused on the weirdly patched dragon."

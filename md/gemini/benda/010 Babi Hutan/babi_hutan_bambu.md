@@ -1,0 +1,42 @@
+# Operasi Hentikan Invasi Moncong Merusak
+
+### Prolog yang Tidak Perlu Tapi Tetap Ditulis
+
+Desa Bambu Rindang, sebuah nama yang ironisnya terdengar seperti iklan properti gagal di pinggiran kota, sebenarnya adalah sebuah desa yang sangat, sangat bergantung pada bambu. Bukan hanya untuk membangun rumah (yang seringkali miring ke kiri karena tukangnya lebih percaya insting daripada waterpas), memasak lemang (yang rasanya selalu sedikit sangit), atau membuat seruling (yang nadanya lebih mirip kucing terjepit daripada alunan melodi), tapi juga sebagai sumber pendapatan utama melalui kerajinan tusuk sate kualitas ekspor yang entah kenapa sangat diminati di Finlandia. Kehidupan berjalan monoton dan bisa ditebak, seperti jadwal kereta api di negara yang sangat efisien, sampai suatu pagi yang cerah ketika Pak Bejo, petani bambu paling optimis di desa, menemukan rumpun bambu andalannya—jenis *Gigantochloa apus* var. *Finlandia Special*—telah mengalami apa yang hanya bisa digambarkan sebagai pembantaian botani.
+
+### Anomali Berkaki Empat
+
+Pelakunya, setelah melalui investigasi singkat yang melibatkan jejak kaki, beberapa helai bulu kasar, dan aroma khas yang mengingatkan pada lumpur basi, diidentifikasi sebagai babi hutan. Ini bukan hal baru; babi hutan sesekali memang mampir untuk mencicipi rebung muda. Yang aneh adalah skala kerusakannya dan targetnya. Babi hutan ini, atau mungkin komplotan babi hutan yang terorganisir dengan baik, hanya menyerang rumpun *Finlandia Special*. Rumpun bambu lain, bahkan yang lebih muda dan lebih lezat menurut standar kuliner suidae, dibiarkan utuh. Lebih aneh lagi, kerusakan selalu terjadi pada bambu-bambu yang memiliki pola belang alami yang agak mirip peta jaringan kereta bawah tanah London, jika dilihat saat mata setengah terpejam setelah minum tuak terlalu banyak.
+
+Pak Sobirin, Kepala Desa Bambu Rindang yang lebih dikenal karena koleksi dasi kupu-kupunya yang flamboyan daripada kepemimpinannya, menganggap ini sebagai gangguan kecil. "Mungkin babinya punya selera seni yang unik," katanya sambil memoles lencana kepala desanya yang terbuat dari kuningan imitasi. "Atau mungkin dia sedang mencoba mengirim pesan tersembunyi. Kita harus waspada terhadap kemungkinan komunikasi antarspesies melalui vandalisme agrikultural."
+
+Sementara itu, Budi, seorang pemuda desa yang baru saja menyelesaikan kursus online "Menemukan Jati Diri Melalui Berkebun Organik", punya teori berbeda. "Ini adalah protes alam, Pak Kades!" serunya dengan semangat yang biasanya hanya muncul saat ada diskon besar di toko pupuk kompos. "Babi hutan ini adalah simbol perlawanan terhadap eksploitasi sumber daya alam! Dia mewakili suara kaum tertindas... eh, maksud saya, ekosistem yang terabaikan!"
+
+Di sudut lain desa, Nenek Lasmi, wanita tertua yang ingat zaman ketika bambu masih digunakan untuk hal-hal penting seperti berperang melawan penjajah (atau setidaknya, melawan monyet pencuri jagung), hanya bergumam, "Aneh. Babi tak pernah sentuh bambu dekat mata air keramat. Bambu *Jiwo Mukti* itu katanya punya roh." Detail ini, seperti kebanyakan perkataan Nenek Lasmi, dianggap sebagai angin lalu oleh penduduk desa yang lebih sibuk mengkhawatirkan pasokan tusuk sate ke Finlandia.
+
+### Satgas dan Seruling Sumbang
+
+Kepanikan mulai menjalar seiring dengan semakin banyaknya rumpun *Finlandia Special* yang menjadi korban. Ekspor tusuk sate terancam, dan masa depan desa tampak suram seperti ramalan cuaca di musim hujan. Pak Sobirin, akhirnya terdesak oleh kenyataan (dan ancaman demo ibu-ibu PKK), membentuk "Satuan Tugas Khusus Penanggulangan Invasi Babi Hutan Merusak Tanaman Bambu Strategis" atau disingkat SATGASPIBMETAS. Anggota Satgas lebih banyak menghabiskan waktu berdebat tentang desain logo di seragam mereka daripada merancang strategi penangkapan yang efektif.
+
+Berbagai upaya dilakukan. Perangkap dipasang, lengkap dengan umpan ubi jalar kualitas premium. Hasilnya? Perangkap itu malah menjerat Pak Pos yang sedang mengantar surat tagihan listrik, seekor ayam kampung yang sedang melamun, dan turis asal Jerman yang tersesat saat mencari "pengalaman pedesaan otentik". Jaring disebar di jalur yang diduga sebagai rute patroli babi hutan. Babi hutan itu malah terlihat santai menggaruk punggungnya di tiang listrik di ujung desa, seolah mengejek ketidakmampuan teknologi penangkapan manusia.
+
+Budi, dengan keyakinan filsafatnya, mencoba pendekatan damai. Dia duduk bersila di depan rumpun bambu yang belum dirusak, meniup seruling bambu buatannya sendiri. Nadanya, sejujurnya, lebih mirip suara alarm mobil rusak daripada ajakan dialog antarspesies. Babi hutan itu memang muncul, tapi hanya untuk menatap Budi dengan ekspresi yang bisa diartikan sebagai "Kau serius?", sebelum akhirnya pergi mencari rumpun *Finlandia Special* lain untuk dirusak.
+
+### Terungkapnya Misteri Cat Kuku
+
+Situasi mencapai titik nadir ketika satu-satunya rumpun *Finlandia Special* yang tersisa, yang dijaga siang malam oleh anggota Satgas (yang lebih banyak tidur daripada berjaga), ikut menjadi korban. Kali ini, ada petunjuk baru: sepotong kecil kain berwarna ungu tersangkut di salah satu duri bambu yang patah. Warna ungu yang sangat spesifik. Warna ungu yang sama dengan cat kuku yang sering dipakai Pak Sobirin untuk menandai barang-barang miliknya, termasuk—seperti yang baru disadarinya dengan horor—beberapa batang bambu *Finlandia Special* yang menurutnya punya "aura artistik" saat dia sedang melamun tentang perangko bergambar capung langka.
+
+"Tunggu sebentar," kata Pak Sobirin, wajahnya pucat pasi seperti lemang yang kurang matang. Dia teringat kebiasaannya beberapa minggu lalu: berjalan-jalan di kebun bambu sambil membawa botol cat kuku ungu kesayangannya, secara acak mengoleskannya pada batang-batang bambu yang menarik perhatiannya karena polanya yang mirip peta London Underground itu. Dia pikir itu tidak berbahaya, hanya semacam 'sentuhan pribadi'.
+
+Tiba-tiba, semua menjadi masuk akal dengan cara yang paling absurd. Babi hutan itu tidak cerdas. Dia tidak memprotes. Dia tidak dikendalikan kekuatan gaib. Dia hanya... menyukai rasa atau mungkin aroma cat kuku ungu murahan merek "Cantika Kilau Malam" milik Pak Sobirin. Pola peta London Underground itu hanyalah kebetulan semata, karena itulah jenis bambu yang sering diamati Pak Sobirin saat sedang melamun. Bambu *Jiwo Mukti* di dekat mata air keramat selamat bukan karena rohnya, tapi karena Pak Sobirin tidak pernah melamun sejauh itu. 'Kecerdasan' babi hutan, kemampuannya menghindari perangkap, semua hanyalah kebetulan statistik dan obsesi seekor hewan terhadap pernis akrilik. "The Invisible Hand" yang mengatur semua kekacauan ini ternyata adalah tangan Pak Sobirin sendiri, yang tanpa sadar mengundang hama dengan pilihan kosmetiknya.
+
+### Epilog yang Lebih Absurd dari Prolog
+
+Invasi babi hutan berhenti seketika setelah Pak Sobirin dengan berat hati membuang seluruh koleksi cat kuku ungunya ke sungai (yang langsung membuat ikan-ikan di hilir berenang dengan gaya disko). Desa Bambu Rindang selamat, ekspor tusuk sate ke Finlandia kembali lancar.
+
+Budi sedikit kecewa. Mimpi revolusi ekologisnya kandas oleh sebotol cat kuku. Dia kini beralih ke filsafat baru: "Menerima Absurditas Kehidupan Melalui Budidaya Jamur Tiram".
+
+Pak Sobirin, meskipun kehilangan hobi lamanya, menemukan panggilan baru. Dia sekarang aktif melakukan "riset agrikultural", mencoba berbagai merek dan warna cat kuku pada berbagai jenis umbi-umbian, hanya untuk melihat mana yang paling menarik perhatian babi hutan lokal. "Ini demi ilmu pengetahuan," katanya pada warga desa yang menatapnya dengan campuran antara bingung dan kasihan. "Dan mungkin... sponsor dari industri kosmetik." Kehidupan di Desa Bambu Rindang kembali normal, atau setidaknya, senormal mungkin di tempat di mana kepala desanya kini dikenal sebagai "Pakar Cat Kuku Suidae".
+
+---
+**Illustration:** "A slightly chubby wild boar with a look of pure ecstasy licking a bamboo stalk painted with bright purple nail polish. In the background, peeking nervously from behind a bush, are a village chief wearing a flamboyant bow tie and holding an empty nail polish bottle, and a young man in farmer's clothes looking utterly bewildered. The scene has a whimsical, slightly absurd cartoonish style."

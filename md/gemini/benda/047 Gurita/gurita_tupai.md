@@ -1,0 +1,44 @@
+# Delapan Lengan Melawan Ekor Berbulu
+
+## Tentang Sebuah Kolam dan Kegelisahan Multi-Lengan
+
+Di sudut sebuah taman kota yang lebih terkenal karena populasi merpatinya yang agresif daripada keindahan botaninya, terdapat sebuah kolam. Kolam ini, sejujurnya, tidak terlalu istimewa. Airnya keruh kehijauan, dasarnya dihiasi koleksi ban bekas dan botol plastik yang mengesankan, dan satu-satunya fitur menonjol adalah sebuah patung perunggu berbentuk angsa yang separuh sayapnya hilang akibat insiden vandalisme yang melibatkan sekelompok remaja dan terlalu banyak minuman bersoda. Namun, kolam ini menyimpan satu rahasia yang bahkan petugas kebersihan taman pun tidak sadari: kolam ini adalah rumah bagi Reginald.
+
+Reginald bukanlah ikan mas atau kura-kura. Reginald adalah seekor gurita. Jangan tanya bagaimana seekor gurita Pasifik berukuran sedang bisa berakhir di kolam air tawar taman kota di tengah daratan. Penjelasan yang melibatkan portal antar-dimensi, kesalahan pengiriman paket akuarium eksotis, atau sekadar keinginan seekor gurita untuk pindah ke lingkungan yang lebih tenang tapi tetap dekat dengan sumber keripik kentang yang dibuang sembarangan, semuanya sama-sama tidak masuk akal dan karena itu, kemungkinan besar benar adanya dalam logika alam semesta yang kadang terasa seperti ditulis oleh komite yang sedang mabuk.
+
+Reginald, pada dasarnya, adalah makhluk yang tertib. Delapan lengannya memberinya kemampuan multitasking yang luar biasa, yang ia gunakan untuk mengatur koleksi pribadinya di dasar kolam: tutup botol berwarna biru disusun berdasarkan gradasi, kerikil berkilau diatur membentuk pola spiral Fibonacci yang samar, dan sebuah sendok teh perak (diduga peninggalan piknik yang naas) dipoles setiap hari dengan ganggang pilihan. Kehidupan Reginald cukup damai, jika mengabaikan kualitas air dan sesekali gangguan dari bebek yang terlalu ingin tahu. Sampai Barnaby muncul.
+
+## Ancaman dari Atas dan Obsesi Kacang
+
+Barnaby adalah seekor tupai. Bukan sembarang tupai, tapi tupai dengan tingkat neurotisme yang biasanya hanya ditemukan pada akuntan pajak di akhir Maret. Barnaby hidup dalam ketakutan konstan bahwa persediaan kacangnya akan dicuri, dimakan, atau, yang paling buruk, dipindahkan beberapa sentimeter ke kiri oleh kekuatan tak dikenal. Oleh karena itu, ia mengembangkan sistem penyimpanan kacang yang sangat rumit, melibatkan peta mental tiga dimensi, jadwal rotasi lokasi penguburan, dan serangkaian gerakan ekor yang kompleks sebagai kode keamanan pribadi.
+
+Salah satu lokasi penguburan favorit Barnaby adalah sebidang tanah gembur tepat di tepi kolam Reginald. Tempat itu strategis: dekat dengan pohon ek sumber kacang utamanya, tanahnya mudah digali, dan cukup jauh dari jalur pejalan kaki utama yang sering dilalui anjing-anjing dengan niat jahat. Masalahnya, presisi penggalian Barnaby tidak sebanding dengan tingkat kecemasannya. Sering kali, saat ia sedang panik mengubur kacang keenam puluh tujuh untuk hari itu, satu atau dua (atau lima) kacang akan menggelinding, memantul di tepi kolam, dan—*plop*—jatuh tepat di tengah taman kerikil spiral Reginald yang baru saja dirapikan.
+
+Bagi Reginald, ini adalah bentuk agresi teritorial yang tidak bisa ditolerir. Awalnya ia mengabaikannya, menganggapnya sebagai anomali statistik. Tapi ketika sebuah kenari besar mendarat tepat di atas sendok teh peraknya yang berharga, kesabarannya habis. Menggunakan salah satu lengannya yang paling cekatan, Reginald mengambil kenari itu dan, dengan presisi seorang pemain bowling profesional, melemparkannya kembali ke daratan, nyaris mengenai hidung Barnaby yang sedang berkedut cemas.
+
+## Eskalasi Antar Spesies yang Tidak Perlu
+
+Perang dingin pun dimulai. Barnaby, yakin bahwa kolam itu dihuni oleh entitas jahat pencuri kacang, menggandakan usahanya, sengaja memilih kacang-kacang terbesar dan terberat untuk dikubur di dekat tepi air. Ia bahkan mulai melakukan diversifikasi, sesekali menjatuhkan buah beri atau biji bunga matahari, hanya untuk menguji reaksi musuh tak terlihatnya.
+
+Reginald membalas dengan caranya sendiri. Gelembung-gelembung udara mulai muncul dari kolam dengan pola-pola yang semakin agresif—beberapa pengamat (jika ada yang cukup aneh untuk mengamati pola gelembung di kolam taman) mungkin akan mengartikannya sebagai umpatan gurita yang sangat vulgar. Kemudian, ia mulai menggunakan teknik kamuflase alaminya untuk menyamar sebagai gumpalan lumpur di dekat tepi kolam, dan ketika Barnaby mendekat, ia akan menyemprotkan sedikit tinta ke arah tupai itu. Ini tidak terlalu efektif—tinta gurita larut dengan cepat di udara—tetapi memberikan kepuasan tersendiri bagi Reginald.
+
+Situasi mencapai puncaknya ketika Barnaby, dalam upaya paling beraninya, mencoba menggali lubang *tepat* di tepi air, menyebabkan sebagian kecil tanah longsor ke dalam kolam, mengubur sebagian koleksi tutup botol biru Reginald. Ini adalah deklarasi perang terbuka. Reginald, dengan delapan lengan terkepal (secara metaforis, tentu saja), bersiap untuk melakukan pembalasan besar.
+
+## Sebuah Pencerahan yang Berkilau Aneh
+
+Tepat ketika Reginald sedang mempertimbangkan strategi penggunaan ban bekas sebagai proyektil, sesuatu yang aneh menarik perhatiannya. Salah satu kacang yang baru saja dijatuhkan Barnaby—sebuah biji ek yang tampak biasa—memancarkan cahaya kehijauan yang samar ketika terkena sinar matahari yang menembus air keruh. Reginald mengambilnya dengan hati-hati. Kacang itu terasa sedikit hangat dan berdengung pelan.
+
+Penasaran, Reginald mulai memeriksa kacang-kacang lain yang berserakan di wilayahnya. Beberapa di antaranya—tidak semua, tapi cukup banyak—menunjukkan sifat aneh yang sama. Mereka berkilau redup, terasa hangat, dan beberapa bahkan memiliki semacam logo mikro yang terukir di cangkangnya, logo yang samar-samar ia kenali dari label pupuk cair eksperimental yang pernah jatuh ke kolam beberapa bulan lalu dari truk laboratorium bioteknologi yang melaju terlalu kencang.
+
+Sebuah kesadaran menghantam Reginald sekeras ban bekas yang gagal ia lempar. Ini bukan kacang biasa. Ini adalah produk sampingan dari eksperimen yang mungkin sedikit terlalu ambisius. Dan Barnaby, si tupai neurotik itu, tanpa sadar telah menjadi kurir artefak bioteknologi yang berpotensi mengubah ekosistem taman (atau setidaknya membuat bebek-bebek bersinar dalam gelap). Konflik ini bukanlah tentang teritori atau gangguan. Ini tentang kesalahpahaman fundamental mengenai properti yang disengketakan. Reginald tidak marah karena kacang; ia marah karena spesimen ilmiah yang berharga diperlakukan seperti... yah, kacang.
+
+## Gencatan Senjata yang Canggung dan Masa Depan Bercahaya
+
+Dengan pemahaman baru ini, Reginald mengubah taktiknya. Alih-alih melemparkan benda atau menyemprotkan tinta, ia mulai dengan hati-hati mengumpulkan kacang-kacang bercahaya itu, menyusunnya di sudut kolam yang terpisah, jauh dari koleksi tutup botolnya. Ia bahkan mencoba berkomunikasi dengan Barnaby menggunakan metode universal diplomasi antarspesies: menunjuk. Ia akan muncul ke permukaan, menunjuk ke arah kacang bercahaya dengan satu lengan, lalu menunjuk ke sudut khusus di kolam dengan lengan lain, sambil mengeluarkan serangkaian gelembung yang semoga terdengar damai.
+
+Barnaby, yang awalnya mengira ini adalah jebakan rumit, akhirnya mulai mengerti (atau setidaknya, ia bosan berperang dan lebih memilih untuk fokus pada jadwal rotasi kacangnya). Ia memperhatikan bahwa hanya kacang-kacang "aneh" yang tampaknya diminati oleh makhluk kolam itu. Dengan enggan, dan mungkin sedikit kebingungan, ia mulai dengan sengaja menjatuhkan kacang-kacang bercahaya itu ke dekat area yang ditunjuk Reginald. Sebagai imbalannya, Reginald berhenti melemparkan benda-benda ke arahnya.
+
+Sebuah gencatan senjata yang canggung pun tercapai. Reginald kini memiliki koleksi baru yang menarik: artefak bioteknologi bercahaya yang disusun rapi. Barnaby bisa melanjutkan rutinitas penguburan kacangnya dengan sedikit gangguan, meskipun ia masih sesekali melirik curiga ke arah kolam. Kehidupan di taman kota itu kembali normal, atau setidaknya senormal mungkin ketika salah satu penghuninya adalah gurita pengumpul barang aneh dan yang lain adalah tupai kurir bioteknologi yang tidak sadar. Alam semesta, tampaknya, selalu menemukan cara untuk menyeimbangkan keanehannya sendiri, seringkali dengan cara yang paling tidak terduga dan sedikit lembap.
+
+---
+**Illustration:** "A slightly neurotic squirrel wearing a tiny miner's helmet frantically burying glowing green acorns near the edge of a murky park pond, while an octopus wearing a monocle carefully arranges similarly glowing acorns into a neat pile underwater using multiple tentacles, amidst a collection of bottle caps and a single silver teaspoon. The mood is absurdly serious yet comical."

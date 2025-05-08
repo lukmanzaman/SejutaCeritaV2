@@ -1,0 +1,42 @@
+# Legenda Kaldu Penghangat Jiwa
+
+## Sebuah Pencarian yang Agak Lembab
+
+Barnaby Grumblesole bukanlah tipe petualang. Sejujurnya, aktivitas paling menantang dalam hidupnya biasanya melibatkan keputusan antara teh Earl Grey atau English Breakfast, sebuah dilema yang seringkali membuatnya termenung selama tujuh menit penuh. Namun, di sinilah dia, berdiri di mulut sebuah lubang menganga di tanah yang menurut legenda setempat dikenal sebagai "Lubang Kegelapan Tak Berujung (dan Agak Lembab)". Alasannya? Sup ayam.
+
+Bukan sembarang sup ayam, tentu saja. Ini adalah Sup Ayam Penyembuh Jiwa legendaris racikan Chef Gustavius si Terikat-Kaldu, seorang koki eksentrik dari abad pertengahan yang dikabarkan menemukan resep kaldu yang begitu sempurna hingga mampu menyembuhkan segala jenis kesuraman jiwa, mulai dari patah hati hingga kekecewaan karena salah membeli ukuran sepatu. Menurut cerita turun-temurun (yang keakuratannya setara dengan ramalan cuaca yang dibuat oleh seekor tupai mabuk), Chef Gustavius, dalam puncak paranoia kulinernya, menyembunyikan mahakaryanya di tempat paling tidak mungkin: sebuah dungeon. Mengapa dungeon? Tidak ada yang tahu pasti, tapi teori populer menyebutkan bahwa ia kesal karena kritikus makanan lokal memberinya rating bintang tiga setengah alih-alih empat penuh.
+
+Barnaby sendiri tidak sedang patah hati atau salah ukuran sepatu. Masalahnya jauh lebih spesifik dan, terus terang, agak memalukan. Ia menderita kondisi langka yang oleh dokternya disebut sebagai "Sindrom Ketidakmampuan Mengapresiasi Hari Selasa". Setiap Selasa, dunia terasa sedikit lebih abu-abu, tehnya terasa hambar, dan bahkan kaus kaki favoritnya terasa menusuk-nusuk. Setelah mencoba segala cara, dari akupunktur hingga menonton maraton komedi situasi era 90-an, seorang tabib tua (yang juga menjalankan bisnis sampingan menjual asuransi hewan peliharaan) menyarankannya untuk mencari Sup Ayam Penyembuh Jiwa. Maka, di sinilah Barnaby, bersenjatakan senter yang baterainya meragukan dan sebuah peta yang digambar di belakang pamflet diskon toko furnitur.
+
+## Menuruni Ketidaknyamanan
+
+Memasuki Lubang Kegelapan Tak Berujung (dan Agak Lembab) lebih mirip memasuki gudang bawah tanah yang sangat tidak terawat daripada sarang kejahatan mistis. Udara berbau seperti kaus kaki basah dan ambisi yang terlupakan. Lantainya licin bukan karena darah musuh yang tumpah, melainkan genangan air misterius yang mungkin berasal dari pipa bocor di suatu tempat. Penerangan utama berasal dari lumut berpendar sporadis yang cahayanya setara dengan kunang-kunang yang sedang depresi.
+
+"Halo?" panggil Barnaby ragu-ragu. Gema yang kembali terdengar seperti seseorang yang mencoba menirukan suaranya sambil berkumur air soda. Menjengkelkan.
+
+Perjalanan menyusuri koridor-koridor dungeon lebih banyak diisi dengan ketidaknyamanan daripada bahaya nyata. Jebakan pertama yang ditemuinya adalah seutas tali yang terhubung ke mekanisme rumit yang, saat tersandung, melepaskan rentetan suara klakson badut dari dinding. Jebakan kedua adalah lantai tekanan yang, ketika diinjak, menyalakan lampu disko selama tiga detik sambil memainkan intro lagu *funk* yang sangat *cheesy*. Barnaby mulai curiga bahwa Chef Gustavius mungkin memiliki selera humor yang sangat buruk atau hanya kehabisan ide untuk jebakan mematikan.
+
+Di sebuah persimpangan, ia menemukan catatan yang tertempel di dinding dengan tulisan tangan yang rapi namun sedikit miring: "Kepada Petualang yang Terhormat, harap berhati-hati dengan ubin longgar di depan. Bukan jebakan, hanya saja saya belum sempat memanggil tukang. Salam, G." Barnaby menghela napas. Ini lebih terasa seperti kunjungan ke rumah seorang teman yang malas daripada sebuah ekspedisi berbahaya.
+
+Salah satu detail kecil yang terus mengganggu Barnaby adalah obsesinya pada seledri. Ia memiliki alergi parah terhadap sayuran tersebut – bukan jenis alergi ruam-ruam biasa, tapi jenis yang bisa membuatnya bersin tanpa henti selama 48 jam sambil secara spontan menyanyikan lagu-lagu pelaut dalam bahasa Norwegia Kuno (sebuah bahasa yang bahkan tidak ia kuasai). Ia berharap Sup Ayam Penyembuh Jiwa ini tidak mengandung seledri. Legenda tidak pernah menyebutkan bahan-bahannya secara spesifik, yang menurut Barnaby adalah sebuah kelalaian editorial yang cukup serius.
+
+## Ruang Sup dan Realita yang Agak Mengecewakan
+
+Setelah melewati koridor yang dihiasi dengan apa yang tampak seperti upaya gagal membuat patung dari roti basi dan menghindari lubang yang ditutupi karpet usang (lengkap dengan tanda "AWAS LUBANG!"), Barnaby akhirnya tiba di sebuah ruangan besar. Ruangan ini, anehnya, cukup terang benderang, diterangi oleh lilin-lilin besar yang meneteskan lilin dengan gaya dramatis. Di tengah ruangan, di atas sebuah tumpuan batu yang tampak tidak perlu megah, terdapat sebuah mangkuk keramik sederhana. Dari mangkuk itu, mengepul uap tipis beraroma... ayam.
+
+Barnaby mendekat dengan hati-hati, setengah berharap ada golem penjaga atau setidaknya teka-teki terakhir yang melibatkan anagram nama-nama rempah. Tapi tidak ada apa-apa. Hanya mangkuk sup. Ia mengintip ke dalam. Warnanya kuning keemasan, dengan potongan ayam yang tampak empuk, beberapa helai mi tipis, dan taburan daun bawang. Tidak ada aura magis yang berkilauan, tidak ada paduan suara surgawi yang terdengar. Itu hanyalah semangkuk sup ayam yang tampak sangat normal.
+
+Di sebelah mangkuk, tergeletak selembar perkamen tua. Barnaby mengambilnya. Itu adalah resepnya. Ditulis dengan rapi, instruksinya jelas dan lugas: Rebus ayam, masukkan sayuran (wortel, bawang bombay, *tidak ada seledri sama sekali*, digarisbawahi tiga kali), tambahkan garam dan merica secukupnya, masak hingga matang. Di bagian bawah, ada catatan tambahan: "P.S. Jika Anda berhasil sampai sejauh ini, Anda mungkin benar-benar butuh sup ini. Atau setidaknya butuh hobi baru. Juga, bisakah tolong matikan lampu disko di koridor tiga saat Anda keluar? Tagihan listriknya mengerikan."
+
+Barnaby menatap sup itu, lalu ke resep, lalu kembali ke sup. Jadi, legenda itu benar? Sup ini memang ada. Tapi... apakah ini benar-benar bisa menyembuhkan 'Sindrom Ketidakmampuan Mengapresiasi Hari Selasa'? Dan yang terpenting, apakah Chef Gustavius, sang jenius kuliner paranoid, benar-benar cukup perhatian untuk mengingat potensi alergi seledri para petualang masa depan?
+
+Dengan keraguan yang membuncah, Barnaby mengambil sendok kayu yang entah bagaimana tersedia di dekat tumpuan (mungkin bagian dari paket layanan dungeon?). Ia menyendok sedikit kuah, meniupnya pelan (kebiasaan lama), dan memasukkannya ke mulut.
+
+Rasanya... enak. Sangat enak, sebenarnya. Kaldu itu kaya rasa, ayamnya lembut, minya pas. Itu adalah sup ayam yang sangat, sangat baik. Tapi apakah jiwanya sembuh? Apakah hari Selasa tiba-tiba terasa penuh warna pelangi dan harapan?
+
+Tidak juga. Tapi perutnya terasa hangat, dan aroma sup yang familiar itu entah bagaimana terasa menenangkan. Ia menghabiskan seluruh isi mangkuk, merasa sedikit konyol tapi juga cukup puas. Tidak ada ledakan cahaya atau pencerahan mendadak. Hanya rasa kenyang yang menyenangkan.
+
+Saat berjalan keluar dari dungeon (dan dengan patuh mematikan lampu disko), Barnaby merenung. Mungkin Sup Ayam Penyembuh Jiwa bukanlah tentang sihir atau penyembuhan instan. Mungkin intinya adalah usaha untuk mencarinya, perjalanan melewati klakson badut dan genangan misterius. Atau mungkin Chef Gustavius hanya ingin membuktikan bahwa sup ayam yang enak, yang dibuat tanpa seledri sialan itu, sudah cukup untuk membuat hari seseorang sedikit lebih baik, bahkan jika hari itu kebetulan adalah hari Selasa. Dan mungkin, pikir Barnaby sambil tersenyum tipis untuk pertama kalinya hari itu, itu sudah lebih dari cukup.
+
+---
+**Illustration:** "A slightly hapless man in ordinary clothes (Barnaby) standing in a comically gloomy and damp dungeon, illuminated by dripping candles and patches of sad glowing moss. He is looking bewilderedly at a steaming, perfectly normal-looking bowl of chicken soup sitting alone on an overly dramatic stone pedestal in the center of the room. Beside the pedestal lies a crumpled, useless-looking map drawn on the back of a furniture leaflet. The style should be whimsical, slightly dark, but ultimately humorous."

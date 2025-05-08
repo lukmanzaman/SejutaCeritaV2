@@ -1,0 +1,48 @@
+# BalingBaling Berhantu Porselen Pecah
+
+## Struktur yang Berputar dan Benda yang Mudah Retak
+
+Di desa entah-berantah bernama Lembah Goyang, yang namanya lebih disebabkan oleh kualitas jalanannya daripada aktivitas seismik yang signifikan, berdiri sebuah monumen kebanggaan lokal sekaligus sumber sakit kepala kronis: Kincir Angin Tua Milik Pak Prapto. Pak Prapto sendiri sudah lama berpulang ke pangkuan kompos, namun kincir anginnya tetap tegak, meski sedikit miring ke kiri seolah sedang mempertimbangkan ulang pilihan karirnya.
+
+Yang membuat kincir angin ini unik bukanlah usianya, atau catnya yang mengelupas seperti kulit jeruk kepanasan, melainkan isinya. Alih-alih menyimpan karung gandum atau alat pertanian berkarat, interior Kincir Angin Pak Prapto dipenuhi koleksi keramik antik yang nilainya—menurut para ahli lokal yang kualifikasinya diragukan—berkisar antara "sangat berharga" hingga "lumayan bagus buat ganjal pintu". Koleksi ini, warisan dari istri Pak Prapto yang punya hobi mengumpulkan benda-benda yang lebih tua darinya, kini menjadi tanggung jawab kolektif desa, sebuah tanggung jawab yang diterima dengan antusiasme setara undangan pemeriksaan pajak.
+
+Masalahnya, kincir angin ini punya kebiasaan aneh. Ia tidak hanya berputar saat ada angin. Kadang ia berderit tanpa sebab, mengerang di malam tanpa angin, dan sesekali, baling-balingnya berputar ke arah yang berlawanan dengan angin, seolah menentang hukum fisika demi sekadar iseng. Penduduk desa, dalam kearifan kolektif mereka, menyimpulkan satu hal: kincir angin itu dihantui. Bukan oleh Pak Prapto (ia terlalu sibuk mengeluh soal harga pupuk di alam baka, kata paranormal desa), tapi oleh arwah pembuat keramik yang tidak terima koleksinya disimpan di tempat berangin.
+
+## Komite Penyelidik Fenomena Keramik dan Aerodinamika Ganjil
+
+Tentu saja, di mana ada fenomena aneh, di situ ada birokrasi. Dibentuklah Komite Penyelidikan Fenomena Keramik dan Aerodinamika Ganjil Lembah Goyang (KPPAKGLG), sebuah badan yang namanya lebih panjang dari daftar prestasinya. Diketuai oleh Bapak Basuki, kepala desa yang lebih sering terlihat bingung daripada memimpin, komite ini beranggotakan Ibu Retno, sejarawan amatir yang yakin keramik itu berasal dari Dinasti Ming yang hilang (yang menurut catatan sejarah tidak pernah hilang, hanya kurang populer), dan Pak Bejo, satu-satunya orang di desa yang mengaku pernah "berkomunikasi" dengan kincir angin tersebut (komunikasi itu sebagian besar berisi keluhan soal engsel yang butuh minyak).
+
+Pertemuan pertama KPPAKGLG diadakan di balai desa, di bawah tatapan kosong potret Pak Prapto. Ibu Retno mempresentasikan teorinya tentang energi spiritual yang terperangkap dalam glasir keramik, yang bereaksi terhadap medan magnet bumi yang dipengaruhi oleh putaran kincir angin. Teorinya didukung oleh diagram rumit yang tampak seperti coretan anak TK yang diberi makan terlalu banyak gula. Pak Bejo menambahkan bahwa ia mendengar kincir angin membisikkan resep rahasia kue lumpur, namun ia lupa mencatatnya. Bapak Basuki hanya mengangguk-angguk, tampak lebih tertarik pada pola langit-langit balai desa.
+
+Di tengah kekacauan teoretis ini, muncullah suara akal sehat yang nyaris tak terdengar. Namanya Dimas, seorang insinyur muda yang baru pindah ke desa untuk mencari ketenangan dan koneksi internet yang stabil (ia hanya berhasil mendapatkan yang pertama). Dimas, setelah dengan enggan dibujuk untuk bergabung dengan komite sebagai "konsultan teknis", mencoba menjelaskan konsep-konsep membosankan seperti resonansi akustik, tegangan material akibat perubahan suhu, dan kemungkinan adanya tikus besar yang bersarang di mekanisme kincir. Penjelasannya disambut dengan tatapan kosong dan gumaman sopan. Jelas, hantu pembuat keramik jauh lebih menarik daripada tikus obesitas.
+
+## Petunjuk Tersembunyi di Balik Retakan dan Deritan
+
+Dimas memutuskan melakukan investigasi sendiri, berbekal senter, kunci Inggris, dan kesabaran setipis keramik antik itu sendiri. Ia memanjat struktur reyot kincir angin, menghindari sarang laba-laba seukuran piring makan dan koleksi keramik yang diletakkan sembarangan. Ia menemukan beberapa hal: bantalan utama kincir aus parah, beberapa bilah kayu keropos, dan instalasi listrik darurat yang dipasang Pak Prapto puluhan tahun lalu tampak seperti abstraksi mengerikan dari kabel dan lakban.
+
+Ia juga memperhatikan satu vas keramik tertentu. Vas biru pucat dengan retakan halus di sisinya ini tampak biasa saja, diletakkan di dekat jendela kecil. Namun, setiap kali angin berhembus sedikit kencang, vas itu mengeluarkan suara mendengung pelan, hampir seperti senandung sumbang. Detail ini tampak sepele, mungkin hanya getaran biasa. Ibu Retno pasti akan menyebutnya "resonansi arwah". Dimas hanya mencatatnya sebagai "vas aneh, bergetar".
+
+Sementara itu, KPPAKGLG terus menggelar pertemuan. Teori baru bermunculan: kincir angin adalah portal ke dimensi lain, keramik itu adalah telur alien, Pak Prapto sebenarnya tidak meninggal tapi berubah menjadi kincir angin. Setiap teori baru disambut dengan antusiasme yang sama, mengabaikan fakta bahwa kincir angin itu semakin miring dan suara deritannya semakin keras. Lampu di dalam kincir, yang terhubung ke instalasi listrik serampangan Pak Prapto, mulai berkedip-kedip secara acak, yang tentu saja langsung diinterpretasikan sebagai "aktivitas poltergeist".
+
+## Malam Puncak Goyang Lembah
+
+Puncaknya terjadi pada malam festival desa tahunan. Angin bertiup kencang, lebih kencang dari biasanya, seolah alam semesta memutuskan untuk ikut meramaikan suasana absurd ini. Bapak Basuki, dalam pidato pembukaannya, dengan bangga mengumumkan bahwa KPPAKGLG akan melakukan "sesi komunikasi langsung" dengan entitas kincir angin di tengah acara. Dimas mencoba protes, menunjukkan bahwa struktur kincir mungkin tidak aman untuk dinaiki orang banyak saat angin kencang, tapi suaranya tenggelam oleh sorak-sorai warga yang sudah tidak sabar melihat hantu (atau setidaknya kabel konslet).
+
+Benar saja. Saat rombongan komite dan beberapa warga pemberani (atau bodoh) naik ke dalam kincir, angin menderu. Kincir mengerang hebat. Dan vas biru pucat itu? Ia mulai bergetar hebat, retakannya tampak melebar. Getarannya, diperkuat oleh akustik aneh ruang bundar kincir, menciptakan suara dengung bernada tinggi yang memekakkan telinga. Bersamaan dengan itu, instalasi listrik Pak Prapto akhirnya menyerah. Kabel-kabel berpercikan, lampu berkedip liar seperti lampu disko neraka, lalu padam total, meninggalkan kegelapan pekat yang hanya diterangi oleh kilatan percikan api sporadis dan suara dengungan vas yang kini terdengar seperti jeritan banshee yang sedang sakit gigi.
+
+Kepanikan massal terjadi. Orang-orang berteriak, tersandung keramik antik dalam kegelapan, mencoba turun dari kincir yang bergoyang seperti penari perut kelebihan kafein. Ibu Retno berteriak tentang portal dimensi yang terbuka, Pak Bejo mengklaim arwah pembuat keramik sedang marah karena resep kue lumpurnya salah, dan Bapak Basuki hanya bisa berdiri mematung, mungkin sedang mengkontemplasi ulang pilihan karirnya sebagai kepala desa.
+
+Dimas, yang cukup waras untuk tidak ikut naik, menyaksikan kekacauan itu dari bawah dengan campuran antara ngeri dan geli. Ia melihat vas biru itu, yang kini diterangi cahaya bulan dari jendela, bergetar begitu hebat hingga akhirnya retakannya menyerah. Vas itu pecah berkeping-keping, dan seketika, suara dengungan mengerikan itu berhenti. Lampu-lampu, setelah percikan terakhir, padam total. Yang tersisa hanyalah suara angin dan erangan struktur kayu kincir.
+
+## Penjelasan yang Membosankan dan Solusi yang Aneh
+
+Keesokan paginya, Dimas, dengan bantuan beberapa warga yang masih trauma, menjelaskan apa yang sebenarnya terjadi. Bantalan aus, struktur reyot, akustik ruangan, vas keramik dengan frekuensi resonansi spesifik yang kebetulan cocok dengan frekuensi getaran kincir saat angin kencang, dan tentu saja, instalasi listrik peninggalan zaman batu. Kombinasi semua faktor itulah yang menciptakan "fenomena hantu" tersebut. Pecahnya vas menghentikan sumber suara utama.
+
+Warga desa mendengarkan dengan sopan. Ada sedikit kekecewaan di udara. Penjelasan Dimas masuk akal, logis, tapi... membosankan. Tidak ada hantu, tidak ada portal dimensi, tidak ada resep kue lumpur mistis. Hanya fisika dasar dan perawatan bangunan yang buruk.
+
+Namun, warga Lembah Goyang tidak mudah menyerah pada kenyataan yang membosankan. Teori baru segera lahir: pecahnya vas keramik itu telah "melepaskan" energi spiritual yang selama ini terperangkap, menenangkan kincir angin. Dimas hanya bisa menghela napas.
+
+Sebagai solusi, dan untuk mencegah kepanikan lebih lanjut (serta tuntutan hukum dari pemilik keramik yang pecah), desa memutuskan untuk memperbaiki kincir angin tersebut. Bukan dengan mengganti bantalannya atau memperbaiki strukturnya, tentu saja tidak. Mereka memutuskan untuk melapisi seluruh bagian dalam kincir dengan busa peredam suara berwarna pink cerah, hasil sumbangan dari pabrik kasur lokal yang bangkrut. Kincir Angin Pak Prapto kini berdiri tegak (masih sedikit miring), diam, dan tampak seperti memakai penutup telinga raksasa. Koleksi keramiknya masih di dalam, kini aman dari getaran dan—yang lebih penting—dari teori-teori aneh penduduk desa. Setidaknya, untuk saat ini.
+
+---
+**Illustration:** "A wonky, slightly leaning old windmill covered in patches of bright pink soundproofing foam, making it look like it's wearing giant earmuffs. Inside, visible through a window, antique ceramic vases sit precariously on dusty shelves. A bewildered-looking engineer in overalls stands at the base, shrugging helplessly at a small crowd of eccentric villagers who are pointing excitedly at the pink foam."

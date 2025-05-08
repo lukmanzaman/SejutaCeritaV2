@@ -1,0 +1,48 @@
+# Ancaman Kolang Kaling Berpendar
+
+## Kota yang Terlalu Serius dengan Gula
+
+Kota Kramatjati Selatan mungkin tidak terkenal karena arsitekturnya yang memukau atau pemandangannya yang indah – kecuali jika Anda penggemar berat deretan toko kelontong yang menjual barang serupa dengan harga yang berbeda secara misterius. Namun, satu hal yang membuat Kramatjati Selatan menonjol, setidaknya di antara penduduknya sendiri, adalah obsesi kolektif mereka terhadap dua pilar peradaban lokal: manisan dan es campur. Bagi orang luar, ini mungkin tampak sepele. Bagi warga Kramatjati Selatan, perdebatan sengit tentang tingkat kekenyalan kolang-kaling atau rasio optimal antara sirup merah dan susu kental manis bisa dengan mudah memicu perselisihan antar-rukun tetangga yang berlangsung selama beberapa generasi.
+
+Di tengah pusaran gairah bergula ini hiduplah Purnomo Aji, seorang pria yang pekerjaannya di Kantor Arsip Daerah mengharuskannya untuk secara metodis mengklasifikasikan dokumen-dokumen yang tingkat kepentingannya berkisar dari "agak membosankan" hingga "sangat membosankan". Purnomo menyukai keteraturan. Baginya, kekacauan terbesar yang bisa dibayangkan adalah salah menempatkan map berwarna krem di antara map berwarna kuning gading. Kehidupannya adalah antitesis dari hiruk-pikuk manis yang terjadi di luar jendela kantornya yang berdebu. Namun, takdir, dalam bentuk sepotong manisan yang tampak mencurigakan, akan segera menyeretnya keluar dari zona nyamannya yang terorganisir.
+
+## Manisan yang Mengubah Segalanya dan Es Legendaris
+
+Fokus utama obsesi manis kota ini belakangan tertuju pada dua hal: Es Campur "Pelipur Lara" racikan Pak Bejo dan Manisan Salak Berpendar buatan Bu Tini. Pak Bejo adalah legenda lokal. Gerobak es campurnya, yang selalu mangkal di bawah pohon beringin alun-alun yang secara teknis sudah mati tetapi menolak untuk tumbang, dianggap sebagai situs ziarah bagi para pencinta dingin dan manis. Resep sirupnya adalah rahasia negara – atau setidaknya rahasia tingkat RT – yang dijaga lebih ketat daripada kode nuklir (jika Kramatjati Selatan punya kode nuklir, yang untungnya tidak).
+
+Di sisi lain, Bu Tini adalah pendatang baru di kancah manisan. Ia muncul entah dari mana beberapa bulan lalu, membuka toko kecil bernama "Manisan Kejutan Tini". Produk andalannya, Manisan Salak Berpendar, langsung menimbulkan sensasi. Manisan ini, selain rasanya yang unik (perpaduan antara asam, manis, dan sedikit rasa seperti baterai bekas), memiliki keanehan visual: dalam kondisi cahaya redup, ia mengeluarkan pendaran kehijauan yang lembut. Awalnya dianggap gimmick murahan, tapi rasanya yang adiktif membuat orang kembali lagi. Purnomo, dalam salah satu momen impulsifnya yang sangat langka (dipicu oleh diskon "Beli Satu Kilo, Gratis Tatapan Bingung dari Penjual"), pernah membeli sekantong kecil manisan tersebut, yang kini teronggok di laci mejanya, di antara klip kertas dan stempel tanggal kadaluwarsa. Benda itu tampak tidak berbahaya, hanya seonggok buah kering yang bersinar samar. Sebuah detail kecil yang terlupakan, seperti catatan kaki dalam dokumen anggaran pemeliharaan taman kota.
+
+## Kepanikan Sirup dan Tuduhan Tak Berdasar
+
+Kekacauan dimulai pada suatu Selasa pagi yang lembap. Kabar menyebar lebih cepat dari gosip ibu-ibu arisan: stok Sirup Frambosen Spesial Pak Bejo hilang! Bukan sekadar habis, tapi lenyap tanpa jejak dari lemari penyimpanannya yang terkunci tiga lapis. Kramatjati Selatan gempar. Ini bukan sekadar kehilangan sirup; ini adalah serangan terhadap identitas kota.
+
+Teori konspirasi merebak seperti jamur di musim hujan. Beberapa menyalahkan Pak Slamet, penjual es doger saingan yang selalu terlihat iri dengan antrean panjang di gerobak Pak Bejo. Yang lain menunjuk jari pada Bu Tini, mengklaim pendaran manisannya adalah sihir hitam yang digunakan untuk menyabotase pesaing. Ada pula teori yang lebih liar melibatkan alien penyuka rasa manis atau konspirasi pemerintah untuk mengganti semua sirup dengan pemanis buatan demi kesehatan masyarakat (teori ini dengan cepat dikesampingkan karena terlalu masuk akal).
+
+Purnomo, yang terjebak dalam percakapan panik di warung kopi saat istirahat makan siang, mencoba menerapkan logika arsip pada situasi tersebut. "Apakah sudah diperiksa kemungkinan salah letak?" tanyanya, sambil menyesap teh tawar. "Mungkin terselip di antara inventaris lain? Kesalahan administratif sering terjadi." Usulannya disambut dengan tatapan kosong. Jelas, logika birokrasi tidak berlaku dalam dunia persirupan yang penuh gairah. Kecurigaan utama tetap tertuju pada Bu Tini dan manisannya yang aneh.
+
+## Wabah Bicara Aneh dan Pendaran yang Bertambah Terang
+
+Sementara perburuan sirup berlangsung, fenomena aneh mulai melanda kota. Orang-orang yang diketahui gemar menyantap Es Campur Pelipur Lara *dan* Manisan Salak Berpendar mulai menunjukkan gejala yang membingungkan. Awalnya hanya salah ucap sesekali, lalu berkembang menjadi ketidakmampuan total untuk membentuk kalimat yang koheren. Beberapa hanya bisa berbicara dalam bahasa pantun spontan yang kualitasnya meragukan. Yang lain hanya bisa mengucapkan suku kata terakhir dari setiap kata. Puncaknya adalah ketika Kepala Kantor Pos, seorang pria terhormat yang biasanya berbicara dengan formalitas kaku, tiba-tiba hanya bisa berkomunikasi dengan menirukan suara berbagai jenis unggas air.
+
+Kepanikan baru melanda. Apakah ini efek samping manisan? Apakah pendaran itu menular melalui udara? Bu Tini, yang sekarang dianggap sebagai penyihir jahat, terpaksa menutup tokonya karena demonstrasi warga yang menuntut "Salak Normal Tanpa Efek Samping Vokal". Purnomo mengamati semua ini dari kantornya, merasa semakin tidak nyaman. Dia melirik kantong Manisan Salak Berpendar di lacinya. Benda itu tampak bersinar sedikit lebih terang dari biasanya.
+
+## Penemuan di Balik Kaleng Susu dan Reaksi Kimia Tak Terduga
+
+Pada Jumat sore, ketika kota berada di ambang kerusuhan massal bertema es campur, Purnomo memutuskan untuk melakukan sesuatu yang tidak biasa: meninggalkan kantor lima menit lebih awal. Dalam perjalanan pulang, melewati gerobak Pak Bejo yang kini sepi, ia melihat sesuatu yang menarik perhatiannya di antara tumpukan kaleng susu kental manis edisi terbatas bergambar fauna langka. Terselip di belakang kaleng bergambar Bekantan Merenung, adalah sebuah jeriken besar berlabel "Sirup Frambosen Spesial - JANGAN DISENTUH!!!".
+
+Pak Bejo, yang sedang duduk termenung di samping gerobaknya, terkejut melihat penemuan Purnomo. "Astaga!" serunya. "Saya ingat sekarang! Saya menyembunyikannya di situ agar tidak diambil Pak Slamet!" Rupanya, ketakutan akan sabotase membuatnya menyembunyikan sirupnya sendiri dan kemudian lupa di mana ia menyimpannya.
+
+Lalu, bagaimana dengan wabah bicara aneh? Purnomo, dengan kilasan inspirasi yang jarang terjadi (mungkin dipicu oleh aroma samar frambosen), teringat pada manisannya. Dia mengeluarkan sepotong Manisan Salak Berpendar dari sakunya. Pak Bejo, dalam kegembiraannya menemukan sirupnya, tanpa pikir panjang menuangkan sedikit sirup frambosen ke manisan itu sebagai ucapan terima kasih. Seketika, manisan itu berdesis, mengeluarkan asap tipis berwarna pelangi, dan pendarannya menjadi sangat terang sebelum meredup kembali.
+
+"Tunggu sebentar," kata Purnomo, otaknya yang biasa dipenuhi nomor arsip kini bekerja lembur. "Mungkin bukan manisannya saja. Mungkin... kombinasi keduanya?"
+
+Ternyata, Manisan Salak Berpendar Bu Tini mengandung senyawa alami langka (hasil dari teknik pengeringan eksperimentalnya yang melibatkan paparan cahaya bulan purnama dan musik keroncong). Senyawa ini, ketika bereaksi dengan komponen rahasia dalam Sirup Frambosen Spesial Pak Bejo (yang ternyata adalah ekstrak lumut langka dari gua terpencil), menghasilkan efek samping neuro-linguistik sementara pada konsumen. Bukan sihir, hanya kimia dapur yang sedikit serampangan.
+
+## Keseimbangan Manis yang Baru
+
+Kebenaran menyebar ke seluruh Kramatjati Selatan, membawa kelegaan sekaligus sedikit kekecewaan (karena tidak ada penyihir jahat sungguhan). Bu Tini membuka kembali tokonya, kini dengan papan peringatan: "Konsumsi Manisan Salak Berpendar bersamaan dengan produk es campur tertentu dapat menyebabkan keinginan tak terkendali untuk berpantun. Tanggung jawab ditanggung konsumen." Pak Bejo, alih-alih malu, justru melihat peluang. Ia meluncurkan menu baru: "Es Campur Kejutan Vokal", yang dengan cepat menjadi populer di kalangan remaja iseng dan politisi yang ingin menghindari pertanyaan sulit.
+
+Purnomo kembali ke Kantor Arsip Daerah, ke dunianya yang teratur berupa map dan stempel. Namun, sesuatu telah berubah. Di lacinya, kantong Manisan Salak Berpendar kini diletakkan dengan hati-hati di sebelah sebotol kecil Sirup Frambosen Spesial curian (ia mengambilnya saat Pak Bejo tidak melihat, sebagai suvenir). Terkadang, ketika pekerjaan terasa sangat monoton, ia akan mencampurkan sedikit keduanya, hanya untuk mendengar suara bebek dari lorong kantor. Bagaimanapun, sedikit kekacauan manis mungkin tidak terlalu buruk.
+
+---
+**Illustration:** "A chaotic town square scene where people are eating brightly colored shaved ice (Es Campur) and glowing green candied fruit (Manisan Salak Berpendar). Some people are talking backwards with speech bubbles showing reversed text, one person is quacking like a duck, and a nervous-looking office worker (Purnomo) is accidentally discovering a hidden jerrycan of pink syrup behind a stack of condensed milk cans featuring pictures of sad-looking monkeys. The style should be whimsical and slightly absurd, reminiscent of comic book art."

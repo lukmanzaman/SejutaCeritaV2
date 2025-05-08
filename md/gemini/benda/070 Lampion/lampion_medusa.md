@@ -1,0 +1,46 @@
+# Festival Sinar Batu Dan Rambut Merayap
+
+## Lampion, Peraturan, dan Sedikit Kepanikan di Lembah Kelip
+
+Lembah Kelip adalah jenis tempat yang namanya terdengar jauh lebih puitis daripada kenyataannya. Kenyataannya melibatkan banyak sekali genangan air, trotoar yang tampaknya dirancang oleh seseorang yang membenci pergelangan kaki, dan sebuah acara tahunan yang dikenal sebagai "Festival Cahaya Berkilauan". Festival ini, secara teori, adalah perayaan cahaya, harapan, dan kerajinan tangan lokal. Secara praktik, ini adalah alasan bagi warga untuk berkumpul, mengeluh tentang cuaca, dan diam-diam menilai lampion satu sama lain.
+
+Mengawasi aspek paling krusial – dan paling rentan terhadap bencana api – dari festival ini adalah Barnaby Plumptree. Barnaby adalah pria yang hidup dalam ketakutan konstan terhadap tiga hal: pembakaran spontan, formulir yang tidak diisi dengan benar, dan ketidakjelasan dalam peraturan kota. Tahun ini, kecemasannya mencapai tingkat baru karena Peraturan Kota No. 473, Pasal 12, Ayat F: "Tentang Partisipasi Entitas dengan Atribut Mitologis dalam Acara Publik yang Melibatkan Sumber Cahaya Portabel." Peraturan ini baru, membingungkan, dan tampaknya ditulis oleh seseorang yang terlalu banyak membaca buku fantasi sambil minum kopi kadaluwarsa.
+
+Masalahnya, atau lebih tepatnya *orang* yang menjadi masalahnya, adalah Agnes Periwinkle. Agnes adalah pemilik "Reptilia Ria", satu-satunya toko hewan peliharaan di Lembah Kelip yang berspesialisasi pada makhluk yang cenderung membuat orang lain bergidik. Dan Agnes memiliki... kondisi. Kondisi yang sangat spesifik, tidak menular, dan secara medis membingungkan yang mengakibatkan rambutnya terdiri dari sekumpulan ular rumput jinak berwarna hijau zamrud. Ular-ular ini, harus diakui, berperilaku sangat baik. Mereka kebanyakan tidur, kadang-kadang menguap (yang agak aneh untuk dilihat), dan tampaknya menikmati saat Agnes menyisir mereka dengan sisir bergigi jarang.
+
+Namun, di kota kecil seperti Lembah Kelip, di mana gosip menyebar lebih cepat daripada jamur di musim hujan, kondisi Agnes memberinya julukan tak resmi: "Si Medusa dari Jalan Akasia." Dan tahun ini, Agnes memutuskan untuk mengikuti lomba lampion.
+
+## Misteri Lampion Hijau dan Leher yang Kaku
+
+Lampion Agnes sungguh luar biasa. Berbentuk seperti kura-kura yang sedang merenung, kerangkanya terbuat dari bambu yang ditekuk halus, dilapisi kertas perkamen tembus pandang yang dilukis dengan pola sisik yang rumit. Tapi yang paling menarik perhatian – dan memicu alarm di benak Barnaby – adalah cahayanya. Lampion itu memancarkan cahaya hijau yang aneh, lembut namun menembus, tidak seperti cahaya kuning hangat dari lampion lainnya.
+
+Barnaby segera mencocokkan ini dengan Ayat F. Apakah ular di kepala Agnes memenuhi syarat sebagai "atribut mitologis"? Apakah cahaya hijau itu semacam "efek sekunder yang tidak diinginkan" yang disebutkan dalam sub-pasal ii? Dia menghabiskan satu sore penuh mencoba menghubungi penulis peraturan itu, hanya untuk mengetahui bahwa orang tersebut telah pensiun dini ke sebuah pulau terpencil untuk menulis memoar tentang pengalamannya dengan birokrasi, dan tidak bisa dihubungi.
+
+Sementara itu, desas-desus mulai beredar. Pak Herman, penjual roti, bersumpah lehernya terasa kaku setelah menatap lampion Agnes terlalu lama saat dia lewat toko Reptilia Ria. Ibu Lilis, pustakawan kota, mengklaim dia tidak bisa mengingat di mana meletakkan kacamatanya selama tiga jam setelah secara tidak sengaja melihat cahaya hijau itu dari jendela perpustakaan. Kepanikan tingkat rendah, jenis kepanikan sopan yang khas Lembah Kelip, mulai menyebar. Orang-orang mulai melirik lampion Agnes dengan curiga, lalu buru-buru memalingkan muka seolah-olah takut berubah menjadi patung taman.
+
+Agnes sendiri tampaknya tidak menyadari kehebohan itu. Dia terlalu sibuk memastikan ular-ular di kepalanya mendapatkan cukup sinar matahari dan mencoba formula kondisioner baru (buatan sendiri, dari alpukat dan lidah buaya) yang dia harap akan membuat sisik mereka lebih berkilau untuk malam penjurian. Salah satu ularnya, yang dia panggil Reginald, tampaknya sangat menikmati perawatan ini.
+
+Barnaby, didorong oleh rasa tanggung jawab dan ketakutan akan tuntutan hukum, memutuskan untuk melakukan penyelidikan rahasia. Dia mengamati lampion Agnes dari balik tiang lampu, mencatat intensitas cahaya hijaunya dengan light meter pinjaman (yang instruksinya dalam bahasa Swedia). Dia bahkan mencoba mengumpulkan "sampel udara" di sekitar lampion menggunakan toples selai kosong, meskipun dia tidak yakin apa yang akan dia lakukan dengannya.
+
+Puncak kepanikannya datang ketika dia membaca tentang bahan bakar lampion standar festival tahun ini: "Bio-Lumix Eco-Glow," bahan bakar ramah lingkungan yang baru dan revolusioner, terbuat dari ganggang yang difermentasi dan (menurut brosurnya) "sedikit keajaiban". Brosur itu juga memuat peringatan kecil di halaman terakhir: "Dapat menyebabkan efek visual sementara jika terpapar pada frekuensi cahaya tertentu, terutama dalam spektrum hijau. Efek samping mungkin termasuk kebingungan ringan, kekakuan otot sementara, atau keinginan mendadak untuk makan acar." Barnaby mengabaikan ini pada awalnya, menganggapnya sebagai jargon pemasaran yang berlebihan. Betapa salahnya dia.
+
+## Malam Penjurian dan Kebenaran yang Mengejutkan (dan Agak Memalukan)
+
+Malam penjurian tiba. Alun-alun kota dipenuhi warga yang bersemangat, masing-masing memegang lampion mereka dengan bangga. Udara dipenuhi aroma Bio-Lumix Eco-Glow yang samar-samar mirip kaus kaki basah. Lampion Agnes, ditempatkan di podium khusus (Barnaby bersikeras pada jarak aman minimal 5 meter dari lampion lain), bersinar dengan cahaya hijaunya yang memukau.
+
+Para juri memulai penilaian mereka. Saat itulah kekacauan dimulai. Salah satu juri, Walikota Puddlewick (seorang pria yang terkenal karena kemampuannya tertidur selama pidatonya sendiri), tiba-tiba membeku di tengah kalimat, lehernya miring pada sudut yang tidak wajar. Juri lainnya, Ibu Dahlia, kepala asosiasi seni lokal, menjatuhkan papan penilaiannya dan mulai mengeluh bahwa dia tidak bisa merasakan jari kakinya. Segera, beberapa penonton juga melaporkan gejala serupa: leher kaku, bahu pegal, ketidakmampuan sementara untuk mengingat nama hewan peliharaan masa kecil mereka.
+
+Pandangan semua orang tertuju pada lampion Agnes. Bisikan "Medusa" terdengar di kerumunan. Barnaby hampir pingsan karena campuran antara panik dan rasa "sudah kubilang". Dia mencengkeram buku peraturannya seperti pelampung.
+
+Agnes tampak bingung. Ular-ular di kepalanya saling memandang, seolah berkata, "Apa yang terjadi?" Reginald bahkan mendesis pelan, mungkin karena kesal.
+
+Tepat ketika massa yang panik (secara sopan) hendak menuntut agar lampion Agnes dipadamkan, seorang pria asing melangkah maju. Dia mengenakan overall, membawa kotak peralatan, dan tampak sangat lelah. "Permisi," katanya dengan nada datar. "Apakah ada yang memperhatikan bahwa lampu sorot utama alun-alun ini berkedip-kedip seperti mau meledak? Dan kabelnya terlihat seperti dimakan tikus?"
+
+Semua orang mendongak. Memang benar. Lampu sorot besar di tengah alun-alun berkedip tak menentu, mengeluarkan percikan api kecil sesekali. Pria itu, yang ternyata adalah Gary, seorang tukang listrik yang dipanggil untuk memperbaiki pemanggang roti Walikota dan kebetulan lewat, menjelaskan dengan sabar. Kabel yang rusak, dikombinasikan dengan frekuensi aneh dari bahan bakar Bio-Lumix *dan* diperparah oleh cahaya hijau intens dari lampion Agnes (yang bertindak seperti amplifier tak sengaja), telah menciptakan medan energi rendah yang aneh. Medan energi inilah yang menyebabkan kekakuan otot sementara dan kebingungan ringan. Itu bukan sihir Medusa; itu hanya fisika yang buruk dan perawatan kota yang lalai.
+
+Keheningan canggung menyelimuti alun-alun, hanya dipecah oleh desisan lega Reginald.
+
+Pada akhirnya, lampion Agnes memenangkan hadiah pertama untuk "Desain Paling Orisinil dan Secara Ilmiah Menarik". Gary si tukang listrik mendapat tepuk tangan meriah dan voucher makan gratis di kedai ikan lokal. Barnaby diberi penghargaan khusus untuk "Ketelitian dalam Menghadapi Fenomena yang Belum Terjelaskan", yang dia terima dengan kelegaan yang gemetar. Dan tahun depan, Lembah Kelip memutuskan untuk kembali menggunakan bahan bakar lampion biasa yang membosankan dan tidak ramah lingkungan, tetapi setidaknya tidak membuat leher orang kaku. Agnes menggunakan uang hadiahnya untuk membelikan Reginald dan teman-temannya topi pesta kecil yang terbuat dari kertas krep. Mereka terlihat sangat menawan.
+
+---
+**Illustration:** "A slightly bewildered woman with calm, green grass snakes for hair (one snake wearing a tiny party hat) standing proudly next to a beautiful, turtle-shaped lantern glowing with an intense green light. In the background, townspeople in a dimly lit square are frozen in awkward, stiff poses, looking confused. A tired-looking electrician in overalls points accusingly at a sparking, faulty overhead spotlight. The overall mood is comically chaotic and slightly absurd."

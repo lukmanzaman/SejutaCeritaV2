@@ -1,0 +1,44 @@
+# Misteri Getaran Subsonik Alas Potong Daging
+
+## Fenomena Runcing di Ruang Tamu Barnaby
+
+Barnaby Kliwon adalah tipe pria yang menganggap koleksi perangko langka dari negara yang sudah tidak ada lagi sebagai puncak pencapaian peradaban manusia. Rumahnya di kompleks perumahan "Griya Tentram Selalu"—sebuah nama yang dipilih dengan ironi yang tampaknya hanya disadari oleh kucing-kucing liar setempat—dipenuhi artefak yang menurut Barnaby "bernilai sejarah tak terhingga", meskipun sebagian besar terlihat seperti barang rongsokan yang terlalu percaya diri. Akuisisi terbarunya, sepasang tanduk rusa Skandinavia yang megah, didapatkannya dari sebuah lelang daring yang meragukan dengan deskripsi "mungkin pernah dimiliki oleh Viking yang sedikit rabun". Tanduk itu kini terpaku gagah di dinding ruang tamunya, memancarkan aura kejantanan purba yang sayangnya sedikit terganggu oleh fakta bahwa salah satu ujungnya tampak pernah digunakan sebagai pengait jemuran.
+
+Kehidupan di Griya Tentram Selalu biasanya berjalan dengan ritme monoton yang hanya bisa dipecahkan oleh jadwal truk sampah atau perdebatan sengit di grup WhatsApp RT mengenai siapa yang lupa menutup gerbang kompleks tadi malam. Namun, sejak kehadiran tanduk rusa agung itu, ketentraman Barnaby mulai terusik oleh fenomena yang tak dapat dijelaskan oleh akal sehatnya yang, sejujurnya, memang tidak terlalu sehat untuk memulai. Gelas minumnya sering bergeser beberapa sentimeter ke kiri saat ia lengah. Kunci mobilnya, yang selalu ia letakkan di mangkuk keramik berbentuk kura-kura, suatu pagi ditemukan bertengger manis di atas salah satu ujung tanduk rusa. Barnaby, seorang penganut logika (versinya sendiri), segera menyimpulkan: tanduk itu terkutuk, berhantu, atau setidaknya memiliki masalah kepribadian ganda.
+
+## Tetangga Sebelah dan Telenan Mencurigakan
+
+Di seberang jalan, hiduplah Pak Broto, seorang pensiunan jagal yang kini menghabiskan masa tuanya dengan dedikasi mengkhawatirkan pada seni mengukir telenan kayu. Bukan sembarang telenan, pikir Barnaby. Telenan-telenan Pak Broto memiliki ukiran yang rumit, pola geometris aneh yang lebih mirip diagram sirkuit daripada hiasan dapur. Dan yang lebih mencurigakan, Pak Broto sering terlihat duduk di terasnya, mengelus-elus telenan mahoni terbarunya sambil menatap intens ke arah jendela ruang tamu Barnaby, tepat ke arah tanduk rusa malang itu.
+
+Desas-desus di kalangan ibu-ibu arisan menyebutkan bahwa telenan Pak Broto memiliki "kekuatan mistis", mampu menyerap gosip buruk atau bahkan mengusir cicak yang terlalu berisik. Barnaby, tentu saja, tidak percaya takhayul semacam itu. Ia lebih condong pada teori konspirasi yang melibatkan frekuensi radio alien atau sabotase industri perangko langka. Namun, tatapan Pak Broto dan elusan ritmisnya pada telenan itu mulai menanamkan benih kecurigaan. Mungkinkah pensiunan jagal ini adalah seorang dukun kayu yang menggunakan telenan sebagai medium untuk mengganggu artefak Viking-nya?
+
+## Investigasi Gaya Barnaby Kliwon
+
+Berbekal keyakinan bahwa sains (atau sesuatu yang menyerupainya) akan mengungkap kebenaran, Barnaby memulai investigasinya. Fase pertama melibatkan penggunaan dua garpu makan sebagai antena bipolar untuk mendeteksi "gelombang paranormal" di sekitar tanduk. Hasilnya nihil, kecuali fakta bahwa ia hampir menusuk matanya sendiri. Fase kedua, ia menyemprotkan larutan air soda dan perasan jeruk nipis ke tanduk tersebut, berdasarkan artikel blog yang ia temukan berjudul "10 Cara Mengusir Energi Negatif dengan Bumbu Dapur". Tanduk itu hanya menjadi lengket dan menarik perhatian semut.
+
+Fase ketiga adalah yang paling ambisius: mencoba berkomunikasi dengan entitas tanduk menggunakan bahasa isyarat yang ia ciptakan semalam suntuk, gabungan antara gerakan pramuka dan tarian poco-poco. Upaya ini hanya menghasilkan kebingungan dari tukang pos yang kebetulan lewat. Kegagalan demi kegagalan ini hanya memperkuat kecurigaan Barnaby pada Pak Broto dan telenannya yang tampak semakin mengkilap setiap hari.
+
+Suatu sore, saat mengintai dari balik tirai jendela kamarnya (sebuah aktivitas yang ia sebut "observasi partisipatif pasif"), Barnaby melihat sesuatu yang membuatnya tersentak. Pola ukiran geometris di telenan yang sedang digosok Pak Broto tampak memiliki kemiripan yang ganjil dengan pola retakan rambut di dinding ruang tamunya, tepat di dekat tempat tanduk itu digantung. Ia juga teringat, dengan kilatan memori yang menyakitkan seperti tersandung keset, bahwa Pak Broto pernah meminjam bor listriknya beberapa minggu lalu. Alasannya? "Untuk proyek ukiran presisi tinggi yang membutuhkan getaran minimal," kata Pak Broto waktu itu, sebuah penjelasan yang kini terdengar sangat mencurigakan.
+
+## Pengungkapan di Bengkel Kayu Mini
+
+Kesempatan emas datang ketika Pak Broto terlihat mengayuh sepeda tuanya menuju toko bangunan di ujung jalan, mungkin untuk membeli amplas grit 8000 atau sekrup berlapis titanium, Barnaby tidak peduli. Dengan keberanian seorang mata-mata amatir yang terlalu banyak menonton film, Barnaby menyelinap ke halaman Pak Broto, lalu masuk ke garasi yang disulap menjadi bengkel ukir mini. Di sana, di atas meja kerja yang rapi (kontras dengan kekacauan di rumah Barnaby), tergeletaklah sang Telenan Termasyhur.
+
+Barnaby membaliknya dengan hati-hati. Dan di sanalah jawabannya, bukan dalam bentuk mantra kuno atau simbol gaib, melainkan sesuatu yang jauh lebih membingungkan sekaligus brilian secara konyol. Tertanam rapi di bagian belakang telenan itu adalah sebuah mekanisme mungil: osilator frekuensi rendah bertenaga baterai jam tangan, terhubung ke sebuah antena mini yang disamarkan sebagai salah satu tonjolan ukiran. Pola geometris di sisi depan? Itu bukan sekadar hiasan, itu adalah diagram sirkuit yang disamarkan dengan cerdik!
+
+Bor listrik yang dipinjam? Rupanya digunakan Pak Broto untuk memasang *penerima* getaran subsonik seukuran kancing baju di balik plester dinding ruang tamu Barnaby, tepat di belakang tanduk rusa itu. Getaran frekuensi rendah yang dipancarkan dari telenan itulah yang menyebabkan benda-benda kecil di sekitar tanduk bergeser secara misterius, menciptakan ilusi aktivitas poltergeist murahan. Pak Broto, sang pensiunan jagal yang bosan, telah meretas rumah tetangganya menggunakan sepotong kayu dapur!
+
+## Rekonsiliasi Frekuensi Rendah
+
+Ketika Pak Broto kembali, sambil bersiul riang membawa sekaleng pernis kayu, ia mendapati Barnaby berdiri di garasinya, memegang telenan canggih itu dengan ekspresi campuran antara marah, bingung, dan sedikit kagum. Konfrontasi pun terjadi, namun jauh dari dramatis.
+
+"Jadi," kata Barnaby, mencoba terdengar mengancam tapi gagal, "Anda... Anda menggetarkan tanduk saya... dengan telenan?"
+
+Pak Broto, bukannya menyangkal, malah tertawa terbahak-bahak hingga terbatuk. "Oh, itu? Itu hanya eksperimen kecil, Nak Barnaby! Aku menyebutnya 'Proyek Resonansi Simpatetik Kayu Mahoni dan Keratin Rusa'. Agak iseng saja, melihat reaksimu yang berlebihan itu sungguh menghibur masa pensiunanku yang datar ini." Ia kemudian menjelaskan seluruh prosesnya dengan detail teknis yang melibatkan istilah-istilah seperti "modulasi amplitudo tersembunyi" dan "efek piezoelektrik pada plester dinding standar", yang sebagian besar terdengar seperti omong kosong ilmiah tapi disampaikan dengan sangat meyakinkan.
+
+Anehnya, Barnaby tidak marah. Kekesalannya tergantikan oleh rasa hormat yang aneh terhadap kejeniusan iseng tetangganya itu. Mereka menghabiskan sisa sore itu dengan minum teh (yang gelasnya tidak bergeser lagi) dan membahas potensi aplikasi lain dari teknologi telenan subsonik tersebut. Mereka sepakat untuk berdamai. Barnaby berjanji mengurangi kebiasaan pamernya, dan Pak Broto berjanji akan mengarahkan bakatnya untuk hal yang lebih berguna, mungkin sistem peringatan dini jika ada diskon besar di supermarket terdekat.
+
+Tanduk rusa itu tetap tergantung di dinding Barnaby, kini bukan lagi sebagai simbol kejantanan Viking (yang mungkin rabun), tetapi sebagai pengingat akan keisengan berteknologi tinggi yang bisa muncul dari tempat paling tak terduga: sebuah telenan kayu di tangan seorang pensiunan jagal yang bosan. Dan telenan itu? Disimpan dengan baik oleh Pak Broto, mungkin menunggu inspirasi untuk "Proyek Penggetar Piring Kucing Otomatis" berikutnya.
+
+---
+**Illustration:** "An elderly man with a mischievous grin, wearing an apron, lovingly polishing a wooden cutting board that has complex circuit-like patterns carved on it. In the background, slightly out of focus through a window, a ridiculously large moose antler mounted on a wall has a teacup precariously balanced on one of its points, vibrating slightly. The overall style is quirky and slightly exaggerated, cartoonish realism."

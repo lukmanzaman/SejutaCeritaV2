@@ -1,0 +1,78 @@
+# Riwayat Aroma Kari dan Badai Miniatur dari Lubang Hidung
+
+Pak Sobirin adalah pria yang percaya pada keseimbangan. Bukan keseimbangan bank, tentu saja—saldo rekeningnya lebih menyerupai grafik seismograf saat gempa tektonik—melainkan keseimbangan rempah dalam gulai kambingnya. Warung kecilnya, "Gulai Klimatologi Pak Sobirin," terjepit di antara toko reparasi jam weker yang selalu terlambat dan sebuah sanggar senam aerobik khusus manula penggemar musik disko lawas di Kota Angin Ribut. Kota ini terkenal bukan hanya karena hembusan anginnya yang bisa mengubah arah jemuran tetangga dalam hitungan detik, tapi juga karena warganya yang punya logika sefleksibel karet gelang bekas.
+
+## ## Badai dalam Cangkir Teh dan Bersin Skala Richter
+
+Semua bermula pada suatu Selasa Kliwon yang lembap. Bukan sembarang lembap, tapi jenis lembap yang membuat perangko menolak menempel dan kaus kaki terasa seperti baru keluar dari rendaman air kelapa. Saat itulah epidemi bersin aneh melanda Kota Angin Ribut. Ini bukan bersin biasa yang hanya menghasilkan suara "Hatchii!" dan mungkin sedikit cipratan renik yang memalukan. Tidak. Bersin di Kota Angin Ribut belakangan ini disertai efek samping meteorologis skala mikro.
+
+Misalnya, Pak Tejo, tukang pos yang terkenal dengan kumisnya yang bisa dipakai untuk menyapu debu di kolong lemari, bersin saat menyerahkan surat tagihan listrik ke Bu Laksmi. Seketika, dari lubang hidungnya muncullah segumpal awan kumulonimbus mini, lengkap dengan kilat setipis benang jahit dan guntur sehalus suara jangkrik terjepit. Bu Laksmi, ketua Komite Kebersihan Hidung (KKH) yang baru dibentuk karena panik kolektif, nyaris pingsan. Di ujung jalan lain, Marni, siswi SMA yang sedang galau karena gebetannya lebih memilih mengoleksi tutup botol limun daripada membalas pesannya, bersin. Hasilnya? Hujan lokal selebat keran bocor, tapi hanya di area seluas payung lipat tepat di atas kepalanya.
+
+Fenomena ini menjadi buah bibir, mengalahkan gosip tentang Pak Lurah yang diduga menggunakan dana desa untuk membeli koleksi lengkap piringan hitam lagu-lagu keroncong lawas. Warga mulai berbisik-bisik. Ada yang menyalahkan polusi udara dari pabrik kerupuk udang di pinggir kota, ada yang mengira ini pertanda datangnya alien penjual panci antariksa, dan ada pula yang curiga ini ulah jin penunggu pohon beringin di alun-alun yang marah karena Wi-Fi gratisnya lemot.
+
+Hanya Pak Sobirin yang punya teori berbeda. Sebagai mantan ahli meteorologi BMKG (Badan Meteorologi, Klimatologi, dan Gulai Kambing—divisi terakhir ini hanya ada dalam imajinasinya), ia melihat pola. Ia mulai mencatat dalam buku agendanya yang bersampul kulit imitasi motif kulit buaya: siapa yang bersin, kapan, di mana, dan—ini yang krusial—apa yang mereka makan sebelumnya. Pola itu mulai tampak jelas seperti sidik jari di atas kaca yang baru dibersihkan: hampir semua korban bersin aneh adalah pelanggan setia Gulai Klimatologi miliknya.
+
+"Ini pasti ada hubungannya dengan komposisi aerosol bumbu dalam kuah gulai saya," gumam Pak Sobirin pada Cemplon, kucing kampung belang tiga yang sering tidur di atas tumpukan karung beras di dapurnya. Cemplon hanya mengeong, mungkin setuju, mungkin juga hanya minta dielus perutnya.
+
+## ## Rahasia Rempah Bunga Ketawa Ketiwi
+
+Pak Sobirin adalah seorang puritan dalam hal gulai. Resepnya adalah warisan turun-temurun yang ia modifikasi dengan sentuhan ilmiah—atau setidaknya, apa yang ia anggap ilmiah. Ia menggunakan termometer inframerah untuk mengukur suhu santan, higrometer untuk memastikan kelembapan daging kambing muda tetap optimal, dan anemometer (alat pengukur kecepatan angin) mini yang ia arahkan ke kepulan asap dapurnya, entah untuk tujuan apa.
+
+Namun, ada satu bahan rahasia yang tidak pernah ia ungkapkan kepada siapa pun, bahkan kepada Cemplon (meskipun ia curiga Cemplon sudah tahu karena sering mengendus-endus toples penyimpanannya). Bahan itu adalah serbuk halus berwarna kuning pucat yang berasal dari benang sari Bunga Ketawa Ketiwi (*Orchidus ridiculosus*), anggrek liar langka yang hanya tumbuh di lereng tersembunyi Gunung Merdu. Gunung ini dinamai demikian bukan karena pemandangannya yang indah, tapi karena sering terdengar suara orang tertawa cekikikan tanpa sumber yang jelas di malam hari, yang oleh penduduk setempat dipercaya sebagai suara arwah pendaki yang terlalu banyak menonton acara komedi sebelum naik gunung.
+
+Pak Sobirin menemukan bunga ini secara tidak sengaja saat sedang melakukan ekspedisi pribadi mencari "titik embun rempah ideal" bertahun-tahun lalu. Ia mendapati bahwa sejumput kecil serbuk bunga ini, jika ditambahkan pada momen krusial perebusan gulai, akan menghasilkan rasa gurih yang kompleks dan aroma yang—menurut catatannya—"memiliki frekuensi resonansi yang selaras dengan lobus temporal penikmatnya, menciptakan sensasi kebahagiaan subtil." Ia tidak tahu kalau "sensasi kebahagiaan subtil" itu juga datang dengan paket efek samping berupa modulasi cuaca berskala personal saat sistem pernapasan terstimulasi secara mendadak.
+
+Ia menyimpan serbuk Bunga Ketawa Ketiwi dalam toples kaca bekas selai nanas, dilabeli "Penyedap Rasa Eksperimental XR-7". Selama bertahun-tahun, tidak ada masalah. Mungkin dosisnya selalu pas, atau mungkin atmosfer Kota Angin Ribut belum cukup reseptif terhadap sihir bersin. Tapi belakangan ini, karena harga cabai rawit meroket seperti karir penyanyi dangdut pendatang baru, Pak Sobirin sedikit meningkatkan dosis XR-7 untuk mengkompensasi rasa pedas yang berkurang. Ia pikir, sedikit tambahan "kebahagiaan subtil" bisa menutupi kekurangan sengatan cabai. Ia salah besar.
+
+## ## Bu Laksmi dan Operasi Sapu Bersih Hidung
+
+Sementara Pak Sobirin merenungi korelasi antara gulai dan badai mini, Bu Laksmi dan Komite Kebersihan Hidung (KKH) bergerak cepat. Bu Laksmi adalah tipe pejabat lokal yang sangat menjunjung tinggi keteraturan. Baginya, bersin yang tidak terduga dan menghasilkan cuaca mikro adalah ancaman serius terhadap ketertiban umum dan estetika kota. Bayangkan jika Walikota sedang berpidato dan tiba-tiba bersin, lalu podiumnya disambar petir mini? Atau jika upacara bendera diinterupsi oleh hujan es lokal seukuran kacang polong hanya karena salah satu petugasnya alergi serbuk bunga sepatu? Kekacauan macam apa itu?
+
+KKH, yang anggotanya terdiri dari pensiunan guru tata krama, seorang apoteker yang selalu menyarankan obat kumur untuk segala penyakit, dan dua sukarelawan yang bergabung hanya karena dijanjikan konsumsi rapat berupa kue lapis legit, segera menggelar rapat darurat.
+
+"Saudara-saudara," kata Bu Laksmi, mengetuk-ngetuk meja dengan pulpennya yang berhias bunga plastik, "Situasi ini sudah tidak bisa ditolerir! Kota kita tercinta ini berubah menjadi laboratorium cuaca yang tidak terkendali, dan episentrumnya ada di saluran pernapasan warga! Kita harus bertindak!"
+
+Setelah perdebatan sengit mengenai apakah tisu basah beraroma lavender lebih efektif daripada tisu kering biasa dalam menangkal "aerosol meteorologis", KKH memutuskan untuk meluncurkan "Operasi Sapu Bersih Hidung". Langkah pertama: investigasi sumber masalah. Desas-desus dengan cepat mengarah ke warung Pak Sobirin. Beberapa anggota KKH yang pemberani (atau hanya penasaran ingin mencicipi gulai legendaris itu) ditugaskan untuk melakukan pengintaian terselubung.
+
+Mereka datang ke warung Pak Sobirin, memesan gulai, dan makan dengan khidmat sambil diam-diam mencatat setiap detail: warna kuah, tingkat kekenyalan daging, aroma yang menguar, bahkan ekspresi wajah Pak Sobirin saat mengaduk panci besarnya. Salah satu anggota, Pak Purnomo, pensiunan guru yang sangat teliti, bahkan mencoba mengukur pH kuah gulai menggunakan kertas lakmus yang ia selundupkan di kantong kemejanya. Hasilnya tidak konklusif, kertas lakmusnya malah berubah warna menjadi belang-belang seperti kulit zebra.
+
+Namun, bukti terkuat datang tanpa sengaja. Setelah menghabiskan semangkuk gulai, Pak Purnomo merasakan sensasi geli di hidungnya. Ia mencoba menahannya, teringat misi rahasianya. Tapi dorongan itu terlalu kuat. "Hatchii!" Bersamaan dengan itu, seberkas pelangi mini, seukuran gantungan kunci, melesat dari lubang hidungnya dan mendarat tepat di mangkuk sisa gulai Bu Laksmi yang duduk di seberangnya. Operasi pengintaian itu berakhir ricuh.
+
+## ## Gulai Netralisir dan Festival Bersin Tak Terencana
+
+Setelah insiden pelangi mini itu, Bu Laksmi yakin seratus persen bahwa warung Pak Sobirin adalah Ground Zero epidemi bersin aneh. Ia mengeluarkan surat peringatan resmi, ditulis di atas kertas berkop KKH dengan tinta emas, menuntut Pak Sobirin menghentikan penggunaan "bumbu terlarang penyebab anomali cuaca intranasal" dalam waktu 2x24 jam, atau warungnya akan disegel menggunakan pita segel khusus anti-bersin (yang sebenarnya hanya pita perekat biasa berwarna kuning cerah).
+
+Pak Sobirin panik. Warung gulai ini adalah hidupnya, cintanya, dan satu-satunya sumber pendapatannya selain uang pensiun BMKG-nya yang habis untuk membeli alat-alat dapur aneh. Ia tidak bisa membiarkannya ditutup. Ia harus menemukan penawar efek Bunga Ketawa Ketiwi.
+
+Kembali ke laboratorium dapurnya, ia membuka buku catatan resepnya yang sudah lecek. Jika Bunga Ketawa Ketiwi (*Orchidus ridiculosus*) menyebabkan tawa dan cuaca mikro, mungkin ia butuh sesuatu yang berlawanan? Ia teringat sebuah tanaman merambat langka yang pernah ia lihat di dekat Gunung Merdu, yang oleh penduduk lokal disebut Akar Murung Sukma (*Radix melancholicus*). Konon, getahnya bisa membuat orang paling ceria sekalipun tiba-tiba ingin mendengarkan lagu-lagu sedih dan merenungi pilihan hidup yang salah.
+
+"Eureka!" seru Pak Sobirin, meskipun ia tidak yakin apa arti kata itu sebenarnya. "Jika tawa menyebabkan badai, mungkin kemurungan bisa menetralisirnya!"
+
+Ia segera mempersiapkan batch gulai baru, mengganti serbuk Bunga Ketawa Ketiwi dengan beberapa tetes getah Akar Murung Sukma yang berhasil ia peroleh dari seorang kolektor tanaman obat eksotis melalui transaksi barter yang melibatkan resep rahasia sambal terasi miliknya. Ia menamakannya "Gulai Antiklimaks".
+
+Namun, dalam kepanikannya, Pak Sobirin melakukan kesalahan fatal. Ia salah membaca catatannya. Alih-alih menetralisir, kombinasi unik antara sisa residu Bunga Ketawa Ketiwi di panci besarnya dengan getah Akar Murung Sukma ternyata menciptakan efek sinergis yang tak terduga. Gulai baru ini tidak hanya memicu bersin, tapi juga menginduksi perasaan melankolis mendalam yang anehnya justru memperkuat efek cuaca mikronya.
+
+Hari berikutnya, ia membagikan Gulai Antiklimaks secara gratis kepada beberapa pelanggan setianya sebagai "uji coba produk baru penetralisir alergi". Hasilnya adalah bencana komedi tragis. Orang-orang mulai bersin dengan intensitas yang lebih hebat, namun kali ini disertai ekspresi wajah sedih dan tatapan mata menerawang. Pak Tejo si tukang pos bersin menghasilkan hujan air mata beku. Marni si siswi SMA bersin mengeluarkan kabut tipis berwarna kelabu yang membuat semua orang di dekatnya tiba-tiba ingin menulis puisi tentang kesepian.
+
+Puncaknya terjadi sore hari, saat sebagian besar warga Kota Angin Ribut yang sudah terkontaminasi Gulai Antiklimaks secara kebetulan berada di alun-alun kota. Seseorang bersin, memicu yang lain, dan dalam sekejap, alun-alun berubah menjadi ajang "Festival Bersin Harmonis" yang tak terencana. Ratusan orang bersin secara beruntun, menciptakan simfoni aneh dari suara "Hatchii!" berbagai nada, diselingi oleh efek cuaca mikro yang kini lebih kuat: angin puting beliung seukuran botol minum, badai salju lokal di bawah pohon ketapang, dan aurora borealis mini yang menari-nari di sekitar tiang bendera. Anehnya, meski cuacanya kacau dan semua orang tampak sedih, ada semacam irama yang harmonis dalam kekacauan itu.
+
+Bu Laksmi dan KKH datang dengan panik, membawa persediaan tisu raksasa dan semprotan hidung dekongestan ukuran jumbo. Mereka mencoba menghentikan festival bersin itu, tapi usaha mereka sia-sia. Setiap kali mereka mendekat, hembusan angin bersin atau hujan es mini mendorong mereka mundur. Bu Laksmi akhirnya hanya bisa berdiri termangu, sapu tangan sutranya terkulai lemas di tangannya, menyaksikan simfoni bersin paling absurd yang pernah ada.
+
+## ## Langit Cerah Setelah Badai Hidung
+
+Festival Bersin Harmonis berlangsung selama hampir satu jam penuh. Saat bersin terakhir mereda, meninggalkan alun-alun yang basah oleh hujan mini, dingin oleh salju lokal, dan berkilauan oleh sisa-sisa pelangi dan aurora, sesuatu yang ajaib terjadi. Kabut asap tebal yang biasanya menyelimuti Kota Angin Ribut—hasil dari kombinasi asap pabrik kerupuk, knalpot motor modifikasi, dan pembakaran sampah ilegal—telah lenyap. Sirkulasi udara mikro yang diciptakan oleh ratusan bersin sinkron itu secara tidak sengaja telah membersihkan atmosfer kota.
+
+Langit tampak biru cerah untuk pertama kalinya dalam beberapa dekade. Warga yang tadinya melankolis karena efek Gulai Antiklimaks, kini menatap ke atas dengan takjub. Perasaan sedih mereka menguap bersama kabut asap.
+
+Pak Sobirin, yang berdiri di tepi alun-alun dengan perasaan campur aduk antara ngeri dan bangga, tiba-tiba diangkat ke pundak warga. Mereka tidak marah karena bersin aneh itu. Mereka justru berterima kasih karena tanpa sengaja telah memberi mereka hadiah langit biru. Ia dielu-elukan sebagai pahlawan, "Sang Maestro Meteorologi Kuliner".
+
+Bu Laksmi, melihat langit yang bersih dan warga yang (anehnya) gembira, merasa dilema. Di satu sisi, protokol kebersihan hidung telah dilanggar secara masif. Di sisi lain, hasil akhirnya positif. Dengan enggan, ia menyimpan kembali semprotan hidung raksasanya. Mungkin, pikirnya, sedikit kekacauan terstruktur sesekali tidak apa-apa, selama tidak ada yang terluka parah oleh petir mini.
+
+Warung Pak Sobirin tidak jadi ditutup. Malah, ia mendapat penghargaan dari Walikota sebagai "Inovator Sanitasi Udara Alternatif". Bunga Ketawa Ketiwi dan Akar Murung Sukma kini menjadi bahan yang diawasi ketat oleh KKH (yang berganti nama menjadi Komite Klimatologi Hidung dan Keteraturan Atmosfer), hanya boleh digunakan oleh Pak Sobirin di bawah supervisi untuk "keperluan pengendalian cuaca skala kecil dan acara seremonial tertentu."
+
+Pak Sobirin melanjutkan bisnis gulai kambingnya, kini dengan ketenaran baru. Orang-orang datang dari jauh bukan hanya untuk mencicipi gulai legendarisnya, tapi juga berharap bisa mengalami bersin spektakuler—meskipun Pak Sobirin kini sangat berhati-hati dengan dosis "bumbu rahasianya". Kadang-kadang, jika ada pelanggan yang sangat memohon, ia akan menambahkan sejumput *sangat* kecil serbuk XR-7, hanya cukup untuk menghasilkan kilatan cahaya seukuran kunang-kunang saat bersin.
+
+Kota Angin Ribut kembali normal, atau setidaknya, senormal kota yang pernah mengalami epidemi bersin penyebab cuaca mikro bisa kembali. Langit tetap relatif bersih, dan warga belajar untuk membawa payung mini setiap saat, untuk berjaga-jaga kalau ada yang makan gulai Pak Sobirin terlalu banyak. Dan Cemplon, si kucing belang tiga, kini tidur di atas tumpukan karung beras dengan lebih nyenyak, mungkin bermimpi tentang gulai kambing dan pelangi seukuran gantungan kunci.
+
+---
+**Illustration:** "An absurdly detailed scene in an Indonesian town square: hundreds of people are sneezing simultaneously, each sneeze emitting a different tiny weather phenomenon (mini-rainbows, small clouds with tiny lightning, localized flurries of snow, tiny waterspouts). In the center, Pak Sobirin, an old man in a chef's hat, is being lifted triumphantly on people's shoulders. In the foreground, Bu Laksmi, a stern woman in a formal suit, looks bewildered holding a giant nasal spray bottle, while a tiny rainbow lands in her abandoned bowl of curry."

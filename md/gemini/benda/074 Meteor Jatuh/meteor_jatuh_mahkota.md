@@ -1,0 +1,58 @@
+# Benda Angkasa Pembawa Sakit Kepala
+
+## Tentang Kolektor dan Benda Jatuh
+
+Barnaby Buttercup adalah tipe pria yang akan menatap langit lebih lama dari yang dianggap sopan secara sosial, bukan karena kontemplasi filosofis tentang alam semesta atau mencari inspirasi puitis, tetapi karena ia memiliki harapan yang tulus bahwa sesuatu yang menarik—seperti burung camar yang kebingungan atau, idealnya, satelit kecil yang sudah tidak berfungsi—akan jatuh tepat di halaman rumputnya yang dipangkas dengan cermat. Barnaby adalah seorang kolektor. Bukan perangko, bukan koin kuno, bukan pula porselen mungil bergambar kucing menggemaskan. Barnaby mengoleksi Benda-Benda yang Jatuh dari Atas. Koleksinya termasuk sehelai bulu burung beo yang eksotis (kemungkinan besar kabur dari rumah sebelah), sebongkah es misterius (yang kemudian diidentifikasi sebagai isi toilet pesawat yang bocor), dan sebuah sepatu bot wellington ukuran anak-anak (yang asal-usulnya tetap menjadi salah satu misteri besar di Lower Piddleworth).
+
+Lower Piddleworth sendiri adalah sebuah kota kecil yang terjepit di antara sebuah pabrik biskuit yang sudah lama tutup dan hamparan ladang lobak yang tak berujung. Kota ini terkenal karena dua hal: Festival Lobak Raksasa tahunannya, sebuah acara yang penuh dengan kebanggaan lokal yang tidak proporsional dan sayuran akar berukuran mengerikan, dan tingkat ketidakpedulian kolektif penduduknya terhadap apa pun yang terjadi di luar batas kota, atau bahkan di dalam batas kota jika tidak melibatkan teh sore atau jadwal pembuangan sampah.
+
+## Suatu Kejadian yang Tidak Biasa Bahkan untuk Lower Piddleworth
+
+Suatu Selasa sore yang biasa-biasa saja, ketika satu-satunya peristiwa menarik adalah perdebatan sengit di toko kelontong tentang merek teh celup mana yang paling 'kuat', sesuatu yang benar-benar di luar kebiasaan terjadi. Sebuah benda berdesing melintasi langit biru pucat Lower Piddleworth, meninggalkan jejak asap tipis seperti tanda seru kosmik yang ditulis oleh tangan yang gemetar. Benda itu, dengan presisi yang hanya bisa dicapai oleh kebetulan murni atau sistem navigasi yang sangat rusak, menghunjam tepat di tengah petak bunga marigold kesayangan Barnaby Buttercup.
+
+Barnaby, yang saat itu sedang mencoba mengidentifikasi spesies lumut baru di dinding gudangnya (hobi sampingan), berlari keluar dengan antusiasme seorang anak kecil yang baru saja diberi tahu bahwa es krim ada untuk sarapan. Di tengah kawah kecil yang berasap dan berbau belerang hangus serta, anehnya, sedikit seperti roti panggang gosong, tergeletak sebuah objek. Setelah debu dan kekecewaan awal Barnaby (karena benda itu tidak sebesar yang diharapkannya) mereda, ia melihatnya dengan jelas. Itu bukan sekadar batu luar angkasa biasa. Bentuknya... aneh. Berlekuk-lekuk, agak penyok di satu sisi, dan terbuat dari logam kusam yang tampak seperti seseorang mencoba membuat replika mahkota kerajaan menggunakan tutup tempat sampah bekas dan banyak antusiasme yang salah arah. Itu adalah mahkota meteoritik. Atau meteor mahkotais. Barnaby belum memutuskan terminologinya. Yang pasti, itu adalah mahkota paling jelek yang pernah ia lihat, baik yang berasal dari Bumi maupun dari luar angkasa.
+
+## Birokrasi dan Klaim yang Meragukan
+
+Berita tentang 'Mahkota Luar Angkasa' menyebar di Lower Piddleworth dengan kecepatan gosip tentang perselingkuhan tukang pos (yaitu, sangat cepat). Dalam waktu singkat, halaman belakang Barnaby dipenuhi oleh kerumunan kecil yang terdiri dari tetangga yang penasaran, seorang wartawan dari 'Lower Piddleworth Weekly Gazette' (yang juga merangkap sebagai pengantar susu), dan, yang tak terhindarkan, delegasi resmi dari Dewan Kota.
+
+Dewan Kota Lower Piddleworth terdiri dari tiga individu terhormat: Mayor Percy Fumble (seorang pensiunan manajer bank yang percaya bahwa semua masalah bisa diselesaikan dengan formulir yang tepat), Nyonya Higgins (mantan kepala sekolah yang masih berbicara kepada semua orang seolah-olah mereka adalah murid kelas tiga yang nakal), dan Tuan Witherbottom (yang hobinya adalah mengoleksi benang dan tidur siang di rapat). Mereka mendekati kawah dengan kesungguhan yang biasanya hanya diperuntukkan bagi keputusan tentang warna baru untuk bangku taman.
+
+"Jelas sekali," kata Mayor Fumble sambil menyesuaikan kacamatanya, "ini adalah artefak bersejarah yang tak ternilai harganya. Kemungkinan besar mahkota Raja Piddle yang Hilang!"
+
+Raja Piddle adalah figur legendaris lokal yang keberadaannya sama pastinya dengan unicorn yang bisa bermain biola. Namun, ini tidak menghentikan Dewan Kota untuk mengklaim mahkota jelek itu sebagai properti kota, dengan alasan 'nilai warisan budaya yang tak terukur'. Ini, tentu saja, adalah umpan palsu klasik. Mahkota itu tampak seperti baru dibuat kemarin oleh seorang pandai besi yang sedang mabuk, bukan peninggalan kerajaan kuno.
+
+## Keanehan Mulai Terjadi
+
+Sementara Dewan Kota sibuk menyusun draf resolusi untuk 'mengamankan' artefak tersebut (yang sebagian besar melibatkan perdebatan tentang siapa yang harus membawanya dan apakah perlu dibungkus dengan bubble wrap), Barnaby mulai memperhatikan hal-hal aneh. Pertama, bunga marigold di sekitar kawah, yang tadinya hancur lebur, mulai tumbuh kembali dengan kecepatan yang mengkhawatirkan, dan kali ini warnanya ungu neon yang menyilaukan. Kemudian, anjing pudel Nyonya Gable sebelah, seekor makhluk kecil yang biasanya hanya tertarik pada menggonggongi tukang pos dan mengejar ekornya sendiri, mulai duduk di depan mahkota dengan sikap hormat yang aneh, sesekali mengeluarkan rengekan pelan seolah-olah sedang memberi hormat kerajaan.
+
+Barnaby sendiri, setiap kali menyentuh logam dingin mahkota itu (yang sekarang sudah dibersihkannya dengan hati-hati menggunakan sikat gigi bekas dan semir sepatu), merasakan sensasi aneh. Semacam... keagungan? Perasaan bahwa ia ditakdirkan untuk hal-hal besar? Atau mungkin itu hanya efek dari bau belerang yang tersisa. Sulit untuk membedakannya.
+
+Di tengah kekacauan ini, muncullah dua tokoh penting lainnya: Profesor Quentin Quibble, kepala departemen geologi (dan satu-satunya anggota) di Universitas Komunitas Lower Piddleworth, seorang pria yang kacamata tebalnya membuatnya tampak seperti sedang melihat dunia melalui dasar botol selai, dan Agnes Periwinkle, presiden Perkumpulan Sejarah Lokal Lower Piddleworth, seorang wanita tangguh yang yakin bahwa setiap benda tua di kota itu pasti milik salah satu leluhurnya (termasuk, pada satu kesempatan, sebuah hidran kebakaran).
+
+Profesor Quibble, setelah memeriksa mahkota dengan kaca pembesar dan mengetuknya dengan palu geologi kecil (yang segera disita oleh Nyonya Higgins karena 'berpotensi merusak'), menyatakan bahwa komposisinya "sangat tidak biasa, mungkin berasal dari sabuk asteroid, atau mungkin dari tempat pembuangan logam di kota sebelah." Agnes Periwinkle, di sisi lain, dengan tegas menyatakan bahwa mahkota itu adalah milik buyutnya, Grizelda Periwinkle, yang menurut legenda keluarga adalah 'Ratu Rahasia Petani Acar'.
+
+## Lapisan Misteri Terkelupas
+
+Mahkota itu, atau apa pun itu, menjadi pusat perhatian. Dewan Kota ingin memajangnya di balai kota (di sebelah piala turnamen dart tahun 1978). Profesor Quibble ingin memotongnya menjadi bagian-bagian kecil untuk analisis spektroskopi (sebuah ide yang membuat Barnaby bergidik). Agnes Periwinkle ingin memakainya di pertemuan klub sejarah berikutnya.
+
+Namun, misteri semakin dalam. Tanaman di seluruh halaman Barnaby mulai menunjukkan pertumbuhan yang tidak wajar dan warna-warna psikedelik. Kucing-kucing di lingkungan itu mulai membawa tikus mati sebagai persembahan ke kaki mahkota. Dan Barnaby? Dia mulai berbicara dengan aksen yang samar-samar agung dan mempertimbangkan untuk membangun parit di sekeliling rumahnya.
+
+Kebenaran, ketika akhirnya terungkap, datang bukan dari analisis geologi atau catatan sejarah yang berdebu, tetapi dari sebuah email singkat dari sebuah lembaga antariksa yang namanya terdengar seperti dibuat-buat (Badan Eksperimen Hortikultura Orbital Swasta, atau BEHOS). Email itu, yang secara tidak sengaja terkirim ke alamat email lama Barnaby yang ia gunakan untuk mendaftar kontes memenangkan persediaan sosis seumur hidup, menjelaskan bahwa 'objek' tersebut adalah prototipe Wadah Pertumbuhan Bio-Radiasi Gamma-Aktif seri-7 (WPBGA-7), bagian dari proyek gagal untuk menanam zucchini super di orbit rendah Bumi menggunakan 'radiasi kosmik yang ditingkatkan secara artifisial'. Bentuk mahkotanya murni kebetulan desain—insinyur utamanya rupanya penggemar berat film fantasi anggaran rendah.
+
+Ternyata, WPBGA-7, alias mahkota jelek itu, telah menyerap dosis radiasi yang cukup besar sebelum sistemnya gagal dan jatuh kembali ke Bumi. Radiasi inilah yang menyebabkan efek aneh pada flora, fauna, dan ego Barnaby. Itu bukanlah artefak kuno atau batu meteor biasa. Itu adalah perangkat berkebun luar angkasa yang rusak dan sedikit radioaktif. Lapisan pertama 'puzzle box' terkuak: ini bukan sejarah, ini sains yang serba salah.
+
+## Akhir yang Tidak Terlalu Agung
+
+Kenyataan ini menghantam semua orang seperti lobak raksasa yang jatuh dari langit (sebuah metafora yang sangat relevan di Lower Piddleworth). Klaim Dewan Kota tentang Raja Piddle runtuh. Teori Agnes Periwinkle tentang Ratu Acar menguap. Profesor Quibble tiba-tiba kehilangan minat, karena 'radiasi hortikultura' tidak semenarik 'komposisi meteoritik'.
+
+Barnaby, setelah beberapa saat kecewa karena ia bukanlah raja terpilih dari sebuah peradaban luar angkasa yang tidak diketahui, merasa lega. Memiliki mahkota radioaktif yang membuat anjing bersikap aneh dan marigold bersinar dalam gelap ternyata lebih merepotkan daripada yang terlihat. Dalam momen kejernihan pikiran (atau mungkin hanya kelelahan), saat Mayor Fumble dan Agnes Periwinkle terlibat dalam perdebatan sengit tentang siapa yang memiliki 'hak asuh sementara' atas benda itu sementara menunggu instruksi lebih lanjut dari BEHOS, Barnaby melakukan satu-satunya hal yang masuk akal.
+
+Dengan gerakan cepat dan tak terduga, ia mengambil mahkota jelek itu dan, seolah-olah sedang melakukan lemparan cakram Olimpiade yang sangat buruk, melemparkannya ke belakang truk sampah yang kebetulan sedang lewat, dikemudikan oleh seorang pria bernama Dave yang lebih peduli pada sandwich ham-nya daripada anomali spasial. Mahkota itu mendarat dengan bunyi dentang di antara kantong-kantong sampah dan kulit pisang. Dave, tanpa menyadarinya, membawa bom waktu hortikultura itu ke tempat pembuangan sampah kota.
+
+Beberapa minggu kemudian, tempat pembuangan sampah Lower Piddleworth menjadi berita utama (kali ini di koran nasional) ketika sebuah labu tunggal tumbuh di sana hingga mencapai ukuran sebuah mobil kecil, dengan mudah memecahkan semua rekor Festival Lobak Raksasa sebelumnya dan menyebabkan krisis eksistensial di kalangan komunitas petani lobak.
+
+Barnaby Buttercup kembali ke hobinya yang lebih tenang, mengamati langit, berharap kali ini yang jatuh mungkin hanya daun maple yang sangat besar. Keagungan itu fana, pikirnya, tetapi koleksi benda jatuh yang bagus akan bertahan selamanya. Atau setidaknya sampai dibuang secara tidak sengaja ke truk sampah.
+
+---
+**Illustration:** "A bewildered-looking man in a cardigan (Barnaby) standing in his suburban backyard, holding a ridiculously ugly, dented metal crown that glows faintly. Around the crown, several marigold flowers are growing unnaturally large and are coloured a blinding neon purple. A small, fluffy poodle sits nearby, looking up at the crown with an expression of solemn, terrified reverence, possibly with a tiny tear rolling down its furry cheek. The overall style should be whimsical, slightly absurd, and detailed in a way that highlights the mundane setting clashing with the bizarre event."

@@ -1,0 +1,48 @@
+# Kursi Keramat dan Lubang Pelarian Karyawan
+
+### Tirani Rapat Senin Pagi
+
+Ada beberapa kepastian universal dalam kosmos: pajak, kematian, dan rapat evaluasi kinerja mingguan di PT Megah Jaya Abadi Sentosa Persada Utama (yang oleh para karyawannya, dengan penuh kasih sayang dan keputusasaan, disingkat menjadi MJASPU, atau kadang hanya "Mijas Pus Pus" saat tidak ada atasan yang mendengar). Rapat ini, yang selalu diadakan setiap Senin pukul 08:00 pagi tepat—sebuah waktu yang secara biologis tidak dirancang untuk menyerap informasi korporat—adalah momok bagi jiwa-jiwa malang yang menghuni lantai 7 hingga 12 gedung perkantoran yang arsitekturnya tampak seperti seseorang mencoba membangun piramida terbalik dari kaca dan ambisi yang salah arah.
+
+Bagi Budi Prakoso, seorang staf administrasi junior di Divisi Pengarsipan Dokumen Tidak Penting (sebuah divisi yang keberadaannya saja sudah merupakan misteri birokrasi), rapat Senin pagi bukan sekadar momok; itu adalah monster purba pemakan semangat yang bangkit dari kubur setiap tujuh hari sekali, bersenjatakan slide PowerPoint membosankan dan aroma kopi basi dari dispenser otomatis yang sepertinya memiliki dendam pribadi terhadap semua orang. Hari itu, Senin yang cerah dan menjanjikan potensi siksaan mental yang luar biasa, Budi merasakan firasat buruk yang lebih pekat dari biasanya. Bukan hanya karena agenda rapat kali ini mencantumkan "Optimalisasi Sinergi Proaktif Melalui Paradigma Kolaboratif"—sebuah frasa yang tidak berarti apa-apa tapi terdengar sangat melelahkan—tapi juga karena gosip yang beredar menyebutkan CEO Agung Perkasa Wijaya Kusuma Ningrat (yang bersikeras dipanggil "Paduka Yang Mulia CEO" dalam memo internal, meski semua orang memanggilnya "Pak Agung" di belakang punggungnya) akan turun langsung memimpin rapat. Ini setara dengan peringatan badai kategori lima bagi moral karyawan.
+
+### Ekspedisi Tak Terduga Menuju Puncak Kekuasaan (Melalui Ventilasi)
+
+Tekad Budi bulat. Dia tidak akan menghadiri rapat itu. Harga dirinya—atau apa pun yang tersisa darinya setelah tiga tahun bekerja di MJASPU—tidak akan sanggup menanggung satu lagi sesi menatap grafik pai yang warnanya menyakitkan mata sambil mendengarkan jargon korporat. Lift, seperti biasa pada momen-momen genting, sedang dalam perbaikan. Teknisi yang bertugas tampak lebih tertarik pada level terbaru game *Candy Crush Saga* di ponselnya daripada pada kabel-kabel yang menjuntai pasrah. Pintu darurat? Terlalu mencolok.
+
+Maka, hanya ada satu pilihan tersisa, sebuah pilihan yang lahir dari keputusasaan murni dan ingatan samar tentang film aksi tahun 90-an: saluran ventilasi. Dengan kelincahan yang mengejutkan bagi seseorang yang menu makan siangnya mayoritas terdiri dari gorengan dan penyesalan, Budi berhasil memanjat lemari arsip, mencongkel penutup ventilasi yang longgar (salah satu dari banyak bukti pemeliharaan gedung yang ala kadarnya), dan menyeret dirinya ke dalam kegelapan berdebu di atas langit-langit kantor.
+
+Perjalanan melalui labirin logam itu adalah pengalaman yang tidak akan ia rekomendasikan. Gelap, sempit, berdebu, dan sesekali ia harus berbagi ruang dengan keluarga kecoa yang tampak sama terkejutnya melihatnya. Namun, didorong oleh visi slide PowerPoint Pak Agung yang menghantuinya, Budi terus merangkak, mengikuti arah yang ia *pikir* menjauh dari ruang rapat. Kenyataannya, seperti kebanyakan keputusan yang diambil Budi dalam hidupnya, arah itu salah total. Alih-alih menuju kantin atau toilet (tempat persembunyian favoritnya), ia malah bergerak lurus menuju jantung kekuasaan MJASPU: ruang kerja Paduka Yang Mulia CEO.
+
+Setelah merangkak selama waktu yang terasa seperti tiga era geologis, Budi merasakan penutup ventilasi di bawahnya sedikit goyah. Dengan dorongan terakhir yang kikuk, penutup itu lepas dan Budi mendarat—tidak terlalu anggun—di atas karpet tebal berwarna merah marun yang mungkin harganya setara dengan gaji tahunannya. Ia telah tiba. Di ruang CEO. Ruangan itu sunyi senyap, luas, dan berbau campuran antara pengharum ruangan aroma pinus yang mahal dan aura intimidasi yang tak terlukiskan.
+
+### Keagungan Sebuah Kursi dan Misteri Tombol Merah Muda
+
+Di tengah ruangan, bermandikan cahaya dari jendela besar yang menghadap pemandangan kota yang tertutup kabut asap, berdiri sebuah objek yang menarik perhatian Budi seperti magnet menarik klip kertas yang putus asa: kursi CEO. Itu bukan sekadar kursi. Itu adalah *singgasana*. Terbuat dari kulit hitam legam yang tampak lebih nyaman daripada kasur mana pun yang pernah Budi tiduri, dengan sandaran kepala yang menjulang angkuh dan lengan kursi bertatahkan panel kontrol yang rumit. Kursi itu seolah berbisik, "Duduklah, wahai jiwa yang lelah, dan rasakan kekuatan mengendalikan nasib ratusan karyawan."
+
+Budi, yang pada dasarnya adalah makhluk impulsif yang dibungkus lapisan tipis kecemasan sosial, tidak bisa menahan diri. Setelah memastikan pintu tertutup (dan tanpa sadar menguncinya dari dalam karena panik), ia mendekati singgasana itu dengan langkah gemetar. Ia menyentuh kulitnya yang dingin, lalu, dengan keberanian seorang martir rapat Senin pagi, ia duduk.
+
+Rasanya... luar biasa. Dunia tampak berbeda dari ketinggian kursi ini. Meja kerja Pak Agung yang luas dan bersih (jelas bukan dia yang membersihkannya) terhampar di depannya seperti peta kerajaan. Untuk sesaat, Budi merasa seperti penguasa alam semesta—atau setidaknya penguasa lantai 12 MJASPU. Lalu matanya tertuju pada panel kontrol di lengan kursi. Ada tombol untuk pijat shiatsu, penghangat kursi, dispenser minuman dingin mini (serius?), dan satu tombol berwarna merah muda cerah yang mencolok, dengan tulisan kecil di bawahnya: "MODE DARURAT: AKTIFKAN HANYA JIKA TERJADI INVASI ALIEN, KEBOSANAN AKUT, ATAU KEINGINAN MENDADAK UNTUK MELUNCUR."
+
+Budi, yang saat itu sedang mengalami setidaknya dua dari tiga kondisi tersebut (kebosanan akut dan keinginan mendadak untuk meluncur—meski ia belum tahu apa artinya), tidak bisa menahan rasa penasarannya. Dengan jari gemetar, ia menekan tombol merah muda itu.
+
+### Antara Palu Bos dan Prosotan Menuju Ketidakpastian
+
+Tidak ada invasi alien yang terjadi. Namun, sesuatu yang lain terjadi. Terdengar bunyi *klik* mekanis yang memuaskan, diikuti oleh suara gemuruh pelan dari balik dinding di seberang ruangan. Permadani besar yang tergantung di sana—sebuah karya seni tenun yang menggambarkan visi dan misi perusahaan dalam gaya abstrak yang membingungkan—bergeser ke samping, menampakkan sebuah lubang menganga di dinding. Lubang itu gelap, misterius, dan tampak menurun curam ke bawah. Itu bukan tangga. Itu adalah *prosotan*.
+
+Tepat pada saat itu, Budi mendengar suara yang paling ditakutinya: suara langkah kaki berat yang mantap mendekat di koridor, diiringi batuk kering khas Pak Agung. Panik level tertinggi melanda Budi. Dia mencoba membuka pintu, tetapi knopnya macet—terkunci dari dalam oleh dirinya sendiri beberapa saat lalu. Dia terjebak. Di satu sisi, ada CEO yang marah karena ruangannya dimasuki dan singgasananya diduduki. Di sisi lain, ada lubang gelap berbentuk prosotan yang menjanjikan jalan keluar, entah menuju ke mana.
+
+Rumor tentang sistem keamanan super canggih atau hantu akuntan bernama Parto yang konon gentayangan di ruangan ini seketika terlupakan. Bahaya nyata ada di depan pintu, dan suaranya semakin dekat. Pilihan Budi sederhana: menghadapi murka ilahi versi korporat, atau mengambil risiko meluncur ke dalam ketidakjelasan yang berpotensi bau.
+
+### Gravitasi Adalah Teman Sekaligus Musuh
+
+Dengan teriakan tertahan yang lebih mirip suara tikus terjepit, Budi mengambil keputusan. Dia melompat dari kursi keramat itu, berlari melintasi karpet merah marun, dan tanpa pikir panjang, melemparkan dirinya ke dalam mulut prosotan yang menganga.
+
+Perjalanan meluncur itu cepat, gelap, dan penuh tikungan tak terduga yang membuat isi perutnya serasa ingin ikut meluncur keluar. Sesekali ia mendengar gema samar dari teriakan marah Pak Agung dari atas ("Siapa di ruangan saya?! Dan kenapa permadani visi misi saya terbuka?!"). Lalu, setelah beberapa detik yang terasa seperti keabadian yang sedikit memualkan, perjalanan itu berakhir dengan bunyi *gedebuk* yang lembut.
+
+Budi mendarat di atas tumpukan besar kertas bekas di sudut basement yang remang-remang, tepat di sebelah mesin penghancur kertas raksasa yang sedang beristirahat. Udara berbau debu, tinta fotokopi, dan ironi. Dia selamat. Dia berhasil kabur dari rapat Senin pagi. Dia telah menaklukkan (atau lebih tepatnya, diluncurkan oleh) singgasana CEO dan prosotan rahasianya.
+
+Dia terbebas, setidaknya untuk sementara. Tentu saja, sekarang muncul masalah baru: bagaimana cara kembali ke mejanya di lantai 7 tanpa terlihat seperti baru saja berguling-guling di tempat sampah daur ulang? Dan apa yang akan ia katakan jika Pak Agung menanyakan kenapa ada jejak sepatunya di langit-langit ruang CEO? Ah, itu adalah masalah untuk Budi di masa depan. Untuk saat ini, ia hanya ingin menikmati kemenangannya yang berbau kertas bekas. Mungkin ia akan mencari sisa gorengan kemarin di kantin. Prioritas.
+
+---
+**Illustration:** "A bewildered office worker, Budi Prakoso, wearing a slightly askew tie and covered in dust bunnies, emerging head-first from a chute exit into a massive, overflowing recycling bin filled with shredded paper in a dimly lit corporate basement. Above the bin, a small sign reads 'Emergency Executive Fun Slide - Use With Caution (or Boredom)'. The worker looks utterly confused but vaguely triumphant."

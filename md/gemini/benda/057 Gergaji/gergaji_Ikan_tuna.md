@@ -1,0 +1,62 @@
+# Kisah Gergaji yang Merindukan Lautan dan Tuna yang Merindukan Daratan
+
+Di pesisir Kampung Sirip Goyang, di mana ombak berbisik gosip antar karang dan angin laut membawa aroma garam bercampur misteri (dan sedikit bau terasi basi), hiduplah seorang nelayan bernama Pak Bejo. Pak Bejo bukanlah nelayan biasa; ia memiliki hubungan spiritual yang mendalam dengan alat-alat kerjanya, terutama gergaji kesayangannya yang diberi nama "Si Karat Manis". Gergaji ini, meski tampak renta dan giginya beberapa ompong seperti lansia pemakan bubur, adalah pusaka keluarga yang konon pernah dipakai kakek buyutnya untuk membelah kelapa dengan presisi bedah syaraf. Kisah ini bermula ketika Si Karat Manis mengalami petualangan tak terduga, meninggalkan daratan yang membosankan menuju dunia bawah air yang penuh keajaiban… dan seekor ikan tuna yang punya selera aneh.
+
+## ## Babak Pertama: Perpisahan yang Basah
+
+Suatu pagi yang cerah, ketika matahari baru saja meregangkan otot sinarnya di ufuk timur, Pak Bejo melaut dengan perahu reyotnya yang bernama "Harapan Palsu". Hari itu ia bertekad menangkap sesuatu yang spektakuler, bukan sekadar ikan teri atau cumi-cumi yang sudah bosan dilihat istrinya, Bu Siti. Ia membawa serta Si Karat Manis, bukan untuk memotong kayu (karena di tengah laut jelas tidak ada pohon jati), melainkan sebagai jimat keberuntungan dan, jika perlu, untuk memotong tali pancing super alot yang sering membuatnya frustrasi.
+
+Saat sedang asyik melamun tentang bagaimana rasanya menyantap kepiting raksasa panggang, kailnya terasa ditarik kuat. "Wah, jackpot!" seru Pak Bejo, matanya berbinar membayangkan lobster sebesar anak kerbau. Dengan susah payah ia menarik pancingnya. Ternyata yang tersangkut bukanlah hewan laut idaman, melainkan sebuah peti kayu tua yang tertutup rapat, berlumut, dan mengeluarkan aura misterius (atau mungkin hanya bau air laut basi).
+
+"Harta karun!" pekik Pak Bejo, lupa sejenak pada lobster anak kerbau. Peti itu terkunci rapat dengan gembok purba yang sepertinya dibuat oleh pandai besi yang sedang bad mood. Tentu saja, Pak Bejo tidak membawa kunci. Tapi ia membawa Si Karat Manis! Dengan semangat membara, ia mencoba menggergaji gembok tersebut. Namun, gembok itu terbuat dari logam yang entah apa, lebih keras dari kepala batu tetangganya. Si Karat Manis hanya menghasilkan bunyi decitan menyedihkan dan percikan api kecil yang segera padam oleh angin laut.
+
+Dalam usahanya yang penuh semangat (dan sedikit gegabah), Pak Bejo mengayunkan gergajinya terlalu kuat. Peti itu bergoyang, perahu Harapan Palsu ikut bergoyang, dan *byurrr!* Si Karat Manis terlepas dari genggamannya, meluncur anggun ke dalam birunya laut, meninggalkan Pak Bejo dengan mulut ternganga dan hati yang remuk redam. Peti itu sendiri, seolah mengejek, terbuka sedikit karena benturan, memperlihatkan isinya: tumpukan brosur liburan ke Puncak dari tahun 1987. Pak Bejo hanya bisa meratap, bukan karena kehilangan harta karun imajiner, tapi karena kehilangan belahan jiwanya yang bergigi ompong.
+
+## ## Babak Kedua: Cinta Pada Pandangan Pertama (Versi Bawah Laut)
+
+Sementara Pak Bejo meratapi nasib di atas perahunya, di kedalaman laut yang jernih, seekor ikan tuna sirip biru bernama Tono sedang melakukan patroli rutinnya. Tono bukan ikan tuna sembarangan. Ia memiliki lingkar perut yang mengesankan dan sirip punggung yang berkilau seperti baru dipoles. Lebih dari itu, Tono memiliki tingkat keingintahuan yang jauh di atas rata-rata spesiesnya. Ia sering menghabiskan waktu mengamati benda-benda aneh yang jatuh dari "dunia atas"—botol plastik, sandal jepit sebelah, bahkan sesekali majalah gosip yang halamannya sudah kabur.
+
+Saat itulah Tono melihat sesuatu yang berkilauan jatuh dari permukaan. Benda itu panjang, pipih, dengan gigi-gigi runcing di satu sisi. Si Karat Manis menari-nari dalam air, memantulkan cahaya matahari yang menembus permukaan laut, sebelum akhirnya mendarat dengan lembut di atas hamparan pasir putih halus. Tono mendekat dengan hati-hati, mengitarinya beberapa kali. Ia belum pernah melihat benda seperti ini. Bentuknya aneh, teksturnya kasar, dan memancarkan aura... wibawa? Entahlah, Tono tidak yakin. Tapi ada sesuatu yang menarik dari benda itu. Sesuatu yang membuatnya merasa... lengkap?
+
+Tono, dengan menggunakan moncongnya yang kuat, mendorong-dorong Si Karat Manis. Bunyi gesekan antara logam dan pasir menghasilkan melodi aneh yang menurut Tono sangat merdu. Ia mencoba menggigit salah satu giginya, tapi terlalu keras. Ia mencoba menggesekkannya ke karang, menghasilkan suara yang lebih memekakkan telinga, tapi Tono malah merasa itu seperti musik rock bawah air. Tanpa disadari, Tono telah jatuh cinta. Bukan cinta romantis seperti pada ikan tuna betina montok yang sering ia lihat di kelompoknya, tapi semacam obsesi artistik dan ketertarikan intelektual (versi ikan). Ia memutuskan untuk membawa pulang benda ajaib ini ke "istananya"—sebuah formasi karang otak yang besar dan berlubang-lubang di dasar laut.
+
+## ## Babak Ketiga: Kegilaan Pak Bejo dan Teori Profesor Al Ghozali
+
+Di daratan, Pak Bejo menjadi pribadi yang murung. Ia mondar-mandir di pantai, memandang laut dengan tatapan penuh kerinduan, sesekali berteriak, "Si Karat Manis! Pulanglah, Nak! Bapak kangen!" Warga kampung mulai berbisik-bisik, mengira Pak Bejo sudah agak miring karena terlalu banyak menghirup angin laut atau karena menu makanannya kurang variatif (Bu Siti memang spesialis sup sirip tuna imitasi).
+
+Bu Siti, istrinya, mencoba menghibur dengan caranya sendiri. "Sudahlah, Pak. Mungkin Si Karat Manis memang ditakdirkan untuk memulai karir baru di bawah laut. Siapa tahu dia jadi raja gergaji di sana," ujarnya sambil mengaduk panci besar berisi sup yang aromanya... unik.
+
+Kegelisahan Pak Bejo menarik perhatian Profesor Al Ghozali, seorang mantan ahli biologi kelautan yang kini menghabiskan masa pensiunnya di Kampung Sirip Goyang setelah karirnya hancur akibat teori kontroversialnya tentang "Komunikasi Puitis Lumba-Lumba Melalui Sendawa". Profesor Al Ghozali melihat ini sebagai kesempatan emas. Ia sudah lama mengamati Tono si Tuna dari kejauhan menggunakan teropong bawah air rakitannya sendiri (yang lebih mirip kaleng biskuit disambung pipa paralon). Ia yakin Tono adalah spesimen ikan jenius.
+
+Sementara itu, Tono di dasar laut sedang asyik dengan mainan barunya. Ia mencoba "menggunakan" Si Karat Manis dengan berbagai cara absurd. Ia mencoba memotong aliran air, menggunakannya untuk menggaruk punggungnya yang gatal (ternyata cukup efektif), dan bahkan mencoba mengajari sekumpulan ikan teri cara membentuk formasi barisan yang rapi mengelilingi gergaji tersebut. Ikan-ikan teri itu, karena tidak punya ide yang lebih baik, mulai menganggap gergaji itu sebagai semacam dewa atau artefak suci.
+
+Profesor Al Ghozali, yang berhasil merekam beberapa momen ini dengan kamera bawah airnya yang sering bocor, menjadi semakin yakin. "Luar biasa! Ini bukti penggunaan alat!" gumamnya pada dirinya sendiri. "Ikan tuna ini tidak hanya menggunakan alat, tapi ia juga mengembangkan ritual sosial di sekitarnya! Ini akan merevolusi pemahaman kita tentang kognisi ikan!" Ia mulai menulis draf makalah ilmiah berjudul "Manifestasi Proto-Kultural dan Penggunaan Alat Kompleks pada *Thunnus thynnus*: Studi Kasus Gergaji Berkarat di Habitat Karang Otak". Tentu saja, jurnal ilmiah ternama menolak mentah-mentah makalahnya, menganggapnya sebagai fiksi ilmiah yang buruk.
+
+## ## Babak Keempat: Operasi Penyelamatan Gergaji (dan Sedikit Keberuntungan Konyol)
+
+Pak Bejo tidak menyerah. Setelah bermimpi didatangi arwah kakek buyutnya yang menyuruhnya menggunakan "umpan paling berkilau yang kau punya", ia teringat pada koleksi jimat anehnya. Di antara batu akik dan koin kuno, terselip sebuah teritip (barnacle) fosforesens langka yang ia temukan menempel di jaringnya bertahun-tahun lalu. Teritip itu memancarkan cahaya hijau lembut yang aneh di dalam gelap. "Ini dia!" pikir Pak Bejo. Mungkin ini pertanda dari alam semesta (atau sekadar kebetulan konyol).
+
+Dengan semangat baru, Pak Bejo memodifikasi pancingnya. Ia mengganti kail biasa dengan pengait besar yang ia bentuk dari sendok sup tua. Di ujungnya, ia ikatkan teritip bercahaya itu dengan hati-hati. Ia mendayung Harapan Palsu ke lokasi di mana Si Karat Manis tenggelam, lalu melemparkan umpannya ke laut sambil membacakan mantra-mantra yang ia karang sendiri (campuran lirik lagu dangdut dan doa tolak bala).
+
+Di dasar laut, Tono sedang mengagumi pantulan cahaya dari teritip fosforesens lain yang tumbuh di dekat istananya ketika ia melihat cahaya hijau lembut yang bergerak-gerak turun dari atas. Cahaya itu mengingatkannya pada kilauan salah satu gigi Si Karat Manis yang paling ia sukai. Terpesona, Tono mendekati umpan unik Pak Bejo. Ia tidak berniat memakannya; ia hanya ingin "memperkenalkan" cahaya indah itu pada Si Karat Manis.
+
+Dengan membawa Si Karat Manis di mulutnya (agak merepotkan, memang), Tono mendekati teritip bercahaya itu. Ia mencoba menyenggolkan gergajinya ke arah teritip, seolah berkata, "Lihat, temanku? Cantik, kan?" Pak Bejo di atas perahu merasakan sentakan. "Dapat!" serunya. Ia mulai menarik pancingnya sekuat tenaga.
+
+Terjadilah tarik-menarik yang absurd. Tono, merasa umpannya (dan gergajinya) ditarik, berusaha menahan. Pak Bejo, mengira ia menangkap ikan raksasa, menarik lebih kuat. Dalam kekacauan itu, Si Karat Manis tersangkut di pengait sendok sup. Tono terkejut dan melepaskan gergajinya. Pak Bejo, dengan tarikan terakhir yang heroik (dan hampir membuatnya jatuh dari perahu), berhasil mengangkat tangkapannya.
+
+Yang muncul dari permukaan air bukanlah ikan raksasa, melainkan Si Karat Manis, berlumuran lendir alga, dengan beberapa ikan teri kebingungan masih menempel padanya, seolah-olah mereka adalah bagian dari paket pembelian. Pak Bejo terbelalak, lalu tertawa terbahak-bahak karena gembira (dan sedikit lega karena tidak jadi berurusan dengan ikan sebesar kerbau). Ia memeluk gergaji karatan itu erat-erat, tidak peduli basah dan bau laut.
+
+## ## Babak Kelima: Epilog yang Sama Absurdnya
+
+Tono si Tuna menyaksikan dari bawah permukaan air dengan perasaan campur aduk. Ia sedih kehilangan mainan kesayangannya, tapi juga sedikit lega karena membawa gergaji ke mana-mana ternyata cukup melelahkan. Ia mengeluarkan serangkaian gelembung udara yang kompleks, yang jika diterjemahkan mungkin berarti sesuatu seperti, "Yah, setidaknya aku punya kenangan indah tentang menggaruk punggung denganmu."
+
+Profesor Al Ghozali, yang kebetulan sedang mengamati dari tebing terdekat dengan teropong kaleng biskuitnya, menyaksikan seluruh adegan itu. Ia menafsirkannya sebagai puncak dari penelitiannya. "Interspecies tool exchange! Pertukaran alat antar spesies!" serunya girang. "Nelayan memberikan umpan bercahaya, dan tuna 'memberikan kembali' alat yang ditemukan! Ini penemuan abad ini!" Ia segera berlari pulang untuk merevisi makalahnya, menambahkan bab baru tentang "Diplomasi Alat Primitif Antara Manusia dan Ikan Tuna".
+
+Pak Bejo kembali ke daratan sebagai pahlawan (setidaknya di matanya sendiri). Ia membersihkan Si Karat Manis dengan penuh kasih sayang, mengolesinya minyak kelapa, dan menyimpannya di tempat terhormat di atas rak dapur, di sebelah toples kerupuk udang.
+
+Bu Siti hanya bisa menggelengkan kepala melihat suaminya berbicara mesra dengan gergaji. "Sudah, Pak. Ayo makan dulu. Ibu buatkan sup sirip tuna imitasi spesial hari ini, pakai ekstra penyedap rasa rumput laut," ujarnya.
+
+Dan Tono? Beberapa minggu kemudian, saat sedang menjelajahi bangkai kapal karam tua, ia menemukan sebuah jangkar berkarat yang sangat besar. Sesuatu tentang bentuknya yang kokoh dan rantainya yang menjuntai menarik perhatiannya. Ia mulai mendorong-dorong jangkar itu, mencoba menggesekkannya ke pasir, dan merasakan getaran yang familiar... getaran obsesi baru yang absurd. Di Kampung Sirip Goyang, siklus keanehan terus berlanjut, sama pastinya seperti pasang surut air laut dan aroma sup sirip tuna imitasi Bu Siti yang selalu sama.
+
+---
+**Illustration:** "A large, slightly chubby bluefin tuna (Tono) underwater, attempting to use a rusty old hand saw (Si Karat Manis) to scratch an itch on its back near its dorsal fin. Small, confused anchovies swim around the saw as if worshipping it. The scene is set against a backdrop of colorful but slightly dilapidated brain coral ('Tono's palace'). The lighting is dappled sunlight filtering from above, catching the rust and metal of the saw."

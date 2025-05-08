@@ -1,0 +1,50 @@
+# Algoritma Surya yang Bergulir Acak
+
+## Tentang Kompleks dan Ketidakpastian Fotoniknya
+
+Kompleks Perumahan Sinar Pagi Abadi bukanlah tempat yang terkenal karena keberanian arsitekturalnya, pemandangan matahari terbenamnya yang spektakuler (karena terhalang gedung apartemen tetangga yang dibangun dengan semangat mengabaikan garis sempadan), atau bahkan kualitas kopinya yang legendaris (kopi instan di sini dianggap sebagai puncak kemewahan kafein). Tidak, Sinar Pagi Abadi menorehkan namanya—atau setidaknya, sebuah catatan kaki samar di buletin lingkungan—karena satu hal: Sistem Alokasi Energi Surya Berbasis Probabilitas Acak, atau yang lebih sering disebut warga dengan helaan napas panjang, "Si Dadu Matahari."
+
+Ide awalnya terdengar sangat futuristik, sangat abad ke-21, sangat *sesuatu* yang akan dibanggakan dalam rapat Rukun Tetangga. Mengingat pasokan listrik dari jaringan utama sering kali berperilaku seperti remaja pemurung—kadang ada, kadang tidak, dan seringkali menghilang tanpa pemberitahuan tepat saat episode terakhir serial detektif favorit Anda mencapai klimaks—maka beralih ke tenaga surya tampak seperti langkah logis. Panel surya dipasang di setiap atap dengan efisiensi yang bervariasi, tergantung pada apakah burung camar lokal memutuskan untuk menjadikannya tempat peristirahatan siang atau tidak.
+
+Namun, masalah muncul ketika disadari bahwa total energi yang dihasilkan, terutama pada hari-hari ketika matahari memutuskan untuk bermain petak umpet di balik awan kelabu yang tampak permanen, tidak selalu cukup untuk semua orang menyalakan penanak nasi, televisi layar lebar, *dan* mesin pembuat es krim secara bersamaan. Diperlukan sebuah sistem alokasi yang adil. Dan di sinilah Komite Energi Kompleks, yang terdiri dari tiga pensiunan yang waktu luangnya melimpah ruah dan pemahamannya tentang teknologi modern agak… selektif, menghasilkan sebuah mahakarya birokrasi: Si Dadu Matahari.
+
+Setiap pagi, tepat pukul tujuh nol-nol, Bu Laksmi, Kepala Divisi Distribusi Probabilitas Fotonik (gelar yang ia ciptakan sendiri setelah menonton dokumenter tentang fisika kuantum yang tidak sepenuhnya ia pahami), akan melakukan "Prosedur Pengguliran Harian." Hasil dari pengguliran sebuah dadu—sebuah objek geometris bersisi enam yang secara teori mewakili keacakan murni—akan menentukan kuota energi tambahan yang diterima setiap blok rumah untuk hari itu. Angka 1 berarti pasokan dasar saja (cukup untuk menyalakan satu bohlam hemat energi dan mengisi daya ponsel), sementara angka 6 berarti pesta energi (nyalakan semua lampu, AC, dan mungkin coba hidupkan kembali pemanggang roti peninggalan nenek yang sudah tidak berfungsi sejak 1998).
+
+## Pak Bejo dan Perjuangannya Melawan Statistik
+
+Di Blok C Nomor 7, hiduplah Pak Bejo, seorang pria paruh baya yang nasibnya dengan Si Dadu Matahari bisa diringkas dalam satu kata: menyedihkan. Selama tiga bulan terakhir sejak sistem ini diterapkan, Blok C seolah memiliki langganan abadi pada angka 1 dan 2. Sementara Blok A, tempat tinggal Pak Sugeng yang selalu ceria dan memiliki koleksi lampu taman berkedip bertenaga surya terbanyak di kompleks, tampaknya secara misterius selalu mendarat di angka 5 atau 6.
+
+"Ini tidak adil, tidak ilmiah, dan terus terang, sedikit konyol," keluh Pak Bejo kepada istrinya suatu pagi, sambil menatap nanar pada indikator daya rumah mereka yang menunjukkan level "Hampir Habis (Lagi)."
+
+"Mungkin kamu kurang berdoa sebelum Bu Laksmi melempar dadu, Mas," sahut istrinya, tanpa mengalihkan pandangan dari majalah gosip selebriti yang jelas lebih menarik daripada krisis energi domestik mereka.
+
+Pak Bejo telah mencoba segalanya. Ia mengikuti "Seminar Optimalisasi Peluang Dadu" yang diadakan Bu Laksmi (isinya kebanyakan tentang pentingnya berpikir positif dan menjaga permukaan dadu tetap bersih). Ia mencoba memvisualisasikan angka 6 dengan intensitas seorang biksu Shaolin. Ia bahkan sempat mempertimbangkan untuk membeli "Dupa Penarik Keberuntungan Energi Surya" dari toko online yang meragukan. Hasilnya nihil. Blok C tetap gelap gulita setelah pukul delapan malam, sementara dari Blok A terdengar samar-samar alunan musik disko era 70-an yang ditenagai sepenuhnya oleh kemurahan hati foton dan, tampaknya, keberpihakan kosmik Si Dadu Matahari.
+
+Puncak keputusasaan Pak Bejo datang ketika turnamen catur tingkat kecamatan antar pensiunan akan disiarkan langsung di saluran TV lokal. Sebagai mantan juara bertahan (tahun 1983, tapi tetap saja), ini adalah momen penting. Namun, pagi itu, Bu Laksmi dengan senyum cerah mengumumkan hasil pengguliran: Blok C mendapat kehormatan angka 1. Lagi.
+
+"Tidak mungkin!" seru Pak Bejo, membanting koran paginya (yang belum sempat ia baca karena lampu terlalu redup) ke meja. "Pasti ada yang tidak beres dengan sistem ini! Ini bukan probabilitas acak, ini konspirasi terstruktur!"
+
+## Penyelidikan di Pusat Saraf Fotonik
+
+Didorong oleh kafein dosis rendah dari kopi instan dan kemarahan yang membara karena prospek melewatkan partai catur bersejarah, Pak Bejo memutuskan untuk melakukan sesuatu yang radikal. Ia akan menyelinap ke "Pusat Alokasi Dadu Surya"—sebuah ruangan kecil di belakang kantor RW yang selalu terkunci dan dikelilingi aura misteri (atau mungkin hanya bau kapur barus)—untuk melihat sendiri keajaiban teknologi di baliknya.
+
+Menunggu hingga Bu Laksmi pergi untuk istirahat makan siangnya (yang selalu tepat waktu dan melibatkan bekal rendang yang aromanya bisa tercium hingga Blok D), Pak Bejo dengan hati-hati membuka pintu yang ternyata tidak terkunci. Ia mengharapkan melihat sebuah mesin rumit dengan lampu berkedip, lengan robotik yang melempar dadu holografik, atau setidaknya komputer super yang menjalankan simulasi Monte Carlo yang kompleks.
+
+Yang ia temukan adalah… meja kayu biasa. Di atasnya ada buku besar dengan kolom-kolom rapi, stempel berlogo "Disetujui Secara Fotonik," sebuah cangkir teh melati yang setengah kosong, dan… sebuah dadu. Bukan dadu holografik canggih, bukan pula dadu kasino presisi tinggi. Itu adalah dadu plastik berwarna merah jambu cerah dengan gambar anak itik di sisi angka 1, jenis yang biasa ditemukan dalam permainan papan anak-anak. Dan yang lebih mencengangkan, salah satu sudut di dekat sisi angka 6 tampak sedikit penyok, seolah pernah terinjak atau digigit oleh sesuatu yang kecil dan antusias.
+
+Tidak ada mesin. Tidak ada algoritma kompleks. Sistem Alokasi Energi Surya Berbasis Probabilitas Acak yang diagung-agungkan itu ternyata dijalankan oleh Bu Laksmi yang setiap pagi, dengan kesungguhan seorang pejabat tinggi negara, *benar-benar* melempar dadu mainan di bawah satu-satunya sumber cahaya di ruangan itu: sebuah bohlam 15 watt yang menggantung sedih dari langit-langit. Kenapa di bawah bohlam? Pak Bejo tiba-tiba teringat keluhan Bu Laksmi minggu lalu tentang panel surya di atap kantor RW yang kabelnya digigit tupai. Mereka kehabisan daya cadangan. Pelemparan dadu penentu nasib energi surya kompleks dilakukan menggunakan listrik dari jaringan utama yang tidak stabil itu. Ironi ini begitu pekat hingga hampir bisa diraba.
+
+Pak Bejo menatap dadu penyok itu. Ia menatap buku besar tempat Bu Laksmi dengan teliti mencatat angka "1" untuk Blok C hari ini. Kemarahannya lenyap, digantikan oleh campuran rasa geli, kasihan, dan pemahaman yang aneh. Tidak ada konspirasi. Hanya birokrasi sederhana yang dibalut jargon futuristik, dijalankan dengan itikad baik oleh seorang wanita paruh baya yang mungkin hanya menggunakan dadu mainan cucunya karena lebih mudah ditemukan daripada dadu standar. Dadu penyok itu mungkin menjelaskan mengapa angka-angka tertentu lebih sering muncul, bukan karena keberpihakan kosmik, tapi karena hukum fisika sederhana pada objek yang tidak seimbang.
+
+## Resolusi yang Tenang dan Sedikit Absurd
+
+Pak Bejo menutup pintu pelan-pelan. Ia tidak membongkar apa pun. Kebenaran itu terlalu absurd, terlalu manusiawi, dan entah bagaimana, terlalu menyedihkan untuk diungkap. Ia pulang ke rumahnya yang remang-remang.
+
+"Bagaimana penyelidikannya, detektif?" tanya istrinya, masih asyik dengan majalahnya.
+
+"Sistemnya bekerja dengan cara yang misterius," jawab Pak Bejo, tersenyum tipis. "Kurasa aku akan membaca buku saja malam ini."
+
+Keesokan harinya, sebuah paket kecil tanpa nama pengirim diletakkan di depan pintu Pusat Alokasi Dadu Surya. Isinya: satu set dadu kasino baru yang seimbang sempurna, terbungkus kain beludru. Bu Laksmi, yang menemukannya, hanya tersenyum, mengira itu adalah hadiah dari Komite Energi yang akhirnya menyetujui proposal pengadaan peralatan barunya. Pagi itu, untuk pertama kalinya dalam sebulan, Blok C mendapatkan angka 4. Itu bukan angka 6, tapi setidaknya cukup untuk menonton siaran ulang turnamen catur. Pak Bejo menganggapnya sebagai kemenangan kecil dalam perang probabilitas yang aneh ini. Dan di Blok A, lampu disko Pak Sugeng malam itu tampak sedikit lebih redup, mungkin karena alam semesta akhirnya memutuskan untuk sedikit lebih adil, atau mungkin hanya karena dadu baru itu tidak lagi bersimpati pada keberuntungannya. Siapa yang tahu? Itulah keindahan (atau kengerian) dari sistem yang benar-benar acak, atau setidaknya, sistem yang *berpura-pura* acak dengan sangat meyakinkan.
+
+---
+**Illustration:** "A slightly stressed man in pajamas peeking through a door window, witnessing a middle-aged woman in an overly official-looking uniform seriously rolling a large, brightly colored plastic toy die (with a visible duck picture on one side) under a single dim incandescent light bulb hanging precariously from the ceiling. Spreadsheets titled 'Photon Allocation Ledger' and official-looking rubber stamps are visible on the cluttered wooden desk. The setting is a mundane, slightly dilapidated small office room, ironically labeled 'Solar Allocation Center - Advanced Probabilistic Distribution Unit' on the door. The overall mood should be whimsically bureaucratic, slightly surreal, and absurdly low-tech."

@@ -1,0 +1,74 @@
+# Tahta Berhantu Setengah Matang
+
+## Prolog: Kebosanan Tingkat Monarki
+
+Kerajaan Glorp adalah tempat di mana kebosanan tidak hanya singgah, tetapi juga membangun rumah permanen, lengkap dengan taman bunga petunia yang dirawat dengan sangat teliti. Begitu damainya Glorp, sehingga peristiwa paling menggemparkan dalam dekade terakhir adalah ketika seekor tupai keliru mengira topi uskup sebagai kacang kenari raksasa. Raja Archibald III, penguasa monarki yang rambutnya mulai menipis secepat kesabarannya, merasa tercekik oleh kedamaian ini. Hari-harinya diisi dengan menandatangani dekrit tentang standar ketinggian rumput yang seragam dan meresmikan jembatan penyeberangan baru untuk para bebek di kolam istana.
+
+"Esmeralda," keluh Raja kepada istrinya, Ratu Esmeralda, suatu pagi sambil menatap nanar ke luar jendela ke arah taman yang sempurna tanpa cela, di mana bahkan lebah pun tampak menguap. "Aku butuh... *sesuatu*. Sedikit percikan. Mungkin invasi kecil-kecilan dari negara tetangga yang terkenal sopan? Atau setidaknya wabah belalang yang dramatis, tapi yang jenis vegetarian?"
+
+Ratu Esmeralda, yang sedang asyik merajut penutup teko berbentuk naga bersin (proyek ambisius yang sudah berjalan tiga tahun), mendongak dari katalog benang wol terbarunya. "Archie, sayang. Invasi terakhir kita berakhir dengan pasukan musuh meminta resep kue jahe Bu Hilda, kepala koki istana, dan mereka pulang membawa toples penuh. Dan belalang hanya akan membuat taman kita berantakan dan meninggalkan ulasan buruk di TripAdvisor Taman Kerajaan. Bagaimana kalau kita coba hobi baru? Mengumpulkan perangko? Atau mungkin memelihara hamster?"
+
+Raja menggerutu. Perangko terlalu lengket dan hamster terlalu... berbulu. Pikirannya melayang, mencari solusi yang lebih radikal, lebih... *tidak terduga*. Sesuatu yang akan mengguncang sendi-sendi kerajaan yang mulai berderit karena kurangnya aktivitas. Dan saat itulah ide itu muncul, seterang bola lampu 100 watt yang baru diganti di lorong istana setelah berbulan-bulan tertunda karena perdebatan komite pengadaan lampu.
+
+"Aku tahu!" seru Raja, membuat Ratu hampir menusuk jarinya sendiri dengan jarum rajut ukuran 12. "Kita akan mengubah istana ini menjadi wahana rumah hantu! Terbesar! Terseram! Termegah di seluruh Glorp! Mungkin satu-satunya, tapi itu tidak penting!"
+
+Ratu Esmeralda terdiam sejenak, menatap suaminya seolah dia baru saja mengusulkan agar bendera kerajaan diganti gambar roti panggang. Lalu, senyum tipis tersungging di bibirnya, senyum yang biasanya muncul saat ia menonton film horor B-grade kesukaannya yang menampilkan monster rawa dari karet busa. "Menarik. Apakah akan ada labirin cermin yang membingungkan dan badut menyeramkan yang mengendarai sepeda roda satu sambil memainkan akordeon sumbang?" Rupanya, koleksi DVD film horor B-grade miliknya telah memberikan inspirasi terpendam yang siap mekar.
+
+## Konsultan Kengerian dan Alergi Debunya
+
+Untuk mewujudkan visi gilanya, visi yang kemungkinan besar akan membuat para leluhurnya berputar di dalam peti mati mereka (jika saja peti matinya tidak terlalu sempit), Raja Archibald memanggil Barnaby Klump. Barnaby bukan sembarang konsultan; kartu namanya bertuliskan "Barnaby Klump & Rekan: Konsultan Wahana Hiburan Spesialis Kengerian Tingkat Rendah, Acara Ulang Tahun Anak yang Agak Muram, dan Pembukaan Toko Kelontong yang Terlupakan". Barnaby adalah seorang pria kecil yang gugup, tampak seperti dia terus-menerus mencoba meminta maaf atas keberadaannya di alam semesta dan bayangannya sendiri. Dia juga memiliki alergi debu yang legendaris; bersinnya konon mampu merontokkan plesteran langit-langit tua dan memicu alarm mobil di radius dua blok.
+
+"Jadi, Tuan Klump," kata Raja dengan antusiasme yang menggelegak, menunjuk ke sekeliling Ruang Singgasana yang megah namun membosankan, tempat di mana satu-satunya aktivitas menegangkan adalah menunggu cat dinding mengering. "Ini akan menjadi pusat atraksi kita! Jantung kengerian! 'Singgasana Kematian yang Menggigilkan Jiwa dan Membuat Anda Mempertanyakan Pilihan Hidup!' Bagaimana menurutmu?"
+
+Barnaby menelan ludah dengan susah payah, matanya mulai berair – entah karena terharu oleh kesempatan emas ini atau karena partikel debu berusia berabad-abad yang beterbangan di sekitar singgasana kayu ek berukir yang tampak angkuh itu. "Eh, Yang Mulia... singgasana? Maksud saya, itu... warisan. Sakral. Peninggalan Raja Frederick si Kaki Dingin. Biasanya kita pakai kursi listrik palsu yang terbuat dari kardus atau peti mati bekas yang bisa bergoyang jika ditendang dengan benar..."
+
+"Omong kosong!" potong Raja, melambaikan tangannya dengan gaya seorang konduktor orkestra yang sedang bersemangat. "Justru itu kejeniusannya! Bayangkan para turis, gemetar ketakutan saat duduk di *singgasana asli* yang konon dikutuk oleh Pangeran Gilbert si Jenggot Gatal setelah kalah main catur melawan seekor merpati! Kita pasang lampu sorot hijau dari bawah, efek asap beraroma belerang (atau setidaknya kaus kaki lama), mungkin sedikit getaran acak untuk simulasi kehadiran spektral..."
+
+"Getaran?" Barnaby tampak semakin pucat, menyerupai keju mozzarella yang sudah lewat tanggal kedaluwarsa. "Getaran pada artefak bersejarah? Tim konservasi museum akan... mereka akan mengalami serangan jantung kolektif, Yang Mulia."
+
+"Tim konservasi bisa kita beri kostum drakula dan suruh menjaga pintu keluar sambil membagikan brosur," tukas Raja enteng, mengabaikan potensi krisis diplomatik dengan komunitas pelestari benda antik. "Sekarang, mari kita bahas detail teknis. Aku ingin suara jeritan yang benar-benar meyakinkan. Mungkin kita bisa merekam suara Menteri Keuangan saat melihat anggaran proyek ini? Atau suara kepala pelayan ketika menemukan noda saus di taplak meja perak?"
+
+Barnaby mengeluarkan buku catatan kecil yang ujung-ujungnya sudah lecek dan mulai mencoret-coret dengan tangan gemetar, sesekali terhenti untuk menahan bersin dahsyat yang mengancam akan meruntuhkan permadani dinding bergambar adegan perburuan babi hutan yang membosankan. Ratu Esmeralda, yang mengamati dari sudut ruangan sambil membandingkan warna benang dengan tirai beludru, memberi isyarat halus ke arah potret leluhur yang tampak muram dan menderita gangguan pencernaan kronis. "Tambahkan mata yang bisa bergerak pada potret itu, Tuan Klump. Dan mungkin sedikit suara cekikikan. Selalu berhasil di film-film yang saya tonton."
+
+## Pelatihan Hantu untuk Pengawal Gagah (dan Agak Bingung)
+
+Bagian paling menantang dari proyek ambisius nan absurd ini, selain mencoba memasang kabel listrik pada singgasana tanpa memicu kebakaran internasional atau sengatan listrik kerajaan, adalah melatih para pengawal istana. Pasukan yang biasanya lebih terampil dalam berdiri tegak tanpa bergerak selama berjam-jam dan mengusir merpati dari halaman istana ini kini harus bertransformasi menjadi agen kengerian. Dipimpin oleh Gondar, Kepala Pengawal yang ototnya sekencang logikanya yang sering kali berlibur, mereka memulai program pelatihan "Menjadi Hantu yang Meyakinkan (Minimal Tidak Membuat Orang Tertawa)".
+
+"Baiklah, Prajurit Satu!" perintah Gondar pada seorang pengawal muda berwajah polos yang kini terbungkus jubah compang-camping (yang mencurigakan mirip tirai kamar mandi lama) dan topeng tengkorak murahan yang matanya juling. "Sekarang, lompat dari balik tirai itu dan keluarkan suara mengerikan yang akan membekukan darah di pembuluh nadi!"
+
+Prajurit Satu menarik napas dalam-dalam, lalu melompat... dan tersandung kakinya sendiri, mendarat dengan bunyi gedebuk yang diikuti oleh suara robekan kain yang memilukan. Topeng tengkoraknya melorot, memperlihatkan ekspresi bingung dan sedikit malu. "Maaf, Komandan. Tali sepatunya lepas."
+
+"Bukan begitu!" erang Gondar, memijat pelipisnya yang mulai berdenyut. "Lebih... *argh*! Lebih... *hantu*! Coba tirukan suara rantai diseret!" Dia mencoba mencontohkan, mengeluarkan suara serak yang lebih mirip kucing tersedak bola bulu daripada arwah penasaran.
+
+Pelatihan berlangsung selama berminggu-minggu dengan hasil yang, bisa dibilang, jauh dari harapan. Para pengawal lebih sering membuat satu sama lain tertawa terbahak-bahak karena kostum konyol atau suara aneh daripada menimbulkan ketakutan. Satu-satunya momen 'sukses' adalah ketika Prajurit Dua, saat mencoba menyelinap di lorong gelap, tanpa sengaja menjatuhkan vas porselen antik peninggalan Ratu Victoria si Penggemar Acar. Suara pecahannya yang nyaring membuat semua orang melompat kaget, termasuk Gondar sendiri yang hampir mencabut pedangnya.
+
+"Nah! Itu baru efektif!" seru Raja Archibald yang kebetulan lewat sambil membawa secangkir teh Earl Grey. "Spontanitas! Ketidakdugaan! Catat itu, Gondar! Pecahkan lebih banyak vas! Mungkin kita bisa buat jalur khusus vas jatuh?"
+
+Gondar hanya bisa menatap nanar pada pecahan porselen yang dulunya adalah hadiah diplomatik yang sangat mahal dari kerajaan tetangga. Pekerjaannya kini resmi memasuki ranah komedi absurd tingkat tinggi.
+
+## Pembukaan Akbar yang Berantakan Secara Spektakuler
+
+Akhirnya, setelah berminggu-minggu penuh kekacauan, improvisasi, dan insiden kecil yang melibatkan lem super dan jenggot palsu, hari pembukaan "Istana Kengerian Glorp: Di Mana Mimpi Buruk Anda Mendapatkan Diskon Grup" tiba. Para bangsawan dari Glorp, duta besar negara tetangga yang tampak lebih tertarik pada hidangan pembuka gratis, dan beberapa turis pemberani yang berhasil menemukan Glorp di peta, berkumpul di halaman depan. Wajah mereka adalah campuran antara penasaran, waspada, dan harapan bahwa setidaknya toiletnya bersih. Raja Archibald, dengan jubah khusus bertabur laba-laba mainan yang beberapa kakinya sudah copot, menyambut mereka dengan senyum lebar yang sedikit terlalu antusias.
+
+Rombongan pertama, dipimpin oleh Baron von Schnitzel yang terkenal mudah kaget, memasuki lorong gelap yang baru dibangun dengan aroma cat basah yang menyengat. Efek suara pertama – lolongan serigala yang dijanjikan – malah terdengar seperti anjing chihuahua yang kejepit pintu otomatis. Lalu, sesosok 'hantu' (Prajurit Satu yang malang, masih sedikit trauma dengan insiden tali sepatu) melompat keluar dari balik permadani, tapi jubahnya tersangkut pada gagang pintu di dekatnya, membuatnya tergantung canggung seperti cucian basah.
+
+Puncak acara adalah Ruang Singgasana, atraksi utama. Barnaby Klump berdiri di sudut yang remang-remang, memegang remote kontrol besar dengan lebih banyak tombol daripada kokpit pesawat kecil, siap mengendalikan efek khusus singgasana. Udara dipenuhi debu halus dari renovasi yang terburu-buru, menari-nari di bawah sorotan lampu hijau yang menyeramkan. Saat Duta Besar Frodania yang berperut buncit dan berkumis lebat didudukkan dengan hati-hati di "Singgasana Kematian", Barnaby, yang alerginya semakin parah karena stres dan debu, tidak tahan lagi.
+
+"Haa... Haa... HATCHIII!"
+
+Bersin Barnaby menggema di seluruh ruangan seperti ledakan meriam abad pertengahan. Debu beterbangan ke mana-mana, menciptakan badai mikro yang membutakan. Remote kontrol terlepas dari tangannya yang licin karena keringat dingin, memantul di lantai batu yang dingin, dan secara ajaib menekan semua tombol secara acak dalam urutan yang paling kacau. Singgasana mulai bergetar hebat seperti mesin cuci yang kelebihan muatan, lampunya berkedip-kedip liar dengan pola disko tahun 70-an, dan mengeluarkan suara melengking aneh yang ternyata adalah rekaman suara Menteri Keuangan saat menemukan kuitansi pembelian laba-laba mainan Raja, yang diputar dengan kecepatan sepuluh kali lipat. Duta Besar Frodania menjerit, bukan karena takut, tapi karena getarannya yang tak terkendali membuatnya geli tak tertahankan hingga air matanya bercucuran.
+
+Di tengah kekacauan sonik dan visual itu, kucing istana kesayangan Ratu, seekor makhluk berbulu hitam legam bernama Sir Reginald Fluffernutter IV, yang biasanya menghabiskan 23 jam sehari untuk tidur, tiba-tiba melesat keluar dari bawah singgasana yang bergetar. Rupanya, ia sedang asyik mengejar tikus debu raksasa yang tercipta dari ledakan bersin Barnaby. Melihat makhluk berbulu hitam misterius melesat di kegelapan dengan kecepatan supersonik, Gondar dan para pengawal 'hantu'-nya, yang sistem sarafnya sudah tegang, menjerit ketakutan yang tulus dan berlarian ke arah yang berlawanan, menabrak para bangsawan yang terhormat dan duta besar yang kebingungan.
+
+Kekacauan total pun terjadi. Lampu utama padam akibat korsleting. Asap buatan yang seharusnya keluar perlahan malah menyembur deras dari satu titik, menciptakan awan tebal beraroma kaus kaki. Satu-satunya yang tampak menikmati tontonan ini adalah Ratu Esmeralda, yang bertepuk tangan pelan dari singgasananya yang lain (yang tidak dimodifikasi) sambil bergumam, "Klasik. Efek *jump scare* yang tidak disengaja selalu yang paling efektif. Lebih baik dari monster karet mana pun."
+
+Raja Archibald, berdiri di tengah reruntuhan dekorasi rumah hantunya yang mahal, awalnya tampak kecewa seperti anak kecil yang balonnya pecah. Lalu dia melihat wajah para tamunya – pucat, terengah-engah, rambut acak-acakan, tapi entah bagaimana, mata mereka berbinar dengan adrenalin yang sudah lama tidak mereka rasakan. Bahkan Duta Besar Frodania, setelah berhasil berhenti tertawa cekikikan dan merapikan kumisnya, menepuk pundak Raja dan berkata, "Wah, Raja Archibald, ini... ini pengalaman yang sungguh tak terlupakan! Jauh lebih seru daripada konferensi tahunan tentang standarisasi ukuran sendok teh!"
+
+Raja tersenyum lebar, senyum tulus kali ini. Mungkin ini bukan rumah hantu kelas dunia yang dia bayangkan. Mungkin ini lebih mirip sirkus yang salah kelola. Tapi entah bagaimana, kerajaannya yang damai dan membosankan terasa sedikit lebih hidup, sedikit lebih... *Glorp*.
+
+"Baiklah, Tuan Klump," kata Raja kepada Barnaby yang masih menyeka hidungnya dengan saputangan bermotif hantu kartun. "Evaluasi kinerja: Bencana total dari segi teknis, tapi sukses besar sebagai hiburan tak terduga. Bagaimana kalau tahun depan kita coba tema taman air di parit istana? Dengan gurita mekanik yang bisa menyemprotkan tinta?"
+
+Barnaby hanya bisa mengerang pelan, membayangkan kemungkinan alergi terhadap klorin atau tentakel mekanik yang lepas kendali. Pekerjaannya memang tidak pernah membosankan.
+
+---
+**Illustration:** "A comical scene inside a grand but dusty throne room turned into a cheap haunted house. A panicked king in a robe decorated with crooked toy spiders sits awkwardly on an antique throne that is violently shaking and emitting sparks. Around him, burly guards dressed in mismatched, silly ghost costumes are screaming in genuine terror and fleeing from a fluffy black cat which is chasing a large dust bunny. In a corner, a small, nerdy man with glasses is caught mid-sneeze, a remote control flying from his hand, triggering chaos. Dignitaries in fancy clothes look utterly baffled and slightly amused amidst the mayhem and fake smoke."

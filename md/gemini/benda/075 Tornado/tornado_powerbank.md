@@ -1,0 +1,52 @@
+# Angin Ribut Berenergi Portabel
+
+## Babak Belur Sebelum Badai
+
+Kota Kecil Tepian Angin adalah tempat yang, secara geografis, seharusnya tidak ada. Ia bertengger di sebuah plato yang tampaknya secara khusus dirancang oleh alam semesta untuk menangkap setiap hembusan angin liar yang kebetulan lewat dalam radius seratus kilometer. Akibatnya, Tepian Angin memiliki dua musim utama: Musim Angin Kencang dan Musim Angin Sangat Kencang Hingga Atap Tetangga Mendarat di Kebun Anda. Listrik, karenanya, adalah komoditas yang lebih fluktuatif daripada suasana hati remaja yang baru putus cinta. Ini menjelaskan obsesi kolektif warga terhadap powerbank. Di Tepian Angin, status sosial tidak diukur dari mobil atau rumah, melainkan dari kapasitas miliampere-hour (mAh) yang Anda bawa di saku.
+
+Barnaby "Barn" Lumut adalah warga Tepian Angin yang tipikal dalam hal ini. Koleksi powerbank-nya bisa menghidupi sebuah desa kecil di antah berantah selama seminggu, asalkan desa itu tidak memiliki lebih dari satu bola lampu hemat energi dan sebuah radio transistor. Hari itu, Barn sedang mengagumi perolehan terbarunya: "Kilat Abadi 100K mAh Edisi Supernova". Brosurnya mengklaim ia bisa menyalakan lemari es selama empat hari atau meluncurkan satelit kecil ke orbit rendah (klaim terakhir ini mungkin sedikit dilebih-lebihkan, tetapi Barn memilih untuk percaya).
+
+Sementara itu, di Pusat Meteorologi Lokal Tepian Angin (sebuah bangunan yang lebih mirip bunker Perang Dingin yang menyerah pada jamur dinding), Profesor Agastya Foniks sedang mempresentasikan teori terbarunya. Profesor Foniks adalah tipe ilmuwan yang percaya bahwa semua fenomena alam dapat dijelaskan melalui interferensi elektronik, mulai dari migrasi burung hingga kenapa roti panggang selalu jatuh dengan sisi bermentega di bawah. Teorinya hari ini, yang disampaikan dengan semangat menggebu-gebu kepada dua stafnya yang tampak bosan dan seekor kucing yang tidur di atas proyektor, adalah bahwa "Tornado Tahunan Generasi Ke-7" yang diprediksi akan segera tiba, akan tertarik oleh "emisi harmonik tak beraturan dari sirkuit pengisian daya cepat berkapasitas tinggi". Dengan kata lain, powerbank baru yang mewah itu bisa jadi umpan tornado.
+
+"Ini bukan sekadar angin puting beliung biasa, saudara-saudara!" seru Profesor Foniks, menunjuk grafik rumit yang lebih mirip coretan spageti daripada data ilmiah. "Ini adalah vorteks yang secara selektif tertarik pada ionisasi partikulat udara yang disebabkan oleh lonjakan energi lithium-polymer!" Kucing itu mendengkur lebih keras, mungkin setuju.
+
+## Ketika Angin Bertemu Sirkuit
+
+Prediksi Profesor Foniks, yang biasanya seakurat ramalan cuaca berbasis lempar dadu, kali ini secara mengerikan tepat. Tornado itu datang. Dan ia bukan sekadar angin ribut biasa yang suka mencuri jemuran atau memindahkan tempat sampah ke kecamatan sebelah. Ini adalah monster berputar berwarna kelabu kehijauan yang menggeram seperti mesin cuci raksasa yang sedang mencerna batu bata. Ia bergerak dengan tujuan yang tampaknya disengaja, bukan ke arah pusat kota, tetapi menyisir pinggiran, tempat konsentrasi powerbank ber-mAh tinggi paling padat.
+
+Kepanikan melanda Tepian Angin seperti diskon besar-besaran di toko elektronik. Warga, yang beberapa jam lalu memamerkan powerbank mereka seperti perhiasan pusaka, kini membuangnya ke jalanan seolah-olah itu adalah bom waktu radioaktif. Jalanan utama segera dipenuhi tumpukan powerbank berbagai merek dan ukuran, menciptakan pemandangan surealis peradaban yang runtuh akibat ketakutan akan baterai portabel.
+
+Bu Lilis, pemilik "Istana Daya", toko powerbank paling disegani se-Tepian Angin, mencoba mengambil keuntungan dari situasi tersebut. Dengan senyum menenangkan yang sama sekali tidak cocok dengan kilatan oportunistik di matanya, dia mengumumkan bahwa model-model powerbank *lama* miliknya "terbukti secara ilmiah tidak menarik tornado" (ilmuwan mana yang membuktikan ini tidak pernah dijelaskan) dan menawarkan diskon khusus untuk "penukaran perangkat berisiko tinggi Anda". Antrean segera terbentuk di depan tokonya, lebih panjang daripada antrean bantuan sosial pasca-bencana.
+
+Barn, sementara itu, dilanda dilema moral yang akut. Kilat Abadi 100K mAh miliknya terasa seperti beban berat di ranselnya. Apakah dia, dengan kehausannya akan daya portabel, yang telah memanggil monster ini? Dia menyelinap ke gang belakang, berniat untuk "mengubur" barang bukti itu di bawah tumpukan kardus bekas. Saat itulah dia menyadari sesuatu yang aneh. Powerbank itu, meskipun tidak terhubung ke apa pun, mengeluarkan dengungan halus dan terasa hangat saat disentuh. Dengungan itu bukan seperti dengungan elektronik biasa; lebih mirip dengkuran kucing mekanik yang sangat besar dan sedikit tidak puas. Ini jelas tidak tercantum dalam brosur.
+
+## Manual yang Lebih Membingungkan dari Instruksi Merakit Perabotan Swedia
+
+Tornado itu semakin dekat, kini terdengar seperti ribuan lokomotif uap yang sedang berdebat sengit tentang hak jalan. Barn, didorong oleh kombinasi rasa bersalah dan keingintahuan ilmiah yang tiba-tiba muncul (ditambah ketakutan murni), memutuskan untuk memeriksa manual Kilat Abadi. Manual itu setebal novel perang Rusia, ditulis dalam enam bahasa (tak satu pun di antaranya tampak seperti bahasa manusia normal), dan dicetak pada kertas yang terasa mencurigakan seperti kertas daur ulang dari dokumen rahasia pemerintah.
+
+Setelah berjuang melewati bab-bab tentang "Protokol Pengisian Daya Sub-Zero" dan "Optimalisasi Fluks Energi untuk Perjalanan Lintas Dimensi (Hipotetis)", Barn menemukan sebuah bagian kecil di halaman 37, paragraf 4, catatan kaki nomor 7b, yang ditandai dengan asterisk tiga kali lipat. Bunyinya: *Dalam kondisi tekanan atmosfer ekstrem dan fluktuasi elektromagnetik tinggi, menekan tombol daya tiga kali, menahan tombol volume turun selama lima detik, lalu menggoyangkan perangkat searah jarum jam dapat mengaktifkan Mode Resonansi Akustik Darurat.*
+
+"Mode Resonansi Akustik Darurat?" gumam Barn. "Kedengarannya seperti nama band rock progresif yang gagal."
+
+Tepat saat itu, Bu Lilis muncul di ujung gang, tampaknya sedang memeriksa potensi lokasi pembuangan powerbank ilegal. Melihat Barn dan powerbank raksasanya, dia mendekat. "Oh, Kilat Abadi, ya? Barang bagus," katanya, matanya menyipit. "Tapi mungkin sedikit... *terlalu* bagus untuk cuaca seperti ini."
+
+Barn, dalam kepanikannya, menunjukkan catatan kaki aneh itu pada Bu Lilis. Ekspresi wajah Bu Lilis berubah dari oportunisme licik menjadi keterkejutan murni, lalu menjadi sesuatu yang mirip nostalgia. "Ya Tuhan," bisiknya. "Aku ingat prototipe ini. Departemen Pengendalian Cuaca Nasional, divisi akustik eksperimental. Dibubarkan tahun '98 karena insiden 'Harmoni Mematikan' di Nebraska."
+
+Ternyata, Kilat Abadi bukanlah sekadar powerbank. Itu adalah prototipe gagal dari "Penangkal Vorteks Akustik Portabel" – senjata sonik yang dirancang untuk memecah tornado kecil menggunakan gelombang suara frekuensi sangat rendah. Masalahnya: manualnya salah cetak (seharusnya *memperkuat* bukan *menangkal* dalam mode default), prototipenya tidak stabil, dan dengungan hangat itu adalah tanda alat tersebut secara aktif *menarik* dan *memperkuat* energi tornado karena kondisi atmosfer unik Tepian Angin. Dan Barn membelinya dari lelang barang sitaan bea cukai yang salah melabelinya sebagai "pengisi daya industri".
+
+## Plop Kosmik dan Bau Roti Panggang
+
+"Jadi, benda ini bukan umpan tornado, tapi... semacam *penguat* tornado?" tanya Barn, otaknya berusaha memproses informasi ini sambil menahan keinginan untuk pingsan.
+
+"Lebih buruk lagi," kata Bu Lilis, yang ternyata adalah mantan teknisi junior di departemen yang dibubarkan itu. "Manual ini terbalik. Kombinasi tombol itu bukan untuk mengaktifkan, tapi untuk *menonaktifkan* mode penguat! Untuk mengaktifkan mode *penangkal* yang sebenarnya, kau harus..." Dia berhenti, berpikir keras. "Putar berlawanan arah jarum jam, tekan volume naik dua kali, lalu nyanyikan tiga baris pertama lagu kebangsaan!"
+
+Dengan tornado yang kini berjarak selemparan batu (atau selemparan mobil kecil, tergantung apa yang sedang diangkat tornado saat itu), Barn tidak punya waktu untuk mempertanyakan logika absurd instruksi tersebut. Dia melakukan persis seperti yang dikatakan Bu Lilis. Powerbank itu berhenti mendengung. Sebagai gantinya, ia mengeluarkan suara "PLOP" yang dalam dan bergema, seolah alam semesta baru saja menelan obat maag raksasa.
+
+Ajaibnya, tornado itu mulai goyah. Putarannya melambat. Warnanya memudar dari hijau mengerikan menjadi abu-abu biasa. Dalam beberapa menit, ia menyusut menjadi angin sepoi-sepoi yang agak membingungkan, meninggalkan jejak kehancuran kecil, beberapa tempat sampah yang bingung, dan aroma samar ozon bercampur roti panggang segar. Efek samping terakhir ini tidak pernah dijelaskan dalam dokumen desain asli.
+
+Profesor Foniks, yang keluar dari bunkernya setelah badai reda, segera mengklaim kemenangan. "Sudah kubilang! Interferensi harmonik! Jelas sekali daya powerbank yang dimatikan secara massal telah mengganggu matriks energi vorteks!" Dia mulai mencoret-coret persamaan baru di papan tulis darurat yang terbuat dari pintu kulkas bekas.
+
+Warga Tepian Angin, meskipun lega, kini memandang powerbank mereka dengan kecurigaan baru. Bu Lilis, tentu saja, dengan cepat menawarkan "Layanan Kalibrasi Frekuensi Anti-Tornado" dengan harga perkenalan yang sangat wajar. Barn menyimpan Kilat Abadi-nya di tempat yang aman (di dalam kotak timah berlapis busa), menyadari bahwa dia kini memiliki alat pengendali cuaca yang sangat tidak dapat diandalkan, yang mungkin suatu hari nanti berguna untuk menghentikan pesta karaoke tetangga sebelah yang terlalu berisik. Atau mungkin tidak. Dengan alat seperti ini, siapa yang tahu?
+
+---
+**Illustration:** "A chaotic town street filled with piles of discarded power banks of all shapes and sizes. In the background, a slightly bewildered-looking tornado, colored a pale grey, is shrinking into a harmless breeze, leaving behind a faint scent trail depicted as wafting toast icons. In the foreground, a nervous man clutches a ridiculously oversized, glowing power bank, while a shrewd-looking woman in an apron gives him complex hand-gesture instructions. A frantic scientist in a lab coat nearby is excitedly drawing spaghetti-like equations on a detached refrigerator door."

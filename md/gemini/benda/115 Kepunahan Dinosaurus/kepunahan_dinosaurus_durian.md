@@ -1,0 +1,38 @@
+# Tragedi Aroma Akhir Zaman
+
+## Tentang Selasa yang Sangat Buruk dan Sedikit Berduri
+
+Adalah sebuah fakta yang diterima secara universal, meskipun belum ada yang repot-repot menuliskannya karena kertas belum ditemukan dan sebagian besar makhluk hidup saat itu lebih sibuk menghindari dimakan daripada berkontemplasi, bahwa akhir Periode Kapur adalah masa yang agak membosankan. Terutama hari Selasa. Selasa memiliki reputasi buruk bahkan sebelum kalender diciptakan untuk memberinya nama resmi. Langitnya cenderung berwarna kelabu yang tidak inspiratif, kelembapannya terasa seperti handuk basah yang dilupakan di sudut gua, dan para dinosaurus besar, makhluk-makhluk agung yang kelak akan membuat kagum anak-anak kecil dalam bentuk fosil dan film berbujet rendah, sebagian besar merasa... jenuh.
+
+Salah satu yang paling jenuh adalah Reginald, seekor Tyrannosaurus Rex yang memiliki jiwa seorang akuntan pajak yang terperangkap dalam tubuh mesin pembunuh seberat delapan ton. Reginald tidak terlalu peduli dengan rantai makanan atau supremasi teritorial. Pikirannya lebih sering dipenuhi oleh pertanyaan-pertanyaan filosofis yang mengganggu, seperti mengapa lengannya begitu tidak proporsional hingga menggaruk punggung pun memerlukan perencanaan strategis yang rumit, atau mengapa pakis tertentu memiliki pola fraktal yang lebih memuaskan daripada yang lain. Pagi itu, di Selasa yang naas itu, Reginald sedang merenungkan ketidakefisienan desain evolusioner lengannya ketika aroma pertama mulai tercium.
+
+## Teori Populer yang Sayangnya Salah Kaprah
+
+Generasi-generasi mendatang, yang memiliki kemewahan waktu luang dan alat penggali yang canggih, akan mengemukakan teori tentang sebuah batu besar dari angkasa. Meteorit, asteroid, komet – sesuatu yang besar, cepat, dan secara dramatis mengakhiri pesta Kapur. Teori ini bagus untuk film, tentu saja. Penuh ledakan, debu, dan efek suara yang menggelegar. Tapi, seperti kebanyakan hal yang bagus untuk film, teori ini kurang memiliki nuansa... dan sama sekali mengabaikan peran fundamental buah-buahan tropis dalam peristiwa kepunahan massal.
+
+Ya, Anda tidak salah baca. Buah-buahan. Lebih spesifik lagi, satu jenis buah yang reputasinya mendahului eksistensinya sendiri di sebagian besar belahan dunia saat itu: Durian. *Durio zibethinus*, atau sebagaimana dikenal oleh segelintir Pterodactyl petualang yang secara tidak sengaja terbang terlalu jauh ke tenggara dan kembali dengan cerita-cerita yang membingungkan tentang "bola berduri berbau kaos kaki busuk tapi anehnya enak", adalah biang keladinya.
+
+Bagaimana buah ini bisa menjadi penyebab kiamat reptilia? Para ahli paleontologi masa depan akan menggaruk-garuk kepala mereka (dengan lengan yang berfungsi penuh, syukurlah). Narator yang rendah hati ini, yang memiliki akses ke catatan sejarah yang sedikit lebih... esoteris, dapat mengonfirmasi bahwa kedatangan durian bukanlah fenomena alam biasa. Beberapa hipotesis yang kurang populer namun jauh lebih akurat termasuk: kargo yang hilang dari kapal katering antarplanet yang ceroboh, eksperimen pertanian alien yang salah sasaran, atau mungkin, hanya sebuah lelucon kosmik yang sangat, sangat buruk seleranya. Yang jelas, durian tidak seharusnya ada di sana dalam jumlah sebanyak itu.
+
+## Hujan Beraroma Neraka
+
+Peristiwa yang oleh para sejarawan masa depan disebut sebagai "Tumbukan Chicxulub" sebenarnya lebih tepat digambarkan sebagai "Kejatuhan Durian Besar-besaran". Bayangkan bukan satu batu raksasa, melainkan jutaan, mungkin miliaran, buah durian matang sempurna (atau terlalu matang, tergantung selera) menghujani planet ini dari ketinggian yang tidak masuk akal. Langit yang tadinya kelabu membosankan kini dihiasi oleh proyektil-proyektil hijau berduri yang jatuh dengan kecepatan terminal yang mengkhawatirkan.
+
+Reaksi awal komunitas dinosaurus bukanlah kepanikan, melainkan kebingungan massal yang dibumbui kejengkelan. Seekor Ankylosaurus yang malang, yang sedang menikmati tidur siangnya, terbangun dengan kasar ketika sebuah durian seukuran kepalanya mendarat tepat di perisai tulangnya, menghasilkan bunyi *'DOONK'* yang memuaskan namun membingungkan. Sekawanan Compsognathus yang gesit mendapati diri mereka harus menari-nari menghindari hujan buah berduri, sebuah tarian yang kelak akan salah diartikan oleh para ilmuwan sebagai ritual kawin yang kompleks.
+
+Reginald, sang T-Rex filosofis, awalnya hanya merasa terganggu. Hujan durian ini merusak konsentrasinya pada pola pakis yang menarik. Namun, kemudian datanglah *gelombang* itu. Bukan gelombang kejut dari tumbukan, melainkan gelombang aroma.
+
+Jika satu durian bisa membuat ruangan evakuasi, bayangkan aroma gabungan dari miliaran durian yang pecah serentak di seluruh planet. Udara menjadi kental, berat, dan dipenuhi oleh bau yang merupakan perpaduan kompleks antara saluran pembuangan yang tersumbat, keju yang dilupakan di bawah sinar matahari, bawang putih busuk, sedikit sentuhan manis yang menipu, dan keputusasaan murni. Itu adalah aroma yang tidak hanya menyerang hidung, tetapi juga jiwa.
+
+## Akhir yang Pahit (dan Berbau)
+
+Kepunahan itu tidak datang dalam sekejap api dan ledakan. Itu adalah proses yang lebih lambat, lebih menyiksa, dan jauh lebih memalukan. Beberapa dinosaurus mencoba memakan buah asing itu, hanya untuk menemukan duri-duri tajamnya menjadi masalah serius bagi sistem pencernaan mereka. Yang lain, terutama herbivora dengan indra penciuman yang halus, mendapati bahwa seluruh vegetasi planet kini terkontaminasi oleh bau yang mengerikan itu, membuat nafsu makan mereka hilang sama sekali.
+
+Namun, penyebab utama kepunahan, menurut sumber-sumber yang dapat dipercaya (yang kebetulan berbau sedikit seperti belerang dan perpustakaan tua), adalah keputusasaan olfaktori kolektif. Para dinosaurus, makhluk-makhluk yang telah menguasai Bumi selama jutaan tahun, akhirnya menyerah bukan pada predator atau bencana alam, melainkan pada kenyataan bahwa planet mereka kini berbau seperti tempat sampah raksasa yang sudah waktunya dibuang. Mereka kehilangan keinginan untuk bereproduksi, mencari makan, bahkan untuk repot-repot bangun di pagi hari. Kehidupan terasa... tidak sepadan dengan baunya.
+
+Reginald bertemu ajalnya bukan karena tertimpa durian atau kelaparan. Dia ditemukan beberapa minggu kemudian oleh seekor mamalia kecil yang kebingungan (yang selamat karena lubang hidungnya terlalu kecil untuk benar-benar mengapresiasi skala bencana), terbaring di samping pakis favoritnya, lengannya yang mungil terlipat dengan sikap pasrah yang tragis. Ekspresi wajahnya yang membatu seolah berkata, "Aku tidak mendaftar untuk ini."
+
+Dan begitulah era dinosaurus berakhir. Bukan dengan ledakan, tetapi dengan desahan kolektif dan bau yang menyengat. Mamalia kecil yang beruntung mewarisi Bumi, sebagian besar karena mereka tidak terlalu peduli dengan bau atau karena evolusi secara bijaksana belum memberi mereka indra penciuman yang cukup canggih untuk memahami kengerian yang baru saja terjadi. Mereka kemudian akan membangun peradaban, menemukan api, roda, dan akhirnya, pengharum ruangan – sebuah penemuan yang, tanpa mereka sadari, merupakan respons evolusioner yang tertunda terhadap trauma penciuman planet.
+
+---
+**Illustration:** "A comical scene depicting various dinosaurs (T-Rex, Triceratops, Pterodactyl) looking utterly bewildered and disgusted as large, spiky durian fruits rain down from a grey sky. One T-Rex is attempting to delicately nudge a durian away with its tiny arms, while a Pterodactyl flying overhead is holding its 'nose' (beak area) in dismay. The ground is littered with cracked open durians emitting visible green stink lines."

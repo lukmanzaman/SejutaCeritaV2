@@ -1,0 +1,44 @@
+# Mesin Pengganda Harapan Gundul
+
+## Perkenalan dengan Harapan dan Mesin Berkilau
+
+Barnaby Pujianto, seorang pria yang namanya terdengar jauh lebih optimis daripada garis rambutnya yang secara perlahan tapi pasti melakukan retret strategis dari dahinya, sedang merenungi nasib. Bukan nasib dalam skala kosmik yang melibatkan bintang-bintang meledak atau takdir peradaban, melainkan nasib yang jauh lebih personal dan, terus terang, jauh lebih mengganggu: kebotakan dini. Setiap helai rambut yang gugur terasa seperti pengkhianatan kecil dari alam semesta.
+
+Di tengah keputusasaannya, suatu Senin pagi yang kelabu seperti prospek karirnya, Barnaby menemukan sebuah botol kecil berwarna hijau lumut di laci meja kerjanya. Meja itu warisan dari Pak Teguh, pendahulunya yang pensiun mendadak dengan alasan ingin "lebih dekat dengan alam dan lebih jauh dari spreadsheet." Botol itu tidak bermerek, hanya ada tulisan tangan sedikit miring yang berbunyi: "Untuk Pertumbuhan Kembali Harapan (dan Folikel)". Baunya seperti campuran lumut basah dan janji-janji palsu. Tentu saja, Barnaby langsung tertarik.
+
+Di sudut lain kantor, berdiri megah sebuah entitas baru: Mesin Fotokopi UltraGanda 9000-X. Mesin ini bukan sekadar pengganda kertas biasa. Menurut brosur yang menyertainya (dan dibacakan dengan nada penuh kekaguman oleh kepala bagian umum, Pak Hardiman), mesin ini dilengkapi "Teknologi Replikasi Materi Presisi Sub-Atomik" dan mampu "menduplikasi *hampir* apa saja dengan fidelitas tak tertandingi." Kata "hampir" itu ditulis dengan cetak miring dan diikuti asterisk kecil yang merujuk pada catatan kaki sepanjang tiga halaman dalam bahasa hukum yang tidak seorang pun, termasuk Pak Hardiman, pernah benar-benar membacanya. Mesin itu berkilau mengancam, mengeluarkan dengungan rendah yang seolah berkata, "Aku tahu lebih banyak tentang struktur molekulmu daripada ibumu sendiri."
+
+## Eksperimen yang Kurang Bijaksana
+
+Dorongan keputusasaan adalah motivator yang luar biasa kuat, sering kali mengalahkan akal sehat dengan telak. Barnaby, sambil memegang botol hijau lumutnya yang berharga, menatap UltraGanda 9000-X. Sebuah ide gila, yang mungkin lahir dari uap losion atau sekadar kurang tidur, mulai terbentuk di benaknya. Jika mesin ini bisa menduplikasi *hampir* apa saja, mungkinkah ia bisa... menduplikasi *efek* losion ini?
+
+Awalnya, logikanya tampak (bagi Barnaby, setidaknya) cukup masuk akal. Dia meletakkan botol losion di atas kaca pemindai dan menekan tombol "Salin Warna - Kualitas Tertinggi". Mesin itu berdengung lebih keras, lampunya berkedip-kedip seperti disko tekno versi kantor, dan selembar kertas keluar. Kertas itu menampilkan gambar botol hijau lumut yang sangat akurat, begitu detail hingga Barnaby hampir bisa mencium aroma lumut basah dari kertas itu. "Hmm, kurang memuaskan," gumamnya.
+
+Di sinilah akal sehat benar-benar menyerah dan melambaikan bendera putih. Barnaby berpikir, "Mungkin aku harus lebih... *langsung*." Dia mengoleskan sedikit losion ke area dahinya yang paling strategis, area yang paling gencar ditinggalkan oleh rambutnya. Lalu, dengan gerakan yang akan membuat departemen Kesehatan dan Keselamatan Kerja manapun menjerit ngeri, dia membungkuk, menempelkan dahinya yang berminyak losion ke kaca pemindai UltraGanda 9000-X, dan dengan susah payah menekan tombol "Salin".
+
+Mesin itu berdengung dengan nada yang berbeda kali ini, seolah sedang berpikir keras atau mungkin sedikit jijik. Cahaya hijau terang menyapu dahi Barnaby. Rasanya hangat dan sedikit menggelitik, seperti dijilat oleh kucing robotik raksasa. Setelah beberapa detik yang terasa seperti keabadian (dan mungkin memang melibatkan manipulasi waktu skala kecil, siapa tahu?), mesin itu berbunyi 'bip' puas. Tidak ada kertas yang keluar. Barnaby mengangkat kepalanya, merasa sedikit pusing dan sangat bodoh. Dia meraba dahinya. Tidak ada perubahan. "Yah, setidaknya aku sudah mencoba," pikirnya, kembali ke mejanya dengan perasaan gagal yang familiar.
+
+## Konsekuensi Rambut yang Tak Terduga
+
+Keesokan paginya, sesuatu yang aneh terjadi. Barnaby terbangun dan mendapati dahinya terasa... gatal. Saat bercermin, dia terbelalak. Di area yang kemarin dia olesi losion dan 'fotokopi', tumbuh sejumput rambut hitam lebat. Bukan pertumbuhan alami yang sopan, melainkan ledakan folikel yang antusias, seolah rambut-ramut itu diberi tahu bahwa mereka terlambat untuk sebuah pesta penting dan harus segera tumbuh sekarang juga. Yang lebih aneh, rambut itu tumbuh dalam pola garis-garis horizontal tipis, mirip kode batang yang biasa ditemukan pada kemasan sereal.
+
+Namun, keajaiban (atau kutukan) itu tidak berhenti di situ. Di kantor, hal-hal aneh mulai bermunculan. Stapler milik Susan di meja sebelah tiba-tiba memiliki 'kumis' tipis dari serat hitam halus. Monitor komputer Pak Hardiman, yang kemarin sempat disentuh Barnaby dengan jari yang mungkin masih ada sisa losionnya sebelum menyentuh UltraGanda, kini memiliki jambang lebat di kedua sisinya. Bahkan gagang pintu ruang rapat, yang sering dipegang banyak orang termasuk Barnaby, mulai menumbuhkan janggut tipis berwarna abu-abu.
+
+Kepala bagian umum, Pak Hardiman, yang rambutnya sendiri sudah lama menyerah pada gravitasi dan usia, memandang fenomena ini dengan campuran kebingungan dan kecurigaan. Dia membentuk satuan tugas darurat untuk menyelidiki "Anomali Pertumbuhan Serat Tak Teridentifikasi di Lingkungan Kantor," sebuah nama yang sangat birokratis untuk masalah stapler berbulu.
+
+## Pengungkapan Memo dan Toner Nanobot
+
+Di tengah kekacauan yang semakin berbulu, seorang petugas magang yang bertugas membereskan arsip lama menemukan sebuah memo internal yang terabaikan. Memo itu berjudul: "Peringatan Penggunaan Toner Tipe Gamma-7 untuk UltraGanda 9000-X". Isinya, yang ditulis dalam jargon teknis yang padat, pada intinya menjelaskan bahwa toner khusus ini mengandung "Nanobot Penata Ulang Materi Organik" yang dirancang untuk merekonstruksi dokumen rusak pada tingkat molekuler. Ada peringatan keras di bagian akhir: "DILARANG KERAS digunakan untuk mereplikasi materi biologis hidup atau bagiannya. Efek samping tidak diketahui dan berpotensi... *berbulu*."
+
+Tiba-tiba, segalanya menjadi jelas, atau setidaknya sejelas mungkin dalam situasi yang melibatkan mesin fotokopi penumbuh rambut. UltraGanda 9000-X, dalam upayanya yang terlalu literal untuk 'menyalin' dahi Barnaby yang dilumuri losion, telah mengaktifkan nanobot toner. Nanobot ini, yang diprogram untuk 'menata ulang materi', menginterpretasikan sinyal kimia dari losion penumbuh rambut sebagai instruksi untuk... yah, menumbuhkan rambut. Di mana saja ada residu losion atau jejak energi 'fotokopi' itu, nanobot mulai bekerja, menumbuhkan rambut dengan antusiasme membabi buta pada objek apa pun yang mereka temui. Stapler, monitor, gagang pintu—semua menjadi kanvas tak berdosa bagi ambisi folikular nanobot.
+
+Losion hijau lumut itu sendiri ternyata adalah formula eksperimental yang dicuri oleh Pak Teguh dari laboratorium riset sebelah sebelum dia pensiun (ternyata 'lebih dekat dengan alam' berarti 'kabur dengan prototipe penumbuh rambut super'). Kombinasi losion super dan mesin fotokopi super canggih yang disalahgunakan menciptakan badai sempurna pertumbuhan rambut yang absurd.
+
+## Resolusi Berbulu dan Renungan Filosofis
+
+Kantor kini menyerupai versi miniatur dari hutan hujan tropis, tetapi alih-alih tanaman merambat, yang ada adalah helai-helai rambut yang tumbuh dari tempat-tempat paling aneh. Satuan tugas Pak Hardiman menyimpulkan bahwa penyebabnya adalah "kontaminasi spora jamur udara jenis baru" dan merekomendasikan pembersihan mendalam serta penggantian semua alat tulis kantor. UltraGanda 9000-X untuk sementara dinonaktifkan, menunggu "pembaruan firmware".
+
+Barnaby Pujianto? Dia mendapatkan rambutnya kembali, setidaknya di bagian dahi. Pola kode batangnya tetap ada, dan kadang-kadang, jika dia berdiri terlalu dekat dengan radio, rambutnya akan menangkap siaran berita cuaca lokal. Dia tidak pernah memberi tahu siapa pun tentang eksperimennya. Dia hanya duduk di mejanya, di tengah kantor yang kini sedikit lebih berbulu dari biasanya, merenungkan hubungan rumit antara harapan, teknologi, keputusasaan, dan kebutuhan tak terduga akan gunting di laci meja. Mungkin, pikirnya, beberapa misteri memang lebih baik dibiarkan tak terpecahkan, terutama jika melibatkan nanobot dan losion hijau lumut.
+
+---
+**Illustration:** "A chaotic office scene where random objects like a stapler, a computer monitor, and a door handle are inexplicably sprouting thick, dark hair. In the center, a man with barcode-patterned hair on his forehead looks bewildered, standing next to a high-tech photocopier glowing ominously. The overall style is whimsical and absurdist, capturing a sense of bureaucratic panic mixed with hairy confusion."

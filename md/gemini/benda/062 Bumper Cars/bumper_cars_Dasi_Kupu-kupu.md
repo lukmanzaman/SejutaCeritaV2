@@ -1,0 +1,106 @@
+# Riwayat Benturan Aksesori Leher
+
+Pak Tejo TigaRoda, seorang mantan pelatih renang indah yang beralih profesi menjadi penggila otomotif roda empat kategori saling senggol, memiliki ambisi tunggal: mendapatkan Dasi Kupu-kupu Kuantum Berkedip yang legendaris. Konon, aksesori leher mistis ini adalah hadiah utama dalam Grand Prix Bom-bom Car Derby tahunan Kota Serbatiga, sebuah kota yang terkenal dengan obsesinya pada angka tiga dan peraturan lalu lintas yang lebih rumit dari teori string. Perjalanan Pak Tejo dipenuhi tabrakan absurd, rival eksentrik, dan perenungan mendalam tentang serat kain dasi.
+
+## Bab I: Pensiun, Polkadot, dan Panggilan Arena
+
+Pak Tejo TigaRoda menggantungkan peluit renang indahnya tepat tiga tahun, tiga bulan, dan tiga hari yang lalu. Keputusan itu diambil setelah insiden kecil namun menentukan di kejuaraan renang indah tingkat kecamatan, di mana salah satu atletnya secara tidak sengaja melakukan sinkronisasi sempurna dengan pola migrasi sekawanan capung, menyebabkan kebingungan massal di antara juri dan penonton yang mengira itu adalah bagian dari koreografi surealis yang baru. Sejak saat itu, Pak Tejo merasa panggilan jiwanya tidak lagi berada di klorin kolam renang, melainkan di aroma ozon dan karet terbakar arena bom-bom car.
+
+Kota Serbatiga, tempat tinggal Pak Tejo, adalah metropolis yang dibangun di atas fondasi logika yang agak miring. Setiap bangunan wajib memiliki setidaknya tiga sudut tak terduga, setiap hidangan lokal harus disajikan dalam porsi tiga jenis (pedas, manis, dan "mungkin basi"), dan peraturan paling sakral adalah bahwa setiap warga negara diwajibkan memiliki setidaknya tiga hobi yang saling bertentangan secara filosofis. Pak Tejo, dengan latar belakang renang indah dan obsesi bom-bom car, ditambah kegemarannya mengoleksi perangko bergambar sayuran akar, memenuhi syarat ini dengan gemilang.
+
+Arena bom-bom car "Gelanggang Senggol Sentosa" adalah episentrum kehidupan sosial Kota Serbatiga. Di sinilah takdir diputuskan, reputasi dibangun (dan dihancurkan dalam satu tabrakan), dan, yang terpenting, di sinilah Grand Prix Bom-bom Car Derby diadakan setiap tahun tepat pada bulan ketiga, minggu ketiga, hari ketiga. Hadiah utamanya, yang selalu menjadi misteri hingga detik terakhir, tahun ini dirumorkan sebagai artefak yang paling didambakan para kolektor aksesori leher eksentrik: Dasi Kupu-kupu Kuantum Berkedip.
+
+Dasi legendaris ini, menurut gosip yang beredar di kedai kopi lokal (yang hanya menyajikan tiga jenis kopi: terlalu pahit, terlalu manis, dan "kejutan espresso"), memiliki kemampuan aneh. Pemakainya konon bisa mengalami pergeseran temporal mikro—sepersekian detik ke masa lalu atau masa depan—tepat saat terjadi benturan. Ini dianggap sebagai keuntungan taktis tertinggi dalam dunia per-bom-bom car-an yang kompetitif, meskipun belum ada yang pernah benar-benar membuktikannya. Kebanyakan orang hanya tertarik karena dasi itu dilaporkan berkedip dengan pola warna yang tidak dapat dijelaskan oleh fisika klasik.
+
+Pak Tejo sendiri adalah seorang penggemar dasi kupu-kupu. Lemarinya berisi ratusan dasi, dikategorikan berdasarkan warna, tekstur, dan tingkat potensi menyebabkan percakapan canggung di pesta. Namun, ada satu dasi yang selalu dikenakannya saat berlatih di Gelanggang Senggol Sentosa: dasi kupu-kupu polkadot berwarna biru pudar dengan bintik-bintik kuning telur puyuh. Dasi ini adalah warisan dari Bibi TigaKaliNyentrik, seorang kerabat jauh yang mengklaim dasi itu memiliki kemampuan "menyelaraskan diri dengan frekuensi kekacauan." Pak Tejo menganggapnya sebagai jimat keberuntungan, meskipun efeknya sejauh ini terbatas pada menarik perhatian seekor kucing belang tiga yang selalu tidur di dekat loket tiket.
+
+"Hari ini," gumam Pak Tejo pada pantulan dirinya di kaca spion mobil bom-bom car kesayangannya, "Si Biru Genit" (nama mobilnya, tentu saja), "kita akan berlatih manuver 'Elakan Angsa Mabuk'. Dan kau, dasi polkadot kesayanganku," ia menepuk lembut dasi di lehernya, "tolong jangan menarik perhatian kucing itu lagi. Fokus kita adalah kuantum." Kucing belang tiga itu hanya mendengkur lebih keras dari seberang ruangan, tampaknya tidak terkesan dengan fisika teoretis.
+
+## Bab II: Parade Peserta Tak Lazim
+
+Pendaftaran Grand Prix Bom-bom Car Derby Kota Serbatiga selalu menjadi tontonan tersendiri. Para peserta, yang merupakan campuran aneh dari aristokrat lokal, ilmuwan gagal, seniman avant-garde, dan individu-individu yang sulit dikategorikan, berbaris dengan kendaraan modifikasi mereka yang lebih menyerupai instalasi seni kinetik daripada alat transportasi tabrak-menabrak.
+
+Yang pertama menarik perhatian adalah Nyonya Rembulan TigaSetengah. Seorang sosialita paruh baya yang gaya busananya selalu tiga musim lebih maju (atau mungkin mundur, sulit dipastikan), ia mengendarai bom-bom car berlapis mutiara imitasi yang berkilauan di bawah lampu neon arena. Kendaraannya, yang diberi nama "Mutiara Menggelegar," mengeluarkan aroma samar tapi tajam. Pak Tejo, dengan hidungnya yang terlatih oleh bertahun-tahun mencium klorin dan losion anti-air, mengidentifikasinya sebagai gas metana hasil fermentasi durian premium. "Fashion adalah perisai terbaik, Tejo sayang," seru Nyonya Rembulan sambil mengibaskan kipas bulu burung unta (yang tampaknya terdiri dari tepat tiga bulu). "Dan sedikit gas durian untuk membingungkan lawan tidak pernah salah."
+
+Berikutnya adalah Profesor Aloysius Getar. Pernah menjadi seismolog terkemuka sebelum insiden "gempa joget" yang secara tidak sengaja dipicunya di sebuah konferensi geologi internasional, Profesor Getar kini mencurahkan ilmunya untuk memodifikasi bom-bom car. Mobilnya, "Seismo-Senggol 3000," dilengkapi dengan perangkat yang diklaim dapat menciptakan getaran mikro-lokal saat terjadi benturan. "Tujuannya bukan untuk merusak," jelas Profesor Getar sambil menyesuaikan tiga monokel yang bertengger secara mustahil di satu matanya, "tapi untuk sedikit mengganggu keseimbangan proprioseptif lawan. Membuat mereka merasa sedikit... bergoyang." Ia terkekeh dengan suara yang terdengar seperti kerikil berjatuhan di dalam tabung logam.
+
+Dan tentu saja, ada Si Kembar Tiga Tak Serupa. Trio bersaudara ini—satu tinggi kurus dengan rambut menyerupai sapu ijuk, satu pendek gempal dengan kumis melintang impresif, dan satu lagi... yah, yang ketiga sulit dideskripsikan secara verbal, mungkin lebih mirip gumpalan benang wol antusias—berbagi satu bom-bom car berukuran super besar yang dicat dengan pola kamuflase urban yang membingungkan. Mereka tidak pernah berbicara. Komunikasi mereka dilakukan sepenuhnya melalui gerakan tari interpretatif yang rumit, seringkali melibatkan lompatan mendadak dan pose dramatis di tengah keramaian. Bagaimana mereka mengemudi adalah misteri abadi, tetapi entah bagaimana mereka selalu berhasil mencapai final.
+
+Pak Tejo mengamati para pesaingnya dengan campuran antara kekaguman dan kecemasan ringan. Mobilnya, "Si Biru Genit," tampak sangat normal di antara parade keanehan ini. Modifikasi utamanya hanyalah klakson yang bisa memainkan tiga nada pertama lagu "Cicak di Dinding" dan tempat cangkir yang dirancang khusus untuk menampung termos berisi wedang jahe kesukaannya. Dasi polkadotnya terasa sedikit hangat di lehernya, mungkin karena antisipasi, atau mungkin karena Nyonya Rembulan baru saja lewat dan gelombang aroma durian fermentasi menerpanya.
+
+Narator cerita ini, yang kebetulan memiliki ketertarikan tidak sehat pada detail tekstil, mencatat bahwa dasi polkadot Pak Tejo terbuat dari campuran sutra dan katun Mesir, dengan tenunan kepar halus yang memberikan kilau lembut di bawah lampu arena. Bintik-bintik kuningnya tidak dicetak, melainkan dibordir dengan benang emas imitasi kualitas sedang. Sebuah detail yang, tentu saja, sama sekali tidak relevan dengan perlombaan yang akan datang, tetapi terasa penting untuk disebutkan demi kelengkapan naratif yang absurd.
+
+## Bab III: Dentuman Pembuka dan Aturan Mengambang
+
+Peluit tanda dimulainya Grand Prix Bom-bom Car Derby Kota Serbatiga terdengar—bukan peluit biasa, tentu saja, melainkan rekaman suara tiga angsa yang sedang berdebat sengit tentang kualitas remah roti di taman kota. Seketika, arena yang tadinya dipenuhi antisipasi tegang berubah menjadi kaledoskop kekacauan berenergi tinggi.
+
+Mobil-mobil bom-bom car melesat, berputar, dan saling menghantam dengan semangat yang biasanya hanya terlihat pada partikel subatomik dalam akselerator partikel atau saat diskon besar-besaran di toko kain. Nyonya Rembulan TigaSetengah segera mengaktifkan sistem penyemprot gas duriannya, menciptakan awan aromatik yang membuat beberapa pengemudi lengah sejenak, cukup lama untuk ditabrak dari samping oleh Si Kembar Tiga Tak Serupa yang sedang melakukan gerakan tari menyerupai "burung bangau kebingungan mencari dompet."
+
+Profesor Aloysius Getar, dengan presisi ilmiah, menargetkan lawan-lawannya dengan benturan terukur. Setiap kali "Seismo-Senggol 3000" miliknya mengenai mobil lain, getaran aneh menjalari kendaraan korban, menyebabkan pengemudinya terlihat seperti sedang mencoba melakukan tarian perut tanpa musik. Efeknya lebih mengganggu daripada merusak, persis seperti yang diinginkannya.
+
+Pak Tejo, dengan "Si Biru Genit," menerapkan strategi klasiknya: "Bertahan dan Berputar." Ia menghindari tabrakan langsung sebisa mungkin, menggunakan kelincahan mobilnya untuk menari di antara kekacauan. Klakson "Cicak di Dinding"-nya sesekali berbunyi, bukan sebagai peringatan, melainkan lebih sebagai komentar filosofis tentang kefanaan eksistensi di tengah arena yang berputar.
+
+Peraturan derby Kota Serbatiga terkenal cair. Tiga juri duduk di podium tinggi, masing-masing memegang papan skor digital dan sebuah semangka utuh (kegunaan semangka ini tidak pernah dijelaskan secara resmi). Poin diberikan bukan hanya untuk tabrakan, tetapi juga untuk manuver gaya, ekspresi wajah paling dramatis saat nyaris tertabrak, dan "kontribusi estetika keseluruhan terhadap kekacauan."
+
+Di tengah putaran ketiga (tentu saja!), salah satu juri tiba-tiba mengangkat semangkanya tinggi-tinggi. Pengeras suara berderak, "Perhatian, para peserta! Aturan baru! Untuk lima menit ke depan, poin ganda diberikan untuk tabrakan yang terjadi saat mobil bergerak mundur sambil pengemudinya menyanyikan lagu anak-anak!"
+
+Arena menjadi semakin absurd. Pengemudi yang tadinya fokus menyerang kini mati-matian mencoba memundurkan mobil sambil bergumam lirik "Balonku Ada Lima" atau "Pelangi-Pelangi" dengan nada panik. Pak Tejo, yang kebetulan sedang melakukan putaran mundur elegan sebagai bagian dari manuver "Elakan Angsa Mabuk," tanpa sadar mulai menyenandungkan tiga nada "Cicak di Dinding." Ia mendapat bonus poin kejutan dari juri yang menyukai "sinkronisitas musikal spontan."
+
+Narator, yang seharusnya fokus pada dinamika perlombaan, malah terpaku pada bagaimana debu arena yang beterbangan menangkap cahaya lampu neon, menciptakan efek kilauan magis di sekitar dasi kupu-kupu para peserta. Dasi Nyonya Rembulan, misalnya, yang terbuat dari satin ungu tua, tampak menyerap cahaya, sementara dasi beludru merah Profesor Getar memantulkannya dengan cara yang hampir mengancam. Dasi polkadot Pak Tejo, bagaimanapun, tampak... berbeda. Bintik-bintik kuningnya seolah berdenyut samar, hampir tidak terlihat, seperti kode morse yang dikirimkan oleh kunang-kunang pemalu. Mungkin hanya ilusi optik akibat gas durian Nyonya Rembulan. Mungkin.
+
+## Bab IV: Getaran Aneh di Leher Pak Tejo
+
+Seiring berjalannya lomba, intensitasnya meningkat. Mobil-mobil mulai menunjukkan tanda-tanda kelelahan—penyok di sana-sini, lampu depan pecah, dan setidaknya satu mobil kehilangan bemper belakangnya yang kini digunakan oleh Si Kembar Tiga Tak Serupa sebagai properti tari dadakan.
+
+Pak Tejo berhasil mempertahankan posisinya di papan skor, sebagian besar berkat manuver menghindarnya yang anggun dan bonus poin "Cicak di Dinding" yang tak terduga. Namun, ia mulai merasakan sesuatu yang aneh. Dasi polkadot di lehernya tidak lagi hanya terasa hangat; ia mulai bergetar. Getaran halus, hampir seperti dengungan ponsel dalam mode senyap, tetapi terasa langsung di kulitnya.
+
+Awalnya, Pak Tejo mengabaikannya. Mungkin hanya sarafnya yang tegang. Mungkin efek samping dari wedang jahe yang terlalu kuat pagi ini. Tetapi getaran itu semakin konsisten, terutama saat ia nyaris bertabrakan atau ketika benturan keras terjadi di dekatnya. Bintik-bintik kuning pada dasinya kini tampak jelas berkedip-kedip, meskipun polanya tidak beraturan dan membingungkan.
+
+"Menyelaraskan diri dengan frekuensi kekacauan," bisik Pak Tejo, teringat kata-kata Bibi TigaKaliNyentrik. Mungkinkah dasi ini benar-benar memiliki kemampuan aneh? Bukan kemampuan kuantum seperti Dasi Kupu-kupu Berkedip yang legendaris itu, tapi sesuatu yang lain?
+
+Ia memutuskan untuk melakukan eksperimen kecil. Saat Profesor Getar mendekat dengan "Seismo-Senggol 3000," siap melepaskan getaran mikro-seismiknya, Pak Tejo sengaja mengarahkan mobilnya untuk menerima benturan ringan di sisi kiri. *DUNG!* Getaran aneh dari mobil Profesor Getar menjalarinya, tetapi pada saat yang sama, dasi polkadotnya bergetar hebat, dan bintik-bintik kuningnya bersinar terang sejenak. Alih-alih merasa bergoyang tak terkendali, Pak Tejo justru merasa sangat fokus dan tenang. Getaran dari dasinya seolah menetralkan efek seismik Profesor Getar.
+
+"Menarik," gumam Pak Tejo. Ia mencoba lagi. Kali ini, ia sengaja membiarkan Nyonya Rembulan menyemprotkan sedikit gas durian ke arahnya. Saat aroma tajam itu menerpa, dasinya kembali bergetar, dan alih-alih merasa mual atau bingung, Pak Tejo justru bisa mengidentifikasi nuansa vanila dan sedikit kayu manis dalam aroma fermentasi itu. Kemampuan yang sama sekali tidak berguna dalam perlombaan, tapi tetap saja aneh.
+
+Sementara itu, narator mulai terobsesi dengan hipotesis alternatif. Mungkinkah dasi Pak Tejo sebenarnya adalah perangkat komunikasi alien mini yang mencoba mengirimkan pesan tentang resep acar mentimun terbaik di galaksi Bima Sakti? Atau mungkin hanya reaksi alergi tertunda terhadap deterjen yang digunakan untuk mencucinya? Kemungkinan terakhir ini terasa paling masuk akal secara prosaik, namun paling tidak menarik secara naratif, sehingga narator memutuskan untuk mengabaikannya demi teori frekuensi kekacauan yang lebih berwarna.
+
+Getaran dasi itu tampaknya memberikan semacam "indra keenam" aneh pada Pak Tejo. Ia mulai bisa mengantisipasi gerakan lawan sepersekian detik sebelum terjadi. Bukan pergeseran waktu kuantum, melainkan semacam intuisi yang ditingkatkan oleh harmonisasi dengan kekacauan di sekitarnya. Manuver "Elakan Angsa Mabuk"-nya menjadi lebih cair, putarannya lebih presisi, dan ia bahkan berhasil melakukan beberapa kali "Senggolan Bersahabat" yang memberinya poin gaya dari juri yang menghargai "sportivitas ironis."
+
+## Bab V: Final Absurd dan Simfoni Kekacauan
+
+Derby memasuki babak final. Hanya tersisa empat kontestan: Pak Tejo dengan "Si Biru Genit" dan dasi polkadotnya yang kini bergetar konstan; Nyonya Rembulan TigaSetengah dengan "Mutiara Menggelegar" yang sedikit kehilangan kilaunya tapi masih bau durian; Profesor Aloysius Getar dengan "Seismo-Senggol 3000" yang salah satu monokelnya retak; dan Si Kembar Tiga Tak Serupa dengan mobil kamuflase mereka yang kini dihiasi bemper curian dan beberapa bulu dari kipas Nyonya Rembulan.
+
+Pengeras suara berderak lagi. "Babak final! Aturan terakhir! Pemenang akan ditentukan bukan oleh poin, tetapi oleh siapa yang dapat melakukan 'Tabrakan Harmonis Terakhir'—sebuah benturan simultan antara keempat finalis yang menghasilkan suara dentuman paling merdu menurut standar estetika sonik Kota Serbatiga!"
+
+Para kontestan saling pandang (atau, dalam kasus Si Kembar Tiga, melakukan serangkaian gerakan tari interpretatif yang mengekspresikan kebingungan strategis). Bagaimana cara mengatur tabrakan simultan yang merdu?
+
+Profesor Getar segera mengeluarkan kalkulator dan mulai menghitung vektor dan frekuensi resonansi. Nyonya Rembulan mulai menyenandungkan nada tinggi, mencoba menemukan kunci nada yang tepat untuk dentuman logam. Si Kembar Tiga memulai rutinitas tari baru yang tampaknya melibatkan konsep triangulasi dan pantomim tentang penyetelan garpu tala.
+
+Pak Tejo, merasakan dasinya bergetar semakin kuat, mendapat ilham. Ia tidak perlu menghitung atau menyanyi. Ia hanya perlu *merasakan* kekacauan dan membiarkan dasinya membimbingnya. Dasi itu kini berkedip dengan pola yang lebih teratur, seolah-olah telah menemukan ritme dalam kekacauan arena.
+
+Ia mulai mengemudikan "Si Biru Genit" dalam pola spiral yang semakin mengecil, menarik perhatian ketiga lawannya. Profesor Getar, melihat lintasan Pak Tejo, menyesuaikan perhitungannya. Nyonya Rembulan mengubah nada senandungnya agar sesuai dengan suara mesin "Si Biru Genit." Si Kembar Tiga mengadopsi gerakan tari berputar yang mencerminkan spiral Pak Tejo.
+
+Secara tidak sengaja, keempat mobil itu bergerak menuju pusat arena dalam sebuah koreografi tak terucapkan. Dasi Pak Tejo bersinar paling terang sekarang, bintik-bintik kuningnya memancarkan cahaya lembut. Getarannya terasa menenangkan, menyebar ke seluruh arena. Bahkan penonton tampak sedikit lebih tenang, aroma durian terasa sedikit lebih bisa ditoleransi.
+
+Dan kemudian, terjadilah. Keempat mobil bertemu di tengah arena. Bukan dengan benturan keras yang memekakkan telinga, melainkan dengan sentuhan lembut yang hampir serempak. *Ting... Dong... Klang... Plink!* Bunyi yang dihasilkan aneh, tidak harmonis menurut standar musik konvensional, tetapi memiliki kualitas resonansi yang anehnya memuaskan. Seperti lonceng angin raksasa yang terbuat dari onderdil mobil bekas.
+
+Para juri terdiam sejenak, saling pandang, lalu serempak mengangkat semangka mereka tinggi-tinggi. Pengeras suara mengumumkan, "Kita punya pemenangnya! Tabrakan Harmonis Terakhir yang sempurna! Pemenangnya adalah... harmoni itu sendiri!"
+
+Kebingungan melanda arena. Siapa yang menang? Apakah ada hadiahnya? Apakah Dasi Kupu-kupu Kuantum Berkedip itu nyata?
+
+## Bab VI: Hadiah Tak Terduga dan Kedamaian Polkadot
+
+Ternyata, tidak ada Dasi Kupu-kupu Kuantum Berkedip. Itu hanyalah rumor yang sengaja disebarkan oleh panitia (yang terdiri dari tiga orang dengan selera humor yang sangat kering) untuk menambah bumbu drama. Hadiah sebenarnya, yang dibawa ke tengah arena di atas bantal beludru berwarna terong, adalah sebuah sertifikat berbingkai emas imitasi yang menyatakan pemiliknya sebagai "Juara Harmonisasi Kekacauan Kota Serbatiga Tahun Ini" dan sebuah voucher diskon 33,3% untuk layanan cuci mobil di "Cuci Kinclong Tiga Saudara."
+
+Sertifikat itu diberikan kepada keempat finalis secara kolektif. Mereka dianggap telah berhasil mencapai tujuan akhir derby: menciptakan momen harmoni singkat di tengah kekacauan yang disengaja.
+
+Nyonya Rembulan tampak sedikit kecewa tidak ada dasi baru untuk koleksinya, tetapi segera terhibur dengan prospek diskon cuci mobil untuk "Mutiara Menggelegar." Profesor Getar mulai menganalisis sifat akustik dari "Tabrakan Harmonis Terakhir," mencatatnya di buku catatannya. Si Kembar Tiga melakukan tarian perayaan yang melibatkan banyak putaran dan lompatan kecil, nyaris menjatuhkan pembawa bantal hadiah.
+
+Pak Tejo berdiri di samping "Si Biru Genit," mobilnya hanya sedikit lecet. Ia menyentuh dasi polkadotnya. Getarannya telah berhenti, bintik-bintiknya kembali menjadi kuning telur puyuh biasa. Ia tidak mendapatkan dasi kuantum legendaris, tetapi ia menemukan sesuatu yang lain. Ia telah belajar untuk menari dengan kekacauan, dibimbing oleh aksesori leher warisan bibinya yang nyentrik.
+
+Ia tersenyum. Mungkin kemampuan "menyelaraskan diri dengan frekuensi kekacauan" jauh lebih berguna daripada pergeseran waktu mikro yang tak terduga. Setidaknya, itu membuatnya merasa tenang di tengah arena bom-bom car yang gila, dan mungkin membantunya mendapatkan diskon cuci mobil. Ia melirik ke arah loket tiket. Kucing belang tiga itu masih tidur nyenyak, sama sekali tidak terpengaruh oleh dentuman harmonis atau kekecewaan kuantum. Beberapa hal memang tidak pernah berubah, bahkan di Kota Serbatiga.
+
+Sambil memegang sertifikatnya (yang akan ia pajang di sebelah koleksi perangko sayuran akarnya), Pak Tejo menyalakan mesin "Si Biru Genit." Ia membunyikan klaksonnya—*Ti-Ti-Ti*—tiga nada pertama "Cicak di Dinding" terdengar merdu di udara sore yang beraroma ozon, karet, dan sedikit sisa durian. Itu adalah akhir yang cukup memuaskan untuk sebuah hari yang penuh benturan dan dasi kupu-kupu.
+
+---
+**Illustration:** "An Indonesian man, Pak Tejo, wearing a slightly frayed blue polka-dot bow tie, stands proudly beside his dented blue bumper car ('Si Biru Genit') in a chaotic arena littered with debris. In the background, a socialite faints dramatically near a pearl-encrusted bumper car emitting faint green gas, a professor with three monocles scribbles equations amidst sparks, and three non-identical siblings perform an interpretive dance using a detached car bumper. Pak Tejo holds a certificate titled 'Juara Harmonisasi Kekacauan'. The lighting is dramatic neon, highlighting the absurdity of the scene."

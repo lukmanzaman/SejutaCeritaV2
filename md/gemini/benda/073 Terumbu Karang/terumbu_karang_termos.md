@@ -1,0 +1,40 @@
+# Regulasi Panas Dingin Karang Pantai Biru
+
+## Peraturan Termos Yang Agak Berlebihan
+
+Pantai Tanjung Biru dulunya terkenal karena tiga hal: pasirnya yang terasa aneh di antara jari kaki (seperti campuran gula halus dan serpihan kaca yang sangat kecil, tapi aman), matahari terbenamnya yang warnanya sering disalahartikan sebagai efek samping polusi industri terdekat (padahal memang begitu warnanya), dan tentu saja, terumbu karangnya. Bukan sembarang terumbu karang, melainkan Terumbu Karang Pelangi, yang warnanya begitu semarak hingga para ahli biologi kelautan sering berdebat apakah karang itu sedang sehat walafiat atau justru mengalami kepanikan warna tingkat akhir sebelum memutih selamanya.
+
+Kehidupan berjalan normal—artinya, sedikit membosankan dan bisa diprediksi—sampai datangnya Peraturan Pemerintah Daerah Nomor 734/SK-PANAS/DINGIN/2024. Peraturan ini, yang tiba seperti tamu tak diundang di pesta yang sudah sepi, menyatakan bahwa demi melindungi "keseimbangan suhu mikro-akuatik" Terumbu Karang Pelangi, setiap pengunjung, penduduk, nelayan, penyelam, atau siapa saja yang berniat mendekati air dalam radius 50 meter, wajib membawa sebuah termos. Bukan sembarang termos, tapi Termos Berstandar Nasional Konservasi Laut (TBNKL) yang disetujui pemerintah.
+
+Teori di balik peraturan ini, sejauh yang bisa dipahami oleh akal sehat Barnaby, seorang penjaga pantai paruh waktu yang lebih banyak menghabiskan waktunya menggambar ubur-ubur di buku catatannya, adalah bahwa suhu tubuh manusia atau minuman yang mereka bawa (dingin atau panas) bisa secara drastis mengganggu suhu air laut di sekitar karang. Termos TBNKL, dengan teknologi insulasi vakum gandanya yang dipatenkan (dan harganya yang selangit), diklaim mampu "menetralkan aura termal" penggunanya. Tentu saja, tidak ada yang tahu apa itu "aura termal", tapi brosurnya dicetak dengan kertas mengkilap dan menampilkan gambar lumba-lumba tersenyum, jadi pasti ilmiah.
+
+## Pasar Gelap Perkakas Minum
+
+Implementasi peraturan ini, seperti bisa diduga, menciptakan kekacauan yang indah. Pertama, terjadi kelangkaan termos TBNKL. Perusahaan yang memproduksinya, "PT Termo Sejahtera Bahari"—yang kebetulan dimiliki oleh sepupu jauh kepala dinas pariwisata—kewalahan memenuhi permintaan. Harga termos di pasar gelap melonjak. Orang-orang mulai menukar ikan segar hasil tangkapan terbaik mereka hanya untuk sebuah termos bekas dengan sedikit penyok di bagian bawah.
+
+Kedua, muncul hierarki sosial baru berdasarkan model termos. Termos TBNKL edisi standar berwarna perak kusam menjadi simbol kelas pekerja. Mereka yang mampu membeli edisi terbatas berwarna "Biru Laut Dalam Metalik" atau "Jingga Senja Tropis" (yang harganya setara dengan sewa rumah sebulan) dianggap sebagai elite baru Tanjung Biru. Muncul pula geng-geng remaja yang memodifikasi termos mereka dengan stiker api atau lampu LED, berkeliaran di pantai sambil memamerkan wadah minuman mereka seolah-olah itu adalah mobil sport terbaru. Barnaby pernah melihat dua kelompok nyaris baku hantam hanya karena perdebatan sengit tentang apakah termos dengan lapisan *glitter* itu "tetap sesuai standar TBNKL" atau tidak.
+
+Ketiga, dan yang paling aneh, tidak ada yang tahu persis apa yang harus dilakukan dengan termos itu. Peraturannya hanya mewajibkan membawanya. Apakah harus diisi air? Kopi? Atau dibiarkan kosong sebagai semacam jimat penangkal gangguan suhu? Pak RT setempat, Pak Djumadi, mencoba mengklarifikasi dengan menelepon *hotline* dinas pariwisata. Setelah menunggu 45 menit diiringi musik instrumental yang aneh (campuran gamelan dan suara paus), ia hanya mendapat jawaban, "Yang penting dibawa, Pak. Untuk detail penggunaan, tunggu peraturan turunan." Peraturan turunan itu tidak pernah datang.
+
+## Misteri Warna Karang dan Termos Hilang
+
+Di tengah kegilaan termos ini, sesuatu yang aneh mulai terjadi pada Terumbu Karang Pelangi. Warnanya, yang biasanya semarak seperti tumpahan cat di kanvas pelukis hiperaktif, mulai sedikit memudar di beberapa bagian, sementara di bagian lain warnanya menjadi lebih pekat, hampir neon. Beberapa karang bahkan mulai menunjukkan pola bintik-bintik ungu yang belum pernah terlihat sebelumnya.
+
+Tentu saja, semua orang menyalahkan termos. Teori konspirasi merebak lebih cepat daripada lumut di dinding kamar mandi yang lembap. Ada yang bilang termos TBNKL mengeluarkan "radiasi penyeimbang" yang justru merusak karang. Ada yang berbisik bahwa PT Termo Sejahtera Bahari sengaja meracuni karang agar bisa menjual "Termos Edisi Penyelamatan Karang" yang lebih mahal. Nelayan tua bernama Mbah Karto bahkan mengklaim bahwa termos-termos itu menarik perhatian makhluk laut dalam berbentuk termos raksasa yang memakan warna karang. Barnaby hanya bisa mendesah dan kembali menggambar ubur-ubur.
+
+Suatu sore, saat sedang patroli sambil menenteng termos TBNKL-nya yang terasa konyol (Barnaby mengisinya dengan es teh tawar, hanya untuk membuatnya terasa berguna), ia melihat sesuatu yang berkilauan di dekat area karang yang paling aneh warnanya. Dengan hati-hati, ia mendekat. Itu adalah sebuah termos. Bukan termos TBNKL biasa, melainkan model prototipe super canggih berwarna hitam *matte* dengan logo kecil yang tidak ia kenali. Termos itu terasa hangat saat disentuh, meskipun hari itu cukup mendung.
+
+Penasaran, Barnaby membukanya. Isinya bukan kopi atau teh, melainkan cairan kental berwarna merah muda terang yang berbau seperti campuran stroberi dan pembersih lantai. Di dasar termos, tertempel secarik kertas tahan air berisi catatan: "Eksperimen Pakan Karang #7. Dosis: 2ml per liter air laut. Target: Peningkatan Pigmen Sianobakteri Simbiotik. Hasil: Agak terlalu ungu? Perlu penyesuaian. -Dr. Arifin."
+
+## Sebuah Kesimpulan Yang Tidak Terlalu Mengejutkan
+
+Dr. Arifin ternyata adalah seorang ahli biologi kelautan independen yang agak eksentrik, yang tinggal di rumah apung tersembunyi di balik tanjung. Ia telah, selama berbulan-bulan, secara diam-diam menyemprotkan formula pakan karang eksperimentalnya ke Terumbu Karang Pelangi, mencoba menciptakan varietas karang super berwarna. Peraturan termos TBNKL yang absurd itu hanyalah kebetulan kosmik yang membingungkan, sama sekali tidak berhubungan dengan perubahan warna karang.
+
+Ketika dikonfrontasi oleh Barnaby (yang merasa sedikit antiklimaks karena tidak menemukan konspirasi termos raksasa), Dr. Arifin hanya mengangkat bahu. "Oh, termos itu? Saya sering membawanya untuk menjaga suhu formula saya tetap stabil saat eksperimen lapangan. Prototipe ini insulasinya luar biasa. Yang TBNKL itu? Sampah. Saya kehilangan yang ini kemarin saat perahu sedikit oleng."
+
+Peraturan termos TBNKL akhirnya dicabut beberapa minggu kemudian, bukan karena penemuan Barnaby (yang memilih untuk tidak melaporkan Dr. Arifin, merasa kasihan pada ilmuwan malang itu), tetapi karena perusahaan PT Termo Sejahtera Bahari bangkrut setelah ketahuan bahwa termos "berteknologi tinggi" mereka sebenarnya adalah termos murah dari Tiongkok yang diberi stiker baru.
+
+Penduduk Tanjung Biru perlahan kembali normal, meskipun kini mereka memiliki banyak sekali termos perak kusam yang tidak tahu harus diapakan. Beberapa menggunakannya sebagai pot bunga, yang lain sebagai pemberat pintu. Barnaby sendiri menyimpan termos prototipe Dr. Arifin di mejanya, sesekali mengisinya dengan es teh tawar, sebagai pengingat bahwa masalah paling aneh di dunia kadang-kadang memiliki penjelasan yang paling membosankan, namun entah bagaimana, tetap saja aneh. Terumbu Karang Pelangi? Warnanya perlahan kembali normal, kecuali beberapa bintik ungu keras kepala yang kini menjadi daya tarik wisata baru, yang oleh brosur pariwisata disebut sebagai "Sentuhan Magis Lautan Tropis." Atau mungkin sisa pembersih lantai rasa stroberi. Siapa yang tahu?
+
+---
+**Illustration:** "A slightly bewildered beach guard in a faded uniform awkwardly holding a ridiculously oversized, high-tech silver thermos, standing on a beach littered with other identical thermoses used as flower pots and sandcastle decorations, while in the background, a coral reef glows with bizarre neon purple spots under a sunset the color of cheap orange soda."

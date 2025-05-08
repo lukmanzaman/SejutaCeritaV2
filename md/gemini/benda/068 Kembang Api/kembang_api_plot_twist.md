@@ -1,0 +1,60 @@
+# Festival Bunga Api Dengan Syarat dan Ketentuan Berlaku
+
+## Antusiasme yang Agak Mencurigakan dan Defisit Teh Chamomile
+
+Kota Panggungan, sebuah tempat yang namanya terdengar seperti sesuatu yang akan Anda temukan jika Anda mencari "panggung pertunjukan" di kamus yang sangat literal dan sedikit membosankan, sedang dilanda demam. Bukan demam berdarah, untungnya, meskipun nyamuk di sekitar sungai kota memang memiliki ukuran dan keganasan yang membuat beberapa ahli entomologi mempertimbangkan untuk mengklasifikasikannya ulang sebagai "predator udara mini". Bukan, ini adalah demam Festival Kembang Api Akbar tahunan, sebuah acara yang dinantikan warga dengan tingkat antusiasme yang biasanya hanya diperuntukkan bagi diskon besar-besaran deterjen atau kedatangan tak terduga truk es krim gratis.
+
+Semua orang tampak bersemangat. Kecuali Bambang Purnomo. Bambang adalah seorang pria yang mendekati usia paruh baya dengan kecepatan yang menurutnya tidak adil, bekerja sebagai Kepala Sub-Bagian Pengarsipan Dokumen Tidak Penting di Balai Kota. Hidupnya berputar di sekitar tiga hal: memastikan formulir KTP-Lama-Yang-Sudah-Tidak-Berlaku tersusun sesuai abjad tahun kedaluwarsa, menghindari rapat koordinasi antar-bagian yang selalu berakhir dengan perdebatan sengit tentang kualitas kopi instan, dan menikmati secangkir teh chamomile hangat setiap pukul tiga sore. Masalahnya, pasokan teh chamomile kesayangannya sedang menipis secara kritis, dan distributor lokal sedang mengalami "kendala logistik tak terduga" yang melibatkan seekor tapir yang tersesat di gudang mereka. Ini, lebih dari prospek ledakan warna-warni di langit, adalah sumber kecemasan utama Bambang.
+
+Namun, ada sesuatu yang lain. Sesuatu yang samar-samar mengganggu di balik hiruk-pikuk persiapan festival. Sesuatu yang berkaitan dengan penanggung jawab kembang api tahun ini: seorang pria flamboyan bernama Bronto Perkasa. Pak Bronto bukanlah penduduk asli Panggungan. Dia muncul entah dari mana beberapa bulan lalu, dengan setelan necis berwarna ungu menyala, senyum selebar bulan sabit, dan reputasi sebagai "Maestro Piroteknik Internasional". Dia menjanjikan pertunjukan kembang api yang akan membuat festival-festival sebelumnya terlihat seperti percikan api dari korek gas yang lembap.
+
+Bambang, dalam salah satu perjalanannya yang penuh tekad menuju warung kelontong terakhir yang mungkin masih menyimpan stok teh chamomile, secara tidak sengaja melihat Pak Bronto sedang bersusah payah menurunkan sebuah peti kayu yang luar biasa besar dari truk van-nya. Peti itu bertuliskan "AWAS! PROPERTI TEATER!" dengan huruf merah tebal. Aneh, pikir Bambang, untuk properti teater disimpan di gudang tempat bahan peledak seharusnya berada. Tapi kemudian dia melihat bayangan rak teh di jendela warung, dan pikiran tentang peti itu menguap secepat harapan mendapatkan teh chamomile hari itu.
+
+## Bau Belerang, Sekring Jebol, dan Teori Konspirasi Lokal
+
+Persiapan festival berlangsung dengan tingkat kekacauan yang terorganisir, yang merupakan cara sopan untuk mengatakan bahwa tidak ada yang benar-benar tahu apa yang sedang terjadi, tetapi semua orang sibuk melakukannya. Namun, beberapa kejanggalan mulai menumpuk seperti tumpukan formulir yang belum diarsipkan di meja Bambang.
+
+Pertama, listrik kota mulai bertingkah aneh. Sekring utama di gardu induk meledak tiga kali dalam seminggu, membuat separuh kota gelap gulita tepat saat jam makan malam. Perusahaan Listrik Daerah menyalahkan "lonjakan permintaan akibat penggunaan penanak nasi serentak", sebuah penjelasan yang diterima warga dengan skeptisisme yang sama seperti ketika mereka diberitahu bahwa jalan berlubang di depan rumah mereka adalah "fitur peredam kecepatan alami".
+
+Kedua, muncul bau aneh di sekitar alun-alun kota, tempat panggung utama dan area peluncuran kembang api didirikan. Baunya seperti campuran belerang, ozon, dan kaus kaki basah yang terlupakan di tas olahraga selama musim hujan. Pak Bronto, ketika ditanya, hanya tertawa terbahak-bahak dan berkata, "Ah, itu aroma ambisi, anak muda! Aroma spektakel yang akan datang!" Penjelasan ini tidak terlalu membantu, terutama bagi mereka yang rumahnya paling dekat dengan sumber bau.
+
+Ketiga, Pak Bronto sendiri semakin eksentrik. Dia sering terlihat mondar-mandir di dekat gudang kembang api pada jam-jam ganjil, berbicara dengan penuh semangat kepada dirinya sendiri atau mungkin kepada peti kayu besar itu. Beberapa kali, warga melaporkan melihat kilatan cahaya aneh dari jendela gudang pada malam hari, diikuti dengan suara mendengung bernada rendah.
+
+Rumor mulai menyebar lebih cepat daripada gosip tentang perselingkuhan terbaru kepala desa. Teori yang paling populer (dan menjadi umpan palsu yang efektif) adalah bahwa Pak Bronto, dalam kehausannya akan pengakuan global, berencana memecahkan rekor dunia untuk ledakan kembang api paling keras. Kelompok pensiunan kota, yang dipimpin oleh Bu Susi, seorang wanita tangguh yang gendang telinganya sudah rapuh akibat puluhan tahun mendengarkan pidato pejabat, mulai menyusun petisi menuntut penggunaan peredam suara pada roket kembang api. Ini, tentu saja, secara teknis tidak mungkin, tetapi di Panggungan, logika sering kali menjadi korban pertama antusiasme komunal.
+
+Bambang, didorong oleh rasa ingin tahu yang samar (dan mungkin sedikit kejengkelan karena tidurnya terganggu oleh bau belerang), mencoba menyelidiki. Dia mengajukan permintaan resmi untuk memeriksa daftar inventaris gudang kembang api, dengan alasan "potensi bahaya kebakaran yang tidak sesuai dengan regulasi arsip tata ruang". Permohonannya ditolak dengan alasan "formulir pengajuan menggunakan tinta biru, padahal peraturan terbaru (memo internal no. 47B/Sub-Bag/Arsip/IIX/2023) mensyaratkan tinta hitam". Dia mencoba mendekati gudang pada malam hari, tetapi dihalangi oleh dua penjaga keamanan yang tampak terlalu besar dan terlalu diam untuk pekerjaan musiman seperti itu. Yang paling membuat frustrasi, dia masih belum menemukan teh chamomile.
+
+## Malam Puncak yang Berkilauan... atau Tidak?
+
+Akhirnya, malam festival tiba. Udara dipenuhi aroma jagung bakar, kembang gula, dan tingkat antisipasi yang hampir bisa diraba. Alun-alun penuh sesak. Bahkan kelompok pensiunan anti-kebisingan pun hadir, meskipun mereka membawa sumbat telinga industri dan ekspresi pasrah. Bambang berhasil mendapatkan tempat di dekat gerobak penjual wedang jahe, berharap kehangatan minuman itu bisa menggantikan kenyamanan teh chamomile yang hilang.
+
+Pukul delapan tepat, lampu alun-alun padam. Kerumunan menahan napas. Desisan pertama terdengar, diikuti oleh luncuran roket perdana. Cahaya merah melesat ke langit, meledak menjadi percikan emas yang indah. Tepuk tangan meriah membahana. Beberapa menit pertama berjalan persis seperti yang diharapkan: ledakan warna-warni, pola bunga krisan, hujan perak. Cukup standar, cukup aman. Bu Susi bahkan tampak sedikit menurunkan sumbat telinganya.
+
+Lalu, sesuatu berubah. Intensitasnya meningkat secara eksponensial. Roket-roket meluncur dengan kecepatan gila, ledakannya terdengar... aneh. Bukan dentuman keras yang familiar, melainkan serangkaian bunyi *'thwump'* bernada rendah yang diikuti oleh desisan panjang. Dan warnanya... warnanya terlalu pekat, terlalu solid. Langit malam tidak lagi dihiasi percikan cahaya fana, melainkan seolah-olah dicat dengan blok-blok warna neon yang bertahan sedikit terlalu lama. Ada pola geometris yang aneh, garis-garis lurus yang tidak wajar, dan sesekali, bentuk yang samar-samar mirip logo perusahaan.
+
+Kerumunan terdiam. Bisik-bisik kebingungan menggantikan sorak-sorai. "Ini bagian dari pertunjukannya?" tanya seseorang di dekat Bambang. "Mungkin ini seni kembang api modern?" sahut yang lain, terdengar tidak yakin.
+
+Tiba-tiba, semua "kembang api" meledak serempak dalam satu kilatan cahaya putih yang menyilaukan. Ketika mata semua orang menyesuaikan diri, pemandangan di langit membuat rahang mereka jatuh kolektif. Terpampang di seluruh kanvas malam, dalam huruf hijau neon setinggi gedung balai kota, adalah tulisan:
+
+**"INVESTASI PASTI CUAN 1000%! BERGABUNGLAH DENGAN SKEMA PIRAMIDA BRONTO PERKASA SEKARANG! SLOT TERBATAS!"**
+
+Di bawahnya, ada diagram alir yang rumit menunjukkan bagaimana uang Anda akan berlipat ganda (dengan banyak tanda bintang dan cetakan kecil yang mustahil dibaca dari bawah), serta nomor telepon yang berkedip-kedip.
+
+## Ketika Teh Menyelamatkan Hari (Secara Tidak Sengaja)
+
+Butuh beberapa saat bagi otak kolektif warga Panggungan untuk memproses informasi ini. Mereka datang untuk melihat ledakan indah, bukan presentasi penjualan bertekanan tinggi di langit. Pak Bronto, sang Maestro Piroteknik, ternyata adalah seorang *salesman* skema piramida yang sangat, sangat ambisius. Peti "Properti Teater" itu? Isinya bukan bahan peledak, melainkan proyektor holografik canggih yang diselundupkan entah bagaimana. Ledakan-ledakan awal hanyalah pengalih perhatian—asap dan suara untuk menutupi operasi proyektor. Bau belerang? Mungkin dari baterai proyektor yang kelebihan beban. Listrik yang sering mati? Ulah Pak Bronto yang menyedot daya kota untuk mainan barunya.
+
+Pak Bronto sendiri muncul di panggung, bukan dengan pakaian piroteknik, tapi dengan setelan ungu menyalanya, memegang mikrofon nirkabel. "Terima kasih, terima kasih, warga Panggungan!" serunya, senyumnya lebih lebar dari sebelumnya. "Ini adalah masa depan hiburan... dan investasi!"
+
+Namun, rencananya tidak berjalan mulus. Saat dia mencoba melarikan diri dari panggung (dengan menggunakan sepeda roda tiga bertenaga uap yang entah dari mana muncul), kakinya tersangkut kabel tebal yang terhubung ke proyektor. Dia jatuh tersungkur.
+
+Pada saat yang bersamaan, Bambang, yang terkejut melihat iklan raksasa itu, secara refleks tersentak. Gelas wedang jahe (yang ternyata tidak bisa menggantikan teh chamomile sama sekali) terlepas dari tangannya, isinya melayang di udara dalam gerakan lambat yang dramatis, dan mendarat tepat di panel kontrol proyektor holografik yang terbuka di sisi panggung.
+
+Terjadi percikan api. Layar holografik di langit berkedip-kedip liar. Logo skema piramida berganti menjadi resep rendang, lalu peta Panggungan tahun 1978, dan akhirnya, menampilkan gambar anak kucing berbulu oranye yang sangat besar dan sangat imut, sedang mengejar titik laser merah, sebelum padam sama sekali.
+
+Pak Bronto ditangkap oleh dua petugas keamanan yang sama yang menghalangi Bambang sebelumnya (ternyata mereka adalah agen dari Komisi Pengawas Investasi Ilegal yang menyamar). Dia didakwa bukan karena membahayakan publik dengan kembang api palsu, tetapi karena pelanggaran berat peraturan iklan luar ruang dan menjalankan skema investasi tanpa izin. Sepeda roda tiga bertenaga uapnya disita sebagai barang bukti.
+
+Kota Panggungan kembali tenang, meskipun sedikit trauma secara finansial dan visual. Keesokan harinya, secara ajaib, distributor teh lokal berhasil mengatasi "kendala logistik tapir" mereka. Bambang akhirnya bisa menikmati secangkir teh chamomile hangatnya, merenungkan betapa anehnya dunia ini, dan betapa melegakannya ketika masalah terbesar Anda hanyalah kehabisan teh. Festival kembang api tahun depan diputuskan akan kembali menggunakan vendor lama yang membosankan namun dapat diandalkan. Dan tidak ada yang pernah membicarakan iklan kucing raksasa di langit malam itu lagi, setidaknya tidak di depan umum.
+
+---
+**Illustration:** "A ridiculously oversized, fluffy orange kitten hologram projected onto the night sky above a small, bewildered town square during a chaotic fireworks festival gone wrong. Below, a man in a flashy purple suit is tripping over cables connected to a steaming, sparking holographic projector shaped vaguely like a large wooden crate, while another man nearby accidentally spills his tea onto the control panel. The townsfolk look up in a mixture of confusion, awe, and slight annoyance. Add a tiny, improbable steam-powered tricycle tipped over near the stage."

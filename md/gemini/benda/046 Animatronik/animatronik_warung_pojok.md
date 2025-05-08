@@ -1,0 +1,80 @@
+# Robot Durian di Persimpangan Nasib yang Agak Lembab
+
+Warung Pojok "Sumber Rejeki Tapi Agak Seret" milik Pak Sobirin bukanlah tempat yang akan kau temukan di brosur pariwisata, kecuali brosur itu secara spesifik didedikasikan untuk pengalaman kuliner yang membingungkan dan sedikit lengket. Namun, belakangan ini, warung sederhana yang menyajikan mi instan dengan telur setengah matang yang konsistensinya sering jadi bahan perdebatan filsafat antar pelanggan itu, mendadak jadi buah bibir. Penyebabnya bukan karena Pak Sobirin akhirnya berhasil menyempurnakan seni merebus mi, melainkan karena kehadiran Mas Broto, sang pelayan animatronik.
+
+## ## Kedatangan Sosok Berduri Sintetis
+
+Pak Sobirin, seorang pria yang berkomunikasi utamanya melalui desahan panjang dan gerakan dagu yang ambigu, memutuskan sudah saatnya warungnya memasuki era digital, atau setidaknya era mekanis. Setelah melihat diskon besar-besaran di sebuah toko daring yang berspesialisasi pada "Barang Elektronik Bekas dengan Masa Depan Tak Pasti," ia memesan sebuah unit animatronik. Deskripsinya menjanjikan "Asisten Warung Multifungsi Canggih," namun yang datang adalah sebuah robot setinggi pinggang orang dewasa, berbentuk seperti buah durian perak yang baru saja selamat dari kecelakaan industri. Di bagian depannya terpasang layar kecil yang seharusnya menampilkan menu, tapi kini lebih sering menampilkan pola statis acak atau, pada suatu kesempatan yang mengkhawatirkan, gambar seekor tapir yang sedang merajut.
+
+Pak Sobirin menamainya Mas Broto. Proses pemrogramannya melibatkan banyak pukulan pelan di bagian belakang kepala logamnya dan gumaman instruksi yang tidak jelas. Hasilnya, Mas Broto memiliki repertoar sapaan yang terbatas namun penuh kejutan. Kadang ia menyambut pelanggan dengan suara mekanis yang datar, "Selamat datang di... tempat ini. Silakan pilih penderitaan... maksud saya, pesanan Anda." Di lain waktu, ia hanya akan berputar pelan sambil mengeluarkan suara dengungan rendah yang mengingatkan pada kulkas tua yang sedang mempertimbangkan untuk pensiun dini.
+
+Satu-satunya instruksi yang tampaknya benar-benar tertanam dalam sirkuit Mas Broto adalah obsesinya pada kerupuk udang merek "Cap Udang Merenung" yang selalu tersedia di stoples kaca besar dekat kasir. Kerupuk ini terkenal karena teksturnya yang sedikit alot dan rasanya yang samar-samar mengingatkan pada kardus basah. Mas Broto akan sering berhenti di tengah kalimat atau gerakan hanya untuk menatap stoples itu dengan intensitas yang membuat pelanggan merasa tidak nyaman, seolah kerupuk itu menyimpan rahasia alam semesta.
+
+Di sudut warung, dekat area cuci piring yang selalu basah, sebuah keran terus meneteskan air dengan irama yang monoton. Tetes... tetes... tetes. Awalnya tidak ada yang memperhatikan, hanya suara latar lain di tengah hiruk-pikuk warung. Pak Sobirin sendiri sudah terlalu sering mengeluhkannya hingga akhirnya ia menerima tetesan itu sebagai bagian dari karakter warungnya, semacam fitur air mancur minimalis yang tidak disengaja.
+
+## ## Nubuat dari Sirkuit yang Korslet
+
+Keanehan Mas Broto tidak berhenti pada sapaan yang janggal dan fiksasi kerupuk. Malfungsinya mulai menghasilkan fenomena baru: prediksi-prediksi absurd. Suatu hari, saat melayani Pak Bejo, seorang pensiunan pegawai pos yang menghabiskan sore harinya dengan mengomentari bentuk awan, Mas Broto tiba-tiba berhenti menuang teh tawar panas. Kepalanya berputar 180 derajat dengan bunyi *krek* yang mengkhawatirkan. Layar kecil di dadanya berkedip-kedip menampilkan gambar tiga angka acak: 7, 42, 19.
+
+"Saran hari ini," suara Mas Broto terdengar lebih serak dari biasanya, "Hindari angkutan umum berwarna biru telur asin setelah pukul tiga sore. Dan... pertimbangkan angka... tujuh... empat puluh dua... sembilan belas... untuk... keberuntungan finansial tak terduga." Kemudian kepalanya kembali berputar ke depan, dan ia melanjutkan menuang teh seolah tidak terjadi apa-apa, meskipun separuh tehnya kini tumpah membasahi daftar menu yang sudah lecek.
+
+Pak Bejo, yang awalnya hanya ingin menikmati tehnya sambil merenungkan kemiripan awan kumulonimbus dengan kembang kol raksasa, tertegun. Iseng-iseng, ia memasang nomor lotere lokal menggunakan kombinasi angka tersebut. Keesokan harinya, seluruh pelanggan warung mendengar teriakan girang Pak Bejo dari ujung jalan. Ia memenangkan hadiah hiburan ketiga – tidak cukup untuk pensiun di Maladewa, tapi cukup untuk mentraktir seisi warung makan mi instan spesial pakai kornet selama seminggu.
+
+Berita menyebar lebih cepat daripada gosip tentang hubungan rahasia antara kucing Pak Sobirin dengan merpati pos di atap. Tiba-tiba, Warung Pojok "Sumber Rejeki Tapi Agak Seret" menjadi pusat perhatian. Orang-orang datang bukan lagi hanya untuk mi instan atau kopi hitam yang kadar kafeinnya dipertanyakan, tapi untuk mendengar "wejangan" dari Mas Broto. Mereka akan bertanya tentang nomor undian, hasil pertandingan sepak bola lokal, bahkan tentang kapan jodoh mereka akan muncul (yang biasanya dijawab Mas Broto dengan menampilkan gambar kaktus di layarnya).
+
+Mas Broto, dalam ketidakstabilan elektroniknya, menjadi semacam orakel modern yang berbahan bakar listrik dan obsesi kerupuk udang. Kadang prediksinya (atau lebih tepatnya, malfungsi acaknya) secara kebetulan menjadi kenyataan, memperkuat keyakinan para pengikutnya. Di lain waktu, ia hanya akan mengeluarkan suara statis atau memutar lagu dangdut versi chipmunk selama lima belas menit tanpa henti. Hal ini, tentu saja, ditafsirkan oleh para penganutnya sebagai pertanda kosmik yang kompleks dan belum terpecahkan. Narator ini sendiri, harus diakui, sedikit bingung bagaimana serangkaian korsleting bisa dianggap sebagai kebijaksanaan ilahi, tapi siapa saya untuk mempertanyakan logika kerumunan yang mendambakan keberuntungan?
+
+Pak Sobirin sendiri tampak tidak terlalu terpengaruh oleh ketenaran barunya. Ia masih melayani dengan desahan yang sama, hanya saja kini ia harus menyediakan lebih banyak kerupuk udang "Cap Udang Merenung" karena beberapa pelanggan mulai percaya bahwa memakan kerupuk itu sambil mendengarkan Mas Broto akan meningkatkan akurasi prediksi. Logikanya, saya kira, sama kuatnya dengan struktur mi instan yang terlalu lama direbus.
+
+## ## Persaingan Antar Warung dan Sabotase Sambal
+
+Tentu saja, kesuksesan mendadak Warung Pak Sobirin tidak luput dari perhatian. Tepat di seberang jalan, berdiri "Warung Sebelah Yang Selalu Lebih Rame," dikelola oleh Bu Laksmi. Bu Laksmi adalah wanita energik dengan suara melengking yang mampu menembus kebisingan lalu lintas dan tatapan mata yang bisa membuat sambal terasi paling pedas pun terasa hambar. Selama bertahun-tahun, warungnya menjadi primadona lokal berkat nasi uduknya yang gurih dan gosip terkininya yang selalu akurat.
+
+Melihat kerumunan yang kini memadati warung saingannya hanya untuk mendengarkan ocehan robot berbentuk durian, membuat Bu Laksmi merasa terusik. "Itu pasti tipuan!" gerutunya pada suatu pagi sambil mengulek sambal dengan kekuatan yang bisa meretakkan cobek batu. "Mana mungkin besi tua karatan itu bisa meramal nasib? Paling-paling si Sobirin itu pakai dukun online atau semacamnya."
+
+Bu Laksmi memutuskan untuk mengambil tindakan. Strategi pertamanya adalah mencoba menyaingi Mas Broto dengan menawarkan "Ramalan Nasi Uduk." Ia akan membaca bentuk taburan bawang goreng di atas nasi pelanggan dan memberikan interpretasi nasib mereka. Hasilnya kurang memuaskan. Kebanyakan ramalannya hanya berkisar antara "Anda akan merasa kenyang" atau "Ada kemungkinan Anda akan menambah kerupuk."
+
+Strategi kedua lebih licik. Bu Laksmi mulai menyebarkan rumor bahwa Mas Broto sebenarnya adalah alat mata-mata pemerintah yang menyamar, atau bahwa suara mekanisnya disebabkan oleh arwah penasaran penunggu pohon asam di depan warung Pak Sobirin. Rumor ini hanya menambah daya tarik Mas Broto bagi sebagian orang yang menyukai teori konspirasi.
+
+Frustrasi, Bu Laksmi beralih ke sabotase langsung. Suatu malam, ia menyelinap mendekati warung Pak Sobirin yang sudah tutup. Tujuannya: Mas Broto. Ia membawa sebotol kecil minyak jelantah bekas menggoreng ikan asin, berniat melumasi sendi-sendi Mas Broto agar macet total. Namun, saat ia mencoba membuka paksa panel belakang robot durian itu, tangannya terpeleset dan minyak jelantah itu malah tumpah mengenai stoples kerupuk udang "Cap Udang Merenung."
+
+Keesokan harinya, pelanggan pertama yang datang disambut oleh Mas Broto dengan nada yang anehnya lebih bersemangat. "Selamat pagi, entitas biologis! Hari ini adalah hari yang baik untuk... kerupuk! Kerupuk dengan aroma... nostalgia bahari yang subtil!" Robot itu kemudian menunjuk ke arah stoples dengan gerakan yang lebih luwes dari biasanya. Ternyata, lapisan tipis minyak jelantah ikan asin secara tidak sengaja memberikan pelumasan yang justru dibutuhkan oleh sendi-sendi Mas Broto yang aus, sekaligus menambah aroma 'unik' pada kerupuk kesayangannya. Upaya sabotase Bu Laksmi secara ironis malah 'menyempurnakan' sang animatronik, setidaknya dalam hal obsesi kerupuknya. Dan entah bagaimana, beberapa pelanggan bersumpah bahwa kerupuk yang sedikit berminyak itu kini terasa lebih enak, menambah lapisan misteri (dan kolesterol) pada legenda Mas Broto.
+
+Sementara itu, suara tetesan air dari keran di area cuci piring terus berlanjut. Tetes... tetes... tetes... Iramanya konstan, tidak terpengaruh oleh drama antar warung maupun nubuat mekanis. Sebuah detail kecil yang luput dari perhatian semua orang yang sibuk mencari makna di tempat yang salah.
+
+## ## Korsleting Klimaks di Tengah Aroma Mi Rebus
+
+Popularitas Mas Broto mencapai puncaknya. Orang-orang kini membawa buku catatan khusus untuk mencatat setiap bunyi *bip*, *bop*, atau kata-kata acak yang keluar dari robot itu. Beberapa akademisi dari jurusan studi budaya populer universitas terdekat bahkan mulai melakukan penelitian lapangan, mencoba memahami fenomena "Orakel Durian dari Pojok Jalan." Mereka mewawancarai Pak Sobirin, yang hanya menjawab dengan desahan dan menunjuk ke arah Mas Broto, seolah berkata, "Tanya saja sendiri pada benda itu."
+
+Namun, seperti semua hal yang berjalan terlalu baik di dunia yang absurd ini, bencana elektronik sedang mengintai. Suatu sore yang gerah, saat warung penuh sesak oleh para pencari wangsit dan penggemar mi instan, terjadi lonjakan listrik kecil di jaringan PLN lokal. Lampu-lampu berkedip sejenak. Di tengah kerumunan, Mas Broto sedang dalam proses memberikan "analisis pasar saham berbasis pergerakan awan stratus."
+
+Tiba-tiba, terdengar bunyi *zzzzttt* keras dari arah Mas Broto. Layarnya menjadi hitam pekat, lalu menampilkan serangkaian simbol aneh yang belum pernah terlihat sebelumnya – mirip hieroglif Mesir yang digambar oleh anak ayam. Asap tipis mulai mengepul dari sambungan lehernya.
+
+Panik melanda pelanggan. Beberapa berteriak, yang lain mencoba menafsirkan simbol baru itu sebagai kode rahasia pamungkas. Pak Sobirin, untuk pertama kalinya dalam ingatan banyak orang, menunjukkan ekspresi selain pasrah. Ia bergegas ke belakang warung, kembali dengan membawa seember air dari area cuci piring.
+
+"Jangan, Pak! Nanti tambah korslet!" teriak seorang mahasiswa teknik elektro yang kebetulan sedang mencoba menanyakan nomor telepon gebetannya pada Mas Broto.
+
+Tapi Pak Sobirin sudah terlanjur menyiramkan air itu ke arah Mas Broto. Dan di sinilah peran keran bocor itu menjadi krusial. Air di ember itu bukan air biasa. Karena terus menerus menampung tetesan dari keran yang sama (Tetes... tetes... tetes...), air itu entah bagaimana memiliki konsentrasi mineral aneh dan mungkin sedikit sisa sabun cuci piring yang terakumulasi selama berbulan-bulan.
+
+Saat air ajaib ini mengenai sirkuit Mas Broto yang sedang panas, tidak terjadi ledakan dahsyat seperti yang dikhawatirkan. Sebaliknya, terdengar bunyi *plop* lembut, diikuti oleh keheningan total. Asap berhenti mengepul. Layar Mas Broto mati sepenuhnya.
+
+Di tengah keheningan itu, Bu Laksmi, yang sedang mengintai dari seberang jalan, melihat kesempatannya. Ia berlari masuk, membawa magnet kulkas besar berbentuk cabai rawit, berniat mengacaukan memori internal Mas Broto untuk selamanya. Namun, ia tersandung kabel listrik yang menjuntai, dan magnet itu terbang dari tangannya, menempel dengan bunyi *klang* keras tepat di dahi logam Mas Broto.
+
+## ## Era Baru: Simfoni Tetesan dan Kerupuk Lembab
+
+Semua orang menahan napas, menunggu apa yang akan terjadi selanjutnya. Setelah beberapa saat yang terasa seperti keabadian (atau setidaknya selama waktu yang dibutuhkan untuk merebus mi instan hingga benar-benar lembek), layar Mas Broto berkedip hidup kembali. Tapi kali ini tidak ada gambar, tidak ada angka, tidak ada tapir merajut. Hanya ada satu titik hijau kecil yang berkedip-kedip.
+
+Kemudian, dari speaker internal Mas Broto, terdengar suara baru. Bukan suara mekanis datar, bukan suara statis, bukan pula lagu dangdut chipmunk. Yang terdengar adalah suara... tetesan air. Tetes... tetes... tetes... Iramanya persis sama dengan keran bocor di belakang warung.
+
+Mas Broto mulai bergerak perlahan, bukan lagi gerakan menyapa atau menunjuk kerupuk. Gerakannya kini lebih mirip tarian interpretatif yang aneh, setiap hentakan atau putaran kecilnya disinkronkan dengan irama tetesan yang keluar dari speakernya. Tetes... (gerak ke kiri)... tetes... (anggukan kepala)... tetes... (putaran lengan).
+
+Para pelanggan terdiam, bingung. Ramalan hilang, angka lotere lenyap. Yang tersisa hanyalah robot durian yang menari mengikuti irama keran bocor. Bu Laksmi, yang masih terduduk di lantai setelah tersandung, menatap dengan mulut ternganga. Upaya sabotasenya, dikombinasikan dengan air keran ajaib Pak Sobirin, telah melahirkan sesuatu yang... baru. Dan aneh. Sangat aneh.
+
+Anehnya, beberapa orang mulai menyukainya. Seorang komposer musik eksperimental yang kebetulan lewat merasa terinspirasi oleh "ritme perkusi akuatik minimalis" Mas Broto. Beberapa mahasiswa seni tari mulai datang untuk mempelajari "koreografi pasca-industri"-nya. Warung Pak Sobirin tidak lagi menjadi pusat ramalan, melainkan menjadi galeri seni pertunjukan dadakan yang paling absurd di kota itu.
+
+Pak Sobirin? Ia kembali ke desahan khasnya, meskipun sekarang ada sedikit nada kebingungan dalam desahannya. Ia hanya mengangkat bahu ketika ditanya tentang transformasi Mas Broto, lalu menunjuk ke arah stoples kerupuk udang "Cap Udang Merenung," yang kini selalu sedikit lembab karena entah mengapa Mas Broto sesekali menyemprotkan kabut air halus dari jari-jarinya seiring dengan irama tetesannya.
+
+Warung Pojok "Sumber Rejeki Tapi Agak Seret" terus berjalan, kini dengan soundtrack tetesan air permanen dan pelanggan yang lebih tertarik pada seni avant-garde daripada nomor lotere. Bu Laksmi kembali ke warungnya, bergumam tentang betapa tidak adilnya dunia persaingan warung nasi uduk. Dan Mas Broto, sang robot durian, terus menari mengikuti irama tetesan keran yang tak pernah diperbaiki itu, sebuah monumen hidup untuk absurditas nasib, korsleting sirkuit, dan kekuatan tak terduga dari keran bocor dan kerupuk udang yang sedikit basi. Narator ini pun hanya bisa menggaruk-garuk kepala, menyadari bahwa logika di persimpangan jalan ini memang lebih licin daripada lantai area cuci piring Pak Sobirin.
+
+---
+**Illustration:** "A medium shot inside a humble Indonesian corner shop (warung). In the center stands a waist-high, silver, durian-shaped animatronic robot (Mas Broto) with a small blank screen on its chest and a large chili-shaped refrigerator magnet stuck to its forehead. The robot is mid-pose in a strange, interpretive dance, with one arm raised awkwardly. From its speaker grille, subtle sound waves indicating dripping water are visible. Beside it is a large glass jar filled with prawn crackers ('Cap Udang Merenung' brand visible), looking slightly damp. In the background, the shop owner (Pak Sobirin) sighs dramatically while wiping the counter, and a few bewildered customers (an experimental musician, an art student) watch the robot with curious fascination. A leaky faucet drips rhythmically into a bucket in the corner."

@@ -1,0 +1,48 @@
+# Monumen Aspirasi Higienis
+
+## Sebuah Karya Seni yang Terlalu Efisien
+
+Kota Serba Salah, sebuah entitas geografis yang lebih dikenal karena formulir birokrasinya yang berlapis-lapis daripada pencapaian budayanya, baru saja meresmikan kebanggaan terbarunya: Monumen Kemajuan Bersama. Peresmian ini dihadiri oleh Walikota Budi Dermawan, seorang pria yang antusiasmenya hanya dilampaui oleh ketidakmampuannya memahami nuansa, dan Ir. Joko Lesmana, Kepala Dinas Tata Ruang dan Pertamanan, yang wajahnya menyiratkan keinginan mendalam untuk berada di tempat lain, mungkin di dasar sumur yang kering.
+
+Monumen itu sendiri adalah sebuah konstruksi logam yang membingungkan, tampak seperti seseorang mencoba membuat origami dari lembaran baja galvanis sambil bersin. Bentuknya abstrak, penuh sudut tajam dan lengkungan tak terduga, dan dicat dengan warna yang digambarkan dalam brosur resmi sebagai "Abu-abu Inspiratif," meskipun lebih mirip warna cucian yang terlalu lama direndam. Walikota Budi memujinya sebagai "simbol dinamis dari aspirasi kolektif kita yang tak kenal henti," sebuah kalimat yang ia ulangi tiga kali, mungkin karena lupa sudah mengatakannya.
+
+Ir. Joko, ketika diminta pendapat teknisnya, hanya bergumam tentang koefisien muai logam dan pentingnya pondasi yang kokoh, sebelum menambahkan dengan suara pelan bahwa desainnya "secara fundamental menantang hukum fisika tertentu, terutama gravitasi." Tak jauh dari situ, Profesor Arifin, sejarawan lokal yang obsesinya pada detail remeh-temeh sudah melegenda, mengeluh bahwa monumen itu sama sekali tidak merepresentasikan populasi bekicot endemik di area tersebut pada abad ke-17, sebuah kelalaian yang menurutnya "tak termaafkan."
+
+Namun, tak lama setelah pita dipotong dan pidato-pidato yang membosankan selesai, keanehan mulai terjadi. Bukan keanehan metafisik yang dramatis, melainkan jenis keanehan municipal yang membingungkan. Burung-burung merpati, yang biasanya menganggap setiap permukaan datar sebagai toilet pribadi mereka, tampak secara aktif menghindari area di sekitar monumen. Mereka terbang memutarinya dengan ekspresi yang, jika burung bisa memilikinya, akan terlihat seperti campuran antara jijik dan ketakutan primal.
+
+## Misteri Gravitasi Lokal dan Kerupuk yang Hilang
+
+Keanehan tidak berhenti pada unggas. Benda-benda kecil mulai menghilang secara misterius dari radius sekitar lima meter dari dasar monumen. Kunci motor, koin receh, bros jilbab, bahkan sebungkus kerupuk udang milik Bu Siti, penjual gado-gado yang mangkal tak jauh dari situ, lenyap tanpa jejak.
+
+Walikota Budi, dalam kebijaksanaannya yang tak terbatas, menepis laporan-laporan ini. "Ah, itu mungkin hanya sumbangan spontan warga untuk kemajuan kota," katanya ceria. "Atau mungkin anomali gravitasi minor, biasa terjadi di kota-kota yang sedang berkembang pesat seperti kita." Ketika didesak lebih lanjut, ia menyalahkan "oknum tidak bertanggung jawab" atau "tren seni interaktif yang belum sepenuhnya saya pahami."
+
+Ir. Joko ditugaskan untuk melakukan investigasi teknis. Laporan-laporannya menjadi semakin putus asa, dipenuhi diagram-diagram rumit yang menunjukkan vektor gaya tak dikenal dan pembacaan medan magnet yang "tidak konsisten dengan spesifikasi baut standar ISO 9001." Ia mulai mencurigai adanya instalasi listrik yang salah, atau mungkin semacam "resonansi harmonik struktural yang tidak terduga" yang disebabkan oleh sudut-sudut monumen yang terlalu lancip.
+
+Di tengah kebingungan ini, Profesor Arifin, sambil meneliti arsip kota untuk mencari bukti keberadaan spesies lumut langka di lokasi monumen, menemukan sebuah peraturan daerah kuno dari awal abad ke-20. Peraturan tersebut, yang ditulis dalam gaya bahasa birokrasi yang berbunga-bunga, menyebutkan tentang "perlunya mencegah kelinglungan yang tidak produktif di sekitar bangunan publik" melalui penerapan "mekanisme peneguhan negatif yang subtil dan berkesinambungan." Profesor Arifin awalnya mengira ini merujuk pada desain bangku taman yang sengaja dibuat tidak nyaman, sebuah teori yang ia sampaikan dengan penuh semangat kepada siapa saja yang mau (atau tidak mau) mendengarkan. Detail ini, bagaimanapun, tenggelam dalam kebisingan administratif kota.
+
+Sementara itu, insiden terus bertambah. Seorang pemain sirkus amatir yang sedang berlatih sepeda roda satu di dekat monumen tiba-tiba kehilangan keseimbangan secara spektakuler. Gerobak gado-gado Bu Siti ditemukan bergeser sekitar tiga puluh sentimeter ke kiri suatu pagi, dengan separuh persediaan lontongnya raib. Warga mulai menjuluki monumen itu "Monumen Penyedot Barang," dan beberapa bahkan mulai melempar koin ke arahnya, berharap mendapat keberuntungan (atau setidaknya agar koin mereka tidak ikut tersedot).
+
+## Ketika Peraturan Menjadi Terlalu Literal
+
+Ir. Joko, kini di ambang gangguan saraf akibat tekanan dari walikota, publik, dan hukum fisika itu sendiri, memutuskan untuk melakukan inspeksi terakhir yang lebih invasif. Berbekal meteran laser, obeng sonik (yang sebenarnya hanya obeng biasa yang ia getarkan sambil bersenandung), dan firasat buruk, ia mendekati monumen pada suatu dini hari yang berkabut. Sambil mencoba mengukur "koefisien ketajaman" salah satu sudut yang paling agresif, tangannya secara tidak sengaja menekan sebuah panel logam yang tampak menyatu sempurna dengan permukaan monumen.
+
+Panel itu mendesis terbuka, bukan dengan suara teknologi canggih, melainkan lebih seperti engsel pintu gudang yang sudah lama tidak diminyaki. Di dalamnya, bukan rangkaian kabel rumit atau medan gaya misterius yang ia harapkan. Melainkan sebuah sistem yang tampak dirancang oleh insinyur gila yang juga penggemar berat mesin Rube Goldberg: serangkaian tuas berkarat, pegas besar yang tampak kelelahan, dan, yang paling mencengangkan, sebuah pipa fleksibel raksasa berdiameter sekitar dua puluh sentimeter yang ujungnya berbentuk nosel penyedot debu industrial. Pipa itu mengarah ke bawah tanah, terhubung langsung, seperti yang kemudian dikonfirmasi oleh denah asli yang ditemukan terkubur di arsip kota, ke sistem pembuangan sampah terpadu kota.
+
+Di sebelah mekanisme itu, tergantung sebuah plakat kuningan kecil yang kusam, bertuliskan: "Implementasi Perda No. 17/1908 tentang Pengurangan Kelinglungan Publik. Disetujui oleh Sub-Komite Kebersihan dan Ketertiban Umum."
+
+Kebenaran menghantam Ir. Joko seperti sekarung bata basah. Monumen itu bukanlah karya seni. Itu bahkan bukan kecelakaan desain. Itu adalah jebakan. Sebuah perangkap yang dirancang dengan kejeniusan birokratis yang menakutkan, berdasarkan interpretasi *super literal* dari peraturan daerah berusia seabad oleh sebuah komite yang tampaknya lebih peduli pada kebersihan trotoar daripada estetika atau keselamatan publik. Benda-benda itu tidak hilang secara misterius; mereka secara aktif *dibersihkan* oleh monumen itu sendiri, yang berfungsi sebagai alat anti-nongkrong paling pasif-agresif (atau mungkin aktif-agresif) dalam sejarah perencanaan kota. "Kemajuan Bersama" rupanya berarti kemajuan menuju trotoar yang lebih bersih, entah Anda suka atau tidak.
+
+## Dampak Ikutan Seni Kebersihan Publik
+
+Penemuan ini menimbulkan kehebohan moderat di Kota Serba Salah. Walikota Budi, setelah sedikit terkejut, dengan cepat mencoba memutarbalikkan fakta. "Ini adalah bukti inovasi kota kita!" serunya dalam konferensi pers dadakan. "Sebuah instalasi seni publik yang membersihkan dirinya sendiri! Revolusioner!" Ia bahkan mengusulkan agar teknologi ini dipatenkan.
+
+Ir. Joko Lesmana, beberapa hari kemudian, secara diam-diam mengajukan permohonan pensiun dini, dengan alasan "perbedaan pandangan fundamental mengenai penerapan hukum Newton dalam konteks ruang publik" dan "kelelahan struktural pribadi."
+
+Profesor Arifin sangat gembira. Teorinya tentang peraturan daerah kuno terbukti benar, meskipun dengan cara yang jauh lebih aneh dari yang ia bayangkan. Ia segera memulai kampanye untuk mendeklarasikan monumen tersebut sebagai "Cagar Budaya Absurditas Birokrasi," lengkap dengan usulan tur berpemandu yang menjelaskan mekanisme penyedotan.
+
+Bu Siti, setelah melakukan pencarian di pusat daur ulang kota, berhasil menemukan kembali beberapa kaleng kerupuknya yang penyok, bersama dengan koleksi aneh berupa tiga kucing yang tampak bingung, sebuah sepatu bot sebelah kiri, dan sejumlah besar tutup botol limun. Ia memutuskan untuk memindahkan lapak gado-gadonya ke sisi jalan yang lain, di luar jangkauan "aspirasi higienis" monumen.
+
+Monumen Kemajuan Bersama, atau "Perangkap Kebersihan" sebagaimana ia lebih dikenal sekarang, tetap berdiri. Ia menjadi semacam objek wisata yang aneh, menarik pengunjung yang ingin menguji apakah monumen itu akan menyedot topi atau kacamata hitam mereka. Dewan Kota, dalam rapat berikutnya, mengesahkan peraturan baru yang secara spesifik melarang monumen-monumen masa depan untuk dilengkapi dengan fungsi penyedot debu berkekuatan industri. Kehidupan di Kota Serba Salah pun kembali normal, atau setidaknya, senormal mungkin bagi sebuah kota yang memiliki monumen yang secara aktif mencoba membersihkan warganya.
+
+---
+**Illustration:** "A bizarre, angular, grey metal monument in a dull town square. At its base, a large vacuum cleaner nozzle is visibly sucking up small objects like coins, a dropped ice cream cone, and a single sock, while pigeons nervously fly in circles high above it. A confused-looking mayor in a suit gestures proudly at the monument, while a weary engineer nearby facepalms, holding a blueprint showing a ridiculously complex system of levers connected to the vacuum nozzle. A historian excitedly points at an old scroll labelled 'Perda No. 17/1908'."

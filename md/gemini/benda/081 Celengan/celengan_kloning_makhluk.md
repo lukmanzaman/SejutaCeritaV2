@@ -1,0 +1,40 @@
+# Koin Kericuhan Makhluk Tabungan
+
+## Obsesi Auditorial Seorang Pria dan Celengan Babinya
+
+Barnaby Putterman adalah pria yang hidupnya dikendalikan oleh sebuah keinginan sederhana namun absolut: mendengar bunyi 'cring' merdu sebuah koin yang jatuh ke dalam perut keramik Sir Reginald. Sir Reginald bukanlah bangsawan Inggris atau ksatria berkuda; ia adalah celengan babi berwarna merah jambu pudar dengan senyum permanen yang agak mencurigakan, seolah tahu lebih banyak tentang keuangan Barnaby daripada Barnaby sendiri. Masalahnya, Barnaby tidak peduli dengan nilai moneter koin tersebut. Ia hanya terobsesi pada simfoni kecil yang tercipta saat logam bertemu keramik – sebuah candu auditorial yang aneh. Sayangnya, sumber daya koin receh di kantong Barnaby mulai mengering secepat antusiasme penonton seminar motivasi di hari ketiga. Bekerja? Ide itu terasa sama menariknya dengan menjilat amplop berisi tagihan pajak. Barnaby butuh solusi. Solusi yang tidak melibatkan keringat atau interaksi sosial yang tidak perlu.
+
+Setelah menghabiskan malam yang panjang ditemani secangkir kopi instan dan artikel daring berjudul "10 Cara Mudah Menjadi Ilmuwan Rumahan (Hasil Mungkin Bervariasi)", Barnaby mendapatkan pencerahan. Atau setidaknya, sesuatu yang mendekati pencerahan jika pencerahan itu melibatkan bau bahan kimia murah dan potensi ledakan kecil di gudang. Idenya brilian sekaligus benar-benar tolol: mengkloning makhluk yang secara alami tertarik pada benda-benda berkilau. Logikanya sederhana (bagi Barnaby): jika ada makhluk yang suka mengumpulkan pernak-pernik logam, mereka bisa dipekerjakan (tanpa upah, tentu saja) untuk mengisi Sir Reginald.
+
+## Eksperimen Gudang dan Kelahiran Klip
+
+Pilihan jatuh pada *Scarabaeus Metallicus Nuginiensis*, atau setidaknya itulah nama Latin bombastis yang Barnaby karang untuk sejenis kumbang penggali tanah yang menurut legenda urban (yang mungkin hanya ada di kepala Barnaby) memiliki ketertarikan fatal pada kilauan logam. Gudang belakang rumahnya, yang sebelumnya hanya berisi jaring laba-laba ambisius dan perkakas yang dilupakan fungsinya, kini berubah menjadi laboratorium darurat. Suara mendesis, gelegak aneh, dan aroma yang merupakan persilangan antara kaus kaki pemain sepak bola setelah pertandingan final dan pupuk kompos yang terlalu matang, mulai menguar, membuat Nyonya Periwinkle di seberang jalan berspekulasi bahwa Barnaby sedang mencoba membuat keju terkuat di dunia atau beternak musang ilegal.
+
+Eksperimen pertama, setelah beberapa kali kegagalan yang hanya menghasilkan gumpalan lendir berwarna ungu yang berkedut sedikit, akhirnya membuahkan hasil. Bukan kumbang kecil penggali tanah, melainkan monster seukuran bola voli dengan antena yang bergerak-gerak gelisah. Kesalahan dosis serum pertumbuhan, Barnaby menduga sambil menatap ciptaannya dengan campuran antara bangga dan ngeri. Makhluk itu diberi nama Klip, karena suara 'klip-klip' yang dihasilkannya saat berjalan dengan enam kakinya yang kikuk di lantai beton gudang.
+
+Harapan Barnaby agar Klip mulai menyeret koin-koin hilang dari bawah sofa pupus seketika. Klip ternyata memiliki selera yang lebih spesifik: tutup botol soda. Dalam semalam, gudang Barnaby berubah menjadi kuil pemujaan tutup botol. Berbagai merek, warna, dan tingkat kekusutan menumpuk di sudut-sudut, sementara Sir Reginald tetap kosong melompong, senyumnya kini terasa mengejek.
+
+## Regu Pengumpul Receh dan Eskalasi Kekacauan
+
+Barnaby, yang tidak mudah menyerah (terutama jika menyangkut obsesi anehnya), beralih ke rencana B. Jika kumbang tak berhasil, mungkin mamalia bisa? Pilihannya jatuh pada *Rattus Norvegicus*, alias tikus got biasa. Teorinya: tikus adalah pemulung ulung, pasti jago menemukan barang hilang, termasuk koin. Dengan sedikit modifikasi genetik amatir (melibatkan kabel jumper, baterai bekas, dan sesuatu yang tampak seperti saringan teh), Barnaby mencoba menanamkan "insting koin" pada DNA tikus.
+
+Hasilnya adalah "Regu Pengumpul Receh": sekawanan tikus abu-abu hiperaktif dengan mata merah menyala yang bergerak secepat rumor di kantor. Dan mereka berhasil! Mereka mulai membawa koin. Koin-koin kecil berjatuhan ke dalam Sir Reginald, menghasilkan suara 'cring' surgawi yang membuat Barnaby menitikkan air mata haru. Namun, "insting koin" itu rupanya sedikit terlalu luas. Tikus-tikus itu juga membawa kembali: sendok perak Nyonya Periwinkle, kunci mobil Pak Broto di sebelah, pin dasi emas (imitasi) milik seorang salesman asuransi yang pernah berkunjung dua tahun lalu, dan sepasang anting-anting mutiara yang sangat mirip dengan milik Nyonya Periwinkle yang baru saja hilang. Suara 'cring' kini bercampur dengan suara 'kling', 'klang', dan 'aduh-barang-siapa-lagi-ini'. Gudang Barnaby bukan lagi laboratorium, melainkan sarang penadah barang curian skala kecil yang dijalankan oleh hewan pengerat.
+
+## Konfrontasi dan Epifani Tutup Botol
+
+Masalah mencapai puncaknya ketika Nyonya Periwinkle, dengan wajah merah padam karena kesal dan curiga, berdiri di depan pintu rumah Barnaby. "Barnaby Putterman," desisnya, matanya menyipit menatap gudang yang kini mengeluarkan suara decitan dan keributan mencurigakan. "Anting-anting mutiara pusaka saya hilang! Dan saya dengar suara-suara aneh dari properti Anda!"
+
+Tepat saat Barnaby mencoba merangkai kalimat penyangkalan yang meyakinkan (sesuatu tentang "instalasi seni suara eksperimental"), seekor anggota Regu Pengumpul Receh berlari keluar dari bawah pintu gudang, dengan bangga menyeret kunci mobil Nyonya Periwinkle di mulutnya. Keheningan yang canggung menyelimuti suasana, hanya dipecahkan oleh decitan panik si tikus saat menyadari kesalahannya.
+
+Di tengah kekacauan itulah Barnaby mendengar sesuatu yang lain dari dalam gudang. Bukan decitan tikus, bukan desisan kimia. Tapi suara 'cring... cring...' yang familier. Dia menerobos masuk, melewati Nyonya Periwinkle yang membeku kaget. Di sudut gudang, Klip si kumbang raksasa sedang iseng menjatuhkan tutup-tutup botol soda ke dalam sebuah kaleng cat bekas yang kosong. Setiap kali tutup botol itu mengenai dasar kaleng, bunyinya... hampir persis seperti koin yang masuk ke dalam Sir Reginald.
+
+Sebuah epifani menghantam Barnaby sekeras palu godam (yang kebetulan tergeletak di dekatnya). Dia tidak butuh koin asli! Dia hanya butuh *suaranya*! Seluruh usaha kloning, kekacauan tikus, risiko dilaporkan ke pihak berwenang karena menciptakan ekosistem mini barang curian – semuanya sia-sia! Solusinya adalah Klip dan kaleng cat bekasnya.
+
+## Resolusi Rekaman dan Kedamaian Semu
+
+Regu Pengumpul Receh segera "dipensiunkan dini". Barnaby mengumpulkan mereka dalam sebuah kotak kardus besar (yang sebelumnya berisi peralatan kloning), membawa mereka ke taman kota terjauh, dan melepaskan mereka dengan harapan mereka akan memulai peradaban tikus baru yang terobsesi pada barang mengkilap, jauh dari rumahnya. Barang-barang curian dikembalikan secara anonim pada malam hari.
+
+Kini, Barnaby Putterman duduk tenang di ruang tamunya. Di sebelahnya, Sir Reginald tersenyum puas. Dari sebuah pemutar kaset tua (bukti lain keengganan Barnaby pada teknologi modern), terdengar rekaman berulang-ulang: 'cring... cring... cring...' – suara tutup botol soda yang jatuh ke dalam kaleng cat, direkam dengan susah payah dari gudang. Kedamaian auditorial akhirnya tercapai. Gudangnya memang masih penuh tutup botol dan berbau samar seperti kaus kaki dan pupuk, tapi setidaknya, tidak ada lagi tikus yang membawa pulang kunci mobil tetangga. Untuk saat ini.
+
+---
+**Illustration:** "A slightly frazzled middle-aged man, Barnaby Putterman, blissfully listening with headphones to an old tape recorder playing next to a smug-looking pink piggy bank, Sir Reginald. In the background, slightly out of focus through a doorway, is a messy shed where a giant, volleyball-sized beetle, Klip, is comically dropping bottle caps into an old paint can. The overall style is quirky, slightly absurd, and reminiscent of vintage cartoons."

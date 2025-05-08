@@ -1,0 +1,48 @@
+# Ubin Ketujuh Dari Kiri Dan Misteri Cangkir Abadi
+
+## Tentang Sebuah Gedung dan Keabadian yang Dipertanyakan
+
+Gedung Serba Guna Abadi, sebuah nama yang menyiratkan ketahanan struktural dan mungkin sedikit kebosanan permanen, berdiri tegak di tengah kota. Tegak adalah istilah relatif; beberapa arsitek yang lebih kritis mungkin akan menggunakan kata "miring secara mengkhawatirkan". Gedung ini bukanlah monumen keindahan arsitektur, melainkan sebuah tugu peringatan bagi efisiensi biaya dan keputusan desain yang dibuat pada suatu Selasa sore yang sangat membosankan di akhir tahun 70-an. Di dalam gedung inilah Barnaby Kliwondari mengabdikan hari-harinya, atau setidaknya sebagian besar jam kerjanya, sebagai Teknisi Pemeliharaan Junior Tingkat Tiga (Sub-spesialisasi Permukaan Horizontal).
+
+Barnaby bukanlah tipe orang yang Anda undang ke pesta jika Anda menginginkan suasana meriah. Antusiasmenya terbatas pada dua hal: integritas struktural lantai bangunan dan teka-teki silang di koran sore (yang selalu ia selesaikan dengan pensil 2B yang diraut sempurna). Saat ini, fokus utamanya tertuju pada ubin lantai keramik berwarna krem pucat di lantai tiga, tepat di depan pintu departemen akuntansi. Bukan sembarang ubin, tetapi ubin spesifik yang tercatat dalam sistem inventarisasi pemeliharaan sebagai Ubin G-7.
+
+Ubin G-7, selama beberapa minggu terakhir, telah menunjukkan perilaku yang sangat tidak kooperatif. Ia mengeluarkan bunyi 'krek' yang samar setiap kali seseorang dengan berat badan di atas rata-rata (definisi 'rata-rata' di Gedung Serba Guna Abadi tampaknya terus meningkat seiring dengan popularitas donat kantin) melewatinya. Lebih mengkhawatirkan lagi, Barnaby, dengan mata terlatihnya yang mampu mendeteksi penyimpangan milimetrik, yakin bahwa Ubin G-7 telah sedikit amblas. Hanya sedikit, memang, tetapi cukup untuk mengganggu ketenangan pikiran Barnaby yang rapuh.
+
+## Munculnya Ancaman Plastik Sekali Pakai
+
+Bersamaan dengan kegelisahan Barnaby mengenai Ubin G-7, fenomena baru melanda Gedung Serba Guna Abadi: invasi "Cangkir Kopi Instan UltraDurabel™ - Sekali Pakai Tapi Tahan Lama!". Cangkir-cangkir ini, terbuat dari polimer misterius berwarna oranye terang yang tampak terlalu ceria untuk lingkungan kantor, tiba-tiba muncul di setiap sudut, dari pantry hingga meja rapat. Slogan pemasarannya menjanjikan pengalaman minum sekali pakai yang revolusioner, dengan klaim bahwa cangkir tersebut "hampir tidak bisa pecah" dan "ramah lingkungan karena... oranye?".
+
+Ibu Retno, kepala departemen akuntansi yang terkenal pragmatis dan memiliki kecintaan mendalam pada efisiensi (dan kopi kental), adalah salah satu pendukung awal cangkir baru ini. "Lihat, Barnaby," katanya suatu pagi, sambil mengangkat salah satu cangkir oranye dengan bangga. "Praktis! Tidak perlu mencuci. Dan katanya tahan banting!" Untuk mendemonstrasikan, ia dengan santai menjatuhkan cangkir itu ke lantai. Cangkir itu tidak pecah. Ia malah memantul sekali, dua kali, sebelum akhirnya mendarat dengan bunyi 'plok' yang aneh dan mulai mengeluarkan dengungan statis yang samar.
+
+"Nah, kan?" kata Ibu Retno, mengabaikan dengungan itu. "Sedikit aneh, tapi tidak pecah. Sekarang, bisakah Anda berhenti mengkhawatirkan ubin kecil itu dan fokus pada sesuatu yang penting, seperti mengapa mesin faksimile kita masih berbau seperti keju panggang?"
+
+Barnaby hanya bisa menatap ngeri pada cangkir yang berdengung itu, lalu kembali ke Ubin G-7 yang tampak semakin murung. Ia memiliki firasat buruk, jenis firasat yang biasanya muncul sebelum pipa air utama pecah atau lift memutuskan untuk bermain petak umpet di antara lantai.
+
+## Birokrasi, Statis, dan Investigasi Tengah Malam
+
+Upaya Barnaby untuk meyakinkan manajemen tentang potensi bahaya Ubin G-7 menemui jalan buntu birokrasi yang khas Gedung Serba Guna Abadi. Pak Suryo, Manajer Fasilitas yang rambutnya tampak diatur menggunakan semen dan prinsip-prinsip manajemen abad ke-19, hanya memberinya formulir baru: "Laporan Observasi Properti Lantai Non-Vertikal - Formulir 7B/Sub-bagian Ubin Mencurigakan". Formulir itu terdiri dari dua belas halaman pertanyaan yang semakin absurd, termasuk diagram yang meminta Barnaby menggambar "ekspresi emosional ubin" dan sebuah bagian yang menanyakan apakah ubin tersebut "pernah menunjukkan kecenderungan filosofis".
+
+Sementara itu, Cangkir Kopi Instan UltraDurabel™ mulai menunjukkan sifat aslinya. Klaim "hampir tidak bisa pecah" ternyata sangat optimis. Cangkir-cangkir itu memang tidak pecah berkeping-keping, tetapi cenderung retak dengan cara yang sangat tidak terduga, seringkali tepat saat diisi dengan cairan panas. Lebih buruk lagi, dengungan statis yang awalnya samar kini menjadi masalah nyata. Orang-orang mulai mengeluhkan sengatan listrik kecil saat menyentuh gagang pintu logam setelah memegang cangkir, rambut mereka berdiri tegak tanpa alasan jelas, dan beberapa klip kertas dilaporkan melayang secara spontan di sekitar tempat sampah yang penuh dengan cangkir oranye bekas. Ini menjadi pengalih perhatian yang sempurna; semua orang menyalahkan listrik statis aneh dari cangkir untuk setiap masalah kecil di kantor, mulai dari komputer yang macet hingga hilangnya stapler secara misterius. Ubin G-7 yang malang terlupakan.
+
+Kecuali oleh Barnaby. Didorong oleh campuran dedikasi profesional dan keyakinan bahwa dunia akan runtuh jika satu ubin saja tidak rata, ia memutuskan untuk mengambil tindakan drastis. Suatu malam, berbekal senter, linggis kecil (yang ia sebut sebagai "alat persuasi ubin"), dan sebatang cokelat untuk keberanian, ia menyelinap kembali ke lantai tiga.
+
+Dengan hati-hati, Barnaby mulai menyelidiki Ubin G-7. Bunyi 'krek' itu lebih jelas sekarang. Dengan sedikit usaha menggunakan linggisnya, ubin itu terangkat. Di bawahnya bukanlah fondasi beton yang diharapkan Barnaby, melainkan sebuah rongga kecil yang gelap. Dan di dalam rongga itu... bukanlah harta karun terpendam atau portal ke dimensi lain (untungnya, karena itu akan melanggar klausul kontrak kerjanya tentang "aktivitas antar-dimensi tanpa izin tertulis"), melainkan sesuatu yang jauh lebih aneh.
+
+Rongga itu penuh sesak dengan ratusan, mungkin ribuan, cangkir kopi sekali pakai. Tapi bukan Cangkir Kopi Instan UltraDurabel™ berwarna oranye terang yang sedang mengganggu kantor. Cangkir-cangkir ini berwarna biru tua yang menenangkan, terasa kokoh di tangan, dan sama sekali tidak mengeluarkan dengungan statis. Di tumpukan cangkir itu, terselip sebuah catatan tulisan tangan yang sudah pudar di atas kertas memo dengan logo perusahaan lama: "Proyek Cangkir Abadi - Prototipe Final. JAUHKAN DARI VERSI ORANYE MURAH ITU! - A.P."
+
+## Penjelasan yang Tidak Memuaskan dan Formulir Baru
+
+A.P. adalah inisial Albinus Prakoso, pendiri asli Gedung Serba Guna Abadi, seorang industrialis eksentrik yang menghilang secara misterius dua dekade lalu (rumor mengatakan ia mencoba membangun lift pribadi bertenaga hamster). Ternyata, Prakoso tidak hanya membangun gedung; ia juga seorang penemu frustrasi yang terobsesi menciptakan cangkir sekali pakai yang sempurna. Prototipe biru tua di bawah Ubin G-7 adalah mahakaryanya. Versi oranye yang sekarang mengganggu kantor adalah versi murah dan cacat yang entah bagaimana berhasil diproduksi setelah ia menghilang.
+
+Ubin G-7 mulai amblas bukan karena usia atau kelemahan struktural, tetapi karena medan statis kolektif dari ribuan Cangkir Kopi Instan UltraDurabel™ oranye yang cacat di seluruh gedung berinteraksi secara aneh dengan energi laten dari prototipe biru yang tersembunyi di bawahnya, menciptakan resonansi subsonik yang perlahan-lahan menggerogoti perekat ubin. Itu adalah penjelasan yang sangat tidak masuk akal, tetapi di Gedung Serba Guna Abadi, ketidakmasukakalan seringkali merupakan satu-satunya penjelasan yang tersedia.
+
+Barnaby, dengan perasaan campur aduk antara kemenangan dan kelelahan, melaporkan temuannya keesokan paginya. Reaksinya? Dapat ditebak.
+
+Ibu Retno lebih tertarik pada mengapa Barnaby berada di kantor selarut malam daripada penemuan cangkir revolusioner. "Anda tahu ada peraturan tentang jam kerja, Barnaby," katanya, sambil menyeruput kopi dari cangkir oranye yang sedikit retak.
+
+Pak Suryo, setelah mendengarkan penjelasan Barnaby dengan ekspresi kosong, hanya mengangguk perlahan. "Menarik," katanya. "Sangat menarik. Anda harus mendokumentasikan ini, tentu saja. Saya punya formulir yang tepat untuk itu." Ia mengeluarkan selembar kertas baru. "Formulir Penemuan Benda Asing di Bawah Permukaan Lantai Non-Karpet - Lampiran 12C/Sektor G."
+
+Dan begitulah, misteri Ubin G-7 dan Cangkir Kopi Instan UltraDurabel™ berakhir, bukan dengan ledakan, tetapi dengan penyerahan formulir baru. Ubin G-7 untuk sementara ditutup dengan lakban industri berwarna perak ("solusi pemeliharaan semi-permanen," menurut Pak Suryo). Cangkir-cangkir oranye terus menimbulkan malapetaka statis kecil di seluruh gedung. Dan Barnaby Kliwondari kembali ke mejanya, menatap Ubin H-12 yang tampak sedikit miring, sambil bertanya-tanya apakah ia punya cukup pensil 2B untuk formulir berikutnya.
+
+---
+**Illustration:** "A slightly panicked man in a maintenance uniform (Barnaby) lifting a floor tile in a drab office corridor, revealing a hidden cavity overflowing with hundreds of old, sturdy-looking blue disposable cups. In the background, a stern-looking office manager (Pak Suryo) hands him a ridiculously long form, while a woman (Ibu Retno) nonchalantly sips coffee from a crackling orange disposable cup that emits tiny static sparks, oblivious to the discovery."

@@ -1,0 +1,48 @@
+# Logaritma Kayu dan Mimpi Runcing Profesor Purnomo
+
+## Tentang Malam yang Berderit dan Ambisi yang Terlalu Tajam
+
+Agus Salim, seorang pria yang nasibnya tampaknya selalu bersekongkol untuk menempatkannya di tempat-tempat yang paling tidak masuk akal pada jam-jam yang paling tidak manusiawi, mendapati dirinya menjadi penjaga malam di Museum Alat Tulis Antik dan Mesin Hitung Kuno "Presisi Masa Lalu". Nama museum itu sendiri sudah cukup ironis, mengingat sebagian besar koleksinya tampak lebih mungkin menyebabkan tetanus daripada presisi. Pekerjaan ini ia dapatkan setelah karir sebelumnya sebagai penguji rasa biskuit untuk kucing berakhir secara dramatis karena insiden yang melibatkan seekor Persia pemarah dan alergi Agus terhadap bulu (atau mungkin terhadap biskuitnya, Agus tidak yakin).
+
+Museum ini, sebuah bangunan tua yang berderit lebih sering daripada politisi yang sedang berjanji, menyimpan koleksi yang, terus terang saja, membingungkan. Ada pulpen yang bocor secara strategis, penghapus yang lebih efektif menyebarkan grafit daripada menghilangkannya, dan bintang utama koleksinya: Mesin Analitik Purnomo Mark II. Ini adalah monstrositas mekanis dari kuningan, roda gigi, dan tuas, yang konon merupakan interpretasi ulang (baca: mimpi demam yang diwujudkan) dari Mesin Babbage oleh pendiri museum, Profesor Almarhum Purnomo Wicaksono. Profesor ini dikenal karena dua hal: kecintaannya pada alat tulis dan keyakinannya bahwa alam semesta dapat dijelaskan melalui persamaan diferensial yang melibatkan kekerasan optimal saat menekan tombol mesin tik.
+
+Masalahnya, Mesin Analitik Purnomo Mark II ini, menurut plakat kuningan kecil di sebelahnya, "Secara Teoritis Mampu Menghitung Apapun, Namun Secara Praktis Lebih Sering Macet". Dan memang benar. Mesin itu tidak pernah benar-benar berfungsi. Namun, setiap malam, tepat pukul 3:17 dini hari, mesin itu mengeluarkan suara-suara aneh. Bukan sekadar derit logam tua, tapi serangkaian klik, kertak, dan desisan berirama yang terdengar mencurigakan seperti... sedang berpikir? Atau mungkin hanya konstipasi mekanis yang parah. Agus lebih condong pada teori kedua.
+
+## Misteri Rautan Pensil yang Berkilau Aneh
+
+Suatu malam, saat sedang melakukan patroli rutin yang membosankan (yang sebagian besar melibatkan usahanya untuk tidak tertidur sambil berdiri dan secara tidak sengaja mengaktifkan alarm kebakaran dengan dengkurannya), Agus mendengar suara baru dari arah Mesin Purnomo. Bukan klik atau kertak biasa, tapi suara *zzzzrrriiit* lembut yang diikuti bunyi *plink* kecil. Penasaran, ia mendekat. Di bawah salah satu corong keluaran mesin – yang biasanya hanya mengeluarkan debu dan laba-laba – tergeletak secarik kertas kecil. Isinya? Serangkaian angka: `7.42 | 19.01 | 33.87`. Tidak ada penjelasan, tidak ada konteks. Hanya angka. Agus mengangkat bahu, menganggapnya sebagai sampah mekanis, dan memasukkannya ke saku seragamnya yang sudah penuh dengan bungkus permen kopi dan remah-remah keripik singkong.
+
+Namun, keanehan tidak berhenti di situ. Di sudut lain museum, di dalam sebuah etalase kaca yang terkunci rapat, terdapat sebuah rautan pensil antik. Bukan rautan plastik murahan yang Anda temukan di meja kantor, tapi sebuah mahakarya kecil dari perak dan kayu eboni, dengan mekanisme engkol yang rumit dan bilah baja yang tampak lebih tajam dari lidah kritikus makanan. Namanya "Le Taille-Crayon Parfait" (Si Rautan Sempurna), juga peninggalan Profesor Purnomo. Yang aneh adalah, setiap pagi, Agus memperhatikan bahwa rautan itu berkilau lebih terang dari hari sebelumnya. Dan yang lebih aneh lagi, selalu ada tumpukan kecil serutan kayu dan grafit yang rapi di dasar etalase, padahal tidak ada seorang pun – setidaknya tidak ada yang *hidup* dan memiliki kunci – yang menyentuhnya di malam hari.
+
+"Mungkin tikus," gumam Budi, rekan sesama penjaga malam yang filosofinya tentang keamanan adalah "jika tidak meledak atau mencuri dompetmu, mungkin tidak apa-apa." Budi adalah tipe pria yang bisa tidur melewati invasi alien jika alien tersebut cukup sopan untuk tidak membunyikan bel pintu. Agus ragu. Tikus mungkin bisa menggerogoti kabel, tapi meraut pensil dengan presisi seperti itu? Itu membutuhkan tingkat dedikasi dan keterampilan motorik halus yang jarang ditemukan pada hewan pengerat, bahkan yang paling ambisius sekalipun.
+
+## Jejak Profesor Gila dan Obsesi Runcing
+
+Didorong oleh rasa ingin tahu yang mengalahkan rasa kantuknya (sebuah prestasi langka), Agus mulai melakukan penyelidikan kecil-kecilan. Ia menemukan catatan harian Profesor Purnomo yang terselip di antara buku manual mesin jahit tua di ruang arsip (logika penempatan arsip di museum ini sama membingungkannya dengan mesin hitungnya). Catatan itu dipenuhi dengan diagram-diagram rumit, persamaan yang tampak seperti coretan anak kecil yang terlalu banyak minum kopi, dan obsesi yang mengganggu terhadap... ujung pensil.
+
+Ternyata, Profesor Purnomo tidak membangun Mesin Analitik Mark II untuk menghitung lintasan komet atau memprediksi pasar saham. Tidak, ambisinya jauh lebih... spesifik. Profesor percaya bahwa kunci pencerahan manusia, gerbang menuju pemikiran jernih dan kreativitas tanpa batas, terletak pada sudut keruncingan ujung pensil yang sempurna. Bukan 23 derajat, bukan 23.5, tapi sudut presisi yang hanya bisa ditentukan melalui perhitungan mekanis yang sangat kompleks. Mesin Analitik Purnomo Mark II, pada kenyataannya, adalah sebuah "Kalkulator Sudut Keruncingan Pensil Optimal".
+
+Angka-angka yang dikeluarkan mesin itu (`7.42 | 19.01 | 33.87`) bukanlah sampah. Itu adalah instruksi presisi untuk "Le Taille-Crayon Parfait". Angka pertama adalah tekanan bilah (dalam satuan Purnomo-Pascal yang dia ciptakan sendiri), angka kedua adalah sudut putaran engkol (dalam radian, tentu saja), dan angka ketiga adalah tingkat kelembaban udara optimal untuk kayu pensil (karena profesor adalah seorang perfeksionis gila). Dan rautan pensil itu? Itu bukan sekadar pajangan antik. Itu adalah prototipe rautan otomatis pertama di dunia, yang ditenagai oleh mekanisme jam tersembunyi dan dirancang untuk menerima instruksi dari Mesin Analitik, lalu secara mandiri... meraut pensil tak kasat mata sebagai uji coba setiap malam. Serutan di dasar etalase adalah buktinya.
+
+"Jadi," Agus bergumam pada dirinya sendiri, menatap kedua benda aneh itu bergantian, "mesin hitung raksasa ini ada hanya untuk memberi tahu rautan pensil bagaimana cara meraut pensil imajiner dengan sempurna? Profesor Purnomo benar-benar... punya banyak waktu luang."
+
+## Klimaks Mekanis dan Epilog Debu Grafit
+
+Malam berikutnya, didorong oleh kombinasi antara kebosanan, kafein, dan keinginan irasional untuk melihat apakah semua ini benar-benar nyata, Agus mencoba "berinteraksi" dengan sistem tersebut. Ia menemukan slot kecil di sisi Mesin Analitik yang tampak seukuran pensil standar HB. Dengan gemetar, ia memasukkan pensil murah yang biasa ia gunakan untuk mengisi teka-teki silang koran kemarin.
+
+Kesalahan besar.
+
+Memasukkan pensil nyata ke dalam sistem yang dirancang untuk pensil hipotetis ternyata memicu semacam loop umpan balik paradoksikal. Mesin Analitik Purnomo Mark II menjadi hidup dengan suara gemuruh roda gigi yang memprotes. Lampu-lampu kecil di panelnya berkedip-kedip liar. Corong keluarannya mulai memuntahkan ratusan lembar kertas berisi angka-angka instruksi yang semakin tidak masuk akal (`99.99 | -3.14 | Warna Biru Langit!`). Di seberang ruangan, "Le Taille-Crayon Parfait" mulai bergetar hebat di dalam etalasenya. Engkolnya berputar dengan kecepatan kabur, bilahnya bergerak naik turun seperti piston mesin uap mini, dan percikan api kecil mulai beterbangan dari mekanismenya. Etalase kaca mulai retak. Bau ozon dan kayu cedar yang terbakar memenuhi udara.
+
+"Oke, mungkin ini bukan ide terbaik," pikir Agus sambil perlahan mundur, mencari tombol darurat yang kemungkinan besar tidak pernah dipasang oleh Profesor Purnomo karena dianggap "tidak elegan secara matematis".
+
+Tepat ketika Agus yakin seluruh museum akan meledak dalam hujan serutan pensil dan pecahan kuningan, semuanya berhenti. Mesin Analitik terdiam dengan bunyi *klunk* terakhir yang menyedihkan. Rautan pensil membeku di tengah putaran, bilahnya macet. Keheningan yang tiba-tiba terasa lebih memekakkan telinga daripada kekacauan sebelumnya.
+
+Agus, terengah-engah, memberanikan diri mendekat. Mesin Analitik tampak mati total. Rautan pensil itu berasap sedikit, tetapi utuh. Di lantai, di antara ratusan kertas instruksi yang tidak berguna, tergeletak satu lembar terakhir yang keluar dari mesin. Kali ini, isinya berbeda. Bukan angka. Hanya satu kata:
+
+`Mungkin.`
+
+Agus menatap kata itu lama. Mungkin apa? Mungkin sudut sempurna itu tidak ada? Mungkin Profesor Purnomo hanya iseng? Mungkin Agus harus mencari pekerjaan lain? Ia tidak tahu. Tapi saat ia kembali ke mejanya, ia merasa sedikit lebih menghargai pensil tumpul di sakunya. Setidaknya, pensil itu tidak mencoba menghitung makna kehidupan melalui sudut keruncingannya. Atau, setidaknya, belum.
+
+---
+**Illustration:** "A comical scene inside a dimly lit, old-fashioned museum at night. A massive, overly complicated brass calculating machine resembling the Babbage Engine is spewing out endless ticker tape with nonsensical numbers. Across the room, a small, ornate antique pencil sharpener inside a cracked glass display case is glowing faintly and smoking, surrounded by a comical amount of pencil shavings. A bewildered night guard in a slightly-too-small uniform is standing between them, scratching his head with a look of utter confusion, holding a single, cheap pencil as if it's the cause of all the chaos."

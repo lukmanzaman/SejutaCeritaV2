@@ -1,0 +1,66 @@
+# Balada Manik Hijau dan Retakan Porselen
+
+Profesor Awan Gerimis Sore bukanlah orang yang mudah dipahami, bahkan oleh standar Kota Angin Ribut Tak Pasti yang sudah terkenal longgar dalam hal kewarasan. Beliau meyakini dua hal dengan teguh: pertama, bahwa sempoa kesayangannya yang terbuat dari kayu jati pilihan bukan sekadar alat hitung, melainkan entitas yang mampu berbisik ramalan cuaca minor dan gosip antar perabot. Kedua, bahwa piring keramik putih dengan retakan sehalus rambut di tepinya adalah satu-satunya medium yang bisa menerjemahkan bisikan sempoa tersebut ke dalam bahasa visual yang bisa dimengerti manusia—atau setidaknya, dimengerti oleh Profesor Awan.
+
+## ## Pertemuan Dua Benda Tak Biasa
+
+Sempoa itu, yang oleh Profesor Awan dinamai "Sempoa Kayu Jati Berbisik" (atau "Si Jati" saat sedang akrab), adalah warisan dari kakek buyutnya yang konon seorang akuntan sirkus keliling. Bentuknya standar, dengan baris-baris manik kayu yang bisa digeser naik turun. Namun, ada satu keanehan: di baris ketiga dari atas, kolom kelima dari kanan, terdapat sebuah manik berwarna hijau chartreuse yang mencolok, sangat kontras dengan manik-manik coklat kayu jati lainnya. Profesor Awan sering menatap manik hijau itu dengan tatapan penuh arti, seolah sedang berdiskusi tentang harga cabai terbaru atau kemungkinan invasi alien berbentuk spatula.
+
+Piring keramik itu, sebaliknya, ditemukan Profesor Awan di pasar loak barang antik yang lebih mirip tempat pembuangan akhir barang aneh. Namanya "Piring Keramik Retak Sehelai Rambut" (atau "Si Retak" dalam percakapan sehari-hari Profesor). Retakannya memang nyaris tak terlihat, meliuk tipis di dekat tepi piring. Awalnya Profesor Awan membelinya karena harganya murah dan ia butuh alas untuk pot kaktusnya yang mulai kesepian. Namun, suatu pagi, setelah tanpa sengaja meletakkan Si Jati di atas Si Retak sambil menghitung berapa banyak semut yang melintas di jendelanya, ia melihat sesuatu yang luar biasa. Debu halus yang menempel di piring itu membentuk pola aneh yang menyerupai awan kumulonimbus miniatur, dan tepat satu jam kemudian, hujan gerimis turun meskipun ramalan cuaca memprediksi panas terik sepanjang hari. Sejak saat itu, keduanya menjadi pasangan tak terpisahkan dalam ritual pagi Profesor Awan.
+
+Ritualnya sederhana namun khusyuk. Setiap pagi setelah sarapan roti bakar dengan selai nanas rasa penasaran (produk lokal Kota Angin Ribut Tak Pasti), Profesor Awan akan meletakkan Si Retak di atas meja mahoni tuanya yang kakinya goyang sebelah. Kemudian, dengan penuh konsentrasi, ia akan menggeser manik-manik Si Jati, melakukan perhitungan yang rumit dan tampaknya tak bertujuan. Bisa jadi ia sedang menghitung jumlah kata "mungkin" dalam kamus edisi ketiga, atau mengkalkulasi probabilitas kucing tetangga mencuri ikan asinnya lagi.
+
+Setelah selesai berhitung (yang ditandai dengan bunyi "klak" lembut dari manik terakhir yang digeser), Profesor Awan akan mengangkat Si Jati dengan hati-hati, lalu menatap Si Retak dengan intensitas seorang pembaca kartu tarot yang baru minum kopi tiga cangkir. Sisa-sisa remah roti bakar, serbuk kopi yang tak sengaja tumpah, atau bahkan pantulan cahaya dari lampu gantung di atasnya, akan membentuk pola-pola samar di permukaan piring. Profesor Awan kemudian akan mengeluarkan buku catatan kecilnya dan mulai menginterpretasi. "Hmm," gumamnya suatu hari, "Retakannya sedikit melebar ke kiri, dan ada tiga remah roti membentuk segitiga sama kaki di dekatnya. Ini pertanda... ah, ya! Stok kecap manis di warung Bu Ida akan habis sore ini." Dan anehnya, seringkali ramalannya benar, meski kebenarannya seringkali trivial dan tidak mengubah jalannya peradaban.
+
+## ## Manik Hijau yang Gelisah
+
+Beberapa minggu terakhir, Profesor Awan merasakan ada yang berbeda. Si Jati terasa lebih... berat? Atau mungkin hanya perasaannya saja. Perhitungan yang biasanya lancar kini terasa sedikit tersendat, terutama ketika melibatkan manik hijau chartreuse itu. Manik itu seolah memiliki kehendak sendiri, kadang terasa lengket dan sulit digeser, kadang malah meluncur terlalu cepat seolah ingin segera menyelesaikan tugasnya.
+
+"Kau tampak gelisah, kawan," bisik Profesor Awan pada Si Jati suatu sore, sambil mengelus manik hijau itu dengan ujung jarinya. Sempoa itu tidak menjawab, tentu saja, karena sempoa pada umumnya memang tidak dirancang untuk percakapan verbal. Namun, Profesor Awan bersumpah mendengar desahan samar dari serat kayu jatinya.
+
+Puncaknya terjadi pada suatu Selasa pagi yang cerah secara mencurigakan. Profesor Awan memutuskan untuk melakukan "Perhitungan Agung"—sebuah kalkulasi yang ia rumuskan sendiri untuk menentukan kapan persisnya tukang pos akan datang membawa tagihan listrik berikutnya. Perhitungan ini melibatkan logaritma, akar pangkat tiga dari jumlah bulu mata yang rontok kemarin, dan tentu saja, manik hijau chartreuse.
+
+Ia mulai menggeser manik-manik dengan kecepatan dan presisi yang mengagumkan. Ruangan itu hening, hanya terdengar bunyi "klak-kluk" ritmis dari Si Jati. Keringat mulai membasahi pelipis Profesor Awan. Manik-manik coklat bergeser patuh, namun ketika tiba giliran si manik hijau... sesuatu terjadi.
+
+Manik itu bergetar hebat. Bukan getaran biasa, tapi getaran frekuensi tinggi yang membuat seluruh badan sempoa ikut beresonansi. Profesor Awan terkejut, tangannya terlepas. Manik hijau itu, dengan kecepatan yang tak mungkin dicapai oleh benda mati biasa, melesat keluar dari kawat penyangganya! Ia terbang sekejap di udara, memancarkan kilau hijau aneh, sebelum akhirnya—PLINK!—mendarat tepat di atas Si Retak yang sudah menunggu di meja.
+
+Hening. Profesor Awan menahan napas. Manik hijau itu tidak pecah, tapi ia juga tidak diam saja. Ia bergulir perlahan, seperti mencari sesuatu, lalu berhenti tepat di atas retakan halus di tepi piring. Dan kemudian... ia lenyap. Bukan pecah, bukan jatuh, tapi lenyap begitu saja, seolah terserap ke dalam retakan porselen itu.
+
+Profesor Awan mendekat dengan ragu. Retakan di piring itu kini tampak sedikit berbeda. Ada semburat warna kehijauan samar di sepanjang garis retakannya, nyaris tak kasat mata. Dan yang lebih aneh, Si Jati terasa... hampa. Bukan hampa secara fisik karena kehilangan satu manik, tapi hampa secara... esensi? Bisikannya lenyap. Hanya ada keheningan kayu tua.
+
+## ## Kekacauan Piring Bersegel Hijau
+
+Kehidupan Profesor Awan berubah drastis setelah insiden "Manik Kabur". Si Jati kini hanya menjadi pajangan bisu di sudut ruangan. Yang menjadi pusat perhatian sekarang adalah Si Retak. Piring itu, yang kini secara internal disebut Profesor Awan sebagai "Si Retak Bersegel Hijau", mulai menunjukkan perilaku yang jauh lebih aneh dari sekadar memprediksi stok kecap manis.
+
+Efeknya dimulai secara subtil. Suatu pagi, Profesor Awan meletakkan sepotong telur mata sapi di atas Si Retak. Tiba-tiba, kuning telurnya mulai berdenyut pelan mengikuti irama detak jantung Profesor. Ia hampir tersedak roti bakarnya. Hari lain, ia menaruh beberapa biskuit jahe di piring itu. Seketika, biskuit-biskuit itu mulai menyusun diri membentuk formasi gugus bintang Orion, sebelum akhirnya kembali acak saat Profesor mengedipkan mata.
+
+Fenomena ini semakin menjadi-jadi dan spesifik terhadap jenis makanan. Jika ia menaruh nasi goreng di atasnya, butiran nasi akan mulai menari cha-cha pelan. Jika ia meletakkan sambal terasi, aroma pedasnya akan berubah menjadi aroma melati yang lembut selama tiga detik tepat. Jika ia mencoba makan sereal dengan susu, susunya akan menolak bercampur dengan sereal dan membentuk penghalang tak terlihat di antara keduanya, seolah terjadi perang dingin antar komponen sarapan.
+
+Profesor Awan mulai mencatat korelasi ini dengan cermat di buku catatannya yang baru. "Nasi = Menari Cha-Cha. Sambal Terasi = Aromaterapi Singkat. Sereal & Susu = Perang Dingin Laktosa." Ini bukan lagi ramalan, ini adalah... fisika absur lokal. Sepertinya, hasil "Perhitungan Agung" yang gagal itu, yang entah bagaimana terwakili oleh si manik hijau, telah melarikan diri dan kini 'bersemayam' di dalam retakan piring, menyebabkan anomali realitas skala mikro setiap kali ada interaksi materi tertentu (baca: makanan) di permukaannya.
+
+Kota Angin Ribut Tak Pasti, dengan segala keunikannya, mulai memperhatikan keanehan di rumah Profesor Awan, meskipun mereka mengungkapkannya dengan cara mereka sendiri. Tetangganya, Ibu Rosmalina Kipas Angin, mengeluh bahwa setiap kali ia lewat depan rumah Profesor saat beliau sedang makan siang, arah angin tiba-tiba berubah tak menentu. Tukang koran melaporkan bahwa koran yang ia lempar ke halaman Profesor suatu pagi mendarat dengan posisi terlipat menjadi origami bangau yang sangat detail.
+
+Profesor Awan merasa bertanggung jawab. Manik hijaunya yang kabur telah mengganggu keseimbangan absurditas lokal. Ia harus melakukan sesuatu. Tapi apa? Si Jati kini membisu, tak bisa memberikan petunjuk. Si Retak Bersegel Hijau terlalu sibuk membuat telur mata sapinya berdenyut atau mengubah aroma sambalnya.
+
+## ## Diplomasi Remah Roti
+
+Setelah berminggu-minggu merenung sambil mengamati sepotong tempe goreng yang mencoba melakukan push-up di atas Si Retak, Profesor Awan mendapat ilham. Jika manik hijau itu adalah representasi dari sebuah perhitungan yang 'lepas', dan ia kini menyatu dengan Si Retak, mungkin cara untuk menenangkannya adalah dengan... menyelesaikan perhitungan itu? Tapi bagaimana caranya tanpa Si Jati?
+
+Jawabannya ternyata tersembunyi dalam ritual paginya sendiri: remah roti.
+
+Profesor Awan menyiapkan 'medan operasi'. Si Retak diletakkan di tengah meja. Di sebelahnya, ia menyiapkan semangkuk kecil remah roti bakar tawar yang telah dihaluskan hingga ukuran yang seragam. Ia juga mengambil Si Jati yang bisu, bukan untuk menghitung, tapi sebagai 'simbol otoritas' atau mungkin sekadar untuk memberikan dukungan moral pada piring.
+
+Dengan hati-hati, menggunakan tusuk gigi sebagai alat bantu, Profesor Awan mulai menyusun remah-remah roti di atas permukaan Si Retak. Ia tidak mencoba meniru perhitungan rumit Si Jati. Sebaliknya, ia mencoba menciptakan pola yang harmonis, pola yang menenangkan. Ia membuat spiral-spiral kecil, garis-garis lembut yang mengikuti alur retakan berpendar hijau samar itu. Ia 'menghitung' dengan intuisi, bukan logika. Ia 'mengkalkulasi' ketenangan.
+
+Proses ini berlangsung berjam-jam. Matahari mulai turun, mewarnai langit Kota Angin Ribut Tak Pasti dengan nuansa jingga dan ungu yang tidak stabil. Profesor Awan terus bekerja, menyusun remah demi remah. Anehnya, kali ini tidak ada fenomena aneh. Telur mata sapi (jika ada) tidak berdenyut, sambal (jika ada) tidak berubah aroma. Hanya ada keheningan yang khusyuk, dipecah sesekali oleh bunyi tusuk gigi yang menyentuh permukaan porselen.
+
+Tepat ketika remah roti terakhir diletakkan membentuk sebuah lingkaran konsentris yang sempurna mengelilingi area retakan, sesuatu terjadi. Semburat hijau di retakan itu berkedip lembut sekali, lalu memudar, kembali menjadi retakan biasa yang nyaris tak terlihat. Udara di ruangan terasa lebih ringan. Di sudut ruangan, Si Jati mengeluarkan bunyi "krek" pelan, seolah baru saja meregangkan otot kayunya setelah tidur panjang.
+
+Profesor Awan menyentuh Si Jati. Ia belum bisa mendengar bisikan seperti dulu, tapi ada semacam... resonansi damai. Ia lalu mengambil Si Retak. Piring itu terasa normal kembali. Sebagai ujian terakhir, ia mengambil sepotong biskuit jahe sisa kemarin dan meletakkannya di piring. Biskuit itu tetap diam. Tidak ada tarian bintang, tidak ada formasi aneh. Hanya sebongkah biskuit jahe biasa di atas piring keramik biasa dengan retakan halus.
+
+"Sepertinya... perhitungan sudah selesai," gumam Profesor Awan dengan lega. Ia tidak tahu pasti apa yang telah ia lakukan, tapi sepertinya diplomasi remah roti telah berhasil menenangkan 'hantu kalkulasi' yang bersemayam di piringnya.
+
+Sejak hari itu, Si Jati tidak pernah lagi berbisik ramalan cuaca atau gosip perabot. Manik hijau chartreuse tidak pernah kembali. Namun, Profesor Awan tetap melakukan ritual paginya. Ia masih menghitung hal-hal absurd dengan sempoa tuanya, lalu meletakkannya di atas Si Retak. Pola remah roti dan debu masih terbentuk, tapi kini ia tidak lagi mencoba membacanya sebagai ramalan. Ia melihatnya sebagai seni ephemeral, sebagai jejak tenang dari sebuah perhitungan yang telah menemukan kedamaiannya di atas permukaan piring keramik yang retak sehelai rambut. Kota Angin Ribut Tak Pasti pun kembali ke tingkat keanehan normalnya, di mana angin bertiup tak menentu dan nasi goreng sesekali masih mencoba berdansa, tapi setidaknya tidak lagi di piring milik Profesor Awan Gerimis Sore. Kehidupan, dalam segala keabsurdannya, terus berjalan.
+
+---
+**Illustration:** "A slightly frazzled elderly man (Profesor Awan) peering intensely at a white ceramic plate with a barely visible hairline crack. On the plate, finely ground breadcrumbs are meticulously arranged in calming concentric circles around the crack. Next to the plate sits an old wooden abacus with one missing bead in the middle rows. The atmosphere is one of quiet concentration mixed with subtle absurdity, perhaps with a single breadcrumb slightly out of place."

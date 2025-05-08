@@ -1,0 +1,48 @@
+# Merdeka Atau Mabuk Kepayang
+
+## Desa Yang Lebih Suka Mundur Daripada Maju
+
+Kampung Suka Mundur bukanlah tempat yang akan Anda temukan di peta wisata mana pun, sebagian besar karena pembuat peta cenderung menyerah setelah mencoba menanjak jalan masuknya yang curam sambil bertanya-tanya mengapa gravitasi di area ini tampaknya memiliki dendam pribadi. Dinamakan Suka Mundur bukan karena warganya pesimis, tetapi karena secara geografis, setiap langkah maju terasa seperti dua langkah mundur, sebuah fenomena yang oleh para ahli geologi lokal (seorang pensiunan guru SD bernama Pak Bejo yang pernah membaca pamflet tentang lempeng tektonik) dijelaskan sebagai "anomali topografis temporal lokal," yang pada dasarnya berarti "jalannya nanjak banget, bro."
+
+Tahun ini, perayaan Tujuh Belas Agustus di Kampung Suka Mundur dijanjikan akan lebih meriah, lebih semarak, dan lebih... berjamu? Ya, Anda tidak salah baca. Ketua panitia, Pak Lurah Broto Adiningrat (gelar yang ia tambahkan sendiri setelah menonton sinetron kerajaan), seorang pria yang antusiasmenya seringkali melebihi kapasitas baterai toa megaphone kesayangannya, memutuskan bahwa tema perayaan kali ini adalah "Nasionalisme Herbal: Merdeka Bersama Jamu!" Ide ini muncul setelah istrinya, Bu Lurah, secara tidak sengaja memesan dua truk penuh bahan baku jamu "Kuat Tujuh Turunan Cap Kuda Jingkrak" alih-alih dua karung, sebuah kesalahan yang hanya bisa terjadi jika Anda memesan sambil menonton tutorial merajut pola paling rumit di alam semesta.
+
+Di sudut lain kampung, Dodo, seorang pemuda yang cita-citanya adalah mencapai level tertinggi dalam game online yang bahkan developernya sudah lupa pernah membuatnya, menatap poster acara 17-an dengan ekspresi campuran antara geli dan putus asa. Poster itu, yang didesain oleh Pak Lurah sendiri menggunakan aplikasi edit foto gratisan di ponselnya, menampilkan gambar pahlawan nasional sedang minum jamu dari batok kelapa sambil mengacungkan bambu runcing ke arah logo Wi-Fi yang dicoret. "Lomba Makan Kerupuk Gaya Kuda Lumping? Balap Karung Sambil Gendong Bakul Jamu? Panjat Pinang Berpelumas Sari Kunyit?" gumam Dodo. "Serius, Pak Lurah kehabisan ide atau kelebihan jamu?"
+
+## Ramuan Ajaib Atau Kesalahan Logistik Semata
+
+Jamu Kuat Tujuh Turunan Cap Kuda Jingkrak bukanlah jamu biasa. Menurut brosur promosinya (yang juga didesain Pak Lurah dengan font Comic Sans ukuran 48), ramuan ini diracik oleh Mbok Darmi, dukun jamu legendaris kampung yang resepnya konon didapat setelah bermimpi dikejar kuda lumping berwarna pelangi melintasi tujuh gunung dan tujuh lembah. Klaimnya sangat fantastis: meningkatkan semangat juang setara seribu veteran perang, memberikan kekuatan fisik untuk mengangkat kerbau dengan satu tangan (kerbau anakan, mungkin), dan yang paling penting, membuat peminumnya merasa sangat, sangat patriotik.
+
+"Kau harus ikut panjat pinang, Do!" seru Ibu Dodo, seorang wanita yang keyakinannya pada jamu Mbok Darmi hanya bisa disaingi oleh keyakinannya bahwa sinetron India adalah dokumenter sejarah. "Minum ini dulu, biar kuat kayak Gatotkaca pas lagi diskon!" Ibu Dodo menyodorkan segelas cairan berwarna coklat keruh yang aromanya seperti campuran jahe, kaus kaki basah, dan harapan yang kandas.
+
+Dodo menatap gelas itu dengan curiga. "Bu, tahun lalu aku minum jamu 'Pintar Seketika' Mbok Darmi sebelum ujian, dan hasilnya aku malah lupa namaku sendiri selama tiga jam."
+
+"Itu karena dosisnya kurang pas! Kali ini beda!" balas Ibunya, mengabaikan fakta bahwa tahun lalu Dodo harus menulis 'Anak Ibu' di kolom nama pada lembar jawaban. "Pak Lurah bilang, jamu Kuda Jingkrak ini sudah diuji coba pada... eh... pada kambing Pak RT, dan kambingnya langsung bisa berdiri tegak pas upacara bendera!"
+
+Dodo sangat ragu kambing Pak RT punya naluri patriotik, kemungkinan besar kambing itu hanya kaget mendengar suara toa Pak Lurah. Tapi berdebat dengan Ibunya soal jamu sama efektifnya dengan mencoba mengajari kucing bermain catur. Dengan enggan, Dodo menenggak habis ramuan tersebut. Rasanya... aneh. Seperti ada pesta siskamling di dalam perutnya, dan semua hansip membawa pentungan jahe.
+
+## Perlombaan Yang Mempertanyakan Akal Sehat
+
+Lapangan desa sudah penuh sesak. Aroma jamu Kuda Jingkrak menguar di udara, bersaing dengan bau keringat dan semangat kompetisi yang berlebihan. Lomba pertama, Makan Kerupuk Gaya Kuda Lumping, berubah menjadi kekacauan ketika separuh peserta, yang rupanya sudah menenggak jamu dosis ganda, mulai benar-benar kesurupan dan mencoba memakan tiang gantungan kerupuk.
+
+Lomba Balap Karung Sambil Gendong Bakul Jamu lebih parah. Para peserta melompat dengan kecepatan absurd, bakul jamu di punggung mereka berayun liar, menyipratkan cairan coklat ke penonton yang tidak beruntung. Beberapa peserta bahkan terlihat melompat mundur atau menyamping, seolah karung mereka memiliki sistem navigasi yang rusak. Dodo, yang mulai merasa pusing dan sedikit... melayang, memutuskan untuk mengamati dari jauh. Efek jamu mulai terasa. Bukan kekuatan super, tapi sensasi aneh bahwa semua warna di sekitarnya tampak sedikit lebih cerah, dan suara toa Pak Lurah terdengar seperti nyanyian paus terdampar.
+
+Puncak acara adalah Lomba Panjat Pinang Berpelumas Sari Kunyit. Batang pinang itu berdiri tegak, kuning mengkilap, dan tampak lebih licin dari janji politisi. Di puncaknya, tergantung berbagai hadiah—kipas angin, dispenser, setrika, dan sebuah kotak misterius berukuran besar yang dibungkus kertas kado bergambar kuda jingkrak. Semua orang berasumsi isinya adalah TV layar datar terbaru, atau mungkin sepeda motor mini.
+
+Tim-tim mulai mencoba memanjat. Kekacauan segera terjadi. Tim pertama, yang semua anggotanya tampak baru menenggak seember jamu, mencoba membangun formasi piramida manusia, tapi malah berakhir menjadi tumpukan manusia yang berputar-putar seperti gasing. Tim kedua berhasil naik beberapa meter sebelum pemimpinnya tiba-tiba berhenti, menatap ke kerumunan, dan mulai meneriakkan semua rahasia kecil tetangganya dengan detail memalukan. Rupanya, dia baru saja memberitahu semua orang bahwa Pak RT diam-diam suka memakai daster istrinya saat malam hari. Pak RT langsung pingsan.
+
+Giliran tim Dodo. Didorong oleh semangat aneh yang tidak bisa dijelaskannya (mungkin jamu, mungkin keputusasaan), Dodo mulai memanjat. Anehnya, batang pinang itu terasa tidak selicin yang dibayangkan. Dia naik dengan cepat, mengabaikan teriakan aneh dari bawah ("Dodo, celanamu robek!" "Dodo, jangan lihat ke bawah, ada cicak raksasa!" – yang terakhir ini mungkin hanya halusinasi akibat jamu).
+
+## Kejujuran Brutal Di Puncak Pinang
+
+Ketika Dodo hampir mencapai puncak, sesuatu yang lebih aneh terjadi. Pak Lurah Broto, dari bawah, tiba-tiba berteriak lewat toanya, "Sebenarnya... sebenarnya jamu Kuda Jingkrak itu efek utamanya bukan bikin kuat! Tapi bikin orang jadi super jujur! Saya cuma mau habisin stok jamu istri saya! Maafkan saya!"
+
+Seketika, lapangan menjadi hening. Kemudian, seperti bendungan jebol, semua orang mulai berbicara. Jujur. Sangat jujur. Penjual cilok mengakui dia kadang pakai boraks sedikit. Ibu-ibu arisan membongkar gosip terpendam selama bertahun-tahun. Bahkan anak-anak kecil mulai membeberkan kebohongan-kebohongan kecil mereka ("Aku yang mecahin vas bunga Nenek!"). Kekacauan yang tadinya fisik berubah menjadi kekacauan verbal yang jauh lebih destruktif.
+
+Dodo, tergantung di puncak pinang, menatap kotak hadiah misterius itu. Dengan sisa tenaga, dia membukanya. Isinya bukan TV. Bukan sepeda motor. Tapi setumpuk voucher diskon 50% untuk pembelian Jamu Kuat Tujuh Turunan Cap Kuda Jingkrak berikutnya. Di bawah voucher, ada catatan kecil tulisan tangan Mbok Darmi: "Kejujuran adalah kekuatan sejati. Atau setidaknya, cara bagus untuk menghabiskan stok kunyit berlebih. Salam Kuda Jingkrak!"
+
+Dodo hanya bisa menggelengkan kepala. Efek jamu di tubuhnya mulai memudar, digantikan oleh kesadaran penuh akan absurditas hari itu. Dia melihat ke bawah, ke lautan manusia yang kini saling berteriak pengakuan dosa dan rahasia memalukan. Entah kenapa, dia merasa sedikit lega. Mungkin, pikirnya, sedikit kejujuran brutal sesekali tidak terlalu buruk. Atau mungkin dia hanya mabuk jamu. Sulit dibedakan di Kampung Suka Mundur.
+
+Saat matahari terbenam mewarnai langit dengan nuansa jingga dan ungu (yang menurut Dodo masih tampak sedikit terlalu cerah), Kampung Suka Mundur perlahan mulai tenang. Hubungan mungkin rusak, reputasi mungkin hancur, tapi setidaknya stok jamu Bu Lurah ludes terjual (berkat voucher diskon yang ironisnya diambil semua orang). Dan Dodo? Dia memutuskan tahun depan akan pura-pura sakit saat 17 Agustusan. Kecuali jika tema lombanya adalah "Kejuaraan Tidur Maraton," itu mungkin satu-satunya kompetisi nasionalistik yang bisa dia menangkan tanpa bantuan jamu aneh.
+
+---
+**Illustration:** "A chaotic village fair scene during Indonesian Independence Day celebration. People in traditional clothes are participating in absurd competitions like sack race while carrying huge traditional herbal medicine baskets, spilling brown liquid everywhere. In the center, a tall, slippery Areca nut climbing pole smeared with bright yellow turmeric paste is being climbed by a confused young man (Dodo). At the bottom, a village chief with an oversized megaphone is shouting amidst people who look either overly energetic or bizarrely honest, blurting out secrets. The overall mood is festive but utterly nonsensical and humorous, maybe add a goat wearing a tiny red-white flag headband looking bewildered in the corner."

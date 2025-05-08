@@ -1,0 +1,46 @@
+# Ekspedisi SubKasur yang Mengejutkan
+
+## Sang Penjaga Kebersihan Kolong Ranjang
+
+Barnaby Buttercup adalah pria yang hidupnya bisa diringkas dalam tiga kata: Karet, Gelang, dan Bersih. Ia bekerja di divisi kontrol kualitas Pabrik Perkasa Perkaretan & Permen Rasa Sayur (sebuah entitas korporat yang entah bagaimana berhasil meyakinkan dunia bahwa permen karet rasa brokoli adalah ide bagus). Tugas Barnaby adalah memastikan setiap karet gelang memiliki tingkat elastisitas yang tepat, tidak terlalu kendur hingga tak bisa mengikat setumpuk surat kabar bekas, namun juga tidak terlalu kencang hingga bisa melontarkan klip kertas melintasi tiga meja kerja dan mengenai mata manajer divisi sebelah (sebuah insiden yang sayangnya pernah terjadi dan memicu revisi prosedur operasional standar setebal buku telepon).
+
+Di luar pekerjaannya yang, mari kita akui, agak monoton, Barnaby memiliki satu gairah hidup yang membara: kebersihan kolong tempat tidurnya. Baginya, area di bawah ranjang bukanlah sekadar ruang kosong tempat debu berkumpul dan kaus kaki yang hilang menemukan peristirahatan terakhir. Tidak, itu adalah *sanctum sanctorum*, wilayah suci yang harus dijaga kemurniannya dari invasi partikel asing. Setiap Sabtu pagi, tepat pukul 09:17 (karena 09:15 terlalu umum dan 09:20 terasa kurang presisi), Barnaby akan memulai ritual pembersihan kolong ranjangnya dengan khidmat, menggunakan senter kepala, penyedot debu mini dengan tujuh jenis ujung berbeda, dan lap mikrofiber yang dicuci dengan deterjen hipoalergenik impor dari Swiss.
+
+## Penemuan Geologis yang Meresahkan
+
+Pada suatu Sabtu pagi yang cerah seperti biasanya, ketika Barnaby sedang melakukan inspeksi kuadran ketiga kolong ranjangnya (area di bawah bantal sebelah kiri, zona yang terkenal rawan akumulasi serat sprei), ujung penyedot debu mininya menyentuh sesuatu yang keras dan tidak kooperatif. Ini aneh. Kolong ranjangnya seharusnya hanya berisi udara bersih, lantai parket yang mengilap, dan mungkin sesekali seekor laba-laba rumahan yang tersesat (yang biasanya akan dievakuasi dengan hati-hati menggunakan metode cangkir-dan-karton).
+
+Dengan alis berkerut penuh kecurigaan, Barnaby mengarahkan senter kepalanya ke objek misterius tersebut. Itu bukan gumpalan debu yang membatu. Itu bukan kancing piyama yang lepas. Itu adalah... sebuah batu. Lebih spesifik lagi, sebuah batu karang kecil, berwarna putih pudar dengan sedikit bercak kehijauan yang tampak seperti lumut purba. Ukurannya kira-kira sebesar ibu jari kaki seorang hobbit yang sedang diet.
+
+Barnaby membeku. Batu karang? Di kolong tempat tidurnya? Ini secara geografis tidak mungkin. Apartemennya berada di lantai lima sebuah bangunan di tengah kota yang jaraknya ratusan kilometer dari garis pantai terdekat. Ia tidak punya akuarium. Terakhir kali ia melihat laut adalah lima belas tahun lalu saat karyawisata pabrik yang berakhir naas ketika bus mereka mogok di sebelah peternakan burung unta. Bagaimana bisa sebongkah terumbu karang liar menyusup ke wilayah teritorialnya yang paling pribadi?
+
+Pikiran Barnaby berputar liar. Mungkinkah ini ulah Berty, tukang pos eksentrik yang pernah mencoba mengirim ikan pari lewat pos kilat khusus? Atau mungkin ini sabotase dari Henrietta Higgins di apartemen sebelah, yang gosipnya memelihara koloni kepiting hermit di dalam bathtub porselen antiknya? Atau, kemungkinan yang paling mengerikan, mungkinkah ia sendiri yang membawanya tanpa sadar? Mungkin saat tidur berjalan ia melakukan ekspedisi bawah laut imajiner?
+
+## Investigasi Batu Misterius dan Profesor Tutup Botol
+
+Barnaby memutuskan bahwa ini memerlukan investigasi serius. Ia mengambil batu karang itu dengan hati-hati menggunakan penjepit salad (karena menyentuhnya langsung terasa... tidak higienis), meletakkannya di atas sehelai tisu steril, dan mulai melakukan observasi. Ia mengukurnya setiap jam dengan penggaris presisi. Anehnya, pada hari ketiga, ia bersumpah batu itu bertambah panjang 0.02 milimeter. Atau mungkin penggarisnya yang menyusut? Atau matanya yang mulai lelah karena terlalu fokus pada karet gelang sepanjang minggu?
+
+Merasa perlu pendapat ahli, Barnaby membawa artefak mencurigakan itu ke Profesor Quentin Quibble, ahli geologi lokal yang kantornya lebih mirip museum tutup botol langka daripada laboratorium sains. Profesor Quibble, setelah dengan enggan mengalihkan perhatiannya dari tutup botol soda edisi terbatas tahun 1978, melirik batu karang Barnaby sekilas melalui kacamata tebalnya.
+
+"Hmm," gumam Profesor Quibble, menggaruk dagunya yang ditumbuhi janggut tipis. "Batu. Biasa. Mungkin terbawa sol sepatumu dari taman kota. Atau mungkin meteorit mini. Atau fosil gigi tupai prasejarah. Sulit dikatakan tanpa analisis spektroskopi karbon-14 dan uji coba ledakan terkontrol." Ia kemudian kembali mengagumi tutup botolnya. "Sekarang, kalau kau permisi, aku sedang mencoba mengidentifikasi asal-usul tutup limun rasa rhubarb ini."
+
+Barnaby pulang dengan perasaan lebih bingung dari sebelumnya. Profesor itu jelas tidak membantu. Batu ini bukan batu biasa. Ia bisa merasakannya. Ada aura... maritim tentangnya. Obsesi Barnaby semakin menjadi. Ia memasang kamera pengintai mini di kolong tempat tidurnya, menaburkan lapisan tipis bedak bayi di lantai untuk mendeteksi jejak penyusup, dan bahkan mencoba meninggalkan secarik kertas bertuliskan, "Siapa kau dan apa maumu?" di sebelah batu karang itu, berharap ada respons. Tentu saja, tidak ada. Batu karang terkenal pendiam.
+
+## Gemericik Air dan Tamu Tak Diundang
+
+Kegilaan ini berlangsung selama dua minggu. Barnaby mulai kurang tidur. Ia terus-menerus memeriksa rekaman kamera, mencari anomali sekecil apa pun. Performa kerjanya di pabrik menurun; ia salah mengklasifikasikan satu batch karet gelang sebagai "agak lembek" padahal seharusnya "cukup kenyal", memicu kepanikan kecil di departemen pengemasan.
+
+Lalu, suatu malam, sekitar pukul 03:11 dini hari (waktu yang terkenal produktif untuk kejadian aneh), Barnaby terbangun oleh suara yang sangat samar. Suara gemericik air yang halus, seperti pantai mini yang sedang berbisik. Dengan jantung berdebar kencang, ia meraih senter kepalanya dan mengintip ke kolong ranjang.
+
+Apa yang dilihatnya membuatnya mempertanyakan kewarasannya sendiri. Batu karang itu masih di sana, diam dan tidak bergerak. Tetapi di sudut terjauh kolong ranjang, di tempat yang sebelumnya hanya dinding polos, kini ada sebuah lubang retakan kecil, tidak lebih besar dari koin lima ratusan. Dari retakan itu, merembes sedikit air yang berkilauan di bawah cahaya senter. Dan dari lubang itu... keluar sesosok makhluk kecil bercangkang. Seekor kepiting hermit mungil, dengan capit terangkat seolah memberi hormat, sedang berjuang menyeret sebongkah batu karang lain yang lebih kecil lagi melintasi lantai parket Barnaby.
+
+Tiba-tiba, semuanya menjadi jelas. Kebocoran pipa kronis Henrietta Higgins di sebelah! Air asin dari habitat kepiting hermitnya pasti merembes melalui dinding dan lantai, menciptakan semacam oasis tersembunyi di kolong ranjang Barnaby. Batu karang pertama bukanlah meteorit atau fosil gigi tupai, melainkan 'oleh-oleh' yang tidak sengaja ditinggalkan oleh salah satu penjelajah bercangkang ini. Batu karang itu tidak tumbuh; Barnaby hanya melihat apa yang ingin ia lihat. Penjelasan itu tersembunyi di depan matanya, atau lebih tepatnya, di bawah kasurnya, selama ini.
+
+## Epilog Kolong Ranjang yang Hidup
+
+Barnaby merasa campuran antara lega, malu, dan sedikit geli. Obsesinya yang hampir gila itu ternyata disebabkan oleh migrasi antar-apartemen seekor krustasea. Keesokan paginya, ia mengetuk pintu apartemen Henrietta. Wanita tua baik hati itu sangat terkejut dan meminta maaf berkali-kali ketika Barnaby menjelaskan penemuannya (tanpa menyebutkan bagian tentang kamera pengintai dan bedak bayi). Ia berjanji akan segera memanggil tukang ledeng.
+
+Namun, Barnaby, dalam momen kebijaksanaan yang mengejutkan, memutuskan untuk tidak menutup retakan kecil itu sepenuhnya (setelah memastikan tidak ada kerusakan struktural yang parah, tentu saja). Ia malah menganggapnya sebagai fitur unik apartemennya, sebuah portal rahasia menuju dunia lain yang lembap dan berbau laut. Kolong tempat tidurnya kini bukan lagi sekadar ruang steril, tetapi sebuah cagar alam mikro pribadi. Kadang-kadang, ia bahkan sengaja meninggalkan remah biskuit gandum di dekat retakan itu, sebagai tanda persahabatan antarspesies. Hidupnya mungkin masih tentang karet gelang, tapi setidaknya kolong tempat tidurnya kini memiliki sedikit petualangan.
+
+---
+**Illustration:** "A whimsical cartoon scene: A man in slightly rumpled pajamas (Barnaby) is lying flat on his stomach, peering intently under his pristine bed with a comically large magnifying glass. Under the bed, bathed in the beam of his headlamp, a tiny, very determined-looking hermit crab is dragging a small piece of coral across the shiny floor towards a minuscule crack oozing a trickle of water. Barnaby's face shows a mixture of utter disbelief and dawning realization. The overall style is quirky, colorful, and slightly absurd, like a children's book illustration gone slightly weird."

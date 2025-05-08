@@ -1,0 +1,46 @@
+# Simfoni Serbuk Kayu Dan Alur Piringan Hitam
+
+## Tentang Perang Dingin Akustik dan Debu yang Berfilsafat
+
+Di sudut kota yang begitu membosankan hingga peta pun sering lupa mencantumkannya, terjadilah sebuah konflik berkepanjangan yang dikenal oleh segelintir penduduk setempat (yang jumlahnya bisa dihitung dengan jari tangan yang kurang satu jari) sebagai "Perang Dingin Akustik". Pihak yang berseteru adalah Barnaby Buttercup, seorang pria yang meyakini bahwa puncak peradaban manusia tercapai bersamaan dengan ditemukannya jarum gramafon berlapis berlian, dan Mortimer Slice, tetangganya, yang berpendapat bahwa simfoni terindah di alam semesta adalah deru ritmis gergaji mesin yang sedang membelah kayu mahoni tua.
+
+Barnaby tinggal di rumah nomor 7, sebuah bangunan yang interiornya lebih menyerupai museum artefak audio daripada tempat tinggal. Debu diizinkan mengendap di permukaan perabotannya, bukan karena kemalasan, tetapi karena Barnaby percaya debu tersebut "menyerap gema liar" dan "memurnikan pengalaman mendengarkan". Ia memiliki koleksi piringan hitam yang mencakup genre-genre obskur seperti "Rekaman Detak Jantung Paus Biru Saat Tidur Siang" dan "Bisikan Angin Melalui Reruntuhan Kuil Inca yang Terlupakan". Setiap goresan pada piringan hitamnya dianggap sebagai "karakter", dan suara desis statis adalah "jiwa rekaman".
+
+Mortimer, penghuni rumah nomor 9, adalah antitesis Barnaby. Rumahnya adalah bengkel kerja yang menyamar. Udara di dalamnya selalu kental dengan aroma serbuk kayu dan oli mesin. Ia adalah seorang pematung kayu, atau lebih tepatnya, seorang "pembebas jiwa kayu", sebagaimana ia suka menyebutnya. Koleksi gergajinya sangat beragam, mulai dari gergaji tangan berkarat peninggalan leluhur bernama "Agnes" hingga gergaji mesin Jerman berteknologi tinggi yang terdengar seperti seekor lebah robot raksasa sedang marah. Mortimer percaya setiap gergaji memiliki kepribadian dan nada suara yang unik, dan ia bisa mengenali "mood" gergajinya hanya dari getaran pertama saat dinyalakan.
+
+Konflik mereka sederhana namun fundamental. Barnaby mengklaim bahwa raungan gergaji Mortimer pada pukul tujuh pagi (tepat saat ia sedang menikmati bagian *adagio* dari "Konserto Katak Pohon di Musim Kawin") adalah sebuah kejahatan terhadap kemanusiaan dan telinga. Sebaliknya, Mortimer bersikeras bahwa dentuman bass dari gramafon Barnaby yang memutar "Mars Militer Kaki Seribu Melintasi Daun Kering" menyebabkan getaran halus yang mengganggu konsentrasinya saat mencoba mengukir detail urat daun pada patung tupai kayu setinggi tiga meter. Argumen mereka biasanya berakhir dengan saling membanting pintu dan menggerutu tentang betapa tidak berbudayanya dunia modern ini.
+
+## Anomali Piringan Hitam dan Keheningan yang Membingungkan
+
+Suatu Selasa pagi yang cerah dan penuh potensi konflik, sesuatu yang aneh terjadi. Sebuah paket tanpa alamat pengirim tergeletak di depan pintu Barnaby. Isinya hanya satu: sebuah piringan hitam tebal berwarna hitam pekat tanpa label, hanya ada goresan tangan kasar bertuliskan "Untuk Telinga yang Memahami". Dengan alis terangkat penuh curiga (ia curiga ini adalah ulah Mortimer, mungkin rekaman suara knalpot motor butut), Barnaby membawa piringan hitam itu ke "singgasana"-nya, sebuah gramafon antik bermerek "His Master's Echo" yang corongnya terbuat dari kuningan yang dipoles hingga bisa digunakan untuk bercermin (jika Anda tidak keberatan melihat pantulan wajah yang sedikit terdistorsi dan berwarna kekuningan).
+
+Ia meletakkan jarum dengan hati-hati. Alih-alih musik klasik atau suara alam yang menenangkan, yang keluar dari corong gramafon adalah... suara gergaji. Bukan raungan kasar dan brutal seperti gergaji Mortimer yang biasa, melainkan serangkaian suara gergaji yang ritmis, presisi, dan anehnya... melodius. Ada pola yang jelas, naik turun nada yang terkontrol, seolah-olah seseorang sedang memainkan gergaji seperti instrumen musik. Suaranya tajam namun tidak menusuk, berulang namun tidak monoton.
+
+Barnaby terperangah. Ini penghinaan! Sabotase! Namun, sebelum ia sempat mencabut jarumnya dengan marah, sesuatu yang lebih aneh terjadi. Di rumah sebelah, suara gergaji Mortimer yang biasanya meraung-raung, tiba-tiba berhenti. Keheningan yang tidak wajar menyelimuti kedua rumah. Beberapa menit kemudian, bel pintu Barnaby berbunyi. Di depannya berdiri Mortimer, wajahnya yang biasanya datar kini menunjukkan ekspresi yang sulit diartikan – campuran antara kebingungan, kekaguman, dan sedikit rasa damai.
+
+"Suara itu," kata Mortimer pelan, matanya menatap ke arah gramafon. "Suara apa itu?"
+
+"Sebuah piringan hitam terkutuk!" bentak Barnaby. "Pasti ulahmu!"
+
+"Bukan," Mortimer menggeleng. Serbuk kayu berjatuhan dari rambutnya seperti ketombe raksasa. "Tapi... saat suara itu berputar, tanganku... tanganku berhenti gemetar. Aku bisa mengukir detail kumis pada patung marmutku dengan sempurna. Kayunya seolah... bernyanyi bersama suara itu."
+
+## Investigasi Absurd dan Penemuan Teknik Acar Timun
+
+Kedua musuh bebuyutan itu kini memiliki tujuan bersama yang membingungkan: mencari tahu asal-usul piringan hitam misterius itu. Penyelidikan mereka membawa mereka ke tempat-tempat paling tidak masuk akal di kota. Pertama, ke toko barang antik "Kenangan Berdebu", yang dikelola oleh seorang wanita tua bernama Nyonya Gable yang mengklaim bisa berkomunikasi dengan arwah furnitur lama (dan mengenakan biaya tambahan untuk terjemahan). Nyonya Gable hanya mengangkat bahu saat melihat piringan hitam itu, bergumam sesuatu tentang "energi logam yang gelisah" dan mencoba menjual kompas rusak kepada mereka.
+
+Kemudian, mereka ke perpustakaan kota, yang bagian musiknya diorganisir bukan berdasarkan genre atau alfabet, melainkan berdasarkan "Potensi Menyebabkan Kantuk". Setelah berjam-jam mencari di bawah kategori "Suara Industri yang Menenangkan" dan "Eksperimen Akustik yang Gagal", mereka menemukan sebuah catatan kaki dalam buku usang berjudul "Simfoni Mekanis: Sejarah Singkat Musik Avant-Garde yang Terlupakan".
+
+Catatan kaki itu merujuk pada seorang komposer eksentrik bernama Profesor Quentin Quibble, yang pada tahun 1930-an terobsesi untuk menciptakan "musik murni dari alat kerja". Salah satu eksperimennya yang paling terkenal (dan paling tidak berhasil secara komersial) adalah merekam suara gergaji tangan antik yang dimainkan dengan busur biola, sambil memotong jenis kayu tertentu yang menghasilkan resonansi harmonik yang unik. Buku itu menyebutkan bahwa Profesor Quibble percaya gergaji terbaik untuk proyek ini adalah gergaji merek "Serenada Sawmaster" model 1922, yang logamnya ditempa menggunakan teknik rahasia yang melibatkan pendinginan bilah panas dalam larutan... acar timun. Proses aneh ini, menurut sang profesor, memberikan bilah gergaji itu kemampuan untuk "bernyanyi".
+
+Mortimer terdiam. Ia berjalan pulang dengan langkah kaku, diikuti Barnaby yang masih menggerutu tentang betapa tidak ilmiahnya semua ini. Di bengkelnya, Mortimer mengeluarkan sebuah gergaji tangan tua dari kotaknya. Gergaji itu berkarat di beberapa bagian, gagangnya terbuat dari kayu kenari yang sudah aus, tetapi bilahnya masih tajam. Itu adalah "Clarence", gergaji warisan kakek buyutnya. Dan ya, di sudut bilahnya, terukir samar logo "Serenada Sawmaster" dan angka "1922".
+
+## Gencatan Senjata Akustik yang Canggung
+
+Malam itu, sebuah gencatan senjata yang sangat canggung terjadi. Barnaby, dengan enggan, memutar kembali piringan hitam "Simfoni Gergaji" Profesor Quibble. Mortimer, di sebelah, tidak menyalakan gergaji mesinnya. Sebagai gantinya, ia mengambil "Clarence" dan mulai menggergaji sepotong kayu aras dengan hati-hati, mengikuti irama aneh yang keluar dari gramafon Barnaby.
+
+Anehnya, itu berhasil. Suara gergaji tangan Mortimer berpadu sempurna dengan rekaman di piringan hitam, menciptakan harmoni ganda yang memenuhi udara malam. Barnaby harus mengakui, meskipun dengan berat hati, bahwa suara itu tidak sepenuhnya tidak menyenangkan. Ada semacam ketenangan mekanis dalam ritme gergaji itu. Mortimer, di sisi lain, tampak tenggelam dalam dunianya, tangannya bergerak dengan presisi yang belum pernah ia capai sebelumnya, serbuk kayu beterbangan di sekelilingnya seperti kunang-kunang emas.
+
+Perang Dingin Akustik mungkin belum berakhir, tapi setidaknya malam itu, ada jeda. Sebuah jeda yang diisi oleh harmoni tak terduga antara piringan hitam yang berputar dan bilah gergaji yang bergerak, sebuah simfoni aneh yang lahir dari perseteruan, acar timun, dan debu yang mungkin memang memiliki filosofinya sendiri. Barnaby bahkan berpikir, mungkin, hanya mungkin, ia akan mempertimbangkan untuk membuat kategori baru dalam koleksinya: "Suara Perkakas Tangan yang Direkam Secara Analog". Tapi tentu saja, ia tidak akan pernah mengakuinya kepada Mortimer. Ada reputasi yang harus dijaga, bahkan di sudut kota yang terlupakan oleh peta sekalipun.
+
+---
+**Illustration:** "A comical scene where two neighbors, one a fussy man in a vest standing next to a large brass gramophone, the other a lanky man covered in sawdust holding an antique handsaw, are staring intently at a mysterious vinyl record that is emitting musical notes shaped like tiny saws. The setting is a suburban backyard divided by a neat fence, with sawdust floating musically on one side and dust bunnies gathering philosophically on the other."

@@ -1,0 +1,40 @@
+# Operasi Elektrolit Hutan Tropis
+
+## Fenomena Grunhilda dan Obsesi Tetra Pak
+
+Di Taman Nasional Tepian Mimpi, sebuah kawasan yang lebih terkenal karena populasi nyamuknya yang gigih daripada pemandangannya yang (harus diakui) cukup lumayan, sedang terjadi krisis. Bukan krisis anggaran, bukan pula krisis identitas vegetasi (meskipun perdebatan sengit mengenai klasifikasi lumut jenis *Hypnum cupressiforme* varian *tepianmimpiense* masih berlangsung di departemen botani), melainkan krisis suidian—atau lebih spesifik lagi, krisis babi hutan tunggal.
+
+Babi hutan ini, seekor betina tambun dengan tatapan mata yang menyiratkan ketidaksenangan kronis terhadap eksistensi itu sendiri, secara tidak resmi dijuluki Grunhilda oleh para staf rendahan yang bosan. Grunhilda telah mengembangkan sebuah obsesi yang sangat spesifik dan merepotkan: air kelapa dalam kemasan Tetra Pak merek "Segar Bugar Tropikana Hidrasi Maksima". Bukan kelapa segar yang bergelantungan malas di pohon, bukan pula air genangan pasca hujan yang secara ekologis lebih masuk akal. Hanya merek itu.
+
+Fenomena ini pertama kali tercatat oleh Pak Tejo, penjaga pos tiga, yang melaporkan via radio serak bahwa ransum air kelapanya—yang secara hati-hati ia jatah satu kotak per hari untuk "keseimbangan elektrolit"—telah "dijarah secara brutal oleh entitas berbulu kasar dengan dengusan tidak sopan". Laporan ini awalnya ditanggapi dengan skeptisisme tingkat tinggi di kantor pusat, yang terletak nyaman bermil-mil jauhnya dari ancaman dengusan tidak sopan manapun. Kepala administrasi, Budi Santoso, seorang pria yang puncak kegembiraannya adalah ketika berhasil menyeimbangkan neraca pengeluaran alat tulis kantor, menduga Pak Tejo hanya lupa di mana menaruh minumannya. Atau mungkin, pikir Budi dengan sedikit imajinasi liar, diminum oleh seekor monyet iseng. Babi hutan tidak dikenal memiliki preferensi merek.
+
+Namun, laporan serupa mulai bermunculan. Para pendaki yang kelelahan menemukan tenda mereka diobrak-abrik, bukan untuk mencari biskuit atau sosis, tetapi khusus untuk kotak-kotak Segar Bugar Tropikana. Sebuah truk pengiriman kecil yang nekat mengambil jalan pintas melalui taman diseruduk hingga terperosok ke parit dangkal; muatannya yang berharga—ratusan kotak air kelapa—lenyap dalam kabut pagi, meninggalkan sopir yang terguncang dan aroma samar kemarahan babi.
+
+## Intervensi Birokratis dan Teori Konspirasi Lokal
+
+Budi Santoso, menghadapi tekanan dari atasannya (yang baru saja kehabisan stok Segar Bugar Tropikana di kulkas kantornya), terpaksa bertindak. Tindakan pertamanya adalah membentuk sebuah Komite Penanganan Insiden Suidian Elektrolit Spesifik (KPISES). Rapat perdana KPISES menghasilkan tiga keputusan monumental: pertama, memesan lebih banyak kertas untuk notulen rapat; kedua, menyetujui desain formulir baru (Formulir IH-BH/AK-001: Laporan Interaksi Hewan-Minuman Kemasan); ketiga, menugaskan Arif Wicaksono, seorang pegawai junior yang antusiasmenya hanya dilampaui oleh ketidakpahamannya tentang dunia luar kantor, untuk "mengobservasi dan melaporkan kembali".
+
+Arif, berbekal buku catatan, pulpen multifungsi (yang bisa berubah menjadi obeng mini, entah untuk apa), dan sebotol semprotan anti-nyamuk yang aromanya bisa membuat bunga layu seketika, berangkat ke lapangan. Teorinya sederhana: Grunhilda pasti mengalami dehidrasi parah. Solusinya? Menyediakan sumber air alternatif yang menarik. Arif menghabiskan dua hari meletakkan mangkuk-mangkuk berisi air mineral merek premium ("Dengan pH Seimbang dan Jejak Mineral dari Pegunungan Entah Mana") di jalur-jalur yang biasa dilalui Grunhilda. Hasilnya nihil. Mangkuk-mangkuk itu hanya menarik perhatian koloni semut yang sangat terorganisir dan seekor katak pohon yang tampak kebingungan.
+
+Sementara itu, di desa terdekat, teori-teori yang lebih berwarna mulai berkembang. Mak Eti, seorang wanita tua yang mengklaim bisa berbicara dengan angin (meskipun angin jarang membalas), menyatakan bahwa Grunhilda dirasuki arwah seorang turis Jerman yang meninggal karena kepanasan setelah gagal membuka kelapa muda dengan pisau lipat Swiss-nya. Yang lain menyalahkan radiasi ponsel dari menara telekomunikasi baru, atau bahkan konspirasi perusahaan air kelapa saingan yang mencoba menjatuhkan citra Segar Bugar Tropikana dengan melatih seekor babi hutan. Teori terakhir ini mendapatkan cukup banyak pengikut, terutama setelah seseorang melihat Grunhilda tampak mencoba (dan gagal) merobek kemasan dengan cara yang mencurigakan rapi.
+
+## Titik Terang di Dasar Kotak Bekas
+
+Terobosan datang bukan dari rapat komite atau bisikan angin, melainkan dari tumpukan sampah di belakang pos tiga. Arif, dalam keputusasaan metodologisnya, memutuskan untuk menganalisis "artefak" yang ditinggalkan Grunhilda: kotak-kotak Segar Bugar Tropikana yang telah kosong dan penyok. Ia memperhatikan pola gigitan yang aneh. Grunhilda tidak hanya menusuk kotak untuk minum isinya; ia tampak menggerogoti sudut-sudut tertentu, terutama di bagian lipatan dasar kotak.
+
+Penasaran, Arif membawa beberapa kotak bekas kembali ke kantor (setelah mengisi Formulir P-ATH/003: Pengambilan Artefak Terkait Hewan). Di bawah mikroskop pinjaman dari departemen botani (yang lensanya masih sedikit berbau lumut), Arif menemukan residu aneh di sudut-sudut yang digerogoti. Itu bukan sisa air kelapa. Warnanya sedikit kekuningan dan lengket.
+
+Sebuah panggilan telepon ke pabrik Segar Bugar Tropikana, setelah melewati lima lapis operator otomatis dan dua manajer hubungan masyarakat yang defensif, akhirnya menghubungkannya dengan bagian kontrol kualitas. Ternyata, untuk merekatkan lapisan dasar Tetra Pak mereka, perusahaan menggunakan perekat berbasis pati singkong termodifikasi yang difermentasi dengan ragi jenis *Saccharomyces tropicanae*—sebuah formula rahasia yang memberikan aroma samar-samar manis dan sedikit pedas, mirip… yah, mirip sesuatu yang hanya bisa diapresiasi oleh indera penciuman seekor babi hutan betina yang sangat pemilih.
+
+Grunhilda tidak kecanduan air kelapa. Dia kecanduan lem! Elektrolit, hidrasi maksima, kesegaran tropis—semua itu hanyalah kemasan yang harus ia lewati untuk mendapatkan fiksasi perekatnya.
+
+## Resolusi yang Agak Lengket
+
+Penemuan ini disambut dengan kelegaan sekaligus kebingungan di kantor pusat. KPISES mengadakan rapat darurat (yang notulennya kini memerlukan tiga rim kertas). Solusi yang diadopsi bersifat pragmatis sekaligus absurd: memesan satu drum perekat pati singkong dari pabrik dan secara berkala mengoleskannya pada beberapa batang pohon di wilayah jelajah Grunhilda.
+
+Operasi ini, yang diberi nama sandi "Proyek Dispensasi Adhesif", secara mengejutkan berhasil. Grunhilda dengan gembira menghabiskan waktunya menjilati pohon-pohon yang telah ditunjuk, meninggalkan kotak-kotak air kelapa dalam damai. Serangan terhadap pendaki dan truk pengiriman berhenti. Pak Tejo bisa kembali menikmati jatah elektrolit hariannya tanpa gangguan. Arif Wicaksono mendapatkan pujian setengah hati dari Budi Santoso dan bonus berupa voucher makan siang di kantin taman nasional (menu hari itu: sayur lodeh).
+
+Taman Nasional Tepian Mimpi kembali tenang, atau setidaknya setenang tempat yang dipenuhi nyamuk dan perdebatan tak berujung tentang lumut. Grunhilda, sang babi hutan penikmat lem, menjadi legenda lokal—sebuah pengingat bahwa di alam liar, motivasi bisa jadi jauh lebih aneh, dan jauh lebih lengket, daripada yang kita bayangkan. Dan bahwa kadang-kadang, solusi paling efektif melibatkan pemikiran di luar kotak—atau, dalam kasus ini, menjilati bagian luar kotak.
+
+---
+**Illustration:** "A very grumpy, large wild boar (Grunhilda) blissfully licking a thick yellow adhesive smeared on a tree trunk in a tropical jungle setting. Nearby, several pristine, unopened cartons of 'Segar Bugar Tropikana' coconut water lie completely ignored on the ground. In the background, a park ranger in uniform (Arif) peeks from behind another tree, cautiously taking notes in a small notepad, looking utterly bewildered."

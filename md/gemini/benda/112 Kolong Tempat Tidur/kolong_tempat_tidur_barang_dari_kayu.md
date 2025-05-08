@@ -1,0 +1,40 @@
+# Rahasia Kayu Gelap di Bawah Ranjang
+
+## Portal Menuju Dunia Lain Atau Hanya Debu
+
+Bagi Reginald Tumbler, pria yang menyetrika kaus kakinya dan menyusun sereal sarapannya berdasarkan abjad, kolong tempat tidur adalah sebuah anomali kosmik. Bukan karena ia takut pada monster—Reginald sudah melewati fase itu sekitar usia dua puluh tujuh—melainkan karena area tersebut mewakili pelanggaran fundamental terhadap tatanan alam semesta yang ia yakini. Kolong tempat tidur adalah tempat di mana hukum fisika tampak mengendur, gravitasi menjadi sugesti, dan debu berkumpul bukan hanya untuk menetap, tetapi untuk berkonspirasi.
+
+Pagi itu, sebuah krisis eksistensial (atau setidaknya krisis kenyamanan pagi) melanda apartemen Reginald yang biasanya tenang. Penjepit kertas kesayangannya, sebuah model antik berlapis perak dengan ukiran burung hantu yang bijaksana, telah lenyap dari mejanya. Setelah pencarian metodis yang melibatkan pemeriksaan setiap laci, kantong, dan lipatan kain dalam radius lima meter, hanya satu tempat yang tersisa: wilayah terlarang di bawah ranjang mahoni warisan bibinya yang eksentrik (bibi yang sama yang pernah mencoba membayar pajak dengan pai apel).
+
+Dengan helaan napas panjang yang terdengar seperti balon udara yang menyerah pada nasibnya, Reginald berlutut. Menggunakan senter ponselnya (yang baterainya, tentu saja, tinggal 9%), ia memberanikan diri mengarahkan cahaya ke jurang berdebu itu. Pemandangan yang menyambutnya adalah perpaduan antara medan perang miniatur pasca-apokaliptik dan museum artefak terlupakan. Ada koin-koin yang mungkin berasal dari era pra-internet, sebiji kacang polong yang membatu, dan sesuatu yang tampak seperti fosil kaus kaki yang telah lama punah. Dan di sanalah ia, di tengah kekacauan jinak itu, sebuah objek yang menarik perhatiannya.
+
+## Penemuan Artefak Misterius Yang Mungkin Bekas Gantungan Baju
+
+Itu adalah sepotong kayu. Tapi bukan sembarang kayu. Bentuknya aneh, melengkung dengan cara yang menentang geometri Euclidean standar, dan memiliki serangkaian lekukan kecil di satu sisi yang tampak seperti... yah, Reginald tidak yakin. Mungkin semacam notasi musik alien? Atau peta menuju harta karun yang terkubur di bawah lemari pakaian? Atau, kemungkinan yang paling mengganggu, bagian dari mekanisme jebakan kuno yang ditinggalkan oleh penyewa sebelumnya yang jelas-jelas seorang petualang eksentrik atau pembunuh bayaran yang ceroboh?
+
+Warnanya coklat tua, dengan serat kayu yang berputar-putar seperti sidik jari dewa pohon yang bosan. Ketika Reginald dengan hati-hati menyentuhnya (menggunakan ujung pulpen, karena siapa tahu benda itu dilapisi racun langka dari hutan Amazon atau, lebih buruk lagi, lengket), rasanya halus namun padat. Ada aura misteri yang menguar darinya, semacam bisikan kuno yang mengatakan, "Aku lebih penting daripada penjepit kertasmu, wahai manusia fana."
+
+Pikiran Reginald langsung berpacu lebih cepat dari kereta ekspres yang terlambat. Ini pasti penjelasannya! Penjepit kertas itu tidak hilang, tapi *diambil*. Mungkin oleh sekte rahasia penyembah artefak kayu yang beroperasi dari bawah tempat tidur orang-orang yang tidak menaruh curiga. Mungkin benda kayu ini adalah kunci untuk membuka kompartemen rahasia di dinding tempat penjepit kertas itu ditawan! Atau mungkin... mungkin itu hanya sepotong kayu aneh. Tapi kemungkinan terakhir itu terlalu membosankan untuk dipertimbangkan serius oleh seseorang yang baru saja menatap ke dalam jurang domestik pribadinya.
+
+## Investigasi Lintas Batas Atau Sekadar Bertanya pada Tetangga Sebelah
+
+Dipenuhi semangat detektif amatir (dan sedikit kafein dari kopi paginya yang mulai bekerja), Reginald memutuskan untuk mencari pendapat ahli. Pilihan pertama adalah Nyonya Higgins dari apartemen sebelah, seorang wanita yang koleksi patung porselen kucingnya hanya bisa disaingi oleh koleksi teori konspirasinya.
+
+"Kayu?" Nyonya Higgins mengulang, matanya menyipit curiga saat dia mengintip benda itu dari balik rantai pengaman pintunya. "Melengkung, katamu? Dengan lekukan? Oh, Reginald, itu jelas sekali. Itu adalah fragmen dari Tongkat Pengendali Cuaca Suku Aztec Kuno yang Hilang. Mereka menggunakannya untuk memanggil hujan... atau menghentikan tetangga yang berisik memutar musik disko terlalu keras di malam hari." Dia berhenti sejenak, lalu menambahkan dengan nada berbisik, "Pastikan kau tidak menyimpannya di dekat microwave. Interaksi frekuensi bisa menyebabkan badai petir lokal di dapurmu."
+
+Merasa tidak terlalu tercerahkan (dan sedikit khawatir tentang potensi badai di dapurnya), Reginald beralih ke sumber pengetahuan modern: internet. Dia menghabiskan dua jam berikutnya tersesat dalam forum-forum yang didedikasikan untuk "Identifikasi Benda Aneh yang Ditemukan di Tempat Tak Terduga". Hasilnya adalah serangkaian teori yang semakin fantastis, mulai dari tulang jari kaki Bigfoot prasejarah hingga bagian dari pesawat luar angkasa yang jatuh pada tahun 1950-an dan disamarkan sebagai kayu biasa oleh pemerintah. Satu pengguna bahkan bersikeras bahwa itu adalah bukti fisik dari "Dimensi Kaus Kaki Hilang", tempat semua kaus kaki yang tidak berpasangan menjalani kehidupan kedua yang bahagia.
+
+Reginald mulai merasa pusing. Dunia ini jauh lebih rumit dan aneh daripada yang ia bayangkan. Mungkin saja kolong tempat tidurnya bukan sekadar tempat debu, tapi persimpangan antar-realitas di mana artefak aneh muncul begitu saja.
+
+## Pencerahan yang Mengecewakan Dan Penemuan yang Lebih Aneh
+
+Kebenaran, seperti yang sering terjadi, jauh lebih membosankan dan sedikit memalukan. Saat sedang meratapi nasibnya sebagai penjaga artefak misterius yang tidak dia inginkan, mata Reginald menangkap sesuatu yang familier di sudut kamarnya: gantungan baju kayu yang patah di bagian bahunya. Dia mengambil gantungan itu, lalu mengambil lagi benda kayu misterius dari kolong tempat tidur. Dengan perasaan tak enak yang mulai merayap, dia menyatukan keduanya. Cocok. Sempurna. Benda kayu misterius itu hanyalah ujung gantungan baju yang patah, mungkin akibat insiden menjemur jaket musim dinginnya yang terlalu berat minggu lalu.
+
+Rasa kecewa menjalari Reginald seperti sengatan listrik statis yang lemah. Tidak ada sekte rahasia, tidak ada Tongkat Pengendali Cuaca, tidak ada tulang Bigfoot. Hanya sampah biasa. Dunia kembali menjadi tempat yang membosankan dan dapat diprediksi.
+
+Namun, saat dia hendak membuang potongan kayu itu dengan jijik, dia teringat tujuan awalnya: penjepit kertas perak berukiran burung hantu. Di mana benda itu? Dengan putus asa, dia membuka kulkas untuk mengambil segelas jus jeruk (karena kekecewaan membuatnya haus). Dan di sanalah, bertengger dengan angkuh di atas karton susu, penjepit kertas kesayangannya. Burung hantu perak itu tampak menatapnya dengan ekspresi yang mengatakan, "Sudah kubilang, kan? Tempat paling logis terakhir yang kau cari."
+
+Reginald menutup pintu kulkas perlahan. Dia tidak tahu bagaimana penjepit kertas itu bisa sampai di sana. Mungkin ada hukum fisika lain yang berlaku khusus untuk alat tulis perkantoran. Atau mungkin Nyonya Higgins benar tentang sesuatu, hanya saja bukan tentang kayu, melainkan tentang microwave dan portal dimensi. Untuk saat ini, Reginald memutuskan satu hal: kolong tempat tidurnya akan tetap menjadi zona terlarang. Bukan karena takut, tapi karena siapa tahu? Mungkin lain kali dia akan menemukan sesuatu yang *benar-benar* menarik di sana. Seperti sendok teh yang hilang dari tahun 1998.
+
+---
+**Illustration:** "A man in overly neat pajamas peering cautiously under a ridiculously high, old-fashioned mahogany bed. Underneath, amongst comical dust bunnies shaped like small animals, lies a single, oddly curved piece of dark wood spotlighted dramatically by his phone's flashlight. In the background, slightly out of focus, a silver owl paperclip is perched absurdly on top of a milk carton inside an open refrigerator."

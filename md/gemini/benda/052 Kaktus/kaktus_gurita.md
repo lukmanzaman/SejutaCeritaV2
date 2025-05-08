@@ -1,0 +1,55 @@
+# Duri dan Tentakel di Tepi Senja
+
+## Introduksi Profesor dan Obsesinya yang Agak Berduri
+
+Namaku Profesor Armadillo Purbawisesa, meskipun sejujurnya, gelar 'Profesor' itu lebih merupakan aspirasi daripada kualifikasi formal yang diakui oleh lembaga mana pun yang peduli pada hal-hal sepele seperti ijazah atau publikasi ilmiah yang tidak melibatkan tanaman gurun yang dibujuk untuk berenang. Aku tinggal di sebuah bungalow tepi pantai yang, jika dilihat dari sudut tertentu saat matahari terbenam dan matamu sedikit menyipit, mungkin tampak *agak* menawan. Dari sudut lain, atau pada waktu lain, atau dengan penglihatan normal, tempat itu lebih mirip tumpukan kayu apung yang menyerah pada gravitasi dan salinitas.
+
+Di sinilah, di laboratorium daruratku yang beraroma rumput laut dan ambisi yang mengering, aku mengejar mimpi besar: Kaktus Air Laut. Ya, kau tidak salah dengar. Sebuah tanaman sukulen yang tidak hanya mampu bertahan hidup, tetapi juga berkembang biak di tengah terjangan ombak dan sengatan ubur-ubur. Orang-orang menyebutku gila. Mereka bilang itu melawan hukum alam, termodinamika, dan akal sehat secara umum. Aku bilang, mereka hanya kurang imajinasi dan mungkin sedikit terlalu kering. Alam semesta ini penuh kejutan, dan aku yakin salah satunya berbentuk kaktus yang bisa berjemur di karang sambil sesekali menyapa ikan badut. Fokus utamaku saat ini adalah *Cephalopodocereus paradoxus*, spesies rekayasa genetikaku sendiri yang, sejauh ini, lebih menunjukkan kecenderungan untuk membusuk dengan anggun daripada berfotosintesis di bawah air.
+
+## Sang Tetangga dan Oktopoda Kesayangannya yang Licin
+
+Masalah utamaku bukanlah skeptisisme dunia atau bungalow yang mengancam runtuh setiap kali camar mendarat terlalu keras di atap. Masalah utamaku tinggal di sebelah, di rumah yang secara mencurigakan lebih kokoh, milik seorang pensiunan penyelam mutiara bernama Kapten Sotong. Kapten Sotong adalah pria dengan kulit sekasar ampelas dan tatapan mata yang seolah berkata, "Aku sudah melihat hal-hal aneh di dasar laut, dan kau, Nak, mulai mendekati level keanehan itu."
+
+Namun, bukan Kapten Sotong yang menjadi pusat perhatianku. Melainkan teman serumahnya, atau lebih tepatnya, teman seakuariumnya: seekor gurita Pasifik raksasa bernama Reginald. Reginald bukanlah gurita biasa. Setidaknya, tidak menurut teoriku. Sementara Kapten Sotong melihatnya sebagai pendengar yang baik (gurita memang terkenal tidak banyak menyela) dan sesekali teman bermain catur (meskipun Reginald cenderung menyapu bersih bidak dengan tentakelnya jika kalah), aku melihat sesuatu yang jauh lebih dalam. Aku melihat kunci evolusi kaktusku. Aku yakin, seyakin garam itu asin dan pajak itu menyakitkan, bahwa Reginald menyimpan semacam 'cetak biru akuatik' dalam DNA-nya, semacam kearifan cair purba yang bisa, jika diekstraksi dan disuntikkan dengan benar (mungkin dicampur sedikit pupuk kompos dan harapan), memungkinkan *Cephalopodocereus paradoxus* ku untuk akhirnya menerima takdir basahnya.
+
+## Upaya Pendekatan Ilmiah yang Agak Basah dan Penuh Lendir
+
+Tentu saja, mendapatkan akses ke kearifan cair Reginald bukanlah perkara mudah. Kapten Sotong sangat protektif terhadap teman bertentakelnya itu. Setiap kali aku mencoba mendekati akuarium raksasa di halaman belakangnya dengan membawa stoples sampel, jaring kecil, atau sekadar senyum penuh harap dan pertanyaan tentang siklus reproduksi cephalopoda, Kapten Sotong akan muncul entah dari mana, biasanya sambil mengasah pisau kerang tua atau sekadar berdiri diam dengan tatapan mengintimidasi.
+
+"Pagi, Profesor," sapanya suatu hari, saat aku sedang 'mengagumi' struktur tentakel Reginald dari balik pagar bambu yang reyot. Aku sedang memegang termometer digital panjang, berpura-pura mengukur suhu udara ambien di dekat akuarium.
+"Pagi, Kapten," jawabku, mencoba terdengar santai. "Hari yang indah untuk... ekosistem pesisir, bukan?"
+"Memang," Kapten Sotong mengangguk pelan, matanya tak lepas dari termometerku. "Reginald tampak sedikit gelisah hari ini. Mungkin dia merasakan getaran... ambisius dari sebelah."
+
+Aku menelan ludah. "Hanya mengamati, Kapten. Murni observasi ilmiah. Aku percaya ada simbiosis menarik antara flora terestrial dan fauna laut yang belum tergali."
+"Simbiosis, ya?" Kapten Sotong mengelus janggutnya yang kasar. "Terakhir kali seseorang bicara simbiosis di dekat Reginald, dia mencoba 'bersimbiosis' dengan topi selamku. Butuh tiga orang dan seember ikan sarden untuk melepaskannya."
+
+Pada kesempatan lain, aku mencoba pendekatan yang lebih halus. Aku meninggalkan sepotong kecil kaktus *Cephalopodocereus* di dekat filter akuarium, berharap Reginald akan 'berinteraksi' dengannya secara alami. Keesokan harinya, kaktus itu hilang. Hatiku berdebar kencang. Apakah ini dia? Apakah transfer pengetahuan antarspesies telah dimulai? Ternyata tidak. Kapten Sotong menemukannya tersangkut di salah satu mainan kapal karam plastik Reginald, tampaknya digunakan sebagai hiasan baru. Kaktus itu tampak lebih layu dan sedikit terhina. Ini jelas sebuah kemunduran, atau mungkin, seperti yang aku catat di jurnal penelitianku, "Fase penolakan awal dalam proses adaptasi interkingdom."
+
+## Kompetisi Kaktus Tahunan dan Tekanan yang Menusuk Duri
+
+Situasi menjadi semakin mendesak dengan mendekatnya Pameran Kaktus dan Sukulen Pesisir Tahunan ke-37. Ini bukan sekadar pameran biasa. Ini adalah ajang pembuktian bagi para pegiat tanaman berduri di seluruh negeri bagian. Hadiah utamanya tahun ini adalah sesuatu yang membuat jantung botani mana pun berdebar lebih kencang: satu karung penuh "Pupuk Super Konsentrat Guano Kelelawar Laut Fosil dari Gua Tersembunyi Pulau Komodo" (nama yang terdengar jauh lebih mengesankan daripada komposisi sebenarnya, yang mungkin hanya kotoran burung camar biasa yang dikemas ulang). Aku *harus* memenangkan pupuk itu. *Cephalopodocereus paradoxus* membutuhkannya. Aku membutuhkannya. Reputasiku (yang agak fiktif) membutuhkannya.
+
+Tekanan ini membuatku semakin nekat dalam upayaku mendapatkan sampel dari Reginald. Aku mulai mempertimbangkan metode yang lebih... langsung. Mungkin menyelinap di malam hari? Mengalihkan perhatian Kapten Sotong dengan cerita palsu tentang penampakan putri duyung? Menawarkan Reginald teka-teki silang yang sangat sulit agar dia sibuk?
+
+## Penemuan Lendir yang Mengubah Segalanya (Atau Mungkin Hanya Membuat Lengket)
+
+Terobosan datang secara tak terduga. Suatu sore, badai tropis kecil melanda pesisir. Angin menderu, hujan turun seperti tirai air, dan ombak mengamuk, mengirimkan percikan air laut hingga ke halaman belakang Kapten Sotong. Aku meringkuk di laboratoriumku, mengkhawatirkan atap dan prototipe kaktus terbaruku, ketika aku melihatnya.
+
+Di tengah kekacauan, sebagian air dari akuarium Reginald tampaknya meluap karena guncangan badai. Dan di genangan kecil dekat pagar pembatas, berkilauan sesuatu yang bening dan agak berlendir. Mungkinkah? Dengan jantung berdebar, mengabaikan angin dan hujan, aku berlari keluar dengan sebuah pipet steril (yang biasanya kugunakan untuk memberi vitamin pada kaktus San Pedroku yang murung).
+
+Ya! Itu lendir gurita! Mungkin hanya sedikit, bercampur air hujan dan pasir, tapi itu adalah sampel! Aku berhasil! Dengan tangan gemetar, aku mengumpulkan cairan berharga itu dan membawanya kembali ke laboratorium. Ini adalah momennya. Aku segera menyiapkan jarum suntik mikro, mengisinya dengan lendir Reginald yang telah kucampur dengan larutan nutrisi rahasia (resep keluarga yang melibatkan air kelapa fermentasi dan sedikit keberuntungan). Aku memilih spesimen *Cephalopodocereus paradoxus* yang paling menjanjikan, yang kuberi nama 'Harapan Basah', dan dengan hati-hati menyuntikkan ramuan itu ke pangkal batangnya.
+
+Aku menunggu. Satu jam. Dua jam. Semalaman. Keesokan paginya, matahari bersinar cerah, badai telah berlalu. Aku bergegas memeriksa Harapan Basah. Apakah dia bersinar dengan aura akuatik? Apakah durinya mulai menyerupai tentakel mini? Apakah dia... berbicara dalam bahasa ikan?
+
+Tidak ada. Kaktus itu tampak persis sama seperti kemarin. Mungkin sedikit lebih hijau, tapi itu bisa jadi karena efek plasebo atau pencahayaan pagi. Namun, ada satu perubahan kecil. Di ujung salah satu durinya, tersangkut sesuatu yang berkilau. Sebuah kancing manset perak. Aku mengenalinya. Itu kancing manset milik Kapten Sotong yang hilang minggu lalu, yang dia yakin dicuri oleh seekor kepiting kleptomaniak. Rupanya, Reginald memang punya kebiasaan mengumpulkan benda berkilau, dan sebagian 'lendir' yang kukumpulkan mungkin hanyalah air liur gurita yang bercampur air akuarium saat dia sedang bermain dengan 'harta karun' barunya. Lendir itu tidak mengandung kearifan purba, hanya... bekas kancing.
+
+## Kesimpulan yang Lembap Berduri dan Agak Mengecewakan
+
+Aku tidak memenangkan kompetisi kaktus tahun itu. Harapan Basah, meskipun selamat dari suntikan lendir gurita (dicampur kancing), tidak menunjukkan tanda-tanda adaptasi laut yang revolusioner. Aku harus puas dengan juara ketiga dalam kategori "Tanaman Paling Membingungkan Secara Konseptual". Pupuk guano legendaris itu jatuh ke tangan Nyonya Dahlia dari kompleks sebelah, yang menanam Begonia raksasa yang tampak mencurigakan seperti hasil rekayasa genetika tingkat militer.
+
+Hubunganku dengan Kapten Sotong sedikit canggung setelah insiden kancing manset (aku mengembalikannya diam-diam, menaruhnya di dekat pot bunga favoritnya). Reginald, tampaknya tidak terpengaruh oleh peranku yang tidak sengaja dalam petualangan lendirnya, terus menjalani hidupnya sebagai gurita peliharaan yang bahagia, sesekali mencuri benda berkilau dan mengabaikan potensi evolusionernya yang luar biasa (setidaknya menurutku).
+
+Dan aku? Aku kembali ke papan gambar, atau lebih tepatnya, ke meja laboratoriumku yang reyot. Mungkin kuncinya bukan pada gurita. Mungkin ikan buntal? Atau teripang? Atau mungkin aku hanya perlu menerima bahwa beberapa tanaman memang ditakdirkan untuk tetap kering dan berduri. Tapi entah kenapa, memikirkan *Cephalopodocereus paradoxus* yang berenang gembira di antara terumbu karang masih membuatku tersenyum. Dunia ini tempat yang aneh, dan mungkin, hanya mungkin, di suatu tempat di luar sana, ada kaktus yang sedang belajar menahan napas. Aku hanya perlu terus mencari... dan mungkin menjauh dari akuarium tetangga untuk sementara waktu.
+
+---
+**Illustration:** "A frantic, wild-haired professor in a messy lab coat attempting to subtly extract slime from a giant, bored-looking octopus in a huge aquarium using a ridiculously long turkey baster, while an old salty sea captain watches suspiciously from the background, sharpening a clamshell. The scene is cluttered with bizarre cacti, beakers bubbling with green liquid, and random shiny objects collected by the octopus, all set in a ramshackle beach bungalow lab during a comical tropical storm visible through the window."

@@ -1,0 +1,52 @@
+# Kronik Sumur Terkutuk dan Traktor Pemberontak
+
+### Prolog Mengenai Sebuah Desa dan Ketidakpastian Hidrologisnya
+
+Desa Suka Mundur adalah jenis tempat yang, jika Anda mencoba mencarinya di peta modern yang dibuat oleh satelit canggih dengan sensor termal dan kemampuan melihat menembus awan, kemungkinan besar hanya akan menampilkan lahan kosong bertuliskan "Area Dengan Tingkat Kepastian Geografis Rendah". Bukan karena desa itu tidak ada, tentu saja ada, tetapi lebih karena para pembuat peta tampaknya sepakat secara diam-diam bahwa memetakannya dengan akurat akan menghabiskan terlalu banyak energi mental yang lebih baik digunakan untuk, katakanlah, merenungkan arti keberadaan atau mencari kaus kaki yang hilang.
+
+Fokus utama, atau mungkin satu-satunya sumber kebanggaan kolektif Desa Suka Mundur, adalah sebuah sumur tua yang dikenal sebagai Sumur Angin Puyuh. Dinamakan demikian bukan karena sering ada angin puyuh di sekitarnya (iklim di sana cenderung stabil membosankan), melainkan karena menurut legenda turun-temurun yang diceritakan dengan berbagai tingkat dramatisasi berlebihan, air sumur itu berasal dari pusaran air surgawi yang secara tidak sengaja menumpahkan sebagian isinya ke bumi saat sedang dikejar oleh komet nakal. Legenda yang lebih baru dan kurang puitis menambahkan bahwa airnya memiliki khasiat membuat tomat mengeluarkan melodi syahdu saat matang, meskipun satu-satunya "bukti" adalah Pak Sobirin yang bersumpah mendengar tomat cerinya menyanyikan lagu keroncong tempo lambat suatu subuh, sebuah klaim yang sebagian besar penduduk desa anggap sebagai efek samping terlalu banyak menghirup asap dari pembakaran jerami.
+
+Pak Sobirin sendiri adalah figur penting dalam narasi ini, bukan karena jabatannya (dia hanyalah petani biasa yang sawahnya lebih sering ditumbuhi ilalang filosofis daripada padi), tetapi karena dialah yang pertama kali menyadari ada sesuatu yang sangat, sangat salah.
+
+### Bab Satu: Di Mana Air Menghilang dan Sebuah Mesin Pertanian Mengambil Cuti Tanpa Izin
+
+Semua berawal pada hari Selasa yang cerah dan tidak mencurigakan, jenis hari Selasa yang membuat Anda berpikir bahwa alam semesta mungkin sedang berbaik hati atau setidaknya sedang sibuk mengurus masalah di galaksi lain. Pak Sobirin, dalam sesi observasi rutinnya terhadap pola terbang capung di atas pematang sawah (dia sedang mengembangkan teori revolusioner tentang hubungan antara aerodinamika capung dan harga pasar cabai rawit), mendapati tenggorokannya kering.
+
+Pergilah dia ke Sumur Angin Puyuh dengan ember butut kesayangannya yang dihiasi stiker grup musik lawas yang sudah pudar. Saat dia menurunkan timba, alih-alih bunyi 'plung' yang memuaskan diikuti sentakan berat air, yang terdengar hanyalah bunyi 'klontang' yang menyedihkan saat timba membentur dasar sumur yang kering kerontang. Kering. Lebih kering dari humor seorang petugas pajak di akhir bulan.
+
+Kepanikan, fenomena langka di Desa Suka Mundur yang biasanya hanya dipicu oleh habisnya persediaan kopi atau kedatangan tak terduga dari sanak saudara jauh, mulai menyebar seperti gosip di arisan ibu-ibu. Situasi diperparah oleh laporan kedua yang tak kalah mengkhawatirkannya: traktor kesayangan Pak Karto, sebuah mesin tangguh yang dicat warna merah jambu mencolok (hasil dari kesalahpahaman fatal saat membeli cat diskon), telah lenyap dari garasinya.
+
+Kecurigaan, seperti biasa dalam situasi krisis di Suka Mundur, langsung diarahkan ke satu-satunya entitas eksternal yang mereka kenal dan sedikit takuti: Desa Maju Terus. Desa tetangga ini dihuni oleh orang-orang yang dianggap terlalu pragmatis, terlalu efisien, dan (yang paling parah) tidak memiliki sumur legendaris sendiri. Jelas, mereka iri. Jelas, mereka adalah dalangnya. Logika ini begitu kokoh di benak warga Suka Mundur sehingga tak seorang pun repot-repot mempertanyakan bagaimana cara mengangkut traktor seberat satu ton dan menyembunyikan seluruh isi sumur tanpa ada yang melihat.
+
+### Bab Dua: Rapat Darurat, Petunjuk Gaib, dan Kedatangan Seorang Ahli Berbayar Ubi
+
+Kepala Desa Bejo, seorang pria yang kebijaksanaannya bersumber dari dua hal – pengalaman bertani selama empat dekade dan interpretasi mendalam atas pola tidur kucing kesayangannya, Si Belang – segera mengadakan rapat darurat di balai desa. Rapat tersebut, seperti kebanyakan rapat di Suka Mundur, dimulai dengan agenda jelas (menemukan air dan traktor) namun dengan cepat berubah menjadi ajang perdebatan sengit tentang topik-topik krusial lainnya, seperti resep pepes ikan terbaik, apakah burung gereja bisa dilatih membawa pesan, dan teori konspirasi terbaru mengenai mengapa harga pupuk selalu naik menjelang musim tanam.
+
+Sementara rapat berlangsung ricuh, Pak Sobirin, yang merasa investigasi langsung lebih produktif daripada mendengarkan argumen tentang superioritas sambal terasi dibanding sambal matah, melakukan penyisiran di sekitar sumur. Temuannya aneh: beberapa jejak kaki samar yang ukurannya tidak sesuai dengan sepatu bot petani manapun (lebih mirip sepatu pantofel?), remah-remah biskuit jahe (makanan yang sangat tidak populer di Suka Mundur), dan secarik kertas yang terlihat seperti halaman robek dari buku, berisi puisi tentang "kelembaban jiwa" dan "irigasi puitis". Ini semakin memperkuat teorinya bahwa capung-capung itu tahu sesuatu.
+
+Di tengah kebingungan, muncul Barnaby "Barn" Tuttle, seorang pria dari kota yang memperkenalkan diri sebagai "Konsultan Hidrologi Independen dan Apresiasi Fenomena Akuatik Tak Biasa". Desa menyewanya dengan kesepakatan barter yang rumit melibatkan pasokan ubi cilembu kualitas premium seumur hidup. Barn, alih-alih langsung memeriksa pipa atau level air tanah, lebih tertarik menggali detail legenda Sumur Angin Puyuh, mencatat dengan saksama cerita Pak Sobirin tentang tomat bernyanyi, dan mengukur medan magnet di sekitar sumur menggunakan alat yang mirip garpu tala raksasa.
+
+Ketegangan dengan Desa Maju Terus mencapai puncaknya saat delegasi Suka Mundur yang dipimpin oleh Pak Karto (masih berduka atas traktor merah jambunya) bertemu dengan perwakilan Maju Terus di perbatasan desa. Pertemuan yang dimaksudkan untuk diplomasi hampir berubah menjadi perang lempar lumpur setelah perwakilan Maju Terus dengan sinis bertanya apakah Sumur Angin Puyuh sekarang menyediakan layanan spa lumpur kering.
+
+### Bab Tiga: Tuas Tersembunyi, Pustakawan Haus, dan Kesalahpahaman Mekanis
+
+Barn Tuttle, setelah puas dengan data legendanya, akhirnya mulai memeriksa fisik sumur. Dia mengeluarkan alat terbarunya, sebuah perangkat berputar dengan sikat-sikat halus yang tampak seperti persilangan antara pengocok telur industri dan landak laut mekanis. Saat alat itu menyisir dinding bagian dalam sumur, terdengar bunyi 'klik' pelan.
+
+"Aha!" seru Barn, matanya berbinar seperti baru menemukan spesies baru amfibi. Dia menunjuk pada sebuah bagian dinding yang ukirannya sedikit berbeda – ukiran yang selama ini dianggap sebagai cacat produksi oleh penduduk desa, tapi oleh Pak Sobirin selalu dianggap mirip konstelasi bintang Biduk yang sedang bersin. Ternyata itu adalah penanda tuas tersembunyi.
+
+Dengan sedikit usaha (dan bantuan tiga petani kuat), tuas itu ditarik. Terdengar suara gemericik samar dari bawah tanah, diikuti oleh kembalinya bunyi 'plung' yang merdu saat timba Pak Sobirin akhirnya menyentuh permukaan air di dasar sumur. Airnya kembali!
+
+Tapi ke mana air itu pergi? Jejak lembab samar mengarah dari sumur, bukan ke Desa Maju Terus, melainkan ke arah rerimbunan bambu di pinggir desa, tempat sebuah pemandangan tak terduga menanti: sebuah bus tua yang dimodifikasi menjadi perpustakaan keliling, terparkir dengan canggung di antara rumpun bambu. Di sampingnya, tampak siluet traktor merah jambu Pak Karto, sebagian tertutup terpal.
+
+Pelakunya adalah Pak Slamet, pustakawan keliling yang ramah namun eksentrik, pemilik perpustakaan bernama "Oase Kata". Pak Slamet, ternyata, adalah seorang pecinta tanaman hias tropis langka yang fanatik. Koleksinya di dalam bus mulai layu karena kekeringan. Dalam keputusasaan, dia teringat sebuah catatan kaki di buku sejarah lokal kuno yang dia temukan, yang menyebutkan tentang sistem irigasi rahasia dari Sumur Angin Puyuh yang dibangun oleh seorang bangsawan penyair di abad ke-17. Dia menemukan tuas itu (berkat deskripsi puitis di buku tersebut) dan mengalihkan air untuk menyelamatkan anggrek bulan kesayangannya.
+
+Lalu traktor? "Oh, benda merah jambu besar itu?" kata Pak Slamet dengan polos. "Saya kira itu gerobak desa yang baru. Warnanya ceria sekali. Saya perlu mengangkut sekarung kompos cacing super premium dari pemasok saya di kota sebelah. Saya tidak tahu cara menyalakannya, jadi saya dorong saja pelan-pelan malam-malam."
+
+### Epilog: Di Mana Semuanya Kembali (Kurang Lebih) Normal
+
+Pak Slamet meminta maaf sebesar-besarnya, menawarkan permintaan maaf resmi dalam bentuk puisi haiku dan langganan gratis seumur hidup ke Oase Kata untuk seluruh penduduk Suka Mundur. Tawaran itu diterima dengan antusias (terutama bagian gratisnya). Pak Karto mendapatkan traktornya kembali, kini dengan aroma kompos yang khas. Barn Tuttle mendapatkan pembayaran ubi pertamanya dan menyatakan kasus ini "sangat memuaskan secara hidrologis-naratif".
+
+Perdamaian dengan Desa Maju Terus dipulihkan melalui pesta makan ubi cilembu bersama, di mana kedua desa sepakat untuk tidak setuju tentang keunggulan sumur masing-masing. Dan Pak Sobirin? Dia kembali ke sawahnya, kini yakin bahwa misteri terbesar bukanlah sumur atau traktor, melainkan mengapa, oh mengapa, biskuit jahe bisa muncul di tempat paling tidak terduga. Dia mulai mencatat teori barunya, melibatkan jaringan distribusi biskuit bawah tanah yang dijalankan oleh luwak. Desa Suka Mundur kembali tenang, atau setidaknya, kembali ke tingkat keanehan normalnya.
+
+---
+**Illustration:** "A whimsical scene in a rural village: an eccentric librarian type (Pak Slamet) sheepishly explaining himself beside a brightly pink tractor partially covered by a tarp, next to an old bus converted into a mobile library overgrown with exotic plants. Nearby, a group of confused farmers, one holding a faded band sticker bucket (Pak Sobirin), and an odd scientist-like figure (Barn Tuttle) holding a giant tuning fork, look on near an ancient well. In the background, a cat (Si Belang) sleeps peacefully on a bale of hay."

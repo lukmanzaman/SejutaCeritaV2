@@ -1,0 +1,44 @@
+# Perihal Buah Oranye dan Mesin Penghisap Debu Semesta
+
+## Di Mana Pepaya Lebih Penting Daripada Politik Lokal
+
+Kampung Kembang Sore bukanlah tempat yang akan Anda temukan di peta wisata, kecuali peta tersebut secara spesifik menandai lokasi-lokasi dengan tingkat keanehan di atas rata-rata nasional. Kampung ini terkenal bukan karena pemandangannya yang biasa saja, atau sungainya yang airnya sewarna teh susu basi, melainkan karena obsesi kolektif warganya terhadap satu jenis buah: pepaya. Di Kembang Sore, ukuran pepaya Anda menentukan status sosial, kelayakan kredit di warung kelontong, dan bahkan, pada suatu pemilihan kepala desa yang sangat membingungkan beberapa tahun lalu, hasil pemilu itu sendiri.
+
+Adalah Barnabas Kertolelono, seorang pria paruh baya dengan antusiasme terhadap pepaya yang berbatasan dengan fanatisme religius, yang menjadi pusat perhatian (dan seringkali keresahan) kampung akhir-akhir ini. Barnabas, atau Pak Barnabas sebagaimana ia lebih suka (dan bersikeras) dipanggil, meyakini bahwa pepaya bukan sekadar buah; itu adalah kanvas alam semesta, cerminan jiwa, dan jika ditanam dengan benar, mungkin bisa digunakan sebagai pengganti ban serep mobil. Tetangga sebelahnya, seorang penulis lepas bernama Joni yang terlalu banyak minum kopi dan terlalu sedikit berinteraksi sosial (dan kebetulan narator kita yang agak kurang bisa diandalkan ini), sering menjadi saksi (atau korban, tergantung perspektif) eksperimen pepaya Pak Barnabas.
+
+Kegemparan terbaru dimulai ketika sebuah truk besar, jenis yang biasanya mengangkut barang-barang industrial berat atau mungkin gajah sirkus yang sedang bad mood, tiba di depan rumah Pak Barnabas. Muatannya? Sebuah benda metalik berkilauan yang tampak seperti persilangan antara mesin cuci industri, gurita logam, dan sesuatu yang mungkin Anda temukan di ruang mesin pesawat luar angkasa yang didesain oleh komite yang mabuk. Benda itu, menurut Pak Barnabas dengan bangga, adalah "Pompa Vakum Partikel Sub-Atomik Pepaya Model Z-7", sebuah nama yang jelas-jelas ia karang sendiri saat itu juga.
+
+"Untuk apa benda sebesar itu, Pak?" tanya Joni suatu sore, berusaha terdengar santai sambil mengamati Pak Barnabas mengelap pompa raksasa itu dengan kain lap bermotif bunga-bunga.
+
+"Ah, Joni," sahut Pak Barnabas, matanya berbinar seperti lampu disko murahan. "Ini bukan sekadar pompa vakum biasa. Ini adalah kunci untuk membuka potensi terpendam sang pepaya! Dengan ini, aku bisa... yah, katakanlah aku bisa *mempercepat* proses pematangan dengan cara yang revolusioner." Penjelasan itu sama jelasnya dengan instruksi perakitan furnitur Swedia yang diterjemahkan bolak-balik melalui lima bahasa.
+
+## Suara Aneh di Malam Hari dan Teori Konspirasi Lokal
+
+Sejak kedatangan Pompa Z-7 (nama yang entah kenapa mulai diterima begitu saja oleh warga kampung), malam-malam di Kembang Sore tidak pernah sama lagi. Setiap sekitar pukul dua dini hari, sebuah suara dengungan rendah, diselingi bunyi *slurrrp* aneh dan sesekali dentuman *thwack* yang misterius, akan memenuhi udara. Suara itu berasal dari halaman belakang Pak Barnabas.
+
+"Dia pasti sedang menyedot sari pati bulan purnama langsung ke pepayanya," bisik Bu Parmi, pemilik warung, kepada Joni sambil menyerahkan sebungkus kerupuk. "Atau mungkin dia berkomunikasi dengan alien pepaya." Teori-teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan. Ada yang bilang Pak Barnabas mencoba membuat lubang hitam mini untuk membuang hama tanaman, ada pula yang curiga dia sedang melatih pasukan tupai untuk memanen pepayanya secara otomatis.
+
+Joni, sebagai narator yang (merasa) lebih rasional, punya teorinya sendiri. Ia memperhatikan bahwa setiap kali pompa itu beroperasi, lampu di rumah Pak Barnabas akan berkedip-kedip liar, dan kucing-kucing di sekitar kampung akan berjalan mundur selama beberapa menit. Ini jelas bukan sekadar mempercepat pematangan. Ini adalah sesuatu yang jauh lebih... aneh. Lebih aneh lagi, Pak Barnabas memasang semacam antena televisi model lama di atas pompa vakumnya, yang ujungnya selalu ia arahkan ke pohon pepaya paling besar di halamannya. "Untuk menangkap gelombang kosmik pemacu pertumbuhan," jelasnya singkat ketika Joni bertanya, sebelum kembali sibuk memoles nosel pompa yang sebesar kepala kerbau. Antena itu, yang tampak sangat tidak pada tempatnya, menjadi detail kecil yang mengganggu pikiran Joni, seperti remah biskuit di dalam kaus kaki.
+
+Sementara itu, pepaya-pepaya Pak Barnabas memang mulai menunjukkan perubahan. Mereka tumbuh dengan kecepatan yang tidak wajar. Satu pepaya di dekat antena televisi itu, khususnya, membengkak hingga ukurannya menyerupai—tidak berlebihan—seekor anak babi dewasa. Kulitnya mengkilap sempurna, warnanya oranye cerah yang hampir menyilaukan. Pak Barnabas menyeringai penuh kemenangan setiap kali ada warga yang lewat dan ternganga melihat pepaya raksasanya. Kontes Pepaya Tahunan Kembang Sore tinggal seminggu lagi, dan semua orang tahu siapa yang akan jadi juaranya.
+
+## Hari Penghakiman Pepaya dan Kebenaran yang Mengempis
+
+Hari Kontes Pepaya tiba. Lapangan desa dipenuhi warga yang bersemangat, pedagang makanan ringan, dan tentu saja, barisan pepaya-pepaya terbaik kampung. Tapi semua mata tertuju pada gerobak dorong yang didorong susah payah oleh Pak Barnabas, membawa Pepaya Raksasa-nya. Pepaya itu begitu besar sehingga membutuhkan gerobak khusus dan hampir tidak muat melewati gerbang lapangan.
+
+Para juri, tiga sesepuh kampung yang kredibilitasnya dalam menilai pepaya setara dengan kredibilitas politisi dalam menepati janji, mendekati mahakarya Pak Barnabas dengan penuh kekaguman. Pak Lurah, ketua juri, mengulurkan tangannya untuk menepuk-nepuk sang pepaya, sebuah gestur tradisional untuk menilai kepadatan dan kematangan.
+
+Saat itulah terjadi. Begitu jari Pak Lurah menyentuh permukaan kulit pepaya yang licin itu, terdengar suara *pssshhhhhhhhhtttt* yang panjang dan menyedihkan, seperti ban sepeda yang tertusuk paku tepat di hari gajian. Di depan mata semua orang, Pepaya Raksasa itu mulai mengempis. Bukan sekadar layu, tapi benar-benar kehilangan bentuknya, melipat ke dalam dirinya sendiri seperti balon pesta yang kehilangan semangat hidup. Dalam hitungan detik, yang tersisa di atas gerobak hanyalah seonggok kulit pepaya oranye yang layu dan tampak sangat, sangat kecewa.
+
+Keheningan melanda lapangan. Bahkan jangkrik pun berhenti berbunyi, mungkin karena syok atau sedang mencoba menahan tawa.
+
+Pak Barnabas berdiri mematung, mulutnya ternganga. Kemudian, dari arah rumahnya, terdengar bunyi *KLANG!* keras. Rupanya, antena televisi di atas Pompa Z-7, yang mungkin tidak terpasang dengan benar atau sekadar lelah dengan semua keabsurdan ini, jatuh menimpa tombol kontrol utama pompa. Tekanan vakum yang selama ini dengan hati-hati menjaga kulit pepaya tetap tegang dari dalam, mendadak hilang.
+
+Ya, benar. Pompa Vakum Partikel Sub-Atomik Pepaya Model Z-7 tidak digunakan untuk menyedot sari pati bulan atau berkomunikasi dengan alien. Pompa itu digunakan Pak Barnabas untuk menyedot hampir semua isi pepaya keluar, menyisakan kulitnya saja, lalu dengan hati-hati menggunakan tekanan vakum *terbalik* (sebuah konsep yang mungkin hanya masuk akal di kepala Pak Barnabas) untuk membuat kulit itu mengembang seperti balon raksasa. Antena televisi itu? Ternyata hanya berfungsi sebagai pemberat darurat (yang gagal) untuk katup pelepas tekanan manual yang rewel.
+
+"Ini... ini adalah seni performa!" seru Pak Barnabas tiba-tiba, berusaha menyelamatkan situasi. "Sebuah komentar tentang kefanaan eksistensi dan kekosongan di balik penampilan luar yang megah!"
+
+Tidak ada yang membelinya. Pak Barnabas didiskualifikasi, tentu saja. Tapi anehnya, warga Kembang Sore tidak terlihat marah. Mereka justru terlihat... terhibur. Mungkin karena di kampung yang terobsesi dengan pepaya, sebuah skandal pepaya yang spektakuler jauh lebih menarik daripada sekadar kontes biasa. Joni si penulis hanya bisa menggelengkan kepala sambil mencatat semuanya di buku notesnya, menyadari bahwa ceritanya kali ini akan jauh lebih aneh dari yang ia bayangkan. Dan mungkin, hanya mungkin, ia perlu mengurangi kopinya sedikit.
+
+---
+**Illustration:** "A comically oversized, slightly deflated papaya skin sitting sadly on a wooden cart in the middle of a village square. Beside it, a bewildered man in simple clothes (Barnabas) gestures wildly towards a ridiculously complex, steampunk-style vacuum pump machine in his yard, from which an old TV antenna has just fallen off dramatically. Villagers in the background are looking on with a mixture of shock, amusement, and utter confusion. The overall style is quirky and slightly absurd, reminiscent of a humorous book cover."

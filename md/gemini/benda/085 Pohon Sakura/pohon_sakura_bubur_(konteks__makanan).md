@@ -1,0 +1,48 @@
+# Bunga Merah Muda dan Kekacauan Berlendir
+
+## Di Mana Semuanya Bermula (Seperti Biasa, Dengan Kesalahpahaman)
+
+Barnaby Grumbles bukanlah orang yang mudah puas. Terutama jika menyangkut bubur. Bagi Barnaby, bubur bukanlah sekadar sarapan lembek untuk manula atau orang sakit; itu adalah kanvas, sebuah medium ekspresi kuliner yang potensinya belum tergali sepenuhnya oleh peradaban manusia yang, terus terang saja, lebih sibuk memikirkan cara membuat roti panggang yang tidak gosong sebelah. Obsesi terbarunya, yang telah berlangsung selama tujuh tahun, tiga bulan, dan sekitar sebelas hari (dia tidak terlalu detail), adalah menciptakan "Bubur Ketenangan Sakura".
+
+Resep legendaris ini—ditemukan tertulis di belakang tagihan pajak properti abad ke-19 yang ia beli di sebuah lelang barang antik karena salah mengira itu peta harta karun—mensyaratkan satu bahan kunci yang mustahil: kelopak segar dari pohon Sakura Isak Tangis (Salix sakura ‘Lacrimosa Dolorosa’) yang hanya tumbuh satu batang saja di seluruh dunia, tepatnya di tengah alun-alun kota kecil Little Puddleton. Pohon ini, yang secara botani lebih mirip persilangan antara dedalu merana dan mesin penjual permen kapas, terkenal karena dua hal: bunganya yang mekar hanya selama rata-rata 48 detik setiap beberapa tahun sekali pada waktu yang sama sekali tidak dapat diprediksi, dan penjaganya yang fanatik, Tuan Reginald Piffle dari Departemen Pertamanan, Kelopak, dan Hal-Hal Lain yang Mungkin Jatuh.
+
+## Rencana, Skema, dan Interupsi Birokrasi
+
+Upaya Barnaby untuk mendapatkan kelopak tersebut telah menjadi legenda lokal di Little Puddleton. Pernah ia mencoba menyamar sebagai lebah raksasa (kostumnya tersangkut di antena TV balai kota), menggunakan drone yang dikendalikan dengan sarung tangan oven (drone itu secara keliru mencoba menyerbuki topi seorang uskup yang sedang berkunjung), dan bahkan mencoba menghipnotis pohon itu dengan memainkan rekaman suara paus yang diputar mundur (ini hanya membuat anjing-anjing di sekitar menjadi sangat gelisah dan mempertanyakan pilihan hidup mereka).
+
+Setiap upaya digagalkan oleh Tuan Piffle, seorang pria yang tampaknya terbuat dari formulir rangkap tiga dan ketidakpercayaan umum terhadap siapa saja yang tersenyum sebelum jam makan siang. Piffle memiliki buku peraturan setebal batu nisan dan kecintaan yang tidak wajar pada stempel karet. "Mendekati flora Kelas III-B tanpa Formulir Persetujuan Warna 17-Alpha yang telah disahkan?" Piffle akan mendengus, muncul entah dari mana seperti jamur birokratis. "Denda lima puluh pound dan kewajiban menghadiri seminar setengah hari tentang 'Penghargaan Jarak Jauh Terhadap Tumbuhan'."
+
+Situasi ini semakin diperumit oleh kehadiran Dr. Elara Finch, seorang ahli botani molekuler dengan kacamata setebal dasar botol soda dan keyakinan teguh bahwa kelopak Sakura Isak Tangis mengandung senyawa unik yang dapat merevolusi industri makanan penutup rendah kalori. Elara mencoba pendekatan ilmiah, membombardir Piffle dengan data tentang resonansi polifenol dan stabilitas antosianin. Piffle hanya menatapnya kosong sebelum menyatakan, "Aktivitas molekuler yang tidak sah di dekat spesimen botani yang dilindungi. Itu melanggar Ayat 9, Sub-bagian Kumbang. Silakan isi Formulir Pengajuan Getaran 22-Gamma."
+
+Dan kemudian ada Agnes Periwinkle. Agnes tidak peduli tentang bubur, kelopak, atau molekul. Dia hanya penduduk Little Puddleton yang sering kali sial berada di tempat yang salah pada waktu yang sangat, sangat salah, biasanya ketika mencoba melakukan hal-hal biasa seperti mengirim surat atau membeli selai. Dia secara rutin mendapati dirinya didenda oleh Piffle karena "bernafas terlalu dekat dengan zona eksklusi kelopak" atau secara tidak sengaja terjerat dalam jaring penangkap kelopak darurat Barnaby.
+
+## Kejutan Musim Semi dan Kepanikan Umum
+
+Pada suatu Selasa pagi yang mendung, ketika Barnaby sedang menguji coba katapel bertenaga roti basi terbarunya dan Elara sedang menyiapkan spektrometer portabelnya (yang tampak mencurigakan seperti pengering rambut yang dimodifikasi), sesuatu yang tak terduga terjadi. Pohon Sakura Isak Tangis mulai menunjukkan tanda-tanda akan mekar. Bukan dalam beberapa tahun, bukan bulan depan, tapi *sekarang*. Gelembung-gelembung merah muda pucat mulai membengkak di cabang-cabangnya yang merana.
+
+Kepanikan melanda kuartet yang tidak harmonis itu. Barnaby menyadari resepnya hilang (terakhir terlihat digunakan sebagai tatakan cangkir teh). Elara menyadari baterai spektrometernya habis (dia menggunakannya tadi malam untuk mengeringkan kaus kakinya). Piffle panik karena dia belum menyiapkan Formulir Observasi Mekar Darurat 88-Delta. Agnes hanya ingin membeli perangko edisi terbatas bergambar landak bersepeda.
+
+Di tengah kekacauan, sebuah desas-desus menyebar seperti selai murah di atas roti hangat: seorang koki saingan misterius dari kota sebelah juga mengincar kelopak itu. Ini adalah kebohongan total, yang secara tidak sengaja dimulai oleh Piffle sendiri ketika dia salah membaca memo tentang inspeksi hama kumbang, tapi itu cukup untuk meningkatkan ketegangan ke tingkat komedi yang nyaris histeris.
+
+## Klimaks 48 Detik (Kurang Lebih)
+
+Saat kuncup pertama mulai merekah dengan enggan, melepaskan semburat warna merah muda pucat yang sekilas, alun-alun Little Puddleton sudah penuh sesak. Bukan karena pohon itu, tentu saja. Itu adalah hari Final Kejuaraan Balap Siput Sinkronisasi Tahunan Little Puddleton, sebuah acara yang melibatkan dua puluh gastropoda terlatih (atau setidaknya, sangat lambat) yang bergerak melintasi garis kapur dengan kecepatan yang menyiksa, diiringi musik polka yang dimainkan pada akordeon.
+
+Barnaby, mengabaikan para siput, melakukan terjangan terakhir ke arah pohon, bersenjatakan saringan teh dan harapan. Elara, setelah menemukan baterai cadangan di kantong keripiknya, mengarahkan spektrometernya seperti senjata sinar dari film fiksi ilmiah anggaran rendah. Piffle, sambil meniup peluit peraturan dengan panik, mengacungkan buku catatannya yang tebal, mencoba mengutip Peraturan 74-Koppa tentang "Interferensi Flora Selama Kompetisi Moluska Resmi".
+
+Agnes, yang akhirnya menemukan kantor pos hanya untuk diberitahu bahwa perangko landak sudah habis, berbalik dengan putus asa dan secara tidak sengaja menyenggol lengan Piffle tepat saat siput nomor #7 (bernama 'Lightning') melintasi garis finis dengan gaya yang jelas-jelas tidak sinkron.
+
+Buku catatan Piffle yang berharga, berisi setiap pelanggaran kecil dan pengamatan botani selama dua puluh tahun terakhir, terbang ke udara dalam gerakan lambat yang dramatis (atau mungkin hanya tampak lambat karena semua orang terganggu oleh siput) dan mendarat terbuka di kaki Barnaby.
+
+Di halaman yang terbuka, tertulis dengan tulisan tangan Piffle yang rapi namun sedikit gila: "Eksperimen Bubur Sakura #47: Gagal. Hipotesis: Kelopak tidak relevan. Kunci sebenarnya tampaknya adalah *embun* yang terkumpul di kelopak *hanya* jika suhu udara 17.4°C, kelembaban relatif 68%, dan seekor merpati pos bernama Cecil terbang melintas dari barat daya tepat saat kelopak ketiga dari cabang kedua jatuh secara alami. Perlu formulir baru untuk observasi merpati."
+
+Keheningan melanda (kecuali suara akordeon yang masih memainkan polka). Ternyata, Piffle bukan hanya penjaga pohon; dia adalah seorang calon alkemis bubur rahasia. Obsesinya menjaga pohon itu bukan hanya karena tugas, tetapi untuk melindungi eksperimen kulinernya yang absurd dan sangat spesifik. Resep yang dimiliki Barnaby dan Elara tidak lengkap, mungkin sengaja diterjemahkan salah oleh penjual barang antik yang sama liciknya. Desas-desus koki saingan? Murni fabrikasi Piffle untuk menakut-nakuti pesaing potensial. Kelopak-kelopak itu sendiri, seperti yang sekarang ditunjukkan oleh pembacaan cepat Elara, secara molekuler sangat biasa saja.
+
+## Aftermath yang Agak Lengket
+
+Barnaby merasa hancur sekaligus tercerahkan. Embun merpati? Itu membuka kemungkinan kuliner yang sama sekali baru! Elara merasa marah secara ilmiah tetapi juga sangat tertarik pada korelasi antara embun, merpati, dan sifat bubur yang optimal. Piffle, merah padam karena malu birokratis, tergagap menawarkan semacam kolaborasi—tentu saja, setelah semua Formulir Aplikasi Penelitian Embun Bersama (Seri Merpati) diisi dengan benar.
+
+Agnes Periwinkle tidak peduli. Dia hanya mengambil daftar belanjanya yang tertiup angin dari bawah seekor siput yang tampak puas, dan bersumpah untuk pindah ke kota di mana satu-satunya acara tahunan adalah pameran beton basah. Bubur Ketenangan Sakura tetap menjadi legenda, sebuah hidangan yang lebih banyak dibicarakan daripada dibuat, mungkin karena tidak ada yang bisa setuju formulir mana yang harus digunakan untuk mendokumentasikan lintasan terbang merpati bernama Cecil.
+
+---
+**Illustration:** "A chaotic town square scene: a weeping willow-like sakura tree with sparse pink blossoms is surrounded by absurdity. A chef in a slightly-too-small bee costume (Barnaby) lunges with a tea strainer. A scientist (Elara) aims a hairdryer-like device at the tree. A uniformed official (Piffle) blows a whistle while brandishing a thick rulebook, having just dropped another identical book. Snails race slowly on chalk lines in the foreground, ignored by most. A bewildered woman (Agnes) tries to retrieve a grocery list from under a racing snail. A single pigeon flies overhead purposefully. The style is whimsical, slightly frantic, and cartoonish, reminiscent of British humour illustrations."

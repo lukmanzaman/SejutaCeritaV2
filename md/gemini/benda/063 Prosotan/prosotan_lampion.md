@@ -1,0 +1,40 @@
+# Manual Pengereman Serat Nanas
+
+## Taman Kota dan Ambisi Monumental yang Licin
+
+Taman Kota "Harapan Jaya Sentosa Sejahtera Selalu," sebuah nama yang terdengar seperti dirancang oleh komite yang dibayar per suku kata, sejatinya hanyalah sepetak lahan hijau yang terjepit di antara gedung perkantoran berwarna krem pucat dan jalan raya yang deru knalpotnya menjadi simfoni abadi kota. Fungsi utamanya, sejauh yang bisa diamati, adalah menyediakan tempat bagi merpati untuk berkumpul dan merencanakan penguasaan dunia, atau setidaknya penguasaan sisa remah roti di tempat sampah terdekat. Namun, bagi Bambang Sutarjo, pensiunan insinyur tata ruang yang otaknya tampaknya menolak pensiun bersama tubuhnya, taman ini adalah kanvas kosong untuk mahakarya terbesarnya: "Prosotan Menuju Cakrawala Kebahagiaan."
+
+Prosotan ini, yang dibiayai sepenuhnya dari dana pesangon Bambang yang seharusnya cukup untuk perjalanan keliling dunia tiga kali (atau setidaknya membeli banyak sekali kerupuk), bukanlah prosotan biasa. Tingginya menjulang melampaui pohon akasia tertua di taman, sudut kemiringannya tampak menentang hukum fisika dan akal sehat sekaligus, dan materialnya adalah campuran baja tahan karat eksperimental dan sesuatu yang samar-samar mirip plastik daur ulang dari tutup botol soda. Bambang mengklaimnya sebagai "puncak evolusi rekreasi urban," sebuah pernyataan yang disambut dengan tatapan kosong oleh siapa saja yang cukup malang untuk terjebak dalam radius percakapannya.
+
+## Interferensi Iluminasi dan Energi Positif Kertas
+
+Namun, ambisi Bambang yang menjulang tinggi (secara harfiah) harus menghadapi tantangan dari arah yang tak terduga, atau lebih tepatnya, dari arah lampion. Dewi Lampionasih, seorang wanita paruh baya dengan antusiasme terhadap kerajinan kertas yang berbatasan dengan fanatisme religius, adalah ketua "Paguyuban Pelita Pencerah Jiwa." Kelompok ini, yang anggotanya tampaknya hanya Dewi sendiri dan beberapa tetangga yang terlalu sopan untuk menolak undangannya, memutuskan bahwa Taman Kota "Harapan Jaya Sentosa Sejahtera Selalu" adalah lokasi sempurna untuk instalasi seni terbaru mereka: "Simfoni Cahaya Pelita Hati."
+
+Instalasi ini, yang pada dasarnya adalah sekumpulan lampion berbagai ukuran dan warna yang digantung secara serampangan di sekitar (dan terkadang, di atas) struktur prosotan Bambang, diklaim oleh Dewi memiliki kemampuan "menyelaraskan frekuensi energetik taman" dan "memancarkan aura positif yang dapat dirasakan hingga radius lima meter, tergantung kelembaban udara." Bambang, tentu saja, melihatnya sebagai ancaman eksistensial terhadap integritas aerodinamis mahakaryanya. "Lampion-lampion itu," geramnya pada Pak Bejo, petugas keamanan taman yang tampak permanen lelah, "mengganggu aliran laminar udara di sekitar permukaan luncur! Ini bisa menyebabkan turbulensi tak terduga dan mengurangi kecepatan puncak hingga... yah, signifikan!"
+
+Dewi, di sisi lain, membalas dengan argumen yang sama ilmiahnya. "Getaran dari anak-anak yang meluncur itu," keluhnya kepada Pak Bejo sambil memegang formulir keluhan rangkap lima yang disediakan petugas itu dengan pasrah, "mengacaukan resonansi harmonis lampion-lampion saya! Energi positifnya jadi tidak stabil! Anda tahu apa artinya itu? Aura taman ini bisa menjadi *negatif*!"
+
+Pak Bejo hanya menghela napas. Baginya, energi positif atau negatif taman kurang relevan dibandingkan potensi seorang anak tersangkut di salah satu konstruksi ambisius ini. Kekhawatirannya terbukti tak lama kemudian.
+
+## Insiden Kecil dan Serat Nanas yang Mencurigakan
+
+Seorang bocah pemberani bernama Dodi, yang tampaknya menganggap tanda "BELUM SELESAI - BAHAYA!" sebagai undangan pribadi, mencoba meluncur di "Prosotan Menuju Cakrawala Kebahagiaan." Hasilnya tidak spektakuler, tapi cukup merepotkan. Ia tidak mencapai cakrawala, melainkan mendarat dengan selamat (meski sedikit bingung dan berbau kertas minyak) di tumpukan lampion berwarna ungu yang belum terpasang di ujung prosotan.
+
+Insiden ini memicu penyelidikan setengah hati dari Pak Bejo. Sementara Bambang dan Dewi sibuk saling menyalahkan ("Itu karena lampionmu menghalangi zona pendaratan!" vs "Itu karena prosotanmu terlalu curam dan tidak ber-aura positif!"), Pak Bejo memeriksa tali lampion yang putus di dekat lokasi pendaratan Dodi. Tali itu aneh. Bukan tali rafia biasa atau benang kasur. Warnanya kekuningan, seratnya kasar tapi kuat luar biasa. Dewi, ketika ditanya, dengan bangga menjelaskan bahwa itu adalah "tali serat nanas hibrida super kuat edisi terbatas," yang ia pesan khusus dari pemasok online yang namanya terdengar seperti dihasilkan oleh generator nama acak: "Solusi Tekstil Agro-Futuristik Nusantara." Ia memesan yang terkuat karena, menurutnya, "lampion sebesar ini butuh ikatan spiritual yang kuat dengan angkasa."
+
+Di sinilah segalanya mulai menjadi sedikit lebih absurd dari biasanya. Di balik label pengiriman tali itu, terselip catatan kecil yang ditulis tangan dengan tinta ungu: *"Perhatian: Hanya untuk Sistem Pengereman Darurat Prosotan Eksperimental Model X-7. Jangan digunakan untuk menggantung benda dekoratif yang mudah terbakar."*
+
+Pak Bejo menatap catatan itu. Lalu menatap prosotan. Lalu menatap tumpukan lampion yang tampak polos. Sebuah pemahaman yang mengerikan dan sekaligus menggelikan mulai merayap di benaknya. Lampion-lampion besar di ujung prosotan itu... bukanlah sekadar hiasan.
+
+## Klimaks Kinetik Bercahaya dan Pengereman Tak Terduga
+
+Ternyata, Bambang Sutarjo, di balik semua bualannya tentang aerodinamika, diam-diam menyadari bahwa prosotannya memang sedikit *terlalu* cepat. Mungkin bahkan fatal. Bekerja sama secara rahasia dengan "Solusi Tekstil Agro-Futuristik Nusantara" (yang tampaknya juga ahli dalam sistem pengereman eksperimental), ia merancang sistem pengereman darurat yang cerdik, yang disamarkan sebagai... Anda bisa tebak... lampion besar. Tali serat nanas super kuat itu adalah aktuatornya. Dewi Lampionasih, dalam obsesinya mencari tali terkuat untuk lampion "spiritual"-nya, tanpa sadar telah memesan komponen kunci untuk sistem keselamatan prosotan yang ia benci.
+
+Hari peresmian tiba, bersamaan dengan malam puncak festival "Simfoni Cahaya Pelita Hati." Suasana riuh. Bambang, dengan setelan safari terbaiknya, bersiap memotong pita (yang juga terbuat dari serat nanas). Dewi, mengenakan jubah berkilauan, memimpin kerumunan untuk "merasakan energi lampion" dengan menggoyang-goyangkannya.
+
+Tentu saja, takdir humoris alam semesta tak mau ketinggalan. Goyangan antusias kerumunan pada "lampion" pengereman secara tidak sengaja mengaktifkan sistem darurat tepat saat Bambang (sebagai peluncur pertama kehormatan) berada di tengah-tengah penurunan paling curam. Dengan suara *'Sssshhh-CLUNK'* yang aneh dan antiklimaks, prosotan berhenti mendadak. Bambang tergantung di tengah, ekspresinya campuran antara kaget, malu, dan sedikit mual. Kerumunan terdiam, lalu tawa canggung pecah. Instalasi seni dan wahana rekreasi itu kini menjadi monumen kegagalan ganda yang spektakuler.
+
+Pada akhirnya, setelah laporan setebal bantal sofa dari Pak Bejo, dewan kota memutuskan solusi birokratis yang paling aman: menyatakan seluruh kekacauan itu sebagai "Instalasi Seni Interaktif Kinetik Bercahaya." Tidak ada yang tahu artinya, tapi kedengarannya mahal dan penting, cukup untuk membuat semua orang lupa bertanya siapa yang akan membayar biaya evakuasi Bambang dari tengah prosotan. Bambang dan Dewi kini terlihat sering minum kopi bersama di taman, mungkin merencanakan proyek kolaboratif berikutnya: air mancur musikal bertenaga lampion, mungkin?
+
+---
+**Illustration:** "An absurdly steep playground slide in a mundane city park, ending abruptly mid-air. Dangling from the end of the slide, disguised as large, ornate paper lanterns, are strange mechanical braking devices made of thick, fibrous pineapple-fiber ropes. A man in a safari suit hangs precariously mid-slide, looking utterly bewildered. Below, a crowd of confused onlookers in mismatched festival attire stares up, while a grumpy park security guard sighs dramatically and writes on a ridiculously large clipboard."

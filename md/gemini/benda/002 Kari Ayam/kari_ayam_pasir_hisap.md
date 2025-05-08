@@ -1,0 +1,52 @@
+# Resep Bencana Berbumbu Fatal
+
+## Sebuah Departemen yang Lebih Rumit dari Namanya
+
+Ada lembaga pemerintah yang namanya begitu panjang dan membingungkan sehingga kebanyakan orang, termasuk pegawainya sendiri, cenderung menyingkatnya menjadi gumaman tak jelas saat ditanya di mana mereka bekerja. Departemen Pengawasan Limbah Kuliner Eksotis, atau DPKLKE, adalah entitas birokrasi yang lahir dari kepanikan moral sesaat parlemen setelah insiden "Sup Buntut Naga Meledak" tahun '98. Tugas utamanya, setidaknya di atas kertas setebal ensiklopedia, adalah memastikan bahwa sisa-sisa makanan yang aneh, ambisius, atau sekadar tidak bisa dijelaskan, tidak berakhir mencemari sumber air minum atau, lebih buruk lagi, menjadi inspirasi untuk acara masak-memasak di televisi kabel.
+
+Barnabas Pringgodani adalah roda penggerak kecil namun mengkilap dalam mesin raksasa DPKLKE. Sebagai Auditor Lapangan Junior Tingkat II (Sub-Bagian Rempah Non-Standar), tugasnya melibatkan kunjungan ke tempat-tempat yang namanya terdengar seperti lelucon buruk, membawa setumpuk formulir yang kepentingannya berbanding terbalik dengan tingkat keterbacaannya, dan memastikan bahwa apapun yang sedang dibuang, dibuang sesuai paragraf 17, sub-ayat 4c, amandemen revisi ketiga dari peraturan yang mungkin sudah tidak relevan lagi. Hari itu, tugasnya membawanya ke fasilitas riset "Kari Jaya Abadi", sebuah nama yang menjanjikan kelezatan abadi atau masalah pencernaan permanen. Laporan awal hanya menyebutkan "insiden minor terkait konsistensi produk tak terduga di area penahanan sekunder". Barnabas, bersenjatakan pulpen multi-warna dan bekal roti lapis keju (prinsipnya: jangan pernah makan di tempat kejadian perkara kuliner), berangkat dengan optimisme seorang lemming yang baru saja melihat pamflet liburan ke tebing.
+
+## Laboratorium Aroma dan Ambisi
+
+Fasilitas Kari Jaya Abadi tidak seperti pabrik makanan pada umumnya. Terletak di lokasi yang tampaknya dipilih karena ketidakmungkinan ditemukan oleh layanan pesan-antar pizza, bangunannya lebih mirip bunker peninggalan perang dingin yang diberi cat ulang warna kunyit pudar. Udara di sekitarnya terasa berat oleh aroma kari yang samar, namun dengan nada dasar kimiawi yang membuat hidung Barnabas berkedut curiga – sebuah reaksi yang biasanya hanya muncul saat ia tak sengaja mencium parfum beraroma kapulaga murahan di lift kantor.
+
+Ia disambut oleh Dr. Araminta Sastrowardoyo, Kepala Divisi Inovasi Rasa Abadi, seorang wanita dengan kacamata setebal dasar botol soda dan antusiasme yang biasanya hanya ditemukan pada ilmuwan gila di film kelas B atau penjual panci diskon. "Ah, Tuan Pringgodani dari DPL... DKLP... ah, sudahlah, departemen penting itu!" serunya, menjabat tangan Barnabas dengan kekuatan yang mengejutkan. "Anda datang di saat yang tepat! Kami baru saja mengalami... terobosan viskositas!"
+
+Dr. Araminta menjelaskan, dengan kecepatan bicara yang menyaingi baling-baling helikopter, tentang proyek terbaru mereka: kari ayam instan dengan "stabilisator kuantum" yang dirancang untuk menjaga kesegaran dan rasa otentik selama, secara teoretis, seribu tahun. "Hanya ada sedikit... kebocoran dinamika fluida di area penampungan limbah uji coba," jelasnya sambil lalu, seolah-olah membicarakan keran bocor. "Prototipe batch ke-734 sedikit lebih... *set* dari yang diharapkan." Sambil mengantar Barnabas menuju area belakang, Dr. Araminta menunjuk sepasang sepatu bot aneh berwarna perak mengkilap di sudut. "Oh, itu prototipe sepatu bot anti-gravitasi rendah kami. Bagus untuk berjalan di atas substansi semi-padat eksperimental. Belum masuk SOP Anda, kurasa?" Barnabas, yang sedang sibuk mencocokkan denah fasilitas dengan formulir Inspeksi Awal (Formulir DPKLKE-IA-Rev7b), hanya mengangguk tanpa memperhatikan. SOP adalah kitab sucinya; apa yang tidak tertulis di sana sama tidak relevannya dengan ramalan cuaca di planet Jupiter.
+
+## Danau Kuning yang Menghisap
+
+Area penampungan limbah uji coba bukanlah kolam beton suram yang dibayangkan Barnabas. Sebaliknya, ia menyerupai danau kecil yang tenang, permukaannya berwarna kuning-oranye pekat seperti kuning telur kosmik, beriak lembut dengan gelembung-gelembung kecil yang pecah melepaskan aroma kari yang kini begitu kuat hingga membuat mata Barnabas sedikit berair. Tampak seperti adegan pembuka film dokumenter tentang planet asing yang seluruhnya terbuat dari makanan India, atau mimpi buruk seorang vegetarian.
+
+"Ini dia!" seru Dr. Araminta dengan bangga. "Prototipe 734 setelah proses sentrifugasi awal. Indah, bukan? Konsistensinya hampir sempurna, sedikit terlalu... *mengikat*."
+
+Barnabas, sambil membungkuk untuk mengambil sampel "tanah" (yang lebih mirip bubur kental) di tepi danau kari itu untuk dimasukkan ke tabung uji steril sesuai prosedur (Sub-ayat 9f), tidak menyadari bahwa pijakannya adalah lapisan tipis kerak kering di atas substansi yang jauh lebih berbahaya. Dengan suara *slurp* yang tidak menyenangkan, tanah di bawah kakinya ambles, dan sebelah sepatunya terbenam dalam cairan kental berwarna kunyit itu. Lalu sebelah lagi. Dalam sekejap, ia sudah terperosok hingga lutut.
+
+Panik mulai merayapi tulang punggung Barnabas, sebuah sensasi dingin yang kontras dengan kehangatan aneh yang memeluk kakinya. Ini bukan lumpur biasa. Ada daya hisap yang pelan namun pasti, menariknya ke bawah dengan kekuatan yang mengingatkannya pada tagihan kartu kredit yang jatuh tempo. Dia berada dalam pasir hisap. Pasir hisap berbumbu kari ayam. Otaknya yang birokratis berputar, mencoba mencari formulir yang tepat untuk situasi ini. Formulir Laporan Kecelakaan Kerja? Formulir Permintaan Bantuan Darurat? Formulir Keluhan tentang Kondisi Kerja Tidak Aman Akibat Produk Kuliner Semi-Padat?
+
+## Observasi Ilmiah di Tengah Keputusasaan
+
+Dr. Araminta, alih-alih berteriak minta tolong atau melakukan sesuatu yang secara konvensional dianggap membantu, justru mengeluarkan buku catatan dan pena digital. Matanya berbinar di balik kacamata tebalnya.
+
+"Luar biasa!" pekiknya, mencatat dengan cepat. "Data empiris langsung dari subjek manusia! Tuan Pringgodani, bisa deskripsikan sensasi tekanan per sentimeter persegi? Apakah ada gradien suhu yang terasa? Tingkat viskositas hisapnya tampaknya sesuai dengan model simulasi F-17-gamma kami! Ini melampaui ekspektasi!"
+
+"Tolong... saya!" Barnabas berhasil tergagap, kini terbenam hingga pinggang. Aroma kari yang tadinya hanya mengganggu kini terasa menyesakkan. Dia bisa bersumpah dia merasakan potongan kentang (atau sesuatu yang kenyal seperti kentang) menyentuh pergelangan kakinya.
+
+"Tentu saja, tentu saja!" kata Dr. Araminta, meskipun nadanya lebih terdengar seperti sedang menenangkan kelinci percobaan. Ia meraih seutas tali tambang terdekat – yang ironisnya diikatkan pada sebuah drum bertuliskan "PELARUT ORGANIK MUDAH TERBAKAR" – dan melemparkannya ke arah Barnabas. Sayangnya, lemparannya kurang akurat dan tali itu malah tersangkut pada gumpalan besar berwarna putih pucat yang mengapung tak jauh dari Barnabas, yang tampak mencurigakan seperti potongan daging ayam raksasa hasil rekayasa genetika. "Ah, polimer koagulan alfa," gumam Dr. Araminta. "Selalu menghalangi."
+
+Usaha berikutnya melibatkan penggunaan sebuah dayung logam panjang yang biasanya digunakan untuk mengaduk batch kari skala industri. Namun, setiap kali Dr. Araminta mencoba mendorong dayung itu ke arah Barnabas, itu hanya menciptakan gelombang di danau kari, membuat Barnabas terombang-ambing dan tenggelam sedikit lebih dalam, seperti gabus malang di lautan sup kental.
+
+## Solusi yang Terlambat dan Solidifikasi Spontan
+
+Tiba-tiba, Dr. Araminta menepuk dahinya. "Sepatu bot itu! Sepatu bot anti-gravitasi rendah! Seharusnya Anda memakainya, Tuan Pringgodani! Mereka dirancang khusus untuk mendistribusikan berat badan di atas permukaan dengan tegangan rendah seperti ini!"
+
+Barnabas menoleh dengan susah payah. Di sana, tak jauh dari jangkauan, tergeletak sepasang sepatu bot perak mengkilap yang tampak konyol, mengejeknya dalam diam. Ironi situasi ini begitu pekat, hampir sekental substansi yang sedang menelannya perlahan. Dia akan mengisi Formulir Keluhan tentang Ketersediaan Alat Pelindung Diri yang Tidak Memadai (Formulir DPKLKE-APD-KM-Rev2), jika saja tangannya tidak sibuk meronta-ronta tanpa hasil.
+
+Namun, saat keputusasaan mencapai puncaknya, sesuatu yang aneh terjadi. Pasir hisap kari itu berhenti menarik. Perlahan, permukaannya mulai mengeras. Riak-riak berhenti, gelembung tak lagi muncul. Dalam beberapa menit, apa yang tadinya cairan kental berubah menjadi massa padat berwarna kuning-oranye, berkilauan di bawah cahaya lampu industri yang redup. Barnabas tidak lagi tenggelam. Sebaliknya, dia kini terperangkap, membeku dari pinggang ke bawah dalam bongkahan raksasa kari ayam abadi.
+
+Dr. Araminta mendekat dengan hati-hati, mengetuk permukaan yang kini keras itu dengan buku catatannya. "Fenomenal!" serunya, matanya bersinar lebih terang dari lampu neon di atas. "Fase solidifikasi spontan akibat paparan oksigen berkepanjangan! Stabilisator kuantumnya bereaksi di luar parameter yang diprediksi! Ini… ini penemuan abad ini!" Dia sibuk mencatat, mengabaikan tatapan nanar dari auditor malang yang kini menjadi bagian permanen dari lanskap laboratorium.
+
+Barnabas Pringgodani, Auditor Lapangan Junior Tingkat II, kini menjadi monumen bisu bagi ambisi kuliner yang sedikit terlalu bersemangat dan bahaya mengabaikan teknologi sepatu bot eksperimental. Dia hanya bisa berharap tim penyelamat dari DPKLKE akan segera datang, meskipun dia tahu mereka mungkin masih terjebak dalam labirin birokrasi pengisian Formulir Permintaan Evakuasi Lintas Departemen (Formulir DPKLKE-PEL-DD-Rev5), yang terkenal membutuhkan setidaknya tiga tanda tangan basah dan satu materai yang sulit ditemukan. Sementara itu, Dr. Araminta sudah mulai menyusun draf kasar untuk paten "Substansi Kental Berbasis Rempah dengan Kemampuan Solidifikasi Atmosferik Spontan". Setidaknya, pikir Barnabas getir, dia akan tercatat dalam sejarah. Mungkin sebagai catatan kaki di jurnal ilmiah yang tidak ada yang baca.
+
+---
+**Illustration:** "A hapless bureaucrat, wearing a slightly-too-small suit and tie, sunk up to his waist in a vast, bubbling, orange-yellow substance resembling giant curry chicken stew. He holds a clipboard helplessly. Nearby, an eccentric female scientist in a lab coat enthusiastically takes notes, ignoring his plight. In the background, a pair of shiny silver anti-gravity boots sit unused. The setting is a slightly grimy, industrial-looking bunker."

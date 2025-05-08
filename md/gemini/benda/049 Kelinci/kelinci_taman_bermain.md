@@ -1,0 +1,44 @@
+# Taman Bermain dan Seekor Auditor Berbulu
+
+## Pertemuan yang Lumrah Tapi Tidak Sama Sekali
+
+Bambang memutuskan bahwa taman bermain adalah tempat yang paling tepat untuk melarutkan kejenuhan tingkat menengah yang telah mengendap di jiwanya seperti ampas kopi yang terlupakan di dasar cangkir selama tiga hari. Matahari bersinar dengan intensitas yang sopan, tidak terlalu terik untuk membuat orang ingin mengutuk eksistensi lapisan ozon, tapi cukup hangat untuk meyakinkan kadal sesekali bahwa berjemur adalah ide yang brilian. Taman itu sendiri adalah contoh sempurna dari fasilitas publik yang dirancang oleh komite: ada ayunan yang berderit dengan nada minor yang menyedihkan, jungkat-jungkit yang tampaknya didesain untuk melontarkan anak-anak ke orbit rendah Bumi, dan sebuah perosotan plastik berwarna cerah yang memudar menjadi warna yang hanya bisa digambarkan sebagai "sedih".
+
+Di tengah panorama ketenangan urban yang medioker inilah Bambang pertama kali melihatnya. Seekor kelinci. Bukan kelinci liar coklat biasa yang kadang melintas dengan panik seolah dikejar tenggat waktu pajak. Ini adalah kelinci berwarna hitam legam dengan bercak putih di hidung yang memberinya ekspresi permanen seperti sedang mencium bau tidak enak. Yang membuatnya aneh bukanlah warnanya, melainkan perilakunya. Kelinci itu tidak sedang mengunyah rumput atau menggali lubang dengan semangat seorang tahanan yang merencanakan pelarian. Tidak, kelinci ini sedang... menginspeksi perosotan.
+
+Ia berdiri tegak dengan kaki belakangnya, telinganya berkedut-kedut seperti antena yang mencoba menangkap siaran radio dari dimensi lain. Matanya yang bulat dan gelap menatap permukaan plastik perosotan dengan intensitas seorang ahli permata yang memeriksa cacat pada berlian Hope. Sesekali, ia akan menunduk, mengendus-endus tepi perosotan, lalu mundur selangkah, memiringkan kepalanya, seolah sedang mempertimbangkan implikasi filosofis dari koefisien gesekan. Bambang, yang awalnya hanya ingin menikmati kedamaian semu, kini sepenuhnya terinvestasi pada drama mikro yang absurd ini. "Mungkin kelinci itu arsitek," pikirnya, lalu segera menepis ide itu sebagai terlalu waras untuk situasi tersebut.
+
+## Perspektif Seekor Profesional (yang Kebetulan Berbulu)
+
+Di dalam kepala Kelinci #734—yang lebih suka dipanggil Bleki dalam lingkungan informal yang sangat jarang terjadi—situasinya jauh dari lucu. Audit Lapangan Unit Rekreasi Anak Sektor 7G (Perosotan Utama, Kode: PRS-004 "Si Licin") ini sudah melewati jadwal. Laporan harus masuk sebelum jam matahari terbenam menurut standar operasional Direktorat Jenderal Penataan Vegetasi Rendah dan Perosotan Berstandar Nasional (DJ-PVRPBSN), sebuah lembaga yang keberadaannya dirahasiakan dari spesies dominan karena alasan yang terlalu birokratis untuk dijelaskan bahkan dalam memo internal.
+
+*Item Pemeriksaan 3.1: Integritas Struktural Permukaan Luncur.* Bleki mengendus lagi. Plastik polietilena densitas tinggi, standar industri, tapi ada goresan mikro di kuadran ketiga dari atas. *Catatan: Potensi bahaya tersangkut serat pakaian anak di bawah usia lima tahun. Tingkat risiko: Beta-Minus.* Telinganya berkedut, memproses data akustik ambien—derit ayunan itu jelas melanggar standar kebisingan Peraturan 88.b ayat 2. *Catatan Tambahan: Laporkan divisi lain.*
+
+*Item Pemeriksaan 3.2: Sudut Kemiringan Optimal.* Dengan menggunakan kumisnya sebagai kaliper presisi—sebuah teknik yang dipatenkan oleh Divisi Riset & Pengembangan Kelinci—Bleki memperkirakan sudutnya sekitar 38 derajat. Sedikit di bawah standar ideal 40 derajat untuk sensasi "wusss" yang memuaskan namun tetap aman. *Catatan: Merekomendasikan penyesuaian penyangga dasar sebesar 1.5 cm.*
+
+Di dekat pangkal perosotan, sebuah objek menarik perhatiannya: kotak jus bekas berwarna oranye terang. *Item Pemeriksaan 5.7: Kontaminasi Area Pendaratan oleh Sampah Non-Organik.* Bleki mendekat dengan hati-hati. Merek "Jus Ceria", varian rasa jeruk. Ini signifikan. Menurut Lampiran Z Peraturan 47-Gamma, minuman dengan kadar gula di atas 15g per 100ml dilarang dikonsumsi dalam radius 5 meter dari peralatan bermain aktif karena potensi hiperaktivitas yang tidak terduga dan risiko lengket yang resultan. *Catatan Kritis: Pelanggaran serius! Dokumentasikan dengan bukti fotografis (mental).* Keberadaan kotak jus ini bisa mempengaruhi metrik penggunaan perosotan secara keseluruhan. Birokrasi bekerja dengan cara yang misterius, bahkan untuk kelinci.
+
+## Eskalasi Kecurigaan dan Wortel Strategis
+
+Bambang, yang kini duduk di bangku terdekat, memutuskan untuk melakukan intervensi minimal. Dia mengeluarkan sepotong kecil wortel dari bekal makannya. "Hei, sobat kecil," katanya pelan, mengulurkan wortel itu.
+
+Bleki membeku. *Input sensorik tak terduga: Objek oranye, bentuk silinder, aroma akar-akaran manis. Spesies dominan (Homo Sapiens, Sub-spesies: Penonton Taman Bermain) menawarkan item.* Analisis cepat berputar di otaknya. *Apakah ini upaya suap? Kode rahasia dari agen lapangan lain? Atau sekadar... wortel?* Mengingat protokol ketat anti-korupsi DJ-PVRPBSN, menerima hadiah dalam bentuk apapun selama audit adalah pelanggaran berat. Namun, menolak secara terang-terangan bisa dianggap sebagai perilaku tidak kooperatif. Dilema etis yang rumit.
+
+Bleki memutuskan untuk mengabaikannya dengan sopan. Ia hanya menatap wortel itu selama 3.7 detik—waktu standar untuk menunjukkan pengakuan tanpa penerimaan—lalu kembali fokus pada inspeksi area pendaratan perosotan. Bambang menarik kembali wortelnya, merasa sedikit ditolak oleh seekor kelinci auditor. Dunia memang tempat yang aneh.
+
+## Insiden Perosotan dan Wahyu Kotak Jus
+
+Tiba-tiba, seorang anak kecil—spesimen Homo Sapiens pra-remaja, perkiraan usia 4 tahun, bergerak dengan kecepatan tidak menentu—berlari menuju perosotan. Bleki siaga satu. *Ancaman potensial terhadap integritas audit! Subjek bergerak menuju zona inspeksi aktif!* Tanpa pikir panjang, Bleki melakukan manuver pencegahan standar: tatapan intensitas tinggi yang diproyeksikan langsung ke mata subjek.
+
+Anak itu berhenti mendadak, menatap balik ke mata hitam Bleki yang tak berkedip. Ada sesuatu dalam tatapan kelinci itu—kombinasi antara otoritas birokratis dan peringatan samar tentang bahaya koefisien gesekan yang tidak terduga—yang membuat anak itu berpikir ulang. Setelah beberapa detik yang menegangkan, anak itu berbalik dan berlari menuju ayunan yang berderit. *Ancaman dinetralisir,* catat Bleki dalam hati, sedikit puas. *Efektivitas tatapan pencegahan: 98.7%.*
+
+Kini, fokusnya kembali pada kotak jus terkutuk itu. Itu bukan sekadar sampah. Posisi jatuhnya, tepat di jalur aliran air hujan potensial dari dasar perosotan, menunjukkan masalah drainase tersembunyi. Jika terjadi hujan lebat, genangan air bisa terbentuk di area pendaratan, menciptakan bahaya tergelincir tambahan yang tidak tercakup dalam manual standar. Ini temuan besar! Ini bisa jadi poin yang menaikkan status laporannya dari "Rutin" menjadi "Perhatian Khusus". Karirnya bisa melonjak! Atau setidaknya, dia mungkin mendapat jatah selada ekstra minggu depan.
+
+## Misi Selesai, Kebingungan Tersisa
+
+Dengan semua data terkumpul dan analisis selesai, Bleki mengetuk-ngetukkan kaki belakangnya tiga kali ke tanah—sinyal standar penyelesaian misi. Ia melirik sekali lagi ke arah Bambang, sebuah pandangan yang mengandung campuran kerumitan birokrasi, kepuasan profesional, dan sedikit kelelahan karena berurusan dengan dunia yang tidak menghargai pentingnya standar perosotan yang tepat. Lalu, dengan sebuah lompatan yang gesit dan terarah, ia menghilang ke dalam semak-semak azalea yang tampaknya tidak istimewa di tepi taman—yang Bambang kini curigai sebagai semacam portal antar-departemen kelinci.
+
+Bambang ditinggalkan sendirian di bangku taman, menatap perosotan yang kini tampak jauh lebih signifikan daripada lima belas menit yang lalu. Matanya tertuju pada kotak jus oranye yang tergeletak tak berdaya di dekat pangkal perosotan. Sebuah kotak jus. Yang entah bagaimana terasa seperti kunci dari sebuah misteri yang tidak pernah ia minta untuk terlibat di dalamnya. Dia menggelengkan kepalanya, mencoba mengembalikan rasa normalitas. Mungkin dia hanya butuh lebih banyak tidur. Atau mungkin, hanya mungkin, dunia ini memang dijalankan oleh kelinci-kelinci birokrat yang sangat peduli pada keselamatan perosotan. Keduanya terdengar sama-sama mungkin pada saat itu.
+
+---
+**Illustration:** "A black and white rabbit wearing tiny, invisible spectacles, meticulously measuring a brightly colored plastic playground slide with its whiskers, while intensely staring at a discarded orange juice box at the bottom of the slide. A bewildered human sits on a nearby park bench, watching the scene unfold with a carrot halfway to his mouth. The style should be whimsical and slightly absurd."

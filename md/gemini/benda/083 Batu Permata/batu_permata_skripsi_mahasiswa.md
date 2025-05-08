@@ -1,0 +1,75 @@
+# Riwayat Kerikil Ambisius dan Kopi Kedaluwarsa
+
+Bambang Kusumaatmaja, mahasiswa tingkat akhir jurusan Antropologi Terapan dan Studi Gorengan di Universitas Negeri Serabut (UNSera), menatap tumpukan kertas di hadapannya dengan pandangan nanar. Skripsinya, yang berjudul bombastis "Analisis Etnografi Pola Sedimentasi Kerikil di Saluran Drainase Utama Kota Serabut dan Kaitannya dengan Migrasi Musiman Jangkrik Malam," terasa lebih menyerupai tumpukan nota utang warteg ketimbang karya ilmiah. Kota Serabut sendiri adalah tempat yang aneh; terkenal bukan karena prestasinya, melainkan karena jumlah kaos kaki hilang yang tak terhitung dan trotoar yang secara periodik menghasilkan brokoli liar.
+
+## ## Pertemuan Tak Sengaja di Tepi Selokan
+
+Hari itu, Bambang sedang melakukan "riset lapangan," yang secara harfiah berarti jongkok di tepi selokan terbesar Kota Serabut sambil mencatat bentuk dan warna kerikil yang hanyut. Aroma khas campuran antara air comberan, bunga melati dari pedagang ronde malam sebelumnya, dan sedikit misteri industri (pabrik tahu di hulu sering bereksperimen dengan pewarna tekstil), menusuk hidungnya. Di tengah keputusasaan akademisnya, matanya menangkap kilauan aneh. Bukan emas, bukan ponsel terbaru yang jatuh, melainkan sebuah batu kecil, seukuran kelereng gundu yang sedikit penyok, namun memancarkan cahaya lembut berwarna ungu kehijauan saat terkena sinar matahari sore yang menerobos celah gedung arsip kota.
+
+Batu itu terasa hangat di tangannya. Bentuknya tidak simetris, permukaannya halus namun memiliki lekukan-lekukan ganjil, seolah dipahat oleh seniman abstrak yang sedang mabuk ciu. Tanpa pikir panjang, didorong oleh kombinasi antara kelelahan mental dan rasa ingin tahu yang tidak pada tempatnya, Bambang memasukkan batu itu ke saku celananya yang sudah lusuh. Mungkin bisa jadi tambahan data untuk lampiran skripsi, pikirnya. Lampiran 23: Batu Aneh Berkilau yang Tidak Ada Hubungannya Sama Sekali Dengan Topik Utama.
+
+Pulang ke kosannya yang pengap (ventilasi satu-satunya tertutup poster band indie lokal bernama "Kecoak Distorsi"), Bambang meletakkan batu itu di meja belajarnya, tepat di sebelah gelas bekas kopi instan tiga hari lalu. Anehnya, dia merasa sedikit lebih ringan. Mungkin hanya efek plasebo, atau mungkin karena dia berhasil menghindari cicak jatuh dari langit-langit saat berjalan pulang tadi. "Ah, keberuntungan kecil," gumamnya, lalu kembali menatap Bab 2 skripsinya yang mandek di paragraf kedua.
+
+## ## Profesor Nyentrik dan Tinta Ungu Keramat
+
+Pembimbing skripsi Bambang adalah Profesor Kuncoro Widagdo. Sosok legendaris di UNSera, bukan karena publikasi ilmiahnya yang mengguncang dunia (publikasi terakhirnya adalah tentang korelasi antara pola batik mega mendung dengan tingkat kemacetan di perempatan lampu merah), melainkan karena kebiasaannya yang eksentrik. Ruang kerjanya dipenuhi tumpukan buku yang disusun berdasarkan warna sampul, bukan topik. Beliau juga memiliki obsesi aneh: hanya mau menandatangani atau memberi catatan pada dokumen mahasiswa menggunakan pulpen tinta ungu merek "Merpati Terbang" edisi terbatas tahun 1986. Alasannya? "Tinta lain tidak memiliki vibrasi kosmologis yang tepat untuk transfer ilmu," begitu katanya suatu ketika pada Bambang.
+
+Pertemuan bimbingan berikutnya berjalan... aneh. Biasanya, Profesor Kuncoro akan menghabiskan separuh waktu mengeluhkan kualitas kertas HVS zaman sekarang atau menceritakan mimpinya dikejar oleh mesin fotokopi raksasa. Kali ini, beliau tampak lebih fokus. Bambang, dengan batu berkilau di sakunya, merasa sangat percaya diri mempresentasikan kemajuan (atau ketiadaan kemajuan) Bab 2-nya.
+
+"Hmm, Bambang," Profesor Kuncoro bergumam, mengetuk-ngetuk dagunya. "Analisis Anda tentang tekstur kerikil nomor 7 sungguh... provokatif. Terutama bagian di mana Anda mengaitkannya dengan pola migrasi burung gereja yang salah jalan."
+
+Bambang terdiam. Dia sama sekali tidak menulis tentang burung gereja. Dia menulis tentang endapan lumpur. Tapi Profesor Kuncoro tersenyum lebar. "Namun," lanjut sang profesor, nadanya berubah serius, "saya tidak bisa memberikan catatan revisi hari ini. Pulpen ungu keramat saya tintanya habis, dan persediaan tahun 1986 saya sudah menipis." Beliau menatap Bambang dengan tatapan penuh harap, seolah Bambang adalah agen rahasia pemasok alat tulis antik.
+
+Saat Bambang berjalan keluar ruangan profesor, kakinya tak sengaja menendang sebuah kotak kardus kecil di dekat pintu yang entah bagaimana terlewat dari perhatiannya tadi. Dari dalam kotak itu, menggelinding sebuah pulpen. Warnanya ungu. Mereknya "Merpati Terbang". Dan di bodinya tertera cap kecil: "Produksi 1986". Bambang memungutnya dengan takjub. "Wah, kebetulan sekali!" pikirnya, sama sekali tidak menyadari bahwa kotak itu sengaja diletakkan di sana oleh asisten profesor yang sudah hafal dengan ritual tahunan "kehabisan tinta keramat". Batu di sakunya terasa semakin hangat. Persepsi keberuntungannya mulai bekerja.
+
+## ## Efek Domino Keberuntungan Semu
+
+Sejak "menemukan" pulpen ungu keramat itu (yang langsung disambut Profesor Kuncoro dengan air mata haru dan janji nilai A-minus untuk mata kuliah pilihan "Filsafat Warung Kopi"), hidup Bambang terasa dipenuhi kebetulan-kebetulan menyenangkan. Dia selalu menemukan uang receh pas di kantong saat ingin membeli gorengan favoritnya (bakwan jagung setengah matang). Antrean di mesin fotokopi langganannya selalu kosong tepat saat dia datang. Bahkan kucing belang tiga milik ibu kos yang biasanya galak, kini sering menggesekkan badannya ke kakinya seolah mereka sahabat lama.
+
+Bambang mulai mengaitkan semua ini dengan batu ungu kehijauan di sakunya. Dia menamainya "Batu Keberuntungan Semu," meskipun bagian "Semu"-nya belum dia sadari. Keyakinannya tumbuh. Skripsinya mulai ditulis dengan kecepatan mengkhawatirkan, dipenuhi interpretasi liar dan kesimpulan prematur yang didasarkan pada "pertanda-pertanda" di sekitarnya.
+
+Suatu pagi, saat sedang buntu ide untuk Bab 4 (Dampak Sosiologis Bentuk Kerikil Terhadap Populasi Cacing Tanah), Bambang melihat sekelompok merpati di lapangan parkir kampus membentuk formasi yang, jika dilihat dari lantai tiga sambil sedikit memicingkan mata dan membayangkan dengan sangat keras, agak mirip dengan struktur molekul air H2O. "Aha!" serunya dalam hati. "Ini pasti pertanda! Kerikil adalah kunci struktur fundamental kehidupan! Air! Merpati! Semua terhubung!" Dia segera mengetik kesimpulan bombastis ini, mengabaikan fakta bahwa merpati kemungkinan besar hanya berkumpul karena ada mahasiswa lain yang baru saja menjatuhkan roti isinya.
+
+Dia juga mulai "beruntung" dalam hal-hal lain. Saat presentasi kemajuan di depan dosen penguji pendahuluan, laptopnya tiba-tiba *bluescreen*. Namun, tepat sebelum panik, proyektor secara otomatis beralih ke input sekunder yang terhubung ke ponselnya, menampilkan *screensaver* ikan koi berenang dengan damai. Salah satu dosen penguji, yang kebetulan penggemar berat ikan hias, langsung terkesan. "Pendekatan yang menenangkan, Bambang," katanya. "Visualisasi aliran data yang subtil." Bambang hanya bisa mengangguk, menganggap ini adalah campur tangan Batu Keberuntungan Semu yang mengendalikan teknologi demi kesuksesannya. Batu di sakunya terasa berdenyut lembut.
+
+Profesor Kuncoro, yang kini selalu ceria berkat pasokan tinta ungu tahun 1986 dari Bambang, memberikan masukan yang semakin absurd namun selalu dibingkai dengan kata-kata positif. "Bambang, hipotesis Anda bahwa kerikil berbentuk lonjong cenderung menarik jangkrik kidal sangat berani! Perlu data pendukung, tapi semangatnya... luar biasa!" Bambang, dibutakan oleh persepsi keberuntungannya, menganggap ini sebagai validasi mutlak.
+
+## ## Sidang Akhir yang Spektakuler (dan Kacau)
+
+Hari sidang akhir pun tiba. Bambang melangkah ke ruang sidang dengan keyakinan setinggi Monumen Nasional yang sedang diskon tiket masuk. Batu Keberuntungan Semu tersimpan aman di saku kemeja batiknya, dekat jantungnya. Dia merasa tak terkalahkan. Skripsinya, yang kini setebal kamus dwibahasa, dipenuhi diagram aneh (termasuk peta konstelasi bintang yang polanya dia klaim tercermin pada permukaan kerikil nomor 12) dan teori-teori revolusioner (seperti hubungan antara kekerasan batu dengan tingkat perceraian di kalangan plankton air tawar).
+
+Presentasinya dimulai dengan lancar, setidaknya menurut standar Bambang. Dia berbicara dengan penuh semangat tentang "energi primordial kerikil" dan "dialog antar-spesies melalui media sedimen." Para dosen penguji saling pandang dengan ekspresi bingung yang berusaha disembunyikan di balik kacamata tebal dan senyum profesional. Profesor Kuncoro mengangguk-angguk penuh semangat, sesekali membuat catatan dengan pulpen ungu keramatnya.
+
+Kekacauan dimulai saat sesi tanya jawab.
+"Saudara Bambang," mulai Profesor Ruminah, ahli linguistik mikro-komunitas penjual jamu gendong, "Bisakah Anda jelaskan kembali kaitan antara bentuk kerikil pipih dengan preferensi musik dangdut koplo pada populasi ikan lele dumbo di selokan sektor 7?"
+
+Bambang, dengan kepercayaan diri yang dipompa oleh Batu Keberuntungan Semu, menjawab mantap, "Tentu, Profesor! Frekuensi getaran yang dihasilkan oleh air yang mengalir di atas permukaan kerikil pipih menciptakan resonansi harmonik sub-akuatik yang secara kebetulan selaras dengan pola ritmis dasar dangdut koplo. Ikan lele dumbo, sebagai makhluk yang sensitif terhadap vibrasi lingkungan..."
+
+Sebelum Bambang bisa melanjutkan teorinya yang semakin liar, tiba-tiba lampu ruangan berkedip-kedip lalu padam total. Gelap gulita. Terdengar beberapa pekikan kaget. Namun, di tengah kegelapan, sebuah cahaya redup muncul dari arah podium. Itu adalah diagram konstelasi bintang Bambang di halaman 78 skripsinya, yang ternyata dia cetak menggunakan tinta *glow-in-the-dark* sisa proyek seni adiknya. Diagram itu kini bersinar lembut di tengah kegelapan.
+
+"Luar biasa!" terdengar suara Profesor Kuncoro dari sudut ruangan. "Visualisasi data yang adaptif terhadap kondisi tak terduga! Ini menunjukkan kesiapan metodologis!"
+
+Tepat saat lampu kembali menyala beberapa detik kemudian, proyektor yang terhubung ke laptop Bambang (yang tadi sempat *error* lagi) tiba-tiba menampilkan sebuah video. Bukan slide presentasi, melainkan kompilasi video kucing-kucing lucu yang lupa dihapus Bambang dari folder unduhannya. Seekor kucing oranye terlihat mencoba masuk ke dalam kardus yang terlalu kecil.
+
+Ruangan hening sejenak. Lalu Profesor Budi Santoso, filsuf paruh waktu dan pengamat fenomena sosial media, berkata pelan, "Metafora yang kuat, Bambang. Perjuangan individu melawan keterbatasan struktural... Kucing itu adalah kita semua, mencoba masuk ke dalam kotak ekspektasi masyarakat."
+
+Para penguji lain, yang sebagian masih memproses hubungan kerikil dengan dangdut koplo dan kini dihadapkan pada filsafat kucing dalam kardus, mulai berdebat sengit di antara mereka sendiri mengenai makna tersembunyi video kucing tersebut. Perdebatan ini berlangsung cukup lama, mengabaikan Bambang dan skripsinya tentang kerikil.
+
+## ## Kelulusan yang Meragukan dan Batu yang Hilang
+
+Entah bagaimana, di tengah kebingungan massal, perdebatan filosofis tentang kucing, dan catatan Profesor Kuncoro yang ditulis dengan tinta ungu penuh antusiasme (meski isinya mungkin lebih banyak tentang kualitas cahaya *glow-in-the-dark*), formulir penilaian Bambang ditandatangani oleh semua penguji. Ada beberapa catatan kecil tentang "perlunya penajaman fokus" dan "pengurangan referensi ke astrologi jangkrik," tapi secara keseluruhan, dia dinyatakan LULUS. Dengan revisi minor. Sangat minor. Mungkin hanya perlu mengganti sampul.
+
+Bambang keluar dari ruang sidang dengan perasaan lega dan penuh kemenangan. Batu Keberuntungan Semu di sakunya terasa sangat panas, seolah ikut merayakan. "Aku tahu batu ini bekerja!" bisiknya pada diri sendiri. Dia begitu gembira sampai tidak sadar saat berjalan melewati selokan tempat dia pertama kali menemukan batu itu, dia sedikit tersandung. Batu itu terlepas dari sakunya yang agak robek, menggelinding tanpa suara, dan jatuh kembali ke dalam air keruh selokan, bergabung lagi dengan kerikil-kerikil lainnya. Bambang tidak menyadarinya.
+
+Beberapa minggu kemudian, setelah euforia kelulusan mereda, Bambang mulai merasakan ada yang aneh. Keberuntungan-keberuntungan kecilnya lenyap. Dia mulai sering kesiangan, gorengan favoritnya habis saat dia datang, dan kucing ibu kos kembali menatapnya dengan pandangan curiga. Dia mencari Batu Keberuntungan Semu di seluruh penjuru kamar kosnya, membongkar tumpukan buku, memeriksa saku semua celananya, bahkan mengintip ke dalam gelas kopi bekas yang sudah berjamur. Batu itu hilang.
+
+Tanpa pengaruh batu yang menguatkan persepsi keberuntungannya, Bambang mulai melihat kembali skripsinya dan pengalaman sidangnya dengan kacamata yang lebih jernih. Dia membaca ulang teorinya tentang jangkrik kidal dan lele penggemar koplo. Dia mengingat kembali momen video kucing. Rasa malu yang perlahan tapi pasti mulai menjalari tulang punggungnya. Kelulusannya terasa... hampa. Dan sedikit konyol.
+
+Profesor Kuncoro, sementara itu, mendapatkan hibah penelitian baru dari sebuah yayasan eksentrik untuk meneliti "Potensi Komunikasi Antar-Dimensi Melalui Peluit Teko Air Mendidih," sebuah topik yang dia klaim terinspirasi oleh "semangat inovatif" skripsi Bambang (dan mungkin juga karena dia berhasil mendapatkan stok tinta ungu tahun 1985).
+
+Bambang Kusumaatmaja, Sarjana Antropologi Terapan dan Studi Gorengan, akhirnya menerima kenyataan. Dia mungkin lulus, tapi bukan karena kejeniusan atau kerja keras semata. Dia lulus karena serangkaian kebetulan absurd, kesalahpahaman massal, obsesi dosen terhadap tinta ungu, dan seekor kucing dalam kardus. Batu itu tidak memberinya keberuntungan; batu itu hanya membuatnya *merasa* beruntung, cukup untuk melakukan hal-hal nekat yang entah bagaimana berakhir... baik?
+
+Beberapa bulan kemudian, Bambang menemukan pekerjaan. Bukan sebagai antropolog lapangan, tapi sebagai Staf Junior di Dinas Pengelolaan Kaos Kaki Hilang Kota Serabut. Tugasnya: menginventarisir dan mencoba menjodohkan ribuan kaos kaki tunggal yang terkumpul dari seluruh penjuru kota. Pekerjaan yang aneh, monoton, tapi entah mengapa terasa pas. Sesekali, di antara tumpukan kaos kaki bergaris dan bermotif polkadot, dia menemukan kerikil kecil yang terbawa dari mesin cuci warga. Dia akan memungutnya, tersenyum tipis, lalu meletakkannya di toples kecil di mejanya. Tanpa kilauan ungu kehijauan, tanpa janji keberuntungan semu. Hanya kerikil biasa. Dan itu, entah kenapa, terasa cukup.
+
+---
+**Illustration:** "A slightly disheveled Indonesian student, Bambang, standing proudly in front of a projection screen showing a funny cat video during his thesis defense. Three baffled university professors are looking at the screen, not the student. One eccentric professor, Kuncoro, is enthusiastically taking notes with a bright purple pen. A single, faintly glowing purplish-green pebble sits unnoticed on the floor near Bambang's foot. The room has academic posters slightly askew on the walls. Absurdist, humorous scene."

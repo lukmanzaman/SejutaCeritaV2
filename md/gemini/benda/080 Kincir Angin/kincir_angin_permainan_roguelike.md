@@ -1,0 +1,44 @@
+# Mesin Cuaca Nasib Acak
+
+### Permulaan yang Lembab dan Penuh Tekad
+
+Barnaby Tepung memandang Kincir Angin Agung dengan campuran antara hormat, gentar, dan kebutuhan mendesak untuk mengetahui apakah dia perlu membawa payung cadangan untuk lima belas menit ke depan. Kincir Angin Agung, yang menjulang di atas Desa Kincir Berputar Sia-Sia seperti jari telunjuk birokratis yang menuding langit mendung abadi, bukanlah kincir angin biasa. Leluhur desa, dalam kebijaksanaan kolektif mereka yang agak diragukan, telah memutuskan bahwa menggiling gandum atau memompa air adalah pekerjaan yang terlalu… definitif. Sebaliknya, Kincir Angin Agung didedikasikan untuk tugas yang jauh lebih mulia dan jauh lebih ambigu: menghasilkan ramalan cuaca jangka sangat pendek dengan tingkat akurasi yang, secara statistik, sedikit lebih buruk daripada menebak secara acak.
+
+Hari ini sangat penting. Ini adalah hari Kejuaraan Tahunan Pembasahan Biskuit Kompetitif Desa Kincir Berputar Sia-Sia, sebuah acara yang tingkat keseriusannya berbanding terbalik dengan namanya. Keberhasilan Barnaby dalam lomba bergantung pada pemilihan biskuit dengan tingkat kerenyahan optimal untuk kondisi kelembaban spesifik yang akan datang. Kesalahan prediksi bisa berarti biskuit yang terlalu lembek (memalukan) atau, lebih buruk lagi, biskuit yang tetap keras kepala menolak untuk basah (skandal). Dan satu-satunya cara untuk mendapatkan prediksi yang (secara teori) paling akurat adalah dengan menaklukkan sistem operasional Kincir Angin Agung, sebuah proses yang oleh generasi operator frustrasi disebut sebagai "Permainan Maut Berulang Kincir".
+
+### Menyelami Labirin Mekanis yang Tidak Kooperatif
+
+Memasuki Ruang Kontrol Kincir Angin terasa seperti melangkah ke dalam pikiran seorang akuntan yang terlalu banyak bekerja dan sedikit gila. Udara berbau debu tua, minyak pelumas, dan keputusasaan samar. Dindingnya dilapisi dengan tuas-tuas berlabel ambigu ("Tarikan Tentatif"? "Dorongan Final (Mungkin)?"), tali-temali yang kusut seperti spageti yang dimasak terlalu lama, dan rak-rak penuh formulir dalam berbagai tingkat kekuningan. Ini bukan sekadar mengoperasikan mesin; ini adalah pertarungan melawan sistem yang tampaknya dirancang untuk gagal.
+
+Setiap upaya prediksi adalah sebuah 'run' baru dalam Permainan Maut Berulang Kincir. Gagal? Mulai lagi dari awal, seringkali dengan urutan prosedur yang sedikit berbeda karena, seperti yang dijelaskan dalam manual setebal batu bata (yang salinannya hanya dimiliki oleh Agnes Kertas, arsiparis desa yang berkomunikasi utamanya melalui desahan pasif-agresif), "variabilitas prosedural meningkatkan ketahanan sistem terhadap kebosanan operator".
+
+Langkah pertama Barnaby adalah mengisi Formulir P-01A: "Permintaan Niat Prediksi Cuaca". Ini membutuhkan tinta biru nila spesifik, yang tentu saja hampir habis. Setelah pencarian panik selama sepuluh menit di antara tumpukan formulir usang lainnya (menemukan catatan pengeluaran merpati pos tahun 1887 dan resep sup bawang yang tampak mencurigakan), Barnaby berhasil memeras tetes terakhir tinta.
+
+Selanjutnya, serangkaian tarikan tuas. Manual Addendum #17b (diselipkan di antara halaman buku telepon tahun 1993) menyatakan urutannya adalah: Tuas C, Tuas F, lalu Tuas B dua kali dengan jeda tepat 3,7 detik. Barnaby menarik Tuas C. Terdengar bunyi *ker-klunk* yang memuaskan. Dia menarik Tuas F. Terdengar bunyi *kriiiiiiik* yang tidak menyenangkan, diikuti getaran ringan. Saat dia bersiap menarik Tuas B, seekor merpati, yang rupanya menganggap salah satu roda gigi sebagai tempat bersarang utama, mengepakkan sayapnya dengan marah, menjatuhkan setumpuk kecil… yah, sebut saja ‘produk sampingan merpati’… tepat ke Formulir P-01A yang baru saja diisi dengan susah payah.
+
+"Gagal," gumam Barnaby. "Reset prosedur." Dia menghela napas, membersihkan formulir (dan martabatnya), dan bersiap untuk memulai lagi. Kali ini, entah bagaimana, sistem menuntut Formulir P-01B, yang memerlukan tinta hijau zamrud dan cap jempol dari operator *sebelum* memulai urutan tuas, yang sekarang melibatkan Tuas G ("Hanya Digunakan Saat Bulan Purnama atau Selasa Ketiga Setiap Bulan Ganjil").
+
+### Gangguan Eksternal dan Nasihat yang Meragukan
+
+Di tengah perjuangannya dengan Formulir P-01B dan dilema apakah hari ini memenuhi syarat sebagai "Selasa Ketiga", Barnaby mendengar suara mendengung aneh. Suara itu stabil, mengganggu, dan jelas tidak tercantum dalam manual pemecahan masalah mana pun. Paranoid bahwa ini adalah indikator kegagalan sistemik baru ("Mungkin dengungan berarti kelembaban akan datang dari arah lateral?"), Barnaby menghabiskan dua puluh menit berharga berikutnya mencoba melacak sumbernya. Dia memeriksa roda gigi, mengintip ke dalam pipa-pipa berdebu, bahkan mempertimbangkan kemungkinan bahwa Kincir Angin telah mengembangkan kesadaran rudimenter dan sedang mencoba berkomunikasi melalui dengungan frekuensi rendah.
+
+Sumber dengungan itu ternyata adalah seekor lebah yang terperangkap dalam toples selai kosong yang ditinggalkan di ambang jendela, kemungkinan besar oleh Pak Tua Gerinda, mantan operator Kincir Angin. Pak Tua Gerinda sekarang menghabiskan masa pensiunnya dengan mengukir bebek kayu kecil yang tampak kesal dan memberikan nasihat yang spektakuler tidak membantu kepada siapa saja yang cukup malang untuk bertanya.
+
+"Ah, Tuas G," kata Pak Tua Gerinda ketika Barnaby menemuinya di luar, dengan putus asa mencari pencerahan. "Selalu jadi masalah. Pernah aku harus mengolesinya dengan mentega kacang untuk membuatnya bergerak. Atau mungkin itu Tuas H? Yang baunya seperti kaus kaki basah? Coba saja tendang sedikit. Tidak terlalu keras, kecuali angin bertiup dari barat laut, kalau begitu kau harus menendangnya seolah kau berhutang uang padanya."
+
+Kembali ke ruang kontrol, dengan nasihat yang lebih membingungkan daripada membantu, Barnaby memutuskan untuk mengabaikan logika dan mengikuti insting. Dia mengisi ulang Formulir P-01B (menggunakan cap jempol dari arsiparis Agnes, yang melakukannya dengan desahan yang menyiratkan bahwa Barnaby secara pribadi bertanggung jawab atas penggundulan hutan global), lalu mendekati panel kontrol. Dia melihat Tuas G, lalu pada tali yang terhubung ke roda gigi yang dihuni merpati tadi. Tiba-tiba, dia teringat sesuatu.
+
+### Kunci Sukses yang Tidak Terduga dan Hasil Akhir
+
+Di sakunya, untuk keadaan darurat nutrisi tingkat rendah, Barnaby selalu membawa biskuit jahe yang sedikit basi. Biskuit ini, yang telah menemani perjalanannya selama beberapa minggu terakhir, terasa keras seperti batu. Sebuah ide gila, lahir dari keputusasaan dan kemungkinan kadar gula darah rendah, muncul di benaknya.
+
+Dengan hati-hati, dia mendekati mekanisme roda gigi yang dijaga merpati. Merpati itu menatapnya dengan curiga. Barnaby mengulurkan biskuit jahe itu perlahan. Merpati itu memiringkan kepalanya, tampak bingung. Kemudian, dengan gerakan cepat, Barnaby menyelipkan biskuit itu di antara dua roda gigi yang tampak macet – tempat yang sama di mana kotoran merpati tadi mendarat. Terdengar bunyi *krek* kecil, diikuti oleh bunyi *klik* yang memuaskan saat roda gigi itu sedikit bergeser. Merpati itu, terganggu oleh invasi biskuit ke wilayahnya, terbang pergi dengan kepakan marah.
+
+Jalan menuju Tuas G kini terbuka. Barnaby menariknya. Terdengar serangkaian bunyi *klunk*, *whirr*, dan *sproing* yang rumit dari dalam perut Kincir Angin. Sebuah lonceng kecil berbunyi. Dari slot berlabel "Hasil Prediksi (Jangan Dipercaya Sepenuhnya)", secarik kertas kecil keluar.
+
+Dengan tangan gemetar, Barnaby mengambilnya. Tertulis di sana, dengan tinta yang tampak pudar: "Cuaca Lima Belas Menit ke Depan: Ada."
+
+Barnaby menatap kertas itu. Lalu dia menatap ke luar jendela, di mana langit masih berwarna abu-abu yang sama seperti sebelumnya. Dia menghela napas panjang. Kejuaraan Pembasahan Biskuit Kompetitif akan segera dimulai. Dia mungkin harus mengandalkan metode lama yang teruji: menjilat jarinya dan mengangkatnya ke udara. Setidaknya itu lebih bisa diandalkan daripada Kincir Angin Agung. Permainan Maut Berulang Kincir telah dimenangkan untuk hari ini, meskipun kemenangannya terasa sama kosong dan tidak informatif seperti prediksinya. Tapi setidaknya, dia punya cerita bagus tentang bagaimana biskuit basi menyelamatkan hari. Mungkin.
+
+---
+**Illustration:** "A frantic, slightly disheveled man in tweed (Barnaby) inside a chaotic, steampunk-esque windmill control room, filled with mismatched levers, tangled ropes, and overflowing filing cabinets spewing forms. He's precariously wedging a stale ginger biscuit into a complex gear mechanism while an indignant pigeon glares at him from a nearby cogwheel. A lone bee buzzes happily inside an empty jam jar on the windowsill. The overall mood is cluttered, absurd, and slightly desperate."

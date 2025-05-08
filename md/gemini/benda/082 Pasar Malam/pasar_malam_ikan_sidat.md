@@ -1,0 +1,50 @@
+# Festival Gulungan Licin dan Lampu Kedip
+
+## Malam Ketika Aspal Berbau Popcorn dan Keputusasaan
+
+Pasar malam tahunan Kelurahan Sukamaju Mundur adalah fenomena yang menentang logika, fisika, dan selera yang baik. Setiap tahun, ia muncul begitu saja di lapangan sepak bola yang biasanya lebih sering dikunjungi oleh anjing liar daripada pemain bola, mengubah hamparan rumput (atau apa pun yang tersisa darinya) menjadi lautan lampu neon yang berkedip tidak menentu, suara musik dangdut yang diputar dengan volume memekakkan telinga dari pengeras suara berkualitas rendah, dan aroma campuran antara popcorn mentega, minyak goreng bekas, dan sedikit keputusasaan eksistensial.
+
+Wahana-wahananya adalah koleksi besi tua yang dicat ulang dengan warna-warna cerah yang optimis namun gagal menyembunyikan derit dan erangan logam yang lelah. Ada "Kincir Ria Pandangan Terbatas," yang putarannya begitu lambat sehingga penumpang berisiko mengalami pergantian musim sebelum kembali ke tanah; "Ombak Banyu Simulator Mual," yang pada dasarnya adalah bangku panjang yang digoyang-goyangkan oleh dua pria berotot dengan ekspresi bosan; dan tentu saja, atraksi klasik "Rumah Hantu Lokal," yang tingkat keseramannya lebih bergantung pada kemungkinan tetanus dari paku berkarat daripada properti hantunya yang terbuat dari sprei bekas dan topeng karet murah.
+
+Namun, bintang sesungguhnya dari pasar malam ini, setidaknya menurut pamflet yang dicetak miring dan salah eja, adalah Kontes Ikan Sidat Raksasa Tahunan ke-27. Sebuah acara yang signifikansinya hanya bisa disaingi oleh misteri mengapa acara ini masih terus diadakan.
+
+## Seorang Juri yang Tidak Diinginkan dan Spesimen yang Meragukan
+
+Di tengah hiruk-pikuk yang membingungkan inilah kita menemukan Bambang Sutrisno. Bambang adalah seorang pria yang hidupnya didedikasikan untuk keteraturan yang tenang di Departemen Arsip dan Pengelolaan Dokumen Tidak Penting Kelurahan. Dunianya adalah dunia map snelhecter berwarna krem, label yang diketik rapi, dan sensasi memuaskan saat menemukan formulir yang hilang dari tahun 1983. Malam ini, bagaimanapun, takdir (atau lebih tepatnya, kesalahan administrasi yang melibatkan formulir cuti yang tertukar dengan formulir pendaftaran juri kehormatan dan cap stempel yang terlalu bersemangat dari Pak Lurah) telah mendorongnya ke posisi yang paling tidak diinginkannya: Juri Kepala Kontes Ikan Sidat Raksasa.
+
+Bambang memiliki fobia yang mendalam dan irasional terhadap segala sesuatu yang panjang, licin, dan bergerak dengan cara yang berkelok-kelok. Baginya, sidat adalah mimpi buruk evolusi yang menjadi kenyataan. Namun, di sinilah dia, duduk di kursi lipat reyot di tepi arena berpagar tali rafia, memegang papan klip berisi kriteria penilaian yang tampaknya ditulis oleh seseorang yang sedang mengalami halusinasi ringan ("Keharmonisan Sisik," "Ekspresi Mata Penuh Perenungan," "Potensi Menjadi Alat Musik Perkusi Darurat").
+
+Di sekeliling arena, para peserta mempersiapkan juara mereka. Yang paling menonjol adalah Nyonya Rosmala, juara bertahan tujuh kali, seorang wanita dengan sanggul sekokoh benteng dan tatapan yang bisa membekukan lahar. Di sampingnya, dalam sebuah kereta bayi antik berlapis beludru merah marun, terbaring Licinius Maximus, seekor sidat yang ukurannya lebih mirip anakonda yang kurang makan daripada ikan. Nyonya Rosmala terlihat membisikkan sesuatu yang terdengar seperti puisi epik ke arah Licinius, sesekali menyekanya dengan sapu tangan sutra.
+
+Kontras dengannya adalah pendatang baru misterius yang hanya dikenal sebagai Pak Raden (nama itu melekat karena kumisnya yang melintang gagah, meskipun tidak ada bukti bahwa ia keturunan bangsawan atau bahkan pernah naik sepeda ontel). Pak Raden tampak tenang secara tidak wajar. Sidatnya, yang ia perkenalkan sebagai "Norman," tampak... normal. Sangat normal. Ukurannya biasa saja, warnanya biasa saja, kelicinannya pun tampak standar industri sidat. Justru kenormalan inilah yang membuatnya sangat mencurigakan di tengah keanehan pasar malam ini. Pak Raden sendiri sibuk mencatat sesuatu di buku notes kecil dan sesekali mengeluarkan alat aneh dari tas selempangnya – sebuah termometer digital, penggaris geser, dan sesuatu yang tampak seperti pembuka kaleng yang dimodifikasi.
+
+Peserta lain termasuk seorang remaja kurus dengan rambut dicat hijau neon yang mencoba memainkan musik dubstep dari ponselnya ke arah sidatnya (yang tampak tidak terkesan), dan seorang kakek pikun yang sidatnya, entah bagaimana, berhasil mengenakan topi fedora mini.
+
+## Penjurian Dimulai, Kewarasan Menipis
+
+Penjurian dimulai dengan parade para sidat (atau lebih tepatnya, parade ember berisi sidat yang diarak oleh pemiliknya). Bambang mencoba yang terbaik, memberikan nilai berdasarkan kriteria absurd di papan klipnya. "Licinius Maximus," ia menulis dengan tangan gemetar, "Sangat... panjang. Potensi perkusi: mungkin bisa jadi marakas jika diisi kerikil? Skor: 7/10 karena intimidasi." Untuk Norman, ia menulis, "Terlihat seperti sidat. Skor: 5/10 karena kurangnya ambisi."
+
+Ketegangan mulai terasa. Sidat milik remaja dubstep tiba-tiba melompat keluar dari embernya, mendarat dengan bunyi *plop* basah di tumpukan arum manis yang baru dibuat, menyebabkan seorang ibu muda menjerit dan petugas keamanan pasar malam (duo tambun bernama Dodo dan Didi, yang lebih tertarik pada potensi sate gratis) terlibat perdebatan sengit tentang yurisdiksi arum manis yang terkontaminasi sidat.
+
+Sementara itu, Pak Raden semakin aneh. Dia terlihat mendekatkan mulutnya ke ember Norman dan mengeluarkan serangkaian bunyi klik dan siulan yang sama sekali tidak mirip bahasa manusia. Tas selempangnya mulai mengeluarkan bunyi *bip* ritmis yang pelan. Bambang mulai curiga Pak Raden mungkin adalah mata-mata industri perikanan, atau mungkin alien yang sedang menyamar (meskipun ia tidak yakin industri apa yang mungkin tertarik memata-matai kontes sidat kelurahan).
+
+## Kebenaran yang Licin Terungkap
+
+Saat tiba giliran pengukuran panjang resmi (menggunakan pita ukur kain yang biasa dipakai penjahit), Licinius Maximus, mungkin kesal karena puisinya terinterupsi atau karena kualitas air ember yang di bawah standar, tiba-tiba mengangkat kepalanya dan menyemprotkan semburan lendir kehijauan tepat ke wajah Bambang. Dunia Bambang menjadi gelap, diiringi aroma samar amis dan penyesalan birokrasi.
+
+Ketika Bambang siuman beberapa saat kemudian, arena sudah dalam kekacauan. Pak Raden sedang berteriak panik. "Norman! Mode Navigasi Darurat Non-Aktif! Kode Abort: Belut Goreng Krispi!"
+
+Ternyata, Norman bukanlah sidat biasa. Ia adalah purwarupa canggih dari "Alat Bantu Navigasi Organik Berbasis Sidat" – disingkat ABNOBS – sebuah proyek rahasia (yang didanai secara tidak sengaja oleh anggaran pemeliharaan taman kelurahan) untuk memetakan sistem gorong-gorong kota yang terkenal rumit dan penuh misteri (dan, menurut rumor, buaya albino). Pak Raden, sang insinyur di balik proyek ini, membawa Norman ke pasar malam untuk menguji sensornya dalam lingkungan yang ramai dan penuh distraksi visual dan auditori. Bunyi *bip* itu adalah sinyal kalibrasi GPS bawah tanah. Mengapa ia mendaftar kontes? "Hadiahnya voucher belanja 50 ribu," akunya dengan polos. "Saya butuh deterjen."
+
+Semburan lendir Licinius (yang ternyata hanya sidat yang sangat besar dan mudah tersinggung, dan puisi Nyonya Rosmala hanyalah cara aneh untuk menenangkannya) rupanya secara tidak sengaja memicu protokol darurat ABNOBS. Norman, alias ABNOBS, kini meluncur dengan kecepatan mengejutkan melintasi lapangan, meninggalkan jejak licin, menuju pintu masuk Rumah Hantu Lokal, mungkin mengira itu adalah pintu masuk gorong-gorong utama. Pak Raden mengejarnya, sambil meneriakkan kata sandi keamanan yang semakin absurd ("Teripang Tumis Pedas! Batalkan Misi!").
+
+## Epilog yang Tidak Terlalu Penting
+
+Dengan juri utama pingsan (lagi, karena melihat jejak lendir Norman), satu peserta hilang di Rumah Hantu, dan juara bertahan Nyonya Rosmala mengamuk karena kontes dibatalkan sebelum ia sempat menerima piala (yang terbuat dari kaleng biskuit bekas), Kontes Ikan Sidat Raksasa ke-27 berakhir dengan cara yang sama membingungkannya seperti saat dimulai.
+
+Bambang akhirnya disadarkan oleh Dodo dan Didi (yang berhasil mengamankan beberapa tusuk sate saat kekacauan terjadi). Menatap arena yang kini kosong kecuali beberapa ember terbalik dan aroma amis yang samar, Bambang membuat keputusan. Besok pagi, ia akan mengajukan pengunduran diri dari Departemen Arsip. Ia akan mengejar impian sejatinya: membuka butik khusus penataan terarium lumut. Setidaknya lumut tidak licin dan tidak memerlukan puisi epik.
+
+Pasar malam, tentu saja, terus berlanjut seolah tidak terjadi apa-apa. Suara musik semakin keras, lampu terus berkedip, dan antrian di stan lempar gelang ke botol minuman tetap panjang. Karena pada akhirnya, di pasar malam Kelurahan Sukamaju Mundur, seekor sidat navigasi super canggih yang hilang di rumah hantu hanyalah selingan kecil sebelum diskon putaran terakhir di wahana Ombak Banyu. Dan mungkin, itulah pelajaran terpenting malam itu. Atau mungkin juga tidak. Siapa yang peduli kalau ada popcorn?
+
+---
+**Illustration:** "A chaotic night market scene under haphazardly strung colorful lights. In the foreground, a man in a slightly-too-small official-looking sash (Bambang) is fainting dramatically backwards off a folding chair. Nearby, an enormous eel (Licinius Maximus) in a velvet-lined baby carriage glares menacingly, attended by a stern woman (Nyonya Rosmala). In the mid-ground, another man with a large mustache (Pak Raden) frantically chases a very average-looking eel (Norman) which is zipping towards a dilapidated haunted house ride entrance, leaving a slimy trail. Security guards Dodo and Didi are visible near a cotton candy stand, distracted and eating skewers. The overall style should be whimsical, cluttered, and absurdly detailed, reminiscent of Terry Gilliam's animations."

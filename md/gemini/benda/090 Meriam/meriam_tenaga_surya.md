@@ -1,0 +1,40 @@
+# Proyek Penembus Cakrawala Lembah Sejuk
+
+## Sebuah Ide Cemerlang (Menurut Beberapa Orang)
+
+Di kota kecil Lembah Sejuk, yang ketenarannya lebih banyak disumbang oleh insiden tahunan di mana seekor kambing berhasil menyusup ke dalam rapat dewan kota daripada pencapaian teknologinya, sebuah proyek ambisius sedang mendekati puncaknya. Proyek ini adalah buah pikiran Barnaby Wiguno, seorang pria yang keyakinan dirinya hanya dilampaui oleh koleksi rompi rajutnya yang membingungkan. Barnaby, yang pernah mencoba menciptakan mesin pembuat teh otomatis yang ditenagai oleh hamster (proyek itu dihentikan setelah protes dari Komunitas Pecinta Hamster Lembah Sejuk), kini memiliki visi baru: Meriam Pengusir Awan Bertenaga Surya (MPABS) Mark I.
+
+Tujuan mulia di balik MPABS, setidaknya menurut brosur setebal dua jari yang dibagikan Barnaby, adalah untuk memerangi momok terbesar yang menghantui perekonomian mikro Lembah Sejuk: hari mendung. "Bayangkan," seru Barnaby dalam presentasinya di depan Komite Lingkungan Hidup dan Tata Kota (KLHTK), "potensi kerupuk yang gagal mengembang! Trauma kolektif para penjemur ikan asin! Ini adalah krisis yang tak terlihat, Bapak-bapak, Ibu-ibu sekalian!"
+
+Ibu Puspita, ketua KLHTK yang antusiasmenya terhadap kata "hijau" dan "berkelanjutan" hanya bisa disaingi oleh cintanya pada motif bunga matahari, langsung terpikat. Presentasi Barnaby dipenuhi diagram pai berwarna cerah yang menunjukkan penurunan Indeks Kepuasan Jemuran sebesar 3,7% pada hari berawan, dan grafik batang yang menjulang tinggi melambangkan efisiensi konversi fotovoltaik panel surya MPABS (meskipun tidak ada yang bertanya efisiensi dalam *melakukan apa*). Dengan anggukan penuh semangat dari komite (yang sebagian besar anggotanya lebih fokus pada biskuit gratis di meja), proyek MPABS pun mendapat lampu hijau—dan anggaran yang cukup untuk membeli seluruh pasokan terong ungu kota selama setahun.
+
+## Keajaiban Teknik (atau Sesuatu yang Mendekati Itu)
+
+MPABS Mark I adalah pemandangan yang... mencolok. Berdiri di puncak bukit kecil di belakang balai kota, meriam itu berkilauan di bawah sinar matahari (ketika ada), tabungnya yang panjang terbuat dari campuran logam misterius yang menurut Barnaby "dioptimalkan untuk resonansi sonik anti-awan". Yang lebih mengesankan adalah susunan panel suryanya. Bukan sekadar beberapa panel persegi panjang membosankan, melainkan konstelasi rumit panel heksagonal, pentagonal, dan beberapa bentuk yang tampaknya tidak memiliki nama geometris yang dikenal, semuanya terhubung oleh kabel berwarna pelangi.
+
+"Ini bukan sekadar panel surya," jelas Barnaby kepada rombongan turis lokal yang kebingungan. "Ini adalah Simfoni Foton! Setiap panel disetel secara individual untuk menangkap spektrum cahaya spesifik yang paling efektif untuk menghasilkan… uh… daya pengusir awan."
+
+Ada satu elemen krusial dalam sistem ini: proses penyelarasan harian. Barnaby menolak menggunakan laser atau GPS modern. "Terlalu impersonal," gumamnya. Sebagai gantinya, ia bersikeras menggunakan sebuah sekstan kuningan peninggalan kakek buyutnya, seorang pelaut yang terkenal karena berhasil menabrak satu-satunya pulau karang di tengah samudra Pasifik yang tenang. Setiap pagi, Barnaby akan terlihat di bukit, memicingkan mata melalui sekstan, bergumam tentang deklinasi matahari dan azimuth awan, sementara panel-panel itu berputar dan miring dengan desisan hidrolik yang tidak meyakinkan. Ada juga catatan kaki kecil di manual MPABS halaman 247 (sub-bagian D, paragraf 12b) yang menyebutkan bahwa efisiensi pengisian daya optimal hanya tercapai jika frekuensi nyanyian tonggeret lokal berada dalam rentang 4.5 hingga 5.1 kHz. Detail ini dianggap sebagai salah satu keunikan eksentrik Barnaby dan sebagian besar diabaikan.
+
+## Hari Peluncuran yang Ditunggu (atau Ditakuti)
+
+Hari peresmian MPABS bertepatan dengan Piknik Tahunan Lembah Sejuk. Udara dipenuhi aroma sate ayam dan kecemasan ringan. Di kaki bukit, warga berkumpul. Ibu Puspita berseri-seri, siap dengan pidato sepanjang tiga halaman tentang "sinergi ekologis dan pemberdayaan komunitas melalui inovasi fotovoltaik". Di kerumunan, Pak Hardjo, pengrajin kerupuk paling disegani di Lembah Sejuk (dan saingan abadi Barnaby dalam segala hal, termasuk kompetisi kumis tingkat RT), mendengus skeptis sambil mengipasi adonan kerupuk terbarunya dengan tampah bambu kesayangannya. "Mengusir awan pakai meriam? Kenapa tidak sekalian mencoba meniupnya dengan kipas angin raksasa?" gerutunya.
+
+Di puncak bukit, Barnaby berkeringat, bukan hanya karena matahari tetapi juga karena tekanan. Tonggeret hari itu bernyanyi dengan semangat yang tidak biasa, hampir histeris. Frekuensinya, jika ada yang repot-repot mengukur, mungkin sedikit di atas batas optimal. Barnaby mengutak-atik sekstan, menyipitkan mata ke langit yang, ironisnya, cerah benderang tanpa sedikit pun awan mengganggu. "Tidak masalah!" serunya dengan ceria yang dipaksakan. "Ini hanya demonstrasi kekuatan! Anggap saja sebagai salam hormat untuk langit biru!"
+
+Ia menekan tombol merah besar berlabel "AKTIVASI DISPERSI". Panel surya berdengung keras, hampir melengking, selaras dengan nyanyian tonggeret yang semakin menjadi-jadi. Meriam bergetar. Ada suara mendesis, lalu bunyi *plop* yang sangat antiklimaks.
+
+Selama beberapa detik, tidak terjadi apa-apa. Kemudian, dari mulut meriam, meluncurlah sebuah objek berwarna ungu tua dengan kecepatan yang tidak terlalu mengesankan. Objek itu melayang dalam busur parabola yang malas, berputar sedikit, sebelum mendarat dengan akurasi yang mengerikan tepat di tengah-tengah baskom adonan kerupuk Pak Hardjo. Itu adalah sebuah terong ungu, sisa dari dekorasi Festival Terong tahun lalu yang tampaknya lupa dikeluarkan oleh petugas kebersihan saat melakukan perawatan rutin pada laras meriam.
+
+## Akibat yang Tak Terhindarkan
+
+Keheningan pecah menjadi gumaman, lalu tawa tertahan, dan akhirnya sorak-sorai dari beberapa anak kecil yang menganggap terong terbang adalah puncak hiburan piknik. Pak Hardjo menatap adonannya yang ternoda ungu dengan ekspresi ngeri yang perlahan berubah menjadi amarah membara. Ia mengangkat tampahnya tinggi-tinggi, bukan lagi untuk mengipasi, melainkan sebagai senjata.
+
+Ibu Puspita, dengan sigap, meraih mikrofon. "Hadirin sekalian! Apa yang baru saja kita saksikan adalah... demonstrasi luar biasa dari... uh... presisi balistik agrikultural! Ini membuktikan bahwa teknologi MPABS mampu mengirimkan nutrisi penting... langsung ke... sumber pangan lokal! Sungguh terobosan!"
+
+Barnaby, sementara itu, sudah sibuk mencatat di buku notesnya. "Kesimpulan awal: MPABS Mark I menunjukkan potensi ganda sebagai sistem pengiriman sayuran presisi. Mark II akan memerlukan peredam frekuensi tonggeret dan sistem pembersihan laras otomatis. Mungkin dengan laser."
+
+Langit tetap biru cemerlang. Kerupuk Pak Hardjo hancur. Dan di Lembah Sejuk, kehidupan kembali normal, atau setidaknya, senormal mungkin di tempat di mana meriam bertenaga surya menembakkan terong ke dalam adonan kerupuk. Proyek Penembus Cakrawala mungkin gagal mengusir awan, tetapi berhasil menambahkan satu lagi cerita absurd ke dalam sejarah kota itu.
+
+---
+**Illustration:** "A chaotic town picnic scene. In the background on a small hill, a ridiculously complex solar-powered cannon has just fired. A single purple eggplant is frozen mid-air, arcing gracefully towards a large bowl of cracker dough in the foreground, where an old man with a magnificent mustache (Pak Hardjo) looks on in horror, brandishing a bamboo winnowing tray like a weapon. Nearby, a woman in a floral dress (Ibu Puspita) beams into a microphone, while the inventor (Barnaby) frantically scribbles notes next to the cannon, wearing a confusing knitted vest and peering through an antique sextant. Cicadas are visibly buzzing loudly around the solar panels."

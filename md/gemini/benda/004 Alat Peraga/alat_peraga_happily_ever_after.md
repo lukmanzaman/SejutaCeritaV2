@@ -1,0 +1,52 @@
+# Mesin Akhir Bahagia Dengan Efek Samping Hewan Pengerat
+
+### Departemen yang Sebaiknya Tidak Pernah Ada
+
+Di sudut kota yang terkenal karena kemacetan lalu lintasnya yang legendaris dan kualitas udara yang membuat paru-paru berpikir ulang tentang tujuan hidup mereka, berdirilah sebuah gedung pemerintah yang tampak sama membosankannya dengan gedung pemerintah lainnya. Namun, di lantai 23 setengah (lantai ini baru ditambahkan tahun lalu setelah terjadi kesalahan perhitungan struktural yang melibatkan terlalu banyak kopi dan terlalu sedikit tidur oleh tim arsitek), terdapat Departemen Manajemen Narasi Kehidupan. Tidak ada yang benar-benar yakin apa yang dilakukan departemen ini, termasuk para pegawainya sendiri, tetapi mereka memiliki formulir untuk setiap kemungkinan, dan itu, dalam dunia birokrasi, sudah lebih dari cukup.
+
+Bambang Purnomo adalah salah satu roda penggerak kecil di mesin birokrasi raksasa ini. Pekerjaannya melibatkan pemindahan tumpukan kertas dari sisi kiri mejanya ke sisi kanan, sesekali berhenti untuk merenungkan makna terdalam dari noda kopi di dasinya. Suatu Selasa pagi yang kelabu, saat sedang mencari formulir permintaan cuti sakit padahal dia tidak sakit (hanya sangat, sangat bosan), Bambang tersandung sesuatu di gudang arsip yang pengap dan berdebu. Benda itu tampak seperti hasil persilangan liar antara mesin tik Adler era 70-an, blender Philips model lama, dan sesuatu yang mungkin pernah menjadi bagian dari antena TV. Sebuah label kecil yang sudah menguning tertempel di sisinya: "Proyektor Probabilitas Kebahagiaan v.2.7b - JANGAN DITEKAN TOMBOL MERAH".
+
+Tentu saja, hal pertama yang ingin dilakukan Bambang setelah membaca peringatan itu adalah menekan tombol merahnya. Tapi dia adalah pegawai negeri yang baik (baca: terlalu takut kehilangan dana pensiun), jadi dia menahan diri. Sebagai gantinya, dia menekan tombol hijau yang bertuliskan "Mulai Analisis Naratif".
+
+### Ketika Diagram Pai Merekomendasikan Hamster
+
+Mesin itu berdengung seperti seekor lebah obesitas yang terjebak dalam kaleng biskuit. Setelah beberapa saat bergetar hebat, ia memproyeksikan cahaya redup ke dinding gudang yang lembap. Bukan film atau gambar, melainkan sebuah diagram pai yang sangat rumit, penuh dengan persentase, garis putus-putus, dan simbol-simbol aneh yang tampak seperti hieroglif Mesir yang digambar oleh anak TK. Bambang, yang kebetulan membawa map kasus pasangan suami istri bernama Sutjipto dan Warniyati yang sedang di ambang perceraian karena perdebatan sengit tentang warna gorden terbaik untuk ruang tamu, meletakkan map itu di dekat mesin.
+
+Ajaibnya (atau mungkin hanya kebetulan statistik yang sangat aneh), diagram pai di dinding berubah. Angka-angka berputar, garis-garis menari, dan akhirnya muncul kesimpulan yang jelas di tengah diagram: "Probabilitas 'Happily Ever After': 87.3% (dengan syarat adopsi *Mus Cricetus* bernama Reginald)".
+
+Bambang mengerjap. *Mus Cricetus*? Setelah melakukan pencarian cepat di mesin pencari ponselnya yang sinyalnya timbul tenggelam di gudang itu, dia menemukan bahwa itu adalah nama Latin untuk hamster. Reginald? Nama yang cukup spesifik untuk seekor hewan pengerat. Alat ini, tampaknya, tidak hanya memprediksi kebahagiaan, tetapi juga memberikan solusi yang sangat, sangat partikular.
+
+### Kedatangan Sang Teknisi Eksentrik dan Birokrat Bingung
+
+Setelah menghabiskan dua hari penuh mengisi Formulir Penemuan Benda Asing di Lingkungan Kantor (Formulir PBA-LK 004/VII/Psi), Formulir Laporan Potensi Gangguan Alur Kerja (Formulir LPG-AK 11b), dan Formulir Permintaan Investigasi Fungsi Alat Tak Dikenal (Formulir PIFATD-Omega), laporan Bambang akhirnya sampai ke meja Dr. Agnes Merpati. Dr. Merpati bukanlah seorang doktor dalam arti medis atau akademis, gelar itu lebih merupakan julukan yang diberikan rekan-rekannya karena kecenderungannya memakai jas lab putih bersih ke mana-mana, bahkan saat makan siang di kantin, dan obsesinya pada kabel warna-warni.
+
+"Ah, Proyektor Probabilitas Kebahagiaan v.2.7b!" seru Dr. Merpati saat melihat alat itu, matanya berbinar seperti lampu LED. "Prototipe lama saya. Seharusnya ini hanya untuk memvisualisasikan tingkat kepuasan pelanggan terhadap layanan fotokopi departemen, tapi sepertinya ada sedikit... kebocoran data lintas dimensi. Atau mungkin hanya korsleting biasa." Dia menepuk-nepuk mesin itu dengan sayang. "Jangan dianggap serius prediksinya, Bambang. Kemungkinan besar itu hanya noise acak yang diinterpretasikan otakmu sebagai pola karena kebutuhan manusiawi akan makna."
+
+Namun, Pak Sutisna, Kepala Departemen Manajemen Narasi Kehidupan, memiliki pandangan berbeda. Pak Sutisna adalah tipe pria yang percaya bahwa semua masalah di dunia dapat diselesaikan dengan Key Performance Indicator (KPI) yang tepat dan rapat koordinasi mingguan yang panjang. "Alat prediksi kebahagiaan?" matanya membesar seukuran piring kecil saat mendengar laporan Bambang (yang telah disederhanakan menjadi tiga poin utama oleh sekretarisnya). "Ini... ini revolusioner! Kita bisa meningkatkan KPI Kebahagiaan Departemen hingga melampaui target kuartal! Bambang, Dr. Merpati, saya perintahkan kalian gunakan alat ini pada kasus-kasus prioritas tinggi!"
+
+Peringatan Dr. Merpati tentang "noise acak" dan "korsleting" diabaikan semudah mengabaikan syarat dan ketentuan pembaruan perangkat lunak.
+
+### Kekacauan Pengerat dan Reptil
+
+Apa yang terjadi selanjutnya adalah serangkaian rekomendasi yang semakin absurd. Pasangan yang bertengkar karena mertua disarankan untuk memulai peternakan belut listrik di halaman belakang rumah mereka ("Probabilitas Kebahagiaan: 91.2%"). Seorang jomblo kronis direkomendasikan untuk belajar bahasa Isyarat Gorila dan pindah ke Afrika Tengah ("Probabilitas Kebahagiaan: 78.9%"). Kasus Sutjipto dan Warniyati, setelah dianalisis ulang, kini merekomendasikan mereka untuk melupakan hamster Reginald dan sebagai gantinya mengadopsi seekor buaya Nil bernama Brutus ("Probabilitas Kebahagiaan meningkat menjadi 94.1% jika Brutus diberi makan ikan lele segar setiap hari Selasa").
+
+Kantor Departemen Manajemen Narasi Kehidupan menjadi pusat kekacauan. Telepon berdering tanpa henti dari klien-klien yang bingung, marah, atau (dalam satu kasus aneh) sangat antusias dengan prospek memelihara hewan eksotis. KPI Kebahagiaan Departemen, alih-alih naik, justru terjun bebas seperti harga saham perusahaan dot-com yang gagal.
+
+Di tengah kepanikan, Dr. Merpati memperhatikan satu hal aneh. Nama "Reginald" terus muncul dalam berbagai prediksi, kadang sebagai hamster, kadang sebagai kura-kura, bahkan sekali sebagai nama yang disarankan untuk kapal pesiar baru seorang miliarder. "Tunggu sebentar," gumamnya sambil membongkar panel belakang mesin dengan obeng sonik (yang sebenarnya hanya obeng biasa dengan lampu berkedip). "Kabel data input sekunder ini... terhubung ke..." Matanya membelalak. "Server arsip 'Pet Paradise'? Toko hewan peliharaan yang bangkrut dua tahun lalu di seberang jalan?"
+
+Tombol merah besar bertuliskan "JANGAN DITEKAN" itu, rupanya, tidak terhubung ke mekanisme penghancuran diri atau portal ke dimensi lain. Ia terhubung langsung ke database inventaris lama Pet Paradise. Alat itu tidak memprediksi masa depan; ia hanya mencampurkan data kasus klien dengan daftar stok hewan peliharaan yang sudah kedaluwarsa, menghasilkan rekomendasi "happily ever after" yang melibatkan hamster, iguana, dan sesekali, karung besar makanan ikan.
+
+### Ledakan Beraroma Serbuk Gergaji dan Epifani Hamster
+
+Sebelum Dr. Merpati sempat menjelaskan penemuannya yang mengejutkan (dan agak memalukan) itu, Pak Sutisna, dalam keadaan panik total melihat grafis KPI-nya yang menyerupai lereng ski Olimpiade, memutuskan untuk mengambil tindakan drastis. "Mungkin... mungkin jika kita mengkalibrasi ulang dengan *semua* input!" teriaknya, lalu menekan *setiap tombol* pada Proyektor Probabilitas Kebahagiaan secara bersamaan.
+
+Hasilnya tidak terduga. Alih-alih mengkalibrasi ulang, mesin itu mengeluarkan suara mendesis keras, bergetar hebat seperti ponsel yang menerima seribu notifikasi sekaligus, dan meledak dalam kepulan asap tebal yang anehnya beraroma wortel segar dan serbuk gergaji. Sebelum benar-benar mati, layarnya memproyeksikan satu pesan terakhir dalam huruf kapital hijau terang: "KESIMPULAN FINAL NARASI: HAPPILY EVER AFTER DAPAT DIOPTIMALKAN. SOLUSI GLOBAL: BELI HAMSTER REGGINALD SEKARANG! PERSEDIAAN TERBATAS! GUNAKAN KODE 'BAHAGIA23' UNTUK DISKON 15% PADA PEMBELIAN KANDANG!"
+
+Anehnya, setelah asap menghilang, semua orang di ruangan itu – Bambang, Dr. Merpati, Pak Sutisna, bahkan petugas kebersihan yang kebetulan lewat – merasakan dorongan yang tak dapat dijelaskan untuk segera pergi dan membeli seekor hamster.
+
+Bambang Purnomo akhirnya menemukan panggilan hidupnya. Seminggu kemudian, dia mengundurkan diri dari Departemen Manajemen Narasi Kehidupan (setelah mengisi Formulir Pengunduran Diri Sukarela F-PDS/XII/Alfa dan serangkaian formulir pendukung lainnya) dan membuka toko hewan peliharaan kecil bernama "Harapan Berbulu". Anehnya, bisnisnya laris manis. Banyak mantan klien departemen yang, setelah secara impulsif membeli hamster (tidak selalu bernama Reginald, tapi toh hamster tetaplah hamster), melaporkan peningkatan signifikan dalam kebahagiaan hidup mereka.
+
+Apakah Proyektor Probabilitas Kebahagiaan itu benar? Apakah kebahagiaan sejati memang terletak pada kepemilikan hewan pengerat kecil? Atau apakah itu semua hanya efek plasebo massal yang dipicu oleh ledakan beraroma serbuk gergaji? Narator cenderung berpikir yang terakhir, tapi hei, setidaknya Bambang mencapai "happily ever after"-nya sendiri, dikelilingi oleh roda hamster yang berputar dan aroma jerami yang khas. Dan Dr. Merpati? Dia sedang sibuk merancang alat baru untuk memprediksi tren pasar serbuk gergaji. Rupanya, ada potensi besar di sana.
+
+---
+**Illustration:** "A chaotic office scene where a bizarre machine resembling a typewriter mixed with a blender has just exploded in a puff of carrot-and-sawdust-scented smoke. Papers fly everywhere. A flustered man in a cheap suit (Bambang) looks bewildered, a woman in a white lab coat (Dr. Merpati) examines a smoking cable with intense curiosity, and a panicked boss (Pak Sutisna) tries to fan the smoke away with a KPI report. Projected onto the wall amidst the smoke is the glowing green text: 'BUY REGINALD THE HAMSTER NOW! 15% OFF CAGES!'. In the foreground, a single, very smug-looking hamster sits on a pile of documents, nibbling a tiny piece of pie chart."

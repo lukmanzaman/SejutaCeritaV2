@@ -1,0 +1,42 @@
+# Dilema Higienis Serat Kapas Barnaby
+
+### Tentang Seorang Pria dan Obsesinya Terhadap Kekeringan Tekstil
+
+Barnaby Button adalah seorang pria yang hidupnya diatur oleh jadwal yang lebih kaku daripada tulang punggung manekin diskon. Pukul 06:17 ia bangun, pukul 06:23 ia menyeduh teh (Earl Grey, kantong kedua dari kiri, direndam tepat 180 detik), dan pukul 06:45 ia mandi. Momen mandi ini adalah puncak ritual paginya, bukan karena air hangat atau sabun beraroma pinus artifisial, melainkan karena apa yang terjadi setelahnya: perjumpaan dengan "Awan Lembut No. 7", handuk mandi kesayangannya. Handuk ini bukan sekadar handuk; ia adalah simbol keteraturan, puncak peradaban dalam bentuk serat kapas Mesir pilihan, begitu lembut hingga Barnaby curiga ia diem-diem punya perasaan.
+
+Namun, selama seminggu terakhir, sesuatu yang mengerikan telah mengganggu harmoni pagi Barnaby. Sesuatu yang lembap. Awan Lembut No. 7, meskipun digantung dengan cermat di palang anti-karat yang dipoles setiap Selasa, terasa... basah. Bukan basah kuyup seperti habis dipakai menyelamatkan paus terdampar, tapi lembap yang samar, dingin, dan jelas-jelas tidak benar. Seolah-olah handuk itu menghabiskan malamnya dengan menangisi film sedih atau, lebih buruk lagi, digunakan oleh orang lain. Ini, bagi Barnaby, setara dengan invasi alien skala kecil di kamar mandinya. Seseorang, atau sesuatu, sedang mempermainkan handuknya. Ini jelas sebuah *jebakan*.
+
+### Teori Konspirasi dan Nasihat Filosofis yang Meragukan
+
+Pikiran Barnaby berputar lebih cepat daripada mesin cuci dalam mode peras. Siapa yang berani? Untuk apa? Apakah ini peringatan? Sebuah pesan terselubung? Ia memutuskan untuk mencari pendapat kedua, sebuah keputusan yang segera disesalinya saat ia berpapasan dengan Nyonya Periwinkle di lorong. Nyonya Periwinkle adalah wanita yang percaya bahwa pola pada roti panggangnya adalah pesan dari peradaban bawah tanah dan bahwa kucing tetangga adalah agen rahasia pemerintah.
+
+"Lembap, katamu?" Nyonya Periwinkle menyipitkan matanya, seolah Barnaby baru saja mengungkapkan lokasi Atlantis. "Ah, Barnaby, kau naif sekali. Ini bukan sekadar lembap. Ini *ekstraksi* kelembapan terencana! Ada sindikat, aku yakin, sindikat bawah tanah yang mencuri embun dari handuk orang-orang tak berdosa untuk dijual di pasar gelap hidrasi!" Ia mencondongkan tubuh lebih dekat, napasnya berbau permen mint dan paranoia. "Mereka punya alat, selang mikro, mungkin bahkan *nanobot* penyerap!"
+
+Barnaby mundur perlahan, merasa teori Nyonya Periwinkle lebih mengeringkan semangat daripada handuknya yang lembap. Ia mencoba mencari pencerahan dari sumber yang berbeda: Pak Joko, petugas kebersihan gedung yang bijaksana, yang sering ditemukan sedang merenungi makna hidup sambil menyapu puntung rokok imajiner.
+
+"Handuk yang lembap," Pak Joko bergumam, memandang ke langit-langit koridor seolah mencari jawaban di antara sarang laba-laba. "Air adalah kehidupan, Tuan Barnaby. Mungkin handuk Anda hanya mencoba... *menjadi* lebih hidup? Menerima aliran tak terduga adalah kunci ketenangan. Biarkan ia lembap. Siapa tahu, mungkin ia sedang dalam perjalanan spiritualnya sendiri."
+
+Nasihat ini sama sekali tidak membantu, kecuali membuat Barnaby curiga Pak Joko diam-diam adalah anggota sindikat pencuri kelembapan yang disebutkan Nyonya Periwinkle, mungkin di bagian filosofi dan hubungan masyarakat. Seekor kucing oranye besar melenggang santai melewati mereka, berhenti sejenak untuk menatap Barnaby dengan tatapan yang menyiratkan ia tahu persis apa yang terjadi tapi terlalu malas untuk mengatakannya. Kucing itu kemudian menjilat kakinya dengan acuh tak acuh, seolah menegaskan superioritasnya dalam menghadapi krisis handuk.
+
+### Investigasi yang Semakin Absurd dan Perangkap yang Rumit
+
+Berbekal teori konspirasi dan filsafat yang tidak berguna, Barnaby memulai investigasinya sendiri. Ia membeli higrometer digital mahal untuk mengukur kelembapan udara kamar mandi (hasilnya: normal, membosankan). Ia menandai sudut Awan Lembut No. 7 dengan spidol permanen (tanda itu tetap ada, hanya saja kini sedikit lebih basah). Ia mencoba mengintai dari balik tirai shower pada jam-jam ganjil, berharap menangkap basah pelaku (hasilnya: kram kaki dan pandangan curiga dari bayangannya sendiri di cermin). Ia bahkan mencoba meninggalkan catatan kecil di handuk: "Tolong jangan dibasahi. Hormat saya, Pemilik yang Prihatin." Catatan itu menghilang keesokan paginya, mungkin larut dalam kelembapan misterius itu.
+
+Kecurigaannya kini meluas. Mungkinkah tetangga sebelah, seorang pemain trombon amatir yang selalu tampak berkeringat? Atau sistem ventilasi gedung yang entah bagaimana menyalurkan uap air dari tempat lain? Atau jangan-jangan... kucing oranye itu? Bagaimana jika kucing itu diam-diam menyelinap masuk dan menggunakan handuknya sebagai tempat tidur siang yang mewah dan menyerap? Ide itu absurd, tapi dalam kondisi Menara Serendipity, segala kemungkinan terasa mungkin.
+
+Merasa buntu, Barnaby memutuskan langkah drastis: memasang perangkap. Bukan perangkap tikus biasa, tentu saja. Ini adalah Perangkap Pelaku Kelembapan Handuk (PPKH), sebuah mahakarya rekayasa amatir yang melibatkan: seutas tali jemuran nilon yang diikatkan ke ujung handuk dan terhubung ke sebuah bel sepeda kecil yang dipasang di gagang pintu; sejumput tepung terigu yang ditaburkan strategis di lantai untuk menangkap jejak kaki (atau jejak kaki *nanobot*); dan sebuah kamera Polaroid antik (ditemukan di obralan garasi) yang diarahkan ke handuk, diatur untuk memotret jika tali jemuran tersentak oleh gerakan sekecil apa pun. Barnaby merasa seperti detektif film noir, hanya saja kasusnya melibatkan tekstil kamar mandi.
+
+### Klimaks yang Mengecewakan dan Kebenaran yang Menetes
+
+Malam itu, Barnaby tidur dengan gelisah, telinganya waspada menunggu dering bel sepeda yang akan menandakan tertangkapnya sang pelaku. Subuh datang tanpa suara bel. Dengan hati berdebar, ia menyelinap ke kamar mandi.
+
+Hasilnya adalah antiklimaks total. Tepung terigu masih utuh, kecuali di tempat ia tak sengaja menginjaknya semalam. Kamera Polaroid tetap diam membisu. Bel sepeda tergantung lesu. Dan Awan Lembut No. 7? Lembap seperti biasa. Perangkap itu gagal total. Jebakan yang ia siapkan malah menjebak harapannya sendiri dalam kekecewaan.
+
+Barnaby menatap langit-langit dengan putus asa, siap menyerah pada misteri kelembapan ini. Dan saat itulah ia melihatnya. Tepat di atas palang gantungan handuk, ada retakan sangat halus di cat langit-langit. Dari retakan itu, dengan interval yang tidak teratur dan hampir tak terlihat, menetes setitik air kecil. Mungkin hanya terjadi ketika tekanan air di pipa atas sedang tinggi, misalnya saat Nyonya Periwinkle menyiram tanaman bonsai aliennya di lantai atas. Setetes demi setetes, sepanjang malam, cukup untuk membuat Awan Lembut No. 7 lembap secara misterius.
+
+Bukan sindikat. Bukan nanobot. Bukan Pak Joko atau pemain trombon. Bukan kucing. Hanya hukum gravitasi dan pipa ledeng yang sedikit bocor. Seluruh paranoia, investigasi, perangkap rumit... semuanya karena tetesan air sepele. Barnaby merasa sangat, sangat bodoh.
+
+Namun, tepat ketika gelombang kelegaan (dan sedikit rasa malu) menyapunya, ia melihat sesuatu dari sudut matanya. Awan Lembut No. 7, yang tergantung diam di palangnya, tampak *berayun* sedikit. Sangat sedikit, nyaris tak kentara. Apakah itu hanya aliran udara dari ventilasi? Atau getaran dari trombon tetangga? Atau mungkinkah... kucing oranye itu baru saja menyelinap keluar tanpa terdeteksi, meninggalkan sedikit gerakan sebagai kartu namanya? Barnaby menatap handuk itu, kini tidak yakin apakah masalahnya sudah benar-benar selesai, atau baru saja memasuki babak baru yang lebih aneh. Misteri kelembapan mungkin terpecahkan, tapi misteri handuk itu sendiri, tampaknya, akan tetap ada.
+
+---
+**Illustration:** "A man in a bathrobe looking utterly bewildered at a ridiculously complex contraption made of string, a bicycle bell, flour on the floor, and an old Polaroid camera, all aimed at a single, slightly damp towel hanging innocently in a mundane bathroom. A fat orange cat sits nearby, washing its paw with an air of smug indifference. The style should be cartoonish and absurd, reminiscent of illustrations in humorous British novels."

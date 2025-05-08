@@ -1,0 +1,56 @@
+# Proyek Kapur Menggemparkan Cikondang
+
+## Ihwal Kapur dan Borok Babi Hutan
+
+Anda tahu, bekerja sebagai asisten lapangan untuk Profesor Bambang Supratman bukanlah puncak ambisi karir saya. Tapi, hei, setidaknya tidak membosankan. Terutama ketika proyek terbarunya melibatkan dua hal yang tampaknya sama sekali tidak berhubungan: babi hutan liar dan deposit kapur geologis spesifik di pinggiran Desa Cikondang. Nama proyeknya: "Investigasi Preferensi Kalsium Karbonat Spesifik pada Populasi *Sus scrofa* Lokal di Kawasan Cikondang dan Implikasinya terhadap Erosi Tanah Aluvial"—atau PKBH, supaya lebih hemat napas.
+
+Profesor Bambang, seorang pria yang antusiasmenya terhadap hal-hal obskur hanya bisa disaingi oleh ketidakpeduliannya pada mode berpakaian, sangat yakin bahwa babi-babi hutan di sini memiliki ketertarikan yang nyaris mistis pada jenis kapur tertentu yang hanya ditemukan di dekat bekas galian tua peninggalan zaman entah kapan. Bukan kapur biasa, katanya. Kapur ini memiliki "jejak mineral unik" dan "struktur kristalin yang menarik secara estetika," setidaknya bagi seekor babi hutan. Saya pribadi berpikir babi-babi itu mungkin hanya kurang kerjaan.
+
+Desa Cikondang sendiri, sebuah tempat di mana kemajuan teknologi terbesar dalam dekade terakhir adalah pemasangan lampu jalan tenaga surya yang menyala hanya jika bulan purnama sedang bersinar terang, menerima proyek ini dengan campuran antara kebingungan dan sikap pasrah. Pak Lurah Sutisna, seorang pria yang wajahnya permanent terukir garis-garis stres akibat terlalu sering menengahi sengketa batas pekarangan dan ayam tetangga yang hilang, hanya mengangguk lelah ketika Profesor Bambang mempresentasikan proposalnya menggunakan proyektor OHP yang berisik. "Asal babi-babinya tidak makin sering masuk kebun singkong warga, Profesor," katanya, sambil memijat pelipis. Sebuah harapan yang, seperti akan kita lihat, sangat naif.
+
+Tugas saya? Mengamati babi. Mencatat kapan mereka makan kapur. Mengambil sampel kapur. Mengambil sampel... yah, sisa pencernaan kapur. Pekerjaan glamor. Kapur itu sendiri, harus saya akui, memang agak aneh. Warnanya putih pucat dengan guratan tipis berwarna merah muda, dan kalau Anda jilat (Profesor Bambang memaksa saya melakukannya demi "analisis organoleptik dasar"), rasanya sedikit seperti debu bercampur harapan yang pupus.
+
+## Ketika Kapur Mulai Bereaksi
+
+Beberapa minggu pertama berjalan relatif normal, jika "normal" bisa digunakan untuk mendeskripsikan aktivitas mengendap-endap di semak-semak sambil membawa stoples sampel dan buku catatan. Tapi kemudian, hal-hal aneh mulai terjadi. Babi-babi yang secara teratur mengonsumsi kapur spesifik itu mulai menunjukkan perubahan. Bukan, mereka tidak mulai bercahaya atau berbicara dalam bahasa Latin kuno, untungnya. Perubahannya lebih... halus, namun meresahkan.
+
+Pertama, mereka tampak lebih bugar. Bukan sekadar sehat, tapi bugar seperti atlet olimpiade yang menyamar jadi babi. Mereka bisa berlari lebih kencang, melompat lebih tinggi, dan menerobos pagar bambu kebun Pak Lurah seolah-olah itu hanya tirai manik-manik. Keluhan warga meningkat secara eksponensial. Pak Lurah Sutisna mulai terlihat lebih tua sepuluh tahun dalam waktu sebulan.
+
+Kedua, ada isu tentang taring mereka. Beberapa warga bersumpah melihat taring babi-babi "pemakan kapur" itu berkilau aneh di bawah sinar matahari, seolah baru dipoles dengan kompon gigi paling mahal. Profesor Bambang menepisnya sebagai "histeria massa akibat kekurangan yodium," tapi saya sendiri melihat seekor babi menggunakan taringnya untuk menggaruk punggung di sebatang pohon jati, dan goresannya terlihat sangat rapi dan mengkilap.
+
+Sementara itu, birokrasi mulai mengendus. Kementerian Urusan Flora Fauna dan Hal-Hal Ganjil Lainnya (MUFFHHGL), sebagai penyandang dana utama proyek ini, mulai mengirimkan formulir-formulir yang semakin absurd. Laporan mingguan tentang "tingkat kepuasan babi terhadap kapur" (skala 1-5, bagaimana cara menilainya?), analisis dampak "konsumsi kapur terhadap moralitas komunal babi", dan permintaan mendesak untuk "foto babi tampak depan, samping, dan tiga perempat, dengan ekspresi merenung jika memungkinkan." Profesor Bambang menghabiskan lebih banyak waktu mengisi formulir daripada meneliti kapur.
+
+Di tengah kekacauan ini, muncul Dr. Hartati dari universitas sebelah, seorang wanita dengan senyum sinis permanen dan keyakinan teguh bahwa semua penelitian di luar bidangnya (entomologi forensik) adalah pemborosan uang pajak. Dia menyatakan di sebuah seminar lokal bahwa babi-babi itu hanya kekurangan mineral biasa, dan obsesi Profesor Bambang pada kapur Cikondang adalah "contoh klasik bias konfirmasi yang dipicu oleh terlalu banyak membaca jurnal akses terbuka berkualitas rendah." Ini menjadi umpan palsu yang cukup meyakinkan; banyak orang, termasuk Pak Lurah yang putus asa, mulai percaya bahwa ini semua hanya soal garam mineral.
+
+## Hari Penghakiman Kapur
+
+Merasa tertekan oleh birokrasi, diejek oleh kolega, dan dikejar-kejar warga yang kebun singkongnya ludes, Profesor Bambang memutuskan untuk melakukan sesuatu yang drastis. "Kita butuh bukti definitif, Joko!" serunya suatu pagi, matanya berkilat-kilat dengan semangat yang biasanya hanya terlihat pada orang yang baru saja menemukan kaus kaki pasangannya yang hilang selama enam bulan. "Kita akan melakukan eksperimen terkontrol!"
+
+Rencananya adalah menangkap seekor babi hutan dewasa (tugas yang diserahkan sepenuhnya kepada saya dengan instruksi samar "gunakan akalmu, Joko") dan memberinya dosis terkonsentrasi dari kapur ajaib itu di dalam kandang observasi darurat yang kami bangun di belakang kantor desa. Setelah perdebatan sengit dengan seekor babi jantan berukuran sedang yang tampaknya tersinggung karena rutinitas paginya diganggu, saya berhasil menggiringnya masuk ke kandang. Kami menamainya "Subjek Alfa," karena Profesor Bambang bilang itu terdengar lebih ilmiah daripada "Si Mendengus."
+
+Profesor menyiapkan "koktail kapur super" – bubuk kapur Cikondang dicampur dengan sedikit air dan, entah kenapa, sejumput vanili ("Untuk palatabilitas," jelasnya). Subjek Alfa menatap ramuan itu dengan curiga, lalu meminumnya dalam sekali teguk, mungkin karena tidak ada pilihan lain yang lebih menarik di kandangnya.
+
+Kami menunggu. Tidak terjadi apa-apa selama beberapa jam pertama. Subjek Alfa hanya mondar-mandir, sesekali mendengus ke arah kami seolah bertanya kapan makan siang disajikan. Profesor Bambang mulai tampak kecewa. Pak Lurah datang menengok, menggelengkan kepala, dan pergi lagi sambil bergumam tentang rapat koordinasi penanggulangan hama tikus.
+
+Lalu, sekitar pukul tiga sore, keajaiban – atau lebih tepatnya, keanehan – terjadi. Subjek Alfa, yang tubuhnya sekarang sedikit berlumuran debu kapur dari koktail tadi, mendekati dinding kandang yang terbuat dari papan kayu kasar. Dengan moncongnya yang juga berdebu kapur, ia mulai... menggambar.
+
+Bukan sekadar coretan acak. Babi itu, dengan konsentrasi penuh, menggerakkan moncongnya di atas papan, meninggalkan jejak-jejak kapur putih. Pola-pola yang rumit mulai terbentuk: spiral, segitiga yang saling bertautan, bentuk-bentuk geometris yang anehnya mengingatkan saya pada diagram sirkuit yang pernah saya lihat di buku fisika SMA. Itu adalah pemandangan paling absurd yang pernah saya saksikan, dan percayalah, saya pernah melihat seekor monyet mencoba membayar belanjaan dengan daun pisang.
+
+Tepat pada momen puncak artistik Subjek Alfa ini, dua mobil berhenti di depan kantor desa. Yang satu membawa Dr. Hartati, siap dengan kamera dan catatan untuk mendokumentasikan "kegagalan ilmiah" Profesor Bambang. Yang satu lagi membawa Pak Solehudin dari MUFFHHGL, datang untuk audit mendadak karena laporan mingguan kepuasan babi kami terlambat dua hari.
+
+Mereka berjalan ke belakang kantor desa, ekspresi mereka campuran antara skeptis dan bosan. Lalu mereka melihatnya. Seekor babi hutan liar, berdiri di depan papan kayu, sibuk menciptakan apa yang hanya bisa dideskripsikan sebagai karya seni abstrak geometris menggunakan kapur dan moncongnya. Keheningan total menyelimuti area itu, hanya terganggu oleh dengusan puas Subjek Alfa sesekali. Mulut Dr. Hartati terbuka. Kacamata Pak Solehudin melorot ke ujung hidungnya. Profesor Bambang berdiri membeku, tampak sama terkejutnya dengan orang lain.
+
+## Era Baru Seni Rupa Perbabian
+
+Berita tentang "Babi Pelukis dari Cikondang" menyebar lebih cepat dari gosip di grup WhatsApp ibu-ibu kompleks. Foto buram Subjek Alfa yang sedang berkarya, entah bagaimana bocor ke internet (saya curiga pada Pak Lurah yang tiba-tiba sangat tertarik dengan potensi pariwisata). Dalam semalam, Profesor Bambang berubah dari akademisi obskur menjadi kurator seni avant-garde yang paling tidak terduga di dunia.
+
+Para kritikus seni berbondong-bondong datang ke Cikondang, memperdebatkan makna di balik "sapuan moncong yang kuat namun rentan" dan "penggunaan ruang negatif yang berani" dalam karya Subjek Alfa (yang sekarang lebih dikenal sebagai "Boartok" di kalangan pers). Dr. Hartati, dalam upaya putus asa untuk tetap relevan, mencoba mengklaim bahwa dialah yang pertama kali menyadari "potensi estetika laten" dalam perilaku babi tersebut. Pak Solehudin dari MUFFHHGL menulis laporan setebal 50 halaman yang menyimpulkan bahwa proyek ini "secara tak terduga telah membuka paradigma baru dalam interaksi antarspesies melalui medium artistik berbasis kalsium karbonat," yang pada dasarnya berarti dia tidak tahu apa yang terjadi tapi senang karena ada sesuatu untuk dilaporkan.
+
+Pak Lurah Sutisna? Dia sibuk merencanakan "Festival Seni Babi Hutan Cikondang" yang pertama, lengkap dengan stan-stan yang menjual replika lukisan kapur Subjek Alfa dalam berbagai ukuran dan kaos bertuliskan "Saya Berkunjung ke Cikondang dan yang Saya Dapatkan Hanyalah Karya Seni Babi Ini."
+
+Dan saya? Saya masih di sini, di Cikondang. Tugas saya sekarang termasuk memastikan pasokan kapur Cikondang berkualitas tinggi untuk Subjek Alfa (dan beberapa babi lain yang mulai menunjukkan bakat serupa), membersihkan kandang dari sisa-sisa mahakarya yang tidak sengaja terinjak, dan sesekali menjelaskan kepada turis yang kebingungan mengapa seekor babi hutan terlihat lebih artistik daripada keponakan mereka yang berusia lima tahun. Profesor Bambang sekarang terlalu sibuk memberikan wawancara tentang "gerakan Neo-Porcine Expressionism."
+
+Kadang-kadang, di malam hari, ketika desa sudah tenang dan hanya suara dengkuran Subjek Alfa yang terdengar dari kandangnya, saya memandang tumpukan kapur Cikondang yang tersisa. Benda aneh berwarna putih pucat dengan guratan merah muda. Siapa sangka sepotong batu kapur bisa menyebabkan semua kekacauan ini? Mungkin memang ada sesuatu yang istimewa tentangnya. Atau mungkin, alam semesta hanya suka bermain lelucon yang sangat, sangat aneh. Yang jelas, pekerjaan saya tidak pernah membosankan.
+
+---
+**Illustration:** "A very serious-looking wild boar, covered slightly in white chalk dust, meticulously drawing complex geometric patterns on a wooden fence with its snout inside a rustic enclosure. In the background, a bewildered academic in a slightly rumpled suit, a skeptical-looking woman scientist, and a flustered bureaucrat in a batik shirt stare in stunned silence, mouths agape. The scene has a slightly absurd, documentary feel."

@@ -1,0 +1,74 @@
+# Kisah Cahaya yang Terlalu Banyak Canda
+
+Di ujung Pulau Tertawa Terbahak, sebuah pulau yang namanya konon berasal dari insiden di mana seluruh populasi kepiting rajungan secara serempak tertawa terpingkal-pingkal selama tiga hari tiga malam setelah mendengar lelucon yang diceritakan oleh seekor penyu bijaksana (yang kemudian diketahui hanya salah paham instruksi resep masakan), berdirilah Mercusuar Kelakar Abadi. Mercusuar ini bukanlah mercusuar biasa; alih-alih hanya memancarkan cahaya penuntun yang membosankan, ia memiliki spesialisasi dalam menceritakan lelucon melalui kombinasi kedipan lampu, tiupan klakson kapal uap antik yang entah bagaimana terpasang di puncaknya, dan sesekali, jika cuaca memungkinkan dan generatornya sedang bersemangat, kepulan asap berwarna yang membentuk tanda tanya atau, pada hari Selasa ketiga setiap bulan ganjil, siluet pisang raksasa.
+
+## ## Penjaga Tunggal dan Koleksi Lawaknya
+
+Penjaga mercusuar ini adalah Pak Jatmiko, seorang pria paruh baya dengan kumis yang bentuknya selalu sedikit berbeda setiap hari (Senin melengkung optimis, Selasa sedikit terkulai pesimis, Rabu berbentuk spiral membingungkan, dan seterusnya). Pak Jatmiko bukanlah penjaga biasa. Ia lebih mirip kurator humor maritim, menghabiskan sebagian besar waktunya mengkatalogkan lelucon-lelucon yang dikeluarkan oleh Mercusuar Kelakar Abadi. Ia memiliki buku catatan tebal berjilid kulit imitasi ikan buntal, di mana ia dengan cermat mencatat setiap kedipan, tiupan, dan kepulan asap, beserta interpretasinya terhadap materi komedi tersebut.
+
+"Hari ini," gumam Pak Jatmiko pada dirinya sendiri sambil menyeruput kopi tubruk yang lebih kental dari alasan politisi menghindar dari pertanyaan sulit, "Mercusuar menampilkan kombinasi Kedip-Pendek-Kedip-Panjang-Tiup-Rendah-Asap-Ungu-Bentuk-Terong. Menurut indeks saya, ini adalah variasi ke-73 dari lelucon klasik 'Kenapa ayam menyeberang jalan?' Jawabannya, tentu saja, karena trotoarnya sedang diskon 50% untuk pembelian kedua." Ia mengangguk puas, mencatatnya di buku besarnya dengan tulisan tangan yang rapi namun sedikit miring, seolah-olah tulisannya sendiri mencoba menahan tawa.
+
+Masalahnya, lelucon-lelucon Mercusuar Kelakar Abadi seringkali berada di spektrum antara 'sangat buruk sehingga jadi lucu' dan 'sama sekali tidak bisa dipahami oleh logika karbon'. Para pelaut yang melewati Pulau Tertawa Terbahak seringkali lebih bingung daripada tercerahkan oleh sinyal mercusuar. Pernah suatu kali, sebuah kapal tanker pengangkut jus jeruk nyaris menabrak karang setelah salah mengartikan serangkaian tiupan klakson sebagai instruksi untuk melakukan tarian Cha-Cha di anjungan. Kapten kapal tersebut, Kapten Budi Gundul, yang terkenal karena kepalanya yang mengkilap dan kesabarannya yang setipis kertas tisu, mengirimkan protes resmi yang ditulis pada kulit jeruk bali kering, menuntut agar mercusuar tersebut "berhenti melawak dan mulai bekerja." Protes itu dibalas oleh Pak Jatmiko dengan kartu pos bergambar mercusuar yang sedang mengenakan topi pesta, dengan tulisan "Maaf kalau candaan saya terlalu *terang*."
+
+Pak Jatmiko juga memiliki teman-teman unik di pulau itu. Selain populasi kepiting yang masih sesekali cekikikan tanpa alasan jelas, ada juga koloni Burung Camar Cengengesan. Burung-burung ini memiliki kemampuan mimikri yang luar biasa, tetapi hanya tertarik meniru suara-suara yang menurut standar camar dianggap lucu. Akibatnya, langit di sekitar mercusuar sering dipenuhi oleh imitasi tiupan klakson mercusuar yang sumbang dan kedipan cahaya yang direplikasi dengan mengepak-ngepakkan sayap secara sporadis, menambah lapisan kebingungan bagi siapa saja yang mencoba menavigasi perairan tersebut. Pak Jatmiko sering terlihat berdebat dengan camar-camar itu, "Hei! Itu bukan bagian dari leluconnya! Nadanya harusnya lebih minor! Dasar amatir!"
+
+## ## Kedatangan Peneliti Humor Maritim
+
+Suatu hari yang cerah, ketika mercusuar sedang mencoba menceritakan sebuah anekdot panjang tentang hubungan rumit antara ikan teri dan kecap manis melalui serangkaian kepulan asap berbentuk alfabet acak, sebuah perahu kecil merapat di dermaga reyot pulau itu. Dari perahu itu turunlah Larasati, seorang wanita muda dengan kacamata tebal dan antusiasme yang meluap-luap seperti soda yang baru dikocok. Larasati adalah seorang peneliti independen yang mendedikasikan hidupnya untuk studi 'Humor Maritim Absurd', sebuah bidang akademis yang (sejujurnya) hanya diakui oleh dirinya sendiri dan mungkin beberapa lumba-lumba yang memiliki selera humor eksentrik.
+
+"Pak Jatmiko, saya berasumsi?" tanya Larasati, menyodorkan tangan dengan penuh semangat. "Saya Larasati. Saya sudah mengikuti karya Mercusuar Kelakar Abadi selama bertahun-tahun! Analisis semiotik Anda terhadap pola kedipan tahun lalu tentang filsafat eksistensial seekor udang sungguh revolusioner!"
+
+Pak Jatmiko, yang sedang mencoba mengajari seekor Burung Camar Cengengesan cara menyampaikan *punchline* dengan benar (seekor camar tidak seharusnya tertawa sebelum leluconnya selesai), sedikit terkejut. "Oh, eh, ya. Saya Jatmiko. Senang ada yang mengapresiasi. Kebanyakan orang hanya mengeluh lampunya terlalu terang atau klaksonnya mengganggu tidur siang ikan paus."
+
+Larasati mengeluarkan buku catatan yang tak kalah tebalnya dengan milik Pak Jatmiko, namun dipenuhi diagram alir yang rumit dan grafik pai yang tampaknya memetakan frekuensi penggunaan kata 'gurita' dalam lelucon berbasis cahaya selama dekade terakhir. "Saya di sini bukan hanya untuk mengagumi, Pak Jatmiko," katanya dengan nada konspiratif. "Saya di sini untuk membuktikan sebuah legenda. Legenda tentang... Lelucon Pamungkas."
+
+Pak Jatmiko mengangkat alisnya, kumisnya hari itu (Kamis, berbentuk seperti tanda seru terbalik) ikut bergetar. "Ah, Lelucon Pamungkas. Mitos lama. Konon katanya mercusuar ini akan menceritakan satu lelucon terhebat sepanjang masa pada saat yang tepat. Sebuah lelucon yang begitu lucu hingga mampu mendamaikan perseteruan antar spesies ikan, membuat karang bernyanyi opera, dan mungkin bahkan menjelaskan kenapa kaus kaki selalu hilang sebelah di mesin cuci."
+
+"Tepat!" seru Larasati. "Dan menurut perhitungan saya, berdasarkan siklus bulan, pola migrasi plankton berpendar, dan diskon terbaru di toko kelontong seberang lautan, momen itu akan tiba... malam ini!"
+
+## ## Persiapan Ritual Komedi Kosmik
+
+Pak Jatmiko menatap Larasati, lalu ke mercusuar yang saat itu sedang mengeluarkan serangkaian tiupan pelan yang terdengar mencurigakan seperti lagu tema sebuah sinetron lawas. "Malam ini? Anda yakin? Biasanya malam Kamis mercusuar agak malas, lebih suka menceritakan teka-teki silang daripada lelucon epik."
+
+"Saya sangat yakin, Pak Jatmiko!" Larasati membuka tasnya dan mengeluarkan serangkaian peralatan aneh: sebuah garpu tala raksasa, topi yang terbuat dari aluminium foil dengan antena kecil di atasnya, dan sekaleng sarden rasa durian ("Untuk persembahan," jelasnya singkat). "Kita harus mempersiapkan ritualnya. Menurut naskah kuno yang saya temukan di pasar loak daring (tertulis di belakang resep rendang), kita perlu menyelaraskan frekuensi humor mercusuar dengan resonansi kosmik pulau ini."
+
+Pak Jatmiko, yang hidupnya sudah cukup absurd, memutuskan untuk ikut saja. Toh, tidak setiap hari ada kesempatan menyaksikan potensi karang bernyanyi opera. Mereka berdua menghabiskan sore itu melakukan persiapan yang semakin lama semakin aneh. Larasati menggunakan garpu tala raksasa untuk 'menyetem' batu-batu di pantai, sementara Pak Jatmiko mencoba berkomunikasi dengan kepiting-kepiting rajungan, meminta mereka untuk menahan tawa kolektif mereka sampai Lelucon Pamungkas selesai diceritakan. Kepiting-kepiting itu hanya mengacungkan capit mereka dengan acuh tak acuh.
+
+Salah satu persiapan penting melibatkan Burung Camar Cengengesan. Larasati berteori bahwa camar-camar itu adalah kunci untuk 'mengamplifikasi' sinyal humor. Maka, dimulailah sesi pelatihan camar paling aneh dalam sejarah ornitologi. Larasati mencoba mengajari mereka pola tawa yang sinkron, sementara Pak Jatmiko mendemonstrasikan berbagai intonasi 'ha ha ha' yang benar – mulai dari cekikikan tertahan hingga tawa terbahak-bahak yang menggelegar. Para camar, tentu saja, lebih tertarik mencuri kaleng sarden rasa durian. Seekor camar berhasil membukanya dan langsung terbang menjauh dengan ekspresi campuran antara kemenangan dan penyesalan mendalam setelah mencicipi isinya. Ini, secara tak terduga, menjadi 'lelucon pembuka' yang cukup efektif di kalangan camar lain.
+
+## ## Malam Penentuan dan Kekacauan Tawa
+
+Malam tiba. Langit cerah berbintang, dan laut tenang dengan ombak yang berdesir lembut, seolah-olah alam semesta sendiri menahan napas. Pak Jatmiko dan Larasati berdiri di balkon teratas mercusuar, di samping lensa raksasa yang kini berdenyut dengan cahaya lembut. Larasati mengenakan topi aluminium foilnya, sementara Pak Jatmiko telah mengganti kumisnya menjadi bentuk spiral ganda yang menurutnya paling aerodinamis untuk menerima gelombang humor.
+
+"Menurut perhitungan saya," bisik Larasati sambil melihat arlojinya yang memiliki dua belas angka 3, "Tepat... sekarang!"
+
+Seolah mendengar isyarat, mercusuar itu mulai bergetar. Lampunya berkedip dengan kecepatan yang mustahil, memproyeksikan pola-pola geometris kompleks ke awan. Klaksonnya meraung, bukan lagi seperti kapal uap, tapi seperti gabungan suara seribu bebek karet yang diperas bersamaan dengan solo terompet jazz yang dimainkan oleh gurita mabuk. Asap berwarna-warni menyembur dari puncaknya – merah, biru, hijau, kuning, dan warna baru yang belum pernah dilihat sebelumnya, yang Larasati segera catat sebagai 'Magenta Kebingungan'.
+
+Di bawah, Burung Camar Cengengesan, yang entah bagaimana berhasil memahami instruksi (atau mungkin hanya ikut-ikutan karena keributan), mulai terbang dalam formasi aneh sambil mengeluarkan suara tawa yang disinkronkan, menciptakan paduan suara cekikikan massal yang bergema di seluruh pulau. Kepiting-kepiting di pantai berhenti sejenak dari aktivitas mencapit mereka, seolah merasakan sesuatu yang penting sedang terjadi, sebelum akhirnya kembali berdebat tentang siapa yang capitnya paling mengkilap.
+
+Cahaya, suara, dan asap semakin intens. Pola kedipan menjadi semakin cepat, klakson semakin keras, asap semakin berwarna-warni. Pak Jatmiko dan Larasati menatap dengan mulut ternganga. Apakah ini Lelucon Pamungkas? Rasanya tidak seperti lelucon. Lebih mirip seperti pesta ulang tahun jagat raya yang dilempar oleh badut intergalaksi yang terlalu banyak mengonsumsi gula.
+
+"Apakah... apakah ini lucu?" tanya Pak Jatmiko, sedikit bingung.
+
+Larasati sedang sibuk mencatat. "Secara teknis... strukturnya tidak mengikuti kaidah humor tradisional. Tidak ada setup, tidak ada punchline... Tapi lihat! Spektrogram frekuensi klakson ini membentuk kurva yang secara matematis identik dengan tingkat kebahagiaan rata-rata populasi ubur-ubur di Selat Malaka pada hari Rabu!"
+
+Tiba-tiba, dari puncak mercusuar, bukan asap, tapi semburan confetti warna-warni (yang secara mengejutkan ramah lingkungan dan terbuat dari rumput laut kering) melesat ke udara, diikuti oleh satu tiupan klakson terakhir yang panjang dan melengking, yang kemudian berakhir dengan suara 'plop' yang antiklimaks. Lalu, hening. Lampu mercusuar kembali ke kedipan normalnya yang membosankan. Klakson terdiam. Confetti perlahan turun seperti salju tropis yang aneh.
+
+## ## Akibat yang Absurd dan Kesimpulan Sementara
+
+Di kejauhan, di atas kapal tanker jus jeruknya, Kapten Budi Gundul mengamati pemandangan itu melalui teropongnya. "Luar biasa!" serunya kepada awak kapalnya. "Mercusuar itu memberi sinyal ada pesta cumi-cumi raksasa di arah jam dua! Belokkan kapal! Mungkin mereka punya minuman gratis!" Kapal tanker itu pun berbelok tajam, secara tidak sengaja menghindari sebuah terumbu karang besar yang baru saja mengembangkan kesadaran diri dan sedang berlatih menceritakan lelucon ketuk-pintu kepada ikan-ikan kecil di sekitarnya ("Tok tok." "Siapa disana?" "Karang." "Karang siapa?" "Karang aku lagi males ngelawak, besok aja ya."). Terumbu karang itu merasa sedikit tersinggung karena diabaikan.
+
+Pak Jatmiko dan Larasati saling pandang di tengah hujan confetti rumput laut.
+
+"Jadi... itu tadi Lelucon Pamungkas?" tanya Pak Jatmiko, sambil membersihkan sehelai confetti ungu dari kumis spiral gandanya.
+
+Larasati mengamati catatannya, lalu ke laut yang tenang, lalu ke Burung Camar Cengengesan yang kini bertengger di pagar sambil mencoba meniru suara 'plop' terakhir. "Saya... tidak yakin," akunya. "Mungkin Lelucon Pamungkas bukanlah sebuah narasi verbal. Mungkin itu adalah sebuah pengalaman. Sebuah perayaan absurditas itu sendiri. Atau mungkin mercusuarnya hanya mengalami gangguan sistem dan secara tidak sengaja mengadakan pesta kejutan untuk dirinya sendiri."
+
+Pak Jatmiko mengangguk perlahan. "Atau mungkin," tambahnya sambil menunjuk seekor Burung Camar Cengengesan yang berhasil meniru suara 'plop' dengan sempurna, membuat camar lain tertawa terbahak-bahak, "Leluconnya adalah kita berusaha terlalu keras mencari makna di tempat yang memang dirancang untuk jadi konyol."
+
+Larasati tersenyum. "Mungkin Anda benar, Pak Jatmiko. Mungkin humor maritim absurd terbaik adalah yang tidak berusaha dijelaskan." Ia menutup buku catatannya. Risetnya mungkin tidak menghasilkan kesimpulan yang jelas, tapi ia merasa telah menyaksikan sesuatu yang... unik.
+
+Mercusuar Kelakar Abadi kembali pada rutinitasnya, memancarkan kedipan-kedipan yang menceritakan teka-teki tentang mengapa ikan sarden selalu terlihat sedih (mungkin karena mereka dikalengkan?). Pak Jatmiko kembali mengkatalogkan lelucon harian, sesekali berdebat dengan Burung Camar Cengengesan tentang *timing* komedi. Larasati memutuskan untuk tinggal beberapa hari lagi, bukan untuk mencari Lelucon Pamungkas, tapi sekadar untuk menikmati kopi kental Pak Jatmiko dan mendengarkan argumennya dengan para camar. Pulau Tertawa Terbahak tetap menjadi dirinya sendiri, tempat di mana logika berlibur dan tawa (atau setidaknya kebingungan yang lucu) selalu terdengar di udara, entah itu dari kepiting, camar, atau mercusuar itu sendiri. Dan mungkin, itulah lelucon terbaik dari semuanya.
+
+---
+**Illustration:** "An eccentric, middle-aged Indonesian lighthouse keeper (Pak Jatmiko) with a ridiculously shaped mustache (double spiral) and a young researcher (Larasati) wearing thick glasses and an aluminum foil hat stand on the balcony of a bizarre lighthouse at night. The lighthouse is wildly emitting multi-colored beams of light, puffs of colorful smoke (one shaped vaguely like a giant banana), and biodegradable seaweed confetti is raining down. Below, several 'Giggling Seagulls' are flying in chaotic formation, mimicking laughter. In the distant sea, a tanker ship is making a sharp turn away from a large, slightly grumpy-looking sentient coral reef."

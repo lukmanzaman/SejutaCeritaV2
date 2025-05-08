@@ -1,0 +1,36 @@
+# Obsesi Unggas Berduri Di Meja Makan
+
+## Episode Perburuan Kaldu Sempurna yang Agak Menyimpang
+
+Bambang Mulyadi memiliki sebuah misi. Bukan misi menyelamatkan dunia dari invasi alien berbentuk sendok teh atau menghentikan kehancuran galaksi akibat puisi buruk. Misinya jauh lebih mendesak, lebih personal, dan sejujurnya, lebih berbau bawang: menciptakan Sop Ayam Paling Sempurna di Muka Kompleks Perumahan Griya Tentram Asri III. Bagi Bambang, ini bukan sekadar memasak, ini adalah sebuah panggilan jiwa, sebuah *raison d'être* yang kebetulan melibatkan banyak sekali ayam dan air mendidih.
+
+Masalahnya, kesempurnaan, seperti halnya tempat parkir kosong di pusat perbelanjaan saat diskon besar-besaran, sangat sulit diraih. Resep warisan nenek buyutnya, yang ditulis di atas kertas minyak yang kini lebih mirip artefak kuno daripada panduan kuliner, mensyaratkan penggunaan sejenis daun herbal langka bernama *Seruni Wangi Pagi*. Tanaman ini, menurut legenda keluarga (dan catatan kaki yang ditulis dengan pensil oleh kakeknya), hanya tumbuh di lereng gunung yang kini telah berubah menjadi lapangan golf eksklusif. Sebuah ironi pahit yang membuat Bambang merasa alam semesta sedang mempermainkannya secara pribadi.
+
+Setelah berminggu-minggu meratapi nasib kulinernya dan mencoba berbagai substitusi herbal yang berakhir dengan rasa sop yang "agak aneh" (deskripsi sopan dari istrinya yang berarti "tolong jangan buat ini lagi"), Bambang menemukan secercah harapan di tempat yang paling tidak terduga: sebuah forum daring pecinta tanaman sukulen. Di antara diskusi sengit tentang jenis pot terbaik untuk *Haworthia* dan cara mencegah kutu putih pada *Echeveria*, terselip sebuah utas berjudul "Potensi Kuliner Kaktus Gurun Selatan (*Notocactus Magnificus Var. Comestibilis*)".
+
+Pengguna dengan nama samaran "Profesor Kaktus Bijak" (yang kemudian diketahui bernama Sukonto Legowo, seorang pensiunan pegawai tata usaha universitas yang memiliki koleksi kaktus melebihi jumlah buku di perpustakaan kota) mengklaim bahwa varietas kaktus tertentu, jika diperlakukan dengan benar, dapat mengeluarkan ekstrak yang mampu "meniru dan memperkuat profil rasa kompleks" dari bahan masakan lain. Tentu saja, klaim ini disertai dengan serangkaian instruksi yang rumitnya menyaingi manual perakitan pesawat ruang angkasa, melibatkan siklus penyiraman yang disesuaikan dengan fase bulan, pemupukan menggunakan kompos cangkang telur burung puyuh albino, dan pembacaan puisi-puisi Chairil Anwar pada malam Selasa Kliwon. Absurd? Tentu saja. Tapi Bambang sudah putus asa.
+
+## Sang Duri Penyelamat (Atau Mungkin Tidak)
+
+Mendapatkan *Notocactus Magnificus Var. Comestibilis* ternyata lebih mudah diucapkan daripada dilakukan. Setelah penelusuran melelahkan yang melibatkan tiga toko tanaman hias, sebuah pasar loak yang menjual lebih banyak barang curian daripada tanaman, dan negosiasi alot dengan seorang kolektor kaktus eksentrik yang hanya mau menukar tanamannya dengan perangko langka bergambar capung bersin, Bambang akhirnya berhasil membawa pulang sebuah kaktus gempal berduri keemasan yang tampak angkuh di pot terakotanya.
+
+Merawat kaktus ini, yang diberi nama "Si Emas" oleh Bambang (karena kreativitas bukanlah keahlian utamanya di luar dapur), menjadi obsesi baru. Ia mengikuti instruksi Profesor Kaktus Bijak dengan ketelitian seorang ahli bedah saraf. Siklus penyiraman berdasarkan fase bulan dicatat dalam spreadsheet yang rumit. Kompos cangkang telur burung puyuh albino (yang sumbernya lebih baik tidak ditanyakan) diaplikasikan dengan sendok takar perak. Dan setiap Selasa Kliwon, tetangga-tetangga di Griya Tentram Asri III disuguhi pemandangan aneh Bambang membacakan "Aku" dan "Karawang-Bekasi" dengan penuh perasaan kepada tanaman berdurinya di bawah sinar rembulan.
+
+Bu Parmi, tetangga sebelah yang memiliki kemampuan menguping setara radar militer, adalah yang paling vokal menyuarakan kebingungannya. "Pak Bambang itu kok aneh ya, Mbak?" bisiknya pada istri Bambang saat mereka bertemu di tukang sayur. "Masa ngomong sama kaktus? Jangan-jangan..." Bu Parmi tidak melanjutkan kalimatnya, tapi tatapan matanya menyiratkan diagnosis amatir tentang gangguan kejiwaan tingkat lanjut.
+
+Sementara itu, Si Emas tampak... yah, tampak seperti kaktus. Tidak ada tanda-tanda magis, tidak ada cahaya surgawi. Hanya sebuah tanaman berduri yang duduk diam, mungkin diam-diam menertawakan kebodohan manusia di sekitarnya. Namun, Bambang, didorong oleh keyakinan membabi buta dan aroma sop ayam impian, tetap teguh.
+
+## Momen Kebenaran Berkaldu
+
+Setelah tiga purnama (dan tiga sesi pembacaan puisi yang semakin dramatis), sesuai instruksi Profesor Kaktus Bijak, tibalah saatnya mengekstraksi "getah ajaib". Prosedurnya melibatkan penusukan jarum steril tepat di antara dua duri spesifik pada pukul 03:17 dini hari, saat konstelasi Bintang Biduk berada pada sudut tertentu relatif terhadap antena TV tetangga. Bambang berhasil mengumpulkan beberapa tetes cairan bening kehijauan yang berbau samar seperti rumput basah dan harapan yang belum pupus.
+
+Dengan tangan gemetar karena kurang tidur dan antisipasi, Bambang memulai ritual pembuatan Sop Ayam Paling Sempurna. Ayam kampung pilihan, bumbu-bumbu segar, kaldu yang direbus perlahan selama enam jam, dan akhirnya... beberapa tetes ekstrak Si Emas. Aroma yang menguar dari panci sungguh luar biasa. Ada keharuman ayam yang kaya, berpadu dengan kesegaran rempah, dan... sesuatu yang lain. Sesuatu yang halus, nyaris tak terdeteksi, namun memberikan kedalaman yang belum pernah ia capai sebelumnya.
+
+Tibalah saat penentuan. Bambang menyendok kuah emas itu dengan khidmat. Rasanya... sempurna. Lebih dari sempurna. Itu adalah simfoni rasa, sebuah pengalaman kuliner transendental. Ia merasa bisa mendengar bisikan para leluhurnya yang mengangguk setuju dari alam baka.
+
+Namun, ada efek samping kecil yang tidak disebutkan dalam forum daring Profesor Kaktus Bijak. Saat Bambang menatap keluar jendela, ia melihat kucing Bu Parmi, Si Belang, duduk di pagar. Tiba-tiba, ia tidak hanya melihat seekor kucing. Ia mendengar, dengan kejelasan yang mengganggu, keluhan Si Belang tentang kualitas makanan kucing kalengan yang menurun dan ketidaksukaannya pada kerah baru berlonceng yang dianggapnya merusak citra dirinya sebagai predator urban yang disegani. Bambang mengerjap. Lalu ia mendengar keluhan rumput di halaman tentang sepatu Pak RT yang terlalu sering menginjaknya. Kemudian suara lirih pot bunga Bu Parmi yang merasa kesepian.
+
+Bambang menatap mangkuk sop di tangannya, lalu ke arah Si Emas yang masih tampak angkuh di potnya. Sop Ayam Paling Sempurna? Mungkin. Tapi ia baru saja membuka pintu ke dunia keluhan sunyi dari segala sesuatu di sekitarnya. Mungkin kesempurnaan memang memiliki harga. Dan harga itu terdengar seperti seekor kucing yang mengeluh tentang loncengnya.
+
+---
+**Illustration:** "A slightly frazzled man in an apron staring wide-eyed at a bowl of steaming chicken soup, while outside the window, a grumpy-looking cat wearing a tiny bell collar seems to be lecturing a potted cactus sitting stoically on the windowsill. The overall style is quirky, slightly absurd cartoonish realism."

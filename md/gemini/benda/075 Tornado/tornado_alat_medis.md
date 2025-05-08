@@ -1,0 +1,40 @@
+# Angin Puyuh Paling Tertib Sedunia
+
+## Kota yang Hampir Tidak Ada dan Dokter yang Sedikit Berlebihan
+
+Ngawur Jaya adalah jenis kota yang peta pun ragu untuk mencantumkannya. Bukan karena terpencil, tapi lebih karena keberadaannya terasa opsional. Hari-hari di sana bergulir seperti adonan roti yang lupa diberi ragi: datar, sedikit lengket, dan tidak mengembang ke mana-mana. Satu-satunya hal yang sedikit menonjol di Ngawur Jaya adalah klinik hewan milik Dr. Prabu Notojiwo. Bukan karena kliniknya mewah—lebih mirip gudang perkakas yang menyerah pada takdir—tapi karena Dr. Prabu sendiri adalah individu yang memandang dunia melalui lensa yang sedikit miring.
+
+Obsesi terbarunya adalah sebuah alat yang ia sebut sebagai puncak inovasi medis abad ke-21: Stetoskop Anti-Bising. Konsepnya sederhana, setidaknya menurut logika Dr. Prabu yang berkelok-kelok. Jika stetoskop biasa memperkuat suara internal pasien, maka Stetoskop Anti-Bising miliknya dirancang untuk melakukan sebaliknya: meredam suara internal pasien hingga nyaris tak terdengar. "Tujuannya," jelas Dr. Prabu kepada kucing tetangga yang kebetulan lewat (karena tidak ada manusia yang cukup sabar mendengarkannya), "adalah agar dokter bisa berkonsentrasi penuh pada diagnosis tanpa terganggu oleh detak jantung pasien yang berisik itu." Kucing itu hanya mengedip pelan, kemungkinan besar sedang mempertimbangkan apakah trotoar di depan klinik lebih nyaman untuk tidur siang. Kegunaan praktis alat ini masih menjadi misteri, bahkan bagi Dr. Prabu sendiri, tapi ia bersikeras bahwa suatu hari dunia akan mengakuinya sebagai mahakarya.
+
+## Kedatangan Tamu Tak Diundang yang Amat Sopan
+
+Suatu Selasa sore yang sama datarnya dengan Senin atau Rabu, sesuatu yang tidak datar terjadi. Langit yang tadinya berwarna abu-abu bosan tiba-tiba berputar seperti susu dicampur kopi oleh barista yang terlalu bersemangat. Sebuah corong angin raksasa turun dari awan, bergerak menuju Ngawur Jaya dengan kecepatan yang mengkhawatirkan. Tornado.
+
+Namun, ini bukan tornado biasa yang gemar merobohkan rumah dan melempar sapi ke provinsi tetangga. Tornado ini... berbeda. Ia bergerak dengan keanggunan yang aneh, seperti penari balet berukuran raksasa yang sedang sedikit kesal. Ketika melewati rumah Pak RT, alih-alih meratakannya dengan tanah, tornado itu dengan hati-hati mengangkat atapnya, membersihkan sarang laba-laba di sudut-sudut, lalu meletakkannya kembali dengan presisi milimeter. Di halaman Bu Lurah, ia mencabut semua rumput liar, memilahnya berdasarkan spesies, dan menumpuknya rapi di dekat tempat sampah kompos. Pohon mangga di depan kantor pos tidak tumbang, tapi semua buahnya dipetik dan disusun membentuk piramida di teras.
+
+Warga Ngawur Jaya, yang biasanya bereaksi terhadap kejadian luar biasa dengan mengangkat bahu kolektif, kali ini sedikit bingung. Panik? Mungkin sedikit. Tapi lebih dominan rasa heran. "Tornado ini menata ulang koleksi perangko saya berdasarkan tahun terbit," keluh Pak Broto, pensiunan pegawai pos, sambil menatap nanar albumnya yang kini tersusun sempurna. "Tapi dia menaruh edisi langka Ratu Wilhelmina di bagian belakang! Sungguh tidak sopan!"
+
+## Kebisingan yang Tidak Terdengar dan Solusi yang Lebih Tidak Masuk Akal
+
+Di kliniknya, Dr. Prabu merasa sedikit terganggu. Bukan oleh potensi kehancuran kotanya, tapi oleh suara angin yang mendesau di luar. "Berisik sekali," gumamnya, sambil meraih Stetoskop Anti-Bising kesayangannya. "Bagaimana saya bisa berpikir jernih dengan keributan seperti ini?"
+
+Dengan tekad bulat untuk mendapatkan ketenangan diagnostik, ia memasang ujung stetoskop ke telinganya dan menempelkan diafragmanya ke dinding klinik yang bergetar pelan. Hasilnya... mengejutkan. Alih-alih sunyi senyap, telinganya justru dipenuhi serangkaian bunyi 'plink', 'plonk', dan 'wusss' yang anehnya berirama. Bunyi itu tidak keras, tapi terasa... terstruktur. Seperti kode morse yang dikirim oleh pemain perkusi yang sedang mabuk.
+
+"Menarik," gumam Dr. Prabu, lupa sejenak pada tujuannya meredam suara. Ia mulai mengikuti irama itu dengan jarinya, mengetuk-ngetuk meja periksanya. Semakin ia fokus pada ritme aneh dari stetoskopnya, semakin ia merasa ada pola di dalamnya. Pola yang entah bagaimana terasa familier, seperti lagu yang pernah ia dengar di hajatan sepupu jauhnya.
+
+Sementara itu, di luar, tornado mulai menunjukkan perilaku yang lebih aneh. Ia berhenti menata perabotan dan mulai berputar-putar di alun-alun kota, seolah sedang menunggu sesuatu. Kepala Dinas Ketertiban Umum, Pak Basuki, mencoba mendekat dengan megafon, membacakan Peraturan Daerah Nomor 7 tentang Gangguan Ketertiban oleh Fenomena Alam Skala Besar, tapi tornado itu hanya berputar lebih cepat, membuat kumis Pak Basuki berdiri tegak seperti antena.
+
+## Simfoni Stetoskop dan Goyang Dangdut Kosmik
+
+Dr. Prabu, masih terhanyut oleh irama 'plink-plonk' di telinganya, tiba-tiba mendapat ilham. Irama ini... ini kan mirip intro lagu dangdut koplo favoritnya, "Goyang Patah Hati di Orbit Jupiter"! Tanpa pikir panjang, ia menyambar pemutar kaset tua dari sudut ruangan (teknologi memang bergerak lambat di kliniknya), mencari kaset usang itu, dan menekan tombol 'play'. Lalu, dengan gerakan yang hanya bisa digambarkan sebagai 'kejeniusan putus asa', ia menempelkan mikrofon kecil ke diafragma Stetoskop Anti-Bisingnya dan menyambungkannya ke speaker toa masjid yang kebetulan sedang dipinjam klinik untuk acara sunatan massal kucing liar (acara itu ditunda karena kurangnya peminat, baik dari kucing maupun pemiliknya).
+
+Musik dangdut koplo dengan beat yang menghentak mulai menggelegar dari speaker toa, diperkuat oleh akustik aneh yang dihasilkan oleh Stetoskop Anti-Bising yang kini berfungsi sebagai semacam filter kosmik. Di alun-alun, sesuatu yang luar biasa terjadi. Tornado itu melambat. Putarannya menjadi lebih... bergoyang. Corong anginnya tampak mengangguk-angguk mengikuti irama kendang. Beberapa warga bersumpah melihat kilatan cahaya disko di dalam awan badai.
+
+Selama tiga menit dua puluh detik (durasi lagu "Goyang Patah Hati di Orbit Jupiter"), tornado itu bergoyang pelan di alun-alun. Ketika lagu berakhir dengan suara simbal yang memekakkan telinga, tornado itu perlahan naik kembali ke awan, menyusut, dan menghilang seolah tidak pernah ada. Meninggalkan Ngawur Jaya dalam keadaan sangat rapi, sedikit bingung, dan dengan aroma ozon bercampur melodi dangdut yang samar.
+
+## Epilog yang Tidak Perlu
+
+Kehidupan di Ngawur Jaya kembali normal, atau setidaknya senormal mungkin bagi kota yang baru saja dikunjungi tornado paling tertib dalam sejarah. Dr. Prabu Notojiwo mendadak menjadi pahlawan lokal. Stetoskop Anti-Bisingnya kini dipajang di etalase kaca di balai kota, diberi label "Artefak Penyelamat Ngawur Jaya"—meskipun tidak ada satu orang pun, termasuk Dr. Prabu, yang bisa menjelaskan *bagaimana* tepatnya alat itu bekerja. Mereka hanya tahu itu bekerja, entah bagaimana. Mungkin ada hubungannya dengan frekuensi resonansi partikel angin sub-atomik, atau mungkin tornado itu hanya penggemar berat dangdut koplo. Siapa yang tahu? Yang jelas, sejak saat itu, setiap kali ada tanda-tanda cuaca buruk, warga Ngawur Jaya akan serentak memutar lagu dangdut keras-keras. Untuk berjaga-jaga. Dan sejauh ini, metode itu tampaknya berhasil. Atau mungkin, hanya belum ada tornado lain yang cukup sopan untuk mampir lagi.
+
+---
+**Illustration:** "A whimsical scene in a slightly chaotic town square. A giant, neat, almost polite-looking tornado is gently swaying side-to-side like it's dancing. Below, a veterinarian in a lab coat (Dr. Prabu) is holding an old cassette player connected by wires to a ridiculously complex-looking stethoscope, which is then wired to a large mosque loudspeaker blaring musical notes. Townspeople look on with confused but vaguely appreciative expressions. One man is meticulously re-arranging his stamp collection that the tornado apparently organized."

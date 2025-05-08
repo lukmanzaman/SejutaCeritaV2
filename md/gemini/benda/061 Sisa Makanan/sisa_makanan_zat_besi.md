@@ -1,0 +1,36 @@
+# Ode Besi Untuk Tongseng Terlupakan
+
+## Prolog Mengenai Pencernaan dan Keputusasaan
+
+Barnabas "Bara" Sutopo adalah pria yang percaya pada kekuatan zat besi. Bukan sembarang zat besi, tentu saja, melainkan varian spesifik, hampir mistis, yang ia yakini terkandung dalam sisa tongseng kambing spesial yang kini mendekam di penjara dingin bernama Kulkas Bersama Lantai 3, Divisi Pengarsipan Data Tak Penting. Bara merasa lesu. Bukan lesu biasa yang bisa diobati secangkir kopi atau tidur siang curian di bawah meja, melainkan kelesuan fundamental yang merayapi sumsum tulangnya, membuat setiap ketukan keyboard terasa seperti mengangkat barbel mini. Dokter menyarankannya makan lebih banyak bayam. Bara mencibir dalam hati. Bayam? Amatir. Yang ia butuhkan adalah *ferrum* dalam bentuknya yang paling agung: terkaramelisasi dalam kuah tongseng legendaris Bu Darmi di ujung gang. Sisa makanan itulah, peninggalan makan malam dua hari lalu yang ia bungkus dengan khidmat, kini menjadi Cawan Suci personalnya.
+
+Masalahnya, Kulkas Bersama Lantai 3 adalah zona demiliterisasi yang dijaga oleh entitas yang lebih menakutkan dari penjaga perbatasan bersenjata: Ibu Retno, Manajer Fasilitas merangkap Ratu Kulkas. Ibu Retno memiliki aturan tentang sisa makanan yang ketebalannya menyaingi kitab undang-undang, lengkap dengan amandemen mingguan yang ditempel menggunakan selotip warna-warni sesuai tingkat urgensinya. Sisa makanan berusia lebih dari 48 jam dianggap "limbah biologis berpotensi membahayakan ekosistem kantor" dan akan dieksekusi tanpa pengadilan pada Jumat sore pukul 15:00 WIT (Waktu Inspeksi Total). Hari ini Kamis. Waktu Bara menipis. Zat besi dalam tongseng itu memanggilnya, berbisik janji vitalitas dan semangat kerja yang telah lama hilang.
+
+## Strategi Penyelamatan Kuliner
+
+Bara mulai merencanakan operasi penyelamatan. Ini bukan sekadar mengambil makanan; ini adalah misi pembebasan, sebuah *culinary crusade*. Pertama, pengintaian. Ia menghabiskan jam makan siangnya berpura-pura mencari stoples selai kacang yang entah kenapa ia simpan di kulkas kantor (padahal ia alergi kacang), padahal matanya memindai topografi kulkas: posisi strategis wadah tongsengnya (terjepit di antara yoghurt kedaluwarsa milik bagian IT dan sekotak kimchi beraroma mencurigakan dari divisi Pemasaran), jalur patroli Ibu Retno, dan potensi titik buta kamera CCTV (yang gosipnya hanya merekam semut berjalan).
+
+Ia menemukan kelemahan: jadwal Ibu Retno minum teh herbal pukul 14:30 di pantry seberang. Jendela kesempatan selama tujuh menit, cukup untuk infiltrasi cepat. Tapi ada kendala lain: label. Ibu Retno mewajibkan semua wadah dilabeli nama, tanggal masuk, dan prediksi tanggal kedaluwarsa versi pemilik. Bara ingat ia hanya menulis "Bara - Tongseng Enak" dengan spidol permanen yang setengah kering. Ini pelanggaran kode etik kulkas pasal 7 ayat 3b. Berisiko.
+
+Untuk menambah kompleksitas, Bara mulai mengembangkan teori konspirasi. Jangan-jangan, kelesuannya bukan sekadar defisiensi zat besi biasa. Jangan-jangan, tongseng Bu Darmi mengandung isotop besi langka yang secara tidak sengaja tercipta karena kambingnya merumput di dekat bekas pabrik baterai tua? Ini menjelaskan segalanya! Kelezatan surgawi tongseng itu, rasa logam halus di ujung lidah (yang mungkin hanya sugesti), dan tentu saja, keyakinan fanatiknya bahwa hanya sisa makanan inilah yang bisa menyelamatkannya dari jurang mediokritas perkantoran. Ia merasa seperti Indiana Jones yang targetnya bukan artefak emas, tapi wadah plastik berisi daging kambing berkuah santan.
+
+## Operasi Kulkas Merdeka
+
+Pukul 14:28. Bara memposisikan diri di dekat mesin fotokopi, berpura-pura sedang berperang melawan kertas macet. Jantungnya berdebar lebih kencang daripada saat presentasi di depan direksi. Pukul 14:30, suara khas seruputan teh Ibu Retno terdengar dari pantry. Sinyal! Bara meluncur ke arah kulkas dengan kelincahan seekor kungkang yang baru minum espresso.
+
+Pintu kulkas terbuka dengan desisan pelan, melepaskan aroma gabungan antara acar basi, buah naga yang menyerah pada hidup, dan harapan. Matanya terkunci pada target: wadah plastiknya. Ia meraihnya, merasakan dinginnya plastik di ujung jarinya. Kemenangan sudah di depan mata! Zat besi purba akan segera menjadi miliknya!
+
+Saat itulah ia melihatnya. Sebuah detail kecil yang terlewatkan dalam pengintaiannya yang terburu-buru. Di bawah tulisan "Bara - Tongseng Enak" yang hampir pudar, ada tulisan lain dengan spidol merah terang yang sangat rapi, jelas tulisan tangan Ibu Retno: "MILIK PAK WIDODO - EKSPERIMEN PAKAN KAMBING BERBASIS BESI OKSIDA. JANGAN DIMAKAN! TGL MASUK: SELASA."
+
+Dunia Bara runtuh. Jadi, ini bukan tongsengnya? Ini milik Pak Widodo dari Akunting, pria pendiam yang hobi beternak kambing di halaman belakang rumahnya sebagai proyek sampingan aneh? Eksperimen pakan? Besi Oksida? Itu... karat? Tongseng Bu Darmi miliknya yang asli mungkin sudah lama dieksekusi oleh Ibu Retno pekan lalu karena labelnya tidak sesuai standar. Keyakinannya, teorinya tentang isotop besi mistis, semangat juangnya – semuanya dibangun di atas fondasi tongseng yang salah.
+
+"Sedang mencari sesuatu, Pak Bara?" Suara Ibu Retno memecah keheningan, sedingin udara kulkas. Ia berdiri di ambang pintu pantry, cangkir teh herbalnya terangkat sedikit, matanya menyipit di balik kacamata.
+
+Bara membeku, tangan masih memegang wadah berisi tongseng karat eksperimental. "Eh... tidak, Bu. Hanya... mengagumi... kerapian kulkas ini," jawabnya, mencoba terdengar sealami mungkin, yang malah membuatnya terdengar seperti robot yang baru belajar berbohong.
+
+Ibu Retno tersenyum tipis, senyum yang tidak mencapai matanya. "Ah, begitu. Ngomong-ngomong, Pak Widodo tadi mencari tongseng kambing spesialnya. Katanya penting untuk data penelitian."
+
+Bara meletakkan kembali wadah itu dengan hati-hati, seolah itu adalah bom yang siap meledak. Rasa lesunya kembali sepuluh kali lipat. Mungkin ia memang hanya butuh bayam. Atau liburan panjang. Atau pekerjaan baru. Yang jelas, bukan tongseng berisi besi oksida. Ia berjalan lunglai kembali ke mejanya, melewati Pak Widodo yang sedang berbinar-binar mengambil "makan siangnya" dari kulkas. Di bawah mejanya, Bara melihat sebutir pil kecil berwarna merah kusam. Suplemen zat besi generik yang ia jatuhkan minggu lalu dan terlalu malas untuk diambil. Ia memungutnya, menatapnya sejenak, lalu menghela napas panjang. Mungkin, kadang-kadang, solusi yang paling membosankan adalah yang paling benar. Atau mungkin juga tidak. Siapa tahu? Yang pasti, misteri kelezatan tongseng Bu Darmi yang asli akan tetap menghantuinya.
+
+---
+**Illustration:** "A man in a drab office shirt slumped defeatedly at his desk, staring blankly at a single, sad-looking red iron supplement pill held between his thumb and forefinger. In the background, visible through a doorway, another man gleefully carries a plastic container labelled 'TONGSENG SPESIAL - PW' away from an impeccably organised office refrigerator, while a stern woman watches him with approval. The lighting is flat, soul-crushing fluorescent office light. Style: exaggerated realism, comic despair."

@@ -1,0 +1,48 @@
+# Balada Bekel dan Kumbang Kaca
+
+## Tentang Hobi yang Serius dan Serangga yang Kaku
+
+Barnaby Gultom adalah pria yang hidupnya diatur oleh dua kutub magnet yang saling bertentangan namun sama kuatnya: spesimen hewan kecil yang diawetkan dengan metode yang dipertanyakan dan supremasi absolut di kancah perbekelan Kelurahan Mekar Jaya. Pekerjaan sehari-harinya sebagai Staf Junior Urusan Pengarsipan Formulir Keluhan Pelanggan Tipe B-7G di Perusahaan Distributor Stapler Nasional memberinya banyak waktu luang untuk merenungkan keindahan abadi seekor capung yang sayapnya sedikit miring atau strategi melempar bola bekel agar menghasilkan pantulan setinggi tepat 13,7 sentimeter – standar emas yang ia tetapkan sendiri.
+
+Koleksi spesimennya, yang disimpan rapi dalam toples-toples selai bekas di rak paling atas lemari pakaiannya (jauh dari jangkauan sinar matahari langsung dan penghakiman diam-diam dari tetangga sebelah), bukanlah sesuatu yang akan membuat kurator museum ternama melompat kegirangan. Kebanyakan adalah serangga umum, beberapa kadal malang yang bertemu ajal di bawah roda sepeda, dan satu bintang utama: seekor Kumbang Tanduk Atlas (_Chalcosoma atlas_) yang diawetkan dengan buruk, salah satu matanya diganti dengan manik kaca berwarna biru langit yang mencolok, memberinya ekspresi terkejut permanen seolah baru saja menyadari ia telah diawetkan. Barnaby menamakannya "Cornelius".
+
+Di sisi lain spektrum obsesinya adalah bekel. Oh, bukan sembarang bekel. Barnaby adalah juara bertahan tiga kali Turnamen Bekel Tahunan Memperebutkan Piala Emas Bergilir Ibu Ratmi. Set bekelnya adalah pusaka keluarga, diwariskan dari nenek buyutnya yang konon pernah mengalahkan seorang duta besar Belanda dalam duel bekel di awal abad ke-20. Bola bekelnya terbuat dari karet padat berwarna gading kusam, permukaannya terasa sedikit kasar dan tidak rata di beberapa bagian, seolah menyimpan rahasia atau sekadar cacat produksi. Biji bekelnya terbuat dari kuningan asli, berat dan mantap di tangan. Bagi Barnaby, ini bukan sekadar permainan anak-anak; ini adalah balet presisi, simfoni koordinasi mata-tangan, dan arena pembuktian eksistensi yang jauh lebih memuaskan daripada mengisi formulir B-7G.
+
+## Sebuah Kehilangan dan Tuduhan Tak Berdasar
+
+Masalah dimulai tiga hari sebelum final turnamen tahun ini. Saat sedang melakukan ritual pembersihan mingguan koleksinya (mengelap toples dengan kain mikrofiber khusus dan membisikkan kata-kata penyemangat pada penghuninya yang kaku), Barnaby mendapati toples Cornelius kosong melompong. Hanya tersisa sedikit serbuk kapur barus dan kesan samar bentuk kumbang di dasar toples.
+
+Panik adalah kata yang terlalu ringan untuk menggambarkan kondisi Barnaby. Itu lebih seperti campuran antara kepanikan, kemarahan eksistensial skala kecil, dan kekhawatiran akut bahwa Cornelius mungkin telah memutuskan untuk bangkit dari kematiannya yang diawetkan dan memulai karir baru sebagai hama furnitur. Setelah menenangkan diri dengan secangkir teh kamomil basi dan tiga lemparan bola bekel sempurna ke dinding (yang menghasilkan retakan kecil baru di plester), Barnaby mulai menyusun daftar tersangka.
+
+Pertama, Joko "Gesit" Purnomo, rival abadinya di dunia perbekelan. Joko terkenal licik, sering menggunakan bola bekel berpelumas minyak ular (klaim yang belum terbukti) dan selalu melirik koleksi spesimen Barnaby dengan tatapan yang sulit diartikan – antara iri dan jijik. Kedua, Ibu Ratmi sendiri. Ketua RT merangkap dewi perbekelan itu pernah berkomentar bahwa "aura spesimen mati" Barnaby dapat "mengganggu keseimbangan kosmik arena bekel" dan menyarankan agar Barnaby "menyimpan serangga-serangga malang itu di gudang atau, lebih baik lagi, menguburnya dengan layak sesuai syariat perbekelan pasal 12 ayat 3b." Barnaby curiga Ibu Ratmi melakukan tindakan preventif demi menjaga kesucian turnamen.
+
+Pencariannya tidak membuahkan hasil. Tidak ada jejak Cornelius di mana pun. Satu-satunya petunjuk adalah serpihan kecil kaca biru yang ditemukannya di dekat rak – sangat mirip dengan mata palsu Cornelius. Ia juga mulai memperhatikan sesuatu yang aneh pada bola bekel kesayangannya. Terasa sedikit lebih berat dari biasanya, dan ketika dipantulkan, kadang-kadang mengeluarkan bunyi *kluk* samar, seolah ada sesuatu yang longgar di dalamnya. Tapi tekanan final turnamen yang semakin dekat membuat Barnaby mengabaikan anomali ini, menganggapnya hanya manifestasi dari stres pra-pertandingan.
+
+## Final yang Retak dan Kebenaran yang Absurd
+
+Balai RW Mekar Jaya dipenuhi ketegangan yang lebih kental daripada kuah rendang Lebaran. Pendukung Barnaby dan Joko Gesit duduk berhadapan, dipisahkan oleh garis imajiner kesopanan dan permusuhan laten. Ibu Ratmi duduk di kursi kehormatan, memegang buku peraturan bekel setebal kamus, siap menjatuhkan sanksi untuk pelanggaran sekecil apa pun, termasuk "menggunakan kekuatan pikiran untuk mengganggu konsentrasi lawan" (Pasal 27 ayat 5c).
+
+Pertandingan berlangsung sengit. Skor imbang hingga babak penentuan. Barnaby perlu menyelesaikan rangkaian "ambil lima" dalam satu lemparan sempurna untuk merebut kembali Piala Emas Ibu Ratmi. Keringat dingin membasahi pelipisnya. Penonton menahan napas. Ia menarik napas dalam, membidik, dan melemparkan bola bekel warisannya.
+
+Namun, entah karena gugup atau lapisan minyak tak terlihat di lantai (Barnaby melirik tajam ke arah Joko), bola itu terlepas dari genggamannya pada sudut yang salah. Alih-alih memantul dengan anggun, bola itu menghantam lantai keramik dengan bunyi *KRAK!* yang memekakkan telinga. Keheningan melanda balai RW. Bola bekel gading itu retak menjadi dua bagian.
+
+Dan dari dalam retakan itu, tersembul sesuatu yang tak terduga. Bukan karet padat. Bukan pula ruang hampa. Melainkan rongga kecil, dan di dalamnya, terjepit dengan canggung, adalah Cornelius, si Kumbang Tanduk Atlas, dengan mata kaca birunya menatap kosong ke arah langit-langit balai RW yang bernoda air.
+
+## Penjelasan yang Lebih Membingungkan dari Pertanyaan Awal
+
+Butuh beberapa saat bagi otak kolektif penonton untuk memproses pemandangan absurd di depan mereka. Bola bekel pusaka yang berisi spesimen kumbang langka. Ibu Ratmi adalah yang pertama pulih, membanting buku peraturannya ke meja. "Diskualifikasi!" teriaknya. "Pasal 4 ayat 11f: Dilarang keras membawa fauna, hidup atau mati atau dalam kondisi ambivalen di antaranya, ke dalam arena pertandingan tanpa izin tertulis dari Komite Etik Perbekelan!"
+
+Sebelum Barnaby sempat membela diri (atau pingsan), pintu balai RW terbuka dan masuklah Profesor Alistair Crumplehorn, kurator Museum Sejarah Alam Lokal yang Terlupakan, dengan ekspresi wajah seseorang yang baru saja menemukan fosil dinosaurus di kebun belakangnya. "Aha!" serunya, menunjuk ke arah Cornelius yang malang. "Spesimen KTA-007b! Hilang dari koleksi kami dua puluh tahun yang lalu! Rupanya digunakan untuk tujuan yang... kurang ilmiah!"
+
+Kebenaran, atau versi kebenaran yang paling mendekati dalam situasi kacau ini, mulai terkuak. Bola bekel itu, menurut Profesor Crumplehorn yang memeriksa serpihannya dengan kaca pembesar, bukanlah bola bekel biasa. Itu adalah wadah penyelundupan artefak mini yang dirancang dengan cerdik, kemungkinan dari era kolonial. Bagaimana Cornelius bisa berakhir di dalamnya tetap menjadi misteri – mungkin saat Barnaby membersihkan koleksi dan set bekelnya secara bersamaan dengan tingkat kecerobohan yang hanya bisa dicapai oleh seorang kolektor amatir yang terobsesi. Serpihan kaca biru itu berasal dari mata Cornelius yang terlepas saat 'masuk' ke dalam bola. Bunyi *kluk* dan berat tambahan itu adalah Cornelius yang berguling-guling di dalam penjaranya yang bulat.
+
+## Epilog Tentang Merajut dan Piala Imitasi
+
+Barnaby Gultom meninggalkan balai RW bukan sebagai juara, melainkan sebagai pria yang kehilangan gelar bekel, spesimen kesayangan (yang kini kembali ke museum, meski dengan label baru: "Pernah Tinggal di Bola Bekel"), dan sedikit martabatnya. Satu-satunya penghiburan adalah secarik kertas kecil yang ditemukan terselip di antara serpihan bola bekel, tulisan tangan nenek buyutnya: "Bekel itu sementara, Nak. Tapi kumbang bermata kaca bisa jadi jimat keberuntungan, atau penyebab sakit perut kalau tertelan. Pandai-pandailah memilih."
+
+Barnaby memutuskan sudah waktunya mencari hobi baru. Merajut penutup teko tampak cukup menjanjikan. Tidak ada risiko spesimen hilang atau bola meledak di tengah pertandingan.
+
+Joko Gesit dinyatakan sebagai pemenang, tetapi kemenangannya terasa hambar. Piala Emas Ibu Ratmi, ketika diperiksa lebih dekat di bawah cahaya lampu neon balai RW yang berkedip-kedip, ternyata hanya besi tua yang dicat emas murahan dan mulai terkelupas di beberapa bagian. Semua orang pulang malam itu dengan perasaan campur aduk, sedikit bingung, dan dengan keinginan kuat yang tak dapat dijelaskan untuk makan nasi goreng pinggir jalan. Cornelius, kembali di dalam etalase kaca museum, tampak sama terkejutnya seperti biasa, seolah tak percaya dengan petualangan singkatnya di dunia perbekelan kompetitif.
+
+---
+**Illustration:** "A comical scene in a shabby community hall. A middle-aged man in slightly-too-tight sportswear looks horrified as his antique ivory-colored 'bekel' ball lies cracked open on the floor. Inside the cracked ball, a large preserved beetle with one glaringly fake blue glass eye is visible. An imposing elderly woman in traditional attire slams a thick rulebook on a table, while a nerdy professor type with a magnifying glass rushes in excitedly, pointing at the beetle. Other spectators look on in bewildered amusement. The trophy on the table looks suspiciously like cheap plastic painted gold."

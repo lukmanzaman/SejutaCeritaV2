@@ -1,0 +1,60 @@
+# Ziggurat Berbisik dan Sandal yang Sinkron
+
+Di kota metropolis kuno Ur-Ban, yang terjepit strategis di antara Sungai Tigris-Agak-Miring dan Eufrat-Lumayan-Lurus, kehidupan berjalan dengan ritme yang aneh. Ziggurat menjulang tinggi, bukan hanya sebagai tempat pemujaan, tetapi juga sebagai menara pemancar sinyal telepati antar-dewa yang seringkali *error*. Penduduknya, keturunan bangsa Sumeria yang telah menemukan tulisan paku dan resep hummus paling kontroversial se-Mesopotamia, kini tengah dilanda demam kompetisi tahunan: perebutan Piala Kemenangan Eufrat Euforia. Piala bergengsi ini tidak diberikan untuk penaklukan militer atau penemuan astronomi, melainkan untuk cabang olahraga paling prestisius: Sinkronisasi Sandal Tercepat Se-Antar Sungai.
+
+## Babak Final yang Menegangkan (Atau Mungkin Hanya Sedikit Berkeringat)
+
+Arena utama Ur-Ban, sebuah lapangan luas yang biasanya digunakan untuk menjemur tablet tanah liat berisi keluhan warga, kini dipenuhi penonton yang antusias. Di tengah arena, dua finalis berdiri dengan postur tegang, sandal kulit domba terbaik mereka terpasang rapi. Di satu sisi, ada Nabopolassar "Nabo" bin Nebukadnezar Kecil, seorang pemuda dengan tatapan mata setajam ujung pahat batu dan reputasi sebagai maestro sinkronisasi sandal. Di sisi lain, berdiri lawannya, Hammurabi-Hampir-Sama, terkenal dengan teknik "Langkah Licin Bulan Sabit" yang legendaris sekaligus sering membuatnya terpeleset.
+
+Di panggung kehormatan yang terbuat dari batu bata lumpur pilihan, duduklah para juri agung. Yang Mulia Luggalzaggisi "Ziggy" Zakar, Imam Kepala Kuil Agung Ur-Ban, tampak sibuk mengipasi dirinya dengan lembaran papirus berisi daftar belanjaan kuil yang tertukar dengan peraturan kompetisi. Di sebelahnya, Dewi Ishtar-La-Vista, dewi cinta, perang, dan ketukan drum yang temponya selalu salah, mengamati kontestan dengan tatapan bosan. Komunikasinya hari ini berupa serangkaian tablet tanah liat kecil yang dilemparkan ke arah Ziggy, masing-masing berisi ukiran paku berbentuk *emoji* mata memutar atau desahan panjang. Juri ketiga, Enlil-Yang-Lain, dewa angin, udara, dan penentu bentuk awan (apakah mirip domba atau ziggurat yang digambar asal-asalan?), sedang khusyuk menelaah sepotong awan kumulus di kejauhan, sesekali mencatat pengamatannya pada loh batu dengan detail yang membingungkan.
+
+"Baiklah, para hadirin sekalian dan dewa-dewi yang terhormat, mari kita mulai babak penentuan!" seru Ziggy, suaranya sedikit bergetar karena gugup dan efek samping sarapan kurma fermentasi kemarin. "Atas nama Anu-Yang-Itu dan Enki-Dulu, semoga sinkronisasi terbaik yang menang! Nabo, Hammurabi-Hampir-Sama, posisikan sandal kalian!"
+
+Peraturan Sinkronisasi Sandal Tercepat Se-Antar Sungai sebenarnya sederhana dalam konsep, namun rumit dalam pelaksanaan. Kontestan harus melepas dan memakai kembali sandal mereka seratus kali, memastikan setiap gerakan—mulai dari melonggarkan tali, mengangkat kaki, hingga mengencangkan kembali—dilakukan secara serempak sempurna dengan bayangan mereka sendiri yang diproyeksikan ke dinding arena menggunakan sistem cermin perunggu rumit yang ditenagai oleh hamster terlatih. Kecepatan penting, tapi kesempurnaan sinkronisasi adalah segalanya. Setiap ketidakselarasan sepersekian detik akan menghasilkan penalti berupa poin pengurangan dan tatapan mencela dari Dewi Ishtar-La-Vista (via tablet tanah liat).
+
+## Ritme Aneh dan Intervensi Ilahi
+
+Kompetisi dimulai. Nabo bergerak dengan keanggunan seekor kijang gurun yang baru saja menemukan oasis berisi limun dingin. Gerakannya presisi, cepat, dan nyaris tanpa cela. Sandalnya seolah menari mengikuti irama tak terlihat, sinkron sempurna dengan bayangannya. Penonton bersorak, melemparkan biji bunga matahari panggang sebagai tanda apresiasi.
+
+Hammurabi-Hampir-Sama, di sisi lain, memulai dengan sedikit goyah. Teknik "Langkah Licin Bulan Sabit"-nya memang cepat, tapi beberapa kali kakinya hampir tergelincir di debu arena. Dewi Ishtar-La-Vista melemparkan tablet baru ke Ziggy. Setelah susah payah menerjemahkan ukiran paku yang tampak seperti instruksi merakit rak buku IKEA-Mesopotamia, Ziggy mengumumkan, "Penalti setengah poin untuk Hammurabi-Hampir-Sama karena gerakan yang kurang anggun dan nyaris menyebabkan insiden memalukan!" Hammurabi mendengus kesal.
+
+Namun, dewa-dewi punya cara sendiri untuk membuat segalanya menarik. Tiba-tiba, Enlil-Yang-Lain mengangkat loh batunya. "Perhatian!" serunya, suaranya menggema seperti angin pagi di padang pasir. "Berdasarkan analisis awan terbaru, saya memutuskan bahwa arah angin saat ini sedikit tidak kondusif untuk sinkronisasi optimal. Saya perintahkan jeda teknis selama tiga menit untuk kalibrasi ulang hamster proyektor!"
+
+Penonton menggerutu. Ziggy menghela napas panjang, aroma kurma fermentasi tercium samar. Nabo menggunakan jeda ini untuk meditasi singkat, membayangkan dirinya sebagai sebutir pasir yang tenang di dasar Sungai Eufrat-Lumayan-Lurus. Hammurabi-Hampir-Sama justru terlihat gelisah, mondar-mandir sambil memeriksa sol sandalnya yang tampak mencurigakan mengkilap. Mungkin ini bagian dari tekniknya? Atau mungkin dia tidak sengaja menginjak tumpahan minyak zaitun sisa persembahan pagi tadi? Narator ini tidak yakin, sejujurnya. Catatan sejarah tentang minyak zaitun di arena Ur-Ban sangatlah tidak konsisten.
+
+Setelah jeda yang terasa lebih lama dari pembangunan Ziggurat Agung (yang memang memakan waktu cukup lama, terutama karena mandornya terus kehilangan cetak birunya), kompetisi dilanjutkan. Kali ini, Dewi Ishtar-La-Vista memutuskan untuk ikut serta secara lebih aktif. Alih-alih melempar tablet, ia mulai menyanyikan lagu cinta Sumeria kuno dengan nada sumbang yang membuat bulu kuduk berdiri. Ritme lagu yang tak terduga ini jelas mengganggu konsentrasi.
+
+Nabo, yang biasanya setenang batu bata lumpur kering, mulai sedikit goyah. Sinkronisasinya meleset sepersekian detik pada putaran ke-73. Tablet *emoji* ketidaksetujuan dari Ishtar-La-Vista melayang cepat mengenai kepala Ziggy. "Aduh! Poin penalti untuk Nabo!" umum Ziggy sambil mengusap benjol kecil di dahinya.
+
+Hammurabi-Hampir-Sama, entah bagaimana, justru tampak lebih bersemangat dengan irama kacau sang dewi. Gerakannya menjadi lebih cepat, lebih licin, namun secara ajaib tetap sinkron. Ia mulai mengejar ketertinggalan poinnya. Apakah ini strategi jenius? Ataukah telinganya memang tidak peka terhadap nada sumbang? Misteri Mesopotamia memang tak ada habisnya.
+
+## Roda Berdecit dan Takdir yang Absurd
+
+Saat kompetisi mendekati putaran terakhir, ketegangan mencapai puncaknya. Nabo dan Hammurabi-Hampir-Sama kini hampir sama cepatnya, hanya dipisahkan oleh selisih poin tipis dan beberapa lemparan tablet *emoji* lagi. Penonton menahan napas, bahkan hamster proyektor tampak berhenti mengunyah biji sesaat.
+
+Di tengah kesunyian yang mencekam itu, terdengar suara lain. Suara decitan roda yang konstan dan menusuk telinga. *Ngiiiiik... ngiiiiik... ngiiiiik...* Semua mata berpaling ke arah gerbang arena. Sebuah kereta perang sederhana, ditarik oleh seekor keledai yang tampak bosan, perlahan melintasi jalan di luar arena. Roda kirinya mengeluarkan suara decitan yang luar biasa parau dan ritmis.
+
+*Ngiiiiik... lepas sandal... ngiiiiik... angkat kaki... ngiiiiik... pakai sandal... ngiiiiik... kencangkan tali...*
+
+Secara tak sadar, Nabo, yang pikirannya mungkin sudah sedikit lelah oleh nyanyian Ishtar-La-Vista dan tekanan kompetisi, mulai menyesuaikan gerakannya dengan ritme decitan roda kereta itu. Gerakannya menjadi lebih lambat, tapi anehnya, justru semakin presisi dan hipnotis. Setiap gerakan sandalnya kini selaras sempurna dengan *ngiiiiik* roda kereta yang melintas. Sinkronisasi yang tercipta bukan lagi dengan bayangannya, melainkan dengan suara paling mengganggu se-Ur-Ban.
+
+Hammurabi-Hampir-Sama, yang mencoba mempertahankan kecepatan licinnya, justru menjadi kacau oleh ritme baru yang aneh ini. Ia terpeleset pada putaran ke-98, sandalnya terbang melayang dan mendarat tepat di pangkuan Enlil-Yang-Lain, yang langsung memberikan penalti berat karena "mengganggu observasi awan dengan properti pribadi".
+
+Nabo menyelesaikan putaran ke-100 dengan gerakan terakhir yang anggun, tepat saat decitan roda kereta menghilang di kejauhan. Keheningan menyelimuti arena, hanya dipecahkan oleh suara Ziggy yang terbatuk canggung.
+
+"Ehmm... berdasarkan... perhitungan poin... dan setelah mempertimbangkan... intervensi akustik eksternal yang tak terduga..." Ziggy melirik ke arah para dewa. Ishtar-La-Vista memberinya tablet berbentuk jempol ke atas (mungkin karena akhirnya nyanyiannya berhenti). Enlil-Yang-Lain masih sibuk membersihkan sandalnya Hammurabi dari debu kosmik imajiner. "Pemenang Piala Kemenangan Eufrat Euforia tahun ini adalah... Nabopolassar 'Nabo' bin Nebukadnezar Kecil!"
+
+Penonton meledak dalam sorak-sorai (dan lemparan biji bunga matahari). Nabo berdiri terpaku, sedikit bingung, namun lega. Ia bahkan tidak tahu siapa pemilik kereta berdecit itu. Mungkin hanya pedagang acar bit keliling? Atau kurir tablet tanah liat ekspres? Siapa peduli? Ia telah menang.
+
+## Epilog: Piala, Hummus, dan Pertanyaan Tanpa Jawaban
+
+Nabo menerima Piala Kemenangan Eufrat Euforia, sebuah piala emas berbentuk sandal bersayap yang anehnya terasa agak lengket. Ziggy memberinya selamat sambil diam-diam menyelipkan catatan kecil berisi permintaan resep hummus rahasia keluarga Nabo. Dewi Ishtar-La-Vista memberinya kedipan mata (kali ini tidak via tablet), sementara Enlil-Yang-Lain sudah kembali fokus pada formasi awan baru yang menurutnya mirip "capung raksasa sedang bermain harpa".
+
+Hammurabi-Hampir-Sama menerima kekalahannya dengan sedikit gerutuan, menyalahkan konspirasi minyak zaitun dan roda kereta berdecit. Ia bersumpah akan kembali tahun depan dengan sandal yang lebih licin dan mungkin penyumbat telinga berlapis perunggu.
+
+Malam itu, di sebuah kedai sederhana di pinggir Sungai Tigris-Agak-Miring, Nabo merayakan kemenangannya dengan semangkuk besar hummus (resep standar, bukan yang rahasia) dan segelas bir gandum hangat. Ia masih merenungkan absurditas hari itu. Kemenangan yang diraih bukan karena latihan bertahun-tahun, melainkan karena sinkronisasi tak sengaja dengan decitan roda kereta milik entah siapa. Apakah ini takdir? Campur tangan dewa yang lebih subtil? Atau hanya kebetulan kosmik yang konyol?
+
+Pertanyaan itu menggantung di udara malam Ur-Ban yang hangat, bercampur dengan aroma rempah-rempah, debu batu bata, dan samar-samar bau kurma fermentasi dari arah kuil. Di kejauhan, suara *ngiiiiik... ngiiiiik...* samar-samar terdengar lagi. Mungkin si pemilik kereta sedang mencari tempat parkir. Atau mungkin, itu hanya suara alam semesta yang sedang bersendawa. Di Ur-Ban, sulit untuk membedakannya. Yang pasti, Piala Kemenangan Eufrat Euforia tahun ini memiliki cerita yang cukup aneh untuk diukir di beberapa tablet tanah liat—jika saja ada juru tulis yang bisa berhenti tertawa cukup lama untuk memahatnya.
+
+---
+**Illustration:** "A comical ancient Mesopotamian scene in the city of Ur-Ban. In the center, the contestant Nabo, wearing simple tunic and sandals, is performing the final move of the Sandal Synchronization competition with exaggerated precision, his eyes weirdly focused, perfectly mirroring the rhythmic squeak of a dilapidated donkey cart passing outside the arena gate. The cart's wheel is visibly wonky. In the background, on a mud-brick podium, sits head priest Ziggy looking flustered holding clay emoji tablets, Goddess Ishtar-La-Vista rolling her eyes dramatically, and God Enlil-Yang-Lain intently studying a cloud shaped vaguely like a teapot, ignoring the flying sandal landing near him from the other contestant, Hammurabi-Hampir-Sama, who is slipping comically mid-motion. The crowd looks on with mixed expressions of awe and confusion. The style is absurdist, detailed, with a slightly cartoonish touch to the characters and setting."

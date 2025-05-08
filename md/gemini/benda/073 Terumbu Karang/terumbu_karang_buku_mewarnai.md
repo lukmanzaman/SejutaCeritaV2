@@ -1,0 +1,46 @@
+# Lautan Krayon Mencair di Pantai Selatan
+
+## Sebuah Pusat Rehabilitasi yang Lebih Membutuhkan Rehabilitasi
+
+Di sebuah kota pesisir yang namanya selalu salah diucapkan oleh turis dan sering diabaikan oleh pembuat peta yang kompeten, berdiri sebuah bangunan yang sama membingungkannya dengan namanya: Pusat Rehabilitasi Imajinasi Kelautan (PRIK). Orang awam mungkin mengira ini tempat penyu-penyu depresi menjalani terapi kelompok atau ikan badut belajar mengelola amarah. Kenyataannya jauh lebih… aneh. Tugas utama PRIK, atau lebih spesifiknya, satu-satunya pegawainya yang bergaji (meskipun sering terlambat), Bambang Sutisna, adalah mendokumentasikan dan melestarikan konsep *ideal* tentang terumbu karang yang hidup di benak kolektif penduduk kota.
+
+Bagaimana cara Bambang melakukannya? Dengan metode ilmiah paling canggih yang bisa dibiayai anggaran kota yang setipis kertas tisu: membuat buku mewarnai. Ya, buku mewarnai. Setiap bulan, Bambang akan berkeliling, menanyai warga tentang warna karang impian mereka ("Apakah anemone Anda cenderung magenta atau lebih ke arah fuchsia kosmik?"), lalu mengubah jawaban-jawaban abstrak itu menjadi garis-garis hitam-putih di atas kertas HVS 70 gram. Buku mewarnai ini kemudian dijual kembali kepada warga, konon untuk "menstimulasi kembali visualisasi kelautan yang sehat." Siklus yang, jujur saja, lebih mirip skema ponzi artistik daripada konservasi laut.
+
+Masalahnya, akhir-akhir ini, ada yang tidak beres. Warna-warna dalam imajinasi kolektif tampak memudar. Laporan Bambang dipenuhi keluhan tentang "karang spons yang pucat pasi" dan "ikan napoleon yang kehilangan semangat birunya." Lebih buruk lagi, penjualan buku mewarnai anjlok. Krisis eksistensial mengancam PRIK, atau setidaknya, mengancam gaji Bambang.
+
+## Kedatangan Seorang Profesor dan Teori Kromatik yang Meragukan
+
+Di tengah keputusasaan yang berwarna abu-abu kusam itulah, muncul Profesor Agastya Gumilar. Beliau bukan sembarang profesor. Gelarnya, "Doktor Filsafat Estetika Interspesies Bawah Air," didapatnya dari sebuah universitas online yang servernya diduga berada di dasar Palung Mariana. Profesor Gumilar datang membawa teori yang begitu berani, begitu revolusioner, hingga Bambang hampir tersedak remah-remah biskuit kelapa favoritnya: "Teori Sinkronisitas Kromatik Karang."
+
+Intinya, menurut sang profesor yang janggutnya tampak menyimpan ekosistem mikro tersendiri, warna terumbu karang *imajiner* yang dipelihara PRIK secara langsung dipengaruhi oleh *mood* dan pilihan warna penduduk saat mewarnai buku tersebut. "Ini fisika kuantum bertemu psikologi warna, Bambang!" seru Profesor Gumilar, menunjuk grafik rumit yang lebih mirip coretan balita hiperaktif. "Setiap goresan krayon biru kobalt mengirimkan getaran positif ke alam bawah sadar karang. Tapi, oh, celakalah kita jika mereka mulai menggunakan warna beige!"
+
+Dan itulah masalahnya. Tren terbaru di kota itu, yang dipicu oleh artikel viral berjudul "Zen dan Seni Mewarnai Lautan Tanpa Warna Mencolok," adalah buku mewarnai minimalis. Semua orang kini tergila-gila pada warna pastel pucat, abu-abu lembut, dan—yang paling mengerikan bagi Profesor Gumilar—warna putih gading. "Ini genosida kromatik, Bambang! Genosida!" ratap sang profesor, nyaris merobek janggutnya sendiri.
+
+## Birokrasi Warna dan Pencarian Krayon Legendaris
+
+Seolah krisis warna belum cukup, datanglah Pak Marjono dari Dinas Kebudayaan, Pariwisata, Pemuda, dan Olahraga (plus urusan remeh-temeh lainnya). Pak Marjono adalah tipe birokrat yang percaya bahwa semua masalah di dunia bisa diselesaikan dengan formulir yang tepat dan rapat yang cukup panjang. Kali ini, solusinya adalah "Pedoman Teknis Penyeragaman Spektrum Warna Imajinasi Kelautan Warga Pesisir Selatan Edisi Revisi 7.2 Sub-Bab B."
+
+Dokumen setebal kamus itu berisi aturan-aturan absurd tentang penggunaan warna. Misalnya, "Warna jingga matahari terbenam (kode Pantone 165C) hanya boleh diaplikasikan pada tentakel gurita imajiner pada hari Selasa ketiga setiap bulan ganjil, dengan persetujuan tertulis dari tiga saksi yang tidak buta warna." Bambang pusing tujuh keliling. Bagaimana ia bisa mendorong warga memakai warna ngejreng sambil mematuhi peraturan yang lebih rumit dari diagram sirkuit pesawat ulang-alik?
+
+Sementara Bambang berjibaku dengan diplomasi krayon, Profesor Gumilar memulai misinya sendiri: menemukan kembali "Rona Koral Purba yang Hilang," sebuah spektrum warna legendaris yang konon bisa membangkitkan imajinasi paling lesu sekalipun. Pencarian epik ini melibatkan wawancara mendalam dengan nelayan tua (yang lebih tertarik membahas harga ikan kembung) dan studi lapangan intensif di... bagian makanan laut beku supermarket terdekat. "Lihat kilau perak pada sisik ikan sarden kalengan ini, Bambang! Ini petunjuk!" seru Profesor Gumilar penuh semangat, mengabaikan tatapan aneh kasir. Pak Marjono, sementara itu, sibuk merancang formulir baru: "Formulir Aplikasi Penggunaan Warna Merah Menyala untuk Keperluan Imajinasi Mendesak."
+
+## Kebenaran yang Tersembunyi di Balik Goresan Krayon
+
+Ketegangan memuncak saat Festival Mewarnai Tahunan semakin dekat. Pak Marjono mengancam akan mengganti semua krayon dengan pensil warna standar pemerintah (semuanya berwarna abu-abu birokrasi). Profesor Gumilar mengklaim telah menemukan lokasi Koral Purba di dasar akuarium sebuah restoran seafood (pemilik restoran tidak senang). Dan Bambang? Ia mulai curiga jangan-jangan seluruh masalah ini ada hubungannya dengan kue donat rasa pandan yang sering ia makan sambil bekerja.
+
+Namun, kebenaran terungkap dengan cara yang lebih antiklimaks dan, tentu saja, lebih absurd. Saat sedang membereskan gudang PRIK yang penuh debu dan harapan palsu, Bambang menemukan sebuah kotak tua berisi... buku mewarnai masa kecilnya sendiri. Dan di dalamnya, terumbu karang yang ia gambar tampak persis seperti deskripsi "ideal" yang selama ini ia catat dari warga. Ternyata, sebagian besar "imajinasi kolektif" yang ia dokumentasikan adalah gema samar dari obsesi masa kecilnya sendiri terhadap warna ungu lavender. Warna yang memudar itu? Itu adalah memorinya sendiri yang mulai luntur, ditambah efek samping terlalu banyak makan donat pandan.
+
+Bagaimana dengan teori Profesor Gumilar? Saat dikonfrontasi, sang profesor dengan enggan mengakui bahwa "Sinkronisitas Kromatik Karang" lebih merupakan "hipotesis kerja yang sangat spekulatif" (baca: karangan bebas). Dan Koral Purba? Itu ternyata merek krayon lilin murah yang sudah tidak diproduksi lagi.
+
+Lalu, apa penyebab sebenarnya dari memudarnya imajinasi kota? Setelah melalui rapat darurat yang melibatkan banyak kopi dan saling tuding yang tidak produktif, mereka sampai pada kesimpulan paling logis (dalam standar absurditas mereka): program baru Pak Marjono, "Digitalisasi Imajinasi melalui Aplikasi Mewarnai Interaktif 2.0." Rupanya, sentuhan dingin layar tablet tidak mampu mengirimkan "getaran kromatik" sekuat goresan krayon lilin kuno. Teknologi, sekali lagi, merusak segalanya. Atau mungkin tidak. Siapa yang tahu?
+
+## Resolusi Berwarna Cerah (dan Sedikit Lengket)
+
+Menghadapi kenyataan (atau versi mereka tentang kenyataan), Bambang dan Profesor Gumilar melakukan satu-satunya hal yang masuk akal: memanfaatkan birokrasi untuk melawan birokrasi. Mereka mempelajari Pedoman Teknis Pak Marjono dengan saksama dan menemukan celah hukum: tidak ada larangan eksplisit untuk *mencampur* warna. Dengan semangat penemu gila, mereka menciptakan "Palet Warna Ultra-Vibrant yang Disetujui Secara Administratif," sebuah rangkaian warna baru yang dibuat dengan melelehkan krayon-krayon lama menjadi kombinasi yang mencolok dan sedikit norak.
+
+Puncaknya adalah "Lomba Mewarnai Karang Analog Skala Lingkungan RT/RW" yang digelar di alun-alun kota. Warga, bosan dengan aplikasi digital, berbondong-bondong datang, membawa krayon lama mereka yang berdebu. Suasana riuh rendah, diwarnai oleh aroma krayon yang meleleh dan perdebatan sengit tentang apakah bintang laut boleh berwarna hijau neon. Pak Marjono, melihat keramaian, dengan sigap naik ke panggung dan mengklaim acara itu sebagai inisiatif brilian dari dinasnya.
+
+Apakah imajinasi kota benar-benar pulih? Sulit dikatakan. Terumbu karang imajiner mungkin tampak sedikit lebih berwarna, atau mungkin itu hanya efek plasebo dari krayon baru yang lengket. Profesor Gumilar sudah beralih ke teori baru tentang hubungan antara pola sisik ikan mas koki dan fluktuasi pasar saham. Pak Marjono sedang merancang program "Optimalisasi Keceriaan Burung Camar Melalui Formulir Online." Dan Bambang? Ia kembali ke mejanya, siap mendokumentasikan imajinasi kelautan yang absurd, satu goresan krayon pada satu waktu, masih sedikit bingung tapi cukup puas. Setidaknya, gajinya bulan ini cair tepat waktu.
+
+---
+**Illustration:** "A slightly bewildered man in a cheap office chair surrounded by mountains of incredibly vibrant, almost garish, children's coloring books featuring bizarrely colored coral reefs. Next to him, an eccentric professor with a wild beard excitedly points at a graph showing crayon colors correlating with fish happiness levels. In the background, a bored-looking bureaucrat types furiously on a laptop displaying complex, nonsensical color-coded regulations."

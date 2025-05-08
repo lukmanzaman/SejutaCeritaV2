@@ -1,0 +1,40 @@
+# Spektrum Nada Balita Basah
+
+### Pengantar Lembab Menuju Pencerahan Artistik
+
+Budi Susetyo memutuskan bergabung dengan kelas cat air akhir pekan di Pusat Kegiatan Masyarakat Kelurahan Mekar Asri bukan karena dorongan jiwa seni yang meluap-luap. Tidak. Alasannya jauh lebih pragmatis: menghindari ajakan karaoke mingguan Pak RT yang koleksi lagunya mentok di era keemasan disko Melayu tahun 80-an. Budi membayangkan ketenangan: kuas lembut menari di atas kertas, warna-warna pastel yang menenangkan jiwa, mungkin sesekali melukis mangkok buah atau pemandangan sawah generik. Kenyataannya, seperti sering terjadi pada ekspektasi Budi, jauh panggang dari api, atau dalam kasus ini, jauh kuas dari kanvas yang waras.
+
+Instrukturnya adalah Ibu Larasati Wiguna, seorang wanita paruh baya dengan tatapan mata yang terlalu bersemangat dan syal yang warnanya selalu tampak bertengkar dengan blusnya. Beliau adalah penganut tunggal – sekaligus pendiri, nabi, dan satu-satunya anggota aktif – aliran seni yang dikenal sebagai "Realisme Rima Kromatik Balita". Inti ajarannya sederhana namun membingungkan: karya seni sejati hanya bisa lahir dari interpretasi *literal* lagu anak-anak, yang dieksekusi *hanya* menggunakan cat air yang pigmennya dicampur berdasarkan formula rumit yang diturunkan langsung dari metrum dan konten emosional lirik lagu tersebut.
+
+"Hari ini," ujar Bu Larasati dengan antusiasme yang biasanya hanya terlihat pada ilmuwan yang baru saja menemukan cara mengubah timah menjadi biskuit, "kita akan mendalami esensi 'Naik-Naik ke Puncak Gunung'! Perhatikan baik-baik getaran *tinggi-tinggi sekali* dalam sapuan ultramarine ini. Rasakan resonansi *kiri-kanan kulihat saja* dalam gradasi oker kuning!"
+
+Budi menatap paletnya. Warna birunya tampak seperti... biru. Kuning okernya terlihat mencurigakan mirip... kuning oker. Ia mencoba merasakan resonansi, tapi yang terasa hanya dengungan samar AC ruangan dan keinginan kuat untuk berada di tempat lain. Di mana saja. Bahkan mungkin di sesi karaoke Pak RT.
+
+### Teori Warna Taman Kanak-Kanak dan Krisis Pigmen
+
+Kelas berjalan dengan logika internalnya sendiri yang ajaib. Diskusi sengit bisa pecah mengenai apakah warna yang tepat untuk "cicak-cicak di dinding" adalah *Van Dyke Brown* atau *Burnt Umber* yang dicampur sedikit *Payne's Grey* untuk menangkap "aura diam-diam merayap"-nya. Seseorang pernah diusir dari kelas karena berani menyarankan bahwa "Pelangi-Pelangi" mungkin bisa dilukis dengan warna pelangi sungguhan, sebuah ide yang dianggap Bu Larasati sebagai "penyederhanaan dangkal yang menghina kompleksitas spektral pasca-hujan."
+
+Budi, yang kemampuan artistiknya terbatas pada menggambar manusia lidi dengan proporsi yang aneh, merasa benar-benar tersesat. Tugas pertamanya adalah melukis "Balonku Ada Lima". Masalahnya bukan pada menggambar balon. Masalahnya adalah Bu Larasati bersikeras bahwa balon hijau memerlukan campuran *Viridian Hue* dan *Sap Green* dengan perbandingan 3:7, ditambah setetes *Cadmium Yellow* untuk 'efek meletus laten', sementara balon kuning *harus* *Lemon Yellow* murni karena melambangkan "kegembiraan naif sebelum tragedi dot com". Jangan tanya soal balon kelabu; itu melibatkan campuran kompleks yang resepnya dirahasiakan dan hanya diajarkan pada semester kedua.
+
+Seorang murid bernama Agus, pria berkacamata tebal yang selalu membawa buku catatan berisi diagram-diagram aneh, adalah murid kesayangan Bu Larasati. Ia mampu mengartikulasikan mengapa "Topi Saya Bundar" secara inheren menuntut penggunaan *Indigo* untuk bayangannya, karena "kebundaran adalah konsep finalitas geometris yang paling baik diekspresikan melalui spektrum biru tua." Budi curiga Agus hanya mengarang bebas, tapi Bu Larasati selalu mengangguk setuju dengan mata berkaca-kaca.
+
+Krisis terbesar terjadi ketika kelas kehabisan pigmen *Crimson Lake*. Menurut Bu Larasati, ini adalah satu-satunya warna yang secara akurat dapat menangkap "denyut emosional hati yang senang" dalam lagu "Kalau Kau Suka Hati Tepuk Tangan". Tanpa *Crimson Lake*, bagaimana mungkin mereka mengekspresikan tepukan tangan yang tulus? Kelas terpaksa ditunda seminggu sementara Bu Larasati melakukan "perjalanan spiritual" mencari pemasok *Crimson Lake* yang memahami "urgensi kromatik"-nya. Budi menggunakan waktu luang itu untuk tidur siang.
+
+### Pameran Absurd dan Wahyu Tak Disengaja
+
+Puncak dari kurikulum aneh ini adalah Pameran Akhir Semester bertajuk "Simfoni Visual Dunia Bocah". Para murid diwajibkan memamerkan karya terbaik mereka. Budi, dalam keputusasaan total, memutuskan untuk mengerjakan lagu "Potong Bebek Angsa". Ia menghabiskan berjam-jam mencoba mencampur warna yang tepat untuk "angsa yang dimasak di kuali" (sebuah debat sengit antara *Burnt Sienna* dan *Raw Umber*), "nona minta dansa" (konon memerlukan sentuhan *Rose Madder*), dan "sorong ke kiri, sorong ke kanan" (yang jelas membutuhkan teknik sapuan bolak-balik yang presisi).
+
+Di hari H pameran, Budi membawa karyanya yang tampak seperti noda lumpur abstrak dengan beberapa bercak warna yang tidak jelas. Ia meletakkannya di sudut paling gelap, berharap tidak ada yang memperhatikan. Ruangan pameran dipenuhi karya-karya lain: interpretasi "Bintang Kecil" yang tampak seperti ledakan pabrik tinta biru, lukisan "Tik Tik Bunyi Hujan" yang membuat kertasnya keriting karena terlalu banyak air (sengaja, menurut pelukisnya, untuk "menangkap esensi kebasahan"), dan sebuah karya ambisius berjudul "Anak Ayam Turun Berkotek" yang menampilkan serangkaian titik-titik coklat yang monoton.
+
+Bu Larasati berkeliling, memberikan komentar seperti, "Ah, Tuan Hadi, sapuan *Payne's Grey* Anda pada 'tek kotek kotek' sungguh menangkap disonansi maternal!" atau "Ibu Wati, penggunaan *white space* di sekitar 'pok ame-ame' sungguh berani!"
+
+Ketika sampai di karya Budi, Bu Larasati terdiam lama. Budi menahan napas, bersiap menerima cemoohan atau, lebih buruk lagi, analisis mendalam tentang kegagalannya menangkap "dinamika unggas pasca-pemotongan".
+
+Namun, Bu Larasati justru berbalik ke arah kerumunan kecil yang terdiri dari murid lain dan beberapa anggota keluarga yang tampak bingung. "Lihat!" serunya, menunjuk karya Budi. "Inilah dia! Puncak Realisme Rima Kromatik Balita! Perhatikan bagaimana kekacauan warna ini, ketidakjelasan bentuk, sapuan yang tampak acak... ini adalah representasi sempurna dari... dari..." Bu Larasati tampak berpikir keras. "...dari perasaan ambigu seorang anak ketika disuruh memilih antara bebek dan angsa! Sebuah dilema eksistensial dini! Brilian!"
+
+Budi ternganga. Noda lumpurnya kini dianggap karya agung. Agus menatap karya Budi dengan campuran rasa iri dan kebingungan analitis.
+
+Malam itu, Budi menerima sertifikat kelulusan dengan predikat "Memuaskan Secara Kromatik". Ia menggantungnya di toilet. Keesokan harinya, ia membeli satu set krayon dan buku gambar besar. Ia duduk di lantai dan mulai menggambar mobil-mobilan dan rumah dengan cerobong asap yang mengeluarkan asap keriting. Tanpa analisis pigmen, tanpa interpretasi lirik, hanya warna-warni cerah di atas kertas. Anehnya, rasanya jauh lebih menenangkan daripada kelas cat air mana pun. Ia bahkan tidak keberatan jika Pak RT mengajaknya karaoke lagi. Setidaknya lagu "Goyang Dombret" tidak memerlukan campuran *Sap Green* dan *Viridian Hue*.
+
+---
+**Illustration:** "A chaotic art classroom scene where adults are seriously painting muddy, abstract watercolor splotches onto paper, supposedly representing children's songs. The instructor, a woman with wild hair and a mismatched scarf, is ecstatically pointing at one particularly messy painting (Budi's). Another student in thick glasses is furiously taking notes. Bottles of paint labelled with song lyrics like 'Twinkle Twinkle Ultramarine' and 'Row Row Raw Sienna' litter the tables. The overall style is whimsical and slightly absurd."

@@ -1,0 +1,46 @@
+# Hari Ketika Kaca Beradu Dengan Angin
+
+## Sebuah Dedikasi yang Dipertanyakan Kewarasannya
+
+Barnaby Putterman adalah pria yang hidupnya diatur oleh formaldehida dan keheningan stoples kaca. Bukan, dia bukan ilmuwan gila yang mencoba merakit monster dari bagian tubuh yang terpisah—meskipun beberapa tetangganya mungkin berspekulasi demikian setelah melihatnya mengendap-endap di halaman belakang pada malam hari dengan jaring kupu-kupu ukuran industri dan senyum penuh tekad yang agak meresahkan. Barnaby adalah seorang Kolektor. Dengan 'K' besar, terima kasih banyak. Spesialisasinya: spesimen biologis yang diawetkan, dengan penekanan khusus pada segala sesuatu yang memiliki jumlah kaki lebih dari empat atau kurang dari dua, dan terlihat sangat tidak nyaman dalam medium cairnya.
+
+Rumahnya bukanlah rumah dalam pengertian konvensional. Itu lebih mirip museum pribadi yang sangat spesifik, yang kuratornya secara kebetulan juga tidur di salah satu ruang pameran (yang dia sebut kamar tidur) dan kadang-kadang menumpahkan remah biskuit ke dalam diorama katak pohon Amazon yang diawetkan secara rumit (sebuah insiden yang memerlukan operasi pembersihan selama tiga hari dan sumpah serapah yang cukup untuk membuat pelaut paling berpengalaman pun tersipu). Koleksi Barnaby adalah hidupnya. Setiap stoples adalah sebuah cerita, setiap label tulisan tangan adalah sebuah epik, setiap gelembung udara yang terperangkap dalam formalin adalah jeda dramatis dalam narasi alam semesta versinya. Yang paling berharga? Seekor kumbang Goliath (spesies *Goliathus goliatus*, jangan salah) yang luar biasa besar, terawetkan dengan sempurna dalam stoples kaca setebal dinding bunker, ditempatkan dengan hormat di atas perapian palsu di ruang tamu. Barnaby menyebutnya "Gerald". Tentu saja.
+
+## Angin Perubahan yang Sedikit Terlalu Literal
+
+Hari itu dimulai seperti hari-hari lainnya di kota kecil Oakhaven, yang terkenal karena dua hal: festival pai tahunannya yang medioker dan kecenderungannya untuk menarik tornado seperti kulkas menarik magnet suvenir norak. Pagi itu cerah, sedikit berangin, jenis cuaca yang menurut Barnaby "optimal untuk pengeringan label spesimen baru". Dia sedang sibuk memoles stoples Gerald dengan kain mikrofiber khusus (yang dia curi dari departemen optik toko serba ada lokal, dengan pembenaran bahwa itu untuk tujuan ilmiah yang lebih tinggi) ketika radio di sudut mengeluarkan bunyi statis yang tidak menyenangkan, diikuti oleh suara monoton seorang penyiar cuaca yang terdengar bosan setengah mati.
+
+"Peringatan tornado dikeluarkan untuk wilayah Oakhaven dan sekitarnya," kata suara itu, dengan nada yang sama seperti saat mengumumkan skor pertandingan boling lokal. "Penduduk disarankan untuk mencari perlindungan segera. Tornado kategori F-Saya-Tidak-Peduli-Lagi-Angkanya-Berapa diperkirakan akan melintas dalam waktu kurang dari satu jam."
+
+Bagi kebanyakan orang, ini adalah sinyal untuk panik, mengemasi barang berharga, meraih anak-anak dan hewan peliharaan, dan bergegas ke ruang bawah tanah atau tempat perlindungan terdekat. Bagi Barnaby Putterman, ini adalah masalah logistik yang sangat rumit. Anak-anak? Tidak punya. Hewan peliharaan? Kecuali Anda menghitung beberapa ratus makhluk mati dalam stoples, tidak ada. Barang berharga? Oh, *tentu saja* ada. Ratusan. Dan semuanya rapuh, berisi cairan kimia, dan sama sekali tidak dirancang untuk menahan angin berkecepatan lokomotif barang yang sedang marah.
+
+Pikiran Barnaby berpacu lebih cepat dari angin yang mulai menderu di luar. Ruang bawah tanah? Terlalu lembap, buruk untuk label. Lemari bawah tangga? Terlalu sempit, risiko stoples saling berbenturan. Pilihan terbaik, dia memutuskan dengan logika seorang pria yang prioritasnya telah diasamkan dalam formalin selama bertahun-tahun, adalah memindahkan koleksi *paling* berharga ke bak mandi di lantai dua. Logikanya? Bak mandi terbuat dari porselen tebal, relatif terlindung, dan jika terjadi banjir akibat pipa pecah (skenario bencana sekunder yang selalu ada di benak Barnaby), spesimen setidaknya akan berada di lingkungan yang agak berair. Ini masuk akal baginya, dengan cara yang sama masuk akalnya mencoba memadamkan api rumah dengan pistol air.
+
+## Operasi Evakuasi Spesimen Skala Bak Mandi
+
+Maka dimulailah "Operasi Perlindungan Pusaka Entomologi dan Herpetologi" (nama yang diciptakan Barnaby saat itu juga). Dia mulai dengan hati-hati membawa turun stoples-stoples dari rak-rak yang memenuhi setiap dinding. Laba-laba Tarantula Peru dalam stoples medium? Masuk ke keranjang cucian yang dilapisi handuk. Ular Kobra Albino (sedikit pudar warnanya, tapi tetap mengesankan)? Digendong seperti bayi yang baru lahir. Katak Terbang Kalimantan yang tampak sangat bosan? Diletakkan di atas tumpukan kaus kaki bersih.
+
+Namun, tantangan terbesar adalah Gerald. Stoples Kumbang Goliath itu beratnya hampir sama dengan anjing ukuran sedang dan licin karena polesan mikrofiber Barnaby. Mengangkatnya dari perapian palsu membutuhkan geraman dan ketegangan otot yang biasanya hanya terlihat pada atlet angkat besi Olimpiade atau orang yang mencoba membuka stoples selai kacang yang membandel.
+
+Sementara Barnaby berjuang dengan Gerald, dunia di luar berubah menjadi kaleidoskop puing-puing dan suara gemuruh yang memekakkan telinga. Angin melolong seperti serigala kosmik yang baru saja menginjak mainan Lego. Jendela di ruang tamu pecah berkeping-keping, mengirimkan embusan angin dan hujan yang menerbangkan beberapa label spesimen Barnaby yang kurang beruntung seperti konfeti dalam parade yang sangat buruk.
+
+"Tidak sopan!" teriak Barnaby pada angin, sambil memeluk Gerald erat-erat seolah-olah stoples itu adalah perisai terakhir melawan kekacauan. "Apakah Anda tidak punya rasa hormat terhadap spesimen ilmiah yang dikurasi dengan cermat?" Angin, tentu saja, tidak menjawab, terlalu sibuk merobek atap rumah tetangga sebelah.
+
+Dengan susah payah, Barnaby berhasil menyeret Gerald ke tangga. Menaiki tangga sambil membawa stoples seberat batu nisan mini adalah latihan keseimbangan dan keputusasaan. Setiap langkah berderit, setiap embusan angin mengancam akan menjatuhkannya kembali. Dia bisa merasakan rumah bergetar di sekelilingnya. Di tengah pendakian, dia berhenti sejenak, menatap mata Gerald yang kosong dan berkaca-kaca (yang secara teknis hanyalah titik hitam tanpa ekspresi pada exoskeletonnya). "Jangan khawatir, sobat tua," bisiknya, "Aku tidak akan membiarkan sedikit angin kencang memisahkan kita." Kumbang itu, tentu saja, tidak memberikan tanggapan apa pun, karena ia telah mati selama kurang lebih dua puluh tahun dan diawetkan dalam cairan yang mungkin akan membuat acar mentimun iri.
+
+## Ketenangan Setelah Badai (dan Sedikit Kekacauan di Kamar Mandi)
+
+Akhirnya, dengan upaya terakhir yang heroik (atau bodoh, tergantung sudut pandang), Barnaby berhasil mencapai kamar mandi lantai dua dan dengan hati-hati menurunkan Gerald ke dalam bak mandi yang sudah mulai terisi oleh spesimen lain yang lebih kecil. Dia kemudian menjejalkan dirinya di samping bak mandi, menggunakan tubuhnya sebagai tameng tambahan, sambil memegang erat stoples berisi seekor kelabang Vietnam raksasa yang tampak sangat kesal (atau mungkin itu hanya ekspresi alaminya).
+
+Gemuruh tornado mencapai puncaknya, suara robekan dan benturan memenuhi udara. Barnaby menutup matanya, membayangkan dirinya berada di tempat yang tenang dan teratur—mungkin di dalam salah satu stoplesnya, mengapung dengan damai.
+
+Lalu, secepat datangnya, suara itu mereda. Keheningan yang canggung menggantikan hiruk-pikuk. Barnaby membuka satu mata, lalu mata lainnya. Dia masih di kamar mandi. Bak mandi masih penuh dengan stoples. Gerald tampak tidak terganggu, mengapung dengan tenang dalam formaldehida-nya.
+
+Dengan hati-hati, dia bangkit. Rumah itu tampak seperti baru saja dilewati oleh raksasa pemarah yang sedang mencari kunci mobilnya. Dinding retak, perabotan terbalik, dan ada lubang menganga di langit-langit ruang tamu tempat perapian palsu dulu berada. Tapi kamar mandi, secara ajaib, relatif utuh.
+
+Barnaby memeriksa koleksinya di bak mandi. Semua tampak baik-baik saja. Dia menghela napas lega, napas seorang pria yang baru saja menyelamatkan hal terpenting di dunianya. Dia berjalan ke jendela kamar mandi yang pecah dan melihat keluar. Pemandangan itu adalah kehancuran total. Rumah-rumah rata dengan tanah, pohon-pohon tumbang seperti tusuk gigi.
+
+Dia kembali menatap bak mandi yang penuh dengan stoples. Sebuah senyum tipis muncul di wajahnya. "Yah," gumamnya pada Gerald, "Setidaknya prioritas kita benar." Dia kemudian mulai merencanakan bagaimana cara terbaik untuk mengeringkan label-label yang basah dan di mana dia bisa mendapatkan stoples pengganti untuk seekor kadal gurun yang sekarang, entah bagaimana, tertanam dengan elegan di dinding kamar mandi seperti karya seni instalasi modern. Prioritas, memang.
+
+---
+**Illustration:** "A middle-aged man in slightly disheveled clothes (Barnaby Putterman) frantically trying to stuff a ridiculously large glass jar containing a giant Goliath beetle (Gerald) into a bathtub already crowded with smaller specimen jars. Outside the broken bathroom window, a stylized, chaotic tornado funnel is visible against a dark, stormy sky. Loose specimen labels fly around the room like confetti. The man has a look of intense, absurd concentration mixed with panic."

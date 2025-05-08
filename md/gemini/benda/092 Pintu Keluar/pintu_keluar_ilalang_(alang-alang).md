@@ -1,0 +1,48 @@
+# Manual Navigasi Flora Non-Esensial
+
+## Bab Satu: Di Mana Segalanya Dimulai (Dengan Rasa Gatal)
+
+Barnaby Puspawira adalah pria yang percaya pada keteraturan. Kemejanya selalu disetrika dengan lipatan yang geometris sempurna, sepatunya mengilap seperti cermin yang baru dibersihkan dengan cairan pembersih beraroma lemon artifisial, dan tumpukan kertas di mejanya diatur berdasarkan urgensi, relevansi, dan tingkat potensi menyebabkan sakit kepala. Sayangnya, alam semesta tampaknya memiliki selera humor yang buruk dan pandangan yang sangat berbeda tentang keteraturan, terutama ketika Barnaby memutuskan untuk mengikuti papan petunjuk bertuliskan "Jalan Pintas Menuju Area Parkir Blok F - Nikmati Pemandangan Alam!" saat pulang dari seminar "Optimalisasi Penggunaan Stapler di Lingkungan Kerja Modern".
+
+Pemandangan alam yang dimaksud ternyata adalah hamparan ilalang setinggi bahu yang membentang sejauh mata memandang, atau setidaknya sejauh mata Barnaby bisa melihat sebelum rasa gatal yang tak tertahankan mulai menyerang pergelangan kakinya. Ilalang ini bukan jenis rumput liar biasa yang tumbuh karena petugas kebersihan sedang mogok kerja. Ini adalah jenis *Imperata bureaucratica*, varietas yang tampaknya direkayasa secara khusus untuk menguji kesabaran manusia dan daya tahan krim anti-gatal.
+
+Barnaby menghela napas, sebuah suara yang menyiratkan kekalahan eksistensial ringan yang biasanya hanya muncul saat laporan audit akhir tahun. Di tangannya tergenggam sebuah peta kusut yang lebih mirip karya seni abstrak daripada alat navigasi. Peta itu, dengan judul megah "Rencana Evakuasi Darurat Kompleks Perkantoran Griya Fauna Lestari - Area Ilalang Sektor Gamma", menunjukkan sebuah titik merah besar bertuliskan "ANDA DI SINI (Kemungkinan Besar)" dan sebuah panah samar menunjuk ke arah ikon pintu kecil bertuliskan "Pintu Keluar Alternatif Rute 7 - Semoga Berhasil".
+
+"Baiklah," gumam Barnaby pada sekelompok semut yang sedang berbaris rapi di atas daun ilalang (setidaknya *ada* yang teratur di sini), "Sesuai prosedur operasi standar..." Dia merogoh tas kerjanya, melewati bekal roti lapis keju yang sudah agak penyet dan buku panduan setebal batu bata berjudul "Flora dan Fauna Sekitar Perkantoran: Panduan Identifikasi dan Interaksi Aman", lalu mengeluarkan sebotol krim anti-gatal merek "Garulex Forte". Dengan khidmat, seolah sedang melakukan ritual kuno, dia mengoleskan krim berwarna putih pucat itu ke pergelangan kaki dan lengannya. Krim itu memiliki aroma samar seperti kapur barus dan harapan yang pupus.
+
+## Bab Dua: Di Mana Peta Menjadi Musuh dan Ilalang Menari Tango
+
+Perjalanan melintasi lautan ilalang terbukti jauh lebih rumit daripada yang digambarkan peta. Pertama, peta itu tampaknya berasumsi bahwa ilalang akan bersikap kooperatif dan tetap diam. Kenyataannya, setiap kali Barnaby mencoba mengikuti jalur yang ditandai dengan garis putus-putus samar, rumpun ilalang di depannya seolah bergeser, membentuk dinding hijau kecoklatan yang tak bisa ditembus. Rasanya seperti mencoba berjalan di labirin yang dindingnya bisa menari tango saat kau lengah.
+
+Kedua, peta itu tidak menyebutkan adanya parit-parit tersembunyi yang dangkal tapi cukup dalam untuk membuat Barnaby tersandung dan hampir kehilangan keseimbangan serta martabatnya. Peta itu juga gagal memperingatkan tentang serangga-serangga kecil berdengung yang tampaknya memiliki ketertarikan fatal pada aroma Garulex Forte. Mereka tidak menggigit, tetapi mereka berdengung tepat di telinga Barnaby dengan nada sumbang yang mengingatkannya pada suara mesin faksimile kantor yang rusak.
+
+Barnaby mencoba berkonsultasi dengan buku panduannya. Di bawah entri "Ilalang, Jenis Agresif Pasif", tertulis: "Spesies ini dikenal karena kemampuannya menyebabkan disorientasi ringan hingga sedang pada individu yang tidak terbiasa. Dianjurkan untuk bergerak dengan tenang dan membawa Formulir Keluhan Flora Berlebih (Form KF-03B) jika diperlukan." Barnaby mendengus. Formulir itu tentu saja tersimpan rapi di laci mejanya di kantor, di bawah tumpukan memo tentang penghematan penggunaan klip kertas.
+
+Setelah apa yang terasa seperti tiga siklus hidup lalat buah, Barnaby akhirnya melihat sesuatu yang menyerupai harapan: sebuah tiang penunjuk arah yang reyot, sedikit miring, dengan satu papan menunjuk ke kiri ("Pintu Keluar - 50 Meter") dan papan lain menunjuk ke kanan ("Pintu Keluar Juga - Mungkin Lebih Cepat?"). Barnaby memandang kedua arah. Keduanya tampak identik: hamparan ilalang yang sama monotonnya, di bawah langit yang sama birunya yang membosankan. Dia memilih arah kiri, berdasarkan prinsip probabilitas acak yang diajarkan dalam seminar manajemen risiko (yang dia hadiri secara tidak sengaja karena mengira itu seminar tentang manajemen *risotto*).
+
+## Bab Tiga: Pintu yang Salah di Tempat yang Sangat Salah
+
+Dan di sanalah dia. Berdiri dengan kemegahan yang absurd di tengah lautan ilalang yang bergoyang lembut ditiup angin, sebuah pintu. Bukan pintu metaforis menuju pencerahan atau pemahaman diri. Ini adalah pintu sungguhan. Pintu logam berwarna abu-abu kusam, lengkap dengan engsel berkarat dan pegangan pintu bundar standar. Pintu itu tidak menempel pada dinding apa pun. Ia hanya berdiri di sana, sendirian, seolah baru saja dijatuhkan dari langit oleh dewa arsitektur yang sedang iseng. Di atasnya, sebuah plakat kecil yang hampir tak terbaca bertuliskan "Pintu Keluar Alternatif Rute 7".
+
+Barnaby mendekat dengan hati-hati, seolah pintu itu bisa tiba-tiba melompat dan menanyakan nomor identifikasi pajaknya. Ada sebuah papan ketik numerik di samping pegangan pintu. "Akhirnya," desah Barnaby lega. Dia mengeluarkan kartu identitas karyawannya dan mencoba memasukkan nomor pegawainya. Gagal. Tanggal lahirnya. Gagal. Kombinasi angka keberuntungannya (12345, tentu saja). Gagal total.
+
+Dia menendang dasar pintu dengan frustrasi, sebuah tindakan yang sangat tidak sesuai dengan karakternya yang biasanya tenang dan terukur. Lalu dia bersandar di pintu itu, merasakan logam dingin menempel di punggungnya yang berkeringat, dan secara tidak sengaja mengoleskan sisa-sisa Garulex Forte dari tangannya ke permukaan papan ketik. Tidak terjadi apa-apa, kecuali pintu itu sekarang beraroma samar kapur barus.
+
+Barnaby merosot ke tanah, dikalahkan oleh pintu yang tidak masuk akal dan ilalang yang terlalu banyak. Saat itulah dia mendengar suara gemerisik yang aneh, berbeda dari suara ilalang biasa yang tertiup angin. Suara itu datang dari balik pintu... atau lebih tepatnya, dari rumpun ilalang yang sangat lebat tepat di belakang tempat pintu itu berdiri.
+
+Penasaran, Barnaby bangkit dan menyibak ilalang tebal itu. Dan di sanalah, tersembunyi dari pandangan, sebuah benda yang jauh lebih masuk akal (dalam konteks absurditas situasi ini): sebuah pintu jebakan kecil di tanah, jenis yang biasanya digunakan untuk mengakses pipa atau kabel bawah tanah. Pintu jebakan itu terbuat dari logam yang sama kusamnya dengan pintu besar, dan memiliki plakat yang lebih kecil lagi: "Akses Servis Darurat - Gunakan Hanya Jika Pintu Utama Macet atau Terlalu Jelas".
+
+Pintu besar itu, rupanya, hanyalah pengalih perhatian raksasa. Sebuah umpan merah birokratis.
+
+## Bab Empat: Jalan Keluar yang Sesungguhnya (dan Sedikit Lengket)
+
+Barnaby mencoba menarik pegangan pintu jebakan itu. Macet. Dia menarik lebih keras. Tetap macet. Dia teringat tendangannya ke pintu besar tadi. Dengan putus asa, dia menendang pintu jebakan itu sekuat tenaga. Kakinya, yang kini dilapisi debu, serbuk sari ilalang, dan jejak samar Garulex Forte yang lengket, menghantam logam dengan bunyi 'klang' yang memuaskan. Dan, entah bagaimana, pintu jebakan itu sedikit bergeser.
+
+Dengan susah payah, Barnaby berhasil membukanya. Di bawahnya ada tangga logam sempit yang menurun ke dalam kegelapan. Tidak ada pilihan lain. Dia menarik napas dalam-dalam, mencium aroma tanah lembap dan sesuatu yang samar-samar seperti pemutih, lalu mulai menuruni tangga.
+
+Beberapa saat kemudian, dia mendorong sebuah pintu lain di ujung tangga dan mendapati dirinya... berdiri di sudut Area Parkir Blok F Kompleks Perkantoran Griya Fauna Lestari. Mobilnya terparkir rapi hanya beberapa meter jauhnya. Sinar matahari sore menyinari aspal dengan damai. Tidak ada ilalang sejauh mata memandang, kecuali sehelai yang entah bagaimana menempel di ujung sepatunya. Rekan-rekan kerjanya berjalan santai menuju mobil mereka, tidak ada yang tampak menyadari bahwa Barnaby baru saja kembali dari ekspedisi neraka melalui vegetasi yang terlalu antusias.
+
+Barnaby masuk ke mobilnya, menyalakan mesin, dan mengemudi perlahan keluar dari kompleks perkantoran. Dia bersumpah pada dirinya sendiri untuk tidak pernah lagi mempercayai papan petunjuk jalan pintas, terutama yang menjanjikan pemandangan alam. Saat dia berhenti di lampu merah pertama, dia melihat ke bawah ke sepatunya. Sehelai ilalang itu masih menempel di sana. Dan dia bisa bersumpah, ilalang itu sedikit berkedut.
+
+---
+**Illustration:** "A whimsical cartoon illustration depicting a bewildered man in slightly disheveled office attire (Barnaby Puspawira) slumping defeatedly against a ridiculously out-of-place, rusty metal door standing alone in a vast field of shoulder-high, menacingly green-brown tall grass (ilalang). He has smudges of white cream on his hands and near the door's keypad. Partially hidden behind the door, obscured by the tall grass, is a small, almost invisible metal trapdoor in the ground with a tiny sign. The overall mood is absurdly bureaucratic and slightly desperate, under a pale blue sky. Style: reminiscent of quirky British comic illustrations."

@@ -1,0 +1,52 @@
+# Reginald Piffle dan Teka-Teki Toner Kucing
+
+## Perpustakaan yang Lebih Diam dari Keheningan Itu Sendiri
+
+Perpustakaan Kota Grimsborough bukanlah tempat yang dirancang untuk kegembiraan. Ia dirancang untuk debu, keheningan yang menindas, dan perasaan samar bahwa Anda mungkin telah melupakan sesuatu yang sangat penting, seperti ulang tahun Anda sendiri atau fakta bahwa gravitasi itu opsional pada hari Selasa ketiga setiap bulan. Di jantung institusi yang nyaris koma ini, Reginald Piffle menjalankan tugasnya sebagai Asisten Pustakawan Junior Tingkat Tiga (sebuah gelar yang menyiratkan adanya Tingkat Satu dan Dua, meskipun tidak ada yang pernah melihatnya).
+
+Reginald adalah pria yang hidupnya diatur oleh sistem desimal Dewey dan ketakutan akut pada penjepit kertas yang ditekuk secara tidak benar. Namun, di balik penampilan luarnya yang kaku seperti kardus basah, bersemayam sebuah hasrat rahasia yang membara: buku mewarnai. Bukan sembarang buku mewarnai, tentu saja. Reginald mengoleksi jenis yang paling esoteris, yang paling membingungkan, jenis yang akan membuat seniman profesional mempertanyakan pilihan karir mereka dan mungkin juga hukum fisika dasar.
+
+Akuisisi terbarunya adalah sebuah mahakarya kesuraman berjudul "Spektrum Emosi Kucing yang Tak Terlihat Saat Mereka Merenungkan Ketidakkekalan Ikan Teri". Buku itu, yang ia temukan terselip di antara panduan perbaikan mesin pemotong rumput tahun 1978 dan kumpulan puisi tentang kesedihan jamur, adalah tantangan terbesarnya. Halaman-halamannya dipenuhi garis-garis rumit yang seharusnya mewakili, misalnya, "Kekecewaan Halus Seekor Kucing Saat Menyadari Titik Merah Laser Tidak Dapat Dimakan" atau "Kegembiraan Eksistensial yang Tenang Saat Menemukan Sinar Matahari Hangat di Lantai". Masalahnya? Tidak ada panduan warna. Sama sekali.
+
+## Misteri Optik Empat Kaki
+
+Reginald menghabiskan jam istirahat makan siangnya (yang terdiri dari sandwich keju yang sama persis setiap hari, dipotong diagonal dengan presisi bedah) merenungkan halaman pertama: "Antisipasi Gugup Sebelum Mangkuk Makanan Diisi Ulang". Warna apa yang cocok? Abu-abu cemas? Jingga berharap? Atau mungkin semburat ungu panik? Pensil warnanya, yang berjumlah 72 batang dengan nama-nama seperti "Biru Penyesalan" dan "Hijau Kecemburuan Pucat", tampak tidak memadai.
+
+Saat itulah dia mulai memperhatikan mereka. Kucing. Bukan kucing peliharaan yang gemuk dan puas yang kadang-kadang dibawa pengunjung (melanggar setidaknya empat belas peraturan perpustakaan), tetapi makhluk-makhluk liar, bayangan berbulu yang menyelinap masuk melalui jendela ruang arsip yang selalu sedikit terbuka. Mereka biasanya hanya terlihat sekilas, sekelebat bulu di antara rak-rak, tetapi mata mereka... mata mereka bersinar dalam cahaya redup perpustakaan dengan intensitas yang hampir hipnotis.
+
+Sebuah ide gila, jenis ide yang biasanya hanya muncul setelah terlalu banyak minum teh kamomil atau membaca manual perbaikan proyektor slide terlalu lama, mulai terbentuk di benak Reginald. Bagaimana jika... bagaimana jika palet warna yang hilang untuk "Spektrum Emosi Kucing" tersembunyi di *mata* kucing itu sendiri? Kilatan hijau zamrud saat mereka menguntit tikus imajiner, kilatan emas cair saat mereka berjemur di bawah lampu meja yang hangat, kedalaman biru malam saat mereka menatap ke dalam kehampaan (atau mungkin hanya ke dinding).
+
+Logika sederhana, tentu saja, berteriak bahwa ini adalah omong kosong. Tapi logika sederhana jarang sekali menyenangkan, dan jelas tidak pernah membantunya memilih warna yang tepat untuk "Kepuasan Diri Seekor Kucing yang Baru Saja Menjatuhkan Sesuatu yang Berharga dari Meja". Reginald, dipersenjatai dengan senter pena kecil (biasanya digunakan untuk mencari kartu katalog yang hilang di celah-celah gelap) dan buku catatannya, memulai misinya.
+
+## Operasi Penangkapan Kilatan
+
+Perilaku baru Reginald tidak luput dari perhatian Nyonya Periwinkle, Pustakawan Kepala, seorang wanita yang kehadirannya bisa membuat susu asam dan jam dinding berjalan mundur karena takut. "Piffle!" desisnya suatu sore, memergoki Reginald sedang merangkak di bawah meja bagian referensi, mencoba mendapatkan sudut pandang yang lebih baik dari seekor kucing belang jingga yang sedang tidur di atas kamus besar. "Apa yang sedang kau lakukan di bawah sana? Apakah kau kehilangan akal sehatmu? Atau lebih buruk lagi, kartu anggotamu?"
+
+"Saya sedang melakukan penelitian kromatik felin, Nyonya Periwinkle," jawab Reginald, mencoba terdengar ilmiah sambil menyeka debu dari kacamatanya. "Ini berkaitan dengan perolehan data spektral untuk proyek klasifikasi emosi."
+
+Nyonya Periwinkle hanya menatapnya dengan tatapan yang biasanya disediakan untuk jamur yang tumbuh di buku langka. "Pastikan 'proyek'-mu tidak melibatkan bulu kucing di bagian Fiksi Ilmiah, Piffle. Terakhir kali ada insiden, kami harus memanggil pembasmi hama yang berspesialisasi dalam paradoks temporal."
+
+Reginald juga mencari nasihat dari Pak Broto, seorang pensiunan akuntan dan pengunjung tetap perpustakaan yang percaya bahwa segala sesuatu di alam semesta dapat dijelaskan melalui analisis numerologi tanggal lahir dan pola lalu lintas. "Mata kucing, ya?" gumam Pak Broto, mengunyah ujung pensilnya. "Itu frekuensi, Piffle, frekuensi getaran warna. Catat waktu kilatan, sudut datang cahaya, dan jumlah kedipan per menit. Saya punya algoritma di suatu tempat..." Pak Broto kemudian memberinya selembar kertas penuh angka dan simbol yang lebih mirip instruksi perakitan pesawat ruang angkasa daripada panduan warna.
+
+Hasilnya? Bencana total. Mengikuti "algoritma" Pak Broto dan interpretasinya terhadap kilatan mata seekor kucing hitam legam yang tampak murung, Reginald mewarnai halaman "Kebahagiaan Murni Saat Dielus di Tempat yang Tepat" dengan warna yang paling mendekati lumpur basah bercampur aspal cair. Buku mewarnainya mulai terlihat seperti korban kecelakaan industri cat.
+
+## Pencerahan di Dekat Mesin Fotokopi
+
+Kucing favorit Reginald, seekor makhluk abu-abu compang-camping dengan satu telinga sobek yang ia juluki "Sersan Tibbs" (nama yang dipinjam dari film anak-anak yang samar-samar ia ingat), memiliki kebiasaan aneh: ia suka tidur siang di atas mesin fotokopi perpustakaan. Mesin itu, sebuah artefak teknologi kuno bernama "Konica-Minolta Bizhub C-Apocalypse 5000", lebih sering rusak daripada berfungsi. Ia mengeluarkan suara-suara mengerikan, sering macet, dan memiliki panel kontrol dengan lebih banyak lampu berkedip daripada pohon Natal di Times Square.
+
+Suatu Selasa sore yang sangat membosankan, Reginald melihat Sersan Tibbs tertidur pulas di atas mesin fotokopi yang hangat. Dan kemudian, dia melihatnya – kilatan sempurna di mata Sersan Tibbs saat lampu status mesin berkedip dari hijau ke kuning ke merah dalam urutan yang membingungkan. *Itu dia!* pikir Reginald. *Urutan warna yang sempurna! Hijau harapan, kuning kehati-hatian, merah peringatan! Ini pasti kunci untuk mewarnai 'Ketidakpastian Eksistensial Saat Pintu Kaleng Makanan Terjebak'!*
+
+Dengan buku mewarnai terbuka di halaman yang relevan dan senter pena siap sedia (meskipun tidak terlalu berguna di bawah cahaya neon kantor yang terang), Reginald mendekati mesin. Saat dia membungkuk untuk "menangkap" kilatan mata Sersan Tibbs dengan lebih baik, sikunya secara tidak sengaja menyenggol serangkaian tombol pada panel kontrol mesin fotokopi – tombol-tombol yang kebetulan berwarna hijau, kuning, dan merah, sesuai dengan urutan lampu yang baru saja berkedip (dan, secara kebetulan kosmik, sesuai dengan tiga warna pertama yang disarankan di bagian paling bawah halaman buku mewarnainya, dalam cetakan mikroskopis yang ia abaikan selama ini sebagai cacat cetak).
+
+Mesin fotokopi itu, yang biasanya merespons interaksi manusia dengan geraman mengancam atau keheningan total, tiba-tiba berdengung hidup. Bukan dengungan kematian yang biasa, tetapi dengungan yang efisien dan bertujuan. Lampu-lampu berkedip dalam pola yang harmonis. Kertas mulai bergerak dengan lancar. Dan keluarlah... bukan kertas macet atau salinan hitam pekat, tetapi setumpuk dokumen yang tercetak sempurna.
+
+Nyonya Periwinkle, yang sedang berjalan mendekat untuk menegur Reginald karena mengganggu kucing *dan* mesin, berhenti di jalurnya. Matanya melebar saat mengenali dokumen di baki keluaran. "Itu... itu resep biskuit jahe rahasia nenek buyutku! Sudah hilang selama dua puluh tahun! Terakhir kucoba fotokopi di mesin terkutuk ini!"
+
+Reginald berdiri terpaku, senter penanya masih menyala, menatap bergantian antara kucing yang menguap, mesin yang berdengung puas, dan buku mewarnainya. "Jadi," katanya perlahan, lebih pada dirinya sendiri. "Hijau, kuning, merah... itu bukan 'Ketidakpastian Eksistensial', itu kode kalibrasi toner..."
+
+Nyonya Periwinkle, terlalu gembira menemukan resepnya, sama sekali tidak peduli *bagaimana* Reginald melakukannya. "Piffle, kau jenius!" serunya, sesuatu yang belum pernah terdengar di aula perpustakaan sejak insiden katalogisasi puisi Vogon secara tidak sengaja.
+
+Reginald Piffle, Asisten Pustakawan Junior Tingkat Tiga, menjadi pahlawan tak terduga di Perpustakaan Kota Grimsborough, sang penjinak mesin fotokopi legendaris. Dia masih membawa senter penanya dan sesekali mencoba menguraikan kilatan mata kucing, yakin masih ada misteri lain yang tersembunyi di sana. Buku "Spektrum Emosi Kucing" sekarang disimpan di laci meja Nyonya Periwinkle, diklasifikasikan ulang sebagai "Manual Operasi Tidak Resmi untuk Bizhub C-Apocalypse 5000". Dan tidak ada yang berani memindahkan Sersan Tibbs dari tempat tidurnya yang hangat di atas mesin. Siapa tahu tombol apa lagi yang mungkin ditekan secara tidak sengaja?
+
+---
+**Illustration:** "A whimsical scene inside a dimly lit, dusty library. Reginald Piffle, a nervous man in glasses, is awkwardly crawling near a large, clunky photocopier, shining a tiny penlight into the eye of a grumpy-looking grey cat sleeping on top of the machine. The cat's eye reflects the colored blinking lights of the copier's control panel (green, yellow, red). An open, confusing coloring book titled 'The Emotional Spectrum of Cats' lies nearby on the floor. In the background, a stern librarian, Mrs. Periwinkle, watches with disbelief and hands on her hips. The photocopier is spitting out perfectly printed documents, one clearly labeled 'Grandma's Secret Ginger Biscuit Recipe'. The style is cartoonish and absurd, reminiscent of British humor illustrations."

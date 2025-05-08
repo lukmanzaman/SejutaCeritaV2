@@ -1,0 +1,52 @@
+# Saluran Air Menuju Keterkejutan
+
+## Bab Satu: Di Mana Kekeringan Bertemu Kekecewaan
+
+Pak Bejo menatap hamparan sawahnya dengan ekspresi yang biasanya hanya terlihat pada filsuf yang baru saja menyadari bahwa alam semesta mungkin hanyalah simulasi komputer yang dijalankan oleh seekor tupai kosmik yang bosan. Sawahnya, yang seharusnya hijau subur dan beriak lembut ditiup angin sepoi-sepoi bahasa persawahan, kini lebih mirip permukaan Mars versi murah—kering, pecah-pecah, dan secara umum terlihat sangat tidak bersemangat untuk menumbuhkan padi. Penyebabnya? Saluran irigasi yang membentang seperti ular logam malas di tepi lahannya telah memutuskan untuk mogok kerja. Air menolak mengalir, seolah sedang melakukan protes diam terhadap kondisi kerja yang buruk atau mungkin hanya karena sedang tidak mood.
+
+Upaya Pak Bejo untuk berkomunikasi dengan pihak berwenang—dalam hal ini, Dinas Tata Air, Pengairan, dan Hal-Hal Basah Lainnya (DTAPHBL)—telah menghasilkan koleksi formulir yang mengesankan dan setumpuk janji yang menguap lebih cepat dari embun pagi di gurun Gobi. Petugas lapangan yang ditugaskan untuk kasusnya, seorang pria bernama Budi Susilo, adalah perwujudan berjalan dari birokrasi itu sendiri. Budi akan datang sesekali, membawa alat ukur yang tampak lebih cocok untuk mengukur tingkat kesabaran Pak Bejo daripada aliran air, mencatat sesuatu yang sangat penting di formulir F-7B (atau kadang F-7B-revisi-2), mengangguk penuh arti, lalu menghilang kembali ke dalam labirin kantor pemerintah, meninggalkan Pak Bejo dengan sawah yang semakin kering dan firasat buruk bahwa formulir-formulir itu mungkin digunakan sebagai bahan bakar alternatif untuk mesin kopi di kantor dinas.
+
+Pak Bejo sudah mencoba segalanya. Menyodok saluran dengan bambu terpanjang yang bisa ia temukan hanya menghasilkan suara *klunk* yang tidak memuaskan. Berdoa kepada Dewi Sri, dewi padi, hanya dijawab oleh kicauan burung gereja yang terdengar mengejek. Ia bahkan mencoba bernegosiasi dengan gumpalan lumut tebal yang menyumbat salah satu tikungan pipa, menawarkan bagian hasil panen (jika ada) sebagai imbalan atas kerja sama mereka. Lumut itu tidak menjawab, mungkin karena sedang sibuk berfotosintesis atau memang pada dasarnya tidak kooperatif.
+
+## Bab Dua: Rencana Indah Berbalut Bambu dan Bulu Ayam
+
+Setelah berminggu-minggu menatap langit yang cerah tanpa harapan dan saluran irigasi yang kering kerontang, secercah ide (atau mungkin hanya pantulan sinar matahari dari kaleng kosong) muncul di benak Pak Bejo. Jika Dinas tidak bisa dibujuk dengan permohonan atau formulir, mungkin mereka bisa dibujuk dengan... kejutan. Bukan kejutan pesta ulang tahun, tentu saja, melainkan jenis kejutan yang melibatkan sedikit ketidaknyamanan fisik dan banyak kebingungan. Pak Bejo memutuskan untuk mengubah petak sawahnya menjadi zona petualangan yang tidak diinginkan bagi petugas irigasi mana pun yang cukup berani (atau lalai) untuk mengunjunginya lagi. Tujuannya bukan untuk menyakiti, tentu saja tidak, hanya untuk... yah, *menarik perhatian*.
+
+Perangkap pertama adalah sebuah mahakarya rekayasa pedesaan. Sebuah lubang yang cukup dalam digali di jalur setapak utama menuju sawahnya, ditutupi dengan kamuflase daun pisang kering yang tampak alami. Namun, di dasar lubang itu tidak ada tanah keras atau batu runcing. Tidak, Pak Bejo telah dengan susah payah memasang kasur pegas tua yang ia temukan di tempat pembuangan sampah desa. Teorinya, siapa pun yang jatuh akan terpental kembali ke udara dengan pekikan kaget, idealnya mendarat dengan lembut (atau tidak terlalu lembut) di kolam lumpur kecil di sebelahnya yang sengaja ia perdalam.
+
+Perangkap kedua lebih berteknologi tinggi, setidaknya menurut standar Pak Bejo. Ia membeli sensor gerak mainan dari toko kelontong terdekat (yang biasanya digunakan untuk membuat boneka dinosaurus berbunyi "rawr" jika ada yang lewat) dan menghubungkannya ke sistem katrol rumit yang terbuat dari tali rafia dan roda sepeda bekas. Jika sensor terpicu, mekanisme itu akan melepaskan sekarung penuh bulu ayam (sumbangan tak sengaja dari ayam-ayam tetangga) dari atas, diikuti semprotan air yang telah dicampur dengan ekstrak durian paling menyengat yang bisa ia temukan. "Aromaterapi kejutan," gumamnya puas.
+
+Perangkap ketiga adalah puncak kreativitasnya: sebuah labirin mini yang dibangun di tengah saluran irigasi yang kering, menggunakan potongan-potongan bambu bekas pagar. Labirin itu tidak terlalu rumit, tetapi cukup membingungkan bagi siapa saja yang tidak menduganya. Satu-satunya jalan keluar yang benar mengarah langsung ke sebuah papan kayu besar yang bertuliskan, dengan cat merah menyala: "FOKUS UTAMA ANDA SEHARUSNYA MEMPERBAIKI SALURAN INI, BUKAN TERJEBAK DALAM KARYA SENI INSTALASI SAYA. TERIMA KASIH."
+
+Dengan ketiga perangkap terpasang, Pak Bejo duduk di bawah pohon mangga, mengipasi dirinya dengan topi caping, dan menunggu.
+
+## Bab Tiga: Kunjungan yang Ditunggu (dan Dijebak)
+
+Beberapa hari kemudian, seperti jam Swiss yang kadang-kadang perlu diketuk sedikit agar berjalan, Budi Susilo muncul di cakrawala. Kali ini ia tidak membawa formulir F-7B. Tidak, ia membawa formulir F-9X, sebuah mahakarya birokrasi baru yang tampaknya merupakan hasil revisi komite antardepartemen yang melibatkan perdebatan sengit tentang jenis font yang paling efisien.
+
+Budi melangkah hati-hati di pematang sawah, matanya terpaku pada formulir F-9X di tangannya, sesekali berhenti untuk mengukur lebar pematang dengan meteran lipatnya atau mencatat sudut kemiringan rumpun padi liar dengan alat yang tampak seperti kompas yang dimodifikasi dengan sendok teh. Ia begitu fokus pada tugas administratifnya sehingga hampir tidak memperhatikan lingkungan sekitarnya.
+
+Ia nyaris saja menginjak kamuflase daun pisang di atas perangkap lubang kasur. Kakinya sudah terangkat, siap menapak, ketika ia tiba-tiba berhenti. Bukan karena intuisi atau firasat, tetapi karena ia menyadari penanya kehabisan tinta. Sambil menggerutu pelan tentang kualitas alat tulis kantor, ia membungkuk untuk mencari pena cadangan di dalam tas selempangnya yang menggembung penuh dengan formulir, spesifikasi pipa, dan mungkin beberapa bungkus biskuit kelapa. Gerakan membungkuk ini menyelamatkannya dari pengalaman terbang singkat yang tidak terjadwal.
+
+Melanjutkan perjalanannya, langkah Budi yang tanpa sengaja menyenggol sebatang ranting kering memicu sensor gerak perangkap kedua. Mekanisme katrol berderit, sekarung bulu ayam terlepas dari atas... tepat pada saat angin kencang bertiup dari arah yang salah. Alih-alih menghujani Budi, awan bulu ayam itu melayang anggun ke arah pohon mangga tempat Pak Bejo bersembunyi, menyelimutinya seperti Yeti yang baru saja kalah berkelahi dengan peternakan unggas. Semprotan air beraroma durian menyusul, tetapi meleset dari Budi dan malah mengenai seekor biawak besar yang sedang berjemur di dekatnya. Biawak itu, yang jelas tidak menghargai aromaterapi kejutan tersebut, mendesis marah dan lari tunggang langgang.
+
+Akhirnya, Budi tiba di labirin bambu. Ia berhenti, mengernyitkan dahi, lalu mengamati struktur itu dengan minat seorang antropolog yang menemukan artefak suku pedalaman yang belum pernah terpetakan. "Hmm," gumamnya, "Pendekatan inovatif untuk pengendalian aliran sedimen, atau mungkin proyek percontohan habitat mikroorganisme air tawar?" Ia mengeluarkan meterannya lagi, mengukur tinggi dan lebar beberapa bilah bambu, lalu dengan cermat mencatat observasinya di formulir F-9X di bawah bagian "Inisiatif Infrastruktur Lokal Tak Terduga," memberinya skor 7/10 untuk "Potensi Kreatif". Ia sama sekali tidak mencoba masuk ke dalam labirin itu.
+
+## Bab Empat: Solusi yang Tidak Disengaja dan Akhir yang Lembap
+
+Saat Budi sedang asyik mencatat keunggulan struktural labirin bambu, ia bersandar pada salah satu pipa irigasi tua untuk menstabilkan formulirnya. Tanpa sengaja, sikunya menyenggol sambungan pipa yang tampak sedikit longgar—sambungan yang sama yang selama ini menjadi biang kerok penyumbatan air karena posisinya yang sedikit miring dan terganjal kerikil kecil.
+
+Dengan suara *GLEGUK* yang dramatis diikuti oleh *WUSSSHHHH* yang melegakan, sambungan pipa itu bergeser ke posisi yang benar. Air, yang selama ini tertahan seperti rahasia besar negara, tiba-tiba menyembur keluar dengan kekuatan penuh, seperti sampanye yang dibuka oleh raksasa yang antusias.
+
+Semburan air pertama menghantam Budi Susilo tepat di dada, membuatnya terhuyung mundur dan menjatuhkan formulir F-9X kesayangannya ke dalam arus air yang deras. Air dengan cepat membanjiri saluran yang kering, membersihkan labirin bambu Pak Bejo dalam hitungan detik (menghemat pekerjaan Pak Bejo nanti), dan yang terpenting, mengalir deras menuju sawah Pak Bejo yang haus.
+
+Budi Susilo berdiri terpaku, basah kuyup dari kepala hingga ujung sepatu botnya yang tahan air (yang ternyata tidak terlalu tahan air ketika air masuk dari atas). Formulirnya kini hanyut menuju hilir, mungkin akan berakhir sebagai makanan ikan atau bahan penelitian oleh ahli hidrologi di masa depan.
+
+Pak Bejo muncul dari balik pohon mangga, masih sedikit tertutup bulu ayam. Ia menatap Budi yang basah kuyup. Budi menatap balik Pak Bejo yang berbulu. Sawah di antara mereka kini tergenang air segar yang berkilauan.
+
+Setelah hening sejenak yang hanya diisi oleh suara gemericik air, Budi Susilo merogoh saku dalamnya yang secara ajaib masih kering dan mengeluarkan buku catatan kecil tahan air serta pensil. Dengan tangan sedikit gemetar, ia menulis: "Insiden hidrolik tak terduga mengakibatkan resolusi spontan masalah aliran. Formulir F-9X hilang dalam tugas. Rekomendasi: Ajukan formulir pengganti (F-10Y?) dan lakukan observasi lanjutan terhadap properti adhesif bulu ayam pada vegetasi lokal."
+
+Pak Bejo hanya bisa mengangkat bahu. Perangkapnya tidak bekerja seperti yang diharapkan, tetapi hasilnya... yah, hasilnya cukup memuaskan. Mungkin lain kali ia akan mencoba pendekatan yang lebih langsung. Atau mungkin ia akan menanam kaktus saja.
+
+---
+**Illustration:** "A comical scene: a bewildered civil servant in a soaked uniform (Budi Susilo) stands knee-deep in a suddenly flowing irrigation canal, watching his official forms float away. Nearby, a farmer (Pak Bejo), slightly covered in chicken feathers, shrugs nonchalantly beside a collapsed bamboo maze structure. A large lizard is seen hastily retreating in the background, looking offended by a faint green mist (durian smell)."

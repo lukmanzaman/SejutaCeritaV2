@@ -1,0 +1,54 @@
+# Riwayat Ringkas Seekor Babi di Lintasan Gila
+
+## Prolog yang Tidak Perlu Tapi Tetap Ditulis
+
+Di dunia yang semakin membingungkan ini, di mana kaus kaki selalu kehilangan pasangannya di mesin cuci dan roti selalu jatuh dengan sisi bermentega menghadap ke bawah (sebuah fenomena yang secara keliru dikaitkan dengan gravitasi padahal jelas-jelas konspirasi produsen mentega), ada beberapa kepastian yang bisa dipegang teguh. Salah satunya adalah bahwa taman hiburan akan selalu mencoba menciptakan wahana yang lebih cepat, lebih tinggi, dan lebih mungkin membuat isi perutmu berkenalan kembali dengan udara luar. Taman Hiburan "Girang Ria Sampai Mulas" (nama yang dipilih oleh komite pemasaran setelah menolak "Zona Muntah Bahagia" dan "Pusaran Trauma Keluarga") tidak terkecuali. Mereka baru saja membangun mahakarya terbaru mereka: roller coaster bernama "Deru Celeng 3000". Nama ini, perlu dicatat, dipilih bukan karena ada hubungannya dengan babi hutan, melainkan karena terdengar "garang" dan "agak liar", menurut brosur promosi yang dicetak di atas kertas daur ulang yang mencurigakan baunya seperti kubis basi.
+
+## Insiden Kecil yang Dibesar-besarkan (atau Justru Diremehkan?)
+
+Seminggu sebelum pembukaan besar-besaran yang dijanjikan akan dihadiri oleh seorang selebriti lokal yang ketenarannya berbanding terbalik dengan ukuran egonya, "Deru Celeng 3000" menjalani serangkaian uji coba terakhir. Semuanya berjalan lancar, kecuali fakta bahwa boneka uji coba (yang dinamai 'Barnaby' oleh para teknisi karena kemiripannya yang luar biasa dengan petugas kebersihan paling rajin di taman itu) kembali dengan ekspresi yang, jika boneka bisa berekspresi, akan terlihat seperti baru saja melihat hantu neneknya sedang berdansa poco-poco dengan alien berkaki tiga.
+
+Lalu, pada uji coba ke-17 (angka sial, menurut petugas tiket paruh waktu yang juga seorang peramal kartu tarot amatir), sesuatu yang aneh terjadi. Tepat di puncak lintasan tertinggi, di titik yang oleh para insinyur disebut sebagai "Puncak Keputusasaan Maksimal", gerbong uji coba berhenti mendadak. Bukan berhenti karena rem darurat atau masalah mekanis yang bisa dijelaskan dengan diagram rumit dan istilah teknis yang membingungkan. Berhentinya lebih mirip... sesuatu yang tersangkut. Diikuti suara geraman rendah yang jelas bukan berasal dari bantalan roda atau sistem hidrolik.
+
+Manajer taman hiburan, seorang wanita bernama Prita Wulandari yang senyumnya bisa membekukan lahar panas dan ambisinya bisa membuat gunung berapi iri, segera turun tangan. "Gangguan aerodinamis minor akibat turbulensi atmosferik lokal yang tidak terduga," demikian pernyataannya kepada beberapa teknisi yang tampak lebih bingung daripada penumpang pesawat yang baru diberi tahu bahwa pilotnya adalah seekor tupai terlatih. "Tidak ada yang perlu dikhawatirkan. Hanya perlu sedikit kalibrasi ulang pada vektor dorong lateral." Tidak ada yang tahu apa artinya itu, termasuk Prita sendiri, tapi kedengarannya sangat profesional dan menenangkan, yang merupakan tujuan utamanya.
+
+## Munculnya Detektif Lumpur
+
+Sementara Prita sibuk menenangkan sarafnya dengan menghirup aroma uang dari brankas kantornya, Barnaby Si Petugas Kebersihan (manusia asli, bukan boneka uji coba) sedang menjalankan tugas mulianya: memastikan tidak ada permen karet bekas atau harapan pengunjung yang hilang menempel di paving block taman. Di dekat pilar penyangga nomor 7B (pilar yang terkenal karena sedikit miring dan sering dijadikan tempat bersandar oleh remaja galau), Barnaby menemukan sesuatu yang mengganggu keteraturan alam semestanya yang berkilauan bersih. Jejak kaki. Bukan jejak sepatu bot teknisi yang berminyak, atau sepatu hak tinggi Prita yang mengintimidasi, atau sandal jepit pengunjung yang putus asa. Ini adalah jejak kaki berlumpur, besar, dengan pola kuku terbelah yang jelas. Dan baunya... seperti hutan basah setelah hujan, tapi lebih pekat. Seperti bau tanah yang baru digali oleh... sesuatu yang besar dan berbulu.
+
+Barnaby, yang memiliki pengetahuan ensiklopedis tentang segala jenis kotoran dan noda (dia pernah memenangkan taruhan dengan menebak asal geografis tumpahan soda hanya dari tingkat kelengketannya), merasa ada yang tidak beres. Dia melaporkan temuannya kepada Kepala Teknisi, Pak Hardiman, seorang pria yang percaya bahwa semua masalah di dunia bisa diselesaikan dengan kunci inggris yang lebih besar dan umpatan yang lebih keras.
+
+"Jejak kaki babi hutan?" Pak Hardiman mendengus, menyeka oli dari dahinya dengan lap yang mungkin terakhir dicuci saat dinosaurus masih berkeliaran. "Jangan konyol, Barnaby. Paling-paling itu anjing liar yang kesasar. Atau mungkin pengunjung dari desa sebelah yang lupa pakai sepatu. Sekarang kembali bekerja, bersihkan muntahan di dekat wahana cangkir teh itu."
+
+Barnaby mencoba menjelaskan bahwa ukuran dan bentuk jejaknya sangat spesifik, dan bau tanahnya terlalu otentik untuk sekadar anjing liar. Tapi Pak Hardiman sudah kembali bergumam pada mesin roller coaster, menyebutnya "tumpukan besi tua pemarah" dan mengancam akan menggantinya dengan komidi putar bertenaga hamster jika tidak segera berfungsi.
+
+## Teori Konspirasi dan Pernis Beraroma Aneh
+
+Prita, setelah diberitahu (dengan sangat enggan) oleh Pak Hardiman tentang "teori liar Barnaby soal invasi hewan ternak", memutuskan untuk mengubah narasi. "Sabotase!" serunya dalam rapat darurat yang diadakan di ruang istirahat staf yang berbau kaus kaki basah dan kekecewaan. "Jelas ini ulah 'Taman Senyum Merekah', pesaing kita di seberang lembah! Mereka iri dengan 'Deru Celeng 3000'!" Dia memerintahkan peningkatan keamanan, yang sebagian besar melibatkan penempatan lebih banyak patung badut menyeramkan di sekitar perimeter taman.
+
+Sementara itu, Barnaby, yang merasa diabaikan seperti resolusi Tahun Baru di bulan Februari, melakukan penyelidikan independennya sendiri. Dia menemukan lebih banyak jejak di sekitar pilar-pilar lain. Dia juga melihat sesuatu yang aneh: beberapa akar pohon yang baru tumbuh di dekat pondasi tampak seperti... digerogoti. Dan yang paling aneh, dia mencium bau samar yang familiar di dekat rel baja yang baru dipernis. Bau itu mengingatkannya pada sesuatu... sesuatu yang mahal dan bersahaja... truffle! Kenapa pabrik pernis memutuskan untuk memberi aroma truffle pada produk mereka adalah misteri tersendiri, mungkin bagian dari tren "cat gourmet" yang gagal total.
+
+Dia mencoba menyampaikan temuan barunya, tetapi Prita terlalu sibuk mempersiapkan konferensi pers untuk meyakinkan dunia (dan yang lebih penting, investor) bahwa "Deru Celeng 3000" aman, spektakuler, dan sama sekali tidak dihantui oleh roh babi hutan pendendam.
+
+## Konferensi Pers yang Berantakan
+
+Hari konferensi pers tiba. Prita berdiri di podium darurat yang didirikan di depan gerbang roller coaster, tampak berkilauan di bawah sinar matahari pagi (atau mungkin itu hanya semprotan *hairspray* ekstra kuat). Kamera berkedip, wartawan mencatat dengan penuh semangat (atau hanya menggambar doodle di buku catatan mereka).
+
+"Dengan bangga saya umumkan," Prita memulai dengan senyum lebarnya yang khas, "bahwa setelah serangkaian pengujian ekstensif dan kalibrasi presisi tinggi, 'Deru Celeng 3000' siap membawa Anda pada pengalaman..."
+
+Pidatonya terputus. Bukan oleh pertanyaan tajam dari wartawan, tetapi oleh suara semak-semak yang berdesir hebat di belakang podium. Lalu, munculah seekor babi hutan. Bukan babi hutan biasa yang Anda lihat di dokumenter alam. Ini adalah spesimen yang luar biasa besar, berotot, dengan taring melengkung yang tampak bisa membuka kaleng sarden dengan mudah, dan tatapan mata yang menyiratkan bahwa ia telah membaca semua buku filsafat eksistensial dan tidak terkesan.
+
+Babi itu mengendus-endus udara, matanya tertuju pada seorang wartawan televisi yang memegang mikrofon berbusa besar berwarna kuning cerah, yang mungkin secara samar-samar menyerupai jagung raksasa bagi indra penciuman babi yang sangat sensitif (atau mungkin babi itu hanya tidak suka dengan gaya rambut si wartawan). Dengan geraman rendah, babi itu menyerbu ke depan.
+
+Kekacauan pun terjadi. Wartawan berteriak, kamera terjatuh, Prita menjerit dengan nada tinggi yang bisa memecahkan kaca antipeluru. Di tengah kepanikan, Barnaby, didorong oleh naluri kebersihan yang mendarah daging (atau mungkin hanya karena dia kebetulan berada di jalur lari babi itu), meraih senjatanya yang paling tepercaya: alat pel industrinya yang berat dengan kepala pel yang baru diganti.
+
+Dengan teriakan perang yang terdengar seperti seseorang menginjak bebek karet ("Pel basah! Mundur!"), Barnaby mengayunkan alat pelnya. Bukan untuk memukul babi itu, tentu saja (Barnaby adalah pecinta damai dan pembenci kuman), tetapi untuk menciptakan penghalang basah dan licin di antara si babi dan wartawan yang malang. Babi itu, yang jelas tidak memperhitungkan taktik perang berbasis kebersihan ini, terpeleset di lantai yang baru dipel, berputar beberapa kali seperti penari balet yang kelebihan berat badan, lalu kabur kembali ke semak-semak, meninggalkan jejak lumpur yang artistik di paving block yang baru disikat Barnaby.
+
+## Epilog yang Mungkin Tidak Memuaskan
+
+Insiden "interaksi satwa liar yang dinamis dan tak terduga" (istilah resmi Prita dalam siaran pers berikutnya) menjadi berita utama. Taman hiburan terpaksa mengakui bahwa, ya, ada babi hutan, dan ya, mereka tampaknya tertarik pada bau pernis beraroma truffle di roller coaster (sebuah keputusan produk yang sekarang sedang diselidiki secara internal, kemungkinan akan berakhir dengan pemecatan seseorang di departemen pengadaan).
+
+"Deru Celeng 3000" ditutup sementara untuk pemasangan "Sistem Pencegahan Infiltrasi Ungulata Cerdas" (yang pada dasarnya adalah pagar listrik yang lebih tinggi). Prita, dengan kejeniusan PR-nya, mencoba mengubah musibah menjadi peluang, mengiklankan "Pengalaman Safari Roller Coaster Eksklusif" di masa depan (jika babi-babi itu kembali). Barnaby mendapatkan piagam penghargaan "Karyawan Paling Berani Bulan Ini" (yang bisa ditukar dengan satu voucher makan siang gratis) dan tanggung jawab tambahan untuk memeriksa perimeter taman dari aktivitas babi setiap pagi. Babi-babi hutan itu? Tidak ada yang tahu pasti. Beberapa mengatakan mereka bermigrasi ke "Taman Senyum Merekah", mungkin menemukan wahana di sana lebih sesuai dengan selera mereka. Atau mungkin mereka hanya bosan dengan truffle dan kembali ke makanan hutan mereka yang lebih tradisional. Dunia, seperti biasa, tetap menjadi tempat yang aneh dan sedikit berlumpur.
+
+---
+**Illustration:** "A giant, muddy wild boar wearing a tiny party hat slipping comically on a wet floor, while a janitor in uniform brandishes a mop like a sword in the background. In the foreground, a news reporter with a microphone shaped like a corn cob is fleeing in terror. The setting is in front of a brightly colored, slightly menacing-looking roller coaster entrance gate."

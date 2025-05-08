@@ -1,0 +1,46 @@
+# Fenomena Perforasi Pantai Pasir Kiri
+
+## Sebuah Masalah Dengan Kedalaman yang Tidak Terduga
+
+Pantai Pasir Kiri adalah jenis kota pesisir yang oleh para pembuat brosur wisata disebut "tenang" dan oleh penduduknya sendiri disebut "membosankan kecuali saat air pasang membuat jalan utama tergenang, yang terjadi dua kali sehari." Kota ini memiliki reputasi yang tenang, hanya sedikit ternoda oleh insiden tahunan di mana seekor kepiting lokal yang luar biasa besar dan oportunistik mengembangkan kegemaran mencuri kaus kaki dari jemuran. Namun, bahkan legenda Kepiting Klepto pun memucat dibandingkan dengan misteri yang baru-baru ini mencengkeram kota: munculnya lubang-lubang.
+
+Bukan sembarang lubang. Ini adalah lubang silinder yang rapi, digali dengan presisi geometris yang membingungkan, muncul semalam suntuk di lokasi-lokasi yang tampaknya acak. Satu muncul di tengah lapangan rumput Balai Kota, tepat di tempat Wakil Walikota biasa memarkir sepedanya. Satu lagi menembus bedengan petunia pemenang penghargaan milik Walikota, sebuah tindakan vandalisme hortikultura yang dianggap sebagai serangan pribadi. Yang paling membingungkan adalah lubang yang muncul tepat di bawah satu-satunya ayunan yang berfungsi di taman bermain anak-anak, membuatnya tergantung di udara dengan cara yang menentang gravitasi dan kesabaran orang tua.
+
+Barnaby Sukamto, yang jabatannya sebagai Kepala Tata Ruang Kota terdengar jauh lebih penting daripada tugas sebenarnya yang sebagian besar melibatkan negosiasi teritorial dengan burung camar yang agresif, mendapati dirinya ditugaskan untuk menyelidiki. Anggarannya untuk tugas ini terdiri dari sebundel formulir keluhan yang sudah usang, setengah kaleng biskuit basi, dan tatapan penuh harapan dari Walikota (yang lebih peduli pada petunianya daripada integritas struktural taman bermain).
+
+## Teori-Teori Berkembang Biak Lebih Cepat Dari Lubang
+
+Teori-teori bermunculan seperti jamur setelah hujan—atau, dalam kasus ini, seperti lubang setelah malam tiba. Awalnya, semua orang menyalahkan Departemen Pekerjaan Umum, sebuah entitas yang secara universal dianggap bertanggung jawab atas segala sesuatu mulai dari pipa bocor hingga cuaca buruk. Namun, kepala departemen, seorang pria bernama Pak Haris yang berkomunikasi terutama melalui dengusan dan gerakan bahu yang ambigu, bersikeras bahwa peralatannya aman terkunci dan bahwa satu-satunya pengeboran yang dia setujui baru-baru ini adalah untuk memasang rak bumbu baru di dapurnya.
+
+Selanjutnya, kecurigaan beralih ke remaja lokal, kelompok yang selalu menjadi kambing hitam yang nyaman untuk setiap kejadian aneh. Namun, lubang-lubang itu terlalu rapi, terlalu profesional. Remaja Pantai Pasir Kiri lebih dikenal karena grafiti yang salah eja dan kecenderungan untuk meninggalkan bungkus keripik di tempat-tempat yang tidak nyaman daripada operasi pengeboran tanah presisi tinggi.
+
+Seorang ahli geologi paruh waktu yang dipanggil dari kota tetangga (dan dibayar dengan janji makan siang gratis yang tidak pernah terwujud) mengemukakan teori tentang aktivitas seismik mikro atau kantong gas metana bawah tanah yang tidak stabil. Dia berbicara panjang lebar tentang stratigrafi dan subsidensi, menggunakan banyak kata bersuku kata banyak yang membuat semua orang mengangguk setuju sambil diam-diam bertanya-tanya apakah ini ada hubungannya dengan harga ikan yang naik. Teorinya dibuang ketika sebuah lubang baru muncul tepat di tengah jalan masuk rumahnya sendiri.
+
+Barnaby, sementara itu, mengumpulkan petunjuk-petunjuk kecil yang tampaknya tidak berhubungan. Lendir aneh ditemukan di dekat tepi beberapa lubang. Bekas seperti mangkuk isap kecil terlihat di gagang sekop yang ditinggalkan di dekat lokasi kejadian terbaru. Dan pasar ikan lokal melaporkan penurunan stok gurita yang belum pernah terjadi sebelumnya. "Biasanya kami kesulitan menjualnya," keluh Pak Udin, pemilik kios ikan, "Sekarang, mereka menghilang begitu saja. Mungkin mereka sedang liburan?" Barnaby mencatat ini di buku catatannya di bawah judul "Keanehan Pesisir Umum" dan melanjutkan.
+
+## Malam Pencerahan yang Lembap
+
+Pengeboran semakin berani. Sebuah lubang muncul dengan rapi memotong tulisan "Selamat Datang" di papan nama kota, mengubahnya menjadi "Selamat Datang di... oh." Yang lain secara ajaib menghindari satu-satunya bilik telepon umum yang tersisa di kota, sebuah relik yang tidak berfungsi sejak pergantian milenium tetapi dipertahankan karena alasan sentimental (dan karena tidak ada yang tahu cara memindahkannya).
+
+Merasa putus asa dan didorong oleh kopi instan yang rasanya seperti harapan yang hilang, Barnaby memutuskan untuk melakukan pengintaian malam di alun-alun kota, tempat air mancur Neptunus yang agak sombong berdiri. Dia bersembunyi di balik semak rhododendron yang terlalu lebat, bersenjatakan termos kopi dan keyakinan yang semakin menipis pada penjelasan rasional.
+
+Sekitar pukul 2 pagi, ketika keheningan hanya dipecahkan oleh dengkuran jauh seekor anjing dan desahan pasang surut, suara itu dimulai. Bukan ledakan atau benturan, melainkan suara dengungan mekanis yang teredam, disertai bunyi gedebuk ritmis. Barnaby mengintip dari balik semak-semak.
+
+Di bawah cahaya bulan yang redup, pemandangan itu begitu absurd sehingga otaknya memerlukan beberapa saat untuk memprosesnya. Sebuah bor tanah berukuran sedang, jenis yang biasanya digunakan untuk memasang tiang pagar, sedang beroperasi di dasar air mancur yang kering. Dan yang mengoperasikannya, dengan efisiensi yang tenang dan sejumlah tentakel yang membingungkan, adalah seekor gurita. Bukan gurita raksasa dari legenda pelaut, tapi spesimen yang cukup besar, berwarna coklat keabu-abuan, tentakelnya melilit tuas kontrol, kenop, dan bahkan setir dengan ketangkasan yang mengejutkan. Satu tentakel bahkan sesekali menyeka apa yang tampak seperti keringat (atau mungkin hanya air laut) dari dahinya yang bulat.
+
+Gurita itu bekerja dengan fokus seorang pengrajin ahli, sesekali berhenti untuk memeriksa kedalaman lubang dengan tentakel pengukur sebelum melanjutkan pengeboran. Bor itu sendiri tampak sedikit malu dengan situasi tersebut, mengeluarkan suara rengekan rendah seolah meminta maaf atas keterlibatannya.
+
+## Motivasi Moluska yang Mengejutkan
+
+Butuh waktu seminggu penuh negosiasi yang canggung, yang sebagian besar melibatkan Barnaby memegang berbagai jenis ikan dan membuat gerakan menunjuk yang ambigu ke arah laut, untuk memahami situasinya. Gurita itu, yang oleh Barnaby secara pribadi dijuluki "Otto si Operator Bor," tidak bertindak karena kedengkian. Ia bertindak karena putus asa.
+
+Sebuah fenomena alga lokal yang langka dan sangat spesifik telah membuat habitat biasanya di lepas pantai tidak dapat dihuni. Alga ini, menurut analisis laboratorium yang tergesa-gesa (dilakukan oleh mahasiswa magang yang dibayar dengan pizza), mengeluarkan senyawa yang membuat air terasa seperti "kaus kaki basah yang dicelupkan ke dalam teh basi." Otto, yang tampaknya memiliki selera yang lebih halus daripada rata-rata cephalopoda, mencari sumber air alternatif.
+
+Secara kebetulan, ia menemukan jaringan mata air tawar bawah tanah saat secara tidak sengaja tersedot ke dalam pipa intake sebuah proyek konstruksi yang ditinggalkan beberapa tahun sebelumnya (proyek tersebut dihentikan karena perselisihan mengenai warna ubin kamar mandi). Mengamati para pekerja konstruksi dari tempat persembunyiannya yang berair, Otto rupanya mempelajari dasar-dasar pengoperasian alat berat. Ketika bor tanah ditinggalkan semalaman dengan kunci kontak masih terpasang (sebuah kelalaian yang sangat khas Pantai Pasir Kiri), Otto melihat peluangnya. Pengeboran itu adalah usahanya yang agak serampangan untuk membuat sumur pribadi.
+
+Resolusi datang dalam bentuk proposal yang paling aneh yang pernah diajukan ke dewan kota Pantai Pasir Kiri: pemasangan pipa khusus dari mata air bawah tanah langsung ke kolam pasang surut favorit Otto. Setelah perdebatan sengit yang melibatkan argumen tentang hak-hak moluska, preseden hukum pengeboran oleh invertebrata, dan apakah gurita harus membayar pajak properti, proposal itu disetujui (terutama karena semua orang lelah menggali lubang baru setiap pagi).
+
+Pantai Pasir Kiri kembali tenang, meskipun sedikit lebih aneh dari sebelumnya. Otto si gurita menjadi semacam selebriti lokal. Para turis kadang-kadang bisa melihatnya sedang mengutak-atik keran barunya atau, pada suatu kesempatan yang membingungkan, mencoba memasang pancuran taman kecil. Barnaby Sukamto mendapat kenaikan anggaran yang memungkinkannya membeli biskuit yang tanggal kedaluwarsanya masih di masa depan. Dan tidak ada yang pernah meninggalkan kunci di alat berat lagi. Atau setidaknya, mereka mencoba untuk tidak melakukannya.
+
+---
+**Illustration:** "A large, slightly bewildered-looking octopus wearing a tiny yellow hard-hat, expertly operating the complex levers of a muddy earth drill that is boring a hole into a perfectly manicured lawn next to a sign that reads 'Keep Off The Grass (Especially You, Otto)'. The scene is lit by moonlight, and a single garden gnome nearby looks on in utter disbelief."

@@ -1,0 +1,48 @@
+# Kegagalan Segitiga Berbilah
+
+## Awal Mula Sebuah Ide yang Mungkin Kurang Cemerlang
+
+Di kota kecil bernama Garington-di-Tepi-Jurang, sebuah tempat yang namanya terdengar jauh lebih dramatis daripada kenyataannya (jurangnya lebih mirip selokan besar yang ditumbuhi ilalang), muncul sebuah gagasan. Gagasan ini, seperti kebanyakan gagasan brilian yang lahir dari kebosanan dan kelebihan dana hibah pariwisata, melibatkan kombinasi dua hal yang tampaknya sama sekali tidak berhubungan: kincir angin dan piramida.
+
+Adalah Walikota Reginald Piffle, seorang pria yang antusiasmenya seringkali melampaui pemahamannya tentang fisika dasar, yang mencetuskan ide ini. Setelah kembali dari perjalanan dinas yang membingungkan ke Belanda dan Mesir dalam satu paket tur hemat (yang menjelaskan banyak hal), ia mengumumkan Proyek Piramidingin. "Saudara-saudara!" serunya dalam rapat dewan kota, sambil mengibarkan brosur kincir angin yang ternoda saus stroopwafel dan miniatur piramida kertas yang agak penyok. "Kita akan menggabungkan efisiensi energi terbarukan Belanda dengan kemegahan abadi Mesir! Kita akan membangun… Piramidingin! Struktur hibrida pertama di dunia! Bayangkan, energi bersih *dan* daya tarik wisata yang membuat kota tetangga, Lembah Lembam, iri setengah mati!"
+
+Tentu saja, tak seorang pun di dewan kota yang berani bertanya *mengapa*. Pertanyaan semacam itu cenderung dianggap tidak suportif di Garington, terutama jika dilontarkan saat Walikota Piffle sedang bersemangat. Maka, proyek pun disetujui dengan suara bulat, diiringi tepuk tangan sopan dan keraguan tersembunyi.
+
+## Insinyur, Walikota, dan Konsultan yang Agak Nyentrik
+
+Tugas mendokumentasikan keajaiban arsitektur ini jatuh ke tangan saya, Barnaby Clutterbuck, Insinyur Junior Bidang Proyek Ambisius Tapi Kurang Jelas Tujuannya. Sejujurnya, proyek ini adalah kesempatan emas bagi saya untuk keluar dari departemen pengawasan standar tinggi trotoar (sebuah pekerjaan yang melibatkan banyak pengukuran retakan halus dan perdebatan sengit tentang tingkat kemiringan yang ideal untuk genangan air hujan). Piramidingin, meskipun terdengar… unik, adalah tiket saya menuju promosi, atau setidaknya menuju departemen yang tidak terlalu banyak berurusan dengan lumut.
+
+Walikota Piffle, tentu saja, adalah kekuatan pendorong di balik proyek ini. Visinya jelas: sebuah piramida setinggi tiga lantai, terbuat dari beton ramah lingkungan (yang spesifikasinya terdengar mencurigakan, melibatkan campuran semen dengan "agregat kayu daur ulang dari pabrik pensil lokal"), dengan empat bilah kincir angin raksasa terpasang di setiap sisinya. "Ini akan menangkap angin dari segala arah!" jelasnya dengan yakin, mengabaikan fakta bahwa angin di Garington biasanya hanya bertiup dari satu arah: Barat Daya, membawa aroma samar pabrik pengolahan acar bawang di Lembah Lembam.
+
+Untuk memastikan semuanya berjalan sesuai standar (standar yang mana, tidak ada yang tahu pasti), didatangkanlah Dr. Quentin Quibble, seorang konsultan energi terbarukan yang reputasinya agak… eklektik. Dr. Quibble lebih tertarik pada "resonansi geometris" piramida daripada aerodinamika bilah kincir. "Bentuk segitiga ini," gumamnya sambil mengelus dinding beton yang baru setengah jadi, "memiliki potensi untuk memfokuskan energi kosmik angin. Kita hanya perlu menyelaraskan bilahnya dengan garis ley lokal." Saran praktisnya termasuk mengecat ujung bilah kincir dengan warna biru langit untuk "menipu angin agar mengira itu bagian dari langit" dan memasang lonceng angin kecil di poros utama untuk "harmonisasi frekuensi". Saya mencatat semua sarannya dengan rajin, meskipun bagian dari otak saya yang masih berfungsi normal berteriak pelan.
+
+## Ketika Beton Bertemu Serbuk Gergaji (Dan Angin)
+
+Pembangunan Piramidingin adalah sebuah tontonan tersendiri. Para pekerja konstruksi, yang lebih terbiasa membangun gudang dan memperbaiki pagar, tampak bingung dengan instruksi untuk membuat sudut 51 derajat yang presisi sambil memastikan ada cukup ruang untuk poros kincir angin seberat dua ton. Ada beberapa insiden kecil: sebuah bilah kincir nyaris memenggal kepala mandor saat dipasang terbalik, pondasi di sisi utara sedikit amblas karena ternyata dibangun di atas bekas kolam ikan hias Walikota Piffle yang telah lama terlupakan, dan ada rumor tentang sabotase ketika sekrup-sekrup penting ditemukan dilumuri selai kacang (belakangan terungkap itu ulah seekor tupai yang sangat oportunistik dan tidak diskriminatif dalam hal makanan).
+
+Saya, dalam laporan kemajuan mingguan saya, tentu saja, menyoroti aspek-aspek positif. "Pekerjaan struktur dasar menunjukkan kemajuan signifikan," tulis saya, sambil dengan hati-hati mengabaikan retakan halus yang mulai muncul di sudut barat daya. "Integrasi sistem bilah kincir berjalan sesuai jadwal," lapor saya, tidak menyebutkan bahwa jadwal tersebut telah direvisi lima kali karena Dr. Quibble terus-menerus meminta penyesuaian "resonansi". Memo tentang kualitas campuran beton-serbuk gergaji yang meragukan dari laboratorium pengujian independen? Saya simpan dengan rapi di laci paling bawah, di bawah tumpukan formulir permintaan cuti yang belum disetujui. Optimisme adalah kunci, bukan? Terutama ketika auditor anggaran mulai mengendus-endus pengeluaran departemen pensil.
+
+Dr. Quibble, sementara itu, sibuk melakukan pengukuran aneh dengan bandul dan garpu tala. "Ada sedikit ketidakseimbangan energi di sisi timur," katanya suatu hari. "Saya sarankan kita menanam pohon kersen di dekatnya untuk menetralkannya." Walikota Piffle menyetujuinya dengan antusias. Pohon kersen pun ditanam, menambah elemen surealis pada lokasi konstruksi yang sudah cukup membingungkan.
+
+## Hari Peresmian yang Sedikit Terlalu Berangin
+
+Akhirnya, tibalah hari peresmian. Langit cerah, kerumunan warga Garington berkumpul (lebih karena penasaran dan janji limun gratis daripada keyakinan pada proyek), dan sebuah pita merah raksasa terbentang di depan pintu masuk Piramidingin (yang bentuknya agak canggung karena harus mengakomodasi mekanisme kincir). Walikota Piffle memberikan pidato berapi-api tentang Garington sebagai "mercusuar inovasi segitiga". Dr. Quibble membunyikan garpu tala besarnya untuk menandai momen tersebut.
+
+Dan kemudian, angin bertiup. Bukan angin sepoi-sepoi biasa, tapi angin kencang yang tampaknya datang entah dari mana, seolah-olah alam semesta memutuskan untuk menguji batas ketahanan beton bercampur serbuk gergaji.
+
+Piramidingin mulai bergetar. Awalnya pelan, seperti jeli raksasa yang gugup. Lalu semakin kencang. Bilah-bilah kincir mulai berputar dengan kecepatan yang mengkhawatirkan, mengeluarkan suara siulan yang tidak menyenangkan. "Ah, lihat!" seru saya, mencoba terdengar tenang di tengah kerumunan yang mulai gelisah. "Sistemnya sedang melakukan kalibrasi otomatis! Sungguh teknologi yang luar biasa!"
+
+Tepat saat saya mengatakan itu, terdengar suara retakan yang mengerikan. Salah satu bilah kincir di sisi selatan terlepas dari porosnya dengan elegan, melayang sejenak di udara seperti frisbee raksasa yang tersesat, sebelum akhirnya menukik tajam dan menancap dengan bunyi *THWACK* yang memuakkan di atap stan limun gratis. Jeritan panik pecah. Limun muncrat ke mana-mana.
+
+## Memo yang Sebaiknya Tidak Diabaikan
+
+Kekacauan adalah kata yang terlalu sopan untuk menggambarkan apa yang terjadi selanjutnya. Walikota Piffle, wajahnya pucat pasi, menyalahkan "angin yang tidak patriotik". Dr. Quibble dengan tenang mengeluarkan meteran dan mulai mengukur sudut jatuhnya bilah kincir, bergumam tentang "deviasi lintasan balistik akibat interferensi medan magnetik lokal". Warga berebut sisa limun yang tidak terkontaminasi serpihan bilah kincir.
+
+Dan saya? Saya berdiri terpaku, menatap Piramidingin yang kini tampak seperti piramida ompong yang sangat tidak stabil. Memo tentang campuran beton-serbuk gergaji itu tiba-tiba terasa sangat relevan. Ternyata, kombinasi getaran kuat dari bilah kincir berkecepatan tinggi dan material bangunan yang lebih cocok untuk membuat rumah burung daripada struktur monumental bukanlah ide yang bagus. Siapa sangka? (Sebenarnya, laboratorium pengujian independen sudah menyangkanya, tapi siapa yang mendengarkan mereka jika ada promosi yang dipertaruhkan?).
+
+Piramidingin tidak pernah menghasilkan satu watt pun listrik. Namun, ia menjadi daya tarik wisata yang aneh dan tak terduga. Turis datang dari jauh hanya untuk melihat "Kegagalan Segitiga Berbilah", monumen absurd untuk ambisi yang salah arah dan pengabaian memo penting.
+
+Adapun saya, Barnaby Clutterbuck, saya mendapatkan "promosi" yang saya dambakan. Saya dipindahkan ke Arsip Pusat Kota, ditugaskan mengelola koleksi Formulir B-7 Tanda Terima Pengembalian Kelebihan Klip Kertas periode 1978-1982. Pekerjaan yang tenang, memang. Dan sejauh ini, belum ada satu pun formulir yang tiba-tiba terbang lepas karena angin kencang. Setidaknya belum.
+
+---
+**Illustration:** "A cartoon-style pyramid made of slightly crumbly-looking concrete mixed with visible wood shavings. Three giant windmill blades are awkwardly attached to its sides, while the fourth blade is dramatically embedded in the roof of a collapsed lemonade stand nearby. A flustered mayor in a suit gestures wildly, a quirky scientist with a tuning fork calmly measures the wreckage, and a nervous-looking junior engineer (Barnaby) tries to blend into the panicked crowd holding empty lemonade cups. The setting is a slightly drab town square under a windy sky."

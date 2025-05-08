@@ -1,0 +1,52 @@
+# Kegembiraan Berujung Kerimbunan Tak Terduga
+
+## Sebuah Kota dan Aturan Tanda Bacanya yang Ganjil
+
+Lower Punctilio bukanlah tempat yang akan Anda temukan di brosur pariwisata standar. Bukan karena tidak memiliki pesona—ada alun-alun kecil yang rapi, toko roti yang menjual kue jahe berbentuk koma, dan perpustakaan yang rak-raknya disusun berdasarkan frekuensi penggunaan titik-koma—tetapi lebih karena penduduknya memiliki masalah yang agak... berbulu. Di Lower Punctilio, antusiasme yang berlebihan memiliki konsekuensi dermatologis yang langsung dan tidak menyenangkan: setiap kali seseorang menggunakan tanda seru, baik dalam ucapan maupun tulisan, seberkas rambut baru yang liar akan tumbuh di tempat yang paling tidak terduga. Alis bisa tiba-tiba menjadi lebat seperti hutan hujan mini, punggung tangan mungkin menyerupai karpet berbulu, dan dalam kasus yang sangat parah, telinga bisa menumbuhkan jumbai yang cukup untuk membuat seekor kelinci Angora merasa minder.
+
+Penyebab fenomena aneh ini hilang dalam kabut sejarah lokal, meskipun teori berkisar dari kutukan penyihir yang kesal karena puisinya dikritik terlalu banyak menggunakan tanda seru, hingga efek samping yang tidak terdokumentasi dari kebocoran pabrik teh herbal di dekatnya bertahun-tahun yang lalu. Apapun penyebabnya, hasilnya adalah masyarakat yang sangat berhati-hati dalam mengekspresikan kegembiraan. Rapat dewan kota adalah urusan yang sangat monoton, pesta ulang tahun dirayakan dengan bisikan sopan, dan bahkan memenangkan lotre biasanya hanya disambut dengan anggukan kepala yang tenang dan mungkin gumaman, "Oh, bagus."
+
+## Barnaby dan Perjuangannya Melawan Kebotakan serta Antusiasme
+
+Di tengah komunitas yang terkendali secara emosional ini hiduplah Barnaby Button, seorang pria yang baik hati, berkacamata tebal, dan sayangnya, mengalami kebotakan dini. Ironisnya, Barnaby juga memiliki kecenderungan alami untuk menjadi sangat bersemangat tentang hal-hal kecil—seperti menemukan pasangan kaus kaki yang cocok di laci atau berhasil membuka toples selai yang membandel. Ini adalah kombinasi yang berbahaya di Lower Punctilio. Setiap kali dia gagal menahan seruan "Hebat!" atau "Luar biasa!", dia tidak hanya berisiko menumbuhkan rambut di tempat aneh, tetapi juga menghadapi denda dari Patroli Punctilio, sebuah badan semi-resmi yang tugasnya menegakkan ketertiban tanda baca.
+
+Putus asa untuk mengatasi kebotakannya *tanpa* memicu pertumbuhan rambut yang tidak diinginkan di tempat lain, Barnaby menjadi pelanggan setia produk terbaru Dr. Alistair Pumble: "Regulator Folikel Anti-Exclamasi". Produk ini, yang ironisnya dikemas dalam botol yang lebih mirip tonik penumbuh rambut tradisional, diklaim dapat menstabilkan folikel rambut terhadap lonjakan emosi mendadak. Dr. Pumble, seorang pria eksentrik yang laboratoriumnya dipenuhi tabung reaksi yang berdeguk dan diagram aneh yang menghubungkan tanda baca dengan siklus pertumbuhan rambut, adalah satu-satunya ilmuwan (jika kata itu bisa digunakan secara longgar) di kota yang berani mengatasi masalah ini.
+
+Suatu Selasa pagi yang cerah, saat sedang mengoleskan Regulator Folikel dengan hati-hati ke kulit kepalanya yang mengkilap, Barnaby menerima telepon dari perpustakaan. Buku yang telah dia tunggu-tunggu, "Sejarah Kancing Manset Abad ke-18", akhirnya tersedia. Dalam momen kegembiraan yang tak terkendali, Barnaby berseru ke gagang telepon, "Fantastis!"
+
+Seketika, sensasi geli yang familiar muncul di siku kirinya. Dengan ngeri, Barnaby menurunkan lengan bajunya dan melihat seberkas rambut hijau neon terang tumbuh dengan cepat dari kulitnya. Hijau neon. Itu adalah efek samping baru yang belum pernah dia alami.
+
+## Kunjungan ke Dokter dan Pasar Gelap Tanda Seru
+
+Panik, Barnaby segera meluncur ke laboratorium Dr. Pumble, sebuah bangunan reyot yang terjepit di antara toko barang antik dan pabrik pengolahan acar. "Dokter!" Barnaby terengah-engah, sambil menunjuk sikunya yang kini menyerupai kuas cat yang sangat bersemangat. "Regulatornya tidak bekerja! Atau lebih buruk, ia membuat rambut saya tumbuh dengan warna yang keterlaluan!"
+
+Dr. Pumble, yang sedang sibuk menyaring cairan ungu muda melalui saringan kopi, menatap siku Barnaby dengan minat ilmiah. "Ah, menarik! Hijau neon, katamu? Itu menunjukkan adanya interaksi resonansi simpatik antara intensitas vokal seruan Anda dan pigmen klorofil sisa dari batch teh herbal eksperimental saya minggu lalu. Saya *curiga* itu mungkin terjadi. Jangan khawatir, itu mungkin bersifat sementara."
+
+"Sementara?!" pekik Barnaby, hampir saja memicu pertumbuhan rambut di lututnya. "Saya tidak bisa pergi bekerja dengan siku hijau berpendar!"
+
+"Tenang, Tuan Button," kata Dr. Pumble, menepuk punggung Barnaby dengan tangan yang sedikit ternoda ungu. "Masalah sebenarnya bukanlah Regulator saya, tetapi ketidakmampuan masyarakat untuk mengelola antusiasme mereka. Lihat," dia menunjuk ke sebuah diagram rumit di dinding yang tampak seperti sirkuit listrik yang digambar oleh anak berusia lima tahun, "setiap tanda seru melepaskan ledakan energi 'puncto-kinetik'. Biasanya, energi ini menghilang tanpa bahaya. Tapi di Lower Punctilio, karena... yah, alasan yang masih saya teliti... energi itu memicu respons folikular yang berlebihan. Regulator saya mencoba menciptakan medan peredam, tapi itu bukan ilmu pasti."
+
+Sementara itu, penindasan emosi yang dipaksakan oleh hukum kota telah menciptakan subkultur yang aneh. Di gang-gang belakang dan ruang bawah tanah yang remang-remang, pasar gelap untuk tanda seru berkembang pesat. Orang-orang akan membayar mahal untuk sesi pribadi di mana mereka bisa berteriak "Hore!" atau "Wow!" tanpa takut pada Patroli Punctilio atau pertumbuhan rambut yang memalukan (biasanya di dalam ruang kedap suara yang dilapisi bahan penyerap rambut).
+
+## Festival Kontemplasi Tenang yang Rusuh
+
+Puncak tahun sosial Lower Punctilio adalah Festival Kontemplasi Tenang tahunan, sebuah acara di mana warga berkumpul di alun-alun kota untuk... yah, berkontemplasi dengan tenang. Sorotan acara ini biasanya adalah kompetisi merajut diam dan pembacaan puisi haiku yang sangat monoton. Tahun ini, Dr. Pumble memutuskan untuk menyumbangkan minuman buatannya sendiri: "Limun Ketenangan Ekstra". Tanpa sepengetahuannya, salah satu asistennya yang agak linglung secara tidak sengaja mencampurkan satu tong kecil ekstrak 'kegembiraan terkonsentrasi'—bahan kunci dalam Regulator Folikel—ke dalam tong limun utama.
+
+Hasilnya bisa ditebak. Beberapa teguk limun yang tampak menyegarkan itu cukup untuk memicu ledakan antusiasme yang belum pernah terjadi sebelumnya di Lower Punctilio. Seorang wanita tua yang biasanya pendiam tiba-tiba melompat ke atas meja dan berteriak, "Saya suka sekali pola di taplak meja ini!!!" Siku-sikunya langsung meledak menjadi semak belukar berwarna ungu. Pustakawan kota, setelah menyesap limunnya, mulai meneriakkan katalogisasi buku dengan semangat seorang komentator pacuan kuda, sementara rambut tumbuh subur dari lubang hidungnya. Dalam beberapa menit, alun-alun kota berubah menjadi lautan manusia yang berseru-seru kegirangan, masing-masing menumbuhkan rambut dengan kecepatan dan warna yang mengkhawatirkan. Patroli Punctilio kewalahan.
+
+Di tengah kekacauan, Barnaby, yang sikunya masih bersinar hijau, menemukan Dr. Pumble bersembunyi di balik kios rajutan. "Dokter, kita harus melakukan sesuatu!"
+
+"Saya tahu!" seru Dr. Pumble, segera menumbuhkan jambang berwarna oranye terang. "Untungnya, saya punya penawarnya! Ekstrak chamomile terkonsentrasi! Tapi bagaimana kita memberikannya kepada semua orang?"
+
+Barnaby melihat ke seberang alun-alun, matanya tertuju pada truk pembersih jalan kota yang diparkir di dekatnya, selang tekanannya digulung rapi. Sebuah ide—ide yang sangat tidak masuk akal dan mungkin berbahaya—muncul di benaknya. "Saya punya ide!!!" teriaknya, dan segera merasakan sensasi geli baru di daun telinga kanannya.
+
+## Akibat dan Rambut Siku Sebagai Kenang-kenangan
+
+Dengan bantuan beberapa warga yang masih relatif tenang (dan tidak terlalu berbulu), Barnaby dan Dr. Pumble berhasil mengisi tangki truk pembersih jalan dengan ekstrak chamomile pekat milik dokter. Barnaby, menggunakan sikunya yang hijau neon sebagai suar darurat untuk mengarahkan kerumunan yang panik, membantu Dr. Pumble menyemprotkan larutan penenang ke seluruh alun-alun. Efeknya hampir seketika. Teriakan antusias mereda menjadi gumaman bingung, dan pertumbuhan rambut yang eksplosif melambat menjadi kecepatan normal yang membosankan.
+
+Ketika kabut chamomile menghilang, alun-alun kota dipenuhi oleh penduduk yang basah kuyup, bingung, dan jauh lebih berbulu dari beberapa jam sebelumnya. Dewan kota, termasuk Councilwoman Prudence Periwinkle yang kini memiliki janggut biru muda yang mengejutkan, mengadakan pertemuan darurat di tempat. Mereka dengan enggan setuju bahwa penindasan total terhadap tanda seru mungkin bukanlah solusi terbaik. Moderasi, mereka memutuskan dengan suara bulat (dan sangat tenang), adalah kuncinya. Denda untuk penggunaan tanda seru yang tidak disengaja dikurangi, dan kursus manajemen antusiasme ditambahkan ke kurikulum sekolah setempat.
+
+Barnaby Button tidak pernah benar-benar mengatasi kebotakannya, tetapi dia belajar menerima kulit kepalanya yang licin. Dia memutuskan untuk mempertahankan seberkas kecil rambut hijau neon di sikunya sebagai pengingat permanen akan hari ketika Lower Punctilio belajar bahwa sedikit kegembiraan—bahkan jika itu berarti beberapa helai rambut yang tidak pada tempatnya—mungkin tidak terlalu buruk. Dr. Pumble, sementara itu, telah beralih ke proyek baru: menyelidiki potensi hubungan antara penggunaan titik koma dan percepatan pertumbuhan kuku jari kaki. Hasil awal, katanya, sangat menarik;
+
+---
+**Illustration:** "A chaotic town square scene in the style of a whimsical cartoon. People with wildly colored, sprouting hair in odd places (elbows, noses, ears) are running around in mild panic or ecstatic joy. In the center, a balding man with a bright green tuft of hair on his elbow directs a street cleaning truck, commandeered by a mad scientist type with purple-stained hands, spraying a calming chamomile mist (represented by faint yellow clouds) over the crowd. The buildings look slightly crooked and quaint. The overall mood is absurdly cheerful chaos!"

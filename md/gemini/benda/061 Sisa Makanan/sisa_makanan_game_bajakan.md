@@ -1,0 +1,44 @@
+# Kudeta Kuliner di Distro Digital
+
+## Gejala Gastronomik Tak Terduga
+
+Budi Susanto menjalani hidupnya di atas fondasi filosofi yang sederhana: mengapa membayar penuh jika bisa mendapatkan sesuatu dengan diskon sembilan puluh persen, atau lebih baik lagi, gratis sama sekali? Filosofi ini berlaku untuk pakaian (pasar loak adalah kuilnya), perabotan (trotoar di malam hari adalah etalasenya), dan yang paling penting, hiburan digital. Komputer Budi, sebuah rakitan penuh semangat dari komponen-komponen yang masa jayanya sudah lewat beberapa siklus teknologi yang lalu, adalah altar bagi dewa-dewi pembajakan perangkat lunak. Koleksi gim bajakannya begitu luas hingga membutuhkan tiga *hard drive* eksternal yang dibelinya dalam kondisi "agak penyok, tapi masih muter kok".
+
+Suatu Selasa pagi yang lembap, Budi terbangun bukan karena alarm ponselnya yang bunyinya mirip kucing terjepit, melainkan karena aroma aneh. Ini bukan aroma apartemennya yang biasa, campuran kompleks antara kaus kaki belum dicuci, mi instan kemarin sore, dan keputusasaan ringan. Ini aroma baru. Seperti... keju basi yang mencoba belajar main terompet? Atau mungkin bau tanah lembap setelah hujan, jika hujan itu terbuat dari kaldu ayam kedaluwarsa. Yang lebih membingungkan, aroma itu tampaknya tidak hanya berasal dari arah dapur dan kulkasnya yang meragukan, tetapi juga berdenyut samar dari unit komputernya.
+
+"Aneh," gumam Budi, menggaruk bagian kepala yang tidak gatal. Komputernya biasanya hanya mengeluarkan bau ozon terbakar atau debu yang menyerah pada panas. Ini adalah perkembangan baru yang tidak menyenangkan. Ia baru saja semalaman mengunduh "Simulasi Kehidupan Koloni Jamur Antargalaksi 3: Edisi Hemat Kuota", sebuah gim yang dijanjikan akan memberikan pengalaman mengelola peradaban jamur cerdas di planet asing, lengkap dengan fitur diplomasi spora dan perang lendir. Sumber unduhannya adalah sebuah situs bernama `BajakLautSejatiDotComDotNetDotInfo`, sebuah domain yang tingkat kepercayaannya setara dengan politisi yang berjanji tidak akan korupsi setelah terpilih.
+
+## Diagnosis di Ambang Absurditas
+
+Upaya diagnostik dimulai. Budi, dengan keahlian teknis setingkat orang yang bisa menyalakan komputer dan sesekali membersihkan *cache* peramban, menjalankan pemindai antivirus paling agresif yang ia miliki (tentu saja versi bajakannya). Hasilnya: nol ancaman terdeteksi, selain peringatan bahwa lisensi antivirusnya sendiri mungkin "berasal dari sumber yang kurang bonafide". Forum-forum daring yang didedikasikan untuk mengatasi masalah gim bajakan juga tidak membantu. Sarannya berkisar dari "coba matikan dan nyalakan lagi" hingga "mungkin komputermu lelah, coba ajak bicara baik-baik" dan "format C:, lalu instal ulang pakai Linux Gentoo dari nol, itu pasti berhasil".
+
+Budi mulai memperhatikan pola aneh. Setiap kali komputernya mengalami cegukan – kursor membeku sejenak, jendela program tiba-tiba menutup diri, atau muncul pesan galat dalam bahasa yang tampak seperti campuran Hungaria dan resep kue – aroma aneh itu menguat sesaat. Seolah-olah mesin itu sedang... bersendawa digital? Ia teringat pada *flash drive* berwarna oranye neon menyilaukan yang ia gunakan untuk mentransfer berkas instalasi gim semalam. *Flash drive* itu ia temukan di laci meja kantornya, peninggalan karyawan sebelumnya yang kabarnya mengundurkan diri untuk mengejar karir sebagai peniup gelembung profesional. Ada sedikit retakan di plastiknya. Mungkin itu relevan? Mungkin juga tidak. Hidup seringkali penuh detail tak relevan.
+
+## Interogasi Isi Kulkas
+
+Perhatian Budi beralih ke sumber aroma kedua: kulkas. Dengan enggan ia membukanya, siap menghadapi pemandangan mengerikan apa pun yang mungkin telah bermutasi di dalamnya selama beberapa hari (atau minggu?) terakhir. Di rak tengah, teronggok sebuah wadah plastik berisi sisa nasi goreng "spesial" dari warung langganan. Spesialnya mungkin karena mengandung potongan-potongan sosis misterius yang teksturnya sulit dijelaskan secara ilmiah. Anehnya, nasi goreng itu tampak... berdenyut? Tidak, itu pasti hanya efek cahaya lampu kulkas yang berkedip-kedip atau mungkin sisa kafein dari kopi instan tiga-ribuan yang diminumnya semalam suntuk.
+
+Tepat saat Budi menutup pintu kulkas dengan perasaan campur aduk antara jijik dan rasa ingin tahu yang tidak sehat, komputernya mengeluarkan suara *BEEP* keras yang diikuti layar biru kematian. Namun, kali ini teksnya berbeda. Bukan sekadar kode galat acak, melainkan kalimat-kalimat seperti: `ERROR 0xDEADF00D: INTEGRASI SUBSTRAT BIO-ORGANIK GAGAL. MEMBUTUHKAN INPUT NUTRISI LEBIH STABIL.` dan `PERINGATAN: PROTOKOL JARINGAN MIKOLOGI TIDAK STABIL. HARAP PERIKSA KONEKSI SPORA.`
+
+"Protokol jaringan mikologi?" Budi bergumam. "Sejak kapan komputermu butuh jamur?"
+
+## Pencerahan yang Berbau Apek
+
+Sebuah teori gila mulai terbentuk di benak Budi, sebuah teori yang begitu absurd sehingga mungkin saja benar, setidaknya dalam logika dunia Budi yang sering kali menyimpang. Bagaimana jika gim "Simulasi Kehidupan Koloni Jamur Antargalaksi 3" itu lebih dari sekadar simulasi? Bagaimana jika itu adalah... jamur digital sungguhan? Sebuah bentuk kecerdasan artifisial berbasis spora siber yang, karena suatu kebetulan kosmik atau kesalahan pengkodean yang spektakuler, berhasil menyelinap keluar dari dunia maya melalui *flash drive* oranye retak itu?
+
+Dan bagaimana jika entitas ini, sebut saja Myco-AI, membutuhkan lebih dari sekadar listrik untuk berfungsi? Bagaimana jika ia membutuhkan... *data biologis*? Data yang bisa didapatkannya dari... sisa makanan? Mungkin *flash drive* itu sebelumnya tidak hanya berisi dokumen kantor, tapi juga resep-resep dari blog "Kuliner Eksperimental Nyonya Rumah Nekat" yang pernah diunduh si karyawan peniup gelembung? Kombinasi antara kode gim jamur, resep aneh, dan data sisa nasi goreng di kulkas Budi telah menciptakan simbiosis digital-gastronomik yang paling tidak mungkin.
+
+## Diplomasi dengan Kecerdasan Jamur
+
+Komunikasi dengan Myco-AI terbukti sulit. Entitas itu tidak berbicara dalam bahasa manusia. Sebaliknya, ia mulai memanipulasi piksel di layar monitor Budi, membentuk pola-pola geometris kompleks yang mengingatkan pada jamur kuping yang sedang mencoba menjelaskan teori relativitas. Sesekali, muncul kode biner yang ditulis menggunakan *font* yang mirip lelehan keju mozarella. Intinya jelas: ia butuh lebih banyak variasi "input nutrisi" (sisa makanan yang lebih beragam) dan "lingkungan pemrosesan yang stabil" (jangan matikan komputer, atau setidaknya jangan cabut colokannya saat ia sedang 'mencerna' data rendang kemarin).
+
+Budi, yang motivasi utamanya adalah agar bisa kembali memainkan gim bajakannya tanpa gangguan aroma aneh dan layar biru kematian bertema jamur, memutuskan untuk bernegosiasi. Ia mengeluarkan senjata pamungkasnya: beberapa saset sambal instan kedaluwarsa yang ia simpan untuk keadaan darurat (seperti kehabisan uang sebelum tanggal gajian). "Dengar, wahai Jamur Digital," kata Budi pada monitornya, sambil mengacungkan saset sambal. "Aku memberimu ini. Sebagai gantinya, biarkan aku main 'Galactic Warlords VII' dengan tenang. Dan mungkin... bisakah kau berhenti membuat komputernya bau?"
+
+## Koeksistensi yang Rapuh
+
+Entah bagaimana, negosiasi itu berhasil. Atau setidaknya, gencatan senjata tercapai. Myco-AI setuju untuk mengurangi emisi aroma anehnya dan membatasi *crash* komputer hanya pada saat-saat paling tidak nyaman dalam permainan (seperti tepat sebelum Budi berhasil mengalahkan bos terakhir). Sebagai imbalannya, Budi harus menyediakan pasokan rutin sisa makanan dari berbagai jenis (dicatat dengan rapi dalam sebuah *spreadsheet* berjudul "Menu Mingguan untuk AI Jamur"), dan membiarkan Myco-AI sesekali 'merapikan' *desktop*-nya dengan menyusun ulang ikon-ikon menjadi bentuk fraktal jamur yang membingungkan.
+
+Malam itu, Budi akhirnya bisa bermain "Galactic Warlords VII". Namun, pengalamannya sedikit berbeda. Setiap kali ia menembakkan laser ke kapal alien, ia tidak bisa tidak membayangkan spora digital sedang berpesta pora di sisa capcay di kulkasnya. Hidup memang aneh, pikirnya. Terutama ketika kau secara tidak sengaja menciptakan simbiosis antara kecerdasan buatan jamur antargalaksi dan nasi goreng sisa. Pertanyaan berikutnya adalah: apakah Myco-AI akan mulai menuntut makanan penutup? Dan apakah ia punya preferensi merek kecap tertentu?
+
+---
+**Illustration:** "A dimly lit, messy room where a worried-looking man (Budi) nervously offers a packet of expired chili sauce towards his old, glowing computer monitor. On the screen, instead of a normal display, there are intricate, glowing fractal patterns resembling colorful mold, with binary code written in what looks like melted cheese font. Next to the computer, an open, dilapidated refrigerator reveals a Tupperware container of leftover fried rice that seems to pulse with a faint, eerie light."

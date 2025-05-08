@@ -1,0 +1,50 @@
+# Aerobik Asteroid Akhir Zaman
+
+## Zaman Keemasan Perut Buncit
+
+Perlu Anda ketahui, sebelum era krom dan spandex prasejarah melanda, kehidupan di Zaman Kapur itu... nyaman. Sangat nyaman. Mungkin terlalu nyaman, kalau dipikir-pikir lagi sekarang, sambil mengunyah pakis ketiga saya pagi ini (serat itu penting, kata mereka yang sudah jadi fosil). Saya Cecil, seekor Coelophysis yang kebetulan memiliki kapasitas otak sedikit di atas rata-rata kerikil sungai – sebuah fakta yang membuat saya agak terisolasi secara sosial, tetapi memberi saya kursi barisan depan untuk menyaksikan akhir dunia yang paling menggelikan.
+
+Dulu, standar kecantikan dinosaurus cukup sederhana: semakin besar perut Anda, semakin mengesankan. Seekor Tyrannosaurus Rex seperti Rexy, misalnya, dianggap puncak ketampanan bukan hanya karena giginya yang sepanjang lengan bayi manusia (seandainya manusia sudah ada dan cukup bodoh untuk mendekat), tapi juga karena lingkar pinggangnya yang mampu menimbulkan gerhana matahari lokal saat ia berjemur. Hidup adalah tentang makan, tidur, mengaum sesekali untuk menjaga reputasi, dan menghindari Triceratops yang sedang PMS. Indah, bukan? Sederhana. Tanpa tekanan untuk memiliki *six-pack* abdominal (konsep yang mustahil secara anatomis bagi sebagian besar dari kami).
+
+Hari-hari diisi dengan aktivitas ringan: berburu sarapan (yang biasanya mencoba kabur dengan panik), mencari tempat teduh untuk tidur siang (aktivitas kompetitif yang sering melibatkan sedikit dorong-mendorong skala seismik), dan sesekali terlibat dalam perdebatan filosofis tentang apakah pakis di seberang lembah lebih hijau (biasanya diakhiri dengan salah satu pihak memakan pakis tersebut sebagai argumen penutup). Tidak ada yang namanya *leg day* atau *cardio*. Satu-satunya *cardio* yang kami kenal adalah lari menyelamatkan diri dari sesuatu yang lebih besar dan lebih lapar.
+
+## Ketika Krom Menginvasi Kapur
+
+Lalu semuanya berubah. Saya tidak ingat persis kapan benda-benda itu mulai muncul. Awalnya hanya satu atau dua, berkilauan aneh di bawah sinar matahari Kapur yang terik, teronggok di tengah padang pakis seolah-olah baru saja jatuh dari langit. Tentu saja, kemungkinan besar memang begitu, mengingat tidak ada dinosaurus yang saya kenal punya keahlian metalurgi atau minat pada desain industrial minimalis.
+
+Benda-benda itu terbuat dari logam aneh yang memantulkan cahaya dengan cara yang membuat mata pusing. Bentuknya? Oh, bentuknya sangat bervariasi. Ada yang seperti batu besar dengan pegangan aneh (kemudian kami tahu itu disebut *dumbbell*), ada yang seperti jalur berputar tak berujung (*treadmill*, rupanya), dan yang paling aneh, sebuah konstruksi logam melengkung dengan pedal yang bergerak naik turun (*elliptical*, sebuah kata yang bahkan sulit digeramkan).
+
+Awalnya, kami mendekatinya dengan hati-hati. Seekor Ankylosaurus mencoba menghancurkannya dengan ekor berdurinya, tapi hanya menghasilkan penyok kecil dan suara 'pong' yang tidak memuaskan. Rexy mencoba menggigitnya, yang berakhir dengan rasa sakit gigi prasejarah dan geraman frustrasi yang mengguncang pohon-pohon sikas sejauh satu kilometer. Namun, rasa ingin tahu – atau mungkin kebosanan murni – akhirnya menang.
+
+Adalah Brenda, seekor Brontosaurus dengan leher yang sangat panjang dan, terus terang, terlalu banyak waktu luang, yang pertama kali 'memecahkan kode'. Entah bagaimana, dia berhasil mengaitkan lehernya ke salah satu palang melengkung di *elliptical* dan mulai mengayunkannya maju mundur. Gerakannya terlihat sangat bodoh, tetapi Brenda mengklaim itu memberinya "sensasi terbakar yang menyenangkan" di otot lehernya. Dalam seminggu, dia menjadi *influencer* kebugaran pertama di Zaman Kapur, mempromosikan jus pakis fermentasi (rasanya seperti lumpur basi, menurut saya) dan teknik "Leher Langsing ala Brenda". Kegilaan pun dimulai.
+
+## Geraman Motivasi dan Jus Pakis Fermentasi
+
+Dalam waktu singkat, padang pakis berubah menjadi pusat kebugaran terbuka raksasa. Dinosaurus dari segala ukuran dan spesies terobsesi. Iguanodon berlomba di *treadmill*, menciptakan getaran tanah yang membingungkan seismograf imajiner mana pun. Stegosaurus mencoba mengangkat *dumbbell* dengan lempengan di punggungnya, sebuah pemandangan yang menyedihkan sekaligus berbahaya.
+
+Rexy, si raja tiran, adalah salah satu korban terparah. Terobsesi untuk mengecilkan lengannya yang terkenal mungil itu, dia menghabiskan berjam-jam mencoba menggunakan mesin *lat pulldown* raksasa, yang tentu saja mustahil. Frustrasinya memuncak dalam serangkaian geraman yang semakin melengking dan perilaku destruktif yang tidak disengaja terhadap lanskap sekitarnya. Pernah suatu kali dia tersandung kabel *treadmill* dan secara tidak sengaja meratakan hutan kecil.
+
+Saya sendiri? Saya lebih suka mengamati dari jauh, dari balik semak pakis yang aman, sambil mengunyah serangga (protein murni, tanpa perlu repot berkeringat). Bagi saya, semua ini tampak seperti lelucon kosmik. Makhluk-makhluk perkasa, puncak evolusi (setidaknya menurut kami saat itu), kini rela menyiksa diri dengan alat-alat aneh demi tujuan yang tidak jelas. Untuk apa? Agar terlihat bagus di mata siapa? Pterodactyl yang terbang di atas? Mereka terlalu sibuk menghindari tabrakan di udara untuk peduli pada definisi otot bisep seekor Triceratops.
+
+Tren terpanas adalah sebuah alat yang disebut "Pembakar Kalori Kosmik". Benda ini tampak seperti piringan logam raksasa yang berputar dan mengeluarkan cahaya biru lembut. Cara kerjanya tidak jelas, tapi menurut brosur tak terlihat yang entah bagaimana menyertai alat-alat ini (mungkin telepati pemasaran?), alat ini menjanjikan pembakaran lemak instan dan "energi kosmik". Semua dinosaurus menginginkannya. Antrean untuk menggunakannya bisa sepanjang leher Brenda. Detail kecil yang terlewatkan oleh semua orang kecuali saya (yang memang suka membaca cetakan kecil, bahkan yang imajiner): ada peringatan samar tentang "potensi interferensi atmosfer tingkat tinggi" jika digunakan secara berlebihan. Ah, detail sepele.
+
+## Olimpiade Oblitersi
+
+Puncak kegilaan ini adalah penyelenggaraan "Olimpiade Prasejarah" pertama dan terakhir. Digagas oleh Komite Dinosaurus Bugar (yang sebagian besar anggotanya adalah Brenda dan beberapa Velociraptor yang terlalu hiperaktif), acara ini bertujuan untuk memamerkan pencapaian kebugaran kolektif kami. Ada lomba lari *treadmill*, angkat beban (dimenangkan oleh seekor Argentinosaurus yang curang karena memang sudah besar dari sananya), dan tentu saja, acara puncak: penggunaan massal Pembakar Kalori Kosmik.
+
+Idenya, yang terdengar brilian setelah terlalu banyak minum jus pakis fermentasi, adalah agar semua dinosaurus terkuat naik ke piringan raksasa itu secara bersamaan untuk "memaksimalkan pembakaran kalori kolektif" dan mungkin, hanya mungkin, "mengirimkan getaran kebugaran ke seluruh alam semesta". Saya mencoba memperingatkan mereka tentang potensi interferensi atmosfer itu, tapi suara saya yang kecil tenggelam dalam gemuruh antusiasme dan geraman motivasi.
+
+Saat matahari Kapur mulai terbenam, ratusan dinosaurus terbesar dan terkuat naik ke Pembakar Kalori Kosmik. Piringan itu mulai berputar, lebih cepat dan lebih cepat, cahaya birunya semakin terang hingga menyilaukan. Udara berderak dengan energi aneh. Tanah mulai bergetar hebat, jauh lebih hebat dari sekadar efek samping *aerobik* massal.
+
+Dan kemudian... yah, Anda mungkin sudah tahu bagian ini dari buku sejarah versi mamalia. Langit tiba-tiba tidak biru lagi. Ada titik terang yang semakin besar, semakin cepat. Pembakar Kalori Kosmik itu, dengan energinya yang luar biasa, rupanya tidak hanya membakar kalori. Benda itu bertindak sebagai suar raksasa, pemancar sinyal antarplanet paling bodoh dalam sejarah kosmik. Dan sesuatu di luar sana, sesuatu yang besar dan berbatu dan mungkin sedikit kesal karena tidurnya terganggu oleh sinyal "ayo bakar lemak bersama!", memutuskan untuk menjawab panggilan itu. Dengan kunjungan mendadak.
+
+Ledakannya... spektakuler, dalam artian yang paling harfiah dan mengerikan. Semua obsesi kebugaran, semua jus pakis, semua otot yang susah payah dibentuk, lenyap dalam sekejap api dan debu. Ironisnya, kepunahan kami tidak disebabkan oleh kelemahan, tapi oleh upaya konyol untuk menjadi "lebih baik". Kami tidak dihantam meteor secara acak; kami secara aktif mengundangnya dengan alat *fitness* paling canggih (dan paling berbahaya) di galaksi.
+
+## Refleksi Reptil Terakhir (atau Begitulah Pikirnya)
+
+Jadi, di sinilah saya, Cecil si Coelophysis, duduk di atas sesuatu yang dulunya mungkin *dumbbell* 500 ton, memandangi lanskap pasca-apokaliptik yang sekarang menjadi rumah saya. Apakah saya satu-satunya yang selamat? Entahlah. Mungkin ada beberapa kadal kecil lain yang cukup pintar untuk bersembunyi di bawah batu seperti saya. Atau mungkin saya hanya berhalusinasi karena terlalu banyak menghirup debu asteroid.
+
+Yang jelas, kisah kepunahan dinosaurus bukanlah tragedi epik tentang seleksi alam atau bencana kosmik yang tak terhindarkan. Ini adalah komedi kesalahan yang absurd, sebuah pelajaran tentang bahaya tren bodoh dan pentingnya membaca peringatan pada alat olahraga alien. Kami tidak punah karena meteor; kami punah karena kami ingin perut rata. Dan itulah, teman-teman (jika masih ada yang tersisa), kebenaran yang paling lucu dan menyedihkan dari semuanya. Sekarang, permisi, saya harus mencari serangga lagi. Serat saja tidak cukup untuk membangun kembali peradaban. Atau setidaknya, untuk sarapan.
+
+---
+**Illustration:** "A T-Rex with comically small arms struggling helplessly on a giant, futuristic treadmill that looks wildly out of place in a lush Cretaceous landscape. Other dinosaurs in the background are awkwardly trying other bizarre alien fitness equipment, like a Brontosaurus tangled in an elliptical machine. The overall mood is brightly lit, absurd, and slightly pathetic."

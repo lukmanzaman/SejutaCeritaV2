@@ -1,0 +1,56 @@
+# Kompetisi Lompat Kantong Lintasi Zebra Cross Absurd
+
+## Tradisi Tahunan yang Dipertanyakan Kewarasannya
+
+Di kota kecil bernama Ngawur Jaya, sebuah tempat yang lebih terkenal karena jumlah lubang di jalannya daripada prestasi warganya, ada satu tradisi yang membuat kalender kota itu terasa lebih padat dari jadwal Perdana Menteri yang sedang mencoba menjelaskan anggaran belanja negara: Kejuaraan Tahunan Balap Karung Menyeberangi Zebra Cross Paling Tidak Strategis Sedunia. Zebra cross ini, ironisnya, terletak persis di depan gedung megah Kantor Birokrasi Pengaturan Hal-Hal Sepele (KBPHHS), sebuah lembaga yang tujuannya masih menjadi misteri bahkan bagi pegawainya sendiri.
+
+Bintang acara ini, setidaknya selama lima tahun terakhir, adalah Bambang "Si Karung Terbang" Purnomo. Bambang bukan sekadar pembalap karung; dia adalah filsuf karung. Baginya, melompat di dalam karung goni bukanlah olahraga, melainkan sebuah bentuk meditasi kinetik untuk memahami absurditas gravitasi dan birokrasi lokal secara bersamaan. "Karung ini," katanya pada siapa saja yang mau (atau tidak mau) mendengarkan sambil menepuk-nepuk karung kesayangannya yang baunya seperti campuran debu gudang dan ambisi yang tertunda, "adalah metafora kehidupan. Terbatas, gatal, tapi kalau melompat cukup tinggi, setidaknya pemandangannya sedikit berbeda."
+
+## Ancaman Baru dan Rintangan Pejalan Kaki
+
+Tahun ini, supremasi Bambang terancam. Muncul penantang baru: Nyonya Sulastri, seorang pensiunan pustakawan yang menghabiskan empat puluh tahun hidupnya menyusun buku berdasarkan warna sampul, bukan abjad. Secara mengejutkan, beliau mendaftar dengan membawa karung goni yang tampak normal dari jauh, tapi kalau didekati, samar-samar berkilauan. Gosip beredar bahwa karung itu ditenun dari serat optik bekas kabel internet desa yang gagal dipasang. "Untuk aerodinamika," bisik Nyonya Sulastri misterius kepada wartawan koran lokal (yang sebenarnya hanya petugas sensus penduduk yang kebetulan lewat).
+
+Namun, ancaman terbesar bukanlah Nyonya Sulastri atau karung futuristiknya. Ancaman sebenarnya adalah zebra cross itu sendiri. Bukan karena catnya luntur atau aspalnya bergelombang (meskipun keduanya benar), tapi karena populasi pejalan kaki Ngawur Jaya yang memiliki tingkat kepedulian setara dengan batu nisan terhadap acara balap karung. Mereka menyeberang seenaknya, asyik dengan ponsel, mendorong kereta bayi berisi kucing (entah kenapa), atau sekadar berdiri di tengah jalan untuk merenungkan makna lubang got.
+
+Panitia acara, yang seluruhnya terdiri dari Pak RT bernama Sugeng—seorang pria yang memegang jabatan Ketua Panitia Semua Acara Kompleks Perumahan Bumi Ngawur Permai sekaligus Kepala Divisi Pengaduan Keran Bocor—mencoba mengatasi masalah ini. Bersenjatakan pengeras suara Toa model lama yang suaranya lebih mirip teriakan minta tolong angsa kejepit, Pak RT Sugeng berteriak, "Mohon perhatian para pejalan kaki! Sedang ada balapan karung tingkat kelurahan! Harap menyeberang dengan kecepatan yang tidak mengganggu filosofi lompatan para peserta!" Tentu saja, tidak ada yang peduli. Seorang ibu bahkan sempat bertanya pada Pak RT apakah karung yang dipakai peserta dijual kiloan.
+
+## Latihan Spiritual dan Pengukuran Tingkat Keabsurdan
+
+Bambang mempersiapkan diri dengan serius. Latihannya tidak melibatkan jogging atau squat, melainkan sesi meditasi panjang di dalam karung sambil mendengarkan rekaman suara hujan tropis yang dicampur dengan suara mesin fotokopi rusak. Ia juga sering berkonsultasi dengan Mochi, kucing belang tiga milik tetangganya, yang menurut Bambang, memiliki pemahaman intuitif tentang dinamika lompatan dan hukum fisika lokal. "Lihat cara Mochi mendarat?" jelas Bambang pada tembok garasi. "Elegan, efisien, dan selalu tampak sedikit menghakimi. Itulah kunci kemenangan."
+
+Sementara itu, Nyonya Sulastri berlatih dengan cara yang lebih misterius. Beberapa warga mengaku melihatnya melompat-lompat di atap rumahnya pada malam hari, karung serat optiknya berpendar redup seperti kunang-kunang kelebihan kafein. Teori konspirasi merebak: apakah beliau diam-diam menggunakan teknologi antigravitasi pinjaman dari KBPHHS? Atau jangan-jangan beliau adalah agen rahasia dari kota sebelah yang ditugaskan mencuri resep rahasia sambal pecel legendaris Ngawur Jaya?
+
+Di tengah persiapan yang absurd ini, beberapa petugas berseragam abu-abu kusam dari KBPHHS keluar gedung. Mereka tidak membawa stopwatch atau bendera start, melainkan alat-alat aneh yang tampak seperti kombinasi termometer daging dan antena TV rusak. Mereka mengarahkan alat itu ke arah kerumunan, para pembalap, dan terutama ke arah Pak RT Sugeng yang masih berjuang dengan pengeras suaranya. Salah satu petugas mencatat sesuatu di clipboard dengan ekspresi wajah seseorang yang baru saja menyadari bahwa kaus kakinya terbalik sepanjang hari. "Tingkat keabsurdan: 7.8 Skala Richter Absurditas," gumamnya pada rekannya. "Sedikit di atas rata-rata tahun lalu."
+
+## Balapan Dimulai, Rahasia Terkuak
+
+Hari-H tiba. Udara dipenuhi aroma debu jalanan, antusiasme penonton yang moderat, dan bau samar-samar karung goni. Pak RT Sugeng, setelah gagal total mengatur pejalan kaki, akhirnya hanya bisa meniup peluit plastik hadiah dari sereal sarapan sebagai tanda balapan dimulai.
+
+Bambang melesat (atau lebih tepatnya, melompat dengan ritme tak beraturan seperti mesin tik kehabisan pita) dari garis start. Nyonya Sulastri, dengan karung serat optiknya, melompat dengan kecepatan dan keanggunan yang mengejutkan, seolah-olah karungnya benar-benar memiliki semacam dorongan internal. Mereka berdua meliuk-liuk di antara pejalan kaki yang tak acuh. Seorang bapak-bapak nyaris terseruduk karung Bambang karena terlalu fokus membaca koran sambil berjalan. Nyonya Sulastri dengan gesit menghindari troli belanjaan yang didorong seorang nenek dengan kecepatan melebihi batas wajar.
+
+Di tengah hiruk-pikuk inilah, sebuah pengumuman tak terduga datang dari pengeras suara KBPHHS yang tiba-tiba berfungsi normal dengan suara jernih dan berwibawa. "Perhatian," kata suara itu, yang terdengar sangat mirip dengan suara Nyonya Sulastri sebelum disamarkan. "Sebagai bagian dari Uji Kelayakan Tahunan Calon Petugas Penyeberangan Jalan Divisi Koordinasi Kekacauan, kami ingin mengingatkan para peserta bahwa kemampuan menavigasi kerumunan apatis adalah kriteria penilaian utama."
+
+Seluruh penonton terdiam. Pak RT Sugeng menjatuhkan peluitnya. Bambang, di tengah lompatan, hampir kehilangan keseimbangan. Jadi, ini bukan sekadar balapan? Ini adalah tes rekrutmen terselubung dari birokrasi paling absurd di kota?
+
+Nyonya Sulastri, atau siapapun dia sebenarnya, tiba-tiba berhenti melompat sejenak, mengeluarkan notes kecil dari balik karungnya, dan mencatat sesuatu. "Peserta nomor 01, Bambang Purnomo," katanya pada diri sendiri, cukup keras untuk didengar beberapa orang di dekatnya. "Menunjukkan tingkat adaptasi kekacauan yang cukup baik, namun teknik lompatan masih terlalu... puitis."
+
+Bambang, yang otaknya masih mencoba memproses informasi baru ini sambil terus melompat karena momentum, tidak melihat gerobak es cincau yang diparkir sembarangan oleh pedagang yang sedang mencoba menjual cincaunya kepada salah satu petugas KBPHHS. Tabrakan tak terhindarkan. *BRAK!* Gerobak terguling, es cincau muncrat ke udara seperti air mancur gagal, menciptakan lapisan licin di aspal. Kekacauan meningkat sepuluh kali lipat. Pejalan kaki yang tadinya apatis kini panik karena serangan cincau mendadak.
+
+Namun, di tengah kekacauan itu, terjadi keajaiban kecil yang hanya mungkin terjadi di Ngawur Jaya. Tumpahan cincau yang lengket dan licin itu secara tidak sengaja membuat para pejalan kaki terpeleset menjauh dari lintasan Bambang, menciptakan jalur lurus yang mulus menuju garis finis. Bambang, masih setengah bingung dan berlumuran cincau, melompat melewati garis finis sebagai yang pertama.
+
+## Kemenangan Absurd dan Tawaran Birokrasi
+
+Bambang dinyatakan sebagai pemenang, meskipun kemenangannya lebih disebabkan oleh hukum fisika tak terduga dan sifat lengket gula aren daripada keterampilan balap karungnya. Nyonya Sulastri, yang kini sudah melepaskan persona pustakawan pensiunannya dan berdiri tegak sebagai Auditor Senior KBPHHS Divisi Pengujian Lapangan (lengkap dengan lencana yang berkilau lebih terang dari karung serat optiknya), mendekati Bambang.
+
+"Selamat, Tuan Purnomo," katanya datar, sambil membersihkan sedikit cincau dari kacamatanya. "Meskipun metode Anda dalam menciptakan koridor steril melalui intervensi kuliner acak sangat tidak ortodoks dan melanggar setidaknya tiga belas peraturan minor tentang kebersihan fasilitas publik, tingkat improvisasi Anda dalam menghadapi kekacauan spontan sungguh mengesankan. Anda lulus uji kelayakan."
+
+Bambang ditawari posisi bergengsi (menurut standar KBPHHS) sebagai Petugas Junior Penyeberangan Jalan Divisi Koordinasi Kekacauan, dengan tunjangan karung dinas dan asuransi gigi. Namun, setelah merenung sejenak, menatap piala berbentuk karung emas imitasi yang baru saja diserahkan Pak RT Sugeng, Bambang menggeleng. "Terima kasih, Bu Auditor," katanya sopan. "Tapi saya rasa, filosofi lompatan saya lebih murni tanpa terikat target kinerja dan formulir laporan harian. Saya akan tetap menjadi filsuf karung independen."
+
+Nyonya Sulastri hanya mengangkat bahu, mencatat penolakan itu di notes-nya ("Subjek menunjukkan resistensi terhadap struktur birokrasi. Potensi anarkis level rendah. Tetap diawasi."), lalu berjalan kembali ke gedung KBPHHS, karung serat optiknya disampirkan di bahu seperti tas kerja biasa.
+
+Saat kerumunan mulai bubar, masih memperdebatkan apakah cincau yang tumpah tadi bisa diklaim asuransi, Pak RT Sugeng menepuk bahu Bambang. "Hebat, Mbang! Juara lagi!" katanya ceria. Lalu dia membungkuk dan berbisik, "Saran saja untuk tahun depan... coba pakai karung dari benang layangan putus yang disambung-sambung. Katanya sih, lebih ringan dan bisa menangkap angin. Rahasia aerodinamika dari Kakek Buyut saya, dulu dia pembalap egrang antar-kecamatan."
+
+Bambang menatap Pak RT, lalu menatap piala karung emas imitasinya yang sedikit penyok karena insiden cincau. Apakah Pak RT hanya orang tua eksentrik lainnya di kota absurd ini? Atau... apakah dia sebenarnya dalang di balik semua kegilaan ini, seorang master strategi karung yang menyamar sebagai birokrat tingkat terendah? Pertanyaan itu menggantung di udara Ngawur Jaya yang berdebu, sama tak terjawabnya dengan mengapa ada zebra cross di depan kantor KBPHHS.
+
+---
+**Illustration:** "A chaotic and absurd scene on a zebra crossing in front of a bland bureaucratic building (labeled 'KBPHHS'). Bambang, a man in a burlap sack covered slightly in brown goo, is mid-air after colliding with an overturned cincau (grass jelly drink) cart, sending brown liquid and ice flying. Other pedestrians look mildly annoyed or confused, ignoring the race. Nyonya Sulastri, an elderly lady in a slightly glowing fiber-optic sack, leaps gracefully nearby, taking notes in a small pad. The style should be whimsical, colorful, and slightly surreal, capturing the Douglas Adams-esque humor."

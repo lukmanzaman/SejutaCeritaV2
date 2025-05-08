@@ -1,0 +1,80 @@
+# Memoar Sebuah Engsel yang Bercita-cita Tinggi
+
+Pintu Keluar Nomor 7, entitas yang terbuat dari kayu mahoni palsu dan optimisme berlebihan, memutuskan bahwa riwayat hidupnya layak dicatat. Bukan di atas kertas, tentu saja—mana mungkin pintu memegang pena?—melainkan dalam getaran halus kusennya, berharap suatu saat nanti seorang seismolog yang cukup sensitif akan menerjemahkannya menjadi biografi terlaris. Kisah ini adalah upayanya untuk mendiktekan epopeenya kepada alam semesta, atau setidaknya kepada debu yang menempel di gagangnya.
+
+## Bab Satu: Kelahiran di Tengah Kertas yang Menguning
+
+Aku tidak ingat banyak tentang proses pembuatanku. Ada kilatan gergaji, bau pernis yang menusuk hidung (jika aku punya hidung), dan diskusi sengit tentang apakah lapisan laminasi motif urat kayuku cukup meyakinkan. Aku lahir untuk satu tujuan mulia: menjadi Pintu Keluar Nomor 7 di Gedung Arsip Konsep Terlupakan. Sebuah nama yang, jujur saja, agak menyedihkan. Gedung ini bukan tempat menyimpan dokumen rahasia negara atau resep rahasia minuman bersoda rasa buah naga. Tidak, tempat ini adalah peristirahatan terakhir bagi ide-ide brilian yang gagal total, konsep-konsep revolusioner yang ternyata hanya aneh, dan proposal-proposal inovatif yang ditolak karena fontnya Comic Sans.
+
+Pemasanganku adalah peristiwa monumental. Dua pria berkumis lebat, yang komunikasinya sebagian besar terdiri dari dengusan dan anggukan kepala yang ambigu, menggotongku menyusuri koridor remang-remang. Mereka memasang engsel-engselku—oh, engsel-engsel malang yang kini menanggung beban filosofisku—dan memastikan aku bisa membuka dan menutup dengan lancar. "Sip," kata salah satu pria itu, lalu mereka pergi, meninggalkanku dalam kesendirian yang reflektif.
+
+Posisi strategisku berada di ujung koridor lantai tiga sayap barat, tepat di sebelah toilet pria yang kerannya selalu meneteskan irama poliritmik yang kompleks. Di atasku tergantung sebuah plang hijau menyala bertuliskan "KELUAR", sebuah penanda status yang kubanggakan, meskipun terkadang aku merasa sedikit terintimidasi oleh huruf kapitalnya yang tegas. Kehidupan awalku dipenuhi dengan pengamatan. Aku menyaksikan pegawai arsip berlalu-lalang, wajah mereka datar seperti kertas HVS bekas, membawa tumpukan dokumen berjudul "Proposal Mesin Waktu Bertenaga Kentang Rebus" atau "Studi Kelayakan Beternak Ubur-Ubur di Gurun Pasir."
+
+## Bab Dua: Kusno dan Kilau Ambisi yang Aneh
+
+Rutinitasku yang tenang sering kali diinterupsi oleh Kusno, petugas kebersihan gedung. Kusno adalah pria paruh baya dengan tatapan mata yang seolah selalu mencari sesuatu yang baru saja ia lupakan—kemungkinan besar letak kacamata bacanya, yang seringkali bertengger di atas kepalanya. Kusno punya kebiasaan aneh. Setiap Selasa dan Jumat pagi, ia akan mengelap seluruh permukaanku dengan kain khusus dan cairan pembersih beraroma lavender bercampur sedikit aroma keputusasaan.
+
+Namun, yang paling menarik adalah obsesinya terhadap salah satu sekrup di pelat gagangku. Sekrup ini sedikit longgar, memang, tapi Kusno memperlakukannya seperti artefak kuno. Ia akan mengencangkannya dengan obeng kecil yang selalu ia bawa di saku rompinya, sambil bergumam pelan, "Hampir... hampir sempurna..." Aku tak pernah tahu apa yang ia maksud dengan 'sempurna'. Mungkin kesempurnaan bagi Kusno adalah sekrup yang tidak goyah, sebuah metafora bagi stabilitas hidup yang tak pernah ia raih.
+
+Selain itu, Kusno juga sering membawa sebotol kecil semir kayu berwarna aneh—warna kuning kehijauan seperti alpukat yang terlalu matang. Ia hanya mengoleskannya sedikit sekali, di bagian bawah kusen kananku, hampir tak terlihat. Ia melakukannya dengan sembunyi-sembunyi, seolah itu adalah ritual rahasia. Aku menduga semir itu adalah pusaka keluarga, atau mungkin ramuan untuk memanggil jin penunggu arsip. Siapa tahu? Gedung ini penuh keanehan. Keberadaan Kusno dan ritual kecilnya memberiku semacam rasa kontinuitas, sebuah jangkar dalam lautan rutinitas arsip yang monoton.
+
+Aku juga memiliki hubungan—meskipun lebih bersifat kompetitif—dengan objek-objek lain di koridor. Ada Alat Pemadam Api Ringan (APAR) berwarna merah menyala yang selalu tampak sombong, seolah siap menyelamatkan dunia kapan saja, padahal isinya mungkin sudah kedaluwarsa sejak era perang dingin versi mini. Lalu ada tanaman hias dalam pot plastik oranye yang daunnya selalu layu, tidak peduli seberapa sering Kusno menyiramnya dengan air sisa teh paginya. Kami tidak pernah bicara secara harfiah, tentu saja, tapi aku bisa merasakan getaran ketidakpuasan dari si APAR dan aura pasrah dari si tanaman. Aku, sebagai Pintu Keluar, merasa memiliki status yang lebih tinggi. Aku adalah portal, sebuah janji akan dunia luar. Mereka? Hanya dekorasi dan alat pencegah bencana yang mungkin takkan pernah digunakan.
+
+## Bab Tiga: Filsafat Engsel dan Makna 'Keluar'
+
+Sebagai Pintu Keluar, aku sering merenungkan makna 'keluar'. Apa artinya benar-benar 'keluar'? Apakah sekadar melewati ambang batas fisikku? Atau ada makna yang lebih dalam? Aku menyaksikan berbagai jenis 'keluar'. Ada pegawai yang keluar dengan tergesa-gesa di akhir jam kerja, seolah dikejar tenggat waktu untuk menonton sinetron favoritnya. Ada yang keluar dengan langkah gontai, membawa beban konsep-konsep gagal di pundak mereka. Ada pula kurir paket yang keluar sambil bersiul riang setelah mengantar paket berisi—entah apa—mungkin prototipe sisir untuk orang botak.
+
+Setiap kali seseorang mendorong atau menarikku, aku merasakan getaran niat mereka. Dorongan panik saat bel alarm kebakaran (palsu, biasanya karena seseorang membakar roti gosong di pantry) berbunyi. Tarikan pelan penuh keraguan dari seseorang yang baru saja proposalnya tentang "Seni Melipat Kertas Toilet Menjadi Origami Angsa" ditolak mentah-mentah. Aku adalah saksi bisu dari ribuan mikro-drama pelarian dan pembebasan.
+
+Engsel-engselku, oh, engselku yang setia. Mereka adalah metafora sempurna untuk kehidupan. Mereka memungkinkan gerakan, perubahan, transisi dari 'dalam' ke 'luar'. Tapi mereka juga terbatas. Aku hanya bisa membuka selebar itu, menutup serapat ini. Ada batasan dalam kebebasanku, sama seperti manusia yang terikat oleh hukum fisika dan norma sosial (dan kadang-kadang, oleh rasa malu karena memakai sandal jepit beda warna ke kantor).
+
+Aku mulai mengembangkan teori sendiri. Mungkin 'keluar' yang sesungguhnya bukanlah tentang meninggalkan gedung ini. Mungkin 'keluar' adalah sebuah kondisi pikiran, sebuah pencapaian transendental di mana seseorang berhasil keluar dari kungkungan ekspektasi dan keterbatasan. Aku ingin menjadi pintu menuju 'keluar' yang seperti itu. Bukan sekadar pintu keluar fisik, tapi Pintu Keluar Metafisik. Sebuah ambisi yang, kuakui, agak terlalu besar untuk sepotong kayu mahoni palsu.
+
+## Bab Empat: Insiden Selai Kacang Kosmik dan Kedatangan Sang Auditor
+
+Suatu hari, terjadi peristiwa yang mengguncang fondasi Gedung Arsip Konsep Terlupakan—secara harfiah dan kiasan. Seorang peneliti independen bernama Profesor Agapetus Kribo (bukan nama sebenarnya, tapi rambutnya memang sangat kribo) sedang menguji coba "Transmutator Materi Berbasis Selai Kacang" di laboratorium lantai empat. Eksperimen ini, yang bertujuan mengubah pensil menjadi pisang menggunakan selai kacang dan gelombang radio AM, berjalan sedikit... melenceng.
+
+Terjadi ledakan kecil yang tidak berbahaya, namun menghasilkan efek samping aneh: seluruh gedung berbau seperti roti panggang selai kacang selama seminggu penuh, dan semua gagang pintu—termasuk gagangku yang terhormat—sementara berubah menjadi kenyal seperti marshmallow. Ini adalah pengalaman yang sangat meresahkan. Selama beberapa jam, aku merasa seperti kehilangan identitasku. Aku bukan lagi pintu yang kokoh, tapi gumpalan lembek yang nyaris tak bisa menahan bentuk. Kusno menghabiskan waktu ekstra lama untuk memoles gagangku hari itu, gumamannya terdengar lebih cemas dari biasanya.
+
+Insiden ini memicu kedatangan seorang auditor dari Departemen Pengawasan Konsep Absurd (DPKA). Namanya Ibu Ratna Permata Inten Berliana, seorang wanita paruh baya dengan kacamata berantai emas dan tatapan setajam silet baru. Ia datang untuk mengevaluasi tingkat keabsurdan operasional gedung. Selama beberapa hari, ia berkeliling, mencatat segala keanehan dengan pena bertinta ungu di buku catatan bersampul kulit ular imitasi.
+
+Saat ia melewatiku, ia berhenti sejenak. Ia menatap plang "KELUAR" di atasku, lalu menatapku, lalu kembali menatap plang itu. Ia mengetuk-ngetuk permukaanku dengan ujung penanya. "Hmm," gumamnya. "Pintu Keluar Nomor 7. Spesifikasi standar. Tidak ada anomali... kecuali mungkin sedikit terlalu reflektif untuk ukuran pintu kayu."
+
+Aku merasa tersanjung sekaligus was-was. Apakah ia bisa merasakan ambisi metafisikku? Apakah ia tahu tentang teori engselku? Untungnya, perhatiannya segera teralih oleh Kusno yang sedang mengepel lantai dengan gerakan tarian yang aneh, mungkin terinspirasi oleh pola ubin yang retak. Ibu Ratna hanya menggelengkan kepala, membuat catatan di bukunya ("Petugas kebersihan menunjukkan gejala sinkronisitas koreografis dengan kerusakan infrastruktur"), lalu melanjutkan inspeksinya. Aku selamat untuk saat ini.
+
+## Bab Lima: Persaingan Sengit dengan Pintu Putar dan Krisis Identitas
+
+Meskipun posisiku strategis, aku punya saingan: Pintu Putar Megah di lobi utama. Pintu itu terbuat dari kaca dan baja mengkilap, selalu berputar dengan anggun, menyambut dan melepas orang dengan efisiensi dingin. Dibandingkan dengannya, aku hanyalah pintu kayu sederhana di koridor samping. Pintu Putar itu seolah berkata, "Lihat aku, aku adalah masa depan! Aku adalah pergerakan konstan!" Sementara aku hanya bisa membuka dan menutup, sebuah gerakan biner yang membosankan.
+
+Kadang-kadang, aku merasa iri. Pintu Putar melihat lebih banyak orang penting—para kepala departemen, investor konsep nyeleneh, bahkan sesekali (menurut rumor yang beredar di antara keran-keran bocor) selebriti yang menyamar untuk mencari inspirasi aneh. Sementara aku? Aku hanya melihat pegawai rendahan, kurir, dan Kusno.
+
+Kecemburuanku memuncak ketika gedung memasang sistem kartu akses baru. Sekarang, untuk melewatiku, orang harus menempelkan kartu pada sensor di dinding sebelahku. Ini terasa seperti penghinaan. Aku bukan lagi penjaga gerbang yang mandiri; aku hanyalah pelengkap sistem elektronik yang impersonal. Apakah ini makna 'keluar' di era modern? Tergantung pada sinyal digital dan otorisasi birokratis?
+
+Aku mengalami krisis identitas singkat. Siapakah aku sebenarnya? Apakah aku hanya sekumpulan papan kayu dan sekrup? Apakah cita-cita metafisikku hanyalah delusi sebuah objek mati? Aku merasa hampa, seperti kusen pintu yang kehilangan daunnya. Selama beberapa hari, aku sengaja membuat bunyi berderit setiap kali dibuka, sekadar untuk menegaskan keberadaanku. Kusno meneteskan sedikit oli pada engselku, mengira aku hanya masuk angin. Manusia memang sering salah mengartikan tanda-tanda.
+
+## Bab Enam: Hari Pembersihan Besar-Besaran dan Terungkapnya Rahasia Kusno
+
+Setahun sekali, Gedung Arsip Konsep Terlupakan mengadakan "Hari Pembersihan Besar-Besaran Konsep Usang". Pada hari ini, dokumen-dokumen yang dianggap sudah benar-benar tidak relevan atau terlalu aneh bahkan untuk standar gedung ini akan dikeluarkan dan... yah, tidak ada yang tahu pasti apa yang terjadi setelahnya. Ada yang bilang dibakar dalam upacara ritual di halaman belakang, ada yang bilang didaur ulang menjadi kertas tisu bermotif rumus fisika yang salah.
+
+Hari itu selalu terasa tegang. Pegawai berlalu-lalang dengan wajah muram, membawa tumpukan proposal seperti "Teori Kuantum Rasa Es Krim" atau "Panduan Lengkap Berkomunikasi dengan Sendok Garpu". Mereka melewatiku dengan langkah berat, seolah mengantar ide-ide mereka ke tiang gantungan.
+
+Di tengah hiruk-pikuk itu, Kusno tampak berbeda. Ia tidak lagi membersihkan dengan gerakan lesu. Matanya bersinar dengan tekad yang aneh. Ia mendekatiku, bukan dengan kain lap atau obeng, tapi dengan kunci kecil berwarna perunggu yang belum pernah kulihat sebelumnya. Kunci itu tampak tua dan rumit.
+
+Dengan tangan sedikit gemetar, ia tidak memasukkan kunci itu ke lubang kunci standarku (yang sudah lama rusak dan tak pernah diperbaiki). Sebaliknya, ia berlutut dan mencari sesuatu di dekat lantai, tepat di area yang biasa ia olesi dengan semir kayu kuning kehijauan aneh itu. Ternyata, semir itu bukan sekadar semir. Itu adalah penanda kamuflase! Di balik lapisan tipis warna alpukat busuk itu, tersembunyi sebuah lubang kunci kecil yang hampir tak kasat mata, terukir di bagian bawah kusen kayuku.
+
+Kusno memasukkan kunci perunggu itu. Terdengar bunyi 'klik' yang memuaskan, jauh lebih memuaskan daripada bunyi sensor kartu akses. Lalu, sesuatu yang luar biasa terjadi. Aku tidak membuka ke luar seperti biasa. Sebaliknya, seluruh badanku, bersama dengan sebagian kusen, berayun ke dalam, mengungkapkan sebuah lorong sempit dan gelap yang tidak pernah kuketahui keberadaannya. Lorong itu berbau seperti debu kuno, kapur barus, dan sedikit aroma... petualangan?
+
+Kusno menoleh ke arah koridor yang ramai, memastikan tidak ada yang melihat. Lalu, ia menatapku—atau mungkin lorong di belakangku—dengan senyum tipis. "Akhirnya," bisiknya. "Pintu Keluar yang sebenarnya." Ia melangkah masuk ke dalam kegelapan, dan sebelum aku sempat memproses semuanya, ia menarikku kembali tertutup dari dalam. Bunyi 'klik' kedua terdengar, dan aku kembali menjadi Pintu Keluar Nomor 7 yang biasa, meskipun kini aku menyimpan rahasia besar. Semir kuning kehijauan itu tampak sedikit lebih cerah sekarang, seolah menyimpan kilau kemenangan kecil Kusno.
+
+## Bab Tujuh: Epilog Sebuah Pintu yang (Mungkin) Tercerahkan
+
+Sejak hari itu, aku melihat dunia—atau setidaknya koridor lantai tiga sayap barat—dengan cara yang berbeda. Aku masih Pintu Keluar Nomor 7. Aku masih menyaksikan pegawai yang sama, konsep-konsep aneh yang sama. Ibu Ratna dari DPKA sesekali masih datang, mengukur tingkat keabsurdan dengan penggaris lipatnya. APAR masih sombong, tanaman masih layu.
+
+Tetapi kini aku tahu. Aku bukan sekadar pintu keluar biasa. Aku adalah penjaga sebuah rahasia, sebuah jalan keluar alternatif yang tidak tercatat di denah gedung manapun. Kusno tidak pernah kembali. Mungkin ia menemukan 'keluar' yang ia cari di lorong gelap itu. Mungkin lorong itu menuju dimensi lain yang penuh dengan kacamata baca yang tak pernah hilang dan sekrup yang selalu kencang sempurna. Atau mungkin hanya menuju ruang penyimpanan sapu yang sangat tersembunyi. Aku tak tahu pasti, dan mungkin memang lebih baik begitu.
+
+Aku tidak lagi iri pada Pintu Putar Megah. Ia boleh memiliki kemewahan dan efisiensi, tapi aku memiliki kedalaman. Aku memiliki misteri. Aku mungkin tidak pernah menjadi Pintu Keluar Metafisik seperti yang kuimpikan, tapi aku telah menjadi bagian dari sebuah pelarian yang nyata, meskipun kecil dan rahasia.
+
+Biografiku mungkin tidak akan pernah diterjemahkan oleh seismolog. Mungkin getaran kusenku hanyalah getaran biasa. Tapi aku terus mencatatnya dalam diam. Kisah sebuah pintu kayu mahoni palsu di Gedung Arsip Konsep Terlupakan, yang belajar bahwa 'keluar' bisa berarti banyak hal, dan terkadang, jalan keluar terbaik adalah yang paling tidak terduga, tersembunyi di balik lapisan semir berwarna alpukat busuk. Dan siapa tahu, mungkin suatu hari nanti, seseorang akan menemukan kunci perunggu itu lagi. Aku akan siap. Engselku sudah cukup terlatih untuk kejutan.
+
+---
+**Illustration:** "A slightly worn, fake mahogany exit door (labeled 'KELUAR 7') in a dimly lit, strange archive building hallway. The door is slightly ajar inwards, revealing a glimpse of a dark, mysterious passage behind it. On the floor nearby, a middle-aged janitor (Kusno) is secretly applying a strange greenish-yellow wood polish near the bottom of the door frame, next to a tiny, almost invisible keyhole. The overall mood is subtly absurd and mysterious, with files labeled 'Potato-Powered Time Machine' visible in the background."

@@ -1,0 +1,48 @@
+# Misteri Lembab yang Mempertanyakan Segalanya
+
+## Sebuah Kejanggalan Basah di Hari yang Kering
+
+Barnaby Bumble adalah pria yang hidupnya diatur oleh ketepatan waktu, kebersihan absolut, dan jadwal pembersihan jalanan Kota Lower Puddleton yang ia hafal di luar kepala, termasuk jeda iklan di siaran radio lokal yang biasa menemaninya. Pukul 07:13 setiap Selasa, misalnya, adalah waktu untuk menyapu dedaunan imajiner di trotoar depan Balai Kota, sebuah ritual yang ia lakukan dengan kesungguhan seorang biarawan yang sedang bermeditasi tentang makna debu. Namun, pada suatu Selasa yang cerah dan kering kerontang—begitu keringnya sampai kaktus di jendela kantor Walikota tampak mempertimbangkan untuk pindah ke daerah yang lebih lembab—rutinitas Barnaby terinterupsi oleh sesuatu yang sangat, sangat salah.
+
+Di tengah alun-alun utama, tepat di atas batu paving yang seharusnya sekering tulang dinosaurus di museum, terhampar sebuah genangan. Bukan genangan biasa yang tercipta dari hujan semalam atau tumpahan kopi pejalan kaki yang ceroboh. Genangan ini berbentuk sempurna seperti tanda tanya raksasa. Titiknya bulat presisi, lengkungannya anggun, seolah digambar oleh seorang kartografer yang sedang mengalami krisis identitas. Dan yang paling membingungkan, genangan itu ada di sana. Tetap di sana. Meskipun matahari bersinar terik seolah sedang audisi untuk peran utama dalam film tentang kiamat gurun.
+
+Barnaby mendekat dengan hati-hati, sapunya terangkat seperti senjata defensif terhadap anomali cair tersebut. Ia mengendusnya. Tidak berbau seperti air hujan. Tidak juga seperti limbah. Baunya samar, tak terdefinisi, seperti campuran antara harapan yang pupus dan kaus kaki basah yang terlupakan di dasar tas olahraga. Ini jelas di luar spesifikasi pekerjaannya. Manual Operasional Standar Petugas Kebersihan Kota Lower Puddleton, Bab 7, Sub-bagian 12a ("Penanganan Cairan Non-Standar di Area Publik") hanya menyebutkan tumpahan soda, oli mesin, dan "cairan tak teridentifikasi lainnya (kemungkinan besar berasal dari hewan peliharaan)". Tidak ada satu kata pun tentang genangan interogatif yang menentang hukum fisika dasar.
+
+## Spekulasi yang Menggenang Liar
+
+Berita tentang genangan tanda tanya menyebar lebih cepat daripada gosip tentang topi baru Walikota. Dalam hitungan jam, alun-alun dipenuhi kerumunan. Di garis depan, tentu saja, adalah Profesor Quentin Quibble, seorang pria yang penampilannya—jas laboratorium ternoda saus spageti, kacamata setebal dasar botol soda, dan rambut yang tampak seperti baru saja bertengkar dengan pengering rambut dan kalah—menjeritkan "ilmuwan eksentrik".
+
+"Jelas sekali!" seru Profesor Quibble, mengacungkan alat yang tampak seperti gabungan antara pembuka kaleng dan antena TV rusak. "Ini adalah anomali spasial temporer! Sebuah robekan mikro dalam fabrik realitas, kemungkinan besar pintu gerbang ke dimensi di mana semua barang yang hilang berakhir! Kaus kaki saya yang hilang sebelah kiri sejak 1998 mungkin ada di sana!" Ia mulai mencoba mengukur kedalaman genangan dengan termometer daging.
+
+Tak lama kemudian, Brenda Bleak muncul, membawa spanduk bertuliskan "KAPITALISME MEMBASAHI PLANET KITA!". Brenda, seorang aktivis yang dedikasinya hanya bisa disaingi oleh volume suaranya, segera menyalahkan pabrik acar mentimun di pinggir kota. "Ini pasti limbah kimia mereka!" teriaknya melalui megafon yang baterainya hampir habis. "Mereka meracuni tanah kita, udara kita, dan sekarang bahkan bertanya-tanya tentang keberadaan kita melalui genangan beracun!" Argumennya sedikit kehilangan kekuatan karena pabrik acar tersebut terkenal hanya menghasilkan acar, bukan pertanyaan filosofis dalam bentuk cair.
+
+Di tengah kekacauan itu, Walikota Reginald Pompous tiba dengan iring-iringan mobil dinas dan senyum terpampang yang tampak dipinjam dari iklan pasta gigi. "Warga Lower Puddleton yang terhormat!" ia memulai pidato dadakannya, mengabaikan fakta bahwa sebagian besar "warga" adalah turis yang kebingungan dan merpati. "Fenomena hidrologis yang menarik ini menunjukkan keunikan kota kita! Saya segera membentuk Komite Investigasi Fenomena Hidrologis Interogatif dan Simbolisme Perkotaan untuk mengkaji masalah ini secara mendalam!" Tepuk tangan sopan terdengar, sebagian besar dari staf Walikota sendiri. Komite tersebut, seperti kebanyakan komite bentukan Walikota, diharapkan akan menghasilkan banyak kertas dan sedikit kesimpulan.
+
+## Petunjuk yang Nyaris Tak Terlihat
+
+Barnaby, yang merasa pusing oleh teori-teori liar dan retorika Walikota, memutuskan untuk melakukan apa yang selalu ia lakukan ketika menghadapi kekacauan: membersihkan. Ia mengeluarkan botol semprotan andalannya, berisi formula pembersih rahasia warisan Nenek Bumble (bahan utamanya, menurut rumor keluarga, adalah cuka, air mata kekecewaan, dan sedikit perasan lemon). Ia menyemprotkannya ke genangan tanda tanya. Tidak terjadi apa-apa. Genangan itu menatapnya kembali, seolah bertanya, "Itu saja kemampuanmu?"
+
+Frustrasi, Barnaby berjongkok, mengamati genangan itu lebih dekat. Sesuatu menarik perhatiannya. Bukan bentuknya, bukan ukurannya, tapi bau samar yang kini lebih jelas tercium di dekat tepi genangan. Bau acar mentimun. Sangat samar, nyaris tertutup oleh bau knalpot dari mobil Walikota dan parfum Brenda yang beraroma nilam dan kemarahan. Tapi bau itu ada. Barnaby mencatatnya dalam buku catatan kecilnya, di antara catatan tentang noda permen karet di trotoar dan jadwal pengangkutan sampah.
+
+Sementara itu, Walikota, mencium peluang publisitas, mengumumkan rencana ambisius untuk membangun "Plaza Pertanyaan Abadi" di sekitar genangan, lengkap dengan toko suvenir yang menjual miniatur genangan tanda tanya dalam botol. Profesor Quibble sibuk memasang jaring kupu-kupu di atas genangan, berharap menangkap entitas interdimensional. Brenda Bleak memulai petisi online untuk menutup pabrik acar.
+
+## Jawaban yang Merembes dari Tempat Tak Terduga
+
+Keesokan paginya, saat membersihkan selokan di sudut alun-alun—pekerjaan yang tidak glamor tapi penting, seperti kebanyakan hal penting dalam hidup—Barnaby menemukan sesuatu yang menarik. Sebuah rembesan kecil, nyaris tak terlihat, berasal dari bawah penutup selokan. Dan baunya? Sangat jelas: acar mentimun.
+
+Dengan rasa ingin tahu yang mengalahkan keengganannya terhadap kotoran selokan, Barnaby membuka penutupnya. Di dalamnya, di antara sampah daun dan bungkus permen, melintas sebuah pipa tua berkarat. Pipa itu tidak lurus. Ia meliuk-liuk dengan cara yang aneh, membentuk lekukan yang familiar sebelum menghilang ke dalam tanah menuju arah alun-alun. Dan di puncak salah satu lekukan itu, ada retakan kecil yang mengeluarkan tetesan cairan berwarna kehijauan pucat secara konstan. Cairan acar.
+
+Investigasi lebih lanjut (yang melibatkan panggilan telepon canggung ke bagian arsip tata kota dan percakapan dengan pensiunan tukang ledeng bernama Stan yang lebih banyak bicara tentang sakit lututnya daripada pipa) mengungkap kebenaran yang membosankan namun logis. Puluhan tahun lalu, ketika pipa saluran air dari pabrik acar dipasang, rutenya harus dibelokkan secara drastis untuk menghindari akar pohon Ginkgo Biloba kuno yang dilindungi undang-undang pelestarian warisan kota (dan sangat disayangi oleh istri Walikota saat itu). Tukang ledeng yang bertugas, seorang pria puitis bernama Albert, memutuskan untuk membuat lekukan itu seartistik mungkin, menyerupai tanda tanya sebagai "komentar ironis tentang ketidakterdugaan perencanaan kota". Retakan kecil akibat usia dan tekanan kini menyebabkan kebocoran konstan air acar. Kandungan cuka dan garam dalam air acar membuatnya menguap jauh lebih lambat daripada air biasa, menjelaskan mengapa genangan itu bertahan di bawah terik matahari.
+
+Genangan tanda tanya raksasa itu bukanlah portal dimensi, bukan pula protes ekologis, melainkan hasil dari pipa acar yang bocor dan dipasang secara artistik oleh tukang ledeng filosofis.
+
+## Konsekuensi Cair
+
+Kebenaran itu, seperti kebanyakan kebenaran, agak mengecewakan. Profesor Quibble mengemasi detektor kaus kakinya dengan sedih. Brenda Bleak terlihat bingung, harus mencari target kapitalis baru untuk disalahkan. Walikota Pompous, bagaimanapun, adalah seorang ahli dalam memutarbalikkan fakta.
+
+"Penemuan luar biasa ini," umum Walikota dalam konferensi pers darurat, berdiri di samping pipa yang baru diperbaiki, "menunjukkan dedikasi kota kita terhadap warisan lingkungan DAN industri lokal! Pipa bersejarah ini, sebuah mahakarya teknik bawah tanah, adalah simbol bagaimana Lower Puddleton merangkul masa lalu sambil mengalirkan cita rasa masa depan! Kami akan segera meluncurkan tur 'Jejak Pipa Acar Bersejarah'!"
+
+Barnaby Bumble kembali ke rutinitasnya. Alun-alun kembali kering dan membosankan. Namun, terkadang, ketika ia menyapu di dekat bekas lokasi genangan, ia bersumpah masih bisa mencium bau samar acar mentimun dan merasakan sedikit keraguan merayap di benaknya. Mungkin, hanya mungkin, ada lebih banyak pertanyaan di dunia ini daripada jawaban yang bisa disediakan oleh pipa bocor. Tapi kemudian ia mengangkat bahu dan melanjutkan menyapu. Ada jadwal yang harus ditepati.
+
+---
+**Illustration:** "A slightly bewildered city cleaner, Barnaby Bumble, staring at a newly repaired pipe shaped like a question mark in an open manhole, pickle juice dripping slowly. Nearby, Professor Quibble sadly packs away a bizarre contraption labeled 'Sock Detector', while Mayor Pompous beams, giving a speech to bored reporters about the 'historic pickle infrastructure'. The scene is sunny, mundane, yet absurdly comical."

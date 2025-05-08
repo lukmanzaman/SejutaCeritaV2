@@ -1,0 +1,46 @@
+# Burung Besi Berjemur Di Bawah Surya
+
+## Tentang Ambisi, Bulu Sintetis, dan Voltase yang Berlebihan
+
+Profesor Alistair Bumbleworth bukanlah tipe orang yang puas dengan sekadar mengganti bola lampu hemat energi. Tidak, ambisi Alistair terbang jauh lebih tinggi, tepatnya setinggi burung yang tidak bisa terbang dan sudah lama mengucapkan selamat tinggal pada panggung evolusi. Di laboratoriumnya yang sesak—sebuah ruangan yang lebih mirip hasil persilangan antara toko barang antik yang meledak dan kandang hamster raksasa—Alistair sedang mengerjakan proyek yang akan membuat sejarah (atau setidaknya membuat beberapa pejabat kota menggaruk-garuk kepala). Proyek itu adalah: Dodo Bertenaga Surya.
+
+Mengapa Dodo? Pertanyaan bagus. Alistair akan menjawab dengan semangat berkobar, "Karena Dodo adalah simbol tragis dari kecerobohan manusia! Dan tenaga surya adalah simbol harapan kita! Menggabungkannya adalah... puitis! Dan sedikit gila, tentu saja, tapi di situlah letak kesenangannya!" Rekan-rekannya di universitas (yang dengan sopan menempatkan kantor Alistair di sayap gedung yang paling jarang dikunjungi, dekat tempat sampah daur ulang) hanya mengangguk perlahan, lalu buru-buru mencari alasan untuk memeriksa email mereka.
+
+Dodo ciptaan Alistair, yang diberi nama sementara "Project Lazarus Bersayap tapi Tak Terbang" (nama yang jelas butuh revisi), bukanlah hasil kloning ajaib. Ia adalah mahakarya mekanik. Kerangka titanium ringan dibalut bulu sintetis hypoallergenic (penting, kata Alistair, kalau-kalau ada turis alergi dari masa depan yang datang berkunjung). Dan yang paling krusial, punggungnya dilapisi panel surya fleksibel generasi terbaru, sebuah teknologi yang begitu canggih hingga manualnya masih dalam tahap beta dan ditulis dalam bahasa yang tampaknya campuran antara Swahili teknis dan lirik lagu pop Skandinavia.
+
+## Debut Burung yang Bergantung pada Cuaca
+
+Hari peluncuran tiba, yang kebetulan bertepatan dengan hari yang cerah luar biasa—sesuatu yang jarang terjadi di kota pesisir tempat Alistair tinggal, di mana cuaca biasanya lebih memilih nuansa abu-abu yang muram. Dengan upacara khidmat yang hanya dihadiri oleh dirinya sendiri dan seekor kecoa yang kebetulan lewat, Alistair menempatkan Dodo mekaniknya (yang kini dipanggil "Sunny") di bawah sorotan matahari langsung.
+
+Panel surya di punggung Sunny berdengung pelan, seperti sekumpulan lebah yang sedang bermeditasi. Lalu, dengan sentakan kaku yang mengingatkan pada tarian robot tahun 80-an, Sunny mulai bergerak. Kepalanya terangkat, matanya yang terbuat dari LED biru berkedip hidup. Ia mengambil langkah tentatif, lalu satu lagi. Kemudian, ia mulai mematuk-matuk lantai beton laboratorium dengan ritme yang aneh dan tak terduga.
+
+"Hidup! Dia hidup!" seru Alistair, kegirangan seperti anak kecil yang baru diberi mainan yang bisa meledak (secara metaforis, semoga saja). Sunny, tampaknya tidak terkesan dengan drama penciptanya, terus mematuk lantai, seolah mencari bug dalam programnya sendiri atau mungkin hanya mencoba meniru perilaku Dodo asli berdasarkan data ensiklopedia yang agak terbatas yang diunduh Alistair dari situs web yang meragukan.
+
+Namun, kesenangan awal segera berganti menjadi kebingungan ringan. Ketika matahari mencapai puncaknya, panel surya Sunny bekerja terlalu efisien. Energi yang melimpah membuat Dodo mekanik itu bergerak dengan kecepatan yang mengkhawatirkan. Ia berlari berputar-putar di laboratorium, menabrak tumpukan jurnal ilmiah, menjatuhkan gelas kimia berisi cairan berwarna ungu yang berbau seperti kaus kaki basah, dan sesekali berhenti untuk mematuk benda apa saja yang berkilau—kunci Inggris, gagang pintu, bahkan kancing logam di jas lab Alistair yang sudah usang. "Agak... terlalu bersemangat, ya?" gumam Alistair, sambil menghindar dari serbuan patukan Sunny yang kini lebih mirip mesin jahit lepas kendali.
+
+Sebaliknya, ketika awan kelabu yang akrab mulai menutupi matahari, Sunny melambat secara drastis. Gerakannya menjadi semakin kaku, hingga akhirnya ia berhenti total di tengah ruangan, membeku dalam pose aneh dengan satu kaki terangkat, seolah sedang mempertimbangkan langkah evolusi berikutnya (atau mungkin hanya kehabisan baterai). Hari itu, seorang petugas pengantar paket yang datang membawa kiriman sekrup langka, mengira Sunny adalah patung seni modern yang sangat buruk dan dengan sopan meletakkan paket di atas kepalanya.
+
+## Dilema Birokrasi dan Invasi Camar Cemburu
+
+Berita tentang Dodo bertenaga surya Alistair entah bagaimana sampai ke telinga dewan kota, kemungkinan melalui keluhan tetangga tentang "patung burung aneh yang kadang-kadang bergerak sendiri dan mencoba memakan sendok garpu jemuran". Seorang inspektur dari Departemen Konservasi Spesies Buatan dan Manajemen Energi Terbarukan (DKSBMENT), sebuah badan yang baru dibentuk dan belum sepenuhnya yakin apa tugasnya, dikirim untuk menyelidiki.
+
+Inspektur itu, seorang pria bernama Norman Pince-Nez yang wajahnya tampak dipahat dari rasa skeptis, tiba dengan membawa clipboard dan serangkaian pertanyaan yang membingungkan. "Jadi, Profesor," kata Norman, menyesuaikan kacamatanya, "apakah entitas ini diklasifikasikan sebagai fauna mekanis, instalasi energi terbarukan bergerak, atau... hiasan taman yang terlalu ambisius?"
+
+Percakapan berikutnya adalah labirin birokrasi yang absurd. Mereka memperdebatkan apakah Sunny memerlukan izin unggas, sertifikat kelayakan energi, atau mungkin label peringatan "Jangan disentuh saat matahari terik". Norman tampak semakin bingung ketika Alistair menjelaskan bahwa Sunny hanya aktif selama jam-jam tertentu dan perilakunya yang tidak menentu adalah "fitur, bukan bug".
+
+Sementara Alistair sibuk berdebat tentang formulir mana yang harus diisi (formulir 7B untuk 'Robot Fauna Eksperimental' atau 12C untuk 'Perangkat Fotovoltaik dengan Kecenderungan Mematuk'), masalah baru muncul. Benda-benda berkilau di sekitar laboratorium mulai menghilang secara misterius. Bukan hanya kunci pas atau kancing, tapi juga tutup botol soda, koin receh yang jatuh, bahkan bingkai kacamata cadangan Alistair.
+
+Awalnya, Alistair mencurigai Sunny, mungkin ada sub-rutin pengumpul barang rongsokan yang tidak sengaja teraktifkan. Namun, pengamatan cermat (dibantu oleh kamera pengintai murah yang gambarnya lebih mirip lukisan impresionis buram) mengungkapkan pelaku sebenarnya: sekawanan burung camar lokal. Camar-camar ini, yang biasanya puas mencuri kentang goreng dari turis di dermaga, tampaknya sangat terganggu oleh kilauan panel surya di punggung Sunny. Mungkin mereka menganggapnya sebagai burung baru yang sombong dan pamer, atau mungkin mereka hanya sangat menyukai benda berkilau dan melihat Sunny sebagai pesaing berat dalam bisnis pengumpulan harta karun urban.
+
+Panel surya super canggih itu, dengan lapisan "anti-reflektif" yang ironisnya sangat menarik perhatian di bawah sudut cahaya tertentu, telah memicu perang teritorial antara Dodo mekanis dan preman bersayap lokal. Setiap kali matahari bersinar, camar-camar itu akan menukik, mencoba mencuri kilauan dari punggung Sunny, sementara Sunny, dalam kondisi kelebihan energi, akan balas mematuk dengan kecepatan panik. Pemandangan itu seperti pertarungan udara antara mesin jahit yang marah dan sekelompok pencuri ulung yang bersenjatakan paruh.
+
+## Epilog yang Kurang Memuaskan tapi Sesuai Kenyataan
+
+Alistair mencoba segalanya. Ia memasang patung burung hantu palsu (camar-camar menggunakannya sebagai tempat bertengger untuk mengintai Sunny dengan lebih baik). Ia mencoba menyemprot Sunny dengan lapisan cat matte (ini efektif mengusir camar, tapi juga membuat Sunny tidak bisa mengisi daya). Ia bahkan mencoba menawarkan ikan segar kepada camar-camar sebagai perjanjian damai (mereka mengambil ikan itu, lalu kembali mencoba mencuri panel surya).
+
+Akhirnya, dengan bahu terkulai dan semangat yang terkuras seperti baterai Sunny di hari mendung, Alistair menyerah. Proyek Lazarus Bersayap tapi Tak Terbang secara resmi ditangguhkan. Sunny dipindahkan ke sudut halaman belakang yang terlupakan, di mana ia menghabiskan hari-harinya sebagai patung burung yang sangat aneh saat mendung, dan menjadi sasaran kekesalan burung camar saat cerah. Kadang-kadang, jika posisi matahari tepat, ia akan bergerak sedikit, cukup untuk membuat tukang pos yang baru melompat kaget.
+
+Profesor Alistair Bumbleworth, sementara itu, sudah beralih ke proyek baru: mengembangkan sistem penyiram tanaman otomatis yang ditenagai oleh perbedaan suhu antara kaus kaki bersih dan kotor. Karena, seperti yang selalu dikatakannya, kemajuan tidak pernah berhenti, ia hanya mengambil jalan memutar yang sangat, sangat aneh.
+
+---
+**Illustration:** "A bewildered-looking mechanical Dodo bird covered in slightly mismatched synthetic feathers stands awkwardly in a cluttered laboratory. Solar panels cover its back, gleaming brightly under a single sunbeam, attracting a gang of aggressive-looking cartoon seagulls swooping down with mischievous intent. In the background, a frazzled professor in a stained lab coat gestures wildly at a bureaucratic inspector holding a clipboard with an utterly confused expression. The overall style is whimsical and slightly chaotic."

@@ -1,0 +1,52 @@
+# Kompetisi Penjilidan Ekstrem Roda Empat
+
+## Tentang Agil dan Kursi Kesayangannya
+
+Agil Seratpustaka bukanlah pustakawan biasa, sebuah fakta yang sering ia gumamkan sendiri saat menyortir kartu katalog yang bahkan komputernya pun sudah lupa cara membacanya. Perpustakaan Munisipal Barat Daya, tempat Agil mendedikasikan sebagian besar hidupnya dan sebagian kecil kewarasannya, lebih mirip gudang arsip yang terlalu ambisius daripada pusat literasi. Rak-raknya menjulang seperti tebing kapur yang mengancam longsor buku-buku filsafat obskur dan novel roman picisan yang sampulnya sudah menyerah pada gravitasi.
+
+Dan di tengah labirin kertas inilah Agil berkuasa, bukan dari singgasana kayu jati, melainkan dari "Kilat Kertas"—kursi roda kesayangannya. Perlu dicatat, Agil tidak *membutuhkan* kursi roda dalam artian medis konvensional. Kakinya berfungsi sempurna, terbukti dari kemampuannya menendang mesin fotokopi yang rewel hingga kembali patuh setiap Selasa ketiga. Ia menggunakan Kilat Kertas murni demi efisiensi—dan, jika boleh jujur, sedikit gaya. Lantai perpustakaan yang dipoles lilin lebah secara berlebihan membuatnya ideal untuk manuver kecepatan tinggi di antara rak fiksi ilmiah dan biografi politisi yang terlupakan.
+
+Namun, Kilat Kertas lebih dari sekadar alat transportasi. Ia adalah mahakarya rekayasa pribadi Agil, sebuah perpaduan antara kebutuhan mobilitas dan obsesi terbesarnya: penjilidan buku. Di bawah dudukannya tersembunyi kompartemen untuk lem tulang kelinci (yang baunya mengingatkan pada kekecewaan masa remaja), di sandaran lengannya terpasang penjepit presisi mini untuk menahan halaman, dan salah satu rodanya, jika diputar dengan sudut tertentu, akan mengeluarkan benang linen dengan ketebalan yang sempurna. "Ini bukan sekadar kursi roda," Agil pernah menjelaskan pada seorang pengunjung yang tampak bingung, "Ini adalah stasiun kerja penjilidan bergerak. Sebuah simfoni ergonomi dan perekat." Pengunjung itu hanya mengangguk pelan dan segera meminjam buku tentang cara pindah kota.
+
+Obsesi penjilidan Agil mencapai puncaknya setahun sekali, menjelang acara paling bergengsi di kalender sosial Perpustakaan Munisipal Barat Daya (sebuah kalender yang, ironisnya, dijilid dengan buruk menggunakan staples biasa): Kejuaraan Penjilidan Sinkronis Beroda Tingkat Munisipal. Sebuah ajang di mana kecepatan, ketelitian menjilid, dan keanggunan manuver kursi roda dinilai dengan sistem poin yang membingungkan bahkan bagi penciptanya sendiri (yang, menurut rumor, pensiun dini karena stres memikirkan algoritma penilaian).
+
+## Ancaman Sutra Luncur dan Misteri Staples Emas
+
+Tahun ini, bagaimanapun, awan kelabu (atau mungkin hanya debu buku yang sangat tebal) menggantung di atas persiapan Agil. Seorang penantang baru telah muncul: Seraphina Jahitrapuh. Nama belakangnya saja sudah cukup membuat Agil bergidik. Seraphina adalah sosok misterius yang baru sebulan bekerja di bagian arsip mikrofilm, divisi yang dianggap sebagai Siberia-nya perpustakaan. Ia jarang bicara, lebih sering berkomunikasi melalui desahan halus dan tatapan tajam ke arah buku-buku yang penjilidannya longgar.
+
+Yang lebih mengkhawatirkan adalah kursi roda Seraphina, sebuah mesin krom mengkilap yang disebutnya "Sutra Luncur". Berbeda dengan Kilat Kertas yang fungsional namun agak kasar, Sutra Luncur bergerak nyaris tanpa suara, rodanya berputar dengan keanggunan balerina, dan—ini yang paling membuat Agil resah—dilengkapi dengan sistem penjilidan laser mini. *Laser!* Teknologi macam apa itu untuk seni penjilidan tradisional? Rasanya seperti membawa senapan mesin ke duel pedang.
+
+"Teknologi tidak akan pernah menggantikan sentuhan tangan pengrajin," gerutu Agil sambil mengoleskan lem tulang kelinci ke punggung sebuah kamus usang. "Dan bau lem asli. Laser tidak punya bau!" Narator ini, tentu saja, setuju sepenuhnya. Bau lem adalah separuh dari pengalaman penjilidan, seperti bau klorin di kolam renang atau bau keputusasaan di kantor pajak.
+
+Di tengah kegelisahan menghadapi Seraphina, masalah lain muncul. Staples emas legendaris perpustakaan—sebuah artefak yang konon pernah digunakan untuk menjilid draf pertama konstitusi lokal (sebuah klaim yang sangat diragukan, mengingat konstitusi itu ditulis jauh sebelum staples ditemukan)—telah hilang dari kotak beludrunya di ruang Kepala Perpustakaan. Kecurigaan segera tertuju ke mana-mana. Mungkinkah ini sabotase oleh Seraphina? Atau ulah hantu pustakawan sebelumnya yang tidak puas dengan sistem katalogisasi baru? Atau mungkin—dan ini teori favorit petugas kebersihan—staples itu hanya terselip di antara bantalan sofa di ruang istirahat. Ini menjadi umpan palsu yang sempurna, mengalihkan perhatian dari persiapan kompetisi yang sesungguhnya.
+
+## Balada Getah Pohon Bisbol
+
+Setiap Kejuaraan Penjilidan Sinkronis Beroda membutuhkan sebuah *pièce de résistance*, sebuah mahakarya penjilidan yang dibuat selama kompetisi berlangsung. Tahun ini, tantangannya adalah menjilid edisi langka "Panduan Lengkap Perawatan Pohon Bisbol Fiktif", sebuah buku yang tebalnya menyaingi ego penulisnya dan dicetak di atas kertas yang terbuat dari serat bambu yang direndam dalam air mata unicorn (atau setidaknya begitulah deskripsi katalognya).
+
+Bahan penjilidan yang dibutuhkan pun tidak kalah eksotis. Agil menghabiskan seminggu penuh berkeliling kota dengan Kilat Kertasnya, mencari kulit dari sapi yang hanya diberi makan rumput sintetis daur ulang (untuk kelenturan ekstra, katanya) dan lem khusus yang hanya bisa diekstrak dari getah Pohon Bisbol itu sendiri—sebuah pohon yang, ironisnya, hanya tumbuh di taman belakang rumah pensiunan wasit bisbol yang sangat pemarah.
+
+Misi mendapatkan getah itu melibatkan manuver kursi roda yang rumit melintasi halaman penuh patung kurcaci taman, negosiasi alot dengan si pensiunan wasit (yang lebih tertarik membahas aturan *infield fly rule* daripada getah pohon), dan akhirnya, pelarian cepat saat anjing chihuahua si wasit memutuskan bahwa roda Kilat Kertas terlihat sangat menarik untuk digigit. Agil berhasil mendapatkan cukup getah, meski harus mengorbankan salah satu penutup roda dekoratifnya. "Pengorbanan demi seni," gumamnya, sambil membersihkan liur chihuahua dari lengannya.
+
+Seraphina, di sisi lain, tampak mendapatkan bahan-bahannya dengan mudah. Ia terlihat meluncur mulus keluar dari toko kerajinan mewah dengan bungkusan sutra dan, entah bagaimana, berhasil meyakinkan kurator museum lokal untuk meminjamkan sehelai perkamen abad pertengahan. Agil hanya bisa mendengus. "Pasti pakai koneksi mikrofilmnya," pikirnya getir.
+
+## Hari H Kejuaraan yang Tak Terhindarkan
+
+Hari kompetisi tiba, diiringi gerimis muram yang cocok dengan suasana tegang di Aula Serbaguna Perpustakaan. Penontonnya sedikit—terdiri dari beberapa pensiunan yang salah mengira ini acara bingo, Kepala Perpustakaan yang tampak bosan, dan petugas kebersihan yang bertaruh untuk Agil.
+
+Kompetisi dimulai. Agil dan Seraphina, di atas Kilat Kertas dan Sutra Luncur, meluncur anggun (atau, dalam kasus Agil, agak terhuyung-huyung) di sekitar meja kerja mereka. Babak pertama: "Penjilidan Cepat Novel Tipis Sambil Mundur". Agil hampir menabrak rak majalah lama, tapi berhasil menyelesaikan jilidannya tepat waktu, meskipun sedikit miring. Seraphina, dengan lasernya, selesai dalam separuh waktu, menghasilkan jilidan yang sempurna namun, menurut Agil, "tidak punya jiwa".
+
+Babak kedua: "Manuver Artistik Mengelilingi Tumpukan Ensiklopedia Sambil Memasang Sampul Keras". Di sinilah Kilat Kertas seharusnya bersinar. Agil melakukan putaran 360 derajat yang mengesankan, lem muncrat sedikit ke arah juri, tapi sampulnya terpasang kuat. Sutra Luncur milik Seraphina bergerak seperti hantu, lasernya menyegel sampul tanpa cela.
+
+Puncak acara: menjilid "Panduan Lengkap Perawatan Pohon Bisbol Fiktif". Di tengah konsentrasi tinggi, saat Agil sedang mengencangkan benang linen terakhir dengan alat khusus di kursi rodanya, sesuatu berkilauan di mekanisme roda. Itu dia! Staples emas yang hilang! Rupanya, saat Agil memodifikasi Kilat Kertas terakhir kali, staples itu secara tidak sengaja (atau mungkin sengaja, siapa yang bisa benar-benar tahu isi pikiran seorang jenius penjilidan yang sedikit eksentrik?) terpasang sebagai bagian dari sistem penegang benang.
+
+Para juri terkesiap. Kepala Perpustakaan terbangun. Petugas kebersihan bersorak pelan. Apakah ini pelanggaran? Penggunaan artefak perpustakaan tanpa izin? Ataukah ini justru puncak inovasi penjilidan beroda?
+
+## Sebuah Epilog yang Dijilid Seadanya
+
+Keputusan juri, seperti biasa, membingungkan. Seraphina memenangkan penghargaan untuk "Efisiensi Teknis dan Keheningan Operasional". Agil, secara mengejutkan, dianugerahi penghargaan baru: "Inovasi Tak Terduga dalam Penggunaan Alat Tulis Bersejarah". Staples emas itu dikembalikan ke tempatnya (dengan sedikit penyok), dan Agil mendapatkan piala kecil berbentuk buku terbuka yang terbuat dari aluminium foil.
+
+Malam itu, Agil duduk di perpustakaan yang sunyi, Kilat Kertas terparkir di sampingnya. Ia memandangi piala aluminium foilnya, lalu ke arah "Panduan Lengkap Perawatan Pohon Bisbol Fiktif" yang berhasil dijilidnya (meski sedikit ternoda getah dan liur chihuahua). Apakah kemenangan itu penting? Apakah kompetisi absurd ini punya makna? Mungkin tidak. Tapi setidaknya, ia punya cerita baru untuk dijilid. Ia meraih selembar kertas kosong, mengoleskan lem tulang kelinci, dan mulai menulis bab pertama: "Kompetisi Penjilidan Ekstrem Roda Empat". Penjilidannya mungkin akan sedikit miring, tapi yang pasti, akan penuh dengan jiwa—dan bau lem yang khas.
+
+---
+**Illustration:** "An eccentric librarian with wild hair, gleefully racing in a heavily modified wheelchair ('Kilat Kertas') equipped with bizarre bookbinding tools (glue dispenser, clamps, thread spool on wheel). He's maneuvering frantically around tall, leaning bookshelves in a dusty library during a absurd competition. Another competitor on a sleek, chrome wheelchair ('Sutra Luncur') with a tiny laser is visible in the background, looking unimpressed. A single golden staple is visibly, absurdly integrated into the mechanism of the main character's wheelchair wheel. The style should be whimsical, slightly chaotic, reminiscent of Quentin Blake illustrations but with more detailed mechanical absurdity."

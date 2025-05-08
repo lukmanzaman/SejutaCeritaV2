@@ -1,0 +1,48 @@
+# Algoritma Letupan Kosmik
+
+## Prolog Mengenai Ketidakpastian Piroteknik dan Penyimpanan Data Portabel
+
+Adalah sebuah fakta yang diakui secara universal, meskipun jarang diucapkan di pesta koktail atau pertemuan dewan direksi, bahwa kembang api adalah perwujudan fisika kuantum yang paling meriah. Satu saat mereka adalah bubuk mesiu yang padat dan membosankan dalam tabung kardus, saat berikutnya mereka adalah ledakan warna-warni yang memukau di langit malam, hanya untuk menghilang menjadi asap dan penyesalan samar keesokan paginya. Ketidakpastian ini, prinsip Heisenberg versi perayaan, selalu membuat Burhan terpesona. Burhan bukanlah orang biasa; dia adalah pensiunan insinyur propulsi roket yang kini mendedikasikan masa tuanya untuk seni piroteknik rumahan yang, terus terang saja, sedikit berlebihan untuk standar kompleks perumahan Griya Asri Tentram Sentosa.
+
+Tahun ini, Burhan bertekad melampaui dirinya sendiri. Bukan sekadar ledakan acak yang memekakkan telinga dan membuat anjing-anjing tetangga menyalak histeris. Tidak. Burhan merancang sebuah "Simfoni Piroteknik Terkoreografi", sebuah balet ledakan yang diatur oleh algoritma kompleks yang ia tulis sendiri selama enam bulan terakhir, di sela-sela menonton ulang dokumenter pendaratan di bulan dan mengeluhkan kualitas teh celup di pasaran. Algoritma mahakarya ini—yang ia yakini akan merevolusi cara manusia memandang ledakan terkontrol—tersimpan aman di dalam sebuah benda kecil yang sangat vital: sebuah flash disk berwarna *fuschia* yang menyilaukan. Mengapa *fuschia*? Karena, menurut logika Burhan yang kadang berbelok tajam tanpa lampu sein, warna mencolok akan membuatnya lebih sulit hilang. Ironisnya, logika ini akan segera diuji dengan cara yang paling tidak terduga.
+
+## Misteri Menghilangnya Benda Berwarna Fuschia yang Amat Penting
+
+Malam tahun baru semakin dekat, hanya beberapa jam lagi menuju momen peluncuran mahakarya Burhan. Bengkel kerjanya—yang dulunya garasi—dipenuhi aroma belerang, ozon dari komputer tuanya yang bekerja keras, dan sedikit aroma minyak kayu putih karena Burhan percaya itu menangkal radiasi monitor CRT (keyakinan yang tidak didukung oleh sains mana pun, tetapi Burhan teguh pendirian). Di tengah kekacauan terorganisir itu, Burhan menyadari sebuah kengerian eksistensial skala mikro: flash disk *fuschia* itu lenyap.
+
+Panik mulai menjalari pembuluh darahnya seperti arus listrik statis dari karpet wol murah. Dia membongkar tumpukan diagram sirkuit yang tampak seperti sarang burung pipit logam, memeriksa kantong-kantong kemeja flanelnya (yang ternyata berisi tiga jenis baut berbeda dan sebungkus permen jahe kedaluwarsa), bahkan mengintip ke dalam pot tanaman lidah mertua yang tampak mencurigakan di sudut ruangan. Nihil.
+
+Kecurigaan pertamanya jatuh pada Agnes, tetangga sebelah rumahnya. Agnes adalah seorang pustakawan paruh baya yang hidupnya diatur oleh sistem desimal Dewey dan ketidakpercayaan mendalam pada segala sesuatu yang meledak tanpa izin resmi dari setidaknya tiga lembaga pemerintah. Setiap kali Burhan menguji coba prototipe roket air mini atau kembang api eksperimental, Agnes akan muncul di pagar batas dengan tatapan setajam pisau bedah dan sebuah buku catatan kecil, kemungkinan besar mencatat pelanggaran kebisingan untuk dilaporkan ke ketua RT. Mungkinkah Agnes menyabotase proyeknya? Mencuri flash disk itu demi kedamaian dan ketertiban kompleks? Burhan menggeleng. Terlalu melodramatis, bahkan untuk Agnes.
+
+Lalu ada si tersangka berbulu: seekor tupai gempal yang sering terlihat berlarian di kabel listrik di atas rumahnya. Burhan pernah memergoki tupai itu mencoba mengubur kacang di pot bunga azaleanya. Mungkinkah makhluk pengerat itu tertarik pada kilauan *fuschia* dan membawanya kabur ke sarangnya di pohon mangga? Burhan mencoba memanggil tupai itu dengan siulan berfrekuensi tinggi yang ia pelajari dari film mata-mata lama, tetapi tupai itu hanya menatapnya dengan pandangan kosong sebelum kembali menggerogoti kabel (yang mungkin menjelaskan mengapa koneksi internet Burhan sering putus).
+
+"Mungkin," gumam Burhan pada komputernya yang berdengung, "ini adalah konspirasi tingkat kelurahan. Mereka tidak ingin aku mengungkap keindahan sejati dari ledakan terkontrol! Mereka ingin kita tetap terjebak dalam paradigma kembang api murahan yang membosankan!" Komputernya, yang dengan penuh kasih sayang ia beri nama "Si Cerdas" (meskipun kemampuannya lebih setara dengan kalkulator yang sedikit mabuk), hanya menampilkan pesan error samar tentang *'Inkonsistensi Data Piroteknik Tak Terduga'*. Ini tidak membantu sama sekali.
+
+Sebagai narator kisah ini (dan protagonis yang agak bias), saya, Burhan, harus menekankan betapa vitalnya algoritma dalam flash disk itu. Itu bukan sekadar urutan 'merah-meledak-hijau-meledak-biru-diam'. Tidak! Itu adalah jalinan kompleks dari persamaan diferensial parsial yang memperhitungkan hambatan udara, kelembaban relatif, fase bulan (Burhan bersikeras ini penting), dan bahkan kemungkinan fluktuasi medan magnet bumi lokal. Hasilnya seharusnya adalah sebuah pertunjukan cahaya dan suara yang harmonis, yang mampu membuat penonton merenungkan tempat mereka di alam semesta, atau setidaknya, membuat mereka berkata, "Wow, keren juga ya."
+
+## Ledakan yang Tidak Sesuai Spesifikasi dan Sebuah Pengakuan Mengejutkan
+
+Waktu terus berjalan tanpa ampun, seperti petugas pajak yang mengejar target akhir tahun. Hitungan mundur menuju tengah malam dimulai. Burhan, dengan hati seberat batu bata dan semangat serendah harga saham perusahaan dot-com yang gagal, terpaksa beralih ke Rencana B: algoritma cadangan. Algoritma ini ia buat bertahun-tahun lalu, sebuah urutan sederhana yang ia anggap "primitif" dan "tidak memiliki jiwa artistik". Ia menyalin file cadangan itu dari folder berdebu di hard drive Si Cerdas ke sebuah flash disk cadangan berwarna... abu-abu kusam yang menyedihkan.
+
+Tepat pukul dua belas malam, dengan perasaan campur aduk antara kekecewaan dan kewajiban, Burhan menekan tombol peluncuran. Kembang api pertama melesat ke langit... dan meledak menjadi bentuk yang sangat, sangat aneh. Bukan bola api simetris atau percikan bintang yang anggun. Bukan. Itu adalah... logo merek minuman bersoda terkenal, lengkap dengan lekukan khas dan warna merah putihnya yang ikonik. Burhan ternganga. Kembang api kedua meledak, membentuk logo yang sama. Lalu yang ketiga. Seluruh "simfoni" pirotekniknya berubah menjadi iklan raksasa di langit malam.
+
+Tiba-tiba, di tengah kebingungan massal itu, Agnes muncul dari kegelapan, melambai-lambaikan sesuatu yang berwarna *fuschia* terang. "Pak Burhan!" serunya, sedikit terengah-engah. "Saya rasa ini punya Anda? Tertukar dengan punya saya di meja dekat pagar tadi pagi waktu saya menyiram kaktus."
+
+Burhan mengambil flash disk *fuschia* itu dengan tangan gemetar. "Tertukar?"
+
+"Iya," kata Agnes sambil merogoh sakunya dan mengeluarkan flash disk abu-abu kusam. "Saya baru sadar waktu mau presentasi di klub pecinta kaktus malam ini, laptop saya malah menampilkan diagram lintasan roket dan rumus kimia aneh. Sepertinya flash disk Anda ini isinya bukan presentasi kaktus sukulen."
+
+Sebuah kesadaran dingin dan absurd mulai menyelimuti Burhan. Dia menatap flash disk *fuschia* di tangannya, lalu ke kembang api berbentuk logo soda yang masih berpendar di langit, lalu kembali ke Agnes. "Tunggu sebentar," katanya pelan. "Flash disk *fuschia* saya... apa isinya menurutmu?"
+
+Agnes mengangkat bahu. "Entahlah. Waktu saya colok ke laptop saya untuk mencari file presentasi saya, hanya ada satu file besar bernama 'Warisan_Ibu_Paling_Berharga.docx'."
+
+Burhan menancapkan flash disk *fuschia* itu ke laptopnya yang lain (yang lebih baru dan tidak berbau ozon). Dia membuka file itu. Isinya bukan algoritma piroteknik yang rumit. Bukan persamaan diferensial. Bukan kunci menuju pencerahan estetika ledakan.
+
+Isinya adalah resep sambal terasi rahasia almarhumah ibunya, lengkap dengan instruksi detail tentang cara memilih terasi yang bagus dan tingkat kepedasan yang "pas untuk menantu".
+
+Algoritma cadangan yang "primitif" itu? Itu adalah file presentasi Powerpoint Agnes tentang "Teknik Penyiraman Optimal untuk Kaktus Astrophytum", yang entah bagaimana oleh Si Cerdas (yang jelas tidak secerdas namanya) diinterpretasikan sebagai kode instruksi kembang api. Rupanya, diagram batang tentang penyerapan air diterjemahkan menjadi ledakan merah, dan gambar kaktus bulat menjadi pola logo soda. Sungguh sebuah keajaiban logika komputasi yang salah kaprah.
+
+Para tetangga mulai bertepuk tangan, mengira pertunjukan logo soda itu adalah bagian dari kampanye pemasaran cerdas. Beberapa bahkan bertanya di mana bisa membeli minuman soda edisi khusus tahun baru itu. Burhan hanya bisa menatap langit dengan pandangan kosong. Mungkin, pikirnya, ada semacam keindahan puitis dalam kekacauan data ini. Atau mungkin dia hanya perlu lebih sering mem-backup resep sambal ibunya. Tahun depan, mungkin dia akan mencoba membuat kembang api rasa sambal terasi. Siapa tahu?
+
+---
+**Illustration:** "A comical night scene where a bewildered elderly man in a slightly singed lab coat (Burhan) stares up at fireworks exploding into the shape of a generic soda brand logo. Next to him, a prim middle-aged woman (Agnes) holds out a bright fuschia USB drive with an apologetic expression. A chubby squirrel peeks from behind a nearby fence post, seemingly judging the entire situation. The background shows suburban houses with confused neighbors looking up. The style should be whimsical and slightly exaggerated, capturing the absurdity."

@@ -1,0 +1,103 @@
+# Perebutan Takhta Cangkir Teh Berdansa
+
+Di kota Glumph, sebuah metropolis yang lebih dikenal karena trotoarnya yang dipoles dengan jus bit setiap Selasa ketiga dan peraturan lalu lintasnya yang mengharuskan pengendara sepeda menyanyikan lagu opera minor saat berbelok ke kiri, terdapat sebuah tradisi yang melampaui semua keanehan lainnya. Bukan festival keju tahunan (di mana keju terbaik dinilai berdasarkan kemampuannya memprediksi cuaca) atau parade topi berbentuk sayuran, melainkan Perebutan Mainan Tituler Trienal. Perhelatan akbar ini menentukan siapa yang akan memegang tampuk kekuasaan seremonial kota selama tiga tahun ke depan, dimahkotai dengan Mahkota Mainan Agung yang legendaris.
+
+## Kesalahpahaman Aroma Acar Timun
+
+Blorpo Kwickle adalah seorang pria dengan ambisi yang sangat spesifik dan terbatas: mencapai efisiensi puncak dalam seni menyortir penjepit kertas. Hari-harinya dihabiskan di bilik kecil di Departemen Perlengkapan Kantor Minor, memisahkan penjepit kertas berdasarkan ukuran, warna, tingkat kilau, dan—ini yang paling penting—potensi aerodinamis latennya. Ia bisa menghabiskan waktu berjam-jam merenungkan kelengkungan ideal sebuah penjepit kertas untuk meluncur mulus melintasi permukaan meja mahoni palsu. Kekuasaan, kemuliaan, apalagi memimpin kota Glumph, sama sekali tidak ada dalam daftar prioritasnya, yang sebagian besar berisi hal-hal seperti "Mencari tahu mengapa staples ukuran #3 selalu macet pada hari Rabu" dan "Meneliti efek kelembaban pada elastisitas karet gelang."
+
+Suatu Selasa pagi yang cerah (dan beraroma jus bit samar), Blorpo memiliki misi penting. Bukan misi kenegaraan, tentu saja, melainkan misi pribadi yang membara: mengajukan formulir keluhan resmi tentang penurunan kualitas karet gelang yang baru-baru ini dipasok ke departemennya. Karet gelang itu, menurut analisisnya yang cermat, memiliki tingkat kekenyalan 7% di bawah standar minimum yang dapat diterima untuk mengikat bundel memo antar-departemen. Dengan tekad bulat dan formulir keluhan tiga rangkap di tangan, ia berjalan menuju Balai Kota Glumph, sebuah bangunan megah yang arsitekturnya merupakan perpaduan membingungkan antara gaya Gotik dan perosotan taman bermain.
+
+Namun, saat memasuki lobi utama Balai Kota, Blorpo disambut oleh serangan penciuman yang tak terduga. Pengharum ruangan otomatis gedung itu, yang tampaknya baru saja diisi ulang, menyemprotkan kombinasi aroma yang benar-benar membingungkan: lavender yang menenangkan dan acar timun yang tajam. Campuran aneh ini, ditambah dengan pantulan cahaya dari lantai marmer palsu yang baru dipoles, menyebabkan Blorpo mengalami disorientasi spasial sesaat. Dalam kebingungannya, alih-alih menuju loket "Keluhan Umum dan Saran Tidak Penting", ia secara tidak sengaja berbelok ke arah kerumunan kecil yang berkumpul di sekitar meja pendaftaran berhiaskan pita warna-warni. Di atas meja itu terdapat sebuah kotak berlubang dengan tulisan besar: "Kotak Pendaftaran Resmi Perebutan Mainan Tituler Trienal – Semoga Keberuntungan Mainan Menyertai Anda!"
+
+Masih sedikit pusing karena aroma acar timun, Blorpo, yang mengira itu adalah kotak saran khusus untuk masalah perlengkapan kantor yang mendesak, dengan mantap memasukkan formulir keluhan karet gelangnya ke dalam lubang kotak tersebut. Ia bahkan tersenyum puas, membayangkan para petinggi kota akan segera menindaklanjuti masalah krusial ini. Tanpa ia sadari, ia baru saja secara resmi mendaftarkan dirinya sebagai kontestan dalam kompetisi paling bergengsi dan absurd di Glumph.
+
+## Cangkir Cekatan Ceria dan Ambisi Porselen
+
+Inti dari Perebutan Mainan Tituler Trienal adalah sebuah permainan yang membutuhkan keterampilan, kesabaran, dan kemampuan untuk bernegosiasi dengan benda mati yang temperamental. Permainan itu dikenal sebagai *Cangkir Cekatan Ceria*. Ini bukanlah permainan *bekel* biasa yang mungkin dikenal di tempat lain. Oh, tidak. *Cangkir Cekatan Ceria* dimainkan dengan satu set khusus berisi lima cangkir teh porselen miniatur. Masing-masing cangkir ini bukan sekadar porselen biasa; mereka dilengkapi dengan mikroprosesor canggih, sistem penggerak internal mini, dan, yang paling penting, sensor emosi yang sangat sensitif.
+
+Setiap set *Cangkir Cekatan Ceria* terdiri dari:
+1.  **Cangkir Pemalu:** Cenderung menghindari kontak mata (jika ia punya mata) dan sering bersembunyi di bawah lipatan taplak meja atau di balik kaki kursi saat merasa tertekan. Membutuhkan pendekatan lembut dan banyak pujian.
+2.  **Cangkir Ambisius:** Selalu berusaha menyelesaikan pola permainan sendirian, seringkali mengabaikan instruksi pemain dan bergerak terlalu cepat. Perlu diyakinkan tentang pentingnya kerja sama tim.
+3.  **Cangkir Melankolis:** Mudah murung dan kadang-kadang menolak bergerak sama sekali. Para ahli menyarankan untuk menyanyikan lagu nina bobo bertempo lambat atau membacakan puisi sedih untuk membangkitkan semangatnya (atau setidaknya membuatnya bergerak karena bosan).
+4.  **Cangkir Sarkastik:** Yang paling ditakuti. Cangkir ini tidak hanya bergerak sesuai keinginannya tetapi juga diketahui mengeluarkan suara dengungan bernada rendah yang, menurut para ahli bibir-cangkir, setara dengan komentar sinis tentang teknik pemain.
+5.  **Cangkir Netral:** Sesuai namanya, cangkir ini tidak memiliki kepribadian yang menonjol. Ia bergerak jika diperintahkan, berhenti jika diperintahkan. Sangat bisa diandalkan, tetapi juga sangat, sangat membosankan. Banyak pemain merasa kesulitan untuk tetap terjaga saat berinteraksi dengannya.
+
+Bola pantul yang digunakan dalam permainan ini juga tidak biasa. Terbuat dari keju edam tua yang telah diawetkan melalui proses rahasia selama tujuh tahun, bola ini memiliki pantulan yang tidak dapat diprediksi dan aroma samar yang konon dapat memengaruhi suasana hati cangkir-cangkir tertentu (Cangkir Pemalu membencinya, Cangkir Ambisius menganggapnya sebagai tantangan).
+
+Tujuan permainan ini, dalam istilah yang paling sederhana, adalah menggunakan pantulan bola keju untuk memanipulasi kelima cangkir agar melakukan serangkaian manuver yang rumit dan membentuk pola geometris yang telah ditentukan sebelumnya dalam batas waktu yang ketat. Tentu saja, "memanipulasi" adalah kata yang sangat optimis ketika berhadapan dengan porselen yang memiliki masalah emosionalnya sendiri.
+
+## Griselda von Pompom dan Warisan Cangkir
+
+Di antara para kontestan yang mendaftar dengan sengaja, tidak ada yang lebih berdedikasi atau lebih ditakuti daripada Griselda von Pompom. Bagi Griselda, *Cangkir Cekatan Ceria* bukanlah sekadar permainan; itu adalah panggilan jiwa, warisan keluarga, dan satu-satunya alasan ia bangun di pagi hari (selain untuk memoles koleksi sendok teh antiknya). Sejak usia tiga tahun, ketika anak-anak lain bermain dengan balok kayu atau boneka beruang, Griselda sudah diperkenalkan dengan set *Cangkir Cekatan Ceria* pertamanya. Orang tuanya, keduanya mantan finalis Perebutan Mainan (ibunya kalah karena Cangkir Melankolis memutuskan untuk tidur siang di tengah final, ayahnya didiskualifikasi karena mencoba menyuap Cangkir Sarkastik dengan remah biskuit), melihat bakat alami dalam diri putri mereka.
+
+Griselda dilatih dengan keras. Ia memiliki pelatih pribadi untuk setiap jenis cangkir. Seorang biksu Zen mengajarinya cara bermeditasi untuk menenangkan Cangkir Melankolis. Seorang ahli strategi militer membantunya menyusun taktik untuk mengakali Cangkir Ambisius. Seorang psikolog hewan (yang berspesialisasi dalam hewan peliharaan imajiner) memberinya tips tentang cara membangun kepercayaan dengan Cangkir Pemalu. Dan yang paling sulit, seorang pensiunan negosiator sandera melatihnya berjam-jam tentang cara berdebat dan berkompromi dengan Cangkir Sarkastik.
+
+Griselda hafal setiap aturan, setiap kemungkinan pola, setiap nuansa kepribadian cangkir. Kamarnya bukan dihiasi poster bintang pop atau kuda poni, melainkan diagram lintasan bola keju dan grafik analisis emosi cangkir. Ia adalah perwujudan dari dedikasi *Cangkir Cekatan Ceria*. Tahun ini, ia merasa, adalah tahunnya. Tidak ada yang bisa menghalanginya meraih Mahkota Mainan Agung. Tentu saja, ia belum tahu tentang Blorpo Kwickle dan formulir keluhan karet gelangnya.
+
+## Mahkota yang Berkilau (dengan Lem Glitter)
+
+Mahkota Mainan Agung itu sendiri adalah objek yang penuh teka-teki dan sejarah yang absurd. Berbeda dengan mahkota kerajaan pada umumnya yang terbuat dari logam mulia dan batu permata, mahkota ini memiliki asal-usul yang jauh lebih... merakyat. Kerangka dasarnya adalah Cangkir Pemenang legendaris dari Perebutan Mainan Tituler pertama, yang diadakan berabad-abad lalu. Legenda mengatakan bahwa cangkir ini (konon merupakan leluhur Cangkir Ambisius modern) begitu hebatnya sehingga ia memenangkan kompetisi untuk dirinya sendiri, meninggalkan pemain manusianya menangis di sudut.
+
+Cangkir bersejarah ini kemudian dilapisi krom agar terlihat lebih megah (dan untuk menutupi beberapa retakan halus akibat usia). Selama bertahun-tahun, setiap pemenang menambahkan "hiasan" pribadi pada mahkota tersebut. Hasilnya adalah sebuah karya seni—atau kekacauan—yang luar biasa. Mahkota Mainan Agung dihiasi dengan koleksi kancing baju antik dari berbagai era, beberapa mata boneka yang bisa berkedip secara acak (terutama saat tidak ada yang melihat), gumpalan lem glitter dalam berbagai warna pelangi, beberapa bulu ayam sintetis kualitas terbaik yang bersumber dari pabrik bantal lokal, dan, sebagai tambahan terbaru dari pemenang sebelumnya (seorang pustakawan yang sangat terorganisir), klip penjepit buku mini yang menggantung seperti anting-anting.
+
+Meskipun penampilannya agak kacau, Mahkota Mainan Agung sangat dihormati di Glumph. Memakainya memberikan pemegangnya hak seremonial untuk, antara lain, memilih rasa jus bit untuk pemolesan trotoar minggu depan, memberikan pendapat (yang biasanya diabaikan) tentang penamaan jalan-jalan baru, dan secara resmi memulai Festival Keju Tahunan dengan memotong roda keju pertama menggunakan sendok perak raksasa. Tugas-tugas yang sangat penting, tentu saja.
+
+## Jalan Menuju Kemenangan yang Tidak Disengaja
+
+Kompetisi dimulai. Pak Proktor Skrip, seorang pejabat Balai Kota yang wajahnya menunjukkan ekspresi netral permanen seolah-olah ia terbuat dari lilin museum, membacakan peraturan babak pertama dengan suara monoton yang bisa membuat burung kolibri tertidur di udara. Babak pertama: "Formasi Spiral Sederhana Sambil Menghindari Aroma Keju." Para kontestan harus membuat cangkir-cangkir mereka membentuk spiral sempurna di tengah arena, sementara bola keju edam memantul secara acak.
+
+Griselda von Pompom tampil sempurna. Cangkir-cangkirnya bergerak dengan presisi balerina, membentuk spiral yang indah hanya dalam waktu tiga puluh detik. Cangkir Sarkastik miliknya bahkan tampak sedikit terkesan, hanya mengeluarkan satu dengungan rendah yang menurut para ahli berarti, "Tidak buruk, untuk seorang manusia."
+
+Kemudian giliran Blorpo. Ia mendekati arena dengan gugup, masih sedikit bingung mengapa ia ada di sana. Ia diberi satu set *Cangkir Cekatan Ceria* standar. Saat Pak Proktor Skrip meniup peluit tanda mulai, Blorpo panik. Ia mencoba mengambil bola keju, tetapi tangannya licin karena sisa-sisa krim tangan aroma pinus yang ia gunakan pagi itu. Bola keju terlepas dan memantul liar. Secara tidak sengaja, bola itu mengenai Cangkir Ambisius, yang langsung melesat maju, menabrak Cangkir Melankolis, yang kemudian menabrak Cangkir Netral. Terjadi reaksi berantai yang kacau.
+
+Namun, saat kekacauan mereda, terjadilah keajaiban. Cangkir Pemalu, yang ketakutan oleh bola keju yang memantul, telah bersembunyi di sudut terjauh arena. Sementara itu, tiga cangkir lainnya (Ambisius, Melankolis, Netral) secara tidak sengaja membentuk garis lurus sempurna. Dan Cangkir Sarkastik? Ia tampaknya begitu terhibur oleh ketidakbecusan Blorpo sehingga ia berhenti di tengah arena, tepat di pusat spiral yang seharusnya terbentuk. Secara teknis, meskipun caranya sangat tidak ortodoks, posisi kelima cangkir itu—empat di tepi, satu di tengah—secara kebetulan memenuhi salah satu variasi sub-aturan langka untuk "Formasi Spiral Abstrak Alternatif."
+
+Pak Proktor Skrip memeriksa buku peraturan setebal kamus. Setelah lima menit yang menegangkan, ia mengumumkan dengan nada datar yang sama, "Kontestan Blorpo Kwickle... lolos ke babak berikutnya." Griselda menatap tak percaya, rahangnya terkatup rapat. Blorpo hanya berkedip, tidak yakin apa yang baru saja terjadi, tetapi merasa sedikit lega karena tidak didiskualifikasi.
+
+Babak kedua lebih sulit: "Manuver Zig-Zag Sinkronisasi dengan Musik Gambang." Para kontestan harus membuat cangkir mereka bergerak zig-zag melintasi arena, mengikuti irama musik gambang yang temponya terus berubah. Griselda kembali tampil memukau, cangkir-cangkirnya menari mengikuti irama seperti profesional.
+
+Giliran Blorpo. Kali ini, ia mencoba lebih berhati-hati. Ia mencoba membisikkan instruksi kepada cangkirnya, tetapi Cangkir Sarkastik hanya berdengung mengejek. Musik gambang mulai bertambah cepat. Blorpo, yang alergi terhadap debu kapur (dan arena itu ternyata sedikit berdebu), merasakan gelitik di hidungnya. Ia mencoba menahannya, tetapi tidak berhasil. Ia bersin.
+
+Bukan sembarang bersin. Itu adalah Bersin Kwickle yang legendaris di keluarganya, bersin yang sangat keras dan beresonansi aneh. Gelombang suara dari bersin itu mengenai cangkir-cangkir. Anehnya, frekuensi sonik tertentu dari bersin itu tampaknya memiliki efek menenangkan pada Cangkir Melankolis, yang tiba-tiba berhenti merajuk dan mulai bergerak zig-zag dengan sempurna. Cangkir Ambisius, terkejut oleh suara keras itu, bergerak mundur dalam pola zig-zag yang tepat. Cangkir Pemalu, seperti biasa, lari zig-zag ke sudut. Cangkir Sarkastik dan Netral, entah bagaimana, berhasil menabrak satu sama lain dalam pola zig-zag yang sinkron. Lagi-lagi, secara teknis, semua cangkir bergerak zig-zag, meskipun tidak ada yang sesuai dengan musik.
+
+Pak Proktor Skrip berkonsultasi lagi dengan buku peraturannya, membalik halaman dengan sangat lambat. "Menurut Klausul 7, Sub-bagian 14b, paragraf ketiga... 'Gerakan Zig-Zag Independen Non-Musikal' dapat diterima jika dilakukan oleh minimal empat dari lima cangkir... Kontestan Blorpo Kwickle... lolos." Wajah Griselda memerah karena marah. Blorpo mulai curiga bahwa mungkin ada sesuatu yang aneh dengan kompetisi ini, atau dengan bersinnya.
+
+## Final Absurd: Puisi Serat dan Nanas Goyah
+
+Babak final adalah puncak absurditas. Hanya tersisa Blorpo dan Griselda. Tugasnya: "Pembangunan Menara Cangkir Metaforis sambil Menyeimbangkan Nanas dan Deklamasi Puisi Nutrisi." Kontestan harus membangun menara setinggi mungkin menggunakan kelima cangkir mereka, sambil menyeimbangkan nanas matang di atas kepala, dan secara bersamaan membacakan puisi orisinal tentang manfaat serat makanan (ini konon untuk memotivasi Cangkir Ambisius agar tidak terlalu egois).
+
+Griselda memulai dengan penuh keyakinan. Ia menyeimbangkan nanasnya dengan anggun, cangkir-cangkirnya ditumpuk dengan hati-hati, dan puisinya tentang dedak gandum dan kesehatan usus sangat menyentuh (setidaknya Cangkir Melankolis tampak mengangguk setuju). Menaranya tumbuh semakin tinggi, sebuah bukti keterampilan dan latihannya selama bertahun-tahun.
+
+Blorpo, di sisi lain, tampak seperti akan pingsan. Nanas di kepalanya bergoyang-goyang seperti penari perut yang mabuk. Cangkir-cangkirnya menolak untuk ditumpuk; Cangkir Pemalu terus mencoba menyelinap pergi, dan Cangkir Sarkastik berdengung dengan apa yang terdengar seperti tawa tertahan. Puisinya tentang serat, yang ia karang di tempat, sebagian besar terdiri dari pengulangan kata "penting" dan "pencernaan." Ia jelas-jelas di ambang kekalahan.
+
+Nanas Griselda kokoh. Menaranya hampir mencapai ketinggian target. Puisinya mencapai klimaks emosional tentang keteraturan. Kemenangan sudah di depan mata.
+
+Saat itulah nanas Blorpo akhirnya menyerah pada gravitasi. Benda itu mulai tergelincir. Blorpo mencoba menangkapnya, tetapi gerakannya yang tiba-tiba membuatnya kehilangan keseimbangan. Dan tepat pada saat itu, petugas kebersihan Balai Kota, yang tidak menyadari final sedang berlangsung, mulai menyapu lantai di dekat arena menggunakan sapu yang sedikit berdebu kapur, sambil mengupas jeruk nipis untuk minumannya. Kombinasi aroma debu kapur dan jeruk nipis adalah pemicu langka untuk kondisi genetik Blorpo yang paling aneh: Bersin Tiga Gema Kwickle.
+
+"Haaa... Haaa... CHOOOOO-ooo-oo!"
+
+Bersin itu menggema di seluruh aula Balai Kota. Gema pertama, bernada tinggi dan melengking, mengenai Cangkir Sarkastik Griselda. Untuk pertama kalinya dalam sejarah *Cangkir Cekatan Ceria* yang tercatat, Cangkir Sarkastik itu mengeluarkan suara yang jelas-jelas seperti... cekikikan. Terkejut oleh reaksinya sendiri yang tidak biasa, ia kehilangan keseimbangan dan menabrak menara Griselda yang hampir selesai, membuatnya runtuh berkeping-keping.
+
+Gema kedua, bernada lebih rendah dan bergetar, mengenai Cangkir Ambisius Griselda yang sedang berada di puncak menara yang runtuh. Frekuensi aneh itu tampaknya memicu semacam pencerahan singkat dalam mikroprosesornya. Ia berhenti sejenak, merenungkan kesia-siaan ambisi porselen, lalu dengan sengaja melompat turun, menendang beberapa cangkir lain dalam prosesnya.
+
+Gema ketiga, yang paling aneh, adalah dengungan resonansi rendah yang tampaknya secara khusus memengaruhi cangkir-cangkir Blorpo sendiri. Alih-alih menyebabkan kekacauan lebih lanjut, getaran itu secara ajaib membuat kelima cangkirnya—Pemalu, Ambisius, Melankolis, Sarkastik, dan Netral—terangkat sesaat ke udara dan mendarat kembali di atas satu sama lain dalam formasi yang mustahil: replika Menara Miring Pisa yang sempurna, sedikit miring tetapi stabil secara ajaib. Formasi ini, yang selama ini hanya dianggap sebagai mitos teoretis dalam buku-buku strategi *Cangkir Cekatan Ceria*, berdiri tegak di tengah arena.
+
+Keheningan total menyelimuti aula. Griselda menatap reruntuhan menaranya dengan mata terbelalak. Blorpo, setelah pulih dari bersinnya, menatap menara cangkir miringnya dengan kebingungan mutlak. Pak Proktor Skrip membutuhkan waktu sepuluh menit penuh untuk memeriksa kembali buku peraturan, bahkan menggunakan kaca pembesar pada beberapa catatan kaki yang sangat kecil.
+
+Akhirnya, ia berdehem. "Setelah pemeriksaan silang dengan Lampiran Z, bagian 'Formasi Mustahil yang Diaktifkan Secara Akustik Tak Sengaja'... Kontestan Blorpo Kwickle... dinyatakan sebagai pemenang Perebutan Mainan Tituler Trienal."
+
+## Penjepit Kertas untuk Semua
+
+Penobatan berlangsung khidmat, setidaknya menurut standar Glumph. Blorpo Kwickle, masih sedikit linglung, dimahkotai dengan Mahkota Mainan Agung yang berkilauan lem glitter dan berkedip-kedip mata bonekanya. Rasanya agak berat dan sedikit berbau debu.
+
+Sebagai Pemegang Mahkota Mainan Agung yang baru, ia diminta memberikan dekrit pertamanya. Semua orang menunggu dengan napas tertahan. Akankah ia mengubah rasa jus bit? Mengusulkan nama jalan baru yang revolusioner?
+
+Blorpo menyesuaikan mahkotanya, berdehem, dan berkata dengan suara yang jelas dan tegas, "Dekrit pertama saya: Mulai hari ini, semua penjepit kertas yang digunakan di seluruh kota Glumph harus memenuhi standar kilau minimum Kwickle Grade-3 dan wajib menjalani tes aerodinamika bulanan yang diawasi oleh Departemen Perlengkapan Kantor Minor!"
+
+Ada jeda sesaat, lalu tepuk tangan sopan terdengar di aula. Mungkin itu bukan dekrit yang paling menggemparkan, tetapi setidaknya itu sangat spesifik.
+
+Di sudut, Griselda von Pompom mengumpulkan cangkir-cangkirnya yang babak belur. Tatapannya membara. Ia tidak akan menyerah. Rumor mengatakan bahwa kompetisi tiga tahun mendatang mungkin akan beralih ke Jempol-Putar Kompetitif Sinkronisasi. Malam itu juga, Griselda mulai melatih kelenturan ibu jarinya dengan intensitas seorang juara. Dunia Jempol-Putar tidak akan pernah tahu apa yang menantinya. Blorpo, sementara itu, bertanya-tanya apakah Mahkota Mainan Agung itu akan cocok diletakkan di sebelah koleksi penjepit kertas antik miliknya.
+
+---
+**Illustration:** "A slightly bewildered man, Blorpo Kwickle, wearing a ridiculously large and gaudy crown made of a chrome teacup adorned with glitter glue, blinking doll eyes, buttons, and synthetic feathers. He stands awkwardly on a podium. In front of him, five miniature teacups are miraculously stacked into a perfect, leaning Tower of Pisa shape on a checkered game floor. In the background, a stern-faced woman, Griselda von Pompom, glares intensely while furiously practicing thumb-twiddling."

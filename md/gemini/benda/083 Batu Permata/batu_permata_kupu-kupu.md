@@ -1,0 +1,42 @@
+# Batu Biru di Kepak Sayap Serangga
+
+## Seekor Tamu Tak Diundang yang Berkilauan
+
+Barnaby Button adalah tipe pria yang menganggap puncak kegembiraan dalam hidup adalah menemukan bahwa toko kelontong lokalnya kembali menyediakan merek teh biskuit favoritnya setelah absen selama dua minggu yang menegangkan. Hidupnya, secara umum, berjalan di jalur yang dapat diprediksi seperti kereta komuter pukul 07:15—agak membosankan, sedikit berderit, tetapi selalu tiba di tujuan yang sama. Sampai suatu Selasa pagi yang cerah, ketika sebuah kupu-kupu seukuran telapak tangan dengan pola sayap biru elektrik dan—ini bagian yang tidak biasa—sebuah batu permata biru berkilauan seukuran buah zaitun menempel di punggungnya, memutuskan untuk mendarat dengan anggun (atau lebih tepatnya, agak limbung) di atas pot bunga geranium kesayangannya.
+
+Kupu-kupu itu, Barnaby kemudian ketahui setelah konsultasi panik dengan buku panduan serangga warisan bibinya yang penuh coretan aneh, adalah *Papilio Blunderbus*, spesies yang terkenal karena dua hal: keindahannya yang memesona dan kecenderungannya yang hampir patologis untuk tertarik pada benda berkilau, seringkali dengan hasil akhir yang kurang menguntungkan bagi kupu-kupu tersebut. Buku itu bahkan mencatat insiden tahun 1978 di mana seekor *Papilio Blunderbus* ditemukan mencoba kawin dengan bola disko di sebuah klub malam di Soho.
+
+Batu permata itu, bagaimanapun, tidak tercatat di buku mana pun. Benda itu berkilau dengan intensitas yang membuat gigi palsu Barnaby terasa sedikit longgar. Warnanya biru pekat, memancarkan cahaya dingin yang seolah berkata, "Aku sangat berharga, dan mungkin sedikit radioaktif." Barnaby, yang pengetahuan tentang batu permata terbatas pada cincin kawin ibunya (yang ternyata kaca) dan iklan di saluran belanja larut malam, merasa ada sesuatu yang sangat tidak beres.
+
+## Kolektor, Ilmuwan, dan Konspirator
+
+Masalah dimulai ketika Barnaby, dalam upaya naif untuk "menyelamatkan" kupu-kupu dari beban perhiasannya, mencoba dengan lembut melepaskan batu itu menggunakan pinset alis. Kupu-kupu itu, alih-alih terbang ketakutan, justru mengepakkan sayapnya dengan irama yang terdengar mencurigakan seperti dengkuran puas dan mulai mengunyah daun geranium seolah itu adalah camilan gourmet. Batu itu menempel lebih erat dari utang kartu kredit.
+
+Berita tentang kupu-kupu permata menyebar lebih cepat dari gosip di pesta teh gereja. Pertama datang Profesor Quentin Quibble, seorang lepidopteris (spesialis kupu-kupu, bagi Anda yang tidak membawa kamus istilah ilmiah aneh) dari Universitas Setempat. Profesor Quibble, seorang pria kurus dengan kacamata setebal dasar botol soda dan antusiasme yang biasanya hanya diperuntukkan bagi penemuan spesies jamur baru, tampaknya lebih tertarik pada fakta bahwa kupu-kupu itu menolak semua nektar bunga yang ditawarkan dan malah menunjukkan minat yang jelas pada biskuit jahe yang Barnaby makan.
+
+"Luar biasa!" seru Profesor Quibble, mencatat dengan cepat di buku catatan kecilnya. "Spesies *Blunderbus* yang menyimpang dari diet alaminya! Apakah ia menunjukkan preferensi untuk biskuit dengan atau tanpa lapisan cokelat? Ini bisa merevolusi pemahaman kita tentang metabolisme serangga!" Barnaby hanya bisa menatap kosong, memikirkan bagaimana menjelaskan kepada profesor bahwa satu-satunya revolusi yang terjadi adalah di perutnya karena stres.
+
+Berikutnya adalah Agnia Glow, seorang wanita dengan rambut secerah api unggun dan tatapan mata yang bisa melelehkan baja (atau setidaknya membuat Barnaby merasa sangat tidak nyaman). Agnia memperkenalkan dirinya sebagai gemologis independen, yang terdengar seperti cara halus untuk mengatakan "pemburu harta karun obsesif". Dia langsung menyatakan bahwa batu itu tidak diragukan lagi adalah "Air Mata Biru Andromeda", sebuah permata legendaris yang hilang berabad-abad lalu dan konon memiliki kekuatan untuk membuat pemiliknya sangat kaya atau sangat sial, tergantung pada hari dalam seminggu.
+
+"Saya harus memilikinya, Tuan Button!" desis Agnia, matanya berkilat seperti batu yang diincarnya. "Untuk ilmu pengetahuan! Dan mungkin sedikit untuk koleksi pribadi saya." Metodenya untuk mendapatkan batu itu termasuk menyamar sebagai petugas sensus, tukang kebun keliling, dan bahkan (dalam upaya yang sangat buruk) sebagai flamingo taman. Barnaby mulai mengunci pintunya bahkan di siang hari.
+
+Seolah itu belum cukup, Reginald Piffle, tetangga sebelah Barnaby yang meyakini bahwa pendaratan di bulan adalah tipuan yang difilmkan di sebuah gudang di Basingstoke, mulai mengembangkan teorinya sendiri. "Sudah jelas, Barnaby," bisik Reginald dari balik pagar tanaman yang dipangkas tidak rata. "Kupu-kupu itu adalah drone pengintai yang dikendalikan oleh pemerintah bayangan. Batu itu? Perangkat pelacak canggih. Mereka mengawasimu! Mungkin karena teh biskuitmu itu. Mungkin mengandung kebenaran universal!"
+
+## Biskuit, Lem, dan Kebenaran yang Mengecewakan
+
+Hidup Barnaby berubah menjadi farsa yang melelahkan. Dia menghabiskan hari-harinya mencoba memberi makan kupu-kupu bernama "Sparky" (nama yang terasa ironis mengingat potensi bahayanya) dengan biskuit jahe impor yang harganya selangit, sambil menangkis Agnia yang kini mencoba memikat Sparky dengan replika permata palsu yang mencolok dan menjawab pertanyaan Profesor Quibble tentang apakah Sparky lebih suka terbang searah atau berlawanan arah jarum jam di sekitar lampu ruang tamu. Reginald Piffle sesekali melemparkan pamflet konspirasi ke halaman rumahnya.
+
+Fokus semua orang tertuju pada batu permata itu. Nilainya, kekuatannya, misterinya. Agnia sudah merencanakan tur dunia permata itu, Profesor Quibble sedang menulis makalah tentang "Implikasi Diet Biskuit pada Pola Migrasi Lepidoptera", dan Reginald yakin batu itu adalah kunci untuk mengungkap jaringan mata-mata kadal antarplanet.
+
+Kebenaran, seperti sering terjadi dalam hidup, jauh lebih biasa dan, terus terang, sedikit memalukan.
+
+Suatu sore, ketika mencoba memperbaiki kursi goyang kesayangannya dengan lem super yang terkenal lengketnya, Barnaby secara tidak sengaja menumpahkan sedikit lem ke ambang jendela tempat Sparky biasa berjemur. Beberapa hari kemudian, saat sedang membersihkan jaket disko lamanya dari tahun 70-an (jangan tanya), salah satu kancing biru plastiknya yang berkilauan terlepas dan jatuh ke taman, tepat di dekat tempat lem itu tumpah.
+
+Anda bisa menebak kelanjutannya. Sparky, sang *Papilio Blunderbus* yang malang dan terobsesi kilau, tertarik pada kancing murahan itu seperti ngengat pada api (atau, dalam kasus ini, seperti kupu-kupu pada plastik berkilau). Ia mendarat di atasnya, tepat di titik lem super yang belum sepenuhnya kering. Dan begitulah, "Air Mata Biru Andromeda" yang legendaris ternyata adalah kancing jaket disko seharga lima sen yang menempel permanen di punggung seekor serangga pemakan biskuit.
+
+Ketika kebenaran terungkap (setelah Profesor Quibble, dalam upaya mengukur suhu tubuh Sparky, secara tidak sengaja menyenggol kancing itu dan menemukan tulisan "Made in Taiwan" di baliknya), reaksinya beragam. Agnia Glow mengeluarkan suara seperti balon kempes dan pergi tanpa pamit, mungkin untuk mencari artefak legendaris lainnya (seperti sendok garpu perak Ratu Victoria yang hilang). Profesor Quibble, setelah sedikit kecewa, segera mengalihkan fokus penelitiannya menjadi "Studi Kasus Adaptasi Serangga terhadap Perekat Industri dan Aksesori Pakaian Era Disko". Reginald Piffle, tentu saja, menganggap ini semua adalah bagian dari pengalihan isu yang lebih besar yang sengaja dirancang untuk menyembunyikan kebenaran tentang teh biskuit.
+
+Barnaby? Dia mendapati dirinya, anehnya, merasa sedikit lega. Hidupnya bisa kembali normal. Yah, senormal mungkin ketika Anda memiliki kupu-kupu peliharaan berkancing disko yang hanya mau makan biskuit jahe. Setidaknya, toko kelontong sudah kembali menyediakan merek favoritnya. Beberapa hal memang bisa diandalkan.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Button, looking flustered, awkwardly trying to feed a large, ornate blue butterfly (with a sparkly blue plastic button glued to its back) a ginger biscuit, while in the background, a woman with fiery red hair (Agnia Glow) peers suspiciously from behind a bush, holding a ridiculously large butterfly net. The scene is set in a quaint, slightly overgrown garden."

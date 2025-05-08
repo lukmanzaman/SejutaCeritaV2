@@ -1,0 +1,76 @@
+# Kegemilangan Roti Kering Setinggi Tugu
+
+Kota Khayal memiliki hubungan yang, terus terang saja, agak berlebihan dengan roti kering. Bukan sekadar camilan sore atau teman minum teh, di sini, biskuit adalah falsafah hidup, penanda status sosial, dan terkadang, penyebab kemacetan lalu lintas saat truk pengangkut Biskuit Cap Jempol Kaki Kejepit melaju pelan di jam sibuk. Maka, ketika Walikota terpilih, Bapak Basuki Montok, mengumumkan proyek mercusuar kota yang baru, tak ada yang terlalu kaget ketika bahan utamanya bukanlah beton atau baja, melainkan biskuit. Tepatnya, Monumen Agung Biskuit Semesta Raya.
+
+## ## Kelahiran Sebuah Ide Renyah
+
+Ide ini tidak muncul begitu saja dari remah-remah mimpi. Berawal dari perdebatan sengit di Dewan Perwakilan Rakyat Daerah (yang gedungnya ironisnya terbuat dari bata merah biasa, sebuah fakta yang sering disesalkan banyak anggota dewan). Perdebatan itu tentang ikon baru kota. Usulan patung pahlawan lokal ditolak karena pahlawan tersebut terkenal alergi difoto. Usulan air mancur menari dianggap terlalu basah dan tidak kondusif untuk piknik biskuit. Sampai akhirnya, seorang anggota dewan bernama Ibu Sutilah Ceper, yang juga pemilik pabrik Biskuit "Kriuk Abadi", nyeletuk, "Bagaimana kalau monumen dari... yah... biskuit?"
+
+Keheningan sesaat pecah oleh suara gemeretak kolektif ketika semua orang di ruangan itu serempak menggigit biskuit yang selalu tersedia di meja masing-masing. Ide itu absurd, tentu saja. Tidak praktis? Sudah pasti. Mahal? Jangan ditanya. Tapi entah bagaimana, ide tersebut terasa *pas* untuk Kota Khayal. Rasanya seperti takdir yang ditulis dalam lapisan krim vanila.
+
+Maka, diputuskanlah: Kota Khayal akan memiliki monumen biskuit raksasa. Tingginya harus melampaui menara jam tua di alun-alun (yang kebetulan terbuat dari tumpukan kaleng kerupuk bekas). Desainnya? Sebuah replika gulungan lontar kuno yang konon berisi resep biskuit pertama di dunia, yang hilang dimakan rayap berabad-abad lalu. Sebuah simbol aspirasi dan kerapuhan yang puitis, atau setidaknya begitulah brosur proyek menjelaskannya.
+
+## ## Arsitek Biskuit dan Tantangan Struktural
+
+Proyek ambisius ini membutuhkan seorang visioner, seorang maestro remah, seorang arsitek yang memahami nuansa antara wafer cokelat dan biskuit jahe. Pilihannya jatuh pada Ir. Kresno Renyah, M.Ars. (Magister Arsitektur Rasa Susu). Pak Kresno adalah sosok eksentrik yang selalu mengenakan helm proyek berbentuk topi koki dan membawa meteran gulung yang ujungnya dimodifikasi menjadi penjepit biskuit.
+
+"Tantangan utamanya," jelas Pak Kresno dalam konferensi pers perdana, sambil mengetuk-ngetuk papan presentasi dengan sebatang biskuit Marie Regal, "bukanlah gravitasi. Bukan pula angin monsun yang kadang membawa aroma durian dari provinsi sebelah. Tantangan terbesar adalah semut."
+
+Beliau benar. Pembangunan Monumen Agung Biskuit Semesta Raya (atau MABESRAYA, begitu akronim resminya yang terdengar seperti nama markas militer penggemar kue) adalah pertarungan konstan melawan elemen dan makhluk hidup yang melihat proyek itu sebagai prasmanan raksasa.
+
+Tim konstruksi, yang terdiri dari ahli pembuat kue, tukang batu spesialis adonan, dan pawang serangga bersertifikat, bekerja siang malam. Fondasinya menggunakan Biskuit Gabin super keras, yang konon resepnya didapat Pak Kresno dari mimpi bertemu leluhurnya yang berprofesi sebagai pemecah batu sekaligus pembuat kue. Dindingnya disusun dari lapisan Biskuit Kelapa yang direkatkan dengan adukan khusus berbahan dasar putih telur dan gula halus tingkat industri. Untuk detail ukiran pada replika gulungan lontar, digunakan Biskuit Lidah Kucing yang dipahat dengan presisi laser oleh para seniman ukir mikro.
+
+Salah satu bagian paling rumit adalah 'krim' perekat antar lapisan utama. Setelah berbagai uji coba yang melibatkan ledakan kecil di laboratorium (akibat formula krim yang terlalu mengembang) dan insiden di mana separuh tim tertidur pulas setelah mencicipi krim percobaan yang mengandung ekstrak bunga pala dosis tinggi, akhirnya ditemukan formula yang pas: campuran margarin beku, tepung tapioka modifikasi, dan ekstrak rahasia dari umbi Ganyong Langka yang hanya tumbuh di puncak Gunung Khayal saat bulan purnama miring ke kiri. Konon, menurut Pak Kresno, umbi ini memberikan kekuatan struktural setara beton ringan, plus aroma vanila samar yang menenangkan. Saya pribadi agak ragu soal klaim kekuatan setara beton itu, tapi baunya memang enak.
+
+Tentu saja, ada penentangan. Ibu Lapis Legit, arsitek saingan Pak Kresno yang spesialisasinya adalah bangunan dari kue bolu dan lapis legit, terus-menerus mengkritik proyek ini di media sosial (yang di Kota Khayal bernama "RembukRanah"). "Biskuit itu kering! Rapuh! Tidak punya jiwa!" cuitnya suatu kali, diikuti tagar #TimKueBasah #MonumenHarusEmpuk. Pendukungnya sering mengadakan demo kecil di depan lokasi proyek, melemparkan *cupcake* basi sebagai bentuk protes.
+
+## ## Semut, Kelembaban, dan Filsafat Biskuit
+
+Masalah semut ternyata lebih pelik dari perkiraan. Pasukan semut merah dari koloni bawah tanah dekat kantor pos lama melihat MABESRAYA sebagai tanah perjanjian yang dipenuhi gula. Pawang serangga mencoba berbagai cara: parit berisi air kapur sirih (yang malah membuat semut membangun jembatan dari daun kering), pengeras suara yang memutar lagu anak-anak dengan volume maksimal (semutnya malah berjoget), hingga menyemprotkan cairan beraroma jeruk nipis (yang disukai semut jenis lain). Akhirnya, solusi ditemukan secara tidak sengaja: seorang pekerja iseng menumpahkan seember acar timun di dekat jalur semut. Entah mengapa, semut-semut itu membenci bau acar timun lebih dari apapun di dunia. Sejak saat itu, perimeter proyek dijaga oleh parit-parit kecil berisi acar timun segar setiap hari.
+
+Kelembaban udara juga menjadi musuh. Di musim hujan, beberapa bagian biskuit kelapa mulai melempem. Pak Kresno merespon dengan memasang sistem pengering udara raksasa yang ditenagai oleh kincir angin yang bilahnya terbuat dari wafer vanila gepeng. Sistem ini bekerja cukup baik, walau kadang mengeluarkan suara mendesing aneh yang mirip orang meniup peluit sambil makan kerupuk.
+
+Di sela-sela kesibukan konstruksi, Pak Kresno sering terlihat duduk termenung di depan monumen setengah jadi, menggigit sepotong biskuit jahe. "Kau tahu," katanya pada mandor proyek, Pak Ujang Garing, "membangun dengan biskuit itu mengajarkan kita tentang kefanaan. Setiap gigitan adalah pengingat bahwa kenikmatan itu sementara. Monumen ini... ia adalah perayaan kerapuhan itu sendiri. Sebuah paradoks yang lezat."
+
+Pak Ujang Garing, yang lebih memikirkan jadwal pengiriman putih telur, hanya mengangguk sopan. "Betul, Pak Kresno. Ngomong-ngomong, stok Biskuit Gabin untuk lantai tiga sudah datang?" Filsafat memang penting, tapi logistik biskuit lebih mendesak.
+
+Ada satu jenis biskuit yang penggunaannya cukup terbatas tapi krusial, yaitu Biskuit Batu Kali. Ini bukan nama merek, tapi deskripsi harfiah. Biskuit ini adalah peninggalan eksperimen gagal seorang pembuat roti lokal di tahun 70-an yang mencoba membuat biskuit abadi. Hasilnya adalah kepingan sekeras kerikil, nyaris tak bisa dimakan, tapi luar biasa tahan lama dan anehnya, sedikit memantulkan cahaya biru dalam kondisi tertentu. Pak Kresno, dalam kegeniusannya (atau mungkin keisengannya), memutuskan menggunakan beberapa ratus keping Biskuit Batu Kali ini sebagai bagian dari campuran agregat di fondasi terdalam dan beberapa titik jangkar tersembunyi di struktur atas. "Untuk keberuntungan," katanya sambil tersenyum misterius. Tak ada yang terlalu memikirkannya saat itu. Toh kelihatannya hanya detail kecil yang tidak signifikan.
+
+## ## Hari Peresmian dan Ancaman Meleleh
+
+Akhirnya, setelah delapan belas bulan penuh drama acar timun, krisis kelembaban, dan debat filosofis tentang kerenyahan, MABESRAYA berdiri megah. Tingginya 75 meter, berkilauan di bawah sinar matahari Kota Khayal, memancarkan aroma manis samar yang membuat perut warga keroncongan dari jarak satu kilometer.
+
+Hari peresmian ditetapkan pada tanggal cantik, 10 bulan 10, pukul 10 pagi. Alun-alun kota penuh sesak. Ada parade marching band yang instrumennya sebagian terbuat dari kaleng biskuit. Ada lomba makan biskuit tercepat (yang dimenangkan oleh seekor kucing liar yang menyelinap masuk). Bapak Walikota Basuki Montok sudah menyiapkan pidato sepanjang 10 halaman (dicetak di atas wafer tipis yang bisa dimakan setelahnya). Pak Kresno Renyah berdiri gagah di podium, helm koki proyeknya berkilauan. Ibu Lapis Legit tampak hadir di barisan tamu VIP, wajahnya masam seperti yoghurt kadaluwarsa.
+
+Namun, alam semesta rupanya punya selera humor yang lebih absurd dari Kota Khayal itu sendiri. Tepat pukul 09:45, matahari yang tadinya bersahabat berubah menjadi bola api ganas. Suhu udara meroket dari 28 derajat Celcius menjadi 40 derajat dalam hitungan menit. Fenomena yang oleh BMKG (Badan Meteorologi, Klimatologi, dan Gigitan Nyamuk) setempat disebut sebagai "Gelombang Panas Kejutan Tropis Akibat Kupu-kupu Bersin di Antartika".
+
+Kepala Pak Kresno langsung menoleh ke arah MABESRAYA. Wajahnya pucat pasi. "Krimnya..." bisiknya ngeri. Formula krim perekat rahasia dari umbi Ganyong Langka memang kuat, tapi titik lelehnya tidak dirancang untuk suhu sepanas ini. Dari kejauhan, mulai terlihat kilatan-kilatan basah di beberapa sambungan biskuit. Monumen itu mulai 'berkeringat'.
+
+Panik menyebar lebih cepat dari gosip di grup arisan. Orang-orang mulai berteriak. Bapak Walikota mencoba menenangkan massa dengan mulai membacakan pidatonya lebih awal, tapi mikrofonnya ternyata meleleh sedikit karena panas. Ibu Lapis Legit tersenyum tipis, mungkin sudah membayangkan desain monumen pengganti dari es krim durian.
+
+Pak Kresno Renyah tidak tinggal diam. Ia memerintahkan timnya mengeluarkan senjata pamungkas: kipas angin raksasa yang ditenagai generator berbahan bakar minyak jelantah bekas gorengan pisang. Angin kencang menerpa monumen, namun alih-alih mendinginkan, angin itu malah membuat lapisan gula halus terluar beterbangan seperti badai salju manis, membutakan beberapa penonton di barisan depan. Upaya berikutnya lebih aneh lagi: Pak Kresno memimpin timnya melantunkan mantra pendingin kuno yang ia klaim pelajari dari buku resep nenek buyutnya. Tidak berhasil. Monumen terus 'menangis' krim.
+
+## ## Intervensi Burung dan Biskuit Keramat
+
+Situasi tampak genting. Struktur MABESRAYA mulai terlihat sedikit miring. Beberapa Biskuit Lidah Kucing di bagian ukiran mulai melunak dan terkulai. Kota Khayal di ambang kehilangan ikon barunya bahkan sebelum pita peresmian digunting. Air mata Pak Kresno nyaris menetes, bercampur dengan keringat dan debu gula halus.
+
+Tepat saat harapan hampir pupus, sesuatu yang ajaib terjadi. Dari arah barat laut, muncul kawanan besar burung berwarna kuning keemasan. Mereka terbang lurus menuju alun-alun. Itu adalah Kutilang Emas Gunung Khayal, spesies langka yang dikenal karena kebiasaan anehnya: mereka terobsesi pada benda-benda kecil yang berkilauan *dan* dingin.
+
+Burung-burung itu, mungkin ribuan jumlahnya, terbang berputar-putar di atas MABESRAYA. Lalu, seperti dikomando, mereka mulai menukik dan hinggap di sekujur permukaan monumen. Apa yang menarik mereka? Beberapa ahli ornitologi dadakan di kerumunan berteori itu adalah pantulan sinar matahari dari lapisan gula yang mulai basah. Tapi Pak Kresno, di tengah kepanikannya, tiba-tiba teringat sesuatu. Biskuit Batu Kali! Biskuit keras peninggalan tahun 70-an yang ia gunakan di fondasi dan titik jangkar! Biskuit itu memantulkan cahaya biru samar yang khas. Mungkinkah itu yang menarik perhatian para Kutilang Emas?
+
+Entah apa penyebab pastinya – mungkin pantulan gula, mungkin kilau biru Biskuit Batu Kali, mungkin para burung itu hanya ingin mencari tempat berteduh yang manis – yang jelas, kehadiran mereka membawa dampak tak terduga. Tubuh ribuan burung kecil itu, yang relatif dingin karena baru turun dari ketinggian gunung, secara kolektif bekerja seperti sistem pendingin biologis raksasa. Mereka menutupi hampir seluruh permukaan monumen, menyerap panas, dan secara ajaib memperlambat proses pelelehan krim perekat.
+
+Kerumunan terdiam, menyaksikan pemandangan sureal: monumen biskuit raksasa yang diselimuti karpet hidup berwarna kuning emas, berkicau merdu. Suhu udara, seolah ikut terpesona, perlahan mulai turun kembali ke angka normal. BMKG kemudian menjelaskan ini sebagai "Anomali Pendinginan Lokal Akibat Kicauan Burung Harmonis", sebuah penjelasan yang sama masuk akalnya dengan yang lain di Kota Khayal.
+
+Monumen itu selamat. Sedikit penyok di beberapa bagian akibat cengkeraman kaki burung, dan beberapa ukiran Biskuit Lidah Kucing kehilangan detail karena dipatuk iseng, tapi MABESRAYA tetap berdiri tegak. Para Kutilang Emas, setelah beberapa menit, terbang lagi, meninggalkan monumen yang kini stabil dan beberapa ratus bulu emas sebagai kenang-kenangan.
+
+## ## Warisan Renyah Berkilau Biru
+
+Peresmian dilanjutkan dengan suasana haru bercampur absurd. Bapak Walikota menyelesaikan pidatonya (yang sebagian sudah luntur tintanya). Pak Kresno Renyah dielu-elukan sebagai pahlawan, bukan hanya karena desainnya, tapi juga karena 'hubungan spiritualnya' dengan Kutilang Emas (sebuah narasi yang dengan senang hati ia biarkan berkembang). Ibu Lapis Legit terlihat pulang lebih awal, mungkin untuk mulai meriset resep kue bolu tahan panas ekstrem.
+
+MABESRAYA kini menjadi objek wisata paling populer di Kota Khayal, mengalahkan Museum Sendok Garpu Bengkok dan Patung Kucing Kebelet Pipis. Turis datang bukan hanya untuk mengagumi arsitektur biskuitnya, tapi juga untuk mendengar kisah penyelamatan oleh Kutilang Emas. Beberapa bahkan membawa teropong, berharap melihat kilatan biru samar dari Biskuit Batu Kali yang legendaris itu, biskuit keras tak enak yang secara tak sengaja menyelamatkan sebuah mahakarya rapuh.
+
+Setiap sore, saat matahari terbenam, jika sudutnya tepat, kadang memang terlihat secercah kilau kebiruan aneh dari beberapa titik di monumen. Pengunjung bertepuk tangan. Anak-anak menunjuk. Pak Kresno Renyah, jika kebetulan ada di sana, hanya akan tersenyum penuh arti, mungkin sambil menggigit sepotong biskuit Marie Regal, merenungkan betapa rapuhnya kejayaan, betapa anehnya takdir, dan betapa kerasnya Biskuit Batu Kali itu sebenarnya. Kota Khayal mendapatkan monumennya, sebuah pengingat permanen akan obsesi sementaranya pada sesuatu yang begitu mudah hancur, namun, entah bagaimana, terus bertahan. Setidaknya sampai musim hujan berikutnya, atau sampai koloni semut baru menemukan cara menetralisir acar timun.
+
+---
+**Illustration:** "A towering, slightly crooked monument shaped like an ancient scroll, visibly constructed from various types of biscuits (wafer walls, marie regal details, ginger snap foundations). The monument is covered in thousands of small, bright yellow birds (Golden Orioles). Some birds are pecking at the biscuit surface. At the base, an eccentric architect in a chef-hat-shaped hard hat looks up with a mix of relief and amazement. In the background, a small crowd watches, some holding umbrellas despite the now clear sky. Subtle blue glints emanate from hidden spots on the monument. The overall scene is sunny, bizarre, and slightly chaotic, with a faint haze of powdered sugar still lingering in the air."

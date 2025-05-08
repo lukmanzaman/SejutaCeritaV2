@@ -1,0 +1,44 @@
+# Konspirasi Kelopak Kuning Kerikil Kali
+
+## Batu Keramat dan Ambisi Tetangga
+
+Pak Joko adalah pria yang percaya pada dua hal fundamental dalam hidup: kekuatan secangkir kopi tubruk di pagi hari dan superioritas absolut bunga matahari miliknya, Mentari Agung. Mentari Agung bukanlah sekadar tanaman; ia adalah monumen setinggi dua setengah meter berwarna kuning menyala yang menjulang angkuh di sudut halaman, membuat bunga-bunga lain tampak seperti figuran pemalu dalam drama kolosal alam. Rahasia keperkasaan Mentari Agung, menurut Pak Joko (yang disampaikannya hanya dalam bisikan paranoid kepada kucingnya yang jelas-jelas tidak peduli), adalah sebuah batu. Bukan sembarang batu, melainkan Batu Keberuntungan—sebuah kerikil sungai berwarna abu-abu kusam, sedikit lonjong, dan sama sekali tidak menarik perhatian, yang diletakkan dengan presisi milimeter di pangkal batang Mentari Agung.
+
+Batu itu, Pak Joko yakin seyakin-yakinnya seorang birokrat pada formulir rangkap tiga, menyalurkan energi kosmik langsung dari inti bumi, melalui sistem perakaran Mentari Agung, dan meledak menjadi kelopak-kelopak kuning cemerlang yang membuat iri seluruh kompleks perumahan Griya Asri Tentram Sejahtera (nama yang ironis mengingat tingkat persaingan antarpenghuninya dalam hal pertamanan). Pak Joko menemukannya bertahun-tahun lalu saat sedang merenungi kegagalan panen cabainya di tepi sungai—sebuah momen epifani yang melibatkan terpeleset, sumpah serapah, dan penemuan batu tersebut persis di bawah telapak tangannya yang lecet. Sejak saat itu, Batu Keberuntungan menjadi pusaka keluarga yang tak ternilai, dijaga lebih ketat daripada resep rahasia rendang istrinya.
+
+Namun, kehebatan Mentari Agung tidak luput dari perhatian mata-mata paling berbahaya di Griya Asri: Ibu Siti dari rumah nomor tujuh. Ibu Siti, seorang wanita dengan ambisi berkebun yang melampaui bakatnya, memandang Mentari Agung dengan campuran kekaguman dan kebencian mendalam. Bunga mataharinya sendiri, yang ia beri nama Kuncup Harapan (nama yang semakin hari semakin terdengar seperti sarkasme), tampak kerdil dan pucat jika dibandingkan. Setiap pagi, Ibu Siti akan berdiri di balik tirai jendelanya, menyeruput teh melati, dan mengamati Pak Joko yang sedang melakukan ritual paginya: menyiram Mentari Agung sambil sesekali mengelus Batu Keberuntungan dengan penuh hormat. "Pasti ada rahasianya," gumamnya, matanya menyipit. "Dan aku akan mengungkapnya."
+
+## Operasi Intelijen Amatir dan Tupai Mata-Mata
+
+Misi Ibu Siti dimulai dengan langkah-langkah sederhana. Awalnya, ia mencoba teknik interogasi kasual. "Wah, subur sekali bunga mataharinya, Pak Joko," sapanya suatu sore, pura-pura menyiram pot bugenvilnya yang tampak pasrah pada nasib. "Pupuknya pakai merek apa, Pak?"
+
+Pak Joko, yang sudah mengantisipasi manuver semacam ini, hanya tersenyum misterius. "Oh, biasa saja, Bu. Tanah yang bagus, sinar matahari cukup," jawabnya, sengaja tidak menyebutkan Batu Keberuntungan yang menurutnya adalah Alfa dan Omega kesuburan tanamannya.
+
+Gagal dengan pendekatan langsung, Ibu Siti beralih ke metode yang lebih canggih, atau setidaknya, lebih aneh. Ia mulai meninggalkan 'secara tidak sengaja' alat-alat berkebun di dekat pagar Pak Joko, berharap bisa menguping percakapan Pak Joko dengan tanamannya (sebuah praktik yang ia yakini dilakukan semua pekebun sukses). Hasilnya nihil, kecuali koleksi sekop kecil dan sarung tangan sebelah kiri Pak Joko yang bertambah.
+
+Tahap berikutnya melibatkan rekrutmen agen lapangan. Satu-satunya makhluk yang sering terlihat mondar-mandir di halaman Pak Joko adalah seekor tupai gembul yang tampaknya memiliki minat tak wajar pada biji kuaci. Ibu Siti memutuskan untuk menyuap tupai tersebut. Setiap pagi, ia akan meletakkan segenggam biji bunga matahari kualitas premium di dekat pagar, berharap si tupai akan melaporkan aktivitas mencurigakan di teritori musuh. Tentu saja, tupai itu hanya memakan bijinya dengan gembira dan tidak memberikan laporan intelijen apa pun, kecuali mungkin meninggalkan beberapa cangkang kosong sebagai 'bukti pembayaran'. Kegagalan ini membuat Ibu Siti frustrasi, namun tidak mematahkan semangatnya. Ia mulai mempertimbangkan penggunaan teknologi: drone mini yang disamarkan sebagai kumbang atau kamera tersembunyi di dalam patung kurcaci taman.
+
+Pak Joko, sementara itu, bukannya tidak sadar akan manuver Ibu Siti. Paranoia alaminya, yang biasanya hanya aktif saat menonton berita politik atau ketika istrinya bertanya "Baju ini bikin aku kelihatan gemuk nggak?", kini berada pada level siaga satu. Ia mulai melihat konspirasi di setiap sudut. Kucing tetangga yang melintas dianggap sebagai pengintai. Tukang pos yang berhenti agak lama di depan rumahnya dicurigai sebagai agen ganda. Puncaknya adalah ketika ia yakin bahwa pola awan di langit membentuk inisial "S" – sebuah pesan tersembunyi dari Ibu Siti. Ia pun meningkatkan keamanan Batu Keberuntungan, menambahkan lapisan mulsa ekstra di sekitarnya dan sesekali melakukan patroli malam hari dengan senter.
+
+## Hujan Deras dan Penyingkapan yang Lembap
+
+Klimaks dari perseteruan bisu ini datang bukan dalam bentuk konfrontasi dramatis atau pencurian batu di tengah malam, melainkan dalam bentuk fenomena alam yang paling membosankan namun efektif: hujan deras selama tiga hari berturut-turut. Griya Asri Tentram Sejahtera berubah menjadi replika miniatur Venesia tanpa gondola dan keanggunan. Halaman Pak Joko, termasuk area di sekitar Mentari Agung, tergenang air.
+
+Pak Joko panik. Ia khawatir Batu Keberuntungan akan kehilangan energi kosmiknya jika terendam terlalu lama. Dengan mengenakan jas hujan kuning mencolok dan sepatu bot kebesaran, ia menerjang badai menuju Mentari Agung. Ia mulai menggali mulsa basah di sekitar batu dengan panik, berniat memindahkannya ke tempat yang lebih tinggi dan kering.
+
+Saat itulah ia menyadari sesuatu yang aneh. Tepat di bawah posisi Batu Keberuntungan, tanahnya tampak sedikit lebih kering dibandingkan area sekitarnya. Batu itu, karena bentuknya yang sedikit lonjong dan posisinya yang presisi (hasil dari ketidaksengajaan saat pertama kali meletakkannya bertahun-tahun lalu), ternyata berfungsi sebagai pemecah aliran air yang sangat efisien. Ia menciptakan semacam saluran drainase mikro, mencegah air menggenang tepat di pangkal batang Mentari Agung, melindunginya dari pembusukan akar yang telah merenggut nyawa Kuncup Harapan milik Ibu Siti dua hari sebelumnya (sebuah tragedi yang diratapi Ibu Siti dengan intensitas setara kehilangan anggota keluarga).
+
+Pak Joko termangu di tengah hujan, memegang Batu Keberuntungan yang basah dan berlumpur. Kebenaran yang sederhana dan membosankan itu—bahwa batunya hanyalah sebuah batu biasa yang kebetulan diletakkan di tempat yang tepat untuk drainase—terlalu mengecewakan untuk diterima. Tidak, pikirnya. Ini pasti tipuan alam semesta. Batu ini *pasti* memiliki kekuatan. Mungkin kekuatannya termasuk mengendalikan pola aliran air secara mistis. Ya, itu lebih masuk akal.
+
+Ia meletakkan kembali Batu Keberuntungan di tempatnya semula dengan hati-hati, kini dengan keyakinan baru bahwa batu itu tidak hanya menyalurkan energi kosmik, tapi juga ahli dalam manajemen hidrologi skala mikro.
+
+## Epilog yang Tidak Terlalu Epik
+
+Hujan akhirnya reda. Mentari Agung tetap berdiri tegak, kelopaknya berkilauan di bawah sinar matahari pasca-badai, tampak lebih angkuh dari sebelumnya. Pak Joko, basah kuyup namun puas, memandang tanamannya dengan bangga. Rahasianya aman, meskipun ia sekarang menambahkan 'kemampuan anti-banjir' dalam daftar kekuatan magis Batu Keberuntungan.
+
+Ibu Siti, setelah masa berkabung singkat untuk Kuncup Harapan, kembali ke pos pengintaiannya di balik tirai. Ia melihat Pak Joko sedang membersihkan lumpur dari Batu Keberuntungan dengan sikat gigi bekas. Sebuah ide baru muncul di benaknya. Mungkin bukan batunya, tapi *sikat giginya*? Ia segera mencatat dalam buku agenda berburu rahasianya: "Investigasi merek sikat gigi Pak Joko."
+
+Dan di sudut halaman, Batu Keberuntungan tetap diam, menjadi saksi bisu absurditas manusia, sama sekali tidak menyadari peran pentingnya dalam drama drainase dan delusi kosmik seorang pekebun paruh baya. Tupai gembul itu kembali muncul, mencari sisa-sisa biji bunga matahari, sama sekali tidak peduli pada konspirasi yang sedang berlangsung di bawah hidungnya. Hidup di Griya Asri Tentram Sejahtera kembali normal, atau setidaknya, senormal mungkin.
+
+---
+**Illustration:** "A middle-aged Indonesian man in a bright yellow raincoat and oversized boots, fanatically polishing a dull river stone with a toothbrush at the base of a ridiculously tall sunflower during a light drizzle. In the background, partially hidden behind curtains in a neighboring house window, a suspicious-looking woman peers through binoculars, furiously scribbling notes into a small notebook. A fat squirrel sits nearby, obliviously munching on a seed."

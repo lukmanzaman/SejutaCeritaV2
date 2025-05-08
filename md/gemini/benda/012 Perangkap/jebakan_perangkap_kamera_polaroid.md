@@ -1,0 +1,56 @@
+# Kamera Instan Penangkap Mimpi Basah
+
+## Perihal Barnaby dan Obsesi Bergarisnya
+
+Barnaby Kusnandar adalah tipe pria yang akan menghabiskan Sabtu paginya bukan dengan memotong rumput atau mencuci mobil, tetapi dengan mencoba menyempurnakan frekuensi ultrasonik yang tepat untuk memikat makhluk yang kemungkinan besar hanyalah produk sampingan dari makan malam kari yang terlalu pedas malam sebelumnya. Tinggal di sebuah rumah suburban yang sangat biasa-biasa saja, di jalan yang namanya bahkan tidak diingat oleh petugas pos, Barnaby memendam sebuah ambisi yang luar biasa tidak biasa: menangkap gambar definitif dari Kucing Belang Tujuh Warna.
+
+Tidak ada seorang pun, kecuali mungkin Barnaby sendiri dan beberapa forum internet yang sangat meragukan, yang benar-benar percaya pada keberadaan makhluk ini. Legenda urban menyebutkan seekor kucing domestik yang, melalui semacam keajaiban genetik atau mungkin paparan tumpahan cat pelangi yang tidak disengaja, memiliki bulu dengan tujuh garis warna berbeda yang berkilauan. Bagi Barnaby, ini bukan sekadar mitos; ini adalah panggilan hidup, sebuah misi suci yang harus dipenuhi dengan persenjataan teknologi rumah tangga yang dimodifikasi secara kreatif. Garasi Barnaby, yang seharusnya menjadi tempat peristirahatan mobil keluarga yang tidak pernah dibelinya, telah berubah menjadi laboratorium seorang ilmuwan gila yang anggaran risetnya berasal dari menjual perabotan lama di pasar loak. Pusat dari semua kegilaan ini adalah sebuah kamera Polaroid antik, model SX-70, yang telah mengalami modifikasi begitu ekstensif sehingga pabrikannya mungkin akan menangis jika melihatnya. Kamera itu kini dilengkapi dengan nosel penyemprot aroma (saat ini diisi dengan campuran rumit antara minyak ikan sarden, ekstrak catnip, dan sedikit parfum ibunya yang sudah kedaluwarsa), sebuah generator suara mini yang mampu menghasilkan frekuensi dari dengkuran lembut hingga pekikan elang (Barnaby beralasan kucing mungkin menyukai variasi), dan sebuah sensor gerak yang dipinjam dari lampu teras tetangga sebelah (tanpa izin, tentu saja).
+
+## Jebakan Versi Beta dan Martabat Seekor Musang
+
+Perangkap pertama Barnaby, yang ia sebut "Proyeksi Felin Kromatik Mark I", adalah sebuah mahakarya kerumitan yang tidak perlu. Itu melibatkan kamera Polaroid yang dimodifikasi, diletakkan di atas tumpukan buku filsafat yang tidak pernah dibaca, dihubungkan melalui serangkaian benang nilon ke sebuah katrol yang terbuat dari gantungan baju kawat, yang pada gilirannya terhubung ke sebuah jaring ikan tua yang tergantung mengancam dari dahan pohon mangga. Teorinya sederhana: ketika Kucing Belang Tujuh Warna yang legendaris itu mendekat, tertarik oleh aroma amis-parfum dan suara decitan kelelawar yang membingungkan, ia akan menyentuh benang nilon, memicu kamera untuk mengambil foto *sekaligus* menjatuhkan jaring.
+
+Pada praktiknya, malam pertama uji coba menghasilkan suara "KLIK-WHIRRR-GEDEBUK" yang diikuti oleh serangkaian geraman marah. Barnaby, yang mengintip dari balik tirai jendela dapurnya dengan kacamata night vision mainan, berlari keluar dengan penuh harap. Jaringnya memang telah turun. Kameranya memang telah memuntahkan selembar foto. Namun, yang terperangkap di bawah jaring bukanlah mahkluk mitologis berwarna-warni, melainkan seekor musang yang tampak sangat terhina, matanya menyipit penuh dendam pada Barnaby. Foto Polaroid yang keluar beberapa saat kemudian mengabadikan momen itu dengan sempurna: seekor musang basah kuyup (rupanya sistem penyiram otomatis halaman juga ikut terpicu), kusut dalam jaring, dengan ekspresi yang jelas-jelas mengatakan, "Aku akan mengingat ini, Kusnandar."
+
+Barnaby mempelajari foto itu dengan saksama. "Hmm," gumamnya, "intensitas aromanya mungkin sedikit terlalu kuat untuk spesies yang lebih kecil. Dan mungkin frekuensi elang kurang menarik bagi mamalia darat. Perlu penyesuaian." Dia sama sekali tidak mempertimbangkan kemungkinan bahwa Kucing Belang Tujuh Warna itu tidak ada, atau bahwa musang memang sering berkeliaran di malam hari.
+
+## Mark II Eskalasi Aroma dan Kurir Pizza yang Malang
+
+Dengan semangat yang tak tergoyahkan oleh kegagalan musang, Barnaby merancang "Resonator Pelangi Otomatis Mark II". Kali ini, ia menambahkan apa yang ia sebut "peningkatan signifikan". Sensor gerak lampu teras diganti dengan sistem laser pointer murah yang dibelinya secara online, yang sinarnya diarahkan ke serangkaian cermin kecil (dicuri dari kotak rias istrinya) untuk menciptakan "zona deteksi" yang lebih luas. Aroma sarden-catnip-parfum kini dilengkapi dengan sedikit keju gorgonzola ("untuk sentuhan eksotis," jelasnya pada dirinya sendiri) dan frekuensi suara kini mencakup rekaman suara ikan paus bungkuk yang diputar mundur dengan kecepatan 0.25x.
+
+Malam uji coba Mark II bertepatan dengan malam Barnaby memesan pizza pepperoni ekstra besar. Sekitar pukul 20:30, suara "BEEP-BEEP-WHIZZ-KLIK-WHIRRR-BRAAAK" yang jauh lebih kompleks dari sebelumnya menggema di halaman belakang. Kali ini diikuti oleh teriakan terkejut dan bunyi kotak kardus jatuh. Barnaby, dengan antisipasi yang lebih besar, melesat keluar.
+
+Hasilnya sungguh... tak terduga. Jaringnya lagi-lagi turun, kali ini dengan presisi yang mengkhawatirkan. Namun, yang terperangkap bukanlah kucing mitos, bukan pula musang yang pendendam, melainkan seorang pemuda kurus berseragam merah terang, terjerat dalam jaring bersama sebuah kotak pizza yang isinya kini menghiasi rumput halaman Barnaby seperti lukisan abstrak yang tragis. Pemuda itu, seorang kurir pizza bernama Dodi, menatap Barnaby dengan campuran kebingungan dan ketakutan. Kamera Polaroid, setia pada tugasnya, memuntahkan gambar Dodi yang terperangkap, matanya melebar, sepotong pepperoni menempel di dahinya.
+
+"Ah," kata Barnaby sambil mengamati foto itu, mengabaikan tatapan memohon Dodi. "Menarik. Tampaknya sistem laser terlalu sensitif terhadap objek bergerak vertikal yang lebih besar. Dan mungkin aroma keju menarik spesies omnivora. Data yang sangat berharga." Butuh waktu dua puluh menit dan sepasang gunting kebun untuk membebaskan Dodi, yang kemudian pergi tanpa mengucapkan sepatah kata pun, hanya meninggalkan aroma pepperoni dan trauma ringan.
+
+## Tetangga yang Menggerutu dan Penjelasan Ilmiah Semu
+
+Kegiatan malam hari Barnaby tidak luput dari perhatian. Bu Puji, tetangga sebelah yang jendela kamarnya menghadap langsung ke halaman belakang Barnaby, mulai mengeluh. Suatu pagi, saat Barnaby sedang mencoba mengkalibrasi ulang emitor aroma dengan menggunakan pengering rambut dan corong dapur, Bu Puji mencegatnya di dekat pagar.
+
+"Pak Barnaby," katanya dengan nada tajam, "semalam ada suara aneh lagi dari halaman Bapak. Seperti ikan paus tersedak dicampur alarm mobil rusak. Dan baunya... seperti ada yang mencoba membuat parfum dari tempat sampah."
+
+Barnaby menegakkan tubuh, memasang ekspresi seorang ilmuwan yang disalahpahami. "Ah, Ibu Puji," katanya dengan nada sabar. "Itu adalah bagian dari eksperimen bio-akustik dan olfaktori lanjutan yang sedang saya lakukan. Tujuannya adalah untuk memetakan respons sensorik fauna nokturnal lokal terhadap stimuli multi-spektral. Khususnya, Felis Catus Multicolor Septemstriata."
+
+Bu Puji mengerutkan kening. "Kucing belang tujuh warna?"
+
+"Tepat!" seru Barnaby, gembira karena ada yang 'mengerti'. "Saya sedang mengembangkan sistem penarik non-invasif menggunakan gelombang suara termodulasi dan feromon sintetik kompleks yang dipicu oleh matriks foton koheren..."
+
+Penjelasan Barnaby berlanjut selama sepuluh menit, melibatkan istilah-istilah seperti "resonansi kuantum", "matriks dispersi aroma", dan "algoritma pemikat probabilistik". Bu Puji hanya mengangguk pelan, matanya menyiratkan bahwa ia lebih percaya pada Kucing Belang Tujuh Warna daripada satu kata pun yang keluar dari mulut Barnaby. Ia mundur perlahan, memutuskan bahwa lebih aman membiarkan Barnaby dengan 'penelitiannya'.
+
+## Mark III Bencana Holografik dan Refleksi Instan
+
+Tidak terpengaruh oleh keluhan tetangga atau nasib malang kurir pizza, Barnaby mempersiapkan puncak karyanya: "Sistem Penangkapan Visual Holo-Atraktif Mark III". Ini adalah monster teknologi rakitan. Kamera Polaroid kini terhubung ke laptop tua yang menjalankan program simulasi cuaca (Barnaby yakin pola angin mempengaruhi penyebaran aroma). Laser diganti dengan proyektor mini murah yang menampilkan hologram bergoyang-goyang dari apa yang Barnaby anggap sebagai tanaman catnip super. Dan puncaknya: sebuah mikrofon yang terhubung ke perangkat lunak pengenalan suara yang diklaim Barnaby dapat membedakan "dengkur tujuh warna" dari dengkuran kucing biasa. Semua ini ditenagai oleh aki mobil bekas yang disambungkan dengan kabel jumper secara serampangan.
+
+Malam peluncuran Mark III adalah malam yang tenang dan sedikit berkabut. Barnaby duduk di kursinya, memantau semuanya dari laptopnya seperti seorang jenderal di ruang perang. Tiba-tiba, sekitar tengah malam, layar laptopnya berkedip-kedip liar. Perangkat lunak pengenalan suara menampilkan grafik yang melonjak. Proyektor mulai memancarkan hologram catnip dengan intensitas penuh. Aki mobil mengeluarkan bunyi mendesis yang mengkhawatirkan.
+
+Lalu... semuanya terjadi sekaligus. Ada kilatan cahaya biru terang dari aki, diikuti suara "ZZZAAAPPP!" yang memekakkan telinga. Listrik di seluruh blok padam seketika. Proyektor meledak kecil, menghujani halaman dengan pecahan plastik. Dan kamera Polaroid, dalam kejang terakhirnya sebelum ikut mati, berhasil memuntahkan satu foto terakhir.
+
+Ketika listrik darurat menyala beberapa menit kemudian, Barnaby tertatih-tatih ke halaman belakang yang gelap dan berasap. Perangkap Mark III hancur berantakan. Di tengah kekacauan itu, tergeletak selembar foto Polaroid. Barnaby mengambilnya. Foto itu menangkap momen bencana dengan detail yang menyedihkan: percikan api dari aki mobil, proyektor yang mulai pecah, dan di tengah semua itu, siluet Barnaby sendiri yang terpantul di permukaan lensa kamera yang pecah, wajahnya diterangi oleh ledakan kecil, matanya melebar karena terkejut dan sedikit hangus. Tidak ada kucing, apalagi yang belang tujuh warna.
+
+Barnaby menatap foto dirinya yang terperangkap dalam kegagalannya sendiri. Dia mengamatinya sejenak, lalu senyum tipis tersungging di bibirnya. "Hampir," bisiknya pada malam yang sunyi. "Frekuensi daya jelas tidak stabil. Tapi matriks holografiknya... nyaris sempurna. Mark IV akan membutuhkan generator independen."
+
+Di suatu tempat di kegelapan, mungkin di atap rumah seberang, seekor kucing hitam biasa menjilat kakinya, sama sekali tidak menyadari keributan atau keberadaan obsesi tujuh warna Barnaby Kusnandar. Dan mungkin memang begitu yang terbaik.
+
+---
+**Illustration:** "A comical nighttime scene in a suburban backyard, illuminated erratically by sparks flying from an old car battery connected haphazardly to wires. A cheap mini projector has just exploded mid-air, showering plastic fragments. A heavily modified, smoking Polaroid SX-70 camera sits amidst the chaos. Reflected in its cracked lens is the wide-eyed, slightly singed face of a man in pajamas (Barnaby), caught in the flash of the mini-explosion. The overall mood is chaotic, absurd, and dimly lit, capturing technological failure in its most humorous form."

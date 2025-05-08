@@ -1,0 +1,70 @@
+# Laminator Perasaan dan Secangkir Teh yang Merajuk
+
+Purnomo Digit menatap cangkir tehnya dengan tatapan nanar. Bukan karena tehnya dingin, atau karena ada serangga eksotis yang memutuskan untuk berenang gaya punggung di dalamnya. Bukan. Masalahnya lebih fundamental: cangkir itu, Cangkir Keramik Kesayangan Bermotif Awan Cumulonimbus yang Sedang Bersin (hadiah dari bibinya yang agak eksentrik), tampak jelas sedang merajuk. Bibirnya (bibir cangkir, tentu saja) sedikit melengkung ke bawah, dan ada aura kekesalan samar yang menguar darinya, seperti aroma kaus kaki basah yang dilupakan di bawah sofa selama tiga purnama. Ini semua gara-gara Laminator Emosi Portabel Merk "Sentosa Abadi" yang baru dimenangkannya.
+
+## ## Promo Absurd dari Koran Kertas Kabur
+
+Semuanya berawal dari sebuah promo undian di "Koran Kertas Kabur," surat kabar lokal Kota Mengambang Alabaster yang terkenal karena dua hal: kualitas cetaknya yang kadang membuat huruf 'e' terlihat seperti angka '8' yang kelelahan, dan berita-beritanya yang seringkali berada di spektrum antara "agak aneh" hingga "apakah editornya baru saja berhalusinasi jamur bercahaya?". Purnomo adalah pelanggan setia, bukan karena kualitas jurnalismenya, tetapi karena ia memiliki hobi unik: mengumpulkan kliping berita tentang kejadian-kejadian sepele yang tidak penting sama sekali. Koleksinya meliputi artikel tentang pola baru pada sayap capung di taman kota, analisis mendalam tentang mengapa kucing tetangga selalu tidur menghadap barat daya, dan investigasi tiga halaman tentang hilangnya satu kancing dari jas patung pendiri kota.
+
+Promo terbaru Koran Kertas Kabur cukup aneh, bahkan untuk standar mereka. Setiap pembaca yang berhasil mengumpulkan lima puluh kliping berita (dengan tema bebas, asalkan sudah melewati proses pengaburan cetak khas koran tersebut) berhak mendapatkan satu "Hadiah Kejutan Sentosa Abadi". Purnomo, dengan koleksi klipingnya yang melimpah ruah seperti arsip konspirasi kadal, tentu saja langsung memenuhi syarat. Ia membungkus rapi lima puluh kliping pilihannya – termasuk berita utama tentang "Kompetisi Tatapan Kosong Antar Ikan Mas Koki Tingkat RT" dan laporan khusus "Fenomena Embun Pagi yang Terlihat Seperti Wajah Pelawak Terkenal" – lalu mengirimkannya ke alamat redaksi yang tertera (yang ditulis tangan dengan tinta yang sedikit luntur di pojok iklan obat kuat herbal).
+
+Seminggu kemudian, sebuah paket berbentuk aneh tiba di depan pintu apartemen terapungnya. Paket itu dibungkus kertas kado bergambar pola geometris yang membingungkan dan diikat dengan pita yang terbuat dari tali rafia daur ulang. Di dalamnya, tergeletak sebuah alat yang tampak seperti persilangan antara pemanggang roti antik dan alat komunikasi alien dari film fiksi ilmiah anggaran rendah: Laminator Emosi Portabel Merk "Sentosa Abadi". Buku manualnya? Tentu saja tidak ada. Yang ada hanyalah secarik kertas – jelas sobekan dari Koran Kertas Kabur – berisi pesan: "Petunjuk Penggunaan akan Dikirim Bertahap Melalui Kliping Acak di Edisi Mendatang. Selamat Menikmati Ketenangan Abadi (atau Semacamnya)!"
+
+## ## Eksperimen Pertama yang Agak Menyebalkan
+
+Purnomo, didorong oleh rasa penasaran ilmiah (dan sedikit kebosanan karena hari itu tidak ada berita menarik tentang pola migrasi semut di dapurnya), memutuskan untuk mencoba alat tersebut. Ia tidak tahu emosi apa yang ingin "dilaminasi". Ia sedang tidak merasa sangat bahagia, sedih, atau marah. Ia hanya merasa... sedikit terganggu. Terganggu oleh suara tetangga sebelah yang menyetel lagu dangdut koplo dengan volume maksimal pada pukul 6 pagi, terganggu oleh harga tahu bulat yang naik lagi, dan terganggu oleh fakta bahwa stasiun televisi favoritnya mengganti serial detektif klasik dengan acara realitas tentang keluarga yang memelihara kapibara sebagai hewan peliharaan.
+
+Maka, dengan perasaan "sedikit terganggu" itu, ia menyalakan laminator. Alat itu berdengung pelan, mengeluarkan cahaya hijau redup yang berkedip-kedip seperti lampu disko yang kehabisan semangat. Ia melihat sekeliling mencari objek untuk eksperimen. Pandangannya jatuh pada Cangkir Keramik Kesayangan Bermotif Awan Cumulonimbus yang Sedang Bersin. "Ah, kenapa tidak?" pikirnya. Ia mengarahkan ujung laminator ke cangkir itu dan menekan tombol merah besar bertuliskan "LAMINASI SEKARANG (Risiko Tanggung Sendiri)".
+
+Tidak ada ledakan. Tidak ada asap. Hanya ada suara *zzzzrrrt* singkat, seperti suara ritsleting macet yang akhirnya menyerah. Cangkir itu tampak sama saja. Purnomo mengangkat bahu, merasa sedikit kecewa. Mungkin alat ini rusak, atau mungkin promo dari Koran Kertas Kabur memang seabsurd itu. Ia mengangkat cangkir untuk membuat teh. Dan saat itulah ia merasakannya. Cangkir itu terasa... berat. Bukan berat fisik, tapi berat secara emosional. Cangkir itu memancarkan aura kekesalan yang sama persis dengan yang ia rasakan beberapa saat lalu. Ketika ia menuangkan air panas, cangkir itu seolah bergetar sedikit, seperti orang yang menahan tangis. Dan yang paling parah, ketika ia mencoba minum, bibir cangkir itu terasa kaku dan menolak didekati, membuat tehnya tumpah sedikit ke kemejanya.
+
+"Oh, tidak," gumam Purnomo. "Aku baru saja melaminasi emosi 'sedikit terganggu'-ku ke cangkir teh kesayanganku."
+
+## ## Perburuan Kliping Petunjuk
+
+Hari-hari berikutnya menjadi neraka kecil bagi Purnomo. Cangkir kesayangannya kini permanen dalam mode merajuk. Ia menolak diisi teh jenis apa pun kecuali chamomile (yang ironisnya membuat Purnomo semakin terganggu), dan kadang-kadang, jika suasana hatinya sedang sangat buruk, ia akan sengaja menggoyangkan diri sedikit saat diletakkan di meja, nyaris jatuh. Purnomo mencoba melaminasi emosi lain ke benda lain – rasa gembira ke sendok garpu (yang membuatnya berdenting riang setiap kali digunakan, sangat mengganggu saat makan malam), rasa kantuk ke bantal (yang membuatnya semakin sulit bangun pagi), dan rasa penasaran ke gagang pintu (yang sekarang selalu sedikit terbuka, seolah ingin mengintip).
+
+Ia sadar bahwa ia membutuhkan petunjuk penggunaan laminator itu, yang tersebar entah di mana dalam edisi-edisi Koran Kertas Kabur. Maka, dimulailah perburuan kliping paling absurd dalam hidupnya. Setiap pagi, ia berlari ke agen koran terapung terdekat, membeli Koran Kertas Kabur, dan membolak-baliknya dengan panik, mencari secarik kertas kecil berisi instruksi. Pencarian ini diperumit oleh fakta bahwa "kliping acak" benar-benar berarti acak. Kadang petunjuk itu terselip di kolom obituari ("Untuk membalikkan proses laminasi, coba laminasi emosi yang berlawanan. P.S: Turut berduka cita atas meninggalnya Tuan Sastro Penggaris, kolektor penggaris ternama"), kadang di iklan baris ("Tombol hijau untuk intensitas rendah. Dijual: Kulkas satu pintu, bisa bicara bahasa Spanyol pasif"), atau bahkan di ramalan cuaca ("PERHATIAN: Jika laminator terlalu panas, siram dengan air kelapa muda. Cuaca besok: Berawan dengan kemungkinan hujan meteor permen kapas").
+
+Purnomo mulai mengumpulkan kliping-kliping petunjuk ini, mencoba merangkainya menjadi manual yang koheren. Ini seperti menyusun puzzle jigsaw yang kepingannya tersebar di seluruh kota dan beberapa di antaranya mungkin sengaja disembunyikan oleh seekor tupai yang usil.
+
+## ## Kekacauan Emosional di Kota Mengambang
+
+Sementara Purnomo sibuk berburu kliping, efek laminasi emosinya mulai menyebar secara tidak sengaja. Sendok garpu yang gembira itu suatu hari terjatuh dari balkon apartemennya dan mendarat di perahu gondola seorang turis. Turis itu, yang tadinya sedang mengeluh tentang harga suvenir yang mahal, tiba-tiba merasa sangat ceria tanpa alasan jelas setelah memungut sendok itu. Ia mulai menyanyikan lagu-lagu pop ceria dengan nada sumbang, membuat pengemudi gondola mempertimbangkan untuk terjun ke kanal berkabut di bawah.
+
+Gagang pintu yang penasaran itu menyebabkan beberapa kesalahpahaman. Seorang petugas pengantar paket, melihat pintu apartemen Purnomo sedikit terbuka, mengira ada orang di dalam dan terus mengetuk selama lima belas menit, sementara Purnomo sedang keluar mencari kliping terbaru (yang ternyata ada di bagian teka-teki silang, sebagai salah satu jawaban: "Alat aneh penyebab cangkir badmood (8 huruf): LAMINATR").
+
+Bantal yang mengantuk itu dipinjam oleh tetangganya, Nyonya Kembang Sepatu, seorang wanita paruh baya yang energinya seperti pembangkit listrik tenaga nuklir mini. Setelah tidur siang menggunakan bantal itu, Nyonya Kembang Sepatu menjadi sangat lesu selama tiga hari, berbicara dengan lambat seperti kura-kura yang sedang meditasi, dan hanya sanggup menonton ulang acara dokumenter tentang sejarah pembuatan penjepit kertas.
+
+Kota Mengambang Alabaster, yang sudah cukup aneh, kini memiliki lapisan keanehan baru berkat emosi-emosi yang terlaminasi secara serampangan pada objek-objek tak berdosa. Ada laporan tentang pot bunga yang tiba-tiba menjadi sangat pemalu dan menolak disiram, bangku taman yang memancarkan aura optimisme berlebihan sehingga membuat orang yang duduk di atasnya memutuskan untuk berhenti dari pekerjaan dan menjadi pelukis awan profesional, dan lampu jalan yang tampaknya mengembangkan rasa humor sarkastik, berkedip-kedip dengan pola aneh setiap kali ada pejabat kota lewat.
+
+Purnomo mulai merasa bertanggung jawab. Laminator Emosi ini, hadiah dari promo absurd, ternyata membawa dampak yang lebih besar dari sekadar cangkir teh yang ngambek. Ia harus menemukan cara mengendalikannya, atau setidaknya menetralkan efeknya pada benda-benda yang sudah terkena.
+
+## ## Kliping Penentu dan Teh yang Kembali Ceria
+
+Pencarian Purnomo akhirnya membawanya ke kantor redaksi Koran Kertas Kabur, sebuah bangunan tua yang miring sedikit ke kiri dan dijaga oleh seekor kucing gemuk yang memakai dasi kupu-kupu (entah ini bagian dari dekorasi atau memang kucing itu punya selera fesyen yang unik). Di dalam, suasananya persis seperti yang dibayangkan: tumpukan kertas menggunung, bau tinta dan debu yang menyengat, dan suara mesin ketik tua yang beradu dengan suara dengkuran samar dari sudut ruangan.
+
+Ia bertemu dengan Pemimpin Redaksi, seorang pria tua bernama Pak Tiktaalik Tua, yang kacamatanya setebal dasar botol soda dan rambutnya berdiri acak seperti baru saja tersengat listrik statis dari karpet bermuatan tinggi.
+
+"Ah, Tuan Digit!" sapa Pak Tiktaalik, matanya berbinar di balik lensa tebalnya. "Pemenang Laminator Emosi! Bagaimana pengalaman Anda? Apakah ketenangan abadi sudah meresap ke dalam jiwa Anda?"
+
+"Tidak persis, Pak," jawab Purnomo, sambil dengan hati-hati menghindari tumpukan koran yang tampak siap longsor. "Cangkir teh saya sekarang membenci saya, sendok saya terlalu bahagia, dan bantal saya membuat tetangga saya koma ringan."
+
+Pak Tiktaalik tertawa terbahak-bahak, suara tawanya seperti kerikil yang digulingkan dalam kaleng kosong. "Luar biasa! Efek yang tidak terduga! Itulah keindahan dari produk 'Sentosa Abadi'! Mereka tidak pernah membosankan."
+
+"Saya mencari kliping petunjuk terakhir, Pak," kata Purnomo. "Saya sudah mengumpulkan instruksi tentang membalikkan proses, intensitas, dan penanganan panas berlebih, tapi sepertinya ada yang kurang. Sesuatu tentang... kalibrasi ulang atau netralisasi total?"
+
+Pak Tiktaalik mengangguk-angguk, lalu mulai mengobrak-abrik tumpukan kertas di mejanya, menyebabkan longsoran kecil berita-berita basi. Setelah beberapa menit yang menegangkan (Purnomo sempat khawatir akan terkubur hidup-hidup di bawah berita utama tentang "Kontroversi Ukuran Lubang Donat Terbaru"), Pak Tiktaalik berseru, "Aha!"
+
+Ia menarik secarik kertas kecil, sobekan dari halaman iklan layanan masyarakat. Kliping itu berbunyi: "Untuk Netralisasi Total Laminasi Emosi: Laminasi objek yang terkena dampak dengan emosi 'Kepuasan Setelah Menemukan Barang yang Hilang'. Sumber emosi ini bisa didapatkan dengan, misalnya, menemukan kunci yang hilang, kaus kaki yang pasangannya lenyap, atau kliping petunjuk terakhir dari promo undian absurd. Efek samping: Objek mungkin akan bersenandung pelan lagu tema acara kuis jadul."
+
+Purnomo merasa lega luar biasa. Akhirnya! Ia memiliki kunci untuk mengembalikan cangkir kesayangannya (dan mungkin kedamaian di apartemennya). Rasa lega dan puas karena berhasil menemukan kliping terakhir ini adalah emosi yang sempurna.
+
+Ia bergegas pulang, Laminator Emosi di tangan. Dengan hati-hati, ia mengarahkan alat itu ke Cangkir Keramik Kesayangan Bermotif Awan Cumulonimbus yang Sedang Bersin. Ia memfokuskan perasaannya pada kepuasan mendalam karena pencariannya berakhir. Ia menekan tombol merah. *Zzzzrrrt!*
+
+Perlahan, aura kekesalan di sekitar cangkir itu memudar. Bibir cangkir itu kembali ke bentuk normalnya yang netral. Purnomo mengangkatnya, dan rasanya ringan, normal. Ia menuangkan teh (kali ini teh hitam biasa, favoritnya), dan cangkir itu menerimanya dengan senang hati. Saat Purnomo menyesap tehnya, ia samar-samar mendengar cangkir itu bersenandung sangat pelan, nada yang mirip sekali dengan lagu tema acara "Siapa Mau Jadi Miliuner?" versi lokal. Sedikit aneh, tapi jauh lebih baik daripada cangkir yang merajuk.
+
+Purnomo tersenyum. Ia menyimpan Laminator Emosi itu di lemari paling atas, di belakang setoples acar mentimun eksperimental yang gagal. Ia memutuskan koleksi klipingnya sudah cukup lengkap untuk saat ini. Mungkin lain kali ia akan mencoba peruntungan dengan promo pengumpulan tutup botol atau kupon diskon sabun cuci. Setidaknya, hadiahnya mungkin tidak akan membuat perabotan rumahnya mengalami krisis perasaan.
+
+---
+**Illustration:** "An Indonesian man, Purnomo Digit, looking distressed, holding a steaming teacup that has a cartoonishly grumpy face drawn onto its side (representing the laminated emotion). In the background, slightly out of focus, is a bizarre retro-futuristic device resembling a toaster mixed with alien tech (the Emotion Laminator) sitting on a table covered in scattered, blurry newspaper clippings from 'Koran Kertas Kabur'. The setting is a slightly misty, whimsical apartment in the floating city of Alabaster."

@@ -1,0 +1,52 @@
+# Saga Tipografi Selokan Metropolitan
+
+## Babak Satu Dimana Sebuah Titik Menjadi Sumber Malapetaka
+
+Barnaby "Satu Spasi" Jones adalah korban dari keyakinannya sendiri. Bukan keyakinan religius atau politik yang muluk-muluk, melainkan keyakinan teguh bahwa hanya ada satu, dan hanya boleh ada satu, spasi setelah tanda titik di akhir kalimat. Keyakinan ini, yang ia pegang sekuat seorang ksatria memegang pedangnya (meskipun pedang Barnaby lebih mirip penggaris tipografi presisi tinggi berbahan titanium yang selalu ia bawa di saku dada), telah membuatnya kehilangan pekerjaan terhormatnya sebagai Kepala Editor Proofread di "Kabar Senja", surat kabar lokal yang bahkan pelanggan setianya pun sering lupa namanya.
+
+Pemecatannya terjadi setelah insiden yang kemudian dikenal sebagai "Perdebatan Spasi Hebat". Barnaby, dalam rapat redaksi yang seharusnya membahas penurunan oplah yang mengkhawatirkan, malah menghabiskan empat puluh tujuh menit (dia menghitungnya) untuk menjelaskan mengapa penggunaan dua spasi setelah titik adalah kejahatan terhadap kemanusiaan, tipografi, dan kemungkinan besar, kucing-kucing di seluruh dunia. Editor Pelaksana, seorang pria bernama Budi yang lebih peduli pada iklan baris daripada kerning, akhirnya kehilangan kesabaran dan menyarankan Barnaby untuk "mengambil spasi"-nya dan pergi sejauh mungkin dari kantor. Barnaby, tentu saja, mengoreksi bahwa yang dimaksud Budi mungkin "mengambil jarak", bukan "mengambil spasi", yang hanya mempercepat proses penandatanganan surat pemecatannya.
+
+Kini, Barnaby menganggur. Hari-harinya diisi dengan kegiatan-kegiatan yang hanya bisa dilakukan oleh orang yang punya terlalu banyak waktu luang dan obsesi yang aneh: mengatur ulang kaleng sarden di dapurnya berdasarkan tanggal kedaluwarsa dan jenis font pada labelnya, mengirim surat keluhan anonim ke perusahaan sereal karena menggunakan Comic Sans pada kemasan edisi terbatas mereka, dan, yang paling menyita waktunya, mengunjungi perpustakaan kota untuk membaca laporan-laporan publik yang membosankan. Ini adalah caranya untuk tetap merasa terhubung dengan dunia teks tercetak, semacam terapi mandiri yang melibatkan debu arsip dan aroma kertas tua.
+
+Di suatu Selasa yang kelabu, saat sedang menelusuri Laporan Tahunan Pemeliharaan Sistem Drainase dan Gorong-Gorong Kota (sebuah dokumen setebal bantal sofa yang tampaknya hanya menarik bagi Barnaby dan mungkin beberapa jenis jamur tertentu), matanya menangkap sesuatu yang membuatnya nyaris menjatuhkan penggaris titanium kesayangannya. Itu dia. Bersembunyi di antara paragraf-paragraf deskripsi monoton tentang penyumbatan pipa dan populasi kecoa: sebuah spasi ganda setelah titik. Lalu satu lagi. Dan satu lagi.
+
+Bagi orang normal, ini hanyalah kesalahan ketik minor. Bagi Barnaby, ini adalah anomali kosmik, sebuah penyimpangan dari tatanan alam semesta tipografi. Awalnya dia mengira itu hanya kecerobohan petugas arsip atau mesin tik yang rewel. Tapi saat dia terus membaca laporan-laporan dari tahun-tahun sebelumnya, pola itu mulai terlihat. Spasi ganda itu tidak acak. Mereka muncul di bagian-bagian tertentu, setelah deskripsi lokasi gorong-gorong spesifik, seolah... seolah mereka adalah pesan tersembunyi. Sebuah kode. Ya, pasti sebuah kode! Siapa lagi yang cukup peduli pada spasi untuk menggunakannya sebagai sandi rahasia selain seseorang yang jenius atau sama gilanya dengan Barnaby? (Barnaby lebih suka opsi pertama).
+
+## Babak Dua Turun Ke Perut Beton Kota
+
+Teori Barnaby tentang Konspirasi Spasi Ganda Gorong-Gorong tidak diterima dengan baik. Pustakawan hanya menatapnya dengan pandangan kosong saat Barnaby mencoba menjelaskan signifikansi spasi *em* versus dua spasi *en*. Mantan rekan kerjanya di "Kabar Senja" mengira dia sudah benar-benar kehilangan akal (mereka selalu curiga). Bahkan ibunya hanya berkata, "Sudah makan siang, Nak? Jangan lupa minum vitaminmu."
+
+Merasa disalahpahami oleh dunia permukaan yang dangkal dan tidak peduli pada keindahan satu spasi, Barnaby memutuskan hanya ada satu jalan: menyelidiki sendiri. Jika gunung tidak mau datang kepada Muhammad, maka Muhammad harus turun ke gorong-gorong dengan membawa penggaris tipografi dan senter.
+
+Dengan berbekal salinan laporan pemeliharaan yang telah ia tandai dengan cermat (setiap spasi ganda dilingkari merah dengan presisi seorang ahli bedah saraf), senter berkekuatan industri, dan tentu saja, penggaris titaniumnya, Barnaby menemukan sebuah pintu masuk gorong-gorong yang terlupakan di belakang toko roti tua yang terkenal karena roti tawarnya yang sekeras batu bata. Lokasi ini, tentu saja, ditandai dengan spasi ganda dalam laporan tahun 1987.
+
+Dunia di bawah tanah ternyata jauh lebih... lembap dari yang dibayangkan Barnaby. Udara terasa berat dengan aroma yang merupakan campuran kompleks antara tanah basah, bahan kimia pembersih samar-samar, dan sesuatu yang Barnaby curigai sebagai keju basi yang sudah berevolusi. Lorong-lorong beton bercabang ke segala arah, diterangi oleh lampu-lampu darurat yang berkedip-kedip seperti sedang mengirim pesan morse putus asa.
+
+Menggunakan laporannya sebagai peta – spasi ganda pertama menunjukkan belokan ke kiri di persimpangan pipa berdiameter tiga meter, spasi ganda berikutnya menandakan lorong menurun yang licin – Barnaby bergerak lebih dalam. Dia mulai ragu. Mungkinkah ini hanya imajinasinya? Mungkinkah dia hanya seorang pria paruh baya pengangguran yang mencari makna di tempat paling tidak mungkin?
+
+Keraguan itu sirna ketika dia sampai di sebuah ruangan besar berbentuk kubah. Di tengah ruangan, terdapat sebuah mekanisme aneh yang tampak seperti persilangan antara mesin cuci industri dan teleskop radio tua. Di panel kontrolnya, terdapat serangkaian tombol dan tuas, tetapi yang paling menarik perhatian Barnaby adalah sebuah slot kecil di samping layar yang berkedip. Di atas slot itu, tertulis instruksi yang diketik rapi (dengan font Helvetica, Barnaby mencatat dengan puas): "Masukkan Spesimen Pengukur Jarak Antar Karakter Standar".
+
+Jantung Barnaby berdegup kencang. Dia merogoh sakunya dan mengeluarkan penggaris tipografi titaniumnya. Ukurannya pas sekali dengan slot itu! Dengan tangan gemetar, dia memasukkan penggarisnya. Mesin itu berdengung hidup, layarnya menyala menampilkan serangkaian angka dan simbol yang tidak Barnaby mengerti, sebelum akhirnya menampilkan satu pesan sederhana: "Validasi Kode Spasi Diterima. Pesanan Diproses: Pizza Pepperoni Ekstra Keju, Lokasi Sektor 7G."
+
+## Babak Tiga Penjelasan Yang Tidak Sepedas Pepperoni
+
+Seorang pria gempal berseragam petugas kebersihan kota muncul dari balik pipa besar, membawa kotak pizza yang masih hangat. Dia tampak terkejut melihat Barnaby.
+
+"Hei! Anda bukan kurir biasa," kata pria itu, matanya menyipit. "Bagaimana Anda bisa mengaktifkan Mesin Pemesan Pizza Bawah Tanah Otomatis (MPPBO)?"
+
+Barnaby, masih sedikit linglung karena aroma pepperoni yang tiba-tiba memenuhi udara gorong-gorong, tergagap, "Spasi... spasi ganda... dalam laporan?"
+
+Pria itu tertawa terbahak-bahak, suara tawanya menggema di kubah beton. "Ah, jadi Anda yang memecahkan kode itu! Kami sudah bertanya-tanya kapan ada orang permukaan yang cukup teliti – atau cukup bosan – untuk menyadarinya."
+
+Ternyata, "Konspirasi Spasi Ganda" bukanlah tentang mata-mata internasional atau harta karun Templar yang hilang. Itu adalah sistem yang dirancang oleh para pekerja gorong-gorong yang lelah membayar biaya pengiriman pizza yang mahal dan sering kali tidak mau mengantar sampai ke mulut gorong-gorong. Mereka meretas sistem pelaporan kota, menggunakan spasi ganda sebagai kode biner sederhana untuk menentukan jenis pizza, topping, dan lokasi pengiriman di dalam jaringan gorong-gorong yang luas. Spasi ganda setelah nama lokasi berarti "pesan sekarang", spasi ganda setelah deskripsi masalah pipa menandakan "topping jamur", dan seterusnya. MPPBO, yang dirakit dari suku cadang bekas dan sedikit keajaiban teknik amatir, akan mengirimkan pesanan secara nirkabel ke beberapa kedai pizza terpilih di permukaan yang bersedia bekerja sama (dengan diskon besar, tentu saja). Penggaris tipografi Barnaby secara kebetulan memiliki ketebalan dan panjang yang tepat untuk berfungsi sebagai kunci aktivasi universal, sesuatu yang tidak pernah terpikirkan oleh para insinyur pizza bawah tanah itu.
+
+"Jadi," kata Barnaby, merasa sedikit kecewa namun juga terkesan dengan kecerdikan sistem tersebut, "Semua ini... hanya untuk pizza?"
+
+"Hanya untuk pizza?" Pria itu mengangkat alis. "Kawan, ini tentang efisiensi logistik, pengoptimalan sumber daya, dan mendapatkan pepperoni panas di lingkungan kerja yang paling tidak ramah di kota! Ini adalah puncak peradaban gorong-gorong!"
+
+Barnaby merenung. Mungkin dia salah selama ini. Mungkin signifikansi spasi tidak terletak pada aturan tata bahasa yang kaku, tetapi pada kemampuannya untuk menyampaikan pesan yang paling mendasar: keinginan manusia (bahkan di bawah tanah) untuk mendapatkan makanan Italia yang lezat.
+
+Dia ditawari sepotong pizza sebagai imbalan atas kerahasiaannya. Saat dia menggigit pizza pepperoni ekstra keju teraneh yang pernah dia makan, di tengah gorong-gorong yang remang-remang, ditemani petugas kebersihan yang filosofis, Barnaby menyadari sesuatu. Mungkin ada tempat untuk lebih dari satu spasi dalam hidupnya. Atau setidaknya, ada tempat untuk pizza yang dipesan dengan cara yang sangat, sangat spesifik. Dia bahkan mulai berpikir untuk menawarkan jasanya sebagai konsultan efisiensi kode spasi untuk sistem pemesanan bawah tanah mereka. Dunia tipografi mungkin telah menolaknya, tetapi dunia gorong-gorong tampaknya baru saja terbuka.
+
+---
+**Illustration:** "A man in slightly disheveled office attire (Barnaby) looking bewildered, standing inside a vast, dimly lit concrete sewer pipe junction. In front of him is a bizarre, cobbled-together machine made of old washing machine parts and pipes (the MPPBO), with a glowing screen displaying 'Pepperoni Pizza Extra Cheese Confirmed!'. A portly sewer worker in overalls cheerfully offers Barnaby a slice of pizza from a steaming box. Barnaby is holding a shiny, ruler-like object (his typography ruler) half-inserted into a slot on the machine. The scene should be absurdly lit and slightly grimy, capturing a strange mix of mundane bureaucracy and underground pizza conspiracy."

@@ -1,0 +1,44 @@
+# Burung Purba Penyebab Antarmuka Gundah
+
+## Prolog Kehitaman Piksel
+
+Barnaby Buttercup, seorang pria yang namanya terdengar jauh lebih ceria daripada pembawaannya yang cenderung muram seperti langit mendung sebelum badai tagihan kartu kredit, adalah seorang Desainer Antarmuka Senior di Korporasi Kreasi Kilat (KKK). Pekerjaannya, pada intinya, adalah memastikan bahwa jutaan orang dapat menatap layar ponsel atau komputer mereka selama berjam-jam tanpa mata mereka menjerit minta ampun. Spesialisasinya adalah 'Mode Gelap'—sebuah konsep revolusioner yang membuat segalanya terlihat seperti terjadi di dalam lemari yang sangat rapi, konon untuk mengurangi ketegangan mata, padahal lebih sering digunakan agar orang bisa diam-diam memeriksa media sosial di tengah rapat penting tanpa ketahuan bos.
+
+Barnaby sangat, sangat serius tentang Mode Gelap. Baginya, perbedaan antara `#1E1E1E` dan `#1F1F1F` bukanlah sekadar satu digit heksadesimal, melainkan jurang pemisah antara peradaban digital yang tercerahkan dan kekacauan barbar piksel terang benderang. Hidupnya adalah simfoni sunyi dari klik tetikus, desahan pasrah saat melihat gradien yang salah, dan konsumsi kafein dalam dosis yang akan membuat kolibri terlihat lesu.
+
+## Seekor Anomali Berbulu di Ruang Server
+
+Suatu Selasa pagi yang biasa-biasa saja (artinya, hujan gerimis dan mesin kopi kantor rusak lagi), sebuah memo internal mendarat di kotak masuk digital Barnaby. Memo tersebut, yang ditulis dengan gaya bahasa korporat yang begitu kaku hingga bisa digunakan sebagai penggaris, mengumumkan "Integrasi Aset Biologis Baru ke dalam Lingkungan Pengujian Beta Multi-Platform". Barnaby, yang terbiasa menerjemahkan jargon semacam itu, berasumsi ini paling banter adalah jenis kaktus baru untuk meja resepsionis atau mungkin seekor ikan mas hias untuk akuarium di lobi. Dia mengabaikannya dan kembali tenggelam dalam perdebatan sengit di forum daring tentang radius lengkung sudut tombol 'Batal'.
+
+Dia salah besar. 'Aset Biologis Baru' itu ternyata adalah Percival, seekor burung Dodo. Ya, Dodo. Spesies yang seharusnya sudah punah bersamaan dengan celana *bell-bottoms* dan kaset video Beta. Rupanya, KKK, dalam upayanya yang tak kenal lelah untuk 'berinovasi melampaui batas', telah mendanai proyek kloning rahasia di fasilitas bawah tanah mereka (yang lokasinya dirahasiakan bahkan dari petugas kebersihan). Percival adalah hasil sukses (atau mungkin tidak terlalu sukses, mengingat sifatnya yang kikuk) pertama mereka.
+
+Dan mengapa Dodo ini dimasukkan ke 'Lingkungan Pengujian Beta'? Menurut memo lanjutan dari Brenda Bagian Sumber Daya Manusia (yang komunikasinya selalu terasa seperti dibacakan oleh robot pembaca berita yang sedikit sedih), ini adalah bagian dari "Inisiatif Umpan Balik Lintas Spesies" untuk memastikan produk KKK benar-benar intuitif. Percival ditempatkan di sebuah kubah bio-akrilik super canggih di sudut ruang server yang dingin, konon untuk menguji "dampak iklim mikro terkontrol pada interaksi pengguna non-primata". Di dekat kubahnya, diletakkan semangkuk biji bunga matahari jenis "Goliath Gold" yang berkilauan aneh, makanan favorit Percival (ini detail penting, meskipun Barnaby tidak menyadarinya saat itu).
+
+## Ketika Mode Gelap Mulai Bertingkah Aneh
+
+Tak lama setelah kedatangan Percival, hal-hal aneh mulai terjadi pada Mode Gelap kesayangan Barnaby. Teks akan berkedip lalu menghilang seperti hantu digital. Palet warna tiba-tiba berubah menjadi kombinasi norak ungu limau dan oranye neon yang menyakitkan mata. Tombol-tombol melayang tanpa tujuan di layar seolah-olah mereka baru saja bertengkar hebat dengan tata letak induknya. Dan yang paling aneh: semua ini HANYA terjadi saat Mode Gelap diaktifkan. Mode terang berjalan mulus seperti jalan tol baru diresmikan.
+
+Barnaby panik. Ini adalah bencana. Ini adalah penghinaan terhadap seninya. Dia menyalahkan semua kemungkinan: kode backend yang ditulis oleh programmer magang yang mungkin dibayar dengan kupon pizza, pengguna beta yang pasti sengaja menekan semua tombol sekaligus sambil menumpahkan soda ke keyboard, atau mungkin fluktuasi medan magnet bumi yang tidak terduga. Dia bekerja lembur, menenggak kopi instan yang rasanya seperti air cucian kaus kaki bekas, matanya merah bukan hanya karena kurang tidur tapi juga karena frustrasi murni.
+
+Dia mencoba berkonsultasi dengan Dr. Alistair Finch, seorang pria eksentrik dengan janggut lebat yang diberi jabatan muluk "Konsultan Keanekaragaman Hayati Internal" (alias pawang Dodo). Namun, setiap kali Barnaby mencoba menjelaskan tentang *rendering engine* atau *framework JavaScript*, Dr. Finch malah mengalihkan pembicaraan ke sistem pencernaan Percival yang "luar biasa efisien" atau betapa lucunya cara Dodo itu mencoba mematuk bayangannya sendiri. Dr. Finch juga memiliki kebiasaan ceroboh menumpahkan biji bunga matahari Goliath Gold di sekitar ruang server saat mengisi mangkuk Percival.
+
+## Pencerahan di Tengah Keputusasaan (dan Biji Bunga Matahari)
+
+Setelah malam tanpa tidur yang ke sekian, didorong oleh keputusasaan dan sisa-sisa kafein terakhir di sistemnya, Barnaby menyadari pola aneh. Laporan bug paling sering muncul dari terminal pengujian yang terletak paling dekat dengan kubah bio Percival. Dengan langkah gontai seorang pria yang mempertanyakan pilihan hidupnya, dia mendekati ruang server yang berdengung.
+
+Di sana, di bawah cahaya biru redup dari rak server, dia melihatnya. Percival, si Dodo kikuk, sedang asyik mematuk-matuk beberapa biji Goliath Gold yang tumpah di dekat sebuah tablet pengujian yang menampilkan antarmuka Mode Gelap. Setiap kali paruh Percival menyentuh biji-biji itu di dekat layar, layar tablet berkedip liar, warnanya berubah kacau, persis seperti bug yang menghantuinya.
+
+Sebuah bola lampu imajiner (mungkin mode gelap juga) menyala di atas kepala Barnaby. Biji bunga matahari Goliath Gold! Dia samar-samar ingat membaca brosur promosi KKK tentang biji itu – hasil rekayasa genetika untuk "kilau maksimal dan kandungan nutrisi superior", yang secara tidak sengaja juga memberinya muatan statis yang aneh. Muatan statis ini, tampaknya, berinteraksi secara destruktif dengan frekuensi cahaya biru rendah yang dipancarkan oleh layar dalam Mode Gelap, tetapi tidak berpengaruh pada cahaya terang Mode Normal. Pelakunya bukanlah kode yang buruk atau pengguna yang ceroboh. Pelakunya adalah seekor burung punah yang kecanduan camilan berlistrik statis!
+
+## Resolusi yang Tidak Memuaskan Secara Logis
+
+Barnaby, dengan semangat penemu yang baru saja memecahkan misteri alam semesta (atau setidaknya misteri bug antarmuka), bergegas melaporkan temuannya. Dia menjelaskan dengan hati-hati kepada Brenda dari HR dan manajernya tentang interaksi kompleks antara unggas prasejarah, biji-bijian bermuatan statis, dan teknologi layar OLED.
+
+Mereka menatapnya kosong sejenak, lalu bertukar pandang penuh pemahaman (yang salah total). "Luar biasa, Barnaby!" seru manajernya. "Kamu telah mengidentifikasi masalah *usability* lintas spesies yang krusial! Ini terobosan!" Brenda menambahkan, "Saya akan segera membentuk komite baru untuk menyusun 'Protokol Interaksi Avian-Digital Non-Disruptif'." Dr. Finch hanya menyarankan untuk mencoba memberi Percival jenis biji yang berbeda, mungkin yang tidak terlalu "elektrik".
+
+Solusi akhir Barnaby sama absurdnya dengan masalahnya: dia merancang sangkar Faraday mini dari jaring kawat dapur untuk wadah biji bunga matahari Percival dan memindahkan tempat bertengger favorit Dodo itu beberapa meter lebih jauh dari peralatan sensitif. Ajaibnya, itu berhasil. Mode Gelap kembali stabil, indah, dan menenangkan seperti seharusnya.
+
+Barnaby menerima bonus kecil yang hampir tidak cukup untuk membeli mesin kopi yang layak dan sebuah piagam penghargaan atas "Pemecahan Masalah Inovatif dalam Kondisi Ekologi Variabel". Dia kembali ke mejanya, ke dunianya yang terdiri dari kode heksadesimal dan piksel yang sempurna. Dia tidak belajar apa pun tentang absurditas keberadaan, ironi korporat, atau fakta bahwa terkadang, masalah paling rumit di dunia teknologi tinggi bisa disebabkan oleh seekor burung gemuk yang menyukai camilan aneh. Mode Gelap telah diselamatkan, dan bagi Barnaby, hanya itu yang penting. Percival? Ah, itu hanya variabel tak terduga lainnya dalam matriks pengujian.
+
+---
+**Illustration:** "A dimly lit, chaotic server room. In the center foreground, a very confused-looking Dodo bird (Percival) is pecking enthusiastically at a small pile of unnaturally shiny sunflower seeds spilled next to a tablet computer. The tablet screen is displaying a 'dark mode' interface that is glitching wildly with psychedelic colors and distorted text. In the background, a frazzled office worker (Barnaby) with messy hair and glasses perched on his nose is staring at the scene with wide-eyed, horrified realization, holding a half-eaten, sad-looking biscuit. Wires snake everywhere, and a ridiculously high-tech acrylic biodome sits awkwardly in a corner."

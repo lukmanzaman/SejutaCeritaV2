@@ -1,0 +1,68 @@
+# Misteri Hilangnya Hari Selasa di Antah Berantah
+
+Desa Lupa Hari, sebuah tempat yang namanya belakangan ini terasa semakin harfiah, tergeletak malas di antara lembah sawah berbisik dan sungai yang airnya tampak berpikir dua kali sebelum mengalir. Kehidupan di sini biasanya berjalan dengan ritme yang unik, campuran antara kalender Masehi, kalender Jawa, dan kapan ayam jago milik Pak Lurah memutuskan untuk berkokok nyaring. Namun, beberapa waktu terakhir, bahkan ayam jago Pak Lurah pun tampak bingung, seringkali berkokok di tengah malam buta seolah baru saja mendapat pencerahan tentang harga telur puyuh di pasar global. Penduduk desa mulai merasakan keanehan—hari-hari terasa memanjang, melebur satu sama lain seperti dodol Garut yang terlalu lama dijemur. Ini semua bermula, meskipun tak ada yang menyadarinya secara langsung, dari sebatang kapur tulis yang tak biasa.
+
+## Penemuan di Bawah Beringin Ragu-Ragu
+
+Adalah Pak Bejo Gundala Putra Petir, seorang pensiunan guru SD yang kini mengisi hari-harinya dengan menggambar diagram-diagram rumit nan tak bertujuan di dinding rumahnya, yang pertama kali menemukan benda penyebab kekacauan temporal ini. Nama "Gundala Putra Petir" adalah tambahan yang ia berikan sendiri setelah lupa nama tengah aslinya seusai membaca komik lawas—sebuah detail kecil yang seharusnya menjadi pertanda. Suatu sore, saat sedang mencari inspirasi diagramatik di dekat pohon beringin tua yang terkenal suka berubah pikiran tentang arah tumbuhnya (penduduk desa menyebutnya Beringin Ragu-Ragu), mata Pak Bejo menangkap secuil benda putih berkilauan di antara akar-akar pohon yang mencuat seperti jari-jari filsuf kebingungan.
+
+Benda itu adalah sebatang kapur tulis. Bentuknya sempurna, warnanya putih bersih menyilaukan, dan terasa anehnya dingin di genggaman, padahal matahari sore sedang bersemangat memancarkan kehangatannya. Kapur itu tampak berbeda dari kapur-kapur biasa yang rapuh dan berdebu. Yang ini solid, halus, dan memancarkan aura... entahlah, aura "lupa tanggal merah". Pak Bejo, yang selalu antusias dengan alat tulis baru (sebuah sisa-sisa semangat mengajarnya), membawa pulang kapur itu dengan gembira. "Lumayan," pikirnya, "bisa untuk menggambar skema perputaran nasib roda pedati." Ia sama sekali tidak tahu bahwa kapur itu akan membuat roda waktu di desanya berhenti berputar sama sekali.
+
+Malam itu, Pak Bejo mulai menggunakan kapur barunya. Ia menggambar diagram pertama: "Siklus Hidup Nyamuk Galau". Goresan kapur di dinding papan rumahnya terasa begitu mulus, meninggalkan jejak putih terang yang seolah menyerap cahaya lampu teplok. Anehnya, setelah selesai menggambar, Pak Bejo merasa sedikit linglung. Ia lupa di mana meletakkan kacamata bacanya, padahal benda itu bertengger manis di ujung hidungnya. Ia juga lupa apakah sudah makan malam atau baru mau mulai. "Ah, mungkin faktor U," gumamnya, lalu melanjutkan menggambar diagram kedua: "Analisis Komparatif Rasa Kopi Pagi dan Kopi Sore Ditinjau dari Perspektif Kelelawar".
+
+## Gejala Aneh di Sudut Desa
+
+Keesokan paginya, efek kapur mulai merambat secara halus. Maimunah, istri Pak Bejo, yang biasanya bangun paling pagi untuk menyiapkan sarapan, baru terjaga ketika matahari sudah sepenggalah tingginya. "Astaga, kok rasanya baru kemarin ya hari Minggu?" gumamnya sambil mengucek mata, padahal kemarin jelas-jelas hari Rabu—atau mungkin Kamis? Ia tidak yakin. Di warung kopi Wakijan, perdebatan sengit terjadi bukan soal politik atau harga gabah, tapi soal hari apa sebenarnya hari itu. Wakijan bersikeras kemarin adalah Jumat Kliwon karena ia merasa baru saja mencuci kerisnya, sementara Pak RT yakin kemarin hari Senin karena ia masih merasa pegal-pegal sisa kerja bakti (yang entah kapan dilakukannya).
+
+Efek paling terasa mungkin di warung ketoprak Ibu Siti. Ibu Siti, yang kini dikenal sebagai Ibu Siti Penjual Ketoprak Kuantum, semakin eksentrik. Ia mulai menyajikan ketoprak dengan konsep probabilistik. "Ini lontongnya mungkin ada, mungkin tidak, tergantung Mas nya bayar dulu atau lihat dulu," jelasnya pada seorang pelanggan yang kebingungan. Saus kacangnya kadang muncul melimpah, kadang hanya berupa sugesti aroma kacang di udara. Anehnya, pelanggan tetap datang, mungkin karena sensasi ketidakpastian itu menambah cita rasa petualangan dalam sarapan mereka. Atau mungkin karena mereka juga lupa rasa ketoprak yang normal itu seperti apa.
+
+Adik Budi, bocah lelaki yang terkenal dengan imajinasinya yang liar, adalah salah satu yang paling "produktif" dalam era kelupaan waktu ini. Beeberapa hari setelah Pak Bejo mulai aktif menggunakan kapur misteriusnya, Adik Budi mendeklarasikan bahwa ia adalah seorang Pemimpi Profesional dan mulai mengerjakan proyek ambisiusnya: membangun jembatan ke bulan menggunakan sandal jepit bekas, lem kanji, dan optimisme yang berlebihan. Tanpa adanya jadwal sekolah yang mengikat (karena guru-gurunya juga lupa kapan harus masuk mengajar), Budi bekerja keras setiap hari—atau setidaknya, setiap periode terang antara satu periode gelap dengan periode gelap berikutnya. "Jembatan ini akan selesai sebelum... sebelum apa ya?" katanya sambil memaku sandal merek 'Swallow Terbang' ke sebatang bambu. "Pokoknya sebelum lupa cara naik jembatan."
+
+## Libur Panjang yang Tak Direncanakan
+
+Minggu pertama berlalu dalam kabut kebingungan yang nyaman. Orang-orang mulai terbiasa dengan ketidakpastian temporal. Kantor kepala desa tutup tanpa pengumuman, karena Pak Lurah lupa di mana kunci kantornya, dan lebih penting lagi, lupa kenapa ia harus ke kantor. Pasar desa tetap buka, tapi jam operasionalnya menjadi sangat fleksibel, tergantung kapan para pedagang merasa "mood" untuk berjualan. Sekolah Dasar Negeri Lupa Hari tak pernah memulai semester baru setelah libur pendek—yang kini terasa seperti sudah berlangsung selama bertahun-tahun. Para murid senang, tentu saja. Para guru... yah, mereka juga lupa kalau mereka seharusnya merasa khawatir.
+
+Pak Bejo, sang sumber masalah yang tak sadar, terus melanjutkan proyek diagramatiknya. Dinding rumahnya kini penuh dengan gambar-gambar aneh: "Peta Perasaan Batu Kali", "Algoritma Mimpi Seekor Cicak", "Hubungan Simbiosis Mutualisme antara Sendok Garpu dan Kesabaran Menunggu Makanan". Setiap kali ia menggoreskan kapur itu, lapisan kabut amnesia waktu di desa terasa semakin tebal. Ia sendiri tampak semakin pelupa, seringkali menyapa pohon pisang di halaman belakang rumahnya dengan nama keponakannya dari kota.
+
+Suatu hari, seorang petugas sensus dari kecamatan sebelah mencoba memasuki Desa Lupa Hari. Ia datang dengan membawa formulir dan semangat birokrasi yang membara. Namun, begitu ia melewati gapura desa yang terbuat dari bambu kuning dan dihiasi lampion bekas Imlek tahun lalu (yang lupa diturunkan), semangatnya menguap. Ia duduk di bawah pohon randu, memandangi formulirnya dengan tatapan kosong. "Saya... mau ngapain ya di sini?" gumamnya. Setengah jam kemudian, ia terlihat sedang asyik membantu Adik Budi menyusun sandal jepit untuk fondasi jembatan bulan, benar-benar lupa akan tugas negaranya. Ia tak pernah kembali ke kantor kecamatan. Kabarnya, ia sekarang menjadi ahli strategi penempatan sandal jepit di tim Adik Budi.
+
+Liburan panjang tak berujung ini memiliki efek yang aneh. Di satu sisi, tingkat stres penduduk menurun drastis. Tidak ada lagi deadline, tidak ada lagi jadwal rapat, tidak ada lagi keharusan mengingat hari ulang tahun mertua. Di sisi lain, persediaan beberapa barang mulai menipis. Toko kelontong Wakijan kehabisan stok mi instan rasa kari ayam favorit warga. Ibu Siti mulai kesulitan mendapatkan kacang tanah berkualitas untuk saus kuantumnya. Tapi, kepanikan tidak terjadi. Orang-orang hanya mengangkat bahu. "Ya sudahlah, mungkin besok ada lagi," kata mereka, tanpa tahu pasti kapan "besok" itu akan tiba.
+
+## Krisis Mi Instan dan Pencerahan Diagramatis
+
+Puncak keanehan terjadi ketika persediaan mi instan benar-benar habis di seluruh desa. Ini adalah krisis eksis... eh, maksudnya krisis pangan skala kecil yang cukup mengguncang fondasi kenyamanan temporal warga Desa Lupa Hari. Untuk pertama kalinya dalam waktu yang terasa sangat lama, ada sedikit keresahan. "Bagaimana kita bisa melewati malam tanpa semangkuk mi kuah hangat?" keluh seorang warga di pos ronda (yang kini berfungsi sebagai tempat bertukar cerita ngalor-ngidul tanpa henti).
+
+Keresahan ini entah bagaimana sampai ke telinga Pak Bejo. Bukan karena ada yang memberitahunya secara langsung—komunikasi di desa menjadi agak lambat dan sering tersesat—tapi lebih karena ia merasakan getaran kolektif keinginan akan mi instan di udara. Malam itu, sambil merenungkan kelangkaan mi instan dan memandangi diagram-diagramnya yang memenuhi dinding, Pak Bejo merasakan dorongan aneh. Ia mengambil Kapur Lupa Waktu itu lagi.
+
+Kali ini, ia tidak menggambar siklus atau algoritma. Tanpa sadar, tangannya mulai menggambar sesuatu yang berbeda. Sebuah spiral raksasa, dimulai dari tengah dinding, melingkar keluar dengan presisi yang mengejutkan. Di pusat spiral itu, ia menggambar simbol yang tampak seperti jam weker yang sedang meleleh, dikelilingi oleh gambar-gambar kecil mi instan berbagai merek (termasuk merek parodi seperti "Indomai" dan "Sarimie Rasa Kemarin Sore"). Ia menggambar dengan khusyuk, seolah sedang melakukan ritual kuno. Kapur itu terasa semakin dingin di tangannya. Goresan putihnya tampak bersinar lebih terang dari biasanya.
+
+Apa yang digambar Pak Bejo sebenarnya? Itu adalah Chekhof's Gun diagram. Eh, bukan, itu adalah diagram yang secara tidak sengaja merupakan representasi visual dari struktur waktu yang kacau di desa, sekaligus—tanpa ia ketahui—formula pembaliknya. Atau mungkin formula untuk membuatnya semakin kacau? Narator sendiri agak lupa detailnya, mungkin efek kapurnya menular lewat cerita ini. Yang jelas, diagram spiral itu terasa... penting.
+
+## Intervensi Sandal Jepit dan Kembalinya Hari Selasa (Mungkin)
+
+Saat Pak Bejo sedang asyik menyempurnakan gambar mi instan di diagram spiralnya, Adik Budi kebetulan lewat di depan rumahnya. Ia sedang mencari sandal jepit warna biru langit ukuran 42 untuk pilar utama jembatan bulannya. Melihat pintu rumah Pak Bejo terbuka dan dinding yang penuh gambar menarik, ia masuk tanpa permisi (konsep privasi juga agak kabur di Desa Lupa Hari).
+
+Mata Budi langsung tertuju pada diagram spiral raksasa itu. Ia tidak mengerti artinya, tapi gambar jam meleleh dan mi instan itu tampak sangat menarik. Lalu, ia melihat Kapur Lupa Waktu tergeletak di lantai dekat kaki Pak Bejo. Didorong oleh impuls kekanak-kanakan dan mungkin sedikit pengaruh kosmik dari proyek jembatan bulannya, Budi memungut kapur itu.
+
+"Pak Bejo, ini kurang gambar roket!" seru Budi riang.
+
+Sebelum Pak Bejo yang sedang setengah terhipnotis oleh spiralnya bisa bereaksi, Budi menggoreskan kapur itu tepat di tengah-tengah spiral, menggambar sebuah roket sederhana yang terbang menuju gambar jam meleleh.
+
+*ZZZZTTTT!*
+
+Suara mendesis aneh terdengar, bukan dari kapur, tapi seolah dari udara di sekitar mereka. Dinding bergambar itu berkedip sekejap, cahaya putih dari goresan kapur menyala terang lalu meredup. Pak Bejo tersentak, mengedipkan mata seolah baru bangun dari tidur panjang. Ia melihat sekeliling, kebingungan.
+
+"Lho, Budi? Kamu ngapain di sini? Ini kan... eh, hari apa ya ini?" tanya Pak Bejo, suaranya terdengar lebih jernih dari biasanya.
+
+Budi sendiri tampak sedikit kaget. "Nggak tahu, Pak. Tadi saya mau gambar roket buat..." Ia berhenti, menatap tangannya yang memegang kapur. "Buat apa ya?"
+
+Perlahan, kabut di benak mereka seolah sedikit menipis. Di luar, ayam jago Pak Lurah tiba-tiba berkokok dengan mantap, tepat saat fajar mulai menyingsing. Di warung Wakijan, orang-orang mulai saling bertanya, "Eh, rasanya kemarin Senin ya? Berarti hari ini..."
+
+"...Selasa?" seorang warga menyahut ragu.
+
+Kata "Selasa" menggema pelan di udara desa. Sebuah kata yang sudah lama terlupakan. Apakah waktu telah kembali? Sulit dikatakan. Ibu Siti masih menawarkan ketoprak dengan lontong probabilistik, tapi ia sekarang memberi label harga yang jelas. Adik Budi masih memandangi tumpukan sandal jepitnya, tapi ia mulai berpikir mungkin lebih realistis membangun rumah pohon dulu.
+
+Pak Bejo menatap diagram spiral di dindingnya. Goresan roket Budi tampak menyatu dengan aneh di tengahnya. Kapur Lupa Waktu kini terasa biasa saja, sedikit hangat oleh genggaman tangan Budi. Apakah efeknya sudah hilang? Atau hanya berubah bentuk? Desa Lupa Hari mungkin telah menemukan kembali hari Selasa, atau mungkin mereka hanya memutuskan secara kolektif bahwa hari ini adalah Selasa, dan akan terus begitu sampai ada yang menggambar sesuatu yang baru dengan kapur lain. Libur panjang tak terencana itu mungkin telah berakhir, atau mungkin hanya memasuki fase baru yang sedikit lebih terstruktur. Yang pasti, persediaan mi instan tiba-tiba muncul kembali di warung Wakijan pagi itu, seolah dikirim oleh kurir antar dimensi yang baik hati. Dan itu, bagi warga Desa Lupa Hari, sudah cukup menjadi alasan untuk merayakan hari Selasa—atau apapun nama hari itu sebenarnya.
+
+---
+**Illustration:** "A whimsical Indonesian village scene: An elderly man (Pak Bejo) with a slightly confused but content expression stands back from a house wall completely covered in bizarre, intricate chalk diagrams (spirals, melting clocks, philosophical flowcharts about chickens). In the foreground, a small boy (Adik Budi) proudly holds up a ridiculously tall, wobbly tower made of mismatched colorful flip-flops. Nearby, a woman (Ibu Siti) tends to a food cart labeled 'Ketoprak Kuantum', offering a plate where the peanut sauce seems to shimmer uncertainly. The overall atmosphere is sunny, lazy, and cheerfully absurd, with villagers milling about in a state of pleasant temporal confusion."

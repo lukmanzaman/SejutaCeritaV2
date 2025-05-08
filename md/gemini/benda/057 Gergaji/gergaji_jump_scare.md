@@ -1,0 +1,38 @@
+# Riwayat Alat Potong dan Kejutan Murahan
+
+## Departemen Kejutan Spontan dan Perawatan Benda Tajam
+
+Barnaby Featherstonehaugh (diucapkan "Fanshaw", jangan tanya kenapa, ini melibatkan wasiat buyut yang sangat spesifik dan seekor burung beo yang salah dengar) adalah seorang Konsultan Senior di bidang Ketakutan Sesaat yang Bersertifikat Internasional. Pekerjaannya, sederhananya, adalah membuat orang melompat kaget, tetapi dengan gaya dan presisi artistik. Bukan sekadar "Boo!" dari balik tirai; Barnaby merancang pengalaman kejut multi-sensori yang melibatkan pencahayaan strobo, efek suara terkalibrasi, dan kadang-kadang, semprotan halus aroma roti panggang yang gosong untuk disorientasi olfaktori. Kantornya, "Kejutan Elegan & Rekan", beroperasi dari sebuah ruang bawah tanah yang dulunya adalah toko keju, dan masih sedikit berbau Gorgonzola pada hari-hari lembap.
+
+Di sisi lain kota, di sebuah gudang yang suhunya diatur dengan cermat, tinggallah Reginald Grimthorpe. Reginald adalah Presiden, Sekretaris, Bendahara, dan satu-satunya anggota dari "Perhimpunan Pelestari Gergaji Hias Pra-Industri". Koleksinya bukan sembarang gergaji; Reginald mengkhususkan diri pada alat-alat potong yang dibuat sebelum penemuan baut heksagonal standar, yang ia anggap sebagai awal dari kemerosotan estetika perkakas. Permata koleksinya adalah "Seraphina", sebuah gergaji tangan buatan tahun 1788 dengan gagang bertatahkan ibu mutiara dan ukiran rumit berupa malaikat yang tampak bosan sedang menggergaji awan. Reginald merawat Seraphina seolah-olah itu adalah artefak suci, yang memang, baginya, hampir begitu.
+
+Nasib, dalam kejenakaannya yang tak terbatas dan seringkali tidak praktis, memutuskan bahwa jalur Barnaby dan Reginald harus bersinggungan di acara tahunan "Malam Apresiasi Sejarah Lokal dan Penggalangan Dana untuk Perbaikan Atap Bocor Balai Kota". Barnaby disewa untuk memberikan "sentuhan modern" pada acara yang biasanya sekering roti tawar kemarin sore. Reginald, di sisi lain, dibujuk untuk memamerkan Seraphina sebagai bagian dari pameran "Alat Kerja Nenek Moyang Kita".
+
+## Rencana Kejutan dan Ritual Pembersihan
+
+Barnaby telah merancang apa yang ia sebut sebagai "Momen Terkesiap Terkoordinasi". Rencananya melibatkan proyektor laser mini yang tersembunyi di pot pakis palsu, yang akan menembakkan siluet singkat seekor tupai berukuran tidak wajar ke dinding tepat di belakang kepala Walikota Prudence Pringle saat beliau memulai pidato sambutannya. Ini akan diiringi oleh suara rekaman berkualitas tinggi dari kacang kenari yang jatuh ke dalam kaleng biskuit kosong, diputar melalui speaker tersembunyi di bawah taplak meja prasmanan. "Subtil, namun efektif," gumam Barnaby pada dirinya sendiri sambil menyesuaikan sudut laser dengan tingkat presisi yang biasanya hanya ditemukan pada ahli bedah saraf atau pencuri permata internasional.
+
+Sementara itu, di sudut lain aula yang sama pengapnya, Reginald sedang melakukan ritual pembersihan pra-pameran pada Seraphina. Ini melibatkan serangkaian kain mikrofiber impor dengan kepadatan benang yang berbeda, minyak lemon organik, dan semir khusus yang resepnya diwariskan melalui tiga generasi pembuat lemari eksentrik. Reginald menggosok bilah gergaji dengan konsentrasi seorang biksu yang sedang bermeditasi, sesekali berhenti untuk meniup debu imajiner atau bergumam tentang pentingnya menjaga integritas patina asli. Bilah gergaji Seraphina, yang terbuat dari baja Sheffield terbaik abad ke-18, mulai berkilau di bawah cahaya lampu gantung aula yang redup dan berdebu. Terlalu berkilau, mungkin.
+
+## Ketika Fisika dan Antik Berkolaborasi Secara Tak Terduga
+
+Tepat pukul 19:32, sesuai jadwal Barnaby yang sangat rinci, Walikota Pringle melangkah ke podium mini. Aula menjadi hening, kecuali suara samar *kriuk-kriuk* dari seseorang yang mencoba membuka bungkus permen mint secara diam-diam di barisan belakang, dan tentu saja, suara ritmis *ssshh-ssshh-ssshh* dari Reginald yang sedang mencapai tahap pemolesan akhir pada Seraphina.
+
+Walikota berdeham. "Selamat malam, para pecinta sejarah dan..."
+
+Pada saat itulah Barnaby menekan tombol pada remote kontrolnya yang tampak mencurigakan seperti kalkulator tua. Proyektor laser di pot pakis mendesis hidup. Namun, alih-alih mengenai dinding di belakang walikota, sinar laser hijau itu mengenai bagian tengah bilah Seraphina yang baru saja dipoles Reginald hingga mencapai tingkat reflektifitas yang mendekati cermin observatorium astronomi.
+
+Cahaya hijau itu memantul dengan sudut yang sama sekali tidak terduga, melesat melintasi ruangan, mengenai bola disko kecil (sisa dari pesta dansa tahun 80-an yang entah kenapa tidak pernah diturunkan), dan terpecah menjadi lusinan titik hijau kecil yang menari-nari liar di langit-langit seperti segerombolan kunang-kunang panik yang mencoba melarikan diri dari toples.
+
+Itu cukup membingungkan, tetapi bukan *jump scare* yang sebenarnya. Bagian itu datang beberapa milidetik kemudian.
+
+Suara rekaman kacang kenari Barnaby mulai diputar dari bawah meja prasmanan. *KLONTANG!* Tapi, secara bersamaan, Reginald, dalam semangatnya menggosok, secara tidak sengaja menggesekkan kain mikrofiber ultra-halusnya melintasi gigi-gigi Seraphina yang tajam dengan kecepatan tinggi. Ini menghasilkan suara melengking bernada tinggi yang mengerikan, seperti seratus garpu diseret melintasi papan tulis oleh robot yang kesakitan. Suara *itu*, diperkuat oleh akustik aneh aula dan keheningan yang tegang, jauh melampaui efek kacang kenari Barnaby.
+
+Walikota Pringle, yang baru saja akan mengucapkan kata "infrastruktur", tersentak hebat. Lengannya terayun, mengenai gelas berisi limun berwarna merah muda pucat di podium. Limun itu terbang membentuk lengkungan parabola yang anggun sebelum mendarat tepat di atas rambut palsu Ketua Komite Sejarah Lokal, Tuan Abernathy, yang duduk di barisan depan.
+
+Seluruh aula membeku selama sepersekian detik. Kemudian, Tuan Abernathy, merasakan kelembapan dingin yang tidak menyenangkan merembes ke kulit kepalanya, melompat dari kursinya dengan pekikan yang bisa menyaingi lengkingan sonik Reginald.
+
+Kekacauan pun terjadi. Orang-orang melompat, berteriak, menunjuk pada titik-titik hijau di langit-langit, pada rambut palsu Tuan Abernathy yang basah kuyup, dan pada Reginald yang berdiri membeku, kain mikrofiber di satu tangan, Seraphina berkilauan tak berdosa di tangan lain. Barnaby Featherstonehaugh hanya bisa menatap nanar pada mahakaryanya yang berantakan, sebuah simfoni kejutan yang sama sekali tidak direncanakan dan jauh lebih efektif daripada yang pernah ia bayangkan. Ia bahkan mungkin harus mencatat kombinasi 'gergaji antik yang dipoles + laser + akustik buruk' untuk proyek mendatang. Mungkin ada pasar untuk itu.
+
+---
+**Illustration:** "A dimly lit, slightly dusty town hall. In the foreground, an elderly man (Reginald) is frozen mid-polishing an ornate antique saw, looking bewildered. The saw blade is reflecting a stray green laser beam upwards. In the mid-ground, a flustered mayor on a small podium has just knocked over a pink lemonade onto the wig of another man (Abernathy) in the front row, who is jumping up in shock, wig askew and dripping. Tiny green laser dots are scattered across the ceiling amidst cobwebs and a forgotten disco ball. A third man (Barnaby) lurks near a fake fern, holding a remote control with a look of horrified realization. The style should be cartoonish and chaotic, capturing the absurdity of the moment."

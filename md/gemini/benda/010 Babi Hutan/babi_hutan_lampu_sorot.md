@@ -1,0 +1,54 @@
+# Insiden Iluminasi Fauna Lokal
+
+## Tentang Singkong Babi dan Solusi yang Terlalu Benderang
+
+Pak Bejo menatap ladang singkongnya dengan tatapan yang biasanya hanya diperuntukkan bagi teka-teki silang kolom menurun yang paling sulit atau misteri mengapa kaus kaki selalu hilang sebelah di mesin cuci. Ladangnya, sumber kebanggaan sekaligus penyebab utama sakit pinggangnya, kembali diobrak-abrik. Pelakunya sudah jelas: *Sus scrofa*, atau yang lebih dikenal warga Desa Sukamaju Mundur sebagai "gerombolan perusak berbulu kasar yang kalau lari bikin tanah bergetar sedikit". Ya, babi hutan.
+
+Masalah babi hutan merusak tanaman bukanlah hal baru di Sukamaju Mundur. Itu adalah bagian dari siklus kehidupan desa, sama pastinya dengan musim hujan yang datang terlambat atau gosip terbaru Bu Kades yang entah bagaimana selalu melibatkan resep rahasia sambal terasi. Namun, bagi Pak Bejo, ini adalah persoalan personal. Singkong-singkong itu bukan sekadar umbi; mereka adalah kanvas bagi imajinasinya tentang keripik singkong pedas level 10 yang akan mengguncang pasar camilan nasional.
+
+Setelah mencoba berbagai metode tradisional – dari orang-orangan sawah yang lebih menakuti burung gereja daripada babi, hingga ramuan air kencing macan tutul (yang sumbernya sangat diragukan dan baunya membuat ayam tetangga mogok bertelur selama seminggu) – Pak Bejo memutuskan untuk beralih ke teknologi. Bukan teknologi canggih macam drone pengusir babi berpemandu laser, tentu saja. Anggaran Pak Bejo lebih cocok untuk solusi yang melibatkan selotip dan sedikit keberuntungan.
+
+Solusinya datang dalam bentuk sebuah lampu sorot. Bukan sembarang lampu sorot, melainkan sebuah monster peninggalan zaman keemasan klub futsal desa sebelah yang kini telah gulung tikar karena skandal pengaturan skor pertandingan antar-RT. Lampu ini memiliki kekuatan 10.000 lumen, cukup terang untuk membuat kunang-kunang merasa minder dan kelelawar mempertimbangkan karir di siang hari. Pak Bejo memasangnya di atas gubuknya, mengarah tepat ke ladang singkong, dengan keyakinan seorang jenderal yang baru saja menemukan senjata pamungkas. "Biar silau mereka," gumamnya, membayangkan babi-babi itu lari tunggang langgang sambil menutup mata dengan kaki depannya.
+
+## Ketika Cahaya Membawa Pertanyaan Bukan Jawaban
+
+Malam pertama operasi lampu sorot dimulai. Pak Bejo duduk di teras gubuknya, menyeruput kopi jahe, menunggu suara pekikan panik babi hutan yang terusir. Namun, yang terjadi sungguh di luar dugaan. Alih-alih lari, sekelompok babi hutan justru muncul di tepi ladang, tepat di bawah kerucut cahaya lampu sorot. Mereka tidak merusak singkong. Mereka hanya berdiri di sana. Diam. Mematung. Menatap ke arah lampu dengan ekspresi yang sulit diartikan – campuran antara kebingungan, kekaguman, dan mungkin sedikit rasa ingin tahu tentang tagihan listrik Pak Bejo bulan depan.
+
+Pak Bejo mengucek matanya. Mungkin kopinya terlalu keras. Tapi tidak, babi-babi itu nyata. Mereka bahkan mulai, perlahan tapi pasti, membentuk formasi. Bukan formasi menyerang, tapi lebih mirip formasi baris-berbaris pramuka yang sedang latihan untuk upacara bendera. Ada yang berdiri lurus sejajar, ada yang membentuk setengah lingkaran. Satu babi yang lebih besar tampak berdiri di depan, seperti memberi instruksi dalam bahasa dengusan yang hanya bisa dipahami oleh sesama spesiesnya (dan mungkin oleh Dr. Bambang Susilo, tapi kita akan sampai ke sana nanti).
+
+Kejadian ini berlangsung selama beberapa malam. Pak Bejo mulai khawatir. Bukan lagi tentang singkongnya, tapi tentang kewarasannya sendiri. Apakah ini efek samping dari terlalu banyak menghirup asap obat nyamuk bakar? Atau apakah babi hutan Desa Sukamaju Mundur telah berevolusi menjadi makhluk nokturnal yang mengapresiasi seni instalasi cahaya?
+
+## Birokrasi Menghadapi Fenomena Supranatural (atau Kebun Binatang?)
+
+Berita tentang "babi hutan bercahaya" (begitu warga menyebutnya, karena imajinasi mereka cenderung dramatis) menyebar lebih cepat daripada diskon minyak goreng di minimarket. Cahaya terang dari lampu sorot Pak Bejo terlihat dari separuh desa, dan siluet babi-babi yang berdiri kaku di bawahnya memicu berbagai spekulasi. Ada yang bilang itu pendaratan UFO. Ada yang yakin itu ritual pemanggilan arwah leluhur babi. Bu Kades bahkan sempat mencurigai itu adalah aksi protes babi hutan menuntut perbaikan infrastruktur jalan setapak hutan.
+
+Pak Lurah Karto, seorang pria yang percaya bahwa setiap masalah di alam semesta dapat diselesaikan dengan formulir yang tepat, segera bertindak. Beliau mengeluarkan "Formulir Laporan Kejadian Aneh" (FLKA-001), yang harus diisi oleh setiap warga yang menyaksikan fenomena tersebut. Formulir itu berisi pertanyaan-pertanyaan penting seperti: "Apakah Anda melihat cahaya terang? (Ya/Tidak/Mungkin)", "Apakah Anda melihat babi hutan? (Ya/Tidak/Bentuknya mirip tapi ragu)", dan "Apakah Anda merasa kejadian ini mengganggu ketertiban umum atau hanya sekadar tontonan menarik? (Lingkari salah satu)". Pengisian formulir ini, tentu saja, tidak menyelesaikan apa-apa, tapi setidaknya membuat Pak Lurah merasa sudah melakukan tugasnya.
+
+Di tengah kebingungan ini, muncullah Dr. Bambang Susilo. Beliau memperkenalkan diri sebagai pakar Kriptozoologi Terapan dengan gelar PhD dari Universitas Online Vanuatu (yang konon kampusnya hanya berupa satu laptop di sebuah bungalow pantai). Dr. Bambang, dengan kacamata tebal dan jaket safari yang sedikit kebesaran, segera memberikan penjelasan ilmiah (atau setidaknya terdengar begitu).
+
+"Ini jelas fenomena resonansi bio-elektromagnetik suidae!" serunya dalam rapat desa darurat yang diadakan di balai desa (dan dihadiri oleh beberapa babi hutan yang penasaran di luar jendela). "Intensitas lumen yang tinggi dari lampu sorot ini, kemungkinan berinteraksi dengan medan energi laten spesies *Sus scrofa*, menyebabkan sinkronisasi neurologis sementara yang termanifestasi dalam perilaku koreografis kolektif. Ditambah lagi, mungkin ada pengaruh fluktuasi anomali pada frekuensi Schumann lokal..." Penjelasannya terus berlanjut, penuh istilah canggih yang membuat warga desa mengangguk-angguk paham, padahal dalam hati mereka hanya bertanya-tanya kapan sesi pembagian kue rapat akan dimulai.
+
+## Investigasi Mandiri dan Kebenaran yang Mengecewakan
+
+Pak Bejo, merasa penjelasan Dr. Bambang lebih rumit daripada merakit lemari dari Swedia tanpa buku panduan, memutuskan untuk melakukan investigasinya sendiri. Dia mencoba mendekati babi-babi itu di malam hari, membawa beberapa potong singkong rebus sebagai tanda persahabatan. Anehnya, babi-babi itu tidak terganggu. Mereka hanya menatapnya sejenak, lalu kembali fokus pada lampu sorot. Pak Bejo mencoba bersiul lagu dangdut koplo favoritnya, berharap irama itu bisa memecah keheningan. Tidak berhasil. Dia bahkan mencoba menirukan dengusan babi, yang hanya membuatnya tersedak.
+
+Malam berikutnya, saat sedang mengamati dari gubuknya, Pak Bejo melihat sesuatu yang aneh pada lampu sorotnya. Ada dengungan halus yang tidak biasa, seperti nyamuk raksasa yang terjebak di dalam bohlam. Penasaran, dia memanjat tiang lampu (sebuah aksi yang cukup berani untuk pria seusianya yang sarapan paginya seringkali hanya kerupuk dan kopi). Dia mendekatkan telinganya ke badan lampu. Dengungan itu memang ada. Dan entah kenapa, dengungan itu terasa... teratur? Seperti kode morse yang dikirim oleh teknisi yang sangat bosan.
+
+Tiba-tiba, sebuah bola lampu kecil di panel kontrol lampu sorot itu berkedip tiga kali, lalu padam. Seketika, dengungan berhenti. Dan seketika itu pula, babi-babi di bawah lampu sorot itu tampak tersentak, seolah baru bangun dari tidur siang yang panjang. Mereka saling pandang dengan bingung, mendengus beberapa kali, lalu bubar begitu saja, kembali ke dalam hutan seolah tidak terjadi apa-apa. Beberapa bahkan sempat mencabut beberapa batang singkong dalam perjalanan keluar, seolah baru ingat tujuan awal mereka datang ke sana.
+
+Esok paginya, Pak Bejo memanggil tukang listrik desa, Mang Udin, yang lebih ahli dalam memperbaiki setrika daripada lampu stadion. Setelah diperiksa dengan seksama (yang melibatkan banyak ketukan pada badan lampu dan gumaman "hmm, aneh ini"), Mang Udin menemukan penyebabnya. Ternyata, bohlam lampu sorot itu adalah barang KW super murah dari pasar loak elektronik. Akibat kualitasnya yang buruk, selain memancarkan cahaya 10.000 lumen, bohlam itu juga secara tidak sengaja memancarkan gelombang *ultrasound* pada frekuensi yang sangat spesifik dan tidak stabil. Dengungan yang didengar Pak Bejo adalah efek sampingnya.
+
+"Frekuensi ini, Pak," kata Mang Udin sambil menggaruk kepalanya yang tidak gatal, "Kalau menurut aplikasi di hape saya, ini frekuensi yang biasa dipakai buat manggil lumba-lumba."
+
+Pak Bejo terdiam. Lumba-lumba? Di tengah ladang singkong?
+
+"Atau mungkin," tambah Mang Udin, "Ini frekuensi standar internasional untuk... eh... Rapat Dewan Tetua Babi Hutan Regional?" Mang Udin mengatakannya sebagai lelucon, tapi melihat ekspresi Pak Bejo, dia buru-buru menambahkan, "Ya nggak mungkin lah, Pak. Paling juga korslet biasa."
+
+Namun, bagi Pak Bejo, penjelasan itu terasa lebih masuk akal daripada teori medan bio-elektromagnetik Dr. Bambang. Jadi, selama ini, babi-babi itu bukan terhipnotis atau mengapresiasi seni. Mereka hanya menunggu. Menunggu sinyal panggilan rapat tahunan mereka yang secara kebetulan dipancarkan oleh lampu sorot KW super miliknya. Dan ketika sinyal itu mati karena bohlamnya akhirnya benar-benar rusak, rapat pun dibubarkan sebelum dimulai.
+
+Pak Lurah Karto menutup kasus ini dengan mengeluarkan "Formulir Penyelesaian Kejadian Aneh" (FPKA-002), menyalahkan "interferensi atmosfer akibat perubahan iklim global yang mempengaruhi perilaku fauna lokal". Dr. Bambang Susilo, sedikit kecewa karena teorinya tidak terbukti, memutuskan untuk menulis makalah tentang "Potensi Komunikasi Ultrasonik Lintas Spesies antara Suidae dan Cetacea: Studi Kasus Hipotetis di Sukamaju Mundur".
+
+Pak Bejo? Dia kembali ke masalah awalnya: bagaimana melindungi singkongnya dari babi hutan. Kali ini, mungkin dia akan mencoba pagar bambu biasa saja. Teknologi, tampaknya, lebih sering membawa masalah daripada solusi, terutama jika teknologinya dibeli dari pasar loak. Dan dia bersumpah, jika mendengar dengungan aneh lagi di malam hari, dia akan langsung menganggapnya sebagai nyamuk, bukan panggilan rapat antarspesies.
+
+---
+**Illustration:** "A group of wild boars standing in stiff, almost military formation under the blinding beam of an oversized stadium spotlight in a cassava field at night. One larger boar stands at the front, appearing to inspect the ranks. The scene is absurdly serious, lit dramatically by the single spotlight against the dark, rural background. A confused farmer, Pak Bejo, peeks from behind a small hut, holding a cup of coffee."

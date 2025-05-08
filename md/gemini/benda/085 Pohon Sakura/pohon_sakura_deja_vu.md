@@ -1,0 +1,46 @@
+# Fenomena Kelopak Merah Muda yang Berulang
+
+## Di Mana Keanehan Bertunas
+
+Kantor Konsultan Manajemen Sinergi Prima Abadi, sebuah nama yang terdengar seolah diciptakan oleh komite yang sangat lelah dan kehabisan ide setelah rapat maraton tiga hari, terletak di sebuah bangunan yang arsitekturnya menjeritkan "efisiensi biaya" dengan volume yang memekakkan telinga. Bangunan itu berwarna krem. Bukan krem yang hangat dan mengundang, tapi krem yang menyatakan menyerah pada kehidupan. Di halaman belakangnya yang mungil, terjepit di antara tempat parkir sepeda dan tembok pembatas yang ditumbuhi lumut skeptis, berdirilah sebuah anomali: sebatang pohon sakura.
+
+Pohon ini tampak dekil dan sedikit tidak pada tempatnya, seperti seorang bangsawan Eropa abad ke-18 yang tersesat di pesta karaoke dangdut. Keberadaannya di tengah iklim tropis yang lengket dan dikelilingi oleh tanaman hias lokal yang lebih pragmatis (baca: lebih murah perawatannya) adalah misteri kecil yang umumnya diabaikan oleh para karyawan. Mereka terlalu sibuk menavigasi labirin spreadsheet dan politik kantor untuk peduli pada flora eksotis. Kecuali Barnaby "Barn" Wibisono.
+
+Barn, seorang auditor junior yang energinya berbanding terbalik dengan antusiasmenya terhadap angka, memiliki masalah dengan pohon itu. Bukan masalah alergi serbuk sari atau ketidaksukaan estetika. Masalahnya lebih... temporal. Setiap kali ia melirik pohon sakura itu dari jendela ruang kerjanya di lantai dua (yang menyajikan pemandangan inspiratif berupa tempat sampah industri tetangga), ia diserang gelombang deja vu yang begitu kuat hingga membuatnya merasa seolah otaknya baru saja melakukan *looping* singkat seperti GIF rusak. Ia merasa *yakin* pernah mengalami momen yang *sama persis* sebelumnya: secangkir kopi hambar yang sama di tangannya, gumaman tidak jelas dari kolega di bilik sebelah, bahkan posisi awan yang tampak mencurigakan mirip formasi kapas di langit. Dan selalu, selalu dipicu oleh pandangan sekilas ke pohon sakura itu.
+
+## Intervensi Ilmiah (Atau Semacamnya)
+
+Setelah beberapa minggu mengalami episode deja vu yang semakin sering dan membingungkan (sampai pada titik ia curiga bahwa seluruh hidupnya mungkin hanyalah tayangan ulang dari episode sinetron yang sangat membosankan), Barn memutuskan untuk angkat bicara. Ia melaporkan "anomali temporal terkait flora halaman belakang" kepada Ibu Puspita, manajer kantor yang efisiensinya hanya dilampaui oleh ketidaksabarannya terhadap hal-hal yang tidak bisa dihitung dalam neraca laba rugi.
+
+Reaksi pertama Ibu Puspita adalah mendesah begitu panjang hingga terdengar seperti ban truk yang kempes perlahan. Namun, setelah memeriksa ulang kontrak sewa gedung yang absurdnya memuat klausul tentang "kewajiban penyewa untuk menyelidiki potensi gangguan psikologis yang timbul dari instalasi lanskap non-standar", ia dengan berat hati menyetujui untuk memanggil seorang ahli.
+
+Ahli yang dimaksud adalah Dr. Alistair Finch, pemegang gelar Doktor (dari universitas online yang meragukan) dalam bidang "Fenomenologi Lingkungan Abnormal Perkotaan" – sebuah bidang yang tampaknya ia ciptakan sendiri saat sarapan suatu pagi. Dr. Finch tiba dengan sebuah koper berisi peralatan yang tampak seperti hasil perkawinan silang antara perkakas dapur dan properti film fiksi ilmiah anggaran rendah. Di antaranya adalah "Detektor Resonansi Memori Temporal" (sebuah pemanggang roti tua dengan beberapa antena tambahan dan lampu LED berkedip) dan "Pengukur Fluktuasi Psiko-Atmosferik" (termometer daging yang ditempelkan pada kalkulator).
+
+"Ah, deja vu!" seru Dr. Finch dengan antusiasme yang agak berlebihan saat bertemu Barn. "Fenomena menarik! Bisa jadi sisa-sisa ingatan dari alam semesta paralel, atau mungkin hanya kabel otak Anda yang sedikit konslet. Mari kita cari tahu!"
+
+Dr. Finch menghabiskan hari itu mewawancarai karyawan, mengukur "medan energi" di sekitar pohon sakura dengan pemanggang rotinya, dan mengumpulkan sampel udara dalam stoples selai bekas. Teorinya berubah setiap jam. Awalnya, ia menyalahkan emisi gelombang mikro dari menara ponsel terdekat yang "beresonansi dengan struktur seluler kelopak bunga sakura". Kemudian, ia beralih ke hipotesis tentang "gas rawa purba yang terperangkap di bawah pondasi gedung dan dilepaskan secara periodik melalui sistem akar pohon". Sore harinya, ia yakin penyebabnya adalah "interferensi kuantum antara pola jahitan karpet kantor dan medan bio-listrik pohon". Setiap teori disajikan dengan keyakinan mutlak, hanya untuk dibuang beberapa saat kemudian demi hipotesis yang lebih fantastis.
+
+## Momen Pencerahan yang Sangat Tidak Dramatis
+
+Sementara Dr. Finch sedang bersemangat menjelaskan teori terbarunya tentang "disrupsi vorteks psiko-magnetik akibat penempatan mesin fotokopi yang tidak selaras secara kosmik" kepada Ibu Puspita yang tampak ingin sekali mengukur fluktuasi psiko-atmosferiknya sendiri dengan stapler, Barn merasa bosan. Sangat, sangat bosan. Untuk mengalihkan perhatian dari jargon ilmiah yang semakin tidak koheren, ia kembali menatap pohon sakura itu.
+
+Kali ini, ia menatapnya bukan sebagai pemicu deja vu misterius, melainkan sebagai objek. Sebuah objek yang... aneh. Kelopaknya terlalu sempurna. Warnanya terlalu seragam. Batangnya memiliki tekstur yang sedikit... mengkilap? Didorong oleh kombinasi kebosanan akut dan rasa ingin tahu yang tiba-tiba, Barn menyelinap keluar ke halaman belakang.
+
+Ia mendekati pohon itu, mengabaikan tatapan bingung dari Dr. Finch. Ia menyentuh salah satu kelopak bunga. Plastik. Ia mengetuk batangnya. Bunyinya hampa. Pohon sakura itu, sumber segala kebingungan temporalnya, adalah sebuah replika plastik murahan yang dibuat dengan sangat baik.
+
+Dan kemudian, kepingan puzzle terakhir jatuh ke tempatnya dengan bunyi 'klik' yang sangat tidak memuaskan di benak Barn. Ia teringat sesuatu yang selalu ia abaikan sebagai bagian dari rutinitas latar belakang kantor yang monoton: Pak Joko, petugas kebersihan paruh baya yang pendiam dan memiliki kecintaan mendalam pada sinetron laga tahun 80-an. Setiap Senin pagi, tanpa gagal, Pak Joko akan keluar ke halaman belakang dan dengan hati-hati *memutar* pohon sakura plastik itu 180 derajat. Ketika Barn bertanya mengapa suatu kali, Pak Joko hanya bergumam sesuatu tentang "meratakan paparan sinar matahari palsu dari lampu sorot tersembunyi" dan "estetika rotasi".
+
+Deja vu Barn bukanlah gangguan temporal atau fenomena kuantum. Itu hanyalah otaknya yang secara tidak sadar mencatat konfigurasi detail-detail kecil pada pohon plastik itu – goresan spesifik di batang, posisi kelopak bunga yang sedikit bengkok, setitik kotoran burung palsu di dahan tertentu – dan menyadari bahwa ia telah melihat konfigurasi *yang sama persis* seminggu sebelumnya, pada hari Senin yang sama, setelah Pak Joko melakukan ritual rotasinya. Otaknya hanya melakukan apa yang seharusnya: mengenali pola yang berulang. Pola yang sangat, sangat membosankan.
+
+## Kesimpulan yang Membumi (Secara Harfiah)
+
+Barn kembali ke dalam ruangan dengan pencerahan yang terasa antiklimaks. Ia menjelaskan penemuannya kepada Dr. Finch dan Ibu Puspita. Dr. Finch, setelah sejenak terdiam (mungkin karena Detektor Resonansi Memori Temporalnya korsleting karena malu), dengan cepat merangkai penjelasan baru yang melibatkan "pemrograman ulang bawah sadar melalui paparan berulang terhadap artefak mimesis" dan "sinkronisitas arketipal dalam lingkungan buatan". Intinya, ia mencoba menyelamatkan reputasinya dengan jargon yang lebih rumit.
+
+Ibu Puspita, di sisi lain, tampak lega luar biasa. Masalahnya terpecahkan, tidak peduli seberapa konyol penyebabnya. Tidak ada gangguan psikologis massal, tidak ada tuntutan hukum terkait klausul aneh di kontrak sewa. Ia bisa kembali ke zona nyamannya: spreadsheet dan memo internal.
+
+Barn merasa sedikit kecewa. Bagian dari dirinya berharap penjelasan deja vu-nya lebih eksotis, mungkin melibatkan perjalanan waktu atau alien yang menyamar sebagai petugas kebersihan. Tapi setidaknya, ia tahu ia tidak gila. Hanya sangat, sangat jeli terhadap detail pohon plastik yang diputar setiap minggu.
+
+Kehidupan di Kantor Konsultan Manajemen Sinergi Prima Abadi kembali normal, atau setidaknya, ke tingkat keanehan standarnya. Pohon sakura plastik itu tetap berdiri di halaman belakang, tampak sama tidak pada tempatnya seperti sebelumnya. Dan setiap Senin pagi, Pak Joko terus melakukan ritual rotasinya, kini terkadang sambil bersenandung pelan lagu tema dari sinetron laga favoritnya, sebuah melodi heroik yang terdengar sangat ironis di tengah lanskap korporat yang berwarna krem. Deja vu Barn pun lenyap, digantikan oleh kesadaran baru yang agak menyedihkan tentang betapa mudahnya pikiran manusia dikelabui oleh kombinasi plastik, rutinitas, dan kebosanan.
+
+---
+**Illustration:** "A slightly bewildered office worker in a cheap suit staring intently at a very obviously plastic cherry blossom tree in a dull office courtyard. Nearby, a quirky scientist type wearing a lab coat over mismatched clothes fiddles with a ridiculously modified toaster oven covered in wires and blinking lights. In the background, a grumpy-looking janitor is meticulously rotating the plastic tree 180 degrees. The style should be cartoonish, absurd, and highlight the mundane setting contrasted with the bizarre situation."

@@ -1,0 +1,56 @@
+# Peraturan Tanduk Tak Terduga
+
+## Bab Satu: Surat Edaran yang Mengubah Segalanya (atau Setidaknya Dekorasi Dinding)
+
+Barnaby Bumble bukanlah tipe orang yang mudah terkejut. Dia telah melalui tiga kali reorganisasi departemen di kantornya (yang entah bagaimana selalu berakhir dengan meja kerjanya dipindahkan ke dekat toilet pria), selamat dari insiden "puding tapioka meledak" saat piknik perusahaan tahunan, dan bahkan pernah secara tidak sengaja membeli sepasang sepatu dengan ukuran berbeda dan baru menyadarinya tiga minggu kemudian. Jadi, ketika surat dengan kop mencolok berwarna beige kusam—warna resmi ketidakefisienan birokrasi—muncul di kotak suratnya, dia hanya menghela napas, mengantisipasi formulir pajak baru atau mungkin pemberitahuan tentang perubahan jadwal pengangkutan sampah yang akan membuatnya harus berlari mengejar truk setiap Rabu pagi.
+
+Namun, isi surat itu jauh melampaui ekspektasi mediokernya akan kejengkelan administratif. Surat itu berasal dari entitas yang baru didengarnya: Departemen Koordinasi Keselamatan Interior dan Harmonisasi Estetika Lingkungan Domestik (sering disingkat DEKOKESINTERHALED, sebuah akronim yang tampaknya dirancang khusus agar tidak muat di formulir mana pun). Surat itu, yang ditulis dalam bahasa yang begitu berbelit-belit hingga membuat pengacara paling lihai pun akan mengernyitkan dahi, mengumumkan Peraturan Baru Nomor 8008/Sub-Bagian Gamma/Lampiran Kecil 3b: "Prosedur Standar Pengamanan Wajib untuk Ornamen Dinding Berbasis Keratin Ruminansia."
+
+Setelah menghabiskan dua puluh menit dan secangkir kopi dingin untuk menerjemahkan paragraf pertama, Barnaby menyimpulkan inti pesannya: tanduk rusa warisan Kakek buyut Archibald yang tergantung dengan megah (atau setidaknya, tergantung) di atas rak buku ruang tamunya, kini dianggap sebagai "Ancaman Tingkat Dua Tak Terduga" dan harus, berdasarkan hukum, dipasangi sabuk pengaman bersertifikasi DEKOKESINTERHALED paling lambat tanggal 1 bulan depan. Kegagalan mematuhi akan dikenakan denda yang jumlahnya cukup untuk membeli seekor rusa hidup, lengkap dengan tanduknya sendiri yang, ironisnya, mungkin belum diatur.
+
+"Sabuk pengaman?" gumam Barnaby pada kucingnya, Schrödinger (dinamai demikian bukan karena ketidakpastian kuantum, tetapi karena kecenderungannya untuk secara bersamaan berada di dalam dan di luar kotak pasirnya). "Untuk tanduk rusa? Apa selanjutnya? Helm untuk kaktus? Pelampung untuk batu hias?" Schrödinger hanya mengedip lambat, tampaknya lebih tertarik pada kemungkinan adanya partikel debu yang menarik di udara.
+
+## Bab Dua: Perburuan Sabuk Suci (dan Spesifikasi yang Mustahil)
+
+Tentu saja, mendapatkan sabuk pengaman bersertifikasi DEKOKESINTERHALED bukanlah perkara mudah. Itu bukan jenis barang yang bisa Anda temukan di toko perkakas lokal, terselip di antara paku dan selotip. Tidak. Ini adalah Sabuk Pengaman Khusus Ornamen Dinding Berbasis Keratin Ruminansia (SPKODBKRI), dan menurut brosur online DEKOKESINTERHALED (yang hanya bisa diakses menggunakan browser web versi prasejarah dan koneksi dial-up imajiner), sabuk ini hanya didistribusikan oleh satu perusahaan: "Solusi Fiksasi Fauna Abadi Ltd." yang berkantor pusat di sebuah pulau kecil tak berpenghuni di Pasifik Selatan, yang hanya bisa dihubungi melalui merpati pos terlatih khusus yang alergi terhadap amplop.
+
+Untungnya, ada opsi daring. Sebuah situs web yang desainnya tampak seperti hasil kolaborasi antara seniman kubisme yang sedang sakit gigi dan program spreadsheet tahun 1995 menawarkan SPKODBKRI dalam tiga pilihan warna: "Beige Birokratik", "Abu-abu Keputusasaan", dan "Merah Muda Optimisme yang Salah Tempat". Harganya? Cukup untuk membuat Barnaby mempertimbangkan untuk mengganti tanduk rusa dengan poster motivasi bergambar anak kucing.
+
+Frustrasi, Barnaby mencoba solusi alternatif. Dia pergi ke bengkel mobil bekas dan membeli sabuk pengaman dari sebuah sedan tua yang tampaknya telah menemui ajalnya dalam pertemuan yang tidak menyenangkan dengan tiang listrik. Dengan susah payah, dia mencoba memasangkannya melintasi tanduk Kakek Archibald. Hasilnya lebih mirip instalasi seni modern yang gagal daripada solusi keamanan. Tanduk itu tampak seperti sedang dicekik oleh ular anaconda berbahan nilon.
+
+Tepat ketika dia sedang mengagumi (atau lebih tepatnya, meratapi) karyanya, bel pintu berbunyi. Di depan pintu berdiri seorang wanita dengan seragam beige kusam yang sama dengan kop surat DEKOKESINTERHALED, membawa clipboard dan ekspresi wajah yang menunjukkan bahwa senyum adalah konsep asing baginya. "Inspeksi Mendadak Ornamen Ruminansia," katanya datar. Namanya, tersemat di lencana kecil, adalah Petunia Pringle.
+
+Petunia melangkah masuk, matanya langsung tertuju pada tanduk yang terbelit sabuk mobil. Dia mengukurnya dengan pita ukur laser, mengetuknya dengan jari bersarung tangan putih, dan berkonsultasi dengan diagram rumit di clipboardnya. "Tidak sesuai spesifikasi," katanya akhirnya. "Tegangan anyaman tidak memenuhi standar 7.3b. Sudut pemasangan melanggar klausul 12. Lebar gesper menyimpang 0.02 milimeter dari persyaratan." Dia menulis sesuatu di formulirnya. "Anda punya waktu satu minggu untuk memperbaiki atau menghadapi konsekuensi." Konsekuensinya, Barnaby menduga, melibatkan lebih banyak formulir berwarna beige kusam.
+
+## Bab Tiga: Teori Konspirasi dan Tetangga yang Terlalu Bersemangat
+
+Dihadapkan pada birokrasi yang tak tergoyahkan dan ancaman denda, pikiran Barnaby mulai berkelana ke wilayah yang lebih gelap. Mungkinkah ini semua adalah konspirasi? Sebuah skema rumit yang dirancang oleh lobi produsen sabuk pengaman mini? Atau mungkin pengalihan isu dari skandal yang lebih besar, seperti fakta bahwa teh di kantin DEKOKESINTERHALED selalu terlalu encer?
+
+Dia mulai melihat petunjuk di mana-mana. Iklan pop-up untuk "Sabuk Pengaman Antler Terbaik!" muncul di komputernya. Tetangganya, Nyonya Higgins—seorang wanita yang tampaknya menghabiskan sebagian besar waktunya untuk memata-matai tetangga dari balik tirai renda—tiba-tiba bertanya dengan nada terlalu santai, "Sudah mengamankan tanduk Anda, Tuan Bumble? Saya dengar itu wajib sekarang." Barnaby yakin Nyonya Higgins adalah agen rahasia DEKOKESINTERHALED yang menyamar.
+
+Dia bahkan mencoba menelepon hotline departemen tersebut. Setelah menavigasi menu suara otomatis yang dirancang untuk menguji batas kesabaran manusia ("Tekan 1 jika Anda menelepon tentang peraturan ruminansia. Tekan 2 jika Anda adalah ruminansia yang menelepon tentang peraturan. Tekan 3 jika Anda ingin mendengarkan suara laut selama 15 menit"), dia akhirnya terhubung dengan operator bernama Kevin yang terdengar seperti dia membacakan skrip dari kartu yang ditulis dengan krayon. Setiap pertanyaan Barnaby dijawab dengan pengulangan frasa, "Keamanan ornamen dinding adalah prioritas utama kami," atau, "Silakan merujuk pada Lampiran Kecil 3b."
+
+Sementara itu, narator cerita ini lebih tertarik pada detail bahwa tanduk rusa Kakek Archibald memiliki goresan kecil di cabang ketiga dari kiri, yang menurut legenda keluarga, disebabkan oleh pertarungan sengit kakek buyutnya dengan seekor badger pemarah demi sepotong terakhir pai blueberry. Detail yang sama sekali tidak relevan dengan perjuangan Barnaby saat ini, tapi hei, itu cerita yang bagus.
+
+## Bab Empat: Hari Penghakiman (dan Sedikit Getaran)
+
+Hari inspeksi final tiba seperti awan mendung di hari piknik. Dengan keajaiban logistik modern (dan biaya pengiriman ekspres yang setara dengan PDB negara kecil), sabuk pengaman SPKODBKRI berwarna "Abu-abu Keputusasaan" akhirnya tiba. Pemasangannya, untungnya, lebih mudah dari sabuk mobil, meskipun instruksinya ditulis dalam piktogram yang membingungkan yang melibatkan gurita dan kunci pas.
+
+Tepat pukul 14:00, Petunia Pringle muncul lagi, clipboard di tangan, ekspresi wajah tidak berubah sedikit pun. Dia mendekati tanduk rusa yang kini terpasang sabuk pengaman abu-abu yang tampak menyedihkan. Dia mengukurnya, mengetuknya, dan bahkan mengendusnya sedikit (mungkin bagian dari prosedur standar?).
+
+"Hmm," gumamnya, yang merupakan ekspresi emosi paling liar yang pernah ditunjukkannya. "Sesuai..."
+
+Tepat saat dia mengucapkan kata "spesifikasi", bumi memutuskan untuk melakukan sedikit peregangan. Gempa kecil—getaran yang cukup untuk membuat cangkir teh di meja bergoyang dan Schrödinger melompat tiga kaki ke udara—mengguncang ruangan. Rak buku di bawah tanduk bergoyang. Tanduk itu sendiri, berkat SPKODBKRI yang terpasang erat, hanya bergetar sedikit.
+
+Petunia Pringle mengangguk puas. "Lihat? Efektif. Mencegah ornamen berbahaya jatuh dan menyebabkan cedera." Dia mulai menulis laporan persetujuannya.
+
+Namun, Barnaby—dan narator yang maha tahu ini—melihat sesuatu yang lain. Di rak buku tepat di bawah tanduk, sebuah koleksi ensiklopedia filsafat tebal milik Kakek Archibald berbaris rapi. Ini adalah detail yang disebutkan sepintas di awal, detail yang dianggap tidak penting. Saat gempa terjadi, salah satu volume paling tebal—"Metafisika Pintu Berputar: Sebuah Studi Ontologis"—meluncur dari tempatnya. Buku itu meluncur lurus ke arah kepala Petunia Pringle yang sedang menunduk menulis.
+
+Tetapi, sebelum buku filsafat yang berpotensi mematikan itu bisa mengenai targetnya, perjalanannya terhenti. Buku itu membentur salah satu cabang tanduk rusa Kakek Archibald—tanduk yang sama yang kokoh tertahan di tempatnya oleh sabuk pengaman abu-abu yang menyedihkan itu. Buku itu jatuh dengan bunyi gedebuk yang tidak berbahaya ke karpet.
+
+Petunia mendongak, tidak menyadari bahaya yang baru saja dihindarinya. "Semua beres," katanya, menyerahkan salinan formulir persetujuan kepada Barnaby. "Pastikan untuk memeriksa ketegangan sabuk setiap enam bulan."
+
+Barnaby menatap tanduk itu, lalu ke buku filsafat di lantai, lalu ke Petunia yang berjalan keluar pintu. Peraturan itu benar. Sabuk pengaman itu memang menyelamatkan seseorang dari cedera akibat benda jatuh dari rak buku. Hanya saja, DEKOKESINTERHALED salah mengidentifikasi ancamannya. Mereka khawatir tentang tanduk, padahal bahaya sebenarnya adalah metafisika yang terlalu berat. Sebuah ironi yang begitu sempurna, begitu absurd, hingga Barnaby hanya bisa tertawa kecil, sebuah tawa yang tersesat di antara rak buku dan ancaman tak terduga dari filsafat. Schrödinger, yang sudah pulih dari keterkejutannya, mulai mengendus buku yang jatuh dengan penuh minat, mungkin bertanya-tanya apakah isinya bisa dimakan.
+
+---
+**Illustration:** "A slightly frazzled man, Barnaby Bumble, standing in his living room looking bewildered. In front of him, a stern-looking woman in a beige uniform, Petunia Pringle, is inspecting a large moose antler mounted on the wall above a bookshelf. The antler is absurdly strapped down with a grey seatbelt. Unbeknownst to Petunia, who is writing on a clipboard, a very thick philosophy book titled 'Metaphysics of Revolving Doors' is frozen mid-air, having just bounced off the secured antler, narrowly missing her head. Barnaby's cat, Schrödinger, looks curiously at the fallen book on the floor. The style should be whimsical and slightly chaotic, capturing the bureaucratic absurdity and the near-miss accident."

@@ -1,0 +1,50 @@
+# Kilap Manis Pengusik Ketenangan
+
+## Babak Satu Eksperimen Ganjil di Dapur yang Meragukan
+
+Barnaby Pringgodigdo bukanlah orang yang puas dengan hal-hal biasa. Jika dunia memberinya lemon, dia tidak akan membuat limun. Dia mungkin akan mencoba mengekstrak pigmen kuningnya untuk membuat cat air, atau menguji apakah kulitnya bisa digunakan sebagai bahan bakar alternatif untuk pemanggang roti model lama yang diwarisinya dari bibi buyutnya yang terkenal karena koleksi sendok garpu peraknya yang bisa melayang jika cuaca mendung. Saat ini, obsesi terbarunya berkutat pada dua entitas yang tampaknya tidak memiliki hubungan logis sama sekali: semir sepatu dan es campur.
+
+Di apartemennya yang sempit, yang lebih mirip laboratorium alkemis yang gagal daripada tempat tinggal, Barnaby sedang beraksi. Meja dapurnya dipenuhi kaleng-kaleng semir sepatu berbagai merek – dari yang paling hitam legam hingga cokelat kusam – dan botol-botol sirup aneka warna, santan kelapa dalam kemasan tetrapack, serta potongan cincau dan kolang-kaling yang mengambang curiga di dalam mangkuk-mangkuk kecil. Tujuannya? Menciptakan semir sepatu pertama di dunia yang tidak hanya membuat kulit sepatu berkilauan seperti mata kucing di malam hari, tetapi juga meninggalkan aroma samar es campur yang menyegarkan. Mengapa? Pertanyaan itu sama relevannya dengan bertanya mengapa ada orang yang mau mengumpulkan perangko bergambar brokoli. Barnaby melakukannya karena *bisa*.
+
+"Sedikit lagi ekstrak nangka," gumamnya, sambil meneteskan cairan kuning kental ke dalam panci berisi lilin lebah cair dan pigmen hitam pekat. "Dan mungkin sentuhan sirup cocopandan untuk... yah, untuk kemeriahan."
+
+Prosesnya melibatkan pemanasan, pendinginan mendadak, pengadukan dengan kecepatan tidak beraturan (karena mixer-nya rusak sebagian), dan sesekali mencicipi adonan semir – tindakan yang sangat tidak direkomendasikan oleh produsen semir mana pun, dan mungkin juga oleh akal sehat. Setelah beberapa jam yang dipenuhi asap berbau aneh (campuran antara kulit jeruk, terpentin, dan santan gosong), terciptalah sebuah substansi hitam mengkilap dalam kaleng bekas biskuit. Barnaby menamakannya "Es Kilat Pringgodigdo".
+
+Dengan semangat seorang penemu di ambang keagungan (atau keracunan), Barnaby mengambil sepasang sepatu kulit lamanya yang sudah menyerupai tikus penyok. Dia mengoleskan Es Kilat dengan sikat gigi bekas (karena sikat sepatunya hilang, kemungkinan besar digunakan dalam eksperimen sebelumnya yang melibatkan selai kacang dan medan magnet). Hasilnya spektakuler. Sepatu itu berkilau dengan intensitas yang hampir membutakan, memantulkan lampu neon dapurnya dengan kejernihan yang menakutkan. Tapi bukan itu saja. Sesuatu yang lain terjadi. Sebuah dorongan kuat, tak tertahankan, tiba-tiba menguasai Barnaby. Dia *harus*, saat itu juga, menemukan dan melahap semangkuk besar es campur. Padahal, di luar jendela, hujan turun sederas air terjun mini dan suhu udara mendekati titik beku ideal untuk penguin. Barnaby benci dingin. Tapi keinginan es campur itu melampaui segala logika dan preferensi pribadi.
+
+## Babak Dua Ketika Sendok dan Sikat Beradu Argumen
+
+Keesokan harinya, efek Es Kilat mulai menyebar seperti gosip murahan di kantor pos. Pak Broto, tetangga sebelah Barnaby, seorang akuntan yang jadwal hidupnya lebih kaku daripada penggaris baja, meminjam sedikit semir itu karena kehabisan stok pribadinya (merek "Hitam Pasti", satu-satunya yang dia gunakan selama 30 tahun). Beberapa jam kemudian, terjadi kekacauan di firma akuntansi tempat Pak Broto bekerja. Di tengah presentasi laporan keuangan kuartalan yang sangat penting, Pak Broto tiba-tiba melompat dari kursinya, matanya berkaca-kaca, sepatunya berkilauan aneh, dan berlari keluar gedung sambil berteriak, "Es campur! Demi neraca keuangan, saya butuh es campur!" Dia terakhir terlihat mengejar gerobak es campur keliling yang kebetulan lewat, melupakan klien penting dan potensi bonus akhir tahunnya.
+
+Berita ini, entah bagaimana, sampai ke telinga dua organisasi yang sangat spesifik dan sangat aneh. Yang pertama adalah Serikat Penjual Es Campur Keliling (SPECK). Perwakilannya, seorang pria berperut buncit bernama Budi Sendok, muncul di depan pintu apartemen Barnaby. Ciri khasnya: dia selalu membawa sendok es krim aluminium raksasa yang biasanya digunakan untuk mengambil es serut dari blok besar.
+
+"Tuan Pringgodigdo," kata Budi Sendok dengan nada serius yang tidak cocok dengan sendok raksasanya. "Kami mendapat laporan tentang aktivitas destabilisasi pasar minuman dingin yang Anda lakukan. Semir sepatu Anda, yang dilaporkan memicu hasrat tak terkendali akan produk anggota kami, merupakan pelanggaran terang-terangan terhadap Pasal 14 Ayat C Sub-ayat 7b dari Kode Etik Penjaja Minuman Dingin Non-Karbonasi."
+
+Barnaby, yang masih sedikit pusing karena semalam mencoba menetralisir keinginan es campurnya dengan makan acar lobak, hanya bisa melongo. "Tapi... itu kecelakaan! Saya hanya..."
+
+"Kecelakaan yang menguntungkan Anda!" potong Budi Sendok, mengacungkan sendoknya. "Ini monopoli rasa terselubung! Bagaimana jika semua orang hanya mau es campur setelah menyemir sepatu? Ini mengganggu keseimbangan ekosistem jajanan sore!"
+
+Belum selesai Barnaby mencerna tuduhan absurd itu, perwakilan kedua muncul. Kali ini dari Aliansi Produsen Semir Sepatu Monokromatik (APSSM). Seorang wanita berpakaian serba hitam, Nyonya Sutra Hitam, berdiri kaku di belakang Budi Sendok. Dia tidak berbicara, hanya menyerahkan sebuah memo berwarna abu-abu gelap kepada Barnaby. Memo itu berbunyi: _"Peringatan Keras: Produk 'Es Kilat Pringgodigdo' terdeteksi mengandung unsur non-monokromatik (aroma multi-rasa) dan menimbulkan efek samping non-kilap (keinginan hidangan penutup). Ini melanggar Standar Kekilapan Tradisional yang Disetujui Komite Tetap APSSM. Hentikan produksi segera atau hadapi audit tingkat kekusaman."_
+
+Barnaby merasa terjebak dalam mimpi demam yang melibatkan birokrasi aneh dan keinginan dessert yang tidak pada tempatnya. Dia mencoba menjelaskan, berargumen, bahkan menawarkan sampel acar lobaknya, tetapi kedua perwakilan itu teguh pada pendirian mereka yang membingungkan.
+
+## Babak Tiga Komite yang Lebih Suka Kopi Pagi
+
+Situasi semakin aneh. Barnaby mulai melihat orang-orang dengan sepatu berkilauan mencurigakan berkeliaran di sekitar blok apartemennya, beberapa membawa sendok, yang lain membawa sikat sepatu, saling pandang dengan curiga. Ada desas-desus tentang perang dingin antara SPECK dan APSSM, dengan Es Kilat Pringgodigdo sebagai pusat konflik.
+
+Namun, kebenaran, seperti sering terjadi di alam semesta yang sedikit miring ini, jauh lebih aneh dan lebih membosankan. Suatu malam, saat mengikuti Budi Sendok (yang ternyata sangat mudah diikuti karena sendok raksasanya memantulkan cahaya bulan), Barnaby menemukan pertemuan rahasia di belakang sebuah toko kelontong tua. Budi Sendok dan Nyonya Sutra Hitam sedang melapor kepada sosok ketiga: seorang pria tua keriput yang duduk di kursi lipat sambil menyeruput kopi hitam dari cangkir bertuliskan "Senin Lagi?".
+
+Pria tua itu adalah Ketua Agung dari Komite Pelestarian Rutinitas Pagi yang Dapat Diprediksi (KPRPDP), sebuah organisasi ultra-rahasia yang misinya adalah memastikan bahwa pagi hari setiap warga berjalan dengan tingkat kebosanan yang konsisten dan menenangkan.
+
+"Inovasi Tuan Pringgodigdo ini," kata Ketua Agung dengan suara serak, "sangat mengganggu. Orang seharusnya menyemir sepatu sambil memikirkan kemacetan lalu lintas atau tagihan listrik, bukan sirup manis dan kelapa muda! Ini mengacaukan ritme sirkadian kolektif! Es campur itu untuk sore hari, setelah semua kekecewaan harian terkumpul!"
+
+Barnaby akhirnya mengerti. SPECK dan APSSM hanyalah pion, umpan palsu. Semir sepatu dan es campur itu sendiri tidak penting. Yang dipermasalahkan KPRPDP adalah gangguan terhadap *status quo* rutinitas pagi yang monoton. Mereka takut jika orang mulai pagi hari dengan pikiran es campur, siapa tahu apa lagi yang akan terjadi? Mungkin mereka akan mulai memakai kaus kaki belang atau menyapa tetangga dengan ceria. Kekacauan total!
+
+Merasa terdesak dan sedikit terinspirasi oleh absurditas situasi, Barnaby kembali ke laboratorium dapurnya. Kali ini, dia bekerja dengan tujuan berbeda. Beberapa hari kemudian, dia mengumumkan produk baru: Es Campur Rasa Semir Sepatu "Penenang Pagi". Efeknya instan dan membingungkan. Orang-orang yang memakannya tiba-tiba merasa ingin membersihkan sepatu mereka secara kompulsif, tetapi kehilangan selera untuk sarapan.
+
+Kekacauan baru ini terlalu berat bahkan untuk KPRPDP. Rutinitas mereka sendiri terganggu oleh laporan tentang orang-orang yang mencoba menyikat gigi dengan semir atau menuangkan kopi ke sepatu mereka. Ketua Agung, dalam memo terakhirnya (berwarna krem pucat, menandakan kepasrahan), membubarkan satuan tugas Es Kilat.
+
+Barnaby, akhirnya bebas dari kejaran serikat dan aliansi aneh, menyimpan sisa Es Kilat dan Es Campur Rasa Semir Sepatunya di lemari es (yang sekarang dijaga oleh gembok kombinasi). Dia memutuskan untuk kembali ke hobi lamanya yang lebih tenang: mencoba mencari tahu apakah teh chamomile bisa digunakan untuk mengisi ulang baterai ponsel. Dunia mungkin tidak siap untuk inovasi kuliner-alas kakinya, tapi setidaknya, pagi hari Pak Broto kembali normal, meskipun sepatunya masih berkilauan misterius dan dia sekarang memiliki keengganan yang tak dapat dijelaskan terhadap semua jenis minuman dingin.
+
+---
+**Illustration:** "A frantic-looking man with ridiculously shiny shoes, Barnaby Pringgodigdo, is desperately trying to offer a bowl of suspiciously dark-colored ice cream labeled 'Shoe Polish Flavor Calming Morning Delight' to two bewildered figures: one large man holding a giant ice cream scoop defensively (Budi Sendok), and one stern woman in black holding a grey memo (Nyonya Sutra Hitam). In the background, an old man in a folding chair sips coffee morosely, representing the KPRPDP."

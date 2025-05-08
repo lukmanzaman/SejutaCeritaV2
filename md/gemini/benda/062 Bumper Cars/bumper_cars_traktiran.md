@@ -1,0 +1,74 @@
+# Balada Kemenangan Rasa Durian Montong
+
+Di Kota Kembang Kertas, sebuah pemukiman yang eksis semata-mata karena kesalahpahaman birokrasi tingkat kelurahan mengenai alokasi dana untuk taman bunga atau pabrik kertas lipat, kehidupan berjalan dengan ritme yang aneh. Warganya mengukur waktu bukan dengan jam, melainkan dengan siklus mekarnya bunga sepatu hibrida yang bisa berubah warna sesuai mood kolektif penduduk, dan puncak acara tahunan bukanlah perayaan kemerdekaan, melainkan Kejuaraan Senggol Kehormatan di Arena Senggol Sengit—sebuah kompetisi bom-bom car yang menentukan siapa yang berhak menggelar Traktiran Agung tahun itu. Dan tahun ini, mata Pak Bronto berkilat lebih terang dari lampu neon warung kopi Mang Ule yang baru diganti.
+
+## ## Ambisi di Balik Kemudi Plastik
+
+Pak Bronto Hadiningrat V, seorang pria paruh baya yang sehari-harinya bekerja sebagai pencatat pola awan kumulonimbus untuk keperluan ramalan cuaca tingkat RT, memiliki satu ambisi terpendam: memenangkan Piala Senggol Kehormatan. Bukan pialanya yang terbuat dari kaleng biskuit bekas yang ia incar, melainkan kehormatan—dan hak prerogatif absolut—untuk menyelenggarakan Traktiran Agung. Sifat pasti dari Traktiran Agung ini sedikit kabur, lebih banyak dibicarakan dalam bisik-bisik penuh hormat daripada dijelaskan secara gamblang, mirip resep rahasia sambal terasi Nenek Gayung yang konon bisa membuat orang melihat masa depan (tapi hanya masa depan cucian yang belum dijemur).
+
+Mobil senggol andalannya, "Kilat Senja"—sebuah mahakarya teknik otodidak berwarna oranye pudar dengan modifikasi berupa antena radio CB ekstra panjang yang sebenarnya hanya untuk gaya—dipolesnya setiap pagi dengan campuran unik air embun subuh dan minyak jelantah pilihan. "Kau lihat, Laksmi," katanya pada Bu Laksmi, istrinya, sambil mengelap bemper karet Kilat Senja dengan khidmat menggunakan kaos kaki bekasnya, "Tahun ini berbeda. Aku bisa merasakannya di persendianku, dan juga di pola awan stratus kemarin sore. Agak miring ke kiri, pertanda keberuntungan akan datang dari arah yang tak terduga, kemungkinan besar dari sektor penjual gulali."
+
+Bu Laksmi, yang sedang sibuk meracik adonan untuk pisang goreng legendarisnya—yang terkenal tidak hanya karena rasanya tapi juga karena tingkat kelicinannya yang melampaui standar fisika Newton—hanya mendengus pelan. "Asal jangan sampai kau gadaikan lagi koleksi perangko langka bergambar capung kawin itu untuk beli pelumas bemper impor, Mas," sahutnya, tanpa mengalihkan pandangan dari wajan. Pisang goreng Bu Laksmi bukan sekadar camilan; itu adalah institusi. Beberapa fisikawan teoretis lokal bahkan berhipotesis bahwa lapisan tipis minyak yang melapisi pisang gorengnya mampu menciptakan lubang cacing mikro sesaat jika dijatuhkan dari ketinggian yang tepat. Ini, tentu saja, belum terbukti secara ilmiah, tapi cukup menjelaskan mengapa beberapa pelanggan mengaku tiba-tiba sudah sampai di rumah padahal baru saja membayar.
+
+## ## Arena Senggol Sengit dan Filosofi Benturan
+
+Arena Senggol Sengit bukanlah tempat main bom-bom car biasa. Terletak di bekas lapangan tenis yang ditinggalkan karena netnya terus-menerus dicuri untuk dijadikan jaring ikan oleh oknum tak dikenal, arena ini memiliki lantai beton yang retak-retak dan pagar pembatas yang terbuat dari ban truk bekas yang diisi pasir pantai selatan (konon agar memiliki aura mistis penolak bala, atau setidaknya penolak sales panci). Penerangan utama berasal dari satu lampu sorot besar yang kadang berkedip mengikuti irama lagu dangdut koplo yang diputar dari pengeras suara cempreng.
+
+Operator sekaligus filsuf residen arena ini adalah Mang Udin, seorang pria tua dengan kacamata setebal dasar botol kecap dan keyakinan teguh bahwa setiap benturan bom-bom car adalah metafora kehidupan. "Lihatlah," ia sering berkata pada siapa saja yang mau mendengarkan (biasanya hanya tiang penyangga lampu), "Benturan itu bukan sekadar tabrakan. Itu adalah pertemuan dua takdir, dialog kinetik antar jiwa yang terbungkus fiberglass. Ada benturan keras tapi jujur, ada senggolan licik penuh muslihat, ada pula tabrakan yang terjadi karena pengemudinya sibuk mencari remah keripik singkong di jok."
+
+Aturan main Kejuaraan Senggol Kehormatan pun tak kalah absurd. Poin tidak hanya dihitung berdasarkan jumlah benturan, tapi juga "Elegansi Manuver," "Derajat Keterkejutan Lawan" (diukur dengan alat khusus berupa mikrofon yang menangkap pekikan kaget), dan "Sinkronisitas Benturan dengan Dentuman Bass Musik Dangdut." Ada poin bonus jika berhasil membuat mobil lawan berputar lebih dari tiga kali atau jika pengemudi lawan secara refleks meneriakkan nama jajanan pasar favoritnya saat ditabrak.
+
+## ## Rivalitas Membara dan Pisang Goreng Strategis
+
+Tantangan terbesar Pak Bronto tahun ini datang dari Jajang Skutik, seorang pemuda necis yang bekerja paruh waktu sebagai model sisir kutu dan pengemudi ojek daring khusus pengantaran barang-barang pecah belah antar dimensi (layanan yang kurang populer karena sering salah alamat). Jajang mengendarai "Badai Tropis," mobil senggol berwarna biru metalik dengan lampu LED kelap-kelip dan spoiler belakang yang ukurannya hampir menyaingi mobil itu sendiri. Jajang adalah representasi gaya di atas substansi, lebih mementingkan putaran 360 derajat yang flamboyan daripada strategi benturan yang efektif.
+
+"Pak Tua Bronto," ejek Jajang saat sesi latihan bebas, sengaja menyenggol Kilat Senja hingga antena CB Pak Bronto bergoyang liar. "Masih pakai strategi kuno? Menunggu lawan lengah sambil menghitung kecepatan angin dari kipas angin karatan Mang Udin? Zaman sudah berubah, Pak! Sekarang era manuver lincah dan klakson polifonik!"
+
+Pak Bronto hanya tersenyum tipis. "Anak muda," balasnya tenang, "Bom-bom car itu bukan soal kecepatan atau lampu disko. Ini soal memahami aliran energi arena, membaca tatapan mata lawan, dan yang terpenting, tahu kapan harus mengerem mendadak untuk membuat lawan menabrak tiang pembatas rasa malu."
+
+Sementara itu, di pojok arena, Bu Laksmi mulai menggoreng pisang andalannya. Hari ini, ia merasa sedikit eksperimental. Menggunakan jenis pisang raja bulu yang terkenal licin dan tak sengaja menambahkan sedikit lebih banyak margarin daripada biasanya ke dalam adonan, ia menciptakan mahakarya kuliner yang berpotensi menjadi senjata pemusnah massal di tangan yang salah—atau di lantai arena yang tepat. "Ini batch spesial," gumamnya pada diri sendiri, meniriskan pisang goreng yang berkilauan mencurigakan di bawah lampu sorot. "Semoga tidak ada yang terpeleset sampai masuk ke dimensi lain." Ia menatanya di atas nampan, tak menyadari bahwa beberapa tetes minyak super licin ikut menetes ke lantai di dekat jalur masuk arena.
+
+## ## Pertandingan Dimulai: Dentuman dan Drama
+
+Malam pertandingan tiba. Udara di sekitar Arena Senggol Sengit terasa tegang, penuh antisipasi, dan aroma samar pisang goreng bercampur oli samping. Penonton—terdiri dari warga Kota Kembang Kertas yang paling eksentrik, termasuk seorang pria yang selalu membawa payung meskipun di dalam ruangan dan seorang wanita yang berkomunikasi hanya melalui siulan lagu anak-anak—memenuhi tribun darurat yang terbuat dari tumpukan peti kayu bekas buah naga.
+
+Mang Udin, dari bilik komentatornya yang reyot, memulai acara dengan pidato filosofis tentang relativitas kecepatan dan kekosongan makna di balik pengejaran piala kaleng biskuit. Musik dangdut dengan bass menghentak mulai diputar, menandakan dimulainya babak pertama.
+
+Mobil-mobil senggol menderu (atau lebih tepatnya, mendengung seperti mesin jahit kelelahan) memasuki arena. Pak Bronto, dengan ketenangan seorang biksu shaolin yang sedang bermeditasi di tengah badai, mengemudikan Kilat Senja dengan gerakan terukur. Jajang Skutik, sebaliknya, langsung tancap gas, melakukan putaran-putaran pamer sambil membunyikan klaksonnya yang memainkan nada lagu "Baby Shark" versi remix.
+
+Benturan pertama terjadi antara dua kontestan tak dikenal yang mobilnya langsung saling mengunci bemper, memaksa mereka menghabiskan sisa babak berputar bersama seperti pasangan dansa yang kikuk. Pak Bronto dengan sabar mengumpulkan poin, melakukan senggolan-senggolan presisi yang menghasilkan "Derajat Keterkejutan Lawan" yang tinggi menurut alat ukur Mang Udin. Ia bahkan berhasil mendapatkan poin bonus "Sinkronisitas Benturan" saat menabrak bemper belakang mobil Pak Lurah tepat ketika drum dalam lagu dangdut mencapai klimaksnya.
+
+Jajang, meskipun gayanya mencolok, kesulitan mendapatkan poin substansial. Manuvernya terlalu mudah ditebak, dan spoiler besarnya sering tersangkut di pagar ban. Ia mencoba menantang Pak Bronto, tapi Pak Bronto selalu berhasil menghindar atau membalas dengan senggolan tak terduga yang membuat Badai Tropis berputar tak terkendali.
+
+Di tengah hiruk pikuk, seorang penonton cilik yang terlalu bersemangat menjatuhkan sebungkus kacang atom ke arena. Ini menyebabkan gangguan kecil, beberapa mobil sempat tergelincir sedikit, memberikan gambaran kecil tentang apa yang akan terjadi selanjutnya. Mang Udin memberikan komentar, "Ah, kacang kehidupan! Kecil, tak terduga, namun mampu mengubah arah takdir roda-roda plastik ini."
+
+## ## Insiden Pisang Goreng dan Klimaks Tak Terduga
+
+Babak final menyisakan Pak Bronto dan Jajang Skutik. Skor mereka tipis, suasana semakin panas. Bu Laksmi, melihat suaminya bertarung sengit, memutuskan untuk mengantarkan sepiring pisang goreng hangat ke dekat area Pak Bronto sebagai bentuk dukungan moral. Namun, dalam perjalanannya, ia sedikit tersandung kabel pengeras suara yang menjuntai. Nampan terguncang, dan satu buah pisang goreng—satu dari batch super licin—terlepas, melayang sejenak di udara dalam gerakan slow-motion dramatis (setidaknya dalam imajinasi Pak Bronto), sebelum mendarat dengan bunyi 'plok' lembut tepat di tengah arena, meninggalkan jejak minyak berkilauan seperti portal menuju dimensi kekacauan.
+
+Awalnya tak ada yang menyadari. Pertarungan sengit berlanjut. Jajang, melihat kesempatan untuk melakukan manuver andalannya—"Puting Beliung Disko"—memutar setirnya dengan liar. Badai Tropis meluncur kencang, lampu LED-nya berpendar, siap mengejutkan Pak Bronto dari samping.
+
+Namun, takdir—atau lebih tepatnya, fisika pisang goreng—berkata lain. Roda depan kanan Badai Tropis melindas tepat di atas jejak minyak pisang goreng Bu Laksmi. Dalam sekejap, friksi menghilang. Mobil Jajang kehilangan kendali total, berputar lebih cepat dari yang ia niatkan, meluncur tak berdaya seperti kelereng di atas lantai marmer yang baru dipel. Ia melesat melewati Kilat Senja, melewati batas arena, dan menabrak—dengan anggun namun telak—mesin pembuat gulali di sudut, menghasilkan ledakan kapas merah muda yang lembut dan hujan gula halus. Jajang muncul dari awan merah muda itu, sedikit pusing, rambutnya kini berwarna pink permanen, tapi tidak terluka.
+
+Pak Bronto, yang instingnya setajam silet cukur baru, merasakan perubahan mendadak dalam dinamika arena sesaat sebelum Jajang meluncur. Dengan refleks yang diasah bertahun-tahun menghindari genangan air misterius di jalanan Kota Kembang Kertas, ia sedikit membanting setir ke kiri, menghindari pusaran kekacauan pisang goreng itu. Ia menjadi satu-satunya mobil yang tersisa di arena yang masih bergerak dengan terkendali.
+
+Mang Udin, setelah terdiam beberapa saat karena takjub (dan sedikit terganggu oleh hujan gula halus yang masuk ke biliknya), mengumumkan dengan suara bergetar, "Dengan ini... setelah insiden kuliner yang tak terduga... Pemenang Kejuaraan Senggol Kehormatan tahun ini... adalah... Pak Bronto Hadiningrat V dengan Kilat Senja!"
+
+Sorak-sorai membahana, bercampur dengan suara mesin gulali yang sekarat dan tawa tertahan melihat Jajang Skutik mencoba membersihkan gula dari telinganya.
+
+## ## Traktiran Agung yang Sesungguhnya
+
+Kemenangan Pak Bronto disambut meriah. Semua orang kini menantikan Traktiran Agung yang legendaris itu. Apakah akan ada pesta makan tujuh hari tujuh malam? Pembagian sembako emas? Atau mungkin tiket gratis naik komidi putar yang ditenagai oleh hamster raksasa?
+
+Seminggu kemudian, Traktiran Agung itu pun dilaksanakan. Ternyata, itu bukanlah pesta pora atau pembagian harta karun. Traktiran Agung, puncak dari segala ambisi bom-bom car di Kota Kembang Kertas, adalah hak eksklusif sang juara untuk memilih daftar putar lagu yang akan dialunkan oleh air mancur di alun-alun kota selama satu minggu penuh. Air mancur itu sendiri adalah sebuah struktur beton berbentuk buah nanas raksasa yang kadang menyemburkan air berwarna teh susu karena masalah pipa.
+
+Pak Bronto, dengan wibawa seorang maestro, mengumumkan pilihannya: sebuah *medley* unik yang terdiri dari lagu-lagu keroncong klasik era 1950-an yang dimainkan secara bergantian dengan rekaman suara paus bungkuk yang sedang berkomunikasi jarak jauh.
+
+Reaksi warga terbelah. Ada yang menganggapnya jenius avant-garde, ada yang merasa itu adalah penyiksaan auditori tingkat tinggi. Namun, tak ada yang bisa membantah. Pak Bronto telah memenangkan hak itu secara adil dan lisik (berkat pisang goreng licin).
+
+Dan begitulah, selama seminggu penuh, alun-alun Kota Kembang Kertas dipenuhi oleh alunan melankolis keroncong yang diselingi oleh lengkingan sonar paus yang dalam dan misterius. Anak-anak mencoba menirukan suara paus, sementara para orang tua bernostalgia dengan lagu keroncong, sesekali berhenti untuk merenungkan makna kehidupan saat suara "Bengawan Solo" tiba-tiba berganti menjadi panggilan kawin seekor paus biru.
+
+Kehidupan di Kota Kembang Kertas kembali normal, atau senormal mungkin di tempat itu. Jajang Skutik membuka kursus singkat "Cara Tetap Gaya Saat Terpeleset Minyak Pisang." Bu Laksmi mempertimbangkan untuk mematenkan resep pisang goreng super licinnya. Dan Pak Bronto, setiap sore, duduk di dekat air mancur nanas, tersenyum puas mendengarkan simfoni absurd pilihannya, sambil diam-diam mulai merencanakan strategi untuk mempertahankan gelarnya tahun depan—kali ini mungkin melibatkan dodol Garut yang memiliki daya ledak rendah atau onde-onde dengan isian helium. Arena Senggol Sengit menanti dialog kinetik berikutnya.
+
+---
+**Illustration:** "A chaotic scene inside a dimly lit, rundown bumper car arena. In the center, an orange bumper car ('Kilat Senja') driven by a determined middle-aged man (Pak Bronto) narrowly avoids a patch of glistening oil left by a dropped banana fritter. Another flashy blue bumper car ('Badai Tropis'), driven by a young man with permanently pink hair (Jajang Skutik), is spinning wildly out of control after hitting the oil patch, heading towards a cotton candy machine which is exploding in a cloud of pink fluff. Spectators in makeshift wooden bleachers watch with absurd expressions. An old operator (Mang Udin) speaks into a microphone in a rickety booth overlooking the scene."

@@ -1,0 +1,74 @@
+# Senggolan Merdu di Tengah Semak Belukar
+
+Agus Geprek tidak pernah menyangka taruhan konyol tentang kemampuan ayam jago memprediksi hasil lotre akan membawanya ke situasi ini: terjebak di dalam sebuah mobil senggol berwarna ungu lavender yang interiornya beraroma melati basi, berusaha mengendalikan lajunya di antara hamparan bunga liar setinggi lutut sambil sesekali menghindari senggolan dari kendaraan serupa yang dikemudikan oleh manula-manula bersemangat kompetitif. Taman Bunga Liar Senggol di Kampung Kembang Goyang memang menawarkan pengalaman unik, sebuah deskripsi yang terasa terlalu sopan untuk kekacauan terorganisir yang tengah berlangsung.
+
+Ini adalah Reli Polen Langka tahunan, sebuah acara yang namanya terdengar anggun namun pelaksanaannya lebih mirip derby penghancuran versi botani. Mobil senggol di sini, yang dikenal sebagai Mobil Senggol Kembang Wangi (meskipun beberapa lebih cocok disebut Mobil Senggol Agak Bau), tidak ditenagai bensin atau listrik biasa. Tidak, itu terlalu lumrah. Kendaraan-kendaraan ini, menurut Pak Slamet Bunga sang pemilik taman eksentrik, berjalan menggunakan "energi fotosintesis terkonsentrasi," sebuah konsep yang melibatkan panel surya mini dan semacam interaksi kuantum aneh dengan klorofil bunga-bunga di sekitarnya. Semakin dekat dengan bunga yang mekar, semakin kencang lajunya – setidaknya secara teori. Praktiknya lebih sering melibatkan tersendat-sendat dan mogok mendadak di sebelah rumpun bunga matahari yang tampak bosan.
+
+## ## Babak Satu: Di Mana Semuanya Mulai Terasa Aneh
+
+"Awas kiri, Mas Agus! Itu Bu Ratmi bawa Asteroid Jingga, remnya agak blong!" suara Pak Slamet Bunga menggelegar dari menara pengawas reyot yang terbuat dari bambu dan dihiasi sulur-sulur markisa. Agus, yang baru dua hari di Kampung Kembang Goyang untuk mengunjungi bibinya yang gemar membuat acar dari kelopak mawar, refleks membanting setir. Mobil senggol ungunya, yang ia juluki "Terong Tertabrak," berputar tak terkendali sebelum menabrak rumpun bunga sepatu dengan bunyi *'pok'* yang lembut dan mengecewakan.
+
+"Sudah saya bilang, jangan terlalu dekat bunga sepatu kalau belum sarapan!" seru Pak Slamet lagi lewat pengeras suara yang sesekali mengeluarkan bunyi statis mirip dengkuran badak. "Energinya terlalu kalem buat manuver pagi!"
+
+Agus menghela napas. Taruhan itu benar-benar bodoh. Sepupunya, Dodi Knalpot, bersikeras bahwa ayam jago peliharaan Pak RT, si Jengger Emas, punya kemampuan cenayang setelah tiga kali berkokok tepat sebelum nomor lotre lokal diumumkan (meskipun nomor yang keluar sama sekali tidak ada hubungannya dengan kokokan ayam). Agus, sebagai orang kota yang logis (atau setidaknya merasa begitu), menertawakannya. Hasilnya: kalah taruhan dan harus menjadi joki Mobil Senggol Kembang Wangi di acara kebanggaan Kampung Kembang Goyang.
+
+Taman Bunga Liar Senggol ini adalah gagasan Pak Slamet Bunga setelah ia mengklaim mendapat wangsit dalam mimpi. Dalam mimpinya, sekelompok lebah raksasa mengendarai kelopak bunga teratai di sebuah sirkuit yang terbuat dari pelangi. Interpretasi Pak Slamet agak melenceng dari mimpi tersebut, menghasilkan taman seluas dua hektar yang ditanami berbagai bunga liar – dari yang umum seperti krisan dan zinnia hingga spesies endemik aneh seperti Kembang Telepati (yang katanya bisa mengirimkan pesan singkat berupa aroma) dan Bunga Kaget (yang kelopaknya akan langsung menutup jika mendengar bunyi klakson). Di tengah-tengahnya, dibangunlah lintasan tanah berkelok-kelok untuk mobil senggol bertenaga bunga.
+
+"Tujuannya adalah harmoni antara teknologi dan alam," Pak Slamet pernah menjelaskan kepada Agus dengan mata berbinar. "Mobil senggol melambangkan dinamika kehidupan modern, sementara bunga liar adalah pengingat akan ketenangan alamiah. Senggolan di sini bukan agresi, tapi interaksi kinetik yang memicu pelepasan aroma!" Agus curiga Pak Slamet hanya ingin mencari cara agar koleksi mobil senggol bekasnya yang dibeli kiloan bisa dimanfaatkan.
+
+## ## Babak Dua: Mekanika Floral dan Rivalitas Sengit
+
+Mengendarai Mobil Senggol Kembang Wangi membutuhkan keahlian khusus. Pengemudi harus lihai membaca medan – bukan hanya tikungan dan tanjakan, tapi juga jenis dan kepadatan bunga di sekitarnya. Mendekati rumpun melati memberikan akselerasi lembut tapi stabil, sementara melewati hamparan bunga matahari bisa memberikan dorongan kuat namun singkat, seringkali diikuti mogok jika terlalu lama menyerap "energi surya floral"-nya. Bunga pukul empat, tentu saja, hanya efektif setelah jam empat sore. Aturan ini, seperti banyak hal di Kampung Kembang Goyang, diterima begitu saja oleh penduduk setempat.
+
+Tantangan utama Reli Polen Langka tahun ini adalah mengumpulkan sampel polen dari Bunga Melengking Biru yang sangat langka. Bunga ini, menurut legenda desa (yang kemungkinan besar diciptakan Pak Slamet minggu lalu), hanya mekar selama satu jam tepat di puncak acara reli, dan saat mekar mengeluarkan bunyi melengking bernada tinggi yang aneh, mirip suara pintu kulkas tua yang dibuka paksa. Lokasinya pun dirahasiakan, hanya diberi petunjuk samar berupa teka-teki yang dibacakan Pak Slamet di awal lomba ("Di mana bayangan mentari pagi mencium embun terakhir, di sanalah si biru bernyanyi sunyi").
+
+Agus tidak terlalu peduli soal polen atau bunga melengking. Ia hanya ingin menyelesaikan hukuman taruhannya tanpa cedera serius atau rasa malu yang berlebihan. Namun, suasana kompetitif begitu terasa. Terutama dari Ibu Lilis Lebah, rival abadi Pak Slamet. Ibu Lilis memiliki peternakan lebah madu di perbatasan desa dan selalu menganggap konsep mobil senggol bertenaga bunga sebagai penghinaan terhadap efisiensi aerodinamis dan etos kerja lebah.
+
+"Bunga itu pasif, Mas!" seru Ibu Lilis dari mobil senggolnya yang dicat kuning-hitam dan diberi nama "Sengat Emas," saat ia menyalip Agus di tikungan tajam dekat rumpun lavender. "Lebah! Itu baru energi sejati! Terbang, bekerja, menyengat jika perlu! Efisien!"
+
+Mobil Ibu Lilis, meskipun secara resmi juga menggunakan sistem "fotosintesis terkonsentrasi" (karena aturan Pak Slamet), diam-diam dilengkapi modifikasi ilegal: sebuah dispenser mini yang menyemprotkan feromon lebah untuk menarik perhatian lebah-lebah pekerja dari peternakannya, yang kemudian secara kolektif (dan mungkin tidak sadar) membantu mendorong mobilnya sedikit lebih cepat. Ini, tentu saja, sangat tidak sportif dan sangat sulit dibuktikan.
+
+"Jangan dengarkan dia, Mas Agus!" balas Pak Slamet dari menaranya. "Teorinya usang! Bunga menyimpan potensi energi kosmik yang tenang!"
+
+Agus hanya bisa mengeluh dalam hati. Terjebak di antara perang dingin floral-apikultural dua orang eksentrik adalah puncak absurditas hari ini. Ia memutuskan untuk fokus mencari petunjuk lokasi Bunga Melengking Biru, setidaknya agar reli ini cepat berakhir. Teka-teki Pak Slamet membingungkan: "Di mana bayangan mentari pagi mencium embun terakhir..." Agus mencoba mengingat-ingat tata letak taman. Mentari pagi datang dari timur. Bayangan akan jatuh ke barat. Embun biasanya bertahan paling lama di tempat yang teduh dan lembap. Mungkin di dekat kolam teratai buatan yang ada di ujung barat taman?
+
+## ## Babak Tiga: Sabotase Manis dan Tanaman Karnivora Pemakan Kertas
+
+Perjalanan menuju kolam teratai tidak mudah. Selain harus bersaing dengan pembalap lain – seperti Pak Kardi yang mengendarai "Mawar Berduri" dengan gaya ugal-ugalan, atau Nenek Sumi yang mobil "Anggrek Bulan"-nya bergerak sangat pelan tapi entah bagaimana selalu berhasil finis di tiga besar – Agus juga harus mewaspadai jebakan alamiah dan buatan.
+
+Di satu tikungan, Terong Tertabrak tiba-tiba melambat drastis. Roda depannya lengket. Agus melihat genangan cairan emas kecoklatan di tanah. "Madu!" geramnya. Pasti ulah Ibu Lilis. Ia harus keluar dan membersihkan roda dengan daun talas besar yang kebetulan tumbuh di dekat situ, sementara beberapa pembalap lain melewatinya sambil tertawa kecil.
+
+Lebih jauh lagi, ia hampir menabrak salah satu atraksi sampingan taman: Tanaman Kantong Semar Raksasa Pemakan Kertas. Pak Slamet sengaja menanam beberapa spesimen ini di titik-titik strategis. Bukan untuk memakan serangga, tapi, menurut penjelasannya yang rumit, untuk "mendaur ulang energi negatif dari dokumen-dokumen birokrasi yang tidak perlu." Penduduk desa biasa membuang surat pajak lama, formulir aplikasi yang ditolak, atau struk belanja yang sudah luntur ke dalam kantong-kantong tanaman ini, yang kemudian akan melarutkannya secara perlahan dengan enzim khusus. Hari ini, salah satu tanaman tampak kekenyangan setelah melahap setumpuk brosur pinjaman online yang dibuang seseorang. Agus harus bermanuver hati-hati agar tidak ikut "didaur ulang."
+
+Di tengah kekacauan itu, Agus memperhatikan sesuatu yang aneh pada mobilnya. Setiap kali ia melewati rumpun bunga tertentu – bukan bunga besar yang mencolok, tapi semacam bunga liar kecil berwarna biru pucat yang tumbuh bergerombol di tempat teduh – mesin Terong Tertabrak mengeluarkan bunyi *'ngiiik'* pelan, hampir tak terdengar di antara deru mesin mobil lain dan teriakan Pak Slamet. Awalnya ia mengabaikannya, menganggapnya sebagai salah satu dari banyak keanehan mekanis mobil itu.
+
+Sementara itu, Ibu Lilis dengan Sengat Emas-nya melaju kencang, meninggalkan jejak aroma madu tipis di belakangnya. Ia tampak percaya diri akan menemukan Bunga Melengking Biru terlebih dahulu. Pak Slamet di menara pengawas terdengar semakin panik, memberikan instruksi yang semakin tidak jelas. "Belok kanan setelah bunga sepatu yang ketiga dari kiri, tapi hitung dari arah matahari terbenam kemarin sore!" teriaknya, membuat Agus semakin pusing.
+
+## ## Babak Empat: Harmoni Tak Terduga dan Kemenangan Melengking
+
+Agus akhirnya mencapai area dekat kolam teratai di ujung barat taman. Tempat itu lebih teduh, ditumbuhi lumut dan pakis, serta beberapa jenis bunga liar yang menyukai kelembapan. Embun memang masih terlihat di beberapa helai daun. Ini pasti tempatnya. Tapi di mana Bunga Melengking Biru? Yang terlihat hanya hamparan bunga ungu kecil, beberapa lili air di kolam, dan... gerombolan bunga biru pucat yang sama seperti yang ia lihat sebelumnya.
+
+Saat itulah Ibu Lilis tiba dengan Sengat Emas-nya, berhenti mendadak dengan decitan rem (yang anehnya beraroma propolis). "Aha! Pasti di sekitar sini!" serunya, matanya memindai area itu dengan tajam. Pak Kardi dan Nenek Sumi juga menyusul tak lama kemudian. Suasana menjadi tegang. Semua orang mencari-cari bunga legendaris itu.
+
+Agus, merasa putus asa dan sedikit kesal dengan bunyi *'ngiiik'* yang terus menerus keluar dari mobilnya setiap kali mendekati gerombolan bunga biru pucat itu, memutuskan untuk mendekat lagi, sekadar untuk melihat bunga aneh itu lebih jelas. Saat Terong Tertabrak berada tepat di samping gerombolan bunga biru itu, sesuatu yang ajaib (atau setidaknya sangat aneh) terjadi. Bunyi *'ngiiik'* dari mobilnya, yang semakin keras karena kedekatannya dengan bunga, bertemu dengan frekuensi tertentu. Dan tiba-tiba, dari tengah gerombolan bunga biru pucat itu, terdengar sahutan: bunyi melengking tipis, *'NGIIIIIIK!'*, jauh lebih keras dan jelas dari suara mobil Agus.
+
+Semua mata tertuju pada sumber suara. Di tengah rumpun bunga biru pucat, satu kuntum bunga yang sedikit lebih besar dan warnanya lebih pekat tampak bergetar, kelopaknya terbuka penuh, mengeluarkan bunyi melengking itu. Itulah dia! Bunga Melengking Biru!
+
+Ternyata, bunga itu tidak melengking terus-menerus. Ia hanya merespons frekuensi suara tertentu – frekuensi yang kebetulan sama persis dengan bunyi kerusakan minor pada mesin Mobil Senggol Kembang Wangi milik Agus. Sebuah kebetulan kosmik yang hanya mungkin terjadi di Kampung Kembang Goyang.
+
+"Dia menemukannya!" pekik Pak Slamet dari menara pengawas, suaranya pecah karena gembira. "Agus Geprek menemukan Bunga Melengking Biru dengan harmoni mesinnya!"
+
+Ibu Lilis tampak tercengang, lalu mendengus kesal. Rencananya gagal. Pak Kardi mengangkat bahu, sementara Nenek Sumi tersenyum tipis, seolah sudah menduga hal aneh seperti ini akan terjadi.
+
+Agus sendiri hanya bisa menatap bunga itu, lalu ke mobilnya, lalu kembali ke bunga. Ia tidak melakukan apa-apa. Mobilnya yang rusak secara kebetulan menemukan bunga langka itu. Sesuai aturan reli, penemu pertama berhak mengambil sampel polen (menggunakan penjepit khusus berlapis beludru yang disediakan panitia) dan dinyatakan sebagai pemenang kehormatan (meskipun tidak ada hadiah selain piala berbentuk mobil senggol dari batok kelapa dan pujian antusias dari Pak Slamet).
+
+## ## Babak Lima: Epilog Beraroma Bunga dan Kebingungan yang Memuaskan
+
+Reli Polen Langka berakhir dengan Agus Geprek sebagai juara yang paling tidak antusias dalam sejarah Kampung Kembang Goyang. Pak Slamet Bunga merayakan kemenangan "teknologi floral harmonis" dengan membagikan es potong rasa kembang sepatu gratis, sementara Ibu Lilis terlihat sedang berdebat sengit dengan sekelompok lebah yang tampak enggan kembali ke sarang.
+
+Agus menyerahkan sampel polen (yang tampak seperti debu biru berkilauan) kepada Pak Slamet, menerima piala batok kelapa dengan sopan, dan segera mencari bibinya untuk pamit pulang. Pengalamannya di Taman Bunga Liar Senggol terasa seperti demam mimpi yang aneh – penuh warna, sedikit berbahaya, dan sama sekali tidak masuk akal, namun entah mengapa meninggalkan rasa puas yang membingungkan.
+
+Saat mobil travel yang akan membawanya kembali ke kota melaju meninggalkan Kampung Kembang Goyang, Agus melihat ke belakang. Di kejauhan, Taman Bunga Liar Senggol tampak seperti permadani warna-warni yang aneh. Mobil-mobil senggol diparkir rapi di antara rumpun bunga, beberapa di antaranya tampak sedang "mengisi daya" di bawah sinar matahari sore. Seekor lebah besar mendarat dengan santai di kap mesin Terong Tertabrak yang ditinggalkannya, seolah sedang mempertimbangkan untuk beralih sumber energi. Agus tersenyum kecil. Mungkin sepupunya benar, mungkin memang ada hal-hal di dunia ini yang tidak bisa dijelaskan oleh logika kota. Atau mungkin, hanya saja Kampung Kembang Goyang adalah tempat di mana logika memutuskan untuk berlibur panjang. Yang pasti, ia tidak akan pernah lagi meremehkan taruhan tentang ayam jago atau kekuatan bunga liar yang melengking.
+
+---
+**Illustration:** "An absurd scene in a vibrant wildflower garden: a lavender-colored bumper car, slightly dented and labeled 'Terong Tertabrak', is parked nose-first into a dense clump of small, pale blue flowers. One slightly larger blue flower in the center is visibly 'squeaking' (visualized perhaps by sound lines). The car's engine emits a similar faint 'squeak' (more sound lines). In the background, other colorful bumper cars are scattered amongst tall wildflowers, and a rickety bamboo watchtower decorated with passion fruit vines stands tall. A woman in yellow-black stripes looks annoyed nearby."

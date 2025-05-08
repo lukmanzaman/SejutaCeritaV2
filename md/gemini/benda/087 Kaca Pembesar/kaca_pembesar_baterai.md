@@ -1,0 +1,48 @@
+# Alat Pembesar Kebosanan Universal
+
+## Di Mana Debu Lebih Berharga dari Artefak
+
+Museum Sejarah Lokal & Benda Aneh Pinggiran Kota adalah tempat di mana ambisi pergi untuk beristirahat sejenak, lalu memutuskan untuk pensiun dini. Bangunannya sendiri tampak seperti didesain oleh seseorang yang baru saja menemukan penggaris dan sangat antusias untuk menggunakannya di setiap sudut yang memungkinkan, menghasilkan struktur yang secara geometris membingungkan dan secara estetika... kurang beruntung. Di dalamnya, koleksinya merupakan campuran acak dari benda-benda yang mungkin pernah penting bagi seseorang, entah kapan, dan kini dilapisi debu yang usianya mungkin lebih tua dari beberapa peradaban kecil.
+
+Di sinilah Barnaby Pringgabaya menghabiskan sebagian besar hari Selasa dan Kamisnya. Barnaby bukanlah seorang arkeolog, sejarawan, atau bahkan seseorang yang benar-benar peduli pada sejarah. Barnaby adalah seorang Pustakawan Junior Arsip Spesialis Klip Kertas (gelar yang ia ciptakan sendiri dan tulis dengan spidol permanen di pintu kantor kecilnya yang bekas lemari sapu). Tugas utamanya adalah memastikan bahwa setiap klip kertas di museum dikategorikan berdasarkan ukuran, tingkat kilap, dan potensi karat masa depan. Ini adalah pekerjaan yang, menurut Barnaby, sangat penting dan sering kali disalahpahami.
+
+Suatu Selasa yang gerah, saat sedang mencoba memutuskan apakah klip kertas berukuran 3.2 cm lebih cocok masuk kategori "Standar Ambigu" atau "Agak Besar Tapi Tidak Terlalu", Barnaby tersandung sebuah kotak kardus reyot yang ditandai tulisan tangan terburu-buru: "Perkakas Ganjil & Mungkin Mudah Terbakar". Rasa ingin tahu (sesuatu yang jarang muncul di antara tumpukan klip kertas) menguasainya. Di dalam kotak, di antara pemutar piringan hitam yang kehilangan jarumnya dan koleksi tutup botol soda era 70-an, terdapat sebuah kaca pembesar.
+
+Bukan kaca pembesar biasa. Gagangnya terbuat dari kayu eboni yang dipoles halus, dengan ukiran rumit yang tampak seperti cacing sedang mencoba menari tango. Lensanya sendiri tebal, sedikit buram di tepinya, dan memiliki goresan aneh berbentuk seperti tanda tanya terbalik. Yang paling menarik adalah slot kecil di gagangnya, jelas bukan untuk baterai AA atau AAA standar yang dikenal peradaban modern. Di dasar kotak, terselip secarik kertas verge kekuningan dengan tulisan pensil pudar: "Untuk potensi maksimal, gunakan Baterai 'Kilau Abadi' Tipe C-Minor. Awas efek samping."
+
+## Pencarian Baterai yang Lebih Sulit dari Mencari Jarum di Tumpukan Klip Kertas
+
+"Baterai Kilau Abadi Tipe C-Minor?" Barnaby bergumam, mengernyitkan dahi. Kedengarannya seperti nama band rock progresif yang gagal atau produk pembersih toilet yang terlalu bersemangat. Dia tahu persis siapa yang harus ditanyai.
+
+Brenda Kesumadewi adalah Kurator Kepala, Penjaga Kunci Tunggal, dan Spesialis Pengadaan Baterai Tidak Resmi museum. Kantor Brenda lebih mirip bunker survivalis daripada ruang kerja seorang akademisi. Rak-raknya dipenuhi bukan dengan buku-buku sejarah, melainkan dengan tumpukan baterai segala bentuk dan ukuran, diurutkan berdasarkan voltase, merek, dan tanggal kedaluwarsa yang diperkirakan (Brenda memiliki sistemnya sendiri untuk ini, melibatkan kalender Aztec dan fase bulan).
+
+"C-Minor?" Brenda mendengus ketika Barnaby menjelaskan penemuannya. Matanya yang tajam menyipit. "Kilau Abadi? Itu merek obskur. Mereka bangkrut tahun '83 setelah insiden 'pemanggang roti spontan'. Dengar-dengar baterai mereka punya voltase yang... unik." Brenda menghilang di balik tumpukan baterai D selundupan dari Jerman Timur dan kembali beberapa menit kemudian, berdebu tapi penuh kemenangan, memegang sebuah baterai berwarna ungu kusam dengan logo bintang berkelip yang pudar. "Ini dia. Satu-satunya. Aku menyimpannya untuk keadaan darurat tingkat kosmik, seperti jika alien menyerang dan mereka hanya bisa dikalahkan dengan senter model lama."
+
+Barnaby menerima baterai itu dengan khidmat, seolah menerima artefak suci. Rasanya sedikit hangat di tangannya. Dia kembali ke mejanya (bekas lemari sapu), memasukkan baterai C-Minor ke dalam slot di gagang kaca pembesar. Pas sekali. Ada bunyi *klik* pelan yang memuaskan. Tidak ada lampu yang menyala, tidak ada suara mendengung. Kaca pembesar itu tampak sama saja seperti sebelumnya, hanya saja gagangnya kini sedikit lebih berat.
+
+Kecewa, Barnaby mengangkat kaca pembesar itu dan secara iseng mengarahkannya ke tumpukan formulir permintaan klip kertas yang belum diproses (formulir F-KP/17b, revisi ketiga). Dia mengintip melalui lensa tebal itu. Formulir itu tidak tampak lebih besar. Huruf-hurufnya tidak menjadi lebih jelas. Namun, sesuatu yang aneh terjadi.
+
+Barnaby merasakan dorongan yang luar biasa, keinginan yang tak tertahankan, untuk segera menyortir formulir-formulir itu. Bukan hanya menyortir, tapi menyortirnya berdasarkan warna kertas (yang semuanya putih pudar), lalu berdasarkan abjad nama pemohon (yang sebagian besar tidak terbaca), dan akhirnya berdasarkan tingkat kerapian lipatan di sudut kiri atas. Ini adalah tugas yang biasanya ia tunda selama mungkin, seringkali hingga formulir itu menyatu dengan debu di mejanya. Tapi sekarang... sekarang rasanya seperti panggilan jiwa. Puncak eksistensi manusia.
+
+## Epidemi Kebosanan yang Menjalar
+
+Selama satu jam berikutnya, Barnaby bekerja dengan intensitas seorang ahli bedah otak yang sedang melakukan operasi paling rumit dalam karirnya. Dia mengukur margin formulir dengan penggaris presisi, menghitung jumlah lubang staples, bahkan mulai menyusun grafik tren penggunaan koma dalam kolom "Alasan Permintaan".
+
+Brenda, yang datang untuk memeriksa apakah Barnaby telah menyebabkan kebakaran dengan baterai antik itu, berhenti di ambang pintu, terpaku. Dia melihat Barnaby, lalu mengalihkan pandangan ke kaca pembesar yang tergeletak di meja, lensanya secara tidak sengaja mengarah ke pintu. Tiba-tiba, Brenda merasakan urgensi yang mendalam untuk mengelap debu di kusen pintu kantor Barnaby. Bukan hanya mengelap, tapi mengelapnya dengan pola spiral searah jarum jam, menggunakan sudut spesifik dari kain lap mikrofiber yang selalu disimpannya di saku celemeknya (meskipun dia tidak pernah memakai celemek).
+
+Saat itu, Pak Suryo, penjaga museum yang biasanya menghabiskan waktunya dengan tidur siang di pos jaga sambil memimpikan masa pensiun, kebetulan lewat. Dia melirik ke dalam kantor Barnaby, tertarik oleh pemandangan Brenda yang sedang asyik memoles kusen pintu seolah nyawanya bergantung padanya. Kaca pembesar itu, melalui pintu yang terbuka, kini mengarah padanya. Seketika, Pak Suryo merasa terpanggil untuk mengatur ulang kerikil-kerikil di jalan setapak depan museum. Bukan sembarang mengatur, tapi mengurutkannya berdasarkan gradasi warna abu-abu dan tingkat kehalusan permukaan.
+
+Dalam waktu setengah jam, seluruh museum – yang untungnya hanya berisi tiga orang staf pada hari itu – telah terjangkit. Barnaby sedang menyusun ulang staples berdasarkan kilapnya. Brenda telah pindah dari kusen pintu ke membersihkan nat keramik lantai dengan sikat gigi bekas. Pak Suryo berada di luar, berlutut di jalan setapak, terlibat dalam percakapan serius dengan sebutir kerikil tentang posisinya yang optimal.
+
+Kaca pembesar itu tidak memperbesar objek. Ia memperbesar *kebosanan*. Ia mengambil tugas paling monoton, paling tidak berarti, dan meningkatkannya menjadi obsesi yang mendesak dan tak terhindarkan di benak siapa pun yang terkena sinarnya. Baterai Kilau Abadi Tipe C-Minor, dengan voltase uniknya, adalah kunci untuk membuka potensi mengerikan ini.
+
+Barnaby akhirnya tersadar ketika dia mulai mencoba mengkatalog klip kertas berdasarkan medan magnet residunya menggunakan kompas mainan yang ditemukannya di laci. Dia melihat sekeliling pada kekacauan yang teratur itu. Dia melihat Brenda yang kini mencoba menyelaraskan molekul udara di sudut ruangan. Dia melihat Pak Suryo melalui jendela, sedang membangun piramida mini dari kerikil.
+
+"Oh," pikir Barnaby. "Efek samping."
+
+Dengan hati-hati, seolah menjinakkan bom waktu yang sangat membosankan, Barnaby mengambil kaca pembesar itu dan mengeluarkan baterainya. Seketika, seolah mantra dipatahkan, Brenda berhenti menggosok nat, mengerjap, dan bertanya, "Apa yang kulakukan dengan sikat gigi ini?" Pak Suryo berdiri, meregangkan punggungnya, memandangi tumpukan kerikilnya dengan bingung, lalu kembali ke pos jaganya untuk melanjutkan tidur siangnya yang tertunda.
+
+Barnaby meletakkan kaca pembesar dan baterai itu kembali ke dalam kotak "Perkakas Ganjil & Mungkin Mudah Terbakar", menimbunnya di bawah tumpukan katalog pameran jam matahari tahun 1950-an. Dia memutuskan bahwa beberapa misteri lebih baik dibiarkan terkubur, terutama jika misteri itu melibatkan dorongan tak terkendali untuk mengalfabetisasi debu. Klip kertasnya sudah cukup rumit tanpa perlu diperbesar tingkat kebosanannya.
+
+---
+**Illustration:** "A comical scene inside a dusty, cluttered museum office. In the center, a man in slightly-too-formal attire (Barnaby) is intensely sorting paperclips by shine under a desk lamp. Another woman (Brenda) is obsessively cleaning floor tile grout with a toothbrush, eyes wide with focus. Through the doorway, a security guard (Pak Suryo) can be seen outside meticulously arranging pebbles on a path. An ornate magnifying glass with a weird purple battery lies on the desk, casting a subtle, almost invisible beam towards the doorway. The overall style is quirky, slightly exaggerated, and filled with mundane yet absurd details."

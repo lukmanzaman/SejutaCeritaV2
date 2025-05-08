@@ -1,0 +1,46 @@
+# Petualangan Ganjil Wadah Porselen Penyimpan Receh
+
+## Mengenai Benda Keramik dan Obsesi yang Kurang Sehat
+
+Barnaby Buttercup, seorang pria yang namanya terdengar seperti karakter dari buku anak-anak yang terlalu optimis, memiliki satu cinta sejati dalam hidupnya. Bukan seorang wanita anggun dengan senyum menawan, atau bahkan seekor anjing setia yang selalu membawa koran pagi (meskipun Barnaby tidak berlangganan koran). Cintanya tertuju pada Mortimer, sebuah celengan keramik berbentuk babi dengan glasir berwarna merah muda pucat yang sedikit retak di dekat telinga kirinya—sebuah cacat yang, menurut Barnaby, justru menambah karakternya.
+
+Mortimer bukanlah celengan biasa. Bagi Barnaby, Mortimer adalah pendengar yang baik (meskipun tidak pernah memberi saran), penjaga rahasia keuangannya (yang sebagian besar terdiri dari koin receh dan sesekali kancing baju yang hilang), dan, yang terpenting, satu-satunya benda di apartemennya yang tidak pernah mengeluh tentang kebiasaannya menyanyikan lagu-lagu pelaut sumbang di pagi hari. Mortimer dibeli di sebuah toko barang antik yang berdebu, dikelola oleh seorang wanita tua yang mengklaim celengan itu pernah dimiliki oleh seorang bajak laut kidal yang bertobat menjadi pembuat selai. Barnaby tidak terlalu percaya cerita itu, tapi dia menyukai gagasan Mortimer memiliki masa lalu yang penuh petualangan, sesuatu yang sangat kontras dengan kehidupan Barnaby sendiri yang sebagian besar dihabiskan untuk menyortir perangko berdasarkan warna.
+
+Suatu Selasa pagi yang kelabu, saat Barnaby bersiap untuk memasukkan koin keberuntungannya (sebuah koin lima ratusan bergambar melati yang entah bagaimana selalu kembali ke sakunya), dia mendapati tempat biasa Mortimer di atas rak buku—kosong. Hanya ada lingkaran debu samar yang menandai bekas keberadaannya. Kepanikan dingin menjalari tulang punggung Barnaby, jenis kepanikan yang biasanya hanya dirasakan oleh orang-orang yang baru menyadari bahwa mereka meninggalkan keran bak mandi menyala sebelum pergi berlibur selama dua minggu. Mortimer hilang.
+
+## Pencarian yang Rumit dan Teori Konspirasi Camar
+
+Pencarian pun dimulai. Barnaby menggeledah apartemennya dengan semangat seorang arkeolog yang mencari kota yang hilang, meskipun apartemennya hanya seluas dua kali lemari pakaian berukuran besar. Dia memeriksa di bawah sofa (hanya menemukan remah biskuit fosil dan satu kaus kaki yang hilang), di dalam lemari es (berharap Mortimer mungkin sedang mencari camilan dingin), dan bahkan di dalam tangki toilet (sebuah tindakan putus asa yang didorong oleh teori bahwa Mortimer mungkin mencoba melarikan diri melalui sistem pipa ledeng).
+
+Kecurigaan pertama jatuh pada Nyonya Higgins, tetangga sebelah yang memiliki koleksi patung porselen kucing yang menyeramkan. Mungkin dia iri dengan keindahan sederhana Mortimer? Barnaby menginterogasinya dengan halus ("Apakah Anda melihat sesuatu... berbentuk babi... berkeliaran di lorong akhir-akhir ini?"), tetapi Nyonya Higgins hanya menatapnya kosong sambil memeluk salah satu kucing porselennya yang bermata juling.
+
+Kecurigaan berikutnya beralih ke seekor burung camar yang kurang ajar bernama Cecil, yang sering bertengger di jendela Barnaby, menatap dengan tatapan penuh perhitungan. Mungkinkah Cecil, dalam sebuah aksi pencurian unggas yang berani, menukik masuk dan membawa Mortimer pergi? Barnaby mencoba menginterogasi Cecil, melambai-lambaikan sepotong roti basi sebagai umpan, tetapi Cecil hanya memiringkan kepalanya dan mengeluarkan suara yang terdengar mencurigakan seperti tawa tertahan sebelum terbang pergi dengan roti itu. Barnaby mencatat dalam buku notesnya: "Cecil - motif: tidak jelas, mungkin sosiopat unggas." Ini adalah umpan palsu yang sempurna, dirancang oleh alam semesta (atau mungkin hanya oleh pikiran Barnaby yang terlalu aktif) untuk mengalihkan perhatian dari kebenaran yang jauh lebih aneh.
+
+Petunjuk sebenarnya datang dalam bentuk yang paling tidak terduga: selembar brosur kumal yang terselip di bawah pintu apartemennya. Brosur itu mengiklankan "Tur Wisata Spektakuler ke Kuburan Kapal Teluk Karang Berkarat - Saksikan Keagungan Maritim yang Membusuk!" Di sudut kanan bawah brosur, tercetak sangat kecil, hampir tidak terlihat, ada gambar sebuah bangkai kapal tua. Dan bertengger dengan aneh di atas tiang yang patah adalah sesuatu yang samar-samar berbentuk... babi merah muda.
+
+## Ziarah ke Pantai Bangkai dan Pertemuan Tak Terduga
+
+Kuburan Kapal Teluk Karang Berkarat bukanlah tempat yang biasanya dikunjungi orang untuk mencari ketenangan jiwa, kecuali jika jiwa mereka menemukan ketenangan dalam pemandangan logam berkarat yang membusuk dan bau garam laut yang bercampur dengan aroma keputusasaan yang samar. Tempat itu adalah labirin bangkai kapal dari berbagai era, terdampar di pantai berlumpur seperti ikan paus logam raksasa yang menyerah pada nasib. Kapal-kapal kargo, kapal penangkap ikan tua, bahkan sisa-sisa kapal pesiar mewah yang naas, semuanya tergeletak dalam keheningan yang mengerikan, hanya dipecahkan oleh suara ombak yang malas dan teriakan sesekali dari burung camar (Barnaby melirik tajam ke sekeliling, mencari Cecil).
+
+Dipandu oleh gambar di brosur dan semacam insting primal yang hanya dimiliki oleh pemilik celengan yang kehilangan hartanya, Barnaby menjelajahi pemakaman maritim itu. Dia melompati geladak yang licin, menyelinap melalui lubang-lubang berkarat, dan sesekali harus bertanya arah pada kepiting-kepiting yang tampak curiga.
+
+Akhirnya, di atas bangkai kapal tunda bernama "Si Ulet", Barnaby melihatnya. Mortimer. Celengannya yang berharga. Tapi dia tidak sendirian. Mortimer kini berfungsi sebagai mahkota darurat untuk sebuah patung kayu aneh yang dibuat dari puing-puing kapal, menyerupai dewa laut yang sangat bingung. Di sekitar patung itu, berkumpul sekelompok kecil pria tua berjanggut lebat, mengenakan topi pelaut yang miring dan tampak sedang melakukan semacam ritual yang melibatkan bernyanyi sumbang dan melemparkan kulit kerang ke laut.
+
+Pemimpin kelompok itu, seorang pria dengan janggut putih yang panjangnya bisa digunakan sebagai syal, memperkenalkan dirinya sebagai Kapten Silas "Si Asin" Barnacle. Dia menjelaskan, dengan nada serius yang tidak sesuai dengan absurditas situasi, bahwa mereka adalah anggota "Persaudaraan Pelindung Relik Pantai"—sekelompok pensiunan pelaut yang mendedikasikan hidup mereka untuk mengumpulkan dan "menghormati" benda-benda aneh yang terdampar di pantai.
+
+"Babi merah muda ini," kata Kapten Silas sambil menepuk Mortimer dengan lembut, "muncul bersama ombak pagi. Kami merasakannya memiliki aura... penting. Semacam kebijaksanaan keramik. Jadi kami mengangkatnya menjadi simbol keberuntungan kami."
+
+Barnaby, yang terlalu tercengang untuk marah, hanya bisa tergagap. "Tapi... tapi itu celengan saya. Namanya Mortimer."
+
+Kapten Silas mengerutkan kening. "Mortimer? Nama yang kurang agung untuk artefak suci. Kami memanggilnya 'Babi Bijak Pembawa Koin'."
+
+Setelah negosiasi yang panjang dan agak membingungkan—yang melibatkan Barnaby harus mendemonstrasikan cara memasukkan koin ke dalam Mortimer (yang disambut dengan gumaman kagum dari para pelaut) dan menyanyikan tiga bait lagu pelaut favoritnya (yang ternyata cukup bagus setelah beberapa kali latihan)—kesepakatan akhirnya tercapai. Barnaby boleh mengambil Mortimer kembali, dengan syarat dia menyumbangkan sesuatu yang "sama berharganya secara spiritual" kepada Persaudaraan. Satu-satunya benda yang dimiliki Barnaby saat itu adalah koin lima ratusan melati keberuntungannya. Dengan berat hati, dia menyerahkannya.
+
+Kapten Silas mengangkat koin itu ke arah cahaya. "Ah, melati. Simbol kesucian dan... mungkin sedikit keberuntungan finansial. Ini akan menjadi tambahan yang bagus untuk koleksi Dewa Kerang kami."
+
+Saat Barnaby berjalan pulang, memeluk Mortimer erat-erat, dia merenungkan petualangan hari itu. Celengannya telah hilang, diculik oleh arus (bukan oleh camar sosiopat), ditemukan di kuburan kapal, dipuja sebagai dewa keramik, dan akhirnya ditebus dengan koin keberuntungannya. Ketika dia sampai di apartemennya, dia mengguncang Mortimer. Suara *kloneng-kloneng* yang familiar terdengar, tetapi ada sesuatu yang berbeda. Lebih ringan. Dia memecahkan Mortimer dengan hati-hati (sesuatu yang selalu ingin dilakukannya diam-diam). Di dalamnya, selain koin-koin receh dan beberapa kancing, ada secarik kertas kecil yang terlipat. Isinya: "Terima kasih untuk koinnya. Kami butuh untuk mesin penjual otomatis di dermaga. - Persaudaraan."
+
+Barnaby menatap pecahan keramik Mortimer, lalu ke luar jendela di mana matahari terbenam mewarnai langit dengan warna merah muda pucat yang mengingatkannya pada celengannya. Dia tidak yakin apakah harus tertawa atau menangis. Mungkin dia akan melakukan keduanya, sambil mulai mencari celengan baru. Mungkin kali ini berbentuk ikan paus.
+
+---
+**Illustration:** "A comical scene at a ship graveyard beach. A man (Barnaby) looking flustered is negotiating with a group of eccentric old sailors wearing tilted sailor hats. In the center, perched ridiculously atop a crude wooden statue made of driftwood, sits a slightly cracked pink ceramic piggy bank (Mortimer) wearing a tiny makeshift seaweed crown. Crabs look on curiously from nearby rusty metal scraps."

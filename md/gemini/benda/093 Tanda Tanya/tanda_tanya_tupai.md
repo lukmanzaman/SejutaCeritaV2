@@ -1,0 +1,50 @@
+# Manual Menginterogasi Mamalia Pengerat
+
+## Bab Pertama Dimana Keanehan Datang Tanpa Diundang
+
+Kota Tepilumpur Bawah, secara umum, adalah tempat di mana hal paling menarik yang terjadi adalah perdebatan sengit tahunan mengenai apakah selai stroberi atau selai nanas yang lebih pantas mendampingi roti panggang saat sarapan komite perencanaan kota. Kehidupan berjalan dengan ritme yang dapat diprediksi, seperti detak jantung kura-kura yang sedang bermeditasi. Sampai, tentu saja, pada suatu Selasa pagi yang cerah namun mencurigakan, ketika sebuah Tanda Tanya raksasa, setinggi tiang lampu jalan dan berwarna ungu mencolok, muncul begitu saja di tengah alun-alun kota, tepat di atas patung perunggu pendiri kota, Jenderal Agripa Kolongwewe, yang terkenal karena kumisnya yang lebih menyerupai dua ekor musang yang sedang berkelahi daripada hiasan wajah.
+
+Saya, Barnaby Quill, asisten pustakawan tingkat dua (sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan perang melawan debu dan menenangkan pengunjung yang bersikeras bahwa buku tentang teori konspirasi reptilian seharusnya diklasifikasikan sebagai non-fiksi), adalah salah satu orang pertama yang menyaksikannya. Awalnya, saya mengira itu adalah efek samping dari terlalu banyak membaca mikrofilm koran tua atau mungkin sisa halusinasi dari teh kamomil eksperimental yang saya coba malam sebelumnya. Namun, ketika Walikota Bumble, seorang pria yang bentuk tubuhnya menyerupai kentang yang mencoba menyamar sebagai manusia, mulai menusuk-nusuk tanda tanya itu dengan payung sambil bergumam tentang vandalisme modern, saya sadar ini nyata. Atau setidaknya, senyata hal-hal yang bisa terjadi di Tepilumpur Bawah.
+
+Tanda tanya itu tidak melakukan apa-apa. Ia hanya melayang di sana, menantang logika, gravitasi, dan selera estetika yang baik. Polisi dipanggil, tetapi mereka hanya berdiri kikuk, tidak yakin apakah harus mengeluarkan surat tilang atau memanggil tim penjinak bom. Kepala Polisi Grumbles memutuskan bahwa itu mungkin semacam iklan viral yang sangat buruk, mungkin untuk produk pembersih baru yang mempertanyakan kebersihan patung Jenderal Kolongwewe. Teori ini gugur ketika tidak ada produk pembersih yang muncul, hanya lebih banyak kebingungan.
+
+## Bab Kedua Dimana Hewan Pengerat Memutuskan Untuk Ikut Campur
+
+Seolah-olah satu anomali ungu raksasa belum cukup untuk mengguncang ketenangan kota yang rapuh, fenomena kedua muncul beberapa hari kemudian. Tupai-tupai kota, yang biasanya sibuk mencuri kacang dari tempat makan burung atau berlarian tanpa tujuan di kabel listrik, mulai menunjukkan perilaku yang… terorganisir.
+
+Ini bukan sekadar kebetulan. Pada Rabu pagi, sekelompok tupai terlihat berbaris rapi dalam formasi segitiga di halaman balai kota, masing-masing membawa tutup botol soda bekas di mulut mereka. Keesokan harinya, kelompok lain tertangkap basah sedang mencoba membangun semacam struktur piramida dari sendok plastik curian di taman bermain anak-anak. Puncaknya adalah ketika Nyonya Higgins, seorang pensiunan guru yang menghabiskan waktunya merajut selimut untuk kucing liar, melaporkan melihat seekor tupai mencoba menggunakan kalkulatornya. "Dia menekan tombol akar kuadrat berulang kali, Barnaby," katanya dengan suara bergetar, "Seolah-olah dia sedang menghitung... sesuatu!"
+
+Sebagai seorang pria yang menghabiskan sebagian besar waktunya di antara rak-rak buku yang sunyi, saya merasa terpanggil untuk menyelidiki. Perpustakaan adalah benteng logika dan keteraturan, dan dua fenomena absurd yang terjadi bersamaan ini terasa seperti pelanggaran berat terhadap hukum alam semesta (atau setidaknya, peraturan perpustakaan nomor 3: "Tidak ada fenomena fisika yang tidak dapat dijelaskan diizinkan di area membaca").
+
+Teori mulai bermunculan liar di kalangan penduduk. Ada yang bilang ini ulah alien. Yang lain menyalahkan radiasi dari menara ponsel baru. Pak Tua Hemlock, penjual teori konspirasi residen kami, bersikeras bahwa ini adalah bagian dari rencana pemerintah untuk mengganti populasi manusia dengan tupai super cerdas yang dikendalikan oleh tanda tanya ungu. Saya pribadi mencoba pendekatan yang lebih ilmiah, meskipun "ilmiah" di Tepilumpur Bawah berarti membaca beberapa artikel Wikipedia yang meragukan dan bertanya kepada orang-orang di kedai kopi.
+
+## Bab Ketiga Dimana Investigasi Menjadi Semakin Tidak Masuk Akal
+
+Penyelidikan saya membawa saya ke Dr. Quentin Quibble, satu-satunya ahli biologi tupai di wilayah tersebut, yang kantornya lebih mirip sarang burung raksasa yang meledak daripada laboratorium. Dr. Quibble, seorang pria dengan kacamata setebal dasar botol bir dan kebiasaan berbicara kepada preparat tupai awetannya, memiliki teorinya sendiri.
+
+"Ini jelas feromon sinkronisitas, Barnaby!" serunya, sambil melambaikan jaring penangkap kupu-kupu dengan antusias. "Tanda tanya itu pasti memancarkan frekuensi subsonik tertentu yang memicu respons kolektif pada *Sciurus Carolinensis*. Mereka sedang membangun… sesuatu! Mungkin sebuah portal! Atau setidaknya tempat penyimpanan kacang yang sangat efisien!"
+
+Teorinya, meskipun menarik, tidak menjelaskan mengapa tanda tanya itu berwarna ungu atau mengapa tupai-tupai itu tertarik pada sendok plastik. Saya kemudian menemui Walikota Bumble, berharap mendapatkan pandangan resmi.
+
+"Tanda tanya? Tupai?" kata Walikota, tampak lebih tertarik pada donat di mejanya. "Ah, ya. Kami sedang membentuk komite untuk mempelajari dampak potensial pada festival panen labu tahunan. Prioritas utama, Barnaby. Jangan khawatirkan kepalamu yang kecil itu." Birokrasi, seperti biasa, bergerak dengan kecepatan glasier yang sedang mogok kerja.
+
+Sementara itu, media lokal, "Gema Tepilumpur" (sebuah surat kabar mingguan yang lebih banyak memuat iklan obituari dan resep kue daripada berita), meliputnya dengan sensasionalisme yang kikuk. Judul utama seperti "TANDA TANYA MISTERIUS MENGANCAM PASOKAN KACANG KOTA?" dan "APAKAH TUPAI ANDA DIAM-DIAM MERENCANAKAN PENGAMBILALIHAN DUNIA?" menghiasi halaman depan. Kegemparan ini mencapai puncaknya ketika seseorang mengklaim melihat seekor tupai mencoba menyalakan pemanggang roti Nyonya Higgins – sebuah klaim yang kemudian dibantah ketika terungkap bahwa tupai itu hanya terjebak di dalamnya.
+
+Saya sendiri mulai condong ke arah teori Pak Tua Hemlock, bukan karena logis, tapi karena setidaknya itu menawarkan penjelasan yang koheren, meskipun gila. Saya bahkan menemukan sebuah catatan kaki yang aneh di buku sejarah lokal tentang "Insiden Kacang Besar tahun 1923" yang tidak pernah dijelaskan sepenuhnya. Mungkinkah ini terulang kembali? Apakah perusahaan kacang lokal "Kriuk Renyah" terlibat?
+
+## Bab Keempat Dimana Semuanya Ternyata Jauh Lebih Bodoh Dari Dugaan
+
+Jawaban datang bukan dari investigasi mendalam atau penemuan ilmiah, melainkan dari sebuah pengakuan yang canggung. Seorang mahasiswa seni bernama Kevin Splutter, yang sedang berlibur di rumah orang tuanya di Tepilumpur Bawah, muncul di kantor polisi sambil menangis.
+
+Ternyata, tanda tanya ungu raksasa itu adalah proyek tugas akhirnya untuk mata kuliah "Seni Publik Provokatif". Kevin membuatnya dari bahan balon cuaca bekas dan generator antigravitasi eksperimental (jangan tanya dari mana dia mendapatkannya) dan menempatkannya di alun-alun sebagai "pernyataan tentang ketidakpastian eksistensial dalam masyarakat pasca-industri". Namun, setelah melihat reaksi panik kota dan takut dimarahi dosennya karena menggunakan generator antigravitasi tanpa izin, dia kabur dan bersembunyi di gudang kebun neneknya selama seminggu.
+
+Lalu bagaimana dengan tupai-tupai itu? Penjelasan untuk itu bahkan lebih antiklimaks. Sistem alarm baru yang dipasang di toko perhiasan "Kilau Abadi" ternyata mengalami kerusakan. Alih-alih mengeluarkan suara sirene yang memekakkan telinga, sistem itu malah memancarkan gelombang ultrasonik pada frekuensi yang, secara kebetulan, sangat menarik bagi tupai lokal. Frekuensi itu entah bagaimana membuat mereka terobsesi dengan benda-benda mengkilap (seperti tutup botol dan sendok plastik) dan secara naluriah berkumpul dalam formasi geometris, mungkin sebagai respons defensif primitif terhadap suara yang tidak dikenal. Kalkulator Nyonya Higgins? Tupai itu mungkin hanya mencoba menggaruk punggungnya yang gatal.
+
+Jadi, tidak ada alien. Tidak ada konspirasi pemerintah. Tidak ada tupai super cerdas atau portal antardimensi. Hanya proyek seni yang gagal dan alarm rusak. Seluruh kota telah terjebak dalam badai dalam cangkir teh, didorong oleh imajinasi kolektif dan kurangnya hal lain yang lebih baik untuk dilakukan.
+
+Saya kembali ke perpustakaan, merasa sedikit kempis. Misteri besar yang saya coba pecahkan ternyata hanyalah serangkaian kebetulan bodoh. Tepilumpur Bawah kembali normal, atau setidaknya kembali ke tingkat keanehan standarnya. Tanda tanya ungu itu akhirnya dikempeskan (setelah perdebatan panjang di komite perencanaan kota tentang dampaknya terhadap nilai properti) dan sistem alarm toko perhiasan diperbaiki. Tupai-tupai kembali ke pekerjaan normal mereka mencuri kacang.
+
+Mungkin pelajaran terbesar dari semua ini adalah bahwa alam semesta tidak selalu memberikan jawaban yang memuaskan atau bahkan masuk akal. Kadang-kadang, tanda tanya terbesar dalam hidup hanyalah balon ungu yang kehabisan angin. Dan kadang-kadang, mamalia pengerat hanya melakukan hal-hal aneh karena alarm berbunyi. Saya menuangkan secangkir teh kamomil (kali ini yang normal) dan kembali menata ulang bagian fiksi ilmiah, merasa sedikit lebih bijak, dan jauh lebih curiga terhadap mahasiswa seni.
+
+---
+**Illustration:** "A giant, slightly deflated purple question mark balloon hovering awkwardly over a bronze statue of a grumpy-looking general with an enormous mustache in a quaint town square. Below, a group of squirrels wearing tiny makeshift helmets made of bottle caps are attempting to build a pyramid out of stolen plastic spoons, while a bewildered librarian in tweed looks on, holding a dusty book titled 'Advanced Rodent Interrogation Techniques'."

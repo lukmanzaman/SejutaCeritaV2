@@ -1,0 +1,40 @@
+# Ketika Panggangan Menuntut Suplemen
+
+## Obsesi Ferrous Barnaby
+
+Barnaby Fluttershy bukanlah orang yang bisa dianggap remeh dalam hal nutrisi. Terutama, dan ini perlu ditekankan dengan intensitas yang biasanya hanya ditemukan pada iklan deterjen yang menjanjikan keputihan abadi, dalam hal zat besi. Bagi Barnaby, zat besi bukan sekadar mineral; itu adalah raison d'être, alfa dan omega dari eksistensi kuliner, pilar penopang kewarasan dietnya yang goyah. Dapurnya lebih mirip laboratorium metalurgi daripada tempat memasak yang nyaman. Stoples-stoples berjejer rapi, bukan berisi tepung atau gula, melainkan "Ekstrak Hati Naga Kering" (yang sebenarnya hanya hati sapi beku yang digiling halus), "Debu Bintang Jatuh Pilihan" (serbuk besi dari toko bangunan), dan tentu saja, bayam. Bukan sembarang bayam, tapi bayam varietas *Spinacia Gigantica Prehistorica*, yang menurut brosur online tempat ia membelinya, pernah dimakan oleh dinosaurus pemakan tumbuhan yang terkenal karena tulangnya yang kuat.
+
+Masalahnya dimulai ketika Barnaby memutuskan untuk menciptakan mahakarya terbarunya: Soufflé Zat Besi Kuadrat. Resep ini, yang ia klaim didapat melalui mimpi setelah makan tiga kaleng sarden sebelum tidur, melibatkan tingkat konsentrasi zat besi yang akan membuat ahli hematologi paling berpengalaman sekalipun mengernyitkan dahi dan memeriksa ulang polis asuransi kesehatannya. Di sinilah Ignatius, oven kesayangannya, mulai menunjukkan tanda-tanda pembangkangan.
+
+Ignatius bukanlah oven biasa. Model "Vulcanus Mark IV" tahun 1978 ini memiliki bobot setara anak gajah dan mengeluarkan suara dengungan rendah yang menenangkan, biasanya. Namun, akhir-akhir ini, dengungan itu berubah menjadi erangan sporadis, diselingi bunyi 'ping' prematur yang mengganggu, dan suhu yang berfluktuasi seperti suasana hati remaja yang baru ditolak cintanya. Barnaby yakin Ignatius melakukannya dengan sengaja. Oven itu, entah bagaimana, *tahu* tentang Soufflé Zat Besi Kuadrat dan tidak menyetujuinya.
+
+"Kau cemburu, ya?" Barnaby bergumam pada panel kontrol Ignatius yang mulai menguning, sambil mengaduk adonan hijaunya yang pekat dengan sendok logam besar. "Kau pikir hanya kau yang boleh panas di dapur ini? Kau pikir hanya kau yang punya inti besi?" Ignatius merespons dengan bunyi 'klak' keras dan penurunan suhu mendadak sepuluh derajat.
+
+## Negosiasi Antara Manusia dan Mesin Panggang
+
+Upaya Barnaby untuk 'mendamaikan' Ignatius menjadi sebuah saga tersendiri. Pertama, ia mencoba pendekatan rasional. Ia mencetak grafik kandungan zat besi dari berbagai bahan makanannya dan menempelkannya di pintu oven, berharap transparansi akan menenangkan mesin itu. Ignatius merespons dengan mematikan lampu interiornya.
+
+Kemudian, ia beralih ke metode yang lebih… holistik. Ia memutarkan musik klasik – Mozart, katanya, baik untuk sirkuit – di depan oven. Ia bahkan mencoba membacakan puisi tentang keindahan metalurgi dari buku koleksi ayahnya. Ignatius hanya mengeluarkan suara mendesis pelan, yang Barnaby tafsirkan sebagai bentuk ejekan elektronik.
+
+Nyonya Periwinkle, tetangga sebelah yang selalu waspada terhadap "sinyal-sinyal rahasia dari pemerintah reptil", punya teorinya sendiri. "Itu bukan ovenmu, Barnaby," bisiknya suatu sore di atas pagar taman yang ditumbuhi tanaman merambat secara agresif. "Itu adalah *mereka*. Mereka memancarkan gelombang frekuensi rendah untuk mengganggu peralatan rumah tangga yang pemiliknya memiliki kesadaran nutrisi tinggi. Mereka tidak ingin kita kuat, Barnaby. Mereka ingin kita lemah dan bergantung pada suplemen vitamin berbentuk permen!" Nyonya Periwinkle kemudian menyarankan Barnaby untuk membungkus Ignatius dengan aluminium foil, "untuk memblokir sinyal." Barnaby mencobanya, yang hanya mengakibatkan Ignatius menjadi sangat panas di bagian luar dan hampir membakar tirai dapur.
+
+Puncak keputusasaan datang ketika Barnaby menemukan manual asli Ignatius di dasar lemari arsipnya, terjepit di antara tagihan pajak tahun 1982 dan koleksi perangko bertema jamur. Manual itu setebal batu bata, berjilid kulit imitasi yang retak, dan, yang paling membingungkan, sebagian besar ditulis dalam campuran bahasa Latin teknis dan sesuatu yang tampak seperti sandi Viking. Untungnya, ada bagian kecil di lampiran belakang yang ditulis dalam Bahasa Inggris Ratu yang kaku.
+
+## Wahyu dari Lampiran yang Terlupakan
+
+Setelah berjam-jam memecahkan kode dengan bantuan aplikasi terjemahan ponsel yang lebih sering menyarankan kata "pisang" daripada solusi teknis, Barnaby menemukan kebenaran yang jauh lebih aneh daripada teori konspirasi Nyonya Periwinkle. Ignatius dirancang oleh Dr. Phileas Clank, seorang penemu eksentrik abad ke-19 yang terobsesi dengan alkimia dan pencernaan. Dr. Clank percaya bahwa panas yang terkontrol tidak hanya bisa memasak makanan tetapi juga 'memurnikan' esensi logam di dalamnya. Oven ini, ternyata, adalah prototipe gagal dari "Transmutator Nutrisi Pribadi"-nya.
+
+Yang lebih penting, manual itu menjelaskan bahwa Ignatius dilengkapi dengan 'Sensor Kemurnian Esensial' yang sangat sensitif. Sensor ini dirancang untuk mendeteksi dan menolak 'logam dasar yang tidak murni' – yang dalam logika Dr. Clank yang membingungkan, termasuk konsentrasi zat besi yang *terlalu* tinggi. Oven itu tidak membenci Barnaby atau soufflé-nya; ia hanya mengikuti program bawaan untuk melindungi proses 'transmutasi' hipotetis dari apa yang dianggapnya sebagai kontaminasi Fe yang berlebihan. Bunyi dan fluktuasi suhu adalah mekanisme pertahanan otomatisnya.
+
+Lalu, ada satu baris kalimat yang hampir terlewatkan oleh Barnaby, tertulis dengan tinta yang sedikit pudar: "Sensor sangat reaktif terhadap keberadaan senyawa *Ferrum-Auxilium-Miraculum*." Barnaby membeku. Nama itu terdengar samar-samar akrab. Dia berlari ke lemari obatnya dan mengambil botol suplemen zat besi favoritnya, yang selalu dia minum setiap pagi: "Ferro-Max Ultra". Di bagian bawah daftar bahan, dalam cetakan terkecil yang nyaris mustahil dibaca tanpa mikroskop elektron, tertulis: "Mengandung jejak *Ferrum-Auxilium-Miraculum* (formula eksklusif)". Rupanya, bukan hanya zat besi dalam makanan Barnaby yang membuat Ignatius memberontak, tetapi juga residu suplemen super-konsentrat yang mungkin menempel di tangannya atau bahkan menguap dari napasnya saat dia membungkuk untuk memeriksa kuenya.
+
+## Gencatan Senjata di Dapur
+
+Barnaby menatap Ignatius, lalu ke botol Ferro-Max Ultra, lalu kembali ke oven. Sebuah pemahaman yang aneh dan agak menyedihkan menyelimutinya. Dia tidak sedang berperang melawan oven yang jahat; dia hanya secara tidak sengaja memicu respons alergi logam pada sebuah artefak teknologi abad ke-19 yang disalahpahami.
+
+Keputusannya, meskipun menyakitkan bagi obsesi ferrous-nya, cukup sederhana. Soufflé Zat Besi Kuadrat dibatalkan. Ignatius akan digunakan untuk memanggang hal-hal yang lebih konvensional, seperti roti gandum utuh (dengan sedikit tambahan serbuk besi, tentu saja, tapi tidak berlebihan) atau pai apel (yang apelnya mungkin direndam dalam larutan zat besi encer semalaman). Kebutuhan zat besi hariannya akan dipenuhi melalui cara-cara yang kurang antagonistik terhadap sensor Ignatius, mungkin dengan mengunyah beberapa baut galvanis secara diam-diam di garasi.
+
+Sejak saat itu, Ignatius kembali menjadi oven yang relatif normal, dengungannya kembali menenangkan, dan suhunya stabil. Namun, Barnaby bersumpah, terkadang ketika dia berjalan melewatinya setelah meminum suplemen paginya, dia masih bisa mendengar bunyi 'klik' pelan yang penuh curiga dari dalam perut logam oven itu. Mungkin Nyonya Periwinkle ada benarnya tentang pengawasan, pikir Barnaby, meskipun mungkin bukan dari pemerintah reptil, tapi dari peralatan dapurnya sendiri.
+
+---
+**Illustration:** "A frazzled middle-aged man, Barnaby Fluttershy, wearing a lab coat over an apron, nervously negotiating with a massive, slightly steampunk-looking 1970s oven (Ignatius) that has a single, large, skeptical-looking dial resembling an eye. Around them, the kitchen is filled with bizarre ingredients labeled 'Dragon Liver Dust' and 'Prehistoric Spinach', while a bottle labeled 'Ferro-Max Ultra' sits ominously on the counter."
