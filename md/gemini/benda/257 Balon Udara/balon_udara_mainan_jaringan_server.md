@@ -1,0 +1,42 @@
+# Penerbangan Data Kelas Teri
+
+## Di Sudut Redundansi yang Terlupakan
+
+Di lantai tujuh belas setengah Gedung Megakorporasi Taksa & Rekan—sebuah lantai yang keberadaannya sering diperdebatkan oleh petugas kebersihan dan sistem penomoran lift itu sendiri—terletak Departemen Pemrosesan Data Sekunder dan Logistik Biskuit Darurat. Departemen ini, yang didanai melalui serangkaian kesalahan pembukuan yang rumit dan tak seorang pun berani mengoreksinya, bertanggung jawab atas satu fungsi krusial namun sepenuhnya tidak dipahami: menjaga integritas Jaringan Server Cadangan Nasional untuk Penjadwalan Pengangkutan Sampah Terjadwal (JSCNPPSJT). Dan jantung operasionalnya, secara harfiah dan metaforis, bergantung pada sebuah balon udara mainan.
+
+Bukan sembarang balon udara mainan, tentu saja. Ini adalah AeroStatis Levitator v2.7b (Revisi C), sebuah keajaiban miniatur yang terbuat dari sutra laba-laba yang diperkuat titanium (setidaknya itulah yang tertulis di faktur pengadaan yang sangat mahal) dan ditenagai oleh uap hangat dari secangkir teh Earl Grey yang diseduh secara presisi setiap 63 menit. Di keranjang anyaman mungilnya, yang ukurannya tak lebih besar dari kuku jempol orang dewasa, tergantung sebuah kristal kuarsa kecil yang, menurut legenda departemen (dan satu memo internal yang ditulis dengan pensil pada tahun 1987), berfungsi sebagai "Modulator Resonansi Data Kuantum Sinkronisasi Silang." Fungsinya? Tidak ada yang benar-benar tahu. Tetapi jika balon itu berhenti melayang tepat di zona tiga meter kubik yang ditentukan di tengah ruangan server yang remang-remang, seluruh jadwal pengambilan sampah di tiga perempat negara akan berubah menjadi kekacauan puitis, di mana tempat sampah didaur ulang dan botol plastik dikomposkan.
+
+## Sang Penjaga Api Suci (dan Teh Hangat)
+
+Figur sentral dalam opera sabun teknologi rendah ini adalah Barnaby Podolski, Pejabat Senior Koordinasi Wahana Apung Data (Sub-Bagian Minoritas). Barnaby telah memegang jabatan ini selama dua dekade terakhir, sebagian besar karena tidak ada orang lain yang menginginkannya, dan sebagian lagi karena dia satu-satunya yang tahu cara menyeduh teh Earl Grey dengan suhu yang tepat (antara 87.4 dan 87.9 derajat Celcius; 88 derajat akan menyebabkan "osilasi harmonik yang tidak diinginkan," menurut catatannya yang ditulis tangan dengan cermat).
+
+Hari-hari Barnaby dihabiskan untuk memantau pergerakan halus AeroStatis Levitator, membuat catatan rinci tentang pola arus udara mikro yang disebabkan oleh dengungan server dan dengkuran sesekali dari sistem pendingin kuno. Dia berbicara kepada balon itu, bukan karena dia percaya balon itu hidup (Barnaby adalah pria yang logis, dalam batas-batas pekerjaannya yang tidak logis), tetapi karena balon itu adalah pendengar yang lebih baik daripada kebanyakan rekan kerjanya, dan setidaknya tidak pernah menyela dengan keluhan tentang jatah biskuit.
+
+"Sedikit ke kiri, Lev," gumamnya pada suatu Selasa pagi yang biasa-biasa saja, sambil mengipasi lembut dengan sampul laporan efisiensi energi tahun lalu. "Ingat, Tuan Basuki di Jalan Melati mengharapkan tong sampahnya dijemput besok. Kita tidak ingin mengecewakannya, bukan?" Lev, sang balon, hanya berputar perlahan sebagai jawaban, kristal kuarsanya berkilauan samar di bawah cahaya neon yang berkedip-kedip.
+
+## Kedatangan Sang Katalis Perubahan (dan Diagram Alir)
+
+Ketidakjelasan yang nyaman ini hancur berkeping-keping dengan kedatangan Agnia Cemerlang, seorang Konsultan Efisiensi Proses Bisnis yang baru direkrut, dipersenjatai dengan senyum kaku, setelan celana berwarna antrasit, dan kecintaan yang hampir patologis pada diagram alir. Agnia ditugaskan untuk "merampingkan operasi" di seluruh Taksa & Rekan, dan algoritma efisiensinya (yang berjalan pada server yang ironisnya tidak bergantung pada balon udara mainan) telah menandai Departemen Pemrosesan Data Sekunder sebagai anomali utama.
+
+"Tuan Podolski," kata Agnia, suaranya setajam lipatan di celananya, matanya menyipit pada Lev yang melayang dengan anggun. "Menurut analisis saya, unit pemrosesan data kuantum udara ini... eh, benda ini... memiliki tingkat kegagalan potensial 97.8% dan biaya operasional per bit yang tidak dapat dibenarkan. Saya mengusulkan penggantian dengan kabel serat optik redundan standar industri." Dia menunjuk ke diagram alir besar yang entah bagaimana berhasil dia bawa ke lantai tujuh belas setengah. Diagram itu menampilkan banyak kotak, panah, dan akronim tiga huruf, tetapi tidak ada ruang untuk balon udara mainan bertenaga teh.
+
+Barnaby merasa ngeri. "Tapi, Nona Cemerlang," protesnya, tanpa sadar memposisikan dirinya secara protektif di antara Agnia dan Lev. "Anda tidak mengerti! Ini bukan hanya 'benda'! Ini adalah Modulator Resonansi! Serat optik tidak memiliki... resonansi! Bagaimana dengan fluktuasi temporal? Bagaimana dengan interferensi partikel sub-atomik dari mesin penjual kopi di lorong?" Alasan-alasan ini terdengar sangat masuk akal di kepalanya, meskipun dia tidak yakin apa arti sebenarnya.
+
+## Krisis di Tiga Meter Kubik
+
+Agnia tidak terkesan. "Fluktuasi temporal dapat dikompensasi dengan buffer data standar, Tuan Podolski. Dan saya jamin, mesin kopi tidak memancarkan partikel sub-atomik yang relevan." Dia mengeluarkan alat pemotong kabel kecil dari tas kerjanya. "Sekarang, jika Anda minggir..."
+
+Saat itulah bencana terjadi. Bukan karena Agnia memotong kabel (dia belum sempat), tetapi karena petugas kebersihan, Pak Slamet, memilih momen itu untuk membuka pintu dengan tiba-tiba, menciptakan embusan angin sesaat yang tidak tercatat dalam grafik arus mikro Barnaby. Lev tersentak, melayang keluar dari zona amannya yang seluas tiga meter kubik.
+
+Seketika, lampu merah mulai berkedip di konsol server yang berdebu. Alarm berbunyi—bukan sirene yang memekakkan telinga, tetapi nada bip sopan yang berulang-ulang, seolah meminta maaf karena mengganggu. Sebuah suara komputer yang tenang mengumumkan, "Perhatian: Integritas data penjadwalan sampah di Sektor 7 hingga 12 kini berada pada tingkat suboptimal. Pengalihan kompos ke tempat pembuangan akhir sedang dipertimbangkan."
+
+"Tidak!" teriak Barnaby, panik. Dia meraih benda terdekat—sekotak biskuit jahe sisa rapat kemarin—dan mulai mengipas Lev dengan putus asa, mencoba mengarahkannya kembali ke posisi semula. Agnia Cemerlang berdiri membeku, diagram alirnya terlupakan, mulutnya sedikit terbuka saat menyaksikan seorang pria paruh baya melawan hukum aerodinamika minor dengan bantuan kue kering.
+
+Dengan dorongan terakhir yang terinspirasi oleh keputusasaan (dan mungkin aroma jahe), Barnaby berhasil mengarahkan Lev kembali ke tengah zona aman tepat saat suara komputer mengumumkan, "Integritas data pulih. Jadwal pengangkutan sampah kembali normal. Selamat menikmati hari Anda." Lampu merah berhenti berkedip. Keheningan yang canggung memenuhi ruangan, hanya dipecahkan oleh dengungan server dan detak jantung Barnaby yang berdebar kencang.
+
+Agnia Cemerlang menatap balon itu, lalu ke Barnaby, lalu kembali ke balon. Dia perlahan-lahan memasukkan kembali alat pemotong kabel ke dalam tasnya. "Baiklah," katanya, nadanya sedikit kurang yakin dari sebelumnya. "Mungkin... mungkin kita bisa menjadwalkan tinjauan ulang untuk kuartal fiskal berikutnya. Setelah saya... eh... menganalisis data kinerja biskuit ini." Dia mengambil satu biskuit jahe dari kotak, memeriksanya seolah itu adalah artefak alien, lalu berbalik dan berjalan keluar ruangan, meninggalkan Barnaby sendirian dengan Lev dan secangkir tehnya yang mulai mendingin.
+
+Barnaby menghela napas lega, menepuk-nepuk keranjang kecil Lev. "Kerja bagus, sobat," bisiknya. "Nyaris saja. Kurasa sudah waktunya untuk menyeduh teh lagi." Dan di sudut terlupakan dari dunia korporat yang sangat modern, sistem penjadwalan sampah nasional sekali lagi aman, ditopang oleh secangkir teh panas, seorang pria yang berdedikasi, dan sepotong teknologi yang seharusnya tidak mungkin berfungsi, tetapi entah bagaimana, tetap berfungsi.
+
+---
+**Illustration:** "A slightly panicked, balding middle-aged man in a worn cardigan (Barnaby) desperately fanning a tiny, ornate toy hot air balloon floating mid-air inside a dimly lit, slightly messy server room filled with humming racks of equipment. Nearby, a stern-looking woman in a business suit (Agnia) stares in bewildered disbelief, holding a large flowchart. Biscuit crumbs litter the floor near the man's feet. The style should be humorous, slightly absurd cartoon realism."

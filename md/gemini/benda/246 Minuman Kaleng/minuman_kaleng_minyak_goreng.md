@@ -1,0 +1,42 @@
+# Regulasi Cairan Yang Agak Licin
+
+## Entitas Birokrasi Baru dan Problem Pelumasan Konseptual
+
+Di sudut sebuah gedung pemerintahan yang warnanya menyerupai kesedihan birokratis yang dipadatkan, berdirilah Departemen Regulasi Sensasi Rasa dan Tekstur Konsumsi, atau DRSTRTK. Lembaga ini, buah dari kepanikan moral nasional setelah insiden "Sup Ayam Terlalu Nostalgia" tahun sebelumnya (yang menyebabkan gelombang melankolia singkat namun intens di tiga provinsi), memiliki mandat yang sederhana namun membingungkan: memastikan bahwa segala sesuatu yang bisa ditelan manusia tidak menimbulkan gejolak emosional yang tidak perlu atau, lebih buruk lagi, tekstur yang ambigu secara filosofis.
+
+Budi Santoso, seorang pegawai negeri sipil tingkat menengah yang mimpinya tentang pensiun dini dihantui oleh tumpukan formulir berwarna pastel, mendapati dirinya di garis depan krisis terbaru. Sebuah memo baru, bernomor 742/IX/Sub-Omega/2024, telah mendarat di mejanya dengan bunyi debuman lembut yang menyiratkan malapetaka administratif. Memo itu mengumumkan pemberlakuan "Indeks Kepuasan Emosional dan Potensi Penggorengan" (IKEPP), sebuah sistem klasifikasi baru yang revolusioner untuk *semua* cairan konsumsi.
+
+Masalahnya, seperti yang segera disadari Budi dengan perasaan tenggelam yang familiar, adalah bahwa formulir untuk minuman ringan bersoda kini menuntut data spesifik mengenai titik asap, profil asam lemak tak jenuh ganda, dan "ketahanan terhadap penggorengan rendam". Sebaliknya, formulir untuk minyak goreng kelapa sawit premium kini wajib mencantumkan tingkat karbonasi, "faktor desisan saat dituang", dan potensi untuk "meninggalkan noda ceria pada taplak meja". Ini bukan sekadar kesalahan ketik; ini adalah kekacauan konseptual pada skala industri.
+
+## Viskositas Emosional dan Gelembung Auditif
+
+"Santoso!" Suara itu memecah keheningan kantor seperti palu godam menghantam sebongkah gelatin. Itu adalah Ibu Ratmi Wulandari, Kepala Sub-bagian Verifikasi Viskositas Emosional (KSbVVE), seorang wanita yang keyakinannya pada peraturan hanya bisa disaingi oleh ketidakpercayaannya pada akal sehat. "Formulir untuk 'Gembira Pop Soda Ceria Rasa Tropis' ini belum lengkap. Saya tidak melihat hasil uji stabilitas termal pada 180 derajat Celsius selama sepuluh menit. Bagaimana kita bisa yakin soda ini tidak akan meledak secara spontan jika digunakan, katakanlah, untuk melapisi ayam sebelum digoreng?"
+
+Budi menatap kaleng soda berwarna cerah di mejanya, lalu kembali ke formulir. "Tapi, Bu Ratmi," ia memulai dengan hati-hati, "Ini kan minuman ringan. Untuk diminum. Dingin. Mungkin dengan es batu?"
+
+"Peraturan 14-Gamma, sub-pasal 3, paragraf Zeta jelas menyatakan, Santoso," potong Ibu Ratmi, mengetuk-ngetuk memo 742 dengan jari telunjuk yang tampak diasah khusus untuk tujuan itu, "Semua cairan yang diklasifikasikan sebagai 'berpotensi menimbulkan kegembiraan sporadis' harus lulus Uji Ketahanan Panas Ekstrem. Tidak ada pengecualian. Bagaimana jika ada konsumen yang inovatif? Kita harus siap!"
+
+Sementara Budi mencoba membayangkan skenario di mana seseorang memutuskan untuk menggoreng *deep-fry* sekaleng soda, di ujung lain kota, Direktur Utama PT Minyak Jaya Abadi sedang mengalami serangan panik ringan. Seluruh pengiriman terbaru minyak goreng unggulan mereka, "Kilau Emas Nusantara", ditahan di pelabuhan. Alasannya? Menurut surat resmi dari DRSTRTK, "Tanda Tangan Gelembung Auditif" (Auditory Bubbling Signature) minyak tersebut gagal mencapai tingkat desibel minimum yang disyaratkan untuk kategori "Penenang Dahaga Kelas Berat". Minyak goreng itu, tampaknya, terlalu *diam* saat dipanaskan.
+
+"Ini konspirasi!" bisik Pak Joko, teknisi arsip merangkap filsuf paruh waktu kantor, yang muncul entah dari mana di samping meja Budi. "Mereka menggunakan frekuensi subsonik dalam minyak sawit untuk mengendalikan pikiran kita! Membuat kita membeli lebih banyak minuman bersoda! Atau mungkin ini ulah produsen wajan anti lengket yang ingin mendiskreditkan minyak tradisional!" Budi hanya menghela napas. Teori konspirasi Pak Joko biasanya lebih menghibur daripada membantu.
+
+Di tengah tumpukan kertas, Budi menemukan secarik memo lama yang sebagian telah tercabik-cabik, mungkin oleh mesin penghancur kertas yang terlalu bersemangat atau tikus kantor yang memiliki selera birokrasi. Hanya beberapa kata yang terbaca: "...Proyek Harmonisasi Lipid-Karbonasi... kesalahan input... kolom V & B tertukar... abaikan saja...?". Budi mengernyit. Lipid? Karbonasi? Kedengarannya penting, tetapi pikirannya terlalu penuh dengan gambaran soda meledak dan minyak goreng yang gagal dalam tes kebisingan.
+
+Kekacauan merembet ke dunia luar. Tagar #GorengPakeKola menjadi tren. Para ibu rumah tangga melaporkan telur mata sapi mereka terasa anehnya manis dan lengket. Seorang koki selebriti nyaris memicu kebakaran di dapurnya saat mencoba membuat *sauté* jamur menggunakan limun, berdasarkan rekomendasi "viskositas ideal" dari DRSTRTK.
+
+## Pencerahan Berminyak dan Akhir yang Kurang Berdesis
+
+Puncaknya tiba saat Ibu Ratmi, dengan semangat seorang martir birokrasi, memerintahkan Budi untuk secara pribadi mengawasi "Uji Goreng Rendam Gembira Pop Skala Penuh". Di saat yang sama, ancaman mogok nasional dari asosiasi produsen minyak goreng semakin nyata jika minyak mereka tidak segera dilepaskan dari tuduhan "kurang berdesis secara memuaskan".
+
+Terjepit di antara kaleng soda yang berkeringat gugup dan potensi kelumpuhan industri minyak goreng nasional, Budi merasakan kilatan inspirasi yang langka. Memo tercabik itu! Dia menggeledah tempat sampahnya, mengabaikan tatapan aneh dari Pak Joko (yang kini bergumam tentang alien penggila lemak trans). Dengan hati-hati, menggunakan sedikit minyak "Kilau Emas Nusantara" yang disita sebagai perekat darurat (ironisnya, minyak itu sangat lengket), Budi berhasil menyatukan potongan-potongan memo itu.
+
+Ternyata, "Proyek Harmonisasi Lipid-Karbonasi" adalah upaya awal untuk membuat sistem IKEPP. Seorang programmer junior, yang tampaknya bingung antara istilah "viskositas" (kekentalan) dan "vibrancy" (kegembiraan/gelembung?), secara tidak sengaja menukar seluruh kolom data antara database Minuman (Beverages - B) dan Lemak/Minyak (Viscous Liquids - V) saat menginisiasi sistem. Ada catatan kecil di bagian bawah: "//TODO: Cek lagi bedanya fizz (desis) sama fry (goreng). Ah, gpp kayaknya.". Seluruh sistem IKEPP dibangun di atas fondasi kesalahan ketik yang monumental.
+
+Budi menyerbu ruang rapat, mengacungkan memo yang berminyak itu. "Ini dia! Kesalahannya di sini!" serunya. Ibu Ratmi awalnya skeptis. "Kesalahan ketik? Tidak mungkin, Santoso. Ini pasti sabotase kosmik. Atau penurunan moral staf akibat kurangnya formulir berwarna cerah." Namun, bukti memo itu, ditambah dengan demonstrasi singkat di mana Budi menunjukkan kode sumber yang salah (yang secara kebetulan dia temukan di folder 'Resep Kue Kering Rahasia' di server departemen), akhirnya meyakinkannya.
+
+Regulasi IKEPP segera ditangguhkan, menunggu "Kajian Ulang Ontologis Komprehensif tentang Sifat Cairan yang Dapat Dikonsumsi". Kehidupan perlahan kembali normal, meskipun kini masyarakat memandang minuman kaleng dan botol minyak goreng mereka dengan kecurigaan baru. Budi menerima piagam penghargaan (dicetak di atas kertas tahan minyak) dan tugas baru yang monumental: mengklasifikasi ulang secara manual setiap produk cair di negara itu. Pak Joko mengklaim kemenangan, bersikeras bahwa teorinya tentang gelombang sonik adalah kunci pemecahan masalah.
+
+Budi akhirnya bisa menikmati teh sorenya, yang kini bebas dari label "berpotensi sedang memicu nostalgia samar". Sambil menyesap hati-hati, dia tidak bisa menahan diri untuk tidak mendengarkan, kalau-kalau tehnya mulai mendesis seperti baru keluar dari penggorengan.
+
+---
+**Illustration:** "A bewildered office clerk in a slightly shabby suit (Budi) holding a brightly colored soda can in one hand and a bottle of cooking oil in the other, looking utterly confused at two official forms with nonsensical fields like 'Soda Smoke Point' and 'Oil Fizz Factor'. In the background, a stern-looking woman in a severe bun (Ibu Ratmi) points emphatically at a ridiculously complex flowchart labeled 'IKEPP', while another colleague (Pak Joko) whispers conspiratorially near a filing cabinet overflowing with bizarrely labeled files. The office setting should look mundane yet deeply absurd, perhaps with a leaky ceiling dripping oil into a teacup."

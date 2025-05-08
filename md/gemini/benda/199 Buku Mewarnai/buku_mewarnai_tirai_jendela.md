@@ -1,0 +1,46 @@
+# Insiden Tirai Abu-Abu Muda
+
+## Tentang Barnaby dan Keseimbangan Semesta (yang Terletak di Jendelanya)
+
+Barnaby Buttercup – sebuah nama yang ironisnya sama sekali tidak mencerminkan kepribadiannya yang kaku dan cenderung berwarna… yah, abu-abu muda – percaya pada keteraturan. Bukan sekadar keteraturan biasa seperti merapikan tempat tidur atau membayar tagihan tepat waktu. Bagi Barnaby, keteraturan adalah fondasi alam semesta, pilar peradaban, dan satu-satunya alasan mengapa teh paginya tidak tiba-tiba berubah menjadi sup ikan haring (meskipun ia diam-diam curiga hal itu bisa terjadi jika ia lengah sedetik saja). Pusat kosmos pribadinya adalah apartemennya yang steril, dan episentrum dari pusat kosmos itu adalah sepasang tirai jendela di ruang tamunya.
+
+Tirai itu bukan sembarang tirai. Oh, tidak. Itu adalah Tirai Otomatis Model ‘Serenity 7000’, yang mampu menyesuaikan diri dengan intensitas cahaya matahari hingga tingkat keakuratan nanometer, dilengkapi sensor debu स्व-bersih, dan yang terpenting, memiliki warna Abu-Abu Muda Variasi Batu Kali Lembap yang Sempurna™. Barnaby menghabiskan tiga bulan dan sebagian besar tabungan pensiun dininya untuk mendapatkan tirai ini setelah tirai lamanya (sebuah model ‘Calmness 5500’ berwarna Krem Pucat Pasir Pantai Mendung) mengalami insiden kecil yang melibatkan seekor ngengat dan kepanikan eks… eh, kepanikan mendalam Barnaby.
+
+Namun, selama seminggu terakhir, Keseimbangan Semesta Barnaby sedang goyah. Tirai Serenity 7000 mulai bertingkah. Bukan dengan cara yang mencolok, tentu saja. Tirai itu terlalu canggih untuk sekadar macet atau sobek. Tidak, tingkahnya jauh lebih halus dan, bagi Barnaby, jauh lebih mengerikan. Kadang-kadang, tirai itu menolak menutup sepenuhnya, menyisakan celah setipis silet yang cahayanya jatuh tepat di koleksi perangko bertema jamur miliknya. Di lain waktu, pola tenunnya yang seharusnya seragam tampak bergeser sepersekian milimeter, menciptakan ilusi optik samar bahwa tirai itu sedang… mengernyit? Dan yang paling mengganggu, celah yang ditinggalkannya selalu, *selalu*, mengarah tepat ke jendela apartemen seberang, kediaman Esmeralda Featherbottom.
+
+## Esmeralda dan Spektrum Keanehan Tetangga
+
+Esmeralda Featherbottom adalah antitesis dari Barnaby. Jika Barnaby adalah garis lurus yang digambar dengan penggaris baja presisi, Esmeralda adalah coretan krayon acak di atas permadani Persia. Profesinya, sejauh yang Barnaby bisa pahami dari brosur tulisan tangan yang sesekali terselip di bawah pintunya, adalah "Konsultan Aura dan Distributor Udara Artisan Kemasan Stoples". Ia sering terlihat melakukan gerakan-gerakan aneh di balik jendelanya – yang ia sebut sebagai "Dialog Kinetik dengan Kosmos" – dan tirainya sendiri adalah sebuah bencana psikedelik berwarna jingga, ungu, dan hijau limau.
+
+Barnaby yakin seratus persen bahwa Esmeralda adalah penyebab keganjilan tirainya. Mungkin getaran dari "Dialog Kinetik"-nya mengganggu sensor Serenity 7000. Atau mungkin uap dari "Udara Artisan" rasa "Embun Pagi Pegunungan Himalaya Setelah Hujan Meteor Ringan" merembes masuk dan mengacaukan mekanisme halusnya. Barnaby bahkan sempat mencurigai Esmeralda menggunakan semacam Sinar Pengacau Tirai Jarak Jauh, sebuah teknologi yang ia yakini pasti ada, mungkin dikembangkan oleh sindikat penjahit tirai internasional yang jahat.
+
+Upayanya untuk mengatasi masalah ini menemui jalan buntu. Layanan pelanggan Tirai Otomatis Serenity 7000 mengharuskannya mengisi formulir B-7 Gamma "Laporan Agitasi Draperi Tak Terjelaskan" dalam rangkap empat, yang membutuhkan sampel debu dari tiga lokasi berbeda di sekitar tirai dan pernyataan saksi dari seekor serangga (jika ada). Seorang konsultan Feng Shui yang ia panggil (dalam keputusasaan murni) menyarankan untuk mengecat ulang seluruh apartemen dengan warna "Harmoni Pasir Gurun Saat Senja", yang secara mencurigakan mirip dengan warna tirainya.
+
+## Munculnya Manual Kriptik Berkedok Hiburan Ringan
+
+Di tengah kekacauan tirai ini, sebuah paket misterius tiba untuk Barnaby. Tanpa alamat pengirim, hanya sebuah kotak kardus tipis berisi buku mewarnai dewasa berjudul "Relaksasi Melalui Rona: 101 Variasi Abu-Abu Muda untuk Jiwa yang Tenang". Barnaby mendengus. Hiburan murahan. Ia lebih suka menyusun ulang koleksi klip kertasnya berdasarkan kilau logam daripada mencoreng-coreng gambar mandala berwarna… yah, abu-abu muda. Ia melemparkan buku itu ke sudut, berniat membuangnya nanti bersama sampah daur ulang kertas khusus warna monokrom.
+
+Anehnya, buku itu terus muncul kembali. Ia menemukannya di atas meja kopi, di rak sepatu, bahkan suatu pagi terselip di antara bantal sofanya. Seolah-olah buku itu memiliki agendanya sendiri, agenda yang sangat abu-abu muda.
+
+Sementara itu, tirai Serenity 7000 semakin menjadi-jadi. Celahnya kini tidak hanya mengarah ke jendela Esmeralda, tetapi juga tampak membuka dan menutup sedikit secara ritmis, seolah sedang mengirimkan kode Morse kepada siapa pun (atau apa pun) yang cukup aneh untuk memperhatikan tirai jendela. Barnaby mulai putus asa. Dalam sebuah tindakan yang benar-benar di luar karakternya, didorong oleh kurang tidur dan konsumsi kafein berlebih, ia mengambil buku mewarnai terkutuk itu dan satu set krayon abu-abu muda yang entah bagaimana muncul di laci dapurnya.
+
+Ia membuka halaman acak – sebuah pola geometris rumit yang diberi judul "Simfoni Batu Apung". Dengan enggan, ia mulai mewarnai. Saat ujung krayon menyentuh kertas, ia mendengar suara *klik* lembut dari arah jendela. Ia mendongak. Tirai Serenity 7000 bergerak sepersekian inci, menutup celah sepenuhnya untuk pertama kalinya dalam seminggu.
+
+Barnaby terkesiap. Ia mencoba halaman lain, "Meditasi Kerikil Sungai". Kali ini, ia mewarnai bagian tertentu dengan warna Abu-Abu Muda Variasi Beton Basah #37. *Klik*. Tirai sedikit terbuka, membentuk celah yang familier, mengarah tepat ke jendela Esmeralda.
+
+Sebuah kesadaran yang mengerikan sekaligus absurd menyelimuti Barnaby. Buku mewarnai ini bukanlah buku mewarnai. Ini adalah… manual. Remote control. Sebuah antarmuka pengguna berbasis krayon untuk tirai paling canggih (dan mungkin paling neurotik) di dunia. Tirai itu tidak rusak. Tirai itu tidak mengernyit. Tirai itu *berkomunikasi*.
+
+## Wahyu Warna dan Konspirasi Krayon
+
+Pikiran Barnaby berputar. Jika buku ini adalah manual, lalu apa arti pesan-pesan yang coba disampaikan tirainya selama ini? Mengapa ia terus menunjuk ke jendela Esmeralda? Ia membolak-balik buku itu dengan panik, matanya menangkap judul-judul pola: "Ekspresi Keputusasaan Tirai Terjepit", "Peringatan Dini Invasi Ngengat", "Permintaan Bantuan Mendesak Akibat Tetangga Mencurigakan".
+
+Ia berhenti di halaman terakhir, satu-satunya halaman dengan sedikit warna selain abu-abu muda: sebuah diagram kecil yang tampak rumit, diberi label "Skema Jaringan Komunikasi Draperi Terenkripsi (Edisi Pasar Gelap Krayon)". Di bawahnya, tertulis catatan kaki kecil: *Peringatan: Penyalahgunaan frekuensi kromatik dapat mengakibatkan perhatian yang tidak diinginkan dari Sindikat Penyelundup Perlengkapan Seni Monokrom Internasional.*
+
+Semuanya menjadi jelas dalam sekejap mata yang menyilaukan dan berwarna abu-abu muda. Esmeralda. Udara Artisan. Dialog Kinetik. Semuanya hanyalah kedok! Wanita itu bukan sekadar eksentrik, dia adalah operator dalam jaringan penyelundupan krayon abu-abu muda ilegal! Tirai Serenity 7000, yang mungkin diprogram oleh pemilik sebelumnya yang paranoid (atau seorang agen rahasia yang menyamar sebagai dekorator interior), telah mendeteksi aktivitas mencurigakan melalui sensor canggihnya dan mencoba memperingatkan Barnaby dengan satu-satunya cara yang ia tahu: melalui kode berbasis celah tirai dan pergeseran pola tenun yang halus. Buku mewarnai itu salah kirim; seharusnya untuk Esmeralda, sebagai alat komunikasi rahasianya.
+
+Barnaby menatap buku di tangannya, lalu ke tirai yang kini tampak menunggu instruksi dengan tenang. Ia bukan lagi sekadar pria biasa dengan obsesi pada keteraturan. Ia adalah pemegang kunci rahasia, seorang operator tirai tak disengaja, satu-satunya yang berdiri di antara Esmeralda Featherbottom dan monopoli pasar gelap krayon abu-abu mudanya. Apa yang harus dilakukan seorang Barnaby Buttercup?
+
+Ia menarik napas dalam-dalam, memilih Krayon Abu-Abu Muda Variasi Asap Pabrik Tekstil #88, dan membuka halaman berjudul "Sinyal Darurat Universal (Harap Gunakan Hanya Jika Berhadapan Langsung Dengan Penjahat Krayon)". Gambarnya tampak seperti sirene polisi yang digambar oleh anak berusia lima tahun. Dengan tangan gemetar, Barnaby mulai mewarnai. Di luar jendela, tirai Serenity 7000 mulai berkedip dengan pola cahaya abu-abu muda yang aneh namun tegas, sebuah mercusuar bisu dalam perang krayon yang tak terlihat. Petualangan Barnaby baru saja dimulai, dan warnanya sangat, sangat spesifik.
+
+---
+**Illustration:** "A panicked man in overly neat pajamas (Barnaby) frantically coloring in a beige coloring book labeled '101 Shades of Beige'. Outside his window, giant beige curtains are projecting complex geometric light patterns onto the psychedelic curtains of the neighboring apartment building, while tiny, shady figures in trench coats swap beige crayons in the alley below. The style should be whimsical and slightly chaotic, capturing the absurdity."

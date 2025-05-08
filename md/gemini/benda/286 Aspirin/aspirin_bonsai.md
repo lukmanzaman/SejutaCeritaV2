@@ -1,0 +1,54 @@
+# Pohon Kecil Penyebab Sakit Kepala Nasional
+
+## Bab Satu: Di Mana Kehidupan Berjalan Lebih Lambat dari Pertumbuhan Lumut di Batu
+
+Barnaby Grumbles bukanlah tipe pria yang akan Anda perhatikan di keramaian. Bahkan jika keramaian itu hanya terdiri dari dirinya sendiri dan seekor lalat yang kebetulan berdengung di dekat telinga kirinya. Barnaby adalah Pegawai Divisi Pengarsipan Dokumen-Dokumen yang Pernah Dianggap Penting Namun Kini Terlupakan (PDDPDPTNK) di sebuah gedung pemerintah yang warnanya menyerupai kesedihan hari Senin yang mendung. Pekerjaannya, secara sederhana, adalah memastikan bahwa tumpukan kertas yang sudah tidak relevan berpindah dari satu lemari besi berdebu ke lemari besi lain yang sama berdebunya, dengan sistem pengkodean yang hanya dipahami oleh tiga orang di seluruh negeri, dua di antaranya sudah pensiun dan satu lagi sedang berlibur panjang di sebuah pulau yang namanya sulit diucapkan dan mungkin tidak ada di peta.
+
+Hidup Barnaby berjalan sesuai jadwal yang presisi. Bangun pukul 6:07 (bukan 6:05 atau 6:10, karena itu terlalu umum), sarapan roti panggang tanpa selai (terlalu berantakan) dengan teh celup yang direndam selama tepat 180 detik, tiba di kantor pukul 8:58 (dua menit sebelum wajib), makan siang sandwich keju tanpa acar (acar terlalu… asam), dan pulang pukul 17:01 (satu menit setelah jam kerja usai, menunjukkan dedikasi tanpa berlebihan). Satu-satunya elemen ketidakteraturan dalam hidupnya adalah Cecil.
+
+Cecil adalah bonsai jenis *Ficus retusa*, hadiah perpisahan dari rekan kerja sebelumnya yang pindah ke divisi yang sedikit lebih menarik (Divisi Pemantauan Pertumbuhan Jamur di Langit-langit Gedung Tua). Cecil, sayangnya, tampak sama tidak bahagianya dengan Barnaby. Daunnya cenderung kuning kecokelatan, rantingnya lunglai seperti politisi yang baru kalah pemilu, dan secara keseluruhan memancarkan aura keputusasaan yang bahkan membuat kaktus paling optimis pun ingin menyerah pada kehidupan. Barnaby sudah mencoba segalanya: sinar matahari pagi (melalui jendela kotor kantor), air mineral (merek generik dari pantry), bahkan sesekali membisikkan kata-kata penyemangat ("Bertahanlah, Cecil, akhir pekan hampir tiba"). Tidak ada yang berhasil.
+
+Suatu Selasa pagi yang terasa lebih kelabu dari biasanya, Barnaby mendapati dirinya menatap Cecil dengan campuran iba dan frustrasi. Di laci mejanya, di antara klip kertas bengkok dan penghapus yang sudah mengeras, tergeletak sebotol aspirin murah yang dia simpan untuk sakit kepala sesekali akibat mendengar dengungan konstan lampu neon kantor. Sebuah ide gila, atau mungkin hanya keputusasaan murni, melintas di benaknya. Ide yang sangat tidak sesuai dengan jadwal dan rutinitasnya. Dengan gerakan cepat yang tidak biasa, dia melarutkan dua tablet aspirin ke dalam gelas air penyiram Cecil. "Yah," gumamnya pada tanaman itu, "katanya ini bagus untuk peredaran darah. Mungkin kau hanya butuh sedikit perbaikan sirkulasi… atau apalah." Dia tidak begitu yakin bagaimana sirkulasi bekerja pada tanaman, tapi kedengarannya cukup ilmiah.
+
+## Bab Dua: Di Mana Radio Tua Bernyanyi dan Kepala Bagian Mengendus Masalah
+
+Keesokan paginya, sesuatu yang aneh terjadi. Cecil tampak… sedikit lebih hijau. Tidak seperti hutan hujan Amazon, memang, tapi jelas ada semburat warna yang sebelumnya tidak ada. Barnaby merasa sedikit puas, seolah baru saja memecahkan misteri alam semesta (atau setidaknya misteri keengganan Cecil untuk hidup). Namun, keanehan tidak berhenti di situ.
+
+Di sudut mejanya, teronggok sebuah radio transistor tua peninggalan kakeknya, benda yang biasanya hanya berfungsi sebagai pemberat kertas atau penampung debu. Saat Barnaby menyiram Cecil dengan air biasa pagi itu (dia memutuskan untuk tidak berlebihan dengan aspirin), radio itu tiba-tiba berderak hidup. Bukan siaran berita pagi atau lagu pop terbaru, melainkan serangkaian bunyi statis aneh yang diselingi oleh suara-suara yang terdengar seperti… resep sup buntut? Lalu suara orang menghitung mundur dari sepuluh dalam bahasa Swahili? Lalu senandung lagu tema serial TV tahun 70-an?
+
+Barnaby mematikan radio itu dengan cepat, jantungnya berdebar sedikit lebih kencang dari biasanya (sesuatu yang sangat tidak sesuai jadwal). Dia melirik Cecil, lalu ke radio. Kebetulan? Mungkin. Tapi ketika dia mencoba lagi nanti sore, setelah memberikan sedikit lagi "air ajaib" beraaspirin kepada Cecil, radio itu kembali menyala dengan simfoni suara acak yang sama membingungkannya. Ada pola di sini. Pola yang melibatkan tanaman bonsai yang sekarat dan obat sakit kepala.
+
+Di sinilah Agnes Periwinkle masuk ke dalam cerita. Agnes adalah Kepala Bagian PDDPDPTNK, seorang wanita yang tampaknya terbuat dari sudut-sudut tajam dan peraturan birokrasi. Dia memiliki kemampuan luar biasa untuk muncul entah dari mana, biasanya tepat ketika seseorang sedang melakukan sesuatu yang bahkan sedikit di luar norma (seperti tersenyum pada hari Selasa). Agnes mulai memperhatikan perubahan halus pada Barnaby: kunjungannya yang lebih sering ke pantry (untuk mengambil air dan, diam-diam, aspirin), gumamannya pada tanaman, dan fakta bahwa dia sekarang membawa radio tua ke kantor.
+
+"Grumbles," kata Agnes suatu hari, suaranya setajam tepi kertas HVS baru, "Saya perhatikan ada peningkatan konsumsi aspirin dari lemari P3K kita. Apakah ada epidemi sakit kepala yang tidak saya ketahui?" Matanya menyipit, meneliti Barnaby seolah dia adalah dokumen yang salah diarsipkan.
+
+"Tidak, Bu Periwinkle," jawab Barnaby, berusaha terdengar normal. "Hanya… pencegahan. Udara di sini agak pengap."
+
+"Pengap?" Agnes mendengus. "Udara di sini disirkulasikan sesuai standar ISO 9001:2015 tentang Kualitas Udara Dalam Ruangan Birokrasi. Mungkin Anda harus memeriksa jadwal filter Anda, Grumbles." Dia berlalu, meninggalkan Barnaby dengan perasaan tidak nyaman dan keyakinan bahwa Agnes bisa mencium aroma aspirin dari jarak dua puluh meter.
+
+Sementara itu, Barnaby semakin terobsesi dengan "pesan" dari Cecil. Dia mulai mencatat bunyi-bunyian aneh itu, mencoba mencari pola, kode tersembunyi. Apakah ini pesan dari peradaban kuno? Instruksi untuk membangun mesin waktu? Atau, seperti yang disarankan oleh salah satu segmen siaran yang membingungkan, daftar bahan untuk membuat acar mentimun yang sempurna? Pekerjaannya mulai terbengkalai. Dokumen-dokumen yang pernah dianggap penting kini benar-benar terlupakan, bahkan oleh orang yang dibayar untuk tidak melupakannya.
+
+## Bab Tiga: Bunga, Kebenaran, dan Aroma Roti Panggang yang Mengejutkan
+
+Situasi memuncak saat Agnes mengumumkan "Inspeksi Kebersihan dan Kerapian Area Kerja Tahunan", sebuah acara yang ditakuti semua orang karena melibatkan pengukuran jarak antara tumpukan kertas dan sudut meja menggunakan penggaris laser. Tentu saja, Agnes memilih hari di mana radio Barnaby sedang sangat aktif, menyiarkan campuran aneh antara debat parlemen tentang pajak kaus kaki dan instruksi yoga untuk flamingo.
+
+"Grumbles! Apa-apaan ini?" bentak Agnes, berdiri di depan meja Barnaby, menunjuk pada Cecil, radio, dan beberapa tablet aspirin yang tergeletak sembarangan. "Tanaman ini tampak… tidak sesuai standar! Dan radio itu! Ini kantor, bukan diskotek!"
+
+Panik melanda Barnaby. Dalam gerakan impulsif yang akan menghantui jadwal tidurnya selama berminggu-minggu, dia meraih botol aspirin cair yang baru dibelinya (untuk eksperimen dosis tinggi) dan menyiramkannya ke Cecil. "Ini vitamin!" serunya putus asa.
+
+Agnes ternganga. Barnaby memejamkan mata, menunggu ledakan, atau mungkin Cecil berubah menjadi monster tanaman raksasa. Tapi tidak ada yang terjadi. Hening.
+
+Perlahan, Barnaby membuka matanya. Cecil tidak meledak. Sebaliknya, dari salah satu rantingnya yang sebelumnya lunglai, muncul kuncup kecil. Kuncup itu mekar dengan kecepatan yang tidak wajar, menampakkan bunga mungil berwarna biru elektrik yang aneh. Dan ruangan itu dipenuhi aroma yang tak terlukiskan: campuran ozon setelah badai petir dan roti panggang yang baru diangkat.
+
+Kebetulan (atau mungkin takdir birokratis), Dr. Phileas Foggarty, seorang ahli botani eksentrik yang sedang meneliti arsip lumut langka di lantai yang sama, sedang berjalan melewati meja Barnaby saat bunga itu mekar. Dia berhenti mendadak, menjatuhkan setumpuk dokumen berdebu.
+
+"Astaga!" seru Dr. Foggarty, matanya terbelalak. "Itu… itu tidak mungkin! *Ficus Radionus Oscillatoria*! Spesies yang kupikir hanya mitos! Legenda mengatakan bunga ini hanya muncul jika tanaman dirangsang dengan… asam asetilsalisilat murni!"
+
+Ternyata, Cecil bukanlah bonsai biasa. Dia adalah spesimen langka yang akarnya, ketika bereaksi dengan aspirin, tidak hanya memancarkan gelombang radio frekuensi rendah secara acak (menjelaskan siaran aneh dari radio transistor tua Barnaby, yang secara kebetulan menangkap gelombang ini dan mencampurnya dengan siaran AM lokal), tetapi bunganya juga menghasilkan serbuk sari yang merupakan satu-satunya obat yang diketahui untuk Sindrom Lupa Nama Hari yang Sangat Spesifik (SLNHYSS), penyakit langka yang hanya menyerang pustakawan dan pegawai arsip.
+
+Barnaby mendadak menjadi pahlawan yang tidak disengaja. Cecil dipindahkan dengan upacara khidmat (yang melibatkan pita merah dan pidato membosankan dari seorang pejabat tinggi) ke laboratorium botani nasional, di mana ia akan menerima pasokan aspirin seumur hidup. Agnes, meskipun bingung, dengan cepat mengklaim penemuan itu sebagai hasil dari "inisiatif pemantauan flora kantor yang inovatif" dan segera menulis memo tentang prosedur standar baru untuk pemberian aspirin pada tanaman kantor.
+
+Barnaby kembali ke mejanya yang sekarang terasa sangat kosong tanpa Cecil dan radio tuanya. Dia diberi penghargaan (sebuah plakat plastik dan voucher makan siang di kantin), tetapi hidupnya kembali ke rutinitas yang membosankan. Namun, sesekali, ketika dia mencium aroma samar roti panggang di udara, dia akan tersenyum tipis, mengingat petualangan singkatnya dengan bonsai yang sakit kepala dan radio yang bernyanyi. Dia juga menyimpan sebotol kecil serbuk sari biru elektrik di lacinya, berjaga-jaga jika suatu hari dia lupa hari apa itu Rabu.
+
+---
+**Illustration:** "A ridiculously cluttered office desk belonging to a bewildered-looking office worker in a drab suit. On the desk is a small, slightly glowing bonsai tree sprouting a single, vibrant electric-blue flower emitting faint radio waves depicted as wiggly lines. Next to it, an old transistor radio looks slightly startled. An empty aspirin bottle lies nearby. In the background, a stern-looking woman in a severe suit peers suspiciously over a cubicle wall, holding a laser ruler. The overall style should be cartoonish, whimsical, and slightly chaotic, reminiscent of quirky British humour illustrations."

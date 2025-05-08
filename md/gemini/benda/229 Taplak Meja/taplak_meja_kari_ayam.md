@@ -1,0 +1,48 @@
+# Nasib Di Ujung Serbet Makan Siang
+
+## Sebuah Insiden Remeh Berbumbu Kunyit
+
+Barnaby Pusponegoro adalah jenis pria yang keberadaannya sering kali baru disadari ketika ia secara tidak sengaja menyenggol tumpukan dokumen penting atau menumpahkan kopi ke keyboard satu-satunya komputer yang berfungsi di departemennya. Ia bekerja di sebuah entitas pemerintah yang namanya saja sudah cukup membuat orang mengantuk: Direktorat Jenderal Harmonisasi Pola dan Tekstur Permukaan Horizontal, atau DJHPTPH. Tugasnya, sejauh yang ia pahami (dan pemahamannya sering kali berkabut seperti pagi hari di pegunungan teh), adalah memastikan bahwa semua taplak meja di gedung-gedung pemerintahan memiliki tingkat kerumitan pola yang sesuai dengan standar SNI 7843-B ayat 4 sub-bagian KAPPA. Pekerjaan yang mulia, tentu saja, jika kemuliaan bisa diukur dari jumlah formulir yang harus diisi untuk memesan staples baru.
+
+Siang itu, seperti siang-siang lainnya yang tak terhitung jumlahnya dan saling melebur menjadi satu gumpalan kebosanan berwarna krem, Barnaby mendapati dirinya di kantin DJHPTPH. Kantin itu sendiri adalah sebuah studi tentang mediokritas yang disengaja; makanannya tidak buruk, tapi juga tidak cukup enak untuk diingat lima menit setelah selesai makan. Hari itu menunya kari ayam. Bukan kari ayam yang menggugah selera seperti di iklan-iklan, melainkan versi birokratisnya: potongan ayam yang agak ragu-ragu berenang dalam kuah kuning pucat yang lebih mengingatkan pada air cucian piring bekas pesta kunyit daripada mahakarya kuliner.
+
+Barnaby membawa nampannya ke sebuah meja kosong. Meja itu, seperti semua meja lain di kantin, dilapisi taplak vinil berpola geometris yang monoton. Pola itu terdiri dari serangkaian kotak-kotak kecil berwarna abu-abu dan krem, dirancang khusus, konon katanya, untuk tidak merangsang sel-sel otak secara berlebihan dan menjaga produktivitas pegawai pada tingkat "cukup". Namun, di taplak meja spesifik ini, tepat di bawah tempat Barnaby biasanya meletakkan sikunya saat merenungi pilihan hidupnya, ada sebuah anomali. Sebuah titik kecil berwarna jingga terang, tidak lebih besar dari ujung kelingking, menyempil janggal di antara lautan kotak abu-abu. Barnaby sering memperhatikannya, bukan karena menarik, tapi karena ketidaksesuaiannya begitu mengganggu keteraturan yang membosankan.
+
+Dan kemudian, terjadilah. Dalam sebuah gerakan kikuk yang melibatkan usaha mengambil garpu yang tergelincir dan upaya simultan untuk menggaruk hidung yang tiba-tiba gatal, sesendok kuah kari ayam yang penuh muatan kunyit melayang anggun di udara sejenak sebelum mendarat dengan akurat tepat di atas titik jingga misterius itu. *Plop.* Sebuah suara kecil yang menandai awal dari kerumitan besar. Barnaby membeku, matanya melebar. Ia melirik sekeliling. Tidak ada yang memperhatikan. Dengan kecepatan seorang mata-mata yang terlatih (seandainya mata-mata dilatih untuk membersihkan noda makanan dengan tisu murah), ia mencoba menghapus bukti kejahatannya. Namun, kuah kari itu, seolah memiliki agendanya sendiri, meresap dengan cepat ke dalam serat vinil, meninggalkan noda kuning samar yang melingkari titik jingga itu seperti aura yang tidak suci. Barnaby menelan ludah, merasa firasat buruk yang samar-samar beraroma rempah.
+
+## Birokrasi Mengendus Aroma Bencana
+
+Firasat buruk Barnaby ternyata memiliki indra penciuman yang sangat tajam. Keesokan paginya, belum genap ia berhasil menyeduh teh paginya yang sepahit kenyataan, sebuah memo mendarat di mejanya. Memo itu dicetak di atas kertas berwarna salmon pucat (warna standar untuk "Panggilan Menghadap Segera, Potensi Masalah Serius"), dan memintanya untuk melapor ke kantor Tuan Suhardiman Prawiro, Kepala Sub-Direktorat Pengawasan Integritas Tekstil.
+
+Tuan Prawiro adalah tipe pria yang tampak dilahirkan dengan setelan jas abu-abu yang sedikit kekecilan dan ekspresi wajah yang menyiratkan bahwa senyum adalah bentuk pemborosan otot wajah yang tidak efisien. "Pusponegoro," katanya tanpa basa-basi, suaranya sekering kerupuk yang dibiarkan terbuka semalaman. "Ada laporan mengenai insiden kontaminasi kuliner terhadap Aset Negara Kelas IV-Gamma, spesifiknya, Taplak Meja Kantin Kode TMK-G78-JM."
+
+Barnaby merasa perutnya melilit. "Aset Negara, Pak? Maksud Bapak taplak meja kemarin?"
+
+"Tepat sekali, Pusponegoro," Tuan Prawiro mencondongkan tubuhnya sedikit, matanya menyipit. "Taplak meja itu bukan sekadar alas makan. Itu adalah bagian dari Proyek Percontohan Sistem Deteksi Dini Ancaman Geotekstil Skala Mikro. Titik jingga yang Anda, eh, *hiasi* dengan kari ayam itu adalah Sensor Pola-Reaktif Tipe-3. Sangat sensitif terhadap perubahan kimiawi tertentu."
+
+Barnaby merasa dunianya berputar pelan. "Sensor? Untuk apa, Pak?"
+
+"Untuk mendeteksi potensi ketidakstabilan struktural pada pola taplak meja yang dapat mengindikasikan... yah, itu rahasia negara. Cukup Anda tahu bahwa kunyit dalam konsentrasi di atas 0,003% yang terkandung dalam kari ayam kantin kemarin telah memicu alarm Tingkat Oranye di Pusat Komando Tekstil Nasional." Tuan Prawiro menatap Barnaby seolah ia baru saja menyebabkan keruntuhan pasar saham global dengan remah roti. "Kami menerima sinyal 'Ancaman Kuliner Tak Dikenal' pada pukul 12:37 kemarin. Dan satu-satunya anomali yang tercatat adalah aktivitas makan siang Anda."
+
+Dimulailah mimpi buruk birokrasi. Barnaby harus mengisi Formulir Laporan Insiden Kontaminasi Aset (Form LIKA/TMK/IV-G/XII), rangkap delapan, dengan detail kronologis kejadian, termasuk perkiraan sudut jatuhnya kuah kari dan deskripsi viskositasnya. Ia diwawancarai oleh tim dari Divisi Investigasi Noda Internal (yang ternyata benar-benar ada), yang mengambil sampel tisu bekas yang ia gunakan kemarin dari tempat sampah (untungnya ia lupa membuangnya ke toilet). Koki kantin, Pak Bejo, juga dipanggil. Pak Bejo, seorang pria gempal dengan kumis melintang yang selalu tampak sedikit bingung, bersumpah bahwa resep karinya tidak berubah selama lima belas tahun, meskipun ia mengakui bahwa kemarin mungkin ia "sedikit bersemangat" saat menuangkan bubuk kunyit karena sedang mendengarkan lagu dangdut favoritnya.
+
+Barnaby, dalam narasinya yang kini semakin panik dan tidak koheren (setidaknya dalam pikirannya sendiri), mulai mengembangkan teori bahwa kari ayam itu sendiri adalah agen sabotase, mungkin dikirim oleh sindikat produsen taplak meja pesaing yang ingin menjatuhkan Proyek Percontohan DJHPTPH. Ia bahkan mulai curiga pada titik jingga itu; mungkin itu adalah mata-mata mini yang menyamar.
+
+## Kebenaran yang Lebih Hambar dari Sup Bening
+
+Investigasi berlangsung selama tiga hari, melibatkan rapat-rapat panjang yang membahas interpretasi Pasal 17 Peraturan Menteri tentang Penanganan Tumpahan Bahan Organik pada Tekstil Sintetis dan presentasi PowerPoint yang menampilkan grafik analisis spektroskopi noda kari. Barnaby hidup dalam ketakutan akan pemecatan, atau lebih buruk lagi, dipindahkan ke bagian pengarsipan pola kain gorden bekas di gudang bawah tanah.
+
+Pada hari keempat, Tuan Prawiro memanggilnya lagi. Ekspresinya masih sama kakunya, tapi ada kilatan aneh di matanya yang sulit diartikan. "Pusponegoro," katanya. "Setelah analisis mendalam dan simulasi komputer yang melibatkan model dinamika fluida kuah kari, kami sampai pada kesimpulan."
+
+Barnaby menahan napas.
+
+"Kesimpulannya adalah... sensor itu memang agak terlalu sensitif." Tuan Prawiro batuk kecil. "Ternyata, getaran dari mesin pembuat es di sebelah kantin, frekuensi dengung lampu neon di atas meja Anda, dan bahkan, menurut log sensor, seekor lalat buah yang melakukan pendaratan darurat pada pukul 11:58, juga hampir memicu alarm serupa dalam beberapa minggu terakhir. Tumpahan kari Anda hanyalah... katalisator yang kebetulan meninggalkan bukti fisik."
+
+Barnaby mengerjap. "Jadi... bukan salah saya sepenuhnya?"
+
+"Secara teknis, Anda tetap bersalah karena melanggar Protokol Kebersihan Area Makan Beraset Sensitif," kata Tuan Prawiro cepat. "Tapi insiden ini menyoroti kebutuhan mendesak untuk peningkatan anggaran riset dan pengembangan taplak meja tahan noda dan sensor yang lebih kuat. Saya sudah mengajukan proposal." Ia hampir tersenyum, tapi kemudian teringat efisiensi otot wajah dan mengurungkannya.
+
+Barnaby akhirnya hanya menerima surat peringatan ringan dan dipindahkan ke bagian sortir katalog sampel benang – sebuah pekerjaan yang entah bagaimana terasa lebih tidak berarti daripada sebelumnya. Kari ayam menghilang dari menu kantin, digantikan sup bening yang rasanya seperti air mata penyesalan. Taplak meja bersensor ditarik, diganti taplak bunga-bunga ceria yang ironisnya membuat Barnaby lebih pusing. Kadang-kadang, saat menyortir benang berwarna kunyit, Barnaby akan teringat pada titik jingga itu dan bertanya-tanya apakah taplak meja di seluruh dunia diam-diam mengawasinya, menunggu kesempatan untuk membalas dendam dengan noda yang tak terhindarkan. Itu adalah pemikiran yang absurd, tentu saja. Tapi di dunia DJHPTPH, absurditas sering kali hanya selangkah lagi dari prosedur operasi standar.
+
+---
+**Illustration:** "A comically bleak government office cafeteria. In the foreground, a nervous, bespectacled man in a drab uniform (Barnaby) stares in horror at a tiny orange dot on a grey geometric-patterned tablecloth, now circled by a faint yellow curry stain. In the background, an overly serious official in a tight suit (Mr. Prawiro) is inspecting the stain with a magnifying glass the size of a dinner plate, while the portly chef looks on confusedly, holding a ladle dripping yellow sauce. Fluorescent lights flicker overhead, casting a sickly glow."

@@ -1,0 +1,85 @@
+# Mesin Penyedot Senyum yang Sedikit Rewel
+
+Di Kota Dengung Semu, sebuah metropolis yang terkenal bukan karena gedung pencakar langitnya melainkan karena koleksi tutup botol langka warganya yang impresif, hiduplah seorang inventor bernama Pak Aksara Dengung. Pak Aksara bukanlah tipe penemu roket antarplanet atau obat awet muda. Spesialisasinya jauh lebih... spesifik. Ia mendedikasikan hidupnya untuk menciptakan alat-alat pembersih dengan fungsi yang sangat presisi: penyedot debu yang hanya mau mengisap remah biskuit jahe, lap microfiber yang dirancang khusus untuk mengelap sidik jari dari kacamata berbentuk segi delapan, dan ambisi terbarunya, sebuah pompa vakum. Bukan sembarang pompa vakum, tentu saja.
+
+## Bab Satu: Kelahiran Vakumator Kebahagiaan Semu VKS-001
+
+Pak Aksara menghabiskan berminggu-minggu di bengkelnya yang berantakan secara terorganisir. Bengkel itu dipenuhi kabel warna-warni, tabung-tabung kaca berisi cairan bergelembung misterius (sebagian besar adalah sisa soda gembira yang lupa diminum), dan tumpukan buku manual untuk peralatan yang bahkan belum terpikirkan untuk diciptakan. Di tengah kekacauan terkontrol itu, teronggoklah prototipe VKS-001. Bentuknya aneh, seperti persilangan antara teko perak antik dan mesin pembuat kopi espresso Italia, dengan tambahan selang fleksibel berwarna ungu metalik dan panel kontrol yang tombol-tombolnya diberi label seperti "Level Kekosongan Jiwa" dan "Filter Optimisme Akut".
+
+"UP7," panggil Pak Aksara kepada asisten robotiknya, sebuah unit pembersih model lama yang bergerak dengan roda rantai kecil dan berkomunikasi lewat suara monoton yang datar. "Analisis tingkat kevakuman partikel sub-atomik di sudut ruangan sebelah pot kaktus."
+
+"Menganalisis," jawab UP7. Setelah hening beberapa saat yang hanya diisi suara dengungan lembut dari VKS-001, UP7 melanjutkan, "Tingkat kevakuman partikel sub-atomik di area yang ditentukan adalah nol koma nol nol nol tiga persen lebih rendah dari rata-rata ruangan. Terdapat indikasi keberadaan satu ekor tungau debu filosofis jenis *Acarus Cogitans* yang sedang merenungkan makna serat karpet."
+
+"Abaikan tungaunya untuk saat ini," kata Pak Aksara sambil mengutak-atik salah satu kenop di VKS-001. "Kita fokus pada tujuan utama: menciptakan kekosongan absolut dalam skala mikroskopis. Kekosongan yang begitu murni, begitu hampa, sehingga... yah, sehingga sangat bersih." Ambisinya sederhana namun, dalam benak Pak Aksara, sangat mulia. Ia percaya bahwa kebersihan absolut adalah fondasi dari keteraturan kosmik.
+
+Saat sedang menguji daya isap VKS-001 pada sekelompok debu yang tampak sangat membandel di dekat jendela, Pak Aksara tanpa sengaja mengarahkan moncong selang ungu itu ke luar jendela. Di seberang jalan, tetangganya, Pak Murung Sekali – seorang pria yang ekspresi wajahnya secara permanen terpatri dalam nuansa kekecewaan ringan hingga sedang – sedang menatap tembok rumahnya dengan tatapan kosong. Tembok itu berwarna krem pucat, warna yang menurut standar Kota Dengung Semu dianggap cukup menarik.
+
+Tiba-tiba, saat aliran energi vakum dari VKS-001 menyapu melewati Pak Murung, sesuatu yang aneh terjadi. Pak Murung mengerjap. Lalu ia tersenyum tipis. Senyum itu melebar. Dan melebar. Hingga akhirnya, Pak Murung Sekali terbahak-bahak histeris. Ia menunjuk-nunjuk tembok krem rumahnya sambil terpingkal-pingkal.
+
+"Lihat! Lihat warnanya!" seru Pak Murung di sela tawanya yang meledak-ledak. "Krem! Sungguh sebuah pilihan warna yang... yang... absurd! Jenius! Hahaha!"
+
+Pak Aksara menurunkan selang vakum dengan bingung. "UP7, apakah sensor audio eksternalmu menangkap anomali?"
+
+"Afirmatif," jawab UP7 datar. "Terdeteksi tingkat desibel tawa yang tidak lazim berasal dari Unit Biologis Tetangga_01, selanjutnya disebut Pak Murung. Korelasi temporal dengan aktivasi VKS-001 adalah 99 koma 8 persen. Analisis awal menunjukkan paparan energi vakum termodulasi menyebabkan reaksi euforia akut yang tidak terduga terhadap stimulus visual monoton."
+
+Pak Aksara menatap VKS-001 dengan pandangan baru. Mesin ini tidak hanya menyedot debu. Sepertinya, mesin ini... menyedot sesuatu yang lain, atau mungkin, memancarkan sesuatu yang lain? Ia teringat pada filter aneh yang ia pasang di dalamnya – sebuah filter yang ia buat dari jaring laba-laba perak yang ia temukan di loteng rumah nenek buyutnya dan bubuk kristal yang ia beli dari seorang pedagang keliling yang mengaku mendapatkan barangnya dari "dimensi sebelah yang diskon ongkos kirim". Mungkin kombinasi itu menghasilkan efek samping yang... membahagiakan?
+
+## Bab Dua: Partikel Riang Gembira dan Pasar Gelap Senyuman
+
+Setelah insiden Pak Murung (yang membutuhkan waktu tiga hari untuk berhenti tertawa setiap kali melihat warna krem), Pak Aksara mulai bereksperimen dengan hati-hati. Ia mengarahkan VKS-001 ke pot tanaman kaktusnya yang tampak muram. Seketika, duri-duri kaktus itu tampak berkilauan lebih cerah, seolah baru saja mendengar lelucon yang sangat bagus tentang fotosintesis. Ia mencobanya pada UP7. Robot itu tidak tertawa, tentu saja, tapi lampu indikator birunya berkedip-kedip dengan pola yang biasanya hanya muncul saat ia berhasil membersihkan noda kopi yang sangat membandel dari karpet.
+
+"Kesimpulan sementara," gumam Pak Aksara sambil mencatat di buku laboratoriumnya yang sampulnya terbuat dari kulit imitasi ular piton albino. "VKS-001 tidak menyedot kesedihan. Sebaliknya, ia tampaknya mengumpulkan semacam 'Partikel Riang Gembira' (PRG) dari atmosfer sekitar – partikel hipotetis yang mungkin dihasilkan oleh tawa anak-anak, kepuasan setelah makan enak, atau momen ketika menemukan kaus kaki yang hilang – lalu memadatkannya dan menyemprotkannya ke target."
+
+Teori ini sama absurdnya dengan desain VKS-001 itu sendiri, tapi hasil eksperimennya konsisten. Pak Aksara merasa dilema. Ia ingin menciptakan alat kebersihan pamungkas, bukan mesin pembuat tawa paksa. Namun, berita tentang "mesin ajaib" Pak Aksara mulai menyebar di Kota Dengung Semu. Awalnya hanya dari mulut ke mulut. Seseorang yang merasa sedikit galau karena harga lobak naik tiba-tiba merasa sangat optimis setelah tanpa sengaja berdiri di dekat jendela Pak Aksara saat VKS-001 sedang diuji. Seorang petugas parkir yang biasanya bermuka masam tiba-tiba mulai menyanyikan lagu opera tentang keindahan garis parkir setelah mendapat "semprotan" tak sengaja.
+
+Tak lama kemudian, antrean mulai terbentuk di depan rumah Pak Aksara. Orang-orang membawa wadah kosong, berharap mendapatkan sedikit "semprotan kebahagiaan". Ada yang membawa termos, botol parfum bekas, bahkan kantong plastik kresek.
+
+"Pak Aksara, sedikit saja! Besok saya ada presentasi penting tentang efisiensi penjepit kertas!" mohon seorang pegawai kantor.
+"Tolong, Pak! Kucing saya, Si Pus Pus Merengut, sudah tiga hari tidak mau mengejar benang wol!" rengek seorang wanita paruh baya.
+
+Pak Aksara, yang pada dasarnya adalah orang baik hati (meskipun sedikit terobsesi dengan kevakuman), merasa tidak tega. Ia mulai memberikan "dosis" kecil kebahagiaan terkonsentrasi. Namun, permintaan terus membludak. Segera, pasar gelap untuk "jus bahagia" dari VKS-001 muncul di gang-gang belakang Kota Dengung Semu. Harganya melambung tinggi. Orang-orang menukar tutup botol langka mereka, koleksi perangko bergambar sayuran akar, bahkan resep rahasia keluarga untuk acar mentimun hanya demi beberapa mililiter cairan kebahagiaan semu.
+
+UP7, dengan logikanya yang dingin, memberikan laporan. "Terjadi peningkatan indeks kebahagiaan rata-rata kota sebesar 47 persen. Namun, produktivitas kerja menurun 62 persen karena banyak warga yang tiba-tiba merasa terlalu bahagia untuk melakukan tugas-tugas membosankan seperti mengisi formulir atau menyortir surat berdasarkan warna amplop."
+
+Pak Aksara mulai khawatir. Kebahagiaan instan ini tampak menyenangkan di permukaan, tetapi ia melihat efek sampingnya. Orang-orang tertawa pada hal-hal yang tidak lucu. Rapat dewan kota dibatalkan karena semua anggota dewan terlalu sibuk terkikik melihat pola dasi ketua dewan. Festival Kaus Kaki Ganjil tahunan, sebuah acara sakral di Kota Dengung Semu, terancam gagal karena semua orang terlalu gembira untuk peduli apakah kaus kaki mereka serasi atau tidak.
+
+## Bab Tiga: Bahan Bakar Tawa dan Konspirasi Kilap Abadi
+
+Menjaga VKS-001 tetap beroperasi ternyata tidak mudah. Mesin itu mulai menunjukkan kebiasaan rewel. Terkadang ia hanya mau bekerja jika dinyanyikan lagu nina bobo tentang tabel periodik. Di lain waktu, ia menolak menyedot PRG kecuali diberi "bahan bakar" spesifik. Setelah serangkaian uji coba yang membingungkan, Pak Aksara menemukan bahwa VKS-001 paling efisien jika diberi makan debu dari bawah sofa yang belum dibersihkan selama minimal enam bulan (debu jenis ini rupanya memiliki "karakter" yang disukai mesin) dan, yang paling aneh, tetesan air mata yang dihasilkan dari tawa tulus saat menonton komedi bisu klasik tertentu.
+
+Pak Aksara terpaksa menghabiskan sore harinya menonton film-film Charlie Chaplin dan Buster Keaton sambil memegang wadah kecil di bawah matanya. UP7 membantunya dengan memutar ulang adegan-adegan paling lucu berulang kali. "Adegan terpeleset kulit pisang. Probabilitas tawa: 87 persen," lapor UP7 monoton saat Pak Aksara kembali terpingkal.
+
+Di tengah kerepotan mengurus mesin pembuat bahagia yang temperamental ini, muncul ancaman baru. Kilap Abadi Korporasi, sebuah perusahaan raksasa yang mendominasi pasar produk pembersih di Kota Dengung Semu (slogan mereka: "Mengkilapkan Segalanya, Termasuk Keraguan Diri Anda!"), mulai mengendus potensi komersial VKS-001. Mereka melihatnya bukan sebagai sumber kebahagiaan, tetapi sebagai senjata pemasaran pamungkas. Bayangkan iklan pembersih lantai yang membuat penontonnya tertawa histeris dan langsung ingin membeli produknya.
+
+Agen-agen Kilap Abadi, yang menyamar sebagai penjual ensiklopedia keliling dan teknisi perbaikan antena TV (meskipun TV di Kota Dengung Semu sudah lama digantikan oleh proyektor holografik yang menampilkan resep masakan), mulai berkeliaran di sekitar rumah Pak Aksara. Mereka mencoba menyuap UP7 dengan oli pelumas kualitas premium dan janji pembaruan perangkat lunak ilegal yang bisa membuatnya menyanyikan lagu-lagu pop terbaru (UP7 menolak mentah-mentah, menyatakan preferensinya pada suara dengungan mesin cuci).
+
+Salah satu agen, seorang pria berkacamata hitam legam bernama Agen Kilo, mencoba mendekati Pak Aksara dengan berpura-pura sebagai penggemar berat tutup botol. "Pak Aksara," katanya dengan senyum licin, "Saya dengar Anda memiliki VKS-001 yang legendaris itu. Kilap Abadi Korporasi sangat tertarik untuk... berkolaborasi. Kami bisa memproduksinya secara massal. Bayangkan, kebahagiaan untuk semua orang! Dengan sedikit biaya berlangganan bulanan, tentu saja."
+
+Pak Aksara, yang sedang sibuk mencoba mencari tahu mengapa VKS-001 tiba-tiba hanya mau menyemprotkan kebahagiaan yang berbau seperti lavender dan roti panggang, menolak tawaran itu. "VKS-001 bukan mainan, Tuan Kilo. Ini adalah instrumen ilmiah yang kompleks dan... sedikit labil. Dan saya tidak yakin kebahagiaan instan dalam kemasan adalah ide yang bagus."
+
+Penolakan ini hanya membuat Kilap Abadi Korporasi semakin bertekad untuk merebut VKS-001. Mereka mulai merencanakan operasi pencurian yang melibatkan penggunaan merpati pos yang dilatih khusus, jaring penangkap kupu-kupu berteknologi tinggi, dan sebuah lagu hipnotis yang didasarkan pada irama mesin fotokopi. Ini tampak seperti plot yang sangat rumit dan mungkin tidak efektif, tetapi begitulah cara Kilap Abadi Korporasi beroperasi. Mereka percaya pada solusi yang terlalu rumit untuk masalah yang sebenarnya sederhana.
+
+## Bab Empat: Festival Kaus Kaki Ganjil dan Debu Penyaring Jiwa
+
+Situasi di Kota Dengung Semu mencapai titik kritis menjelang Festival Kaus Kaki Ganjil. Acara tahunan ini adalah puncak kalender sosial kota, di mana warga berkumpul di alun-alun utama untuk memamerkan kombinasi kaus kaki paling aneh dan tidak serasi yang bisa mereka temukan. Ada hadiah untuk kategori "Paling Berbenturan Warna", "Paling Berbeda Bahan", dan "Secara Filosofis Paling Ganjil". Namun tahun ini, suasana festival terasa berbeda. Hampir semua orang tersenyum lebar, bahkan terkikik tanpa alasan jelas. Antusiasme untuk menilai keganjilan kaus kaki memudar, digantikan oleh rasa puas yang aneh dan pasif.
+
+Pak Aksara merasa bertanggung jawab. Ia melihat bagaimana ciptaannya, yang dimaksudkan untuk kebersihan, malah mengotori struktur sosial kota dengan kebahagiaan artifisial. Di tengah keputusasaannya, ia teringat pada koleksi debu aneh yang pernah ia kumpulkan dari berbagai sudut rumahnya sebelum VKS-001 diciptakan. Salah satunya adalah sekumpulan kecil debu berwarna keemasan pucat yang ia temukan di bawah lemari buku filsafat kuno. Debu ini tampak berbeda, lebih tenang, dan memancarkan aura... netral. Ia ingat UP7 pernah mengidentifikasinya sebagai *Pulvus Serenitatis*, atau Debu Ketenangan.
+
+"UP7, siapkan VKS-001 untuk modifikasi filter!" perintah Pak Aksara. "Kita akan mencoba sesuatu yang radikal."
+
+Sementara itu, di alun-alun kota, Kilap Abadi Korporasi melancarkan aksinya. Mereka berencana menggunakan versi VKS-001 tiruan mereka yang belum sempurna untuk menyemprotkan "gas tawa" ke kerumunan, berharap kekacauan yang terjadi akan memudahkan mereka menyelinap ke rumah Pak Aksara dan mencuri mesin aslinya. Namun, mesin tiruan mereka, yang dibuat dengan tergesa-gesa dan menggunakan filter dari saringan teh bekas, mengalami malfungsi. Alih-alih gas tawa, mesin itu mulai menyedot semua kaus kaki ganjil dari kaki para peserta festival, menciptakan tornado kaus kaki berwarna-warni yang berputar-putar di atas alun-alun.
+
+Di bengkelnya, Pak Aksara bekerja cepat. Ia mengganti filter jaring laba-laba perak dan kristal dimensi sebelah dengan lapisan tebal Debu Ketenangan. Ia juga menyesuaikan beberapa kenop, mengubah label "Filter Optimisme Akut" menjadi "Modulator Kepuasan Subtil". Ia berharap filter baru ini akan mengubah output VKS-001, tidak lagi menyemprotkan euforia mentah, tetapi semacam... rasa nyaman yang tenang.
+
+Tepat ketika tornado kaus kaki mulai mengancam menara jam kota (yang terkenal karena selalu menunjukkan waktu yang sedikit salah), Pak Aksara mengarahkan VKS-001 yang telah dimodifikasi ke alun-alun dari jendelanya. Ia menekan tombol aktivasi.
+
+Tidak ada ledakan tawa. Tidak ada euforia. Sebaliknya, semprotan halus dan tak terlihat dari VKS-001 menyebar ke seluruh alun-alun. Perlahan, senyum lebar yang dipaksakan di wajah warga mulai melunak menjadi senyuman tipis yang tulus. Tawa cekikikan berhenti. Tornado kaus kaki kehilangan momentum dan kaus kaki-kaus kaki itu mulai berjatuhan dengan lembut, seperti salju berbahan katun dan wol.
+
+Orang-orang mulai melihat sekeliling dengan pandangan yang lebih jernih. Mereka melihat absurditas situasi – berdiri di alun-alun di tengah hujan kaus kaki – dan mulai tertawa kecil. Bukan tawa histeris karena PRG, tapi tawa geli yang wajar. Mereka mulai memunguti kaus kaki, mencoba menemukan pasangannya (atau ketidakpasangannya), dan festival kembali ke jalurnya, meskipun dengan sedikit lebih banyak kebingungan dan kaus kaki yang berserakan.
+
+Agen-agen Kilap Abadi, yang rencananya digagalkan oleh tornado kaus kaki dan perubahan suasana hati massa yang tiba-tiba, berdiri terpaku. Agen Kilo mencoba memberi perintah, tetapi ia terlalu sibuk mencoba mencari kaus kaki kanannya yang berwarna polkadot hijau yang terbang entah ke mana. Akhirnya, mereka memutuskan untuk mundur dan fokus pada pengembangan semir sepatu yang bisa memprediksi cuaca.
+
+Pak Aksara Dengung tersenyum puas, senyum yang tenang dan tidak dipaksakan. Ia melihat VKS-001. Mesin itu masih berdengung lembut, kini memancarkan aura ketenangan alih-alih kekosongan atau euforia. Mungkin kebahagiaan sejati bukanlah sesuatu yang bisa disedot atau disemprotkan, pikirnya. Mungkin itu lebih seperti debu halus di sudut ruangan – sering diabaikan, tapi selalu ada, menunggu untuk ditemukan dalam ketenangan. Atau mungkin itu hanya tentang menemukan pasangan yang tepat untuk kaus kaki kirimu yang bergambar flamingo. Di Kota Dengung Semu, kedua kemungkinan itu terasa sama masuk akalnya.
+
+---
+**Illustration:** "An image set in a slightly cluttered inventor's workshop (Kota Dengung Semu style, maybe with weird tools and jars of colorful bubbling liquids). In the center is Pak Aksara Dengung, a middle-aged Indonesian man with wild hair and glasses, cautiously aiming a bizarre vacuum cleaner (VKS-001: part teapot, part espresso machine, purple metallic hose) out the window. Outside, across the street, his neighbor Pak Murung Sekali is laughing uncontrollably, pointing hysterically at a plain beige wall. Subtle 'happiness particles' (tiny, sparkly dots) are depicted flowing from the vacuum nozzle towards Pak Murung. The robot assistant UP7 (a small, tracked cleaning bot) stands nearby, its single blue light blinking."

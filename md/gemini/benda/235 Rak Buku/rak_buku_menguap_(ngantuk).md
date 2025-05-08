@@ -1,0 +1,70 @@
+# Misteri Dengkur Halus dari Ruang Tengah
+
+Pak Ruminan pertama kali menyadari ada yang tidak beres dengan Lemari Pustaka Wijaya Kusuma kesayangannya—yang ia sapa Lepi—pada suatu Selasa pagi yang lengket. Di Glibberdorf, kota tempat trotoar memiliki daya rekat misterius dan merpati selalu tiba lima menit *sebelum* waktu makan yang dijadwalkan, keanehan kecil seringkali luput dari perhatian. Namun, dengkuran halus dan ritmis yang berasal dari sudut ruang tengah, tempat Lepi berdiri gagah (atau setidaknya, *biasanya* gagah), terlalu janggal untuk diabaikan, bahkan oleh standar Glibberdorf sekalipun.
+
+## Investigasi Awal dan Kecurigaan yang Semakin Pekat
+
+Awalnya, Pak Ruminan, seorang kolektor perangko langka berbentuk sayuran yang tekun, mengira suara itu berasal dari pipa air tua atau mungkin tikus yang sedang berlatih opera skala mikro. Ia menempelkan telinganya ke dinding, ke lantai, bahkan ke pot tanaman hiasnya yang bernama Gertrude (yang tampaknya sedikit tersinggung). Nihil. Suara dengkuran itu, lembut namun persisten seperti gerimis di bulan November, jelas berasal dari Lepi.
+
+Lepi bukanlah lemari buku biasa. Dibuat dari kayu Mahoni Senja yang langka (konon hanya tumbuh saat matahari terbenam di hari Rabu ketiga setiap bulan ganjil), Lepi telah menjadi rumah bagi koleksi buku Pak Ruminan selama bertahun-tahun: mulai dari ensiklopedia jamur berpendar hingga novel roman picisan antar spesies lumut kerak. Sekarang, Lepi tampak... lesu. Rak-raknya yang biasanya lurus sempurna terlihat sedikit melengkung ke bawah, seolah-olah sedang menghela napas panjang. Pernisnya yang mengkilap tampak kusam, seperti orang kurang tidur. Dan suara dengkuran itu terus berlanjut, diselingi oleh bunyi 'kriet' lembut yang sangat mirip dengan orang yang sedang meregangkan badan setelah tidur siang yang terlalu lama.
+
+"Lepi? Kau baik-baik saja?" tanya Pak Ruminan, merasa konyol berbicara pada perabot. Tidak ada jawaban, tentu saja, kecuali sebuah 'krieeet' yang lebih panjang dan dengkuran yang sedikit lebih keras, seolah Lepi baru saja membalikkan badan dalam tidurnya.
+
+Yang lebih aneh, Pak Ruminan mulai merasakan kantuk yang luar biasa setiap kali ia berada di dekat Lepi. Ini bukan kantuk biasa setelah makan siang lontong sayur porsi jumbo. Ini adalah gelombang kantuk yang pekat dan tak tertahankan, seolah-olah atmosfer di sekitar lemari buku itu dipenuhi dengan partikel-partikel tidur mikroskopis. Ia mendapati dirinya menguap lebar-lebar tanpa bisa ditahan, air mata menggenang di sudut matanya, sementara otaknya terasa seperti terendam dalam puding karamel hangat. Ia mencoba membaca salah satu buku dari Lepi, "Panduan Praktis Beternak Ubur-ubur Darat", tetapi huruf-hurufnya tampak bergoyang lembut dan paragraf pertama membuatnya terlelap seketika di kursi bacanya, terbangun satu jam kemudian dengan bekas air liur di pipi dan kebingungan samar tentang mengapa ubur-ubur butuh kandang.
+
+## Wabah Menguap dan Kucing Oranye yang Misterius
+
+Fenomena ini tidak terbatas pada Pak Ruminan. Tukang pos yang datang mengantar paket berisi perangko berbentuk lobak langka, menguap begitu hebat saat berdiri di ambang pintu ruang tengah hingga topinya terlepas. Tetangga sebelah, Bu Lilis, yang mampir untuk meminjam gula (dan mengomentari koleksi perangko Pak Ruminan yang "agak eksentrik"), tertidur pulas di sofa setelah dua menit mengobrol di dekat Lepi, hanya terbangun oleh suara dengkuran Lepi yang tiba-tiba berubah nada menjadi lebih sopran. Glibberdorf mulai berbisik tentang "Zona Kantuk Ruminan".
+
+Satu-satunya makhluk yang tampaknya kebal terhadap aura soporifik Lepi adalah seekor kucing oranye liar yang sering nongkrong di jendela dapur Pak Ruminan. Kucing Oranye Tanpa Nama (KOTN), begitu Pak Ruminan menyebutnya dalam hati, hanya akan duduk diam, menjilati bulunya dengan khidmat, dan menatap Lepi dengan ekspresi yang sulit diartikan—campuran antara kebosanan dan geli yang samar. Ketika gelombang kantuk terkuat melanda ruangan, KOTN hanya akan mengedipkan matanya perlahan, seolah berkata, "Oh, ini lagi? Membosankan." Pernah sekali Pak Ruminan melihat KOTN dengan santai menepis sesuatu yang tak terlihat di udara, tepat di jalur antara dirinya dan Lepi, seolah mengusir lalat khayalan—atau mungkin gelombang kantuk itu sendiri.
+
+Pak Ruminan mencoba solusi-solusi logis. Ia mengolesi engsel Lepi dengan minyak pelumas paling mahal (yang beraroma lavender dan konon bisa menenangkan perabot yang gelisah). Ia mengatur ulang buku-bukunya berdasarkan warna, lalu berdasarkan abjad penulis, lalu berdasarkan tingkat kebosanan subjektif. Ia bahkan mencoba memutar musik mars yang membangkitkan semangat di dekat Lepi. Hasilnya? Lepi hanya mendengkur lebih keras, raknya melorot lebih jauh, dan musik mars itu terdengar melambat secara aneh, temponya menjadi seperti lagu pengantar tidur yang dimainkan oleh orkestra yang sangat, sangat lelah. Buku-buku di dalamnya pun mulai menunjukkan gejala aneh: halaman-halaman "Sejarah Singkat Waktu Luang" mulai membalik sendiri dengan kecepatan glasial, dan ilustrasi dalam "Atlas Hewan-Hewan Mustahil" tampak mengedipkan mata sesekali.
+
+## Konsultasi dengan Sang Ahli Chronosomnolinguistik
+
+Merasa putus asa, Pak Ruminan memutuskan untuk mencari bantuan profesional. Bukan sembarang profesional, tentu saja. Ia menghubungi Dr. Floopy Doppenheimer, satu-satunya praktisi Chronosomnolinguistik (studi tentang fenomena bicara-dalam-tidur yang berhubungan dengan anomali waktu) di Glibberdorf, yang reputasinya sama eksentriknya dengan bidang keilmuannya.
+
+Dr. Doppenheimer tiba dengan mengenakan jas lab berwarna ungu terong, kacamata berlensa tebal yang satu lensanya berbentuk bulat dan satu lagi berbentuk segi enam, dan membawa tas kulit yang mengeluarkan bunyi 'tik-tok' lembut. Ia mengamati Lepi dengan saksama, mengetuk-ngetuk kayunya, mengendus-endus udaranya, dan sesekali bergumam, "Hmm, menarik... frekuensi resonansi kayunya menunjukkan siklus REM yang tidak biasa untuk spesies *Mahoganus Crepusculum*."
+
+Setelah pemeriksaan yang memakan waktu hampir dua jam (di mana Pak Ruminan tertidur tiga kali dan Dr. Doppenheimer tampak semakin bersemangat setiap kali Pak Ruminan menguap), sang doktor memberikan diagnosisnya.
+
+"Pak Ruminan," katanya dengan nada serius namun matanya berbinar geli, "Lemari Pustaka Wijaya Kusuma Anda, atau Lepi, menderita kondisi langka yang kami sebut *Syndrom Rak Buku Mengantuk Kronis* atau SRBMK. Ini terjadi ketika matriks selulosa dalam kayu mengalami kejenuhan kuantum temporal, menyebabkannya masuk ke dalam keadaan semi-sadar yang didominasi oleh dorongan primordial untuk... yah, tidur siang."
+
+Pak Ruminan hanya bisa melongo. "Kejenuhan... kuantum... temporal?"
+
+"Tepat!" seru Dr. Doppenheimer, menepuk Lepi dengan lembut (yang merespons dengan dengkuran puas). "Pikirkan saja seperti ini: Lepi telah menyerap begitu banyak cerita, begitu banyak kata-kata, begitu banyak konsep tidur dan mimpi dari buku-buku yang disimpannya, sehingga ia sendiri mulai... bermimpi. Dan karena ia adalah objek fisik yang terikat pada realitas kita, mimpinya... atau lebih tepatnya, rasa kantuknya... memancar keluar, memengaruhi medan morfogenetik lokal."
+
+"Jadi... Lepi menularkan rasa ngantuk?" tanya Pak Ruminan, mencoba menyederhanakannya.
+
+"Secara sederhana, ya! Tapi ini lebih kompleks! Ini melibatkan lengkungan ruang-waktu mikro, osilasi partikel sub-atomik rasa lelah, dan kemungkinan adanya dialog bawah sadar antara lemari buku dan konsep tidur itu sendiri!" jelas Dr. Doppenheimer dengan antusias.
+
+## Terapi Absurd dan Efek Samping yang Lebih Aneh
+
+Dr. Doppenheimer kemudian meresepkan serangkaian perawatan yang sangat tidak konvensional. Pertama, Pak Ruminan harus membacakan Lepi sebuah buku cerita pengantar tidur setiap malam, tetapi dibaca *terbalik*, dari kata terakhir ke kata pertama. "Ini akan membingungkan impuls tidurnya pada tingkat semantik," jelas sang doktor. Kedua, ia harus memoles Lepi dua kali sehari dengan semir kayu khusus yang dicampur dengan bubuk kopi Glibberdorfian Super-Potent (yang terkenal bisa membuat tupai berlari mundur). Ketiga, ia disarankan untuk sesekali memainkan suara jam weker yang sangat keras secara tiba-tiba di dekat Lepi, "untuk mengganggu siklus tidurnya."
+
+Pak Ruminan, meskipun ragu, mencoba semua terapi itu. Membaca buku "Petualangan Kepik Pemberani" secara terbalik ternyata sangat sulit dan membuatnya pusing, tetapi Lepi tampak merespons dengan getaran halus, seolah sedang mencerna kalimat-kalimat aneh itu. Memoles Lepi dengan semir berkafein membuat kayu Mahoni Senja itu berkilauan dengan energi yang gelisah, dan untuk sesaat, dengkurannya berhenti, digantikan oleh bunyi 'kriet-kriet' cepat seperti orang yang terlalu banyak minum kopi. Namun, efeknya hanya sementara. Segera setelahnya, Lepi tampak lebih mengantuk dari sebelumnya, seolah mengalami *caffeine crash*.
+
+Efek samping dari terapi ini jauh lebih aneh dari yang diharapkan. Buku-buku di dalam Lepi mulai benar-benar *bermimpi*. Pak Ruminan bersumpah mendengar suara bisikan-bisikan samar keluar dari buku "Kamus Sinonim Antonim", seolah kata-kata sedang berdebat dalam tidur mereka. Novel detektif "Misteri Kaus Kaki Hilang" mulai mengeluarkan suara ketukan morse halus di malam hari. Yang paling mengganggu, waktu di sekitar Lepi mulai melambat secara nyata. Pak Ruminan menyadari bahwa jam dinding di ruang tengah berjalan lima menit lebih lambat setiap jam dibandingkan jam di dapur. Menyeduh teh di dekat Lepi terasa memakan waktu selamanya, air mendidih dengan keengganan yang dramatis. KOTN, tentu saja, tampak tidak terpengaruh oleh distorsi waktu ini, ia masih bisa menangkap lalat dengan kecepatan kilat bahkan ketika lalat itu tampak bergerak dalam gerakan lambat di dekat Lepi.
+
+## Kuapan Kolosal dan Epifani Komersial
+
+Puncaknya terjadi pada suatu Kamis sore yang mendung. Pak Ruminan sedang mencoba memainkan suara alarm paling memekakkan telinga yang bisa ia temukan (kombinasi klakson kapal feri dan teriakan burung camar yang marah) tepat di sebelah Lepi. Alih-alih terkejut, Lepi merespons dengan cara yang tak terduga.
+
+Kayunya bergetar hebat. Rak-raknya melengkung ke bawah begitu rendah hingga hampir menyentuh rak di bawahnya. Kemudian, dengan suara 'WHOOOOOSH' yang dalam dan beresonansi, Lepi seolah-olah *menguap*. Ini bukan kuapan biasa. Ini adalah kuapan kolosal, sebuah pelepasan energi kantuk yang masif. Gelombang tak terlihat menyebar dari Lepi, menyapu seluruh ruang tengah, keluar melalui jendela, dan menyelimuti Glibberdorf.
+
+Selama sekitar tiga puluh detik, waktu di seluruh kota seolah berhenti. Orang-orang di jalan membeku di tengah langkah. Mobil-mobil berhenti melaju, mesinnya mendengkur lembut. Merpati-merpati yang terkenal tepat waktu itu tertidur di udara, melayang sesaat sebelum jatuh dengan lembut ke trotoar yang lengket (untungnya, mereka mendarat dengan aman). Di kantor walikota, rapat anggaran yang membosankan tiba-tiba hening total, semua anggota dewan tertidur serempak dengan mulut sedikit terbuka. Itu adalah 'tidur siang mikro' kolektif yang paling sinkron dalam sejarah Glibberdorf.
+
+Kemudian, secepat dimulai, efeknya menghilang. Orang-orang melanjutkan langkah mereka, sedikit bingung mengapa mereka tiba-tiba merasa begitu segar. Mobil-mobil kembali melaju. Merpati-merpati bangun, membersihkan diri, dan memeriksa jam saku kecil mereka dengan cemas. Di ruang tengah Pak Ruminan, Lepi tampak sangat lega. Rak-raknya kembali ke posisi normal, kayunya bersinar sehat, dan dengkurannya hilang, digantikan oleh keheningan yang damai.
+
+Pak Ruminan menatap Lepi, lalu ke luar jendela ke arah kota yang baru saja terbangun dari tidur siangnya yang aneh. Ia melihat KOTN di jendela, yang baru saja selesai menjilati cakarnya dan menatapnya dengan ekspresi yang bisa diartikan sebagai "Sudah kubilang."
+
+Sebuah ide cemerlang, atau mungkin hanya absurd, muncul di benak Pak Ruminan. Jika ia tidak bisa menyembuhkan Lepi, mungkin ia bisa... menerimanya? Bahkan memanfaatkannya?
+
+Minggu berikutnya, sebuah papan kecil muncul di depan rumah Pak Ruminan: "Rasakan Sensasi Unik: Tidur Siang Instan di Zona Kantuk Lemari Pustaka Wijaya Kusuma! Tarif Terjangkau. Dijamin Menguap atau Uang Kembali (Sebagian)."
+
+Anehnya, atau mungkin tidak terlalu aneh untuk Glibberdorf, atraksi itu menjadi populer. Turis dan penduduk lokal yang stres berbondong-bondong datang untuk merasakan efek menenangkan (dan sedikit mendistorsi waktu) dari Lepi. Mereka akan duduk di kursi yang disediakan, menguap lebar-lebar, dan menikmati beberapa menit ketenangan absolut sebelum kembali ke dunia luar yang lengket dan penuh merpati tepat waktu. Pak Ruminan menggunakan pendapatan barunya untuk memperluas koleksi perangko berbentuk sayurannya (ia baru saja mendapatkan perangko langka berbentuk kembang kol ungu).
+
+Lepi sendiri tampak puas dengan peran barunya. Ia tidak lagi mendengkur keras atau melorot secara dramatis, hanya sesekali mengeluarkan kuapan kayu yang lembut dan sopan, cukup untuk membuat pengunjung tersenyum dan merasa rileks. Dr. Doppenheimer sesekali mampir untuk "memantau fluktuasi chronosomnolinguistik"-nya, meskipun ia lebih sering terlihat tertidur pulas di salah satu kursi pengunjung. Dan KOTN? Ia masih duduk di jendela, mengamati semuanya dengan tatapan oranye yang tak terbaca, mungkin berpikir bahwa manusia dan perabot mereka benar-benar makhluk yang paling aneh.
+
+---
+**Illustration:** "A slightly anthropomorphic, sleepy-looking wooden bookshelf (Lepi) stands in a cozy living room. Its shelves are slightly sagging downwards as if tired. Subtle yawn-like energy waves ripple outwards from it. In front of it, a man (Pak Ruminan) wearing spectacles is demonstrating the bookshelf's sleep-inducing effect to a small group of amused tourists, who are all caught mid-yawn with wide-open mouths. Nearby, an unimpressed orange cat (KOTN) sits on a windowsill, casually batting away one of the invisible sleepy energy waves with its paw. The room's clock on the wall shows distorted, wavy numbers, indicating time dilation."

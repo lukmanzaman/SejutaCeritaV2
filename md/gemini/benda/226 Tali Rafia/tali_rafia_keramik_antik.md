@@ -1,0 +1,45 @@
+# Musibah Benang Plastik di Istana Porselen
+
+## Hari yang Seharusnya Sempurna, Tapi Tentu Saja Tidak
+
+Museum Benda Pecah Belah Terhormat (yang entah bagaimana disingkat menjadi MBPBT, sebuah akronim yang terdengar seperti suara orang tersedak biskuit kering) sedang bersiap untuk malam terbesar dalam sejarahnya yang, harus diakui, tidak terlalu gemilang. Pameran bertajuk "Dinasti Dengklek: Keramik yang Secara Ajaib Lolos dari Kecerobohan Zaman" akan segera dibuka. Bintang utamanya adalah Guci Naga Melilit Edisi Kelima dari Kiri, sebuah artefak yang nilainya, menurut brosur museum yang dicetak di atas kertas terlalu mengkilap, setara dengan anggaran tahunan sebuah negara kecil yang tidak beruntung dalam geografi maupun diplomasi.
+
+Kepala Kurator, Agnes Pifflewick, seorang wanita yang tampaknya ditenun dari serat kecemasan murni dan sedikit tweed, mondar-mandir seperti atom yang baru saja diberi tahu bahwa hukum fisika hanyalah saran. "Semuanya harus sempurna!" desisnya kepada siapa saja yang cukup malang berada dalam radius dengarnya, yang mencakup patung perunggu pendiri museum yang tampak bosan secara permanen. "Terutama pengikatnya!"
+
+Ah, pengikatnya. Di sinilah letak ironi kosmik yang begitu disukai oleh alam semesta ketika sedang iseng. Guci bernilai triliunan rupiah (atau setidaknya begitulah rumor yang sengaja disebarkan bagian humas museum) diamankan di dalam etalase kaca anti-peluru setebal pintu bunker dengan menggunakan... seutas tali rafia. Bukan sembarang tali rafia, tentu saja. Ini adalah *Tali Rafia Spesifikasi Tinggi™*, varian Ungu Lavender Pudar, yang konon memiliki kekuatan tarik setara jaring laba-laba yang dibesarkan dengan steroid dan diet protein tinggi. Mengapa tali rafia? Agnes pernah menjelaskan dalam rapat dewan yang panjang dan menyakitkan bahwa metode ini "menghormati kesederhanaan estetika Timur sambil memenuhi standar keamanan ISO 9001:subsection Z, paragraf tiga-belas-titik-empat-alfa." Kebanyakan anggota dewan hanya mengangguk agar rapat cepat selesai dan mereka bisa kembali ke kopi dan kue kering.
+
+## Sebuah Kekacauan Berwarna Ungu Lavender
+
+Malam pembukaan tiba. Udara dipenuhi aroma parfum mahal yang samar-samar berbau seperti uang lama dan keputusasaan kelas atas. Para tamu penting – politisi yang mencoba terlihat berbudaya, sosialita yang matanya bersinar lebih terang dari perhiasan mereka, dan beberapa akademisi yang tampak tersesat – berkerumun di sekitar canapé yang lebih kecil dari perangko.
+
+Tiba-tiba, sirene meraung. Bukan sirene mobil polisi atau ambulans yang biasa menghiasi simfoni kota, tapi alarm internal museum yang melengking dengan nada panik tinggi yang biasanya hanya bisa dicapai oleh penyanyi opera yang baru saja melihat tikus di ruang gantinya.
+
+Agnes Pifflewick memekik dengan frekuensi yang hanya bisa didengar oleh kelelawar dan anjing pudel yang sangat sensitif, lalu berlari menuju pusat kekacauan – etalase Guci Naga Melilit. Kerumunan menahan napas kolektif yang cukup untuk mengempiskan balon udara kecil. Guci itu... masih ada. Utuh. Tidak tersentuh. Tapi sesuatu yang krusial hilang. Tali Rafia Spesifikasi Tinggi™ warna Ungu Lavender Pudar itu lenyap tanpa jejak.
+
+Kepala Keamanan, Mayor (Purn.) Brongkos Adiwijaya, seorang pria yang kumisnya memiliki medan gravitasinya sendiri dan seragamnya lebih kaku dari prinsip hidupnya, segera mengambil alih komando. "Kunci pintunya!" perintahnya, meskipun semua pintu memang sudah dikunci. "Tidak ada yang keluar! Ini adalah TKP!" ia mengumumkan dengan suara yang bisa memecahkan kaca (yang ironis, mengingat lokasinya). Investigasi dimulai dengan semangat membabi buta yang biasanya dicadangkan untuk mencari remote TV yang hilang.
+
+## Di Antara Teori dan Tempat Sampah
+
+Mayor Brongkos mewawancarai setiap orang, dari duta besar negara antah berantah hingga petugas katering yang dicurigai karena membawa nampan terlalu cepat. CCTV, dalam tradisi agung semua sistem keamanan di saat genting, memutuskan untuk mengambil cuti malam itu, menampilkan layar statis yang artistik namun sama sekali tidak membantu. Satu-satunya saksi mata, seorang wanita tua dengan kacamata setebal dasar botol soda, bersumpah melihat "kilatan ungu lavender yang bergerak cepat seperti hantu penagih utang."
+
+Di tengah kekacauan, Reginald "Reg" Splinter, petugas kebersihan museum yang memiliki aura seseorang yang tahu lebih banyak daripada yang seharusnya diketahui petugas kebersihan, mendekati Mayor Brongkos. "Ini pasti ulah mereka, Mayor," bisik Reg, matanya bersinar dengan keyakinan fanatik.
+"Ulah siapa, Splinter?" tanya Mayor Brongkos, kesabarannya menipis secepat es krim di bawah terik matahari khatulistiwa.
+"Sindikat Kolektor Rafia Radikal!" jawab Reg. "Mereka percaya tali rafia ungu lavender adalah artefak suci, kunci untuk membuka gerbang menuju Dimensi Karung Goni!"
+Mayor Brongkos hanya mendengus, menganggapnya sebagai efek samping menghirup terlalu banyak cairan pembersih lantai. Agnes Pifflewick, sementara itu, tampak di ambang transformasi menjadi genangan air mata dan penyesalan.
+
+Investigasi berputar-putar tanpa hasil seperti politisi yang menghindari pertanyaan langsung. Sampai Reg Splinter, saat menjalankan tugas mulianya mengosongkan tempat sampah di lorong belakang (sebuah area yang sama glamornya dengan bagian bawah kulkas), menemukan sesuatu yang ganjil. Terselip di antara kulit pisang dan brosur museum yang dibuang, adalah segulung kecil tali rafia Ungu Lavender Pudar yang familier. Bukan hanya itu, tali itu ditemukan tepat di bawah lubang ventilasi kecil yang menuju ke ruang penyimpanan arsip. Dan di salah satu ujungnya, ada bekas gigitan kecil yang rapi.
+
+## Kebenaran yang Menggerogoti
+
+Reg, dengan perasaan campur aduk antara kemenangan "Sudah Kubilang" dan kebingungan, membawa temuannya ke Mayor Brongkos. Awalnya, Mayor menganggapnya sampah biasa. Tapi Reg bersikeras. "Ini bukan dicuri, Mayor. Ini dibuang! Dan lihat bekas gigitannya!"
+
+Setelah perdebatan sengit yang melibatkan banyak gestur tangan dan penggunaan kata "logika" secara berlebihan, seorang ahli pengendalian hama dipanggil – seorang pria bernama Budi Tikusnawan yang memiliki hubungan simbiosis aneh dengan hewan pengerat. Setelah penyelidikan singkat di sistem ventilasi yang melibatkan endoskop dan umpan keju berkualitas tinggi, Budi mengumumkan diagnosisnya.
+
+Museum MBPBT ternyata menjadi rumah bagi koloni tikus yang sangat khusus. Bukan tikus biasa, tapi varian *Rattus Purpurophilus*, hasil mutasi genetik langka (atau mungkin hanya karena mereka terlalu sering minum air dari ember pel ungu Reg) yang membuat mereka memiliki ketertarikan visual yang tak dapat dijelaskan terhadap warna ungu lavender. Seekor individu yang sangat cerdas dan berjiwa petualang dari koloni ini, yang kemudian secara tidak resmi dijuluki "Si Ungu", telah menemukan celah mikroskopis di etalase Guci Naga Melilit. Tertarik oleh warna tali rafia yang memikat, Si Ungu masuk, menggerogoti tali itu hingga putus (karena rasanya mungkin seperti permen karet rasa lavender bagi tikus, siapa tahu?), dan membawanya kembali ke sarangnya melalui sistem ventilasi sebagai trofi atau bahan bangunan. Alarm berbunyi bukan karena tali hilang, tapi karena sensor gerakan super sensitif mendeteksi pergeseran sepersekian milimeter Guci setelah talinya putus, ditambah dengan gerakan cepat Si Ungu saat melarikan diri.
+
+Seluruh kepanikan, teori konspirasi tentang sindikat rafia antar dimensi, kecurigaan terhadap tamu-tamu terhormat, dan hampir pingsannya Agnes Pifflewick, semuanya disebabkan oleh seekor tikus dengan preferensi warna yang sangat spesifik dan obsesi terhadap plastik murah. Guci bernilai triliunan itu hanya menjadi penonton bisu dalam drama absurd yang dipicu oleh seutas tali rafia dan selera seekor pengerat.
+
+Pameran akhirnya dibuka keesokan harinya, meskipun dengan sedikit penundaan dan tali rafia pengganti berwarna Hijau Lumpur Selokan (warna yang terbukti secara ilmiah tidak menarik bagi *Rattus Purpurophilus*). Agnes Pifflewick kini memiliki kedutan mata permanen yang berdenyut setiap kali melihat warna ungu. Mayor Brongkos sedang menyusun proposal anggaran untuk membeli sistem keamanan anti-tikus berlapis laser. Dan Reg Splinter? Dia diam-diam mulai menyimpan sampel berbagai warna tali rafia di lokernya, bertanya-tanya warna apa lagi yang mungkin disukai oleh teman-teman kecilnya di ventilasi. Mungkin merah muda flamingo? Atau biru telur asin? Penelitian harus dilanjutkan. Demi ilmu pengetahuan. Dan kebersihan.
+
+---
+**Illustration:** "A comical scene inside a brightly lit museum display case. A priceless, ornate ancient ceramic vase looks on with cartoonish worry as a tiny mouse wearing a ridiculously small purple bow tie gnaws intently on a piece of bright purple raffia string tied around the vase's base. Outside the case, a frantic, tweed-clad female curator clutches her head in despair, while a portly security guard with an enormous mustache scratches his head in confusion. The background shows blurred figures of fancy party guests."

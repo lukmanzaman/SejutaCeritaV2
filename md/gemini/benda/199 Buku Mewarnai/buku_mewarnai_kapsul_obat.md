@@ -1,0 +1,38 @@
+# Pil Warna Pereda Gundah
+
+## Sebuah Inovasi Korporat yang Meragukan
+
+Budi Santoso menatap paket di mejanya dengan ekspresi yang biasanya ia simpan untuk tagihan pajak atau undangan reuni SMA. Paket itu ramping, berwarna krem menenangkan, dan dihiasi logo perusahaan tempatnya bekerja: Sentosa Emosi Mandiri Sejahtera Tbk. (SEMS), sebuah nama yang terdengar seperti diciptakan oleh komite yang terlalu banyak minum kopi luwak dan membaca buku motivasi murahan. Di atas logo, tercetak tulisan berkilauan: "Kit Harmonisasi Suasana Hati KolorFit™ - Solusi Sinergis Kesejahteraan Emosional Anda!"
+
+Budi mendesah. Ini adalah program wajib terbaru dari divisi Sumber Daya Manusia, atau seperti yang mereka sebut sekarang, "Departemen Pengembangan Potensi Insani & Kebahagiaan Holistik". Memo yang menyertainya menjelaskan bahwa KolorFit™ adalah terobosan revolusioner dalam manajemen stres, menggabungkan "kearifan kuno terapi warna dengan farmakologi presisi abad ke-21". Budi curiga ini lebih berkaitan dengan fakta bahwa anggaran departemen tersebut harus dihabiskan sebelum akhir tahun fiskal.
+
+Isi paket tersebut terdiri dari dua item utama: sebuah buku mewarnai dengan pola-pola geometris yang rumit dan membingungkan berjudul "Buku Peta Emosi Personal Anda", dan sebuah botol plastik berisi kapsul-kapsul berwarna-warni cerah, diberi label "Kapsul Nuansa™ - Spektrum Perasaan Terkurasi".
+
+Instruksinya, yang tercetak di selembar kertas glossy setebal kartu kredit, tampak sederhana sekaligus membingungkan. "Langkah 1: Identifikasi zona emosional pada Peta Emosi Anda yang membutuhkan harmonisasi (lihat Lampiran B, sub-bagian 3, paragraf 7). Langkah 2: Pilih Kapsul Nuansa™ yang sesuai dengan spektrum warna terapeutik yang direkomendasikan (konsultasikan Tabel Korelasi Nuansa di halaman 5 manual pengguna daring). Langkah 3: Telan satu (1) Kapsul Nuansa™. Langkah 4: Fokuskan intensi positif Anda pada zona Peta Emosi yang relevan selama 15 menit. Biarkan proses pewarnaan internal terjadi. Jangan gunakan krayon. Atau spidol. Atau cat air. Serius, jangan."
+
+Budi mengerutkan kening. Pewarnaan internal? Apakah ini berarti dia harus *membayangkan* warnanya? Atau apakah kapsul itu... entahlah, melepaskan semacam zat pewarna psikoaktif ke dalam aliran darahnya yang kemudian secara ajaib mewarnai bagian buku yang tepat? Manual pengguna daring, yang membutuhkan tiga lapisan login keamanan dan persetujuan syarat ketentuan sepanjang 17 halaman, tidak banyak membantu. Manual itu penuh dengan jargon seperti "resonansi kromatik bio-feedback" dan "optimalisasi matriks afektif".
+
+## Eksperimen dengan Spektrum Perasaan
+
+Merasa tak punya pilihan lain – memo itu dengan jelas menyatakan partisipasi "sangat dianjurkan", yang dalam bahasa korporat berarti "lakukan atau cari pekerjaan lain" – Budi memutuskan untuk memulai. Zona pertama di bukunya diberi label "Kecemasan Proyeksi Senin Pagi". Tabel Korelasi Nuansa menyarankan warna "Biru Tenang Laut Dalam yang Sedikit Berombak". Dia menemukan kapsul biru tua di botolnya. Kapsul itu berbau samar seperti lavender dan kapur barus.
+
+Dengan perasaan absurd yang mendalam, Budi menelan kapsul itu dengan segelas air keran kantor yang rasanya seperti kaporit encer. Lalu, ia duduk tegak, menatap pola spiral rumit di halaman pertama bukunya, dan mencoba memfokuskan "intensi positif". Ini sulit, karena intensi utamanya saat itu adalah pulang ke rumah dan menonton ulang serial detektif Skandinavia.
+
+Lima belas menit berlalu. Tidak terjadi apa-apa. Bukunya masih hitam putih. Budi merasa sedikit pusing, dan ada rasa aneh seperti baru saja menjilat baterai 9 volt di bagian belakang tenggorokannya. Namun, saat ia melihat kembali ke buku itu, ia terkesiap. Pola spiral yang tadi hitam putih kini... berwarna biru tua. Bukan sembarang biru, tapi biru yang kaya dan dalam, persis seperti deskripsi "Biru Tenang Laut Dalam yang Sedikit Berombak". Entah bagaimana, kapsul itu telah... mewarnai bukunya dari dalam ke luar? Atau mungkin dari *dalamnya* ke luar? Budi tidak yakin mana yang lebih mengganggu.
+
+Selama beberapa hari berikutnya, Budi melanjutkan ritual aneh ini. Dia menelan "Hijau Optimisme Hati-hati" untuk zona "Ketidakpastian Anggaran Kuartal Berikutnya", "Kuning Ceria Meski Lembur" untuk bagian "Revisi Laporan Tak Berujung", dan bahkan "Merah Muda Harapan Semu" untuk area "Potensi Kenaikan Gaji Tahun Depan". Setiap kapsul menghasilkan warna yang sesuai di buku, dan serangkaian efek samping ringan yang aneh. Kapsul hijau membuatnya bersenandung tanpa sadar lagu-lagu pop era 90-an. Kapsul kuning membuatnya melihat lingkaran cahaya samar di sekitar lampu neon kantor. Kapsul merah muda membuatnya memiliki keinginan kuat untuk makan biskuit jahe, makanan yang sebenarnya tidak ia sukai.
+
+## Sebuah Catatan Kaki yang Mengungkap Segalanya
+
+Budi mulai curiga ada yang tidak beres. Selain warna-warna yang muncul secara ajaib dan efek samping yang aneh, tidak ada perubahan nyata pada tingkat stresnya. Malah, keharusan menelan kapsul misterius dan menatap pola geometris setiap hari justru menambah lapisan kecemasan baru dalam hidupnya.
+
+Saat mengerjakan zona terakhir, "Kepasrahan Eksistensial Menjelang Akhir Pekan" (warna yang disarankan: "Abu-abu Netral Tanpa Opini"), Budi secara tidak sengaja menyenggol botol Kapsul Nuansa™. Botol itu terguling, dan sebuah stiker kecil yang tersembunyi di bagian bawahnya terkelupas sebagian. Di bawah stiker itu, tercetak tulisan super kecil, jenis tulisan yang biasanya berisi peringatan mengerikan atau penafian hukum.
+
+Budi menyipitkan mata. Tulisannya berbunyi: *"Bahan aktif utama: Plasebo Murni (98%), Pewarna Indikator Subdermal Sementara (1.5%), Agen Pelacak Kepatuhan Berbasis Mikronutrien (0.5%). Efek pewarnaan buku dihasilkan oleh reaksi kimia antara pelacak kepatuhan dalam keringat ujung jari dan kertas reagen khusus buku. Hasil 'diagnostik emosional' dihasilkan secara acak oleh algoritma berdasarkan kecepatan penyelesaian. Terima kasih atas partisipasi Anda dalam studi kepatuhan karyawan SEMS."*
+
+Budi terdiam. Jadi, tidak ada sihir, tidak ada farmakologi presisi, tidak ada resonansi kromatik. Hanya plasebo, pewarna murahan yang bereaksi dengan keringatnya saat ia (secara naluriah) menyentuh halaman setelah menelan pil, dan pelacak untuk memastikan dia benar-benar menelan kapsulnya. Seluruh program "kesejahteraan emosional" ini hanyalah cara yang sangat rumit dan absurd untuk memantau apakah karyawan mengikuti instruksi, sekonyol apapun instruksi itu.
+
+Dia melihat buku mewarnainya yang kini penuh warna. Sebuah "mahakarya" kepatuhan buta. Dia tertawa, tawa kering tanpa humor. Setidaknya, "Abu-abu Netral Tanpa Opini" terasa sangat pas sekarang. Dia menutup buku itu, memasukkannya kembali ke dalam paket krem, bersama botol kapsul yang hampir kosong. Dia akan menyerahkannya besok ke Departemen Pengembangan Potensi Insani & Kebahagiaan Holistik, mungkin dengan senyum yang sama netral dan tanpa opininya seperti warna terakhir yang ia "internalisasi". Mungkin dia bahkan akan meminta biskuit jahe. Hanya untuk membuat mereka bingung.
+
+---
+**Illustration:** "A slightly stressed office worker in a drab, beige cubicle staring bewilderedly at a geometrically complex coloring book page that is magically filling with a deep blue color, while he holds a single, glowing blue capsule pill. On the desk, an empty water glass and an official-looking bottle labeled 'Nuansa™' with fine print visible on a peeling label."

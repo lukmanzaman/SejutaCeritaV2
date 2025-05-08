@@ -1,0 +1,44 @@
+# Simfoni Saluran Pembuangan Agnes Periwinkle
+
+## Penemuan yang Agak Lembap
+
+Agnes Periwinkle menjalani masa pensiunnya dengan ketenangan yang dipelajari dari bertahun-tahun bekerja sebagai pustakawan di bagian arsip dokumen pemerintah yang sangat, sangat tidak penting. Hari-harinya diisi dengan merajut penutup teko yang tidak dibutuhkan siapa pun, menonton ulang serial detektif televisi tahun 70-an, dan sesekali mengomel pada tanaman hiasnya. Kehidupan berjalan stabil seperti jadwal kereta api yang selalu terlambat persis lima menit. Sampai suatu sore yang lembap, ketika mencoba memperbaiki keran taman yang bocor (sebuah usaha yang ditakdirkan gagal sejak awal, mengingat sejarahnya dengan perpipaan), ia menemukan sebuah pipa PVC pendek sisa proyek renovasi kamar mandi tahun lalu yang berakhir dengan bencana kecil dan tagihan tukang ledeng yang besar.
+
+Pipa itu, berwarna abu-abu pudar yang membosankan, memiliki panjang persis 47.3 sentimeter dan diameter internal 5.8 sentimeter – detail yang tidak penting bagi siapa pun kecuali, ternyata, bagi ekosistem hewan pengerat lokal. Iseng, mungkin karena bosan atau efek menghirup terlalu banyak uap pupuk kompos, Agnes meniup salah satu ujung pipa itu. Tidak ada suara terompet surgawi, hanya embusan udara yang agak menyedihkan. Namun, beberapa detik kemudian, seekor tikus got gemuk dengan kumis berkedut curiga muncul dari bawah semak azalea, menatap Agnes seolah-olah wanita tua itu baru saja mengutip bait pertama puisi epik tikus yang telah lama hilang.
+
+Agnes, yang rasa ingin tahunya sedikit lebih besar dari ketakutannya pada penyakit pes, meniup lagi. Kali ini, dia mencoba nada yang berbeda, lebih bergetar. Tikus itu mencicit, bukan cicitan panik biasa, tapi serangkaian bunyi klik dan decit bernada tinggi yang terdengar… terstruktur? Hampir seperti sebuah pertanyaan. Selama beberapa minggu berikutnya, dengan metode coba-coba yang melibatkan berbagai teknik embusan dan desisan ke dalam pipa PVC, Agnes mulai memahami. Bukan bahasa Inggris, tentu saja. Bukan juga bahasa isyarat tikus yang rumit. Tapi semacam… pemahaman intuitif. Dia bisa menangkap esensi keluhan, kepuasan, atau peringatan bahaya dari decitan yang dimodulasi oleh akustik unik pipa PVC abu-abu itu. Dia telah, tanpa sengaja, menemukan Rosetta Stone untuk bahasa *Rattus norvegicus* varian selokan kota.
+
+## Politik Pengerat dan Birokrasi Perpipaan
+
+Komunikator barunya, yang memperkenalkan diri (melalui serangkaian decitan bernada tinggi yang diterjemahkan Agnes sebagai sesuatu yang mirip dengan "Reginald Si Gigi Runcing, pemimpin Klan Selokan Ketiga Belas, sektor Utara"), ternyata adalah sumber informasi yang luar biasa, sekaligus pengeluh kelas kakap. Agnes belajar tentang perebutan kekuasaan antar klan tikus (“Klan Gorong-gorong Barat itu barbar tak berbudaya!” decit Reginald suatu hari), kualitas remah roti dari berbagai restoran (“Hindari tempat Italia itu, saus tomatnya terlalu asam”), dan bahaya eksistensial yang ditimbulkan oleh kucing jahe milik tetangga sebelah.
+
+Namun, pengetahuan ini datang dengan konsekuensi. Reginald dan rakyatnya mulai resah tentang rumor pembangunan supermarket baru tepat di atas sebagian besar wilayah kekuasaan mereka, termasuk taman tempat pipa PVC keramat Agnes berada. "Mereka akan mengusir kita! Menggusur sejarah kita! Di mana keadilan bagi tikus pekerja keras?" keluh Reginald, yang kedengarannya sangat mirip pamflet serikat buruh.
+
+Di saat yang sama, aktivitas Agnes dengan pipa non-standarnya menarik perhatian entitas yang jauh lebih menakutkan daripada klan tikus saingan: Dewan Pengawas Pipa dan Saluran Kota (DPPSK). Seorang pria pendek berkumis tebal bernama Tuan Reginald Pumble (kebetulan nama yang sama, menyebabkan kebingungan sesaat bagi Agnes saat Reginald yang satu mengeluh tentang Reginald yang lain) muncul di depan pintunya suatu pagi, membawa clipboard dan aura ketidaksetujuan birokratis.
+
+"Nyonya Periwinkle," katanya dengan nada datar, matanya menyipit ke arah pipa PVC yang tergeletak polos di rumput. "Kami menerima laporan tentang penggunaan infrastruktur perpipaan non-regulasi di properti ini. Apakah Anda sadar bahwa pipa dengan diameter kurang dari 6 sentimeter dan panjang di bawah 50 sentimeter tidak sesuai dengan Kode Tata Kelola Saluran Air Pasal 17, Ayat 3b?"
+
+Agnes mencoba menjelaskan bahwa itu hanya pipa sisa, tapi Tuan Pumble tidak terpengaruh. "Regulasi adalah pilar peradaban, Nyonya. Tanpa standar diameter pipa yang tepat, masyarakat akan runtuh ke dalam anarki sanitasi."
+
+Seolah masalah belum cukup, Perkumpulan Ahli Zoologi Amatir Lokal (PAZAL), yang mendengar desas-desus tentang "wanita pipa penjinak tikus", mulai berkeliaran di sekitar taman, membawa jaring kupu-kupu dan niat ilmiah yang meragukan. Mereka melihat Agnes bukan sebagai komunikator antar-spesies, tetapi sebagai subjek studi yang menarik atau, lebih buruk lagi, pesaing.
+
+## Konser Kekacauan di Taman Kota
+
+Situasi memuncak pada hari Kamis yang mendung. Tuan Pumble kembali dengan surat perintah penyitaan pipa "ilegal". Anggota PAZAL bersembunyi di balik bangku taman, siap menangkap "spesimen tikus komunikatif". Dan Reginald Si Gigi Runcing, melalui pipa PVC, memberitahu Agnes bahwa para tikus siap melakukan "demonstrasi besar-besaran" menentang pembangunan supermarket dan penyitaan artefak suci mereka (pipa Agnes).
+
+Agnes terjebak. Di satu sisi, birokrasi pipa yang kaku. Di sisi lain, aktivisme tikus yang bersemangat. Di tengah-tengah, para ilmuwan amatir yang terlalu antusias. Dia menatap pipa PVC di tangannya. Pipa abu-abu sederhana yang menjadi pusat kekacauan ini. Lalu dia teringat sesuatu dari bencana renovasi kamar mandinya – tukang ledeng mengeluh tentang retakan mikro *di dalam* lapisan pipa PVC murah yang membuatnya sulit disambung dengan benar. Retakan itu!
+
+Saat Tuan Pumble mendekat dengan ekspresi kemenangan birokratis, dan PAZAL bersiap menerkam, Agnes mengangkat pipa itu ke bibirnya. Dia tidak meniup nada keluhan tikus atau pertanyaan filosofis. Dia meniup dengan sekuat tenaga, memaksa udara melalui retakan mikro yang tak terlihat itu.
+
+Hasilnya bukanlah bahasa tikus. Itu adalah suara melengking bernada sangat tinggi, seperti seribu peluit anjing ditiup bersamaan di dalam kaleng biskuit. Manusia nyaris tidak mendengarnya, tetapi bagi makhluk dengan pendengaran lebih sensitif, itu adalah serangan sonik. Anjing-anjing di seluruh lingkungan mulai melolong. Kucing-kucing berlarian panik. Dan yang terpenting, ratusan tikus, yang tadinya berkumpul di bawah tanah untuk "demonstrasi", menyembur keluar dari setiap lubang selokan di taman, berlarian liar ke segala arah dalam kebingungan total, sama sekali lupa tentang protes atau supermarket.
+
+Tuan Pumble terhuyung mundur, terkejut oleh invasi pengerat mendadak. Anggota PAZAL, alih-alih menangkap tikus, malah sibuk menghindari kaki-kaki kecil yang berlarian atau menjerit ketika seekor tikus mendarat di kepala mereka. Kekacauan absolut menguasai taman. Di tengah hiruk-pikuk itu, Agnes dengan tenang meletakkan pipa PVC itu kembali ke tanah. Dalam kebingungan, Tuan Pumble tersandung, dan kakinya yang besar mendarat tepat di atas pipa itu, menghancurkannya menjadi serpihan plastik abu-abu.
+
+## Epilog yang Tidak Terlalu Rapi
+
+Pipa itu hancur. Komunikasi terputus. Tuan Pumble, setelah pulih dari keterkejutannya dan membersihkan sepatunya, menyatakan kasus ditutup karena "barang bukti telah musnah secara tidak sengaja". PAZAL mundur dengan tangan hampa dan beberapa gigitan kecil. Proyek supermarket ditunda karena "masalah infestasi pengerat yang tak terduga".
+
+Agnes kembali ke kehidupannya yang tenang, merajut penutup teko dan menonton detektif televisi. Namun, kadang-kadang, ketika angin bertiup dengan cara tertentu melalui lubang selokan di dekat taman, dia bersumpah bisa mendengar decitan samar yang terdengar seperti keluhan abadi tentang kualitas keju dan ketidakadilan dunia. Tapi mungkin itu hanya imajinasinya. Atau mungkin tidak. Dunia, seperti yang ia pelajari, jauh lebih aneh dan jauh lebih penuh dengan percakapan daripada yang terlihat di permukaan, terutama jika Anda memiliki pipa PVC yang tepat.
+
+---
+**Illustration:** "A whimsical scene in a slightly overgrown city park. An elderly woman with kind eyes and a determined expression (Agnes Periwinkle) is seriously blowing into a short, grey PVC pipe. At the other end of the pipe, emerging from a grimy sewer grate, a crowd of cartoonish rats wearing tiny, makeshift protest signs (like 'More Cheese, Less Concrete!') are gathered, listening intently or arguing amongst themselves with dramatic gestures. In the background, a short, fussy bureaucrat in a suit (Mr. Pumble) looks horrified at the rat invasion, while another group of people in lab coats with butterfly nets (PAZAL) are comically failing to catch any rats, perhaps tripping over each other. The overall style is slightly absurd and reminiscent of British humour cartoons."

@@ -1,0 +1,42 @@
+# Kolam Tinta di Trotoar Retak
+
+## Perkenalan yang Basah dan Berwarna
+
+Barnaby Buttercup, seorang pria yang namanya terdengar seperti kombinasi tak disengaja antara kue kering dan bunga liar, memiliki dua obsesi baru dalam hidupnya. Obsesi pertama datang dalam bentuk buku mewarnai dewasa bertajuk "Ketenangan Urban: Warnai Stres Anda Pergi", yang ia temukan tergeletak dengan curiga di bangku taman seolah sengaja ditinggalkan oleh peri pelupa atau agen rahasia yang menyamar sebagai pensiunan. Buku itu penuh dengan gambar-gambar pemandangan kota yang seharusnya menenangkan: jalanan lengang saat fajar, kafe trotoar yang nyaman, dan tentu saja, trotoar-trotoar kokoh yang menjanjikan stabilitas di tengah kekacauan metropolitan.
+
+Obsesi kedua berbentuk cair dan jauh lebih tidak estetis. Itu adalah sebuah genangan. Bukan sembarang genangan, pikiran Anda. Ini adalah Genangan Abadi di depan flat mungil Barnaby. Genangan ini menentang hukum fisika dasar, meteorologi, dan akal sehat. Ia muncul suatu Selasa pagi setelah truk penyiram tanaman kota, yang dikemudikan oleh seseorang yang tampaknya percaya bahwa aspal juga butuh hidrasi intensif, melakukan manuver U-turn yang terlalu antusias. Sejak saat itu, genangan itu bertahan. Matahari terik? Genangan itu tetap ada, berkilauan menantang. Hujan deras? Ukurannya tak berubah signifikan, seolah ia memiliki standar volume pribadi yang tak bisa diganggu gugat. Para tetangga punya teori: pipa bocor (terlalu membosankan), kutukan dukun properti (agak menarik), atau portal mini menuju dimensi di mana semua tutup pulpen yang hilang berkumpul (ini teori Nyonya Glick, penghuni lantai atas yang juga yakin kucingnya bisa meramal cuaca).
+
+## Eksperimen Krayon dan Konsekuensi Akuatik
+
+Suatu sore yang muram, ketika satu-satunya hiburan adalah suara tetesan air dari keran dapur yang bocor (yang Barnaby yakini berkomunikasi dalam kode Morse tentang resep sup kacang polong), Barnaby memutuskan untuk menggabungkan kedua obsesinya. Ia membuka buku mewarnainya ke halaman yang menampilkan trotoar yang tampak mencurigakan mirip dengan yang ada di luar jendela flatnya, lengkap dengan retakan khas berbentuk seperti peta Tasmania jika Anda menyipitkan mata dan sedikit mabuk.
+
+Dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah roti panggang menjadi emas (sesuatu yang Barnaby pernah coba di akhir pekan, dengan hasil yang sangat berantakan dan berbau hangus), ia mengambil krayon abu-abu "Batu Kali Murung". Ia mulai mewarnai trotoar di buku. Dan di sinilah keanehan dimulai. Saat ujung krayon menggores kertas, Barnaby bersumpah ia melihat Genangan Abadi di luar beriak pelan, seolah terusik dari tidur siangnya yang lembap.
+
+"Hmm," gumam Barnaby, sebuah suara yang biasanya ia gunakan saat mempertimbangkan apakah kaus kakinya serasi atau hanya mirip dalam kegelapan. Ia mengambil krayon biru "Samudra Tenang Palsu" dan mencoba mewarnai area di buku yang seharusnya menjadi lokasi genangan. Reaksi kali ini lebih dramatis. Genangan di luar tampak bergolak hebat selama beberapa detik, memercikkan air ke trotoar kering di sekitarnya seolah berkata, "Tidak, terima kasih, saya lebih suka warna asli saya yang ambigu!"
+
+Jantung Barnaby berdegup sedikit lebih kencang. Ini lebih menarik daripada mencoba mengajari ikan masnya bermain catur. Selama beberapa hari berikutnya, ia melakukan serangkaian eksperimen kromatik yang cermat. Mewarnai gambar tempat sampah di dekat trotoar dengan hijau "Limbah Radioaktif Cerah" membuat genangan itu memancarkan cahaya kehijauan samar selama sekitar tujuh setengah menit (diukur dengan jam alarmnya yang kadang-kadang berjalan mundur). Mewarnai langit di atas trotoar dengan ungu "Terong Galaksi" berbintik kuning "Kejutan Kenari" mengakibatkan genangan mengeluarkan gelembung-gelembung kecil yang, menurut hidung Barnaby yang terkenal tidak akurat, beraroma seperti perpaduan antara lavender dan kaus kaki basah.
+
+## Nasihat Tetangga dan Teori Kaus Kaki
+
+"Anda bermain dengan kekuatan yang tidak Anda mengerti, Tuan Buttercup!" seru Nyonya Glick suatu pagi, menyergap Barnaby di dekat kotak surat. Matanya menyipit penuh kecurigaan, seolah Barnaby baru saja mencoba menyelundupkan alpaka ke dalam flatnya. "Genangan itu bukan sekadar air! Itu adalah... membran! Antara dunia kita dan Dunia Kaus Kaki Ganjil!"
+
+Barnaby, yang sedang sibuk memikirkan apakah warna "Oker Optimistis" akan membuat genangan itu menyanyikan lagu kebangsaan atau tidak, hanya mengangguk pelan. "Tentu, Nyonya Glick. Apakah Anda melihat kiriman paket untuk saya? Saya memesan satu set krayon baru, yang katanya terbuat dari lilin lebah yang dibesarkan dengan musik klasik."
+
+Nyonya Glick mendengus. "Krayon tidak akan menyelamatkan Anda ketika pusaran kaus kaki itu menarik Anda ke dalam! Hati-hati dengan warna perak, Tuan Buttercup. Mereka bilang itu menarik perhatian Raja Kaus Kaki Belang!" Dan dengan peringatan samar itu, ia bergegas pergi, mungkin untuk berkonsultasi dengan kucingnya tentang prospek hujan sore itu.
+
+Barnaby mengangkat bahu. Raja Kaus Kaki Belang terdengar seperti karakter yang menarik, tapi ia lebih tertarik pada misteri kertas buku mewarnainya. Ia memperhatikan bahwa halaman bergambar trotoar itu terasa sedikit berbeda – lebih tebal, dan anehnya, sedikit lembap saat disentuh, bahkan di ruangan yang kering. Ia juga samar-samar teringat bahwa truk penyiram tanaman yang memulai semua ini memiliki logo aneh di sisinya: "AquaNova Solutions – Kami Membuat Segalanya Lebih Basah Dari yang Anda Inginkan." Mungkin mereka menumpahkan lebih dari sekadar air? Mungkin semacam larutan eksperimental peningkat-kelembapan-trotoar?
+
+## Klimaks Berkilauan dan Kesimpulan yang Agak Lembek
+
+Dipicu oleh kombinasi rasa ingin tahu ilmiah dan kebosanan akut, Barnaby memutuskan sudah waktunya untuk grand finale. Ia mengeluarkan krayon paling berharga dalam koleksinya: "Emas Firaun Berkilauan". Dengan tangan yang sedikit gemetar, ia mulai mewarnai seluruh area trotoar di buku dengan warna emas yang megah itu.
+
+Efeknya instan dan agak antiklimaks. Genangan Abadi di luar mulai bersinar dengan cahaya keemasan yang lembut, tidak menyilaukan tetapi jelas terlihat. Tidak ada ledakan, tidak ada pusaran kaus kaki, tidak ada nyanyian malaikat (atau Raja Kaus Kaki Belang). Genangan itu hanya bersinar, lalu, dengan desahan berair yang nyaris tak terdengar, mulai menyusut. Perlahan tapi pasti, ia surut, seperti air pasang yang sangat sopan, hingga akhirnya lenyap sama sekali. Yang tersisa hanyalah noda samar di trotoar, berkilauan seperti debu peri yang kurang antusias, hanya terlihat jika Anda berdiri dengan satu kaki, memiringkan kepala 37 derajat ke kiri, dan menyanyikan bait pertama lagu anak-anak tentang laba-laba.
+
+Pada saat yang sama, buku mewarnai di pangkuan Barnaby tiba-tiba terasa kering kerontang. Semua warna yang telah ia goreskan dengan susah payah memudar menjadi bayangan pucat, seolah energinya telah tersedot habis. Halaman trotoar itu sekarang terasa seperti kertas biasa, mungkin sedikit rapuh.
+
+Barnaby duduk di sana, dikelilingi oleh krayon-krayonnya, menatap trotoar yang sekarang bebas genangan dan buku yang sekarang tampak sangat biasa. Apakah ia baru saja melakukan semacam sihir perkotaan tingkat rendah menggunakan alat tulis? Atau apakah genangan itu memang sudah waktunya menguap, dan obsesi mewarnainya hanyalah kebetulan kosmik yang aneh? Nyonya Glick, ketika diberitahu, hanya mendengus lagi dan mengklaim bahwa portal kaus kaki pasti telah merasakan energi emas yang tidak stabil dan memutuskan untuk pindah ke tempat yang lebih aman, seperti pot begonia di balkonnya.
+
+Barnaby Buttercup memutuskan ia butuh hobi baru. Mungkin sesuatu yang lebih kering. Merajut, mungkin? Atau mengumpulkan prangko? Apa pun itu, ia bersumpah tidak akan melibatkan air atau warna untuk waktu yang sangat, sangat lama. Trotoar di luar tetap kering, meskipun kadang-kadang, di bawah cahaya bulan purnama, Barnaby merasa bisa melihat kilauan emas samar itu, sebuah pengingat akan petualangannya yang basah dan berwarna.
+
+---
+**Illustration:** "A slightly bewildered man, Barnaby Buttercup, kneeling on a pavement next to a mysteriously vanished puddle, holding a coloring book whose colors have faded. Only a faint golden shimmer remains on the pavement where the puddle used to be. In the background, an elderly lady, Mrs. Glick, peers suspiciously from an apartment window, holding a cat."

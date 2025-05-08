@@ -1,0 +1,46 @@
+# Akhir Dunia Versi Rendah Gula
+
+## Di Mana Pakis Tak Lagi Menarik
+
+Sejarah, seperti yang sering terjadi, cenderung dicatat oleh para pemenang, atau setidaknya oleh mereka yang kebetulan tidak tertimpa batu sebesar negara kecil dari langit. Dalam kasus kepunahan dinosaurus Zaman Kapur, narasi yang diterima secara umum melibatkan sebuah asteroid malang yang memilih waktu dan tempat yang sangat tidak tepat untuk berkunjung. Namun, seperti kebanyakan cerita yang terlalu rapi, versi ini mengabaikan detail-detail kecil yang merepotkan, detail yang melibatkan obsesi kolektif terhadap persentase lemak tubuh dan penghindaran karbohidrat yang fanatik.
+
+Semuanya dimulai, seperti banyak tren buruk lainnya, dengan seekor Pterodactyl yang terlalu banyak waktu luang dan akses ke fermentasi buah beri yang agak terlalu matang. Namanya Pterry (nama yang kurang imajinatif, tapi Pterodactyl tidak terkenal karena kreativitas penamaan), dan dia baru saja "menemukan" apa yang disebutnya "Jalan Hidup Keto-Saurus." Konsepnya sederhana namun revolusioner di dunia yang didominasi pakis dan sikas: makan lemak, hindari gula, dan saksikan tubuh kadal raksasa Anda berubah menjadi mesin pembakar lemak yang efisien. Atau setidaknya, itulah yang Pterry teriakkan dari atas tebing sambil menjatuhkan pamflet daun lontar yang ditulis dengan buruk.
+
+Anehnya, atau mungkin tidak terlalu aneh mengingat kebosanan universal yang melanda Zaman Kapur, ide ini menyebar lebih cepat daripada gosip tentang perselingkuhan Iguanodon tetangga. Tyrannosaurus Rex, yang biasanya puas dengan diet seimbang antara Hadrosaurus malang dan apa pun yang bergerak cukup lambat, mulai mempertanyakan pilihan hidupnya. Salah satunya, seekor T-Rex jantan bernama Reginald (dia bersikeras pada nama lengkap, merasa "Rexy" terlalu kekanak-kanakan), mendapati dirinya berdiri di depan semak pakis yang menggiurkan, bukan dengan air liur menetes, tetapi dengan kalkulator imajiner di kepalanya. "Berapa gram karbohidrat bersih dalam pakis ini?" gumamnya, mengabaikan seekor Struthiomimus yang baru saja lewat dengan ekspresi 'tolong-jangan-makan-saya'. "Dan di mana saya bisa menemukan sumber lemak omega-3 yang baik di rawa ini?"
+
+Para herbivora pun tak luput. Stegosaurus mulai memandang sinis pada rerumputan manis, sementara Triceratops dengan sedih menyingkirkan buah-buahan favoritnya. Mereka berkumpul dalam kelompok-kelompok kecil, bukan untuk perlindungan dari predator (yang sekarang terlalu sibuk mencari alpukat purba), tetapi untuk sesi curhat tentang betapa sulitnya mencapai ketosis ketika satu-satunya makanan berlemak adalah kacang pinus langka atau lumut berlendir yang rasanya seperti kaus kaki basah.
+
+## Perburuan Alpukat Purba dan Efek Sampingnya
+
+Fase bulan madu diet keto dinosaurus berlangsung singkat dan penuh semangat. Ada laporan anekdotal tentang peningkatan energi ("Saya bisa mengejar Parasaurolophus lima langkah lebih jauh sebelum kehabisan napas!" seru seekor Carnotaurus) dan kejernihan mental ("Saya baru sadar kalau lempengan di punggung saya ini sebenarnya cukup keren," kata seekor Stegosaurus). Namun, seperti halnya diet ketat mana pun, kenyataan pahit segera menggigit – atau dalam kasus ini, menolak untuk digigit karena terlalu berkarbohidrat.
+
+Masalah pertama adalah logistik. Menemukan makanan tinggi lemak dan rendah karbohidrat di ekosistem Zaman Kapur ternyata sama sulitnya dengan mengajari Velociraptor sopan santun. Alpukat purba, sumber lemak nabati yang didambakan, tumbuh di lokasi yang sangat tidak praktis, biasanya di puncak tebing curam atau di tengah rawa berpasir hisap. Perburuan alpukat menjadi olahraga ekstrem baru, sering kali berakhir dengan Pachycephalosaurus yang sakit kepala karena mencoba menanduk pohon atau Ankylosaurus yang terjebak di lumpur, mengeluh tentang indeks glikemik.
+
+Masalah kedua adalah efek samping. *Keto flu* versi dinosaurus adalah pemandangan yang menyedihkan. Bayangkan seekor Brontosaurus setinggi tiga lantai menderita sakit kepala, kabut otak, dan keinginan tak tertahankan untuk mengunyah seluruh hutan sikas. Tingkat kemarahan kolektif meningkat. Perdebatan kecil tentang siapa yang melihat kacang pinus terakhir bisa meningkat menjadi perkelahian skala penuh yang melibatkan ayunan ekor dan tandukan kepala. Predator, yang biasanya menjadi ancaman utama, kini sering ditemukan meringkuk di bawah pohon, terlalu pusing dan mual untuk mengejar apa pun. Beberapa bahkan mencoba menjadi vegetarian sementara, mengunyah kulit kayu dengan putus asa, sebelum menyadari bahwa kulit kayu juga mengandung karbohidrat.
+
+Reginald si T-Rex sangat menderita. Dia merindukan rasa daging Hadrosaurus yang berair, tetapi otaknya yang dipenuhi keton terus berbisik, "Terlalu banyak protein, tidak cukup lemak." Dia mencoba berburu Ankylosaurus karena cangkangnya yang tebal mungkin menyembunyikan lapisan lemak yang lezat, tetapi usahanya hanya berakhir dengan gigi patah dan ego yang terluka. Dia menghabiskan hari-harinya dengan lesu, menatap kosong ke kejauhan, bermimpi tentang burger Brontosaurus (tanpa roti pakis, tentu saja).
+
+## Langit Runtuh atau Hanya Gula Darah yang Anjlok?
+
+Sementara komunitas dinosaurus terobsesi dengan rasio makronutrien dan kadar keton dalam urin (proses pengujian yang rumit dan agak memalukan), sesuatu yang jauh lebih besar sedang terjadi di atas kepala mereka. Sebuah titik cahaya kecil muncul di langit malam, tumbuh sedikit lebih besar setiap hari. Para astronom Pterodactyl (yang seharusnya memperhatikan, tetapi terlalu sibuk memperdebatkan manfaat minyak kelapa purba) awalnya mengabaikannya sebagai bintang baru yang aneh atau mungkin noda pada penglihatan mereka akibat kekurangan vitamin.
+
+Ketika titik itu menjadi jelas sebagai batu raksasa yang meluncur dengan kecepatan mengerikan menuju Bumi, kepanikan seharusnya melanda. Seharusnya ada raungan peringatan, migrasi massal ke gua-gua, atau setidaknya upaya kolektif untuk terlihat sangat menyedihkan dengan harapan batu itu akan merasa kasihan dan berbelok arah.
+
+Namun, tidak ada yang terjadi. Mayoritas populasi dinosaurus terlalu sibuk berurusan dengan masalah yang lebih mendesak: kram kaki akibat kekurangan elektrolit, sembelit parah karena kurang serat, dan kabut otak yang membuat mereka sulit membedakan antara batu yang mendekat dan awan berbentuk aneh.
+
+Reginald melihat batu itu. Bagian otaknya yang masih berfungsi samar-samar mengenali bahaya. Dia tahu dia harus lari, bersembunyi, melakukan sesuatu yang bersifat penyelamatan diri. Tapi kakinya terasa berat seperti batu (ironisnya), kepalanya pusing, dan yang bisa dia pikirkan hanyalah betapa enaknya sepotong pakis manis saat ini. "Mungkin... hanya sedikit," gumamnya, matanya tertuju pada semak terdekat, sementara bayangan asteroid mulai menutupi matahari.
+
+Di saat-saat terakhir, sebuah kesadaran mengerikan menyingsing di benak beberapa dinosaurus yang lebih cerdas (atau mungkin hanya yang paling lapar karbohidrat): ini bukan hanya tentang asteroid. Asteroid itu hanyalah pukulan terakhir, pendorong dari tebing. Mereka sudah berada di tepi jurang, dilemahkan oleh obsesi kolektif mereka terhadap diet yang sama sekali tidak cocok untuk fisiologi reptil raksasa mereka. Mereka telah menukar ketahanan evolusioner jutaan tahun demi janji perut rata dan energi tak terbatas yang tak pernah benar-benar datang.
+
+## Sebuah Catatan Kaki Evolusioner tentang Lemak
+
+Asteroid itu menghantam dengan kekuatan yang akan membuat bom nuklir terlihat seperti petasan Tahun Baru. Dampaknya mengirimkan gelombang kejut, memicu tsunami, dan menyelimuti planet dalam debu yang menghalangi sinar matahari. Ini adalah peristiwa tingkat kepunahan klasik.
+
+Tetapi bagi dinosaurus, itu lebih merupakan kudeta *de grâce*. Mereka yang tidak langsung musnah oleh ledakan awal terlalu lemah, terlalu lesu, dan terlalu kekurangan gizi untuk menghadapi dunia pasca-apokaliptik. Herbivora tidak bisa mencerna tanaman keras yang tersisa, dan karnivora tidak punya energi untuk berburu mangsa yang semakin langka.
+
+Reginald tidak pernah sempat mencicipi pakis terakhirnya. Dia tertimpa pohon tumbang, terlalu pusing karena hipoglikemia untuk menghindar. Kata-kata terakhirnya, jika ada yang mendengarkan di tengah kekacauan, mungkin sesuatu tentang penyesalan tidak mencoba resep "sup tulang Triceratops kaya kolagen."
+
+Dan begitulah, bukan hanya batu dari luar angkasa, tetapi juga perburuan internal akan rasio lemak-ke-protein yang sempurna, yang mengakhiri era reptil raksasa. Sejarah mungkin menyalahkan asteroid, tetapi jauh di lubuk hati fosil-fosil mereka, tersembunyi kebenaran yang lebih pahit dan rendah karbohidrat: mereka mati bukan karena ledakan, tetapi karena diet. Sebuah pelajaran pahit yang, sayangnya, tidak ada yang tersisa untuk dipelajari. Kecuali mungkin mamalia kecil berbulu yang bersembunyi di liang, mengunyah serangga kaya protein, dan berpikir, "Untung kita tidak pernah ikut-ikutan tren bodoh itu."
+
+---
+**Illustration:** "A T-Rex wearing a comically small chef's hat looking confusedly at a fern salad, while holding a tiny nutritional information chart made of leaves. In the sky behind it, a huge asteroid is plummeting towards Earth, but the T-Rex seems completely oblivious, more concerned about the carb count of the ferns. The overall style should be cartoonish and absurdly funny."

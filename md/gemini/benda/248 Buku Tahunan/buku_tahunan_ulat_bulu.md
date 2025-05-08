@@ -1,0 +1,44 @@
+# Manifesto Getar Bulu Angkatan Akhir
+
+## Tentang Hari yang Seharusnya Biasa Saja Tapi Ternyata Tidak
+
+Hari itu dimulai seperti hari-hari lain di SMA Harapan Jaya Bangsa, sebuah institusi pendidikan yang namanya terdengar seperti slogan kampanye partai politik yang kurang populer. Artinya, hari itu dimulai dengan kebosanan yang terstruktur rapi, diselingi oleh pengumuman dari pengeras suara yang kualitasnya menyerupai suara kaleng kerupuk digeretak. Namun, hari ini ada agenda spesial: sesi foto buku tahunan angkatan akhir. Sebuah ritual sakral yang, menurut Ratih Sang Ketua Panitia Maha Agung Buku Tahunan, adalah "pengejawantahan visual dari jejak eksistensi kita di koridor waktu pendidikan menengah atas." Saya, Budi, lebih menganggapnya sebagai kesempatan untuk bolos pelajaran Kimia yang melibatkan rumus-rumus yang tampak lebih mengancam daripada prospek masa depan tanpa ijazah.
+
+Ratih, dengan semangat membara yang biasanya hanya ditemukan pada penjual obat kuat di pasar malam, memberikan pengarahan. "Teman-teman," serunya, suaranya bergetar karena antusiasme (atau mungkin karena kebanyakan minum kopi instan), "ini bukan sekadar foto. Ini adalah warisan! Ini adalah kapsul waktu! Ini adalah… adalah… pokoknya penting!" Di belakangnya, Pak Jono, fotografer sewaan yang ekspresinya datar seperti permukaan triplek, sedang sibuk mengatur pencahayaan dengan tingkat ketelitian seorang ahli bedah saraf yang sedang memisahkan atom.
+
+Semua tampak berjalan sesuai rencana Ratih yang setebal buku telepon kota kecil. Siswa-siswi berbaris rapi, mengenakan seragam batik kebanggaan sekolah yang motifnya, jika dilihat cukup lama, bisa menyebabkan pusing ringan dan pertanyaan tentang selera desainer Komite Sekolah. Senyum dipaksakan, pose diatur, dan Pak Jono mulai bekerja dengan kameranya yang lensanya lebih besar dari kepala bayi. Saya sendiri berdiri di barisan belakang, mencoba memikirkan apakah awan di langit berbentuk seperti kelinci yang sedang dikejar petugas pajak atau hanya gumpalan uap air biasa.
+
+## Dan Kemudian, Mereka Datang
+
+Semuanya berubah ketika seekor makhluk kecil berbulu, berwarna hijau neon dengan garis-garis ungu mencolok—seolah didesain oleh seniman grafis yang sedang mabuk cat—terlihat merayap dengan santai di kerah baju seragam Dinda, siswi paling populer yang senyumnya bisa meluluhkan es kutub (atau setidaknya membuat guru Fisika lupa memberi PR). Awalnya hanya ada satu. Dinda, yang biasanya setenang danau di pagi hari, menjerit dengan nada sopran yang bisa memecahkan kaca jendela laboratorium IPA di lantai tiga.
+
+Jeritan itu seperti peluit start. Dalam hitungan detik, makhluk-makhluk serupa muncul entah dari mana. Merayap di lantai, menempel di dinding, bergelantungan di kabel lampu sorot Pak Jono. Mereka ada di mana-mana. Invasi ulat bulu—spesies yang belum pernah saya lihat sebelumnya, dan saya cukup sering mengamati serangga saat jam pelajaran Matematika—telah dimulai.
+
+Kepanikan massal meledak seperti popcorn di microwave yang disetel terlalu tinggi. Siswa berlarian tak tentu arah, menjerit, melompat-lompat seolah lantai lapangan basket tiba-tiba dialiri listrik tegangan tinggi. Ratih mencoba mengendalikan situasi. "Tenang! Tenang semua!" teriaknya, meskipun wajahnya sepucat kertas HVS. "Ini hanya… hanya ujian karakter! Bagian dari proses pendewasaan!" Argumennya kurang meyakinkan, terutama ketika tiga ekor ulat bulu memutuskan untuk menjadikan rambutnya yang mengembang sebagai tempat peristirahatan sementara.
+
+Pak Jono, sang fotografer veteran, tampak membeku. Tangannya gemetar memegangi kamera. Matanya terpaku pada seekor ulat bulu yang merayap mendekati tripodnya. Belakangan baru saya tahu dari gosip di kantin bahwa Pak Jono memiliki *Lepidopterophobia Akut Stadium Lanjut*—ketakutan irasional terhadap kupu-kupu dan kerabat dekatnya, termasuk sepupu mereka yang masih dalam fase merangkak.
+
+Kepala Sekolah, Bu Endang, muncul dengan pengeras suara portabel. "Anak-anakku sekalian," suaranya menggema, sedikit terdistorsi. "Mari kita lihat ini sebagai kesempatan untuk menunjukkan resiliensi! Ingatlah motto sekolah kita: 'Berprestasi dalam Tantangan, Berinovasi dalam Keterbatasan!' Anggap saja ulat-ulat ini sebagai… sebagai metafora tantangan globalisasi!" Pidatonya terputus ketika seekor ulat bulu mendarat dengan anggun di ujung hidungnya. Beliau terdiam sejenak, lalu mundur teratur dengan kecepatan yang mengagumkan untuk seseorang seusianya.
+
+## Sebuah Teori Aneh dan Penjelasan yang Lebih Aneh Lagi
+
+Di tengah kekacauan itu, saya memperhatikan sesuatu yang aneh. Bukan hanya jumlah ulat bulu yang tidak masuk akal, tapi juga reaksi orang-orang. Tingkat kepanikannya terasa… berlebihan. Seperti menonton opera sabun dengan volume maksimal. Dinda masih menjerit, padahal ulat bulu di kerahnya sudah lama pindah ke pot bunga. Beberapa siswa menangis tersedu-sedu seolah baru saja diberitahu bahwa libur semester dibatalkan. Bahkan Pak Jono, yang fobianya mungkin nyata, kini bergumam tentang konspirasi alien dan serat optik.
+
+Saya mengambil seekor ulat bulu yang kebetulan merayap di sepatu saya (saya tidak panik karena, terus terang, dibandingkan soal kalkulus integral, ulat bulu ini tampak cukup ramah). Warnanya benar-benar aneh. Hijau neon dan ungu. Saya teringat pernah membaca artikel di majalah sains obskur tentang spesies ulat bulu langka dari pedalaman Kalimantan, *Caterpillarus Dramaticus*, yang konon bulu-bulunya mengandung feromon halus. Feromon ini, jika terhirup dalam konsentrasi tinggi, dapat memicu respons emosional berlebihan pada primata, terutama Homo Sapiens yang sedang dalam masa pubertas atau stres karena ujian akhir. Reaksi melodrama akut.
+
+Tentu saja itu hanya teori gila dari majalah yang sama yang pernah mengklaim menemukan bukti bahwa kucing bisa berteleportasi jika diberi makan keju cheddar. Tapi melihat Ratih yang kini pingsan dengan gaya teatrikal di tengah lapangan, teori itu mendadak terasa sangat masuk akal dalam konteks absurditas hari itu. Mungkin saya kebal karena tingkat kepedulian saya terhadap drama sekolah sudah mencapai titik nol absolut.
+
+## Warisan yang Tak Terduga
+
+Invasi berakhir secepat dimulainya. Ulat-ulat bulu itu, seolah bosan dengan keributan yang mereka timbulkan (atau mungkin hanya mengikuti jadwal migrasi internal mereka), bergerak serempak menuju pohon mangga raksasa di dekat kantin. Meninggalkan lapangan basket yang porak-poranda dan sekumpulan siswa serta guru yang trauma secara emosional (dan mungkin sedikit gatal).
+
+Foto-foto buku tahunan? Oh, Pak Jono, di tengah serangan paniknya, entah bagaimana berhasil menekan tombol rana kameranya beberapa kali. Hasilnya adalah koleksi gambar paling aneh dalam sejarah fotografi sekolah. Ekspresi panik yang membeku, pose-pose kabur karena mencoba lari, detail close-up ulat bulu di tempat-tempat yang tidak seharusnya, termasuk satu foto ikonik siswa teladan Budi Santoso yang tampak menatap seekor ulat bulu di bahunya dengan ekspresi filosofis.
+
+Ajaibnya, Ratih, setelah siuman dan melihat hasil cetak sementara, matanya berbinar. "Ini dia!" serunya. "Ini bukan kekacauan! Ini adalah *seni*! Ini adalah representasi visual dari perjuangan generasi kita! Ketidakpastian! Kerentanan! Keindahan dalam ketidaksempurnaan!" Dia mendeklarasikan bahwa buku tahunan tahun ini akan diberi judul "Simfoni Kekacauan Berbulu: Manifesto Getar Bulu Angkatan Akhir."
+
+Bu Endang, melihat potensi narasi inspiratif tentang "mengubah tantangan menjadi peluang" (dan mungkin sedikit lega karena tidak ada tuntutan hukum karena serangan serangga), dengan cepat menyetujui konsep tersebut. Buku tahunan itu menjadi legenda. Dicari oleh kolektor barang-barang aneh dan sering dikutip dalam seminar psikologi remaja tentang "efek feromon tak terduga dalam lingkungan pendidikan."
+
+Saya sendiri? Saya akhirnya bisa pulang dan merenungkan apakah bentuk awan tadi benar-benar kelinci atau lebih mirip capybara yang sedang mempertimbangkan pilihan karir. Dan soal ulat bulu itu? Mereka menyebabkan pohon mangga di kantin berhenti berbuah selama setahun penuh, memicu krisis jus mangga skala kecil dan teori konspirasi baru di kalangan siswa tentang sabotase antar-angkatan. Sungguh hari yang… informatif.
+
+---
+**Illustration:** "A chaotic high school yearbook photo session overrun by brightly colored fuzzy neon green and purple caterpillars. Students in pristine batik uniforms are in various states of panic—screaming, jumping, one girl fainting dramatically onto a pile of backpacks. The terrified photographer hides behind his oversized camera, while one remarkably bored-looking student in the foreground calmly examines a caterpillar perched on his own sleeve amidst the swirling mayhem. Banners proclaiming 'SMA Harapan Jaya Bangsa: Towards Excellence!' hang crookedly in the background."

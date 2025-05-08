@@ -1,0 +1,42 @@
+# Pertaruhan Tongkol Terakhir
+
+## Sebuah Desa yang Terlalu Serius Tentang Biji-bijian
+
+Dusun Pipilan Manis adalah tempat yang, jika Anda kebetulan melewatinya—yang sangat tidak mungkin, karena jalan satu-satunya menuju ke sana lebih mirip jalur uji coba suspensi daripada jalan raya—akan tampak seperti desa agraris biasa. Rumah-rumah kayu sederhana, hamparan ladang jagung yang membosankan sejauh mata memandang, dan aroma pupuk kandang yang begitu otentik hingga bisa membuat bulu hidung Anda keriting. Namun, di balik fasad pedesaan yang tenang ini, berdenyut sebuah obsesi kolektif yang jauh lebih aneh daripada aroma pupuknya: Kejuaraan Remi Jagung Tahunan.
+
+Ini bukan sekadar permainan kartu. Oh, bukan. Di Pipilan Manis, remi adalah agama, dan jagung adalah kitab sucinya. Kartu remi mereka tidak terbuat dari kertas murahan yang mudah lecek. Tidak, kartu-kartu itu adalah karya seni botani yang rapuh, dibuat dari lapisan tipis jagung jenis *Zea Mays Tenacius* yang dikeringkan dengan metode rahasia leluhur selama tiga purnama penuh, lalu dipernis dengan getah pohon randu. Akibatnya, setiap *shuffle* kartu terdengar seperti sekelompok tikus kecil sedang berpesta keripik jagung di dalam kotak sereal. Taruhannya? Biji jagung pilihan, yang kilau dan kesempurnaan bentuknya dinilai oleh dewan juri khusus yang terdiri dari tiga wanita tua paling galak di desa. Kehilangan satu biji jagung unggulan dalam permainan sama memalukannya dengan kepergok memakai kaus kaki beda warna saat upacara bendera.
+
+## Munculnya Seorang Penantang Tak Terduga
+
+Barnaby "Si Biji" Purnomo bukanlah siapa-siapa di kancah per-remi-jagung-an Pipilan Manis. Sehari-hari ia lebih sibuk berdebat dengan ayam-ayamnya tentang siapa yang berhak mendapatkan cacing paling gemuk, atau mencoba meyakinkan traktor tuanya bahwa pensiun dini bukanlah pilihan yang patriotik. Namun, nasib, seperti yang sering dilakukannya di tempat-tempat membosankan, memutuskan untuk bermain-main.
+
+Suatu pagi, saat sedang meratapi kondisi ban traktornya yang lebih banyak tambalan daripada karet aslinya, Barnaby menemukan seonggok tanaman jagung aneh tumbuh liar di sudut kebunnya. Tongkolnya lebih gemuk, bijinya berkilauan dengan warna keemasan yang tidak wajar, seolah-olah baru saja keluar dari katalog perhiasan murahan. Merasa iseng, dan karena persediaan kartu remi jagung standarnya sudah mulai lapuk dimakan ngengat, Barnaby memutuskan untuk membuat satu set kartu darurat dari jagung misterius ini. Dia tidak tahu, tindakannya ini akan mengguncang fondasi peradaban Pipilan Manis sampai ke akarnya—atau lebih tepatnya, sampai ke tongkolnya.
+
+Jagung ini, yang kelak akan dikenal sebagai varietas "Auri-Kernel Absurdia", ternyata memiliki properti yang luar biasa. Saat Barnaby membawa kartu barunya ke warung kopi lokal untuk latihan ringan, dia menang. Telak. Melawan Mbah Rekso Kernel, juara bertahan tiga belas kali berturut-turut yang gaya bermainnya dikenal seakurat kalkulator dan sedingin tatapan petugas pajak. Kemenangan Barnaby bukan hanya sekali. Dia menang lagi. Dan lagi. Setiap kali kartu jagung emas itu disentuh, keberuntungan seolah menempel padanya seperti lintah pada kulit badak.
+
+Namun, ada yang lebih aneh. Lawan-lawan Barnaby mulai menunjukkan perilaku… ganjil. Pak Bejo, pemilik warung, setelah kalah tiga ronde berturut-turut, tiba-tiba mulai berkokok keras dan mencoba mematuk remah-remah roti di lantai. Bu Parmi, bendahara desa, mulai menggaruk-garuk tanah dengan kakinya seolah mencari cacing. Mbah Rekso sendiri, dalam kekalahan yang memalukan, hanya bisa menatap Barnaby dengan mata melotot sambil sesekali mengeluarkan bunyi "pok-pok-pok" lirih.
+
+## Teori Konspirasi dan Bisikan Ayam
+
+Berita tentang kemenangan beruntun Barnaby dan efek samping aneh pada lawannya menyebar lebih cepat daripada gosip terbaru tentang perselingkuhan kambing kepala desa. Desa terbelah. Kubu modernis, yang dipimpin oleh para pemuda yang bosan dengan tradisi, memuji Barnaby sebagai pembawa angin segar. Kubu konservatif, di bawah komando Mbah Rekso yang semakin gusar (dan sesekali masih suka mengais tanah tanpa sadar), menuduh Barnaby menggunakan "ilmu hitam jagung" atau, lebih buruk lagi, "kartu remi impor buatan pabrik".
+
+Di tengah kekacauan ini, sesosok figur mengamati dari balik jendela laboratorium reyotnya di ujung desa. Profesor Agripinus Tongkol, seorang ahli botani yang reputasinya sama eksentriknya dengan pilihan dasi kupu-kupunya (hari itu ia memakai dasi bergambar molekul kafein yang sedang menari salsa). Profesor Tongkol adalah satu-satunya orang di desa yang memiliki gelar akademis, meskipun tidak ada yang yakin dari universitas mana atau apakah gelar itu asli. Dialah dalang di balik layar, sang maestro jagung gila.
+
+Profesor Tongkol tersenyum tipis melihat laporan tentang "epidemi ayam" yang melanda para pemain remi. Eksperimennya berhasil di luar dugaan. Jagung "Auri-Kernel Absurdia" itu memang bukan jagung biasa. Itu adalah hasil rekayasa genetika iseng-isengnya, *Gallus Zea Mays*, yang dirancang untuk menguji hipotesis konyolnya: apakah paparan senyawa tertentu dalam jagung bisa memicu sisa-sisa naluri unggas purba yang terpendam dalam DNA manusia? Rupanya, bisa. Sangat bisa. Jagung yang ditemukan Barnaby adalah prototipe yang bocor dari labnya karena kecerobohan asistennya yang sering tertukar antara pot sampel dengan tempat sampah.
+
+## Final Penuh Kekacauan dan Pengakuan Tongkol
+
+Hari final Kejuaraan Remi Jagung Tahunan tiba. Atmosfernya begitu tegang, Anda bisa memotongnya dengan ujung daun jagung kering. Barnaby "Si Biji" Purnomo berhadapan dengan Mbah Rekso Kernel. Di satu sisi, sang penantang baru dengan kartu emas misteriusnya. Di sisi lain, sang legenda yang matanya kini berkilat-kilat aneh dan tangannya sesekali bergerak seperti ingin mematuk.
+
+Permainan berlangsung sengit. Kartu-kartu jagung emas berkilauan di bawah lampu minyak tanah yang remang-remang. Setiap kali Barnaby memainkan kartunya, desahan kolektif terdengar dari penonton. Setiap kali Mbah Rekso membalas, suara "pok" tertahan terdengar dari kerumunan.
+
+Lalu, terjadilah. Di ronde penentuan, saat Barnaby mengeluarkan kartu King Jagung Emasnya, efek kumulatif *Gallus Zea Mays* mencapai puncaknya. Bukan hanya Mbah Rekso yang tiba-tiba melompat ke atas meja sambil mengepak-ngepakkan lengannya seperti sayap, tetapi hampir separuh penonton di barisan depan serempak mulai berkokok. Beberapa bahkan mencoba bertengger di sandaran kursi. Kekacauan total. Kandang ayam raksasa yang tak terduga.
+
+Di tengah hiruk-pikuk unggas itu, pintu terbuka. Profesor Agripinus Tongkol melangkah masuk, tampak tenang di tengah badai kokokan. "Tenang, tenang, saudara-saudara!" serunya, suaranya nyaris tak terdengar di antara suara ayam gadungan. "Ini semua hanya sedikit… efek samping dari proyek penelitian saya."
+
+Dengan penjelasan singkat yang melibatkan istilah-istilah seperti "retro-atavisme aviary" dan "neuro-stimulan berbasis polen", Profesor Tongkol mengakui perbuatannya. Tujuannya? "Murni rasa ingin tahu ilmiah!" katanya riang. "Dan mungkin sedikit bosan." Ia lalu mengeluarkan sebotol besar ekstrak kopi pekat yang diklaimnya sebagai penawar.
+
+Turnamen dibatalkan. Tradisi remi jagung Pipilan Manis mengalami revisi besar-besaran. Mereka memutuskan kembali ke kartu kertas biasa, yang meskipun membosankan, setidaknya tidak membuat pemainnya ingin bertelur. Barnaby tidak jadi mendapatkan traktor baru, tapi ia mendapatkan ketenaran abadi sebagai orang yang hampir mengubah desanya menjadi peternakan ayam skala besar. Profesor Tongkol, alih-alih dihukum, malah diminta mengembangkan varietas jagung baru yang bisa membuat orang lebih rajin membayar pajak. Hidup di Pipilan Manis kembali normal, atau setidaknya, senormal mungkin bagi sebuah desa yang pernah hampir dikuasai oleh naluri ayam. Dan sesekali, jika Anda mendengarkan baik-baik di malam hari, Anda masih bisa mendengar suara kokokan lirih dari arah rumah Mbah Rekso.
+
+---
+**Illustration:** "A chaotic village hall scene during a card game. Players are using shiny golden corn cobs as playing cards. One old man is standing on the table flapping his arms like wings, while several spectators in the foreground are pecking at the floor and making chicken noises. In the background, an eccentric scientist in a lab coat and a funky bow tie holds up a bottle labeled 'ANTIDOTE (Probably)' with a mischievous grin. The overall style is absurd and cartoonish."

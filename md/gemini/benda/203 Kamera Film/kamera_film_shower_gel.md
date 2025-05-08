@@ -1,0 +1,46 @@
+# Aroma Absurditas yang Menguap
+
+## Sebuah Penemuan di Tumpukan Barang Bekas yang Agak Lengket
+
+Reginald Piffle adalah pria yang hidupnya didedikasikan untuk dua hal utama: mengumpulkan barang-barang yang pernah dimiliki orang lain (dan kemungkinan besar tidak diinginkan lagi karena alasan yang bagus), dan memastikan tidak ada satu molekul debu pun dari barang-barang tersebut yang berani menempel di kulitnya lebih dari tiga detik. Apartemennya adalah perpaduan aneh antara museum barang antik pribadi dan laboratorium sterilisasi tingkat militer.
+
+Suatu Selasa pagi yang biasa-biasa saja – artinya, diwarnai dengan gerimis khas kota dan aroma samar knalpot bus – Reginald menemukan dirinya di pasar loak mingguan, tempat di mana harapan dan jamur dinding tumbuh subur berdampingan. Di antara tumpukan piringan hitam penyanyi yang namanya hanya diingat oleh ibunya dan setumpuk kartu pos bergambar pantai yang jelas-jelas tidak pernah secerah itu, matanya menangkap sesuatu. Sebuah kamera. Bukan kamera digital canggih yang bisa mengunggah foto sarapan Anda ke lima platform media sosial sekaligus, melainkan sebuah bongkahan logam tua bermerek "Sniff-o-Flex 3000". Bentuknya aneh, seperti persilangan antara teropong opera dan alat pemanggang roti mini.
+
+"Ini... ini apa?" tanya Reginald kepada penjualnya, seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan cenderung bergerak ke arah yang berlawanan.
+
+Pria itu mengangkat bahu, sebuah gerakan yang menyebabkan kumisnya bergoyang seperti rumput laut dalam arus. "Kamera, kurasa? Menangkap momen. Atau mungkin debu. Tergantung arah angin."
+
+Reginald, meskipun ragu, merasakan getaran khas kolektor. Sensasi itu mirip seperti ketika Anda tahu Anda akan menyesali sesuatu, tetapi tetap melakukannya karena kemungkinan 0.001% bahwa benda itu akan membuat Anda kaya atau setidaknya memberi Anda cerita aneh untuk diceritakan. Dia menawarnya dengan harga yang setara dengan tiga cangkir kopi mahal dan penjual itu menerimanya tanpa berkedip, mungkin lega karena akhirnya ada yang mau membawa pergi benda yang selama ini ia gunakan sebagai ganjal pintu.
+
+Dalam perjalanan pulang, Reginald mampir ke sebuah toko kecil yang menjual produk-produk aneh dengan nama-nama yang terdengar seperti judul tesis filsafat. Perhatiannya tertuju pada sebaris *shower gel* berwarna ambigu. Satu botol menarik perhatiannya: "Existential Suds – Varian: Kenangan Hujan Kemarin Sore Dicampur Aroma Kaus Kaki Hilang". Deskripsinya menjanjikan pengalaman mandi yang "akan membuat Anda mempertanyakan pilihan hidup Anda, namun dengan kulit terasa lembap". Reginald, yang selalu mencari cara baru untuk merasa bingung sekaligus bersih, membelinya. Ini adalah jenis pembelian impulsif yang biasanya berakhir dengan botol setengah pakai tersimpan di belakang lemari kamar mandi selama bertahun-tahun.
+
+## Ketika Mandi Menjadi Lebih Aneh dari Biasanya
+
+Kembali di apartemennya yang steril, Reginald mulai memeriksa Sniff-o-Flex 3000. Tidak ada tombol rana yang jelas, hanya sebuah kenop besar bertuliskan "Hirup". Di dalamnya, terdapat gulungan film berwarna abu-abu kusam yang tidak memiliki label atau petunjuk apa pun. Penasaran, Reginald mengarahkan kamera ke koleksi sendok peraknya yang paling berharga – peninggalan bibi buyutnya yang percaya bahwa sendok perak dapat menangkal gosip tetangga – dan memutar kenop "Hirup". Tidak ada bunyi *klik* klasik, hanya suara *whoosh* lembut, seolah-olah kamera itu baru saja menghela napas panjang karena bosan.
+
+Malam itu, Reginald memutuskan untuk mencoba *shower gel* barunya. Saat air panas mengepul dan aroma "Kenangan Hujan Kemarin Sore Dicampur Aroma Kaus Kaki Hilang" (yang ternyata lebih dominan aroma kaus kakinya) memenuhi udara, sesuatu yang aneh terjadi. Uap di kamar mandi tampak berputar-putar dengan pola yang tidak wajar, dan untuk sesaat, Reginald bersumpah dia mencium aroma samar perak yang baru dipoles. "Efek plasebo," gumamnya. "Atau mungkin aku terlalu banyak menghirup pembersih lantai tadi pagi."
+
+Namun, keanehan itu berlanjut. Keesokan harinya, setelah mencoba "memotret" potret bibinya yang terkenal galak (yang tatapannya bisa membuat susu segar menjadi basi), sesi mandinya diiringi oleh hembusan aroma kapur barus yang kuat dan nuansa samar kekecewaan mendalam. Reginald mulai curiga. Apakah kamera ini... merekam *aroma*? Atau mungkin *emosi*? Dan apakah *shower gel* aneh ini entah bagaimana bertindak sebagai... pengembang? Pikiran ini begitu absurd sehingga Reginald hampir menolaknya, tetapi sebagai seorang kolektor barang aneh, absurditas adalah mata uangnya.
+
+Dia mulai merumuskan sebuah teori. Sniff-o-Flex 3000 adalah alat revolusioner yang hilang dari sejarah, sebuah kamera yang menangkap esensi aromatik dan emosional suatu subjek. Dan Existential Suds, dengan formulanya yang membingungkan, adalah satu-satunya zat di planet ini yang mampu "mengembangkan" film unik tersebut. Ini adalah penemuan yang akan mengubah dunia! Atau setidaknya membuat sesi mandinya jauh lebih menarik.
+
+## Eksperimen Agung dan Protes Tetangga
+
+Dipenuhi semangat penemu (atau mungkin hanya efek samping dari aroma kaus kaki hilang), Reginald memutuskan untuk melakukan eksperimen pamungkas. Dia akan merekam momen paling membahagiakannya: hari ketika dia berhasil menawar harga sebuah vas porselen Dinasti Qing palsu di pasar loak lain hingga 90% lebih murah dari harga yang diminta penjual (yang jelas-jelas tidak tahu apa-apa). Dia kembali ke sudut jalan tempat transaksi epik itu terjadi, mengarahkan Sniff-o-Flex ke udara kosong tempat dia berjabat tangan dengan penjual yang malang itu, dan memutar kenop "Hirup" dengan penuh perasaan.
+
+Malam itu, kamar mandi Reginald berubah menjadi laboratorium aromatik darurat. Dia menuangkan hampir setengah botol Existential Suds ke bak mandinya, melemparkan gulungan film ke dalam air sabun yang berbusa, dan menunggu dengan napas tertahan. Hasilnya tidak seperti yang dia bayangkan. Tidak ada gambar muncul di dinding ubin. Sebaliknya, kamar mandi itu meledak dalam pusaran kabut berwarna pelangi samar. Udara menjadi pekat dengan campuran aroma kemenangan murah, debu buku tua yang lembap, kepanikan ringan (mungkin dari penjual vas), dan tentu saja, aroma dasar kaus kaki hilang yang kini terasa seperti bagian permanen dari alam semesta Reginald.
+
+Kabut aromatik itu begitu pekat hingga mulai merembes keluar dari bawah pintu. Tak lama kemudian, terdengar gedoran keras. Itu Nyonya Periwinkle dari sebelah, seorang wanita yang komunikasinya terbatas pada keluhan tentang tingkat kebisingan dan bau aneh. "Reginald!" teriaknya melalui pintu. "Apa yang kau lakukan di sana? Baunya seperti pasar loak terbakar digabung dengan pabrik permen karet yang meledak!"
+
+## Sebuah Catatan Kecil yang Merusak Segalanya
+
+Di tengah pusaran kabut berwarna dan protes Nyonya Periwinkle, mata Reginald menangkap secarik kertas kecil yang mengapung keluar dari kompartemen film kamera yang kini terbuka. Kertas itu sedikit basah oleh air sabun, tetapi tulisannya masih bisa dibaca:
+
+*Properti Laboratorium Riset Wewangian Gagal - Eksperimen #7: Penangkap Aroma Molekuler (Model: Sniff-o-Flex 3000). Pengembang Kimiawi: Larutan SZ-42 (Nama Komersial Gagal: 'Existential Suds'). PERINGATAN: Data rekaman tidak stabil. Dapat menyebabkan disorientasi olfaktori, nostalgia akut pada subjek yang tidak terkait, dan/atau keluhan resmi dari asosiasi penghuni. Buang sesuai prosedur limbah kimia Kelas 3.*
+
+Reginald membaca catatan itu dua kali. Jadi, dia benar. Kamera itu memang menangkap aroma, dan *shower gel* itu memang pengembangnya. Tapi itu bukan penemuan revolusioner yang hilang. Itu hanyalah prototipe gagal dari laboratorium wewangian yang entah bagaimana bisa lolos ke alam liar dan berakhir di pasar loak sebagai ganjal pintu. Film yang baru saja ia "kembangkan" kemungkinan besar sudah berisi rekaman acak dari aroma-aroma gagal di laboratorium – mungkin campuran "Angin Laut Buatan" dan "Roti Bakar Gosong Pukul 3 Pagi". Momen kemenangan palsunya mungkin hanya tercampur sedikit di atasnya.
+
+Dia duduk di lantai kamar mandinya yang kini berbau seperti koktail membingungkan dari ambisi gagal dan kebersihan yang dipertanyakan. Tidak ada rahasia alam semesta yang terungkap, hanya konfirmasi bahwa dunia ini dipenuhi dengan proyek sains yang salah arah dan produk-produk aneh yang menunggu untuk dibeli oleh orang-orang seperti dia. Reginald menghela napas, kali ini napasnya sendiri, bukan dari kamera. Mungkin, pikirnya, sudah waktunya kembali mengoleksi perangko. Setidaknya perangko tidak mengeluarkan aroma kompleks atau membuat tetangga mengancam akan memanggil petugas pengendali hama.
+
+---
+**Illustration:** "A bewildered man, Reginald Piffle, sitting on the floor of a steamy, chaotic bathroom filled with faint, rainbow-colored mist. He's holding an old, weird-looking camera (Sniff-o-Flex 3000) in one hand and a bottle of bizarrely labeled shower gel ('Existential Suds') in the other. A tiny, soggy note is stuck to the camera. Outside the slightly ajar door, an angry neighbor's fist is visible, pounding on it. The overall mood is comically absurd and confusing."

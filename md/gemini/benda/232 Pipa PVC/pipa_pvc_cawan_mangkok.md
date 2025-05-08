@@ -1,0 +1,42 @@
+# Simfoni Saluran dan Sendok Sup Suci
+
+## Tentang Desa yang Terlalu Terhidrasi
+
+Desa Plumbum Asri, sebuah permukiman yang terselip di lipatan lembah yang tampaknya sengaja dilupakan oleh pembuat peta yang lebih tertarik pada kontur pegunungan yang dramatis, memiliki satu keunikan yang membingungkan para ahli meteorologi (jika saja ada yang pernah cukup tersesat untuk sampai ke sana). Desa ini selalu basah. Bukan basah karena hujan tropis yang romantis, melainkan basah yang meresap, lembap permanen yang membuat lumut tumbuh subur di sisi utara setiap bangunan dan kaus kaki tidak pernah benar-benar kering. Sumber kelembapan abadi ini, menurut kepercayaan turun-temurun yang dipegang teguh seperti orang memegang tiket lotre terakhir, adalah berkah dari sistem perpipaan PVC putih cemerlang yang menjalar di seluruh desa seperti sistem saraf pusat seekor gurita albino raksasa.
+
+Pipa-pipa ini, dengan diameter bervariasi dari setebal lengan binaragawan hingga selangsing sumpit, bukan sekadar saluran air biasa. Oh, tidak. Bagi penduduk Plumbum Asri, ini adalah arteri kehidupan, pembuluh nadi keberuntungan, dan sumber segala gosip—karena kadang-kadang, jika Anda menempelkan telinga ke tikungan tertentu pada malam yang tenang, Anda bisa mendengar suara gemericik yang mencurigakan mirip bisikan tetangga tiga rumah jauhnya.
+
+## Ritual Agung dan Wadah Keramat
+
+Puncak dari pemujaan pipa ini terjadi setahun sekali dalam sebuah acara yang dikenal sebagai "Ritual Penyucian Agung Melalui Saluran Terpilih," atau disingkat "Ritual Agung" oleh mereka yang tidak punya waktu untuk formalitas berlebihan. Inti dari ritual ini adalah pengaliran "Air Suci"—yang menurut legenda memiliki khasiat mulai dari menyembuhkan kutil hingga meningkatkan peluang menang arisan—dari Pipa Induk Utama (sebuah monstrositas PVC berdiameter satu meter yang meliuk anggun di atas balai desa) ke dalam Cawan Kemakmuran Abadi.
+
+Cawan ini, sebuah mangkok keramik berwarna krem pucat dengan sedikit retakan di bibirnya (yang dianggap sebagai 'tanda kesempurnaan ilahi'), diletakkan dengan khidmat di atas tumpuan batu yang dilapisi lumut (tentu saja). Setiap tahun, Kepala Desa, yang jabatannya diwariskan berdasarkan kemampuan meniup gelembung paling sempurna menggunakan air liur, akan membuka katup keran perunggu raksasa (yang sebenarnya terbuat dari kuningan murah yang dipoles) di Pipa Induk. Air Suci kemudian akan mengalir deras, mengisi Cawan hingga penuh, diiringi sorak-sorai penduduk desa yang sudah siap dengan jeriken dan botol plastik bekas untuk menampung tetesan berkah.
+
+Fakta bahwa Air Suci ini kadang-kadang memiliki aroma samar mirip kubis rebus yang terlupakan atau warna keruh seperti air cucian beras pertama, umumnya diabaikan atau, lebih sering, diinterpretasikan sebagai "ujian iman" atau "karakteristik unik dari berkah tahun ini." Seorang turis Jerman yang pernah kesasar (dan segera pergi setelah menyadari tidak ada sinyal Wi-Fi) sempat berkomentar bahwa air itu mengingatkannya pada saluran pembuangan di kampung halamannya, sebuah pernyataan yang dianggap sebagai penghujatan tingkat tinggi dan membuatnya nyaris dilempari terong busuk.
+
+## Krisis Perpipaan yang Mengguncang Iman
+
+Namun, tahun ini, seminggu sebelum Ritual Agung, bencana melanda. Bukan banjir bandang atau serangan belalang mutan, melainkan sesuatu yang jauh lebih mengerikan bagi penduduk Plumbum Asri: Pipa Induk Utama mampet. Tidak ada gemericik merdu, tidak ada tetesan embun di permukaannya, hanya keheningan mencekam yang biasanya hanya terdengar saat ada pengumuman kenaikan harga mi instan.
+
+Kepanikan menyebar lebih cepat daripada gosip tentang perselingkuhan Pak Lurah (yang ternyata hanya kesalahpahaman melibatkan seekor kambing yang mirip istrinya). Rapat darurat diadakan di balai desa. Para tetua, dengan wajah serius seperti orang yang baru saja menelan kamus, berdebat sengit tentang penyebab penyumbatan. Teorinya beragam, mulai dari sabotase oleh desa tetangga yang iri (Desa Kering Kerontang, yang ironisnya punya sumber mata air alami), hingga kemarahan arwah leluhur pipa (sebuah konsep yang baru diciptakan saat itu juga), sampai kemungkinan adanya seekor ular sanca raksasa yang memutuskan untuk tidur siang di dalam pipa.
+
+Tim "Ahli Pipa Swadaya Masyarakat" segera dibentuk, dipimpin oleh Pak Jajang, seorang pria bertubuh gempal yang klaim keahliannya didasarkan pada fakta bahwa ia pernah berhasil memperbaiki keran bocor di rumahnya sendiri (setelah tiga hari mencoba dan menyebabkan banjir kecil di kamar mandi). Metode mereka untuk mengatasi penyumbatan sama ilmiahnya dengan ramalan cuaca berdasarkan bentuk awan. Mereka mencoba meniup pipa dengan kompresor angin ban sepeda, memukulnya berirama dengan sendok sayur (berharap getarannya akan melonggarkan sumbatan), bahkan mencoba menyanyikan lagu-lagu penyemangat untuk pipa tersebut. Hasilnya nihil, kecuali suara "plok" yang menyedihkan saat kompresor meledak dan sendok sayur bengkok.
+
+## Wahyu di Ujung Saluran
+
+Di tengah keputusasaan, Budi, bocah lima tahun anak Kepala Desa yang dikenal suka memasukkan benda-benda aneh ke hidungnya, tiba-tiba nyeletuk, "Bebek Ayah hilang."
+
+Semua orang mengabaikannya. Mereka terlalu sibuk berdebat apakah doa bersama atau dinamit dosis rendah adalah solusi terbaik. Namun, Detektif Amatir Desa (gelar tidak resmi yang disandang oleh Bu Parmi, pemilik warung satu-satunya yang punya TV berwarna), teringat sesuatu. Bau aneh di dekat Cawan Kemakmuran itu... bau karet? Dan Kepala Desa memang punya koleksi bebek karet mandi yang ia banggakan.
+
+Dengan firasat buruk yang menggelitik seperti semut di celana, Bu Parmi, diikuti kerumunan yang penasaran, bergegas ke bagian Pipa Induk yang paling rendah, tepat sebelum keran perunggu palsu itu. Pak Jajang, dengan sisa tenaganya, berhasil membuka sambungan pipa di bagian itu (setelah salah membuka tiga sambungan lain yang menyemprotkan air keruh ke wajahnya).
+
+Dan di sana, tersangkut dengan posisi kepala di bawah dan ekor mencuat, adalah bebek karet berwarna kuning cerah milik Kepala Desa. Di belakangnya, menumpuklah segala macam sampah domestik yang seharusnya tidak berada di Pipa Induk Suci: beberapa bungkus deterjen kosong, sisa sayuran, dan sesuatu yang tampak mencurigakan seperti popok bayi bekas.
+
+Keheningan melanda. Lalu perlahan, seperti kepingan puzzle yang dipaksa masuk, kebenaran mulai terbentuk. Pipa Induk Utama itu... ternyata bukanlah saluran Air Suci dari sumber mata air mistis di puncak gunung. Pipa itu adalah saluran pembuangan utama dari kompleks rumah Kepala Desa yang terletak strategis di bukit tepat di atas desa. Kelembapan abadi desa? Bocoran dari pipa pembuangan yang sama. Air Suci? Yah, Anda bisa menebaknya sendiri.
+
+Dan Cawan Kemakmuran Abadi? Kepala Desa, dengan wajah merah padam antara malu dan ingin menangis, akhirnya mengaku. Itu bukan artefak kuno. Itu adalah mangkok sup favorit mendiang istrinya, yang ia letakkan di sana sebagai kenang-kenangan, dan entah bagaimana, seiring waktu, disalahartikan oleh penduduk desa sebagai wadah keramat.
+
+Ritual Agung tahun itu dibatalkan, digantikan oleh kerja bakti massal membersihkan saluran pembuangan dan diskusi canggung tentang perlunya sistem sanitasi yang lebih baik. Desa Plumbum Asri mungkin kehilangan sedikit 'kesuciannya' hari itu, tetapi setidaknya mereka mulai mencium bau yang sedikit lebih segar. Dan bebek karet Kepala Desa? Ia diberi gelar kehormatan "Penyumbat Agung" dan dipajang di balai desa, sebagai pengingat abadi bahwa terkadang, kebenaran paling mengejutkan bisa datang dalam bentuk mainan mandi.
+
+---
+**Illustration:** "A chaotic village scene in Plumbum Asri. Villagers in mismatched traditional clothes are frantically trying to unclog a giant white PVC pipe using absurd methods: one man blows into it with a bicycle pump that's exploding, another whacks it with a large soup ladle, while a group of elders chant solemnly. In the foreground, a small boy points innocently at a bright yellow rubber duck stuck headfirst in an open section of the pipe, surrounded by comical-looking debris like vegetable peels and detergent boxes. A slightly cracked ceramic bowl sits on a mossy pedestal nearby, looking utterly ordinary amidst the mayhem. The overall mood is one of bewildered panic and slapstick comedy."

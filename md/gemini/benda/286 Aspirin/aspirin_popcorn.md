@@ -1,0 +1,64 @@
+# Saga Pil Pening Kepala Berondong Jagung
+
+## Episod Satu: Denyut di Pelipis dan Desas-desus Berondong
+
+Bambang Pusingkirono sedang mengalami apa yang secara teknis dikenal di kalangan penderita sakit kepala kronis sebagai "Hari Kiamat Skala Kecil di Dalam Tempurung Kepala". Ini bukan sekadar pening biasa yang bisa diatasi dengan tidur siang atau mengompres dahi dengan kain basah berisi acar timun (sebuah metode yang pernah ia coba setelah membaca pamflet kesehatan yang sangat diragukan kebenarannya, yang ternyata ditulis oleh produsen acar timun). Tidak, ini adalah jenis sakit kepala yang membuat bola matanya terasa ingin mengajukan permohonan relokasi ke rongga lutut dan telinganya berdenging seperti orkestra gamelan yang semua pemainnya baru belajar memukul instrumen kemarin sore.
+
+Sumber masalah utamanya, selain fakta bahwa tengkoraknya tampaknya telah disewa tanpa sepengetahuannya sebagai lokasi syuting film aksi dengan ledakan berlebihan, adalah ketiadaan absolut aspirin. Kotak aspirin kesayangannya, sebuah artefak berharga yang biasanya ia simpan di sebelah koleksi perangko bergambar hewan pengerat langka, kini menampilkan pemandangan interior yang menyedihkan: kosong melompong, seolah mengejek penderitaannya dengan keheningan farmasi. Kepanikan mulai menggelitik tenggorokannya, sensasi yang tidak menyenangkan mirip mencoba menelan penghapus pensil utuh.
+
+Di Kota Praharaloka, sebuah kota yang lebih terkenal karena kompetisi tahunan memandikan kucing paling tidak kooperatif daripada ketersediaan obat 24 jam, mendapatkan aspirin setelah jam kerja normal adalah sebuah tantangan epik. Ini setara dengan mencoba menjelaskan teori relativitas kepada seekor marmut yang sedang sibuk mengunyah. Namun, di tengah keputusasaan yang mengental, secercah harapan (yang bisa jadi hanyalah gangguan visual akibat tekanan intra-kranial) muncul dalam bentuk gosip tingkat RT. Bu Parmi, tetangga sebelah yang jaringan informasinya menyaingi badan intelijen skala kecil dan tingkat akurasinya setara dengan lemparan dadu, pernah berbisik dengan nada konspiratif bahwa Joko Meletus, penjual popcorn keliling legendaris kota itu, memiliki "sentuhan magis" dalam berondong jagungnya. Sentuhan apa persisnya? Bu Parmi tidak yakin, matanya menyipit penuh rahasia, tapi ia bersumpah demi koleksi pot bonsainya bahwa ia pernah melihat Joko memasukkan "sesuatu yang putih, bulat, kecil seperti pil" ke dalam mesin popcorn raksasanya sambil menggumamkan sesuatu tentang "ketenangan batin dan jagung yang tercerahkan". Tentu saja, deskripsi samar ini bisa merujuk pada bola ngengat, permen Tic Tac rasa mint, atau bahkan kancing manset yang hilang, tetapi otak Bambang yang sedang berdenyut-denyut dengan kekuatan seribu palu kecil langsung melompat ke satu-satunya kesimpulan logis (baginya): Aspirin! Itu pasti aspirin! Sebuah solusi genius yang absurd: menyamarkan obat pahit dalam kelezatan mentega popcorn!
+
+## Episod Dua: Perburuan Gerobak Beraroma Mentega dan Obat Sakit Kepala
+
+Berbekal keyakinan yang dibangun di atas pondasi gosip dan kepala yang terasa seperti balon udara yang diisi terlalu penuh, Bambang memulai misi perburuannya: menemukan Joko Meletus dan gerobak popcornnya yang penuh teka-teki. Ini bukan tugas yang sepele. Joko dan kendaraannya, yang secara bombastis dinamai "Letusan Kebahagiaan 3000" (meskipun lebih mirip eksperimen sains gila yang melibatkan kaleng kerupuk, antena parabola bekas, dan dinamo sepeda yang tampaknya tidak terhubung ke mana pun), memiliki kebiasaan muncul dan menghilang dengan ketidakpastian yang membingungkan, seperti sinyal Wi-Fi gratis di tempat umum. Satu-satunya petunjuk keberadaan gerobak itu adalah suara dengungan rendah yang konstan dan misterius yang dipancarkannya. Beberapa penduduk kota berteori itu adalah efek samping dari sistem pemanas popcorn bertenaga nuklir mini; yang lain bersikeras itu adalah alat untuk berkomunikasi dengan koloni semut bawah tanah yang menguasai jaringan selokan kota. Bambang, dalam kondisi otaknya yang terganggu, memiliki teorinya sendiri: dengungan itu pasti semacam teknologi sonik canggih untuk menginfuskan aspirin secara merata ke setiap butir jagung. *Logis,* pikirnya, sambil meringis saat gelombang nyeri baru menghantam pelipisnya seperti ombak pasang.
+
+Dia mengikuti dengungan itu seperti ngengat tertarik pada lampu (sebuah ironi yang akan segera menjadi jelas), melintasi alun-alun kota yang diterangi cahaya bulan sabit dan lampu jalan yang berkedip-kedip secara sporadis. Melewati patung perunggu pendiri kota, Mayor Jenderal Purnawirawan Udel Santoso, yang ekspresinya selalu tampak seperti baru saja mencium bau kaus kaki basah. Akhirnya, di sudut jalan yang terlupakan, di bawah cahaya neon merah jambu dari sebuah toko serba ada yang iklannya menjanjikan "Diskon Aneh Setiap Selasa!", dia menemukannya. Letusan Kebahagiaan 3000 berdiri dengan megah (atau setidaknya, berdiri tegak), mengeluarkan aroma mentega cair dan dengungan yang familier.
+
+Joko Meletus sendiri berdiri di sampingnya, sosok jangkung dan kurus dengan senyum tipis yang abadi, seolah dia mengetahui lelucon kosmik yang tidak diketahui orang lain. Dia sedang terlibat dalam kontemplasi mendalam, menatap seekor ngengat raksasa yang hinggap dengan nyaman di antena gerobaknya. Tatapannya penuh hormat, seolah ngengat itu adalah seorang filsuf kuno yang baru saja menyampaikan kebijaksanaan mendalam tentang sifat sementara popcorn.
+
+"Permisi," Bambang memulai, suaranya serak dan sedikit putus asa, seperti pintu berengsel karat. "Anda... Pak Joko Meletus?"
+
+Joko menoleh dengan gerakan anggun yang tak terduga, senyumnya tetap terpaku. "Ah, seorang peziarah di malam yang penuh misteri dan aroma jagung," sapanya, nadanya datar dan menenangkan, seperti narator film dokumenter tentang kehidupan lumut. "Mencari pencerahan? Atau sekadar berondong jagung? Keduanya adalah perjalanan yang valid dalam skema besar alam semesta ini. Mau yang klasik asin, manis karamel, atau edisi terbatas 'Ledakan Rasa Tak Terduga Bulan Ini'?"
+
+## Episod Tiga: Negosiasi Absurd di Bawah Cahaya Neon Merah Jambu
+
+Bambang menarik napas gemetar, mencoba memfokuskan pikirannya yang kabur dan mengabaikan dengungan dari gerobak yang kini terasa seperti bor gigi mini yang bekerja di dalam telinganya. "Saya... saya dengar dari... sumber terpercaya... bahwa Anda punya... jenis popcorn yang... spesial?" tanyanya, memilih kata-katanya dengan hati-hati, merasa seperti sedang mencoba memesan senjata rahasia di toko roti.
+
+Kilatan aneh melintas di mata Joko, atau mungkin itu hanya pantulan lampu neon pada kacamata tebalnya. "Spesial? Oh, semua popcorn saya adalah entitas spesial, Tuan. Setiap butir jagung mentah adalah janji potensi, sebuah mikrokosmos kemungkinan yang menunggu untuk meledak menjadi aktualisasi diri yang renyah. Sebuah metafora yang indah untuk..."
+
+"Bukan, bukan itu maksud saya," potong Bambang, rasa sakitnya membuatnya tidak sabar untuk mendengar kuliah filsafat jagung. "Maksud saya... yang ada... *tambahan*?" Dia mencondongkan tubuh sedikit, berbisik seolah sedang membocorkan rahasia negara. "Yang bisa... menenangkan... kepala yang berdenyut?"
+
+Joko memiringkan kepalanya, seperti burung beo yang mencoba memahami konsep pajak penghasilan. "Menenangkan kepala? Popcorn adalah makanan untuk jiwa, sahabatku, bukan analgesik. Meskipun," dia mengetuk-ngetuk dagunya dengan jari panjang, "ada studi yang belum terbukti yang menyatakan bahwa suara letupan popcorn yang konsisten dapat menyelaraskan kembali chakra mahkota. Tapi itu mungkin hanya berlaku untuk individu yang sangat reseptif secara spiritual, atau mereka yang kebetulan memiliki chakra berbentuk seperti jagung."
+
+Keringat dingin mulai membasahi dahi Bambang. Apakah Joko ini benar-benar tidak tahu, atau dia sengaja bermain kucing-kucingan (atau mungkin ngengat-ngengatan) dengannya? "Tapi Bu Parmi bilang dia melihat Anda memasukkan sesuatu... putih... bulat... kecil..." desaknya, suaranya nyaris memohon.
+
+"Ah!" seru Joko tiba-tiba, wajahnya bersinar seperti baru saja memahami misteri alam semesta (atau setidaknya, misteri bahan popcornnya). "Anda pasti merujuk pada garam laut organik saya yang dipanen saat bulan purnama! Bentuknya memang cenderung bulat tak beraturan, warnanya putih murni, dan terlihat kecil jika dibandingkan, katakanlah, dengan semangka. Didatangkan khusus dari pulau terpencil yang penduduknya hanya berkomunikasi melalui siulan. Memberikan nuansa rasa yang... transenden."
+
+Bukan garam! Kepala Bambang terasa mau pecah. "Yang seperti... obat?" dia mencoba lagi, nadanya kini lebih mirip rengekan.
+
+Wajah Joko langsung berubah serius, senyumnya lenyap seperti ilusi optik. "Obat? Di dalam Letusan Kebahagiaan 3000? Gagasan yang mengerikan! Itu akan mencemari integritas rasa yang telah saya kembangkan dengan susah payah selama dua dekade! Bayangkan, popcorn rasa antasida! Atau lebih buruk lagi," dia bergidik dengan dramatis, "rasa... aspirin? Oh, horor!"
+
+## Episod Empat: Kebenaran yang Mengecewakan dan Dengungan yang Ternyata Penting
+
+Harapan Bambang runtuh seperti souffle yang pintunya dibanting. Rumor itu, seperti kebanyakan rumor yang melibatkan Bu Parmi dan interpretasinya yang liar, ternyata hanyalah asap tanpa api (atau dalam kasus ini, tanpa aspirin). Tidak ada pil ajaib di dalam popcorn Joko. Hanya garam bulan purnama, filosofi jagung, dan kekecewaan pahit. Sakit kepalanya, seolah merayakan kekalahan ini, mencapai crescendo baru, berdenyut seirama dengan dengungan sialan dari gerobak Joko.
+
+Tunggu sebentar. Dengungan itu.
+
+Sesuatu berklak di dalam otak Bambang yang sedang sakit (selain rasa sakit itu sendiri). "Suara apa itu sebenarnya dari gerobak Anda?" tanyanya, nada curiga menyelinap masuk.
+
+Joko mengangkat bahu dengan santai. "Oh, yang itu? Itu hanya pengusir ngengat ultrasonik frekuensi tinggi buatan saya sendiri. Anda tahu, ngengat di Praharaloka ini bukan ngengat biasa, mereka terorganisir dan memiliki selera terhadap jagung berkualitas. Mesin ini mengeluarkan suara yang tidak bisa didengar manusia, tapi sangat mengganggu bagi sistem navigasi ngengat. Harus diakui, frekuensinya kadang sedikit... liar. Tapi cukup efektif." Dia menepuk sisi logam gerobaknya dengan sayang.
+
+Sebuah bola lampu imajiner (yang untungnya tidak berdenyut atau berdengung) meledak di atas kepala Bambang. Ultrasonik. Frekuensi liar. Sakit kepala parah yang tidak wajar. Dia menatap Joko, lalu ke antena yang berdengung di atas gerobak, lalu kembali ke Joko yang tersenyum polos.
+
+"Pak Joko," katanya pelan, suaranya serak karena pencerahan yang tiba-tiba, "bisakah Anda... untuk sesaat saja... mematikan mesin pengusir ngengat itu?"
+
+Dengan ekspresi sedikit bingung, seolah diminta mematikan matahari, Joko memutar sebuah kenop besar berwarna merah di panel kontrol gerobaknya. Dengungan itu berhenti seketika. Keheningan yang menyusul terasa aneh, hampir berat. Tapi beberapa detik kemudian, keajaiban terjadi. Denyutan di kepala Bambang mulai melunak. Palu-palu kecil di dalam tengkoraknya mulai membereskan perkakas mereka. Kabut di otaknya perlahan terangkat.
+
+Dia menatap Joko dengan campuran rasa lega yang luar biasa dan kekesalan yang tak terlukiskan. "Saya rasa," katanya, suaranya kini lebih stabil, "saya tidak jadi beli popcorn malam ini. Tapi mungkin... Anda punya segelas air putih?"
+
+Joko, yang tampak sedikit kecewa karena transaksi popcorn dan diskusi ngengatnya terganggu, mengangguk pelan. "Air putih. Pilihan klasik. Hidrasi adalah fondasi kesehatan, sama seperti mentega asli adalah fondasi popcorn yang lezat. Kebetulan saya bawa beberapa botol." Dia kemudian merogoh saku rompinya yang penuh noda mentega dan mengeluarkan selembar kecil berisi beberapa tablet putih. "Dan omong-omong," tambahnya dengan santai, "saya selalu bawa aspirin cadangan. Untuk sakit kepala saya sendiri. Berdebat tentang eksistensialisme dengan ngengat kadang bisa sangat melelahkan."
+
+Bambang hanya bisa menatap tablet aspirin yang ditawarkan kepadanya, lalu ke gerobak yang kini sunyi, dan akhirnya tertawa. Tawa pelan yang sedikit histeris, tawa seseorang yang baru saja selamat dari serangan sonik ngengat dan kesalahpahaman farmasi yang absurd. Sungguh malam yang luar biasa aneh di Praharaloka.
+
+---
+**Illustration:** "A wide-eyed man (Bambang) clutching his head in relief, standing next to a bizarrely customized popcorn cart labeled 'Letusan Kebahagiaan 3000'. The cart has a large, now silent satellite dish antenna on top. The quirky vendor (Joko) is casually offering a small blister pack of aspirin, while a giant, confused-looking moth flutters away from the cart under the pink glow of a nearby neon sign advertising 'Exotic Pickled Onions'."

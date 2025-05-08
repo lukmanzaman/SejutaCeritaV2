@@ -1,0 +1,46 @@
+# Jalur Sutra Pribadi Barnaby
+
+## Tentang Pentingnya Terowongan dan Kegagalan Klasik
+
+Barnaby Sudiro adalah pria yang percaya pada angka. Bukan jenis angka yang Anda temukan dalam puisi atau lirik lagu cinta murahan, tetapi angka yang solid, dapat diandalkan, dan yang terpenting, dapat dihitung untuk mengoptimalkan eksistensinya. Setiap pagi, perjalanannya ke kantor adalah medan perang melawan ketidakefisienan yang mengerikan bernama lalu lintas perkotaan. Lima belas koma tujuh menit rata-rata terbuang hanya untuk melewati persimpangan tiga lampu merah pertama, sebuah fakta yang membuat giginya bergemeletuk lebih keras daripada mesin faksimile tua di kantornya.
+
+Tetangganya, Nyonya Esmeralda, adalah antitesis dari Barnaby. Dia memelihara rumah kaca besar di halaman belakangnya, sebuah struktur berkilauan yang tampak seperti katedral yang didedikasikan untuk klorofil. Barnaby tidak pernah mengerti daya tarik berkebun; baginya, itu adalah latihan kesia-siaan yang melibatkan terlalu banyak tanah dan terlalu sedikit spreadsheet. Nyonya Esmeralda sendiri adalah sosok yang tampak seperti baru saja keluar dari novel Victoria yang sedikit lembab, selalu mengenakan gaun panjang dan topi lebar, bahkan saat menyiram tanaman pukul enam pagi.
+
+Penemuan itu terjadi pada suatu Selasa pagi yang sangat tidak efisien. Saat mencoba rute alternatif melewati petak bunga marigold Nyonya Esmeralda (sebuah pelanggaran teritorial kecil demi menghemat 3,4 detik, menurut kalkulasinya), kakinya tersandung sesuatu yang keras di bawah lapisan tanah gembur. Setelah sedikit menggali dengan ujung sepatunya yang mengkilap (tindakan yang membuatnya merasa sangat tidak nyaman dan kotor), dia menemukan sebuah penutup logam berkarat dengan pegangan. Penasaran (sebuah emosi yang biasanya dia alokasikan hanya untuk laporan audit yang membingungkan), dia menariknya. Di bawahnya, terbentang sebuah lubang gelap yang menurun curam. Sebuah terowongan.
+
+Otak Barnaby yang terobsesi angka langsung berputar. Terowongan! Sebuah solusi elegan untuk masalah lalu lintas paginya! Dia dengan cepat melakukan perhitungan mental. Jika terowongan ini mengarah, katakanlah, lurus ke arah pusat kota, dia bisa memotong waktu tempuhnya menjadi mungkin hanya enam menit! Sebuah penghematan 8,7 menit per perjalanan! Dia hampir bisa merasakan efisiensi merayapi nadinya. Tentu saja, ada kemungkinan kecil terowongan itu hanya saluran pembuangan tua atau sarang makhluk bawah tanah yang tidak ramah, tapi potensi penghematan waktu terlalu menggiurkan untuk diabaikan. Narasi di kepalanya sudah mulai menyusun laporan efisiensi tentang penemuan brilian ini. (*Catatan pribadi narator: Optimisme Barnaby sering kali berbanding terbalik dengan tingkat realitas situasi.*)
+
+## Menuruni Lubang Kelinci (Versi Lebih Lembab dan Berbau Kompos)
+
+Keesokan paginya, berbekal senter (dipinjam dari kotak perkakas darurat yang tidak pernah disentuhnya) dan sandwich tuna untuk makan siang (yang baunya, harus diakui, cukup menyengat di ruang tertutup), Barnaby memulai ekspedisi efisiensinya. Dia menyelinap ke petak marigold Nyonya Esmeralda tepat saat fajar menyingsing, membuka penutup logam dengan derit protes yang mengerikan, dan mulai menuruni tangga logam yang licin ke dalam kegelapan.
+
+Terowongan itu sempit, lembab, dan berbau aneh – campuran tanah basah, sesuatu yang samar-samar seperti pupuk, dan jejak halus parfum lavender Nyonya Esmeralda. Barnaby mencoba mengabaikan ketidaknyamanan ini, fokus pada visinya tentang tiba di kantor sebelum mesin kopi selesai menyeduh. Sinar senternya menari-nari di dinding bata yang melengkung, sesekali menangkap kilatan mata kecil yang mungkin milik tikus, atau mungkin hanya pantulan dari tetesan air (dia lebih memilih opsi kedua).
+
+Dia berjalan selama apa yang terasa seperti selamanya, meskipun jam tangannya (yang disinkronkan dengan jam atom setiap malam) baru menunjukkan tiga menit dua puluh tujuh detik. Suara langkah kakinya bergema dengan cara yang membuatnya merasa diawasi. Dia mulai bertanya-tanya tentang asal-usul terowongan ini. Mungkin sisa perang? Jalur penyelundupan kuno? Proyek rahasia pemerintah yang ditinggalkan? Setiap teori terdengar lebih masuk akal daripada yang akan dia temukan. Di suatu titik, dia merasa sesuatu yang kecil terlepas dari jasnya dan jatuh dengan bunyi 'tik' yang nyaris tak terdengar di lantai terowongan. Ah, mungkin hanya kancing. Tidak penting dalam skema efisiensi besar.
+
+Akhirnya, secercah cahaya kehijauan muncul di depan. Bukan cahaya matahari pagi yang diharapkan, melainkan cahaya yang lebih lembut, lebih... artifisial. Dia mempercepat langkahnya, jantungnya berdebar karena antisipasi (dan mungkin sedikit kekurangan oksigen). Dia akan berhasil! Dia akan mengalahkan sistem!
+
+## Selamat Datang di Surga Hijau (yang Agak Lapar)
+
+Barnaby muncul dari ujung terowongan bukan ke trotoar pusat kota yang ramai, melainkan ke tengah-tengah hutan tanaman hijau yang subur dan eksotis. Udara terasa hangat dan lembap, penuh aroma bunga-bunga aneh dan tanah subur. Dia berdiri di atas lantai kerikil putih, dikelilingi oleh pakis raksasa, anggrek berwarna mustahil, dan... oh tidak. Itu adalah rumah kaca Nyonya Esmeralda. Dia telah berhasil melakukan perjalanan yang sangat efisien dari halaman belakang Nyonya Esmeralda ke... halaman belakang Nyonya Esmeralda, hanya saja dari dalam.
+
+Sebelum dia sempat memproses sepenuhnya skala kegagalan efisiensinya, sesuatu yang lain menarik perhatiannya. Beberapa tanaman di dekatnya tampak bergerak. Bukan gerakan tertiup angin (karena tidak ada angin di dalam rumah kaca), tetapi gerakan yang lebih... disengaja. Tanaman Venus Flytrap membuka dan menutup rahang hijaunya dengan irama yang tampak penuh harap. Tanaman Kantong Semar (Nepenthes) yang besar bergoyang lembut, kantong-kantongnya yang menganga tampak seperti mulut-mulut kecil yang menunggu diberi makan. Semuanya tampak menatapnya. Atau lebih tepatnya, menatap sandwich tuna di tangannya.
+
+Tiba-tiba, dengan suara mendesis keras, sistem irigasi otomatis menyala. Pancaran air dingin menyemprot Barnaby dari segala arah, membuatnya basah kuyup dan semakin panik. Bersamaan dengan itu, alarm yang melengking mulai berbunyi, bergema di dalam kubah kaca.
+
+Pintu di ujung rumah kaca terbuka, dan Nyonya Esmeralda muncul, mengenakan jubah satin berwarna ungu dan memegang sekop kecil seperti tongkat kerajaan. Dia tidak tampak marah. Dia tidak tampak terkejut. Dia hanya tampak... sedikit geli.
+
+"Ah, Barnaby," katanya dengan nada tenang yang mengerikan. "Sudah kuduga ventilasi komposku agak tersumbat akhir-akhir ini. Materi organik yang masuk biasanya lebih kecil. Dan tidak membawa sandwich tuna."
+
+Barnaby hanya bisa melongo, air menetes dari ujung hidungnya. "Ventilasi... kompos?"
+
+"Tentu saja," jawab Nyonya Esmeralda, memberi isyarat ke arah terowongan. "Sistem pembuangan limbah organik tercanggih. Semua sisa tanaman, kulit buah, bahkan sesekali tikus malang, masuk ke sana. Terurai secara alami, menghasilkan kompos super untuk Nepenthes kesayanganku." Dia menepuk salah satu kantong semar raksasa dengan penuh kasih sayang. Tanaman itu tampak mendengkur, jika tanaman bisa mendengkur. "Mereka sangat menyukai aroma protein hewani, kau tahu. Alarm itu? Sensor materi organik asing berukuran besar."
+
+Barnaby merasa lututnya lemas. Obsesinya pada efisiensi telah membawanya menjadi calon kompos berjalan.
+
+"Nah," kata Nyonya Esmeralda, senyum tipis bermain di bibirnya. "Karena kau sudah di sini, mungkin kau bisa membantu menyiram sebentar? Lewat pintu depan saja keluarnya nanti. Jauh lebih... konvensional."
+
+Setengah jam kemudian, Barnaby Sudiro berjalan keluar dari gerbang depan Nyonya Esmeralda, masih sedikit basah, berbau kompos dan tuna, dan membawa trauma baru tentang jalan pintas. Dia melirik jam tangannya. Dia terlambat dua puluh tiga menit ke kantor. Rekor terburuknya minggu ini. Dia menghela napas panjang, menerima nasibnya, dan berjalan menuju kemacetan pagi yang sudah dikenalnya, merasa sedikit lebih menghargai kebosanan yang dapat diprediksi. Di belakangnya, di rumah kaca, Nyonya Esmeralda menemukan kancing jas berkilau di lantai dekat mulut terowongan komposnya, menambahkannya ke koleksi 'artefak ventilasi' yang aneh. Efisiensi, pikir Barnaby getir, terkadang hanyalah cara yang sangat rumit untuk berakhir di tempat yang salah dengan tanaman karnivora yang terlalu ramah.
+
+---
+**Illustration:** "A slightly panicked, nerdy man in a damp business suit (Barnaby) standing awkwardly inside a lush, oversized greenhouse, surrounded by bizarrely attentive carnivorous plants (Venus flytraps snapping eagerly, pitcher plants looking hopeful). He's holding a dripping tuna sandwich. In the background, an elegant, eccentric old lady (Nyonya Esmeralda) in a purple robe watches him with amusement, holding a small trowel like a scepter. The entrance to a dark, dirty tunnel is visible behind Barnaby. The overall style should be quirky, detailed, and humorously absurd, reminiscent of vintage science illustration meets cartoon chaos."

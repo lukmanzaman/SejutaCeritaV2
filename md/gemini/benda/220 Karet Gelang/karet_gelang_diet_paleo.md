@@ -1,0 +1,46 @@
+# Lingkaran Kenyal Pembebas Perut Buncit
+
+## Sebuah Pencerahan Elastis di Lorong Kehidupan
+
+Reginald Piffle bukanlah tipe pria yang Anda perhatikan dua kali. Atau bahkan sekali, jika boleh jujur. Dia adalah jenis individu yang tampaknya dirancang oleh komite yang sangat bosan, dengan tingkat kekrem-an umum yang biasanya hanya dicapai oleh puding roti yang dibiarkan terlalu lama di konter dapur. Masalah utamanya, selain keberadaannya yang secara umum tidak menarik, adalah lingkar pinggangnya, yang tampaknya memiliki ambisi teritorialnya sendiri dan terus berkembang melampaui batas-batas kesopanan geografis yang diterima.
+
+Selama bertahun-tahun, Reginald telah mencoba berbagai metode penurunan berat badan, mulai dari diet sup kubis (yang membuatnya dijauhi oleh kolega dan tanaman rumahnya sendiri) hingga program kebugaran yang melibatkan teriakan motivasi dari instruktur yang otot bisepnya lebih besar dari kepala Reginald. Semuanya gagal secara spektakuler. Hingga suatu hari yang menentukan, saat sedang menavigasi labirin internet yang keruh—tempat di mana logika sering kali mengambil cuti panjang tanpa pamit—ia menemukan sebuah blog. Blog itu tidak dirancang dengan baik, menggunakan font Comic Sans dengan latar belakang pelangi yang menyilaukan, tetapi judulnya menarik perhatian Reginald: "Kembali ke Akar: Diet Paleo Jepret - Rahasia Leluhur yang Hilang (dan Karet Gelang Anda)".
+
+Menurut blog tersebut, yang ditulis oleh seseorang yang hanya dikenal sebagai "Grog si Bijak Modern", diet paleo yang populer selama ini salah kaprah. Manusia purba, klaim Grog, tidak hanya makan daging dan sayuran; mereka adalah pemburu-pengumpul yang ulung menggunakan teknologi puncak zaman batu: karet gelang. Tentu saja, Grog mengakui, karet gelang vulkanisir modern belum ditemukan saat itu, tetapi ia berteori bahwa manusia purba menggunakan "untaian usus mamut yang dikeringkan dan diikat secara cerdik" atau "akar rambat elastis tertentu" yang fungsinya, secara esensial, sama. Kunci diet ini, menurut Grog, adalah hanya mengonsumsi makanan yang *secara teoritis* bisa Anda peroleh atau "jepret" menggunakan karet gelang standar kantor. Ini, katanya, menyelaraskan metabolisme modern dengan "getaran pemburu primal" kita. Reginald, yang putus asa dan mungkin sedikit kekurangan oksigen karena ikat pinggangnya yang terlalu ketat, langsung terpikat. Ini terdengar ilmiah. Atau setidaknya, *terdengar* seperti sesuatu yang mungkin ilmiah jika Anda tidak terlalu memikirkannya.
+
+## Ekspedisi Berburu di Hutan Beton
+
+Berbekal sekotak karet gelang baru (ia memilih warna kuning cerah, karena Grog menyarankan warna cerah "meningkatkan energi chi berburu"), Reginald memulai rezim barunya. Sarapan menjadi tantangan pertama. Apakah sebutir telur rebus bisa "dijepret"? Secara teknis, mungkin. Tapi kemungkinan besar akan berakhir sebagai mural abstrak di dinding dapur. Reginald memutuskan untuk lebih konservatif: ia berhasil "menjepret" selembar daun selada dari jarak tiga puluh senti. Itu dianggap sukses.
+
+Makan siang lebih ambisius. Reginald pergi ke supermarket lokal, karet gelang andalannya terselip di saku seperti seorang koboi dengan pistol enam pelurunya. Dia mendekati bagian buah dengan hati-hati, matanya tertuju pada sebiji apel merah mengkilap. Mengambil posisi menembak yang ia lihat di film laga murahan, Reginald menarik karet gelangnya. Jepretan itu meleset jauh, mengenai seorang wanita tua yang sedang memilih alpukat, yang kemudian menatap Reginald dengan tatapan yang bisa membekukan lava cair. Reginald bergumam meminta maaf dan memutuskan bahwa apel mungkin terlalu "buruan besar" untuk levelnya saat ini. Dia beralih ke target yang lebih kecil: sebiji anggur. Setelah tiga kali percobaan yang gagal (satu mengenai langit-langit, satu lagi menghilang secara misterius di bawah rak), ia akhirnya berhasil mengenai anggur itu, membuatnya menggelinding jatuh ke lantai. Merasa seperti pemburu ulung, Reginald memungut anggurnya dan memakannya dengan penuh kemenangan, mengabaikan tatapan aneh dari manajer toko.
+
+Perjuangan berlanjut. Makan malam sering kali terdiri dari apa pun yang bisa ia jepret di mejanya sendiri: remah roti (dianggap sebagai "biji-bijian purba"), setitik saus tomat kering ("buah beri liar yang difermentasi"), dan sesekali, seekor semut yang malang ("protein hewani mikro"). Dia mulai mengembangkan teori rumit tentang elastisitas karet gelang yang berbeda. Karet gelang merah, menurutnya, paling baik untuk "menjepret" sayuran akar, sementara yang biru lebih cocok untuk buah beri. Yang hijau, entah kenapa, sepertinya hanya efektif untuk menjepret klip kertas, yang jelas tidak paleo.
+
+## Persekutuan Cincin Kuno
+
+Melalui tautan di blog Grog, Reginald menemukan forum online kecil bernama "Lingkar Primal". Di sana, para penganut Diet Paleo Jepret berbagi tips dan kisah sukses (yang meragukan). Dialog di forum itu adalah sebuah studi kasus dalam absurditas kolektif.
+
+**Pengguna "PaleoPete78"**: *Ada yang punya tips menjepret brokoli? Batangnya terlalu keras untuk karet gelang standar saya (#32).*
+**Pengguna "JungleJane"**: *Pete, coba gunakan teknik Jepretan Ganda. Satu karet untuk melunakkan batang, satu lagi untuk 'menangkap' kuntumnya. Perlu latihan, tapi sepadan. Saya berhasil 'memburu' brokoli seberat 200g kemarin!*
+**Pengguna "GrogSiBijakModern" (Admin)**: *Ingat, saudara-saudariku! Energi primal ada di dalam jepretan itu! Jangan fokus pada makanannya, fokus pada AKSI berburunya! Dan jangan lupa beli suplemen "Getah Purba" kami, diskon 10% minggu ini!*
+
+Reginald merasa telah menemukan komunitasnya. Orang-orang ini mengerti. Mereka memahami perjuangan eksistensial dalam mencoba "berburu" sepotong keju cottage dengan seutas karet. Dia bahkan mulai berpartisipasi aktif, membagikan teorinya tentang kode warna karet gelang, yang diterima dengan antusiasme yang mengkhawatirkan.
+
+## Retakan dalam Realitas Karet
+
+Namun, seiring berjalannya waktu, ada sesuatu yang terasa janggal. Pertama, berat badan Reginald tidak turun. Malah, sepertinya naik sedikit, mungkin karena dia secara tidak sadar mulai mengonsumsi lebih banyak udara saat berkonsentrasi menjepret makanannya. Kedua, dia mulai mengembangkan kebiasaan aneh: mengunyah karet gelang bekas saat stres, yang rasanya ternyata tidak terlalu buruk, sedikit seperti cumi-cumi yang sangat alot.
+
+Puncaknya datang suatu sore yang mendung. Saat sedang membersihkan laci mejanya yang penuh dengan karet gelang berbagai ukuran dan warna (koleksinya sekarang menyaingi toko alat tulis kecil), ia menemukan sebuah map tua dari pekerjaan lamanya di sebuah perusahaan pemasaran yang terkenal karena kampanye iklannya yang aneh dan sering kali gagal. Di dalam map itu ada proposal untuk kampanye viral yang ditolak: "Proyek Karet Gelang Paleo: Bisakah Kita Membuat Orang Percaya Apa Saja?" Proposal itu menguraikan rencana untuk menciptakan tren diet palsu yang absurd untuk membuktikan betapa mudahnya memanipulasi konsumen online, sekaligus sebagai cara cerdik untuk menghabiskan surplus inventaris karet gelang berwarna neon perusahaan. Penulis proposal itu? Barry Grumbles, mantan kolega Reginald yang terkenal iseng, yang nama samarannya di forum game online adalah... Grog.
+
+Semuanya runtuh dalam benak Reginald. Diet Paleo Jepret. Grog si Bijak Modern. Komunitas Lingkar Primal. Semuanya adalah lelucon rumit yang dirancang oleh Barry, kemungkinan besar saat sedang bosan di suatu Selasa sore. Tidak ada energi chi berburu. Tidak ada getaran primal. Hanya sekumpulan karet gelang dan orang-orang yang mudah tertipu seperti dirinya.
+
+## Donat Penebusan
+
+Reginald duduk terdiam di kursinya, dikelilingi oleh bukti fisik kebodohannya yang elastis. Dia menatap karet gelang kuning cerah di tangannya. Selama berminggu-minggu, benda ini adalah totemnya, kunci menuju versi dirinya yang lebih ramping dan lebih purba. Sekarang, itu hanyalah sepotong karet.
+
+Perlahan, sebuah senyum tipis muncul di wajah Reginald. Bukan senyum kemenangan, tetapi lebih seperti senyum seseorang yang baru saja menyadari bahwa alam semesta mungkin memiliki selera humor yang sangat, sangat aneh. Dia berdiri, berjalan keluar dari kantornya, melewati supermarket tempat ia pernah berburu anggur dengan susah payah, dan langsung menuju toko donat di seberang jalan.
+
+Dia memesan donat terbesar yang mereka miliki, yang dilapisi gula merah muda mencolok dan taburan warna-warni. Dia memegangnya sejenak, mengagumi bentuknya yang tidak aerodinamis dan sama sekali tidak bisa dijepret. Lalu, dengan khidmat, dia memakannya. Rasanya luar biasa. Mungkin tidak paleo, tapi setidaknya, itu nyata. Dan untuk saat ini, itu sudah lebih dari cukup. Dia bahkan tidak perlu menjepretnya.
+
+---
+**Illustration:** "A slightly overweight man, Reginald Piffle, wearing a comical caveman-style tunic over his office shirt and tie, stands proudly in a supermarket aisle, holding up a single grape impaled on the end of a bright yellow rubber band stretched taut in a makeshift slingshot. Around him, other shoppers stare in bewildered amusement. The scene is brightly lit and absurdly mundane."

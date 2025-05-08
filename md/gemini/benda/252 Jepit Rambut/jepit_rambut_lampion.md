@@ -1,0 +1,50 @@
+# Festival Rambut Bersinar di Kota Gelap Gulita
+
+## Tentang Pentingnya Birokrasi dan Aksesori Kepala
+
+Di sudut alam semesta yang secara geografis tidak terlalu penting, namun secara administratif luar biasa rumit, terdapat Kota Remang-Remang. Nama ini, harus diakui, kurang imajinatif, mengingat kondisi pencahayaan kota tersebut memang konsisten berada di spektrum antara “agak suram” hingga “lubang hitam mini”. Ironisnya, atau mungkin justru karena itu, warga Kota Remang-Remang memiliki obsesi kolektif yang berbatasan dengan fanatisme terhadap Festival Lampion Tahunan mereka. Sebuah peristiwa di mana ribuan sumber cahaya redup dinyalakan serentak, mengubah kota dari “gelap gulita” menjadi sekadar “cukup gelap untuk menabrak tiang listrik yang tidak Anda lihat”.
+
+Di jantung pusaran antusiasme berpendar ini, berdirilah sebuah institusi agung yang namanya saja sudah cukup membuat orang awam mengernyitkan dahi: Departemen Keselarasan Estetika Ornamen Kepala dan Penerangan Temporer, atau lebih akrab (bagi segelintir orang yang cukup malang untuk mengenalnya) disebut DKE-OKPT. Saya, Budi Pranoto, adalah salah satu roda penggerak kecil namun—saya yakinkan Anda—vital dalam mesin birokrasi megah ini. Tugas kami? Oh, sederhana saja. Kami memastikan bahwa setiap jepit rambut, bando, atau aksesori kepala lainnya yang dikenakan oleh warga selama puncak festival memiliki “keserasian spektral” yang tepat dengan lampion yang mereka bawa. Ya, Anda tidak salah baca. Ada formulirnya. Formulir JR-LMP/VIIb, tepatnya. Sebuah mahakarya delapan halaman bolak-balik yang melibatkan diagram warna, tabel referensi silang jenis bahan jepit, dan kolom untuk nomor registrasi lampion. Kebanyakan orang menganggap pekerjaan saya sepele. Mereka tidak mengerti. Mereka tidak menghargai *seni* dari regulasi estetika yang presisi. Mereka tidak tahu betapa berbahayanya ketidakselarasan fotonik antara jepit berbahan plastik polipropilena dan lampion kertas minyak bermotif ikan koi. Kekacauan bisa terjadi. Setidaknya, itulah yang selalu dikatakan Pak Kuncoro, atasan saya.
+
+Namun, ada satu duri dalam daging birokrasi kami yang halus. Satu kerikil di sepatu regulasi kami yang mengkilap. Namanya Bu Retno. Seorang wanita sepuh dengan senyum ramah dan tatapan mata yang seolah berkata, “Formulir Anda bagus, Nak, tapi saya lebih percaya pada resep kue lumpur warisan nenek saya.” Masalah utamanya adalah jepit rambut pusaka miliknya. Sebuah benda berwarna magenta pudar yang bentuknya ambigu, antara capung gepeng dan sendok teh yang menyerah pada hidup. Jepit ini, oh horor, *tidak terdaftar* dalam sistem kami. Tidak ada di database. Tidak tercantum dalam lampiran peraturan mana pun. Dan Bu Retno memakainya. Setiap tahun. Dengan lampion buatannya sendiri yang bentuknya selalu membingungkan (tahun lalu mirip brokoli, tahun sebelumnya seperti ginjal yang murung).
+
+## Misi Mustahil dan Misteri Magenta
+
+Festival tinggal dua minggu lagi. Suasana di kantor DKE-OKPT mulai tegang, yang biasanya berarti mesin fotokopi ngadat atau persediaan teh celup menipis. Pak Kuncoro, pria yang tingkat kecemasannya berbanding lurus dengan jumlah formulir yang belum ditandatangani di mejanya, memanggil saya ke ruangannya. Ruangan itu beraroma campuran kertas tua, kepanikan laten, dan semir sepatu berlebih.
+
+“Budi!” sapanya, suaranya sedikit bergetar. “Masalah Bu Retno. Harus diselesaikan. Tahun ini. Tanpa kecuali.” Matanya melirik tumpukan formulir JR-LMP/VIIb yang ditolak karena alasan seperti “warna jepit terlalu ceria untuk lampion berbentuk kelelawar.”
+
+“Tapi, Pak,” saya mencoba berargumen, “Bu Retno itu… agak sulit diajak bekerja sama dalam hal kepatuhan regulasi ornamen kepala.”
+
+“Saya tidak peduli, Budi!” bentak Pak Kuncoro, nyaris menumpahkan tehnya ke diagram alur prosedur pengajuan banding warna jepit. “Kalau jepit magenta itu muncul lagi tahun ini tanpa nomor registrasi yang valid, harmoni spektral seluruh festival bisa terganggu! Bisa-bisa… bisa-bisa lampionnya tidak sinkron!” Dia bergidik. “Saya tidak mau membayangkannya. Selesaikan, atau Anda akan saya pindahkan ke divisi Pengawasan Kebersihan Stapler.” Ancaman pamungkas.
+
+Maka dimulailah upaya diplomatik saya yang kikuk untuk mendekati Bu Retno. Setiap kali saya mencoba membahas Formulir JR-LMP/VIIb, beliau dengan lihai mengalihkan pembicaraan.
+
+“Oh, formulir itu, Nak Budi?” katanya suatu sore sambil menyiram tanaman lidah buaya yang tampak sama skeptisnya dengan pemiliknya. “Warnanya bagus, seperti terong Belanda. Ngomong-ngomong soal terong, sudah coba resep semur terong pakai kemiri sangrai? Atau jangan-jangan merpati pos di depan rumah itu agen rahasia pemerintah yang mengawasi konsumsi terong kita?”
+
+Sementara itu, desas-desus tentang “Lampion Agung” mulai beredar di warung kopi dan grup gosip ibu-ibu kompleks. Konon, ini adalah lampion legendaris dari masa lalu, yang sinarnya begitu cemerlang hingga bisa membuat malam terasa seperti siang bolong yang agak aneh. Legenda mengatakan lampion ini hanya bisa dinyalakan oleh “resonansi estetika yang sempurna,” sebuah konsep yang terdengar sangat DKE-OKPT, sejujurnya. Kebanyakan orang, termasuk saya, menganggapnya omong kosong. Fokus kami adalah memastikan lampion Pak RT tidak terlalu merah jambu untuk jepit rambut hijau lumut istrinya.
+
+Putus asa, saya mulai menggali lebih dalam ke arsip peraturan DKE-OKPT yang berdebu. Di bagian paling bawah tumpukan, dalam sebuah dokumen berjudul “Panduan Tambahan Mengenai Interferensi Kromatik Minor pada Aksesori Berbahan Non-Standar (Revisi ke-17)”, saya menemukan catatan kaki kecil di Pasal 1138 ayat Z sub-bagian Kutu Rambut. Catatan itu menyebutkan sesuatu tentang “frekuensi harmonik jepit magenta dalam kondisi iluminasi spesifik…” tapi sisa kalimatnya hilang, termakan usia atau mungkin ngengat birokrasi. Magenta. Seperti jepit Bu Retno. Ini pasti petunjuk! Atau mungkin hanya kebetulan yang sangat spesifik.
+
+## Malam Penuh Cahaya (dan Sedikit Kebingungan)
+
+Malam festival tiba. Udara dipenuhi aroma kembang api yang belum dinyalakan, gula kapas, dan kecemasan laten khas DKE-OKPT. Ribuan warga berparade dengan lampion mereka yang telah disetujui dengan susah payah, masing-masing memegang Formulir JR-LMP/VIIb rangkap tiga sebagai bukti kepatuhan. Semuanya tampak berjalan sesuai prosedur.
+
+Lalu, Bu Retno muncul. Seperti biasa, terlambat sedikit, dengan senyum misteriusnya. Jepit magenta pudar itu bertengger manis di sanggulnya yang rapi. Lampion yang dibawanya kali ini berbentuk… yah, sulit dijelaskan. Mungkin perpaduan antara ubi jalar dan awan kumulonimbus. Tanpa nomor registrasi, tentu saja. Pak Kuncoro di samping saya hampir pingsan.
+
+Bu Retno berhenti di tengah alun-alun, mengangkat lampion ubi-awan-nya, dan menyalakannya dengan korek api biasa. Tidak ada drama, tidak ada efek khusus. Hanya api kecil di dalam kertas minyak. Tapi kemudian, sesuatu yang aneh terjadi.
+
+Jepit rambut magenta di kepala Bu Retno mulai bergetar pelan. Sangat pelan pada awalnya, seperti dengungan nyamuk yang sopan. Lalu getarannya semakin kuat, dan jepit itu mulai memancarkan cahaya magenta redup, seperti kunang-kunang yang sedang galau. Serentak, ribuan lampion lain di seluruh kota mulai meredup. Bukan padam total, tapi cahayanya seperti tersedot, tertarik ke satu titik. Ke lampion berbentuk aneh milik Bu Retno, yang kini bersinar semakin terang, semakin cemerlang, hingga cahayanya menyilaukan.
+
+Dalam sekejap, Kota Remang-Remang tidak lagi remang-remang. Kota itu terang benderang. Lebih terang dari siang hari di padang pasir saat matahari tepat di atas kepala. Warga ternganga, melindungi mata mereka. Pak Kuncoro benar-benar pingsan kali ini.
+
+Saat itulah saya sadar. Catatan kaki itu. Frekuensi harmonik. Jepit magenta itu bukan sekadar pusaka keluarga. Itu adalah *konduktor resonansi*. Sebuah artefak kuno yang entah bagaimana selamat dari modernisasi dan regulasi. Dan Lampion Agung? Itu bukan satu lampion fisik. Itu adalah *seluruh jaringan lampion kota ini*. Ribuan cahaya kecil yang hanya bisa mencapai potensi penuh mereka, bersinar sebagai satu kesatuan, jika ada katalis yang tepat. Jepit magenta itulah katalisnya. Peraturan DKE-OKPT yang absurd tentang keselarasan spektral, yang kami pikir hanya omong kosong birokrasi, ternyata tanpa sadar didasarkan pada legenda kuno ini. Para pendiri departemen mungkin tahu, tapi pengetahuan itu hilang ditelan rapat evaluasi anggaran dan memo antar-divisi.
+
+Di tengah cahaya yang menyilaukan, Bu Retno menoleh ke arah saya, tersenyum lebih lebar. “Mau coba kue lumpur, Nak Budi? Resep baru, pakai sedikit vanili.”
+
+Pak Kuncoro, yang baru saja siuman namun jelas tidak bisa melihat apa-apa karena silau, menepuk-nepuk udara di depannya. “Budi! Kerja bagus! Anda… Anda saya promosikan! Jadi… jadi Kepala Divisi Sinkronisasi Luminositas Aksesori Kepala!”
+
+Malam itu, saya menulis memo panjang tentang pentingnya melestarikan jepit rambut magenta dan merevisi Formulir JR-LMP/VIIb untuk memasukkan kolom “Potensi Resonansi Kuno.” Memo itu mungkin akan hilang besok pagi di tumpukan berkas lain. Tapi setidaknya, untuk satu malam, birokrasi yang membingungkan ini secara tidak sengaja telah menyalakan terang di Kota Remang-Remang. Dan itu, entah bagaimana, terasa cukup memuaskan. Meskipun saya masih tidak yakin bagaimana menjelaskan semua ini dalam laporan evaluasi kinerja tahunan saya. Mungkin saya akan fokus pada bagian kue lumpurnya saja.
+
+---
+**Illustration:** "An elderly woman with a mischievous smile wearing a faded magenta hairpin that glows faintly, holding aloft a bizarrely shaped lantern (like a sweet potato crossed with a cloud). Around her, a dimly lit town square is suddenly bathed in blinding light, causing bureaucrats in ill-fitting suits to shield their eyes or faint dramatically. One bureaucrat is accidentally promoting another bewildered-looking official amidst the chaos. The overall style is quirky, slightly surreal, and comically bureaucratic."

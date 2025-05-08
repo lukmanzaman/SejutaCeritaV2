@@ -1,0 +1,42 @@
+# Kenangan Yang Terbakar Secara Spontan
+
+## Tentang Proyek Monumental (dan Agak Murah)
+
+Perkenalkan, saya Budi Prakoso, Ketua Panitia Buku Tahunan Angkatan 2024 SMA Harapan Bangsa Jaya Selamanya (nama sekolahnya memang agak berlebihan, tapi semangatnya patut dihargai). Tugas menyusun buku tahunan, seperti yang Anda mungkin atau mungkin tidak ketahui, adalah sebuah kehormatan yang dibalut tanggung jawab seberat gajah hamil kembar tiga. Ini bukan sekadar kumpulan foto wajah-wajah canggung berjerawat dengan kutipan filosofis hasil *copy-paste* dari internet. Oh, bukan. Ini adalah artefak sejarah, kapsul waktu yang akan membuat keturunan kita kelak bertanya-tanya, "Kenapa kakek buyutku pakai model rambut aneh begitu?"
+
+Prosesnya, tentu saja, tidak semulus jalan tol yang baru diresmikan gubernur. Dimulai dari sesi foto yang dijadwalkan ulang tujuh kali karena berbagai alasan, mulai dari hujan meteor lokal (yang ternyata hanya gerimis biasa), serangan wabah kantuk massal di kelas XII IPS 3, hingga insiden di mana fotografer kami, Mas Joko "Lensa Berembun", secara tidak sengaja mengunci dirinya di dalam lemari properti selama enam jam hanya berbekal sebungkus biskuit dan tekad baja.
+
+Lalu ada drama pemilihan tema. Setelah perdebatan sengit antara "Glamor Hollywood" (usulan geng populer yang sepertinya salah mengira buku tahunan sebagai audisi FTV), "Kembali ke Alam" (usulan klub pecinta alam yang ingin sesi foto di puncak gunung sambil memeluk pohon), dan "Estetika Minimalis Monokrom ala Skandinavia" (usulan satu siswa hipster yang tidak ada yang mengerti maksudnya), kami akhirnya mencapai kompromi jenius: "Masa Depan Cerah Penuh Warna... dengan Anggaran Terbatas."
+
+Ya, anggaran. Kata keramat yang menghantui setiap rapat panitia seperti hantu penagih utang. Di sinilah peran saya sebagai ketua menjadi krusial. Saya, dengan kecerdasan finansial setajam silet (yang sudah agak tumpul), berhasil menemukan solusi brilian untuk pos pengeluaran terbesar: kertas. Melalui sebuah forum daring yang sangat eksklusif (dibutuhkan tiga kali salah ketik *captcha* untuk masuk), saya menemukan pemasok kertas daur ulang super-ekonomis dengan kualitas... yah, unik. Namanya "Kertas Abadi Jaya Lestari", terdengar sangat ramah lingkungan, bukan? Deskripsinya menjanjikan "tekstur artistik dengan karakter kuat". Saya pikir, sempurna! Hemat anggaran dan peduli bumi. Dua burung dengan satu batu (yang dilempar dengan sangat hati-hati agar tidak kena burungnya).
+
+## Malam Puncak yang Sedikit... Menyala
+
+Tibalah malam puncak kelulusan, sebuah acara sakral yang dipusatkan di lapangan belakang sekolah, lengkap dengan api unggun raksasa yang kayunya dikumpulkan oleh tim pramuka dengan semangat membara (dan sedikit keluhan soal nyamuk). Buku tahunan, yang baru saja tiba dari percetakan dengan bau tinta yang khas (dan sedikit aroma kimia tak teridentifikasi dari "tekstur artistik" kertasnya), siap dibagikan. Suasananya khidmat, haru biru, dan sedikit bau asap.
+
+Kepala sekolah memberikan pidato panjang lebar tentang meraih bintang dan menggapai mimpi, yang sebagian besar audiensnya hanya dengarkan sambil mengipasi nyamuk atau diam-diam bertukar pesan WhatsApp. Lalu, momen yang ditunggu-tunggu: pembagian buku tahunan. Sebagai ketua panitia, saya mendapat kehormatan memberikan sambutan singkat, yang saya isi dengan pujian terhadap kerja keras tim (terutama saya sendiri) dan sedikit penjelasan filosofis tentang pentingnya kertas daur ulang bagi ekosistem global (yang saya kutip dari brosur "Kertas Abadi Jaya Lestari").
+
+Kemudian, muncul ide "brilian" lainnya, kali ini dari Pak Suryo, guru olahraga merangkap pembina OSIS yang terkenal dengan ide-ide spontannya yang sering kali berakhir... menarik. "Bagaimana kalau kita bakar beberapa halaman buku tahunan di api unggun?" usulnya dengan mata berbinar. "Sebagai simbol melepaskan masa lalu dan menyambut masa depan!"
+
+Ada jeda hening sejenak. Beberapa siswa tampak ragu, mungkin teringat harga buku tahunan yang tidak bisa dibilang murah. Tapi, didorong oleh semangat euforia kelulusan (dan mungkin sedikit tekanan dari Pak Suryo yang sudah memegang beberapa lembar contoh), beberapa siswa maju dan melemparkan halaman-halaman buku (kebanyakan halaman iklan sponsor atau daftar nama yang salah ketik) ke dalam api unggun.
+
+Awalnya tidak terjadi apa-apa. Api menjilat-jilat kertas itu dengan malas. Lalu, sesuatu yang aneh terjadi. Api unggun yang tadinya berwarna oranye kemerahan yang normal, tiba-tiba berubah warna menjadi hijau neon, lalu ungu terang, disusul semburat biru elektrik. Terdengar bunyi *fizz... pop... BANG!* kecil, seperti kembang api yang gagal total. Asap yang mengepul bukan lagi berbau kayu terbakar, melainkan campuran kompleks antara kaus kaki basah, permen kapas gosong, dan sesuatu yang samar-samar seperti bahan kimia pembersih toilet.
+
+## Investigasi Amatir dan Kesimpulan yang Menenangkan (Bagi Saya)
+
+Kepanikan ringan menyebar. Beberapa siswi menjerit (lebih karena kaget daripada takut). Pak Suryo mundur beberapa langkah, wajahnya pucat pasi. Para guru berusaha menenangkan suasana dengan instruksi yang saling bertentangan. "Jangan panik! Tetap tenang!" teriak Bu Retno, guru BK, sambil panik sendiri. "Semuanya mundur! Beri ruang!" perintah Pak Bejo, satpam sekolah, sambil maju mendekat karena penasaran.
+
+Saya, sebagai ketua panitia yang bertanggung jawab (setidaknya secara teori), segera melakukan investigasi kilat. Dugaan pertama saya: kayu bakarnya pasti lembap. Atau mungkin ada yang iseng menyiramkan bensin terlalu banyak? Atau jangan-jangan ini ulah alien iseng yang kebetulan lewat? Saya memeriksa tumpukan kayu sisa, tidak ada yang aneh. Saya mengendus jeriken bensin, baunya normal (bau bensin, maksudnya). Hipotesis alien saya simpan dulu untuk laporan akhir.
+
+Di tengah kekacauan itu, muncullah Bu Laras, guru kimia kami yang biasanya pendiam tapi otaknya setajam ensiklopedia berjalan. Dengan kacamata tebal melorot di hidung, beliau mendekati sisa-sisa kertas yang belum terbakar habis di pinggir api unggun. Beliau mengendusnya dengan hati-hati (jauh lebih berani dari saya), mengambil sejumput abu berwarna aneh, dan menggumamkan rumus-rumus kimia yang terdengar seperti mantra kuno.
+
+"Hmm," katanya setelah beberapa saat, menatap saya dengan pandangan yang sulit diartikan. "Budi, kertas ini... menarik. Komposisinya tidak biasa. Sepertinya mengandung residu... *hmm*... senyawa logam alkali tanah dan beberapa polimer tak dikenal yang bereaksi cukup eksotermik dengan api terbuka, menghasilkan emisi spektrum warna yang tidak stabil dan gas berbau... unik."
+
+Terjemahan bebasnya: kertas murah meriah dari "Kertas Abadi Jaya Lestari" ternyata adalah limbah industri yang didaur ulang dengan proses kimiawi yang sangat diragukan, dan kebetulan mudah terbakar dengan efek piroteknik murahan.
+
+Untungnya, tidak ada yang terluka parah, kecuali mungkin harga diri saya dan reputasi Pak Suryo sebagai penggagas ide brilian. Api unggun akhirnya berhasil dipadamkan oleh tim pemadam kebakaran yang datang dengan sirine meraung-raung, menambah kemeriahan malam kelulusan kami.
+
+Dalam laporan akhir panitia, saya dengan bijak memutuskan untuk tidak terlalu mendetailkan insiden kertas terbakar. Saya hanya menyebutnya sebagai "efek visual tak terduga yang menambah semarak acara" dan lebih fokus pada keberhasilan kami menekan anggaran secara signifikan. Bagaimanapun, kenangan kelulusan kami jadi benar-benar tak terlupakan, bukan? Dan yang terpenting, buku tahunan itu, meskipun sedikit berbahaya jika didekatkan ke api, tetap menjadi bukti fisik masa SMA kami. Setidaknya, bagi mereka yang tidak keburu melemparkannya ke api unggun malam itu.
+
+---
+**Illustration:** "A chaotic night scene around a bonfire that is unexpectedly shooting out sparks of neon green and electric blue smoke smelling faintly of burnt sugar and wet socks. Students in graduation gowns are recoiling in comical surprise, a panicked teacher is waving his arms, while one nerdy-looking student in thick glasses (Budi) is calmly taking notes in a small notepad, looking slightly proud of the unexpected 'special effects'. In the foreground, a half-burnt school yearbook page shows a ridiculously awkward student photo."

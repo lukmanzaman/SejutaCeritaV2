@@ -1,0 +1,40 @@
+# Potret Abadi Penyimpan Kaos Kaki
+
+## Penemuan yang Kurang Spektakuler
+
+Barnaby Buttercup bukanlah tipe orang yang mengharapkan keajaiban jatuh dari langit, atau lebih tepatnya, dari loteng berdebu miliknya. Namun, suatu Selasa pagi yang gerimis dan membosankan, saat sedang mencari—entah apa, ia sendiri lupa—di antara tumpukan barang peninggalan nenek buyutnya yang eksentrik (seorang wanita yang percaya bahwa teh celup adalah konspirasi pemerintah untuk mengendalikan pikiran), Barnaby menemukan sebuah benda. Benda itu adalah kamera film tua, model "Argus Bricktacular C3", sebuah perangkat yang beratnya setara dengan tiga batu bata standar dan memiliki lensa yang menatap dunia dengan tatapan curiga seekor burung hantu yang baru saja dibangunkan dari tidur siangnya.
+
+Kamera itu, anehnya, masih berfungsi. Atau setidaknya, mengeluarkan bunyi *klik* yang memuaskan saat tombol rana ditekan. Masalahnya, satu-satunya hal yang tampaknya ingin difoto oleh kamera keras kepala ini adalah sebuah lemari laci kayu jati tua yang berdiri dengan angkuh di sudut kamar tidur Barnaby. Lemari ini juga peninggalan nenek buyut yang sama, dan terkenal karena lacinya yang sering macet dan kemampuannya menyimpan debu dalam jumlah yang mengkhawatirkan secara geologis. Setiap kali Barnaby mencoba mengarahkan lensa ke pemandangan indah di luar jendela, atau bahkan ke kucingnya yang sedang melakukan pose yoga yang membingungkan, lensa itu secara misterius akan bergeser kembali, dengan fokus yang tak tergoyahkan, ke arah lemari laci tersebut. Seolah-olah kamera itu memiliki dendam pribadi terhadap perabotan lain di ruangan itu.
+
+## Wahyu dari Rol Film Kedaluwarsa
+
+Merasa tertantang oleh kebandelan mekanis ini, Barnaby membeli satu rol film hitam putih—satu-satunya jenis yang tampaknya masih dijual di toko kelontong sudut yang lebih mirip museum daripada toko. Dengan susah payah, ia berhasil memasang film itu (proses yang melibatkan banyak gumaman kesal dan sedikit pertumpahan darah akibat ujung film yang tajam) dan mengambil serangkaian foto lemari laci tersebut dari berbagai sudut yang membosankan.
+
+Setelah proses pencucian film yang dilakukan di kamar mandi (yang kini beraroma cuka dan keputusasaan), hasilnya sungguh membingungkan. Foto-foto itu memang menampilkan lemari laci. Namun, bukan lemari laci seperti yang terlihat saat difoto. Alih-alih, foto itu menunjukkan *isi* salah satu laci, secara spesifik laci ketiga dari atas. Dan isinya pun tidak seperti kondisi saat ini. Foto pertama menunjukkan tumpukan kaos kaki yang terlipat rapi. Padahal, Barnaby sangat yakin laci itu berisi kekacauan absolut dari kaos kaki tunggal yang merindukan pasangannya. Foto kedua, yang diambil beberapa menit setelahnya, menunjukkan laci yang sama, namun kali ini berisi satu kaos kaki bergaris hijau yang tampak kesepian.
+
+Barnaby, yang otaknya mulai terasa seperti telur orak-arik, memeriksa laci ketiga. Isinya persis seperti yang ia ingat: bencana tekstil. Tapi kemudian, sebuah ide gila—jenis ide yang biasanya muncul setelah terlalu banyak minum kopi atau terlalu sedikit tidur—terlintas di benaknya. Bagaimana jika kamera ini tidak memotret masa lalu atau masa kini, tapi… masa depan? Masa depan yang sangat, sangat spesifik, yaitu kondisi kaos kaki di laci ketiga lemari nenek buyutnya. Ini adalah tingkat prekognisi yang paling tidak berguna yang pernah ia bayangkan.
+
+## Korespondensi dengan Perabot Kayu
+
+Didorong oleh rasa ingin tahu yang absurd, Barnaby memutuskan untuk melakukan eksperimen. Ia menulis sebuah catatan di secarik kertas: "Wahai Lemari Laci yang Terhormat, apa yang kau inginkan dariku?" Ia melipat catatan itu dan memasukkannya ke dalam laci ketiga, di tengah-tengah kekacauan kaos kaki. Kemudian, ia mengambil foto lagi dengan Argus Bricktacular C3.
+
+Setelah proses cuci-cetak yang kini mulai terasa seperti rutinitas yang melelahkan, hasilnya muncul. Foto itu kembali menunjukkan isi laci ketiga. Namun, kali ini, di atas tumpukan kaos kaki yang (dalam foto) tampak berbeda lagi, tergeletak secarik kertas lain. Tulisannya buram, tetapi dapat dibaca: "BELIKAN PELEMBUT KAIN AROMA LAVENDER. SEGERA."
+
+Barnaby menatap foto itu, lalu ke lemari laci, lalu kembali ke foto. Apakah lemari itu baru saja… memesan sesuatu? Melalui medium fotografi prekognitif yang berfokus pada kaos kaki? Ini jauh lebih aneh daripada teori konspirasi teh celup nenek buyutnya.
+
+Selama beberapa minggu berikutnya, Barnaby dan lemari lacinya menjalin korespondensi yang paling aneh dalam sejarah interaksi manusia-perabot. Barnaby akan menulis pertanyaan atau keluhan ("Mengapa kau selalu menghilangkan salah satu kaos kaki biruku?"), memasukkannya ke laci, memotretnya, dan menunggu 'jawaban' muncul di foto berikutnya ("ITU BUKAN AKU. MUNGKIN KAU HARUS MEMERIKSA MESIN CUCI. DAN JANGAN LUPA PELEMBUTNYA.").
+
+Kamera Argus itu menjadi perantara bisu dalam percakapan satu arah yang membingungkan ini. Kadang-kadang, foto itu hanya menampilkan tumpukan kaos kaki yang berbeda, yang ditafsirkan Barnaby sebagai bentuk keheningan yang merenung dari sang lemari. Di lain waktu, 'pesan' baru muncul: "LACI KEDUA BUTUH MINYAK PELUMAS." atau "BERHENTI MENYIMPAN KUITANSI LAMA DI LACI BAWAH." Lemari itu ternyata cukup cerewet dan memiliki standar kerapian yang tinggi.
+
+## Pelayan Setia Perabot Antik
+
+Barnaby mendapati dirinya secara bertahap menjadi semacam pelayan pribadi bagi sebuah lemari laci kayu dan kamera film rewel. Ia membeli pelembut kain lavender (yang ternyata tidak mudah ditemukan), mengoleskan minyak pelumas pada engsel laci kedua (yang mengeluarkan bunyi derit mengerikan sebagai ucapan terima kasih), dan dengan patuh membersihkan laci bawah dari kuitansi-kuitansi usang. Semua ini dilakukan berdasarkan 'instruksi' yang diterima melalui foto hitam putih dari masa depan kaos kaki.
+
+Hidupnya kini berputar di sekitar siklus aneh: menulis catatan, memasukkannya ke laci, memotret, mencuci film, membaca pesan (jika ada), dan menjalankan perintah perabotannya. Teman-temannya mulai khawatir melihat kantung matanya yang semakin menghitam dan obsesinya yang baru terhadap kondisi kaos kaki. "Kau baik-baik saja, Barn?" tanya seorang temannya. "Kau terlihat seperti baru saja bertengkar dengan rak sepatumu." Barnaby hanya tersenyum samar, tidak yakin bagaimana menjelaskan bahwa pertengkarannya sebenarnya dengan lemari laci, dan itu pun melalui perantara fotografi.
+
+Suatu hari, setelah menjalankan 'perintah' untuk menyortir kaos kaki berdasarkan warna (sebuah tugas yang memakan waktu tiga jam dan menguji kewarasannya), Barnaby menulis catatan terakhir: "Apa tujuan semua ini?" Ia memasukkannya ke laci, mengambil foto dengan Argus Bricktacular C3 kesayangannya, dan memulai ritual pencucian film.
+
+Foto terakhir itu, alih-alih menunjukkan pesan atau tumpukan kaos kaki yang aneh, hanya menampilkan satu hal: gambar close-up sempurna dari kenop laci ketiga yang berkilau, seolah-olah lemari itu sedang tersenyum penuh rahasia. Tidak ada jawaban, tidak ada instruksi lebih lanjut. Hanya kenop laci yang menatap balik dari kertas foto, abadi dalam keheningan hitam putihnya. Barnaby menatap foto itu, lalu ke lemari. Mungkin, pikirnya, beberapa misteri memang tidak dimaksudkan untuk dipecahkan. Atau mungkin, lemari itu hanya ingin memastikan persediaan pelembut kainnya aman. Siapa yang tahu? Yang pasti, ia punya banyak kaos kaki yang sangat rapi sekarang.
+
+---
+**Illustration:** "A slightly dishevelled man, Barnaby, looking utterly bewildered as he holds a freshly developed black and white photograph showing a messy drawer full of single socks with a tiny handwritten note on top saying 'BUY LAVENDER FABRIC SOFTENER. URGENTLY.' In the background, an old, stern-looking wooden chest of drawers and a bulky, brick-like vintage film camera, the Argus C3, are positioned prominently. The scene has a slightly absurd, mundane-meets-weird vibe, maybe in a dimly lit room."

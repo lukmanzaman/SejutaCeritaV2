@@ -1,0 +1,50 @@
+# Kudeta Umbi dan Serbet Pelaku Utama
+
+## Di Mana Kentang Adalah Raja dan Paranoia Adalah Ratu
+
+Desa Sukamaju bukanlah tempat yang akan Anda temukan di peta wisata mana pun, kecuali peta tersebut secara spesifik didedikasikan untuk lokasi-lokasi dengan tingkat kebosanan di atas rata-rata nasional dan obsesi yang tidak sehat terhadap umbi-umbian. Namun, bagi penduduknya, Sukamaju adalah pusat alam semesta, terutama karena satu hal: Kentang Emas "Legowo". Ini bukan kentang biasa. Konon, rasanya seperti mentega surgawi yang dicampur dengan kebijaksanaan filsuf Yunani kuno dan sedikit rasa nostalgia masa kecil yang bahagia. Kentang ini adalah sumber kebanggaan, pendapatan utama, dan alasan mengapa rapat desa bisa berlangsung selama enam jam hanya untuk membahas metode pemupukan yang optimal.
+
+Di tengah masyarakat yang terobsesi kentang ini hiduplah Barnaby Sastro, seorang pria yang dedikasinya pada pertanian kentang hanya dilampaui oleh satu hal: kecintaannya pada serbet meja linen putih bersih. Barnaby tidak pernah terlihat tanpa salah satu serbet kesayangannya, yang selalu terlipat rapi di saku rompinya, siap digunakan kapan saja untuk menyeka remah imajiner atau sekadar dielus-elus saat ia sedang berpikir keras – suatu aktivitas yang cukup sering dilakukannya, meskipun hasilnya jarang spektakuler. Obsesinya ini dianggap eksentrik bahkan oleh standar Sukamaju, sebuah desa di mana seorang warganya pernah mencoba melatih ayam untuk menyanyikan lagu kebangsaan (hasilnya lebih mirip suara pintu berderit yang sedang disiksa).
+
+## Krisis Benih dan Tuduhan Lintas Batas
+
+Kehidupan di Sukamaju yang relatif tenang (jika Anda mengabaikan debat tahunan tentang ukuran ideal mata tunas kentang) tiba-tiba diguncang oleh serangkaian peristiwa yang meresahkan. Benih Kentang Emas "Legowo" yang paling berharga, disimpan di gudang komunal yang seharusnya "lebih aman daripada brankas bank Swiss yang dijaga naga", mulai menghilang. Bukan hanya satu atau dua karung, tetapi dalam jumlah yang signifikan, cukup untuk membuat kepala desa, Pak Prapto, berjalan mondar-mandir sambil menggumamkan teori konspirasi yang melibatkan alien vegetarian dan politisi kota.
+
+Kepanikan menyebar lebih cepat daripada jamur pada musim hujan. Siapa pelakunya? Teori pertama, yang paling populer dan paling tidak berdasar, menunjuk jari ke Desa Sukamundur, tetangga abadi Sukamaju yang terkenal dengan varietas singkongnya yang keras seperti batu dan penduduknya yang selalu tampak sedikit curiga. "Mereka iri!" teriak seorang warga di rapat darurat. "Mereka ingin mencuri kejayaan kentang kita!" Teori kedua, yang sedikit lebih canggih tetapi sama paranoidnya, melibatkan AgroCorpRaksasa, sebuah konglomerat pertanian multinasional yang dikabarkan memiliki divisi khusus untuk "akuisisi paksa varietas unggul" (sebuah istilah halus untuk pencurian bibit skala industri).
+
+Barnaby, meskipun ikut prihatin, lebih terganggu oleh fakta bahwa selama inspeksi pertama di gudang yang dibobol, ia menemukan sesuatu yang membuatnya merinding: sepotong kecil kain yang familier, tersangkut di engsel pintu. Itu tampak seperti... serbet linen. Bukan serbetnya, tentu saja – ia menghitung koleksinya setiap malam sebelum tidur – tetapi jenisnya sama. Penemuan ini menambah lapisan misteri baru yang membuat otaknya yang sudah bekerja keras menjadi semakin panas.
+
+## Investigasi Serbet dan Perang Dingin Umbi-umbian
+
+Investigasi resmi diluncurkan, dipimpin oleh Pak Prapto sendiri, yang metode detektifnya lebih banyak melibatkan teriakan dan tuduhan acak daripada analisis forensik. Namun, fokus utama investigasi, setidaknya bagi Barnaby, adalah serbet misterius itu. Ia membawa potongan kain itu pulang, memeriksanya di bawah kaca pembesar pinjaman dari tukang reparasi jam, mencium aromanya (yang anehnya berbau tanah lembap dan sedikit... kacang?), bahkan mencoba mencocokkannya dengan katalog serbet linen antik yang ia pesan secara online.
+
+Sementara itu, ketegangan antara Sukamaju dan Sukamundur meningkat menjadi perang dingin skala pedesaan. Patroli perbatasan sawah ditingkatkan. Pertukaran pandangan sinis di pasar mingguan menjadi lebih tajam. Ada insiden di mana seorang petani Sukamaju menuduh seekor sapi dari Sukamundur sengaja menginjak-injak petak kentangnya dengan "niat jahat yang terlihat jelas di matanya". Sapi itu, tentu saja, menolak berkomentar.
+
+AgroCorpRaksasa juga tidak luput dari kecurigaan. Sebuah drone tak dikenal terlihat terbang di atas ladang kentang pada malam hari, meskipun belakangan diketahui itu hanyalah layang-layang milik cucu Pak Prapto yang tersangkut kabel listrik dan dilengkapi lampu kelap-kelip sisa perayaan tujuh belasan. Namun, fakta jarang menghalangi paranoia yang baik. Surat kaleng (ditulis dengan tinta dari sari bit, khas Sukamaju) dikirim ke kantor pusat AgroCorpRaksasa, menuntut pengembalian benih curian dan permintaan maaf publik. Mereka hanya menerima balasan berupa brosur pupuk terbaru dan voucher diskon 10% untuk pembelian traktor (minimum pembelian 5 unit).
+
+Barnaby, di tengah kekacauan ini, mulai memperhatikan detail-detail kecil. Lubang-lubang aneh muncul di dekat gudang benih, terlalu kecil untuk manusia, terlalu rapi untuk tikus biasa. Dan serbet itu... ada noda samar yang setelah analisis kimia amatir menggunakan cuka dan soda kue, Barnaby yakini sebagai residu getah dari jenis rumput liar yang hanya tumbuh di dekat sarang... marmut tanah.
+
+## Pencerahan Marmut dan Fetish Linen
+
+Ide itu begitu absurd sehingga Barnaby awalnya menepisnya. Marmut tanah? Mencuri benih kentang paling berharga di desa? Menggunakan serbet linen sebagai alat bantu? Itu terdengar seperti plot novel detektif yang ditulis oleh seseorang yang terlalu banyak minum kopi dan kurang tidur. Namun, semakin ia memikirkannya, semakin potongan-potongan teka-teki itu tampak pas, dengan cara yang paling tidak masuk akal.
+
+Ia memutuskan untuk melakukan pengintaian solo. Berbekal senter, termos berisi teh melati (untuk menenangkan saraf), dan tentu saja, serbet linen andalannya, Barnaby menghabiskan malam-malam berikutnya bersembunyi di balik tumpukan karung goni di dekat gudang benih. Kesabarannya hampir habis ketika, pada malam ketiga, ia melihatnya.
+
+Seekor marmut tanah, lebih besar dari rata-rata dan bergerak dengan kelincahan yang mencurigakan, mendekati gudang. Dengan menggunakan cakarnya yang tampak sangat terampil, marmut itu membuka sebuah panel longgar di dinding (rupanya, sistem keamanan "lebih aman dari bank Swiss" memiliki beberapa kelemahan desain). Tapi yang paling mengejutkan adalah apa yang dibawanya: selembar serbet linen tergulung rapi di mulutnya.
+
+Barnaby menyaksikan dengan napas tertahan saat marmut itu masuk ke gudang, keluar beberapa menit kemudian dengan pipi menggembung penuh benih kentang, lalu dengan hati-hati membungkus benih-benih itu menggunakan serbet linen sebelum membawanya kabur ke dalam lubang terdekat.
+
+Barnaby merasa campuran antara kemenangan ("Aku benar!") dan kebingungan total ("Seekor marmut dengan obsesi serbet?"). Ia mengikuti jejak marmut itu ke sarangnya, sebuah liang yang rumit di bawah pohon beringin tua. Di pintu masuk sarang, tergeletak tumpukan kecil serbet linen curian, termasuk potongan yang ia temukan di gudang. Rupanya, marmut ini tidak hanya pencuri benih, tetapi juga seorang kolektor serbet linen yang sangat pemilih.
+
+## Resolusi yang Agak Lembek
+
+Penemuan Barnaby disambut dengan campuran antara ketidakpercayaan, ejekan, dan kelegaan di Desa Sukamaju. Pak Prapto awalnya menolak gagasan itu mentah-mentah ("Marmut? Yang benar saja, Barnaby! Pasti ada campur tangan Sukamundur! Mungkin mereka melatih marmut itu!"). Namun, bukti serbet yang menumpuk dan pengakuan diam-diam dari beberapa warga yang pernah melihat marmut berperilaku aneh di sekitar tumpukan cucian mereka, akhirnya meyakinkan semua orang.
+
+Operasi penangkapan marmut diluncurkan dengan tingkat kerumitan yang biasanya dicadangkan untuk kunjungan pejabat tinggi. Jebakan dipasang, umpan (kentang emas dan serbet sutra imitasi) disiapkan. Marmut itu, yang oleh Barnaby dijuluki "Lord Linen", ternyata lebih cerdik dari yang diperkirakan. Ia berhasil menghindari semua jebakan, bahkan meninggalkan catatan (berupa cakaran di tanah yang ambigu) yang tampaknya mengejek usaha mereka.
+
+Pada akhirnya, masalah terpecahkan dengan cara yang paling antiklimaks. Lord Linen, setelah tampaknya bosan dengan Kentang Emas Legowo dan kehabisan ruang penyimpanan untuk koleksi serbetnya, pindah ke desa lain, meninggalkan beberapa karung benih kentang yang tidak tersentuh dan satu serbet linen terakhir sebagai semacam 'kartu nama'.
+
+Desa Sukamaju kembali tenang, meskipun sedikit malu. Perang dingin dengan Sukamundur mereda menjadi gencatan senjata yang canggung. AgroCorpRaksasa tetap menjadi entitas jahat yang jauh dan tidak peduli. Dan Barnaby Sastro? Ia mendapatkan kembali sebagian besar serbetnya (meskipun beberapa harus dicuci berkali-kali untuk menghilangkan bau marmut) dan reputasi baru sebagai "Pawang Marmut Linen". Ia masih membawa serbetnya ke mana-mana, tetapi sekarang dengan kewaspadaan baru, selalu melirik curiga ke setiap lubang di tanah. Karena siapa tahu, di dunia yang absurd ini, mungkin ada marmut lain di luar sana dengan selera yang sama anehnya. Dan mungkin, hanya mungkin, kentang bukanlah satu-satunya hal berharga yang perlu dijaga ketat di Sukamaju.
+
+---
+**Illustration:** "A slightly neurotic farmer, Barnaby Sastro, wearing a vest with a pristine linen napkin tucked in the pocket, peering suspiciously into a large marmot hole at the base of an old tree. Inside the hole, hilariously, several stolen potatoes and a neatly folded stack of fancy linen napkins are visible. The marmot itself, looking smug and intelligent, peeks out from another nearby hole, holding a tiny, rolled-up napkin in its mouth like a cigar. The scene should feel whimsical and slightly absurd, set against a backdrop of lush potato fields under a slightly off-kilter sky."

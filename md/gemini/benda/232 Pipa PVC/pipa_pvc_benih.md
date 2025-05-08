@@ -1,0 +1,58 @@
+# Regulasi Pertumbuhan Tak Terduga
+
+## Bab Satu: Di Mana Sebuah Manual Menjadi Lebih Penting Daripada Akal Sehat
+
+Budi Santoso adalah pria yang hidup berdasarkan prinsip. Bukan prinsip moral yang muluk-muluk seperti 'kejujuran adalah mata uang terbaik' atau 'jangan makan biskuit terakhir di toples', melainkan prinsip yang jauh lebih konkret dan, terus terang, jauh lebih membosankan: prinsip keteraturan arsiparis. Meskipun telah pensiun selama tiga tahun, tujuh bulan, dan dua belas hari (dia menghitungnya), naluri arsiparisnya tetap tajam bagai silet yang baru diasah di atas batu penjuru perpustakaan. Setiap pagi, dia akan merapikan remah-remah roti di piring sarapannya berdasarkan ukuran partikel sebelum membuangnya ke tempat sampah yang sudah dilabeli "Organik - Sisa Roti Tawar - Kurang dari 5mm".
+
+Jadi, ketika Budi memutuskan untuk terjun ke dunia hidroponik, itu bukanlah keputusan impulsif yang dipicu oleh iklan ceria di televisi dini hari. Oh, tidak. Itu adalah hasil dari studi mendalam selama enam bulan terhadap "Handbok för Hydroponisk Odling i Hemmet", edisi revisi ketiga tahun 1978, berbahasa Swedia, yang ditemukannya tersembunyi di bawah tumpukan majalah lawas di pasar barang antik. Fakta bahwa Budi tidak bisa berbahasa Swedia hanyalah detail kecil yang diabaikannya dengan keyakinan teguh seorang pria yang pernah berhasil mengkategorikan tiga ribu kliping koran tentang pola migrasi capung berdasarkan abjad warna sayap. Dia mengandalkan gambar diagram dan intuisi arsiparisnya yang, menurutnya, bersifat universal.
+
+Hasilnya adalah sebuah konstruksi megah (atau mengerikan, tergantung sudut pandang estetika Anda) dari pipa PVC putih bersih yang meliuk-liuk di sepanjang balkon apartemen lantai limanya. Ada sambungan T, sambungan L, bahkan beberapa sambungan Z yang tampak menentang hukum fisika dan selera desain yang baik. Setiap pipa diberi label dengan kode alfanumerik rumit yang merujuk pada halaman spesifik dalam manual Swedia tersebut. Salah satu sambungan di sudut paling kanan, tepatnya Pipa 3B-Alpha-Subseksi-4, terlihat sedikit miring. Budi menyadarinya, tentu saja. Dia mencatat anomali tersebut dalam buku catatannya (di bawah entri "Potensi Penyimpangan Struktural Minor, Lihat Lampiran C, Diagram 7"), tetapi memutuskan bahwa itu masih dalam batas toleransi yang diizinkan oleh paragraf 12, sub-ayat 5 manual tersebut (yang dia terjemahkan menggunakan aplikasi penerjemah ponsel yang meragukan sebagai "sedikit goyang tidak apa-apa, asal jangan terlalu"). Ini, seperti banyak keputusan yang didasarkan pada terjemahan mesin dari bahasa Skandinavia tahun 70-an, akan kembali menghantuinya.
+
+## Bab Dua: Di Mana Benih Memiliki Preferensi Musik yang Mengejutkan
+
+Benih adalah komponen berikutnya. Budi, setelah riset ekstensif (melibatkan perbandingan tabel nutrisi dan ulasan pelanggan yang diterjemahkan secara otomatis dari bahasa Mandarin), memesan apa yang diklaim sebagai benih Selada Romaine varietas "Imperator Augustus Superba" dari sebuah situs daring bernama "BibitJuaraNusantara.co.biz.id". Paket tiba tiga minggu kemudian, sedikit penyok di sudut, dengan label yang tampak seperti hasil cetak printer tinta yang hampir habis. Budi, dengan ritual seorang imam agung menabur berkat, menempatkan butiran-butiran kecil itu ke dalam media tanam wol batu di dalam sistem PVC-nya yang agung.
+
+Awalnya, semua berjalan sesuai rencana—atau setidaknya, sesuai interpretasi Budi terhadap diagram manual Swedia. Kecambah hijau kecil muncul, tampak sopan dan tidak menonjolkan diri. Namun, pada hari kelima, sesuatu yang aneh mulai terjadi. Pertumbuhan yang tadinya linier berubah menjadi eksponensial. Daun-daun yang seharusnya berbentuk lonjong anggun seperti selada malah tumbuh keriting dan tebal seperti rambut Einstein yang baru bangun tidur. Warnanya bukan hijau segar, melainkan hijau keunguan yang mengingatkan Budi pada tinta stempel yang sudah kedaluwarsa.
+
+Keanehan tidak berhenti di situ. Suatu sore, ketika Budi sedang menikmati secangkir teh melati sambil mendengarkan koleksi rekaman Vivaldi-nya, dia menyadari tanaman-tanaman itu tampak... layu. Hampir seperti tersinggung. Penasaran, dia mencoba mengganti musik. Bach? Tidak ada reaksi. Mozart? Tetap lesu. Lalu, secara tidak sengaja, radio tetangga sebelah, Pak Bejo si penggemar berat dangdut koplo dan sesekali polka Jerman, mulai menggelegar dengan irama "Rosamunde". Seketika, tanaman-tanaman itu tegak! Daun-daunnya bergetar gembira, batangnya bergoyang mengikuti irama ompa-ompa yang riang. Budi terperangah. Dia mencoba mematikan radio Pak Bejo dan memutar polka dari ponselnya. Reaksi yang sama. Tanaman hidroponiknya adalah penggemar polka. Ini tidak ada di manual Swedia. Sama sekali.
+
+## Bab Tiga: Di Mana Kecurigaan Tumbuh Lebih Cepat Daripada Tanaman Polka
+
+Kabar tentang "tanaman aneh Pak Budi" menyebar lebih cepat daripada diskon minyak goreng di kompleks apartemen Melati Asri. Penyebar utamanya adalah Bu Endang, Ketua RT merangkap kepala intelijen lingkungan tidak resmi. Bu Endang adalah wanita dengan energi setara pembangkit listrik tenaga nuklir skala kecil dan tingkat kecurigaan yang akan membuat agen rahasia paling paranoid terlihat naif. Baginya, tanaman polka Budi bukanlah sekadar anomali botani; itu adalah ancaman.
+
+"Saya lihat sendiri, Pak Budi!" serunya suatu pagi, mencegat Budi di dekat lift dengan tatapan menyelidik. "Tanaman itu... bergerak! Seperti... menari! Jangan-jangan itu alat penyadap dari negara asing? Atau mungkin jamur berbahaya yang bisa menaikkan iuran kebersihan?"
+
+Budi, yang sedang dalam perjalanan membuang kantong teh bekas (sudah dikeringkan, dilipat sesuai standar ISO 9001, dan dilabeli), hanya bisa tergagap. "Itu... itu hanya... selada, Bu Endang. Mungkin sedikit... antusias."
+
+"Antusias? Selada tidak antusias, Pak Budi! Selada itu pasif! Seperti suami saya kalau disuruh belanja!" balas Bu Endang, tidak terpengaruh. "Saya akan pantau terus. Demi keamanan dan ketertiban lingkungan!"
+
+Situasi semakin rumit dengan kehadiran seekor kucing oranye liar yang entah bagaimana berhasil menemukan jalan ke balkon lantai lima Budi. Kucing itu akan duduk berjam-jam, menatap tanaman polka dengan intensitas seorang kritikus seni yang sedang menilai karya avant-garde. Kadang-kadang, ia akan mengeluarkan suara mengeong rendah yang aneh, seolah-olah sedang berkomunikasi dalam bahasa rahasia tumbuhan dan kucing. Budi mencatat perilaku kucing ini dalam buku catatannya (Entri: "Fauna Liar Menunjukkan Minat Tidak Biasa pada Spesimen Hidroponik, Potensi Kontaminasi Silang?"), tetapi terlalu sibuk mencoba memahami preferensi musik tanamannya untuk benar-benar khawatir.
+
+Sementara itu, tanaman terus tumbuh, melilit pipa PVC dengan cara yang mulai mengabaikan desain awal Budi. Sistem hidroponik yang tadinya merupakan monumen keteraturan kini lebih mirip instalasi seni surealis yang dibuat oleh seniman yang sangat menyukai polka dan pipa ledeng.
+
+## Bab Empat: Klimaks Polka dan Inspeksi Mendadak
+
+Hari perhitungan tiba dalam bentuk "Inspeksi Kebersihan dan Ketertiban Balkon Mendadak" yang diorganisir oleh Bu Endang. Tentu saja, target utamanya adalah balkon Budi. Pukul sepuluh pagi tepat, Bu Endang muncul di depan pintu Budi, didampingi oleh Pak Satpam yang tampak bosan dan dua ibu-ibu lain yang membawa notes dan pena seolah sedang melakukan audit pajak.
+
+Budi panik. Dia sudah mencoba menyembunyikan bagian tanaman yang paling aneh di balik tirai bambu, tetapi sulit menyembunyikan sesuatu yang tingginya hampir satu meter dan sesekali bergoyang sendiri.
+
+"Selamat pagi, Pak Budi," sapa Bu Endang dengan senyum manis yang menyembunyikan tekad baja. "Kami hanya ingin memastikan semua sesuai standar keindahan dan tidak ada potensi bahaya."
+
+Saat mereka melangkah ke balkon, suasana tegang. Tanaman-tanaman itu berdiri diam, seolah menahan napas. Bu Endang mendekat, matanya menyipit. Tiba-tiba, ponsel Bu Endang berdering. Nada deringnya? Versi remix polka dari lagu "Baby Shark".
+
+Reaksi tanaman itu seketika dan dramatis. Seolah disengat listrik bertegangan tinggi, seluruh tanaman bergetar hebat. Daun-daunnya mengembang dan mengempis dengan cepat, mengeluarkan suara desisan kolektif yang aneh. Salah satu sulur terpanjang melesat keluar dan dengan lembut (tetapi tegas) menyentil notes dari tangan salah satu ibu-ibu pengiring. Kekacauan pecah. Pak Satpam tersandung pot kosong, ibu-ibu menjerit, dan Bu Endang mundur selangkah, wajahnya pucat pasi.
+
+Di tengah keributan itu, kucing oranye melompat ke atas pagar balkon, mengeong sekali dengan nada yang terdengar seperti "Sudah kubilang," lalu menghilang.
+
+## Bab Lima: Kebenaran Tentang Kubis Akustik dan Pipa Miring
+
+Setelah kepanikan mereda (dan notes berhasil diambil kembali dari lilitan tanaman), sebuah email tiba di kotak masuk Budi. Email itu berasal dari Departemen Botani Eksperimental Universitas Kota, berisi permintaan maaf yang sangat panjang dan penuh jargon ilmiah. Rupanya, terjadi kesalahan pengiriman. Benih yang diterima Budi bukanlah Selada Romaine "Imperator Augustus Superba", melainkan prototipe gagal bernama *Brassica oleracea var. acoustica sensitiva*, atau lebih dikenal di kalangan mahasiswa sebagai "Kubis Akustik".
+
+Tanaman ini dirancang untuk penelitian bio-akustik, secara spesifik untuk merespons frekuensi tertentu—dalam hal ini, secara tidak sengaja, adalah rentang frekuensi yang dominan dalam musik polka. Pertumbuhannya yang pesat? Efek samping dari gen pemicu respons akustik. Kepekaannya terhadap Vivaldi? Ternyata frekuensi tinggi biola membuatnya "stres".
+
+Dan sambungan pipa Pipa 3B-Alpha-Subseksi-4 yang sedikit miring itu? Ternyata, kemiringan yang presisi itu (sebuah kebetulan kosmik yang hanya bisa terjadi dalam skenario seperti ini) menciptakan resonansi harmonik mikro di dalam aliran air nutrisi ketika pompa hidroponik bekerja. Resonansi ini, secara kebetulan yang lebih besar lagi, berada tepat di frekuensi "bahagia" Kubis Akustik, membuatnya tumbuh subur melebihi ekspektasi para penelitinya sendiri. Manual Swedia 1978, dalam ketidakakuratannya, secara tidak sengaja menciptakan kondisi sempurna bagi sebuah anomali botani.
+
+Budi Santoso menatap Kubis Akustiknya yang kini tampak sedikit malu setelah insiden inspeksi. Dia lalu menatap manual Swedia-nya. Kemudian dia melihat pipa PVC-nya yang rumit. Sebuah senyum tipis, yang sangat jarang terlihat, muncul di wajahnya. Mungkin sedikit kekacauan yang tidak terdokumentasi tidak sepenuhnya buruk. Dia memutuskan untuk menyimpan Kubis Akustik itu. Mungkin dia bisa mengajari mereka mengapresiasi Bach. Atau setidaknya, polka yang lebih pelan. Bu Endang? Dia sekarang yakin tanaman itu adalah alien, tetapi tidak punya bukti kuat selain kesaksian dua ibu yang trauma oleh notes terbang. Dan kucing oranye? Terlihat tidur siang dengan nyaman di bawah naungan daun Kubis Akustik terbesar. Hidup, Budi menyimpulkan dalam hati, memang jauh lebih tidak teratur daripada sistem pengarsipan mana pun, dan mungkin, hanya mungkin, itu tidak apa-apa.
+
+---
+**Illustration:** "A frantic-looking, elderly man in a neat but slightly old-fashioned shirt trying to appease a bizarrely overgrown, purple-tinged cabbage-like plant that is enthusiastically wriggling inside a complex, slightly wonky PVC pipe structure on a small apartment balcony. A suspicious-looking neighborhood watch lady peers over the railing with binoculars, while an orange cat naps nonchalantly under the plant, ignoring the chaos. The scene is brightly lit and absurdly chaotic."

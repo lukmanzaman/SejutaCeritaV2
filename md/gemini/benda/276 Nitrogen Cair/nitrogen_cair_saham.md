@@ -1,0 +1,44 @@
+# Dinginnya Duit Membeku
+
+## Kantor yang Suhunya Bikin Bingung
+
+Kantor Prestise & Profit Inc. adalah tempat di mana ambisi bertemu dengan pendingin udara yang rusak secara kronis. Terletak di lantai 37 sebuah gedung pencakar langit yang arsitekturnya tampak seperti seseorang mencoba menumpuk kotak sepatu raksasa dengan mata tertutup, perusahaan pialang saham ini memiliki reputasi yang, bisa dibilang, cair. Kadang solid, kadang menguap begitu saja. Karyawannya, sekumpulan individu yang didorong oleh kafein dan ketakutan akan grafik menurun, menghabiskan hari-hari mereka menatap layar berkedip yang menampilkan angka-angka abstrak yang menentukan apakah mereka bisa membeli roti lapis mewah atau hanya remah-remahnya untuk makan siang.
+
+Di tengah hiruk-pikuk inilah Barnaby Button, seorang pialang saham junior dengan tingkat optimisme yang berbanding terbalik dengan saldo rekeningnya, menjalani hidup. Barnaby bukanlah tipe pahlawan. Dia lebih mirip karakter latar belakang yang secara tidak sengaja tersandung ke dalam plot utama. Suatu Selasa pagi yang luar biasa membosankan, Barnaby ditugaskan oleh atasannya, Reginald Pinstripe – seorang pria yang setelan jasnya lebih kaku dari prinsip moralnya – untuk mengambil beberapa dokumen arsip dari ruang penyimpanan. Ruang penyimpanan ini lebih mirip museum artefak kantor yang terlupakan: mesin faks kuno, tumpukan kalender tahun 1997, dan, yang paling aneh, sebuah tabung logam besar berembun yang mengeluarkan uap dingin tipis.
+
+"Hmm," gumam Barnaby pada dirinya sendiri, karena tidak ada orang lain yang mau mendengarkan. "Ini tidak tercantum dalam inventaris stapler dan penjepit kertas." Di sisi tabung itu tertulis label samar: "Properti Dr. A. Frost - JANGAN DIGANGGU kecuali untuk mendinginkan teh atau menstabilkan pasar beruang." Barnaby, yang pengetahuannya tentang kriogenik hanya sebatas es batu di minumannya, mengangkat bahu. Mungkin ini semacam pendingin air baru yang sangat efisien. Atau mungkin semacam bom. Di Prestise & Profit Inc., keduanya sama-sama mungkin.
+
+## Kepanikan Beku dan Kecurigaan Mencair
+
+Ketidakpedulian Barnaby tidak bertahan lama. Saat mencoba memindahkan tumpukan map berjudul "Strategi Investasi yang Pasti Gagal, Jilid IV," sikunya tanpa sengaja menyenggol katup pada tabung misterius itu. Desisan keras terdengar, diikuti semburan kabut dingin yang membekukan setumpuk brosur "Rencanakan Pensiun Anda Sebelum Pensiun Menggagalkan Anda" menjadi balok es padat.
+
+Panik mulai merayap di tulang punggung Barnaby, sebuah sensasi yang tidak menyenangkan mengingat suhu ruangan yang tiba-tiba turun drastis. Dia mencoba menutup katupnya, tetapi tangannya malah menempel sesaat di logam yang membekukan. "Oh, bagus," keluhnya. "Sekarang aku harus menjelaskan kenapa laporan kuartalan terbaru berbentuk seperti pahatan es abstrak."
+
+Kegaduhan kecil itu, tentu saja, tidak luput dari perhatian Felicity Fickle, rekan kerja Barnaby yang memiliki ambisi setinggi gedung kantor mereka dan kehangatan pribadi seekor ikan kod beku. Felicity, yang indra penguntitnya setajam jarum grafik saham yang menukik, melihat uap dingin yang menyelinap keluar dari bawah pintu ruang penyimpanan. "Aha!" pikirnya, meskipun tidak ada lampu bohlam yang benar-benar menyala di atas kepalanya karena penghematan energi perusahaan. "Button pasti sedang melakukan sesuatu yang mencurigakan. Mungkin dia sedang mencoba membekukan kompetisi... secara harfiah."
+
+Felicity segera melaporkan 'aktivitas subversif' ini kepada Reginald Pinstripe. Reginald, yang tingkat paranoianya hanya bisa disaingi oleh kemampuannya memilih dasi yang norak, langsung mengambil kesimpulan terburuk. "Nitrogen cair?" tanyanya, matanya menyipit. "Bukankah itu yang digunakan penjahat super untuk membekukan bank? Atau setidaknya, mendinginkan sampanye mereka dengan cara yang sangat dramatis? Button pasti merencanakan sesuatu yang licik! Mungkin dia mencoba memanipulasi pasar dengan... suhu dingin!" Logika ini, tentu saja, sama sekali tidak masuk akal, yang membuatnya sangat cocok dengan standar Prestise & Profit Inc.
+
+## Algoritma Dingin dan Hamster Beku
+
+Sementara Barnaby mati-matian mencoba menyembunyikan tabung nitrogen cair itu (memindahkannya ke balik lemari arsip yang sudah reyot dan menutupinya dengan jas hujan cadangan), kekacauan kecil mulai terjadi di seluruh kantor. Mesin kopi tiba-tiba mengeluarkan es serut. Tanaman hias di meja Felicity membeku seketika, tampak seperti karya seni modern yang tragis. Dan yang paling mengganggu, server utama perusahaan mulai mengeluarkan suara-suara aneh, seperti seekor paus yang sedang masuk angin.
+
+Pasar saham, seolah merasakan kekacauan termal di lantai 37, mulai bergejolak liar. Saham perusahaan teknologi yang biasanya stabil tiba-tiba anjlok, sementara saham perusahaan es krim melonjak tanpa alasan jelas. Reginald Pinstripe mondar-mandir di kantornya, menyalahkan 'anomali kriogenik' yang disebabkan oleh Barnaby. "Dia pasti telah meretas sistem kita dengan dingin!" teriaknya pada potret pendiri perusahaan yang tergantung miring di dinding.
+
+Di tengah kekacauan itu, sebuah pintu tersembunyi di belakang rak buku yang penuh dengan buku panduan pajak yang belum pernah dibuka, berderit terbuka. Seorang pria tua dengan rambut putih acak-acakan dan jas lab yang ternoda sesuatu yang tampak seperti saus tomat beku melangkah keluar. Ini adalah Dr. Algernon Frost, pendiri perusahaan yang legendaris dan eksentrik, yang dikabarkan telah pensiun untuk mengejar hobinya dalam merajut penutup teh dari serat optik.
+
+"Di mana Nigel?" tanya Dr. Frost dengan suara serak, matanya liar mencari-cari. "Di mana nitrogen cair kesayanganku?"
+
+Ternyata, nitrogen cair itu adalah bagian penting dari eksperimen terbaru Dr. Frost: mencoba mencapai kondisi hibernasi reversibel pada hamster peliharaannya, Nigel, dengan harapan bisa menghemat biaya makanan hamster dalam jangka panjang. Dan label samar di tabung itu? Itu bukan lelucon. Formula kimia nitrogen cair tersebut, yang disempurnakan Dr. Frost setelah insiden ledakan puding di laboratoriumnya, secara tidak sengaja merupakan kunci pendinginan superkonduktor yang diperlukan untuk menjalankan algoritma perdagangan kuantum super rahasia perusahaan – algoritma yang sama yang sekarang berjalan tidak stabil karena servernya kepanasan.
+
+## Klimaks yang Membekukan dan Resolusi yang Hangat
+
+Apa yang terjadi selanjutnya adalah serangkaian peristiwa yang bahkan penulis naskah komedi paling putus asa pun akan menganggapnya terlalu dibuat-buat. Felicity mencoba merebut tabung nitrogen dari Barnaby, berharap bisa 'mencairkan' karirnya yang stagnan. Reginald mencoba memerintahkan nitrogen cair itu untuk 'menyerah atas nama profitabilitas.' Dr. Frost hanya ingin menemukan Nigel, yang ternyata tersembunyi di dalam mesin penghancur kertas, menggigil tetapi secara ajaib tidak hancur.
+
+Dalam perebutan itu, tabung nitrogen terguling dan menumpahkan isinya ke server utama. Alih-alih menyebabkan kiamat digital, semburan dingin yang ekstrem itu justru mendinginkan prosesor yang terlalu panas tepat pada waktunya, menghentikan algoritma gila sebelum berhasil menjual semua aset perusahaan untuk membeli saham pabrik kaus kaki Antartika. Secara tidak sengaja, kekacauan Barnaby dan nitrogen cair Dr. Frost telah menyelamatkan Prestise & Profit Inc. dari kehancuran finansial total.
+
+Tentu saja, tidak ada yang memberi Barnaby medali. Dia hanya diberi tugas baru: menjadi pengasuh resmi Nigel si hamster, yang setelah dicairkan, mengembangkan kepribadian yang agak pemarah dan kecanduan aneh pada remah-remah biskuit jahe. Dr. Frost menghilang kembali ke laboratorium rahasianya, meninggalkan catatan bertuliskan: "Gagal membekukan hamster. Proyek berikutnya: membekukan birokrasi. Mungkin perlu lebih banyak nitrogen."
+
+Reginald dan Felicity menghabiskan sisa minggu itu saling menyalahkan dalam memo internal yang panjang dan penuh kata sifat berlebihan. Dan Barnaby? Dia hanya duduk di mejanya, menatap hamster pemarah di kandang kecilnya, merenungkan sifat alam semesta, pasar saham, dan betapa dinginnya secangkir kopi yang lupa dia minum. Hidup di Prestise & Profit Inc. kembali normal, atau setidaknya, senormal mungkin di tempat di mana nitrogen cair bisa menjadi penyelamat finansial dan hamster bisa menjadi kolega Anda.
+
+---
+**Illustration:** "A chaotic office scene in the style of a surreal cartoon: a panicked junior stockbroker (Barnaby Button) accidentally sprays liquid nitrogen from a large metal tank onto a sputtering, overheating computer server. Nearby, an eccentric old scientist (Dr. Frost) chases a grumpy-looking hamster wearing a tiny frozen vest, while two other sharply dressed executives (Reginald and Felicity) slip comically on a patch of icy floor, scattering stock market graphs into the air. The overall atmosphere is one of controlled, frozen panic."

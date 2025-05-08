@@ -1,0 +1,54 @@
+# Turbulensi Akuatik Bertenaga Baterai
+
+### Mengenai Kolam dan Ketidaknyamanan Eksistensial Ringan
+
+Barnaby Clutterbuck adalah pria yang percaya pada keteraturan. Bukan jenis keteraturan membosankan seperti menyusun kaus kaki berdasarkan warna—itu untuk amatir. Barnaby mendambakan keteraturan kosmik, sebuah harmoni universal yang, sayangnya, sering kali absen dari alam semesta yang cenderung serampangan ini. Sebagai kompensasinya, ia mencurahkan seluruh energi neurotiknya pada satu bidang kecil yang bisa ia kendalikan: kolam hias di halaman belakang rumahnya.
+
+Kolam itu, yang ia sebut dengan megah "Oasis Ketenangan Pribadi Mark IV" (Mark I sampai III mengalami berbagai "insiden teknis" yang melibatkan bebek liar, kebocoran misterius, dan satu kasus ledakan filter alga yang spektakuler), adalah mahakaryanya. Bukan sekadar lubang berisi air dan ikan. Oh, bukan. Itu adalah ekosistem mikro yang dirancang dengan presisi seorang pembuat jam tangan Swiss yang menderita OCD dan memiliki akses tak terbatas ke katalog barang elektronik diskon. Kolam itu dilengkapi lampu bawah air LED spektrum penuh yang diklaim dapat menyesuaikan warna dengan *mood* emosional ikan koi (meskipun bagaimana Barnaby mengukur *mood* ikan tetap menjadi misteri bahkan baginya), sistem filtrasi multi-tahap yang melibatkan pasir vulkanik, karbon aktif dari batok kelapa pilihan, dan sesuatu yang disebut "bio-bola harmonik", serta dispenser pelet otomatis dengan 72 rasa berbeda, termasuk "Udang Pedas Manis ala Szechuan" dan "Kelezatan Plankton Organik". Menjaganya tetap berfungsi adalah pekerjaan penuh waktu yang menyamar sebagai hobi santai.
+
+### Kedatangan Benda Persegi Panjang yang Meragukan
+
+Masalah dimulai pada suatu Selasa sore yang lembap, ketika perusahaan listrik setempat memutuskan untuk melakukan "pemeliharaan jaringan tak terjadwal" yang secara universal diterjemahkan sebagai "seseorang menabrak tiang listrik lagi". Listrik padam. Bagi sebagian besar orang, ini adalah gangguan kecil, kesempatan untuk menyalakan lilin dan berpura-pura hidup di abad ke-19. Bagi Barnaby, ini adalah kiamat skala mikro. Oasis Ketenangan Pribadi Mark IV terancam menjadi Genangan Kesuraman Pribadi Mark IV. Pompa berhenti, filter diam, lampu *mood* ikan padam. Kepanikan mulai merayapi tenggorokan Barnaby seperti lumut licin.
+
+Tapi Barnaby sudah siap. Atau setidaknya, dia pikir dia siap. Dari gudang perkakasnya yang rapi (tentu saja), ia mengeluarkan sebuah benda: AquaVolt 9000X. Ini bukan powerbank biasa yang Anda gunakan untuk mengisi daya ponsel saat baterai sekarat di tengah rapat penting. AquaVolt 9000X adalah monster logam berwarna abu-abu kusam seukuran tas ransel kecil, dibeli dari situs web bernama "Tekno-Ajaib Global HyperMart" yang desainnya tampak seperti dibuat pada tahun 1998 dan tidak pernah diperbarui. Deskripsi produknya menjanjikan "solusi daya portabel revolusioner untuk kebutuhan akuatik modern" dan dilengkapi dengan serangkaian tombol berlabel samar ("Optimalisasi Aliran Ionik", "Resonansi Bio-Harmonik", "Mode Turbo Tenang"), serta manual instruksi setebal novel tipis yang tampaknya diterjemahkan dari bahasa Klingon ke Bahasa Mandarin, lalu ke Bahasa Inggris menggunakan perangkat lunak beta.
+
+Dengan tangan sedikit gemetar, Barnaby menyambungkan AquaVolt 9000X ke panel kontrol kolamnya yang rumit. Ia menekan tombol "Aktifkan Daya Darurat" (satu-satunya tombol yang ia pahami). Benda itu berdengung pelan, lalu lebih keras, serangkaian lampu indikator berkedip dalam urutan yang tampaknya acak dan agak mengkhawatirkan. Dan kemudian... kolam itu hidup kembali. Tapi tidak seperti biasanya.
+
+### Tarian Ikan dan Kode Morse yang Tak Diundang
+
+Awalnya, Barnaby menghela napas lega. Pompa berjalan, air bersirkulasi. Tapi kemudian ia menyadari ada yang aneh. Lampu bawah air, alih-alih memancarkan cahaya biru lembut yang menenangkan, kini berkedip-kedip liar seperti lampu strobo di diskotek bawah tanah yang ilegal. Dispenser pelet otomatis, yang seharusnya mengeluarkan beberapa butir makanan dengan anggun, tiba-tiba mulai menembakkan pelet rasa salmon asap ke segala arah seperti senapan mesin mini.
+
+Yang paling mengganggu adalah perilaku ikan koinya. Biasanya makhluk-makhluk agung ini berenang dengan tenang dan tanpa tujuan. Sekarang, mereka bergerak serempak, membentuk formasi geometris yang presisi—segitiga, lingkaran, bahkan sesuatu yang samar-samar mirip logo perusahaan asuransi. Seolah-olah mereka sedang latihan untuk upacara pembukaan Olimpiade Ikan.
+
+"Astaga, Barnaby," sebuah suara melengking memecah keheningan yang penuh dengungan dan tembakan pelet. Nyonya Higgins, tetangga sebelah yang memiliki kemampuan mengkhawatirkan untuk muncul entah dari mana setiap kali ada sesuatu yang tidak biasa terjadi, sedang mengintip dari balik pagar tanaman. "Kolammu mengadakan pesta, ya? Apakah aku diundang?"
+
+"Ini bukan pesta, Nyonya Higgins," geram Barnaby, mencoba mengabaikan fakta bahwa salah satu ikan koinya baru saja melakukan putaran sinkron yang sempurna. "Ini... optimalisasi darurat."
+
+"Optimalisasi yang melibatkan ikan menari?" Nyonya Higgins mengangkat alis. "Baru kali ini aku dengar."
+
+Barnaby mencoba menekan tombol lain di AquaVolt 9000X, berharap salah satunya adalah tombol "Berhenti Melakukan Hal Aneh". Tombol berlabel "Resonansi Bio-Harmonik" yang ia tekan hanya membuat air mancur di tengah kolam mulai menyemprotkan air dalam pola ritmis yang, setelah diamati lebih dekat, tampak seperti kode Morse. Barnaby tidak mengerti kode Morse, tapi ia punya firasat buruk bahwa itu bukan pesan yang menenangkan.
+
+### Pakar Lokal dan Wahyu Frekuensi Rendah
+
+Dalam keputusasaan, Barnaby menelepon Pak Wibowo, teknisi elektronik lokal yang reputasinya dibangun di atas kemampuannya memperbaiki pemanggang roti yang rewel dan televisi yang gambarnya bersemut. Pak Wibowo tiba dengan sepeda motor bebeknya, membawa tas perkakas yang tampak lelah dan ekspresi wajah yang menunjukkan bahwa ia lebih suka berada di tempat lain, mungkin memperbaiki antena parabola yang tertiup angin.
+
+Setelah mengamati kekacauan di kolam Barnaby selama beberapa menit—ikan yang masih berbaris, lampu disko, air mancur kode Morse, dan tembakan pelet sporadis—Pak Wibowo hanya bisa menggaruk-garuk kepalanya yang mulai menipis. "Ini... tidak standar, Pak Barnaby," gumamnya, mengeluarkan multimeter yang jarumnya langsung bergetar hebat saat didekatkan ke AquaVolt 9000X. "Ada semacam... fluktuasi energi aneh di sini. Seperti medan kuantum yang sedang mengalami hari yang buruk."
+
+Pak Wibowo, dengan keberanian seorang pria yang pernah memperbaiki pengering rambut yang mengeluarkan percikan api, mulai memeriksa AquaVolt 9000X lebih dekat. Ia mencoba mengunduh manual digitalnya menggunakan ponsel pintarnya yang layarnya retak. Setelah berjuang dengan koneksi internet yang lambat dan terjemahan mesin yang membingungkan, matanya melebar.
+
+"Ah," katanya. "Ini dia masalahnya. Fitur 'Resonansi Bio-Harmonik' ini... sepertinya bukan sekadar nama keren." Ia menunjukkan layar ponselnya pada Barnaby. Menurut terjemahan yang sangat kasar, fitur itu dirancang untuk memancarkan "gelombang frekuensi sub-sonik yang menenangkan" untuk "meningkatkan kebahagiaan dan vitalitas fauna akuatik". Namun, tampaknya ada sedikit kesalahan kalibrasi. Alih-alih menenangkan, gelombang itu justru menyebabkan semacam sinkronisasi saraf massal pada ikan dan mengganggu sirkuit elektronik halus di kolam. "Ini sepertinya prototipe eksperimental yang tidak sengaja dijual, Pak," tambah Pak Wibowo. "Instruksinya bilang 'jangan digunakan di dekat makhluk hidup dengan sistem saraf kompleks atau perangkat elektronik sensitif'. Kolam Bapak punya keduanya."
+
+### Solusi Tak Terduga Berbahan Dasar Kentang
+
+Masalahnya sekarang adalah bagaimana mematikannya. Tombol "Off" tampaknya hanya berfungsi sebagai saran, bukan perintah. Mencabut kabelnya hanya membuat powerbank mengeluarkan suara melengking bernada tinggi yang membuat gigi ngilu.
+
+Saat kepanikan mencapai puncaknya, dan Nyonya Higgins mulai memberikan saran yang tidak membantu tentang "menggunakan jaring untuk menangkap gelombang radio", Barnaby tersandung kakinya sendiri. Dalam upaya putus asa untuk menjaga keseimbangan, ia tanpa sengaja menyenggol sekantong keripik kentang rasa udang pedas yang tadi ia bawa keluar sebagai camilan penghilang stres. Kantong itu terbang, isinya tumpah, dan sejumlah besar keripik renyah berwarna oranye terang mendarat dengan suara *plop* yang menyedihkan tepat di atas AquaVolt 9000X dan sebagian masuk ke kolam.
+
+Terjadi percikan singkat. Lampu-lampu berkedip semakin liar selama sedetik, lalu padam. Dengungan berhenti. Air mancur terbatuk sekali, lalu diam. Ikan-ikan berhenti berbaris, tampak bingung sejenak, lalu perlahan kembali ke perilaku normal mereka yang membosankan dan tidak sinkron. Keheningan turun, hanya dipecah oleh suara tetesan air dan gumaman Pak Wibowo tentang "efek tak terduga dari natrium glutamat pada medan elektromagnetik".
+
+Rupanya, garam dan lapisan bumbu yang kompleks pada keripik kentang telah menyebabkan korsleting singkat pada sensor eksternal powerbank, memicu mekanisme mati darurat internalnya. Solusi teknologi tinggi untuk masalah teknologi tinggi, ternyata, adalah camilan murah dari supermarket.
+
+Barnaby menatap kolamnya yang kini tenang, meskipun sedikit berminyak dan beraroma udang. Ia merasa lelah, tapi juga anehnya lega. Mungkin sedikit ketidaksempurnaan tidak seburuk itu. Ia memutuskan untuk membuang AquaVolt 9000X (di fasilitas daur ulang khusus, tentu saja). Oasis Ketenangan Pribadi Mark IV mungkin tidak lagi sempurna, tapi setidaknya ikannya tidak lagi menari salsa. Dan itu, pikir Barnaby, sudah cukup baik untuk saat ini.
+
+---
+**Illustration:** "A whimsical cartoon scene depicting a chaotic garden pond at dusk. The pond water glows with flashing disco lights emanating from underwater LEDs. Several large, stylized koi fish are swimming in a perfect, synchronized triangular formation. A small fountain in the center is spraying water upwards in distinct dot-dash patterns resembling Morse code. On the edge of the pond sits a large, clunky, grey power bank (AquaVolt 9000X) with random blinking lights and antennae, connected by thick cables to the pond's control panel. Standing beside it, a middle-aged man (Barnaby) looks panicked, hands flailing. Peeking over the hedge, a nosy neighbour lady (Mrs. Higgins) watches with amusement. A confused-looking technician (Pak Wibowo) kneels beside the power bank, holding a multimeter whose needle is spinning wildly. Potato chips are scattered comically over the power bank and floating in the water near it."

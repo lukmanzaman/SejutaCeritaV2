@@ -1,0 +1,46 @@
+# Masalah Fundamental Pembatas Halaman
+
+## Di Mana Semesta Salah Membelok
+
+Algernon Fumbleworth memiliki keyakinan teguh, yang ia pegang erat seperti seorang penumpang panik memegang pegangan darurat di pesawat yang turbulensinya sedikit di atas rata-rata: peradaban manusia telah salah jalan sejak penemuan penanda buku. Bukan penemuannya *per se*, tapi implementasinya yang ceroboh. Baginya, sehelai pita atau kartu tipis adalah solusi yang menyedihkan, sebuah pengakuan kekalahan di hadapan fisika dasar halaman dan gravitasi. "Seharusnya," gumam Algernon pada kucingnya, Schrödinger (yang ironisnya selalu tahu persis di mana dia berada, biasanya di atas tumpukan surat penting), "penanda buku itu secara intrinsik terikat pada esensi naratif buku itu sendiri!" Schrödinger hanya menguap, menunjukkan ketidakpedulian kosmik yang hanya bisa dicapai oleh kucing atau lubang hitam supermasif.
+
+Obsesi Algernon diperparah oleh kebiasaannya menonton "Profesor Phileas Foggarty Menjelajahi Keajaiban Sains (Dengan Anggaran Terbatas)", sebuah acara sains populer di saluran televisi lokal yang popularitasnya berbanding terbalik dengan akurasi ilmiahnya. Profesor Foggarty, seorang pria dengan rambut menyerupai ledakan di pabrik sapu ijuk dan kacamata yang selalu melorot, memiliki bakat unik untuk menjelaskan konsep rumit seperti teori dawai menggunakan kaus kaki dan beberapa karet gelang, seringkali dengan kesimpulan yang membuat fisikawan teoritis menangis tersedu-sedu di bantal mereka.
+
+Suatu malam, Profesor Foggarty mencoba menjelaskan konsep keterikatan kuantum. "Bayangkan dua kaus kaki," katanya, mengangkat satu kaus kaki bergaris hijau dan satu lagi bermotif polkadot ungu yang tampak mencurigakan seperti milik asisten produksinya. "Jika kita 'mengikat' mereka secara kuantum," – di sini ia mengikat simpul yang sangat biasa pada kedua kaus kaki – "apa pun yang terjadi pada kaus kaki satu akan seketika mempengaruhi kaus kaki lainnya, bahkan jika salah satunya ada di Mars dan yang lainnya... yah, di sini, di studio yang remang-remang ini." Ia kemudian melempar kaus kaki polkadot ke seberang ruangan. "Lihat?" serunya penuh kemenangan saat kaus kaki itu mendarat dengan bunyi *gedebuk* yang sama sekali tidak kuantum di dekat kamera. "Tidak ada yang terjadi! Sains itu misterius!"
+
+Bagi kebanyakan penonton, ini adalah momen untuk mengganti saluran atau merenungkan pilihan hidup mereka. Bagi Algernon, ini adalah iluminasi. "Tentu saja!" serunya, membuat Schrödinger melompat kaget dari tumpukan surat. "Keterikatan! Bukan dengan buku lain, tapi dengan... dengan *keberadaannya* di dalam buku!"
+
+## Proyek Kaus Kaki Kuantum dan Konsekuensi Rumah Tangga
+
+Berbekal pemahaman fisika yang diperoleh dari seorang pria yang menggunakan kaus kaki sebagai analogi partikel subatomik, Algernon mengubah garasinya menjadi laboratorium darurat. Peralatannya terdiri dari pemanggang roti tua, antena TV bekas, gulungan aluminium foil yang cukup untuk membungkus sebuah mobil kecil, dan blender dapur yang mengeluarkan bunyi seperti sekawanan lebah marah terjebak dalam kaleng. Tujuannya: menciptakan "Pengikat Penanda Buku Kuantum Fumbleworth Mark I".
+
+Eksperimen awal menghasilkan serangkaian fenomena rumah tangga yang aneh. Pemanggang roti kini hanya memanggang satu sisi roti, tetapi melakukannya sambil menyanyikan aria dari "La Bohème" dengan nada bariton yang mengejutkan. Schrödinger untuk sementara waktu menjadi magnetis, menarik sendok garpu dan klip kertas dari jarak hingga satu meter, yang membuatnya sangat tidak senang. Pintu garasi sesekali, tanpa alasan jelas, terbuka ke kamar mandi tetangga sebelah, Nyonya Higgins, yang menyebabkan beberapa pertemuan sarapan yang sangat canggung.
+
+Suatu sore, saat mencoba "mengikat" sebuah penanda buku bergambar anak kucing lucu ke novel detektif Skandinavia yang suram, terjadi sesuatu yang tidak terduga. Alih-alih terikat pada buku itu, sebuah percikan biru aneh melompat dari antena TV dan mengenai kaset video (ya, Algernon masih menggunakan VHS) yang berisi rekaman episode "Profesor Phileas Foggarty" minggu lalu – episode di mana sang profesor mencoba menjelaskan relativitas umum menggunakan semangkuk jeli dan mobil mainan.
+
+Algernon, yang tidak menyadari malfungsi spesifik ini, meletakkan penanda buku anak kucing itu di halaman 147 novelnya dan melanjutkan hidupnya. Masalah dimulai keesokan paginya di bus. Saat ia membuka novelnya tepat di halaman 147, ponsel penumpang di seberangnya tiba-tiba meledak dengan suara Profesor Foggarty yang melengking, "Waktu itu seperti jeli, kawan! Bergoyang-goyang!" Penumpang itu menatap ponselnya dengan ngeri, lalu ke Algernon dengan curiga. Algernon buru-buru menutup bukunya, dan suara sang profesor lenyap seketika.
+
+Kejadian serupa terus berulang. Membuka buku di perpustakaan memicu alarm kebakaran (yang entah bagaimana terhubung ke sistem audio darurat) untuk menyiarkan penjelasan Foggarty tentang lubang hitam. Mencoba membaca di taman membuat radio portabel seorang pejalan kaki tiba-tiba menyiarkan segmen tentang entropi. Penanda buku anak kucing itu tampaknya telah terikat secara kuantum, bukan pada novel, tetapi pada rekaman episode spesifik Profesor Foggarty. Setiap kali halaman 147 dibuka, episode itu mencoba untuk memanifestasikan dirinya melalui perangkat elektronik terdekat.
+
+## Puncak Karir yang Singkat dan Memalukan
+
+Ironisnya, kekacauan inilah yang membawa Algernon ke perhatian Profesor Foggarty sendiri. Setelah menerima surat yang agak membingungkan dari Algernon (ditulis di belakang tagihan listrik dan penuh dengan diagram yang digambar tangan melibatkan pemanggang roti dan kucing magnetis), produser acara, yang selalu mencari konten "unik" (baca: murah dan aneh), memutuskan untuk mengundangnya ke acara itu sebagai "penemu lokal eksentrik".
+
+Algernon melihat ini sebagai kesempatannya. Dia akan mendemonstrasikan penanda buku kuantumnya (yang menurutnya berfungsi dengan baik, hanya sedikit... temperamental) di televisi nasional (atau setidaknya, regional). Dia membawa novel Skandinavia dan penanda buku anak kucing terkutuk itu ke studio, berharap efek sampingnya tidak akan aktif di bawah sorotan lampu studio yang panas.
+
+Acara berlangsung lancar pada awalnya. Profesor Foggarty, dengan senyum merendahkan yang biasa ia berikan pada orang-orang yang tidak memahami penjelasannya tentang kaus kaki kuantum, memperkenalkan Algernon. "Dan di sini kita memiliki... Tuan Bumble... ah, Fumbleworth," katanya, salah membaca catatannya. "Yang percaya dia telah merevolusi... penanda buku?"
+
+Algernon, sedikit gugup, mulai menjelaskan teorinya. Profesor Foggarty, tampak bosan, meraih novel yang dipegang Algernon. "Jadi, benda kecil ini," katanya, memegang penanda buku anak kucing itu, "seharusnya terikat secara kuantum?" Dia terkekeh. "Dan bagaimana cara kerjanya?" Tanpa menunggu jawaban, dengan sikap meremehkan yang megah, dia membuka buku itu tepat di halaman 147.
+
+Hasilnya seketika dan spektakuler. Setiap layar monitor di studio – monitor kamera, teleprompter, layar di ruang kontrol, bahkan layar kecil di mesin kopi di sudut – tiba-tiba menampilkan rekaman episode minggu lalu. Khususnya, bagian di mana Profesor Foggarty, dengan ekspresi sangat serius, mencoba menjelaskan relativitas umum dengan menjatuhkan mobil mainan ke dalam semangkuk jeli hijau limau, yang kemudian tumpah ke celananya. Suara Foggarty dari rekaman itu ("Lihat? Gravitasi itu lengket!") bergema di seluruh studio, sementara Foggarty yang asli berdiri membeku, wajahnya perlahan memerah seperti buah bit yang terlalu matang.
+
+Kekacauan meletus. Produser berteriak ke earpiece sutradara. Penonton studio tertawa terbahak-bahak. Algernon mencoba menjelaskan, "Ini sebenarnya bukan keterikatan buku, tapi lebih ke resonansi temporal dengan matriks siaran..." tapi suaranya tenggelam dalam keriuhan.
+
+## Kehidupan Setelah Ketenaran yang Tidak Disengaja
+
+Acara "Profesor Phileas Foggarty" dibatalkan seminggu kemudian, dengan alasan resmi "mengejar peluang baru dalam eksplorasi ilmiah berbasis kaus kaki". Algernon Fumbleworth menjadi sensasi internet sesaat, dijuluki "Si Penanda Buku Kiamat TV". Dia akhirnya menyerah pada ambisi kuantumnya, menyimpulkan bahwa beberapa halaman memang lebih baik dibiarkan tak terikat.
+
+Dia kemudian menemukan ketenaran yang lebih tenang dengan penemuan barunya: penjepit kertas yang sedikit ditekuk dan dilapisi selotip dua sisi. Itu tidak mengganggu siaran televisi, tidak membuat kucing menjadi magnet, dan secara umum, jauh lebih tidak merepotkan. Schrödinger, yang sudah tidak magnetis lagi, tampaknya setuju. Dan pemanggang roti? Kadang-kadang, di malam yang sunyi, Algernon masih bisa mendengar nada tinggi samar dari "Nessun Dorma" yang berasal dari dapur, pengingat lembut akan ambisi kuantumnya yang gagal.
+
+---
+**Illustration:** "A chaotic TV studio scene. In the center, a flustered professor in a lab coat splashed with green jelly stares in horror at multiple TV monitors simultaneously showing his own embarrassing science experiment involving jelly and a toy car. Beside him, a bewildered man holding a book with a kitten bookmark tries to explain something using frantic hand gestures to a laughing studio audience. A cat looking smugly indifferent sits on a nearby camera."

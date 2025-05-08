@@ -1,0 +1,40 @@
+# Simfoni Terakhir Sebuah Oven
+
+## Tentang Seorang Pria dan Jadwalnya yang Sakral
+
+Barnaby Buttercup bukanlah tipe pria yang akan Anda perhatikan di keramaian, kecuali keramaian itu adalah antrean di toko bahan roti pukul 5 pagi tepat. Barnaby hidup berdasarkan jadwal yang presisinya akan membuat iri para insinyur jam atom Swiss. Pusat alam semestanya, matahari orbit hidupnya, adalah sebuah oven listrik bermerek Jerman yang kokoh bernama Helga. Helga bukanlah sekadar oven; ia adalah partner dansa Barnaby dalam balet pembuatan roti sourdough yang rumit, sebuah ritual harian yang melibatkan suhu, waktu, dan kelembapan yang diukur hingga desimal keempat. Kehidupan Barnaby teratur, dapat diprediksi, dan beraroma ragi yang menyenangkan. Sampai suatu Selasa pagi yang kelabu.
+
+## Ketika Helga Mulai Fals
+
+Semua dimulai dengan *ping* yang terlalu dini. Roti penghuni pertama Barnaby seharusnya baru keluar sepuluh menit lagi, tetapi Helga sudah bernyanyi. Barnaby, yang sedang presisi mengukur 0.07 gram garam laut Himalaya untuk adonan berikutnya, nyaris menjatuhkan timbangan digital kesayangannya. Ia mendekati Helga dengan waspada, seperti mendekati seekor badak yang baru saja menginjak Lego. Suhu di layar digital menunjukkan angka yang sama sekali tidak ada hubungannya dengan pengaturan awal. Ia mencoba menaikkannya; Helga malah menurunkan. Ia mencoba menurunkan; Helga memutuskan untuk melakukan pemanasan awal lagi, mengeluarkan suara dengungan rendah yang terdengar mencurigakan, seperti dengungan seseorang yang baru saja menelan satu set kunci pas.
+
+Hari-hari berikutnya adalah mimpi buruk termal. Helga menjadi diva temperamental. Kadang ia memanggang roti dengan kecepatan cahaya, menghasilkan kerak hitam legam dan bagian dalam yang masih beku. Di lain waktu, ia bersikap seolah-olah konsep 'panas' adalah sesuatu yang hanya terjadi pada bintang-bintang jauh, membiarkan adonan mengembang dengan lesu dalam suhu suam-suam kuku. Barnaby mencoba segalanya. Teknisi datang, menggaruk-garuk dagu, menggumamkan sesuatu tentang "fluktuasi tegangan" dan "roh mesin yang gelisah", lalu pergi dengan dompet Barnaby yang lebih ringan seratus ribu rupiah. Manual Helga, yang ditulis dalam dialek Bavaria pegunungan yang terakhir digunakan pada abad ke-17, sama sekali tidak membantu. Barnaby bahkan mencoba memutar musik klasik untuk Helga, berharap simfoni Mozart bisa menenangkan sirkuitnya yang kacau. Helga merespons dengan mematikan lampu interiornya.
+
+## Penemuan yang Mengubah Segalanya (atau Setidaknya Jadwal Memanggang)
+
+Putus asa dan di ambang mengganti profesi menjadi penata rambut hamster (sebuah profesi yang, sejujurnya, terdengar lebih stabil saat ini), Barnaby sedang membersihkan laci meja kerjanya. Di sanalah ia menemukannya: sebuah jam saku perak peninggalan Kakek Buyut Aloysius, seorang pria yang dikenal karena dua hal: koleksi kumisnya yang spektakuler dan keyakinannya bahwa waktu adalah konsep yang diciptakan oleh penjual kalender untuk meningkatkan penjualan. Jam itu berat, berdetak dengan mantap, dan memiliki ukiran rumit bergambar burung hantu yang tampak sedikit juling.
+
+Karena tidak tahu harus meletakkannya di mana, dan dengan Helga yang sedang mengeluarkan serangkaian bunyi *bip* acak yang mengganggu, Barnaby meletakkan jam saku itu di atas oven. Seketika, bunyi *bip* berhenti. Lampu interior Helga menyala dengan cahaya hangat yang menenangkan. Layar digital menunjukkan suhu yang tepat sesuai pengaturan. Keheningan yang khusyuk menyelimuti dapur, hanya dipecah oleh detak ritmis jam saku Kakek Buyut Aloysius.
+
+Barnaby menatap jam, lalu ke Helga. Ia mengambil jam itu. Helga langsung mengeluarkan suara mendengus protes dan suhunya mulai merosot. Barnaby, dengan tangan gemetar, meletakkan kembali jam itu di atas Helga. Seketika, oven itu kembali tenang, bersenandung puas seperti kucing raksasa yang diberi semangkuk penuh krim. Ini tidak masuk akal. Ini melanggar setidaknya tujuh hukum fisika dan akal sehat. Tapi itu berhasil.
+
+## Kehidupan Baru Bersama Duo Dinamis
+
+Maka dimulailah era baru dalam kehidupan Barnaby Buttercup: era di mana oven kesayangannya membutuhkan pendamping arloji antik untuk berfungsi. Jadwal memanggangnya sekarang harus disinkronkan dengan jadwal perawatan jam saku. Setiap pagi, sebelum mengukur tepung, Barnaby akan dengan khidmat memutar pegas jam, membersihkan kacanya dengan kain mikrofiber, dan meletakkannya dengan hati-hati di 'singgasana' di atas Helga.
+
+Tetangga mulai berbisik. Tukang pos melirik aneh ketika melihat Barnaby berbicara lembut pada jam saku ("Kau siap untuk sesi penghuni kedua hari ini, sobat kecil? Helga sedikit gugup pagi ini."). Barnaby mengabaikan mereka. Roti sourdough-nya kembali sempurna, dan hanya itu yang penting. Ia mulai mengembangkan teori-teori rumit. Mungkin jam itu memancarkan 'aura menenangkan'. Mungkin Kakek Buyut Aloysius, dalam kebijaksanaannya yang eksentrik, telah menanamkan semacam jimat anti-ngambek pada jam itu. Mungkin Helga dan jam saku itu adalah reinkarnasi dari pasangan kekasih tragis dari era Victoria. Logika sudah lama meninggalkan gedung.
+
+## Klimaks yang Hampir Terjadi
+
+Masalah muncul saat Pameran Roti Tahunan Kota semakin dekat. Barnaby bertekad memenangkan pita biru untuk kategori "Roti Paling Tepat Waktu". Malam sebelum kompetisi, saat sedang memoles jam saku dengan konsentrasi seorang ahli bedah otak, jam itu terlepas dari tangannya, jatuh ke lantai dengan bunyi *klang* yang memilukan. Detaknya berhenti. Di sudut ruangan, Helga mengeluarkan suara *klik* keras dan semua lampunya padam. Kepanikan murni, jenis yang biasanya hanya dialami oleh orang yang menyadari bahwa mereka meninggalkan paspor di pesawat yang baru saja lepas landas, menyelimuti Barnaby.
+
+Dengan tangan berkeringat, ia membawa jam yang terluka itu ke Pak Tua Elbert, satu-satunya tukang reparasi jam di kota, seorang pria yang bergerak dengan kecepatan glasial dan berkomunikasi terutama melalui dengusan. Setelah pemeriksaan yang terasa seperti keabadian geologis, Pak Tua Elbert mendengus, mengencangkan beberapa sekrup mungil, dan jam itu kembali berdetak. "Masalah frekuensi," gumam Pak Elbert, satu-satunya kalimat lengkap yang diucapkannya. "Getarannya sedikit melenceng. Mungkin terganggu sesuatu... seperti Wi-Fi baru atau semacamnya."
+
+## Penjelasan yang Tidak Terlalu Menjelaskan
+
+Wi-Fi baru? Barnaby teringat tetangga barunya, seorang penggemar teknologi yang baru saja memasang router super canggih yang katanya bisa mengirim sinyal hingga ke bulan. Mungkinkah... mungkinkah gangguan elektromagnetik dari router itu mengacaukan sirkuit Helga yang sensitif? Dan mungkinkah getaran frekuensi rendah yang stabil dari jam saku Kakek Buyut Aloysius secara kebetulan menetralkan gangguan itu? Itu adalah penjelasan yang masuk akal. Terlalu masuk akal, sebenarnya. Barnaby lebih menyukai teori reinkarnasi kekasih Victoria.
+
+Tapi, apa pun penjelasannya, jam saku itu kembali berfungsi, dan begitu juga Helga. Barnaby memenangkan pita biru keesokan harinya (dengan selisih 0.3 detik dari pemenang tahun lalu). Kehidupan kembali normal, atau setidaknya, senormal kehidupan seorang pria yang ovennya membutuhkan jam saku sebagai teman emosional. Barnaby tidak pernah memberi tahu siapa pun tentang teori Wi-Fi. Biarlah Helga dan jam saku Kakek Buyut Aloysius memiliki misteri kecil mereka. Terkadang, penjelasan paling logis adalah yang paling membosankan. Dan di dunia Barnaby Buttercup, kebosanan adalah satu-satunya bahan yang tidak akan pernah masuk ke dalam adonan rotinya.
+
+---
+**Illustration:** "A slightly frazzled man in an apron (Barnaby Buttercup) nervously placing a large, ornate pocket watch on top of a slightly anthropomorphic, vintage-looking oven (Helga) that seems to be sighing contentedly with glowing digital eyes. The kitchen background is slightly chaotic but cozy. The pocket watch has a tiny, oddly cheerful owl engraved on it."

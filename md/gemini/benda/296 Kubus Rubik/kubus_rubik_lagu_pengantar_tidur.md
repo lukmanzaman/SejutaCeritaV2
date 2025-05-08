@@ -1,0 +1,48 @@
+# Enigma Malam Pak Akuntan
+
+## Perjuangan Melawan Bantal
+
+Bagi Bambang Purnomo, seorang pria yang menghabiskan hari-harinya berenang di lautan angka dan formulir pajak yang membosankan, malam hari seharusnya menjadi surga ketenangan. Seharusnya. Kenyataannya, malam bagi Bambang lebih mirip medan perang pasif-agresif melawan entitas tak berbentuk yang disebut Insomnia. Bantalnya, yang diiklankan dengan janji "tidur seperti bayi di atas awan," terasa lebih seperti gumpalan batu bata yang dibungkus kain satin murahan. Langit-langit kamarnya, alih-alih menjadi kanvas kosong untuk mimpi, berubah menjadi layar proyektor raksasa yang menampilkan ulang semua keputusan buruk dalam hidupnya, dari memilih jurusan akuntansi hingga membeli alpukat yang ternyata busuk kemarin sore.
+
+Jam digital di meja samping tempat tidurnya berkedip pukul 02:17 dengan semangat yang menjengkelkan. Bambang menghela napas panjang, suara yang bisa disalahartikan sebagai desisan ban kempes oleh pendengar yang kurang imajinatif. Dia sudah mencoba segalanya: susu hangat (membuatnya mulas), menghitung domba (dombanya mulai membentuk serikat pekerja dan menuntut upah lembur), bahkan mendengarkan rekaman suara hujan (yang ironisnya membuatnya ingin ke kamar kecil setiap lima menit). Tidak ada yang berhasil. Kegelapan di luar jendela tampak mengejeknya, bersekongkol dengan keheningan yang menusuk telinga.
+
+## Sang Penyelamat Berwarna-warni
+
+Namun, Bambang bukanlah tipe orang yang mudah menyerah pada tirani malam. Dia memiliki senjata rahasia, sebuah artefak mistis yang tersembunyi di laci nakasnya, di bawah tumpukan kuitansi lama dan permen mint yang sudah kedaluwarsa. Dengan gerakan khidmat yang biasanya diperuntukkan bagi upacara penobatan raja kecil, dia mengeluarkan benda itu: sebuah Kubus Rubik.
+
+Ini bukan sembarang Kubus Rubik. Oh, tidak. Ini adalah model *vintage* tahun 80-an, dengan stiker yang sedikit mengelupas di sudut-sudutnya dan mekanisme internal yang berderit seperti pintu rumah hantu setiap kali diputar. Bagi orang awam, itu hanyalah mainan plastik berwarna-warni. Tapi bagi Bambang, itu adalah kunci menuju alam mimpi, portal menuju ketidaksadaran yang damai. Dia memiliki teori, yang dia kembangkan sendiri setelah membaca setengah artikel di internet dan salah menafsirkannya, bahwa memecahkan kompleksitas geometris kubus ini entah bagaimana "menyetel ulang" sirkuit otaknya yang terlalu aktif, memaksanya masuk ke mode tidur. Logika di baliknya mungkin sekokoh jembatan yang terbuat dari biskuit, tapi Bambang memegangnya teguh seperti seorang akuntan memegang prinsip debit dan kredit.
+
+Dia duduk di tepi tempat tidur, cahaya redup dari lampu jalan menerpa wajahnya yang tegang. Kubus itu terasa dingin dan familiar di tangannya. Dia memutarnya beberapa kali, mengacak warnanya menjadi kekacauan kaleidoskopik yang memusingkan. Misi dimulai.
+
+## Simfoni Hening di Ujung Jari
+
+Jari-jari Bambang mulai menari di atas permukaan kubus. Gerakannya cepat, terlatih, hasil dari ratusan malam tanpa tidur yang dihabiskan untuk menguasai algoritma dan permutasi. Putaran kanan atas, geser depan dua kali, putar kiri bawah... setiap gerakan diiringi bunyi klik-klak plastik yang memecah keheningan. Bambang berkonsentrasi penuh, alisnya berkerut, bibirnya bergumam tanpa suara, mungkin melafalkan mantra akuntansi atau sekadar mengutuk warna oranye yang selalu sulit ditemukan tempatnya.
+
+Kadang-kadang, di tengah konsentrasinya, jika angin bertiup dengan arah yang tepat dan planet-planet berjajar dalam konfigurasi astrologi yang sangat spesifik, sebuah suara yang sangat, sangat samar bisa terdengar. Bukan musik, lebih seperti... dengungan? Melodi yang malu-malu, nyaris tak terdengar, seolah dimainkan oleh peri terkecil di dunia menggunakan harpa yang terbuat dari jaring laba-laba. Bambang, tentu saja, tidak pernah benar-benar memperhatikannya. Dia terlalu sibuk dengan misinya, terlalu fokus pada logika dingin kubus untuk menyadari anomali auditori sekecil itu. Baginya, itu mungkin hanya suara gesekan plastik internal kubus yang sudah tua, atau mungkin tikus di dinding sedang mengadakan pesta disko mini. Siapa yang tahu? Yang penting adalah prosesnya, perjuangan intelektual melawan kekacauan warna.
+
+Narator cerita ini (yang mungkin saya, atau mungkin juga tidak, siapa yang bisa benar-benar yakin di zaman sekarang?) merasa perlu untuk menunjukkan bahwa Bambang, terlepas dari keyakinannya yang teguh, bukanlah seorang jenius Kubus Rubik. Dia lumayan, tentu saja. Dia bisa menyelesaikannya, biasanya. Tapi seringkali penyelesaian itu melibatkan sedikit keberuntungan, banyak percobaan dan kesalahan, dan sesekali membongkar paksa satu atau dua bagian saat tidak ada yang melihat (tindakan yang akan dia sangkal dengan keras jika dituduh). Keyakinannya pada kekuatan penyembuhan kubus mungkin lebih berkaitan dengan efek plasebo daripada kehebatan kognitif yang sebenarnya. Tapi jangan bilang padanya, itu akan menghancurkan dunianya yang sudah rapuh.
+
+## Gangguan dari Sebelah
+
+Tepat ketika Bambang merasa hampir mencapai pencerahan berwarna biru-merah-kuning, gangguan datang dari arah yang tak terduga: dinding sebelah. Terdengar suara parau yang aneh, campuran antara pekikan dan tawa tertahan. Itu adalah Koko, burung beo milik Nyonya Rosmala di apartemen 3B. Koko memiliki repertoar vokal yang terbatas namun sangat mengganggu, yang sebagian besar terdiri dari meniru suara bel pintu, dering telepon Nyonya Rosmala (yang nadanya adalah versi chiptune dari lagu dangdut populer), dan sesekali meneriakkan "Diskon! Diskon!" tanpa alasan yang jelas.
+
+Malam ini, Koko tampaknya sedang mencoba meniru suara alarm mobil yang rusak. Suaranya naik turun dengan nada sumbang yang bisa membuat malaikat pelindung pun mempertimbangkan untuk mengambil cuti sakit. Bambang mengerang. Dia yakin Koko sengaja melakukannya, mungkin karena iri dengan koleksi perangko Bambang yang mengesankan, atau mungkin hanya karena burung beo memang pada dasarnya menyebalkan. Untuk sesaat, fokusnya goyah. Apakah *ini* penyebab sebenarnya dari insomnianya? Konspirasi unggas dari apartemen sebelah? Dia menggelengkan kepalanya. Tidak, itu terlalu absurd. Pasti otaknya yang terlalu lelah. Kembali ke kubus.
+
+## Momen Eureka (atau Semacamnya)
+
+Dengan tekad baru yang dipicu oleh gangguan Koko, Bambang menggandakan usahanya. Klik. Klak. Putar. Geser. Warna-warna mulai menyerah pada logikanya (atau kebetulan). Sisi kuning selesai. Lalu merah. Hijau menyusul dengan enggan. Tinggal beberapa gerakan lagi. Jantungnya berdebar sedikit lebih cepat, bukan karena kegembiraan, tapi lebih karena antisipasi kebebasan dari kesadaran.
+
+Dan kemudian... *klik* terakhir. Kubus itu selesai. Setiap sisi menampilkan satu warna solid yang rapi. Bambang menatap mahakaryanya sejenak, senyum tipis tersungging di bibirnya. Dia berhasil. Dia telah menaklukkan binatang buas berwarna itu sekali lagi. Rasa kantuk yang familiar mulai merayap di sudut kesadarannya, seperti kabut hangat yang lembut. Dia meletakkan kubus itu kembali ke laci nakasnya, kali ini dengan perasaan lega yang mendalam. Dia merebahkan diri, menarik selimut hingga ke dagu, dan dalam beberapa menit, napasnya menjadi teratur dan dalam. Bambang Purnomo akhirnya tertidur.
+
+## Rahasia Kotak Plastik
+
+Apa yang Bambang tidak pernah sadari, dan mungkin tidak akan pernah sadari, adalah bahwa Kubus Rubik *vintage* miliknya bukanlah sekadar mainan. Jauh di dalam mekanismenya yang berderit, tersembunyi di antara roda gigi plastik dan pegas kecil, terdapat chip suara miniatur, sebuah peninggalan dari eksperimen gagal oleh perusahaan mainan yang mencoba membuat "Kubus Rubik Musikal" di akhir tahun 80-an. Idenya adalah kubus itu akan memainkan melodi kemenangan saat diselesaikan. Proyek itu dibatalkan karena terlalu mahal dan, sejujurnya, sedikit konyol.
+
+Namun, beberapa prototipe terlanjur dibuat, dan salah satunya, melalui serangkaian kebetulan yang hanya bisa dijelaskan oleh hukum probabilitas yang sangat mabuk, berakhir di tangan Bambang (mungkin dari pasar loak, atau hadiah ulang tahun yang terlupakan dari bibi jauh yang eksentrik). Urutan gerakan spesifik yang Bambang yakini sebagai "solusi" sebenarnya secara tidak sengaja mengaktifkan chip tersebut, memainkannya bukan melodi kemenangan, melainkan versi digital yang sangat pelan dan sedikit fals dari lagu pengantar tidur klasik "Nina Bobo".
+
+Dengungan samar yang kadang didengarnya? Itu bukan tikus berpesta atau gesekan plastik. Itu adalah sisa-sisa melodi yang menenangkan, cukup untuk memicu respons bawah sadar di otaknya yang lelah, menuntunnya ke alam mimpi. Jadi, Bambang tidak benar-benar "memecahkan" kubus untuk tidur. Dia, tanpa sadar, menyalakan kotak musik paling aneh dan tidak efisien di dunia.
+
+Atau mungkin... mungkin saja teori konspirasi unggas itu benar. Mungkin Koko si beo memang dalang di balik semua ini, dan Kubus Rubik hanyalah pengalih perhatian yang cerdik. Siapa tahu? Dalam dunia yang serumit pembukuan akhir tahun, kepastian adalah kemewahan yang langka. Yang penting, setidaknya untuk malam ini, Bambang tidur. Dan di laci nakasnya, kubus berwarna itu beristirahat, menyimpan rahasia melodinya untuk malam berikutnya.
+
+---
+**Illustration:** "A slightly stressed accountant in pajamas, sitting on the edge of his bed at 2 AM, intensely focused on solving a vintage, slightly worn-out Rubik's Cube. Faint, almost invisible musical notes drift subtly from the cube. In the background, through the apartment wall outline, silhouette of a mischievous parrot (Koko) mimicking a car alarm sound bubble. The overall mood is dimly lit, slightly absurd, and humorously mundane."

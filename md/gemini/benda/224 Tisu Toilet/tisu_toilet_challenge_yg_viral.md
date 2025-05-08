@@ -1,0 +1,46 @@
+# Gulungan Takdir Higienis Barnaby
+
+## Invasi Senyap Serat Selulosa
+
+Semuanya dimulai, seperti kebanyakan bencana peradaban skala kecil, dengan kebosanan kolektif dan koneksi internet yang terlalu cepat. Fenomena ini diberi nama yang terdengar jauh lebih penting daripada kenyataannya: "Tantangan Keseimbangan Serat Transenden" atau, bagi mereka yang lebih suka efisiensi suku kata, "Challenge Gulungan Muter". Intinya sederhana namun secara mengejutkan sulit: menyeimbangkan satu gulungan tisu toilet baru di ujung jari telunjuk selama mungkin.
+
+Tentu saja, internet, sebagai entitas kolektif dengan rentang perhatian seekor lalat capung yang kelebihan kafein, segera menggila. Video-video bermunculan menampilkan orang-orang dari segala usia dan tingkat kewarasan, menatap tajam pada gulungan tisu di jari mereka seolah-olah itu adalah kunci alam semesta atau, paling tidak, kupon diskon besar-besaran untuk pizza. Ada yang melakukannya sambil rapat Zoom (yang menjelaskan banyak hal tentang produktivitas global akhir-akhir ini), ada yang sambil naik sepeda statis (yang berakhir dengan cara yang bisa ditebak dan agak basah), bahkan ada seorang yogi ambisius yang mencoba melakukannya dalam posisi *headstand* (yang rekamannya, untungnya bagi martabat manusia, terhapus secara misterius).
+
+Di tengah hiruk-pikuk higienis ini hiduplah Barnaby "Barni" Sutisna, seorang pria yang eksistensinya begitu teratur hingga jadwal buang air besarnya bisa digunakan untuk menyetel jam atom. Barni bekerja di departemen audit internal sebuah perusahaan yang memproduksi sesuatu yang sangat penting namun membosankan, kemungkinan besar klip kertas atau mungkin formulir pajak berlapis tiga. Dunianya adalah dunia angka, spreadsheet, dan keheningan canggung di lift. Baginya, "viral" adalah sesuatu yang memerlukan obat antivirus, bukan partisipasi aktif.
+
+## Tekanan Tekstil dan Dilema Digital
+
+Namun, takdir, atau lebih tepatnya, manajer departemennya, punya rencana lain. Pak Hendar, seorang pria yang antusiasmenya terhadap tren korporat terbaru hanya dilampaui oleh koleksi dasi kupu-kupunya yang meragukan, memutuskan bahwa "Challenge Gulungan Muter" adalah "aktivitas *team-building* lintas departemen yang fantastis untuk meningkatkan sinergi dan *engagement* di era digital."
+
+"Barni," kata Pak Hendar suatu pagi, sambil menepuk bahu Barni dengan antusiasme yang membuat tulang belikat Barni bergetar curiga, "Saya lihat kamu belum *nge-post* video challenge gulunganmu. Ayolah, tunjukkan semangat! Ini bagus untuk *personal branding* dan, yah, siapa tahu, mungkin ada bonus performa terkait KPI partisipasi viral!"
+
+Barni menatap Pak Hendar, lalu ke tumpukan laporan audit yang mengancam akan longsor dari mejanya. Ide menyeimbangkan tisu toilet terasa sama menariknya dengan menghitung jumlah serat dalam karpet kantor. Namun, tatapan penuh harap Pak Hendar dan ancaman terselubung tentang "KPI partisipasi viral" (sebuah konsep yang Barni curigai diciptakan Pak Hendar lima menit lalu) membuatnya menghela napas panjang yang beraroma keputusasaan dan kopi basi.
+
+Malam itu, di apartemennya yang sunyi senyap (kecuali suara dengungan samar kulkas dan keraguan diri Barni yang semakin keras), dia mencoba. Gulungan tisu toilet merek "Lembut Sentosa" yang baru dibelinya terasa aneh di jarinya. Beratnya tidak seberapa, namun pusat gravitasinya tampak berpindah-pindah seperti politisi yang sedang diwawancara. Usaha pertama berakhir dalam 3,7 detik ketika Barni bersin. Usaha kedua digagalkan oleh getaran ponselnya (notifikasi dari Pak Hendar: "Sudah coba, Barni? Jangan lupa tagar #SinergiSerat!"). Usaha ketiga, keempat, dan kelima belas berakhir dengan berbagai tingkat kegagalan yang memalukan, melibatkan kucing tetangga yang penasaran, tumpahan air mineral, dan kesadaran mendalam bahwa dia menghabiskan Jumat malamnya dengan bermain sirkus miniatur menggunakan produk sanitasi.
+
+## Efek Samping Yang Aneh dan Tidak Ada Dalam Brosur
+
+Sementara Barni bergulat dengan gulungan tisu dan harga dirinya, dunia luar mulai melaporkan keanehan. Orang-orang yang berhasil menyelesaikan challenge (biasanya didefinisikan sebagai menyeimbangkan gulungan selama lebih dari satu jam tanpa henti) mulai menunjukkan efek samping yang tidak tercantum dalam garansi produk tisu toilet mana pun.
+
+Seorang wanita di Depok tiba-tiba fasih berbahasa Esperanto, meskipun sebelumnya dia kesulitan memesan nasi goreng dalam Bahasa Indonesia yang benar. Seorang remaja di Surabaya menemukan bahwa dia bisa memprediksi cuaca dengan akurasi 98% hanya dengan mencium aroma roti bakar. Dan yang paling aneh, seorang pensiunan guru di Medan dilaporkan diikuti oleh sekawanan merpati yang tampak terpesona setiap kali dia keluar rumah, seolah-olah dia adalah Santo Fransiskus dari Assisi versi lokal yang baru saja mendapat pasokan roti tak terbatas.
+
+Media menyebutnya "Sindrom Serat Sinkronisitas". Para ilmuwan bingung. Pemerintah membentuk Satuan Tugas Khusus Penanggulangan Fenomena Tisu Abnormal (STSKPFTA), yang sebagian besar anggotanya menghabiskan waktu berdebat tentang akronim apa yang paling keren. Teori konspirasi bermunculan: alien, illuminati, produsen kertas toilet pesaing yang melakukan sabotase psikis.
+
+Barni, yang akhirnya berhasil menyeimbangkan gulungan terkutuk itu selama satu jam dua menit (berkat kombinasi tekad bulat, kelelahan ekstrem, dan fakta bahwa dia tertidur dalam posisi itu), tidak langsung fasih berbahasa Esperanto atau menarik merpati. Efek sampingnya jauh lebih halus, namun bagi seorang auditor seperti Barni, sangat mengganggu. Semua garis lurus di sekitarnya – tepi meja, bingkai jendela, bahkan baris-baris di spreadsheetnya – tampak sedikit... miring. Tidak banyak, hanya sepersekian derajat, cukup untuk membuatnya merasa pusing dan mempertanyakan integritas struktural alam semesta.
+
+## Puncak Absurditas dan Penjelasan Yang Mengecewakan
+
+Kegilaan ini mencapai puncaknya pada acara "Malam Mahakarya Gulungan Higienis Nasional", sebuah perhelatan akbar yang disiarkan langsung dari alun-alun kota, disponsori oleh "Lembut Sentosa" (yang menyangkal keras keterlibatan apa pun dalam sindrom aneh itu, sambil secara bersamaan menaikkan harga produk mereka sebesar 15%). Dipandu oleh selebgram energi tinggi bernama "VionaVibes", acara itu menampilkan ratusan orang yang mencoba memecahkan rekor dunia menyeimbangkan tisu toilet secara massal.
+
+Barni datang bukan untuk berpartisipasi, tetapi untuk mencari jawaban, atau setidaknya seseorang yang garis lurusnya juga terlihat miring. Dia mencoba mendekati panggung, mungkin untuk bertanya pada VionaVibes apakah *vibes*-nya juga sedikit condong ke kiri, ketika dia tersandung kabel mikrofon. Dalam upaya panik untuk menjaga keseimbangan, dia secara refleks mengulurkan jari telunjuknya, dan entah bagaimana, gulungan tisu cadangan yang dibawanya (karena auditor selalu siap sedia) mendarat dengan sempurna di ujung jarinya.
+
+Kerumunan terdiam. Kamera menyorot Barni. Selama beberapa detik yang terasa seperti keabadian geologis, Barni berdiri membeku, menyeimbangkan gulungan tisu di tengah sorotan lampu, garis-garis panggung tampak semakin miring di matanya. Lalu, sesuatu terjadi. Bukan ledakan, bukan penampakan alien. Lampu-lampu sorot di alun-alun serentak berubah warna menjadi hijau limau. Hanya itu. Tapi itu cukup untuk membuat semua orang panik.
+
+Penjelasan akhirnya datang seminggu kemudian, bukan dari STSKPFTA yang masih berdebat soal akronim, tapi dari seorang ahli kimia pensiunan yang bosan. Ternyata, pabrik "Lembut Sentosa" baru-baru ini menggunakan jenis pemutih baru yang mengandung jejak isotop Bismuth-209 yang sangat langka dan sedikit tidak stabil. Ketika digulung dengan ketegangan tertentu dan dipegang cukup lama, medan bio-elektrik lemah manusia berinteraksi dengan isotop tersebut, menyebabkan gangguan persepsi minor dan, dalam kasus yang jarang terjadi, efek neurologis acak lainnya (seperti kefasihan Esperanto mendadak atau daya tarik merpati). Menyeimbangkan gulungan hanyalah cara untuk memastikan kontak yang cukup lama dan stabil. Challenge itu sendiri sama sekali tidak relevan.
+
+Tisu "Lembut Sentosa" ditarik dari peredaran. "Sindrom Serat Sinkronisitas" perlahan memudar. VionaVibes memulai challenge baru menggunakan tutup botol plastik. Pak Hendar memperkenalkan inisiatif "Meditasi Kertas Klip Mindfulness".
+
+Dan Barni? Dia kembali ke dunia auditnya. Garis-garis lurus akhirnya terlihat lurus lagi, meskipun terkadang, ketika dia memegang laporan yang sangat tebal, dia bersumpah bisa mencium aroma samar roti bakar yang hampir matang. Hidupnya kembali normal, atau senormal mungkin bagi seorang pria yang pernah secara tidak sengaja mengubah warna lampu alun-alun kota dengan selembar tisu toilet.
+
+---
+**Illustration:** "A slightly bewildered man in an office shirt and tie (Barnaby) standing frozen on a brightly lit stage at night, accidentally balancing a toilet paper roll on his index finger. In the background, a huge crowd stares in stunned silence, and all the large stage spotlights above have suddenly turned a bizarre lime green colour. The overall mood is comedic and absurdly anticlimactic."

@@ -1,0 +1,72 @@
+# Balada Perekat Semesta dan Kaus Kaki yang Hilang Sebelah
+
+Di Kota Lengketan, sebuah metropolis yang dibangun di atas fondasi ambisi lengket dan aspal yang secara permanen memiliki daya rekat mencurigakan, kehidupan berputar di sekitar satu komoditas maha penting: Lem Super merek "Rekat Kilat Maksima". Ini bukan sekadar perekat biasa; ia mampu menyatukan harapan yang pupus dengan mimpi yang retak, atau setidaknya, sol sepatu dengan bagian atasnya secara permanen. Kekuatan monopoli Rekat Kilat Maksima dipegang erat oleh Perusahaan Perekat Abadi, sebuah entitas korporat yang gedungnya sendiri tampak seperti beberapa kubus raksasa yang direkatkan secara serampangan. Di puncak piramida lengket ini duduklah Tuan Rekat Jati, seorang pria paruh baya dengan kumis yang ujungnya selalu tampak sedikit mengkilap—entah karena pomade atau sisa lem yang tak disengaja.
+
+## ## Asa yang Terciprat Lem
+
+Tuan Rekat Jati memulai harinya seperti biasa: meminum kopi dari cangkir yang gagangnya pernah patah dan kini menyatu kembali berkat produk kebanggaannya (meskipun sedikit miring), sambil memandangi grafik penjualan lem yang menanjak seperti Gunung Semeru di musim pertumbuhan alga. Monopoli adalah bisnis yang nyaman, pikirnya, seperti duduk di sofa empuk yang secara tidak sengaja telah menyatu permanen dengan celana piyamanya.
+
+Namun, kenyamanan ini mulai terusik. Desas-desus beredar di lorong-lorong kantor yang dindingnya dihiasi sampel benda-benda aneh yang direkatkan (mulai dari tulang ikan hingga jam weker antik)—desas-desus tentang pesaing baru. Namanya Ibu Leleh, seorang wanita dengan ambisi membara dan produk tandingan bernama "Lem Meleleh Sekejap," yang ironisnya, lebih sering membuat benda-benda *terlepas* pada momen paling krusial. Meski produknya inferior, semangat kompetisinya membara, didorong oleh dendam pribadi karena Tuan Rekat Jati pernah secara tidak sengaja merekatkan kucing kesayangannya ke antena TV tetangga saat demonstrasi produk lima tahun lalu. Kucing itu baik-baik saja, meski sekarang hanya bisa menerima siaran dari satu stasiun televisi Uzbekistan.
+
+Kegelisahan Tuan Rekat Jati bukan tanpa alasan. Formula rahasia Rekat Kilat Maksima, yang konon diturunkan dari resep alkemis abad pertengahan yang mencoba mengubah timah menjadi lemari pakaian, adalah kunci kekuasaannya. Ia menyimpannya bukan di brankas super aman, melainkan di dalam sebuah botol kecap manis bekas yang disamarkan di antara koleksi botol kecap lainnya di dapur kantor. Sebuah tindakan keamanan yang absurd, namun sejauh ini efektif.
+
+Sementara itu, di sudut lain Kota Lengketan, seorang jurnalis lepas bernama Warta Terkini—nama pemberian orang tuanya yang optimis namun kurang kreatif—sedang mencium adanya berita besar. Bukan berita tentang politik atau ekonomi global, melainkan tentang meningkatnya insiden "keleketan tak disengaja" di seluruh kota. Seekor burung dara menempel permanen di patung pahlawan lokal, seorang tukang pos menyatu dengan kotak surat setelah mencoba mengambil surat yang jatuh, dan yang paling aneh, seluruh anggota dewan kota ditemukan saling menempel dalam formasi lingkaran setelah rapat anggaran yang alot. Warta mencium aroma Rekat Kilat Maksima di balik semua ini, atau mungkin hanya aroma lem biasa yang tumpah di sepatunya pagi tadi.
+
+## ## Teori Konspirasi dan Toples Acar Timun
+
+Ibu Leleh, dengan rambut disanggul ketat seolah menahan ide-ide liciknya agar tidak tumpah, mengadakan rapat rahasia di markasnya: sebuah toko kelontong tua yang bagian belakangnya disulap menjadi laboratorium lem darurat. Peralatannya terdiri dari blender bekas, beberapa tabung reaksi yang dipinjam dari laboratorium sekolah keponakannya, dan toples acar timun berukuran industri yang ia yakini sebagai kunci untuk menciptakan pelarut universal bagi Rekat Kilat Maksima.
+
+"Rencana kita sederhana," katanya kepada dua asistennya yang tampak bingung, Gundul Prakoso (yang ironisnya berambut gondrong) dan Siska Berbunga (yang alergi serbuk sari). "Kita akan menyabotase pengiriman Rekat Kilat Maksima terbaru. Ganti isinya dengan Lem Meleleh Sekejap! Kekacauan akan terjadi, kepercayaan publik runtuh, dan pasar akan terbuka untuk kita!"
+
+Gundul Prakoso menggaruk kepalanya yang tidak gundul. "Tapi, Bu, bukankah itu akan menyebabkan lebih banyak insiden lengket? Dan produk kita... yah... tidak terlalu 'melekat'?"
+
+"Justru itu intinya!" seru Ibu Leleh, matanya berbinar seperti lampu neon rusak. "Ketika semua orang frustrasi karena benda-benda mereka lepas lagi setelah mencoba produk *palsu* itu, mereka akan mencari alternatif! Alternatif *asli* dari Lem Meleleh Sekejap! Ini strategi pemasaran tingkat tinggi!"
+
+Siska Berbunga bersin tiga kali berturut-turut, nyaris menjatuhkan toples acar timun raksasa. "Maaf, Bu. Alergi... acar?"
+
+Rencana sabotase pun dimulai. Namun, karena koordinasi yang buruk dan fakta bahwa Lem Meleleh Sekejap cenderung meleleh sebelum sempat digunakan, aksi mereka malah menghasilkan serangkaian kejadian absurd lainnya. Truk pengiriman Rekat Kilat Maksima tidak berhasil disabotase, malah salah satu asisten Ibu Leleh, Gundul Prakoso, berakhir menempel di pintu belakang truk tersebut dan terbawa melintasi tiga kecamatan sebelum akhirnya berhasil melepaskan diri menggunakan mentega dan doa.
+
+Sementara itu, Tuan Rekat Jati semakin paranoid. Ia mulai melihat potensi mata-mata di mana-mana. Petugas kebersihan yang terlalu lama membersihkan sekitar tempat sampah? Mata-mata! Kucing kantor yang menatapnya dengan tatapan aneh? Agen ganda! Ia bahkan mulai mencurigai tanaman hias di mejanya berkomplot melawannya. Untuk meningkatkan keamanan formula rahasia, ia memindahkannya dari botol kecap manis ke dalam sebuah kaus kaki bergaris yang hilang sebelah, yang kemudian disembunyikannya di dalam tumpukan laporan keuangan tahunan yang tidak pernah dibaca siapa pun. Tingkat keamanan yang lebih absurd, namun ia merasa lebih tenang.
+
+Warta Terkini, sang jurnalis, mulai mengendus jejak Ibu Leleh. Ia menemukan sampel Lem Meleleh Sekejap di dekat lokasi insiden lengket terbaru—seorang pemain biola jalanan yang biolanya menyatu dengan dagunya. Ini aneh, pikir Warta. Lem ini seharusnya tidak cukup kuat untuk melakukan itu. Kecuali... ada sesuatu yang lain. Kecurigaannya semakin dalam.
+
+## ## Festival Lengket Nasional dan Kaus Kaki Penentu Nasib
+
+Puncak ketegangan terjadi saat Festival Lengket Nasional tahunan. Acara ini adalah perayaan terbesar di Kota Lengketan, di mana warga berkumpul untuk memamerkan karya seni yang dibuat menggunakan Rekat Kilat Maksima, mengikuti lomba merekatkan benda paling aneh, dan tentu saja, membeli produk terbaru Perusahaan Perekat Abadi dengan diskon khusus. Tuan Rekat Jati dijadwalkan memberikan pidato sambutan dari atas panggung utama, yang ironisnya, terbuat dari papan-papan kayu yang direkatkan dengan produknya sendiri.
+
+Ibu Leleh melihat ini sebagai kesempatan emas. Bukan untuk sabotase lagi, tapi untuk konfrontasi langsung. Dengan membawa toples acar timun raksasanya—yang kini ia klaim berisi pelarut super hasil eksperimennya—ia berniat mengungkap 'kebobrokan' monopoli Tuan Rekat Jati di depan publik. Ia juga membawa beberapa sampel Lem Meleleh Sekejap yang 'disempurnakan', yang ia yakini kini memiliki daya rekat... sedikit lebih baik.
+
+Sementara itu, Warta Terkini juga hadir, notes dan pena siap siaga, hidungnya berkedut mencium aroma campuran lem, acar, dan potensi berita utama. Ia memperhatikan detail kecil yang luput dari perhatian orang lain: seorang pedagang kaki lima tua di sudut alun-alun yang menjual cairan pembersih serbaguna dalam botol-botol kecil. Pedagang itu, Pak Tua Bersih, terkenal bisa membersihkan noda paling membandel, termasuk permen karet yang sudah mengeras selama dekade di trotoar. Warta pernah mewawancarainya untuk artikel tentang kearifan lokal yang terlupakan, dan Pak Tua Bersih pernah menyebutkan bahwa ramuannya bisa melarutkan "hampir semua jenis perekat sintetis modern," sebuah detail yang saat itu tampak tidak penting.
+
+Saat Tuan Rekat Jati naik ke panggung, kumisnya berkilau di bawah sorotan lampu, ia merasakan ada yang tidak beres. Panggung terasa sedikit bergoyang. Ia melirik ke bawah dan melihat genangan kecil cairan bening berbau asam di dekat salah satu kaki penyangga panggung. Itu bukan Rekat Kilat Maksima. Itu... acar?
+
+Sebelum ia sempat bereaksi, Ibu Leleh menerobos kerumunan, menyeret toples acar timun raksasanya. "Rakyat Kota Lengketan!" teriaknya. "Kalian telah dibodohi! Monopoli ini dibangun di atas kerapuhan! Lihat!" Ia menyiramkan lebih banyak cairan dari toplesnya ke kaki panggung.
+
+Efeknya tidak seperti yang diharapkan. Cairan acar itu memang sedikit melarutkan lem di sambungan kayu, tapi tidak cukup cepat. Namun, kepanikan dan kekacauan yang ditimbulkannya menyebabkan Tuan Rekat Jati tersandung. Dalam upayanya menjaga keseimbangan, ia tanpa sengaja menumpahkan kotak berisi sampel gratis Rekat Kilat Maksima terbaru—edisi "Ekstra Permanen"—ke arah kerumunan dan ke arah Ibu Leleh.
+
+Dalam sekejap, alun-alun berubah menjadi medan perang lengket. Orang-orang yang terkena cipratan lem mulai menempel satu sama lain dalam pose-pose aneh. Ibu Leleh, dalam keterkejutannya, terpeleset dan jatuh ke dalam toples acar timunnya sendiri, sementara toples itu terguling dan isinya tumpah, menciptakan lapisan licin di atas lapisan lengket. Tuan Rekat Jati sendiri berakhir menempel di mikrofon, mulutnya terbuka dalam pose pidato yang membeku. Puncaknya, patung pahlawan kota yang sudah ditempeli burung dara, kini juga ditempeli oleh seorang penjual balon dan seluruh balon dagangannya.
+
+Di tengah kekacauan itu, Warta Terkini teringat Pak Tua Bersih. Ia berlari ke sudut alun-alun. "Pak Tua! Cairan pembersih Anda! Bisakah itu melarutkan Rekat Kilat Maksima?"
+
+Pak Tua Bersih, yang sedang asyik membersihkan noda saus tomat dari kemejanya sendiri, mengangguk pelan. "Oh, Lem Super itu? Bisa, Nak. Tapi butuh waktu dan kesabaran. Dan harganya lima ribu per botol."
+
+Warta membeli seluruh stok Pak Tua Bersih. Masalahnya sekarang adalah bagaimana mengaplikasikannya ke seluruh penjuru alun-alun yang kini menyerupai instalasi seni surealis yang sangat lengket.
+
+## ## Pelarutan Perlahan dan Monopoli yang Sedikit Meleleh
+
+Proses pembebasan Kota Lengketan dari cengkeraman Rekat Kilat Maksima edisi Ekstra Permanen berlangsung lambat dan penuh humor getir. Warta Terkini, dibantu oleh beberapa sukarelawan yang beruntung tidak ikut menempel (atau hanya menempel pada benda yang bisa dibawa-bawa, seperti anjing pudel tetangga), dengan sabar mengoleskan cairan pembersih Pak Tua Bersih ke titik-titik perekatan.
+
+Tuan Rekat Jati akhirnya terlepas dari mikrofon, meskipun sebagian kumisnya tertinggal. Ibu Leleh berhasil dikeluarkan dari toples acar timunnya, kini beraroma asam dan sedikit lengket secara alami. Anggota dewan kota yang menempel dalam formasi lingkaran membutuhkan negosiasi alot tentang siapa yang harus diolesi terlebih dahulu. Patung pahlawan kini bebas dari penjual balon, meskipun burung dara itu tampaknya telah menerima nasibnya dan mulai membangun sarang.
+
+Insiden Festival Lengket Nasional menjadi titik balik. Formula rahasia Rekat Kilat Maksima, yang tersimpan di kaus kaki bergaris di kantor Tuan Rekat Jati, secara ajaib selamat dari kekacauan. Namun, reputasi Perusahaan Perekat Abadi sedikit ternoda, atau lebih tepatnya, sedikit *terlarut*. Orang-orang mulai menyadari bahaya ketergantungan pada satu merek lem super, secanggih apa pun itu.
+
+Ibu Leleh, meskipun gagal total dalam rencananya, secara tidak sengaja menjadi pahlawan bagi sebagian orang. Cairan acar timunnya, meski tidak efektif sebagai pelarut lem, ternyata manjur sebagai pengusir nyamuk dan penghilang bau kaki. Ia pun banting setir, mengganti nama produknya menjadi "Acar Serbaguna Anti-Lengket (dan Nyamuk)," dan meraih sukses moderat di ceruk pasar yang sangat spesifik.
+
+Tuan Rekat Jati, setelah perenungan mendalam (sambil mencoba merekatkan kembali kumisnya yang hilang sebelah dengan produknya sendiri, yang kali ini berhasil), memutuskan untuk sedikit melonggarkan monopolinya. Bukan karena altruisme, tapi karena menyadari bahwa mengelola kota yang warganya berpotensi menempel satu sama lain setiap saat ternyata cukup merepotkan. Ia mulai melisensikan sebagian kecil teknologinya kepada perusahaan-perusahaan kecil, menciptakan ekosistem industri perekat yang lebih beragam, meskipun Rekat Kilat Maksima tetap menjadi raja tak tertandingi. Ia juga mulai menyimpan formulanya di tempat yang lebih aman: di dalam boneka beruang tua yang matanya hilang sebelah.
+
+Warta Terkini menulis artikel investigasi panjang lebar berjudul "Lengketan-gate: Skandal Perekat yang Mengguncang Fondasi Kota," yang memenangkan penghargaan jurnalistik lokal kategori "Liputan Paling Merepotkan." Ia kini menjadi jurnalis paling dihormati di Kota Lengketan, meskipun sepatunya masih sering menempel di trotoar.
+
+Kehidupan di Kota Lengketan perlahan kembali normal, atau setidaknya, normal dalam standar kota yang masih memiliki kecenderungan aneh untuk menempel. Aspalnya masih mencurigakan, patung pahlawannya masih memiliki penyewa bersayap permanen, dan Tuan Rekat Jati masih meminum kopi dari cangkir miringnya. Monopoli itu mungkin sedikit meleleh di tepiannya, tapi esensi lengket kota itu tetap abadi, seperti kaus kaki bergaris yang hilang sebelah, entah di mana.
+
+---
+**Illustration:** "A chaotic town square scene in 'Kota Lengketan' during the 'Festival Lengket Nasional'. In the center, a middle-aged man with a half-missing mustache (Tuan Rekat Jati) is stuck to a microphone stand on a slightly tilted wooden stage. Below him, a woman (Ibu Leleh) is being awkwardly pulled out of a giant pickle jar by volunteers. Around them, citizens are accidentally glued together in bizarre poses: one man stuck to a lamppost, another holding a melting ice cream cone glued to his forehead, and a statue of a local hero covered in pigeons and now also a balloon vendor with his balloons. In the corner, an old street vendor (Pak Tua Bersih) calmly sells small bottles of cleaning fluid amidst the sticky mayhem, while a journalist (Warta Terkini) furiously takes notes. The overall atmosphere is one of absurd, colorful, sticky chaos under bright festival lights."

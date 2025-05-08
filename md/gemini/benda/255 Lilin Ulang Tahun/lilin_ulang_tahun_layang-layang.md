@@ -1,0 +1,42 @@
+# Perayaan Udara Pak Budi Yang Agak Ganjil
+
+## Pengamatan Awal Dari Jendela yang Sedikit Berdebu
+
+Semua dimulai pada Selasa sore yang cerah dan tidak mencurigakan, jenis sore hari di mana satu-satunya peristiwa menarik biasanya adalah kucing tetangga yang berhasil mencuri jemuran ikan asin atau perdebatan sengit mengenai batas tanah yang melibatkan meteran gulung dan banyak teriakan. Namun, sore itu berbeda. Dari sudut pandang strategis saya di jendela ruang tamu—posisi yang telah saya sempurnakan selama bertahun-tahun pensiun dari dunia perarsipan yang menegangkan—saya menyaksikan tetangga saya, Budi, melakukan sesuatu yang, menurut standar kewarasan lingkungan kami yang sudah cukup longgar, tergolong sangat aneh.
+
+Budi, seorang pria yang biasanya hanya terlihat saat membuang sampah atau memangkas rumput dengan ekspresi seseorang yang sedang mempertimbangkan kembali pilihan hidupnya, kini tampak sibuk di halaman belakangnya. Fokus kesibukannya adalah sebuah kue tart berukuran masif, jenis yang mungkin Anda pesan jika hendak merayakan ulang tahun sebuah kabupaten kecil, dan sebuah layang-layang berbentuk naga berwarna hijau zamrud yang ukurannya membuat layang-layang biasa tampak seperti serangga pemalu. Dan yang paling membingungkan, Budi sedang menancapkan lilin-lilin ulang tahun di atas kue itu. Bukan satu atau dua, tapi puluhan. Lilin-lilin gemuk berwarna oranye terang yang tampak mencolok bahkan dari jarak pandang saya yang agak terhalang oleh pot tanaman lidah mertua. Insting perarsipan saya langsung berteriak: ini perlu didokumentasikan, setidaknya dalam ingatan saya yang kadang sedikit tidak akurat ini.
+
+## Logistik Penerbangan Kuliner
+
+Saya mendengar suara samar istri Budi dari dalam rumah mereka. "Budi, kamu yakin ini ide bagus? Bagaimana kalau kuenya jatuh menimpa Pak RT?" Suara Budi, lebih seperti gumaman defensif, menjawab sesuatu tentang "tradisi leluhur" dan "aerodinamika kue yang telah diperhitungkan." Tradisi leluhur mana yang melibatkan menerbangkan kue ulang tahun dengan layang-layang naga? Saya mulai curiga Budi mungkin telah menemukan buku resep yang sangat, sangat tidak konvensional, atau mungkin keanggotaan klub barunya memiliki ritual inisiasi yang melibatkan gula dan ketinggian.
+
+Proses selanjutnya adalah tontonan yang memadukan ketekunan insinyur amatir dengan keputusasaan seseorang yang jelas tidak tahu apa yang dilakukannya. Budi mengikat kue tart raksasa itu ke semacam platform kayu tipis, yang kemudian diikatkan dengan hati-hati (dan banyak selotip) ke badan layang-layang naga. Saya bisa melihat lilin-lilin oranye itu bergoyang-goyang tertiup angin sepoi-sepoi, tampak seperti sekelompok flamingo mungil yang gugup menunggu penerbangan perdana mereka. Saya mencatat dalam benak saya: "Item 34b: Upaya Peluncuran Kue Tart Menggunakan Tenaga Angin dan Benang Nilon. Motivasi: Belum Diketahui. Tingkat Keberhasilan: Diragukan."
+
+Saya mulai mempertimbangkan berbagai kemungkinan. Apakah ini bentuk protes baru terhadap kenaikan harga gula? Atau mungkin ini adalah metode pengiriman kue yang inovatif untuk menghindari macet? Atau—dan ini teori favorit saya saat itu—mungkinkah Budi sedang mencoba mengirim pesan kepada peradaban luar angkasa, menggunakan kue sebagai simbol perdamaian universal dan lilin sebagai kode Morse antarplanet? Logika saya (yang sering dipuji oleh rekan-rekan sesama pensiunan di klub catur) condong ke arah yang terakhir. Itu menjelaskan ukuran layang-layang dan jumlah lilin yang tidak proporsional.
+
+## Mengudara (Beserta Krim Mentega)
+
+Dengan teriakan yang campur aduk antara semangat dan kepanikan, Budi mulai berlari melintasi halaman belakangnya, menarik benang layang-layang naga itu. Angin, seolah memahami absurditas situasi ini dan memutuskan untuk ikut bermain, bertiup cukup kencang. Layang-layang naga itu terhuyung-huyung sejenak, seperti raksasa mabuk yang mencoba berdiri, sebelum akhirnya melesat naik ke angkasa, membawa serta kue tart dan lilin-lilin oranyenya yang kini menyala terang.
+
+Pikiran saya langsung tertuju pada bahaya yang paling jelas: kabel listrik PLN yang membentang tidak jauh dari sana, pohon mangga Pak Haji Slamet yang terkenal angker, dan kemungkinan teoritis layang-layang itu tersedot mesin jet pesawat komersial yang kebetulan melintas rendah (meskipun bandara terdekat berjarak 80 kilometer). Saya begitu fokus pada lintasan layang-layang yang tidak stabil dan potensi bencana properti sehingga saya hampir tidak memperhatikan detail kecil: nyala api lilin-lilin itu.
+
+Di ketinggian, di mana angin bertiup lebih kencang, lilin-lilin oranye itu tidak padam. Sebaliknya, nyala apinya tampak membesar, berkedip-kedip dengan intensitas yang aneh, dan sesekali mengeluarkan percikan kecil berwarna-warni—hijau, biru, lalu kembali oranye terang. "Ah," pikir saya, "Budi menggunakan lilin trik! Mungkin semacam sinyal untuk… rekan-rekan sesama pemuja kue terbangnya?" Saya benar-benar mengagumi tingkat perencanaan ini, meskipun tujuannya masih menjadi misteri yang menyenangkan bagi saya.
+
+## Sedikit Turbulensi dan Banyak Kesalahpahaman
+
+Ternyata, percikan api warna-warni itu bukanlah bagian dari rencana. Salah satu percikan yang sangat antusias berhasil menyambar ekor kertas layang-layang naga itu. Api kecil mulai menjalar. Dari jendela saya, saya melihat Budi di bawah sana, wajahnya pucat pasi, menarik-narik benang layangannya dengan gerakan panik.
+
+"Lihat!" seru saya dalam hati, merasa mendapat pencerahan. "Ini pasti bagian dari ritualnya! Pengorbanan kue kepada Dewa Angin! Api itu melambangkan penyucian atau mungkin kemarahan dewa karena persembahannya kurang meses!" Saya merasa kasihan pada Budi; jelas ritualnya tidak berjalan sesuai rencana. Mungkin dia salah membaca mantra atau menggunakan jenis krim mentega yang salah. Dewa-dewi, seperti yang kita tahu, bisa sangat cerewet soal detail.
+
+Budi, yang tampaknya tidak peduli dengan interpretasi teologis saya atas situasinya, terus berjuang menarik layang-layangnya turun sebelum seluruh naga hijau itu berubah menjadi bola api raksasa yang membawa kue.
+
+## Pendaratan yang Kurang Mulus dan Kesimpulan Filosofis (Yang Keliru)
+
+Dengan sentakan terakhir yang hampir membuatnya terjungkal, Budi berhasil mendaratkan layang-layang naganya di tengah halaman. Kue tart itu mendarat dengan bunyi *gedebuk* yang menyedihkan, sebagian sisinya menghitam karena terbakar, meskipun sebagian besar lilin oranye itu, secara ajaib atau mungkin menjengkelkan, masih menyala dengan riang gembira. Budi menatap mahakaryanya yang setengah hangus itu dengan ekspresi seseorang yang baru saja menyadari bahwa tradisi leluhurnya mungkin hanya lelucon yang diwariskan turun-temurun.
+
+Dari jendela saya, saya mengangguk penuh pengertian. Eksperimen Budi jelas gagal. Mungkin kondisi atmosfer sedang tidak mendukung transmisi pesan antarplanet hari itu. Atau mungkin, dan ini lebih mungkin, kualitas selotip yang digunakannya kurang memadai untuk menahan beban kue sebesar itu dalam kondisi angin kencang. Sungguh sebuah pelajaran berharga tentang batas ambisi manusia dan bahaya inheren dalam menggabungkan aeronautika dengan patiseri. Saya memutuskan untuk mencatat kesimpulan ini dalam arsip mental saya: "Item 34c: Eksperimen Gagal. Penyebab: Kemungkinan besar interferensi kosmik atau kualitas material yang buruk. Pelajaran: Jangan menerbangkan makanan penutup."
+
+Saya menyesap teh saya, merasa puas telah menyaksikan (dan sepenuhnya salah menafsirkan) peristiwa paling menarik di lingkungan itu sepanjang tahun. Saya sama sekali tidak tahu bahwa lilin-lilin oranye gemuk itu adalah produk gagal bernama "Aero-Flame 3000", yang dirancang dengan cacat produksi fatal: semakin kencang angin meniupnya, semakin besar dan tidak stabil nyalanya. Tapi tentu saja, penjelasan sederhana seperti itu tidak akan semenarik teori konspirasi kue terbang saya.
+
+---
+**Illustration:** "A slightly disheveled middle-aged man in a backyard looking dismayed at a giant, slightly charred birthday cake attached to a large, green dragon kite that has crash-landed. Dozens of bright orange birthday candles on the cake are still burning fiercely, some sputtering colorful sparks, despite the crash. In the background, seen through a window, an elderly man peeks out curtains with a knowing, yet completely wrong, expression on his face."

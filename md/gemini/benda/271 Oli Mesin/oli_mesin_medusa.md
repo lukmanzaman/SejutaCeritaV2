@@ -1,0 +1,46 @@
+# Mesin Berambut Ular
+
+## Tentang Penemuan yang Licin dan Sedikit Mendesis
+
+Namaku Barnaby Gloop, dan aku adalah seorang visioner. Setidaknya, itulah yang kukatakan pada petugas pajak saat dia bertanya mengapa ada tumpukan kaleng oli bekas setinggi Gunung Semeru di halaman belakang rumahku yang merangkap bengkel darurat bernama "Gloop Glorious Garage: Tempat Logika Berhenti dan Oli Mulai Bekerja". Tapi penemuan terbesarku bukanlah metode inovatifku untuk mengganti ban menggunakan kombinasi dongkrak hidrolik, selotip, dan doa khusyuk. Bukan. Penemuan terbesarku saat ini sedang duduk di sudut tergelap bengkelku, di atas tumpukan ban bekas yang kutata menyerupai singgasana darurat, sambil membaca manual perbaikan traktor Fordson tahun 1958 dengan intensitas yang biasanya hanya diperuntukkan bagi reaktor nuklir yang akan meleleh.
+
+Namanya Edwina. Atau setidaknya, itu nama yang kudengar dia gumamkan sekali di antara desisan lembut yang selalu mengiringinya. Oh, soal desisan itu? Yah, itu berasal dari rambutnya. Aku bukan ahli biologi ular, tapi aku cukup yakin rambut manusia normal tidak menggeliat pelan, berkilauan seperti sisik basah di bawah cahaya lampu neon bengkel yang berkedip-kedip, dan sesekali mencoba menggigit kunci inggris yang kuletakkan terlalu dekat. Edwina, kau tahu, sedikit... *berbeda*. Dan tatapannya. Astaga, tatapannya! Bukan jenis tatapan yang membuatmu ingin mengajaknya minum kopi. Lebih seperti jenis tatapan yang membuat persendianmu kaku mendadak dan kau merasa perlu memeriksa apakah kau masih bisa menggerakkan jari kakimu. Beberapa pelanggan menyebutnya "hipnotis", yang lain "sangat tidak nyaman". Aku menyebutnya "efek samping yang menarik dari berbagi ruang kerja dengan entitas mitologis yang jelas-jelas salah belok di suatu tempat antara Yunani Kuno dan Jalan Raya Pantura".
+
+Masalah utamanya bukanlah rambut ularnya atau tatapannya yang membuat orang ingin jadi patung taman. Masalah utamanya adalah seleranya yang sangat spesifik dalam hal... perawatan rambut. Edwina terobsesi dengan Oli Mesin SAE 30W Merek "Ular Perkasa". Bukan merek lain. Harus "Ular Perkasa". Aku pernah mencoba memberinya oli merek "Singa Gurun" atau "Elang Terbang", tapi dia hanya mendesis marah dan salah satu rambutnya mencoba melilit leherku. Rupanya, hanya viskositas dan aditif rahasia dalam "Ular Perkasa" yang bisa menjaga rambutnya tetap berkilau dan tidak terlalu agresif. Ini adalah detail kecil yang penting, seperti mur roda pada mobil Formula 1. Tanpanya, segalanya bisa berantakan dengan sangat cepat dan spektakuler.
+
+## Kelangkaan yang Mengancam Keseimbangan Kosmik (dan Bengkel)
+
+Semua berjalan relatif normal (sejauh "normal" bisa diterapkan pada situasi yang melibatkan wanita berambut ular di bengkel oli) sampai bencana melanda. Bukan kiamat asteroid atau invasi alien. Sesuatu yang jauh lebih buruk: Pabrik Oli "Ular Perkasa" mengumumkan kebangkrutan setelah serangkaian keputusan bisnis yang sangat buruk, termasuk meluncurkan lini produk parfum beraroma oli bekas dan mencoba mensponsori tim balap siput. Dalam semalam, suplai Oli "Ular Perkasa" SAE 30W mengering lebih cepat dari genangan air di Gurun Sahara saat tengah hari.
+
+Edwina tidak menerima berita ini dengan baik. Rambutnya mulai terlihat kusam dan ujung-ujungnya tampak berjumbai seperti kabel busi tua. Desisannya menjadi lebih keras dan lebih sering, dan tatapannya... yah, mari kita katakan saja Pak Joko dari sebelah, yang datang untuk menambal ban sepedanya, sekarang berdiri kaku di tengah bengkel memegang pompa angin dengan ekspresi terkejut permanen di wajahnya. Dia tidak bergerak. Sama sekali. Seperti manekin toko pakaian yang sangat detail dan sedikit berkeringat.
+
+"Dia hanya... mengagumi karyaku," kataku pada istri Pak Joko ketika dia menelepon mencari suaminya. Aku tidak sepenuhnya berbohong. Pak Joko memang tampak sangat fokus pada rak berisi filter oli di dinding seberang.
+
+Aku tahu aku harus bertindak. Keseimbangan bengkelku yang rapuh—dan mungkin juga keselamatan struktural lingkungan sekitarku—bergantung pada kemampuanku menemukan beberapa kaleng Oli "Ular Perkasa" SAE 30W terakhir yang masih ada di muka bumi ini. Ini bukan lagi sekadar perawatan rambut; ini adalah misi diplomatik antarspesies dengan taruhan tinggi.
+
+## Odisei Oli: Perburuan Harta Karun yang Licin
+
+Pencarianku membawaku ke tempat-tempat yang bahkan tidak diketahui Google Maps. Pertama, aku mengunjungi Barnaby "Si Licin" Jones, seorang kolektor oli bekas eksentrik yang tinggal di bunker bawah tanah dan hanya berkomunikasi melalui serangkaian ketukan pipa ledeng yang rumit. Setelah bernegosiasi selama tiga jam (yang sebagian besar kuhabiskan mencoba menerjemahkan antara "ketuk-ketuk-desis" dan bahasa manusia), aku hanya berhasil mendapatkan setengah kaleng oli transmisi otomatis bekas dan resep acar bawang yang meragukan.
+
+Selanjutnya, aku mencoba menyusup ke gudang pabrik "Ular Perkasa" yang ditinggalkan, berharap menemukan sisa-sisa harta karun cair itu. Aku berhasil melewati penjaga keamanan yang tertidur (yang tampaknya sedang bermimpi dikejar oleh dongkrak raksasa) hanya untuk menemukan bahwa gudang itu telah dijarah habis oleh sekelompok penggemar seni avant-garde yang menganggap kaleng oli bekas sebagai medium ekspresi baru yang berani. Satu-satunya yang tersisa adalah mural dinding abstrak yang seluruhnya terbuat dari tutup kaleng oli dan bau samar kekecewaan.
+
+Dalam keputusasaan, aku bahkan mencoba meracik oli sendiri menggunakan blender dapur, beberapa liter minyak sayur, bubuk grafit dari pensil tukang kayu, dan sejumput... yah, aku tidak yakin itu apa, kutemukan di bawah jok mobil tua. Hasilnya adalah cairan kehijauan berlendir yang berbau seperti kaus kaki basah dan harapan yang pupus. Aku memutuskan untuk tidak menawarkannya kepada Edwina, demi kelangsungan hidupku sendiri.
+
+## Konfrontasi Berlendir dan Kesimpulan yang Meragukan
+
+Aku hampir menyerah ketika keberuntungan (atau mungkin hanya kebetulan statistik murni) berpihak padaku. Di sebuah toko loak yang menjual segala sesuatu mulai dari gigi palsu bekas hingga peta harta karun bajak laut (yang ternyata adalah peta sistem irigasi lapangan golf lokal), aku menemukannya. Tersembunyi di balik tumpukan majalah *Pecinta Merpati Balap* edisi tahun 1978, ada dua kaleng Oli "Ular Perkasa" SAE 30W yang masih tersegel, sedikit berdebu tapi sempurna. Rasanya seperti menemukan Cawan Suci, hanya saja lebih berminyak.
+
+Aku bergegas kembali ke bengkel, kaleng-kaleng berharga itu kugenggam erat. Suasana di bengkel terasa tegang. Edwina berdiri di tengah ruangan, rambutnya tampak liar dan acak-acakan, mendesis seperti sekumpulan ban kempes secara bersamaan. Dan di dekat pintu, seorang pengantar pizza muda berdiri membeku, matanya melebar ngeri, sebuah kotak pizza pepperoni tergeletak di kakinya. Dia tampak seperti baru saja melihat hantu Elvis mengendarai unicycle sambil menyanyikan lagu opera dalam bahasa Swahili. Atau mungkin dia hanya melihat rambut Edwina dari dekat. Sulit dibedakan.
+
+"Edwina!" seruku, mengangkat kaleng oli seperti seorang ksatria mengangkat pedangnya. "Aku membawanya! Barang bagus!"
+
+Perlahan, tatapan Edwina melembut. Desisannya mereda menjadi dengkuran pelan yang anehnya menenangkan. Dia mengambil satu kaleng dariku dengan gerakan anggun yang mengejutkan, membukanya dengan mudah (salah satu rambutnya ternyata berfungsi ganda sebagai pembuka kaleng), dan mulai mengoleskan oli itu ke rambutnya dengan hati-hati. Seketika, rambutnya kembali berkilau, menggeliat lembut dengan kepuasan.
+
+Pengantar pizza itu tersentak, mengerjap beberapa kali, lalu pingsan. Mungkin karena lega. Atau mungkin dia baru sadar belum makan siang. Siapa tahu?
+
+Pak Joko juga mulai bergerak perlahan, meregangkan otot-ototnya seolah baru bangun dari tidur siang yang sangat nyenyak. "Wah, filter oli itu benar-benar... memukau," gumamnya, tampak bingung.
+
+Aku, Barnaby Gloop, sang visioner (dan sekarang juga penyelamat), merasa puas. Aku telah menenangkan sang Medusa, menyelamatkan seorang pengantar pizza dari nasib yang kaku, dan mengembalikan keseimbangan di bengkelku. Jelas sekali, Oli "Ular Perkasa" SAE 30W adalah penangkal kuno untuk tatapan membatu, sebuah fakta yang entah bagaimana terlewatkan oleh para sejarawan Yunani. Apakah Edwina benar-benar Medusa dari mitos? Atau hanya seorang wanita dengan kondisi dermatologis yang sangat langka, alergi parah terhadap produk perawatan rambut modern, dan obsesi oli yang tidak sehat? Jujur saja, aku tidak terlalu peduli. Selama aku punya cukup "Ular Perkasa" di rak, semuanya akan baik-baik saja. Mungkin.
+
+---
+**Illustration:** "A quirky, cluttered auto repair shop. In the center, a slightly bewildered mechanic (Barnaby Gloop) proudly holds up two vintage-looking cans of 'Ular Perkasa SAE 30W' motor oil towards a woman (Edwina/Medusa) with wildly snake-like, yet slightly oily and shimmering hair. Her expression is shifting from angry to content. In the background, another man (Pak Joko) is frozen mid-motion like a statue, staring intently at a shelf of oil filters, while a pizza delivery boy lies fainted on the floor near a dropped pizza box. The overall style should be cartoonish and absurd, reminiscent of Terry Gilliam's animations."

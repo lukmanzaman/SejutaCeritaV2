@@ -1,0 +1,48 @@
+# Kain Pembersih Baterai Universal
+
+### Pengantar ke Dunia Lipatan dan Kilowatt
+
+Barnaby Flutterwing adalah tipe pria yang mengoleksi pengalaman hidup seperti orang lain mengoleksi perangko – secara sporadis, tanpa banyak perencanaan, dan sering kali berakhir dengan sesuatu yang menempel di tempat yang salah. Pekerjaannya di Departemen Pengarsipan Benda-Benda yang Mungkin Berguna Nanti (DPBMBGN) adalah antitesis dari segala jenis kegembiraan spontan. DPBMBGN adalah sebuah bangunan beton kelabu yang tampaknya menyerap warna dan antusiasme dari jalanan di sekitarnya, mengubahnya menjadi formulir rangkap lima dan memo internal tentang penggunaan stapler yang benar.
+
+Suatu Sabtu pagi yang cerah dan tidak menyenangkan, Barnaby menemukan dirinya di sebuah toko barang antik yang berdebu, terjepit di antara rak porselen retak dan tumpukan majalah tentang merajut pola sweter untuk hewan peliharaan reptil. Matanya tertuju pada sebuah serbet meja. Bukan sembarang serbet, tentu saja. Serbet ini terbuat dari linen yang sangat halus, berwarna krem pudar, dan dihiasi dengan pola geometris biru tua yang begitu rumit sehingga tampak seperti diagram sirkuit yang digambar oleh seorang seniman yang sangat bosan dan sedikit mabuk. Barnaby, yang daya tarik estetikanya cenderung ke arah "aneh dan mungkin tidak berguna," segera membelinya.
+
+Di hari yang sama, tragedi melanda perangkat teknologi pribadinya. Powerbank kesayangannya, sebuah bongkahan plastik setia yang telah menemaninya melalui banyak krisis baterai rendah di tengah antrean panjang atau rapat yang membosankan, akhirnya menyerah pada entropi universal. Dengan berat hati, Barnaby membeli penggantinya: sebuah "Energi Maksimal Abadi 9000X", yang kotaknya menjanjikan kemampuan mengisi daya "apa saja, kapan saja, di mana saja, secara teoritis, tunduk pada hukum fisika lokal dan ketersediaan partikel subatomik yang kooperatif." Yang paling menarik perhatian Barnaby adalah lampu indikator LED kecilnya, yang tidak hanya berwarna biru standar, tetapi berkedip dengan pola yang tampaknya acak dan sedikit mengganggu, seperti kode morse dari alien yang sedang panik.
+
+### Kejanggalan di Kubikel 7G
+
+Senin pagi tiba dengan keengganan yang biasa. Barnaby meletakkan serbet barunya di atas mejanya yang penuh sesak di Kubikel 7G, berniat menggunakannya sebagai alas mouse yang artistik atau mungkin tempat menaruh cangkir tehnya. Di sebelahnya, dia meletakkan Powerbank Energi Maksimal Abadi 9000X yang baru. Dan saat itulah keanehan dimulai.
+
+Ponsel Barnaby, yang biasanya membutuhkan waktu berjam-jam untuk terisi penuh, mencapai 100% dalam waktu kurang dari lima menit saat dicolokkan ke powerbank yang terletak *di dekat* serbet itu. Tidak hanya cepat, ponselnya juga menjadi sangat panas, mengeluarkan aroma samar ozon dan keputusasaan digital. Kemudian, kalkulator meja Barnaby, sebuah artefak peninggalan zaman batu komputasi, tiba-tiba mulai menampilkan angka pi hingga 60 desimal sebelum layarnya padam selamanya.
+
+"Flutterwing!" Suara serak dan penuh ketidaksetujuan itu milik Mildred Grumblesole, Ratu Prosedur dari Kubikel 7F. Mildred adalah wanita yang percaya bahwa inovasi adalah kata lain untuk "pelanggaran formulir standar" dan senyuman adalah gejala awal ketidakpatuhan. "Perangkatmu itu," katanya sambil menunjuk powerbank dengan ujung penggaris logamnya yang tajam, "memancarkan fluktuasi energi yang tidak sesuai dengan Regulasi Efisiensi Perkantoran pasal 17, sub-ayat 4b. Lampunya berkedip-kedip seperti diskotek murahan. Itu pasti ilegal."
+
+Barnaby mencoba membaca manual Energi Maksimal Abadi 9000X, berharap menemukan penjelasan. Manual itu, yang setebal novel pendek dan ditulis dalam campuran jargon teknis, bahasa pemasaran yang membingungkan, dan kutipan filosofis yang tidak relevan, sama sekali tidak membantu. Satu bagian berbunyi: "Kapasitas kuantum inheren dari matriks polimer kami memungkinkan antarmuka energi nirkabel probabilistik dengan perangkat yang kompatibel secara temporal, asalkan konstanta Planck sedang dalam suasana hati yang baik." Barnaby menduga itu berarti 'mungkin berfungsi'.
+
+Mildred, sementara itu, sibuk mengisi Formulir Laporan Insiden Peralatan Elektronik Mencurigakan (FLIPEM), sambil sesekali melirik curiga ke arah powerbank Barnaby seolah-olah benda itu akan tiba-tiba berubah menjadi seekor badger pemarah. Jelas, bagi Mildred, powerbank itulah biang keladinya – sebuah penyusup teknologi liar di surga birokrasi yang teratur.
+
+### Tumpahan Kopi dan Pencerahan Tekstil
+
+Hari-hari berikutnya dipenuhi dengan anomali kecil namun mengganggu. Mesin fotokopi di ujung lorong mulai mencetak halaman-halaman kosong kecuali satu baris di bagian bawah yang bertuliskan "Bebek lebih pintar dari yang Anda kira." Komputer Mildred secara acak mengganti semua kata sandinya dengan "Funkytown1979". Suasana di lantai tujuh DPBMBGN menjadi tegang, penuh bisikan tentang sabotase digital atau mungkin hantu pegawai arsip yang tidak puas.
+
+Puncaknya terjadi pada Kamis sore. Dalam upaya putus asa untuk tetap terjaga setelah makan siang berupa pai daging misterius dari kantin, Barnaby menyenggol cangkir kopinya. Cairan cokelat panas itu tumpah, sebagian besar mengenai serbet antik bermotif geometris itu, tepat di tempat powerbank berada. Ada suara *fizz* kecil, percikan biru redup, dan bau samar seperti roti panggang yang sedikit gosong.
+
+Panik, Barnaby meraih serbet itu untuk membersihkannya. Saat itulah dia melihatnya. Pola geometris biru tua itu... sedikit berubah. Garis-garis yang tadinya lurus tampak sedikit melengkung di area yang basah dan bersentuhan dengan powerbank. Dengan jari gemetar, dia menyentuh salah satu simpul pola itu. Lampu indikator powerbank, yang biasanya berkedip liar, kini bersinar terang dengan warna hijau stabil untuk sesaat sebelum kembali ke pola paniknya.
+
+Sebuah gagasan gila, begitu gila sehingga mungkin benar di alam semesta yang tampaknya dijalankan oleh komite yang sedang istirahat makan siang, muncul di benak Barnaby. Serbet itu. Itu bukan sekadar serbet. Pola itu bukan sekadar hiasan. Bagaimana jika... bagaimana jika serbet itu sendiri adalah semacam... alat? Sebuah teknologi kuno yang terbuat dari kain?
+
+Dia ingat pernah membaca artikel obskur di jurnal "Arkeologi Rumah Tangga yang Terlupakan" tentang "Tekstil Konduktif Prasejarah". Mungkinkah serbet ini adalah Katalisator Energi Konduktif Tekstil, yang dirancang untuk menyerap dan memfokuskan energi liar dari lingkungan? Dan powerbank "Energi Maksimal Abadi" itu? Mungkin casingnya, secara kebetulan kosmik yang menggelikan, terbuat dari campuran polimer yang beresonansi sempurna dengan frekuensi serbet itu, mengubah powerbank biasa menjadi amplifier energi yang tidak disengaja. Lampu indikator aneh itu? Mungkin bukan kode morse alien, tapi detektor medan energi serbet. Masalahnya bukan pada powerbank *atau* serbet, tapi pada *keduanya* bersama-sama.
+
+### Pengarsipan Strategis dan Kembalinya Kebosanan
+
+Mildred mendekat, mencium bau roti panggang gosong. "Flutterwing, apa lagi yang kau lakukan? Apakah perangkatmu itu sekarang mencoba memanggang dokumen?"
+
+Barnaby, dengan pencerahan barunya, mencoba menjelaskan teorinya kepada Mildred. Penjelasannya melibatkan banyak gerakan tangan, analogi tentang selai kacang dan medan magnet, dan referensi pada episode serial TV fiksi ilmiah yang pernah ditontonnya setengah jalan.
+
+Mildred menatapnya kosong selama beberapa detik. Lalu dia mendengus. "Omong kosong. Jauhkan saja benda berkedip itu dari stopkontak departemen sebelum kau menyebabkan kebakaran dan aku harus mengisi Formulir Laporan Kerusakan Properti Akibat Kelalaian Karyawan." Dia kembali ke kubikelnya, mungkin untuk memeriksa ulang margin pada memo terbarunya.
+
+Menyadari bahwa menjelaskan kebenaran hanya akan menghasilkan lebih banyak formulir, Barnaby membuat keputusan eksekutif. Dia dengan hati-hati melipat serbet Katalisator Energi itu dan menyelipkannya di bagian paling bawah tumpukan arsip berlabel "Korespondensi Mengenai Kebijakan Warna Kertas Toilet – Sangat Mendesak (Tahun 1987)". Powerbank itu, setelah dijauhkan dari serbet ajaib, kembali berfungsi seperti powerbank biasa yang membosankan, mengisi daya ponselnya dengan kecepatan glasial yang menenangkan.
+
+Kehidupan di DPBMBGN kembali normal, yang berarti kembali membosankan tak terhingga. Namun, sesekali, ketika tidak ada yang melihat, Barnaby akan melirik ke arah tumpukan arsip tua itu dengan senyum penuh rahasia. Dia mungkin hanya seorang pegawai arsip rendahan di departemen yang tidak penting, tetapi dia tahu sesuatu yang tidak diketahui dunia: di bawah tumpukan memo tentang kertas toilet, tersembunyi sebuah serbet meja yang, secara teoritis, bisa merebus ketel dalam hitungan detik dari seberang ruangan. Atau mungkin tidak. Siapa yang tahu? Yang penting adalah potensinya, dan tentu saja, kemungkinan untuk menggunakannya untuk mengisi daya ponselnya super cepat saat Mildred tidak melihat.
+
+---
+**Illustration:** "A cluttered, grey office cubicle where a man with slightly wild hair (Barnaby) nervously shoves a fancy, geometrically patterned napkin under a huge pile of old files labeled 'Toilet Paper Color Policy 1987'. Next to him, a ridiculously sleek power bank with a wildly blinking LED sits innocently on the desk. In the background, a stern-looking woman (Mildred) glares suspiciously over her cubicle wall, holding a metal ruler like a weapon. The overall mood is bureaucratic absurdity mixed with low-key technological chaos."

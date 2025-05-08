@@ -1,0 +1,44 @@
+# Insiden Kain Penutup Meja dan Keterkejutan yang Terstruktur
+
+### Realitas Ruang Istirahat yang Goyah
+
+Barnaby Quibble adalah pria yang menyukai keteraturan lebih dari ia menyukai udara yang dihirupnya, dan itu cukup banyak. Sebagai Pustakawan Senior (Divisi Katalogisasi Non-Fiksi, Sub-Bagian Sejarah Lokal Pra-Industri) di Perpustakaan Umum Lower Crudlington, dunianya adalah dunia kartu indeks yang rapi, desimal Dewey yang presisi, dan keheningan yang begitu khusyuk hingga suara perut keroncongan bisa dianggap sebagai pelanggaran ketertiban umum. Ruang istirahat staf, bagaimanapun, adalah anomali yang menyakitkan dalam simfoni keteraturan hidupnya. Tempat itu adalah medan pertempuran abadi melawan remah biskuit, cangkir teh yang tidak dicuci, dan aroma samar keputusasaan dari mesin kopi yang lebih sering mengeluarkan suara mendesis sedih daripada minuman yang sebenarnya.
+
+Fokus utama kekacauan visual di ruangan itu adalah sebuah meja bundar besar yang ditutupi taplak meja. Ah, taplak meja itu. Sebuah artefak dari era ketika bunga aster psikedelik dianggap sebagai puncak desain interior. Warnanya telah memudar menjadi semburat kuning kecoklatan yang mengingatkan pada foto lama yang disimpan terlalu dekat dengan radiator, tetapi pola bunga asternya masih bisa dikenali, masing-masing dengan kelopak yang sedikit melengkung dan pusat kuning yang tampak menatap kosong ke langit-langit yang bernoda air. Barnaby membencinya dengan intensitas yang biasanya ia simpan untuk orang-orang yang melipat sudut halaman buku.
+
+Sore itu, Barnaby sedang mencoba menikmati ritual teh sorenya. Secangkir Earl Grey (kantong teh direndam tepat selama tiga menit dua puluh detik, tidak kurang, tidak lebih), dan dua biskuit jahe favoritnya, diletakkan dengan hati-hati di atas piring kecil yang serasi. Keheningan yang rapuh menyelimuti ruangan, hanya dipecah oleh detak jam dinding yang sepertinya juga lelah dengan keberadaannya sendiri.
+
+### Getaran Tak Terduga dan Logika yang Dipaksakan
+
+Kejadian pertama begitu halus sehingga Barnaby hampir mengabaikannya. Cangkir tehnya, yang diletakkan dengan presisi geometris di sebelah kanan piring biskuitnya, bergeser sekitar dua milimeter ke kiri. Barnaby mengerjap. Getaran dari sistem pemanas sentral yang sudah tua, ia menyimpulkan dengan cepat. Gedung ini memang sudah reyot, dibangun di atas fondasi yang mungkin lebih cocok untuk menopang gudang kentang daripada sebuah institusi pembelajaran. Ia menggeser cangkirnya kembali ke posisi semula, membuat catatan mental untuk menulis memo keluhan kepada bagian pemeliharaan gedung – memo nomor 347 tentang topik tersebut.
+
+Kemudian, salah satu biskuit jahenya melakukan manuver yang tidak dapat dijelaskan. Biskuit itu meluncur dari tepi piring dan jatuh ke atas taplak meja dengan bunyi *'pluk'* yang lembut. Ini tidak bisa disebabkan oleh getaran pemanas. Getaran tidak cukup selektif untuk hanya menargetkan satu biskuit. Barnaby menyipitkan mata. Mildred Pringle, kolega pustakawannya yang memiliki selera humor setara dengan badut rodeo yang mabuk, terkenal suka memasang jebakan kecil. Tapi Mildred sedang cuti minggu ini, menikmati liburan yang Barnaby curigai melibatkan banyak topi aneh dan sedikit sekali membaca.
+
+Jadi, apa? Gravitasi lokal yang tidak stabil? Anomali fisika kuantum yang terkonsentrasi di sekitar meja ruang staf? Logika Barnaby mulai berderit seperti pintu perpustakaan yang tidak diminyaki. Ia memungut biskuit itu (aturan lima detik tidak berlaku untuk permukaan yang dicurigai menampung mikroorganisme dari era Victoria), dan memeriksanya dengan cermat. Tidak ada benang terpasang. Tidak ada mekanisme pegas tersembunyi. Hanya biskuit jahe biasa yang tampaknya memiliki kecenderungan untuk bunuh diri.
+
+Tepat ketika ia hendak menggigit biskuit yang memberontak itu, terdengar suara *'krasak-krusuk'* samar dari bawah meja. Bukan suara pipa air. Bukan suara tikus (perpustakaan punya program pengendalian hama yang sangat ketat, melibatkan perangkap yang tampak dirancang oleh insinyur pesawat ruang angkasa yang bosan). Suara itu berasal dari... bawah taplak meja.
+
+Dengan jantung berdebar sedikit lebih cepat dari tempo *allegro moderato*, Barnaby membungkuk. Matanya memindai permukaan taplak meja yang berpola bunga aster itu. Dan di sanalah ia melihatnya. Di atas salah satu kelopak bunga aster berwarna kuning pucat, ada noda coklat kemerahan yang mencurigakan. Bentuknya tidak beraturan, teksturnya sedikit lengket. Saus kacang? Siapa yang makan roti lapis selai kacang di ruang staf? Ini pelanggaran serius terhadap Protokol Kebersihan Ruang Istirahat Pasal 7, Ayat 3b!
+
+Tapi suara *'krasak-krusuk'* itu? Mungkinkah noda saus kacang itu... hidup? Barnaby menegakkan tubuh, pikirannya berpacu. Ini pasti konspirasi. Seseorang mencoba membuatnya gila. Mungkin rivalnya dari divisi Fiksi Ilmiah, Gordon Smedley, yang selalu iri dengan sistem katalogisasi Barnaby yang superior. Gordon pasti menaruh sesuatu di bawah taplak meja, sesuatu yang tertarik pada saus kacang, untuk mengganggu ketenangannya. Sebuah serangga robotik? Proyek sains rahasia pemerintah yang menyamar sebagai hama?
+
+### Pertunjukan Puncak Kain Bunga Aster
+
+Saat Barnaby sedang merenungkan kemungkinan keterlibatan dinas intelijen asing dalam insiden biskuit jatuh, "jump scare" yang sesungguhnya terjadi. Tanpa peringatan, salah satu tepi taplak meja terangkat sekitar lima sentimeter dari permukaan meja, membentuk tenda kecil yang bergoyang-goyang. Kemudian turun lagi. Lalu terangkat lagi, kali ini sedikit lebih tinggi.
+
+Ini dia! Pikir Barnaby, adrenalin membanjiri sistemnya seperti teh yang tumpah di karpet baru. Pelakunya ada di bawah sana! Konspirasi noda saus kacang akan segera terungkap! Dengan keberanian yang dipinjam dari karakter pahlawan dalam novel petualangan remaja yang baru saja ia katalogkan, Barnaby meraih penggaris logam berat dari mejanya (alat serbaguna untuk meratakan halaman buku dan, tampaknya, membela diri dari ancaman tak dikenal di bawah taplak meja).
+
+Ia mendekati meja dengan langkah hati-hati, penggaris terangkat seperti pedang Excalibur yang agak kurang mengesankan. Taplak meja itu bergoyang lagi, lebih keras. Barnaby menahan napas, siap menghadapi apa pun yang bersembunyi di balik kain berpola bunga itu. Seekor laba-laba raksasa hasil mutasi? Tangan mekanik yang dikendalikan dari jarak jauh? Atau mungkin Mildred Pringle, yang memalsukan cutinya dan bersembunyi di bawah meja selama berjam-jam hanya untuk menakutinya?
+
+Dengan satu gerakan cepat, Barnaby menyibakkan taplak meja itu.
+
+Di bawahnya, duduk dengan tenang di tengah meja, sambil mengunyah remah biskuit jahe terakhir dengan ekspresi puas, adalah seekor hamster. Hamster gemuk berwarna coklat keemasan dengan hidung merah muda yang berkedut-kedut. Ia menatap Barnaby dengan mata manik-manik hitamnya, seolah bertanya mengapa ketenangannya diganggu.
+
+Di sebelah hamster itu, terdapat lubang kecil di langit-langit palsu, tepat di atas meja – lubang ventilasi yang tampaknya telah dimodifikasi untuk tujuan pelarian hewan pengerat. Noda saus kacang itu jelas merupakan sisa dari petualangan kuliner hamster sebelumnya. Getaran, suara, biskuit jatuh, taplak meja terangkat – semuanya adalah hasil dari manuver seekor hamster yang sangat bertekad dan, harus diakui, agak atletis.
+
+Pintu ruang staf terbuka, dan masuklah Mr. Abernathy, Kepala Perpustakaan, seorang pria dengan kumis sebesar sapu kecil dan ekspresi kebingungan permanen. "Ah, Barnaby," katanya, matanya menyapu ruangan. "Apakah kau kebetulan melihat Jenderal Montgomery? Dia tampaknya telah melakukan manuver strategis keluar dari kandangnya lagi."
+
+Barnaby menatap hamster itu, lalu ke Mr. Abernathy, lalu ke penggaris logam di tangannya. Rasa panik dan teori konspirasi yang telah ia bangun dengan susah payah runtuh seperti tumpukan buku yang salah susun. Ia hanya bisa menghela napas panjang. Keteraturan dunianya sekali lagi terusik, bukan oleh kekuatan jahat atau konspirasi rumit, tetapi oleh seekor hewan pengerat bernama Jenderal Montgomery dan kecintaannya pada biskuit jahe dan saus kacang. Sungguh, alam semesta punya selera humor yang aneh.
+
+---
+**Illustration:** "A wide-eyed, slightly panicked middle-aged librarian in a tweed jacket (Barnaby) brandishing a large metal ruler like a sword, staring down at a round table covered in a faded floral tablecloth. One edge of the tablecloth is lifted, revealing a very chubby hamster (General Montgomery) sitting underneath, cheeks stuffed with biscuit crumbs, looking completely unfazed. The staff room setting looks drab and slightly depressing, with a malfunctioning coffee machine in the background."

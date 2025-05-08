@@ -1,0 +1,46 @@
+# Benda Itu Berkembang Biak di Gudang Belakang
+
+## Penemuan yang Agak Lengket
+
+Barnaby Buttercup bukanlah tipe orang yang sengaja mencari masalah. Masalah, tampaknya, memiliki semacam sistem navigasi internal yang secara khusus menargetkan alamatnya, sering kali menyamar sebagai peluang emas atau, dalam kasus ini, sebagai pemanggang roti bekas seharga lima belas ribu rupiah plus ongkos kirim yang tidak masuk akal. Di dalam pemanggang roti itulah—terjepit di antara mekanisme pegas yang lelah dan remah roti yang telah mencapai status fosil—ia menemukan benda itu. Sebuah flash disk.
+
+Bukan sembarang flash disk, tentu saja. Yang ini tampak seperti telah melalui pertarungan sengit dengan mesin cuci industri dan kalah telak. Casing plastiknya retak, port USB-nya sedikit miring seolah sedang mengangkat bahu dengan pasrah, dan ada noda hangus yang mencurigakan di salah satu ujungnya. Barnaby, dengan optimisme yang hanya bisa disaingi oleh lintah yang mencoba mendaki air terjun, segera menyimpulkan bahwa ini pastilah wadah rahasia pengetahuan terlarang. Atau setidaknya, daftar belanjaan seseorang yang sangat tidak terorganisir.
+
+Setelah perjuangan heroik yang melibatkan pinset, minyak pelumas, dan serangkaian umpatan yang akan membuat pelaut veteran tersipu, flash disk itu berhasil dicolokkan ke laptop Barnaby yang sama lelahnya. Isinya? Sebuah folder tunggal berlabel "PROYEK_HYDRA_ULTIMA_v.9_FINAL_BANGET_SERIUS". Di dalamnya terdapat serangkaian dokumen teks, diagram yang tampak seperti digambar oleh cumi-cumi mabuk, dan satu file audio berisik yang terdengar seperti perpaduan antara kucing berkelahi dan modem dial-up yang sedang sekarat. Bagi Barnaby, ini adalah panggilan takdir. Dunia hidroponik—seni menanam tanaman tanpa tanah yang membosankan—akan segera diguncang hingga ke akarnya (yang bebas tanah, tentu saja).
+
+## Laboratorium Kekacauan Terkendali
+
+Gudang belakang Barnaby, yang sebelumnya berfungsi sebagai tempat peristirahatan terakhir bagi perabotan yang tidak diinginkan dan ambisi yang gagal, dengan cepat diubah menjadi apa yang ia sebut sebagai "Inkubator Pertumbuhan Kuantum". Ini pada dasarnya adalah kumpulan pipa ledeng bekas, beberapa akuarium bocor yang ditambal dengan selotip, pompa air mancur taman yang diselamatkan dari tempat sampah tetangga, dan—sebagai pusat perhatian—bola disko retak yang digantung di langit-langit. "Untuk difusi foton optimal," jelas Barnaby kepada kucingnya yang tampak skeptis, Mochi, yang lebih tertarik pada potensi tikus di antara kekacauan itu.
+
+Instruksi dari flash disk itu, sejujurnya, agak... eksentrik. Dokumen pertama menyarankan penggunaan "larutan nutrisi berbasis antimateri" (Barnaby menggantinya dengan air soda kedaluwarsa dan pupuk kaktus). Diagram berikutnya menunjukkan perlunya "resonansi harmonik akar" yang akan dicapai melalui pemutaran musik klasik secara terbalik (koleksi kaset Barry Manilow milik ibunya harus dikorbankan untuk sains). File audio yang berisik itu? Ternyata berisi instruksi samar tentang "kalibrasi ulang matriks bio-psikis tanaman melalui paparan frekuensi sonik tertentu"—yang diterjemahkan Barnaby sebagai memainkan suara paus bungkuk melalui speaker ponselnya selama tiga jam setiap subuh.
+
+Tanaman-tanaman itu—selada, beberapa tomat yang tampak murung, dan sesuatu yang mungkin lobak atau mungkin alien botani—merespons dengan cara yang... menarik. Daun selada kadang-kadang berkedut serempak, tomat-tomat itu tampak berdenyut pelan di bawah cahaya bola disko, dan 'lobak' itu mulai mengeluarkan bau samar seperti kaus kaki basah dan ambisi yang terlupakan. "Mereka berkomunikasi!" seru Barnaby dengan gembira. "Teknologi ini berhasil!" Mochi hanya menguap.
+
+## Mata-mata di Balik Pagar Petunia
+
+Di rumah sebelah, Penelope Pringle mengamati perkembangan di gudang Barnaby dengan kecurigaan yang semakin tajam. Penelope adalah seorang pensiunan pustakawati yang menganggap ketertiban katalog Dewey sebagai puncak peradaban manusia dan memandang petualangan botani Barnaby yang serampangan sebagai ancaman langsung terhadap supremasi petunianya yang telah memenangkan penghargaan tingkat RT tiga tahun berturut-turut. Cahaya berkelap-kelip dari bola disko, suara paus bungkuk di pagi buta, dan bau kaus kaki basah yang sesekali terbawa angin—semua ini tidak normal.
+
+"Dia pasti sedang membangun sesuatu, Mildred," Penelope berbisik pada petunia kesayangannya yang berwarna ungu tua. "Sesuatu yang jahat. Mungkin senjata pengendali pikiran berbasis selada, atau... jamur penghancur dunia." Berbekal teropong opera ibunya dan topi berkebun yang dimodifikasi dengan antena radio rusak (untuk "memantau frekuensi sub-sonik"), Penelope memulai Operasi Pengintaian Gudang.
+
+Penelope mulai mengumpulkan 'bukti'. Seutas kabel yang menjuntai dari jendela gudang Barnaby (sebenarnya kabel lampu Natal yang lupa dicabut sejak dua tahun lalu) diinterpretasikannya sebagai "kabel transmisi data alien". Sekantong pupuk kaktus yang dibuang Barnaby dianggap sebagai "bahan peledak eksotis". Puncaknya adalah ketika ia menemukan selembar kertas yang tertiup angin dari gudang Barnaby, berisi salah satu instruksi dari flash disk: "...eliminasi organisme pesaing untuk penyerapan nutrisi maksimal..." Penelope tersentak. Ini jelas kode untuk menghancurkan kebun petunianya yang berharga! Ini adalah deklarasi perang hortikultura.
+
+## Malam Orkestrasi Akar dan Sabotase Amatir
+
+Malam itu, badai mengguyur kota—cuaca yang sempurna untuk klimaks dramatis, pikir Penelope. Sementara itu, di dalam gudang, Barnaby sedang mempersiapkan langkah terakhir yang diinstruksikan oleh flash disk: "Sinkronisasi Neuro-Botanikal Tingkat Lanjut Melalui Gerakan Spontanitas Terpandu". Dengan kata lain, menari interpretatif di depan tanaman lobaknya sambil memainkan akordeon mainan yang ia temukan di loteng.
+
+Saat Barnaby mulai melakukan gerakan yang merupakan persilangan canggung antara balet angsa sekarat dan orang yang mencoba mengusir lebah dari celananya, diiringi lengkingan sumbang akordeon, Penelope menyelinap masuk ke gudang. Misinya: memutus sumber tenaga 'mesin kiamat' Barnaby. Dalam kegelapan yang hanya diterangi kilatan petir dan pantulan cahaya bola disko, Penelope tersandung kabel pompa air mancur, menabrak rak berisi botol air soda, dan tanpa sengaja menyenggol tombol 'putar' pada pemutar kaset yang berisi musik Barry Manilow terbalik.
+
+Hasilnya adalah kekacauan simfonik. Suara paus bungkuk bertabrakan dengan Barry Manilow terbalik dan lengkingan akordeon. Air soda menyembur, lampu bola disko berputar liar, Barnaby terpeleset genangan air dan mendarat di tumpukan selada yang berkedut. Penelope, basah kuyup dan bingung, secara tidak sengaja mencabut steker laptop Barnaby.
+
+Semua terdiam, kecuali suara rintik hujan dan dengungan samar dari flash disk yang kini terlepas dari laptop dan tergeletak di lantai yang basah.
+
+## Kebenaran yang Mengecewakan (dan Sedikit Bau)
+
+Ketika debu (atau lebih tepatnya, spora jamur) mulai mereda, Barnaby memungut flash disk itu. Dalam cahaya redup ponselnya, ia melihat label kecil yang terkelupas di bagian belakang, yang sebelumnya tertutup noda hangus. Label itu bertuliskan: "PT. SELERA PRIMA NUSANTARA - DATA UJI COBA RESEP SAUS KACANG GAGAL - Batch 7B (Jangan Dimakan)".
+
+Bukan rahasia hidroponik revolusioner. Bukan teknologi alien. Bukan pula rencana jahat. Hanya resep saus kacang yang gagal total, begitu gagalnya hingga mungkin mencapai tingkat kegagalan kuantum yang membingungkan sensor tanaman dan menghasilkan bau kaus kaki basah. Instruksi-instruksi aneh itu? Kemungkinan besar adalah catatan koki yang putus asa atau data yang rusak parah akibat insiden pemanggang roti. Kedutan selada dan denyutan tomat? Mungkin hanya reaksi terhadap campuran air soda, pupuk kaktus, dan getaran sonik yang membingungkan.
+
+Penelope, setelah menyadari bahwa 'senjata pemusnah massal' itu hanyalah tumpukan pipa bocor dan ambisi yang salah arah, menyelinap kembali ke rumahnya, wajahnya memerah karena malu (dan mungkin sedikit karena air soda). Barnaby menatap gudangnya yang porak-poranda, lalu ke flash disk berisi resep saus kacang gagal di tangannya. Ia tersenyum. Mungkin ia bisa menyelamatkan resep itu. Atau mungkin, ia bisa menggunakan data ini untuk memulai proyek baru: menumbuhkan selada yang bisa menyanyikan lagu-lagu Barry Manilow. Potensinya tak terbatas.
+
+---
+**Illustration:** "A whimsical, cluttered garden shed interior at night during a thunderstorm. A man in mismatched clothes (Barnaby) is tangled awkwardly with an accordion amidst bizarre hydroponic setups made of pipes, fish tanks, and a spinning disco ball casting erratic lights. A woman in a gardening hat (Penelope) peers from behind a stack of pots, looking horrified and drenched, holding opera binoculars. Strange plants (twitching lettuce, pulsing tomatoes) are visible. A slightly smoking flash drive lies prominently on the wet floor near a laptop displaying nonsensical diagrams. The overall atmosphere is chaotic, absurd, and dimly lit with flashes of lightning outside."

@@ -1,0 +1,48 @@
+# Batu Bernard Bikin Geger
+
+## Asal Mula Obsesi Kerikil
+
+Kota Tepian Sungai, sebuah nama yang secara spektakuler kurang imajinatif bahkan untuk standar pemukiman yang satu-satunya klaim ketenarannya adalah sungai yang melewatinya, memiliki satu kebanggaan lain: batu-batu sungainya. Bukan sembarang batu, pikiran Anda. Ini adalah batu-batu yang telah dihaluskan oleh arus selama ribuan tahun hingga mencapai tingkat kebulatan yang nyaris sempurna, seolah alam semesta memutuskan untuk berlatih biliar di dasar sungai tersebut dan lupa membereskannya. Warga kota sangat bangga akan batu-batu ini, meskipun kebanggaan itu lebih sering diekspresikan dalam bentuk keluhan tentang bagaimana batu-batu itu membuat jalan setapak jadi tidak nyaman atau merusak mesin pemotong rumput.
+
+Di tengah kemegahan monoton inilah hidup Pak Barnabas, seorang pensiunan ahli geologi yang menemukan bahwa pensiun lebih banyak melibatkan menonton acara kuis di televisi daripada menggali lapisan sedimen Pleistosen. Jiwanya merindukan penemuan, sebuah makna, atau setidaknya alasan untuk memakai kembali rompi multi-sakunya yang kini lebih sering berfungsi sebagai tempat menyimpan remah biskuit. Takdir, dalam bentuk sebuah toko barang bekas yang berbau kapur barus dan harapan yang terlupakan, mempertemukannya dengan sebuah buku bergambar anak-anak berjudul "Petualangan Batu Bulat Bernard".
+
+Sampulnya menampilkan gambar kartun sebuah batu bulat berwarna abu-abu dengan mata googly dan senyum lebar yang tidak wajar, berdiri di tepi sungai. Isinya, serangkaian ilustrasi sederhana tentang Bernard yang menggelinding ke sana kemari, bertemu kepik, dan hampir dimakan burung camar. Bagi 99,9% populasi manusia (dan mungkin beberapa primata yang lebih cerdas), ini hanyalah buku cerita biasa. Tapi bagi Pak Barnabas, ini adalah Peta Harta Karun. Kode Da Vinci versi kerikil.
+
+"Lihat lekukan ini!" serunya pada dirinya sendiri, menunjuk ilustrasi Bernard yang bersandar pada jamur. "Ini bukan sekadar jamur! Ini adalah representasi simbolik dari Formasi Batu Cendawan di Hulu Sungai! Dan bintik-bintik pada kepik itu... jumlahnya tujuh! Tujuh adalah angka mistis! Ini pasti menuju ke Batu Induk!" Legenda lokal (yang mungkin diciptakan Pak Barnabas sendiri lima menit sebelumnya) menyebutkan tentang Batu Induk, sebuah batu purba yang konon mampu memberikan pencerahan spiritual, atau mungkin hanya keseleo pergelangan kaki yang parah jika Anda tersandung di dekatnya. Detailnya agak kabur.
+
+## Perkumpulan Pencari Makna Kerikil
+
+Dengan semangat seorang nabi yang baru saja menerima wahyu melalui medium buku cerita bergambar, Pak Barnabas mulai menyebarkan Injil Batu Bernard. Pengikut pertamanya adalah Ibu Parmi, seorang janda yang motivasi utamanya bergabung adalah karena pertemuan "kultus" diadakan di kedai kopi yang menyajikan kue lapis legit terenak se-kecamatan. Lalu ada Pak Udin, yang terus terang saja, mengira ini adalah kelompok penggemar batu akik dan agak kecewa ketika menyadari fokusnya lebih pada geologi interpretatif daripada potensi investasi. Beberapa remaja lokal yang bosan juga ikut serta, tertarik oleh janji "petualangan" yang ternyata lebih banyak melibatkan berjongkok di tepi sungai dan berdebat tentang apakah bayangan di bawah batu itu adalah petunjuk atau hanya, yah, bayangan.
+
+Ekspedisi mereka menjadi pemandangan yang lazim sekaligus membingungkan di Tepian Sungai. Sekelompok orang dewasa dan remaja membungkuk khusyuk di atas batu-batu, membolak-balik halaman buku bergambar dengan ekspresi serius, sesekali berseru, "Eureka! Teksturnya persis seperti halaman lima belas!" atau "Tapi sudut kemiringannya tidak sesuai dengan ilustrasi Bernard saat bertemu siput!". Pak Barnabas, dengan rompi multi-sakunya yang kini penuh dengan batu-batu "calon petunjuk" dan kaca pembesar, memimpin dengan penuh wibawa, menjelaskan bagaimana pola lumut di sebuah batu sebenarnya adalah peta bintang kuno yang ditinggalkan oleh peradaban pra-sungai yang entah bagaimana tahu cara menggambar konstelasi pada batu basah. Setiap penemuan disambut dengan anggukan khidmat, meskipun sebagian besar anggukan itu lebih karena leher yang pegal daripada keyakinan.
+
+## Perang Dingin Batu dan Acar
+
+Tentu saja, di mana ada keyakinan yang absurd, di situ pula akan muncul keyakinan absurd tandingan. Masuklah Bu Laksmi, ketua klub berkebun lokal dan rival abadi Pak Barnabas dalam segala hal, mulai dari kontes bunga krisan hingga antrean di kantor pos. Bu Laksmi, setelah mendengar desas-desus tentang Batu Bernard, memperoleh salinan buku itu sendiri dan, melalui proses logika yang hanya bisa dipahami oleh para penanam tomat yang kompetitif, sampai pada kesimpulan yang sama sekali berbeda.
+
+"Omong kosong Batu Induk!" cibirnya dalam pertemuan darurat klub berkebun (yang anggotanya lebih tertarik pada gosip daripada pupuk kompos). "Lihat baik-baik gambar Bernard di dekat tanaman merambat itu! Itu jelas mentimun! Dan cara dia tersenyum saat melihat awan berbentuk aneh di halaman sepuluh? Itu adalah representasi artistik dari proses fermentasi! Buku ini adalah resep rahasia untuk acar mentimun terlezat di dunia!"
+
+Maka dimulailah Perang Dingin Tepian Sungai. Faksi Batu Barnabas dan Faksi Acar Laksmi saling melempar pandangan curiga di jalan, berdebat sengit di pasar tentang signifikansi bentuk kerikil versus kerenyahan acar, dan sesekali menyabotase "penelitian" satu sama lain (beberapa batu keramat milik kelompok Barnabas secara misterius berakhir di dasar toples acar Bu Laksmi).
+
+Situasi menjadi begitu membingungkan sehingga Pak Lurah, seorang pria yang filosofi hidupnya adalah "jangan ikut campur kecuali benar-benar terpaksa", merasa terpaksa ikut campur. Solusinya? Membentuk "Komite Penyelidikan dan Penafsiran Multiguna Buku Bergambar Bernard", sebuah badan birokrasi yang menghabiskan rapat pertamanya selama tiga jam untuk memperdebatkan jenis biskuit yang harus disajikan di rapat berikutnya. Kemajuan, seperti yang sering terjadi dalam komite, berjalan lambat seperti Bernard yang menggelinding menanjak.
+
+## Sebuah Interupsi Kecil Bernama Kebenaran
+
+Di puncak absurditas, ketika Faksi Batu dan Faksi Acar nyaris melakukan duel terbuka menggunakan sekop taman dan buku bergambar sebagai senjata, sebuah suara kecil memecah ketegangan. "Itu buku Dito!"
+
+Seorang anak laki-laki berusia sekitar tujuh tahun, dengan bekas air mata di pipinya, menunjuk ke buku yang dipegang Pak Barnabas. Namanya Dito, dan dia adalah pemilik asli "Petualangan Batu Bulat Bernard".
+
+Dengan kepolosan brutal yang hanya dimiliki anak-anak, Dito menjelaskan semuanya. Bernard bukanlah batu mistis atau kode acar. Bernard adalah nama hamster peliharaannya yang berwarna coklat, gemuk, dan baru saja kabur dari kandangnya seminggu yang lalu. Buku itu adalah proyek tugas sekolah yang dia buat sendiri. Gambar-gambar itu? Imajinasinya tentang petualangan Bernard mencari makan dan mencoba pulang. Batu-batu di latar belakang? "Oh, itu Dito gambar asal saja biar nggak kosong," katanya sambil menggaruk kepala. "Kadang Dito lihat batu di halaman, terus gambar mirip-mirip."
+
+Keheningan melanda kerumunan. Ibu Parmi tampak menghitung berapa banyak kue lapis yang telah dia konsumsi atas nama pencarian Batu Induk. Pak Udin bergumam tentang seharusnya dia tetap di rumah memoles batu bacannya. Bu Laksmi membeku, toples acar di tangannya terasa sangat berat dan tidak relevan.
+
+## Makna Baru dalam Dunia Perhamsteran
+
+Namun, Pak Barnabas, setelah beberapa saat terdiam dengan mulut ternganga seperti gua prasejarah, justru matanya berbinar kembali. "Hamster!" serunya. "Tentu saja! Ini lebih dalam dari yang kita duga! Hamster itu adalah metafora! Metafora untuk jiwa manusia yang mencari jalan pulang! Batu-batu itu adalah rintangan kehidupan! Buku ini bukan sekadar peta, ini adalah alegori perjalanan spiritual!" Dia segera mulai mencoret-coret di buku catatannya, mencari makna tersembunyi dalam kebiasaan makan hamster. Para pengikutnya, yang sudah terlalu jauh berinvestasi dalam keanehan ini, perlahan mengangguk setuju. Lebih mudah mempercayai teori konspirasi hamster daripada mengakui mereka telah menghabiskan berminggu-minggu mengikuti petunjuk dari buku cerita anak-anak.
+
+Bu Laksmi, tak mau kalah, dengan cepat mengadaptasi teorinya. "Aha! Hamster! Dan apa yang disukai hamster? Mentimun! Teoriku tentang acar terbukti benar! Bernard si Hamster sedang dalam misi mencari acar terenak!" Perdebatan baru pun dimulai, kini berpusat pada preferensi diet hewan pengerat.
+
+Kota Tepian Sungai kembali ke rutinitasnya yang tenang, meskipun kini sedikit lebih aneh. Dua kelompok terus melakukan ekspedisi ke sungai, satu mencari pencerahan spiritual melalui prisma hamster, yang lain mencari validasi resep acar. Dan di tepi sungai, tak terlihat oleh siapa pun kecuali mungkin seekor burung camar yang kebingungan, seekor hamster coklat gemuk duduk dengan nyaman di atas batu bulat yang halus, menggerogoti sepotong kecil mentimun yang entah dari mana didapatnya, tampak sangat puas dengan keadaan dunia yang membingungkan ini.
+
+---
+**Illustration:** "A comical scene by a riverbank: an elderly man in a multi-pocket vest (Pak Barnabas) and an equally determined elderly woman holding a jar of pickles (Bu Laksmi) are arguing furiously, pointing at river stones and a children's picture book featuring a round hamster. Between them stands a confused small boy (Dito). Nearby, unnoticed, a fat brown hamster sits on a perfectly round stone, contentedly nibbling a piece of cucumber. The style is slightly exaggerated and cartoonish, capturing the absurdity."

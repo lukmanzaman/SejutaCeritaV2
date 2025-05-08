@@ -1,0 +1,50 @@
+# Bencana Botani Buku Tahunan
+
+## Di Mana Kebosanan Adalah Sebuah Seni
+
+SMA Negeri 13 Harapan Jaya bukanlah sekolah yang akan Anda temukan di brosur pariwisata pendidikan, kecuali jika brosur itu secara spesifik menargetkan orang-tua yang menginginkan anak-anak mereka mengalami tingkat kebosanan yang konsisten dan terstruktur. Sekolah ini beroperasi dengan efisiensi birokrasi yang akan membuat departemen perpajakan paling kaku pun merasa iri. Setiap tahun, puncak drama eksistensial para siswa bukanlah ujian akhir atau patah hati pertama, melainkan teror yang jauh lebih mendalam: Buku Tahunan.
+
+Ah, Buku Tahunan. Artefak suci berisi foto-foto canggung, kutipan-kutipan yang berusaha terdengar bijak tapi gagal total, dan peta sosial rumit tentang siapa yang berhasil duduk di sebelah siapa dalam foto kelas (sebuah pencapaian yang dianggap setara dengan negosiasi perjanjian damai antarnegara). Tahun ini, tanggung jawab mengerikan untuk mengumpulkan materi keramat ini jatuh ke tangan Budi "Mungkin Nanti Saja" Santoso, seorang siswa kelas 12 yang lebih sering merenungkan formasi awan daripada rumus kimia dan tampaknya mendapatkan tugas ini karena ia adalah satu-satunya orang yang tidak cukup cepat menghindar saat relawan dicari.
+
+## Amplop Coklat yang Meragukan
+
+Di tengah hiruk-pikuk pengumpulan foto (di mana setiap siswa mencoba menyembunyikan jerawat pubertas dengan filter imajiner) dan seleksi kutipan (yang berkisar dari lirik lagu pop terbaru hingga pseudo-filosofi yang membingungkan), Budi menemukan sebuah anomali di lokernya yang biasanya hanya berisi debu dan harapan yang pupus. Sebuah amplop coklat, tanpa nama, tanpa alamat pengirim, hanya sedikit noda saus tomat di sudutnya.
+
+Di dalamnya, tergeletak beberapa benih. Bukan benih biasa seperti yang Anda temukan di toko pertanian atau di dasar kandang burung. Benih-benih ini kecil, berkilauan dengan warna ungu kosmik yang tidak wajar, dan sedikit hangat saat disentuh. Bersamanya ada secarik kertas kumal, ditulis dengan tulisan tangan yang sepertinya dibuat oleh seseorang yang sedang menyeimbangkan buku di kepala sambil dikejar lebah. Tulisannya berbunyi: *"Tanam di halaman buku tahunan. Sirami dengan tinta pena biru. Saksikan kenangan tumbuh."*
+
+Budi, yang kapasitas otaknya saat itu sedang penuh memikirkan apakah awan berbentuk kelinci tadi benar-benar kelinci atau hanya gumpalan kapas kosmik, mengangkat bahu. "Paling kerjaan anak klub Botani," gumamnya, membayangkan sekelompok remaja berkacamata tebal sedang terkikik di suatu tempat. Atau mungkin ini lelucon rumit dari Joni Bedog, yang humornya biasanya melibatkan karet gelang dan target yang tidak curiga. Dengan tingkat pertimbangan yang setara dengan memilih kaus kaki di pagi hari, Budi memutuskan untuk mengikuti instruksi tersebut. Apa salahnya, kan?
+
+## Sebuah Interpretasi yang Sangat Literal
+
+Dengan semangat seorang ilmuwan gila yang kurang tidur, Budi menyelipkan benih-benih ungu berkilauan itu di antara halaman-halaman *mock-up* buku tahunan yang sedang ia kerjakan. Tepatnya di antara halaman "Wajah-Wajah Ceria Kelas 12 IPA 2" dan "Momen Tak Terlupakan Lomba Makan Kerupuk".
+
+Langkah selanjutnya: "menyirami". Budi mengumpulkan beberapa pena biru yang tampaknya sudah mencapai akhir masa baktinya, mematahkannya dengan khidmat, dan membiarkan tinta menetes ke atas halaman. Hasilnya adalah bercak-bercak biru tua yang merembes, menciptakan apa yang Budi anggap sebagai "efek artistik abstrak yang melambangkan kefanaan masa muda." Ibu Ratna "Standar Operasional Prosedur Adalah Nafasku" Wulandari, guru pembimbing proyek buku tahunan, terlalu sibuk mengukur ulang *margin* halaman dengan penggaris laser presisi tinggi untuk menyadari adanya kegiatan hortikultura ilegal yang sedang berlangsung.
+
+## Ketika Kenangan Benar-Benar Tumbuh
+
+Keesokan paginya, ruang redaksi buku tahunan tidak lagi hanya berbau kertas bekas dan keputusasaan siswa. Ada aroma baru: campuran tanah lembap, tinta biru, dan sesuatu yang samar-samar seperti nostalgia yang difermentasi. Dari halaman buku tahunan yang ternoda tinta, muncul tunas-tunas hijau neon. Ini bukan sekadar tunas; mereka tumbuh dengan kecepatan yang mengkhawatirkan, meliuk-liuk seperti ular botani yang terlalu banyak minum kopi.
+
+Yang lebih aneh, daun-daun yang mulai mekar tidak berbentuk seperti daun pada umumnya. Mereka menyerupai... wajah-wajah. Wajah-wajah cemberut, tersenyum tipis, atau tampak bingung dari foto-foto siswa di buku tahunan itu sendiri. Sulur-sulur tanaman mulai menjalar keluar ruangan, merayap di sepanjang koridor dengan determinasi yang biasanya hanya dimiliki oleh petugas pajak.
+
+Kemudian, tanaman itu mulai "berbicara". Bukan berbicara dalam arti sebenarnya, melainkan mengeluarkan kutipan-kutipan buku tahunan dengan suara datar dan tanpa emosi, seolah dibacakan oleh sistem pengumuman stasiun kereta api yang bosan. *"Jangan menangis karena sudah berakhir, tersenyumlah karena pernah terjadi... terutama saat nilai Fisika diumumkan,"* terdengar dari sulur berbentuk wajah kapten tim basket. *"Masa depan cerah menanti... semoga ada AC-nya,"* bisik sulur lain yang mirip bendahara OSIS.
+
+Kepanikan ringan mulai menyebar. Bapak Karyo "Mari Kita Bentuk Sub-Komite" Utomo, Kepala Sekolah, segera mengumumkan keadaan darurat tingkat dua (tingkat satu dicadangkan untuk insiden kehilangan kunci ruang guru) dan membentuk Komite Penanggulangan Flora Anomali Buku Tahunan (KPFABT). Tindakan pertama komite ini adalah mendesain logo komite dan memperdebatkan jenis font yang paling tepat untuk formulir laporan insiden setebal 23 halaman.
+
+## Teori Konspirasi dan Soda Jeruk Nipis
+
+Budi mulai merasa sedikit tidak nyaman. Mungkin menyelipkan benih misterius ke dalam proyek sekolah yang penting bukanlah ide terbaiknya minggu ini. Ia mencoba mengingat detail tentang amplop itu, tetapi pikirannya dipenuhi gambar acak: seekor wombat bermain ukulele, resep rahasia saus kacang ibunya, dan kenapa kaus kakinya selalu hilang sebelah di mesin cuci.
+
+Investigasi KPFABT menemui jalan buntu. Klub Botani, setelah memeriksa sampel daun berbentuk wajah dengan mikroskop elektron, menyatakan bahwa tanaman itu "secara taksonomi tidak masuk akal" dan kemungkinan merupakan "produk sampingan dari upaya gagal menciptakan selai nanas yang bisa menyanyi". Teori liar bermunculan: ini adalah senjata biologis dari SMA rival (SMA Negeri 14 Harapan Pupus), proyek rahasia Badan Intelijen Tanaman Nasional (BITN), atau mungkin hanya jamur halusinogen yang tumbuh di sistem ventilasi.
+
+Sementara itu, tanaman buku tahunan terus mengamuk. Koridor sekolah kini menyerupai hutan Amazon versi kutipan motivasi. Sulur-sulur membentuk labirin hidup, dan bunga-bunganya mekar menjadi replika piala debat yang layu dan mengeluarkan serbuk sari beraroma penyesalan. Tanaman itu bahkan mulai memproyeksikan kenangan sekolah paling memalukan dalam bentuk hologram buram: insiden gaun prom yang tersangkut di kipas angin, pidato ketua OSIS yang lupa teks, dan momen ketika tim paduan suara secara kolektif salah lirik lagu kebangsaan. Upaya memangkas tanaman hanya membuatnya tumbuh lebih lebat dan mengutip Plato dengan lebih agresif.
+
+Di puncak kekacauan, saat KPFABT sedang berdebat sengit mengenai apakah insiden ini memerlukan rapat pleno atau cukup rapat koordinasi terbatas, Budi, dalam usahanya mencari tempat duduk yang tidak tertutup sulur, tanpa sengaja menyenggol kaleng minuman soda rasa jeruk nipis kesayangannya. Kaleng itu terguling dan isinya tumpah tepat di pangkal batang utama tanaman yang kini megah berdiri di tengah aula, daun-daun berbentuk wajah menatap kosong ke segala arah.
+
+Terjadi sesuatu yang tidak terduga. Atau mungkin sangat terduga jika Anda ahli dalam kimia asam sitrat versus biologi tanaman kutipan surealis. Tanaman itu bergidik hebat. Sulur-sulurnya mengkerut. Daun-daun berbentuk wajah mulai layu dengan kecepatan dramatis, mengeluarkan suara desisan kolektif seperti ribuan balon kehilangan udara secara bersamaan. Seluruh struktur tanaman runtuh ke dalam dirinya sendiri, meninggalkan tumpukan kompos berwarna ungu yang samar-samar berbau seperti tinta biru dan ambisi yang gagal.
+
+Sebelum benar-benar lenyap menjadi debu kenangan literal, tanaman itu memproyeksikan satu gambar terakhir: wajah Pak Gunadi, penjaga kantin legendaris yang baru saja pensiun minggu lalu, tersenyum lebar sambil memegang sebungkus benih ungu berkilauan. Di bawahnya, tulisan instruksi yang lebih jelas: *"Eksperimen Hibrida Kenangan Kacang Polong v. 2.3. Tanam di POT dekat buku catatan Anda. Sirami dengan air biasa. Efek samping: dapat menyebabkan nostalgia ringan dan keinginan makan kacang polong."* Rupanya, "halaman buku tahunan" adalah interpretasi Budi yang terlalu harfiah. Seharusnya "halaman catatan" di pot.
+
+Sekolah akhirnya kembali ke tingkat normalitasnya yang meragukan. Insiden itu secara resmi dicatat sebagai "Fenomena Psikologis Massal Akibat Paparan Uap Cat Baru di Ruang Seni". Buku tahunan akhirnya dicetak, meskipun beberapa halaman memiliki noda biru samar dan, jika Anda mengendusnya cukup dekat, beraroma seperti jeruk nipis dan harapan masa muda yang sedikit layu. Budi mendapatkan nilai C- untuk tugasnya, dengan komentar ambigu: "Kreativitas melampaui batas, perlu belajar mengikuti instruksi... atau setidaknya membacanya dengan benar." Budi sendiri tidak terlalu memikirkannya; ada formasi awan baru di luar jendela yang terlihat persis seperti seekor tapir sedang membaca koran. Jauh lebih menarik.
+
+---
+**Illustration:** "A high school hallway completely overgrown with bizarre, glowing purple vines. The vines have leaves shaped like awkward yearbook photos of teenagers. In the center, a nerdy-looking student (Budi) accidentally spills a can of lime soda onto the main trunk of the plant, causing it to hiss and deflate dramatically, while holographic projections of embarrassing school moments flicker erratically from the wilting flowers."

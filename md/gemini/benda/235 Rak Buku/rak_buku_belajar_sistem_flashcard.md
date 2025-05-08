@@ -1,0 +1,40 @@
+# Algoritma Alfabetis Ambiguitas
+
+## Perabot yang Menilai Diam-diam
+
+Barnaby Kertajaya memiliki sebuah rak buku. Ini bukanlah pernyataan yang menggemparkan dunia, memang. Miliaran orang memiliki rak buku. Namun, rak buku Barnaby berbeda. Bukan karena terbuat dari kayu ek berusia seribu tahun yang ditebang oleh biarawan buta di bawah bulan purnama biru (meskipun Barnaby pernah mencoba meyakinkan seorang kenalannya bahwa itu benar), tetapi karena rak buku itu *menghakimi*.
+
+Tentu saja, rak buku itu tidak benar-benar berbicara atau mengerutkan dahi kayunya. Itu akan terlalu fantastis, bahkan untuk standar Barnaby yang kadang meragukan kewarasannya sendiri setelah tiga cangkir kopi terlalu kuat. Penghakiman rak buku itu lebih halus, lebih menusuk. Ia berdiri di sudut ruangan, kokoh, diam, dan entah bagaimana memancarkan aura ketidaksetujuan yang samar setiap kali Barnaby meletakkan buku komik di sebelahnya novel filsafat Rusia setebal batu bata. Atau, lebih buruk lagi, ketika Barnaby mencoba memasukkan buku *Cara Cepat Kaya Tanpa Melakukan Apa-apa* di antara koleksi puisi Chairil Anwar. Rak buku itu seolah berbisik, "Sungguh, Barnaby? *Itu*?"
+
+Masalah utamanya adalah Barnaby sedang berusaha *belajar*. Belajar adalah aktivitas mulia, tentu saja, tetapi bagi Barnaby, itu lebih mirip bergulat dengan gurita tak kasatmata di dalam ruangan gelap yang penuh furnitur rapuh. Otaknya, yang biasanya berfungsi baik untuk mengingat lirik lagu dangdut tahun 90-an atau di mana ia terakhir meletakkan kunci motornya (biasanya di dalam kulkas), menolak keras untuk menyerap informasi tentang siklus Krebs atau sejarah singkat Kekaisaran Austro-Hungaria. Dan rak buku itu tahu. Oh, ia tahu betul. Setiap kali Barnaby gagal mengingat tanggal penting atau rumus kimia, ia bisa merasakan tekanan kayu mahoni itu meningkat, seolah-olah rak itu sedang mempertimbangkan untuk menjatuhkan kamus besar tepat di kepalanya.
+
+## Sistem Kartu Kilat dan Konsekuensi Tak Terduga
+
+Putus asa, Barnaby berpaling pada metode pembelajaran yang sedang tren: sistem *flashcard*, atau kartu kilat. Kedengarannya sederhana. Tulis pertanyaan di satu sisi, jawaban di sisi lain. Ulangi sampai mual atau sampai informasinya menempel seperti permen karet di bawah sepatu baru. Seorang teman yang sangat antusias (dan sedikit terlalu terorganisir untuk selera Barnaby) memberinya sebuah kotak berisi ribuan kartu kosong dan sebuah buku panduan setebal ensiklopedia berjudul *Optimalisasi Memori Melalui Fragmentasi Informasi Terstruktur: Pendekatan Leibniz-Fujimori*.
+
+Buku panduan itu adalah sebuah mahakarya kerumitan yang tidak perlu. Bab pertamanya saja membahas "Implikasi Ontologis dari Sisi Depan dan Belakang Kartu" dan menyarankan penggunaan sistem kode warna berdasarkan tingkat kesulitan subjek, hari dalam seminggu, fase bulan, dan suasana hati pengguna saat itu. Ada diagram alir yang menyerupai peta sirkuit Stasiun Luar Angkasa Internasional hanya untuk menjelaskan cara terbaik mengocok kartu (berlawanan arah jarum jam tiga kali, searah jarum jam dua kali, hentakkan ke meja sekali, lalu bisikkan afirmasi positif).
+
+Barnaby, yang tingkat organisasinya setara dengan ledakan di pabrik spageti, memutuskan untuk mengabaikan 98% isi buku panduan dan hanya fokus pada menulis pertanyaan dan jawaban. Ia mulai dengan sejarah. "Siapa perdana menteri pertama Inggris?" tulisnya di satu sisi. "Robert Walpole," di sisi lain. Mudah. Ia membuat beberapa lusin kartu lagi. "Ibukota Mongolia?" "Ulaanbaatar." "Rumus kimia air?" "H2O."
+
+Namun, masalah muncul ketika ia mencoba mengintegrasikan sistem kartu kilat ini dengan keberadaan rak buku yang menghakimi itu. Insting pertamanya adalah meletakkan tumpukan kartu di salah satu rak kosong. Rak buku itu merespons dengan derit pelan yang terdengar sangat skeptis. Seolah berkata, "Kau pikir potongan kertas kecil itu akan membodohiku?"
+
+Mengikuti salah satu saran (yang lebih waras) dari buku panduan, Barnaby mencoba metode "Spaced Repetition" yang dimodifikasi. Ia membagi rak bukunya menjadi zona-zona imajiner berdasarkan tingkat penguasaan materi kartu kilat. Kartu yang baru dipelajari diletakkan di rak paling bawah (Zona Ketidaktahuan). Setelah berhasil dijawab dengan benar, kartu itu naik ke rak tengah (Zona 'Hmm, Mungkin Aku Ingat Ini'). Jawaban benar berturut-turut akan mempromosikannya ke rak atas (Zona Kemahatahuan Sementara). Jawaban salah? Kembali ke dasar, dasar sekali, mungkin bahkan diselipkan di belakang buku resep masakan nenek yang tak pernah disentuh.
+
+## Kekacauan yang Terstruktur
+
+Sistem ini, secara teori, brilian. Dalam praktiknya, itu adalah bencana yang menunggu untuk terjadi, seperti mencoba mengatur pesta teh untuk sekawanan babon yang sedang mabuk espresso.
+
+Pertama, jumlah kartu bertambah secara eksponensial. Barnaby tidak hanya belajar sejarah, tetapi juga biologi, geografi, fisika kuantum (karena ia pikir itu akan membuatnya terdengar keren di pesta), dan bahasa Swahili (karena ia salah mengklik iklan kursus online). Rak bukunya, yang tadinya merupakan monumen ketidaksetujuan yang tenang, kini menjadi medan perang informasi yang kacau. Kartu-kartu mulai tumpah, tercampur, dan membentuk aliansi aneh. Sebuah kartu bertuliskan "Mitokondria adalah pusat tenaga sel" ditemukan terjepit di antara "Napoleon dikalahkan di Waterloo" dan "Cara membuat acar timun yang sempurna."
+
+Kedua, logika sistem mulai runtuh. Bagaimana jika sebuah kartu memiliki informasi multidisiplin? Di mana ia harus meletakkan kartu "Archimedes berteriak 'Eureka!' saat menemukan prinsip daya apung di bak mandinya"? Apakah itu sejarah? Fisika? Atau mungkin masuk kategori "Fakta Menarik yang Mungkin Berguna untuk Memecah Kebekuan Suasana"? Rak buku itu tampak semakin muram, seolah-olah sedang menyaksikan peradaban runtuh dalam bentuk kartu-kartu kecil berwarna pastel.
+
+Ketiga, Barnaby mulai mengalami efek samping yang aneh. Karena terus-menerus mengocok, membaca, dan memindahkan kartu, otaknya mulai mengadopsi pola pikir *flashcard*. Saat memesan kopi, ia tanpa sadar bertanya pada barista, "Pertanyaan: Minuman panas berbasis kafein. Jawaban?" Saat berbicara dengan ibunya di telepon, ia mengakhiri percakapan dengan, "Baiklah, Bu, kartu ini akan saya pindahkan ke Zona 'Sudah Diingatkan Tiga Kali'."
+
+Puncaknya terjadi pada suatu Selasa malam yang basah. Barnaby, dalam keadaan setengah tidur dan dipicu oleh kafein, mencoba menguasai bab tentang Revolusi Industri Prancis sambil secara bersamaan menghafal nama-nama ilmiah untuk berbagai jenis jamur. Ia mengocok kartunya sesuai instruksi (tiga kali berlawanan arah, dua kali searah, hentakan, afirmasi), lalu menarik satu kartu secara acak. Pertanyaannya: "Apa konsekuensi utama dari penyerbuan Bastille?" Tanpa pikir panjang, ia membalik kartu itu. Jawabannya: "*Amanita phalloides* (Jamur Malaikat Maut) sangat beracun."
+
+Terjadi jeda. Barnaby menatap kartu itu. Kartu itu menatap balik (secara metaforis, tentu saja). Rak buku di sudut ruangan mengeluarkan suara derit panjang yang terdengar seperti tawa tertahan yang sangat, sangat kering. Barnaby menyadari bahwa sistemnya tidak hanya gagal; sistem itu telah mencapai tingkat absurditas baru yang mungkin memerlukan cabang filsafatnya sendiri untuk dipahami.
+
+Ia mengumpulkan semua kartu, membawanya ke halaman belakang, dan membakarnya dalam sebuah upacara kecil yang khidmat (dan mungkin sedikit ilegal). Saat api melahap potongan-potongan kertas berisi fakta acak itu, Barnaby menatap kembali ke rumahnya, ke arah jendela di mana rak buku itu berdiri. Ia bersumpah, ia bisa melihat kilatan samar kepuasan di pernis kayunya. Mungkin belajar secara konvensional tidak terlalu buruk. Atau mungkin ia hanya perlu rak buku yang tidak terlalu kritis.
+
+---
+**Illustration:** "A man named Barnaby looking utterly bewildered, standing waist-deep in a chaotic mountain of flashcards overflowing from a stern-looking wooden bookshelf in a dimly lit room. Some flashcards are flying in the air. The bookshelf seems to have a subtle, judgmental frown carved into its wood grain. The overall style is whimsical and slightly surreal."

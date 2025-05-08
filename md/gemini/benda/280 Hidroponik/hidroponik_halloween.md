@@ -1,0 +1,38 @@
+# Proyek Labu Penghancur Peradaban Pinggiran
+
+## Obsesi Oranye di Kompleks Aster IX
+
+Kompleks Perumahan Aster IX bukanlah tempat di mana hal-hal menarik biasanya terjadi. Tingkat kejahatan utamanya adalah pencurian sandal jepit dari teras dan perdebatan sengit tentang siapa yang berhak memarkir mobil di depan pos ronda. Namun, setahun sekali, tepatnya di bulan Oktober, Aster IX berubah menjadi medan perang psikologis yang berkilauan dalam cahaya lampu oranye berkelip dan dihiasi jaring laba-laba palsu seharga diskonan. Ini adalah musim Kompetisi Dekorasi Halloween Tahunan, sebuah ajang yang dianggap lebih penting daripada, katakanlah, pemilihan kepala daerah atau kelangsungan spesies lebah madu.
+
+Di jantung pusaran ambisi musiman ini tinggallah Budi Santoso, seorang pria yang rambutnya mulai menipis secepat kesabarannya saat mengantre di bank. Tahun ini, Budi bertekad untuk menang. Bukan hanya menang, tapi mendominasi. Senjata rahasianya? Sebuah labu. Bukan sembarang labu, tapi labu hidroponik raksasa yang ia budidayakan di garasi dengan sistem yang lebih kompleks daripada rencana pensiun kebanyakan orang, dan mungkin sedikit kurang legal.
+
+Sistem hidroponik Budi adalah mahakarya improvisasi yang melibatkan selang taman bekas, beberapa ember cat yang sudah dicuci (semoga saja bersih), dan pompa akuarium yang berbunyi seperti kucing tersedak. Nutrisi utamanya adalah cairan misterius berwarna ungu berpendar bernama "OrganiGrow X-Treme 9000", yang ia pesan dari forum daring bernama 'Pecinta Sayur Radikal'. Deskripsi produknya menjanjikan "pertumbuhan eksplosif yang akan membuat tetangga Anda mempertanyakan hukum fisika," sebuah klaim yang, secara retrospektif, seharusnya dibaca dengan lebih hati-hati. Pupuk ini memiliki bau yang khas, campuran antara kaus kaki basah dan ambisi yang terlalu matang.
+
+## Teror Tengah Malam dan Tuduhan Tak Berdasar
+
+Seminggu sebelum malam Halloween, keanehan mulai melanda Aster IX. Pertama, hiasan kerangka Pak RT yang sedang menari poco-poco di atap tiba-tiba membeku dalam posisi hormat bendera. Lalu, koleksi kepala penyihir Ibu Ratmi yang bisa tertawa serak menghilang satu per satu, hanya menyisakan kabel-kabel berjuntai seperti spaghetti futuristik. Puncaknya adalah ketika patung drakula tiup setinggi dua meter milik Pak Joko ditemukan kempes total dengan ekspresi wajah yang tampak lebih bingung daripada menyeramkan.
+
+Panik menyebar lebih cepat daripada gosip di grup WhatsApp kompleks. Ibu Ratmi, ketua panitia Halloween seumur hidup (karena tidak ada yang cukup berani mencalonkan diri melawannya), segera membentuk komite investigasi darurat yang terdiri dari dirinya sendiri dan dua kucing liar yang kebetulan lewat. Teorinya: sabotase antarwarga yang didorong oleh kecemburuan dekoratif. Matanya melirik tajam ke arah garasi Budi setiap kali mereka berpapasan.
+
+Pak Joko, di sisi lain, punya teori berbeda. Sebagai pelanggan setia saluran teori konspirasi di YouTube, ia yakin ini adalah ulah entitas luar angkasa yang tertarik pada estetika Halloween manusia atau, alternatifnya, operasi rahasia pemerintah untuk menguji senjata pengendali pikiran berbasis laba-laba plastik.
+
+Sementara itu, di dalam garasinya yang remang-remang, Budi Santoso berkeringat dingin, dan bukan hanya karena panas dari lampu pertumbuhan. Labunya, yang kini berukuran sebesar mobil kecil hemat energi, mulai mengeluarkan suara dengungan rendah yang aneh. Dinding labu itu berdenyut-denyut lembut, dan Budi bersumpah ia melihat sulurnya bergerak sendiri ketika ia tidak melihat. Mungkinkah OrganiGrow X-Treme 9000 tidak hanya menumbuhkan labu, tapi juga... *menciptakannya*? Atau lebih buruk lagi, mungkinkah gas metana aneh dari labu raksasanya yang menyebabkan dekorasi tetangga bertingkah ganjil? Ia mulai mempertimbangkan untuk melarikan diri ke negara tanpa perjanjian ekstradisi, atau setidaknya pindah ke kompleks sebelah.
+
+## Ledakan Ungu yang Menyatukan (atau Merekatkan) Semua
+
+Malam Halloween tiba dengan suasana tegang yang bisa diiris dengan pisau tumpul. Para juri (yang terdiri dari tiga pensiunan yang lebih tertarik pada kue gratis daripada seni dekoratif) mulai berkeliling kompleks. Budi, dengan hati berdebar, membuka pintu garasinya sedikit untuk memberikan para juri intipan pada mahakaryanya yang mengerikan.
+
+Tepat pada saat itulah terjadi. Dengan suara mirip gabungan antara balon meletus dan paus bersin, labu Budi menyerah pada tekanan internalnya. Tapi ini bukan ledakan api yang dramatis. Ini adalah ledakan *cairan*. Semburan ungu pekat dari OrganiGrow X-Treme 9000 muncrat ke segala arah, melapisi garasi, mobil Budi, sebagian halaman depan, dan malangnya, ketiga juri yang kebetulan sedang mengagumi gnome taman Budi yang memakai topeng Jason Voorhees.
+
+Kekacauan pun terjadi. Jeritan, kebingungan, dan aroma kaus kaki basah yang menyengat memenuhi udara malam. Tapi kemudian, sesuatu yang lebih aneh terjadi. Benda-benda yang terkena semprotan ungu mulai *menempel*. Patung drakula Pak Joko yang kempes tiba-tiba menempel tegak lurus di tiang listrik. Kepala penyihir Ibu Ratmi yang hilang ditemukan menempel di antena TV rumah sebelah. Kerangka Pak RT kini secara permanen melakukan hormat bendera di atapnya.
+
+## Kebenaran yang Lengket dan Mengecewakan
+
+Investigasi pasca-ledakan (yang dipimpin oleh Ibu Ratmi, kini dengan ekspresi lebih masam dari cuka apel kadaluwarsa) mengungkap kebenaran yang jauh lebih aneh dan lengket daripada hantu atau sabotase. Ternyata, formula rahasia OrganiGrow X-Treme 9000 mengandung senyawa polimer eksperimental yang, jika terpapar kelembaban udara malam bulan Oktober *dan* bereaksi dengan pigmen tertentu yang ditemukan dalam cat dekorasi Halloween murahan buatan pabrik antah-berantah, berubah menjadi perekat super instan.
+
+Jadi, dekorasi yang "hilang" atau "rusak" sebenarnya hanya menempel pada apa pun yang ada di dekatnya setelah terkena sedikit bocoran cairan pupuk dari sistem Budi yang tidak sempurna selama seminggu terakhir. Dengungan dan denyutan labu? Itu hanyalah efek samping dari reaksi kimia yang tidak stabil dan pompa akuarium yang sekarat. Tidak ada hantu, tidak ada alien (setidaknya belum terbukti), hanya ilmu kimia yang serampangan dan ambisi berkebun yang kebablasan.
+
+Malam Halloween di Aster IX berakhir bukan dengan pesta, tapi dengan upaya kolektif yang sia-sia untuk melepaskan dekorasi yang menempel menggunakan berbagai alat, mulai dari spatula hingga doa. Budi Santoso tidak memenangkan kompetisi (gelar itu secara default jatuh ke tangan Bu Ratmi, yang tamannya kini memiliki instalasi seni permanen berupa gnome taman yang menempel di kakinya), tetapi ia mendapatkan ketenaran lokal sebagai "Pria Labu Perekat". Ia juga mendapat surat cinta dari pengurus RT berisi denda atas "penciptaan kekacauan properti menggunakan agen perekat hortikultura tak terklasifikasi" dan tagihan untuk membersihkan tiga juri yang kini dilapisi lapisan tipis berwarna ungu. Setidaknya, sistem hidroponik ilegalnya sudah hancur, jadi ada hikmahnya juga, mungkin. Pak Joko, tentu saja, mengklaim ledakan itu adalah sinyal pertama dari invasi labu intergalaksi. Dan di suatu tempat di dunia maya, penjual OrganiGrow X-Treme 9000 mungkin sedang tertawa sambil menghitung keuntungan dari ramuan ajaibnya.
+
+---
+**Illustration:** "A suburban garage bursting open at night, spraying a comical geyser of glowing purple goo onto three horrified, elderly Halloween competition judges standing nearby. A monstrously large, cracked pumpkin sits amidst the chaos of hydroponic pipes and buckets. In the background, various cheap Halloween decorations (a ghost sheet, a plastic skeleton arm) are visibly stuck at odd angles to houses and trees, covered in the same purple goo."

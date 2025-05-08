@@ -1,0 +1,42 @@
+# Kolam Zen dan Krisis Lemak Trans-universal
+
+## Awal Mula Tragedi Miniatur
+
+Pak Hardiman bukanlah tipe pria yang mudah terganggu. Ia adalah pilar ketenangan di tengah badai domestik yang sering kali berbentuk cucian belum dijemur atau tagihan internet yang entah kenapa selalu naik tepat saat gajian masih jauh di cakrawala. Sumber kedamaian utamanya adalah sebuah kolam hias di halaman belakang rumahnya. Bukan sembarang kolam, melainkan ekosistem mikro yang ia rancang dengan presisi seorang insinyur neurotik yang kebetulan menyukai ikan koi. Setiap batu kerikil ditempatkan dengan pertimbangan feng shui yang ia pelajari dari majalah bekas, dan setiap tanaman air dipilih berdasarkan kemampuannya menyerap nitrat sambil terlihat anggun di foto Instagram.
+
+Sementara Pak Hardiman bermeditasi di tepi kolamnya, berkomunikasi secara non-verbal dengan ikan-ikannya yang bernama Sinar Pagi, Lembayung Senja, dan Bob (nama Bob adalah kompromi setelah perdebatan panjang dengan putrinya yang bersikeras ikan itu mirip pamannya), istrinya, Bu Rumi, sedang terlibat dalam perang kulinernya sendiri di dapur. Senjata pilihannya hari ini adalah sebotol "Lemak Nabati Revolusioner Omega-Infinity"—produk yang menjanjikan kesehatan jantung, kejernihan pikiran, dan kemampuan menggoreng tanpa minyak *sama sekali*, sebuah klaim yang secara fisika agak meragukan. Lemak ini dibelinya dari seorang penjual keliling yang penampilannya meyakinkan, seperti campuran antara guru yoga dan agen asuransi.
+
+Entah karena frustrasi resep barunya gagal menghasilkan 'kroket udara' seperti yang dijanjikan di brosur, atau karena gangguan kosmik sesaat yang membuat hukum sebab-akibat sedikit melonggar di dapur Bu Rumi, sisa lemak nabati yang aneh dan berkilauan itu berakhir di wastafel. Saluran pembuangan dapur, melalui serangkaian pipa yang rumit dan kemungkinan besar melanggar beberapa peraturan tata kota, secara misterius bermuara dekat sistem filtrasi super canggih milik kolam Pak Hardiman. Sebuah tragedi skala kecil pun dimulai.
+
+## Keanehan di Biosfer Pribadi
+
+Beberapa hari kemudian, Pak Hardiman mulai merasakan ada yang tidak beres di surga miniaturnya. Sinar Pagi, koi oranye terang kebanggaannya, mulai menunjukkan perilaku ganjil. Alih-alih berenang anggun mencari pelet, ia malah sering terlihat diam di sudut kolam, menatap dinding kaca dengan intensitas yang biasanya hanya ditemukan pada filsuf yang sedang merenungkan kehampaan atau kucing yang melihat titik laser. Lembayung Senja dan Bob juga aneh; mereka mulai berenang membentuk formasi segitiga sempurna, seolah sedang latihan untuk olimpiade renang sinkronisasi ikan.
+
+"Ada yang salah dengan kadar amonia," gumam Pak Hardiman pada dirinya sendiri, sambil mengaduk air dengan alat tes kimia yang tampak lebih rumit dari panel kontrol pesawat ulang-alik. Hasilnya normal. pH? Stabil. Oksigen terlarut? Optimal. Ia mulai panik. Jangan-jangan ini serangan alga jenis baru? Atau mungkin kutu ikan mutan? Ia menghabiskan berjam-jam di forum online "Pecinta Koi Sampai Mati", di mana ia disuguhi berbagai diagnosis mengerikan, mulai dari sindrom ikan galau hingga kemungkinan interferensi medan magnetik dari menara BTS tetangga.
+
+Sementara itu, di kedalaman kolam yang tenang, Sinar Pagi sedang mengalami pencerahan eksistensial. *Apa arti semua ini?* pikirnya, atau setidaknya itulah getaran frekuensi rendah yang dipancarkannya. *Berenang, makan, berenang lagi. Apakah ini puncak evolusi? Apakah ada dunia di luar dinding kaca ini? Dan mengapa Pak Hardiman selalu memakai sandal jepit yang warnanya tidak serasi?* Lemak nabati Omega-Infinity, rupanya, tidak hanya rendah kolesterol tapi juga tinggi potensi psikoaktif pada spesies *Cyprinus rubrofuscus*.
+
+Pak Broto, tetangga sebelah yang hobinya mengeluh dan memelihara burung dalam sangkar (sebuah ironi yang luput darinya), mulai berkomentar. "Man, kolammu itu auranya aneh akhir-akhir ini," katanya suatu sore, sambil menyipitkan mata ke arah kolam Pak Hardiman. "Rasanya kayak ada... pikiran. Banyak pikiran. Dari ikan." Pak Hardiman hanya mendengus, menganggapnya sebagai efek samping terlalu banyak menghirup asap knalpot saat macet.
+
+## Intervensi Birokrasi Akuatik
+
+Setelah seminggu penuh kebingungan dan ikan-ikan yang semakin filosofis (Lembayung Senja mulai mencoba menulis puisi dengan gelembung udara), Pak Hardiman menyerah. Ia menelepon Dinas Pertamanan dan Perikanan Hias Lokal (DPPHL), sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri.
+
+Seorang petugas bernama Pak Sanusi datang keesokan harinya. Ia membawa koper aluminium berisi peralatan yang tampak seperti properti film fiksi ilmiah anggaran rendah dan setumpuk formulir yang bisa membuat pohon menangis. Dengan keseriusan seorang ahli bedah otak, Pak Sanusi mulai mengambil sampel air, mengukur suhu dengan termometer sepanjang lengan, dan menanyai Pak Hardiman tentang riwayat psikologis ikan-ikannya.
+
+"Apakah Sinar Pagi pernah menunjukkan kecenderungan melankolis sebelumnya?" tanya Pak Sanusi, sambil mencatat sesuatu di formulir B-7_sub_ikan/psi. "Bagaimana dengan Bob? Apakah ia pernah mempertanyakan otoritas Anda sebagai pemberi makan?"
+
+Saat itulah kekacauan mencapai puncaknya. Ketika Pak Sanusi sedang membungkuk untuk mengukur tingkat kekeruhan air dengan alat yang mengeluarkan bunyi 'ping' lembut, Sinar Pagi, dalam momen pencerahan tertinggi, melompat keluar dari kolam. Dengan keanggunan seekor lumba-lumba miniatur, ia mendarat tepat di atas tumpukan formulir Pak Sanusi, menggeliat sejenak, lalu mengeluarkan serangkaian bunyi klik dan desisan yang jika diterjemahkan secara kasar berarti, *"Cogito, ergo swim."* (Aku berpikir, maka aku berenang).
+
+Keributan itu menarik perhatian Bu Rumi. Ia keluar rumah, melihat ikan koi tergeletak di atas dokumen resmi, suaminya yang pucat pasi, dan petugas DPPHL yang membeku kaget. Matanya lalu tertuju pada botol Lemak Nabati Revolusioner Omega-Infinity yang teronggok di dekat saluran pembuangan, kini hampir kosong. Sebuah bola lampu imajiner menyala di atas kepalanya, disertai bunyi 'klik' yang hanya bisa ia dengar. "Oh," katanya pelan.
+
+## Pemulihan dan Kesimpulan yang Lembek
+
+Pengakuan Bu Rumi membuat Pak Sanusi semakin bingung. Tidak ada formulir standar untuk "kontaminasi lemak nabati eksperimental yang menyebabkan krisis filsafat pada ikan hias". Setelah berkonsultasi via radio dengan atasannya (yang terdengar sama bingungnya), Pak Sanusi menyarankan Pak Hardiman untuk mencoba "terapi air" dan mungkin membacakan puisi yang menenangkan untuk ikan-ikannya. Ia lalu pamit dengan tergesa-gesa, meninggalkan formulir yang ternoda lendir ikan sebagai suvenir.
+
+Dengan enggan, Pak Hardiman dan Bu Rumi mulai mengganti sebagian besar air kolam. Perlahan tapi pasti, efek lemak nabati itu memudar. Sinar Pagi berhenti merenungkan dualisme Cartesian dan kembali fokus pada hal-hal penting dalam hidup seekor koi: makanan dan berenang tanpa tujuan yang jelas. Lembayung Senja dan Bob menghentikan latihan renang sinkronisasinya.
+
+Pak Hardiman belajar menerima bahwa ketidakpastian adalah bagian dari alam semesta, bahkan di dalam kolam hiasnya sendiri. Ia menjadi sedikit lebih pemaaf terhadap sandal jepitnya yang tidak serasi. Bu Rumi bersumpah tidak akan pernah lagi membeli produk makanan dari penjual keliling yang terlalu karismatik. Adapun Lemak Nabati Revolusioner Omega-Infinity, produk itu diam-diam ditarik dari pasaran dengan alasan resmi "formulasi ulang untuk meningkatkan kerenyahan," meskipun rumor di kalangan internal perusahaan menyebutkan tentang "efek samping neurologis tak terduga pada fauna akuatik dan beberapa kritikus makanan." Kehidupan di sekitar kolam Pak Hardiman kembali normal, atau setidaknya senormal mungkin di alam semesta yang kadang-kadang terasa seperti ditulis oleh seseorang yang baru saja minum terlalu banyak kopi dan membaca terlalu banyak buku filsafat.
+
+---
+**Illustration:** "A Zen garden-style fish pond in chaos. One large, orange koi fish wearing a tiny beret is dramatically reciting poetry (represented by musical notes and question marks floating from its mouth) to a bewildered man kneeling by the pond. Another fish is attempting to synchronize swim with a garden gnome. Nearby, a woman nervously hides a bottle labeled 'Omega-Infinity Miracle Lard' behind her back, while a confused-looking official in a slightly-too-small uniform stares at a fish-shaped slime stain on his important-looking forms."

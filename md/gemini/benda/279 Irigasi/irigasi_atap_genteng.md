@@ -1,0 +1,40 @@
+# Operasi Penyaluran Air Atap Tetangga
+
+## Dimana Air Mengalir ke Tempat yang Tidak Seharusnya
+
+Di ujung sebuah jalan buntu yang begitu tenang hingga Anda bisa mendengar cicak berganti kulit, hiduplah seorang pria bernama Budi Santoso. Budi bukanlah pria biasa; ia memiliki obsesi yang agak spesifik dan, harus diakui, sedikit ilegal. Obsesinya adalah irigasi. Bukan irigasi sawah atau taman kota, melainkan irigasi untuk koleksi kaktus sukulen mini miliknya yang jumlahnya mencapai angka yang mencurigakan, yakni 734 buah, tertata rapi di halaman belakang rumahnya yang sempitnya minta ampun.
+
+Masalahnya, sumber air di daerah itu terkenal pelitnya seperti politisi menepati janji kampanye. Tagihan PDAM selalu datang dengan angka yang membuat Budi ingin beralih profesi menjadi pertapa di puncak gunung terpencil yang tidak ada jaringan pipa airnya. Maka, Budi, dengan kecerdasan yang biasanya hanya muncul saat terdesak atau saat diskon besar-besaran di toko perkakas, merancang sebuah solusi: Sistem Irigasi Gravitasi Atap Tetangga, atau disingkat SIGAT.
+
+Tetangga yang dimaksud adalah Bu Ratmi, seorang pensiunan guru Sejarah yang menghabiskan hari-harinya dengan merajut syal untuk kucing liar dan mencurigai setiap suara decitan di lingkungannya sebagai tanda-tanda invasi alien berskala kecil. Atap rumah Bu Ratmi, yang terdiri dari genteng tanah liat model lawas yang katanya peninggalan zaman kolonial (walaupun Budi curiga itu hanya strategi marketing tukang genteng), memiliki kemiringan yang—menurut perhitungan rumit Budi yang melibatkan busur derajat, kalkulator sempoa, dan sedikit ilmu nujum—sempurna untuk mengalirkan air hujan langsung ke sistem penampungan tersembunyi di halaman belakang Budi.
+
+Sistem SIGAT sendiri adalah mahakarya rekayasa amatir. Terdiri dari serangkaian talang air modifikasi yang dicat sewarna dengan dinding batas, pipa PVC super tipis yang disamarkan sebagai sulur tanaman merambat palsu, dan sebuah filter air canggih yang dibuat dari saringan teh bekas, batu kerikil akuarium, dan lapisan arang batok kelapa yang diklaim Budi mampu menyaring dosa-dosa air hujan perkotaan. Seluruh instalasi ini dirancang untuk nyaris tak terlihat, setidaknya bagi mata yang tidak terlatih atau bagi Bu Ratmi yang kacamatanya sering tertinggal di atas kepala.
+
+## Misteri Genteng Warna Aneh dan Suara Gurgling Misterius
+
+Operasi SIGAT berjalan mulus selama beberapa musim hujan. Koleksi kaktus Budi tumbuh subur, bahkan salah satunya mulai menunjukkan tanda-tanda kecerdasan awal (meskipun ini mungkin hanya efek samping Budi terlalu sering berbicara pada tanamannya). Namun, masalah mulai muncul ketika musim kemarau datang lebih awal dan lebih kering dari ramalan BMKG yang biasanya optimis secara membabi buta.
+
+Budi menjadi gelisah. Cadangan air di tanki SIGAT-nya menipis. Ia mulai memandangi atap Bu Ratmi dengan intensitas seorang elang yang mengincar anak ayam lengah. Perhatiannya tertuju pada satu genteng spesifik di dekat bubungan atap Bu Ratmi. Genteng ini warnanya sedikit lebih pudar dari yang lain, dan posisinya tampak sedikit miring. Budi, dalam logikanya yang berkelok-kelok, yakin bahwa genteng inilah kunci utama aliran air. Jika genteng itu bisa 'dioptimalkan' posisinya, mungkin sisa-sisa embun pagi atau gerimis iseng bisa tersalurkan dengan lebih efisien.
+
+Sementara itu, di dalam rumahnya, Bu Ratmi mulai mendengar suara-suara aneh. Suara *gurgling* lembut yang muncul entah dari mana setiap kali angin bertiup agak kencang, atau suara *tik-tik-tik* ritmis di malam hari yang ia yakini sebagai kode morse dari makhluk luar angkasa yang mencoba menghubunginya melalui talang air. Ia juga memperhatikan bahwa populasi cicak di dinding rumahnya tampak berkurang drastis, seolah-olah mereka bermigrasi massal karena terganggu oleh aktivitas paranormal di atap. Teorinya berkisar dari pipa ledeng bocor, tikus got yang belajar bermain musik perkusi, hingga kemungkinan adanya portal dimensi mini di saluran pembuangan airnya.
+
+Budi, di sisi lain, memulai serangkaian misi malam hari yang penuh risiko. Berbekal galah panjang yang ujungnya diberi permen karet bekas (untuk 'menyesuaikan' posisi genteng tanpa meninggalkan jejak), senter kepala redup, dan keberanian seorang maling ayam profesional, ia mencoba 'mengoptimalkan' genteng keramat itu. Upayanya lebih sering menghasilkan suara berisik yang membuat Bu Ratmi semakin yakin akan teori invasi aliennya, atau permen karet yang menempel permanen di genteng lain.
+
+## Klimaks di Musim Kemarau dan Peran Tak Terduga Sebuah Genteng
+
+Kekeringan mencapai puncaknya. Kaktus-kaktus Budi mulai terlihat lesu seperti pegawai kantoran di hari Senin pagi. Budi putus asa. Dalam sebuah tindakan nekat terakhir, ia memutuskan untuk melakukan 'perawatan atap preventif' skala penuh pada malam hari, dengan dalih membersihkan daun kering (yang sebenarnya tidak ada karena kemarau).
+
+Namun, Bu Ratmi, yang malam itu kebetulan sedang mengamati konstelasi bintang (mencari bukti pendaratan UFO), melihat siluet aneh di atapnya. Mengira itu adalah alien jenis baru yang kikuk, ia menelepon petugas keamanan kompleks, Pak Jono, yang datang dengan membawa pentungan dan rasa kantuk yang luar biasa.
+
+Terjadilah konfrontasi canggung di bawah sinar bulan. Budi, yang tertangkap basah sedang mencoba menyetel ulang talang air dengan kunci Inggris, tergagap mencoba menjelaskan tentang pentingnya aerodinamika atap untuk efisiensi pendinginan rumah. Pak Jono, yang lebih tertarik untuk kembali tidur, hanya mengangguk-angguk saja. Bu Ratmi, kini yakin Budi adalah agen alien yang menyamar, menuntut penjelasan tentang suara *gurgling* misterius.
+
+Di tengah kekacauan itu, Pak Jono, dalam usahanya menenangkan Bu Ratmi, tanpa sengaja menyenggol genteng berwarna pudar yang menjadi obsesi Budi. Genteng itu, yang ternyata memang longgar, terlepas dan meluncur turun, menimpa pot kaktus termahal milik Budi dengan bunyi *gedebuk* yang memilukan.
+
+Dan saat itulah keajaiban terjadi. Atau lebih tepatnya, bencana bagi Budi. Di balik genteng yang hilang itu, tersembunyi sebuah pipa PVC kecil—bagian paling vital dari sistem SIGAT Budi, titik utama penangkapan air. Dengan hilangnya genteng 'pelindung' itu, seluruh sistem menjadi terekspos dan, lebih buruk lagi, pipa itu kini patah akibat benturan genteng. Air sisa di talang langsung menyembur keluar, menciptakan air mancur mini yang tragis di halaman Bu Ratmi.
+
+Budi hanya bisa menatap nanar. Seluruh usahanya, perhitungannya, misi malam harinya, semuanya sia-sia karena sebuah genteng longgar yang ia kira adalah kunci sukses, ternyata adalah penutup paling krusial dari sistem ilegalnya. Genteng itu bukan sumber aliran air, melainkan kamuflase untuk titik paling rapuh dalam rencananya. Bu Ratmi, melihat semburan air dan pipa aneh itu, akhirnya sadar. Bukan alien, bukan pipa bocor. Hanya tetangganya yang sedikit terlalu kreatif dalam hal mencuri air hujan.
+
+Cerita berakhir dengan Budi yang harus mengganti rugi genteng Bu Ratmi, memperbaiki sistem irigasi PDAM-nya yang sah, dan menghadapi tatapan penuh kemenangan dari 733 kaktus sukulennya yang selamat (satu kaktus menjadi korban genteng). Ia belajar satu hal penting: terkadang, solusi paling rumit dan ilegal sekalipun bisa digagalkan oleh hal paling sepele, seperti genteng longgar dan petugas keamanan yang mengantuk. Dan bahwa mencuri air hujan dari atap tetangga mungkin terdengar jenius di atas kertas, tapi dalam praktiknya, jauh lebih merepotkan daripada membayar tagihan air.
+
+---
+**Illustration:** "A whimsical night scene showing a man (Budi) precariously perched on a neighbor's tiled roof, using a long pole with chewing gum on the end to poke at a single, oddly colored roof tile. Below, an elderly woman (Bu Ratmi) peers out her window suspiciously, holding binoculars upside-down. Tiny, confused-looking cacti in pots litter Budi's yard. The overall style should be slightly cartoonish and absurd."

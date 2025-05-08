@@ -1,0 +1,46 @@
+# Misteri Gravitasi di Lereng Ceria
+
+## Mengenai Bor, Anak-Anak, dan Ketidaknyamanan Birokratis
+
+Ada beberapa kebenaran universal yang diterima di seluruh kosmos yang diketahui, atau setidaknya di sebagian besar wilayah administratif Kota Antah Berantah. Pertama, gravitasi cenderung menarik benda ke bawah. Kedua, anak-anak, ketika diberi pilihan antara duduk diam dan meluncur menuruni bidang miring dengan kecepatan mengkhawatirkan, hampir selalu memilih yang terakhir. Ketiga, birokrasi memiliki kemampuan luar biasa untuk menghasilkan formulir lebih cepat daripada kemampuan alam semesta menghasilkan materi gelap. Budi Santoso, seorang pria yang pekerjaannya melibatkan pembuatan lubang di planet ini menggunakan mesin yang berisik, sedang bergulat dengan ketiga kebenaran ini secara bersamaan, sebuah situasi yang menurutnya jauh lebih rumit daripada sekadar, yah, membuat lubang.
+
+Pekerjaannya hari itu tampak sederhana: mengebor beberapa lubang pondasi untuk calon apartemen mewah bernama "Angkasa Residence"—nama yang ironis mengingat lokasinya yang terjepit di antara gang senggol dan Taman Ceria, sebuah area hijau publik yang fitur utamanya adalah prosotan logam tua yang tampaknya dirancang oleh seseorang yang percaya bahwa gesekan adalah konsep opsional. Budi mengoperasikan "Si Penggali Setia Mark III", sebuah mesin bor tanah yang mengeluarkan suara seperti seratus mesin jahit sedang bertengkar hebat soal pola jahitan. Si Penggali Setia Mark III, terlepas dari namanya yang meyakinkan, memiliki kecenderungan untuk sedikit... antusias. Ia mengebor bukan hanya dengan kekuatan, tetapi dengan semacam semangat eksistensial yang membuat Budi curiga mesin itu diam-diam bermimpi menembus inti bumi hanya untuk membuktikan sesuatu.
+
+Masalahnya dimulai ketika antusiasme Si Penggali Setia Mark III sedikit melampaui batas koordinat yang ditentukan. Ada getaran kecil, suara *krek* yang tidak meyakinkan dari arah Taman Ceria, dan kemudian keheningan—selain dengungan mesin yang puas. Budi, yang terlatih untuk mengenali suara "sesuatu yang mungkin akan membuatnya lembur tanpa bayaran", merasakan firasat buruk.
+
+## Anomali Luncur dan Artefak Tak Terduga
+
+Keesokan harinya, Taman Ceria menjadi pusat fenomena aneh, setidaknya menurut standar anak-anak berusia enam hingga sepuluh tahun, yang merupakan otoritas terkemuka dalam hal keanehan taman bermain. Prosotan tua itu, yang biasanya hanya menawarkan pengalaman meluncur standar—turun, mendarat dengan bunyi gedebuk ringan di pasir—kini menambahkan elemen kejutan di bagian akhir. Anak-anak yang meluncur turun akan menghilang sesaat tepat sebelum mendarat, lalu muncul kembali dengan ekspresi bingung, seolah-olah mereka baru saja melakukan perjalanan singkat melalui lemari arsip yang sangat berdebu.
+
+Lebih aneh lagi, beberapa dari mereka kembali membawa suvenir: kancing seragam sekolah dari era Orde Baru, sepotong resep kue lapis legit tulisan tangan dengan instruksi yang membingungkan ("aduk hingga adonan merasa dihargai"), sebuah kunci Inggris dengan ukuran yang tidak sesuai dengan baut manapun yang dikenal manusia modern. Kevin, seorang anak laki-laki dengan imajinasi yang hiperaktif dan kecenderungan untuk mengumumkan teorinya dengan volume tinggi, mendeklarasikan bahwa prosotan itu kini adalah "Gerbang ke Gudang Waktu Pak Tua Pikun".
+
+Budi, yang diam-diam mengamati dari balik pagar proyek, merasakan perutnya melilit. Dia tahu persis apa yang terjadi. Si Penggali Setia Mark III, dalam semangatnya yang berlebihan, pasti telah menembus lapisan tanah tipis di bawah ujung prosotan, menciptakan akses tak terduga ke... sesuatu. Sesuatu yang jelas bukan Gudang Waktu Pak Tua Pikun, tapi mungkin sama merepotkannya. Teleponnya berdering. Itu Pak Guntur, pengawasnya, yang suaranya terdengar seperti kalkulator yang sedang kesal. "Budi? Laporan harian mana? Ada keluhan soal 'getaran anomali' dari komite taman. Jangan bilang bor kamu joget lagi?"
+
+Situasi memburuk ketika sebuah email resmi—lengkap dengan kop surat berlogo rumit yang menampilkan ayunan dan perisai—tiba di kotak masuk Pak Guntur, yang segera meneruskannya ke Budi dengan subjek: "URGENT!!! BACA ATAU KITA BANGKRUT!!!". Email itu berasal dari Ibu Ratna Wulandari, Ketua Komite Inspeksi Taman Bermain dan Keamanan Ayunan (KITBKA), mengumumkan inspeksi mendadak karena adanya "laporan kredibel mengenai fluktuasi gravitasi lokal dan kemungkinan distorsi ruang-waktu minor di sekitar Wahana Luncur Logam Model T-78". Budi mendesah. Distorsi ruang-waktu. Tentu saja. Jauh lebih mudah daripada mengakui ada lubang di bawah prosotan.
+
+## Operasi Penambalan Tengah Malam dan Konfrontasi Birokratis
+
+Malam itu, Budi menyelinap kembali ke Taman Ceria, bersenjatakan sekop, beberapa karung pasir, dan tekad putus asa. Misinya: menambal lubang terkutuk itu sebelum Ibu Ratna dan clipboard saktinya tiba. Namun, misinya diganggu oleh dua faktor tak terduga. Pertama, gerombolan anak-anak yang dipimpin oleh Kevin, yang memutuskan bahwa "ekspedisi malam ke dimensi prosotan" adalah ide brilian. Kedua, seekor kucing belang tiga yang tampak menganggap lubang itu sebagai pintu masuk pribadi ke apartemen bawah tanahnya yang nyaman.
+
+Setelah negosiasi yang alot (menyogok anak-anak dengan sisa bekal roti isi selai kacang dan meyakinkan si kucing bahwa ada tempat yang lebih hangat di bawah bangku taman), Budi berhasil menambal sebagian lubang. Namun, usahanya kasar dan terburu-buru.
+
+Keesokan paginya, Ibu Ratna tiba. Dia adalah perwujudan birokrasi yang berjalan: setelan rapi, kacamata di ujung hidung, dan clipboard yang dipegangnya seperti seorang ksatria memegang pedang pusaka. Dia mendekati prosotan dengan aura inspektur bangunan yang memeriksa Katedral Notre Dame. "Hmm," gumamnya, mengetuk-ngetuk logam prosotan. "Koefisien luncur tampak dalam batas normal, tetapi laporan menyebutkan..."
+
+Tepat pada saat itu, Kevin, yang tidak pernah melewatkan kesempatan untuk pamer, berteriak, "Lihat ini, Bu Inspektur! Keajaiban!" dan meluncur turun dengan kecepatan penuh, diikuti oleh beberapa temannya. Saat Ibu Ratna membungkuk untuk memeriksa ujung prosotan dengan kaca pembesar seukuran piring kecil, Kevin mendarat—atau lebih tepatnya, mencoba mendarat. Momentumnya membawanya menabrak Ibu Ratna. Dalam sepersekian detik yang kacau balau, keduanya—birokrat yang kaku dan anak yang hiperaktif—tergelincir dan lenyap ke dalam lubang yang ditambal seadanya oleh Budi.
+
+## Resolusi Melalui Sampah dan Formulir Baru
+
+Kepanikan melanda. Budi dan Pak Guntur (yang akhirnya muncul, lebih khawatir tentang potensi klaim asuransi daripada fisika aneh) bekerja sama menarik Ibu Ratna dan Kevin keluar dari lubang. Ternyata, lubang itu terhubung ke saluran drainase tua yang sudah lama ditinggalkan, sebuah kapsul waktu tak disengaja yang penuh dengan sampah dan barang hilang dari beberapa dekade terakhir.
+
+Ibu Ratna muncul dari lubang, rambutnya acak-acakan seperti sarang burung yang baru ditinggal penghuninya, ujung gaunnya tersangkut pada bungkus permen karet merek "Yosan" yang legendaris, dan di tangannya tergenggam erat sebuah tutup botol limun merek "Badak" yang sangat langka. Kevin tampak sedikit kecewa karena tidak menemukan dinosaurus.
+
+Alih-alih murka karena martabat birokratisnya ternoda (dan gaunnya berbau seperti air selokan tua), mata Ibu Ratna berbinar saat melihat tutup botol itu. "Luar biasa!" serunya, mengabaikan lumpur di pipinya. "Ini... ini adalah artefak! Bukti sejarah konsumsi soda lokal pasca-kemerdekaan!"
+
+Ternyata, Ibu Ratna adalah seorang kolektor amatir barang-barang antik yang aneh. Lubang di bawah prosotan, bagi Budi adalah sumber masalah, bagi anak-anak adalah portal misterius, bagi Ibu Ratna adalah situs penggalian arkeologi yang tak terduga.
+
+Inspeksi berakhir dengan cara yang paling tidak terduga. Ibu Ratna memutuskan bahwa lubang itu bukanlah pelanggaran keselamatan serius, melainkan "fitur edukatif tak terencana yang memperkaya pengalaman taman bermain dengan sentuhan sejarah lokal". Dia hanya memberi Budi peringatan lisan yang lebih mirip kuliah singkat tentang pentingnya pelestarian tutup botol antik, dan memberinya satu set formulir baru untuk diisi: Formulir 7B-Psi (Revisi 2.1): Laporan Penemuan Tak Terduga Berpotensi Arkeologis di Fasilitas Rekreasi Publik Akibat Aktivitas Pengeboran Minor.
+
+Lubang itu akhirnya ditutup dengan benar oleh tim ahli drainase kota. Sebuah plakat kecil dipasang di dekat prosotan: "Wahana Luncur Bersejarah. Harap Meluncur dengan Kecepatan Sadar Akan Warisan Bawah Tanah." Anak-anak kembali meluncur seperti biasa, meskipun sedikit kecewa karena petualangan dimensi telah berakhir. Budi Santoso, setelah mengisi formulir setebal novel tipis, bersumpah pada dirinya sendiri, pada Si Penggali Setia Mark III, dan pada semua pipa drainase di bawah kota, bahwa lain kali dia akan memeriksa peta utilitas bawah tanah. Dua kali.
+
+---
+**Illustration:** "A cartoon scene depicting a stern-looking woman in a business suit (Ibu Ratna), covered in mud and holding a vintage bottle cap triumphantly, being pulled out of a hole at the bottom of a playground slide by a flustered construction worker (Budi) and his annoyed supervisor (Pak Guntur). A group of kids watch with amusement, one holding an old button. The slide looks slightly warped, and a grumpy cat sits nearby guarding the hole."

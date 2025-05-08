@@ -1,0 +1,46 @@
+# Cahaya Dingin Penghancur Logika
+
+## Sumber Terang yang Temperamental
+
+Pak Bejo adalah seorang maestro. Bukan maestro biola atau lukisan cat minyak, melainkan maestro es campur. Seni aduk-mengaduk sirup, santan, cincau, dan entitas kenyal lainnya adalah panggilan jiwanya. Warungnya, sebuah bangunan semipermanen yang terjepit di antara toko reparasi dinamo dan pangkas rambut spesialis model cepak, mungkin tidak terdaftar di Michelin Guide, tetapi bagi para pelanggannya, itu adalah oasis di tengah padang gurun aspal yang melelehkan sandal jepit.
+
+Namun, pusat semesta Pak Bejo bukanlah es campur itu sendiri, melainkan lampu petromax tua bermerek "Cahaya Abadi" (nama yang ironis mengingat sumbunya sering ngambek) yang menggantung dengan angkuh di tengah warung. Pak Bejo memanggilnya "Si Terang Benderang". Baginya, lampu itu bukan sekadar alat penerangan usai senja; ia adalah kritikus seni, *muse* berkaca buram, dan kadang-kadang, sumber sakit kepala yang hebat. Ia bersumpah, lampu itu punya preferensi. Ia menyala lebih syahdu ketika Pak Bejo meracik es campur klasik, namun akhir-akhir ini, Si Terang Benderang menunjukkan sikap yang sangat tidak kooperatif. Terutama ketika Pak Bejo mencoba menyempurnakan resep mahakaryanya: Es Campur "Puncak Kenikmatan Semesta". Resep ini melibatkan kombinasi radikal antara tape ketan hitam, ekstrak bunga telang, dan tiga jenis jeli yang bentuknya menyerupai amuba. Setiap kali Pak Bejo mendekatkan sendok berisi ekstrak bunga telang ke mangkuk racikan, Si Terang Benderang akan berkedip-kedip histeris seperti baru saja melihat hantu petugas pajak. "Dia tidak setuju dengan komposisinya," gumam Pak Bejo pada dirinya sendiri, mengabaikan kemungkinan logis seperti tekanan gas yang tidak stabil atau sumbu yang mulai menipis. Tidak, ini pasti masalah selera artistik antar dimensi.
+
+## Misteri di Dasar Gelas
+
+Pelanggan tetap mulai memperhatikan. Pak Joko, seorang pensiunan guru sejarah yang selalu memesan es campur tanpa es (“Saya suka sensasi hangatnya,” katanya, membingungkan logika termodinamika), berkomentar suatu sore, "Lampumu seperti sedang mengirim kode Morse, Jo. Mungkin dia minta diganti minyaknya." Pak Bejo hanya mendengus. Kode Morse? Terlalu biasa. Ini pasti pesan yang lebih dalam, mungkin syair dari peradaban kuno yang resepnya hilang ditelan zaman, yang kebetulan mirip es campur.
+
+Bu Susi, pemilik toko kelontong sebelah yang percaya bahwa sinyal Wi-Fi menyebabkan pertumbuhan jamur di roti tawarnya, punya teori lain. "Itu pasti energi negatif dari sirup melonmu, Bejo!" serunya dari balik tumpukan karung terigu. "Warnanya terlalu... hijau. Tidak alami. Lampu itu peka terhadap aura sintetis!" Pak Bejo mencatat teori ini dalam buku notes kecilnya di bawah judul "Hipotesis Aura Melon Sintetis," meskipun dia menggunakan sirup rasa leci untuk resep barunya. Detail kecil seperti itu sering kali mengganggu keindahan sebuah teori konspirasi yang bagus.
+
+Demi "menenangkan" Si Terang Benderang, Pak Bejo melakukan serangkaian ritual. Ia mengganti sumbunya dengan sumbu impor dari Jerman (yang dibelinya secara online dengan harga selangit plus ongkos kirim yang bisa dipakai untuk membeli tiga lampu baru). Ia mengelap kacanya setiap pagi dengan kain sutra halus, potongan dari dasi peninggalan almarhum ayahnya yang dulu bekerja sebagai... penjual kain sutra. Ia bahkan mencoba membisikkan afirmasi positif, "Kamu lampu yang hebat, cahayamu menerangi jiwa-jiwa yang dahaga," yang hanya menghasilkan bunyi 'cesss' yang agak mencurigakan dari bagian regulator tekanan.
+
+Dalam kesibukannya merawat lampu, Pak Bejo hampir lupa pada detail kecil: beberapa hari sebelumnya, ia membeli sekantong besar kacang tanah sangrai dari seorang pemasok baru. Pemasok itu, Pak Kumis namanya (karena kumisnya memang monumental), mengantarkan kacang itu dengan gerobak dorong yang ditarik oleh dua ekor angsa yang tampak bosan. Kacang itu diletakkan di sudut warung, dekat tabung gas dan, tentu saja, tidak terlalu jauh dari Si Terang Benderang. Detail ini tampak sepele, seperti remah roti di tengah galaksi, tak berarti. Atau begitulah pikirnya.
+
+## Eskalasi Absurditas dan Investigasi Amatir
+
+Si Terang Benderang semakin eksentrik. Cahayanya stabil dan penuh kehangatan saat Pak Bejo membuat es campur gula merah standar. Tetapi begitu botol ekstrak bunga telang atau jeli amuba disentuh, lampu itu meredup dramatis, cahayanya berdenyut-denyut lemah seolah sedang mengalami krisis keyakinan. Pernah sekali, saat Pak Bejo tak sengaja menumpahkan sedikit santan kental ke lantai, lampu itu padam total selama tiga detik penuh sebelum menyala lagi dengan engahan keras.
+
+Pak Bejo, yakin bahwa ia berada di ambang penemuan besar—atau gangguan saraf—mulai mencatat pola kedipan lampu. Ia duduk berjam-jam dengan buku notes dan pensil 2B, mencoba menerjemahkan denyutan cahaya itu. Hasilnya adalah serangkaian huruf acak yang membingungkan: "P-L-O-N-K", "Z-Z-Z-T", dan yang paling sering muncul, "G-R-N-K". "Granak?" gumam Pak Bejo. "Apakah itu nama dewa es campur kuno? Atau merk minyak tanah yang lebih baik?"
+
+Kecurigaannya menyebar seperti noda sirup di baju putih. Bu Susi jelas terlibat, mungkin dia iri dengan potensi kesuksesan Es Campur "Puncak Kenikmatan Semesta" dan menggunakan semacam 'guna-guna kelontong' untuk menyabotase lampunya. Atau mungkin Mamat, tukang parkir yang siulannya selalu beberapa nada terlalu tinggi, telah melakukan sesuatu pada tabung gas saat Pak Bejo lengah. Bahkan Si Belang, kucing liar yang sering tidur siang di atas keset selamat datang, kini dipandang dengan penuh curiga. Mungkin dengkurannya menghasilkan vibrasi frekuensi rendah yang mengganggu aliran spritus? Teori-teori semakin liar dan semakin jauh dari kemungkinan teknis sederhana.
+
+## Pencerahan yang Tidak Diharapkan
+
+Puncaknya terjadi pada suatu malam yang gerahnya seperti dipeluk knalpot bajaj. Pak Bejo, nyaris putus asa, duduk termenung menatap Si Terang Benderang yang sedang dalam mode 'merajuk redup'. Resep "Puncak Kenikmatan Semesta" teronggok di meja, belum tersentuh. Dalam gerakan frustrasi, ia menyepak pelan sesuatu di lantai. Itu adalah kantong kacang tanah sangrai dari Pak Kumis si Pemasok Berkumis Angsa.
+
+Beberapa butir kacang menggelinding malas ke arah lampu petromax. Dan terjadilah momen pencerahan, meski bukan jenis yang diharapkan Pak Bejo. Dari balik tumpukan kaleng susu kental manis kosong, sesosok makhluk kecil berbulu abu-abu melesat keluar. Seekor tikus—bukan tikus got raksasa yang legendaris, tapi tikus rumah biasa yang matanya berbinar melihat kacang gratis. Dalam usahanya menyambar kacang sebelum Pak Bejo sempat bereaksi, tikus itu melompat panik saat Pak Bejo berteriak kaget. Lompatannya membawanya mendarat sejenak—hanya sepersekian detik—di atas tuas pengatur tekanan Si Terang Benderang, sebelum kabur tunggang langgang ke kolong meja.
+
+*G-R-N-K.*
+
+Itu bukan kode Morse. Itu bukan pesan dari alam lain. Itu adalah bunyi 'geronkk' pelan yang dihasilkan tuas regulator ketika disenggol oleh seekor pengerat panik yang tertarik oleh aroma kacang sangrai, yang kebetulan *selalu* muncul saat Pak Bejo sedang menyiapkan bahan-bahan eksotis (terutama nangka dalam resep barunya, yang aromanya sangat kuat) dan tanpa sadar membuat beberapa kacang jatuh ke lantai.
+
+Pak Bejo terdiam. Seluruh teori konspirasinya runtuh seperti menara jenga yang disenggol kucing. Lampu itu tidak punya jiwa artistik. Bu Susi hanya paranoid soal Wi-Fi. Mamat si tukang parkir mungkin sumbang, tapi tidak jahat. Dan kucing Si Belang mungkin hanya... kucing. Semua kedipan, semua redupan dramatis, semua 'pesan misterius' itu hanyalah interaksi antara tikus, kacang, dan tuas lampu.
+
+## Es Campur Pencerahan
+
+Setelah sang biang kerok berbulu berhasil diusir dengan kombinasi sapu lidi dan teriakan putus asa, dan lubang persembunyiannya ditutup dengan kaleng biskuit kosong, Pak Bejo kembali menatap resep "Puncak Kenikmatan Semesta". Di bawah cahaya Si Terang Benderang yang kini stabil, tenang, dan jujur saja, agak membosankan, ia akhirnya meracik mahakaryanya.
+
+Hasilnya? Es campur itu... lumayan. Tidak buruk, tapi jelas bukan "Puncak Kenikmatan Semesta". Mungkin lebih cocok disebut "Lereng Kecuraman Ekspektasi". Rasa bunga telangnya sedikit mendominasi, dan jeli amuba itu teksturnya agak aneh. Keesokan harinya, Pak Bejo kembali membuat es campur gula merah klasiknya. Lampu petromax menyala terang, stabil, tanpa kedipan misterius. Pelanggan senang. Pak Bejo, meski sedikit kecewa, merasa lebih ringan. Kadang, pencerahan terbesar adalah menyadari bahwa tidak semua hal butuh penjelasan rumit. Kadang, lampu petromax yang berkedip hanyalah lampu petromax yang disenggol tikus yang suka kacang.
+
+---
+**Illustration:** "A tiny, frantic mouse wearing a minuscule chef's hat accidentally bumps the pressure lever of a brightly lit, old-fashioned petromax lantern hanging in a cluttered Indonesian street food stall, causing the light to flicker dramatically. Around the stall, various absurd ingredients for es campur (like amoeba-shaped jellies and glowing blue flower extract) are visible. The stall owner, Pak Bejo, looks on with a comically horrified and confused expression, holding a notepad filled with nonsensical code like 'G-R-N-K'. In the background, a woman with tinfoil on her head glares suspiciously at a bottle of green syrup."

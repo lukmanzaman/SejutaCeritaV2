@@ -1,0 +1,46 @@
+# Dilema Digestif Tingkat Lanjut
+
+## Sebuah Pengantar Nyeri yang Tidak Diundang
+
+Budi Prakoso sedang tidak dalam kondisi terbaiknya. Bukan karena masalah finansial yang selalu membayang seperti awan mendung permanen di atas kepalanya, atau karena tetangganya baru saja membeli mesin pemotong rumput yang bunyinya mirip serangan udara skala kecil. Bukan, masalah Budi kali ini lebih personal, lebih… berdenyut. Tepat di pelipis kirinya, sebuah simfoni rasa sakit sedang menggelar konser amal tanpa izin, dengan perkusi yang terdiri dari palu godam imajiner dan senar biola yang ditarik terlalu kencang. Sakit kepala. Bukan sakit kepala biasa yang bisa diabaikan dengan mengernyitkan dahi atau menyalahkan tekanan udara. Ini adalah jenis sakit kepala Kategori Lima, yang membuat Budi curiga tengkoraknya sedang mencoba melakukan ekspansi wilayah tanpa persetujuan dari pemilik lahan.
+
+Untuk meredakan penderitaan universal ini, Budi melakukan apa yang biasa dilakukan spesiesnya ketika dihadapkan pada ketidaknyamanan fisik minor: mencari distraksi dalam bentuk makanan. Pilihannya jatuh pada sebungkus kue mochi rasa pandan yang dibelinya kemarin sore dari sebuah toko dengan nama yang membingungkan, "Kenyal Nikmat Jaya Abadi Sentosa". Mochinya sendiri tampak tidak berbahaya, bulat, hijau pucat, dan ditaburi tepung putih yang membuatnya terlihat seperti bola salju tropis yang malu-malu. Budi memasukkan satu ke mulutnya. Teksturnya, oh, teksturnya! Kenyal, sedikit lengket, dengan isian pasta kacang merah yang manisnya pas. Untuk sesaat, dentuman di kepalanya tergantikan oleh sensasi menyenangkan di lidahnya. Tapi hanya sesaat. Palu godam imajiner itu kembali beraksi, kini dengan tempo yang lebih agresif.
+
+## Farmakologi Darurat dan Konsekuensi Kenyal
+
+Menyadari bahwa mochi bukanlah solusi farmakologis yang diakui secara luas untuk sakit kepala Kategori Lima, Budi beralih ke Rencana B: aspirin. Dia bergegas ke kotak obat di kamar mandi, sebuah artefak plastik berwarna krem pudar yang berisi koleksi plester kedaluwarsa, obat batuk sirup yang sudah mengkristal, dan, untungnya, selembar aspirin yang masih utuh. Kotak itu sendiri memiliki sejarah yang lebih panjang dari beberapa peradaban kuno, diwariskan turun-temurun dari neneknya yang percaya bahwa semua penyakit bisa disembuhkan dengan minyak kayu putih dan doa.
+
+Budi menelan dua tablet aspirin putih kecil itu dengan bantuan segelas air keran yang rasanya sedikit mirip… kaporit. Dia kembali ke sofa, berharap kombinasi kimiawi dari asam asetilsalisilat dan sisa-sisa mochi pandan di sistem pencernaannya akan segera menghasilkan gencatan senjata di dalam kepalanya. Dia menunggu. Satu menit. Dua menit. Lima menit. Sakit kepalanya tidak kunjung reda, tapi sesuatu yang lain mulai terjadi. Sesuatu yang aneh.
+
+Dimulai dari ujung jarinya. Sensasi geli yang samar, seolah-olah ribuan semut mikro sedang melakukan latihan baris-berbaris di bawah kulitnya. Kemudian, sensasi itu merambat naik ke lengannya, disertai dengungan frekuensi rendah yang sepertinya berasal dari dalam tulangnya sendiri. Budi melihat sekeliling ruangan. Apakah dindingnya selalu berwarna kuning telur pucat yang sedikit… bergetar? Dan apakah suara jam dinding di dapur tiba-tiba terdengar seperti sedang menyanyikan lagu mars dalam bahasa Latin?
+
+"Ini pasti efek samping," gumam Budi pada dirinya sendiri, mencoba menenangkan logikanya yang mulai panik. Dia meraih bungkus aspirin, mencari bagian "Efek Samping" yang biasanya dicetak dengan huruf sangat kecil sehingga hanya bisa dibaca oleh elang atau orang dengan mikroskop elektron pribadi. Setelah menyipitkan mata dan menahan napas, dia berhasil menguraikan daftar standar: gangguan pencernaan, mual, reaksi alergi, pendarahan lambung (jika Anda sangat tidak beruntung atau menelannya bersama pecahan kaca). Tidak ada satu kata pun tentang dinding bergetar, jam dinding berbahasa Latin, atau sensasi semut baris-berbaris.
+
+## Investigasi Internal dan Hipotesis Absurd
+
+Pikiran Budi mulai berputar lebih cepat dari mesin cuci dalam mode pengeringan maksimal. Mungkinkah ini bukan efek samping aspirin biasa? Mungkinkah ini… kombinasi? Aspirin DAN mochi pandan? Dia mencoba mengingat-ingat komposisi mochi tersebut. Tepung ketan, gula, air, ekstrak pandan, pasta kacang merah, dan mungkin beberapa bahan pengawet yang namanya terdengar seperti karakter penjahat di film fiksi ilmiah murahan. Adakah interaksi kimiawi yang tidak terduga antara asam asetilsalisilat dan, katakanlah, *amilopektin* dari tepung ketan, yang diperkuat oleh *pigmen klorofil* dari pandan, dan dimodulasi oleh *glikosida sianogenik* dalam jumlah renik dari kacang merah (yang mungkin saja ada, siapa tahu?), lalu semuanya bereaksi secara eksplosif (secara neurologis, bukan literal, untungnya) di dalam sistemnya?
+
+Hipotesis ini, meskipun terdengar seperti sesuatu yang akan ditulis oleh seorang profesor kimia yang terlalu banyak minum kopi dan kurang tidur, terasa sangat masuk akal bagi Budi saat itu. Sensasi geli di jarinya kini terasa lebih spesifik, seolah dia bisa merasakan pergerakan molekul udara di sekitarnya. Dinding yang bergetar tampak memancarkan aura berwarna hijau limau samar. Dan jam dinding itu… ya, dia cukup yakin jam itu baru saja mengeluh tentang betapa membosankannya menghitung detik sepanjang hari.
+
+"Oke, Budi, tenang," katanya lagi, kali ini lebih keras, berharap suaranya sendiri bisa menenggelamkan paduan suara aneh di kepalanya. "Mari kita analisis secara rasional." Rasionalitas, tentu saja, adalah konsep yang relatif ketika Anda merasa bisa merasakan medan elektromagnetik dari router Wi-Fi tetangga.
+
+Dia memutuskan untuk melakukan eksperimen terkontrol. Dia mengambil satu mochi lagi (demi ilmu pengetahuan, tentu saja) dan mengunyahnya perlahan. Sensasi kenyal itu kini terasa berbeda, bukan lagi sekadar tekstur, tapi seperti… gema taktil. Seolah setiap gigitan mengirimkan gelombang kejut mini ke seluruh sistem sarafnya, yang kemudian diterjemahkan menjadi persepsi sensorik yang kacau. Warna hijau limau di dinding menjadi lebih intens. Jam dinding itu sekarang terdengar seperti sedang berdebat dengan termostat tentang suhu ruangan yang ideal.
+
+Lalu dia mencoba membayangkan menelan aspirin lagi (tanpa benar-benar melakukannya, dia tidak segila itu… belum). Seketika, sensasi geli di ujung jarinya meningkat menjadi sengatan listrik statis ringan, dan dia bersumpah bisa mendengar suara dengungan rendah dari lampu bohlam di langit-langit, seperti sedang menyanyikan lagu balada tentang kesepian filamen tungsten.
+
+## Pencerahan yang Tidak Disengaja
+
+Kesimpulannya jelas: kombinasi aspirin dan mochi pandan dari toko "Kenyal Nikmat Jaya Abadi Sentosa" telah membuka portal persepsi baru dalam otaknya. Dia sekarang adalah manusia super… jenis baru. Manusia yang bisa merasakan tekstur sebagai gema, melihat aura warna dari dinding, dan memahami keluh kesah peralatan rumah tangga. Ini adalah sebuah terobosan! Atau mungkin awal dari gangguan saraf total. Sulit dibedakan saat ini.
+
+Sibuk dengan penemuan barunya yang mengubah hidup (atau setidaknya persepsinya tentang dinding), Budi bangkit dari sofa untuk mencari pena dan kertas, berniat mendokumentasikan fenomena ini untuk generasi mendatang (atau setidaknya untuk dokternya). Namun, dalam perjalanannya melintasi ruang tamu, kakinya tersangkut kabel charger ponsel yang tergeletak sembarangan di lantai – sebuah jebakan domestik klasik.
+
+Budi tersandung dengan gaya yang tidak elegan, tangannya menggapai udara kosong, dan kepalanya terbentur cukup keras ke sandaran tangan sofa kayu yang kokoh. Ada bunyi "Geduk!" yang memuaskan, diikuti oleh serbuan bintang-bintang kecil di depan matanya.
+
+Ketika dunianya kembali fokus beberapa detik kemudian, sesuatu telah berubah. Sensasi geli di jarinya hilang. Dinding kembali menjadi kuning telur pucat yang membosankan dan statis. Jam dinding hanya berdetak monoton, tanpa sedikit pun jejak aksen Latin. Dan yang paling penting, sakit kepalanya… lenyap. Benar-benar hilang, seolah tidak pernah ada.
+
+Budi duduk tertegun di lantai, menggosok kepalanya yang sekarang sakit karena alasan yang jauh lebih konvensional. Dia melihat ke arah sisa mochi di meja, lalu ke lembaran aspirin yang tergeletak di sebelahnya. Apakah semua tadi hanya… imajinasi? Apakah kombinasi kurang tidur, sakit kepala parah, dan sugesti liar telah menciptakan ilusi persepsi super? Ataukah benturan kepalanya tadi telah secara tidak sengaja 'mereset' sistem sarafnya, menutup portal aneh yang dibuka oleh aspirin dan mochi?
+
+Dia mungkin tidak akan pernah tahu pasti. Tapi satu hal yang jelas: sakit kepalanya hilang. Dan untuk saat ini, itu sudah cukup. Dia memutuskan untuk tidak makan mochi dan aspirin secara bersamaan lagi dalam waktu dekat. Mungkin lain kali dia akan mencoba parasetamol dengan onde-onde. Siapa tahu efeknya apa?
+
+---
+**Illustration:** "A man named Budi sitting on a couch looking bewildered, his fingers tingling with visible tiny static sparks. Around him, the bland yellow wall seems to vibrate subtly with a faint lime green aura. A wall clock in the background has a tiny speech bubble with Latin-esque gibberish. On the coffee table sits a half-eaten green mochi and an aspirin packet. The overall style should be quirky and slightly cartoonish, capturing mundane reality infused with absurdity."

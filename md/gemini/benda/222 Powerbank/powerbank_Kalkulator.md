@@ -1,0 +1,86 @@
+# Misteri Elektronik Warisan Simbah Digital
+
+Pak Bonar, seorang pria paruh baya yang hidupnya diatur oleh ketelitian spreadsheet dan aroma kopi tubruk pagi hari, menemukan dirinya dalam pusaran kekacauan setelah membeli dua barang elektronik dari lapak loak daring yang reputasinya agak… eksentrik. Sebuah powerbank bermerek "Kilat Langgeng" dan sebuah kalkulator model lama dengan tombol-tombol yang sudah agak pudar bertuliskan "Hitung Mundur Takdir". Keduanya dijanjikan berfungsi prima, meskipun dengan catatan kaki sepanjang tiga paragraf yang ditulis dalam font Wingdings. Tanpa disadari, kedua benda ini akan menyeret Pak Bonar ke dalam petualangan paling tidak masuk akal di Kota Remang-Remang Digital, sebuah kota yang terkenal dengan inovasi teknologi sekaligus keanehan warganya yang sudah dianggap lumrah.
+
+## Bab Satu: Perkenalan dengan Artefak Aneh
+
+Pak Bonar adalah tipe orang yang percaya pada efisiensi di atas segalanya. Jadwal hariannya tercetak rapi, dilaminating, dan ditempel di pintu kulkas. Menu makan siangnya dirotasi berdasarkan kandungan gizi dan harga pasar terbaru. Jadi, ketika ponsel pintarnya—sebuah gawai canggih yang ia gunakan 90% untuk aplikasi kalkulator bawaan dan 10% untuk menelepon istrinya saat jam makan siang—mulai menunjukkan tanda-tanda baterai lemah di tengah perhitungan krusial rasio keuntungan kuartalan Koperasi Simpan Pinjam "Maju Mundur Bersama", kepanikan tingkat rendah mulai merayapinya.
+
+Solusinya jelas: powerbank. Tapi Pak Bonar bukan tipe orang yang membeli barang tanpa riset mendalam. Sayangnya, risetnya kali ini membawanya ke sudut tergelap internet lokal, sebuah forum bernama "Pecinta Elektronik Absurd & Agak Berfungsi". Di sanalah ia menemukan iklan Powerbank "Kilat Langgeng" dengan harga yang mencurigakan murah. Penjualnya, dengan nama pengguna "Simbah_Digital69", mengklaim powerbank ini tidak hanya mengisi daya ponsel, tapi juga "mengisi ulang semangat yang terkuras oleh rapat Senin pagi". Deskripsi ini, bagi orang normal, adalah tanda bahaya. Bagi Pak Bonar, yang logikanya kadang berjalan di jalur alternatif, itu terdengar seperti fitur efisiensi tambahan.
+
+Di lapak yang sama, matanya tertumbuk pada Kalkulator "Hitung Mundur Takdir". Bentuknya klasik, mengingatkannya pada masa kuliah jurusan akuntansi dulu, sebelum akuntansi menjadi sekompleks sekarang dengan adanya *cloud computing* dan pajak *influencer*. Penjual mengklaim kalkulator ini "akurat hingga desimal ke-takhinggaan, terutama dalam menghitung kemungkinan nasib apes seseorang". Lagi-lagi, Pak Bonar, dengan interpretasi uniknya, menganggap ini sebagai metafora untuk akurasi tinggi. Ia pun membeli keduanya dengan metode pembayaran transfer antar-dimensi (atau setidaknya begitulah deskripsi metode pembayarannya, yang ternyata hanya transfer bank biasa dengan biaya admin yang anehnya ganjil: Rp 6.666,-).
+
+Barang tiba esok harinya, diantar oleh kurir yang mengenakan helm astronot dan mengendarai sepeda ontel. Paketnya dibungkus kertas koran bekas berisi berita tentang "Invasi Semut Rangrang Berpola Batik di Kecamatan Sebelah". Tidak ada yang aneh, pikir Pak Bonar. Ini Kota Remang-Remang Digital, hal seperti ini dianggap normal.
+
+## Bab Dua: Eksperimen Awal dan Efek Samping Ganjil
+
+Malam itu, listrik di kompleks perumahan Pak Bonar padam. Kesempatan sempurna untuk menguji Powerbank "Kilat Langgeng". Ia menyambungkannya ke ponselnya yang sekarat. Layar ponsel menyala terang, indikator baterai melonjak dari 3% ke 100% dalam waktu kurang dari sepuluh detik. "Luar biasa efisien!" gumam Pak Bonar puas. Namun, ia merasa ada yang aneh. Ruangan terasa sedikit lebih… suram? Bukan hanya karena listrik padam, tapi ada semacam kehampaan emosional yang halus. Di luar jendela, ia melihat Pak RT yang biasanya ceria sedang duduk termenung di pos ronda, memandangi sendal jepitnya dengan tatapan kosong. Mungkin hanya kebetulan, pikir Pak Bonar.
+
+Keesokan paginya, Pak Bonar mencoba Kalkulator "Hitung Mundur Takdir" untuk menghitung anggaran belanja bulanan. Ia memasukkan angka-angka: biaya listrik, air, internet, cicilan motor bebek modifikasi, iuran keamanan kompleks yang entah kenapa selalu naik setiap ada gerhana bulan. Ketika ia menekan tombol '=', layar LCD kalkulator tidak menampilkan angka. Alih-alih, muncul tulisan berkedip: `Probabilitas Hujan Bakso: 37.8%`.
+
+Pak Bonar mengerutkan kening. Ia membersihkan layar dengan ujung kemejanya, mengira ada debu atau gangguan digital. Ia mencoba lagi, kali ini perhitungan sederhana: 2 + 2. Hasilnya: `Waspada Cicak Jatuh Tepat di Cangkir Kopi Anda Pukul 09:13`. Pak Bonar melirik jam dinding. Pukul 09:10. Ia menatap langit-langit dengan waspada. Tepat pukul 09:13, seekor cicak kehilangan cengkeramannya dan terjun bebas, mendarat dengan bunyi 'plop' yang menyedihkan tepat di cangkir kopi tubruknya yang baru setengah diminum.
+
+"Hmm," gumam Pak Bonar, lebih tertarik pada akurasi prediksi daripada kehilangan kopinya. "Fitur yang tidak terdokumentasi dengan baik." Ia memutuskan untuk tetap menggunakan kalkulator itu, menganggapnya sebagai tantangan baru dalam manajemen risiko sehari-hari.
+
+Sementara itu, Powerbank "Kilat Langgeng" mulai menunjukkan efek samping yang lebih jelas. Setiap kali Pak Bonar menggunakannya, ia merasa segar bugar, penuh ide cemerlang (seperti ide menyusun ulang koleksi perangkonya berdasarkan warna gradasi senja). Namun, orang-orang di sekitarnya tampak kehilangan antusiasme. Istrinya, Bu Retno, yang biasanya bersemangat mengikuti kelas Zumba Aerobik Merah Delima, tiba-tiba memutuskan untuk tidur siang sepanjang hari. Kucing peliharaan mereka, Si Belang, yang biasanya aktif mengejar bayangannya sendiri, kini hanya tergeletak lesu di atas tumpukan koran bekas, menatap dinding dengan pandangan filosofis yang dalam.
+
+Pak Bonar mulai curiga ada hubungan antara powerbank dan kelesuan massal lokal ini. Ia mencoba mengisi daya ponselnya di kantor. Seketika, rekan kerjanya yang paling cerewet, Mas Bambang, terdiam di tengah gosip panas tentang perselingkuhan antar departemen, lalu mulai merapikan meja kerjanya dengan gerakan lambat dan monoton. Atmosfer kantor yang biasanya riuh rendah berubah menjadi hening seperti perpustakaan kuil kuno.
+
+## Bab Tiga: Munculnya Kolektor Eksentrik
+
+Kabar tentang perangkat elektronik aneh milik Pak Bonar entah bagaimana sampai ke telinga Bu Lilik, seorang janda kaya raya yang tinggal di penthouse sebuah gedung pencakar langit berbentuk nanas raksasa di pusat Kota Remang-Remang Digital. Bu Lilik bukan sekadar kolektor barang antik; ia adalah kolektor *anomali teknologi*. Koleksinya meliputi pemanggang roti yang bisa memanggang wajah politisi terkenal di permukaan roti tawar, mesin faks yang hanya bisa mengirim pesan ke masa lalu (tapi hanya ke hari Selasa ketiga setiap bulan ganjil), dan sebuah modem dial-up yang menghasilkan musik jazz setiap kali terhubung ke internet.
+
+Bu Lilik mendengar desas-desus tentang powerbank yang menyerap 'semangat' dan kalkulator yang meramal nasib apes dari jaringan informan bawah tanahnya (yang sebagian besar terdiri dari tukang servis elektronik independen dan penjual pulsa pinggir jalan). Ia sangat tertarik. Menurut teorinya yang belum teruji, kedua perangkat itu adalah kunci untuk memahami "Fluktuasi Pasar Emosi Kota", sebuah konsep yang ia yakini dapat digunakan untuk memprediksi harga saham perusahaan-perusahaan teknologi lokal yang seringkali naik turun tanpa alasan logis.
+
+Suatu sore, ketika Pak Bonar sedang mencoba menghitung probabilitas diskon besar-besaran di toko bangunan langganannya menggunakan Kalkulator "Hitung Mundur Takdir" (hasilnya: `Kemungkinan Cat Tembok Warna Telur Asin Turun Harga: 82%, Tapi Stok Habis`), sebuah limosin berwarna ungu metalik berhenti tepat di depan rumahnya yang sederhana. Pintu terbuka, dan keluarlah Bu Lilik, mengenakan gaun malam berbahan beludru hijau lumut meskipun saat itu baru pukul tiga sore, lengkap dengan kacamata hitam bertabur berlian imitasi dan seekor burung beo di bahunya yang terus menerus mengulang kata "Profit! Profit!".
+
+"Selamat sore, Tuan Bonar," sapa Bu Lilik dengan suara serak yang mengingatkan Pak Bonar pada suara knalpot bocor. "Saya Lilik Setyowati Adiningrum van der Wijk III. Tapi Anda boleh panggil saya Bu Lilik. Saya dengar Anda memiliki beberapa… *artefak* menarik?"
+
+Pak Bonar, yang sedikit terintimidasi oleh aura kemewahan absurd Bu Lilik (dan burung beonya), hanya bisa mengangguk kaku.
+
+"Saya adalah seorang kolektor," lanjut Bu Lilik, matanya yang tersembunyi di balik kacamata hitam seolah memindai Pak Bonar dari ujung rambut sampai ujung kaki. "Dan saya sangat, *sangat* tertarik dengan powerbank dan kalkulator Anda. Saya bersedia membayar mahal." Ia menyebutkan angka yang membuat Pak Bonar hampir tersedak ludahnya sendiri. Angka itu cukup untuk melunasi cicilan motor bebeknya, membeli langganan kopi tubruk premium selama setahun, dan bahkan mungkin cukup untuk membeli mesin laminating baru.
+
+Namun, ada sesuatu dalam diri Pak Bonar yang menolak. Mungkin karena ia mulai terbiasa dengan keanehan kedua perangkat itu. Mungkin karena ia diam-diam menikmati sensasi mengetahui kapan cicak akan jatuh ke kopinya. Atau mungkin hanya karena ia tidak suka cara burung beo itu menatapnya.
+
+"Maaf, Bu Lilik," kata Pak Bonar, mencoba terdengar sopan. "Tapi barang-barang ini tidak untuk dijual. Ini… warisan dari Simbah Digital." Ia mengarang alasan itu di tempat.
+
+Bu Lilik tersenyum tipis, senyum yang tidak mencapai matanya (yang tersembunyi). "Begitu rupanya. Baiklah, Tuan Bonar. Tapi ketahuilah, saya selalu mendapatkan apa yang saya inginkan. Selalu." Burung beo di bahunya berkaok, "Selalu! Profit!" sebelum Bu Lilik berbalik, masuk kembali ke limosin ungunya, dan menghilang secepat kedatangannya, meninggalkan Pak Bonar dengan perasaan tidak enak dan aroma parfum mahal yang berlebihan.
+
+## Bab Empat: Eskalasi Kekacauan dan Perhitungan Tak Terduga
+
+Sejak kunjungan Bu Lilik, hidup Pak Bonar menjadi semakin aneh. Ia mulai merasa diawasi. Kadang ia melihat drone kecil berbentuk capung melayang di luar jendela kantornya. Pernah juga ia menemukan brosur penawaran "Paket Liburan Mewah ke Pulau Tak Berpenghuni (Syarat & Ketentuan Berlaku: Wajib Menyerahkan Artefak Elektronik Aneh)" terselip di bawah pintu rumahnya.
+
+Di sisi lain, ia semakin bergantung pada kedua perangkatnya. Powerbank "Kilat Langgeng" menjadi penyelamatnya di hari-hari ketika motivasinya untuk menghadapi tumpukan laporan pajak mendekati nol. Ia hanya perlu mengisi daya ponselnya sebentar, dan tiba-tiba ia merasa sekuat Herkules versi akuntan, siap menaklukkan kolom-kolom angka. Tentu saja, ini berarti kucingnya, Si Belang, kini menghabiskan sebagian besar waktunya dalam keadaan semi-koma di bawah sofa.
+
+Kalkulator "Hitung Mundur Takdir" pun menjadi semacam oracle pribadi. Pak Bonar mulai menggunakannya untuk hal-hal kecil: `Probabilitas Menemukan Parkir Kosong di Pasar: 12.5%`, `Peluang Hujan Lokal Tepat Saat Jemuran Diangkat: 68.9%`, `Kemungkinan Tukang Bakso Lewat Saat Lapar Berat: 91.2% (Sabar 5 Menit)`. Prediksinya selalu akurat, meskipun kadang disajikan dengan gaya bahasa yang dramatis (`Angka Keberuntungan Hari Ini: 7, Kecuali Jika Anda Berencana Membeli Lotere`).
+
+Suatu hari, saat mencoba menghitung potensi bonus akhir tahunnya, kalkulator itu menampilkan pesan yang berbeda: `Peringatan: Konvergensi Energetik Tak Stabil Terdeteksi. Aktivasi Simultan Berisiko Menyebabkan Singularitas Kaus Kaki`. Pak Bonar mengernyit. Singularitas Kaus Kaki? Apa maksudnya? Ia mencoba memasukkan angka lain, tapi kalkulator itu hanya menampilkan pesan yang sama berulang kali.
+
+Sementara itu, Bu Lilik tidak menyerah. Ia mulai menggunakan taktik yang lebih halus. Ia mengirimkan keranjang buah impor yang eksotis (termasuk buah naga yang bisa menyala dalam gelap), menawarkan keanggotaan gratis di klub golf eksklusif (Pak Bonar bahkan tidak tahu cara memegang stik golf), dan bahkan mencoba menyuap Si Belang dengan ikan salmon Norwegia kualitas premium (Si Belang hanya menatap ikan itu dengan pandangan kosong sebelum kembali tidur).
+
+Puncaknya terjadi saat Festival Diskon Emosi Tahunan Kota Remang-Remang Digital. Ini adalah acara aneh di mana toko-toko memberikan diskon berdasarkan "tingkat emosi positif" kolektif warga kota, yang diukur oleh sensor-sensor rahasia yang dipasang di tiang lampu dan pot bunga publik. Semakin bahagia warga, semakin besar diskonnya. Bu Lilik melihat ini sebagai kesempatan emas. Ia berencana menggunakan powerbank Pak Bonar untuk menyerap semua 'semangat' negatif di sekitar pusat perbelanjaan utama, menciptakan lonjakan kebahagiaan artifisial, sehingga ia bisa memborong barang-barang mewah dengan diskon 99%.
+
+Ia mengirim anak buahnya—dua pria berbadan tegap yang mengenakan setelan jas terlalu ketat dan kacamata hitam di malam hari—untuk "meminjam" perangkat Pak Bonar. Pak Bonar, yang saat itu sedang mengisi daya ponselnya sambil menghitung probabilitas `Apakah Saya Akan Menang Undian Berhadiah Rice Cooker di Acara Kantor?` (Hasil: `Peluang Kurang Dari Ditemukan Atlantis di Selokan Depan Rumah`), terkejut saat dua pria itu tiba-tiba muncul di ruang tamunya (rupanya mereka ahli dalam membuka kunci jendela).
+
+Terjadi kejar-kejaran singkat yang absurd di dalam rumah Pak Bonar yang sempit. Pak Bonar, yang tenaganya sedang di puncak berkat efek "Kilat Langgeng", berhasil mengelak dengan lincah, menggunakan perabotan rumah tangga sebagai rintangan. Di tengah kekacauan itu, ia tak sengaja menjatuhkan Kalkulator "Hitung Mundur Takdir". Kalkulator itu mendarat di atas Powerbank "Kilat Langgeng" yang masih tersambung ke ponsel.
+
+Layar kalkulator berkedip liar. Angka-angka acak muncul dan menghilang. Lalu, muncul pesan terakhir: `SINGULARITAS KAUS KAKI DIMULAI. SELAMAT MENIKMATI KESERASIAN`.
+
+## Bab Lima: Resolusi yang Merapikan
+
+Seketika, cahaya putih menyilaukan memancar dari kedua perangkat itu. Pak Bonar dan kedua anak buah Bu Lilik terlempar ke belakang. Ketika cahaya mereda, tidak ada ledakan dahsyat atau portal antar-dimensi yang terbuka. Yang terjadi jauh lebih aneh dan… rapi.
+
+Di seluruh Kota Remang-Remang Digital, sesuatu yang fundamental telah berubah. Setiap kaus kaki yang ada—di laci, di jemuran, yang sedang dipakai, yang hilang sebelah di bawah kasur—secara ajaib menemukan pasangannya. Tidak ada lagi misteri kaus kaki hilang. Setiap pasang kaus kaki di kota itu kini serasi sempurna, baik warna, motif, maupun tingkat kelonggaran karetnya.
+
+Kekacauan Festival Diskon Emosi seketika terhenti. Orang-orang berhenti berburu diskon, terpaku pada kaki mereka sendiri, takjub oleh keserasian kaus kaki yang tiba-tiba mereka alami. Para pedagang bingung. Sensor emosi kota menunjukkan tingkat kepuasan dan keteraturan yang belum pernah terjadi sebelumnya, namun bukan karena kebahagiaan, melainkan karena kelegaan kolektif atas masalah sepele yang terpecahkan secara ajaib.
+
+Kedua anak buah Bu Lilik menatap kaus kaki mereka yang kini serasi (satu bergambar flamingo, satu lagi polkadot), lalu saling pandang, mengangkat bahu, dan berjalan keluar dari rumah Pak Bonar tanpa sepatah kata pun. Misi mereka terasa tidak relevan lagi di hadapan keajaiban tekstil ini.
+
+Bu Lilik, yang memantau dari limosinnya, menggeram frustrasi. Rencananya gagal total. Pasar Emosi menjadi stabil secara aneh, didominasi oleh perasaan "lega karena kaus kaki serasi". Tidak ada diskon besar untuknya hari ini. Burung beonya hanya bisa berkata, "Rapi! Rapi!"
+
+Pak Bonar memeriksa kedua perangkatnya. Powerbank "Kilat Langgeng" tampak normal, meskipun sedikit lebih hangat dari biasanya. Kalkulator "Hitung Mundur Takdir" layarnya kini kosong, kecuali satu ikon kecil berbentuk kaus kaki di sudut kanan atas. Sepertinya potensinya untuk meramal nasib apes atau menyebabkan singularitas tekstil telah habis. Ia mencoba menghitung 2 + 2 lagi. Hasilnya: 4. Kalkulator itu kembali normal, membosankan, dan efisien. Powerbank itu juga, saat dicoba lagi, hanya mengisi daya ponsel dengan kecepatan biasa, tanpa efek samping emosional.
+
+Kota Remang-Remang Digital kini menjadi tempat yang sedikit lebih teratur, setidaknya dalam urusan kaus kaki. Pak Bonar kembali ke kehidupannya yang terstruktur, meskipun kini ia selalu memastikan kaus kakinya serasi sebelum keluar rumah. Ia menyimpan powerbank dan kalkulator itu di laci meja kerjanya, sebagai kenang-kenangan akan petualangan paling absurd dalam hidupnya. Kadang, saat lembur menghitung pajak, ia melirik kedua benda itu dan tersenyum tipis, bertanya-tanya apakah "Simbah_Digital69" punya barang aneh lainnya yang sedang diskon.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Pak Bonar, looking bewildered in his messy living room. Two tough guys in tight suits are staring down at their own feet in amazement, noticing their previously mismatched socks (one flamingo pattern, one polka dot) are now perfectly matching pairs. On a coffee table nearby, a vintage calculator screen displays a tiny sock icon, and a powerbank glows faintly next to it. Outside the window, the city skyline has a subtle, unnaturally orderly vibe."

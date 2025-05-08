@@ -1,0 +1,46 @@
+# Pertumbuhan Malam Penghilang Kegelisahan
+
+## Sebuah Benih Harapan dan Lampu Jamur Aneh
+
+Barnaby Buttercup menatap bungkusan kertas cokelat kusut di tangannya dengan campuran antara harapan putus asa dan kecurigaan mendalam. Di dalamnya terdapat segenggam benih kecil berwarna ungu kusam, yang menurut wanita penjual di toko tanaman "Hijau Remang"—sebuah tempat yang lebih mirip sarang penyihir pensiunan daripada pusat hortikultura—adalah kunci menuju tidur nyenyak tanpa gangguan. Wanita itu, dengan kacamata setebal dasar botol limun dan senyum yang menyiratkan pengetahuan rahasia tentang pajak penghasilan universal, menyebutnya "Benih Lelap Abadi". Barnaby, yang siklus tidurnya lebih mirip grafik pasar saham yang sedang kolaps dan sering dihantui mimpi buruk tentang peralatan makan yang mengancam, merasa tak punya pilihan selain mencoba. Toh, apa ruginya? Paling banter benih itu tidak tumbuh. Paling buruk, mungkin tumbuh menjadi sesuatu yang memakan kaus kakinya.
+
+Setibanya di apartemennya yang sempit, tempat debu tampak berkembang biak lebih cepat daripada kelinci di musim semi, Barnaby menanam benih itu di satu-satunya pot yang tersisa—sebuah wadah keramik bergambar kucing tersenyum sinis. Dia meletakkan pot itu di meja samping tempat tidurnya, tepat di sebelah satu-satunya sumber cahaya malamnya: sebuah lampu tidur berbentuk jamur. Bukan jamur biasa, tentu saja. Ini adalah jamur dengan topi berwarna oranye menyala dan bintik-bintik hijau neon yang berdenyut pelan, sebuah artefak dari era psikedelik yang ia temukan di pasar loak dan dibeli karena, yah, tampak serasi dengan gordennya yang bermotif llama bermain terompet. Lampu itu mengeluarkan cahaya yang aneh, seolah-olah mencoba menghipnotis siapa saja yang menatapnya terlalu lama.
+
+Barnaby menyirami benih itu dengan air keran yang rasanya sedikit seperti kesedihan dan harapan yang terlupakan, lalu mematikan lampu utama. Cahaya jamur neon mulai berdenyut, menerangi pot kucing sinis dan benih misterius di dalamnya. "Baiklah, Benih Lelap Abadi," gumam Barnaby pada pot itu, "tunjukkan apa yang kau bisa. Kalau kau berhasil membuatku tidur tanpa mimpi dikejar sendok garpu, aku akan memberimu pupuk terbaik yang bisa dibeli dengan anggaran terbatas."
+
+## Keajaiban atau Kegilaan Pagi Hari
+
+Keesokan paginya, sesuatu yang luar biasa terjadi. Atau mungkin mengerikan, Barnaby belum yakin. Pertama, dia bangun merasa segar. Benar-benar segar. Bukan jenis segar palsu setelah minum tiga cangkir kopi pekat, tapi segar seperti baru saja tidur selama seratus tahun di awan kapas paling lembut di alam semesta. Tidak ada ingatan tentang sendok, garpu, atau peralatan dapur lainnya yang mengejarnya. Ini saja sudah merupakan keajaiban kecil.
+
+Namun, keajaiban yang lebih besar—atau lebih aneh—menunggu di pot kucing sinis. Benih ungu kusam itu telah bertunas. Bukan sekadar tunas kecil yang pemalu, tapi tanaman setinggi sepuluh sentimeter dengan daun-daun yang bentuknya persis seperti kelopak mata manusia yang sedang terkantuk-kantuk. Dan yang lebih aneh lagi, batang tanaman itu mengeluarkan cahaya lembut, berdenyut selaras dengan lampu jamur neon di sebelahnya. Seolah-olah keduanya sedang melakukan percakapan rahasia dalam bahasa cahaya berkedip.
+
+"Ini... cepat," gumam Barnaby, mengucek matanya. Dia tidak ingat pernah membaca instruksi penanaman yang menyebutkan pertumbuhan instan atau fitur bioluminesensi. Mungkin dia melewatkan bagian itu.
+
+Hari-hari berikutnya mengikuti pola yang sama. Tidur Barnaby luar biasa nyenyak. Mimpi buruknya lenyap, digantikan oleh kehampaan damai yang menenangkan. Namun, setiap pagi, di sekitar pot tanaman yang sekarang tumbuh semakin subur dengan daun-daun kelopak mata yang tampak semakin mengantuk, ia menemukan benda-benda aneh. Suatu pagi, sebuah kancing jas hujan berwarna krem. Hari berikutnya, secarik struk belanjaan untuk acar mentimun dan tiga jenis keju berbeda (Barnaby benci acar dan alergi laktosa). Lalu, sebuah peniti berkarat. Dan puncaknya, pada hari kelima, sebuah kaos kaki wol tebal berwarna magenta dengan pola bebek terbang—jelas bukan miliknya, karena Barnaby hanya memakai kaos kaki hitam polos sebagai bentuk protes diam terhadap keceriaan dunia.
+
+Barnaby, sebagai narator dari kehidupannya sendiri yang semakin absurd, mulai merangkai teori. Mungkinkah tanaman ini, dalam kemurahan hatinya yang misterius, tidak hanya memberinya tidur nyenyak tetapi juga hadiah kecil setiap pagi? Semacam program loyalitas hortikultura? Atau mungkinkah lampu jamur itu adalah portal mini ke dimensi barang hilang? "Atau," pikirnya dengan sedikit ngeri, "mungkin aku sendiri yang berjalan sambil tidur dan melakukan barter aneh di lorong apartemen?" Dia mencoba mengingat apakah dia pernah memiliki dorongan tak terkendali untuk menukar kancing dengan kaos kaki bebek di tengah malam. Sejauh ini, ingatannya kosong.
+
+Dia memutuskan untuk melakukan investigasi. Malam itu, dia menyiapkan termos kopi super pekat dan buku catatan, bertekad untuk begadang dan mengamati duo tanaman-lampu yang mencurigakan itu. Namun, begitu dia duduk di tepi tempat tidur, cahaya lembut dari daun kelopak mata dan denyutan hipnotis lampu jamur mulai bekerja. Kelopak matanya sendiri terasa berat seperti ditindih batu bata miniatur. Pikirannya menjadi kabur. Kalimat terakhir yang berhasil ia tulis di buku catatannya sebelum terlelap adalah: "Tanaman... lampu... berkonspirasi... butuh... biskuit..."
+
+## Tetangga, Teori, dan Kebenaran Tanaman
+
+Pencerahan datang bukan dari pengamatan malam yang gagal, melainkan dari pertemuan canggung di lift apartemen keesokan paginya. Barnaby berpapasan dengan Pak Ferdinand Pingle dari lantai atas, seorang pensiunan petugas arsip dengan kumis yang selalu tampak terkejut dan reputasi sebagai pejalan tidur paling produktif di gedung itu. Pak Pingle tampak lebih lelah dari biasanya.
+
+"Selamat pagi, Buttercup," sapa Pak Pingle dengan suara serak. "Malam yang aneh. Aku bermimpi kehilangan semua kaos kaki kiriku. Bangun-bangun, rasanya begitu nyata."
+
+Barnaby menelan ludah. Kaos kaki magenta berpola bebek tiba-tiba terasa sangat signifikan. "Kaos kaki... kiri, Pak Pingle?"
+
+"Ya! Yang paling aneh, kan? Selalu yang kiri. Dan pagi ini, coba tebak? Kaos kaki magenta kesayanganku yang berpola bebek hilang sebelah! Pasti si kucing sialan dari lantai tiga yang menyelinap masuk lagi," gerutu Pak Pingle sambil menggaruk kepalanya yang botak sebagian.
+
+Sebuah bola lampu imajiner—mungkin berbentuk jamur neon—meledak di atas kepala Barnaby. Benih. Lampu tidur. Tidur nyenyak. Barang aneh. Tetangga yang berjalan sambil tidur. Semuanya mulai terhubung dalam logika absurd yang hanya masuk akal di alam semesta kecil apartemennya.
+
+Setelah riset panik di perpustakaan lokal (yang secara mengejutkan memiliki bagian "Botani Bioluminesen Eksotis dan Fenomena Tidur Paranormal"), Barnaby menemukan jawabannya. Benih itu adalah *Noctua Somnia*, spesies langka yang bersimbiosis dengan sumber cahaya tertentu—khususnya, spektrum cahaya yang dipancarkan oleh lampu jamur psikedelik murahan. Tanaman ini menciptakan 'medan ketenangan' yang tidak hanya membantu pemiliknya tidur tetapi juga 'menenangkan' aktivitas otak berlebih di sekitarnya, seperti kebiasaan berjalan sambil tidur Pak Pingle. Efek sampingnya? Tanaman itu 'memanen' energi mental sisa dan secara acak memanifestasikannya sebagai objek fisik kecil—barang-barang yang paling sering dipikirkan atau hilang oleh 'subjek' yang ditenangkan. Lampu jamur bertindak sebagai penguat sinyal, memperluas jangkauan medan ketenangan hingga ke apartemen Pak Pingle.
+
+Jadi, tanaman itu tidak jahat. Lampu itu tidak berkonspirasi. Mereka hanya melakukan tugas biologis-elektrikal mereka yang sangat, sangat aneh. Barnaby tidak memakan kaus kaki dalam tidurnya. Dia hanya penerima manfaat tidur nyenyak dan, secara tidak sengaja, kolektor barang hilang milik tetangganya.
+
+Malam itu, Barnaby menatap tanaman kelopak mata dan lampu jamur dengan pemahaman baru. Dia tidak bisa membuangnya; tidur nyenyak terlalu berharga. Sebagai gantinya, dia meletakkan sebuah permen mint di sebelah pot. "Ini," katanya pada tanaman itu. "Ambil ini saja. Jangan kaos kaki lagi. Pak Pingle butuh kaos kakinya."
+
+Ajaibnya, keesokan paginya, tidak ada barang aneh yang muncul. Hanya sebuah permen mint lain, tergeletak rapi di sebelah permen mint yang dia tinggalkan. Rupanya, tanaman itu bisa diajak bernegosiasi. Atau mungkin hanya menyukai permen mint. Barnaby tidak yakin, dan sejujurnya, dia tidak terlalu peduli. Selama dia bisa tidur dan Pak Pingle bisa menjaga kaos kakinya tetap berpasangan, biarlah keanehan ini terus berlanjut. Dia bahkan mulai mempertimbangkan untuk memasang tarif 'layanan penjagaan mimpi' kepada Pak Pingle. Mungkin dalam bentuk pasokan permen mint seumur hidup.
+
+---
+**Illustration:** "A whimsical bedroom scene at dawn. A man (Barnaby) stares in confusion at a small, potted plant with leaves shaped like sleepy eyelids glowing softly next to a bizarre, brightly colored psychedelic mushroom lamp. On the floor beside the pot are random small objects: a single brightly colored sock with ducks, a button, and a crumpled grocery receipt. The man looks utterly bewildered but also slightly relieved. The pot has a ceramic cat face that looks smug."

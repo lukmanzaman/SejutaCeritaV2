@@ -1,0 +1,69 @@
+# Ode Untuk Otot Betis dan Optimalisasi Unggas
+
+## Warisan yang Sedikit Berdebu dan Berbau Amonia
+
+Barnaby Buttercup bukanlah tipe pria yang akan Anda tunjuk di kerumunan dan berkata, "Nah, itu dia orang yang akan mengubah dunia dengan ritme goyangan pinggulnya." Sejujurnya, Anda mungkin tidak akan menunjuknya sama sekali. Barnaby adalah jenis eksistensi yang cenderung berbaur dengan pola wallpaper atau, pada hari yang sangat tidak bersemangat, dengan tumpukan cucian kotor yang menunggu giliran entah kapan. Hidupnya berjalan dalam serangkaian penundaan kecil yang elegan dan keputusan setengah matang, seperti lukisan cat air yang dibiarkan kehujanan.
+
+Kemudian datanglah surat dari pengacara. Pamannya, Profesor Alistair Finch – seorang pria yang dedikasi ilmiahnya hanya dilampaui oleh kecenderungannya untuk menamai eksperimennya dengan kombinasi huruf dan angka yang terdengar seperti kode peluncuran rudal yang salah ketik – telah berpulang ke laboratorium abadi di langit (atau, tergantung pada keyakinan akhir hayatnya tentang termodinamika jiwa, mungkin hanya menjadi kompos). Warisannya untuk Barnaby? Bukan kekayaan tersembunyi atau formula rahasia kebahagiaan abadi. Bukan. Barnaby mewarisi sebuah kursi goyang.
+
+Kursi goyang ini, harus diakui, memiliki karakter. Bukan karakter yang baik, tentu saja. Lebih seperti karakter figuran dalam drama murahan tentang rayap dan pernis yang mengelupas. Kayunya berwarna cokelat kusam yang mengingatkan pada teh yang sudah terlalu lama didiamkan, dan mengeluarkan bunyi derit protes setiap kali disentuh, seolah-olah memiliki opini kuat tentang invasi ruang pribadi. Bersama kursi itu, datang pula sekarung pelet makanan ternak. Karung itu, terbuat dari bahan goni kasar yang bisa mengelupaskan kulit badak, memiliki label tulisan tangan Profesor Finch: "Proyek Chimera - Fase 7G (Kemungkinan Berbahaya Jika Terhirup Saat Bulan Purnama Atau Selasa Sore)". Di baliknya, catatan kecil tertempel: "Kunci optimalisasi bioritme terletak pada harmoni kinetik-nutrisi. Goyang dengan benar, Nak. Goyang dengan benar."
+
+Barnaby, yang pemahamannya tentang "harmoni kinetik-nutrisi" setara dengan pemahaman seekor lemming tentang pasar saham, hanya mengangkat bahu. Kursi goyang itu diseret ke sudut ruangan yang paling gelap dan terlupakan, tempat berkumpulnya debu dan ambisi yang hilang. Karung pelet dijebloskan ke dalam gudang, bergabung dengan koleksi barang-barang lain yang mungkin-berguna-suatu-hari-nanti, seperti pemanggang roti yang hanya bisa memanggang satu sisi dan ensiklopedia tahun 1987 tentang jamur yang bisa dimakan (yang ternyata sebagian besar tidak bisa dimakan).
+
+## Keputusasaan, Deadline, dan Aroma Jerami Vanila
+
+Waktu, seperti kebiasaannya, terus berjalan tanpa mempedulikan jadwal Barnaby yang semakin kacau. Sebuah deadline pekerjaan – sesuatu yang melibatkan spreadsheet, grafik pai yang membingungkan, dan kemungkinan besar, nasib peradaban Barat seperti yang kita kenal – membayangi seperti awan mendung yang membawa hujan asam dan auditor pajak. Kepanikan mulai merayap masuk, dingin dan lengket seperti jeli kadaluwarsa. Barnaby butuh keajaiban. Atau setidaknya, secangkir kopi yang sangat, sangat kuat.
+
+Saat itulah, di tengah keputusasaan mencari solusi cepat (selain benar-benar mengerjakan pekerjaannya), ingatannya melayang pada warisan aneh pamannya. "Harmoni kinetik-nutrisi... optimalisasi bioritme..." Mungkin Paman Alistair, di antara kegilaannya menciptakan kalkun yang bisa bermain catur (Fase 4B, gagal total) atau sapi yang susunya berasa seperti limun (Fase 6C, sukses secara teknis tapi tidak populer), secara tidak sengaja menemukan kunci efisiensi manusia?
+
+Dengan semangat penjelajah yang menemukan benua baru (atau setidaknya kupon diskon yang belum kedaluwarsa), Barnaby menyeret kursi goyang reyot itu ke tengah ruangan. Karung pelet Fase 7G yang berdebu dibukanya dengan hati-hati. Aroma aneh langsung menyeruak, kombinasi yang membingungkan antara jerami lembap, vanila sintetis, sentuhan amonia yang tajam, dan sesuatu yang samar-samar seperti kaus kaki basah malaikat yang baru saja bermain rugby di padang lavender. Itu bukan aroma yang mengundang, lebih seperti peringatan olfaktori.
+
+Barnaby duduk. Kursi itu mengerang seperti pasien rumah sakit yang diminta pindah tempat tidur. Dia mulai bergoyang, perlahan dan ragu-ragu. Satu menit. Lima menit. Tidak ada pencerahan. Tidak ada ledakan produktivitas. Hanya suara derit ritmis dan aroma pelet yang mulai membuat hidungnya gatal. Dia hampir menyerah, siap kembali ke pelukan nyaman keputusasaan dan kopi instan.
+
+Lalu, sesuatu terjadi. Bukan kilatan jenius atau visi tentang masa depan spreadsheet yang tertata rapi. Melainkan dorongan yang sangat spesifik, sangat kuat, untuk... menyortir koleksi kaus kakinya. Bukan hanya berdasarkan warna, oh tidak, itu terlalu amatir. Dia merasa perlu menyortirnya berdasarkan tingkat kelenturan karet pergelangan kaki, ketebalan benang tumit, dan potensi elektrostatik relatif saat digosokkan ke karpet. Dan dia melakukannya. Dengan kecepatan dan presisi yang akan membuat sistem pengarsipan perpustakaan nasional terlihat seperti tumpukan sampah yang tidak terorganisir. Dalam dua puluh menit, laci kaus kakinya adalah monumen keteraturan yang nyaris sempurna. Dia merasa... efisien. Sangat efisien. Meskipun sedikit bingung mengapa efisiensinya termanifestasi dalam bidang perkauskakian.
+
+## Eskalasi Efisiensi yang Meresahkan
+
+Hari berikutnya, didorong oleh kesuksesan (yang agak aneh) kemarin, Barnaby mencoba lagi. Kali ini, dia menyiapkan semangkuk kecil pelet di meja samping kursi, sekadar untuk memperkuat 'medan nutrisi'-nya. Dia bergoyang, menghirup aroma Fase 7G yang kini terasa sedikit lebih familiar, sedikit kurang mengancam. Hasilnya? Dia mengembangkan kemampuan luar biasa untuk memisahkan biji wijen dari roti hamburger dengan kecepatan yang menentang hukum fisika dan kesopanan waktu makan. Jari-jarinya bergerak seperti kolibri supercharged, memetik biji-biji kecil itu tanpa merusak integritas struktural roti sama sekali.
+
+Mrs. Periwinkle, tetangga sebelah yang memiliki kemampuan mengintip setara teleskop Hubble dan rasa ingin tahu sebesar lubang hitam, menyaksikan adegan pemisahan wijen ini dari balik tirai dapurnya. Alisnya terangkat begitu tinggi hingga nyaris menyatu dengan garis rambutnya. Sesuatu yang aneh sedang terjadi di rumah Buttercup.
+
+Barnaby, sementara itu, mulai kecanduan. Bukan pada peletnya (dia tidak cukup gila untuk memakannya, setidaknya belum), tapi pada sensasi efisiensi yang menggelitik itu. Dia membawa mangkuk pelet kecil ke mana-mana, seperti aksesori fesyen baru yang agak bau. Dia mencari setiap kesempatan untuk duduk di kursi goyang keramat itu. Pekerjaan spreadsheetnya? Masih terbengkalai. Tapi koleksi tutup botolnya kini tersusun rapi berdasarkan diameter, warna, dan perkiraan tanggal produksi. Rak bukunya diatur ulang berdasarkan spektrum warna sampul, lalu berdasarkan jumlah huruf 'e' dalam judulnya.
+
+Rumahnya menjadi kuil kerapian yang steril dan sedikit menakutkan. Tapi efisiensinya mulai meluap. Suatu sore, saat Mrs. Periwinkle sedang menyiram bunga petunianya yang tampak murung, Barnaby menyelinap ke terasnya dan menata ulang pot-pot bunga itu menjadi formasi geometris yang "lebih optimal secara Feng Shui aliran udara," seperti yang dijelaskannya kemudian kepada petugas keamanan kompleks yang tampak bingung, Gary Grumbles. Gaya bicaranya juga mulai berubah, menjadi lebih pendek, lebih tajam, penuh dengan kata-kata seperti "parameter," "optimal," dan "efisiensi sinergis," seolah-olah dia sedang membacakan manual perakitan furnitur Swedia.
+
+Mrs. Periwinkle yakin Barnaby telah kerasukan. Mungkin oleh roh penata interior yang sangat obsesif, atau mungkin dia bergabung dengan sekte pemuja kerapian bawah tanah. Bertekad menyelamatkan tetangganya (atau setidaknya menyelamatkan pot bunganya dari penataan ulang lebih lanjut), dia merencanakan misi penyelamatan.
+
+## Klimaks Kinetik, Tusuk Gigi, dan Keamanan Kompleks
+
+Deadline Barnaby kini bukan lagi membayangi, tapi sudah berdiri di depan pintu sambil membawa palu godam dan surat tagihan. Dalam upaya terakhir yang putus asa, Barnaby memutuskan untuk melakukan sesi goyang-pelet maraton. Dia menuangkan sebagian besar sisa pelet ke dalam beberapa mangkuk besar yang diletakkan strategis di sekitar kursi goyang, menciptakan zona aroma Fase 7G yang begitu pekat hingga udara terasa kental dan berwarna kuning samar. Dia mulai bergoyang, lebih cepat, lebih kencang, kursi itu menjerit seperti banshee yang terjepit pintu.
+
+Saat itulah Mrs. Periwinkle, diapit oleh Gary Grumbles yang tampak lebih tertarik pada kemungkinan adanya donat di dapur Barnaby daripada ancaman sekte pemuja kerapian, mendobrak pintu depan (yang ternyata tidak terkunci, karena Barnaby terlalu sibuk mengoptimalkan engselnya untuk memikirkan keamanan).
+
+Pemandangan yang menyambut mereka bukanlah seorang pria yang panik mengerjakan spreadsheet. Bukan. Mereka menemukan Barnaby, matanya berkaca-kaca dan fokus, sedang menyelesaikan sentuhan akhir pada replika Menara Eiffel setinggi satu meter yang seluruhnya terbuat dari tusuk gigi. Detailnya menakjubkan, presisinya mustahil. Dia tidak menggunakan lem; entah bagaimana tusuk-tusuk gigi itu saling mengunci dengan sempurna. Barnaby sendiri mengeluarkan suara dengungan rendah yang ritmis, selaras dengan derit kursi goyangnya yang kini bergerak dengan kecepatan hipnotis. Mangkuk-mangkuk pelet mengelilinginya seperti persembahan untuk dewa efisiensi arsitektural miniatur.
+
+"Astaga," bisik Mrs. Periwinkle.
+"Apakah itu... tusuk gigi?" tanya Gary, donat terlupakan sejenak.
+
+Gary, merasa inilah saatnya menunjukkan otoritasnya (atau setidaknya menghentikan dengungan aneh itu), melangkah maju. "Baiklah, Tuan Buttercup, saya rasa ini sudah cukup..."
+
+Barnaby, tanpa mengalihkan pandangan dari mahakarya tusuk giginya, bereaksi secara naluriah. Menggunakan pemahaman barunya tentang "optimalisasi bioritme" (yang mungkin sebenarnya berlaku untuk pola langkah manusia juga), dia menggerakkan kakinya sedikit. Gary Grumbles, yang sedang melangkah maju dengan percaya diri seorang pria berseragam, tiba-tiba mendapati tali sepatunya tersangkut tali sepatunya yang lain dengan cara yang secara matematis tidak mungkin. Dia jatuh tersungkur dengan bunyi gedebuk yang tidak efisien.
+
+Mrs. Periwinkle menjerit. Dalam kepanikannya, dia menyambar benda terdekat – seember air sabun yang tadi dia bawa untuk menunjukkan pada Barnaby betapa kotor lantainya (sebelum teralihkan oleh Menara Eiffel tusuk gigi). Dengan lemparan ala Olimpiade, dia menyiramkan air itu ke arah Barnaby dan kursi goyangnya.
+
+Air bertemu kayu tua dan mungkin beberapa komponen internal aneh peninggalan Profesor Finch. Ada percikan api kecil, desisan, dan kepulan asap berbau ozon bercampur aroma pelet ternak yang kini terasa sangat tidak enak. Kursi goyang berhenti bergerak dengan sentakan terakhir yang menyedihkan.
+
+Barnaby tersentak, matanya berkedip. Dengungannya berhenti. Dia melihat Menara Eiffel tusuk gigi, Gary yang terkapar menggerutu tentang tali sepatu, Mrs. Periwinkle yang memegang ember kosong dengan ekspresi ngeri, dan kepulan asap. "Apa... apa yang terjadi?" tanyanya, merasa sedikit mual dan sangat bingung. Efisiensi super itu lenyap, hanya menyisakan sakit kepala ringan dan keinginan samar untuk makan acar.
+
+## Kembali ke Ketidakteraturan yang Menenangkan
+
+Kursi goyang itu resmi pensiun, menjadi tumpukan kayu basah yang menyedihkan. Sisa pelet Fase 7G disita oleh Gary Grumbles "untuk barang bukti," meskipun sorot mata penasarannya saat membawa karung itu pergi menimbulkan kecurigaan bahwa beberapa pelet mungkin akan berakhir di mangkuk sarapannya besok pagi.
+
+Barnaby gagal total memenuhi deadline pekerjaannya. Namun, anehnya, dia tidak terlalu peduli. Dia kembali ke kehidupannya yang nyaman dan tidak efisien. Kaus kakinya kembali acak-acakan, tutup botolnya dibiarkan begitu saja, dan dia bahkan merasa sedikit nostalgia pada tumpukan cucian kotornya.
+
+Beberapa hari kemudian, saat membersihkan sisa-sisa kekacauan, Barnaby menemukan catatan asli Profesor Alistair Finch yang terlipat di bawah karpet. Ternyata "optimalisasi bioritme" dan "harmoni kinetik-nutrisi" dalam konteks Fase 7G merujuk pada upaya (yang gagal total) untuk mengatur siklus pencernaan kalkun agar lebih efisien dalam menyerap nutrisi dari pelet tersebut. Tidak ada hubungannya dengan efisiensi manusia, spreadsheet, atau seni arsitektur tusuk gigi. Rupanya, efek samping pada manusia adalah halusinasi efisiensi yang sangat spesifik dan dorongan untuk melakukan aktivitas monoton yang rumit. Itu bahkan tidak berhasil pada kalkun.
+
+Barnaby tertawa, tawa lega yang sedikit histeris. Dia membuang catatan itu. Mungkin ketidakefisienan tidak seburuk itu. Setidaknya, hidupnya tidak lagi berbau seperti jerami vanila dan amonia. Dan Menara Eiffel tusuk giginya? Dia menyimpannya di rak buku, sebagai pengingat aneh tentang hari ketika dia hampir mencapai puncak efisiensi... dalam hal yang sama sekali tidak penting.
+
+---
+**Illustration:** "An absurdly detailed Eiffel Tower made entirely of toothpicks sits precariously on a living room floor. Next to it, a broken, smoking rocking chair lies in a puddle of water. A man in pajamas (Barnaby) looks utterly bewildered, while a stern-looking woman (Mrs. Periwinkle) holds an empty bucket, and a security guard (Gary) is tangled in his own shoelaces on the floor. Bowls of what looks like pet food pellets are scattered around. The overall style is slightly cartoonish and chaotic, reminiscent of vintage comic illustrations."

@@ -1,0 +1,64 @@
+# Pertarungan Sengit Memperebutkan Hak Tunggal Atas Ketenangan Nasional
+
+Di Republik Angin Ribut, sebuah negara kepulauan yang petanya menyerupai bekas tumpahan kopi di atas taplak meja, ketenangan bukanlah sekadar kondisi pikiran, melainkan komoditas strategis yang diperebutkan. Dua kementerian, dengan mandat yang terdengar seperti judul puisi surealis, terlibat dalam persaingan sengit untuk memonopoli konsep abstrak ini, menciptakan kekacauan birokratis yang hanya bisa dipahami melalui lensa absurditas tingkat tinggi.
+
+## ## Awal Mula Perseteruan: Awan Lembek vs Jangkrik Merdu
+
+Semua bermula dari sebuah rapat kabinet yang membahas Indeks Kebahagiaan Nasional (IKN) yang stagnan. Menteri Urusan Kelembutan Awan (KUKA), Pringgodani Kwok, seorang pria bertubuh gempal yang meyakini bahwa bentuk komunikasi paling murni adalah melalui gerakan tubuh interpretatif tentang cuaca, menggebrak meja (dengan gerakan menyerupai awan kumulonimbus yang marah). Melalui serangkaian liukan dan putaran dramatis yang diterjemahkan oleh asistennya yang selalu berkeringat, Pak Bejo, ia menyatakan bahwa akar masalah IKN adalah kurangnya apresiasi terhadap awan yang benar-benar lembut. "Kelembutan awan," Bejo tergagap, "adalah fondasi ketenangan jiwa bangsa! Skala Kelembutan Puffy kita di bawah standar internasional!"
+
+Di seberang meja, Menteri Harmonisasi Suara Jangkrik Malam (KHSJM), Melati Sutra, seorang wanita anggun yang selalu mengenakan sepasang antena mungil di kepalanya (konon untuk menangkap frekuensi jangkrik primer), mendengus pelan. "Omong kosong meteorologis," desisnya, suaranya seperti gesekan sayap jangkrik di malam yang cerah. "Ketenangan sejati berasal dari harmoni vibrasi nokturnal. Suara jangkrik yang teratur, itulah kunci kedamaian. Kementrian saya sedang menyusun Orkestra Jangkrik Nasional!"
+
+Presiden Republik Angin Ribut, seorang pria tua bijaksana yang lebih sering tertidur dalam rapat daripada terjaga, hanya bergumam, "Ya, ya, lakukan apa saja asal IKN naik sebelum pemilu... dan tolong jangan sampai ada keributan." Pesan terakhir ini, tentu saja, diabaikan sepenuhnya. Perlombaan monopoli atas ketenangan pun dimulai.
+
+## ## Regulasi Aneh dan Perang Dingin Birokratis
+
+Persaingan tidak terjadi di medan perang konvensional, melainkan di ranah regulasi absurd. KUKA dengan cepat mengeluarkan "Peraturan Menteri No. 1/KUKA/I/TAHUN INI tentang Standar Minimum Kelembutan Awan yang Layak Pandang," mewajibkan setiap warga negara meluangkan waktu 15 menit setiap sore untuk menatap awan dan mengisi formulir penilaian kelembutan (Formulir AWN-01B, dicetak di atas kertas daur ulang serat bambu yang ironisnya cukup kaku). Formulir ini memiliki skala penilaian dari "Agak Keras Seperti Batu Apung" hingga "Sangat Empuk Mirip Kapas Nenek".
+
+Tidak mau kalah, KHSJM merilis "Keputusan Menteri No. 2/KHSJM/I/TAHUN INI tentang Kewajiban Mendengarkan Simfoni Jangkrik Terkurasi." Setiap rumah tangga diwajibkan memasang pengeras suara mini yang menyiarkan rekaman suara jangkrik pilihan dari pukul 19.00 hingga 19.30. Volume diatur secara terpusat oleh kementerian, dan ada denda bagi siapa saja yang terbukti menggunakan sumbat telinga atau memutar musik genre "rok keras" selama jam wajib dengar jangkrik. Petugas "Inspektorat Getaran Jangkrik" berpatroli di malam hari dengan alat pendengar sensitif.
+
+Kedua kementerian mulai saling mengawasi. Drone pengukur kelembutan awan milik KUKA sering terlihat terbang mencurigakan di dekat pusat penangkaran jangkrik KHSJM. Sebaliknya, KHSJM dituduh melepaskan spesies jangkrik dengan suara sengau dan tidak harmonis di dekat observatorium awan utama KUKA. Komunikasi antar kementerian menjadi tegang, diperparah oleh sistem komunikasi internal pemerintah, "SiKomunikGagal," yang terkenal sering salah mengirim memo, mengubah "rapat koordinasi" menjadi "pesta kostum dadakan" atau "lomba makan kerupuk antar departemen." Suatu kali, memo KUKA tentang "analisis stratokumulus" diterima KHSJM sebagai "analisis strategi kumulus udang saus tiram," menyebabkan kebingungan kuliner selama seminggu penuh.
+
+## ## Teknologi Aneh dan Eskalasi Persaingan
+
+Persaingan memacu inovasi, meskipun inovasi yang sangat aneh. Divisi Riset dan Pengembangan KUKA, yang berkantor di sebuah balon udara permanen yang tertambat di atas ibukota, berhasil menciptakan "Mesin Penggembur Awan Portabel" (MPAP). Alat ini, yang tampak seperti pengering rambut raksasa yang dipasangi antena parabola, diklaim bisa menembakkan "partikel pelembut" ke awan stratus yang membandel, membuatnya lebih enak dipandang sesuai standar KUKA. Uji coba publik pertama MPAP secara tidak sengaja menyebabkan hujan marshmallow mini di atas kantor KHSJM, insiden yang oleh KUKA disebut sebagai "efek samping manis yang tidak terduga."
+
+KHSJM membalas dengan mengembangkan "Konduktor Kriket Kibernetik" (K3). Ini adalah sebuah tongkat dirigen yang dilengkapi sensor bio-sonik, yang menurut Menteri Melati Sutra, dapat digunakan untuk secara langsung mengarahkan paduan suara jangkrik liar, menyelaraskan nada mereka menjadi simfoni ketenangan yang sempurna. Demonstrasi K3 di Taman Kota berakhir kacau ketika tongkat itu salah menangkap sinyal dari menara radio terdekat, menyebabkan ribuan jangkrik mulai menyanyikan lagu pop dangdut populer dengan nada sumbang. Menteri Melati menyalahkan "interferensi awan statis" yang sengaja diciptakan KUKA.
+
+Pak Bejo, asisten Menteri Pringgodani, semakin pusing. Tugasnya kini tidak hanya menerjemahkan tarian bosnya, tapi juga mengurus logistik marshmallow mini yang terus berjatuhan dan menanggapi keluhan warga tentang jangkrik yang menyanyikan lagu cinta patah hati di tengah malam. Ia mulai curiga bahwa "ketenangan" adalah konsep yang paling tidak tenang di seluruh republik.
+
+## ## Sabotase Halus dan Insiden Internasional Kecil
+
+Ketegangan meningkat menjadi sabotase halus. KUKA mulai menyemai awan di atas wilayah markas KHSJM dengan partikel higroskopis yang menghasilkan gerimis sangat halus tepat pada jam siaran wajib dengar jangkrik, membuat suara jangkrik terdengar seperti rekaman rusak. KHSJM membalas dengan secara "tidak sengaja" melepaskan varietas baru belalang sembah eksotis hasil rekayasa genetika (dengan antena mirip milik Menteri Melati) di dekat lokasi uji coba MPAP KUKA. Belalang-belalang ini memiliki ketertarikan aneh pada logam mengkilap dan mulai membongkar komponen MPAP sedikit demi sedikit.
+
+Insiden paling memalukan terjadi selama kunjungan kenegaraan Duta Besar dari Republik Sebelah Sungai (negara yang terkenal dengan ekspor utama berupa kesabaran dalam kemasan botol). KUKA berencana memamerkan formasi awan sirus paling lembut yang pernah ada, sementara KHSJM menyiapkan konser jangkrik gala di taman istana. Akibat pesan yang salah kirim oleh SiKomunikGagal (memo KUKA tentang "formasi awan presisi" diterima sebagai "formasi udang presisi," dan memo KHSJM tentang "konser jangkrik malam" diterima sebagai "konser bangkrut semalam"), terjadi kekacauan total.
+
+Saat Duta Besar mendongak untuk mengagumi awan, drone KUKA secara keliru menembakkan partikel pelembut rasa durian (eksperimen baru yang gagal), menyebabkan hujan beraroma tajam. Bersamaan dengan itu, Orkestra Jangkrik Nasional KHSJM, yang diarahkan oleh K3 yang kembali bermasalah, mulai memainkan lagu tema serial detektif "Sherlok Holms" versi parodi lokal dengan tempo sangat cepat. Duta Besar, yang alergi durian dan membenci musik detektif cepat, segera membatalkan perjanjian dagang kesabaran dan pulang dengan kesal. Presiden Republik Angin Ribut hanya bisa memijat pelipisnya.
+
+## ## Puncak Absurditas: Festival Ketenangan Nasional
+
+Untuk menyelesaikan perselisihan sekali dan untuk selamanya (atau setidaknya sampai anggaran tahun berikutnya), Presiden mengumumkan diadakannya "Festival Ketenangan Nasional" pertama. Acara ini akan menjadi ajang pembuktian bagi KUKA dan KHSJM. Kementerian mana yang bisa menciptakan suasana paling tenang di Lapangan Merdeka Ibukota akan mendapatkan hak monopoli eksklusif atas definisi dan pengelolaan "ketenangan" selama lima tahun ke depan.
+
+KUKA mempersiapkan pertunjukan awan spektakuler menggunakan armada MPAP yang telah diperbaiki (dan kini dilapisi cat anti-belalang). Menteri Pringgodani berlatih koreografi baru yang kompleks, menggambarkan siklus hidup awan dari kabut pagi hingga badai petir sore hari, yang diakhiri dengan pose "awan sirus paling damai".
+
+KHSJM membawa ribuan jangkrik pilihan dalam kandang ber-AC dan mengerahkan puluhan dirigen K3. Menteri Melati Sutra merancang sebuah "Simfoni Ketenangan Nokturnal dalam Empat Gerakan," yang diklaim dapat menurunkan tekanan darah dan meningkatkan keinginan untuk tidur siang secara signifikan.
+
+Pada hari H, Lapangan Merdeka dipenuhi warga yang bingung namun penasaran. KUKA memulai pertunjukan. MPAP menembakkan partikel ke langit, mencoba membentuk awan berbentuk domba yang sedang tidur. Namun, angin lokal yang terkenal tak terduga (sesuai nama republiknya) meniup partikel itu ke arah stan KHSJM, menyebabkan jangkrik-jangkrik mulai bersin serempak.
+
+Saat giliran KHSJM, Menteri Melati mengangkat K3-nya dengan anggun. Namun, tepat saat ia memberi aba-aba pertama, sistem pengeras suara Lapangan Merdeka, yang baru saja diperbaiki setelah insiden "SiKomunikGagal" sebelumnya, secara misterius mulai menyiarkan rekaman pidato lama Presiden tentang pentingnya pajak properti dengan volume maksimal. Jangkrik-jangkrik panik. Alih-alih simfoni ketenangan, yang terdengar adalah koor krik-krik panik yang diselingi penjelasan tentang tarif pajak bumi dan bangunan.
+
+Di tengah kekacauan itu, Menteri Pringgodani, yang mencoba menyelamatkan situasi dengan tarian improvisasi "Ketenangan di Tengah Badai Birokrasi," tersandung kabel MPAP dan secara tidak sengaja mengaktifkan mode "Hujan Kejutan," menembakkan semburan besar busa sabun aroma lavender ke arah kerumunan dan podium Presiden.
+
+## ## Resolusi yang Tidak Terduga dan Lahirnya Kementerian Baru
+
+Kekacauan total terjadi. Warga berlarian menghindari busa sabun dan suara pajak properti, sementara jangkrik-jangkrik terbang tak tentu arah, dan awan di atas lapangan kini berbentuk seperti tanda tanya raksasa yang skeptis. Menteri Pringgodani terbaring di panggung, tertutup busa, melakukan gerakan mirip ikan terdampar. Menteri Melati Sutra pingsan di atas kandang jangkriknya, antenanya berkedut lemah. Pak Bejo hanya bisa menatap nanar, formulir penilaian kelembutan awan tercecer di kakinya.
+
+Presiden, yang secara ajaib tidak terkena busa sabun (ia sedang tertidur pulas di balik podium), terbangun oleh keributan. Melihat pemandangan di depannya – busa, jangkrik panik, awan aneh, dan dua menteri yang tidak berdaya – ia mendapatkan ilham.
+
+"Cukup!" serunya, suaranya terdengar jelas untuk pertama kalinya dalam rapat kabinet bertahun-tahun. "Persaingan ini tidak menghasilkan ketenangan, tapi kekacauan total! Namun," ia berhenti sejenak, matanya berbinar aneh, "kekacauan ini... entah bagaimana... terasa... membebaskan?"
+
+Dalam sebuah keputusan yang membingungkan semua orang kecuali mungkin dirinya sendiri, Presiden membubarkan KUKA dan KHSJM. Sebagai gantinya, ia membentuk sebuah kementerian baru yang lebih absurd: Kementerian Pengelolaan Kekacauan Harmonis dan Fenomena Atmosfer Tak Terduga (KPKH FAT). Menteri Pringgodani dan Menteri Melati ditunjuk sebagai wakil menteri bersama, dengan tugas utama memastikan bahwa setiap kekacauan di Republik Angin Ribut setidaknya memiliki semacam irama yang aneh dan awan latar yang menarik secara visual. Pak Bejo dipromosikan menjadi Kepala Divisi Penanganan Keluhan Absurditas.
+
+Republik Angin Ribut mungkin tidak pernah mencapai ketenangan konvensional yang dimonopoli. Namun, mereka secara tidak sengaja menemukan bentuk kedamaian mereka sendiri dalam merangkul absurditas total, diiringi simfoni jangkrik yang sesekali bersin dan awan berbentuk tak terduga yang kadang-kadang beraroma durian atau lavender. Indeks Kebahagiaan Nasional? Secara mengejutkan, naik tipis. Mungkin sedikit kekacauan yang terkelola dengan baik memang lebih menenangkan daripada perebutan monopoli atas ketenangan itu sendiri.
+
+---
+**Illustration:** "An Indonesian public square in chaos: Lavender soap foam covers parts of the crowd and a stage where a chubby man in a suit (Menteri Pringgodani) lies covered in foam, making fish-like movements. A woman with small antennae on her head (Menteri Melati) has fainted near cages of crickets flying out frantically. In the sky, clouds form a giant, skeptical question mark. A perpetually confused assistant (Pak Bejo) stands amidst scattered papers, looking overwhelmed. In the background, a faulty giant hairdryer-like machine (MPAP) is still emitting foam."

@@ -1,0 +1,46 @@
+# Filateli Flora Fantastis
+
+## Di Mana Kecurigaan Bertunas
+
+Agnes Periwinkle memiliki keyakinan yang teguh, sekeras kerak pai apel yang kadang lupa ia angkat dari oven, bahwa tetangga sebelahnya, Barnaby Flutterwing, sedang melakukan sesuatu yang sangat, sangat ganjil di rumah kaca barunya. Rumah kaca itu sendiri tampak normal—konstruksi aluminium dan panel polikarbonat standar yang bisa dipesan dari katalog berkebun mana pun, jenis yang biasanya dihuni oleh tomat yang berjuang melawan embun pagi atau mawar yang merajuk karena kurang perhatian. Namun, aktivitas Barnaby di sekitarnya jauh dari standar hortikultura yang dikenal Agnes.
+
+Pertama, ada cahaya. Bukan cahaya matahari pagi yang lembut atau lampu pertumbuhan tanaman berwarna ungu yang menenangkan, melainkan semburat hijau neon yang berdenyut-denyut samar di malam hari, seolah-olah rumah kaca itu sedang mencoba berkomunikasi dalam kode Morse dengan pesawat luar angkasa yang tersesat. Kedua, ada suara. Dengungan rendah dan konstan yang, menurut Agnes setelah tiga malam menempelkan telinga ke dinding kamar tidurnya (yang kebetulan berbagi batas pagar dengan properti Barnaby), terdengar seperti paduan suara lemari es yang sedang meditasi mendalam. Ketiga, dan yang paling mencurigakan, adalah barang-barang yang dibawa Barnaby masuk: kotak sereal bekas berukuran keluarga, koleksi tutup botol soda yang dikumpulkan dengan cermat, dan, pada satu kesempatan yang sangat membingungkan, sepasang kaus kaki belang sebelah yang terlihat sangat letih.
+
+"Dia pasti menanam sesuatu ilegal," gumam Agnes pada kucingnya, Winston, yang hanya merespons dengan kedipan lambat tanda setuju atau sekadar kantuk berat. "Atau lebih buruk lagi," lanjut Agnes, menurunkan suaranya seolah-olah dinding punya telinga (dan dalam kasus dinding kamarnya, mungkin memang benar, mengingat usia bangunannya), "Mungkin... *alien*." Winston mendengkur, tampaknya lebih tertarik pada kemungkinan camilan daripada invasi antarplanet.
+
+## Ekspedisi Terselubung di Antara Petunia dan Paranoia
+
+Barnaby Flutterwing, jika ditanya, akan dengan senang hati menjelaskan aktivitasnya. Masalahnya, penjelasan Barnaby cenderung menyerupai instruksi perakitan furnitur Swedia yang diterjemahkan bolak-balik melalui lima bahasa sebelum akhirnya dicetak—secara teknis akurat, tetapi secara praktis tidak dapat dipahami. Ketika Agnes dengan canggung mencoba memulai percakapan di atas pagar suatu pagi ("Cuaca bagus untuk... uh... *berkebun*, bukan, Pak Flutterwing?"), Barnaby malah meluncurkan monolog selama sepuluh menit tentang "pentingnya menjaga gradien kelembapan sub-mikron untuk optimalisasi adhesi selulosa pasca-cetak." Agnes hanya mengangguk sopan sambil perlahan mundur ke dalam rumah, lebih bingung dari sebelumnya.
+
+Didorong oleh rasa ingin tahu yang kini telah bermutasi menjadi obsesi ringan, Agnes memutuskan untuk melakukan investigasi lebih lanjut. Misinya: mengungkap misteri rumah kaca. Operasi pertama melibatkan "umpan"—sebuah pai apel (kali ini sengaja sedikit gosong untuk menambah kesan ‘buatan sendiri yang tulus’) diletakkan di depan pintu Barnaby dengan catatan tulisan tangan yang ceria. Harapannya, Barnaby akan keluar, memberikan kesempatan bagi Agnes untuk mengamati lebih dekat. Rencana itu gagal total. Pai itu menghilang dalam semalam, tetapi Barnaby tidak pernah terlihat. Yang muncul hanyalah catatan balasan yang sama rapinya, berterima kasih atas "kalibrasi karbohidrat" dan menyertakan grafik analisis kandungan gula pai tersebut.
+
+Upaya kedua adalah pengintaian audio. Menggunakan alat penyadap murahan yang ia pesan secara online (yang iklannya menjanjikan kemampuan mendengar bisikan dari seberang lapangan sepak bola, tetapi kenyataannya nyaris tidak bisa menangkap suara truk sampah di jalan), Agnes mencoba menangkap percakapan di dalam rumah kaca. Hasilnya: dengungan yang sama, sesekali diselingi gumaman Barnaby tentang "fluktuasi spektral" dan "risiko pemudaran pigmen magenta." Sama sekali tidak membantu. Dia bahkan menemukan serpihan logam berkilauan di dekat rumah kaca suatu sore, yang sempat membuatnya bersemangat sebelum menyadari itu hanyalah pembungkus permen karet rasa mint arktik. Setiap petunjuk baru terasa seperti jalan buntu yang sengaja dirancang untuk mengejeknya.
+
+## Rahasia Lembap Berperekat
+
+Kesempatan emas akhirnya datang pada suatu Selasa sore yang mendung, ketika Barnaby terlihat terburu-buru pergi dengan mobil kecilnya, meninggalkan pintu belakang rumah kacanya sedikit terbuka. Angin sepoi-sepoi—atau mungkin rasa bersalah yang samar—membuat pintu itu berderit terbuka sedikit lebih lebar, seolah mengundang. Agnes, setelah memastikan Winston tidak akan membocorkan rencananya (kucing itu sudah tertidur pulas di atas tumpukan koran lama), menyelinap melintasi halaman. Jantungnya berdebar lebih kencang daripada saat ia mencoba resep souffle keju tiga kali berturut-turut.
+
+Dengan napas tertahan, Agnes mengintip melalui celah pintu. Matanya membutuhkan waktu sejenak untuk menyesuaikan diri dengan cahaya hijau neon yang berdenyut lembut. Apa yang dilihatnya membuatnya berhenti total, pikirannya mencoba memproses pemandangan yang begitu absurd sehingga teori aliennya sekarang tampak sangat masuk akal dan membosankan.
+
+Tidak ada tanaman ganja. Tidak ada pod alien yang bersinar. Tidak ada eksperimen genetik yang mengerikan.
+
+Sebagai gantinya, di bawah jajaran lampu UV yang rumit, sensor kelembapan digital, dan sistem ventilasi mini yang berdengung lembut, tersusun rapi di atas rak-rak steril adalah... perangko. Ratusan, mungkin ribuan perangko. Dari Penny Black yang tampak muram hingga Blue Mauritius yang legendaris (atau setidaknya replika yang sangat meyakinkan), semuanya ditata dengan presisi geometris yang hanya bisa dicapai oleh seseorang yang menghabiskan bertahun-tahun mengaudit neraca keuangan atau, tampaknya, mengoleksi potongan kertas kecil berperekat. Kotak sereal bekas itu rupanya digunakan sebagai wadah katalogisasi improvisasi, tutup botol sebagai penanda kelembapan mikro, dan kaus kaki belang... yah, fungsi kaus kaki belang itu tetap menjadi misteri yang mungkin lebih baik tidak terpecahkan. Rumah kaca itu bukan inkubator flora ilegal, melainkan sebuah terarium filateli berteknologi tinggi.
+
+## Sebuah Pencerahan Filatelis yang Meresahkan
+
+"Ah, Nyonya Periwinkle! Tertarik dengan proyek terbaru saya?"
+
+Suara Barnaby yang tenang namun antusias membuat Agnes melompat kaget. Pria itu berdiri di belakangnya, memegang sebuah pipet kecil dengan tatapan penuh kebanggaan. Dia rupanya hanya pergi sebentar untuk mengambil pupuk—atau apa pun padanan filateli untuk pupuk.
+
+Alih-alih marah karena privasinya dilanggar, Barnaby justru berseri-seri. "Anda lihat," katanya, memberi isyarat ke arah koleksinya, "Saya sedang menguji hipotesis revolusioner. Saya percaya, dengan kondisi lingkungan yang tepat—meniru secara persis iklim mikro tempat perangko ini pertama kali dicetak dan diedarkan—kita bisa mendorong... *reproduksi* filatelis."
+
+Agnes hanya bisa menatap. "Reproduksi?"
+
+"Tepat sekali!" seru Barnaby, matanya berbinar seperti lampu neon di atas mereka. "Seperti tanaman, perangko memiliki potensi laten untuk bertunas! Jika tingkat keasaman kertas, paparan spektrum cahaya—lampu disko daur ulang ini memberikan spektrum biru-hijau yang ideal—dan kelembapan udara dijaga dengan sempurna, saya yakin sebuah Mauritius Biru dapat 'bertunas' menghasilkan varian yang lebih langka! Ini adalah batas baru dalam horti-filateli!"
+
+Dia kemudian mendekati sebuah rak, mengangkat pipetnya dengan hati-hati, dan dengan lembut meneteskan beberapa tetes air (atau mungkin larutan nutrisi khusus perangko?) ke atas selembar perangko kusam bergambar burung dodo. "Waktu penyiraman sangat krusial," bisiknya penuh konspirasi.
+
+Agnes Periwinkle tidak berkata apa-apa lagi. Dia hanya mundur perlahan, keluar dari rumah kaca, melintasi halaman, kembali ke keamanan dapurnya sendiri. Dia duduk di dekat jendela, menatap kosong ke arah rumah kaca Barnaby yang kini tampak lebih aneh dari sebelumnya. Teori aliennya hancur, digantikan oleh kenyataan yang jauh lebih membingungkan dan, dalam cara yang aneh, sedikit menyedihkan. Di seberang halaman, di dalam kuil filatelinya, Barnaby Flutterwing terus merawat koleksi perangkonya, yakin bahwa suatu hari nanti, salah satu dari mereka akan bertunas. Dan mungkin, hanya mungkin, kaus kaki belang itu ada di sana untuk menyeka embun pagi filatelis. Atau mungkin tidak. Dengan Barnaby, siapa yang tahu?
+
+---
+**Illustration:** "A whimsical, slightly surreal scene inside a high-tech greenhouse. Instead of plants, rows of rare postage stamps are meticulously arranged under complex UV lamps and humidity sensors. In the center, an eccentric, balding man (Barnaby) wearing gardening gloves lovingly waters a single, very old stamp using a tiny pipette, looking intensely focused. Outside the glass, a middle-aged woman (Agnes) with opera binoculars peers in, her face a mask of utter confusion and disbelief. The style is detailed yet comical, reminiscent of quirky book illustrations."

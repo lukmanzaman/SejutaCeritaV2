@@ -1,0 +1,96 @@
+# Kegemilangan Lantai yang Terenggut di Kota Gosok
+
+Di Kota Gosok, sebuah permukiman urban yang reputasinya dibangun di atas obsesi kolektif terhadap kebersihan lantai, sebuah tragedi senyap sedang berlangsung. Tragedi ini tidak melibatkan ratapan pilu atau pertumpahan darah, melainkan derit samar kain pel kering di atas ubin kusam dan desahan panjang warga yang merindukan kilau keramik masa lalu. Ini adalah kisah tentang bagaimana sebuah perusahaan berhasil memonopoli alat paling fundamental bagi peradaban Kota Gosok: alat pel.
+
+## Bab 1: Munculnya Imperium Pelita Kilau Abadi
+
+Semuanya dimulai secara perlahan, seperti noda kopi yang meresap ke karpet persia kesayangan. Dulu, Kota Gosok adalah surga bagi para pencinta kebersihan. Toko-toko kelontong berjejer menjual berbagai merek alat pel: ada si "Kilat Cepat" dengan gagang teleskopik yang bisa menjangkau kolong sofa paling angkuh, si "Serap Maksimal" yang kainnya konon ditenun oleh biarawati gunung yang bermeditasi tentang daya serap air, hingga si "Eko-Pel" yang terbuat dari bambu daur ulang dan serat nanas fermentasi. Pilihan ada di tangan konsumen, dan lantai-lantai di Kota Gosok berkilauan memantulkan kebahagiaan warganya.
+
+Lalu datanglah PT Pelita Kilau Abadi. Awalnya mereka hanya satu merek di antara banyak merek lain, dikenal karena iklan televisinya yang menampilkan seekor marmut berpakaian jas yang menjelaskan fisika kuantum di balik daya angkat kotoran kain pel mereka. Tidak ada yang menganggapnya serius, kecuali mungkin para fisikawan kuantum yang tersinggung karena profesi mereka direduksi menjadi iklan alat kebersihan.
+
+Namun, Ibu Jengki Pelita, CEO perusahaan yang sosoknya hanya muncul dalam bentuk hologram tiga dimensi berkualitas rendah saat rapat pemegang saham tahunan, memiliki visi. Visi yang melibatkan lantai yang bersih secara absolut, di bawah kendali absolut. Dengan manuver bisnis yang licin—sebagian mengatakan brilian, sebagian lagi menyebutnya mirip taktik permainan papan populer bernama "Monopoli-poli" yang dimainkan dengan kecepatan kilat dan taruhan berupa sertifikat tanah khayalan—Pelita Kilau Abadi mulai mengakuisisi pesaingnya satu per satu.
+
+Si "Kilat Cepat" dibeli dan lini produksinya diubah menjadi pabrik gagang pel standar Pelita Kilau. Si "Serap Maksimal" diakuisisi setelah rumor aneh tentang biarawati penenun kain pel yang kabur untuk bergabung dengan sirkus menyebar luas. Si "Eko-Pel" bangkrut setelah kampanye hitam misterius menuduh serat nanas fermentasi mereka secara diam-diam mengubah debu rumah menjadi filsuf pesimis skala mikro. Dalam waktu singkat, hanya ada satu nama yang berkuasa di dunia per-pel-an Kota Gosok: Pelita Kilau Abadi.
+
+## Bab 2: Pak Bronto dan Pusaka Pel Keluarga
+
+Pak Bronto Samosir, seorang pensiunan pustakawan yang menghabiskan hari-harinya mengklasifikasikan koleksi remah roti berdasarkan bentuk dan ukuran, adalah salah satu warga Kota Gosok yang merasakan dampak monopoli ini secara langsung. Lantainya, yang dulu menjadi kebanggaan kompleks perumahan "Graha Ubin Cemerlang", kini mulai menunjukkan tanda-tanda kekusaman yang mengkhawatirkan. Alat pel Pelita Kilau Abadi miliknya, yang terpaksa ia beli dengan harga selangit setelah pel lamanya menyerah pada usia tua, terasa... kurang memuaskan.
+
+"Ini bukan mengepel, ini seperti mengelus lantai dengan handuk basah yang pasif-agresif," keluh Pak Bronto pada cicak yang kebetulan melintas di dinding dapurnya. Cicak itu hanya berkedip, seolah menyarankan agar Pak Bronto mencoba metode pembersihan alternatif seperti menjilat lantai, sebuah ide yang langsung ditolak mentah-mentah oleh Pak Bronto karena alasan higienis dan kelenturan lidah.
+
+Masalahnya bukan hanya kualitas. Harga alat pel Pelita Kilau Abadi meroket. Satu set alat pel standar—gagang plastik generik dan kepala pel berbahan serat sintetis yang daya serapnya setara spons dapur bekas—kini setara dengan biaya sewa apartemen studio selama sebulan di pinggiran Kota Gosok. Kain pel isi ulang dijual terpisah dengan harga yang membuat orang berpikir dua kali antara lantai bersih atau makan malam.
+
+Suatu sore, saat sedang meratapi nasib lantainya yang semakin mirip peta konstelasi debu, Pak Bronto teringat sesuatu. Di gudang belakang rumahnya, di bawah tumpukan majalah bekas bertema "Merajut dengan Usus Dua Belas Jari" dan di samping sebuah mesin jahit antik yang konon bisa menjahit ruang dan waktu jika diberi benang yang tepat, tersimpan sebuah pusaka keluarga: alat pel warisan dari Nenek Buyutnya, Nenek Surtikanti.
+
+Alat pel itu adalah sebuah keajaiban desain pra-monopoli. Gagangnya terbuat dari kayu jati solid yang diukir halus dengan motif awan mega mendung—sebuah ironi mengingat fungsinya untuk membersihkan. Kepala pelnya bukan kain biasa, melainkan jalinan serat tumbuhan aneh berwarna ungu redup yang Nenek Surtikanti selalu sebut sebagai "Serat Rembulan Basah". Menurut legenda keluarga, serat ini hanya bisa dipanen saat bulan purnama gerhana parsial di lereng gunung keramat yang dijaga oleh sekawanan tapir pemalu. Pak Bronto selalu menganggap cerita itu bualan, tapi dia tidak pernah meragukan kemampuan mengepel alat itu. Dulu, Nenek Surtikanti bisa membuat lantai paling kotor sekalipun berkilau seperti cermin hanya dengan beberapa usapan lembut. Alat pel inilah yang menjadi saksi bisu kejayaan lantai keluarga Samosir selama beberapa generasi. Benda ini, yang selama ini terlupakan, mungkin adalah kunci perlawanannya terhadap tirani kebersihan Pelita Kilau Abadi.
+
+## Bab 3: Gosip di Gang Bersih Sekali dan Kemunculan Profesor Linglung
+
+Berita tentang kesulitan mendapatkan alat pel yang layak menyebar seperti tumpahan minyak di permukaan air tenang Kota Gosok. Di Gang Bersih Sekali, sebuah lorong sempit yang ironisnya kini sering terlihat berdebu di sudut-sudutnya, ibu-ibu rumah tangga berkumpul bukan lagi untuk bertukar resep kue lapis legit, melainkan untuk bertukar tips membersihkan lantai secara ilegal.
+
+"Saya dengar Bu Parmi di blok sebelah mencoba menggunakan roti tawar basi yang dilembabkan. Katanya lumayan mengangkat debu, tapi meninggalkan remah," bisik seorang ibu, matanya awas mengamati sekitar seolah membahas rencana kudeta.
+
+"Ah, itu tidak ada apa-apanya. Tetangga saya, Pak Udin, melatih hamster peliharaannya untuk memakai spons kecil di kaki mereka. Efektif, katanya, tapi proses pelatihannya memakan waktu berbulan-bulan dan memerlukan kesabaran setingkat biksu Shaolin," timpal yang lain.
+
+Di tengah obrolan absurd ini, muncul desas-desus tentang sosok eksentrik bernama Profesor Piko Linglung. Profesor Linglung adalah seorang ilmuwan independen yang tinggal di laboratorium reyot di atas toko reparasi jam weker tua. Reputasinya campur aduk; sebagian menganggapnya jenius yang disalahpahami, sebagian lagi menganggapnya orang aneh yang pernah mencoba membuat pemanggang roti bertenaga endorfin.
+
+Konon, Profesor Linglung sedang mengerjakan proyek rahasia: menciptakan alternatif alat pel Pelita Kilau Abadi. Beberapa saksi mata mengaku melihat asap berwarna pelangi keluar dari cerobong laboratoriumnya di malam hari, disertai suara dentuman ritmis yang mirip lagu disko tahun 70-an yang dimainkan dengan kecepatan ganda. Ada juga yang mengklaim melihat sang profesor sedang menguji coba prototipe pel yang bisa bergerak sendiri, ditenagai oleh reaksi kimia antara cuka dan soda kue dalam skala masif, meskipun prototipe itu dilaporkan lebih sering menabrak tembok daripada membersihkan lantai.
+
+Rumor ini menjadi semacam harapan bagi warga Kota Gosok yang putus asa. Mereka membayangkan Profesor Linglung sebagai pahlawan tanpa tanda jasa, seorang Ksatria Pel yang akan membebaskan mereka dari cengkeraman Pelita Kilau Abadi. Namun, ada juga yang skeptis. Mengingat rekam jejak Profesor Linglung (proyek sebelumnya termasuk sisir anti-gravitasi yang malah membuat rambut penggunanya melayang ke langit-langit dan sepatu yang bisa memprediksi cuaca tapi hanya akurat jika dipakai di planet Jupiter), kemungkinan besar proyek alat pelnya akan berakhir sebagai bencana komedi lainnya. Ini bisa jadi hanya pengalih perhatian dari masalah sebenarnya.
+
+## Bab 4: Operasi Senyap dan Serat Rembulan Basah
+
+Pak Bronto, setelah membersihkan debu tebal dari alat pel Nenek Surtikanti, merasakan kembali harapan. Gagang kayu jatinya terasa kokoh di tangan, dan serat ungu redup di kepala pelnya, meskipun kering dan kaku karena lama tak terpakai, memancarkan aura efisiensi kuno. Masalahnya, bagaimana cara mengaktifkan kembali "Serat Rembulan Basah" ini? Nenek Surtikanti tidak meninggalkan instruksi tertulis, hanya petuah samar tentang "air mata embun pagi dari daun talas yang merindukan bulan".
+
+Pak Bronto menganggap petuah itu terlalu puitis untuk ukuran instruksi pembersihan. Namun, dalam keputusasaannya, ia memutuskan untuk mencoba. Selama seminggu penuh, setiap subuh sebelum matahari terbit, Pak Bronto menyelinap ke taman kota, membawa wadah kecil, dan dengan sabar mengumpulkan tetesan embun dari daun-daun talas terbesar yang bisa ia temukan. Para penjaga taman mulai curiga, mengira Pak Bronto sedang melakukan ritual aneh atau mungkin mencoba berkomunikasi dengan dunia peri urban.
+
+Setelah mengumpulkan cukup "air mata embun pagi" (yang sebenarnya hanyalah embun biasa, tapi Pak Bronto merasa perlu menghormati terminologi Nenek Surtikanti), ia dengan hati-hati membasahi Serat Rembulan Basah. Ajaibnya, serat-serat itu perlahan melunak dan mengembang, mengeluarkan aroma samar seperti tanah setelah hujan dan sedikit ozon. Warnanya berubah dari ungu redup menjadi ungu terang yang berdenyut lembut.
+
+Malam itu, Pak Bronto melakukan uji coba pertamanya. Dengan gerakan yang ia ingat dari cara Nenek Surtikanti mengepel, ia mulai membersihkan lantai ruang tamunya yang kusam. Hasilnya spektakuler. Setiap usapan alat pel pusaka itu seolah menyedot debu dan kotoran dengan kekuatan magnetik. Lantai keramiknya kembali berkilau seperti baru, memantulkan cahaya lampu dengan cemerlang hingga Pak Bronto bisa melihat bayangan cicak di dinding dengan jelas. Cicak itu tampak terkesan.
+
+Kabar tentang lantai Pak Bronto yang mendadak kinclong menyebar lebih cepat dari diskon tengah malam di toko daring. Tetangga-tetangga mulai berbisik. Beberapa mengira Pak Bronto menemukan cara ilegal mendapatkan pasokan Pelita Kilau Abadi. Yang lain menduga ia menggunakan jasa pembersih profesional dari luar kota. Tak ada yang menyangka bahwa solusinya berasal dari alat pel kuno dan embun pagi.
+
+## Bab 5: Pembersih Bayangan dan Sebuah Kebenaran yang Mengecewakan
+
+Sementara Pak Bronto menikmati lantai bersihnya secara diam-diam, rumor lain mulai beredar, lebih terstruktur dan misterius daripada sekadar tips pembersihan aneh. Rumor itu menyebutkan adanya sebuah kelompok rahasia bernama "Pembersih Bayangan". Mereka dikatakan sebagai perlawanan bawah tanah terhadap monopoli Pelita Kilau Abadi, beroperasi di malam hari, meninggalkan lantai-lantai berkilau di rumah-rumah warga yang terpilih secara acak sebagai tanda perlawanan.
+
+Deskripsi tentang Pembersih Bayangan ini sangat heroik. Mereka digambarkan bergerak tanpa suara, bersenjatakan alat pel modifikasi buatan sendiri, dan memiliki kode etik ketat yang melarang meninggalkan jejak kaki atau helai rambut di lokasi pembersihan. Beberapa orang bahkan mengklaim telah melihat siluet mereka melompat dari atap ke atap, gagang pel berkilauan di bawah sinar bulan. Harapan warga Kota Gosok membumbung tinggi. Mungkin ini adalah akhir dari tirani Pelita Kilau Abadi. Mungkin para pahlawan ini akan membocorkan rahasia membuat alat pel efektif atau memimpin pemberontakan massal.
+
+Namun, kebenaran, seperti sering terjadi di Kota Gosok, jauh lebih absurd dan sedikit mengecewakan. Suatu malam, saat sedang berjalan pulang dari membeli roti gambang kesukaannya, Pak Bronto secara tidak sengaja melewati sebuah sanggar senam tua yang sudah lama terbengkalai. Dari jendela yang pecah, ia mendengar suara musik ritmis dan seruan-seruan terkoordinasi. Penasaran, ia mengintip ke dalam.
+
+Apa yang dilihatnya bukanlah markas rahasia pemberontak. Di dalam sanggar yang remang-remang itu, belasan orang berpakaian serba hitam sedang melakukan... tarian sinkronisasi menggunakan alat pel Pelita Kilau Abadi. Gerakan mereka anggun dan presisi, mengayunkan alat pel seperti pedang samurai, berputar, dan meluncur di lantai dengan gaya yang anehnya memesona. Mereka adalah "Pembersih Bayangan" yang legendaris itu. Ternyata, mereka bukanlah kelompok perlawanan, melainkan klub penggemar tari interpretatif menggunakan alat pel. Obsesi mereka bukanlah menggulingkan monopoli, melainkan mencapai kesempurnaan artistik dalam "Mopping-Fu", seni bela diri (atau lebih tepatnya seni tari) menggunakan alat pel. Lantai berkilau yang mereka tinggalkan bukanlah simbol perlawanan, melainkan hasil sampingan dari latihan intensif mereka. Pak Bronto menghela napas. Harapan akan adanya perlawanan terorganisir pupus sudah, tergantikan oleh pemahaman bahwa beberapa orang memang memiliki cara yang sangat unik untuk mengisi waktu luang. Ini adalah sebuah pengalih perhatian yang sempurna dari inti masalah.
+
+## Bab 6: Konfrontasi Tak Sengaja dan Kebenaran di Balik Hologram
+
+Pak Bronto memutuskan untuk menyimpan rahasia alat pel Nenek Surtikanti untuk dirinya sendiri. Ia hanya ingin lantai yang bersih, bukan revolusi. Namun, takdir punya rencana lain, rencana yang melibatkan pertemuan tak terduga dan sedikit kecerobohan.
+
+Suatu hari, saat sedang asyik mengagumi kilau lantainya, bel pintu rumah Pak Bronto berbunyi. Di depan pintu berdiri dua sosok berjas hitam kaku dengan logo Pelita Kilau Abadi tersemat di kerah mereka. Mereka adalah "Inspektur Kebersihan Lantai" dari Pelita Kilau, unit khusus yang tugasnya memastikan tidak ada warga yang menggunakan alat pel non-standar atau metode pembersihan ilegal.
+
+"Selamat siang, Bapak Bronto Samosir," ujar salah satu inspektur dengan nada datar tanpa emosi. "Kami menerima laporan anonim mengenai tingkat kebersihan lantai yang mencurigakan di kediaman Anda. Kami perlu melakukan inspeksi."
+
+Panik, Pak Bronto mencoba menghalangi mereka masuk, beralasan sedang ada eksperimen memasak berbahaya yang melibatkan durian dan petasan. Tapi para inspektur tidak terpengaruh. Mereka berhasil masuk dan mata mereka langsung tertuju pada alat pel Nenek Surtikanti yang bersandar manis di sudut ruangan, Serat Rembulan Basahnya masih sedikit lembab dan berkilauan samar.
+
+"Ini... ini bukan produk kami!" seru inspektur kedua, matanya membelalak ngeri seolah baru saja melihat kecoa terbang mengenakan topi bowler.
+
+Situasi memanas. Para inspektur mencoba menyita alat pel pusaka itu. Pak Bronto, didorong oleh naluri melindungi warisan keluarga (dan haknya atas lantai bersih), melawan. Terjadilah perebutan alat pel yang canggung dan tidak heroik sama sekali, lebih mirip adegan komedi slapstick daripada konfrontasi dramatis. Di tengah kekacauan itu, alat pel terayun dan secara tidak sengaja menekan tombol interkom darurat Pelita Kilau Abadi yang terpasang di dinding (semua rumah di Kota Gosok diwajibkan memasangnya sebagai bagian dari "Paket Layanan Kebersihan Total").
+
+Tiba-tiba, layar interkom menyala, menampilkan hologram tiga dimensi berkualitas rendah dari Ibu Jengki Pelita, sang CEO misterius. Namun, kali ini ada gangguan teknis. Hologramnya berkedip-kedip, dan di belakang gambar Ibu Jengki yang kaku, terlihat sekilas pemandangan sebuah ruangan kecil yang berantakan, dipenuhi tumpukan piring kotor dan... seorang remaja laki-laki tanggung berkacamata tebal yang sedang asyik bermain gim video sambil mengoperasikan kontrol hologram dengan kakinya.
+
+Semua orang terdiam. Para inspektur membeku. Pak Bronto berhenti menarik alat pelnya. Hologram Ibu Jengki tiba-tiba berkata dengan suara cempreng si remaja, "Ups! Salah pencet! Aduh, Mak, jangan sekarang, lagi seru nih lawan bos naga!"
+
+Kebenaran terungkap dengan cara paling absurd. Ibu Jengki Pelita yang misterius dan berkuasa itu ternyata hanyalah persona yang dikendalikan oleh anak laki-lakinya yang malas dari kamarnya yang berantakan. Seluruh imperium Pelita Kilau Abadi, monopoli alat pel yang mencengkeram Kota Gosok, dijalankan oleh seorang remaja gamer yang mungkin lebih peduli pada skor tingginya daripada kebersihan lantai pelanggannya.
+
+## Bab 7: Pasca-Monopoli yang Sama Absurdnya
+
+Terungkapnya "dalang" di balik Pelita Kilau Abadi menyebabkan kekacauan singkat. Harga saham perusahaan (jika memang ada) anjlok secara imajiner. Para inspektur kebersihan lantai pulang dengan bingung, meninggalkan Pak Bronto sendirian dengan alat pel pusakanya dan lantai yang tetap berkilau.
+
+Namun, anehnya, monopoli itu tidak langsung runtuh. Remaja di balik hologram Ibu Jengki, setelah dimarahi ibunya (yang ternyata adalah akuntan paruh waktu biasa), dengan enggan mengeluarkan kebijakan baru: diskon 10% untuk kain pel isi ulang jika membeli minimal selusin, dan peluncuran produk baru "Pelita Kilau Gamer Edition" dengan lampu LED RGB di gagangnya.
+
+Kota Gosok tidak kembali ke era keemasan per-pel-an seperti dulu. Pelita Kilau Abadi masih menjadi pemain dominan, meskipun cengkeramannya sedikit melonggar. Beberapa pengusaha kecil mulai berani mencoba memproduksi alat pel alternatif, terinspirasi (atau mungkin ngeri) oleh kisah Pak Bronto dan Serat Rembulan Basah. Profesor Piko Linglung akhirnya berhasil meluncurkan alat pel bertenaga cuka dan soda kuenya, meskipun pembeli disarankan untuk memakainya di luar ruangan dan menggunakan kacamata pelindung.
+
+Pak Bronto sendiri kembali ke kehidupan tenangnya, sesekali membersihkan lantai dengan alat pel Nenek Surtikanti, menikmati kilaunya yang otentik. Ia tidak menjadi pahlawan revolusi, tapi ia memiliki lantai terbersih di kompleksnya, dan itu sudah cukup baginya. Ia bahkan mulai meneliti lebih lanjut tentang Serat Rembulan Basah, bertanya-tanya apakah legenda tentang tapir pemalu di gunung keramat itu benar adanya.
+
+Kota Gosok tetaplah Kota Gosok, tempat obsesi pada kebersihan bertemu dengan absurditas sehari-hari. Monopoli alat pel mungkin telah goyah, tetapi logika aneh yang mendasarinya tetap ada, memastikan bahwa kehidupan di sana tidak akan pernah benar-benar normal atau membosankan. Setidaknya, lantainya sekarang sedikit lebih bersih, meskipun dengan cara yang sangat, sangat aneh. Dan Pak Bronto? Ia sekarang sedang mempertimbangkan untuk menulis buku tentang filosofi kebersihan lantai berdasarkan pengalaman Nenek Surtikanti, mungkin dengan cicak di dindingnya sebagai rekan penulis.
+
+---
+**Illustration:** "A slightly disheveled elderly Indonesian man, Pak Bronto, proudly holding an ancient, ornate wooden mop with a faintly glowing purple fibrous head ('Serat Rembulan Basah'). He stands admiring his absurdly shiny floor in a modest living room. In the reflection on the floor, we see two stiff inspectors in black suits looking shocked, and a glitching, low-quality hologram of a stern woman ('Ibu Jengki') flickering to reveal a messy teenager playing video games behind it. A gecko on the wall seems to be watching the scene with amusement."

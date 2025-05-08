@@ -1,0 +1,34 @@
+# Regulasi Handuk Demi Keinginan Terkabul
+
+## Insiden Sarapan dan Algoritma yang Sedang Bersin
+
+Semua bermula pada Selasa pagi yang sama sekali tidak istimewa, kecuali fakta bahwa Barnaby Butterfield, seorang pria yang pekerjaannya melibatkan penghitungan probabilitas hal-hal yang sangat tidak mungkin terjadi (seperti kemungkinan seekor tapir secara spontan belajar bermain ukulele), baru saja menumpahkan teh paginya ke keyboard kesayangannya. Ini bukan sembarang keyboard; ini adalah keyboard ergonomis dengan lampu latar RGB yang diklaim mampu meningkatkan produktivitas sebesar 0.03% (angka yang, ironisnya, juga dihitung oleh Barnaby).
+
+Teh tersebut, Earl Grey dengan sedikit susu dan tanpa gula (karena gula, menurut penelitian terbaru Barnaby, meningkatkan kemungkinan salah ketik sebesar 0.0012%), merembes ke dalam sirkuit rumit keyboard dan menyebabkan program analisis statistik yang sedang berjalan—yang saat itu sedang memproses data tentang korelasi antara pola cuaca dan penjualan payung berwarna cerah—mengalami apa yang secara teknis bisa disebut sebagai "bersin digital". Algoritma itu, dalam kebingungan sesaatnya, secara acak menghubungkan dua set data yang paling tidak berhubungan yang bisa dibayangkannya: data penjualan lilin ulang tahun dari sebuah toko kerajinan tangan di Slough dan data kepuasan pelanggan terhadap handuk mandi dari survei konsumen tahun lalu.
+
+Hasilnya adalah sebuah grafik yang, jika dilihat sekilas, tampak seperti coretan anak kecil yang sedang marah. Namun, bagi mata terlatih Barnaby (yang meskipun sedikit terganggu oleh kehilangan keyboardnya, tetap memiliki ketajaman analisis yang menyerupai elang yang sangat bosan), grafik itu menunjukkan sebuah anomali statistik yang begitu aneh, begitu tidak masuk akal, sehingga *pasti* benar.
+
+Grafik itu, setelah diterjemahkan dari bahasa algoritma-yang-sedang-flu ke bahasa manusia-yang-mulai-pusing, menyatakan dengan kepastian 99.9998% (margin error 0.0002%, sebagian besar disebabkan oleh sisa-sisa teh) bahwa keinginan ulang tahun memiliki kemungkinan *sedikit* lebih besar untuk terwujud jika ditiupkan di atas lilin ulang tahun *berlapis lilin lebah murni, berbentuk dodekahedron, dan beraroma lavender samar*, HANYA JIKA, dan ini adalah bagian pentingnya, orang yang meniup lilin tersebut sedang mengenakan *handuk mandi berbahan katun Mesir murni, tenunan 800gsm, dengan warna spesifik "Biru Langit Pucat Saat Fajar" (kode Pantone 2707 C)*.
+
+## Kepanikan Handuk Global dan Pasar Gelap Lilin
+
+Barnaby, sebagai seorang profesional, merasa wajib melaporkan temuannya. Dia mengirim email singkat ke atasannya, Cuthbert Dribble, seorang pria yang terkenal karena kemampuannya untuk mengubah laporan paling menarik sekalipun menjadi memo yang sangat membosankan. Namun, entah bagaimana, email Barnaby salah alamat dan malah terkirim ke Brenda Gasket, seorang jurnalis investigasi lepas yang memiliki reputasi menemukan skandal di tempat-tempat yang paling tidak terduga (dia pernah mengungkap jaringan pencucian uang internasional yang beroperasi melalui kompetisi merajut tingkat desa).
+
+Brenda, mencium bau cerita (yang agak aneh, seperti campuran lavender dan katun lembab), segera menerbitkan artikel berjudul: "WISH YOU WERE HERE (Dengan Handuk yang Tepat): Ilmu Pengetahuan Membuktikan Keinginan Ulang Tahun Anda Sia-sia Tanpa Tekstil Tertentu!"
+
+Dunia, seperti yang sering terjadi ketika dihadapkan pada kombinasi ilmu pengetahuan yang meragukan dan potensi keuntungan pribadi, bereaksi dengan kepanikan yang terukur. Dalam semalam, handuk mandi dengan spesifikasi "Biru Langit Pucat Saat Fajar" (kode Pantone 2707 C) lenyap dari pasaran. Orang-orang menyerbu toko-toko perlengkapan rumah tangga, berkelahi memperebutkan handuk terakhir, atau mencoba mewarnai handuk putih mereka sendiri dengan hasil yang biasanya lebih mirip "Abu-abu Mendung Berkepanjangan" atau "Ungu Memar Misterius".
+
+Sementara itu, lilin dodekahedron berlilin lebah dengan aroma lavender samar menjadi komoditas panas. Toko-toko kerajinan tangan kecil tiba-tiba dikerumuni pelanggan yang putus asa, siap membayar harga selangit untuk sebungkus lilin kecil. Pasar gelap bermunculan di gang-gang belakang, di mana lilin selundupan diperdagangkan dengan bisik-bisik, sering kali dipotong dengan parafin murahan atau diberi aroma lavender palsu yang baunya lebih mirip pembersih toilet.
+
+Pemerintah berbagai negara, bingung harus berbuat apa, membentuk komite-komite darurat untuk "Mengkaji Implikasi Handuk-Lilin terhadap Stabilitas Keinginan Nasional". Birokrasi bekerja lembur, merancang formulir baru (Formulir HBL-17b: Aplikasi Verifikasi Kesesuaian Handuk dan Lilin untuk Keinginan Ulang Tahun) dan mempertimbangkan penerapan pajak handuk biru.
+
+## Realitas Barnaby yang Tidak Berubah
+
+Di tengah kekacauan global ini, Barnaby Butterfield tetap relatif tidak terpengaruh. Keyboardnya sudah diganti (kali ini model anti-tumpahan, yang menurut perhitungannya sendiri hanya 87% efektif melawan teh Earl Grey). Dia sekarang sedang sibuk menghitung korelasi antara pola migrasi burung camar dan harga saham perusahaan produsen keripik kentang rasa cuka garam.
+
+Dia agak bingung mengapa orang-orang begitu heboh. Bagaimanapun, peningkatannya hanya sepersekian persen. Secara statistik, itu nyaris tidak signifikan. "Orang-orang ini," gumamnya sambil menyesap teh barunya (kali ini Lapsang Souchong, sebagai tindakan pencegahan), "benar-benar perlu belajar tentang interval kepercayaan."
+
+Satu-satunya dampak langsung pada Barnaby adalah kenyataan bahwa handuk mandi lamanya, yang secara kebetulan berwarna sangat mirip dengan "Biru Langit Pucat Saat Fajar", tiba-tiba menjadi sangat berharga. Tetangganya, Nyonya Periwinkle, menawarinya pasokan biskuit jahe seumur hidup untuk handuk itu. Barnaby mempertimbangkannya sejenak – biskuit jahe Nyonya Periwinkle memang legendaris – tetapi akhirnya menolak. Bukan karena dia percaya pada kekuatan handuk-lilin itu, tetapi karena handuk itu sangat nyaman dan sudah pas lekuknya dengan bentuk tubuhnya setelah bertahun-tahun digunakan. Beberapa hal, pikir Barnaby, lebih penting daripada keinginan ulang tahun atau statistik yang meragukan. Terutama kenyamanan handuk mandi yang pas.
+
+---
+**Illustration:** "A chaotic department store scene where frantic shoppers are fighting over pale blue bath towels under a large banner reading 'Pantone 2707 C ONLY!'. In the foreground, a shady character in a trench coat discreetly offers a small, oddly shaped lavender candle to a nervous customer. In the background, Barnaby Butterfield calmly sips tea, looking slightly puzzled by the surrounding mayhem, next to a computer displaying a nonsensical graph."

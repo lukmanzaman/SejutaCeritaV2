@@ -1,0 +1,106 @@
+# Kisah Kusut Pengundang Gerimis di Negeri Selalu Lembap
+
+Republik Genangan Abadi adalah negeri yang, sesuai namanya, selalu tampak seperti baru saja diguyur hujan atau sedang bersiap-siap untuk diguyur lagi. Bukan hujan deras yang dramatis, melainkan gerimis abadi yang membuat segalanya terasa sedikit lembap, kaus kaki sulit kering sempurna, dan bisnis payung serta jas hujan mengalami kejayaan sepanjang tahun. Di tengah lanskap yang didominasi genangan air inilah, sebuah tikar anyaman legendaris menjadi pusat perhatian setidaknya sekali setahun, diawasi oleh penjaganya yang setia namun pencemas, Tuan Tikaram. Tikar itu bukan sembarang tikar; ia adalah Tikar Penentu Cuaca, artefak pusaka yang konon mampu memodifikasi—sedikit—intensitas gerimis melalui sebuah tarian ritual. Tahun ini, bagaimanapun, situasinya sedikit lebih licin dari biasanya. Penari yang terpilih adalah Nona Rintik yang antusias tapi kikuk, sementara Profesor Basah, ahli meteorologi lokal yang terkenal dengan prediksinya yang spektakuler salah, justru meramalkan fenomena mustahil: sinar matahari.
+
+## ## Republik Genangan Abadi dan Kegelisahan Tuan Tikaram
+
+Hidup di Republik Genangan Abadi memiliki ritme tersendiri. Percakapan sering dimulai dengan keluhan tentang tingkat kelembapan hari itu ("Astaga, kelembapannya mencapai 87 persen lagi, jemuran kapan keringnya?") atau perdebatan sengit mengenai merek semir sepatu anti-jamur terbaik. Arsitektur bangunannya pun unik, dengan talang air berukuran super dan fondasi yang sedikit ditinggikan untuk mengantisipasi genangan yang lebih antusias dari biasanya. Warganya, meskipun sering mengeluh, diam-diam merasa bangga dengan keunikan cuaca mereka. Mereka bahkan punya festival tahunan "Lomba Jalan Cepat Menghindari Cipratan".
+
+Di jantung tradisi (dan kegelisahan) republik ini adalah Tuan Tikaram. Ia adalah generasi ketujuh belas penjaga Tikar Penentu Cuaca, sebuah tanggung jawab yang ia pikul dengan keseriusan setara menjaga kestabilan ekonomi galaksi kecil. Kantornya—sebuah ruangan kecil yang dijaga kelembapannya secara obsesif di Balai Kota—dipenuhi higrometer, kipas angin mini, dan berbagai jenis kamper anti-ngengat. Tikar itu sendiri, terbuat dari serat tanaman *Serat Gundah* yang hanya tumbuh di lereng Gunung Merenung saat bulan purnama berawan, terhampar di tengah ruangan di atas panggung rendah.
+
+Tikar itu berwarna cokelat kusam dengan pola geometris rumit yang, menurut legenda, diciptakan oleh penenun kuno yang terinspirasi oleh bentuk awan kumulonimbus yang sedang murung. Tuan Tikaram merawatnya dengan penuh dedikasi: menyedot debunya setiap hari dengan penyedot debu mini bertenaga baterai (karena listrik sering korslet akibat kelembapan), menyekanya dengan kain lap khusus yang direndam embun pagi (yang ironisnya melimpah ruah), dan secara berkala membisikkan kata-kata penyemangat agar serat-seratnya tidak merasa kesepian.
+
+Namun, belakangan ini, Tuan Tikaram tampak lebih cemas dari biasanya. Bukan hanya karena Tarian Hujan tahunan semakin dekat, tapi karena ia menemukan sebuah anomali kecil pada tikar kesayangannya. Di bagian tepi kiri-tengah, ada sebuah gumpalan kecil yang terasa sedikit lebih menonjol dari biasanya. Gumpalan itu tidak merusak pola anyaman secara signifikan, tapi cukup untuk membuat permukaan tikar tidak rata sempurna. "Gumpalan misterius," gumamnya pada suatu sore yang sangat lembap, sambil menusuk-nusuk gumpalan itu dengan jari telunjuknya. "Apa artinya ini? Pertanda buruk? Atau hanya serat yang sedikit membangkang?" Kegelisahannya semakin menjadi saat ia memikirkan siapa yang akan menari di atas tikar tahun ini.
+
+## ## Nona Rintik, Penari yang Dipilih Undian Takdir (dan Kesalahan Administratif)
+
+Proses pemilihan penari untuk Tarian Hujan di Republik Genangan Abadi adalah contoh sempurna birokrasi yang berpadu dengan ketidakberuntungan statistik. Setiap warga negara yang sudah memiliki KTP (Kartu Tanda Penduduk basah) wajib memasukkan namanya ke dalam guci undian raksasa yang terbuat dari tanah liat kedap air. Pengundian dilakukan saat puncak musim gerimis (yang sulit dibedakan dari musim lainnya), dipimpin oleh Walikota sendiri, menggunakan penjepit jemuran perak sebagai alat pengambil nama.
+
+Tahun ini, setelah prosesi pengadukan guci yang khidmat diiringi musik gamelan bernuansa tetesan air, nama yang ditarik adalah: Nona Rintik.
+
+Nona Rintik adalah seorang pustakawati junior di Perpustakaan Apung Kota, dikenal karena kecintaannya pada buku roman picisan dan kecenderungannya untuk tersandung kabel pengisi daya tablet atau tumpukan buku yang diletakkan sembarangan. Kemampuan menarinya, bisa dibilang, setara dengan kemampuan seekor siput melakukan tarian salsa. Antusiasmenya tinggi, tapi koordinasi geraknya adalah konsep yang asing baginya. Kabar kemenangannya disambut dengan campuran antara kebingungan dan sedikit kepanikan di kalangan pejabat kota. Ada desas-desus bahwa namanya bisa terpilih karena tiket undiannya sedikit lebih lembap dari yang lain sehingga menempel pada penjepit perak Walikota—sebuah kesalahan administratif kecil dengan potensi dampak meteorologis yang belum diketahui.
+
+Latihan Nona Rintik di bawah pengawasan Tuan Tikaram (yang berdiri di pinggir dengan alat pel di tangan, siap menyeka keringat dinginnya sendiri) adalah tontonan yang... unik. Gerakan tariannya, yang seharusnya mengalir anggun seperti aliran air di selokan, lebih mirip bebek terkejut yang mencoba melepaskan kakinya dari lumpur hisap. Langkah khasnya yang paling konsisten adalah gerakan terpeleset kecil yang hampir selalu berakhir dengan ia nyaris jatuh, namun entah bagaimana berhasil menjaga keseimbangan di detik terakhir.
+
+"Nona Rintik, tolong! Gerakan nomor tiga itu meniru gemulai daun talas diembus angin pagi, bukan traktor terguling!" seru Tuan Tikaram, suaranya bergetar karena cemas. Ia terutama khawatir Nona Rintik akan tersandung—atau lebih buruk lagi, mendarat dengan keras—di atas gumpalan misterius di tikar keramat itu. Setiap kali Nona Rintik bergerak mendekati area gumpalan, Tuan Tikaram terlihat menahan napas, wajahnya sepucat kertas tisu yang basah.
+
+## ## Teori Cangkir Terbang Profesor Basah
+
+Menambah kerumitan situasi adalah kehadiran Profesor Aluvius Basah, Kepala Departemen Meteorologi Eksperimental dan Prediksi Imajinatif Universitas Genangan Jaya. Profesor Basah adalah sosok flamboyan dengan kacamata tebal dan jas lab yang selalu tampak sedikit kusut dan berbau ozon samar. Ia terkenal karena teorinya yang berani, inovatif, dan hampir selalu salah total. Prediksinya lebih sering menjadi bahan tertawaan daripada panduan praktis.
+
+Beberapa minggu sebelum Tarian Hujan, Profesor Basah mengadakan konferensi pers darurat di kantornya yang dipenuhi peta cuaca aneh dan model awan yang terbuat dari kapas dan lem. "Warga Genangan Abadi yang terhormat!" ia memulai dengan suara menggelegar, mengabaikan fakta bahwa hanya ada tiga wartawan lokal (satu sedang sibuk mengeringkan buku catatannya dengan pengering rambut portabel) dan seekor kucing belang yang tertidur di atas proyektor.
+
+"Setelah analisis mendalam terhadap data satelit non-konvensional dan observasi pola migrasi cangkir teh bekas di kantin universitas," lanjutnya, menunjuk sebuah grafik rumit yang menampilkan panah-panah berkelok melintasi gambar cangkir keramik, "Saya sampai pada kesimpulan yang mengejutkan! Dalam waktu dekat, bertepatan dengan jadwal Tarian Hujan, Republik kita akan mengalami fenomena cuaca yang belum pernah terjadi sebelumnya: Sinar Matahari Penuh!"
+
+Ruangan itu hening sejenak, hanya terdengar dengkuran halus si kucing dan suara tetesan air dari AC yang bocor. Kemudian, salah satu wartawan bertanya dengan ragu, "Profesor, apakah Anda yakin? Maksud saya... matahari? Di sini?"
+
+"Tentu saja!" balas Profesor Basah dengan percaya diri. "Anomali atmosferik yang disebabkan oleh turbulensi aerodinamis dari formasi cangkir teh yang terbang dalam kelompok besar menuju selatan telah menciptakan 'jendela cerah' temporer. Sains tidak bisa dibantah!"
+
+Berita prediksi Profesor Basah menyebar dengan cepat, menimbulkan kehebohan ringan. Bukan karena orang-orang percaya akan datangnya matahari (itu dianggap terlalu absurd, bahkan untuk standar Genangan Abadi), tetapi karena prediksi itu secara langsung menantang fungsi Tikar Penentu Cuaca dan Tarian Hujan. Jika matahari akan bersinar, lalu apa gunanya menari untuk mengatur gerimis? Beberapa warga mulai mempertanyakan tradisi, sementara yang lain menganggap Profesor Basah sudah benar-benar kehilangan akal sehatnya akibat terlalu banyak menghirup uap air laboratorium. Tuan Tikaram, mendengar berita ini, hanya bisa menggelengkan kepala dan semakin erat memegang botol semprot anti-jamurnya.
+
+## ## Misteri Anyaman dan Gumpalan yang Mengganggu
+
+Semakin dekat hari pelaksanaan Tarian Hujan, Tuan Tikaram semakin terobsesi dengan Tikar Penentu Cuaca, khususnya gumpalan misterius itu. Ia menghabiskan berjam-jam meneliti arsip-arsip kuno berdebu di perpustakaan Balai Kota (dengan hati-hati agar tidak basah), mencari petunjuk tentang makna pola anyaman atau catatan tentang anomali serupa di masa lalu.
+
+Legenda seputar tikar itu sendiri sudah cukup absurd. Konon, proses pembuatannya memakan waktu 999 hari oleh seribu penenun perawan yang hanya boleh bekerja saat suasana hati mereka sedang melankolis dan hanya meminum air embun yang dikumpulkan dari kelopak bunga *Melati Merana*. Serat *Serat Gundah* yang digunakan dipercaya memiliki kemampuan menyerap dan memanipulasi partikel air di udara. Setiap pola geometris pada tikar melambangkan jenis awan atau presipitasi yang berbeda: pola zig-zag kecil untuk gerimis halus, pola spiral untuk hujan berputar (fenomena langka tapi pernah tercatat), pola kotak-kotak untuk hujan es seukuran kacang polong (terjadi sekali pada abad ke-12 dan menyebabkan kepanikan massal), dan pola gelombang untuk hujan biasa. Tidak ada catatan tentang pola yang melambangkan gumpalan.
+
+Tuan Tikaram bahkan mencoba berkonsultasi dengan Nenek Laksmi, penenun tertua di republik yang konon ingatannya setajam jarum tenun. Tapi Nenek Laksmi, setelah memeriksa gumpalan itu sambil mengunyah sirih, hanya berkata, "Oh, itu? Mungkin salah satu penenun dulu sedang mengantuk atau benangnya kusut. Biasa saja." Jawaban ini sama sekali tidak menenangkan Tuan Tikaram. Baginya, tidak ada yang "biasa saja" jika menyangkut Tikar Penentu Cuaca.
+
+Ia mulai mengembangkan teori-teori sendiri. Mungkinkah gumpalan itu adalah simpul energi kosmik yang terperangkap? Atau pesan tersembunyi dari para penenun kuno? Atau jangan-jangan, itu adalah titik lemah di mana kekuatan tikar bisa bocor atau malah bekerja secara terbalik? Ia mencoba mengukur suhu di sekitar gumpalan dengan termometer inframerah presisi tinggi, hasilnya normal. Ia mencoba mendengarkannya dengan stetoskop, hanya terdengar suara serat yang bergesekan pelan. Gumpalan itu tetap menjadi misteri yang mengganggu pikirannya, sebuah detail kecil yang mengancam ritual sakral yang telah ia jaga seumur hidupnya.
+
+Dalam sebuah tangen samping yang khas pemikiran Tuan Tikaram, ia bahkan sempat khawatir kalau gumpalan itu disebabkan oleh ngengat jenis baru yang kebal kamper dan memiliki selera aneh terhadap serat legendaris. Ia menghabiskan satu malam penuh berjaga di samping tikar dengan senter dan kaca pembesar, mencari tanda-tanda hama mikroskopis pemakan takdir, namun tidak menemukan apa pun kecuali beberapa butir debu yang tampak mencurigakan.
+
+## ## Latihan Terakhir dan Insiden Kaus Kaki
+
+Sehari sebelum hari H, Nona Rintik menjalani latihan terakhirnya di Balai Kota. Tuan Tikaram, yang tingkat stresnya sudah setara dengan tekanan air di dasar palung laut terdalam, mengawasinya dengan mata elang. Nona Rintik, mungkin merasakan tekanan, tampak lebih kikuk dari biasanya. Ia hampir tersandung tali sepatunya sendiri dua kali, menabrak pot tanaman hias tiga kali, dan nyaris mendarat tepat di atas gumpalan keramat itu setidaknya lima kali. Setiap kali kakinya melayang di dekat area terlarang itu, Tuan Tikaram tersentak dan mengeluarkan suara "eep!" kecil yang tertahan.
+
+Di tengah kekacauan latihan itu, terjadi insiden kecil namun signifikan (setidaknya bagi Tuan Tikaram). Karena terburu-buru pagi itu setelah terjaga semalaman memikirkan ngengat tak kasat mata, Tuan Tikaram secara tidak sengaja mengenakan kaus kaki yang berbeda: satu berwarna abu-abu standar penjaga tikar, satu lagi berwarna kuning cerah dengan motif bebek karet. Ia baru menyadarinya saat sedang menginstruksikan Nona Rintik tentang pentingnya menjaga ritme langkah agar sesuai dengan tempo tetesan air di genteng.
+
+"Astaga!" pekiknya tiba-tiba, membuat Nona Rintik terlonjak kaget dan nyaris melakukan gerakan terpeleset andalannya. Tuan Tikaram menatap kakinya dengan horor. "Kaus kaki saya! Tidak serasi! Ini bencana! Bagaimana jika ini mempengaruhi keseimbangan kosmik ritual? Bagaimana jika warna kuning cerah ini mengganggu aliran energi *Serat Gundah*?"
+
+Nona Rintik menatapnya dengan bingung. "Tapi Tuan, itu kan hanya kaus kaki?"
+
+"Hanya kaus kaki?" ulang Tuan Tikaram dengan nada tragis. "Nona Rintik, dalam ritual sakral seperti ini, setiap detail penting! Kaus kaki yang tidak serasi bisa menjadi pertanda ketidakharmonisan! Ini bisa lebih buruk dari gumpalan itu!" Ia menghabiskan sisa sesi latihan dengan gelisah, sesekali melirik ke bawah pada kakinya seolah-olah kaus kaki kuning itu bisa tiba-tiba meledak atau mulai menyanyikan lagu pop yang mengganggu. Pikiran bahwa kaus kakinya mungkin menjadi faktor penentu hasil tarian kini bersaing dengan kekhawatirannya tentang gumpalan dan kekikukan Nona Rintik.
+
+## ## Hari H: Tarian Hujan atau Tarian Terpeleset?
+
+Hari pelaksanaan Tarian Hujan tiba, diselimuti atmosfer gerimis yang familiar namun terasa sedikit lebih tegang dari biasanya. Lapangan utama di depan Balai Kota dipenuhi warga yang berlindung di bawah lautan payung berwarna-warni. Udara dipenuhi gumaman antisipasi, spekulasi tentang kemampuan Nona Rintik, dan lelucon tentang prediksi matahari Profesor Basah.
+
+Tikar Penentu Cuaca telah dipindahkan dengan hati-hati ke panggung kehormatan di tengah lapangan. Tuan Tikaram berdiri di sampingnya, wajahnya pucat pasi, tangannya mencengkeram saputangan lembap. Ia sudah mencoba menutupi kaus kaki kuningnya dengan ujung celananya, tapi ia yakin semua orang tahu dan diam-diam menilainya. Gumpalan di tikar tampak mengejeknya dari tempatnya.
+
+Profesor Basah juga hadir, berdiri di dekat podium kecil dengan papan tulis portabel. Ia dengan antusias menjelaskan kembali teori cangkir terbangnya kepada siapa saja yang mau (atau tidak mau) mendengarkan, menunjuk-nunjuk ke arah langit kelabu seolah-olah formasi cangkir tak kasat mata itu sudah terlihat jelas. "Lihat! Lihat celah tipis di awan stratus itu? Itu dia! Jendela cerah sedang terbentuk!" teriaknya, meskipun yang terlihat hanyalah lapisan awan abu-abu yang sama seperti biasanya.
+
+Akhirnya, Nona Rintik muncul, mengenakan kostum tari tradisional berwarna biru air yang sedikit kebesaran. Wajahnya menunjukkan campuran antara tekad dan ketakutan murni. Musik gamelan tetesan air mulai mengalun pelan. Nona Rintik menarik napas dalam-dalam, melangkah ke atas tikar, dan memulai tariannya.
+
+Awalnya, secara mengejutkan, ia cukup anggun. Gerakannya, meski sedikit ragu, tampak mengikuti irama musik. Penonton menahan napas. Tuan Tikaram mulai sedikit rileks, mungkin kaus kakinya tidak berpengaruh apa-apa. Mungkin Nona Rintik benar-benar memiliki bakat terpendam. Mungkin tradisi akan berjalan seperti biasa, menghasilkan gerimis yang sedikit lebih deras atau sedikit lebih halus dari biasanya. Harapan mulai tumbuh di tengah kerumunan yang basah.
+
+## ## Klimaks di Atas Gumpalan Keramat
+
+Harapan itu, bagaimanapun, berumur pendek. Tepat ketika Nona Rintik mencoba melakukan gerakan putaran kompleks yang melibatkan lompatan kecil (gerakan yang jelas tidak pernah ia kuasai dalam latihan), hukum fisika dan koordinasi buruk berkonspirasi melawannya. Kakinya tersangkut udara (atau mungkin imajinasinya sendiri), ia kehilangan keseimbangan, dan dengan teriakan kecil yang teredam oleh suara gerimis, ia terjatuh.
+
+Dan ia tidak jatuh di sembarang tempat. Tidak. Takdir, dengan selera humornya yang aneh, membuatnya mendarat dengan keras—*bruk!*—tepat di atas gumpalan misterius yang telah menghantui pikiran Tuan Tikaram selama berminggu-minggu.
+
+Hening seketika. Musik berhenti. Gerimis seolah ikut menahan napas. Semua mata tertuju pada Nona Rintik yang terkapar canggung di atas tikar, tepat di atas gumpalan keramat itu. Tuan Tikaram memejamkan mata, menunggu bencana—mungkin badai petir dahsyat, atau hujan katak, atau setidaknya gerimis yang sangat deras.
+
+Namun, yang terjadi selanjutnya bukanlah bencana meteorologis yang diharapkan. Sebaliknya, sesuatu yang jauh lebih aneh dan sama sekali tidak terduga terjadi. Tepat di atas titik di mana Nona Rintik jatuh, lapisan awan kelabu yang tebal tiba-tiba terbelah. Sebuah lubang kecil terbuka, dan seberkas cahaya keemasan yang hangat—sinar matahari—menembus turun, menyinari Nona Rintik dan gumpalan di bawahnya seperti sorotan panggung surgawi. Itu adalah satu-satunya sinar matahari yang terlihat di seluruh penjuru Republik Genangan Abadi.
+
+Kerumunan ternganga. Payung-payung sedikit diturunkan. Mereka menatap sinar matahari itu dengan campuran rasa takjub dan kebingungan total. Ini benar-benar di luar nalar.
+
+Profesor Basah adalah yang pertama memecah keheningan. "SAYA BILANG JUGA APA!" teriaknya penuh kemenangan, melompat-lompat kecil sambil mengacungkan tinjunya ke langit. "Formasi cangkir teh! Tepat waktu! Sains menang!" Ia sama sekali tidak menghubungkan fenomena itu dengan jatuhnya Nona Rintik atau tikar itu sendiri. Baginya, ini adalah validasi mutlak teorinya yang paling liar.
+
+## ## Akibat yang Lembap dan Kesimpulan yang Licin
+
+Sinar matahari itu hanya bertahan beberapa menit, cukup lama untuk membingungkan semua orang dan membuat beberapa genangan air berkilauan sejenak, sebelum awan kembali menutup rapat seolah tidak terjadi apa-apa. Gerimis kembali turun dengan intensitas normalnya.
+
+Upacara berakhir dalam suasana kebingungan massal. Apakah tarian itu sukses atau gagal? Apakah Nona Rintik telah mengacaukan ritual atau justru memicunya dengan cara yang tak terduga? Tidak ada yang tahu pasti.
+
+Nona Rintik dibantu berdiri, sedikit memar tapi lebih banyak malu. Namun, dalam beberapa jam, ia secara tak terduga menjadi pahlawan lokal. "Kejatuhan Sinar Mentari" atau "Senggolan Surya" menjadi julukannya. Orang-orang mulai percaya bahwa jatuhnya yang canggung di atas gumpalan itulah yang secara ajaib memanggil seberkas matahari langka itu. Ia dielu-elukan karena secara tidak sengaja mencapai apa yang tidak bisa dilakukan oleh penari paling terampil sekalipun.
+
+Tuan Tikaram, setelah memeriksa tikar dengan cermat pasca-insiden, akhirnya menemukan 'rahasia' gumpalan itu. Ternyata itu hanyalah simpul anyaman yang dibuat dengan buruk oleh penenun kuno yang mungkin, seperti kata Nenek Laksmi, sedang mengantuk. Tidak ada energi kosmik, tidak ada pesan tersembunyi. Itu hanya ketidaksempurnaan biasa. Namun, karena peristiwa hari itu, gumpalan tersebut kini dianggap sebagai titik kekuatan baru yang misterius pada tikar. Tuan Tikaram memutuskan untuk tidak memberitahu siapa pun temuannya; lebih mudah membiarkan legenda baru tumbuh. Kekhawatirannya tentang kaus kaki yang tidak serasi terlupakan sama sekali dalam kehebohan itu.
+
+Profesor Basah menikmati momen kejayaannya, meskipun singkat. Ia menulis makalah ilmiah tentang "Pengaruh Migrasi Peralatan Minum Keramik terhadap Fenomena Meteorologi Lokal," yang segera ditolak oleh semua jurnal ilmiah terkemuka tetapi menjadi bestseller di toko buku lokal.
+
+Kehidupan di Republik Genangan Abadi segera kembali normal. Gerimis terus turun, kaus kaki tetap sulit kering, dan bisnis payung terus berkembang. Namun, Tarian Hujan tahun itu selamanya dikenang sebagai hari ketika kekikukan seorang pustakawati, sebuah gumpalan anyaman yang buruk, dan teori cangkir terbang yang absurd secara kebetulan bertemu, menghasilkan beberapa menit sinar matahari yang paling membingungkan dalam sejarah republik. Tikar Penentu Cuaca tetap dihormati, kekuatannya kini dianggap lebih misterius dan tak terduga dari sebelumnya, semua berkat sebuah kejatuhan yang spektakuler. Dan Nona Rintik? Ia kembali ke pekerjaannya di perpustakaan, sesekali masih tersandung, tetapi kini dengan aura seorang pahlawan yang tidak disengaja.
+
+---
+**Illustration:** "An absurdist scene in the perpetually drizzly Republic of Genangan Abadi. A clumsy woman (Nona Rintik) lies sprawled awkwardly on a large, intricately woven mat (Tikar Penentu Cuaca), having just tripped onto a noticeable lump on its surface. A single, dramatic sunbeam breaks through the overcast sky, illuminating only her and the lump. Surrounding her are confused citizens holding umbrellas, their faces a mixture of shock and bewilderment. In the background, a fussy old man (Tuan Tikaram) wearing mismatched socks (one grey, one bright yellow with ducks) stares worriedly at the mat, while a pompous meteorologist (Profesor Basah) gestures triumphantly at the sunbeam with a diagram showing flying teacups."

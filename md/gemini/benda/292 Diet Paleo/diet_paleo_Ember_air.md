@@ -1,0 +1,64 @@
+# Gema Purba dari Dasar Timba Logam
+
+Profesor Alit Unggul, seorang pria yang dedikasinya pada gaya hidup prasejarah hanya bisa disaingi oleh ketidakpeduliannya pada pandangan tetangga, sedang berjuang keras. Bukan perjuangan melawan predator bergigi pedang atau mencari api di tengah badai salju, melainkan perjuangan yang jauh lebih modern dan, bisa dibilang, lebih rumit: mencoba memasukkan seekor ayam utuh beku ke dalam sebuah ember logam tua yang penyok. Ember itu, yang dinamainya "Timba Takdir", adalah pusat dari seluruh filosofi Paleo-Absurd-nya, sebuah artefak yang menurutnya menyimpan kebijaksanaan leluhur dan, yang lebih penting, cukup kuat untuk menahan panas dari kompor induksi kesayangannya.
+
+## ## Prolog: Sebuah Ember dan Obsesi Primitif di Kota Gentongberg
+
+Kota Gentongberg bukanlah tempat biasa. Di sini, gedung pencakar langit berdampingan dengan taman-taman yang ditanami pakis raksasa hasil rekayasa genetika, dan tren kesehatan terbaru seringkali melibatkan interpretasi yang sangat liberal terhadap sejarah. Di tengah lanskap urban yang aneh inilah Profesor Alit Unggul menemukan panggilannya: menjadi penganut Diet Paleo paling otentik, dengan bantuan sebuah ember seng kusam yang ia yakini berasal dari era Neolitikum Akhir (meskipun cap pabrik "Produksi PT Logam Jaya Abadi '98" samar-samar terlihat di bagian bawahnya jika Anda menyipitkan mata dan memiringkan kepala pada sudut 37 derajat).
+
+Profesor Unggul, seorang mantan kurator museum filateli yang banting setir menjadi guru gaya hidup Paleo setelah membaca pamflet yang salah cetak, percaya bahwa peradaban modern telah merusak esensi manusia. Solusinya? Kembali ke akar, tentu saja. Tapi bukan sekadar makan daging panggang dan buah beri. Baginya, wadah adalah kunci. Dan wadah pilihannya adalah Timba Takdir, sebuah ember yang ia peroleh dari seorang pedagang barang antik yang mencurigakan di pasar loak pinggir kota, yang meyakinkannya bahwa ember itu ditemukan di situs penggalian gua purba, terkubur di samping tulang belulang seekor *Smilodon* yang sedang sial. Profesor Unggul membayar mahal untuk itu, sebagian besar dalam bentuk perangko langka bergambar durian albino.
+
+"Ini bukan sekadar ember," Profesor Unggul sering menjelaskan kepada siapa saja yang cukup sopan (atau cukup malang) untuk mendengarkan, sambil menepuk-nepuk sisi logam Timba Takdir dengan penuh kasih sayang. "Ini adalah resonator primordial. Setiap molekul seng di dalamnya bergetar dengan frekuensi Zaman Batu. Memasak di dalamnya tidak hanya memasak makanan, tapi juga menanamkan kearifan kuno ke setiap gigitan." Tetangganya, Ibu Ratna, yang menanam petunia pemenang penghargaan, biasanya hanya tersenyum kaku dan mundur perlahan.
+
+## ## Ritual Pagi: Berburu dan Meramu di Lingkungan Perkotaan
+
+Hari Profesor Unggul dimulai bukan dengan kopi atau koran, melainkan dengan "perburuan". Perburuan ini biasanya melibatkan kunjungan strategis ke supermarket lokal pada jam-jam sepi. Dengan Timba Takdir tersampir di bahunya (ia telah memasang tali kulit rusa imitasi untuk tujuan ini), ia akan mengintai lorong daging. Target utamanya adalah ayam atau potongan daging sapi diskon. Ia tidak menggunakan troli ("Terlalu Neolitikum Akhir," gumamnya). Sebaliknya, ia akan mendekati targetnya dengan hati-hati, kadang-kadang berjongkok di belakang rak sereal organik, sebelum "menyergap" paket daging tersebut dan memasukkannya dengan sigap ke dalam Timba Takdir. Para staf supermarket sudah mengenalnya; mereka hanya bertukar pandang lelah dan menambahkan "insiden ember" ke dalam laporan harian mereka.
+
+Setelah "perburuan" sukses, giliran "meramu". Ini biasanya berarti memetik beberapa daun dari tanaman hias di lobi apartemennya (yang ia yakini sebagai "tumbuhan liar berkhasiat") atau, yang lebih sering membuat Ibu Ratna kesal, "memanen" beberapa kuntum petunia dari tamannya. "Ini adalah *flos edulis primordial*," jelasnya suatu kali kepada Ibu Ratna yang hampir menangis, sambil memasukkan segenggam kelopak ungu ke dalam Timba Takdir. "Sumber antioksidan yang luar biasa, menurut interpretasi saya terhadap lukisan gua Lascaux." Ibu Ratna mulai mempertimbangkan untuk memasang pagar listrik mini di sekitar petunianya.
+
+Proses memasak adalah puncak ritual hariannya. Profesor Unggul menolak menggunakan panci atau wajan modern. Semuanya harus dimasak di dalam atau di atas Timba Takdir. Ayam utuh beku tadi? Setelah perjuangan hebat (dan beberapa kali hampir menjatuhkan kompor induksinya), ayam itu akhirnya berhasil dijejalkan ke dalam ember. Profesor Unggul kemudian akan menambahkan air (yang ia bersikeras harus air hujan yang ditampung langsung oleh Timba Takdir, meskipun kadang-kadang ia terlihat mengisinya dari keran wastafel ketika tidak ada yang melihat), beberapa "rempah purba" (campuran lada hitam, oregano kering, dan serpihan cat dinding yang tidak sengaja terkelupas), dan meletakkan seluruh rakitan itu di atas kompor induksinya. Ia telah memodifikasi kompor itu dengan menempelkan beberapa batu kerikil dan ranting kering di sekelilingnya agar terlihat lebih "alami". Hasilnya adalah pemandangan yang surealis: sebuah ember seng mendidih di atas teknologi masak mutakhir yang menyamar sebagai api unggun mini.
+
+## ## Tantangan Modern: Birokrasi Ember dan Rivalitas Keramik
+
+Kehidupan Paleo-Ember Profesor Unggul bukannya tanpa rintangan. Suatu hari, ia menerima surat resmi dari Manajemen Apartemen Menara Cemara Megah, tempat ia tinggal. Surat itu, yang dicetak di atas kertas berwarna krem pucat dengan kop surat berlogo pohon cemara bergaya Art Deco, memberitahukan tentang peraturan baru: "Penggunaan Wadah Non-Standar untuk Keperluan Memasak dan Transportasi Bahan Makanan di Area Umum". Peraturan itu secara spesifik melarang penggunaan "ember logam industri, drum minyak bekas, atau wadah serupa yang dapat menimbulkan bahaya estetika atau sanitasi." Jelas sekali surat itu ditujukan padanya dan Timba Takdir.
+
+Profesor Unggul sangat marah. "Bahaya estetika?" geramnya pada seekor cicak yang kebetulan merayap di dinding dapurnya. "Mereka tidak mengerti! Ini bukan sekadar estetika, ini adalah warisan peradaban! Mereka ingin aku memasak ayam purbaku di dalam panci *stainless steel* yang steril dan tanpa jiwa itu? Penghinaan!"
+
+Cicak itu tidak berkomentar, hanya mengedipkan matanya perlahan.
+
+Masalah tidak berhenti di situ. Di komunitas Paleo Gentongberg yang kecil namun fanatik, muncul seorang rival: Doktor Nirmala Sari, seorang ahli gizi dengan gelar dari universitas daring yang meragukan, yang mempromosikan Diet Paleo versi "Elegan". Alih-alih ember logam, Doktor Nirmala menganjurkan penggunaan pot tanah liat bakar tangan yang mahal. "Energi bumi lebih murni," klaimnya dalam seminar daringnya yang dihadiri tujuh orang. "Logam seperti seng dapat mengganggu aliran chi primordial dalam makanan Anda."
+
+Profesor Unggul mendengus mendengar klaim ini. "Chi primordial? Omong kosong New Age! Hanya getaran seng murni dari Timba Takdir yang bisa menyalurkan semangat *Homo Habilis* sejati!"
+
+Persaingan memuncak ketika Pameran Gaya Hidup Sehat Gentongberg mengumumkan "Kompetisi Memasak Paleo Otentik". Hadiah utamanya adalah pasokan ubi liar organik selama setahun dan patung kepala *Australopithecus* seukuran aslinya yang terbuat dari mentega yak. Baik Profesor Unggul maupun Doktor Nirmala mendaftar. Pertarungan antara Ember Seng dan Pot Tanah Liat pun tak terhindarkan.
+
+## ## Resonansi Tak Terduga: Kebijaksanaan atau Kebisingan?
+
+Hari kompetisi tiba. Suasana di aula pameran terasa tegang, dipenuhi aroma daging panggang, keringat para peserta yang gugup, dan semprotan desinfektan beraroma pinus yang berlebihan. Profesor Unggul berdiri tegak di stasiun masaknya, Timba Takdir berkilauan (setelah digosok semalaman dengan campuran pasir dan cuka apel) di atas kompor induksi berkedok api unggunnya. Di seberang lorong, Doktor Nirmala dengan anggun mengatur pot tanah liatnya yang artistik di atas pemanas portabel bertenaga surya.
+
+Tema kompetisi adalah "Hidangan Utama Pemburu-Pengumpul Modern". Profesor Unggul memutuskan untuk membuat hidangan andalannya: "Sup Ayam Utuh Resonansi Primordial". Sementara Doktor Nirmala menyiapkan "Tartare Salmon Liar dengan Emulsi Alpukat Gua dan Debu Kacang Macadamia Prasejarah". Para juri, terdiri dari seorang koki selebriti lokal yang terkenal dengan kegemarannya pada busa kuliner, seorang arkeolog pensiunan yang tampak bosan, dan Walikota Gentongberg sendiri (yang tampaknya lebih tertarik pada sampel gratis smoothie kale), mengamati dengan saksama.
+
+Saat Profesor Unggul sedang mengaduk sup ayamnya di dalam Timba Takdir dengan sebuah tulang paha kalkun besar (yang ia klaim sebagai replika alat aduk Neolitikum), sesuatu yang aneh terjadi. Aula pameran baru saja memasang sistem Wi-Fi super cepat baru. Entah bagaimana, kombinasi antara logam seng tua Timba Takdir, getaran frekuensi tinggi dari kompor induksi, dan sinyal Wi-Fi yang kuat menciptakan medan resonansi yang tidak terduga.
+
+Tiba-tiba, speaker sistem PA aula mulai mengeluarkan suara-suara aneh. Bukan musik latar atau pengumuman, melainkan suara gemericik, dengungan rendah, dan sesekali... suara Profesor Unggul yang bergumam pada dirinya sendiri.
+
+"...haruskah aku menambahkan lebih banyak oregano purba? Mungkin sedikit terlalu asin... Ibu Ratna pasti akan marah kalau tahu aku 'meminjam' kemanginya lagi pagi ini... apakah *Smilodon* benar-benar suka ayam? Manual Paleo tidak terlalu jelas soal itu..."
+
+Seluruh aula terdiam. Profesor Unggul membeku, tulang kalkun terangkat di udara. Wajahnya memerah padam saat menyadari monolog internalnya yang penuh kecemasan diet sedang disiarkan ke seluruh penjuru ruangan. Doktor Nirmala tersenyum penuh kemenangan. Para juri tampak bingung. Walikota mulai tertawa terbahak-bahak.
+
+Kekacauan terjadi kemudian. Teknisi audio berlarian panik mencoba mematikan sistem PA. Beberapa pengunjung mulai merekam dengan ponsel mereka. Profesor Unggul, dalam kepanikannya, secara tidak sengaja menyenggol Timba Takdir. Ember itu terguling, menumpahkan sup ayam primordial panas ke lantai, nyaris mengenai sepatu kulit ular imitasi Walikota.
+
+## ## Epilog: Guru Ember dan Kebijaksanaan yang Cair
+
+Kompetisi berakhir dengan diskualifikasi Profesor Unggul karena "pelanggaran keamanan akustik dan insiden tumpahan sup berskala sedang". Doktor Nirmala memenangkan patung mentega yak, meskipun kemudian meleleh dalam perjalanan pulang di mobil listriknya yang tidak ber-AC.
+
+Namun, cerita Profesor Unggul tidak berakhir di sana. Insiden "Resonansi Ember" menjadi viral lokal di Gentongberg. Alih-alih menjadi bahan tertawaan, Profesor Unggul secara tak terduga menjadi semacam ikon kultus. Orang-orang mulai tertarik pada gagasan bahwa sebuah ember tua bisa secara tidak sengaja menyiarkan pikiran terdalam seseorang. Beberapa bahkan mulai membawa ember mereka sendiri ke tempat umum, berharap mengalami "pencerahan tak disengaja" serupa.
+
+Profesor Unggul, meskipun awalnya malu, akhirnya menerima ketenaran barunya. Ia membuka konsultasi "Terapi Resonansi Ember", di mana klien akan duduk di dekat Timba Takdir (yang sekarang dilengkapi dengan lapisan anti-tumpah darurat) sementara Profesor Unggul memberikan nasihat hidup yang samar-samar terinspirasi Paleo. Anehnya, beberapa klien melaporkan merasa lebih baik, meskipun mungkin itu lebih karena efek plasebo atau sekadar kelegaan karena akhirnya ada orang yang mau mendengarkan gumaman internal mereka, bahkan jika melalui speaker yang berdengung.
+
+Ia tidak pernah memenangkan kompetisi memasak Paleo lagi, tapi ia menemukan ceruk pasarnya. Ia menjadi "Guru Ember", ikon absurditas Gentongberg. Ia masih memasak ayamnya di Timba Takdir, masih "meramu" dari taman Ibu Ratna (yang sekarang dijaga oleh gnome taman bertenaga surya dengan sensor gerak), dan masih percaya pada kekuatan primordial seng.
+
+Narator cerita ini, yang kebetulan adalah cicak yang sama yang pernah menyaksikan kemarahan Profesor Unggul, hanya bisa menggelengkan kepalanya dari tempatnya yang aman di dinding. Manusia memang makhluk yang aneh, pikirnya, terutama yang tinggal di Gentongberg. Tapi setidaknya, hidup mereka tidak pernah membosankan, terutama jika ada ember tua yang terlibat. Mungkin ada sedikit kebijaksanaan dalam absurditas itu, atau mungkin itu hanya gema dari dasar timba logam yang kosong. Siapa yang tahu? Yang pasti, ayam panggang dalam ember berbau cukup menarik dari sini.
+
+---
+**Illustration:** "Professor Alit Unggul, wearing a faux-leather tunic over modern trousers, anxiously stirs a whole chicken boiling inside a dented, oversized metal water bucket (Timba Takdir) balanced on a sleek induction cooker disguised with glued-on pebbles. Strange electronic sparks subtly emit from the bucket towards a nearby Wi-Fi router, while a small, indifferent lizard watches from a potted fern in the background. The scene takes place in a slightly bizarre, modern kitchen."

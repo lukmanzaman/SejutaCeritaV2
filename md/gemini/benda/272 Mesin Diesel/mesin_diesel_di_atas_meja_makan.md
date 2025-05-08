@@ -1,0 +1,52 @@
+# Santapan Pagi Bersama Oktana Tinggi
+
+## Sebuah Pagi yang Hampir Biasa
+
+Di rumah keluarga Hardiman, pagi hari selalu mengikuti ritme yang presisi, sebuah balet domestik yang telah dipentaskan ribuan kali dengan sedikit variasi. Sinar matahari menerobos jendela ruang makan, menyorot debu-debu yang menari malas di udara, seperti penari latar yang dibayar terlalu rendah untuk pertunjukan sepenting sarapan. Bapak Hardiman, pria dengan kumis yang dipangkas rapi seolah mengikuti standar ISO 9001, duduk di kursinya yang biasa, tersembunyi di balik lembaran koran pagi yang tampaknya lebih besar dari luas permukaan meja itu sendiri. Ibu Ratna, dengan keanggunan seorang diplomat yang mencoba menengahi perang saudara antar selai, mondar-mandir antara dapur dan meja makan, membawa piring-piring berisi roti bakar dan telur mata sapi. Agus, putra remaja mereka yang energinya tampaknya hanya cukup untuk menggerakkan ibu jarinya di layar ponsel, duduk membungkuk, seolah tulang punggungnya telah menyerah pada gravitasi dan kebosanan masa muda yang mendalam.
+
+Semua tampak normal. Sangat, sangat normal. Kecuali, tentu saja, untuk benda setinggi pinggang orang dewasa yang terbuat dari besi cor, penuh pipa, kabel, dan sedikit noda oli, yang dengan gagah berani menduduki posisi sentral di atas meja makan mahoni warisan nenek buyut. Benda itu adalah sebuah mesin diesel empat silinder, model industri, mungkin tipe yang biasa ditemukan di kapal penangkap ikan kecil atau generator cadangan untuk mercusuar terpencil. Keberadaannya di sana sama sekali tidak dijelaskan, namun diterima dengan tingkat ketenangan yang biasanya hanya diperuntukkan bagi vas bunga yang sedikit miring atau taplak meja yang warnanya kurang serasi dengan gorden.
+
+Perlu dicatat, demi akurasi jurnalistik (atau setidaknya demi mengisi halaman), bahwa kehadiran mesin diesel di atas meja makan bukanlah suatu kelaziman universal. Survei informal di lingkungan sekitar menunjukkan nol persen rumah tangga lain yang mengadopsi dekorasi interior serupa. Namun, bagi keluarga Hardiman pagi itu, mesin tersebut tampaknya hanyalah bagian lain dari lanskap domestik, tidak lebih aneh dari pemanggang roti yang secara konsisten gagal memanggang kedua sisi secara merata, atau jam dinding di dapur yang jarum detiknya bergetar seolah menderita kecemasan kronis.
+
+## Diskusi Penting Tentang Hal-Hal Tidak Penting
+
+"Agus, tolong geser sedikit piring rotimu," kata Ibu Ratna dengan nada suara yang tenang dan terkontrol, suara yang sama yang mungkin digunakannya untuk meminta teroris internasional agar tidak meledakkan bom di dekat pot anggrek kesayangannya. Ia meletakkan sepoci teh panas di satu-satunya area seluas telapak tangan di meja yang tidak diduduki oleh bagian dari blok silinder atau selang bahan bakar yang tampak mengancam. "Nanti kena... *itu*." 'Itu' telah menjadi kata sandi keluarga, sebuah istilah netral yang memungkinkan mereka merujuk pada objek masif di tengah ruangan tanpa harus mengakui sifatnya yang agak... mekanis dan berminyak.
+
+Agus, ditarik paksa dari kedalaman dunia digitalnya, mendongak dengan tatapan yang menyiratkan bahwa gangguan ini setara dengan invasi alien skala penuh. Ia menggeser piring rotinya beberapa sentimeter ke kiri, nyaris menyentuh pipa knalpot kecil yang menjorok keluar dengan sikap menantang. "Mah," keluhnya, suaranya serak karena kurang digunakan untuk percakapan verbal. "Mejanya getar lagi. Susah nge-loot." Ini adalah keluhan yang sah; getaran konstan memang bisa mengganggu presisi yang dibutuhkan untuk menjarah peti harta karun virtual.
+
+Bapak Hardiman menurunkan korannya sepersekian inci, cukup untuk memperlihatkan sepasang mata yang memandang dunia melalui kacamata bacanya. "Getaran itu melatih fokus, Gus," katanya dengan keyakinan seseorang yang baru saja menemukan pembenaran pseudo-ilmiah untuk situasi yang tidak nyaman. "Anggap saja sebagai latihan tingkat lanjut untuk koordinasi tangan-mata di bawah tekanan. Seperti pilot pesawat tempur." Ia tidak menjelaskan mengapa seorang remaja yang sedang sarapan perlu melatih keterampilan pilot pesawat tempur, tapi logika semacam itu jarang dipertanyakan di rumah Hardiman. Ia kembali ke berita utama tentang fluktuasi harga kedelai impor.
+
+"Tapi kopiku jadi punya ombak sendiri, Pak," timpal Ibu Ratna, menunjuk cangkirnya yang isinya bergetar ritmis, menciptakan pola gelombang mini yang mungkin menarik bagi fisikawan fluida tetapi agak mengganggu bagi seseorang yang hanya ingin minum kopi panas tanpa harus mengejarnya di sekitar cangkir. "Rasanya seperti minum di kapal feri saat badai."
+
+"Ah, Ratna," sahut Bapak Hardiman, suaranya teredam oleh halaman berita ekonomi. "Itulah esensi kehidupan. Ketidakpastian. Kemampuan beradaptasi. Nikmati saja sensasinya. Siapa tahu, mungkin getaran ini menambahkan rasa... *zest*... pada kopimu." Kata 'zest' diucapkan dengan sedikit keraguan, seolah ia tidak yakin apakah itu istilah yang tepat untuk menggambarkan efek getaran mesin diesel pada minuman pagi.
+
+## Misteri Yang Tak Seorang Pun Ingin Pecahkan
+
+Pertanyaan mendasar – *mengapa ada mesin diesel di meja makan?* – menggantung di udara seperti hantu sopan yang terlalu malu untuk menampakkan diri. Apakah itu proyek sampingan Bapak Hardiman? Mengingat beliau bekerja di departemen sumber daya manusia sebuah pabrik kancing, kemungkinan ini mendekati nol. Apakah itu barang kiriman yang salah alamat, ditinggalkan oleh kurir yang sangat bingung atau sangat jahat? Mungkin. Apakah itu instalasi seni konseptual yang dibuat oleh Agus untuk mengkritik konsumerisme atau sesuatu yang sama kaburnya? Mengingat karya seni terakhir Agus adalah menara yang terbuat dari bungkus mi instan, ini juga tampaknya tidak mungkin.
+
+Narator, dalam keputusasaannya mencari penjelasan logis, sempat mempertimbangkan hipotesis tentang lubang cacing temporal yang secara tidak sengaja memindahkan mesin dari bengkel terdekat, tetapi instruksi melarang keras perjalanan waktu dan sejenisnya. Teori lain melibatkan konspirasi pemerintah yang rumit untuk menguji tingkat kepasifan warga, tetapi itu terdengar seperti sesuatu dari film yang buruk. Kebenaran yang paling mungkin, dan oleh karena itu yang paling membosankan dan paling mungkin benar, adalah bahwa mesin itu muncul begitu saja suatu pagi, dan keluarga Hardiman, terikat oleh kombinasi sopan santun yang berlebihan dan keengganan untuk menghadapi hal-hal aneh, memutuskan untuk menerimanya sebagai bagian dari kenyataan baru mereka.
+
+Dialog terus mengalir, menghindari topik utama dengan kelincahan seorang politisi yang ditanya tentang janji kampanye yang dilanggar. Mereka membahas cuaca (cerah, dengan kemungkinan sedikit getaran tanah lokal), rencana akhir pekan (mengunjungi pameran bonsai, asalkan getarannya tidak merontokkan daun-daun kecil), dan debat sengit tentang apakah selai nanas lebih unggul dari selai stroberi (sebuah topik yang jauh lebih aman daripada membahas keberadaan mesin pembakaran internal di dekat piring telur mereka).
+
+## Klimaks yang Kurang Dramatis
+
+Tepat ketika Bapak Hardiman hendak membacakan kolom surat pembaca tentang keluhan atas bunyi klakson truk sampah yang terlalu pagi, mesin diesel itu memutuskan untuk ikut bicara. Ia mengeluarkan suara serak yang dalam – *KERTHUG-GLEK-BRRMMMM* – diikuti oleh getaran hebat yang membuat sendok garpu bergemeletuk seperti kerincingan bayi raksasa dan kepulan asap abu-abu pekat menyembur dari knalpotnya, menciptakan awan mini yang berbau solar dan misteri industri.
+
+Untuk sesaat yang terasa abadi, waktu berhenti. Bapak Hardiman membeku dengan mulut setengah terbuka. Ibu Ratna mencengkeram teko teh seolah itu pelampung di laut lepas. Agus menjatuhkan ponselnya ke pangkuannya dengan bunyi *gedebuk* pelan. Bahkan debu di udara tampak berhenti menari.
+
+Lalu, sama tiba-tibanya, mesin itu kembali ke dengungan rendahnya yang biasa. Kepulan asap perlahan menipis, diserap oleh keheningan canggung yang menyelimuti ruangan.
+
+"Hmm," kata Bapak Hardiman setelah jeda yang cukup lama untuk menghitung semua sekrup yang terlihat di mesin itu. Ia melipat korannya dengan gerakan yang disengaja. "Sepertinya busi pemanasnya perlu diperiksa. Mungkin sedikit lembab." Ia mengucapkan ini dengan nada ahli mesin gadungan, meskipun pengetahuan otomotifnya terbatas pada cara membuka tutup tangki bensin.
+
+"Mungkin filternya juga tersumbat, Pak," tambah Ibu Ratna, nadanya penuh perhatian, seolah sedang membahas kesehatan anggota keluarga yang sedikit rewel. "Saya akan coba bersihkan nanti setelah mencuci piring, di sekitar... bagian atasnya."
+
+Agus mengambil ponselnya lagi, mengusap layarnya, dan bergumam, "Keren juga asapnya. Kayak di konser rock." Hanya itu komentarnya tentang insiden tersebut.
+
+## Penerimaan Atau Pengabaian?
+
+Sarapan pun berakhir. Piring-piring kotor ditumpuk, koran dilipat, ponsel kembali menjadi pusat perhatian. Kehidupan kembali ke jalurnya yang biasa, atau setidaknya, jalur yang dianggap biasa oleh keluarga Hardiman. Bapak Hardiman berangkat kerja, bersiul kecil sambil menyesuaikan dasinya. Ibu Ratna menyalakan keran, suara air mengalir menutupi dengungan mesin. Agus menghilang ke guanya, dunia maya yang bebas dari getaran tak terduga (kecuali jika ponselnya disetel ke mode getar).
+
+Mesin diesel itu tetap di sana, di atas meja makan mahoni, sebuah monumen bisu untuk kemampuan manusia beradaptasi dengan keanehan, atau mungkin hanya kemalasan untuk memindahkannya. Ia berkilauan samar di bawah sinar matahari pagi, sedikit noda oli membentuk peta abstrak di permukaannya. Mungkin besok ia akan mulai memainkan lagu dangdut, atau menumbuhkan bunga liar dari salah satu pipanya. Dengan keluarga Hardiman, apa pun tampaknya mungkin, selama tidak ada yang benar-benar membicarakannya. Dan itulah, mungkin, inti dari semuanya: dalam menghadapi absurditas, kadang-kadang respons paling rasional adalah mengangkat bahu dan meminta selai lagi.
+
+---
+**Illustration:** "A ridiculously oversized, slightly grimy diesel engine sits imposingly on a typical suburban family dining table during breakfast. The father, half-hidden behind a newspaper, peeks over the top with mild annoyance. The mother carefully navigates around the engine with a teapot, wearing a strained smile. The teenage son is utterly engrossed in his phone, oblivious as a puff of grey smoke gently emits from the engine's exhaust pipe right next to his cereal bowl. The scene is brightly lit and otherwise perfectly normal, highlighting the absurdity."

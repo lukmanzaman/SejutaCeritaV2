@@ -1,0 +1,40 @@
+# Geriatri Goyang Mengguncang Generasi Acak
+
+## Kursi yang Lebih Memahami Hidup Daripada Kebanyakan Filsuf
+
+Barnaby Buttercup bukanlah seorang pria dengan ambisi besar. Jika peradaban runtuh besok pagi, kekhawatiran utamanya mungkin adalah apakah persediaan biskuit jahenya cukup untuk melewati minggu pertama kekacauan pasca-apokaliptik. Tujuan hidupnya, sejauh yang bisa ia artikulasikan tanpa menguap, adalah mencapai kondisi zen yang dikenal sebagai "duduk santai level dewa". Pencarian ini membawanya, secara tak terduga, ke sebuah toko barang antik yang berdebu di gang belakang yang baunya seperti campuran kapur barus dan penyesalan masa lalu. Di sanalah ia menemukannya: sebuah kursi goyang.
+
+Bukan sembarang kursi goyang. Kursi ini terbuat dari kayu ek yang tampak begitu tua hingga mungkin pernah menyaksikan langsung perdebatan sengit tentang apakah roda itu ide yang bagus atau tidak. Pelapis beludrunya berwarna hijau lumut yang pudar, seolah menyerah pada kehidupan beberapa dekade lalu. Tapi ada sesuatu tentang lekukannya, cara sandaran tangannya tampak pasrah menerima siku, yang berbisik pada jiwa Barnaby, "Di sinilah pencarianmu berakhir." Ia membelinya dengan harga yang menggelikan, sebagian besar karena pemilik toko tampak lebih tertarik untuk menyingkirkannya daripada mendapatkan keuntungan. Sebuah detail kecil yang nyaris tak terlihat adalah pegas yang sedikit longgar di bagian bawah, mengeluarkan bunyi *'twang'* samar jika diduduki dengan sudut tertentu. Barnaby mengabaikannya, menganggapnya sebagai bagian dari karakter kursi tersebut.
+
+## Dungeon Senin Pagi yang Kekal
+
+Setelah berhasil menyeret (dengan bantuan tiga tetangga yang disogok pai apel) kursi keramat itu ke apartemennya yang sempit, Barnaby menempatkannya di depan satu-satunya sumber hiburan modern miliknya: sebuah komputer tablet murah yang layarnya retak di sudut kiri atas. Di tablet itulah Barnaby menghabiskan sebagian besar waktu luangnya, terjebak dalam siklus keputusasaan yang adiktif bernama "Dungeon of Perpetual Monday".
+
+"Dungeon of Perpetual Monday" bukanlah permainan roguelike biasa. Alih-alih naga dan goblin, musuh utamanya adalah entitas birokratis yang mengerikan: Auditor Pajak Level 5 dengan tatapan mematikan yang dapat mengurangi HP (Hit Points) dan MP (Motivation Points) sekaligus, Golem Kopi Dingin yang serangannya membuat karaktermu mengantuk, dan bos terakhir yang legendaris, Formulir Laporan Pengeluaran Tak Berujung. Tingkat kesulitannya brutal. Generator angka acaknya (RNG) terkenal kejam, sering kali memunculkan jebakan "Rapat Dadakan Wajib Hadir" tepat di depan pintu keluar level. Forum online game ini dipenuhi ratapan pemain yang karakternya mati karena lupa melampirkan memo di副本 ketiga.
+
+## Goyangan Sinkronisitas yang Absurd
+
+Suatu sore, sambil mengunyah biskuit jahe keempatnya, Barnaby sedang berjuang melewati "Kuartal Fiskal Ketiga yang Suram". Karakternya, seorang Akuntan Magang bernama Kevin, terkepung oleh segerombolan Stapler Ganas. Dalam keputusasaan, Barnaby mulai bergoyang-goyang gelisah di kursi barunya. Maju, mundur, maju, mundur, lebih cepat. Tiba-tiba, di layar tabletnya, sesuatu yang aneh terjadi. Alih-alih menyerang, Stapler Ganas itu justru mulai menyusun diri membentuk piramida kertas yang rapuh, memberi Kevin celah untuk kabur.
+
+Barnaby berhenti bergoyang. Serangan kembali normal. Ia mencoba bergoyang lagi, kali ini dengan irama yang lebih lambat dan hati-hati. *Creeak... twang... creeak...* Di layar, sebuah peti harta karun muncul entah dari mana, berisi item langka: "Penghapus Kesalahan Masa Lalu (+5 Karisma)".
+
+Sebuah bola lampu imajiner, mungkin berdaya rendah dan sedikit berkedip, menyala di atas kepala Barnaby. Mungkinkah? Apakah kursi goyang antik ini, entah bagaimana, memengaruhi RNG game terkutuk itu? Teori itu absurd. Tidak masuk akal. Melanggar setidaknya tiga hukum fisika dan lima prinsip dasar pemrograman yang ia samar-samar ingat dari kursus online gratis yang pernah diikutinya. Tapi... itu terjadi lagi.
+
+Goyangan cepat dan panik tampaknya memanggil lebih banyak musuh, terutama Auditor Pajak yang ditakuti. Goyangan lambat dan mantap cenderung menghasilkan item penyembuh seperti "Donat Penyemangat" atau "Voucher Liburan Khayalan". Goyangan dengan sedikit hentakan ke kiri saat mundur? Itu secara konsisten memunculkan NPC (Non-Player Character) aneh bernama Brenda dari Bagian SDM, yang menawarkan nasihat karir yang membingungkan tapi terkadang berguna. Dan bunyi *'twang'* dari pegas longgar itu? Setiap kali terdengar, ada kemungkinan 50/50 terjadi sesuatu yang sangat bagus (seperti menemukan "Jalan Pintas Menuju Pensiun Dini") atau sesuatu yang sangat buruk (seperti "Audit Internal Dadakan Skala Penuh").
+
+## Eksperimen Goyang dan Konsekuensinya
+
+Barnaby, yang sebelumnya hanya bercita-cita untuk duduk santai, kini memiliki tujuan baru: menguasai seni "Rocking Chair Roguelike Interface". Ia mulai membuat catatan. "Goyangan 3/4 Tempo Waltz = Kemungkinan tinggi Kertas Toilet Kantor berkualitas baik." "Goyangan Gaya Heavy Metal (berisiko tinggi patah pinggang) = Memanggil Bos Departemen Marah Besar, tapi drop rate item 'Bonus Kinerja Palsu' meningkat."
+
+Ia bahkan mencoba memposting penemuannya di forum "Dungeon of Perpetual Monday". Tanggapannya bisa ditebak. Mulai dari "Kamu pasti ngaco, Bung," hingga "Mungkin kamu harus mengurangi konsumsi biskuit jahe," dan saran yang lebih mengkhawatirkan untuk mencari bantuan profesional. Satu-satunya respons positif datang dari pengguna bernama 'ErgonomicEsoterica7' yang bertanya apakah jenis kayu kursi berpengaruh pada algoritma loot drop.
+
+Kehidupannya menjadi kabur antara realitas dan game. Tetangganya mulai mengeluh tentang suara *creeak-creeak-twang* yang konstan dari apartemennya pada jam-jam ganjil. Barnaby sendiri mulai mengembangkan otot punggung yang tidak ia ketahui keberadaannya. Ia menjadi master goyangan. Ia bisa melakukan "Goyangan Ragu-ragu Setengah Hati" untuk menghindari jebakan pajak, atau "Goyangan Penuh Percaya Diri Seorang CEO" untuk meningkatkan peluang crit pada serangan "Memo Teguran Keras".
+
+Puncaknya terjadi saat ia menghadapi Formulir Laporan Pengeluaran Tak Berujung. Boss itu hampir mengalahkan Kevin. HP menipis, MP (Motivation Points) sudah negatif. Dalam keputusasaan terakhir, Barnaby melakukan manuver goyangan paling kompleks yang pernah ia coba: kombinasi goyangan melingkar berlawanan arah jarum jam, diikuti tiga hentakan cepat ke depan, diakhiri dengan sengaja memicu bunyi *'twang'* dari pegas terkutuk itu.
+
+Di layar, terjadi kekacauan. Angka-angka beterbangan. Kode program tampak glitch. Lalu, pesan muncul: "Error 404: Motivasi Tidak Ditemukan. Boss Mengundurkan Diri Karena Stres." Kevin menang. Barnaby telah menamatkan "Dungeon of Perpetual Monday", sesuatu yang dianggap mustahil oleh komunitas game.
+
+Barnaby bersandar, kelelahan tapi menang. Kursi itu berderit puas di bawahnya. Apakah kursi itu benar-benar ajaib? Atau hanya kebetulan kosmik yang sangat aneh? Atau mungkin, hanya saja, Barnaby Buttercup, dalam pencariannya akan kenyamanan tertinggi, secara tidak sengaja menemukan bug paling aneh dalam sejarah video game menggunakan satu-satunya alat yang ia kuasai: seni duduk dan bergoyang? Jawabannya mungkin tidak akan pernah diketahui. Dan sejujurnya, selama persediaan biskuit jahenya aman, Barnaby tidak terlalu peduli. Ia akhirnya mencapai tujuannya: duduk santai level dewa, meskipun dengan cara yang paling tidak terduga.
+
+---
+**Illustration:** "A slightly bewildered man, Barnaby Buttercup, sitting deeply in an ancient, oversized, moss-green velvet rocking chair. He's frantically rocking while staring intently at a cracked tablet screen displaying a chaotic spreadsheet-like dungeon game. Ghostly images of office supplies with angry faces (staplers, coffee mugs) float around the tablet. One loose spring visibly pops out from under the chair with a comedic 'TWANG!' sound effect line."

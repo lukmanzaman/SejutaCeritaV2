@@ -1,0 +1,48 @@
+# Nasib Dunia di Ujung Spatula Besi
+
+## Tentang Barnaby dan Sebuah Warisan Berat
+
+Barnaby Klump adalah tipe pria yang jadwal hidupnya bisa diprediksi dengan akurasi yang membuat jam atom merasa minder. Setiap pagi, tepat pukul 06:17, ia akan menyeduh teh (kantong celup, dua setengah menit, tanpa gula, susu sejumput). Setiap Selasa dan Jumat, ia membuang sampah. Setiap tanggal 15, ia membayar tagihan (secara manual di kantor pos, karena ia tidak percaya pada konsep 'transfer dana digital' yang menurutnya hanyalah cara pintar bank untuk mencuri bunga mikroskopis dari jeda waktu transaksi). Hidupnya adalah simfoni keteraturan yang membosankan, dimainkan dengan tempo *andante* yang monoton.
+
+Satu-satunya elemen ketidakteraturan dalam hidup Barnaby adalah sebuah wajan penggorengan besi cor peninggalan Nenek Buyut Mildred. Wajan ini bukan sekadar alat masak; ia adalah objek dengan massa jenis yang mencurigakan, bobot yang setara dengan seekor anjing basset hound dewasa yang sedang merajuk, dan permukaan hitam legam yang seolah menyerap semua cahaya dan harapan di dapur. Barnaby jarang menggunakannya, lebih memilih teflon anti lengket modern yang ringan dan mudah dicuci. Namun, wajan itu tetap nongkrong di atas kompor, menatapnya dengan aura penghakiman purba setiap kali ia memasak mi instan.
+
+## Selasa Kliwon yang Mengubah Segalanya
+
+Suatu Selasa Kliwon, sekitar pukul 03:14 dini hari, Barnaby terbangun. Bukan karena mimpi buruk atau panggilan alam, melainkan karena keinginan irasional yang mendadak dan sangat spesifik: telur mata sapi. Ini aneh, karena Barnaby biasanya hanya makan sereal gandum untuk sarapan. Tapi hasrat itu begitu kuat, seolah ada bisikan kosmis yang menuntut persembahan berupa protein hewani berbentuk cakram dengan pusat berwarna jingga cerah.
+
+Karena teflonnya sedang direndam (insiden keju meleleh yang tak ingin ia ingat), Barnaby terpaksa menggunakan wajan warisan Nenek Buyut Mildred. Dengan susah payah ia mengangkatnya ke atas kompor gas yang menyala dengan bunyi 'klik-wusshh' yang dramatis. Ia menuang sedikit minyak, menunggu hingga cukup panas (ia tahu dari cara minyak itu berkerut menghindar dari panas, seperti politisi dari pertanyaan sulit), lalu memecahkan sebutir telur.
+
+Tepat saat jam digital di microwave menunjukkan 03:17, sesuatu yang aneh terjadi. Wajan itu mulai berdengung. Bukan dengungan biasa seperti alat elektronik, tapi lebih seperti paduan suara lebah yang sedang berlatih menyanyikan lagu Gregorian dalam nada rendah. Asap tipis beraroma ozon dan... entah kenapa... petrichor (aroma tanah setelah hujan) mengepul dari permukaannya. Telur mata sapinya matang dengan sempurna dalam hitungan detik, kuningnya setengah matang dengan presisi geometris yang mustahil. Barnaby, terlalu mengantuk dan lapar untuk peduli pada fisika anomali, hanya mengangkat telur itu, memakannya, lalu kembali tidur, melupakan kejadian aneh tersebut. Hampir.
+
+## Panggilan dari Masa Lalu (atau Mungkin dari Dapur)
+
+Beberapa hari kemudian, mobil Barnaby menolak untuk hidup. Diagnosa montir langganannya adalah "kemasukan cairan non-bahan bakar yang mencurigakan, kemungkinan besar jus markisa." Barnaby menghela napas, mengingat keponakannya yang berusia enam tahun baru saja berkunjung dan memiliki teori bahwa mobil berjalan lebih cepat jika diberi vitamin C. Akibatnya, Barnaby terpaksa berjalan kaki ke kantor pos.
+
+Di tengah perjalanannya, melewati sudut jalan yang terlupakan tempat sampah sering meluap dan kucing liar berdebat tentang teritorial, ia mendengar suara dering. Bukan nada dering ponsel modern yang polifonik dan menyebalkan, tapi suara dering mekanis yang keras dan kuno. Sumbernya adalah sebuah telepon umum jadul berwarna merah pudar, yang tampak seperti artefak dari zaman ketika orang masih benar-benar *berbicara* satu sama lain melalui kabel. Kondisinya menyedihkan: cat terkelupas, gagang telepon retak, dan lubang koinnya tersumbat sesuatu yang tampak seperti permen karet yang sudah membatu selama beberapa dekade. Anehnya, telepon itu berdering nyaring. Lebih aneh lagi, di tempat yang seharusnya kosong atau menampilkan nomor penelepon (jika telepon umum model ini memang punya fitur itu), ada layar LCD kecil berpiksel rendah (yang jelas-jelas tidak seharusnya ada di sana) menampilkan tulisan berkedip: `PANGGILAN DARI DAPUR ANDA`.
+
+Barnaby berhenti. Otaknya mencoba memproses informasi ini, tetapi gagal total, seperti mencoba menjalankan software editing video terbaru di kalkulator. Dapurku? Telepon umum ini? Bagaimana bisa? Apakah ini semacam *prank* rumit? Atau efek samping jus markisa yang mungkin sedikit terciprat ke kopinya pagi itu?
+
+Didorong oleh rasa penasaran yang mengalahkan logika (atau mungkin sisa-sisa efek kafein bercampur markisa), Barnaby mengangkat gagang telepon yang terasa dingin dan sedikit lengket itu. "Halo?"
+
+Awalnya hanya suara statis yang berderak, seperti radio AM yang mencari sinyal di tengah badai magnetik. Lalu, sebuah suara berbisik, nyaris tak terdengar, "Protokol Kuning Sempurna... aktif. Laporkan kondisi... tingkat kematangan..." diikuti suara berderak lagi, lalu hening.
+
+## Eksperimen dan Aliansi Telur
+
+Barnaby menutup telepon, tangannya sedikit gemetar. Ia mencoba menelepon nomornya sendiri dari telepon umum itu, tapi tidak berhasil. Telepon itu tampak mati total lagi. Kejadian ini, ditambah dengungan wajan tempo hari, mulai membentuk pola yang terlalu aneh untuk diabaikan.
+
+Selama beberapa minggu berikutnya, Barnaby melakukan serangkaian eksperimen terkontrol. Ia mencoba menggoreng berbagai jenis makanan di wajan Nenek Buyut Mildred pada waktu yang berbeda. Sosis, tempe, bahkan tahu (meskipun ia tidak suka tahu). Tidak ada dengungan. Ia mencoba menggoreng telur mata sapi di teflonnya pada Selasa Kliwon pukul 03:17. Tidak ada dengungan. Hanya ketika *semua* kondisi terpenuhi – wajan besi cor spesifik itu, telur mata sapi (harus dari ayam kampung yang diberi makan biji bunga matahari organik, ia kemudian menemukan), tepat pada pukul 03:17 di hari Selasa Kliwon – barulah wajan itu berdengung dan telepon umum di ujung kota itu akan berdering beberapa hari kemudian.
+
+Pada percobaan keempat yang berhasil, Barnaby siap di depan telepon umum itu. Kali ini, ia yang memulai percakapan. "Halo? Siapa ini? Apa maksudnya 'Protokol Kuning Sempurna'?"
+
+Setelah beberapa saat hening yang menegangkan, suara yang sama menjawab, kali ini lebih jelas, meskipun masih terdengar seperti orang berbicara melalui kaleng yang dihubungkan benang dari jarak sangat jauh. "Selamat datang, Operator Lapangan 7B. Kami adalah Aliansi Pelestari Kuning Telur Ideal, atau APAKTI. Anda baru saja mengaktifkan Artefak Komunikasi Kuliner Primer Tipe-Gamma, yang Anda kenal sebagai 'wajan'."
+
+Ternyata, Nenek Buyut Mildred bukan sekadar nenek biasa. Ia adalah salah satu pendiri APAKTI, sebuah organisasi rahasia global yang didedikasikan untuk satu tujuan mulia: mencegah kiamat yang disebabkan oleh telur rebus yang terlalu matang. Menurut teori mereka (yang didukung oleh rumus-rumus fisika kuantum yang sangat rumit dan melibatkan konstanta Planck serta tingkat kekenyalan kuning telur), telur yang direbus hingga kuningnya menjadi keras dan bertepung abu-abu akan memicu reaksi berantai subatomik yang dapat merusak struktur ruang-waktu. Wajan itu adalah alat pemantau sekaligus pemancar sinyal darurat jika terdeteksi anomali kematangan telur di area tersebut. Telepon umum itu adalah satu-satunya stasiun penerima Tipe-Omega yang masih berfungsi di sektor ini. Goresan aneh di dasar wajan? Itu bukan goresan, tapi peta bintang mini yang menunjukkan lokasi markas besar APAKTI (tersembunyi di bawah pabrik biskuit di Belgia) dan diagram struktur molekul kuning telur yang sempurna. Tombol tambahan berkarat di telepon umum? Tombol panik global.
+
+## Tanggung Jawab Baru yang Berminyak
+
+Hidup Barnaby Klump berubah drastis. Ia kini adalah Operator Lapangan 7B APAKTI, penjaga wajan keramat, dan penerima laporan kondisi kuning telur regional. Ia masih menyeduh tehnya pada pukul 06:17, tapi kini dengan kesadaran bahwa nasib dunia mungkin bergantung pada kestabilan kuning telur. Ia masih membayar tagihan di kantor pos, tapi sekarang ia melakukannya dengan sedikit rasa bangga heroik.
+
+Setiap Selasa Kliwon pukul 03:17, ia dengan khidmat akan menggoreng sebutir telur mata sapi di wajan Nenek Buyut Mildred, memastikan kematangannya sempurna, lalu menunggu telepon umum di ujung kota berdering beberapa hari kemudian untuk melaporkan bahwa "Sektor 7B aman, tingkat kekenyalan kuning telur dalam batas toleransi." Sebagai imbalannya, APAKTI mengiriminya pasokan mingguan telur ayam kampung organik segar dan voucher diskon untuk pembelian spatula anti-gravitasi (masih dalam tahap prototipe). Hidupnya mungkin masih terjadwal, tapi kini jadwalnya memiliki makna kosmis. Dan sesekali, ia bertanya-tanya, apa yang akan terjadi jika ia sengaja merebus telur hingga keras di hari Selasa Kliwon? Tapi ia segera menepis pikiran itu. Beberapa misteri memang lebih baik dibiarkan tetap menjadi misteri. Atau setidaknya, tidak dipecahkan sebelum sarapan.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man, Barnaby Klump, wearing pajamas and an apron, solemnly frying a perfectly round sunny-side-up egg in a ridiculously heavy, ancient cast-iron skillet that glows faintly. Outside the kitchen window, in the dark, a dilapidated red British-style public phone box is inexplicably lit up from within, casting an eerie glow on a stray cat looking confused. The overall style should be whimsically absurd and slightly retro."

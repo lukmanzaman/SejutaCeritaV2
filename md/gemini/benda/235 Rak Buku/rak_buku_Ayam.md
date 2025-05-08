@@ -1,0 +1,86 @@
+# Misteri Penataan Ulang Aksara oleh Unggas Berbudi
+
+Profesor Agastya menatap rak bukunya dengan kening berkerut lebih dalam dari Palung Mariana versi saku. Buku-bukunya, koleksi pribadi yang ia simpan di sudut ruangan arsip universitas yang berdebu—tempat yang lebih sering dikunjungi oleh peradaban tungau daripada mahasiswa—kini tersusun dalam formasi yang membingungkan. Bukan lagi berdasarkan alfabet, genre, atau bahkan tinggi buku yang biasanya menjadi pelipur lara bagi jiwa-jiwa perfeksionis macam dirinya. Rak buku itu kini menyerupai instalasi seni avant-garde yang gagal total, atau mungkin justru sukses luar biasa tergantung kadar kafein dalam darah penilainya. Profesor yakin semalam ia meninggalkannya dalam keteraturan yang membosankan namun memuaskan.
+
+## Bab I: Anomali di Antara Sampul Kusam
+
+Hari dimulai seperti biasa di Kota Angin Ribut, sebuah kota yang namanya lebih menjanjikan drama meteorologis daripada yang sebenarnya terjadi. Profesor Agastya, seorang pria paruh baya dengan kacamata yang seringkali lebih tertarik pada ujung hidungnya sendiri daripada dunia luar, memasuki ruang arsip Fakultas Sastra Kuno dan Peradaban Entah Apa. Tujuannya sederhana: mengambil kembali buku catatannya yang berisi analisis mendalam tentang penggunaan titik koma dalam puisi-puisi Chairil Anwa versus kebiasaan makan siang para penyair tersebut. Rutinitas yang menenangkan.
+
+Namun, ketenangan itu buyar seketika. Rak buku kesayangannya, sebuah artefak kayu jati tua yang diwariskan dari kakek buyutnya yang konon pernah menggunakannya untuk menaruh koleksi perangko bergambar capung langka, tampak ganjil. Buku-buku filsafat Yunani Kuno kini berjejer mesra dengan novel detektif picisan era 80-an. Kumpulan esai tentang post-strukturalisme terjepit di antara buku resep masakan Padang dan panduan merajut syal untuk iguana. Ini bukan sekadar berantakan. Ini adalah kekacauan yang terstruktur, sebuah simfoni disonan dalam bentuk literatur.
+
+"Mahasiswa iseng," gumam Profesor Agastya, sambil membetulkan letak kacamatanya yang sebenarnya tidak melorot. "Atau mungkin... Dr. Lembayung?" Kecurigaannya segera beralih pada kolega sekaligus rival abadinya di fakultas sebelah, Fakultas Studi Komparatif Antar Mitos Urban dan Resep Kue Kering. Dr. Lembayung dikenal memiliki selera humor yang aneh dan kecenderungan untuk melakukan 'intervensi kuratorial tak diundang' pada barang milik orang lain.
+
+Profesor mulai mencoba mengembalikan tatanan alam semesta versinya. Ia memisahkan Plato dari Agatha Cristie KW (karakter detektifnya bernama Herkules Poirotrot, bukan Poirot), menarik Derrida dari rendang, dan membebaskan panduan iguana dari belenggu teori kritis. Saat itulah ia melihatnya. Sehelai bulu ayam berwarna cokelat keemasan terselip rapi di halaman 73 buku *Ontologi Ruang Tunggu Dokter Gigi*. Ini aneh. Arsip memang berdebu, tapi unggas biasanya memilih tempat yang lebih prospektif untuk meninggalkan jejak, seperti lapangan parkir atau patung pendiri universitas.
+
+Di sudut lain, tergeletak sebuah volume tebal bersampul kulit yang sudah lapuk, tanpa judul yang terlihat. Buku ini selalu ada di rak paling bawah, terabaikan seperti janji politisi setelah pemilu. Profesor Agastya bahkan tidak ingat pernah membukanya. Anehnya, buku ini tampak sedikit bergeser dari posisi biasanya, seolah baru saja 'dibaca' atau setidaknya 'diperhatikan'. Profesor mengangkat bahu, menganggapnya bagian dari keisengan yang sama, lalu melanjutkan usahanya memulihkan keteraturan rak bukunya, sebuah tugas yang kini terasa seperti melawan entropi kosmik berskala mikro.
+
+## Bab II: Pertemuan dengan Sang Kurator Berparuh
+
+Keesokan harinya, kekacauan itu kembali. Kali ini lebih artistik. Buku-buku dikelompokkan berdasarkan warna sampul, menciptakan gradasi pelangi yang agak muram mengingat dominasi warna cokelat dan krem pada buku-buku tua. Di rak lain, pengelompokan tampak berdasarkan tekstur sampul: yang kasar, yang halus, yang sampulnya sudah mengelupas seperti kulit jeruk keprok yang terlalu lama dijemur. Profesor Agastya mulai merasa ini bukan sekadar keisengan. Ini adalah sebuah *pernyataan*. Tapi pernyataan tentang apa? Krisis identitas penjilid buku? Alegori kerapuhan ilmu pengetahuan?
+
+Bertekad memecahkan misteri ini, Profesor Agastya memutuskan untuk melakukan pengintaian. Ia membawa bekal kopi tubruk ekstra kental dan sebungkus roti gambang, lalu bersembunyi di balik tumpukan disertasi doktoral yang sudah menguning tentang "Analisis Semiotik Pola Bercak Kopi di Meja Dosen". Penantiannya tidak sia-sia.
+
+Menjelang tengah hari, ketika sinar matahari menerobos jendela tinggi berdebu, menciptakan pilar-pilar cahaya yang dramatis, sesosok makhluk masuk dengan langkah hati-hati namun penuh percaya diri. Bukan Dr. Lembayung. Bukan mahasiswa. Melainkan seekor ayam jago berukuran sedang, dengan bulu cokelat keemasan yang sama dengan bulu yang ditemukannya kemarin. Ayam itu—yang kemudian Profesor Agastya juluki Pak Coko, karena nama itu terdengar memiliki otoritas intelektual yang samar—berjalan langsung ke rak buku.
+
+Apa yang terjadi selanjutnya membuat Profesor Agastya mempertanyakan kewarasannya dan validitas gelar doktoralnya. Pak Coko tidak mematuk-matuk sembarangan. Ia mengamati deretan buku dengan intensitas seorang filsuf yang merenungkan makna keberadaan. Kemudian, dengan gerakan paruh yang presisi, ia mulai mendorong buku-buku. Satu buku didorong sedikit ke depan, yang lain sedikit ke belakang. Ia memiringkan kepalanya, tampak berpikir keras (atau setidaknya meniru gestur berpikir keras dengan sangat meyakinkan), lalu menata ulang beberapa buku lagi. Sesekali, ia berhenti, menggaruk tanah dengan kakinya seolah sedang membuat catatan kaki mental, lalu kembali bekerja.
+
+Profesor Agastya ternganga. Ayam ini bukan sekadar merusak. Ayam ini *mengkurasi*. Tapi berdasarkan sistem apa? Apakah ini semacam kode Morse unggas? Atau jangan-jangan, ayam ini adalah reinkarnasi dari seorang pustakawan legendaris yang meninggal karena tertimpa ensiklopedia? Pertanyaan-pertanyaan absurd berputar di kepalanya seperti komidi putar yang lepas kendali.
+
+Dengan hati-hati, Profesor Agastya keluar dari persembunyiannya. Pak Coko menoleh, mata bulat kecilnya menatap Profesor tanpa rasa takut, hanya sedikit rasa ingin tahu, seolah bertanya, "Ada yang bisa saya bantu? Sedang mencari fiksi spekulatif pra-Columbus?" Profesor Agastya hanya bisa balas menatap, kopi tubruknya terlupakan, roti gambangnya tergolek lesu di lantai berdebu.
+
+## Bab III: Membongkar Logika Kokok Pustaka
+
+Minggu-minggu berikutnya, Profesor Agastya mendedikasikan waktunya untuk memahami 'Sistem Klasifikasi Cokonian'. Ia membawa berbagai jenis jagung—pipil, utuh, bakar, rebus—sebagai sogokan atau mungkin alat komunikasi. Ternyata, Pak Coko punya preferensi: jagung manis rebus adalah favoritnya, sementara jagung pipil kering hanya membuatnya mendengus (atau bunyi yang mirip dengusan versi ayam).
+
+Observasi yang telaten mengungkapkan beberapa pola. Pak Coko tampaknya mengelompokkan buku berdasarkan kriteria yang sangat non-manusiawi. Misalnya, satu kelompok buku ternyata adalah karya-karya yang ditulis oleh penulis yang sedang mengalami sakit gigi saat menulisnya (Profesor Agastya sampai harus riset biografi mini beberapa penulis untuk memverifikasi ini, dan anehnya, seringkali benar). Kelompok lain adalah buku-buku yang sampulnya paling enak untuk diadu dengan paruh—biasanya buku bersampul kulit asli. Buku tanpa judul yang misterius itu? Pak Coko memperlakukannya dengan hormat khusus, hanya menepuk-nepuknya pelan dengan paruh, seolah sedang membangunkan seorang tetua yang bijak.
+
+Profesor Agastya mulai membuat catatan rinci, lengkap dengan diagram dan hipotesis. Ia merasa berada di ambang penemuan besar, sesuatu yang bisa merevolusi ilmu perpustakaan, atau setidaknya memberinya bahan pembicaraan yang sangat aneh di pesta makan malam fakultas. Ia bahkan mulai mencoba 'berdialog' dengan Pak Coko, membacakan kutipan-kutipan puisi sambil mengamati reaksi sang ayam. Reaksi paling jelas adalah ketika ia membacakan sajak tentang kebebasan; Pak Coko akan mengepakkan sayapnya sedikit dan berjalan mondar-mandir, seolah terinspirasi. Ketika dibacakan prosa birokratis yang membosankan, Pak Coko akan langsung tertidur pulas.
+
+Kabar tentang 'Ayam Pustakawan' mulai menyebar di kampus seperti gosip terbaru tentang skandal dosen. Beberapa mahasiswa datang mengintip, meninggalkan persembahan berupa biji bunga matahari atau remah-remah kerupuk. Departemen Biologi mengirim seorang mahasiswa magang untuk mengamati 'perilaku kognitif unggas dalam lingkungan literer', yang akhirnya menyerah setelah tiga hari karena Pak Coko lebih tertarik pada tali sepatunya daripada tes labirin sederhana yang ia bawa.
+
+Tentu saja, tidak semua orang terkesan. Dr. Lembayung, dengan senyum sinis khasnya, menyatakan bahwa ini semua omong kosong. "Agastya sudah terlalu lama menghirup debu arsip," katanya di kantin dosen. "Mungkin ayam itu hanya tertarik pada lem buku yang terbuat dari tepung kanji. Fenomena naluriah belaka." Pihak rektorat juga mulai resah. Kepala Bagian Umum mengirim memo resmi (dicetak di kertas berwarna salmon yang aneh) yang menanyakan tentang 'potensi isu sanitasi terkait unggas non-kandang di fasilitas akademik'. Ancaman pemanggilan petugas pengendali hama mulai membayangi eksistensi kuratorial Pak Coko.
+
+Profesor Agastya merasa harus bertindak. Ia harus membuktikan bahwa Pak Coko bukan sekadar ayam biasa yang tersesat di antara rak buku. Ia adalah fenomena, sebuah anomali yang layak dipelajari, bukan diusir. Apalagi, Pak Coko baru-baru ini mulai menunjukkan bakat lain: susunan bukunya sepertinya mulai memprediksi kejadian-kejadian kecil di kampus. Ketika buku resep masakan diletakkan di sebelah buku tentang tragedi Yunani, keesokan harinya kantin kehabisan tempe goreng. Ketika kamus Bahasa Sansekerta diletakkan terbalik, mesin fotokopi di sekretariat macet total. Korelasi ini mungkin hanya kebetulan, tapi bagi Profesor Agastya, ini adalah bukti lebih lanjut dari kecerdasan non-linear Pak Coko.
+
+## Bab IV: Duel Kuratorial Antar Spesies
+
+Dr. Lembayung, yang merasa popularitas Profesor Agastya (atau lebih tepatnya, ayamnya) mulai menggerogoti statusnya sebagai akademisi paling eksentrik di kampus, memutuskan untuk meluncurkan tantangan. "Mari kita uji 'kecerdasan' unggas ini secara ilmiah!" serunya dalam rapat fakultas, menyebabkan beberapa dosen senior tersedak biskuit kelapa mereka. "Saya tantang Profesor Agastya dan 'asistennya' itu untuk duel kuratorial!"
+
+Idenya sederhana namun absurd: sejumlah buku baru akan diletakkan di tengah ruangan arsip. Tim Agastya-Coko dan tim Lembayung (yang terdiri dari dirinya sendiri dan dua mahasiswa pascasarjana yang tampak kurang antusias) akan berlomba menyusun buku-buku tersebut ke dalam sistem yang paling 'bermakna' dan 'efisien'. Dewan juri? Dekan Fakultas Sastra, Kepala Perpustakaan Pusat, dan seorang profesor emeritus Filsafat Timur yang terkenal sering tertidur saat rapat.
+
+Profesor Agastya ragu-ragu. Ini terdengar seperti sirkus. Tapi ancaman dari Bagian Umum semakin nyata. Mungkin demonstrasi publik ini bisa menyelamatkan Pak Coko dari nasib menjadi bagian dari program relokasi unggas liar. "Baiklah," jawab Profesor Agastya, berusaha terdengar gagah berani. "Kami terima tantangannya."
+
+Hari duel tiba. Ruang arsip yang biasanya sepi kini penuh sesak oleh dosen, mahasiswa, dan beberapa staf administrasi yang penasaran. Di tengah ruangan, tergeletak setumpuk buku baru—campuran novel laris, buku teks fisika kuantum, biografi selebriti, dan panduan meditasi mindfulness. Dr. Lembayung tampak percaya diri, membawa *pointer* laser dan mengenakan jas lab putih (meskipun tidak ada bahan kimia berbahaya yang terlibat, kecuali mungkin potensi ledakan ego).
+
+Profesor Agastya hanya berdiri canggung di dekat rak bukunya, sementara Pak Coko tampak tidak terpengaruh oleh keramaian. Ia sibuk mematuki sesuatu di lantai, mungkin sebutir jagung yang terlewat dari sarapan.
+
+"Mulai!" seru Dekan, membunyikan bel sepeda tua yang entah didapat dari mana.
+
+Dr. Lembayung dan timnya langsung bergerak cepat, memilah buku berdasarkan sistem Dewey Decimal yang dimodifikasi dengan sentuhan 'intuisi Lembayungian'. Sementara itu, Profesor Agastya hanya bisa menatap Pak Coko, berharap ayam itu mengerti apa yang sedang terjadi.
+
+Anehnya, Pak Coko sama sekali tidak tertarik pada tumpukan buku baru di tengah ruangan. Ia mengabaikannya seolah tumpukan itu hanyalah ilusi optik massal. Sebaliknya, ia berjalan tenang menuju rak buku Profesor Agastya, langsung ke tempat buku tua bersampul kulit tanpa judul itu berada. Kerumunan penonton bergumam. Apa strateginya? Apakah ayam ini mengalami demam panggung?
+
+Pak Coko mulai mematuk-matuk sampul buku kulit itu. Bukan sembarang patukan. Ia mematuk dengan ritme yang aneh dan presisi yang menakutkan. Tuk... tuk-tuk... tuk... jeda... tuk-tuk... Profesor Agastya, yang sudah hafal kebiasaan sang ayam, menyadari ini bukan perilaku biasa. Ini adalah pola yang disengaja. Ia teringat pada buku itu, yang selalu diperlakukan khusus oleh Pak Coko.
+
+Tuk... tuk-tuk... patukan terakhir mengenai sebuah tonjolan kecil di dekat tulang punggung buku yang selama ini tidak pernah diperhatikan Profesor Agastya. Terdengar bunyi 'klik' yang lembut, nyaris tak terdengar di tengah bisik-bisik penonton.
+
+Sebuah panel kecil di sampul buku itu terbuka, memperlihatkan kompartemen rahasia.
+
+## Bab V: Wahyu Kuliner dan Kesimpulan Unggas
+
+Semua mata tertuju pada kompartemen yang terbuka. Dr. Lembayung berhenti menyusun buku, *pointer* lasernya menggantung di udara. Keheningan menyelimuti ruangan arsip yang berdebu. Apa isinya? Peta harta karun kuno? Naskah filsafat yang hilang? Formula rahasia keabadian?
+
+Profesor Agastya, dengan tangan sedikit gemetar, meraih ke dalam kompartemen. Ia menarik keluar selembar kertas perkamen yang terlipat rapi. Dengan hati-hati, ia membukanya.
+
+Tertulis di sana, dengan tinta cumi yang sudah agak pudar namun masih terbaca jelas, bukanlah teks filosofis atau kode rahasia. Itu adalah sebuah resep. Judulnya: *Resep Asli nan Otentik Ayam Goreng Kalasan Warisan Istana Angin Ribut*. Lengkap dengan instruksi detail tentang pemilihan ayam (harus ayam kampung yang bahagia, katanya), bumbu rahasia (termasuk 'air kelapa dari kelapa yang tumbuh menghadap timur laut'), dan teknik penggorengan ganda yang menjamin kerenyahan paripurna.
+
+Ruangan itu hening sesaat, lalu pecah dalam tawa dan gumaman kebingungan. Ayam pustakawan yang misterius, kurator berparuh yang logikanya membingungkan para akademisi, ternyata hanya tertarik pada buku yang menyimpan resep ayam goreng legendaris. Puncak dari sistem kuratorial Cokonian adalah penemuan kuliner.
+
+Dr. Lembayung menjatuhkan *pointer* lasernya. Wajahnya menunjukkan campuran antara kekalahan, kebingungan, dan mungkin sedikit rasa lapar. Duel kuratorial itu berakhir bahkan sebelum benar-benar dimulai, dengan cara yang paling absurd.
+
+Profesor Agastya menatap Pak Coko, yang kini sedang asyik membersihkan bulunya di sepetak sinar matahari, seolah tugasnya di dunia telah selesai. Ia lalu menatap resep di tangannya. Mungkin, pikir Profesor Agastya, ini adalah bentuk kritik sastra tertinggi dari Pak Coko. Mungkin ia ingin mengatakan bahwa di tengah semua teori dan kata-kata rumit, kenikmatan sederhana seperti ayam goreng yang enak adalah kebijaksanaan tertinggi. Atau mungkin Pak Coko hanya ayam yang kebetulan menemukan buku resep ayam. Siapa yang tahu?
+
+Pada akhirnya, dewan juri memutuskan hasil duel 'tidak dapat ditentukan karena intervensi gastronomi unggas'. Pak Coko diizinkan tetap tinggal di arsip, dengan syarat Profesor Agastya bertanggung jawab penuh atas kebersihan area sekitar rak buku dan memastikan tidak ada bulu yang masuk ke dalam manuskrip lontar. Profesor Agastya, alih-alih menulis makalah tentang sistem klasifikasi Cokonian, akhirnya menerbitkan sebuah monograf kecil berjudul: *Ayam, Buku, dan Resep yang Hilang: Sebuah Studi Kasus Epistemologi Kuliner di Kota Angin Ribut*. Buku itu, anehnya, menjadi *bestseller* lokal. Dan resep Ayam Goreng Kalasan itu? Ternyata memang seenak yang dijanjikan.
+
+---
+**Illustration:** "A medium-shot illustration capturing an absurd scene inside a dusty, old university archive room. In the center, a golden-brown rooster (Pak Coko) is confidently pecking a specific pattern onto the cover of a large, ancient, untitled leather-bound book perched on a low shelf. A small secret compartment on the book cover has just clicked open. Standing nearby, Professor Agastya, a bewildered middle-aged academic with askew glasses, stares wide-eyed at the unfolding event, holding a half-eaten 'roti gambang'. In the background, slightly out of focus, a rival academic in a white lab coat (Dr. Lembayung) looks utterly flabbergasted, dropping his laser pointer. Books are arranged chaotically but artfully on the shelves behind them, some grouped by color, others by texture. Dust motes dance in dramatic shafts of sunlight piercing through a tall window."

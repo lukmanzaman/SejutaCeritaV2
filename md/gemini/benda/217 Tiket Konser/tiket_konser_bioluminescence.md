@@ -1,0 +1,102 @@
+# Orkestra Pijar di Gang Belakang Pasar Senggol
+
+Basuki Rembulan bukanlah kolektor biasa. Sementara orang lain mengumpulkan prangko bergambar pahlawan berjambul atau koin kuno dengan lubang misterius, Basuki mengoleksi pendaran. Bukan lampu neon atau senter canggih, tapi pendaran subtil, cahaya malu-malu yang muncul dari sumber tak terduga: lumut yang tumbuh di bawah talang air rumah tetangga sebelah (yang selalu mengeluh tentang tagihan listrik), sejenis jamur yang hanya mekar saat gerhana bulan parsial di atas Kota Cahaya Buatan, atau kaus kaki kirinya yang secara misterius berpendar hijau pucat setiap malam Selasa ketiga (kaus kaki kanannya tetap normal dan cenderung bau apek). Koleksinya disimpan dalam toples-toples kaca buram di ruang tamunya, menciptakan konstelasi cahaya redup yang membuat tamu merasa seperti berada di dalam perut ikan anglerfish yang sedang galau.
+
+Obsesinya yang terbaru, yang membuatnya terjaga di malam hari dengan mata berbinar (secara harfiah, kadang-kadang, setelah terlalu lama menatap spesimen jamur Z-7), adalah mendapatkan tiket untuk konser Kunang-Kunang Kosmik. Band legendaris—atau mungkin lebih tepat disebut fenomena auditif-visual—yang hanya tampil sekali setiap siklus lompatan kuantum lokal (kira-kira setiap 3.7 tahun sekali, plus minus sedikit anomali waktu). Konser mereka bukan sekadar pertunjukan musik; itu adalah simfoni bioluminesensi, ledakan cahaya organik yang, menurut rumor, bisa menyembuhkan kutu air dan membuat penonton lupa cara mengikat tali sepatu selama seminggu penuh. Tiketnya? Itu bagian paling menarik sekaligus menyebalkan. Tiket Kunang-Kunang Kosmik tidak dijual. Mereka *muncul*.
+
+## ## Misteri Tiket Berkilau dan Aroma Durian Statis
+
+Menurut legenda urban yang beredar di antara para penggemar pendaran dan musik eksperimental Kota Cahaya Buatan, tiket konser Kunang-Kunang Kosmik adalah entitas semi-hidup. Berbentuk seperti kepompong pipih seukuran kartu kredit, tiket ini memancarkan cahaya lembut berwarna biru kehijauan yang berdenyut pelan, seirama dengan detak jantung seekor trenggiling yang sedang bermimpi. Konon, tiket ini akan muncul secara acak di tempat-tempat yang memiliki "resonansi pendar" tinggi: di dasar kolam ikan lele albino milik Pak RT, terselip di antara halaman buku filsafat tentang kegunaan debu, atau, seperti yang Basuki harapkan, mungkin menempel pada sesuatu yang ia beli di pasar senggol.
+
+Maka, dimulailah perburuan Basuki. Ia menghabiskan hari-harinya menyisir sudut-sudut kota yang paling aneh. Ia membawa alat deteksi pendaran rakitannya—sebuah kombinasi aneh dari garpu tala bekas, saringan teh, dan seekor kumbang tanduk yang dilatih untuk berdengung jika mendeteksi foton di bawah ambang batas tertentu (kumbang itu bernama Cornelius dan dibayar dengan serbuk sari bunga sepatu). Ia mengunjungi toko barang antik yang menjual jam dinding yang hanya berputar mundur, pasar loak yang menjajakan kenangan masa kecil yang sudah dikemas ulang, dan bahkan menyusup ke pertemuan klub pecinta puisi haiku tentang jamur kancing. Nihil. Tiket itu tetap menjadi mitos berkilau.
+
+Saingan utamanya dalam perburuan ini adalah Nyonya Spektrum, seorang wanita paruh baya yang terobsesi dengan warna mauve dan yakin bahwa tiket Kunang-Kunang Kosmik adalah kunci untuk membuka "dimensi mauve murni", sebuah konsep yang hanya ia pahami sendiri dan selalu ia jelaskan dengan antusiasme yang membingungkan kepada siapa saja yang tidak sengaja melakukan kontak mata dengannya lebih dari tiga detik. Nyonya Spektrum menggunakan metode yang berbeda: ia membawa prisma raksasa ke mana-mana, berharap bisa memecah cahaya sekitar menjadi spektrum dan menemukan anomali berwarna mauve yang menandakan keberadaan tiket. Seringkali, ia hanya berhasil membuat silau para pengendara skuter listrik dan memicu perdebatan sengit tentang apakah warna ungu terong bisa dianggap sebagai bagian dari keluarga mauve atau tidak.
+
+Suatu sore yang lembap, ketika aroma khas Kota Cahaya Buatan—campuran ozon dari lampu jalan LED super terang, debu bata merah, dan sedikit amis dari kanal yang dihuni udang transparan—terasa sangat pekat, Basuki memutuskan untuk mencari peruntungan di Pasar Senggol Remang. Pasar ini terkenal karena hanya buka setelah matahari terbenam (meskipun di Kota Cahaya Buatan, matahari terbenam lebih mirip peredupan bertahap lampu stadion) dan para pedagangnya menggunakan sumber cahaya alternatif yang aneh. Ada penjual sate yang menggunakan arang dari pohon petir, penjual jamu yang botol-botolnya diterangi oleh plankton yang diawetkan, dan favorit Basuki: penjual durian yang lapaknya diterangi oleh koloni jamur *Mycena Lux-Coeli* yang berpendar biru lembut, ditanam di dalam batok kelapa kosong.
+
+Basuki mendekati lapak durian itu, bukan karena ingin buahnya, tapi karena pendaran jamur itu terasa… berbeda hari ini. Lebih intens, lebih hidup. "Pak Durian Pendar," sapa Basuki pada penjualnya, seorang pria kurus dengan kumis melintang yang seolah ikut berdenyut mengikuti cahaya jamur. "Jamurnya tampak cerah sekali malam ini."
+
+Pak Durian Pendar, yang nama aslinya adalah Supardi tapi lebih dikenal dengan nama lapaknya, terkekeh. "Ah, biasa saja, Mas Bas. Mungkin mereka senang karena durian montong dari kebun Wak Kliwon lagi bagus-bagusnya." Ia menepuk salah satu durian besar berduri tajam. "Manis, legit, sedikit rasa… hmm… statis? Mungkin karena dekat tiang listrik itu."
+
+Mata Basuki—dan Cornelius si kumbang di sakunya—tertuju pada durian yang ditepuk Supardi. Menempel di salah satu durinya yang paling runcing, hampir tersamar oleh bayangan, ada sesuatu yang pipih dan memancarkan cahaya biru kehijauan lembut. Jantung Basuki berdebar lebih kencang dari mesin jahit yang kesurupan. Itu dia. Tiket Kunang-Kunang Kosmik.
+
+"Pak," kata Basuki, mencoba menjaga suaranya tetap tenang meski Cornelius berdengung panik di sakunya. "Durian yang itu… saya beli."
+
+"Oh, yang ini?" Supardi mengangkat durian itu, tiket berkilau itu bergoyang sedikit. "Boleh, Mas. Agak aneh sih, ada kayak… bungkus permen nyangkut di durinya. Bonus lah, anggap saja hiasan."
+
+Basuki membayar dengan cepat, tangannya sedikit gemetar saat menerima durian berduri plus bonus tiketnya. Ia mengabaikan tatapan aneh Supardi saat ia lebih tertarik pada "bungkus permen" itu daripada buahnya. Ia segera berbalik, memeluk duriannya erat-erat (dengan hati-hati menghindari duri dan tiketnya), dan berjalan cepat menjauh dari pasar, meninggalkan Supardi yang bergumam tentang pelanggan aneh dan rasa statis pada duriannya. Di sakunya, Cornelius berdengung puas.
+
+## ## Persiapan Menuju Pendaran Agung
+
+Memegang tiket itu rasanya seperti menggenggam sepotong malam berbintang yang hangat dan sedikit bergetar. Cahayanya lembut, menenangkan, dan jika didekatkan ke telinga, terdengar bisikan samar yang mirip suara ombak memecah di pantai yang terbuat dari sereal sarapan. Basuki meletakkannya dengan hati-hati di atas meja, di sebelah toples berisi lumut bercahaya favoritnya. Anehnya, lumut itu tampak merespons kehadiran tiket, pendarannya menjadi sedikit lebih terang dan warnanya bergeser dari hijau pucat ke arah biru kehijauan, seolah sedang berdialog dalam bahasa foton.
+
+Pendar, gecko peliharaan Basuki yang biasanya hanya tertarik pada jangkrik dan bayangan di dinding, merayap mendekati tiket itu. Matanya yang besar dan bulat memantulkan cahaya biru kehijauan. Ia mengeluarkan suara 'kek' pelan, suara yang biasanya ia gunakan saat menemukan jangkrik yang sangat gemuk atau saat Basuki lupa mematikan siaran radio tentang pola migrasi belut listrik. Ini menarik.
+
+Persiapan untuk konser Kunang-Kunang Kosmik tidak seperti persiapan konser biasa. Tidak ada informasi tentang lokasi atau waktu yang pasti. Tiket itu sendiri adalah petunjuknya. Menurut forum daring para pemburu pendaran (yang seringkali diselingi perdebatan sengit tentang klasifikasi jamur bercahaya dan resep membuat mi instan yang bisa menyala dalam gelap), tiket akan mulai bergetar dan memanas beberapa jam sebelum konser dimulai, dan cahayanya akan menuntun pemiliknya ke lokasi rahasia.
+
+Basuki menghabiskan hari-hari berikutnya dengan mengamati tiketnya. Ia mencoba berbagai eksperimen: mendekatkannya pada sumber cahaya lain (tiket itu meredup seolah malu), memutarkan berbagai jenis musik (ia bersumpah tiket itu berdenyut lebih cepat saat mendengar lagu keroncong lawas tentang rasi bintang Waluku), dan bahkan mencoba memberinya makan sedikit serbuk sari bunga sepatu (tidak ada reaksi, Cornelius tampak kecewa).
+
+Sementara itu, berita tentang penemuan tiket mulai menyebar di kalangan komunitas pendaran. Nyonya Spektrum, setelah mendengar kabar angin (yang mungkin dibawa oleh angin yang sama yang membuat lampu jalanan berkedip aneh), muncul di depan pintu rumah Basuki suatu pagi, membawa prisma raksasanya dan sebuah diagram rumit yang ia klaim membuktikan hubungan antara tiket, warna mauve, dan resep rahasia acar bawang.
+
+"Basuki, anak muda!" serunya, mengarahkan prisma ke arah pintu depan Basuki, menciptakan pelangi kecil yang menari-nari di keset bertuliskan 'Selamat Datang di Zona Pendaran Rendah'. "Saya dengar Anda telah diberkahi oleh takdir bioluminesen! Tunjukkan tiket itu! Kita harus mengukurnya dengan standar mauve!"
+
+Basuki, dengan sopan tapi tegas, menolak. "Maaf, Nyonya Spektrum. Tiket ini sedang… beristirahat. Ia perlu menyimpan energinya untuk pertunjukan besar." Ia tidak yakin apakah tiket benar-benar perlu istirahat, tapi itu terdengar masuk akal dalam konteks absurditas situasi ini.
+
+Nyonya Spektrum mendengus. "Istirahat? Omong kosong! Cahaya sejati tidak pernah istirahat! Ia hanya menunggu momen yang tepat untuk mengungkapkan ke-mauve-annya!" Ia kemudian mencoba menjelaskan teorinya tentang bagaimana warna mauve sebenarnya adalah frekuensi getaran fundamental alam semesta, tapi Basuki berhasil menutup pintu dengan lembut sebelum terjerumus terlalu dalam ke lubang kelinci spektral itu.
+
+Beberapa hari kemudian, saat Basuki sedang mencoba mengajari Pendar cara berkomunikasi menggunakan kode Morse berbasis kedipan mata (sejauh ini Pendar hanya berhasil mengedipkan 'lapar' dan 'jangkrik?'), tiket di atas meja mulai bergetar hebat. Cahayanya berubah menjadi biru elektrik yang menyilaukan, dan ia terasa hangat di telapak tangan Basuki. Bisikan samar dari dalamnya kini terdengar lebih jelas, seperti paduan suara jangkrik yang menyanyikan lagu mars.
+
+"Saatnya," bisik Basuki pada Pendar, yang menjawab dengan kedipan antusias. Ia menyimpan tiket itu di saku dadanya, memastikan Cornelius juga aman di saku celana (dengan persediaan serbuk sari darurat), mengambil jaketnya (yang memiliki beberapa bercak pendar samar yang tidak bisa dijelaskan), dan melangkah keluar pintu, siap mengikuti cahaya menuju konser paling aneh di Kota Cahaya Buatan.
+
+## ## Konser Senyap di Gudang Garam Terbengkalai
+
+Tiket di saku Basuki berdenyut semakin kuat, cahayanya menembus kain jaketnya, memproyeksikan pola biru kehijauan yang menari-nari di trotoar di depannya. Pola itu seperti peta hidup, menuntunnya melewati jalan-jalan belakang yang diterangi lampu natrium oranye yang berkedip-kedip, menyusuri gang-gang sempit yang berbau kapur barus dan misteri, hingga ke sebuah distrik industri tua di pinggir kota yang sebagian besar terdiri dari gudang-gudang terlantar dan pabrik-pabrik yang sudah lama bungkam.
+
+Anehnya, ia tidak sendirian. Beberapa sosok lain, masing-masing juga diterangi oleh pendaran biru kehijauan dari saku atau tas mereka, bergerak diam-diam dari arah yang berbeda, semua menuju titik konvergensi yang sama: sebuah gudang garam tua yang besar dan tampak reyot, dinding bata merahnya ditumbuhi lumut berpendar tipis yang belum pernah Basuki lihat sebelumnya. Tidak ada poster, tidak ada penjaga tiket, tidak ada antrean mengular. Hanya keheningan yang berat dan cahaya biru kehijauan yang semakin intens.
+
+Di antara kerumunan kecil yang berkumpul di depan pintu gudang yang setengah terbuka, Basuki melihat Nyonya Spektrum, prismanya terselip di bawah lengannya, wajahnya tegang penuh antisipasi (dan sedikit kekecewaan karena dominasi warna biru, bukan mauve). Ada juga beberapa wajah familiar dari forum daring pemburu pendaran: seorang pria jangkung yang selalu memakai kacamata las, seorang wanita yang membawa sangkar berisi kunang-kunang peliharaannya, dan seorang remaja yang tampaknya mencoba mengisi daya ponselnya menggunakan cahaya dari tiketnya (tidak berhasil).
+
+Pintu gudang berderit terbuka lebih lebar, seolah ditarik oleh kekuatan tak terlihat. Cahaya dari dalam begitu kuat hingga menyilaukan sejenak. Tidak ada suara musik yang terdengar, hanya dengungan frekuensi rendah yang terasa lebih seperti getaran di tulang daripada suara di telinga. Basuki menarik napas dalam-dalam (udara di dalam berbau seperti laut dalam dan ozon) dan melangkah masuk, diikuti oleh yang lain.
+
+Bagian dalam gudang itu… ajaib. Langit-langitnya yang tinggi hilang dalam kegelapan, tetapi seluruh ruangan diterangi oleh sumber cahaya yang tidak jelas. Bukan lampu, bukan api. Tapi ribuan, mungkin jutaan, titik cahaya bioluminesen yang melayang-layang di udara, menempel di dinding, dan membentuk pola-pola rumit yang terus berubah. Ada gugusan cahaya yang menyerupai galaksi mini, untaian cahaya yang mengalir seperti air terjun beku, dan formasi geometris yang berdenyut dengan irama yang sama dengan tiket di saku Basuki.
+
+Dan di tengah ruangan, di tempat yang seharusnya menjadi panggung, tidak ada band. Tidak ada instrumen. Tidak ada penyanyi. Yang ada hanyalah konsentrasi cahaya yang paling padat, sebuah pusaran energi bioluminesen murni yang berputar perlahan, memancarkan gelombang warna dan pola yang memukau. Itulah Kunang-Kunang Kosmik. Bukan manusia yang memainkan musik. Mereka *adalah* musik, atau lebih tepatnya, simfoni cahaya dan getaran subsonik.
+
+Basuki terpana. Ini jauh melampaui apa pun yang ia bayangkan. Ia selalu mengira Kunang-Kunang Kosmik adalah band manusia eksentrik yang menggunakan teknologi atau trik panggung untuk menciptakan efek bioluminesen. Tapi ini… ini adalah sesuatu yang lain sama sekali. Sesuatu yang organik, purba, dan sangat indah.
+
+Para penonton berdiri dalam keheningan yang khusyuk, terpesona oleh pertunjukan cahaya yang terus berkembang. Tidak ada tepuk tangan, tidak ada sorakan. Hanya kekaguman kolektif. Tiket di saku Basuki mulai terasa sangat panas, hampir membakar. Ia mengeluarkannya, dan saat ia melakukannya, tiket itu larut menjadi debu cahaya biru kehijauan yang melayang dari tangannya dan bergabung dengan pusaran energi di tengah ruangan. Tiket itu bukan sekadar kunci masuk; ia adalah bagian dari pertunjukan, spora atau benih yang kembali ke induknya.
+
+Tiba-tiba, Basuki merasakan sensasi aneh. Kulitnya mulai terasa gatal, dan ketika ia melihat lengannya, ia melihat titik-titik cahaya biru kehijauan mulai muncul di kulitnya, berdenyut lembut. Ia tidak sendirian. Para penonton lain juga mulai berpendar, cahaya mereka menyatu dengan cahaya di sekitar mereka. Mereka tidak hanya menonton konser; mereka menjadi bagian darinya. Nyonya Spektrum tampak agak panik pada awalnya, tetapi kemudian ekspresinya melembut saat cahaya mauve samar mulai muncul di sekitar prismanya, seolah alam semesta akhirnya mengabulkan keinginannya, meskipun hanya sekilas.
+
+Basuki tidak merasa takut. Anehnya, ia merasa damai, terhubung dengan sesuatu yang jauh lebih besar dan lebih aneh dari dirinya sendiri. Ia merasa menjadi satu nada dalam simfoni cahaya itu. Ia mengangkat tangannya yang berpendar, mengamati pola rumit yang terbentuk di kulitnya. Di sakunya, Cornelius berdengung lembut, mungkin juga ikut berpendar.
+
+Pertunjukan berlangsung selama beberapa jam, atau mungkin beberapa menit—waktu terasa relatif di dalam gudang itu. Pusaran cahaya di tengah perlahan meredup, pola-pola di udara memudar, dan pendaran di kulit para penonton mulai surut. Dengungan frekuensi rendah menghilang, digantikan oleh keheningan gudang tua.
+
+## ## Cahaya yang Tersisa dan Gecko yang Berbicara
+
+Saat cahaya terakhir memudar, para penonton mendapati diri mereka berdiri dalam kegelapan yang hampir total, hanya diterangi oleh sisa-sisa pendaran samar pada kulit mereka dan lumut di dinding. Tidak ada yang berbicara. Pengalaman itu terlalu aneh, terlalu personal untuk diungkapkan dengan kata-kata. Satu per satu, mereka mulai bergerak menuju pintu keluar, langkah mereka pelan dan sedikit linglung.
+
+Nyonya Spektrum berjalan melewati Basuki, senyum tipis tersungging di bibirnya. "Mauve," bisiknya, sebelum menghilang ke dalam kegelapan malam Kota Cahaya Buatan, prismanya memantulkan sisa-sisa cahaya terakhir.
+
+Basuki berjalan pulang melalui jalanan yang kini terasa berbeda. Cahaya lampu jalan tampak kasar dan artifisial dibandingkan dengan pendaran organik yang baru saja ia saksikan (dan alami). Kulitnya masih terasa sedikit hangat dan memancarkan cahaya biru kehijauan yang sangat redup, cukup untuk membuat beberapa kucing liar menatapnya dengan curiga dari atas tong sampah.
+
+Ketika ia tiba di rumah, Pendar sudah menunggunya di depan pintu, matanya bersinar lebih terang dari biasanya. Saat Basuki masuk, Pendar tidak mengeluarkan suara 'kek' seperti biasa. Sebaliknya, sebuah pola cahaya lembut berkedip di kulitnya, membentuk serangkaian titik dan garis biru kehijauan. Basuki tertegun. Itu bukan kedipan acak. Itu… kode?
+
+Ia duduk di lantai, masih sedikit berpendar, dan mengamati kedipan Pendar. Butuh beberapa saat, tapi kemudian ia mengenalinya. Itu bukan Morse. Itu adalah bahasa yang ia rasakan selama konser, bahasa cahaya dan getaran. Dan Pendar, entah bagaimana, telah mempelajarinya atau mungkin selalu mengetahuinya.
+
+Pola cahaya Pendar berkedip lagi. Basuki berkonsentrasi, mencoba menerjemahkan sensasi yang ditimbulkannya. Rasanya seperti… *'Selamat datang kembali. Pertunjukan bagus?'*
+
+Basuki tersenyum, rasa lelah dan keajaiban bercampur aduk. Ia mengangkat tangannya yang masih berpendar samar. Ia tidak tahu bagaimana cara "berbicara" kembali, tapi ia mencoba memfokuskan niatnya, rasa terima kasih dan kekagumannya. Sedikit cahaya berdenyut di ujung jarinya sebagai respons.
+
+Mungkin Pendar mengerti. Gecko itu mengedipkan pola lain: *'Jangkrik?'*
+
+Basuki tertawa pelan. Beberapa hal memang tidak pernah berubah.
+
+Malam itu, Basuki tidak bisa tidur. Ia duduk di ruang tamunya, dikelilingi oleh koleksi pendarannya dalam toples. Tapi sekarang terasa berbeda. Dulu ia hanya pengamat, kolektor cahaya pasif. Sekarang, ia merasa seperti pernah menjadi bagian dari cahaya itu sendiri. Ia melihat toples-toplesnya bukan lagi sebagai spesimen mati, tapi sebagai potensi, gema dari simfoni bioluminesen yang lebih besar.
+
+Ia mengambil kaus kaki kirinya yang berpendar hijau pucat dari keranjang cucian. Ia tidak lagi melihatnya sebagai keanehan yang membingungkan, tapi sebagai koneksi kecil ke dunia pendaran yang baru saja ia sentuh. Mungkin Kunang-Kunang Kosmik bukan satu-satunya fenomena aneh di kota ini. Mungkin cahaya itu ada di mana-mana, menunggu untuk diperhatikan, menunggu untuk dipahami.
+
+Koleksi Basuki Rembulan tidak lagi hanya tentang benda-benda yang bercahaya. Ia sekarang mengoleksi pengalaman berpendar, momen-momen koneksi tak terduga, dan percakapan larut malam dengan seekor gecko yang berbicara dalam bahasa cahaya. Dan kadang-kadang, jika ia berkonsentrasi cukup keras, ia masih bisa merasakan sisa getaran subsonik dari konser itu di tulangnya, sebuah pengingat bahwa di sudut paling remang sekalipun di Kota Cahaya Buatan, keajaiban bisa berpendar. Cornelius, di terarium barunya yang diterangi jamur mini, berdengung setuju.
+
+---
+**Illustration:** "A dimly lit, cavernous old salt warehouse interior. Millions of tiny bioluminescent lights (blue-green, faint yellow) float like dust motes and cling to damp brick walls, forming swirling galaxy-like patterns. In the center, instead of a stage, is a dense, swirling vortex of pure blue-green light. A small, diverse crowd of eccentric people stands mesmerized, their skin faintly glowing with the same light. One man (Basuki) holds out his hand, watching glowing dust dissolve from where a ticket used to be. A gecko with unusually bright eyes watches from his shoulder. Another woman (Nyonya Spektrum) holds a giant prism, looking slightly miffed yet intrigued as a faint mauve glow appears around it."

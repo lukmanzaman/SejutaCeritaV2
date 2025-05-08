@@ -1,0 +1,44 @@
+# Topi Fedora Pembersih Pori
+
+## Misi Suci Menuju Kulit Licin
+
+Namaku Barnaby Buttercup, dan aku sedang dalam misi yang jauh lebih penting daripada, katakanlah, menemukan makna hidup atau membayar tagihan listrik tepat waktu. Aku sedang mengejar kesempurnaan dermatologis. Ya, kulit wajah yang mulus, bersih dari noda, dan begitu bercahaya hingga bisa digunakan sebagai cermin darurat saat kau terjebak di lift tanpa penerangan. Ini bukan sekadar keinginan, ini adalah panggilan jiwa, sebuah takdir yang tertulis di bintang-bintang (atau mungkin di pamflet diskon klinik kecantikan yang kucuri dari kotak surat tetangga).
+
+Semua dimulai ketika aku menemukan sebuah manuskrip usang di bagian "Barang Antik yang Mungkin Terkutuk" di sebuah pasar loak yang baunya seperti campuran debu, keputusasaan, dan kapur barus. Manuskrip itu, yang ditulis dalam bahasa yang tampak seperti gabungan aksara Jawa kuno dan instruksi perakitan perabot Swedia, menjanjikan resep masker wajah legendaris. Bukan masker biasa yang kau beli di supermarket dengan gambar alpukat tersenyum di kemasannya. Oh, tidak. Ini adalah resep yang konon digunakan oleh para firaun untuk menjaga kulit mereka tetap kencang meski sudah diawetkan selama ribuan tahun. Rahasianya? Bahan-bahan yang agak… eksotis.
+
+Di sinilah topi fedoraku masuk ke dalam cerita. Bukan sembarang topi, tentu saja. Ini adalah Fedora Keberuntungan model ‘Investigator Misterius 3000’, yang kubeli dari katalog online yang khusus menjual barang-barang untuk orang yang merasa hidupnya kurang intrik. Aku yakin topi ini tidak hanya membuatku tampak sepuluh persen lebih misterius (dan mungkin lima persen lebih mencurigakan), tapi juga melindungiku dari energi negatif dan, yang lebih penting, tatapan menghakimi dari Nyonya Higgins di seberang jalan.
+
+Malam itu, dengan fedora terpasang mantap di kepala dan daftar bahan masker terselip di saku (di antaranya: embun pagi dari daun tanaman Venus Flytrap yang hanya mekar saat bulan purnama kedua di bulan Februari, serbuk sari dari bunga langka yang tumbuh di bawah jembatan kereta api yang sudah tidak terpakai, dan – ini bagian tersulit – air mata kebahagiaan seekor luwak), aku memulai ekspedisiku. Kota Lower Crumpling mungkin tampak membosankan di siang hari, tapi di malam hari, ia berubah menjadi labirin penuh bahaya… atau setidaknya begitulah rasanya ketika kau sedang mencari air mata luwak sambil menghindari lampu sorot mobil patroli keamanan lingkungan yang dikemudikan oleh Pak RT yang terlalu bersemangat.
+
+## Konspirasi di Balik Pagar Krisan
+
+Perhentian pertamaku adalah jembatan kereta api tua di pinggir kota. Tempat itu gelap, lembap, dan berbau seperti harapan yang hilang dan rel berkarat. Sambil meraba-raba di bawah jembatan, mencari bunga mitologis itu, aku mendengar suara. Desisan. Geraman rendah. Aku langsung membeku, fedoraku hampir melompat dari kepalaku karena terkejut. Pasti agen Nyonya Higgins! Aku tahu wanita tua itu tidak bisa dipercaya. Senyum ramahnya saat menawarkan kue jahe buatannya pasti hanya kedok. Dia iri dengan potensi kecemerlangan kulitku!
+
+Aku menahan napas, berusaha menyatu dengan bayangan (yang cukup sulit mengingat aku mengenakan jaket berwarna kuning kenari). Suara itu semakin dekat. Ternyata… hanya sepasang kucing liar yang sedang berdebat sengit tentang siapa yang berhak atas sisa ikan kaleng di tempat sampah terdekat. Kucing-kucing bodoh. Mereka tidak tahu betapa pentingnya misiku. Atau mungkin mereka tahu? Mungkin mereka adalah agen ganda yang menyamar? Aku mencatat dalam buku saku mentalku: "Waspadai fauna lokal. Mungkin terlibat."
+
+Setelah berhasil mendapatkan serbuk sari (yang lebih mirip debu biasa, tapi manuskrip itu bersikeras), aku bergerak menuju target berikutnya: taman botani kota, tempat tanaman Venus Flytrap konon tumbuh liar di sudut yang jarang dikunjungi. Tentu saja, taman itu dikunci rapat pada malam hari. Tapi bagi seorang pria dengan misi suci dan topi fedora, kunci hanyalah konsep sosial yang bisa dinegosiasikan.
+
+Saat aku memanjat pagar (sebuah aksi yang jauh lebih sulit daripada yang terlihat di film dan mengakibatkan celanaku tersangkut duri mawar), aku melihatnya. Sesosok bayangan bergerak di dekat rumah kaca. Tukang pos! Apa yang dia lakukan di sini malam-malam begini? Bukankah seharusnya dia tidur, bermimpi tentang perangko dan anjing galak? Jelas dia mata-mata! Mungkin bekerja sama dengan Nyonya Higgins! Mereka pasti mencoba menyabotase misiku, mencuri resep maskerku, dan menjualnya ke perusahaan kosmetik multinasional yang jahat! Aku bersembunyi di balik semak azalea, jantungku berdebar kencang, fedoraku sedikit miring karena manuver mendadak.
+
+Sosok itu mendekat, bersiul pelan. Ternyata itu bukan tukang pos, melainkan penjaga malam taman botani yang sedang melakukan patroli rutinnya. Dia tampak lebih bosan daripada mengancam. Aku menghela napas lega, memperbaiki posisi fedoraku. Mungkin aku sedikit paranoid. Tapi di dunia yang penuh dengan pori-pori tersumbat dan komedo membandel, kau tidak bisa terlalu berhati-hati.
+
+Mendapatkan embun pagi dari Venus Flytrap ternyata lebih mudah dari perkiraan, meskipun tanaman itu sempat mencoba menggigit jariku (aku yakin itu atas perintah Nyonya Higgins). Tinggal satu bahan lagi: air mata kebahagiaan luwak. Ini bagian yang paling absurd. Di mana aku bisa menemukan luwak yang sedang bahagia di Lower Crumpling pada pukul tiga pagi?
+
+Secara kebetulan yang luar biasa (atau mungkin takdir yang dibantu oleh Fedora Keberuntungan), aku menemukan seekor luwak di dekat tempat sampah restoran Italia lokal, sedang asyik melahap sisa tiramisu. Ekspresinya tampak begitu puas dan gembira. Dengan hati-hati, menggunakan pipet kecil yang kubawa, aku berhasil mengumpulkan setetes cairan dari sudut matanya. Aku tidak yakin apakah itu air mata kebahagiaan atau hanya iritasi karena debu, tapi aku memutuskan untuk menganggapnya sebagai yang pertama. Misi selesai!
+
+## Epifani atau Hanya Ruam Biasa
+
+Kembali ke apartemenku yang aman (setelah memastikan tidak ada agen Nyonya Higgins yang bersembunyi di lemari atau di bawah tempat tidur), aku segera mencampur bahan-bahan langka itu sesuai instruksi manuskrip. Hasilnya adalah pasta hijau kecokelatan yang berbau seperti campuran tanah basah, kaus kaki lama, dan sedikit harapan. Dengan khidmat, aku mengoleskannya ke wajahku, menghindari area mata dan bibir seperti yang diinstruksikan (instruksi itu disertai gambar hieroglif yang tampak seperti orang berteriak kesakitan, jadi aku menganggapnya serius).
+
+Aku duduk di kursi favoritku, fedora masih terpasang (untuk memaksimalkan efek magis masker, tentu saja), dan menunggu keajaiban terjadi. Manuskrip itu mengatakan masker harus didiamkan semalaman untuk hasil optimal. Aku tertidur dengan mimpi tentang kulit sehalus sutra dan Nyonya Higgins yang menangis karena iri.
+
+Paginya, aku bergegas ke kamar mandi, jantung berdebar penuh antisipasi. Inilah saatnya! Saat di mana aku akan bertransformasi dari Barnaby Buttercup biasa menjadi Barnaby Buttercup dengan Kulit Surgawi! Aku membasuh masker dengan air hangat, menggosok perlahan, lalu mengangkat wajahku untuk menatap cermin.
+
+Hasilnya… antiklimaks. Kulitku terlihat persis sama seperti kemarin. Mungkin sedikit lebih merah di beberapa bagian. Dan ada sedikit rasa gatal di dekat hidung. Tidak ada cahaya surgawi. Tidak ada kehalusan pantat bayi malaikat. Hanya wajah Barnaby Buttercup yang sama, dengan pori-pori yang sama membandelnya, ditambah sedikit iritasi.
+
+Aku menatap bayanganku di cermin. Topi fedoraku tampak sedikit miring, seolah ikut kecewa. Konspirasi! Pasti ini ulah Nyonya Higgins dan tukang pos (atau penjaga malam itu)! Mereka pasti berhasil menyabotase salah satu bahanku! Atau mungkin kucing-kucing itu menukar serbuk sari asli dengan debu biasa! Atau luwak itu sebenarnya menangis karena sedih, bukan bahagia!
+
+Aku menghela napas panjang. Jelas, resep ini palsu, atau mungkin terjemahannya yang salah. Atau mungkin… mungkin Fedora Keberuntunganku perlu di-upgrade ke model ‘Investigator Misterius 4000 – Edisi Anti-Sabotase Tetangga’. Ya, itu pasti masalahnya. Misi belum berakhir. Pencarian kesempurnaan dermatologis akan terus berlanjut. Mungkin aku harus mencoba resep dari Atlantis lain kali. Dan aku perlu topi baru. Pasti topi baru.
+
+---
+**Illustration:** "A middle-aged man with a slightly panicked expression, wearing a lopsided fedora and a thick, lumpy green face mask, peers nervously from behind a window curtain. Outside, an oblivious elderly woman with a watering can cheerfully tends to her overly bright yellow chrysanthemums, completely unaware of the imagined espionage."

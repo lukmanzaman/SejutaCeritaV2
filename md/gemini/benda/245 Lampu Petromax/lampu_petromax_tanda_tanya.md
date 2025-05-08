@@ -1,0 +1,42 @@
+# Misteri Cahaya Penanda Kebingungan
+
+## Benda Pusaka yang Lebih Banyak Bertanya Daripada Menjawab
+
+Pak Bronto menatap benda di hadapannya dengan ekspresi yang merupakan campuran kompleks antara keputusasaan, iritasi kronis, dan rasa ingin tahu yang hampir padam. Benda itu adalah sebuah lampu petromax model "Terang Benderang Mark II", warisan dari kakek buyutnya yang, menurut legenda keluarga, pernah menggunakannya untuk membaca peta harta karun di tengah badai monsun sambil mengusir sekawanan monyet pencuri kelapa. Legenda itu mungkin sedikit dibumbui, mengingat kakek buyut Pak Bronto bekerja sebagai akuntan di kantor pajak dan alergi terhadap kelapa.
+
+Lampu itu sendiri tampak kokoh, terbuat dari kuningan yang kini kusam dan kaca yang entah bagaimana selamat dari berbagai insiden rumah tangga selama puluhan tahun. Masalahnya bukan pada strukturnya, melainkan pada perilakunya. Sebagian besar waktu, lampu itu berfungsi sebagaimana mestinya: mendesis pelan, memancarkan cahaya kuning hangat yang membuat ruangan terasa seperti adegan film nostalgia, dan sesekali mengeluarkan bau minyak tanah yang menusuk hidung. Namun, pada saat-saat tertentu yang tampaknya acak – biasanya ketika Pak Bronto sedang mencoba berkonsentrasi pada teka-teki silang atau merenungkan makna hidup setelah makan malam – lampu itu melakukan hal aneh. Cahayanya akan berkedip sesaat, dan di dinding seberang, alih-alih lingkaran cahaya biasa, muncul proyeksi samar berbentuk... tanda tanya.
+
+Tanda tanya itu tidak besar, tidak juga jelas, lebih seperti coretan hantu yang dibuat oleh seseorang yang tidak yakin apakah mereka benar-benar ingin bertanya. Tapi itu jelas ada. Pak Bronto awalnya mengira itu hanya ilusi optik, efek samping dari terlalu banyak menonton acara misteri di televisi atau mungkin sisa sambal terasi yang menempel di retinanya. Tapi setelah kejadian ketiga, disertai dengan suara "plink" samar dari dalam lampu, ia mulai curiga ada sesuatu yang lebih, atau mungkin kurang, dari sekadar lampu biasa.
+
+## Parade Pakar Jalan Buntu
+
+Kabar tentang lampu petromax Pak Bronto yang gemar berfilsafat visual menyebar lebih cepat dari gosip terbaru di grup WhatsApp kompleks perumahan. Tak lama kemudian, pintu rumahnya mulai sering diketuk oleh berbagai individu yang menawarkan solusi atau sekadar ingin menyaksikan keajaiban (atau keanehan) tersebut.
+
+Pertama datang Bu Laksmi dari sebelah, seorang wanita paruh baya yang yakin semua masalah di dunia bisa diselesaikan dengan ramuan herbal dan feng shui. "Itu pasti arwah penasaran, Pak Bronto," katanya dengan nada serius sambil mengukur arah hadap lampu dengan kompas ponselnya yang retak. "Arwah kakek buyut Bapak mungkin bertanya, 'Di mana peta harta karun itu sekarang?' Coba Bapak taruh kristal amethyst di dekatnya, energinya bisa menetralisir pertanyaan astral." Pak Bronto hanya mengangguk sopan sambil diam-diam bertanya-tanya apakah kristal amethyst juga bisa menetralisir bau minyak tanah.
+
+Kemudian muncul Pak Bejo, pensiunan insinyur mesin yang menganggap dirinya ahli segala jenis perlampuan. Dengan membawa kotak perkakas yang lebih besar dari tas ransel pendaki gunung, ia mulai membongkar lampu dengan antusiasme seorang anak kecil yang baru diberi mainan baru. "Ini pasti masalah tekanan di *manifold* spuyer, Pak," jelasnya sambil menunjuk bagian acak dengan obeng. "Atau mungkin ada kebocoran mikro di katup *pre-heater*-nya. Fluktuasi termal menyebabkan difraksi cahaya yang tidak terduga pada partikulat karbon sisa pembakaran." Penjelasan itu terdengar sangat ilmiah, meskipun Pak Bronto curiga Pak Bejo hanya mengarang istilah-istilah itu di tempat. Setelah dua jam membongkar pasang dan meninggalkan lebih banyak baut cadangan daripada yang ada di lampu itu awalnya, Pak Bejo menyerah. "Mungkin memang arwah penasaran," gumamnya sambil mengemasi peralatannya, meninggalkan Pak Bronto dengan lampu yang kini tampak lebih membingungkan dari sebelumnya.
+
+Ada juga seorang remaja bernama Dodo, yang mengaku sebagai "investigator paranormal digital". Ia mencoba memindai lampu dengan aplikasi pendeteksi hantu di ponselnya. Aplikasi itu mengeluarkan suara-suara aneh dan menampilkan grafik berwarna-warni, sebelum akhirnya menampilkan pesan: "Entitas Terdeteksi: Kemungkinan Besar Hanya Kucing." Pak Bronto tidak punya kucing.
+
+Semua "bantuan" ini hanya berhasil mengalihkan perhatian dari masalah sebenarnya dan membuat Pak Bronto semakin yakin bahwa ia sendirian dalam menghadapi misteri tanda tanya ini. Ia mulai curiga bahwa narasi lampu ini mungkin tidak sesederhana yang ia kira, atau mungkin ia sendiri yang tanpa sadar salah mengartikan semuanya sejak awal.
+
+## Operasi Bongkar Pasang Solo
+
+Muak dengan teori konspirasi tingkat kelurahan dan diagnosis yang lebih membingungkan dari masalahnya sendiri, Pak Bronto memutuskan untuk mengambil tindakan. Dengan berbekal tekad baja, satu set kunci pas warisan (yang ironisnya lebih lengkap dari milik Pak Bejo), dan secangkir kopi hitam pekat, ia memulai operasinya sendiri.
+
+Ia membongkar lampu itu dengan hati-hati, bagian demi bagian, meletakkannya di atas koran bekas yang memberitakan kenaikan harga bawang merah (sebuah misteri tersendiri). Ia membersihkan setiap komponen, memeriksa setiap sambungan. Ia teringat pada sebuah detail kecil yang selama ini ia abaikan: sebuah sekrup kecil di dekat pangkal nosel spuyer, yang kepalanya tampak sedikit aneh, tidak bulat sempurna seperti sekrup lainnya. Kakek buyutnya pernah bergumam sesuatu tentang "sekrup keberuntungan" saat memberikannya, tapi Pak Bronto selalu menganggapnya sebagai bagian dari cerita bumbu keluarga.
+
+Sekrup itu agak sulit dilepas. Saat akhirnya terlepas dengan bunyi "klik" yang memuaskan, Pak Bronto memeriksanya di bawah cahaya lampu meja. Kepalanya memang tidak biasa. Alih-alih datar atau berbentuk plus, permukaannya memiliki lekukan kecil yang melengkung, hampir seperti... yah, seperti bagian atas dari tanda tanya.
+
+## Penjelasan yang Antiklimaks Spektakuler
+
+Pak Bronto terdiam. Mungkinkah sesederhana itu? Ia mengambil kaca pembesar (juga warisan, sepertinya kakek buyutnya gemar mengoleksi benda-benda optik selain berurusan dengan pajak). Diperiksanya bagian dalam nosel tempat sekrup itu terpasang. Benar saja. Ketika spuyer memanas dan tekanan sedikit berfluktuasi (seperti yang secara tidak sengaja benar dikatakan Pak Bejo, meskipun alasannya salah total), lidah api yang keluar kadang-kadang sedikit terdistorsi oleh bentuk unik kepala sekrup itu. Distorsi ini, ketika diproyeksikan melalui lensa kaca lampu yang sudah sedikit buram karena usia, secara kebetulan menghasilkan bayangan samar berbentuk tanda tanya di dinding.
+
+Tidak ada arwah penasaran. Tidak ada pesan tersembunyi dari alien. Tidak ada konspirasi bawang merah. Hanya sebuah sekrup dengan bentuk aneh, hasil dari kontrol kualitas pabrik yang mungkin sedang mengantuk seratus tahun yang lalu, atau mungkin memang sengaja dibuat oleh seorang pekerja iseng yang ingin meninggalkan teka-teki kecil untuk generasi mendatang.
+
+Pak Bronto memasang kembali lampu itu, kali ini tanpa sekrup "keberuntungan" tersebut (ia menggantinya dengan sekrup biasa dari kotak perkakasnya). Lampu itu menyala dengan desisan yang stabil. Tidak ada kedipan. Tidak ada tanda tanya. Hanya cahaya kuning hangat yang membosankan dan dapat diprediksi.
+
+Entah mengapa, Pak Bronto merasa sedikit kecewa. Misteri itu, betapapun mengganggunya, telah memberikan sedikit percikan ketidakpastian yang menarik dalam rutinitasnya. Sekarang, lampu itu hanyalah lampu. Terang, memang. Tapi tidak lagi bertanya. Mungkin, pikirnya sambil menyeruput sisa kopinya yang sudah dingin, beberapa pertanyaan memang lebih baik dibiarkan tanpa jawaban, atau setidaknya, dengan jawaban yang jauh lebih menarik daripada sekrup jelek.
+
+---
+**Illustration:** "A whimsical scene where a slightly frazzled middle-aged man (Pak Bronto) is examining a vintage brass pressure lantern (Petromax) under a magnifying glass. On the wall behind him, instead of a normal circle of light, the lantern projects a faint, ghostly question mark. Various useless tools and a discarded amethyst crystal lie scattered around him. The overall mood is one of comedic frustration and mild absurdity, set in a slightly cluttered living room."

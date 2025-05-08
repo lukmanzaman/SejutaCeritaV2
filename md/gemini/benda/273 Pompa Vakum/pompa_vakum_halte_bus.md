@@ -1,0 +1,72 @@
+# Misteri Mesin Penyedot Kelembapan Jiwa di Halte Mawar Merona
+
+Pak Dibyo sedang khusyuk memoles benda itu ketika Bu Retno melintas, membawa nampan penuh gorengan yang masih mengepulkan asap beraroma konspirasi. Benda itu, sebuah pompa vakum berwarna perak kusam dengan selang-selang melingkar seperti ular logam yang sedang tidur siang, tampak sangat tidak pada tempatnya di sudut Halte Mawar Merona. Halte ini sendiri sudah cukup aneh, terkenal seantero Kota Hujan Tropis karena genangan airnya yang abadi, bahkan saat matahari sedang terik-teriknya memanggang aspal. Kehadiran pompa vakum canggih ini menambah lapisan keabsurdan yang membuat kopi pagi terasa sedikit lebih pahit dari biasanya.
+
+## ## Debut Pompa Vakum Misterius
+
+Tidak ada yang tahu persis kapan atau bagaimana pompa vakum itu muncul. Seingat Pak Dibyo, penjaga kehormatan sekaligus petugas kebersihan paruh waktu Halte Mawar Merona, suatu pagi ia datang untuk memulai ritual sapu-sapu genangan air yang sia-sia, dan di sanalah benda itu berada. Teronggok manis di samping tong sampah berbentuk buah manggis (sebuah inisiatif estetika kota yang gagal), tanpa surat pengantar, tanpa nota pembelian, hanya secarik kertas kumal tertempel di bodinya yang bertuliskan: "Untuk Keseimbangan Lokal. Harap Jaga Kebersihan."
+
+Pak Dibyo, seorang pria paruh baya dengan kumis melintang yang tampaknya memiliki kehidupan sendiri dan kecenderungan filosofis terhadap debu, merasa terpanggil. "Keseimbangan lokal," gumamnya sambil mengelus permukaan dingin pompa itu. "Ini pasti tugas mulia." Sejak saat itu, ia mengangkat pompa vakum tersebut sebagai anak didiknya, memberinya nama panggilan kesayangan "Si Penyedot Resah," dan menjadikannya pusat perhatian di halte tersebut.
+
+Bu Retno, di sisi lain, punya teori berbeda. Sebagai pengamat ulung dinamika halte dari balik gerobak gorengannya, ia mencium aroma udang di balik batu. Atau lebih tepatnya, aroma ozon aneh yang kadang tercium samar-samar dari arah pompa itu. "Itu pasti alat mata-mata pemerintah," bisiknya pada pelanggan tetapnya, seorang pria yang selalu membaca koran terbalik. "Atau mungkin... alat penyedot resep rahasia bakwan jagung saya!" Teorinya berubah-ubah tergantung pada tingkat kegosongan tahu isi hari itu.
+
+Komunitas Penunggu Bus Profesional Halte Mawar Merona, sebuah kelompok eksentrik yang terdiri dari individu-individu yang mendedikasikan hidup mereka untuk menunggu bus (terlepas dari jadwal resmi, atau bahkan keberadaan rute bus itu sendiri), memiliki pandangan yang lebih mistis. Mereka percaya pompa vakum itu adalah artefak dari peradaban maju yang tertinggal, mungkin sebuah oracle mekanis yang dengungannya menyimpan ramalan cuaca atau nomor togel jitu.
+
+## ## Ritual Penyedotan Pak Dibyo
+
+Pak Dibyo tidak terlalu peduli dengan spekulasi orang lain. Baginya, Si Penyedot Resah adalah instrumen presisi yang membutuhkan perlakuan khusus. Setiap pagi pukul 07:13 (tidak lebih, tidak kurang), ia akan memulai ritual pembersihan dan pemolesan. Ia menggunakan kain lap khusus yang ia yakini ditenun dari serat kesabaran dan semir logam impor dari negara antah berantah yang dibelinya secara online melalui forum "Pecinta Kilap Absolut."
+
+Setelah dipoles hingga berkilau membutakan, Pak Dibyo akan menyalakan mesin itu. Bukan untuk menyedot debu atau kotoran fisik, oh tidak. Itu terlalu dangkal untuk potensi Si Penyedot Resah. Pak Dibyo, setelah melakukan kontemplasi mendalam sambil mengunyah permen karet rasa durian merek *Raja Kunyah* (satu-satunya merek yang ia percaya dapat mempertajam fokus spiritualnya), memutuskan bahwa pompa ini dirancang untuk menyedot hal-hal yang lebih abstrak.
+
+"Hari ini," ia akan mengumumkan dengan nada serius kepada siapa saja yang kebetulan berada dalam jangkauan pendengaran (biasanya hanya seekor kucing belang tiga yang skeptis), "kita akan menyedot sisa-sisa kemalasan kolektif yang tertinggal dari semalam." Lalu, dengan gerakan khidmat, ia akan mengarahkan moncong selang ke udara sekitar halte, seolah-olah sedang memburu partikel-partikel kemalasan yang tak kasat mata.
+
+Anehnya, beberapa penunggu bus melaporkan merasa lebih bersemangat setelah ritual pagi Pak Dibyo. Seorang pemuda yang biasanya hanya menatap kosong ke ujung jalan tiba-tiba bangkit dan mulai melakukan *push-up*. Seorang ibu yang selalu mengeluh tentang antrian panjang di puskesmas mendadak merasa damai dan mulai merajut syal dengan pola yang sangat rumit. Tentu saja, ini bisa jadi hanya efek plasebo, atau mungkin pengaruh sugestif dari suara dengungan mesin yang monoton. Atau mungkin, hanya mungkin, Si Penyedot Resah memang bekerja.
+
+Bu Retno tetap skeptis. "Kemalasan katanya," cibirnya sambil membalik tempe mendoan. "Kemarin dia bilang mau menyedot 'keraguan kuantum' dari genangan air. Besok apa lagi? Menyedot 'ketidakpastian harga cabai'?" Ia yakin Pak Dibyo sudah kehilangan akal sehatnya, atau lebih buruk lagi, sedang menjalankan agenda terselubung yang melibatkan resep rahasia *sambal kacang* miliknya.
+
+## ## Efek Samping yang Semakin Aneh
+
+Seiring berjalannya waktu, kehadiran Si Penyedot Resah mulai menimbulkan efek samping yang semakin sulit diabaikan. Burung-burung dara yang biasanya cuek hinggap di atap halte kini terbang dengan pola zig-zag yang membingungkan setiap kali mesin dinyalakan. Beberapa saksi mata bahkan bersumpah melihat seekor burung dara terbang mundur beberapa meter sebelum akhirnya sadar dan kembali terbang normal, tampak malu-malu.
+
+Genangan air abadi di Halte Mawar Merona juga mulai menunjukkan perilaku aneh. Kadang-kadang, permukaannya beriak membentuk pola geometris yang rumit, mirip diagram sirkuit atau motif batik yang terlalu kompleks. Di hari lain, genangan itu tiba-tiba mengering selama tepat 17 menit sebelum kembali terisi air entah dari mana, meninggalkan aroma samar seperti petrichor bercampur ozon dan, anehnya, sedikit bau pandan.
+
+Fenomena paling ganjil mungkin adalah Gelombang Ngidam Kue Putu. Secara acak, beberapa kali seminggu, hampir semua orang di halte (termasuk Pak Dibyo dan Bu Retno, meskipun Bu Retno menyangkalnya keras-keras) tiba-tiba merasakan keinginan yang tak tertahankan untuk makan kue putu bambu. Bukan sembarang kue putu, tapi kue putu yang spesifik, yang menggunakan daun pandan dari Lembah Cipariuk, sebuah lembah terpencil yang bahkan tidak ada di peta resmi. Keinginan ini begitu kuat hingga beberapa orang pernah nekat mencoba mencari lembah tersebut, hanya untuk kembali beberapa jam kemudian dengan kebingungan dan rasa lapar yang belum terpuaskan.
+
+Pak Dibyo, tentu saja, menafsirkan semua ini sebagai tanda bahwa Si Penyedot Resah sedang bekerja keras menyeimbangkan "energi subtil" halte. Ia mulai mencatat setiap fenomena aneh dalam sebuah buku catatan tebal bersampul kulit imitasi, lengkap dengan diagram dan teori-teori yang semakin rumit. Ia bahkan mulai mengembangkan hipotesis tentang hubungan antara frekuensi dengungan mesin, fase bulan, dan pola terbang burung dara.
+
+Sementara itu, seekor burung Kutilang berwarna agak pudar mulai menunjukkan ketertarikan khusus pada pompa vakum tersebut. Tidak seperti burung dara yang menghindar, Kutilang ini justru sering hinggap di atas selang logamnya, mematuk-matuk pelan seolah sedang mencoba berkomunikasi atau mungkin mencuri sekrup kecil. Pak Dibyo menganggap burung ini sebagai "utusan alam" yang mengakui kehebatan Si Penyedot Resah. Bu Retno curiga burung itu adalah drone mata-mata mini yang disamarkan.
+
+## ## Konspirasi Gorengan dan Sabotase Gagal
+
+Kecurigaan Bu Retno mencapai puncaknya ketika suatu sore, setelah Pak Dibyo melakukan sesi penyedotan "aura pesimisme sisa hujan kemarin," adonan bakwan jagungnya tiba-tiba mengembang tiga kali lipat dari ukuran normal, menghasilkan bakwan-bakwan raksasa yang lebih mirip bantal sofa daripada gorengan. Meskipun laris manis terjual (dengan harga premium), Bu Retno yakin ini adalah ulah pompa vakum itu.
+
+"Sudah cukup!" geramnya pada suatu malam, setelah menghitung keuntungan ekstra dari bakwan jumbo sambil merasa resah. "Mesin itu harus dihentikan sebelum ia menyedot seluruh kewarasan dari kota ini... atau lebih buruk lagi, menyedot pelanggan setiaku!"
+
+Maka, dimulailah serangkaian upaya sabotase yang kikuk dan lucu. Percobaan pertamanya adalah menyiram pompa vakum dengan air sabun di malam hari, berharap terjadi korsleting. Hasilnya? Pompa itu malah mengeluarkan gelembung-gelembung sabun berwarna pelangi keesokan paginya saat dinyalakan, yang oleh Pak Dibyo diinterpretasikan sebagai "manifestasi visual dari kebahagiaan terkompresi."
+
+Upaya kedua melibatkan usaha menyumbat selang dengan adonan ote-ote sisa kemarin. Namun, saat Pak Dibyo menyalakan mesin keesokan harinya untuk sesi "penyedotan kebisingan visual," pompa itu malah mengeluarkan ote-ote tersebut dengan kecepatan tinggi, meluncur seperti proyektil gurih yang nyaris mengenai kepala seorang anggota Komunitas Penunggu Bus Profesional yang sedang bermeditasi tentang makna keterlambatan.
+
+Upaya terakhir Bu Retno adalah yang paling ambisius: mencoba mengganti oli mesin pompa (meskipun ia tidak yakin pompa vakum menggunakan oli) dengan minyak jelantah bekas menggoreng pisang. Ia berhasil membuka sebuah panel kecil di samping pompa, tetapi sebelum sempat menuangkan minyak berharga itu, burung Kutilang misterius tiba-tiba menukik turun dan mencuri tutup panel kecil dari tangannya, lalu terbang tinggi sambil berkicau mengejek. Bu Retno hanya bisa menatap nanar, dikalahkan oleh seekor burung dan sebuah mesin penyedot yang semakin hari semakin aneh.
+
+## ## Klimaks Penyedotan Akbar dan Kedatangan Tak Terduga
+
+Pak Dibyo, tidak menyadari upaya sabotase Bu Retno (atau mungkin memilih untuk mengabaikannya dengan ketenangan filosofis), memutuskan bahwa sudah waktunya untuk sebuah acara besar. Setelah berminggu-minggu melakukan observasi dan perhitungan rumit yang melibatkan pola genangan air, frekuensi kicauan burung Kutilang, dan sisa permen karet *Raja Kunyah* yang menempel di bawah bangku halte, ia menetapkan tanggal untuk "Penyedotan Akbar Kemalasan Kolektif dan Aura Negatif Tahunan."
+
+Ia membuat pengumuman resmi di papan pengumuman halte (yang biasanya hanya berisi jadwal bus yang sudah tidak berlaku dan iklan sedot WC). Acara dijadwalkan pada hari Selasa Kliwon, pukul 14:02 siang tepat. Komunitas Penunggu Bus Profesional menyambutnya dengan antusias, mempersiapkan diri dengan puasa bicara dan mengenakan pakaian berwarna khaki seragam. Bu Retno hanya bisa mendengus sambil menyiapkan stok gorengan ekstra, berjaga-jaga kalau acara itu malah memicu gelombang ngidam baru.
+
+Pada hari H, suasana di Halte Mawar Merona terasa tegang dan penuh antisipasi. Pak Dibyo, mengenakan seragam kebersihan terbaiknya yang disetrika licin, berdiri di samping Si Penyedot Resah yang berkilau lebih terang dari biasanya. Burung Kutilang bertengger di atas mesin, tampak mengawasi dengan saksama. Tepat pukul 14:02, dengan gerakan teatrikal, Pak Dibyo menekan tombol 'ON'.
+
+Mesin itu bergetar hebat, dengungannya lebih keras dari biasanya, hampir seperti raungan. Udara di sekitar halte terasa berat dan bergetar. Genangan air mulai berputar membentuk pusaran kecil. Anggota Komunitas Penunggu Bus Profesional menutup mata mereka, bergumam mantra-mantra yang mereka karang sendiri tentang efisiensi transportasi publik dan pencerahan halte. Bu Retno mencengkeram spatula gorengannya erat-erat.
+
+Tiba-tiba, dari ujung jalan, muncul sesuatu yang lebih aneh dari biasanya: sebuah bus. Bukan bus kota biasa yang rutenya memang melewati Halte Mawar Merona, melainkan sebuah bus tua berkarat dengan tulisan "Rute Antah Berantah" di papan tujuannya. Rute ini, menurut legenda urban Kota Hujan Tropis, sudah tidak beroperasi selama dua puluh tahun.
+
+Bus itu berhenti tepat di depan halte dengan suara decitan rem yang memekakkan telinga. Pintunya mendesis terbuka, dan seorang sopir dengan wajah bingung dan seragam yang sedikit kekecilan menjulurkan kepalanya. "Permisi," katanya dengan suara serak, "Ini benar Halte Mawar Merona? Saya agak... tersesat waktu."
+
+Tepat saat sopir itu selesai bicara, Si Penyedot Resah mengeluarkan suara letupan keras, diikuti semburan percikan api berwarna biru kehijauan. Lalu, mesin itu mati total. Hening seketika. Genangan air berhenti berputar. Burung Kutilang terbang menjauh sambil menjatuhkan sesuatu yang berkilap – tutup panel kecil yang dicurinya dari Bu Retno tempo hari.
+
+Pak Dibyo menatap mesinnya yang kini diam membisu, lalu menatap bus Antah Berantah, lalu kembali ke mesinnya. Ekspresinya bukan kecewa, melainkan pencerahan. "Ah," gumamnya pelan, "Rupanya keseimbangan lokal sudah tercapai." Ia lalu mendekati sopir bus yang masih melongo. "Selamat datang di Halte Mawar Merona, Pak. Betul sekali. Mau menunggu sebentar? Mungkin ada jadwal penyedotan aura kebingungan nanti sore, kalau mesinnya bisa diperbaiki."
+
+Sopir itu hanya bisa menggeleng pelan, menutup pintu busnya, dan melaju pergi menuju ketidakpastian, meninggalkan Halte Mawar Merona dalam keheningan yang ganjil. Si Penyedot Resah kini teronggok diam, mungkin rusak permanen, mungkin hanya butuh istirahat. Bu Retno mengangkat bahu, kembali menggoreng. Komunitas Penunggu Bus Profesional mulai berdebat apakah kedatangan bus tadi adalah pertanda baik atau hanya anomali statistik. Hidup di Halte Mawar Merona kembali normal, dalam artian yang sangat tidak normal. Siapa tahu apa yang akan terjadi besok. Mungkin pompa vakum itu akan berubah fungsi menjadi mesin pembuat es serut rasa pandan. Di Kota Hujan Tropis, segala kemungkinan selalu terbuka, terutama di halte yang genangan airnya abadi.
+
+---
+**Illustration:** "An Indonesian bus stop 'Halte Mawar Merona' with a perpetually wet floor despite sunny weather. In the corner sits a complex, slightly steampunk-looking vacuum cleaner ('Si Penyedot Resah'). A middle-aged man in a cleaner's uniform (Pak Dibyo) is solemnly aiming the vacuum nozzle at the air, while chewing bright green durian gum. Nearby, a woman (Bu Retno) suspiciously watches from behind her street food cart piled high with oversized fried snacks. A peculiar Kutilang bird is perched on the vacuum cleaner, holding a small shiny screw in its beak. In the background, a group of eccentric people (Komunitas Penunggu Bus Profesional) are meditating."

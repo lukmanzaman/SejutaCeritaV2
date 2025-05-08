@@ -1,0 +1,56 @@
+# Rekaman Pembawa Kantuk Kota Lumut
+
+## Kamera Kedua yang Seharusnya Dibiarkan Berdebu
+
+Barnaby Button adalah tipe pria yang akan menjelaskan perbedaan subtil antara dua puluh tujuh jenis lumut perkotaan kepada siapa saja yang cukup sial untuk melakukan kontak mata dengannya lebih dari tiga detik. Ambisinya membumbung setinggi gedung pencakar langit yang lumutnya ia dokumentasikan dengan penuh semangat, meskipun anggaran produksinya lebih mirip anggaran pesta ulang tahun hamster yang sangat hemat. Untuk proyek terbarunya, sebuah magnum opus yang (menurutnya) akan mengguncang dunia botani perkotaan, "Lumut: Simfoni Beton yang Terlupakan", ia membutuhkan kamera. Bukan kamera digital canggih yang bisa merekam semut bersin dari jarak lima puluh meter, tapi kamera film *betulan*. Sesuatu dengan *jiwa*.
+
+Jiwa yang ia temukan bersemayam dalam tumpukan barang rongsokan di pasar loak paling meragukan di kota itu, terjepit di antara kaki palsu era Victoria dan koleksi sendok teh bergambar presiden yang tidak pernah terpilih. Kamera itu bernama "Chronospectra 7", sebuah bongkahan logam berat berwarna krem pudar dengan lensa sebesar grepfruit dan tombol-tombol yang lebih banyak dari panel kontrol pembangkit listrik tenaga nuklir era Perang Dingin. Penjualnya, seorang pria dengan janggut yang tampaknya menjadi rumah bagi ekosistem kecilnya sendiri, bersumpah bahwa kamera itu pernah digunakan untuk merekam pendaratan pertama alien di halaman belakang rumah bibinya di Bekasi, tepat setelah mereka meminjam pemotong rumputnya. Barnaby, yang lebih fokus pada label harga yang secara mengejutkan rendah daripada kredibilitas cerita asal-usulnya, membelinya tanpa pikir panjang. Ini, pikirnya dengan optimisme yang hampir patologis, adalah takdir.
+
+Perlu dicatat di sini, meskipun Barnaby mungkin tidak menyadarinya saat itu (dan narator ini ragu dia pernah benar-benar menyadarinya), bahwa "takdir" seringkali hanyalah cara alam semesta yang malas untuk mengatakan, "Baiklah, mari kita lihat kekacauan apa yang bisa kita buat kali ini."
+
+## Lagu Tidur dan Tetangga yang Agak Terlalu Bersemangat
+
+Tepat di seberang lorong apartemen Barnaby yang sempit dan berbau samar kubis rebus, tinggallah Agnes Periwinkle. Agnes adalah seorang wanita dengan masa lalu yang penuh *vibrato* – mantan penyanyi opera yang kariernya terhenti secara misterius setelah insiden yang melibatkan lampu gantung, seekor burung parkit, dan nada tinggi yang memecahkan lebih dari sekadar kaca jendela. Kini, bakat vokalnya disalurkan untuk menenangkan Puddles, kucingnya yang neurotik, dengan repertoar lagu pengantar tidur yang anehnya terbatas tapi dibawakan dengan intensitas dramatis yang biasanya diperuntukkan bagi adegan kematian di La Traviata.
+
+Lagu andalannya, sebuah pusaka keluarga yang nadanya terdengar seperti tangga nada yang tersandung di kegelapan, berjudul "Ninna Nanna Bintang Jatuh di Atas Sup Kacang". Liriknya, sejauh yang bisa dipahami (Agnes cenderung bergumam di bagian-bagian penting), melibatkan metafora astronomi yang meragukan dan resep sup yang sangat spesifik. Ini adalah jenis lagu yang akan membuat bayi normal menangis, tetapi Puddles, seekor makhluk dengan kecemasan yang setara dengan pialang saham di hari Senin kelabu, tampaknya menganggapnya menenangkan. Atau mungkin hanya pasrah.
+
+Suatu malam, ketika Barnaby dengan tekun mengatur Chronospectra 7-nya di tripod reyot untuk menangkap momen magis saat cahaya senja menyinari sepetak lumut *Grimmia pulvinata* di dinding luar (tepat di bawah jendela Agnes), Nyonya Periwinkle memulai resital malamnya. "Ninna Nanna Bintang Jatuh di Atas Sup Kacang" mengalun melalui jendela yang terbuka, getarannya yang aneh merayap masuk ke mikrofon eksternal kamera yang sensitif (dan mungkin juga meresap ke dalam logam kameranya sendiri, siapa tahu?). Barnaby, terlalu asyik memastikan fokus pada struktur *hyaline awns* lumut yang rumit, tidak terlalu memperhatikan. Dia hanya merekam.
+
+## Penayangan Perdana yang Sangat, Sangat Tenang
+
+Memproses film 8mm di kamar mandi yang disulap menjadi kamar gelap darurat adalah proses yang melibatkan banyak bahan kimia berbau tajam, doa-doa lirih agar tidak ada yang menyiram toilet, dan tingkat kesabaran yang biasanya hanya dimiliki oleh para biarawan atau orang yang menunggu pembaruan perangkat lunak. Beberapa hari kemudian, dengan gulungan film yang berharga di tangan, Barnaby menyiapkan proyektor tuanya (mesin lain yang diselamatkan dari tumpukan barang bekas, yang mengeluarkan suara seperti mesin kopi yang sedang sekarat).
+
+Puddles, kucing Agnes yang entah bagaimana berhasil menyelinap masuk saat Barnaby mengambil susu dari kulkas, duduk dengan anggun di satu-satunya kursi berlengan yang tidak terlalu bernoda. Pemutaran perdana "Lumut: Adegan Pembuka yang Akan Mengubah Segalanya" dimulai. Di layar tampak... lumut. Sangat hijau. Sangat diam. Sangat... lumut. Bahkan Barnaby harus mengakui itu sedikit antiklimaks.
+
+Lalu terjadilah. Sekitar sepuluh detik setelah gambar lumut muncul, diiringi desisan samar dari soundtrack optik film, dengkuran lembut mulai terdengar. Bukan dari Puddles, yang sudah tertidur pulas dengan kepala terkulai canggung, tetapi dari Barnaby sendiri. Ia terkapar di lantai, pipinya menempel pada karpet yang meragukan, tertidur lebih lelap daripada beruang yang sedang hibernasi di tengah musim dingin Siberia. Proyektor terus berputar, menayangkan gambar lumut yang membosankan ke dinding kosong, satu-satunya saksi bisu dari kekuatan tak terduga yang baru saja dilepaskan.
+
+## Kekuatan Lumut (dan Lagu Tidur)
+
+Butuh beberapa kali percobaan lagi (dan beberapa kali bangun dengan pola karpet tercetak di wajahnya) bagi Barnaby untuk memahami apa yang terjadi. Setiap kali dia memutar rekaman spesifik yang diambil malam itu, saat Agnes menyanyikan lagu anehnya, siapapun (atau apapun, terbukti dari Puddles) yang menonton akan langsung terlelap. Rekaman lumut lain yang diambil pada waktu berbeda tidak memiliki efek ini. Rekaman pot bunga atau tiang lampu yang diambil *saat* Agnes bernyanyi? Sama saja, penonton langsung menuju alam mimpi.
+
+Ini bukan tentang lumutnya! Ini adalah kombinasi aneh antara kamera Chronospectra 7 dan "Ninna Nanna Bintang Jatuh di Atas Sup Kacang". Sebuah kesadaran yang mendebarkan sekaligus sedikit menakutkan menyelimuti Barnaby. Dia memegang kunci tidur universal di tangannya. Potensinya tak terbatas!
+
+Dia mulai bereksperimen. Petugas parkir yang mengintip meteran parkirnya yang sudah habis? Satu putaran cepat film lumut dari proyektor portabel (yang ia rakit dari kaleng biskuit dan senter), dan petugas itu tertidur di atas buku tilangnya. Antrean panjang di kantor pos? Sedikit penayangan strategis, dan tiba-tiba semua orang bermimpi indah tentang perangko. Rapat warga yang memanas tentang lokasi tempat sampah baru? Barnaby mencoba menayangkan filmnya ke dinding balai desa, tetapi kekacauan terjadi ketika proyektornya tersenggol dan malah menidurkan separuh anggota paduan suara lansia yang sedang berlatih di ruangan sebelah.
+
+## Penjelasan yang Mungkin Benar (atau Tidak Sama Sekali)
+
+Merasa bahwa dia bermain dengan kekuatan yang tidak sepenuhnya dia pahami (dan sedikit khawatir tentang kemungkinan tuntutan hukum dari paduan suara lansia), Barnaby mencari satu-satunya orang yang namanya terdengar cukup aneh untuk mungkin tahu sesuatu: Profesor Quentin Quibble, yang mengiklankan dirinya di halaman kuning sebagai "Konsultan Fenomena Audio-Visual Psiko-Akustik dan Hal-Hal Aneh Lainnya".
+
+Kantor Profesor Quibble lebih mirip toko barang antik yang meledak daripada ruang kerja akademis. Setelah hampir tertidur tiga kali saat memeriksa kamera Chronospectra 7 yang berat dan partitur tulisan tangan lagu Agnes (yang dipinjam Barnaby dengan janji akan mengembalikannya sebelum waktu tidur Puddles), Profesor Quibble mengemukakan teorinya, sambil sesekali menguap lebar.
+
+"Ah, ya," katanya, menunjuk lensa kamera dengan pipa cangklong yang tidak menyala. "Ini bukan kaca biasa, Nak. Ini kristal Somnambulite, sangat langka. Hanya ditemukan di satu meteorit yang jatuh di Antartika pada tahun 1923. Kristal ini memiliki resonansi simpatik yang aneh terhadap frekuensi sub-harmonik tertentu." Dia kemudian mengambil partitur lagu Agnes. "Dan lagu ini... strukturnya... intervalnya... ini bukan sekadar lagu pengantar tidur, ini adalah kunci sonik! Kamera ini, dikombinasikan dengan frekuensi spesifik dari 'Ninna Nanna' ini, tidak hanya merekam cahaya, ia merekam... *perintah tidur* kuantum yang tertanam dalam matriks visual!" Dia berhenti, tampak sangat puas dengan penjelasannya sendiri. "Itulah mengapa rekamannya selalu tampak seperti lumut yang membosankan," tambahnya sebagai renungan, "Itu adalah visualisasi default dari pikiran bawah sadar yang menyerah pada keinginan untuk tidur."
+
+Barnaby tidak yakin apakah harus percaya atau memanggil petugas medis. Narator ini cenderung pada opsi kedua.
+
+## Resolusi Sup Kacang
+
+Dihadapkan pada pengetahuan (yang meragukan) ini, Barnaby berada di persimpangan jalan. Menghancurkan kamera? Menjualnya ke produsen kasur atau, lebih buruk lagi, ke departemen yang namanya terdiri dari tiga huruf dan sangat tertarik pada teknologi pengendalian massa? Agnes, ketika diberitahu tentang kekuatan tak sengaja dari lagu warisannya, bereaksi dengan campuran kengerian dan sedikit kepuasan artistik yang membingungkan.
+
+Pada akhirnya, Barnaby membuat keputusan yang sangat Barnaby-esque. Dia tidak akan menghancurkannya, juga tidak akan menjualnya. Dia akan membuat satu film terakhir. Kali ini, dia merekam Agnes menyanyikan "Ninna Nanna Bintang Jatuh di Atas Sup Kacang" dengan sepenuh hati, tetapi alih-alih mengarahkan Chronospectra 7 ke lumut atau objek membosankan lainnya, dia mengarahkannya ke langit malam yang berbintang.
+
+Hasilnya bukan lagi rekaman yang menidurkan. Itu adalah pusaran warna abstrak yang berputar lembut, cahaya bintang yang tampak menari mengikuti melodi aneh Agnes. Film itu tidak membuat orang tertidur, tetapi memberikan perasaan damai yang mendalam, ketenangan yang aneh, dan keinginan yang tak dapat dijelaskan untuk makan semangkuk besar sup kacang panas.
+
+Film berjudul "Langit Tidur Sup Kacang" itu gagal total di festival film dokumenter (para juri bingung dan sedikit lapar). Namun, film itu menjadi hit kultus di kalangan penderita insomnia kronis, kelompok meditasi transcendental, dan, anehnya, beberapa klub penggemar sup. Barnaby Button kembali ke titik awal, miskin tapi entah bagaimana puas, merenungkan proyek berikutnya: mungkin sebuah studi mendalam tentang pola debu di bawah sofa. Dunia mungkin belum siap untuk seni yang membuat Anda tidur atau menginginkan sup, tetapi setidaknya, untuk sesaat, ia telah membuat dunia sedikit lebih tenang. Dan sedikit lebih lapar.
+
+---
+**Illustration:** "A quirky scene: Barnaby Button, a lanky filmmaker with messy hair, is showing his film projector (made from a biscuit tin) to Professor Quibble, an eccentric old man with wild eyebrows surrounded by bizarre gadgets. The projector beam shows a swirling abstract pattern of stars and colours. Next to them, Agnes Periwinkle, a dramatic-looking older lady, is proudly holding a musical score titled 'Ninna Nanna Bintang Jatuh di Atas Sup Kacang', while her neurotic cat, Puddles, sleeps soundly on a pile of film reels, dreaming of floating soup beans."

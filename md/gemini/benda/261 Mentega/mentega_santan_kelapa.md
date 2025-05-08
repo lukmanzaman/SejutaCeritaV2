@@ -1,0 +1,40 @@
+# Pertarungan Abadi Lemak Nabati dan Hewani
+
+## Departemen yang Sebenarnya Tidak Perlu Ada
+
+Di sudut kota yang terkenal karena trotoarnya yang retak secara artistik dan populasi merpati yang secara mencurigakan terorganisir, berdirilah sebuah bangunan kelabu monumental yang menampung Departemen Standardisasi Kekentalan Cairan Tropis (DSKCT). Tidak ada yang benar-benar yakin mengapa departemen ini ada, termasuk sebagian besar pegawainya, tetapi ia tetap eksis, mengonsumsi anggaran negara dengan efisiensi sebuah lubang hitam mini yang secara khusus mengincar formulir rangkap tujuh.
+
+Adalah Barnaby "Barn" Tuttle, seorang pria yang cita-cita hidupnya adalah memiliki koleksi perangko lengkap bergambar varietas jamur yang bisa dimakan, yang mendapati dirinya terdampar di Sub-Divisi Dokumentasi Aliran Laminar. Pekerjaannya, sejauh yang bisa ia pahami dari manual setebal bantal guling, melibatkan pemastian bahwa setiap formulir pengajuan tingkat kekentalan cairan—mulai dari sirup maple hingga lumpur vulkanik (jika kebetulan tropis)—diisi dengan tinta nila standar ISO 9001:2015 dan dijilid dengan klip kertas non-magnetik. Hari-harinya dihabiskan dalam simfoni monoton suara *klik* stapler, desahan mesin fotokopi yang tampaknya menderita krisis paruh baya, dan aroma samar kapur barus dari sistem ventilasi yang terakhir kali dibersihkan pada era pemerintahan yang berbeda.
+
+## Dua Kutub Kekentalan
+
+DSKCT, seperti banyak lembaga birokrasi lainnya, adalah medan pertempuran kecil yang tak terlihat. Dua faksi utama bersaing sengit: Divisi Mentega Impor, dipimpin oleh Agnes Periwinkle yang kaku dan berambut disanggul begitu ketat hingga alisnya tampak terkejut permanen; dan Divisi Santan Lokal, dikomandoi oleh Bambang "Bam" Santoso, seorang pria gempal periang yang percaya bahwa semua masalah dunia bisa diselesaikan dengan secangkir santan hangat dan peribahasa kelapa yang membingungkan.
+
+Agnes memandang mentega—khususnya mentega Normandia—sebagai puncak peradaban lemak, lambang subtilitas dan keanggunan Eropa. Baginya, santan kelapa adalah cairan barbar, keruh, dan terlalu... *tropis*. Sebaliknya, Bambang menganggap mentega sebagai simbol opresi kolonial berlemak, sementara santan adalah nektar murni khatulistiwa, sumber kehidupan dan inspirasi kuliner. Perseteruan mereka termanifestasi dalam perang memo internal yang pasif-agresif, sabotase halus pada mesin pembuat kopi bersama (Divisi Mentega hanya menyisakan ampas, Divisi Santan mengisi wadah gula dengan garam), dan perebutan sengit atas ruang penyimpanan sampel bersuhu terkontrol di Lantai Basement Sub-Seksi 7G.
+
+## Insiden Cairan yang Membingungkan
+
+Semuanya mencapai titik didih—atau mungkin titik beku, tergantung sudut pandang lemak Anda—pada suatu Selasa pagi yang muram. Sebuah laporan panik datang dari laboratorium DSKCT: sampel Mentega Normandia Premium AOP tiba-tiba mencair seperti air pada suhu ruang, sementara kiriman Santan Kelapa Murni Kualitas Ekspor dari Sulawesi secara misterius mengental menjadi bongkahan sekeras batu bata. Kekacauan pun terjadi.
+
+Agnes Periwinkle, dengan wajah sepucat mentega tawar, segera menuduh "anasir-anasir nabati tak bertanggung jawab" telah melakukan sabotase. Bambang Santoso, sambil menepuk-nepuk perutnya yang bergemuruh seperti kelapa jatuh, balas menuding "konspirasi lemak hewani imperialis" yang mencoba mendiskreditkan keunggulan produk lokal. Memo-memo terbang melintasi koridor seperti kelelawar birokratis, masing-masing lebih berbisa dari yang sebelumnya. Kepala Departemen, sosok misterius yang hanya berkomunikasi melalui catatan samar yang ditinggalkan di bawah pot tanaman kaktus di lobi, mengeluarkan instruksi: "Segera selesaikan anomali kekentalan ini sebelum audit anggaran triwulanan. Gunakan Formulir Resolusi Konflik Antar-Divisi KR-42b."
+
+Masalahnya, tidak ada yang pernah melihat Formulir KR-42b. Itu adalah mitos kantor, legenda urban DSKCT, setara dengan Yeti atau politisi jujur. Barnaby Tuttle, sebagai pegawai dengan tingkat kepentingan paling rendah dan oleh karena itu paling bisa dikorbankan, ditugaskan untuk menemukannya.
+
+## Pencarian yang Sia-sia dan Secangkir Kopi
+
+Barnaby memulai pencariannya di arsip bawah tanah, sebuah labirin rak logam berkarat yang berbau debu dan keputusasaan. Ia melewati berton-ton dokumen tentang "Studi Komparatif Viskositas Madu Randu vs Madu Akasia", "Protokol Pengukuran Kelembapan Relatif Buah Nangka Muda", dan "Risalah Dampak Fase Bulan terhadap Tingkat Keasaman Cuka Aren". Tidak ada Formulir KR-42b.
+
+Ia mencoba bertanya pada Agnes, yang memberinya tatapan sedingin es mentega dan ceramah 45 menit tentang pentingnya standarisasi nomor seri wadah sampel. Ia bertanya pada Bambang, yang menjawab dengan perumpamaan panjang tentang tupai, kelapa, dan kesabaran kosmik, yang intinya adalah "tidak tahu".
+
+Kembali ke mejanya yang suram, Barnaby menatap tumpukan formulir yang belum diproses. Mesin fotokopi di sudut mengeluarkan suara batuk kering. Ia meraih cangkir kopinya, yang sudah dingin. Pagi itu, seperti biasa, ia membawa roti panggang dengan olesan mentega untuk sarapan dan membuat kopi instan dengan krimer kelapa bubuk (ironisnya, produk impor murah). Saat sarapan di mejanya yang sempit, sedikit remah roti menteganya jatuh dekat area ia meletakkan sampel santan yang baru datang untuk didokumentasikan. Dan beberapa saat kemudian, saat mencoba meraih stapler, sikunya tak sengaja menyenggol cangkir kopinya, menumpahkan beberapa tetes ke dekat sampel mentega sebelum ia sempat mengelapnya dengan tisu bekas pembungkus roti tadi. Detail sepele yang terlupakan di tengah kekacauan birokrasi.
+
+Frustrasi, Barnaby mulai membaca ulang manual prosedur DSKCT setebal 12.000 halaman, bukan untuk mencari KR-42b, tapi sekadar untuk menunda pekerjaan sebenarnya. Di halaman 9.742, paragraf 3, sub-ayat (c), catatan kaki nomor 1138, tertulis dengan huruf sangat kecil: *"Perhatian: Kombinasi residu asam laktat spesifik (umum ditemukan pada mentega olahan tertentu) dengan senyawa polifenol turunan dari Cocos nucifera (terutama dalam bentuk ekstrak kering) pada kondisi kelembaban di atas 88% dan suhu fluktuatif antara 18-22°C (kondisi umum di Ruang Penyimpanan 7G) dapat memicu reaksi rantai tak terduga yang mengakibatkan perubahan drastis pada struktur molekuler kedua zat."*
+
+Barnaby terdiam. Bukan sabotase. Bukan konspirasi. Hanya kombinasi sial dari sarapannya yang ceroboh, kondisi penyimpanan yang buruk, krimer kopi murah, dan birokrasi yang terlalu sibuk bertengkar untuk memperhatikan sains dasar. Insiden Kekentalan Tak Terduga adalah akibat dari remah roti dan tumpahan kopi.
+
+Ia menulis memo singkat (menggunakan Formulir Laporan Insiden Minor F-12, satu-satunya formulir yang ia tahu pasti ada), menjelaskan temuannya. Memo itu hilang di tumpukan surat masuk Kepala Departemen. Perang dingin antara Divisi Mentega dan Santan akhirnya mereda bukan karena kebenaran terungkap, tapi karena kedua divisi kehabisan anggaran untuk membeli kertas memo.
+
+Beberapa minggu kemudian, Barnaby menerima promosi tak terduga ke Sub-Divisi Pengarsipan Debu Koridor, dengan catatan bahwa ia "menunjukkan inisiatif yang melampaui ekspektasi dalam situasi krisis non-spesifik". Ia tidak yakin apakah itu pujian atau hukuman. Di DSKCT, seringkali keduanya adalah hal yang sama. Ia hanya berharap di divisi barunya, tidak ada cairan tropis yang perlu distandardisasi kekentalannya. Mungkin hanya debu. Debu setidaknya cukup konsisten.
+
+---
+**Illustration:** "A drab, overly bureaucratic office setting. In the center, a small, bewildered man (Barnaby) stands between two warring factions: one side led by a stern woman holding a stick of butter like a weapon, the other by a jolly large man brandishing a coconut menacingly. On a nearby desk, a puddle of melted butter sits next to a brick-hard block of coconut cream, with spilled coffee and breadcrumbs nearby. The office clock shows an impossible time like 13:75. In the background, a faulty copy machine is spitting out blank pages indignantly."

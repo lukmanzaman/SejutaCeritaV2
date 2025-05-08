@@ -1,0 +1,46 @@
+# Sumbu Warisan Berbulu
+
+## Obsesi yang Menyinari Kegelapan (dan Dompet)
+
+Di sudut kota yang terkenal karena tiga hal: kemacetan parah saat jam berangkat kerja, kemacetan lebih parah saat jam pulang kerja, dan keberadaan misterius sebuah toko kelontong yang hanya menjual acar bawang bombay, hiduplah seorang pria bernama Suryo Pranoto. Suryo bukanlah pria biasa. Jika 'biasa' didefinisikan sebagai seseorang yang menganggap lampu sebagai alat penerangan belaka, maka Suryo adalah anomali kosmik. Baginya, lampu, spesifiknya lampu petromax, adalah simfoni kaca dan kuningan, sebuah artefak peradaban yang kemilaunya mengalahkan bintang mana pun di galaksi Bima Sakti (meskipun Suryo belum pernah benar-benar melihat galaksi Bima Sakti dari dekat, hanya dari gambar di buku pelajaran IPA anaknya yang sudah lecek).
+
+Koleksinya, yang memenuhi tiga perempat ruang tamu dan separuh kamar tidurnya, adalah bukti dedikasinya yang nyaris patologis. Ada Petromax seri 'Nelayan Tangguh' yang katanya pernah dipakai menerangi penangkapan ikan cakalang legendaris, ada seri 'Pendaki Senja' yang konon pernah jatuh dari tebing tapi ajaibnya masih utuh (minus kacanya, tentu saja), dan puncaknya, penemuan terbarunya: sebuah Petromax yang ia yakini berasal dari era "Nusantara Prasejarah". Label ini ia buat sendiri setelah menemukan lampu tersebut terkubur di bawah tumpukan ban bekas di pasar loak, dengan kondisi sumbu yang tampak... ganjil. Sumbu itu berwarna ungu kehijauan dan mengeluarkan aroma samar seperti kaus kaki basah yang dijemur di dekat kandang kambing. Suryo, dalam euforia kolektornya, menganggap ini sebagai tanda keaslian purbakala yang tak ternilai.
+
+## Ketika Sains Bertemu Karat
+
+Kabar tentang sumbu berwarna aneh ini, entah bagaimana caranya, mungkin melalui transmisi telepati antar kolektor barang antik atau sekadar gosip yang salah sambung di grup WhatsApp pecinta bonsai, sampai ke telinga Dr. Arimbi Sekarwangi. Dr. Arimbi adalah seorang ilmuwan bioteknologi yang brilian di bidangnya, namun bidangnya itu sendiri agak kabur. Publikasinya berkisar dari "Potensi Ekstrak Kecoa Madagaskar sebagai Obat Awet Muda" hingga "Analisis Pola Migrasi Semut Rangrang Menggunakan Algoritma Genetika dan Musik Dangdut". Laboratoriumnya, yang terletak di lantai atas sebuah ruko laundry kiloan, lebih mirip sarang alkemis gila daripada fasilitas riset abad ke-21.
+
+Dr. Arimbi, yang selalu kekurangan dana riset dan kelebihan ide-ide liar, melihat potensi dalam sumbu Petromax Prasejarah milik Suryo. Bukan potensi penerangan, tentu saja, tapi potensi DNA. Dengan pesona seorang penjual panci presto yang sangat meyakinkan dan presentasi PowerPoint berisi diagram-diagram rumit yang 70% isinya adalah gambar clipart acak, Dr. Arimbi berhasil meyakinkan Suryo untuk meminjamkan sumbu berharga itu. Janjinya? Menguak "rahasia genetik leluhur penerangan nusantara" dan, sebagai bonus, membuat sumbu itu "lebih awet secara molekuler", sebuah istilah yang ia ciptakan lima menit sebelum pertemuan. Suryo, terbuai oleh jargon ilmiah dan bayangan Petromax Prasejarahnya menjadi lebih abadi, setuju.
+
+## Kelahiran yang Tidak Diharapkan dan Sedikit Berbulu
+
+Di laboratoriumnya yang beraroma campuran deterjen dari lantai bawah dan formaldehida, Dr. Arimbi mulai bekerja. Prosesnya melibatkan alat-alat canggih seperti *Thermo-Cycler* yang dimodifikasi dari oven microwave bekas, sentrifugasi yang ditenagai dinamo sepeda, dan inkubator yang dijaga suhunya oleh seekor iguana peliharaan bernama Igor yang suka tidur di atasnya. Setelah serangkaian prosedur yang melibatkan banyak buih berwarna aneh dan beberapa ledakan kecil yang membuat pemilik laundry di bawah menggedor langit-langit, Dr. Arimbi berhasil mengekstraksi dan mereplikasi sekuens DNA dari sumbu tersebut.
+
+Hasilnya, sejujurnya, agak antiklimaks. Bukan cetak biru manusia purba atau bahkan dinosaurus mini yang bisa dijual sebagai hewan peliharaan eksotis. Yang muncul dari tabung reaktor biologisnya adalah makhluk kecil, seukuran anak kucing, berbulu coklat kusam, dengan mata besar yang tampak sedih dan tangan yang terlalu panjang untuk proporsi tubuhnya. Ia memiliki kemiripan yang samar dengan deskripsi Genderuwo dalam cerita rakyat, tetapi versi yang sangat, sangat kurang gizi dan mungkin baru saja ditolak cintanya. Dr. Arimbi menamainya Spesimen G-01, atau "Gendru" untuk singkatnya, karena ia mengeluarkan suara seperti orang mendengkur saat tidur (yang mana hampir sepanjang waktu).
+
+Gendru bukanlah terobosan ilmiah yang diharapkan Dr. Arimbi. Ia tidak bisa bicara, tidak punya kekuatan super, dan alergi terhadap serbuk sari bunga matahari, yang ironisnya adalah komponen utama dalam larutan nutrisi yang digunakan untuk mengembangkannya. Satu-satunya hal menarik tentang Gendru adalah keterikatannya yang aneh pada lampu Petromax sumber DNA-nya.
+
+## Dilema Lampu dan Makhluk Kecil Pemurung
+
+Dr. Arimbi, dengan sedikit rasa malu dan banyak penjelasan ilmiah yang dibuat-buat tentang "produk sampingan tak terduga dari proses purifikasi sumbu", mengembalikan lampu Petromax itu kepada Suryo, bersama dengan Gendru. "Anggap saja ini... bonus. Penjaga lampu otentik," katanya, sebelum buru-buru kabur sebelum Suryo sempat bertanya lebih lanjut.
+
+Kehidupan Suryo berubah drastis. Gendru ternyata adalah makhluk yang sangat *needy*. Ia akan merengek dengan suara mirip decitan pintu jika lampu Petromax Prasejarahnya tidak berada dalam jarak pandangnya. Lebih buruk lagi, jika Suryo mencoba menyalakan lampu itu – sekadar untuk mengagumi nyalanya yang (seharusnya) legendaris – Gendru akan menjadi hiperaktif. Ia akan berlarian mengelilingi ruangan, memanjat tumpukan Petromax lain (meninggalkan jejak tangan mungil berdebu), dan yang paling mengganggu, ia akan mulai "bernyanyi". Nyanyian Gendru adalah kombinasi mengerikan antara suara garpu yang digoreskan ke piring dan siulan teko air yang sudah mau meledak. Jika lampu dimatikan, Gendru akan kembali murung, duduk di sudut sambil mencabuti bulunya sendiri. Koleksi berharga Suryo kini terancam oleh makhluk mini hasil rekayasa genetika yang temperamental.
+
+## Pameran Petromax Paling Kacau Se-Jabodetabek
+
+Puncaknya terjadi saat Konvensi Tahunan Kolektor Lampu Tekan Nusantara (KTKLTN) digelar di sebuah gedung pertemuan tua yang penerangannya remang-remang (ironis, memang). Suryo, yang sangat ingin memamerkan Petromax Prasejarahnya (tanpa menyebutkan soal sumbu ungu atau makhluk hasil sampingannya), terpaksa membawa Gendru secara diam-diam di dalam tas jinjing.
+
+Saat tiba gilirannya presentasi, dengan gugup Suryo mengeluarkan Petromax kebanggaannya. "Dan inilah, hadirin sekalian," katanya dengan suara bergetar, "Sebuah mahakarya dari masa lampau, Petromax Seri Nusantara Prasejarah!" Untuk mendramatisir, ia memutuskan menyalakan lampu itu. Kesalahan fatal.
+
+Begitu api kecil menyala di sumbu ungu kehijauan itu, Gendru melompat keluar dari tas dengan pekikan nyaring. Nyanyian khasnya yang memekakkan telinga segera memenuhi ruangan. Para kolektor, yang rata-rata berusia di atas 60 tahun dan jantungnya tidak dirancang untuk kejutan sonik, panik. Ada yang berteriak mengira itu alarm kebakaran, ada yang pingsan, ada pula yang bersiap melakukan ritual pengusiran setan dengan mengacungkan pompa Petromax cadangan.
+
+Di tengah kekacauan itu, Dr. Arimbi muncul entah dari mana, membawa jaring penangkap kupu-kupu raksasa. "Spesimen G-01! Jangan kabur! Kau aset risetku!" teriaknya. Terjadilah adegan kejar-kejaran absurd antara Suryo yang mencoba melindungi Petromax-nya, Dr. Arimbi yang mencoba menangkap Gendru, dan Gendru yang berlarian panik sambil terus bernyanyi fals.
+
+Klimaksnya adalah ketika Gendru, dalam kepanikannya, tersandung dan tidak sengaja menelan sumbu Petromax yang mencuat. Anehnya, setelah menelan sumbu itu, nyanyiannya berhenti. Ia tampak tenang, menguap, lalu tertidur pulas di pangkuan Suryo.
+
+Lampu itu kini tak bisa dinyalakan, sumbunya hilang di dalam perut makhluk mitologi mini. Namun, Suryo justru merasa lega. "Lihat? Ini membuatnya *lebih* antik! Lampu Petromax Prasejarah yang sumbunya telah menyatu secara biologis dengan penjaganya!" serunya pada kerumunan yang masih bingung. Dr. Arimbi mendengus kecewa, tapi kemudian matanya berbinar saat melihat residu aneh berwarna biru di *pompa* lampu Petromax yang tergeletak. "Hmm," gumamnya, "Aku punya ide..."
+
+Dan begitulah, di kota yang terkenal karena kemacetannya, sebuah lampu petromax kehilangan sumbunya, seorang ilmuwan mendapatkan ide gila baru, dan seekor Genderuwo mini akhirnya bisa tidur nyenyak, membuktikan bahwa terkadang, solusi paling absurd untuk masalah yang lebih absurd lagi melibatkan menelan bagian penting dari masalah tersebut. Dunia memang tempat yang aneh, terutama jika Anda mencampurkan barang antik dengan rekayasa genetika.
+
+---
+**Illustration:** "A chaotic scene at an antique lantern convention. A chubby, glasses-wearing man (Pak Suryo) and a wild-haired scientist in a stained lab coat (Dr. Arimbi) are ludicrously fighting over a small, furry, cat-sized creature resembling a sad miniature Bigfoot (Gendru), who looks utterly confused and is halfway swallowing the wick of an antique Petromax lantern lying on the floor nearby. Elderly collectors in the background react with comical panic and horror, dropping their monocles and teacups amidst scattered lanterns."

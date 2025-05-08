@@ -1,0 +1,38 @@
+# Perang Dingin di Pekarangan Belakang
+
+## Manifesto Sebuah Taman yang Tak Seimbang
+
+Mari kita bicara jujur sejenak. Kebanyakan orang melihat taman belakang rumah sebagai tempat menjemur pakaian, area bermain anak yang penuh ranjau mainan plastik, atau, bagi yang ambisius, lahan untuk menanam cabai yang selalu gagal panen karena diserang semut rangrang militan. Namun, bagi saya, Budi Santoso—seorang filsuf hortikultura paruh waktu dan pensiunan pegawai tata usaha departemen perikanan darat yang ironisnya tidak pernah punya kolam ikan—taman belakang adalah kanvas eksistensial. Dan di kanvas saya, sedang terjadi tragedi estetika berskala mikroskopis namun berimplikasi kosmis.
+
+Masalah utamanya terletak pada dua entitas vegetal yang mendominasi lanskap seluas enam kali delapan meter persegi saya: sebatang bambu jenis *Phyllostachys Aurea 'Flavescens Inversa'* (yang saya beri nama panggilan mesra, Bambang) dan sebatang pohon sakura kultivar *Prunus serrulata 'Kanzan'* (yang tentu saja saya panggil Sakura-chan). Anda mungkin berpikir, "Ah, bambu dan sakura, betapa indah perpaduan Timur yang harmonis!" Salah. Total salah. Ini bukan harmoni, ini adalah perang dingin botanikal yang menguji kewarasan saya setiap pagi.
+
+Bambang, si bambu emas dengan guratan hijau acak yang seharusnya melambangkan ketenangan Zen, tumbuh dengan kecepatan yang membuat roket SpaceX terlihat lamban. Masalahnya, dia tidak tumbuh lurus ke atas seperti bambu normal yang sopan. Tidak. Dia tumbuh dengan kemiringan 37 derajat ke arah barat daya, tepat mengarah ke atap dapur Bu Siti, tetangga saya yang memiliki tingkat toleransi serendah kadar oksigen di puncak Everest.
+
+Sementara itu, Sakura-chan, yang seharusnya menjadi primadona taman dengan ledakan bunga merah muda lembutnya di musim semi, memiliki jadwal biologis yang lebih kacau daripada jadwal kereta api antarkota. Dia bisa tiba-tiba berbunga lebat di puncak musim hujan, hanya untuk merontokkan semua kelopaknya dua hari kemudian karena tersinggung oleh angin sepoi-sepoi. Atau, seperti yang terjadi minggu lalu, dia memutuskan untuk mogok berbunga sama sekali, menyisakan ranting-ranting kering yang tampak seperti jari-jari keriput menuding langit, seolah menyalahkan kebijakan moneter global.
+
+## Eskalasi Konflik dan Intervensi Birokrasi
+
+Situasi memanas ketika Bambang, dalam satu malam yang penuh ambisi pertumbuhan, menambah tinggi sekitar tiga puluh sentimeter dan kemiringannya kini menjadi 39 derajat. Bu Siti, yang tampaknya memiliki sensor seismik di atap dapurnya, langsung mengirimkan pesan WhatsApp berantai berisi ancaman terselubung tentang ganti rugi dan kemungkinan melibatkan pengacara yang juga merangkap sebagai ketua RT.
+
+"Pak Budi," tulisnya, dengan emoji marah yang lebih banyak dari jumlah kata, "Itu bambu Anda sudah mau ciuman sama genteng saya. Kalau sampai ada apa-apa, saya nggak tanggung jawab ya kalau koleksi pot anggrek bulan impor saya tiba-tiba pindah ke pekarangan Bapak!" Sebuah ancaman yang anehnya spesifik dan membingungkan.
+
+Sementara saya mencoba menenangkan Bu Siti dengan janji akan 'berkonsultasi dengan Bambang', masalah baru muncul. Sakura-chan, tampaknya cemburu dengan perhatian yang didapat Bambang, mulai menunjukkan tanda-tanda kehidupan aneh: kuncup-kuncup kecil berwarna hijau pucat bermunculan di ujung rantingnya. Di tengah kemarau panjang! Ini seperti penguin memutuskan untuk berlibur di Sahara. Insting hortikultura saya menjerit. Ini salah. Ini tidak alami. Ini pasti pertanda buruk, mungkin serangan alien mikroskopis atau fluktuasi medan magnet bumi.
+
+Saya mencoba berbagai metode intervensi. Memutarkan musik Gregorian Chant untuk Bambang (berharap getaran frekuensi rendah bisa meluruskannya), menyemprot Sakura-chan dengan air doa yang saya dapat dari seorang 'pakar energi tanaman' di internet (yang ternyata hanya air keran dalam botol bekas parfum), bahkan mencoba meditasi bersama mereka di pagi hari (yang hanya menghasilkan punggung pegal dan tatapan kasihan dari kucing liar).
+
+Di tengah kekacauan ini, datanglah surat edaran resmi dari kantor kelurahan. Amplop coklat dengan stempel Garuda yang sedikit miring itu berisi selembar kertas HVS buram bertajuk: "PEMBERITAHUAN MENGENAI PENYESUAIAN STANDAR ESTETIKA VEGETASI PERENIAL BERKAYU DAN RUMPUN RUMPUTAN RAKSASA DI LINGKUNGAN RW 07". Isinya adalah serangkaian peraturan baru yang tampaknya ditulis oleh seseorang yang baru belajar menggunakan fitur *thesaurus* di Microsoft Word. Salah satu pasalnya menyatakan bahwa "kemiringan maksimal yang diperkenankan untuk entitas botanikal vertikal non-buah adalah 15 derajat dari sumbu Y absolut, dengan toleransi deviasi sebesar 0.05 radian." Saya butuh kalkulator ilmiah dan tiga cangkir kopi kental hanya untuk memahami kalimat pertama. Bambang jelas melanggar pasal ini dengan marjin yang memalukan.
+
+## Pencerahan yang Lembap dan Sedikit Berbau Kaporit
+
+Saya hampir menyerah. Mungkin saya harus menebang Bambang dan mengganti Sakura-chan dengan patung flamingo plastik, setidaknya benda itu lebih bisa diprediksi. Namun, saat sedang meratapi nasib taman saya di suatu sore yang gerah, saya mendengar suara aneh. Suara gemericik air lirih dari arah perbatasan taman saya dengan taman Bu Siti, dekat pangkal Bambang.
+
+Penasaran, saya menggali sedikit tanah di area itu. Dan di sanalah jawabannya, tersembunyi di bawah lapisan tanah subur dan kompos daun mangga: pipa PDAM tua yang bocor. Bukan bocor kecil, tapi bocor yang cukup signifikan untuk menciptakan sumber air pribadi bagi Bambang, menjelaskan pertumbuhannya yang hiperaktif dan kemiringannya yang ganjil (dia miring mencari kestabilan di tanah yang terlalu lembap). Air yang merembes ini rupanya juga mencapai akar Sakura-chan, memberinya nutrisi dan kelembapan ekstra yang memicu kuncup aneh di luar musimnya. Ini bukan invasi alien atau medan magnet, ini hanya masalah ledeng!
+
+Semua drama, semua filosofi taman, semua kekhawatiran estetika, ternyata disebabkan oleh sepotong pipa besi berkarat. Bahkan surat edaran kelurahan yang absurd itu pun menemukan penjelasannya seminggu kemudian, ketika datang surat ralat yang menyatakan bahwa peraturan kemiringan itu sebenarnya ditujukan untuk "tiang listrik dan antena komunikasi", bukan tanaman. Rupanya ada salah ketik di bagian "Vegetasi Perenial Berkayu" yang seharusnya "Struktur Penyangga Kabel Udara". Birokrasi, dalam keagungannya yang membingungkan, telah menambahkan lapisan komedi pada tragedi pipa bocor saya.
+
+Tukang ledeng datang, memperbaiki pipa dengan efisiensi yang membosankan. Bambang, kehilangan sumber air ilegalnya, berhenti tumbuh miring secara dramatis. Kuncup Sakura-chan layu dan menghilang, kembali ke siklus normalnya yang membingungkan. Bu Siti menarik kembali ancaman pot anggreknya.
+
+Taman saya kembali tenang, meski tidak sempurna. Bambang masih sedikit miring, sebagai pengingat permanen akan masa lalunya yang lembap. Sakura-chan mungkin akan berbunga di bulan Agustus tahun depan, siapa tahu? Tapi setidaknya, perang dingin telah berakhir. Saya duduk di teras, memandang kanvas saya yang kini terasa... biasa saja. Sampai saya melihat sesuatu yang baru di bekas galian pipa: sejenis lumut hijau kebiruan yang belum pernah saya lihat sebelumnya. Hmm, *Bryophyta* jenis apa ini? Mungkin butuh sedikit musik klasik...
+
+---
+**Illustration:** "A slightly frazzled middle-aged man in gardening attire meditating awkwardly between a comically leaning bamboo stalk (almost touching a neighbour's roof) and a sparse sakura tree that has one single, out-of-season pink flower blooming defiantly. Nearby, a fat, unimpressed cat watches the scene. In the background, a leaking pipe is subtly visible near the bamboo's base, with a tiny puddle forming."

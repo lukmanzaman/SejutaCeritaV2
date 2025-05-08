@@ -1,0 +1,46 @@
+# Lipatan Maut Puding Bergoyang
+
+## Sebuah Pengantar Singkat Tentang Kepanikan Linen
+
+Barnaby Buttercup percaya, dengan keyakinan yang biasanya hanya dimiliki oleh para nabi kecil atau penjual asuransi yang sangat bersemangat, bahwa peradaban manusia akan runtuh bukan karena perang nuklir atau kehabisan kopi, melainkan karena penggunaan serbet meja yang tidak benar. Baginya, serbet bukan sekadar kain penyeka remah; itu adalah benteng terakhir kesopanan, penanda status sosial, dan, dalam beberapa kasus yang sangat disayangkan, senjata pasif-agresif yang mematikan. Malam ini, keyakinan Barnaby sedang diuji di tingkat tertinggi: Perhelatan Akbar Pâtissier Paradox, sebuah acara tahunan di mana kaum elite berkumpul untuk mencicipi makanan manis yang begitu rumit hingga memerlukan manual instruksi tersendiri, dan di mana etiket serbet ditegakkan dengan ketegasan yang membuat kamp pelatihan militer terlihat seperti piknik anak TK.
+
+Di sinilah Barnaby sekarang berada, duduk kaku di kursi berlapis beludru yang tampaknya dirancang untuk menelan orang secara perlahan. Di hadapannya, terbentang lanskap porselen putih, perak berkilauan, dan, yang paling mengerikan, sebuah Serbet Sentinel Berkanji. Serbet jenis ini, terkenal karena kekakuannya yang nyaris seperti papan dan lipatannya yang setajam silet, adalah momok bagi para penganut etiket sejati. Satu kesalahan lipatan, satu gerakan ceroboh, dan reputasi seseorang bisa hancur berkeping-keping, atau setidaknya, itulah yang ada di benak Barnaby yang terlalu aktif.
+
+## Kedatangan Hidangan Penutup yang Mengancam Jiwa
+
+Suasana di ruangan itu tegang. Para tamu saling melirik dengan campuran antisipasi dan ketakutan murni. Udara dipenuhi bisikan sopan dan denting samar perak di piring. Tuan rumah, Madame Dubois, seorang wanita dengan tulang pipi setajam lipatan serbet terbaik dan tatapan yang bisa membekukan lava cair, mengamati ruangan seperti elang yang mencari mangsa—atau lebih tepatnya, mencari pelanggar aturan serbet.
+
+Lalu, pintu dapur terbuka dengan keagungan yang sunyi, dan parade pelayan berbaris masuk membawa mahakarya malam ini: Puding Paradoxikal yang Bergoyang. Ini bukan puding biasa. Ini adalah konstruksi bertingkat yang terdiri dari lapisan-lapisan jeli berwarna permata, krim vanila yang bergetar mencurigakan, buah-buahan eksotis yang mungkin belum pernah dilihat cahaya matahari alami, dan di puncaknya, sebuah menara karamel yang tampak menentang hukum fisika. Seluruh struktur itu bergoyang lembut dengan cara yang membuat orang bertanya-tanya apakah itu hidup atau hanya sangat tidak stabil.
+
+Para tamu menahan napas. Beberapa mengeluarkan "ooh" dan "aah" yang terprogram. Tapi Barnaby nyaris tidak memperhatikan puding itu. Matanya terpaku pada Serbet Sentinel Berkanji yang duduk mengancam di sebelah kirinya. Dia tahu apa yang akan terjadi. Puding Paradoxikal terkenal bukan hanya karena rasanya (yang dikabarkan bisa menyebabkan euforia ringan atau kebingungan sementara), tetapi juga karena kecenderungannya untuk menetes, menyemprot, atau secara umum berperilaku tidak menentu saat disentuh sendok. Di sinilah serbet memainkan peran krusialnya.
+
+## Pertarungan Melawan Kain Kaku
+
+Menurut Aturan Tak Tertulis (yang entah bagaimana semua orang kecuali Barnaby tampaknya abaikan), langkah pertama sebelum menyentuh Puding Paradoxikal adalah melakukan manuver serbet yang dikenal sebagai "Pembukaan Angsa Tunggal". Ini melibatkan mengangkat serbet dengan ujung jari telunjuk dan ibu jari tangan kanan, mengangkatnya setinggi mata, memutarnya seperempat putaran berlawanan arah jarum jam, dan kemudian dengan lembut membentangkannya di pangkuan tanpa menimbulkan suara gemerisik sedikit pun. Dengan Serbet Sentinel Berkanji, ini setara dengan mencoba melipat selembar baja tipis sambil mengenakan sarung tangan oven.
+
+Barnaby menarik napas dalam-dalam, mengabaikan aroma manis puding yang kini mulai menguar. Dia mencengkeram sudut serbet. Kain itu terasa dingin dan kaku di tangannya. Dia mengangkatnya. *Terlalu tinggi!* pikirnya panik. Dia menurunkannya sedikit. Dia mulai memutar. Serbet itu melawan, sudut-sudut tajamnya seolah mengancam akan melukai jarinya. Dia bisa merasakan tatapan Madame Dubois, meskipun wanita itu sedang berbasa-basi dengan seorang duta besar di ujung meja. Barnaby yakin wanita itu memiliki indra keenam khusus untuk mendeteksi kecemasan terkait serbet.
+
+Di seberangnya, seorang pria berkumis tebal dengan ceroboh menyambar serbetnya dan melemparkannya ke pangkuan seperti handuk bekas. Barnaby tersentak ngeri. Dia menunggu teriakan marah Madame Dubois, pengusiran paksa, atau setidaknya tatapan menghina yang membekukan. Tapi tidak terjadi apa-apa. Pria itu mulai menyendok pudingnya dengan gembira, sama sekali tidak menyadari pelanggaran berat yang baru saja dilakukannya terhadap tatanan alam semesta—atau setidaknya, tatanan alam semesta versi Barnaby.
+
+*Mungkin aku salah?* pikir Barnaby sesaat. *Mungkin serbet ini tidak sepenting itu?* Tapi kemudian dia melihat lapisan jeli paling bawah Puding Paradoxikal miliknya mulai bergetar dengan cara yang sangat mengkhawatirkan. Sebuah tetesan kecil berwarna rubi terlepas dan meluncur perlahan ke sisi piring porselen.
+
+## Manuver Penyelamatan Lipatan Tiga Angsa
+
+Ini dia. Momen yang ditakuti. Menurut Pasal 17, Sub-bagian C dari Kode Etiket Meja Makan (yang mungkin hanya ada di kepala Barnaby), tetesan puding harus ditangani dengan manuver "Penyergapan Lipatan Tiga Angsa". Ini mengharuskan melipat sudut serbet menjadi tiga puncak kecil yang identik, lalu dengan anggun menyekanya tanpa meninggalkan bekas atau, yang lebih penting, tanpa merusak struktur lipatan serbet itu sendiri. Dengan Serbet Sentinel Berkanji, ini lebih mirip mencoba membuat origami bangau dari batu bata.
+
+Barnaby mulai melipat. Kain kaku itu berderit memprotes. Ujung-ujungnya yang tajam menusuk-nusuk ujung jarinya. Dia berkonsentrasi begitu keras hingga butiran keringat mulai terbentuk di dahinya. Di dunia Barnaby, kegagalan dalam manuver ini bukan sekadar noda di taplak meja; itu adalah noda permanen pada jiwanya. Dia melirik ke sekeliling. Anehnya, tidak ada yang memperhatikan perjuangannya. Semua orang sibuk dengan puding mereka, beberapa dengan ekspresi kebingungan, yang lain dengan kebahagiaan murni. Chef Antoine, sang pencipta puding, berjalan di antara meja-meja, menerima pujian dengan senyum lebar, sama sekali tidak menyadari drama linen yang sedang berlangsung di meja Barnaby.
+
+Dengan sentakan terakhir, Barnaby berhasil membentuk tiga puncak yang agak miring. Dia mengarahkan senjatanya yang terbuat dari kain kaku itu ke arah tetesan puding yang mengancam. Dia menyekanya. *Klik!* Sudut serbet yang terlalu kaku itu, alih-alih menyerap tetesan, malah menyentilnya dengan keras. Tetesan jeli berwarna rubi itu melesat di udara seperti proyektil mini, terbang melintasi meja, dan mendarat dengan sempurna tepat di tengah dasi kupu-kupu putih bersih milik duta besar yang sedang berbicara dengan Madame Dubois.
+
+## Kesimpulan yang Lengket dan Membingungkan
+
+Keheningan menyelimuti meja itu sejenak. Duta besar itu menatap dasinya dengan ekspresi terkejut. Madame Dubois mengangkat alisnya sepersekian milimeter—reaksi yang, dalam bahasanya, setara dengan ledakan amarah. Barnaby membeku, yakin inilah akhir riwayat sosialnya. Dia membayangkan dirinya diantar keluar oleh pelayan, namanya dicoret dari semua daftar tamu di kota, dan dipaksa hidup dalam pengasingan serbet.
+
+Tapi kemudian, duta besar itu tertawa kecil. "Ah, Puding Paradoxikal ini memang penuh kejutan!" katanya, mencoba menyeka noda itu dengan serbetnya sendiri (dengan cara yang, menurut Barnaby, sangat tidak benar). Madame Dubois tersenyum tipis, senyum yang tidak mencapai matanya. Dan hanya itu. Tidak ada pengusiran. Tidak ada celaan publik.
+
+Barnaby duduk kembali, bingung. Pertarungan epiknya melawan Serbet Sentinel Berkanji, momen hidup atau mati dalam saga etiket pribadinya, ternyata hanyalah sebuah insiden kecil yang menggelikan bagi orang lain. Puding itu memang manis, sedikit aneh, dan jelas berbahaya bagi pakaian putih. Tapi serbet? Itu hanyalah serbet. Mungkin.
+
+Saat pelayan mulai membersihkan piring-piring puding, Barnaby melihat mereka meletakkan serbet baru untuk hidangan berikutnya. Serbet ini tampak lebih lembut, lebih pemaaf. Tapi Barnaby tidak tertipu. Dia tahu bahwa di dunia etiket meja makan yang kejam, ancaman berikutnya selalu mengintai di lipatan berikutnya. Dia menghela napas, menegakkan punggungnya, dan bersiap untuk pertempuran selanjutnya.
+
+---
+**Illustration:** "A comical overhead view of a fancy dinner table. In the center, a man with a terrified expression (Barnaby) is wrestling frantically with an absurdly stiff, starched white napkin that refuses to fold, its sharp corners pointing menacingly. A tiny red jelly drop is frozen mid-air, flying from the napkin towards an oblivious, elegantly dressed ambassador's bowtie at the other end of the table. Other guests are happily eating a bizarrely layered, wobbling dessert, unaware of the napkin drama."

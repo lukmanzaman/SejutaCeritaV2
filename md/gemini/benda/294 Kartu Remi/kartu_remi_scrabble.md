@@ -1,0 +1,46 @@
+# Kronik Klub Kata Kartu Kolot
+
+## Di Mana Teh Basi Bertemu Ambisi Linguistik
+
+Ada tempat-tempat di dunia ini yang keberadaannya lebih merupakan hasil dari kebiasaan buruk daripada perencanaan arsitektur yang matang. Salah satunya adalah ruang belakang "The Crumpet's Crumbling Corner," sebuah toko teh yang namanya terdengar seperti peringatan kesehatan masyarakat. Di ruang pengap inilah, di antara aroma debu abad pertengahan dan sisa-sisa kue scone yang membatu, berkumpullah anggota eksklusif dari "Liga Literasi Lepas Lepar," atau LLLL – sebuah nama yang terdengar jauh lebih megah daripada kenyataannya, yang sebagian besar terdiri dari empat pensiunan yang bersaing sengit dalam permainan hibrida ciptaan mereka sendiri: KataKartu.
+
+Saya, Barnaby Featherstonehaugh (dan tolong, jangan coba-coba mengejanya setelah minum lebih dari satu cangkir teh kamomil), adalah anggota terbaru. Saya bergabung bukan karena ketertarikan mendalam pada persilangan antara strategi poker dan kosakata obskur, melainkan karena janji teh gratis seumur hidup – sebuah klausa kontrak keanggotaan yang, saya kemudian sadari, memiliki catatan kaki sekecil kutu rambut yang menyatakan bahwa "seumur hidup" hanya berlaku jika saya berhasil memenangkan tiga turnamen berturut-turut melawan Kolonel Pumble, sebuah prestasi yang setara dengan mengajari seekor tapir bermain biola.
+
+Permainan KataKartu itu sendiri adalah monster Frankenstein ciptaan komite. Intinya, Anda mencoba membentuk kata skor tertinggi di papan Scrabble, tetapi nilai huruf ditentukan oleh kartu remi yang Anda tarik secara acak. Sebuah 'A' bisa bernilai 1 atau 11 (tergantung mood Kolonel), sebuah 'King' memungkinkan Anda mencuri giliran lawan (kecuali jika lawan memakai topi), dan kartu Joker... oh, kartu Joker adalah sumber perdebatan filosofis yang tak berkesudahan yang biasanya berakhir dengan Kolonel menggebrak meja dan menyatakan aturan baru yang melibatkan fase bulan dan merek teh yang sedang disajikan. Saya, sebagai narator yang (saya yakini) cukup objektif, merasa bahwa aturan-aturan ini lebih sering diciptakan secara spontan untuk keuntungan pribadi anggota senior daripada berdasarkan logika permainan yang koheren.
+
+## Sebuah Turnamen dan Misteri Sendok Perak
+
+Suasana di LLLL biasanya berkisar antara ketegangan sopan dan permusuhan pasif-agresif, tetapi semua itu berubah menjadi medan perang psikologis ketika Kolonel (Purn.) Archibald Pumble – seorang pria dengan kumis yang begitu lebat sehingga bisa menyembunyikan satu set catur – mengumumkan Turnamen Tahunan Memperebutkan 'Sendok Teh Perak Kehormatan'. Sendok ini, yang saya curigai kuat hanyalah sendok biasa yang dibeli kiloan dan dicat semprot, entah bagaimana menjadi simbol supremasi KataKartu yang paling didambakan.
+
+Persiapan turnamen adalah mimpi buruk. Kolonel Pumble mondar-mandir, menginspeksi tumpukan kartu remi seolah-olah mencari agen ganda. Profesor Esmeralda Quill, seorang ahli linguistik pensiunan yang bisa menemukan kata tujuh huruf dari kombinasi acak seperti "XQJWLZA" (dan bersumpah itu adalah nama dewa Aztec minor yang terlupakan), terlihat mengasah pensilnya dengan tatapan predator. Sementara Tuan Reginald Widdershins, mantan akuntan dengan obsesi pada angka yang hanya disaingi oleh ketidakmampuannya yang konsisten untuk menghitung skor dengan benar, mulai menyusun lembar skor baru yang kerumitannya menyaingi formulir pajak multinasional.
+
+Saya mencoba menyusun strategi. Kolonel menyarankan pendekatan agresif berbasis kartu bergambar. Profesor Quill menganjurkan fokus pada huruf langka dan bonus tiga kali lipat kata. Tuan Widdershins hanya bergumam tentang pentingnya "distribusi probabilitas kartu Hati" sebelum tertidur di kursinya. Nasehat mereka sama bergunanya seperti peta menuju Atlantis yang digambar di atas serbet basah.
+
+Ketegangan memuncak ketika, di tengah putaran pertama, sebuah kartu As Sekop – kartu yang sangat krusial untuk strategi "Pembukaan Pumble" – hilang secara misterius. Ruangan seketika dipenuhi kecurigaan. Kolonel menatap Profesor Quill, yang balas menatap Tuan Widdershins, yang sedang menatap langit-langit seolah mencari inspirasi ilahi (atau mungkin hanya noda bocor). Kolonel, dengan efisiensi militeristik yang mengkhawatirkan, segera membentuk "Komite Investigasi Darurat Kartu Hilang" yang, tentu saja, hanya beranggotakan dirinya sendiri. Ini adalah contoh klasik birokrasi LLLL: masalah diciptakan, komite dibentuk, tidak ada yang diselesaikan, dan teh sore tetap disajikan tepat waktu. Sementara Kolonel menginterogasi teko gula, saya melihat secarik kertas kecil terlipat di bawah kaki kursi Profesor Quill. Mengira itu hanya catatan tentang sinonim kata "membosankan", saya mengabaikannya – sebuah keputusan yang kelak akan saya sesali dengan tingkat kepahitan yang biasanya hanya saya rasakan setelah meminum teh racikan Kolonel.
+
+## Klimaks yang Runtuh dan Wahyu di Bawah Meja
+
+Entah bagaimana, melalui kombinasi keberuntungan bodoh, ketidakmampuan lawan yang sesaat lebih besar dari saya, dan kemungkinan beberapa kesalahan perhitungan skor yang menguntungkan dari Tuan Widdershins (yang kemudian dia klaim sebagai "koreksi kosmik"), saya berhasil mencapai babak final melawan Kolonel Pumble sendiri. Sendok Teh Perak Kehormatan berkilauan menggoda di bawah cahaya lampu neon yang berkedip-kedip. Skor sangat tipis. Saya membutuhkan satu kata tujuh huruf di papan dan kartu King Hati untuk menyegel kemenangan dan, yang lebih penting, klaim saya atas pasokan teh gratis seumur hidup (yang mungkin akan saya batalkan setelah pengalaman ini).
+
+Dengan tangan gemetar, saya menarik kartu terakhir. Bukan King Hati. Itu adalah... Joker! Harapan melambung sesaat. Saya ingat aturan dadakan Kolonel minggu lalu: Joker bisa menggantikan *satu* huruf vokal jika, dan hanya jika, penarik kartu memakai kaus kaki belang dua warna dan bulan berada dalam fase Gibbous Akhir. Saya melirik kaus kaki saya – belang biru dan hijau, sebuah pilihan mode yang biasanya saya sesali, tapi tidak hari ini! Saya tidak tahu fase bulan, tapi Kolonel tampak terlalu sibuk menyusun strategi untuk memeriksa almanak.
+
+Saya menatap papan, otak saya bekerja sekeras mesin uap yang kelebihan beban. "K-A-R-..." Saya bisa membentuk "KARBURATOR"! Skornya akan fenomenal! Tangan saya bergerak menuju huruf-huruf kayu kecil yang berharga itu ketika... KRAAAKK!
+
+Dunia seakan melambat. Papan Scrabble, yang bertumpu pada meja reyot yang sama tuanya dengan konsep kesopanan Inggris, tiba-tiba miring dengan sudut yang mustahil. Huruf-huruf meluncur, berhamburan, menciptakan mosaik kekacauan linguistik di lantai berdebu. Kata "KARBURATOR" yang hampir jadi kini tercerai-berai menjadi tumpukan kayu yang menyedihkan.
+
+Kolonel Pumble berdiri, kumisnya bergetar karena emosi (atau mungkin hanya getaran dari meja yang runtuh). "Force Majeure Lingual!" serunya dengan suara menggelegar. "Pertandingan ditunda tanpa batas waktu hingga investigasi struktural meja selesai!"
+
+Investigasi, tentu saja, tidak pernah dilakukan.
+
+## Aftermath Beraroma Teh dan Konspirasi Kayu
+
+Di tengah kekacauan, saya teringat catatan kecil Profesor Quill. Saya memungutnya. Bukan daftar sinonim. Bunyinya: *"Goyangkan kaki meja ketiga dari kiri saat Kolonel akan menarik kartu King. Gunakan Kamus Etimologi Oxford edisi 1933 sebagai pengganjal pengganti jika perlu. Salam hangat, E.Q."* Jadi begitu! Profesor licik itu telah menyabotase pertandingan! Mungkin karena dia tidak tahan melihat orang lain selain dirinya yang memenangkan sendok itu.
+
+Tuan Widdershins menepuk pundak saya, menawarkan biskuit jahe yang agak lembek. "Perhitungan saya tadi... sedikit meleset, Nak," akunya. "Sengaja, tentu saja. Untuk membangun karaktermu. Anggap saja sebagai latihan ketahanan mental." Saya tidak tahu apakah harus merasa tersinggung atau terhibur.
+
+Adapun As Sekop yang hilang? Ditemukan beberapa hari kemudian mengambang dengan tenang di dalam teko teh pribadi Kolonel Pumble. Penjelasannya? "Tempat persembunyian taktis. Musuh tidak akan pernah menduganya."
+
+Saya menyerah. LLLL, KataKartu, Sendok Perak, teh gratis – semua itu terlalu absurd bahkan untuk standar saya yang sudah cukup longgar. Saya mengajukan pengunduran diri (melalui formulir tiga rangkap yang dirancang oleh Tuan Widdershins, tentu saja). Saat saya melangkah keluar dari ruang belakang yang pengap itu untuk terakhir kalinya, bersumpah untuk hanya bermain Solitaire di masa depan, saya melihat Profesor Quill di sudut ruangan, diam-diam memoles Sendok Teh Perak Kehormatan dengan senyum penuh kemenangan. Atau mungkin itu hanya pantulan lampu neon pada kacamata tebalnya. Dengan LLLL, Anda tidak pernah benar-benar yakin apa yang nyata dan apa yang hanya efek samping dari menghirup terlalu banyak debu buku dan ambisi yang gagal.
+
+---
+**Illustration:** "An elderly, extremely flustered man in slightly-too-small tweeds (Barnaby) stares in disbelief as a Scrabble board collapses mid-game, wooden letters flying everywhere, while a stern-looking Colonel with an enormous mustache declares something official, another academic-looking lady smirks slyly in the background polishing a cheap silver spoon, all happening in a dimly lit, dusty tea shop backroom filled with playing cards pinned haphazardly to the peeling wallpaper."

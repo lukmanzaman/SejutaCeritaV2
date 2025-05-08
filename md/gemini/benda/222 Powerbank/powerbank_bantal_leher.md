@@ -1,0 +1,50 @@
+# Perangkat Penyandar Kepala dan Pengisi Baterai yang Mengubah Segalanya
+
+### Akuisisi yang Meragukan
+
+Barnaby Klump bukanlah tipe orang yang sengaja mencari petualangan. Petualangan, menurut definisinya yang sangat pribadi dan jarang diperbarui, adalah sesuatu yang terjadi pada orang lain di film, biasanya melibatkan ledakan yang tidak perlu dan dialog singkat sebelum seseorang melompat dari gedung. Kehidupan Barnaby lebih mirip dokumenter tentang pola pertumbuhan lumut di dinding kamar mandi: lambat, bisa diprediksi, dan umumnya berwarna kehijauan yang membosankan. Namun, suatu Selasa sore yang lembap dan tidak istimewa, takdir memutuskan untuk melemparkan kunci inggris metaforis – atau lebih tepatnya, sebuah powerbank dan bantal leher – ke dalam mesin kehidupannya yang berjalan lamban.
+
+Kedua benda itu diperolehnya dari "Pasar Kaget Kejutan Selasa", sebuah acara mingguan ilegal yang muncul secara sporadis di gang-gang sempit kota, menjual barang-barang yang asal-usulnya sebaiknya tidak ditanyakan terlalu dalam. Penjualnya, seorang pria bernama Pak Raden Penggali Lubang (bukan nama sebenarnya, tapi julukan yang melekat karena hobinya yang aneh menggali lubang acak di taman kota), meyakinkan Barnaby bahwa kedua barang itu adalah "peninggalan peradaban yang sedikit lebih maju dari kita, mungkin dari masa depan, atau mungkin hanya dari gudang sebelah."
+
+Powerbank itu sendiri adalah sebuah anomali. Bentuknya seperti batu bata mainan anak-anak yang penyok, dicat dengan warna oranye terang yang menyakitkan mata, dan memiliki satu tombol besar berbentuk seperti brokoli mini. Tidak ada merek, tidak ada spesifikasi, hanya sebuah stiker kecil di bagian bawah yang bertuliskan: "PERINGATAN: Mungkin menyebabkan disorientasi temporal ringan dan keinginan mendadak untuk makan acar." Bantal lehernya, di sisi lain, tampak normal secara menipu. Terbuat dari bahan beludru biru tua yang lembut, namun polanya adalah diagram konstelasi bintang yang tampak digambar oleh seseorang yang hanya pernah melihat langit malam melalui dasar botol bir. Bintang Biduk terlihat seperti sendok garpu bengkok, dan Orion menyerupai seekor siput yang kebingungan.
+
+### Keajaiban Miniatur dan Kenyamanan yang Mencurigakan
+
+Dengan rasa ingin tahu yang biasanya ia simpan untuk menebak tanggal kedaluwarsa susu, Barnaby mencoba powerbank itu terlebih dahulu. Ia mencolokkannya ke ponselnya yang baterainya tinggal 3%. Dalam sekejap mata – secara harfiah, kurang dari kedipan – ponselnya menunjukkan 100%. Terkesan, Barnaby mencoba mencolokkannya ke laptopnya. Hasilnya sama. Dengan keberanian yang dipicu oleh kesuksesan tak terduga, ia mencolokkannya ke pemanggang rotinya. Pemanggang roti itu tidak hanya menyala, tetapi juga mulai mengeluarkan suara dengungan merdu yang samar-samar mirip lagu tema opera sabun populer dari tahun 90-an.
+
+"Luar biasa," gumam Barnaby, mengabaikan peringatan tentang acar dan disorientasi temporal. Ia kemudian beralih ke bantal leher. Begitu melingkarkannya di leher, dunia seolah meredup menjadi keheningan yang nyaman. Suara lalu lintas di luar jendela menghilang. Suara tetangga sebelah, Bu Susi Penyelidik Amatir, yang biasanya terdengar jelas melalui dinding tipis apartemen seperti siaran radio yang buruk, lenyap seketika. Kenyamanannya begitu absolut, begitu mendalam, sehingga Barnaby merasa sedikit curiga. Apakah ini kenyamanan asli, atau hanya efek samping dari kekurangan oksigen ke otak? Ia memutuskan untuk tidak terlalu memikirkannya.
+
+Namun, kenyamanan itu datang dengan efek samping yang aneh. Setiap kali ia memakai bantal itu cukup lama, ia mulai mendengar bisikan-bisikan samar. Bukan suara hantu atau komunikasi antarplanet, melainkan potongan-potongan pikiran acak: "Apakah aku sudah mematikan kompor?", "Kucing itu pasti merencanakan sesuatu," "Mengapa donat tidak dianggap sebagai kelompok makanan utama?" Awalnya ia mengira mulai gila, tetapi kemudian menyadari bisikan itu semakin keras ketika Bu Susi berada di apartemen sebelah.
+
+### Eskalasi Kesalahpahaman Elektrikal
+
+Kehidupan Barnaby dengan perangkat barunya berjalan relatif lancar selama beberapa hari, jika "lancar" berarti pemanggang rotinya kini hanya mau memanggang roti jika dinyanyikan lagu tertentu dan ia mulai secara tidak sadar menjawab bisikan-bisikan di kepalanya. Masalah mulai muncul ketika powerbank oranye itu mulai menunjukkan kepribadiannya. Suatu pagi, saat mengisi daya ketel listrik, powerbank itu tidak hanya membuat air mendidih dalam dua detik, tetapi juga menyebabkan semua lampu di blok apartemen berkedip mengikuti irama disko.
+
+Bu Susi, yang memiliki jaringan informan (terdiri dari tukang pos yang suka bergosip dan seekor merpati yang mencurigakan), segera menyimpulkan bahwa Barnaby adalah agen rahasia asing yang sedang mencoba mengganggu pasokan listrik nasional menggunakan teknologi kamuflase canggih (yang kebetulan berbentuk powerbank oranye jelek). Ia melaporkan "aktivitas subversif" ini kepada ketua RT, seorang pensiunan tentara bernama Pak Broto Penggemar Baris-Berbaris, yang menanggapi laporan itu dengan sangat serius, seolah-olah invasi alien sudah di depan mata.
+
+Sementara itu, bantal leher biru tua semakin aneh. Pola konstelasi yang salah itu mulai berpendar lembut dalam gelap, dan bisikan-bisikan di kepala Barnaby menjadi lebih koheren, meskipun tidak kalah acak. Suatu malam, bantal itu mulai bergetar pelan mengikuti irama detak jantungnya sendiri, menciptakan sensasi menenangkan yang adiktif sekaligus mengganggu. Barnaby mulai curiga bahwa bantal ini lebih dari sekadar penyangga leher biasa. Mungkin ini adalah perangkat mata-mata yang dirancang untuk mencuri mimpi? Atau mungkin hanya bantal leher yang sangat, sangat bagus dalam pekerjaannya.
+
+### Pengungkapan yang Tidak Terlalu Mengejutkan Tapi Tetap Merepotkan
+
+Situasi memuncak pada Kamis malam, ketika Pak Broto dan regu ronda (yang terdiri dari tiga remaja tanggung yang lebih tertarik bermain game di ponsel mereka) mengepung apartemen Barnaby, menuntutnya untuk menyerahkan "perangkat pemancar ilegal"-nya. Pada saat yang sama, bel pintu Barnaby berbunyi. Di depan pintu berdiri dua orang berjas rapi yang memperkenalkan diri sebagai perwakilan dari "Korporasi Energi Alternatif Tak Terbatas (KEATT)" dan seorang wanita paruh baya dengan tatapan fanatik yang memegang brosur bertuliskan "Klub Internasional Penggemar Bantal Leher Berkualitas (KIPBB)".
+
+Setelah serangkaian penjelasan yang membingungkan, saling tuduh yang tidak perlu, dan intervensi dari Bu Susi yang membawa kue lapis sebagai taktik interogasi, kebenaran (atau setidaknya versi kebenaran yang paling tidak masuk akal) terungkap.
+
+Powerbank oranye itu, ternyata, adalah prototipe gagal dari KEATT yang mencoba menciptakan sumber energi portabel berbasis antimateri skala kecil. Kegagalannya terletak pada ketidakstabilannya yang ekstrem (menjelaskan lampu disko dan pemanggang roti bernyanyi) dan efek sampingnya yang tidak terduga (termasuk preferensi aneh terhadap acar). Mereka melacaknya setelah lonjakan energi aneh terdeteksi di area tersebut.
+
+Bantal leher biru tua, di sisi lain, adalah produk unggulan dari sebuah perusahaan rintisan yang bangkrut yang mencoba menciptakan "Perangkat Peredam Kebisingan Neuro-Sinkronik". Alih-alih hanya meredam suara eksternal, perangkat itu secara tidak sengaja menangkap dan memperkuat gelombang otak frekuensi rendah dari pengguna dan orang-orang di sekitarnya, mengubah pikiran bawah sadar dan kebisingan mental menjadi bisikan yang dapat didengar oleh pemakainya. Pola konstelasi yang salah itu adalah antena penerima yang dirancang dengan buruk. KIPBB menganggap bantal ini sebagai "artefak suci kenyamanan" dan telah mencarinya selama berbulan-bulan setelah hilang dari laboratorium perusahaan rintisan tersebut.
+
+### Resolusi yang Kurang Memuaskan Secara Universal
+
+Menghadapi regu ronda yang bingung, perwakilan korporat yang cemas, dan penggemar bantal leher yang obsesif, Barnaby melakukan satu-satunya hal yang masuk akal bagi seseorang yang hanya ingin kembali menonton dokumenter lumut: negosiasi absurd.
+
+Ia setuju menyerahkan powerbank antimateri yang tidak stabil itu kepada KEATT, dengan syarat mereka memberikan kompensasi berupa pasokan acar timun berkualitas selama setahun (rupanya peringatan di stiker itu benar). Perwakilan KEATT, yang lebih khawatir tentang potensi ledakan daripada acar, dengan cepat setuju.
+
+Kepada KIPBB, ia menyerahkan bantal leher neuro-sinkronik itu, dengan syarat mereka berhenti mengiriminya buletin bulanan tentang "Teknik Relaksasi Leher Tingkat Lanjut" dan tidak lagi mencoba merekrutnya sebagai anggota kehormatan. Wanita paruh baya itu menerima bantal tersebut dengan air mata berlinang, seolah-olah baru saja menerima kunci kerajaan surga (versi beludru biru tua).
+
+Pak Broto dan regu rondanya, setelah menyadari bahwa tidak ada invasi mata-mata, membubarkan diri dengan kecewa, meskipun Pak Broto sempat meminta resep kue lapis Bu Susi.
+
+Barnaby Klump akhirnya kembali ke apartemennya, ke kehidupannya yang tenang dan membosankan. Pemanggang rotinya kembali diam, dindingnya tidak lagi membisikkan rahasia tetangga, dan satu-satunya sumber energi di rumahnya adalah stopkontak biasa yang membosankan. Hidupnya kembali normal. Dan entah kenapa, itu terasa sedikit mengecewakan. Tapi setidaknya, ia punya pasokan acar timun untuk setahun ke depan.
+
+---
+**Illustration:** "A bewildered man, Barnaby Klump, sitting on a sofa looking utterly confused, caught between a ridiculously bright orange power bank shaped like a dented brick with a broccoli button sparking slightly, and a plush dark blue neck pillow with glowing, incorrectly drawn constellations. In the background, a nosy neighbor, Bu Susi, peeks suspiciously through a gap in the curtains, holding a plate of layered cake like it's evidence. The overall style is quirky, cartoonish, and slightly absurd."

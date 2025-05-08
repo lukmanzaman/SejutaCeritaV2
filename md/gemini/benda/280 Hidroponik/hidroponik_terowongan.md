@@ -1,0 +1,46 @@
+# Terowongan Menuju Perut Kenyang
+
+## Visi Seorang Visioner (atau Seseorang yang Terlalu Lama Menghirup Udara Lembap)
+
+Budi Santoso bukanlah tipe orang yang puas dengan hal-hal biasa seperti sinar matahari, udara segar, atau tanah. Baginya, semua itu adalah konsep usang, sisa-sisa era agrikultur primitif yang melibatkan terlalu banyak variabel tak terkendali seperti cuaca, burung camar pencuri tomat, dan tetangga yang suka meminjam cangkul tapi lupa mengembalikannya. Budi, setelah karir yang cukup stabil (baca: membosankan) sebagai akuntan junior di sebuah firma yang spesialisasinya adalah pajak properti komersial di daerah pinggiran, memutuskan bahwa panggilan sejatinya terletak di bawah tanah. Secara harfiah.
+
+"Terowongan!" serunya suatu pagi kepada cermin kamar mandinya, yang memantulkan bayangan seorang pria paruh baya dengan antusiasme yang sedikit mengkhawatirkan. "Itulah masa depan! Suhu stabil, kelembapan terkontrol – yah, sebagian besar terkontrol – dan yang terpenting, tidak ada gangguan dari dunia luar yang berisik dan penuh foton yang tidak perlu!"
+
+Visinya adalah sebuah utopia hidroponik, sebuah taman Eden buatan yang tersembunyi di perut bumi, tepatnya di dalam Terowongan Kereta Api Nonaktif Jalur Selatan Sesi 3B. Terowongan ini, sebuah relik kejayaan industri masa lalu yang kini lebih sering menjadi tempat nongkrong remaja lokal atau gudang sementara ban bekas curian, bagi Budi adalah kanvas kosong untuk mahakaryanya. Dia berhasil menyewa terowongan itu dari dewan kota dengan harga yang sangat murah, kemungkinan besar karena dewan kota lebih tertarik untuk menyingkirkan tanggung jawab pemeliharaannya daripada mempertanyakan kewarasan penyewanya.
+
+## Pipa, Pompa, dan Optimisme Berlebihan
+
+Membangun surga bawah tanah tentu tidak mudah. Tantangan pertama adalah logistik. Mengangkut berton-ton pipa PVC, tangki nutrisi, pompa air, dan ribuan lampu LED spektrum penuh ke dalam terowongan gelap yang hanya bisa diakses melalui lubang ventilasi yang sempit membutuhkan tingkat dedikasi (atau keputusasaan) yang luar biasa. Budi, dengan semangat seorang penemu yang baru saja menemukan cara membuat roti panggang tanpa listrik (yang ternyata melibatkan banyak teriakan dan sedikit api unggun), mengatasi semua itu.
+
+Sumber kebanggaan terbesarnya adalah sistem perpipaan hidroponiknya. "Daur ulang!" katanya dengan bangga kepada siapa saja yang bersedia mendengarkan (yang biasanya hanya gema suaranya sendiri di terowongan). "Ini bukan sembarang PVC bekas, ini adalah PVC *bersejarah*! Pernah menjadi bagian dari sistem irigasi lapangan golf eksklusif sebelum mereka bangkrut karena skandal kuda poni." Budi mendapatkannya dengan harga miring dari seorang pria bernama Pak Slamet yang bisnis utamanya adalah "pengadaan barang-barang unik dengan asal-usul fleksibel". Pak Slamet meyakinkannya bahwa pipa-pipa itu "hanya sedikit tergores di sana-sini" dan "karakternya kuat". Budi, yang menganggap efisiensi biaya sebagai bentuk seni tertinggi, merasa telah melakukan transaksi abad ini. Pipa-pipa itu memang memiliki sedikit aroma klorin yang samar dan beberapa goresan yang tampak mencurigakan seperti bekas gigitan, tapi Budi menganggapnya sebagai patina.
+
+Tantangan berikutnya adalah hama. Ternyata, terowongan tua adalah surga bagi spesies tikus yang tampaknya telah berevolusi untuk tidak hanya bertahan hidup dalam kegelapan total tetapi juga mengembangkan selera terhadap selada Romaine yang diberi nutrisi cair. Budi mencoba berbagai metode pengusiran, mulai dari perangkap lem super lengket hingga memutar rekaman pidato motivasi dengan volume maksimal, dengan asumsi bahwa tikus pun memiliki batas kesabaran terhadap klise inspirasional. Hasilnya beragam.
+
+## Ketika Selada Mulai Bertingkah Aneh
+
+Setelah beberapa bulan beroperasi, kebun hidroponik Budi mulai menghasilkan. Selada tumbuh subur, tomat bersinar merah (di bawah lampu LED, tentu saja), dan paprika tampak cukup gemuk. Namun, ada beberapa keanehan. Beberapa tanaman selada mulai mengembangkan pola daun yang aneh, lebih mirip peta topografi labirin daripada sayuran. Tomatnya, meskipun merah, memiliki rasa yang samar-samar mengingatkan pada... logam basah? Dan paprika-paprikanya mengeluarkan suara *kriuk* pelan bahkan ketika tidak ada angin (yang memang tidak pernah ada di dalam terowongan).
+
+Budi, dengan rasionalitas seorang ilmuwan gila, mencoba mencari penjelasan logis. "Mungkin ini efek dari 'mineral alami' dalam air rembesan dinding terowongan," gumamnya sambil mencatat data di buku catatannya yang mulai lembap. Dia menggunakan air rembesan sebagai sumber utama, yakin bahwa itu adalah anugerah alam yang disaring melalui lapisan batuan purba. Dia mengabaikan fakta bahwa air itu terkadang berwarna agak kehijauan dan berbau seperti kaus kaki yang terlupakan di tas gym selama seminggu.
+
+Di salah satu sudut terowongan yang paling jauh dan paling lembap, di mana pipa-pipa PVC daur ulangnya tampak lebih banyak ditambal selotip daripada pipa aslinya, keanehan semakin menjadi. Tanaman di area itu tumbuh dengan kecepatan tidak wajar dan bentuknya lebih mirip karya seni surealis daripada bahan salad. Suara gemericik air di pipa terdengar lebih seperti bisikan serak, dan kadang-kadang, lampu LED di area itu berkedip tanpa alasan yang jelas. Budi awalnya menyalahkan instalasi listriknya yang "sedikit eksperimental", tetapi keraguan mulai merayap masuk ke benaknya yang biasanya penuh optimisme.
+
+## Penyelidikan di Lorong Kegelapan (dengan Senter Redup)
+
+Didorong oleh campuran rasa ingin tahu ilmiah dan paranoia ringan bahwa tikus-tikus itu mungkin sedang merencanakan kudeta sayuran, Budi memutuskan untuk menyelidiki sudut terowongan yang aneh itu. Berbekal senter yang baterainya hampir habis dan sekop kecil (untuk berjaga-jaga jika bertemu tikus pemimpin revolusi), dia menyusuri lorong yang semakin lembap dan gelap.
+
+Di dinding dekat area tanaman surealis itu, dia menemukan sesuatu yang tersembunyi di balik lapisan lumut tebal: sebuah plakat logam kecil yang berkarat. Setelah digosok dengan susah payah menggunakan ujung sekopnya, tulisan samar mulai terlihat: "Proyek Gamma-7. Fasilitas Pengujian Nutrisi Alternatif. Departemen Sumber Daya Non-Konvensional. Dilarang Masuk Tanpa Otorisasi Level Kentang."
+
+"Departemen Sumber Daya Non-Konvensional?" Budi mengerutkan kening. "Level Kentang?" Ini jelas bukan plakat standar perusahaan kereta api. Kesadaran mulai menghantamnya seperti sekarung pupuk kompos. Terowongan ini mungkin bukan sekadar jalur kereta api tua. Dan air rembesan yang "kaya mineral alami" itu? Mungkin lebih "kaya" daripada yang dia bayangkan. Mungkin melibatkan sesuatu yang lebih... eksperimental.
+
+Tepat saat itu, terdengar suara *krotok-krotok* keras dari sistem perpipaan PVC di dekatnya. Salah satu sambungan pipa daur ulang yang dibanggakannya mulai menyemburkan cairan kehijauan berbusa ke arah tanaman paprika yang mengeluarkan suara kriuk. Paprika itu, seolah merespons, mulai bergetar hebat dan warnanya berubah dari hijau menjadi ungu berpendar.
+
+## Epilog di Bawah Tanah
+
+Budi tidak pernah tahu pasti apa itu Proyek Gamma-7 atau mengapa sebuah departemen pemerintah merasa perlu menguji "nutrisi alternatif" dengan otoritas level kentang di terowongan kereta api tua. Yang dia tahu adalah bahwa setelah insiden kebocoran pipa PVC bersejarah itu, kebun hidroponiknya menjadi... lebih menarik.
+
+Paprika ungunya kini bisa menyala dalam gelap (berguna untuk camilan tengah malam). Tomatnya, meskipun masih terasa seperti logam basah, ternyata sangat efektif sebagai pemoles perak. Dan selada berpola labirin? Entah bagaimana, memakannya memberikan kemampuan sementara untuk mengingat di mana kunci mobil diletakkan.
+
+Budi Santoso, sang visioner hidroponik, akhirnya berdamai dengan keanehan terowongannya. Dia bahkan mulai memasarkan produknya sebagai "Sayuran Eksotis dari Perut Bumi dengan Efek Samping Menarik". Bisnisnya tidak meledak, tetapi cukup untuk membuatnya bertahan hidup dan terus bereksperimen. Terkadang, di malam hari, ketika hanya ditemani suara gemericik air (yang kini terdengar lebih seperti tawa kecil) dan cahaya ungu samar dari paprika-paprikanya, Budi merenung. Mungkin sinar matahari memang *overrated*. Mungkin masa depan pertanian benar-benar ada di bawah tanah, di tempat di mana logika sedikit kabur dan sayuran memiliki kepribadiannya sendiri. Dan mungkin, hanya mungkin, pipa PVC bekas lapangan golf benar-benar membawa keberuntungan aneh.
+
+---
+**Illustration:** "A slightly bewildered man in muddy overalls (Budi) standing inside a dimly lit, damp tunnel filled with hydroponic setups. Some lettuce plants have bizarre maze-like patterns, tomatoes faintly glow with a metallic sheen, and a single purple bell pepper is emitting a soft, eerie light. Recycled PVC pipes, visibly patched with duct tape, snake around the setup, one leaking a slightly green, foamy liquid. In the background, a rusty, hard-to-read plaque on the tunnel wall mentions 'Project Gamma-7' and 'Potato-Level Clearance'. The overall mood is absurdly scientific and slightly creepy, yet humorous."

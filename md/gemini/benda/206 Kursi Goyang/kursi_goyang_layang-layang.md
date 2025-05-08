@@ -1,0 +1,48 @@
+# Goyangan Maut Pengatur Angin
+
+## Bab Satu: Di Mana Warisan Datang dalam Bentuk Furnitur Berderit dan Tekstil Terbang yang Mencurigakan
+
+Barnaby Puttergill selalu membayangkan masa pensiunnya akan diisi dengan hal-hal yang tenang dan dapat diprediksi, seperti menyusun teka-teki silang dengan tingkat kesulitan sedang, atau memperdebatkan manfaat teh celup versus teh tubruk dengan dirinya sendiri. Apa yang tidak pernah ia bayangkan adalah mewarisi sebuah kursi goyang dari Paman Quentin Quibble, seorang pria yang koleksi penemuan gagalnya bisa mengisi museum kekecewaan berskala kecil. Bersama kursi itu, datang pula sebuah rumah di Lower Crumpling—sebuah kota yang kebanggaan utamanya adalah memiliki sejarah suhu paling tidak menarik dalam catatan meteorologi Inggris—dan sebuah layang-layang berbentuk ikan buntal yang tergeletak muram di loteng, seolah sedang merenungkan pilihan hidupnya yang buruk sebagai objek aerodinamis.
+
+Kursi goyang itu sendiri adalah sebuah benda yang tampak biasa saja, terbuat dari kayu ek yang solid dan pernis yang mulai mengelupas di beberapa tempat strategis. Namun, ada sesuatu yang aneh pada sandaran tangannya: sebuah ukiran kecil berbentuk spiral ganda yang tampak tidak pada tempatnya, seolah-olah seorang pemahat mabuk mencoba menggambar DNA sambil bersin. Barnaby, yang lebih tertarik pada prospek tidur siang daripada misteri ukiran kayu, mengabaikannya. Prioritasnya jelas: menguji kemampuan kursi goyang dalam memfasilitasi keadaan tidak sadar sesaat.
+
+Saat ia duduk dan memulai goyangan percobaan pertama—sebuah gerakan tentatif yang lebih mirip orang ragu-ragu mau berdiri lagi—ia bersumpah mendengar suara mendengung samar dari arah loteng. Mungkin tikus, pikirnya, atau pipa air tua yang sedang mengeluh tentang tekanan hidup. Ia melanjutkan goyangannya, kali ini sedikit lebih bersemangat. Dengungan itu menjadi lebih keras, hampir seperti suara lebah raksasa yang sedang kesal karena terjebak dalam toples selai. Di luar jendela, seekor burung gereja yang sedang asyik mematuk remah roti tiba-tiba terlempar ke samping oleh embusan angin entah dari mana. Barnaby, terlalu fokus pada ritme goyangannya yang mulai menenangkan, sama sekali tidak menyadarinya.
+
+## Bab Dua: Di Mana Cuaca Menjadi Pribadi dan Tetangga Menjadi Teoretikus Konspirasi Amatir
+
+Hari-hari berikutnya di Lower Crumpling berjalan dengan pola yang aneh. Setiap kali Barnaby memutuskan untuk menikmati kursi goyang warisannya, sesuatu yang ganjil terjadi pada cuaca lokal. Goyangan pelan dan mantap tampaknya berkorelasi dengan hujan gerimis yang hanya turun di petak mawar milik Agnes Periwinkle, tetangga sebelah rumahnya yang memiliki kecenderungan mengkhawatirkan segala hal, mulai dari konspirasi pemerintah hingga kemungkinan invasi alien berbentuk sendok teh.
+
+"Itu pasti satelit pengendali cuaca, Barnaby!" seru Agnes suatu pagi, sambil menunjuk ke langit biru sempurna dengan payung yang dibukanya lebar-lebar, meskipun tidak ada setetes pun air di dekatnya. "Mereka mengincarku karena aku tahu terlalu banyak tentang rencana mereka mengganti semua teh Earl Grey dengan rasa brokoli!"
+
+Barnaby, yang baru saja selesai bergoyang dengan tempo agak cepat untuk meredakan sakit punggungnya, hanya bisa bergumam setuju sambil diam-diam memperhatikan tornado mini seukuran tempat sampah yang sedang berputar riang di ujung jalan, dengan anggun mengangkat beberapa daun kering sebelum lenyap begitu saja.
+
+Keanehan tidak berhenti di situ. Goyangan ke kiri tampaknya memicu munculnya pelangi-pelangi kecil di dalam wadah gula, sementara goyangan ke kanan menyebabkan semua kaus kaki di jemuran tetangga bertukar tempat secara misterius. Barnaby mulai curiga bahwa kursi goyang itu lebih dari sekadar tempat duduk. Kecurigaannya semakin kuat ketika ia menemukan buku catatan tua milik Paman Quentin yang terselip di bawah bantal kursi. Isinya penuh dengan diagram rumit, persamaan yang tampak seperti coretan anak kecil yang terlalu banyak minum kopi, dan istilah-istilah seperti "Resonator Goyang Sinkronis" dan "Modulator Atmosfer Pribadi Bentuk Ikan Buntal".
+
+"Oh, tidak," gumam Barnaby. "Jangan bilang paman benar-benar..."
+
+Catatan itu menjelaskan, dengan gaya bahasa yang membingungkan khas Paman Quentin, bahwa kursi goyang itu adalah unit kontrol untuk layang-layang ikan buntal di loteng. Kombinasi keduanya, menurut sang paman, adalah prototipe revolusioner untuk "Pengendalian Cuaca Skala Mikro Hiperlokal". Dengan kata lain, Barnaby tanpa sadar telah menjadi dewa cuaca skala kecil untuk blok perumahannya sendiri, dengan kekuatan untuk menciptakan gerimis tepat waktu atau angin sepoi-sepoi yang hanya cukup untuk mengeringkan kaus kaki. Masalahnya, manual pengoperasiannya hilang, kemungkinan digunakan Paman Quentin sebagai tatakan gelas atau pembungkus ikan.
+
+## Bab Tiga: Di Mana Festival Krisan Terancam oleh Goyangan Antusias dan Aerodinamika Ikan
+
+Puncak kekacauan datang pada hari Festival Krisan Tahunan Lower Crumpling, sebuah acara yang tingkat kegembiraannya biasanya setara dengan menunggu cat kering. Namun, tahun ini, festival itu diwarnai oleh fenomena cuaca yang sangat tidak biasa: awan badai hitam pekat yang melayang *hanya* di atas rumah Barnaby, menolak untuk bergerak atau berbagi hujan dengan bagian kota lainnya.
+
+Agnes Periwinkle, yang krisan unggulannya terancam basah kuyup sebelum penjurian, akhirnya mencapai batas kesabarannya. Dengan membawa garpu taman sebagai simbol otoritas dadakan dan diikuti oleh tiga pensiunan lain yang tampak bingung serta seekor anjing pudel bernama Fifi yang terlihat sangat tidak nyaman, ia memimpin gerombolan mini itu menuju rumah Barnaby.
+
+"Barnaby Puttergill!" teriak Agnes, suaranya bergetar karena amarah dan sedikit karena angin kencang yang tiba-tiba bertiup dari arah rumah Barnaby. "Hentikan kegilaan kursi goyangmu! Kau merusak hari besar krisan kami!"
+
+Barnaby, yang sedang mencoba bergoyang dengan sangat pelan untuk menenangkan badai (sesuai dengan teorinya sendiri yang belum teruji), menjadi panik. Dalam usahanya untuk berhenti bergoyang, tangannya secara tidak sengaja menekan ukiran spiral ganda di sandaran tangan – yang ternyata, tentu saja, adalah tombol "Mode Panik Turbo Goyang".
+
+Kursi itu mulai bergoyang dengan kecepatan luar biasa, menghasilkan suara seperti mesin pemotong rumput yang mencoba menyanyikan opera. Di loteng, layang-layang ikan buntal mengembang dengan cepat, merobek atap, dan melesat ke langit seperti torpedo tekstil yang sangat bingung. Badai di atas rumah Barnaby seketika lenyap, namun digantikan oleh masalah baru: layang-layang itu mulai terbang berputar-putar di atas lapangan festival, menciptakan pusaran angin yang dengan efisien menyedot setiap topi, wig, dan hiasan rambut dari kepala para pengunjung festival. Kekacauan total pun terjadi, diiringi oleh teriakan kaget dan keluhan tentang harga topi yang kini melayang entah ke mana.
+
+## Bab Empat: Di Mana Jam Berjalan Mundur dan Sebuah Karir Baru Ditemukan di Antara Acar Bawang
+
+Layang-layang ikan buntal itu akhirnya memutuskan untuk mengakhiri aksinya dengan menabrak menara jam kota. Dampaknya tidak merusak struktur, tetapi entah bagaimana berhasil membuat mekanisme jam berjalan mundur. Dentang jam yang seharusnya menandakan pukul tiga sore malah mengumumkan dengan nada muram bahwa sekarang adalah "waktu makan siang kemarin", menyebabkan kebingungan massal tentang apakah mereka sudah makan atau belum.
+
+Sementara itu, Barnaby, setelah bergulat dengan kursi goyang yang mengamuk, secara kebetulan menemukan halaman terakhir dari catatan Paman Quentin yang terselip di dalam toples acar bawang tua di dapur. Halaman itu berisi "Prosedur Penonaktifan Darurat Goyangan", yang melibatkan pola goyangan yang rumit dan tidak intuitif: dua goyang cepat ke depan, satu lambat ke belakang, jeda tiga detik sambil memikirkan rasa keju Wensleydale, lalu goyangan memutar berlawanan arah jarum jam. Ajaibnya, itu berhasil. Kursi goyang itu berhenti dengan sentakan terakhir, dan keheningan yang canggung menyelimuti Lower Crumpling, hanya dipecahkan oleh suara topi-topi yang berjatuhan kembali ke bumi, sering kali di kepala yang salah.
+
+Setelah debu (dan topi) mereda, Barnaby menyadari sesuatu. Pensiun yang tenang mungkin terdengar bagus di atas kertas, tetapi ternyata sedikit membosankan. Mengendalikan cuaca secara tidak sengaja jauh lebih menarik. Maka, seminggu kemudian, sebuah papan nama baru muncul di depan rumahnya: "Barnaby Puttergill - Konsultan Cuaca Hiperlokal & Pengaturan Angin Sesuai Permintaan. Tarif per jam, diskon untuk penyiraman petunia."
+
+Anehnya, bisnis itu laris manis. Agnes menjadi pelanggan tetap, memesan "kabut pagi yang dramatis" untuk taman bonsainya dan "angin sepoi-sepoi pengering cucian" setiap Selasa. Lower Crumpling mungkin masih merupakan kota yang terkenal karena kelembapannya yang tidak konsisten, tetapi sekarang, setidaknya, kelembapan itu datang dengan sedikit gaya dan banyak cerita aneh tentang kursi goyang dan layang-layang ikan buntal. Barnaby Puttergill, sang pensiunan yang tidak sengaja menjadi pengatur cuaca, akhirnya menemukan ketenangan dalam kekacauan yang terkendali.
+
+---
+**Illustration:** "A frantic-looking middle-aged man in pajamas wrestling with a wildly rocking chair, while outside the window a giant, pufferfish-shaped kite is sucking hats off the heads of confused elderly people at a village fair. In the background, a town clock tower's hands are spinning backwards crazily. The overall style should be whimsical, slightly chaotic, and absurdly British."

@@ -1,0 +1,50 @@
+# Kegemparan Minyak Kayu Manis Palsu
+
+## Audit Di Ambang Keteraturan Yang Mencurigakan
+
+Barnaby Klump bukanlah tipe orang yang menikmati kejutan, kecuali kejutan itu berupa saldo bank yang tiba-tiba membengkak atau penemuan selotip dua sisi yang benar-benar berfungsi seperti iklannya. Jadi, kedatangannya di kota Serutayu untuk mengaudit Koperasi Serut Sentosa sudah membuatnya sedikit gelisah. Serutayu tidak tercantum di peta wisata mana pun, dan informasi daring tentangnya hanya terdiri dari ulasan bintang lima yang samar-samar tentang "ketenangan unik" dan "kerajinan kayu yang berbicara pada jiwa," yang menurut Barnaby terdengar seperti kode untuk "tidak ada sinyal Wi-Fi."
+
+Sebagai akuntan forensik junior (gelar yang terdengar jauh lebih menarik daripada kenyataannya, yang sebagian besar melibatkan menatap angka sampai mata terasa seperti amplas), Barnaby dikirim karena firma akuntansinya mendapat kontrak aneh dari pemerintah pusat untuk memeriksa koperasi-koperasi terpencil yang tampaknya berjalan terlalu lancar. Koperasi Serut Sentosa adalah contoh utama: profitabilitas stabil, nol keluhan karyawan, dan laporan kepuasan pelanggan yang nyaris sempurna. Ini mencurigakan, seperti menemukan politisi yang menepati janji kampanyenya.
+
+Begitu turun dari bus reyot yang berbau samar kapur barus dan penyesalan, Barnaby disambut oleh aroma aneh – perpaduan antara kayu yang baru dipotong, sesuatu yang manis dan berminyak, dan sedikit nada ozon seperti sebelum badai. Udara terasa tenang. Terlalu tenang. Bahkan burung-burung tampak berkicau dengan nada yang teratur dan sopan. Penduduk kota, yang beberapa di antaranya sedang duduk di bangku-bangku kayu berukir rumit sambil mengoleskan sesuatu yang berkilauan ke lengan mereka, menyapanya dengan senyum ramah namun sedikit kosong. Semua barang di kota itu tampak terbuat dari kayu – bangku, tiang lampu, tempat sampah, bahkan beberapa pot bunga yang anehnya tidak bocor. Dan kayunya... semua tampak berasal dari jenis pohon yang sama, dengan urat kayu yang berputar-putar indah.
+
+## Minyak Ajaib dan Buku Besar Yang Sempurna
+
+Barnaby memulai auditnya di kantor Koperasi, sebuah bangunan kayu besar yang interiornya dipenuhi rak-rak berisi botol-botol kecil berisi cairan keemasan dan berbagai macam benda ukiran kayu – sendok, mangkuk, patung-patung hewan kecil yang ekspresinya membingungkan. Cairan itu, dijelaskan oleh Walikota Agnes Plywood (seorang wanita tegap dengan rambut disanggul ketat seperti simpul kayu) sebagai "Minyak Serut Murni," adalah produk utama koperasi. Diekstrak dari pohon Serut endemik, minyak itu konon memiliki khasiat menenangkan dan merupakan bahan dasar dalam segala hal di kota itu, mulai dari masakan hingga produk perawatan kulit dan bahkan pelitur furnitur. Produk lainnya adalah "Barang Kayu Resonan," ukiran dari kayu pohon Serut yang sama, yang diklaim memiliki kualitas akustik unik.
+
+Buku besar koperasi, seperti yang diduga Barnaby, tampak sempurna. Terlalu sempurna. Setiap angka cocok, setiap transaksi tercatat rapi. Tidak ada anomali, tidak ada pembulatan ganjil, tidak ada pengeluaran mencurigakan – kecuali dua pos anggaran besar berulang yang diberi label samar: "Inisiatif Harmonisasi Resonansi" dan "Program Kepuasan Oleaginous Berkelanjutan." Ketika Barnaby bertanya pada Walikota Plywood, wanita itu hanya tersenyum lembut. "Oh, itu hanya program kesejahteraan komunitas kami, Tuan Klump. Menjaga keseimbangan alam dan kebahagiaan warga." Jawaban itu sama membantunya seperti instruksi perakitan furnitur Swedia.
+
+Saat makan siang di satu-satunya kedai makan kota ("Serutan Rasa"), Barnaby disajikan sup sayuran yang mengapung lapisan minyak keemasan yang sama. Rasanya... aneh. Tidak buruk, tapi seperti rasa damai yang bisa dicicipi. Setelah makan, Barnaby merasa sedikit pusing, pikirannya melayang, dan tiba-tiba memiliki keinginan kuat untuk membeli pahat kecil. Dia mengabaikannya sebagai efek samping perjalanan jauh.
+
+## Simfoni Kayu dan Keheningan Yang Membekas
+
+Hari-hari berikutnya dipenuhi keanehan serupa. Barnaby mencoba mewawancarai Gondo Woodgrain, pengrajin kayu utama kota. Gondo, seorang pria tua dengan janggut seperti lumut pohon, berbicara dalam metafora pertukangan yang membingungkan. "Kayu ini bernyanyi, Nak," katanya sambil mengelus sebuah blok kayu Serut. "Tapi dia butuh minyaknya untuk menjaga suaranya tetap jernih. Tanpa minyak, nyanyiannya jadi... sumbang." Barnaby mencatatnya dengan kening berkerut, bertanya-tanya apakah ini bisa dimasukkan dalam laporan audit di bawah kategori "Aset Tak Berwujud Mistis."
+
+Dia juga mencoba berbicara dengan Dr. Flora Margarine, dokter sekaligus ahli botani kota, tentang Minyak Serut. Dr. Margarine, seorang wanita energik dengan kacamata tebal yang membuatnya tampak seperti serangga ingin tahu, sangat antusias menjelaskan manfaat anti-inflamasi dan penenang saraf minyak tersebut. Namun, ketika Barnaby menanyakan tentang efek samping atau penelitian lebih lanjut, Dr. Margarine menjadi defensif, menggumamkan sesuatu tentang "data kesehatan holistik proprietary" dan dengan cepat mengalihkan pembicaraan ke manfaat mengukir sendok kayu untuk meredakan stres.
+
+Rasa curiga Barnaby memuncak saat dia tanpa sengaja menemukan sebuah fragmen buku besar tua yang digunakan sebagai pengganjal pintu di gudang koperasi. Di sana, di antara angka-angka yang pudar, tercatat entri untuk "Protokol Mitigasi Efek Samping - Siklus 7B" dan "Pembelian Peredam Akustik Spesifik." Ini jelas bukan bagian dari program kesejahteraan komunitas biasa.
+
+Puncaknya terjadi saat acara bulanan "Konser Harmonisasi Resonansi." Seluruh kota berkumpul di alun-alun kayu, duduk di bangku kayu, sementara sekelompok musisi memainkan instrumen-instrumen kayu Serut yang tampak aneh – seruling yang meliuk, gendang berbentuk jamur, dan semacam gambang raksasa yang berdengung rendah. Udara kental dengan aroma Minyak Serut yang dioleskan warga ke pelipis mereka. Musiknya aneh, melodinya berulang-ulang dan hipnotis. Barnaby, yang lagi-lagi merasa sedikit pusing karena aroma minyak di udara (atau mungkin karena donat pagi yang mencurigakan), memperhatikan sesuatu yang ganjil. Para musisi tidak hanya bermain; mereka saling memberi isyarat halus, sesekali mengubah nada atau ritme dengan cara yang tampaknya disengaja, hampir seperti sedang menyetel sesuatu. Dan penonton... mereka semua tersenyum dengan tatapan kosong yang sama, mengangguk-angguk pelan mengikuti irama.
+
+## Kebenaran Berminyak dan Keputusan Licin
+
+Sebuah kesadaran yang mengerikan, licin seperti Minyak Serut itu sendiri, menyelinap ke dalam benak Barnaby. Minyak itu. Kayu itu. Musik itu. Semuanya terhubung. Fragmen buku besar. Keengganan Dr. Margarine. Kesempurnaan buku besar. Senyum kosong warga.
+
+Dia menyelinap kembali ke kantor Koperasi saat konser masih berlangsung. Dengan tangan gemetar (efek minyak atau adrenalin, dia tidak yakin), dia membuka kembali buku besar utama di komputernya, kali ini mencari kata kunci dari fragmen yang ditemukannya. "Mitigasi Efek Samping." Hasilnya: serangkaian transaksi terenkripsi yang mengarah ke pembelian peralatan audio frekuensi rendah dan manual instruksi tentang "modulasi gelombang otak melalui resonansi sonik yang diperkuat secara oleaginous."
+
+Terjemahan kasarnya: Minyak Serut bukan hanya penenang. Minyak itu membuat otak sangat rentan terhadap sugesti frekuensi tertentu. Dan instrumen kayu Serut yang "resonan" itu? Instrumen itu dirancang khusus untuk menghasilkan frekuensi tersebut. Konser Harmonisasi bukanlah untuk menenangkan pohon atau warga; itu adalah sesi pemrograman ulang massal yang halus. Minyak membuat mereka menerima, musik menanamkan kepuasan dan kepatuhan, mungkin bahkan menghapus ingatan tentang ketidakpuasan atau pemikiran kritis. "Protokol Mitigasi Efek Samping" mungkin untuk memastikan warga tidak menjadi terlalu pasif hingga lupa cara bekerja atau makan. Kota Serutayu bukanlah surga ketenangan; itu adalah eksperimen pengendalian pikiran skala besar yang berjalan lancar, dibiayai oleh penjualan minyak dan barang kayu mereka sendiri. Tidak heran auditnya sempurna; siapa yang akan mengeluh jika mereka secara harfiah tidak bisa?
+
+Barnaby merasa mual. Dia menatap tangannya, yang tanpa sadar sedang memegang patung kayu kecil berbentuk tupai dari meja Walikota. Dia harus melaporkan ini. Ini gila. Ini tidak etis. Ini... sebenarnya cukup efisien, dari sudut pandang manajemen.
+
+Dia berjalan kembali ke alun-alun tepat saat konser berakhir. Walikota Plywood melihatnya, senyumnya tetap tenang. "Menikmati musiknya, Tuan Klump?"
+
+Barnaby menelan ludah, aroma minyak kayu manis yang manis dan menyesakkan memenuhi paru-parunya. Dia menatap wajah-wajah warga yang puas dan tenang. Dia memikirkan kekacauan, stres, dan berita utama yang mengerikan di dunia luar. Lalu dia melihat patung tupai di tangannya. Ukirannya sangat halus.
+
+"Ya, Walikota," kata Barnaby, suaranya terdengar aneh di telinganya sendiri. "Sangat... harmonis. Saya rasa laporan audit saya akan... sangat positif."
+
+Walikota Plywood mengangguk, seolah sudah menduganya. "Luar biasa. Mungkin Anda ingin mencoba Minyak Serut edisi khusus kami sebelum pergi? Sangat baik untuk fokus."
+
+Barnaby hanya tersenyum tipis, menggenggam patung tupai itu lebih erat. Fokus. Ya, mungkin itu yang dia butuhkan.
+
+---
+**Illustration:** "A bewildered accountant wearing a slightly-too-small suit, standing in a town square made entirely of swirling wood grain patterns. Around him, placid townspeople with vacant smiles are rubbing golden oil on intricately carved wooden instruments that look like bizarre hybrids of tubas and tree branches. In the accountant's hand is a tiny, perfectly carved wooden squirrel he seems hesitant to put down. The overall mood is cheerful yet deeply unsettling, like a surreal wellness retreat gone wrong."

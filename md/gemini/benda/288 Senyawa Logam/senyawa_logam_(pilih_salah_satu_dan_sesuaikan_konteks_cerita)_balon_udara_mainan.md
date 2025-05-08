@@ -1,0 +1,40 @@
+# Balada Bismuth dan Balon yang Ambisius
+
+## Profesor dan Teh yang Terlalu Spesifik
+
+Profesor Alistair Crumble adalah tipe pria yang namanya terdengar seperti sesuatu yang akan Anda temukan menggumpal di bagian bawah sereal sarapan yang sudah kedaluwarsa. Ia adalah seorang metalurgis, sebuah profesi yang bagi kebanyakan orang terdengar sama menariknya dengan menonton cat mengering, kecuali cat tersebut mungkin secara spontan berubah menjadi logam mulia, yang mana tidak pernah terjadi di luar laboratorium Profesor Crumble (dan bahkan di sana, hanya sesekali dan biasanya tidak disengaja). Obsesi terbarunya adalah Bismuth (Bi), logam pasca-transisi yang tampak seperti disko beku dari tahun 1970-an, penuh dengan warna-warni pelangi dan sudut-sudut geometris yang membingungkan.
+
+Di laboratoriumnya, yang lebih mirip sarang tupai raksasa yang memiliki akses tak terbatas ke peralatan kimia daripada fasilitas ilmiah, Alistair secara tidak sengaja menciptakan sesuatu yang luar biasa. Atau setidaknya, *agak* luar biasa. Saat mencoba membuat paduan Bismuth baru yang diharapkan akan merevolusi industri sendok garpu (sebuah ambisi yang, jujur saja, agak kurang menginspirasi), ia menumpahkan teh Earl Grey-nya ke dalam campuran yang sedang mendidih. Bukan sembarang teh, tapi teh Earl Grey yang diseduh tepat pada suhu 87.3 derajat Celsius – suhu yang menurut Alistair adalah satu-satunya cara untuk mengekstrak "esensi bergamot yang paling subtil tanpa mengganggu tanin."
+
+Hasilnya? Campuran Bismuth itu mulai mengeluarkan gelembung-gelembung kecil yang berkilauan. Gelembung-gelembung ini tidak meletus seperti gelembung sabun biasa. Sebaliknya, mereka melayang naik dengan keanggunan yang menentang gravitasi, memantulkan cahaya laboratorium dengan cara yang membuat Alistair merasa sedikit pusing, sebelum akhirnya lenyap begitu saja seperti janji politisi setelah pemilihan. Dia telah menciptakan, secara tidak sengaja, paduan Bismuth antigravitasi mini yang diaktifkan oleh teh. Ini adalah penemuan monumental. Atau setidaknya, penemuan yang sangat aneh.
+
+## Konferensi, Kekacauan, dan Seorang Anak Kecil
+
+Berbekal penemuan barunya, Alistair memutuskan untuk mempresentasikannya di Konferensi Metalurgi Regional Tahunan ke-47, sebuah acara yang dikenal luas karena kemampuannya menginduksi tidur siang massal tanpa bantuan anestesi. Sayangnya, dalam kegugupannya, Alistair salah mengingat suhu penyeduhan teh krusialnya. Alih-alih 87.3°C, ia menggunakan 87.4°C. Perbedaan 0.1 derajat itu, dalam dunia kimia aneh Alistair, ternyata sangat signifikan. Bukannya menghasilkan gelembung antigravitasi yang elegan, paduan Bismuth itu malah membuat seluruh teko teh antiknya melayang tak terkendali di sekitar podium, meneteskan teh panas ke catatan para hadirin yang tampak lebih kesal daripada terkesan. Presentasinya berakhir prematur ketika teko itu menabrak proyektor, menyebabkan korsleting kecil dan banyak kebingungan.
+
+Sementara itu, di luar laboratorium Alistair, kehidupan berjalan seperti biasa di pinggiran kota yang membosankan itu. Seorang anak laki-laki bernama Kevin, yang memiliki ketertarikan mendalam pada segala sesuatu yang bisa mengapung (terutama balon), sedang bermain di dekat tempat sampah Profesor Crumble. Tempat sampah itu, seperti laboratoriumnya, adalah harta karun berisi kegagalan ilmiah yang menarik. Di antara tabung reaksi pecah dan kertas grafik bernoda teh, Kevin menemukan sebongkah kecil logam berwarna-warni yang berkilauan. Mengira itu adalah jenis permen baru yang sangat canggih (atau mungkin batu alien), ia memasukkannya ke dalam sakunya.
+
+Keesokan harinya, Kevin memutuskan untuk melakukan eksperimennya sendiri. Ia memiliki balon udara mainan merah terang yang baru dibelinya dari toko serba ada. Dengan antusiasme seorang ilmuwan muda yang tidak tahu apa-apa tentang konsekuensi, ia memasukkan bongkahan Bismuth misterius itu ke dalam balon sebelum meniupnya. Harapannya sederhana: mungkin logam aneh ini akan membuat balonnya terbang lebih tinggi, atau setidaknya terlihat lebih keren.
+
+Apa yang terjadi selanjutnya melampaui impian terliarnya. Balon itu tidak hanya mengembang dan melayang; ia melesat ke udara dengan kecepatan yang mengkhawatirkan, menari-nari melawan angin dengan cara yang menentang hukum aerodinamika dasar. Dan kemudian, hal yang lebih aneh terjadi. Balon itu mulai menukik ke bawah, bukan untuk jatuh, tetapi untuk "mengambil" benda-benda kecil berkilau dari halaman tetangga – sendok perak dari piknik Nyonya Higgins, bros berkilau milik Tuan Henderson yang terjatuh, bahkan tutup pentil sepeda Tuan Peterson yang baru dipoles. Balon itu, entah bagaimana, telah menjadi kleptomaniak terbang.
+
+## Patroli Lingkungan dan Penjelasan Kuantum
+
+Tentu saja, fenomena balon pencuri ini tidak luput dari perhatian Mildred Pringle, tetangga sebelah Profesor Crumble dan ketua Komite Pengawas Lingkungan dan Ketertiban Kompleks Perumahan Maple Grove yang ditakuti. Mildred adalah tipe wanita yang menganggap rumput tetangga yang tingginya 0.5 sentimeter di atas standar sebagai ancaman eksistensial terhadap peradaban. Melihat balon merah terang melayang-layang sambil membawa sendok perak jelas merupakan puncak kekacauan.
+
+"Alistair Crumble!" geram Mildred, matanya menyipit ke arah rumah sang profesor. "Aku tahu ini perbuatanmu! Eksperimen gilamu itu akhirnya lepas kendali! Mungkin ini semacam drone pengintai mini, atau lebih buruk lagi, senjata pengumpul barang berharga!"
+
+Dengan semangat seorang jenderal yang memimpin pasukan ke medan perang, Mildred mengorganisir patroli lingkungan darurat. Berbekal senter, peluit, dan tingkat kemarahan yang benar, mereka berbaris menuju rumah Alistair, siap menuntut penjelasan dan mungkin penyitaan semua peralatan ilmiahnya.
+
+Alistair, yang baru saja berhasil menurunkan teko tehnya dari langit-langit laboratorium menggunakan jaring kupu-kupu, benar-benar bingung ketika sekelompok tetangga yang marah muncul di depan pintunya, dipimpin oleh Mildred yang tampak siap melemparkan pot geranium ke arahnya.
+
+Saat itulah Kevin, yang mengikuti balon "ajaibnya" dengan sepeda, tiba di tempat kejadian. Balon itu, setelah puas dengan koleksi barang curiannya, mulai kehilangan daya angkatnya dan dengan lembut menjatuhkan sendok perak Nyonya Higgins tepat di kaki Mildred.
+
+"Itu... itu balonku," gagap Kevin, wajahnya pucat. "Dan itu... itu permen aneh dari tempat sampah Profesor."
+
+Setelah serangkaian penjelasan yang membingungkan, melibatkan teh Earl Grey, suhu spesifik, fisika kuantum yang sangat disederhanakan, dan pengakuan bersalah dari Kevin, kebenaran (atau setidaknya versi kebenaran yang bisa dipahami oleh patroli lingkungan) terungkap. Paduan Bismuth Alistair, ketika dipanaskan oleh sisa-sisa teh (mungkin dari noda di tangan Kevin?), tidak hanya menciptakan antigravitasi sementara tetapi juga mengembangkan "ketertarikan kuantum" sementara terhadap permukaan logam reflektif karena struktur kristal Bismuth yang rumit. Balon itu tidak mencuri; ia hanya... tertarik secara magnetis pada hal-hal berkilau.
+
+Mildred, meskipun tidak sepenuhnya yakin, harus mengakui bahwa penjelasan itu lebih masuk akal daripada teori drone pengintai bersenjata. Alistair berjanji untuk lebih berhati-hati dengan eksperimennya (dan sampahnya). Kevin belajar pelajaran berharga tentang tidak memakan logam aneh yang ditemukan di tempat sampah. Dan paduan Bismuth antigravitasi? Alistair memutuskan potensinya mungkin lebih cocok untuk pasar pembersih perhiasan otomatis yang bisa melayang, sebuah ide yang setidaknya terdengar sedikit lebih aman daripada merevolusi dunia sendok garpu dengan teh.
+
+---
+**Illustration:** "A whimsical scene where a bright red toy balloon floats erratically above a suburban lawn, mysteriously attached to a collection of small shiny objects like a silver spoon, a brooch, and a valve cap. In the foreground, a flustered professor in a lab coat tries to explain the situation using a teapot and complex diagrams to an angry mob of neighbors led by a stern woman holding a garden gnome protectively. A small boy on a bicycle looks on with wide-eyed guilt."

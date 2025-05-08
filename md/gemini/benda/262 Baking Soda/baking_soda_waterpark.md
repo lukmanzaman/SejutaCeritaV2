@@ -1,0 +1,42 @@
+# Bikarbonat Membawa Petaka Basah
+
+## Kisah Seorang Pria dan Obsesinya Terhadap pH Sempurna
+
+Reginald Piffle bukanlah orang jahat. Paling banter, dia adalah individu yang dedikasinya pada satu tujuan spesifik agak melampaui batas kewajaran umum, dan bahkan batas kewarasan pribadi menurut beberapa standar klinis yang kebetulan ditemukan Reginald dalam pamflet di ruang tunggu dokter giginya. Tujuan hidup Reginald, yang ia kejar dengan semangat seorang penjelajah kutub yang kehabisan kaus kaki hangat, adalah mencapai keseimbangan pH air yang sempurna menggunakan bahan paling sederhana dan paling diremehkan di muka bumi: natrium bikarbonat, atau yang lebih dikenal sebagai baking soda.
+
+Bagi Reginald, baking soda bukan sekadar bubuk putih dalam kotak kardus kuning cerah yang sesekali digunakan orang untuk menghilangkan bau kulkas atau membuat kue bantat. Oh, tidak. Baginya, itu adalah Alfa dan Omega kimiawi rumah tangga, solusi elegan untuk masalah keasaman dan kebasaan yang melanda dunia modern, terutama, dalam fokus obsesifnya saat ini, di taman rekreasi air.
+
+Perjalanan Reginald membawanya ke gerbang "Gelombang Liar Willy Basah" (nama yang terdengar jauh lebih seru di atas kertas daripada kenyataannya), sebuah taman rekreasi air yang masa jayanya telah berlalu, seperti cat pada seluncuran "Terowongan Teror"-nya yang kini lebih mirip "Lorong Lumut Lesu". Willy Basah dikelola oleh Barry Butterfield, seorang pria yang tingkat stresnya berbanding lurus dengan jumlah ubin yang lepas dari dasar kolam renang utama. Barry mempekerjakan Reginald sebagai "Spesialis Kualitas Air Junior Tingkat Tiga (Masa Percobaan)", sebuah jabatan yang ia ciptakan di tempat setelah Reginald menghabiskan dua puluh menit menjelaskan kurva titrasi asam-basa menggunakan saus tomat dan remah roti dari meja kantin. Barry tidak mengerti sepatah kata pun, tapi Reginald tampak antusias dan murah, dua kualitas yang sangat dihargai Barry.
+
+## Eskalasi Busa dan Kepanikan Manajerial
+
+Awalnya, pekerjaan Reginald tampak tidak berbahaya. Dia diberi akses ke gudang kimia – sebuah ruangan lembap yang berbau seperti kaus kaki basah yang dilupakan dan ambisi yang kandas – dan tugas sederhana: memastikan level klorin tetap dalam batas aman dan, jika mungkin, mencegah alga mengubah kolam anak-anak menjadi sup primordial. Namun, Reginald melihat ini sebagai kesempatan emas. Dengan sembunyi-sembunyi, dia mulai menerapkan teori baking soda-nya.
+
+Efeknya tidak langsung terlihat. Minggu pertama, hanya ada sedikit peningkatan kejernihan air, yang dipuji Barry sebagai "inisiatif proaktif yang menunjukkan sinergi tim". Reginald hanya tersenyum penuh rahasia dan mencatat rasio 1:500.000 di buku catatan kecilnya yang terikat kulit imitasi.
+
+Minggu kedua, hal-hal mulai menjadi aneh. Seluncuran "Jeram Maut" (yang lebih mirip aliran selokan landai) mendadak menjadi luar biasa licin. Pengunjung meluncur turun dengan kecepatan yang belum pernah terjadi sebelumnya, seringkali berakhir di kolam pendaratan dengan ekspresi campuran antara teror dan kegembiraan tak terduga, seperti baru saja selamat dari pertemuan dekat dengan petugas pajak. Barry menyalahkan formula lilin seluncuran yang baru, padahal tidak ada formula baru. Reginald mencatat rasio 1:250.000 dan efek peningkatan *lubricity* permukaan polimer.
+
+Minggu ketiga adalah saat kepanikan benar-benar melanda Barry. Kolam ombak, yang biasanya menghasilkan riak lembut yang lebih cocok untuk menidurkan bayi daripada mensimulasikan lautan, tiba-tiba mulai memproduksi buih tebal berwarna putih krem yang anehnya berbau seperti adonan kue. Pengunjung keluar dari kolam tampak seperti manusia salju yang baru saja mandi busa. Telepon di kantor Barry berdering tanpa henti; keluhan berkisar dari "rambut saya terasa aneh dan kaku" hingga "Saya bersumpah saya melihat seekor bebek karet berlayar di atas gundukan busa setinggi pinggang".
+
+Barry, dalam keadaan panik manajerial tingkat tinggi, menyalahkan semuanya pada populasi burung camar lokal yang agresif (yang menurutnya pasti menjatuhkan sesuatu ke dalam air) dan sistem perpipaan yang sudah tua (yang memang sudah tua, tapi tidak mungkin menghasilkan busa beraroma vanila). Dia sama sekali tidak mencurigai Reginald, yang dengan tenang mondar-mandir di tepi kolam, mengambil sampel air dengan pipet, dan sesekali mencicipinya dengan ekspresi seorang *sommelier* anggur yang sedang menilai *vintage* langka.
+
+"pH 7.8," gumam Reginald pada dirinya sendiri, membuat catatan di buku kecilnya. "Peningkatan viskositas permukaan tak terduga. Perlu penyesuaian rasio bikarbonat-klorida." Dia kemudian menambahkan sedikit lebih banyak baking soda ke sistem filtrasi utama, karena 'sedikit lagi' selalu tampak seperti ide bagus bagi seorang ilmuwan yang berada di ambang penemuan (atau bencana).
+
+## Bencana Berkarbonasi di Kolam Anak
+
+Klimaksnya datang saat akhir pekan Hari Keluarga Tahunan Willy Basah. Barry, dengan keringat dingin membasahi kemeja poliesternya yang terlalu ketat, mencoba meyakinkan kerumunan orang tua yang skeptis bahwa "pengalaman busa unik" di kolam ombak adalah fitur baru yang dirancang khusus. Sementara itu, Reginald, merasa telah hampir mencapai nirwana pH, memutuskan untuk melakukan 'eksperimen lapangan terkontrol' di area Kolam Ceria Anak-anak.
+
+Dia membawa gerobak berisi beberapa karung baking soda dan, dengan logika yang hanya masuk akal baginya, mulai membangun apa yang tampak seperti gunung berapi mini di tengah kolam dangkal, tepat di sebelah air mancur berbentuk jamur. Niatnya, seperti yang kemudian ia jelaskan kepada tim gegana yang kebingungan, adalah untuk menciptakan "pelepasan bikarbonat terkontrol untuk menetralkan residu asam dari tabir surya dan jus buah yang tumpah."
+
+Apa yang terjadi selanjutnya digambarkan oleh seorang saksi mata sebagai "letusan gunung berapi soda kue yang paling sopan namun paling mengganggu yang pernah saya saksikan." Gunung berapi mini itu menggelegak, mendesis, dan kemudian menyemburkan aliran busa putih pekat yang lambat namun tak terhentikan, menutupi seluruh kolam anak-anak dan beberapa orang tua yang malang dalam lapisan busa setinggi lutut yang berbau samar seperti laboratorium kimia yang mencoba memanggang roti. Anak-anak, tentu saja, menganggap ini hal terlucu yang pernah terjadi. Orang tua mereka tidak begitu terhibur.
+
+Barry akhirnya menyadari sumber masalahnya ketika dia melihat Reginald berdiri di tepi bencana berbusa, memegang buku catatannya, dan bergumam tentang "hasil yang menjanjikan tetapi membutuhkan kalibrasi ulang pelepasan gas CO2."
+
+Penangkapan Reginald berlangsung aneh. Dia tidak melawan, hanya tampak bingung mengapa eksperimen ilmiah murni bisa menimbulkan kehebohan seperti itu. Saat digiring pergi, dia sempat bertanya kepada petugas apakah mereka tahu pH optimal untuk air minum keran kota. Mereka tidak menjawab.
+
+Willy Basah ditutup selama seminggu untuk pembersihan besar-besaran. Barry menghabiskan waktu itu bergantian antara mengisi laporan insiden yang semakin fantastis dan mencoba menjelaskan kepada dewan direksi mengapa taman rekreasi air mereka sekarang menjadi berita utama nasional sebagai lokasi "Insiden Soda Kue Besar". Buku catatan Reginald disita sebagai barang bukti, meskipun tidak ada yang benar-benar memahaminya kecuali beberapa persamaan kimia dasar dan banyak catatan tentang "potensi pemutihan pada pakaian renang berbahan spandeks". Keberadaan baking soda sebagai senjata pemusnah massal skala kecil pun sempat menjadi topik hangat di forum-forum internet yang kurang kerjaan selama beberapa hari.
+
+Dan begitulah kisah bagaimana obsesi satu orang terhadap keseimbangan pH dan sebongkah besar natrium bikarbonat mengubah taman rekreasi air yang sedang sekarat menjadi legenda lokal yang absurd, sebuah pengingat bahwa terkadang, jalan menuju neraka (atau setidaknya kolam yang penuh busa) dilapisi dengan niat baik dan terlalu banyak baking soda.
+
+---
+**Illustration:** "A frantic, sweaty man in a tight polyester manager's shirt (Barry) stands ankle-deep in thick, white, meringue-like foam inside a waterpark wave pool, gesturing wildly at a calm, bespectacled man in a lab coat (Reginald) who is carefully taking notes in a small notebook while ignoring the chaos and the bewildered, foam-covered swimmers around them. The background shows dilapidated water slides and palm trees, style quirky and slightly cartoonish."

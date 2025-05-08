@@ -1,0 +1,38 @@
+# Perkara Keras Kepala dan Akar Rambut Bandel
+
+## Episentrum Krisis Folikel Perkotaan
+
+Barnaby Digul memiliki teori. Teorinya, seperti kebanyakan teori yang lahir dari keputusasaan dan terlalu banyak waktu luang memandangi langit-langit yang retak, cukup spesifik dan agak menyedihkan. Teorinya adalah bahwa garis rambutnya yang terus mundur berbanding lurus dengan jumlah meter kubik beton yang dituangkan di Aspalópolis, kota tempat ia tinggal yang tampaknya memiliki ambisi tunggal untuk menggantikan setiap jengkal tanah hijau dengan trotoar berwarna abu-abu merpati. Setiap kali ia mendengar deru mesin molen di kejauhan—suara yang semakin sering terdengar seperti simfoni kehancuran personalnya—ia bersumpah bisa merasakan satu atau dua helai rambut lagi menyerah pada perjuangan, melompat dari kepalanya menuju kebebasan, mungkin untuk bergabung dengan serikat debu konstruksi.
+
+Hari itu, Aspalópolis melampaui dirinya sendiri. Tepat di depan gedung apartemen Barnaby yang, secara arsitektural, bisa digambarkan sebagai "optimisme brutal tahun 70-an yang membeku dalam semen", sebuah proyek ambisius sedang berlangsung: Plaza Pejalan Kaki Harmoni Abadi (nama yang dipilih oleh komite yang jelas tidak pernah berjalan kaki di Aspalópolis). Proyek ini menggunakan jenis beton baru yang revolusioner, Formula CX-7, yang dijanjikan akan mengeras dalam hitungan menit, ramah lingkungan (karena mengandung abu sekam padi daur ulang, atau semacamnya), dan memiliki warna abu-abu yang secara unik menenangkan jiwa urban. Barnaby mengamatinya dari jendela, merasakan kulit kepalanya berdenyut simpatik.
+
+Secara kebetulan yang kosmik—jenis kebetulan yang membuat alam semesta terkekeh dalam lengan bajunya yang berbintang—tidak jauh dari lokasi konstruksi, Dr. Elbert Rambutan, seorang ahli kimia lokal dengan reputasi menciptakan hal-hal yang nyaris berguna, mengalami sedikit kecelakaan di laboratorium daruratnya (baca: garasi). Sebotol serum penumbuh rambut eksperimental, hasil kerja keras bertahun-tahun yang melibatkan ekstrak ginseng langka, kafein murni, dan sesuatu yang ia yakini sebagai air mata harapan, tergelincir dari genggamannya. Cairan berwarna kehijauan itu merembes melalui celah di lantai garasi, menuju selokan, dan akhirnya menguap ke udara Aspalópolis yang sudah sarat polusi, tepat saat angin sore berhembus ke arah Plaza Pejalan Kaki Harmoni Abadi.
+
+## Fenomena Filamen Tak Terduga
+
+Keanehan dimulai keesokan paginya. Seorang wanita paruh baya yang sedang beristirahat di bangku taman baru yang terbuat dari CX-7, tiba-tiba menjerit. Bukan karena dompetnya dicopet atau karena menyadari makna hidup yang fana, tetapi karena sandaran bangku tempat punggungnya bersandar semalam tiba-tiba ditumbuhi sejumput rambut cokelat keriting yang lebat. Beberapa meter darinya, tiang lampu baru tampak seperti mengenakan wig punk berwarna abu-abu.
+
+Berita menyebar lebih cepat daripada beton CX-7 mengeras. Segera, seluruh plaza menjadi tontonan. Objek apa pun yang dilapisi debu CX-7 semalam—dan kebetulan terkena embusan angin yang membawa uap serum Dr. Rambutan—menunjukkan pertumbuhan rambut yang anomali. Ada pot bunga dengan janggut tipis, tempat sampah dengan jambang, bahkan genangan air kecil di retakan beton yang kini memiliki poni.
+
+Bagi Barnaby, ini bukan sekadar keanehan kota; ini adalah wahyu. Sementara warga lain berfoto selfie dengan infrastruktur berbulu, Barnaby melihat harapan. Jika beton bisa menumbuhkan rambut, mengapa kulit kepalanya tidak? Logikanya mungkin sedikit bengkok, seperti pipa ledeng tua, tetapi keputusasaan adalah motivator yang kuat. Dengan semangat seorang penambang emas abad ke-19, ia mulai mengumpulkan debu CX-7 dari plaza, menyimpannya dalam stoples selai bekas.
+
+Sementara itu, Dr. Rambutan benar-benar bingung. Serumnya jelas berhasil, tetapi mengapa hanya pada beton? Ia mencoba menyemprotkannya pada tikus laboratorium (yang tetap botak), pada kaktusnya (yang tetap berduri), bahkan pada roti panggangnya (yang menjadi lembek dan tidak menarik). Ia sama sekali tidak menyadari peran mitra anorganiknya dalam kesuksesan yang tidak disengaja ini.
+
+Birokrasi kota, seperti biasa, bereaksi dengan kecepatan glasial dan efisiensi mesin faks. Mereka membentuk Komite Investigasi Fenomena Filamen Perkotaan (KIFP), yang rapat pertamanya membahas jenis biskuit yang paling cocok disajikan dengan teh sore, dan rapat keduanya ditunda karena ketua komite lupa di mana ia memarkir mobilnya.
+
+## Kebenaran yang Keras dan Berakar
+
+Titik terang datang dari sumber yang tidak terduga: seorang ahli geologi pensiunan yang kebetulan anggota KIFP (karena ia salah masuk ruangan saat mencari klub catur). Ia memperhatikan sampel "rambut beton" di bawah mikroskop.
+
+"Ini menarik," gumamnya, lebih pada mikroskop daripada pada anggota komite lainnya yang sedang memperdebatkan apakah biskuit jahe terlalu pedas. "Strukturnya bukan keratin. Ini... silikat yang termodifikasi secara aneh."
+
+Ternyata, Formula CX-7 mengandung agregat unik yang disebut RTA (Recycled Teapot Aggregate – Agregat Pecahan Teko Daur Ulang), hasil sampingan dari pabrik porselen lokal yang bangkrut. Agregat ini, ketika terkena kombinasi spesifik dari partikel keratin di udara (dari kulit dan rambut manusia yang rontok secara alami) *dan* senyawa volatil tertentu dalam serum Dr. Rambutan, mengalami reaksi biokimia-fisika-kuantum yang membingungkan. Reaksi ini membentuk filamen proteinoid berbasis silikon yang, karena indeks biasnya yang aneh dan strukturnya yang mikro-fraktal, *terlihat* persis seperti rambut manusia di bawah cahaya normal. Itu bukan rambut. Itu adalah kamuflase mineral, ilusi optik tingkat tinggi yang diciptakan oleh teko pecah dan mimpi seorang ahli kimia.
+
+Barnaby, tidak menyadari penemuan ini, memutuskan untuk mengambil langkah berikutnya. Ia mencampur debu CX-7 yang berharga dengan sedikit air, menciptakan pasta abu-abu kental. Dengan upacara khidmat seorang pria yang mempertaruhkan segalanya, ia mengoleskan pasta itu ke seluruh kulit kepalanya yang mengkilap.
+
+Hasilnya instan. Dan permanen. Pasta CX-7 mengeras dalam hitungan detik, membentuk helm abu-abu yang sempurna mengikuti kontur kepalanya. Di bawah cahaya lampu apartemennya, permukaannya tampak memiliki tekstur seperti rambut pendek yang sangat lebat. Barnaby menatap cermin. Secara teknis, ia tidak botak lagi. Ia kini memiliki gaya rambut beton solid yang tidak akan pernah berantakan, menipis, atau membutuhkan sampo. Di sisi lain, ia juga tidak bisa menggaruk kepalanya lagi, dan topi menjadi aksesori yang mustahil.
+
+Dr. Rambutan, setelah mendengar berita tentang RTA, menyerah pada ambisi rambutnya dan beralih ke seni. Patung beton pertamanya, "Keputusasaan Seorang Ilmuwan", memenangkan juara kedua dalam pameran seni lokal. Sementara itu, Aspalópolis, dalam langkah pemasaran yang brilian atau putus asa, mendeklarasikan infrastruktur berbulunya sebagai "warisan kota yang unik" dan mulai menjual tur "Safari Beton Berambut". Barnaby Digul menjadi maskot tidak resmi, sering terlihat berjalan-jalan dengan kepala betonnya yang berkilauan, sebuah monumen hidup bagi harapan yang salah arah dan sifat keras kepala materi, baik organik maupun anorganik.
+
+---
+**Illustration:** "A slightly stressed bald man, Barnaby Digul, looking in a mirror with horror and fascination at his head, which is now perfectly covered in a thick, grey, hair-textured concrete helmet resembling a neat haircut. Around him in his dingy apartment are jars filled with grey dust labelled 'CX-7'. The style should be cartoonish and absurd, capturing the Douglas Adams vibe."

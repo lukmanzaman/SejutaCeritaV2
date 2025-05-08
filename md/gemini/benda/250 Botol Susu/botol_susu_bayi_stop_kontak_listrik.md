@@ -1,0 +1,54 @@
+# Anomali Arus Asupan Nutrisi
+
+## Fenomena Frekuensi Fluktuatif Pagi Hari
+
+Budi Prahara adalah definisi berjalan dari 'ayah baru yang terlalu banyak membaca internet'. Kegelisahannya tentang kesejahteraan Dodo, putranya yang baru berusia delapan bulan dan memiliki kemampuan mengesankan untuk menghasilkan volume cairan tubuh yang tidak proporsional dengan ukurannya, hanya bisa ditandingi oleh antusiasmenya pada gadget terbaru. Dan gadget terbarunya adalah LactoTron 5000, sebuah botol susu yang tampak seperti hasil persilangan antara termos antariksa dan alat pengocok koktail dari masa depan. Brosurnya mengklaim botol itu memiliki "Teknologi Anti-Kolik Berbasis Medan Kuantum" dan terbuat dari "Polimer Bio-Harmonik yang Disetujui NASA (kemungkinan besar)". Budi membelinya karena tombolnya menyala biru.
+
+Namun, fokus obsesi Budi belakangan ini bukanlah LactoTron 5000 itu sendiri, melainkan interaksinya yang aneh dengan stop kontak di dinding kamar Dodo. Stop kontak itu tampak biasa saja, jenis putih pudar standar yang mungkin dipasang oleh kontraktor yang sedang terburu-buru mengejar episode terbaru sinetron favoritnya. Tapi stop kontak ini punya 'kepribadian'. Kadang-kadang ia mengeluarkan dengungan samar yang hanya bisa didengar jika Anda menempelkan telinga sangat dekat, sesuatu yang Budi lakukan lebih sering daripada yang mau diakuinya. Dan sesekali, ia menyebabkan lampu langit-langit berkedip seperti sedang mengirimkan kode Morse tentang harga saham terbaru.
+
+Insiden puncak terjadi pada suatu Selasa pagi yang cerah dan biasa-biasa saja. Budi sedang menyiapkan susu hangat untuk Dodo menggunakan LactoTron 5000, berdiri agak dekat dengan stop kontak terkutuk itu karena kabel pemanas botolnya pendek secara menyebalkan. Tiba-tiba, lampu di atas kepalanya berkedip liar seperti sedang disko, dan dari arah stop kontak terdengar suara "zzzt" halus namun tegas. Yang lebih aneh, badan LactoTron 5000 terasa sedikit hangat di tangannya, padahal pemanasnya belum dinyalakan. Budi merasakan hawa dingin merayap di punggungnya, jenis hawa dingin yang biasanya dirasakan orang ketika menyadari mereka lupa membayar tagihan kartu kredit atau baru saja secara tidak sengaja mengirim pesan memalukan ke grup kantor.
+
+## Investigasi Interdisipliner Tingkat Rumah Tangga
+
+Otak Budi, yang sudah disetel ke mode 'waspada berlebihan' oleh kombinasi kurang tidur dan terlalu banyak artikel "10 Bahaya Tersembunyi di Rumah Anda", langsung berputar kencang. Dia meraih tabletnya, jari-jarinya terbang di atas keyboard virtual, mengetikkan frasa-frasa seperti: "pengaruh medan elektromagnetik bayi pada instalasi listrik rumah", "interferensi kuantum plastik botol susu", dan akhirnya, dengan sedikit putus asa, "apakah stop kontak bisa dihuni roh penasaran mantan tukang listrik". Hasil pencariannya adalah campuran membingungkan antara forum konspirasi, artikel ilmiah semu, dan iklan pop-up untuk jasa pengusiran hantu digital.
+
+Tidak puas, Budi memutuskan untuk melakukan eksperimen sendiri. Dia mendekatkan LactoTron 5000 yang kosong ke stop kontak. Tidak ada reaksi. Dia mengisinya dengan air mineral. Kedipan lampu minor, mungkin hanya kebetulan. Dia mengisinya dengan susu formula Dodo yang hangat. "Zzzt!" lagi, kali ini disertai bau samar seperti ozon atau roti panggang yang sedikit gosong. "Aha!" seru Budi dalam hati, merasa seperti ilmuwan gila yang baru saja menemukan hubungan antara gravitasi dan selai kacang.
+
+Dia mencoba menjelaskan temuannya kepada Laras, istrinya, yang sedang sibuk mencoba menguraikan instruksi perakitan mainan edukatif baru Dodo yang tampaknya membutuhkan gelar teknik mesin dan kesabaran seorang santo. "Sayang," kata Budi dengan nada serius, "Aku pikir ada semacam resonansi bio-elektrik antara Dodo, botol ini, dan stop kontak itu."
+
+Laras mengangkat sebelah alisnya, sebuah ekspresi yang telah ia kuasai sejak Budi mulai berlangganan majalah "Teori Aneh Mingguan". "Atau," katanya perlahan, "mungkin kabelnya longgar. Atau kamu kurang tidur, Bud. Kapan terakhir kali kamu tidur lebih dari empat jam tanpa gangguan popok?"
+
+## Hipotesis Hantaman Energi Harmonik
+
+Saran Laras yang masuk akal sama sekali tidak menggoyahkan keyakinan Budi. Dia sekarang yakin bahwa ada sesuatu yang jauh lebih kompleks sedang terjadi. Mungkin frekuensi biologis unik Dodo, yang diperkuat oleh susu formula (yang mungkin mengandung nanopartikel pelacak pemerintah, pikirnya sejenak sebelum menggelengkan kepala), berinteraksi dengan medan energi LactoTron 5000 (yang jelas bukan sekadar plastik biasa). Interaksi ini, teorinya, menciptakan semacam gelombang harmonik yang mengganggu aliran listrik AC 220 volt yang membosankan itu, menyebabkan fenomena aneh pada stop kontak.
+
+Budi mulai membuat grafik. Dia mencatat waktu setiap kejadian "zzzt", fase bulan (karena kenapa tidak?), menu sarapan Dodo, dan bahkan warna piyama yang dikenakan Dodo saat itu. Dia menemukan korelasi yang mencengangkan: setiap kali Dodo makan bubur pisang dan mengenakan piyama bergambar roket, kemungkinan terjadinya anomali stop kontak meningkat sebesar 17.4%. Tentu saja, korelasi ini sama signifikannya dengan hubungan antara jumlah bajak laut global dan pemanasan global, tapi bagi Budi, ini adalah bukti kuat. Stop kontak itu jelas bukan sekadar stop kontak. Mungkin itu adalah titik lemah dalam struktur realitas, atau stasiun pengisian daya untuk UFO mini yang parkir di bawah lantai.
+
+## Konsultasi dengan Otoritas Kelistrikan Kompeten (atau Semacamnya)
+
+Akhirnya, setelah Laras mengancam akan menyita LactoTron 5000 dan menggantinya dengan botol kaca model lama yang membosankan, Budi setuju memanggil tukang listrik. Datanglah Pak Jarwo, seorang pria paruh baya dengan kumis lebat dan aura seseorang yang telah melihat lebih banyak kabel kusut daripada yang ingin diingatnya. Filosofi kerjanya sederhana: "Selama belum kebakar atau bikin orang kesetrum, berarti masih oke, Mas."
+
+Pak Jarwo mendekati stop kontak itu dengan sikap skeptis seorang filsuf yang diminta membuktikan keberadaan sendok garpu. Dia membuka penutupnya, menatap kumpulan kabel berwarna-warni di dalamnya sejenak, lalu mengencangkan salah satu sekrup yang tampak agak longgar. "Aman ini, Mas," katanya sambil menutup kembali stop kontak itu. "Paling kabelnya kendor dikit aja." Namun, saat dia berbalik untuk pergi, Budi bersumpah melihat kilatan di mata Pak Jarwo, seolah dia tahu sesuatu tapi memilih untuk tidak mengatakannya. Mungkin tentang toaster yang bisa meramal nasib atau antena TV yang menangkap siaran dari dimensi lain.
+
+Tentu saja, beberapa jam setelah Pak Jarwo pergi dengan ongkos yang terasa sedikit terlalu mahal untuk sekadar mengencangkan satu sekrup, fenomena itu terjadi lagi. Kali ini, saat Budi mendekatkan LactoTron 5000 yang berisi susu, tidak hanya lampu berkedip dan suara "zzzt" muncul, tapi mainan bebek elektronik Dodo di sudut ruangan tiba-tiba berbunyi "Kwek! Kwek!" dengan nada panik.
+
+## Pencerahan Popok Basah
+
+Malam itu, Budi duduk bersila di lantai kamar Dodo, diliputi keputusasaan eksistensial ringan. Dia menatap bergantian antara stop kontak yang misterius dan LactoTron 5000 yang tampak semakin angkuh. Mungkin Laras benar, mungkin dia hanya kurang tidur. Mungkin dia harus menerima bahwa alam semesta kadang-kadang memang aneh dan tidak bisa dijelaskan, terutama di bagian kelistrikan rumah tangga.
+
+Saat itulah matanya menangkap gerakan di boks bayi. Dodo, yang seharusnya sudah terlelap dalam mimpi indah tentang bubur pisang dan piyama roket, ternyata sedang terjaga. Dengan konsentrasi seorang ahli bedah saraf, bayi itu sedang berusaha keras memasukkan sudut mainan balok kayu berbentuk bintang ke salah satu lubang stop kontak. Jantung Budi melompat ke tenggorokannya. Dia baru saja akan berteriak ketika balok kayu itu menyentuh plastik stop kontak. Dan... tidak terjadi apa-apa. Sama sekali. Dodo, tampak kecewa, menarik kembali baloknya dan mulai mengunyahnya.
+
+Ini aneh. Jika stop kontak itu begitu sensitif terhadap LactoTron 5000, mengapa ia tidak bereaksi terhadap invasi balok kayu? Pikiran Budi berputar lagi, mencari penjelasan logis di tengah kabut kelelahan dan teori konspirasi.
+
+## Kebenaran yang Tersembunyi di Balik Plastik Polikarbonat
+
+Tiba-tiba, sebuah ingatan samar muncul. Sesuatu yang dia baca sambil lalu di manual LactoTron 5000 yang tebalnya menyaingi novel perang Rusia itu. Manual yang biasanya dia gunakan sebagai pengganjal pintu. Dengan semangat baru, dia berlari mengambil manual itu dan mulai membolak-balik halamannya yang penuh diagram membingungkan dan peringatan hukum dalam huruf kecil.
+
+Dan di sana, di halaman 237, di bawah sub-bagian berjudul "Fitur Tambahan dan Keunikan Operasional Minor", dia menemukannya. Sebuah kalimat pendek yang hampir tersembunyi: *"Fitur 'Penyegar Udara Ionik Internal' (diaktifkan secara otomatis saat sensor mendeteksi partikulat udara mikro melebihi ambang batas aman 0.001 ppm untuk kenyamanan pernapasan optimal bayi Anda) dapat, dalam kondisi grounding listrik rumah yang kurang ideal, menyebabkan interferensi elektromagnetik ringan dengan perangkat listrik sensitif dalam radius sekitar 30cm. Fenomena ini tidak berbahaya. Untuk menonaktifkan fitur ini secara permanen, putar cincin dekoratif bagian bawah botol searah jarum jam sebanyak 11.3 putaran tepat saat bulan purnama sambil memikirkan tentang kedamaian dunia (memikirkan kedamaian dunia bersifat opsional tetapi sangat dianjurkan)."*
+
+Budi menatap botol itu, lalu ke stop kontak. Jadi... bukan roh penasaran, bukan portal dimensi, bukan konspirasi bayi super cerdas. Hanya fitur botol susu yang terlalu canggih dan mungkin tidak perlu, yang bereaksi aneh karena kabel di stop kontak itu memang sedikit longgar, persis seperti kata Pak Jarwo yang bijaksana (dan mungkin sedikit cenayang). Kombinasi antara *over-engineering* yang absurd dan pekerjaan listrik yang sedikit asal-asalan.
+
+Budi tertawa, tawa lega seorang pria yang baru saja menyadari bahwa monster di bawah tempat tidurnya ternyata hanyalah tumpukan kaus kaki kotor. Dia memutar cincin bawah LactoTron 5000 itu (tanpa memikirkan kedamaian dunia, karena dia terlalu lelah) dan memutuskan sudah waktunya untuk tidur. Mungkin empat jam saja sudah cukup.
+
+---
+**Illustration:** "A split panel illustration: on the left, a wide-eyed baby in a crib mischievously tries to poke a rubber ducky into an electrical socket. On the right, a close-up of a ridiculously complex, glowing baby bottle manual page with tiny text describing an 'Internal Ionic Air Freshener' feature causing 'minor electromagnetic interference', featuring complex diagrams and optional Sanskrit mantras."

@@ -1,0 +1,40 @@
+# Operasi Pelumasan Hewan Pengerat
+
+## Sebuah Misteri Berminyak di Pagi Hari
+
+Barnaby Button terbangun bukan karena alarm jam weker digitalnya yang melengking seperti banshee tersedak biskuit, melainkan oleh suara yang jauh lebih mengganggu: suara batuk kering dan tersengal-sengal dari Bessie, mobil sedan kesayangannya yang berwarna krem pudar menyerupai warna gigi seorang peminum teh kelas berat. Bessie adalah veteran jalanan, sebuah monumen bergerak untuk era ketika mobil dibuat dari baja asli, bukan plastik daur ulang dan harapan tipis.
+
+"Ada apa, gadis tua?" gumam Barnaby sambil menyeret dirinya dari tempat tidur, persendiannya berderak seperti pintu gudang tua yang dipaksa terbuka. Ia menuju jendela, menyingkap tirai bermotif bunga matahari yang ironisnya selalu tampak layu. Di halaman depan, Bessie terbatuk sekali lagi, kali ini mengeluarkan kepulan asap kelabu yang tampak mencurigakan, seolah baru saja menghisap cerutu murah.
+
+Barnaby, seorang pria yang keyakinan dirinya pada kemampuan mekaniknya berbanding terbalik dengan pemahaman aktualnya, mengenakan jubah mandi berbulu (yang telah kehilangan sebagian besar bulunya) dan sandal jepit. Dia melangkah keluar menuju pagi yang cerah namun dipenuhi firasat buruk otomotif. Membuka kap mesin Bessie terasa seperti membuka peti harta karun yang isinya kemungkinan besar adalah tagihan perbaikan yang mahal.
+
+Mesin Bessie tampak... lengket. Bukan lengket biasa seperti tumpahan soda atau permen karet yang terlupakan, tapi lengket secara menyeluruh, berkilauan oleh lapisan tipis cairan berwarna amber gelap. Stik oli, ketika ditarik, menunjukkan level yang sangat rendah, seperti antusiasme politisi setelah pemilu. "Aneh," pikir Barnaby. "Aku baru mengganti olinya minggu lalu dengan ViscoLubriMAX 5000 yang legendaris itu." ViscoLubriMAX 5000, menurut iklannya yang menampilkan elang botak terbang menembus pelangi ganda sambil membawa kunci inggris, adalah oli terbaik yang bisa dibeli dengan uang (atau setidaknya, dengan kupon diskon yang Barnaby temukan di koran lokal).
+
+Saat itulah Barnaby melihatnya. Jejak kaki. Kecil, bercabang lima, dan sangat berminyak. Jejak itu ada di mana-mana: di penutup mesin, di aki, bahkan ada satu jejak sempurna di atas tutup radiator yang masih hangat. "Ini pasti ulah Pak Prawoto," desis Barnaby. Pak Prawoto, tetangganya yang pensiunan guru fisika, memiliki hobi aneh mengoleksi tutup botol dan kecenderungan untuk 'meminjam' alat tanpa bertanya. Mungkin dia mencoba menyabotase Bessie sebagai balas dendam karena Barnaby tidak sengaja memotong bunga mawarnya dengan mesin pemotong rumput bulan lalu. Tapi jejak kaki ini terlalu kecil untuk Pak Prawoto, kecuali dia baru saja menjalani operasi pengecilan kaki yang sangat spesifik.
+
+## Invasi Para Pencinta Viskositas
+
+Hari-hari berikutnya, masalah oli Bessie semakin parah. Setiap pagi, level oli berkurang, dan jejak kaki berminyak itu semakin banyak, seperti wabah cacar otomotif. Barnaby mencoba berbagai teori. Mungkin kebocoran? Tapi tidak ada genangan oli di bawah mobil. Mungkin mesinnya meminum oli seperti seorang pelaut minum rum? Tapi asapnya tidak seburuk itu. Mungkin... mungkin ini adalah fenomena kuantum aneh yang melibatkan partikel oli yang secara spontan berpindah ke dimensi lain? Teori terakhir ini terdengar paling masuk akal bagi Barnaby setelah membaca artikel sains populer yang terlalu disederhanakan.
+
+Kebenaran, seperti sering terjadi, jauh lebih absurd dan melibatkan lebih banyak hewan pengerat daripada yang diperkirakan Barnaby.
+
+Suatu sore, ketika sedang mengintai dari balik tirai ruang tamu dengan teropong yang dipinjamnya (kali ini benar-benar dipinjam, dengan izin) dari Pak Prawoto, Barnaby menyaksikan pemandangan yang membuat bulu kuduknya berdiri (meskipun sebagian besar sudah rontok dari jubah mandinya). Sekawanan tupai—bukan satu atau dua, tapi setidaknya selusin—turun dari pohon ek besar di halaman belakang. Mereka bergerak dengan efisiensi militeristik yang aneh, dipimpin oleh seekor tupai yang tampak lebih besar dan lebih berminyak dari yang lain. Tupai pemimpin ini, yang kemudian secara mental Barnaby juluki "Jenderal Gigit", membawa sesuatu yang tampak seperti miniatur kunci pas di mulutnya (yang setelah diamati lebih dekat ternyata adalah ranting berbentuk aneh).
+
+Kawanan itu berbaris menuju Bessie. Dengan kelincahan yang menakjubkan, mereka memanjat ban, melompat ke bemper, dan menghilang di bawah kap mesin. Beberapa saat kemudian, mereka muncul kembali, masing-masing membawa setetes kecil oli ViscoLubriMAX 5000 di kumis atau cakarnya, seperti para penambang emas mini yang baru saja menemukan urat nadi berharga. Mereka kemudian berlari kembali ke pohon ek, meninggalkan jejak berminyak lainnya sebagai kartu nama.
+
+Barnaby ternganga. Tupai? Mencuri oli mesin? Untuk apa? Apakah mereka sedang membangun semacam mesin perang tupai bertenaga oli? Atau mungkin mereka hanya menghargai kualitas pelumasan superior dari ViscoLubriMAX 5000 untuk kegiatan tupai sehari-hari mereka, seperti meluncur di kabel listrik atau membuka kacang kenari yang sangat keras?
+
+## Perang Oli dan Diplomasi Antar Spesies yang Gagal
+
+Barnaby memutuskan untuk mengambil tindakan. Strategi pertamanya adalah memasang jebakan tikus berukuran industri di sekitar Bessie. Hasilnya: dia berhasil menangkap topi fedora Pak Prawoto yang tertiup angin dan seekor kucing tetangga yang sangat bingung. Para tupai, tampaknya, menganggap jebakan itu sebagai instalasi seni modern yang menarik.
+
+Strategi kedua melibatkan penyemprotan area mesin dengan parfum istrinya yang paling menyengat, "Eau de Pusing Tujuh Keliling". Hasilnya: para tupai tampak menikmati aroma baru itu, bahkan terlihat membersihkan diri dengan lebih antusias setelah kunjungan berminyak mereka. Jenderal Gigit bahkan terlihat menggosokkan sedikit parfum ke bulu dadanya dengan gaya flamboyan.
+
+Strategi ketiga, dan yang paling putus asa, adalah mengganti oli Bessie dengan merek generik termurah yang bisa dia temukan, yang bernama "Lube-O-Matic: Mungkin Berfungsi". Barnaby berharap kualitas oli yang inferior akan membuat para tupai kehilangan minat.
+
+Keesokan paginya, Barnaby menemukan pemandangan yang lebih aneh lagi. Di atas kap mesin Bessie, para tupai telah berkumpul. Mereka tidak sedang mencuri oli. Mereka sedang... berdemonstrasi. Mereka berbaris dalam formasi rapi, beberapa di antaranya membawa spanduk kecil yang terbuat dari daun maple. Di atas spanduk-spanduk itu, tertulis pesan-pesan yang dibuat dengan hati-hati menggunakan getah pinus: "KEMBALIKAN VISCO 5000!", "LUBE-O-MATIC ITU SAMPAH!", dan yang paling mengganggu, "KAMI TAHU DI MANA ANDA MENYIMPAN KACANG ALMOND!". Jenderal Gigit berdiri di tengah, memberikan pidato yang berapi-api dalam serangkaian decitan dan kertakan gigi yang terdengar sangat mengancam.
+
+Barnaby mundur perlahan ke dalam rumah, mengunci pintu, dan mulai mempertimbangkan kembali seluruh pandangannya tentang dunia. Mungkin Pak Prawoto tidak seaneh itu. Mungkin oli mesin benar-benar memiliki kualitas mistis yang hanya dipahami oleh hewan pengerat. Atau mungkin, hanya mungkin, dia perlu mulai membeli oli mesin dalam jumlah besar dan mempertimbangkan untuk membuka pompa bensin khusus tupai. Dunia jelas lebih aneh—dan lebih licin—daripada yang pernah ia bayangkan. Dia melirik kaleng Lube-O-Matic yang tersisa di meja dapur. Mungkin dia bisa mencampurnya dengan selai kacang sebagai tawaran damai? Ini akan menjadi negosiasi yang sulit.
+
+---
+**Illustration:** "A comical scene featuring a rusty, cream-colored vintage sedan parked in a suburban driveway. A dozen squirrels, led by a larger, oil-stained squirrel wearing a tiny makeshift general's hat made of leaves, are staging a protest on the car's hood. They hold tiny leaf-banners with crudely written slogans like 'WE WANT VISCOLUBRIMAX!' and 'LUBE-O-MATIC IS NUTS! (AND NOT THE GOOD KIND)'. One squirrel is angrily shaking a tiny fist (paw). In the background, a bewildered man in a tattered bathrobe peeks out from behind a window curtain, holding binoculars. The overall style should be whimsical and slightly absurd, reminiscent of a humorous cartoon."

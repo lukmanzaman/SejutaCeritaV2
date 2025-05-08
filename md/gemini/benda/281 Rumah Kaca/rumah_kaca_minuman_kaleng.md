@@ -1,0 +1,46 @@
+# Pertumbuhan Tak Terduga di Lorong Belakang
+
+## Sebuah Oase Pribadi dan Minuman yang Dipertanyakan
+
+Barnaby Buttercup, seorang pria yang mendekati usia di mana punggungnya lebih sering berbunyi daripada bel pintu rumahnya, memiliki satu kebanggaan dan satu obsesi yang saling terkait: rumah kaca kecilnya yang reyot dan koleksi minuman kalengnya yang mengkhawatirkan. Rumah kaca itu sendiri bukanlah keajaiban arsitektur; lebih mirip upaya setengah hati untuk menahan sejumlah besar kaca dalam formasi yang kurang lebih persegi panjang, terletak canggung di ujung taman belakangnya yang sama-sama tidak mengesankan. Di dalamnya, berjejer tanaman yang tampak bosan, seolah-olah mereka lebih suka berada di tempat lain, mungkin di iklan pupuk atau setidaknya di pot yang lebih bagus.
+
+Obsesi kedua Barnaby, minuman kaleng, bahkan lebih membingungkan. Bukan minuman soda biasa yang bisa Anda temukan di supermarket mana pun. Oh, tidak. Barnaby adalah seorang kolektor, seorang *connoisseur*, dari varian rasa minuman berkarbonasi yang paling aneh, paling tidak laku, dan paling mungkin ditarik dari peredaran karena alasan kesehatan masyarakat. Rak-rak di gudangnya dipenuhi kaleng-kaleng berdebu dengan label seperti "Es Krim Rasa Acar Bawang", "Limun Hati Ayam", dan favorit pribadinya (meskipun dia tidak pernah berani mencicipinya), "Kejutan Laut Dalam Rasa Gurita Asap". Sebagian besar koleksinya sudah melewati tanggal kedaluwarsa beberapa dekade lalu, menjadikannya lebih sebagai artefak arkeologi daripada penyegar dahaga.
+
+## Insiden Penyiraman yang Berkilauan
+
+Suatu Selasa sore yang sangat biasa, saat Barnaby sedang melakukan ritual menyiram tanamannya yang membosankan, sebuah tragedi kecil terjadi. Atau mungkin, sebuah keajaiban kecil, tergantung pada siapa Anda bertanya (dan seberapa banyak minuman kedaluwarsa yang telah mereka konsumsi). Saat meraih kaleng penyiramnya, sikunya tanpa sengaja menyenggol sebuah kaleng minuman dari rak terdekat. Kaleng itu, sebuah spesimen langka berlabel "Udang Pedas Berkilau" dengan tanggal produksi yang samar-samar terlihat dari akhir abad lalu, jatuh dengan bunyi *plink* yang menyedihkan ke dalam ember air.
+
+Tanpa pikir panjang, dan mungkin sedikit terganggu oleh suara dengungan aneh yang sepertinya berasal dari lemari esnya (atau mungkin telinganya sendiri, sulit dibedakan akhir-akhir ini), Barnaby melanjutkan menyiram tanamannya. Termasuk kaktus kesayangannya, spesimen *Opuntia* yang gempal dan berduri yang entah mengapa ia beri nama Percival. Baru setelah beberapa jam Barnaby menyadari ada yang tidak beres. Percival, kaktus yang biasanya pendiam dan tidak banyak menuntut, tampak... berbeda. Ada semacam cahaya redup, kehijauan, yang memancar darinya. Dan jika Barnaby tidak salah dengar (yang sering terjadi), Percival mengeluarkan suara dengungan lembut, seperti kumbang yang sangat sopan mencoba menarik perhatian.
+
+"Aneh," gumam Barnaby, mendekatkan telinganya ke duri Percival, tindakan yang segera ia sesali. "Kau baik-baik saja, sobat tua?"
+
+Percival, tentu saja, tidak menjawab. Tapi dengungan itu tampak sedikit lebih keras. Atau mungkin itu hanya suara lalu lintas di kejauhan. Atau tinnitus Barnaby. Sulit untuk memastikannya.
+
+## Investigasi Amatir dan Kecurigaan Tetangga
+
+Didorong oleh rasa ingin tahu (dan mungkin sedikit kebosanan), Barnaby memulai penyelidikan. Dia mengeluarkan buku-buku botani tua yang berbau apak dan menjelajahi sudut-sudut tergelap internet, mencari forum dengan judul seperti "Tanaman Saya Berpikir Dia Radio" atau "Fenomena Fotosintesis Paranormal". Hasilnya tidak banyak membantu, sebagian besar berisi teori konspirasi tentang pemerintah yang mengendalikan pikiran melalui pupuk dan resep untuk membuat topi dari aluminium foil untuk melindungi bunga mawar Anda.
+
+Sementara itu, tetangga sebelah Barnaby, seorang wanita bernama Doris Grimshaw yang memiliki keingintahuan setajam paruh burung pelatuk dan waktu luang yang tampaknya tak terbatas, mulai memperhatikan aktivitas aneh di rumah kaca sebelah. Cahaya hijau redup di malam hari dan Barnaby yang sering terlihat berbicara sendiri (atau mungkin pada kaktusnya) sudah cukup untuk memicu imajinasinya yang terlalu aktif. Segera, desas-desus mulai beredar di lingkungan itu bahwa Barnaby sedang menumbuhkan semacam sayuran alien atau, lebih buruk lagi, mencoba berkomunikasi dengan dimensi lain menggunakan sukulen.
+
+Barnaby, tidak menyadari reputasi barunya sebagai ahli hortikultura intergalaksi, memutuskan untuk melakukan eksperimen lebih lanjut. Jika "Udang Pedas Berkilau" bisa membuat Percival berdengung, apa yang bisa dilakukan oleh "Limun Hati Ayam"? Hasilnya mengecewakan. Bunga Begonia yang disiram dengan minuman itu hanya layu sedikit lebih cepat dari biasanya. Eksperimen dengan "Es Krim Rasa Acar Bawang" pada tanaman pakis menghasilkan bau yang sangat tidak enak yang bertahan selama tiga hari dan membuat kucing tetangga menolak mendekati taman Barnaby.
+
+Tepat ketika Barnaby hampir menyerah pada karir barunya sebagai ilmuwan gila tanaman, seorang pria muncul di depan pintunya. Dia mengenakan setelan jas yang terlalu rapi untuk cuaca saat itu, senyum yang terlalu lebar, dan membawa sebuah koper yang tampak mencurigakan. "Tuan Buttercup?" sapanya dengan suara halus seperti beludru yang sudah lama tidak dicuci. "Nama saya Algernon Fumble, dari Korporasi Minuman Segar Jaya Abadi. Kami dengar Anda mungkin memiliki salah satu produk... *vintage* kami?"
+
+## Kebenaran yang Kurang Mengkilap
+
+Algernon Fumble, ternyata, adalah perwakilan dari perusahaan yang dulunya memproduksi "Udang Pedas Berkilau". Dan dia tidak tertarik pada kaktus Barnaby yang bercahaya atau bunga Begonia yang berbau aneh. Dia tertarik pada kaleng minuman itu sendiri. Ternyata, resep asli "Udang Pedas Berkilau" secara tidak sengaja mengandung sejumlah kecil isotop eksperimental yang sangat tidak stabil, yang seharusnya meluruh menjadi tidak berbahaya dalam beberapa jam. Namun, karena kombinasi ajaib dari pengawet tingkat industri dan keberuntungan (atau kesialan) murni, isotop dalam kaleng spesifik milik Barnaby tetap aktif.
+
+Isotop itu tidak benar-benar membuat tanaman bercahaya atau berdengung. Efeknya jauh lebih halus: ia memancarkan radiasi tingkat rendah yang, jika terpapar dalam waktu lama di ruang tertutup seperti rumah kaca, dapat menyebabkan halusinasi auditori dan visual ringan pada manusia. Dengungan Percival, cahaya hijaunya – semua itu ada di kepala Barnaby, produk sampingan dari terlalu banyak menghabiskan waktu di dekat kaleng minuman terkutuk itu. Korporasi Minuman Segar Jaya Abadi (yang nama aslinya jauh lebih tidak menarik dan melibatkan lebih banyak akronim) sangat ingin mendapatkan kembali kaleng itu sebelum regulator atau media mencium baunya. Mereka mengira Barnaby tahu rahasia mereka dan sedang mencoba melakukan semacam pemerasan botani.
+
+Pembicaraan antara Barnaby yang bingung dan Algernon yang semakin panik dengan cepat meningkat menjadi adegan komedi slapstick. Doris Grimshaw, yang mencoba menguping dari balik pagar, kehilangan keseimbangan dan menjatuhkan tumpukan pot terakota dengan bunyi dentuman keras. Dalam kekacauan berikutnya, Barnaby, yang masih setengah yakin kaktusnya adalah semacam mercusuar alien, secara naluriah meraih kaleng "Udang Pedas Berkilau" yang kini kosong (isinya sudah lama menguap atau meresap ke dalam tanah) dan melemparkannya ke arah suara keributan.
+
+Kaleng itu terbang melintasi taman, melewati kepala Doris yang terkejut, dan dengan akurasi yang mustahil, mendarat tepat di dalam bak truk sampah yang kebetulan lewat di jalanan, yang kemudian melaju pergi, membawa serta satu-satunya bukti fisik dari insiden isotop tersebut.
+
+## Kembali ke Normalitas yang Absurd
+
+Algernon Fumble, melihat harapannya menghilang di kejauhan bersama sampah daur ulang kota, hanya bisa tergagap sebelum buru-buru pergi, meninggalkan Barnaby sendirian di tamannya yang berantakan.
+
+Hari-hari berikutnya, secara ajaib, Percival berhenti "berdengung" dan "bercahaya". Barnaby menganggapnya sebagai fase pertumbuhan yang aneh. Doris tetap yakin tetangganya menyembunyikan sesuatu yang luar biasa, mungkin pesawat ruang angkasa mini di bawah petak bunga marigoldnya. Barnaby, tidak belajar apa pun dari pengalamannya, membuka kaleng "Kejutan Laut Dalam Rasa Gurita Asap" yang sama-sama kedaluwarsa, menuangkannya sedikit ke pot Anggrek bulan, dan menunggu dengan penuh harap. Di suatu tempat di pusat daur ulang kota, sebuah kaleng minuman tua sedikit berdenyut sebelum dihancurkan menjadi kubus logam yang tidak berbahaya. Semuanya kembali normal, atau setidaknya, senormal mungkin di dunia Barnaby Buttercup.
+
+---
+**Illustration:** "A bewildered middle-aged man, Barnaby Buttercup, standing in a ramshackle greenhouse, peering closely at a perfectly normal-looking cactus (Percival). Around him, other plants look slightly droopy. Through the greenhouse window, a vintage, brightly labeled soda can ('Sparkling Spicy Shrimp') is seen arcing through the air towards a passing garbage truck, while a nosy neighbor, Doris Grimshaw, peeks over the fence with binoculars, looking astonished. The overall style is quirky and cartoonish, emphasizing the absurdity."

@@ -1,0 +1,78 @@
+# Kilau Receh di Pipi Kanan Semesta
+
+Di Kota Rimbun Angin, sebuah fenomena tak terduga mengguncang sendi-sendi kewarasan warganya. Bukan invasi alien berbentuk tapai singkong atau wabah cegukan massal yang hanya bisa disembuhkan dengan menatap foto politisi cemberut, melainkan sebuah tren kecantikan yang melibatkan dua hal paling tidak glamor: masker wajah dan uang receh. Ya, Anda tidak salah baca. Kombinasi ajaib ini dipercaya membawa bukan hanya kulit sehalus pantat bayi capung, tapi juga keberuntungan finansial temporer yang cukup untuk membayar cicilan panci atau setidaknya membeli kerupuk udang kualitas ekspor.
+
+## ## Wabah Koin di Kota Rimbun Angin
+
+Semuanya bermula dari sebuah kesalahpahaman kolosal di kedai kopi legendaris "Ngopi Sambil Mikir Keras", milik Pak Slamet yang jenggotnya selalu tampak menyimpan remah-remah roti dari sarapan tiga hari lalu. Seorang pelanggan, sebut saja namanya Budi Kutilang (meski tak ada hubungan famili dengan burung kutilang, ia hanya suka bersiul fals), secara tidak sengaja menumpahkan secangkir kopi luwak imitasi ke sekantong koin Rp 500,- bergambar melati miliknya. Panik, ia mengelap wajahnya dengan koin-koin basah tersebut. Anehnya, keesokan harinya, Budi mengklaim menemukan uang Rp 10.000,- terselip di kantong celana yang sudah tidak ia pakai selama enam bulan. Kabar ini menyebar lebih cepat dari gosip tetangga tentang siapa yang diam-diam memelihara kecoa albino.
+
+Kota Rimbun Angin, yang secara geografis terletak di antara lembah antah berantah dan perbukitan "Yah Lumayan Tinggi Lah", memang punya sejarah panjang dengan tren-tren absurd. Pernah suatu masa warganya keranjingan mengoleksi tutup botol limun yang katanya bisa ditukar dengan perjalanan ke bulan (spoiler: tidak bisa). Kali lain, mereka serempak menanam pohon pepaya terbalik karena percaya itu akan meningkatkan sinyal Wi-Fi. Jadi, ide mengoleskan koin ke wajah demi keberuntungan dan kulit mulus terasa... masuk akal, dalam standar Rimbun Angin.
+
+Dalam sekejap, permintaan akan uang receh meroket. Bank-bank lokal kewalahan. Tukang parkir mendadak jadi profesi paling bergengsi. Anak-anak kecil yang biasanya merengek minta mainan, kini merengek minta sekarung koin seratusan. Tentu saja, tidak sembarang koin bisa digunakan. Rumor berkembang liar, menciptakan mitologi urban yang rumit seputar jenis koin, tahun pembuatan, tingkat kebulatan, bahkan aroma khas logamnya. Koin Rp 100,- tebal tahun 1978 konon bagus untuk mengatasi jerawat batu dan menarik rezeki nomplok berupa diskon belanja online. Koin Rp 50,- gambar komodo (yang sudah langka) dipercaya bisa mengencangkan kulit sekaligus membuat bos lebih murah hati saat appraisal tahunan. Yang paling dicari adalah Koin Gerhana Parsial 1983, koin Rp 500,- berwarna keemasan yang dicetak dalam jumlah terbatas saat terjadi gerhana matahari sebagian; koin ini dianggap sebagai *holy grail*—bisa mencerahkan wajah, dompet, dan masa depan sekaligus.
+
+## ## Pak Blontang dan Misi Koin Suci
+
+Di antara para penganut aliran kepercayaan baru ini, yang paling militan adalah Pak Blontang. Pensiunan tukang pos ini, yang menghabiskan masa tuanya dengan mengamati pola terbang lalat buah dan menulis puisi tentang kesepian gagang pintu, menemukan tujuan hidup baru dalam perburuan koin. Bukan sembarang koin, tapi Koin Gerhana Parsial 1983 yang legendaris itu.
+
+"Ini bukan sekadar logam, Nak," jelas Pak Blontang pada seekor kucing liar yang kebetulan lewat di depan teras rumahnya. "Ini adalah artefak kosmik! Ditempa saat bayangan bulan menyentuh bumi, menyerap energi keberuntungan yang... yah, yang parsial, tapi lumayan!"
+
+Setiap pagi, Pak Blontang memulai ritualnya. Ia mengenakan topi fedora warisan kakeknya (yang konon pernah dipakai saat bertemu dengan sosok misterius penjual jamu kuat di stasiun kereta api), membawa kaca pembesar antik, dan sekarung penuh kesabaran. Ia mengunjungi pasar loak, toko kelontong, bahkan mengais-ngais di bawah mesin minuman otomatis, mencari koin keramat itu. Koleksinya sudah mencakup koin dari era Hindia Belanda hingga koin edisi khusus peringatan lomba makan kerupuk tingkat RT, tapi Koin Gerhana Parsial 1983 itu tetap elusif.
+
+Detail pencariannya sungguh absurd. Pak Blontang percaya bahwa koin yang ideal harus memiliki patina (lapisan kehijauan akibat oksidasi) yang merata, tidak boleh ada goresan di bagian gambar Candi Borobudur-nya (ia menganggap goresan sebagai 'luka' yang mengurangi energi keberuntungan), dan jika dijatuhkan ke lantai keramik dari ketinggian tepat 77 cm, bunyinya harus menghasilkan nada 'Do' setengah kres. Ia bahkan mengembangkan teori rumit tentang bagaimana posisi koin saat ditemukan (gambar atas atau angka atas) mempengaruhi jenis keberuntungan yang didapat. Menemukan dengan sisi angka di atas, misalnya, konon lebih berkhasiat untuk urusan percintaan (meskipun Pak Blontang sendiri sudah menduda selama dua dekade dan target percintaannya hanyalah agar tagihan listrik bulan depan tidak terlalu mahal).
+
+Rumahnya kini lebih mirip museum numismatik gagal daripada tempat tinggal. Toples-toples bekas selai penuh koin berjejer rapi, masing-masing diberi label tulisan tangan yang gemetar: "Rp 100 Thn '78 Agak Penyok Sedikit", "Rp 50 Komodo Kurang Gigit", "Rp 1000 Kelapa Sawit Terlalu Berkilau (Mencurigakan)". Dan di tengah ruangan, sebuah altar kecil dengan tempat kosong bertuliskan "Koin Gerhana Parsial 1983 - SEGERA HADIR!".
+
+## ## Ibu Suminah dan Industri Kecantikan Berbasis Kembalian
+
+Sementara Pak Blontang fokus pada pencarian spiritual (dan numismatik), Ibu Suminah melihat peluang bisnis. Pemilik warung "Sedia Segala Macam Kecuali Kesabaran" ini dikenal sebagai sosok pragmatis yang bisa menjual es batu kepada orang Eskimo jika diberi komisi yang cukup. Melihat demam koin melanda kota, ia segera bertindak.
+
+"Masker Koin Keberuntungan Instan Cap Jempol Bu Sum!" demikian bunyi papan reklame tulisan tangan yang dipajang di depan warungnya. Produknya adalah sebuah pasta berwarna abu-abu kecoklatan mencurigakan yang dikemas dalam plastik es mambo. Harganya bervariasi, tergantung 'tingkat keberuntungan' yang dijanjikan.
+
+"Yang ini paket 'Hoki Ringan'," jelas Ibu Suminah kepada seorang pelanggan yang tampak ragu. "Cuma pakai koin cepek biasa sama tumbukan daun sirih kemarin sore. Cukup buat nemu uang parkir di saku jaket."
+
+"Kalau yang ini," lanjutnya sambil menunjuk kemasan yang lebih besar dan warnanya lebih gelap, "paket 'Rezeki Nomplok Skala Menengah'. Ini pakai koin gopek melati pilihan, dicampur sama lendir bekicot impor dari Ciamis dan sedikit parutan jahe biar ada sensasi hangat-hangat gimana gitu. Dijamin, minimal dapat transferan nyasar dari orang tak dikenal!"
+
+Tentu saja, Ibu Suminah tidak benar-benar menggunakan koin asli dalam jumlah banyak. Itu tidak efisien secara ekonomi. Ia punya metode sendiri. Konon, ia hanya menggunakan satu atau dua koin sebagai 'biang', lalu mencampurnya dengan adonan tepung tapioka, abu gosok, sedikit cat tembok sisa renovasi, dan (ini bagian paling rahasia) air rendaman kaos kaki suaminya yang belum dicuci seminggu (katanya untuk menambah 'aroma keberuntungan otentik').
+
+Anehnya, bisnis Ibu Suminah berkembang pesat. Orang-orang rela antre berjam-jam demi mendapatkan masker abal-abalnya. Beberapa bahkan melaporkan 'hasil'. Ada yang tiba-tiba dapat arisan RT, ada yang menang lomba gaple tingkat RW, ada juga yang sekadar merasa lebih percaya diri karena wajahnya tertutup lapisan pasta abu-abu yang baunya seperti campuran logam dan kesedihan. Placebo, atau memang ada kekuatan misterius dalam air rendaman kaos kaki? Siapa yang tahu. Yang jelas, pundi-pundi Ibu Suminah semakin gemuk, nyaris seberat sekarung koin Rp 1000,-. Ia bahkan mulai berpikir untuk membuka cabang di kecamatan sebelah, dengan varian baru: "Masker Koin Edisi Spesial Aroma Durian Montong".
+
+## ## Raden Mas Penjol dan Ritual Nglirip Koin
+
+Di tengah hiruk-pikuk perburuan koin dan bisnis masker instan, muncul sosok ketiga yang menambah kerumitan situasi: Raden Mas Penjol Sastrowardagelan VII (gelar VII ditambahkan sendiri agar terdengar lebih ningrat). Beliau adalah seorang bangsawan lokal minor yang kastilnya lebih mirip rumah tipe 36 dengan tambahan menara dari bambu di pojok halaman. Raden Mas Penjol mengklaim bahwa keluarganya adalah penjaga resep asli masker koin keberuntungan, sebuah tradisi yang diturunkan dari leluhurnya yang konon pernah menjadi bendahara tidak resmi Kerajaan Majapahit cabang Rimbun Angin.
+
+"Resep kami otentik!" serunya dalam sebuah konferensi pers dadakan yang hanya dihadiri oleh dua wartawan magang dari koran lokal "Suara Rimbun" dan seekor ayam jago. "Bukan sembarang koin! Harus koin yang telah direndam dalam embun pagi yang menetes dari daun pakis filosofis, di malam bulan purnama saat rasi bintang Waluku sejajar dengan antena TV tetangga!"
+
+Raden Mas Penjol mulai menawarkan 'sesi perawatan eksklusif' di 'paviliun kecantikan'-nya (baca: garasi rumah). Ritualnya melibatkan musik gamelan yang diputar dari kaset rusak, pembacaan mantra dalam bahasa Jawa kuno campur aduk dengan lirik lagu dangdut koplo, dan aplikasi masker menggunakan kuas kaligrafi yang bulunya terbuat dari kumis marmut peliharaannya.
+
+Maskernya sendiri, menurut klaimnya, menggunakan campuran koin-koin perak kuno (yang sebenarnya adalah koin mainan dari plastik yang dicat ulang) dan bahan-bahan eksotis seperti "ekstrak awan cumulus" (air biasa), "serbuk cahaya bintang jatuh" (glitter murah), dan "air mata kebahagiaan unicorn" (air dicampur sedikit pewarna makanan biru).
+
+Meskipun kedengarannya sangat tidak masuk akal, beberapa warga kelas atas Rimbun Angin yang putus asa (atau sekadar ingin pamer status) rela membayar mahal untuk ritual Raden Mas Penjol. Hasilnya? Tidak ada yang benar-benar jadi kaya mendadak, tapi setidaknya mereka punya cerita aneh untuk dibagikan di arisan sosialita sambil menikmati kue lapis legit tujuh belas warna. Raden Mas Penjol sendiri tampaknya lebih menikmati prosesi ritualnya daripada hasilnya, seringkali ia terlihat lebih fokus menyempurnakan gerakan tariannya saat mengaduk masker daripada memastikan 'keberuntungan' kliennya.
+
+## ## Puncak Kegilaan: Festival Koin Gemerlap
+
+Kegilaan ini mencapai puncaknya saat pemerintah kota, yang awalnya bingung tapi kemudian melihat potensi wisata, memutuskan untuk menggelar "Festival Koin Gemerlap Rimbun Angin". Acara ini dijanjikan akan menampilkan pameran koin langka (kebanyakan pinjaman dari koleksi pribadi Pak Blontang), lomba membuat masker koin paling kreatif (dimenangkan oleh Ibu Suminah dengan kreasi "Masker Koin Bentuk Wajah Bapak Bupati"), dan sebagai acara utama: "Lelang Amal Koin Legendaris".
+
+Rumor beredar bahwa sebuah Koin Gerhana Parsial 1983 asli akan dilelang. Kota Rimbun Angin gempar. Pak Blontang nyaris pingsan karena antisipasi. Ibu Suminah sudah menghitung potensi keuntungan jika ia bisa mendapatkan koin itu untuk 'biang' masker edisi super premiumnya. Raden Mas Penjol menyiapkan pidato panjang tentang signifikansi historis koin tersebut bagi trah Sastrowardagelan.
+
+Hari H festival tiba. Lapangan kota penuh sesak. Udara dipenuhi aroma logam, keringat, dan harapan sia-sia. Lelang dimulai. Suasana tegang. Juru lelang, Pak Lurah sendiri (yang diam-diam juga mengolesi pipinya dengan masker koin buatan istrinya), membuka penawaran. Harga meroket gila-gilaan. Pak Blontang, dengan mata berkaca-kaca, menawar menggunakan seluruh uang pensiunnya. Ibu Suminah menawar dengan menjanjikan pasokan masker gratis seumur hidup untuk Pak Lurah. Raden Mas Penjol mencoba menukar koin itu dengan 'tanah leluhur' (sepetak kebun singkong di belakang rumahnya).
+
+Akhirnya, koin itu jatuh ke tangan seorang kolektor misterius dari luar kota yang menawar dengan harga fantastis, cukup untuk membeli pabrik kerupuk skala menengah. Pak Blontang patah hati. Ibu Suminah mendengus kesal. Raden Mas Penjol mengumumkan bahwa koin itu 'palsu' dan 'tidak memiliki energi kosmik yang benar'.
+
+Namun, ada plot twist. Saat sang kolektor menerima koin itu dan memeriksanya di bawah lampu sorot, ia tertawa terbahak-bahak. "Ini?" katanya, "Ini bukan Koin Gerhana Parsial 1983. Ini koin mainan dari mesin ding-dong tahun 90-an!"
+
+Ternyata, panitia festival salah mengambil koin. Koin yang dilelang adalah koin arkade murahan yang entah bagaimana bisa masuk ke kotak 'koin langka'. Koin Gerhana Parsial 1983 yang asli? Ternyata sejak awal sudah ada di tangan Pak Blontang. Ia menemukannya seminggu sebelumnya, terjepit di antara tumpukan koran bekas, tapi karena patinanya tidak merata dan bunyinya saat dijatuhkan lebih mirip nada 'Re' daripada 'Do' setengah kres, ia menganggapnya 'tidak layak' dan menyimpannya di toples "Koin Cacat Produksi". Ironi memang terkadang lebih gemerlap dari koin emas.
+
+## ## Pasca-Euforia: Kembali ke Kewarasan (Versi Rimbun Angin)
+
+Insiden lelang gagal itu menjadi antiklimaks yang menyadarkan warga Kota Rimbun Angin. Perlahan tapi pasti, demam masker koin mulai mereda. Orang-orang menyadari bahwa keberuntungan tidak datang dari olesan logam di wajah, melainkan (mungkin) dari kerja keras, kesempatan, atau sekadar tidak sengaja menemukan uang di celana lama.
+
+Pak Blontang, setelah mengetahui koin keramatnya ternyata sudah lama ia miliki (dan ia abaikan), mengalami pencerahan singkat. Ia memutuskan bahwa kebahagiaan sejati bukanlah memiliki Koin Gerhana Parsial 1983, melainkan proses pencariannya itu sendiri. Ia lalu beralih hobi baru: mengoleksi tutup galon air mineral dengan bentuk unik.
+
+Ibu Suminah, dengan cerdik, mengubah lini bisnisnya. Ia kini menjual "Masker Lumpur Sawah Organik" yang katanya bisa membuat kulit selembut adonan cilok, dengan bonus aroma terapi tanah basah setelah hujan. Bisnisnya tetap laris.
+
+Raden Mas Penjol kembali ke rutinitasnya, sesekali masih mengadakan ritual aneh, tapi kini lebih fokus pada 'penyelarasan cakra melalui tarian Poco-Poco'.
+
+Kota Rimbun Angin kembali tenang, meski definisi tenang di sini mungkin sedikit berbeda. Uang receh kembali ke fungsi asalnya: untuk membayar parkir, kembalian belanja, atau sesekali dilempar ke kotak amal. Wajah-wajah warga mungkin tidak seberkilau sebelumnya, tapi setidaknya mereka tidak lagi beraroma seperti brankas bank yang lembap. Tren masker koin menjadi satu lagi babak absurd dalam sejarah kota itu, sebuah cerita yang akan dikenang sambil tertawa (atau meringis) di kedai kopi Pak Slamet, mungkin sambil tidak sengaja menumpahkan kopi lagi ke sekantong koin. Siapa tahu tren apa lagi yang akan muncul berikutnya? Di Rimbun Angin, segalanya mungkin terjadi. Mungkin besok lusa, mereka akan keranjingan memakai kaus kaki belang sebagai penangkal masuk angin. Kita tunggu saja.
+
+---
+**Illustration:** "A chaotic scene in front of Ibu Suminah's small Indonesian warung ('Sedia Segala Macam Kecuali Kesabaran'). Ibu Suminah, a shrewd middle-aged woman, stands behind a counter piled high with crude, greyish paste masks packaged in clear plastic bags ('Masker Koin Cap Jempol'). Customers eagerly queue, some already applying the dubious mask, leaving coin-shaped grey smudges on their faces. In the background, Pak Blontang, wearing a fedora and peering through a magnifying glass, meticulously examines a small coin amidst the crowd, oblivious to the absurdity around him. Funny details: a chicken pecking at spilled mask paste, a hand-painted sign promising 'Instant Luck (Results May Vary)', Raden Mas Penjol striking a dramatic pose nearby, ignored by everyone."

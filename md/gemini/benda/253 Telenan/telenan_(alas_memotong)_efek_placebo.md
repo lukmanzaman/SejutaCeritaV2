@@ -1,0 +1,58 @@
+# Telenan Ajaib yang Menyembuhkan Segalanya Mungkin
+
+## Awal Mula Sebuah Keajaiban Dapur yang Meragukan
+
+Semua bermula, seperti kebanyakan hal penting dalam sejarah peradaban manusia (seperti penemuan roti panggang atau keputusan membangun jalan tol tepat di sebelah pemukiman padat), karena sebuah kelupaan sederhana. Barnaby Kliwon, seorang pria yang usianya berada di titik manis antara "masih cukup kuat mengangkat galon air" dan "mulai sering lupa di mana menaruh kunci padahal sedang dipegangnya", baru saja selesai memperbaiki bangku taman di Alun-Alun Kota Kecil Entah-Dimana. Sebagai pemberat sementara agar lem kayunya merekat sempurna, ia menggunakan sebuah telenan kayu jati tua kesayangannya. Telenan itu sudah menemaninya lebih lama dari dua pernikahannya dan seekor kura-kura peliharaannya yang kabur tiga tahun lalu (Barnaby curiga kura-kura itu bosan dengan kecepatan hidupnya).
+
+Selesai bekerja, dengan pikiran sudah melayang pada secangkir kopi tubruk dan acara kuis televisi sore hari yang hadiah utamanya adalah satu set panci anti-lengket (sebuah ironi yang luput dari perhatian Barnaby), ia membereskan peralatannya. Kecuali, tentu saja, telenan itu. Benda pipih berwarna cokelat kusam itu tertinggal begitu saja di bawah bangku taman yang baru diperbaiki, memancarkan aura... yah, aura kayu tua yang sering kena bawang.
+
+Tak lama kemudian, melintaslah Bu Parmi, seorang wanita paruh baya yang langkahnya terbebani oleh dua hal: tas belanjaan berisi diskon sayur mayur dan sakit pinggang kronis yang menurut dokter disebabkan oleh "terlalu banyak membungkuk saat menawar harga". Saat itulah takdir, atau mungkin hanya kecerobohan tata ruang kota, mempertemukan tumit sepatu Bu Parmi dengan sudut telenan Barnaby.
+
+Alih-alih terjatuh dan menambah daftar keluhannya, Bu Parmi justru melakukan gerakan menghindar akrobatik yang tak terduga, mirip penari balet yang dikejar lebah. Ia mendarat dengan selamat, meski sedikit terengah. Anehnya, saat ia menegakkan badan, rasa nyeri di pinggangnya yang sudah seperti teman akrab selama bertahun-tahun, lenyap. Hilang begitu saja. Seperti janji politisi setelah pemilu.
+
+"Wah," gumam Bu Parmi, sambil memutar-mutar pinggangnya dengan keheranan. "Kok enak?" Matanya tertuju pada telenan di bawah bangku. "Pasti gara-gara benda ini!" Kesimpulan itu ditarik dengan kecepatan logika yang biasanya hanya dimiliki oleh orang yang baru saja memenangkan undian atau menghindari bencana. Ia menyentuh telenan itu dengan hati-hati, seolah sedang menyentuh artefak kuno. Rasanya hangat. Atau mungkin itu hanya suhu udara sore hari. Detail kecil seperti itu sering kali tidak relevan dalam cerita-cerita besar.
+
+## Fenomena Serat Kayu dan Penyebaran Kabar Baik (atau Aneh)
+
+Kabar tentang "Telenan Penyembuh Bangku Taman" menyebar lebih cepat dari gosip terbaru tentang kepala desa. Dalam hitungan jam, Alun-Alun Kota Kecil Entah-Dimana yang biasanya sepi, mendadak ramai seperti pasar malam tanpa wahana. Orang-orang dari berbagai penjuru kota, membawa serta daftar keluhan mereka masing-masing – mulai dari masuk angin, kesemutan di jari kelingking kaki kiri, hingga rasa hampa setelah menonton sinetron – berbondong-bondong datang.
+
+Antrean mengular di depan bangku taman nomor tiga dari gerbang utama. Setiap orang ingin menyentuh, mengelus, atau sekadar berada di dekat telenan keramat itu. Laporan-laporan kesembuhan mulai bermunculan, satu lebih ajaib dari yang lain. Pak Bejo, yang menderita insomnia selama lima tahun, mengaku bisa tidur pulas setelah menyentuh telenan itu (meskipun ia menyentuhnya pukul 11 malam setelah mengantre 6 jam, yang mungkin juga berkontribusi pada rasa kantuknya). Seorang remaja bernama Udin, yang jerawatnya meradang seperti peta konstelasi bintang, bersumpah satu jerawat batunya kempes seketika (ia lupa kalau pagi itu baru memakai salep baru).
+
+Di tengah keramaian itu, muncullah Profesor Agastya Bremoro. Beliau adalah satu-satunya akademisi di kota itu yang memiliki gelar doktor (dalam bidang Filologi Jawa Kuno, tapi detail itu sering ia lupakan saat berbicara tentang sains). Dengan kacamata melorot di hidung dan ekspresi wajah seseorang yang baru saja menemukan makna kehidupan di dasar cangkir teh basi, Profesor Bremoro mendekati kerumunan.
+
+Setelah mengamati telenan dengan saksama (dan hampir didorong oleh seorang ibu yang ingin menyembuhkan penyakit “malas masak” suaminya), Profesor Bremoro mengumumkan teorinya. "Saudara-saudara!" serunya, suaranya sedikit bergetar karena antusiasme (atau mungkin karena belum sarapan). "Ini bukan sihir! Ini adalah manifestasi nyata dari *Resonansi Bio-Fibro Akustik Transendental*!"
+
+Kerumunan terdiam, mencoba mencerna istilah yang terdengar sangat ilmiah dan karenanya pasti benar.
+
+"Serat-serat kayu jati pilihan ini," lanjut Profesor, menunjuk telenan dengan pena yang tintanya sudah habis, "bergetar pada frekuensi sub-molekuler yang unik! Getaran ini, ketika bersentuhan dengan medan bio-elektromagnetik tubuh manusia – atau *aura*, dalam istilah awam – mampu menyeimbangkan kembali *chi* atau energi vital kita! Ini seperti menyetel ulang radio kehidupan Anda!" Penjelasan itu disambut anggukan penuh pengertian, meskipun tak seorang pun benar-benar mengerti apa yang ia bicarakan.
+
+## Sang Penemu yang Kebingungan dan Upaya Pembuktian yang Gagal
+
+Sementara itu, Barnaby Kliwon, sang "penemu" yang tak disengaja, duduk di warung kopi langganannya, menyeruput kopi tubruk sambil menonton berita lokal di televisi tabung tua. Wajahnya terpampang di layar, diapit oleh Bu Parmi yang tersenyum lebar dan Profesor Bremoro yang tampak serius. Judul beritanya: "Telenan Pak Barnaby: Keajaiban Medis atau Fenomena Kuantum Lokal?"
+
+Barnaby tersedak kopinya. "Telenan?" gumamnya. "Telenan yang mana?" Ia mencoba mengingat-ingat. Oh, *telenan itu*. Telenan yang ia beli di pasar loak seharga lima ribu rupiah karena bentuknya lumayan unik (agak miring di satu sisi). Tidak ada yang istimewa darinya, kecuali mungkin noda kunyit permanen di sudut kanan bawah.
+
+Tiba-tiba, Barnaby menjadi selebriti lokal. Orang-orang meminta tanda tangannya (di kwitansi belanja, tiket parkir, bahkan di lengan baju), bertanya rahasia "kekuatan penyembuh"-nya (ia hanya bisa menjawab, "Rajin diamplas?"), dan bahkan menawarinya kontrak iklan untuk obat masuk angin (yang ia tolak karena ia lebih suka merek lain). Ia mencoba membuat replika telenan itu, membeli kayu jati terbaik, mengamplasnya dengan penuh perasaan, bahkan merendamnya dalam air doa (ide dari Bu Parmi), tapi tak satu pun yang berhasil meniru "keajaiban" telenan asli.
+
+Di sisi lain spektrum kepercayaan, ada Joko "Skeptis" Prakoso, wartawan dari satu-satunya surat kabar di kota itu, "Suara Kejujuran (Kadang-kadang)". Joko tidak percaya pada omong kosong ini. Baginya, ini hanyalah kasus histeria massal yang dipicu oleh kebosanan kolektif. Ia bertekad membongkar kebohongan ini.
+
+Investigasinya dimulai dengan langkah logis: mengambil sampel kayu telenan untuk diuji di laboratorium kota sebelah (karena laboratorium di kota mereka hanya bisa menguji kadar gula darah dan kesabaran). Proses pengambilan sampel ini sendiri sudah menjadi sebuah petualangan. Ia harus menyamar sebagai penderita sakit gigi akut agar bisa mendekati telenan tanpa dicurigai, lalu dengan cekatan mencungkil sepotong kecil kayu menggunakan kikir kuku pinjaman.
+
+Hasil lab datang seminggu kemudian, disampaikan melalui faks yang tintanya agak pudar. Isinya: "Analisis Material: Kayu. Spesies: *Tectona grandis* (Jati). Kondisi: Tua, terdapat residu *Allium sativum* (Bawang putih) dan *Curcuma longa* (Kunyit). Tidak ditemukan anomali radioaktif, magnetik, maupun partikel eksotis. Catatan Tambahan: Teknisi lab yang menangani sampel melaporkan migrainnya hilang setelah kontak tidak sengaja. Mungkin kebetulan."
+
+Joko meremas kertas faks itu dengan frustrasi. Bahkan sains pun seolah berkonspirasi mendukung absurditas ini. Usahanya mewawancarai orang-orang yang "sembuh" juga tidak membuahkan hasil. Semuanya begitu yakin, begitu tulus dalam kesaksian mereka. Ketika ia mencoba menunjukkan ketidaklogisan klaim mereka, mereka hanya tersenyum maklum dan menyarankannya untuk mencoba menyentuh telenan itu sendiri. "Mungkin rasa sinismu bisa sembuh, Mas," kata Bu Parmi dengan prihatin.
+
+## Puncak Absurditas dan Akhir yang Menggantung
+
+Puncak dari fenomena ini adalah diadakannya "Festival Sentuh Telenan Demi Kesehatan Semesta" yang pertama. Alun-alun dihias dengan janur kuning dan untaian bawang putih (atas saran Profesor Bremoro, untuk "meningkatkan medan bio-resonansi"). Telenan itu sendiri diletakkan di atas altar darurat yang terbuat dari tumpukan bata merah dan dilapisi taplak meja batik. Ada pertunjukan musik (organ tunggal memainkan lagu-lagu penyemangat), lomba kesaksian kesembuhan, dan tentu saja, antrean panjang untuk ritual sentuh-menyentuh.
+
+Joko berdiri di pinggir keramaian, kamera menggantung di lehernya, buku catatannya kosong. Ia merasa kalah. Bukan oleh bukti, tapi oleh keyakinan. Mungkin memang ada sesuatu yang ia tidak mengerti. Mungkin Profesor Bremoro benar tentang frekuensi sub-molekuler. Atau mungkin... mungkin orang-orang ini hanya butuh sesuatu untuk dipercaya. Sesuatu yang sederhana seperti sepotong kayu tua.
+
+Tiba-tiba, kepalanya yang sejak pagi terasa pening karena kurang tidur dan terlalu banyak kopi, terasa ringan. Sangat ringan. Ia bahkan merasa sedikit... bahagia? Joko menggelengkan kepalanya. "Tidak mungkin," gumamnya. "Ini pasti efek plasebo dari keramaian." Ia memutuskan untuk pulang, menulis artikel yang sangat netral, dan mungkin mencoba obat sakit kepala baru.
+
+Keesokan paginya, kota gempar. Bukan karena berita kesembuhan baru, tapi karena Telenan Ajaib itu lenyap. Hilang dari altarnya. Tidak ada saksi mata, tidak ada jejak. Beberapa orang menyalahkan alien. Yang lain menuduh kota tetangga iri dan mencurinya. Profesor Bremoro menduga telenan itu telah "mencapai tingkat transendensi getaran yang lebih tinggi dan berpindah ke dimensi lain". Bu Parmi yakin telenan itu ditarik kembali ke surga. Barnaby Kliwon hanya mengangkat bahu; ia baru saja membeli telenan plastik baru yang lebih mudah dibersihkan.
+
+Kehidupan di Kota Kecil Entah-Dimana perlahan kembali normal. Meski tanpa telenan, orang-orang tampak sedikit lebih ceria, sedikit lebih sehat. Mungkin efek penyembuhannya permanen. Atau mungkin mereka hanya menemukan hal baru untuk dikhawatirkan. Dan Joko? Ia masih merasa sedikit lebih baik, meskipun ia tidak akan pernah mengakuinya. Mungkin memang ada sedikit keajaiban di dunia ini. Atau mungkin hanya kekuatan sugesti yang luar biasa kuat, terutama jika dibungkus dalam cerita tentang sepotong kayu dapur yang rendah hati. Siapa yang tahu? Yang jelas, penjualan telenan kayu di pasar kota meningkat drastis.
+
+---
+**Illustration:** "A absurdly long queue of diverse townspeople (some looking hopeful, some skeptical, some just bored) snaking around a town square towards a simple, worn-out wooden cutting board placed reverently on a makeshift brick altar under a slightly wonky banner reading 'Festival Sentuh Telenan Demi Kesehatan Semesta'. A confused-looking old man (Barnaby) stands nearby being interviewed by a frustrated journalist (Joko), while a professor-type figure (Bremoro) energetically explains complicated-looking pseudo-scientific diagrams drawn on a portable whiteboard to a small, bewildered crowd. The overall atmosphere is slightly chaotic, folksy, and hilariously mundane despite the supposed miracle."

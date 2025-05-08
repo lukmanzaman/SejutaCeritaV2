@@ -1,0 +1,46 @@
+# Kapsul Zaman Batu Menghantam Perut Modern
+
+## Bab Satu Dimana Keputusasaan Bertemu Internet
+
+Barnaby Buttercup adalah pria yang rutinitasnya begitu teratur sehingga jam dinding di kantornya sering kali melirik ke arahnya untuk memastikan waktu yang tepat. Hidupnya berputar di antara tumpukan dokumen berdebu di Bagian Arsip Catatan Kelahiran dan Kematian Kota Praja, semangkuk sereal berserat tinggi yang rasanya seperti kardus basah untuk sarapan, dan obsesi rahasia terhadap keripik kentang rasa barbekyu asap madu. Namun, sebuah undangan reuni kantor yang mengilap, menjanjikan pertemuan dengan mantan kolega yang kini entah bagaimana semuanya tampak lebih sukses dan lebih langsing, telah mengganggu keteraturan kosmiknya. Kepanikan, emosi yang biasanya hanya ia rasakan ketika menyadari tinta pulpen favoritnya habis, mulai merayap.
+
+Dalam keadaan putus asa inilah Barnaby menemukan dirinya, pada pukul 2 pagi, tersesat di sudut internet yang paling aneh, tempat di mana saran medis tampak diracik oleh dukun digital dan ahli gizi samozvanets. Di sanalah ia bertemu Dr. Quentin Quibble, seorang pria dengan janggut yang tampak seperti tempat persembunyian ideal bagi keluarga tupai kecil dan gelar 'Doktor Holistik Kesejahteraan Prasejarah' yang diperoleh dari Universitas Online Antah Berantah (yang situs webnya menampilkan banyak gambar gua dan sedikit sekali informasi kredensial). Dr. Quibble, melalui serangkaian email yang ditulis dengan huruf kapital semua dan penuh tanda seru, meyakinkan Barnaby bahwa kunci untuk mendapatkan tubuh ramping ala pemburu-pengumpul adalah Diet Paleo Revolusioner dan, yang lebih penting, suplemen eksklusifnya: Kapsul Ekstrak Inti Mammoth.
+
+"INI AKAN MEMBANGKITKAN MANUSIA GUA DALAM DIRIMU!!!" tulis Dr. Quibble. "RASAKAN KEKUATAN LELUHUR MENGALIR DI PEMBULUH DARAHMU!!! (Efek samping mungkin termasuk keinginan menggeram dan apresiasi mendadak terhadap seni batu)." Barnaby, yang apresiasi seninya terbatas pada kalender kucing gratis dari bank, sedikit ragu. Tapi bayangan Brenda dari Akuntansi, yang sekarang menjadi instruktur yoga terkenal dengan perut rata, membuatnya mengklik tombol 'Pesan Sekarang' dengan gemetar.
+
+## Bab Dua Dimana Kapsul Berwarna Lumpur Tiba
+
+Seminggu kemudian, sebuah paket penyok dengan perangko bergambar dinosaurus tiba. Di dalamnya, sebotol plastik generik berisi kapsul-kapsul berwarna lumpur kusam. Labelnya, tulisan tangan yang miring dan terkesan buru-buru, berbunyi: "EKSTRAK MAMMOTH MURNI (Mungkin mengandung jejak kacang dan logika modern)". Tidak ada daftar bahan, tidak ada tanggal kedaluwarsa, hanya aura misterius dan bau samar kapur barus.
+
+Barnaby menelan kapsul pertamanya dengan segelas air keran dan perasaan campur aduk antara harapan dan firasat buruk. Diet paleo, versi Barnaby, ternyata lebih banyak melibatkan sosis asap dan dendeng sapi daripada brokoli kukus dan akar talas. Ia beralasan bahwa manusia gua pasti lebih suka sesuatu yang praktis dan bisa dibawa-bawa saat berburu... atau saat berjalan ke mesin penjual otomatis di lorong kantor.
+
+Efeknya tidak langsung terasa. Awalnya, hanya ada rasa aneh di mulutnya, seperti baru saja menjilat baterai bekas. Namun, pada hari ketiga, sesuatu yang aneh mulai terjadi. Saat tukang pos mengantarkan surat tagihan, Barnaby mendapati dirinya secara refleks menggeram pelan dari balik mejanya. Ia juga merasakan dorongan kuat untuk mengasah giginya pada kaki meja mahoni antik di ruang rapat. Puncaknya adalah ketika ia mencoba menyergap seekor merpati gemuk di taman kota saat istirahat makan siang, hanya bersenjatakan sebuah stapler dan tekad yang membara. Merpati itu, yang jelas lebih berpengalaman dalam taktik bertahan hidup urban, hanya menatapnya dengan pandangan menghina sebelum terbang santai.
+
+## Bab Tiga Dimana Teman Baik Mulai Curiga
+
+Perubahan Barnaby tidak luput dari perhatian Penelope Pringle. Penelope adalah pustakawan kepala di Perpustakaan Umum Kota Praja, seorang wanita yang menganggap fiksi sebagai pemborosan kertas yang berharga dan lebih percaya pada sistem Klasifikasi Desimal Dewey daripada pada intuisi manusia. Dia adalah antitesis dari Dr. Quibble; kacamata bacanya bertengger di hidungnya dengan otoritas yang tak tergoyahkan, dan dia bisa menemukan kontradiksi dalam resep kue yang paling sederhana sekalipun.
+
+"Barnaby," katanya suatu sore di kedai kopi langganan mereka, sambil menunjuk noda lumpur misterius di lengan kemeja Barnaby (hasil dari upaya gagal menggali 'umbi-umbian liar' di petak bunga balai kota). "Perilakumu belakangan ini, secara statistik, menyimpang dari norma. Pola tidurmu tidak teratur, konsumsi daging olahanmu meningkat 300%, dan kemarin aku melihatmu mencoba berkomunikasi dengan patung perunggu pendiri kota menggunakan serangkaian klik dan siulan. Ada apa?"
+
+Barnaby, yang sedang sibuk mengendus udara dengan cara yang menurutnya sangat 'paleo', mencoba menjelaskan tentang diet barunya dan kapsul ajaib. Penelope mendengarkan dengan alis terangkat skeptis, membuat catatan mental (dan beberapa catatan fisik di serbet kertas). "Ekstrak Mammoth, katamu? Dari spesies *Mammuthus primigenius*? Menarik. Aku akan memeriksanya." Dan dengan itu, Penelope menghilang ke dalam perpustakaan, siap menggali informasi seperti seekor trenggiling yang sedang mencari rayap bibliografi.
+
+## Bab Empat Dimana Kebenaran Lebih Aneh dari Ekstrak Mammoth
+
+Penelope Pringle, ketika dihadapkan pada sebuah misteri, akan bekerja dengan efisiensi mesin pencari superkomputer yang ditenagai oleh teh Earl Grey. Ia melacak Dr. Quentin Quibble melalui jejak digital yang samar, menemukan forum-forum penggemar taksidermi yang meragukan dan artikel berita lokal tentang insiden 'pengawetan prematur' seekor marmut bernama Sir Reginald Fluffenbottom III. Ternyata, 'Doktor Holistik' itu adalah Reginald Piffle, seorang ahli taksidermi yang dipecat karena antusiasme berlebih dan pemahaman yang agak longgar tentang konsep 'kematian'.
+
+Lalu, bagaimana dengan 'Ekstrak Mammoth Murni'? Dengan sedikit bantuan dari seorang kurator museum yang berutang budi padanya (Penelope pernah membantunya menemukan buku langka tentang kebiasaan kawin kumbang kotoran Namibia), Penelope mendapatkan akses ke 'laboratorium' Piffle – sebuah gudang berantakan di belakang museum. Di sana, di antara mata kaca dan serbuk gergaji, ia menemukan kebenarannya. Kapsul-kapsul itu tidak mengandung DNA mammoth sama sekali. Isinya adalah campuran debu yang disapu dari gudang penyimpanan artefak (termasuk serpihan mikroskopis dari replika tulang paha mammoth berbahan fiberglass), sedikit kapur barus untuk pengawet, dan – ini bagian pentingnya – dosis kecil obat penenang kuda yang sudah lama kedaluwarsa, sisa dari proyek taksidermi kuda poni yang gagal.
+
+Keinginan menggeram? Efek plasebo yang dikombinasikan dengan iritasi umum karena diet rendah karbohidrat. Dorongan mengunyah kayu? Ternyata, efek samping langka tapi tercatat dari obat penenang kuda spesifik itu pada primata yang mengalami stres gizi. Perburuan merpati dengan stapler? Itu murni keputusasaan Barnaby.
+
+## Bab Lima Dimana Normalitas (Versi Barnaby) Kembali
+
+Penelope menyajikan temuannya kepada Barnaby dalam bentuk presentasi PowerPoint yang rapi, lengkap dengan grafik pai, diagram Venn, dan kutipan dari jurnal kedokteran hewan. Barnaby, yang awalnya bersikeras bahwa ia merasakan 'panggilan alam liar', perlahan-lahan menerima kenyataan saat slide berjudul "Analisis Komparatif: Debu Museum vs. DNA Mammoth Aktual" muncul di layar laptop Penelope.
+
+Rasa malunya luar biasa, hanya bisa disaingi oleh kelegaannya karena ia tidak benar-benar sedang dalam proses devolusi. Ia membuang sisa kapsul berwarna lumpur itu ke tempat sampah (yang segera disegel rapat oleh Penelope untuk mencegah kontaminasi lebih lanjut atau kemungkinan munculnya kuda poni zombie).
+
+Anehnya, ketika ia menimbang badan seminggu kemudian, ia发现 berat badannya turun dua kilogram. Penelope berteori itu adalah kombinasi dari stres mental akut, peningkatan aktivitas fisik akibat pengejaran unggas yang sia-sia, dan fakta bahwa diet 'paleo' Barnaby yang aneh itu secara tidak sengaja mengurangi asupan keripik kentangnya.
+
+Barnaby kembali ke rutinitas arsipnya, meskipun sekarang ia memandang tumpukan dokumen dengan sedikit lebih hormat – setidaknya dokumen tidak mencoba membuatnya mengunyah perabotan. Ia datang ke reuni kantor, tidak dengan perut six-pack ala manusia gua, tapi dengan cerita yang jauh lebih menarik daripada kisah sukses Brenda dari Akuntansi. Dan ia bersumpah, mulai sekarang, satu-satunya 'ekstrak' yang akan ia konsumsi adalah ekstrak vanila dalam kue ulang tahunnya. Itu pun kalau tanggal kedaluwarsanya jelas.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Buttercup, wearing a slightly-too-tight shirt, attempting to gnaw on the wooden leg of his office desk while holding a bottle labelled 'PURE MAMMOTH EXTRACT (Probably)' in one hand and a stapler menacingly in the other, as a pigeon outside the window looks on with utter disinterest. The scene is brightly lit office fluorescent light, slightly absurd."

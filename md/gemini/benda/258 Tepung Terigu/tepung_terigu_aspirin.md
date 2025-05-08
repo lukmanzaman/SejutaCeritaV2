@@ -1,0 +1,50 @@
+# Misteri Adonan Penghilang Nyeri
+
+## Tentang Barnaby, Tepung, dan Denyut di Pelipis
+
+Barnaby Kliwon adalah pria yang hidupnya ditopang oleh dua pilar fundamental: kehalusan tepung terigu jenis Cakra Kembar Emas edisi terbatas dan keberadaan aspirin dosis rendah di laci meja samping tempat tidurnya. Bukan karena ia seorang pecandu obat pereda nyeri—meskipun denyut konstan di pelipis kanannya sering membuatnya mempertimbangkan opsi tersebut—melainkan karena ia adalah seorang pembuat roti amatir yang sangat, sangat serius di kota kecil yang bahkan lebih serius lagi soal roti.
+
+Kota Gembong, tempat Barnaby berdomisili, memiliki obsesi kolektif terhadap produk fermentasi gandum. Lupakan sepak bola, lupakan politik nasional, satu-satunya hal yang bisa memicu perdebatan sengit di kedai kopi Pak Sobirin adalah proporsi ragi yang ideal untuk roti tawar atau teknik melipat adonan *croissant* yang benar-benar otentik (meskipun tak seorang pun di Gembong pernah ke Prancis). Kompetisi Roti Tahunan adalah acara paling prestisius, mengalahkan hari kemerdekaan dan festival durian lokal.
+
+Namun, baru-baru ini, sebuah awan gelap (yang ironisnya beraroma samar seperti ragi basi dan antiseptik) menyelimuti komunitas pemanggang roti Gembong. Sebuah peraturan baru, yang didorong dengan semangat membara oleh Inspektur Kesehatan Lokal yang baru diangkat, Bu Retno Paripurno, mewajibkan penambahan "komponen penunjang kebugaran terstandarisasi" ke dalam *setiap* adonan yang diproduksi di wilayah Gembong. Dan komponen itu, setelah melalui serangkaian memo internal yang membingungkan dan rapat komite yang dihadiri oleh orang-orang yang lebih tertarik pada biskuit gratis daripada kesehatan masyarakat, ditetapkan sebagai: aspirin. Tepatnya, 0.5 gram aspirin per 500 gram tepung terigu.
+
+## Peraturan Aneh dan Roti yang Semakin Aneh
+
+"Tapi... kenapa?" tanya Barnaby pada dirinya sendiri, sambil menatap curiga pada sebungkus tepung Cakra Kembar Emasnya seolah-olah tepung itu baru saja menghinanya secara pribadi. Denyut di pelipisnya terasa semakin kencang. Menambahkan aspirin ke dalam adonan terasa seperti mencoba memperbaiki jam tangan dengan palu godam. Itu salah secara fundamental, secara kimiawi, dan mungkin secara moral.
+
+Bu Retno, seorang wanita dengan tatapan tajam yang bisa membuat susu segar mengental dalam hitungan detik dan keyakinan teguh pada kekuatan formulir rangkap tiga, menjelaskan dalam sebuah selebaran yang dicetak miring dan penuh istilah teknis yang meragukan. "Ini adalah inisiatif kesehatan preventif," tulisnya. "Studi (yang tidak disebutkan namanya) menunjukkan bahwa konsumsi mikro aspirin secara reguler melalui produk roti dapat meningkatkan sirkulasi darah kapiler di lapisan submukosa usus halus, sekaligus mengurangi risiko sakit kepala akibat gluten."
+
+Barnaby, yang sakit kepalanya justru semakin parah setiap kali ia mencoba memahami logika Bu Retno, merasa ada yang tidak beres. Roti-rotinya mulai berperilaku aneh. Adonannya mengembang dengan enggan, seolah-olah menderita depresi eksistensial. Hasil akhirnya memiliki rasa getir samar yang tidak bisa disembunyikan bahkan oleh selai nanas paling manis sekalipun. Lebih buruk lagi, beberapa warga lansia melaporkan insiden perut perih yang misterius setelah sarapan roti bakar. Semua orang menyalahkan kualitas gandum musim ini, atau cuaca, atau konspirasi produsen margarin. Tak seorang pun berani mempertanyakan Peraturan Aspirin Bu Retno.
+
+Barnaby mencoba berbicara langsung dengan Bu Retno. Pertemuan itu berlangsung selama satu jam penuh di mana Bu Retno menjelaskan diagram alir yang rumit tentang "Sinergi Asam Asetilsalisilat dan Gluten Terhidrolisis Parsial" sambil sesekali menunjuk pada tumpukan formulir yang harus diisi Barnaby mengenai ukuran partikel tepung rata-rata dan tingkat kelarutan aspirin dalam air bersuhu 27.8 derajat Celsius. Barnaby keluar dari kantornya dengan sakit kepala yang lebih hebat dan segepok formulir yang terasa lebih berat dari karung terigu.
+
+Satu-satunya orang yang tampak tidak terlalu terpengaruh adalah Pak Jatmiko, sesepuh kota yang menghabiskan sebagian besar waktunya duduk di teras rumahnya, mengamati dunia dengan senyum penuh teka-teki. Ketika Barnaby mengeluhkan peraturan aneh itu, Pak Jatmiko hanya terkekeh pelan. "Ah, Retno... dia selalu suka mencampuradukkan resep lama dengan peraturan baru," gumamnya, sebelum kembali mengamati seekor kucing yang sedang berusaha keras memahami konsep pintu kaca.
+
+## Terungkapnya Kebenaran di Balik Tepung dan Pil Putih
+
+Kata-kata Pak Jatmiko ("resep lama") terus terngiang di kepala Barnaby. Didorong oleh kombinasi keputusasaan akibat roti bantat terakhirnya dan denyut hebat di pelipisnya, Barnaby memutuskan untuk melakukan sedikit investigasi. Ini melibatkan aksi menyelinap ke arsip Balai Kota yang dijaga oleh seorang pegawai paruh baya yang lebih tertarik pada teka-teki silang daripada keamanan dokumen (Barnaby hanya perlu memberikan jawaban "menurun: nama ikan air tawar lima huruf" untuk mendapatkan akses tak terbatas).
+
+Di sudut berdebu, terjepit di antara laporan sensus ternak tahun 1978 dan panduan pemeliharaan mesin fotokopi yang sudah punah, Barnaby menemukan sebuah map tipis berlabel "Protokol Kesehatan Tradisional - Revisi Tertunda". Di dalamnya, bukan studi ilmiah modern yang dia harapkan, melainkan selembar kertas perkamen rapuh yang ditulis tangan dalam aksara kuno yang hampir tak terbaca. Itu adalah salinan dari apa yang tampak seperti resep atau ritual lokal yang sangat tua.
+
+Teks itu berbicara tentang "menyeimbangkan empat cairan tubuh" (*humor*, dalam istilah medis kuno) menggunakan "tepung pilihan" dan "serbuk putih dari kulit pohon dedalu". Terdapat instruksi samar tentang mencampurkannya untuk menenangkan "roh perut yang bergolak". Di margin kertas perkamen itu, ada catatan tambahan dengan tulisan tangan Bu Retno yang rapi namun tegas: "Sumber: Naskah Gembong Kuno Lontar #7. Aplikasi: Wajibkan sebagai aditif standar (lihat Formulir Kesehatan Publik 3B-Revisi Aspirin). Dosis disesuaikan dengan standar farmasi modern."
+
+Kepala Barnaby tiba-tiba terasa ringan. Bukan karena sakit kepalanya hilang, tapi karena absurditas situasi itu menghantamnya seperti sekarung terigu jatuh dari lantai tiga. Bu Retno, dalam semangat efisiensi birokrasinya, telah salah mengartikan ritual pengobatan kuno yang meragukan sebagai mandat kesehatan masyarakat modern! Dia telah mengganti "serbuk kulit pohon dedalu" (sumber alami salisilat, prekursor aspirin) dengan aspirin murni dalam dosis yang kemungkinan besar didasarkan pada salah ketik atau kesalahpahaman total terhadap naskah aslinya. Itu bukan inisiatif kesehatan; itu adalah ritual penyembuhan abad pertengahan yang salah kaprah dan dibungkus pita merah birokrasi.
+
+## Final Kompetisi Roti dan Kekacauan Farmasi
+
+Puncak dari semua ini terjadi pada hari Final Kompetisi Roti Tahunan Gembong. Udara dipenuhi aroma ragi, gula, dan sedikit aroma kimia yang tak salah lagi: aspirin. Meja-meja panjang dipenuhi roti aneka bentuk dan ukuran, masing-masing dengan kilau agak aneh dan rasa getir yang berusaha ditutupi para peserta dengan senyum kaku. Bu Retno duduk di meja juri utama, lengkap dengan clipboard dan pena merah, siap menilai "kepatuhan farmasi" sekaligus tekstur remah.
+
+Tepat ketika Bu Retno hendak mengumumkan pemenang kategori "Roti Gandum Utuh Paling Sehat (Secara Teoretis)", Barnaby melangkah maju, memegang salinan naskah kuno dan formulir Bu Retno yang sudah ditandai.
+
+"Tunggu!" seru Barnaby, suaranya sedikit bergetar—entah karena gugup atau efek samping aspirin. "Ada kesalahpahaman besar!"
+
+Dia kemudian menjelaskan penemuannya, tentang naskah kuno, tentang "roh perut yang bergolak", tentang kemungkinan besar bahwa mereka semua secara perlahan meracuni diri sendiri demi mematuhi interpretasi yang salah dari teks yang bahkan tidak yakin apakah itu resep obat atau daftar belanjaan dukun beranak abad ke-17.
+
+Aula menjadi sunyi senyap, kecuali suara dengungan samar dari lemari pendingin dan beberapa keluhan perut dari barisan belakang. Kemudian, kekacauan meletus. Para pembuat roti saling pandang dengan ngeri, mengingat rasa aneh roti mereka dan keluhan perut yang mereka abaikan. Ada yang tertawa histeris, ada yang mulai memeriksa label botol aspirin mereka dengan panik.
+
+Bu Retno, meskipun sedikit pucat, tetap teguh. Dia berdiri, mengangkat diagram alirnya yang sekarang tampak lebih absurd dari sebelumnya. "Data empiris awal saya menunjukkan peningkatan indeks kebugaran hipotetis sebesar 0.8%!" bantahnya, meskipun tidak ada yang mendengarkan lagi. Orang-orang terlalu sibuk membuang roti mereka ke tempat sampah terdekat.
+
+Peraturan Aspirin dicabut hari itu juga melalui mosi darurat yang ditulis di belakang serbet kertas. Bu Retno, dalam sebuah langkah birokrasi yang puitis, dipindahkan ke divisi baru yang bertugas menginspeksi kelayakan struktural patung kurcaci taman di seluruh kabupaten. Barnaby Kliwon pulang ke rumah, memanggang sepotong roti normal tanpa tambahan apa pun selain tepung, air, ragi, dan garam. Anehnya, saat ia menggigit roti buatannya yang sederhana dan bebas aspirin itu, denyut di pelipisnya benar-benar hilang untuk pertama kalinya dalam beberapa minggu. Entah karena memanggang tanpa tekanan farmasi, atau mungkin, hanya mungkin, karena akhirnya ia bisa menikmati sepotong roti yang rasanya memang seperti roti. Di teras rumahnya, Pak Jatmiko terlihat menyesap kopinya, senyumnya lebih lebar dari biasanya.
+
+---
+**Illustration:** "A chaotic town baking competition judging scene. Judges, including a stern woman in a lab coat (Bu Retno) holding nonsensical charts, look horrified. Bakers are panicking, throwing away strangely glistening bread loaves. One baker (Barnaby) stands triumphantly holding an ancient scroll and a bureaucratic form. Flour dust and stray aspirin pills litter the air in a comical fashion. The overall style should be quirky and slightly exaggerated, reminiscent of cartoon absurdity."

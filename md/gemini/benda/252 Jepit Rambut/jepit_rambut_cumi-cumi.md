@@ -1,0 +1,42 @@
+# Misteri Jepitan Sang Ratu Laut Dangkal
+
+## Di Mana Kegemparan Bermula Dengan Sesuatu yang Kecil dan Mengkilap
+
+Kota Port Wriggle bukanlah tempat yang akan Anda temukan di peta wisata, kecuali jika peta tersebut secara spesifik menandai lokasi-lokasi dengan tingkat obsesi terhadap cumi-cumi yang tidak sehat. Setiap tahun, kota ini menyelenggarakan Festival Cumi-cumi Agung, sebuah perayaan yang asal-usulnya telah lama hilang dalam kabut waktu dan saus tinta, namun tetap dijalankan dengan semangat membara yang biasanya hanya diperuntukkan bagi peluncuran roket atau penemuan obat flu universal.
+
+Tahun ini, bagaimanapun, awan kelabu menggantung di atas persiapan festival. Bukan awan hujan biasa, melainkan awan kepanikan kolektif yang dipicu oleh hilangnya Jepitan Rambut "Air Mata Cumi" milik Penelope Pincer, istri Walikota Pincer (seorang pria yang senyumnya tampak permanen terpaku pada pengaturan 'sedikit cemas'). Jepitan rambut ini, yang menurut legenda setempat diukir dari paruh cumi-cumi raksasa purba namun secara mencurigakan terlihat seperti plastik buatan Taiwan, dianggap sebagai jimat keberuntungan kota. Kehilangannya, tepat tiga hari sebelum pelepasan Cumi-cumi Kehormatan ke laut, dianggap sebagai pertanda buruk yang setara dengan invasi alien atau, lebih buruk lagi, kenaikan pajak properti.
+
+Di tengah kekacauan inilah Barnaby Clutterbuck mendapati dirinya terjebak. Barnaby adalah seorang pegawai rendahan di Balai Kota Bagian Arsip dan Keperluan Sepele, yang ambisi utamanya dalam hidup adalah menyusun sistem pengarsipan sempurna untuk klip kertas berdasarkan kilauannya. Namun, karena sebuah memo antar-departemen yang salah alamat—kemungkinan besar akibat noda kopi yang disalahartikan sebagai tanda panah—Barnaby secara resmi ditugaskan untuk menemukan jepitan rambut keramat tersebut. Instruksi yang diterimanya samar-samar menyebutkan "urgensi tingkat cumi-cumi" dan "implikasi tentakel yang luas". Barnaby menghela napas. Karirnya di bidang klip kertas tampaknya harus ditunda.
+
+## Jejak Lendir dan Spekulasi Liar
+
+Penyelidikan Barnaby dimulai dengan mewawancarai Penelope Pincer sendiri. Wanita itu, terbungkus gaun sutra berwarna laut dalam dan gestur dramatis, menceritakan kembali saat-saat terakhir ia melihat jepitan itu. "Ada di sini, Barnaby," katanya, menunjuk ke sanggul rambutnya yang kini tampak gundul secara tragis di satu sisi, "lalu lenyap! Seperti mimpi buruk yang terbuat dari kitin!" Kesaksiannya diinterupsi oleh isak tangis teatrikal dan keluhan tentang betapa sulitnya menemukan aksesori yang serasi dengan matanya yang berwarna "biru laut badai".
+
+Saksi berikutnya adalah Nyonya Higgins, pemilik kedai teh "Cangkir & Cumi" yang pemalu. Ia mengaku melihat Silas Squint, seorang nelayan lokal yang reputasinya sedikit tercemar (terutama karena ia pernah mencoba menjual ikan paus mainan sebagai hasil tangkapan eksotis), berkeliaran di dekat kediaman Pincer sekitar waktu hilangnya jepitan. "Dia tampak... mencurigakan," bisik Nyonya Higgins, matanya melebar. "Dan bau amis!"
+
+Bau amis. Ini adalah petunjuk pertama Barnaby. Ia segera menyusun teori: Silas, didorong oleh kecemburuan atas status sosial keluarga Pincer atau mungkin hanya karena keisengan nelayan biasa, telah mencuri jepitan itu. Barnaby membayangkan Silas menggunakan jepitan itu sebagai kail pancing mewah atau mungkin sebagai hiasan topi kaptennya yang lusuh.
+
+Perjalanan ke dermaga untuk menemui Silas hanya memperkuat kecurigaan Barnaby. Silas memang berbau sangat amis, campuran kompleks antara ikan kod basi, air laut, dan sesuatu yang tak terlukiskan yang mungkin adalah keputusasaan. Ketika ditanya tentang jepitan, Silas hanya menyeringai, memperlihatkan gigi yang jumlahnya tampak berkurang setiap kali Barnaby berkedip. "Jepitan? Tak lihat aku, Tuan. Sibuk mengejar 'Si Tua Licin'," katanya, merujuk pada cumi-cumi legendaris yang konon menghuni teluk. Silas kemudian menawarkan Barnaby seekor ikan yang tampak sangat tidak senang dengan kondisinya saat ini. Barnaby menolak dengan sopan, keyakinannya pada teori pencurian semakin kuat. Ini jelas pengalihan perhatian.
+
+Untuk memastikan semua basis tertutup, Barnaby mengunjungi Dr. Quentin Quibble, ahli biologi kelautan satu-satunya di kota itu. Kantor Dr. Quibble dipenuhi toples berisi spesimen yang tampak muram dan diagram anatomi cephalopoda yang rumit. Barnaby menjelaskan situasinya. Dr. Quibble mendengarkan dengan penuh perhatian, lalu meluncurkan ceramah selama dua puluh menit tentang mekanisme kamuflase kromatofor pada *Sepioteuthis lessoniana*, yang sama sekali tidak relevan tetapi disampaikan dengan antusiasme yang menular. Satu-satunya informasi yang mungkin berguna adalah bahwa paruh cumi-cumi sebenarnya terbuat dari bahan yang mirip dengan kuku manusia, membuatnya "secara teoritis bisa diukir, meskipun sangat tidak praktis dan agak menjijikkan." Ini tidak banyak membantu Barnaby.
+
+Sementara itu, kepanikan di Port Wriggle meningkat. Ada desas-desus bahwa cumi-cumi di teluk mulai berenang mundur sebagai tanda protes. Seseorang mengklaim telah melihat bayangan jepitan rambut raksasa di permukaan air saat bulan purnama. Harga sotong goreng di pasar lokal meroket karena dianggap sebagai "persembahan penenang".
+
+## Antiklimaks yang Tak Terhindarkan dan Sedikit Memalukan
+
+Frustrasi dan lelah berbau amis Silas, Barnaby kembali ke kediaman Pincer. Ia sebenarnya mencari formulir permintaan stapler baru (Formulir ST-4Pler, warna kuning pucat) yang ia yakini tertinggal saat wawancara pertama. Ia menggeledah ruang tamu Penelope yang penuh sesak dengan pernak-pernik bertema laut—bantal berbentuk bintang laut, lampu gantung kerang, dan koleksi keramik cumi-cumi yang jumlahnya mengkhawatirkan.
+
+Saat mencoba meraih sesuatu di rak tinggi, sikunya secara tidak sengaja menyenggol salah satu keramik cumi-cumi terbesar, sebuah benda mengerikan dengan glasir ungu dan mata melotot. Keramik itu jatuh ke karpet tebal dengan bunyi *gedebuk* yang teredam. Dan dari dalam perut keramik itu, menggelinding keluar... sebuah jepitan rambut berwarna gelap yang berkilauan samar. Jepitan "Air Mata Cumi".
+
+Pada saat yang sama, Penelope Pincer masuk, membawa nampan berisi teh herbal penenang saraf. Matanya tertuju pada jepitan di lantai, lalu ke keramik yang terguling. Ekspresi pemahaman yang lambat—sangat lambat—muncul di wajahnya. "Oh," katanya pelan. "Astaga. Aku ingat sekarang."
+
+Rupanya, beberapa hari sebelumnya, dalam serangan panik pra-festival tentang apakah jepitan itu cocok dengan syal barunya, Penelope telah "menyimpannya di tempat yang aman". Tempat aman itu, tentu saja, adalah di dalam perut keramik cumi-cumi ungu jelek yang selalu ia benci tapi tidak tega membuangnya karena itu hadiah dari bibi buyutnya. Dan kemudian, ia benar-benar lupa.
+
+Seluruh kepanikan. Kecurigaan terhadap Silas. Ceramah Dr. Quibble yang tidak perlu. Kenaikan harga sotong goreng. Semua itu disebabkan oleh kombinasi fatal antara kecemasan mode dan tempat persembunyian yang konyol.
+
+Festival Cumi-cumi Agung tetap berjalan, meskipun sedikit kehilangan semangat dramatisnya. Cumi-cumi Kehormatan dilepaskan ke laut tanpa insiden, meskipun tampak sedikit bingung dengan semua keriuhan itu. Barnaby Clutterbuck kembali ke mejanya, akhirnya bisa fokus pada masalah mendesak tentang perbedaan kilau antara klip kertas galvanis dan berlapis nikel. Ia menyerahkan laporannya tentang "Insiden Jepitan Rambut", yang secara tidak sengaja ia arsipkan di bawah kategori "Bencana Alam Skala Kecil".
+
+Di Port Wriggle, kehidupan kembali normal, atau setidaknya senormal mungkin di kota yang menganggap cumi-cumi sebagai pusat alam semesta. Dan tak seorang pun, terutama Penelope Pincer, pernah lagi menyebut-nyebut tentang keramik cumi-cumi ungu itu.
+
+---
+**Illustration:** "A ridiculously cluttered drawing-room filled with nautical kitsch, focusing on a large, ugly purple ceramic squid lying on its side on a thick rug. A small, intricate hairpin resembling a squid beak lies next to it. In the background, a mild-mannered office worker in a slightly-too-small suit (Barnaby) looks bewildered, while a dramatically dressed woman (Penelope) stands frozen mid-step with a tray of tea, a look of dawning, embarrassing realization on her face. The overall style is whimsical and slightly chaotic."

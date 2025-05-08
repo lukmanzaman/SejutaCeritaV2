@@ -1,0 +1,42 @@
+# Rekaman Realitas yang Agak Miring
+
+## Penemuan di Tengah Tumpukan Kegagalan Dekorasi
+
+Barnaby Buttercup adalah pria yang hidupnya didedikasikan untuk hal-hal yang oleh kebanyakan orang dianggap sebagai pembuang waktu level olimpiade. Koleksi utamanya, yang ia rawat dengan ketelitian seorang ahli bedah saraf yang sedang menyusun roti lapis, adalah sampel cat dinding. Bukan sembarang cat, tentu saja, melainkan secara eksklusif berbagai gradasi warna krem dan beige. Suatu Sabtu pagi yang cerah secara meteorologis namun suram secara antusiasme, Barnaby mendapati dirinya terjebak dalam sebuah obral garasi yang dikelola oleh seorang wanita bernama Agnes Periwinkle. Agnes memiliki reputasi sebagai orang yang tidak hanya percaya bahwa bumi itu datar, tetapi juga sedikit cekung di bagian tengah, tempat naga menyimpan kaus kaki mereka yang hilang.
+
+Di antara tumpukan porselen retak yang menyerupai korban perang sipil peralatan makan dan koleksi topi wol yang tampaknya dirajut oleh seekor gurita yang sedang mabuk, Barnaby menemukan dua artefak yang anehnya menarik perhatiannya: sebuah kamera film Super 8 yang tampak seolah-olah telah selamat dari ledakan pabrik roti jahe, dan sekotak kaset video VHS tanpa label yang mengeluarkan aroma samar kapur barus dan kekecewaan. Agnes, sambil menjelaskan bahwa kamera itu dulunya milik pamannya yang mencoba memfilmkan migrasi tahunan lemming dari balkon apartemennya di lantai tiga (sebuah usaha yang berakhir tragis, lebih karena balkonnya runtuh daripada karena lemming), menjual kedua barang itu kepada Barnaby seharga "dua lembar uang kertas bergambar orang penting dan sebungkus permen mint."
+
+Kembali ke apartemennya yang berwarna krem sempurna, Barnaby memeriksa temuannya. Kamera Super 8 itu, secara ajaib, masih berfungsi setelah ia, dalam momen keisengan murni, memasukkan beberapa potong kentang yang sudah agak bertunas ke dalam kompartemen baterai yang aneh. Terdengar bunyi *klik* yang memuaskan, diikuti dengungan rendah yang terdengar seperti dengkuran kucing mekanis. Kaset VHS itu, bagaimanapun, adalah kotak Pandora yang sesungguhnya.
+
+## Misteri Visual yang Tidak Koheren
+
+Barnaby, yang mengharapkan rekaman pernikahan yang membosankan atau episode sinetron tahun 80-an yang direkam dengan buruk, memasukkan kaset pertama ke pemutar VCR tuanya (sebuah perangkat yang ia simpan murni karena warnanya serasi dengan sofa kremnya). Apa yang muncul di layar bukanlah bibi buyutnya yang sedang meniup lilin kue ulang tahun.
+
+Rekaman pertama menampilkan sekelompok penguin melakukan tarian tap di tengah gurun pasir yang tandus, lengkap dengan topi tinggi dan tongkat. Kualitas gambarnya buruk, warnanya pudar, seolah-olah direkam melalui filter teh celup bekas. Kaset kedua berisi adegan surealis tentang rutinitas renang sinkronisasi yang dilakukan oleh patung-patung kurcaci taman di sebuah kolam renang tiup berbentuk bebek. Musik pengiringnya adalah versi instrumental dari lagu "YMCA" yang dimainkan dengan kazoo. Kaset ketiga, yang paling membingungkan, adalah sebuah film dokumenter bergaya David Attenborough tentang ritual kawin penjepit kertas, dinarasikan oleh seseorang yang suaranya terdengar seperti sedang berkumur kerikil sambil menahan tawa.
+
+Terganggu namun penasaran, Barnaby memutuskan untuk menguji kamera Super 8 yang ditenagai kentang itu. Ia mengarahkannya pada dinding kesayangannya yang dicat dengan warna "Krem Pucat Pasir Sahara Saat Fajar". Namun, ketika ia memproses filmnya (sebuah proses rumit yang melibatkan jus lemon dan pengering rambut), hasilnya bukanlah rekaman dinding krem yang menenangkan. Sebaliknya, film itu menunjukkan pemandangan yang identik dengan gaya absurd kaset VHS: kali ini, sekelompok flamingo plastik berbaris rapi seolah-olah sedang mengikuti upacara bendera, diiringi suara terompet yang sumbang. Kamera itu, tampaknya, tidak merekam apa yang ada di depannya, melainkan memproyeksikan semacam realitas alternatif yang kocak dan sama sekali tidak berguna ke dalam film.
+
+## Konsultasi dengan Ahli Keusangan
+
+Merasa bahwa situasi ini berada di luar keahliannya dalam membedakan antara "Krem Gading Gajah" dan "Beige Tulang Unta", Barnaby mencari bantuan Profesor Quentin Quibble. Profesor Quibble adalah seorang akademisi yang karirnya tergelincir setelah ia menerbitkan tesis doktoral setebal 900 halaman tentang "Implikasi Sosiologis Pola Rajutan pada Rompi Anjing Poodle Abad ke-19". Kini, ia menjalankan departemen satu orang di universitas lokal yang didedikasikan untuk "Obeletisme Terapan" – studi tentang hal-hal yang tidak lagi relevan, dibutuhkan, atau diingat oleh siapa pun.
+
+Setelah memeriksa kamera (dan dengan hati-hati mengendus kompartemen kentangnya) serta menonton beberapa menit rekaman penguin menari tap, Profesor Quibble mengemukakan sebuah teori. "Ini menarik, Tuan Buttercup," katanya, sambil membersihkan kacamatanya dengan ujung dasi kupu-kupunya yang bermotif kalkulator saku. "Kamera ini tampaknya bukan alat perekam, melainkan... generator ketidaksesuaian visual. Ia tidak menangkap realitas, ia *memaksakannya*. Kaset-kaset VHS ini kemungkinan besar adalah hasil karya sebelumnya dari perangkat laknat ini. Seseorang, di suatu tempat, jelas memiliki terlalu banyak waktu luang dan akses tak terbatas ke kentang."
+
+Saat Profesor Quibble terus mengoceh tentang paradoks temporal dan kemungkinan keterlibatan alien yang bosan, Barnaby memperhatikan sesuatu yang ia lewatkan sebelumnya. Di sudut setiap rekaman – baik dari VHS maupun film Super 8 barunya – ada sosok yang sama, nyaris tak terlihat, sering kali sebagian tersembunyi di balik penguin menari atau kurcaci berenang. Sosok itu mengenakan topi wol yang familier dan tampak sedang memberi isyarat samar, seolah-olah menyutradarai kekacauan tersebut. Sosok itu adalah Agnes Periwinkle.
+
+## Pengakuan Komite Kekonyolan Global
+
+Dengan perasaan campur aduk antara jengkel dan sedikit ngeri (emosi yang sangat kontras dengan palet kremnya yang menenangkan), Barnaby kembali ke rumah Agnes Periwinkle, yang saat itu sedang mencoba mengajari seekor kucing cara bermain catur.
+
+"Agnes," kata Barnaby, memegang kamera Super 8 seperti barang bukti dalam persidangan yang aneh. "Ada sesuatu yang perlu Anda jelaskan tentang kamera kentang ini dan video penguin."
+
+Agnes menghela napas, meletakkan bidak ratu yang baru saja akan dimakan oleh pion kucing. "Ah, ketahuan juga," gumamnya. "Baiklah, Barnaby. Anda lihat, saya adalah anggota cabang lokal dari Masyarakat Rahasia Penganjur Keabsurdan yang Tidak Berbahaya. Tugas kami adalah menyuntikkan sedikit kekacauan yang menyenangkan ke dalam dunia yang terlalu serius ini. Kamera dan kaset itu adalah alat kami. Kami memberikannya kepada orang-orang seperti Anda, berharap mereka dapat menghargai... yah... seni kami."
+
+Barnaby menatapnya kosong. Seni? Ini adalah gangguan besar bagi jadwal katalogisasi kremnya. "Saya menghargai tawarannya, Agnes," katanya dengan sopan, "tapi saya rasa dunia saya sudah cukup absurd tanpa perlu flamingo plastik berbaris. Bisakah saya menukarnya kembali? Mungkin dengan sampel cat 'Beige Cangkang Telur Puyuh' yang saya lihat tadi?"
+
+Agnes mengangkat bahu. "Tentu saja. Setiap orang punya tingkat toleransi absurditasnya masing-masing."
+
+Barnaby meninggalkan rumah Agnes dengan perasaan lega yang aneh, membawa pulang sebuah kepingan cat kecil yang berharga. Ia memutuskan untuk menyimpan satu kaset VHS, yang berlabel "Panduan Yodeling untuk Siput Kebun", sebagai pengingat bahwa bahkan dalam dunia yang didominasi warna krem, kadang-kadang sedikit kekacauan bertenaga kentang bisa saja muncul. Profesor Quibble kemudian menerbitkan sebuah makalah berjudul "Analisis Ontologis Perangkat Proyeksi Realitas Bertenaga Umbi-umbian", yang segera dinominasikan untuk penghargaan "Publikasi Akademik Paling Tidak Dibaca Tahun Ini".
+
+---
+**Illustration:** "A dimly lit, beige-colored living room where a man resembling a startled accountant (Barnaby) stares in confusion at a TV screen showing tap-dancing penguins in a desert. Next to him, an old Super 8 camera precariously balanced on a pile of potatoes emits a faint, comical glow. In the corner, barely visible, the shadowy figure of an eccentric old lady in a wool hat gives a thumbs-up."

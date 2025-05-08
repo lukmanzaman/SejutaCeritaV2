@@ -1,0 +1,42 @@
+# Riwayat Pijar yang Gagal Total
+
+## Tentang Sebuah Noda di Memori Kolektif
+
+Buku tahunan angkatan kami, jika Anda cukup bernasib sial untuk menemukannya terselip di antara tumpukan majalah bekas di perpustakaan sekolah atau, lebih mungkin, digunakan sebagai ganjal pintu toilet guru yang rusak, memiliki satu halaman khusus. Halaman ini bukan berisi foto kelas formal atau kutipan inspiratif palsu. Tidak, halaman ini didedikasikan untuk sebuah foto. Foto yang buram, sedikit hangus di bagian pinggir, dan menampilkan sekumpulan siluet panik berlatar belakang sesuatu yang menyerupai ledakan supernova skala kecil. Di bawahnya, tertulis kapsi singkat nan ambigu: "Malam Penuh Cahaya dan Pelajaran Berharga." Tentu saja, "pelajaran berharga" adalah cara halus sekolah untuk mengatakan "bencana yang hampir membakar laboratorium kimia." Dan pusat dari bencana itu, bintang dari tragedi komedi kami, adalah sebuah lampu petromax.
+
+## Komite Ambisius dan Anggaran Minimalis
+
+Semua berawal dari Panitia Buku Tahunan Angkatan '98, sebuah kelompok yang terdiri dari individu-individu dengan tingkat optimisme yang berbanding terbalik dengan kompetensi praktis mereka. Diketuai oleh Agnes, seorang siswi dengan visi artistik setinggi Menara Eiffel namun pemahaman teknis serendah parit depan sekolah, panitia ini bercita-cita menciptakan buku tahunan yang akan dikenang sepanjang masa. Tema yang akhirnya disepakati setelah perdebatan sengit selama tiga rapat (yang sebagian besar dihabiskan untuk membahas kualitas jajanan kantin) adalah "Gema Kenangan di Bawah Naungan Bintang"—sebuah judul puitis yang sama sekali tidak mencerminkan realitas SMA kami yang lebih mirip arena pertarungan antar geng daripada taman firdaus.
+
+Masalah utama, seperti biasa, adalah dana. Joko, bendahara kami yang terkenal memiliki prinsip ekonomi seketat celana jinnya, menolak mentah-mentah usulan Agnes untuk menyewa fotografer profesional dan lampu studio. "Pemborosan!" serunya sambil memukul-mukul kalkulator Casio kesayangannya. "Kita punya Budi di seksi dokumentasi dengan kamera pinjaman ayahnya. Untuk pencahayaan,"—di sini matanya berbinar dengan ide cemerlang yang seharusnya langsung kami veto—"saya menemukan solusi hemat energi dan bernuansa vintage di pasar loak. Sebuah lampu petromax!"
+
+Keheningan melanda ruang rapat sejenak. Lampu petromax? Benda peninggalan zaman kolonial yang lebih sering diasosiasikan dengan ronda malam atau kemah pramuka daripada sesi foto buku tahunan? Agnes tampak ragu, tapi Joko dengan cepat menambahkan, "Pikirkan estetikanya! Cahayanya hangat, dramatis! Sesuai dengan tema 'Naungan Bintang' kita!" Entah bagaimana, argumen itu berhasil meyakinkan mayoritas. Keputusan fatal telah diambil.
+
+## Ekspedisi Pencahayaan Malam Hari
+
+Tanggung jawab untuk mengoperasikan artefak bercahaya ini jatuh ke tangan Dodi dari seksi perlengkapan, seorang pemuda yang antusiasmenya hanya dilampaui oleh ketidaktahuannya tentang mekanisme internal mesin pembakaran apa pun. Petunjuk penggunaan petromax—secarik kertas kumal berbau minyak tanah yang ditemukan terselip di dalamnya—tampak lebih mirip peta harta karun yang digambar oleh bajak laut mabuk daripada panduan teknis. Istilah-istilah seperti "pompa", "kaus lampu", dan "spiritus" terdengar asing di telinga Dodi, yang lebih akrab dengan tombol "on/off".
+
+Malam pemotretan dipilih di area belakang sekolah, dekat kebun singkong Pak Bon yang legendaris (legendaris karena sering menjadi TKP siswa bolos). Suasananya cukup mencekam. Satu-satunya sumber cahaya selain bulan sabit yang malu-malu adalah senter ponsel yang baterainya sekarat. Dan tentu saja, sang primadona malam: lampu petromax.
+
+Dodi, dengan panduan instruksi yang diterangi senter ponsel Budi (kamera pinjaman ayahnya ternyata tidak punya lampu kilat internal), mulai berjuang. Proses memompa terdengar seperti asma akut. Upaya menyulut spiritus menghasilkan beberapa kepulan asap hitam dan sumpah serapah pelan dari Dodi. Agnes mondar-mandir dengan cemas, mengatur pose "spontan" teman-teman sekelas yang mulai kedinginan dan mempertanyakan pilihan hidup mereka. Joko, tentu saja, berdiri di samping Dodi, memberikan instruksi yang tidak membantu seperti, "Coba pompa lebih keras!" atau "Mungkin kurang minyak tanahnya?"
+
+## Detik-detik Menuju Kehancuran Estetika
+
+Setelah perjuangan yang terasa seperti selamanya (dan mungkin memang selamanya dalam skala waktu geologis), akhirnya petromax itu menyala. Bukan nyala yang stabil dan anggun seperti di film-film drama sejarah, melainkan nyala yang berkedip-kedip gugup, mendesis seperti ular kobra yang terinjak, dan mengeluarkan cahaya kuning pucat yang membuat semua orang tampak seperti korban penyakit kuning stadium akhir.
+
+"Sempurna!" seru Agnes, mengabaikan tanda-tanda bahaya yang jelas. "Semuanya, bersiap! Budi, ambil gambar!"
+
+Budi mengangkat kamera pinjaman ayahnya, mencoba mencari fokus dalam keremangan yang aneh itu. Saat itulah terjadi. Ada beberapa versi tentang apa yang memicunya. Versi Joko adalah Dodi terlalu banyak memompa. Versi Dodi adalah Joko menyuruhnya menggunakan jenis bahan bakar yang salah (dicampur dengan sisa minuman bersoda dari rapat sebelumnya, katanya). Versi Agnes adalah seekor kucing liar berwarna oranye belang—yang entah bagaimana selalu muncul di saat-saat krusial—melompat dan menyenggol petromax. Versi Budi, sang narator yang (mungkin) tidak bisa dipercaya ini, adalah kombinasi dari semuanya, ditambah sedikit kutukan dari arwah Pak Bon yang tidak rela kebun singkongnya diinvasi.
+
+Yang jelas, petromax itu tidak meledak dalam artian Hollywood. Tidak ada bola api raksasa. Yang ada adalah suara *WHUUUSSSHHH* yang keras, diikuti semburan api pendek ke atas yang berhasil membakar ujung spanduk tema "Gema Kenangan" yang digantung di pohon terdekat, dan pancaran cahaya putih menyilaukan sesaat yang cukup untuk mengabadikan ekspresi kolektif kami: campuran antara teror, kebingungan, dan penyesalan mendalam telah bergabung dengan panitia buku tahunan. Lalu, gelap. Total. Petromax itu mati seketika, meninggalkan kami dalam kegelapan pekat, bau hangus, dan keheningan yang canggung.
+
+## Warisan Sebuah Foto Buram
+
+Kekacauan terjadi setelahnya. Ada yang berteriak, ada yang tersandung akar singkong, ada yang mencoba memadamkan api kecil di spanduk dengan sisa minuman bersoda Joko (yang ternyata memang bukan ide bagus). Pak Rahmat, guru pembimbing kami yang akhirnya muncul setelah mendengar keributan (atau mungkin mencium bau hangus dari ruang guru), hanya bisa menggelengkan kepala dan bergumam tentang masa mudanya yang lebih sederhana.
+
+Sesi foto malam itu dibatalkan. Buku tahunan kami akhirnya diisi dengan foto-foto standar hasil jepretan studio kilat di mal terdekat, minus beberapa siswa yang alisnya sedikit tidak rata akibat insiden petromax. Namun, sebagai penghormatan (atau peringatan), foto buram hasil jepretan terakhir Budi sebelum petromax menyerah pada takdirnya itu tetap dimasukkan.
+
+Hingga hari ini, jika alumni Angkatan '98 berkumpul, cerita tentang "Malam Petromax" pasti akan muncul. Detailnya selalu berubah tergantung siapa yang bercerita. Apakah kucing oranye itu benar-benar ada? Apakah Joko sengaja menyabotase demi penghematan lebih lanjut? Apakah Dodi sebenarnya agen rahasia dari sekolah saingan yang ditugaskan untuk mempermalukan kami? Kita mungkin tidak akan pernah tahu pasti. Satu-satunya hal yang jelas adalah bahwa upaya kami untuk menciptakan kenangan abadi di bawah naungan bintang justru menghasilkan satu malam penuh cahaya redup, kepanikan, dan pelajaran berharga: jangan pernah mempercayakan pencahayaan penting pada artefak pasar loak dan seorang siswa bernama Dodi.
+
+---
+**Illustration:** "A dimly lit, slightly blurry photograph capturing a chaotic night scene in a school backyard. Several teenagers in 90s attire are seen in silhouette, mid-panic, recoiling from a sputtering Petromax lantern that's emitting an overly bright, unstable yellow glow and a small plume of smoke. One figure is trying to shield their face, another looks like they're about to trip over a cassava plant root. In the foreground, slightly out of focus, is the mischievous face of an orange tabby cat looking directly at the camera with glowing eyes. The overall mood is comically disastrous and poorly lit."

@@ -1,0 +1,46 @@
+# Balada Mesin Batuk dan Jala Merajuk
+
+## Di Mana Ombak Bertemu Oli Bekas
+
+Pesisir Pantai Karang Getas bukanlah tempat yang Anda temukan di brosur pariwisata. Pasirnya tidak seputih tepung terigu cap Segitiga Biru, airnya tidak sejernih janji politisi, dan satu-satunya resor bintang lima adalah warung makan Ibu Romlah yang bintangnya hanya terlihat jelas jika Anda berdiri dengan sudut tertentu saat bulan purnama dan sedikit memicingkan mata. Di sinilah Bambang Sutisna, seorang pria yang lebih akrab dengan bau solar daripada bau laut, menjalani hidupnya.
+
+Bambang adalah seorang nelayan. Setidaknya, itulah yang tertera di KTP-nya. Kenyataannya, profesi utamanya lebih condong ke arah filsuf permesinan maritim paruh waktu, dengan spesialisasi pada rengekan halus mesin diesel satu silinder buatan tahun entah kapan yang ia beri nama "Si Dengkur". Baginya, menangkap ikan adalah efek samping yang kadang-kadang terjadi saat ia membawa Si Dengkur berjalan-jalan di laut, menguji teori terbarunya tentang hubungan antara putaran mesin per menit dan makna kehidupan secara umum.
+
+Jaringnya, sebuah pusaka lusuh yang konon pernah menjerat duyung mabuk pada zaman kakek buyutnya (sebuah cerita yang kredibilitasnya setara dengan ramalan cuaca berbasis kedutan mata), lebih sering menangkap benda-benda yang membingungkan daripada makhluk bernilai ekonomis. Pernah sekali ia menarik jaring dan menemukan koleksi lengkap tutup botol limun era 80-an, sebuah kacamata baca dengan satu lensa pecah, dan sepasang sepatu bot karet ukuran anak-anak yang tampak sangat terhina karena basah. Ikan? Hanya beberapa teri yang menatapnya dengan pandangan kolektif yang seolah berkata, "Serius, Pak? Ini lagi?"
+
+## Manual Misterius dan Ambisi Kafein Mesin
+
+Suatu pagi yang cerah—atau setidaknya, pagi yang tingkat keabu-abuannya sedikit lebih rendah dari biasanya—Bambang sedang melakukan ritual paginya: menatap Si Dengkur dengan penuh kasih sayang sambil bergumam tentang tekanan oli. Saat itulah ia memutuskan untuk, yah, benar-benar mencoba menangkap ikan. Dengan enggan, ia menebar jaring warisan itu ke perairan yang tampak sama tidak antusiasnya dengan dirinya.
+
+Ketika ia menariknya kembali beberapa jam kemudian, jaring itu terasa aneh. Berat, tapi tidak memberontak seperti ikan kakap yang sedang kesal. Perlahan, ia menariknya. Bukan ikan. Bukan tutup botol. Bukan pula sepatu bot. Yang tersangkut adalah sebuah buku. Lebih tepatnya, sebuah manual instruksi tebal bersampul plastik, dengan tulisan besar di depannya dalam aksara yang tampak seperti persilangan antara huruf Arab gundul dan coretan dokter yang sedang terburu-buru. Anehnya, di bawahnya, dalam font Times New Roman yang tampak tidak pada tempatnya, tertulis: "Panduan Komprehensif Mesin Diesel Seri 'Gungnir 7000' – Edisi Pesisir Timur Afrika".
+
+Yang lebih aneh lagi, Bambang merasa familier dengan beberapa kata di dalamnya. Rasanya seperti... Swahili Kuno? Ia samar-samar ingat pernah mendaftar kursus online gratis "Belajar Bahasa Eksotis dalam 5 Menit Sehari" beberapa tahun lalu, meskipun ia yakin yang ia klik adalah Bahasa Esperanto. Manual itu, yang entah bagaimana sebagian bisa ia terjemahkan berkat ingatan linguistiknya yang meragukan, menjanjikan hal-hal luar biasa. Bukan hanya efisiensi bahan bakar yang akan membuat perusahaan minyak menangis, tapi juga fitur revolusioner: kemampuan mengekstraksi espresso berkualitas *barista* langsung dari pipa knalpot.
+
+"Espresso... dari knalpot?" gumam Bambang, matanya berbinar membayangkan aroma kopi bercampur dengan asap solar di pagi hari. Ini adalah puncak peradaban! Si Dengkur, yang sedari tadi hanya mengeluarkan suara batuk-batuk standar, tiba-tiba mengeluarkan serangkaian getaran dan bunyi *klotak-klotak* yang tidak biasa. Bambang menepuk badan mesin itu. "Tenang, kawan tua," katanya. "Aku tidak akan menggantikanmu. Mungkin... kita bisa memodifikasimu?" Si Dengkur merespons dengan suara tersedak yang mencurigakan.
+
+## Teori Konspirasi Mekanik dan Skeptisisme Kuliner
+
+Berita tentang manual misterius dan potensi kopi knalpot menyebar secepat gosip terbaru di warung Ibu Romlah. Satu-satunya orang yang tampak lebih antusias dari Bambang adalah Pak Kardi, mekanik lokal yang bengkelnya lebih mirip kuil pemujaan kunci pas dan oli bekas.
+
+"Sudah kuduga!" seru Pak Kardi, matanya bersinar di balik kacamata lasnya yang selalu bertengger di dahi, bahkan saat tidur (menurut rumor). "Ini konspirasi global, Bambang! Perusahaan-perusahaan mesin raksasa sengaja menyembunyikan teknologi ini! Mereka ingin kita tetap bergantung pada kopi sachet!" Pak Kardi kemudian meluncurkan teori rumit yang melibatkan Illuminati, alien dari sistem bintang Pleiades, dan lobi industri gula internasional.
+
+Sementara Bambang dan Pak Kardi sibuk merancang skema untuk mengadaptasi teknologi espresso knalpot Swahili Kuno ke Si Dengkur yang semakin rewel, Ibu Romlah hanya bisa menghela napas. "Espresso knalpot," dengusnya sambil mengulek sambal terasi dengan energi yang mengintimidasi. "Memangnya pelanggan mau makan ikan bakar rasa solar? Bawa pulang ikan, Bang! Ikan! Bukan manual bahasa antah berantah!"
+
+Hari-hari berikutnya menjadi semakin absurd. Jaring Bambang terus-menerus menangkap sampah aneh: sebuah manekin tangan, koleksi kaset dangdut koplo lawas, bahkan sebuah plakat bertuliskan "Karyawan Teladan Bulan Juni" (tahunnya tidak terbaca). Si Dengkur semakin sering "batuk" dan mengeluarkan suara-suara aneh yang oleh Bambang diinterpretasikan sebagai krisis identitas mesin yang mendalam. Percobaan Pak Kardi untuk memasang saringan kopi bekas ke knalpot Si Dengkur hanya menghasilkan kepulan asap hitam pekat beraroma kacang gosong.
+
+## Pencerahan di Antara Sampah dan Kepiting
+
+Kebenaran, seperti sering terjadi dalam hidup, jauh lebih membosankan dan sedikit lebih lembap daripada teori konspirasi alien. Pencerahan datang bukan dari manual Swahili Kuno, melainkan dari keluhan Pak RT tentang tempat pembuangan sampah ilegal baru di dekat muara sungai.
+
+"Itu dia!" seru Bambang tiba-tiba, saat sedang memeriksa jaringnya yang lagi-lagi hanya berisi beberapa botol plastik dan sandal jepit putus. Ia teringat pernah salah memasang pelampung jaringnya beberapa minggu lalu, membuatnya tenggelam lebih dalam dari biasanya. Ia tidak menangkap ikan karena jaringnya sibuk menyapu dasar laut di area pembuangan sampah!
+
+Lalu bagaimana dengan manual Swahili Kuno? Jawabannya datang seminggu kemudian dalam bentuk email permintaan maaf dari sebuah perusahaan mesin Swedia bernama "FjordMotors". Ternyata, manual itu adalah bagian dari kampanye pemasaran viral yang sangat salah sasaran. Mereka mencoba menembus pasar Afrika Timur dengan menerjemahkan manual mereka menggunakan kombinasi insinyur Swedia yang mabuk *aquavit* dan versi beta Google Translate, lalu menyebarkannya melalui kontainer yang salah alamat dan akhirnya jatuh ke laut. Bahasa "Swahili Kuno" itu sebenarnya adalah Bahasa Swedia yang diterjemahkan dengan sangat, sangat buruk. Fitur espresso knalpot? Itu lelucon internal tim pemasaran yang lupa dihapus.
+
+Dan Si Dengkur yang "cemburu"? Saat Pak Kardi akhirnya setuju untuk membongkar mesin itu (setelah dibujuk dengan janji pasokan kopi gratis seumur hidup dari Ibu Romlah, dengan syarat ia berhenti bicara konspirasi), mereka menemukan penyebabnya. Bukan krisis eksistensial. Bukan pula sabotase alien. Melainkan seekor kepiting bakau yang cukup besar, entah bagaimana berhasil menyelinap masuk dan terjebak di antara piston nomor tiga, menyebabkan getaran dan suara batuk yang aneh.
+
+Bambang memperbaiki posisi pelampung jaringnya. Pak Kardi mengeluarkan kepiting dari Si Dengkur (yang kemudian berakhir di wajan Ibu Romlah menjadi kepiting saus Padang spesial). Manual Swahili-Swedia itu kini menjadi alas gelas di warung. Bambang kembali melaut. Kali ini, jaringnya berhasil menangkap beberapa ikan lumayan. Si Dengkur, bebas dari penyusup krustasea, kembali mendengkur dengan ritme yang membosankan namun menenangkan.
+
+Bambang menatap lautan. Mungkin tidak ada espresso dari knalpot. Mungkin makna hidup tidak tersembunyi dalam putaran mesin diesel. Tapi setidaknya, malam ini ada ikan bakar di meja makan. Dan itu, dalam skema besar kehidupan di Pantai Karang Getas, sudah lebih dari cukup. Meskipun, ia masih sedikit penasaran rasa kopi knalpot itu...
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene on a small, battered fishing boat named 'Si Dengkur'. A confused-looking fisherman (Bambang) is holding a ridiculously thick, plastified manual written in nonsensical pseudo-Swahili script. The boat's old diesel engine is visibly shuddering and emitting puffs of black smoke shaped like tiny, angry question marks. In the fishing net draped over the side, instead of fish, there's a collection of bizarre junk: a single rubber boot, a vinyl record, a mannequin hand giving a thumbs-up, and a grumpy-looking crab wearing a tiny party hat, peeking out from the engine casing. The overall style is cartoonish, absurd, and slightly grimy, reminiscent of quirky British humor."

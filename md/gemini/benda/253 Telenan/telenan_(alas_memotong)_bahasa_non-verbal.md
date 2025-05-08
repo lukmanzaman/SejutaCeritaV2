@@ -1,0 +1,46 @@
+# Simfoni Sayatan Sunyi
+
+## Perihal Papan dan Pesan Tak Terucap
+
+Barnaby Buttercup adalah seorang pria yang menganggap bahasa non-verbal sebagai sesuatu yang sama misteriusnya dengan resep rahasia saus tomat neneknya—semua orang mengklaim memahaminya, tapi tak seorang pun bisa menjelaskan *kenapa* mengangkat alis kiri sambil mengunyah biskuit gandum utuh secara spesifik berarti "Saya pikir celana Anda sedikit terlalu ketat untuk acara formal semacam ini." Oleh karena itu, menerima undangan—selembar kertas perkamen tebal beraroma samar serbuk gergaji mahoni—ke acara "Konklaf Telenan Agung Tahunan ke-173" membuatnya bingung melebihi kebingungannya saat mencoba merakit lemari pakaian dari Swedia hanya dengan diagram bergambar dan kunci L yang ukurannya selalu salah.
+
+Konklaf ini, sebagaimana dijelaskan dalam catatan kaki sepanjang tiga halaman yang menyertai undangan (ditulis dalam font ukuran 4 yang tampaknya sengaja dirancang untuk menguji kesabaran dan ketajaman mata), adalah pertemuan paling prestisius bagi para penganut aliran filosofi "Ekspresi Kuliner Subtil Melalui Media Kayu Pilihan." Intinya, ini adalah pesta di mana orang-orang paling penting di dunia (setidaknya, di dunia orang-orang yang sangat peduli pada alas potong) berkumpul untuk berkomunikasi, berdebat, dan menjalin aliansi politik semata-mata melalui cara mereka memilih telenan dan memotong sayuran di atasnya. Acara ini sepenuhnya sunyi. Berbicara dianggap sebagai tindakan barbar dan tidak berkelas, setara dengan menyajikan anggur merah dalam gelas plastik.
+
+Barnaby curiga undangannya adalah kesalahan administrasi tingkat kosmik, atau mungkin lelucon rumit yang didalangi oleh tetangganya, Mr. Henderson, yang masih menyimpan dendam soal insiden mesin pemotong rumput tahun lalu (detailnya melibatkan seekor flamingo taman dan banyak sekali busa sabun). Namun, rasa ingin tahu—atau mungkin hanya kebosanan akut—mendorongnya untuk hadir. Masalahnya, ia tidak punya telenan yang layak. Satu-satunya miliknya adalah sebuah papan plastik tipis berwarna krem pudar, warisan dari Bibi Mildred, yang permukaannya penuh goresan misterius yang tampak seperti peta rasi bintang yang digambar oleh seseorang yang sangat marah pada lobak.
+
+## Arena Auditif Alternatif
+
+Aula Konklaf lebih mirip kuil daripada ruang pertemuan. Udara terasa berat dengan aroma kayu cedar, jati, dan sedikit aroma bawang putih yang samar—kemungkinan sisa perdebatan filosofis sengit dari tahun sebelumnya. Para hadirin, berpakaian rapi dengan celemek sutra bordir (yang motifnya, tentu saja, menyampaikan afiliasi ideologis mereka), berdiri khidmat di belakang stasiun pemotongan masing-masing. Di setiap stasiun, terhampar koleksi telenan yang memukau: blok maple tebal yang memancarkan aura stabilitas konservatif, papan bambu ramping yang menyiratkan pemikiran progresif ramah lingkungan, bahkan beberapa spesimen eksotis dari kayu zaitun berusia seribu tahun yang berbisik tentang kearifan kuno (atau mungkin hanya berderit karena usia).
+
+Dan di sana, di sudut, berdiri Barnaby, mencengkeram telenan plastik Bibi Mildred seperti perisai darurat. Keheningan terasa memekakkan telinga. Lalu, mulailah.
+
+Seorang wanita berwajah keras dengan celemek bermotif pohon ek memulai prosesi dengan meletakkan sebatang seledri di atas telenan kenari hitamnya. Dengan pisau setajam silet, ia mulai mencincangnya dengan gerakan presisi nan agresif. Setiap *tak-tak-tak* pisaunya di papan kayu mengirimkan gelombang kejut ke seluruh ruangan. Barnaby, mencoba menguraikan pesannya berdasarkan pamflet "Pengantar Semiotika Sayatan" yang sempat ia baca sekilas di bus, menduga wanita itu sedang menyatakan ketidakpuasan mendalam terhadap kebijakan fiskal pemerintah saat ini, atau mungkin hanya tidak suka seledri. Sulit dibedakan.
+
+Di seberangnya, seorang pria berkumis lebat merespons dengan meletakkan sebongkah bawang bombay di atas telenan kayu ceri yang hangat. Ia mengirisnya menjadi cincin-cincin tipis dengan gerakan lambat dan penuh perasaan. Desahan lembut pisaunya meluncur di kayu seolah berkata, "Saya memahami keprihatinan Anda, namun mari kita pertimbangkan perspektif historis yang lebih luas," atau bisa juga, "Saya lupa membeli roti untuk makan malam."
+
+Barnaby merasa seperti penonton di pertandingan tenis yang bolanya tidak terlihat. Ia memutuskan untuk mencoba berpartisipasi. Mengingat aturan nomor 37b ("Menyatakan Kehadiran Netral"), ia meletakkan selembar daun selada di atas telenan plastiknya. Ia mencoba mengetuknya perlahan dengan jari, berharap itu berarti "Halo, saya di sini, tolong jangan perhatikan saya." Namun, suara *plik-plik* yang dihasilkan plastik murahnya terdengar sangat sumbang di tengah simfoni kayu yang harmonis. Beberapa kepala menoleh. Alis terangkat (yang menurut pamflet bisa berarti apa saja mulai dari "Wah, menarik" hingga "Dasar biadab tak berbudaya").
+
+Kegugupannya memuncak ketika sebuah telenan khusus—sebuah lempengan kayu hitam legam yang tampak menyerap cahaya—diedarkan dengan penuh hormat. Di atasnya diletakkan satu buah timun. Bukan timun biasa, tapi *Timun Pusaka Hesperides*, yang konon hanya bisa dipotong oleh orang yang hatinya murni dan teknik irisannya sempurna. Timun itu adalah pusat dari perdebatan tahun ini: "Orientasi Optimal Irisan Timun untuk Mencapai Pencerahan Gastronomi."
+
+## Sebuah Insiden Internasional (Skala Dapur)
+
+Perdebatan memanas. Seorang pria memotong timun secara diagonal di atas papan jati, menghasilkan suara *kres* tajam yang jelas-jelas merupakan argumen provokatif. Wanita berwajah keras membalas dengan irisan melintang di papan kenarinya, dentingan pisaunya penuh sarkasme dingin. Suasana begitu tegang, Barnaby yakin ia bisa mengirisnya dengan pisau mentega tumpul.
+
+Dalam kepanikannya, siku Barnaby menyenggol sesuatu. Bukan sesuatu yang biasa. Itu adalah Timun Pusaka Hesperides yang sakral. Dengan gerakan lambat yang mengerikan, timun itu menggelinding dari papan hitam legamnya dan mendarat dengan bunyi *plok* menyedihkan di atas telenan plastik Bibi Mildred.
+
+Keheningan yang tadinya sudah pekat kini menjadi absolut, vakum sonik yang menekan gendang telinga. Semua mata tertuju pada Barnaby dan timun malang di atas alas plastiknya yang penuh noda. Ini adalah penistaan tingkat tertinggi. Ini lebih buruk daripada memakai sandal jepit ke pemakaman kerajaan.
+
+Barnaby panik. Otaknya kosong. Ia harus melakukan sesuatu. Mengingat-ingat pamflet dengan putus asa, ia meraih daun selada layu yang tadi ia gunakan. Dengan gerakan acak yang dimaksudkan sebagai permintaan maaf non-verbal paling tulus, ia mulai mengusap-usap timun itu dengan daun selada di atas telenan plastiknya, menghasilkan bunyi gesekan *srek-srek* yang menyedihkan. Ia mencoba membentuk pola permintaan maaf universal—lingkaran kecil, mungkin? Atau gelombang lembut?
+
+## Revolusi yang Tidak Disengaja
+
+Anehnya, tidak ada teriakan kemarahan. Tidak ada yang pingsan (kecuali mungkin pria berkumis yang tampak sedikit pucat). Sebaliknya, ada kerutan dahi kolektif. Gerakan Barnaby yang kacau, bunyi plastiknya yang vulgar, kombinasi timun sakral dan selada layu—itu semua begitu... *baru*. Begitu... *tidak terduga*.
+
+Seorang tetua dengan janggut putih panjang, yang dikenal sebagai Sang Penjaga Tradisi Serutan Akar Bit, perlahan meletakkan pisaunya. Ia mengambil wortel dan telenan bambunya, lalu, meniru gerakan kikuk Barnaby, mulai menggosok wortel itu dengan ujung tumpul pisaunya, menghasilkan suara parutan aneh. Yang lain mengikuti. Segera, seluruh aula dipenuhi suara-suara aneh—gesekan, ketukan tak berirama, sayatan ragu-ragu pada papan-papan yang 'salah'. Simfoni kayu yang agung telah berubah menjadi konser perkusi dapur yang kacau balau.
+
+Barnaby Buttercup, pria yang bahkan tidak bisa mengartikan kedipan mata, secara tidak sengaja telah memicu revolusi dalam dunia komunikasi telenan sunyi. Ia dipuji (secara non-verbal, tentu saja, dengan anggukan kepala penuh makna dan beberapa tepukan punggung yang canggung) sebagai seorang visioner, seorang pemikir *avant-garde* yang berani menantang norma.
+
+Ia meninggalkan Konklaf satu jam kemudian, masih memeluk telenan plastiknya, sama bingungnya seperti saat ia datang. Ia ditawari posisi kehormatan sebagai "Kurator Utama Timun Hesperides," yang ia tolak dengan mengangkat bahu (yang secara keliru diartikan sebagai penolakan rendah hati yang mendalam). Di luar, Mr. Henderson sedang menyiram tamannya. Barnaby hanya mengangguk, tidak yakin apa arti anggukan itu dalam konteks pasca-Konklaf. Mungkin ia baru saja menyatakan perang soal batas pagar lagi. Atau mungkin ia hanya menyapa. Bahasa non-verbal, pikir Barnaby, benar-benar merepotkan. Mungkin lebih baik ia menulis surat saja lain kali.
+
+---
+**Illustration:** "A panicked, bewildered man in an ill-fitting suit (Barnaby Buttercup) stands holding a cheap, scratched plastic cutting board with a single slice of cucumber and a wilted lettuce leaf on it. He's surrounded by stern, elegantly dressed figures in chef hats holding magnificent, ornate wooden cutting boards, looking utterly shocked and confused at Barnaby's absurd display in a grand, temple-like hall filled with chopping stations. The lighting is dramatic, highlighting the contrast between the mundane plastic board and the sacred wooden ones."

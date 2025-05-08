@@ -1,0 +1,54 @@
+# Saga Alpukat Prasejarah
+
+## Dimulainya Kegemparan Hijau Berlemak
+
+Di sudut terpencil peta yang bahkan enggan diakui oleh layanan pemetaan digital paling canggih sekalipun, terselip Desa Mekar Sehat Sentosa. Nama yang, harus diakui, terdengar seperti slogan kampanye penyuluhan kesehatan yang terlalu bersemangat dan sedikit putus asa. Desa ini bukanlah tempat biasa; ia adalah episentrum sebuah gerakan kultus gaya hidup yang berpusat pada satu keyakinan fundamental: supremasi absolut lemak nabati. Penduduknya, sekumpulan individu yang telah meninggalkan hiruk-pikuk kota demi udara bersih dan kadar kolesterol yang patut diteladani, menghabiskan hari-hari mereka dengan yoga matahari terbit, meditasi kesadaran penuh pada tekstur biji chia, dan, tentu saja, konsumsi lemak nabati dalam jumlah yang akan membuat ahli gizi konvensional mengerutkan dahi hingga membentuk pola mirip peta topografi pegunungan Andes.
+
+Tokoh sentral dalam kosmologi nabati ini adalah Bambang Purnomo. Seorang mantan akuntan yang menemukan pencerahan bukan di bawah pohon Bodhi, melainkan di bawah pohon alpukat jenis *Hass* miliknya sendiri, Bambang adalah nabi tak resmi dari agama lemak baik. Kebun alpukatnya, yang dirawat dengan dedikasi mendekati fanatisme religius (lengkap dengan jadwal penyiraman yang disinkronkan dengan fase bulan dan daftar putar musik klasik khusus untuk merangsang produksi omega-3), dianggap sebagai tanah suci. Alpukat-alpukatnya bukan sekadar buah; mereka adalah manifestasi fisik dari kebajikan, kesehatan, dan serat larut. Bambang sering terlihat berbicara lembut pada pohon-pohonnya, sebuah praktik yang dianggap warga lain sebagai eksentrik yang menggemaskan, atau bukti bahwa terlalu banyak lemak nabati mungkin memiliki efek samping yang belum terdokumentasi.
+
+Kehidupan di Mekar Sehat Sentosa berjalan dalam ritme yang tenang dan dapat diprediksi, seperti detak jantung seseorang yang baru saja menyelesaikan sesi pernapasan dalam selama satu jam. Sampai, tentu saja, hari ketika ketenangan itu diguncang oleh kedatangan Profesor Alamsyah dan penemuannya yang paling tidak masuk akal.
+
+## Ketika Batu Bertemu Buah Mentega
+
+Profesor Alamsyah adalah figur yang kehadirannya saja sudah cukup untuk membuat alis terangkat. Dengan janggut yang tampaknya memiliki kehidupan sendiri dan kacamata yang selalu melorot ke ujung hidung, ia memperkenalkan dirinya sebagai "arkeolog interdisipliner dengan fokus pada peradaban agraris pra-aksara". Tidak ada yang cukup yakin apa artinya itu, tetapi kedengarannya cukup penting untuk membuatnya diizinkan menggali lubang-lubang kecil yang mencurigakan di seluruh desa. Izinnya untuk menggali di tanah suci kebun alpukat Bambang diperoleh melalui metode yang melibatkan banyak sanjungan tentang kualitas lemak tak jenuh tunggal alpukat Bambang dan sedikit penyesatan verbal mengenai tujuan sebenarnya dari "eksplorasi geo-historis" tersebut.
+
+Dan kemudian, terjadilah. Di antara akar-akar pohon alpukat favorit Bambang (yang diberi nama "Alfredo"), cangkul Profesor Alamsyah membentur sesuatu yang keras. Bukan batu biasa, bukan pula sisa-sisa proyek bangunan yang gagal dari dekade sebelumnya. Yang diangkat dari tanah gembur yang kaya nutrisi itu adalah sebuah objek batu berbentuk aneh, pipih di satu sisi, agak runcing di sisi lain, dengan lubang di bagian tengah yang tampak terlalu sempurna untuk hasil kerja alam. Itu adalah, tanpa keraguan sedikit pun di benak Profesor Alamsyah yang mudah bersemangat, sebuah kapak batu. Tapi bukan sembarang kapak batu.
+
+"Ini dia!" seru Profesor, mengangkat artefak itu tinggi-tinggi seolah sedang mempersembahkannya kepada dewa-dewa arkeologi yang mungkin atau mungkin tidak ada. "Bukti definitif! Peradaban *Homo Avocadus*!"
+
+Bambang, yang sedang melakukan inspeksi rutin kadar kelembaban tanah, mendekat dengan ekspresi campuran antara penasaran dan jengkel karena ritual paginya terganggu. "Homo apa?" tanyanya, menyipitkan mata pada benda batu itu.
+
+"Homo Avocadus! Manusia Alpukat Purba!" jelas Profesor dengan antusiasme yang menular (atau mengkhawatirkan, tergantung sudut pandang). "Peradaban yang hilang, yang memuja buah ini!" Ia menunjuk ke arah Alfredo dengan hormat. "Kapak ini bukan alat perang, Tuan Purnomo. Ini adalah alat ritual! Mungkin digunakan untuk membelah alpukat suci pertama setiap musim panen!"
+
+Berita penemuan ini menyebar lebih cepat daripada gosip tentang siapa yang ketahuan menyelundupkan sepotong keju hewani ke dalam desa. Dalam sekejap, Mekar Sehat Sentosa terbelah menjadi dua kubu yang saling bertentangan.
+
+## Perang Dingin Alpukat vs Kapak
+
+Di satu sisi adalah Kubu Alpukat Murni, dipimpin oleh Bambang Purnomo yang geram. Baginya, penemuan ini adalah gangguan, sebuah penodaan terhadap kesucian kebunnya. Lebih buruk lagi, ia mulai mengembangkan teori konspirasi yang rumit bahwa Profesor Alamsyah sebenarnya adalah agen yang disusupkan oleh lobi industri lemak hewani transnasional, yang bertujuan untuk mendiskreditkan superioritas lemak nabati dengan mengaitkannya pada praktik "primitif". "Mereka iri dengan indeks massa tubuh kita yang ideal!" gelegar Bambang dalam pertemuan darurat komite desa (yang biasanya membahas jadwal kompos bersama).
+
+Di sisi lain adalah Kubu Kapak Suci, yang dengan cepat mengadopsi Profesor Alamsyah sebagai pemimpin spiritual mereka. Mereka terpikat oleh gagasan bahwa nenek moyang mereka mungkin adalah penyembah alpukat yang bijaksana, yang entah bagaimana berhasil membangun peradaban hanya dengan kekuatan lemak tak jenuh tunggal. Mereka mulai melihat kapak batu itu sebagai relik suci, sumber kebijaksanaan kuno yang dapat membimbing mereka menuju pencerahan nutrisi yang lebih tinggi. Diskusi tentang resep *smoothie* terbaru digantikan oleh perdebatan sengit tentang kemungkinan makna simbolis dari goresan-goresan samar di permukaan kapak.
+
+Situasi memanas. Pawai damai pro-alpukat (yang membawa spanduk bertuliskan "Lemak Nabati Hari Ini, Kesehatan Selamanya!") berpapasan dengan prosesi khidmat pro-kapak (yang anggotanya mencoba berjalan sambil menyeimbangkan alpukat di kepala mereka sebagai penghormatan kepada Homo Avocadus). Bambang mencoba melawan dengan mengumumkan penciptaan "Guacamole Mahakudus", yang resepnya ia klaim didapat melalui meditasi mendalam di bawah Alfredo. Sementara itu, Profesor Alamsyah berusaha merekonstruksi "Ritual Pembelahan Alpukat Suci" menggunakan kapak temuannya, sebuah upaya yang berakhir dengan beberapa jari yang nyaris terpotong dan banyak alpukat yang terbuang sia-sia (sebuah dosa besar di Mekar Sehat Sentosa).
+
+Beberapa warga yang lebih pragmatis mencoba melakukan investigasi independen. Mereka menemukan bungkus dendeng sapi di dekat lubang galian, yang langsung dianggap Bambang sebagai bukti tak terbantahkan keterlibatan industri daging. Namun, temuan itu segera dibantah ketika terungkap bahwa bungkus itu milik seorang turis yang tersesat minggu lalu, yang melarikan diri dari desa setelah ditawari "sosis" berbahan dasar jamur untuk ketiga kalinya. Kebuntuan pun terjadi, dibumbui dengan aroma alpukat matang dan ketegangan yang bisa dipotong dengan… yah, mungkin bukan dengan kapak batu itu.
+
+## Pencerahan yang Tak Terduga dan Sedikit Memalukan
+
+Kebenaran, seperti yang sering terjadi dalam situasi yang sangat konyol, datang dari sumber yang paling tidak terduga. Bukan dari analisis karbon Profesor yang hasilnya terus berubah-ubah, bukan pula dari intuisi nabati Bambang. Kebenaran datang dari seorang anak berusia delapan tahun bernama Dinda, yang lebih tertarik pada tekstur kapak batu itu daripada signifikansi historisnya yang diperdebatkan.
+
+Saat orang dewasa sibuk berdebat tentang interpretasi goresan yang tampak seperti spiral mistis, Dinda, dengan jari-jarinya yang kecil dan rasa ingin tahu yang belum tercemar oleh teori konspirasi lemak, mengusap-usap permukaan kapak yang kasar. Di bawah lapisan tanah kering dan patina waktu (atau mungkin hanya lumut biasa), ia merasakan sesuatu yang lain. Sebuah ukiran kecil, hampir tak terlihat.
+
+"Ini ada gambar sendok garpu," celetuknya polos.
+
+Semua perdebatan terhenti. Profesor Alamsyah merebut kapak itu (dengan hati-hati, mengingat insiden sebelumnya) dan mengamatinya di bawah kaca pembesar darurat yang dibuat dari dasar botol kombucha. Bambang mendekat, skeptis tapi penasaran.
+
+Benar saja. Di salah satu sisi kapak, terukir dengan jelas – meskipun sangat kecil – logo sendok dan garpu yang saling bersilang, diapit oleh dua huruf: "G.M."
+
+Setelah beberapa saat kebingungan kolektif, disusul dengan pencarian panik di arsip internet desa (yang kecepatannya setara dengan pertumbuhan stalaktit), jawabannya ditemukan. "G.M." adalah singkatan dari "Guacamole Master", sebuah perusahaan alat dapur yang gagal total di akhir tahun 1970-an. Produk andalan mereka? "Kapak Batu Guacamole Prasejarah Otentik" – sebuah alat penghancur alpukat yang dirancang secara ergonomis (menurut brosur mereka) agar terlihat seperti artefak kuno sebagai gimmick pemasaran yang naas. Rupanya, salah satu prototipe atau produk awal mereka terkubur di tempat yang sekarang menjadi kebun Bambang.
+
+Jadi, pada akhirnya, kedua kubu itu benar, sekaligus salah total, dengan cara yang paling memalukan. Kapak itu memang berhubungan dengan alpukat, tetapi bukan sebagai objek pemujaan kuno, melainkan sebagai alat dapur retro yang gagal. Homo Avocadus tidak pernah ada, kecuali mungkin sebagai nama maskot perusahaan yang tidak pernah diluncurkan.
+
+Keheningan canggung menyelimuti Desa Mekar Sehat Sentosa. Wajah-wajah memerah, bukan karena paparan sinar matahari pagi, tetapi karena rasa malu kolektif. Namun, seperti sifat dasar manusia (atau setidaknya sifat dasar penduduk desa ini), rasa malu itu dengan cepat bermetamorfosis. Bambang dan Profesor Alamsyah, setelah bertukar pandang penuh pengertian yang aneh, terlihat berbisik-bisik di sudut. Kabar burung segera menyebar: mereka berencana meluncurkan lini produk baru: "Guacamole Prasejarah Otentik Mekar Sehat Sentosa", menggunakan Kapak Batu Guacamole Master sebagai cetakan untuk versi replika. Karena jika ada satu hal yang lebih baik daripada lemak nabati murni atau artefak kuno, itu adalah kesempatan untuk mengkomersialkan keduanya. Desa pun kembali tenang, setidaknya sampai obsesi berikutnya muncul.
+
+---
+**Illustration:** "A chaotic village meeting scene in a health-obsessed village. On one side, a man in yoga pants (Bambang) fanatically holds up a perfect avocado. On the other side, an eccentric professor with a wild beard (Profesor Alamsyah) reverently presents a stone axe that looks suspiciously like a kitchen gadget. Villagers are divided, some holding pro-avocado signs, others pro-axe signs, all looking confused but passionate. In the foreground, a small child points nonchalantly at a tiny fork-and-spoon logo carved onto the stone axe, unnoticed by the arguing adults. The style should be whimsical and absurd, reminiscent of Douglas Adams' book covers."

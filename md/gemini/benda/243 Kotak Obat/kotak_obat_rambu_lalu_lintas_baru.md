@@ -1,0 +1,78 @@
+# Misteri Simpang Siur Obat Batuk
+
+Bapak Kusnandar Pilu, seorang apoteker pensiunan yang mendedikasikan masa tuanya untuk mengkurasi kotak obat pribadinya—sebuah peti kayu jati seukuran lemari es mini—menemukan tujuan hidup baru ketika rambu-rambu lalu lintas di Kota Penuh Pusingan mulai memberikan nasihat kesehatan yang sangat spesifik. Di kota yang tata letak jalannya dirancang oleh seseorang yang tampaknya terinspirasi oleh usus dua belas jari yang kusut, penambahan rambu-rambu aneh ini awalnya disambut Bapak Kusnandar dengan antusiasme seorang filatelis yang baru menemukan prangko langka bergambar capung bersin. Namun, antusiasme ini segera berubah menjadi kekacauan berskala kota yang hanya bisa diselesaikan oleh kombinasi kebetulan, eliksir rasa durian, dan kendaraan roda tiga yang sering cegukan.
+
+## ## Kedatangan Rambu-Rambu Aneh di Kota Penuh Pusingan
+
+Kota Penuh Pusingan, sebuah metropolis yang namanya secara akurat menggambarkan kondisi mental rata-rata pengemudi setelah lima menit bernavigasi di jalannya, selalu bangga akan keunikannya. Mereka memiliki festival tahunan untuk merayakan kaus kaki yang hilang sebelah, sebuah patung perunggu raksasa berbentuk sendok garpu bengkok di alun-alun utama, dan sistem penomoran rumah yang tampaknya didasarkan pada urutan acak bilangan prima. Namun, tidak ada yang mempersiapkan warga untuk munculnya rambu lalu lintas generasi baru.
+
+Rambu pertama muncul di persimpangan Jalan Berputar Lima Kali dan Gang Buntu Tiba-Tiba. Bentuknya standar, bulat dengan bingkai merah, tetapi alih-alih menampilkan simbol larangan parkir atau batas kecepatan, rambu itu bergambar sebutir pil kapsul berwarna hijau limau dengan tulisan di bawahnya: "BELOK KIRI JIKA MERASA SEDIKIT MERIANG."
+
+Bapak Kusnandar Pilu, yang kebetulan sedang melintas dengan kendaraan kesayangannya, "Si Cegukan"—sebuah bemo modifikasi roda tiga berwarna kuning telur asin yang bunyinya memang mirip orang cegukan kronis—hampir menabrak pot bunga bougenville raksasa milik kantor kelurahan. "Luar biasa!" gumamnya, matanya berbinar. Ia segera menepi, mengeluarkan buku catatan kecil dari saku kemeja batiknya yang selalu rapi, dan mencatat temuan itu. "Meriang... hmm, parasetamol 500mg atau mungkin kompres air hangat? Rambu ini kurang spesifik soal dosis."
+
+Hari-hari berikutnya, rambu-rambu serupa bermunculan seperti jamur di musim hujan setelah festival kaus kaki hilang. Di dekat pasar induk, sebuah rambu berbentuk termometer raksasa menyarankan: "JAGA JARAK AMAN BILA SUHU TUBUH ANDA DI ATAS 37.5°C." Di depan gedung bioskop yang hanya memutar film dokumenter tentang kehidupan plankton, sebuah rambu menampilkan gambar botol obat batuk dengan instruksi: "DILARANG MEMBUNYIKAN KLAKSON JIKA TENGGOROKAN ANDA GATAL."
+
+Warga Kota Penuh Pusingan, yang sudah terbiasa dengan keanehan, bereaksi dengan cara yang beragam. Ada yang mengabaikannya sama sekali, menganggapnya sebagai proyek seni publik yang gagal. Ada yang mencoba mematuhinya dengan sungguh-sungguh, menyebabkan kemacetan parah ketika para pengemudi berhenti di tengah jalan untuk memeriksa suhu tubuh atau berkonsultasi dengan aplikasi kesehatan di ponsel pintar mereka. Ada pula yang melihatnya sebagai peluang bisnis; penjual jamu gendong kini mangkal di persimpangan-persimpangan strategis, menawarkan "Ramuan Anti Meriang Khusus Belok Kiri."
+
+Bapak Kusnandar, tentu saja, berada di garda depan pematuhan. Ia bahkan mulai merencanakan rute hariannya berdasarkan potensi gejala penyakit yang mungkin ia rasakan. "Hari ini sepertinya agak masuk angin," katanya pada Resep, burung beo peliharaannya yang bertengger di dasbor Si Cegukan. "Sebaiknya kita ambil jalur yang melewati rambu 'Prioritaskan Pengguna Jalan yang Membutuhkan Kerokan'." Resep, yang hanya bisa meniru suara tablet effervescent larut dalam air, menjawab dengan suara mendesis berbusa yang meriah.
+
+## ## Kotak Obat Sebagai Kompas Moral
+
+Bagi Bapak Kusnandar, kotak obatnya bukan sekadar kumpulan medikamen; itu adalah arsip kesehatannya, peta farmakologis jiwanya. Setiap botol sirup, lembaran tablet, dan gulungan perban memiliki cerita dan tempatnya sendiri dalam ekosistem peti kayu jati tersebut. Dengan munculnya rambu-rambu baru ini, kotak obatnya mendapatkan fungsi tambahan: sebagai alat interpretasi dan kompas moral di jalan raya.
+
+"Lihat, Resep," ujar Kusnandar suatu pagi, sambil memegang sebotol sirup obat batuk berwarna coklat pekat di depan paruh si burung beo. "Rambu di ujung jalan sana menyarankan 'Kecepatan Maksimal 30 km/jam Jika Batuk Berdahak'. Menurut komposisi sirup ini, yang mengandung *Guaifenesin* dan *Bromhexine*, batuk saya jelas masuk kategori berdahak. Maka, kita harus patuh." Si Cegukan pun melaju dengan kecepatan siput yang kekenyangan, sementara Resep mengeluarkan suara mirip orang berkumur.
+
+Obsesi Kusnandar mencapai puncaknya ketika ia mulai mengkategorikan rambu-rambu tersebut berdasarkan jenis obat yang tersirat. Ada "Zona Analgesik" di sekitar Jalan Sakit Kepala Berdenyut, "Area Antihistamin" di dekat Taman Bunga Bersin Abadi, dan "Distrik Laksatif" yang—untungnya—berada di pinggiran kota dekat pabrik pengolahan tapioka.
+
+Ia bahkan membuat peta Kota Penuh Pusingan versinya sendiri, dengan legenda yang menghubungkan setiap rambu dengan obat spesifik dari kotak obatnya. Peta ini menjadi begitu rumit sehingga menyerupai diagram sirkuit sebuah superkomputer yang dirancang oleh apoteker yang sedang demam.
+
+Namun, tidak semua orang mengapresiasi dedikasi Kusnandar. Pak Polisi Bingung, seorang petugas lalu lintas veteran dengan kumis melintang yang selalu tampak seolah-olah baru saja kehilangan kunci motornya, sering dibuat pusing oleh interpretasi harfiah Kusnandar.
+
+"Pak Kusnandar," tegur Pak Polisi Bingung suatu sore, ketika Kusnandar menghentikan Si Cegukan di tengah persimpangan ramai untuk mengukur tekanan darahnya menggunakan tensimeter digital portabel. "Rambu 'Berhenti Bila Merasa Pusing Tujuh Keliling' itu metafora, Pak! Bukan instruksi medis literal!"
+
+"Tapi, Pak Polisi," balas Kusnandar dengan nada sungguh-sungguh, sambil menempelkan stetoskop mainan ke dadanya sendiri. "Bagaimana saya tahu kalau pusing saya hanya enam keliling atau sudah mencapai tujuh keliling jika tidak diperiksa? Ini menyangkut kepatuhan pada peraturan kesehatan publik!" Pak Polisi Bingung hanya bisa memijat pelipisnya, kumisnya bergetar karena frustrasi.
+
+Sementara itu, Ibu Laksmi Lakban, Kepala Dinas Notifikasi Publik yang Sangat Spesifik (sebuah dinas yang baru dibentuk bulan lalu untuk menangani keluhan tentang warna pot bunga di kantor kelurahan), mencoba mengambil alih situasi. Ia mengeluarkan serangkaian memo internal dan siaran pers yang mencoba menjelaskan "filosofi di balik rambu-rambu inovatif" tersebut, menggunakan jargon birokrasi yang begitu rumit sehingga malah menambah kebingungan. Memo nomor 34/NPSS/V/2024, misalnya, menyatakan bahwa rambu 'Kurangi Kecepatan Jika Kembung' adalah bagian dari "Inisiatif Pengelolaan Angin Perkotaan Berbasis Empati Gas Lambung." Tidak ada yang mengerti apa maksudnya, tapi kedengarannya sangat resmi.
+
+## ## Eliksir Durian dan Bundaran Puyeng
+
+Kekacauan mencapai puncaknya di Bundaran Puyeng Tujuh Keliling, sebuah lingkaran setan lalu lintas yang terkenal karena kemampuannya membuat pengemudi paling berpengalaman pun merasa perlu mempertanyakan pilihan hidup mereka. Di tengah bundaran ini, suatu pagi, muncul sebuah instalasi rambu lalu lintas yang paling ambisius: sebuah layar LED raksasa yang terhubung ke sensor lalu lintas dan, entah bagaimana, ke database gejala penyakit umum.
+
+Layar itu menampilkan instruksi dinamis yang berubah tergantung kepadatan lalu lintas dan, tampaknya, fase bulan. Pagi itu, layarnya menampilkan pesan berkedip: "LALU LINTAS PADAT MERAYAP! DETEKSI GEJALA: 'NOSTALGIA AKUT AKIBAT STRES PERJALANAN'. SARAN: KONSUMSI SEGERA KENANGAN MANIS MASA KECIL ATAU OBAT PENENANG HERBAL DENGAN AROMA MELATI." Di bawahnya, gambar-gambar acak kincir angin mainan, permen kapas, dan botol-botol kecil berwarna amber berputar-putar.
+
+Bundaran Puyeng Tujuh Keliling seketika berubah menjadi tempat parkir massal terbesar dalam sejarah Kota Penuh Pusingan. Pengemudi panik. Ada yang mencoba menelepon ibu mereka untuk meminta cerita pengantar tidur masa kecil. Ada yang mulai menyanyikan lagu anak-anak dengan nada fals. Ada yang membongkar kotak P3K mobil mereka, mencari apa saja yang beraroma melati.
+
+Bapak Kusnandar, yang terjebak tepat di depan layar raksasa itu, merasa terpanggil. "Nostalgia akut!" serunya pada Resep. "Ini dia saatnya!" Ia merogoh ke dalam kotak obatnya yang berharga, melewati deretan parasetamol, vitamin C dosis tinggi, dan minyak kayu putih cap Tiga Kaki Terbang, mencari harta karunnya yang paling berharga: sebotol kecil "Eliksir Kejernihan Pikiran Rasa Durian Montong." Ini adalah ramuan impor langka yang ia dapatkan dari seorang tabib keliling misterius bertahun-tahun lalu, yang konon dapat menjernihkan pikiran dan membangkitkan kenangan indah—meskipun efek sampingnya termasuk keinginan tak tertahankan untuk makan ketan.
+
+Dengan tangan sedikit gemetar karena antisipasi (dan getaran mesin Si Cegukan), ia membuka botol eliksir tersebut. Aroma durian yang menusuk hidung namun—bagi Kusnandar—penuh kenangan, segera memenuhi kabin sempit Si Cegukan. Resep bersin keras, suara yang anehnya mirip gabungan suara kucing tersedak dan bel sepeda rusak.
+
+Tepat ketika Kusnandar hendak meneteskan eliksir itu ke bawah lidahnya sesuai petunjuk (yang tertulis dalam aksara tak dikenal di botolnya), Si Cegukan, seolah ikut merasakan stres situasi, mengeluarkan suara cegukan paling keras dalam sejarah operasinya. Guncangan itu membuat botol eliksir terlepas dari tangan Kusnandar dan isinya tumpah ruah mengenai dasbor reyot Si Cegukan, tepat di atas panel kontrol radio tuanya yang sudah dimodifikasi dengan berbagai tombol dan kabel tambahan oleh Kusnandar sendiri dalam upayanya menciptakan "sistem audio terapeutik."
+
+## ## Frekuensi Aneh dan Fase Kedua yang Direncanakan (Katanya)
+
+Cairan kental berwarna kuning keemasan itu merembes masuk ke dalam celah-celah panel radio. Seketika, terjadi reaksi yang aneh. Radio tua itu mulai mengeluarkan suara statis yang berderak-derak, diselingi dengan potongan-potongan lagu keroncong lawas dan suara orang membacakan resep bolu kukus. Lampu-lampu kecil di dasbor berkedip tak beraturan seperti kunang-kunang disko. Lalu, hening sejenak.
+
+Tiba-tiba, layar LED raksasa di Bundaran Puyeng Tujuh Keliling berkedip liar. Gambar-gambar kincir angin dan botol obat menghilang, digantikan oleh tulisan kaligrafi berwarna hijau menenangkan: "MOHON MAAF ATAS KETIDAKNYAMANAN PSIKOSOMATIS YANG DITIMBULKAN. MARI KITA TENANGKAN DIRI DENGAN SECANGKIR TEH HERBAL HANGAT."
+
+Di seluruh kota, rambu-rambu lalu lintas kesehatan lainnya ikut berubah. Rambu 'Belok Kiri Jika Meriang' kini menampilkan gambar secangkir teh chamomile dengan tulisan: "Belok Kiri Perlahan, Nikmati Perjalanan." Rambu 'Dilarang Klakson Jika Tenggorokan Gatal' berubah menjadi: "Bernyanyilah dengan Lembut Jika Merasa Perlu." Rambu di depan bioskop plankton kini menyarankan: "Ambil Napas Dalam, Bayangkan Lautan Tenang."
+
+Kekacauan berangsur mereda, digantikan oleh kebingungan yang lebih tenang dan sedikit rasa lega. Para pengemudi mulai menurunkan tensimeter mereka dan mematikan aplikasi diagnosis mandiri. Beberapa bahkan benar-benar mulai bersenandung pelan.
+
+Di tengah Bundaran Puyeng, Bapak Kusnandar menatap dasbornya yang lengket oleh eliksir durian, lalu ke layar LED yang kini menampilkan resep teh jahe serai. "Luar biasa," gumamnya lagi, kali ini dengan nada berbeda. "Terapi gelombang radio aroma durian. Aku harus mencatat ini." Resep, mungkin mencium sisa aroma eliksir, mengeluarkan suara yang sangat mirip orang berkata "Montong..." dengan nada puas.
+
+Keesokan harinya, Ibu Laksmi Lakban mengadakan konferensi pers darurat. Dengan senyum lebar dan setumpuk grafik berwarna-warni yang tampaknya tidak relevan, ia mengumumkan bahwa perubahan mendadak pada rambu-rambu itu adalah "Fase Kedua yang Terencana dari Program Kesejahteraan Lalu Lintas Holistik."
+
+"Setelah fase awal 'Diagnosis Partisipatif'," katanya dengan penuh percaya diri, "kita kini memasuki fase 'Relaksasi Terpandu'. Ini semua bagian dari visi jangka panjang kami untuk menciptakan ekosistem transportasi yang tidak hanya efisien, tetapi juga mendukung kesehatan mental dan spiritual warga." Ketika seorang wartawan bertanya mengapa 'Fase Kedua' bertepatan dengan tumpahnya eliksir durian di Bundaran Puyeng, Ibu Laksmi hanya tersenyum misterius dan berkata, "Sinkronisitas adalah bagian dari desain universal... dan anggaran dinas kami."
+
+Pak Polisi Bingung, yang kini mendapat instruksi baru dari Dinas Notifikasi Publik yang Sangat Spesifik, terlihat mencoba mengatur lalu lintas dengan gerakan-gerakan yang menyerupai tai chi yang sangat canggung. Ia tampak lebih bingung dari sebelumnya, tetapi setidaknya tidak ada lagi pengemudi yang berhenti mendadak untuk memeriksa denyut nadi mereka.
+
+## ## Kesimpulan Penuh Aroma Durian
+
+Sumber asli dari rambu-rambu aneh itu tidak pernah secara resmi terungkap. Teori berkisar dari peretas iseng yang juga penggemar pengobatan alternatif, hingga proyek rahasia dari Dinas Kesehatan Hewan yang salah sasaran. Namun, penjelasan yang paling masuk akal, meskipun tidak pernah diakui secara publik, adalah bahwa eliksir durian Bapak Kusnandar yang tumpah di atas radio modifikasi Si Cegukan secara tidak sengaja mengaktifkan dan kemudian 'menenangkan' sebuah sistem siaran publik eksperimental yang sudah lama terlupakan. Sistem ini, yang dipasang pada tahun 1970-an oleh seorang penemu eksentrik yang percaya bahwa gelombang radio dapat menyembuhkan masuk angin, ternyata terhubung ke jaringan rambu lalu lintas digital yang baru dipasang. Eliksir itu, dengan komposisi kimianya yang unik dan mungkin sedikit magis, bertindak sebagai katalis sekaligus penawar.
+
+Kota Penuh Pusingan akhirnya beradaptasi dengan rambu-rambu 'Fase Kedua' ini. Mereka menjadi fitur kota yang unik, seperti patung sendok garpu bengkok atau festival kaus kaki hilang. Turis datang untuk berfoto dengan rambu "Kurangi Kecepatan, Hirup Udara Segar Perlahan."
+
+Bapak Kusnandar Pilu menemukan keseimbangan baru. Ia masih merawat kotak obatnya dengan cermat, tetapi kini ia juga menghabiskan waktu mencoba mereplikasi efek eliksir duriannya. Ia bahkan berhasil memasarkan produk sampingan: "Penyegar Udara Mobil 'Harmoni Bundaran' - Aroma Durian Lembut untuk Perjalanan Tanpa Stres." Produk itu tidak terlalu laku, tapi memberinya sesuatu untuk dilakukan. Si Cegukan masih cegukan, Resep masih meniru suara tablet larut, dan Kota Penuh Pusingan tetaplah penuh pusingan, tetapi kini dengan sedikit lebih banyak aroma teh herbal dan, samar-samar, bau durian di persimpangan tertentu. Kadang-kadang, panduan yang paling aneh pun bisa membawa kita ke tujuan yang tak terduga, meskipun jalannya sedikit berputar-putar.
+
+---
+**Illustration:** "A chaotic city intersection (Kota Penuh Pusingan) at the 'Bundaran Puyeng Tujuh Keliling' roundabout. In the center, a giant LED traffic sign flickers with calming text about herbal tea. Stuck in traffic is a sputtering, yellow, three-wheeled vehicle ('Si Cegukan') with a frantic-looking elderly man (Bapak Kusnandar Pilu) inside, staring at spilled golden liquid (Durian Elixir) on his bizarrely modified radio dashboard. A parrot ('Resep') sits on the dashboard. Other drivers look confused but calmer than before. A traffic cop ('Pak Polisi Bingung') in the background attempts to direct traffic using awkward Tai Chi poses."

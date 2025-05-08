@@ -1,0 +1,40 @@
+# Gravitasi Itu Opini Populer Saja
+
+## Perihal Kompetisi Paling Tidak Perlu Tahun Ini
+
+Kota Antah Berantah, sebuah pemukiman yang terkenal karena dua hal: populasi tupai yang agresif secara tidak wajar dan kecenderungannya untuk menyelenggarakan acara-acara yang membuat orang luar menggaruk-garuk kepala, kini menjadi tuan rumah "Kejuaraan Turun Angin Tahunan ke-1: Edisi Tali Rafia Super Kuat". Jangan tertipu oleh namanya yang megah; ini pada dasarnya adalah alasan bagi orang-orang dewasa untuk melompat dari atap balai kota (yang untungnya hanya satu lantai, sebuah fakta yang sering diabaikan dalam materi promosi) sambil memegang payung yang telah 'ditingkatkan keamanannya' dengan sejumlah besar tali rafia.
+
+Sponsor utama acara ini, PT. Gulungan Abadi Jaya, produsen tali rafia terkemuka di tiga kecamatan, mengklaim bahwa inisiatif ini adalah bagian dari program "Keselamatan Vertikal Kreatif" mereka. Kenyataannya, ini adalah upaya putus asa dari divisi pemasaran setelah kampanye "Ikat Apapun dengan Rafia!" mereka gagal total meningkatkan penjualan di kalangan komunitas pengikat layang-layang profesional. Kepala Pemasaran, seorang pria bernama Barnabas Pundi, bersikeras bahwa mengikat manusia ke payung dengan produk mereka akan menunjukkan "kekuatan tarik superior dalam kondisi gravitasi minor yang disimulasikan". Apa artinya itu, tidak ada yang benar-benar yakin, termasuk Barnabas sendiri, tetapi kedengarannya cukup penting untuk ditulis di spanduk.
+
+## Para Ksatria Langit (Versi Anggaran Terbatas)
+
+Peserta kompetisi ini adalah kumpulan individu yang, bisa dibilang, memiliki interpretasi unik tentang konsep risiko dan imbalan. Ada Pak Tejo, pensiunan guru fisika yang menghabiskan tiga minggu terakhir menghitung "koefisien gesek optimal antara kanvas payung poliester dan molekul udara lembab", menggunakan rumus yang ia klaim diturunkan dari mimpi setelah makan terlalu banyak tape ketan. Hasil perhitungannya menyimpulkan bahwa ia membutuhkan tepat 17,3 meter tali rafia warna biru langit (warna lain, menurutnya, akan mengganggu "harmoni aerodinamis").
+
+Lalu ada Ibu Ratmi, seorang penjual jamu gendong yang percaya bahwa ramuan terbarunya, "Jamu Anti-Gravitasi Ringan", akan memberinya keunggulan. Ia berencana meminum satu liter penuh sebelum melompat, dan payungnya dihiasi dengan untaian tali rafia berwarna-warni yang dikepang menyerupai ular naga – sebuah pilihan estetika yang, menurutnya, akan "menenangkan roh angin". Strategi pengikatannya melibatkan simpul-simpul kompleks yang ia pelajari dari buku panduan pramuka tahun 1978 yang ditemukan di pasar loak.
+
+Dan jangan lupakan Budi "Si Kilat" Santoso, seorang pemuda pengangguran yang motivasinya sederhana: hadiah utama berupa pasokan tali rafia gratis selama setahun dan voucher makan bakso senilai lima puluh ribu rupiah. Payungnya adalah payung golf besar yang ia temukan di tempat sampah, dan strateginya adalah menggunakan sebanyak mungkin tali rafia – merah, kuning, hijau, biru – hingga payungnya lebih mirip kepompong raksasa daripada alat bantu turun. Ia yakin bahwa volume semata akan mengalahkan fisika.
+
+## Prosedur Pra-Penerbangan yang Rumit (dan Mungkin Sia-sia)
+
+Persiapan sebelum lompatan adalah tontonan tersendiri. Panitia, yang terdiri dari sukarelawan lokal yang tampaknya dipilih berdasarkan kemampuan mereka untuk terlihat sibuk tanpa benar-benar melakukan apa pun, mondar-mandir dengan clipboard. Ada "Inspektur Keamanan Payung", seorang remaja bernama Dodo yang tugasnya adalah menusuk-nusuk kanvas payung dengan jari telunjuk sambil bergumam, "Hmm, ya, terlihat... seperti payung."
+
+Prosedur pengikatan tali rafia diawasi oleh perwakilan dari PT. Gulungan Abadi Jaya, yang membawa alat pengukur ketegangan digital yang canggih. Alat ini berbunyi 'bip' secara acak, yang ditafsirkan oleh perwakilan tersebut sebagai indikasi "integritas struktural yang memadai". Pak Tejo memprotes keras ketika perwakilan tersebut mencoba menambahkan tiga sentimeter tali rafia ekstra pada konstruksinya, mengklaim itu akan "merusak kalkulasi presisi" miliknya. Perdebatan sengit tentang fisika teoretis dan praktik pengikatan rafia pun terjadi, hanya untuk diakhiri ketika Ibu Ratmi menawari mereka berdua segelas jamu.
+
+Budi "Si Kilat" Santoso, sementara itu, masih sibuk melilitkan gulungan tali rafia ke-12 di sekitar gagang payungnya dan sebagian tubuhnya. Ia tampak seperti mumi berwarna pelangi yang canggung. Ketika ditanya tentang tekniknya, ia hanya menjawab, "Lebih banyak lebih baik, kan? Seperti topping meses di roti." Logika yang sulit dibantah, terutama jika Anda tidak terlalu peduli pada hasil akhirnya.
+
+## Momen Kebenaran (atau Sesuatu yang Menyerupainya)
+
+Akhirnya, saat yang ditunggu-tunggu tiba. Pak Tejo, dengan keyakinan ilmiah yang teguh, melangkah ke tepi atap. Ia memeriksa arlojinya, mengangguk pada angin (yang tidak membalas anggukannya), lalu melompat. Payungnya terbuka dengan bunyi 'plop' yang agak menyedihkan. Selama sepersekian detik, ia tampak melayang, persis seperti prediksinya. Kemudian, ia mulai turun dengan kecepatan yang, terus terang, tidak jauh berbeda dari jika ia hanya melompat biasa tanpa payung. Tali rafia birunya berkibar dengan anggun di belakangnya, sama sekali tidak berkontribusi pada perlambatan, tetapi setidaknya warnanya serasi dengan langit. Pendaratannya di tumpukan kardus bekas (fasilitas keamanan resmi kompetisi) lebih merupakan 'gedebuk' daripada 'pendaratan lembut'.
+
+Selanjutnya Ibu Ratmi. Setelah menenggak sisa jamunya, ia melompat dengan teriakan perang yang aneh. Payung ularnya terbuka, dan ia mulai berputar-putar tak terkendali. Apakah ini efek jamu atau aerodinamika kepangan rafia, tidak ada yang tahu. Pendaratannya lebih merupakan serangkaian pantulan sebelum akhirnya berhenti di dekat Pak Tejo, tampak sedikit pusing tetapi bersikeras bahwa jamunya bekerja "lebih baik dari yang diharapkan".
+
+Terakhir, Budi "Si Kilat" Santoso. Karena terbungkus begitu banyak tali rafia, ia harus digulingkan ke tepi atap oleh dua sukarelawan. Saat ia jatuh, payung golfnya gagal terbuka sepenuhnya karena terjerat oleh lapisan-lapisan rafia. Hasilnya adalah ia turun seperti sebuah karung cucian berwarna-warni, mendarat dengan bunyi 'bluk' yang empuk di atas tumpukan kardus. Hebatnya, ia tidak terluka, mungkin karena efek bantalan dari ratusan meter tali rafia yang melilitnya.
+
+## Epilog yang Tidak Terlalu Penting
+
+Juara pertama secara kontroversial diberikan kepada Budi, bukan karena tekniknya, tetapi karena ia menggunakan produk sponsor paling banyak. Pak Tejo mengajukan protes resmi, melampirkan grafik dan persamaan setebal 50 halaman, yang segera hilang di tumpukan birokrasi balai kota. Ibu Ratmi mulai menjual "Jamu Pendaratan Aman" di tempat, yang laris manis di kalangan penonton yang tiba-tiba merasa sedikit tidak aman berdiri di tanah datar.
+
+Barnabas Pundi dari PT. Gulungan Abadi Jaya menyatakan acara tersebut sukses besar, mengumumkan rencana untuk "Kejuaraan Turun Angin Tahunan ke-2: Edisi Rafia Berkilau", meskipun tidak ada yang bertanya. Di sudut lain, tupai-tupai agresif kota itu mulai mengumpulkan sisa-sisa tali rafia, mungkin merencanakan kompetisi versi mereka sendiri. Atau mungkin mereka hanya suka barang berkilauan. Dengan tupai, Anda tidak pernah benar-benar tahu. Yang jelas, gravitasi di Kota Antah Berantah hari itu tetap bekerja seperti biasa, terlepas dari pendapat populer segelintir warganya yang berani (atau hanya kurang perhitungan).
+
+---
+**Illustration:** "A slightly overweight, middle-aged man in a homemade 'flight suit' made mostly of brightly colored plastic raffia string, awkwardly strapped to a large, similarly raffia-covered golf umbrella, plummeting comically towards a pile of cardboard boxes from a low, one-story building roof. Several equally eccentric onlookers watch with expressions mixing mild concern and amusement. The overall style is whimsical and absurd, reminiscent of a low-budget, small-town festival gone slightly wrong."

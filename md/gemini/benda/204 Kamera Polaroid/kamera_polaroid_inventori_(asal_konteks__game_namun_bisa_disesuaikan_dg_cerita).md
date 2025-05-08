@@ -1,0 +1,44 @@
+# Kamera Penyimpan Segalanya Reginald
+
+## Sebuah Penemuan yang Seharusnya Tidak Terjadi
+
+Reginald Piffle adalah tipe pria yang menganggap puncak kegembiraan hidup adalah menemukan kecocokan sempurna antara tutup botol soda edisi terbatas tahun 1987 dengan katalog yang ia susun secara alfabetis berdasarkan kandungan karbonasi rata-rata. Hidupnya berjalan di jalur yang sangat lurus, sangat dapat diprediksi, dan, terus terang, sangat membosankan, bahkan bagi seekor siput kebun yang sedang merenungi pilihan kariernya. Sampai suatu hari Sabtu yang mendung, ketika ia tersandung—secara harfiah—pada sebuah kamera di pasar loak yang seharusnya lebih cocok menjadi properti film fiksi ilmiah anggaran rendah tahun 70-an.
+
+Kamera itu besar, berwarna krem pudar yang ganjil, dan memiliki lebih banyak kenop serta tombol daripada panel kontrol pembangkit listrik tenaga nuklir skala kecil. Di sisinya tertera tulisan samar: "Itemiser 5000 - Solusi Penyimpanan Portabel Anda". Reginald, yang naluri kolektornya berkedut hebat melihat keanehan ini, membelinya seharga dua pound sterling dan sebungkus permen mint basi, merasa telah melakukan tawar-menawar abad ini. Di dalamnya masih ada satu pak film aneh bermerek "QuantumCapture Film – Hasil Seketika, Konsekuensi Mungkin Nanti". Terdengar menjanjikan, pikir Reginald, dengan cara yang sama seperti peringatan "Jangan Tekan Tombol Merah Ini" terdengar menjanjikan bagi orang yang jari-jarinya gatal.
+
+## Insiden Tutup Botol yang Menguap
+
+Kembali di apartemennya yang rapi secara obsesif, Reginald memutuskan untuk menguji penemuan barunya. Objek uji coba pertama yang jelas adalah rak pajangan koleksi tutup botol kesayangannya. Ia mengangkat Itemiser 5000—yang ternyata lebih berat dari seekor anjing basset yang kurang berolahraga—membidik, dan menekan tombol merah besar yang jelas bertuliskan "AKTIVASI DIMENSI SAKU". Ada suara *fwomp* yang aneh, seperti bantal sofa yang tiba-tiba menyerah pada kehidupan, disertai kilatan cahaya ungu pucat.
+
+Hasilnya adalah selembar foto Polaroid yang perlahan muncul dari slot kamera. Foto itu menampilkan rak pajangan tutup botolnya dengan detail sempurna. Namun, ketika Reginald menurunkan kamera, ia mendapati bahwa rak pajangan *yang asli* beserta seluruh isinya telah lenyap. Lenyap total. Tidak ada bekas debu, tidak ada tanda-tanda keberadaan sebelumnya, hanya kekosongan yang sangat rapi di dinding tempatnya dulu berada.
+
+Panik mulai merayapi Reginald seperti lumut pada batu yang lembap. Ia mengguncang-guncang foto itu, sebuah refleks yang tertanam dari era Polaroid kuno, sambil bergumam putus asa. Tiba-tiba, dengan suara *plop* yang sama anehnya, rak pajangan itu muncul kembali di tempatnya semula, sedikit miring, seolah baru saja kembali dari liburan singkat yang membingungkan di dimensi lain. Tutup botolnya berantakan, tapi ada. Reginald menatap foto di tangannya, lalu ke rak, lalu kembali ke foto. Sebuah ide yang mengerikan sekaligus cemerlang mulai terbentuk di benaknya yang biasanya dipenuhi klasifikasi tutup botol.
+
+## Kenyamanan Kuantum Sehari-hari
+
+Minggu-minggu berikutnya adalah kabut penemuan dan eksperimen bagi Reginald. Itemiser 5000 menjadi perpanjangan tangannya. Kunci apartemen? *Fwomp*. Masuk foto. Dompet? *Fwomp*. Aman di saku foto. Daftar belanjaan? *Fwomp*. Tersimpan rapi. Ia bahkan berhasil menginventarisir seluruh belanjaan mingguan dari supermarket dalam satu jepretan panorama yang ambisius, meskipun proses materialisasinya di dapur kemudian melibatkan hujan brokoli beku dan beberapa kaleng kacang polong yang mendarat di tempat yang sangat tidak terduga.
+
+Apartemen Reginald kini dipenuhi tumpukan foto QuantumCapture. Setiap foto adalah portal mini ke objek yang tersimpan. Mengambil kunci mobil melibatkan pencarian panik di antara puluhan foto, mengguncangnya dengan keras hingga kunci itu melompat keluar dengan percikan statis kecil dan bau samar ozon. Ini adalah sistem yang kacau, tidak efisien, dan berpotensi menimbulkan bencana, tetapi Reginald menganggapnya sebagai puncak kenyamanan modern. Ia bahkan mulai memberi label pada foto-fotonya dengan spidol permanen: "Sikat Gigi", "Remote TV (Yang Hilang)", "Kaos Kaki Kiri yang Entah Kenapa Selalu Sendirian".
+
+Salah satu kenop misterius di kamera, yang berlabel "Pengaturan Realitas Partikel", biasanya ia biarkan pada posisi "Stabil (Sebagian Besar)". Ia pernah mencoba memutarnya ke "Agak Goyah" saat menginventarisir teko tehnya, dan teko itu muncul kembali dengan pola bunga yang berbeda dan bersiul lagu kebangsaan Mongolia saat air mendidih. Ia segera mengembalikannya ke pengaturan semula.
+
+## Tragedi Patung Kurcaci Taman
+
+Masalah dimulai pada suatu Selasa sore yang cerah ketika Reginald mencoba memotret seekor burung robin langka yang hinggap di pagar taman tetangganya, Mildred Periwinkle. Mildred adalah wanita tangguh yang merawat tamannya dengan fanatisme seorang diktator negara kecil, dan permata mahkotanya adalah patung kurcaci taman bernama Norbert. Norbert adalah makhluk keramik yang mengerikan dengan senyum beku dan tatapan mata yang seolah-olah mengetahui semua dosa masa lalumu. Reginald membenci Norbert dengan sepenuh hati.
+
+Saat mencoba membidik burung robin itu, tangan Reginald gemetar karena beratnya Itemiser 5000. Pada saat yang genting, ia tersandung pot bunga kosong. *Fwomp!* Kilatan ungu. Foto yang dihasilkan tidak menunjukkan burung robin, melainkan close-up sempurna dari wajah menyeringai Norbert si kurcaci. Dan di taman Mildred, di tempat Norbert seharusnya berdiri dengan angkuh, kini hanya ada sepetak tanah kosong yang mencurigakan.
+
+Keringat dingin membanjiri Reginald. Menginventarisir kunci atau sekaleng kacang polong adalah satu hal. Menginventarisir properti paling berharga milik tetangga yang berpotensi berbahaya adalah hal lain sama sekali. Ia tahu ia harus mengembalikan Norbert sebelum Mildred menyadarinya. Masalahnya, film QuantumCapture miliknya hampir habis. Hanya tersisa dua lembar. Dan ia ingat pernah membaca peringatan kecil di kotak film: "Tidak disarankan untuk objek dengan nilai sentimental tinggi atau kesadaran semu. Hasil dapat bervariasi. Mungkin melibatkan sedikit jeritan."
+
+## Operasi Pemulangan Norbert
+
+Malam itu, berbekal selembar foto Norbert dan lembar film terakhirnya, Reginald menyelinap ke taman Mildred seperti ninja yang kelebihan berat badan dan kurang latihan. Rencananya sederhana: arahkan foto ke tempat semula, guncang dengan kekuatan yang tepat, dan berharap Norbert muncul kembali tanpa terlalu banyak keributan atau efek samping kuantum yang aneh.
+
+Tentu saja, tidak ada yang berjalan sesuai rencana. Pertama, ia menginjak alat penyiram otomatis yang menyemprotkannya dengan air dingin. Kedua, kucing Mildred, seekor monster berbulu bernama Jenderal Fluffernutter, memutuskan untuk menguntitnya seolah-olah ia adalah seekor tikus gemuk yang sangat menarik. Ketiga, saat ia akhirnya berhasil mencapai lokasi Norbert dan mulai mengguncang foto itu, ia menyadari bahwa kenop "Pengaturan Realitas Partikel" entah bagaimana terputar ke posisi "Sangat Tidak Stabil - Semoga Beruntung!".
+
+Dengan suara *ploop-fizzle-wobble* yang mengkhawatirkan, Norbert muncul kembali. Namun, ada yang sedikit berbeda. Topi keramiknya kini sedikit miring, senyumnya tampak lebih sinis, dan salah satu tangannya terangkat seolah sedang memberi hormat ala Romawi kuno. Lebih buruk lagi, saat proses materialisasi yang goyah itu, Reginald secara tidak sengaja menjatuhkan lembar film terakhirnya, yang langsung menangkap gambar… Jenderal Fluffernutter yang sedang mendesis. *Fwomp!* Kucing itu lenyap dalam kilatan ungu.
+
+Reginald berdiri terpaku, memegang foto seekor kucing yang sangat marah, dengan Norbert yang tampak fasis mengawasinya dalam kegelapan, dan menyadari bahwa kenyamanan kuantum mungkin memiliki harga yang terlalu mahal. Setidaknya, ia masih punya satu lembar film untuk mengeluarkan kucing itu. Pertanyaannya adalah, apakah kucing itu akan keluar dalam kondisi yang sama seperti saat masuk? Dan apakah ia masih akan menganggapnya sebagai tikus gemuk yang menarik, atau sebagai ancaman eksistensial yang harus segera dieliminasi? Mungkin sebaiknya ia mulai menginventarisir dirinya sendiri sebelum Mildred keluar.
+
+---
+**Illustration:** "A portly, bewildered man in pyjamas (Reginald Piffle) standing in a moonlit garden, frantically shaking a Polaroid photo from which a garden gnome with a crooked hat and a vaguely sinister grin is emerging with a strange 'ploop-fizzle-wobble' effect. A fluffy, angry cat is mid-vanish in a purple flash nearby, captured accidentally by another falling Polaroid film sheet. The scene should look chaotic, absurd, and slightly pathetic, in a Douglas Adams-esque style."

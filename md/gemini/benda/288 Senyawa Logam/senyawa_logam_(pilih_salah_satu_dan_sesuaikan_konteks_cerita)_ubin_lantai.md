@@ -1,0 +1,50 @@
+# Ketika Lantai Lebih Ekspresif Daripada Tetangga Anda
+
+## Awal Mula Keanehan Keramik
+
+Semua dimulai pada hari Selasa yang sangat biasa, begitu biasa sehingga kalender pun tampak enggan membalik halamannya. Saya, Dimas, seorang individu yang mencoba menjalani hidup dengan tingkat kebingungan minimal (usaha yang seringkali gagal), pertama kali menyadari ada sesuatu yang tidak beres dengan ubin keramik di lorong Apartemen Cemara Asri III. Ubin-ubin itu, yang biasanya menampilkan pola bunga matahari kusam peninggalan dekade lalu dengan ketidakpedulian yang membanggakan, kini tampak… berdenyut. Bukan berdenyut seperti jantung yang sehat, lebih seperti kedutan gugup sebelum ujian matematika yang belum Anda pelajari.
+
+Tentu saja, kemungkinan besar saya hanya kurang tidur, atau mungkin efek samping dari kopi instan merek "Semangat Pagi Walau Dompet Menjerit" yang saya tenggak tiga cangkir. Namun, perasaan aneh itu menetap, seperti tamu tak diundang yang meminjam uang dan tak pernah mengembalikannya. Kegelisahan kolektif tampaknya mulai merayap di antara para penghuni, meskipun tak ada yang berani menyuarakannya secara terbuka, mungkin takut dianggap gila atau, lebih buruk lagi, diminta iuran tambahan oleh Bu Susi, pengelola apartemen sekaligus Ratu Tak Terbantahkan urusan administrasi dan gosip lantai dasar.
+
+Kecurigaan saya semakin menguat ketika Bu Susi, dengan pengumuman yang ditempel menggunakan selotip bekas di papan pengumuman yang sama kusamnya dengan ubin, memberitahukan kedatangan penghuni baru di unit 3B: seorang pria paruh baya bernama Pak Budi. Profesinya, menurut selebaran perkenalan diri yang ditulis tangan dengan huruf kapital tak beraturan, adalah "Konsultan Kekuatan Material dan Penasihat Estetika Struktural". Sebuah jabatan yang terdengar begitu penting sekaligus begitu ambigu, seperti "Pengamat Profesional Pertumbuhan Rumput".
+
+## Intervensi Titanium Tingkat Spiritual
+
+Pak Budi tidak butuh waktu lama untuk membuat kehadirannya terasa. Bukan dengan pesta selamat datang atau keributan renovasi, melainkan dengan serangkaian aktivitas nokturnal yang mencurigakan di lorong apartemen. Beberapa kali saya memergokinya berjongkok, mengoleskan cairan perak berkilauan ke permukaan ubin menggunakan kuas cat bekas, sambil menggumamkan sesuatu yang terdengar seperti campuran antara tabel periodik, mantra pengusir nyamuk, dan lirik lagu pop melankolis.
+
+Ketika ditanya, Pak Budi dengan senyum lebar dan mata berbinar (yang mungkin efek cairan peraknya) menjelaskan bahwa dia sedang melakukan "optimalisasi friksi permukaan berbasis titanium" untuk meningkatkan "integritas struktural ubin" dan, sebagai bonus, membuatnya "secara energetik tidak menarik bagi serangga rendahan seperti kecoa". Dia menyebutnya sebagai proyek pribadi untuk "memberikan kembali kepada komunitas". Sebuah penjelasan yang membuat saya lebih bingung daripada tercerahkan, seperti membaca manual perakitan furnitur Swedia dalam bahasa Klingon.
+
+Dan kemudian, keanehan itu benar-benar dimulai. Ubin-ubin di lorong tidak lagi hanya berdenyut samar. Mereka mulai mengekspresikan diri. Ubin di depan unit Pak RT yang terkenal galak selalu berwarna merah padam. Ubin di depan pintu Bu Ratih, janda kembang kompleks, berubah menjadi merah muda cerah setiap kali Pak Dodi dari lantai atas lewat. Ubin di depan pintu saya? Abu-abu kusam yang menyedihkan, mencerminkan kondisi rekening bank saya dengan akurasi yang menyakitkan.
+
+Tak hanya itu, laporan-laporan aneh bermunculan. Ada yang mendengar dengungan halus dari lantai saat tepat tengah malam, seperti paduan suara kulkas yang sedang meditasi. Seorang kurir pizza menolak naik ke lantai tiga karena, menurutnya, ubin di dekat tangga "memancarkan aura penghakiman atas pilihan topping nanasnya". Kucing kesayangan Bu Susi, si Meng, yang biasanya berjalan dengan keanggunan seorang bangsawan feodal, kini melompat dari satu keset ke keset lain, menghindari kontak langsung dengan lantai seolah-olah keramik itu terbuat dari lahar panas atau, lebih buruk lagi, brokoli.
+
+Bu Susi awalnya mencoba menepis semua keluhan. "Itu cuma efek cat baru," katanya suatu hari, meskipun tidak ada pengecatan yang terjadi sejak kompleks ini dibangun di era ketika celana cutbray dianggap puncak mode. "Atau mungkin kalian semua kurang piknik," tambahnya, sebuah solusi universal ala Bu Susi untuk segala masalah, mulai dari keran bocor hingga krisis identitas.
+
+Saya mencoba mendekati Pak Budi lagi, berharap mendapatkan penjelasan yang, jika tidak logis, setidaknya konsisten. Yang saya dapatkan adalah kuliah satu jam tentang bagaimana "lapisan titanium nano-infused" yang dia aplikasikan mampu "beresonansi dengan medan bio-elektromagnetik penghuni", menciptakan "antarmuka emosional-keramik" yang revolusioner. Dia bahkan mengeluarkan grafik yang digambar di belakang kalender bekas, penuh panah acak, simbol alkimia, dan apa yang tampak seperti resep gulai kambing. Intinya, dia berhasil membuat sesuatu yang sudah aneh menjadi lebih membingungkan secara eksponensial. Dia menyebut mahakaryanya ini "Titanium Tingkat Spiritual".
+
+## Terkuaknya Misteri Cairan Perak
+
+Situasi mencapai puncaknya ketika terjadi pertengkaran hebat antara Pak Ahmad dan Bu Ahmad di unit 2A. Penyebabnya? Ubin di depan pintu mereka secara konsisten menampilkan warna ungu gelap, warna yang menurut majalah gosip murahan yang dibaca Bu Ahmad adalah "warna kecurigaan dan perselingkuhan". Pak Ahmad bersikeras dia hanya lembur, tapi ubin berkata lain.
+
+Didorong oleh rasa putus asa dan keingintahuan yang tak tertahankan (dan mungkin sedikit kebosanan), saya memutuskan melakukan investigasi kecil-kecilan. Target saya: tempat sampah komunal di belakang blok apartemen, sebuah harta karun berupa informasi yang diabaikan dan sisa-sisa kehidupan urban. Setelah menggali melewati lapisan kantong plastik berbau misterius dan kulit durian, saya menemukannya: sebuah tabung logam perak yang familier.
+
+Labelnya tidak bertuliskan "Titanium Murni Grade Aerospace" atau "Formula Rahasia Kekuatan Material". Tidak. Label itu dengan jelas menyatakan: "**Pembersih Kerak Kamar Mandi EKSTRA KUAT – Edisi Eksperimental GALAXY GLOW!**" Di bawahnya, dengan huruf sangat kecil yang butuh kaca pembesar dan niat kuat untuk membacanya, tertera peringatan: "*Peringatan: Dapat menyebabkan perubahan warna tak terduga pada permukaan keramik dan porselen. Efek samping visual sementara (termasuk pendaran halus dan perubahan warna berbasis suhu/kelembaban) mungkin terjadi. Jangan dihirup. Jauhkan dari jangkauan logika sehat.*"
+
+Saat itu juga, potongan puzzle terakhir jatuh ke tempatnya. Gumaman Pak Budi saat "mengaplikasikan titanium"? Setelah diputar ulang dalam ingatan saya yang kadang bisa diandalkan, itu bukanlah formula ilmiah atau mantra kuno. Itu adalah lirik lagu dangdut koplo populer, "Kerinduan di Kamar Mandi", yang dinyanyikan dengan tempo sangat lambat dan penuh perasaan.
+
+Saya segera mengkonfrontasi Pak Budi, yang sedang asyik mengukur "tingkat kebahagiaan" ubin di depan lift menggunakan penggaris kayu dan kompas mainan. Tanpa sedikit pun rasa malu, dia mengakui segalanya. Dia bukan konsultan metalurgi. Dia adalah pensiunan distributor alat-alat dapur inovatif (baca: aneh dan tidak berguna) yang merasa bosan di masa pensiunnya. Tabung pembersih itu adalah warisan dari pamannya, seorang "penemu amatir" yang koleksi penemuannya lebih banyak menimbulkan ledakan kecil daripada paten.
+
+"Saya hanya ingin sedikit meramaikan suasana, Mas Dimas," katanya dengan nada santai. "Lagipula, titanium itu kan keren. Terdengar canggih. Siapa sangka pembersih kamar mandi bisa se-ekspresif ini?"
+
+## Epilog Keramik yang (Hampir) Normal
+
+Reaksi para penghuni terhadap pengungkapan ini sungguh beragam, sebuah spektrum emosi yang bahkan ubin titanium palsu pun akan kesulitan menampilkannya. Ada yang marah besar, menuntut ganti rugi atas "stres emosional akibat lantai yang terlalu jujur". Ada yang tertawa terbahak-bahak, menganggapnya sebagai lelucon terbaik tahun ini. Ada pula, yang paling aneh, segelintir orang yang tampak kecewa karena "keajaiban" itu ternyata hanya produk kimia pembersih. Pak RT, misalnya, tampak sedih karena ubin di depan pintunya kembali ke warna bunga matahari kusam, kehilangan "indikator kemarahan" yang menurutnya cukup praktis.
+
+Bu Susi, tentu saja, hanya peduli pada satu hal: biaya pembersihan. Pak Budi, di bawah ancaman denda sewa seumur hidup, akhirnya setuju untuk mencoba mengembalikan ubin ke kondisi semula, sebuah tugas yang terbukti hampir mustahil karena formula "Ekstra Kuat" itu benar-benar memenuhi janjinya.
+
+Pak Budi akhirnya pindah beberapa minggu kemudian, meninggalkan jejak samar kilauan perak di beberapa sudut lorong dan kenangan absurd tentang lantai yang bisa membaca suasana hati. Kabarnya, dia terlihat di kompleks apartemen sebelah, sedang menawarkan jasa "peningkatan feng shui struktural menggunakan energi piramida kuantum".
+
+Hidup di Apartemen Cemara Asri III perlahan kembali normal, atau senormal mungkin di tempat di mana lantai pernah lebih jujur daripada kebanyakan politisi. Ubin-ubin itu kini sebagian besar diam, meskipun kadang-kadang, di malam yang sangat sunyi, jika Anda mendengarkan dengan saksama, Anda mungkin masih bisa menangkap dengungan halus atau melihat kilatan warna aneh dari sudut mata Anda. Atau mungkin, itu hanya efek kopi instan lagi. Siapa yang tahu? Di dunia ini, kadang batas antara titanium spiritual dan pembersih kamar mandi memang setipis keramik itu sendiri.
+
+---
+**Illustration:** "A slightly bewildered man in pajamas staring down at a floor tile in a drab apartment hallway. The tile is glowing a faint, moody purple color, while a nearby cat haughtily refuses to step on it, opting instead to hopscotch between small rugs. In the background, a man resembling a slightly mad scientist (Pak Budi) is sneakily painting another tile with a brush dipped in a comically oversized, bubbling silver can labeled 'GALAXY GLOW Bathroom Cleaner - Probably Not Titanium'."

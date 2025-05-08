@@ -1,0 +1,48 @@
+# Alat Potong Penjinak Angin
+
+## Sebuah Perangkat Revolusioner (Konon)
+
+Budi Prasetyo baru saja mengakuisisi sebuah benda yang, menurut brosur mengkilap yang menyertainya, akan merevolusi tidak hanya dapurnya, tetapi mungkin juga hukum fisika dasar seperti yang kita kenal. Benda itu adalah "Pengisap Hampa Partikelir Atmosferik seri Gamma-9", sebuah nama yang terdengar jauh lebih mengesankan daripada wujudnya yang mirip persilangan antara pengering rambut yang kelebihan berat badan dan teko listrik yang sedang mengalami krisis identitas. Di dunia yang lebih sederhana, orang mungkin menyebutnya pompa vakum. Tapi Budi, yang baru saja membaca tiga paragraf pertama manualnya (sebelum menyerah karena sakit kepala akibat diagram panah yang saling bertabrakan), bersikeras pada nama resminya.
+
+"Ini bukan sekadar penyedot debu, lho," katanya pada cermin di lorong apartemennya, sambil mempraktikkan ekspresi wajah seorang visioner. "Ini adalah gerbang menuju efisiensi kuliner tingkat sub-molekuler." Cermin itu tidak berkomentar, kemungkinan besar karena ia benda mati dan tidak terlalu peduli pada efisiensi sub-molekuler, terutama sebelum sarapan.
+
+Pompa vakum itu—maaf, *Pengisap Hampa Partikelir Atmosferik*—diduga mampu melakukan hal-hal ajaib. Brosurnya menjanjikan kemampuan untuk "mengekstraksi esensi kelembapan berlebih dari sayuran tanpa merusak struktur selnya", "mengawetkan kesegaran roti hingga tingkat kuantum", dan yang paling menarik bagi Budi, "menghilangkan aroma tak sedap dari tangan juru masak melalui manipulasi medan ionik lokal". Budi sangat membenci bau bawang yang menempel di jarinya setelah memasak. Ia menganggapnya sebagai penghinaan pribadi dari alam semesta.
+
+## Eksperimen Awal yang Sedikit Mengecewakan
+
+Percobaan pertama adalah pada musuh bebuyutannya: aroma bawang. Setelah mengiris bawang dengan semangat seorang samurai yang sedang menghadapi musuh terakhirnya, Budi mengarahkan moncong Gamma-9 ke tangannya. Ia menekan tombol berlabel "Purifikasi Ionik Personal". Alat itu mengeluarkan suara *whirrrrr* yang melengking, seperti kucing yang terkejut oleh timun, dan Budi merasakan sensasi geli aneh di ujung jarinya. Bau bawangnya memang sedikit berkurang, tapi digantikan oleh bau ozon samar dan, yang lebih aneh, tangannya terasa... lembek. Seperti jeli rasa jeruk yang baru saja menjalani sesi terapi intensif dan kehilangan semua ketegasannya. Sensasi itu berlangsung selama lima menit yang membingungkan sebelum tangannya kembali normal, meskipun bau bawangnya sudah kembali dengan kekuatan penuh, seolah-olah baru saja mengambil napas dalam-dalam dan kembali untuk balas dendam.
+
+"Hmm, mungkin intensitasnya terlalu rendah," gumam Budi, mencatat hasil eksperimennya di buku catatan bergaris dengan judul "Proyek Vakumisasi Kuliner: Fase Alfa". Ia tidak mempertimbangkan kemungkinan bahwa alat itu mungkin hanya meniupkan udara bermuatan listrik, seperti alat pengering rambut murahan.
+
+Percobaan kedua melibatkan sepotong roti tawar yang mulai menunjukkan tanda-tanda penuaan dini. Mengikuti instruksi (yang ia tafsirkan secara bebas), Budi memasukkan roti ke dalam kantong plastik khusus yang disertakan, lalu menggunakan Gamma-9 untuk menyedot udaranya. Prosesnya berjalan lancar, kantong itu mengerut seperti buah prem kering. "Sempurna!" seru Budi. Namun, ketika ia mencoba mengambil roti itu keesokan harinya untuk sarapan, ia menemukan bahwa roti itu telah mencapai tingkat kekerasan yang biasanya hanya ditemukan pada batu fondasi bangunan era Romawi. Giginya hampir menyerah saat mencoba menggigitnya. Roti itu mungkin awet, tapi dengan cara yang sama seperti fosil dinosaurus yang awet—tidak terlalu menggugah selera.
+
+## Papan Kayu Tua yang Tak Dianggap
+
+Di tengah kekacauan eksperimental ini, tergeletaklah sebuah objek yang tampak kontras dengan teknologi canggih (atau setidaknya, sok canggih) di sekitarnya: sebuah telenan kayu tua. Telenan itu sudah menemani Budi sejak ia pindah ke apartemen itu, warisan dari penghuni sebelumnya yang meninggalkannya bersama tunggakan tagihan listrik dan kecoak yang sangat filosofis. Permukaannya penuh goresan silang-menyilang, saksi bisu dari ribuan bawang yang telah menemui ajalnya dan wortel yang dipotong dengan presisi yang meragukan. Ada satu goresan aneh di sudutnya, berbentuk seperti spiral logaritmik yang terputus, tapi Budi selalu menganggapnya sebagai hasil ketidaksengajaan saat mencoba memotong labu siam yang sangat keras kepala. Ia sering menggunakan telenan itu, tanpa pernah berpikir lebih jauh tentang asal-usul atau sifatnya. Itu hanyalah sepotong kayu datar, berfungsi sebagaimana mestinya. Atau begitulah pikirnya.
+
+## Ambisi Vakum yang Berlebihan
+
+Tidak terpengaruh oleh kegagalan awal, Budi memutuskan untuk meningkatkan taruhannya. Proyek berikutnya: "Devakumisasi Kalori Kentang Goreng". Teorinya, yang ia kembangkan setelah membaca artikel sains populer yang salah ia pahami, adalah bahwa kalori dapat "diisap" keluar dari makanan menggunakan gradien tekanan mikro. Ia menggoreng seporsi kentang, menatanya dengan hati-hati di atas telenan kayu tua itu (karena meja dapurnya sudah penuh dengan komponen Gamma-9 yang dibongkar pasang), dan mengarahkan moncong pengisap ke arah kentang.
+
+Ia memilih pengaturan "Manipulasi Densitas Subtansi" (sebuah tombol yang kemungkinan besar hanya mengubah kecepatan kipas). Gamma-9 berdengung lebih keras kali ini, mengeluarkan semburan udara hangat yang berbau plastik terbakar. Kentang goreng itu tidak tampak kehilangan kalori secara kasat mata. Namun, sesuatu yang aneh terjadi. Kentang-kentang itu mulai bergetar pelan, lalu beberapa di antaranya terangkat sepersekian milimeter dari permukaan telenan, melayang sesaat sebelum jatuh kembali dengan bunyi *pluk* yang lembut dan menyedihkan. Warnanya juga tampak sedikit lebih pucat, seolah-olah baru saja melihat hantu kentang.
+
+"Menarik," gumam Budi, "Fluktuasi medan gravitasi lokal? Atau mungkin... perpindahan spektral akibat resonansi vakum?" Ia sama sekali tidak tahu apa artinya itu, tapi kedengarannya ilmiah.
+
+## Klimaks yang Berdebu
+
+Frustrasi karena kentangnya menolak untuk menjadi makanan diet secara ajaib, Budi menggerutu dan tanpa sengaja menyenggol Gamma-9. Alat itu terhuyung dan moncongnya mengarah tepat ke tengah-tengah telenan kayu tua itu. Seketika, dengungan alat berubah menjadi raungan bernada tinggi yang menyakitkan telinga. Lampu di dapur berkedip-kedip liar.
+
+Dan kemudian, hal paling aneh terjadi. Telenan kayu itu sendiri mengeluarkan suara *wuuush* yang lembut, seperti desahan panjang dari kayu yang sangat lelah. Semua partikel debu di dapur—debu di bawah kulkas, jaring laba-laba di sudut langit-langit, remah-remah roti dari eksperimen sebelumnya—tiba-tiba bergerak serempak. Mereka terbang dari tempat persembunyian mereka, membentuk aliran abu-abu yang berputar-putar, dan semuanya tersedot menuju satu titik tepat di atas pusat telenan. Dalam hitungan detik, semua debu itu memadat menjadi bola kecil seukuran kelereng, berwarna kelabu pekat, yang melayang sekitar lima sentimeter di atas permukaan telenan, berputar pelan dengan anggun.
+
+Bersamaan dengan terbentuknya bola debu itu, Gamma-9 mengeluarkan suara *keretek* terakhir yang menyedihkan, mengeluarkan kepulan asap kecil berbau komponen elektronik yang menyerah pada takdir, lalu mati total. Keheningan menyelimuti dapur, hanya menyisakan suara dengungan samar dari bola debu yang melayang.
+
+## Sebuah Epifani (Yang Mungkin Salah)
+
+Budi berdiri terpaku, mulutnya ternganga. Ia menatap bola debu itu, lalu ke pompa vakumnya yang kini menjadi bangkai teknologi, lalu kembali ke telenan kayu tua itu. Goresan spiral di sudut telenan itu tampak bersinar samar sesaat sebelum kembali normal.
+
+Sebuah kesadaran (atau lebih tepatnya, interpretasi yang sangat kreatif atas peristiwa tersebut) menyingsing di benaknya. "Astaga," bisiknya. "Telenan ini..." Ia tidak melanjutkan kalimatnya, tapi pikirannya berlari kencang. Itu bukan sekadar telenan! Itu pasti semacam... "Penstabil Medan Hampa Resonansi Kayu Antik"! Ya, itu dia! Alat Gamma-9 yang malang itu pasti secara tidak sengaja memancarkan frekuensi sub-sonik yang mengaktifkan properti laten telenan tersebut. Fungsi sebenarnya dari Gamma-9 mungkin hanya pompa vakum biasa yang terlalu mahal, tapi interaksinya dengan telenan inilah yang menciptakan fenomena pengumpulan debu otomatis ini!
+
+Ia kini memiliki sistem pembersihan debu paling canggih di blok apartemennya, meskipun ia harus mencari cara untuk menghidupkan kembali Gamma-9 dan mereplikasi kecelakaan itu dengan sengaja. Tujuan awalnya untuk merevolusi dunia kuliner telah gagal total, tapi ia merasa telah menemukan sesuatu yang jauh lebih besar: solusi akhir untuk masalah debu rumah tangga. Ia segera meraih buku catatannya, mengabaikan bola debu yang masih melayang dengan sabar, dan mulai menulis draf pertama untuk mahakaryanya: "Prinsip Dasar Aero-Dinamika Telenan dan Aplikasinya dalam Manajemen Partikulat Domestik Tingkat Lanjut". Dunia mungkin belum siap untuk kentang goreng bebas kalori, tapi mereka pasti akan terkesan dengan telenan penjinak debu. Mungkin.
+
+---
+**Illustration:** "A bewildered man in a messy kitchen stares wide-eyed at a small, dense ball of dust mysteriously hovering above an old wooden cutting board, while a ridiculously complicated-looking vacuum cleaner next to it emits a comical puff of smoke. The scene should feel chaotic and slightly surreal, capturing a moment of failed technological ambition."

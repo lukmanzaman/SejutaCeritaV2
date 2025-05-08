@@ -1,0 +1,46 @@
+# Flora yang Terlalu Hangat
+
+## Introduksi pada Termodinamika Hortikultura yang Meragukan
+
+Barnaby Putterfield adalah tipe pria yang percaya bahwa solusi paling rumit seringkali adalah yang paling elegan, terutama jika solusi itu melibatkan api terbuka di dekat bahan yang mudah terbakar dan tanaman tropis yang mahal. Rumah kacanya, sebuah struktur kaca dan baja yang menempel di sisi rumahnya seperti kutil arsitektural yang terlalu ambisius, adalah kuil pribadinya. Di dalamnya, ia memuja koleksi tanaman yang namanya terdengar seperti penyakit langka atau kutukan penyihir – *Nepenthes sanguinea obscura*, *Dracula simia major*, dan bintang koleksinya, *Titan Arum Gigantus Minor*, yang terkenal karena bunganya mekar sekali setiap dekade dan berbau seperti kaus kaki pesepakbola yang terlupakan di tas olahraga selama musim panas.
+
+Menjaga surga tropis mini ini di tengah iklim Inggris yang terkenal murung membutuhkan sistem pemanas. Dan di sinilah kejeniusan Barnaby (atau, tergantung sudut pandang Anda, kegilaan absolutnya) berperan. Alih-alih menggunakan termostat biasa, pemanas listrik, atau metode konvensional lainnya yang membosankan, Barnaby telah merancang dan memasang apa yang ia sebut sebagai "Sistem Pemanas Lilin Ulang Tahun Otomatis Berbasis Algoritma Atmosferik".
+
+Sistem ini, secara teori, cukup sederhana. Serangkaian sensor suhu yang sangat sensitif (yang dibelinya dari katalog peralatan mata-mata diskon) terhubung ke lengan robotik kecil (diadaptasi dari mainan derek anak-anak). Ketika suhu turun di bawah ambang batas tertentu, lengan robotik akan secara otomatis mengambil lilin ulang tahun dari dispenser (bekas mesin penjual permen karet), menempatkannya di atas dudukan keramik kecil, dan menyalakannya menggunakan pemantik api barbekyu yang dimodifikasi. Semakin dingin, semakin banyak lilin yang dinyalakan. Barnaby mengklaim sistem ini "sangat hemat energi" dan "memberikan cahaya ambien yang menenangkan bagi flora". Kebanyakan orang hanya akan menyebutnya "bahaya kebakaran yang menunggu untuk terjadi". Lilin pilihannya adalah merek "Inferno Ceria", yang kotaknya menjanjikan "nyala api yang tak terduga cerianya!" – sebuah janji yang akan segera ditepati dengan cara yang paling harfiah.
+
+## Ketika Perayaan Menjadi Terlalu Panas
+
+Masalah dimulai pada suatu Selasa pagi yang dingin dan basah. Barnaby terbangun oleh suara desisan samar yang tidak biasa dari arah rumah kaca. Awalnya dia mengabaikannya, menganggapnya sebagai suara *Nepenthes*-nya yang sedang mencerna seekor lalat yang malang dengan antusiasme yang tidak biasa. Namun, desisan itu berkembang menjadi serangkaian letupan kecil, diikuti oleh bau samar karamel terbakar dan, yang paling mengkhawatirkan, aroma samar kaus kaki pesepakbola yang seharusnya baru muncul sembilan tahun lagi.
+
+Dengan panik, Barnaby berlari ke rumah kaca, hanya untuk disambut oleh pemandangan yang akan membuat petugas pemadam kebakaran mana pun mempertimbangkan pensiun dini. Sistem Pemanas Lilin Ulang Tahun Otomatisnya tampaknya telah memasuki mode perayaan yang berlebihan. Lusinan, mungkin ratusan, lilin "Inferno Ceria" menyala serempak di seluruh penjuru rumah kaca. Lengan robotik bergerak dengan kecepatan panik, menempatkan dan menyalakan lilin baru seolah-olah sedang mempersiapkan pesta ulang tahun untuk seluruh resimen tentara.
+
+Suhu di dalam rumah kaca melonjak hingga tingkat sauna Finlandia. Kaca berembun tebal, dedaunan tanaman tropis mulai layu seperti selada yang ditinggalkan di bawah sinar matahari, dan *Titan Arum Gigantus Minor* tampak sangat tidak nyaman, mengeluarkan aroma khasnya jauh lebih awal dari jadwal. Yang lebih aneh lagi, beberapa lilin tampaknya menyala dengan warna hijau dan biru yang tidak wajar, mengeluarkan percikan api kecil yang menari-nari di udara lembap.
+
+"Tidak, tidak, tidak!" seru Barnaby, menepuk-nepuk dahinya yang berkeringat. "Algoritmanya pasti salah perhitungan! Mungkin tekanan barometriknya..."
+
+Tetangganya, Ny. Periwinkle, seorang wanita yang kecurigaannya terhadap Barnaby hanya dilampaui oleh kecintaannya pada gosip, sudah mengintip dari balik tirai jendelanya. Matanya menyipit melihat cahaya yang tidak biasa dan asap tipis yang mulai mengepul dari ventilasi atap rumah kaca. Dia meraih teleponnya, jarinya ragu-ragu di atas nomor darurat.
+
+## Manual yang Hilang dan Makna Sebenarnya dari "Ceria"
+
+Barnaby, dalam kepanikannya, mulai mencoba mematikan sistem secara manual. Ini terbukti lebih sulit dari yang diperkirakan. Lengan robotik, yang sekarang tampaknya memiliki pikirannya sendiri, menepis tangannya setiap kali dia mencoba menjangkau saklar utama. Lilin-lilin itu terus menyala, beberapa bahkan mulai meleleh dan menetes ke kabel-kabel sensor, menyebabkan lebih banyak letupan dan percikan api berwarna aneh.
+
+Di tengah kekacauan itu, Barnaby tersandung tumpukan majalah hortikultura lama dan secara tidak sengaja menendang sebuah kotak kardus usang yang terselip di bawah meja kerja. Kotak itu berisi manual asli untuk lilin "Inferno Ceria" – bukan manual untuk sistem pemanasnya, tetapi untuk lilin itu sendiri. Dia tidak pernah repot-repot membacanya sebelumnya; lagipula, seberapa rumitnya lilin ulang tahun?
+
+Dengan tangan gemetar karena panas dan panik, dia membuka manual kecil yang tipis itu. Tulisannya kecil dan penuh dengan jargon teknis yang aneh. Dan kemudian, dia melihatnya. Di bagian bawah halaman kedua, di bawah diagram yang tampak seperti konstelasi bintang yang digambar oleh anak kecil, ada sebuah peringatan:
+
+**PERHATIAN:** *Lilin "Inferno Ceria" mengandung jejak minor Magnesium Halusinogenik dan Stronsium Psikotropika Ringan (Hanya untuk tujuan dekoratif dan perayaan singkat. Jangan dinyalakan lebih dari 60 detik atau dalam jumlah lebih dari lima secara bersamaan di ruang tertutup tanpa ventilasi memadai atau kehadiran paranormal bersertifikat). Nyala api berwarna dan percikan api adalah fitur standar, bukan bug. Efek "ceria" yang tak terduga dapat mencakup euforia sementara pada tanaman sukulen dan disorientasi ringan pada mamalia kecil hingga menengah. Tidak dimaksudkan untuk pengaturan suhu presisi tinggi atau pemanggilan entitas hortikultura antar-dimensi.*
+
+Barnaby membaca ulang peringatan itu tiga kali. Magnesium Halusinogenik? Stronsium Psikotropika? Paranormal bersertifikat? Tanaman sukulen yang euforia? Seluruh konsep sistem pemanasnya yang "brilian" tiba-tiba tampak seperti ide terburuk dalam sejarah umat manusia, tepat di bawah keputusan untuk membangun perpustakaan di sebelah gunung berapi aktif. Informasi baru ini mengubah segalanya; bukan sistemnya yang rusak, tapi bahan bakarnya yang secara fundamental tidak stabil dan mungkin sedikit gila.
+
+## Pendinginan Suasana (Secara Harfiah dan Kiasan)
+
+Menyadari bahwa dia tidak bisa mematikan sistem secara konvensional, dan dengan Ny. Periwinkle yang kini terlihat jelas sedang menelepon seseorang (kemungkinan besar bukan layanan pengiriman pizza), Barnaby harus berpikir cepat. Dia teringat sesuatu yang samar-samar dari manual aneh itu – sesuatu tentang "frekuensi harmonik penenang".
+
+Dengan putus asa, dia mulai menyanyikan lagu "Selamat Ulang Tahun" dengan nada paling sumbang yang bisa dia kerahkan, berharap itu akan menghasilkan frekuensi yang tepat. Ajaibnya, atau mungkin hanya karena kebetulan yang sangat aneh, lengan robotik itu berhenti bergerak. Lilin-lilin mulai meredup satu per satu, seolah-olah mereka tiba-tiba merasa malu dengan kelakuan mereka. Warna-warna aneh memudar, dan suhu perlahan mulai turun.
+
+Ketika petugas pemadam kebakaran akhirnya tiba, dipandu oleh Ny. Periwinkle yang tampak puas, mereka hanya menemukan Barnaby Putterfield duduk di lantai rumah kaca yang panas dan lembap, dikelilingi oleh genangan lilin meleleh dan tanaman yang tampak sangat lega (meskipun beberapa kaktus kecil memang terlihat sedikit terlalu gembira). Dia sedang menjelaskan kepada *Titan Arum Gigantus Minor* tentang bahaya penggunaan Stronsium Psikotropika dalam aplikasi termodinamika.
+
+Rumah kaca itu selamat, meskipun beberapa tanaman membutuhkan terapi intensif dan Barnaby harus mengganti seluruh sistem pemanasnya dengan termostat listrik biasa yang membosankan. Dia menyimpan satu kotak lilin "Inferno Ceria" sebagai pengingat – bukan tentang kejeniusannya, tetapi tentang fakta bahwa terkadang, solusi paling sederhana adalah yang terbaik, dan membaca manual produk sebelum menggunakannya dalam jumlah besar mungkin bukan ide yang buruk. Dan *Titan Arum Gigantus Minor*? Yah, butuh beberapa minggu sampai baunya kembali normal, meskipun beberapa pengamat bersumpah mereka melihatnya sedikit bergoyang mengikuti irama musik klasik setelah insiden itu.
+
+---
+**Illustration:** "A frantic, slightly dishevelled man (Barnaby) wearing an apron over a tweed jacket, standing amidst wilting exotic plants in a steamy greenhouse. Dozens of brightly coloured birthday candles are burning erratically everywhere, some sputtering green and blue sparks. A small, malfunctioning robotic arm is flailing wildly. Outside the greenhouse window, a nosy elderly woman (Mrs. Periwinkle) peers in with binoculars, looking suspicious. The overall style should be whimsical, chaotic, and slightly absurd, reminiscent of British humour illustrations."

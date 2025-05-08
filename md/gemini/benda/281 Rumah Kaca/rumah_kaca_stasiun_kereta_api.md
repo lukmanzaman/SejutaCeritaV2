@@ -1,0 +1,46 @@
+# Peron Anggrek Menuju Antah Berantah
+
+## Kedatangan Seorang Pria dengan Spreadsheet
+
+Barnaby Button tiba di Stasiun Kereta Api Lower Fumbleton tepat pukul 14:03, sesuai dengan jadwal pribadinya yang dicetak rapi di kertas A5 berlaminasi. Jadwal resmi kereta api untuk stasiun itu, yang terpampang di papan pengumuman kusam, menyatakan bahwa kereta yang ditumpanginya seharusnya tiba pukul 11:47 tiga hari sebelumnya, atau mungkin pukul 15:12 besok, tergantung pada fase bulan dan kondisi pencernaan burung pelatuk lokal. Barnaby, seorang auditor jadwal kereta api dengan dedikasi yang mendekati fanatisme religius, menganggap ketidakakuratan ini sebagai penghinaan pribadi terhadap profesinya, spreadsheet Excel-nya, dan tatanan alam semesta secara umum.
+
+Stasiun Lower Fumbleton sendiri tampak seperti tempat di mana waktu datang untuk berlibur dan lupa jalan pulang. Catnya mengelupas dengan antusiasme yang lesu, jam stasiun menunjukkan dua waktu yang berbeda secara bersamaan (keduanya salah), dan satu-satunya tanda kehidupan adalah seekor kucing gemuk yang tidur nyenyak di atas mesin tiket yang jelas-jelas sudah menyerah pada kehidupan bertahun-tahun lalu. Namun, yang paling menarik perhatian—dan mengganggu keteraturan mental Barnaby—adalah sebuah rumah kaca besar bergaya Victoria yang berdiri dengan angkuh tepat di tengah peron utama. Struktur kaca dan besi tempa itu tampak lebih terawat daripada stasiun itu sendiri, dipenuhi dedaunan hijau subur dan percikan warna dari bunga-bunga eksotis yang seharusnya tidak mungkin tumbuh di iklim Lower Fumbleton yang terkenal muram.
+
+"Permisi," kata Barnaby kepada seorang pria bertopi bowler yang sedang menyiram tanaman pakis dengan kaleng penyiram berukir rumit. Pria itu memiliki kumis yang bisa menampung koloni kecil semut dan tatapan mata yang menunjukkan bahwa ia telah lama berdamai dengan absurditas. "Saya Barnaby Button, dari Kantor Pusat Divisi Ketepatan Waktu. Saya di sini untuk mengaudit jadwal Anda."
+
+Pria itu, yang memperkenalkan dirinya sebagai Reginald Piffle, Kepala Stasiun, Pengurus Rumah Kaca, dan Juara Bertahan Lomba Merangkai Bunga Tingkat Kecamatan, mengangguk pelan. "Ah, Tuan Button. Diharapkan kedatangan Anda. Agak terlambat, bukan? Atau mungkin terlalu cepat? Sulit dikatakan akhir-akhir ini, terutama dengan *Laelia purpurata* yang sedang rewel." Ia menunjuk ke arah anggrek ungu megah di dalam rumah kaca.
+
+Barnaby mengabaikan referensi botani itu. "Menurut jadwal saya, saya tepat waktu. Menurut jadwal *Anda*..." Barnaby berhenti, kehabisan kata-kata untuk menggambarkan kekacauan temporal yang tertera di papan pengumuman.
+
+## Misteri Jadwal dan Simfoni Floral
+
+"Jadwal kami," Pak Piffle menjelaskan dengan sabar, seolah kepada anak kecil yang baru belajar mengikat tali sepatu, "lebih merupakan panduan filosofis daripada pernyataan fakta yang kaku. Kereta datang dan pergi, Tuan Button, seperti pasang surut atau musim kawin capung. Anda tidak bisa memaksakannya ke dalam kotak-kotak kecil di spreadsheet."
+
+"Tapi... tapi itu tugas saya!" seru Barnaby, mencengkeram tas kerjanya yang berisi grafik dan diagram alir. "Tugas saya adalah *memastikan* kereta masuk ke dalam kotak-kotak kecil itu! Dengan presisi! Dengan keteraturan!"
+
+Pak Piffle tersenyum lembut. "Mungkin Anda perlu menghabiskan lebih banyak waktu dengan *Phalaenopsis* kami. Mereka sangat menenangkan jiwa yang terobsesi dengan ketertiban." Dia kembali menyiram pakisnya, bersenandung lagu yang samar-samar terdengar seperti "Rule, Britannia!" tapi dimainkan dalam kunci minor oleh sekelompok katak pohon.
+
+Selama beberapa hari berikutnya, Barnaby mencoba menerapkan logikanya yang dingin dan keras pada operasi Stasiun Lower Fumbleton. Usahanya sia-sia. Wawancara dengan staf stasiun (yang seluruhnya terdiri dari Pak Piffle dan kucing gemuk bernama Gravy) hanya menghasilkan anekdot tentang kebiasaan mekar *Cattleya* atau preferensi kompos *Paphiopedilum*. Pengamatan terhadap penumpang tidak lebih membantu. Mereka adalah kumpulan individu eksentrik yang tampaknya lebih tertarik pada mengidentifikasi spesies kupu-kupu langka di peron atau mendengarkan nyanyian burung di atap stasiun daripada benar-benar naik kereta. Beberapa membawa jaring serangga, yang lain membawa teropong, dan seorang wanita tua dengan rajin membuat sketsa jamur yang tumbuh di bangku kayu.
+
+Satu-satunya pola yang berhasil diidentifikasi Barnaby adalah korelasi aneh antara aktivitas di dalam rumah kaca dan jadwal kereta. Setiap kali Pak Piffle memangkas tanaman tertentu atau menyemprotkan larutan misterius dari botol tanpa label, pengumuman tentang penundaan atau pembatalan kereta segera menyusul. Dan kemudian ada *Orchis Piffleii*, anggrek langka berwarna krem pucat dengan bintik-bintik merah muda, yang tampaknya hanya mekar sesaat sebelum jadwal kedatangan "Kereta Hantu Fumbleton"—kereta legendaris yang muncul di setiap jadwal tetapi tidak pernah benar-benar terlihat oleh siapa pun yang masih waras.
+
+Barnaby mulai mencurigai rumah kaca itu. Bukan hanya sebagai hobi eksentrik kepala stasiun, tapi sebagai sesuatu yang lebih... signifikan. Sesuatu yang secara aktif *mengganggu* aliran waktu di stasiun. Dia bahkan bersumpah melihat daun-daun tanaman tertentu bergetar sedikit setiap kali pengeras suara berbunyi, seolah-olah mereka *mendengarkan*. Tentu saja, itu tidak mungkin. Itu pasti karena kurang tidur dan terlalu banyak teh stasiun yang rasanya seperti air bekas cucian kaus kaki.
+
+## Penemuan Beraroma Anggrek
+
+Didorong oleh keputusasaan dan sisa-sisa terakhir dari etos kerjanya, Barnaby memutuskan untuk melakukan penyelidikan rahasia pada malam hari. Berbekal senter, buku catatan, dan sebatang cokelat untuk menjaga semangat, ia menyelinap ke dalam rumah kaca setelah Pak Piffle pulang (atau mungkin hanya pindah ke kompartemen tidur rahasia di balik pot ficus raksasa, Barnaby tidak yakin).
+
+Udara di dalam rumah kaca terasa hangat, lembap, dan berat dengan aroma manis yang memabukkan. Di bawah cahaya senternya, tanaman-tanaman itu tampak hidup dan mengancam. Daun-daun berkilauan karena embun, dan bayangan-bayangan menari seperti hantu botani. Barnaby mendekati *Orchis Piffleii* yang sedang mekar penuh, kelopaknya yang pucat bersinar lembut. Saat ia membungkuk lebih dekat, ia menghirup aroma anggrek itu dalam-dalam.
+
+Rasanya seperti menghirup kabut lavender dan madu, dengan sedikit aroma perpustakaan tua dan janji yang terlupakan. Tiba-tiba, waktu terasa... lentur. Jam tangannya tampak berdetak lebih lambat, lalu lebih cepat, lalu mundur sedikit sebelum memutuskan untuk maju lagi dengan enggan. Pikiran Barnaby dipenuhi dengan gambaran acak: jadwal kereta dari tahun 1923, resep pai apel neneknya, diagram struktur molekul kafein. Dia merasa sangat santai dan sangat bingung pada saat yang bersamaan.
+
+Dan kemudian dia mengerti. Spora. Anggrek itu melepaskan spora halus, hampir tak terlihat, yang memiliki efek psikoaktif ringan, khususnya pada persepsi temporal. Bukan hanya dia; semua orang di stasiun—Pak Piffle, para penumpang yang menunggu tanpa henti, bahkan mungkin kucing Gravy—terus-menerus menghirup udara yang diperkaya dengan partikel pengubah waktu ini. Rumah kaca itu, dengan segala kemegahan botani-nya, adalah generator kekacauan jadwal yang tidak disengaja (atau mungkin disengaja?). Jadwal kereta tidak kacau karena ketidakmampuan; jadwal kereta kacau karena *lingkungan* itu sendiri membuat konsep waktu yang tepat menjadi tidak relevan.
+
+## Laporan Akhir dan Suvenir yang Meragukan
+
+Barnaby meninggalkan Lower Fumbleton keesokan harinya, bukan dengan jadwal yang diperbaiki, tetapi dengan pemahaman baru yang membingungkan tentang hubungan antara hortikultura dan transportasi publik. Laporan auditnya adalah sebuah mahakarya ambiguitas birokratis. Laporan itu memuji "inisiatif floral inovatif" di stasiun tersebut dan merekomendasikan "studi kelayakan lebih lanjut mengenai dampak ekosistem mikro peron terhadap persepsi jadwal penumpang," sambil dengan hati-hati menghindari kata "spora" atau "halusinasi temporal massal."
+
+Sebagai suvenir, dan mungkin sebagai tindakan perlawanan bawah sadar terhadap dunia kotak-kotak kecilnya, Barnaby diam-diam membawa pot kecil berisi bibit *Orchis Piffleii*. Dia menempatkannya di mejanya di Kantor Pusat. Rekan-rekannya segera menyadari bahwa laporan Barnaby mulai datang terlambat, rapat yang dijadwalkannya sering kali tumpang tindih, dan dia mengembangkan kebiasaan baru menatap keluar jendela dengan tatapan melamun, sesekali bergumam tentang fase bulan dan kondisi pencernaan burung pelatuk. Ketepatan waktu, tampaknya, bisa menjadi korban pertama dari apresiasi mendadak terhadap anggrek langka.
+
+---
+**Illustration:** "A whimsical Victorian greenhouse inexplicably situated in the middle of a dilapidated train station platform. Inside the greenhouse, ridiculously oversized, brightly colored orchids bloom profusely. A flustered man in a suit (Barnaby) with spreadsheets flying out of his briefcase stares in bewildered horror at the greenhouse, while a serene station master with an enormous mustache calmly waters a fern nearby. A fat cat sleeps on a broken ticket machine, and quirky passengers with butterfly nets and binoculars ignore the chaos, looking expectantly at the sky. The station clock shows multiple wrong times."

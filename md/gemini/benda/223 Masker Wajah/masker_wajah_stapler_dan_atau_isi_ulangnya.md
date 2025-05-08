@@ -1,0 +1,56 @@
+# Prosedur Pelaporan Alat Tulis Hilang dan Iritasi Epidermal Minor
+
+## Senin Pagi yang Rutin Secara Spektakuler
+
+Barnaby "Barns" Butterworth mencintai hari Senin dengan semangat yang biasanya hanya diperuntukkan bagi penemuan spesies baru atau diskon besar-besaran pada produk pembersih serbaguna. Baginya, Senin di Departemen Pengarsipan Keluhan Tentang Keluhan (DPKTK) adalah kanvas kosong tempat keteraturan bisa dilukis dengan kuas birokrasi. Pagi itu, seperti pagi Senin lainnya, dimulai dengan ritual sakral: menyelaraskan tumpukan kertas di mejanya hingga membentuk sudut 90 derajat sempurna, membersihkan keyboardnya dengan semprotan udara bertekanan (tiga kali semprotan pendek, satu panjang, jeda dua detik), dan memastikan stapler pribadinya, sebuah model "Reliant 7" berwarna abu-abu baja, terisi penuh dengan amunisi ukuran standar No. 10.
+
+Namun, Senin ini ada yang berbeda. Bukan perbedaan seismik yang mengguncang fondasi peradaban, tetapi jenis perbedaan kecil yang merayap masuk seperti debu di bawah sofa – tidak terlihat sampai Anda secara spesifik mencarinya dengan senter dan lutut pegal. Perbedaan itu adalah Protokol Masker Wajah Wajib 3.0. Versi sebelumnya, 1.0 (pakai apa saja asal menutupi hidung dan mulut) dan 2.0 (harus berwarna solid, pola dilarang keras karena dianggap "mengganggu alur kerja visual"), kini digantikan oleh mandat baru: semua pegawai wajib mengenakan masker resmi berlogo DPKTK.
+
+Logo itu sendiri adalah sebuah mahakarya desain oleh komite antardepartemen: spiral tak berujung berwarna nila pucat di atas latar belakang krem kusam, yang secara resmi dinamai "Spiral Kebingungan Konstruktif". Sayangnya, bahan masker tersebut, campuran antara poliester daur ulang dan sesuatu yang terasa mencurigakan seperti karung goni yang digiling halus, menimbulkan sensasi gatal samar yang konstan. Barnaby, seorang penganut aturan yang taat, mengenakannya dengan patuh, meski dagunya terasa seperti baru saja dicukur menggunakan amplas kasar.
+
+Fokus perhatian Barnaby pagi itu, selain sensasi gatal yang mengganggu, tertuju pada meja Kepala Seksi Pengarsipan Primer, Pak Herman Wijaya. Lebih tepatnya, pada kekosongan mencolok di sudut kanan mejanya. Di sanalah biasanya bersemayam "Si Gading", stapler legendaris Pak Herman. Bukan sembarang stapler, melainkan model "Majestic Klak" edisi terbatas tahun 1978, berwarna gading kekuningan dengan aksen krom pudar, yang menghasilkan bunyi "klak!" yang begitu memuaskan dan definitif setiap kali digunakan. Bunyi itu adalah metronom tidak resmi DPKTK, penanda bahwa selembar keluhan lain telah berhasil dijinakkan dan diarsipkan. Dan pagi ini, bunyi itu absen. Mejanya kosong. Si Gading telah lenyap.
+
+## Insiden Stapler dan Wabah Gatal
+
+Pukul 09:17, kepanikan resmi dimulai. Pak Herman, seorang pria berperawakan kecil dengan kumis yang tampak selalu terkejut, keluar dari ruangannya dengan wajah pucat pasi, tangannya gemetar. "Stapler saya!" serunya dengan suara melengking yang nyaris tak terdengar di balik masker "Spiral Kebingungan Konstruktif" miliknya. "Si Gading! Hilang!"
+
+Dalam sekejap, DPKTK berubah dari mesin birokrasi yang berjalan lambat menjadi sarang lebah yang disenggol tongkat. Memo darurat segera diedarkan – bukan melalui email, tentu saja, itu terlalu efisien – melainkan menggunakan Formulir P-38-Ganda-Merah-Muda (Prosedur Pelaporan Kehilangan Inventaris Kantor Tingkat Urgensi Tinggi, Salinan Ganda, Warna Merah Muda untuk Perhatian Segera). Formulir ini, yang terdiri dari empat halaman bolak-balik dan memerlukan tiga tanda tangan berbeda (termasuk satu dari saksi mata yang *tidak* melihat kejadian), segera membanjiri meja setiap pegawai.
+
+Barnaby, sebagai narator yang merasa paling rasional di tengah kekacauan ini (meskipun rasa gatal di dagunya mulai membuatnya mempertanyakan kewarasannya sendiri), segera mengaktifkan mode investigasi internalnya. Siapa yang berani mengambil Si Gading? Motifnya apa? Apakah ini sabotase dari Departemen Penerimaan Keluhan Awal yang selalu iri dengan efisiensi pengarsipan DPKTK? Dia melirik ke sekeliling ruangan, mencurigai setiap gerakan tiba-tiba dan setiap tatapan mata yang terlalu lama atau terlalu singkat. Stapler Reliant 7 miliknya terasa dingin dan meyakinkan di tangannya, sebuah simbol keteraturan di dunia yang mulai kehilangan akal sehatnya karena sebuah alat penjepret kertas.
+
+Sementara perburuan Si Gading berlangsung, fenomena lain mulai merebak. Dimulai dari Agnes di bagian Pengarsipan Sekunder yang menggaruk pipinya dengan panik, disusul Budi dari Pengarsipan Tersier yang lehernya memerah, hingga akhirnya hampir separuh departemen menunjukkan gejala iritasi kulit di area wajah yang tertutup masker. Keluhan resmi mulai mengalir – ironisnya, harus diarsipkan oleh departemen yang sama yang sedang dilanda krisis stapler dan wabah gatal. Barnaby terjebak dalam dilema birokratis: mana yang harus diprioritaskan? Kehilangan properti kantor bernilai sejarah (dan sentimental bagi Pak Herman) atau potensi krisis kesehatan skala kecil yang disebabkan oleh masker berlogo spiral membingungkan?
+
+## Teori Konspirasi dan Isi Ulang yang Mencurigakan
+
+Agnes, yang kini menggaruk dagunya dengan penggaris plastik karena kukunya sudah tumpul, mendekati Barnaby dengan tatapan penuh makna. "Ini konspirasi, Barns," bisiknya di balik maskernya, membuat suaranya teredam dan sedikit berliur. "Manajemen. Mereka sengaja menghilangkan stapler itu dan memberi kita masker gatal ini. Ini tes loyalitas. Mereka ingin melihat siapa yang akan panik dan siapa yang tetap fokus pada pengarsipan."
+
+Barnaby menganggap teori itu agak... berlebihan. Manajemen DPKTK biasanya terlalu sibuk merancang formulir baru atau memperdebatkan jenis biskuit yang paling cocok untuk rapat mingguan untuk merencanakan konspirasi serumit itu. Namun, saat Agnes membungkuk untuk menekankan maksudnya, sesuatu yang berkilau jatuh dari saku blazernya dan menggelinding di bawah meja Barnaby. Dengan sigap, Barnaby memungutnya. Sebiji isi ulang stapler. Tapi bukan ukuran No. 10 standar. Ini ukuran No. 23/8, ukuran yang lebih besar dan jarang digunakan, jelas bukan untuk Reliant 7 atau bahkan Si Gading yang legendaris.
+
+Ini adalah *petunjuk*. Atau mungkin hanya isi ulang stapler yang jatuh. Barnaby tidak yakin. Dia memasukkan benda kecil itu ke dalam saku kemejanya, di sebelah pena tiga warnanya. Sementara itu, Kepala Bagian Keamanan Internal, Pak Suryo, seorang pria tambun yang gerakannya lambat seperti gletser yang mencair, tiba untuk memimpin investigasi resmi. Dia mendirikan "Pusat Komando Investigasi" di ruang rapat, yang lebih banyak diisi dengan aktivitas membuat kopi dan membandingkan merek krimer daripada mencari petunjuk.
+
+## Kebenaran yang Tidak Terduga dan Sedikit Lengket
+
+Merasa investigasi resmi berjalan terlalu lambat (dan didorong oleh keinginan tak tertahankan untuk memastikan laci meja Pak Herman tetap rapi meskipun pemiliknya sedang berduka), Barnaby memutuskan untuk melakukan penyelidikan independennya sendiri. Dengan dalih mencari Formulir Cadangan P-38 (yang dia tahu persis tidak ada di sana), dia menyelinap ke ruangan Pak Herman saat jam makan siang.
+
+Ruangan itu sunyi, hanya terdengar dengungan samar dari unit AC. Barnaby membuka laci paling atas meja Pak Herman. Isinya adalah surga keteraturan: penjepit kertas diurutkan berdasarkan ukuran, penghapus dikelompokkan berdasarkan tingkat keausan, dan tumpukan catatan tempel kosong yang rapi. Namun, di balik tumpukan catatan tempel itu, terselip selembar kertas memo yang terlipat.
+
+Barnaby membukanya. Tulisan tangan Pak Herman yang gemetar memenuhi kertas itu: "Bodoh! Bodoh! Bodoh! Kenapa harus mencoba memperbaiki tali masker pakai stapler?! Sekarang kelingkingku sakit dan Si Gading jadi saksi bisu kebodohanku. Sembunyikan saja dulu sampai bengkaknya hilang. Di dalam pot tanaman palsu di sudut."
+
+Jadi, Si Gading tidak hilang. Dia hanya sedang dalam "perlindungan saksi" dari rasa malu pemiliknya. Bunyi "klak!" yang hilang bukan karena pencurian, tapi karena Pak Herman terlalu takut (atau sakit) untuk menggunakannya. Barnaby melirik ke pot tanaman palsu di sudut ruangan. Di antara daun plastik yang berdebu, gagang gading Si Gading tampak menyembul malu-malu.
+
+Lalu bagaimana dengan wabah gatal? Saat Barnaby hendak meninggalkan ruangan, Pak Bejo, petugas kebersihan yang selalu ceria dan bersiul, masuk untuk mengosongkan tempat sampah. Barnaby basa-basi bertanya apakah dia melihat sesuatu yang aneh pagi ini.
+
+"Aneh? Oh, tidak, Mas Barns," kata Pak Bejo sambil tersenyum lebar. "Cuma tadi pagi pas bersih-bersih gudang stok masker baru itu, saya semprot sedikit pakai semir furnitur lemon ini," ia mengangkat botol semprot kuning cerah. "Biar kelihatan lebih kinclong dan wangi pas dibagikan. Biar semangat kerjanya!"
+
+Barnaby menatap botol semprot itu, lalu teringat rasa gatal di dagunya. Semir furnitur. Beraroma lemon. Di masker wajah. Tiba-tiba semuanya menjadi sangat jelas dan sangat, sangat lengket. Isi ulang stapler Agnes? Barnaby kemudian ingat Agnes pernah bercerita tentang hobinya mengoleksi alat tulis antik dan langka. Ukuran 23/8 mungkin salah satu koleksinya. Sama sekali tidak relevan.
+
+## Resolusi yang Tidak Memuaskan Tapi Tetap Harus Diarsipkan
+
+Keesokan harinya, Pak Herman "menemukan" Si Gading secara ajaib di bawah tumpukan formulir usang di mejanya, sebuah kebetulan yang disambut dengan kelegaan kolektif (dan sedikit kecurigaan dari Barnaby, yang hanya tersenyum penuh arti). Bunyi "klak!" yang familiar kembali terdengar di DPKTK, meskipun sedikit lebih pelan dari biasanya, seolah Si Gading sendiri masih sedikit trauma.
+
+Masalah iritasi masker "diselesaikan" melalui Memo Penyesuaian Prosedur K-12-Biru-Langit, yang menyarankan semua pegawai untuk "membilas masker 'Spiral Kebingungan Konstruktif' dengan air mineral bersuhu ruangan selama minimal 30 detik sebelum penggunaan pertama untuk menghilangkan residu produksi potensial." Tidak ada sepatah kata pun tentang semir furnitur beraroma lemon. Pak Bejo tetap menjadi pahlawan kebersihan tanpa disadari.
+
+Barnaby, meskipun sedikit kecewa karena tidak ada konspirasi besar atau pencurian dramatis, menemukan kepuasan tersendiri dalam mengarsipkan kedua kasus tersebut – "Insiden Kehilangan Stapler Sementara" dan "Fenomena Iritasi Epidermal Minor Akibat Faktor Eksternal Tak Teridentifikasi" – menggunakan Reliant 7 miliknya yang setia dan masker yang kini sudah dibilas bersih (meskipun masih sedikit beraroma lemon samar). Kehidupan di Departemen Pengarsipan Keluhan Tentang Keluhan kembali ke rutinitasnya yang spektakuler, satu formulir dan satu bunyi "klak!" pada satu waktu.
+
+---
+**Illustration:** "A frantic, small man with a comically oversized mustache (Pak Herman) is secretly trying to bandage his tiny finger with office tape, while hiding a vintage ivory-colored stapler inside a dusty fake office plant pot. In the background, confused office workers in identical itchy-looking beige masks with swirling purple logos are scratching their faces vigorously. One worker (Barnaby) looks on with mild suspicion, holding a standard grey stapler protectively. The overall style is quirky, slightly chaotic, and bureaucratic-chic."

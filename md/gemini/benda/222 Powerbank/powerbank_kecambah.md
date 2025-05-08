@@ -1,0 +1,85 @@
+# Simfoni Tauge dan Saxophone Berkarat
+
+Di Kota Rimbun Daya, sebuah metropolis yang membanggakan diri atas solusi energi alternatif paling aneh se-nusantara, hiduplah seorang pensiunan pemandu sorak merpati pos bernama Pak Sobirin. Setelah karier panjang meneriakkan semangat pada burung-burung yang toh tak peduli, Pak Sobirin kini mendedikasikan masa tuanya untuk penemuan-penemuan yang, sejujurnya, lebih sering menghasilkan ledakan kecil beraroma gosong ketimbang inovasi. Namun, takdir—atau mungkin sekadar kebosanan akut—membawanya pada persilangan jalan antara teknologi pengisian daya portabel dan dunia perkecambahan yang penuh misteri klorofil.
+
+## Bab I: Penemuan yang Tidak Sengaja Berderit
+
+Semua bermula di suatu sore yang lengket khas Kota Rimbun Daya, saat Pak Sobirin sedang mencoba memperbaiki *powerbank* lamanya yang sudah enggan menyimpan daya lebih dari tiga detik. Powerbank itu, model "Kilat Menyelam 7000", dibelinya dari obralan karena namanya mengingatkannya pada merpati juaranya dulu, si Jagur. Sambil mengutak-atik sirkuit dengan obeng pinjaman dari tukang sol sepatu, Pak Sobirin secara bersamaan sedang mengawasi proyek terbarunya: menumbuhkan kecambah di dalam kaleng biskuit bekas. Bukan sembarang kecambah, melainkan varietas langka yang benihnya ia dapat dari seorang pedagang batu akik keliling yang juga nyambi menjual bibit tanaman eksotis hasil "meditasi di lereng gunung". Namanya, menurut si pedagang, adalah Kecambah Kilat Ungu.
+
+Frustrasi karena *powerbank* tetap membandel, Pak Sobirin meraih saxophone tuanya yang lebih banyak karat daripada kuningan. Ia mulai meniupkan nada-nada sumbang dari lagu *keroncong* favoritnya, "Bengawan Solo Versi Tersesat", sebagai pelampiasan. Tanpa disadari, saxophone itu ia arahkan ke dekat kaleng biskuit berisi Kecambah Kilat Ungu yang baru mulai menunjukkan tunas-tunas canggungnya. Anehnya, saat nada G minor yang fals itu mengalun, lampu indikator kecil di *powerbank* yang tergeletak di sebelah kaleng tiba-tiba berkedip-kedip genit. Bukan kedipan sekarat seperti biasanya, tapi kedipan penuh semangat, seolah baru saja menenggak kopi tiga gelas.
+
+Pak Sobirin berhenti main saxophone. Kedipan berhenti. Ia tiup lagi nada yang sama. Kedipan muncul lagi, kali ini lebih terang. Penasaran, ia mencoba memainkan seluruh lagu. Hasilnya mencengangkan: *powerbank* itu tidak hanya berkedip, tapi mulai mengisi daya! Jarum indikatornya bergerak naik perlahan tapi pasti, diiringi dengungan lembut yang harmonis (atau setidaknya tidak terlalu mengganggu) dengan alunan saxophone. Pak Sobirin ternganga. Ia melihat ke arah saxophone, lalu ke *powerbank*, lalu ke kaleng berisi kecambah mungil berwarna keunguan itu. Mungkinkah? Mungkinkah alunan *keroncong* sumbangnya telah membangkitkan potensi tersembunyi dari kombinasi kecambah dan kaleng biskuit? Atau mungkin ia hanya terlalu banyak menghirup uap timah solder?
+
+## Bab II: Percakapan Melalui Ketukan Kode
+
+Hari-hari berikutnya, laboratorium darurat Pak Sobirin—yang sebenarnya adalah meja makan reyot di ruang tamunya—dipenuhi eksperimen. Ia mencoba berbagai genre musik. Dangdut koplo membuat kecambah bergoyang aneh tapi daya yang dihasilkan minimal. Musik rock klasik membuat beberapa kecambah layu seketika. Pop Melayu era 90-an tampaknya membuat mereka mengantuk. Hanya *keroncong*, terutama yang dimainkan dengan saxophone berkaratnya, yang menghasilkan efek pengisian daya signifikan. Dan harus Kecambah Kilat Ungu; kecambah kacang hijau biasa hanya menatapnya dengan pandangan kosong (jika kecambah bisa menatap).
+
+Masalahnya, pasokan Kecambah Kilat Ungu terbatas. Pak Sobirin mencoba menanam lebih banyak, namun pertumbuhannya lambat dan manja. Suatu ketika, saat ia sedang mengeluhkan kelambatan pertumbuhan mereka sambil membersihkan mesin telegraf Morse tua peninggalan kakeknya (yang dulunya petugas stasiun kereta api era kolonial yang terkenal sering salah kirim pesan), ia tak sengaja menyenggol kaleng kecambah hingga jatuh di atas mesin itu. Tiba-tiba, mesin Morse mulai berderak, mengetukkan serangkaian titik dan garis yang aneh.
+
+"... - --- .--. / -... .- .-- . .-.. --..-- / -.- .- -- .. / .-.. .- .--. .- .-. .-.-.-" (STOP BAWEL, KAMI LAPAR.)
+
+Pak Sobirin, yang kebetulan hafal kode Morse karena kakeknya dulu sering mengetuk-ngetukkan pesan rahasia di meja makan saat neneknya marah, terlonjak kaget. Ia membalas mengetuk dengan kunci telegraf: ".-- .... .- - ..--.." (APA??)
+
+Mesin itu kembali berderak: "-.-- .- --..-- / .-.. .- .--. .- .-. .-.-.- / - .- -. .- .... / .. -. .. / -.- ..- .-. .- -. --. / -- .. -.-. .. -. .-.-.- / -- .- ..- / .-.. . -... .. .... / -... .- -. -.-- .- -.- / .- -... ..- / ...- ..- .-.. -.- .- -. .. -.- / -.. .- -. / ... .. ... .- / -... ..- -- -... ..- / -- .. / .. -. ... - .- -. / ... . -- .- .-.. .- -- .-.-.-" (YA, LAPAR. TANAH INI KURANG MICIN. MAU LEBIH BANYAK ABU VULKANIK DAN SISA BUMBU MI INSTAN SEMALAM.)
+
+Pak Sobirin tercenung. Kecambahnya tidak hanya bisa menghasilkan listrik saat mendengar *keroncong*, tapi juga bisa berkomunikasi via Morse dan memiliki selera kuliner yang spesifik dan agak proletar. Dunia memang penuh kejutan, pikirnya, sambil mulai mencari-cari abu vulkanik (yang untungnya dijual sebagai suvenir di toko oleh-oleh dekat rumah) dan mengais sisa bumbu mi instan dari dapur. Ternyata, menjadi penemu energi alternatif membutuhkan keahlian agronomi dan arkeologi sampah dapur sekaligus.
+
+## Bab III: Mata-mata Berkacamata Tebal dan Alergi Tauge
+
+Kabar tentang penemuan aneh Pak Sobirin, meskipun ia berusaha merahasiakannya, entah bagaimana bocor. Mungkin karena suara saxophone-nya yang sumbang terdengar sampai ke kelurahan sebelah, atau mungkin karena merpati kesayangannya, Kilat, sering terlihat hinggap di jendela sambil membawa sehelai kecambah ungu di paruhnya seperti trofi. Kabar ini sampai ke telinga dewan direksi Energi Tauge Abadi (ETA), sebuah perusahaan semikorporat semipemerintah yang ambisius namun terkenal kikuk. ETA, yang saat itu sedang pusing tujuh keliling karena proyek trem tenaga hamster sinkronisasinya gagal total (hamsternya lebih suka tidur siang berjamaah), melihat penemuan Pak Sobirin sebagai harapan baru.
+
+Mereka mengutus agen terbaik mereka—atau setidaknya satu-satunya yang bersedia—bernama Agen Raharjo. Raharjo adalah pria berkacamata setebal dasar botol limun, dengan kecenderungan tersandung kakinya sendiri dan, ironisnya, alergi parah terhadap hampir semua jenis polong-polongan, termasuk tauge. Misinya: menyusup ke rumah Pak Sobirin, mencari tahu rahasia Kecambah Kilat Ungu, dan jika memungkinkan, membawa sampel tanpa memicu serangan bersin hebat.
+
+Upaya pertama Raharjo adalah menyamar sebagai petugas sensus tanaman hias. Ia muncul di pintu Pak Sobirin membawa clipboard dan memakai topi fedora yang terlalu besar.
+"Permisi, Pak," katanya, berusaha menyembunyikan suara sengau akibat alerginya yang mulai kambuh hanya dengan membayangkan kecambah. "Kami dari Dinas Pertamanan Absurd Kota Rimbun Daya, sedang mendata populasi flora unik di setiap rumah tangga."
+Pak Sobirin, yang sedang asyik mencoba mengajari kecambahnya mengetuk irama "Gambang Semarang" di mesin Morse, hanya menjawab, "Oh, tanaman saya biasa saja, Mas. Cuma kecambah ungu yang suka *keroncong* dan minta bumbu mi instan."
+Raharjo mencatat dengan panik di clipboard-nya, sesekali berhenti untuk menyeka hidungnya yang mulai berair. "Eh, b-boleh saya lihat, Pak? Untuk dokumentasi?"
+"Oh, jangan sekarang, Mas. Mereka lagi sensitif. Kemarin saya coba putarkan lagu jazz, eh, ngambek nggak mau numbuh seharian," tolak Pak Sobirin polos.
+
+Upaya kedua Raharjo lebih nekat. Ia mencoba memanjat pohon mangga di halaman Pak Sobirin pada malam hari, berharap bisa mengintip lewat jendela. Sayangnya, dahan yang ia pijak ternyata lebih rapuh dari keyakinan politiknya, dan ia mendarat dengan bunyi gedebuk di tumpukan karung berisi sekam padi. Kilat, si merpati, yang sedang berjaga di bubungannya, langsung terbang menukik dan mematuk-matuk topi fedora Raharjo dengan kesal. Raharjo kabur tunggang langgang sambil bersin-bersin hebat, meninggalkan sebelah sepatunya dan harga dirinya di bawah pohon mangga.
+
+Kegagalan Raharjo menjadi bahan tertawaan di kantor ETA, namun mereka belum menyerah. Mereka hanya tidak tahu bahwa ancaman sebenarnya bukanlah mata-mata kikuk mereka, melainkan tuntutan para kecambah yang semakin meningkat.
+
+## Bab IV: Diva Berklorofil dan Air Siraman Ajaib
+
+"KAMI / BUTUH / LEBIH / BANYAK / CAHAYA / MATAHARI / PAGI / YANG / DIFILTER / MELALUI / KACA / PEMBESAR / ANTIK / DAN / IRINGAN / SAXO / HARUS / LEBIH / SOULFUL / KURANG / FALSET." Pesan Morse dari Taugek IX—nama yang diberikan Pak Sobirin kepada kecambah yang paling vokal—semakin kompleks dan menuntut.
+
+Pak Sobirin mulai kewalahan. Abu vulkanik dan bumbu mi instan saja tidak cukup. Mereka kini meminta kondisi pencahayaan spesifik dan kritik musik yang tajam. "Soulful bagaimana maksudnya? Saxophone saya ini sudah penuh perasaan... perasaan karatan!" keluh Pak Sobirin pada Kilat, yang hanya membalas dengan anggukan kepala burung yang ambigu.
+
+Ia mencoba memindahkan kaleng kecambah ke dekat jendela, tapi Taugek IX mengeluh silau. Ia mencoba memainkan *keroncong* dengan lebih syahdu, tapi malah dikritik kurang 'greget'. Persediaan Kecambah Kilat Ungu semakin menipis karena beberapa mulai mogok tumbuh sebagai bentuk protes. Powerbank "Kilat Menyilem 7000" kini lebih sering kosong daripada terisi.
+
+Di tengah keputusasaannya, Pak Sobirin memperhatikan Bu Parmi, tetangganya yang punya warteg di ujung gang. Setiap pagi, Bu Parmi menyirami tanaman cabainya dengan sebuah gembor tua yang anehnya sangat mengkilap, seolah baru dipoles setiap malam. Gembor itu memantulkan cahaya matahari pagi dengan cara yang unik, menciptakan pelangi-pelangi kecil di udara. Entah kenapa, detail itu tersangkut di benak Pak Sobirin, meski ia tak tahu apa relevansinya. Ia hanya berpikir, "Gembor Bu Parmi lebih kinclong dari saxophone saya."
+
+Sementara itu, kebutuhan akan bumbu mi instan dari warteg Bu Parmi terus meningkat. Suatu hari, saat mengambil jatah bumbu, Pak Sobirin melihat Bu Parmi sedang menyiram dengan gembor kinclongnya.
+"Bu, itu gembornya kok bisa mengkilap begitu?" tanya Pak Sobirin iseng.
+"Oh ini? Warisan dari eyang buyut, katanya sih dulu dipakai buat nyiram tanaman obat keraton. Tiap malam saya gosok pakai abu gosok campur perasan jeruk purut, Mas. Biar berkahnya nggak luntur," jawab Bu Parmi santai, sambil mengarahkan semprotan air dari gembor itu. Seberkas cahaya terpantul dari permukaan gembor, mengenai pot Kecambah Kilat Ungu yang kebetulan ditaruh Pak Sobirin di teras sejenak untuk 'berjemur'.
+
+Seketika, mesin Morse di dalam rumah berderak hebat. ".-- --- .-- / -.-. .- .... .- -.-- .- / .. -. .. / .-.. ..- .- .-. / -... .. .- ... .- / .-. .- ... .- -. -.-- .- / ... . .--. . .-. - .. / .-.. ..-... .-. .- -. / ... .. -. .- .-. / -. .- --. .- / -... --- -. .- .-. / -. .- -.-- .- .-.-.- / -.- .- -- .. / ... ..- -.- .- .-.-.-" (WOW CAHAYA INI LUAR BIASA RASANYA SEPERTI SIRAMAN SINAR NAGA BONAR NAYA. KAMI SUKA.)
+
+Pak Sobirin terbelalak. Gembor Bu Parmi! Itukah kunci pencahayaan yang mereka maksud? Bukan kaca pembesar antik, tapi pantulan dari gembor warisan keraton yang digosok abu gosok dan jeruk purut! Absurditas penemuannya mencapai level baru.
+
+## Bab V: Simfoni Merpati, Kecambah, dan Saxophone
+
+Di sisi lain Kota Rimbun Daya, Agen Raharjo sedang merencanakan misi terakhirnya. Setelah mempelajari kebiasaan Pak Sobirin, ia memutuskan untuk menyusup saat Pak Sobirin sedang membeli lotere di warung pojok. Rencananya melibatkan penyedot debu bertenaga baterai (ironisnya, baterainya sering habis) untuk 'menyedot' sampel kecambah dari jarak aman, dan kamuflase yang terbuat dari daun kangkung segar yang ia beli di pasar pagi. Ia yakin kali ini akan berhasil.
+
+Namun, saat Raharjo sibuk merangkai kostum kangkungnya, di rumah Pak Sobirin terjadi pencerahan lain. Kilat, si merpati, yang biasanya hanya hinggap dan mengamati, tiba-tiba mulai mengeluarkan suara 'kurrr kurrr' yang aneh di dekat mesin Morse, tepat setelah Pak Sobirin selesai memainkan nada *keroncong*. Ajaibnya, mesin Morse merespons ketukan Kilat.
+
+Pak Sobirin mendekat. Ia menyadari pola 'kurrr' Kilat mirip dengan irama kode Morse tertentu. Dan yang lebih aneh, saat Kilat bersuara, lampu indikator *powerbank* menyala jauh lebih terang dari biasanya, bahkan lebih terang daripada saat Pak Sobirin bermain saxophone.
+Mesin Morse mengetuk pesan baru, kali ini lebih tenang dan jelas: "-.- .. .-.. .- - / -- . -. --. . .-. - .. / -.- .- -- .. .-.-.- / ... ..- .- .-. .- -. -.-- .- / -- . -- -... ..- .- - / .-.-.- .-. --- -. -.-. --- -. --. / .- -. -.. .- / - . .-. .- ... .- / .-.. . -... .. .... / -. .. -.- -- .- - .-.-.- / -... ..- -.- .- -. / .--- .- --.. --.. / -... --- -.. --- .... / .. - ..- .-.-.- / -.- .- -- .. / .... .- -. -.-- .- / .. -. --. .. -. / .--. . .-. .- ... .- .- -. .-.-.-" (KILAT MENGERTI KAMI. SUARANYA MEMBUAT KERONCONG ANDA TERASA LEBIH NIKMAT. BUKAN JAZZ BODOH ITU. KAMI HANYA INGIN PERASAAN.)
+
+Pak Sobirin akhirnya paham. Bukan hanya *keroncong*, bukan hanya cahaya dari gembor Bu Parmi (yang kini ia pinjam secara permanen dengan kompensasi pasokan mi instan gratis seumur hidup untuk Bu Parmi), tapi juga resonansi suara merpati kesayangannya! Kombinasi ketiganya—alunan saxophone berkarat yang dimainkan dengan 'perasaan', cahaya pagi yang difilter gembor keraton, dan dengkuran simpatik seekor merpati pos—adalah kunci untuk membuka potensi penuh Kecambah Kilat Ungu.
+
+Sementara itu, Agen Raharjo memulai operasinya. Mengenakan kostum kangkung yang membuatnya terlihat seperti monster rawa yang kelebihan serat, ia mengendap-endap ke teras Pak Sobirin, menyalakan penyedot debu. Namun, suara bising penyedot debu justru membuat Kilat panik. Merpati itu terbang menyerang, bukan dengan patukan, tapi dengan menukik dan menjatuhkan biji jagung kering tepat ke tombol 'reverse' di penyedot debu. Seketika, alat itu berbalik arah, menyedot kostum kangkung Raharjo sendiri, membuatnya terjerat dalam pusaran daun hijau dan debu. Ia tersandung kabelnya sendiri dan jatuh pingsan di pot bunga begonia.
+
+Pak Sobirin keluar rumah karena mendengar keributan, menemukan Raharjo yang pingsan dan terbungkus kangkung. Di sebelahnya, Kilat bertengger dengan bangga di atas gembor Bu Parmi, sementara Kecambah Kilat Ungu di dalam kaleng biskuit tampak bersinar lembut keunguan, dan *powerbank* "Kilat Menyilem 7000" menunjukkan indikator penuh 100% untuk pertama kalinya.
+
+## Bab VI: Energi Harmonis dari Sudut Ruang Tamu
+
+Agen Raharjo diserahkan ke pihak berwenang (yang lebih bingung bagaimana mengklasifikasikan kasus 'pencurian kecambah dengan kostum kangkung' daripada menghukumnya). Energi Tauge Abadi (ETA), setelah mendengar laporan terakhir yang kacau balau dari Raharjo sebelum pingsan (melibatkan "merpati ninja" dan "kekuatan kosmik gembor"), memutuskan bahwa energi kecambah terlalu rumit dan kembali fokus pada proyek lama mereka: pembangkit listrik tenaga gesekan bambu saat angin sepoi-sepoi.
+
+Pak Sobirin, kini dibantu oleh Kilat sebagai 'konduktor merpati' dan Taugek IX sebagai 'konsultan agrikultural-musikal', berhasil menciptakan sistem energi yang stabil dan harmonis di sudut ruang tamunya. Ia tidak berniat menjual teknologinya atau menyelamatkan Kota Rimbun Daya dari krisis energi absurdnya. Ia hanya menggunakan *powerbank* super hasil kolaborasi unik itu untuk menyalakan satu benda: sebuah bola disko mini yang tergantung di atas sangkar Kilat dan kaleng kecambah.
+
+Setiap sore, diiringi alunan *keroncong* soulful dari saxophone berkarat Pak Sobirin, difilter oleh cahaya gembor Bu Parmi, dan diperkuat oleh dengkuran merdu Kilat, bola disko itu berputar, memancarkan kilatan cahaya warna-warni ke seluruh ruangan. Kecambah Kilat Ungu bergoyang lembut dalam kaleng biskuitnya, tampak puas. Kilat mematuk-matuk mengikuti irama di bawah kilauan lampu disko. Pak Sobirin tersenyum. Mungkin ini bukan penemuan yang akan mengubah dunia, tapi setidaknya ini adalah penemuan yang membuat seekor merpati, sekelompok kecambah sensitif, dan seorang pensiunan pemandu sorak merasa sedikit lebih bahagia. Dan di Kota Rimbun Daya, kebahagiaan absurd seperti itu sudah cukup untuk dianggap sebagai sebuah kesuksesan besar.
+
+---
+**Illustration:** "An old Indonesian man (Pak Sobirin) playing a rusty saxophone with intense feeling towards a tin can full of glowing purple bean sprouts sitting on an antique Morse code machine. Next to him, a proud pigeon (Kilat) is cooing near the sprouts. Sunlight streams through the window, focused by a ridiculously shiny, antique watering can (gembor), creating small rainbows. A mini disco ball hangs above, casting colorful lights. In the background, slightly out of focus, a clumsy man tangled in water spinach leaves (kangkung) lies unconscious near a potted plant."

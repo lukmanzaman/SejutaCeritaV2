@@ -1,0 +1,46 @@
+# Riwayat Ganjil Si Biru Pemudar Piala
+
+## Tentang Obsesi, Pagar, dan Warna yang Terlalu Bersemangat
+
+Di sudut kota yang lebih dikenal karena koleksi lubang jalannya yang mengalahkan jumlah penduduknya, hiduplah seorang pria bernama Profesor Albinus Kriyolipaksi. Profesor – gelar yang ia anugerahkan sendiri setelah berhasil membuat teh yang warnanya bisa berubah sesuai suhu ruangan (meski rasanya tetap konsisten seperti air cucian kaus kaki) – memiliki satu obsesi besar: menciptakan pigmen warna *Biru Dongker Keabadian*. Bukan biru dongker biasa yang bisa kau temukan di seragam petugas parkir atau kemurungan hari Senin, melainkan sebuah biru yang begitu dalam, begitu permanen, hingga konon bisa membuat lubang hitam iri dengan kepekatannya.
+
+Profesor Kriyolipaksi bukanlah orang jahat, hanya saja prioritas hidupnya agak miring. Baginya, keseimbangan ekosistem global atau pertanyaan tentang arti kehidupan kalah penting dibandingkan menemukan rasio sempurna antara ekstrak bunga telang fermentasi dan debu meteorit langka (yang ia kumpulkan dari atap rumah tetangganya setiap malam gerhana). Laboratoriumnya, yang menempati bekas gudang penyimpanan acar lobak, dipenuhi tabung reaksi yang berisik, diagram kimia yang lebih mirip coretan anak TK hiperaktif, dan bau samar ozon bercampur aroma cuka apel.
+
+Kota tempat Profesor Kriyolipaksi bermukim, sebut saja Gembiraloka (nama yang ironis mengingat tingkat kebahagiaan rata-rata warganya setara dengan seekor siput yang baru saja diberitahu bahwa rumahnya disita), memiliki satu tradisi tahunan yang dianggap lebih sakral daripada hari libur nasional: Lomba Mewarnai Pagar Tingkat Antar-RT Sedunia (meski pesertanya hanya dari Gembiraloka saja). Dan puncak dari segala kemuliaan kompetisi ini adalah Piala Kemenangan – sebuah trofi berkilauan yang terbuat dari, yah, sesuatu yang berkilau. Beberapa desas-desus mengatakan itu emas murni, yang lain bersikeras itu kuningan poles, sementara kaum skeptis yakin itu hanyalah kaleng biskuit bekas yang dicat ulang dengan sangat meyakinkan. Apapun bahannya, piala itu adalah simbol supremasi artistik pagar di Gembiraloka.
+
+## Drama Sebelum Kuas Mengayun
+
+Tahun ini, Profesor Kriyolipaksi merasa sangat percaya diri. Setelah bertahun-tahun percobaan yang melibatkan ledakan kecil, noda permanen di langit-langit laboratorium, dan beberapa insiden yang membuat bulu kucing tetangga berubah warna jadi ungu neon, ia akhirnya berhasil menyempurnakan *Biru Dongker Keabadian*. Warnanya begitu pekat hingga menatapnya terlalu lama bisa menyebabkan disorientasi ringan dan keinginan mendadak untuk makan ikan asin. Ini adalah senjata pamungkasnya untuk merebut Piala Kemenangan dari tangan Bu Laksmi, juara bertahan lima kali berturut-turut yang terkenal dengan teknik "Sapuan Maut Merah Jambu"-nya.
+
+Namun, sehari sebelum lomba, bencana melanda. Stoples keramat berisi *Biru Dongker Keabadian* satu-satunya itu lenyap dari laboratorium Profesor Kriyolipaksi. Yang tersisa hanyalah lingkaran basah samar di atas meja dan bau ozon yang lebih kuat dari biasanya. Kepanikan melanda Profesor. Tanpa pigmen andalannya, harapannya memenangkan piala itu setipis kesabaran pengemudi di lampu merah Gembiraloka.
+
+"Dicuri!" raung Profesor Kriyolipaksi, suaranya menggema di gudang acar lobak yang kosong. "Pasti ada konspirasi! Sabotase tingkat tinggi!"
+
+Narator cerita ini, yang kebetulan sedang minum teh (yang warnanya stabil, terima kasih banyak) di warung seberang, merasa perlu menambahkan bahwa Profesor Kriyolipaksi memiliki kecenderungan menyalahkan konspirasi untuk segala hal, mulai dari roti yang gosong hingga kaus kakinya yang hilang sebelah. Mungkin saja stoples itu terguling karena getaran dari truk pengangkut singkong yang lewat, atau mungkin Profesor sendiri lupa menaruhnya di mana setelah sesi meditasi larut malam dengan diagram periodik unsur. Tapi, tentu saja, teori konspirasi jauh lebih menarik.
+
+## Investigasi Absurd dan Tersangka yang Tidak Mungkin
+
+Investigasi pun dimulai, dipimpin oleh Profesor Kriyolipaksi sendiri karena polisi Gembiraloka sedang sibuk menangani kasus yang lebih mendesak: seekor ayam yang menyeberang jalan tanpa alasan yang jelas. Tersangka utama Profesor jatuh pada Pak Bronto, tetangga sebelahnya yang memiliki koleksi gnome taman yang mencurigakan dan selalu mengeluh tentang bau kimia dari laboratorium. "Dia iri dengan kejeniusan kromatik saya!" tuduh Profesor.
+
+Pak Bronto, ketika diinterogasi (yang lebih mirip sesi adu mulut di depan pagar rumah), dengan tegas menyangkal. "Saya lebih tertarik pada warna hijau lumut yang otentik untuk topi gnome saya, bukan biru gelap murahanmu itu!" balasnya sengit. Sebuah pembelaan yang anehnya cukup meyakinkan.
+
+Tersangka kedua adalah seekor kumbang badak lokal yang sering terlihat mondar-mandir di dekat jendela laboratorium. Profesor Kriyolipaksi yakin kumbang itu adalah agen rahasia yang dilatih oleh Bu Laksmi untuk mencuri resepnya. Ia bahkan mencoba menginterogasi kumbang tersebut, sebuah percakapan satu arah yang melibatkan banyak teriakan frustrasi dan seekor kumbang yang tampak sangat bosan. Narator ingin sekali menunjukkan bahwa kumbang umumnya tidak memiliki kapasitas intelektual atau motivasi untuk terlibat dalam spionase industrial pigmen, tapi Profesor Kriyolipaksi sedang tidak ingin mendengar logika.
+
+Di tengah kekacauan pencarian pigmen, sebuah detail kecil yang tampaknya tidak relevan muncul. Beberapa warga melaporkan bahwa Piala Kemenangan tahun lalu, yang dipajang di balai kota, tampak sedikit... luntur. Kilauannya tidak semengkilap biasanya, dan ada semburat kebiruan aneh di beberapa bagian. Keluhan ini awalnya diabaikan sebagai efek pencahayaan yang buruk atau delusi massa akibat terlalu banyak menghirup asap knalpot Gembiraloka.
+
+## Kebenaran yang Lebih Aneh dari Fiksi
+
+Hari perlombaan tiba. Profesor Kriyolipaksi tampak putus asa, siap menyerah dan mungkin mempertimbangkan karir baru sebagai penata taman gnome (ide yang datang setelah 'interogasinya' dengan Pak Bronto). Namun, saat panitia mengeluarkan Piala Kemenangan dari kotak penyimpanannya untuk dipajang, sesuatu yang aneh terjadi.
+
+Di bawah sinar matahari Gembiraloka yang pagi itu tumben cerah, piala itu mulai bersinar dengan cahaya biru dongker yang intens. Bukan hanya semburat, tapi seluruh permukaannya memancarkan warna yang persis sama dengan *Biru Dongker Keabadian* milik Profesor. Udara di sekitar piala berbau ozon yang menyengat.
+
+Semua mata tertuju pada piala, lalu pada Profesor Kriyolipaksi, lalu kembali ke piala. Kebingungan melanda kerumunan. Bu Laksmi menjatuhkan kuas merah jambunya. Pak Bronto mengelus janggutnya sambil bergumam tentang reaksi kimia tak terduga. Kumbang badak yang tadi dituduh, kini hinggap dengan tenang di puncak piala, seolah mengagumi warna barunya.
+
+Setelah beberapa saat hening yang canggung, Profesor Kriyolipaksi mengalami momen pencerahan yang langka. Ia teringat pada salah satu catatan kakinya yang hampir tidak terbaca di buku resepnya: "Peringatan: Campuran debu meteorit mungkin bereaksi tak terduga dengan logam tertentu yang dipoles secara berlebihan, menyebabkan transferensi warna kuantum spontan dalam kondisi atmosferik tertentu (atau jika hanya ingin pamer)."
+
+Ternyata, pigmennya tidak dicuri. Pigmen itu, dengan cara kimia yang hanya bisa dipahami oleh Profesor Kriyolipaksi (dan mungkin kumbang badak itu), telah 'tertarik' atau 'berpindah' ke permukaan Piala Kemenangan yang terlalu mengkilap itu saat piala itu disimpan di dekat laboratoriumnya semalam sebelumnya (ternyata panitia menitipkannya di balai kota, yang bersebelahan dengan gudang acar lobak). Pigmen itu begitu 'bersemangat' dan 'permanen' sehingga memutuskan untuk melapisi sendiri objek paling berkilau di dekatnya.
+
+Lomba Mewarnai Pagar tahun itu dibatalkan karena semua orang terlalu sibuk memperdebatkan apakah piala yang kini berwarna *Biru Dongker Keabadian* itu masih sah sebagai hadiah atau sudah menjadi artefak sains yang aneh. Profesor Kriyolipaksi tidak memenangkan lomba, tetapi ia mendapatkan sesuatu yang lebih baik: bukti nyata bahwa *Biru Dongker Keabadian* ciptaannya memang benar-benar abadi dan sedikit terlalu antusias. Ia memutuskan untuk fokus mengembangkan pigmen baru: *Hijau Lumut Biasa Saja*, yang diharapkan tidak akan mencoba kabur dan melapisi piala atau gnome taman. Piala itu sendiri akhirnya dipajang sebagai monumen "Insiden Pigmen Ambisius", menjadi daya tarik wisata paling aneh di Gembiraloka setelah koleksi lubang jalan.
+
+---
+**Illustration:** "A shiny, slightly tacky trophy, shaped like a paint bucket overflowing with paintbrushes, is glowing intensely with an unnatural, deep 'eternal navy blue' color. Ozone crackles faintly around it. A bewildered rhinoceros beetle is perched calmly on the trophy's handle. In the background, Professor Kriyolipaksi, a man with wild hair and goggles perched on his forehead, is staring at the trophy with a look of dawning, horrified realization, holding a completely empty jar labeled 'Eternal Navy Blue Pigment - Handle with Extreme Caution (and maybe don't leave near shiny things)'."

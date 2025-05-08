@@ -1,0 +1,76 @@
+# Hikayat Kambing Bermesin dan Pelumas Cap Naga Terbang
+
+Pak Juminten, seorang pria paruh baya dengan kumis yang bentuknya selalu mengingatkan orang pada sapu ijuk yang terlalu sering dipakai, menatap nanar pada genangan kecil di bawah motor bebek kesayangannya. Bukan air hujan, bukan pula embun pagi yang romantis. Itu adalah oli mesin merek "SuperLancarMampus 9000", varian terbaru dengan teknologi partikel nano-keramik-kwantum yang iklannya di televisi menampilkan astronot sedang mengganti oli di bulan. Genangan itu ada karena baut pembuangan olinya sedikit kendor, sebuah fakta yang baru disadarinya setelah mendengar suara *kletek-kletek* ganjil dari mesin motornya sepulang dari membeli lotre Kuda Terbang. Namun, bukan genangan oli itu yang menjadi pusat perhatiannya saat ini. Yang membuatnya terdiam adalah Si Komet, kambing kesayangannya, yang sedang asyik menjilati oli tersebut dengan khidmat seolah itu adalah nektar para dewa.
+
+Si Komet bukanlah kambing biasa. Bulunya putih bersih seperti awan kumulus yang baru dicuci pakai pemutih, tanduknya melengkung elegan bak gagang telepon antik, dan matanya memiliki kedalaman yang menurut Pak Juminten, menyimpan kearifan purba—atau mungkin hanya rasa kantuk permanen. Biasanya, Si Komet hanya tertarik pada rumput gajah pilihan, daun nangka muda, atau sesekali, koran bekas yang memuat berita politik membosankan. Tapi hari ini, ia tampak begitu menikmati cairan hitam kental beraroma khas bengkel itu. Pak Juminten hanya bisa menggaruk kepalanya yang tidak gatal, bertanya-tanya apakah ini semacam tren kuliner baru di dunia perkambingan.
+
+## Babak Pertama: Perkenalan dengan Diet Baru yang Mengkilap
+
+"Met, Komet! Astaga, Nak. Itu oli mesin, bukan susu kedelai!" seru Pak Juminten, berusaha terdengar tegas namun gagal total karena nada suaranya lebih mirip orang yang mencoba menawar harga cabai di pasar.
+
+Si Komet mendongak sejenak, menatap Pak Juminten dengan pandangan—yang lagi-lagi menurut interpretasi Pak Juminten—sedikit menghakimi, seolah berkata, "Bapak tidak tahu apa yang Bapak lewatkan." Lalu, ia kembali melanjutkan aktivitasnya menjilati oli SuperLancarMampus 9000. Lidahnya bergerak dengan ritme yang stabil, seperti metronom yang mengiringi simfoni kerusakan mesin.
+
+Pak Juminten menghela napas panjang, mengeluarkan suara mirip ban kempes. Ia memutuskan untuk tidak terlalu mempermasalahkannya. Mungkin Si Komet hanya kekurangan mineral tertentu, pikirnya. Mineral jenis apa yang ada dalam oli mesin sintetis, Pak Juminten tidak tahu pasti, tapi ia pernah membaca di brosur oli tersebut bahwa ada kandungan "molekul pintar pelindung gesekan". Mungkin saja Si Komet merasa gesekan di tenggorokannya perlu perlindungan ekstra hari ini.
+
+Beberapa hari berlalu. Pak Juminten sudah mengencangkan baut olinya dan melupakan insiden kecil tersebut. Namun, ia mulai menyadari perubahan pada Si Komet. Bulunya yang sudah putih kini tampak lebih berkilau, memantulkan cahaya matahari dengan cara yang aneh, hampir seperti dilapisi semir sepatu mahal. Biasanya, bulu kambing hanya berkilau jika basah atau jika difoto dengan filter Instagram berlebihan. Tapi kilau Si Komet tampak permanen dan, sejujurnya, agak memesona.
+
+Tak hanya itu, suara embikan Si Komet juga berubah. Tidak lagi terdengar seperti "Mbeeek" yang standar dan membosankan. Kini, embikannya memiliki resonansi yang aneh, lebih mirip suara *starter* motor yang sedikit serak tapi bertenaga. Kadang, jika Si Komet mengembik cukup keras di dekat jendela kaca, kaca itu akan bergetar pelan. Pak Juminten mencoba merekam suara embikan baru itu dengan ponsel jadulnya, berniat menjadikannya nada dering, tapi hasilnya malah terdengar seperti gangguan sinyal radio kosmik.
+
+Perubahan paling signifikan terjadi pada susu yang dihasilkan Si Komet. Pak Juminten, yang biasa memerah susu Si Komet setiap pagi untuk dijual ke warung kopi Mpok Leha, mendapati susu kali ini memiliki lapisan tipis berwarna pelangi di permukaannya, mirip genangan bensin di atas air hujan. Aromanya pun samar-samar mengingatkan pada bengkel motor Pak Udin di ujung jalan.
+
+Dengan ragu, Pak Juminten mencicipi setetes susu itu. Rasanya... aneh. Tidak basi, tapi ada sedikit *aftertaste* logam dan... entah kenapa, sedikit rasa gurih seperti mur baut panggang. Anehnya, tidak terlalu tidak enak. Hanya saja, ini jelas bukan susu kambing biasa. Ini adalah susu kambing dengan sentuhan industrial yang membingungkan. Mungkin, pikir Pak Juminten dengan optimisme yang tak berdasar, ini adalah *fusion cuisine* tingkat tinggi yang belum dipahami pasar.
+
+## Babak Kedua: Kelahiran Susu Komet Pelumas dan Bunga Misterius
+
+Pak Juminten, didorong oleh rasa penasaran dan mungkin sedikit keputusasaan finansial setelah harga pakan kambing naik lagi, memutuskan untuk melakukan eksperimen kecil. Ia mulai secara sengaja memberikan Si Komet sedikit oli SuperLancarMampus 9000 setiap hari, dicampur dengan rumput gajah favoritnya. Tentu saja, ia melakukannya diam-diam. Ia tidak ingin dicap sebagai peternak sinting oleh warga Desa Geger Girang, desa tempat mereka tinggal. Desa Geger Girang sendiri adalah tempat yang cukup unik; terletak di lembah subur yang diapit dua bukit kembar yang oleh penduduk disebut "Bukit Ngantuk Kanan" dan "Bukit Ngantuk Kiri". Konon, jika ada yang berteriak terlalu keras di antara kedua bukit itu, gema yang kembali akan terdengar seperti orang menguap.
+
+Hasilnya konsisten. Bulu Si Komet semakin mengkilap hingga nyaris menyilaukan mata di bawah terik matahari. Embikannya semakin bervibrasi, bahkan mampu membuat lalat yang terbang di dekatnya kehilangan keseimbangan sejenak. Dan susunya? Tetap dengan lapisan pelanginya yang khas dan rasa industrial yang aneh tapi tidak sepenuhnya menjijikkan. Pak Juminten, dalam sebuah momen inspirasi (atau kegilaan), memutuskan untuk memberinya nama: "Susu Komet Pelumas".
+
+Ia mencoba menawarkan sampel gratis ke Mpok Leha, pemilik warung kopi. Mpok Leha, seorang wanita bertubuh subur dengan tawa yang bisa memecahkan gelas, menatap curiga pada botol berisi cairan keputihan dengan kilau aneh itu.
+
+"Ini apa, Min? Susu kambing kok kayak air got campur disko?" tanya Mpok Leha, alisnya terangkat satu.
+
+"Ini inovasi, Mpok! Susu Komet Pelumas! Dijamin bikin tenggorokan licin, pikiran lancar!" Pak Juminten berpromosi dengan semangat seorang *sales* panci presto.
+
+Mpok Leha mencium aromanya. "Baunya kayak bengkel Pak Udin habis lembur." Ia menggeleng. "Nggak ah, Min. Nanti pelanggan saya pada bersendawa bau oli, bisa bangkrut warung saya."
+
+Pak Juminten pulang dengan lesu. Mungkin dunia belum siap untuk Susu Komet Pelumas. Namun, ia teringat sesuatu. Di halaman belakang rumahnya, tumbuh sejenis bunga liar yang aneh. Penduduk desa menyebutnya "Bunga Dengkur Malam". Bunga ini hanya mekar di malam hari, mengeluarkan kelopak berwarna ungu kebiruan yang berpendar lembut, dan anehnya, mengeluarkan suara dengkuran halus jika ada angin sepoi-sepoi yang meniupnya. Bunga ini tidak bisa dimakan, tapi warnanya cantik. Pak Juminten sering memetiknya hanya untuk ditaruh di vas butut di meja makannya.
+
+Sebuah ide gila lainnya muncul. Bagaimana jika ia menggunakan Bunga Dengkur Malam sebagai hiasan saat menyajikan Susu Komet Pelumas? Mungkin presentasi yang menarik bisa mengalihkan perhatian dari rasa dan aroma yang... unik. Ia mencoba menaruh beberapa kelopak Bunga Dengkur Malam di atas segelas Susu Komet Pelumas. Anehnya, kelopak bunga itu tampak semakin berpendar saat bersentuhan dengan lapisan minyak pelangi di permukaan susu. Kombinasi warna ungu kebiruan bunga dan kilau pelangi susu menciptakan efek visual yang cukup memukau, seperti miniatur galaksi di dalam gelas.
+
+"Nah, ini baru seni!" gumam Pak Juminten pada dirinya sendiri, merasa seperti seorang *chef* bintang Michelin yang baru menemukan kombinasi rasa antara durian dan terasi.
+
+## Babak Ketiga: Kompetisi Kambing Tahunan dan Investigasi Tak Terduga
+
+Setiap tahun, Desa Geger Girang mengadakan "Festival Riang Gembira Panen Raya", sebuah acara yang puncaknya adalah Kontes Kambing Unggul Se-Lembah Bukit Ngantuk. Tahun ini, Pak Juminten memutuskan untuk mendaftarkan Si Komet. Bukan hanya karena bulunya yang kini mengkilap spektakuler, tapi ia punya firasat bahwa efek oli SuperLancarMampus 9000 mungkin memberikan keunggulan lain.
+
+Saingan terberatnya adalah Mbekzilla, kambing raksasa milik Bu Susi Susanti, juragan bawang merah yang terkenal ambisius. Mbekzilla memang besar dan gagah, tapi bulunya kusam dan tatapannya kosong, tidak seperti Si Komet yang kini memiliki aura bintang film bisu.
+
+Sementara itu, kabar tentang kambing yang diduga mengonsumsi produk mereka sampai ke telinga petinggi perusahaan Oli SuperLancarMampus 9000 di kota. Mereka tidak tahu harus senang atau khawatir. Di satu sisi, ini bisa jadi publisitas gratis yang aneh. Di sisi lain, mereka tidak ingin produk mereka diasosiasikan dengan pencernaan kambing. Maka, mereka mengutus seorang investigator internal bernama Pak Tulus Curigawan. Pak Tulus adalah pria kurus berkacamata tebal dengan setelan jas yang selalu terlihat kebesaran, memberinya penampilan seperti detektif swasta di film komedi slapstick. Tugasnya: menyelidiki kebenaran rumor kambing peminum oli dan memastikan tidak ada penyalahgunaan merek dagang.
+
+Pak Tulus tiba di Desa Geger Girang tepat pada hari Festival Riang Gembira Panen Raya. Ia menyamar—dengan sangat buruk—sebagai turis pencinta alam, lengkap dengan topi rimba yang miring dan teropong yang lensanya terbalik. Ia berkeliaran di sekitar area festival, mencoba mencari petunjuk tentang kambing misterius itu.
+
+Puncak acara adalah Kontes Kambing Unggul. Satu per satu kambing dipamerkan. Ada yang dinilai dari ukuran tanduk, ada yang dari kualitas bulu, ada juga kategori khusus "Kambing dengan Tatapan Paling Filosofis". Ketika giliran Si Komet tiba, penonton terkesiap. Bulunya berkilauan di bawah sinar matahari sore, memantulkan cahaya seperti bola disko raksasa yang berbulu.
+
+Namun, kejutan tidak berhenti di situ. Juri meminta setiap kambing untuk mengembik, sebagai tes vokal. Kambing lain hanya menghasilkan "Mbeeek" standar. Ketika Si Komet mengembik, suaranya bergaung dengan vibrasi rendah yang kuat, "MmmBHEEEeeeekkkhh-OOOOmm," bunyinya mirip campuran antara klakson kapal feri dan dengungan mesin cuci dalam mode putar cepat. Beberapa lampu hias di panggung berkedip-kedip seiring getaran suaranya. Penonton terpana. Pak Tulus Curigawan nyaris menjatuhkan teropongnya.
+
+Untuk tes kepatuhan, pemilik diminta menggiring kambingnya melewati rintangan sederhana: beberapa tumpukan jerami yang diatur seperti jalur parkir paralel. Kambing lain agak kikuk. Tapi Si Komet, dengan arahan minimal dari Pak Juminten, bergerak dengan presisi yang mengejutkan. Ia berjalan maju, mundur sedikit, memutar tubuhnya dengan sudut sempurna, dan berhenti tepat di tengah-tengah antara dua tumpukan jerami, seolah sedang melakukan *perfect parallel parking*. Tepuk tangan membahana. Bu Susi Susanti tampak masam seperti cuka apel kadaluwarsa.
+
+Sebagai penutup penampilan, Pak Juminten dengan bangga mempersembahkan segelas Susu Komet Pelumas kepada para juri, lengkap dengan hiasan kelopak Bunga Dengkur Malam yang berpendar. Para juri, termasuk Kepala Desa yang perutnya buncit karena terlalu banyak makan tape ketan, tampak ragu namun penasaran. Mereka mencicipi sedikit.
+
+Saat itulah sesuatu yang aneh terjadi. Di bawah sorotan lampu panggung dan mungkin karena reaksi kimia antara oli nano-keramik-kwantum dalam susu dan senyawa aneh dalam Bunga Dengkur Malam, susu itu bereaksi. Tidak ada ledakan atau efek berbahaya. Hanya saja, beberapa saat setelah mencicipi susu itu, para juri—dan beberapa penonton di barisan depan yang kebagian cipratan saat Kepala Desa bersin—mulai mengeluarkan gas dari perut mereka. Bukan gas biasa. Gas itu tidak berbau, tapi berwarna-warni seperti pelangi dan mengeluarkan suara desisan lembut mirip ban sepeda yang bocor secara artistik. Fenomena ini hanya berlangsung beberapa menit, tapi cukup untuk membuat suasana menjadi absurditas murni.
+
+## Babak Keempat: Legenda Lokal dan Kesimpulan yang Licin
+
+Si Komet tidak memenangkan gelar Kambing Unggul Utama (gelar itu jatuh ke Mbekzilla karena juri terlalu bingung dan sedikit pusing setelah insiden gas pelangi), tapi ia memenangkan kategori baru yang dadakan dibuat: "Kambing Paling Membingungkan dan Berkilau". Pak Juminten menerima piala berbentuk miniatur pompa oli sebagai hadiah.
+
+Pak Tulus Curigawan, setelah menyaksikan seluruh kejadian itu—termasuk fenomena flatulensi berwarna—kembali ke kota dengan laporan yang sangat aneh. Ia menulis bahwa memang ada kambing yang meminum oli, tapi efeknya terlalu ajaib dan sulit dijelaskan secara korporat. Ia menyarankan agar perusahaan mengabaikan saja kasus ini, mungkin dengan sedikit donasi alat tulis untuk sekolah dasar Desa Geger Girang sebagai bentuk "itikad baik yang ambigu". Perusahaan Oli SuperLancarMampus 9000 setuju. Mereka tidak mau berurusan dengan kambing yang bisa menyebabkan orang kentut pelangi.
+
+Bu Susi Susanti, yang tidak terima kekalahan Mbekzilla di kategori baru itu, mencoba meniru strategi Pak Juminten. Ia memberikan Mbekzilla oli gardan bekas truk tronton. Hasilnya tidak seperti yang diharapkan. Mbekzilla hanya mengalami sakit perut hebat dan bulunya rontok di beberapa bagian, membuatnya tampak seperti karpet tua yang digerogoti ngengat.
+
+Pak Juminten tidak pernah berhasil memasarkan Susu Komet Pelumas secara komersial. Mpok Leha tetap menolak menjualnya. Namun, Si Komet menjadi legenda lokal. Orang-orang datang dari desa sebelah hanya untuk melihat bulunya yang berkilauan atau mendengar embikannya yang mirip mesin diesel. Pak Juminten kadang-kadang masih memberikan sedikit oli SuperLancarMampus 9000 kepada Si Komet sebagai "suplemen". Ia juga tetap menikmati segelas Susu Komet Pelumas setiap pagi, kadang dengan hiasan Bunga Dengkur Malam, kadang tidak. Ia bersikeras bahwa susu itu membuatnya merasa lebih "terlumasi" di dalam.
+
+Kisah Si Komet, kambing peminum oli mesin, menjadi cerita pengantar tidur favorit di Desa Geger Girang. Sebuah pengingat bahwa di dunia ini, kadang hal paling aneh bisa terjadi begitu saja, tanpa penjelasan logis, seperti kambing yang lebih menyukai oli sintetis daripada rumput segar, atau bunga yang mendengkur di malam hari. Dan mungkin, memang tidak semua hal perlu penjelasan. Kadang, cukup dinikmati saja kilauannya, didengarkan saja suaranya yang ganjil, atau—jika Anda seberani Pak Juminten—dicicipi saja rasanya yang unik, asal siap dengan kemungkinan efek samping berwarna-warni. Dunia memang tempat yang licin dan penuh kejutan.
+
+---
+**Illustration:** "A hyper-realistic, slightly greasy-looking goat (Si Komet) with an impossibly shiny white coat that reflects rainbow highlights stands proudly beside its owner, a man with a mustache like a worn-out broom (Pak Juminten). The goat is elegantly parallel parked between two hay bales. In the foreground, a glass of milk sits on a small table, shimmering with an oily rainbow sheen on top, garnished with glowing blue-purple flowers (Bunga Dengkur Malam). In the background, a bewildered man in an oversized suit and crooked safari hat (Pak Tulus Curigawan) peers through backward binoculars."

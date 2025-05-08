@@ -1,0 +1,48 @@
+# Misteri Sambungan Siku Sembilan Puluh Derajat
+
+## Tentang Pustakawan dan Plumbing Puitis
+
+Barnaby Featherstone adalah seorang pria yang hidupnya diatur dengan presisi yang biasanya hanya ditemukan pada jadwal kereta api Swiss atau susunan atom dalam kristal garam meja yang sempurna. Sebagai pustakawan kepala di Perpustakaan Umum Little Puddleton, ia menghabiskan hari-harinya mengkatalogisasi, menyusun, dan sesekali mendesis pada remaja yang berani melipat sudut halaman buku. Namun, di balik fasad ketenangan kutu buku itu, bersemayam dua gairah rahasia yang saling bertentangan namun harmonis secara aneh: obsesi fanatik terhadap teka-teki silang tingkat kesulitan neraka dan kegemaran yang tak terjelaskan untuk mengumpulkan serta merakit pipa PVC bekas menjadi apa yang ia sebut sebagai "instalasi aliran kinetik".
+
+Tetangganya, terutama Nyonya Higgins yang selalu waspada dari Komite Estetika Lingkungan (sebuah badan dengan kekuatan yang jauh melampaui yurisdiksi pemangkasan rumput), menganggap tumpukan pipa abu-abu dan putih di taman belakang Barnaby sebagai pemandangan yang merusak. Barnaby, sebaliknya, melihatnya sebagai kanvas tiga dimensi, sebuah simfoni polivinil klorida yang menunggu sentuhan akhir jeniusnya. Inspirasi sering datang saat ia bergulat dengan petunjuk teka-teki silang yang paling membingungkan, seperti "Unggas air berkaki empat belas dengan kecenderungan filosofis (7 huruf)". Entah bagaimana, memikirkan kata seperti "PLATYPUS" (meski kakinya hanya empat dan kecenderungan filosofisnya masih diperdebatkan) bisa memberinya ilham tentang di mana tepatnya harus memasang sambungan T atau siku 90 derajat pada mahakarya plastiknya. Hidupnya adalah tarian rumit antara kata-kata vertikal dan pipa horizontal.
+
+## Teka-Teki yang Mengalir
+
+Suatu Selasa sore yang lembap, saat Barnaby sedang dalam proses dekripsi petunjuk "Alat musik tiup yang disukai oleh amuba pemalu (11 huruf)", sesuatu yang luar biasa terjadi. Bukan, ia tidak menemukan jawabannya (yang ternyata adalah "KLARINETMALU", sebuah kata yang diciptakan oleh pembuat teka-teki yang jelas-jelas memiliki terlalu banyak waktu luang dan akses ke kamus yang meragukan). Kejadian luar biasa itu adalah penemuan sebuah buku teka-teki silang kumal di tempat sampah daur ulang di belakang perpustakaan. Buku itu tidak seperti yang pernah ia lihat. Sampulnya polos, kertasnya rapuh, dan petunjuknya... aneh.
+
+Contohnya: "Menurun 3: Jika air adalah H2O, maka kebosanan adalah...? (5, 3)". Atau "Mendatar 12: Ukuran standar pipa drainase yang secara diam-diam mendambakan menjadi teleskop (3 inci)". Petunjuk-petunjuk itu terasa terlalu spesifik, terlalu... relevan dengan *kedua* obsesinya. Mungkinkah ini takdir? Atau hanya kebetulan kosmik yang sangat spesifik dan sedikit menyeramkan? Barnaby, yang logikanya biasanya setajam jarum katalogisasi, mulai merasa bahwa buku ini lebih dari sekadar kumpulan teka-teki. Ini adalah peta, sebuah manual instruksi tersembunyi untuk sesuatu yang hebat. Mungkin, hanya mungkin, ini adalah kunci untuk menyelesaikan instalasi pipa pamungkasnya.
+
+Ia membawa pulang buku itu, menyembunyikannya di bawah tumpukan katalog perpustakaan yang sudah tidak terbit (sebuah tempat persembunyian yang sangat aman, karena tidak ada seorang pun, termasuk dirinya, yang pernah ingin melihatnya lagi). Malam itu, diterangi cahaya remang lampu baca dan aroma samar lem PVC, ia mulai bekerja. Setiap jawaban yang berhasil ia pecahkan terasa seperti potongan pipa yang pas pada tempatnya. "Residu lengket dari harapan yang pupus (3 huruf)"? Jelas "LEM". "Sambungan yang menyatukan dua ketidakmungkinan (4 huruf)"? Pasti "SIKU".
+
+## Nyonya Higgins Mengendus Konspirasi Plastik
+
+Sementara Barnaby tenggelam dalam kriptografi pipa-dan-kata, Nyonya Higgins tidak tinggal diam. Dengan teropong yang biasanya ia gunakan untuk mengamati burung (atau lebih tepatnya, untuk memastikan tidak ada tetangga yang melanggar peraturan ketinggian pagar), ia mengawasi aktivitas malam hari Barnaby. Suara gergaji pipa yang samar, gumaman frustrasi ("Mana mungkin jawabannya 'FLENJER'? Itu bahkan bukan kata sungguhan!"), dan kilatan cahaya dari jendela belakang Barnaby meyakinkannya bahwa sesuatu yang tidak beres sedang terjadi.
+
+"Pasti dia membangun semacam mesin ilegal, Esmeralda," gumamnya pada kucing Persia-nya yang gemuk, yang hanya mendengkur setuju (atau mungkin hanya lapar). "Mungkin mesin pemalsu uang dari pipa? Atau alat pengendali pikiran berbasis teka-teki silang? Aku harus menghentikannya!"
+
+Keesokan paginya, Nyonya Higgins melancarkan serangannya. Ia meninggalkan selebaran di kotak surat Barnaby yang berjudul "Bahaya Tersembunyi Instalasi Pipa Amatir dan Potensinya sebagai Sarang Ular serta Portal Dimensi Lain". Barnaby membacanya sambil menyeruput teh paginya dan nyaris tersedak pada bagian portal dimensi. "Dimensi lain?" pikirnya. "Ide bagus untuk instalasi berikutnya!" Ini hanya semakin menguatkan keyakinannya bahwa ia berada di jalur yang benar, jalur yang bahkan tetangganya yang paling skeptis pun secara tidak sadar mengakuinya.
+
+Pada saat yang sama, tukang ledeng langganan Barnaby, seorang pria bernama Gary yang memiliki filosofi hidup sederhana ("Jika bocor, kencangkan; jika tidak bocor, jangan sentuh; jika ragu, pukul dengan kunci Inggris"), datang untuk memperbaiki keran dapur yang menetes dengan irama yang mengganggu konsentrasi teka-teki Barnaby. Sambil bekerja, Gary melihat buku teka-teki aneh itu tergeletak di meja. "Oh, buku model lama," katanya. "Dulu Pak Henderson, pemilik rumah ini sebelum Anda, suka sekali yang seperti itu. Dia bilang itu satu-satunya cara berkomunikasi dengan 'kelompoknya'." Gary mengencangkan baut terakhir. "Katanya ada hubungannya dengan pipa-pipa tua di taman belakang. Aneh, kan?"
+
+Pipa tua di taman belakang? Kelompok? Komunikasi? Kepala Barnaby berdengung. Gary baru saja memberinya potongan teka-teki terbesar! Itu bukan sekadar instalasi seni; itu adalah alat komunikasi! Buku teka-teki itu adalah kuncinya!
+
+## Wahyu Berbentuk Gulungan Kertas
+
+Dengan semangat baru, Barnaby kembali ke buku teka-teki itu. Ia bekerja tanpa henti, didorong oleh kafein dan visi pipa-pipa yang berbisik rahasia alam semesta. Akhirnya, setelah pergulatan mental yang melibatkan kata-kata seperti "ZIGGURAT" dan "KERATOKONJUNGTIVITIS", ia mencapai petunjuk terakhir: "Mendatar 27: Kombinasi akhir untuk membuka aliran kebijaksanaan terpendam (Lihat jawaban Menurun 3, Mendatar 12, dan putar katup merah dekat pohon maple tiga kali berlawanan arah jarum jam)".
+
+Barnaby terkesiap. Jawaban Menurun 3 adalah "PIPA PVC". Jawaban Mendatar 12 adalah "TIGA". Jadi, "PIPA PVC TIGA" dan putar katup merah? Dengan tangan gemetar, ia bergegas ke taman belakang, buku teka-teki di satu tangan, kunci inggris (yang ia pinjam secara permanen dari Gary) di tangan lain. Di sana, setengah tersembunyi di balik semak rhododendron dan sebagian tertutup oleh salah satu instalasi pipanya yang paling ambisius (sebuah struktur yang menyerupai gurita yang sedang mencoba bermain saksofon), ada sebuah katup merah yang belum pernah ia perhatikan sebelumnya.
+
+Ia mencocokkan deskripsi: dekat pohon maple. Benar. Merah. Benar. Tampak sangat tua dan penting. Sangat benar. Dengan napas tertahan, ia memutar katup itu tiga kali berlawanan arah jarum jam. Ada bunyi *klik* yang memuaskan, diikuti oleh suara *desisan* pelan dari pipa terdekat yang tidak terhubung ke instalasi seninya. Dan kemudian, dari mulut pipa itu, meluncur keluar sebuah gulungan kertas kecil yang diikat dengan benang pudar.
+
+Inilah dia! Momen kebenaran! Pesan dari para leluhur pipa! Kebijaksanaan terpendam! Ia membuka gulungan itu dengan penuh harap. Di dalamnya tertulis, dengan tulisan tangan yang rapi namun sedikit miring:
+
+*"Jangan lupa beli makanan cacing untuk Brenda hari Jumat. Dia agak rewel akhir-akhir ini. - Klub Pecinta Cacing Tanah Puddleton, Cabang Bawah Tanah."*
+
+Barnaby berdiri terpaku. Klub Pecinta Cacing Tanah? Brenda si cacing rewel? Seluruh usahanya, teka-teki rumit, instalasi pipa megah, semuanya bermuara pada pengingat logistik cacing tanah?
+
+Tepat pada saat itu, Nyonya Higgins melompat dari balik semak, ponsel di tangan, siap memanggil petugas pengawas bangunan, dewan kota, dan mungkin PBB. "Aha! Tertangkap basah!" serunya. Lalu ia melihat gulungan kertas di tangan Barnaby dan katup merah yang baru saja diputar. Ekspresinya berubah dari kemenangan menjadi kebingungan total. "Makanan... cacing?"
+
+Barnaby menatap Nyonya Higgins, lalu ke gulungan kertas, lalu ke instalasi pipa gurita-saksofonnya. Tawa mulai bergejolak di dalam dirinya. Bukan tawa kemenangan, bukan tawa kekecewaan, tetapi tawa absurditas murni dari alam semesta yang jelas-jelas memiliki selera humor yang sangat aneh. Ia mungkin tidak menemukan kebijaksanaan terpendam, tetapi ia menemukan sesuatu yang lain: kisah yang sangat bagus untuk diceritakan di pertemuan klub buku perpustakaan berikutnya. Dan mungkin, hanya mungkin, ia akan mulai memelihara cacing tanah. Siapa tahu, mungkin Brenda punya beberapa tips teka-teki silang yang bagus.
+
+---
+**Illustration:** "A slightly bewildered middle-aged librarian in a cardigan kneeling in a suburban garden, holding a tiny scroll and a crossword puzzle book, looking up from an old red valve handle connected to a bizarre, octopus-like PVC pipe sculpture. A stern-looking elderly woman peers suspiciously from behind a bush holding binoculars, while a fat earthworm wearing a tiny party hat peeks out from the ground nearby. The style should be whimsical and slightly surreal cartoon."

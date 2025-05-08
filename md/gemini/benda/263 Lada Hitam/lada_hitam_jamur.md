@@ -1,0 +1,40 @@
+# Kepedasan Yang Mengubah Takdir Jamur
+
+## Sebuah Kota dan Obsesinya yang Aneh
+
+Little Puddleton bukanlah kota yang akan Anda temukan di brosur pariwisata mana pun, kecuali mungkin brosur berjudul "Tempat-tempat yang Mungkin Anda Lewati Saat Mencari Toilet Terdekat". Kota ini terkenal karena dua hal: populasi bebeknya yang secara misterius melebihi populasi manusianya dengan rasio tiga banding satu, dan obsesinya yang membara terhadap Festival Sup Jamur Tahunan. Festival ini bukan sekadar acara masak-memasak biasa; ini adalah arena gladiator kuliner di mana reputasi dibuat dan dihancurkan berdasarkan kemampuan seseorang mengubah fungi lembap menjadi semangkuk cairan panas yang dapat diterima secara sosial.
+
+Tahun ini, bagaimanapun, ada tambahan aturan yang membuat suasana semakin tegang, jika memang mungkin membuat suasana di kota yang berdebu ini lebih tegang. Panitia, dalam kebijaksanaan mereka yang tak terbatas (dan kemungkinan besar dipengaruhi oleh sumbangan besar dari Perhimpunan Pedagang Rempah Lokal), memutuskan bahwa semua sup *harus* menggunakan Lada Hitam Spesial dari Lereng Gunung Grumble yang terkenal itu. Lada ini bukan lada hitam biasa. Konon, butirannya digiling oleh para biarawan pertapa yang hanya makan lumut dan menyesali keputusan hidup mereka, memberikannya tendangan pedas yang bisa membuat orang paling tabah sekalipun mempertanyakan eksistensi kaus kaki.
+
+## Protagonis yang Tidak Mungkin
+
+Di tengah hiruk-pikuk persiapan festival adalah Arthur Pendelton, seorang pria yang pekerjaannya sehari-hari adalah menyusun ulang koleksi perangko bergambar capung yang kurang diminati di museum lokal. Arthur tidak punya ambisi kuliner. Satu-satunya masakannya yang terkenal adalah roti panggang yang tingkat kematangannya berkisar antara "masih berupa roti" hingga "briket arang". Namun, takdir (atau lebih tepatnya, sebuah kesalahpahaman kolosal yang melibatkan wasiat nenek buyutnya dan kacamata baca yang salah resep) telah mendorongnya ke tengah kompetisi.
+
+Nenek buyut Arthur, Mildred, adalah sosok legendaris di Little Puddleton, meskipun lebih karena koleksi topinya yang eksentrik daripada keahlian memasaknya. Wasiatnya menyatakan bahwa Arthur mewarisi "Resep Sup Kejayaan Keluarga Pendelton", sebuah dokumen usang yang ditulis dengan tinta cumi (karena Mildred percaya tinta biasa terlalu *mainstream*). Arthur, dengan asumsi resep itu untuk sup jamur, memutuskan untuk mengikuti festival demi menghormati neneknya, tanpa menyadari bahwa resep itu sebenarnya adalah instruksi yang sangat rinci untuk membersihkan noda membandel dari karpet bulu llama.
+
+Resep itu, tentu saja, mencantumkan "sejumlah besar bubuk hitam pembasmi kotoran" yang Arthur, dalam kebutaannya yang penuh hormat, anggap sebagai Lada Hitam Lereng Gunung Grumble. Dia juga memerlukan "agen pengikat berserat dari alam", yang dia terjemahkan sebagai jamur. Dan bukan sembarang jamur. Dia berhasil mendapatkan sekotak jamur 'Bisikan Hantu', varietas langka yang hanya tumbuh di sudut-sudut paling lembap dan terlupakan di ruang bawah tanah balai kota, yang menurut rumor lokal, dulunya adalah tempat penyimpanan arsip pajak yang sangat membosankan.
+
+## Pertandingan Dimulai (dan Segera Menjadi Aneh)
+
+Hari festival tiba dengan langit mendung yang mengancam, seolah-olah alam semesta sendiri tidak yakin apakah ini ide yang bagus. Udara dipenuhi aroma persaingan, bawang putih tumis, dan sedikit keputusasaan. Arthur, dengan celemek bergambar bebek (hadiah dari museum), berdiri di stannya, panci besinya bergolak dengan campuran cokelat keabu-abuan yang tampak mencurigakan. Di sebelahnya, rival utamanya, Esmeralda Higgins, seorang wanita dengan tatapan baja dan reputasi menggunakan mentega secara agresif, sedang menumis jamur portobello dengan keanggunan seorang ahli bedah saraf.
+
+Juri utama, Chef Pierre "Le Palet" Dubois – seorang pria yang menganggap senyuman sebagai pemborosan otot wajah – mulai berkeliling. Dia mencicipi sup Esmeralda, mengangguk singkat (pujian tertinggi yang pernah diberikannya), lalu mendekati stan Arthur. Keheningan menyelimuti kerumunan saat Chef Dubois menyendok sedikit cairan keruh Arthur.
+
+Apa yang terjadi selanjutnya akan diceritakan turun-temurun di Little Puddleton, seringkali dengan tambahan detail yang semakin tidak masuk akal. Saat sup menyentuh lidahnya, mata Chef Dubois melebar. Bukan karena rasa (yang, sejujurnya, seperti air cucian kaus kaki yang dibumbui kemarahan), tetapi karena kombinasi unik Lada Hitam Lereng Gunung Grumble (yang sebenarnya adalah deterjen bubuk kuno) dan spora eksotis dari jamur 'Bisikan Hantu' (yang ternyata menyerap dan memekatkan emosi negatif dari arsip pajak lama).
+
+Chef Dubois tidak pingsan. Dia tidak muntah. Dia melakukan sesuatu yang jauh lebih buruk. Dia mulai… *bernyanyi*. Bukan sembarang nyanyian, tapi opera Italia lengkap tentang kesengsaraan seorang pegawai pajak abad ke-18 yang jatuh cinta pada mesin hitung. Suaranya, yang biasanya berupa geraman rendah, kini melengking dengan nada sopran yang mengejutkan, mencapai nada-nada tinggi yang bisa memecahkan kaca di jendela toko roti di seberang jalan.
+
+## Kekacauan dan Pencerahan (Semacam)
+
+Kerumunan terperangah. Bebek-bebek berhenti berkuak. Esmeralda Higgins menjatuhkan sendok menteganya. Arthur Pendelton hanya bisa menatap ngeri pada mahakaryanya yang tidak disengaja. Wali Kota, yang melihat potensi bencana PR, mencoba menenangkan Chef Dubois, tetapi hanya berhasil membuatnya beralih ke tarian balet interpretatif tentang formulir pajak penghasilan.
+
+Di tengah kekacauan, Arthur menemukan secarik kertas tambahan yang terselip di belakang resep neneknya. Bunyinya: "P.S. Jika digunakan pada bahan organik berserat dari tempat gelap dan lembap, dapat menyebabkan resonansi emosional tak terduga pada individu dengan kepekaan artistik laten. Sebaiknya jangan dicampur lada. Atau jamur. Atau apapun yang bisa dimakan."
+
+Saat itulah Arthur sadar. Dia tidak membawa warisan kuliner. Dia membawa senjata biokimia naratif yang tidak stabil. Resep itu bukanlah sup, melainkan semacam pembersih karpet psikoaktif. Lada hitam itu memperkuat efeknya, dan jamur bertindak sebagai medium yang sempurna.
+
+Chef Dubois akhirnya berhasil ditenangkan dengan kombinasi teh chamomile dan ancaman halus untuk menerbitkan ulasan restorannya di koran lokal. Festival dibatalkan, dinyatakan sebagai "insiden gas rawa kuliner yang tidak terduga". Arthur, alih-alih menjadi pahlawan kuliner, menjadi legenda lokal karena alasan yang sama sekali berbeda.
+
+Dia tidak pernah memasak lagi. Museum memberinya promosi menjadi "Kurator Senior Koleksi Benda-benda yang Sebaiknya Tidak Dicampur", sebuah posisi yang diciptakan khusus untuknya. Lada Hitam Lereng Gunung Grumble ditarik dari peredaran, dan jamur 'Bisikan Hantu' dinyatakan sebagai spesies yang dilindungi, bukan karena langka, tetapi karena terlalu berbahaya secara emosional untuk dikonsumsi. Little Puddleton kembali tenang, kecuali suara sesekali nada tinggi opera yang terdengar dari kantor wali kota saat dia mencoba mengisi laporan pengeluaran. Dan bebek-bebek? Mereka tetap menjadi mayoritas, mungkin menunggu kesempatan mereka berikutnya untuk menyaksikan absurditas manusia.
+
+---
+**Illustration:** "A chaotic town square festival scene. In the center, a stern-looking chef in a tall white hat (Chef Dubois) is dramatically singing opera with his mouth wide open, eyes rolled back, while accidentally performing a clumsy ballet pirouette. Beside him, a bewildered man in a duck-patterned apron (Arthur) stares in horror at a bubbling, greyish concoction in a large pot. Onlookers, including several unimpressed ducks, watch with mixed expressions of shock and confusion. A nearby stall belonging to a steely-eyed woman (Esmeralda) has a dropped spoon lying in a pool of butter. The sky is ominously grey."

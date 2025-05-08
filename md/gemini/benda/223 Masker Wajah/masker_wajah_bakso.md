@@ -1,0 +1,82 @@
+# Semangkuk Sup Kosmik dan Epiderma Elastis
+
+Di Kota Kedondong Asam, fenomena aneh bukanlah tamu asing, melainkan penghuni tetap yang sesekali mengetuk pintu hanya untuk meminjam gula atau menanyakan arah ke dimensi terdekat. Di kota inilah Bapak Sudiro Mangkok, mantan fisikawan kuantum yang banting setir menjadi penjual bakso, berkolaborasi secara tak sengaja namun intens dengan Ibu Retno Molekul, seorang ahli kecantikan dengan spesialisasi masker wajah berbahan dasar—terus terang saja—aneh. Petualangan mereka melibatkan semangkuk bakso yang lebih dari sekadar lezat dan masker yang menjanjikan lebih dari sekadar kulit kencang, menyeret Komisaris Polisi Kentang Rebus ke dalam misteri yang melibatkan pertukaran wajah dan kuah kaldu beraroma paradoks.
+
+## Bab I: Kedai Bakso Paradoks dan Salon Kecantikan Partikel
+
+Bapak Sudiro Mangkok bukanlah penjual bakso biasa. Gerobaknya, yang dinamai "Wahana Rasa Kuantum", dihiasi dengan diagram-diagram string theory yang digambar tangan menggunakan spidol permanen dan sesekali ia menjelaskan kepada pelanggannya bahwa rasa gurih pada baksonya berasal dari "resonansi harmonik antar-molekul kaldu sapi pilihan dengan kemungkinan-kemungkinan realitas alternatif". Kebanyakan pelanggan hanya mengangguk sopan sambil menyeruput kuah panas, lebih tertarik pada kenyalnya bakso urat daripada implikasi multiverse. Ciri khas Bapak Sudiro adalah masker wajah berwarna kecoklatan kusam yang selalu dikenakannya saat meracik bakso. Masker itu, bisik-bisik tetangga, terbuat dari endapan kaldu bakso yang dipadatkan selama bertahun-tahun, menghasilkan aroma gurih samar yang konon bisa menenangkan kucing liar dalam radius lima meter.
+
+Tak jauh dari gerobak Bapak Sudiro, berdiri megah (atau setidaknya berusaha tampak megah dengan cat warna lavender dan lampu neon berkedip) "Salon Retno SkinGenesis". Ibu Retno Molekul adalah seorang visioner di bidang perawatan kulit. Jika salon lain menawarkan masker alpukat atau bengkoang, Ibu Retno menawarkan "Masker Lumpur Fosil Trilobita Simulasi", "Serum Embun Pagi dari Kawah Gunung Berapi Sintetis", dan yang paling populer, "Masker Ekstrak Bakso Fermentasi". Tentu saja, ekstrak bakso itu ia peroleh secara eksklusif dari Bapak Sudiro. Ibu Retno percaya bahwa kompleksitas molekuler dalam kaldu Bapak Sudiro, yang menurutnya dipengaruhi oleh pemikiran kuantum si penjual, memiliki potensi regenerasi kulit yang belum terpetakan.
+
+Kolaborasi mereka dimulai secara kebetulan. Suatu hari, Ibu Retno kehabisan bahan dasar maskernya (ekstrak plankton bioluminesen impor dari perairan fiksi) dan dalam keputusasaan, ia meminta sedikit kuah bakso "eksperimental" dari Bapak Sudiro. Hasilnya di luar dugaan. Klien pertama yang mencoba masker darurat itu melaporkan kulitnya menjadi sehalus permukaan cakram padat yang baru diformat, meskipun ia juga mengaku sempat melihat warna ungu berpendar setiap kali mengedipkan mata selama tiga jam berikutnya. Sejak saat itu, "Masker Kaldu Kuantum" menjadi andalan Salon Retno SkinGenesis, dengan pasokan rutin dari Wahana Rasa Kuantum. Bapak Sudiro sendiri senang-senang saja, menganggapnya sebagai validasi teori "estetika termodinamika" yang sedang ia kembangkan.
+
+## Bab II: Insiden Wajah Teko dan Bakso Berpendar
+
+Masalah dimulai pada suatu Selasa Kliwon yang cerah berawan dengan sedikit potensi hujan asam lokal. Bapak Sudiro sedang bereksperimen dengan resep baru, mencoba menginfuskan energi dari "bakso raksasa bergetar" yang ia simpan dalam lemari pendingin kriogenik mini di belakang gerobaknya. Bakso seukuran bola boling ini adalah pusaka keluarga yang menurut legenda diturunkan dari buyutnya yang seorang alkemis—atau mungkin hanya pedagang bakso yang sangat ambisius, Sudiro tidak yakin. Getaran aneh dari bakso raksasa itu, menurut Sudiro, adalah manifestasi "fluktuasi vakum zero-point" yang terkandung dalam daging cincangnya.
+
+Secara bersamaan, Ibu Retno sedang menyiapkan batch baru Masker Kaldu Kuantum. Karena terburu-buru mengejar tenggat waktu kontes kecantikan "Mortir Emas Award", ia tak sengaja menggunakan sampel kaldu terbaru dari Bapak Sudiro—kaldu yang jelas-jelas diberi label "Edisi Spesial Dekat Artefak Bergetar: Gunakan dengan Kewaspadaan Tingkat Quark". Ibu Retno, yang lebih fokus pada viskositas sempurna daripada label peringatan fisika partikel, mencampurkannya begitu saja ke dalam adonan maskernya yang mengandung bubuk mutiara sintetis dan sedikit ekstrak bunga Wijayakusuma palsu.
+
+Pelanggan pertama yang mencoba masker batch baru ini adalah Ibu Laksmi, seorang sosialita paruh baya yang terobsesi menjaga penampilan awet mudanya. Setelah perawatan masker selama dua puluh menit, kulitnya memang terasa luar biasa lembut. Puas, ia membayar dan langsung menuju gerobak Bapak Sudiro untuk menikmati semangkuk bakso favoritnya. Di sinilah keanehan terjadi. Tepat saat gigitan pertama bakso menyentuh lidahnya, wajah Ibu Laksmi berkedip sekejap, seperti gangguan siaran televisi. Lalu, dengan suara *plop* lembut yang nyaris tak terdengar di tengah riuhnya jalanan, wajahnya menghilang, digantikan oleh permukaan porselen mengkilap sebuah teko bermotif bunga-bunga kecil.
+
+Teko itu, yang sebelumnya duduk manis di etalase toko barang antik di seberang jalan, kini memiliki ekspresi bingung—atau setidaknya, orang-orang menginterpretasikan posisi gagang dan corotnya sebagai ekspresi bingung. Sementara itu, wajah asli Ibu Laksmi kini terpampang di badan teko tersebut, matanya melotot panik. Bapak Sudiro, melihat kejadian itu, hanya bergumam, "Hmm, pertautan kuantum yang tidak terduga. Konstanta Planck sepertinya sedikit meleset hari ini."
+
+Insiden serupa segera menyusul. Pak Bejo, seorang tukang ojek yang baru saja memakai sisa masker sampel dari Ibu Retno (ia pikir itu krim cukur gratis), mendapati wajahnya bertukar dengan lampu lalu lintas di perempatan terdekat setelah menyantap bakso Bapak Sudiro. Lampu merah, kuning, dan hijau kini berkedip-kedip panik di tempat hidung dan mulutnya seharusnya berada. Wajah Pak Bejo sendiri kini menghiasi tiang lampu, memberikan instruksi lalu lintas dengan ekspresi pasrah. Kota Kedondong Asam mulai dilanda kepanikan ringan, jenis kepanikan yang biasanya muncul ketika ada diskon besar-besaran atau ketika stasiun televisi lokal menayangkan ulang sinetron legendaris era 90-an.
+
+## Bab III: Investigasi Komisaris Kentang Rebus
+
+Berita tentang warga yang wajahnya bertukar dengan benda mati sampai ke telinga Komisaris Polisi Kentang Rebus. Namanya, Kentang Rebus, seringkali membuat orang berekspektasi rendah, namun di balik penampilannya yang agak lembek dan ekspresinya yang datar seperti kentang rebus yang terlalu lama dimasak, ia memiliki pikiran analitis yang cukup tajam—meskipun seringkali tersesat dalam labirin absurditas Kota Kedondong Asam.
+
+"Jadi," kata Komisaris Kentang Rebus kepada ajudannya, Sersan Donat Coklat, sambil menatap laporan awal yang ditulis di atas kertas tisu bekas bungkus gorengan. "Anda ingin mengatakan bahwa wajah Ibu Laksmi sekarang menempel di teko antik, dan wajah Pak Bejo mengatur lalu lintas dari atas tiang? Dan ini semua terjadi setelah mereka makan bakso dan memakai... masker wajah?"
+
+Sersan Donat Coklat mengangguk gugup. "Betul, Komandan. Saksi mata banyak. Ada juga laporan Pak Slamet yang wajahnya bertukar dengan gagang pintu kantor kelurahan, dan Bu Wati yang sekarang wajahnya mirip pola batik di taplak meja warteg sebelah."
+
+Komisaris Kentang Rebus menghela napas panjang, mengeluarkan suara mirip uap yang keluar dari panci presto. "Baiklah. Teori awal: sabotase industri kuliner. Mungkin ada penjual siomay atau mie ayam yang iri dengan popularitas bakso Sudiro. Atau... sabotase industri kecantikan. Mungkin ada salon rival yang ingin menjatuhkan Retno sebelum Mortir Emas Award." Ia menunjuk ke arah gerobak bakso Sudiro dan salon Retno yang terlihat dari jendela kantor polisinya yang terletak strategis di antara keduanya. "Kita interogasi keduanya. Bawa teko Ibu Laksmi dan potongan tiang lampu Pak Bejo sebagai barang bukti."
+
+Interogasi Bapak Sudiro berlangsung... unik. Di ruang interogasi yang sempit, Bapak Sudiro dengan antusias menjelaskan teorinya tentang "resonansi simpatetik antar-objek melalui medium kuah bakso yang diperkuat oleh medan bio-elektrik dermal yang dimodifikasi oleh masker Retno". Ia bahkan menggambar persamaan rumit di papan tulis menggunakan kuah bakso sebagai tinta darurat.
+
+"Jadi, Komisaris," jelas Sudiro sambil menunjuk diagram aliran energi yang tampak seperti resep mie instan yang sangat rumit, "ketika subjek yang telah diaplikasikan masker Ibu Retno—yang tampaknya secara tidak sengaja mengamplifikasi frekuensi vibrasi partikel tertentu dari bakso raksasa saya—mengkonsumsi bakso dari batch terbaru, terjadi fenomena yang saya sebut 'Transmigrasi Wajah Spontan'. Wajah subjek bertukar tempat dengan objek non-biologis terdekat yang memiliki 'tanda tangan energetik' serupa dalam spektrum kuantum lokal. Teko, lampu lalu lintas, gagang pintu... mereka semua memiliki resonansi basal yang secara mengejutkan mirip dengan pola emosional manusia saat lapar."
+
+Komisaris Kentang Rebus memijat pelipisnya. "Jadi... ini bukan sabotase?"
+
+"Sabotase?" Sudiro tertawa kecil. "Komisaris, ini adalah lompatan kuantum dalam pemahaman kita tentang hubungan antara kuliner, kosmetik, dan struktur fundamental realitas! Ini penemuan!"
+
+Sementara itu, interogasi Ibu Retno lebih emosional. Ia menangis tersedu-sedu, bukan karena takut ditangkap, tapi karena khawatir reputasi salonnya hancur sebelum penjurian Mortir Emas Award. "Saya hanya ingin membuat orang cantik, Pak Komisaris!" isaknya. "Saya tidak tahu kalau ekstrak bakso itu bisa membuat wajah klien saya pindah ke perabotan rumah tangga! Formulanya... saya tidak yakin persis. Saya hanya menambahkan sedikit... *je ne sais quoi* kuantum dari sampel Pak Sudiro!"
+
+Komisaris Kentang Rebus mulai curiga bahwa kasus ini jauh melampaui ranah hukum pidana standar dan mungkin lebih cocok ditangani oleh departemen fisika teoritis atau divisi penanganan anomali supernatural—sayangnya, Kota Kedondong Asam belum memiliki keduanya.
+
+## Bab IV: Eskalasi Bakso Raksasa dan Solusi Dermal
+
+Situasi semakin kacau. Semakin banyak warga yang melaporkan wajah mereka bertukar tempat. Seorang guru SD wajahnya tertukar dengan papan tulis kapur, seorang politisi lokal wajahnya tertukar dengan mikrofon podium (yang membuat pidatonya terdengar lebih bergema dari biasanya), dan seekor kucing kampung wajahnya tertukar dengan bola benang wol, membuatnya mengejar ekornya sendiri dengan kebingungan eks… ah, maksudnya, kebingungan yang mendalam.
+
+Di tengah kekacauan, Bapak Sudiro menyadari sesuatu. Getaran dari bakso raksasa di lemari pendinginnya semakin kuat. Bukan hanya bergetar, kini bakso itu memancarkan cahaya hijau redup dan mengeluarkan suara dengungan rendah yang mirip lagu keroncong yang dimainkan dengan kecepatan sangat lambat. "Eureka!" seru Sudiro, hampir menumpahkan semangkuk kuah panas. "Sumber anomali ini bukan hanya kaldu biasa, tapi medan energi yang dipancarkan oleh Artefak Bakso Leluhur ini! Masker Ibu Retno hanya bertindak sebagai katalisator penerima!"
+
+Ia segera menghubungi Ibu Retno. "Retno! Kita harus membuat masker penawar! Jika masker sebelumnya membuka gerbang pertukaran wajah, kita perlu masker yang menutupnya! Mungkin dengan polaritas kuantum terbalik?"
+
+Ibu Retno, yang sedang mencoba menenangkan klien berwajah jam dinding, langsung bersemangat. "Polaritas terbalik? Tentu saja! Kita butuh bahan dengan sifat 'anti-bakso'! Mungkin... ekstrak daun sirih yang telah diberkahi doa tolak bala? Atau air rendaman batu akik bacan?"
+
+"Terlalu konvensional!" balas Sudiro. "Kita butuh sesuatu dari sumbernya! Kita harus mengekstrak 'anti-getaran' dari bakso raksasa itu sendiri!"
+
+Sementara Sudiro dan Retno berdebat tentang metode ekstraksi anti-getaran yang aman (melibatkan sendok es krim dan teori medan terpadu), Komisaris Kentang Rebus tiba di lokasi, diikuti oleh Sersan Donat Coklat yang membawa jaring penangkap kupu-kupu ukuran besar, untuk berjaga-jaga.
+
+"Sudiro! Retno! Hentikan kegilaan ini!" perintah Komisaris, berusaha terdengar tegas meski sedikit terintimidasi oleh cahaya hijau dari lemari pendingin Sudiro.
+
+"Tenang, Komisaris!" kata Sudiro. "Kami sedang membuat solusi. Ini bukan kegilaan, ini sains—atau setidaknya, sesuatu yang mirip sains jika Anda melihatnya dari sudut yang tepat setelah makan bakso spesial saya."
+
+Dengan kerja sama yang panik dan sedikit improvisasi (Ibu Retno menambahkan sedikit glitter ke masker penawar "untuk efek menenangkan visual"), mereka berhasil membuat "Masker Anti-Transmigrasi Wajah". Tantangannya sekarang adalah bagaimana mengaplikasikannya ke seluruh korban yang wajahnya tersebar di berbagai benda mati di penjuru kota, dan meyakinkan mereka (atau benda matinya) untuk makan bakso penawar racikan Sudiro yang baru.
+
+## Bab V: Pemulihan Wajah dan Laporan Polisi Absurd
+
+Operasi pemulihan wajah berlangsung semalaman. Bapak Sudiro meracik "Bakso Penyelaras Realitas" (rasanya sedikit hambar, menurutnya karena kehilangan "tendangan kuantum"), sementara Ibu Retno dan timnya (termasuk Sersan Donat Coklat yang dipaksa membantu) berkeliling kota mengoleskan Masker Anti-Transmigrasi ke teko, lampu lalu lintas, gagang pintu, dan objek-objek lain yang kini berwajah manusia. Kemudian, dengan bantuan pengeras suara, mereka membujuk (atau memerintahkan) objek-objek tersebut untuk "mengkonsumsi" bakso penawar yang disodorkan.
+
+Prosesnya tidak mudah. Teko Ibu Laksmi menolak makan bakso karena khawatir porselennya ternoda kuah. Lampu lalu lintas Pak Bejo hanya mau makan jika diberi topping bawang goreng ekstra. Gagang pintu Pak Slamet sulit dibujuk karena terus mengeluh soal engselnya yang berderit. Namun, perlahan tapi pasti, wajah-wajah mulai kembali ke pemiliknya yang sah dengan suara *plop* yang kini terdengar melegakan. Ada beberapa kasus tertukar sebentar—wajah Pak Bejo sempat mampir ke tubuh kucing berwajah bola benang—tetapi akhirnya semua kembali normal, atau senormal mungkin di Kota Kedondong Asam.
+
+Komisaris Kentang Rebus mengawasi semuanya dengan ekspresi datar yang sama. Keesokan harinya, ia duduk di mejanya, mencoba menulis laporan kejadian. Ia memulai dengan "Pada hari Selasa Kliwon, terjadi gangguan ketertiban umum yang disebabkan oleh interaksi tak terduga antara produk kuliner berbasis daging sapi dan produk kosmetik topikal..." Ia berhenti, menatap keluar jendela ke arah gerobak bakso Sudiro dan salon Retno. Ia menghapus kalimat itu dan memulai lagi: "Kasus ditutup. Penyebab: fenomena meteorologi lokal yang tidak biasa mempengaruhi properti fisik beberapa benda dan individu secara acak. Tidak ada tindak pidana." Itu terasa lebih mudah, dan lebih bisa diterima oleh atasannya.
+
+Bapak Sudiro menyimpan kembali bakso raksasa bergetarnya, kini dengan tanda peringatan "Jangan Diganggu Saat Meditasi Kuantum" yang lebih besar. Ia merenungkan potensi lain dari baksonya, mungkin untuk perjalanan waktu atau setidaknya untuk membuat mi ayam yang bisa melayang.
+
+Ibu Retno, meskipun gagal meraih Mortir Emas utama, mendapat penghargaan khusus "Inovasi Dermal Paling Berani dan Mengganggu Secara Temporer". Ia kini mempertimbangkan lini produk baru: "Masker Esensi Objek Non-Biologis" untuk mereka yang ingin merasakan sensasi menjadi teko atau lampu lalu lintas selama beberapa jam.
+
+Kota Kedondong Asam kembali tenang, dengan warganya yang kini sedikit lebih berhati-hati saat memilih masker wajah dan semangkuk bakso. Namun, aroma gurih dari Wahana Rasa Kuantum dan janji kulit mulus dari Salon Retno SkinGenesis tetap menjadi daya tarik yang sulit ditolak, sebuah pengingat bahwa di kota ini, hal paling aneh sekalipun bisa jadi hanya berjarak semangkuk bakso saja.
+
+---
+**Illustration:** "A chaotic street scene in Kota Kedondong Asam. In the foreground, a panicked woman with the face of a porcelain teapot gestures wildly. Nearby, a traffic light pole now has a grumpy middle-aged man's face blinking red, yellow, green. In the background, a slightly glowing meatball the size of a bowling ball is visible inside a steaming food cart ("Wahana Rasa Kuantum"), while a beautician ("Retno SkinGenesis" salon sign visible) frantically applies a shimmering face mask to a lamppost that has a surprised expression. A stoic police officer looking like a boiled potato observes the scene with mild confusion."

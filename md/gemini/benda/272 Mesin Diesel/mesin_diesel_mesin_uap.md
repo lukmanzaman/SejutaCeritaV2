@@ -1,0 +1,44 @@
+# Pertarungan Piston Penghabisan atau Mungkin Bukan
+
+## Kota yang Terobsesi Silinder
+
+Di sudut dunia yang terlupakan oleh pembuat peta yang kompeten, namun sangat dicintai oleh produsen pelumas, terletak kota kecil bernama Silindria. Disebut demikian bukan karena penduduknya berbentuk silinder—meskipun beberapa ada yang mendekati bentuk itu setelah festival pai tahunan—melainkan karena obsesi kolektif mereka yang nyaris patologis terhadap segala sesuatu yang berputar, meledak secara internal, atau mendesis dengan kekuatan uap. Balai kota mereka memiliki kubah yang berbentuk seperti tutup radiator raksasa, dan lagu kebangsaan kota, yang jarang dinyanyikan dengan nada yang benar, berisi lirik tentang "putaran crankshaft yang mulia" dan "tekanan boiler yang membahagiakan".
+
+Di jantung Silindria, atau lebih tepatnya di dua sisi jalan utama yang saling berhadapan dengan permusuhan terpendam, berdiri dua kuil mekanik: Bengkel Diesel Perkasa milik Barnaby "Oktan" O'Malley dan Galeri Seni Uap milik Penelope "Piston" Piffle. Barnaby adalah penganut setia mesin diesel, seorang pria yang percaya bahwa dunia akan menjadi tempat yang jauh lebih baik jika semuanya—mulai dari pemanggang roti hingga jam alarm—digerakkan oleh mesin diesel mini yang handal dan sedikit berisik. Kumisnya yang lebat tampak selalu sedikit ternoda oli, dan ia mengukur kebahagiaan dalam satuan torsi.
+
+Penelope, di sisi lain, adalah pendeta tinggi aliran uap. Baginya, mesin diesel adalah makhluk kasar, berisik, dan tidak berjiwa. Keanggunan sejati, menurutnya, terletak pada desisan lembut katup pelepas, kilauan tembaga yang dipoles, dan kekuatan terkendali dari air yang dipanaskan hingga titik didih yang puitis. Dia sering terlihat membawa teko perak antik yang mengeluarkan kepulan uap tipis, yang dia klaim membantunya berpikir jernih, meskipun banyak yang curiga itu hanya cara untuk membuat teh di mana saja.
+
+## Insiden Sirup dan Balas Dendam Lembek
+
+Persaingan antara Barnaby dan Penelope adalah legenda lokal, setara dengan perseteruan abadi antara kucing dan penyedot debu. Namun, ketegangan mencapai titik didih baru—atau titik pengapian, tergantung pada afiliasi mekanik Anda—selama "Insiden Sirup Maple Besar". Suatu pagi, Barnaby menemukan bahwa setiap tetes oli diesel premium di bengkelnya telah diganti secara misterius dengan sirup maple kualitas ekspor dari Kanada. Mesin traktor kesayangannya, "Si Penggerutu", menolak untuk hidup, hanya mengeluarkan suara sedih seperti orang tersedak panekuk.
+
+Kecurigaan langsung tertuju pada kubu uap. Sebagai balasan, Barnaby, dalam tindakan yang kemudian dia sesali (sedikit), mengarahkan kipas industri raksasa yang ditenagai generator diesel portabel ke arah jendela galeri Penelope yang terbuka. Tujuannya adalah untuk meniupkan debu dan serbuk gergaji ke dalam mekanisme jam kukuk uap antik milik Penelope. Namun, ia tidak memperhitungkan bahwa Penelope baru saja selesai membuat patung lilin berukuran manusia dari Isambard Kingdom Brunel (tokoh idola para penggemar uap). Hasilnya adalah pemandangan yang mengerikan: Brunel lilin meleleh perlahan di bawah hembusan angin hangat berminyak, tampak seperti sedang mengalami krisis eksistensial yang sangat lembek.
+
+## Walikota dan Solusi Kontes
+
+Walikota Silindria, seorang pria bernama Cecil Gasket yang lebih peduli pada kualitas donat di rapat dewan daripada supremasi mesin, memutuskan bahwa perseteruan ini sudah keterlaluan. "Ini buruk bagi pariwisata!" keluhnya kepada ajudannya, sambil membersihkan remah donat dari dasinya yang bergambar kunci pas. "Bagaimana kita bisa menarik investor jika mereka pikir kota kita akan meledak dalam perang diesel versus uap?"
+
+Solusinya, yang muncul setelah sesi brainstorming panjang yang melibatkan banyak kopi dan sedikit logika, adalah "Pentas Supremasi Mesin Silindria Tahunan Pertama (dan Semoga Terakhir)". Acara ini dirancang untuk menyelesaikan perdebatan sekali dan untuk selamanya, atau setidaknya sampai festival pai berikutnya mengalihkan perhatian semua orang. Agendanya ambisius: Lomba Tarik Tambang antara Si Penggerutu milik Barnaby melawan lokomotif uap mini Penelope yang bernama "Putri Desis"; Kontes Elegansi Mekanik, di mana mesin dinilai berdasarkan "keindahan sonik" dan "kemilau estetika"; dan puncaknya, Debat Filosofis tentang "Torsi vs. Tekanan: Mana yang Lebih Menggambarkan Jiwa Manusia?".
+
+## Profesor dan Pergamen yang Meragukan
+
+Di tengah hiruk-pikuk persiapan kontes, Profesor Alistair Cogsworth, sejarawan mesin lokal yang eksentrik (ia percaya bahwa roda ditemukan oleh seekor wombat yang sangat cerdas), membuat penemuan yang menggemparkan. Di ruang bawah tanah balai kota yang berdebu, di antara tumpukan formulir pajak yang terlupakan dan satu set alat musik tiup yang ditinggalkan oleh marching band kota tahun 1978, ia menemukan sebuah gulungan perkamen tua.
+
+Perkamen itu, yang ditulis dalam dialek lokal yang nyaris tidak dapat dipahami dan berbau samar seperti acar kubis, tampaknya merupakan catatan harian pendiri kota, Jedediah Pistonwick. Yang mengejutkan, catatan itu menyiratkan bahwa Jedediah bukanlah penganut diesel atau uap murni, melainkan seorang visioner gila yang mencoba menciptakan mesin *hybrid* pertama di dunia, sebuah perangkat mengerikan yang menggabungkan kedua teknologi tersebut. Dokumen itu juga menyebutkan tentang "Sumber Tenaga Abadi Silindria" yang tersembunyi di suatu tempat di bawah alun-alun kota.
+
+Kabar penemuan ini menyebar seperti oli panas di atas kain lap. Kubu diesel dan uap sama-sama menolak gagasan itu sebagai bid'ah. "Hybrid? Omong kosong!" geram Barnaby. "Itu seperti mencampurkan wiski berkualitas dengan soda diet!" seru Penelope ngeri. Sementara itu, Profesor Cogsworth menghilang secara misterius, meninggalkan catatan yang hanya bertuliskan, "Wombat itu tahu lebih banyak dari yang kita kira."
+
+## Klimaks yang Tergabung Secara Tidak Sengaja
+
+Hari kontes tiba dengan langit biru cerah dan aroma campuran solar dan batu bara yang khas Silindria. Lomba tarik tambang berlangsung sengit. Si Penggerutu meraung dengan kekuatan diesel murni, sementara Putri Desis mendesis dan mengepulkan uap dengan tekad baja. Tali tambang berderit di bawah tekanan yang luar biasa.
+
+Namun, takdir, atau mungkin sabotase yang salah perhitungan oleh salah satu pendukung fanatik (bukti kemudian menunjuk pada sekaleng lem super industri yang diletakkan secara strategis di dekat kedua mesin), ikut campur. Saat kedua mesin mencapai puncak tenaga mereka, sebuah bunyi *KRANG-KLONK-DESIS-BERRR* yang mengerikan terdengar. Tali putus, dan momentum menyebabkan Si Penggerutu dan Putri Desis saling bertabrakan dengan kekuatan yang cukup untuk menyatukan mereka menjadi satu entitas mekanik yang aneh dan tidak suci.
+
+Hasilnya adalah pemandangan yang membingungkan. Sebuah mesin raksasa yang setengah traktor diesel, setengah lokomotif uap, kini duduk di tengah alun-alun, mengeluarkan asap hitam pekat dari knalpot dieselnya *dan* kepulan uap putih dari cerobong uapnya secara bersamaan. Mesin itu bergetar hebat dan menghasilkan suara yang hanya bisa digambarkan sebagai simfoni industri yang sedang mengalami gangguan saraf.
+
+Anehnya, kerumunan terdiam sejenak, lalu meledak dalam tepuk tangan. Walikota Gasket, yang tidak tahu harus berbuat apa lagi, naik ke podium darurat (sebenarnya tumpukan ban bekas). "Saudara-saudara penggemar mesin!" serunya, berusaha terdengar antusias. "Kita telah menyaksikan... sesuatu! Sebuah simbol... persatuan? Atau mungkin kebingungan mekanis? Apapun itu, dengan ini saya nyatakan mesin baru ini... eh... 'Putri Penggerutu'... sebagai pemenang tak terbantahkan dari semua kategori!"
+
+Barnaby dan Penelope saling memandang dengan ngeri bercampur jijik. Mereka dipaksa berjabat tangan di depan kerumunan yang bersorak, keduanya diam-diam bersumpah untuk membongkar monstrositas mekanik itu bagian demi bagian di malam hari. Walikota Gasket, merasa telah menyelesaikan krisis, mengumumkan hari libur baru: "Hari Peringatan Fusi Mesin yang Tak Disengaja". Sementara itu, di suatu tempat di bawah alun-alun kota, pipa gas utama terus bocor perlahan, menghasilkan "Sumber Tenaga Abadi Silindria" yang sebenarnya, menunggu percikan api yang tepat untuk memulai jenis kegembiraan mekanik yang sama sekali berbeda.
+
+---
+**Illustration:** "A bizarre hybrid machine, half rusty farm tractor with a large diesel exhaust pipe puffing black smoke, and half shiny copper-and-brass steam locomotive puffing white steam, fused together awkwardly in the middle. Two disgruntled-looking mechanics, one with an oily mustache (Barnaby) and one a woman in Victorian attire holding a tiny teapot (Penelope), are forced to shake hands in front of it. In the background, a clueless mayor beams from a podium made of tires, under a banner reading 'Silindria Engine Supremacy Pageant'. The overall style is whimsical and cartoonishly absurd."

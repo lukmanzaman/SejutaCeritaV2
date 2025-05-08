@@ -1,0 +1,82 @@
+# Gema Sutra di Dalam Kubah Kaca
+
+Pak Agastya Puspawarna, seorang pria yang masa produktifnya dihabiskan untuk memastikan jarum detik jam tangan presisi berdetak dengan kerelaan kosmik yang nyaris sempurna, kini menemukan ketenangan dalam ekosistem yang sama sekali berbeda. Di Kampung Kaca Berbisik, sebuah desa yang namanya lebih puitis dari kondisi jalannya yang berbatu, Pak Agastya tinggal di dalam sebuah rumah kaca yang lebih mirip laboratorium filsafat daripada tempat menanam tomat. Isi rumah kaca ini bukanlah flora biasa, melainkan koleksi dasi kupu-kupu yang, menurut keyakinan teguh Pak Agastya, memiliki tingkat kesadaran setara dengan filsuf yang sedang merenungkan arti dari remah roti terakhir di piring sarapannya. Hari-harinya diisi dengan merawat makhluk-makhluk sutra ini, memahami bahasa gemerisik dan perubahan warna mereka, sambil diam-diam memburu artefak termasyhur di dunia per-dasi-kupu-kupuan: Dasi Kupu-kupu Kiamat Kecil.
+
+## ## Kediaman Berkilau dan Penghuninya yang Bersimpul
+
+Rumah Kaca Pak Agastya bukanlah struktur sembarangan. Dibangun dari panel-panel kaca fotokromik impor dari negara yang namanya sulit diucapkan dan sering salah eja di formulir bea cukai, bangunan ini dapat mengatur intensitas cahaya matahari berdasarkan "mood" kolektif penghuninya. Jika dasi-dasi sedang merasa melankolis (biasanya di hari Selasa karena alasan yang hanya mereka yang tahu), kaca akan meredup menjadi warna ungu lembut. Jika sedang gembira (seringkali dipicu oleh kedatangan kupu-kupu asli yang tersesat masuk), kaca akan berkilauan seperti disko tahun 70-an yang disponsori oleh perusahaan minuman bersoda.
+
+Di dalamnya, suhu dan kelembapan diatur oleh sebuah sistem kompleks yang disebut Pak Agastya sebagai "Termostat Emosional". Sistem ini tidak membaca angka, melainkan menginterpretasikan getaran halus dari rak-rak kayu mahoni tempat dasi-dasi itu bersemayam. Setiap dasi memiliki tempatnya sendiri, diberi label bukan dengan nama merek atau pola, tetapi dengan julukan yang mencerminkan kepribadiannya: "Si Bijak Biru Dongker" yang jarang bergemerisik tapi warnanya selalu paling dalam; "Si Cerewet Polkadot Merah Jambu" yang terus-menerus berdesir seolah sedang menggosipkan dasi lain; dan "Si Anggun Merah Marun," primadona koleksi yang kehalusan simpulnya konon dapat menenangkan bayi rewel dalam radius lima meter.
+
+Pak Agastya sendiri adalah perpanjangan dari rumah kacanya. Pakaiannya selalu rapi jali, kemeja lengan panjang digulung tepat tiga perempat lengan, dan tentu saja, ia selalu mengenakan salah satu dasi kupu-kupu dari koleksinya – yang sedang tidak "bertugas" di rak pajangan. Hari ini, ia mengenakan "Si Optimis Garis-Garis Kuning," yang menurutnya memancarkan aura positif yang cukup untuk membuat tagihan listrik terasa sedikit lebih ringan.
+
+Komunikasi antara Pak Agastya dan koleksinya adalah sebuah tarian subtil. Ia tidak berbicara pada mereka dengan kata-kata, melainkan dengan gestur lembut, dengungan rendah yang disesuaikan frekuensinya, dan sesekali, ia akan membacakan ramalan cuaca dengan intonasi yang menenangkan. Para dasi merespons dengan perubahan saturasi warna, kecepatan gemerisik kain, atau bahkan sedikit pergeseran posisi pada dudukannya. Si Cerewet Polkadot Merah Jambu, misalnya, akan bergetar hebat jika Pak Agastya menyebut kemungkinan hujan badai, sementara Si Bijak Biru Dongker akan menjadi sedikit lebih gelap jika berita ekonomi terdengar kurang menggembirakan.
+
+Perawatan mereka meliputi pembersihan debu dengan kuas bulu unta sintetis (karena unta asli dianggap terlalu kasar secara emosional), penyetelan suhu ruangan sesuai preferensi warna dominan hari itu, dan pemutaran musik klasik genre Baroque Pop Swedia yang menurut penelitian pribadi Pak Agastya sangat kondusif untuk perkembangan karakter dasi.
+
+## ## Legenda Dasi Kupu-kupu Kiamat Kecil
+
+Di antara rutinitas perawatan dan interpretasi emosi sutra, ada satu obsesi yang membara di hati Pak Agastya: pencarian Dasi Kupu-kupu Kiamat Kecil. Ini bukan dasi biasa. Legenda yang beredar di kalangan kolektor eksentrik (sebuah komunitas yang rapat dan sering berkomunikasi via telegram berkode sandi yang melibatkan nama-nama sayuran akar) menyebutkan bahwa dasi ini terbuat dari sutra yang dipintal oleh ulat yang hanya makan embun fajar di puncak gunung keramat yang lokasinya dirahasiakan dalam teka-teki silang kuno.
+
+Konon, Dasi Kupu-kupu Kiamat Kecil memiliki kemampuan unik: ia bisa memprediksi bencana skala kecil. Bukan gempa bumi atau tsunami, melainkan hal-hal seperti kapan keran dapur akan bocor, kapan persediaan kecap manis di rumah akan habis tepat saat sedang ingin makan nasi goreng, atau kapan seekor kucing tetangga akan memutuskan untuk tidur siang di atas tanaman cabai rawit kesayangan. Bagi Pak Agastya, memiliki artefak ini bukan soal mencegah bencana, tapi soal apresiasi terhadap ironi kosmik dalam skala domestik. Itu adalah puncak dari absurditas yang ia kagumi.
+
+Pencariannya sejauh ini belum membuahkan hasil. Ia telah mengikuti petunjuk samar dari buku resep masakan abad ke-18 (yang salah satu resep pudingnya ternyata berisi anagram lokasi pertemuan rahasia kolektor), menukar informasi dengan seorang penjual perangko langka yang mengaku pernah melihat dasi itu dipakai oleh seekor iguana di sebuah pesta topeng di Antartika (cerita yang kredibilitasnya masih dipertanyakan Pak Agastya), dan bahkan mencoba menerjemahkan pola gemerisik Si Bijak Biru Dongker saat bulan purnama, berharap ada petunjuk tersembunyi. Nihil. Namun, asa Pak Agastya tak pernah padam, seperti kilau pada gesper sepatunya yang selalu disemir setiap pagi.
+
+## ## Sistem Siram Simfoni dan Ancaman Handuk Lembap
+
+Salah satu kebanggaan teknologi di rumah kaca Pak Agastya adalah "Sistem Siram Simfoni." Ini bukan sekadar penyiram otomatis. Sistem ini dirancang untuk menyemprotkan kabut air murni dengan pola dan irama yang berbeda, disesuaikan dengan kebutuhan hidrasi emosional para dasi. Kadang ia menyemprotkan gerimis halus diiringi suara harpa digital, kadang kabut tebal dengan latar belakang suara ombak tenang. Pak Agastya menghabiskan waktu berbulan-bulan menyempurnakan algoritmanya, memastikan setiap dasi menerima tingkat kelembapan yang tepat untuk menjaga kelenturan serat dan kejernihan warnanya. Sistem ini adalah mahakarya rekayasa hidro-tekstilnya.
+
+Namun, belakangan ini, Sistem Siram Simfoni mulai menunjukkan perilaku aneh. Kadang ia menyemprot terlalu deras di area dasi berwarna pastel yang sensitif, membuat mereka sedikit 'mengkerut' karena stres. Di lain waktu, ia malah mengeluarkan semprotan sporadis seperti orang gugup yang mencoba memulai percakapan, meninggalkan beberapa dasi merasa kering dan diabaikan. Pak Agastya awalnya mengira ini hanya gangguan kecil, mungkin akibat fluktuasi tegangan listrik atau seekor cecak yang iseng menekan tombol yang salah (meskipun tidak ada tombol fisik pada sistem tersebut).
+
+Masalah ini diperparah dengan kehadiran Ibu Ratmi Kembang Sepatu, tetangga sekaligus rival bebuyutan Pak Agastya dalam dunia koleksi benda-benda tak lazim. Ibu Ratmi adalah seorang kolektor saputangan semi-sadar. Rumahnya dipenuhi rak-rak berisi saputangan lipat aneka motif yang konon bisa merasakan perubahan cuaca dan suasana hati pemiliknya. Koleksi andalannya adalah "Si Lembap Putih Susu," sebuah saputangan katun Mesir yang diklaim mampu menyerap kesedihan dari udara.
+
+Persaingan antara Pak Agastya dan Ibu Ratmi lebih bersifat pasif-agresif. Mereka tidak pernah bertengkar secara terbuka, tetapi sering bertukar sindiran halus melalui pilihan tanaman di pagar batas rumah mereka atau melalui komentar terselubung saat arisan kampung. Ibu Ratmi seringkali secara 'tidak sengaja' bertanya dengan suara keras saat melewati rumah kaca Pak Agastya, "Wah, kok agak kusam ya warna dasi yang di pojok sana? Mungkin kurang lembap?" yang membuat Pak Agastya menggerutu sambil memoles panel kaca dengan lebih bersemangat. Ada desas-desus (kemungkinan disebarkan oleh Si Cerewet Polkadot Merah Jambu ke dasi lain, yang kemudian 'didengar' oleh Pak Agastya) bahwa Ibu Ratmi iri dengan kecanggihan rumah kaca Pak Agastya dan mungkin secara diam-diam mencoba menyabotase Sistem Siram Simfoni menggunakan gelombang telepati saputangan. Tentu saja, ini adalah teori yang sangat absurd, tapi di Kampung Kaca Berbisik, batas antara absurd dan mungkin seringkali kabur seperti tulisan di nota laundry yang sudah dicuci tiga kali.
+
+## ## Eskalasi Hidro-Emosional
+
+Hari-hari berikutnya, Sistem Siram Simfoni semakin menjadi-jadi. Ia mulai memainkan pola semprotan yang sama sekali tidak ada dalam programnya. Suatu pagi, ia menyemprotkan air dengan pola zig-zag sambil memainkan melodi lagu anak-anak "Cicak Cicak di Dinding" versi tekno. Para dasi bereaksi dengan kepanikan massal. Warna-warna mereka berfluktuasi liar seperti layar televisi rusak. Si Bijak Biru Dongker berubah menjadi biru kehijauan pucat, sebuah warna yang belum pernah Pak Agastya lihat sebelumnya dan membuatnya khawatir akan kesehatan mental dasi tersebut. Si Cerewet Polkadot Merah Jambu bergetar begitu kencang hingga nyaris terlepas dari dudukannya.
+
+Yang paling mengkhawatirkan adalah Si Anggun Merah Marun. Warnanya memudar menjadi merah jambu kusam, dan simpulnya tampak sedikit mengendur, pertanda 'keretakan emosional' yang parah dalam terminologi dasi kupu-kupu. Pak Agastya mencoba menenangkannya dengan membacakan puisi-puisi Chairil Anwar dengan suara paling lembut, tapi tidak berhasil. Kepanikan mulai menjalarinya. Rumah kacanya, yang seharusnya menjadi surga ketenangan, kini berubah menjadi panggung drama hidro-emosional.
+
+Pak Agastya mencoba berbagai cara untuk memperbaiki sistem tersebut. Ia membongkar panel kontrol (yang ternyata isinya hanya satu tombol besar bertuliskan "JANGAN DITEKAN KECUALI ANDA ADALAH AIR"), berkonsultasi dengan manual pengguna (yang ditulis dalam bahasa Swahili kuno dengan ilustrasi mirip lukisan gua), bahkan mencoba berkomunikasi langsung dengan sistem menggunakan seruling bambu, berharap getaran musik dapat menenangkan sirkuitnya yang kacau. Semuanya sia-sia.
+
+Di tengah kekacauan itu, Ibu Ratmi muncul di depan pintu kaca, membawa nampan berisi kue lapis legit. "Permisi, Pak Agastya," sapanya dengan nada yang sulit ditebak, antara simpati dan kemenangan terselubung. "Saya dengar dari Si Lembap Putih Susu... katanya ada sedikit... euh... 'gejolak atmosfer' di sini?" Matanya melirik ke arah Si Anggun Merah Marun yang tampak lesu.
+
+Pak Agastya, yang biasanya menjaga wibawanya, kali ini terlalu stres untuk bermain sindir-sindiran. "Gejolak atmosfer? Ini bencana, Bu Ratmi! Sistem Siram Simfoni saya sepertinya sudah kehilangan akal sehatnya!"
+
+## ## Disko Sprinkler dan Mediasi Katun
+
+Saat Pak Agastya sedang menjelaskan situasinya dengan gestur tangan panik, Sistem Siram Simfoni mencapai puncak kegilaannya. Lampu-lampu di dalam rumah kaca mulai berkedip warna-warni, dan nozel-nozel penyiram mulai berputar acak, menembakkan air ke segala arah seperti instalasi seni avant-garde yang gagal total. Musik berubah menjadi gabungan antara gamelan Jawa, yodeling Bavaria, dan suara modem dial-up. Itu adalah pemandangan "Disko Sprinkler" yang sureal.
+
+Para dasi kini benar-benar histeris. Warna mereka berubah-ubah begitu cepat sehingga menciptakan efek strobo yang memusingkan. Gemerisik mereka terdengar seperti tepuk tangan penonton konser rock yang tidak sinkron. Si Anggun Merah Marun terkulai lemas, warnanya hampir putih pucat.
+
+Ibu Ratmi terkesiap, kue lapis legitnya nyaris jatuh. "Astaga! Ini lebih parah dari yang Si Lembap laporkan!" Ternyata, kedatangannya bukan untuk mengejek. Saputangan andalannya, Si Lembap Putih Susu, yang terlipat rapi di sakunya, memang merasakan 'getaran kesusahan' yang kuat dari rumah kaca sebelah dan 'mendesak' Ibu Ratmi untuk memeriksa.
+
+Melihat kondisi Si Anggun Merah Marun, Ibu Ratmi tiba-tiba mendapat ide. "Pak Agastya, coba tenangkan dulu dasi-dasi Anda! Mungkin sistem ini bereaksi terhadap kepanikan kolektif mereka!" Ia mengeluarkan Si Lembap Putih Susu dari sakunya. Saputangan itu tampak biasa saja, tapi Ibu Ratmi memegangnya dengan penuh hormat. "Si Lembap, coba pancarkan aura ketenanganmu," bisiknya pada kain katun itu.
+
+Anehnya, saat Ibu Ratmi mengarahkan saputangan itu ke arah rak-rak dasi, frekuensi kedipan lampu dan semprotan air sedikit melambat. Pak Agastya menatap tak percaya. "Bagaimana...?"
+
+"Jangan tanya," potong Ibu Ratmi. "Sekarang, dasi mana yang paling tenang di antara mereka semua, bahkan sebelum kekacauan ini?"
+
+Pak Agastya berpikir sejenak. "Si Bijak Biru Dongker. Dia selalu paling stabil."
+
+"Baik. Fokuskan perhatian Anda padanya. Coba 'dengarkan' pola gemerisiknya yang normal. Mungkin kita bisa menggunakannya untuk me-reset sistem ini."
+
+Pak Agastya memejamkan mata, berkonsentrasi di tengah suara disko sprinkler yang mulai mereda. Ia mencoba mengingat ritme gemerisik Si Bijak Biru Dongker saat sedang kontemplatif – pelan, halus, dengan jeda panjang yang teratur. Ia mulai menggumamkan ritme itu, seperti mantra. Ibu Ratmi, sambil tetap mengarahkan Si Lembap, ikut menggumamkan nada rendah yang menenangkan.
+
+Perlahan tapi pasti, keajaiban terjadi. Semprotan air semakin teratur, musik aneh itu memudar, dan lampu-lampu kembali ke warna normal. Sistem Siram Simfoni mengeluarkan bunyi 'klik' lembut, lalu kembali menyemprotkan kabut halus yang menenangkan, tepat seperti seharusnya. Warna-warna dasi mulai stabil. Si Anggun Merah Marun perlahan mendapatkan kembali rona merah marunnya, simpulnya mengencang kembali. Keheningan yang nyaman kembali menyelimuti rumah kaca, hanya dipecah oleh suara lembut kabut air dan gemerisik lega para dasi.
+
+## ## Harmoni Baru dan Misteri yang Tersisa
+
+Pak Agastya dan Ibu Ratmi saling pandang, terengah-engah tapi lega. Di antara mereka, terbentang pemahaman baru yang melampaui persaingan kolektor. "Terima kasih, Bu Ratmi," ucap Pak Agastya tulus. "Dan terima kasih juga pada... Si Lembap."
+
+Ibu Ratmi tersenyum kecil, melipat kembali saputangannya. "Sama-sama, Pak Agastya. Kita sesama perawat benda-benda... sensitif. Harus saling bantu." Kue lapis legit yang tadi nyaris jatuh kini disodorkannya. "Ini, untuk menenangkan saraf."
+
+Mereka duduk bersama di antara rak-rak dasi yang kini tenang, menikmati kue lapis dan keheningan yang nyaman. Ternyata, penyebab malfungsi sistem itu adalah seekor kumbang langka berwarna pelangi yang tertarik pada frekuensi radio Baroque Pop Swedia dan memutuskan untuk bersarang di dalam salah satu sensor kelembapan, menyebabkan pembacaan data yang kacau balau. Kumbang itu kini terbang keluar jendela, mungkin mencari genre musik lain yang lebih sesuai seleranya.
+
+Pencarian Dasi Kupu-kupu Kiamat Kecil memang belum berakhir. Artefak legendaris itu tetap menjadi misteri. Namun, sore itu, sambil menatap koleksinya yang kembali damai, Pak Agastya merasa tidak terlalu terobsesi lagi. Merawat dasi-dasi yang ada di hadapannya, memahami dunia kecil mereka yang rumit, ternyata sudah merupakan petualangan absurd yang cukup memuaskan.
+
+Saat Ibu Ratmi pamit pulang, Si Bijak Biru Dongker tiba-tiba bergemerisik dengan pola yang tidak biasa – singkat, tajam, lalu hening. Pak Agastya mengerutkan kening. Pola itu terasa familiar, seperti kode... atau mungkin hanya imajinasinya saja. Mungkin saja, petunjuk tentang Dasi Kupu-kupu Kiamat Kecil lebih dekat daripada yang ia kira, tersembunyi bukan di buku kuno atau telegram rahasia, tapi dalam gemerisik sutra biru dongker di rumah kacanya sendiri. Tapi itu adalah cerita untuk hari lain, setelah ia memastikan Sistem Siram Simfoni tidak lagi memiliki preferensi musik tersembunyi.
+
+---
+**Illustration:** "An overhead view inside a brightly lit, slightly steamy glass greenhouse. A distinguished elderly Indonesian man (Pak Agastya) wearing a bright yellow striped bow tie stands beside a woman (Ibu Ratmi) holding a plain white handkerchief. They look relieved, surrounded by racks displaying dozens of colorful bow ties. In the center, a complex, chrome sprinkler system has just stopped spraying erratically, water droplets still hang in the air. One maroon bow tie on a rack looks particularly vibrant again. A tiny, iridescent rainbow-colored beetle is seen flying out an open window pane in the background."

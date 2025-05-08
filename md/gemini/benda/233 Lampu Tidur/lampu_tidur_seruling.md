@@ -1,0 +1,46 @@
+# Orkestrasi Nokturnal Pendar Bambu
+
+## Sebuah Teori yang Sedikit Miring
+
+Di sudut Kelurahan Tepian Aspal Retak, sebuah daerah yang ketenarannya hanya sebatas menjadi latar belakang foto KTP yang buram, hiduplah seorang pria bernama Barnabas Sudirohusodo. Pak Barnabas, seorang pensiunan petugas arsip bagian "Dokumen Nyaris Terlupakan" di perpustakaan kota, memiliki waktu luang yang melimpah dan otak yang bekerja dengan cara yang… yah, tidak sepenuhnya sejajar dengan rel kenyataan kebanyakan orang. Obsesi terbarunya, yang ia diskusikan dengan antusiasme berapi-api kepada pot kaktus kesayangannya (karena tetangga manusianya cenderung kabur setelah tiga menit), adalah sebuah teori revolusioner mengenai hubungan simbiotik antara lampu tidur model tertentu dan seruling bambu tua.
+
+Menurut riset mendalam Pak Barnabas—yang sebagian besar melibatkan membaca brosur produk elektronik bekas dan mendengarkan suara angin melalui pipa saluran air yang bocor—lampu tidur merk "Pendar Tenang 7000" (sebuah model yang ironisnya terkenal karena sering korslet dan memancarkan dengungan samar yang mengganggu) memiliki potensi tersembunyi. Potensi ini, klaimnya, hanya bisa diaktifkan oleh frekuensi sonik spesifik yang dihasilkan oleh seruling bambu yang dibuat sebelum Perang Dunia Kedua dan idealnya pernah digunakan untuk menakut-nakuti tikus di lumbung padi. Kombinasi keduanya, menurut hipotesis Pak Barnabas yang tertulis rapi dalam buku catatan bersampul kulit imitasi, akan menghasilkan fenomena yang ia sebut "Resonansi Ketenangan Kosmik Tingkat Kelurahan", yang efek pastinya masih ia perdebatkan dengan dirinya sendiri (antara menginduksi pertumbuhan kumis lebih cepat pada marmut peliharaan atau sekadar membuat tagihan listrik bulan depan sedikit lebih murah).
+
+## Akuisisi Artefak dan Kecurigaan Tetangga
+
+Mendapatkan artefak yang diperlukan terbukti lebih mudah dari yang diperkirakan. Lampu Tidur "Pendar Tenang 7000" ditemukan di toko barang bekas "Kenangan Nyaris Baru", terjepit di antara pemanggang roti yang hanya bisa memanggang satu sisi dan koleksi kaset dangdut koplo tahun 90-an. Kondisinya meragukan, dengan sedikit lelehan plastik di bagian bawah dan kabel yang tampak seperti pernah digigit sesuatu yang bergigi banyak dan putus asa. Seruling bambu tua, yang secara ajaib memenuhi kriteria "pra-PD II" dan "berpotensi menakuti tikus", dibeli dari seorang pedagang keliling yang lebih tertarik menjual obat kuat daripada alat musik tiup.
+
+Tentu saja, aktivitas Pak Barnabas tidak luput dari pengamatan Ibu Jumiati, tetangga sebelah rumahnya. Ibu Jumiati adalah tipe orang yang menganggap tirai jendela sebagai alat observasi strategis dan memiliki keyakinan kuat bahwa semua kejadian aneh di kelurahan (mulai dari hilangnya tutup tempat sampah hingga perubahan mendadak arah angin) pasti ada hubungannya dengan tetangganya yang eksentrik itu. Melihat Pak Barnabas membawa pulang lampu tidur mencurigakan dan seruling bambu kusam hanya memperkuat teorinya bahwa Pak Barnabas sedang merencanakan sesuatu—mungkin semacam ritual pemanggilan arwah diskon atau upaya mengubah gelombang radio lokal menjadi siaran khusus resep sambal terasi.
+
+"Sedang apa lagi, Pak Barnabas?" tanya Ibu Jumiati suatu sore, nadanya mengandung campuran keingintahuan dan kecurigaan setara adonan bakwan. Ia berdiri di batas pagar tanaman mereka, memegang selang air seolah itu adalah senjata pertahanan diri.
+
+"Ah, Ibu Jumiati!" sahut Pak Barnabas riang, mengelap debu dari serulingnya dengan saputangan bermotif peta bintang yang akurasinya diragukan. "Hanya sebuah eksperimen kecil dalam bidang fisika sonoluminasi domestik. Murni ilmiah, saya jamin."
+
+Ibu Jumiati menyipitkan matanya. "Sonoluminasi domestik? Itu kedengarannya seperti alasan untuk membuat keributan di malam hari, Pak."
+
+"Keributan? Oh, tidak, tidak," Pak Barnabas tertawa kecil, tawa yang terdengar seperti kerikil di dalam kaleng biskuit. "Ini lebih ke… orkestrasi ketenangan. Seperti simfoni, tapi untuk lampu dan kesunyian." Penjelasan ini, tentu saja, sama sekali tidak membantu meredakan kecurigaan Ibu Jumiati.
+
+## Eksperimen Malam dan Fenomena Tak Terduga
+
+Malam itu, setelah memastikan semua pintu dan jendela terkunci (bukan karena takut maling, tapi lebih karena takut teorinya dicuri), Pak Barnabas memulai eksperimennya. Lampu "Pendar Tenang 7000" dicolokkan ke stop kontak yang agak longgar. Setelah beberapa kali percikan api kecil dan bau ozon samar, lampu itu menyala, memancarkan cahaya jingga pucat yang berkedip-kedip tidak teratur, disertai dengungan rendah yang familier.
+
+Dengan khidmat, Pak Barnabas mengangkat seruling bambu ke bibirnya. Ia menarik napas dalam-dalam, mencoba mengingat melodi yang menurut intuisinya paling "resonatif"—sebuah lagu rakyat tentang capung yang jatuh cinta pada tiang listrik, yang ia dengar sekali di radio rusak bertahun-tahun lalu. Nada-nada pertama yang keluar dari seruling terdengar… yah, seperti udara yang dipaksa melewati sepotong bambu tua. Serak, sedikit sumbang, dan sama sekali tidak kosmik.
+
+Pak Barnabas meniup dan meniup, jemarinya menari kikuk di atas lubang-lubang seruling. Lampu tidur terus berkedip dan berdengung. Tidak ada pertumbuhan kumis marmut yang teramati (ia tidak punya marmut). Tagihan listrik sepertinya juga tidak menunjukkan tanda-tanda akan menurun secara ajaib. Satu-satunya efek yang terlihat adalah pot kaktusnya tampak sedikit lebih condong ke arah jendela, mungkin mencoba melarikan diri.
+
+Di rumah sebelah, Ibu Jumiati sedang mencoba tidur, telinganya ditutup bantal. Namun, suara seruling yang menyedihkan itu tetap merembes masuk, bercampur dengan dengungan aneh yang sepertinya berasal dari dinding kamarnya. Tiba-tiba, kucing kesayangannya, Si Belang—seekor makhluk pemalas yang aktivitas puncaknya adalah berpindah dari satu sisi sofa ke sisi lain—mulai bertingkah aneh. Ia mendengkur keras, menggosok-gosokkan kepalanya ke kaki Ibu Jumiati dengan intensitas yang tidak biasa, dan matanya tampak berkaca-kaca seolah baru saja memenangkan lotre ikan asin.
+
+## Kebenaran yang Lebih Absurd dari Teori
+
+Setelah hampir satu jam meniup seruling tanpa hasil yang "ilmiah", Pak Barnabas menyerah. Teorinya pasti salah. Mungkin serulingnya kurang tua, atau lampunya kurang korslet. Dengan helaan napas kecewa, ia mencabut lampu tidur dan meletakkan serulingnya kembali di meja. Besok ia akan mulai merumuskan teori baru, mungkin tentang korelasi antara pola awan kumulonimbus dan kualitas sinyal televisi tetangga.
+
+Namun, narator cerita ini (yang kebetulan memiliki akses ke informasi yang tidak dimiliki Pak Barnabas maupun Ibu Jumiati) merasa perlu meluruskan. Eksperimen Pak Barnabas sebenarnya tidak sepenuhnya gagal. Lampu Tidur "Pendar Tenang 7000", akibat cacat produksi yang sangat spesifik dan langka (melibatkan pemasangan kapasitor terbalik oleh seorang pekerja pabrik yang sedang melamun tentang liburan ke pantai), memang memancarkan gelombang subsonik frekuensi sangat rendah ketika dinyalakan lebih dari lima belas menit. Gelombang ini tidak berpengaruh pada manusia, marmut, atau tagihan listrik, tetapi secara kebetulan memiliki efek euforia ringan pada sistem saraf kucing domestik dalam radius sekitar dua puluh meter, membuat mereka merasa sangat bahagia dan dicintai, seolah baru saja diberi semangkuk penuh ikan teri kualitas premium.
+
+Dan seruling bambu tua itu? Secara kebetulan yang lebih luar biasa lagi, bentuk dan kepadatan bambunya menciptakan resonansi akustik alami yang, ketika ditiup dengan nada-nada sumbang tertentu (seperti lagu capung jatuh cinta pada tiang listrik), secara efektif *membatalkan* sebagian besar gelombang subsonik yang dipancarkan lampu. Jadi, ketika Pak Barnabas meniup serulingnya, ia tanpa sadar mengurangi "kebahagiaan" kucing-kucing di sekitarnya. Ketika ia berhenti, efek euforia kembali dengan kekuatan penuh.
+
+Pagi harinya, Ibu Jumiati terbangun dan menemukan Si Belang tidur pulas di kakinya, mendengkur seperti mesin pemotong rumput mini, dengan ekspresi puas yang biasanya hanya muncul setelah berhasil mencuri ayam goreng dari meja makan. Ia tidak tahu mengapa, tapi ia merasa sedikit lebih menyayangi kucingnya hari itu.
+
+Pak Barnabas, sementara itu, sudah sibuk di halaman depan rumahnya, mengukur panjang retakan di aspal dengan penggaris sambil menggumamkan sesuatu tentang fluktuasi harga telur puyuh. Lampu tidur dan seruling teronggok di sudut kamarnya, menunggu giliran untuk dilibatkan dalam teori absurd berikutnya. Alam semesta, seperti biasa, melanjutkan keanehannya tanpa perlu repot-repot menjelaskan diri.
+
+---
+**Illustration:** "A dimly lit, cluttered room where an eccentric old man (Pak Barnabas) looks defeatedly at a sputtering, cheap-looking bedside lamp and an old bamboo flute. Outside the window, silhouetted against the moonlight, several cats are congregating on a fence, all looking blissfully happy with faint, imaginary fish skeletons floating above their heads. The style should be whimsical and slightly absurd, reminiscent of quirky book illustrations."

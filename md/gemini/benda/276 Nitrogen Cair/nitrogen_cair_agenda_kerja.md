@@ -1,0 +1,50 @@
+# Manual Suhu Minus Seratus Sembilan Puluh Enam
+
+## Senin Pagi dan Ancaman Pembekuan Instan
+
+Budi Santoso memulai hari Seninnya seperti kebanyakan Senin lainnya: dengan perasaan samar-samar bahwa alam semesta memiliki dendam pribadi terhadap jam wekernya dan kopi paginya secara konsisten memiliki suhu yang secara matematis mustahil untuk dinikmati—terlalu panas untuk diminum, tetapi mendingin menjadi suhu ruangan yang menyedihkan tepat saat ia mengangkat cangkirnya. Namun, Senin ini berbeda. Senin ini membawa serta Memo Internal No. 47B/Revisi 3.1/Sub-Bagian Pendinginan Strategis (selanjutnya disebut Memo 47B/R3.1/SPS), yang mendarat di mejanya dengan bunyi gedebuk lembut yang menyiratkan bobot birokrasi yang jauh melampaui berat fisiknya.
+
+Memo itu, yang dicetak di atas kertas berwarna krem pucat yang sepertinya dipilih khusus untuk menyamarkan noda kopi masa depan, menginformasikan Budi tentang tugas barunya: mengelola implementasi penuh "Agenda Kerja Optimalisasi Suhu Ekstrem" menggunakan Nitrogen Cair. Budi, yang pengalaman terdekatnya dengan suhu ekstrem adalah saat mencoba mengambil es batu yang lengket di freezer, merasa sedikit gentar. Pekerjaannya selama ini berkisar pada pengarsipan dokumen yang tingkat kepentingannya bervariasi dari "Agak Mendesak" hingga "Mungkin Bisa Dibakar Jika Tidak Ada Yang Melihat". Mengelola cairan yang bisa membekukan anggota tubuh dalam hitungan detik terasa seperti lompatan karier yang agak terlalu... dingin.
+
+Kantor tempat Budi bekerja, PT Maju Mundur Sejahtera Abadi, adalah sebuah entitas yang beroperasi dengan logika internalnya sendiri yang unik. Perusahaan ini bergerak di bidang yang tidak pernah benar-benar dipahami Budi—sesuatu yang melibatkan "solusi sinergis terintegrasi" dan "pemberdayaan paradigma"—tetapi yang paling menonjol adalah kecintaannya pada prosedur. Ada formulir untuk meminta formulir. Ada rapat untuk membahas agenda rapat berikutnya. Dan sekarang, ada agenda kerja super rinci untuk sesuatu yang melibatkan nitrogen cair.
+
+## Formulir F-7/NQ: Sebuah Epopea Birokrasi
+
+Agenda kerja yang dilampirkan pada Memo 47B/R3.1/SPS lebih tebal dari novel detektif murahan. Isinya penuh dengan diagram alir yang menyerupai peta sirkuit elektronik yang rumit, daftar periksa berlapis-lapis, dan yang paling menakutkan, Formulir F-7/NQ ("Formulir Permintaan dan Pertanggungjawaban Nitrogen Cair Kuantitas Terbatas"). Formulir ini saja terdiri dari dua belas halaman, memerlukan tanda tangan dari tidak kurang dari tujuh kepala departemen (beberapa di antaranya Budi curigai mungkin tidak benar-benar ada), dan menanyakan hal-hal seperti "Estimasi Tingkat Penguapan Nitrogen Cair dalam Satuan Mililiter per Menit di Lingkungan Kantor Ber-AC Standar (Lampirkan Perhitungan)" dan "Analisis Risiko Tergelincir Akibat Kondensasi Es di Lantai (Skala 1-10, dengan 10 = 'Pasti Akan Ada Gugatan Hukum')".
+
+Budi menghabiskan tiga hari pertama hanya untuk mencoba memahami halaman pertama Formulir F-7/NQ. Rekan kerjanya, Siti, yang duduk di seberang kubikel dan telah mencapai tingkat zen dalam mengabaikan kerumitan kantor, hanya mengangkat bahu ketika Budi meminta bantuan. "Ah, nitrogen cair," katanya sambil menyeruput teh hangatnya dengan tenang. "Dulu Pak Wijaya yang urus. Terakhir kali dia coba memindahkan tabungnya, dia tidak sengaja membekukan mesin fotokopi. Mesin itu masih jadi pajangan beku di gudang arsip, katanya sih buat 'mengenang inovasi yang salah arah'."
+
+Informasi ini tidak terlalu menenangkan Budi.
+
+Proses mendapatkan nitrogen cair itu sendiri adalah sebuah petualangan birokrasi. Budi harus mengisi Formulir F-7/NQ (setelah akhirnya berhasil mendapatkan tanda tangan dari "Kepala Divisi Manajemen Suhu Hipotetis"), mengirimkannya melalui sistem surat internal yang terkenal lambat dan tidak dapat diandalkan, menunggu persetujuan dari Komite Keselamatan Pendinginan (KKP), yang hanya bertemu setiap bulan purnama kedua, dan akhirnya berkoordinasi dengan vendor "Sub-Zero Solutions" yang sopir pengirimnya tampaknya memiliki pemahaman geografis yang sangat fleksibel tentang lokasi kantor mereka.
+
+## Pertemuan dengan Tabung Dewar yang Sombong
+
+Ketika tabung Dewar berisi nitrogen cair itu akhirnya tiba—sebuah silinder logam mengkilap yang mendesis pelan dan mengeluarkan kabut tipis seolah-olah sedang merajuk—Budi merasa seperti baru saja menerima artefak alien yang berbahaya. Agenda kerja menginstruksikan dia untuk menyimpan tabung itu di "Area Penyimpanan Dingin yang Ditunjuk" (yang ternyata adalah sudut tak terpakai di sebelah mesin penjual minuman otomatis yang rusak) dan melakukan "Inspeksi Visual Harian" (yang melibatkan Budi menatap tabung itu dengan gugup selama lima menit setiap pagi, berharap tabung itu tidak tiba-tiba memutuskan untuk meledak atau membekukan donatnya).
+
+Agenda kerja selanjutnya adalah tentang penggunaan nitrogen cair tersebut. Tujuannya, menurut dokumen setebal bantal itu, adalah untuk "eksperimen pendinginan presisi tinggi pada sampel minuman terpilih dalam rangka optimalisasi pengalaman sensorik manajemen puncak". Budi menerjemahkan ini sebagai: bos ingin kopinya dingin, sekarang juga, dan dengan cara yang sangat rumit.
+
+Setiap pagi pukul 09:15 tepat, Budi harus mengambil sampel 5 mililiter nitrogen cair menggunakan pipet khusus (yang harus disterilkan dengan prosedur tiga langkah yang melibatkan alkohol isopropil dan doa singkat), membawanya dalam wadah terisolasi mini ke ruangan Pak Herman, sang Direktur Utama, dan dengan hati-hati meneteskannya ke cangkir kopi Pak Herman. Agenda kerja bahkan menyertakan diagram sudut optimal penetesan (37.5 derajat) dan kecepatan aliran yang direkomendasikan (0.5 ml/detik).
+
+Pak Herman, seorang pria berperut buncit dengan kecintaan pada dasi kupu-kupu mencolok dan metafora bisnis yang membingungkan, akan mengamati proses ini dengan saksama. "Ah, Budi," katanya suatu pagi, matanya berbinar saat kabut dingin mengepul dari cangkirnya. "Presisi! Ini adalah lambang efisiensi sinergis! Kopi ini sekarang berada pada suhu optimal untuk memicu gelombang otak alfa yang diperlukan untuk keputusan strategis tingkat tinggi. Atau setidaknya, cukup dingin agar saya tidak membakar lidah lagi."
+
+## Momen Pencerahan yang Membekukan
+
+Selama berminggu-minggu, Budi menjalankan ritual nitrogen cair ini dengan kepatuhan seorang biarawan. Dia mengisi Formulir Laporan Penggunaan Harian (Formulir LPH-NQ), mencatat setiap mililiter yang digunakan, setiap perubahan suhu ruangan yang teramati, dan setiap komentar Pak Herman tentang "profil rasa" kopinya yang baru didinginkan secara kriogenik. Dia mulai hafal setiap pasal dan ayat dalam agenda kerja itu. Dia bahkan mulai bermimpi dalam diagram alir.
+
+Namun, ada sesuatu yang mengganjal. Volume nitrogen cair yang digunakan setiap hari sangat kecil. Tabung Dewar raksasa itu sepertinya nyaris tidak berkurang isinya. Untuk apa sebenarnya sisa nitrogen cair yang begitu banyak itu? Agenda kerja hanya menyebutkan "penggunaan insidental sesuai kebutuhan strategis" tanpa detail lebih lanjut.
+
+Suatu sore, saat Budi sedang melakukan "pemeriksaan tekanan katup rutin" (yang melibatkan memutar kenop sedikit dan berharap tidak ada yang mendesis terlalu keras), dia mendengar suara aneh dari dalam ruangan Pak Herman. Bukan suara dikte memo atau panggilan telepon konferensi yang biasa. Itu adalah suara... tawa terkekeh yang aneh, diselingi bunyi *'puk'* lembut berulang kali.
+
+Didorong oleh rasa ingin tahu yang akhirnya mengalahkan rasa takutnya pada pelanggaran prosedur, Budi mengintip melalui celah pintu yang sedikit terbuka. Apa yang dilihatnya membuatnya mempertanyakan seluruh fondasi realitas birokrasi yang telah susah payah dibangunnya.
+
+Pak Herman tidak sedang membuat keputusan strategis. Dia tidak sedang mengoptimalkan pengalaman sensorik. Dia sedang duduk di mejanya yang besar, dengan seringai lebar di wajahnya, menggunakan pipet nitrogen cair untuk... membekukan lalat-lalat yang berani terbang di dekatnya. Setiap kali seekor lalat mendekat, *puk!*, setetes nitrogen cair meluncur, membekukan serangga malang itu di udara, yang kemudian jatuh ke atas meja seperti kerikil kecil yang tragis. Di sudut meja, sudah ada tumpukan kecil "lalat beku strategis".
+
+"Gotcha!" seru Pak Herman saat berhasil membekukan lalat lainnya. Dia menoleh dan melihat Budi membeku di ambang pintu, matanya terbelalak. "Oh, Budi! Masuk, masuk! Lihat ini, efisiensi pembasmian hama tingkat baru! Jauh lebih memuaskan daripada semprotan serangga biasa, kan? Agenda kerja itu? Ah, itu hanya formalitas, kau tahu. Butuh alasan resmi untuk mendapatkan mainan keren ini. Jangan khawatir, laporkan saja sebagai 'pengujian kontrol kualitas lingkungan mikro'. Kedengarannya cukup penting, bukan?"
+
+Budi berdiri di sana, Formulir LPH-NQ di tangannya, otaknya mencoba memproses kenyataan bahwa seluruh epopea birokrasi, formulir dua belas halaman, Komite Keselamatan Pendinginan, dan diagram sudut penetesan 37.5 derajat, semuanya bermuara pada seorang direktur utama yang menggunakan teknologi kriogenik sebagai pembasmi lalat pribadi yang mahal.
+
+Dia menghela napas panjang, mengeluarkan pena, dan di kolom "Catatan Tambahan", dia menulis: "Pengujian kontrol kualitas lingkungan mikro berhasil dilaksanakan. Beberapa spesimen hama berhasil dinetralisir secara strategis. Tingkat kepuasan manajemen: Tinggi." Entah bagaimana, rasanya itu adalah hal paling jujur yang pernah ia tulis di formulir kantor. Senin depan, mungkin dia akan mencoba membekukan donatnya sendiri. Sekadar untuk eksperimen, tentu saja.
+
+---
+**Illustration:** "A wide-eyed, nervous office worker in a slightly-too-large shirt and tie (Budi) carefully uses a scientific pipette to drip steaming liquid nitrogen into the coffee mug of a gleefully grinning, portly boss (Pak Herman) wearing a loud bow tie. In the background, frozen flies are scattered across the boss's large mahogany desk like tiny, tragic sculptures. The office setting looks mundane except for the absurdly large, frosty metal Dewar flask of liquid nitrogen sitting near a broken vending machine."

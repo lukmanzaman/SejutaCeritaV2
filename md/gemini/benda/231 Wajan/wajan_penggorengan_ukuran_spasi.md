@@ -1,0 +1,44 @@
+# Regulasi Frying Pan Dan Tipografi Fundamental
+
+## Bab Pertama: Di Mana Sebuah Keinginan Sederhana Bertemu Tembok Regulasi yang Kompleks
+
+Barnaby Buttercup, seorang pria yang cita-citanya dalam hidup jarang melampaui keinginan untuk sarapan yang layak tepat waktu, mendapati dirinya dalam kesulitan eksistensial pagi itu. Bukan jenis kesulitan yang melibatkan perenungan makna alam semesta atau tempatnya di dalamnya – oh tidak, kesulitan Barnaby jauh lebih mendesak dan, terus terang, lebih berminyak. Wajan penggorengan kesayangannya, sebuah pusaka keluarga yang telah melihat lebih banyak telur mata sapi daripada yang bisa dihitung oleh seorang ahli statistik yang sangat antusias, akhirnya menyerah pada entropi. Atau lebih tepatnya, bagian bawahnya telah mengembangkan lubang seukuran koin yang agak besar, membuatnya lebih cocok sebagai saringan pasta daripada alat untuk menggoreng.
+
+"Sebuah tragedi," gumam Barnaby pada dirinya sendiri, menatap lubang itu seolah-olah itu adalah portal ke dimensi kesedihan kuliner. "Tapi tak ada gunanya menangisi wajan yang bocor." Dengan tekad baru, dia mengenakan jaketnya (yang sedikit berbau roti panggang samar-samar, sebuah fitur permanen) dan menuju ke "Perkakas Dapur Jempolan Reginald", satu-satunya toko di kota yang menjual apa pun yang lebih canggih dari sendok kayu.
+
+Di dalam toko, di antara rak-rak pemanggang roti yang berkilauan dan blender yang menjanjikan smoothie kebahagiaan, Barnaby menemukan apa yang dicarinya: deretan wajan penggorengan yang rapi, hitam, dan sama sekali tidak berlubang. Dia memilih satu yang terasa pas di tangannya – tidak terlalu berat, tidak terlalu ringan, keseimbangan sempurna untuk manuver membalik telur dadar yang presisi. Dia membawanya ke kasir, seorang pria bernama Reginald yang tampak seolah-olah dia dilahirkan di belakang meja kasir itu dan belum pernah melihat sinar matahari langsung.
+
+"Yang ini saja, Reg," kata Barnaby, meletakkan wajan di konter.
+Reginald mengambil wajan itu, matanya menyipit. Dia membaliknya, memeriksa label kecil yang tertempel di bagian bawah. Lalu dia mendesah, suara yang membawa beban semua peraturan dunia. "Maaf, Barnaby. Tidak bisa menjual yang ini padamu."
+"Apa? Kenapa tidak?" tanya Barnaby, visinya tentang telur dadar sempurna mulai memudar. "Apakah harganya terlalu mahal? Apakah ini wajan khusus untuk koki profesional bersertifikat?"
+"Bukan," kata Reginald, menunjuk label itu dengan jari gemetar. "Lihat ini. Ukuran spasinya salah."
+"Ukuran... spasi?" Barnaby mengulang, yakin dia salah dengar. "Maksudmu jarak antar huruf di label peringatan 'jangan menjilat wajan panas' ini?"
+"Tepat!" seru Reginald, tampak lega bahwa Barnaby mengerti (meskipun Barnaby sama sekali tidak mengerti). "Peraturan baru. Seksi Tujuh Belas, Sub-bagian Delta, Klausul 9B dari Amendemen Regulasi Peralatan Masak Domestik tahun ini. Semua label peringatan pada wajan penggorengan harus menggunakan font 'Arial Narrow', ukuran 8.5 poin, dengan jarak spasi *persis* 1.13 antar baris. Yang ini," dia mengetuk label itu dengan jijik, "jelas-jelas 1.14! Lihat saja lekukan huruf 'j' itu, terlalu dekat dengan titik di atas 'i' pada baris berikutnya. Sebuah pelanggaran mencolok!"
+
+Barnaby menatap Reginald, lalu ke wajan, lalu kembali ke Reginald. "Kamu serius? Aku tidak bisa membeli wajan karena spasi di label peringatannya salah sepersekian milimeter?"
+"Aturan adalah aturan, Barnaby," kata Reginald dengan nada meminta maaf palsu. "Anda harus membawanya ke Departemen Verifikasi Tipografi Peralatan Masak (DVTPM) untuk mendapatkan sertifikasi spasi yang benar. Mereka buka jam sembilan sampai setengah lima, kecuali hari Rabu ketiga setiap bulan ganjil saat mereka melakukan kalibrasi penggaris."
+
+## Bab Kedua: Petualangan Birokratis yang Tidak Perlu
+
+Departemen Verifikasi Tipografi Peralatan Masak terletak di sebuah bangunan abu-abu suram yang tampak seolah-olah dibangun semata-mata dari formulir bekas dan keputusasaan. Udara di dalamnya berbau debu kertas dan ambisi yang mati. Di balik meja resepsionis duduk seorang wanita dengan kacamata setebal dasar botol soda dan ekspresi wajah yang menunjukkan dia terakhir kali tersenyum sekitar era Pencerahan. Namanya, menurut plakat di mejanya, adalah Nyonya Gertrude Periwinkle.
+
+"Saya... eh... ingin memverifikasi spasi label wajan saya," gagap Barnaby, mengangkat wajan itu seperti persembahan yang canggung.
+Nyonya Periwinkle menatap wajan itu, lalu ke Barnaby, lalu kembali ke wajan seolah-olah sedang menilai apakah itu ancaman tingkat nasional. "Formulir VTW-881/C, rangkap lima," katanya datar, mendorong setumpuk kertas setebal novel perang dan damai ke arah Barnaby. "Isi dengan jelas, gunakan tinta hitam, huruf kapital semua, kecuali untuk bagian deskripsi lekukan serif di mana Anda harus menggunakan pensil 2B."
+Barnaby menatap formulir itu dengan ngeri. Pertanyaan-pertanyaannya berkisar dari yang biasa ("Nama Pemilik Wajan") hingga yang benar-benar membingungkan ("Jelaskan dalam 500 kata atau kurang hubungan filosofis antara kemiringan huruf 'g' pada label dengan potensi risiko luka bakar tingkat tiga"). Ada diagram yang membutuhkan pengukuran sudut antara gagang dan permukaan datar wajan hingga tiga desimal. Ada bagian yang meminta sejarah kepemilikan wajan sebelumnya, jika berlaku.
+"Tapi ini wajan baru," protes Barnaby.
+"Kalau begitu tulis 'Tidak Berlaku' di bagian itu," jawab Nyonya Periwinkle tanpa mengalihkan pandangannya dari layar komputernya, yang menampilkan screensaver berupa berbagai jenis font yang melayang perlahan. "Dan pastikan spasi antara 'Tidak' dan 'Berlaku' adalah spasi tunggal standar."
+
+Tiga jam kemudian, setelah berjuang mengisi formulir dengan detail yang semakin absurd (dia harus menebak tanggal produksi wajan berdasarkan kilau permukaannya dan berspekulasi tentang jenis logam paduan yang digunakan dengan mengendus gagangnya), Barnaby akhirnya menyerahkan kembali tumpukan kertas itu.
+Nyonya Periwinkle memeriksanya dengan cermat, menggunakan kaca pembesar untuk memeriksa setiap huruf dan spasi. "Hmm," gumamnya. "Bagian tentang 'aspirasi kuliner masa depan Anda dengan wajan ini' agak kurang detail. Anda hanya menulis 'membuat telur dadar'. Bisa lebih spesifik? Telur dadar jenis apa? Dengan keju? Jamur? Apakah Anda berencana melipatnya atau membiarkannya terbuka?"
+Barnaby hampir menangis. "Hanya... hanya telur dadar biasa!"
+"Baiklah," kata Nyonya Periwinkle, tampak kecewa dengan kurangnya ambisi Barnaby. Dia mengambil cap besar, menghentakkannya dengan keras pada formulir, lalu pada label wajan itu sendiri. "Sudah diverifikasi. Spasinya memang 1.14. Ini pelanggaran. Anda punya dua pilihan: mengembalikan wajan ini ke produsen untuk pelabelan ulang sesuai standar 1.13, atau mengajukan banding ke Komite Tinggi Peninjauan Spasi Antar Baris, yang bertemu setahun sekali di bulan Februari."
+
+## Bab Ketiga: Epifani dan Solusi Alternatif
+
+Kalah dan lapar, Barnaby meninggalkan gedung DVTPM, wajan yang sekarang memiliki cap 'PELANGGARAN SPASI' tercetak di labelnya terasa sangat berat di tangannya. Visi telur dadar sempurnanya telah menguap, digantikan oleh rasa lapar yang menggerogoti dan kebencian yang mendalam terhadap tipografi.
+Dia berjalan pulang melewati taman kota. Di sana, dia melihat sekelompok anak bermain frisbee. Salah satu lemparan meleset, dan frisbee itu mendarat dengan bunyi 'clank' di dekat kakinya. Barnaby memungutnya. Frisbee itu berbentuk cakram datar, terbuat dari plastik keras, dengan sedikit lekukan di tepinya.
+Sebuah ide, yang begitu sederhana namun brilian, mulai terbentuk di benaknya. Dia melihat frisbee itu, lalu melihat wajan di tangannya. Frisbee... wajan... permukaan datar... bisa menahan panas (mungkin)...
+Malam itu, Barnaby Buttercup tidak makan telur dadar. Sebagai gantinya, dia menikmati hidangan eksperimental yang dia sebut "Telur Mata Sapi a la Frisbee". Rasanya sedikit seperti plastik terbakar, dan bentuknya tidak beraturan, tapi itu adalah telur. Dan yang terpenting, tidak ada satu pun formulir atau peraturan spasi yang terlibat dalam pembuatannya. Dia bahkan tidak perlu khawatir tentang label peringatan, karena satu-satunya peringatan yang relevan adalah "jangan makan frisbee setelah dimasak". Kadang-kadang, solusi terbaik adalah yang paling tidak konvensional, terutama ketika berhadapan dengan absurditas birokrasi tipografi.
+
+---
+**Illustration:** "A man in a slightly singed apron (Barnaby Buttercup) looking proud yet confused, flipping an egg on a bright red frisbee over a camping stove in his kitchen. Next to him, a brand new frying pan sits forlornly on the counter, bearing a large, official-looking red stamp that reads 'SPACE VIOLATION' across its warning label. In the background, a stern-looking woman in thick glasses (Mrs. Periwinkle) glares out from a framed portrait made entirely of different fonts."

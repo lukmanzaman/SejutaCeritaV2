@@ -1,0 +1,40 @@
+# Nasib Pedikur di Tekanan Tinggi
+
+## Bab Satu: Instrumen Presisi dan Mesin Mendesis
+
+Barnaby Klump memandang koleksi pemotong kukunya dengan tatapan seorang maestro menatap orkestra sebelum pertunjukan akbar. Ada "Si Mungil" untuk kelingking, "Si Pelumat" untuk jempol kaki yang bandel, dan "Mata Elang" dengan kaca pembesar terintegrasi untuk presisi tingkat sub-atomik. Hari ini adalah hari istimewa. Bukan hanya jadwal rutin pemeliharaan kutikula mingguan, tapi juga hari peresmian anggota baru dapurnya: PrestoMax 9000 Turbo. Sebuah nama yang terdengar lebih cocok untuk pesawat tempur antarplanet daripada alat untuk melunakkan daging sapi.
+
+PrestoMax datang dalam kotak sebesar lemari es mini, dengan buku manual setebal novel detektif Skandinavia yang paling muram. Barnaby, yang biasanya hanya memasak mi instan dengan tingkat keberhasilan bervariasi, merasa sedikit terintimidasi. Manual itu, setelah ditelaah selama dua jam penuh konsentrasi yang biasanya ia alokasikan untuk mengikir kuku jempol kirinya, tampak ditulis dalam bahasa yang menyerupai campuran resep kue, diagram mesin jet, dan kutipan filsafat Stoik yang diterjemahkan bolak-balik melalui lima bahasa berbeda oleh program komputer yang sedang mengalami krisis identitas. Satu kalimat berbunyi, "Untuk mengaktifkan modus *rendang lembut paripurna*, putar kenop kuantum ke posisi *mungkin*, sambil menyanyikan lagu kebangsaan regional provinsi terdekat searah jarum jam." Barnaby memutuskan untuk mengabaikannya dan langsung mencoba fitur paling dasar: merebus kentang.
+
+## Bab Dua: Tetangga yang Terlalu Peduli dan Getaran yang Mengganggu
+
+Di unit seberang, Nyonya Esmeralda Gable, seorang wanita yang meyakini bahwa tirai jendela diciptakan murni untuk tujuan spionase, menyipitkan matanya. Getaran halus merambat melalui dinding apartemen. "Pasti si Klump itu lagi," gumamnya pada kucingnya, Chairman Meow, yang tampak tidak peduli selama persediaan makanannya aman. "Membangun semacam mesin penghancur dunia lagi, aku yakin." Nyonya Gable memiliki teori bahwa Barnaby adalah agen rahasia yang menyamar sebagai pegawai arsip rendahan, yang diam-diam merakit perangkat kiamat di dapurnya. Koleksi pemotong kuku itu, menurutnya, hanyalah kamuflase untuk peralatan bedah mikro alien.
+
+Sementara itu, di dapur Barnaby, PrestoMax 9000 Turbo mulai mengeluarkan suara yang tidak menenangkan. Bukan desisan lembut yang diharapkan, melainkan geraman rendah bernada mengancam, seperti seekor badger yang dibangunkan dari tidur siangnya oleh bunyi alarm mobil. Lantai mulai bergetar lebih hebat. Gelas-gelas di rak berdenting seperti gamelan yang dimainkan oleh hantu gugup. Barnaby melirik manual lagi. "Jika terdengar suara menyerupai Watusi liar yang marah," baca salah satu instruksi samar, "segera lumasi gasket temporal dengan ekstrak buah naga. Jika tidak tersedia, air liur juga bisa, tapi tidak direkomendasikan untuk hidangan vegetarian." Barnaby tidak punya buah naga, dan melumasi mesin seharga gaji tiga bulan dengan air liurnya terasa kurang higienis, bahkan untuk standarnya yang kadang fleksibel.
+
+## Bab Tiga: Insiden Alat Pedikur dan Eskalasi Ketegangan
+
+Panik mulai merayapi Barnaby seperti jamur di dinding kamar mandi yang lembap. Dia mencoba memutar kenop, menekan tombol acak (salah satunya berlabel "Jangan Tekan Kecuali Anda Siap Bertemu Pencipta Anda... Atau Setidaknya Teknisi Kami"), bahkan menendang pelan sisi logamnya. Tidak ada yang berhasil. PrestoMax kini bergetar begitu hebat hingga tutupnya berputar seperti piring terbang miniatur yang mabuk.
+
+Dalam kekalutan, sambil meraih-raih sesuatu—apa saja—untuk dijadikan pengganjal atau mungkin senjata darurat, tangannya menyenggol kotak pemotong kuku kesayangannya. "Mata Elang", instrumen presisi berlapis krom itu, meluncur anggun di udara dalam gerakan lambat yang dramatis, sebelum mendarat dengan bunyi 'plink' yang nyaris tak terdengar tepat di lubang kecil katup pelepas uap utama. Sesaat, getaran mereda. Barnaby menghela napas lega. Mungkin itu solusinya? Mungkin PrestoMax hanya butuh sedikit sentuhan... pedikur?
+
+Di seberang lorong, Nyonya Gable sudah menelepon nomor darurat Asosiasi Penghuni. "Ya, halo? Ini Gable, unit 3B. Saya melaporkan aktivitas seismik mencurigakan dan suara mirip... mirip sekawanan gajah sedang bermain trampolin di unit 3A. Kirim tim SWAT! Atau setidaknya petugas keamanan dengan pentungan besar!"
+
+## Bab Empat: Intervensi Ilahiah (atau Sekadar Fisika Aneh)
+
+Di dalam PrestoMax, tekanan meningkat secara eksponensial. Pemotong kuku "Mata Elang" yang malang, terjepit di katup, menjadi sumbat paling tidak efektif dalam sejarah penyumbatan. Logam panci mulai meregang. Warna merah samar mulai menjalari permukaannya. Bau kentang rebus bercampur aroma ozon samar memenuhi udara. Barnaby membayangkan berita utama besok: "Pria Tewas Akibat Ledakan Kentang Bertekanan Tinggi, Koleksi Alat Manikur Jadi Saksi Bisu."
+
+Tepat ketika dia pasrah dan mulai merapalkan doa yang diajarkan neneknya (yang anehnya melibatkan resep acar mentimun), terdengar bunyi *TWANG* yang memekakkan telinga, diikuti oleh desisan keras. Pemotong kuku "Mata Elang", menyerah pada hukum fisika yang tak kenal ampun, terlontar dari katup seperti proyektil mini. Ia melesat melintasi dapur, memantul dari langit-langit, nyaris memenggal kepala patung porselen penari balet murahan, sebelum akhirnya menancap dengan presisi luar biasa pada sebuah tombol merah kecil yang tersembunyi di balik panel samping PrestoMax. Tombol bertuliskan "PANIK TOTAL: Reset Darurat".
+
+Mesin itu langsung senyap. Getaran berhenti. Hanya desisan lembut uap yang tersisa, seperti napas lega seekor naga setelah makan besar.
+
+Pintu apartemen Barnaby didobrak terbuka. Dua petugas keamanan berwajah garang, diikuti Nyonya Gable yang terengah-engah, menyerbu masuk, siap menghadapi ancaman teroris domestik atau setidaknya kebocoran gas besar. Mereka hanya menemukan Barnaby Klump berdiri terpaku di tengah dapur yang sedikit berantakan, menatap panci presto yang kini diam membisu, dan sebilah pemotong kuku yang tertancap heroik di sisinya. Nyonya Gable, melihat tidak ada reaktor fusi atau portal antar-dimensi, hanya kentang setengah matang yang menyedihkan, bergumam "Oh, demi semua teh celup basi," lalu jatuh pingsan dengan anggun ke pelukan petugas keamanan terdekat.
+
+## Bab Lima: Epilog Tentang Alat dan Ketidakpastian
+
+Di suatu tempat di pinggiran kota yang sangat membosankan, di sebuah laboratorium yang disamarkan sebagai pabrik pengolahan acar kubis, Dr. Phileas Foggarty menggerutu di depan layar monitor. Webcam tersembunyi di tutup PrestoMax 9000 Turbo milik Barnaby baru saja offline. "Subjek 743 gagal mencapai Titik Ledakan Absurditas," keluhnya pada asistennya, robot pembuat teh bernama Earl Grey. "Variabel pemotong kuku tidak terduga. Catat itu. Mungkin kita perlu menambahkan fitur anti-alat-pedikur pada model berikutnya."
+
+Barnaby Klump tidak pernah lagi menggunakan PrestoMax 9000 Turbo. Benda itu kini berfungsi sebagai tempat payung yang sangat mahal dan sedikit penyok di dekat pintu masuknya. Kentang malam itu akhirnya direbus dengan panci biasa, terasa luar biasa normal dan menenangkan. Adapun "Mata Elang", sang pahlawan tanpa tanda jasa, kini menempati tempat terhormat di rak ruang tamu, dibingkai beludru merah, sebuah monumen bisu untuk hari ketika pedikur presisi menyelamatkan sebuah apartemen dari bencana kuliner bertekanan tinggi.
+
+---
+**Illustration:** "A man with a hilariously panicked expression (Barnaby Klump) stands frozen in a chaotic kitchen. A high-tech, slightly dented pressure cooker (PrestoMax 9000 Turbo) sits silently on the counter, with a single, chrome nail clipper embedded dramatically into a small red button on its side. Steam gently rises. In the kicked-open doorway, two bewildered security guards hold up a fainting, overly dramatic old lady (Mrs. Gable). Potato chunks are scattered lightly on the floor. The overall style should be quirky, cartoonish, and slightly absurd, capturing the aftermath of barely-averted domestic disaster."

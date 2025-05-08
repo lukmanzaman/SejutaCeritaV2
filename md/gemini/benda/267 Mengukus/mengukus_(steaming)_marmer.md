@@ -1,0 +1,46 @@
+# Monumen Lembap Seorang Visioner Batu
+
+## Tentang Barnaby dan Obsesinya yang Beruap
+
+Barnaby Buttercup bukanlah pematung biasa. Jika pematung lain bergumul dengan pahat dan palu, Barnaby lebih sering terlihat berjibaku dengan selang karet, termometer industri, dan awan uap yang membingungkan. Di lingkungan tempat studionya yang mirip gudang serbaguna yang baru saja dilanda topan kecil itu berdiri, Barnaby dikenal bukan karena karya seninya, melainkan karena tagihan airnya yang astronomis dan jendela-jendela tetangga yang selalu berembun secara misterius, bahkan di puncak musim kemarau.
+
+Obsesi terbarunya, yang telah berlangsung selama enam bulan yang melelahkan bagi semua orang kecuali Barnaby sendiri, adalah mengukus marmer. Bukan merebus, bukan memanggang, tapi mengukus. Ketika ditanya mengapa, Barnaby akan meluncurkan penjelasan panjang lebar yang melibatkan "resonansi molekuler intergranular", "hidrasi estetika", dan "membebaskan potensi kinetik laten batu melalui transfer energi termal terkontrol". Kebanyakan orang hanya mengangguk sopan sambil perlahan mundur mencari pintu keluar terdekat. Mereka menduga Barnaby mungkin terlalu banyak menghirup debu marmer, atau mungkin uapnya sendiri.
+
+Studionya adalah pemandangan yang patut disayangkan sekaligus dikagumi. Blok-blok marmer mentah bersandar canggung di samping mesin-mesin aneh yang tampak seperti hasil kawin silang antara pembuat kopi espresso raksasa dan lokomotif uap mini. Di tengah kekacauan itu, berdiri sebuah bongkahan marmer Carrara putih bersih yang sangat besar, target utama proyek pengukusan Barnaby. Bongkahan ini, yang ia beri nama "Agnes", memiliki satu keunikan: seurat tipis mineral berwarna hijau lumut yang hampir tak terlihat melintas di salah satu sudutnya. Ahli geologi yang mengantarkan batu itu menyebutnya "kontaminasi minor, mungkin sedikit pirit besi atau sejenisnya, tidak signifikan." Barnaby, tentu saja, mengabaikannya. Baginya, Agnes adalah kanvas murni yang menunggu sentuhan transformatif uap panas.
+
+## Perjuangan Mendapatkan Pengukus Ideal
+
+Masalah pertama adalah mendapatkan alat pengukus yang memadai. Barnaby menyimpulkan bahwa tidak ada alat pengukus komersial yang mampu menghasilkan "profil uap sub-sonik" yang ia butuhkan. Jadi, ia memutuskan untuk membangunnya sendiri. Ini melibatkan serangkaian kunjungan ke toko besi tua, perdebatan sengit dengan tukang las tentang "integritas tekanan bejana non-standar", dan satu insiden kecil di mana ia secara tidak sengaja mengukus habis seluruh persediaan biskuit jahe kesayangannya.
+
+Tetangganya, Nyonya Periwinkle, seorang wanita yang kecintaannya pada kebun mawarnya hanya dilampaui oleh ketidaksukaannya pada kebisingan dan kelembapan berlebih, menjadi musuh bebuyutan tidak resmi Barnaby. "Buttercup!" teriaknya suatu pagi, melambai-lambaikan sekop kecilnya dengan mengancam saat awan uap tipis merayap dari bawah pintu studio Barnaby dan melayang ke arah petunia Nyonya Periwinkle yang berharga. "Jika mawar saya mulai berjamur karena eksperimen gila Anda itu, saya bersumpah akan..." Ancamannya terputus oleh suara mendesis keras dari dalam studio, diikuti oleh teriakan gembira Barnaby, "Eureka! Tekanan optimal tercapai!" Nyonya Periwinkle hanya bisa mendengus dan kembali menyirami mawarnya dengan tatapan penuh dendam.
+
+Di tengah perjuangan teknis ini, Barnaby juga harus menghadapi skeptisisme dari dunia seni. Reginald Pompous, kritikus seni paling berpengaruh di kota (setidaknya menurut Reginald Pompous), menulis kolom pedas berjudul "Ketika Pematung Kehilangan Akal Sehatnya dan Membeli Ketel Uap". Reginald mencemooh gagasan mengukus marmer sebagai "puncak kebodohan artistik" dan menyarankan agar Barnaby mungkin lebih cocok berkarir di bidang binatu industri. Barnaby menanggapi dengan mengirimkan kartu pos bergambar detail mikroskopis struktur kristal kalsit kepada Reginald, dengan catatan: "Anda tidak mengerti potensi termodinamikanya!" Reginald dilaporkan menggunakan kartu pos itu sebagai tatakan gelas.
+
+## Eksperimen Awal dan Efek Samping Aneh
+
+Setelah berminggu-minggu modifikasi, "Therma-Sculptor 9000" (nama yang diberikan Barnaby pada rakitan pipa dan katupnya yang mengerikan) akhirnya siap. Sesi pengukusan pertama Agnes dimulai. Barnaby, mengenakan kacamata las dan jas laboratorium yang terlalu besar, dengan hati-hati mengarahkan nosel uap ke permukaan marmer.
+
+Hasilnya... menarik. Tidak ada perubahan dramatis pada bentuk marmer, tetapi studio itu langsung berubah menjadi sauna tropis. Dinding-dinding mulai "berkeringat", alat-alat logam mengembangkan lapisan embun yang cepat, dan bau aneh – campuran ozon, batu basah, dan sesuatu yang samar-samar seperti kaus kaki lama – memenuhi udara. Yang lebih aneh, permukaan Agnes yang dikukus tampak mengembangkan kilau halus berwarna pelangi yang akan hilang begitu marmer mendingin. Barnaby sangat gembira. "Lihat! Hidrasi estetika sedang berlangsung!" serunya pada kucing studionya yang tampak tidak terkesan, Archimedes, yang lebih tertarik menjilati genangan kondensasi di lantai.
+
+Barnaby mengklaim bahwa uap itu "membangunkan bentuk yang tertidur di dalam batu", sebuah proses yang menurutnya mirip dengan cara telur Paskah mengungkapkan kejutan di dalamnya, hanya saja jauh lebih lambat dan melibatkan lebih banyak kelembapan. Ini adalah penjelasan yang ia pegang teguh, meskipun tidak ada bukti visual yang mendukungnya. Ini berfungsi sebagai pengalih perhatian yang sempurna dari fakta bahwa tidak ada yang benar-benar tahu apa yang ia lakukan, termasuk, mungkin, Barnaby sendiri.
+
+## Klimaks Berkabut: Pengukusan Agung
+
+Akhirnya, tiba saatnya untuk "Pengukusan Agung". Barnaby mengundang beberapa kenalan (mereka yang cukup berani atau cukup penasaran) untuk menyaksikan momen puncak transformasinya. Reginald Pompous datang, mungkin berharap melihat bencana spektakuler yang bisa ia tulis. Nyonya Periwinkle mengintip dari balik tirai jendelanya, siap menelepon dewan kota jika tingkat kelembapan melebihi ambang batas yang dapat ditoleransi.
+
+Dengan penuh gaya, Barnaby menyalakan Therma-Sculptor 9000. Mesin itu bergemuruh, mendesis, dan mulai menyemburkan awan uap tebal ke arah Agnes. Kali ini, Barnaby meningkatkan tekanan dan suhu, mengabaikan manual keselamatan hipotetis yang seharusnya ia tulis. Studio dengan cepat dipenuhi kabut tebal.
+
+Tiba-tiba, terdengar suara *ping* bernada tinggi, diikuti desisan yang lebih intens dari sudut tempat urat mineral hijau itu berada. Uap yang keluar dari area itu tampak sedikit berbeda, lebih pekat dan kehijauan. Barnaby, dibutakan oleh uap dan ambisinya, tidak menyadarinya. Ia terus mengukus selama satu jam penuh sebelum akhirnya mematikan mesin.
+
+## Hasil yang Tak Terduga dan Kemuliaan yang Lembap
+
+Saat uap perlahan menghilang, kerumunan kecil itu menahan napas. Agnes... masih terlihat seperti bongkahan marmer besar. Tapi ada sesuatu yang berbeda. Seluruh permukaannya kini memiliki kilau warna-warni yang halus dan permanen, seperti lapisan tipis minyak di atas air. Dan yang paling mencolok, area di sekitar urat mineral hijau itu kini dihiasi pola rumit seperti pakis berwarna hijau zamrud yang terukir halus ke dalam batu, seolah-olah digambar oleh tangan alam yang sedang iseng. Rupanya, kombinasi panas, tekanan, dan mineral pirit yang "tidak signifikan" itu telah menyebabkan reaksi kimia yang benar-benar tak terduga, mengetsa pola tersebut ke permukaan marmer.
+
+Reginald Pompous ternganga. Ia mendekati patung itu, menyipitkan mata pada pola hijau yang aneh. Setelah hening beberapa saat, ia menyatakan, "Luar biasa! Sebuah metafora yang berani tentang kerapuhan ekosistem kita, diwujudkan melalui dialog antara industri dan alam! Buttercup, Anda jenius!"
+
+Barnaby, yang masih sedikit bingung mengapa Agnes terlihat seperti baru saja berlibur di negeri dongeng psikedelik, hanya mengangguk setuju. "Tentu saja," katanya, berusaha terdengar berwibawa. "Itu semua bagian dari proses hidrasi estetika terkontrol. Uap membangkitkan jiwa hijaunya."
+
+Patung "Agnes yang Berkilau" menjadi sensasi semalam. Dunia seni memujinya sebagai karya revolusioner. Barnaby Buttercup dipuji sebagai visioner. Tidak ada yang mempertanyakan metode pengukusannya lagi; itu sekarang dianggap sebagai bagian dari kejeniusannya yang eksentrik. Barnaby dengan senang hati menerima pujian itu, diam-diam bertanya-tanya bagaimana ia bisa mereplikasi efek "jiwa hijau" itu untuk proyek berikutnya, sama sekali tidak menyadari bahwa keberhasilannya lebih disebabkan oleh keberuntungan geologis daripada kehebatan termodinamikanya. Nyonya Periwinkle, sementara itu, mengeluh bahwa mawarnya sekarang memiliki kilau warna-warni yang aneh.
+
+---
+**Illustration:** "A humorous scene in a chaotic artist's studio filled with steam. An eccentric sculptor in oversized goggles and a lab coat proudly gestures towards a large block of marble that is inexplicably covered in faint, iridescent rainbow sheen and has strange, fern-like green patterns etched onto one corner. A well-dressed art critic stares in baffled amazement, while a cat licks condensation off the floor, utterly unimpressed. Outside the window, a grumpy neighbor shakes her fist amidst steamy air."

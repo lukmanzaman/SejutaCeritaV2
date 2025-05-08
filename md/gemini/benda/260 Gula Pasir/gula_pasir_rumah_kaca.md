@@ -1,0 +1,38 @@
+# Operasi Kristal Meranggas
+
+## Di Mana Kecerahan Adalah Musuh
+
+Barnaby Putterman menatap rumah kacanya dengan tatapan yang biasa diperuntukkan bagi laporan pajak yang sangat rumit atau kerabat jauh yang datang tanpa diundang dan membawa koper besar. Rumah kaca itu bukan sekadar struktur kaca dan aluminium; itu adalah laboratoriumnya, benteng pertahanannya melawan serangan warna-warni dunia luar yang tak henti-hentinya. Di dalamnya, berjajar rapi pot-pot terakota, masing-masing berisi spesimen yang menjadi obsesi hidup Barnaby: petunia dengan warna beige yang sempurna. Bukan krem, bukan putih gading, bukan pula ecru yang kurang ajar. Beige. Warna ketenangan tertinggi, puncak pencapaian hortikultura yang tenang dan tidak mencolok.
+
+Masalahnya, mencapai beige sejati ternyata jauh lebih sulit daripada yang dibayangkan para ahli teori warna atau penjual cat dinding. Petunia-petunia Barnaby berkisar dari kuning pucat yang memalukan hingga abu-abu keruh yang menyedihkan. Dan sumber masalahnya, Barnaby yakin seyakin-yakinnya, terletak pada pasokan "Debu Kristal Himalaya Murni Tingkat Sub-Atomik" miliknya yang menipis.
+
+Gula ini, menurut brosur tipis yang ia temukan terselip di antara majalah filateli tua di pasar loak, bukan sembarang pemanis. Dipanen oleh para biksu pertapa yang diduga berkomunikasi secara eksklusif melalui kedipan mata dan menggunakan pinset yang terbuat dari cahaya bulan yang dipadatkan (brosur itu agak kabur pada bagian detail teknis), gula ini diklaim memiliki kemampuan unik untuk menetralkan spektrum warna yang terlalu bersemangat pada flora tertentu. Harganya? Mari kita katakan saja, anggaran belanja mingguan Barnaby kini lebih banyak dialokasikan untuk kristal sub-atomik daripada untuk hal-hal sepele seperti makanan atau tagihan listrik.
+
+## Ancaman Fuchsia dan Formulir Tujuh-Gamma-Psi
+
+Kepanikan mulai merayapi Barnaby seperti lumut pada dinding yang lembap. Kompetisi Hortikultura Tahunan Lingkungan Tingkat RT/RW sudah di depan mata, hanya beberapa minggu lagi. Dan yang lebih buruk, desas-desus beredar bahwa Henrietta Higginsworth, tetangga sebelah yang kebunnya meledak dengan warna-warna primer yang agresif dan selera humor yang diragukan, telah berhasil mengembangkan apa yang disebutnya "fuchsia beige." Sebuah konsep yang begitu mengerikan, begitu bertentangan dengan hukum alam (versi Barnaby), hingga membuat perutnya mulas.
+
+Barnaby harus mendapatkan lebih banyak Debu Kristal. Segera. Namun, memesan ulang ternyata bukan perkara mudah. Perusahaan yang tertera di brosur, "Zenith Sugar Transcendentals Inc.," tampaknya beroperasi dari dimensi yang hanya bisa diakses melalui faks dan kesabaran tingkat dewa. Proses pemesanan melibatkan pengisian Formulir 7-Gamma-Psi—dokumen setebal novel perang-dan-damai, ditulis dalam bahasa yang tampaknya merupakan campuran antara Sansekerta Kuno dan manual perakitan furnitur Swedia, dan yang paling menyebalkan, memerlukan tanda tangan basah dari seorang penata rambut llama bersertifikat. Mencari penata rambut llama bersertifikat di pinggiran kota metropolitan adalah tugas yang membuat pencarian Jarum Suci terlihat seperti jalan-jalan sore di taman.
+
+Di sudut rumah kaca, di bawah sehelai kain terpal tua yang agak berdebu, berdiri satu-satunya anomali di surga beige Barnaby: sebuah tanaman berduri yang tampak aneh. Barnaby tidak ingat kapan atau mengapa dia mendapatkannya. Mungkin itu bonus gratis dari pesanan benih lobak tahun lalu, atau mungkin ia tumbuh begitu saja dari spora kosmik yang kesasar. Tanaman itu tidak menarik perhatiannya; fokusnya terpaku pada petunia-petunia pucatnya. Kain terpal itu lebih berfungsi untuk menyembunyikan keberadaannya yang tidak-beige daripada melindunginya.
+
+## Percobaan Terakhir dan Konsekuensi Tak Terduga
+
+Hari-hari berlalu dengan kepanikan yang semakin meningkat. Barnaby mencoba segala cara: mengurangi paparan sinar matahari petunianya hingga tingkat gua, menyanyikan lagu nina bobo yang monoton pada mereka, bahkan mencoba mengecat kelopaknya dengan cat air berwarna beige (hasilnya bencana). Debu Kristal Himalaya tinggal beberapa butir terakhir, berkilauan di dasar toples kaca kecilnya seperti harapan yang sekarat.
+
+Pada hari H minus tiga sebelum kompetisi, dalam keadaan putus asa, Barnaby memutuskan untuk melakukan satu upaya terakhir. Dia akan memberikan dosis terakhir Debu Kristal pada petunia juaranya yang paling menjanjikan, spesimen yang warnanya paling mendekati 'abu-abu hangat yang nyaris tak terlihat'. Dengan tangan gemetar, dia membuka toples itu.
+
+Namun, nasib—atau mungkin hanya kecanggungan belaka—memiliki rencana lain. Saat Barnaby membungkuk di atas pot petunia, seekor ngengat sebesar kepalan tangan bayi (spesies yang tidak diragukan lagi tertarik oleh aura keputusasaan Barnaby) menabrak sikunya. Toples kecil itu terlepas dari genggamannya, melayang sesaat di udara dalam gerakan lambat yang dramatis, sebelum akhirnya jatuh dan pecah tepat di sebelah tanaman berduri misterius yang tertutup terpal. Butiran terakhir Debu Kristal Himalaya Murni Tingkat Sub-Atomik yang tak ternilai harganya tumpah, menyebar di tanah di sekitar akar tanaman aneh itu.
+
+Barnaby mengerang. Ini adalah akhir. Henrietta dan fuchsia beige-nya akan menang. Dunia akan tenggelam dalam lautan warna-warna berkompromi yang mengerikan.
+
+Tapi kemudian, sesuatu yang aneh terjadi. Tanah di sekitar tanaman berduri itu mulai bergetar pelan. Kain terpal itu menggembung. Dengan suara robekan yang memuakkan, tanaman itu mulai tumbuh. Bukan tumbuh biasa seperti kecambah yang sopan, tetapi tumbuh dengan kecepatan yang eksplosif dan mengabaikan hukum fisika dasar. Batangnya menebal, durinya memanjang, dan dalam hitungan detik, tanaman itu menembus atap kaca rumah kaca Barnaby dengan suara pecahan yang memekakkan telinga.
+
+Tanaman raksasa itu kini menjulang di atas lingkungan sekitar, duri-durinya berkilauan aneh di bawah sinar matahari sore. Dan kemudian, ia mulai melakukan sesuatu yang lebih aneh lagi. Dari ujung setiap duri, terpancar gelombang suara bernada rendah yang menenangkan—frekuensi yang secara aneh mengingatkan pada nyanyian ikan paus yang sedang bermeditasi atau dengkuran kucing kosmik raksasa.
+
+Gelombang suara itu menyapu lingkungan. Di kebun sebelah, fuchsia beige Henrietta Higginsworth yang baru mekar mulai layu seketika, kelopaknya terkulai seolah-olah baru saja merenungkan makna keberadaan dan memutuskan itu semua tidak ada gunanya. Anjing-anjing berhenti menggonggong. Bayi-bayi berhenti menangis. Bahkan lalu lintas di jalan utama tampak melambat menjadi irama yang lebih santai.
+
+Barnaby Putterman berdiri di tengah reruntuhan rumah kacanya, menatap tanaman sonik raksasa yang kini mendominasi langit-langit rumahnya. Dia tidak mendapatkan petunia beige sempurnanya. Dia tidak memenangkan kompetisi. Tapi entah bagaimana, dia telah membawa kedamaian—atau setidaknya, kelesuan eksistensial yang tenang—ke lingkungan tempat tinggalnya. Brosur gula itu mungkin salah tentang efeknya pada warna, tetapi jelas benar tentang sesuatu yang transendental. Mungkin Formulir 7-Gamma-Psi sebenarnya adalah tes kesabaran kosmik. Barnaby tidak tahu pasti, tapi untuk pertama kalinya dalam waktu yang lama, dia merasa… agak tenang. Hampir beige.
+
+---
+**Illustration:** "A man in slightly disheveled gardening clothes standing dumbfounded amidst the wreckage of a greenhouse, looking up at a comically enormous, spiky plant that has burst through the roof and is towering over suburban houses. The plant glows faintly and musical notes resembling whale song emanate from its thorns. In the background, a neighbour's garishly colored fuchsia plants are dramatically wilting."

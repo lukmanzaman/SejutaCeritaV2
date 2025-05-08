@@ -1,0 +1,49 @@
+# Paparazi Plankton
+
+## Obsesi Seorang Fotografer dan Gulungan Film yang Meragukan
+
+Barnaby "Barney" Clutterbuck bukanlah tipe orang yang puas dengan foto matahari terbenam biasa atau potret kucing tetangga yang menggemaskan (meskipun kucing itu, harus diakui, memiliki tatapan menghakimi yang sangat fotogenik). Tidak, Barney adalah seorang fotografer bawah air, spesies langka yang rela mempertaruhkan kenyamanan, kewarasan, dan kadang-kadang, jari kaki, demi satu bidikan sempurna dari seekor nudibranchia yang sedang merenungkan makna hidup, atau mungkin hanya mencari makan siang. Obsesinya saat ini adalah "Terumbu Bisikan", sebuah formasi karang legendaris yang konon begitu indah hingga ikan-ikan pun berhenti bergosip untuk mengaguminya, namun juga dikabarkan memiliki akustik aneh yang membuat penyelam mendengar suara-suara ganjil, seperti daftar belanjaan paus sperma atau keluhan seekor udang tentang harga properti bawah laut.
+
+Pencarian Barney akan peralatan yang tepat membawanya ke sebuah toko barang antik yang begitu berdebu sehingga tampak seperti bagian dari pameran museum tentang "Abad Kegelapan Sebelum Penyedot Debu". Toko itu dikelola oleh seorang pria tua keriput yang gerakannya sangat lambat, seolah-olah udara di sekitarnya memiliki kekentalan madu dingin. Di sudut paling gelap, di bawah tumpukan kompas kapal yang rusak dan teropong yang hanya bisa melihat masa lalu, Barney menemukan sebuah kotak kecil berisi beberapa gulungan film. Labelnya memudar namun masih terbaca: *AquaChrome Eterna – Menangkap Jiwa Sejati Terumbu Karang*. Di bawahnya, dengan huruf yang lebih kecil dan sedikit miring, tertulis: *"Peringatan: Dapat menyebabkan empati berlebihan terhadap invertebrata."*
+
+"Ah, AquaChrome," gumam si pemilik toko, matanya berbinar sejenak seolah baru mengingat lelucon yang didengarnya seratus tahun lalu. "Barang langka. Dibuat oleh kelompok pemikir eksentrik yang percaya bahwa gelatin dan perak halida bisa menjembatani kesenjangan antara manusia dan polip karang. Kebanyakan orang menganggapnya tidak berguna, tapi siapa tahu?" Barney, yang selalu tertarik pada hal eksentrik (dan murah), membeli seluruh kotak itu seharga beberapa koin receh dan segenggam kerang yang kebetulan ada di sakunya.
+
+## Penyelaman Pertama dan Gejala yang Mengkhawatirkan
+
+Berbekal kamera bawah air kesayangannya yang diberi nama "Si Pengintip" dan gulungan AquaChrome Eterna yang penuh tanda tanya, Barney berangkat menuju Terumbu Bisikan. Airnya sebening kristal, karangnya berwarna-warni seperti imajinasi seorang pelukis yang baru saja minum terlalu banyak kopi pelangi. Barney memotret dengan antusias, mengabadikan anemon yang bergoyang malas, ikan badut yang tampak curiga, dan formasi karang otak yang sepertinya sedang berpikir keras tentang teka-teki silang kosmik. Namun, ada sesuatu yang aneh. Sesekali, Barney merasa seperti karang-karang itu balas menatapnya. Bukan sekadar perasaan diawasi, tapi lebih seperti tatapan kolektif dari ribuan mata kecil tak terlihat yang bertanya-tanya mengapa ia memakai pakaian selam yang begitu tidak modis.
+
+Kembali ke darat, hasil cetakannya sungguh spektakuler. Warnanya begitu hidup, detailnya begitu tajam, seolah-olah ia tidak hanya memotret karang, tetapi juga mimpi-mimpi mereka. Namun, keajaiban itu datang dengan harga. Malam itu, Barney mendapati dirinya sangat menginginkan salad alga. Keesokan harinya, ia bersumpah mendengar bisikan samar dari foto-foto karang yang tergantung di dindingnya – bisikan yang terdengar seperti keluhan tentang arus laut yang terlalu dingin. Puncaknya adalah ketika ia yakin melihat salah satu karang kipas di foto *sedikit* menggeser posisinya saat ia tidak melihat. Kewarasannya, yang biasanya sudah agak longgar, kini terasa seperti sekrup yang hampir lepas.
+
+## Konsultasi dengan Ahli Biologi Kelautan yang Tidak Biasa
+
+Putus asa, Barney mencari Dr. Phileas Foggbottom, seorang ahli biologi kelautan lokal yang reputasinya sama eksentriknya dengan koleksi acar spesimen lautnya yang memenuhi laboratoriumnya. Kantor Dr. Foggbottom lebih mirip sarang penyihir laut daripada fasilitas ilmiah, dengan tabung reaksi yang mengeluarkan asap berwarna aneh, diagram anatomi gurita raksasa yang digambar tangan, dan sebuah akuarium besar berisi satu kepiting pertapa yang tampak sangat bosan.
+
+Awalnya, Dr. Foggbottom mendengarkan cerita Barney dengan ekspresi campuran antara geli dan khawatir akan kesehatan mental tamunya. Namun, ketika Barney menunjukkan kotak film AquaChrome Eterna, mata sang doktor membelalak. "Demi janggut Neptunus!" serunya, hampir menjatuhkan toples berisi ubur-ubur bercahaya. "Ini... ini adalah lambang Persaudaraan Alkemis Akuatik!"
+
+Dr. Foggbottom kemudian menjelaskan, dengan antusiasme yang agak mengkhawatirkan, tentang kelompok rahasia alkemis abad ke-19 yang mencoba menyatukan jiwa manusia dengan "kesadaran primordial lautan". AquaChrome Eterna adalah salah satu eksperimen mereka yang paling ambisius dan paling gagal. "Film ini tidak hanya menangkap gambar," jelas Dr. Foggbottom, sambil menunjuk diagram rumit tentang resonansi foton-psikis, "tapi juga mencoba menciptakan... yah, semacam *sambungan jiwa* antara fotografer dan subjek karangnya. Biasanya tidak berhasil, tapi Terumbu Bisikan... tempat itu memiliki energi aneh. Mungkin film ini akhirnya menemukan 'frekuensi' yang tepat."
+
+## Ritual Pembalikan Fotogenik yang Absurd
+
+Menurut catatan kuno milik kakek buyut Dr. Foggbottom (yang ternyata adalah salah satu anggota pendiri Persaudaraan Alkemis Akuatik dan memiliki kecenderungan untuk menulis resep ramuan di margin buku masak istrinya), satu-satunya cara untuk memutuskan ikatan aneh ini adalah melalui "Ritual Pembalikan Fotogenik". Prosedurnya, terus terang, terdengar seperti lelucon yang dibuat oleh gurita yang sedang mabuk.
+
+Barney harus kembali ke Terumbu Bisikan pada malam bulan purnama biru berikutnya (fenomena astronomi langka yang kebetulan akan terjadi minggu depan – sungguh praktis). Ia harus menggunakan kamera "Si Pengintip" yang sama, yang lensanya harus dilumuri dengan ekstrak khusus dari timun laut berduri ungu langka (yang hanya bisa ditemukan di kedalaman tertentu dan dijaga oleh sekawanan belut moray yang sangat teritorial). Kemudian, sambil mengarahkan kamera ke formasi karang pusat, Barney harus menyanyikan lagu rakyat tradisional tentang ikan buntal yang kesepian... secara terbalik.
+
+"Secara terbalik?" tanya Barney, alisnya terangkat begitu tinggi hingga hampir menyatu dengan garis rambutnya.
+"Ya, setiap suku kata, dari belakang ke depan," jawab Dr. Foggbottom dengan serius. "Teks alkemis sangat spesifik tentang hal ini. Rupanya, itu mengganggu matriks bio-luminosentris dari ikatan psiko-fotografis." Barney hanya bisa mengangguk pasrah, bertanya-tanya apakah lebih mudah menerima nasibnya menjadi separuh manusia, separuh spons laut.
+
+## Klimaks Berlendir dan Bernyanyi Mundur
+
+Malam bulan purnama biru tiba, berkilauan di atas permukaan laut yang tenang. Barney dan Dr. Foggbottom, dengan pakaian selam dan tekad yang goyah, turun ke Terumbu Bisikan. Ekstrak timun laut ungu berlendir dan berbau samar seperti kaus kaki basah berhasil dioleskan ke lensa "Si Pengintip" setelah negosiasi singkat (dan beberapa ikan sarden sebagai sogokan) dengan belut moray penjaga.
+
+Kini tiba bagian tersulit: menyanyikan lagu ikan buntal secara terbalik. Barney menarik napas dalam-dalam (melalui regulatornya, tentu saja) dan mulai. "…Nal… id… nes… ut… nub… nak… i…" Suaranya yang teredam terdengar lebih seperti paus tercekik daripada nyanyian ritual. Karang-karang di sekitarnya tampak berdenyut dengan cahaya aneh. Ikan-ikan berhenti berenang, menatap pemandangan absurd itu. Pada satu titik, lengan Barney mulai terasa aneh, seperti menyerap air, dan ia panik membayangkan dirinya berubah menjadi spons. Dr. Foggbottom, yang bertugas memegang lampu sorot, terpeleset ganggang dan hampir menjatuhkan seluruh persediaan ekstrak timun laut cadangan.
+
+Namun, entah bagaimana, di tengah kekacauan berlendir dan nyanyian mundur yang mengerikan itu, sesuatu terjadi. Cahaya aneh di sekitar karang meredup. Perasaan diawasi menghilang. Barney tiba-tiba tidak lagi merasa ingin mengunyah pasir atau bersembunyi di celah batu saat melihat bayangan besar. Ikatan itu tampaknya telah putus.
+
+## Kehidupan Setelah Karang
+
+Ritual itu berhasil, meskipun tidak sepenuhnya sempurna. Barney tidak lagi mendengar bisikan dari foto-fotonya atau merasa perlu bersimbiosis dengan anemon laut. Namun, beberapa efek samping kecil tetap ada. Terkadang, saat makan sup, ia tanpa sadar menyaring kuahnya melalui giginya. Dan refleksnya saat terkejut adalah mencoba menyemprotkan tinta, yang tentu saja tidak berhasil dan hanya membuatnya terlihat sangat aneh di pesta koktail.
+
+Film AquaChrome Eterna yang tersisa? Dr. Foggbottom menyimpannya di tempat yang dianggapnya paling aman di dunia: di dalam teko teh porselen antik milik bibinya yang galak, yang tidak pernah digunakan karena bibinya lebih suka kopi instan. Tersembunyi di antara pola bunga-bunga dan kenangan akan teh sore yang tak pernah terjadi, jiwa terumbu karang kini beristirahat dengan tenang, atau setidaknya, tidak lagi mencoba merasuki fotografer bawah air yang malang. Barney sendiri memutuskan untuk beralih sementara ke fotografi lanskap gurun. Setidaknya, kaktus tidak pernah mencoba mengajaknya bicara.
+
+---
+**Illustration:** "A frantic underwater scene during a blue full moon. A diver (Barney), looking utterly confused, is singing backwards into a camera smeared with purple goo. Another diver (Dr. Foggbottom) is slipping on algae, almost dropping a jar of the goo, while surrounded by curious, slightly judgmental-looking fish and glowing corals. The overall mood is chaotic, absurd, and dimly lit by moonlight filtering through the water."

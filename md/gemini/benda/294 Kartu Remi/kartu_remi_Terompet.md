@@ -1,0 +1,74 @@
+# Simfoni Sekop dan Serunai Sumbang
+
+Di Kota Serunai Sengau, sebuah pemukiman yang terkenal karena dua hal—koleksi terompet perunggu antik yang bisa mengeluarkan aroma roti panggang saat ditiup dengan nada G minor, dan obsesi warganya terhadap permainan kartu remi yang aturannya berubah setiap kali gerhana bulan parsial—hiduplah seorang pria bernama Pak Sulingga. Pak Sulingga bukanlah peniup terompet biasa; ia adalah mantan maestro serunai yang pensiun dini setelah insiden di konser amal di mana terompet kesayangannya, alih-alih memainkan "Ave Maria," malah membunyikan resep rahasia rendang milik nenek buyutnya dengan akurasi yang mengkhawatirkan. Sejak itu, ia mengabdikan hidupnya pada seni mengocok kartu remi, percaya bahwa ada hubungan kosmik antara permutasi dek dan melodi jazz yang sumbang.
+
+Kisah ini dimulai pada suatu Selasa Kliwon yang aneh, hari di mana angin berbisik dalam pola ritmis yang membingungkan dan kucing-kucing di kota itu serempak menolak makan ikan asin, lebih memilih brokoli rebus. Pak Sulingga menerima undangan—selembar kartu As Keriting yang ditulis dengan tinta tak terlihat yang hanya muncul jika diembunkan dengan uap teh melati—untuk mengikuti turnamen kartu tahunan "Piala Raja Jantung Karatan," sebuah ajang paling bergengsi di Kota Serunai Sengau. Lawan utamanya adalah sosok misterius yang dikenal sebagai Ratu Sekop Palsu, juara bertahan yang kabarnya bisa memprediksi kartu lawan hanya dengan mencium aroma kaus kaki mereka. Pertaruhan kali ini bukan sekadar uang atau kehormatan, melainkan hak eksklusif untuk menentukan rasa roti panggang yang keluar dari terompet balai kota selama setahun penuh. Pak Sulingga tahu, ini adalah kesempatannya untuk kembali bersinar, atau setidaknya, memastikan kota itu tidak harus mencium aroma roti rasa durian basi selama 365 hari ke depan.
+
+## ## Undangan Beraroma Melati dan Resolusi Pensiunan Maestro
+
+Pak Sulingga menatap kartu As Keriting itu dengan saksama. Tintanya berkilauan samar di bawah cahaya lampu minyak jarak yang ia gunakan (karena ia percaya listrik modern mengganggu "aura probabilistik" kartu). "Ratu Sekop Palsu, ya?" gumamnya pada koleksi kartu remi antik miliknya yang tertata rapi di rak buku, diapit oleh buku "Memahami Filsafat Kucing Oranye" dan "Teknik Meniup Terompet Tanpa Mengeluarkan Suara Sama Sekali."
+
+"Dia pikir dia siapa? Menggunakan aroma kaus kaki? Itu tidak sportif! Seni prediksi kartu seharusnya melibatkan intuisi murni, analisis mikro-ekspresi, dan sesekali, mendengarkan bisikan angin," lanjutnya, sambil mengocok setumpuk kartu dengan gaya "Air Terjun Bengkok" yang ia ciptakan sendiri—sebuah teknik yang melibatkan keseimbangan tingkat tinggi dan risiko kartu berhamburan ke dalam teko teh.
+
+Tantangan terbesar Pak Sulingga bukanlah Ratu Sekop Palsu itu sendiri, melainkan bagaimana menggabungkan dua hasrat terbesarnya: kartu remi dan terompet. Terompet lamanya, "Si Sumbang Harmoni," teronggok di sudut ruangan, berdebu dan sedikit penyok di bagian corongnya akibat insiden resep rendang tersebut. Namun, sebuah legenda urban di Kota Serunai Sengau menyebutkan bahwa Si Sumbang Harmoni memiliki kemampuan tersembunyi: jika ditiup dengan kombinasi nada yang tepat saat bulan purnama sejajar dengan konstelasi Gayung Patah, terompet itu bisa memanipulasi keberuntungan dalam permainan kartu. Tentu saja, legenda itu juga menyebutkan efek samping kecil seperti hujan ikan teri atau perubahan warna rambut sementara menjadi biru kehijauan.
+
+"Mungkin ini saatnya," bisik Pak Sulingga, matanya berkilat. Ia mendekati terompet itu, mengelusnya seolah itu adalah hewan peliharaan yang lama terabaikan. "Kau dan aku, kawan lama. Kita punya urusan yang belum selesai. Dan mungkin, hanya mungkin, kita bisa memastikan kota ini mencium aroma roti gandum madu, bukan petai bakar."
+
+Ia mengambil terompet itu, membersihkannya dengan kain lap khusus yang direndam dalam air embun pagi dan sedikit minyak kayu putih (untuk aroma menenangkan, katanya). Ia mencoba meniupnya pelan. Bukan resep rendang yang keluar, melainkan nada C kres yang anehnya terdengar seperti keluhan seekor tapir yang kehilangan sandal jepitnya. "Masih ada harapan," simpul Pak Sulingga, senyum tipis terukir di wajahnya. Ia tahu persiapannya akan sulit. Ia tidak hanya harus menguasai kembali teknik meniup terompet, tetapi juga menemukan kombinasi nada legendaris itu. Dan yang terpenting, ia harus melakukannya tanpa sengaja membocorkan resep rahasia lain atau menyebabkan fenomena cuaca yang aneh.
+
+## ## Komunitas Kartu Keriting dan Aturan yang Absurd
+
+Komunitas Kartu Keriting Kota Serunai Sengau (KKKSS) adalah tempat turnamen "Piala Raja Jantung Karatan" akan digelar. Klub ini bukan sekadar tempat berkumpul para penjudi; ini adalah lembaga semi-filosofis yang didedikasikan untuk mengeksplorasi kemungkinan tak terbatas dari 52 lembar kartu (ditambah dua Joker yang sering dianggap sebagai "konsultan independen"). Markas mereka terletak di sebuah bangunan tua yang dulunya adalah pabrik kecap, dan aroma samar kedelai fermentasi masih tercium, bercampur dengan aroma ketegangan pra-turnamen dan minyak angin cap Kaki Tiga Roda.
+
+Aturan permainan di KKKSS terkenal cair dan sering kali tidak masuk akal. Permainan standar seperti poker atau bridge dimodifikasi habis-habisan. Misalnya, ada varian "Poker Telepati," di mana pemain harus menebak kartu lawan dengan menatap intens cuping telinga mereka. Ada juga "Bridge Jembatan Goyang," yang dimainkan di atas papan kayu yang digantung dengan tali tambang, dan setiap kali seseorang melakukan *bid* yang buruk, papan akan digoyang oleh petugas khusus yang disebut "Penggoyang Profesional."
+
+Turnamen Piala Raja Jantung Karatan sendiri menggunakan format unik yang disebut "Ronde Ratu Rempong." Dalam permainan ini, nilai kartu bisa berubah tergantung pada suasana hati Ratu Sekop Palsu (jika ia hadir) atau, jika tidak, berdasarkan arah angin atau lagu apa yang sedang populer di radio lokal. Jack bisa tiba-tiba lebih tinggi dari King jika sedang turun hujan gerimis, dan kartu As bisa menjadi tidak berharga sama sekali jika ada pemain yang bersin tiga kali berturut-turut.
+
+Pak Sulingga tahu ia harus beradaptasi. Strategi kartu konvensional tidak akan berguna di sini. Ia perlu sesuatu yang lebih... musikal. Ia mulai berlatih di malam hari, di halaman belakang rumahnya, di bawah tatapan curiga seekor luwak yang sering mencuri mangganya. Ia mencoba berbagai kombinasi nada pada Si Sumbang Harmoni, berharap menemukan kunci keberuntungan itu. Hasilnya sejauh ini beragam: satu kali ia berhasil membuat semua bunga mawar di tamannya mekar serempak dalam warna ungu neon, di lain waktu ia tanpa sengaja memesan 50 porsi gado-gado via telepati musikal ke warung di ujung jalan.
+
+"Ini lebih sulit dari yang kubayangkan," keluhnya suatu malam, setelah sebuah nada F minor yang salah malah membuat antena TV tetangganya menekuk membentuk spiral. "Legenda itu mungkin hanya... legenda. Atau mungkin aku butuh penala yang lebih baik." Tepat saat ia hampir menyerah, ia memainkan urutan nada yang aneh—G mayor, B flat minor, lalu D augmented yang disonan. Tiba-tiba, setumpuk kartu remi yang tergeletak di meja di dekatnya melayang sebentar, mengocok diri mereka sendiri, dan mendarat kembali dengan urutan yang sempurna: Royal Flush Sekop. Sayangnya, efek sampingnya juga muncul: rambut Pak Sulingga berubah menjadi biru kehijauan terang. "Ah," katanya sambil menatap cermin. "Setidaknya bukan hujan ikan teri."
+
+## ## Pertemuan dengan Ratu Sekop Palsu (yang Ternyata Penggemar Berat Terompet)
+
+Hari turnamen tiba. Aula KKKSS dipenuhi penonton yang bersemangat, mulai dari pensiunan guru matematika yang bertaruh menggunakan kancing baju hingga sekelompok remaja yang menganggap permainan kartu lebih keren daripada aplikasi media sosial terbaru yang melibatkan filter wajah berbentuk sayuran. Aroma kedelai fermentasi bercampur dengan parfum melati Ratu Sekop Palsu yang menyengat dan sedikit bau amis dari saku seorang penonton yang membawa bekal pepes ikan mas.
+
+Ratu Sekop Palsu duduk di meja utama, sosoknya mengesankan dalam balutan gaun hitam pekat berhiaskan motif kartu sekop berkilauan. Wajahnya tersembunyi di balik cadar tipis, menambah aura misteriusnya. Di sebelahnya, diletakkan sepasang kaus kaki berwarna belang—senjata andalannya. Pak Sulingga duduk di seberangnya, meletakkan Si Sumbang Harmoni dengan hati-hati di samping kursinya. Rambutnya yang biru kehijauan langsung menarik perhatian, tetapi di Kota Serunai Sengau, itu dianggap sebagai pilihan gaya yang agak eksentrik, bukan efek samping magis.
+
+"Selamat datang, Maestro Sulingga," suara Ratu Sekop Palsu terdengar, halus namun dengan nada sedikit mengejek. "Kudengar Anda membawa... instrumen. Apakah Anda berencana menghibur kami jika kalah?"
+
+Pak Sulingga tersenyum tipis. "Anggap saja ini sebagai jimat keberuntungan. Atau mungkin... pengalih perhatian." Ia melirik kaus kaki Ratu. "Saya lebih suka mengandalkan telinga daripada hidung, Nyonya."
+
+Permainan dimulai. Ronde Ratu Rempong, seperti biasa, kacau balau. Kartu Tiga Hati tiba-tiba menjadi kartu tertinggi karena seekor cicak jatuh dari langit-langit tepat di atas kepala bandar. Kartu Dua Wajik dianggap *wild card* selama lima menit karena penyiar radio mengumumkan lagu dangdut koplo terbaru. Ratu Sekop Palsu bermain dengan lihai, sesekali mengendus kaus kakinya dengan dramatis sebelum membuat keputusan. Pak Sulingga bermain dengan tenang, mengamati, menunggu saat yang tepat.
+
+Di tengah permainan, saat ketegangan memuncak dan Pak Sulingga mulai tertinggal, ia mengambil Si Sumbang Harmoni. Penonton menahan napas. Ratu Sekop Palsu mengangkat alis di balik cadarnya. Pak Sulingga menarik napas dalam-dalam, mengingat kombinasi nada aneh itu: G mayor, B flat minor, D augmented.
+
+Ia meniup.
+
+Nada pertama, G mayor, terdengar merdu, hampir normal. Namun, saat ia beralih ke B flat minor, sesuatu yang aneh terjadi. Kaus kaki Ratu Sekop Palsu mulai bergetar pelan. Lalu, saat nada D augmented yang disonan menggema di ruangan, kaus kaki itu melayang dari meja, menari-nari di udara seperti sepasang ular kobra yang sedang jatuh cinta, sebelum akhirnya mendarat dengan lembut di atas tumpukan kartu buangan.
+
+Ruangan hening seketika. Ratu Sekop Palsu ternganga (meskipun tak terlihat di balik cadar). Lalu, ia tertawa terbahak-bahak. Tawa yang bukan mengejek, melainkan tawa lepas penuh kekaguman.
+
+"Itu... itu luar biasa!" serunya, melepaskan cadarnya. Wajahnya ternyata ramah, dengan mata berbinar. "Saya tidak pernah melihat kaus kaki saya bereaksi seperti itu! Biasanya mereka hanya memberitahu saya apakah lawan saya sarapan nasi uduk atau bubur ayam." Ia menatap Pak Sulingga dengan pandangan baru. "Anda benar-benar seorang maestro! Saya adalah penggemar berat karya-karya Anda sebelum... insiden rendang itu."
+
+Pak Sulingga terkejut. "Anda... penggemar saya?"
+
+"Tentu saja! Album Anda 'Serunai Senja di Tepi Kali Ciliwung' mengubah hidup saya!" kata Ratu, yang ternyata bernama asli Bu Tati, seorang pustakawan paruh waktu dengan hobi mengoleksi kaus kaki unik. "Saya selalu bermimpi bisa bermain duet dengan Anda!"
+
+## ## Duet Absurd dan Aroma Roti Gandum Madu
+
+Ternyata, Ratu Sekop Palsu alias Bu Tati, tidak benar-benar bisa memprediksi kartu dengan kaus kakinya. Itu hanyalah gimmick untuk mengintimidasi lawan. Ia sebenarnya pemain kartu yang cerdik, tetapi kemenangannya lebih banyak karena keberuntungan dan pemahamannya tentang aturan Ronde Ratu Rempong yang aneh. Kekagumannya pada Pak Sulingga mengalahkan keinginannya untuk memenangkan Piala Raja Jantung Karatan.
+
+"Bagaimana kalau kita lupakan saja turnamen ini?" usul Bu Tati. "Mari kita bermain musik bersama!"
+
+Pak Sulingga, yang rambutnya perlahan kembali normal (meskipun masih ada semburat hijau samar di ujungnya), setuju tanpa ragu. Turnamen dibatalkan seketika, digantikan oleh konser dadakan. Pak Sulingga memainkan Si Sumbang Harmoni, sementara Bu Tati—yang ternyata juga bisa memainkan kazoo dengan sangat ekspresif—mengiringinya.
+
+Mereka memainkan lagu-lagu jazz standar dengan aransemen yang aneh, diselingi oleh efek suara tak terduga dari Si Sumbang Harmoni (kali ini mengeluarkan suara bebek terjepit dan aroma popcorn karamel). Penonton KKKSS, yang awalnya kecewa karena tidak ada pemenang turnamen, segera terhanyut oleh duet absurd namun menghibur itu. Mereka mulai menari dengan gaya bebas, beberapa bahkan menggunakan kartu remi sebagai kipas atau konfeti.
+
+Di tengah-tengah improvisasi solo kazoo Bu Tati yang meniru suara kereta api malam, Pak Sulingga mencoba lagi kombinasi nada ajaibnya. G mayor, B flat minor, D augmented. Kali ini, tidak ada kartu yang melayang atau kaus kaki yang menari. Sebaliknya, dari corong terompet balai kota yang terletak beberapa blok jauhnya, tercium aroma harum roti gandum madu yang baru dipanggang, menyebar ke seluruh Kota Serunai Sengau.
+
+Warga kota keluar rumah, menghirup aroma itu dengan gembira. Tidak ada durian basi, tidak ada petai bakar. Hanya keharuman manis yang menenangkan. Pak Sulingga tersenyum. Ia mungkin tidak memenangkan piala, tetapi ia telah memberikan sesuatu yang lebih baik bagi kotanya. Ia telah menemukan cara untuk menyatukan kembali dua dunianya: musik dan... yah, setidaknya konsekuensi musikal yang tidak terlalu merepotkan.
+
+Sejak hari itu, Pak Sulingga dan Bu Tati sering tampil bersama di KKKSS, menggabungkan permainan kartu dengan pertunjukan musik improvisasi. Si Sumbang Harmoni tidak pernah lagi membocorkan resep rahasia, meskipun sesekali masih menyebabkan hujan gerimis lokal atau mengubah warna dasi ketua KKKSS. Dan setiap Selasa Kliwon, jika angin bertiup dari arah yang benar, samar-samar tercium aroma roti gandum madu dari terompet balai kota, pengingat akan hari ketika seorang pensiunan maestro, seorang ratu sekop palsu, dan sebuah terompet sumbang menciptakan harmoni yang paling tidak terduga. Kota Serunai Sengau tetap aneh, tetapi setidaknya, sekarang beraroma lebih enak. Pak Sulingga bahkan mulai mengerjakan komposisi baru, berjudul "Sonata untuk Kartu Joker dan Kazoo Kesepian."
+
+---
+**Illustration:** "An eccentric, older Indonesian man with slightly greenish hair (Pak Sulingga) enthusiastically playing a dented brass trumpet (Si Sumbang Harmoni), while sitting across a card table from a friendly-looking woman wearing a black dress adorned with spade symbols (Bu Tati/Ratu Sekop Palsu) who is gleefully playing a kazoo. On the table between them are scattered playing cards and a pair of colorful striped socks floating and dancing comically in mid-air above a discarded pile of cards. In the background, shadowy figures of intrigued townspeople watch, and faint steam smelling like honey-wheat bread seems to emanate from the trumpet's bell."

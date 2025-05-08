@@ -1,0 +1,38 @@
+# Gravitasi Lokal dan Kelembapan Aneh di Bawah Ranjang
+
+## Tentang Debu yang Terlalu Metodis
+
+Barnaby "Barney" Puspawijaya adalah pria yang percaya pada keteraturan. Jadwal harinya diatur dengan presisi setara peluncuran satelit cuaca, kaus kakinya disortir berdasarkan gradasi warna dan tingkat kekecewaan pada hari Senin, dan remah roti di atas mejanya akan segera menghadapi interogasi dan kemungkinan deportasi ke tempat sampah terdekat. Jadi, ketika fenomena anomali mulai terjadi di wilayah yurisdiksinya yang paling pribadi—yaitu, area tepat di bawah tempat tidurnya—keseimbangan kosmik Barney mulai goyah laksana jeli di atas mesin cuci yang sedang berputar kencang.
+
+Semua dimulai dengan debu. Bukan debu biasa yang malas dan berbulu halus, teman setia para lajang dan musuh bebuyutan penderita alergi. Debu di bawah ranjang Barney terasa... berbeda. Lebih berat. Sedikit lengket saat disentuh (Barney mengetahuinya setelah melakukan misi pengintaian berisiko tinggi menggunakan ujung sapu lidi yang dibungkus tisu basah). Warnanya pun agak muram, abu-abu pucat seperti harapan seorang salesman ensiklopedia keliling di era digital.
+
+Lalu ada suara. Gesekan lembut dan sporadis di malam hari. Bukan suara tikus yang panik mencari sisa keripik kentang; ini lebih seperti suara seseorang yang sedang mengamplas sesuatu dengan sangat, sangat pelan, mungkin sambil merenungkan makna kehidupan atau daftar belanjaan besok pagi. Barney, dalam upaya menjaga kewarasannya (sebuah komoditas yang semakin langka belakangan ini), mencoba meyakinkan dirinya bahwa itu hanyalah pipa air tua yang sedang mengalami krisis paruh baya atau mungkin settling gedung yang agak dramatis. Namun, jauh di lubuk hatinya yang terobsesi kerapian, dia tahu ada sesuatu yang lebih sinister sedang terjadi. Lantai di bawah kasurnya juga terasa... tidak simetris. Sedikit miring ke arah barat daya, seolah-olah ada medan gravitasi lokal yang memutuskan untuk sedikit bersantai di area itu.
+
+## Tetangga, Patung Bebek, dan Teori Konspirasi Semenanjung
+
+Kecurigaan Barney, seperti jamur di musim hujan, tumbuh subur di kegelapan di bawah tempat tidur. Dan seperti kebanyakan jamur, ia memilih target yang paling mungkin namun paling tidak logis: Pak Broto, tetangga sebelah. Pak Broto adalah seorang pensiunan pematung yang menghabiskan hari-harinya menciptakan karya seni dari barang-barang bekas, mulai dari tutup botol hingga kenangan masa lalunya yang tampaknya sama-sama bisa didaur ulang. Teorinya, meskipun sedikit berbelit-belit bahkan untuk standar Barney, adalah bahwa Pak Broto, entah bagaimana, menyelinap ke apartemennya di malam hari dan menggunakan kolong tempat tidurnya sebagai studio rahasia untuk proyek patung skala mikro yang melibatkan... yah, sesuatu yang menghasilkan debu abu-abu dan suara gesekan.
+
+"Bukti" mulai terkumpul. Barney menemukan sekop taman kecil—yang jelas-jelas *terlalu* kecil untuk berkebun normal, pasti untuk detail patung!—di tempat sampah komunal, tepat di atas kantong sampah Pak Broto yang khas (berbau samar tanah liat dan kekecewaan artistik). Lalu ada jejak debu abu-abu halus yang tampak misterius mengarah dari bawah tempat tidur Barney menuju pintu depan, sebelum menghilang secara mistis seolah dibawa pergi oleh peri debu yang sangat pemalu. Ini jelas pekerjaan orang dalam, pikir Barney. Seseorang dengan kunci... atau kemampuan menyelinap yang luar biasa.
+
+Konfrontasi tak terhindarkan. Barney mencegat Pak Broto di lorong, bersenjatakan tatapan curiga dan sapu lidi (untuk pertahanan diri, tentu saja).
+"Pak Broto," mulai Barney, suaranya bergetar karena adrenalin dan kemungkinan paparan debu misterius, "apakah Anda... akhir-akhir ini... menghabiskan waktu... di bawah perabotan saya?"
+Pak Broto, yang sedang membawa patung bebek setengah jadi yang terbuat dari kaleng sarden bekas, hanya menatap Barney dengan pandangan bingung yang tulus, seolah ditanya apakah dia baru saja meminjam lubang hitam tetangga untuk menyimpan koleksi perangkonya.
+"Di bawah perabotanmu, Nak Barney?" Pak Broto tertawa, suara seraknya menggema di lorong. "Satu-satunya hal di bawah perabotanku adalah tungau debu yang mungkin sudah membentuk peradaban mereka sendiri. Ini, ambillah bebek ini. Mungkin dia bisa menjagamu."
+Pak Broto menyodorkan bebek kaleng itu ke tangan Barney dan berlalu, meninggalkan Barney yang semakin yakin bahwa bebek itu adalah semacam kode rahasia atau, lebih buruk lagi, alat penyadap. Bebek itu kini duduk di meja kopi Barney, menatapnya dengan tatapan kaleng yang kosong dan penuh tuduhan.
+
+## Momen "Ah-ha!" yang Agak Mengecewakan
+
+Dipicu oleh paranoia dan kafein berlebih, Barney memutuskan bahwa penyelidikan langsung adalah satu-satunya jalan. Mengabaikan saran dari bebek kaleng (yang secara mengejutkan tetap diam), dia merakit alat pengungkit darurat dari gagang sapu tua, beberapa pengait tirai cadangan, dan tekad bulat seorang pria yang curiga ada pematung ilegal beroperasi di bawah kasurnya. Dengan upaya yang setara dengan membangun piramida skala kecil, kasur dan rangkanya berhasil diangkat beberapa senti.
+
+Cahaya dari senter ponselnya menembus kegelapan purba di bawah ranjang, mengungkapkan... bukan Pak Broto yang sedang memahat miniatur Monas dari debu, bukan pula portal ke dimensi lain tempat kaus kaki hilang berkumpul. Yang ada hanyalah lapisan tebal, tidak rata, dan berwarna abu-abu pucat yang menutupi hampir seluruh lantai kayu. Lapisan itu keras saat disentuh, dengan beberapa retakan halus dan tekstur yang tidak salah lagi: adonan semen.
+
+Dan saat itulah Barney teringat. Keluhan samar beberapa bulan lalu tentang lantai yang terasa miring. Percakapan singkat dengan pemilik sebelumnya yang menyebutkan "sedikit perbaikan DIY untuk meratakan." Ternyata, "sedikit perbaikan" itu melibatkan solusi teknik sipil paling brutal dan amatir yang pernah ada: menuangkan sekarung adonan semen di bawah tempat tidur dan berharap gravitasi serta keberuntungan akan menyelesaikannya. Suara gesekan? Itu adalah proses pengeringan semen yang menyakitkan dan lambat. Debu abu-abu? Residu semen kering yang beterbangan setiap kali Barney bergerak dalam tidurnya. Tidak ada konspirasi. Tidak ada pematung rahasia. Hanya warisan dari upaya perbaikan rumah yang spektakuler gagalnya.
+
+## Dilema Beton dan Masa Depan Dekorasi Interior
+
+Barney menurunkan kasurnya perlahan, perasaan lega bercampur dengan kekesalan yang mendalam. Di satu sisi, tidak ada tetangga eksentrik yang menginvasi ruang pribadinya. Di sisi lain, dia sekarang memiliki lempengan beton mini ilegal di bawah tempat tidurnya. Persoalan baru muncul: bagaimana cara menyingkirkan benda ini? Apakah palu godam akan menimbulkan terlalu banyak pertanyaan dari pengelola gedung? Bisakah dia menyamarkannya sebagai proyek seni instalasi bertema "Kerapuhan Struktur Urban"?
+
+Dia menatap bebek kaleng di meja kopinya. Bebek itu masih menatap balik, tatapan kalengnya kini terasa lebih seperti simpati daripada tuduhan. Mungkin, pikir Barney, bebek ini tahu sesuatu tentang pembongkaran beton skala kecil. Atau mungkin dia hanya butuh secangkir teh kamomil lagi. Sangat kuat.
+
+---
+**Illustration:** "A wide-eyed man in striped pajamas staring in bewildered horror at a solid, lumpy slab of grey cement revealed under his levitating bed (held up by a precarious contraption of broomsticks and duct tape). On the bedside table, a tin-can duck sculpture seems to be shaking its head slightly."

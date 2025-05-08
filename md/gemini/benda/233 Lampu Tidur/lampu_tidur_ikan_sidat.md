@@ -1,0 +1,38 @@
+# Perangkat Tidur Elektrik Berlendir
+
+## Tentang Kegelisahan dan Solusi Akuatik
+
+Barnaby Putterman adalah pria yang meyakini bahwa tidur, seperti halnya sistem perpajakan atau mekanika kuantum, adalah sesuatu yang bisa dioptimalkan dengan teknologi yang tepat. Malam-malamnya sering dihabiskan bukan dengan terlelap damai, melainkan dengan menganalisis grafik detak jantungnya sendiri via aplikasi ponsel, menyesuaikan kemiringan bantal ergonomisnya hingga ke derajat presisi, dan mendengarkan rekaman suara paus bungkuk yang dijanjikan dapat menyelaraskan gelombang otaknya dengan samudra ketenangan—meskipun ia tinggal di apartemen lantai 12 yang jendela terdekatnya menghadap tempat sampah komunal.
+
+Kegelisahan terbarunya berpusat pada akuisisi paling mutakhirnya: Lampu Tidur Canggih "Nokturna Mimpi Indah 7X". Benda ini bukan sekadar lampu. Oh, tidak. Menurut brosur setebal kamus saku (yang ditulis dalam fonta kecil menyiksa), Nokturna 7X menggunakan "resonansi bio-fotonik adaptif" yang dipancarkan dari inti alga luminesen rekayasa genetika untuk "memahat lanskap mimpi pengguna menjadi pengalaman restoratif yang dipersonalisasi." Barnaby tidak sepenuhnya paham apa artinya itu, tapi kedengarannya sangat mahal dan ilmiah, dua kualitas yang sangat ia hargai.
+
+Namun, ada satu tambahan lagi di samping tempat tidurnya, tepat di sebelah Nokturna 7X yang berdenyut lembut dengan cahaya kehijauan samar. Sebuah akuarium kecil berisi satu ekor ikan sidat. Namanya Sigmund. Pengadaan Sigmund bukanlah bagian dari paket Nokturna 7X. Sigmund adalah hasil riset Barnaby di sudut-sudut tergelap internet, tepatnya sebuah forum daring bernama "Bio-Hacking Tidur untuk Pemula Skeptis". Sebuah utas anonim di sana mengklaim bahwa medan bio-elektrik alami ikan sidat dapat menstabilkan fluktuasi energi otak manusia selama fase REM, bertindak sebagai semacam "jangkar neurologis akuatik". Klaim ini didukung oleh testimonial samar dari pengguna bernama "SleeplessInSeattleButWithEels". Barnaby, dalam keputusasaannya, merasa ini cukup meyakinkan.
+
+## Fenomena Sinkronisasi yang Mencurigakan
+
+Masalahnya, kombinasi antara lampu berteknologi alga (yang diduga) dan sidat bio-elektrik (yang juga diduga) tidak menghasilkan tidur nyenyak. Malah sebaliknya. Mimpi-mimpi Barnaby menjadi semakin aneh. Bukan mimpi buruk yang meneror, melainkan mimpi yang membingungkan secara logistik. Ia bermimpi sedang mencoba menjelaskan aturan permainan kriket kepada sekawanan flamingo yang tidak sabar, atau terjebak dalam rapat dewan direksi di mana semua anggota adalah replika neneknya yang menawarkan kue jahe basi secara berulang-ulang.
+
+Sebagai pria yang logis (atau setidaknya berusaha keras untuk tampak logis), Barnaby mulai mencatat. Ia memperhatikan pola yang aneh. Cahaya Nokturna 7X tampak berdenyut sedikit lebih cepat setiap kali Sigmund melakukan gerakan menggeliat yang tidak biasa di dasar akuariumnya. Awalnya ia menganggapnya kebetulan. Lalu ia membeli multimeter murah dari toko perangkat keras, jenis yang biasanya digunakan untuk memeriksa aki mobil, bukan medan bio-elektrik sidat. Dengan hati-hati, ia menyelipkan ujung probenya ke dekat akuarium.
+
+Setiap kali cahaya lampu berkedip lebih intens, jarum multimeter melonjak sedikit. Setiap kali Sigmund tampak gelisah, cahaya lampu seolah meredup sesaat sebelum kembali normal. "Sinkronisasi interspesies," gumam Barnaby pada dirinya sendiri, merasa seperti ilmuwan gila yang baru saja menemukan hubungan antara pola migrasi burung camar dan harga saham perusahaan pembuat penjepit kertas. Ia mulai mencurigai Nokturna 7X dan Sigmund tidak sekadar berbagi meja nakas; mereka mungkin sedang terlibat dalam semacam percakapan sub-sonik atau pertukaran energi yang tidak tercantum dalam manual mana pun.
+
+## Kebenaran yang Tidak Terlalu Fotonik
+
+Suatu malam, saat sedang mengamati interaksi misterius ini dengan intensitas seorang pengamat burung yang mengincar spesies langka, Barnaby tanpa sengaja menyenggol Nokturna 7X. Lampu itu mengeluarkan suara mendengung rendah yang biasanya tidak terdengar kecuali jika telinga Anda berada tepat di sebelahnya—atau jika Anda adalah seekor sidat yang sangat sensitif terhadap frekuensi sonik.
+
+Dengungan itu, meski pelan bagi Barnaby, tampaknya merupakan pemicu bagi Sigmund. Sidat itu melesat di akuariumnya seperti torpedo kecil yang panik, dan jarum multimeter melonjak ke level yang membuat Barnaby khawatir alat itu akan meledak atau setidaknya membutuhkan kalibrasi ulang yang serius. Pada saat yang sama, cahaya Nokturna 7X berkedip-kedip liar, seolah sedang mengalami serangan panik fotonik.
+
+Dan saat itulah Barnaby menyadari. Ia meraih brosur Nokturna 7X yang tergeletak di meja. Di halaman paling belakang, di bawah bagian "Peringatan Hukum dan Penafian Tanggung Jawab Lainnya yang Mungkin Tidak Ingin Anda Baca", tertulis dalam cetakan mikroskopis: *"Dalam kondisi tertentu, untuk efisiensi energi, unit dapat menggunakan pulsa sonik frekuensi rendah sebagai pengganti emisi bio-fotonik murni. Alga luminesen mungkin memerlukan waktu adaptasi atau suplemen nutrisi tambahan (dijual terpisah)."*
+
+Tidak ada alga rekayasa genetika yang memahat mimpi. Tidak ada bio-fotonik adaptif. Yang ada hanyalah dengungan frekuensi rendah yang dirancang untuk meniru efek menenangkan, mungkin oleh insinyur yang berpikir suara mesin cuci di kejauhan adalah puncak relaksasi. Dan Sigmund? Sidat malang itu tidak menstabilkan apa pun. Ia hanya seekor hewan yang sangat terganggu oleh suara dengungan konstan yang tidak bisa ia hindari di dalam kotak kacanya. Lonjakan bio-elektriknya bukanlah jangkar neurologis, melainkan teriakan putus asa dalam bahasa sidat: "TOLONG MATIKAN SUARA MENYEBALKAN ITU!" Mimpi aneh Barnaby? Kemungkinan besar efek samping dari otaknya yang mencoba memproses dengungan frekuensi rendah dan sinyal panik elektrik dari sidat secara bersamaan.
+
+## Epilog dalam Kegelapan yang Menenangkan
+
+Dengan helaan napas panjang—campuran antara kekecewaan karena ditipu oleh pemasaran canggih dan kelegaan karena misteri terpecahkan—Barnaby Putterman mencabut kabel Nokturna Mimpi Indah 7X dari stopkontak. Dengungan langsung berhenti. Cahaya hijau yang sok misterius itu padam. Di dalam akuariumnya, Sigmund langsung berhenti menggeliat panik dan berenang tenang ke sudut favoritnya di belakang batu hias. Jarum multimeter kembali ke nol dengan mantap.
+
+Malam itu, Barnaby tidur tanpa bantuan alat apa pun. Tidak ada cahaya berdenyut, tidak ada sidat yang berteriak secara elektrik, tidak ada suara paus bungkuk. Ia tidur nyenyak, dalam, dan tanpa mimpi sama sekali. Atau mungkin ia bermimpi, tapi mimpi yang begitu normal dan membosankan—seperti melipat cucian atau menunggu bus—sehingga ia langsung melupakannya begitu bangun.
+
+Ia memutuskan untuk tetap memelihara Sigmund. Bukan sebagai jangkar neurologis, tentu saja, tapi sebagai pengingat bahwa terkadang solusi paling canggih untuk masalah sederhana adalah mematikannya dan mencoba sesuatu yang membosankan seperti kegelapan dan keheningan. Plus, memberi makan sidat ternyata cukup menenangkan, dengan caranya sendiri yang tidak berteknologi tinggi.
+
+---
+**Illustration:** "A dimly lit bedroom where a man with frantic hair wearing pajamas is staring wide-eyed at a cheap multimeter whose needle is going wild. Next to him is a small fish tank containing a very agitated eel, and beside that, a sleek, modern night lamp emitting an eerie green glow, now unplugged with its cord dangling uselessly. The overall mood is comically absurd and slightly mad-scientist."

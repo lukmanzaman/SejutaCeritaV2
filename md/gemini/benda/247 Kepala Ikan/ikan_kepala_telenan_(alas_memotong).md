@@ -1,0 +1,42 @@
+# Ikan Berkepala Manusia dan Telenan Penentu Nasib
+
+## Babak Arsip yang Jarang Tersentuh Sinar Matahari
+
+Budi Santoso adalah tipe pria yang keberadaannya sering kali hanya terdeteksi melalui bunyi *klik* keyboard atau suara seruputan kopi instan yang agak terlalu keras. Ia bekerja di Departemen Arsip dan Dokumentasi PT Maju Mundur Sejahtera, sebuah entitas korporat yang namanya terdengar optimis namun kenyataannya lebih sering terjebak dalam kemacetan birokrasi. Tugas utama Budi adalah memastikan bahwa dokumen-dokumen yang mungkin tidak akan pernah dilihat lagi oleh mata manusia tersimpan dengan rapi sesuai sistem pengarsipan yang dirancang oleh seseorang yang jelas-jelas memiliki terlalu banyak waktu luang dan kebencian terpendam pada logika sederhana.
+
+Hari itu, seperti ribuan hari sebelumnya, dimulai dengan aroma debu arsip yang menusuk hidung dan tantangan menemukan map berwarna *beige* nomor 47B/sub-seksi Gamma/revisi 3 di antara lautan map *beige* lainnya. Namun, takdir, atau mungkin hanya kebosanan akut, menuntun tangan Budi ke sebuah kotak kardus reyot di sudut paling terlupakan gudang arsip. Kotak itu berdebu tebal, seolah menyerah pada harapan untuk pernah dibuka lagi, dan memiliki label tulisan tangan yang memudar: "PROYEK IKAN - PERCOBAAN GAGAL TOTAL - JANGAN DIBUKA KECUALI ANDA MERASA HIDUP ANDA KURANG ANEH". Tentu saja, bagi Budi, yang tingkat keanehan hidupnya setara dengan grafik denyut nadi pasien koma, label itu seperti undangan pribadi.
+
+Dengan sedikit perjuangan melawan lakban yang sudah mengeras menjadi fosil, Budi membuka kotak itu. Isinya... cukup mengejutkan bahkan untuk standar departemen arsip yang pernah menyimpan sampel jamur roti dari tahun 1978. Di dalam kotak, tergeletak sebuah benda yang membuat Budi mengerjap beberapa kali, memastikan kopinya tidak dicampur sesuatu yang ilegal oleh petugas kebersihan pagi tadi. Itu adalah sebuah... ikan. Lebih tepatnya, bagian depan seekor ikan, mungkin sejenis kakap atau kerapu, tapi dengan fitur wajah yang... anehnya... mirip manusia. Bukan mirip secara detail seperti replika lilin, tapi lebih ke arah "jika seorang pematung abstrak mencoba membuat potret pamanmu setelah minum tiga gelas tuak". Matanya menatap kosong ke depan, mulutnya sedikit terbuka seolah hendak mengeluh tentang harga pakan pelet.
+
+Di samping makhluk absurd itu, tergeletak sebuah telenan kayu. Bukan sembarang telenan murahan dari pasar loak. Telenan ini terbuat dari kayu gelap yang solid, dengan serat yang indah dan ukiran aneh di salah satu sudutnya. Ukirannya tampak seperti gabungan antara logo perusahaan makanan beku dan simbol sekte pemuja roti bakar. Aneh, tapi entah mengapa terasa penting.
+
+## Adopsi yang Tidak Direncanakan
+
+Budi, yang biasanya bereaksi terhadap kejutan dengan menumpahkan kopi atau menjatuhkan map, kali ini hanya berdiri terpaku. Ikan berkepala semi-manusia itu menatapnya (atau setidaknya, arah matanya kebetulan menghadap Budi). Telenan itu diam membisu, sebagaimana seharusnya telenan. Setelah beberapa menit hening yang hanya diisi suara dengung lampu neon tua, Budi mengambil keputusan impulsif yang akan mengubah hidupnya dari monoton menjadi... yah, sesuatu yang lain.
+
+Malam itu, ikan kepala dan telenan berukir aneh itu sudah berpindah tempat ke apartemen studio Budi yang sempit. Ikan kepala itu ia letakkan dengan hati-hati di atas meja kopi, memberinya tatakan dari tumpukan majalah otomotif bekas. Budi menamainya "Pak Komet", karena matanya mengingatkannya pada komet Halley – tampak jauh, dingin, dan mungkin hanya muncul sekali seumur hidup. Telenan itu? Budi menggunakannya sesuai fungsi awalnya, meskipun dengan sedikit keraguan. Malam itu ia memotong bawang bombay di atasnya untuk membuat mi instan, sambil sesekali melirik Pak Komet, bertanya-tanya apakah ia keberatan dengan bau bawang. Pak Komet, tentu saja, tidak menjawab. Ia hanya menatap, dengan ekspresi ambigu yang bisa berarti "Aku lapar" atau "Mengapa kau memotong bawang di atas artefak kuno?".
+
+Kehidupan Budi mulai berubah. Pagi hari ia menyapa Pak Komet sebelum berangkat kerja. Malam hari ia bercerita tentang betapa menyebalkannya Pak Suryo dari departemen keuangan atau betapa lambatnya sistem komputer kantor kepada teman barunya yang bersisik itu. Ia bahkan mulai menyiapkan 'makanan' untuk Pak Komet – biasanya remah-remah roti atau sisa sayuran – yang ia letakkan di piring kecil di depannya, meskipun makanan itu tidak pernah berkurang. Telenan berukir itu menjadi alas potong setianya, dan Budi merasa masakannya jadi sedikit lebih... misterius?
+
+## Misteri di Balik Serat Kayu dan Sisik Plastik
+
+Keanehan ini tidak luput dari perhatian Bu Retno, supervisor Budi yang memiliki kemampuan mengendus ketidakberesan seakurat anjing pelacak narkoba. "Budi," katanya suatu hari, menyipitkan mata ke arah tas ransel Budi yang tampak sedikit menggembung aneh, "Kau tampak... berbeda akhir-akhir ini. Lebih... antusias? Apa kau menemukan map 47B/sub-seksi Gamma/revisi 3?"
+
+Budi hanya tersenyum samar. Bagaimana menjelaskan bahwa antusiasmenya berasal dari sebuah properti ikan gagal?
+
+Namun, telenan itu mulai menarik perhatiannya lebih serius. Suatu malam, saat membersihkannya setelah memotong tahu, Budi menyadari ukiran aneh itu. Ia membersihkannya dengan saksama dan melihat lebih dekat. Itu bukan logo perusahaan makanan beku. Itu... logo sebuah rumah produksi film independen bernama "Sinema Imajinasi Liar" yang bangkrut di awal tahun 90-an, terkenal karena film-film fiksi ilmiahnya yang ambisius tapi dieksekusi dengan dana setara uang jajan anak SMP.
+
+Penasaran, Budi melakukan riset *online* (sesuatu yang jarang ia lakukan selain mencari resep mi instan varian baru). Ia menemukan artikel lama tentang proyek terakhir Sinema Imajinasi Liar yang gagal total: sebuah film berjudul "Invasi dari Laguna Lumpur". Film itu berkisah tentang invasi alien amfibi yang, menurut deskripsi, memiliki wajah mirip manusia yang tidak meyakinkan. Artikel itu bahkan menyertakan foto buram dari lokasi syuting, menunjukkan seorang aktor figuran memegang properti ikan yang... astaga... sangat mirip Pak Komet. Dan di latar belakang, tampak sutradara film sedang bersandar pada sebuah meja kayu sambil memegang... sebuah telenan dengan ukiran yang identik!
+
+## Kebenaran yang Lebih Absurd dari Fiksi
+
+Kenyataannya, seperti sering terjadi dalam hidup, jauh lebih biasa namun tetap absurd. "Proyek Ikan" di kotak arsip itu memang merujuk pada properti gagal dari film "Invasi dari Laguna Lumpur". Ikan kepala itu terbuat dari lateks dan cat akrilik, dibuat oleh seorang seniman properti yang lebih berbakat membuat patung taman daripada monster alien. Karena filmnya batal tayang dan rumah produksinya bangkrut, semua properti dan dokumen terkait akhirnya 'diamankan' (baca: dibuang) ke departemen arsip PT Maju Mundur Sejahtera, yang kebetulan gedungnya dulu adalah kantor Sinema Imajinasi Liar.
+
+Dan telenan itu? Itu adalah hadiah kenang-kenangan dari kru film untuk sang sutradara, yang terkenal suka membuat sandwich alpukat di lokasi syuting menggunakan telenan pribadinya. Ukiran itu adalah logo rumah produksi mereka. Entah bagaimana, telenan itu ikut masuk ke kotak arsip bersama Pak Komet.
+
+Budi menatap Pak Komet, yang masih setia menatap balik dengan ekspresi kosongnya. Ia bukan alien amfibi, bukan makhluk ajaib, hanya seonggok lateks berbentuk aneh. Telenan itu bukan artefak mistis, hanya alas potong biasa dengan sejarah yang sedikit unik. Rasa kecewa menyergap Budi sesaat, tapi kemudian ia mengangkat bahu.
+
+Malam itu, Budi tetap menyiapkan 'makan malam' untuk Pak Komet di piring kecilnya. Ia tetap menggunakan telenan berukir itu untuk memotong wortel. Hidupnya mungkin tidak seajaib yang ia bayangkan beberapa hari terakhir, tapi setidaknya sekarang ia punya teman bicara (meskipun satu arah) dan sebuah telenan dengan cerita latar yang menarik. Mungkin itu sudah cukup untuk membuat hari-hari di departemen arsip terasa sedikit kurang *beige*. Dan siapa tahu, mungkin suatu hari nanti Pak Komet akan benar-benar mengeluh tentang harga pakan pelet. Atau mungkin tidak. Hidup memang penuh ketidakpastian yang absurd.
+
+---
+**Illustration:** "A slightly disheveled office worker in a cramped apartment is having a one-sided conversation with a large, unconvincing latex fish head prop sitting on his coffee table. Next to the fish head is an antique wooden cutting board with a bizarre, cryptic carving on it. The scene should look mundane yet hilariously strange, capturing the essence of everyday absurdity."

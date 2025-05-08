@@ -1,0 +1,38 @@
+# Balada Pipa Di Ujung Senja
+
+## Awal Mula Perseteruan Yang Agak Lengket
+
+Semua dimulai, seperti kebanyakan malapetaka skala kecil di pinggiran kota, karena masalah sepele yang dibesar-besarkan oleh kebosanan kronis dan terlalu banyak waktu luang. Reginald Periwinkle dari Jalan Ketenangan Semu No. 7A yakin seyakin-yakinnya bahwa Bartholomew Quill dari No. 7B telah dengan sengaja menggeser tempat sampah daur ulangnya sejauh tiga sentimeter ke wilayah teritorialnya yang sakral. Bartholomew, di sisi lain, bersikeras bahwa pergeseran tersebut adalah akibat dari aktivitas tektonik minor atau, kemungkinan besar, ulah tupai yang memiliki dendam pribadi terhadap ketertiban geometris.
+
+Korespondensi awal berlangsung melalui catatan pasif-agresif yang diselipkan di bawah wiper mobil. Reginald memulai dengan, "Dengan Hormat, Mohon perhatiannya mengenai posisi properti bergerak Anda (spesifiknya: wadah polietilena densitas tinggi berwarna biru) yang tampaknya mengalami dislokasi spasial minor ke arah barat daya." Bartholomew membalas dengan, "Yth. Tetangga Sebelah, Mungkin angin? Atau gravitasi? Atau mungkin Anda butuh kacamata baru? Salam hangat."
+
+Ketegangan meningkat ketika Bartholomew memasang patung flamingo plastik berwarna pink neon tepat di garis batas properti. Reginald membalas dengan menanam deretan bunga matahari yang, secara strategis, tumbuh sangat tinggi sehingga menghalangi sinar matahari sore dari petunia kesayangan Bartholomew. Perang dingin ini membutuhkan eskalasi. Dan eskalasi datang dalam bentuk yang paling tidak terduga: diskon besar-besaran pipa PVC di toko bangunan lokal, "Serba Ada Pak Bejo".
+
+## Era Konstruksi Amatir Yang Meragukan
+
+Reginald, seorang akuntan yang ketelitiannya berbatasan dengan obsesif-kompulsif, melihat potensi dalam pipa-pipa putih nan kaku itu. Bukan untuk irigasi, tentu saja tidak. Ia melihat potensi balistik. Dengan bantuan beberapa diagram yang diunduh dari sudut internet yang meragukan (berjudul "10 Cara Menyenangkan Menggunakan Udara Bertekanan dan Sayuran Umbi"), Reginald mulai merakit apa yang dalam benaknya adalah sebuah mahakarya rekayasa presisi. Ia menggunakan lem PVC khusus merek "Kilat Rekat Plus"—yang peringatannya menyebutkan "cenderung sedikit tidak stabil di bawah tekanan ekstrem"—karena sedang diskon 70%. Detail kecil yang tampaknya tidak penting saat itu.
+
+Bartholomew, seorang mantan guru olahraga yang pendekatan hidupnya lebih mengandalkan otot daripada otak, melihat aktivitas mencurigakan di halaman sebelah. Tidak mau kalah, ia membeli stok pipa PVC yang lebih besar dan lebih banyak, mengabaikan instruksi sama sekali. Logikanya sederhana: lebih besar pasti lebih baik. Ia merakit "senjatanya" dengan selotip industri, beberapa tali bungee, dan doa. Hasilnya lebih mirip instalasi seni avant-garde yang gagal daripada alat pelontar.
+
+Maka dimulailah perlombaan senjata pipa PVC di Jalan Ketenangan Semu. Proyektil awal bersifat jinak: bola spons, marshmallow basi, bahkan beberapa gulung tisu toilet yang dilempar dengan kecepatan rendah dan akurasi yang menyedihkan. Para tetangga lain mengadopsi kebijakan pura-pura tidak melihat, meskipun taruhan kecil mulai beredar mengenai siapa yang akan pertama kali mengenai jendela rumah Bu Laksmi di ujung jalan.
+
+## Eskalasi Menuju Kentang Dan Kenekatan
+
+Situasi memanas ketika Reginald berhasil meluncurkan sebuah tomat busuk yang mendarat dengan sukses di kemeja putih bersih Bartholomew yang baru saja dijemur. Bartholomew, merah padam (bukan karena tomat), membalas dengan rentetan bawang bombay kecil yang untungnya sebagian besar hanya mengenai pagar.
+
+Perang dingin berubah menjadi perang kentang. Reginald menghabiskan akhir pekan menyempurnakan sistem peluncuran berbasis tekanan udaranya, menghitung ulang sudut dan trajektori dengan spreadsheet yang rumit. Bartholomew, sementara itu, menemukan bahwa menjejalkan kentang besar ke dalam pipa PVC berdiameter lebih kecil membutuhkan tenaga yang luar biasa, tetapi menghasilkan daya lontar yang cukup mengesankan (dan sering kali tidak terduga).
+
+Suatu sore yang cerah, ketika Reginald sedang melakukan uji coba kalibrasi dengan target berupa kaleng biskuit kosong, sesuatu yang aneh terjadi. Pipa PVC rakitannya, yang direkatkan dengan lem "Kilat Rekat Plus" yang terkenal itu, mengeluarkan bunyi *krek* yang tidak menyenangkan sebelum salah satu sambungannya meledak dengan kekuatan mengejutkan. Ledakan kecil itu tidak berbahaya, tetapi cukup untuk mengirimkan awan debu PVC dan lem setengah kering ke udara, serta melontarkan kunci inggris kecil milik Reginald ke atas atap rumah Bartholomew.
+
+Bartholomew, mengira ini adalah serangan terencana, segera membalas. Ia menjejalkan kentang terbesar yang bisa ditemukannya ke dalam "meriam" rakitannya. Saking besarnya kentang itu, ia harus menggunakan palu karet untuk memasukkannya. Ketika ia akhirnya memicu mekanisme peluncurannya (yang melibatkan menarik tali bungee dengan sekuat tenaga), tekanan balik yang dihasilkan justru merobek seluruh instalasinya dari tanah. Pipa-pipa beterbangan, selotip terlepas, dan kentang raksasa itu hanya menggelinding pelan beberapa meter sebelum berhenti di kaki patung flamingo pink neon.
+
+## Kebenaran Yang Tersembunyi Di Balik Gnome Taman
+
+Saat itulah Kevin, remaja tanggung dari rumah nomor 9 yang selama ini mengamati kekacauan itu dari jendela kamarnya sambil terkikik, memutuskan untuk mengaku. Bukan melalui catatan atau teriakan, tapi dengan meletakkan sebuah kotak berisi patung-patung gnome taman (milik Reginald dan Bartholomew yang hilang secara misterius beberapa minggu sebelumnya) tepat di tengah-tengah perbatasan properti mereka. Di atas kotak itu ada secarik kertas bertuliskan: "Eksperimen Sosial Selesai. Hasil: Manusia Dewasa Bisa Lebih Kekanakan Dari Anak-Anak. P.S. Tempat sampah kalian memang kugeser. Maaf."
+
+Reginald dan Bartholomew berdiri terpaku, memandangi gnome-gnome mereka yang hilang, lalu ke reruntuhan pipa PVC di halaman masing-masing, lalu ke wajah satu sama lain yang berlumuran sedikit debu dan banyak kebingungan. Patung flamingo pink neon itu tampak menyeringai. Lem "Kilat Rekat Plus" milik Reginald mulai mengeras di rumput dengan bentuk yang anehnya mirip tanda tanya. Perang pipa PVC berakhir bukan dengan ledakan besar, tetapi dengan kesadaran yang perlahan merayap bahwa mereka telah menjadi pion dalam permainan absurd seorang remaja yang bosan.
+
+Hari berikutnya, pipa-pipa PVC itu dibersihkan. Reginald menggunakan keahlian spreadsheetnya untuk menghitung biaya kerugian bersama, sementara Bartholomew menyumbangkan tenaga untuk mengangkut puing-puing. Mereka bahkan berbagi sekaleng biskuit (yang kalengnya penyok akibat uji coba Reginald). Jalan Ketenangan Semu kembali tenang, setidaknya sampai diskon besar berikutnya di toko Pak Bejo.
+
+---
+**Illustration:** "Two middle-aged suburban men, Reginald looking meticulous in slightly dusty clothes and Bartholomew looking flustered in sporty attire, standing amidst the comical wreckage of elaborate PVC pipe cannons in their adjacent front yards. One cannon has clearly exploded slightly (Reginald's, with maybe a faint puff of smoke), the other (Bartholomew's) is partially uprooted with a large potato rolling away from it. Between them sits a cardboard box overflowing with garden gnomes, topped with a handwritten note. A pink plastic flamingo stands nearby, looking smug. The style should be cartoonish and absurd, capturing the essence of petty suburban conflict escalated to ridiculous proportions."

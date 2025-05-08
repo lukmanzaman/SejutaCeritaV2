@@ -1,0 +1,58 @@
+# Ketika Alpukat Menantang Gravitasi Bongkahan Raksasa
+
+Di Kota Absurdium, sebuah metropolis yang dibangun di atas fondasi logika yang sedikit miring dan disemen dengan ketidakpedulian yang sopan terhadap hukum fisika, hiduplah seorang pria bernama Pak Broto Purbawijaya. Pak Broto adalah penganut teguh Diet Paleo Zaman Batu yang dimodifikasi secara pribadi. Modifikasinya sebagian besar melibatkan penambahan jumlah keluhan tentang betapa sulitnya menemukan biji chia organik yang benar-benar "beresonansi dengan frekuensi leluhur" di pasar swalayan modern. Ia percaya bahwa peradaban manusia mencapai puncaknya ketika sarapan terdiri dari akar-akaran mentah dan sesekali mamut panggang (jika sedang musim).
+
+Pak Broto memulai harinya bukan dengan kopi, melainkan dengan segelas besar jus seledri yang ia yakini dapat menyelaraskan cakra lambungnya dengan energi bumi purba. Ia tinggal di sebuah apartemen yang didesain menyerupai gua kelas atas, lengkap dengan lukisan dinding bergambar perburuan bison (dilukis oleh keponakannya yang berusia enam tahun) dan perabotan yang terbuat dari batu dan kayu mentah (dibeli dari toko perabotan Skandinavia dengan nama yang terdengar sangat primitif: 'Gruk'). Rutinitas paginya melibatkan meditasi menghadap replika tulang paha *Gigantopithecus* sambil menggumamkan afirmasi tentang superioritas lemak jenuh hewani. Ia juga selalu membawa sepotong camilan andalannya: Lempeng Lumut Purba, sebuah artefak keras berwarna hijau kusam yang diklaimnya ditemukan dalam lapisan amber berusia 40.000 tahun dan memiliki rasa "seperti kebijaksanaan tanah liat".
+
+## ## Munculnya Anomali Langit dan Kepanikan Selektif
+
+Suatu Selasa pagi, ketika Pak Broto sedang khusyuk mencoba berkomunikasi telepatik dengan brokoli rebusnya, siaran berita lokal menyela program memasak favoritnya ("Masak Liar Bersama Chef Grong"). Penyiar berita, seorang wanita bernama Wulan Wajahdatar yang terkenal karena ekspresinya yang tidak pernah berubah bahkan saat melaporkan invasi ubur-ubur darat tahun lalu, mengumumkan penemuan sebuah objek astronomi baru.
+
+"Pemirsa sekalian," kata Wulan dengan nada monoton yang sama seperti saat mengumumkan diskon sabun cuci, "Observatorium Puncak Ngawang baru saja mendeteksi kehadiran sebuah... bongkahan. Bongkahan kosmik. Ukurannya, menurut Profesor Linglung yang kepalanya baru saja terbentur teleskop, adalah 'kolosal'. Mungkin supermasif. Ia sedang bergerak mendekati sistem tata surya kita, atau mungkin hanya mampir untuk bertanya arah. Kami menamakannya Bongkahan Kosmik Kolosal, atau BKK, karena kami kehabisan ide nama yang keren."
+
+Di seluruh Kota Absurdium, terjadi kepanikan. Namun, ini adalah kepanikan gaya Absurdium: selektif dan agak aneh. Beberapa warga panik karena khawatir harga properti akan jatuh jika bongkahan itu memutuskan untuk parkir permanen di orbit Bumi. Yang lain cemas kalau sinyal televisi kabel mereka akan terganggu. Sekelompok seniman avant-garde malah bersemangat, berharap BKK akan memancarkan "radiasi inspirasi" yang bisa membantu mereka menyelesaikan instalasi seni berbahan dasar tutup botol bekas.
+
+Pak Broto, bagaimanapun, memiliki kekhawatiran yang berbeda. "Kolosal? Supermasif?" gumamnya sambil mengernyitkan dahi, jus seledrinya setengah diminum. "Apakah itu... paleo? Apakah leluhur kita pernah berurusan dengan bongkahan kosmik? Ini tidak ada di buku panduan diet!" Ia segera membuka laptopnya (yang ironisnya sangat modern) dan mulai mencari "reaksi silang antara diet paleolitik dan anomali gravitasi benda langit supermasif". Hasilnya nihil, kecuali sebuah forum diskusi daring di mana seseorang menyarankan untuk melempar tombak ke arah bongkahan tersebut sebagai "solusi primal". Pak Broto mencatat ide itu, meskipun ia ragu bisa menemukan tombak berkualitas baik di Kota Absurdium.
+
+## ## Gravitasi yang Aneh dan Supremasi Makanan Purba
+
+Beberapa hari kemudian, efek pertama BKK mulai terasa di Kota Absurdium. Bukan gempa bumi dahsyat atau hujan meteor, melainkan serangkaian kejadian ganjil yang tampaknya sangat pilih-pilih. Di sebuah kafe, semua donat berlapis gula tiba-tiba melayang ke langit-langit, menempel di sana seperti dekorasi yang mengerikan. Di supermarket, lorong mi instan mengalami kondisi nol gravitasi lokal; bungkus-bungkus mi melayang-layang seperti ikan berwarna-warni di akuarium udara. Soda kalengan di mesin penjual otomatis mulai berputar tak terkendali sebelum meledak dengan desisan menyedihkan, menyemburkan cairan manis ke mana-mana.
+
+Namun, yang paling aneh adalah apa yang *tidak* terpengaruh. Di tengah kekacauan itu, sekeranjang apel organik tetap tenang di tempatnya. Steak T-bone di piring seorang pengunjung restoran tetap menempel patuh pada hukum Newton. Dan yang terpenting bagi Pak Broto, persediaan kacang almond mentah, daging kering tanpa pengawet, dan sayuran organiknya sama sekali tidak terpengaruh. Alpukat di mangkuk saladnya tetap padat dan membumi, menolak ikut serta dalam tarian antigravitasi yang melanda makanan olahan di sekitarnya.
+
+Pak Broto mengamati fenomena ini dengan campuran antara kengerian dan kepuasan yang nyaris sombong. "Sudah kuduga!" serunya kepada siapa saja yang mau mendengarkan (yaitu, kucing tetangga yang kebetulan lewat). "Ini bukti! Alam semesta sendiri menolak makanan olahan modern! BKK ini... ia punya selera paleo! Gravitasinya hanya menarik atau menolak sampah industri pangan!"
+
+Teorinya yang absurd dengan cepat menyebar. Orang-orang mulai memperhatikan pola tersebut. Roti tawar terbang, ubi jalar tetap di tanah. Keripik kentang melayang, singkong rebus tidak bergerak. Segera, Pak Broto mendapati dirinya menjadi semacam selebritas lokal. Orang-orang mendatanginya, bukan untuk meminta perlindungan dari BKK, tetapi untuk meminta saran diet.
+
+"Pak Broto," tanya seorang wanita sambil memegangi tas berisi roti gandum utuh yang terus berusaha melayang, "Apakah roti gandum ini cukup purba? Atau saya harus beralih ke akar talas?"
+
+"Pak Broto," sela seorang pria gemuk yang baru saja menyaksikan sekaleng minuman energi favoritnya menabrak jendela, "Apakah daging asap pabrikan itu paleo? Atau saya harus mulai berburu tupai di taman kota?"
+
+Pak Broto, meskipun sedikit kesal karena rutinitasnya terganggu, merasa terpanggil. Ia berdiri di balkon apartemen guanya, memegang seledri seperti tongkat komando. "Dengarkan!" serunya kepada kerumunan kecil di bawah. "Kembali ke akar! Makan apa yang dimakan Grug si Manusia Gua! Tinggalkan sereal sarapanmu! Jauhi minuman bersoda! Peluklah kekuatan lemak hewani dan serat tumbuhan alami! Hanya dengan begitu kita bisa menghadapi... preferensi gravitasi BKK ini!"
+
+## ## Konsultasi Kosmik dan Lempeng Lumut Ajaib
+
+Kota Absurdium dengan cepat berubah. Restoran cepat saji tutup karena burger mereka menolak untuk tetap berada di dalam roti. Kafe-kafe mulai menawarkan "Kopi Batu" (kopi hitam tanpa gula, disajikan dalam cangkir batu) dan "Smoothie Zaman Es" (campuran buah beri liar dan santan). Pasar tradisional yang menjual sayuran akar dan daging segar mengalami lonjakan pengunjung. Pak Broto menjadi konsultan diet tidak resmi kota itu, memberikan ceramah tentang "Bahaya Gluten dalam Menghadapi Anomali Spasial" dan "Mengoptimalkan Asupan Omega-3 untuk Stabilitas Gravitasi Pribadi".
+
+Namun, Pak Broto merasa ini tidak cukup. BKK masih di luar sana, sebuah entitas kolosal yang tampaknya memiliki standar diet yang sangat ketat. "Kita harus berkomunikasi dengannya," kata Pak Broto pada suatu malam, sambil mengunyah Lempeng Lumut Purba kesayangannya. "Mungkin ia hanya kesepian. Mungkin ia hanya ingin berbagi resep sup tulang kosmik."
+
+Ide ini disambut dengan berbagai tingkat skeptisisme. Profesor Linglung, yang kepalanya sudah sembuh tapi ingatannya masih sedikit kacau, menyarankan untuk mengirimkan sinyal radio berisi daftar lengkap indeks glikemik makanan. Wulan Wajahdatar melaporkan ide Pak Broto dengan nada datarnya yang khas, menambahkan bahwa "jika BKK merespons, kami akan segera mengabari Anda setelah jeda iklan deterjen."
+
+Pak Broto tidak terpengaruh. Ia memutuskan untuk melakukan ritual komunikasi versinya sendiri. Ia naik ke atap gedung apartemennya, membawa persembahan: semangkuk besar guacamole organik, sepiring iga bakar madu (madu mentah, tentu saja), dan beberapa potong Lempeng Lumut Purba. Ia mengatur persembahan itu di atas tikar anyaman pandan, lalu mulai bermeditasi, mencoba memproyeksikan pikiran tentang manfaat alpukat dan bahaya sirup jagung fruktosa tinggi ke arah BKK.
+
+Saat itulah sesuatu yang aneh terjadi. Ketika Pak Broto mengangkat Lempeng Lumut Purba di tangannya, artefak hijau kusam itu mulai bergetar. Getarannya semakin kuat, dan lempengan itu mulai memancarkan cahaya hijau lembut, seperti kunang-kunang purba yang terbangun dari tidur panjang. Cahaya itu berdenyut seirama dengan gumaman meditasi Pak Broto.
+
+Di langit, BKK yang tampak seperti noda gelap raksasa, tampak sedikit bergeser. Fenomena gravitasi aneh di kota mulai mereda. Donat-donat jatuh dari langit-langit (mendarat dengan bunyi 'plop' yang tidak memuaskan), mi instan kembali ke raknya, dan soda kalengan berhenti meledak. Seolah-olah BKK telah menerima pesan – atau mungkin, lebih tepatnya, Lempeng Lumut Purba telah melakukan semacam jabat tangan kosmik berbasis lumut.
+
+## ## Kembali Normal (Versi Absurdium)
+
+Beberapa jam kemudian, Observatorium Puncak Ngawang mengumumkan bahwa BKK telah mengubah lintasannya dan sekarang bergerak menjauh dari sistem tata surya. Tidak ada penjelasan ilmiah yang memuaskan. Profesor Linglung bergumam sesuatu tentang "resonansi kuantum lumut" sebelum kembali menabrakkan kepalanya ke teleskop (kali ini karena terlalu bersemangat).
+
+Kehidupan di Kota Absurdium perlahan kembali normal – atau setidaknya, senormal mungkin bagi Kota Absurdium. Makanan olahan kembali mematuhi hukum gravitasi standar. Orang-orang perlahan mulai kembali ke kebiasaan makan lama mereka, meskipun beberapa restoran mempertahankan menu "Spesial BKK Paleo" mereka sebagai daya tarik wisata.
+
+Pak Broto Purbawijaya kembali ke rutinitas jus seledri dan meditasinya. Ia sedikit kecewa karena BKK pergi begitu saja tanpa bertukar resep, tetapi ia juga lega bisa kembali fokus pada pencarian biji chia yang beresonansi sempurna. Lempeng Lumut Purba miliknya kembali menjadi artefak hijau kusam yang tidak menarik, meskipun Pak Broto sekarang menyimpannya di kotak beludru khusus, berjaga-jaga jika ada bongkahan kosmik lain yang mampir dan kebetulan menyukai camilan berusia 40.000 tahun.
+
+Kepanikan telah berakhir, digantikan oleh jenis kebingungan ringan yang menjadi ciri khas Kota Absurdium. Warga kota sesekali menatap langit malam, bertanya-tanya tentang bongkahan raksasa yang ternyata sangat peduli dengan apa yang mereka makan. Dan di suatu tempat di kedalaman ruang angkasa, mungkin saja, Bongkahan Kosmik Kolosal itu sedang melanjutkan perjalanannya, merasa sedikit lebih baik setelah menikmati getaran energi dari sebuah lempeng lumut purba yang sangat memuaskan – camilan paleo terbaik di galaksi. Atau mungkin ia hanya bersendawa kosmik setelah mencerna energi guacamole dari jauh. Tak ada yang benar-benar tahu, dan di Kota Absurdium, itu tidak terlalu penting selama alpukat mereka tetap di piring.
+
+---
+**Illustration:** "A slightly panicked man in caveman-chic attire (Pak Broto) standing on a rooftop in a bizarre city (Kota Absurdium), holding up a glowing green, mossy cracker (Lempeng Lumut Purba) towards a giant, vague, dark blob in the sky (BKK). Around him in the city below, donuts are stuck to ceilings, instant noodles float gently in a supermarket aisle, and a can of soda is exploding mid-air, all depicted with a casual, matter-of-fact absurdity."

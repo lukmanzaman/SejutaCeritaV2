@@ -1,0 +1,44 @@
+# Baterai Cadangan Berbahan Bakar Kue Lapis
+
+### Perangkat yang Terlalu Manis Untuk Jadi Kenyataan
+
+Barnaby Klump adalah pria yang hidupnya, seperti kebanyakan dari kita di era digital ini, berputar di sekitar persegi panjang kecil bercahaya yang kita sebut ponsel. Namun, tidak seperti kebanyakan dari kita, ketakutan Barnaby akan baterai ponsel yang habis mendekati tingkat fobia klinis. Ia pernah dilaporkan mengalami serangan panik ringan saat indikator baterainya turun menjadi 19%. Oleh karena itu, penemuan terbarunya, sebuah powerbank bernama 'Energia Dulce 5000', dianggapnya sebagai anugerah dari surga teknologi. Atau setidaknya, dari toko elektronik diskon di pinggir jalan tol.
+
+Powerbank ini agak aneh. Bentuknya seperti batu bata kecil yang gemuk, berwarna ungu lavender yang mencolok, dan memiliki bau samar seperti vanili. Buku manualnya, yang dicetak dalam huruf mikroskopis di atas kertas yang terasa seperti tisu basah yang sudah dikeringkan, sebagian besar berisi peringatan hukum dalam dua belas bahasa (termasuk beberapa yang tampaknya dibuat-buat) dan diagram yang lebih mirip instruksi perakitan pesawat ruang angkasa daripada cara mengisi daya ponsel. Barnaby, seperti kebanyakan orang yang membeli gawai baru, mengabaikan manual tersebut setelah memastikan di mana letak port USB. Toh, seberapa rumit sebuah powerbank? Anda mencolokkannya ke dinding, lalu mencolokkannya ke ponsel. Selesai. Setidaknya, begitulah teori umumnya. Teori, seperti yang sering terjadi, akan segera bertabrakan dengan kenyataan yang jauh lebih lengket.
+
+### Dilema Glikemik dan Penemuan Tak Sengaja
+
+Masalah dimulai pada suatu Selasa sore yang membosankan. Ponsel Barnaby menunjukkan angka 12% yang mengerikan tepat ketika ia sedang menunggu email konfirmasi penting tentang audit pajak klien terbesarnya, sebuah perusahaan yang bisnis utamanya adalah memproduksi penutup lubang got dengan desain artistik. Barnaby meraih Energia Dulce 5000 kesayangannya, mencolokkannya, dan... tidak terjadi apa-apa. Lampu indikator powerbank berkedip-kedip lemah dengan warna merah muda pucat, mengeluarkan bunyi 'bip' lirih yang terdengar sangat kecewa.
+
+Panik mulai merayapi tulang punggung Barnaby seperti pasukan semut yang terlatih. Ia mengguncang powerbank itu (tindakan standar pertama dalam pemecahan masalah teknologi tingkat lanjut), meniup port USB-nya (tindakan kedua), dan bahkan membisikkan kata-kata penyemangat (tindakan yang menunjukkan keputusasaan tingkat tinggi). Tidak berhasil. Dengan gemetar, ia mengambil manual yang sudah lecek itu. Setelah lima belas menit menyipitkan mata dan menggunakan kaca pembesar darurat (bagian bawah gelas air minumnya), ia menemukan satu baris kalimat yang relevan di antara peringatan tentang tidak menggunakan perangkat di dekat lubang hitam mini atau selama invasi alien: "Membutuhkan katalis glikemik tinggi untuk inisiasi siklus pengisian ulang."
+
+"Katalis glikemik tinggi?" gumam Barnaby. Kedengarannya seperti sesuatu yang akan Anda temukan di laboratorium kimia, bukan di laci mejanya yang berisi klip kertas, karet gelang, dan fosil biskuit dari zaman entah kapan. Ia mencoba meneteskan sisa kopi manis paginya ke port misterius di samping perangkat itu (port yang tidak dijelaskan sama sekali dalam diagram). Tidak ada hasil. Ia mencoba remah-remah donat gula dari sarapannya. Tetap tidak ada.
+
+Dalam keputusasaan total, ia teringat pada sepotong kue lapis legit yang dibelinya pagi itu dari toko kue kecil milik Nyonya Agnes Periwinkle di ujung jalan. Nyonya Periwinkle adalah seorang wanita tua yang ramah dengan obsesi pada renda dan resep kuno. Kue lapisnya legendaris – manis, padat, dan secara misterius membuat ketagihan. Saat Barnaby meraih potongan terakhir kue itu, beberapa remah yang kaya mentega dan gula jatuh tepat ke port aneh di Energia Dulce 5000.
+
+Seketika, powerbank itu berdengung hidup. Lampu indikator berubah menjadi hijau cemerlang, dan ponsel Barnaby mulai mengisi daya dengan kecepatan yang mengkhawatirkan. Di layar ponselnya, ikon baterai melonjak dari 12% menjadi 85% dalam waktu kurang dari tiga puluh detik. Barnaby menatap tak percaya. Rupanya, katalis glikemik tinggi yang dimaksud manual itu bukanlah senyawa kimia eksotis, melainkan, secara spesifik, kue lapis legit buatan Nyonya Periwinkle.
+
+### Konspirasi Karbohidrat dan Persaingan Kantor
+
+Penemuan ini membawa serangkaian masalah baru. Barnaby sekarang harus memastikan pasokan kue lapis legit Nyonya Periwinkle yang konstan untuk menjaga powerbank-nya tetap berfungsi. Ini berarti kunjungan harian ke toko kue kecil itu, yang mulai menarik perhatian Mortimer Snide, akuntan rival Barnaby di meja seberang. Snide adalah tipe pria yang menganggap senyum sebagai pemborosan otot wajah dan mencurigai semua orang melakukan sesuatu yang licik.
+
+"Setiap hari kue lapis, Klump?" tanya Snide suatu pagi, matanya menyipit curiga saat Barnaby dengan hati-hati memasukkan remah kue ke powerbank ungunya di bawah meja. "Merencanakan pengambilalihan perusahaan dengan senjata berbasis gula, eh?"
+
+Barnaby hanya bisa tergagap. Bagaimana menjelaskan bahwa perangkat elektroniknya memiliki kecanduan makanan manis yang sangat spesifik? Snide, tentu saja, tidak percaya. Ia yakin Barnaby sedang menyembunyikan semacam kode rahasia dalam lapisan-lapisan kue itu, mungkin informasi keuangan rahasia yang diselundupkan keluar kantor. Teori Snide semakin liar setiap harinya, berpuncak pada keyakinan bahwa Barnaby adalah agen tidur untuk sindikat pembuat kue internasional yang bertujuan menguasai dunia melalui diabetes massal. Ini, tentu saja, adalah omong kosong, tetapi Snide mulai melakukan tindakan sabotase kecil, seperti menyembunyikan kotak kue Barnaby atau menggantinya dengan biskuit gandum tawar yang hambar (yang sama sekali tidak berguna untuk Energia Dulce 5000).
+
+### Krisis Kue dan Solusi Tak Terduga
+
+Puncaknya terjadi pada hari presentasi besar Barnaby kepada dewan direksi perusahaan penutup lubang got artistik. Ponselnya, yang berisi slide presentasi dan catatan penting, berada di angka 5% yang berbahaya. Energia Dulce 5000 berkedip merah muda lagi, menuntut dosis kue lapisnya. Namun, kotak kue Barnaby kosong – korban sabotase terbaru Snide.
+
+Dengan panik, Barnaby berlari ke toko Nyonya Periwinkle, hanya untuk menemukan bencana lain. Nyonya Periwinkle, dalam upaya mengikuti tren kesehatan modern yang membingungkan, sedang bereksperimen dengan resep "Kue Lapis Legit Rendah Gula, Tinggi Serat". "Rasanya... menarik, Nak," katanya riang, menawarkan sepotong kue berwarna pucat yang tampak mencurigakan.
+
+Barnaby hampir menangis. Kue rendah gula tidak akan pernah bisa menyalakan powerbank-nya. Saat itulah matanya tertuju pada toples besar berisi dodol durian di sudut konter – sebuah produk sampingan dari eksperimen Nyonya Periwinkle yang lain. Dodol itu tampak padat, lengket, dan sangat, sangat manis. Dalam keputusasaan murni, Barnaby membeli sebungkus besar.
+
+Kembali ke kantor, dengan waktu presentasi tinggal beberapa menit lagi, Barnaby menjejalkan segumpal dodol durian ke port Energia Dulce 5000. Reaksinya seketika dan dramatis. Powerbank itu tidak hanya menyala hijau; ia bersinar dengan intensitas lampu sorot stadion. Ponsel Barnaby tidak hanya terisi; ia terisi *berlebihan*. Layarnya berkedip liar, menampilkan serangkaian gambar acak – diagram keuangan yang rumit, resep kue lapis Nyonya Periwinkle, dan, entah mengapa, video anak kucing bermain piano yang tampak seperti hologram melayang di atas perangkat. Ponsel itu mencapai 100% dalam lima detik, lalu 150%, lalu menampilkan simbol tak terhingga (∞) di sebelah ikon baterai.
+
+Barnaby berhasil melakukan presentasinya, meskipun sedikit terganggu oleh hologram anak kucing yang sesekali muncul dari sakunya. Snide, yang melihat ledakan energi aneh dari meja Barnaby, hanya bisa bergumam tentang "teknologi kue hitam" dan mundur ke kubikelnya, kalah.
+
+Sejak hari itu, Barnaby belajar untuk selalu membawa persediaan darurat dodol durian, selain kue lapis legit regulernya. Energia Dulce 5000 terus berfungsi dengan baik, meskipun kadang-kadang masih menampilkan hologram acak saat diisi dengan dodol. Nyonya Periwinkle tidak pernah tahu bahwa kue-kue sederhana buatannya adalah kunci untuk menjaga satu akuntan yang cemas tetap terhubung dengan dunia digital. Dan Barnaby? Ia hanya berharap tidak ada yang bertanya mengapa powerbank-nya selalu berbau seperti campuran vanili dan durian.
+
+---
+**Illustration:** "A frantic accountant in a drab office cubicle desperately stuffing a sticky piece of Indonesian dodol durian into a chunky, lavender-colored power bank that is glowing intensely green and projecting a faint, slightly confused-looking holographic kitten playing a miniature piano above it. Empty layer cake wrappers litter the desk."

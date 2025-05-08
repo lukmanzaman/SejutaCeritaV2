@@ -1,0 +1,60 @@
+# Kepanikan Besar di Departemen Sanitasi Terpadu
+
+## Bab Satu: Di Mana Semuanya Dimulai (Seperti Biasanya, di Tempat yang Paling Tidak Diharapkan)
+
+Kota Megapolitan Keringat Indah bukanlah tempat yang terkenal karena keindahan alamnya, arsitekturnya yang memukau, atau bahkan kulinernya yang menggugah selera. Tidak, kota ini terkenal karena satu hal, dan satu hal saja: obsesinya yang nyaris patologis terhadap higienitas. Spanduk-spanduk bertuliskan "Bersih Pangkal Bahagia!" atau "Satu Kuman Terinjak, Seribu Bencana Terhindar!" menghiasi setiap sudut jalan, seolah-olah bakteri adalah ancaman eksistensial yang setara dengan invasi alien bersenjatakan penyedot debu raksasa.
+
+Pusat dari obsesi ini adalah Departemen Sanitasi Terpadu (DST), sebuah bangunan monolitik berwarna putih steril yang lebih mirip rumah sakit jiwa daripada kantor pemerintahan. Di sinilah nasib kebersihan kota diputuskan dalam rapat-rapat panjang yang membahas topik-topik krusial seperti sudut kemiringan optimal tempat sampah agar tidak menampung air hujan lebih dari 0.02 mililiter, atau standar jumlah helai bulu pada sapu ijuk petugas kebersihan jalan (minimal 1,742 helai, tidak boleh kurang).
+
+Di tengah hiruk-pikuk birokrasi steril ini, hiduplah (atau lebih tepatnya, bekerja) Barnaby Kertas. Barnaby bukanlah siapa-siapa. Dia adalah pegawai tingkat staf paling junior di Sub-Divisi Logistik Kebutuhan Primer Toilet Eksekutif. Tugasnya terdengar sepele, namun di DST, tidak ada yang sepele jika menyangkut higienitas. Barnaby bertanggung jawab memastikan pasokan tisu toilet merek "Sutra Lembut Anti-Gesek 3 Lapis" selalu tersedia di setiap bilik toilet di lantai khusus para petinggi DST.
+
+Tisu ini bukan sembarang tisu. Menurut memo internal DST No. 47B/SKH/III/2023, tisu Sutra Lembut Anti-Gesek 3 Lapis memiliki spesifikasi yang membuat kertas papirus kuno terlihat seperti amplas kasar. Tingkat kelembutannya diukur dalam skala "Sentuhan Awan", daya serapnya melampaui spons laut paling efisien, dan yang terpenting, ketiga lapisnya dirajut dengan teknologi "Interlock Tanpa Friksi" yang dipatenkan, menjamin pengalaman... yah, pengalaman yang sangat minim gesekan. Keberadaannya dianggap sebagai pilar fundamental moral dan produktivitas para eksekutif DST.
+
+## Bab Dua: Krisis Gulungan dan Terbentuknya Satgas Investigasi
+
+Suatu Selasa pagi yang cerah dan (tentu saja) higienis, Barnaby Kertas memulai rutinitasnya. Dengan membawa troli berisi perlengkapan sanitasi, dia menuju gudang penyimpanan Sub-Divisi Logistik Kebutuhan Primer Toilet Eksekutif. Namun, saat membuka pintu gudang khusus penyimpanan Sutra Lembut Anti-Gesek 3 Lapis, jantungnya serasa berhenti berdetak dan digantikan oleh batu kerikil dingin. Rak-rak yang seharusnya penuh dengan gulungan-gulungan putih lembut itu... kosong melompong. Tidak ada satu gulung pun tersisa. Bahkan debu pun tampak enggan hinggap di sana, mungkin karena takut dianggap tidak higienis.
+
+Kepanikan, seperti mikroba di tempat lembap, mulai menjalar di dalam diri Barnaby. Kehilangan satu atau dua gulung mungkin bisa dimaklumi, tapi seluruh stok? Ini bukan kelalaian, ini bencana! Dia segera berlari (dengan kecepatan yang masih mematuhi batas kecepatan koridor DST, yaitu 3 km/jam) menuju kantor atasannya, yang kemudian melaporkannya ke atasan yang lebih tinggi, yang kemudian mengadakan rapat darurat dengan atasan yang jauh lebih tinggi lagi.
+
+Dalam waktu kurang dari satu jam, berita hilangnya tisu keramat itu sampai ke telinga Dr. Higinus Sanitarian, M.Kes., Ph.D., Kepala Departemen Sanitasi Terpadu. Dr. Higinus adalah perwujudan obsesi higienitas kota itu sendiri. Ruang kerjanya dilapisi plastik bening, dia berjabat tangan menggunakan sarung tangan lateks rangkap dua, dan konon pernah memecat seorang staf hanya karena bersin dengan arah angin yang salah.
+
+Mendengar kabar ini, wajah Dr. Higinus yang biasanya seputih dinding DST berubah menjadi merah padam, lalu kembali putih pasi, lalu sedikit kehijauan – sebuah spektrum warna yang belum pernah tercatat dalam jurnal medis mana pun. "Sabotase!" desisnya, matanya menyipit berbahaya. "Ini serangan terencana terhadap fondasi sanitasi kota kita! Terhadap kenyamanan fundamental para pengambil keputusan!"
+
+Tanpa membuang waktu, Dr. Higinus membentuk Satuan Tugas Investigasi Krisis Tisu, atau disingkat SIKAT. Tim ini terdiri dari para kepala sub-divisi paling senior, seorang psikolog spesialis stres akibat kurangnya kelembutan, dan seorang ahli keamanan yang spesialisasinya adalah melacak sidik jari pada permukaan yang terlalu sering dibersihkan. Rapat perdana SIKAT berlangsung selama enam jam, menghasilkan tiga puluh halaman notulensi yang isinya sebagian besar adalah perdebatan sengit tentang potensi dampak psikologis penggunaan tisu dua lapis pada pengambilan keputusan strategis dan teori konspirasi liar yang melibatkan sindikat pemalsu tisu dari negara tetangga yang iri dengan standar higienitas Megapolitan Keringat Indah.
+
+## Bab Tiga: Investigasi Paralel dan Petunjuk yang Terabaikan
+
+Sementara SIKAT sibuk merumuskan diagram alir investigasi dan memesan kopi dekofeininasi steril, Barnaby Kertas merasa gelisah. Dia memang hanya pegawai rendahan, tapi dialah yang terakhir melihat stok tisu itu utuh. Dia merasa bertanggung jawab, meskipun dia yakin tidak melakukan kesalahan apa pun selain mungkin lupa mengunci gudang dengan kombinasi tiga lapis yang baru diterapkan minggu lalu.
+
+Dia mencoba mengingat-ingat kejadian kemarin. Tidak ada yang aneh, kecuali... ya, kecuali kehadiran Pak Tikusno dari Divisi Pengendalian Hama Terpadu. Pak Tikusno adalah pria pendiam dengan kumis tebal yang tampak selalu membawa karung goni misterius. Kemarin sore, Barnaby melihat Pak Tikusno keluar dari area gudang sambil menyeret beberapa karung goni yang tampak menggembung aneh. Saat itu Barnaby hanya menganggap Pak Tikusno sedang sibuk dengan tugasnya membasmi hama, sesuatu yang di DST dianggap sebagai pekerjaan mulia namun sedikit menjijikkan.
+
+Barnaby mencoba menyampaikan informasi ini dalam salah satu sesi "pengumpulan intelijen" SIKAT. Namun, laporannya dianggap tidak relevan. "Tikus?" dengus salah satu anggota SIKAT, seorang wanita dengan rambut disanggul sangat kencang hingga dahinya berkerut permanen. "Apa hubungannya tikus dengan hilangnya tisu toilet kualitas premium, Kertas? Fokus pada ancaman nyata, jangan buang waktu kami dengan hewan pengerat!" Barnaby hanya bisa menunduk, merasa sekecil partikel debu di bawah mikroskop elektron Dr. Higinus.
+
+Sementara itu, kepanikan mulai menyebar di luar gedung DST. Entah bagaimana, berita tentang "Krisis Tisu Eksekutif" bocor ke media lokal. Tabloid "Suara Selokan" memuat berita utama sensasional: "Petinggi DST Terancam Iritasi! Produktivitas Kota di Ujung Tanduk!". Stasiun TV lokal menayangkan wawancara dengan "pakar higienitas" (yang ternyata adalah penjual sabun antiseptik) yang meramalkan penurunan moral besar-besaran jika krisis ini tidak segera diatasi. Muncul gerakan-gerakan aneh di media sosial dengan tagar #KamiButuhSutraLembut dan #SaveOurBottoms.
+
+## Bab Empat: Penemuan di Sarang Hama dan Kebenaran yang Menggelikan
+
+Malam harinya, Barnaby tidak bisa tidur. Bayangan rak kosong dan wajah kecewa Dr. Higinus menghantuinya. Didorong oleh campuran rasa bersalah dan keputusasaan, dia memutuskan untuk melakukan sesuatu yang sangat berani (dan mungkin melanggar setidaknya tujuh belas peraturan DST): menyelinap ke kantor Divisi Pengendalian Hama Terpadu setelah jam kerja.
+
+Dengan hati-hati, Barnaby menyusuri koridor remang-remang DST yang terasa lebih menyeramkan tanpa dengungan AC sentral dan aroma disinfektan yang menyengat. Dia berhasil menemukan kantor Divisi Pengendalian Hama, sebuah ruangan yang kontras dengan bagian DST lainnya – sedikit berantakan, berbau kapur barus, dan dipenuhi perangkap tikus berbagai ukuran. Di sudut ruangan, dia melihat tumpukan karung goni yang sama seperti yang dibawa Pak Tikusno kemarin.
+
+Dengan tangan gemetar, Barnaby membuka salah satu karung. Dia mengharapkan menemukan gulungan-gulungan tisu Sutra Lembut yang dicuri. Tapi yang dia temukan bukanlah tisu jadi. Melainkan gumpalan-gumpalan serat putih halus yang terasa sangat familier di tangannya. Ini bukan tisu curian, ini... bahan bakunya!
+
+Tiba-tiba, sebuah memo yang pernah dia baca sekilas melintas di benaknya. Memo tentang komposisi rahasia tisu Sutra Lembut Anti-Gesek 3 Lapis. Selain serat selulosa pilihan, tisu itu mengandung ekstrak tanaman langka bernama *Felinis Mollissima*, atau yang secara awam dikenal sebagai "Lidah Kucing Halus". Tanaman ini tidak hanya memberikan kelembutan legendaris pada tisu, tapi juga – dan ini bagian yang tidak banyak diketahui – mengeluarkan feromon subtil yang memiliki efek menenangkan pada sistem saraf mamalia kecil.
+
+Dan saat itulah kepingan puzzle terakhir jatuh ke tempatnya. Baru-baru ini, kota digemparkan oleh munculnya spesies tikus got mutan baru yang kebal terhadap semua jenis pestisida konvensional. Divisi Pengendalian Hama sedang putus asa mencari umpan baru yang efektif. Tanpa disadari, ekstrak Lidah Kucing Halus dalam bahan baku tisu Sutra Lembut ternyata adalah umpan paling menarik bagi tikus-tikus mutan ini! Pak Tikusno tidak mencuri tisu; dia hanya mengambil "umpan eksperimental" paling efektif yang dia temukan di gudang sebelah, tanpa tahu bahwa itu adalah bahan baku untuk kenyamanan posterior para petinggi DST.
+
+## Bab Lima: Resolusi yang Kurang Higienis dan Pelajaran yang Mungkin Tidak Pernah Dipetik
+
+Penemuan Barnaby menyebabkan kegemparan yang lebih besar dari hilangnya tisu itu sendiri. Dr. Higinus Sanitarian harus menelan ludah (yang untungnya steril) dan mengakui bahwa krisis yang hampir melumpuhkan moral kota itu disebabkan oleh kombinasi birokrasi yang tidak komunikatif, tikus mutan, dan tanaman dengan efek samping aneh.
+
+Pak Tikusno, alih-alih dihukum, justru diberi penghargaan "Inovasi Pengendalian Hama Tak Terduga" karena secara tidak sengaja menemukan solusi untuk masalah tikus mutan. Barnaby Kertas, si pegawai rendahan, tiba-tiba menjadi pahlawan tanpa sengaja. Dia dipuji karena "keberanian investigatifnya" (padahal dia hanya menyelinap karena merasa bersalah) dan "pemikiran out-of-the-box" (padahal dia hanya menghubungkan titik-titik yang diabaikan orang lain).
+
+Tisu Sutra Lembut Anti-Gesek 3 Lapis ditarik sementara dari peredaran sampai ditemukan cara untuk menghilangkan efek penarik tikusnya (atau sampai tikus-tikus itu punah karena terlalu nyaman). Sebagai gantinya, DST menyediakan tisu merek "Kertas Amplas Grade Ringan – Ekonomis dan Efektif". Gelombang keluhan baru pun dimulai, namun kali ini lebih terfokus pada ketidaknyamanan fisik daripada krisis moral.
+
+Kota Megapolitan Keringat Indah perlahan kembali normal, meskipun sedikit terguncang oleh kesadaran bahwa fondasi higienitas dan ketertiban mereka ternyata begitu rapuh, bergantung pada selembar tisu toilet dan nafsu makan tikus mutan. Barnaby Kertas kembali ke tugasnya, kini dengan sedikit rasa hormat (dan sedikit kecurigaan) dari rekan-rekannya.
+
+Dan di suatu tempat di kedalaman sistem selokan kota, seekor tikus mutan mungkin sedang menikmati sisa-sisa serat Lidah Kucing Halus, merasa sangat tenang dan higienis, tidak menyadari kekacauan yang baru saja disebabkannya di dunia permukaan. Karena pada akhirnya, seperti yang sering terjadi di alam semesta yang absurd ini, garis antara sanitasi dan kekacauan, antara kenyamanan dan hama, ternyata setipis – yah, kau tahu – selembar tisu toilet tiga lapis.
+
+---
+**Illustration:** "A chaotic emergency meeting room in a hyper-sterile government building. Officials in hazmat-like suits panic around a large table displaying complex diagrams about toilet paper softness ratings. In the center, a single, forlorn roll of 'Kertas Amplas Grade Ringan' toilet paper sits under a spotlight, looking menacingly rough. A nervous, low-level employee (Barnaby) peeks in from the door, holding a burlap sack overflowing with fluffy white fibers and a very confused-looking rat."

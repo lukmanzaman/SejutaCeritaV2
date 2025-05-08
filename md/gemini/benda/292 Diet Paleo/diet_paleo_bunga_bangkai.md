@@ -1,0 +1,116 @@
+# Simfoni Bau Ketiak Zaman Batu
+
+Profesor Agni Pranoto, seorang tokoh yang—jujur saja—lebih mirip ilustrasi dari buku panduan bertahan hidup yang salah cetak daripada seorang akademisi, adalah penganut paling fanatik dari gaya hidup yang ia sebut sebagai "Kebenaran Primal". Ini pada dasarnya adalah diet paleo yang didorong ke tingkat ekstrem, di mana mengonsumsi apa pun yang tidak bisa diburu atau dikumpulkan oleh manusia purba hipotetis dengan tongkat runcing dan kemampuan sosial terbatas dianggap sebagai penghinaan terhadap leluhur. Keyakinannya begitu kuat hingga ia diketahui pernah mencoba berburu tupai di taman kota menggunakan bumerang buatan sendiri dari gagang sapu (hasilnya lebih banyak kerusakan pada jendela kantor walikota daripada perolehan protein). Namun, obsesi terbarunya bukanlah pada perburuan urban yang gagal, melainkan pada sesuatu yang jauh lebih aromatik, meski dalam artian yang sangat spesifik dan kurang menyenangkan: bunga bangkai. Bukan sembarang bunga bangkai, tapi spesimen langka di Kebun Raya Absurdistan yang dijuluki 'Rafflesia BauKetiak' oleh staf yang jelas memiliki selera humor unik atau indra penciuman yang sudah menyerah pada kehidupan. Profesor Agni percaya bahwa aroma khas bunga ini adalah kunci sonik, atau lebih tepatnya olfaktori, untuk membuka kebijaksanaan diet nenek moyang kita yang paling tersembunyi.
+
+## ## Kedatangan Kabar Mekar yang Menggelitik Hidung
+
+Kabar itu datang seperti bisikan angin pagi yang membawa aroma roti bakar sedikit gosong dari toko roti seberang jalan—tak terduga tapi segera menarik perhatian. Di Kebun Raya Absurdistan, sebuah institusi yang lebih terkenal karena koleksi kaktus berbentuk aneh dan labirin pagar hidup yang tampaknya sengaja dirancang untuk membuat pengunjung tersesat secara filosofis, spesimen *Amorphophallus titanum* mereka, si 'Rafflesia BauKetiak', menunjukkan tanda-tanda akan mekar. Ini adalah peristiwa langka, terjadi mungkin sekali dalam satu dekade atau lebih, tergantung pada mood bunga tersebut dan ketersediaan pupuk kompos yang difermentasi dengan resep rahasia Pak Bejo, sang kepala tukang kebun.
+
+Bagi kebanyakan orang di Kota Angin Puyuh, ini adalah berita menarik yang layak didiskusikan sambil menyeruput kopi pagi. Mungkin akan ada liputan di koran lokal, beberapa turis penasaran, dan peningkatan sementara dalam penjualan masker hidung di apotek terdekat. Tapi bagi Profesor Agni Pranoto, berita ini seperti panggilan suci. Ia membacanya di tabletnya sambil mengunyah akar talas mentah (bagian dari sarapan "Otentik Primal"-nya), dan matanya melebar dengan intensitas yang biasanya hanya terlihat pada predator puncak yang melihat mangsa empuk atau orang yang baru saja menyadari mereka meninggalkan setrika menyala di rumah.
+
+"Ini dia!" gumamnya pada dirinya sendiri, atau mungkin pada arwah leluhur pemburu-pengumpul yang ia bayangkan melayang-layang di sekitar apartemen minimalisnya yang penuh dengan replika tulang dan batu-batu sungai yang dipoles. "Frekuensi aromatik purba! Getaran olfaktori yang akan menyetel ulang mikrobioma usus kita ke setelan pabrik Zaman Batu!"
+
+Ia segera membatalkan semua jadwal konsultasi "Kembali ke Akar"-nya (yang ironisnya sering melibatkan klien mengeluh tentang sakit perut akibat makan terlalu banyak akar mentah) dan menyiapkan ekspedisi ke Kebun Raya Absurdistan. Perlengkapannya tidak biasa: bukan kamera atau buku catatan, melainkan serangkaian tabung reaksi steril, corong kaca mini, pompa udara portabel bertenaga baterai (yang ia modifikasi dari pompa akuarium), dan buku catatan bersampul kulit imitasi bertuliskan "Risalah Aroma Leluhur". Tujuannya: menangkap esensi murni dari bau 'Rafflesia BauKetiak' untuk penelitian lebih lanjut tentang... yah, dia belum sepenuhnya yakin, tapi dia yakin itu akan revolusioner. Mungkin melibatkan pembuatan parfum paleo atau suplemen diet berbasis bau.
+
+Perjalanan menuju Kebun Raya terasa seperti ziarah. Profesor Agni mengabaikan rute bus yang nyaman dan memilih berjalan kaki sejauh lima kilometer, mengklaim bahwa itu adalah cara untuk "menghubungkan kembali langkah kaki modern dengan jejak purba". Kenyataannya, ia hanya ingin menghemat ongkos dan membakar kalori dari ubi jalar rebus yang ia makan malam sebelumnya.
+
+## ## Pertemuan Pertama dengan Penjaga Bunga
+
+Kebun Raya Absurdistan dikelola oleh Ibu Ratmi Sekarwangi, seorang wanita paruh baya dengan kecintaan yang berlebihan pada motif bunga-bunga cerah pada blusnya dan aroma parfum melati yang begitu kuat hingga bisa membuat lebah paling tangguh pun pingsan. Dedikasinya pada kebun raya tidak diragukan, terutama pada koleksi anggrek langka dan, tentu saja, pada primadona bau mereka, 'Rafflesia BauKetiak'. Ia memandang bunga itu bukan hanya sebagai aset botani, tapi hampir seperti anak baptis raksasa yang rewel dan berbau tidak sedap.
+
+Ketika Profesor Agni muncul di depan gerbang rumah kaca utama, tempat 'Rafflesia BauKetiak' sedang bersiap untuk pertunjukan aromatiknya, Ibu Ratmi langsung merasakan firasat buruk. Firasatnya biasanya seakurat ramalan cuaca dari dukun lokal yang menggunakan interpretasi pola awan berbentuk binatang. Profesor Agni, dengan tatapan mata fanatiknya dan peralatan aneh yang tergantung di sabuknya seperti seorang pemburu hantu botani, jelas bukan pengunjung biasa yang datang untuk sekadar mengambil foto selfie.
+
+"Selamat pagi, Ibu," sapa Profesor Agni dengan nada yang terlalu bersemangat. "Saya Profesor Agni Pranoto, pakar gaya hidup primal. Saya di sini untuk... mengapresiasi... fenomena olfaktori yang akan segera terjadi."
+
+Ibu Ratmi menyipitkan matanya, aroma melatinya seolah membentuk perisai tak terlihat di sekelilingnya. "Mengapresiasi? Dengan tabung reaksi dan pompa akuarium, Profesor?" tanyanya datar, sambil menunjuk ke peralatan Profesor Agni.
+
+"Ah, ini," Profesor Agni tertawa canggung, mencoba menyembunyikan tabung-tabung itu di belakang punggungnya. "Ini hanya... alat bantu apresiasi. Untuk menangkap... nuansa... ya, nuansa aroma secara lebih mendalam. Murni untuk tujuan ilmiah dan penghormatan terhadap alam."
+
+Ibu Ratmi tidak tampak yakin. Ia sudah berurusan dengan berbagai macam pengunjung aneh selama bertahun-tahun, mulai dari kelompok yoga yang mencoba melakukan pose pohon terbalik di dekat kaktus saguaro hingga seniman performans yang ingin 'menyatu' dengan kompos. Tapi seorang 'pakar gaya hidup primal' yang ingin 'menangkap nuansa aroma' bunga bangkai berada di level keanehan yang baru.
+
+"Profesor," kata Ibu Ratmi dengan nada tegas namun sopan, "Anda boleh mengamati dari jarak yang aman seperti pengunjung lainnya. Tidak boleh ada pengambilan sampel apa pun, baik itu udara, tanah, lalat yang tertarik, atau imajinasi Anda sendiri. Bunga ini adalah spesimen berharga dan sensitif."
+
+Di dekat mereka, Pak Bejo, sang tukang kebun yang wajahnya menunjukkan ekspresi pasrah abadi setelah bertahun-tahun bekerja di bawah Ibu Ratmi dan merawat tanaman-tanaman eksentrik, sedang menyapu daun kering. Ia berhenti sejenak, melirik Profesor Agni dan peralatannya, lalu kembali menyapu dengan desahan pelan yang terdengar seperti "ya ampun, ada lagi".
+
+Pertemuan pertama ini berakhir dengan gencatan senjata yang tegang. Profesor Agni setuju untuk menjaga jarak, tetapi matanya terus menatap ke arah rumah kaca dengan intensitas seorang kolektor perangko langka yang melihat filateli impiannya. Ibu Ratmi, di sisi lain, membuat catatan mental untuk meningkatkan patroli keamanan di sekitar rumah kaca, mungkin melibatkan penggunaan selang air tekanan tinggi jika perlu. Dan Pak Bejo? Ia hanya berharap jam kerjanya segera berakhir agar bisa pulang dan menikmati secangkir teh hangat tanpa gangguan aroma melati atau ancaman bau bangkai.
+
+## ## Teori Aroma Primal dan Fermentasi Udara
+
+Hari-hari berikutnya, Profesor Agni menjadi pemandangan tetap di luar rumah kaca 'Rafflesia BauKetiak'. Ia akan duduk di bangku terdekat selama berjam-jam, seringkali dalam posisi lotus yang tampak tidak nyaman, sambil memegang buku catatannya dan sesekali mengendus udara dengan konsentrasi seorang pencicip anggur profesional yang mencoba mendeteksi nada kulit kuda nil dalam *vintage* langka. Para pengunjung lain menatapnya dengan campuran kebingungan dan sedikit ketakutan, terutama ketika ia mulai bergumam tentang "resonansi frekuensi usus purba" dan "jejak metana dari megafauna yang telah punah".
+
+Di dalam buku catatannya, teori Profesor Agni mulai terbentuk, sebuah bangunan argumen yang ditopang oleh lompatan logika akrobatik dan interpretasi data yang sangat selektif. Ia berhipotesis bahwa bau busuk menyengat yang dikeluarkan oleh *Amorphophallus titanum* bukanlah sekadar mekanisme untuk menarik serangga penyerbuk seperti lalat dan kumbang bangkai. Tidak, itu jauh lebih dalam dari itu.
+
+"Aroma ini," tulisnya dengan huruf kapital yang antusias, "adalah PETA JALAN GASTRO-EVOLUSIONER! Bau daging busuk ini tidak hanya menarik serangga; ia MEMICU ingatan seluler dalam DNA kita akan masa ketika makanan terbaik adalah makanan yang ditemukan, bukan diburu. Fermentasi! Pengawetan alami! Ini adalah pengingat akan diet oportunistik nenek moyang kita!"
+
+Ia mulai mengembangkan sub-teori. Mungkin manusia purba tidak hanya memakan daging segar, tetapi juga secara aktif mencari bangkai yang 'tepat' berdasarkan profil aromanya. Bau spesifik 'Rafflesia BauKetiak', menurutnya, meniru aroma optimal dari bangkai mammoth yang telah difermentasi secara alami di bawah sinar matahari Pleistosen selama tepat 72 jam—kondisi puncak untuk penyerapan nutrisi primal, setidaknya dalam imajinasinya.
+
+Lebih jauh lagi, ia berspekulasi bahwa serangga yang tertarik pada bunga itu sendiri adalah bagian dari diet paleo yang terlupakan. "Lihat kumbang-kumbang itu!" serunya pada suatu sore kepada Pak Bejo yang kebetulan lewat sambil membawa sekop. "Mereka bukan sekadar penyerbuk, Pak! Mereka adalah *amuse-bouche* Zaman Batu! Renyah, kaya protein, dan sudah dibumbui secara alami oleh aura bunga!"
+
+Pak Bejo hanya mengangguk pelan, menggumamkan sesuatu tentang perlu menyemprot pestisida organik, dan mempercepat langkahnya.
+
+Obsesi Profesor Agni mencapai puncaknya ketika ia memutuskan bahwa sekadar mengendus dari jauh tidaklah cukup. Ia perlu *merasakan* esensi aroma itu dalam skala yang lebih personal. Karena dilarang mengambil sampel udara langsung dari rumah kaca oleh Ibu Ratmi yang waspada (yang sekarang sering berpatroli dengan membawa semprotan berisi air mawar sebagai 'penangkal getaran negatif'), Profesor Agni memulai eksperimen yang lebih... kreatif.
+
+Ia mulai mencoba "memfermentasi" udara di sekitar rumah kaca. Dengan menggunakan pompa akuarium modifikasinya dan serangkaian tabung yang terhubung ke botol kaca besar berisi irisan daging sapi organik (yang ia klaim berasal dari sapi yang dibesarkan dengan diet rumput liar Zaman Batu), ia mencoba mengalirkan udara sekitar ke dalam botol, berharap menangkap molekul bau bunga bangkai yang melayang bebas dan menggunakannya untuk 'mengawetkan' daging tersebut secara primal. Hasilnya adalah gumpalan daging berwarna kehijauan yang mengeluarkan bau tak terlukiskan, campuran antara kaus kaki basah, keju busuk, dan sedikit keputusasaan eks... eh, keputusasaan mendalam. Ia menyebutnya "Tartar Udara Primal". Pengikut setianya, beberapa individu kurus pucat yang tampak selalu lapar, menolak dengan sopan ketika ditawari untuk mencicipi.
+
+"Anda belum siap," kata Profesor Agni dengan nada sedikit kecewa pada mereka. "Palatum Anda masih tercemar oleh racun Neolitikum seperti roti gandum dan keju olahan." Ia kemudian mencoba sedikit tartar itu sendiri, wajahnya berubah menjadi topeng penderitaan sesaat sebelum ia memaksakan senyum dan menyatakan, "Rasa... otentik. Sangat... bersahaja." Ia menghabiskan sisa sore itu di toilet terdekat.
+
+## ## Malam Puncak Aroma dan Keju Basi
+
+Akhirnya, hari yang ditunggu-tunggu tiba. Kuncup raksasa 'Rafflesia BauKetiak', yang selama beberapa minggu terakhir tampak seperti kubis alien berukuran super yang sedang merenungkan makna kehidupan, mulai merekah. Prosesnya lambat pada awalnya, kemudian semakin cepat, seolah-olah bunga itu tiba-tiba teringat ada janji penting yang harus ditepati. Menjelang sore, kelopak bunga berwarna merah marun keunguan yang megah telah terbuka sepenuhnya, memperlihatkan tongkol kuning pucat di tengahnya. Dan kemudian, datanglah aromanya.
+
+Deskripsi standar tentang bau bunga bangkai—seperti daging busuk, ikan busuk, atau kaus kaki yang belum dicuci selama sebulan—ternyata terlalu sederhana untuk 'Rafflesia BauKetiak'. Aromanya lebih kompleks, lebih *berlapis*. Ada nada dasar daging busuk yang tak terbantahkan, tentu saja. Tapi di atasnya, tercium juga aroma samar durian yang terlalu matang, sedikit bau ban terbakar, sentuhan amonia yang tajam seperti dari kandang hamster yang terlupakan, dan—yang paling aneh—sedikit aroma manis yang mengingatkan pada permen karet rasa buah yang sudah lama dikunyah dan dibuang di trotoar panas. Itu adalah sebuah simfoni olfaktori yang mengerikan sekaligus memukau.
+
+Bagi Profesor Agni, ini adalah momen pencerahan. "Ini dia! Kompleksitasnya! Ini bukan sekadar bau busuk, ini adalah narasi kimiawi evolusi!" serunya, matanya berbinar liar saat ia mengendus udara dari balik pagar pembatas yang sekarang dijaga lebih ketat. Ia mencatat dengan panik di buku catatannya: "Nota durian = fermentasi buah purba? Ban terbakar = jejak api pertama? Amonia = produk sampingan metabolisme protein tinggi? Permen karet = ??? Mungkin kontaminasi modern? Atau... aditif rasa rahasia leluhur?!"
+
+Namun, Ibu Ratmi punya masalah yang lebih mendesak. Bau itu, meskipun secara botani mengesankan, mulai menyebar ke seluruh Kebun Raya dan bahkan mencapai area piknik terdekat. Beberapa pengunjung mulai mengeluh, dan seekor angsa yang biasanya tenang tampak sangat terganggu dan mencoba menyerang patung perunggu pendiri kebun raya. Ibu Ratmi, selalu siap sedia, mengeluarkan senjata rahasianya: beberapa kaleng "Pengharum Ruangan Aroma Keju Basi".
+
+Ini adalah produk aneh yang ia beli dalam jumlah besar dari sebuah toko diskon karena kesalahan—ia mengira itu aroma "Keju Brie" yang lembut. Ternyata, "Keju Basi" adalah deskripsi yang sangat literal. Namun, Ibu Ratmi, dalam logika uniknya, berpikir bahwa dua bau yang sangat tidak enak mungkin akan saling meniadakan, atau setidaknya menciptakan kebingungan olfaktori yang cukup untuk mengalihkan perhatian dari bau bunga bangkai. Ia mulai menyemprotkan pengharum ruangan itu di sekitar area rumah kaca dengan semangat seorang pemadam kebakaran yang memerangi api tak terlihat.
+
+Efeknya tidak seperti yang diharapkan. Alih-alih menetralkan, aroma keju basi yang tajam dan asam itu tampaknya *berinteraksi* dengan bau bunga bangkai. Keduanya tidak saling menghilangkan, melainkan bergabung menjadi satu aroma super baru yang tak terlukiskan, sesuatu yang mungkin akan dihasilkan jika seekor sigung mandi susu basi di dalam tempat sampah penuh popok bayi bekas dan kemudian berguling-guling di atas tumpukan keju Limburger.
+
+Pak Bejo, yang sedang mencoba memperbaiki sistem irigasi di dekatnya, hanya bisa menggelengkan kepala dan memakai dua lapis masker. "Saya benar-benar butuh kenaikan gaji," gumamnya.
+
+Di tengah kekacauan aromatik ini, Profesor Agni melihat peluangnya. Dengan perhatian Ibu Ratmi terbagi antara bunga bangkai dan perang salib keju basinya, dan Pak Bejo sibuk dengan pipa air, ia memutuskan inilah saatnya untuk "komuni" terakhir dengan sumber kebijaksanaan primalnya. Menunggu hingga penjaga keamanan lengah (terganggu oleh argumen sengit antara dua pengunjung tentang apakah bau itu lebih mirip kaus kaki atau ikan paus terdampar), Profesor Agni menyelinap melewati pagar pembatas.
+
+## ## Penyelinapan Primal dan Konfrontasi Keju
+
+Di bawah cahaya bulan sabit yang mengintip malu-malu dari balik awan tipis, Profesor Agni merayap menuju rumah kaca 'Rafflesia BauKetiak'. Ia bergerak dengan kelincahan yang mengejutkan untuk seseorang yang dietnya sebagian besar terdiri dari akar mentah dan udara yang difermentasi secara meragukan. Tujuannya: mencapai salah satu jendela ventilasi rendah dan menghirup langsung 'napas suci' bunga itu.
+
+"Hanya satu hirupan dalam," bisiknya pada dirinya sendiri, jantungnya berdebar kencang karena adrenalin dan antisipasi pencerahan paleo. "Satu hirupan untuk menyelaraskan mitokondriaku dengan frekuensi Zaman Batu..."
+
+Ia berhasil mencapai dinding rumah kaca tanpa terdeteksi. Udara di sini begitu pekat dengan campuran bau bunga bangkai dan keju basi hingga terasa hampir padat. Profesor Agni, bukannya merasa jijik, malah merasa berada di ambang penemuan besar. Ia mengeluarkan pompa akuarium modifikasinya lagi, kali ini dengan selang yang lebih panjang, berniat untuk 'menuai' sampel udara paling murni langsung dari sumbernya.
+
+Namun, nasib punya selera humor yang sama absurdnya dengan pengharum ruangan Ibu Ratmi. Saat Profesor Agni mencoba memasukkan ujung selang ke celah ventilasi, ia tidak sengaja menyenggol tumpukan kaleng kosong pengharum ruangan Aroma Keju Basi yang ditinggalkan Ibu Ratmi. Kaleng-kaleng itu berjatuhan dengan bunyi gemerincing yang cukup keras untuk membangunkan mumi yang sedang tidur nyenyak.
+
+"SIAPA DI SANA?!" Suara Ibu Ratmi menggema, lebih tajam dari aroma amonia bunga bangkai. Ia muncul dari balik semak hias, matanya menyala-nyala seperti bara api, dan di tangannya tergenggam satu kaleng penuh pengharum ruangan Aroma Keju Basi, siap digunakan sebagai senjata pertahanan diri.
+
+Di belakangnya, Pak Bejo muncul dengan membawa... sekop. Bukan untuk menyerang, tapi lebih karena ia selalu membawa sekop kemana-mana, seolah itu adalah perpanjangan alami dari lengannya.
+
+Profesor Agni membeku, tertangkap basah dengan selang di tangan dan ekspresi campuran antara ketakutan dan kekecewaan spiritual. "Ibu Ratmi! Pak Bejo! Saya... saya hanya... mengagumi... dari dekat?" dalihnya lemah.
+
+"Mengagumi dengan pompa akuarium di tengah malam, Profesor?" balas Ibu Ratmi sinis. "Saya sudah cukup dengan teori primal Anda dan obsesi bau Anda! Ini kebun raya, bukan laboratorium fermentasi pribadi Anda!"
+
+Saat itulah sesuatu yang benar-benar aneh terjadi. Mungkin karena konsentrasi tinggi dari kedua aroma yang bersaing, atau mungkin hanya kebetulan kosmik yang konyol, tapi getaran dari kaleng yang jatuh dan teriakan Ibu Ratmi tampaknya mengganggu sesuatu. Bukan bunga bangkai, tapi sesuatu yang lain.
+
+Dari sudut gelap taman, muncul segerombolan makhluk kecil berkilauan. Mereka bukan lalat atau kumbang bangkai. Mereka tampak seperti... kutu keju raksasa berwarna biru metalik. Mungkin spesies langka yang biasanya hidup di gua-gua terpencil dan hanya memakan jenis jamur keju tertentu, dan entah bagaimana tertarik oleh aroma pengharum ruangan Ibu Ratmi yang luar biasa kuat dan spesifik.
+
+Semua orang terdiam, menatap tak percaya pada invasi kutu keju biru yang tiba-tiba. Profesor Agni tampak bingung, mencoba mengkategorikan makhluk ini dalam kerangka paleo-nya ("Apakah ini... sumber protein krustasea darat purba?"). Ibu Ratmi menjerit kecil, lebih karena jijik daripada takut. Pak Bejo hanya menghela napas lagi, seolah berkata, "Tentu saja. Kutu keju biru. Kenapa tidak?"
+
+Kekacauan kutu keju memberikan Profesor Agni kesempatan untuk melarikan diri. Ia tidak mendapatkan sampel udaranya, tetapi ia membawa pulang sesuatu yang mungkin lebih berharga: inspirasi baru yang aneh.
+
+## ## Warisan Bau dan Risalah Baru
+
+Mekar 'Rafflesia BauKetiak' hanya berlangsung beberapa hari. Setelah pertunjukan puncaknya yang aromatik (dan sedikit diintervensi oleh keju basi dan kutu biru), bunga itu perlahan layu, meninggalkan bau yang jauh lebih lembut, seperti kenangan samar akan mimpi demam yang aneh. Kebun Raya Absurdistan kembali normal, atau senormal mungkin untuk tempat yang memiliki labirin filosofis dan sejarah invasi kutu keju.
+
+Ibu Ratmi Sekarwangi, setelah insiden malam itu, memasang sistem penyaringan udara tiga lapis di sekitar rumah kaca dan secara resmi melarang semua 'pakar gaya hidup primal' atau siapa pun yang membawa peralatan pengambilan sampel udara dari radius 50 meter. Ia juga, setelah banyak pertimbangan, memutuskan untuk membuang sisa stok pengharum ruangan Aroma Keju Basi, meskipun ia menyimpan satu kaleng sebagai kenang-kenangan atau mungkin sebagai senjata darurat di masa depan. Pak Bejo mendapatkan kenaikan gaji kecil dan bonus berupa teh melati kualitas premium, yang ia terima dengan anggukan penuh syukur. Kutu keju biru menghilang secepat mereka muncul, meninggalkan para ahli entomologi lokal dalam kebingungan total.
+
+Dan Profesor Agni Pranoto? Ia mungkin gagal mendapatkan sampel udara murni atau mencapai pencerahan paleo total melalui hidungnya, tetapi pengalaman itu tidak sia-sia. Ia kembali ke apartemennya, tidak lagi hanya terobsesi pada bau bangkai, tetapi pada interaksi kompleks antara berbagai aroma dan potensi mereka untuk membuka 'jalur nutrisi leluhur' yang baru.
+
+Ia menghabiskan beberapa bulan berikutnya menulis sebuah risalah baru, sebuah karya monumental (setidaknya dalam hal jumlah halaman dan penggunaan kata sifat yang berlebihan) berjudul: *"Aroma-PaleoLithic Gastronomy: Melampaui Bangkai Menuju Simfoni Keju Biru dan Kebijaksanaan Usus Purba"*. Buku itu menggabungkan teorinya tentang bau bunga bangkai dengan spekulasi liar tentang peran kutu keju dalam diet Zaman Es, potensi fermentasi udara sekitar sebagai teknik pengawetan, dan bahkan sebuah bab tentang bagaimana aroma parfum melati Ibu Ratmi mungkin secara tidak sengaja memblokir 'saluran penciuman primal'.
+
+Buku itu, tentu saja, tidak menjadi bestseller. Para kritikus menyebutnya "membingungkan", "tidak didukung bukti", dan "mungkin ditulis di bawah pengaruh gas rawa". Namun, bagi segelintir pengikut setianya, buku itu adalah kitab suci baru. Mereka sekarang terlihat berkeliaran di pasar loak, bukan mencari akar liar, tetapi mencari keju paling bau dan mencoba melakukan 'meditasi aroma' di dekat tempat sampah daur ulang.
+
+Profesor Agni sendiri sedikit melunakkan dietnya. Ia masih menghindari roti dan pasta, tetapi sesekali terlihat menikmati sepotong kecil keju Roquefort, sambil bergumam tentang "profil terpene yang menarik" dan "kemungkinan koneksi ke kutu biru leluhur". Ia tidak pernah kembali ke Kebun Raya Absurdistan, tetapi terkadang, ketika angin bertiup dari arah yang benar, ia mengklaim bisa mencium aroma samar 'Rafflesia BauKetiak' yang bercampur dengan kenangan jauh tentang keju basi, sebuah pengingat akan petualangan olfaktori terbesarnya. Dan di suatu tempat, Pak Bejo menyeruput tehnya, berharap tidak akan ada lagi bunga aneh atau profesor aneh yang mengganggu ketenangannya, setidaknya untuk sementara waktu.
+
+---
+**Illustration:** "A slightly manic professor (Profesor Agni) wearing a faux-leather vest is crouched near a giant, bizarrely colored corpse flower ('Rafflesia BauKetiak') inside a greenhouse at night. He's holding a modified aquarium pump with hoses leading towards the flower. In the background, a middle-aged woman (Ibu Ratmi) in a bright floral blouse looks horrified while holding a can labeled 'Pengharum Ruangan Aroma KEJU BASI' like a weapon. Tiny, metallic blue cheese mites are unexpectedly swarming around everyone's feet."

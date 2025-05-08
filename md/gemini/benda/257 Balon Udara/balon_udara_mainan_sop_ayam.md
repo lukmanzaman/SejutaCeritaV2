@@ -1,0 +1,44 @@
+# Sup Terbang Pengantar Ketenangan
+
+## Tentang Sup, Tetangga, dan Ketidaknyamanan Hari Selasa
+
+Di sudut jalan buntu yang ketenangannya hanya sesekali diganggu oleh suara mesin pemotong rumput yang terlalu bersemangat atau perdebatan sengit mengenai batas pagar tanaman, hiduplah seorang pria bernama Barnabas. Barnabas bukanlah pria biasa; dia adalah maestro sup ayam. Bukan sembarang sup ayam, perlu dicatat, melainkan *Sup Ayam Penyembuh Segala* versinya, sebuah ramuan legendaris yang dikabarkan dapat meredakan pilek, menenangkan jiwa yang gelisah, dan bahkan, menurut bisik-bisik tetangga yang paling mudah percaya, memperbaiki sinyal Wi-Fi yang lemah. Reputasinya dibangun di atas kaldu emas yang kaya dan potongan ayam yang begitu empuk sehingga praktis meleleh di lidah sebelum sempat diperkenalkan ke gigi geraham.
+
+Tetangganya, Pak Joko, sedang mengalami kondisi yang agak sulit dijelaskan. Bukan penyakit fisik, bukan pula kesedihan mendalam. Pak Joko menderita apa yang ia diagnosa sendiri sebagai "Sindrom Kerinduan Akut Terhadap Hari Selasa". Gejalanya termasuk pandangan kosong ke arah kalender, desahan panjang setiap kali melewati hari Senin, dan keinginan tak tertahankan untuk memakai kaus kaki belang-belang, sesuatu yang biasanya hanya ia lakukan pada hari Selasa. Dokter keluarganya menyarankan lebih banyak serat dan mungkin hobi baru, tetapi Barnabas tahu lebih baik. Hanya ada satu obat untuk kondisi serumit ini: Sup Ayam Penyembuh Segalanya.
+
+Namun, sebuah masalah fundamental muncul. Pada hari yang menentukan ini, Barnabas sendiri sedang dilanda kondisi langka yang hanya menyerangnya secara sporadis: *Kenopofobia Akut*. Ketakutan irasional terhadap gagang pintu. Setiap gagang pintu di rumahnya tampak mengancam, berkilauan dengan niat buruk yang tersembunyi. Keluar rumah untuk mengantarkan sup ke Pak Joko, yang rumahnya hanya berjarak tiga halaman rumput yang terawat baik, adalah hal yang mustahil.
+
+## Solusi Aeronautika Skala Rumahan
+
+Di sinilah Agnes masuk ke dalam cerita. Agnes adalah tipe tetangga yang koleksi barang anehnya membuat penjualan garasi di lingkungannya menjadi acara yang wajib ditonton. Salah satu harta karunnya adalah "Zephyr Cilik," sebuah balon udara mainan yang telah ia modifikasi secara ekstensif. Ukurannya sedikit terlalu besar untuk disebut mainan, namun jelas terlalu kecil dan terlalu ditenagai oleh kombinasi lilin ulang tahun dan kipas angin USB untuk dianggap sebagai alat transportasi yang serius. Agnes biasanya menggunakannya untuk misi-misi penting seperti mengambil layangan yang tersangkut di pohon mangga Pak Suryo atau, sesekali, mengirimkan pesan singkat yang digulung kepada kucing tetangga yang dianggapnya terlalu sombong.
+
+Barnabas, dalam keputusasaannya yang dibatasi oleh kenopofobia, melihat Zephyr Cilik bukan sebagai mainan, tetapi sebagai satu-satunya harapan. Setelah negosiasi singkat yang melibatkan janji pasokan sup ayam seumur hidup (sebuah istilah yang rinciannya tidak pernah benar-benar disepakati), Agnes setuju untuk melakukan misi pengiriman paling ambisius dalam sejarah Zephyr Cilik: mengangkut semangkuk sup panas melintasi wilayah udara suburban yang berbahaya.
+
+Sup itu sendiri adalah mahakarya. Barnabas telah menambahkan bahan rahasianya: sejumput Lada Berbisik Sumatra, yang menurut legenda lokal hanya bisa dipanen saat bulan purnama berada tepat di atas pohon durian tertentu dan hanya oleh orang yang bisa bersiul mundur lagu "Bengawan Solo". Lada inilah, Barnabas yakin, kunci untuk menaklukkan Sindrom Kerinduan Akut Terhadap Hari Selasa. Sup panas itu dituangkan dengan hati-hati ke dalam termos baja tahan karat yang kemudian diamankan dalam keranjang anyaman yang terhubung ke gondola Zephyr Cilik yang terbuat dari keranjang piknik bekas.
+
+## Perjalanan Udara Penuh Rintangan
+
+Peluncuran berlangsung dengan tingkat kekhidmatan yang biasanya hanya ditemukan pada peluncuran pesawat ulang-alik atau pembukaan toko donat baru. Agnes, mengenakan kacamata penerbang antik dan syal sutra (untuk efek dramatis, katanya), menyalakan formasi lilin ulang tahun di bawah balon dengan korek api panjang. Dengan dorongan lembut dan hembusan napas penuh harapan dari Barnabas (yang menyaksikan dari jendela lantai dua, menjaga jarak aman dari gagang pintu), Zephyr Cilik perlahan naik ke udara, termos sup berayun lembut di bawahnya.
+
+Perjalanan melintasi tiga halaman rumput ternyata lebih penuh bahaya daripada yang diperkirakan. Rintangan pertama adalah petunia Barnabas sendiri, yang tumbuh dengan semangat kompetitif yang mengkhawatirkan dan tampaknya mencoba meraih keranjang sup. Agnes bermanuver dengan cekatan, menggunakan dayung pingpong yang selalu dibawanya untuk "koreksi arah darurat".
+
+Rintangan kedua adalah wilayah udara di atas taman Ibu Tuti, yang dijaga oleh pasukan gnome taman yang tatapannya kosong namun entah bagaimana terasa menghakimi. Salah satu gnome, yang memegang pancing, tampak sangat mencurigakan. Agnes meningkatkan ketinggian, bergumam tentang "zona larangan terbang gnome".
+
+Kemudian datanglah bencana kecil. Embusan angin nakal, atau mungkin hanya seekor burung gereja yang kelebihan kafein, mendorong Zephyr Cilik ke arah jemuran Pak Bronto. Pak Bronto terkenal di seluruh jalan buntu karena reaksinya yang berlebihan terhadap pelanggaran wilayah udara jemurannya; ia pernah mencoba menuntut seekor capung karena terbang terlalu rendah di atas seprai barunya. Agnes panik. Dengan manuver putus asa menggunakan dayung pingpong dan serangkaian siulan bernada tinggi (yang secara teoritis seharusnya mengarahkan aliran udara panas dari lilin), ia berhasil menghindari tabrakan langsung dengan sepasang kaus kaki argyle yang mengancam.
+
+## Pendaratan yang Lembab dan Pemulihan yang Aneh
+
+Akhirnya, Zephyr Cilik melayang di atas halaman Pak Joko. Targetnya: jendela kamar tidurnya yang terbuka. Agnes mulai menurunkan keranjang sup menggunakan mekanisme katrol yang dibuat dari gulungan pancing tua dan banyak selotip. Tentu saja, pada saat paling krusial, mekanismenya macet. Termos sup tergantung di udara, tepat di luar jangkauan Pak Joko yang pucat, yang mencoba meraihnya dengan jaring kupu-kupu dari dalam kamarnya.
+
+Dari jendela seberang, Barnabas meneriakkan instruksi yang saling bertentangan mengenai aerodinamika sup dan tegangan tali. Agnes, dalam upaya untuk menghasilkan lebih banyak daya angkat atau mungkin hanya untuk meredakan stres, mencoba bersiul lebih keras, secara tidak sengaja meniup dua dari lima lilin ulang tahun yang menjadi sumber tenaga. Zephyr Cilik mulai turun perlahan, tidak menentu, seperti tamu pesta yang sudah terlalu banyak minum limun.
+
+Pendaratan terakhir bukanlah di ambang jendela, melainkan dengan bunyi 'cepluk' yang agak basah di pemandian burung porselen Pak Joko. Ajaibnya, termos itu tetap tegak, meskipun bagian bawahnya kini terendam sekitar dua sentimeter air pemandian burung yang agak keruh.
+
+Pak Joko, didorong oleh aroma samar sup ayam dan keputusasaan murni, berhasil mengambil termos itu. Dengan tangan sedikit gemetar, ia menuangkan sup ke dalam mangkuk dan mulai menyeruput. Keajaiban terjadi. Ekspresi kerinduan di wajahnya memudar, digantikan oleh tatapan tekad yang membingungkan. Sindrom Kerinduan Akut Terhadap Hari Selasa lenyap seketika. Sebagai gantinya, ia merasakan dorongan yang luar biasa kuat untuk... menyortir koleksi perangkonya berdasarkan warna.
+
+Barnabas, menyaksikan dari jauh, menyatakan misi berhasil dengan kepuasan seorang jenderal yang memenangkan perang bantal. Agnes kemudian mengirimkan tagihan kepada Barnabas untuk "Jasa Transportasi Sup Aeronautika Berisiko Tinggi," lengkap dengan biaya tambahan untuk "Manuver Penghindaran Gnome" dan "Stres Emosional Akibat Kaus Kaki Argyle."
+
+Belakangan, saat membersihkan dapur, Barnabas menemukan sesuatu yang terlupakan di meja: sebuah wadah kecil berisi Lada Berbisik Sumatra. Dia lupa memasukkannya ke dalam sup. Ternyata, yang menyembuhkan Pak Joko bukanlah bahan ajaib, melainkan kombinasi dari sup ayam hangat, efek plasebo yang kuat, dan kemungkinan besar, tingkat absurditas situasi yang begitu tinggi sehingga mengejutkan sistem sarafnya kembali normal. Atau mungkin hanya air pemandian burung itu. Beberapa misteri memang lebih baik dibiarkan tidak terpecahkan, terutama jika melibatkan sup dan balon udara mainan.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene depicting a slightly oversized toy hot air balloon (powered by visible birthday candles) precariously hovering over a suburban backyard. A metal thermos dangles from it, half-submerged in a porcelain bird bath. A man inside a nearby window (Pak Joko) is trying to reach the thermos with a butterfly net, looking hopeful yet bewildered. Another man (Barnabas) watches anxiously from a window across the yard. Garden gnomes look on disapprovingly from below. The style should be cartoonish and humorous, capturing the absurdity of the moment."

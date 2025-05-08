@@ -1,0 +1,50 @@
+# Drama Geometris Berlumur Lemak
+
+## Obsesi Mentega Dua Belas Sisi
+
+Dunia ini penuh dengan orang-orang yang memiliki hasrat aneh. Ada yang mengumpulkan perangko bergambar jamur, ada yang mencoba mengajari hamster bermain catur (dengan hasil yang bisa ditebak), dan ada saya, Barnaby Buttercup, yang mendedikasikan hidup untuk sebuah cita-cita luhur: menciptakan mentega berbentuk dodecahedron yang sempurna.
+
+Anda mungkin bertanya, "Mengapa dodecahedron, Barnaby? Mengapa bukan kubus yang praktis, atau bola yang elegan, atau bahkan, katakanlah, piramida yang agung?" Pertanyaan yang bagus, tapi jelas berasal dari pikiran yang belum tercerahkan oleh keindahan matematis murni yang terkandung dalam dua belas permukaan pentagonal identik. Kubus itu membosankan. Bola terlalu… bulat. Piramida? Terlalu Mesir Kuno. Dodecahedron, ah, itu adalah puisi dalam bentuk padat berlemak.
+
+Prosesnya, tentu saja, tidak mudah. Mentega, sifatnya licin dan cenderung kembali ke bentuk gumpalan tak beraturan saat suhu ruangan sedikit saja naik di atas 'agak dingin'. Mencetaknya menjadi bentuk geometris kompleks membutuhkan kesabaran seorang santo, ketelitian seorang pembuat jam Swiss, dan suhu ruangan yang bisa membuat penguin mempertimbangkan untuk memakai syal. Saya menghabiskan berjam-jam di ruang pendingin pribadi saya, yang lebih mirip laboratorium Arktik daripada dapur, berjuang melawan hukum fisika dan kecenderungan mentega untuk menyerah pada entropi.
+
+Bahan bakunya pun bukan sembarang mentega. Oh, tidak. Saya hanya menggunakan susu dari sapi jenis Frisian-Forget-Me-Not, varietas langka yang, menurut legenda peternak lokal (yang juga menjual kristal penyembuh), hanya mau makan bunga forget-me-not biru langit. Susu ini, setelah melalui proses pengocokan rahasia yang melibatkan bisikan afirmasi positif dan sedikit musik harpa, menghasilkan mentega dengan warna kuning pucat yang unik dan, yang terpenting, apa yang saya sebut sebagai "kilau filosofis". Sulit dijelaskan, tapi jika Anda menatapnya cukup lama di bawah cahaya yang tepat, Anda hampir bisa mendengar gagasan samar tentang sifat realitas. Atau mungkin itu hanya suara dengung lemari es.
+
+Tentu saja, dedikasi saya pada seni mentega dodecahedral tidak luput dari perhatian. Agnes Periwinkle, tetangga sebelah saya yang memimpin Komite "Penghijauan dan Kerapian Lingkungan" dengan tangan besi (dan sepasang teropong yang selalu siaga), menganggap aktivitas saya sebagai ancaman laten terhadap keteraturan suburbia. Setiap kali saya mengeluarkan cetakan dodecahedron baru dari ruang pendingin, saya bisa merasakan tatapannya menusuk dari balik tirai renda jendelanya. Saya yakin dia menyimpan catatan rinci tentang frekuensi dan durasi penggunaan ruang pendingin saya.
+
+## Kedatangan Sang Profesor dan Keanehan Geometris
+
+Suatu Selasa pagi yang cerah (suhu luar 22°C, sebuah bencana potensial bagi integritas dodecahedral), seorang pria jangkung kurus dengan kacamata tebal dan rambut yang tampak seperti baru saja berdebat sengit dengan sisir berdiri di depan pintu saya. Dia memperkenalkan dirinya sebagai Profesor Quentin Quibble, sebelumnya dari Departemen Geometri Terapan dan Fenomena Tak Terjelaskan Ringan di Universitas Lokal (dia menambahkan "sebelumnya" dengan sedikit batuk canggung).
+
+"Tuan Buttercup," katanya, matanya berbinar di balik lensa tebal, "Saya mendengar desas-desus… desas-desus yang paling menarik… tentang pencapaian Anda di bidang… mentega polihedral."
+
+Ternyata, Profesor Quibble telah mendengar tentang mahakarya saya dari sumber yang tidak jelas (kemungkinan besar dari tukang pos yang suka bergosip) dan datang dengan teori yang luar biasa. Menurutnya, dodecahedron mentega saya bukan sekadar produk susu berbentuk unik. Tidak, itu adalah sebuah "resonator harmonik geometris" yang berpotensi menyelaraskan "frekuensi laten lingkungan".
+
+"Bayangkan, Tuan Buttercup!" serunya, melambaikan tangannya dengan antusias yang nyaris merobohkan pot geranium di teras saya. "Dodecahedron mentega Anda bisa jadi kunci untuk memperbaiki aliran energi di saluran pipa kota! Atau mungkin menstabilkan medan magnet lokal yang menyebabkan burung dara selalu terbang miring ke kiri!"
+
+Saya, harus diakui, sedikit tersanjung. Akhirnya, seseorang yang menghargai kedalaman filosofis dan potensi kosmik dari pekerjaan saya! Profesor Quibble menawarkan "keahlian ilmiah"-nya, yang tampaknya melibatkan serangkaian alat aneh yang dia bawa dalam tas kulit usang: sebuah garpu tala raksasa, beberapa kristal yang berkedip-kedip secara sporadis, dan sesuatu yang tampak mencurigakan seperti pengocok telur bertenaga baterai.
+
+Namun, seiring berjalannya waktu, antusiasme saya mulai bercampur dengan keraguan. Profesor Quibble tampaknya lebih tertarik pada "getaran dodecahedral" daripada rasa mentega itu sendiri. Dia akan menghabiskan berjam-jam menatap dodecahedron mentega di ruang pendingin saya, menggumamkan persamaan kompleks dan sesekali menjilat jarinya setelah "tidak sengaja" menyentuh salah satu permukaannya.
+
+Sementara itu, Agnes Periwinkle semakin gelisah. Dia mulai melaporkan "aktivitas kultus geometris" ke kantor polisi setempat, yang tanggapannya berkisar dari tawa tertahan hingga saran sopan agar dia mencoba minum teh chamomile. Keanehan pun mulai terjadi. Kucing siam kesayangan Agnes, Sir Reginald Fluffington III, terlihat berjalan mundur melintasi halaman rumputnya. Lampu jalan di ujung blok mulai berkedip-kedip mengikuti pola yang aneh, hampir seperti kode Morse yang mencoba mengatakan sesuatu yang sangat membosankan. Saya sendiri (dan ingat, saya narator di sini, jadi perspektif saya mungkin sedikit… bermentega) mulai merasa bahwa sudut-sudut ruangan tampak lebih tajam dari biasanya, seolah-olah dunia perlahan-lahan menyesuaikan diri dengan geometri pilihan saya.
+
+## Terungkapnya Kebenaran yang Licin
+
+Puncaknya terjadi saat Profesor Quibble, dalam keadaan euforia geometris (atau mungkin hanya kedinginan), secara tidak sengaja menjatuhkan salah satu kristal berkedipnya. Kristal itu pecah, bukan mengeluarkan energi kosmik, melainkan aroma samar… vanila? Dan terungkaplah secarik kertas terlipat di dalamnya: resep kue mentega.
+
+Dengan sedikit penyelidikan canggung (yang melibatkan panggilan telepon ke mantan kolega Profesor Quibble yang sangat ingin curhat), kebenaran pun terungkap. Profesor Quibble memang ahli geometri, tapi alasan sebenarnya dia "sebelumnya" dari universitas adalah karena obsesinya yang tak terkendali pada mentega berkualitas tinggi. Dia pernah kepergok mencoba menukar tesis doktoral seorang mahasiswa dengan satu kilogram mentega Normandia impor. Teori "resonator harmonik geometris"-nya adalah fabrikasi rumit untuk mendapatkan akses tak terbatas ke mentega Frisian-Forget-Me-Not saya yang legendaris. Alat-alat anehnya? Garpu tala untuk memeriksa kepadatan mentega, kristal untuk menyimpan resep curian, dan pengocok telur bertenaga baterai untuk… yah, Anda bisa menebaknya.
+
+Dan bagaimana dengan kilau filosofis mentega saya? Ternyata, bunga forget-me-not memang memiliki efek samping ringan jika dikonsumsi dalam jumlah besar melalui rantai makanan sapi-ke-mentega-ke-manusia. Bukan halusinasi besar-besaran, hanya kecenderungan ringan untuk melihat pola geometris di mana-mana dan mungkin mendengar bisikan samar tentang relativitas umum saat mengoles roti panggang. Inilah yang memicu obsesi Profesor Quibble dan membuat saya, narator yang bias ini, merasa dunia menjadi sedikit lebih dodecahedral.
+
+Kucing Agnes yang berjalan mundur? Ternyata dia hanya mencoba melepaskan selotip yang menempel di ekornya (ulah anak-anak nakal di ujung jalan). Lampu jalan yang berkedip? Kontraktor kota akhirnya mengakui adanya kabel longgar. Tidak ada energi kosmik, tidak ada kultus geometris, hanya mentega yang sedikit aneh, seorang profesor yang kecanduan, dan tetangga yang terlalu banyak waktu luang.
+
+## Epilog Berbentuk Dua Belas Sisi
+
+Saya merasa sedikit kecewa karena dodecahedron mentega saya tidak akan menyetel ulang alam semesta. Tapi di sisi lain, saya lega tidak bertanggung jawab atas burung dara yang terbang miring. Saya memberi Profesor Quibble sepotong kecil dodecahedron mentega sebagai "pesangon konsultasi" (dia menerimanya dengan air mata berlinang) dan menyarankannya untuk mencari kelompok pendukung pecinta mentega.
+
+Agnes Periwinkle, setelah disarankan oleh polisi untuk menyalurkan energinya pada sesuatu yang lebih konstruktif, kini menjadi juara merajut penutup teko berbentuk polihedral di tingkat regional. Dia masih menatap saya sesekali, tapi sekarang dengan semacam kekaguman enggan sesama pengrajin bentuk geometris.
+
+Dan saya? Saya masih membuat dodecahedron mentega saya. Bukan untuk menyelamatkan dunia, tapi karena saya menyukainya. Bentuknya elegan, prosesnya menantang, dan sejujurnya, mentega itu memang terasa luar biasa enak di atas roti bakar gandum hitam hangat. Dunia mungkin tidak menjadi lebih harmonis secara geometris, tetapi setidaknya sarapan saya menjadi jauh lebih menarik secara visual. Dan kadang-kadang, dalam keheningan ruang pendingin, di bawah cahaya redup, saya masih bersumpah bisa merasakan kilau filosofis itu, sebuah pengingat lembut bahwa bahkan hal paling biasa seperti mentega bisa menjadi sumber keajaiban kecil yang absurd, terutama jika dilihat dari sudut yang tepat. Dua belas sudut, tepatnya.
+
+---
+**Illustration:** "A slightly panicked looking man in a chef's hat (Barnaby) meticulously carving a perfect dodecahedron shape out of a large block of butter inside a walk-in freezer filled with frost. Outside the freezer window, a nosy neighbor (Agnes) peers through binoculars, while a disheveled academic-looking man (Professor Quibble) excitedly holds a giant tuning fork next to the butter dodecahedron, accidentally dipping his finger in it and licking it blissfully. The scene should have a quirky, slightly surreal, humorous vibe."

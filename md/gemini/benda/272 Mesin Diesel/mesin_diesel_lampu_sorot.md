@@ -1,0 +1,66 @@
+# Proyek Iluminasi Desa Suka Mundur
+
+## Ambisi yang Lebih Terang dari Akal Sehat
+
+Desa Suka Mundur, sebuah nama yang ironisnya lebih sering diucapkan dengan nada maju mundur saat mencoba menemukannya di peta—jika saja ada yang cukup iseng untuk memasukkannya ke peta—tengah dilanda demam ambisi. Bukan ambisi biasa seperti membangun jembatan bambu yang lebih kokoh atau memperbaiki saluran irigasi yang lebih sering mengairi halaman rumah Pak RT daripada sawah. Tidak, ambisi kali ini jauh lebih... benderang. Pak Lurah Sanusi, seorang pria yang optimismenya mampu menyalakan bohlam 5 watt hanya dengan senyumannya (meski belum pernah terbukti secara ilmiah), mendeklarasikan bahwa Desa Suka Mundur akan menyelenggarakan "Festival Cahaya Milenial Nusantara Abad Ini".
+
+"Bayangkan," seru Pak Lurah dalam rapat desa yang lebih mirip ajang saling tatap karena mayoritas warga masih mencerna kata 'milenial', "desa kita akan bersinar! Seperti bintang jatuh yang memutuskan untuk mendarat permanen di sini! Wisatawan akan berdatangan! Ekonomi menggeliat! Nama Suka Mundur akan... yah, mungkin tidak akan maju, tapi setidaknya akan lebih mudah ditemukan dalam gelap!"
+
+Sumber cahaya utama untuk festival megah ini? Dua aset kebanggaan desa yang kedatangannya diselimuti misteri setebal kabut pagi di lembah sebelah. Pertama, sebuah mesin diesel raksasa berwarna karat pudar yang oleh penduduk dijuluki "Si Legendaris". Legendaris bukan karena performanya, tapi karena usianya yang diperkirakan setua peradaban itu sendiri, atau setidaknya setua ingatan kolektif warga tentang kapan terakhir kali mereka melihat traktor utuh. Kedua, sebuah lampu sorot tunggal yang ukurannya bisa menyaingi teleskop radio observatorium. Benda ini muncul begitu saja di lapangan desa suatu pagi, tanpa surat pengantar, hanya catatan kecil bertuliskan "Semoga Bermanfaat. Hati-hati silau." yang diikat dengan karet gelang.
+
+Pak Lurah, dalam kapasitasnya sebagai narator utama kisah heroik ini (setidaknya dalam benaknya sendiri), melihat kombinasi mesin purba dan lampu kolosal ini bukan sebagai resep bencana logistik, melainkan sebagai takdir. "Ini pertanda!" gemanya di balai desa, "Alam semesta mendukung visi kita! Si Legendaris akan menjadi jantungnya, dan lampu sorot itu... mahkotanya!" Warga hanya bisa mengangguk, sebagian karena terpesona oleh semangat Pak Lurah, sebagian lagi karena takut dianggap tidak 'milenial'.
+
+## Sang Maestro Mesin dan Simfoni Kebisingannya
+
+Tentu saja, mengubah mesin yang lebih sering batuk daripada menyala menjadi jantung festival bukanlah pekerjaan mudah. Tanggung jawab berat ini jatuh ke pundak Ujang Montir, satu-satunya penduduk desa yang pernah memegang kunci Inggris tanpa menggunakannya untuk membuka kaleng sarden. Ujang adalah sosok pria kurus dengan tatapan mata lelah, seolah ia telah melihat terlalu banyak baut berkarat dalam hidupnya.
+
+Merawat Si Legendaris bukanlah sekadar pekerjaan teknis; itu adalah seni, ritual, dan mungkin sedikit perdukunan. Setiap pagi, Ujang akan mendekati mesin itu dengan hormat, membisikkan kata-kata penyemangat (atau permintaan maaf, tergantung suasana hati mesin), sebelum memulai simfoni perkusi harian: ketukan palu di blok mesin, desisan oli yang disemprotkan ke bagian-bagian yang tampak penting, dan tentu saja, suara mesin itu sendiri saat (jika beruntung) berhasil dinyalakan. Suaranya bukan deru mesin diesel biasa. Lebih mirip kombinasi antara sekawanan angsa yang sedang berdebat sengit, lemari es tua yang sekarat, dan gelegar guntur yang terperangkap dalam kaleng kerupuk. Warga desa sudah terbiasa, bahkan menggunakannya sebagai penanda waktu. "Oh, sudah jam tujuh, Si Legendaris lagi pemanasan," atau "Wah, Si Legendaris batuknya parah, pasti mau hujan."
+
+Di tengah ritualnya, Ujang sering bergumam tentang bagian-bagian aneh mesin itu. Ada sebuah tuas kecil berkarat di samping tangki solar yang tidak terhubung ke mana pun. Ujang, dalam momen humor keringnya, menjulukinya "Tuas Keseimbangan Semesta". "Kalau tuas ini ditarik pas bulan purnama," katanya pada Pak Lurah suatu kali, "mesinnya bisa bikin kopi tubruk sendiri." Pak Lurah hanya tertawa, menganggapnya lelucon montir. Padahal, Ujang sendiri tidak sepenuhnya yakin itu lelucon. Ada sesuatu yang aneh dengan tuas itu. Selain itu, Ujang juga menggunakan sejenis oli pelumas berwarna ungu lembayung yang ia dapatkan dari seorang pedagang keliling misterius bertahun-tahun lalu, dengan instruksi samar "hanya untuk mesin yang punya jiwa". Ujang menganggapnya omong kosong, tapi oli itu tampaknya satu-satunya yang bisa membuat Si Legendaris sedikit lebih kooperatif. Detail-detail kecil ini, seperti tuas dan oli ungu, tenggelam dalam kebisingan persiapan festival.
+
+## Drama Kabel dan Kepanitiaan Warna-Warni
+
+Semakin dekat hari H, kepanikan mulai merayap seperti tanaman rambat di dinding balai desa. Bukan kepanikan tentang potensi ledakan mesin diesel atau kemungkinan lampu sorot itu sebenarnya senjata pemusnah massal yang salah kirim. Bukan. Kepanikan utama berkisar pada hal-hal yang jauh lebih krusial menurut standar birokrasi desa.
+
+Ibu Ratmi, Ketua PKK sekaligus ketua seksi konsumsi, dekorasi, dan segala sesuatu yang melibatkan pita dan taplak meja, lebih pusing memikirkan keseragaman warna baju panitia daripada kapasitas kabel listrik. "Pokoknya semua harus pakai ungu!" tegasnya dalam rapat, "Ungu itu warna kemewahan dan misteri! Cocok dengan tema cahaya kita!" Protes bahwa warna ungu sulit dicari dan mungkin tidak cocok dengan kulit sawo matang mayoritas panitia, dimentahkan begitu saja.
+
+Sementara itu, masalah perkabelan untuk menghubungkan Si Legendaris ke lampu sorot raksasa menjadi epik tersendiri. Kabel yang tersedia adalah kumpulan kabel bekas segala ukuran dan warna, hasil sumbangan warga selama bertahun-tahun. Menyatukannya lebih mirip merajut permadani abstrak daripada instalasi listrik. Ujang Montir hanya bisa menggelengkan kepala. "Pak Lurah," katanya hati-hati, "kabel ini... kapasitasnya mungkin cuma cukup buat nyalain senter lima biji."
+
+"Ah, Ujang ini pesimis terus!" balas Pak Lurah sambil menepuk pundak Ujang terlalu keras. "Semangat gotong royong kita akan memperkuat aliran listriknya! Lagipula, ada isu kalau Desa Suka Maju di seberang sungai itu mau menyabotase festival kita! Kita tidak boleh gentar karena masalah sepele seperti kabel!" Isu sabotase ini, yang sumbernya entah dari mana (kemungkinan besar dari imajinasi Pak Lurah sendiri untuk membangkitkan semangat), berhasil mengalihkan perhatian dari masalah teknis yang sebenarnya jauh lebih mengkhawatirkan. Fokus warga terbelah antara memilih kain ungu terbaik dan mengawasi orang asing mencurigakan yang mungkin mata-mata dari Desa Suka Maju.
+
+## Ketika Legenda Batuk Berdahak Pelangi
+
+Tiga hari sebelum malam puncak, Si Legendaris mulai menunjukkan gejala yang tidak biasa, bahkan untuk standarnya yang sudah aneh. Batuknya tidak lagi terdengar seperti angsa marah, tapi lebih seperti paus tersedak. Dan yang paling mengkhawatirkan, asap yang keluar dari knalpotnya tidak lagi hitam atau kelabu, melainkan berwarna-warni seperti pelangi tumpah. Hijau zamrud, biru safir, merah delima, bahkan sesekali semburat emas berkilauan.
+
+Warga terbelah. Sebagian menganggapnya pertanda buruk, bahwa Si Legendaris murka karena dipaksa bekerja terlalu keras. Sebagian lagi, dipimpin oleh Pak Lurah yang tak tergoyahkan, menganggapnya keajaiban. "Lihat! Bahkan mesin kita pun ikut merayakan festival dengan asap warna-warni! Ini pasti akan jadi daya tarik tambahan!" serunya dengan antusiasme yang mulai terdengar sedikit panik.
+
+Ujang Montir tidak seoptimistis itu. Dia memeriksa semua komponen yang dia tahu, mengganti oli (dengan oli ungu andalannya, tentu saja), mengencangkan baut-baut yang sudah kencang, bahkan mencoba membujuk mesin dengan sepotong singkong rebus (metode yang pernah berhasil sekali saat mesin mogok di tengah sawah). Tapi asap pelangi itu tetap keluar, disertai suara gemeretak yang semakin mengkhawatirkan. "Pak," lapor Ujang dengan wajah pucat, "ini bukan pertanda bagus. Rasanya seperti ada yang... tidak seimbang di dalamnya." Pak Lurah hanya menepisnya. "Itu suara semangat, Jang! Semangat perubahan!"
+
+## Malam Penentuan dan Tuas yang Terlupakan
+
+Malam festival tiba. Udara dipenuhi aroma singkong bakar dan ketegangan. Seluruh desa berkumpul di lapangan, mengenakan pakaian terbaik mereka (yang sebagian besar berwarna ungu, hasil perjuangan Ibu Ratmi). Mata mereka tertuju pada dua bintang utama malam itu: Si Legendaris yang kini bergetar hebat seolah sedang menahan bersin kosmik, dan lampu sorot raksasa yang berdiri angkuh mengarah ke langit gelap.
+
+Pak Lurah berdiri di panggung kecil, memegang mikrofon yang terhubung ke sound system bertenaga aki (karena Si Legendaris belum dinyalakan). "Warga Desa Suka Mundur yang berbahagia!" suaranya menggema, sedikit terdistorsi. "Malam ini, kita akan mengukir sejarah! Malam ini, desa kita akan bersinar lebih terang dari..."
+
+Pidatonya terputus oleh suara batuk keras dari Si Legendaris, diikuti semburan asap ungu pekat. Ujang memberi isyarat dari samping mesin. Waktunya tiba. Dengan gerakan teatrikal, Pak Lurah memberi aba-aba. Ujang, dengan doa singkat dan harapan tipis, menekan tombol starter.
+
+Awalnya tidak terjadi apa-apa. Hanya keheningan canggung. Lalu, terdengar suara geraman rendah, yang perlahan berubah menjadi raungan memekakkan telinga. Si Legendaris hidup, bergetar hebat, dan mengeluarkan asap pelangi dalam volume masif. Lampu-lampu kecil di sekitar lapangan mulai berkedip-kedip liar. Lalu, dengan satu sentakan terakhir, Ujang menarik saklar utama yang menghubungkan mesin ke lampu sorot.
+
+Yang terjadi selanjutnya sulit dideskripsikan. Lampu sorot tidak langsung menyala. Sebaliknya, Si Legendaris mulai melolong seperti serigala kesakitan, getarannya begitu kuat hingga tanah di sekitarnya terasa bergoyang. Asap pelanginya kini berputar-putar membentuk pusaran aneh. Tiba-tiba, Ujang teringat sesuatu. "Tuasnya!" teriaknya, tapi suaranya hilang ditelan raungan mesin. "Tuas Keseimbangan Semesta!"
+
+Dalam kepanikan, Ujang merangsek ke sisi mesin, tangannya meraba-raba mencari tuas kecil berkarat itu. Dia menemukannya. Tanpa pikir panjang, hanya berdasarkan insting aneh dan ingatan samar tentang instruksi pedagang oli ungu ("gunakan saat semesta terasa miring"), dia menarik tuas itu perlahan.
+
+## Terang yang Membingungkan dan Akhir yang... Begitulah
+
+Seketika, raungan mesin berubah menjadi dengungan lembut yang hampir merdu. Getarannya mereda. Asap pelangi menipis menjadi kabut tipis berwarna lavender. Dan lampu sorot itu... menyala.
+
+Tapi bukan cahaya putih terang yang menyilaukan seperti yang dibayangkan. Cahaya yang keluar dari lampu sorot itu berwarna hijau lembut, seperti cahaya kunang-kunang raksasa, dan tidak menyorot lurus ke langit. Sebaliknya, cahaya itu membentuk pola-pola geometris aneh yang menari-nari di awan rendah, mirip layar screensaver komputer yang sedikit mabuk. Cahaya itu tidak terlalu terang, tapi cukup untuk membuat ayam-ayam sekampung terbangun dan mulai berkokok serempak, mengira fajar telah tiba tiga jam lebih awal. Beberapa warga bersumpah melihat bayangan berbentuk donat terbang melintasi cahaya itu, tapi kemungkinan besar itu hanya efek kelelahan dan terlalu banyak makan singkong bakar.
+
+Di tengah kebingungan itu, Pak Lurah kembali merebut mikrofon. "Luar biasa!" serunya, suaranya kini penuh kelegaan dan keyakinan yang dipaksakan. "Lihatlah! Cahaya Milenial Nusantara Abad Ini! Begitu artistik! Begitu... subtil! Jelas ini melambangkan keseimbangan baru antara teknologi dan kearifan lokal! Desa Suka Mundur telah berhasil!"
+
+Tidak ada yang berani membantah. Mereka terlalu bingung, terlalu lelah, atau mungkin hanya terlalu terbiasa dengan absurditas kepemimpinan Pak Lurah. Festival itu dinyatakan sukses besar, meskipun tidak ada turis yang datang (kecuali mungkin serombongan kunang-kunang yang tertarik pada cahaya hijau aneh itu) dan ekonomi desa tidak menggeliat (kecuali para peternak ayam yang panik karena jadwal bertelur jadi kacau).
+
+Ujang Montir hanya bisa menatap tuas kecil di tangannya dan oli ungu yang tersisa di jeriken. Dia masih tidak tahu pasti apa yang terjadi, tapi setidaknya Si Legendaris tidak meledak. Mungkin memang benar, beberapa mesin tua punya jiwa, dan jiwa itu menyukai keseimbangan, oli ungu, dan sedikit drama kosmik. Desa Suka Mundur mungkin tidak jadi lebih terang, tapi malam itu, mereka jelas jadi sedikit lebih aneh. Dan bagi Pak Lurah, itu sudah lebih dari cukup.
+
+---
+**Illustration:** "A ridiculously oversized, rusty diesel generator shaking violently, spewing thick, rainbow-colored smoke, while connected by a chaotic tangle of mismatched wires to a single, enormous spotlight. The spotlight emits a soft, patterned green beam onto confused-looking chickens roosting nearby. A frantic village chief in an ill-fitting purple suit beams proudly beside it, ignoring a weary mechanic who is cautiously adjusting a tiny, insignificant lever on the side of the generator labelled 'Universe Balancer 5000'."

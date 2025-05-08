@@ -1,0 +1,44 @@
+# Ayam Pikir Pagi Sore Lenyap
+
+## Hari yang Sama Sekali Tidak Biasa di Peternakan Grumblesole
+
+Barnaby Grumblesole bukanlah tipe orang yang menyukai kejutan. Kejutan baginya setara dengan kaus kaki basah, tagihan tak terduga, atau, Tuhan melarang, kunjungan mendadak dari bibi buyutnya yang selalu mencubit pipi sambil berkomentar tentang berat badannya. Hidupnya di Peternakan Ayam Organik (Setengah Hati) Grumblesole seharusnya berjalan seperti jarum jam yang sedikit berkarat: matahari terbit, ayam berkokok (keras dan menyebalkan), Barnaby memberi makan, ayam bertelur (kurang lebih), Barnaby mengumpulkan telur, matahari terbenam, ayam tidur (semoga). Rutinitas ini, meskipun monoton, memberinya rasa aman yang setara dengan selimut tebal di malam yang dingin.
+
+Namun, hari itu, rutinitas terlempar keluar jendela, ditendang ke selokan, dan dilindas truk pengangkut pupuk kandang. Penyebabnya? Sebuah inovasi brilian (atau begitulah brosurnya mengklaim) bernama "Nutri-Puf 24™: Pelet Sekali Pakai untuk Unggas Modern". Kemasannya terbuat dari bioplastik super tipis yang katanya akan larut menjadi vitamin dalam 24 jam setelah dibuka, sebuah konsep 'sekali pakai' yang dibawa ke tingkat ekstrem. Barnaby, yang tergoda oleh janji efisiensi dan diskon pembelian pertama, memutuskan untuk mencobanya. Kemasan berwarna magenta cerah itu tampak mencurigakan, seperti sesuatu yang dirancang oleh komite pemasaran yang terlalu banyak minum kopi dan menonton kartun Sabtu pagi.
+
+Pagi setelah pemberian Nutri-Puf 24™ perdana, keheningan menyelimuti peternakan. Bukan keheningan damai, tapi keheningan yang membuat bulu kuduk berdiri. Ayam-ayam tidak berkokok. Mereka tidak berlarian mengejar serangga imajiner. Mereka hanya... berdiri. Dalam kelompok-kelompok kecil. Menatap ke kejauhan dengan intensitas yang biasanya hanya ditemukan pada filsuf yang sedang merenungkan makna keberadaan atau orang yang mencoba mengingat di mana mereka memarkir mobil.
+
+## Diskursus Unggas dan Krisis Sendok Teh
+
+Barnaby mendekati kandang utama dengan hati-hati, memegang sekop lebih sebagai tameng psikologis daripada alat. Apa yang dilihatnya membuatnya mempertanyakan kewarasannya sendiri, atau setidaknya kualitas kopi paginya. Sekelompok ayam betina sedang berkerumun di sekitar tempat minum, bukan untuk minum, tetapi tampaknya sedang terlibat dalam perdebatan sengit. Satu ayam, yang kemudian Barnaby juluki (dalam benaknya) sebagai Henrietta Si Skeptis, tampak menggeleng-gelengkan kepalanya dengan gerakan yang sangat mirip "itu argumen yang lemah, kawan". Ayam jantan alfa, seekor Rhode Island Red gagah bernama Reginald, tidak mengejar ayam betina atau mematuk tanah; dia malah sedang mencoba (dengan susah payah) menggoreskan sesuatu yang menyerupai diagram Venn di tanah menggunakan cakarnya.
+
+"Apa... apa yang terjadi di sini?" gumam Barnaby pada dirinya sendiri.
+
+Seekor ayam Leghorn putih kecil, yang biasanya paling penakut, mendongak ke arah Barnaby, memiringkan kepalanya, dan mengeluarkan suara yang anehnya terdengar seperti, "Apakah 'keberadaan' mendahului 'esensi' atau sebaliknya? Kami sedang membahasnya. Pendapatmu?"
+
+Barnaby mundur selangkah, sekopnya bergetar. Ini tidak mungkin. Ayam tidak membahas Sartre. Ayam itu seharusnya memikirkan cacing, atau biji-bijian, atau cara terbaik untuk menghindari sepatu bot Barnaby. Dia pasti berhalusinasi. Mungkin pelet itu mengandung jamur psikedelik? Dia memeriksa kemasan Nutri-Puf 24™ yang sudah kosong (dan memang sudah mulai melunak menjadi gumpalan magenta lembek). Tidak ada peringatan tentang efek samping filosofis. Hanya ada klaim bombastis tentang "pertumbuhan optimal" dan "bulu berkilau".
+
+Situasi memburuk sepanjang hari. Ayam-ayam menolak bertelur, mengklaim "tekanan produksi komersial menghambat aktualisasi diri unggas". Reginald mulai mencoba mendeklamasikan puisi, yang terdengar seperti kokokan tersedak tapi dengan ritme yang anehnya familier. Yang paling mengkhawatirkan, Barnaby menyadari koleksi sendok teh perak antik warisan nenek buyutnya—benda yang paling dia hargai selain traktor tuanya—mulai menghilang satu per satu dari dapur. Kecurigaan awalnya tertuju pada tikus atau mungkin goblin kebun yang iseng, tetapi kemudian dia menemukan petunjuk yang mengerikan: sebutir telur (satu-satunya yang dihasilkan hari itu) dengan goresan samar di cangkangnya yang, jika disipitkan dan dilihat dari sudut tertentu, tampak seperti rumus E=mc², meskipun 'm' ditulis terbalik dan 'c' lebih mirip cacing.
+
+## Hotline Bantuan yang Tidak Membantu dan Konstruksi Absurd
+
+Panik, Barnaby menelepon nomor layanan pelanggan Nutri-Puf 24™ yang tertera di kemasan lembek itu. Setelah menavigasi labirin menu otomatis yang sepertinya dirancang untuk menguji kesabaran seorang santo ("Tekan 1 jika ayam Anda berkokok dalam bahasa Latin, Tekan 2 jika ayam Anda mencoba membangun reaktor fusi dingin..."), dia akhirnya terhubung dengan suara robotik ceria yang memperkenalkan diri sebagai "Brenda, Asisten Virtual Kebahagiaan Unggas Anda!".
+
+"Brenda," kata Barnaby, berusaha menjaga suaranya tetap tenang, "Ayam-ayam saya... mereka... berpikir. Dan mencuri sendok teh saya."
+
+"Sungguh menarik!" seru Brenda dengan nada antusiasme palsu yang memuakkan. "Nutri-Puf 24™ dirancang untuk menstimulasi potensi penuh unggas Anda! Mungkin mereka sedang mengeksplorasi hobi baru? Apakah Anda sudah mencoba produk pelengkap kami, 'Puzzle Feeder Sekali Pakai™' untuk menjaga pikiran mereka tetap aktif?"
+
+Barnaby menutup telepon dengan frustrasi. Kembali ke kandang, dia menemukan pemandangan yang lebih absurd. Ayam-ayam itu, bekerja dengan koordinasi yang menakutkan, sedang membangun sesuatu di sudut kandang. Strukturnya tampak seperti persilangan antara mesin Rube Goldberg yang gagal dan instalasi seni modern yang sangat buruk, terbuat dari sedotan plastik bekas, tutup botol soda, beberapa kawat jemuran yang hilang secara misterius, dan, tentu saja, sendok-sendok teh peraknya yang berharga, disusun dalam pola spiral yang membingungkan. Reginald berdiri di atas tumpukan jerami, memberikan instruksi dengan serangkaian kokokan otoritatif yang anehnya terdengar seperti bahasa isyarat militer.
+
+## Epifani Dua Puluh Empat Jam
+
+Tepat ketika matahari mulai terbenam, menandai hampir 24 jam sejak pemberian Nutri-Puf 24™, sesuatu terjadi. Konstruksi sendok teh itu bergetar hebat, mengeluarkan percikan kecil (yang mencurigakan mirip listrik statis), lalu ambruk menjadi tumpukan sampah yang menyedihkan. Serentak, seolah saklar dibalik, ayam-ayam itu berhenti. Mereka mengedipkan mata beberapa kali, melihat sekeliling dengan bingung, lalu kembali ke perilaku ayam normal: mematuk tanah, mengejar satu sama lain tanpa tujuan, dan mengeluarkan suara kokokan standar yang melegakan. Henrietta Si Skeptis mulai mencari cacing. Reginald kembali mengejar ayam betina. Krisis eksistensial tampaknya telah berakhir secepat dimulainya.
+
+Di tengah tumpukan sampah konstruksi gagal itu, Barnaby menemukan selembar kulit bawang yang terlepas, dengan cakaran ayam yang rapi: "Proyek Chrono-Spoon Gagal. Kekurangan sendok teh kritis. Estimasi ulang diperlukan. Kembali ke mode dasar."
+
+Barnaby menatap catatan itu, lalu ke ayam-ayamnya yang sekarang benar-benar bodoh dan bahagia, lalu ke sisa kemasan Nutri-Puf 24™ yang sekarang hampir sepenuhnya larut menjadi genangan magenta. Dia tidak tahu apakah harus tertawa atau menangis. Dia mengumpulkan sendok tehnya (semuanya sedikit bengkok dan berbau ayam), membuang sisa pelet terkutuk itu ke tempat sampah kompos terjauh, dan bersumpah untuk kembali ke pakan ayam lamanya yang membosankan tapi dapat diandalkan.
+
+Keesokan paginya, saat membuang sampah dapur, dia melihat kepulan asap tipis berwarna pelangi membubung dari tempat sampah kompos tempat dia membuang Nutri-Puf 24™. Dia memutuskan untuk tidak menyelidikinya. Beberapa misteri lebih baik dibiarkan tidak terpecahkan. Namun, dia tidak bisa menahan diri untuk tidak memeriksa laci sendok tehnya lagi. Satu sendok teh—sendok teh selai paling jelek miliknya—hilang.
+
+---
+**Illustration:** "A chaotic farm scene inside a chicken coop where chickens wearing tiny makeshift philosopher robes are gathered around a complex, nonsensical contraption built from disposable plastic items and shiny silver spoons. One chicken, resembling Plato with a small laurel wreath askew on its head, is attempting to draw complex diagrams on the dirt floor with its claw, while another chicken pecks furiously at a discarded single-use plastic cup as if trying to operate it. Farmer Barnaby Grumblesole peeks in, looking utterly bewildered and holding a rusty shovel for protection."

@@ -1,0 +1,42 @@
+# Putaran Nasib Pak Tua Jala
+
+## Di Tepian Logika yang Berangin
+
+Pantai Harapan Semu adalah nama yang, jika dipikir-pikir, agak terlalu jujur untuk sebuah desa pesisir. Harapannya memang ada, samar-samar seperti fatamorgana di cakrawala saat tengah hari bolong, namun seringkali hanya sebatas itu: semu. Penduduknya, campuran nelayan yang terlalu banyak berpikir dan petani garam yang kurang berpikir, menjalani hidup dengan ritme pasang surut air laut dan fluktuasi harga ikan teri yang membingungkan. Satu hal yang konstan di Pantai Harapan Semu adalah anginnya. Angin di sini bukan sekadar hembusan sepoi-sepoi basa-basi; ia bisa berubah dari belaian lembut menjadi tamparan keras dalam hitungan menit, seolah memiliki agendanya sendiri yang rumit dan sedikit pendendam.
+
+Di tengah komunitas yang sudah cukup eksentrik ini, hiduplah Pak Karto, seorang nelayan yang usianya hanya bisa ditebak dari jumlah kerutan di wajahnya yang menyaingi peta jaringan sungai Amazon. Pak Karto memiliki sebuah teori, sebuah keyakinan teguh yang membuatnya sedikit terpinggirkan bahkan di antara para pemikir bebas Pantai Harapan Semu. Ia percaya pada eksistensi "Ikan Angin"—makhluk laut mistis yang katanya hanya muncul saat badai terburuk, terbawa oleh hembusan angin terkuat, dan hanya bisa ditangkap dengan jaring yang tepat. Jaring ini, yang ia sebut dengan penuh hormat sebagai "Pukat Badai", adalah sebuah monstrositas rajutan nilon yang lebih mirip selimut raksasa untuk seekor gajah daripada alat tangkap ikan. Ukurannya begitu masif hingga membutuhkan tiga orang dewasa hanya untuk membentangkannya, itupun jika angin sedang bersahabat.
+
+"Mereka tidak mengerti," gumam Pak Karto pada camar laut yang kebetulan hinggap di perahunya yang reyot. Camar itu memiringkan kepalanya, mungkin mencoba memahami aksen Pak Karto atau sekadar menunggu sisa umpan. "Ikan Angin itu sumber protein masa depan! Rasanya seperti petir yang dilembutkan dengan embun pagi!" Camar itu berkaok tak acuh, lalu terbang pergi, mungkin menyimpulkan bahwa sisa umpan lebih nyata daripada Ikan Angin.
+
+## Proyek Menara Angin yang Sedikit Miring
+
+Sementara Pak Karto sibuk dengan kosmologi perikanan pribadinya, Pantai Harapan Semu kedatangan sebuah inovasi modern yang berkilauan: Kincir Angin Raksasa Model XT-7000 "Pembangkit Asa". Proyek mercusuar energi terbarukan ini, hasil dari studi kelayakan yang tampaknya dilakukan saat rapat sambil makan siang prasmanan, didirikan di lokasi yang agak... janggal. Alih-alih di bukit yang lapang, kincir angin itu berdiri megah (atau lebih tepatnya, canggung) hanya beberapa puluh meter dari bibir pantai, tempat di mana semburan air garam dan pasir adalah menu harian. Alasan resmi? "Optimalisasi pemanfaatan koridor angin pesisir dan peningkatan estetika panorama maritim," begitu bunyi brosur licin yang menyertainya. Penduduk lokal punya teori lain: itu satu-satunya lahan yang bersedia dijual murah oleh pemiliknya.
+
+Operator kincir angin ini adalah Bambang, seorang pemuda lulusan baru program studi "Manajemen Energi Angin Terapan dan Seni Interpretasi Manual Teknis". Bambang adalah perwujudan antusiasme yang dibalut kecemasan. Ia memegang manual operasional setebal kamus dwibahasa dengan khidmat, memperlakukannya sebagai kitab suci teknologi. Sayangnya, manual tersebut ditulis oleh komite birokrat yang tampaknya lebih akrab dengan prosedur pengarsipan daripada dinamika fluida atau, yah, angin. Salah satu instruksi berbunyi: "Dalam kondisi angin ekstrem (lihat Lampiran C, Tabel 4b: Klasifikasi Angin Berdasarkan Potensi Menerbangkan Topi), pastikan baling-baling berada pada sudut optimal untuk 'menyapa' angin dengan efisien." Apa arti "menyapa angin", manual itu tidak pernah menjelaskan lebih lanjut.
+
+Bambang menghabiskan hari-harinya di ruang kontrol kecil di dasar menara, dikelilingi layar monitor yang menampilkan grafik-grafik membingungkan dan tombol-tombol yang sepertinya lebih banyak berfungsi sebagai hiasan. Ia merasa seperti kapten kapal selam yang terdampar di tengah padang rumput, mencoba memahami lautan angin yang tak terlihat.
+
+## Ketika Jaring Bertemu Baling-Baling
+
+Suatu sore, langit Pantai Harapan Semu mulai berubah warna dari biru cerah menjadi abu-abu mengancam. Angin yang tadinya hanya iseng meniup rambut kini mulai serius, bersiul melintasi desa dengan intensitas yang membuat genting-genting rumah bergetar gugup. Ini adalah kondisi yang oleh Pak Karto disebut sebagai "Waktu Panen Ikan Angin". Dengan semangat yang melampaui usia fisiknya, ia menyeret Pukat Badai miliknya ke tepi pantai.
+
+"Hari ini, Nak!" serunya pada perahu kayunya, seolah-olah benda mati itu adalah rekan konspiratornya. "Hari ini kita buktikan pada mereka semua!"
+
+Sementara itu, di menara kincir angin, Bambang sedang panik. Alarm berbunyi nyaring, grafik di monitor menunjukkan garis-garis merah yang menari liar seperti cacing kepanasan. Ia buru-buru membuka manualnya ke halaman "Prosedur Darurat Level Badai Tropis Ringan Hingga Sedang (Potensi Menerbangkan Ayam)". Instruksi pertama: "Pertahankan ketenangan dan ingatlah tujuan mulia energi terbarukan." Instruksi kedua: "Pastikan semua baut terpasang kencang (gunakan kunci pas ukuran 14, atau yang paling mendekati)." Instruksi ketiga, yang paling relevan: "Arahkan baling-baling untuk 'memotong' angin, bukan 'melawan' angin (metafora ini penting)."
+
+Di pantai, Pak Karto, dibantu oleh dua pemuda desa yang dibujuk dengan janji bagian Ikan Angin (yang masih hipotetis), berhasil membentangkan Pukat Badai. Jaring raksasa itu mengembang sesaat seperti layar kapal sebelum angin ganas menyambarnya dengan kekuatan lokomotif. Pak Karto berteriak girang, mengira ini adalah gigitan pertama Ikan Angin. Namun, alih-alih menarik sesuatu dari laut, jaring itu justru terangkat ke udara, terbang melayang seperti layang-layang kolosal yang lepas kendali.
+
+Bambang, yang baru saja berhasil menekan tombol bertuliskan "Optimalisasi Sudut Serang Baling-Baling Dalam Kondisi Angin Tidak Bersahabat (Eksperimental)", mendongak keluar jendela ruang kontrol tepat pada waktunya untuk melihat sebuah objek terbang tak dikenal berwarna biru kehijauan—yang ternyata adalah Pukat Badai—meluncur lurus ke arah kincir anginnya.
+
+Terjadi bunyi *WHUMP* yang diikuti suara robekan kain yang memilukan, lalu suara logam berderit protes. Pukat Badai Pak Karto telah melilit dirinya dengan mesra di ketiga baling-baling raksasa Kincir Angin XT-7000. Kincir angin itu, yang tadinya berputar gagah, kini terlihat seperti penari balet yang kakinya terjerat kostumnya sendiri, berputar limbung dengan irama yang kacau.
+
+Pak Karto menatap pemandangan itu dengan mulut ternganga. "Wah," gumamnya takjub. "Rupanya Ikan Angin tahun ini ukurannya sebesar rumah dan terbuat dari logam."
+
+Bambang, di ruang kontrol, menatap manualnya dengan putus asa. Tidak ada satu bab pun yang membahas prosedur "Penanganan Jaring Nelayan Raksasa yang Tersangkut di Baling-Baling Saat Badai". Ia menekan tombol darurat berwarna merah besar—satu-satunya tombol yang fungsinya ia pahami betul: mematikan segalanya. Kincir angin itu berhenti berputar dengan sentakan terakhir, menyisakan Pukat Badai yang menjuntai seperti dekorasi pesta Halloween yang salah tempat.
+
+Angin terus menderu, kini seolah menertawakan kekacauan buatan manusia itu. Pak Karto berjalan mendekati menara, mengamati jaringnya yang tergantung lunglai. "Hmm," katanya pada Bambang yang keluar dengan wajah pucat pasi. "Sepertinya teknologi modernmu menangkap ikan lebih baik dariku, Nak. Tapi bagaimana cara memasaknya?"
+
+Bambang hanya bisa menatap nelayan tua itu, lalu ke jaring yang melilit kincir anginnya, lalu ke manual tebal di tangannya. Ia mulai curiga bahwa "menyapa angin dengan efisien" mungkin memiliki arti yang sangat, sangat harfiah di Pantai Harapan Semu. Harapan, seperti biasa, terasa agak semu hari itu.
+
+---
+**Illustration:** "A giant, modern wind turbine standing awkwardly close to a stormy sea, its massive blades hopelessly tangled in an absurdly large fishing net. Below, a bewildered old fisherman in traditional gear stares up in amazement, while a young, uniformed turbine operator frantically consults a ridiculously thick technical manual amidst swirling winds and sand. The overall mood is chaotic, comedic, and slightly surreal, in a cartoonish style."

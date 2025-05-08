@@ -1,0 +1,50 @@
+# Benda Itu Bernama Ketidakpastian Massa Roti
+
+## Perkenalan dengan Presisi dan Debu Halus
+
+Barnaby Pooter adalah seorang pria yang percaya pada angka. Bukan sekadar percaya sambil lalu, seperti orang percaya bahwa besok matahari akan terbit (meskipun Barnaby punya grafik probabilitas untuk itu juga), tapi kepercayaan yang mendalam, nyaris religius. Hidupnya adalah serangkaian spreadsheet yang saling terhubung, melacak segalanya mulai dari durasi tidurnya (akurasi hingga milidetik) hingga jumlah langkah persis yang dibutuhkan untuk mencapai kedai kopi favoritnya (1.432, dengan margin eror +/- 3 langkah tergantung pada kerumunan pejalan kaki dan sinkronisasi lampu lalu lintas). Maka, ketika timbangan badan lamanya—sebuah artefak analog peninggalan zaman kegelapan pengukuran—mulai menunjukkan angka yang sama selama tiga hari berturut-turut, Barnaby menganggapnya sebagai penghinaan pribadi terhadap hukum fisika dan segera memesan Veritas WeighMaster 5000.
+
+Veritas WeighMaster 5000 bukanlah timbangan biasa. Brosurnya menjanjikan akurasi hingga empat desimal kilogram, konektivitas cloud kuantum, analisis komposisi tubuh berbasis bio-impedansi spektral, dan fitur yang agak membingungkan bernama "Penyesuaian Gravitasi Mikro Lokal". Harganya setara dengan GDP sebuah negara kecil yang belum ditemukan, tapi bagi Barnaby, itu adalah investasi dalam Kebenaran Mutlak Massa Tubuhnya.
+
+Di hari yang sama ketika Veritas WeighMaster 5000 tiba dalam kotak yang tampak lebih aman daripada brankas bank, Barnaby juga memulai hobi baru: membuat roti sourdough artisanal. Ini melibatkan pembelian sekarung tepung terigu yang tak kalah eksotis: "Tepung Spelt Organik Cahaya Bulan", digiling dengan batu purba oleh para biarawan yang berpuasa di lereng gunung yang hanya bisa diakses saat bulan purnama ketiga setelah equinox musim semi (atau begitulah klaim kemasannya yang ditulis dalam font kursif yang nyaris tak terbaca). Barnaby tidak terlalu peduli soal biarawan atau bulan, yang penting adalah kandungan protein dan potensi pengembangan gluten yang dijanjikan dalam diagram pai yang sangat presisi di bagian belakang karung.
+
+## Anomali Pertama dan Spiral Keraguan
+
+Pagi pertama dengan Veritas WeighMaster 5000, Barnaby melakukan ritual penimbangan dengan khidmat. Ia menempatkan timbangan di titik lantai kamar mandi yang telah ia ukur kerataannya menggunakan laser level. Ia menahan napas, memastikan tidak ada aliran udara mikro yang bisa memengaruhi sensor. Angka digital biru berpendar: 78.4321 kg. Barnaby mencatatnya dengan puas di spreadsheet 'Data Biometrik Harian'.
+
+Lalu, ia pergi ke dapur untuk memulai proyek sourdough-nya. Ia membuka karung Tepung Spelt Organik Cahaya Bulan. Aroma samar—seperti ozon bercampur roti panggang samar dan sedikit harapan yang terlupakan—menguar. Debu tepung yang sangat halus melayang sesaat di udara sebelum mengendap di lengan piyama Barnaby. Ia mengukur 500 gram tepung dengan timbangan dapur digitalnya (model berbeda, syukurlah), mencampurnya dengan air yang telah ia ukur suhunya hingga 0.1 derajat Celsius, dan mengaduk adonan starter-nya.
+
+Karena penasaran, dan karena ia adalah Barnaby, ia kembali ke kamar mandi untuk menimbang ulang dirinya. Ia melangkah ke Veritas WeighMaster 5000. Angka biru berpendar: 81.9876 kg.
+
+Barnaby membeku. Kenaikan 3.5555 kg dalam waktu kurang dari sepuluh menit? Itu secara termodinamika mustahil, kecuali ia baru saja menelan seekor kucing ukuran sedang tanpa menyadarinya. Ia turun, menarik napas, dan naik lagi. 81.9875 kg. Turun lagi. Naik lagi. 81.9877 kg. Angkanya konsisten dalam ketidakmungkinannya.
+
+Ia memeriksa ulang lantai. Rata. Ia memeriksa baterai timbangan. Penuh. Ia memeriksa dirinya sendiri. Tidak ada kucing yang tertelan. Satu-satunya variabel adalah... tepung. Debu tepung di lengannya. Mungkinkah debu tepung seberat tiga setengah kilogram? Kalkulasi cepat berdasarkan volume dan densitas tepung spelt menunjukkan bahwa ia perlu dilapisi tepung setebal lima sentimeter di seluruh tubuhnya untuk mencapai massa itu. Kondisi yang, ia perhatikan, tidak sedang terjadi.
+
+## Eksperimen, Manual, dan Tetangga yang Terlalu Ceria
+
+Hari-hari berikutnya menjadi kabur oleh serangkaian eksperimen yang semakin aneh. Barnaby menimbang dirinya sebelum menyentuh karung tepung (78.4 kg-an). Ia menimbang dirinya setelah hanya *melihat* karung tepung dari seberang ruangan (tetap 78.4 kg-an). Ia menimbang dirinya setelah memegang karung tepung yang tertutup rapat (78.5 kg-an – mungkin karena sedikit keringat di telapak tangannya?). Ia menimbang dirinya setelah membuka karung dan *membiarkan debu tepung mengendap padanya* (BAM! 81-82 kg). Ia bahkan mencoba menimbang karung tepung itu sendiri di Veritas WeighMaster 5000; timbangan itu hanya menampilkan pesan samar: "Objek Non-Biologis Terdeteksi. Mode Analisis Debu Aktif?" sebelum menunjukkan berat normal karung tersebut.
+
+Ia berkonsultasi dengan manual Veritas WeighMaster 5000, sebuah buku setebal batu bata yang lebih banyak membahas filsafat pengukuran daripada cara kerja timbangan. Ada bab tentang "Pengaruh Medan Kuantum Lokal pada Persepsi Massa", "Algoritma Prediktif Berbasis Suasana Hati Pengguna", dan sebuah apendiks tentang cara membersihkan permukaan timbangan dengan kain mikrofiber yang diberkati secara sonik (kain dijual terpisah, tentu saja). Tidak ada yang menyebutkan tentang tepung terigu yang bisa menambah berat badan secara instan melalui kontak kulit. Di halaman 478, ada catatan kaki kecil yang hampir tak terlihat: *"Fitur Kompensasi Medan Statis Sub-Dermal (KMSSD) aktif secara default untuk akurasi optimal di lingkungan bermuatan tinggi."* Barnaby mengabaikannya sebagai jargon pemasaran yang tidak relevan. Kesalahan besar.
+
+Tetangganya, Brenda, seorang wanita dengan optimisme abadi dan koleksi celemek bertema kucing yang mengkhawatirkan, tidak membantu. "Oh, Barnaby," katanya sambil menyodorkan sepiring muffin blueberry yang mencurigakan, "Mungkin kamu hanya stres karena roti sourdough itu? Santai saja! Angka di timbangan itu tidak penting, yang penting 'rasa' di hati!" Barnaby menolak muffin itu (kandungan gulanya tidak terukur) dan bergumam tentang anomali fisika fundamental. Brenda hanya tersenyum lebih lebar.
+
+## Pencerahan yang Mengandung Listrik Statis
+
+Barnaby mulai curiga pada tepung itu sendiri. Mungkinkah "Cahaya Bulan" dalam namanya bersifat literal? Apakah tepung itu mengandung partikel eksotis dari luar angkasa? Apakah para biarawan itu sebenarnya alien yang menyamarkan teknologi anti-gravitasi sebagai produk organik? Ia menatap karung tepung itu seolah-olah karung itu bisa tiba-tiba mengaku. Karung itu tetap diam, seperti seharusnya sebuah karung tepung. Ini adalah jalan buntu yang dilapisi gluten.
+
+Putus asa, ia kembali ke manual, mencari kata kunci "tepung" atau "kontaminasi partikulat". Tidak ada hasil. Lalu ia teringat catatan kaki tentang KMSSD. Mungkinkah? Ia mencari informasi tentang Tepung Spelt Organik Cahaya Bulan secara online. Selain testimonial dari para pembuat roti yang terlalu antusias, ia menemukan blog sains amatir yang membahas tentang bagaimana proses penggilingan batu tertentu dapat menghasilkan tepung dengan muatan elektrostatis yang sangat tinggi, terutama jika digiling di lingkungan dengan kelembaban rendah seperti... katakanlah... lereng gunung terpencil saat bulan purnama. "Partikelnya," tulis blogger itu, "cenderung 'melompat' dan menempel pada permukaan apa pun dengan muatan berlawanan."
+
+Sebuah bola lampu—yang mungkin juga sedikit bermuatan statis—menyala di kepala Barnaby. Veritas WeighMaster 5000, dengan sensornya yang terlalu canggih dan fitur KMSSD yang tidak perlu, tidak mengukur *penambahan massa* tubuhnya. Ia mengukur *medan elektrostatis* dari awan debu Tepung Spelt Organik Cahaya Bulan yang menempel padanya! Algoritma bodoh timbangan itu, yang dirancang untuk mengkompensasi hal-hal seperti pakaian astronot atau medan energi alien (mungkin?), salah mengartikan muatan statis dari debu tepung sebagai peningkatan densitas tubuh atau semacam anomali bio-elektrik lainnya, lalu menerjemahkannya menjadi... kilogram ekstra.
+
+Itu adalah penjelasan yang sangat bodoh, sangat rumit, sangat tidak perlu, dan oleh karena itu, sangat mungkin benar dalam alam semesta yang tampaknya menjalankan dirinya sendiri berdasarkan aturan komedi situasi kosmik.
+
+## Kesimpulan yang Tidak Terlalu Memuaskan
+
+Barnaby tidak tahu harus tertawa atau menangis. Ia telah menghabiskan seminggu terakhir mempertanyakan kewarasannya, hukum fisika, dan kemungkinan adanya konspirasi tepung antariksawan, padahal penyebabnya adalah kombinasi dari tepung yang terlalu bersemangat secara elektrik dan timbangan badan yang terlalu pintar untuk kebaikannya sendiri.
+
+Ia memandang Veritas WeighMaster 5000, lalu ke karung Tepung Spelt Organik Cahaya Bulan. Ada pilihan yang harus dibuat. Ia bisa membuang timbangan itu. Ia bisa membuang tepung itu. Ia bisa mencoba menetralkan muatan statis dapurnya. Atau...
+
+Malam itu, Brenda melihat siluet aneh dari jendela dapurnya. Barnaby Pooter sedang menguleni adonan sourdough di dapurnya. Tanpa busana. Dengan ekspresi konsentrasi yang sama seperti biasanya. Sepertinya ia telah menemukan solusi paling praktis, jika bukan yang paling bermartabat, untuk masalah fisika fundamentalnya. Veritas WeighMaster 5000 mungkin masih melaporkan fluktuasi aneh berdasarkan tingkat kelembaban kulitnya, tapi setidaknya, tepung itu tidak lagi menjadi faktor utama dalam persamaan absurditas hariannya. Angka boleh saja berbohong, tapi roti sourdough yang enak adalah kebenaran universal. Atau begitulah yang ia coba yakinkan pada dirinya sendiri.
+
+---
+**Illustration:** "A skinny, bewildered man wearing only boxer shorts standing on a futuristic, glowing bathroom scale in a tiled bathroom. He is lightly dusted head-to-toe in flour. The scale's display shows an absurdly high weight like '182.5432 kg!' with a small icon of a lightning bolt next to it. In the background, a bag labeled 'Lunar Loaf Luminary Flour' sits innocently on the toilet tank, maybe with tiny sparkles around it."

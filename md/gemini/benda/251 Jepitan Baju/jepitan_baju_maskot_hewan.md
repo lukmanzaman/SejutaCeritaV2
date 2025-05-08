@@ -1,0 +1,44 @@
+# Opera Sabun Jepitan Berang Berang
+
+## Mengenai Akuntan, Amfibi, dan Ambisi yang Aneh
+
+Budi Santoso pernah menjadi seorang akuntan. Pekerjaan yang solid, terhormat, dan melibatkan tingkat bahaya yang dapat diprediksi—risiko tertinggi biasanya adalah teriris kertas atau mengalami kebosanan akut hingga mempertanyakan tujuan keberadaan semesta saat menyusun laporan kuartalan ketiga. Namun, serangkaian peristiwa yang melibatkan kesalahpahaman tentang pajak pertambahan nilai, seekor burung dara pengantar surat yang disorientasi, dan keputusan karier yang sangat buruk di tengah malam, membuatnya kini berdiri di tengah keriuhan Pameran Produk Rumah Tangga Tahunan Kota Pracimantoro, memegang tali kekang seekor berang-berang.
+
+Berang-berang itu bernama Reginald. Bukan kostum berang-berang berisi manusia berkeringat yang mempertanyakan pilihan hidupnya, melainkan berang-berang asli, lengkap dengan gigi seri yang mampu menggerogoti pohon kecil dan pandangan mata yang menyiratkan pengetahuan mendalam tentang dinamika fluida serta ketidakpedulian total pada konsep kepemilikan pribadi. Reginald adalah maskot terbaru—dan mungkin satu-satunya maskot amfibi semi-akuatik di dunia pemasaran deterjen—untuk produk "Bersih Cemerlang!", deterjen lokal yang mengklaim bisa menghilangkan noda kopi, saus tomat, dan rasa malu eksistensial dari pakaian Anda (klaim terakhir ini masih dalam tahap pengujian).
+
+Tugas Budi sederhana: memastikan Reginald tampak menggemaskan, tidak menggigit anak-anak yang mencoba menarik kumisnya, dan yang paling penting, tidak menyebabkan insiden internasional skala kecil. Tugas ini terbukti jauh lebih sulit daripada menyeimbangkan neraca keuangan perusahaan multinasional yang curang. Terutama karena Reginald memiliki satu kebiasaan yang sangat spesifik dan merepotkan: obsesi terhadap jepitan baju.
+
+## Revolusi Plastik Kecil Berkilauan
+
+Awalnya tampak tidak berbahaya. Seekor berang-berang menyukai benda kecil berwarna-warni? Wajar saja. Hewan memang aneh. Budi hanya perlu memastikan kantongnya selalu penuh jepitan baju murah sebagai pengalih perhatian. Namun, Reginald bukanlah berang-berang biasa. Dia memiliki selera. Dia tidak tertarik pada jepitan baju plastik murahan berwarna pastel pudar yang bisa dibeli lusinan seharga receh. Reginald mendambakan kualitas. Jepitan kayu dengan pegas kuat. Jepitan baja tahan karat yang berkilauan di bawah lampu neon pameran. Jepitan dengan desain ergonomis yang aneh.
+
+Dalam dua hari pertama pameran, Reginald telah berhasil mengumpulkan koleksi jepitan baju yang mengesankan, yang disembunyikannya di bawah tumpukan brosur "Bersih Cemerlang!" di sudut stan. Koleksinya mencakup spesimen dari setidaknya tujuh stan berbeda dan dua jemuran warga di gang belakang gedung pameran. Keluhan mulai berdatangan. Seorang penjual panci anti lengket mengeluh kehilangan jepitan keberuntungannya (berbentuk bebek karet). Seorang demonstrator blender super cepat kehilangan jepitan yang menahan kabel mikrofonnya tepat di tengah presentasi smoothie bayam yang berakhir bencana.
+
+Budi mulai merasa tekanan yang bahkan tidak pernah ia rasakan saat audit pajak mendadak. Panitia pameran, yang dipimpin oleh Ibu Ratmi, seorang wanita dengan sanggul sekokoh benteng dan tatapan yang bisa membekukan nitrogen cair, memberinya peringatan terakhir. "Satu jepitan lagi, Pak Budi," katanya dengan suara tenang yang berbahaya, "dan berang-berang Anda akan menjadi bintang tamu tak diundang di acara masak sup besok pagi."
+
+Di tengah kekacauan ini, muncul pula Kolonel Kukuruyuk, maskot dari merek deterjen saingan, "Kilau Abadi". Kolonel Kukuruyuk adalah seorang pria bertubuh gempal bernama Slamet yang terperangkap dalam kostum ayam jago raksasa, lengkap dengan paruh plastik dan tatapan mata manik-manik yang kosong. Kolonel Kukuruyuk tampak selalu berada di dekat Reginald, mengamati dengan intensitas yang tidak wajar untuk seekor unggas promosi. Budi curiga, tapi sulit untuk menuduh seekor ayam jago plastik raksasa melakukan spionase industri atau pencurian jepitan.
+
+## Misteri Jepitan Platinum dan Aroma Salmon Asap
+
+Puncaknya terjadi pada hari ketiga. Sebuah jepitan baju yang sangat spesifik dilaporkan hilang dari ruang VIP pameran. Jepitan ini bukan sembarang jepitan. Ini adalah milik pribadi istri Walikota Pracimantoro, Nyonya Agnetta Permatasari-Wijaya, seorang sosialita yang terkenal karena seleranya yang... unik. Jepitan itu, menurut laporan panik dari asisten pribadi Nyonya Walikota, terbuat dari platinum murni, bertatahkan berlian-berlian kecil seukuran semut, dan dirancang oleh seorang desainer perhiasan Swiss yang biasanya hanya membuat jam tangan untuk diktator negara kecil.
+
+Mengapa Nyonya Walikota membawa jepitan baju semahal itu ke pameran produk rumah tangga? Rupanya, ia menggunakannya untuk menjepit kantong salmon asap impor favoritnya agar tetap segar di dalam tas pendingin mini yang selalu dibawanya. Logika di baliknya, menurut asistennya, adalah "kepraktisan absolut"—platinum tidak akan berkarat.
+
+Kecurigaan segera tertuju pada Reginald. Seekor berang-berang pencuri jepitan berkeliaran di dekat ruang VIP? Itu terlalu kebetulan. Ibu Ratmi dan dua petugas keamanan berwajah kaku mendekati stan "Bersih Cemerlang!" dengan aura penghakiman ilahi. Budi sudah pasrah. Karirnya sebagai pawang berang-berang tampaknya akan berakhir tragis.
+
+Namun, saat itulah sesuatu yang aneh terjadi. Reginald, yang biasanya acuh tak acuh pada kekacauan di sekitarnya selama ada jepitan untuk dikunyah, tiba-tiba menjadi gelisah. Dia mengendus-endus udara, matanya terpaku pada Kolonel Kukuruyuk yang berdiri canggung di dekat pintu keluar darurat. Lalu, dengan kecepatan yang mengejutkan untuk mamalia gempal, Reginald melesat, bukan ke arah tumpukan jepitannya, tapi langsung ke arah sang Kolonel.
+
+Terjadi pergumulan singkat yang melibatkan bulu ayam palsu, suara pekikan teredam dari dalam kostum, dan dengusan puas seekor berang-berang. Ketika debu (dan beberapa bulu ayam) mereda, Reginald duduk dengan bangga di atas perut Kolonel Kukuruyuk yang terkapar, sambil mengunyah sesuatu. Bukan jepitan platinum. Tapi sepotong kecil salmon asap.
+
+Dari saku kostum ayam yang robek, sebuah benda berkilauan jatuh ke lantai. Jepitan baju platinum milik Nyonya Walikota.
+
+## Epilog Deterjen dan Kejelasan yang Mencurigakan
+
+Investigasi singkat (yang dipimpin oleh Budi, karena Ibu Ratmi terlalu sibuk menenangkan Nyonya Walikota yang histeris tentang kontaminasi salmon oleh air liur berang-berang) mengungkapkan kebenaran. Pak Slamet, alias Kolonel Kukuruyuk, telah mencuri jepitan itu. Motifnya bukan nilai perhiasannya, tapi sabotase. Dia berencana menaruh jepitan itu di sarang Reginald untuk menjatuhkan citra "Bersih Cemerlang!" dan memenangkan kontrak pasokan deterjen eksklusif untuk jaringan hotel baru milik Nyonya Walikota.
+
+Bagaimana Reginald tahu? Ternyata, berang-berang itu tidak tertarik pada kilauan platinum atau berlian. Dia tertarik pada aroma samar namun kuat dari salmon asap kualitas terbaik yang menempel pada jepitan itu. Obsesinya pada jepitan hanyalah efek samping dari indra penciumannya yang luar biasa tajam dan kecintaannya pada ikan lezat. Dia mencuri jepitan-jepitan lain karena, yah, dia berang-berang, dan itulah yang berang-berang lakukan. Tapi jepitan platinum itu istimewa karena baunya seperti surga ikan.
+
+Pak Slamet dipecat dan mungkin menghadapi tuntutan hukum (atau setidaknya larangan seumur hidup dari semua pameran produk rumah tangga di Pracimantoro). Reginald, secara tidak sengaja, menjadi pahlawan. "Bersih Cemerlang!" mendapatkan publisitas besar. Budi Santoso? Dia mendapatkan kenaikan gaji kecil dan tanggung jawab baru: memastikan pasokan salmon asap berkualitas tinggi untuk Reginald setiap hari. Dia masih belum yakin apakah ini peningkatan karier atau hanya bentuk lain dari neraka akuntansi, tapi setidaknya sekarang pekerjaannya tidak terlalu membosankan. Walaupun, tentu saja, bahaya digigit berang-berang yang sedang ngidam salmon asap kini menjadi risiko kerja yang nyata. Dunia memang tempat yang aneh, terutama jika melibatkan jepitan baju dan amfibi pemasaran.
+
+---
+**Illustration:** "A comical scene inside a trade show booth: a real otter named Reginald, wearing a tiny 'Bersih Cemerlang!' bib, sits triumphantly atop a deflated Colonel Sanders-esque chicken mascot costume (revealing a sweaty man inside). Reginald is happily munching on a piece of smoked salmon, ignoring a scattered pile of colourful clothes pegs and one absurdly fancy platinum clothes peg glinting nearby. A bewildered accountant-type man (Budi) wearing a cheap suit looks on with a mix of horror and resignation, holding an empty leash. In the background, stern-faced event officials look displeased under a banner reading 'Pameran Produk Rumah Tangga Tahunan'."

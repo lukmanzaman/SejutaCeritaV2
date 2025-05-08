@@ -1,0 +1,68 @@
+# Riwayat Lampu Tidur dan Lorong Apatis
+
+Parto Kleptowirejo bukanlah pencuri biasa; barang curiannyalah yang memilihnya. Terutama lampu tidur. Ia akan mengunjungi rumah teman, kantor kelurahan, atau bahkan klinik sunat modern, dan entah bagaimana, saat pulang, sebuah lampu tidur baru—seringkali dengan desain yang mempertanyakan selera estetika umat manusia—sudah bersemayam manis di tas jinjingnya yang terbuat dari kulit imitasi durian. Parto tidak pernah mengerti bagaimana ini terjadi, tapi ia sudah pasrah menerima takdirnya sebagai kolektor lampu tidur tanpa sengaja. Koleksi terbarunya, yang ia dapatkan setelah menghadiri rapat RT yang membahas urgensi pengecatan ulang gapura kompleks (diputuskan warna 'Senja di Atas Pabrik Tahu'), adalah spesimen yang paling membingungkan: Lampu Ngantuk Abadi.
+
+Lampu itu berbentuk seperti ikan *blobfish* yang sedang merenungi kegagalan finansialnya, terbuat dari bahan aneh menyerupai pati tapioka yang dipadatkan hingga tingkat kekerasan batu apung. Saat dinyalakan, ia tidak hanya memancarkan cahaya kuning redup yang membuat mata ingin segera mengundurkan diri dari tugasnya, tapi juga mengeluarkan dengungan lembut seperti dengkuran hamster yang bermimpi dikejar roda raksasa, serta aroma samar roti panggang gosong bercampur penyesalan masa lalu. Parto meletakkannya di nakas samping tempat tidurnya, di antara tumpukan kuitansi pembayaran cicilan panci multifungsi dan buku "101 Cara Melipat Kaus Kaki Secara Efisien".
+
+## ## Gang Buntu Tempat Waktu Bercengkerama dengan Kemalasan
+
+Parto tinggal di Kota Aglomerasi Karet, sebuah kota yang bangga dengan warisan karetnya sampai-sampai trotoarnya pun terbuat dari ban bekas yang didaur ulang, memberikan sensasi membal menyenangkan di setiap langkah—meskipun agak merepotkan saat hujan karena genangan air jadi ikut membal. Di ujung jalan tempat kontrakannya berada, terdapat sebuah anomali urban yang dikenal sebagai Gang Buntu Tak Berujung. Nama ini sedikit menipu; gang itu jelas-jelas buntu, tembok semen kusam menghadang di ujungnya, dihiasi mural abstrak hasil vandalisme remaja tanggung yang mencoba mengekspresikan kebingungan hormonal mereka. Namun, disebut 'Tak Berujung' karena siapa pun yang masuk ke dalamnya seringkali lupa jalan keluar. Bukan karena tersesat secara fisik, melainkan karena gang itu memancarkan aura apatis yang begitu kuat, membuat orang lebih memilih duduk termangu di bangku reyot, membahas topik sepenting perbedaan rasa antara mi instan rasa soto ayam merek A dan B, atau merenungkan misteri mengapa kaus kaki selalu kehilangan pasangannya di mesin cuci.
+
+Warga Gang Buntu Tak Berujung adalah komunitas tersendiri. Ada Bu Susi Susanti Susanto, seorang wanita paruh baya yang mendedikasikan hidupnya merajut sweter warna-warni untuk tiang listrik di sepanjang gang, meyakini bahwa tiang-tiang itu kedinginan di malam hari. Lalu ada Pak De Dur Durman, pensiunan penjaga pintu perlintasan kereta api yang kini menjadi filsuf jalanan. Teorinya yang paling terkenal adalah bahwa Gang Buntu Tak Berujung sebenarnya adalah entitas hidup yang berkomunikasi melalui bungkus jajanan yang dibuang sembarangan; setiap merek dan komposisi rasa memiliki makna tersembunyi. "Lihat," katanya suatu hari pada Parto sambil menunjuk bungkus keripik kentang rasa rumput laut, "Ini jelas pertanda bahwa alam semesta sedang ingin kita lebih banyak mengonsumsi serat." Parto hanya mengangguk sopan, pikirannya lebih sibuk bertanya-tanya apakah ia sudah mematikan keran air di kamar mandi.
+
+## ## Cahaya yang Berbau Roti Gosong dan Menunjukkan Jalan (atau Tidak)
+
+Malam itu, Parto tidak bisa tidur. Dengungan Lampu Ngantuk Abadi terasa lebih insistensi dari biasanya, seperti nyamuk yang baru saja minum kopi espreso dobel. Cahayanya yang redup memproyeksikan pola-pola aneh ke dinding kamar Parto yang bercat hijau alpukat pudar. Awalnya Parto mengira itu hanya efek samping dari bahan tapioka yang meragukan, mungkin semacam halusinasi visual akibat paparan cahaya beraroma penyesalan. Namun, ketika ia memicingkan mata dan memiringkan kepala 47 derajat ke kiri (sudut optimal untuk mengamati keanehan, menurut artikel yang pernah ia baca di majalah misteri obskur), Parto menyadari sesuatu.
+
+Pola-pola itu bergerak perlahan, bergeser dan membentuk... sebuah peta. Bukan peta harta karun atau peta dunia, melainkan peta Gang Buntu Tak Berujung. Detailnya luar biasa akurat, mulai dari posisi bangku reyot tempat Pak De Dur Durman biasa mangkal, hingga lokasi persis tempat Bu Susi menyimpan benang rajut cadangannya (di dalam kaleng biskuit Khong Guan kosong di balik pot lidah mertua). Yang paling menarik adalah sebuah garis putus-putus bercahaya yang menunjuk ke satu titik di tembok ujung gang – sebuah retakan samar yang selama ini Parto abaikan, tertutup sebagian oleh poster lusuh iklan terapi ayam karet yang menjanjikan "keseimbangan kokok dalam hidup Anda". Garis itu seolah menunjukkan jalan keluar.
+
+"Aha!" pikir Parto, meskipun ia tidak yakin 'aha' untuk apa. Apakah ini solusi untuk misteri Gang Buntu Tak Berujung? Apakah Lampu Ngantuk Abadi adalah artefak kuno yang ditakdirkan untuk membebaskan jiwa-jiwa apatis di sana? Atau mungkin ini hanya fitur tambahan yang tidak sengaja terprogram oleh pabrik lampu di Cikarang yang sedang mencoba inovasi baru setelah bosan membuat lampu berbentuk nanas? Entahlah. Yang jelas, Parto merasa terpanggil. Mungkin karena rasa penasaran, mungkin karena ia baru saja kehabisan topik obrolan dengan cicak di plafon kamarnya. Dengan Lampu Ngantuk Abadi di tangan (yang ternyata cukup berat dan agak lengket), Parto melangkah keluar menuju gang misterius itu. Cahaya beraroma roti gosong kini terasa seperti pemandu sorak yang agak depresi.
+
+## ## Ekspedisi Nekat Berbekal Tapioka Bercahaya
+
+Memasuki Gang Buntu Tak Berujung di malam hari terasa berbeda. Aura apatisnya menebal, bercampur dengan aroma masakan makan malam dari rumah-rumah sekitar dan desahan kolektif orang-orang yang merenungkan pilihan hidup mereka sambil menonton sinetron. Parto mengangkat Lampu Ngantuk Abadi tinggi-tinggi. Cahayanya yang redup cukup untuk menerangi jalan setapak yang retak-retak, namun juga cukup aneh untuk menarik perhatian.
+
+"Wah, lampu baru, To?" sapa Bu Susi dari balik tumpukan sweter tiang listrik setengah jadi. Matanya yang biasanya sayu tampak sedikit berbinar melihat benda berbentuk *blobfish* itu. "Lucu bentuknya. Kayak ubi cilembu yang gagal move on."
+
+"Eh, iya, Bu. Pinjaman," jawab Parto sekenanya, berusaha terdengar normal padahal sedang memegang lampu yang mungkin merupakan kunci dimensi lain atau sekadar produk gagal.
+
+"Mau ke mana malam-malam bawa lampu begitu?" tanya Pak De Dur Durman, yang sedang serius mengamati formasi tiga bungkus permen jahe di dekat tempat sampah. "Menurut interpretasi bungkus ini, ada energi signifikan yang bergerak menuju ujung gang. Mungkin kamu?"
+
+Parto, yang merasa agak aneh karena lampu di tangannya seperti mengamini ucapan Pak De dengan dengungan yang sedikit lebih keras, hanya bergumam, "Ada urusan sebentar, Pak De." Ia fokus pada proyeksi peta dari lampu itu, yang kini menari-nari di atas permukaan tembok ujung gang yang lembap. Garis putus-putus itu dengan jelas menunjuk ke retakan di balik poster terapi ayam karet.
+
+Dengan sedikit usaha, Parto menyingkap poster yang sudah rapuh itu. Benar saja, ada retakan vertikal yang cukup lebar untuk diselipi badan kurus seperti miliknya (hasil diet tidak sengaja karena terlalu sering lupa makan siang). Cahaya dari lampu menyorot ke dalam celah itu, mengungkapkan kegelapan pekat yang anehnya tidak terasa mengancam, malah seperti... mengundang dengan sopan.
+
+"Hati-hati, To," kata Bu Susi. "Jangan sampai tersasar ke dimensi lain. Nanti susah cari tukang ojeknya."
+
+Pak De Dur Durman menambahkan, "Kalau ketemu entitas kosmik, titip salam. Bilang Pak De masih menunggu jawaban soal misteri kaus kaki hilang."
+
+Parto menelan ludah, yang terasa seperti campuran debu dan keberanian basi. Ia memegang Lampu Ngantuk Abadi erat-erat, cahaya roti gosongnya kini terasa seperti satu-satunya jangkar kewarasan di tengah absurditas ini. Ia menarik napas dalam-dalam, mencium aroma khas gang (campuran tanah lembap, deterjen murah, dan kepasrahan), lalu menyelipkan diri melalui retakan itu.
+
+## ## Labirin Miniatur dan Siklus Tak Berarti
+
+Di balik retakan itu bukanlah jalan keluar menuju dunia lain atau kebebasan dari jerat apatis Gang Buntu Tak Berujung. Yang Parto temukan adalah sebuah ruangan kecil, sempit, dan... sangat mirip dengan Gang Buntu Tak Berujung, hanya saja dalam skala yang jauh lebih mini. Seperti sebuah diorama yang dibuat oleh seseorang dengan terlalu banyak waktu luang dan obsesi terhadap gang buntu. Temboknya terbuat dari bahan yang sama, bahkan ada versi miniatur dari bangku reyot dan pot lidah mertua Bu Susi.
+
+Dan di tengah ruangan miniatur itu, di atas sebuah nakas kecil yang juga merupakan replika persis nakas di kamar Parto, terdapat sebuah lampu. Lampu itu... identik dengan Lampu Ngantuk Abadi yang sedang ia pegang. Bentuk *blobfish*, bahan tapioka padat, semuanya sama. Lampu miniatur ini tidak menyala.
+
+Parto berdiri terpaku. Dengungan dari lampu di tangannya semakin pelan, cahayanya meredup. Proyeksi peta di dinding kini bergeser, tidak lagi menunjukkan jalan 'keluar', tapi malah menunjuk ke lampu miniatur di depannya. Dengan perasaan campur aduk antara kecewa, bingung, dan sedikit geli, Parto menyalakan lampu miniatur itu.
+
+Lampu miniatur itu menyala dengan cahaya kuning redup yang sama, mengeluarkan dengungan hamster yang identik, dan aroma roti gosong plus penyesalan yang familiar. Namun, proyeksi yang muncul di dinding ruangan miniatur itu berbeda. Bukan peta Gang Buntu Tak Berujung. Melainkan peta kamar tidur Parto sendiri. Garis putus-putus bercahaya itu menunjuk dengan presisi ke satu titik: kolong tempat tidurnya.
+
+Lampu Ngantuk Abadi yang asli di tangan Parto tiba-tiba padam total. Mati suri. Dengungannya lenyap, cahayanya hilang, menyisakan benda tapioka berbentuk ikan sedih yang dingin dan lengket. Parto merasa seperti baru saja menyelesaikan sebuah teka-teki silang yang jawabannya ternyata adalah "tidak ada jawaban".
+
+Ia membalikkan badan, keluar dari retakan, kembali ke Gang Buntu Tak Berujung yang 'asli'. Bu Susi dan Pak De Dur Durman masih di sana, kini terlibat dalam perdebatan sengit mengenai apakah awan berbentuk seperti sendok garpu adalah pertanda akan datangnya musim diskon peralatan makan. Mereka bahkan tidak menyadari kepergian dan kembalinya Parto. Aura apatis gang seolah menyelimutinya kembali, membuatnya merasa perjalanan singkatnya tadi hanyalah mimpi demam akibat terlalu banyak makan dodol ban dalam (penganan khas Kota Aglomerasi Karet yang rasanya persis seperti namanya).
+
+## ## Kembali ke Awal, atau Akhir dari Sebuah Obsesi Lampu
+
+Parto berjalan gontai kembali ke kontrakannya, membawa Lampu Ngantuk Abadi yang kini tak lebih dari pemberat kertas berbentuk aneh. Ia masuk ke kamarnya, suasana terasa sama seperti sebelumnya, hanya saja kini tanpa dengungan dan aroma roti gosong. Karena penasaran, atau mungkin karena sudah tidak ada hal lain yang lebih baik untuk dilakukan, ia berlutut dan mengintip ke kolong tempat tidurnya.
+
+Di sana, di antara debu, beberapa kelereng yang hilang, dan seekor laba-laba yang sedang merajut mahakaryanya, tergeletak sebuah benda: diorama. Diorama yang sangat detail dari Gang Buntu Tak Berujung. Lengkap dengan tembok ujung gang, bangku reyot, pot lidah mertua, bahkan figur-figur miniatur yang luar biasa mirip Bu Susi yang sedang merajut, Pak De Dur Durman yang menunjuk bungkus permen, dan... dirinya sendiri, Parto Kleptowirejo, berdiri di depan retakan sambil memegang miniatur Lampu Ngantuk Abadi.
+
+Parto terduduk lemas di lantai kamarnya yang dingin. Ia menatap diorama itu, lalu menatap lampu tapioka yang mati di tangannya. Jadi, lampu itu bukan peta jalan keluar. Mungkin itu peta jalan masuk? Atau hanya sebuah lelucon kosmik yang rumit? Atau mungkin hanya produk cacat dari pabrik yang sama yang juga memproduksi sisir tanpa gigi dan jam dinding yang berjalan mundur setiap Selasa Kliwon?
+
+Ia tidak tahu, dan anehnya, ia tidak terlalu peduli lagi. Keinginannya untuk mengoleksi lampu tidur tiba-tiba menguap, digantikan oleh ketertarikan baru yang muncul entah dari mana: mengumpulkan kenop pintu antik. Ya, kenop pintu. Terasa lebih solid, lebih bisa diandalkan. Setidaknya kenop pintu punya fungsi yang jelas, tidak seperti lampu berbentuk ikan sedih yang memberimu peta menuju replika dirimu sendiri di kolong tempat tidurmu.
+
+Parto menyimpan Lampu Ngantuk Abadi yang sudah padam itu di sudut tergelap lemarinya, di belakang tumpukan majalah bekas berisi tips berkebun di lahan sempit. Ia mengambil diorama Gang Buntu Tak Berujung dan meletakkannya dengan hati-hati di atas meja belajarnya. Mungkin suatu saat ia akan menambahkan miniatur dirinya yang sedang memoles kenop pintu. Hidup memang absurd, pikirnya sambil meregangkan badan, tapi setidaknya di Kota Aglomerasi Karet, trotoarnya membal. Itu sudah cukup menghibur untuk saat ini.
+
+---
+**Illustration:** "A slightly gloomy, narrow Indonesian alleyway ending in a blank wall covered in faded posters, one for 'Terapi Ayam Karet'. A man, Parto, looking confused, holds aloft a bizarre bedside lamp shaped like a sad blobfish made of solidified tapioca starch. The lamp projects a faint, map-like pattern onto the wall crack. In the foreground, an old woman knits a colorful sweater for a lamp post, while an old man philosophically studies discarded snack wrappers on the ground. The overall atmosphere is mundane yet strangely surreal, with a faint yellow glow from the tapioca lamp smelling faintly of burnt toast."

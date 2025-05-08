@@ -1,0 +1,46 @@
+# Kronik Tungku Dingin dan Misteri Kulit Pisang
+
+## Pagi yang Secara Fundamental Salah
+
+Bagi Bejo, seorang pria yang jadwal hidupnya diatur dengan presisi yang akan membuat malu jam atom Swiss, pagi hari adalah sebuah ritual sakral. Dimulai tepat pukul 05:17 (karena 05:15 terlalu mainstream dan 05:20 terasa agak malas) dengan menyalakan api di tungku menggunakan tiga potong kayu bakar pilihan—tidak lebih, tidak kurang—untuk merebus air bagi secangkir kopi tubruk yang tingkat kekentalannya telah ia sempurnakan selama dua dekade terakhir. Namun, pagi ini, alam semesta tampaknya memutuskan untuk sedikit bermain-main dengan kewarasan Bejo. Tumpukan kayu bakar yang semalam masih gagah berdiri di samping dapur, kini lenyap seolah ditelan lubang hitam mini yang secara spesifik hanya menyukai selulosa kering.
+
+Kepala Bejo berputar, mencoba memproses anomali ini. Mungkinkah rayap? Tapi rayap super efisien yang bisa menghabiskan setengah meter kubik kayu dalam semalam tanpa meninggalkan jejak serbuk kayu? Atau mungkin tetangganya, Pak Karto, akhirnya menyerah pada godaan untuk membangun replika bahtera Nuh skala 1:100 di halaman belakang rumahnya? Pikiran-pikiran ini berputar liar sebelum Bejo menyadari sesuatu yang lebih aneh lagi. Di tempat kayu bakar itu seharusnya berada, kini tergeletak dengan khidmat: sebuah tulang ayam sisa makan malam, sepotong kulit pisang yang mulai menghitam, dan tiga biji nangka yang tampak merenung. Tersusun rapi membentuk formasi segitiga yang membingungkan.
+
+"Ini... tidak tercantum dalam jadwal," gumam Bejo pada dirinya sendiri, merasa fondasi realitasnya sedikit bergeser.
+
+## Epidemi Kelangkaan Kayu dan Kelimpahan Sampah yang Artistik
+
+Bejo segera menyadari bahwa masalahnya bukan hanya miliknya. Seluruh Desa Sukamundur (nama yang ironis mengingat keadaan saat ini) terbangun dalam kondisi pra-industri yang tidak diinginkan. Tidak ada kayu bakar. Di mana-mana. Dari gubuk paling sederhana hingga rumah Pak Lurah yang baru dicat ulang dengan warna hijau stabilo yang menyilaukan, semua tumpukan kayu lenyap. Dan sebagai gantinya, setiap depan pintu dihiasi pajangan kurasi sampah organik yang membingungkan. Tulang-belulang, kulit buah, sisa sayuran—semua ditata dengan presisi geometris yang aneh.
+
+Kepantikan menyebar lebih cepat daripada gosip tentang perselingkuhan kambing Pak RT. Bu Siti, wanita yang keyakinannya pada hal-hal gaib berbanding terbalik dengan pengetahuannya tentang fisika dasar, segera mendeklarasikan bahwa ini adalah pertanda dari "Penunggu Pohon Beringin yang Sedang Diet". Ia mulai membangun altar kecil di depan rumahnya, menggunakan kulit pisang sebagai fokus utama pemujaan. "Lihat lekukannya!" serunya pada siapa saja yang mau (atau tidak mau) mendengar. "Ini jelas peta menuju kebijaksanaan... atau mungkin resep sambal baru."
+
+Pak Lurah, seorang pria yang percaya bahwa setiap masalah bisa diselesaikan dengan membentuk komite dan mengeluarkan surat edaran, segera bertindak. Ia mengumumkan pembentukan "Satuan Tugas Investigasi Kelangkaan Sumber Daya Energi Biomassa dan Analisis Simbolisme Limbah Kuliner" (disingkat Satgas IKSDEBASKL, karena akronim yang lebih pendek dianggap kurang berwibawa). Rapat pertama Satgas berlangsung selama empat jam dan hanya menghasilkan tiga kesimpulan: 1) Kayu bakar memang hilang. 2) Sampah itu ada di sana. 3) Perlu rapat lanjutan untuk membahas metode rapat selanjutnya.
+
+## Penyelidikan Pragmatis di Tengah Kegilaan Mistis
+
+Sementara sebagian besar desa tenggelam dalam interpretasi tulang ayam dan meditasi kulit pisang, Bejo, dengan kopinya yang tertunda dan tingkat kafein darah yang anjlok drastis, memutuskan untuk melakukan sesuatu yang radikal: mencari bukti. Ia mengabaikan altar Bu Siti yang kini dihiasi kelopak bunga kamboja dan beberapa tutup botol bekas ("Untuk menambah energi positif," jelas Bu Siti). Ia meneliti tanah di sekitar bekas tumpukan kayu bakarnya.
+
+Di sana, di antara debu dan kerikil, ia menemukan jejak. Bukan jejak kaki manusia. Bukan juga jejak hewan ternak biasa. Bentuknya aneh, seperti perpaduan antara kaki bebek dan sirip ikan, namun dengan bekas cakaran kecil yang tajam. Dan yang lebih aneh, ada serpihan kecil yang berkilauan. Bukan serpihan kayu. Bejo memungutnya. Terasa dingin dan halus. Logam? Plastik? Sesuatu yang tidak seharusnya ada di desa terpencil ini.
+
+Bejo mengikuti jejak aneh itu, yang secara misterius mengarah ke pinggir hutan lebat di batas desa, tempat yang biasanya hanya dikunjungi oleh para pencari jamur yang putus asa atau remaja yang ingin menguji nyali (dan biasanya kembali dengan cerita tentang suara-suara aneh yang ternyata adalah perut mereka sendiri yang keroncongan). Jejak itu semakin jelas, dan kini terdengar suara-suara... seperti konstruksi? Dengungan rendah, ketukan ritmis, dan sesekali bunyi percikan air.
+
+## Pertemuan Tingkat Tinggi dengan Arsitek Berbulu
+
+Apa yang ditemukan Bejo di tepi sungai kecil di dalam hutan melampaui semua teori konspirasi yang paling liar sekalipun. Di sana, berdiri sebuah struktur bendungan mini yang rumit, dibangun dengan presisi teknik yang mengejutkan. Dan yang membangunnya adalah... sekelompok berang-berang. Tapi ini bukan berang-berang biasa yang suka mengunyah kayu seenaknya. Makhluk-makhluk ini tampak sangat terorganisir. Beberapa memakai helm konstruksi mini berwarna kuning cerah. Satu bahkan terlihat memegang sesuatu yang mirip gulungan cetak biru, menunjuk-nunjuk ke arah tumpukan kayu bakar—kayu bakar seluruh desa!—yang kini menjadi bagian dari fondasi bendungan raksasa itu.
+
+Seekor berang-berang yang tampak lebih besar, mungkin mandornya, mendekati Bejo. Ia memakai rompi oranye kecil dan mengeluarkan serangkaian decitan dan kibasan ekor yang terdengar sangat berwibawa. Bejo, tentu saja, tidak mengerti sepatah katapun. Untungnya, tepat pada saat itu, Pak Lurah dan sisa anggota Satgas IKSDEBASKL muncul, terengah-engah setelah mengikuti Bejo (karena rapat lanjutan dibatalkan mendadak demi "inspeksi lapangan").
+
+Pak Lurah, yang selalu siap dengan teknologi terbaru (meskipun jarang mengerti cara menggunakannya), mengeluarkan ponsel pintarnya. "Tenang, saya baru mengunduh aplikasi 'Penerjemah Fauna Lintas Spesies Pro Max'," katanya bangga. Setelah beberapa kali salah pencet dan hampir memesan pizza ke tengah hutan, aplikasi itu akhirnya berhasil menerjemahkan decitan sang mandor berang-berang.
+
+Ternyata, para berang-berang ini adalah bagian dari "Korps Insinyur Berang-Berang Internasional" (divisi lokal), yang sedang mengerjakan proyek ambisius "Sistem Irigasi Antar-Lembah 5.0". Mereka membutuhkan material bangunan dalam jumlah besar (yaitu, kayu bakar desa) dan, dalam buku panduan operasional mereka (yang tampaknya ditulis oleh berang-berang lain yang kurang paham ekonomi), sisa makanan adalah bentuk kompensasi standar yang dianggap bernilai tinggi. Mereka mengira telah melakukan barter yang adil.
+
+## Resolusi dan Kopi yang Akhirnya Terseduh
+
+Negosiasi berlangsung alot. Para berang-berang bersikeras bahwa tulang ayam dan kulit pisang memiliki nilai tukar yang setara dengan kayu jati kualitas ekspor. Pak Lurah mencoba menjelaskan konsep inflasi dan nilai intrinsik. Bu Siti menawarkan diri menjadi mediator spiritual, yang segera ditolak oleh kedua belah pihak. Akhirnya, Bejo, didorong oleh keinginan membara untuk secangkir kopi, mengusulkan solusi: Desa akan menyediakan pasokan sisa makanan secara teratur (dikumpulkan dan diolah oleh "Dinas Pertukaran Materi Organik dan Sumber Daya Alam Alternatif" yang baru dibentuk), sebagai ganti sebagian kayu bakar dikembalikan dan bendungan dialihkan sedikit agar tidak menenggelamkan ladang jagung Pak Karto.
+
+Para berang-berang, setelah berkonsultasi cepat (melibatkan banyak decitan dan kibasan ekor), setuju. Kayu bakar mulai dikembalikan, meskipun tidak semua. Kehidupan di Desa Sukamundur perlahan kembali normal, atau senormal mungkin ketika Anda tahu tetangga sungai Anda adalah sindikat konstruksi berang-berang berskala global.
+
+Bejo akhirnya bisa menikmati kopinya, meskipun rasanya sedikit berbeda. Mungkin karena airnya, mungkin karena kesadaran bahwa rutinitas paginya kini secara fundamental bergantung pada negosiasi antarspesies yang rumit. Bu Siti tetap menyimpan beberapa kulit pisang terbaiknya di altar. "Kau tidak pernah tahu kapan akan ada krisis spiritual lagi," katanya bijak. Dan di suatu tempat di hutan, para berang-berang melanjutkan pekerjaan mereka, kini dengan pasokan kompos berkualitas tinggi dan pemahaman yang sedikit lebih baik tentang ekonomi manusia—meskipun mereka masih berpikir tulang ayam sedikit *underrated*.
+
+---
+**Illustration:** "A middle-aged man in simple village clothes (Bejo) standing bewildered by a riverbank, facing a group of busy beavers wearing tiny yellow construction hard hats. The beavers are working on an elaborate, miniature dam made partially of stacked firewood. One large beaver in a tiny orange vest holds a rolled-up blueprint, gesturing towards the dam. In the background, confused villagers, including a woman holding a banana peel reverently (Bu Siti) and a man in official-looking clothes holding a smartphone (Pak Lurah), peek from behind trees. The scene should have a slightly absurd, comical, yet detailed feel, in a quaint rural setting."

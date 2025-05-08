@@ -1,0 +1,50 @@
+# Insiden Kristal Berakar
+
+## Prolog Tentang Teh dan Ancaman Kebotakan
+
+Di kota kecil Borington-on-the-Wold, sebuah tempat yang namanya terdengar seperti dirancang oleh komite yang sangat lelah, hiduplah seorang pria bernama Barnaby Finch. Barnaby adalah tipe pria yang jadwal hariannya bisa diatur dengan ketepatan pergerakan planet, asalkan planet-planet tersebut juga berhenti sejenak untuk minum teh pada pukul empat sore tepat. Obsesinya pada teh hanya dilampaui oleh satu hal: kekhawatirannya yang membayangi tentang garis rambutnya yang secara perlahan tapi pasti melakukan manuver mundur strategis dari dahinya. Setiap pagi, ia akan menghabiskan waktu yang tidak proporsional di depan cermin, menganalisis setiap helai rambut seolah-olah sedang memeriksa peta invasi yang rumit.
+
+Sumber gula untuk teh sore Barnaby, dan memang untuk sebagian besar penduduk Borington, adalah Pabrik Gula "Manis Sejagad". Pabrik ini berdiri megah (atau setidaknya, berdiri cukup besar dan terbuat dari batu bata) di pinggir kota, memompa keluar aroma manis yang samar pada hari Senin hingga Jumat, dan aroma yang agak mirip karamel gosong pada hari Selasa ketika mesin pembersih filter dijadwalkan beroperasi. Pabrik ini adalah jantung ekonomi kota, sumber kebanggaan lokal, dan penyebab utama mengapa dokter gigi di kota sebelah mampu membeli mobil sport baru setiap tahun.
+
+Tanpa diketahui oleh Barnaby dan sebagian besar penduduk Borington, di sudut gudang pabrik yang jarang digunakan, tersembunyi sebuah laboratorium kecil yang disewa oleh entitas bernama "Follicle Fiesta Inc.". Dipimpin oleh Dr. Alistair Rambutan, seorang pria yang antusiasmenya pada folikel rambut hanya bisa disaingi oleh alerginya yang parah terhadap bulu kucing (yang ironisnya sering ia lupakan), laboratorium ini sedang mengembangkan serum penumbuh rambut revolusioner. Serum ini, yang masih dalam tahap uji coba super rahasia, memiliki potensi untuk membuat padang gurun Sahara terlihat seperti hutan hujan Amazon dalam semalam, setidaknya secara teoretis dan pada skala kulit kepala tikus laboratorium. Detail kecil ini, seperti banyak detail kecil lainnya dalam hidup, sedang menunggu saat yang tepat untuk menyebabkan kekacauan skala besar.
+
+## Sendok Teh, Label yang Tertukar, dan Secangkir Bencana
+
+Agnes Periwinkle adalah Kepala Bagian Kontrol Kualitas di "Manis Sejagad". Pekerjaannya melibatkan tingkat ketelitian yang biasanya hanya ditemukan pada pembuat jam tangan Swiss atau orang yang mencoba merakit furnitur Swedia tanpa instruksi. Namun, Agnes memiliki satu kelemahan: koleksi sendok teh antiknya. Suatu Selasa sore yang menentukan, saat seharusnya mengawasi pelabelan drum-drum bahan baku, Agnes terpaku pada layar komputernya, terlibat dalam perang penawaran sengit untuk sendok teh perak era Victoria yang sangat langka bergambar Ratu Victoria sedang minum teh (meta sekali, bukan?).
+
+Dalam ketergesaannya untuk mengalahkan penawar saingan bernama 'Spoonatic72', Agnes secara tidak sengaja menempelkan label "Gula Mentah Kualitas Super - Batch 7B" pada sebuah drum yang seharusnya berlabel "Konsentrat Follicle Fiesta XG-9000 - SANGAT EKSPERIMENTAL - JANGAN DIMAKAN!". Drum berisi cairan kental berwarna amber yang berbau samar seperti rumput laut dan harapan itu pun, tanpa terdeteksi, meluncur mulus ke jalur produksi utama. Beberapa jam kemudian, ribuan kantong gula edisi spesial "Ekstra Manis Lokal Khas Borington" (dengan sedikit tambahan *tendangan* yang tidak terduga) siap didistribusikan.
+
+Keesokan harinya, Barnaby Finch, kehabisan gula, mampir ke toko kelontong lokal dan membeli sekantong gula edisi spesial tersebut. "Ekstra Manis Lokal," gumamnya setuju. "Pasti bagus untuk teh soreku." Dia tidak tahu betapa "bagus" dan betapa "lokal" efeknya nanti. Sore itu, ia menyeduh teh Earl Grey favoritnya, menambahkan tiga sendok teh penuh gula baru itu – satu lebih banyak dari biasanya, karena mengapa tidak? Rasanya memang sedikit... berbeda. Ada nuansa *zesty* yang aneh, tapi Barnaby menganggapnya sebagai bagian dari "Khas Borington".
+
+## Pertumbuhan yang Meresahkan dan Teori Konspirasi Lokal
+
+Beberapa hari kemudian, Barnaby terbangun dan merasa ada yang aneh. Saat bercermin, ia terkesiap. Garis rambutnya tidak hanya berhenti mundur, tetapi juga melancarkan serangan balasan yang agresif. Rambutnya lebih tebal, lebih berkilau, dan tampak sedikit... marah. Namun, bukan itu saja. Alisnya, yang biasanya merupakan dua garis tipis yang sopan, kini telah bersatu di tengah dalam sebuah formasi lebat yang menyerupai ulat bulu raksasa yang sedang tidur siang. Dan, yang lebih mengkhawatirkan, bulu hidungnya kini mencapai panjang yang membuatnya bisa dikepang jika ia mau.
+
+Barnaby bukan satu-satunya. Di seluruh Borington, fenomena serupa mulai bermunculan. Pak Pos, Godfrey, yang kepalanya plontos selama dua dekade terakhir, kini memiliki rambut gondrong ala bintang rock tahun 70-an. Nyonya Higgins, pustakawan kota yang terkenal dengan kumis tipisnya yang nyaris tak terlihat, kini memiliki kumis lebat yang bisa membuat iri seorang kolonel tentara. Kepanikan ringan, seperti gerimis yang tak kunjung reda, mulai menyelimuti kota.
+
+Teori-teori mulai bermunculan liar. Ada yang menyalahkan pipa air baru yang dipasang minggu lalu. Ada yang curiga pada pabrik acar di kota sebelah (meskipun tidak jelas bagaimana acar bisa menumbuhkan rambut). Ada pula yang menunjuk jari pada keluarga pendatang baru yang pindah ke rumah tua di ujung jalan, mengklaim mereka membawa "energi aneh". Narator cerita ini, yang duduk di kedai kopi sambil mengamati kekacauan dengan geli, lebih cenderung percaya bahwa ini adalah hukuman ilahi karena kota itu memilih nama "Borington-on-the-Wold".
+
+Sementara itu, gula "Ekstra Manis Lokal" terus terjual habis. Beberapa orang, seperti Barnaby, mulai curiga pada gula tersebut, tetapi yang lain justru memburunya. Para pria botak menganggapnya sebagai keajaiban, sementara beberapa wanita diam-diam berharap gula itu bisa menebalkan bulu mata mereka (spoiler: tidak, tapi bisa menebalkan bulu ketiak secara eksponensial).
+
+## Penemuan Dr. Rambutan dan Pengakuan Agnes
+
+Di laboratorium "Follicle Fiesta", Dr. Alistair Rambutan mulai panik. Sampel konsentrat XG-9000 andalannya hilang. Ia sudah mencari di bawah meja, di belakang lemari pendingin, bahkan di dalam teko tehnya (kebiasaan lama). Kemudian, ia melihat berita lokal di TV tentang "Wabah Rambut Aneh di Borington". Alisnya terangkat (alisnya sendiri normal, syukurlah). Sebuah firasat buruk mulai merayapinya, firasat yang terasa seperti campuran asam lambung dan firasat buruk lainnya.
+
+Dengan gemetar, ia menelepon "Manis Sejagad". Panggilan itu melewati serangkaian operator, manajer tingkat menengah, dan sistem menu suara yang tampaknya dirancang untuk menguji kesabaran seorang santo, sebelum akhirnya sampai ke Agnes Periwinkle.
+
+Agnes, yang masih sedikit pusing karena kalah dalam lelang sendok teh (Spoonatic72 sialan!), awalnya menolak klaim Dr. Rambutan. Namun, ketika sang dokter menyebutkan nomor batch XG-9000, sesuatu berbunyi di benak Agnes. Bukan alarm bahaya, tapi lebih seperti denting sendok teh perak yang jatuh ke lantai marmer. Dengan perasaan ngeri yang perlahan merambat, ia memeriksa kembali catatan inventarisnya dan log lelang online-nya. Di sana, terpampang jelas: nomor batch drum yang hilang cocok dengan waktu ketika ia menawar sendok teh bergambar Ratu Victoria. "Oh, gula," bisiknya pelan, sebuah umpatan yang sangat tepat dalam situasi tersebut.
+
+Investigasi internal pabrik (yang melibatkan banyak formulir rangkap tiga dan rapat yang membosankan) mengkonfirmasi bencana tersebut. Konsentrat penumbuh rambut super kuat telah masuk ke dalam pasokan gula kota.
+
+## Akibat Manis yang Berakar Kuat
+
+Penarikan produk besar-besaran segera diluncurkan. Pengumuman dipasang di balai kota, di surat kabar lokal, dan dibacakan dengan nada monoton oleh penyiar radio lokal di antara lagu-lagu easy listening. Proses pengembalian gula terkontaminasi melibatkan pengisian formulir yang begitu rumit sehingga beberapa warga lebih memilih menyimpan gula berisiko itu daripada menghadapinya. Formulir itu menanyakan hal-hal seperti "Di mana Anda menyimpan gula tersebut?" dan "Apakah Anda melihat pertumbuhan rambut yang tidak biasa pada hewan peliharaan Anda setelah kontak dengan gula?".
+
+Dr. Rambutan, merasa bertanggung jawab, mulai bekerja keras mengembangkan "Anti-Follicle Fiesta", sebuah serum penawar. Rumor mengatakan prototipe awal menyebabkan rambut rontok dalam pola geometris yang aneh, tetapi ini tidak pernah dikonfirmasi secara resmi.
+
+Kehidupan di Borington-on-the-Wold perlahan kembali normal, meskipun "normal" sekarang memiliki definisi yang sedikit lebih berbulu. Godfrey si Pak Pos memutuskan untuk mempertahankan rambut gondrongnya, menjadi daya tarik wisata lokal yang tak terduga. Nyonya Higgins menemukan bahwa kumis barunya memberinya otoritas yang lebih besar saat menagih denda buku yang terlambat.
+
+Dan Barnaby Finch? Dia belajar menerima alis ulat bulunya, bahkan memberinya nama (Ferdinand). Dia juga mengurangi konsumsi gulanya secara drastis dan beralih ke teh hijau tanpa pemanis, meskipun sesekali, saat tidak ada yang melihat, dia akan menuangkan sedikit gula "Ekstra Manis Lokal" yang disimpannya di toples biskuit darurat. Bagaimanapun, sedikit pertumbuhan ekstra tidak pernah benar-benar menyakiti siapa pun, bukan? Kecuali mungkin jika tumbuh di telapak tangan. Itu agak merepotkan saat berjabat tangan. Kota itu, entah bagaimana, menjadi sedikit kurang *boring*. Mungkin hanya sedikit lebih *hairy*.
+
+---
+**Illustration:** "A middle-aged man, Barnaby Finch, staring in horror at his reflection in a bathroom mirror. His eyebrows have merged into one enormous, bushy unibrow resembling a giant caterpillar. Next to the sink sits a steaming cup of tea and an open bag of sugar labeled 'Borington's Own Extra Sweet Local Sugar', with a few crystals spilled on the counter. The man's expression is a mixture of shock, disbelief, and mild panic."

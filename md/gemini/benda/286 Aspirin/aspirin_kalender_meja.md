@@ -1,0 +1,52 @@
+# Pil Penghilang Hari
+
+### Di Mana Waktu Sedikit Goyah
+
+Barnaby Bumble adalah pria yang hidup berdasarkan presisi jadwal yang membosankan. Bukan jenis presisi seorang ahli bedah saraf atau pembuat bom, melainkan presisi monoton seorang akuntan junior di Departemen Verifikasi Ketebalan Amplop Surat Dinas (DVKA SD), sebuah entitas birokrasi yang keberadaannya hanya diketahui oleh mereka yang cukup sial untuk bekerja di sana dan petugas kebersihan yang sesekali menyedot debu di bawah meja mereka. Setiap pagi pukul 8:59, Barnaby akan duduk, menyetel kursinya ke ketinggian 73,4 cm (diukur dengan penggaris lipat warisan kakeknya), dan tepat pukul 9:00, dia akan mengambil spidol merahnya untuk menandai tanggal hari itu di kalender mejanya. Kalender itu sendiri adalah sebuah artefak murahan bertema "Pemandangan Bendungan yang Moderat Indah", hadiah dari seminar "Optimalisasi Penggunaan Stapler Secara Berlebihan" yang pernah diikutinya tiga tahun lalu.
+
+Rutinitas lain yang tak kalah sakral adalah konsumsi aspirin pada pukul 15:00 tepat. Bukan karena Barnaby sering sakit kepala – faktanya, kepalanya terasa baik-baik saja hampir sepanjang waktu – tetapi karena suatu hari, lima tahun lalu, dia pernah sakit kepala hebat tepat jam tiga sore, dan sebutir aspirin merek "MungkinBantu" secara ajaib (atau kebetulan) meredakannya. Sejak saat itu, tindakan meminum aspirin jam tiga sore menjadi semacam ritual pencegahan, seperti menaruh bawang putih di jendela untuk mengusir vampir yang mungkin sedang iseng lewat koridor kantor.
+
+Semuanya berjalan seperti mesin jam yang sedikit berkarat hingga suatu Selasa pagi. Barnaby, dengan spidol merah siap di tangan, menatap kalender mejanya. Kemarin adalah tanggal 13 Maret. Hari ini seharusnya tanggal 14 Maret. Dan memang, di kotak kecil itu tertulis "14 Maret". Masalahnya, kotak *sebelumnya*, yang seharusnya 13 Maret, kini juga bertuliskan "14 Maret". Dan kotak *sebelum* itu, yang dulunya 12 Maret, entah bagaimana telah mengubah dirinya menjadi "14 Maret" juga. Tiga hari berturut-turut adalah 14 Maret. Barnaby merasakan denyutan samar di pelipisnya. Ini jelas di luar parameter operasional normal. Tanpa pikir panjang, ia meraih botol aspirin "MungkinBantu" dan menelan sebutir, meskipun jam baru menunjukkan pukul 9:04.
+
+### Teori Konspirasi dan Filateli yang Tidak Membantu
+
+Kabar tentang anomali kalender Barnaby menyebar lebih cepat daripada gosip tentang siapa yang menghabiskan biskuit terakhir di pantry. Agnes Periwinkle, rekan kerja Barnaby yang duduk di kubikel seberang dan memiliki spesialisasi dalam menemukan konspirasi di balik hal-hal sepele seperti jenis penjepit kertas yang digunakan departemen, segera muncul di sisi meja Barnaby dengan tatapan penuh kemenangan.
+
+"Sudah kuduga," desis Agnes, matanya menyipit menatap kalender yang menampilkan tiga tanggal 14 Maret berjajar seperti bebek karet di arena menembak. "Ini ulah mereka."
+"Mereka siapa, Agnes?" tanya Barnaby, mencoba mengabaikan fakta bahwa kalendernya sekarang menampilkan "14 Maret (Revisi B)" di kotak keempat.
+"Perusahaan kertas! Siapa lagi?" Agnes membungkuk lebih dekat, suaranya turun menjadi bisikan konspiratif. "Mereka bekerja sama dengan produsen tinta spidol merah. Mereka membuat kalender yang secara perlahan mencuci otak kita untuk melupakan hari-hari tertentu, membuat kita lebih mudah dikendalikan. Dan aspirin itu," dia menunjuk botol "MungkinBantu" dengan jari menuduh, "itu plasebo yang dirancang untuk menenangkan kita agar tidak mempertanyakan realitas yang runtuh di depan mata kita!"
+"Tapi... ini hanya kalender," bantah Barnaby lemah. "Dan aspirin ini cukup manjur saat saya benar-benar sakit kepala."
+"Itulah yang *mereka* ingin kau percayai, Barnaby!" seru Agnes, sebelum kembali ke kubikelnya untuk mulai menyusun memo internal tentang potensi bahaya klip kertas bermagnet.
+
+Merasa tidak tercerahkan oleh teori Agnes, Barnaby memutuskan untuk mencari nasihat dari sumber yang lebih tinggi: Tuan Reginald Piffle, kepala departemen DVKA SD. Tuan Piffle adalah pria yang baik hati namun fokusnya cenderung melayang ke arah koleksi perangko pribadinya yang luas. Barnaby mengetuk pintu kantor Tuan Piffle, yang dihiasi plakat kuningan bertuliskan "Mungkin Ada di Dalam, Mungkin Juga Tidak".
+
+"Masuk, Bumble, masuk!" sambut Tuan Piffle, tidak mengalihkan pandangan dari kaca pembesarnya yang terarah pada secarik kertas kecil berwarna magenta. "Lihat ini! Perangko capung Liberia tahun 1934, sedikit cacat cetak di bagian antena kiri. Luar biasa, bukan?"
+Barnaby berdeham. "Tuan Piffle, maaf mengganggu, tapi ada sedikit masalah dengan kalender meja saya..."
+"Kalender, ya?" Tuan Piffle akhirnya menatap Barnaby, matanya berbinar karena antusiasme filateli. "Tahukah kau, Bumble, kalender itu seperti perangko. Setiap hari adalah spesimen unik, menunggu untuk dikumpulkan dan dikagumi. Mungkin kau harus mencoba hobi baru? Mengumpulkan tutup botol, misalnya? Sangat menenangkan."
+"Tapi, Pak, kalender saya menunjukkan tanggal yang sama tiga hari berturut-turut..."
+"Ah, konsistensi! Itu bagus dalam sebuah koleksi," potong Tuan Piffle sambil tersenyum. "Sekarang, jika kau permisi, capung Liberia ini tidak akan mengagumi dirinya sendiri." Barnaby mundur perlahan dari kantor, merasa lebih bingung dari sebelumnya.
+
+### Eskalasi Temporal dan Birokrasi Absurd
+
+Hari-hari berikutnya (atau mungkin masih hari yang sama, sulit untuk dikatakan dengan kalender Barnaby) menjadi semakin aneh. Setelah rentetan "14 Maret", kalender itu menampilkan "Rabu Sore nan Cerah", diikuti oleh "Hari Libur Nasional untuk Mengapresiasi Kaus Kaki Bergaris", dan kemudian seminggu penuh halaman kosong yang hanya bertuliskan "Sedang dalam Perbaikan, Mohon Tunggu". Rutinitas Barnaby hancur. Dia tidak tahu kapan harus minum aspirinnya. Dia mulai menandai hari-hari di punggung tangannya, yang membuatnya ditegur oleh bagian SDM karena "vandalisme properti pribadi milik perusahaan (dalam hal ini, tangan)".
+
+Persediaan aspirin "MungkinBantu" miliknya menipis. Kepanikan mulai merayap. Dia memutuskan untuk meminta kalender baru. Ini, tentu saja, melibatkan pengisian Formulir Permintaan Penggantian Alat Tulis Kantor (FPPATK) seri K-42-Ganda-Titik-Dua-Revisi-Omega. Formulir itu membutuhkan tiga bagian: deskripsi kerusakan ("kalender mengalami disorientasi temporal akut"), justifikasi kebutuhan ("ketidakmampuan untuk menentukan apakah hari ini Selasa atau Hari Apresiasi Kaus Kaki"), dan tiga tanda tangan persetujuan dari Kepala Sub-Bagian Perencanaan Kalender, Koordinator Distribusi Spidol Merah, dan Pengawas Kebersihan Lantai Tiga Sayap Barat. Masalahnya, dua dari tiga posisi tersebut telah dihapuskan dalam restrukturisasi lima tahun lalu, dan Pengawas Kebersihan sedang cuti panjang untuk mengikuti retret meditasi diam di pegunungan terpencil. Permintaannya ditolak dengan stempel merah besar: "REFERENSI JABATAN TIDAK VALID".
+
+### Pencerahan di Dasar Botol
+
+Putus asa dan hampir kehabisan pil penyelamatnya, Barnaby menatap botol aspirin "MungkinBantu" yang tinggal menyisakan satu butir. Dia memutarnya di tangannya, mencari sedikit kenyamanan dalam bentuk plastiknya yang familiar. Lalu matanya menangkap sesuatu: tulisan super kecil, hampir mikroskopis, tercetak di bawah label, tersembunyi di balik kode batang. Dia menyipitkan mata, meminjam kaca pembesar Agnes (yang sedang sibuk menyelidiki pola jahitan di karpet kantor).
+
+Tulisan itu berbunyi: *"Peringatan: Konsumsi berlebihan dapat menyebabkan efek samping ringan termasuk pusing, mual, dan distorsi persepsi temporal minor pada alat pencatat waktu berbasis selulosa yang berada dalam radius tiga meter dari pengguna. Disarankan untuk tidak mengoperasikan mesin berat atau kalender meja setelah mengonsumsi. Jangan gunakan jika segel rusak atau jika Anda berencana mengetahui hari apa sebenarnya."*
+
+Sebuah bola lampu imajiner meledak di atas kepala Barnaby, jenis bola lampu hemat energi yang butuh beberapa saat untuk mencapai kecerahan penuh. Dia teringat sesuatu. Seminar "Optimalisasi Penggunaan Stapler Secara Berlebihan" tiga tahun lalu... seminar yang memberinya kalender "Pemandangan Bendungan yang Moderat Indah"... bukankah seminar itu juga disponsori oleh... PharmaxiCorp, produsen aspirin "MungkinBantu"? Mereka bahkan memberikan sampel gratis di akhir acara. Botol pertamanya! Dia telah menggunakan merek yang sama sejak saat itu, membelinya dalam kemasan ekonomis super besar. Kalender dan aspirin itu berasal dari sumber yang sama, sebuah paket hadiah korporat yang tanpa disadari telah mendistorsi ruang-waktu pribadinya.
+
+### Menuju Normalitas yang Membosankan (Relatif)
+
+Dengan penemuan ini, Barnaby membuat keputusan radikal: dia berhenti minum aspirin "MungkinBantu". Hari pertama terasa aneh. Pukul 15:00 datang dan pergi tanpa ritual pil. Dia hanya minum segelas air putih, yang terasa sangat... normal. Ajaibnya, keesokan harinya, kalender mejanya kembali menampilkan tanggal yang benar: 28 Maret. Memang, ada sedikit sisa keanehan – tanggal 29 Maret ditandai sebagai "Hari Kesadaran Quark Nasional" – tetapi setelah itu, April berjalan mulus tanpa insiden temporal.
+
+Agnes Periwinkle tampak kecewa karena teori konspirasi perusahaan kertasnya tidak terbukti, tetapi dengan cepat mengalihkan perhatiannya pada potensi bahaya radiasi dari mesin fotokopi. Tuan Piffle, saat berpapasan dengan Barnaby di lorong, bertanya dengan ramah, "Bagaimana koleksi tutup botolmu, Bumble? Sudah menemukan varian soda jahe edisi terbatas tahun 1988?"
+
+Barnaby kembali ke rutinitasnya, meskipun sedikit dimodifikasi. Dia masih menandai kalendernya (yang sekarang sudah normal) setiap pagi, tetapi ritual aspirin jam tiga sore diganti dengan peregangan ringan dan menatap ke luar jendela selama lima menit. Itu mungkin tidak mencegah sakit kepala hipotetis di masa depan, tetapi setidaknya itu tidak membuat hari Selasa terasa seperti berlangsung selama seminggu. Hidup kembali membosankan, tapi setidaknya membosankan secara kronologis.
+
+---
+**Illustration:** "A bewildered office worker in a drab, excessively beige cubicle staring intently at a desk calendar showing bizarre, nonsensical dates like '32nd February' and 'Slightly Later Than Wednesday', while anxiously clutching an oversized, suspiciously generic plastic bottle labeled 'MaybeHelp Aspirin - Now with Less Temporal Certainty!'. In the dimly lit background, a paranoid coworker is seen examining a paperclip with a magnifying glass, and the oblivious boss type is enthusiastically showing off a postage stamp depicting a blurry badger."

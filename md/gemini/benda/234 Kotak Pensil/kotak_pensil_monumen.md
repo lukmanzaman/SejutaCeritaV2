@@ -1,0 +1,48 @@
+# Tugu Peringatan Entah Apa
+
+## Kota yang Selalu Lupa Membawa Payung
+
+Kota Gerimis Permanen memiliki dua ciri khas utama. Pertama, seperti namanya, kota ini dilanda gerimis yang tak kenal lelah. Bukan hujan deras yang dramatis, melainkan gerimis konstan yang cukup untuk membuat Anda basah kuyup jika berdiri di luar selama lebih dari tujuh belas detik, namun terlalu sepele untuk dianggap layak membawa payung. Akibatnya, sebagian besar penduduknya menjalani hidup dalam kondisi lembap permanen dan sedikit kesal. Ciri khas kedua adalah obsesi kota ini terhadap pembangunan monumen. Bukan monumen pahlawan perang atau peristiwa bersejarah penting, melainkan monumen untuk hal-hal seperti "Hari Menemukan Kaus Kaki yang Hilang Sebelah" atau "Peringatan Ketika Lift Macet Tapi Musiknya Bagus".
+
+Yang terbaru, dan sejauh ini yang paling membingungkan, adalah "Monumen Kealpaan Kolektif". Diresmikan dengan upacara yang dihadiri oleh pejabat kota yang setengah basah dan tiga ekor kucing liar yang tampak tertarik pada pita peresmian, monumen ini berdiri di tengah alun-alun utama. Bentuknya... sulit dideskripsikan. Bayangkan sebuah gurita yang mencoba bermain terompet sambil menyeimbangkan tumpukan piring keramik di atas kepalanya, lalu semuanya membeku dalam bentuk logam kusam setinggi dua puluh meter. Atau mungkin tidak. Deskripsi yang paling akurat mungkin adalah "sesuatu yang tinggi dan agak bengkok".
+
+## Birokrat dan Efek Samping Aneh
+
+Pak Barnabas Sulingga adalah Kepala Sub-Bagian Verifikasi Estetika Monumen Kota (sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan pengisian formulir rangkap lima tentang tingkat kekusaman patung). Ia dipanggil ke alun-alun seminggu setelah peresmian Monumen Kealpaan Kolektif karena laporan-laporan aneh mulai bermunculan. Warga yang beraktivitas di sekitar monumen mulai mengalami serangan lupa yang spesifik dan mengganggu.
+
+"Saya sedang berjalan menuju kantor," keluh seorang wanita kepada Pak Barnabas, sambil mengeringkan rambutnya yang lembap dengan sapu tangan, "lalu tiba-tiba saya lupa tujuan hidup saya. Bukan dalam arti filosofis, lho. Saya benar-benar lupa apakah saya mau membeli roti, membayar tagihan listrik, atau mencuri flamingo dari kebun binatang."
+
+Seorang pria lain melaporkan lupa cara mengedipkan mata secara bergantian. "Saya hanya bisa mengedip dengan kedua mata sekaligus sekarang," katanya dengan putus asa. "Rapat dewan direksi jadi sangat canggung."
+
+Pak Barnabas, seorang pria dengan kumis yang dipotong rapi dan ekspresi wajah permanen seolah-olah dia baru saja menelan lalat, mendengarkan dengan saksama. Ini jelas melampaui mandatnya yang biasanya hanya berkisar pada apakah warna perunggu sebuah patung sudah cukup "bermartabat" atau belum. Satu-satunya petunjuk yang dia miliki adalah bahwa semua insiden terjadi dalam radius lima puluh meter dari monumen baru yang bentuknya seperti kecelakaan di pabrik alat musik tiup itu.
+
+## Arsitek yang Hilang dan Harta Karun Kayu
+
+Arsitek monumen tersebut, seorang pria eksentrik bernama Arif Bijaksana, telah menghilang secara misterius tepat setelah upacara peresmian. Dia dikenal karena ide-idenya yang... inovatif. Proyek sebelumnya termasuk air mancur yang hanya menyala saat tidak ada orang yang melihat dan bangku taman yang dirancang khusus untuk membuat orang merasa sedikit tidak nyaman. Kepergiannya menambah lapisan misteri pada situasi yang sudah membingungkan ini.
+
+Satu-satunya barang peninggalan Arif yang ditemukan di lokasi proyek adalah sebuah kotak pensil kayu tua yang tergeletak di bawah salah satu 'tentakel' monumen. Kotak itu tampak biasa saja, sedikit lapuk karena gerimis abadi, dengan ukiran inisial "A.B." yang samar. Pak Barnabas mengambilnya, lebih karena kebiasaan birokrat untuk mengumpulkan barang bukti (atau sekadar barang) daripada karena firasat tertentu. Anehnya, memegang kotak pensil itu terasa... normal. Tidak ada dorongan tiba-tiba untuk melupakan nama ibu kandungnya sendiri.
+
+## Eskalasi Kelupaan dan Teori Konspirasi Donat
+
+Hari-hari berikutnya, efek lupa semakin parah dan semakin absurd. Seorang polisi lalu lintas lupa apa arti lampu merah dan menyebabkan kemacetan terburuk dalam sejarah kota (yang, mengingat lalu lintas Kota Gerimis Permanen biasanya lancar karena semua orang lebih suka berjalan kaki dalam kelembapan, adalah pencapaian yang cukup signifikan). Kepala koki restoran paling mewah di kota lupa cara merebus air. Teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan (yang di Kota Gerimis Permanen berarti *setiap saat*). Ada yang menyalahkan sinyal ponsel 5G, konspirasi pemerintah untuk menjual lebih banyak suplemen peningkat memori, hingga kutukan dari serikat pembuat donat karena monumen itu menghalangi pemandangan toko donat terbaik di kota.
+
+Pak Barnabas, yang entah bagaimana kebal terhadap efek lupa selama dia memegang atau berada di dekat kotak pensil Arif Bijaksana, menjadi pusat perhatian yang tidak diinginkan. Orang-orang mulai mengikutinya berkeliling, berharap kedekatannya dengan kotak kayu itu akan memberikan semacam perlindungan dari amnesia acak. Alun-alun kota kini dipenuhi kerumunan orang yang memegangi kotak pensil mereka sendiri dengan penuh harap, menciptakan pemandangan yang tampak seperti pertemuan klub penggemar alat tulis yang sangat putus asa.
+
+## Rahasia di Dalam Kotak (dan Sedikit Kelembapan)
+
+Merasa terdesak, dan sedikit lelah karena terus-menerus diikuti oleh orang-orang yang lupa cara memakai celana dengan benar, Pak Barnabas memutuskan untuk memeriksa kotak pensil itu lebih teliti. Mengingat kunci kombinasi untuk membuka kotak pensil modern saja sudah sulit, membuka kotak kayu tua yang engselnya berkarat karena gerimis abadi ternyata membutuhkan upaya yang luar biasa dan bantuan seorang ahli kunci yang untungnya belum lupa keahliannya (meskipun dia sempat lupa di mana meletakkan peralatannya selama dua puluh menit).
+
+Di dalamnya, bukan pensil warna-warni atau rautan yang hilang. Hanya ada satu benda: sebuah alat kecil menyerupai remote control televisi dari tahun 1980-an, dengan beberapa tombol berlabel tulisan tangan Arif Bijaksana yang nyaris tak terbaca karena tinta yang sedikit luntur. Ada tombol bertuliskan "Volume Kenangan", "Filter Nostalgia", dan sebuah tombol merah besar dengan tulisan "JANGAN DITEKAN KECUALI BENAR-BENAR LUPA DI MANA MENARUH KUNCI RUMAH". Di bawah remote itu, secarik kertas catatan yang lembap menjelaskan segalanya, atau setidaknya, mencoba.
+
+"Monumen ini," tulis Arif, "bukanlah penyebab lupa. Ia adalah *Resonator Empati Amnestik*. Dirancang untuk menyerap kenangan-kenangan tidak menyenangkan, trauma kecil, dan semua momen memalukan yang ingin dilupakan warga kota. Semacam terapi publik berskala besar! Remote ini untuk mengatur intensitasnya. Aku menyetelnya ke level 'Sedikit Lupa Hal Sepele' untuk uji coba awal. Seharusnya aman..." Di akhir catatan ada tambahan kecil: "PS: Aku rasa aku lupa di mana aku memarkir sepedaku. Atau mungkin aku tidak pernah punya sepeda? Harus kucek nanti."
+
+## Penyetelan Ulang dan Efek Samping Resep Acar
+
+Terungkap sudah. Monumen itu adalah penyerap memori massal yang mengalami malfungsi, kemungkinan karena Arif, dalam kejeniusannya yang eksentrik, menyetel "Volume Kenangan" terlalu tinggi sebelum lupa di mana dia meletakkan remote (dan kemudian lupa jalan pulang). Pak Barnabas, dengan gemetar (sebagian karena tanggung jawab, sebagian karena lembap), mencoba menekan beberapa tombol pada remote antik itu. Setelah beberapa kali percobaan yang secara tidak sengaja membuat seorang pejalan kaki tiba-tiba fasih berbahasa Swahili kuno selama lima detik, dia berhasil menekan kombinasi yang tampaknya menurunkan intensitas penyerapan memori.
+
+Efek lupa massal perlahan mereda. Orang-orang mulai mengingat kembali nama hewan peliharaan masa kecil mereka dan cara menggunakan pembuka kaleng. Namun, ada efek samping baru. Kenangan yang telah 'diserap' oleh monumen tampaknya sedikit 'bocor'. Warga kota mulai mengalami kilasan ingatan acak yang bukan milik mereka. Seorang remaja tiba-tiba teringat dengan jelas detail Perang Dunia Pertama dari sudut pandang seorang prajurit Belgia. Seorang nenek tiba-tiba tahu persis cara meretas sistem keamanan bank (meskipun dia tidak tahu apa itu bank). Dan yang paling umum, banyak orang tiba-tiba teringat resep acar mentimun legendaris milik Nenek Sofia, seorang imigran yang tinggal di kota itu seratus tahun lalu dan resepnya telah lama hilang ditelan waktu (dan kelembapan).
+
+Monumen Kealpaan Kolektif tetap berdiri, kini dengan julukan baru: "Tugu Sesekali Ingat Resep Acar". Arif Bijaksana tidak pernah ditemukan, kemungkinan besar dia memulai hidup baru di kota lain sebagai ahli pembuat acar mentimun yang sangat sukses tapi selalu lupa di mana dia tinggal. Kotak pensil kayu itu kini disimpan di Museum Kota Gerimis Permanen, di dalam kotak kaca kedap udara (lebih untuk melindunginya dari gerimis daripada dari pencuri), dengan label: "Kotak Pensil Penyebab Sakit Kepala Kolektif. Mohon Jangan Disentuh, Mungkin Anda Akan Teringat Cara Merajut Sweater untuk Penguin." Pak Barnabas Sulingga kembali ke pekerjaannya memverifikasi kekusaman patung, merasa sedikit lebih bijaksana, dan sangat, sangat ingin makan acar mentimun.
+
+---
+**Illustration:** "A comically perplexed bureaucrat in a slightly damp suit, holding an old wooden pencil box, standing before a bizarre, abstract metal monument shaped like a tangled octopus playing a trumpet under a relentless drizzle. Around him, citizens walk in a daze, one trying to put a shoe on his hand, another staring intently at a fire hydrant as if trying to remember its name, all under the grey, perpetually drizzling sky of the city."

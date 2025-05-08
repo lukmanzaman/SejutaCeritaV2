@@ -1,0 +1,48 @@
+# Kejuaraan Letusan Natrium Bikarbonat Tingkat RT
+
+## Ketika Sains Rumah Tangga Menjadi Terlalu Serius
+
+Di sudut kota yang terkenal karena tiga hal—kemacetan lalu lintas yang legendaris, populasi kucing liar yang secara statistik tidak mungkin, dan fakta bahwa tidak ada seorang pun yang benar-benar tahu di mana kantor kelurahan berada—terdapat sebuah acara tahunan yang tingkat absurditasnya hanya bisa disaingi oleh rapat perencanaan acara itu sendiri: Kejuaraan Letusan Natrium Bikarbonat Tingkat Rukun Tetangga 07, Kelurahan Mekar Jaya Asri Sejahtera Sentosa (dan seterusnya, nama kelurahan tampaknya diperpanjang setiap tahun berdasarkan sisa anggaran spanduk).
+
+Acara ini, yang entah bagaimana berhasil masuk ke dalam anggaran dana desa di bawah pos "Pemberdayaan Kreativitas Ilmiah Berbasis Kearifan Lokal", pada dasarnya adalah kompetisi membuat gunung berapi dari soda kue dan cuka. Namun, jangan biarkan kesederhanaan premis ini menipu Anda. Panitia, yang sebagian besar terdiri dari pensiunan pegawai tata usaha yang kini memiliki terlalu banyak waktu luang dan kecintaan mendalam pada formulir rangkap tiga, telah berhasil mengubahnya menjadi ajang yang lebih rumit daripada peluncuran roket ke bulan—atau setidaknya, lebih banyak dokumennya.
+
+Peraturan utama, yang tercetak dalam buku panduan setebal 48 halaman (tidak termasuk lampiran dan errata), menyatakan bahwa setiap peserta wajib menggunakan kompor standar rumah tangga sebagai "platform peluncuran". Mengapa kompor? Tidak ada yang benar-benar tahu. Beberapa berteori itu adalah upaya lobi dari produsen kompor lokal. Yang lain menduga itu karena ketua panitia tahun pertama salah membaca "kawah" sebagai "kompor" dalam notulen rapat, dan sejak itu tidak ada yang berani mengoreksinya. Apapun alasannya, kini para peserta harus berhadapan dengan tantangan tambahan: memastikan letusan soda kue mereka tidak hanya spektakuler, tapi juga tidak meninggalkan noda permanen di atas permukaan kompor gas pinjaman dari ibu-ibu PKK.
+
+## Para Peserta dan Kegilaan Metodis Mereka
+
+Tahun ini, lapangan serbaguna RT 07 dipenuhi dengan pemandangan yang aneh. Barisan kompor berbagai merek dan usia berjejer rapi, masing-masing diapit oleh peserta yang tampak tegang. Di satu sisi, ada Pak Barnabas, seorang guru fisika SMP yang menganggap acara ini sebagai kesempatan emas untuk mendemonstrasikan prinsip-prinsip tekanan gas kepada khalayak luas (yang sebagian besar lebih tertarik pada stan es teh di sebelahnya). Kompornya berkilauan, setiap komponennya dilabeli dengan rapi menggunakan selotip kertas. Soda kuenya, menurutnya, memiliki tingkat kemurnian 99.8%, diukur menggunakan spektrometer pinjaman dari laboratorium sekolah (yang mungkin ilegal).
+
+Di sisi lain, berdiri Bu Laksmi, seorang ibu rumah tangga yang pendekatannya lebih bersifat... intuitif. Dia tidak peduli dengan rasio stoikiometri asam-basa. Resepnya diturunkan dari nenek buyutnya, yang konon menggunakan letusan soda kue untuk mengusir roh jahat dari dapur (efektivitasnya masih diperdebatkan, tetapi dapurnya memang selalu bersih). Dia membawa sebotol cuka aren keruh dan sekantong soda kue bermerek "Cap Gunung Meletus Pasti Joss Gandos". Kompornya adalah model lama berbahan bakar minyak tanah, yang mengeluarkan bunyi *nguuung* misterius setiap kali dinyalakan.
+
+Lalu ada Dimas, seorang remaja tanggung yang lebih tertarik pada potensi viral di media sosial daripada sains itu sendiri. Dia telah memasang tiga kamera ponsel di sekitar kompornya, berharap menangkap momen letusan *slow-motion* yang sempurna. Soda kuenya dicampur dengan pewarna makanan berwarna neon dan *glitter* yang bisa dimakan (meskipun tidak ada yang berencana memakan hasil letusannya). Kompornya modern, dilengkapi dengan fitur *timer* digital yang ia gunakan untuk menghitung mundur detik-detik menuju "konten epik".
+
+Dan tentu saja, ada Pak Purnomo, juara bertahan tiga tahun berturut-turut. Tidak ada yang tahu persis bagaimana dia melakukannya. Gunung berapinya tidak terlihat istimewa, soda kuenya tampak biasa, kompornya standar. Namun, setiap tahun, letusannya berhasil mencapai ketinggian yang secara teoretis mustahil, seringkali disertai dengan efek suara *pop* yang memuaskan, dan hampir selalu mendarat tepat di dalam ember penampungan yang disediakan panitia. Rumor beredar bahwa ia menggunakan jenis soda kue khusus yang dipanen dari gua terpencil di dasar laut, atau bahwa kompornya sebenarnya dimodifikasi secara diam-diam dengan teknologi anti-gravitasi. Pak Purnomo sendiri hanya tersenyum misterius ketika ditanya.
+
+## Drama di Atas Tungku
+
+Kompetisi dimulai dengan pidato pembukaan dari Ketua Panitia, Pak Broto, yang berlangsung selama 27 menit dan mencakup sejarah singkat penemuan natrium bikarbonat, pentingnya kerja sama dalam masyarakat, laporan keuangan RT yang tidak relevan, dan sebuah anekdot panjang tentang kucingnya yang bernama "Micin". Akhirnya, dengan suara peluit yang nyaring (dipinjam dari wasit pertandingan sepak bola antar-RT minggu lalu), kompetisi pun dimulai.
+
+Suasana menjadi tegang. Pak Barnabas dengan hati-hati menimbang soda kuenya menggunakan timbangan digital presisi tinggi. Bu Laksmi menggumamkan mantra-mantra pelan sambil mengaduk cukanya dengan sendok kayu keramat. Dimas sibuk mengatur sudut kamera dan memastikan pencahayaannya sempurna. Pak Purnomo, seperti biasa, hanya berdiri tenang, menatap kompornya seolah sedang melakukan percakapan batin yang mendalam dengannya.
+
+Insiden pertama terjadi ketika salah satu peserta, seorang pemuda bernama Kevin yang mencoba menambahkan "tendangan ekstra" dengan mencampur soda kue dengan bubuk cabai, secara tidak sengaja menciptakan aerosol pedas yang membuat separuh penonton dan tiga orang juri batuk-batuk tak terkendali. Dia segera didiskualifikasi berdasarkan peraturan Bab 7, Pasal 3, Ayat c: "Penggunaan aditif yang menyebabkan iritasi pernapasan massal".
+
+Kemudian, kompor Bu Laksmi tiba-tiba mengeluarkan suara *jederrr* keras, diikuti kepulan asap hitam pekat. Ternyata, sumbunya sudah terlalu tua dan memutuskan untuk pensiun dini tepat di tengah kompetisi. Bu Laksmi hanya menghela napas, bergumam tentang "pertanda buruk", dan mulai membereskan peralatannya.
+
+Pak Barnabas, setelah melakukan perhitungan rumit di kalkulator ilmiahnya, dengan penuh percaya diri menuangkan cuka ke dalam replika gunung berapi miniaturnya. Hasilnya adalah letusan yang... sopan. Buihnya naik dengan stabil setinggi 15 sentimeter, bertahan selama tepat 30 detik, lalu surut dengan anggun. Secara teknis sempurna, tetapi kurang memiliki *pizzazz*. Para juri mencatat dengan ekspresi datar.
+
+Giliran Dimas. Dengan teriakan "Untuk konten!", dia menuangkan sebotol penuh cuka berwarna biru neon ke dalam gunung berapinya. Letusannya spektakuler—buih biru dan *glitter* menyembur tinggi ke udara, diiringi sorak-sorai dari teman-temannya. Sayangnya, *glitter* tersebut ternyata tidak seramah lingkungan seperti yang diklaim kemasannya, dan kini menempel permanen pada kemeja batik salah satu juri terhormat. Poin dikurangi untuk "pencemaran estetika dewan juri".
+
+## Misteri Letusan Pamungkas
+
+Akhirnya, tiba giliran Pak Purnomo. Semua mata tertuju padanya. Dengan gerakan yang tenang dan terukur, ia menuangkan sejumlah cuka yang tampak biasa ke dalam gunung berapinya yang juga biasa, di atas kompornya yang sangat biasa. Selama beberapa detik, tidak terjadi apa-apa. Penonton menahan napas. Pak Broto tampak memeriksa arlojinya.
+
+Lalu, tanpa peringatan, terjadilah. Bukan letusan buih biasa, melainkan semburan tunggal, padat, berbentuk sempurna seperti miniatur jamur atom, yang melesat lurus ke atas dengan kecepatan mengagumkan. Semburan itu mencapai ketinggian yang membuat semua orang mendongak, bertahan sesaat di puncaknya seolah mengagumi pemandangan, lalu turun kembali dengan presisi luar biasa, mendarat tanpa percikan sedikit pun tepat di tengah ember penampungan. Diikuti dengan suara *pop* yang memuaskan.
+
+Penonton ternganga. Para juri saling berpandangan, lalu serempak memberikan nilai sempurna. Pak Purnomo tersenyum tipis.
+
+Bagaimana dia melakukannya? Misteri itu tetap tak terpecahkan. Beberapa tahun kemudian, setelah Pak Purnomo pindah ke kota lain (meninggalkan kompornya sebagai warisan kepada RT), seorang petugas kebersihan yang sedang iseng membersihkan kompor tersebut menemukan sebuah tombol kecil tersembunyi di bawah kenop pengatur api. Ketika ditekan, sebuah kompartemen rahasia terbuka, berisi bukan teknologi canggih, melainkan sebuah catatan kecil bertuliskan: "Rahasia sebenarnya bukan pada soda kue atau kompornya, tapi pada kesabaran menunggu momen yang tepat. Dan sedikit bantuan dari pegas industri yang saya pasang diam-diam di bawah tatakan."
+
+Kejuaraan tahun berikutnya terasa sedikit kurang magis, meskipun formulir pendaftarannya kini mencapai 52 halaman.
+
+---
+**Illustration:** "A chaotic neighborhood fair scene centered around several mismatched kitchen stoves lined up outdoors. On one stove, a tiny baking soda volcano erupts violently, spraying glitter onto a judge wearing a formal batik shirt who looks annoyed. Another contestant, a nerdy man in glasses, carefully measures baking soda with scientific instruments onto a pristine stove. In the background, an old woman stares sadly at her smoking, broken-down kerosene stove. Another stove has multiple phone cameras pointed at it by a teenager. The overall atmosphere is absurdly serious yet hilariously low-stakes, maybe with a banner overhead reading 'Grand Championship of Sodium Bicarbonate Eruption, Neighborhood 07' in Indonesian."

@@ -1,0 +1,46 @@
+# Frekuensi Fatal Selada Sonata
+
+## Tentang Akuntan dan Ambisi Agrikultur yang Aneh
+
+Budi Prakoso menjalani hidup yang, jika digambarkan sebagai warna, mungkin akan menjadi semburat abu-abu kecokelatan yang membosankan—warna yang sama dengan map arsip pajak tahunan yang menumpuk di mejanya. Sebagai seorang akuntan yunior di firma yang namanya terdengar seperti batuk kering, "Kurniawan, Wijaya & Rekan Selalu Lembur", puncak kegembiraan Budi biasanya adalah menemukan selisih nol koma nol satu rupiah dalam neraca saldo klien. Namun, semua berubah ketika ia, dalam sebuah tindakan impulsif yang sama sekali tidak akuntansi-banget, membeli sistem hidroponik canggih bernama "AudiGrow 3000" dari sebuah iklan baris di koran lokal yang cetakannya agak miring.
+
+AudiGrow 3000 dijanjikan sebagai "revolusi agrikultur personal berbasis gelombang sonik harmonis". Kedengarannya jauh lebih menarik daripada "revolusi entri data berbasis tenggat waktu ketat". Paketnya datang dengan sebuah tangki air berkilauan, beberapa pipa PVC yang tampak rumit, lampu LED ungu yang bisa membuat diskotek iri, dan sebotol pupuk cair misterius berlabel "Harmoni Hijau". Pupuk ini memiliki aroma yang sangat spesifik: perpaduan antara kamper pengusir ngengat dan melati yang terlalu antusias, seolah nenek-nenek mencoba nge-rock. Budi, dengan semangat seorang penjelajah yang baru menemukan benua baru (atau setidaknya balkon apartemennya), segera menanam benih selada romaine impiannya.
+
+## Ketika Klorofil Bertemu Koplo
+
+Minggu pertama adalah bencana. Benih selada romaine Budi tumbuh dengan kecepatan siput mabuk, daunnya menguning seperti kertas tua, dan secara umum tampak lebih depresi daripada Budi di hari Senin pagi. Manual instruksi AudiGrow 3000, yang tampaknya diterjemahkan dari bahasa Klingon ke Mandarin lalu ke Google Translate Bahasa Indonesia, hanya memberikan petunjuk samar tentang "pentingnya resonansi frekuensi optimal untuk aktivasi fotosintesis sonik". Budi mencoba menyenandungkan lagu kebangsaan, mars perusahaan tempatnya bekerja, bahkan lagu tema serial kartun masa kecilnya, tapi seladanya tetap terlihat pasrah pada nasib.
+
+Terobosan datang secara tidak sengaja. Suatu sore, saat sedang meratapi nasib seladanya yang menyedihkan sambil menyemprotkan air (yang mungkin juga tidak berguna), radio butut di dapur Budi tiba-tiba menyala sendiri—kebiasaan aneh yang biasanya hanya terjadi saat ada berita kenaikan harga BBM. Kali ini, yang mengalun adalah lagu dangdut koplo dengan dentuman kendang yang energetik dan lirik tentang cinta segitiga yang melibatkan sepedah motor. Budi hendak mematikannya, muak dengan polusi suara, ketika ia melihat sesuatu yang luar biasa. Daun-daun seladanya yang lunglai tiba-tiba menegak! Warnanya tampak lebih hijau! Seolah-olah mereka baru saja menenggak secangkir kopi espresso super pekat.
+
+Dengan ketelitian seorang akuntan yang menemukan potensi penggelapan pajak, Budi mulai bereksperimen. Ia memutar berbagai jenis musik ke arah AudiGrow 3000. Musik rock membuat tanaman kangkungnya tumbuh duri-duri kecil yang tajam. Jazz menghasilkan tomat yang lembek dan melankolis. Musik klasik membuat tanaman bayamnya tertidur pulas, menolak untuk tumbuh lebih tinggi. Hanya satu genre yang secara konsisten memberikan hasil spektakuler pada selada romaine: dangdut koplo. Dan bukan sembarang koplo. Hanya lagu-lagu tertentu, seperti "Oplosan" versi remix disko atau "Jaran Goyang" dengan tempo dipercepat 1.5x, yang mampu menghasilkan selada romaine renyah, segar, dan berukuran jumbo. Masalahnya, Budi Prakoso membenci dangdut koplo dengan sepenuh hati seorang penggemar musik indie folk akustik.
+
+## Perang Frekuensi di Komplek Melati Asri
+
+Kehidupan Budi kini terbagi dua: siang hari menjadi akuntan abu-abu, malam hari menjadi petani hidroponik-merangkap-penyanyi-dangdut-terpaksa di balkon apartemennya. Tentu saja, hal ini tidak luput dari perhatian penghuni lain Komplek Melati Asri Blok C. Terutama Ibu Rumi Widiastuti, seorang pensiunan guru vokal galak yang tinggal persis di sebelah unit Budi. Ibu Rumi, yang pendengarannya konon bisa mendeteksi semut bersin di lantai tiga, mulai melancarkan protes keras terhadap apa yang disebutnya "serangan sonik agrikultural nir-estetika".
+
+"Anak muda!" teriaknya suatu malam dari balkonnya, saat Budi sedang mencoba mencapai nada tinggi yang mustahil dalam lagu "Sayang" versi koplo demi kesegaran maksimal seladanya. "Suara falsmu itu tidak hanya menyakiti telingaku, tapi aku yakin itu juga menyebabkan trauma psikologis pada tanaman bonsai kesayanganku!"
+
+Konflik memuncak ketika Pak RT mengumumkan Lomba Tanaman Hias dan Sayur Mayur Tahunan Komplek Melati Asri. Hadiah utamanya adalah voucher belanja satu juta rupiah di toko bangunan terdekat—sesuatu yang sangat diinginkan Budi untuk membeli pupuk "Harmoni Hijau" lebih banyak (harganya ternyata lebih mahal dari tinta printer). Ibu Rumi, dengan koleksi mawar impor dan bonsai juaranya, jelas menjadi saingan utama. Namun, Budi punya senjata rahasia: selada romaine hasil gemblengan koplo.
+
+Persiapan lomba menjadi ajang perang dingin sonik. Budi menyetel "Oplosan" dengan volume maksimal di balkonnya, sementara Ibu Rumi membalas dengan memutar simfoni-simfoni Wagner melalui pengeras suara antik miliknya, berharap frekuensi klasik yang agung bisa mengalahkan dentuman dangdut yang dianggapnya barbar. Para tetangga lain hanya bisa pasrah, menutup jendela rapat-rapat, dan mempertimbangkan untuk pindah ke planet lain.
+
+## Malam Penentuan dan Kebenaran di Balik Getaran
+
+Malam final lomba tiba. Penjurian akan dilakukan tepat pukul delapan malam. Budi tahu, berdasarkan grafik pertumbuhan mingguan yang ia buat dengan cermat di Excel, seladanya akan mencapai puncak kesegaran dan kerenyahan antara pukul 19:55 hingga 20:05, *jika dan hanya jika* dinyanyikan lagu "Oplosan" tanpa henti selama sepuluh menit terakhir dengan nada yang (menurut standar Budi) cukup presisi.
+
+Maka, dimulailah konser tunggal Budi Prakoso di balkon lantai dua. Dengan mikrofon karaoke murahan yang terhubung ke speaker pinjaman, Budi menyanyikan "Oplosan" dengan penuh penghayatan (dan sedikit keputusasaan). Di bawah sana, para juri (termasuk Pak RT yang memakai alat bantu dengar) mulai berkeliling. Di balkon sebelah, Ibu Rumi memasang wajah masam sambil memutar "Ride of the Valkyries" dengan volume memekakkan telinga.
+
+Tepat pukul 20:01, para juri tiba di depan unit Budi. Mereka ternganga melihat hamparan selada romaine hijau segar yang tampak begitu hidup, begitu bersemangat, seolah siap menari mengikuti irama kendang. Budi, dengan napas tersengal setelah menyelesaikan refrain terakhir, hanya bisa tersenyum penuh kemenangan.
+
+Namun, kejutan datang saat pengumuman pemenang. Budi memang juara pertama kategori sayur mayur. Tapi penjelasan Pak RT setelahnya mengubah segalanya. Salah satu juri, seorang ahli botani amatir yang kebetulan juga teknisi mesin cuci, menjelaskan temuannya.
+
+"Setelah kami amati lebih lanjut," kata Pak Juri sambil menggaruk kepalanya, "pertumbuhan luar biasa selada Pak Budi ini tampaknya bukan karena kualitas vokal... err... unik beliau." Ia menunjuk ke arah botol kosong pupuk "Harmoni Hijau". "Pupuk ini mengandung spora jamur *Sonorus vibratus* yang sangat langka, biasanya hanya ditemukan di gua-gua dengan aktivitas seismik rendah. Jamur ini bereaksi hebat terhadap *getaran* frekuensi rendah yang konstan, bukan gelombang suara musikal!"
+
+Ternyata, nyanyian dangdut Budi yang sumbang dan penuh getaran cempreng itu secara kebetulan menghasilkan pola vibrasi yang sempurna untuk merangsang pertumbuhan selada yang diberi pupuk ajaib tersebut. Musik klasik Ibu Rumi, meskipun megah, getarannya terlalu halus dan teratur. Bahkan, Pak Juri menambahkan, suara dengkuran kucing Pak RT atau getaran mesin cuci Budi yang sering rusak pun kemungkinan besar akan memberikan hasil yang sama.
+
+Budi terdiam. Bertahun-tahun ia membenci dangdut, kini ia menang lomba berkat genre itu, tapi bukan karena nyanyiannya, melainkan karena getaran sumbangnya yang mirip mesin rusak. Ibu Rumi pingsan di tempat.
+
+Sejak malam itu, Budi Prakoso menjadi legenda urban di Komplek Melati Asri. Ia tetap menanam selada romaine super dengan AudiGrow 3000, namun kini ia tidak perlu lagi menyiksa telinga tetangga (dan dirinya sendiri). Ia cukup meletakkan ponselnya di atas tangki air, memutar rekaman suara mesin cuci rusak selama satu jam setiap malam. Jauh lebih efisien, dan jauh lebih tidak memalukan. Meskipun sesekali, saat tidak ada yang melihat, ia masih bersenandung kecil... "Oplosan... oplosan..." hanya untuk mengenang masa lalu.
+
+---
+**Illustration:** "A slightly stressed accountant in pajamas singing karaoke passionately into a cheap microphone on his apartment balcony, aiming the sound at a high-tech hydroponic system glowing with purple LED light and filled with enormous, vibrant romaine lettuces. Next door, an elderly woman in a nightgown furiously aims a giant antique gramophone playing classical music towards the accountant's balcony. The scene is chaotic, brightly lit by the hydroponics and moonlight, with a comical, absurd vibe."

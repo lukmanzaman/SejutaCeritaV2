@@ -1,0 +1,47 @@
+# Monokrom Mengguncang Jiwa
+
+## Sebuah Penemuan Cair yang Meragukan
+
+Barnaby Kliwondari adalah tipe pria yang menganggap puncak kegembiraan hidup adalah ketika menemukan diskon ganda untuk sabun cuci piring favoritnya. Rutinitasnya sekaku tulang punggung dinosaurus yang diawetkan dengan buruk: bangun, bekerja di departemen arsip yang bahkan debunya pun tampak bosan, pulang, makan malam hambar, lalu menatap layar televisi hitam putih kesayangannya. Oh, bukan televisi biasa. Ini adalah "Citra Klasik 14-inci", sebuah relik zaman batu teknologi yang ia pertahankan dengan keras kepala melawan arus deras layar datar berwarna resolusi tinggi yang mengancam menenggelamkan dunia. Baginya, warna itu berlebihan. Terlalu... riuh. Hitam, putih, dan spektrum abu-abu di antaranya sudah cukup untuk menangkap esensi drama kehidupan (atau setidaknya sinetron pukul tujuh malam).
+
+Suatu Selasa malam yang sama kelabunya dengan kaus kaki yang dikenakan Barnaby (dia tidak yakin warnanya apa, tapi pasti salah satu dari lima puluh nuansa abu-abu yang dimilikinya), sebuah iklan muncul di layar Citra Klasik-nya. Iklan ini aneh. Tidak seperti iklan deterjen yang menjanjikan keputihan menyilaukan atau mi instan yang menampilkan keluarga terlalu bahagia, iklan ini hanya menunjukkan sebuah kaleng minuman sederhana dengan latar belakang pola geometris yang berputar lambat. Suara naratornya datar, monoton, seolah baru saja menelan kamus filsafat stoikisme. "Lelah dengan keributan visual? Rindu kesederhanaan yang menenangkan? Coba 'Nostalgia Hitam Putih'. Minuman soda revolusioner yang mengembalikan dunia ke esensi monokromnya." Lalu, layar kembali ke acara kuis yang mempertanyakan ibukota Burkina Faso.
+
+Barnaby mengerjap. Minuman yang membuat dunia hitam putih? Kedengarannya seperti ide terburuk sejak roti tawar tanpa rasa. Tapi... ada sesuatu yang menarik. Mungkin rasa penasarannya yang selama ini tertidur di bawah tumpukan arsip akhirnya terbangun. Atau mungkin karena kalengnya tampak... elegan? Entahlah. Keesokan harinya, dalam perjalanan pulang, secara impulsif dia mampir ke toko kelontong Pak Minarno yang lebih mirip museum barang kedaluwarsa. Dan di sana, terselip di antara minuman energi berwarna neon dan jus buah dengan janji vitamin palsu, ada setumpuk kaleng "Nostalgia Hitam Putih". Harganya pun aneh: Rp 7.777,-. Barnaby membeli satu. Hanya untuk riset, katanya pada diri sendiri.
+
+## Eskalasi Skala Abu-abu
+
+Malam itu, setelah menyantap nasi goreng yang (menurut Barnaby) memiliki tingkat keabu-abuan yang pas, dia membuka kaleng itu. Desisnya terdengar normal. Aromanya... sulit dijelaskan. Seperti campuran jeruk nipis, debu buku tua, dan sedikit nada keputusasaan. Rasanya? Aneh. Tidak manis, tidak asam, sedikit berkarbonasi, dengan aftertaste yang mengingatkan pada kertas koran basah. Barnaby mengangkat bahu. Mungkin hanya gimmick pemasaran. Dia kembali menonton TV hitam putihnya.
+
+Namun, keesokan paginya, sesuatu terasa janggal. Tirai jendela kamar Barnaby, yang dia yakini berwarna biru motif bunga matahari ceria (hadiah dari bibinya yang optimis), kini tampak... abu-abu. Bunga mataharinya hanya setitik noda abu-abu lebih gelap. Dia berlari ke cermin. Wajahnya? Pucat pasi, tentu saja, tapi rambut cokelatnya kini segelap arang, dan matanya... yah, sulit dibedakan pupil dan irisnya. Semuanya monokrom. Panik mulai merayapi tulang punggungnya seperti semut tentara yang terlatih. Dia membuka lemari pakaiannya, berharap menemukan kaus merah kesayangannya. Yang ada hanya deretan kain abu-abu dengan tingkat kecerahan berbeda. Memilih kaus kaki menjadi sebuah teka-teki filosofis yang mustahil dipecahkan.
+
+"Ini gila!" gumamnya, sambil menatap semangkuk sereal sarapan yang tampak seperti campuran kerikil dan serbuk gergaji. Susunya putih, tentu saja, tapi serealnya yang seharusnya berwarna-warni kini hanya variasi tekstur dalam dunia kelabu. Dia keluar rumah, berharap udara pagi akan mengembalikan warna dunianya. Salah besar. Taman depan rumah Bu Laksmi, tetangganya yang fanatik berkebun, kini tampak seperti foto negatif yang menyedihkan. Mawar merah kebanggaannya terlihat seperti gumpalan arang, dan rumput hijaunya bagaikan karpet debu.
+
+Bu Laksmi sendiri sedang menyiram tanamannya. "Pagi, Barnaby! Lihat mawar saya, merekah indah sekali, kan?" serunya riang.
+Barnaby menelan ludah. "Oh... iya, Bu. Sangat... tegas warnanya," jawabnya ragu.
+Bu Laksmi memandangnya curiga. "Kamu baik-baik saja, Nak? Pucat sekali. Dan kenapa pakai kaus kaki belang sebelah... eh, maksud saya, beda tingkat keabu-abuannya?"
+Barnaby buru-buru menyembunyikan kakinya. "Hanya... tren baru, Bu. Namanya... *Monochrome Discordance*." Dia segera berlalu sebelum Bu Laksmi sempat bertanya lebih lanjut.
+
+## Menyelami Konspirasi Kelabu
+
+Hari-hari berikutnya adalah siksaan monokrom. Menyeberang jalan menjadi tantangan maut karena lampu lalu lintas hanya tampak sebagai lingkaran abu-abu terang, abu-abu redup, dan abu-abu sangat redup. Membeli buah di pasar adalah perjudian – apakah ini tomat matang atau apel hijau mentah? Semuanya tampak sama menyedihkannya. Pekerjaan di bagian arsip, ironisnya, menjadi satu-satunya tempat yang terasa normal, karena memang sudah selalu tampak hitam putih.
+
+Didorong oleh keputusasaan (dan fakta bahwa dia tidak sengaja makan cabai hijau mentah karena mengiranya timun), Barnaby mulai melakukan riset online. Dia menemukan sebuah forum tersembunyi bernama "Spektrum Nihil". Isinya penuh dengan orang-orang yang memuja "Nostalgia Hitam Putih". Mereka berbagi tips tentang "cara mengapresiasi tekstur tanpa gangguan warna" dan memperdebatkan "filosofi di balik keindahan gradasi abu-abu". Ada yang mengklaim minuman itu adalah anugerah, pembebasan dari tirani warna-warni dunia modern. Ada juga utas tentang "efek samping permanen" dan "penawar mitos".
+
+Di salah satu utas, seseorang menyebut tentang "Kode Kaleng Suci". Barnaby teringat kaleng kosong di tempat sampahnya. Dia mengambilnya dan memeriksanya dengan teliti. Di bagian bawah, tercetak sangat kecil, ada serangkaian angka dan huruf yang tampak acak: H4RM0N1-K3L4BU-777. Dia mengetikkannya di kolom pencarian forum. Hasilnya? Sebuah tautan tersembunyi ke sebuah manifesto online.
+
+Penulisnya adalah sosok misterius bernama Dr. Albinus Kelabu, pendiri perusahaan "Harmoni Monokrom", produsen "Nostalgia Hitam Putih". Manifesto itu panjang, bertele-tele, dan penuh argumen pseudo-ilmiah tentang bagaimana warna adalah sumber segala kekacauan emosional manusia. Merah memicu amarah, biru menyebabkan kesedihan, kuning terlalu ceria palsu. Solusinya? Mengembalikan dunia ke keadaan monokrom yang damai dan logis melalui minuman soda mereka. Ternyata, efeknya dirancang *bisa* permanen jika dikonsumsi dalam dosis tertentu. Tidak ada penawar yang disebutkan. Hanya ajakan untuk "merangkul keheningan visual".
+
+## Resolusi dalam Nuansa Abu-abu
+
+Barnaby duduk termangu di depan layar komputernya (yang untungnya masih menampilkan teks hitam di latar putih, sebuah keakraban yang menenangkan). Dia telah ditipu oleh iklan monoton dan kaleng berdesain minimalis. Dunianya kini selamanya terjebak dalam film noir tanpa akhir. Dia seharusnya marah, panik, mencari cara untuk menuntut Harmoni Monokrom atau menemukan Dr. Kelabu dan memaksanya minum cat warna-warni.
+
+Tapi... anehnya... sebagian kecil dari dirinya merasa... tenang. Tidak ada lagi tekanan untuk mencocokkan warna pakaian. Tidak ada lagi sakit kepala melihat lampu neon yang terlalu terang. Dunia terasa lebih sederhana, lebih fokus pada bentuk dan tekstur. Mungkin Dr. Kelabu ada benarnya? Mungkin warna memang... berlebihan?
+
+Tentu saja, dia merindukan warna merah mawar Bu Laksmi, atau birunya langit (yang sekarang hanya kanvas abu-abu datar). Tapi dia juga menemukan keindahan baru dalam pola bayangan di dinding saat senja, atau kontras antara aspal hitam dan garis marka jalan putih.
+
+Barnaby berdiri. Dia berjalan ke dapur, mengambil sisa kaleng "Nostalgia Hitam Putih" yang belum dibuka. Dia menatapnya lama. Lalu, alih-alih membuangnya, dia menuangkannya ke dalam vas bunga di mejanya. Bunga plastik berwarna-warni (satu-satunya benda berwarna yang tersisa dari masa lalunya) kini terendam dalam cairan monokrom. Entah kenapa, itu terasa pas.
+
+Dia mungkin tidak akan pernah melihat pelangi lagi. Dia mungkin akan selamanya kesulitan memilih buah matang. Tapi Barnaby Kliwondari memutuskan untuk merangkul takdir kelabunya. Besok, dia akan pergi ke toko seni dan membeli satu set lengkap pensil grafit, dari 9H hingga 9B. Dia akan mulai menggambar dunianya yang baru, menangkap setiap nuansa abu-abu dengan detail yang obsesif. Mungkin dia bahkan akan mengirimkan karyanya ke forum "Spektrum Nihil". Siapa tahu, mungkin dia bisa menjadi seniman monokrom terkenal. Setidaknya, itu lebih menarik daripada mengarsipkan dokumen. Dunia mungkin telah kehilangan warnanya bagi Barnaby, tapi ironisnya, hidupnya baru saja akan dimulai dalam spektrum abu-abu yang tak terbatas.
+
+---
+**Illustration:** "A slightly bewildered man, Barnaby Kliwondari, standing in a completely grayscale kitchen, staring confusedly at a bowl of cereal that looks like gravel. Outside the window, his neighbor Bu Laksmi is cheerfully watering vibrant red roses, but from Barnaby's perspective inside, the roses and the entire outside world are also rendered in shades of gray. An open, minimalist soda can labeled 'Nostalgia Hitam Putih' sits on the counter beside him. The overall style is whimsical and slightly absurd."

@@ -1,0 +1,50 @@
+# Regangan Abadi Penghapus Sirna
+
+## Departemen Benda Kenyal dan Koreksi Presisi
+
+Kantor Arsip Kota Bagian Dokumen Yang Nyaris Dilupakan (KABDYND) bukanlah tempat yang akan Anda temukan dalam brosur pariwisata kota. Terletak di lantai basement gedung administrasi yang dibangun pada era ketika beton brutal dianggap sebagai puncak estetika, KABDYND adalah tempat di mana dokumen-dokumen yang terlalu penting untuk dibuang tapi terlalu membosankan untuk diingat menjalani masa pensiun mereka yang berdebu. Di sinilah Barnaby "Ben" Grumbles menghabiskan sebagian besar jam bangunnya, melakukan tugas yang menurut deskripsi pekerjaannya adalah "Pengelolaan Sirkulasi Dokumen Sub-Primer Tingkat Empat", yang dalam praktiknya berarti memastikan bundel kertas kusam diikat dengan karet gelang berwarna benar.
+
+Ini bukan pekerjaan glamor. Glamor cenderung menghindari basement beton dan aroma samar jamur kertas. Tapi ada semacam keteraturan yang menenangkan, semacam kepastian kosmik dalam mengetahui bahwa Formulir P-117/alpha hanya boleh diikat dengan karet gelang hijau zaitun, sementara Berkas Kasus Keluhan Lampu Jalan Redup 78-J wajib menggunakan karet gelang biru langit pucat. Pelanggaran aturan ini, menurut manual setebal bantal sofa, dapat menyebabkan "disrupsi harmonik alur kerja birokrasi" – sebuah frasa yang terdengar cukup mengerikan untuk membuat Ben selalu memeriksa ulang warna karet gelangnya tiga kali.
+
+Namun, ada dua item alat tulis yang memiliki status nyaris keramat di KABDYND: karet gelang warna lavender dan penghapus karet jenis "Pemurni Aksara". Karet gelang lavender secara eksklusif digunakan untuk Dokumen Kategori 7b-Omega, kategori yang настолько rahasia sehingga Ben bahkan tidak yakin apa isinya (rumor berkisar dari resep asli sambal terasi walikota pertama hingga transkrip percakapan alien yang tidak sengaja terekam oleh menara radio kota pada tahun 1973). Sementara penghapus "Pemurni Aksara" adalah satu-satunya alat yang diizinkan untuk mengoreksi kesalahan pada formulir P-34-Ganda-Biru, formulir yang entah bagaimana mengatur jadwal pembuangan sampah untuk hamster peliharaan pegawai negeri. Penghapus ini terkenal karena kemampuannya mengangkat grafit dari kertas tanpa meninggalkan jejak sedikit pun, seolah-olah kesalahan itu tidak pernah ada, sebuah konsep yang sangat menarik bagi birokrasi.
+
+Atasan Ben adalah Agnes Periwinkle, Kepala Arsip, seorang wanita yang gerakannya setepat metronom dan senyumnya sama langkanya dengan dokumen Kategori 7b-Omega itu sendiri. Agnes memiliki obsesi yang nyaris patologis terhadap peraturan alat tulis dan selalu membawa tas tangan kulit besar berwarna cokelat kusam yang selalu tertutup rapat, seolah berisi rahasia negara atau, lebih mungkin, persediaan pribadinya akan formulir P-34-Ganda-Biru yang sudah dikoreksi dengan sempurna. Lalu ada Filbert Quibble, arsiparis senior yang rambutnya berdiri seperti baru saja memasukkan jari ke stopkontak arsip (sebuah perangkat yang, anehnya, memang ada di KABDYND). Filbert adalah penganut teori konspirasi yang gigih, terutama yang melibatkan hilangnya alat tulis kantor. Dia sering terlihat mengunyah sesuatu dengan ekspresi berpikir keras, meskipun tidak ada yang pernah melihatnya membeli permen karet.
+
+## Anomali Elastisitas dan Krisis Koreksi
+
+Semua berjalan seperti biasa (artinya, sangat lambat dan sedikit berdebu) sampai suatu Selasa pagi. Ben meraih laci karet gelang lavender untuk mengikat setumpuk dokumen 7b-Omega yang baru tiba (isinya tampak seperti instruksi merakit rak buku IKEA dalam bahasa Swahili kuno) dan menemukan… kehampaan. Bukan kehampaan filosofis yang mendalam, tapi kehampaan laci yang secara harfiah kosong. Hanya ada beberapa debu dan satu staples yang kesepian.
+
+Panik ringan mulai menjalar di pembuluh darah Ben, sensasi yang mirip ketika Anda menyadari kunci rumah tertinggal di dalam setelah pintu terkunci otomatis. Dia memeriksa laci penghapus "Pemurni Aksara". Hanya tersisa dua batang kecil yang menyedihkan, tampak lelah dan terlalu sering digunakan.
+
+Berita ini menyebar di KABDYND seperti tumpahan kopi di atas dokumen penting – dengan cepat dan menimbulkan noda permanen pada ketenangan hari itu. Agnes Periwinkle bereaksi seolah-olah meteor alat tulis raksasa sedang menuju kantor. Wajahnya memucat beberapa tingkat lebih putih dari kertas HVS standar, dan tas tangannya digenggam erat seolah takut isinya akan ikut menguap. "Tidak mungkin!" desisnya, matanya membelalak. "Audit! Pasti akan ada audit! Inspektorat Alat Tulis Pusat akan turun tangan! Kita semua akan dipindahkan ke bagian pengarsipan struk parkir!"
+
+Filbert Quibble, di sisi lain, tampak bersemangat. Matanya berbinar dengan cahaya konspiratorial. "Sudah kuduga!" serunya, sambil mengunyah lebih keras. "Ini pekerjaan Sindikat Stapler Hitam! Mereka memperluas operasi! Pertama klip kertas jumbo, sekarang karet gelang premium dan penghapus elit! Mereka ingin menguasai pasar alat tulis bawah tanah!"
+
+## Investigasi di Labirin Kertas
+
+Agnes segera membentuk "Komite Investigasi Insiden Kelangkaan Alat Tulis Strategis" (KIIKAS), yang anggotanya hanya terdiri dari Ben, karena Agnes terlalu sibuk panik dan Filbert terlalu sibuk mengembangkan teorinya (yang sekarang melibatkan keterlibatan reptilian dari dimensi keempat yang menyamar sebagai petugas kebersihan). Tugas pertama Ben adalah mengisi Formulir Investigasi Awal KIIKAS/Bagian-A/Sub-ayat-3, sebuah dokumen setebal 12 halaman yang menanyakan hal-hal seperti "Apakah Anda pernah bermimpi tentang karet gelang?" dan "Pada skala 1 sampai 10, seberapa besar kemungkinan insiden ini disebabkan oleh fluktuasi medan magnet bumi?".
+
+Investigasi Ben membawanya ke dalam pusaran absurditas birokrasi. Dia mewawancarai Brenda dari bagian fotokopi, yang bersumpah melihat bayangan berbentuk penghapus raksasa melayang di koridor pada malam sebelumnya (tapi dia juga mengaku minum terlalu banyak kopi dekafein). Dia memeriksa rekaman CCTV, yang sebagian besar menampilkan langit-langit atau kaki petugas kebersihan, Pak Slamet, yang memang punya kebiasaan mengumpulkan barang-barang aneh seperti tutup botol dan bulu ayam, tapi sepertinya tidak tertarik pada karet gelang lavender.
+
+Semua petunjuk mengarah ke jalan buntu yang dilapisi debu arsip. Kecurigaan pada Sindikat Stapler Hitam atau reptilian dimensi keempat tampak sama masuk akalnya (atau tidak masuk akalnya) dengan penjelasan lainnya. Namun, dua detail kecil terus mengganggu Ben, seperti kerikil di sepatu birokrasi. Pertama, dia beberapa kali menemukan serpihan kecil berwarna lavender – sangat mirip karet gelang yang hilang – di dekat tempat sampah di bawah meja Agnes. Kedua, setiap kali dia berbicara dengan Filbert dari jarak dekat, tercium aroma samar yang aneh, seperti… karet yang sedikit manis?
+
+## Ketika Kebenaran Lebih Aneh dari Konspirasi
+
+Puncaknya terjadi pada Jumat sore. Ben, yang sedang putus asa mencari petunjuk terakhir sebelum harus mengisi Formulir Laporan Akhir KIIKAS/Lampiran-Z/Kesimpulan-Sementara, secara tidak sengaja menyenggol tas tangan Agnes yang diletakkan di atas meja. Tas itu jatuh dengan bunyi gedebuk lembut, dan isinya tumpah ruah. Bukan rahasia negara. Bukan formulir P-34-Ganda-Biru. Tapi gulungan dan gulungan karet gelang lavender, beberapa di antaranya sudah dirangkai menjadi bentuk-bentuk aneh – ada yang mirip miniatur jerapah, ada yang seperti Menara Eiffel yang sedikit miring.
+
+Agnes mematung, wajahnya merah padam. "Itu… itu untuk manajemen stres!" gagapnya. "Merangkai karet gelang menenangkan saraf birokrasi saya! Ini bentuk seni terapeutik!"
+
+Pada saat yang hampir bersamaan, Filbert tersedak sesuatu yang dikunyahnya. Dia terbatuk keras, dan sepotong kecil berwarna krem terbang dari mulutnya, mendarat di atas Formulir Investigasi Ben. Itu bukan permen karet. Itu adalah ujung dari penghapus "Pemurni Aksara".
+
+"Teksturnya!" Filbert mengaku dengan panik setelah Ben menatapnya dengan tatapan 'kau-pasti-bercanda'. "Penghapus jenis ini punya tekstur kunyah yang luar biasa! Jauh lebih memuaskan daripada permen karet biasa! Saya tidak bisa menahannya! Saya hanya mengambil satu atau dua… setiap jam…"
+
+Dan begitulah, misteri kelangkaan alat tulis strategis terpecahkan. Bukan sindikat kejahatan, bukan audit mendadak, bukan reptilian. Hanya Kepala Arsip yang diam-diam menyalurkan jiwa senimannya melalui medium karet gelang curian, dan seorang arsiparis senior dengan kecanduan mengunyah penghapus yang tidak biasa. Informasi baru ini mengubah segalanya. Kepanikan Agnes bukan karena audit, tapi karena takut hobi rahasianya terbongkar. Teori konspirasi Filbert adalah proyeksi dari rasa bersalahnya sendiri. Itu adalah efek kaleidoskop kebenaran birokrasi.
+
+## Resolusi Elastis dan Sedikit Lengket
+
+Agnes, dengan wajah masih memerah, berjanji akan mengisi formulir pengadaan khusus untuk mengganti semua karet gelang lavender yang telah ia "pinjam untuk tujuan terapeutik". Prosesnya, tentu saja, akan memakan waktu enam hingga delapan minggu kerja. Filbert diberi peringatan keras dan sekotak permen karet mint asli, yang dikunyahnya dengan ekspresi kecewa. "Kurang gigitannya," keluhnya.
+
+Ben kembali ke mejanya, ke tumpukan Dokumen Kategori 7b-Omega yang masih menunggu karet gelang lavender mereka. Dunia terasa sedikit lebih aneh, sedikit lebih tidak terduga, dan jauh lebih absurd dari yang dia bayangkan sebelumnya. Dia menatap sisa penghapus "Pemurni Aksara" di mejanya, tiba-tiba bertanya-tanya bagaimana rasanya jika dikunyah. Dia segera menepis pikiran itu. Beberapa misteri birokrasi lebih baik dibiarkan tak terpecahkan.
+
+---
+**Illustration:** "An absurdly cluttered basement office overflowing with dusty files tied in brightly colored rubber bands. A junior archivist with a bewildered expression sits at a desk piled high with forms. In the background, a stern-looking woman in a drab suit secretly knits a small giraffe out of purple rubber bands under her desk, while an elderly man with wild hair nervously chews on a large eraser, mistaking it for gum. The lighting is dim fluorescent, casting long, bureaucratic shadows."

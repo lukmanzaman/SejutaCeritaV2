@@ -1,0 +1,48 @@
+# Mekar Cair di Lembah Ganjil
+
+## Ketika GPS Mengatakan Belok Kiri ke Antah Berantah
+
+Budi Santoso bukanlah tipe orang yang mudah tersesat. Ia membanggakan dirinya sebagai navigator ulung di belantara beton Jakarta, mampu menemukan warung kopi tersembunyi hanya dengan mengandalkan intuisi dan aplikasi peta yang baterainya tinggal 3%. Namun, kali ini, aplikasi peta di ponsel pintarnya yang harganya setara dengan gaji pokok seorang guru honorer selama enam bulan, tampaknya memutuskan untuk bermain lelucon kejam. Alih-alih membawanya ke resor peristirahatan *eco-friendly* yang menjanjikan "ketenangan jiwa dan Wi-Fi kencang", GPS membimbingnya melewati jalan tanah yang semakin menyempit, diapit oleh pepohonan yang tampak saling berbisik tentang betapa bodohnya orang kota ini. Akhirnya, mobil Budi yang malang menyerah pada kubangan lumpur seukuran kolam ikan lele skala industri, tepat di gerbang sebuah desa yang bahkan tidak terdeteksi oleh satelit mata-mata paling canggih sekalipun: Desa Mekarsari.
+
+Desa itu sendiri tampak seperti lukisan cat air yang dibiarkan kehujanan. Rumah-rumah kayu beratap ijuk berdiri miring seolah sedang menahan tawa, dan satu-satunya jalan utama desa berkelok-kelok tanpa tujuan yang jelas, seolah dirancang oleh seseorang yang baru saja menenggak terlalu banyak tuak aren fermentasi. Di tengah alun-alun desa yang ditumbuhi rumput setinggi lutut, berdiri sebuah pohon sakura raksasa yang tampak absurd di tengah iklim tropis. Anehnya, pohon itu tidak sedang berbunga merah jambu cerah seperti yang biasa Budi lihat di kalender bank, melainkan tampak… basah? Dan saat Budi melangkah keluar dari mobilnya, kakinya menyepak sesuatu yang keras dan bundar. Sebuah botol susu bayi. Bukan sembarang botol susu, tapi botol dengan desain yang aneh, dotnya berbentuk seperti kunci pas mini dan badannya terbuat dari bahan yang terasa seperti keramik tapi ringan seperti plastik. Budi memungutnya, mengangkat bahu, dan melemparkannya kembali ke semak-semak, menganggapnya sampah biasa di tempat yang luar biasa aneh.
+
+## Ritual Aneh dan Susu Pohon
+
+Penduduk Desa Mekarsari menyambut Budi bukan dengan garu atau tombak, melainkan dengan tatapan kosong kolektif yang membuat Budi merasa seperti spesimen langka di laboratorium biologi. Mereka semua sedang berkumpul di alun-alun, mengelilingi pohon sakura raksasa itu dengan khidmat. Masing-masing memegang botol susu bayi identik dengan yang baru saja Budi tendang. Dipimpin oleh seorang pria tua keriput berjubah batik pudar yang memperkenalkan diri sebagai Kepala Desa Agung Permana VII (meskipun tidak ada bukti ada enam Agung Permana sebelumnya), mereka memulai sebuah ritual yang membuat Budi mempertanyakan kewarasannya sendiri.
+
+Dengan aba-aba dari Kepala Desa, penduduk serentak menempelkan botol susu mereka ke tonjolan-tonjolan aneh di batang pohon sakura. Dan, demi semua teh botol di dunia, dari tonjolan itu mengalir cairan putih kental langsung ke dalam botol-botol susu!
+
+"Selamat datang, Tuan Orang Kota," kata Kepala Desa Agung dengan suara serak, matanya menatap Budi seolah sedang menilai kelayakan Budi untuk dijadikan pupuk kompos. "Anda tiba tepat pada hari suci, Hari Penyedotan Getah Kehidupan."
+
+"Getah… Kehidupan?" Budi tergagap, matanya terpaku pada pemandangan absurd di depannya. "Itu… itu kelihatan seperti susu."
+
+"Ah, ya," Kepala Desa mengangguk bijak, mengelus janggutnya yang tipis. "Nenek moyang kami, yang arwahnya kini bersemayam di serat-serat pohon keramat ini, menyebutnya Susu Sakura Abadi. Memberi kekuatan, kejernihan pikiran, dan, menurut legenda, kemampuan untuk melipat cucian hanya dengan kedipan mata." Beliau berhenti sejenak, menatap Budi dengan curiga. "Tentu saja, legenda terakhir itu belum terbukti secara ilmiah. Kami masih menunggu hasil penelitian dari komite desa."
+
+Seorang wanita paruh baya dengan tatapan sekeras batu granit, yang kemudian Budi ketahui bernama Ibu Parmi, Sang Penjaga Pohon, mendekat. "Dan hanya botol khusus ini yang bisa menampung berkah leluhur," katanya sambil mengangkat botolnya. "Dotnya dirancang khusus oleh para tetua untuk menyalurkan energi kosmik pohon tanpa merusaknya. Salah ukuran dot, alam semesta bisa runtuh. Atau minimal, susunya jadi basi." Logika Ibu Parmi terdengar begitu meyakinkan hingga Budi hampir saja percaya. Hampir.
+
+## Misteri di Balik Dot Kunci Pas
+
+Selama beberapa hari terjebak di Mekarsari (karena mobilnya masih berendam manja di kubangan lumpur dan satu-satunya mekanik desa sedang cuti melaut mencari inspirasi), Budi mencoba memahami kegilaan kolektif ini. Setiap pertanyaannya tentang asal-usul pohon atau susu dijawab dengan campuran mitologi rumit, petuah leluhur yang saling bertentangan, dan saran untuk lebih banyak minum Susu Sakura agar "pikiran lebih terbuka". Perpustakaan desa, yang ternyata hanya sebuah lemari reyot di pojok balai desa, hanya berisi buku resep masakan basi, majalah pertanian tahun 1987, dan panduan memperbaiki mesin jahit Singer. Tidak ada petunjuk sama sekali.
+
+Kecurigaan Budi memuncak ketika ia mencoba mendekati pohon sakura di luar jadwal ritual. Ibu Parmi muncul entah dari mana, seperti ninja agraris, memegang sapu lidi dengan gaya mengancam. "Pohon butuh istirahat!" bentaknya. "Energi kosmiknya sedang mengisi ulang. Mendekat sekarang sama saja dengan mencoba mengisi daya ponsel pakai jus mangga!"
+
+Frustrasi, Budi mulai menjelajahi pinggiran desa. Di balik rerimbunan bambu kuning, ia menemukan sebuah gubuk tua yang nyaris roboh. Pintu reyotnya tidak terkunci. Di dalamnya, berdebu dan penuh sarang laba-laba seukuran kepalan tangan, terdapat meja kerja yang dipenuhi tabung reaksi pecah, kabel-kabel hangus, dan sebuah jurnal bersampul kulit yang sudah lapuk. Jurnal itu milik seorang Dr. Filius Purnomo.
+
+## Eureka yang Tidak Diharapkan
+
+Dengan tangan gemetar, Budi membuka jurnal itu. Halaman-halamannya dipenuhi rumus kimia rumit, diagram tanaman yang aneh, dan catatan-catatan tangan yang ditulis dengan gaya panik dan antusias. Dr. Filius Purnomo, ternyata, adalah seorang ahli biogenetika eksentrik yang dipecat dari universitas ternama karena mencoba menyilangkan gen marmut dengan kaktus untuk menciptakan "hewan peliharaan yang tidak perlu disiram". Ia mengasingkan diri ke Mekarsari pada tahun 70-an untuk melanjutkan eksperimen gilanya.
+
+Dan eksperimen puncaknya adalah pohon sakura di alun-alun itu.
+
+Jurnal itu menjelaskan dengan detail yang mengerikan (dan tata bahasa yang buruk) bagaimana Dr. Filius, dalam usahanya menciptakan pohon karet super yang bisa menghasilkan lateks rasa vanila, secara tidak sengaja menyilangkan DNA pohon sakura lokal (Prunus *mekarsariensis*), pohon karet unggul (Hevea *brasiliensis* var. Turbo), dan—ini bagian paling gilanya—sapi perah Friesian Holstein (Bos *taurus*). Tujuannya ambigu, catatannya hanya menyebut "efisiensi produksi protein nabati-hewani terpadu". Hasilnya adalah makhluk hibrida botanikal-mamalia yang ia namai *Sakura Lactifolia Purnomoensis* – Pohon Sakura Menyusui Purnomo.
+
+Cairan putih itu? Bukan getah kehidupan atau berkah leluhur, melainkan sekresi lakteal kompleks hasil rekayasa genetika yang komposisinya mirip susu formula bayi, namun dengan sedikit aroma bunga sakura dan aftertaste karet gelang. Dan botol susu bayi? Dr. Filius kehabisan tabung steril saat "panen" pertama kali, dan satu-satunya wadah bersih yang ia temukan di laboratorium daruratnya adalah sekotak botol susu bayi sisa proyek sampingan (menciptakan susu formula anti-gravitasi, yang juga gagal total). Dot berbentuk kunci pas itu adalah desain awal alat pemerah otomatisnya sebelum ia kehabisan dana penelitian (dan kewarasan). Instruksi perawatan pohon yang ia tinggalkan untuk penduduk desa sebelum menghilang secara misterius (kemungkinan besar tersedot ke dalam salah satu eksperimennya yang lain) disalahartikan menjadi ritual kosmik. Semua tradisi suci Mekarsari hanyalah buah dari kesalahpahaman monumental terhadap manual seorang ilmuwan gila. Botol susu yang Budi tendang adalah artefak sains yang gagal, bukan sampah.
+
+## Meninggalkan Kebahagiaan dalam Ketidaktahuan
+
+Beberapa hari kemudian, dengan bantuan traktor pinjaman (yang manual perbaikannya ada di perpustakaan desa), mobil Budi berhasil ditarik dari kubangan lumpur. Saat ia bersiap meninggalkan Mekarsari, Kepala Desa Agung memberinya sebotol Susu Sakura sebagai bekal. "Minumlah, Nak," katanya tulus. "Agar perjalananmu selamat dan pikiranmu jernih."
+
+Budi tersenyum kecut, memegang botol berisi cairan hasil persilangan sapi dan pohon itu. Ia tahu kebenaran di balik susu ajaib dan ritual aneh itu. Tapi melihat wajah-wajah bahagia penduduk desa yang begitu yakin dengan berkah leluhur mereka, ia memutuskan untuk diam. Mungkin, pikirnya sambil menyetir menjauh, sedikit kegilaan dan ketidaktahuan adalah bahan bakar yang dibutuhkan untuk menjaga sebuah komunitas tetap berjalan, sekonyol apa pun itu. Ia melirik botol susu di kursi penumpang. Apakah aman diminum? Mungkin tidak. Apakah rasanya enak? Ia tidak berani mencari tahu.
+
+---
+**Illustration:** "A surreal, brightly colored painting in the style of Hieronymus Bosch meets retro sci-fi comic art, depicting villagers in batik robes using oddly shaped baby bottles with key-wrench teats to milk a giant, slightly bizarre-looking sakura tree that has cow udders subtly growing from its trunk, while a confused tourist in city clothes watches in bewildered horror nearby. The background shows leaning wooden houses and a ridiculously muddy puddle swallowing a small car. The overall mood is chaotically cheerful and utterly absurd."

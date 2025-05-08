@@ -1,0 +1,44 @@
+# Kegelapan Digital Kepala Ikan
+
+## Peraturan Baru Yang Agak Mencurigakan
+
+Hidup di kota Metropolysia biasanya berjalan dengan tingkat prediktabilitas yang membosankan namun menenangkan. Orang-orang bangun, mengeluh tentang kopi, pergi bekerja, mengeluh tentang pekerjaan, pulang, mengeluh tentang lalu lintas, menonton televisi yang isinya keluhan, lalu tidur untuk mengulangi siklus keluhan tersebut. Namun, ketenangan monoton ini sedikit terusik oleh Peraturan Dewan Kota Nomor 42-Omega-Psi, yang diumumkan dengan antusiasme yang hanya bisa disaingi oleh pengumuman kenaikan pajak parkir.
+
+Peraturan tersebut, dalam ringkasannya yang membingungkan, menetapkan dua hal fundamental yang mengubah lanskap digital kota setelah pukul enam sore. Pertama, semua antarmuka digital publik—mulai dari layar jadwal bus, mesin ATM, papan iklan elektronik, hingga menu digital di warung pecel lele pinggir jalan—wajib beralih ke mode gelap atau "layout dark mode". Kedua, dan ini bagian yang membuat dahi warga berkerut lebih dalam dari biasanya, setiap layar tersebut juga wajib menampilkan ikon kecil bergambar kepala ikan kod di sudut kanan bawah. Bukan ikan utuh. Hanya kepalanya. Mengapa ikan kod? Mengapa hanya kepalanya? Mengapa mode gelap? Pertanyaan-pertanyaan ini menggantung di udara kota seperti polusi yang tak terlihat tapi terasa.
+
+Barnaby Botton, seorang pria yang definisinya tentang petualangan adalah mencoba merek sereal baru, mendapati hidupnya yang sudah cukup rumit (dia masih belum bisa memutuskan antara kaus kaki bergaris atau polos pagi itu) menjadi semakin membingungkan.
+
+## Perjuangan Dalam Remang-Remang Beraroma Amis
+
+Malam pertama implementasi peraturan tersebut adalah sebuah simfoni kekacauan minor. Di halte bus, Barnaby mencoba membaca jadwal kedatangan bus nomor 73. Layar digital kini menampilkan teks putih redup di atas latar belakang hitam pekat, membuatnya tampak seperti pesan rahasia dari perkumpulan penyembah kegelapan. Di sudut kanan bawah, sebuah kepala ikan kod digital menatapnya dengan tatapan kosong yang seolah berkata, "Busmu mungkin datang, mungkin juga tidak. Siapa peduli? Aku hanya kepala ikan." Setelah menyipitkan mata selama lima menit dan hampir menabrak seorang nenek yang juga sedang berjuang membaca layar, Barnaby menyerah dan memutuskan berjalan kaki.
+
+Perjalanannya membawanya melewati sebuah ATM. Dia perlu menarik uang tunai untuk membeli obat tetes mata (efek samping tak terduga dari peraturan baru). Layar ATM, tentu saja, dalam mode gelap sempurna, dengan teks hijau fosfor yang mengingatkannya pada film fiksi ilmiah murahan tahun 80-an. Dan di sana, di sudut, kepala ikan kod itu lagi, kali ini dengan sedikit senyum miring yang membuatnya tampak sangat mencurigakan. Barnaby memasukkan kartunya, tetapi mesin itu hanya mengeluarkan bunyi 'bloop' yang menyedihkan dan menampilkan pesan: "TRANSAKSI GAGAL. KESALAHAN KEPALA IKAN 303." Barnaby tidak tahu apa artinya itu, tapi dia punya firasat buruk bahwa ikan kod itu terlibat.
+
+Di persimpangan jalan, lampu lalu lintas digital yang biasanya menampilkan hitungan mundur kini hanya menampilkan latar belakang hitam. Satu-satunya indikasi visual adalah kepala ikan kod yang berkedip merah, kuning, atau hijau. Ini menyebabkan kebingungan massal. Seorang pengendara sepeda motor berhenti mendadak saat ikan kod berkedip kuning, menyebabkan tabrakan beruntun kecil yang melibatkan gerobak siomay dan seorang pria yang membawa tumpukan koran bekas. Suara klakson bercampur dengan aroma siomay yang tumpah dan umpatan dalam berbagai dialek.
+
+Barnaby akhirnya sampai di apotek, hanya untuk menemukan bahwa kasir digital mereka juga tunduk pada peraturan baru. Saat mencoba membayar, layar menampilkan total harga dalam font putih yang hampir transparan di atas hitam, dengan kepala ikan kod yang kini tampak sedikit cemberut. "Totalnya... eh... tiga puluh... atau delapan puluh... ribu?" kata kasir itu ragu, sambil memiringkan kepalanya. "Kepala ikan ini menghalangi angka terakhir."
+
+## Teori Konspirasi dan Senter Ajaib
+
+Kota Metropolysia berdengung dengan teori. Beberapa menyalahkan perusahaan teknologi raksasa yang mencoba menguji coba sistem kontrol pikiran berbasis subliminal melalui ikan kod. Yang lain menduga ini adalah skema penghematan energi yang salah kaprah. Ada juga kelompok kecil yang percaya bahwa ini adalah bagian dari ramalan kuno tentang kedatangan Dewa Ikan Raksasa. Pemerintah kota, melalui juru bicaranya yang selalu tampak lelah, hanya mengeluarkan pernyataan samar tentang "meningkatkan estetika malam hari" dan "mempromosikan kesadaran maritim lokal." Pernyataan ini tidak membantu sama sekali.
+
+Frustrasi mencapai puncaknya ketika Barnaby, yang kehabisan obat tetes mata dan kesabaran, memutuskan membeli senter. Bukan sembarang senter, tapi "LunarFlare 5000", sebuah alat yang iklannya mengklaim bisa "mengubah malam menjadi siang, atau setidaknya sore yang sangat cerah." Senter itu memang keterlaluan terangnya, hampir ilegal. Barnaby membelinya lebih karena putus asa daripada kebutuhan nyata. Ini tampak seperti detail kecil, pembelian impulsif yang didorong oleh kekesalan pada ikan kod digital.
+
+Malam itu, saat mencoba menyeberang jalan di persimpangan yang sama kacaunya, Barnaby tidak sengaja menyalakan LunarFlare 5000 miliknya ke arah lampu lalu lintas yang sedang menampilkan ikan kod merah berkedip. Cahaya yang luar biasa terang itu mengenai sensor cahaya lampu lalu lintas dengan kekuatan penuh. Tiba-tiba, layar lampu lalu lintas itu berkedip liar, menampilkan serangkaian gambar acak—kucing bermain piano, diagram pai statistik utang kota, resep gulai kepala ikan—sebelum akhirnya menampilkan sebuah pesan teks sederhana dengan font Arial standar di latar belakang putih terang: "MODE DARURAT DIAKTIFKAN. PENGGUNA: AGNES P. ALASAN: SUKA IKAN KOD & WARNA GELAP. NONAKTIFKAN OVERRIDE MANUAL? Y/N."
+
+Kepala ikan kod di sudut menghilang.
+
+## Jawaban Yang Lebih Absurd Dari Pertanyaan
+
+Barnaby membeku. Agnes P? Dia samar-samar ingat nama itu. Agnes Periwinkle, seorang anggota dewan kota yang dikenal karena kecintaannya pada syal rajut bermotif aneh dan proposal kebijakannya yang selalu melibatkan taman kota atau kucing liar.
+
+Ternyata, seluruh kekacauan ini bukanlah konspirasi jahat atau skema rumit. Itu hanyalah hasil dari satu anggota dewan kota yang berhasil meyakinkan komite anggaran yang mengantuk bahwa "estetika visual kota di malam hari akan meningkat secara signifikan dengan sentuhan minimalis modern dan elemen akuatik yang menenangkan." Dia hanya sangat menyukai tampilan mode gelap dan, karena alasan yang hanya diketahui oleh dirinya sendiri dan mungkin psikiaternya, merasa kepala ikan kod adalah puncak dari desain grafis yang menenangkan. Dia memiliki akses override manual ke sistem digital kota (karena dia juga ketua Komite Keindahan Visual dan Antarmuka Digital yang baru dibentuk) dan mengaktifkannya begitu saja. Kesalahan Kepala Ikan 303 di ATM? Itu hanya kode yang dibuat programmer iseng karena sistemnya terus crash setiap kali mencoba merender ikon ikan kod di resolusi rendah.
+
+Kebenaran itu begitu biasa, begitu membosankan, begitu *birokratis*, sehingga terasa jauh lebih absurd daripada teori konspirasi mana pun. Tidak ada alien, tidak ada kontrol pikiran, hanya seorang wanita paruh baya dengan selera desain yang dipertanyakan dan terlalu banyak kekuasaan atas tombol sistem kota.
+
+Barnaby menekan 'Y' pada pesan di layar lampu lalu lintas menggunakan ujung senternya. Lampu itu kembali normal, menampilkan hitungan mundur merah terang di latar belakang hitam standar. Kepala ikan kod itu lenyap. Untuk sementara.
+
+Keesokan harinya, mode gelap dan kepala ikan kod kembali lagi setelah pukul enam sore. Rupanya, menonaktifkan override manual hanya bersifat sementara. Birokrasi, seperti ikan kod digital, adalah makhluk yang gigih. Barnaby hanya menghela napas, mengeluarkan LunarFlare 5000 dari sakunya, dan bersiap menghadapi malam yang remang-remang dan sedikit amis. Setidaknya sekarang dia punya senter yang sangat terang. Dan sebuah cerita yang terlalu aneh untuk dipercaya siapa pun.
+
+---
+**Illustration:** "A chaotic nighttime city street scene in Metropolysia. A bus stop display shows faint white text on black with a goofy fish head icon in the corner, confusing Barnaby Button who is squinting hard. Nearby, an ATM glitches with the message 'FISH HEAD ERROR 303'. In the background, traffic lights only show glowing red, yellow, or green fish heads, causing a comical pile-up involving a bicycle, a food cart spilling dumplings, and a man covered in newspapers. The overall mood is dimly lit, absurdly bureaucratic, and slightly fishy."

@@ -1,0 +1,78 @@
+# Gema Logam di Tengah Hamparan Krisan
+
+Pak Sobirin, pensiunan pegawai tata usaha kelurahan yang hidupnya selama ini datar seperti permukaan meja setrika, pagi itu sedang melakukan sesuatu yang sama sekali tidak datar. Di tengah halaman rumahnya yang biasanya hanya dihiasi rumput jepang manja dan barisan krisan warna-warni hasil persilangan acak, kini berdiri sebuah entitas yang membuat tetangga sebelah, Bu Lilis, hampir tersedak bubur sumsumnya. Entitas itu adalah sebuah mesin diesel tua, ukurannya mungkin setara anak badak Jawa yang kelebihan gizi, berkarat di beberapa bagian namun memancarkan aura keagungan industrial yang aneh.
+
+Mesin itu, yang oleh Pak Sobirin diberi nama kesayangan ‘Si Denok’, tiba tiga hari lalu diangkut truk gandeng yang sopirnya tampak bingung kenapa harus menurunkan muatan berharga (menurut Pak Sobirin) di tengah perumahan tipe 36 yang damai. Sejak saat itu, Si Denok menjadi pusat perhatian sekaligus sumber dengungan misterius yang kadang terdengar seperti dengkuran puas, kadang seperti keluhan pipa ledeng raksasa. Pak Sobirin sendiri tampak sangat puas. Ia menghabiskan pagi, siang, dan kadang sorenya hanya untuk mengelap bagian-bagian Si Denok yang masih mengkilap dengan lap khusus yang dibelinya kiloan, sesekali bersenandung lagu keroncong lawas yang liriknya ia ganti sekenanya tentang piston dan oli samping.
+
+## Babak Pertama: Kedatangan Sang Raksasa Tidur
+
+Kedatangan Si Denok bukanlah tanpa kontroversi, tentu saja. Kelurahan Gemuruh Pagi, tempat mereka tinggal, adalah sebuah anomali geografis dan sosial. Namanya menyiratkan kebisingan, namun kenyataannya kelurahan ini adalah salah satu tempat paling hening di pinggiran kota—setidaknya sebelum Si Denok datang. Penduduknya mayoritas adalah pensiunan atau pegawai negeri sipil tingkat menengah yang hobi utamanya adalah merawat tanaman hias dan saling menilai tingkat kehijauan halaman tetangga.
+
+"Pak Sobirin," Bu Lilis memulai percakapan suatu sore, nadanya setajam gunting rumputnya yang baru diasah. Ia berdiri di batas pagar kawat berhias sulur markisa miliknya, matanya menyipit memandang Si Denok yang gagah namun jelas-jelas tidak pada tempatnya. "Itu... benda... apa tidak sebaiknya ditaruh di museum transportasi atau di tempat penampungan besi tua saja?"
+
+Pak Sobirin, yang sedang mengoleskan semir sepatu warna netral ke salah satu katup Si Denok (karena menurutnya warna karatnya kurang artistik), mendongak dengan senyum lembut. "Oh, Bu Lilis. Ini bukan 'benda', Bu. Ini Si Denok. Ia sedang beristirahat."
+
+"Beristirahat?" ulang Bu Lilis, keningnya berkerut. "Beristirahat dari apa? Menarik kapal tongkang? Memutar generator PLTD?"
+
+"Saya tidak yakin persisnya," jawab Pak Sobirin jujur, kembali fokus pada katupnya. "Tapi tampangnya lelah sekali waktu pertama datang. Mungkin perjalanan jauh. Saya kira halaman saya cukup nyaman untuknya menenangkan diri."
+
+Bu Lilis menghela napas panjang, napas yang beraroma kekesalan dan sedikit insektisida lavender dari penyemprot tanamannya. Ia adalah Ratu Krisan tak terbantahkan di Kelurahan Gemuruh Pagi. Halamannya adalah simfoni warna dan kerapian, sebuah antitesis dari kehadiran Si Denok yang kasar dan berminyak di halaman sebelah. Kehadiran mesin diesel itu seperti ada gajah duduk di tengah pesta teh para peri bunga. Ia bersumpah dalam hati, di antara kelopak-kelopak bunganya yang sempurna, bahwa ia akan menemukan cara untuk mengusir monster logam itu.
+
+## Babak Kedua: Simfoni Sumbang dan Aroma Solar Pagi Hari
+
+Hari-hari berikutnya di Kelurahan Gemuruh Pagi diwarnai oleh kehadiran Si Denok. Anehnya, mesin itu tidak pernah dinyalakan oleh Pak Sobirin. Tidak ada deru mesin yang memekakkan telinga, tidak ada asap hitam yang mengepul. Si Denok hanya diam, monumental, dan entah bagaimana, mulai memengaruhi lingkungan sekitarnya dengan cara yang subtil namun tak terbantahkan.
+
+Pertama, bunga-bunga krisan Pak Sobirin yang biasanya berwarna kuning cerah dan putih bersih, mulai menunjukkan semburat warna abu-abu metalik di ujung kelopaknya. Aromanya pun berubah; wangi manis khas krisan kini bercampur dengan hint samar aroma solar, menciptakan parfum yang membingungkan indra penciuman. Pak Sobirin menganggap ini sebagai bentuk adaptasi yang menawan. "Lihat," katanya pada Mas Joko Bengkel, mekanik lokal yang dipanggilnya bukan untuk memperbaiki, tapi untuk 'konsultasi kesehatan' Si Denok. "Bunga-bunga saya jadi lebih *macho*."
+
+Mas Joko hanya bisa menggaruk kepalanya yang tidak gatal, menatap bergantian antara krisan metalik dan Si Denok. Ia datang membawa kunci inggris ukuran jumbo, tapi Pak Sobirin malah menawarinya teh melati dan bertanya apakah Mas Joko tahu merek oli mesin yang 'rendah kolesterol' untuk Si Denok. "Mesin itu tidak punya kolesterol, Pak," jelas Mas Joko sabar, untuk ketiga kalinya minggu itu.
+
+"Oh, begitu ya? Tapi kelihatannya dia agak murung. Mungkin kurang serat?" gumam Pak Sobirin, menepuk-nepuk badan Si Denok yang dingin.
+
+Pengaruh Si Denok tidak berhenti di flora. Fauna lokal pun mulai menunjukkan perilaku ganjil. Kucing-kucing kampung yang biasanya malas-malasan di bawah sinar matahari, kini sering terlihat menjilati tetesan oli tipis yang kadang merembes dari bawah Si Denok, seolah itu adalah susu krim terenak di dunia. Burung-burung gereja di atap rumah Pak Sobirin mulai berkicau dengan nada yang aneh, mirip suara starter mobil yang gagal menyala. Seekor tupai bahkan terlihat mencoba membangun sarang di salah satu pipa knalpot Si Denok, menggunakan serabut kelapa dan beberapa baut kecil yang entah didapatnya dari mana.
+
+Fenomena paling aneh mungkin adalah hilangnya patung kurcaci taman kesayangan Bu Lilis. Patung keramik bernama Gnorman (dengan 'Gn' di depan, Bu Lilis selalu menekankan keunikannya) yang biasanya berdiri pongah di dekat rumpun bugenvil ungu favoritnya, lenyap tanpa jejak suatu malam. Bu Lilis mencurigai Si Denok telah menggunakan semacam medan magnet misterius untuk menculik Gnorman. Teorinya didukung oleh fakta bahwa kompas tua milik almarhum suaminya mulai berputar tak menentu setiap kali didekatkan ke pagar pembatas rumah Pak Sobirin.
+
+## Babak Ketiga: Operasi Penggusuran Gaya Kelurahan
+
+Bu Lilis tidak tinggal diam. Ia memutuskan bahwa diplomasi telah gagal dan saatnya untuk bertindak. Rencana pertamanya melibatkan petisi. Namun, ini bukan petisi biasa. Menggunakan pengetahuannya tentang tradisi lokal (yang sebenarnya lebih banyak ia karang sendiri), ia menulis tuntutan penggusuran Si Denok di atas lembaran-lembaran daun pisang lebar dengan tinta arang. Petisi daun pisang itu kemudian digulung rapi dan diikat dengan serat nanas, lalu diedarkan dari rumah ke rumah oleh cucunya yang berusia delapan tahun, yang lebih tertarik mengejar kupu-kupu daripada mengumpulkan tanda tangan. Hasilnya? Hanya tiga tanda tangan: miliknya sendiri, tanda tangan suaminya (yang dipalsukannya dengan cukup meyakinkan), dan cap jempol kucingnya yang berhasil ia paksa saat si kucing lengah.
+
+Gagal dengan petisi, Bu Lilis beralih ke strategi yang lebih mistis. Ia mendengar selentingan kabar tentang seorang dukun lokal yang reputasinya agak nyeleneh, Ki Anom Mesin. Konon, Ki Anom memiliki spesialisasi dalam menangani 'roh-roh penunggu' benda-benda mekanik. Dengan sedikit enggan, Bu Lilis mendatangi kediaman Ki Anom yang terletak di belakang pasar loak, di sebuah gubuk yang dindingnya sebagian terbuat dari kaleng oli bekas.
+
+Ki Anom, seorang pria kurus dengan rambut gondrong berminyak yang diikat asal-asalan, menyambutnya dengan senyum penuh teka-teki. Ia mengenakan sarung batik pudar yang ternoda oli dan kalung yang terbuat dari rangkaian busi bekas. "Ah, Ibu Lilis," katanya, seolah sudah menduga kedatangannya. "Saya merasakan ada aura logam berat yang mengganggu ketenangan bunga-bunga Ibu."
+
+Ritual pengusiran roh mesin pun dilakukan pada malam Jumat Kliwon berikutnya, tepat di depan pagar rumah Pak Sobirin. Ki Anom membakar kemenyan yang aromanya aneh, lebih mirip karet terbakar daripada wangi dupa. Ia mengelilingi area depan rumah Pak Sobirin sambil menggumamkan mantra-mantra yang terdengar seperti campuran bahasa Jawa kuno dan istilah-istilah dari buku manual perbaikan traktor. Puncak ritual adalah ketika Ki Anom melemparkan segenggam mur dan baut ke arah Si Denok sambil berseru, "Wahai roh diesel perkasa, kembalilah ke alammu! Jangan ganggu harmoni krisan dan kedamaian bugenvil!"
+
+Tidak terjadi apa-apa. Si Denok tetap diam membisu. Satu-satunya hasil ritual adalah seekor cicak yang panik karena kejatuhan baut dan lari terbirit-birit masuk ke dalam rumah Bu Lilis. Pak Sobirin, yang kebetulan keluar untuk menyiram tanaman malam-malam, hanya tersenyum melihat Ki Anom. "Wah, sedang ada pertunjukan, Ki?" tanyanya polos. Ki Anom hanya bisa nyengir masam sebelum mengemasi busi-busi ritualnya dan pulang.
+
+## Babak Keempat: Kecap Ajaib dan Pesta Rakyat yang Tak Terduga
+
+Hari-hari berlalu, Si Denok tetap menjadi bagian tak terpisahkan dari halaman Pak Sobirin. Pak Sobirin sendiri semakin akrab dengan 'peliharaan' barunya itu. Ia sering duduk di kursi lipat di samping Si Denok, membacakan berita dari koran pagi atau kadang-kadang, puisi-puisi karya Chairil Anwar. Ia yakin Si Denok mengapresiasi sastra.
+
+Suatu hari, saat sedang membersihkan bagian bawah Si Denok yang mulai ditumbuhi lumut tipis, Pak Sobirin menemukan noda karat yang cukup membandel di dekat saluran pembuangan olinya. Ia mencoba berbagai pembersih, tapi tidak ada yang mempan. Teringat akan nasihat mendiang neneknya yang percaya bahwa kecap manis bisa membersihkan hampir segalanya (termasuk, konon, kesalahpahaman rumah tangga), Pak Sobirin mengambil sebotol kecap manis dari dapur. Bukan sembarang kecap, tapi Kecap Manis Cap Tapir Terbang, merek lokal legendaris yang terkenal karena kekentalannya yang luar biasa dan gambar tapir bersayap di etiketnya yang sedikit pudar.
+
+Dengan hati-hati, Pak Sobirin mengoleskan sedikit Kecap Cap Tapir Terbang ke noda karat itu. Ajaibnya, karat itu mulai melunak dan larut, meninggalkan permukaan logam yang bersih mengkilap. Tapi bukan itu saja. Bagian yang diolesi kecap itu tiba-tiba terasa lebih ringan saat disentuh. Pak Sobirin, karena penasaran, mengoleskan lebih banyak kecap ke baut roda terdekat. Baut itu, yang tadinya tertanam kuat, mendadak terlepas dan melayang sekitar satu sentimeter di udara selama beberapa detik sebelum jatuh kembali dengan bunyi 'klunting' pelan.
+
+"Luar biasa," gumam Pak Sobirin. "Kecap ini punya efek anti-gravitasi ringan!" Ia menyimpan penemuannya ini untuk dirinya sendiri, merasa bahwa dunia mungkin belum siap untuk teknologi kecap anti-gravitasi. Ia hanya menggunakan sedikit saja untuk menjaga kebersihan Si Denok, khawatir jika terlalu banyak, Si Denok bisa melayang pergi.
+
+Sementara itu, Kelurahan Gemuruh Pagi sedang bersiap untuk acara tahunan terbesar mereka: Pesta Rakyat Gemuruh Pagi. Acara ini biasanya diisi lomba panjat pinang (yang batangnya selalu terlalu licin), lomba makan kerupuk (yang seringkali dimenangkan oleh anak-anak paling tidak sabaran), dan panggung hiburan sederhana dengan organ tunggal yang memainkan lagu-lagu dangdut koplo versi instrumental.
+
+Tahun ini, ada tambahan acara baru: Lomba Tarik Tambang Antar RT yang memperebutkan Piala Bergilir Kepala Kelurahan (yang terbuat dari kaleng biskuit bekas yang dicat emas). Pertandingan final mempertemukan RT Pak Sobirin melawan RT Bu Lilis. Ketegangan terasa nyata, lebih karena persaingan pribadi antara Bu Lilis dan pendukung Si Denok (yang entah bagaimana kini memiliki basis penggemar kecil di antara anak-anak yang terpesona oleh ukurannya).
+
+Pertandingan berlangsung sengit. Kedua tim sama kuat. Tali tambang tebal itu menegang, nyaris tak bergerak. Tepat di saat-saat kritis, ketika tim Bu Lilis tampaknya akan menang, terjadi sesuatu yang tak terduga. Seekor kucing kampung, salah satu penggemar oli Si Denok, tiba-tiba melompat ke arah tali tambang, tepat di tengah-tengah. Panik, kucing itu mencakar-cakar tali tambang, menyebabkan beberapa seratnya putus.
+
+Tepat pada saat itu, Pak Sobirin, yang berdiri di pinggir lapangan sambil memegang botol Kecap Cap Tapir Terbang (ia berencana membuat sate ayam setelah lomba), tanpa sengaja menyenggol botol itu. Sedikit kecap tumpah dan mengenai ujung tali tambang yang dipegang oleh timnya. Efek anti-gravitasi ringan dari kecap itu, meskipun hanya sesaat dan sangat lemah, rupanya cukup untuk mengurangi sedikit tarikan gravitasi pada ujung tali mereka. Tim Pak Sobirin, merasakan tarikan yang mendadak sedikit lebih ringan, secara refleks menarik lebih kuat. Tim Bu Lilis, yang tidak menduga perubahan momentum mendadak itu, kehilangan keseimbangan dan terjatuh berantakan. Tim RT Pak Sobirin dinyatakan menang.
+
+## Babak Kelima: Epilog Mesin dan Kurcaci yang Kembali
+
+Kemenangan tim RT Pak Sobirin disambut sorak-sorai, meskipun tidak ada yang tahu persis mengapa mereka bisa menang begitu tiba-tiba. Bu Lilis tampak sangat kesal, menyalahkan kucing sialan itu dan kualitas tali tambang yang menurutnya tidak standar SNI (Standar Nasional Indonesia).
+
+Malam harinya, saat suasana pesta rakyat mulai tenang, Pak Sobirin kembali ke halamannya. Ia duduk di samping Si Denok, berbagi cerita tentang kemenangan tak terduga tadi. Saat itulah ia melihat sesuatu di bawah badan Si Denok, di dekat tempat ia biasa mengoleskan Kecap Cap Tapir Terbang.
+
+Itu adalah Gnorman, patung kurcaci taman milik Bu Lilis yang hilang. Gnorman tidak tampak diculik atau rusak. Ia duduk bersila dengan tenang, seolah sedang bermeditasi. Di depannya, ada sebuah kuil miniatur yang terbuat dari tutup botol, pecahan kaca, dan beberapa bunga krisan berwarna metalik. Gnorman tampaknya telah menemukan pencerahan di bawah naungan Si Denok.
+
+Pak Sobirin tersenyum. Ia mengambil Gnorman dengan hati-hati dan meletakkannya kembali di halaman Bu Lilis, tepat di sebelah rumpun bugenvil ungu kesayangannya. Ia tidak meninggalkan pesan, hanya membiarkan kembalinya Gnorman menjadi misteri kecil lainnya di Kelurahan Gemuruh Pagi.
+
+Sejak saat itu, hubungan antara Pak Sobirin dan Bu Lilis sedikit mencair. Bu Lilis masih menganggap Si Denok sebagai pemandangan yang merusak estetika, tapi ia tidak lagi berusaha mengusirnya secara aktif. Mungkin karena kembalinya Gnorman, atau mungkin karena ia diam-diam mulai terbiasa dengan kehadiran mesin raksasa itu, atau mungkin karena timnya kalah tarik tambang. Si Denok sendiri tetap diam di halaman Pak Sobirin, menjadi monumen absurd bagi ketenangan yang ganjil, sesekali mengeluarkan dengungan puas yang hanya bisa dipahami oleh Pak Sobirin dan mungkin, oleh bunga krisan metalik di sekitarnya. Kehidupan di Kelurahan Gemuruh Pagi kembali tenang, meskipun kini dengan sedikit aroma solar dan misteri kecap anti-gravitasi yang tersimpan rapat.
+
+---
+**Illustration:** "A slightly rusted, enormous old diesel engine named 'Si Denok' sits incongruously in the middle of a tiny, immaculately kept Indonesian suburban front yard. Colorful chrysanthemums with weird metallic grey tips grow around its base. An elderly man, Pak Sobirin, wearing a batik shirt, is lovingly polishing a brass valve on the engine with a cloth while smiling gently. Next door, visible over a low fence decorated with passion fruit vines, a middle-aged woman, Bu Lilis, stares in exasperation at the engine, holding a pair of gardening shears menacingly. A small garden gnome wearing a conical hat sits meditating peacefully under the engine, facing a tiny shrine made of bottle caps and metallic flowers."

@@ -1,0 +1,52 @@
+# Gulungan Berharga yang Hampir Terlupakan
+
+## Krisis Kertas dan Penemuan Tak Terduga
+
+Barnaby Buttercup menatap gulungan karton kosong di tempat tisu toilet dengan tatapan yang biasanya hanya diperuntukkan bagi meteor yang akan menghantam bumi atau pengumuman bahwa serial TV favoritnya dibatalkan setelah *cliffhanger* musim terakhir. Bagi Barnaby, seorang pria yang dedikasinya pada koleksi kartu *CryptoCritters* hanya disaingi oleh ketidaktertarikannya pada interaksi sosial yang tidak melibatkan perbandingan kelangkaan kartu *foil*, kehabisan tisu toilet adalah bencana tingkat peradaban pribadi.
+
+Apartemennya, sebuah ruang yang lebih mirip gudang arsip yang memutuskan untuk mencoba peruntungan di bidang real estat, penuh sesak dengan bukti obsesinya. Kotak-kotak kartu, album-album tebal, dan figur-figur plastik *CryptoCritters* yang meragukan menempati setiap permukaan datar dan sebagian besar permukaan tidak rata. Mencari tisu toilet cadangan di sini mirip dengan melakukan ekspedisi arkeologi di reruntuhan peradaban yang sangat tidak terorganisir.
+
+Setelah beberapa menit menggali melewati tumpukan majalah *Kartu Mania* edisi 1998 dan sebuah perangkat pembuat kopi yang mungkin terakhir digunakan saat dinosaurus masih mempertimbangkan karier di bidang perminyakan, Barnaby menyenggol sebuah rak reyot. Terjadilah longsoran kecil barang-barang terlupakan, berpuncak pada jatuhnya sebuah kotak sepatu lusuh berlabel "Barang-barang Cuthbert - JANGAN DIBUANG (atau disentuh, atau dilihat terlalu lama)". Cuthbert adalah paman Barnaby, seorang pria eksentrik yang mewariskan kecintaan pada hal-hal aneh dan kotak sepatu ini kepada Barnaby.
+
+Didorong oleh kombinasi putus asa mencari tisu dan rasa ingin tahu yang samar, Barnaby membuka kotak itu. Di dalamnya, di antara beberapa kelereng bermotif aneh dan sebuah sisir dengan hanya tiga gigi tersisa, tergeletak setumpuk kartu *CryptoCritters* edisi awal. Napas Barnaby tercekat. Matanya terpaku pada satu kartu berkilauan: *Prismatic Platypus* legendaris, kartu yang begitu langka sehingga para kolektor hanya membicarakannya dengan suara berbisik di forum-forum internet paling gelap. Ini adalah Cawan Suci dunia *CryptoCritters*. Ini bisa membeli... yah, setidaknya cukup banyak tisu toilet. Mungkin jenis yang berlapis tiga dengan aroma lavender.
+
+## Teka-teki Gulungan Kertas Abadi
+
+Namun, di antara harta karun itu, terselip sebuah anomali. Sebuah kartu dengan desain yang agak kasar, menampilkan gambar gulungan tisu toilet berwarna krem pudar dengan aura tipis di sekelilingnya. Tulisannya: *Indestructible Toilet Paper Roll*. Kekuatan: Tidak Diketahui. Kelemahan: Mungkin sedikit kasar pada penggunaan pertama.
+
+Barnaby mengerutkan kening. Kartu ini tidak ada dalam basis data *CryptoCritters* manapun. Pasti ini lelucon khas Paman Cuthbert, seorang pria yang pernah mencoba meyakinkan Barnaby kecil bahwa awan terbuat dari permen kapas yang dikirim dari pabrik rahasia di bulan. Barnaby mengesampingkan kartu aneh itu, pikirannya sepenuhnya terfokus pada *Prismatic Platypus* dan potensi kekayaan (atau setidaknya, potensi kelegaan sanitasi) yang diwakilinya.
+
+Hari-hari berikutnya menjadi kabur oleh obsesi baru. Barnaby membawa *Prismatic Platypus* ke mana-mana, diselipkan dengan aman di dalam dompetnya yang sudah usang, yang sebelumnya hanya berisi kartu perpustakaan yang kedaluwarsa dan beberapa struk pembelian pizza. Dia bahkan membawanya ke kamar mandi, meletakkannya dengan hati-hati di rak kecil di atas wastafel saat dia, yah, melakukan urusannya. Paranoia mulai merayapinya. Bagaimana jika seseorang tahu? Bagaimana jika Nyonya Periwinkle, tetangganya di seberang lorong yang memiliki tatapan tajam seorang elang pemburu dan hobi mengumpulkan keluhan tentang tingkat kebisingan apartemen, entah bagaimana bisa merasakan aura kelangkaan kartu itu melalui dinding?
+
+Nyonya Periwinkle memang mulai bertingkah aneh. Dia beberapa kali mengetuk pintu Barnaby dengan alasan-alasan yang dibuat-buat – meminjam secangkir kecap asin, menanyakan apakah Barnaby melihat kucingnya yang bernama Schrödinger (yang, secara membingungkan, sering terlihat ada dan tidak ada di koridor secara bersamaan), dan selalu diakhiri dengan pertanyaan selidik tentang "koleksi berharga" Barnaby. "Anda harus memasang kunci tambahan, Nak," katanya suatu sore, matanya menyipit meneliti pintu apartemen Barnaby. "Banyak orang aneh berkeliaran akhir-akhir ini." Barnaby semakin yakin Nyonya Periwinkle mengincar Platypus-nya.
+
+Sementara itu, Barnaby mencoba menjual beberapa kartu duplikat dari kotak Paman Cuthbert secara online. Sebagian besar penawaran biasa-biasa saja, sampai muncul pesan dari pengguna bernama "SilkySoftSerpent69". Anehnya, pengguna ini tidak tertarik pada *Gyrating Gerbil* atau *Somersaulting Salamander*. Dia hanya menginginkan satu kartu: *Indestructible Toilet Paper Roll*. Tawaran yang diajukan sangat tinggi, cukup untuk membeli beberapa *Prismatic Platypus* palsu berkualitas tinggi. Barnaby, yakin ini adalah penipuan atau lelucon yang lebih rumit, menolak tawaran itu dengan kasar dan memblokir pengguna tersebut. Siapa yang waras menginginkan kartu tisu toilet palsu?
+
+Lalu, hal yang benar-benar aneh mulai terjadi. Tisu toilet Barnaby mulai menghilang. Bukan seluruh gulungan, tapi beberapa lembar setiap kali. Awalnya dia pikir dia hanya pelupa, atau mungkin stres membuatnya salah hitung. Tapi kejadian itu terus berulang. Dia yakin dia mengunci pintu kamar mandi. Kecurigaannya pada Nyonya Periwinkle mencapai puncaknya. Wanita tua itu pasti menggunakan semacam alat pembobol kunci canggih untuk menyelinap masuk dan mencuri tisu toiletnya, mungkin sebagai bagian dari rencana jahat untuk membuatnya putus asa dan menjual *Prismatic Platypus* dengan harga murah. Logikanya mungkin sedikit... meregang, tapi dalam keadaan panik karena tisu dan paranoia kartu, itu terdengar sangat masuk akal.
+
+## Penyingkapan di Kamar Mandi
+
+Muak dengan misteri hilangnya tisu, Barnaby memutuskan untuk mengambil tindakan drastis. Dia menggunakan hasil penjualan kartu *Mediocre Magpie* (yang ternyata tidak terlalu medioker bagi seorang kolektor di Belgia) untuk membeli kamera pengintai mini yang disamarkan sebagai pengharum ruangan beraroma "Pinus Pegunungan Palsu". Dia memasangnya dengan hati-hati di sudut kamar mandi, mengarah langsung ke tempat tisu toilet.
+
+Malam itu, Barnaby tidur dengan gelisah, memimpikan platipus berkilauan dikejar oleh gulungan tisu toilet raksasa dengan wajah Nyonya Periwinkle. Pagi harinya, dengan jantung berdebar, dia memeriksa rekaman kamera.
+
+Apa yang dilihatnya membuatnya ternganga. Bukan Nyonya Periwinkle yang menyelinap masuk. Bukan pula pencuri tisu toilet profesional. Rekaman itu menunjukkan Barnaby sendiri, berjalan dalam tidur sekitar pukul 3 pagi, matanya setengah terpejam, menuju tempat tisu. Dia meraih gulungan tisu... yang ternyata kosong (dia lupa menggantinya dalam kepanikan sebelumnya). Dengan erangan frustrasi yang samar, Barnaby-tidur merogoh saku piyamanya – piyama yang sama tempat dia menyimpan kartu-kartu dari kotak Paman Cuthbert malam sebelumnya untuk "keamanan ekstra" – dan mengeluarkan... *Indestructible Toilet Paper Roll*.
+
+Rekaman itu kemudian menunjukkan adegan surealis di mana Barnaby-tidur, dengan efisiensi seorang robot yang diprogram untuk tugas paling duniawi, menggunakan kartu *CryptoCritters* aneh itu untuk tujuan yang paling tidak glamor. Dan bagian paling aneh? Setelah digunakan, kartu itu tampak tidak berubah. Tidak sobek, tidak lecek, hanya... mungkin sedikit kehilangan kilaunya. Kartu itu memang *indestructible*.
+
+Barnaby duduk terdiam, rekaman itu terus berputar di layar laptopnya. Dia adalah pencuri tisu toiletnya sendiri. Dia telah menyembunyikan tisu baru di tempat yang paling tidak mungkin saat berjalan tidur (di dalam teko teh antik yang tidak pernah digunakan). Dan kartu lelucon pamannya ternyata memiliki fungsi literal yang paling absurd. Semuanya tersembunyi di depan mata, di balik kabut paranoia dan obsesi kartunya.
+
+Pikiran Barnaby melayang ke "SilkySoftSerpent69". Pengguna itu pasti tahu sesuatu. Dia mencoba mencari akun itu lagi, tetapi akun itu telah lenyap, seperti tisu toilet di malam hari.
+
+## Epilog Kertas dan Plastik
+
+Barnaby menatap kartu *Indestructible Toilet Paper Roll* yang kini tergeletak di meja dapurnya. Dia membersihkannya dengan hati-hati menggunakan cairan pembersih lensa kacamata. Ini bukan lagi sekadar kartu palsu; ini adalah artefak absurditas, pengingat akan pamannya yang aneh, krisis tisu toiletnya, dan betapa otaknya sendiri bisa menjadi musuh terbesarnya.
+
+Dia memutuskan untuk tidak menjualnya, bahkan jika "SilkySoftSerpent69" muncul kembali menawarkan seluruh pabrik tisu toilet. Sebagai gantinya, dia membeli sebuah bingkai kecil dan meletakkan kartu *Indestructible Toilet Paper Roll* di dalamnya, tepat di sebelah *Prismatic Platypus* yang berkilauan. Keduanya tampak aneh berdampingan, perpaduan antara kelangkaan ekstrem dan kegunaan ekstrem yang tidak disengaja.
+
+Dia kemudian mengetuk pintu Nyonya Periwinkle, bukan untuk menuduhnya melakukan pencurian sanitasi, tetapi untuk meminta maaf atas perilakunya yang paranoid dan, kebetulan, meminjam secangkir gula (yang memang merupakan niat asli wanita tua itu selama ini).
+
+Akhirnya, Barnaby melakukan hal yang paling rasional: dia memesan tisu toilet secara online. Bukan satu atau dua gulungan, tetapi satu palet penuh, cukup untuk bertahan dari kiamat zombie skala kecil atau setidaknya beberapa bulan paranoia kolektor kartu lagi. Saat dia menumpuk gulungan-gulungan itu di sudut apartemennya yang sudah sesak, dia tidak bisa menahan senyum. Hidup itu aneh, koleksi itu obsesif, dan kadang-kadang, jawaban atas misteri terbesar ada di gulungan kertas (atau kartu plastik) tepat di depan hidungmu.
+
+---
+**Illustration:** "A man with wide, panicked eyes, wearing pajamas covered in cartoon monsters (CryptoCritters), sleepwalking in a tiny, cluttered bathroom. He is attempting to use a shiny trading card featuring a drawing of a toilet paper roll as actual toilet paper. The real toilet paper holder is empty, and a brand new roll of toilet paper is absurdly hidden inside an antique teapot on the sink counter. A tiny spy camera disguised as a pine-scented air freshener is visible in the corner."

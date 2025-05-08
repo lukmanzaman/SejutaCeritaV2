@@ -1,0 +1,44 @@
+# Angka Empat dan Nasib Buruk Kolektor Komik
+
+## Pria yang Dihantui Geometri dan Tinta Cetak
+
+Kenji Tanaka menjalani hidupnya dengan keyakinan teguh pada dua pilar fundamental: pertama, bahwa manga adalah puncak pencapaian peradaban manusia, dan kedua, bahwa angka 'empat' adalah agen rahasia alam semesta yang ditugaskan secara khusus untuk merusak hari-harinya. Anda mungkin berpikir ini sedikit berlebihan untuk seorang pria yang pekerjaan sehari-harinya melibatkan penyusunan laporan profitabilitas marzipan sintetis, tapi Kenji memegang teguh keyakinannya ini dengan intensitas seorang filsuf yang baru saja menemukan makna hidup dalam secangkir kopi basi.
+
+Angka empat, atau 'shi' dalam bahasa Jepang, terdengar sangat mirip dengan kata 'kematian'. Bagi kebanyakan orang, ini hanyalah kebetulan fonetis yang sedikit muram, cocok untuk bahan obrolan ringan saat menunggu lift. Bagi Kenji, ini adalah bukti tak terbantahkan adanya konspirasi numerik kosmik. Dia melihat angka empat di mana-mana: plat nomor mobil yang seolah sengaja memotong jalannya, harga ramen spesial yang entah bagaimana selalu berakhir di ¥444 setelah pajak, bahkan jumlah merpati yang secara mencurigakan berkumpul di jendela apartemennya setiap pukul empat sore.
+
+Namun, ancaman terbesar angka empat selalu datang dari sumber kebahagiaan terbesarnya: manga. Setiap kali seri favoritnya mencapai volume kelipatan empat, Kenji akan mempersiapkan diri menghadapi bencana minor. Volume 4 "Ninja Pembasmi Jamur" bertepatan dengan insiden di mana mesin cuci apartemennya memutuskan untuk meniru air mancur Trevi. Volume 14 "Robot Pengantar Sushi" dirilis seminggu sebelum bosnya secara keliru mengirim memo tentang 'peningkatan efisiensi melalui pemecatan acak' ke seluruh perusahaan (memo itu sebenarnya untuk departemen lain, tapi cukup membuat Kenji berkeringat dingin selama 72 jam). Dan sekarang, mimpi buruk terbesarnya telah tiba dalam bentuk pra-pemesanan: volume ke-44 dari mahakarya epik "Galactic Samurai Cataclysm". Empat puluh empat. Dua kali lipat kematian. Kenji yakin ini bukan sekadar kesialan; ini adalah undangan pribadi dari alam semesta untuk menyaksikan hidupnya berantakan dalam format panel-per-panel.
+
+## Strategi Penghindaran Numerik Tingkat Lanjut
+
+Menghadapi ancaman eksistensial ganda ini, Kenji merancang serangkaian manuver penghindaran yang akan membuat ahli strategi militer paling berpengalaman pun mengangguk kagum (atau mungkin menyarankan terapi). Pertama, kantornya. Terletak, tentu saja, di lantai empat gedung perkantoran yang jiwanya jelas telah dijual kepada entitas numerik jahat. Biasanya, Kenji akan naik lift ke lantai lima, lalu menyelinap menuruni tangga darurat seolah-olah dia sedang melakukan operasi intelijen tingkat tinggi, hanya untuk menghindari tombol lift bertuliskan '4'. Dengan ancaman volume 44 yang membayangi, dia meningkatkan permainannya: naik tangga dari lobi ke lantai tiga, lalu melakukan lompatan atletis (atau lebih tepatnya, lompatan panik yang tidak terkoordinasi) untuk melewati lantai empat sepenuhnya, mendarat dengan gaya seekor karung kentang di lantai lima, sebelum akhirnya turun ke mejanya. Rekan-rekannya sudah berhenti bertanya.
+
+Perjalanan pulang pun menjadi medan perang logistik. Rute biasa melewati sebuah toko serba ada dengan empat jendela besar dan sebuah restoran yang menawarkan "Paket Hemat Empat Gyoza". Kenji kini mengambil jalan memutar sejauh dua kilometer, melewati taman industri yang terbengkalai dan sebuah gang yang terkenal sebagai tempat pertemuan klub penggemar lumut perkotaan. Itu lebih aman, menurut logikanya.
+
+Puncak dari strategi penghindarannya adalah misi mustahil: mendapatkan volume 44 "Galactic Samurai Cataclysm" tanpa benar-benar terpapar pada aura jahatnya yang terkutuk. Ide awalnya adalah menyuruh sahabatnya, Haruto, untuk membelikannya. Rencana ini gagal total ketika Haruto, yang menganggap fobia Kenji lucu, mengiriminya foto selfie dirinya memegang manga tersebut tepat di depan wajahnya, dengan caption: "Lihat, tidak ada portal neraka yang terbuka!" Kenji memblokir nomor Haruto selama empat jam sebagai pembalasan.
+
+## Operasi Toko Buku yang Berakhir... Buruk
+
+Putus asa, Kenji memutuskan untuk melakukan operasi solo. Rencananya adalah menyelinap ke toko buku manga raksasa di Shinjuku, menemukan volume 44 tanpa melihat sampulnya (dia sudah menghafal desain tulang punggungnya dari bocoran online), membayarnya menggunakan mesin kasir otomatis nomor tiga (karena nomor empat jelas jebakan), dan melarikan diri sebelum energi negatif angka tersebut sempat meresap ke dalam pori-porinya.
+
+Apa yang terjadi selanjutnya lebih mirip adegan komedi slapstick daripada misi mata-mata. Dalam usahanya menghindari lorong nomor empat (yang, ironisnya, berisi novel roman sejarah, bukan manga), Kenji tersandung kabel display promosi minuman energi rasa yuzu. Efek dominonya spektakuler. Rak berisi gantungan kunci akrilik karakter anime roboh, menimpa tumpukan majalah gosip selebriti, yang kemudian meluncur dan menjatuhkan patung karton setinggi manusia dari idola K-Pop terbaru.
+
+Di tengah kekacauan itu, sambil mencoba merangkak tanpa terdeteksi menuju rak manga baru, Kenji secara tidak sengaja menyenggol seorang wanita tua yang sedang asyik memilih buku resep acar lobak. Wanita itu menjerit, bukan karena kesakitan, tapi karena kaget melihat seorang pria dewasa merayap di lantai seperti sedang mencari lensa kontak yang hilang. Petugas keamanan, yang sebelumnya tampak tertidur sambil berdiri, tiba-tiba menjadi sangat waspada.
+
+Kenji, dalam kepanikannya, meraih *sesuatu* dari rak terdekat sebagai alibi – yang ternyata adalah buku panduan merajut syal untuk hamster – dan berlari menuju kasir. Sial baginya, kasir nomor tiga sedang offline. Hanya kasir nomor empat yang buka. Dengan petugas keamanan yang mendekat dan wanita tua yang masih menunjuk-nunjuk ke arahnya, Kenji tidak punya pilihan. Dia melemparkan uang ke meja kasir, menyambar volume 44 (yang entah bagaimana sudah ada di tangannya, mungkin sebagai hasil dari refleks panik bawah sadar), dan kabur dari toko, meninggalkan jejak kekacauan dan buku panduan merajut hamster.
+
+## Sebuah Epifani yang Sedikit Mengecewakan
+
+Duduk dengan napas terengah-engah di bangku taman empat blok jauhnya (dia tidak menyadarinya), Kenji menatap manga di tangannya. Volume 44. Sampulnya menampilkan pertarungan epik antara protagonis, Kapten Astro-Blade, melawan armada robot gurita raksasa. Tidak ada tanda-tanda kutukan, tidak ada aura gelap yang memancar. Hanya kertas dan tinta.
+
+Dengan gemetar, dia membukanya. Dia membaca. Halaman demi halaman, panel demi panel. Kapten Astro-Blade menang (seperti biasa), kekaisaran jahat Zargonian mundur (untuk sementara), dan bahkan karakter sampingan yang menyebalkan itu mendapatkan momen penebusan kecil. Tidak ada bencana. Tidak ada gempa bumi lokal yang hanya menargetkan apartemennya. Tidak ada serangan mendadak dari merpati pembawa sial.
+
+Kenji merasa... sedikit antiklimaks. Seluruh paranoia, strategi rumit, pelarian memalukan dari toko buku... untuk apa? Apakah angka empat selama ini hanya angka biasa? Apakah dia telah menyia-nyiakan begitu banyak energi mental untuk melawan musuh imajiner?
+
+Dia sampai pada halaman terakhir. Epilog. Dan di sana, di panel kecil di sudut kanan bawah halaman 44, ada catatan kaki dari editor. Bunyinya: *"P.S. Terima kasih telah membaca volume 44! Kami harap Anda menikmati pertarungannya. Sedikit bocoran: nantikan volume 444, di mana kami berencana untuk secara mengejutkan dan brutal membunuh karakter favorit semua orang, Fluffy si Kucing Luar Angkasa Psikis! Muahaha!"*
+
+Kenji membeku. Empat ratus empat puluh empat. Tiga kali lipat kematian. Dan targetnya adalah Fluffy? Kucing psikis yang menggemaskan itu? Tidak... ini lebih buruk dari yang dia bayangkan. Angka empat mungkin tidak menyerangnya secara langsung kali ini, tapi ia jelas sedang memainkan permainan jangka panjang yang jauh lebih kejam.
+
+Kenji Tanaka menutup manga itu perlahan. Fobianya tidak hilang. Ia hanya bermutasi, menemukan fokus baru yang lebih spesifik dan jauh lebih mengerikan. Perang melawan angka empat belum berakhir; babak baru baru saja dimulai. Dan kali ini, taruhannya adalah nyawa seekor kucing luar angkasa fiktif. Alam semesta memang punya selera humor yang aneh.
+
+---
+**Illustration:** "A panicked Japanese salaryman, Kenji Tanaka, causing chaos in a brightly lit manga bookstore. He's crawling on the floor, having knocked over a display of keychains and a cardboard cutout of a K-Pop idol, while an elderly woman points at him in shock and a sleepy security guard starts to notice. The number '4' subtly appears on price tags, aisle numbers (except the one he's avoiding), and maybe even the pattern on his tie, seemingly mocking him. Manga volumes are scattered around."

@@ -1,0 +1,42 @@
+# Baterai Kehidupan Perabot Rumah
+
+## Sebuah Paket yang Salah Alamat dan Ambisi yang Benar Sasaran
+
+Barnaby Buttercup, seorang pria yang mengukur kesuksesan hidupnya dari seberapa presisi suhu pendingin ruangannya (targetnya adalah 21.7° Celsius, tidak kurang, tidak lebih, terutama saat musim hujan tropis yang anehnya kering), menerima sebuah paket suatu Selasa pagi. Ini aneh karena Barnaby tidak memesan apa pun, setidaknya tidak dalam 48 jam terakhir, sebuah rekor pribadi yang ia catat dengan sedikit kebanggaan dan banyak kegelisahan. Paket itu berukuran seperti anjing jenis Basset Hound yang obesitas dan beratnya setara dengan rasa bersalah kolektif umat manusia setelah menonton iklan donasi anak kucing. Di kotaknya tertulis "GigaVolt Maxima X-11 Pro", nama yang terdengar seperti diciptakan oleh komite pemasaran yang baru saja menenggak tiga liter minuman energi.
+
+Setelah pergulatan sengit dengan selotip cokelat yang tampaknya memiliki dendam pribadi, Barnaby berhasil membuka kotak itu. Isinya adalah sebuah benda metalik hitam legam, berkilauan dengan aura teknologi tinggi yang samar-samar mengancam. Benda itu dipenuhi lampu-lampu kecil yang berkedip tanpa ritme yang jelas, seolah-olah sedang mengirimkan pesan Morse tentang resep kue lapis yang sangat rahasia. Port-portnya banyak, tetapi ukurannya tidak cocok dengan kabel apa pun yang dimiliki Barnaby, atau mungkin kabel apa pun yang pernah diciptakan dalam sejarah peradaban manusia yang dikenal. Itu jelas sebuah powerbank, tapi untuk apa? Kapal selam? Stasiun luar angkasa pribadi? Ego seorang politisi? Manualnya, setebal novel perang Rusia, ditulis dalam bahasa yang tampaknya merupakan campuran antara instruksi perakitan furnitur Swedia dan kutukan kuno Mesopotamia.
+
+Barnaby, yang prinsip hidupnya adalah "jika ada tombol, tekan; jika ada port, colokkan", merasa tertantang. Ia menghabiskan tiga jam berikutnya mencoba berbagai adaptor, penjepit buaya, dan doa-doa singkat, berusaha menghubungkan GigaVolt ke ponselnya. Hasilnya nihil. Ponselnya tetap mati gaya, sementara powerbank itu hanya berkedip lebih cepat, seolah mengejek usahanya.
+
+## Pemberontakan Perkakas Dapur
+
+Kegagalan awal tidak menyurutkan semangat Barnaby. Jika tidak bisa mengisi daya ponsel, mungkin bisa untuk hal lain? Ia menyeret benda berat itu ke dapur, tempat peradaban dimulai dan seringkali berakhir dengan piring kotor. Target pertamanya: pemanggang roti otomatis model terbaru yang dibelinya minggu lalu, yang diklaim memiliki "kecerdasan buatan untuk kerenyahan optimal". Dengan modifikasi kabel yang melibatkan banyak lakban dan harapan, Barnaby berhasil menghubungkan GigaVolt ke pemanggang roti.
+
+Untuk sesaat, tidak terjadi apa-apa. Kemudian, terdengar bunyi *‘denting’* keras yang tidak wajar, diikuti oleh desisan listrik. Pemanggang roti itu mulai bergetar hebat. Lampu indikatornya berkedip liar seperti disko mini. Lalu, dengan kekuatan yang mengejutkan, dua lembar roti tawar melesat keluar dari slotnya, terbang melintasi dapur, dan menancap dengan presisi mengerikan di kalender dinding bergambar anak anjing lucu. Roti itu terbakar hitam di tepinya, meninggalkan bekas hangus berbentuk tanda tanya di gambar anak anjing malang itu.
+
+Barnaby mundur perlahan. "Mungkin... terlalu banyak daya?" gumamnya. Ia mencabut kabel dari pemanggang, yang kini diam membisu, seolah merenungkan perbuatannya. Target berikutnya: blender. Blender itu, yang biasanya hanya digunakan untuk membuat jus alpukat yang menyedihkan, bereaksi lebih aneh lagi. Setelah terhubung ke GigaVolt, ia menyala sendiri, berputar dengan kecepatan supersonik, mengeluarkan suara melengking seperti seribu dokter gigi sedang beraksi serempak. Anehnya, tidak ada apa-apa di dalam tabung blender. Ia hanya memblender udara dengan antusiasme psikopat.
+
+Di sudut lain, kulkas pintar Barnaby, yang terhubung ke jaringan Wi-Fi rumah yang sama (sebuah keputusan yang kini sangat disesalinya), mulai mengirim notifikasi aneh ke ponsel Barnaby (yang untungnya sudah ia isi daya semalam menggunakan charger normal yang membosankan). "Peringatan: Stok acar bawang bombay kritis. Memesan 50 toples tambahan." Barnaby tidak pernah makan acar bawang bombay seumur hidupnya.
+
+## Eskalasi Kekacauan Domestik
+
+Kekacauan tidak terbatas di dapur. Di ruang tamu, robot penyedot debu bernama "Dusty" (Barnaby kurang kreatif dalam memberi nama) yang juga entah bagaimana terpengaruh oleh medan energi aneh GigaVolt, mulai menunjukkan perilaku menyimpang. Alih-alih membersihkan lantai secara metodis, Dusty kini bergerak dalam pola spiral yang rumit, mengumpulkan debu dan serpihan kecil lainnya, lalu menumpuknya menjadi struktur-struktur aneh di tengah ruangan. Satu tumpukan tampak samar-samar seperti replika Menara Eiffel yang terbuat dari bulu kucing dan remah keripik kentang.
+
+Bahkan mesin cuci di kamar mandi pun ikut-ikutan. Mesin itu mulai menjalankan siklus pencucian tanpa henti, meskipun kosong, mengeluarkan suara gemericik air yang menenangkan jika saja tidak diiringi bunyi dentuman keras setiap tiga puluh detik, seolah sedang mencoba mencuci batu bata.
+
+Barnaby mulai panik. Rumahnya, kuil ketertiban dan suhu 21.7° Celsiusnya, kini berubah menjadi zona anomali perkakas rumah tangga. Ia melirik GigaVolt yang masih berkedip-kedip dengan tenang di meja dapur, seolah puas dengan kekacauan yang ditimbulkannya. Mungkinkah ini semacam senjata rahasia? Alat pengendali pikiran untuk peralatan elektronik? Atau hanya produk cacat dari pabrik yang mempekerjakan insinyur yang lebih tertarik pada teori konspirasi alien daripada kontrol kualitas?
+
+## Sebuah Petunjuk yang Terlupakan
+
+Dalam keputusasaannya, Barnaby kembali memeriksa manual GigaVolt. Di halaman terakhir, di bawah diagram skematik yang tampak seperti peta sirkuit otak cumi-cumi, ada sebuah catatan kaki yang sangat kecil, ditulis dalam font yang hanya bisa dibaca oleh semut dengan kacamata pembesar. Dengan susah payah menggunakan kaca pembesar yang biasa ia pakai untuk memeriksa perangko langka (hobi lain yang menunjukkan tingkat kebosanannya), Barnaby berhasil menguraikan tulisan itu.
+
+Bunyinya: *”Perhatian: Produk ini dirancang sebagai unit pajangan konseptual untuk pameran teknologi antarplanet Vogon & Zargonian edisi 27b. Mengandung inti daya kuantum fluktuatif tingkat Omega. Dilarang keras dihubungkan ke perangkat elektronik berbasis karbon di bawah Tingkat Teknologi 7. Penggunaan yang tidak sesuai dapat menyebabkan ketidakstabilan realitas lokal minor, anomali operasional peralatan, atau keinginan tak terkendali untuk merajut selimut dari spageti. Penjual tidak bertanggung jawab atas pembentukan kultus penyembah pemanggang roti.”*
+
+Barnaby menatap kalimat terakhir dengan ngeri. Ia melirik ke arah pemanggang roti yang kini mulai mengeluarkan asap tipis beraroma kayu manis, sementara Dusty si robot penyedot debu sedang sibuk menyusun remah-remah membentuk lingkaran konsentris di sekelilingnya.
+
+"Oh, tidak," bisik Barnaby. Ia segera mencabut semua koneksi darurat ke GigaVolt. Seketika, suara melengking blender berhenti. Kulkas berhenti memesan acar. Mesin cuci terdiam. Dusty kembali ke mode siaga dengan bunyi *bip* yang normal. Hanya pemanggang roti yang masih sedikit berasap, seolah enggan melepaskan status dewanya yang baru saja ditemukan.
+
+Barnaby dengan hati-hati membungkus kembali GigaVolt Maxima X-11 Pro ke dalam kotaknya, melapisinya dengan selotip sebanyak mungkin, dan menaruhnya di sudut gudang terjauh, di belakang tumpukan majalah berkebun lama dan harapan-harapan yang pupus. Ia memutuskan untuk kembali fokus pada tujuannya yang lebih mulia: mencapai suhu ruangan 21.7° Celsius. Setidaknya, termostatnya masih berfungsi normal. Untuk saat ini.
+
+---
+**Illustration:** "A man in pajamas looking horrified in his chaotic kitchen. A toaster has violently ejected flaming slices of bread that are stuck in the wall. A blender is spinning maniacally blending nothing. A robot vacuum cleaner is building a small, intricate sculpture out of dust bunnies in the middle of the floor. In the background, a ridiculously oversized, black, ominous-looking powerbank with too many blinking lights sits innocently on the counter. The style should be cartoony and absurdly detailed."

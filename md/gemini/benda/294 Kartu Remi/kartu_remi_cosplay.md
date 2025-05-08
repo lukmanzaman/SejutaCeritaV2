@@ -1,0 +1,50 @@
+# Hierarki Kain Perca dan Karton Bergambar
+
+## Tentang Bagaimana Sebuah Hobi Bisa Menjadi Jauh Lebih Rumit dari Pajak Tahunan
+
+Barnaby Button, seorang pria yang keberadaannya sama menariknya dengan laporan audit kuartal ketiga sebuah perusahaan distributor penjepit kertas (yang kebetulan memang pekerjaannya), baru saja pindah ke kota yang namanya terdengar seperti seseorang bersin saat mencoba mengucapkan alfabet. Mencari cara untuk mengisi kekosongan sosialnya yang menganga lebar seperti mulut kuda nil yang sedang menguap, ia menemukan sebuah selebaran yang tertempel—agak miring—di tiang lampu yang sepertinya sudah menyerah pada gravitasi. Selebaran itu mengiklankan "Lingkaran Dek Mulia: Tempat Para Bangsawan Karton Bertemu".
+
+Barnaby, yang pengetahuan tentang kartu remi terbatas pada fakta bahwa kartu As bisa tinggi atau rendah tergantung pada *mood* permainannya (dan fakta bahwa Ratu Hati di film animasi itu agak pemarah), mengira ini adalah klub cosplay biasa. Mungkin sedikit eksentrik, pikirnya, tapi tidak lebih aneh dari pamannya yang mengoleksi label botol saus tomat dari berbagai negara. Oh, betapa naifnya Barnaby. Jika kenaifan bisa diubah menjadi energi, Barnaby bisa menyalakan seluruh kota—atau setidaknya pemanggang rotinya selama seminggu penuh.
+
+Dia datang ke pertemuan pertamanya, yang diadakan di ruang serbaguna sebuah pusat komunitas yang baunya seperti campuran samar pembersih lantai beraroma pinus dan keputusasaan yang sudah lama mengendap. Di sana, ia disambut oleh pemandangan yang membuat alisnya terangkat lebih tinggi dari harga properti di pusat kota. Orang-orang berkeliaran mengenakan kostum kartu remi buatan sendiri yang kualitasnya bervariasi, mulai dari yang tampak seperti karya seni adibusana hingga yang lebih mirip proyek kerajinan tangan anak TK yang melibatkan terlalu banyak lem dan gunting tumpul.
+
+"Selamat datang, Tuan...?" Sapa seorang wanita yang mengenakan gaun merah megah dan mahkota keriting dari karton emas yang sedikit penyok. Wajahnya dipoles riasan tebal yang membuatnya tampak seperti mencoba menyalurkan bangsawan abad ke-17 melalui filter Instagram yang gagal.
+"Button. Barnaby Button," jawab Barnaby, merasa sedikit *underdressed* hanya dengan sweter rajut dan celana korduroi.
+"Ah, Tuan Button! Saya Agnes Periwinkle, tapi di Lingkaran ini, Anda panggil saya Yang Mulia Ratu Keriting." Agnes mengucapkannya dengan keseriusan yang biasanya hanya ditemukan pada orang yang mencoba merakit furnitur Swedia tanpa instruksi. "Anda datang tepat waktu untuk Ritual Penyusunan Dek Agung."
+
+## Aturan, Regulasi, dan Argumen Sengit Mengenai Posisi Jack
+
+Ritual Penyusunan Dek Agung, seperti yang segera diketahui Barnaby, melibatkan penyusunan 52 anggota (masing-masing mewakili satu kartu) dalam formasi yang rumit di lantai ruang serbaguna, mengikuti apa yang Agnes sebut sebagai "Hukum Kosmik Hierarki Dek". Barnaby, sebagai anggota baru tanpa kostum, diberi peran yang agak memalukan sebagai "Kartu Cadangan Tak Bernomor", yang berarti dia harus berdiri di sudut sambil memegang kartu remi kosong raksasa.
+
+Agnes memimpin upacara dengan pidato panjang lebar tentang "integritas struktural dek" dan "bahaya laten dari pengocokan yang sembrono". Pidatonya sesekali disela oleh seorang pria gempal berkostum Jack Wajik yang terbuat dari kain beludru hijau kusam. Namanya Reginald Piffle, atau Reg, dan dia tampaknya memiliki masalah kronis dengan otoritas Ratu Keriting.
+
+"Dengan segala hormat, Yang Mulia," sela Reg, suaranya terdengar seperti kerikil yang digiling dalam blender, "interpretasi Anda tentang Aturan Pasal 7, Sub-bagian 3b mengenai posisi Jack relatif terhadap Ratu dalam skenario 'Potongan Tiga Kali Lipat' jelas-jelas keliru!"
+Agnes menatap Reg dengan tatapan dingin yang bisa membekukan nitrogen cair. "Tuan Piffle, posisi Jack *selalu* subordinat terhadap Ratu dalam konteks seremonial. Itu sudah final. Kecuali tentu saja jika kita berada dalam mode permainan 'Perang Gila', tapi ini bukan hari Selasa."
+"Tapi ini menyangkut preseden!" desak Reg. "Jika kita membiarkan ambiguitas ini, seluruh struktur Dek bisa runtuh!"
+
+Barnaby hanya bisa mengamati pertukaran itu dengan kebingungan yang semakin besar. Dia mulai curiga bahwa ini bukan sekadar klub cosplay. Ada tingkat keseriusan yang aneh di sini, semacam fanatisme terhadap aturan permainan kartu yang dia tidak tahu ada. Di sudut lain ruangan, sesosok figur berpakaian serba hitam dan putih dengan wajah dicat seperti Joker standar—lengkap dengan senyum lebar permanen yang agak mengerikan—hanya mengamati dalam diam. Sosok ini tidak pernah bicara, hanya sesekali melempar kartu remi ke udara dengan ketangkasan yang mengganggu. Orang-orang memanggilnya "Si Joker", seolah itu adalah jabatan resmi, bukan deskripsi kostum.
+
+## Turnamen Agung dan Keajaiban Akuntansi yang Tak Terduga
+
+Minggu-minggu berikutnya berlalu dalam kabut kebingungan bagi Barnaby. Dia masih belum sepenuhnya memahami dinamika Lingkaran Dek Mulia, tapi karena dia cukup pandai dengan angka (ingat, akuntan penjepit kertas), Agnes menugasinya untuk membantu persiapan "Turnamen Agung" tahunan. Tugasnya adalah menghitung "Skor Loyalitas Individu" setiap anggota berdasarkan partisipasi dalam pertemuan, kualitas kostum, dan "kontribusi pada keharmonisan Dek". Barnaby menganggapnya sebagai sistem poin yang terlalu rumit untuk klub hobi, tapi dia mengerjakannya dengan ketelitian seorang akuntan.
+
+Turnamen Agung itu sendiri adalah puncak absurditas. Diadakan di aula dansa hotel bintang tiga yang karpetnya memiliki pola yang bisa menyebabkan vertigo, acara itu dipenuhi anggota Lingkaran dalam kostum terbaik mereka. Ada kompetisi "Catwalk Karton", permainan kartu remi dengan aturan yang tampaknya berubah setiap lima menit tergantung pada siapa yang memimpin, dan tentu saja, banyak sekali perdebatan sengit tentang interpretasi aturan. Reg (Jack Wajik) dan Agnes (Ratu Keriting) bersaing ketat untuk gelar "Penguasa Dek Tertinggi", yang tampaknya melibatkan piala plastik berlapis emas dan hak untuk menentukan tema pertemuan bulan depan.
+
+Saat itulah, ketika sedang mencari toilet di belakang panggung (yang ternyata dijaga oleh seseorang berkostum As Sekop yang menolak memberinya akses tanpa "kata sandi harian", yang tentu saja tidak diketahui Barnaby), Barnaby tanpa sengaja menyenggol rak kostum. Kostum Raja Hati yang megah (pemiliknya sedang sakit perut dan absen) terjatuh, dan dari balik lapisan beludru merahnya, sebuah buku catatan bersampul kulit hitam kecil terlepas.
+
+Karena didorong oleh rasa ingin tahu yang biasanya hanya dia rasakan saat menemukan ketidaksesuaian satu sen dalam neraca saldo, Barnaby memungut buku itu. Isinya bukanlah catatan strategi permainan kartu atau desain kostum. Isinya adalah angka. Banyak sekali angka, dengan kode-kode aneh seperti "R.K. kontribusi bunga Hati Merah" atau "J.W. penarikan dana Wajik" di samping jumlah uang yang cukup besar. Tiba-tiba, "Skor Loyalitas" yang dia hitung tampak sangat berbeda. Itu bukan poin hobi; itu adalah persentase pembagian keuntungan dari sesuatu yang sangat mirip—bagi mata terlatih seorang akuntan—dengan skema ponzi skala kecil yang dikelola dengan sangat buruk, atau mungkin koperasi simpan pinjam ilegal yang menyamarkan dirinya dengan terminologi kartu remi.
+
+Perselisihan antara Agnes dan Reg? Itu bukan tentang aturan permainan. Itu tentang siapa yang mendapat potongan kue finansial yang lebih besar. Si Joker yang misterius? Dia mungkin semacam penegak aturan internal atau auditor diam-diam, memastikan tidak ada yang curang *terlalu* banyak.
+
+## Promosi yang Tidak Diinginkan dan Masa Depan di Dunia Angka Absurd
+
+Barnaby merasa lantai di bawah kakinya—yang sudah cukup memusingkan karena pola karpetnya—seperti menghilang. Dia mencoba menyelinap keluar, tetapi pintu aula ternyata terkunci dari luar ("Demi menjaga kesakralan Turnamen," menurut pengumuman sebelumnya). Dia terjebak.
+
+Saat dia mencoba memproses wahyu ini, Si Joker mendekatinya. Tanpa sepatah kata pun, Joker itu menunjuk ke buku catatan di tangan Barnaby, lalu menunjuk ke arah Barnaby, dan kemudian memberikan kartu remi Angka 2 Sekop. Barnaby tidak perlu menjadi ahli semiotika kartu remi untuk mengerti: dia ketahuan, dan entah bagaimana, penemuannya ini dianggap sebagai kualifikasi.
+
+Malam itu berakhir bukan dengan Barnaby melarikan diri, tetapi dengan pengumuman mengejutkan dari Agnes (yang baru saja memenangkan gelar Penguasa Dek Tertinggi setelah Reg didiskualifikasi karena "penggunaan wajik ilegal"). "Dan sebagai Bendahara baru kita, menyusul pengunduran diri mendadak Tuan Sepuluh Keriting karena 'alasan kesehatan yang melibatkan perjalanan jauh tak terencana', dengan bangga saya perkenalkan... Tuan Barnaby Button!"
+
+Riuh tepuk tangan (yang terdengar agak hampa) menyambutnya. Barnaby, kini didorong ke atas panggung dan dipakaikan selempang bertuliskan "Bendahara Dek Mulia" serta topi berbentuk angka 2 Sekop yang menyedihkan, hanya bisa menatap kerumunan wajah berkostum kartu remi itu dengan perasaan campur aduk antara ngeri dan geli yang tak terlukiskan. Masa depannya sebagai akuntan penjepit kertas tampak suram, tetapi kariernya di dunia hierarki karton dan keuangan absurd baru saja dimulai. Dia sekarang terjebak, mencoba menjelaskan konsep amortisasi kepada Si Joker yang hanya merespons dengan lemparan kartu As Hati yang penuh teka-teki. Setidaknya, pikir Barnaby, ini lebih menarik daripada menghitung penjepit kertas. Mungkin.
+
+---
+**Illustration:** "A bewildered accountant wearing a cheap, oversized '2 of Spades' costume made of cardboard, nervously trying to explain complex financial charts on a flipboard to a silent, creepy Joker figure in a dimly lit, slightly tacky community hall. Other playing card cosplayers mill around obliviously in the background, some arguing heatedly over a rulebook."

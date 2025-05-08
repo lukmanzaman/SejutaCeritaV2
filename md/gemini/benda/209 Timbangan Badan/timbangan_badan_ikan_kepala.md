@@ -1,0 +1,58 @@
+# Angka Amis di Pagi Hari
+
+## Bab Satu: Di Mana Sebuah Alat Canggih Diperkenalkan dan Kecemasan Lama Diukur Ulang
+
+Barnaby Klump adalah tipe pria yang menganggap grafik fluktuasi berat badannya sebagai epik pribadi yang lebih dramatis daripada kejatuhan Kekaisaran Romawi. Setiap pagi adalah pertempuran sunyi di medan perang kamar mandi, dengan musuh bebuyutan berbentuk angka digital yang bersinar kejam. Timbangan lamanya, sebuah artefak mekanis peninggalan dekade lalu yang pernya sudah lebih mirip pegas kasur murahan, akhirnya menyerah pada entropi (dan mungkin sedikit tendangan frustrasi dari Barnaby).
+
+Sebagai gantinya, hadirlah "The Quantifier 5000". Bukan sekadar timbangan, melainkan sebuah *platform analitik kesehatan personal* – setidaknya begitu klaim brosur mengkilapnya. Alat ini bisa mengukur lemak tubuh, massa otot, kadar air, kepadatan tulang, dan kemungkinan besar, tingkat kekecewaan penggunanya terhadap hukum termodinamika, meskipun fitur terakhir ini tidak tercantum secara eksplisit. Barnaby membelinya dengan harapan teknologi akan membawa pencerahan, atau setidaknya angka yang lebih bersahabat.
+
+Hari pertama, Quantifier 5000 menampilkan angka yang… masuk akal. Sedikit lebih tinggi dari harapan Barnaby, tentu saja, tapi masih dalam batas kewajaran statistik jika dibandingkan dengan berat rata-rata seekor wombat dewasa yang sedikit kelebihan berat badan. Dia merasa secercah optimisme. Mungkin ini awal era baru manajemen berat badan yang efisien dan berbasis data.
+
+## Bab Dua: Tentang Anomali Digital dan Aroma yang Mencurigakan
+
+Optimisme Barnaby berumur pendek, kira-kira sepanjang usia hidup seekor lalat buah yang kurang beruntung dan memilih mendarat di sup panas. Pada pagi ketiga, Quantifier 5000 menampilkan angka yang membuat alisnya terangkat begitu tinggi hingga nyaris menyatu dengan garis rambutnya yang mulai mundur dengan kecepatan mengkhawatirkan. Naik tiga kilogram. Semalam. Padahal makan malamnya hanya salad daun selada (yang rasanya seperti penyesalan yang dikunyah) dan segelas air putih (yang terasa mencurigakan hambar).
+
+"Tidak mungkin," gumam Barnaby pada ubin kamar mandi yang dingin dan tampaknya ikut menghakimi. "Mungkin aku menahan air? Atau… udara? Mungkin partikel debu kosmik?"
+
+Keesokan harinya, angka itu turun lima kilogram. Barnaby sempat merasa euforia sesaat, membayangkan metabolisme super yang tiba-tiba aktif seperti reaktor nuklir mini, sebelum menyadari absurditasnya. Itu setara dengan kehilangan berat sebuah batu bata ukuran standar, yang jelas tidak mungkin keluar dari tubuhnya tanpa ia sadari. Hari berikutnya, angkanya kembali normal, lalu lusa melonjak lagi. Puncaknya terjadi pada hari Jumat pagi, ketika timbangan itu, setelah berkedip-kedip ragu seolah sedang mempertimbangkan pilihan karir, menampilkan serangkaian simbol aneh: `~<>"`
+
+Barnaby menatap layar itu. `~<>"`. Itu bukan angka. Itu bukan pesan error standar seperti "ERR: Terlalu Banyak Realita". Itu… itu tampak samar-samar seperti… *ikan*. Ya, semacam siluet kepala ikan yang digambar oleh seorang birokrat yang bosan saat rapat anggaran.
+
+Pada saat itulah hidungnya menangkap aroma yang familiar namun semakin intens, sebuah invasi olfaktori skala penuh. Aroma tajam, gurih, sedikit amis yang menyelinap dari bawah pintu apartemennya seperti mata-mata kuliner. Itu adalah aroma khas masakan Bu Retno dari unit 2B, seorang wanita yang memasak dengan intensitas seorang jenderal yang merencanakan serangan fajar. Dan hidangan andalannya, yang wanginya selalu berhasil menembus beton dan baja antar lantai, adalah Gulai Kepala Ikan legendarisnya, yang kabarnya menggunakan resep turun-temurun dari zaman kerajaan maritim kuno.
+
+Sebuah teori gila mulai terbentuk di benak Barnaby, teori yang begitu absurd sehingga *pasti* benar dalam logika aneh alam semesta yang tampaknya mengatur hidupnya, sebuah alam semesta di mana kaus kaki selalu hilang sebelah dan roti selalu jatuh dengan sisi bermentega di bawah. "Jangan-jangan…" bisiknya pada pantulan wajahnya yang cemas di permukaan krom keran yang mengkilap, "…timbangan ini punya preferensi kuliner? Dan dia *benci* ikan?"
+
+## Bab Tiga: Investigasi Amatir dan Percakapan yang Tidak Membantu
+
+Barnaby memutuskan untuk menerapkan metode ilmiah, atau setidaknya parodi metode ilmiah versinya sendiri yang melibatkan banyak gumaman dan mondar-mandir tanpa tujuan. Dia mulai mencatat waktu kemunculan aroma gulai kepala ikan Bu Retno dan membandingkannya dengan pembacaan timbangan. Ada korelasi yang mengganggu, sebuah pola yang lebih jelas daripada pola di dasi pamannya yang norak. Setiap kali aroma itu mencapai puncaknya (biasanya sekitar pukul 7 pagi, saat Bu Retno tampaknya memulai ritual kulinernya dengan semangat seorang alkemis), Quantifier 5000 akan bertingkah paling aneh, menampilkan angka-angka yang sepertinya diambil secara acak dari buku telepon Mongolia.
+
+Dia mencoba menetralisir bau dengan menyemprotkan pengharum ruangan beraroma "Embun Pagi Pegunungan Alpen" secara berlebihan, berharap bisa membingungkan sensor timbangan (jika memang ada sensor aroma pada timbangan, yang merupakan ide gila tersendiri). Hasilnya: kamar mandi berbau seperti hutan pinus yang sedang mengalami krisis identitas di tengah pasar ikan grosir, dan timbangan menampilkan berat badannya dalam satuan *stone* Inggris, sesuatu yang belum pernah terjadi sebelumnya dan membuatnya bertanya-tanya apakah ia secara tidak sengaja berpindah ke dimensi paralel Inggris.
+
+Upaya berikutnya adalah menghubungi layanan pelanggan Quantifier 5000. Setelah melewati labirin menu otomatis yang dirancang oleh seseorang yang jelas membenci umat manusia, dia akhirnya terhubung dengan seorang pria bernama Kevin yang terdengar sangat bosan dan sepertinya sedang mengunyah kerikil.
+
+"Quantifier 5000 menampilkan simbol ikan?" ulang Kevin di sela suara kertakan yang mencurigakan. "Itu tidak ada dalam daftar kode error kami, Pak. Kode error kami biasanya berupa angka, atau kadang-kadang huruf Yunani jika sedang mood artistik. Apakah Bapak yakin tidak sedang berdiri di atas ikan peliharaan saat menimbang?"
+
+"Tentu saja tidak! Saya tidak punya ikan peliharaan!" sergah Barnaby, menahan keinginan untuk bertanya apakah Kevin sedang memakan suku cadang telepon. "Ini jelas ada hubungannya dengan aroma gulai kepala ikan dari tetangga saya! Timbangan ini bereaksi terhadap baunya!"
+
+Hening sejenak, hanya terdengar suara kertakan yang semakin keras. "Pak," kata Kevin akhirnya, dengan nada sabar yang dipaksakan seperti mencoba memasukkan gurita ke dalam jaring ikan, "timbangan kami dirancang dengan teknologi solid-state, bukan teknologi berbasis-aroma. Itu sains dasar. Mungkin baterainya lemah? Atau lantainya tidak rata? Atau mungkin medan magnet bumi sedang tidak stabil hari ini? Atau mungkin Bapak perlu mengurangi konsumsi… kepala ikan?" Klik. Sambungan terputus sebelum Barnaby sempat memprotes bahwa dia bahkan tidak suka kepala ikan.
+
+Barnaby bahkan memberanikan diri mencegat Bu Retno di lorong, berpura-pura tertarik pada resep gulai kepala ikannya dengan antusiasme palsu seorang politisi yang mengunjungi pasar tradisional. "Rahasia bumbunya apa, Bu? Aromanya sungguh… menusuk," katanya, mencoba terdengar sopan.
+
+Bu Retno, seorang wanita mungil dengan tatapan mata setajam pisau fillet dan senyum yang bisa membekukan lahar, menatapnya curiga seolah dia adalah agen rahasia dari perusahaan bumbu instan pesaing. "Kenapa? Mau buka warung saingan?" tanyanya datar, sebelum akhirnya menyeringai tipis. "Rahasia utamanya adalah cinta… dan banyak lengkuas. Sangat, sangat banyak lengkuas." Dia kemudian menyerahkan secarik kertas berisi resep Sup Ceker Ayam, bukan gulai kepala ikan, dengan kedipan mata misterius. Barnaby merasa alam semesta sedang mengirimkan pesan samar yang tidak bisa ia pecahkan.
+
+## Bab Empat: Di Mana Sebuah Manual Ditemukan dan Absurditas Mencapai Puncaknya
+
+Keputusasaan hampir menguasai Barnaby. Dia siap melemparkan Quantifier 5000 dari jendela lantai dua apartemennya (sebuah tindakan yang mungkin akan menghasilkan pembacaan berat benda jatuh yang menarik dan berpotensi mengenai tukang pos, pikirnya sinis). Namun, saat sedang mengemasi kotak timbangan untuk dibuang dengan upacara pemakaman mini yang melibatkan penghormatan terakhir yang canggung, sebuah buku manual kecil yang terlipat rapi dan tampak malu-malu jatuh dari dalamnya. Buku manual yang selama ini terabaikan seperti resolusi tahun baru di bulan Februari.
+
+Dengan napas tertahan dan harapan serendah dasar samudra, dia membukanya. Di halaman terakhir, di bawah bagian "Fitur Eksperimental dan Troubleshooting Lanjutan (Hanya untuk Pasar Tertentu dan Individu dengan Toleransi Tinggi terhadap Keanehan)", dia menemukan jawabannya.
+
+Quantifier 5000, ternyata, adalah bagian dari batch produksi terbatas yang dilengkapi dengan "Sensor Aroma Lingkungan Sensitif" (SALS). Fitur ini, yang awalnya dirancang untuk pasar eksperimental di Islandia sebagai upaya halus untuk memerangi konsumsi *hákarl* (hiu fermentasi yang baunya bisa melumpuhkan seekor yak) berlebihan, seharusnya mendeteksi aroma makanan tertentu di udara dan secara *halus* menyesuaikan angka berat badan yang ditampilkan untuk memberikan "umpan balik motivasi negatif" atau "dorongan bawah sadar untuk makan salad".
+
+Masalahnya, SALS pada unit Barnaby mengalami kalibrasi yang salah pabrik, kemungkinan dilakukan oleh teknisi yang sedang galau atau terburu-buru mengejar jam makan siang. Sensornya menjadi luar biasa sensitif, tidak hanya pada *hákarl*, tetapi pada hampir semua senyawa volatil yang berasal dari jaringan ikan, terutama *trimethylamine oxide* yang melimpah dalam gulai kepala ikan kakap merah Bu Retno yang legendaris itu. Reaksinya tidak lagi halus, melainkan kacau balau dan dramatis seperti opera sabun: angka melonjak, angka terjun bebas, dan ya, menampilkan simbol `~<>"` sebagai indikator "anomali aroma tingkat tinggi terdeteksi, disarankan evakuasi atau membuka jendela".
+
+Barnaby tertawa. Tawa yang bukan karena lucu, tapi karena lega yang absurd dan sedikit histeris. Penjelasannya lebih gila dari teorinya sendiri, tapi setidaknya itu *penjelasan* yang melibatkan sains (yang meragukan) dan bukan sihir ikan. Timbangannya tidak kerasukan arwah ikan pemarah, hanya sebuah produk teknologi ambisius yang gagal total dengan cara yang sangat spesifik, sangat personal, dan sangat berbau amis.
+
+Dia memutuskan untuk tidak membuang Quantifier 5000. Timbangan itu kini bukan lagi alat ukur berat badan, melainkan semacam barometer pribadi untuk aktivitas kuliner Bu Retno dan indikator tingkat keamisan atmosfer lokal. Setiap pagi, Barnaby akan melangkah ke atasnya, bukan untuk mengetahui berat badannya, tapi untuk mengukur "Indeks Keamisan Hari Ini" atau "Level Ancaman Gulai". Angka yang stabil berarti Bu Retno sedang masak sayur lodeh atau mungkin sedang liburan. Angka yang kacau dan menampilkan ikan digital? Waktunya membuka jendela lebar-lebar dan mungkin mempertimbangkan sarapan sereal saja. Entah bagaimana, mengetahui hal itu membuatnya merasa sedikit lebih ringan, meskipun angka di timbangan berkata lain.
+
+---
+**Illustration:** "A man with wide, panicked eyes and messy hair, wearing pajamas, standing on a sleek digital bathroom scale. The scale's display shows a glowing, pixelated fish head symbol (`~<>"`) instead of weight numbers. Visible through the gap under the bathroom door are swirling, green, cartoonish stink lines representing the powerful smell of fish head soup originating from outside."

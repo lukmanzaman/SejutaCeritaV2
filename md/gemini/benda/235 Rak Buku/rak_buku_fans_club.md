@@ -1,0 +1,96 @@
+# Riwayat Ukiran dan Puja-Puji di Lorong Senyap
+
+Di sudut Perpustakaan Kelurahan Mekar Jaya Asri Sentosa yang heningnya hanya disaingi oleh keheningan pikiran para filsuf yang sedang menimbang arti keberadaan kaus kaki sebelah, berdiri sebuah entitas yang menjadi pusat gravitasi bagi sekelompok individu unik. Bukan kepala perpustakaan yang selalu berbicara dalam kode numerik, bukan pula koleksi langka buku panduan beternak kecoa albino, melainkan sebuah rak buku jati tua. Rak buku ini, yang oleh para pemujanya diberi nama kehormatan Rakita (Rak Kayu Jati Primadona), adalah alasan eksistensi Klub Penggemar Rak Buku Jati Istimewa (KPRBJI), sebuah organisasi yang tingkat keseriusannya berbanding terbalik dengan tingkat kewajaran tujuannya.
+
+## Bab I: Ritual Pagi dan Aroma Pernis Vanila
+
+Setiap Selasa dan Jumat pagi, tepat pukul 08:17—tidak lebih, tidak kurang, karena angka 17 dianggap membawa vibrasi kayu yang optimal—Pak Bramantyo Ukir, Presiden Seumur Hidup KPRBJI, akan memimpin prosesi sakral. Dengan langkah yang terukur seperti metronom yang sedikit rusak, beliau memasuki perpustakaan, membawa sebuah koper kulit imitasi berwarna coklat pudar. Koper itu tidak berisi pakaian atau dokumen penting, melainkan peralatan pemujaan: lap mikrofiber ultra-halus dari serat bambu pilihan, sebotol kecil semir kayu khusus dengan aroma vanila (aroma favorit Rakita, menurut interpretasi Pak Bramantyo terhadap pola serat kayunya), dan sebuah kuas berbulu lembut yang konon pernah dipakai untuk merias alis seorang bangsawan Jawa abad ke-18 (klaim yang belum terverifikasi, namun menambah aura mistis).
+
+"Selamat pagi, Rakita yang Agung," sapa Pak Bramantyo dengan suara rendah penuh hormat, seolah berbicara pada seorang ratu yang baru bangun tidur. Anggota KPRBJI lainnya, yang berjumlah tujuh orang—termasuk seorang pemuda yang bergabung karena yakin sentuhan pada Rakita bisa menyembuhkan jerawat punggungnya dan seorang ibu paruh baya yang percaya Rakita adalah reinkarnasi dari kucing Siam kesayangannya—akan mengikutinya, berdiri dalam formasi setengah lingkaran yang canggung.
+
+Ritual dimulai dengan pengelapan debu. Setiap senti permukaan Rakita dibersihkan dengan gerakan memutar searah jarum jam, diiringi gumaman pelan berupa nomor-nomor klasifikasi Dewey Decimal yang dianggap paling menenangkan (biasanya dari kategori 800-an, Sastra). Pak Bramantyo mengklaim bahwa Rakita menikmati pembacaan puisi, tapi karena puisi sulit dihapal, nomor Dewey adalah kompromi terbaik. Setelah itu, aplikasi semir vanila dilakukan dengan kuas bangsawan tadi, diselingi diskusi mendalam tentang topik-topik seperti "Apakah posisi buku fiksi ilmiah di rak paling atas mempengaruhi medan elektromagnetik kayu?" atau "Interpretasi filosofis dari noda air berbentuk mirip tapir di papan rak ketiga dari bawah."
+
+Ibu Laras Desimal, kepala perpustakaan yang lebih mirip katalog berjalan daripada manusia, hanya mengamati dari mejanya. Komunikasinya terbatas pada anggukan singkat atau gumaman kode. Jika ditanya pendapatnya tentang KPRBJI, beliau mungkin akan menjawab, "025.84," yang dalam bahasa Dewey berarti "Pemeliharaan koleksi perpustakaan," atau mungkin juga, "749.3," yang berarti "Perabotan penyimpanan," tergantung kadar kafein dalam kopinya pagi itu. Kadang, jika suasana hatinya sedang sangat ekspresif, beliau akan menunjuk sebuah buku berjudul "Kumpulan Esai Tentang Kewajaran yang Dipertanyakan."
+
+Aktivitas KPRBJI ini, bagi orang luar, mungkin tampak seperti bentuk kegilaan kolektif yang jinak. Namun bagi anggotanya, ini adalah bentuk apresiasi tertinggi pada sebuah karya seni fungsional yang mereka yakini memiliki... sesuatu. Jiwa? Kesadaran halus? Aura kayu yang kuat? Tak ada yang tahu pasti, tapi keyakinan itu sama kokohnya dengan struktur Rakita itu sendiri. Ada desas-desus samar, sering dibisikkan di antara sesi mengelap, bahwa Rakita kadang-kadang merespon. Bukan dengan suara, tentu saja, tapi dengan cara yang lebih subtil. Sebuah buku yang tiba-tiba sedikit bergeser, aroma vanila yang terasa lebih kuat dari biasanya, atau kilauan aneh pada ukirannya saat cahaya pagi menerpa. Pak Bramantyo bahkan pernah bersumpah melihat salah satu ukiran naga kecil di kaki Rakita mengedipkan mata, meskipun saat itu beliau baru saja minum es teh manis dengan kadar gula yang mencurigakan.
+
+## Bab II: Sejarah Singkat Rakita dan Serat Kayu yang Berbicara
+
+Rakita bukanlah rak buku biasa. Dibuat sekitar akhir abad ke-19 oleh seorang pengrajin kayu tunanetra dari Jepara yang konon mampu 'mendengar' keinginan kayu, Rakita memiliki detail ukiran yang rumit dan presisi yang membingungkan. Motifnya campuran antara flora Jawa klasik, makhluk mitologi Eropa (ada griffin kecil terselip di antara daun jati), dan sesuatu yang tampak seperti diagram mesin uap sederhana. Tidak ada yang tahu pasti mengapa motifnya begitu eklektik; beberapa anggota KPRBJI berteori bahwa si pengrajin menerima visi dari dimensi lain, sementara yang lain menduga beliau hanya kehabisan ide dan mengukir apa saja yang terlintas di benaknya setelah mendengar dongeng dari pelaut Belanda.
+
+Rakita berpindah tangan beberapa kali sebelum akhirnya disumbangkan ke Perpustakaan Kelurahan Mekar Jaya Asri Sentosa oleh seorang kolektor eksentrik yang lelah menjawab pertanyaan "Kenapa rak bukumu ada gambar naganya lagi main terompet?". Di perpustakaan, Rakita awalnya ditempatkan di sudut gelap dekat toilet, menyimpan koleksi buku-buku yang sudah lapuk dan berjamur. Nasibnya berubah ketika Pak Bramantyo, saat itu baru pensiun dan mencari hobi baru selain mengkritik bentuk pastel buatan istrinya, menemukannya.
+
+"Ada panggilan," begitu Pak Bramantyo mendeskripsikan momen pertemuan pertamanya dengan Rakita. "Bukan suara, tapi semacam... resonansi. Kayunya seperti berbisik tentang cerita-cerita lama, tentang hutan jati tempat ia berasal, tentang tangan-tangan yang pernah menyentuhnya." Sejak saat itu, Pak Bramantyo memulai kampanye tunggal untuk 'membebaskan' Rakita dari sudut suramnya. Beliau menulis surat permohonan resmi sepanjang tujuh halaman kepada Ibu Laras (yang dibalas dengan kode Dewey "684.16" - Pembuatan Perabot Penyimpanan), mengumpulkan tanda tangan dari pengunjung perpustakaan yang kebanyakan hanya ingin segera meminjam novel roman picisan, bahkan sempat mengancam akan melakukan mogok makan di depan meja sirkulasi (ancaman yang segera ditarik kembali setelah mencium aroma nasi uduk dari kantin sebelah).
+
+Akhirnya, Ibu Laras, mungkin karena lelah atau mungkin karena diam-diam terhibur oleh semangat Pak Bramantyo (atau hanya ingin menguji hipotesisnya tentang pengaruh lokasi perabot terhadap indeks peminjaman buku), setuju memindahkan Rakita ke posisi terhormat dekat jendela depan. Di sanalah KPRBJI lahir, awalnya hanya Pak Bramantyo seorang, lalu perlahan menarik individu-individu lain yang merasakan 'panggilan' serupa atau sekadar tertarik pada aroma pernis vanila yang kini menjadi ciri khas area sekitar Rakita.
+
+Anggota KPRBJI menghabiskan banyak waktu untuk 'membaca' serat kayu Rakita. Mereka percaya pola-pola alami pada kayu jati tua itu bukan sekadar guratan acak, melainkan peta kosmik, catatan sejarah, atau bahkan ramalan cuaca terselubung. Pernah suatu kali, setelah badai angin kencang merobohkan pohon mangga di depan perpustakaan, seorang anggota KPRBJI mengklaim telah melihat pola awan berputar pada salah satu panel samping Rakita sehari sebelumnya. Klaim ini disambut dengan anggukan serius oleh anggota lain, meskipun Ibu Laras hanya menggumamkan "551.552" (Siklon tropis) sambil membetulkan letak kacamatanya.
+
+## Bab III: Munculnya Pesaing dan Perang Dingin Perabot
+
+Kedamaian relatif di sekitar Rakita mulai terusik ketika sebuah kelompok baru terbentuk di perpustakaan. Bukan penggemar buku langka atau klub diskusi filsafat, melainkan Komunitas Penyayang Lemari Arsip Besi Berderit (KPLABB). Kelompok ini, dipimpin oleh Ibu Ratna Filometa, seorang pensiunan auditor yang menemukan ketenangan dalam bunyi derit engsel lemari arsip tua di ruang belakang, merasa bahwa fokus perpustakaan terlalu terpusat pada Rakita.
+
+"Lemari arsip ini menyimpan sejarah administratif kelurahan!" seru Ibu Ratna dalam pertemuan pertama KPLABB yang diadakan di dekat objek pemujaan mereka. "Setiap deritannya adalah lagu masa lalu! Setiap laci menyimpan kisah birokrasi yang terlupakan!" Anggotanya, yang terdiri dari tiga orang (termasuk petugas kebersihan perpustakaan yang bergabung karena sering menyandarkan sapunya di lemari itu), mengangguk setuju.
+
+Dimulailah perang dingin antar perabot. KPRBJI menganggap KPLABB sebagai kelompok sesat yang tidak memahami keagungan kayu jati alami. Mereka menuduh lemari arsip itu "dingin, tanpa jiwa, dan berisik." Sebaliknya, KPLABB menganggap Rakita sebagai "perabot usang, tidak efisien, dan terlalu banyak ukiran yang tidak perlu." Mereka menyindir ritual KPRBJI sebagai "pemujaan berhala kayu" dan mengklaim bahwa bunyi derit lemari arsip mereka memiliki frekuensi terapeutik yang belum ditemukan ilmu pengetahuan modern.
+
+Persaingan memanas. KPRBJI mulai meninggalkan pamflet kecil bertuliskan "Keunggulan Kayu Jati Atas Logam Dingin" di dekat lemari arsip. KPLABB membalas dengan menempelkan stiker "Besi Itu Abadi, Kayu Itu Lapuk" di salah satu kaki Rakita (tindakan yang memicu kemarahan besar Pak Bramantyo dan sesi pembersihan darurat menggunakan lap mikrofiber tingkat tertinggi).
+
+Ibu Laras Desimal, sebagai penengah yang enggan, mencoba meredakan situasi dengan menetapkan zona demiliterisasi selebar satu meter di antara Rakita dan lemari arsip. Beliau juga mengeluarkan memo internal (dikomunikasikan melalui kode "303.6" - Konflik Sosial) yang melarang segala bentuk "vandalisme perabot" dan "perang propaganda berbasis material." Memo ini sebagian besar diabaikan oleh kedua kubu.
+
+Pak Bramantyo merasa tertekan. Obsesinya pada Rakita kini bercampur dengan paranoia terhadap KPLABB. Beliau mulai melihat tanda-tanda 'konspirasi logam' di mana-mana. Stapler di meja Ibu Laras tampak mencurigakan. Kaki kursi besi di ruang baca seolah mengejeknya. Bahkan klip kertas pun terasa seperti mata-mata KPLABB. Beliau menghabiskan lebih banyak waktu di perpustakaan, mengawasi Rakita, mencatat setiap detail kecil, meyakinkan dirinya bahwa Rakita merasakan ancaman ini dan akan segera 'bertindak'. Ini adalah fase dimana narasi Pak Bramantyo tentang kejadian di sekitar Rakita menjadi semakin... berwarna.
+
+## Bab IV: Tanda-Tanda dari Rak Tertinggi
+
+Di tengah ketegangan ini, Rakita mulai menunjukkan perilaku yang lebih aneh dari biasanya. Atau setidaknya, begitulah menurut interpretasi Pak Bramantyo dan anggota KPRBJI yang semakin waspada.
+
+Suatu pagi, buku-buku di rak paling atas—koleksi ensiklopedia fauna dunia yang jarang tersentuh—ditemukan tersusun berdasarkan warna sampul, dari merah marun hingga biru laut. Padahal, sistem perpustakaan menggunakan klasifikasi numerik. Ibu Laras, saat diberitahu, hanya mengangkat bahu dan menggumamkan "025.3" (Klasifikasi Bibliografi), menganggapnya ulah iseng pengunjung remaja atau efek samping dari gempa bumi mikro yang tak tercatat. Namun, bagi KPRBJI, ini adalah pesan jelas dari Rakita. "Pelangi!" seru Pak Bramantyo. "Ini simbol harapan dan keindahan alami! Rakita menolak sistem kaku dan merayakan keragaman! Ini adalah protes halus terhadap KPLABB yang monoton!"
+
+Beberapa hari kemudian, aroma vanila dari semir kayu tiba-tiba menghilang total selama beberapa jam, digantikan oleh bau samar seperti ozon setelah hujan badai. KPLABB mencibir, mengatakan mungkin Rakita akhirnya mulai membusuk dari dalam. KPRBJI panik. Pak Bramantyo mengadakan rapat darurat, mendiskusikan kemungkinan Rakita 'sakit' atau sedang 'bermeditasi mendalam'. Mereka memutuskan untuk menggandakan ritual pembersihan dan menambahkan sesi pembacaan bab pertama buku "Teknik Merawat Bonsai untuk Pemula" karena dianggap memiliki energi menenangkan. Anehnya, aroma vanila kembali normal keesokan harinya, lebih kuat dari sebelumnya. Pak Bramantyo mengklaim ini adalah bukti Rakita menghargai perhatian mereka.
+
+Peristiwa paling membingungkan terjadi pada suatu Jumat sore yang mendung. Saat Pak Bramantyo sedang melakukan inspeksi detail pada ukiran griffin (beliau curiga salah satu cakarnya sedikit berubah posisi), tiba-tiba terdengar suara mendengung rendah, seperti suara trafo listrik dari kejauhan, yang tampaknya berasal dari dalam Rakita. Suara itu hanya berlangsung beberapa detik, tapi cukup untuk membuat semua anggota KPRBJI yang hadir terdiam terpaku. Ibu Ratna dari KPLABB, yang kebetulan sedang menyemir engsel lemarinya di dekat situ, juga mendengarnya.
+
+"Itu pasti korsleting lampu di langit-langit," kata Ibu Ratna datar, meskipun matanya sedikit menyipit curiga ke arah Rakita.
+
+"Bukan!" bantah Pak Bramantyo, matanya berbinar fanatik. "Itu suara Rakita! Dia sedang mengisi daya! Atau mungkin... berkomunikasi dengan leluhur kayunya!"
+
+Sejak saat itu, 'Dengungan Jumat Sore' menjadi legenda dalam KPRBJI. Mereka mulai membawa alat perekam suara dalam ritual mereka, berharap menangkap kembali fenomena itu. Mereka juga mulai meninggalkan persembahan kecil di kaki Rakita: sebiji kemiri (dianggap sebagai simbol kekuatan kayu), setetes madu murni (untuk 'memaniskan' energinya), dan sesekali, sebuah baterai AA bekas (karena teori 'mengisi daya' tadi, meskipun secara logis tidak masuk akal).
+
+Ibu Laras hanya mengamati semua ini dengan ekspresi wajah yang sama datarnya seperti sampul buku laporan tahunan statistik perpustakaan. Namun, diam-diam, beliau mulai membuat catatan kecil di buku hariannya, di sela-sela kode Dewey dan daftar buku yang harus dipesan ulang. Sesuatu yang aneh memang sedang terjadi, dan naluri pustakawannya yang biasanya fokus pada jamur buku dan nomor ISBN, kini merasakan ada narasi tak tertulis yang berkembang di antara rak-raknya.
+
+## Bab V: Konfrontasi Kayu dan Logam di Lorong Tiga
+
+Puncak ketegangan antara KPRBJI dan KPLABB terjadi pada hari diadakannya "Pekan Apresiasi Perabot Perpustakaan," sebuah inisiatif Ibu Laras yang sebenarnya bertujuan untuk mendamaikan kedua kubu (atau setidaknya memberi mereka sesuatu untuk dilakukan selain saling sindir). Acara ini melibatkan pameran kecil sejarah Rakita (disusun oleh KPRBJI dengan tingkat dramatisasi tinggi) dan demonstrasi "Seni Melumasi Engsel Arsip" (oleh KPLABB, yang ternyata cukup hipnotis untuk ditonton).
+
+Di tengah acara, saat Pak Bramantyo sedang berpidato penuh semangat tentang "Dimensi Spiritual Serat Kayu Jati," tiba-tiba terdengar bunyi 'KLANG!' keras dari arah lemari arsip KPLABB. Ternyata, salah satu laci atas lemari itu macet total, menolak untuk dibuka atau ditutup. Ibu Ratna dan anggotanya berusaha menarik dan mendorong, menghasilkan serangkaian bunyi derit dan kertak yang memilukan.
+
+"Sabotase!" tuduh Ibu Ratna, menatap tajam ke arah Pak Bramantyo. "Pasti ada yang mengganjalnya dengan serpihan kayu!"
+
+"Fitnah!" balas Pak Bramantyo. "Jelas ini adalah karma logam! Sifat dingin dan kaku materialmu akhirnya memberontak!"
+
+Suasana menjadi tegang. Anggota kedua kubu saling tatap dengan permusuhan. Pengunjung perpustakaan lainnya perlahan mundur, pura-pura tertarik pada rak majalah lama. Ibu Laras menghela napas panjang, tampak bersiap mengeluarkan kode Dewey untuk kerusuhan sipil ("363.32").
+
+Namun, sebelum situasi memburuk, sesuatu yang tak terduga terjadi. Rakita, yang sedari tadi diam di tempatnya, tiba-tiba mengeluarkan suara mendengung rendah lagi, lebih keras dari sebelumnya. Semua mata tertuju padanya. Dengungan itu semakin keras, dan anehnya, disertai getaran halus yang terasa di lantai kayu perpustakaan. Buku-buku di raknya bergetar pelan. Ukiran naga dan griffin tampak seperti... hidup? Atau mungkin itu hanya efek pencahayaan dan getaran?
+
+Kemudian, dengan bunyi 'klik' yang lembut namun jelas, sebuah kompartemen rahasia kecil terbuka di bagian bawah Rakita, sesuatu yang tidak pernah diketahui keberadaannya sebelumnya. Di dalamnya tergeletak sebuah benda kecil berkilau: kunci kuningan kecil dengan ukiran rumit yang mirip dengan motif di Rakita.
+
+Semua orang terdiam. Pak Bramantyo mendekat dengan hati-hati, seolah takut Rakita akan meledak. Beliau mengambil kunci itu. Tangannya sedikit gemetar.
+
+"Apa ini?" bisiknya.
+
+Ibu Ratna, melupakan sejenak lacinya yang macet, juga mendekat. "Itu... itu seperti kunci lemari arsip model lama," katanya ragu.
+
+Dengan semacam kesepakatan tak terucapkan, mereka mencoba kunci itu pada laci lemari arsip yang macet. Ajaibnya, kunci itu pas. Dengan sekali putar, laci itu terbuka dengan mulus, tanpa derit sedikit pun. Di dalamnya, hanya ada setumpuk formulir pendaftaran anggota perpustakaan dari tahun 1970-an dan seekor cicak yang tampak sama terkejutnya dengan semua orang.
+
+Keheningan menyelimuti ruangan. Dengungan dari Rakita sudah berhenti. KPRBJI dan KPLABB saling pandang, kebingungan melunturkan permusuhan mereka sejenak. Bagaimana bisa kunci lemari arsip ada di dalam kompartemen rahasia Rakita? Apakah Rakita 'menyimpannya'? Atau 'menciptakannya'? Atau ini semua hanya kebetulan yang sangat, sangat aneh?
+
+Pak Bramantyo adalah yang pertama memecah keheningan. "Rakita... dia mendamaikan kita," katanya dengan suara serak penuh emosi. "Dia menunjukkan bahwa kayu dan logam bisa... berdampingan."
+
+Ibu Ratna, meskipun masih skeptis, tidak bisa menyangkal keanehan yang baru saja terjadi. "Mungkin... mungkin ada semacam... sinergi perabot," gumamnya enggan.
+
+Sejak hari itu, hubungan KPRBJI dan KPLABB sedikit mencair. Mereka tidak lagi berperang terbuka, meskipun sindiran halus sesekali masih terlontar. Mereka bahkan kadang bertukar tips perawatan: KPRBJI memberi tahu cara menghilangkan karat ringan, KPLABB berbagi resep pernis alami dari getah pinus. Pak Bramantyo menafsirkan peristiwa kunci itu sebagai bukti tertinggi kesadaran dan kebijaksanaan Rakita. Ibu Ratna lebih pragmatis, menduga kunci itu mungkin terjatuh ke dalam rak bertahun-tahun lalu dan baru muncul karena getaran.
+
+Ibu Laras Desimal? Beliau hanya mencatat kejadian itu di katalog internal perpustakaan di bawah entri baru: "999.XY - Fenomena Perabot Tak Terjelaskan," sebelum kembali menyusun ulang kartu indeks yang sedikit berantakan akibat getaran tadi. Baginya, selama buku-buku aman dan tidak ada yang terluka karena perang antar penggemar perabot, sedikit keanehan adalah bumbu yang membuat pekerjaannya sedikit lebih menarik daripada sekadar berurusan dengan denda keterlambatan dan sampul buku sobek. Rakita tetap berdiri megah di dekat jendela, menyimpan buku, rahasia, dan mungkin, sedikit keajaiban kayu jati.
+
+---
+**Illustration:** "An ornate, antique wooden bookshelf (Rakita) with carvings of Javanese flora mixed with tiny European mythical creatures and simple steam engine diagrams. It's subtly glowing with a faint golden light. A small secret compartment at its base is open, revealing a small, ornate brass key. Standing around it in awe are members of a fan club: an elderly man (Pak Bramantyo) in a formal shirt holding a microfiber cloth reverently, a middle-aged woman looking suspiciously like she's trying to communicate telepathically with the shelf, and a young man examining a wood knot intensely. In the background, slightly out of focus, another group stares suspiciously from beside a drab, grey metal filing cabinet."

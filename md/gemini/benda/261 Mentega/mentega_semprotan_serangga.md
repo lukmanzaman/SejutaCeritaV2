@@ -1,0 +1,34 @@
+# Perihal Kejuaraan Olesan dan Pembasmian Tak Diundang
+
+## Kompetisi Tahunan yang Agak Berminyak
+
+Di kota kecil Tepian Lembah, yang lebih terkenal karena insiden tahunan di mana seluruh pasokan selai plum kota secara misterius berubah menjadi marmalade jeruk pahit daripada pencapaian lainnya, acara puncak kalender sosial adalah Lomba Membuat Kue Mentega Terbaik Se-Tepian Lembah. Acara ini bukan sekadar ajang pamer keterampilan kuliner; ini adalah medan perang pasif-agresif yang melibatkan tatapan tajam, bisikan di balik kipas tangan (meskipun kipas tangan sudah ketinggalan zaman), dan, tentu saja, mentega dalam jumlah yang secara medis tidak dianjurkan.
+
+Juara bertahan selama tujuh tahun terakhir adalah Nyonya Esmeralda Higginsbottom, seorang wanita yang mendekati usia senja dengan semangat kompetitif seorang gladiator yang baru saja minum kopi dobel espresso. Senjata andalannya adalah "Bolu Mentega Tujuh Langit," sebuah mahakarya arsitektur kue yang membutuhkan mentega lebih banyak daripada yang bisa diproduksi oleh seekor sapi dalam sebulan penuh kesabaran. Rahasianya, menurut rumor yang beredar di antara para pesaing yang iri hati, terletak pada teknik pengolesan loyang yang sangat presisi.
+
+## Tetangga Sebelah dan Ambisi Berbahaya
+
+Sayangnya bagi tatanan alam semesta kuliner Tepian Lembah, tetangga sebelah Nyonya Higginsbottom adalah Archibald Bumble, seorang pria yang antusiasmenya terhadap penemuan jauh melampaui bakat atau akal sehatnya. Archibald sedang mengerjakan proyek terbarunya: "Otomatisator Oles Roti 3000," sebuah perangkat yang dirancang untuk mengoleskan mentega ke roti panggang dengan efisiensi militer. Prototipenya melibatkan tabung bertekanan tinggi, nosel yang rumit, dan sesuatu yang tampak mencurigakan seperti bagian dari penyedot debu tua.
+
+Masalahnya, bengkel Archibald yang penuh sesak juga berfungsi sebagai gudang penyimpanan segala macam barang, termasuk kaleng raksasa semprotan serangga industri bermerek "Pengenyah Kecoak Ekstrem: Dijamin Mengusir Apapun Berkaki Enam (atau Delapan)". Kaleng ini, secara kebetulan kosmik yang hanya bisa dijelaskan oleh hukum probabilitas yang sedang cuti, memiliki ukuran dan bentuk yang nyaris identik dengan tabung udara bertekanan yang digunakan Archibald untuk Otomatisator Oles Roti 3000 miliknya. Keduanya berwarna perak metalik. Keduanya memiliki label peringatan yang tampak sama mengancamnya jika dilihat sekilas dalam kepanikan.
+
+## Insiden Kucing dan Pertukaran Fatal
+
+Hari-H perlombaan tiba. Dapur Nyonya Higginsbottom adalah pusat aktivitas yang hiruk pikuk. Mentega dikocok, telur dipecah, dan tepung diayak dengan intensitas seorang ahli bedah saraf. Tepat ketika Nyonya Higginsbottom hendak melakukan ritual sakral pengolesan loyang Tujuh Langitnya, seekor kucing liar bernama Jenderal Fluffernutter (yang memiliki reputasi sebagai pengacau profesional) melompat ke ambang jendela, menjatuhkan setoples acar bawang perak.
+
+Dalam kekacauan berikutnya – yang melibatkan Nyonya Higginsbottom mengacungkan spatula, Jenderal Fluffernutter melakukan manuver menghindar yang mengesankan, dan tumpahnya air teh ke cetak biru Otomatisator Oles Roti 3000 yang kebetulan ada di meja dapur Archibald (karena batas properti di Tepian Lembah lebih bersifat sugestif daripada definitif) – terjadi momen krusial. Archibald, yang panik karena cetak birunya basah, tanpa sengaja menyenggol kedua kaleng perak itu. Dalam usahanya menyelamatkan kertas berharganya, ia salah mengambil kaleng. Tabung udara bertekanan Otomatisator kini berada di dekat tumpukan kaleng cat lamanya, sementara kaleng Pengenyah Kecoak Ekstrem sekarang duduk manis di rak dapur Nyonya Higginsbottom, tepat di sebelah loyang Tujuh Langit yang menunggu.
+
+Nyonya Higginsbottom, yang waktunya hampir habis dan masih sedikit terguncang oleh invasi felin, meraih kaleng perak terdekat. "Ah, semprotan anti lengket baruku," gumamnya, tidak menyadari bahwa semprotan itu memang *sangat* anti lengket, terutama bagi makhluk hidup bersayap atau berkaki banyak. Dia menyemprotkan isi kaleng itu dengan murah hati ke seluruh permukaan loyang yang rumit. Aromanya sedikit... tajam, pikirnya, mungkin formula baru yang lebih kuat.
+
+## Penjurian dan Anomali Aromatik
+
+Bolu Mentega Tujuh Langit dipanggang dengan sempurna. Mengembang megah, berwarna keemasan, dan memancarkan aura kemenangan mentega. Namun, ada sesuatu yang aneh. Biasanya, aroma kue yang baru dipanggang akan menarik perhatian setiap serangga dalam radius satu kilometer. Lalat akan berdengung penuh harap, semut akan membentuk barisan teratur, bahkan lebah sesekali akan mampir untuk melihat-lihat. Tapi hari ini, area di sekitar mahakarya Nyonya Higginsbottom secara misterius bebas serangga. Bahkan Trevor, kecoak dapur residen Balai Kota yang biasanya tak terhentikan, terlihat berbalik arah dengan jijik di ambang pintu.
+
+Juri utama, Tuan Cuthbert Pringle, seorang pria yang menganggap mentega sebagai kelompok makanan tersendiri dan memiliki fobia mendalam terhadap segala jenis arthropoda, mendekati meja penjurian. Dia menghirup aroma kue Nyonya Higginsbottom. "Hmm," katanya, hidungnya berkerut. "Aroma yang... tegas. Bersih. Sangat... tidak menarik bagi lalat."
+
+Dia memotong sepotong. Teksturnya sempurna. Rasanya... yah, rasanya seperti mentega dalam jumlah besar yang telah melalui proses pemanggangan yang ahli, tetapi dengan *aftertaste* yang samar-samar mengingatkan pada pembersih industri dan keputusasaan eksistensial serangga. Anehnya, Tuan Pringle, sang entomofobia, justru menyukainya. "Luar biasa!" serunya. "Sebuah kue yang tidak hanya lezat tetapi juga menjaga kebersihan area sekitarnya! Inovatif!"
+
+Nyonya Higginsbottom memenangkan hadiah utama, meskipun dia sedikit bingung dengan pujian tentang "properti pengusir hama" kuenya. Sementara itu, di rumah sebelah, Archibald Bumble sedang menggaruk-garuk kepalanya, bertanya-tanya mengapa roti panggang olesan Otomatisator 3000 miliknya kini terasa sedikit seperti kapur barus dan membuat semut di dapurnya berlarian panik. Dunia kuliner Tepian Lembah tidak akan pernah sama lagi, dan untuk pertama kalinya, piknik di taman kota bebas dari gangguan tawon – selama seseorang membawa sepotong Bolu Mentega Tujuh Langit (versi terbaru).
+
+---
+**Illustration:** "A whimsical, slightly chaotic kitchen scene. An elderly woman in an apron (Nyonya Higginsbottom) proudly holds a ridiculously tall, golden butter cake on a platter. Around the cake, flies and ants are depicted recoiling in visible horror, bouncing off an invisible barrier emanating from the cake. In the background, a confused man (Archibald) is looking perplexed at a piece of toast covered in green foam shooting out of a bizarre contraption made of pipes and a vacuum cleaner part, while a cat (Jenderal Fluffernutter) nonchalantly washes its paw nearby amidst scattered pickled onions."

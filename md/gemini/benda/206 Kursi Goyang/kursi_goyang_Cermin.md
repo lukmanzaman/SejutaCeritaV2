@@ -1,0 +1,68 @@
+# Ritme Refleksi Sang Kolektor Perabot
+
+Pak Zulfikar Bembenk bukanlah kolektor biasa. Ia tidak mengumpulkan prangko langka atau porselen antik dengan motif bunga-bunga norak. Spesialisasinya adalah perabot rumah tangga yang memiliki 'kepribadian' ganjil. Koleksinya meliputi lemari es yang sesekali mendengkur seperti kucing raksasa, meja makan yang kakinya suka berpindah tempat saat tidak ada yang melihat, dan bintang utamanya: sebuah kursi goyang kayu jati bernama "Goyang Gayung" dan sebuah cermin antik berbingkai perak kusam yang ia juluki "Reflekto". Kombinasi kedua benda inilah yang kini menyita seluruh perhatian Pak Zulfikar, mengubah ruang tamunya di kota Glumbung yang sedikit miring menjadi laboratorium realitas alternatif yang paling tidak efisien.
+
+## ## Goyangan Pembuka Tabir Keanehan
+
+Semua bermula tiga minggu lalu, saat Pak Zulfikar, setelah menikmati semangkuk sup kacang merah yang terlalu asin buatan Bu Suminah Tremor, tetangganya yang selalu tampak di ambang kepanikan ringan, memutuskan untuk bersantai di Goyang Gayung kesayangannya. Kursi itu ia tempatkan tepat menghadap Reflekto, bukan karena narsis, tapi karena sudut itu menangkap cahaya sore dengan cara yang menurutnya "dramatis secara subtil". Sambil bergoyang pelan, menikmati derit ritmis kayu jati tua, ia melirik ke cermin. Awalnya semua tampak normal: pantulan dirinya, kursi goyang, sebagian ruang tamu. Tapi saat ritme goyangannya sedikit berubah – mungkin karena ia baru saja mengingat rasa asin sup tadi – pantulan di cermin berkedip.
+
+Bukan kedipan biasa seperti lampu rusak. Pantulannya berubah total selama sepersekian detik. Dalam kilasan singkat itu, ia melihat dirinya di cermin mengenakan topi berbentuk nanas, dan dinding di belakangnya tampak terbuat dari roti panggang raksasa. Ia berhenti bergoyang, mengucek mata. Pantulan kembali normal. "Efek samping sup keasinan," gumamnya. Tapi rasa penasaran menggerogotinya. Ia mencoba bergoyang lagi, kali ini lebih sengaja, mencoba meniru ritme sebelumnya. Dan terjadilah lagi. Kilasan realitas alternatif muncul di Reflekto, semakin jelas seiring ia menemukan irama yang tepat. Dunia di mana kucing berjalan dengan dua kaki dan membawa tas kerja, dimensi di mana awan terbuat dari permen kapas sungguhan yang bisa dijumput dengan galah panjang, realitas di mana semua orang berkomunikasi hanya dengan siulan burung kenari. Goyang Gayung dan Reflekto bukan sekadar perabot, tapi portal portabel yang kikuk menuju kemustahilan. Sejak saat itu, hidup Pak Zulfikar didedikasikan untuk menguasai seni bergoyang demi refleksi.
+
+## ## Eksperimen Frekuensi dan Frustrasi
+
+Pak Zulfikar mendekati masalah ini dengan semangat seorang ilmuwan gila yang kebetulan memiliki terlalu banyak waktu luang. Ia mulai mencatat. Kecepatan goyangan (diukur dengan metronom pinjaman dari keponakannya yang belajar piano tapi lebih sering memainkannya terbalik), sudut kemiringan maksimal (diukur dengan busur derajat sekolah yang ia temukan di laci penuh bon-bon lama), bahkan tingkat kelembaban udara di sekitar kursi dan cermin (menggunakan higrometer yang ia curigai lebih sering menunjukkan angka acak daripada kondisi sebenarnya).
+
+"Lihat ini, Bu Suminah," katanya pada suatu sore, menunjukkan buku catatannya yang penuh grafik dan simbol aneh kepada tetangganya yang kebetulan mampir untuk meminjam garam (lagi). "Jika saya bergoyang dengan frekuensi 1,2 Hertz pada kemiringan 15 derajat, Reflekto cenderung menampilkan dunia di mana semua kendaraan adalah sepeda roda satu raksasa. Tapi jika saya tingkatkan sedikit ke 1,3 Hertz, tiba-tiba yang muncul adalah refleksi saya sedang diwawancarai oleh wortel berjas."
+
+Bu Suminah Tremor, yang memegang mangkuk garam kosong dengan gemetar, hanya bisa mengerjap. "Oh, begitu ya, Pak Zul? Mungkin... mungkin kursinya perlu dialasi bantal baru? Yang motifnya bunga matahari? Katanya bunga matahari itu menyerap energi positif... atau negatif? Saya lupa, tapi pasti menyerap sesuatu, Pak."
+
+Pak Zulfikar menghela napas panjang, mengabaikan saran yang sangat membantu itu. Masalahnya lebih kompleks. Kadang, ritme yang sama menghasilkan refleksi yang berbeda. Ada variabel lain yang belum ia identifikasi. Ia mulai mencurigai banyak hal. Apakah jenis kayu Goyang Gayung yang istimewa? Apakah bingkai perak Reflekto mengandung isotop langka yang bereaksi terhadap gerakan? Atau mungkin... mungkin ini ada hubungannya dengan papan lantai yang sedikit longgar tepat di bawah salah satu kaki Goyang Gayung? Papan itu selalu berderit pelan setiap kali kursi mencapai titik ayunan tertentu, menghasilkan ketidakteraturan mikro dalam ritme goyangannya. Ia menganggapnya gangguan minor, tapi mencatatnya juga di margin buku catatannya: "Papan lantai P3 (posisi depan kiri) - berderit - potensi gangguan? Atau... fitur?"
+
+## ## Teori Konspirasi Kayu dan Kilasan Absurditas
+
+Hari-hari berlalu dalam kabut eksperimen goyang. Pak Zulfikar mencoba berbagai pendekatan. Ia mencoba bergoyang sambil mendengarkan musik mars, berharap getaran sonik mempengaruhi cermin. Hasilnya: refleksi dirinya memimpin parade bebek berhelm viking. Ia mencoba bergoyang dengan mata tertutup, berpikir mungkin persepsinya mengganggu proses. Hasilnya: ia hampir jatuh dari kursi dan hanya melihat sekilas refleksi langit-langit yang tampak terbuat dari jeli anggur.
+
+Ia mulai fokus pada material kursi itu sendiri. "Kayu jati ini," gumamnya sambil mengelus lengan kursi, "Bukan sembarang jati. Pasti berasal dari pohon yang tumbuh di persimpangan garis ley, atau disambar petir kosmik saat masih jadi bibit." Ia bahkan mengirim serpihan kecil kayu (diam-diam ia kikis dari bagian bawah yang tak terlihat) ke laboratorium universitas lokal, dengan instruksi samar untuk "menganalisis properti metafisiknya". Laboratorium itu mengirim balik hasil yang menyatakan itu hanyalah kayu jati biasa, dengan sedikit residu semir perabot rasa lemon. Pak Zulfikar menganggap hasil itu sebagai bukti bahwa sains konvensional belum siap memahami Goyang Gayung.
+
+Sementara itu, Bu Suminah, dalam upayanya untuk 'membantu', menyumbangkan teori-teorinya sendiri. "Mungkin cerminnya itu jelmaan jin, Pak Zul! Coba diasapi kemenyan cap Menara Miring Pisa? Atau mungkin kursinya itu bekas diduduki bangsawan pelupa yang meninggalkan sebagian jiwanya?" Setiap saran hanya menambah lapisan absurditas pada obsesi Pak Zulfikar.
+
+Suatu hari, saat sedang mencoba ritme goyangan yang terinspirasi dari cara seekor tapir menggaruk punggungnya (ia melihatnya di sebuah dokumenter alam yang meragukan), ia berhasil memunculkan refleksi yang paling jernih sejauh ini. Di cermin, ia melihat dirinya versi lain, sedang duduk di kursi yang sama, menghadap cermin yang sama. Tapi versi dirinya di cermin itu sedang sibuk merajut sebuah syal yang sangat panjang, terbuat dari spageti matang. Di belakangnya, tampak Bu Suminah versi cermin sedang menyajikan teh dalam cangkir yang terbuat dari sepatu bot. Pak Zulfikar terpaku. Begitu detail, begitu nyata, namun begitu salah. Ia mencoba mempertahankan ritme itu, tapi kakinya tergelincir sedikit di papan lantai yang longgar. Goyangannya tersentak. Refleksi itu pecah menjadi kaleidoskop warna dan bentuk tak berarti sebelum kembali normal. Papan lantai itu!
+
+## ## Simfoni Papan Longgar dan Pencarian Kesempurnaan Goyah
+
+"Eureka!" seru Pak Zulfikar, meskipun ia tidak yakin apa arti kata itu sebenarnya, tapi kedengarannya pas untuk momen pencerahan. Bukan hanya ritme goyangan kursi, tapi interaksi antara kursi dan ketidaksempurnaan lingkungannya! Papan lantai yang longgar itu bukan gangguan, melainkan *instrumen*!
+
+Ia mulai bereksperimen lagi, kali ini fokus pada interaksi antara kaki kursi dan papan lantai P3. Ia mencoba menempatkan beban berbeda di sudut kursi untuk menekan papan itu dengan cara yang berbeda. Ia mencoba menggoyang dengan kecepatan yang secara spesifik dirancang untuk memaksimalkan derit papan tersebut. Ia bahkan mencoba menyisipkan koin-koin dengan denominasi berbeda di bawah kaki kursi untuk mengubah sudut kontak dengan papan longgar itu.
+
+Bu Suminah, yang datang untuk menawarkan manisan pepaya (yang anehnya terasa seperti kapur barus), mendapati Pak Zulfikar sedang berlutut di lantai, menempelkan stetoskop mainan anaknya ke papan lantai sambil menggoyangkan kursi dengan satu tangan. "Sedang memeriksa kesehatan lantainya ya, Pak Zul?" tanyanya dengan nada cemas.
+
+"Bukan, Bu Suminah! Saya sedang mencari resonansi harmonik antara frekuensi goyangan kursi dan frekuensi derit intrinsik papan P3!" jawab Pak Zulfikar tanpa mengalihkan pandangannya dari meteran di stetoskop mainan (yang sebenarnya tidak berfungsi).
+
+Setelah berhari-hari melakukan kalibrasi mikro yang melelahkan, ia akhirnya menemukan kombinasi emas: goyangan lembut ke depan dengan kecepatan 0,8 Hertz, diikuti ayunan kuat ke belakang pada 1,5 Hertz, tepat saat kaki kiri belakang menekan tepi papan P3 yang paling longgar, menghasilkan nada 'ngiiik' spesifik yang berdurasi 0,7 detik.
+
+Ia mengambil napas dalam-dalam, duduk di Goyang Gayung, dan mengeksekusi manuver itu dengan presisi seorang penari balet yang sedang mencoba memperbaiki keran bocor. Ruangan senyap, hanya terdengar derit Goyang Gayung dan 'ngiiik' papan lantai yang kini terdengar hampir musikal. Ia menatap Reflekto.
+
+Pantulan di cermin mulai stabil. Kali ini tidak ada kilasan acak atau distorsi liar. Yang muncul adalah sebuah pemandangan yang... sempurna. Terlalu sempurna. Di cermin, Pak Zulfikar melihat dirinya duduk tegak lurus, tidak bergoyang sama sekali, dengan senyum kaku terpampang di wajahnya. Ruang tamunya di cermin bersih tanpa cela, setiap benda tertata simetris. Di luar jendela refleksi, matahari bersinar dengan intensitas yang monoton, dan tidak ada awan sedikit pun di langit biru yang membosankan. Tidak ada kucing berkeliaran, tidak ada suara lalu lintas, tidak ada Bu Suminah versi cermin yang membawa teh sepatu bot. Semuanya diam, statis, dan mengerikan dalam keteraturannya. Itu adalah refleksi dunia tanpa kejutan, tanpa keanehan, tanpa *kehidupan*.
+
+## ## Merayakan Ketidaksempurnaan dan Teh Rasa Hujan
+
+Pak Zulfikar berhenti bergoyang. Refleksi sempurna yang mengerikan itu lenyap, digantikan pantulan dirinya yang tampak sedikit pucat dan bingung. Ia menatap Goyang Gayung, lalu ke papan lantai P3 yang setia berderit, lalu ke Reflekto yang kini hanya memantulkan ruang tamunya yang berantakan seperti biasa.
+
+Sebuah kesadaran perlahan merayapinya, lebih pelan dari goyangan paling lambat yang pernah ia coba. Mengejar refleksi 'sempurna' itu ternyata adalah sebuah kekeliruan. Justru kilasan-kilasan absurd, dunia-dunia ganjil yang muncul dari ritme yang tidak stabil dan papan lantai yang longgar itulah yang menarik. Kekacauan kecil, ketidaksempurnaan acak, itulah yang memberi warna pada realitas – baik realitasnya sendiri maupun realitas-realitas aneh yang terpantul di Reflekto.
+
+Ia tertawa kecil, tawa yang lebih lega daripada tawa penemuan. Ia berdiri, berjalan ke arah papan lantai P3, dan dengan sengaja menggoyangkannya sedikit dengan ujung sepatunya, membuatnya berderit lebih keras. "Biarlah begini," gumamnya.
+
+Sejak hari itu, Pak Zulfikar tidak lagi mencoba mencari ritme 'sempurna'. Ia kembali menikmati Goyang Gayung seperti biasa, bergoyang santai tanpa metronom atau busur derajat. Kadang ia sengaja bergoyang sedikit lebih kencang, atau menggeser kursinya sedikit agar berinteraksi berbeda dengan papan P3. Ia tidak lagi mencatat hasilnya. Ia hanya menikmati pertunjukan acak yang disajikan Reflekto: pemandangan singkat kota yang dibangun dari biskuit jahe, refleksi dirinya sedang bermain catur melawan seekor burung beo berjubah hakim, atau sekadar pantulan ruang tamunya dengan warna-warna yang sedikit lebih cerah atau lebih pudar dari biasanya.
+
+Sore itu, Bu Suminah Tremor datang lagi, kali ini membawa secangkir teh hangat. "Teh melati, Pak Zul," katanya sambil meletakkannya di meja kecil di samping kursi goyang. "Semoga tidak terlalu... bergetar."
+
+Pak Zulfikar tersenyum, mulai bergoyang pelan. Ia melirik ke Reflekto. Di cermin, ia melihat dirinya sedang menerima secangkir teh dari Bu Suminah, tapi di luar jendela refleksi, tampak hujan deras turun – bukan air, melainkan teko-teko porselen kecil berwarna-warni.
+
+"Cuaca di cermin tampak menarik hari ini, Bu Suminah," kata Pak Zulfikar sambil menyesap tehnya, yang entah kenapa terasa samar-samar seperti ozon setelah badai.
+
+Bu Suminah mengerjap, melirik ke cermin lalu ke luar jendela yang sebenarnya cerah. "Oh, iya kah, Pak? Syukurlah kalau begitu. Asal jangan sampai teko-teko itu memecahkan kaca jendela saja ya, Pak."
+
+Pak Zulfikar hanya tersenyum dan terus bergoyang, menikmati ketidaksempurnaan dunianya, dan dunia-dunia lain yang sesekali mampir di permukaan Reflekto, berkat irama goyah dari kursi kesayangannya dan sebuah papan lantai yang sangat kooperatif. Misteri itu tidak terpecahkan, tapi entah bagaimana, itu terasa jauh lebih memuaskan.
+
+---
+**Illustration:** "An eccentric, slightly disheveled middle-aged Indonesian man (Pak Zulfikar Bembenk) sitting on an ornate wooden rocking chair ('Goyang Gayung') in a cluttered living room. He is looking intently into a large, antique mirror with a tarnished silver frame ('Reflekto'). The reflection in the mirror shows a bizarre alternate reality: Pak Zulfikar's reflection is wearing a pineapple-shaped hat, and the wall behind him appears to be made of giant slices of toasted bread. The overall mood is whimsical and slightly absurd, with soft, warm lighting."

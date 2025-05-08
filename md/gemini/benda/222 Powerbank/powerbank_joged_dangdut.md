@@ -1,0 +1,96 @@
+# Babad Baterai Bergoyang di Tepian Sungai Kering
+
+Di Kampung Goyang Listrik, sebuah desa yang namanya saja sudah mengandung janji ketidakstabilan voltase dan irama pinggul yang tak terduga, hiduplah legenda tentang sebuah benda pusaka modern. Bukan keris berpamor meteorit atau kitab kulit kijang bertuliskan mantra pemanggil hujan diskon, melainkan sebuah *powerbank*. Ya, pengisi daya portabel. Namun, bukan sembarang pengisi daya. Konon, benda yang dijuluki "Batu Berdaya Abadi" ini memiliki kapasitas tak terbatas dan, yang lebih penting bagi warga kampung, mampu menganugerahkan bakat joged dangdut tingkat dewa kepada siapa saja yang berhasil menyandingkannya dengan gawai mereka. Tentu saja, ini Kampung Goyang Listrik; prioritas kami memang agak unik.
+
+Cerita ini bermula ketika Batu Berdaya Abadi, yang selama ini dianggap mitos belaka—seperti janji politisi atau sinyal internet stabil di pelosok—tiba-tiba muncul tergeletak manis di samping tiang listrik utama desa, tepat saat festival tahunan "Goyang Sampai Pagi, Bayar Listrik Nanti" hendak dimulai. Kemunculannya sontak memicu kehebohan yang lebih dahsyat daripada diskon minyak goreng serentak se-kabupaten. Tiga tokoh utama desa pun langsung menetapkan Batu Berdaya Abadi sebagai tujuan hidup mereka yang baru, setidaknya untuk minggu ini.
+
+## Bab I: Pak Sobirin dan Ambisi Nokia Abadi
+
+Pensiunan pegawai tata usaha kelurahan, Pak Sobirin, adalah orang pertama yang mendengar kabar kemunculan Batu Berdaya Abadi. Usianya mungkin sudah kepala enam, tapi semangatnya untuk urusan teknologi purba dan dangdut koplo masih membara seperti kompor sumbu yang baru diservis. Tujuan utamanya? Mengisi daya Nokia 3310 kesayangannya yang baterainya sudah sekarat sejak era milenium baru. Beliau percaya, dengan daya dari Batu Abadi, ponselnya tak hanya akan hidup kembali, tapi juga akan mentransfer energi joged kosmik ke dalam dirinya melalui gelombang radio frekuensi rendah yang hanya bisa ditangkap oleh ponsel legendaris tersebut.
+
+"Ini bukan sekadar mengisi daya, Dik," jelas Pak Sobirin kepada keponakannya yang sedang asyik bermain gim *online* di ponsel pintarnya yang layarnya sudah retak seribu. "Ini adalah penyatuan teknologi arkais dengan energi mistis dangdut! Bayangkan, aku bisa bergoyang 'Gali Lobang Tutup Lobang' selama tiga hari tiga malam tanpa henti, hanya berbekal ponsel ini!"
+
+Keponakannya hanya menggumam, matanya tak lepas dari layar. Konsep energi mistis dangdut jelas kalah menarik dibandingkan *skin* karakter terbaru.
+
+Pak Sobirin tak patah arang. Ia mulai menyusun strategi. Pendekatan pertamanya adalah mencoba memancing Batu Berdaya Abadi dengan koleksi *charger* Nokie jadulnya. Ia menata rapi charger-charger berkepala besar itu melingkari tiang listrik, masing-masing ujungnya diberi umpan berupa permen jahe kesukaannya. Logikanya, jika powerbank itu memang "abadi", ia pasti menyukai hal-hal klasik, termasuk charger model lama dan permen yang bisa membuat tenggorokan hangat untuk bernyanyi. Tentu saja, powerbank itu tidak bergerak seinci pun. Ia hanya tergeletak di sana, memancarkan aura misterius yang membuat lampu jalan di dekatnya berkedip-kedip mengikuti irama lagu dangdut imajiner.
+
+"Mungkin dia pemalu," gumam Pak Sobirin, sambil mengelus dagunya yang ditumbuhi tiga helai janggut putih panjang. "Atau mungkin... dia butuh persembahan yang lebih layak!"
+
+## Bab II: Sri Linuwih dan Resonansi Vokal Supra-Natural
+
+Di sudut lain Kampung Goyang Listrik, Mbak Sri Linuwih, biduanita lokal dengan nama panggung "Sri Menggelegar", juga mendengar kabar tersebut. Berbeda dengan Pak Sobirin, Sri tidak tertarik pada daya listrik si Batu Abadi. Ponselnya sudah keluaran terbaru, lengkap dengan casing berkelap-kelip dan langganan paket data kuota jumbo. Yang ia incar adalah potensi lain dari Batu Berdaya Abadi: kemampuannya meningkatkan kualitas vokal dan aura panggung.
+
+Menurut interpretasi Sri terhadap legenda—yang ia dapat dari seorang penjual jamu gendong yang mengaku pernah bermimpi didatangi arwah penemu goyang ngebor—Batu Berdaya Abadi memancarkan "Gelombang Harmonik Dangdut Purba". Gelombang ini, jika diserap oleh pita suara yang tepat, konon bisa membuat suara secempreng apa pun menjadi semerdu alunan suling bambu di pagi hari, bahkan mampu membuat cicak di dinding ikut bergoyang patah-patah.
+
+"Ini kesempatanku, Mak!" seru Sri kepada ibunya yang sedang sibuk memetik daun singkong di halaman belakang. "Dengan Batu Abadi, aku bisa mengalahkan si Rita Sugiarto KW Super dari desa sebelah di lomba dangdut kabupaten! Suaraku akan menggetarkan jagat raya, membuat produser dari Jakarte langsung datang melamar!" Ibunya hanya mengangguk sambil terus memetik daun singkong, lebih khawatir soal harga cabai yang terus naik daripada potensi karir intergalaksi putrinya.
+
+Pendekatan Sri lebih bersifat spiritual—atau setidaknya, menurut standarnya. Ia memutuskan untuk "memanggil" Batu Berdaya Abadi dengan kekuatan suaranya. Setiap subuh, sebelum ayam jago sempat berpikir untuk berkokok, Sri sudah berdiri di dekat tiang listrik, menghadap Batu Abadi, dan menyanyikan lagu-lagu dangdut balada dengan penuh penghayatan. Repertoarnya bervariasi, mulai dari "Secangkir Kopi Pahit Penuh Kenangan" hingga "Rindu Berat Setengah Mati Akibat Cicilan".
+
+Hasilnya? Powerbank itu tetap diam membisu. Satu-satunya yang merespon adalah Pak RT yang rumahnya tak jauh dari tiang listrik. Beliau keluar dengan sarung melilit di leher, mengira ada kucing terjepit atau semacamnya. "Sri, kalau mau latihan vokal, mbok ya jangan subuh-subuh. Ini tetangga pada mimpi dikejar debt collector gara-gara lagumu," tegur Pak RT dengan halus, namun penuh makna. Sri hanya bisa manyun, merasa seni tingginya tidak dihargai.
+
+## Bab III: Profesor Algebrianto dan Fusi Dingin Mi Instan
+
+Figur ketiga yang mengincar Batu Berdaya Abadi adalah Profesor Algebrianto. Nama "Profesor" ini sebenarnya gelar yang ia sematkan sendiri setelah dipecat secara tidak hormat dari sebuah universitas swasta kecil karena mencoba membuktikan teori bahwa bumi itu datar menggunakan pembuktian matematis berbasis pola kerupuk udang. Kini, ia tinggal di sebuah gubuk di pinggir desa, menghabiskan hari-harinya merancang penemuan-penemuan ajaib yang (menurutnya) akan mengubah dunia, seperti sisir anti kusut bertenaga endorfin atau mesin penerjemah bahasa semut.
+
+Bagi Profesor Algebrianto, Batu Berdaya Abadi bukanlah sumber energi mistis dangdut atau sekadar pengisi daya super. Dalam benaknya yang dipenuhi rumus fisika alternatif dan aroma bumbu mi instan, benda itu adalah prototipe reaktor fusi dingin skala mikro yang disamarkan dengan cerdik.
+
+"Mereka pikir kita bodoh!" Profesor Algebrianto bergumam pada kucing belang tiga yang sering menemaninya. Si kucing hanya mengeong, mungkin setuju, mungkin lapar. "Ini jelas teknologi alien, atau mungkin dari peradaban Atlantis yang tersembunyi di bawah Waduk Gajah Mungkur! Energi tak terbatas dalam genggaman! Aku bisa memakainya untuk menyempurnakan penemuan terbesarku: Mesin Pemasak Mi Instan Abadi!"
+
+Mesin Pemasak Mi Instan Abadi adalah obsesi terbesar Profesor Algebrianto. Sebuah perangkat yang (secara teori) bisa memasak mi instan rasa apa saja secara terus-menerus tanpa memerlukan air, gas, atau bahkan mi instan itu sendiri, hanya dengan memanfaatkan energi titik nol dan sisa-sisa harapan umat manusia. Satu-satunya hal yang kurang adalah sumber daya yang stabil dan tak terbatas. Dan kini, sumber daya itu tergeletak di bawah tiang listrik.
+
+Strategi Profesor Algebrianto tentu saja paling ilmiah—atau setidaknya, paling rumit dan melibatkan banyak lakban. Ia membangun sebuah perangkap kompleks di sekitar tiang listrik menggunakan jaring ikan bekas, magnet kulkas yang sudah lemah, beberapa sendok garpu, dan sebungkus bumbu mi instan rasa kari ayam sebagai penarik energi kuantum (logikanya hanya dia yang paham). Ia juga mengenakan helm dari panci bekas yang dilapisi aluminium foil untuk melindungi otaknya dari radiasi dangdut yang mungkin dipancarkan oleh Batu Abadi.
+
+Setiap malam, ia mengendap-endap mendekati tiang listrik, memeriksa perangkapnya, dan sesekali menyetel frekuensi radionya ke saluran dangdut lokal, mencoba mencari pola interferensi energi yang bisa ia manfaatkan. Sejauh ini, hasil terbaik yang ia dapatkan adalah menangkap siaran radio dari negara tetangga yang sedang memutar lagu pop melayu lawas.
+
+## Bab IV: Tangen Pembawa Pesan dan Misteri Kabel Putus
+
+Saya, selaku narator cerita ini—dan juga penjaga warung kopi di ujung gang Mawar Melati Semuanya Berduri—merasa perlu menyela sejenak. Anda mungkin bertanya-tanya, bagaimana Batu Berdaya Abadi itu bisa muncul begitu saja? Nah, di sinilah cerita menjadi sedikit... licin. Ada banyak versi. Versi paling populer melibatkan seorang kurir paket antar-dimensi yang salah alamat. Versi lain menyebutkan itu adalah air liur Naga Bonar yang mengkristal setelah menonton konser Soneta Grup terlalu dekat. Versi saya? Saya curiga itu ada hubungannya dengan kabel PLN yang tempo hari putus lalu disambung pakai lakban hitam oleh petugas gadungan yang naik motor bebek modifikasi. Mungkin ada semacam hubungan kausalitas absurd di sana.
+
+Yang jelas, powerbank itu kini menjadi pusat perhatian. Festival "Goyang Sampai Pagi, Bayar Listrik Nanti" semakin dekat, dan ketegangan di antara ketiga pemburu Batu Abadi semakin terasa. Mereka mulai saling sabotase dengan cara-cara yang aneh. Pak Sobirin menyebarkan gosip bahwa Profesor Algebrianto alergi terhadap debu panggung. Sri Linuwih mencoba menyogok kucing Profesor Algebrianto dengan ikan asin agar mau mencuri catatan penelitiannya (kucing itu menerima ikan asinnya tapi tidak melakukan apa-apa). Profesor Algebrianto sendiri mencoba mengacaukan frekuensi sound system yang biasa dipakai Sri latihan dengan pemancar radio buatannya yang hanya menghasilkan suara dengung aneh.
+
+Di tengah kekacauan ini, ada satu detail kecil yang hampir semua orang abaikan, kecuali mungkin saya, karena warung saya menghadap langsung ke tiang listrik itu. Batu Berdaya Abadi itu, saat disentuh—sesuatu yang baru berani dilakukan oleh seorang bocah iseng yang langsung lari terbirit-birit setelahnya—terasa sedikit bergetar. Bukan getaran hebat, hanya getaran halus dan konstan, seperti ponsel dalam mode *silent* yang menerima notifikasi tanpa henti. Getaran yang anehnya... berirama.
+
+## Bab V: Festival Dimulai, Goyangan Tak Terkendali
+
+Malam puncak Festival "Goyang Sampai Pagi, Bayar Listrik Nanti" akhirnya tiba. Panggung utama didirikan tak jauh dari tiang listrik keramat. Lampu warna-warni berkedip-kedip (sebagian karena memang disetel begitu, sebagian lagi karena voltase yang naik turun). Aroma sate ayam dan kembang api bercampur dengan antisipasi warga. Di belakang panggung, Pak Sobirin, Sri Linuwih, dan Profesor Algebrianto saling melirik curiga. Batu Berdaya Abadi masih tergeletak di tempatnya, kini tampak lebih bersinar di bawah sorotan lampu panggung.
+
+Perlombaan joged dangdut dimulai. Peserta silih berganti naik panggung, menampilkan goyangan andalan mereka: Goyang Gergaji, Goyang Itik Nyangkut di Pagar, Goyang Ngecor Semen, dan berbagai variasi lainnya. Penampilan mereka cukup meriah, tapi terasa ada yang kurang. Juri, yang terdiri dari Kepala Desa, seorang guru SD honorer yang merangkap sebagai instruktur senam poco-poco, dan pemilik toko elektronik lokal, tampak sedikit bosan.
+
+Giliran Sri Linuwih tiba. Dengan percaya diri, ia melangkah ke tengah panggung. Musik pengiring mulai mengalun—lagu dangdut koplo terbaru yang temponya cepat dan bass-nya menghentak. Sri mulai bernyanyi dan bergoyang. Namun, ada yang aneh. Tepat saat ia melewati titik panggung yang paling dekat dengan tiang listrik tempat Batu Abadi berada, gerakannya tiba-tiba menjadi kaku dan sedikit... tersentak-sentak. Seperti orang kesetrum listrik tegangan rendah, atau seperti sedang menirukan gerakan robot rusak. Awalnya penonton mengira itu bagian dari koreografi uniknya. Tapi sentakan itu terus berlanjut, membuat goyangannya jadi agak janggal. Suaranya juga terdengar sedikit bergetar, bukan karena emosi, tapi lebih seperti efek *autotune* yang rusak.
+
+Selanjutnya, giliran Pak Sobirin. Dengan Nokia 3310 terselip di saku baju batiknya, ia naik panggung dengan gaya seorang maestro. Musik dimulai—lagu dangdut klasik tempo sedang. Pak Sobirin memulai dengan goyangan pinggul pelan yang elegan. Namun, lagi-lagi, saat ia bergerak mendekati area dekat tiang listrik, keanehan terjadi. Kakinya mulai bergerak tak sinkron. Satu kaki ingin maju, satu lagi ingin mundur. Tangannya menggapai-gapai seolah mencari pegangan. Gerakannya menjadi kombinasi aneh antara poco-poco, breakdance gagal, dan orang yang mencoba menghindari genangan air sambil membawa belanjaan penuh. Penonton mulai berbisik-bisik.
+
+Terakhir, secara tak terduga, Profesor Algebrianto ikut mendaftar di menit-menit terakhir. Bukan untuk menari, tapi untuk "mendemonstrasikan efek medan kuantum dangdut," begitu katanya kepada panitia yang kebingungan. Ia naik panggung masih dengan helm pancinya, membawa sebuah alat aneh yang terbuat dari antena TV bekas dan blender rusak. Begitu musik dimainkan (panitia asal memutar lagu apa saja, kali ini lagu "Kucing Garong"), Profesor Algebrianto menyalakan alatnya. Alat itu mengeluarkan suara mendengung keras dan lampu senter yang berkedip acak. Anehnya, begitu ia mendekat ke area "bermasalah", gerakannya justru menjadi... lancar? Tidak, bukan lancar menari. Ia hanya berjalan mondar-mandir sambil mengutak-atik alatnya, tapi getaran aneh yang mempengaruhi Sri dan Pak Sobirin seolah tidak berefek padanya. Mungkin karena helm pancinya? Atau mungkin alatnya secara tak sengaja menetralisir efek getaran Batu Abadi?
+
+## Bab VI: Pencerahan di Bawah Tiang Listrik
+
+Kekacauan hampir terjadi saat ketiga kontestan—dan kini ditambah Profesor Algebrianto yang masih sibuk dengan alatnya—berada di area dekat tiang listrik secara bersamaan. Sri tersentak-sentak, Pak Sobirin bergerak seperti wayang golek lepas tali, sementara Profesor Algebrianto mondar-mandir tanpa terpengaruh, menciptakan pemandangan yang sureal. Penonton terbagi antara bingung, tertawa, dan khawatir kalau-kalau ada kebocoran listrik dari tiang.
+
+Saat itulah, si bocah iseng dari sore tadi—namanya Udin Petasan—kembali beraksi. Bosan dengan pertunjukan di panggung, ia iseng melempar petasan korek kecil ke arah Batu Berdaya Abadi. Petasan itu meletus dengan suara "Cesss!" kecil, tidak berbahaya, tapi cukup untuk membuat powerbank itu sedikit tergeser dari posisinya.
+
+Dan seketika... keanehan berhenti.
+
+Sri Linuwih kembali bergoyang dengan normal, meskipun sedikit kaget. Pak Sobirin berhenti bergerak seperti robot rusak dan bisa kembali mengendalikan kakinya. Getaran aneh yang terasa di area itu lenyap.
+
+Hening sejenak. Lalu Kepala Desa, dengan kearifan lokalnya yang kadang muncul di saat tak terduga, mendekati tiang listrik. Ia berjongkok, mengamati Batu Berdaya Abadi yang kini sedikit bergeser. Ia lalu melihat sesuatu yang lain: ujung sebuah kabel tua yang terkelupas, menyembul dari tanah tepat di bawah posisi powerbank tadi. Kabel itu tampak berdenyut lemah.
+
+"Astaga," gumam Kepala Desa. "Ini kan kabel grounding sound system panggung yang lama! Yang katanya sudah diputus tapi kemarin disambung darurat pakai..." Beliau tidak melanjutkan, tapi semua orang tahu apa yang ia maksud: lakban hitam keramat itu.
+
+Ternyata, Batu Berdaya Abadi itu sendiri memang hanya powerbank biasa, mungkin terjatuh dari truk atau memang dibuang orang. Kapasitasnya mungkin besar, tapi jelas tidak abadi. Dan sama sekali tidak ada hubungannya dengan bakat dangdut atau fusi dingin. Getaran aneh yang mempengaruhi orang di dekatnya berasal dari arus listrik liar dari kabel grounding yang rusak, yang kebetulan bersentuhan dengan casing logam powerbank itu. Entah bagaimana, arus liar itu menciptakan medan getar berfrekuensi rendah dengan pola yang kebetulan mirip ritme dangdut yang agak... kaku. Goyangan "Goyang Senggol Kabel Putus", begitu warga kemudian menjulukinya.
+
+Kenapa Profesor Algebrianto tidak terpengaruh? Kemungkinan besar karena sol sepatunya yang terbuat dari karet ban bekas truk sangat tebal, memberikan isolasi sempurna. Atau mungkin helm pancinya memang benar-benar berfungsi sebagai perisai Faraday darurat. Siapa tahu? Fisika di Kampung Goyang Listrik memang seringkali berjalan di luar nalar.
+
+## Bab VII: Epilog: Dangdut, Daya, dan Nasib Nokia
+
+Perlombaan dangdut malam itu berakhir antiklimaks. Tidak ada pemenang yang diumumkan karena juri terlalu bingung untuk memutuskan siapa yang "penampilannya paling orisinal terpengaruh medan listrik liar". Batu Berdaya Abadi diamankan oleh Pak RT, yang kemudian mencoba menggunakannya untuk mengisi daya ponselnya. Ternyata dayanya tinggal sedikit, cukup untuk mengisi baterai 15% sebelum mati total. Legenda Batu Berdaya Abadi pun resmi berakhir, digantikan oleh legenda baru tentang Kabel Grounding Berhantu.
+
+Bagaimana nasib ketiga tokoh kita?
+
+Sri Linuwih sedikit kecewa karena gagal mendapatkan kekuatan vokal mistis. Namun, goyangan "Kabel Putus"-nya yang tak sengaja itu justru viral di aplikasi video pendek lokal. Ia mendapat julukan baru: "Sri Setrum", dan mendapat beberapa tawaran manggung di acara sunatan dan peresmian jembatan bambu. Bukan Jakarte memang, tapi lumayan.
+
+Profesor Algebrianto kembali ke gubuknya, sedikit murung karena gagal membuktikan teori fusi dingin mi instannya. Namun, ia segera menemukan proyek baru: mencoba memanfaatkan energi dari kabel grounding rusak itu untuk menyalakan lampu LED kecil di helm pancinya. Progresnya lambat.
+
+Dan Pak Sobirin? Ia adalah satu-satunya yang mendapatkan sedikit keajaiban. Saat Batu Berdaya Abadi itu dayanya hampir habis, ia berhasil menyambungkannya ke Nokia 3310 miliknya menggunakan charger jadulnya. Entah karena kompatibilitas aneh atau sekadar keberuntungan kosmik, ponsel tuanya itu berhasil menyala! Layarnya menampilkan tulisan "Nokia" dengan gagah, diikuti dengan indikator baterai penuh. Pak Sobirin terharu. Ia tidak mendapatkan kekuatan joged super, tapi setidaknya, ia bisa kembali memainkan *Snake* legendaris itu. Dan baginya, itu sudah cukup membahagiakan. Kampung Goyang Listrik pun kembali tenang, setidaknya sampai ada penemuan atau kejadian absurd berikutnya. Listrik masih sering byarpet, tapi goyangan terus berlanjut.
+
+---
+**Illustration:** "A chaotic night scene at an Indonesian village festival stage near a leaning electrical pole. Center stage, a woman in a flashy dangdut outfit (Sri Linuwih) is dancing stiffly, mid-jerk, looking surprised. Nearby, an old man in batik (Pak Sobirin) is frozen in an awkward pose like a malfunctioning robot. A third figure (Professor Algebrianto) wearing a cooking pot helmet covered in foil wanders past them, fiddling with a bizarre contraption made of an antenna and a blender, seemingly unaffected. At the base of the pole lies a slightly glowing powerbank next to a frayed, sparking electrical cable sticking out of the ground. Villagers in the audience look confused and amused."

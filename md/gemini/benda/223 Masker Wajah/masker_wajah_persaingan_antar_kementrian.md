@@ -1,0 +1,79 @@
+# Pertarungan Demi Pori-Pori Paripurna
+
+Di Republik Awan Kinton, sebuah negara yang lebih dikenal karena produksi awan rasa permen kapasnya daripada stabilitas politiknya, dua kementerian terlibat dalam persaingan sengit yang berpusat pada objek paling fundamental bagi martabat nasional: masker wajah. Kementerian Kecantikan Kosmik, dipimpin oleh Menteri Agung Sinar Gemilang yang terobsesi awet muda, beradu gengsi dengan Kementerian Pertahanan Kulit & Integritas Pori-Pori, di bawah komando Menteri Brotoseno Gagah Perkasa yang melihat setiap komedo sebagai ancaman keamanan. Pertarungan mereka bukan sekadar soal estetika, melainkan perebutan supremasi atas definisi "wajah ideal" bangsa.
+
+## ## Awal Mula Sengketa Serum Surgawi
+
+Semua bermula dari sebuah gosip di kantin antar-kementerian, tempat di mana rahasia negara seringkali bocor bersama kuah soto yang tumpah. Tersiar kabar bahwa Profesor Linglung, ilmuwan andalan Kementerian Kecantikan Kosmik yang terkenal karena berhasil menciptakan sisir anti-gravitasi (meskipun hanya berfungsi pada rambut palsu), hampir menyelesaikan formula Masker Cahaya Bintang Kejora. Masker ini tidak main-main. Dibuat dari ekstrak cahaya bintang pagi yang ditangkap menggunakan jaring sutra laba-laba bulan dan difermentasi dengan embun fajar dari puncak Gunung Khayalan, masker ini diklaim dapat memberikan kilau awet muda permanen dan kemampuan berkomunikasi telepati dengan tanaman hias.
+
+Menteri Agung Sinar Gemilang, yang usianya merupakan rahasia negara paling dijaga setelah resep rahasia sambal terasi Ibu Presiden, melihat ini sebagai puncak kariernya. Ia membayangkan seluruh warga Republik Awan Kinton berjalan dengan wajah bersinar bak lampu neon surgawi, meningkatkan indeks kebahagiaan nasional dan, yang lebih penting, membuatnya tampak jauh lebih muda dalam foto-foto kenegaraan. Ia sering terlihat di kantornya, memandangi prototipe masker yang masih berupa gumpalan berkilauan di dalam tabung reaksi, sambil bergumam, "Keriput adalah pengkhianatan terhadap potensi kosmik manusia."
+
+Namun, kabar ini sampai ke telinga Menteri Brotoseno Gagah Perkasa dengan interpretasi yang jauh berbeda. Sebagai mantan jenderal bintang tiga yang banting setir ke dunia dermatologi pertahanan, Brotoseno melihat Masker Cahaya Bintang Kejora sebagai ancaman strategis. "Bayangkan," serunya dalam rapat darurat dengan stafnya, yang terdiri dari mantan anggota pasukan khusus yang kini ahli dalam eksfoliasi taktis, "warga kita bersinar terlalu terang! Mereka akan menjadi target empuk bagi sniper musuh di malam hari! Dan pori-pori yang terlalu sempurna? Itu seperti membuka pintu gerbang pertahanan kulit kita lebar-lebar terhadap invasi mikroba asing!"
+
+Bagi Brotoseno, kulit ideal adalah kulit yang tangguh, berbenteng, dan sedikit kasar – seperti permukaan bunker militer. Pori-pori harus dijaga ketat, komedo dianggap sebagai penyusup ilegal, dan keriput adalah tanda pengalaman tempur yang terhormat. Ide tentang kilau kosmik dan telepati tanaman membuatnya merinding ngeri. Ia segera menginisiasi "Operasi Pori-Pori Tertutup," sebuah misi rahasia untuk menyabotase atau mencuri formula Masker Cahaya Bintang Kejora.
+
+## ## Operasi Pori-Pori Tertutup dan Balas Dendam Alpukat
+
+Operasi Pori-Pori Tertutup dimulai dengan langkah-langkah yang, dalam standar Republik Awan Kinton, dianggap cukup subtil. Jenderal Keras Kepala, tangan kanan Brotoseno yang terkenal karena kemampuannya melakukan push-up satu jari sambil mengaplikasikan krim malam, memimpin tim mata-mata. Misi pertama mereka adalah menyusup ke laboratorium Profesor Linglung.
+
+Tim mata-mata, yang terdiri dari spesialis kamuflase urban (yang bisa menyamar jadi pot bunga atau mesin fotokopi) dan ahli penyadapan (yang diklaim bisa mendengar bisikan molekul), mencoba berbagai taktik. Salah satu agen mencoba menyamar sebagai kiriman paket berisi pupuk organik super langka untuk tanaman hias Profesor Linglung, berharap bisa masuk tanpa dicurigai. Sayangnya, ia salah kostum dan malah berdandan seperti brokoli raksasa yang bisa bicara, membuatnya langsung ditangkap oleh petugas keamanan laboratorium yang kebetulan sedang diet sayuran.
+
+Upaya lain melibatkan penggunaan drone mini berbentuk kumbang badak yang dilengkapi kamera mikro dan alat penyedot sampel serum. Drone ini berhasil masuk melalui ventilasi, namun misinya gagal total ketika drone tersebut jatuh cinta pada robot pembersih lantai laboratorium dan memutuskan untuk membelot, mengirimkan data tentang pola gerakan debu di lantai alih-alih formula masker.
+
+Menteri Agung Sinar Gemilang, tentu saja, tidak tinggal diam. Meskipun tampak sibuk memilih warna lipstik yang cocok dengan aura kosmiknya, ia sebenarnya memiliki jaringan intelijen kecantikan yang tak kalah canggih. Mereka menggunakan metode yang lebih… organik. Sebagai balasan, timnya melancarkan "Operasi Lembabkan Musuh."
+
+Agen-agen Kecantikan Kosmik menyusup ke markas Kementerian Pertahanan Kulit, menyamar sebagai konsultan feng shui interior. Mereka mengganti semua pelembap udara standar dengan alat yang menyemprotkan kabut halus berisi serum alpukat ultra-hidrat dan ekstrak mentimun penenang. Tujuannya: membuat para personel militer menjadi terlalu rileks dan kulit mereka terlalu lembap untuk bisa fokus pada tugas-tugas spionase yang menegangkan.
+
+Efeknya cukup signifikan. Jenderal Keras Kepala dilaporkan tertidur pulas saat sedang memberikan briefing strategi penting, wajahnya tampak kenyal dan damai. Beberapa agen lapangan mengeluh bahwa kulit mereka menjadi begitu halus sehingga sidik jari mereka tidak lagi terbaca oleh sistem keamanan internal. Bahkan Menteri Brotoseno sendiri kedapatan sedang asyik mengagumi betapa lembutnya kulit tangannya di cermin toilet, sebelum tersadar dan membanting cermin tersebut karena merasa lemah.
+
+Sebagai puncak pembalasan, tim Gemilang mengirimkan parsel berisi masker lumpur dari Laut Mati Rasa (sebuah danau lokal yang terkenal karena kadar garamnya yang tinggi dan rasa apatisnya yang mendalam) ke kantor Brotoseno. Masker ini, ketika diaktifkan, tidak hanya membersihkan pori-pori tapi juga menyanyikan lagu-lagu balada paus biru yang terkenal bisa menginduksi rasa melankolis mendalam dan keinginan untuk menulis puisi tentang kesia-siaan konflik. Brotoseno dilaporkan menghabiskan sore itu dengan menulis soneta berjudul "Oh, Pori-Poriku yang Terkunci Rapat."
+
+## ## Kompetisi Nasional: Adu Kilau dan Ketahanan Semen
+
+Persaingan ini semakin memanas hingga akhirnya sampai ke telinga Presiden Entahsiapa. Presiden Republik Awan Kinton ini adalah sosok misterius yang jarang terlihat di publik, lebih sering berkomunikasi melalui memoar singkat yang ditulis di atas daun pisang kering. Merasa bahwa perseteruan antar kementerian ini sudah mengganggu jadwal minum teh sorenya, Presiden Entahsiapa mengeluarkan dekrit: akan diadakan Kompetisi Masker Wajah Nasional untuk menentukan masker mana yang layak menjadi standar kecantikan dan pertahanan bangsa.
+
+Pengumuman ini disambut dengan antusiasme (dan kepanikan) oleh kedua kementerian. Juri kompetisi terdiri dari panel yang sangat beragam: tiga mantan Ratu Kecantikan Awan Kinton (yang wajahnya kini diawetkan dengan metode yang dirahasiakan), seorang ahli geologi spesialis tekstur batuan sedimen (dipilih karena keahliannya menilai kekerasan permukaan), dan seekor kucing Anggora bernama Pus Meong yang terkenal karena kemampuannya mendeteksi ketulusan (dan kualitas ikan tuna).
+
+Kriteria penilaian sama absurdnya:
+1.  **Kilau Kosmik:** Tingkat cahaya yang dipancarkan wajah setelah penggunaan (diukur dalam satuan Lux Absurditas).
+2.  **Kehalusan Sentuhan:** Diuji dengan menggunakan bulu ayam dari spesies langka Ayam Ketawa Histeris.
+3.  **Ketahanan Pori-Pori:** Kemampuan menahan serangan debu antarplanet simulasi (ditembakkan dari pistol mainan).
+4.  **Ekspresi Wajah:** Kemampuan pengguna untuk tetap menunjukkan berbagai emosi setelah memakai masker.
+5.  **Efek Samping Tak Terduga:** Poin bonus untuk kejutan yang menghibur.
+
+Menteri Agung Sinar Gemilang dan Profesor Linglung bekerja keras menyempurnakan Masker Cahaya Bintang Kejora. Di saat-saat terakhir, Profesor Linglung, dalam keadaan sedikit mengantuk setelah begadang menonton maraton serial drama tentang siput yang jatuh cinta, secara tidak sengaja menambahkan beberapa tetes "Esens Platipus Kecewa" ke dalam formula akhir. Esens ini, diekstrak dari kelenjar air mata platipus yang baru saja menyadari bahwa ia adalah mamalia tapi bertelur, dikenal memiliki efek samping yang… unik.
+
+Sementara itu, Menteri Brotoseno Gagah Perkasa dan timnya mengembangkan masker tandingan: "Benteng Pertahanan Semen." Sesuai namanya, masker ini dibuat dari campuran tanah liat vulkanik, serbuk titanium ringan, dan sedikit aditif rahasia yang baunya seperti kaus kaki basah prajurit. Tujuannya adalah menciptakan lapisan pelindung sekeras baja pada wajah, membuat kulit kebal terhadap apa pun, termasuk senyuman. Jenderal Keras Kepala secara pribadi menguji prototipe ini dan berhasil menahan benturan buah durian yang dijatuhkan dari lantai dua tanpa menunjukkan ekspresi apa pun (meskipun ia tidak bisa bicara selama tiga jam sesudahnya).
+
+## ## Klimaks Kilauan dan Kekakuan di Panggung Agung
+
+Hari kompetisi tiba. Panggung Agung Balai Kota Awan Kinton dihiasi dengan lampu sorot dan awan-awan mini yang melayang-layang. Para relawan, dipilih dari kalangan pegawai negeri sipil yang kurang beruntung, duduk dengan gugup di kursi-kursi berlapis beludru, siap menjadi kanvas bagi mahakarya (atau malapetaka) dermatologis.
+
+Tim Kecantikan Kosmik maju pertama. Dengan gerakan anggun bak penari balet, para ahli kecantikan mengaplikasikan Masker Cahaya Bintang Kejora yang berkilauan ke wajah para relawan. Hasilnya instan dan spektakuler. Wajah para relawan mulai bersinar lembut, kemudian semakin terang, hingga akhirnya memancarkan cahaya putih kebiruan yang begitu kuat sehingga beberapa penonton di barisan depan harus memakai kacamata hitam. Skor Kilau Kosmik melonjak. Kehalusan Sentuhan juga mendapat nilai tinggi; bulu Ayam Ketawa Histeris tampak meluncur mulus di pipi para relawan.
+
+Namun, saat pengujian Ketahanan Pori-Pori dimulai, efek samping Esens Platipus Kecewa mulai muncul. Tiba-tiba, salah satu relawan terkikik. Lalu yang lain. Dalam sekejap, semua relawan yang memakai Masker Cahaya Bintang Kejora tertawa terbahak-bahak tanpa bisa berhenti. Tawa mereka anehnya sinkron dan bernada tinggi, seperti paduan suara lumba-lumba yang geli. Dan kemudian, satu per satu, mereka mulai melayang beberapa sentimeter dari kursi mereka, masih sambil tertawa histeris. Panggung berubah menjadi pemandangan sureal: wajah-wajah bersinar terang melayang-layang di udara, diiringi tawa cekikikan kosmik.
+
+Selanjutnya giliran tim Pertahanan Kulit & Integritas Pori-Pori. Dengan sigap dan disiplin militer, mereka mengoleskan Masker Benteng Pertahanan Semen yang berwarna abu-abu kusam ke wajah kelompok relawan kedua. Setelah masker mengering (yang hanya butuh waktu 30 detik di bawah sorotan lampu inframerah taktis), wajah para relawan tampak… solid. Sangat solid. Seperti patung-patung batu yang baru dipahat oleh seniman yang sedang bad mood.
+
+Pengujian dimulai. Kilau Kosmik? Nol besar. Wajah mereka menyerap cahaya seperti lubang hitam mini. Kehalusan Sentuhan? Bulu Ayam Ketawa Histeris patah saat menyentuh pipi relawan pertama. Ketahanan Pori-Pori? Sempurna. Debu antarplanet simulasi memantul dari wajah mereka seperti bola pingpong dari dinding beton. Namun, masalah muncul pada tes Ekspresi Wajah. Para relawan diminta tersenyum, cemberut, terkejut, dan bingung. Tidak ada yang terjadi. Wajah mereka benar-benar kaku, beku dalam ekspresi netral yang agak mengkhawatirkan. Salah satu juri Ratu Kecantikan bertanya, "Apakah mereka masih bernapas?" Jenderal Keras Kepala dengan bangga menjawab, "Tentu saja! Pernapasan adalah fungsi otomatis yang tidak terpengaruh oleh integritas permukaan kulit!"
+
+Kucing Anggora Pus Meong, sang juri pendeteksi ketulusan, hanya menatap para relawan Benteng Pertahanan Semen dengan pandangan bosan sebelum kembali menjilati bulunya, seolah berkata, "Tidak ada emosi di sini, hanya mineral."
+
+## ## Keputusan Juri dan Sabun Beraroma Kompromi
+
+Panggung kini penuh kekacauan. Separuh relawan melayang dan tertawa tak terkendali, memancarkan cahaya menyilaukan. Separuh lainnya duduk kaku seperti monumen, wajah mereka sekeras batu dan tanpa ekspresi. Para juri tampak bingung. Ahli geologi mencatat dengan antusias tentang tekstur masker semen, sementara para Ratu Kecantikan berdebat tentang apakah levitasi bisa dianggap sebagai bentuk "aura" yang positif.
+
+Setelah berunding selama satu jam (yang sebagian besar dihabiskan untuk menenangkan Pus Meong yang mulai kesal karena tidak diberi ikan), panel juri kembali dengan keputusan. Melalui juru bicara mereka (salah satu Ratu Kecantikan yang paling fasih berbicara meskipun bibirnya tampak sedikit kaku karena prosedur pengawetan), mereka mengumumkan:
+
+"Setelah pertimbangan mendalam dan sedikit pusing karena kilauan yang berlebihan, kami memutuskan bahwa kedua masker ini... luar biasa. Luar biasa aneh. Masker Cahaya Bintang Kejora memang memberikan kilau tiada tara, namun efek samping cekikikan dan levitasi dianggap kurang praktis untuk penggunaan sehari-hari, kecuali mungkin untuk festival sirkus udara. Masker Benteng Pertahanan Semen menunjukkan ketahanan luar biasa, namun membuat penggunanya tampak seperti baru saja mengikuti audisi untuk peran gargoyle di katedral."
+
+Presiden Entahsiapa, yang mengikuti acara dari lokasi rahasia melalui siaran radio transistor antik, mengirimkan memo singkat di atas daun lontar: "Keduanya gagal memenuhi standar 'kewajaran'. Namun, demi mengakhiri perseteruan ini, saya nyatakan kedua kementerian sebagai pemenang bersama kategori 'Inovasi Paling Membingungkan Tahun Ini'. Hadiahnya: tugas kolaboratif baru. Ciptakan sabun mandi batangan. Yang wangi. Sedikit saja. Jangan berlebihan."
+
+Menteri Agung Sinar Gemilang dan Menteri Brotoseno Gagah Perkasa saling pandang. Ada sedikit kekecewaan, namun juga kelegaan. Mungkin mengejar kilau kosmik dan pertahanan pori-pori absolut memang terlalu ambisius. Mungkin sebuah sabun beraroma melati yang lembut sudah cukup untuk persatuan bangsa.
+
+Wartawan Investigasi Julid Nyinyirwati dari Koran Kabar Kabur menulis berita utama keesokan harinya: "MASKER MEMBUAT TERBANG DAN MEMBATU! PEMERINTAH PUTUSKAN RAKYAT CUKUP WANGI SABUN SAJA! APAKAH INI KONSPIRASI PABRIK SABUN?" Artikelnya penuh spekulasi liar dan tanda seru, namun gagal menjelaskan apa yang sebenarnya terjadi, persis seperti yang diharapkan dari Koran Kabar Kabur.
+
+Di laboratorium masing-masing, Profesor Linglung mulai meneliti aroma bunga kenanga, sementara Jenderal Keras Kepala dengan enggan mempelajari perbedaan antara busa lembut dan busa berlimpah. Republik Awan Kinton mungkin belum mencapai pencerahan kosmik atau pertahanan kulit absolut, tapi setidaknya, mereka akan segera menjadi bangsa yang wangi secara moderat. Dan itu, entah bagaimana, terasa seperti sebuah kemajuan.
+
+---
+**Illustration:** "A chaotic stage scene in the 'Cloud Nimbus Republic'. On one side, volunteers wearing glowing blue face masks are floating erratically mid-air, laughing hysterically. On the other side, volunteers wearing dull grey, cement-like face masks sit rigidly like statues, their faces completely expressionless. Confused judges (three former beauty queens in elaborate gowns, a geologist examining a rock, and a fluffy Angora cat looking bored) watch the spectacle under bright spotlights and floating cotton-candy clouds. In the background, banners read 'Kompetisi Masker Wajah Nasional'."

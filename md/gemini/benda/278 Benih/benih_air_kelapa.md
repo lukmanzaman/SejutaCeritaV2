@@ -1,0 +1,48 @@
+# Proyeksi Pertumbuhan Ultra Absurd
+
+## Sebuah Benih dan Ambisi yang Kurang Terkalibrasi
+
+Mari kita luruskan satu hal sejak awal: saya, Barnaby Pringles, bukanlah sekadar penggemar tanaman biasa. Saya adalah seorang visioner hortikultura, seorang pionir botani yang kebetulan belum diakui oleh komunitas ilmiah mana pun (yang, terus terang, merupakan kerugian besar bagi mereka). Koleksi benih saya legendaris, setidaknya di lorong apartemen saya. Dan di antara harta karun itu, ada satu spesimen yang paling berharga: Benih X.
+
+Saya menemukannya di sebuah acara yang secara murah hati bisa disebut 'pasar barang antik', tetapi lebih akurat digambarkan sebagai 'tempat orang membuang barang-barang yang bahkan tidak diinginkan oleh kerabat mereka setelah mereka tiada'. Penjualnya, seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan mata yang berkedip tidak sinkron, mengklaim benih itu berasal dari "masa depan yang sedikit meleset". Deskripsi yang cukup meyakinkan, bukan? Benih itu sendiri tampak biasa saja, kecil, cokelat, agak keriput, seperti kismis yang kehilangan semangat hidup. Tapi intuisi saya—indra keenam seorang jenius botani—berteriak bahwa ini adalah kunci revolusi pangan global. Atau setidaknya, sesuatu yang bisa membuat tetangga saya, Pak Hardiman, iri setengah mati dengan koleksi bonsai menyedihkannya.
+
+Masalahnya, Benih X menolak untuk tumbuh. Saya sudah mencoba semuanya: tanah vulkanik impor dari Islandia (yang ternyata hanya abu dari pabrik sebelah), air mineral bersoda dari Fiji (yang hanya membuatnya sedikit menggelembung sebelum kembali diam), bahkan menyanyikan lagu-lagu perjuangan dengan nada sumbang (yang tampaknya hanya membuat kaktus saya di sudut ruangan menunduk sedih). Benih X tetaplah Benih X: kecil, cokelat, keriput, dan sangat, sangat tidak kooperatif.
+
+## Intervensi Mistis dan Seekor Unggas Agresif
+
+Di tengah keputusasaan saya (yang, percayalah, sangat dramatis dan melibatkan banyak mondar-mandir di ruang tamu sambil memegang dahi), datanglah Ibu Dahlia dari unit sebelah. Ibu Dahlia adalah tipe wanita yang percaya bahwa kristal bisa menyembuhkan sakit gigi dan bahwa kucingnya adalah reinkarnasi dari seorang filsuf Mesir kuno. Dia juga terobsesi dengan air kelapa. Bukan sembarang air kelapa, tapi air dari kelapa varietas *Cocos Nucifera Varitas Dahliana*, yang menurutnya hanya tumbuh subur di bawah pengaruh 'energi bulan perbani' di halaman belakang rumahnya yang sempit.
+
+"Barnaby, sayang," katanya suatu sore, mengetuk pintu saya dengan irama yang aneh, seolah sedang berkomunikasi dalam kode Morse dengan alam semesta. "Aura benihmu itu redup. Kurang *prana*. Kau harus menyiraminya dengan air kelapa murni dari pohon keramatku."
+
+Pohon keramat. Tentu saja. Pohon kelapa setinggi tiga meter yang terlihat agak miring dan selalu dijaga oleh Jenderal Sudirwo. Jenderal Sudirwo bukanlah seorang perwira militer sungguhan, melainkan seekor angsa jantan berukuran tidak wajar dengan temperamen seorang diktator yang kurang tidur. Angsa itu membenci semua orang, terutama saya, mungkin karena saya pernah secara tidak sengaja menyemprotnya dengan selang saat mencoba menyiram tanaman gantung Ibu Dahlia (yang juga dianggap keramat, tentu saja).
+
+"Air kelapa itu," lanjut Ibu Dahlia, matanya berkilat-kilat dengan keyakinan mistis, "memiliki frekuensi vibrasi yang tepat untuk membangunkan potensi laten dalam benih apa pun. Terutama jika dipetik saat bintang sejajar dengan antena parabola Pak Hardiman." Detail kecil yang tampak sepele ini, air kelapa spesifik ini, entah kenapa terasa penting. Seperti petunjuk tersembunyi dalam teka-teki silang yang sangat sulit. Tapi pikiran saya lebih fokus pada Jenderal Sudirwo.
+
+Maka dimulailah Operasi Kelapa Suci. Sebuah misi yang penuh bahaya, intrik, dan risiko tinggi digigit unggas. Saya mencoba berbagai strategi: menyelinap di malam hari (digagalkan oleh sensor gerak yang dipasang Ibu Dahlia untuk 'mendeteksi energi negatif'), mencoba mengalihkan perhatian Jenderal Sudirwo dengan roti tawar (dia hanya menatap roti itu dengan jijik sebelum kembali mendesis pada saya), bahkan mencoba bernegosiasi langsung dengan Ibu Dahlia (yang meminta imbalan berupa 'sejumput debu bintang' atau, jika tidak ada, langganan majalah gosip selebriti selama setahun).
+
+Selama berhari-hari, fokus saya teralihkan sepenuhnya. Benih X terlupakan sejenak, tergeletak di potnya sementara saya sibuk merancang skema rumit untuk melewati penjaga berbulu putih itu. Saya membaca buku tentang psikologi unggas, menonton dokumenter tentang strategi militer angsa, dan bahkan berlatih meniru suara kucing untuk membingungkan Jenderal (hasilnya hanya membuat kucing Ibu Dahlia menatap saya dengan curiga). Narasi internal saya penuh dengan heroik palsu; saya adalah mata-mata yang menyusup ke wilayah musuh, seorang ksatria yang memperjuangkan ramuan ajaib. Kenyataannya, saya hanyalah seorang pria paruh baya yang bersembunyi di balik tempat sampah sambil berharap tidak dikejar angsa.
+
+## Pertumbuhan yang Tak Terduga dan Sedikit Mengecewakan
+
+Akhirnya, melalui kombinasi keberuntungan, kelengahan Jenderal Sudirwo (dia sedang sibuk mencoba menelan kunci pas yang jatuh dari saku Pak Hardiman), dan pengorbanan sekaleng tuna kualitas terbaik sebagai umpan, saya berhasil memetik satu buah kelapa *Varitas Dahliana*. Dengan tangan gemetar (lebih karena adrenalin pasca-pertemuan dengan angsa daripada kesakralan momen), saya mengekstrak airnya yang bening dan berkilauan.
+
+Kembali di apartemen saya, suasana terasa khusyuk. Saya menempatkan pot Benih X di bawah cahaya lampu baca yang redup. Saya menyalakan musik instrumental yang menenangkan (sesuatu yang terdengar seperti paus sedang bermeditasi). Lalu, dengan penuh pengharapan, saya menyiram Benih X dengan air kelapa keramat itu. Saya menutup mata, membayangkan tanaman megah yang akan tumbuh, mungkin pohon yang buahnya bisa menyembuhkan kebotakan atau bunga yang nektarnya bisa membuat orang berhenti mengeluh di media sosial. Pikiran saya juga tanpa sadar terus kembali pada sosok Jenderal Sudirwo, pada matanya yang tajam, desisannya yang mengancam, dan cara berjalannya yang sombong. Trauma, tampaknya, adalah motivator bawah sadar yang kuat.
+
+Dan sesuatu terjadi. Tanah di pot itu mulai bergetar halus. Permukaannya merekah. Sesuatu muncul. Bukan tunas hijau yang lembut. Bukan batang kokoh yang menjanjikan. Melainkan... sesuatu yang putih. Dan berserat. Dan... berbentuk angsa?
+
+Ya. Di tengah pot tanah itu, tumbuh sebuah replika miniatur Jenderal Sudirwo. Tingginya sekitar sepuluh sentimeter, terbuat dari bahan organik aneh yang tampak seperti gabungan serat kelapa dan kapas. Detailnya luar biasa: paruh oranye mungil, mata manik hitam kecil yang menatap tajam, bahkan lekukan angkuh di lehernya. Dan yang paling mengganggu, angsa miniatur itu mendesis. Desisan kecil, nyaris tak terdengar, tapi penuh dengan kebencian yang sama persis dengan Jenderal Sudirwo asli.
+
+Saya tercengang. Ini bukan revolusi pangan. Ini... ini konyol. Di mana salahnya? Saya meraih kemasan asli Benih X, yang selama ini tergeletak di meja. Di baliknya, ada secarik kertas kecil yang terlipat sangat rapi. Dengan kaca pembesar (yang biasanya saya gunakan untuk mengagumi detail urat daun), saya membaca tulisan mikroskopis di sana:
+
+*"PERINGATAN: Benih Replikasi Sub-Psikis Model XK-7. Hanya aktif jika disiram dengan air kelapa Cocos Nucifera Varitas Dahliana murni selama bulan purnama kuartal ketiga. Akan mereplikasi objek biologis non-manusia yang paling dominan dalam pikiran penyiram pada saat aktivasi. Skala 1:20. Tingkat keagresifan mungkin bervariasi. Tidak untuk dikonsumsi. Produsen tidak bertanggung jawab atas trauma psikologis atau gigitan miniatur."*
+
+Bulan purnama kuartal ketiga. Air kelapa spesifik. Pikiran yang dominan. Jenderal Sudirwo. Semuanya masuk akal dengan cara yang paling absurd dan menjengkelkan. Petunjuk itu ada di sana selama ini, tersembunyi di depan mata, diabaikan oleh narator yang terlalu sibuk dengan dramanya sendiri.
+
+## Sebuah Kesimpulan Hortikultura yang Aneh
+
+Jadi, di sinilah saya sekarang. Dengan pot berisi replika angsa pemarah setinggi sepuluh sentimeter yang mendesis setiap kali saya mendekat. Ibu Dahlia menganggapnya sebagai "manifestasi energi totem hewan" saya dan menyarankan agar saya memberinya nama (saya menolak). Jenderal Sudirwo asli, ketika saya tunjukkan replikanya dari jarak aman, hanya memiringkan kepalanya dengan curiga sebelum mencoba mematuk jari saya.
+
+Revolusi pangan global harus menunggu. Ambisi botani saya mungkin perlu sedikit dikalibrasi ulang. Setidaknya, saya punya cerita menarik untuk diceritakan di pertemuan klub kaktus berikutnya. Dan mungkin, hanya mungkin, angsa miniatur ini bisa berguna untuk menakut-nakuti hama tanaman Pak Hardiman. Dunia hortikultura modern memang penuh kejutan yang tak terduga dan seringkali, sangat aneh.
+
+---
+**Illustration:** "A man in slightly disheveled clothes (Barnaby Pringles) staring in bewildered horror at a small potted plant on his windowsill, from which a perfectly detailed, ten-centimeter tall, white goose made of fibrous material is emerging and hissing aggressively at him. Next to the pot is an empty coconut shell and a tiny, discarded instruction manual with microscopic text. The man is holding a magnifying glass. The background shows a messy apartment living room filled with various other, more normal-looking plants."

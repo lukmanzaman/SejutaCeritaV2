@@ -1,0 +1,75 @@
+# Misteri Serat Pertanyaan yang Terlupakan
+
+Agus Purnomo, seorang gembala awan yang sebagian besar waktunya dihabiskan untuk memastikan domba-domba awannya tidak mengembara terlalu dekat ke Zona Gravitasi Variabel, tidak pernah menganggap dirinya orang yang penuh rasa ingin tahu. Kepuasan terbesarnya datang dari hal-hal sederhana: bulu Awansi Berbulu Halus yang mengembang sempurna setelah dicuci dengan embun pagi, secangkir teh melati hangat di sore yang berangin, dan fakta bahwa pulau terapung tempat tinggalnya, bagian dari Kepulauan Puncak Awan, belum pernah hanyut lebih dari lima kilometer dari posisi seharusnya dalam setahun terakhir. Namun, semua ketenangan itu mulai goyah pada hari Selasa ketika ia menukar tiga karung kondensat awan kualitas premium dengan sebuah tikar anyaman dari Ratna Bintik, seorang pedagang artefak aneh yang reputasinya setidakpasti cuaca di Puncak Awan.
+
+## Tikar Baru dan Pertanyaan Aneh Pertama
+
+Tikar itu sendiri tampak biasa saja. Warnanya krem pudar dengan pola geometris samar yang mengingatkan Agus pada diagram sirkuit yang pernah dilihatnya di buku panduan pemanggang roti antiknya. Ratna Bintik mengklaim tikar itu berasal dari "seorang pengelana yang bergumam tentang benang-benang pertanyaan terlupakan," tapi Agus lebih tertarik pada fakta bahwa tikar itu terasa cukup empuk untuk diduduki saat mengawasi Awansi dan kawan-kawannya merumput di padang lumut awan.
+
+Malam itu, setelah makan malam berupa sup jamur awan dan roti panggang dengan selai kabut, Agus menggelar tikar barunya di ruang tamu gubuk terapungnya. Ia duduk bersila, berniat menikmati keheningan malam Puncak Awan yang hanya diinterupsi oleh dengkuran lembut domba-domba awannya. Namun, beberapa saat setelah pantatnya menyentuh permukaan anyaman itu, sebuah pertanyaan aneh menyelinap ke dalam benaknya, begitu mendesak dan spesifik hingga terasa seperti bisikan langsung ke gendang telinganya: "Mengapa patung kurcaci kebun milik Pak Tetangga Sebelah Pulau selalu menghadap persis tiga derajat ke arah timur laut setelah pukul tiga sore, tetapi hanya jika hari tidak berawan?"
+
+Agus mengerjap. Ia tidak pernah memikirkan patung kurcaci itu sebelumnya. Ia bahkan tidak yakin Pak Tetangga Sebelah Pulau punya patung kurcaci. Rasa ingin tahu itu begitu kuat, begitu fokus, hingga ia merasa perlu segera mendayung perahu awannya ke pulau sebelah untuk melakukan observasi langsung, meskipun saat itu sudah larut malam dan jarak pandang terbatas oleh kabut malam yang mulai menebal. Ia menggelengkan kepala, mencoba mengusir pikiran aneh itu. "Mungkin aku hanya lelah," gumamnya, bangkit dari tikar. Anehnya, begitu ia berdiri, desakan untuk menyelidiki patung kurcaci itu lenyap seketika, digantikan oleh rasa kantuk yang normal.
+
+## Eskalasi Keingintahuan yang Tidak Berguna
+
+Keesokan harinya, kejadian serupa terulang. Saat beristirahat siang di atas tikar sambil mengawasi Awansi, Agus tiba-tiba dilanda gelombang penasaran mengenai "Apa merek sereal sarapan favorit kaus kaki kiri walikota Puncak Awan?" Pertanyaan itu begitu mendominasi pikirannya sehingga ia lupa menghitung domba-dombanya, mengakibatkan seekor domba awan muda hampir saja terapung terlalu dekat ke Air Terjun Pelangi Abadi, sebuah destinasi wisata populer yang terkenal mematikan bagi makhluk berbulu halus.
+
+Hari-hari berikutnya menjadi semakin aneh. Setiap kali Agus bersentuhan dengan tikar—entah itu duduk, menyentuhnya dengan jari kaki, atau bahkan hanya meletakkan cangkir tehnya di atasnya—serangkaian pertanyaan spesifik dan sama sekali tidak relevan membanjiri kesadarannya.
+
+"Apakah gravitasi terasa sedikit lebih oranye pada hari Selasa?"
+"Berapa jumlah pasti debu halus yang bermigrasi di bawah tempat tidurku antara pukul 02:17 dan 02:19 dini hari?"
+"Jika seekor kumbang awan bisa berbicara, akankah aksennya lebih condong ke dialek Pulau Utara atau logat Lembah Berkabut?"
+"Mungkinkah nada dering ponsel Kepala Pos Awan sebenarnya adalah rekaman suara perutnya sendiri yang sedang keroncongan?"
+
+Rasa penasaran ini bukan jenis yang membuka wawasan atau memicu penemuan ilmiah. Ini adalah rasa penasaran yang mengganggu, mendesak, dan secara fundamental tidak berguna. Produktivitas Agus sebagai gembala awan merosot tajam. Ia sering kali ditemukan termenung di tepi padang rumput awan, bukan mengamati kawanannya, melainkan merenungkan kemungkinan teoretis tentang "apakah awan kumulonimbus memiliki preferensi rasa es krim tertentu." Awansi Berbulu Halus mulai menunjukkan tanda-tanda stres, bulunya tidak lagi sehalus sutra.
+
+## Konsultasi dengan Ahli Anomali Mundan
+
+Merasa putus asa, Agus memutuskan untuk mencari bantuan. Satu-satunya orang di Puncak Awan yang mungkin bisa memahami—atau setidaknya berpura-pura memahami—situasi aneh ini adalah Profesor Zargoth, seorang ilmuwan eksentrik yang tinggal di sebuah pulau observatorium terapung yang lebih kecil, beberapa kilometer ke arah angin barat. Profesor Zargoth adalah "Ahli dalam Anomali Mundan," sebuah bidang studi yang ia ciptakan sendiri dan tampaknya hanya ia sendiri yang menekuninya.
+
+Setelah mendayung perahu awannya dengan susah payah (karena ia terus-menerus terganggu oleh rasa ingin tahu tentang komposisi kimiawi cat pada dayungnya), Agus tiba di laboratorium Profesor Zargoth. Tempat itu penuh dengan peralatan aneh: tabung reaksi yang mengeluarkan asap berwarna ungu beraroma lavender, sebuah alat pemanggang roti yang dimodifikasi dengan antena parabola, dan serangkaian lonceng angin yang diklaim Profesor dapat mendeteksi "fluktuasi kebosanan sub-atomik."
+
+Agus menceritakan masalahnya dengan tikar anyaman itu. Profesor Zargoth mendengarkan dengan saksama, matanya berbinar di balik kacamata tebalnya. "Fascinating!" serunya, menggosok-gosokkan kedua tangannya. "Sebuah artefak yang menginduksi keingintahuan spesifik namun trivial! Ini jauh lebih menarik daripada kasus sendok teh yang hanya mau menyendok gula merah pada hari Rabu!"
+
+Profesor Zargoth segera setuju untuk "menyelidiki fenomena tersebut." Ia mengunjungi gubuk Agus, membawa serta peralatan-peralatannya yang meragukan. Eksperimen pertama melibatkan upaya "mengukur panjang gelombang keingintahuan" menggunakan pemanggang roti antena parabola. Hasilnya tidak meyakinkan, meskipun pemanggang roti itu berhasil membuat roti bakar dengan pola konstelasi Ursa Minor yang samar.
+
+Eksperimen berikutnya lebih aneh lagi. Profesor Zargoth mencoba "memberi makan" tikar itu dengan berbagai jenis selai—stroberi, nanas, bahkan selai rasa acar timun eksperimentalnya—untuk melihat apakah "rasa" keingintahuan yang dihasilkan akan berubah. Tikar itu, tentu saja, tidak memakan selai tersebut, tetapi Profesor Zargoth bersikeras bahwa ia mendeteksi "pergeseran nuansa keingintahuan dari pertanyaan tentang kaus kaki walikota menjadi pertanyaan tentang preferensi warna interior lemari es walikota" setelah mengoleskan selai nanas. Agus hanya bisa menghela napas.
+
+Di tengah kekacauan eksperimental ini, Ratna Bintik muncul kembali, tertarik oleh gosip tentang tikar aneh itu. Ia mengonfirmasi cerita tentang pengelana misterius. "Oh ya, dia juga sempat bergumam tentang ramalan teko berbicara," tambah Ratna santai, "tapi kurasa itu tidak penting. Yang penting, kalau tikar ini benar-benar 'berharga', tawaranku untuk membelinya kembali naik dua kali lipat!" Agus, yang terlalu sibuk bertanya-tanya mengapa awan sirus selalu terlihat lebih berserat daripada awan stratus, hanya melambai samar. Ramalan teko berbicara itu terdengar menarik, tetapi entah bagaimana, tidak sepenting pertanyaan tentang aerodinamika remah roti.
+
+## Efek Menyebar dan Payung yang Tangguh
+
+Masalahnya tidak berhenti di Agus. Siapapun yang berada cukup dekat dengan tikar untuk waktu yang lama mulai menunjukkan gejala serupa. Kepala Pos Awan, saat mengantarkan surat ke gubuk Agus, tiba-tiba menjadi terobsesi dengan integritas struktural amplop dan menghabiskan satu jam memeriksa ketahanan lem pada setiap surat yang dibawanya. Seorang pedagang sayur awan keliling mulai mempertanyakan motivasi psikologis lobak-lobak dagangannya. Kekacauan kecil mulai merebak di sudut Puncak Awan tempat Agus tinggal.
+
+Sementara itu, Profesor Zargoth, di tengah kegagalannya memahami tikar, mulai mengembangkan teori tentang "medan penasaran kuantum" yang dipancarkan oleh serat-serat anyaman. Ia mulai merancang sebuah "penetralisir medan penasaran" yang melibatkan gantungan baju bekas, jus awan fermentasi, dan sebuah komponen kunci yang ia sebut "resonator simpati berbasis kebingungan." Agus tidak terlalu memperhatikan, perhatiannya lebih sering tertuju pada payung lamanya yang tergeletak di sudut ruangan. Payung itu adalah warisan kakek buyutnya, seorang penjelajah awan legendaris, dan terkenal sangat kokoh. Agus sering bertanya-tanya, dalam salah satu serangan penasarannya yang dipicu tikar, "Apakah kerangka payung ini terbuat dari paduan logam yang sama dengan yang digunakan untuk membangun Jembatan Pelangi Ketujuh, dan jika ya, mengapa catnya tidak pernah luntur?"
+
+## Badai Awan dan Tusukan Penyelamat
+
+Suatu sore, langit Puncak Awan berubah menjadi abu-abu gelap yang tidak menyenangkan. Angin bertiup kencang, membawa aroma ozon dan kepanikan. Badai awan besar sedang menuju kepulauan itu. Ini bukan badai biasa; ini adalah jenis badai yang bisa merobek pulau-pulau kecil dan mengacak-acak formasi awan stabil.
+
+Agus tahu ia harus segera memindahkan kawanannya, termasuk Awansi Berbulu Halus yang tampak cemas, ke Gua Awan Pelindung di sisi lain pulaunya. Dalam kepanikannya, ia secara refleks membawa serta tikar anyaman itu, melipatnya dan menyelipkannya di bawah lengannya. Mungkin karena ia tidak bisa meninggalkannya, atau mungkin karena sebagian kecil dari dirinya berpikir rasa penasaran aneh itu bisa berguna—meskipun ia tidak tahu bagaimana caranya.
+
+Saat mereka bergegas melintasi padang lumut awan yang bergoyang-goyang ditiup angin, Agus secara tidak sengaja menyenggol tikar itu. Seketika, rasa penasaran yang paling kuat dan paling tidak tepat waktu melandanya: "Bagaimana tepatnya sifat aerodinamis tetesan hujan yang berbentuk seperti akordeon mini mempengaruhi trajektori jatuhnya dibandingkan dengan tetesan berbentuk bola standar, terutama dalam kondisi angin turbulen di ketinggian ini?"
+
+Ia berhenti, terpaku, matanya menatap kosong ke arah hujan yang mulai turun deras. Domba-domba awannya mulai panik, berlarian tanpa arah. "Agus! Cepat!" teriak Profesor Zargoth, yang entah bagaimana sudah berada di sana, menyeret perangkat "penetralisir medan penasaran"-nya yang tampak berbahaya. "Kita harus segera berlindung! Aku akan mencoba menetralisir medan dari tikar sialan itu!"
+
+Profesor Zargoth mengaktifkan perangkatnya. Alih-alih menetralisir apapun, perangkat itu mengeluarkan suara mendesis keras, menyemburkan jus awan fermentasi ke mana-mana, dan akhirnya meledak dengan letupan kecil yang tidak berbahaya namun sangat lengket. Profesor Zargoth kini tertutup cairan ungu berbau asam.
+
+Di tengah kekacauan itu, mata Agus, yang masih dipenuhi rasa penasaran tentang hujan akordeon, secara tidak sengaja tertuju pada formasi awan badai raksasa yang mendekat. Tiba-tiba, sebuah kilasan pemahaman lain yang dipicu tikar muncul: "Mengingat pola retakan mikro pada struktur kristal es inti awan badai itu, titik terlemahnya kemungkinan besar berada tepat di tonjolan sebelah kiri bawah, yang jika ditusuk dengan kekuatan yang cukup dan sudut yang tepat, dapat menyebabkan dekompresi bertahap dan mengalihkan sebagian besar massa badai."
+
+Itu adalah pemikiran yang absurd, detail, dan mungkin salah. Tapi Agus, dalam kabut penasarannya, tidak ragu. Ia meraih payung tuanya yang kokoh. Mengabaikan angin yang menderu dan hujan yang mencambuk, ia berlari ke tepi pulau, mengambil ancang-ancang, dan dengan kekuatan yang mengejutkan, melemparkan payung itu seperti lembing ke arah titik lemah di awan badai yang telah ia identifikasi.
+
+Payung itu melesat, ujungnya yang tajam menghantam awan tepat di tempat yang Agus targetkan. Untuk sesaat, tidak terjadi apa-apa. Lalu, terdengar suara robekan lembut, seperti kain raksasa yang disobek. Lubang kecil muncul di awan badai, dan perlahan-lahan, sebagian besar massa awan itu mulai mengalir keluar melalui lubang tersebut, seperti air dari bak mandi yang sumbatannya dicabut. Jalur badai utama berbelok, melewati pulau Agus dengan hanya menyisakan hujan gerimis dan angin sepoi-sepoi. Payung itu, entah bagaimana, jatuh kembali ke pulau, mendarat tanpa kerusakan di dekat kaki Agus.
+
+## Pasca Badai dan Kehidupan dengan Keanehan
+
+Badai telah berlalu. Puncak Awan selamat, meskipun beberapa pulau kecil perlu diatur ulang posisinya. Profesor Zargoth, sambil membersihkan jus awan lengket dari janggutnya, menyatakan eksperimennya sebagai "keberhasilan yang memenuhi syarat, dalam arti bahwa ia secara spektakuler gagal dengan cara yang instruktif."
+
+Ratna Bintik muncul lagi, kali ini dengan tawaran tiga kali lipat untuk tikar itu. "Jelas tikar ini punya 'potensi pasar'!" serunya. Tapi Agus, sambil menatap payung tuanya dengan penghargaan baru, menggelengkan kepala. "Tidak, terima kasih, Ratna. Kurasa aku akan menyimpannya."
+
+Agus memutuskan untuk tidak membuang tikar itu. Ia menyimpannya dengan hati-hati di dalam lemari, hanya mengeluarkannya sesekali ketika ia membutuhkan inspirasi untuk kegiatan yang benar-benar tidak penting, seperti menentukan sudut optimal untuk mengiris keju awan agar mendapatkan rasa gurih maksimal, atau merenungkan apakah ikan terbang di Sungai Kabut lebih suka berenang melawan arus atau searah arus pada hari Kamis ganjil.
+
+Kehidupan di Puncak Awan kembali ke tingkat absurditas normalnya. Agus Purnomo kembali menjadi gembala awan yang cukup kompeten, meskipun kadang-kadang ia masih terlihat termenung, menatap awan dengan ekspresi penuh tanya. Awansi Berbulu Halus mendapatkan kembali kehalusan bulunya. Dan pertanyaan tentang apakah gravitasi benar-benar terasa sedikit lebih oranye pada hari Selasa tetap menjadi topik perdebatan filosofis yang menyenangkan di kedai teh lokal. Tikar itu tetap menjadi misteri kecil dalam kehidupan Agus, pengingat bahwa rasa penasaran bisa datang dalam bentuk yang paling aneh dan tidak terduga, dan kadang-kadang, jawaban untuk pertanyaan paling tidak berguna bisa datang dari tempat yang paling tidak masuk akal—seperti ujung sebuah payung tua yang sangat tangguh.
+
+---
+**Illustration:** "An Indonesian man with a slightly bewildered expression (Agus Purnomo) standing on a floating island made of fluffy white clouds, using an old-fashioned but sturdy black umbrella like a javelin to poke a giant, dark, swirling storm cloud above him. Tiny, accordion-shaped raindrops are falling around him. In the background, a small, eccentric scientist (Profesor Zargoth) is covered in sticky purple goo next to a smoking, broken contraption made of a toaster and coat hangers. Fluffy cloud-sheep are huddled nearby, looking confused."

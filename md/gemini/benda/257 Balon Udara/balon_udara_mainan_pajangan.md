@@ -1,0 +1,74 @@
+# Benda Terbang Miniatur dan Misteri Aroma Durian Matang
+
+Pak Juminten, seorang pensiunan pegawai arsip kategori III-b (spesialisasi map warna krem pudar), memiliki satu hobi yang mengisi hari-harinya di Kota Riang Gembira Tapi Agak Miring: mengoleksi benda-benda yang definisinya goyah antara "unik" dan "sebaiknya dibuang saja". Koleksinya, yang dipajang rapi di rak kayu jati imitasi kelas dua, mencakup tutup botol soda edisi terbatas tahun 1987 yang gambarnya mirip alien bersin, koleksi lengkap bungkus permen karet rasa semangka asam yang sudah mengeras jadi fosil, dan sebuah sisir kutu yang diklaim pernah dimiliki oleh seekor kucing siam filsuf. Namun, bintang baru di koleksinya adalah sebuah pajangan balon udara mainan yang baru saja ia dapatkan dari pasar loak daring antar-kecamatan.
+
+Balon udara ini, yang dinamainya "Si Angin Sepoi-Sepoi", bukanlah pajangan biasa. Tingginya hanya sejengkal orang dewasa yang sedang tidak meregangkan badan, balonnya terbuat dari kain perca warna-warni yang dijahit dengan benang emas imitasi yang kilaunya agak mencurigakan. Keranjangnya, alih-alih rotan, tampak seperti anyaman presisi tinggi dari bekas bungkus mi instan rasa kari spesial—lengkap dengan sisa-sisa bumbu yang memberi aroma samar nan nostalgik jika hidung didekatkan secara sengaja. Satu detail kecil yang nyaris tak terlihat adalah sebuah retakan halus di dasar keranjang anyaman mi instan tersebut, sehalus garis nasib seseorang yang cenderung sering tersandung trotoar. Pak Juminten, dengan ketelitian khas pensiunan arsiparis, mencatat keberadaan retakan itu dalam buku inventaris koleksinya, di bawah entri "Fitur minor, potensi drama masa depan tidak diketahui".
+
+## Penempatan Strategis dan Anomali Aerodinamis Lokal
+
+Dengan penuh seremonial—yang hanya disaksikan oleh seekor cicak yang kebetulan lewat di dinding—Pak Juminten menempatkan Si Angin Sepoi-Sepoi di ambang jendela ruang tamunya. Posisi ini dianggapnya strategis: cukup cahaya matahari pagi untuk menonjolkan warna perca, cukup jauh dari jangkauan kucing tetangga yang punya reputasi sebagai kritikus seni destruktif, dan cukup terlihat oleh pejalan kaki untuk menimbulkan sedikit rasa ingin tahu yang sopan.
+
+Namun, efek Si Angin Sepoi-Sepoi ternyata melampaui sekadar "rasa ingin tahu yang sopan". Keesokan harinya, Ibu Parmi, tetangga sebelah yang terkenal dengan jemuran pakaiannya yang selalu tertata rapi berdasarkan gradasi warna, mengeluh dengan nada bingung. "Pak Juminten," katanya sambil menunjuk ke arah jendela Pak Juminten, "jemuran saya kok aneh ya hari ini? Kaus kaki kiri saya terbangnya ke arah jendela Bapak, tapi kaus kaki kanannya malah terbang ke arah tiang listrik. Ini melawan hukum fisika jemuran!"
+
+Pak Juminten hanya mengangguk-angguk dengan ekspresi serius, seolah sedang mempertimbangkan implikasi kuantum dari perilaku kaus kaki. Kejadian aneh tidak berhenti di situ. Kawanan burung merpati yang biasanya mangkal di atap kantor kelurahan mulai menunjukkan perilaku tak lazim. Alih-alih mengumpulkan ranting atau mencuri remah roti, mereka terlihat menjatuhkan selebaran-selebaran kecil dari langit. Selebaran itu berisi kutipan-kutipan filsafat acak ("Apakah arti 'ada' jika kerupuk sudah melempem?" atau "Cogito ergo... eh, lupa lanjutannya") yang dicetak miring dengan tinta luntur. Beberapa warga mencoba menangkap merpati-merpati itu untuk bertanya, tapi mereka hanya menjawab dengan bunyi "Guk guk kurrrr... filsafat itu relatif, Bung."
+
+Dan kemudian ada suara itu. Dengungan samar, nyaris tak terdengar, yang sepertinya berasal dari arah Si Angin Sepoi-Sepoi. Anehnya, dengungan itu hanya muncul ketika Pak Juminten, entah kenapa, merasa terdorong untuk bersiul lagu-lagu opera Italia klasik, namun dengan urutan nada yang dibalik. Semakin fals siulannya, semakin jelas dengungannya, menghasilkan harmoni sumbang yang membuat kucing-kucing liar di gang sebelah menatap langit dengan tatapan penuh pertanyaan tentang makna keberadaan mereka (meski mereka takkan pernah mengakuinya). Si Angin Sepoi-Sepoi, pajangan mi instan dan perca itu, perlahan tapi pasti, menjadi pusat perhatian baru di Kota Riang Gembira Tapi Agak Miring. Bukan lagi sekadar pajangan, ia menjelma menjadi semacam MacGuffin lokal, sebuah objek yang keberadaannya memicu serangkaian peristiwa absurd tanpa perlu melakukan apa-apa secara aktif.
+
+## Intervensi Komite Estetika dan Petisi Limerick
+
+Keanehan yang berpusat di sekitar jendela Pak Juminten tak luput dari perhatian Bu Retno Wulandari Sastroatmodjo (gelar terakhir ditambahkan sendiri demi efek dramatis), ketua "Komite Estetika Lingkungan dan Penataan Pot Bunga Seragam" (KELPPBS). Bu Retno, seorang wanita paruh baya dengan sanggul sekeras batu kali dan pandangan setajam silet yang baru diasah, menganggap Si Angin Sepoi-Sepoi sebagai ancaman terhadap tatanan visual dan spiritual kompleks perumahan mereka.
+
+"Pak Juminten yang terhormat," ujar Bu Retno suatu sore, berdiri di depan pagar rumah Pak Juminten dengan postur tubuh yang menyiratkan otoritas absolut atas segala hal yang berkaitan dengan keindahan subjektif. "Setelah melakukan kajian mendalam dan konsultasi singkat dengan ahli feng shui via aplikasi pesan singkat—yang kebetulan sedang ada diskon konsultasi—kami dari KELPPBS menyimpulkan bahwa balon udara mainan Anda itu... secara energetik, agak mengganggu aliran chi positif di lingkungan kita."
+
+Pak Juminten, yang sedang sibuk mencoba mengajarkan seekor kecoa cara berjalan mundur, menoleh. "Mengganggu bagaimana, Bu Retno? Si Angin Sepoi-Sepoi ini kan hanya pajangan. Terbuat dari bahan daur ulang pula, sangat ramah lingkungan."
+
+"Bukan masalah ramah lingkungannya, Pak!" sergah Bu Retno, sedikit menaikkan volume suaranya hingga pot bunga kaktus di terasnya sedikit bergetar. "Warnanya terlalu... ceria tapi ambigu. Dan anyaman keranjangnya itu, terbuat dari bungkus mi instan kan? Itu memancarkan aura 'kenyang tapi kurang gizi' yang bertabrakan dengan aspirasi 'sehat sejahtera' kompleks kita! Secara feng shui, ini bisa menyebabkan ketidakseimbangan finansial dan potensi kesialan saat mencoba membuka tutup toples selai yang macet!"
+
+Argumen Bu Retno, meski terdengar seperti hasil ramalan cuaca yang ditulis oleh penyair mabuk, cukup meyakinkan bagi sebagian warga yang memang sedang sial dengan tutup toples selai. Segera, sebuah petisi mulai beredar, menuntut pemindahan Si Angin Sepoi-Sepoi ke lokasi yang "lebih netral secara energetik", seperti gudang atau dasar sumur kering. Anehnya, seluruh isi petisi itu ditulis dalam bentuk limerick (pantun jenaka lima baris khas Irlandia), yang membuatnya sulit dibaca dengan nada serius. Salah satu baitnya berbunyi:
+
+*Ada balon di rumah Juminten,*
+*Warnanya bikin pusing dan manten,*
+*Feng shui jadi kacau,*
+*Rezeki pun menjauh,*
+*Pindahkan saja, jangan kelamaan nungguin sen.*
+
+Pak Juminten tentu saja menolak menandatangani petisi tersebut. Ia bahkan menulis surat balasan resmi kepada KELPPBS, yang sebagian isinya berbunyi: "Dengan hormat, keberadaan Si Angin Sepoi-Sepoi justru memberikan kontribusi signifikan terhadap keanehan lokal yang vital bagi kesehatan mental kolektif warga Kota Riang Gembira Tapi Agak Miring. Menyingkirkannya sama saja dengan mencabut alis mata kanan kota ini; mungkin tidak fatal, tapi pasti akan terlihat sangat ganjil dan tidak simetris." Surat balasan itu ia ketik dengan mesin tik tua yang salah satu tuts huruf 'E'-nya sering macet, menghasilkan dokumen yang penuh dengan kata-kata seperti 'kancuhan', 'spifik', dan 'kstriman'.
+
+## Rapat Akbar Balon Udara dan Manifestasi Durian-Glitter
+
+Perseteruan antara faksi pro-balon (dipimpin oleh Pak Juminten dan didukung oleh merpati-merpati filsuf) dan faksi anti-balon (dikomandoi oleh Bu Retno dan KELPPBS) mencapai puncaknya dalam sebuah rapat warga darurat yang diadakan di balai RW. Agenda tunggal rapat: "Menentukan Nasib Aerodinamis dan Metafisik Sebuah Pajangan Balon Udara Miniatur".
+
+Suasana rapat berlangsung tegang, diselingi oleh suara dengungan samar dari Si Angin Sepoi-Sepoi yang sengaja dibawa Pak Juminten (diletakkan di atas meja ketua rapat, tepat di sebelah palu sidang yang terbuat dari kayu nangka). Bu Retno sedang menyampaikan argumen pamungkasnya, melibatkan grafik batang yang menunjukkan korelasi antara kehadiran balon udara dengan meningkatnya kasus salah kirim paket oleh kurir lokal.
+
+"...dan oleh karena itu," Bu Retno mengakhiri presentasinya dengan nada penuh kemenangan, "demi ketertiban kosmik dan kelancaran logistik lingkungan kita, saya usulkan agar objek ini segera..."
+
+Tepat pada saat itu, sebuah kejadian aneh memotong kalimat Bu Retno. Jendela balai RW yang terbuka tiba-tiba mengembuskan angin kencang yang terasa hangat dan beraroma seperti kombinasi melati segar dan kaus kaki basah—padahal di luar sedang musim hujan dan suhu udara cenderung dingin. Angin itu tampaknya secara spesifik mengarah ke Si Angin Sepoi-Sepoi.
+
+Di depan mata seluruh peserta rapat yang terbelalak, pajangan balon udara itu mulai bergetar hebat. Lalu, perlahan, ia terangkat beberapa sentimeter dari permukaan meja, melayang dengan anggun seolah sedang mempertimbangkan untuk benar-benar terbang. Dengungan yang tadinya samar kini menjadi lebih jelas, menyerupai suara paduan suara lebah yang sedang menyanyikan lagu mars perjuangan.
+
+Dan kemudian, fokus perhatian tertuju pada retakan halus di dasar keranjang mi instan itu. Retakan itu tiba-tiba melebar, mengeluarkan suara 'krek' lembut yang anehnya terdengar sangat jelas di tengah keheningan yang mendadak. Dari celah yang baru terbentuk itu, muncullah kepulan asap tipis berwarna keemasan yang berkilauan, seperti glitter yang sangat halus. Bersamaan dengan glitter itu, tercium aroma yang sangat kuat dan tak salah lagi: bau durian matang pohon yang manis dan menusuk hidung.
+
+Semua orang di ruangan itu terdiam, membeku. Beberapa mencoba mencubit diri sendiri, curiga ini adalah efek samping dari makan gorengan pinggir jalan yang minyaknya sudah dipakai berulang kali. Di luar jendela, kawanan merpati filsuf tiba-tiba berhenti menjatuhkan selebaran. Sebaliknya, mereka mulai bertengger di kabel listrik dan mencoba mendeklamasikan soneta-soneta Shakespeare, meski dengan terjemahan Bahasa Indonesia yang sangat literal dan tata bahasa yang kacau balau ("Jadi atau tidak jadi? Itulah pertanyaan...")
+
+Si Angin Sepoi-Sepoi melayang selama beberapa detik lagi, memancarkan aroma durian dan glitter keemasan, sebelum akhirnya dengan lembut mendarat kembali di atas meja, tepat di sebelah palu sidang. Keheningan pecah.
+
+## Era Baru Keanehan Lokal dan Paguyuban Pelindung
+
+Bu Retno, yang tadi begitu berapi-api, kini tampak linglung. Perhatiannya teralih oleh seekor merpati yang nekat masuk ke balai RW dan mencoba menjelaskan konsep *iambic pentameter* dengan menggunakan kepakan sayap dan bunyi 'kurrr'. Ia tampak begitu terhanyut dalam penjelasan unggas tersebut sehingga lupa total tentang argumen feng shui dan aliran chi-nya.
+
+Warga lainnya, setelah menyaksikan manifestasi durian-glitter tersebut, tampaknya mencapai konsensus baru secara diam-diam. Pajangan balon udara ini jelas bukan sekadar pajangan. Ia adalah sesuatu yang... lebih. Mungkin pertanda baik? Mungkin semacam entitas pelindung lingkungan yang berkomunikasi melalui aroma buah tropis dan partikel berkilauan? Atau mungkin hanya pajangan yang sangat, sangat aneh? Apapun itu, mereka memutuskan bahwa Si Angin Sepoi-Sepoi layak mendapatkan status khusus.
+
+Malam itu juga, secara spontan, terbentuklah "Paguyuban Pelindung Angin Sepoi-Sepoi dan Misteri Aroma Buah Eksotis" (PPASMBE). Tujuan utama paguyuban ini adalah memastikan kesejahteraan Si Angin Sepoi-Sepoi, mendokumentasikan setiap fenomena aneh yang terkait dengannya (termasuk perilaku merpati dan arah terbang jemuran), dan mungkin, sesekali, mengadakan acara syukuran dengan hidangan utama... durian. Bu Retno, secara mengejutkan, diangkat menjadi bendahara kehormatan, dengan tugas utama memastikan kas paguyuban selalu cukup untuk membeli glitter berkualitas baik.
+
+Pak Juminten, tentu saja, diangkat menjadi Ketua Dewan Penasihat Seumur Hidup sekaligus Penjaga Utama. Ia menerima jabatan itu dengan sikap rendah hati yang sama seperti saat ia menerima medali penghargaan pengarsipan dokumen paling rapi se-kelurahan dua dekade silam.
+
+## Kehidupan Pasca-Insiden Glitter Durian
+
+Kehidupan di Kota Riang Gembira Tapi Agak Miring kembali berjalan seperti biasa, namun dengan lapisan keanehan ekstra. Si Angin Sepoi-Sepoi tetap bertengger manis di ambang jendela Pak Juminten, kini dihiasi dengan pita kecil bertuliskan "Aset Berharga Lingkungan - Mohon Jangan Disentuh Tanpa Izin PPASMBE". Ia masih sesekali berdengung saat Pak Juminten bersiul opera terbalik, dan kadang-kadang, jika angin bertiup dari arah yang tepat, samar-samar tercium aroma durian di udara, bahkan saat sedang tidak musimnya. Retakan di keranjang mi instannya tetap ada, tidak membesar tapi juga tidak menutup, sebuah pengingat permanen akan hari ketika rapat RW berubah menjadi pertunjukan surealis.
+
+Merpati-merpati filsuf terus membagikan kutipan-kutipan acak, meski sekarang kadang diselingi dengan ulasan kritis tentang pertunjukan teater lokal atau resep masakan vegan. Jemuran Ibu Parmi masih menunjukkan perilaku aerodinamis yang membingungkan, tapi kini ia menganggapnya sebagai "keunikan artistik instalasi jemuran" dan bahkan mulai menjual foto-fotonya sebagai karya seni abstrak.
+
+Pak Juminten sendiri melanjutkan hobinya mengoleksi benda-benda aneh, namun kini dengan status baru sebagai kustodian artefak paling penting di kota. Ia kadang duduk termangu menatap Si Angin Sepoi-Sepoi, bertanya-tanya apa sebenarnya benda itu. Apakah ia portal ke dimensi lain? Apakah ia hasil eksperimen sains yang gagal? Atau hanya sekumpulan perca dan bungkus mi instan yang kebetulan memiliki selera humor yang sangat aneh? Ia tak pernah tahu pasti. Dan mungkin, pikirnya sambil menyeruput teh melati hangat, itulah bagian terbaiknya. Di kota yang namanya saja sudah menyiratkan sedikit kemiringan, sedikit misteri beraroma durian adalah bumbu penyedap kehidupan yang sempurna.
+
+---
+**Illustration:** "A close-up scene inside a slightly chaotic Indonesian community hall meeting. In the center, a small, colorful toy hot air balloon made of patchwork fabric and a basket woven from instant noodle wrappers hovers magically a few inches above a wooden table. The balloon is emitting faint golden glitter and a visible greenish vapor smelling strongly of ripe durian. Around the table, townspeople in batik shirts and peci hats stare in stunned silence, mouths agape. One woman in a severe bun (Bu Retno) is distracted by a pigeon perched on her shoulder, attempting to explain Shakespearean meter with wing flaps. Outside the window, more pigeons are dropping tiny pamphlets."

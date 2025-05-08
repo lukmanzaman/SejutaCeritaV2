@@ -1,0 +1,46 @@
+# Amido Klik Universal
+
+## Tentang Seorang Pria dan Obsesi Kenyalnya
+
+Bambang Purnomo bukanlah tipe orang yang akan Anda undang ke pesta makan malam mewah, kecuali jika Anda kebetulan membutuhkan seseorang untuk menguji daya tahan sofa Anda atau memberikan komentar mendalam tentang pola debu di langit-langit. Sebagian besar hidupnya dihabiskan dalam orbit gravitasi sofa ruang tamunya, jari telunjuk kanannya berkedut ritmis di atas layar ponsel pintar yang menampilkan satu-satunya hal yang memberinya makna eksistensial semu: *Tapioca Tycoon Supreme*.
+
+*Tapioca Tycoon Supreme* bukanlah sekadar *idle game*. Menurut Bambang, itu adalah simulasi ekonomi mikro yang kompleks, sebuah metafora mendalam tentang perjuangan kapitalisme agrikultural pasca-industri. Menurut pengembangnya (sekelompok remaja Swedia yang mungkin dibayar dalam bentuk permen gummy), itu adalah cara mudah untuk menampilkan iklan pop-up setiap lima belas detik.
+
+Permainan ini, pada intinya, sangat sederhana. Anda memulai dengan sepetak kecil kebun singkong virtual dan satu mesin pemarut engkol tangan. Dengan mengetuk layar secara kompulsif—atau lebih efisien, dengan membeli 'Ketukan Otomatis Bertenaga Kucing Ngantuk' seharga Rp 15.000,—Anda menghasilkan tepung tapioka virtual. Tepung ini kemudian bisa dijual untuk membeli lebih banyak kebun, mesin yang lebih canggih (seperti 'Reaktor Fusi Dingin Pengolah Kanji'), dan membuka *upgrade* absurd seperti 'Singkong Dengan Kesadaran Diri Ringan' atau 'Kantong Tapioka Anti-Gravitasi'. Bambang sudah mencapai level 'Maharaja Kanji Antargenerasi', sebuah gelar yang membuatnya merasa lebih penting daripada presiden sebuah negara kecil yang namanya sulit diucapkan.
+
+Apa yang Bambang tidak tahu—dan sejujurnya, tidak akan peduli bahkan jika dia tahu—adalah bahwa setiap ketukan jarinya, setiap *upgrade* yang dia beli dengan mata setengah terpejam pada pukul tiga pagi, memiliki konsekuensi yang sangat nyata dan agak lengket di sudut dunia yang sama sekali berbeda.
+
+## Gejolak di Desa Tepung Sari
+
+Jauh di pedalaman, tersembunyi di balik rangkaian pegunungan yang oleh pembuat peta tampaknya hanya digambar asal-asalan, terletak Desa Tepung Sari. Nama desa ini bukanlah kebetulan puitis; seluruh ekonominya, seluruh alasan keberadaannya, berputar di sekitar Pabrik Tapioka Raksasa milik Perusahaan Global AmidoCorp yang misterius. Pabrik itu menjulang di lembah seperti katedral industri yang didedikasikan untuk dewa pati singkong, cerobong asapnya kadang-kadang mengeluarkan kepulan uap beraroma samar-samar seperti boba yang terlalu matang.
+
+Belakangan ini, kehidupan di Tepung Sari menjadi... tidak stabil. Produksi pabrik, yang biasanya berjalan seiring jarum jam (meskipun tidak ada yang tahu jam siapa yang diikuti), mulai berfluktuasi secara liar. Suatu hari, truk-truk tangki raksasa mengalir keluar tanpa henti, membawa berton-ton tepung berkualitas premium, menyebabkan harga cireng di seluruh negeri anjlok ke tingkat yang mengkhawatirkan para pedagang kaki lima. Hari berikutnya, pabrik itu hening senyap, hanya mengeluarkan suara dengungan rendah yang aneh, seolah sedang merajuk.
+
+Fenomena paling aneh terjadi minggu lalu. Selama tiga hari berturut-turut, cerobong asap pabrik menyemburkan bukan uap, melainkan hujan halus tepung tapioka kering yang menyelimuti desa seperti salju tropis yang gatal. Anak-anak awalnya senang, mencoba membuat manusia salju dari tepung, yang tentu saja gagal total dan hanya menghasilkan gumpalan lengket yang menarik lalat seukuran kepalan tangan. Orang dewasa kurang terhibur, terutama ketika tepung itu menyumbat saluran air dan mengubah sungai setempat menjadi bubur sumsum raksasa.
+
+Kepala Desa, Pak RT (nama aslinya Rumput Tetangga, sebuah nama yang diberikan oleh orang tua yang jelas memiliki selera humor yang unik atau dendam pribadi), mencoba menghubungi manajemen AmidoCorp. Setelah berminggu-minggu menavigasi sistem respons suara otomatis yang tampaknya dirancang oleh filsuf eksistensialis yang sedang sedih, dia akhirnya berhasil berbicara dengan seseorang di departemen 'Keluhan Absurd dan Fenomena Atmosfer Tak Terduga'. Jawaban yang dia dapatkan adalah, "Fluktuasi produksi berada dalam parameter operasional yang diharapkan untuk *upgrade* 'Distribusi Kanji Kuantum' tingkat 7. Terima kasih telah menjadi pelanggan setia." Pak RT menutup telepon dengan perasaan lebih bingung daripada seekor lembu yang baru saja dijelaskan teori relativitas khusus menggunakan bahasa isyarat.
+
+## Koneksi yang Tidak Disengaja (Atau Mungkin Sangat Disengaja)
+
+Di sebuah laboratorium bawah tanah yang lembab di pinggiran kota metropolitan (lokasi persisnya dirahasiakan, sebagian besar karena pemiliknya lupa di mana dia meletakkan kuncinya), Profesor Alistair Grumblesnatch sedang menyesap teh chamomile sambil mengamati serangkaian monitor yang menampilkan grafik fluktuasi aneh dan sesekali, gambar kucing lucu.
+
+Profesor Grumblesnatch adalah tipe ilmuwan yang namanya terdengar seperti karakter dari novel anak-anak yang sedikit menyeramkan. Spesialisasinya adalah 'Fisika Terapan yang Mungkin Sebaiknya Tidak Diterapkan'. Beberapa tahun lalu, dalam upaya untuk membuktikan teorinya tentang 'Keterikatan Kuantum antara Niat Manusia dan Produk Pertanian Bertepung', dia melakukan eksperimen yang melibatkan akselerator partikel mini, sekarung singkong, dan salinan bajakan dari *Tapioca Tycoon Supreme* yang dia modifikasi sedikit. "Sedikit" dalam kosakata Profesor Grumblesnatch berarti "menghubungkan output *game* secara nirkabel ke sistem kontrol utama pabrik tapioka acak di belahan dunia lain melalui anomali ruang-waktu yang baru saya temukan".
+
+Dia berasumsi eksperimennya gagal total, karena akselerator partikelnya hanya menghasilkan bau ozon samar dan tagihan listrik yang mengerikan. Dia melupakan seluruh proyek itu, sampai dia secara tidak sengaja menemukan *game* yang dimodifikasinya menjadi populer gila-gilaan di kalangan orang-orang dengan terlalu banyak waktu luang, seperti Bambang Purnomo.
+
+Sebuah detail kecil yang mungkin terlewatkan oleh Bambang (karena tertulis dalam font Wingdings ukuran 2 di bagian bawah Syarat dan Ketentuan sepanjang 800 halaman) adalah klausa yang berbunyi: "Dengan memainkan *game* ini, Anda setuju bahwa progres Anda dapat, secara hipotetis dan kemungkinan besar tidak signifikan, memengaruhi dinamika pasar tapioka global dan/atau menyebabkan fenomena cuaca lokal berbasis pati." Ini adalah contoh klasik dari apa yang disebut Profesor Grumblesnatch sebagai 'Persetujuan yang Diinformasikan Secara Teknis Tapi Tidak Praktis'.
+
+## Ketika Klik Bertemu Realitas Lengket
+
+Kembali ke sofa Bambang. Dengan mata berbinar karena kurang tidur dan kafein dosis tinggi, dia baru saja menghabiskan seluruh tabungan virtualnya untuk membeli *upgrade* legendaris: 'Singularitas Tapioka'. Deskripsi *upgrade* itu menjanjikan "peningkatan produksi eksponensial yang melampaui hukum fisika dan akal sehat".
+
+Begitu Bambang mengetuk tombol 'Beli Sekarang!', layar ponselnya berkedip liar. Di Desa Tepung Sari, tanah mulai bergetar. Cerobong asap Pabrik Tapioka Raksasa mulai bersinar dengan cahaya ungu yang tidak menyenangkan. Pintu-pintu pabrik terbuka, bukan mengeluarkan truk, melainkan gelombang pasang tapioka cair panas yang mengalir ke lembah seperti lahar kanji.
+
+Di laboratoriumnya, Profesor Grumblesnatch tersedak tehnya ketika monitornya menunjukkan lonjakan energi yang tidak masuk akal. "Oh, sial," gumamnya. "Sepertinya seseorang baru saja memicu 'Peristiwa Kepunahan Kelas Kanji'."
+
+Bambang, sementara itu, hanya melihat skor produksinya di *game* melesat naik dengan angka nol yang begitu banyak hingga ponselnya mulai terasa panas di tangannya. "Yes! Peringkat satu dunia!" serunya pada cicak di dinding, satu-satunya saksi kemenangannya yang meragukan. Dia tidak menyadari bahwa 'peringkat satu dunia' kali ini memiliki arti yang jauh lebih literal.
+
+Nasib dunia, atau setidaknya nasib industri cireng, boba, dan kerupuk udang, kini bergantung pada jari telunjuk seorang pria yang motivasi terbesarnya adalah melihat angka virtual menjadi lebih besar. Sebuah pemikiran yang cukup untuk membuat siapa pun merasa sedikit... kenyal di dalam. Apakah Bambang akan menyadari kekuatannya? Akankah Profesor Grumblesnatch menemukan cara untuk memutuskan koneksi sebelum Bambang secara tidak sengaja mengubah lautan menjadi kolak biji salak raksasa? Dan yang terpenting, apakah masih ada diskon untuk 'Ketukan Otomatis Bertenaga Kucing Ngantuk'? Jawabannya, seperti tepung tapioka yang larut dalam air panas, mungkin rumit dan agak buram.
+
+---
+**Illustration:** "A disheveled middle-aged man, Bambang Purnomo, slouched on a worn-out sofa, manically tapping his smartphone displaying the 'Tapioca Tycoon Supreme' game with absurdly high scores. Outside his window, visible in the distance, a giant, industrial tapioca factory is erupting like a volcano, spewing a river of thick, white, gooey tapioca lava towards a terrified-looking village. The scene should be chaotic yet humorous, with a slightly surreal, cartoonish art style."

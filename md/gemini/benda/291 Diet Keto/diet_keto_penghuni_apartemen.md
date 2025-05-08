@@ -1,0 +1,68 @@
+# Balada Lemak Baik dan Alpukat Pencerahan
+
+Kisah ini bermula bukan dengan ledakan kosmik atau bisikan dewa-dewi, melainkan dengan pamflet lusuh berwarna hijau alpukat yang terselip di bawah pintu setiap unit Apartemen Menara Cemara Kipas. Pamflet itu menjanjikan bukan sekadar penurunan berat badan, tetapi sebuah "transformasi metabolik total" melalui metode revolusioner: Diet Keto Nusantara Ultra, sebuah adaptasi lokal yang—menurut klaimnya—menggunakan kearifan nenek moyang pemburu-pengumpul di zaman es mini terakhir yang secara anekdotal pernah melanda kepulauan ini. Tentu saja, tidak ada bukti arkeologis tentang zaman es mini tersebut, apalagi nenek moyang pemburu pengumpul pemakan lemak tinggi di Nusantara, tapi detail kecil seperti itu jarang menghalangi antusiasme kolektif penghuni apartemen.
+
+## ## Kedatangan Sang Rasul Lemak
+
+Penyebar ajaran ini adalah sosok misterius yang hanya dikenal sebagai Profesor Alpukado, seorang pria (atau mungkin wanita, suaranya di video tutorial terdengar seperti rekaman yang dipercepat dan diputar mundur secara bersamaan) yang selalu tampil dengan kacamata hitam seukuran piring makan dan jaket laboratorium berwarna mentega cair. Komunikasi utamanya adalah melalui seminar daring berbayar dan grup WhatsApp eksklusif "Pejuang Lemak Sejati Cemara Kipas".
+
+Penghuni pertama yang terhipnotis adalah Pak Bronto dari unit 7B. Seorang pensiunan auditor pajak yang menghabiskan masa purnabaktinya menghitung semut di balkon dan melatih burung kakatua kesayangannya, si Jambul, untuk menirukan bunyi mesin faksimile. Baginya, Diet Keto Nusantara Ultra adalah puncak dari keteraturan; tabel makronutrien, perhitungan rasio lemak-protein-karbohidrat, semuanya memuaskan jiwa auditornya yang merindukan angka dan kepastian. Ia segera mendeklarasikan unitnya sebagai "Zona Keto Murni" dan mengganti semua pot tanamannya dengan wadah berisi mentega yang dibentuk menyerupai bonsai.
+
+"Jambul," katanya pada burung kakatua suatu pagi sambil mengoleskan minyak kelapa murni ke bulu si burung (bagian dari protokol diet yang opsional, menurut Profesor Alpukado), "Ketosis adalah pencerahan. Karbohidrat itu ilusi, seperti potongan pajak yang tidak perlu." Jambul hanya memiringkan kepalanya, lalu mengeluarkan suara mirip modem dial-up yang sedang sekarat. Pak Bronto menganggapnya sebagai persetujuan filosofis.
+
+Lain lagi dengan Ibu Ratmi, pemilik warung kelontong semi-ilegal di lobi yang terkenal dengan gorengannya yang legendaris dan rumor bahwa ia bisa mengetahui gosip terbaru hanya dengan mencium aroma parfum penghuni di lift. Melihat peluang bisnis, ia dengan sigap mengubah sebagian rak dagangannya menjadi etalase "Keto-Friendly Nusantara". Ada keripik kulit ayam tanpa tepung, rendang yang dimasak dengan minyak samin impor dari negeri antah berantah, bahkan es lilin rasa kaldu tulang sapi. Namun, Ibu Ratmi punya rahasia kecil: sejumput tepung tapioka selalu ia selipkan dalam adonan keripik kulit ayamnya. "Hanya untuk tekstur," bisiknya pada toples acar bawang putihnya, "Lagipula, siapa yang bisa tahu bedanya?" Sedikit yang ia tahu, sejumput tapioka itu akan menjadi katalisator kejadian-kejadian aneh di kemudian hari.
+
+Sementara itu, di lantai 15, Mas Dodo, seorang pemuda yang bercita-cita menjadi *influencer* gaya hidup sehat namun lebih sering terlihat memesan piza ukuran keluarga, melihat Keto Nusantara Ultra sebagai jalan pintas menuju ketenaran digital. Ia memulai seri vlog "Dodo Menuju Badan Aduhai (Tanpa Nasi!)" di kanal YuTub-nya. Episode pertamanya menampilkan dirinya mencoba menelan satu sendok makan penuh minyak MCT sambil menahan mual, diselingi dengan grafik animasi mentah tentang mitokondria yang berpesta pora dengan keton. Videonya viral di kalangan penghuni apartemen, ditonton puluhan kali.
+
+## ## Perang Dingin Alpukat dan Efek Samping Tak Terduga
+
+Demam keto menyebar lebih cepat dari gosip terbaru Ibu Ratmi. Lift apartemen kini beraroma samar daging panggang dan minyak kelapa. Percakapan di taman bermain anak-anak (yang kini sepi karena anak-anak dilarang mendekati ayunan yang baru dicat dengan cat anti-karbohidrat oleh Pak Bronto) berpusat pada merek *sweetener* stevia terbaik dan metode paling efisien untuk membuat *bulletproof coffee* tanpa meledakkan blender.
+
+Puncak obsesi terjadi ketika Profesor Alpukado mengumumkan penemuan "Alpukat Biru Malam", varietas langka yang konon hanya tumbuh di lereng gunung berapi purba yang tertidur di bawah apartemen (lagi-lagi, sebuah klaim geografis yang meragukan). Alpukat ini, menurut sang profesor, memiliki rasio lemak omega-9 banding omega-3 yang sempurna untuk mencapai "ketosis nirwana". Seketika, perburuan dimulai.
+
+Pak Bronto menggunakan koneksi pensiunan pajaknya untuk melacak pemasok buah eksotis. Ibu Ratmi mencoba menanam biji alpukat biasa yang dicat biru di belakang warungnya. Mas Dodo melakukan *live streaming* 24 jam dari supermarket terdekat, berharap menjadi yang pertama melihat penampakan buah legendaris itu. Persaingan menjadi sengit, namun halus. Tidak ada konfrontasi langsung, hanya saling lempar pandangan curiga di lorong, atau "ketidaksengajaan" memborong semua stok krim kental di minimarket apartemen. Ini adalah Perang Dingin Alpukat.
+
+Sementara itu, efek samping diet mulai muncul dalam bentuk-bentuk yang tidak tercantum di pamflet Profesor Alpukado. Beberapa penghuni melaporkan mengalami mimpi yang sangat jelas tentang berdebat masalah filsafat dengan perabotan rumah tangga mereka. Yang lain mengeluh tentang "keto flu" yang aneh, gejalanya bukan pusing atau lemas, melainkan keinginan tak tertahankan untuk menyanyikan lagu-lagu keroncong dengan nada sumbang setiap kali melihat warna kuning. Ada juga laporan sporadis tentang benda-benda kecil yang melayang sesaat—kunci mobil, sendok teh, hamster peliharaan—meskipun ini biasanya dianggap sebagai halusinasi akibat kekurangan gula darah, atau mungkin efek tapioka rahasia Ibu Ratmi.
+
+Mas Dodo, tentu saja, mendokumentasikan semuanya dengan dramatis. "Pemirsa!" serunya di salah satu vlog, matanya berkaca-kaca (mungkin karena menahan lapar atau efek samping lain), "Semalam saya berdialog dengan teko listrik saya tentang makna kebebasan finansial! Keto ini benar-benar membuka cakra!" Di latar belakang videonya, tanpa sengaja terekam pot bonsai mentega Pak Bronto yang tampak berdenyut pelan.
+
+## ## Misteri Lantai Teratas dan Kompetisi Memasak yang Licin
+
+Di tengah hiruk-pikuk keto, ada satu sosok yang tetap menjadi misteri: Bu Laksmi di unit penthouse. Jarang terlihat, ia dikabarkan telah mencapai tingkat ketosis legendaris, hidup hanya dari embun pagi yang dikumpulkan dari daun talas dan sari pati durian fermentasi yang disuling di bawah sinar bulan purnama. Beberapa penghuni mengklaim pernah melihat cahaya hijau aneh dari jendelanya pada malam-malam tertentu. Mas Dodo mencoba beberapa kali mengintip dengan drone murahannya, namun drone itu selalu kembali dengan baterai habis dan rekaman yang hanya berisi gambar awan berbentuk seperti brokoli. Bu Laksmi menjadi semacam mitos, sosok suci keto yang tak terjangkau.
+
+Puncak kegilaan kolektif ini adalah diadakannya "Kompetisi Masak Keto Kreasi Nusantara" di aula serbaguna apartemen. Hadiah utamanya? Sebuah Alpukat Biru Malam asli, yang entah bagaimana berhasil didapatkan oleh manajemen apartemen (kemungkinan besar hasil barter dengan diskon iuran kebersihan).
+
+Kompetisi ini berubah menjadi ajang pamer ego dan interpretasi liar terhadap diet keto. Pak Bronto mempersembahkan "Sate Taichan Dekonstruksi dengan Saus Aioli Mentega Ayam Kampung". Bahan utamanya adalah potongan lemak ayam murni yang ditusuk dengan tusuk sate perak, disajikan di atas piring yang diolesi mentega cair, dengan saus aioli yang lebih banyak mentega daripada bawang putihnya. Juri kehormatan, si Jambul, hanya mematuk-matuk piring sebelum mengeluarkan suara mirip kertas macet di mesin fotokopi.
+
+Ibu Ratmi, dengan senyum penuh rahasia, menyajikan "Bakwan Sayur Keto Krispi Menggoda". Rahasianya? Tentu saja, sejumput tepung tapioka untuk kerenyahan ekstra. Saat para juri (terdiri dari satpam, petugas kebersihan, dan seorang kurir paket yang kebetulan lewat) mencicipinya, mereka semua melaporkan sensasi geli aneh di ujung jari kaki dan penglihatan mereka sejenak berubah menjadi pola polkadot.
+
+Mas Dodo, selalu ingin tampil beda, membuat "Smoothie Lemak Totalitas". Campuran alpukat, minyak kelapa, krim kental, sebutir telur mentah, dan sejumput garam Himalaya pink ("Untuk elektrolit, pemirsa!"). Penampilannya mirip adukan semen, dan baunya seperti kaus kaki basah yang dilupakan di bawah sofa. Ia meminumnya sendiri dalam satu tegukan di depan kamera, lalu wajahnya berubah pucat pasi dan ia segera berlari ke toilet sambil menggumamkan sesuatu tentang "keton yang memberontak".
+
+Di tengah kekacauan itu, tiba-tiba terdengar dentingan lembut dari arah panggung. Bu Laksmi muncul entah dari mana, anggun dalam balutan kaftan berwarna hijau lumut. Di tangannya ada sebuah piring kecil berisi satu benda: sepotong kecil durian matang sempurna.
+
+"Keseimbangan," bisiknya, suaranya lembut seperti gesekan daun bambu. "Bukan penolakan total. Sedikit manis alami dari bumi, untuk menyeimbangkan lautan lemak."
+
+Para penghuni terdiam. Apakah ini ajaran sesat? Pengkhianatan terhadap Profesor Alpukado? Atau... pencerahan sejati?
+
+Tepat saat itu, Alpukat Biru Malam yang dipajang sebagai hadiah utama mulai bersinar lembut. Sinarnya semakin terang, memandikan aula dengan cahaya biru yang menenangkan. Lalu, dengan dentuman kecil yang lebih mirip suara gabus sampanye dibuka daripada ledakan, alpukat itu pecah. Bukan meledak, tapi merekah seperti bunga, mengeluarkan aroma yang anehnya mirip melati segar dan roti panggang mentega.
+
+## ## Akibat yang Mengambang dan Kesimpulan Berlemak
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan logika non-keto. Seluruh penghuni di aula merasakan sensasi ringan yang aneh. Dimulai dari Pak Bronto, yang dasi kupu-kupunya mulai melayang beberapa senti di atas kerahnya, diikuti oleh Ibu Ratmi, yang toples acar bawang putihnya terangkat dari meja. Dalam beberapa detik, semua orang di ruangan itu—termasuk si Jambul, satpam, petugas kebersihan, kurir paket yang malang, dan Mas Dodo yang baru kembali dari toilet—melayang sekitar tiga puluh sentimeter dari lantai.
+
+Tidak ada kepanikan, hanya keheranan kolektif yang sunyi. Mereka mengambang dengan anggun, seperti balon helium yang kehilangan antusiasmenya. Pak Bronto mencoba mengayuh kakinya di udara, menghasilkan gerakan renang gaya dada yang sangat lambat. Ibu Ratmi secara naluriah mencoba merapikan dagangannya yang imajiner di udara. Mas Dodo, tentu saja, mengeluarkan ponselnya dan mulai *live streaming*, meskipun sinyalnya anehnya terganggu. Bu Laksmi tersenyum tipis, seolah ini adalah kejadian sore yang biasa.
+
+Fenomena mengambang massal ini berlangsung selama tepat lima menit, diukur dengan arloji digital satpam yang kebetulan tahan air dan tahan gaya gravitasi rendah sementara. Kemudian, sepelan mereka terangkat, semua orang kembali mendarat dengan lembut di lantai, diiringi bunyi 'pluk' kolektif yang lembut.
+
+Alpukat Biru Malam di panggung telah layu menjadi gumpalan lembek berwarna coklat kusam. Cahaya birunya padam. Aroma melati dan roti panggang menghilang, digantikan bau samar minyak kelapa tengik.
+
+Tidak ada yang tahu pasti apa penyebabnya. Apakah itu akumulasi keton di udara aula? Efek samping tak terduga dari tapioka rahasia Ibu Ratmi? Intervensi Bu Laksmi? Atau mungkin Alpukat Biru Malam itu sebenarnya bukan alpukat, melainkan semacam perangkat anti-gravitasi eksperimental yang salah alamat? Profesor Alpukado menghilang dari peredaran daring setelah kejadian itu, grup WhatsApp menjadi sunyi.
+
+Kehidupan di Apartemen Menara Cemara Kipas perlahan kembali normal, atau senormal mungkin di tempat seperti itu. Diet Keto Nusantara Ultra ditinggalkan secara bertahap, digantikan oleh tren baru: diet sup tulang kaldu semalaman yang dimasak dengan metode *sous-vide* menggunakan pemanas akuarium. Pak Bronto kembali menghitung semut, meskipun sekarang ia sesekali mencoba memberi mereka remah-remah keju cheddar. Si Jambul berhenti meniru suara mesin faksimile dan mulai bersiul nada-nada keroncong fals.
+
+Ibu Ratmi kembali menjual gorengan biasa, meskipun ia bersumpah keripik kulit ayamnya sekarang terasa sedikit... lebih ringan. Mas Dodo mengubah kanalnya menjadi ulasan ASMR membisikkan resep-resep non-keto. Bu Laksmi tetap misterius, meskipun sesekali terlihat di balkonnya, sedang berlatih tai chi dengan buah durian.
+
+Namun, sesuatu telah berubah. Setiap tanggal 15 sore, tepat pada jam kejadian di aula, beberapa penghuni melaporkan merasakan sensasi geli ringan di telapak kaki, seolah-olah lantai di bawah mereka sejenak kehilangan cengkeramannya pada gravitasi. Dan terkadang, jika angin bertiup dari arah yang benar, lorong apartemen masih beraroma samar seperti alpukat dan pencerahan metabolik yang nyaris tercapai. Alpukat Biru Malam itu, meskipun hanya mitos atau anomali, telah meninggalkan jejaknya—sebuah pengingat bahwa terkadang, jalan menuju kesehatan (atau sekadar sesuatu yang aneh) dilapisi dengan lemak baik dan sedikit ketidakjelasan ilmiah.
+
+---
+**Illustration:** "A brightly lit apartment multipurpose hall scene in Indonesia. Several residents (a stern older man in a batik shirt, a woman in a daster behind a food stall, a young man filming with his phone) are floating awkwardly about 30cm off the ground with surprised but calm expressions. In the center, on a stage, a mystical-looking blue avocado is glowing brightly and splitting open like a flower. A calm woman in a green kaftan stands nearby, smiling faintly. A cockatoo is also floating near the older man."

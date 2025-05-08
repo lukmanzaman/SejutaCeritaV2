@@ -1,0 +1,54 @@
+# Kiamat Kecil di Meja Teh Pukul Empat
+
+## Episode Satu: Flamingo Merah Jambu dan Kepanikan Birokrasi
+
+Barnaby Klump menjalani hidupnya dengan keyakinan teguh bahwa bencana terbesar yang mungkin menimpanya adalah salah menstaples formulir B-7g sebelum formulir C-12a. Dia adalah Roda Gigi Tingkat Tiga (Divisi Penomoran Sekunder) di Departemen Pengarsipan Benda-Benda Nyaris Tak Relevan, sebuah lembaga pemerintah yang keberadaannya hanya diketahui oleh petugas kebersihannya dan beberapa burung dara yang sangat gigih mencari tempat berteduh dari hujan asam metaforis birokrasi.
+
+Di kubikelnya yang berwarna krem-pucat-hampir-putih, tergantung sebuah bros flamingo plastik berwarna merah jambu menyala. Bros itu adalah warisan dari Bibi Mildred, seorang wanita yang percaya bahwa flamingo bukan sekadar unggas berkaki panjang, melainkan navigator kosmik yang berkomunikasi melalui kedipan mata dan pola makan alga. Barnaby menyimpannya bukan karena sentimen, tetapi karena lubang paku di dinding kubikelnya tampak lebih menyedihkan tanpa sesuatu yang menutupinya. Bros itu, harus diakui, adalah puncak dari keimitasi-an; plastiknya begitu murah sehingga tampak meminta maaf atas keberadaannya.
+
+Pagi itu berjalan seperti biasa—yaitu, dengan kecepatan glasial dan tingkat kegembiraan setara menonton cat mengering di iklim lembap. Tiba-tiba, tabung pneumatik di mejanya mendesis seperti ular kobra yang kesal karena dibangunkan dari tidur siangnya. Sebuah kapsul meluncur keluar, membawa memo dari atasannya, Agnes Periwinkle, Kepala Sub-Seksi Prosedur Pra-Persetujuan. Memo itu, ditulis dengan tinta ungu yang mengintimidasi dan tulisan tangan yang kaku seolah-olah diukir di atas batu, berbunyi: "Klump. Rapat Darurat. Sub-Komite Keputusan Akhir Mutlak Mengenai Suhu Minuman Panas. SEKARANG. Ruang Konferensi Gamma. Keterlambatan akan dicatat dalam tiga salinan."
+
+"Sekarang" dalam bahasa birokrasi Agnes biasanya berarti "kemarin sore", yang memicu gelombang panik tingkat rendah dalam diri Barnaby. Ruang Konferensi Gamma berada di ujung lain gedung—perjalanan yang biasanya memerlukan perencanaan rute, bekal ringan, dan mungkin doa singkat. Ia melompat dari kursinya dengan kecepatan yang mengejutkan sistem kerangkanya sendiri, menyenggol papan pengumumannya. Bros flamingo itu terlepas, melakukan jungkir balik akrobatik singkat di udara, dan mendarat dengan sempurna di kerah kemejanya yang sedikit lecek, menancapkan dirinya seperti parasit berwarna cerah. Barnaby, dalam kepanikannya, sama sekali tidak menyadarinya.
+
+## Episode Dua: Penguntit Bertopi Fedora dan Filsuf Unggas Plastik
+
+Berlari menyusuri koridor yang diterangi lampu neon berdengung, Barnaby merasa seperti hamster dalam roda yang sedikit rusak. Di lobi utama yang luas dan kosong (efisiensi!), dua sosok bayangan melepaskan diri dari balik pilar marmer palsu. Mereka adalah "Fingers" Malone dan "Thumbs" O'Malley, duo kriminal kelas teri yang spesialisasinya adalah mencuri keset selamat datang dan salah menginterpretasikan percakapan orang. Pagi itu, mereka tidak sengaja mendengar Agnes Periwinkle bergumam di telepon tentang "permata merah jambu yang sangat penting" dan "operasi mendadak Klump". Tentu saja, Agnes sedang merujuk pada stapler barunya yang berwarna pink dan operasi pengangkatan kutil Klump minggu lalu, tetapi bagi Fingers dan Thumbs, ini jelas kode untuk perampokan berlian besar-besaran.
+
+Melihat Barnaby berlari dengan ekspresi teror murni dan sesuatu yang berkilauan (yah, semacam berkilauan) di dadanya, mereka yakin telah menemukan targetnya. "Itu dia, Thumbs! Si kurir!" desis Fingers, menarik topinya lebih rendah. "Lihat benda itu! Pasti 'Flamingo Fajar Merah Jambu' yang legendaris!" Thumbs, yang imajinasinya hanya seluas kotak korek api, mengangguk dengan sungguh-sungguh. "Besar juga ya, Bos. Kukira berlian lebih kecil." Mereka mulai membuntuti Barnaby dengan gaya yang mereka yakini diam-diam, tetapi lebih mirip dua lemari es yang mencoba menari balet.
+
+Merasa diikuti oleh sesuatu yang besar dan kikuk, Barnaby memutuskan untuk mengambil jalan pintas melalui kedai kopi "Kafein Akut". Di sana, duduk di sudut sambil menyeruput espresso keempatnya sebelum jam sembilan pagi, adalah Profesor Quentin Quibble. Profesor Quibble adalah akademisi terhormat di bidang yang ia ciptakan sendiri: Arkeologi Ornamen Taman Pra-Sejarah. Tesis doktoralnya berpendapat bahwa manusia gua sebenarnya berkomunikasi melalui gnome taman, sebuah teori yang membuatnya sedikit tidak populer di konferensi antropologi.
+
+Mata Profesor Quibble, yang diperbesar oleh kacamata setebal dasar botol soda, tertuju pada bros flamingo Barnaby. Dia tersedak kopinya. "Astaga!" serunya, melompat dan mendekati Barnaby. "Spesimen yang luar biasa! Jelas artefak dari periode Flamingo Atlantis Pertengahan! Perhatikan kelengkungan leher plastiknya—tipikal pengerjaan era sebelum Bencana Besar! Apakah Anda tahu bahwa flamingo plastik ini sebenarnya adalah alat navigasi spiritual?"
+
+Barnaby, yang kini dihadapkan pada pilihan antara diikuti oleh dua pria mencurigakan atau mendengarkan ceramah tentang unggas plastik mistis, memilih opsi ketiga: melarikan diri secepat mungkin kembali ke jalan, meninggalkan Profesor Quibble yang bergumam tentang medan energi ley dan cetakan injeksi.
+
+## Episode Tiga: Serangan Udara Berbulu dan Keputusan Teh yang Kritis
+
+Jalan pintas berikutnya adalah melalui taman kota, sebuah ide yang tampak bagus sampai Barnaby menyadari bahwa taman itu adalah markas besar sindikat merpati paling agresif di belahan bumi utara. Bros flamingo plastik murahan itu, di bawah sinar matahari pagi yang anehnya cerah, memantulkan cahaya dengan cara yang tampaknya sangat menarik bagi burung-burung itu. Mungkin warnanya mengingatkan mereka pada jenis beri langka yang hanya tumbuh di atap gedung Departemen Pengarsipan, atau mungkin mereka hanya bosan.
+
+Dalam sekejap, Barnaby dikepung. Sekawanan merpati menukik ke arahnya, mata manik-manik mereka tertuju pada flamingo di dadanya. Mereka tidak menyerang dengan niat jahat, lebih seperti ingin tahu yang berlebihan dan kurangnya pemahaman tentang ruang pribadi. Barnaby menepis-nepis, berputar-putar, dan mengeluarkan suara-suara aneh yang tidak akan membuatnya bangga jika direkam. Fingers dan Thumbs, yang mengamati dari balik semak mawar berduri (dan sekarang tertutup duri), salah mengartikan ini sebagai manuver mengelak agen rahasia yang canggih. "Dia menggunakan perisai burung!" bisik Thumbs kagum.
+
+Akhirnya, Barnaby berhasil lolos dari kepungan berbulu, meninggalkan beberapa helai bulu merpati menempel di rambutnya yang kini acak-acakan. Dia tiba di depan Ruang Konferensi Gamma lima belas menit terlambat, terengah-engah, berkeringat, dan tampak seperti baru saja bergulat dengan seekor unggas besar.
+
+Di dalam, suasana tegang. Agnes Periwinkle duduk di ujung meja panjang, tatapannya sedingin es Arktik. Di sekeliling meja duduk anggota Sub-Komite lainnya, wajah mereka menunjukkan tingkat kebosanan yang hanya bisa dicapai melalui bertahun-tahun rapat birokrasi. "Klump," kata Agnes, suaranya setajam pecahan kaca. "Anda terlambat. Kita sedang membahas poin krusial 7b: penentuan suhu optimal untuk penyeduhan teh Earl Grey di dispenser lantai tiga."
+
+Perdebatan berkecamuk. Haruskah 85 derajat Celsius untuk menjaga aroma bergamot? Atau 86 derajat untuk ekstraksi tanin yang lebih kuat? Argumen-argumen dilemparkan bolak-balik dengan semangat yang biasanya diperuntukkan bagi negosiasi perdamaian dunia. Tiba-tiba, teko listrik antik di sudut ruangan—saksi bisu ribuan rapat tak berguna—mengeluarkan suara batuk tersedak, lalu menyemprotkan air hangat suam-suam kuku ke seluruh penjuru, mengenai dasi sutra Tuan Henderson dari Divisi Audit Internal.
+
+Agnes menjerit. "Tekonya! Teko warisan pendiri departemen! Hanya Pin Reset Resmi yang bisa memperbaikinya! Dan itu hilang sejak insiden yogurt tahun '98!"
+
+Saat itulah Barnaby, dalam upaya putus asa untuk merapikan penampilannya yang kacau, menyentuh bros flamingo di kerahnya. Benda itu terlepas lagi, jatuh ke meja dengan bunyi 'klik' plastik yang menyedihkan. Tapi bukan flamingo itu yang penting. Yang penting adalah *peniti* murahan di baliknya. Peniti itu terlepas dari plastiknya dan mendarat tepat di sebelah slot reset kecil di dasar teko yang sekarang terdiam. Ukurannya... sempurna.
+
+## Episode Empat: Pahlawan Tanpa Sengaja dan Pengarsipan Flamingo
+
+Dengan tangan gemetar, di bawah tatapan terpaku seluruh komite, Barnaby mengambil peniti kecil itu. Benda itu terasa ringan dan tidak penting, seperti seluruh karirnya. Dia memasukkannya ke dalam slot reset. Terdengar bunyi 'bip' kecil yang penuh harapan. Lampu indikator teko berkedip hijau. Keheningan menyelimuti ruangan.
+
+Perlahan, Agnes mendekati teko itu seolah-olah itu adalah bom yang belum meledak. Dia menekan tombol. Teko itu mendesis lembut, lalu mulai memanaskan air dengan efisiensi yang tenang. Ruangan itu meledak dalam gumaman lega yang tertahan.
+
+Barnaby Klump, Roda Gigi Tingkat Tiga, secara tidak sengaja telah menyelamatkan rapat—atau setidaknya, menyelamatkan pasokan teh sore itu. Agnes menatapnya, ekspresi bingung bercampur dengan keengganan birokratis untuk mengakui sesuatu yang positif. "Hmm, Klump," katanya. "Tindakan cepat. Peniti itu... berguna. Namun," tambahnya, melihat potongan flamingo plastik yang tergeletak di meja, "Anda telah merusak properti departemen potensial. Saya harus mengurangi biaya penggantian flamingo imajiner dari gaji Anda."
+
+Beberapa jam kemudian, Barnaby kembali ke kubikelnya. Dia dengan hati-hati memaku kembali flamingo plastik tanpa peniti itu ke papan pengumumannya. Di luar, sirene polisi terdengar samar—Fingers dan Thumbs rupanya ditangkap saat mencoba 'menginterogasi' patung gnome di taman sebelah, yakin itu adalah kontak Barnaby. Profesor Quibble mungkin sedang menulis makalah tentang 'Ritual Teko dalam Masyarakat Atlantis Modern'.
+
+Barnaby menghela napas, lalu mulai mengetik laporan insiden hari itu. Dia mengarsipkannya dengan cermat di bawah: "Insiden Teko & Temperatur", Sub-Folder: "Solusi Darurat Menggunakan Komponen Perhiasan Imitasi", Sub-Sub-Folder: "Flamingo, Aspek Peniti". Itu adalah hari yang aneh, bahkan menurut standar Departemen Pengarsipan Benda-Benda Nyaris Tak Relevan. Tapi setidaknya, formulir laporannya distaples dengan urutan yang benar.
+
+---
+**Illustration:** "A flustered, disheveled office worker in a slightly-too-small suit (Barnaby Klump) being mobbed by a comical swarm of overly curious pigeons pecking at a bright pink plastic flamingo brooch pinned crookedly to his lapel, all happening in a bland city park setting. In the background, two shady figures in ill-fitting trench coats and fedoras try ineptly to hide behind a ridiculously small sapling, looking utterly conspicuous."

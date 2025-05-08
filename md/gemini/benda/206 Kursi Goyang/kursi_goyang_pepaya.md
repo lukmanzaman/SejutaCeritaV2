@@ -1,0 +1,42 @@
+# Warisan Bergoyang Rasa Tropis
+
+## Tentang Surat Wasiat dan Perabotan Tak Terduga
+
+Barnaby Quill adalah tipe pria yang menganggap puncak kegembiraan hariannya adalah menemukan bahwa mesin fotokopi kantor masih memiliki kertas ukuran A4, bukan A5 yang menjengkelkan itu. Hidupnya berjalan di atas rel keteraturan yang membosankan, di mana satu-satunya guncangan adalah ketika seseorang mengganti merek teh celup di pantry tanpa pemberitahuan tertulis tiga rangkap. Jadi, bayangkan kebingungannya ketika sepucuk surat tebal berwarna krem, disegel dengan lilin yang tampak mencurigakan seperti permen karet bekas, tiba di mejanya yang penuh tumpukan formulir P-37B (Permohonan Peninjauan Kembali Prosedur Pengarsipan).
+
+Surat itu berasal dari firma hukum "Dewey, Cheatham & Howe & mitra bayangan mereka", memberitahukan bahwa Bibi buyutnya yang keseratus dua puluh tujuh dari pihak sepupu ibunya yang pernah sekali dilihatnya saat berusia tiga tahun (dan itupun hanya punggungnya saat sedang membetulkan antena TV), Mildred Periwinkle, telah mangkat dan mewariskan kepadanya satu barang spesifik: sebuah kursi goyang. Bukan rumah peristirahatan di Karibia, bukan saham perusahaan teknologi yang meroket, bukan koleksi perangko langka bergambar wombat bersepeda. Sebuah kursi goyang.
+
+Barnaby mendesah. Lagi-lagi urusan administrasi. Ia membayangkan formulir warisan yang harus diisi, kemungkinan adanya pajak perabotan bekas, dan kerumitan logistik pengiriman kursi reyot entah dari mana. Namun, beberapa minggu kemudian, kursi itu tiba, diantar oleh dua pria kekar yang tampak lebih cocok bergulat dengan beruang daripada menangani furnitur antik. Kursi itu... biasa saja. Terbuat dari kayu gelap yang tampak lelah, dengan ukiran samar-samar di sandarannya yang mungkin dulunya berbentuk buah nanas atau mungkin juga gurita kesepian. Barnaby menempatkannya di sudut apartemennya yang sempit, di antara rak buku berisi manual prosedur kantor dan pot tanaman plastik yang sudah lama menyerah pada kehidupan.
+
+## Fenomena Papaya dan Goyangan Misterius
+
+Keanehan dimulai sekitar seminggu kemudian. Barnaby, dalam upaya sporadis untuk hidup sehat (yang biasanya berlangsung selama 48 jam setiap tiga bulan), membeli sebuah pepaya di supermarket lokal. Itu adalah pepaya jenis California yang montok dan menjanjikan rasa manis tropis yang samar-samar. Setibanya di rumah, ia meletakkan pepaya itu di meja dapur sambil mencari pisau yang cukup tajam untuk menembus kulitnya yang keras kepala.
+
+Saat itulah ia mendengarnya. Bunyi *kriet... kriet...* pelan dari ruang tamu. Awalnya ia mengabaikannya, menganggapnya suara pipa air tua atau tetangga sebelah yang sedang berlatih tap dance. Tapi bunyi itu terus berlanjut, ritmis dan gigih. Penasaran, Barnaby mengintip ke ruang tamu. Kursi goyang warisan Bibi Mildred bergerak maju mundur dengan sendirinya, seolah sedang menikmati angin sepoi-sepoi imajiner. Aneh, pikir Barnaby, mungkin lantainya tidak rata. Ia kembali ke dapur.
+
+Namun, ketika ia mengangkat pepaya itu untuk dicuci, bunyi *kriet-kriet* itu berhenti seketika. Ia meletakkan pepayanya lagi. *Kriet... kriet...* kursi itu mulai bergoyang lagi. Barnaby mengangkat pepaya. Hening. Meletakkan pepaya. Bergoyang. Mengangkat pepaya. Hening. Ini lebih menarik daripada mengisi formulir P-37B.
+
+Selama beberapa hari berikutnya, Barnaby melakukan eksperimen secara sembunyi-sembunyi. Apel? Kursi itu diam. Pisang? Tidak ada reaksi. Sekotak sereal sarapan? Tetap tak bergerak. Tapi begitu pepaya (jenis apa pun, ternyata) berada dalam radius lima meter dari kursi itu, kursi goyang itu akan mulai bergerak dengan antusiasme seorang pensiunan yang baru menemukan hobi merajut. Semakin dekat pepayanya, semakin cepat goyangannya. Jika pepaya diletakkan tepat di pangkuan kursi (sesuatu yang Barnaby coba hanya sekali karena merasa konyol), kursi itu akan bergoyang begitu kencang hingga Barnaby khawatir kursi itu akan meluncur menembus dinding tipis apartemennya dan mendarat di pangkuan tetangganya yang pemarah.
+
+Barnaby, sebagai manusia yang logis dan terstruktur, mencoba mencari penjelasan rasional. Medan magnet pepaya? Getaran frekuensi rendah yang hanya bisa dideteksi oleh kayu tua? Atau mungkin Bibi Mildred adalah seorang penyihir buah tropis? Ia memutuskan untuk mengabaikannya. Mungkin kursi itu hanya sedikit eksentrik, seperti pemilik sebelumnya. Lagipula, ia punya laporan triwulanan yang harus diselesaikan.
+
+## Insiden Lemari Arsip dan Wahyu Kayu
+
+Hidup kembali normal, atau senormal mungkin ketika Anda memiliki perabotan rumah tangga dengan obsesi aneh pada buah Carica papaya. Barnaby belajar untuk menyimpan pepayanya di dalam lemari es terjauh dari ruang tamu. Kursi goyang itu kembali menjadi perabotan statis yang mengumpulkan debu di sudut ruangan.
+
+Hingga suatu Selasa sore yang kelabu. Barnaby sedang lembur, mencoba memahami instruksi pemasangan rak arsip baru yang tampaknya ditulis dalam bahasa Swahili kuno oleh seseorang yang jelas membenci umat manusia. Rak arsip baja raksasa itu berdiri goyah di dekat mejanya, penuh dengan folder-folder bertuliskan "Sangat Penting Sekali (Jangan Dibuka)" dan "Lain-lain (Mungkin Penting, Mungkin Juga Tidak)".
+
+Tiba-tiba, terdengar bunyi *TWANG!* keras disusul suara logam mengerang. Salah satu baut penyangga rak arsip itu menyerah pada tekanan gravitasi dan hukum fisika yang tak terhindarkan. Rak raksasa itu mulai miring perlahan, mengancam menumpahkan isinya – beserta beberapa ratus kilogram baja padat – tepat ke arah Barnaby yang sedang terpaku, memegang instruksi manual seolah itu bisa menjadi perisai.
+
+Saat itulah keajaiban (atau keanehan) terjadi. Entah bagaimana, sebuah pepaya – pepaya sisa sarapan yang lupa ia masukkan ke lemari es kantor – terguling dari mejanya dan mendarat tepat di depan kursi goyang yang entah bagaimana sudah ada di kantornya. Kursi itu, yang sebelumnya diam membisu, tiba-tiba menjadi hidup. Dengan kecepatan mengejutkan, kursi itu meluncur maju, menabrak kaki Barnaby dengan cukup keras hingga ia terjengkang ke belakang, tepat saat rak arsip itu ambruk dengan suara memekakkan telinga di tempat ia berdiri sepersekian detik sebelumnya.
+
+Barnaby terbaring di lantai, dikelilingi awan debu dan formulir P-37B yang beterbangan, menatap kursi goyang yang kini bergoyang pelan di samping pepaya yang sedikit penyok. Ada sesuatu yang terlepas dari bagian bawah kursi saat benturan tadi. Sebuah panel kayu kecil yang longgar.
+
+Dengan tangan gemetar, Barnaby menyingkirkan pepaya itu (kursi itu berhenti bergoyang seketika) dan membuka panel kayu tersebut. Di dalamnya, tersembunyi dalam rongga kecil, terdapat sebuah buku catatan kecil bersampul kulit dan... sebuah benda pipih berwarna oranye kusam yang dulunya mungkin adalah pepaya, kini terawetkan seperti mumi buah.
+
+Buku catatan itu berisi tulisan tangan Bibi Mildred yang meliuk-liuk. Isinya bukanlah resep rahasia atau peta harta karun, melainkan sejarah panjang keluarga Periwinkle dan obsesi turun-temurun mereka pada pepaya. Rupanya, seorang leluhur pelaut mereka pernah terdampar di pulau terpencil dan selamat hanya dengan memakan pepaya yang tumbuh melimpah. Sejak saat itu, keluarga Periwinkle percaya bahwa pepaya adalah jimat keberuntungan mereka, dan kursi goyang ini – yang dibuat dari kayu pohon pepaya keramat (jangan tanya bagaimana pohon pepaya bisa jadi kursi goyang, catatannya tidak merinci) – dirancang khusus untuk "meresonansi" dengan energi pelindung buah tersebut. Goyangan itu adalah semacam sistem peringatan dini berbasis buah. Pepaya yang diawetkan itu adalah "baterai" aslinya.
+
+Barnaby menutup buku catatan itu. Jadi, hidupnya baru saja diselamatkan oleh kursi goyang penggemar pepaya warisan Bibi buyut penyihir buah tropisnya. Rasanya ini jauh lebih rumit daripada formulir P-37B. Ia memandang pepaya penyok di lantai, lalu ke kursi goyang yang kini diam menunggu. Mungkin hidup tidak harus selalu berjalan di atas rel keteraturan. Mungkin sedikit goyangan rasa tropis sesekali tidak ada salahnya. Setidaknya, ini akan menjadi cerita yang menarik saat mengisi laporan insiden kecelakaan kerja.
+
+---
+**Illustration:** "A man in a drab office suit lying dazed on the floor amidst scattered papers, looking up in bewildered awe at an antique wooden rocking chair that has just pushed him out of the way of a toppling giant metal filing cabinet. A slightly squashed papaya rests innocently beside the rocking chair. The scene should be chaotic yet oddly calm, highlighting the absurdity."

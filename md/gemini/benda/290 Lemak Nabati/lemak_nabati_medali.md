@@ -1,0 +1,70 @@
+# Medali Margarin Pak Marjuki
+
+## Pagi yang Licin dan Sebuah Penghargaan Tak Terduga
+
+Pak Marjuki mengawali harinya seperti biasa: dengan secangkir kopi yang terlalu pahit dan tatapan kosong ke arah dinding dapur berwarna krem yang, entah bagaimana, selalu tampak sedikit miring ke kiri. Kehidupan Pak Marjuki, seorang pegawai rendahan di Departemen Klasifikasi Margarin dan Produk Serupa (DKMPS), adalah sebuah simfoni monoton yang sesekali diselingi oleh bunyi *klik* stapler atau dengungan mesin fotokopi yang sekarat. Dunia Pak Marjuki adalah dunia formulir, persentase lemak, dan pertanyaan abadi mengenai apakah *spreadable butter* secara teknis masih bisa dianggap sebagai margarin jika kandungan lemak susunya melebihi 17,3%.
+
+Namun, pagi itu berbeda. Di atas meja kerjanya yang penuh tumpukan formulir F-78/b (Permohonan Uji Kelayakan Lemak Nabati Non-Hidrogenasi), tergeletak sebuah kotak beludru berwarna biru tua. Ini aneh. Kotak beludru biasanya hanya muncul saat ada pemotongan anggaran atau kunjungan mendadak dari auditor yang tampak terlalu bersemangat karena menemukan ketidaksesuaian dalam penggunaan klip kertas.
+
+Dengan keraguan seorang pria yang pernah secara tidak sengaja mengirim memo tentang kualitas mentega ke departemen pengendalian hama, Pak Marjuki membuka kotak itu. Di dalamnya, berkilauan sebuah medali emas. Bukan sembarang medali, tapi medali dengan ukiran rumit bergambar setangkai kelapa sawit yang sedang berjabat tangan dengan sebatang jagung, di bawah tulisan megah: "Pahlawan Lemak Nabati Tak Jenuh Ganda Nasional".
+
+"Oh, bagus," gumam Pak Marjuki pada dirinya sendiri, sebuah frase yang biasa ia gunakan saat menemukan formulirnya ditolak karena salah mengisi kolom tanggal lahir (lagi). "Sekarang apa lagi?" Ia sama sekali tidak ingat pernah melakukan aksi kepahlawanan apa pun terkait lemak nabati, tak jenuh ganda maupun tunggal. Prestasi terbesarnya di DKMPS mungkin adalah berhasil tidak menumpahkan kopi ke keyboard selama tiga minggu berturut-turut, sebuah rekor yang dirayakan dengan anggukan kepala singkat dari atasannya.
+
+## Misteri di Balik Kilauan Emas (dan Sedikit Bau Margarin)
+
+Berita tentang medali Pak Marjuki menyebar lebih cepat daripada gosip tentang hubungan terlarang antara kepala departemen dan mesin pembuat kopi otomatis yang konon bisa meracik espresso dengan tingkat kafein ilegal. Rekan-rekannya mengerumuninya, sebagian dengan tatapan kagum yang biasanya hanya ditujukan pada dispenser air baru, sebagian lagi dengan tatapan "kenapa-dia-bukan-saya" yang sangat kentara dan sedikit asam.
+
+"Selamat, Juki!" seru Bu Endang dari bagian Pengujian Titik Leleh, sambil menepuk punggung Pak Marjuki begitu keras hingga formulir F-78/b berhamburan seperti konfeti di pesta perpisahan yang canggung. "Kau pantas mendapatkannya! Aku selalu tahu ada sesuatu yang istimewa dengan caramu mengklasifikasikan margarin rendah garam! Ada... *jiwanya*!"
+
+Pak Marjuki hanya bisa tersenyum canggung, senyum yang sama yang ia pasang ketika harus menjelaskan mengapa data analisis kandungan air dalam sampel margarin terbaru menunjukkan angka negatif. Ia mencoba mengingat-ingat, apakah ia pernah melakukan klasifikasi yang heroik? Mungkin saat ia berhasil membedakan antara margarin diet dan margarin *ultra*-diet hanya dengan mencium aromanya dari jarak tiga meter saat sedang flu berat? Rasanya tidak mungkin. Ingatannya tentang minggu lalu hanya samar-samar berisi tumpukan kertas dan mimpi buruk tentang jagung raksasa yang mengejarnya.
+
+Situasi menjadi semakin aneh ketika Pak Suryo, Kepala Sub-Bagian Verifikasi Keaslian Minyak Kanola (sebuah jabatan yang terdengar jauh lebih penting daripada tugas sebenarnya, yaitu memastikan tidak ada yang mencampur minyak kanola dengan minyak rem), mendekat dengan tatapan penuh selidik. "Marjuki," desisnya, matanya menyipit seperti sedang mencoba membaca tanggal kedaluwarsa di botol minyak jelantah dari balik kacamata tebalnya. "Medali itu... apakah terasa sedikit... *berminyak*?"
+
+Pak Marjuki mengangkat medalinya, menimangnya di tangan. Memang benar, ada lapisan tipis, hampir tak terlihat, yang terasa sedikit licin di permukaannya, seperti film tipis yang ditinggalkan oleh sidik jari setelah makan gorengan. Baunya samar-samar mengingatkannya pada roti tawar yang baru diolesi margarin merek "Cap Jempol Kaki", produk andalan DKMPS yang terkenal karena rasanya yang... konsisten. Ini detail kecil yang aneh, tapi Pak Marjuki, yang otaknya sudah penuh dengan kode formulir dan persentase lemak trans yang membingungkan, mengabaikannya begitu saja. Mungkin hanya sisa minyak dari jari Pak Suryo yang tadi pagi sarapan bakwan udang tiga biji. Detail sepele, pikirnya. Seperti pentingnya membedakan warna beige dari warna écru dalam standar pelaporan visual margarin.
+
+## Kompetisi Absurd dan Sabotase Lemak
+
+Ternyata, medali itu bukan sekadar penghargaan. Itu adalah tiket emas Pak Marjuki (meski secara teknis terbuat dari emas sungguhan, setidaknya begitulah kelihatannya) untuk mengikuti Lomba Inovasi Lemak Nabati Antar-Departemen Tahunan ke-73. Sebuah acara prestisius yang, menurut rumor yang beredar di dekat mesin fotokopi, hadiah utamanya adalah pasokan margarin gratis seumur hidup, sebuah stapler baru yang tidak macet setiap tiga kali pakai, dan hak eksklusif untuk menggunakan kamar mandi eksekutif selama seminggu.
+
+Pak Marjuki, yang puncak ambisinya adalah bisa pulang tepat waktu dan menonton ulang serial detektif tahun 80-an sambil makan keripik singkong, jelas tidak tertarik. Tapi Pak Suryo, yang ternyata adalah rival bebuyutannya dalam hal promosi jabatan (meskipun jabatan yang diperebutkan hanyalah "Koordinator Senior Penataan Arsip Lemak Berdasarkan Abjad"), bersikeras bahwa Pak Marjuki harus ikut, dengan antusiasme yang mencurigakan.
+
+"Ini kesempatanmu, Juki!" kata Pak Suryo dengan senyum yang terlalu lebar, memperlihatkan sisa remah biskuit keju di sela-sela giginya. "Tunjukkan pada dunia... eh, maksudku, pada departemen lain... kehebatanmu dalam... yah, apa pun yang membuatmu dapat medali itu. Mungkin caramu menatap formulir dengan intens?"
+
+Lomba itu sendiri adalah sebuah parade keabsurdan yang hanya bisa dibayangkan oleh birokrat yang terlalu banyak mengonsumsi lemak jenuh. Ada kategori "Seni Ukir Margarin Abstrak Bertema Kesepian Perkotaan", "Balap Mengoles Roti Tawar Estafet dengan Mata Tertutup", dan puncaknya, "Debat Sengit: Minyak Kelapa Sawit vs Minyak Kedelai - Mana yang Lebih Mewakili Dualisme Kehidupan Modern?". Pak Marjuki, berbekal medalinya yang misterius dan nihilnya prestasi nyata, secara otomatis dimasukkan ke kategori paling bergengsi: "Presentasi Inovasi Lemak Nabati Revolusioner yang Akan Mengubah Paradigma Sarapan Pagi". Masalahnya, inovasi terjauh Pak Marjuki adalah mencampur margarin dengan sedikit kecap manis saat kehabisan selai kacang.
+
+Di sinilah sabotase dimulai, dengan tingkat kecanggihan yang setara dengan prank anak SD. Bahan presentasi Pak Marjuki yang berisi grafik kandungan omega-3 (yang ia salin dari Wikipedia) tiba-tiba hilang, digantikan setumpuk brosur liburan ke pemandian air panas Ciater. Sampel margarin eksperimentalnya (yang sebenarnya hanya margarin biasa dari kantin yang ia beri label "Eksperimental X-7: Jangan Dimakan!") mendadak berubah warna menjadi hijau neon yang mencolok mata. Dan yang paling parah, seseorang mengganti *file* presentasinya di komputer podium dengan serangkaian foto kucing yang mengenakan kostum bajak laut, lengkap dengan penutup mata dan topi tengkorak. Kecurigaan langsung tertuju pada Pak Suryo, yang terlihat bersiul-siul lagu dangdut dengan nada sumbang sambil memoles medali perunggunya dari lomba tahun lalu (Kategori: "Memisahkan Kuning Telur dari Putihnya Menggunakan Botol Plastik Bekas Sambil Menyeimbangkan Buku Telepon di Kepala").
+
+## Kebenaran yang Meleleh
+
+Hari H lomba tiba. Aula serbaguna DKMPS, yang biasanya digunakan untuk senam pagi bersama atau rapat evaluasi kinerja yang membosankan, dipenuhi pegawai yang tampak antusias (atau hanya senang karena bisa bolos kerja selama beberapa jam). Udara dipenuhi aroma persaingan yang tipis dan, tentu saja, berbagai jenis lemak nabati yang menusuk hidung. Pak Marjuki, dengan slide presentasi berisi kucing bajak laut dan tanpa inovasi apa pun selain kemampuan bertahan hidup di lingkungan birokrasi, merasa pasrah seperti sepotong roti tawar yang menunggu diolesi.
+
+Saat gilirannya tiba, ia berjalan ke podium dengan langkah gontai seorang martir. Lampu sorot yang entah kenapa terasa sepanas inti matahari menerpa wajahnya, dan juga medalinya yang tergantung di leher seperti pemberat jangkar. Tiba-tiba, sesuatu yang aneh terjadi, lebih aneh dari instruksi pengisian formulir F-79/c (Lampiran Revisi F-78/b). Medali itu mulai... berkeringat? Lapisan licin yang ia rasakan sebelumnya tampak semakin jelas, berkilau basah di bawah sorotan lampu, bahkan membentuk tetesan kecil yang enggan jatuh. Dan bau margarin "Cap Jempol Kaki" kini begitu kuat hingga mengalahkan aroma parfum Bu Endang yang biasanya bisa melumpuhkan serangga kecil dari jarak lima meter.
+
+Para penonton berbisik-bisik, suara mereka seperti dengungan lebah yang kebingungan. Pak Suryo menyeringai penuh kemenangan, seolah baru saja memenangkan lotre margarin. Pak Marjuki, dalam kepanikannya yang dingin dan lengket, mencoba menyeka medali itu dengan ujung lengan bajunya yang agak lusuh. Dan saat itulah kebenaran yang licin dan berminyak terungkap dengan cara yang paling memalukan.
+
+Di bawah lapisan emas tipis yang mulai meleleh dan menetes ke lantai panggung seperti adegan film horor anggaran rendah, tampaklah inti medali yang sebenarnya: sebuah bongkahan padat berwarna kuning pucat yang familier. Itu bukan emas murni. Itu adalah... margarin. Margarin "Cap Jempol Kaki" yang mungkin sudah mendekati tanggal kedaluwarsa, dibekukan dan dilapisi cat emas tipis yang tidak tahan panas.
+
+Keheningan total melanda aula, hanya diselingi bunyi *plop... plop...* halus dari tetesan margarin emas ke lantai linoleum yang kusam.
+
+"Jadi..." suara Pak Marjuki bergetar, bukan karena takut, tapi karena absurditas kosmik dari situasi tersebut. "Medali 'Pahlawan Lemak Nabati Tak Jenuh Ganda Nasional' yang agung ini... terbuat dari... margarin?" Pertanyaan itu menggantung di udara yang berat oleh aroma lemak.
+
+Tiba-tiba, dari barisan belakang, seorang petugas kebersihan tua yang selalu tampak membawa kemoceng seolah itu adalah perpanjangan tangannya, Pak Kasmun, maju ke depan. Wajahnya penuh penyesalan seperti orang yang baru saja salah membuang dokumen penting. "Maaf, Pak Marjuki," katanya lirih, suaranya nyaris tak terdengar di tengah keheningan. "Itu sebenarnya medali replika untuk pajangan di lobi utama. Saya tidak sengaja menukarnya dengan medali asli Bapak kemarin pagi waktu sedang membersihkan meja Bapak... Replika itu jatuh ke tempat sampah, saya ambil lagi, eh malah tertukar."
+
+Pak Kasmun kemudian mengeluarkan medali emas asli dari saku celana kerjanya yang penuh noda. Medali itu jauh lebih kecil, tidak terlalu berkilau menyilaukan, dan yang terpenting, tidak berbau seperti sarapan pagi yang terlupakan.
+
+"Lalu... siapa yang melakukan sabotase foto kucing itu?" tanya Pak Marjuki, menatap tajam ke arah Pak Suryo, berharap menemukan kilatan rasa bersalah di balik kacamatanya.
+
+"Oh, itu," kata Pak Kasmun sambil menggaruk kepalanya yang tidak gatal dengan ujung kemoceng. "Itu juga tidak sengaja saya, Pak. Waktu membersihkan komputer podium, saya tidak sengaja menekan tombol *paste* dari *clipboard* yang isinya gambar kucing kiriman cucu saya. Saya kira tidak akan tersimpan."
+
+## Kesimpulan yang Agak Lengket
+
+Pak Suryo tampak luar biasa kecewa karena ternyata dia bukan dalang kejahatan spektakuler yang melibatkan margarin dan kucing bajak laut. Bu Endang akhirnya benar-benar pingsan, mungkin karena kombinasi drama, bau margarin yang menyengat, dan kekecewaan karena tidak ada skandal besar yang bisa digosipkan. Pak Marjuki hanya bisa berdiri terpaku di podium, memegang medali emas asli yang terasa dingin dan solid di satu tangan, dan bongkahan margarin berlapis emas yang kini lebih mirip seni instalasi surealis yang gagal di tangan lainnya.
+
+Lomba dibatalkan karena "insiden kontaminasi margarin tak terduga pada properti penghargaan". Pak Marjuki tidak jadi mempresentasikan teori konspirasi kucing bajak laut di dunia lemak nabati. Ia juga tidak mendapat pasokan margarin gratis seumur hidup, yang setelah kejadian ini, mungkin adalah berkah tersembunyi bagi arteri koronernya.
+
+Apakah Pak Marjuki benar-benar pahlawan lemak nabati karena suatu alasan yang terlupakan? Tidak ada yang tahu pasti, dan sepertinya tidak ada yang cukup peduli untuk menyelidikinya lebih lanjut. Apakah medali margarin itu adalah sebuah karya seni avant-garde yang mengkritik obsesi masyarakat terhadap penghargaan, atau hanya hasil dari kesalahan produksi massal yang konyol di pabrik margarin? Pertanyaan itu mungkin akan menjadi legenda urban di DKMPS.
+
+Satu hal yang pasti, keesokan harinya, Pak Marjuki kembali ke mejanya, ke tumpukan formulir F-78/b yang tak berkesudahan, dan ke dinding krem yang entah kenapa tampak semakin miring. Namun, kini ada sesuatu yang berbeda. Di sudut mejanya, tergeletak bongkahan margarin berlapis emas yang sudah mengeras kembali, dibiarkan di sana sebagai pengingat abadi akan hari paling absurd dan lengket dalam karirnya di dunia per-margarin-an yang penuh misteri. Dan entah kenapa, kopi paginya terasa sedikit lebih tidak pahit hari itu. Atau mungkin itu hanya sisa rasa margarin Cap Jempol Kaki yang menempel di langit-langit mulutnya. Siapa yang bisa benar-benar yakin di dunia ini?
+
+---
+**Illustration:** "A bewildered, nerdy office worker in a cheap suit standing on a brightly lit stage under a spotlight, holding a dripping, melting gold medal made of yellow margarine in one hand and a tiny, real gold medal in the other. In the background, colleagues look shocked or faint, and an elderly janitor with a feather duster looks sheepishly guilty. Scattered on the floor are printouts of cats in pirate costumes. The scene is surreal, bureaucratic, and slightly greasy."

@@ -1,0 +1,48 @@
+# Perkara Ganjil Alat Tulis Barnaby
+
+## Tentang Kertas Karbon dan Keniscayaan Duplikasi yang Keliru
+
+Barnaby Klump adalah pria yang hidupnya dijalani dalam spektrum warna beige yang paling membosankan. Profesinya sebagai akuntan junior di firma hukum Grumbles, Grumbles & Snerd menempatkannya di puncak piramida kebosanan, sebuah posisi yang ia pertahankan dengan dedikasi yang nyaris heroik. Puncak kegembiraan dalam seminggu Barnaby adalah ketika mesin fotokopi di lantai tiga berfungsi tanpa perlu ditendang tiga kali atau ketika persediaan biskuit jahe di dapur belum habis sebelum jam makan siang.
+
+Namun, ada satu anomali dalam eksistensi monoton Barnaby: kotak pensilnya. Bukan sembarang kotak pensil plastik murahan yang dibagikan gratis saat seminar perpajakan. Ini adalah pusaka keluarga—atau setidaknya, itulah yang dikatakan pamannya yang eksentrik sebelum menghilang secara misterius saat mencoba membuktikan teori bahwa burung dara sebenarnya adalah mata-mata pemerintah yang menyamar. Kotak pensil itu terbuat dari logam kusam yang tak teridentifikasi, beratnya terasa ganjil, dan memiliki ukiran samar yang tampak seperti diagram sirkuit yang sangat rumit atau mungkin hanya coretan acak. Barnaby menyayanginya, bukan karena nilai sentimental, tetapi karena terasa solid dan bisa diandalkan, tidak seperti kebijakan dana pensiun perusahaannya.
+
+Suatu Selasa pagi yang kelabu, tragedi melanda departemen alat tulis Grumbles, Grumbles & Snerd. Persediaan kertas karbon—elemen krusial dalam ritual birokrasi kuno yang masih dipraktikkan firma itu—habis total. Kepanikan menyebar seperti wabah flu di musim dingin. Barnaby, yang memerlukan salinan formulir klaim biaya perjalanan untuk secangkir kopi yang dibelinya tiga minggu lalu (prosedur standar), terpaksa melakukan tindakan drastis: membeli kertas karbon sendiri.
+
+Ia menemukan sebuah toko alat tulis kecil yang terjepit di antara kedai kebab dan tempat reparasi sepatu bot, bernama "Keperluan Tulis Menulis Finnegan & Sons (Putranya Sudah Lama Pindah)". Toko itu berbau debu, keputusasaan, dan sedikit kapur barus. Di rak paling belakang, tertutup lapisan debu setebal buku telepon era 90-an, Barnaby menemukan sebungkus kertas karbon merek "Duplikat Sempurna™: Hasil Hampir Mirip Aslinya!" Harganya mencurigakan murah.
+
+## Ketika Penggandaan Berjalan Sedikit Menyimpang
+
+Kembali di kubikelnya yang berwarna beige, Barnaby meletakkan formulir klaimnya di atas kertas karbon baru itu. Ia mengambil pensil favoritnya—sebatang pensil HB tua dari kotak pensil pusakanya—dan mulai menyalin detail pengeluaran £1.50 untuk kopi. Ketika selesai, ia mengangkat kertas asli dan mendapati salinannya di bawah. Semuanya tampak normal, kecuali satu hal: tanda tangannya di salinan tertulis "Barnaby Klumpf", dan ada noda kopi samar di sudut kanan atas salinan, padahal kertas aslinya bersih sempurna. "Aneh," gumam Barnaby, "Mungkin aku lelah." Ia mengangkat bahu dan memasukkan formulir itu ke dalam sistem birokrasi internal.
+
+Beberapa hari kemudian, ia perlu menyalin memo internal tentang "Hari Wajib Bersenang-senang" tahunan perusahaan—sebuah acara yang ironisnya selalu diisi dengan ceramah panjang tentang efisiensi kerja dan permainan membangun menara dari sedotan yang membuat semua orang merasa lebih tertekan. Kali ini, ia lebih berhati-hati. Ia menggunakan pensil yang sama, kertas karbon "Duplikat Sempurna™" yang sama. Hasilnya? Salinan memo itu identik, kecuali tambahan satu paragraf di bagian akhir yang membahas "Manfaat Gerakan Tari Sufi Sinkronisasi dalam Meningkatkan Moral Tim Akuntansi".
+
+Barnaby mulai merasa ada yang tidak beres. Ini bukan sekadar kelelahan atau kebetulan. Ini adalah pola. Pola yang aneh dan sedikit mengganggu, seperti menemukan kaus kaki Anda di dalam kulkas.
+
+Rasa ingin tahu, dicampur dengan sedikit keputusasaan finansial menjelang akhir bulan, mendorongnya melakukan eksperimen. Ia mengeluarkan selembar uang £10 dari dompetnya, meletakkannya di atas kertas karbon, dan dengan hati-hati menjiplaknya menggunakan pensil dari kotak pensil keramatnya. Hasilnya adalah selembar uang £10 yang tampak sempurna. Sangat sempurna, bahkan. Kecuali, ketika disentuh, teksturnya terasa seperti roti panggang yang sedikit lembap, dan jika Anda mengendusnya cukup dekat, tercium aroma samar keputusasaan dan sabun cuci murahan. Ia memutuskan untuk tidak menggunakannya membeli makan siang.
+
+## Eskalasi Alat Tulis yang Tak Terkendali
+
+Situasi memburuk ketika Barnaby secara tidak sengaja meninggalkan kertas karbon itu di mejanya semalaman, tepat di bawah kotak pensil kesayangannya. Pagi berikutnya, ia menemukan *dua* kotak pensil di mejanya. Satu adalah miliknya yang asli, berat dan familier. Yang satu lagi adalah duplikat yang identik secara visual, tetapi terasa dingin saat disentuh dan mengeluarkan bunyi kerincingan samar ketika digoyangkan, seolah-olah isinya bukan pensil, melainkan gigi geraham peri.
+
+Brenda, rekan kerjanya di kubikel sebelah—seorang wanita yang berkomunikasi terutama melalui desahan pasif-agresif dan catatan tempel yang ditulis dengan huruf kapital semua—mulai memperhatikan keanehan ini. "BARNABY," bunyi salah satu catatan tempelnya, "APAKAH ANDA MENCOBA MEMULAI KOLEKSI KOTAK PENSIL IDENTIK? LIHAT PERATURAN KANTOR BAGIAN 7 SUB-BAGIAN C TENTANG DUPLIKASI PROPERTI PRIBADI."
+
+Barnaby, yang kini berada di ambang kepanikan ringan, mencoba bereksperimen lebih lanjut di bawah tatapan curiga Brenda. Ia mencoba menyalin stapler kantor. Hasilnya adalah stapler yang terlihat normal tetapi hanya bisa menstaples benda *secara terbalik*—ujung staplesnya malah mencuat ke atas. Ia mencoba menyalin mug favoritnya yang bertuliskan "Akuntan Melakukannya dengan Angka". Duplikatnya sempurna, kecuali fakta bahwa mug itu membocorkan teh *ke atas*, menentang hukum gravitasi dan kebersihan meja kerja.
+
+Puncaknya terjadi pada Jumat sore. Kotak pensil duplikat mulai bergetar hebat di mejanya. Brenda sedang menuju ke arahnya, membawa tumpukan formulir dan ekspresi wajah yang menunjukkan bahwa ia siap mengutip peraturan kantor sampai Barnaby menangis. Panik, Barnaby teringat sesuatu. Di dasar kotak kertas karbon "Duplikat Sempurna™", ada selembar kertas instruksi kecil yang terlipat dan lecek. Dengan tangan gemetar, ia meletakkan instruksi itu di atas lembar karbon terakhir yang tersisa dan mencoba menyalinnya dengan pensil keramatnya, berharap menemukan jawaban.
+
+Namun, sebelum ia menyalin instruksi, ia sempat menulis catatan cepat di buku notesnya menggunakan pensil yang sama: "Perlu lebih banyak penjepit kertas."
+
+Proses duplikasi menjadi kacau balau. Alih-alih menyalin instruksi, kertas karbon itu mulai bereaksi terhadap catatan terakhir Barnaby. Tiba-tiba, kantor itu mulai dibanjiri penjepit kertas. Ratusan, ribuan penjepit kertas bermunculan entah dari mana, memantul dari dinding, menumpuk di lantai. Tapi ini bukan penjepit kertas biasa. Beberapa berukuran raksasa, sebesar kepalan tangan. Beberapa sangat kecil, nyaris tak terlihat. Beberapa bengkok. Beberapa tampak terbuat dari keju cheddar.
+
+Dan kemudian, kotak pensil duplikat yang bergetar itu meledak terbuka. Isinya bukan pensil atau gigi peri. Isinya adalah lusinan makhluk kecil setinggi jari kelingking, seluruhnya terbuat dari grafit murni, yang melihat sekeliling dengan ekspresi kebingungan total sebelum mulai mencoba mengatur penjepit kertas keju berdasarkan ukuran.
+
+## Resolusi yang Kurang Memuaskan Namun Tak Terhindarkan
+
+Brenda tiba di tengah kekacauan itu. Ia melihat lautan penjepit kertas, gnome grafit yang sibuk, dan Barnaby yang meringkuk di bawah mejanya. Ia menghela napas panjang—desahan pamungkas yang mengandung kekecewaan seluruh alam semesta—lalu mengeluarkan buku panduan Kesehatan dan Keselamatan Kerja setebal batu bata. Ia membolak-balik halaman sampai menemukan bagian yang relevan: "Bab 14: Prosedur Standar untuk Manifestasi Alat Tulis Spontan dan/atau Entitas Berbasis Grafit."
+
+Barnaby, dalam momen kejernihan yang langka di tengah kegilaan, meraih kertas karbon terkutuk itu, kotak pensil asli, dan sisa-sisa kotak pensil duplikat. Ia berlari ke jendela, membukanya, dan melemparkan ketiga benda itu ke jalanan di bawah. Benda-benda itu mendarat di genangan air hujan dan langsung larut menjadi genangan tinta biru yang mendesis sebelum menghilang tanpa jejak.
+
+Kehidupan di Grumbles, Grumbles & Snerd perlahan kembali normal, atau setidaknya, kembali ke tingkat keanehan yang bisa diterima. Barnaby kembali menggunakan alat tulis standar kantor. Brenda mengajukan laporan tentang "gangguan kecil fungsi alat tulis" dan merekomendasikan pelatihan kesadaran penuh wajib bagi seluruh staf. Barnaby Klump tidak pernah lagi membeli alat tulis dari toko pojok yang berdebu, dan sesekali, ia masih menemukan penjepit kertas yang terbuat dari keju di saku jasnya, sebuah pengingat lembut akan hari ketika realitasnya sedikit terduplikasi secara keliru.
+
+---
+**Illustration:** "A chaotic office cubicle overflowing with paperclips of various absurd sizes and materials (some giant, some tiny, some made of cheese), while tiny graphite gnomes frantically try to sort them. In the center, a bewildered accountant (Barnaby Klump) hides under his desk. In the doorway stands a stern-looking woman (Brenda) unimpressed, holding a ridiculously thick employee handbook open to a page titled 'Spontaneous Stationary Manifestations'. The overall style is whimsical and slightly surreal."

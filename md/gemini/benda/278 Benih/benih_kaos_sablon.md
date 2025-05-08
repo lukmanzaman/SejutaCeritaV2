@@ -1,0 +1,46 @@
+# Pakaian Yang Tumbuh Bersama Anda
+
+## Sebuah Keputusan Finansial yang Meragukan
+
+Barnaby "Barney" Wibblesworth adalah seorang pria yang percaya pada efisiensi, terutama jika efisiensi itu datang dengan label diskon besar-besaran. Toko sablon miliknya, "Sablon Cepat Kilat Mantap Jaya Abadi"—nama yang dipilih karena terdengar sibuk dan penting, meskipun kenyataannya lebih sering sepi dan agak berantakan—baru saja mendapatkan pasokan tinta baru. Bukan sembarang tinta, melainkan "EcoHue Murah Meriah", sebuah merek yang ia temukan di sudut paling gelap dan paling tidak terverifikasi di internet. Harganya? Hampir gratis. Kualitasnya? Deskripsi produk menjanjikan "revolusioner" dan "berbasis bio", dua kata yang menurut Barney terdengar cukup mahal untuk diabaikan begitu saja.
+
+"Ini langkah cerdas, Barnaby," katanya pada pantulan dirinya di layar mesin sablon yang kotor. "Penghematan biaya produksi adalah kunci ekspansi global." Ekspansi global yang dimaksud mungkin hanya sebatas mampu membayar tagihan listrik bulan depan, tapi optimisme, seperti halnya tinta murah, adalah komoditas yang melimpah di Sablon Cepat Kilat Mantap Jaya Abadi.
+
+Hari itu, pelanggan pertamanya yang beruntung merasakan inovasi tinta EcoHue adalah Agnes Periwinkle. Agnes adalah tipe orang yang namanya terdengar seperti karakter dari buku anak-anak tentang peri kebun, dan penampilannya—lengkap dengan kacamata tebal dan semangat meluap-luap—tidak jauh berbeda. Ia datang untuk memesan selusin kaos untuk aksi damai "Selamatkan Kupu-Kupu Malam Perkotaan dari Polusi Cahaya". Desainnya menampilkan gambar kupu-kupu malam yang tampak murung di bawah lampu jalan. Barney, dengan senyum bangga seorang pionir, menyablon kaos-kaos itu menggunakan tinta EcoHue barunya. Sebuah perpaduan sempurna antara pesan ekologis dan material yang (diduga) ramah lingkungan. Apa yang bisa salah?
+
+## Ketika Busana Mulai Berfotosintesis
+
+Beberapa hari kemudian, Agnes kembali. Wajahnya menunjukkan perpaduan antara kebingungan dan sedikit rasa jijik. "Barney," katanya, sambil menunjuk gambar kupu-kupu malam di kaosnya. "Sepertinya... tumbuh lumut?"
+
+Memang benar. Di sekitar tepi gambar kupu-kupu yang murung itu, muncul bintik-bintik hijau samar, seperti debu beludru halus. Barney, seorang ahli dalam menangkis keluhan pelanggan dengan penjelasan yang sama sekali tidak masuk akal, segera menyalahkan deterjen baru, kualitas air kota, atau mungkin medan magnet bumi yang sedang tidak stabil. "Ini pasti reaksi alergi kain terhadap polusi udara, Agnes," katanya dengan yakin. "Atau mungkin kupu-kupunya sedang berkamuflase? Alamiah sekali!" Ia menawarkan Agnes diskon 10% untuk pesanan berikutnya, sebuah taktik yang biasanya berhasil membungkam ketidakpuasan.
+
+Namun, ini baru permulaan. Laporan-laporan aneh mulai berdatangan. Kaos pesanan grup musik punk lokal, "Hantaman Trotoar", yang disablon dengan gambar tengkorak menyeringai, dilaporkan mulai mengeluarkan lapisan lumut hijau neon yang berdenyut pelan mengikuti irama bass saat konser. Kaos reuni Keluarga Besar Atmosudirdjo, dengan gambar pohon silsilah keluarga, mulai ditumbuhi sulur-sulur kecil yang merambat dari cabang-cabang pohon di gambar, seolah mencoba menambahkan anggota keluarga baru secara organik.
+
+Barney mulai merasakan keringat dingin yang tidak ada hubungannya dengan suhu ruangan. Insting bisnisnya (yang biasanya salah) memberitahunya bahwa ini bukan sekadar masalah deterjen. Dia mencoba menghubungi penjual tinta EcoHue, hanya untuk menemukan bahwa situs web tempat dia membelinya kini menampilkan pesan "404: Halaman Tidak Ditemukan, Mungkin Sedang Dimakan Tanaman Merambat". Nomor teleponnya? Nada sibuk permanen yang terdengar mencurigakan, seolah operatornya sedang sibuk berfotosintesis.
+
+## Eskalasi Hortikultura Tekstil dan Kepanikan Birokrasi
+
+Situasi memburuk dengan kecepatan yang mengkhawatirkan. Tanaman di kaos-kaos itu tumbuh lebih besar, lebih berani. Akar-akar halus mulai menembus serat kain, mencari nutrisi dari sumber terdekat—tumpahan kopi, remah keripik kentang, atau, yang paling meresahkan, keringat pemakainya. Orang-orang yang mengenakan kaos dari Sablon Cepat Kilat Mantap Jaya Abadi mulai dijuluki "Manusia Pot Berjalan" atau "Avatar Kebun Raya".
+
+Fenomena ini tak luput dari perhatian media lokal. "Wabah Tanaman Tekstil Melanda Kota!" teriak sebuah judul berita utama, disertai foto seorang pria paruh baya yang tampak pasrah dengan tanaman tomat ceri kecil yang tumbuh subur dari logo klub memancing di dadanya.
+
+Kepanikan merayap hingga ke Balai Kota. Kepala Dinas Pertamanan, Tata Ruang, dan Hal-Hal Lain yang Membingungkan, Bapak Budi Prakoso, seorang pria yang komunikasinya terdiri dari 90% jargon birokrasi dan 10% kebingungan murni, terpaksa mengeluarkan pernyataan resmi. "Kami sedang mengamati dengan saksama," katanya dalam konferensi pers yang dihadiri lebih banyak wartawan daripada pohon di taman kota, "terkait manifestasi flora atipikal pada substrat sandang non-konvensional ini. Telah dibentuk Satuan Tugas Khusus Penanggulangan Anomali Hortikultura Tekstil Interdisipliner, atau SATGAS PAHTI, untuk mengkaji implikasi tata ruang dan potensi disrupsi ekosistem urban." Tidak ada yang mengerti apa maksudnya, termasuk mungkin Pak Budi sendiri.
+
+Di tengah kekacauan itu, Barney akhirnya menemukan petunjuk. Saat sedang panik membersihkan gudang tintanya (lebih tepatnya, memindahkan tumpukan kaleng dari satu sudut ke sudut lain), ia menyenggol salah satu kaleng EcoHue. Label luarnya yang cerah terkelupas sedikit, memperlihatkan label lain di bawahnya. Label kecil, putih, dengan huruf-huruf yang tampak diketik terburu-buru: **"PROYEK BIO-GARMEN V.0.2 - SPESIMEN UJI COBA LAB GENESIS GENETIKA - STATUS: AKTIF AGRESIF - JANGAN DIKENAKAN PADA ORGANISME BERBASIS KARBON."**
+
+Wah. Ternyata "EcoHue Murah Meriah" adalah produk bioteknologi eksperimental yang lepas kendali, kemungkinan besar dijual murah oleh seorang teknisi lab yang kesal karena bonus akhir tahunnya hanya berupa voucher makan siang. Benih mikro yang terkandung dalam tinta itu dirancang untuk membuat pakaian bisa terurai secara hayati dengan cepat saat dibuang. Sayangnya, 'cepat' dalam bahasa laboratorium ternyata berarti 'sekarang juga, langsung di badan pemakainya'.
+
+## Dari Bencana Menuju Tren Absurd
+
+Pengungkapan ini seharusnya menjadi akhir dari karir Barney. Namun, alam semesta, dalam kebijaksanaannya yang tak terduga dan sering kali ironis, punya rencana lain. Sementara SATGAS PAHTI masih sibuk merumuskan definisi operasional "substrat sandang non-konvensional", fenomena Kaos Bertumbuh ini meledak menjadi tren fashion global.
+
+Para influencer gaya hidup di seluruh dunia mulai memamerkan "Urban Jungle Wear" mereka. Tagar #KaosHidup dan #OOTDBerkebun menjadi viral. Majalah mode ternama memuji "simbiosis berani antara manusia dan alam" dan "pernyataan mode paling organik abad ini". Tiba-tiba, semua orang ingin sepotong pakaian yang membutuhkan penyiraman rutin.
+
+Genesis Genetika, perusahaan bioteknologi yang bertanggung jawab atas kekacauan ini, mencoba mengklaim kembali teknologi mereka. Tapi Barney, yang kini didampingi oleh seorang pengacara bernama Rudy—yang ditemuinya saat Rudy sedang mengeluh tentang tanaman merambat yang tumbuh dari dasinya di warung kopi sebelah—berhasil melakukan manuver hukum yang brilian (atau setidaknya sangat membingungkan). Argumennya: Genesis Genetika mungkin menciptakan benihnya, tapi dialah yang, melalui ketidaksengajaan monumental, menemukan *aplikasi pasar* yang sesungguhnya. Hasilnya? Barney mendapatkan lisensi eksklusif untuk "Teknologi Sandang Hortikultura Aktif".
+
+Sablon Cepat Kilat Mantap Jaya Abadi berubah nama menjadi "Barney's Blooming Threads Inc.", sebuah merek gaya hidup global. Toko lamanya kini menjadi rumah kaca mewah, dipenuhi contoh-contoh kaos yang merambat subur di dinding. Agnes Periwinkle menjadi duta mereknya, menjelaskan dalam iklan TV bagaimana kaosnya membantu menyelamatkan tidak hanya kupu-kupu malam, tapi juga industri fashion dari kebosanan. Pak Budi Prakoso dengan bangga mengumumkan bahwa tingkat kehijauan kota meningkat secara signifikan, mengklaimnya sebagai keberhasilan program SATGAS PAHTI.
+
+Di kantor barunya yang berpanel kayu mahoni (yang juga mulai ditumbuhi jamur eksotis berwarna ungu), Barney Wibblesworth menyesap limun dari gelas kristal yang gagangnya mulai dililit oleh sulur pakis mini. Ia tersenyum puas. Krisis telah dihindari, kekayaan diraih. Sekarang, saatnya memikirkan lini produk berikutnya: Topi Terrarium dan Celana Bonsai. Dunia sudah siap untuk lebih banyak lagi pakaian yang tumbuh bersama Anda. Secara harfiah.
+
+---
+**Illustration:** "A frantic-looking man in a slightly messy screen-printing shop (Sablon Cepat Kilat Mantap Jaya Abadi) staring in horror at a t-shirt on the printing press from which small, aggressive-looking green vines and tiny, grumpy-faced flowers are visibly sprouting out of the printed design. Around him, other t-shirts hanging nearby also show early signs of botanical infestation. The scene should look chaotic but brightly lit and absurdly comical."

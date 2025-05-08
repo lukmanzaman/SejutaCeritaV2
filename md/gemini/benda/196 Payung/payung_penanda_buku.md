@@ -1,0 +1,46 @@
+# Nasib Malang Penjaga Halaman Basah
+
+## Awal Mula Genangan Pikiran
+
+Barnaby "Barn" Tuttle adalah tipe pria yang menganggap lipatan kecil di sudut halaman buku sebagai bentuk vandalisme tingkat tinggi, setara dengan melukis kumis pada potret Ratu atau mengganti semua garam di rumah dengan gula halus (sesuatu yang pernah tidak sengaja dilakukannya minggu lalu, mengakibatkan sarapan sereal yang sangat membingungkan). Hidupnya, yang sebagian besar dihabiskan di bawah cahaya neon redup Perpustakaan Umum Grimswater-on-the-Puddle – sebuah nama kota yang lebih terdengar seperti diagnosis medis daripada tujuan wisata – berputar di sekitar dua kutub eksistensi: menjaga buku tetap kering dan menjaga dirinya tetap kering. Tugas yang terakhir ini sangat menantang di Grimswater, tempat hujan bukan sekadar fenomena cuaca, melainkan kondisi atmosfer permanen yang hanya sesekali diselingi oleh gerimis atau kabut pekat yang terasa seperti selimut basah raksasa.
+
+Untuk memerangi elemen-elemen yang gigih ini, Barn mengandalkan dua pilar pertahanannya: koleksi penanda buku berbahan karton bebas asam yang dikatalogkan secara alfabetis berdasarkan warna dominan, dan sebuah payung. Bukan sembarang payung, tentu saja. Ini adalah "Si Tua Reliable", payung hitam besar dengan gagang kayu berukir kepala bebek yang entah kenapa selalu tampak sedikit menghakimi. Bagi Barn, Si Tua Reliable bukan sekadar alat; ia adalah rekan seperjuangan dalam perang abadi melawan kelembapan.
+
+Masalah dimulai pada suatu Selasa pagi yang basahnya luar biasa, bahkan untuk standar Grimswater. Si Tua Reliable lenyap dari tempat biasanya di dekat pintu depan. Ini saja sudah cukup untuk mengirim Barn ke dalam spiral kepanikan ringan. Namun, bencana sesungguhnya datang ketika dia menyadari bahwa penanda buku kesayangannya – sebuah persegi panjang berwarna krem pucat dengan kutipan inspirasional yang ironis tentang "menikmati setiap tetes kehidupan" – juga hilang dari halaman 73 buku *Seni Merajut Pola Cuaca Skala Mikro*, sebuah volume tebal yang sedang tekun dipelajarinya dengan harapan bisa merajut semacam syal anti-badai pribadi. Kehilangan ganda ini adalah pukulan telak. Tanpa Si Tua Reliable, perjalanan ke perpustakaan akan menjadi latihan renang gaya bebas di trotoar. Tanpa penanda buku itu, kemajuannya dalam merajut pola cuaca akan terhenti total; menggunakan struk belanja atau, surga melarang, *melipat halaman*, adalah tindakan biadab yang tak terpikirkan.
+
+## Investigasi Lembap dan Tersangka Kering
+
+Kecurigaan Barn langsung tertuju pada Reginald Plumfeather III. Reginald adalah sosok flamboyan yang mengoleksi penanda buku dengan semangat seorang filatelis yang menemukan prangko langka di dalam roti lapisnya. Dia dan Barn adalah rival bebuyutan dalam ajang tahunan "Kompetisi Penanda Buku Paling Menarik Secara Moderat Tingkat Kabupaten", sebuah acara yang dipenuhi intrik dan tuduhan plagiarisme desain persegi panjang. Reginald juga memiliki koleksi payung eksotis yang mencurigakan, termasuk satu yang terbuat dari bulu burung dodo sintetis.
+
+Dengan tekad membara (dan jas hujan yang bocor), Barn menghadapi Reginald di kediamannya, sebuah rumah yang anehnya kering dan berbau kapur barus serta ambisi terpendam. "Plumfeather!" seru Barn, mencoba terdengar mengancam tapi malah terdengar seperti orang yang kemasukan air hujan di telinga. "Di mana payungku? Dan, yang lebih penting, di mana penanda buku halaman 73-ku?"
+
+Reginald, yang sedang mengagumi penanda buku holografik bergambar kucing bermain biola, mengangkat alis. "Tuttle, kedatanganmu selalu… lembap. Payungmu? Penanda bukumu? Mengapa aku harus tertarik pada properti pejalan kakimu yang basah?" Dialog pun mengalir, berputar dari filsafat minimalis penanda buku ("Kurang itu lebih, Tuttle, kecuali jika menyangkut laminasi!") hingga teori konspirasi tentang lobi produsen jas hujan yang sengaja membuat payung berkualitas rendah. Reginald menyangkal semua tuduhan, tetapi saat Barn hendak pergi, dia bergumam samar, "Hati-hati dengan kutukan halaman basah, Tuttle. Beberapa narasi tidak suka diganggu saat cuaca buruk." Komentar yang aneh, bahkan untuk Reginald.
+
+Kembali di perpustakaan (setelah perjalanan pulang yang membuatnya tampak seperti baru saja bergulat dengan gurita di selokan), Barn menemukan serangkaian petunjuk aneh: sobekan struk pembelian teh kamomil basi yang diletakkan secara strategis di antara rak-rak fiksi ilmiah remaja. Di baliknya, tertulis pesan-pesan samar seperti "Ikuti arus… tapi jangan terlalu deras" dan "Bebek lebih suka tempat tinggi dan kering… kadang-kadang." Itu tidak masuk akal, tapi di Grimswater, ketidakmasukakalan sering kali merupakan bentuk logika tertinggi.
+
+Kemudian datanglah pencerahan, atau lebih tepatnya, genangan pemahaman. Payungnya tidak dicuri. Ia telah *bermigrasi*. Ini adalah fenomena lokal yang aneh namun diterima begitu saja di Grimswater: saat kombinasi tekanan udara rendah, kelembapan tinggi, dan episode terbaru opera sabun radio lokal mencapai tingkat kritis tertentu, payung-payung di kota memiliki kecenderungan untuk berkumpul secara spontan di tempat-tempat tertentu, seperti burung camar yang tertarik pada kentang goreng yang jatuh.
+
+## Sarang Payung dan Kebenaran yang Merembes
+
+Mengikuti intuisi (dan genangan air yang mencurigakan menuju gang buntu di belakang toko acar), Barn menemukan "Sarang Payung Lokal". Pemandangan itu sungguh… basah. Puluhan payung rusak dan terlupakan bersandar satu sama lain dalam keheningan yang lembap. Dan di sana, di tengah kerumunan kain nilon dan jari-jari logam bengkok, berdiri Si Tua Reliable, gagang kepala bebeknya tampak sedikit puas diri.
+
+Namun, ada yang aneh. Terikat di gagangnya bukan penanda buku krem kesayangan Barn, melainkan selembar karton biru polos yang tampak sangat biasa. Saat Barn meraihnya, Reginald Plumfeather III muncul dari balik tumpukan payung golf yang penyok, tampak sama sekali tidak jahat, hanya sedikit lelah dan basah.
+
+"Ah, Tuttle," kata Reginald, menyeka tetesan air dari kacamata berlapis emasnya. "Aku harap perjalananmu tidak terlalu menggenang."
+
+Dan kemudian, kebenaran mulai merembes keluar, seperti air melalui sol sepatu yang usang. Penanda buku Barn yang "hilang", jelas Reginald, bukanlah sekadar penanda buku. Itu adalah "Penyerap Kelembaban Naratif", artefak peninggalan pendiri Grimswater yang agak eksentrik (yang percaya bahwa cerita bisa menjadi lembap). Ditinggalkan terlalu lama di dalam buku tentang cuaca selama hujan lebat – terutama di halaman 73, yang secara numerologis tidak stabil – penanda buku itu mulai menyerap esensi naratif dari sekitarnya, mengancam untuk membuat seluruh kota mengalami "kekeringan cerita", suatu kondisi di mana lelucon menjadi datar, plot menjadi dapat diprediksi, dan metafora mengering menjadi klise.
+
+Si Tua Reliable, ternyata, memiliki semacam kesadaran rudimenter yang hanya aktif selama kondisi cuaca ekstrem dan alur cerita yang membosankan. Merasakan bahaya, payung itu (dengan sedikit bantuan dorongan strategis dari Reginald, yang merupakan penjaga rahasia artefak aneh Grimswater) memulai migrasi darurat ke Sarang Payung. Tempat itu, karena anomali geomagnetik lokal yang disebabkan oleh pipa ledeng yang bocor selama beberapa dekade, berfungsi sebagai penetral energi naratif liar. Penanda buku biru polos itu adalah pengganti yang aman, penahan tempat sementara yang tidak akan menyerap apa pun kecuali mungkin sedikit debu. Struk teh basi itu? Itu adalah cara komunikasi Si Tua Reliable yang agak tidak konvensional. Rupanya, payung itu punya bakat terpendam dalam kriptografi berbasis minuman herbal.
+
+## Genangan Akhir
+
+Barn berdiri terpaku, otaknya mencoba memproses informasi ini sambil secara bersamaan menghitung berapa lama waktu yang dibutuhkan jamur untuk tumbuh di sepatunya. Dia mengambil Si Tua Reliable, yang gagang bebeknya kini terasa sedikit lebih bijaksana, dan penanda buku biru pengganti.
+
+"Jadi," kata Barn perlahan, "payungku… menyelamatkan kota… dari kebosanan?"
+
+"Secara teknis, ya," jawab Reginald, merapikan dasi kupu-kupunya yang lembap. "Sekarang, bagaimana kalau kita minum teh? Saya punya campuran kamomil basi edisi terbatas yang luar biasa."
+
+Barn memutuskan bahwa *Seni Merajut Pola Cuaca Skala Mikro* mungkin akan tetap berada di halaman 73 untuk waktu yang sangat lama. Mungkin sudah waktunya beralih ke sesuatu yang lebih aman, seperti *101 Resep Masakan Gurun Pasir*. Dia dan Reginald berjalan keluar dari gang, meninggalkan Sarang Payung dalam keheningannya yang basah, dua sosok melawan dunia yang lembap, dipersenjatai dengan pengetahuan aneh dan prospek teh basi. Di Grimswater-on-the-Puddle, hujan terus turun, tetapi setidaknya, untuk saat ini, cerita-ceritanya tidak akan mengering.
+
+---
+**Illustration:** "A man in a perpetually damp raincoat (Barnaby Tuttle) looking bewildered inside a narrow, dripping alleyway filled with dozens of discarded, broken, and slightly sentient-looking umbrellas. One specific black umbrella with a judgmental wooden duck handle stands proudly in the center, a plain blue bookmark tied to its handle. Another eccentric man in a bow tie (Reginald Plumfeather III) gestures dramatically towards the duck-handled umbrella, holding a soggy teabag like it's a sacred relic. The overall atmosphere is gloomy, wet, and absurdly serious."

@@ -1,0 +1,50 @@
+# Kegelisahan Luminesens di Lantai Tujuh
+
+## Departemen yang Sebaiknya Tidak Ditanyakan
+
+Di lantai tujuh Gedung Pusat Administrasi Hal-Hal Sepele, sebuah bangunan yang arsitekturnya tampaknya terinspirasi oleh tumpukan formulir pajak yang ditinggalkan di bawah hujan, bersemayamlah Departemen Gangguan Minor (DGM). DGM bukanlah tempat di mana masalah-masalah besar dunia dibahas. Tidak ada diskusi tentang perdamaian global atau krisis ekonomi. Sebaliknya, DGM berurusan dengan keluhan tentang engsel pintu yang berderit sepersekian desibel terlalu keras, ubin trotoar yang miring 0.02 derajat lebih dari spesifikasi, atau intensitas warna lampu lalu lintas kuning yang dianggap kurang 'kuning meyakinkan'.
+
+Adalah Barnaby Sutisna, seorang staf tingkat menengah dengan tingkat antusiasme yang setara dengan suhu ruangan di DGM (agak dingin dan tidak berubah), yang mendapati dirinya terjebak dalam pusaran peristiwa paling membingungkan dalam sejarah departemen tersebut. Sejarah yang, jujur saja, sebagian besar terdiri dari perdebatan sengit mengenai jenis klip kertas yang optimal untuk formulir B-17 (sub-bagian C).
+
+Semua dimulai di Sudut Relaksasi. Sudut Relaksasi adalah sebuah euphemisme departemen untuk area seluas dua meter persegi yang dijejali kursi vinil retak, tanaman pakis sekarat yang diberi nama 'Harapan', dan sebuah lampu tidur. Lampu tidur ini, berbentuk seperti jamur berwarna oranye pucat, dimaksudkan untuk memberikan suasana tenang. Namun, belakangan ini, ia tampaknya lebih berhasil memancarkan aura keputusasaan halus yang merayap ke seluruh lantai tujuh. Barnaby pertama kali menyadarinya ketika ia mencoba menghapus kesalahan ketik minor pada memo tentang prosedur peminjaman penghapus papan tulis (Protokol 7-Gamma). Penghapusnya, sebuah artefak DGM resmi bermerek 'Kebersihan Absolut', terasa anehnya enggan.
+
+## Krisis Ketiadaan Penghapusan
+
+Dalam beberapa hari, masalah kecil Barnaby berkembang menjadi epidemi departemen. Para pegawai mendapati diri mereka tidak mampu menghapus apa pun. Papan tulis di ruang rapat menjadi kanvas permanen grafiti hasil rapat brainstorming yang membosankan ("Sinergi Proaktif: Menuju Paradigma Baru Stapler?"). Cairan koreksi mengering sebelum menyentuh kertas. Tombol 'Delete' di komputer merespons dengan kelambatan yang menyiksa, seolah mempertimbangkan kembali makna keberadaan setiap karakter sebelum menghapusnya.
+
+Kepala DGM, Wati Puspita—seorang wanita yang berkomunikasi nyaris secara eksklusif melalui memo yang ditembakkan dari tabung pneumatik dan memiliki keyakinan teguh pada kekuatan prosedur—menyatakan keadaan darurat. Memo-memo mulai berhamburan seperti konfeti di pemakaman birokrasi, mengumumkan "Krisis Defisit Penghapusan" dan membentuk "Gugus Tugas Investigasi Alat Tulis Mencurigakan."
+
+Fokus utama Wati, tentu saja, tertuju pada satu-satunya benda yang secara eksplisit dirancang untuk menghapus: penghapus papan tulis DGM 'Kebersihan Absolut'. Benda malang itu disita. Sebuah memo (Memo 451-Delta: Perihal Konfiskasi Aset Penghapus Berpotensi Subversif) memerintahkan analisis forensik terhadap serat kain felt-nya. Teori Wati adalah bahwa penghapus itu telah terkontaminasi oleh "elemen destabilisasi anti-prosedural," sebuah istilah yang ia ciptakan sendiri pagi itu dan sangat bangga karenanya. Barnaby, karena nasib buruk atau karena mejanya paling dekat dengan tabung pneumatik Wati, ditugaskan untuk 'membantu' investigasi—yang berarti menatap penghapus itu melalui kaca pembesar selama berjam-jam sambil mencoba terlihat sibuk.
+
+Sementara Barnaby dengan enggan memeriksa serat-serat kain felt yang tampak sangat biasa saja, ia merasakan tarikan aneh dari arah Sudut Relaksasi. Aura keputusasaan dari lampu tidur jamur itu terasa semakin pekat, hampir seperti bau kaus kaki basah yang ditinggalkan terlalu lama di sudut ruangan. Lampu itu seolah... puas diri.
+
+## Regulasi Luminary yang Terlupakan
+
+Putus asa dan bosan menatap penghapus, Barnaby mulai membereskan tumpukan arsip tua di bawah mejanya, berharap menemukan sesuatu—apa saja—untuk mengalihkan perhatiannya. Di bawah setumpuk keluhan tentang suhu teh di pantry (terlalu panas pada hari Selasa, terlalu dingin pada hari Kamis), ia menemukan sebuah binder tebal berdebu berjudul: "Sub-Regulasi DGM Vol. IX: Prosedur Penanganan Perangkat Luminary Anomali (PLA)".
+
+Dengan rasa ingin tahu yang lesu, ia membukanya. Di antara bab-bab tentang "Klasifikasi Intensitas Kedipan Bohlam Fluoresen" dan "Protokol Darurat untuk Lampu Sorot yang Terlalu Antusias," ia menemukan bagian 9.7: "Manifestasi Sekunder dari Operasi PLA Tingkat Rendah." Gejalanya mencakup: "Penurunan efisiensi penghapusan lokal," "Anomali viskositas cairan koreksi," dan "Kelambatan respons fungsi digital terkait eliminasi data." Jantung Barnaby berdetak sedikit lebih cepat, yang di lingkungan DGM setara dengan serangan panik skala penuh.
+
+Dengan binder di tangan, Barnaby menyerbu (atau lebih tepatnya, berjalan cepat dengan gaya birokrat) ke arah tabung pneumatik Wati, siap menyajikan penemuannya. Namun, sebelum ia bisa merumuskan memo singkat, sebuah memo baru melesat keluar, nyaris mengenai hidungnya. Isinya: "Memo 452-Epsilon: Perintahkan Pencabutan Steker Lampu Sudut Relaksasi sebagai Tindakan Pencegahan Terhadap Potensi Korsleting Listrik Minor. Investigasi Penghapus Tetap Prioritas Utama." Wati, dalam keterpakuannya pada prosedur, hanya melihat masalah listrik, bukan anomali luminary. Mencabut steker lampu itu, seperti yang kemudian terbukti, tidak berpengaruh sama sekali. Aura keputusasaan tetap bertahan, begitu pula ketidakmampuan untuk menghapus.
+
+## Wahyu di Bawah Sinar Oranye
+
+Merasa dikalahkan oleh birokrasi dan lampu tidur yang tampaknya jahat, Barnaby kembali ke Sudut Relaksasi. Ia menatap jamur oranye itu lekat-lekat. Di bagian bawahnya, tersembunyi di balik lapisan debu tipis, ada sebuah tulisan kecil yang terukir halus: "Milik S. Widodo - Kontra-Langkah Zeta."
+
+S. Widodo? Nama itu samar-samar familiar. Barnaby bergegas ke ruang arsip (sebuah ruangan yang lebih mirip lemari sapu besar) dan mencari fail personel lama. Slamet Widodo. Mantan Kepala Divisi Inovasi dan Efisiensi—sebuah divisi yang ironisnya dibubarkan oleh Wati karena dianggap "terlalu tidak efisien dalam mematuhi prosedur yang ada." Widodo dipecat beberapa tahun lalu setelah mengusulkan formulir yang bisa "mengoreksi dirinya sendiri," sebuah ide yang dianggap Wati sebagai penghinaan terhadap sakralitas proses revisi manual.
+
+Di dalam fail Widodo, terselip salinan memo wawancara keluarnya. Di bagian akhir, Widodo menulis: "Sebagai kenang-kenangan atas dedikasi DGM terhadap status quo, saya meninggalkan 'hadiah' kecil untuk menantang sistem yang begitu kaku. Semoga berhasil menemukannya."
+
+Saat itulah kepingan puzzle yang absurd itu jatuh ke tempatnya. Lampu tidur itu *bukan* sumber masalahnya. Itu adalah *amplifier*, yang dirancang oleh Widodo untuk memperkuat medan stagnasi birokrasi yang sudah ada di DGM, secara spesifik menargetkan obsesi Wati pada penghapusan dan koreksi. Dan penghapus 'Kebersihan Absolut' itu? Itu bukan biang keladinya; itu adalah *solusinya*. Widodo, dalam kejeniusannya yang penuh dendam, tahu bahwa hanya penghapus *itu*, dengan komposisi kain felt spesifiknya (mungkin mengandung jejak teh kamomil dari cangkir yang tidak sengaja tumpah saat perakitan, siapa tahu?), yang ketika digosokkan pada *plastik spesifik* dari casing lampu jamur itu, akan menghasilkan muatan statis frekuensi-rendah yang dapat menetralisir medan amplifikasi. Sebuah solusi yang tersembunyi di depan mata, mengandalkan dua objek paling membosankan di departemen.
+
+## Epilog Penghapusan Besar
+
+Tanpa memedulikan protokol—sebuah tindakan pemberontakan yang belum pernah terjadi sebelumnya dalam karirnya—Barnaby merebut kembali penghapus yang disita dari meja investigasi. Ia berlari (kali ini benar-benar berlari, membuat beberapa pegawai menumpahkan kopi mereka karena kaget) ke Sudut Relaksasi. Dengan napas terengah-engah, ia mulai menggosokkan penghapus itu dengan panik ke permukaan lampu jamur oranye.
+
+Tidak ada ledakan dramatis. Hanya ada suara 'plop' lembut, seperti gelembung sabun yang pecah, diikuti oleh desahan kolektif tak sadar dari seluruh lantai tujuh. Tiba-tiba, spidol papan tulis bisa dihapus dengan mudah. Cairan koreksi mengalir lancar. Tombol 'Delete' terasa responsif dan memuaskan. Krisis telah berakhir.
+
+Wati Puspita, meskipun bingung, dengan cepat mengadaptasi narasi agar sesuai dengan kerangka proseduralnya. Memo terakhir tentang insiden itu (Memo 453-Zeta: Penutupan Insiden Kontaminasi Alat Tulis) memuji Barnaby atas "penanganan penghapus yang luar biasa" dan "penerapan prosedur dekontaminasi standar melalui gesekan terkontrol." Barnaby menerima penghargaan 'Pegawai Teladan dalam Penanganan Penghapus' dan sebuah stapler yang sedikit lebih besar dari miliknya sebelumnya.
+
+Lampu tidur jamur itu tetap di tempatnya, kini hanya memancarkan cahaya oranye redup yang normal. Namun, Barnaby Sutisna tidak pernah lagi bisa melihatnya—atau penghapus papan tulis mana pun—dengan cara yang sama. Ia mulai curiga pada setiap benda mati di kantor. Mungkinkah dispenser air itu diam-diam mengatur moral departemen? Atau mesin fotokopi itu sebenarnya adalah portal ke dimensi yang dipenuhi formulir B-17? Lantai tujuh Gedung Pusat Administrasi Hal-Hal Sepele mungkin telah kembali normal, tetapi bagi Barnaby, dunia tidak akan pernah sepenuhnya 'terhapus' dari keanehannya.
+
+---
+**Illustration:** "A bewildered office clerk in a drab grey suit frantically rubbing a standard whiteboard eraser against a kitschy, glowing orange mushroom-shaped night light sitting on a sad office table next to a dying fern. Papers fly around him in a vortex of bureaucratic despair. The office setting is oppressively mundane, rendered in the style of a slightly surreal comic book."

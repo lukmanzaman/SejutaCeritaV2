@@ -1,0 +1,55 @@
+# Teka Teki Perut Persegi
+
+## Perkenalan dengan Keajaiban Geometris yang Dapat Dimakan
+
+Barnaby Flutterwing bukanlah tipe pria yang Anda perhatikan dua kali di keramaian, kecuali jika keramaian itu terdiri dari para kolektor perangko langka bertema jamur lendir, di mana ia mungkin akan sedikit menonjol karena dasi kupu-kupunya yang agak terlalu antusias. Sehari-hari, Barnaby menjalani hidup yang bisa digambarkan sebagai "cukup". Cukup pekerjaan, cukup pendapatan, cukup kebosanan yang mengendap seperti ampas kopi di dasar cangkir eksistensinya yang suam-suam kuku. Hingga suatu Selasa pagi yang tak berbeda dari Selasa lainnya, sebuah iklan televisi menyelinap masuk ke dalam kesadarannya yang setengah terjaga.
+
+Iklan itu menampilkan seorang pria berjas laboratorium putih cemerlang (yang entah bagaimana tidak ternoda sedikit pun oleh apa yang tampak seperti ledakan smoothie kale) bernama Dr. Alistair Quibble. Dengan senyum yang terlalu lebar dan mata yang berkilat-kilat penuh semangat (atau mungkin hanya refleksi lampu studio), Dr. Quibble memperkenalkan penemuan terbarunya: NutriKubus™. "Bosan dengan makanan membosankan?" tanyanya retoris ke kamera. "Merasa otak Anda bekerja secepat siput yang sedang berlibur? Perkenalkan NutriKubus™! Satu-satunya teka-teki kubus di dunia yang terbuat sepenuhnya dari *superfood* terkompresi! Pecahkan kodenya, selaraskan warnanya, dan buka potensi nutrisi penuh untuk tubuh dan pikiran Anda!"
+
+Layar kemudian menampilkan animasi 3D sebuah kubus mirip Rubik, namun setiap kotaknya tampak terbuat dari substansi padat berwarna cerah—merah bit, oranye wortel, kuning kunyit, hijau spirulina, biru blueberry, dan ungu acai berry. "Setiap putaran adalah langkah menuju kesehatan optimal!" seru Dr. Quibble. "Setiap sisi yang terselesaikan melepaskan gelombang fito-nutrien kuantum!"
+
+Barnaby, yang akhir-akhir ini merasa otaknya lebih mirip spons basah daripada organ pemikir, langsung terpikat. Gagasan untuk menajamkan pikiran sambil secara bersamaan mengonsumsi sesuatu yang terdengar sangat sehat (meskipun "fito-nutrien kuantum" terdengar mencurigakan seperti sesuatu yang dibuat-buat di tempat) terasa seperti solusi efisien yang selama ini ia cari.
+
+Sore itu, Barnaby menemukan dirinya di depan rak toko makanan kesehatan, memegang sebuah NutriKubus™. Kemasannya menjanjikan "Sinergi Kognitif-Digestif" dan menampilkan daftar bahan yang dicetak dengan huruf sangat kecil, seolah-olah sengaja dirancang untuk tidak dibaca. Barnaby menyipitkan mata. Ada quinoa, chia seed, maca root, spirulina, kale, blueberry, acai... daftar itu terus berlanjut, seperti daftar belanja seorang dewa kesehatan yang obsesif. Ia teringat sejenak pada alergi goji berry-nya yang agak merepotkan, tapi setelah memindai daftar itu sekilas, ia tak melihatnya. "Ah, tak mungkin mereka memasukkan *itu*," gumamnya, lebih pada dirinya sendiri. "Lagipula, seberapa banyak sih yang bisa muat dalam satu kotak kecil merah?" (Ini adalah contoh klasik optimisme Barnaby yang sering kali berbenturan keras dengan realitas). Kubus itu sendiri terasa padat, sedikit lengket, dan mengeluarkan aroma samar seperti rumput laut yang difermentasi dicampur buah beri. Ia membelinya.
+
+## Perjuangan Kubikal dan Efek Samping Tak Terduga
+
+Malam pertama Barnaby dengan NutriKubus™ tidak berjalan mulus. Ternyata, memutar kubus yang terbuat dari superfood terkompresi jauh lebih sulit daripada plastik biasa. Permukaannya agak kenyal, dan remah-remah kecil berwarna-warni terus berjatuhan ke pangkuannya. Setiap putaran membutuhkan usaha yang cukup besar, seolah-olah kubus itu secara aktif menolak untuk dipecahkan.
+
+"Benda apa lagi itu, Barnaby?" tanya Brenda, tetangga sebelah yang memiliki kemampuan luar biasa untuk muncul tepat pada saat-saat paling tidak tepat, sambil mengintip dari balik pagar tanaman. "Kelihatannya seperti Rubik's Cube yang terkena campak."
+
+"Ini NutriKubus™," jawab Barnaby dengan nada defensif. "Ini menyehatkan *dan* menstimulasi otak." Ia mencoba memutar satu baris, tetapi jarinya terpeleset pada permukaan biru yang agak berminyak, menyebabkan kubus itu terbang dan mendarat dengan bunyi gedebuk lembut di pot bunga Brenda.
+
+Seiring berjalannya hari, Barnaby mulai memperhatikan beberapa hal aneh. Setelah secara tidak sengaja menjilat sedikit remah hijau spirulina dari jarinya, ia mendapati kulitnya memancarkan cahaya kehijauan samar selama beberapa jam. Ketika ia berhasil menyelesaikan satu sisi kuning kunyit dan, dalam momen perayaan kecil, menggigit sudutnya, ia mendapati dirinya memiliki dorongan tak tertahankan untuk menyanyikan lagu-lagu rakyat Bavaria dengan suara falsetto. "Efek samping yang menarik," pikirnya dalam hati, sambil berusaha menahan yodel yang mengancam keluar. "Pasti bagian dari proses 'penyelarasan energi'-nya."
+
+Di taman, ia melihat Chadwick "Chad" Brogle, seorang pemuda lokal yang terkenal karena kemampuannya menyelesaikan Rubik's Cube dalam waktu kurang dari sepuluh detik dan obsesinya pada segala hal berbau 'bio-hacking'. Chad, tentu saja, sudah memiliki NutriKubus™ dan tampaknya menyelesaikannya dengan mudah sambil sesekali menggigit bagian-bagiannya seolah itu camilan biasa. Kulit Chad tampak bersinar dengan kesehatan yang nyaris tidak wajar, dan ia bergerak dengan energi yang membuat Barnaby merasa seperti mesin uap tua di samping mobil sport listrik. Perasaan tidak mampu mulai merayapi Barnaby.
+
+## Misteri Manual dan Bisikan Pasar Gelap
+
+Frustrasi, Barnaby memutuskan untuk membaca manual instruksi yang disertakan. Itu adalah sebuah mahakarya absurditas birokratis. Ditulis dalam bahasa yang tampaknya merupakan campuran antara jurnal ilmiah, buku self-help, dan ramalan astrologi, manual itu penuh dengan diagram rumit yang tidak menjelaskan apa pun dan kalimat-kalimat seperti: "Untuk mencapai Koherensi Nutrisi Optimal, pastikan Vektor Intensi Kognitif Anda sejajar dengan Matriks Bio-Harmonik inheren kubus sebelum melakukan Rotasi Omega." Ada bagian panjang tentang "bahaya Dekonstruksi Fraktal Prematur" dan pentingnya "Meditasi Warna Kros-Spektral". Yang paling membingungkan adalah janji samar tentang "pahala ultimatif" setelah kubus berhasil dipecahkan, tanpa penjelasan lebih lanjut.
+
+Di kedai kopi lokal, Barnaby tak sengaja mendengar percakapan di meja sebelah. Dua orang berbisik tentang pasar gelap NutriKubus™. Rupanya, ada permintaan tinggi untuk kubus yang sudah dipecahkan (bagi mereka yang hanya menginginkan 'pahala' tanpa usaha) dan bahkan untuk kotak-kotak warna individual. "Aku dengar kotak biru bisa meningkatkan kemampuanmu bermain cello," bisik seorang pria. "Tapi yang ungu harganya selangit, katanya bisa bikin kamu paham puisi Vogon." Barnaby bergidik, bukan karena ide pasar gelap, tetapi karena referensi puisi Vogon yang entah bagaimana terasa akrab namun mengerikan. Di televisi di sudut kafe, ada berita singkat tentang produk pesaing, "KaleidoKale Sphere", bola kaleidoskopik yang terbuat dari kale, yang dilaporkan memiliki kecenderungan untuk meledak secara spontan jika ditinggalkan di bawah sinar matahari langsung. Berita itu dengan cepat beralih ke laporan cuaca.
+
+## Momen Pencerahan (atau Keracunan Ringan)
+
+Didorong oleh campuran antara rasa ingin tahu, frustrasi, dan kelaparan yang samar (karena ia terlalu sibuk dengan kubus untuk makan malam), Barnaby menghabiskan Sabtu sorenya bergulat dengan NutriKubus™. Keringat bercucuran di dahinya. Remah-remah superfood menempel di kemejanya seperti confetti nutrisi. Ia hampir menyerah ketika, secara tak terduga, beberapa putaran terakhir jatuh ke tempatnya. Tinggal satu sisi lagi: sisi merah. Jantungnya berdebar kencang. Inikah momennya? Momen "Sinergi Kognitif-Digestif"?
+
+Dengan tangan gemetar, ia memutar lapisan terakhir. Klik. Sisi merah bit yang solid menatapnya. Perasaan kemenangan (dan kelegaan) membanjirinya. Tanpa berpikir, didorong oleh insting primal dan janji "pahala ultimatif", ia mencungkil kotak merah di tengah – satu-satunya bagian yang belum ia sentuh – dan memasukkannya ke dalam mulut.
+
+Rasa manis yang aneh dan intens meledak di lidahnya, diikuti segera oleh sensasi gatal yang familiar di tenggorokannya. Dalam hitungan detik, wajahnya mulai membengkak, kulitnya memerah dan bentol-bentol bermunculan seperti jamur setelah hujan. Ia terengah-engah. Itu bukan bit. Itu adalah konsentrat goji berry murni, jenis yang membuatnya alergi parah. Kubus itu, dalam ironi kosmik terakhirnya, telah memberikan "pahala" berupa syok anafilaksis. Untungnya, Brenda sedang menyiram tanaman di dekat jendela dan melihat Barnaby mencengkeram lehernya. Ambulans pun dipanggil.
+
+## Epilog di Ruang Tunggu Rumah Sakit
+
+Beberapa jam kemudian, Barnaby duduk di ranjang rumah sakit, wajahnya masih sedikit bengkak tetapi sudah bisa bernapas lega, merenungkan lika-liku nasib dan superfood. Ia merasa... anehnya tenang. Mungkin pengalaman mendekati kematian akibat buah beri kecil telah memberinya perspektif baru. Atau mungkin itu hanya efek obat antihistamin dosis tinggi.
+
+Brenda masuk, membawa koran pagi dan ekspresi wajah yang mengatakan "Sudah kubilang." Ia membukakan koran itu untuk Barnaby. Judul utamanya berteriak: **"NutriKubus™ Ditarik dari Peredaran! Kandungan 'Superfood' Melebihi Batas Aman Secara Eksponensial. Dr. Quibble: 'Kami Masih Mengkalibrasi Toleransi Manusia Universal.'"** Di halaman lain, sebuah artikel kecil mencatat bahwa seluruh batch KaleidoKale Sphere telah meledak secara bersamaan di gudang penyimpanan, menciptakan apa yang digambarkan saksi mata sebagai "tsunami hijau berserat".
+
+Petugas medis telah mengambil NutriKubus™ yang setengah larut sebagai barang bukti (atau mungkin karena penasaran). Namun, saat di ambulans, Barnaby sempat merasakan ada sesuatu yang longgar di dalamnya. Ketika paramedis tidak melihat, ia berhasil mengeluarkannya: secarik kertas kecil yang lembap dan nyaris tak terbaca, tergulung di dalam mekanisme inti kubus. Dengan susah payah, ia membukanya. Tertulis dengan tulisan tangan yang rapi:
+
+*"Pahala Ultimatif: Resep Sandwich Keju Panggang Sempurna."*
+Di bawahnya, tercantum instruksi sederhana untuk membuat sandwich keju panggang. Sangat biasa. Sangat normal. Dengan catatan kaki: *(Penting: Gunakan roti tawar standar. Hindari roti gandum utuh artisanal atau sourdough demi Keseimbangan Tekstur Optimal).*
+
+Barnaby menatap kertas itu, lalu ke langit-langit rumah sakit. Ia mulai tertawa, tawa yang berasal dari perut, tawa lega seorang pria yang baru saja mempertaruhkan nyawanya demi resep sandwich. "Brenda," katanya, ketika tawanya mereda. "Bagaimana kalau kita pulang dan membuat ini? Tapi tolong, jangan pakai goji berry. Atau kale. Atau apa pun yang bersinar dalam gelap."
+
+---
+**Illustration:** "A slightly frazzled man (Barnaby) sitting up in a hospital bed, looking bewildered at a tiny, soggy piece of paper containing a simple sandwich recipe. Beside him, a stern-looking neighbour (Brenda) holds up a newspaper with the headline 'NutriKubus RECALLED!'. In the background, remnants of a colorful, slightly sticky cube are visible on a medical tray. The overall mood is absurdly anticlimactic."

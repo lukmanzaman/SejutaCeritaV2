@@ -1,0 +1,46 @@
+# Frekuensi Rendah Penghilang Pening
+
+## Tentang Sakit Kepala dan Warisan yang Meragukan
+
+Barnaby "Barn" Gumpalan sedang mengalami hari yang, dalam skala satu sampai sepuluh penderitaan eksistensial minor, berada di angka delapan koma tujuh. Penyebabnya bukan krisis paruh baya yang tertunda atau kesadaran mendadak akan kefanaan semesta – oh tidak, masalah Barn jauh lebih banal dan, terus terang, lebih menyakitkan secara fisik: sakit kepala. Bukan sembarang sakit kepala, tapi jenis yang terasa seolah-olah sekawanan tapir bersemangat sedang mengadakan pesta dansa polka tepat di belakang bola matanya.
+
+Upaya penyembuhan standar telah dicoba dan gagal total. Teh kamomil hanya membuatnya mengantuk tanpa meredakan denyutan. Kompres dingin terasa seperti menempelkan bongkahan es Antartika ke dahi tanpa efek berarti selain risiko hipotermia lokal. Bahkan teknik kuno menempelkan daun kubis segar ke pelipis (saran dari artikel majalah "Hidup Sehat Edisi Prasejarah" yang ia temukan di bawah tumpukan koran lama) hanya menghasilkan aroma salad yang samar dan pandangan aneh dari kucing tetangga.
+
+Dalam keputusasaan yang mendekati kepanikan ringan, Barn teringat pada warisan terakhir dari mendiang Bibi Agnez: sebotol kecil berisi pil-pil putih kusam berlabel "ASPIRIN - Edisi Spesial?". Bibi Agnez adalah sosok yang, jika digambarkan dengan ramah, bisa disebut 'eksentrik'. Jika digambarkan dengan jujur, ia adalah wanita yang pernah mencoba merakit pemanggang roti bertenaga surya menggunakan cermin rias dan tiga buah lemon, dengan hasil yang bisa ditebak (dan sedikit berasap). Jadi, 'Edisi Spesial' pada label aspirin itu bisa berarti apa saja, mulai dari dosis ekstra kuat hingga kemungkinan pil itu sebenarnya adalah permen mint yang sudah kedaluwarsa.
+
+"Yah, apa ruginya?" gumam Barn pada debu di rak bukunya, satu-satunya pendengar yang setia (dan tidak menghakimi). Dengan tangan gemetar – entah karena sakit kepala atau antisipasi efek samping yang tidak terduga – ia menelan dua butir pil putih itu dengan segelas air keran yang rasanya sedikit seperti harapan yang pupus.
+
+## Simfoni Statis dan Panggilan ke Tempat Antah Berantah
+
+Alih-alih kelegaan yang menenangkan, yang dirasakan Barn adalah sensasi baru yang aneh. Sakit kepalanya tidak hilang, malah seolah bermutasi. Denyutan tapir polka kini diiringi oleh suara statis radio yang samar, seolah ada stasiun AM dari tahun 1950-an yang mencoba menyiarkan resep kue bolu gagal langsung ke dalam korteks serebralnya. "Tambahkan... *kssshhhk*... tiga butir telur... *grrrzk*... jangan lupa vanili... *bzzzt*... aduk hingga adonan terlihat... *krrrsh*... putus asa?" bisik suara itu.
+
+Kepalanya kini terasa seperti pusat komando misi luar angkasa yang anggarannya dipotong habis-habisan. Panik mulai merayap, bercampur dengan aroma samar kubis dari pelipisnya. Dalam kabut penderitaan dan kemungkinan efek samping farmasi yang meragukan, sebuah ingatan aneh muncul: telepon umum jadul di ujung Jalan Kenangan Pudar.
+
+Bukan sembarang telepon umum. Yang satu ini terbuat dari logam kusam berwarna kesedihan, berdiri menantang waktu dan vandalisme remaja dengan ketabahan yang mengagumkan. Menurut legenda urban lokal – yang hanya dipercaya oleh Barn, seorang pensiunan penjaga mercusuar bernama Kapten Haddock (bukan yang itu), dan mungkin beberapa tupai yang kebetulan mendengar percakapan mereka – telepon itu bukan sekadar alat komunikasi usang. Ia adalah portal. Sebuah gerbang. Sebuah... yah, sebuah telepon umum yang sangat, sangat aneh, yang konon bisa menyambungkan panggilan ke "frekuensi penyembuhan" jika kau tahu nomornya (dan memiliki koin yang tepat, yang menurut gosip berbentuk seperti kancing mantel alien).
+
+"Ini gila," pikir Barn. "Tapi sakit kepala ini lebih gila lagi." Dengan tekad seorang martir yang salah informasi, ia meraih sisa aspirin 'Edisi Spesial' itu – mungkin sebagai jimat, mungkin sebagai bahan bakar portal, logikanya saat ini sefleksibel agar-agar – dan bergegas keluar menuju telepon umum keramat tersebut.
+
+## Operator Otomatis dari Frekuensi Lain
+
+Telepon umum itu berdiri persis seperti yang ia ingat: muram, sedikit berkarat, dan memancarkan aura ketidakpedulian yang mendalam terhadap era digital. Udara di sekitarnya terasa sedikit lebih padat, atau mungkin itu hanya efek sakit kepala dan aspirin Bibi Agnez. Barn merogoh sakunya, mencari koin. Anehnya, yang ia temukan bukanlah koin receh biasa, melainkan sebuah benda pipih bulat berwarna putih kusam, seukuran koin seratus rupiah lama, dan tampak *sangat* mirip dengan aspirin raksasa. Benda ini ada di laci Bibi Agnez, di samping koleksi perangko bergambar jamur berpendar miliknya. "Pasti ini koinnya," putus Barn dengan keyakinan yang sama sekali tidak berdasar.
+
+Dengan hati-hati, ia memasukkan 'koin' aspirin raksasa itu ke dalam slot. Tidak ada bunyi 'klik' yang memuaskan. Tidak ada apa-apa. Lalu, tiba-tiba, telepon itu mulai mengeluarkan suara. Bukan dering panggilan masuk, melainkan dengungan rendah yang beresonansi, seperti paduan suara biksu Gregorian yang sedang berkumur dengan air soda. Getarannya terasa sampai ke tulang kering Barn.
+
+Ragu-ragu, ia mengangkat gagang telepon yang dingin dan berbau samar seperti keputusasaan dan disinfektan murah. Terdengar suara, bukan nada sambung, tapi suara wanita yang tenang, sopan, dan sedikit mekanis, seolah direkam oleh robot yang baru saja menyelesaikan kursus etiket.
+
+"Selamat datang di Layanan Pereda Nyeri Frekuensi Rendah Antar-Waktu. Kualitas panggilan Anda mungkin berfluktuasi tergantung pada anomali temporal terdekat. Untuk sakit kepala akibat terlalu banyak berpikir tentang arti kehidupan, tekan satu. Untuk migrain yang dipicu oleh membaca manual perakitan furnitur Swedia, tekan dua. Untuk pusing tujuh keliling akibat mencoba memahami jadwal kereta api lokal, tekan tiga. Jika Anda tidak sengaja menelepon dari masa lalu atau masa depan yang salah, mohon tutup telepon dan coba lagi setelah kalibrasi ulang chronometer pribadi Anda. Untuk nyeri akibat terjebak dalam rapat dewan kota yang membosankan, silakan tunggu bantuan operator sonik."
+
+Barn tertegun. Otaknya, yang sudah seperti adonan kue gagal, mencoba memproses informasi ini. Antar-Waktu? Operator sonik? Manual furnitur Swedia? Ini jauh lebih rumit dari sekadar sakit kepala. Dalam kebingungannya, ia melakukan satu-satunya hal yang terpikirkan: menekan kombinasi angka acak yang kebetulan merupakan tanggal ulang tahun hamster kesayangannya dulu, Sir Reginald Fluffernutter III (semoga arwahnya tenang di surga hamster). Ia menekan 1-4-0-8.
+
+## Resolusi Aneh dan Keinginan Makan Acar
+
+Sesaat setelah tombol terakhir ditekan, dengungan rendah dari telepon berubah menjadi melodi yang aneh namun menenangkan, seperti suara harpa yang dimainkan di bawah air oleh lumba-lumba yang sangat berbakat. Gelombang suara itu terasa memijat otaknya dari dalam. Suara statis resep kue bolu menghilang. Denyutan tapir polka melambat menjadi irama waltz yang lembut, lalu lenyap sama sekali. Sakit kepalanya... hilang. Benar-benar hilang.
+
+Sebagai gantinya, muncul sensasi baru: keinginan yang luar biasa kuat untuk makan acar timun dan menyanyikan lagu-lagu tentang paus sperma dan petualangan di laut lepas. Ia juga tiba-tiba merasa sangat paham tentang pola migrasi belut Eropa.
+
+Barn berdiri di sana, gagang telepon masih menempel di telinga, merasakan kelegaan sekaligus kebingungan total. Ia tidak tahu apa yang baru saja terjadi. Apakah aspirin itu semacam kunci aktivasi sonik? Apakah telepon umum itu peninggalan teknologi terapi vibrasi akustik yang terlupakan? Apakah Bibi Agnez sebenarnya bukan hanya perakit pemanggang roti gagal, tapi juga insinyur audio antar-frekuensi yang brilian (atau setidaknya sangat aneh)? Pertanyaan-pertanyaan itu berdengung di kepalanya, kini bebas dari rasa sakit, digantikan oleh melodi harpa bawah air yang samar.
+
+Dengan hati-hati, ia meletakkan gagang telepon kembali ke tempatnya. Telepon umum itu kembali diam, meskipun Barn bersumpah ia masih bisa merasakan getaran samar di udara. Ia berbalik dan berjalan pulang, langkahnya sedikit lebih ringan, pikirannya dipenuhi acar timun dan rute pelayaran kuno. Ia menyimpan sisa aspirin 'Edisi Spesial' itu di tempat yang aman. Bukan untuk sakit kepala berikutnya, mungkin. Tapi siapa tahu? Mungkin suatu hari nanti ia ingin mencoba memesan pizza pepperoni dari frekuensi sebelah, sekadar untuk melihat apakah toppingnya juga berbentuk aneh. Atau mungkin ia hanya akan menyimpannya sebagai pengingat malam ketika telepon umum tua dan sebotol aspirin meragukan menyelamatkannya dari serangan tapir polka di dalam kepalanya. Dunia memang tempat yang aneh, pikirnya, terutama di sekitar Jalan Kenangan Pudar setelah matahari terbenam.
+
+---
+**Illustration:** "A slightly bewildered man in mismatched socks cautiously holding the receiver of an old, grimy, ridiculously oversized public payphone. The payphone is emitting faint, colourful soundwaves. Next to the payphone, on the ground, lies a single, comically large aspirin pill shaped like a coin. The man has a faint aura of confusion and a sudden craving for pickles around him, perhaps visualized by floating cartoon pickles. The overall style should be quirky, absurd, and slightly retro."

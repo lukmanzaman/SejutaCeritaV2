@@ -1,0 +1,38 @@
+# Kepala Ikan Membuat Pikiran Tenang Rupanya
+
+### Sebuah Penemuan di Lorong Kegelisahan Diskon
+
+Barnaby Klump menjalani hidupnya dengan tingkat antusiasme yang biasanya hanya ditemukan pada lumut yang sedang mempertimbangkan fotosintesis. Hobinya—mengoleksi manual instruksi yang salah cetak—dianggap aneh bahkan oleh standar para kolektor perangko langka yang bertema jamur. Suatu Selasa sore yang lembap, saat sedang menelusuri tumpukan barang obral di "Serba Ada Tapi Tak Jelas Guna", Barnaby menemukan sesuatu yang bahkan melampaui manual perakitan kursi Swedia yang instruksinya ditulis dalam bahasa Klingon terbalik: sebuah buku mewarnai. Bukan sembarang buku mewarnai, melainkan "Ketenangan Melalui Sisik: Pengalaman Mewarnai Piskatorial". Isinya, tanpa kecuali, hanyalah gambar kepala ikan.
+
+Kepala ikan kakap dengan tatapan kosong. Kepala ikan lele dengan kumis melankolis. Kepala ikan buntal yang tampak terkejut secara permanen. Semuanya digambar dengan detail anatomi yang membuat mahasiswa kedokteran ikan (jika ada) akan mengangguk setuju. Yang lebih aneh adalah bagian "Panduan Penggunaan Optimal" di halaman belakang, yang berisi saran seperti: "Gunakan Gerakan Searah Jarum Jam untuk Sisik Dorsal Kiri" dan "Warna Abu-abu Sirip #7B ('Abu Kelabu Insang Berkilau') sangat direkomendasikan untuk mencapai kejernihan mental tingkat sub-akuatik." Barnaby, yang otaknya secara otomatis tertarik pada instruksi absurd, membelinya seharga potongan harga yang membuatnya curiga buku itu mungkin mengandung kutukan ringan.
+
+### Fenomena Kepala Ikan dan Birokrasi yang Menguap
+
+Kembali ke apartemennya yang secara fungsional bisa digambarkan sebagai "gudang kertas yang disamarkan dengan perabotan", Barnaby mencoba mencari tahu fenomena buku mewarnai kepala ikan ini. Internet, sumber segala kebijaksanaan dan video kucing, memberinya jawaban yang membingungkan. Buku itu ternyata populer secara diam-diam. Ada forum daring yang didedikasikan untuk teknik mewarnai kepala ikan, perdebatan sengit tentang gradasi warna lendir yang tepat, dan keluhan massal tentang kelangkaan kronis krayon "Abu Kelabu Insang Berkilau #7B".
+
+Penasaran, Barnaby mencoba mewarnai kepala ikan tuna sirip biru yang tampak merenungkan pilihan hidupnya. Ia mengikuti instruksi dengan cermat, kecuali bagian krayon #7B yang memang tidak dimilikinya. Ia menggunakan warna abu-abu standar dari merek "Crayon Ceria Cederung Pudar". Hasilnya? Tidak ada ketenangan. Tidak ada kejernihan mental. Yang ada hanyalah gambar kepala ikan berwarna abu-abu yang membosankan dan perasaan samar bahwa ia baru saja menyia-nyiakan sepuluh menit hidupnya yang tak akan kembali.
+
+Rasa frustrasinya, yang biasanya ia simpan untuk manual instruksi pemanggang roti yang menyarankan penggunaan kunci pas ukuran 12, mendorongnya untuk menyelidiki lebih lanjut. Ia menemukan utas konspirasi di sudut gelap internet (di antara teori bumi datar berbentuk donat dan dugaan bahwa burung camar adalah drone pemerintah yang menyamar). Teori itu menyatakan bahwa buku-buku mewarnai kepala ikan adalah proyek rahasia Departemen Apatisme Nasional (DAN)—sebuah lembaga pemerintah yang keberadaannya selalu disangkal dengan nada suara yang sedikit terlalu defensif.
+
+### Misi Mencari Abu-abu yang Paling Dicari
+
+Menurut teori tersebut, kertas buku mewarnai itu dilapisi senyawa bio-reaktif yang dapat menyerap feromon kebosanan yang dilepaskan melalui ujung jari dan napas saat seseorang melakukan aktivitas monoton tingkat tinggi. Desain kepala ikan, dengan detail sisik dan insangnya yang repetitif, dianggap sebagai pemicu kebosanan optimal secara ilmiah. Data dari buku-buku yang telah diwarnai (dan secara misterius "didaur ulang" oleh petugas kebersihan khusus) digunakan untuk mengukur tingkat kebosanan nasional—sebuah metrik penting, rupanya, untuk memprediksi tren pembelian sofa dan popularitas acara realitas televisi. Krayon "Abu Kelabu Insang Berkilau #7B" adalah kuncinya; ia mengandung katalis primer yang mengaktifkan senyawa di kertas. Tanpanya, buku itu hanyalah kertas bergambar ikan mati.
+
+Barnaby, yang sekarang merasa misinya lebih penting daripada mencari tahu mengapa manual blendernya memiliki bab tentang perawatan hamster, memulai perburuan krayon #7B. Perjalanannya membawanya ke toko-toko alat tulis paling suram, bertemu dengan penjaga toko yang matanya lebih kosong dari kepala ikan kod di buku mewarnainya, dan berinteraksi dengan sesama pencari krayon #7B di forum daring—komunitas yang bersatu oleh frustrasi kolektif dan kecintaan pada nuansa abu-abu yang sangat spesifik.
+
+Ia bertemu dengan seorang wanita bernama Agnes Periwinkle yang mengklaim krayon #7B terakhirnya dimakan oleh burung beo tetangganya yang memiliki selera artistik yang aneh. Lalu ada seorang pria bernama Guntur Wibisono yang bersumpah telah melihat truk tanpa tanda mengangkut peti-peti berlabel "AKIB #7B" menuju gedung pemerintahan yang tampak mencurigakan membosankan.
+
+### Klimaks yang Penuh Warna (Abu-abu)
+
+Setelah berminggu-minggu mencari, Barnaby akhirnya menemukan sumbernya: sebuah toko alat tulis kuno yang terjepit di antara tempat pegadaian dan restoran yang mengkhususkan diri pada sup babat. Pemiliknya, seorang pria tua bernama Pak Suroso yang berkomunikasi hanya melalui dengusan dan kedipan mata, memiliki satu kotak terakhir "Abu Kelabu Insang Berkilau #7B" di bawah konter, tersembunyi di balik tumpukan penghapus berbentuk alpukat. Harganya? Setara dengan biaya sewa apartemen Barnaby selama sebulan. Barnaby, dalam momen impulsif yang benar-benar tidak seperti dirinya, membelinya.
+
+Kembali di apartemennya, dengan tangan gemetar karena antisipasi (atau mungkin karena terlalu banyak kopi instan), Barnaby membuka buku mewarnai itu ke halaman kepala ikan salmon yang tampak pasrah. Ia mengambil krayon #7B. Warnanya memang abu-abu yang unik—berkilauan samar, seolah-olah insang ikan sungguhan baru saja menangkap cahaya bulan bawah air. Ia mulai mewarnai, mengikuti instruksi dengan khidmat. Gerakan searah jarum jam. Tekanan yang konsisten. Napas yang teratur.
+
+Saat ia menyelesaikan sisik terakhir di dekat mata ikan yang kuyu itu, sesuatu terjadi. Tidak ada ledakan cahaya atau paduan suara surgawi. Hanya ada dengungan samar dari bawah lantai dan sensasi geli yang aneh di ujung jarinya. Beberapa menit kemudian, bel pintunya berbunyi. Di depan pintu berdiri dua orang berjas abu-abu (bukan #7B, lebih ke arah abu-abu birokrasi standar) dengan ekspresi wajah yang menunjukkan mereka dilatih untuk tidak memiliki ekspresi.
+
+"Barnaby Klump?" tanya salah satu dari mereka, suaranya datar seperti padang garam.
+"Ya?" jawab Barnaby, memegangi krayon #7B seperti jimat pelindung.
+Orang kedua menunjuk ke buku mewarnai di tangannya. "Anda menunjukkan tingkat kebosanan yang menarik secara statistik. Departemen ingin bicara." Ia kemudian menyodorkan sebuah amplop tebal. Isinya bukan surat panggilan, melainkan kupon diskon 50% untuk pembelian buku mewarnai kepala ikan edisi terbaru: "Volume Dua: Dunia Liar Kepala Ikan Air Tawar". Ketenangan, tampaknya, datang dengan kewajiban statistik.
+
+---
+**Illustration:** "A slightly bewildered man, Barnaby Klump, sitting in a cluttered apartment filled with misprinted manuals, nervously clutching a single grey crayon (#7B) while coloring an overly detailed fish head in a coloring book. Outside his window, two men in drab grey suits look up expectantly, one holding a clipboard with a graph showing a sudden spike labeled 'Boredom Quotient'. The style is quirky, slightly absurd, and reminiscent of awkward bureaucratic encounters."

@@ -1,0 +1,44 @@
+# Perang Sendok Di Kota Beton
+
+## Perihal Tekstur dan Peradaban
+
+Kota ini, sebut saja Kota Beton—karena memang dibangun nyaris seluruhnya dari sisa beton proyek jalan layang yang entah kenapa dibatalkan setelah fondasinya telanjur kokoh menusuk perut bumi—adalah medan pertempuran ideologi kuliner yang paling sengit abad ini. Bukan soal politik, bukan soal ekonomi, tapi soal yang jauh lebih fundamental: apakah makanan sebaiknya dikunyah dengan perlawanan berarti (mentah) atau ditelan dengan pasrah nan lembut (bubur)? Dua faksi utama mendominasi lanskap gastronomis kota ini: Kaum Pemakan Mentah Radikal (KPMR), sekumpulan individu yang percaya bahwa api adalah penemuan berlebihan yang merusak nutrisi dan karakter asli bahan pangan, dan Aliansi Pengaduk Bubur Sepanjang Masa (APB), kaum tercerahkan yang memahami bahwa puncak evolusi kuliner adalah ketiadaan tekstur solid.
+
+Saya, Barnabas Gumpalan, dengan bangga berdiri di garda depan APB. Nama 'Gumpalan' mungkin terdengar ironis bagi seorang pemuja kelembutan absolut, tapi percayalah, semangat saya sehalus bubur sumsum yang dimasak sempurna selama delapan jam di atas api arang batok kelapa pilihan. Bagi kami di APB, makanan mentah adalah kemunduran. Itu adalah pengingat zaman ketika nenek moyang kita menggerogoti akar pohon dan berlarian dikejar hewan yang juga ingin menggerogoti mereka. Bubur, di sisi lain, adalah simfoni kelembutan, sebuah pernyataan bahwa umat manusia telah cukup berjuang dan kini layak menikmati makanan yang tidak melawan balik saat masuk mulut.
+
+## Eskalasi Krunchy dan Serangan Lembek
+
+Konflik antara KPMR dan APB bukanlah sekadar debat kusir di forum daring atau saling sindir di kedai kopi (meskipun itu juga terjadi, terutama di kedai kopi yang menyajikan kopi *cold brew* versus kopi seduh lambat). Tidak, ini sudah masuk ranah fisik. Minggu lalu, markas besar APB—sebuah bangunan berbentuk mangkuk raksasa yang ironisnya terbuat dari beton sisa yang sama—dilempari rentetan wortel mini mentah oleh gerilyawan KPMR. Bayangkan kengeriannya! Wortel-wortel oranye itu menghantam dinding beton dengan bunyi *‘tok-tok-tok’* yang menyakitkan telinga, meninggalkan noda tanah dan penghinaan. Kami membalas, tentu saja. Dengan presisi militer, Divisi Serangan Bubur Instan kami menyiram trotoar di depan restoran sushi favorit KPMR, “Mentah Itu Indah”, dengan dua galon bubur ketan hitam panas. Pesan kami jelas: kelembutan akan menang.
+
+Namun, serangan wortel itu membuat saya berpikir. Ada sesuatu yang aneh. KPMR biasanya lebih suka protes diam dengan mengunyah seledri keras-keras di depan umum. Serangan terorganisir? Ini baru. Saya mencium aroma konspirasi, aroma yang lebih tajam dari lobak mentah yang mereka puja-puja itu. Sebagai Kepala Divisi Intelijen dan Pengadukan Strategis APB (ya, kami punya struktur organisasi yang sangat, sangat rinci), adalah tugas saya untuk mengungkapnya.
+
+## Penyelidikan di Tengah Aroma Timun
+
+Penyelidikan saya dimulai dengan langkah-langkah investigatif standar: mengamati tempat sampah di belakang markas KPMR (isinya, seperti diduga, hanya batang brokoli dan kulit alpukat), menyamar sebagai peminat *raw food* di seminar mereka (saya hampir muntah saat dipaksa mencoba jus rumput gandum), dan menyadap saluran telepon internal mereka (yang isinya kebanyakan perdebatan sengit tentang tingkat kematangan optimal sebuah tomat).
+
+Petunjuk pertama datang dari sebuah brosur diskon alat *food processor* super canggih yang tercecer di dekat lokasi serangan wortel. Aneh. Bukankah KPMR anti pengolahan? Lalu, salah satu agen lapangan kami (seorang pensiunan guru TK yang ahli menyelinap) melaporkan adanya pertemuan rahasia anggota elite KPMR di sebuah toko bahan kimia industri. Bahan kimia? Untuk apa? Membuat saus *vinaigrette* yang lebih menggigit?
+
+Puncaknya adalah kemunculan sosok misterius yang disebut-sebut sebagai ‘Profesor Al Dente’. Nama ini beredar di kalangan internal KPMR sebagai otak di balik strategi baru mereka. Al Dente? Itu kan istilah untuk pasta yang dimasak pas, tidak terlalu lembek, tidak terlalu keras. Sungguh sebuah penghinaan bagi kedua belah pihak! Siapa orang ini? Apakah dia agen ganda? Atau lebih buruk lagi, seorang moderat kuliner? Pikiran itu saja sudah membuat perut saya mulas, lebih mulas dari efek samping kebanyakan makan bubur kacang hijau tanpa santan.
+
+## Tabir Terbuka di Sarang Kekerasan Tekstural
+
+Dengan tekad sekuat panci presto, saya memutuskan melakukan misi paling berbahaya: menyusup ke markas KPMR saat mereka mengadakan Rapat Akbar Tahunan bertajuk “Menggugat Kelembekan: Sebuah Manifesto Gigitan”. Saya menyamar menggunakan wig dari serat nanas dan kacamata hitam besar, berpura-pura menjadi perwakilan dari ‘Gerakan Makan Batu Internasional’ (sebuah organisasi fiktif yang saya yakin akan mereka sambut dengan tangan terbuka).
+
+Di dalam markas mereka—sebuah gudang tua yang didekorasi dengan instalasi seni dari akar bit dan tulang ikan—saya berhasil menyelinap ke ruang arsip. Di sana, di antara tumpukan resep salad tanpa saus dan diagram anatomi sayuran, saya menemukan sebuah folder berlabel “Proyek Bubur Vs Mentah: Analisis Dampak Psikologis Konflik Tekstural Buatan Skala Urban”. Jantung saya berdegup kencang, lebih kencang dari blender yang menghancurkan kacang mete mentah.
+
+Isi folder itu menghancurkan seluruh fondasi keyakinan saya. Dokumen-dokumen di dalamnya, lengkap dengan grafik, data statistik, dan catatan kaki akademis yang membosankan, mengungkapkan bahwa seluruh perseteruan antara APB dan KPMR adalah sebuah eksperimen sosial raksasa. Dirancang, didanai, dan dimonitor oleh… Profesor Al Dente. Tujuannya? Mengumpulkan data untuk tesis doktoralnya di Fakultas Psikologi Massa dan Kebosanan Eksistensial, Universitas Kota Beton. Judul tesisnya: *“Pengaruh Perbedaan Preferensi Tekstur Makanan Terhadap Kohesi Sosial dan Agresi Kelompok dalam Masyarakat Urban yang Jenuh Hiburan”*.
+
+Perang kami, keyakinan kami, serangan wortel, siraman bubur ketan hitam… semuanya hanya variabel dalam penelitian seorang mahasiswa S3 yang ambisius. Tapi kejutan terbesar belum berakhir. Di halaman terakhir folder itu, ada foto sang profesor. Wajahnya… familiar. Sangat familiar. Profesor Al Dente, sang dalang di balik perang sendok ini, tidak lain adalah Dr. Serena Renyah, mantan pacar saya semasa kuliah. Kami putus karena perbedaan pendapat fundamental tentang apakah roti bakar sebaiknya garing di seluruh permukaan atau hanya di tepinya. Rupanya, dia tidak pernah benar-benar melupakan perdebatan itu. Dan kini dia menggunakannya sebagai dasar untuk memanipulasi seluruh kota.
+
+## Sendok di Persimpangan Jalan
+
+Saya keluar dari markas KPMR dengan perasaan campur aduk antara mual, marah, dan sedikit… lapar. Seluruh hidup saya, dedikasi saya pada kelembutan bubur, kebencian saya pada kekerasan tekstural makanan mentah… ternyata hanya bidak dalam permainan akademis mantan kekasih saya yang problematik.
+
+Apa yang harus saya lakukan? Mengungkap kebenaran ini pada dunia? Mengakhiri perang konyol ini dan membuat ratusan anggota APB dan KPMR kehilangan tujuan hidup mereka yang absurd? Atau… diam saja, membiarkan Serena menyelesaikan tesisnya (yang mungkin memang brilian, harus saya akui), dan terus menikmati peran saya sebagai pejuang bubur?
+
+Saya berjalan gontai menuju warung bubur favorit saya, memesan semangkuk bubur sumsum ekstra lembut tanpa topping apa pun. Sambil menyendok suapan pertama yang meluncur mulus di tenggorokan, saya memandang hiruk pikuk Kota Beton di luar jendela. Di seberang jalan, beberapa anggota KPMR sedang melakukan protes dengan mengunyah bengkuang secara serempak. Di sisi lain, sekelompok anggota APB sedang latihan formasi menyiram bubur.
+
+Mungkin, pikir saya sambil menyendok lagi, sedikit drama absurd memang dibutuhkan di kota seabu-abu beton ini. Mungkin tesis Serena ada benarnya. Mungkin… roti bakar memang lebih enak kalau garing di tepinya saja. Tapi soal itu, saya akan menyimpannya untuk diri sendiri. Perang harus terus berlanjut. Setidaknya sampai Serena lulus ujian disertasinya.
+
+---
+**Illustration:** "A chaotic city street scene made mostly of grey concrete. On one side, people in militant green uniforms (KPMR) are angrily throwing raw carrots like grenades towards a giant bowl-shaped building. On the other side, people in soft white uniforms (APB) are strategically pouring thick, dark porridge from buckets onto the sidewalk in front of a sushi restaurant named 'Raw is Beautiful'. In the middle, a lone figure looking suspiciously like a professor with wild hair (Prof. Al Dente/Serena) is discreetly taking notes on a clipboard, looking academically thrilled by the mayhem. The overall tone should be absurdly serious yet utterly ridiculous."

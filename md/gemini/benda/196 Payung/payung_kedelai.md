@@ -1,0 +1,44 @@
+# Bencana Leguminosa Melanda Distrik Tujuh
+
+## Pagi yang Teratur dan Ancaman Polkadot
+
+Barnaby Flutterwing memulai harinya seperti biasa: dengan secangkir teh Earl Grey yang diseduh tepat 4 menit 17 detik dan pemeriksaan menyeluruh terhadap Tempat Penyimpanan Payung Resminya (TPPR). Pagi itu, jantungnya berdebar sedikit lebih kencang dari biasanya. Payung hitamnya, model standar keluaran Departemen Pengaturan Hal-Hal Sepele (DPHHS), Divisi Curah Hujan Minor, tampak miring sekitar 3,7 derajat dari posisi vertikal sempurna. Ini adalah pelanggaran serius terhadap Peraturan TPPR pasal 12, sub-pasal 4b, paragraf ketiga. Barnaby mencatat anomali ini dalam buku log pribadinya, menggunakan pena tinta biru standar DPHHS (warna hitam hanya untuk insiden tingkat B atau lebih tinggi).
+
+Di luar jendela apartemennya di Distrik Tujuh, kehidupan berjalan seperti biasa, yang berarti sangat, sangat membosankan, kecuali jika Anda menghitung obsesi kolektif yang membingungkan terhadap kedelai. Distrik Tujuh sedang bersiap untuk Festival Kedelai Tahunan ke-57, sebuah acara yang melibatkan parade traktor lambat, kompetisi menatap kacang kedelai terlama, dan puncaknya, peresmian patung mentega kedelai seukuran kuda poni. Barnaby pribadi menganggap kedelai sebagai leguminosa yang tidak bisa dipercaya. Bentuknya terlalu bulat, terlalu seragam. Mencurigakan.
+
+"Mereka merencanakan sesuatu, biji-bijian kecil licik itu," gumam Barnaby sambil mengoleskan selai jeruk pada roti panggangnya (selai kedelai dilarang keras di apartemennya berdasarkan memorandum internal yang dibuatnya sendiri).
+
+Hari itu juga ditandai dengan penampakan Profesor Quentin Quibble di taman kota, mengoceh kepada sekumpulan pensiunan yang tampak bingung tentang potensi evolusioner kedelai. "Bukan sekadar makanan, Tuan-tuan dan Nyonya-nyonya!" seru Profesor Quibble, melambai-lambaikan seikat edamame layu. "Ini adalah langkah selanjutnya! Kedelai menyimpan cetak biru kesadaran kosmik! Mereka berkomunikasi melalui getaran subsonik yang hanya bisa dideteksi oleh alat yang baru saja saya patenkan – Vibro-Soya-Meter!" Alat tersebut tampak mencurigakan seperti kaleng biskuit bekas dengan antena televisi bengkok menempel di atasnya.
+
+Namun, gangguan terbesar pagi itu datang dalam bentuk Agnes Periwinkle, tetangga sebelah Barnaby. Dia melenggang keluar gedung, memutar-mutar payung baru berwarna kuning cerah dengan polkadot hijau limau raksasa. Polkadot! Sebuah pola yang secara inheren kacau dan tidak teratur. Barnaby mencatatnya dalam log-nya: "Subjek A. Periwinkle menunjukkan perilaku menyimpang melalui pemilihan pelindung hujan non-standar. Potensi ancaman terhadap ketertiban umum. Warna: Kuning Menyilaukan (Kode Pelanggaran Warna 7G). Pola: Polkadot Anarkis (Kode Pelanggaran Pola 12Z)." Payung itu tampak menantang langit biru yang cerah, sebuah tindakan provokasi yang jelas.
+
+## Insiden Kedelai di Sektor 4B
+
+Siang harinya, saat Barnaby sedang sibuk mengarsip ulang formulir permintaan penjepit kertas (revisi 17.3c), sesuatu yang aneh terjadi. Langit, yang tadinya cerah tanpa awan, tiba-tiba menjatuhkan... kedelai. Bukan hujan air, bukan hujan es, tapi hujan butiran-butiran kedelai kering yang berjatuhan dengan bunyi 'plok-plok' lembut di jendela dan atap.
+
+Kepanikan ringan melanda Distrik Tujuh, atau setidaknya, gangguan jadwal teh sore. Barnaby, terlatih dalam prosedur darurat DPHHS (meskipun biasanya melibatkan tumpahan kopi atau staples macet), segera mengaktifkan 'Mode Investigasi Primer'. Dia keluar dengan hati-hati, membawa payung hitamnya yang sedikit miring sebagai perisai darurat dan sebuah kantong sampel steril (yang biasanya digunakan untuk mengumpulkan serat karpet mencurigakan).
+
+"Ini pasti ulah polkadot itu!" pikir Barnaby, matanya menyipit ke arah apartemen Agnes. Payung kuning-hijau itu tidak terlihat. Mencurigakan. Pasti sedang diisi ulang dengan amunisi kedelai.
+
+Hujan kedelai hanya melanda beberapa blok, tepatnya Sektor 4B menurut peta jaringan pipa gas distrik (yang kebetulan digunakan Barnaby untuk semua keperluan navigasi). Profesor Quibble muncul entah dari mana, berlarian dengan Vibro-Soya-Meter-nya berdengung gembira. "Saya tahu! Saya tahu!" teriaknya. "Ini adalah Komunikasi Kedelai Tingkat Lanjut! Mereka mencoba memberi tahu kita rahasia alam semesta! Atau mungkin hanya resep tahu yang enak!"
+
+Barnaby mengabaikan Profesor yang eksentrik itu. Dia punya teori sendiri, yang melibatkan frekuensi sonik dari polkadot Agnes yang mengganggu medan kuantum lokal dan mematerialisasikan kedelai dari udara tipis. Itu satu-satunya penjelasan logis, menurut standar logikanya yang sangat spesifik. Dia mulai mengumpulkan sampel kedelai, mencatat ukuran, warna, dan tingkat kekeringan masing-masing butir pada formulir 'Laporan Benda Jatuh Tak Dikenal (Organik)' – formulir 88-Kilo.
+
+Penyelidikannya (yang sebagian besar melibatkan mengukur diameter kedelai dengan penggaris DPHHS presisi dan mengintip ke tempat sampah Agnes) membawanya ke belakang pabrik tahu 'Sumber Rejeki' yang terbengkalai di ujung Sektor 4B. Pabrik itu tutup seminggu sebelumnya secara misterius. Di halaman belakang, tersembunyi di balik terpal kumuh, terdapat gunung kedelai kering setinggi tiga meter. Ini adalah anomali statistik yang signifikan. Barnaby mencatatnya.
+
+## Kebenaran yang Mengecewakan dan Fungsi Tak Terduga dari Kemiringan Payung
+
+Kenyataannya, seperti biasa, jauh lebih membosankan dan sedikit lebih lengket dari teori konspirasi polkadot Barnaby. Pemilik pabrik tahu 'Sumber Rejeki', Pak Suryo, dalam keputusasaannya menghadapi kebangkrutan, telah mencoba resep fermentasi super rahasia yang ia 'pinjam' dari catatan Profesor Quibble yang tercecer di taman (Profesor cenderung ceroboh dengan penemuannya). Resep itu seharusnya menghasilkan tahu sutra paling lembut di dunia. Sayangnya, Pak Suryo salah membaca instruksi dan menggunakan ragi roti kadaluwarsa alih-alih kultur bakteri yang benar.
+
+Hasilnya bukanlah tahu sutra, melainkan reaksi fermentasi eksplosif yang tak terkendali di dalam tong penyimpanan kedelai raksasa. Tekanan gas yang masif akhirnya meledakkan atap pabrik, melontarkan berton-ton kedelai kering ke atmosfer rendah di atas Sektor 4B, yang kemudian jatuh kembali sebagai hujan leguminosa yang membingungkan. Gunung kedelai di halaman belakang adalah sisa-sisa bahan baku yang belum sempat meledak.
+
+Sementara itu, Barnaby, frustrasi karena tidak menemukan bukti keterlibatan Agnes, memutuskan untuk mengatasi masalah payungnya yang miring. "Ketidakstabilan struktural tidak bisa ditoleransi!" gumamnya. Dengan kesal, ia membenturkan ujung payung hitamnya yang sedikit miring itu ke trotoar di depan pabrik tahu yang terbengkalai.
+
+Tanpa sepengetahuannya, ujung logam payung itu mengenai penutup akses darurat yang terhubung (melalui serangkaian keputusan perencanaan kota yang benar-benar tidak masuk akal dari tahun 1978) ke sistem sprinkler internal pabrik tahu. Benturan itu, secara kebetulan, memicu sistem. Air menyembur dari dalam pabrik, membasahi sisa kedelai yang masih berasap dan secara efektif menghentikan potensi ledakan sekunder. Hujan kedelai berhenti.
+
+Barnaby, tidak menyadari perannya dalam mencegah bencana lebih lanjut, hanya merasa puas karena payungnya sekarang tampak sedikit lebih lurus. Dia kembali ke mejanya untuk menyelesaikan Laporan 88-Kilo.
+
+Dalam laporannya, Barnaby Flutterwing menyimpulkan bahwa insiden hujan kedelai kemungkinan besar disebabkan oleh kombinasi fenomena meteorologi yang belum pernah terjadi sebelumnya dan kemungkinan gangguan atmosferik yang dipicu oleh penggunaan pelindung hujan non-regulasi (dia melampirkan foto payung polkadot Agnes sebagai Bukti C). Ledakan pabrik tahu dan peran Profesor Quibble sama sekali tidak disebutkan, karena tidak ada kolom yang sesuai pada formulir tersebut. Payungnya yang sedikit miring, yang secara tidak sengaja menyelamatkan sebagian Distrik Tujuh dari lapisan kedelai kedua, hanya dicatat dalam log pribadinya sebagai "Anomali struktural minor, telah diperbaiki melalui aplikasi gaya kinetik terkontrol." Semuanya kembali normal, atau setidaknya, senormal mungkin di Distrik Tujuh.
+
+---
+**Illustration:** "A bewildered man in a slightly-too-small official uniform (Barnaby) standing under a localized rain of soybeans, meticulously trying to catch individual beans with tweezers and put them into a sterile sample bag, while in the background, an eccentric professor (Quibble) joyfully holds a tin can with a bent antenna towards the sky, and a brightly colored yellow umbrella with huge green polka dots peeks out from a nearby window. The scene should feel mundane yet utterly absurd."

@@ -1,0 +1,44 @@
+# Kotak Kayu Pendingin Roti
+
+## Hari yang Seperti Biasa Saja Kecuali Tidak
+
+Barnaby Higgins menjalani hidupnya dengan presisi seorang ahli bedah saraf yang kebetulan mengoperasi jeli. Setiap pagi, ia tiba di Kantor Klasifikasi Pola Awan Stratus Tingkat Rendah (KKPASTIRE) tepat pukul 08:00, meletakkan tas kerjanya di sudut kiri mejanya (sudut yang telah diukur dengan penggaris laser pinjaman dari departemen sebelah), dan mengeluarkan harta karunnya: sebuah kotak pensil kayu cedar.
+
+Ini bukan sembarang kotak pensil. Ini adalah pusaka keluarga Higgins, diwariskan turun-temurun, konon dibuat dari pohon cedar terakhir di Pulau Baffin sebelum pulau itu secara misterius tenggelam karena kelebihan beban populasi walrus. Barnaby merawatnya lebih baik daripada merawat tanaman kaktusnya, Reginald, yang sejujurnya lebih mirip korban perang daripada flora. Di dalam kotak itu tersimpan koleksi pensil grafit 2B-nya, diraut dengan sudut kemiringan yang sama persis (32.7 derajat, jika Anda penasaran).
+
+Hari itu berjalan seperti 4.782 hari sebelumnya di KKPASTIRE. Ada dengungan samar komputer, aroma kopi basi yang samar-samar mengkhianati ambisi manajemen untuk meningkatkan moral, dan tentu saja, klasifikasi awan stratus. Barnaby baru saja berhasil mengklasifikasikan awan nomor 78-B ("Agak Mirip Bebek Karet yang Kecewa") ketika lift berbunyi.
+
+Dari dalam lift muncul Profesor Quentin Quibble, kepala Laboratorium Kriogenik Eksperimental Terapan (yang berbagi gedung dan, sayangnya, anggaran kopi dengan KKPASTIRE). Profesor Quibble adalah tipe ilmuwan yang Anda bayangkan jika Anda meminta seorang anak berusia enam tahun menggambar ilmuwan: rambut acak-acakan, kacamata tebal sebelah, dan jas lab dengan noda misterius yang mungkin berasal dari blueberry atau mungkin antimateri. Hari ini, ia membawa sebuah wadah logam kecil yang mengeluarkan asap dingin tipis. Bentuknya, secara kebetulan yang sangat tidak menguntungkan, hampir identik dengan kotak pensil Barnaby, hanya saja terbuat dari logam kusam, bukan kayu cedar yang hangat.
+
+## Pertukaran yang Membekukan dan Membingungkan
+
+Pertemuan mereka terjadi di depan mesin penjual otomatis yang terkenal karena hanya mengeluarkan minuman rasa "Kejutan Jeruk" (kejutan biasanya adalah bahwa rasanya tidak seperti jeruk sama sekali). Profesor Quibble, dalam antusiasmenya menjelaskan teori terbarunya tentang bagaimana nitrogen cair bisa digunakan untuk menciptakan roti panggang yang renyah secara abadi, secara tidak sengaja meletakkan wadah logamnya di sebelah kotak pensil Barnaby yang diletakkan Barnaby sejenak untuk mencari koin receh yang selalu bersembunyi di lapisan terdalam sakunya.
+
+Dalam sepersekian detik kebingungan antara memilih antara "Kejutan Jeruk" atau menyerah pada dehidrasi, Barnaby meraih apa yang dia pikir adalah kotak pensilnya. Profesor Quibble, sambil bergumam tentang titik beku gluten, mengambil apa yang dia pikir adalah wadah nitrogen cairnya. Keduanya berpisah, tidak menyadari malapetaka skala kecil yang baru saja mereka ciptakan.
+
+Barnaby kembali ke mejanya, merasakan sensasi dingin yang aneh dari "kotak pensil"-nya. Ketika asap tipis mulai mengepul darinya, kepanikan mulai merayap di tulang punggungnya seperti seekor kelabang yang mengenakan sepatu es. "Ini... ini bukan kayu cedar," bisiknya, matanya melebar ngeri. Reginald si kaktus tampak mengangguk setuju, atau mungkin hanya bergoyang karena angin dari AC.
+
+Sementara itu, di laboratoriumnya, Profesor Quibble menatap kotak kayu di tangannya dengan bingung. "Aneh," gumamnya. "Sampel nitrogenku terasa... hangat. Dan berbau seperti lemari pakaian kakek." Ia mengangkat kotak itu ke telinganya. "Dan sedikit berderak." Ia memutuskan ini pasti efek samping baru dari proses pembekuan super cepat yang sedang ia kembangkan. Dengan semangat, ia membuka kotak itu dan mencoba menuangkan isinya ke roti panggang yang sudah disiapkan. Yang keluar, tentu saja, bukanlah cairan super dingin, melainkan selusin pensil grafit 2B yang terawat sempurna. Roti panggang itu sekarang memiliki hiasan grafit yang sangat tidak menggugah selera.
+
+## Birokrasi Dingin dan Penemuan Mikro
+
+Kepala Departemen Barnaby, Agnes Periwinkle, adalah wanita yang percaya bahwa alam semesta akan runtuh jika formulir tidak diisi rangkap tiga dengan tinta biru (bukan hitam, dan pasti bukan bolpoin gel). Ketika Barnaby, dengan tangan gemetar dan memegang wadah berasap, mencoba melaporkan kehilangan kotak pensilnya dan penemuan wadah misterius, Agnes segera mengaktifkan "Protokol Benda Asing Berpotensi Membahayakan Properti Kantor Tingkat Gamma".
+
+Ini melibatkan pengisian Formulir 7B-Alpha ("Laporan Penemuan Objek Tak Dikenal"), Formulir 9C-Delta ("Pernyataan Potensi Bahaya Tumpahan"), dan yang paling ditakuti, Formulir 12F-Omega ("Permohonan Investigasi Lintas Departemen dengan Kemungkinan Penggunaan Pita Pembatas"). Sementara Barnaby bergulat dengan birokrasi, Profesor Quibble, yang menyadari kesalahannya setelah mencoba menulis persamaan kompleks dengan pensil di roti panggangnya, bergegas kembali ke area mesin penjual otomatis, berharap menemukan wadah nitrogennya yang asli.
+
+Klimaks terjadi di koridor utama KKPASTIRE. Barnaby, dikejar oleh Agnes yang mengacungkan bundel formulir, bertabrakan dengan Profesor Quibble yang sedang memegang kotak pensil kayu cedar seolah-olah itu adalah artefak alien. Wadah logam berasap terlempar ke udara, mendarat dengan bunyi dentang lembut di atas tumpukan laporan awan stratus. Kotak pensil Barnaby juga terjatuh, tutupnya terbuka saat menghantam lantai linoleum yang kusam.
+
+Bukan hanya pensil yang tumpah keluar. Di antara pensil-pensil itu, ada sebuah gulungan mikrofilm kecil yang tersembunyi di dasar kotak. Gulungan yang tampak tua dan rapuh.
+
+Agnes, yang naluri birokratnya lebih tajam dari indra penciuman anjing pelacak, segera mengenali logo samar pada gulungan itu. Itu adalah logo perusahaan minuman soda "FizzBang Cola" yang legendaris, yang formula rahasianya hilang secara misterius lima puluh tahun lalu, memicu teori konspirasi yang melibatkan mata-mata industri, penculikan alien, dan seekor tupai yang sangat cerdas. Ternyata, kakek buyut Barnaby, pembuat kotak pensil itu, bukan hanya penebang pohon, tapi juga kepala ahli kimia FizzBang Cola yang eksentrik. Dia menyembunyikan formula itu di tempat paling tidak terduga: di dalam kotak pensil kesayangannya.
+
+Wadah logam yang berasap itu? Setelah diselidiki (menggunakan Formulir Investigasi Benda Mencurigakan 4G-Epsilon), ternyata Profesor Quibble salah mengambil tabung. Itu bukan nitrogen cair, melainkan hanya sebongkah besar es kering yang ia beli dari truk es krim untuk "eksperimen pendinginan darurat" setelah nitrogen cair aslinya menguap karena ia lupa menutup wadahnya dengan benar. Asap itu hanyalah sublimasi biasa.
+
+## Akhir yang Tidak Begitu Rapi
+
+Situasi berakhir dengan kekacauan yang membingungkan. Barnaby hanya ingin kotak pensilnya (dan pensil-pensilnya) kembali. Profesor Quibble sekarang terobsesi dengan mikrofilm itu, yakin ia bisa menggunakan formula soda untuk meningkatkan kerenyahan roti panggangnya. Agnes Periwinkle berada di ambang kehancuran saraf, terjebak antara kewajiban melaporkan penemuan bersejarah ini (menggunakan Formulir 1A-Supernova) dan ketakutan akan audit besar-besaran dari kantor pusat FizzBang Cola (yang ternyata diam-diam mendanai penelitian pola awan stratus selama ini, karena alasan yang terlalu rumit dan bodoh untuk dijelaskan).
+
+Mereka bertiga berdiri di koridor, berdebat sengit tentang hak kepemilikan mikrofilm, sementara wadah es kering terus mengeluarkan asap tipis dengan sedihnya, dan di laboratorium sebelah, roti panggang Profesor Quibble mulai mengeluarkan bau gosong yang jelas. Reginald si kaktus, dari ambang pintu kantor Barnaby, tampak menyaksikan semuanya dengan ketabahan yang hanya bisa dimiliki oleh makhluk sukulen yang telah melihat terlalu banyak keanehan birokrasi. Hari itu, tidak ada awan stratus yang diklasifikasikan lagi.
+
+---
+**Illustration:** "A chaotic office corridor scene in the style of a slightly absurd, vintage comic book. A flustered man in a suit (Barnaby) and an eccentric scientist with wild hair (Prof. Quibble) are awkwardly grappling over a small wooden pencil box, spilling pencils and a tiny microfilm roll. A stern woman in a severe suit (Agnes) stands nearby, brandishing a thick stack of forms like a weapon. In the background, a metal container emits faint smoke near a vending machine labeled 'Surprise Orange?', and a neglected cactus in a pot looks on with stoic indifference. The overall mood is one of bureaucratic panic mixed with scientific mishap."

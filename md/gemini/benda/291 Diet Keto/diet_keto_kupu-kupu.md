@@ -1,0 +1,46 @@
+# Mentega Terbang Di Langit Senja
+
+## Epidemi Ketosis dan Invasi Lepidoptera
+
+Di kota kecil bernama Pinggiran Kota Ambruk—yang lebih terkenal karena jumlah lubang di jalannya daripada prestasi warganya—sebuah fenomena baru sedang melanda dengan kekuatan badai tropis yang diberi pemanis buatan. Fenomena itu adalah diet keto. Bukan sekadar diet, ini sudah menjadi semacam kultus. Orang-orang tidak lagi membicarakan cuaca atau skor sepak bola; percakapan di warung kopi kini didominasi oleh perdebatan sengit tentang rasio lemak-protein yang ideal dan bahaya laten sebuah wortel.
+
+Adalah Budi Santoso, seorang pustakawan lokal yang hidupnya lebih banyak dihabiskan di antara rak-rak berdebu daripada di pusat kebugaran, yang pertama kali menyadari korelasi aneh. Sejak demam keto melanda kota, bukan hanya lingkar pinggang beberapa warga yang (konon) menyusut, tapi populasi spesies kupu-kupu tertentu—yang oleh Budi dijuluki *Lepidoptera Ketoensis* karena alasan yang akan segera jelas—meledak secara eksponensial. Kupu-kupu ini memiliki pola sayap yang aneh, seperti motif abstrak yang dilukis oleh seniman yang sedang sangat, sangat lapar akan karbohidrat.
+
+Semula, kehadiran mereka cukup menyenangkan. Beberapa kupu-kupu berwarna cerah beterbangan di taman. Namun, "beberapa" segera menjadi "banyak", lalu "terlalu banyak", dan akhirnya "YA TUHAN, APAKAH INI AKHIR DUNIA VERSI RENDAH LEMAK?" Kupu-kupu itu ada di mana-mana. Mereka hinggap di antena TV, menyusup ke dalam kotak surat, dan bahkan beberapa kali dilaporkan mencoba kawin dengan sepotong alpukat yang dibiarkan terlalu lama di meja dapur.
+
+## Sang Guru Keto dan Ilmuwan Bingung
+
+Biang keladi demam keto di Pinggiran Kota Ambruk adalah seorang wanita paruh baya bernama Ibu Ratna, yang memiliki karisma seorang pemimpin sekte dan kecintaan pada mentega yang nyaris bersifat religius. Setiap pagi, ia memimpin sesi "Kopi Mentega Bersama" di alun-alun kota, di mana para pengikutnya dengan khidmat menyeruput kopi hitam yang dicampur dengan bongkahan mentega tawar.
+
+Ketika populasi kupu-kupu mulai tak terkendali, Ibu Ratna, dengan senyum penuh keyakinan, menyatakan bahwa ini adalah "Manifestasi Aura Pembakaran Lemak". Menurutnya, tubuh para penganut keto yang suci memancarkan energi positif yang menarik makhluk-makhluk indah ini. "Lihatlah!" serunya pada suatu pagi, menunjuk segerombolan kupu-kupu yang sedang mengerubungi tempat sampah berisi kulit alpukat. "Alam semesta mengakui pengorbanan kita terhadap roti!" Para pengikutnya mengangguk setuju, beberapa bahkan mencoba berkomunikasi dengan kupu-kupu menggunakan bahasa isyarat yang rumit, yang sepertinya hanya membuat serangga itu bingung.
+
+Sementara itu, Dr. Arifin, satu-satunya entomologis (ahli serangga) di kota—sebuah profesi yang biasanya sama menariknya dengan mengamati cat mengering—mendadak menjadi pusat perhatian. Awalnya, ia menduga pestisida baru atau polusi dari pabrik kerupuk di pinggir kota (yang terkenal karena asapnya berbau udang samar-samar) sebagai penyebabnya. Namun, setelah serangkaian tes yang melibatkan jaring kupu-kupu raksasa dan analisis sampel udara yang membosankan, semua teorinya gugur. Kupu-kupu itu sehat walafiat, bahkan tampak lebih bersemangat dari biasanya. "Secara ilmiah," katanya dalam sebuah konferensi pers yang dihadiri tiga wartawan lokal dan seekor kucing penasaran, "Saya tidak tahu apa yang sedang terjadi. Mungkin mereka hanya... bahagia?"
+
+## Walikota Melawan Kupu-Kupu
+
+Situasi ini menjadi mimpi buruk bagi Pak Walikota, seorang pria gempal dengan fobia kupu-kupu yang parah (lepidopterophobia, jika Anda ingin terdengar pintar). Setiap kali seekor kupu-kupu terbang terlalu dekat, ia akan menjerit seperti disengat listrik dan bersembunyi di bawah mejanya. Rapat dewan kota menjadi kacau karena Pak Walikota lebih sibuk mengibaskan tangannya ke udara daripada membahas anggaran perbaikan jalan.
+
+Dalam kepanikannya, Pak Walikota meluncurkan serangkaian "Strategi Pengendalian Lepidoptera" yang semakin absurd. Pertama, ia memerintahkan pemasangan kipas angin industri raksasa di setiap sudut kota untuk "meniup" kupu-kupu itu pergi. Hasilnya? Kupu-kupu itu hanya terbang sedikit lebih cepat dan beberapa warga kehilangan topi mereka. Kemudian, ia mencoba menyemprotkan larutan air gula ke seluruh kota, berharap kupu-kupu itu akan "terlalu kenyang" untuk terbang. Yang terjadi justru menarik lebih banyak lebah dan semut, menciptakan masalah baru yang lengket. Strategi terakhirnya adalah membagikan jaring kupu-kupu gratis kepada warga, yang dengan cepat disalahgunakan anak-anak untuk menangkap topi Pak Walikota yang terbang ditiup kipas angin raksasa.
+
+## Penemuan di Perpustakaan dan Minyak Ajaib
+
+Di tengah kekacauan ini, Budi Santoso melakukan apa yang selalu dilakukannya ketika dunia luar terasa terlalu aneh: ia mengubur diri di perpustakaan. Sambil menghindari kupu-kupu yang entah bagaimana berhasil menyelinap masuk melalui ventilasi, ia menelusuri arsip-arsip tua kota. Di sebuah buku catatan lusuh milik seorang ahli botani amatir dari abad ke-19, ia menemukan petunjuk. Catatan itu menyebutkan tentang lonjakan populasi kupu-kupu serupa, meskipun dalam skala yang jauh lebih kecil, yang terjadi bersamaan dengan mekarnya bunga liar langka yang dijuluki "Bunga Minyak Malam". Bunga ini, menurut catatan itu, mengeluarkan aroma khas yang "berminyak" dan menarik perhatian kupu-kupu tertentu.
+
+Sebuah bola lampu metaforis menyala di atas kepala Budi. Ia teringat akan salah satu produk andalan Ibu Ratna: "Minyak Alpukat Ajaib Murni Ketogenik". Minyak ini, yang diklaim Ibu Ratna dapat "mempercepat pembakaran lemak hingga ke tingkat seluler," selalu tercium agak aneh, seperti... bunga berminyak.
+
+Dengan tekad seorang detektif yang kekurangan kafein, Budi berhasil mendapatkan sampel minyak itu (ia harus berpura-pura tertarik pada keto dan mendengarkan ceramah Ibu Ratna selama 45 menit tentang kejahatan nasi). Ia membawanya ke laboratorium universitas di kota sebelah (dengan menyuap seorang mahasiswa kimia menggunakan voucher buku). Hasilnya mengejutkan: Minyak Alpukat Ajaib itu ternyata bukan berasal dari alpukat biasa. Analisis kimia menunjukkan bahwa bahan utamanya adalah ekstrak pekat dari *Oleandra Nocturna*, nama ilmiah dari Bunga Minyak Malam yang langka itu!
+
+Ternyata, aroma minyak ini, ketika bercampur dengan tingginya kadar keton yang dikeluarkan melalui napas dan keringat para penganut keto, menciptakan semacam afrodisiak super bagi *Lepidoptera Ketoensis*. Mereka menjadi gila kawin, bertelur di mana-mana (terutama di dekat sumber aroma, seperti tempat sampah Ibu Ratna), dan meledakkan populasi mereka sendiri. Ibu Ratna, entah sengaja atau tidak (Budi curiga ia tahu lebih banyak daripada yang ia katakan), telah secara tidak sengaja mengubah Pinggiran Kota Ambruk menjadi surga perkembangbiakan kupu-kupu bermotif aneh.
+
+## Resolusi yang Agak Lengket
+
+Budi mempresentasikan temuannya dalam rapat kota darurat (yang diadakan di aula bebas kupu-kupu dengan penjagaan ketat). Awalnya, tidak ada yang percaya. Gagasan bahwa diet rendah karbohidrat dan minyak bunga langka bisa menyebabkan invasi kupu-kupu terdengar seperti plot film B-movie. Namun, ketika Dr. Arifin, setelah mencium sampel minyak itu dengan hati-hati, mengkonfirmasi bahwa aromanya identik dengan feromon *Lepidoptera Ketoensis* yang paling kuat, keraguan mulai sirna.
+
+Ibu Ratna mencoba membantah, mengklaim itu semua adalah konspirasi dari "lobi karbohidrat", tetapi para pengikutnya mulai goyah. Prospek hidup selamanya di tengah awan kupu-kupu yang bergairah ternyata kurang menarik dibandingkan janji perut rata. Penggunaan Minyak Alpukat Ajaib segera dilarang.
+
+Perlahan tapi pasti, seiring memudarnya demam keto dan hilangnya aroma minyak ajaib, populasi *Lepidoptera Ketoensis* kembali normal. Kupu-kupu itu tidak menghilang sepenuhnya, tetapi jumlahnya kembali ke tingkat yang bisa ditoleransi—cukup untuk membuat taman terlihat indah, tetapi tidak cukup untuk menyebabkan serangan panik pada walikota. Pak Walikota akhirnya bisa keluar dari bawah mejanya, meskipun sekarang ia menghadapi masalah baru: bagaimana cara menjelaskan anggaran untuk kipas angin raksasa yang kini menganggur.
+
+Budi Santoso kembali ke ketenangan perpustakaannya. Pinggiran Kota Ambruk kembali menjadi kota yang membosankan, dan Budi merasa itu tidak terlalu buruk. Sesekali, seekor *Lepidoptera Ketoensis* hinggap di jendela perpustakaan, seolah mengingatkannya pada masa ketika diet dan kupu-kupu berkonspirasi untuk membuat hidup sedikit lebih... absurd. Ia hanya tersenyum, menyesap tehnya (tanpa mentega, tentu saja), dan kembali membaca bukunya.
+
+---
+**Illustration:** "A slightly overweight librarian wearing thick glasses, looking bewildered as he holds open a dusty old book titled 'The Oily Flower of Midnight', while outside the library window, a swarm of bizarrely patterned butterflies (like avocado toast motifs) frantically fly around a woman enthusiastically stirring a giant vat of butter coffee, oblivious to the chaos. In the background, a panicked mayor is trying to hide behind a ridiculously large industrial fan."

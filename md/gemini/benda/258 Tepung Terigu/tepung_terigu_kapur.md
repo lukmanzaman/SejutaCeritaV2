@@ -1,0 +1,36 @@
+# Kepanikan Partikel Putih di Pinggiran Purbakala
+
+## Insiden Tepung yang Meragukan dan Kapur yang Mencurigakan
+
+Semua bermula pada hari Selasa yang biasa-biasa saja di kota kecil Klatenboro, sebuah tempat yang lebih dikenal karena koleksi batu nisannya yang unik daripada gejolak sosialnya. Hari itu, seperti hari Selasa lainnya, seharusnya diisi dengan aktivitas monoton seperti menghitung jumlah semut yang melintasi trotoar atau memperdebatkan apakah awan berbentuk seperti kelinci atau lebih mirip kegagalan birokrasi tingkat kabupaten. Namun, Selasa ini berbeda. Selasa ini adalah hari di mana perbedaan fundamental antara tepung terigu cap "Roda Terbang" dan kapur tulis merek "Goresan Abadi" menjadi isu sentral yang mengancam stabilitas kota.
+
+Insiden pertama terjadi di Sekolah Dasar Negeri 3 Klatenboro. Bu Wati, guru kelas dua yang terkenal dengan kesabarannya yang setipis kertas kalkir, mendapati bahwa stok kapur tulis barunya terasa... aneh. Kapur itu terlalu lembut, meninggalkan jejak debu halus yang lebih mirip awan jamur mini daripada goresan tegas di papan tulis hitam legam. Ketika mencoba menghapusnya, alih-alih bersih, papan tulis itu malah seperti baru saja dilapisi adonan pancake encer. "Anak-anak," katanya dengan suara bergetar, menahan keinginan untuk menggunakan kapur itu sebagai senjata lempar, "sepertinya kapur kita hari ini sedang mengalami krisis identitas."
+
+Sementara itu, di ujung lain kota, di "Roti Jaya Abadi," toko roti legendaris milik Pak Sugeng yang resep roti tawarnya dirahasiakan lebih ketat daripada lokasi Atlantis, terjadi kepanikan serupa namun terbalik. Adonan roti gandum utuh andalannya, yang biasanya mengembang dengan anggun laksana diva opera, hari ini malah mengeras menjadi bongkahan padat yang bisa digunakan sebagai pemberat pintu atau, dalam keadaan darurat, sebagai senjata tumpul melawan invasi tupai mutan (sebuah ancaman yang, menurut teori konspirasi lokal, sangat nyata). Tepung terigu kiriman terbaru terasa kasar, berpasir, dan menolak bekerja sama dengan ragi, seolah-olah ia memiliki dendam pribadi terhadap gluten.
+
+## Investigasi Amatir dan Teori Konspirasi Lokal
+
+Kabar tentang "insiden bubuk putih" menyebar lebih cepat daripada gosip tentang perselingkuhan kepala desa dengan manekin di toko pakaian sebelah. Warga Klatenboro, yang biasanya hanya bersemangat saat ada diskon minyak goreng atau pertandingan final voli antar-RT, kini terbagi menjadi dua kubu: Kubu Tepung dan Kubu Kapur.
+
+Kubu Tepung, dipimpin oleh Pak Sugeng yang putus asa, meyakini bahwa perusahaan kapur "Goresan Abadi" telah meluncurkan serangan terencana untuk menyabotase industri roti lokal. "Ini jelas konspirasi!" teriak Pak Sugeng dalam rapat darurat di balai desa, sambil mengacungkan sepotong roti sekeras batu bata. "Mereka iri dengan kelembutan roti tawar saya! Mereka ingin dunia kembali ke zaman batu, di mana orang menggores resep di dinding gua, bukan menikmatinya dalam bentuk roti empuk!"
+
+Di sisi lain, Kubu Kapur, yang secara tidak resmi diketuai oleh Bu Wati dan didukung oleh para guru serta orang tua murid yang frustrasi karena anak-anak mereka pulang dengan pakaian lebih putih daripada saat berangkat, bersikeras bahwa ini adalah ulah licik produsen tepung "Roda Terbang." "Mereka ingin kita bodoh!" seru Bu Wati, menunjuk papan tulisnya yang kini lebih mirip lukisan abstrak modern daripada alat bantu mengajar. "Jika kita tidak bisa menulis, kita tidak bisa membaca resep! Lalu siapa yang akan membeli tepung mereka? Ini adalah strategi pemasaran paling licik abad ini!"
+
+Seorang pensiunan ahli kimia bernama Profesor Herman Susanto, yang menghabiskan masa tuanya dengan mencoba membuktikan bahwa kucing sebenarnya adalah cairan non-Newtonian, mencoba menengahi dengan pendekatan ilmiah. "Secara kimiawi," jelasnya pada kerumunan yang bingung, "tepung terigu adalah polisakarida kompleks, sementara kapur tulis umumnya adalah kalsium sulfat atau kalsium karbonat. Perbedaannya fundamental, seperti perbedaan antara puisi dan laporan pajak." Penjelasannya yang panjang lebar tentang ikatan kovalen dan struktur kristal hanya disambut dengan tatapan kosong dan seseorang di belakang bertanya apakah itu berarti harga telur akan naik.
+
+## Titik Terang yang Absurd
+
+Ketegangan memuncak ketika Walikota Klatenboro, seorang pria bernama Bambang Prakoso yang terpilih karena janjinya untuk membangun air mancur terbesar se-Jawa Tengah (proyek yang mandek setelah fondasinya salah diletakkan di atas kuburan kuno), memutuskan untuk membentuk "Tim Investigasi Khusus Bubuk Putih" (TIKBP). Tim ini terdiri dari Pak Sugeng, Bu Wati, Profesor Herman, dan seekor anjing pelacak bernama Doggo yang lebih tertarik mengejar ekornya sendiri daripada mencari petunjuk.
+
+Investigasi TIKBP berjalan lambat dan penuh perdebatan sengit tentang apakah sampel bukti harus diuji dengan cara dipanggang atau digoreskan ke aspal. Doggo, sementara itu, berhasil menemukan tiga bola tenis yang hilang dan tulang sapi misterius di halaman kantor walikota.
+
+Terobosan datang dari sumber yang tak terduga: Supri, petugas kebersihan paruh waktu di gudang distributor lokal yang juga melayani sekolah dan toko roti. Supri adalah pria sederhana yang hobinya mengumpulkan tutup botol dan menyusunnya berdasarkan warna. Saat diinterogasi oleh TIKBP (yang lebih mirip sesi curhat massal), Supri dengan polosnya mengaku.
+
+"Oh, karung-karung putih itu?" katanya sambil menggaruk kepalanya yang tidak gatal. "Kemarin ada promo, Pak. Beli satu karung 'Roda Terbang', gratis satu karung 'Goresan Abadi'. Labelnya mirip sekali, putih-putih begitu. Saya pikir sama saja, isinya kan sama-sama bubuk putih. Jadi ya saya antar saja mana yang paling dekat dari pintu gudang. Biar hemat bensin motor, Pak."
+
+Keheningan melanda ruangan. Pak Sugeng menjatuhkan roti kerasnya ke lantai (yang secara mengejutkan memecahkan ubin). Bu Wati menutup wajahnya dengan kedua tangan, menggumamkan sesuatu tentang perlunya revisi kurikulum logistik dasar. Profesor Herman hanya bisa menghela napas panjang, menyadari bahwa hukum entropi berlaku bahkan pada distribusi tepung dan kapur. Doggo, merasakan perubahan suasana, mulai menyalak pada tutup botol koleksi Supri.
+
+Krisis bubuk putih Klatenboro berakhir bukan dengan ledakan konspirasi, melainkan dengan desahan kolektif atas kesalahpahaman logistik yang monumental. Tepung dan kapur akhirnya dikembalikan ke tempatnya masing-masing, meskipun beberapa roti gandum yang sangat keras kini menghiasi museum kota sebagai "Artefak Kekerasan Adonan," dan beberapa papan tulis masih menyimpan residu samar adonan pancake sebagai pengingat akan Selasa yang aneh itu. Klatenboro kembali tenang, setidaknya sampai insiden berikutnya yang melibatkan salah kirim pupuk kandang ke pabrik es krim.
+
+---
+**Illustration:** "A chaotic town meeting scene in a dusty village hall. On one side, a baker holds up a rock-hard loaf of bread angrily. On the other side, a teacher points despairingly at a blackboard covered in sticky, flour-like residue. In the middle, a confused delivery guy shrugs innocently while holding identical-looking white sacks labeled 'Flour' and 'Chalk'. A dog is enthusiastically chasing its tail in the foreground, oblivious to the human drama."

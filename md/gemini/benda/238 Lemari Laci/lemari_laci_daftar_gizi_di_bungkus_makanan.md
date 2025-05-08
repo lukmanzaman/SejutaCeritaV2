@@ -1,0 +1,36 @@
+# Kompartemen Kebenaran Nutrisi
+
+## Entitas Penyimpanan yang Membingungkan
+
+Barnaby Quill adalah tipe orang yang percaya bahwa alam semesta, meskipun tampak kacau, sebenarnya beroperasi berdasarkan serangkaian aturan yang sangat spesifik dan, yang lebih penting, dapat dikategorikan dengan rapi. Keyakinan ini paling jelas terlihat dalam hubungannya dengan perabot. Baginya, kursi bukan sekadar tempat duduk, melainkan "platform penopang posterior sementara". Meja adalah "permukaan datar untuk akumulasi sementara objek-objek yang belum terklasifikasi". Dan lemari laci... oh, lemari laci adalah puncak dari keteraturan kosmik, sebuah simfoni kompartemen vertikal yang dirancang untuk menaklukkan entropi itu sendiri.
+
+Maka, bisa dibayangkan kegembiraan sekaligus kebingungan Barnaby ketika ia menemukan sebuah lemari laci antik di sebuah toko barang bekas yang tampak dijalankan oleh seseorang yang mungkin telah menyerah pada konsep waktu linear sekitar tahun 1973. Lemari itu terbuat dari kayu ek gelap yang tampak lelah, dengan tarikan kuningan yang kusam. Tapi yang membuatnya istimewa bukanlah penampilannya, melainkan label-label kecil yang terpasang rapi di setiap laci. Label-label itu tidak bertuliskan "Kaus Kaki" atau "Surat Belum Dibayar", melainkan hal-hal seperti: "Harapan yang Pupus (Ukuran Sedang)", "Argumen yang Seharusnya Dimenangkan", "Niat Baik yang Terlupakan", dan, yang paling membingungkan, "Kaos Kaki Ganjil yang Pasangannya Mungkin Ada di Dimensi Lain (Spekulatif)".
+
+Barnaby, tentu saja, membelinya. Bukan karena ia memiliki banyak harapan pupus ukuran sedang yang perlu disimpan (meskipun ia mencurigai beberapa mungkin terselip di suatu tempat), tetapi karena lemari itu mewakili tantangan organisasi tertinggi. Bagaimana cara mengklasifikasikan sesuatu yang begitu abstrak? Apakah 'argumen yang seharusnya dimenangkan' harus diurutkan berdasarkan volume suara atau tingkat penyesalan setelahnya? Pertanyaan-pertanyaan ini menyibukkan pikirannya selama berhari-hari, menggeser obsesi sebelumnya: daftar informasi gizi pada sebungkus keripik kentang rasa 'Kejutan Keju Cheddar Semu'.
+
+## Persentase yang Meresahkan Jiwa
+
+Daftar gizi itu adalah sebuah mahakarya ambiguitas modern. Tercetak dalam huruf mikroskopis di bagian belakang kemasan yang mengilap, ia menjanjikan transparansi total sambil secara bersamaan menabur benih keraguan eksistensial. Tertulis: "Lemak Total: 7g (10% AKG*)". Di bawahnya: "Lemak Jenuh: 5g (25% AKG*)". Barnaby mengerutkan kening. Bagaimana bisa 5 gram dari 7 gram lemak total menyumbang 25% dari Angka Kecukupan Gizi (AKG) harian, sementara 7 gram secara keseluruhan hanya 10%? Apakah ada jenis lemak baru yang memiliki efek anti-gizi? Apakah persentase itu dihitung berdasarkan standar gizi seekor paus biru yang sedang diet?
+
+Informasi lainnya tidak kalah membingungkan. "Natrium: 350mg (15% AKG*)". "Serat Pangan: <1g (3% AKG*)". Kurang dari satu gram serat bisa menyumbang 3% dari kebutuhan harian? Apakah serat ini terbuat dari lubang hitam mini? Dan tanda bintang (*) di akhir setiap AKG merujuk pada catatan kaki yang lebih kecil lagi: "*Persen Angka Kecukupan Gizi berdasarkan kebutuhan energi 2.150 kkal. Kebutuhan energi Anda mungkin lebih tinggi atau lebih rendah, tergantung pada apakah Anda baru saja berlari maraton atau hanya berpikir untuk melakukannya."
+
+Barnaby merasa pusing. Ini bukan sekadar angka; ini adalah serangan terhadap logika itu sendiri. Bagaimana ia bisa menikmati keripik kentangnya dengan tenang jika ia tidak yakin apakah ia sedang memenuhi 10% atau mungkin 150% kebutuhan lemak hariannya? Ini adalah jenis kekacauan informasi yang membuatnya terjaga di malam hari, jenis ketidakpastian yang *harus* dikategorikan.
+
+Dan kemudian, sebuah ide cemerlang (atau mungkin hanya putus asa) muncul di benaknya. Lemari laci itu! Mungkin label-label aneh itu bukanlah kategori literal, melainkan metafora untuk jenis-jenis kebingungan yang berbeda. Mungkin laci "Harapan yang Pupus" bisa digunakan untuk menyimpan daftar gizi yang menjanjikan kesehatan tapi jelas-jelas bohong. Laci "Argumen yang Seharusnya Dimenangkan" bisa untuk perhitungan persentase yang secara matematis tidak mungkin.
+
+## Upaya Klasifikasi Nutrisi yang Gagal Total
+
+Maka dimulailah Proyek Klasifikasi Nutrisi Absurd Barnaby Quill. Dengan gunting presisi dan lem stik yang berbau seperti penyesalan samar, ia mulai memotong daftar gizi dari berbagai kemasan makanan – sereal sarapan yang mengklaim "mengandung biji-bijian utuh" (bersama dengan gula yang cukup untuk membuat kolibri hiperaktif), minuman energi yang menjanjikan "fokus setajam laser" (efek samping termasuk melihat warna yang belum ditemukan), dan tentu saja, keripik kentang 'Kejutan Keju Cheddar Semu' yang menjadi biang keladi semua ini.
+
+Ia mencoba memasukkan daftar gizi keripik kentang ke laci "Argumen yang Seharusnya Dimenangkan", tetapi lacinya macet. Seolah-olah lemari itu sendiri menolak klasifikasi yang begitu jelas salah. Ia mencoba laci "Niat Baik yang Terlupakan" (karena niat untuk makan sehat sering terlupakan saat berhadapan dengan keripik), tetapi label itu jatuh.
+
+Frustrasi, Barnaby menatap laci terakhir, yang paling aneh: "Kaos Kaki Ganjil yang Pasangannya Mungkin Ada di Dimensi Lain (Spekulatif)". Dalam keputusasaan, ia mencoba memasukkan potongan daftar gizi keripik kentang itu ke sana. Anehnya, laci itu terbuka dengan mulus, seolah menyambut potongan kertas kecil itu ke dalam kegelapan kayunya.
+
+Barnaby terdiam. Apakah ini artinya? Apakah kebenaran tentang persentase lemak jenuh itu ada di dimensi lain? Apakah kaos kakinya yang hilang tahu jawabannya? Ia duduk di lantai, dikelilingi oleh potongan-potongan label nutrisi dan pertanyaan-pertanyaan yang tidak terjawab. Lemari laci itu berdiri diam, menyimpan rahasianya (dan mungkin beberapa kaos kaki spekulatif).
+
+Tiba-tiba, ia teringat sesuatu. Detail kecil pada label laci "Kaos Kaki Ganjil". Di sudut kanan bawah, tercetak dengan huruf yang nyaris tak terlihat, ada catatan kaki lain: "*Estimasi dimensi berdasarkan teori string populer dan kemungkinan adanya lubang cacing di mesin cuci Anda. Tidak ada jaminan pengembalian."
+
+Mungkin, pikir Barnaby, beberapa hal memang tidak dimaksudkan untuk dikategorikan. Mungkin kebingungan itu sendiri adalah satu-satunya kategori yang benar-benar pas. Atau mungkin ia hanya perlu berhenti makan keripik kentang dan mulai merajut kaos kakinya sendiri. Itu setidaknya akan menyelesaikan satu misteri. Ia bangkit, meninggalkan kekacauan di lantai, dan memutuskan untuk membuat secangkir teh – minuman yang daftar gizinya, syukurlah, biasanya cukup sederhana: "Air panas. Daun teh. Mungkin sedikit susu jika Anda merasa mewah." Itu adalah tingkat kepastian yang bisa ia tangani untuk saat ini.
+
+---
+**Illustration:** "A man, Barnaby Quill, looking utterly perplexed, sitting on the floor surrounded by dozens of nutrition labels cut from food packaging. He's trying to stuff a particularly confusing nutrition label into an antique wooden drawer labeled 'Odd Socks Whose Partners Might Reside in Another Dimension (Speculative)'. The drawer is slightly open, revealing darkness within. The overall mood is comically overwhelmed and absurd, with a slightly vintage feel."

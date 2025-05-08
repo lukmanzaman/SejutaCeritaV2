@@ -1,0 +1,52 @@
+# Manifesto Mentimun Peron Tiga
+
+## Tentang Kemajuan dan Selada yang Agak Terlalu Antusias
+
+Stasiun Kereta Api Gambir Jaya, pada suatu masa yang tidak terlalu penting dalam garis waktu universal namun sangat krusial bagi neraca keuangan Divisi Regional IV Perkeretaapian, memutuskan untuk melakukan lompatan kuantum. Bukan lompatan dalam hal ketepatan waktu kereta api, tentu saja – beberapa tradisi memang harus dilestarikan – melainkan lompatan menuju agrikultura urban futuristik. Atau, setidaknya, itulah yang tertulis dalam memo setebal 48 halaman dengan lampiran grafik pai yang membingungkan, yang mendarat di meja Barnaby Pujo suatu Selasa pagi yang muram.
+
+Barnaby Pujo, seorang pria yang dedikasinya pada prosedur operasional standar hanya dilampaui oleh ketidakmampuannya memahami mengapa prosedur itu ada, ditunjuk sebagai Koordinator Lapangan Proyek Integrasi Hidroponik Peron (selanjutnya disingkat KLPIHP, karena birokrasi menyukai akronim yang sulit diucapkan). Tugasnya, sejauh yang ia pahami dari memo tersebut (ia hanya membaca halaman ganjil dan kesimpulannya), adalah memastikan bahwa instalasi tabung-tabung kaca berisi air bernutrisi dan tanaman yang tampak curiga di sepanjang peron 1 hingga 5 berjalan lancar. Proyek ini, dengan nama sandi "Hijaukan Relmu", bertujuan untuk "meningkatkan estetika stasiun, menyediakan sumber pangan lokal alternatif, dan memanfaatkan ruang vertikal secara optimal," yang jika diterjemahkan dari bahasa birokratis berarti: seseorang di kantor pusat baru saja mengikuti seminar daring tentang hidroponik dan memiliki terlalu banyak anggaran sisa.
+
+Sistem hidroponik itu sendiri adalah sebuah keajaiban rekayasa... atau mungkin sebuah lelucon kosmik yang rumit. Pipa-pipa PVC berkelok-kelok seperti ular logam mabuk di atas kepala penumpang yang menunggu, meneteskan cairan berwarna ambigu ke dalam pot-pot berisi kerikil vulkanik tempat selada, tomat ceri, dan sesuatu yang diidentifikasi sebagai "kemangi varietas unggul nir-aroma" tumbuh dengan semangat yang mengkhawatirkan. Semuanya dikendalikan oleh sebuah komputer pusat di ruang kontrol stasiun, tepat di sebelah panel sinyal kereta api, yang sering kali menyebabkan kebingungan minor – seperti ketika pengumuman "Kereta Argo Bromo Anggrek tujuan Surabaya Pasar Turi akan segera diberangkatkan dari Jalur 3" secara misterius diikuti oleh "Tingkat pH air nutrisi Kemangi Plot C-7 sedikit di bawah optimal. Harap segera lakukan penyesuaian."
+
+## Gejolak Klorofil dan Jadwal yang Semakin Abstrak
+
+Awalnya, semua tampak berjalan... yah, tidak mulus, tapi setidaknya bisa dikendalikan. Barnaby dengan tekun mencatat laju pertumbuhan harian setiap helai daun selada (ada formulir khusus untuk itu, Form/KLPIHP/LP/003b), mengukur tingkat kelembapan udara di sekitar tanaman tomat dengan alat yang tampak seperti pistol mainan dari film fiksi ilmiah murahan, dan melaporkan setiap anomali – sekecil apa pun – kepada Kepala Stasiun, Pak Broto.
+
+Pak Broto adalah tipe pria yang percaya bahwa semua masalah di dunia dapat diselesaikan dengan spreadsheet yang cukup besar. Ia menyambut proyek hidroponik ini dengan antusiasme seorang akuntan yang baru saja menemukan cara mengklaim pajak untuk udara yang dihirupnya. Ruang kerjanya kini dipenuhi grafik batang yang menunjukkan korelasi antara tingkat kesuburan mentimun peron 3 dan jumlah penumpang kereta komuter di jam sibuk pagi. Korelasinya, tentu saja, nol, tapi grafiknya terlihat sangat impresif.
+
+Masalah mulai muncul ketika tanaman-tanaman itu, tampaknya bosan dengan rutinitas fotosintesis yang monoton, memutuskan untuk sedikit berimprovisasi. Selada di peron 1 tumbuh begitu lebat hingga menyerupai tirai hijau solid, memaksa penumpang untuk merunduk atau menerobosnya seperti sedang bermain petak umpet di hutan Amazon mini. Tomat ceri di peron 2 mengembangkan kecenderungan untuk melepaskan diri dari tangkainya pada saat-saat yang paling tidak tepat, biasanya mendarat dengan bunyi *'plop'* yang memuaskan di atas kepala penumpang yang sedang tertidur atau di dalam cangkir kopi yang baru dibeli.
+
+Namun, bintang utama kekacauan ini adalah mentimun di peron 3. Mentimun-mentimun ini tidak hanya tumbuh dengan kecepatan yang menentang hukum fisika dasar, tetapi juga mengembangkan sulur-sulur yang panjang dan agresif. Sulur-sulur ini, dengan kecerdikan botani yang licik, mulai merayap ke mana-mana: melilit tiang pengumuman, menyelinap ke dalam kotak P3K, dan yang paling mengganggu, mencoba menjalin hubungan simbiosis dengan kabel sinyal kereta api. Hal ini menyebabkan serangkaian insiden kecil namun menjengkelkan, seperti lampu sinyal yang tiba-tiba menampilkan pola disko tahun 70-an atau palang pintu perlintasan yang menolak untuk naik karena merasa "terlilit secara emosional" oleh sulur mentimun.
+
+Barnaby, dalam kapasitasnya sebagai KLPIHP, merasa bertanggung jawab. Ia menghabiskan berjam-jam mengamati tanaman mentimun, mencoba memahami motivasi mereka. Apakah ini bentuk protes terhadap kualitas air nutrisi? Atau mungkin mereka hanya kesepian? Ia bahkan mencoba berdialog dengan tanaman-tanaman itu, membacakan kutipan inspirasional dari buku motivasi dan memutarkan musik klasik lembut, berdasarkan teori yang ia baca di sebuah blog obskur tentang "neurobiologi tanaman". Hasilnya nihil, kecuali tatapan aneh dari para petugas kebersihan.
+
+## Misteri Pupuk Super dan Teori Konspirasi Jamur
+
+Situasi memuncak pada suatu Kamis pagi ketika Kereta Api Eksekutif Taksaka Pagi tertahan selama 45 menit karena sistem komputer stasiun bersikeras bahwa jalur 4 sedang "mengalami fase pembuahan optimal" dan tidak dapat diganggu. Penumpang menggerutu, masinis mengumpat, dan Pak Broto terlihat mondar-mandir di ruang kontrol, memelototi grafik pertumbuhan mentimun seolah itu adalah kode rahasia alam semesta.
+
+"Pasti ada sabotase, Barnaby!" seru Pak Broto, menunjuk grafik yang melesat naik seperti roket. "Pertumbuhan ini tidak alami! Seseorang pasti menambahkan pupuk super ilegal ke dalam sistem!"
+
+Barnaby mengerutkan kening. Sabotase? Siapa yang akan menyabotase proyek hidroponik stasiun? Apakah ini ulah lobi petani konvensional yang merasa terancam? Atau mungkin... alien? Ia pernah membaca tentang lingkaran tanaman misterius.
+
+Maka dimulailah investigasi internal paling absurd dalam sejarah perkeretaapian Indonesia. Barnaby ditugaskan untuk menginterogasi staf stasiun, mencari tanda-tanda mencurigakan atau sisa-sisa pupuk ilegal. Ia mewawancarai petugas loket yang lebih tertarik membahas teori konspirasi bahwa jamur di bawah peron 5 sebenarnya adalah jaringan intelijen bawah tanah. Ia berbicara dengan penjaga pintu yang bersumpah melihat sosok berjubah membawa jeriken misterius di malam hari (yang kemudian diketahui adalah petugas pengantar galon air minum).
+
+Sebagai umpan palsu (meskipun Barnaby tidak menyadarinya), perhatian sempat teralih pada sekelompok mahasiswa biologi yang sering terlihat mengambil sampel air dari sistem hidroponik. Mereka dicurigai melakukan eksperimen rahasia. Ternyata, mereka hanya mengerjakan tugas kuliah tentang kualitas air di fasilitas publik dan memilih stasiun karena "paling mudah diakses dan tanamannya terlihat paling stres".
+
+## Pencerahan yang Tidak Diharapkan (dan Sedikit Lengket)
+
+Kebenaran terungkap bukan melalui investigasi canggih, melainkan karena sebuah kecelakaan kecil yang melibatkan seekor kucing liar, sekaleng lem super, dan jadwal pembersihan filter air yang terlewat. Saat sedang mencoba memperbaiki pipa yang bocor (akibat ulah sulur mentimun yang terlalu bersemangat), Barnaby secara tidak sengaja menyenggol sebuah kaleng lem super yang tertinggal oleh kru pemeliharaan. Lem itu tumpah dan melapisi sebagian besar panel kontrol nutrisi tanaman.
+
+Dalam kepanikannya, Barnaby mencoba membersihkan lem itu dengan lap basah, yang tentu saja hanya memperburuk keadaan. Namun, saat ia menggosok salah satu tombol berlabel "Mode Pertumbuhan Ekstra Cepat (Hanya Untuk Keadaan Darurat)" yang tertutup lem, sesuatu yang aneh terjadi. Tombol itu, yang seharusnya tidak aktif, ternyata macet dalam posisi 'ON' permanen, tersembunyi di balik lapisan lem transparan.
+
+Ternyata, tidak ada sabotase. Tidak ada pupuk super ilegal. Hanya sebuah tombol yang macet karena kombinasi lem super dan kelalaian perawatan rutin. Sistem hidroponik itu, selama berminggu-minggu, telah memompa dosis nutrisi darurat secara konstan, menyebabkan tanaman-tanaman itu tumbuh liar seperti remaja yang baru menemukan minuman berenergi.
+
+Pak Broto, setelah mendengar penjelasan Barnaby (yang disampaikannya dengan sangat hati-hati, menghindari penyebutan lem super dan lebih fokus pada "anomali sistemik tak terduga"), hanya mengangguk pelan. "Ah, begitu," katanya. "Jadi, pertumbuhan ini... normal dalam kondisi tertentu?"
+
+"Bisa dibilang begitu, Pak," jawab Barnaby, merasa sedikit bersalah.
+
+"Bagus!" seru Pak Broto, wajahnya berseri-seri. "Ini data yang luar biasa! Kita bisa mempublikasikan studi kasus tentang potensi pertumbuhan maksimal dalam kondisi nutrisi jenuh! Ini akan merevolusi hidroponik! Cepat, Barnaby, buatkan grafiknya!"
+
+Dan begitulah, masalah "terpecahkan". Tombol itu akhirnya diperbaiki (dengan susah payah), pertumbuhan tanaman kembali normal (relatif), dan jadwal kereta api kembali ke tingkat keterlambatan yang biasa. Proyek "Hijaukan Relmu" dianggap sukses besar, terutama setelah Pak Broto mempresentasikan "temuan" tentang potensi pertumbuhan super di konferensi perkeretaapian regional. Barnaby bahkan mendapat piagam penghargaan untuk "Manajemen Krisis Klorofil yang Luar Biasa". Tidak ada yang pernah membahas tentang lem super itu lagi. Stasiun Gambir Jaya tetap hijau, sedikit terlalu hijau mungkin, dan di peron 3, mentimun-mentimun itu masih tumbuh, mungkin menyimpan sedikit dendam botani dan bermimpi tentang hari ketika mereka bisa melilit seluruh dunia dalam pelukan sulur mereka.
+
+---
+**Illustration:** "A chaotic train station platform overflowing with ridiculously oversized hydroponic plants – lettuce curtains blocking doorways, cherry tomatoes raining down on confused passengers, and aggressive cucumber vines tangling with signal lights and announcement speakers. In the middle of it all, a man in a slightly-too-small official uniform (Barnaby) is earnestly trying to measure a giant cucumber with a tape measure, while another official (Pak Broto) gleefully points at a wildly fluctuating line graph on a tablet, oblivious to the surrounding chaos."

@@ -1,0 +1,44 @@
+# Fenomena Frekuensi Fana Pak Subroto
+
+## Perkara Tali dan Tabung Katoda
+
+Pak Subroto, seorang pria yang masa produktifnya dihabiskan untuk memastikan formulir P-78 tidak tertukar dengan formulir P-79 (sebuah tugas yang, percayalah, jauh lebih rumit dan berbahaya daripada kedengarannya), kini menikmati masa pensiunnya. Menikmati mungkin kata yang terlalu optimis. Lebih tepatnya, ia *bertahan* dalam masa pensiunnya, dibekali secangkir teh melati yang suam-suam kuku dan dua sumber iritasi konstan: seutas tali jemuran milik tetangganya, dan sebuah televisi hitam putih peninggalan almarhum kakek buyutnya yang menolak untuk mati atau berfungsi dengan benar.
+
+Tali jemuran itu, milik Bu Retno yang rumahnya bersebelahan persis, adalah sebuah anomali fisika. Ia membentang dengan ketegangan yang mustahil antara dua tiang besi berkarat, nyaris tanpa lekukan, bahkan ketika Bu Retno menggantung sprei basah seberat anak kerbau di atasnya. Lebih aneh lagi, pada pukul 14:07 dan 03:19 setiap hari, tali itu mengeluarkan dengungan rendah yang samar, seperti paduan suara lebah yang sedang bermeditasi. Pak Subroto pernah mencoba mengukurnya diam-diam saat Bu Retno pergi arisan (operasi yang melibatkan kamuflase dedaunan dan pergerakan taktis ala pasukan khusus), namun tali itu seolah memuai dan menyusut secara acak, menggagalkan setiap usahanya.
+
+Sementara itu, televisi di sudut ruang tamunya adalah sebuah relik zaman. Bermerek "Radiola Sonora Megah", ukurannya sebesar lemari es mini dengan layar cembung yang menampilkan dunia dalam gradasi abu-abu yang depresif. Masalahnya, TV ini hanya bisa menangkap satu saluran. Bukan TVRI, bukan stasiun swasta lokal, melainkan siaran dokumenter 24 jam tentang kehidupan lumut kerak di Semenanjung Antartika. Yang lebih membingungkan, naratornya berbicara Bahasa Indonesia dengan aksen Rumania yang sangat kental, sesekali diselingi iklan sabun colek "Bersih Kinclong" produksi tahun 1973. "Dan di sini kita lihat," suara bariton dengan logat Dracula itu akan bergema, "spesies *Umbilicaria antarctica* sedang melakukan fotosintesis dengan kecepatan... yah, sangat lambat. Jangan lupa, Bersih Kinclong, sahabat ibu rumah tangga bijaksana!"
+
+## Investigasi Tingkat Kompleks Perumahan
+
+Pak Subroto, yang otaknya selama puluhan tahun dilatih untuk mencari ketidakberesan dalam tumpukan kertas, tidak bisa membiarkan kedua misteri ini begitu saja. Ia mulai mencurigai Bu Retno. Mungkinkah tali jemuran itu adalah antena rahasia? Semacam pemancar gelombang mikro untuk berkomunikasi dengan peradaban bawah tanah atau, lebih mungkin, untuk mendapatkan siaran telenovela Meksiko ilegal? Dengungan itu pasti kode Morse, atau mungkin sinyal untuk mengaktifkan senjata laser orbital yang disamarkan sebagai parabola tetangga sebelah. Logis, bukan?
+
+Usahanya mendekati Bu Retno untuk menggali informasi selalu berakhir sia-sia. Wanita itu hanya akan tersenyum lebar, menawarkan onde-onde, dan mengalihkan pembicaraan ke harga cabai atau kelakuan kucing liar di kompleks. "Oh, tali itu, Pak? Biasa saja kok. Kuat ya memang, warisan mertua," jawabnya suatu kali, sebelum dengan cekatan mengubah topik menjadi pola baru taplak meja hasil rajutannya. Pak Subroto yakin wanita itu menyembunyikan sesuatu. Sesuatu yang besar. Mungkin melibatkan konspirasi tingkat tinggi atau resep onde-onde rahasia.
+
+Di front televisi, situasinya tidak kalah membingungkan. Pak Subroto memanggil Pak Bejo, montir TV legendaris seantero kecamatan yang konon bisa memperbaiki televisi hanya dengan menempelkan kupingnya ke tabung katoda. Setelah tiga kunjungan, yang melibatkan solder, obeng berbagai ukuran, dan gumaman mantra-mantra teknis yang tidak jelas, Pak Bejo menyerah. "Ini bukan masalah komponen, Pak," ujarnya sambil mengelap keringat dengan lap oli. "Tabungnya ini... ada 'isinya'. Kayaknya arwah penyiar ramalan cuaca zaman baheula. Saya nyerah."
+
+Pak Subroto mulai memperhatikan siaran lumut kerak itu lebih saksama. Ada sesuatu yang janggal. Terkadang, di antara close-up tekstur lumut yang monoton, ia seperti melihat pola-pola aneh. Suatu hari, ia yakin melihat denah Blok C kompleks perumahannya tercetak samar di permukaan *Xanthoria elegans*. Dan narator Rumania itu? Beberapa kali ia seperti mendengar namanya disebut. "Sub... ro... to... adalah contoh adaptasi ekstrem di lingkungan beku," begitu kira-kira, di antara penjelasan tentang simbiosis alga dan jamur. Atau mungkin ia hanya mulai berhalusinasi karena terlalu banyak teh melati dan kurang kerjaan.
+
+## Hari Ketika Semuanya Menjadi Jelas (atau Justru Lebih Membingungkan)
+
+Puncak frustrasinya terjadi pada suatu Selasa pagi yang cerah. Bu Retno pergi ke pasar induk, meninggalkan tali jemurannya berdengung pelan dalam kesendirian. Didorong oleh kombinasi rasa penasaran akut dan kebosanan tingkat dewa, Pak Subroto melakukan tindakan nekat. Ia mengambil kabel antena TV hitam putihnya yang sudah usang, menyelinap ke halaman Bu Retno (kali ini tanpa kamuflase, hanya bermodal nekat), dan dengan tangan gemetar, menjepit ujung kabel itu ke tali jemuran yang bertegangan aneh tersebut.
+
+Reaksinya instan. Layar Radiola Sonora Megah di ruang tamunya berkedip liar, menampilkan semburan statis abu-abu sebelum akhirnya stabil. Namun, bukan lagi pemandangan lumut kerak Antartika yang muncul. Yang terlihat kini adalah gambar hitam putih berkualitas rendah, agak bergoyang, menampilkan sudut halaman Bu Retno dari ketinggian yang janggal. Dan di tengah layar, tampak sesosok pria paruh baya berperawakan kurus, mengenakan sarung dan kaus oblong, sedang mengendap-endap sambil memegang kabel antena. Pria itu adalah dirinya sendiri.
+
+Lalu, suara narator Rumania itu kembali terdengar, kali ini tanpa aksen dan dengan nada datar yang mengerikan:
+
+"Unit Observasi Lapangan 7B, kode subjek 'Subroto'. Terdeteksi intervensi tidak terjadwal pada infrastruktur relay sinyal pasif, kode 'Retno-Alpha'. Subjek menunjukkan pola perilaku investigatif di luar parameter yang diproyeksikan. Memulai prosedur penyesuaian program penenang subliminal. Paparan frekuensi dokumenter lumut kerak akan ditingkatkan sebesar 15%. Analisis data biometrik menunjukkan tingkat stres moderat, konsisten dengan individu yang baru saja menyadari bahwa tali jemuran tetangganya adalah bagian dari sistem pengawasan rahasia yang memonitor hidupnya."
+
+Pak Subroto membeku. Jadi, TV itu... tali jemuran itu... Bu Retno yang polos (atau sangat pandai berakting)... semuanya adalah bagian dari... apa? Eksperimen? Pengawasan pensiunan pegawai arsip? Apakah departemen tempatnya bekerja dulu punya divisi rahasia yang tugasnya memastikan para pensiunan tidak membocorkan sistem kode warna formulir P-78 dan P-79? Siaran lumut kerak itu adalah program cuci otak? Dengungan itu adalah kalibrasi harian?
+
+Ia merasa pusing. Dunia yang tadinya hanya membosankan kini terasa absurd dan sedikit menakutkan, seperti naskah film mata-mata yang ditulis oleh komedian yang sedang mabuk.
+
+## Epilog yang Biasa Saja (Mungkin)
+
+Dengan tangan yang masih gemetar, Pak Subroto mencabut colokan Radiola Sonora Megah itu dari stop kontak. Seketika, layar menjadi gelap. Di luar jendela, ia melihat tali jemuran Bu Retno kehilangan ketegangannya yang mustahil, kini melendut sedikit seperti tali jemuran normal pada umumnya. Dengungan pukul 14:07 hari itu tidak pernah datang.
+
+Beberapa hari kemudian, dua orang pria berseragam aneh berwarna biru muda, mirip petugas PAM tapi membawa koper berisi alat-alat yang tampak rumit, datang ke rumahnya. "Program daur ulang elektronik wajib, Pak," kata salah satunya tanpa basa-basi, sambil mengangkat TV hitam putih itu. Mereka tidak meminta izin, hanya menyodorkan selembar formulir (ironisnya, formulir itu tidak punya kode P-berapa pun) untuk ditandatangani. Di hari yang sama, tim lain datang membongkar tiang jemuran Bu Retno dengan alasan "pelanggaran standar tata ruang dan estetika lingkungan". Bu Retno hanya bisa menghela napas dan mulai merencanakan di mana ia akan menjemur pakaian selanjutnya.
+
+Hidup Pak Subroto kembali tenang. Sangat tenang. Terlalu tenang. Kadang, di sore hari sambil menyeruput teh melatinya, ia merasa sedikit rindu pada suara bariton beraksen Rumania yang membahas spora lumut kerak. Ia mulai menatap curiga pada pot tanaman kaktus di terasnya. Bentuknya agak terlalu simetris, bukan? Dan apakah duri-durinya itu bergerak sendiri saat ia tidak melihat? Mungkin saja. Di dunia yang baru saja ia sadari, apa pun bisa terjadi.
+
+---
+**Illustration:** "A bewildered middle-aged man in a sarong staring wide-eyed at an old, bulky black-and-white TV screen which is displaying grainy CCTV footage of himself fiddling with a ridiculously taut clothesline in the neighbor's yard. The neighbor, an oblivious woman, is watering flowers nearby, completely unaware. The overall style should be quirky, slightly surreal, and reminiscent of 1970s absurd humor."

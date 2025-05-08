@@ -1,0 +1,52 @@
+# Margarin Ambisius atau Sekadar Licin
+
+## Sebuah Tawaran Pekerjaan yang Terlalu Bagus untuk Jadi Normal
+
+Budi Santoso, seorang mahasiswa jurusan Filsafat Semester Lima (yang membuatnya sangat ahli dalam mempertanyakan segalanya namun tidak cukup ahli untuk membayar tagihan kos), menemukan dirinya dalam situasi yang agak lengket. Bukan lengket metaforis karena pilihan hidupnya yang meragukan, tapi lengket secara harfiah. Dia baru saja diterima bekerja paruh waktu di sebuah fasilitas produksi yang menyebut dirinya "Nusantara Organik Sintetis Terpadu", atau NOST. Nama yang terdengar begitu megah, begitu korporat, begitu... mencurigakan.
+
+Pekerjaannya, menurut iklan lowongan yang ditemukannya terselip di antara brosur pijat refleksi dan jasa sedot WC di mading kampus, adalah sebagai "Asisten Pengawas Proses Fermentasi Lemak Nabati". Deskripsinya menjanjikan "lingkungan kerja dinamis", "kesempatan belajar", dan yang terpenting, "upah di atas rata-rata UMR regional sektor perminyakan nabati". Budi tidak tahu ada sektor semacam itu, tapi upahnya cukup untuk membuatnya berhenti mempertanyakan (setidaknya selama proses wawancara).
+
+Fasilitas NOST terletak di pinggiran kota, terjepit di antara gudang penyimpanan ban bekas dan pabrik kerupuk udang yang aromanya bisa membuat malaikat pencabut nyawa berpikir dua kali. Bangunannya sendiri tampak seperti kubus beton raksasa yang dirancang oleh arsitek yang sangat membenci jendela dan sinar matahari. Interiornya lebih aneh lagi: koridor panjang bercat putih steril yang diterangi lampu neon berdengung monoton, dan serangkaian pintu baja berat tanpa tanda kecuali nomor-nomor acak. Pekerjaan Budi spesifiknya adalah di Ruang F-7B, yang berisi barisan tangki-tangki metalik besar, masing-masing mendesis pelan seolah menyimpan rahasia alam semesta atau sekadar asam lambung yang berlebih. Inilah rumah bagi BLNG4, alias Basis Lemak Nabati Generasi Keempat, sebuah substansi kehijauan keruh yang konon akan merevolusi dunia... entah dunia apa.
+
+## Instruksi yang Lebih Membingungkan dari Peta Harta Karun Tulisan Dokter
+
+Hari pertama Budi diisi dengan orientasi yang diberikan oleh—atau lebih tepatnya, *tidak* diberikan oleh—Pak Tarno, pengawas senior yang tampaknya sudah menyatu dengan lanskap pabrik seperti lumut pada batu. Pak Tarno adalah pria paruh baya dengan ekspresi wajah permanen seolah baru saja menelan lemon utuh. Komunikasinya terbatas pada serangkaian catatan post-it berwarna kuning pudar yang ditempelkannya di berbagai permukaan dengan kecepatan dan kecekatan seorang ninja birokrat.
+
+Catatan pertama yang diterima Budi berbunyi: "JANGAN SENTUH TOMBOL MERAH." Tombol merah yang dimaksud terletak di panel kontrol utama, mencolok seperti jerawat di hidung model iklan sabun muka. Catatan kedua: "Laporkan jika gelembung > 5 cm." Tidak ada penjelasan gelembung apa, di mana, atau mengapa ukurannya penting. Catatan ketiga, yang paling membingungkan: "Lemak suka ketenangan, tapi benci kesepian. Paham?" Budi tidak paham. Sama sekali.
+
+Manual Operasional Standar (SOP) setebal kamus Oxford juga tidak membantu. Isinya penuh dengan diagram alir yang lebih rumit dari sirkuit otak cacing tanah, instruksi seperti "Lakukan kalibrasi sonikator kuantum setiap purnama keempat setelah ekuinoks musim semi (lihat lampiran Z, sub-bagian iii, paragraf 7)", dan peringatan keselamatan yang absurd: "Dilarang keras memikirkan resep rendang di dekat Tangki 3, dapat menyebabkan fluktuasi viskositas yang tidak diinginkan." Budi mulai curiga 'dinamis' dalam deskripsi pekerjaan sebenarnya berarti 'kacau balau'.
+
+Satu-satunya komunikasi verbal datang dari suara wanita tanpa tubuh yang berasal dari sistem interkom, memperkenalkan dirinya sebagai Bu Laksmi, Manajer Operasional Sektor Hilir Nabati Sintetis. Suaranya tenang, datar, dan memiliki kemampuan luar biasa untuk membuat instruksi paling aneh terdengar seperti pengumuman jadwal kereta api. "Selamat pagi, Karyawan 887B," sapanya pada Budi (nomor ID-nya, bukan nama). "Mohon pastikan kadar kelembaban ambien di F-7B tetap di 63.4%. Fluktuasi 0.1% akan dianggap sebagai pelanggaran protokol. Dan tolong, bisikkan afirmasi positif ke Tangki 5 setiap jam ganjil. Dia agak sensitif hari ini."
+
+Budi mencoba membisikkan, "Kau lemak nabati yang hebat," ke tangki metal dingin itu, merasa seperti orang paling idiot di planet ini. Tangki itu hanya mendesis sebagai jawaban, yang bisa berarti apa saja dari "Terima kasih" hingga "Pergi kau, dasar primata aneh."
+
+## Hari-hari Licin dan Penuh Pertanyaan
+
+Minggu-minggu berikutnya berlalu dalam kabut kebingungan dan aroma samar minyak jelantah berkualitas tinggi. Budi mulai terbiasa dengan ritme kerja yang aneh: memeriksa suhu dan tekanan pada panel yang menampilkan angka-angka tak bermakna, mencatat pola gelembung yang muncul secara acak di permukaan cairan hijau keruh, menempelkan post-it balasan untuk Pak Tarno ("Gelembung 6 cm di Tangki 2! Apa yang harus saya lakukan?" dijawab dengan post-it lain: "Biarkan."), dan sesekali menerima instruksi dari Bu Laksmi untuk melakukan hal-hal seperti "menyesuaikan frekuensi dengungan harmonik ruang" atau "memastikan rotasi sumbu vertikal lemak sesuai standar ISO 9001: Nabati".
+
+Dia mulai memperhatikan keanehan lain. Lemak di Tangki 7 terkadang tampak berkilauan ungu saat Budi sedang memikirkan cicilan motornya. Lemak di Tangki 4 mengeluarkan suara mirip dengkuran kucing saat Budi tak sengaja menyenandungkan lagu pop terbaru. Mungkin ini hanya efek kurang tidur dan terlalu banyak membaca filsafat, pikirnya. Tapi catatan post-it Pak Tarno berikutnya membuatnya ragu: "Tangki 4 suka dangdut. Jangan putar rock."
+
+Salah satu keanehan terbesar adalah tidak adanya penjelasan *untuk apa* lemak nabati ini sebenarnya. Budi mencoba bertanya pada Pak Tarno lewat post-it ("Pak, BLNG4 ini sebenarnya buat apa? Margarin? Pelumas?"). Jawabannya adalah post-it kosong yang ditempel terbalik. Bu Laksmi, saat ditanya via interkom, hanya menjawab, "Informasi tersebut bersifat rahasia dan hanya relevan untuk level manajemen ke atas, Karyawan 887B. Mohon fokus pada tugas Anda memastikan lemak tidak meluap atau, lebih buruk lagi, menyusut."
+
+Sebuah insiden kecil terjadi pada hari Selasa. Sebuah gelembung di Tangki 1 tumbuh hingga ukuran bola voli pantai sebelum meletus dengan suara *'plop'* yang basah, menyemburkan sedikit cairan hijau ke langit-langit. Alarm internal berbunyi—bukan sirene meraung, melainkan suara klakson sepeda anak-anak yang dimainkan berulang-ulang. Bu Laksmi terdengar sedikit panik (nadanya naik sepersekian oktaf). "Protokol Darurat Sigma-7! Karyawan 887B, ambil Bubuk Penenang Stabilitas dari Loker Alfa! Karyawan Senior, siapkan Pemutar Musik Relaksasi!"
+
+Budi menemukan sekaleng bubuk glitter warna-warni berlabel "Bubuk Penenang Stabilitas (Hanya untuk Keadaan Darurat Nabati)". Pak Tarno, dengan sigap yang mengejutkan, mengeluarkan *tape recorder* tua dan memutar lagu keroncong instrumental. Mereka berdua, di bawah instruksi Bu Laksmi ("Taburkan searah jarum jam! Putar volume musiknya sedikit! Jangan tatap lemaknya langsung!"), berhasil mengatasi 'krisis' gelembung tersebut. Budi merasa pekerjaannya semakin tidak masuk akal. Ini bukan sains, ini semacam ritual aneh pemuja lemak.
+
+## Pencerahan yang Tidak Terlalu Mencerahkan
+
+Rasa penasaran Budi akhirnya mengalahkan rasa takutnya dipecat. Suatu malam, saat Pak Tarno sedang 'bermeditasi' (tidur sambil duduk tegak dengan mata terbuka) di sudut ruangan, dan Bu Laksmi sedang sibuk mengurus 'insiden fluktuasi pH' di Sektor C, Budi menyelinap ke ruang arsip kecil di belakang Ruang F-7B. Ruangan itu penuh dengan map-map berdebu dan diagram-diagram usang.
+
+Di antara tumpukan dokumen tentang "Optimalisasi Rantai Asam Lemak Tak Jenuh Ganda" dan "Studi Komparatif Titik Leleh Berbagai Basis Nabati", dia menemukan sebuah map tipis berlabel "PROYEK LONCENG TUA - STATUS: AKTIF & SANGAT RAHASIA". Isinya bukan data kimia atau laporan produksi, melainkan cetak biru Jam Gadang raksasa di pusat kota dan serangkaian laporan pemeliharaan yang aneh.
+
+Perlahan tapi pasti, potongan-potongan puzzle yang absurd itu mulai menyatu. Laporan menyebutkan tentang "pelumasan mekanisme esoterik", "viskositas khusus untuk roda gigi perunggu era kolonial", dan "kebutuhan suplai kontinu untuk mencegah kemacetan temporal minor". Ada memo dari Bu Laksmi (tertanggal tiga tahun lalu) yang berbunyi: "Pasokan BLNG3 hampir habis. Segera kembangkan BLNG4. Jangan sampai jarum jam berhenti lagi seperti insiden 1978. Walikota sangat tidak suka teh sorenya terlambat."
+
+Jadi, inilah rahasianya. Lemak nabati super canggih, produk riset jutaan rupiah, objek dari prosedur kerja paling aneh yang pernah Budi alami, ternyata hanyalah... oli jam. Pelumas khusus untuk menjaga agar jam raksasa di balai kota yang sudah uzur itu tetap berdetak tepat waktu, kemungkinan besar karena alasan birokrasi yang sangat remeh temeh. Revolusi yang dijanjikan NOST bukanlah revolusi kuliner, melainkan revolusi ketepatan waktu minum teh sore pejabat kota.
+
+Budi kembali ke Ruang F-7B, menatap tangki-tangki yang mendesis itu dengan pandangan baru. Mereka bukan keajaiban sains atau ancaman biologis. Mereka hanyalah sekumpulan margarin ambisius yang ditakdirkan untuk melumasi roda gigi tua. Dia menempelkan post-it di sebelah post-it Pak Tarno: "Jadi, ini semua cuma buat jam?"
+
+Besoknya, ada balasan di bawah post-it Budi, ditulis dengan spidol merah: "Jam itu penting. Teh sore Walikota lebih penting. Kembali bekerja."
+
+Budi menghela napas. Setidaknya upahnya lumayan. Dia mengambil kain lap dan mulai membersihkan permukaan Tangki 5, sambil bersenandung pelan lagu keroncong. Lemak di dalamnya tampak sedikit lebih tenang. Mungkin pekerjaan ini tidak terlalu buruk, pikirnya. Sedikit aneh, memang. Tapi setidaknya dia punya cerita unik untuk diceritakan—jika ada yang mau percaya.
+
+---
+**Illustration:** "A comical scene inside a sterile, industrial room filled with large, steaming metallic vats labeled 'BLNG4'. A confused-looking student in a lab coat (Budi) is awkwardly whispering affirmations to one vat, while an older, grumpy man (Pak Tarno) furiously scribbles on a yellow sticky note. In the background, glitter dust falls gently from the ceiling near a puddle of green goo, and an old tape recorder plays music next to a vintage fire alarm shaped like a bicycle horn. The overall mood is absurdly bureaucratic yet strangely calm."

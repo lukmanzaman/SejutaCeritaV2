@@ -1,0 +1,46 @@
+# Perangkat Penyimpan Legenda Kuno
+
+## Tentang Pentingnya Memberi Label dan Ketidaksengajaan Kosmis
+
+Dr. Alamsyah Kusumawijaya, seorang pria yang namanya jauh lebih mengesankan daripada kebiasaannya menaruh kacamata (biasanya di atas kepalanya sendiri, setelah lima belas menit panik mencarinya), sedang menghadapi dilema teknologi tingkat lanjut. Bukan, ini bukan tentang komputasi kuantum atau singularitas kecerdasan buatan. Ini tentang sebuah *flash disk*. Lebih spesifik lagi, *flash disk* berwarna oranye menyala murahan yang ia dapatkan gratis dari seminar bioteknologi tahun lalu, yang pembicaranya lebih banyak membahas skema *multi-level marketing* suplemen alga daripada terobosan ilmiah.
+
+Di dalam benda kecil menyebalkan itu tersimpan sesuatu yang, katakanlah, sedikit lebih berharga daripada salinan presentasi PowerPoint tentang "Sinergi Alga dan Semangat Kewirausahaan". Di dalamnya terkandung hasil kerja keras Dr. Alamsyah selama tujuh tahun: cetak biru genetik lengkap, hasil rekayasa ulang dan perbaikan, dari setiap makhluk mitologi yang pernah menghantui mimpi buruk atau menghiasi permadani abad pertengahan. Ya, *semuanya*. Dari naga yang (secara teoretis) bisa menyemburkan api sesuai standar keamanan kebakaran ISO 9001, hingga *unicorn* yang bulunya hipoalergenik dan tanduknya memancarkan Wi-Fi gratis. Proyek ambisius ini didanai oleh konsorsium misterius yang hanya berkomunikasi lewat memo berkode dan memiliki ketertarikan aneh pada potensi pasar pariwisata berbasis makhluk legendaris.
+
+Masalahnya, Dr. Alamsyah, dalam momen kejeniusan organisasional yang hanya bisa disaingi oleh leming yang memimpin rapat strategi, telah menyalin *backup* satu-satunya ke *flash disk* oranye itu. *Flash disk* yang sama yang ia gunakan kemarin untuk menyimpan foto-foto liburan tim laboratorium ke Puncak—yang sebagian besar berisi gambar buram jempolnya sendiri dan pemandangan kabel listrik. Dan sekarang, *flash disk* itu... hilang. Lenyap. Menguap seperti harapan akan dana penelitian tambahan.
+
+## Tragedi di Kedai Kopi dan Munculnya Pahlawan Tak Diduga
+
+Kehilangan itu terjadi dengan cara yang paling anti-klimaks. Dr. Alamsyah, saat sedang menikmati kopi tubruk dan pisang goreng di kedai langganannya (yang terkenal bukan karena kopinya, tapi karena pelayannya yang mampu mengingat pesanan dua belas orang tanpa mencatat), secara tidak sengaja menyenggol tumpukan map di mejanya. *Flash disk* oranye itu, dengan kelincahan aerodinamis yang mengejutkan untuk sebuah benda plastik murahan, meluncur dari meja, memantul sekali di ubin pecah-pecah, dan mendarat dengan sempurna di dalam tas belanja seorang wanita paruh baya yang sedang mengeluhkan harga cabai. Wanita itu pergi tanpa menyadari telah membawa potensi kebangkitan Zaman Mitos di antara belanjaan sayurnya.
+
+Beberapa blok dari sana, Budi Santoso, seorang pegawai administrasi tingkat menengah di sebuah perusahaan yang memproduksi staples (ya, hanya staples), baru saja menyelesaikan makan siangnya. Budi adalah tipe orang yang menganggap puncak kegembiraan adalah menemukan diskon 5% untuk sabun cuci piring. Saat berjalan kembali ke kantor, menghindari genangan air misterius dan tawaran pinjaman *online* dari orang asing, matanya menangkap secercah warna oranye terang di trotoar. Sebuah *flash disk*.
+
+"Wah, rezeki," gumam Budi, memungut benda itu. Tidak ada label. Kosong. Mungkin isinya film bajakan atau, lebih mungkin lagi, data survei kepuasan pelanggan yang membosankan. Budi mengangkat bahu. Lumayan, *flash disk* gratis. Ia memasukkannya ke saku kemejanya, di sebelah pulpen yang tintanya sudah habis tiga bulan lalu.
+
+## Eksperimen Komputasi dan Kode yang Sedikit... Ganjil
+
+Kembali di kubikelnya yang berwarna krem-depresi, Budi memutuskan untuk melihat isi *flash disk* temuannya. Mungkin ada petunjuk siapa pemiliknya. Ia mencolokkannya ke port USB komputernya yang mengeluarkan suara seperti sedang tersedak debu.
+
+Komputer itu butuh waktu beberapa saat untuk mengenali perangkat baru tersebut, seolah sedang mempertimbangkan apakah interaksi ini sepadan dengan usahanya. Akhirnya, sebuah *drive* baru muncul: "DRIVE LEGENDA (G:)". Aneh, pikir Budi. Biasanya namanya generik seperti "Removable Disk".
+
+Ia membukanya. Isinya bukan film atau survei. Hanya ada satu folder besar bernama "PROYEK_KIMERA_FINAL_REVISI_17_FIX_BENERAN_KALI_INI". Di dalamnya, ribuan *file* dengan nama-nama yang membingungkan: "Naga_Ignis_v3.7_Stabil.dna", "Unicorn_WIFI_SignalBoost.seq", "Griffin_Aerodinamis_Mod.gen", "Kraken_Tinta_NonPermanen.bio", dan seterusnya. Ukuran *file*-nya aneh, beberapa hanya beberapa kilobyte, yang lain ratusan gigabyte.
+
+"Ini data apa, ya?" Budi bergumam, menggaruk kepalanya yang tidak gatal. Ia mencoba membuka "Naga_Ignis_v3.7_Stabil.dna" dengan Notepad. Layarnya dipenuhi karakter acak yang tampak seperti kucing berjalan di atas keyboard, diselingi dengan simbol-simbol yang belum pernah ia lihat sebelumnya. Namun, anehnya, di antara kekacauan itu, ia seperti bisa melihat... pola? Sesuatu yang samar-samar menyerupai sisik reptil raksasa jika ia menyipitkan mata dan memiringkan kepala pada sudut 37 derajat.
+
+Ia menutupnya, sedikit pusing. Mungkin virus? Atau data riset mahasiswa tingkat akhir yang terlalu banyak minum kopi? Ia mencoba membuka *file* lain, "Sphinx_TekaTeki_LevelMudah.riddle". Kali ini, yang muncul hanya satu baris teks: "Apa yang berjalan dengan empat kaki di pagi hari, dua kaki di siang hari, tiga kaki di malam hari, dan mengeluh tentang tagihan listrik sepanjang waktu?"
+
+Budi mengerutkan dahi. "Manusia?" jawabnya pada layar komputernya. Tiba-tiba, komputernya mengeluarkan suara "Ding!" yang ceria, dan sebuah *file* baru bernama "Akses_Diterima_Level1.txt" muncul di *desktop*.
+
+Ini mulai terasa aneh. Sangat aneh. Bahkan lebih aneh daripada rapat tahunan evaluasi kinerja di kantornya. Ia mencoba membuka *file* lain, "Basilisk_KontakMata_Aman.vis". Komputernya tiba-tiba meredup, lalu menampilkan gambar resolusi rendah seekor ayam jago selama sepersekian detik sebelum kembali normal.
+
+## Sebuah Realisasi yang Lambat dan Sedikit Mengganggu
+
+Selama beberapa hari berikutnya, Budi, di sela-sela tugasnya mengarsipkan faktur staples dan memastikan mesin fotokopi tidak memberontak, terus 'bermain' dengan *file-file* aneh di *flash disk* oranye itu. Ia tidak mengerti apa yang ia lakukan, tapi rasanya seperti memecahkan teka-teki yang sangat kompleks dan tidak masuk akal. Setiap kali ia berhasil 'membuka' atau 'menjawab' sesuatu dengan benar (seringkali secara tidak sengaja), komputernya akan mengeluarkan respons ganjil. Membuka *file* Siren menghasilkan suara siulan kapal feri yang samar dari *speaker* laptopnya. Mencoba mendekripsi *file* Minotaur menyebabkan *screensaver* labirin bawaan Windows aktif dengan sendirinya.
+
+Budi mulai curiga ini bukan data riset biasa. Ini terlalu... terstruktur dalam kekacauannya. Dan entah kenapa, sejak ia mulai berinteraksi dengan *file-file* itu, ia merasa sedikit berbeda. Ia mulai bisa menebak dengan akurasi menakutkan kapan lift kantor akan tiba, ia bisa mendengar gosip dari ujung koridor seolah orangnya berbisik di telinganya, dan kemarin ia bersumpah melihat bayangan bersayap besar di jendela saat sedang lembur, meskipun ia yakin itu hanya kelelawar yang obesitas atau ilusi optik akibat terlalu lama menatap layar Excel.
+
+Sementara itu, di laboratoriumnya yang kini dijaga ketat oleh satpam yang tampak lebih bingung daripada mengancam, Dr. Alamsyah Kusumawijaya sedang menjelaskan kepada perwakilan konsorsium (seorang pria berkacamata hitam di dalam ruangan remang-remang, yang hanya memperkenalkan diri sebagai "Agen K") bahwa *backup* data genetik naga, *unicorn*, dan teman-temannya mungkin, secara hipotetis, berada di tangan seorang pegawai administrasi perusahaan staples. Agen K tidak terlihat terhibur.
+
+Budi Santoso, di sisi lain, baru saja berhasil membuka *file* "Phoenix_SiklusReinkarnasi_beta.cycle". Komputernya mati total. Lalu, setelah beberapa detik hening yang mencekam, komputer itu menyala kembali dengan sendirinya, menampilkan layar *booting* yang sama persis. Budi menghela napas. Sepertinya komputernya hanya butuh *restart*. Ia belum sadar bahwa kini, di suatu tempat di dalam kode sistem operasinya, ada instruksi samar tentang cara terbakar menjadi abu dan bangkit kembali—meskipun mungkin hanya akan berfungsi jika komputernya terbuat dari bahan yang tepat dan memiliki cukup keyakinan pada dirinya sendiri. Ia menyimpan *flash disk* itu kembali ke sakunya. Mungkin besok ia akan mencoba membuka *file* "Hydra_KepalaCadangan.dll". Kedengarannya berguna.
+
+---
+**Illustration:** "A bewildered office worker, Budi, sitting in a dull grey cubicle, staring intently at his old computer screen which displays lines of bizarre, colourful code interspersed with symbols resembling mythical creatures. Next to the keyboard lies a ridiculously bright orange, cheap-looking flash disk. Outside his window, a tiny, almost imperceptible silhouette of a griffin flies past, unnoticed by Budi."

@@ -1,0 +1,50 @@
+# Penanda Halaman Penyelamat Karang Laut
+
+## Obsesi Seorang Pustakawan dan Misteri Warna Beige
+
+Barnaby Picklewick bukanlah tipe pria yang akan Anda undang ke pesta makan malam, kecuali jika Anda sangat membutuhkan seseorang untuk mengatur ulang koleksi bumbu dapur Anda berdasarkan abjad dan tanggal kedaluwarsa. Sebagai Kepala Pustakawan Perpustakaan Kota Pesisir Pasir Tenang—sebuah institusi yang lebih dikenal karena koleksi majalah menjahit tahun 70-an yang lengkap daripada teknologi digitalnya—Barnaby hidup dalam dunia keteraturan yang kaku. Obsesi terbesarnya? Penanda buku. Baginya, setiap buku memiliki jiwa kembar dalam bentuk penanda buku yang spesifik. Menggunakan penanda buku yang salah, menurut teori pribadinya yang rumit dan melibatkan diagram alir di buku catatannya, dapat memicu serangkaian peristiwa kausal yang berpuncak pada, yah, sesuatu yang tidak menyenangkan. Mungkin hujan katak lokal atau kesalahan cetak massal pada resep puding di koran Minggu.
+
+Hari itu, alam semesta tampaknya sedang menguji teori Barnaby. Penanda buku kesayangannya—sebuah artefak kulit imitasi murahan bergambar lumba-lumba yang tersenyum dengan cara yang agak mencurigakan—telah lenyap. Penanda ini, dan hanya ini, yang ditakdirkan untuk menandai halaman 347 dari buku *Identifikasi Alga Laut Pesisir: Edisi Revisi Ketiga dengan Tambahan Bab tentang Lumut Batu Licin*. Kehilangan ini setara dengan bencana pribadi skala Richter 8. Barnaby mondar-mandir di antara rak-rak buku berdebu, gumamannya tentang ketidakseimbangan kosmik mengganggu keheningan perpustakaan yang biasanya hanya dipecah oleh suara dengkuran halus dari pengunjung lansia di sudut baca.
+
+Tepat di puncak kepanikan Barnaby, pintu perpustakaan terbuka dengan debaman. Masuklah Dr. Coralina Finch, seorang ilmuwan kelautan lokal yang gayanya lebih mirip perompak eksentrik daripada peneliti terhormat. Rambutnya acak-acakan oleh angin laut, dan jas labnya ternoda sesuatu yang tampak seperti plankton dan saus tomat. "Barnaby!" serunya, mengabaikan tatapan tajam pustakawan itu. "Ini bencana! Terumbu karang kita! Warnanya memudar!"
+
+Dr. Finch membanting sebuah wadah kaca berisi potongan karang ke meja Barnaby, nyaris mengenai tumpukan kartu katalog yang belum disortir sejak tahun 1998. Karang itu memang tampak aneh. Bukannya putih pucat seperti karang mati karena pemutihan, warnanya justru seragam *beige*. Warna *beige* yang membosankan, seperti dinding kantor akuntan atau sweter wol yang sudah terlalu sering dicuci. "Semuanya jadi *beige*, Barnaby! *Beige*!" ulang Dr. Finch dengan frustrasi.
+
+Barnaby hanya melirik sekilas. "Terumbu karang? *Beige*? Coralina, ini jauh lebih serius. Penanda buku lumba-lumba saya hilang! Keseimbangan fundamental terancam!"
+
+## Perburuan Penanda dan Birokrasi Bawah Laut
+
+Dr. Finch menatap Barnaby tak percaya, lalu menghela napas. Berdebat dengan Barnaby tentang prioritas sama gunanya dengan mencoba mengajari ikan paus bernyanyi opera. Sementara Dr. Finch kembali ke laboratoriumnya yang berantakan untuk menganalisis sampel air dengan peralatan yang sebagian besar terdiri dari saringan kopi bekas dan mikroskop mainan, Barnaby memulai misinya sendiri: Operasi Pencarian Penanda Lumba-lumba Sakral.
+
+Logika Barnaby, yang berjalan di jalur yang hanya dipahami olehnya dan mungkin beberapa jenis jamur langka, menyimpulkan bahwa hilangnya penanda buku inilah akar penyebab fenomena *beige* di terumbu karang. Sebuah penanda buku yang hilang, getaran negatifnya pasti merambat melalui matriks realitas lokal, mengganggu harmoni warna alami. Jelas sekali.
+
+Pencariannya membawanya ke sudut-sudut teraneh Pasir Tenang. Dia menginterogasi Nyonya Higgins di toko barang antik, yang bersumpah hanya melihat penanda buku berbahan perak murni dengan ukiran bangsawan Eropa (jelas bukan jodoh buku alga laut). Dia menginterupsi rapat Klub Pecinta Rajut Lansia "Benang Kasih", mencurigai mereka menggunakan penanda bukunya sebagai pengukur ketebalan benang mohair (mereka tersinggung berat). Dia bahkan menyusup ke dapur Kafe "Secangkir Cerita", memeriksa tumpukan nota pesanan, kalau-kalau penanda bukunya tergelincir saat dia memesan teh kamomil minggu lalu.
+
+Sementara itu, Dr. Finch menghadapi tembok birokrasi di Departemen Kelautan dan Perikanan Lokal (Departemen KePAL). Kepala Departemen, Pak Herman Gembul, seorang pria yang tampaknya terbuat dari agar-agar berperisa vanila dan formulir rangkap tiga, sama sekali tidak terkesan dengan temuan karang *beige*. "Dokter Finch," katanya dengan nada menggurui sambil menyesuaikan dasi kupu-kupunya yang bergambar ikan badut, "Mungkin karang-karang itu hanya... kurang termotivasi. Sedang *down*. Saya sarankan kita coba putarkan musik yang menenangkan di bawah air. Mungkin sedikit jazz lembut?"
+
+Dr. Finch ingin sekali mencelupkan kepala Pak Herman ke dalam akuarium berisi ubur-ubur, tapi dia menahan diri. Dia tahu dia harus menemukan bukti konkret. Sesuatu yang bahkan Pak Herman tidak bisa abaikan dengan alasan "semangat rendah". Dia kembali memeriksa data-datanya, mencari pola, anomali sekecil apa pun.
+
+Secara kebetulan, Barnaby, dalam keputusasaannya, memutuskan untuk memeriksa ulang buku-buku yang baru dikembalikan. Dia membuka sebuah buku resep masakan vegetarian berjudul *Salad Mengubah Dunia*. Dan di sanalah dia! Terselip di antara resep "Tumis Tahu Sutra Euforia" dan "Sup Lentil Pencerahan Jiwa". Penanda buku lumba-lumba kesayangannya! Sebuah penghinaan, tentu saja—menandai resep tanpa daging!—tapi setidaknya sudah kembali. Saat mengambilnya, sesuatu menarik perhatiannya: sebuah cap kecil di sudut bawah. Cap tanggal produksi. Tanggal yang sangat spesifik. Dia terdiam. Dia ingat Dr. Finch pernah mengoceh tentang tanggal pertama kali dia melihat fenomena *beige* itu. Tanggalnya... cocok.
+
+## Penanda Buku Beracun dan Solusi Cuka
+
+Tepat saat Barnaby sedang merenungkan kebetulan kosmik ini, Dr. Finch kembali menyerbu perpustakaan, kali ini membawa setumpuk jurnal ilmiah tentang psikologi moluska. "Barnaby, aku butuh semua yang kau punya tentang depresi kerang!" serunya, sebelum matanya tertuju pada penanda buku di tangan Barnaby.
+
+"Itu dia!" pekik Dr. Finch, merebut penanda buku itu. Dia mengamatinya dengan kaca pembesar yang entah muncul dari mana. "Kulit imitasi murahan... lumba-lumba norak... cap tanggal..." Matanya membelalak. "Aku ingat sekarang! Aku pernah melihatmu menjatuhkan ini di dermaga saat kau mencoba mengidentifikasi jenis teritip baru minggu lalu! Aku mengambilnya dan mengembalikannya padamu keesokan harinya!"
+
+Sebuah bola lampu imajiner (mungkin bertenaga plankton bioluminesen) menyala di atas kepala Dr. Finch. "Bahan kimia! Pewarna ini! Pabrik kecil di pinggir kota yang bangkrut tahun lalu itu terkenal menggunakan formula eksperimental yang aneh! Ketika ini terkena air laut, senyawa XZ-Beigeogen-7 larut dan secara spesifik menargetkan alga *zooxanthellae*! Bukan memutihkannya, tapi mengubah pigmennya menjadi... *beige*!"
+
+Jadi, bukan hilangnya penanda buku yang menyebabkan masalah, tapi keberadaannya—dan kemungkinan ada penanda buku sejenis lainnya yang terbuang. Misteri terpecahkan, bukan karena ketidakseimbangan kosmik, tapi karena produksi massal aksesori membaca berkualitas rendah.
+
+Barnaby sedikit kecewa teorinya salah, tapi lega karena tatanan penanda buku-bukunya akan segera pulih. Keduanya, dengan semangat baru yang aneh, bergegas ke dermaga. Benar saja, di tempat sampah dekat kios suvenir yang menjual gantungan kunci kepiting dan topi bertuliskan "Aku Digigit Hiu di Pasir Tenang (dan Aku Menyukainya)", mereka menemukan beberapa penanda buku lumba-lumba identik lainnya.
+
+Dr. Finch, dengan kejeniusan improvisasi seorang ilmuwan yang kekurangan dana, dengan cepat meramu penawar di laboratorium daruratnya (dapur perpustakaan): campuran cuka putih pekat, ekstrak teh hijau basi dari teko Barnaby, dan sedikit soda kue untuk efek mendesis yang dramatis. Dengan bantuan beberapa nelayan lokal yang dibujuk dengan janji ikan bakar gratis, larutan itu disemprotkan di sekitar area terumbu karang yang terkena dampak.
+
+Beberapa minggu kemudian, terumbu karang Pasir Tenang mulai menunjukkan tanda-tanda pemulihan. Warna-warni cerah perlahan kembali, meskipun beberapa petak *beige* yang membandel tetap ada, sebagai pengingat permanen akan insiden penanda buku tersebut.
+
+Pak Herman Gembul dari Departemen KePAL segera mengadakan konferensi pers, mengklaim keberhasilan program "Terapi Musik Jazz Bawah Air" miliknya sebagai penyebab utama pemulihan karang. Dia bahkan menerima penghargaan "Birokrat Peduli Lingkungan Paling Inovatif Tahun Ini" dari sebuah komite yang anggotanya adalah dia sendiri.
+
+Barnaby Picklewick kembali ke dunianya yang teratur, kini menyimpan penanda bukunya dalam wadah Tupperware berlabel "Hanya Digunakan di Dalam Ruangan Kering". Dia mulai merumuskan teori baru yang menghubungkan jenis klip kertas yang digunakan di kantor pos dengan pola bersarang burung pelikan. Sementara itu, makalah ilmiah Dr. Finch, "Dampak Tak Terduga dari Aksesori Membaca Murahan terhadap Kromatisitas Cnidaria," secara mengejutkan dinominasikan untuk penghargaan sastra non-fiksi, terutama populer di kalangan kolektor penanda buku antik. Kehidupan di Pasir Tenang kembali normal, atau setidaknya, senormal mungkin di tempat di mana warna terumbu karang bisa dipengaruhi oleh selera mode lumba-lumba plastik.
+
+---
+**Illustration:** "A middle-aged, obsessively neat librarian in a tweed jacket (Barnaby) and an eccentric female marine biologist in a stained lab coat (Dr. Finch) peering into a dumpster near a tacky seaside souvenir stand. They are pulling out cheap-looking dolphin bookmarks. In the nearby water, visible beneath the surface, coral reefs are an unnaturally dull beige color. A portly bureaucrat in a suit (Pak Herman) stands nearby, beaming proudly and holding a triplicate form, oblivious to the real discovery."

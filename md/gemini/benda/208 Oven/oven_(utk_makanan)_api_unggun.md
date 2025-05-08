@@ -1,0 +1,52 @@
+# Drama Ayam Dua Dunia
+
+## Perlombaan Paling Bergengsi (Di Blok C)
+
+Kompleks Perumahan "Harmoni Sejahtera" mungkin terdengar seperti tempat di mana kedamaian bersemi dan burung berkicau serempak dengan jadwal pembuangan sampah. Kenyataannya, kompleks ini adalah medan pertempuran sengit yang tersembunyi di balik fasad pagar kayu imitasi dan taman-taman yang dipangkas rapi. Arena utamanya? Lomba Masak Tahunan Antarwarga. Dan tahun ini, temanya adalah sesuatu yang hanya bisa dipikirkan oleh komite yang terlalu banyak minum teh herbal sambil menonton dokumenter sejarah dan film fiksi ilmiah secara bersamaan: "Fusi Primitif-Futuristik".
+
+Barnaby Footle, penduduk Blok C Nomor 7, membaca pengumuman itu dengan kerutan di dahi yang lebih dalam dari parit di sekitar kastil abad pertengahan. Barnaby menganggap dirinya seorang visioner kuliner, atau setidaknya, pemilik oven paling canggih di kompleks tersebut. Ovennya, sebuah "OmniChef 9000", tidak hanya bisa memanggang, mengukus, dan menggoreng udara, tetapi juga memiliki kecerdasan buatan yang akan mengirimkan notifikasi *push* ke ponselnya setiap kali suhu internal ayam panggangnya naik sepersepuluh derajat Celcius. Notifikasi itu biasanya disertai dengan saran yang tidak diminta, seperti, "Suhu optimal hampir tercapai. Pertimbangkan untuk merenungkan makna kehidupan selagi menunggu."
+
+"Fusi Primitif-Futuristik," gumam Barnaby. Matanya berkeliling halaman belakangnya yang sempit, melewati pot-pot geranium yang tampak bosan dan mendarat pada tumpukan kayu bakar sisa acara barbekyu tahun lalu yang gagal total karena hujan meteor lokal (atau mungkin hanya hujan es yang sangat deras, Barnaby tidak yakin). Sebuah ide, yang berbahaya sekaligus brilian (menurutnya), mulai terbentuk. Dia akan menggabungkan OmniChef 9000 dengan metode memasak paling dasar: api unggun. Ya, dia akan membuat "Ayam Panggang Quantum" – setengah dimasak dengan presisi laser di dalam oven, setengah lagi dibalut aroma asap purba dari api unggun di halaman belakang. Ini adalah Fusi! Ini adalah Masa Depan! Ini mungkin ilegal menurut peraturan tata tertib kompleks pasal 12 ayat 3b tentang "aktivitas pembakaran terbuka yang tidak esensial".
+
+Di seberang jalan, di Blok C Nomor 8, Kevin Splodge menyeringai. Kevin adalah musuh bebuyutan Barnaby dalam segala hal, mulai dari kontes taman terindah hingga siapa yang lebih dulu mengeluarkan tempat sampahnya di hari pengumpulan. Kevin dikenal dengan pendekatannya yang, katakanlah, *eksperimental* terhadap memasak. Tahun lalu, untuk tema "Kuliner Daur Ulang", dia mencoba membuat soufflé dari sisa bungkus keripik kentang. Hasilnya lebih mirip instalasi seni modern yang meledak daripada makanan. Kali ini, Kevin terlihat menimbun tumpukan kayu bakar yang tampak mencurigakan – warnanya agak terlalu hijau dan mengeluarkan bau samar seperti pembersih toilet rasa pinus.
+
+Ketua panitia lomba, Agnes Periwinkle, seorang wanita yang gaya rambutnya menentang gravitasi dan kecintaannya pada birokrasi hanya disaingi oleh koleksi formulir tiga rangkapnya, menjelaskan aturan di rapat warga. "Penilaian akan didasarkan pada Keseimbangan Tematik, Keberanian Inovatif, Presentasi Visual (atau Olfaktori, tergantung sifat hidangan), dan Kepatuhan Terhadap Peraturan Keselamatan Kebakaran Kompleks Edisi Revisi ke-7," katanya, membacakan dari lembaran yang tampaknya baru saja dicetak lima menit lalu. "Dan ingat," tambahnya dengan tatapan tajam, "penggunaan bahan peledak, portal waktu, atau alpukat yang belum matang secara otomatis akan mengakibatkan diskualifikasi." Semua orang mengangguk, meskipun tidak yakin bagian mana dari pernyataan itu yang merupakan lelucon. Barnaby mencatat dalam hati tentang kabel ekstensi super panjang yang baru dibelinya – mungkin berguna jika dia perlu menempatkan OmniChef 9000 lebih dekat ke api unggunnya.
+
+## Sinkronisasi Api dan Algoritma
+
+Hari perlombaan tiba dengan langit biru cerah yang menipu dan tingkat kelembaban yang membuat rambut Agnes semakin menantang hukum fisika. Barnaby memulai operasinya dengan presisi militer. OmniChef 9000 ditempatkan di teras belakang, terhubung ke stopkontak terdekat dengan kabel ekstensi oranye terang yang meliuk-liuk seperti ular piton yang terlalu banyak makan. Api unggun dinyalakan di area yang telah ditentukan (setelah konsultasi panjang dengan aplikasi pengukur angin dan doa singkat kepada dewa-dewi cuaca).
+
+Masalah dimulai hampir seketika. OmniChef 9000, yang sensornya mungkin sedikit terlalu sensitif, mulai mengirimkan peringatan: "Terdeteksi partikel asap ambien. Memulai mode pemurnian udara internal. Proses memasak mungkin sedikit terganggu oleh upaya kami untuk tidak meledak." Sementara itu, asap dari api unggun, yang tertiup angin sepoi-sepoi yang menjengkelkan, memicu alarm kebakaran pintar di dalam rumah Barnaby setiap tujuh menit sekali, memaksa Barnaby berlari bolak-balik antara mematikan alarm dan mengipasi api unggunnya.
+
+Agnes Periwinkle berkeliling dengan papan klip dan ekspresi menilai. "Tuan Footle," katanya ketika sampai di halaman Barnaby, "Saya perhatikan ada sedikit... ketidakkonsistenan dalam distribusi asap Anda. Menurut kriteria penilaian sub-bagian 4.c, aroma asap harus 'evokatif namun tidak mengganggu'." Dia mencatat sesuatu di papannya. Lima menit kemudian, dia kembali. "Tambahan aturan baru: Efisiensi energi oven sekarang menjadi faktor penilaian utama. Bagaimana konsumsi watt per menit Anda?" Barnaby hanya bisa menatapnya dengan pandangan kosong sambil menepis percikan api dari celananya.
+
+Di halaman seberang, Kevin Splodge tampak mencurigakan. Dia mengenakan kacamata las dan sarung tangan tebal saat mengurus api unggunnya yang mengeluarkan asap berwarna ungu kehijauan dan suara mendesis seperti sekumpulan ular yang sedang bergosip. Beberapa kali, Barnaby melihat Kevin melirik ke arah halaman Barnaby sambil tersenyum licik. Tiba-tiba, OmniChef 9000 Barnaby berbunyi nyaring dan menampilkan pesan: "Mode Pembersihan Mendalam Diaktifkan Secara Misterius. Semua fungsi memasak ditangguhkan selama 45 menit. Selamat menikmati kebersihan!"
+
+"Sabotase!" teriak Barnaby, menunjuk jari gemetar ke arah Kevin. Angin sepoi-sepoi yang sama tiba-tiba bertiup kencang, hampir memadamkan api unggun Barnaby. Ini pasti ulah Kevin!
+
+## Ledakan Rasa (Secara Literal)
+
+Menjelang akhir waktu penjurian, keajaiban terjadi. OmniChef 9000 secara ajaib menyelesaikan siklus pembersihannya lebih awal (mungkin merasa kasihan), dan api unggun Barnaby kembali menyala dengan gagah berani. Ayam Panggang Quantum-nya tampak luar biasa – setengah berkulit emas renyah dari oven, setengah lagi berwarna coklat kehitaman dengan aroma asap yang (semoga) evokatif.
+
+Agnes Periwinkle mendekat, garpu penilaian terangkat, siap memberikan vonis. Para tetangga berkumpul di batas pagar, menahan napas. Inilah momen kebenaran bagi Barnaby.
+
+Dan kemudian... **BLAM!**
+
+Sebuah ledakan kecil namun tegas datang dari halaman Kevin Splodge. Asap ungu kehijauan membubung tinggi, disertai hujan serpihan kayu bakar yang berbau aneh seperti bacon gosong dan kaus kaki basah. Lampu-lampu di seluruh Blok C berkedip lalu padam total. OmniChef 9000 milik Barnaby mengeluarkan bunyi "bip" sedih terakhir sebelum layarnya menjadi gelap.
+
+Kepanikan melanda. Tapi Barnaby, dalam momen kejernihan yang didorong oleh adrenalin dan kekesalan murni, teringat sesuatu. Kabel ekstensi oranye terangnya! Dengan kecepatan yang mengejutkan bagi pria seusianya yang lebih sering berinteraksi dengan sofa, dia mencabut kabel dari stopkontak yang mati, berlari terbirit-birit menyusuri jalan (sambil menyeret kabel seperti sedang melatih anjing yang sangat panjang dan tidak kooperatif), dan mencolokkannya ke satu-satunya sumber listrik yang masih berfungsi: generator darurat kompleks yang terletak di sebelah pos satpam, biasanya digunakan untuk menyalakan lampu sorot saat ada laporan penampakan 'makhluk malam misterius' (yang biasanya ternyata kucing tetangga).
+
+Dia berlari kembali tepat pada waktunya saat Agnes, yang wajahnya sedikit menghitam oleh jelaga tetapi tekadnya tak tergoyahkan, melanjutkan penilaian seolah-olah ledakan kecil dan pemadaman listrik adalah bagian dari pertunjukan. OmniChef 9000 kembali hidup dengan bunyi "bip" ceria.
+
+## Kemenangan yang Agak Gosong
+
+Kevin Splodge didiskualifikasi secara seremonial oleh Agnes karena "penggunaan bahan kimia tak dikenal yang mengakibatkan gangguan properti komunal dan pelepasan aroma yang membingungkan secara olfaktori." Ternyata, kayu bakar 'eksotis' miliknya adalah hasil eksperimennya untuk menciptakan "asap rasa bacon sintetis instan" menggunakan campuran serbuk gergaji, lem kayu, dan, entah kenapa, ekstrak brokoli. Reaksinya jelas tidak stabil.
+
+Agnes mencicipi Ayam Panggang Quantum Barnaby. Dia mengunyah perlahan, matanya menyipit. "Hmm," katanya. "Tekstur ovennya cukup... oven-ish. Aroma asapnya... ada. Dengan sedikit catatan panik dan petunjuk samar ozon dari generator. Secara keseluruhan, cukup dapat dimakan."
+
+Barnaby tidak menang. Juara pertama diraih oleh Nyonya Gable dari Blok A, yang menyajikan sepiring kecil lumpur dari taman belakangnya, yang dia sebut "Esensi Bumi Pertiwi Primitif". Dia mengklaim itu adalah resep leluhur yang hanya menggunakan tangan dan kekuatan pikiran. Para juri, mungkin terlalu takut untuk membantah atau terlalu bingung oleh asap ungu Kevin, memberinya nilai tertinggi.
+
+Namun, Barnaby merasa puas. Dia telah menyajikan hidangan fusi primitif-futuristiknya, mengatasi sabotase (yang ternyata bukan sabotase tapi efek samping kebodohan), dan membuktikan bahwa dengan kabel ekstensi yang cukup panjang, segalanya mungkin terjadi. Saat Agnes mengumumkan tema tahun depan, "Memasak Eksklusif dengan Cahaya Bulan Purnama Selama Gerhana Total," Barnaby hanya tersenyum. Dia sudah punya ide melibatkan cermin parabola dan beberapa kunang-kunang.
+
+---
+**Illustration:** "A frantic middle-aged man in an apron juggling a high-tech oven plugged into an incredibly long orange extension cord snaking across a suburban lawn towards a distant generator, while simultaneously trying to manage a smoky campfire next to it. In the background, a small, comical explosion of purple-green smoke erupts from a neighbor's yard, and a stern-looking woman with gravity-defying hair takes notes on a clipboard amidst the chaos, slightly covered in soot."

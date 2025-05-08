@@ -1,0 +1,54 @@
+# Elastisitas Eksentrik di Taman Akasia
+
+## Sebuah Misteri Kenyal dan Berbulu
+
+Budi Purnomo menjalani hidupnya dengan presisi yang biasanya hanya ditemukan pada pembuat jam Swiss atau orang yang menyusun koleksi perangko berdasarkan cacat cetak mikroskopis. Sebagai auditor junior di firma akuntansi "Hitung Mundur & Rekan", dunianya adalah dunia spreadsheet, kolom angka yang rapi, dan aroma samar teh celup bekas yang ia kumpulkan dengan dedikasi seorang arkeolog yang menemukan peradaban hilang. Keteraturan bukanlah sekadar kebiasaan baginya; itu adalah benteng pertahanan melawan kekacauan alam semesta yang, menurut Budi, cenderung ceroboh dan tidak terorganisir.
+
+Karena itulah, hilangnya seutas karet gelang dari tumpukan piramida kecil yang tertata sempurna di sudut mejanya bukan hanya gangguan kecil. Itu adalah sebuah anomali kosmik, sebuah retakan pada fondasi realitasnya yang tertata rapi. Awalnya, dia menyalahkan kelelahannya sendiri. Mungkin terselip di antara laporan pajak tahunan Klien 7B? Mungkin terjatuh saat dia meraih stapler dengan antusiasme yang tidak biasanya? Tetapi ketika karet gelang kedua – yang berwarna kuning neon cerah, impor khusus dari pemasok alat tulis Jerman – lenyap keesokan harinya, Budi tahu ini bukan kebetulan. Ini adalah *pola*. Dan jika ada satu hal yang Budi Purnomo kuasai, itu adalah mengenali pola, bahkan jika pola itu melibatkan hilangnya properti kantor berbahan dasar lateks.
+
+Investigasi dimulai dengan metode yang biasa ia terapkan pada audit keuangan: observasi senyap dan pengumpulan data. Dia mengabaikan pandangan curiga rekan kerjanya, Sri, yang jelas berpikir Budi sudah di ambang kewarasan setelah terlalu lama menatap angka. Budi menaburkan sedikit remah biskuit marie di sekitar tumpukan karet gelangnya yang tersisa, sebuah jebakan primitif namun, menurut logikanya, efektif. Pagi berikutnya, remah-remah itu hilang, dan sebagai gantinya, ada jejak samar kaki-kaki mungil yang mengarah… ke jendela yang sedikit terbuka. Jendela yang menghadap langsung ke Taman Akasia yang rindang di seberang jalan.
+
+## Eksplorasi Lintaspohon dan Birokrasi Taman
+
+Dengan tekad seorang detektif film noir yang kehabisan kopi, Budi melangkah keluar dari zona nyamannya (kantor ber-AC dengan aroma disinfektan samar) menuju dunia luar yang liar dan tak terduga (Taman Akasia). Dia mengikuti intuisi – atau mungkin hanya arah umum jejak kaki yang sudah hampir hilang tertiup angin – menuju sekumpulan pohon ek tua yang tampak angkuh. Dan di sanalah dia melihatnya.
+
+Pemandangan itu begitu absurd, begitu menentang hukum fisika dan kewarasan, sehingga otak Budi yang terbiasa dengan debit dan kredit butuh beberapa detik untuk memprosesnya. Seekor tupai, dengan ekspresi konsentrasi yang biasanya hanya terlihat pada insinyur yang merancang jembatan gantung, sedang berusaha keras meregangkan karet gelang kuning neon miliknya di antara dua dahan pohon yang terpisah jarak cukup jauh. Tupai itu tampak frustrasi. Karet gelang itu jelas tidak cukup panjang. Tupai itu kemudian mengeluarkan suara decitan kesal yang Budi interpretasikan sebagai sumpah serapah dalam bahasa pengerat.
+
+Penemuan ini membuka pintu air bagi observasi yang lebih aneh lagi. Budi mulai memperhatikan tupai-tupai lain. Mereka tidak hanya berlarian tanpa tujuan mencari kacang seperti tupai normal pada umumnya. Ada semacam… organisasi. Satu kelompok tupai tampak sibuk mengumpulkan karet gelang dari tempat sampah taman (kebanyakan yang sudah putus dan kotor, kualitas rendah menurut standar Budi). Kelompok lain terlihat seperti sedang melakukan survei, mengukur jarak antar dahan dengan pandangan mata yang tajam. Ada satu tupai gemuk yang duduk di dahan tinggi, tampak seperti mandor proyek, sesekali berdecit memberi instruksi.
+
+Merasa bahwa fenomena ini berada di luar yurisdiksi audit internal, Budi mencari otoritas yang relevan: petugas taman. Dia menemukan Pak Udin sedang duduk di bangku, tenggelam dalam teka-teki silang di koran lokal, seolah-olah dunia di sekitarnya – termasuk potensi revolusi arsitektur berbasis karet oleh hewan pengerat – sama sekali tidak menarik.
+
+"Pak Udin," Budi memulai, mencoba menjaga nada suaranya tetap tenang dan rasional. "Saya rasa ada sesuatu yang sangat aneh terjadi dengan tupai-tupai di taman ini. Mereka… mereka mencuri karet gelang saya dan sepertinya sedang membangun sesuatu."
+
+Pak Udin mengangkat sebelah alisnya tanpa mengalihkan pandangan dari kolom teka-teki silangnya. "Tupai, ya? Hewan kecil berbulu, suka kacang?"
+
+"Ya, tapi mereka menggunakan karet gelang, Pak. Karet gelang neon!" Budi menekankan kata 'neon' seolah itu adalah bukti konspirasi tingkat tinggi.
+
+"Mendatar, lima huruf, 'Sumber serat alami'," gumam Pak Udin pada dirinya sendiri. "Ah, mungkin 'kapuk'. Soal tupai dan karet gelangmu itu, Nak Budi," dia akhirnya menoleh, "mungkin mereka hanya bosan. Hewan juga butuh hobi, tahu." Dan dengan itu, dia kembali ke dunianya yang terdiri dari kotak-kotak hitam putih dan definisi kata yang ambigu. Budi menyadari bahwa birokrasi, bahkan dalam skala mikro sebuah taman kota, adalah benteng yang tak tertembus oleh logika absurd.
+
+## Pertemuan dengan Ahli Getaran Karet
+
+Putus asa mencari validasi ilmiah (atau setidaknya seseorang yang tidak akan menatapnya seolah dia baru saja mengklaim melihat Elvis mengendarai unicorn), Budi teringat sebuah artikel online yang pernah ia baca sekilas tentang seorang ilmuwan lokal kontroversial. Dr. Arundhati Sharma, seorang ahli biologi perilaku hewan pengerat yang karirnya di universitas terhenti mendadak setelah ia mempresentasikan makalah berjudul "Komunikasi Inter-spesies Tupai Melalui Modulasi Frekuensi Getaran Karet Gelang: Sebuah Hipotesis Awal".
+
+Menemukan Dr. Sharma ternyata lebih mudah dari yang diduga. Dia membuka praktik konsultasi swasta di sebuah ruko kecil yang terjepit di antara toko laundry koin dan penjual akuarium bekas. Ruangannya dipenuhi diagram anatomi tupai, osiloskop tua, dan, tentu saja, berbagai macam karet gelang yang tergantung di dinding seperti trofi.
+
+"Karet gelang neon, katamu?" mata Dr. Sharma berbinar ketika Budi menceritakan pengamatannya. "Ini konfirmasi! Frekuensi resonansi karet sintetis berwarna cerah jauh lebih tinggi! Mereka jelas sedang mencoba mengirimkan sinyal jarak jauh! Mungkin peringatan tentang kualitas kacang musim ini, atau koordinat untuk pertemuan rahasia!"
+
+Antusiasme Dr. Sharma menular, meskipun teorinya terdengar seperti sesuatu yang keluar dari komik fiksi ilmiah anggaran rendah. Bersama-sama, mereka melakukan pengintaian lebih lanjut di Taman Akasia, menggunakan peralatan Dr. Sharma yang terdiri dari mikrofon parabola yang dimodifikasi dan aplikasi ponsel yang diklaimnya dapat menerjemahkan decitan tupai (hasil terjemahannya sebagian besar tidak koheren, berkisar dari "Kacang!" hingga "Bahaya! Kucing Oranye!" dan sesekali "Lebih Banyak Karet!"). Pengintaian mereka membuahkan hasil: mereka menemukan 'gudang' utama – sebuah lubang besar di pohon akasia tertua, penuh dengan ratusan, mungkin ribuan, karet gelang berbagai warna dan ukuran, ditumpuk dengan kerapian yang mencurigakan.
+
+## Dalang di Balik Layar Kenyal
+
+Tepat ketika Budi dan Dr. Sharma mulai merumuskan teori konspirasi yang melibatkan jaringan mata-mata tupai internasional, kebenaran, seperti yang sering terjadi dalam hidup, ternyata jauh lebih banal dan, dalam kasus ini, sedikit menyedihkan.
+
+Saat mereka mengamati gudang karet gelang dari balik semak-semak, sesosok pria tua dengan jaket beludru ungu pudar dan topi pesulap yang sedikit miring mendekati pohon itu. Pria itu membawa sekantong penuh kacang almond kualitas premium. Dia mulai mengeluarkan suara klik-klik aneh, dan seketika, tupai-tupai 'pekerja' berhamburan turun dari pohon, berkumpul di kakinya dengan penuh harap.
+
+Pria itu adalah Pak Gustav, pensiunan pesulap panggung yang pertunjukan terakhirnya di balai desa berakhir kacau ketika kelinci yang seharusnya muncul dari topinya malah memutuskan untuk menggerogoti kabel mikrofon. Pak Gustav tinggal di sebuah apartemen kecil yang jendelanya menghadap langsung ke Taman Akasia.
+
+Dengan sedikit interogasi lembut (yang sebagian besar melibatkan Budi menahan Dr. Sharma agar tidak mencoba memasang alat pendeteksi getaran pada Pak Gustav), kebenaran terungkap. Tidak ada komunikasi frekuensi tinggi, tidak ada konspirasi tupai global. Pak Gustav, dalam usahanya untuk mendapatkan kembali sedikit harga diri dan membuktikan kepada mantan istrinya (yang meninggalkannya demi seorang akuntan – ironi yang tidak luput dari perhatian Budi) bahwa dia masih memiliki 'sentuhan magis', telah memulai proyek ambisius: menciptakan patung karet gelang terbesar di dunia yang dirakit oleh fauna urban. Dia melatih tupai-tupai itu dengan sabar, menggunakan kacang almond sebagai upah, untuk mengumpulkan karet gelang dari seluruh penjuru kota, termasuk dari meja kantor Budi Purnomo. Karet gelang neon itu? Itu adalah bagian favorit Pak Gustav karena "memberikan aksen artistik".
+
+Budi berdiri terpaku. Misteri yang telah menyita seluruh energi mentalnya selama seminggu terakhir ternyata hanyalah produk sampingan dari krisis paruh baya seorang pesulap gagal. Dr. Sharma tampak kecewa berat; teori getaran karetnya runtuh. Tupai-tupai itu sendiri tampaknya tidak peduli siapa dalangnya, selama pasokan almond tetap lancar.
+
+Kembali ke kantornya, Budi menatap tumpukan karet gelangnya yang kini sudah terisi kembali (Pak Gustav, sebagai permintaan maaf, mengembalikan segenggam penuh, meskipun beberapa sedikit berbau kacang). Dunia terasa sedikit kurang teratur dari sebelumnya, tetapi mungkin, pikirnya, sedikit kekacauan absurd sesekali tidak terlalu buruk. Dia membuka laci mejanya, mengeluarkan koleksi label teh celupnya, dan mulai menyusunnya berdasarkan tingkat kandungan kafein. Setidaknya, itu adalah jenis kekacauan yang bisa dia kendalikan. Namun, setiap kali dia mendengar decitan tupai dari luar jendela, atau melihat seutas karet gelang tergeletak di trotoar, sedikit rasa dingin menjalari tulang punggungnya. Kekacauan selalu mengintai, terkadang dalam bentuk yang paling kenyal dan tidak terduga.
+
+---
+**Illustration:** "A comical scene where a grumpy-looking old magician in a faded purple velvet jacket, Pak Gustav, is dramatically directing a group of squirrels using a tiny conductor's baton. The squirrels, some wearing miniature hard hats, are haphazardly stretching colorful rubber bands between tree branches in a park, clearly more interested in the pile of premium almonds at the magician's feet. In the background, an auditor type, Budi, and a scientist type, Dr. Sharma (holding a strange antenna device), watch the scene unfold with expressions of bewildered disappointment."

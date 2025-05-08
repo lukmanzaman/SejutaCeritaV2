@@ -1,0 +1,42 @@
+# Insiden Ikan Terbang dan Perut Kembung
+
+## Perayaan Tahunan yang Agak Licin
+
+Kota Tepian Sungai, sebuah pemukiman yang lebih dikenal karena koleksi lumut sungainya yang mengesankan daripada pencapaian gastronominya, sekali lagi menjadi tuan rumah acara yang ditunggu-tunggu (setidaknya oleh segelintir orang): Festival Tahunan Makanan Mentah Internasional ke-17, atau FTMMI. Acara ini adalah gagasan dari Barnaby Kliwir, seorang pria yang dedikasinya pada segala sesuatu yang tidak dimasak hanya bisa disaingi oleh ketidakpahamannya yang mendalam tentang keselamatan publik. Barnaby percaya, dengan keyakinan yang biasanya hanya ditemukan pada orang yang baru saja menemukan teori konspirasi baru di internet, bahwa mengonsumsi daging dan ikan dalam kondisi paling alaminya adalah kunci pencerahan spiritual dan pencernaan yang lancar. Fakta bahwa ia sendiri sering menderita perut kembung setelah festival tampaknya tidak menggoyahkan keyakinannya.
+
+Tahun ini, Barnaby bertekad menjadikan FTMMI lebih spektakuler dari sebelumnya. "Kita butuh sesuatu yang… meledak!" serunya dalam rapat panitia yang dihadiri oleh dirinya sendiri dan seekor kucing liar yang kebetulan lewat. "Sesuatu yang menangkap esensi mentah kehidupan, tapi juga… berkilauan!" Setelah berjam-jam menelusuri katalog online yang meragukan, pilihannya jatuh pada produk bernama "Kembang Api Ikan Terbang Pelangi". Deskripsinya menjanjikan "semburan warna-warni menyerupai sekawanan ikan tropis yang melesat di udara". Barnaby, yang mengira ini adalah semacam dekorasi bertenaga baterai yang aman, memesan lima kotak besar, mengabaikan peringatan kecil bertuliskan "Jauhkan dari Sumber Panas, Sumber Kelembaban, dan Sumber Akal Sehat".
+
+## Para Pelaku Utama (Yang Belum Tahu Mereka Pelaku)
+
+Di jantung festival, selain tumpukan es batu yang mencair dengan kecepatan mengkhawatirkan, berdiri Chef Antoine LeMentah. Seorang ekspatriat Prancis dengan kumis yang lebih terawat daripada sebagian besar taman kota, Antoine adalah maestro *steak tartare*. Filosofinya sederhana: "Jika sapinya tidak bisa dikenali oleh kerabat dekatnya, itu sudah terlalu matang." Ia memandang FTMMI sebagai panggung untuk membuktikan supremasi kuliner Prancis, bahkan dalam bentuknya yang paling primordial. Tahun ini, ia menyiapkan mahakarya bernama "Le Triomphe de la Vache Nue" (Kemenangan Sapi Terbuka), yang pada dasarnya adalah gundukan daging cincang mentah yang dibentuk menyerupai Menara Eiffel mini.
+
+Menyediakan bahan baku utama adalah Bu Susi, pemilik satu-satunya toko ikan segar (atau setidaknya, cukup segar) di Tepian Sungai. Bu Susi adalah wanita praktis yang menganggap seluruh konsep FTMMI agak mencurigakan. "Makan ikan kok nggak digoreng dulu? Aneh," gumamnya sambil memilah-milah salmon pesanan Barnaby. Tanpa sepengetahuannya, salah satu pegawai magang Barnaby, seorang pemuda bernama Dodo yang antusiasmenya melebihi kapasitas otaknya, telah "membantu" menyimpan kiriman kembang api "Ikan Terbang Pelangi" di sudut ruang pendingin Bu Susi, berpikir itu adalah "hiasan ikan beku spesial".
+
+Mengawasi keamanan—atau lebih tepatnya, duduk di kursi lipat sambil mengawasi donatnya agar tidak dicuri semut—adalah Rudi, petugas keamanan paruh waktu. Rudi mendekati tugasnya dengan filosofi zen: jika tidak ada yang berteriak minta tolong atau terbakar secara spontan di depannya, kemungkinan besar semuanya baik-baik saja. Pengetahuannya tentang regulasi kembang api terbatas pada kesadaran samar bahwa benda itu sebaiknya tidak diarahkan ke wajah orang lain, sebuah aturan yang menurutnya cukup komprehensif.
+
+## Persiapan Menuju Bencana yang Tak Terhindarkan
+
+Suasana festival mulai memanas, secara harfiah dan kiasan. Aroma amis ikan mentah bercampur dengan bau samar belerang dari kotak kembang api yang mulai sedikit lembab di dekat generator es serut. Chef Antoine, dengan gaya seorang seniman yang tersiksa, mencincang dagingnya dengan presisi bedah, sesekali berhenti untuk mengendus udara dengan curiga. "Ada aroma aneh hari ini," katanya pada asistennya, "Seperti… perayaan Tahun Baru yang gagal?" Asistennya hanya mengangguk, terlalu takut untuk mengakui bahwa ia baru saja menggunakan sedikit bubuk mesiu yang tumpah dari salah satu "hiasan ikan" sebagai pengganti lada hitam.
+
+Sementara itu, Barnaby Kliwir berkeliling dengan senyum lebar, menepuk punggung para peserta dan memuji pilihan kuliner mereka yang "berani". Ia bahkan mencoba sedikit *ceviche* dari salah satu stan, sebelum buru-buru mencari toilet terdekat, menggumamkan sesuatu tentang "detoksifikasi spiritual".
+
+Bu Susi, setelah menyadari ada kotak-kotak aneh di ruang pendinginnya, mengangkat bahu. "Paling juga properti panggung," pikirnya, lalu tanpa sengaja meletakkan nampan berisi es batu yang menetes tepat di atas salah satu kotak bertuliskan "Sangat Mudah Terbakar".
+
+## Klimaks yang Berkilauan dan Berantakan
+
+Puncak acara adalah penilaian "Le Triomphe de la Vache Nue" oleh dewan juri, yang terdiri dari Walikota Tepian Sungai (yang lebih suka sate ayam), seorang blogger makanan (yang alergi daging sapi mentah), dan Barnaby sendiri (yang perutnya masih bergolak). Chef Antoine menyajikan hidangannya dengan penuh gaya, lengkap dengan satu "Ikan Terbang Pelangi" kecil yang ia temukan dan pikir adalah *garnish* modern, ditancapkan di puncak menara dagingnya.
+
+Saat Walikota dengan enggan menyendokkan sedikit daging ke mulutnya, sesuatu yang tidak terduga terjadi. Mungkin karena kombinasi asam lambung Walikota, kelembaban dari es batu, atau sekadar takdir kosmik yang memang menyukai lelucon buruk, kembang api kecil di mulut Walikota mulai mendesis. Mata Walikota membelalak. Sebelum ia sempat mengatakan "Rasanya agak… pedas?", sebuah ledakan kecil namun meriah menyembur dari mulutnya, menghujani meja juri dengan percikan warna-warni dan serpihan daging mentah.
+
+Keheningan sesaat digantikan oleh kepanikan massal. Ledakan pertama, entah bagaimana, memicu reaksi berantai. Kotak-kotak "Ikan Terbang Pelangi" di dekat stan Bu Susi, yang kini sudah cukup lembab dan teriritasi oleh getaran sound system murahan, memutuskan bahwa inilah saatnya untuk bersinar. Satu per satu, lalu serempak, kembang api itu meluncur ke udara, memantul dari tenda-tenda, dan mendarat di piring-piring sashimi, mengubah festival kuliner menjadi zona perang psikedelik. Ikan mentah beterbangan bersama roket mini, saus kecap menyembur seperti air mancur artistik, dan orang-orang berlarian sambil berteriak, mencoba membedakan antara potongan tuna dan serpihan kembang api yang masih menyala.
+
+Chef Antoine berdiri terpaku, menatap mahakaryanya yang kini berasap dengan ekspresi ngeri. "Mon Dieu! Sapiku!" serunya, lebih peduli pada nasib dagingnya daripada keselamatan pengunjung. Bu Susi, melihat peluang, dengan sigap mengemasi sisa ikannya (dan beberapa kembang api yang belum meledak, untuk dijual lagi nanti) dan menghilang di tengah keramaian. Rudi, sang petugas keamanan, akhirnya bereaksi—dengan menyelamatkan donatnya dari injakan massa yang panik.
+
+## Kesimpulan yang Agak Amis
+
+Di tengah kekacauan, Barnaby Kliwir naik ke panggung darurat, merebut mikrofon, dan mencoba menenangkan situasi. "Tenang, tenang!" teriaknya, sementara sepotong salmon mentah mendarat di kepalanya. "Ini semua bagian dari… pengalaman kuliner multisensori! Ledakan rasa yang sesungguhnya!" Tidak ada yang mendengarkan.
+
+FTMMI ke-17 berakhir prematur, meninggalkan Tepian Sungai dalam kondisi lebih berantakan dari biasanya, berbau seperti campuran ikan basi dan mesiu. Walikota dilarikan ke rumah sakit dengan keluhan utama "rasa kembang api di mulut". Chef Antoine bersumpah tidak akan pernah lagi memasak untuk "orang-orang barbar yang tidak menghargai seni mentah". Dan Barnaby Kliwir, meskipun sedikit terguncang, sudah mulai merencanakan FTMMI ke-18, kali ini dengan tema "Fermentasi Ekstrem dan Pertunjukan Laser". Karena jika ada satu hal yang ia pelajari, itu adalah bahwa sedikit bahaya selalu membuat acara lebih berkesan. Dan perut kembungnya kali ini terasa sangat patriotik.
+
+---
+**Illustration:** "A chaotic food festival scene under colorful, erratic fireworks exploding low to the ground. People are running in panic, slipping on raw fish scattered everywhere. In the center, a French chef in a tall hat stares in horror at a smoking, Eiffel-tower-shaped pile of raw meat. A security guard calmly munches a donut amidst the mayhem. A banner overhead reads '17th Annual Raw Food Festival - A Blast of Flavor!' in slightly singed letters."

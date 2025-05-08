@@ -1,0 +1,42 @@
+# Memotret Otot yang Malas Bergerak
+
+## Warisan yang Lebih Berat dari Beban Pikiran
+
+Barnaby Buttercup bukanlah tipe orang yang menyambut baik kejutan, terutama jika kejutan itu berbentuk peti kayu seukuran lemari es kecil dan berbau seperti kapur barus dan ambisi yang terlupakan. Peti itu, yang diantar oleh dua pria kekar yang tampak lebih tertarik pada isi kotak makan siang mereka daripada nasib Barnaby, adalah warisan dari Bibi Buyut Mildred, seorang wanita yang dikenal karena koleksi perangko Antartika-nya yang meragukan dan keyakinan teguhnya bahwa teh celup adalah konspirasi global.
+
+Di dalam peti, terselip di antara tumpukan syal rajutan yang warnanya akan membuat bunglon menyerah, terdapat sebuah kamera. Bukan kamera digital mungil yang bisa diselipkan di saku. Oh, bukan. Ini adalah ChronosFlex 7000, sebuah bongkahan logam dan lensa yang tampak seperti hasil persilangan antara tank Sherman dan pemanggang roti industri. Manualnya, yang setebal batu bata dan ditulis dalam prosa yang membuat kontrak asuransi terasa seperti bacaan ringan, menjelaskan bahwa ChronosFlex tidak hanya menangkap gambar, tetapi juga "niat laten subjek dalam kuadran temporal terdekat." Barnaby menduga itu hanyalah cara muluk untuk mengatakan kameranya sering macet. Filmnya? Jenis 128mm "Emulsi Esoterik," yang menurut catatan pinggir Bibi Mildred, hanya bisa dikembangkan menggunakan larutan teh Earl Grey hangat dan sedikit penyesalan yang tulus.
+
+Bersamaan dengan kamera itu, datang pula sepucuk surat dari pengacara Bibi Mildred, yang dengan nada datar namun tegas, "mendorong" Barnaby untuk memenuhi "keinginan terakhir almarhumah": bergabung dengan program kebugaran ultra-eksklusif bernama "Proyek Chimera Fitness." Rupanya, Bibi Mildred yakin bahwa kesehatan fisik Barnaby yang, mari kita jujur, lebih mirip puding yang dibiarkan terlalu lama di suhu ruang, adalah penghalang utama potensi kosmiknya yang belum tergali.
+
+## Proyek Chimera dan Pelatih yang Terlalu Bersemangat
+
+Proyek Chimera Fitness tidak terletak di gedung gym biasa dengan musik dansa yang memekakkan telinga dan aroma handuk basah yang samar. Tempat ini bersembunyi di balik fasad toko buku bekas yang selalu tutup, dan hanya bisa diakses dengan mengetuk tiga kali pada edisi *Moby Dick* berjilid kulit palsu di etalase. Di dalamnya, suasana lebih mirip laboratorium gila daripada pusat kebugaran. Instrukturnya, seorang pria bernama Rex Flexor dengan senyum seputih porselen toilet dan tatapan mata yang terlalu intens, menyambut Barnaby seolah dia adalah mesias kebugaran yang telah lama ditunggu.
+
+"Selamat datang di puncak potensi, Tuan Buttercup!" seru Rex, suaranya bergema di ruangan yang anehnya senyap. "Di sini, kita tidak hanya membentuk otot. Kita memahat takdir! Kita bersiap untuk... *Acara*!"
+
+Barnaby tidak tahu apa itu "Acara," tapi cara Rex mengatakannya membuatnya terdengar seperti sesuatu yang melibatkan invasi alien atau, lebih buruk lagi, pesta barbekyu kantor wajib. Program latihannya pun tak kalah aneh. Lupakan angkat beban atau lari di treadmill biasa. Di Proyek Chimera, latihannya meliputi "Angkat Alis Sinkron," "Meditasi Menahan Napas Kompetitif," dan sesi panjang di atas "Treadmill Penyangkal Inersia." Mesin terakhir ini (yang tampak seperti treadmill biasa yang dicat perak dan diberi banyak lampu berkedip tak berguna) tidak benar-benar menyangkal inersia, tentu saja. Itu hanya membuat Barnaby merasa sangat mual dan mempertanyakan pilihan hidupnya, yang menurut Rex adalah "tanda kemajuan signifikan."
+
+Merasa terdorong oleh rasa bersalah warisan dan sedikit rasa ingin tahu yang sesat, Barnaby memutuskan untuk mendokumentasikan penderitaannya. Dia menyeret ChronosFlex 7000 ke gym Proyek Chimera, mengabaikan tatapan aneh dari anggota lain (yang semuanya tampak seperti model sampul majalah kebugaran dengan ekspresi kosong) dan Rex Flexor, yang senyumnya semakin lebar hingga tampak tidak wajar.
+
+## Hasil Jepretan yang Lebih Aneh dari Latihannya
+
+Mengoperasikan ChronosFlex adalah latihan tersendiri. Mengatur fokus membutuhkan kekuatan lengan seorang pandai besi, dan suara rana-nya mirip suara pintu brankas bank yang dibanting. Barnaby mencoba memotret dirinya sendiri saat melakukan "Pose Bangau Merenung" (berdiri dengan satu kaki sambil mencoba terlihat termenung, yang lebih sering berakhir dengan hampir jatuh). Dia memotret Rex yang sedang mendemonstrasikan "Lompatan Kegembiraan Spontan" (yang tampak mencurigakan terencana). Dia bahkan mencoba menangkap esensi dari Treadmill Penyangkal Inersia yang berputar tanpa henti.
+
+Mengembangkan filmnya adalah mimpi buruk logistik yang melibatkan pencarian teh Earl Grey yang tepat (tidak terlalu kuat, tidak terlalu lemah), mengukur tingkat penyesalannya hari itu (apakah penyesalan karena lupa membeli susu sama nilainya dengan penyesalan eksistensial ringan?), dan mengeringkan negatif di atas pemanas roti.
+
+Hasilnya... membingungkan. Foto-foto itu tidak menunjukkan Barnaby yang berkeringat atau Rex yang tersenyum manik. Sebaliknya, mereka menampilkan pusaran warna abstrak, pola geometris yang aneh, dan terkadang, gambar buram dari objek yang tidak ada di sana saat foto diambil. Satu foto sesi Treadmill Penyangkal Inersia menunjukkan gambar hantu pisang yang melayang di udara. Beberapa menit kemudian, Rex Flexor terpeleset kulit pisang sungguhan yang entah bagaimana muncul di lantai gym, nyaris menghindari cedera serius (dan tuntutan hukum). Foto lain dari Barnaby yang mencoba Angkat Alis Sinkron menunjukkan pola seperti petir kecil di sudut bingkai; tak lama kemudian, lampu neon di atasnya meledak dengan percikan api yang dramatis.
+
+## Kebenaran yang Tidak Atletis
+
+Rex Flexor menjadi semakin terobsesi dengan kamera Barnaby. Dia mulai mengawasinya dengan intensitas yang membuat Barnaby curiga dia mungkin ingin mencuri kameranya atau, mungkin, jiwanya. Pembicaraan tentang "Acara" semakin sering, dipenuhi jargon tentang "konvergensi energi" dan "optimalisasi kinetik negatif."
+
+Puncaknya terjadi saat Barnaby, setelah sesi yang sangat melelahkan di Treadmill Penyangkal Inersia, secara tidak sengaja menjatuhkan ChronosFlex. Kamera itu terbuka, memperlihatkan bukan mekanisme rumit, tetapi serangkaian kabel yang tampak asal-asalan terhubung ke baterai kentang yang sudah layu dan sebuah catatan kecil bertuliskan tangan Bibi Mildred: *"PS: Kamera ini sebenarnya hanya menangkap betapa malasnya kamu, Nak. Semoga berhasil dengan gym-nya."*
+
+Ternyata, "niat laten subjek" yang ditangkap kamera itu adalah keengganan Barnaby yang luar biasa untuk berolahraga. Energi negatif ini, entah bagaimana, termanifestasi sebagai gangguan fisik kecil di sekitarnya. Semakin dia tidak ingin berada di sana, semakin besar kemungkinan sesuatu yang aneh akan terjadi. Dan Treadmill Penyangkal Inersia? Itu dirancang khusus oleh Rex (seorang insinyur mesin gagal sebelum menjadi guru kebugaran) untuk memaksimalkan rasa sia-sia dan keengganan, membuatnya menjadi generator "energi keengganan" yang sempurna.
+
+Dan "Acara" yang dinanti-nantikan Rex? Bukan kiamat atau kedatangan makhluk antar galaksi. Itu adalah tagihan listrik gym yang jatuh tempo. Rex berharap bisa memanfaatkan energi negatif Barnaby yang terkumpul di film ChronosFlex untuk menyalakan sistem pendingin udara gym yang rewel selama musim panas, sehingga menghemat biaya operasional. Seluruh program Proyek Chimera adalah skema rumit untuk memanen kemalasan Barnaby.
+
+Barnaby, merasa sangat lega sekaligus sedikit terhina, meninggalkan Proyek Chimera hari itu. Dia membawa ChronosFlex 7000 bersamanya, berpikir mungkin benda itu bisa berguna untuk mencegah tamu tak diundang atau membuat pemanggang rotinya bekerja lebih efisien. Lagi pula, tingkat keengganannya untuk melakukan pekerjaan rumah tangga mungkin cukup untuk memberi daya pada seluruh kota kecil.
+
+---
+**Illustration:** "A bewildered man, Barnaby Buttercup, wearing slightly-too-tight retro gym clothes, nervously holding a ridiculously oversized, tank-like vintage film camera (the ChronosFlex 7000). In the background, a gleaming, overly enthusiastic fitness instructor, Rex Flexor, slips dramatically on a banana peel near a strange treadmill covered in blinking lights. The gym setting looks slightly sterile and laboratory-like. The overall style is quirky, absurd, and cartoonish, in the vein of Douglas Adams' book covers."

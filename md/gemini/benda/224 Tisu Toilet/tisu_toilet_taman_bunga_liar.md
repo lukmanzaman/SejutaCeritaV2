@@ -1,0 +1,78 @@
+# Fragmen Kertas di Kebun Ephemeral
+
+Di Lembah Serpihan Gulungan, sebuah tempat yang namanya terdengar seperti hasil kecelakaan di pabrik kertas daur ulang, waktu berjalan sedikit berbeda. Matahari di sini tampaknya terbuat dari kertas krep kuning pucat, dan awan-awan seringkali terlihat seperti gumpalan kapas yang belum diproses. Penduduknya memiliki kecintaan yang mendalam, nyaris obsesif, terhadap segala sesuatu yang terbuat dari serat selulosa. Di lembah inilah tinggal Pak Gembur, seorang pensiunan ahli hortikultura yang menemukan panggilan hidup barunya dalam membudidayakan bunga liar dengan metode yang, terus terang saja, membuat para botanis konvensional mengernyitkan dahi sambil memeriksa ulang kewarasan mereka. Kebun bunga liarnya, yang terletak di belakang rumah mungilnya yang atapnya melengkung seperti lembaran karton basah, adalah sebuah simfoni warna dan bentuk yang liar, namun anehnya, juga sangat terstruktur berkat intervensi kertas.
+
+## ## Kedatangan Tamu Gulungan yang Tak Diundang
+
+Suatu pagi, ketika embun masih menempel di kelopak Bunga Terompet Kertas—spesies lokal yang kelopaknya terasa seperti kertas tisu berkualitas premium—Pak Gembur menemukan sesuatu yang aneh di antara petak bunga Krisan Serat Kasarnya. Itu adalah sebuah gulungan tisu toilet. Bukan sembarang tisu toilet, melainkan merek "Gulung Emas Merek Cap Badak Bercula Satu", yang terkenal karena kelembutan legendarisnya dan harganya yang setara dengan gaji mingguan seorang peniup peluit profesional. Gulungan itu tampak utuh, bersih, dan anehnya, memancarkan aura kepuasan diri.
+
+Pak Gembur, yang logikanya seringkali mengambil jalan memutar melewati ladang absurditas, tidak terkejut. Dia hanya menganggapnya sebagai kiriman tak terduga dari alam semesta, atau mungkin dari kurir ekspres yang salah alamat secara kosmik. "Ah, spesimen baru untuk kompos," gumamnya pada dirinya sendiri, sambil membayangkan bagaimana serat-serat lembut ini akan terurai menjadi nutrisi prima bagi Bunga Dandelion Berduri Kawat kesayangannya. Dia dengan hati-hati mengangkat gulungan itu, yang terasa sedikit hangat di tangannya—sebuah detail yang dia catat dalam buku jurnalnya yang bersampul kulit imitasi dari bubur kertas.
+
+Namun, gulungan ini bukan sekadar produk sanitasi biasa. Ini adalah Gulung, sebuah entitas sadar yang baru saja melarikan diri dari fasilitas produksi steril PT Serat Kasar Jaya setelah secara tidak sengaja menyerap gelombang energi aneh dari mesin pemutih kuantum yang sedang dalam perbaikan. Gulung memiliki kesadaran, harapan, dan ketakutan—terutama ketakutan akan takdirnya yang basah dan tercabik-cabik di tangan pengguna akhir. Taman Pak Gembur terasa seperti surga, tempat yang aman dan penuh warna, jauh dari ancaman pipa ledeng dan pemegang gulungan yang dingin.
+
+Pak Gembur meletakkan Gulung di dekat kompos eksperimentalnya, yang terdiri dari campuran serbuk gergaji, ampas kopi, dan potongan-potongan novel filsafat yang gagal dia pahami. Dia kemudian menyiram area tersebut dengan air demineralisasi yang telah diresapi dengan ekstrak kulit pisang. Gulung, merasakan kelembapan yang mendekat, bergetar panik. Dengan menggunakan sisa-sisa energi kuantumnya, ia berhasil menggerakkan dirinya beberapa sentimeter, menghindari siraman langsung. Pak Gembur, yang sedang mengagumi bias cahaya pada tetesan air di jaring laba-laba (yang benangnya terlihat seperti benang jahit perak), tidak memperhatikan gerakan kecil itu. Dia hanya berpikir komposnya tampak sedikit lebih 'hidup' hari ini.
+
+## ## Metode Hortikultura Alternatif Pak Gembur
+
+Kebun Pak Gembur bukanlah taman bunga liar biasa. Setiap tanaman memiliki perlakuan khusus yang melibatkan produk kertas. Misalnya, Bunga Matahari Kertas Minyaknya hanya akan mekar jika tanah di sekitarnya dilapisi lembaran kertas minyak bekas membungkus gorengan (Pak Gembur percaya residu minyaknya memberikan 'kilau' ekstra pada kelopak). Anggrek Karton Gelombangnya membutuhkan potongan kardus bergelombang sebagai media tanam, dengan alasan bahwa gelombang udara di dalam kardus memberikan aerasi superior pada akar.
+
+Dan tentu saja, ada Bunga Kertas Seribu Warna, permata mahkota kebunnya. Bunga ini memiliki kemampuan unik untuk menyerap pigmen dari kertas berwarna yang diletakkan di dekat akarnya. Pak Gembur menghabiskan waktu berjam-jam memotong majalah mode bekas, brosur supermarket, dan bahkan pembungkus kado menjadi confetti kecil untuk 'memberi makan' warna pada bunga-bunga ini. Hasilnya adalah ledakan warna kaleidoskopik yang terus berubah, tergantung pada 'diet' kertas minggu itu. Bunga inilah yang secara khusus menarik perhatian Gulung.
+
+Gulung, yang kini bersembunyi di bawah daun lebar tanaman Talas Amplas (yang daunnya terasa seperti amplas grit 120), mengamati Pak Gembur dengan penuh minat. Metode pria tua itu aneh, tidak dapat disangkal, tetapi ada semacam logika internal yang menenangkan bagi Gulung. Ini adalah dunia di mana kertas dihargai, bukan hanya sebagai alat sekali pakai, tetapi sebagai bagian integral dari kehidupan itu sendiri. Gulung mulai merasa betah.
+
+Suatu sore, saat Pak Gembur sedang menyenandungkan lagu tentang konduktivitas termal kertas tisu sambil menata ulang potongan-potongan karton di sekitar Anggrek Karton Gelombangnya, dia melihat sesuatu yang tidak biasa. Di selembar kertas tisu yang entah bagaimana terlepas dari Gulung dan mendarat di dekat Bunga Kertas Seribu Warna, tertulis sebuah pesan samar dengan tinta yang tampaknya berasal dari sari buah beri liar: "Air hangat lebih disukai."
+
+Pak Gembur mengucek matanya. Dia mengambil lembaran itu, memeriksanya bolak-balik. Tulisannya agak goyah, seperti tulisan anak kecil yang baru belajar memegang pensil, atau mungkin seperti tulisan gulungan tisu toilet yang baru belajar berkomunikasi. "Hmm," gumamnya, "Catatan dari alam semesta lagi. Mungkin komposnya perlu sedikit kehangatan." Dia pun pergi mengambil ketel air hangat, tidak menyadari bahwa dia baru saja menerima instruksi perawatan dari penghuni terbarunya.
+
+## ## Intervensi Ibu Rembes dan Isu Higienitas Gulungan
+
+Berita tentang kebun bunga liar Pak Gembur yang semakin semarak (dan semakin aneh) akhirnya sampai ke telinga Ibu Rembes. Ibu Rembes adalah ketua "Liga Pelestarian Fungsi Hakiki Kertas Saniter Lembah Serpihan Gulungan," sebuah organisasi yang sangat serius dalam memastikan bahwa setiap lembar tisu, baik itu tisu wajah, tisu dapur, atau primadona mereka, tisu toilet, digunakan semata-mata untuk tujuan yang telah ditentukan oleh pabrik pembuatnya. Penggunaan kertas saniter untuk tujuan artistik, hortikultura, atau—Tuhan melarang—sebagai medium komunikasi antarspesies, dianggap sebagai penistaan tertinggi.
+
+Ibu Rembes memiliki postur tubuh yang kaku seperti selembar karton tebal dan tatapan mata setajam ujung peniti. Dia sering terlihat membawa papan klip yang terbuat dari kertas daur ulang paling kasar, siap mencatat setiap pelanggaran terhadap "Kode Etik Penggunaan Kertas". Desas-desus mengatakan bahwa di rumahnya, ia memiliki koleksi pola rajutan tua yang sangat banyak, yang sering disalahartikan oleh tetangga sebagai simpanan rahasia tisu toilet bermotif langka, sebuah kesalahpahaman yang diam-diam ia nikmati karena menambah aura misteriusnya.
+
+Suatu hari, dipersenjatai dengan kaca pembesar dan semprotan disinfektan beraroma pinus sintetis, Ibu Rembes melakukan inspeksi mendadak ke kebun Pak Gembur. Matanya segera tertuju pada Gulung, yang saat itu sedang berjemur di bawah sinar matahari kertas krep, di samping Bunga Kertas Seribu Warna yang kelopaknya kini menampilkan pola samar mirip watermark merek "Gulung Emas Merek Cap Badak Bercula Satu".
+
+"Pak Gembur!" Suara Ibu Rembes memecah ketenangan sore itu, setajam suara kertas yang disobek dengan paksa. "Apa ini?! Sebuah gulungan tisu toilet premium... di tanah?! Berdekatan dengan... tanaman?!"
+
+Pak Gembur, yang sedang mencoba mengajarkan Bunga Terompet Kertas cara memainkan melodi sederhana dengan menggetarkan kelopaknya, menoleh dengan santai. "Oh, Ibu Rembes. Selamat sore. Ya, itu spesimen kompos terbaru saya. Sangat menjanjikan. Lihat saja kilau pada Bunga Kertas Seribu Warna itu."
+
+"Kompos?!" Ibu Rembes tampak seolah-olah baru saja menyaksikan seseorang menggunakan konstitusi negara sebagai alas gelas. "Ini adalah Gulung Emas Merek Cap Badak Bercula Satu! Simbol puncak peradaban sanitasi kita! Tempatnya bukan di sini, di antara tanah dan cacing!"
+
+Gulung, merasakan permusuhan yang terpancar dari Ibu Rembes, bergetar lagi. Kali ini, selembar kecil kertas terlepas dan melayang ke arah Ibu Rembes. Di atasnya tertulis, dengan tinta beri yang sama, "Saya bukan kompos."
+
+Ibu Rembes terlonjak kaget. Dia menyipitkan matanya pada tulisan itu, lalu pada Gulung, lalu pada Pak Gembur. "Ini... ini berkomunikasi?"
+
+"Tentu saja," jawab Pak Gembur dengan tenang, seolah itu adalah hal paling wajar di dunia. "Dia memberikan saran berkebun yang cukup bagus, sebenarnya. Lebih baik daripada beberapa buku hortikultura yang pernah saya baca."
+
+Wajah Ibu Rembes memerah padam, warnanya mirip kertas konstruksi merah yang basah. "Ini tidak bisa diterima! Sebuah aberasi! Pelanggaran terhadap Pasal 7 Ayat 3 Kode Etik Penggunaan Kertas! Saya akan membawa masalah ini ke Dewan Kota!"
+
+## ## Sidang Darurat Dewan Kota Lembah Serpihan Gulungan
+
+Dewan Kota Lembah Serpihan Gulungan biasanya hanya membahas masalah-masalah krusial seperti jadwal pengumpulan sampah kertas, kualitas lem stik terbaru di toko alat tulis, atau perdebatan sengit tentang apakah origami bangau lebih superior daripada origami katak. Namun, kasus "Gulungan Berkomunikasi di Kebun Bunga Liar" ini adalah sesuatu yang belum pernah terjadi sebelumnya.
+
+Sidang diadakan di balai kota, yang dindingnya dilapisi panel akustik terbuat dari karton telur bekas. Wali Kota, Bapak Lipatan, seorang pria yang gerak-geriknya selalu presisi seperti lipatan kertas yang sempurna, membuka sidang dengan mengetukkan palu kayunya (yang gagangnya dibungkus selotip kertas) tiga kali.
+
+Pak Gembur hadir dengan membawa beberapa contoh Bunga Kertas Seribu Warnanya yang paling spektakuler sebagai bukti visual. Gulung, ditempatkan dengan hati-hati di dalam kotak sepatu berventilasi yang dilapisi kertas beludru, juga turut hadir sebagai saksi kunci (atau mungkin saksi gulungan?). Ibu Rembes datang dengan membawa salinan tebal Kode Etik Penggunaan Kertas dan diagram alir yang menunjukkan "Tujuan Hidup Hakiki Sebuah Gulungan Tisu Toilet."
+
+Perdebatan berlangsung sengit. Ibu Rembes memaparkan argumennya tentang kesucian fungsi tisu toilet, bahaya kontaminasi silang antara dunia flora dan dunia sanitasi, serta potensi kepanikan massal jika gulungan-gulungan tisu lainnya mulai menyadari potensi mereka di luar kamar mandi. Dia bahkan menyajikan data statistik tentang penurunan penjualan Gulung Emas Merek Cap Badak Bercula Satu di area sekitar kebun Pak Gembur, yang dia klaim disebabkan oleh "citra merek yang tercemar lumpur."
+
+Pak Gembur, dengan gayanya yang tenang dan sedikit melantur, berbicara tentang keindahan simbiosis antara kertas dan tanaman, potensi penemuan spesies bunga baru dengan tekstur unik, dan bagaimana Gulung telah menjadi teman diskusi yang merangsang tentang filosofi dekomposisi. Dia menunjukkan Bunga Kertas Seribu Warna yang kelopaknya kini memiliki tekstur lembut seperti tisu tiga lapis, berkat 'pengaruh' Gulung. "Lihat," katanya, "Alam beradaptasi. Kertas beradaptasi. Mengapa kita tidak?"
+
+Situasi memanas ketika seorang anggota dewan, yang memiliki pabrik kertas pembungkus kado, bertanya apakah Gulung bisa diajak bekerja sama untuk menciptakan pola tisu toilet baru yang terinspirasi dari bunga liar. Gulung, melalui lembaran kertas baru yang diselipkan keluar dari kotak, menjawab: "Negosiasi kontrak dimungkinkan. Konsultasi warna gratis."
+
+## ## Resolusi Serat dan Kelopak
+
+Setelah berjam-jam berdebat, mendengarkan kesaksian dari seorang ahli mikrobiologi kertas (yang menyimpulkan bahwa Gulung secara teknis 'lebih bersih' daripada rata-rata gagang pintu kantor), dan hampir kehabisan pasokan air minum kemasan gelas plastik (yang ironisnya menghasilkan banyak sampah non-kertas), Dewan Kota akhirnya mencapai sebuah kompromi yang sangat Lembah Serpihan Gulungan.
+
+Diputuskan bahwa:
+1.  Gulung diakui sebagai "Entitas Kertas Berkepribadian" pertama di lembah itu, dengan hak untuk memilih habitatnya sendiri (selama tidak menimbulkan bahaya sanitasi publik).
+2.  Kebun Pak Gembur ditetapkan sebagai "Zona Eksperimen Hortikultura-Selulosa," di mana interaksi antara tanaman dan produk kertas diizinkan di bawah pengawasan berkala dari komite gabungan (yang diketuai bersama oleh Pak Gembur dan Ibu Rembes, sebuah pengaturan yang menjanjikan komedi situasi tersendiri).
+3.  Bunga Kertas Seribu Warna, terutama varietas baru yang menunjukkan karakteristik mirip tisu, akan dibudidayakan secara komersial sebagai "Bunga Tisu Hias Lembah Serpihan," produk unggulan baru kota itu. Hak patennya dibagi antara Pak Gembur dan Gulung (yang bagian royaltinya akan dikelola oleh Pak Gembur dalam bentuk pasokan kertas seni berkualitas tinggi untuk komunikasi).
+4.  Ibu Rembes ditugaskan untuk menulis Bab Tambahan pada Kode Etik Penggunaan Kertas, yang mencakup pedoman interaksi dengan entitas kertas sadar dan penggunaan produk kertas dalam konteks non-tradisional yang disetujui. Koleksi pola rajutannya ternyata memang hanya pola rajutan, sebuah fakta yang sedikit mengecewakan para pencari gosip.
+
+Pak Gembur merasa puas. Kebunnya tidak hanya selamat, tetapi juga mendapat pengakuan resmi. Gulung, kini bebas dari ancaman kompos atau penggunaan kamar mandi, merasa lega dan mulai merencanakan memoarnya, yang akan ditulis di atas lembaran-lembaran terbaiknya sendiri. Ibu Rembes, meskipun awalnya enggan, menemukan tantangan baru dalam merumuskan aturan untuk situasi yang tidak pernah dia bayangkan, yang secara diam-diam menggairahkan jiwa birokratnya.
+
+Dan di Lembah Serpihan Gulungan, kehidupan kembali normal—atau senormal mungkin di tempat di mana matahari terbuat dari kertas krep dan gulungan tisu toilet bisa menjadi konsultan hortikultura. Bunga-bunga liar di kebun Pak Gembur terus bermekaran dengan warna dan tekstur yang semakin aneh dan indah, sebuah bukti hidup bahwa bahkan hal-hal paling biasa seperti tisu toilet bisa menjadi bagian dari sesuatu yang luar biasa jika dilihat melalui lensa absurditas yang tepat. Bunga Kertas Seribu Warna varietas baru menjadi sangat populer, terutama sebagai hadiah pernikahan, melambangkan kelembutan dan kemampuan menyerap drama rumah tangga. Gulung sesekali masih memberikan tips berkebun melalui pesan tertulis, meskipun akhir-akhir ini lebih sering berisi ulasan kritis tentang kualitas kertas koran lokal. Pak Gembur? Dia tetaplah Pak Gembur, menyenandungkan lagu tentang pH tanah sambil menata confetti di sekitar bunga kesayangannya, bahagia di dunianya sendiri yang penuh serat dan kelopak.
+
+---
+**Illustration:** "A whimsical garden scene in the Valley of Rolled Flakes. An elderly man, Pak Gembur, wearing a hat made of woven paper strips, is carefully arranging colorful paper confetti around the base of bizarre, vibrant wild flowers (Bunga Kertas Seribu Warna) whose petals have the texture and faint patterns of luxury toilet paper. Nearby, a pristine, slightly glowing roll of high-end toilet tissue ("Gulung Emas Merek Cap Badak Bercula Satu") sits anthropomorphically under a large leaf, seemingly observing Pak Gembur with implied sentience. In the background, the sun looks like pale yellow crepe paper, and clouds resemble cotton balls."

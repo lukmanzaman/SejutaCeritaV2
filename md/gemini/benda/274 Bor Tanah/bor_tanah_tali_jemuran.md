@@ -1,0 +1,38 @@
+# Operasi Penggalian Kaus Kaki Hilang
+
+## Proyek Taman Yang Agak Berlebihan
+
+Cuthbert Pringlewistle memutuskan, pada suatu Selasa pagi yang cerah namun membosankan, bahwa halaman belakang rumahnya kekurangan sesuatu yang fundamental. Bukan gazebo, bukan kolam ikan koi, bukan pula patung flamingo merah muda yang ironis. Tidak, yang dibutuhkan halaman belakangnya, menurut analisis mendalam Cuthbert selama lima menit sambil menyeruput teh paginya, adalah sebuah lubang. Lubang yang sangat spesifik, tepat di sebelah petak bunga marigold istrinya yang tampak selalu menghakimi. Untuk apa lubang itu? Cuthbert belum sepenuhnya yakin, tapi ia merasa kuat bahwa keberadaan lubang tersebut akan meningkatkan nilai Feng Shui properti secara keseluruhan, atau setidaknya memberinya alasan untuk membeli peralatan baru.
+
+Dan peralatan baru yang ia idamkan bukanlah sekop biasa atau cangkul sederhana. Cuthbert, seorang pria yang percaya bahwa solusi untuk masalah sekecil apa pun adalah aplikasi teknologi yang berlebihan, memutuskan bahwa ia memerlukan bor tanah. Bukan bor tangan kecil untuk menanam bibit, melainkan sebuah mesin monster bertenaga diesel yang lebih cocok untuk memulai proyek terowongan bawah tanah skala industri atau mungkin mencari sumber minyak baru di bawah pot geranium. Mesin itu tiba dengan truk flatbed, mengeluarkan suara gemuruh yang membuat jendela bergetar dan para tetangga mengintip cemas dari balik tirai mereka. Namanya "Geo-Pulveriser 9000", sebuah nama yang terdengar lebih mengancam daripada menjanjikan taman yang indah.
+
+Penjualnya, seorang pria kurus dengan kumis yang tampak seperti dua ulat bulu yang sedang berdebat, meyakinkan Cuthbert bahwa ini adalah "model entry-level" untuk penggemar penggalian serius. "Hanya perlu sedikit latihan," katanya sambil menyerahkan manual setebal kamus yang sebagian besar ditulis dalam bahasa teknis Jerman yang tidak dapat dipahami.
+
+## Intervensi Tak Terduga Dari Departemen Tekstil
+
+Persiapan Cuthbert untuk operasi penggalian perdananya melibatkan ritual yang rumit: mengenakan overall putih bersih (yang ia beli khusus untuk acara ini), kacamata pengaman seukuran piring makan, dan sepasang sarung tangan kulit yang membuatnya kesulitan memegang cangkir tehnya. Ia menandai titik pengeboran dengan hati-hati menggunakan empat pasak kayu dan seutas benang merah, seolah-olah sedang melakukan pemetaan arkeologi penting.
+
+Masalah dimulai ketika Cuthbert menyalakan Geo-Pulveriser 9000. Mesin itu bergetar hebat, mengeluarkan raungan yang membuat anjing di tiga blok jauhnya melolong serempak, dan mulai melahap tanah dengan antusiasme yang mengkhawatirkan. Cuthbert, yang berpegangan pada gagangnya sekuat tenaga, merasa lebih seperti sedang mencoba menjinakkan badak mekanis daripada menanam mawar.
+
+Di tengah kekacauan inilah terjadi pertemuan tak terduga antara teknologi pengeboran berat dan infrastruktur pengeringan pakaian domestik. Tali jemuran istrinya, Penelope, yang terbentang melintasi halaman belakang seperti perbatasan diplomatik antara wilayah bunga dan wilayah rumput, tersangkut pada salah satu bagian bor yang berputar. Tali itu bukan sembarang tali; itu adalah model "Ever-Tight 500", terbuat dari polimer eksperimental yang diklaim mampu menahan beban seekor gajah kecil (meskipun Penelope hanya menggunakannya untuk seprai dan kaus kaki Cuthbert).
+
+Dalam sepersekian detik yang terasa seperti keabadian yang canggung, Geo-Pulveriser 9000, yang kini terhubung erat dengan tali jemuran, melakukan manuver tak terduga. Alih-alih menggali lurus ke bawah, ia mulai bergerak menyamping dengan kecepatan mengkhawatirkan, menyeret Cuthbert bersamanya dalam tarian liar antara manusia, mesin, dan tekstil rumah tangga. Tali jemuran menegang seperti senar harpa raksasa, mencabut tiang penyangganya dari tanah dengan suara *plop* yang menyedihkan, dan mengirimkan koleksi pakaian dalam Penelope yang baru dicuci terbang ke udara seperti confetti yang agak memalukan.
+
+## Penemuan Yang Tidak Direncanakan
+
+Bor itu akhirnya berhenti setelah menabrak pagar kayu pembatas dengan suara retakan yang mahal. Cuthbert terbaring di rumput, terengah-engah, tertutup tanah dan beberapa helai pakaian yang tidak dapat diidentifikasi. Geo-Pulveriser 9000 terdiam, mendengus pelan seolah puas dengan kekacauan yang telah ditimbulkannya. Tali jemuran melilit mesin itu seperti ular piton yang terlalu antusias.
+
+Namun, bukan kerusakan properti atau martabat Cuthbert yang menjadi fokus utama. Lubang yang berhasil dibuat bor sebelum insiden tali jemuran itu tampak aneh. Alih-alih hanya berupa tanah galian, dasar lubang itu memperlihatkan sesuatu yang berkilauan samar: semacam pintu palka logam kecil, berdiameter sekitar tiga puluh sentimeter, dengan pegangan melingkar di tengahnya. Di atas palka itu terukir simbol yang aneh – gambar kaus kaki tunggal dengan tanda tanya di atasnya.
+
+Cuthbert, rasa penasarannya mengalahkan rasa sakit dan malunya, merangkak mendekat. Ia mencoba menarik pegangan itu. Dengan sedikit usaha, palka itu terbuka dengan desisan pelan, melepaskan hembusan udara yang berbau seperti kamper dan keputusasaan ringan. Di dalamnya, sejauh mata Cuthbert bisa melihat, ada terowongan sempit yang dilapisi rak-rak logam. Dan di rak-rak itu... ada kaus kaki. Ribuan, mungkin jutaan kaus kaki tunggal, tertata rapi berdasarkan warna, ukuran, dan tingkat kelusuhan. Ada label kecil di setiap rak: "Argyle - Sedikit Berlubang", "Putih Olahraga - Agak Abu-abu", "Strip Merah - Kehilangan Pasangan Sejak 1987".
+
+Tiba-tiba, sebuah suara mekanis bergema dari dalam lubang, "Unit 734, harap laporkan status. Terdeteksi getaran seismik tidak terjadwal dan gangguan pada integritas tekstil permukaan."
+
+Cuthbert menelan ludah. Ia baru saja, tampaknya, secara tidak sengaja mengebor masuk ke dalam Jaringan Distribusi dan Penyimpanan Kaus Kaki Hilang Subterranean – sebuah organisasi bawah tanah rahasia yang, tampaknya, didedikasikan untuk mengumpulkan semua kaus kaki yang hilang secara misterius dari mesin cuci di seluruh dunia. Geo-Pulveriser 9000 miliknya, yang dibeli untuk tujuan yang jauh lebih sederhana, kini tampak seperti kunci pembuka ke dimensi absurditas domestik. Dan tali jemuran istrinya, yang secara tak sengaja memulai semua ini, tergantung di atas lubang seperti pengingat yang canggung akan bahaya mencampur pekerjaan berat dengan urusan rumah tangga.
+
+Sebuah lengan robot kecil muncul dari lubang, memegang satu kaus kaki berwarna biru tua dengan pola bebek kuning kecil. Suara mekanis itu kembali terdengar, "Apakah ini milik Anda, Tuan? Spesimen Kategori C, sedikit pudar, teridentifikasi sebagai properti Penelope Pringlewistle. Kami telah mencarinya sejak pencucian besar minggu lalu."
+
+Cuthbert hanya bisa menatap, mulutnya ternganga. Proyek tamannya baru saja menjadi jauh, jauh lebih rumit. Dan ia punya firasat bahwa menjelaskan semua ini kepada Penelope akan membutuhkan lebih dari sekadar teh dan permintaan maaf. Mungkin ia juga perlu mengembalikan kaus kaki bebek itu.
+
+---
+**Illustration:** "A frantic-looking man in overly large safety goggles and clean white overalls being dragged across a suburban lawn by a ridiculously large earth drill that is tangled in a clothesline, sending laundry flying everywhere. In the background, a small metal hatch in the ground is open, revealing shelves filled with neatly organized single socks disappearing into darkness. The style should be cartoonish and chaotic, capturing a sense of mundane absurdity."

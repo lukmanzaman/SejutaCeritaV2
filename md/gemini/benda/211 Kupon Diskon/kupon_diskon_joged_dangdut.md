@@ -1,0 +1,66 @@
+# Balada Potongan Harga dan Pinggul yang Bergetar Hebat
+
+Di sudut kota Depok yang entah bagaimana selalu terasa lembap bahkan saat kemarau panjang sekalipun, hiduplah seorang pria paruh baya bernama Karyo Sutimin. Karyo bukanlah pria biasa; ia adalah seorang filsuf trotoar, kolektor kupon diskon militan, dan diam-diam, seorang maestro joged dangdut aliran surealis-minimalis. Hidupnya berputar di antara dua kutub: sensasi menggunting kupon potongan harga dari koran bekas dan getaran batiniah saat mendengar intro lagu dangdut koplo yang dimainkan dengan kecapi Sunda. Kisah ini bermula ketika dua dunianya bertabrakan dengan cara yang paling tidak terduga, melibatkan selembar kupon legendaris dan sebuah festival tari tingkat kelurahan yang konsekuensinya, menurut beberapa pihak tak bertanggung jawab, dapat mengguncang pasar properti di sekitar Stasiun Pondok Cina.
+
+## Penemuan yang Mengubah Segalanya (atau Setidaknya Jadwal Belanja Mingguan)
+
+Suatu Selasa pagi yang lengket, saat sedang memilah-milah tumpukan koran bekas di lapak Pak Bejo (yang bersikeras korannya dicetak menggunakan tinta cumi-cumi organik hasil meditasi), mata Karyo menangkap secercah cahaya aneh. Bukan cahaya ilahi, melainkan pantulan dari selembar kertas kecil yang terselip di antara iklan sedot WC dan lowongan kerja menjadi 'Penguji Kesabaran Pelanggan Profesional'. Itu adalah sebuah kupon. Tapi bukan sembarang kupon.
+
+Warnanya keemasan pudar, dengan tepian bergerigi halus seperti baru digigit oleh hamster yang sangat presisi. Di tengahnya, tercetak gambar udang sedang memakai kacamata hitam dan berpose santai, di bawahnya tertulis: "DISKON SEUMUR HIDUP! Sambal Terasi Cap Udang Mabuk Varian 'Sentilan Mantan'". Di bagian bawah, dengan huruf super kecil yang hanya bisa dibaca oleh semut atau orang dengan tingkat kebosanan ekstrem, tertera syarat dan ketentuan: "Hanya berlaku bagi pemenang utama Festival Goyang Diskon Kelurahan Mekar Jaya Asri Tahunan".
+
+Jantung Karyo berdegup lebih kencang daripada bedug maghrib yang dipukul oleh anak hiperaktif. Sambal Terasi Cap Udang Mabuk! Varian 'Sentilan Mantan'! Itu adalah mitos, legenda urban di kalangan pencinta sambal Depok. Konon, rasa pedasnya mampu membangkitkan kenangan pahit sekaligus manis tentang mantan kekasih, namun dengan sentuhan akhir rasa gurih terasi yang membuat orang lupa kenapa dulu putus cinta. Mendapatkannya seumur hidup? Ini lebih berharga dari menemukan Atlantis di dasar Setu Babakan.
+
+Festival Goyang Diskon. Karyo tahu acara itu. Digelar setiap tahun oleh Pak Lurah Djiwo Santoso, seorang pria eksentrik yang percaya bahwa masalah sosial bisa diselesaikan dengan kombinasi kebijakan populis dan goyangan pinggul yang tepat. Festival ini biasanya dimenangkan oleh Mbak Sri Rejeki, ratu dangdut lokal yang terkenal dengan 'Goyang Bor Listrik'-nya, sebuah gerakan pinggul berputar kecepatan tinggi yang konon bisa mengganggu sinyal Wi-Fi tetangga.
+
+Karyo menggenggam kupon itu erat-erat. Ini bukan lagi soal diskon. Ini soal kehormatan, soal sambal, dan soal membuktikan bahwa joged dangdut aliran surealis-minimalisnya, yang ia sebut "Joged Patah Hati Kosmik", lebih unggul dari putaran bor Mbak Sri. Masalahnya, Karyo belum pernah tampil di depan umum. Keahliannya selama ini hanya dipraktikkan di kamar mandi, diiringi suara keran bocor dan kadang-kadang, suara kucing tetangga yang sedang berdebat soal teritorial.
+
+## Persiapan Menuju Panggung Bundaran
+
+Berita tentang Kupon Emas Sambal Terasi menyebar lebih cepat dari gosip terbaru artis sinetron di grup WhatsApp ibu-ibu kompleks. Tentu saja, detailnya sedikit berubah. Ada yang bilang kupon itu diskon tiket Kereta Rel Listrik (KRL) seumur hidup tujuan Bogor, membuat beberapa komuter fanatik mulai merencanakan strategi perebutan. Ada juga yang berbisik kupon itu diskon 75% untuk operasi plastik hidung agar mirip aktor Korea Selatan idolanya Pak RT. Teori-teori ini (yang sengaja disebar oleh pihak-pihak iseng) menambah kekacauan, namun Karyo tahu kebenaran sesungguhnya: ini semua demi sambal.
+
+Pak Lurah Djiwo Santoso, dengan kemeja batiknya yang motifnya tampak seperti peta galaksi Bima Sakti yang digambar ulang oleh anak TK, mengumumkan detail festival di lapangan voli kelurahan. "Saudara-saudara sebangsa dan setanah air Depok!" serunya melalui toa yang suaranya pecah seperti kerupuk terinjak. "Tahun ini, Festival Goyang Diskon akan lebih meriah! Panggung kita adalah Bundaran Universitas Indonesia! Dan jurinya... adalah tiga pensiunan polisi cepek paling legendaris se-Margonda Raya!"
+
+Kerumunan bergumam. Bundaran UI? Pensiunan polisi cepek sebagai juri? Ini tingkat kesulitannya naik drastis. Menari di tengah lalu lintas (meski jalanan akan ditutup sebagian) sambil dinilai oleh orang-orang yang ahli mengatur aliran kendaraan? Ini absurd. Ini... Depok.
+
+Karyo mulai berlatih dengan serius. Ia mengubah ruang tamunya yang sempit menjadi sanggar tari darurat. Manekin-manekin pinjaman dari toko baju sebelah, yang ia dandani dengan kain sarung dan peci, menjadi partner dansanya. Ia memutar lagu-lagu dangdut klasik dan koplo terbaru dari radio bututnya, mencoba menyempurnakan "Joged Patah Hati Kosmik".
+
+Gerakan ini sulit. Membutuhkan kelenturan pinggang setara karet gelang, ekspresi wajah datar meski hati meronta (minimalis), dan langkah kaki yang tiba-tiba bisa berubah menjadi ketukan Morse (surealis). Puncak gerakannya adalah "Langkah Bulan Sabit di Atas Genangan", sebuah manuver di mana penari harus melompat tipis di atas lantai seolah menghindari genangan air hujan sambil mempertahankan ekspresi seseorang yang baru saja kehilangan kunci motor tapi berusaha tetap tenang.
+
+Ia juga berkonsultasi dengan Mbah Gotho, seorang dukun lokal yang spesialisasinya adalah "Terapi Ritel Berirama". Mbah Gotho memberinya petuah: "Untuk menaklukkan panggung bundaran, kau harus menyatu dengan irama aspal dan klakson. Bayangkan dirimu adalah zebra cross yang bisa bergoyang." Karyo juga disuruh menafsirkan pola tumpahan mi instan rasa kari ayam sebagai panduan koreografi. Anehnya, itu sedikit membantu.
+
+Satu hal yang Karyo sadari selama latihan adalah keunggulan sandalnya. Sandal itu ia buat sendiri dari badan banjo tua yang sudah tak bersenar, solnya dari karet ban bekas. Ketika ia melakukan hentakan kaki tertentu, sandal itu menghasilkan bunyi 'plak-plok' unik yang ritmis, hampir seperti *tap dance* versi kasual. Mungkin ini bisa jadi senjata rahasianya.
+
+## Duel di Arena Beton dan Aspal
+
+Hari H Festival Goyang Diskon tiba. Bundaran UI ditutup sebagian, menyisakan ruang di tengah sebagai panggung. Penonton berjejal di trotoar, beberapa membawa spanduk dukungan, yang lain membawa termos berisi es teh manis untuk mengantisipasi cuaca Depok yang tak terduga. Tiga juri pensiunan polisi cepek duduk di kursi lipat reyot, lengkap dengan peluit di leher dan ekspresi menilai kelancaran arus lalu lintas imajiner.
+
+Peserta tampil satu per satu. Ada yang bergoyang dengan kostum lampu disko, ada yang mencoba gaya hip-hop dangdut sambil membawa galon air mineral sebagai properti, ada juga seorang bapak-bapak yang hanya berdiri diam sambil mengangguk-angguk pelan mengikuti irama, mengklaim itu adalah aliran "Dangdut Kontemplatif".
+
+Kemudian, giliran Mbak Sri Rejeki. Dengan kostum hijau stabilo menyilaukan dan rambut disasak setinggi menara air, ia langsung melancarkan "Goyang Bor Listrik". Pinggulnya berputar dengan kecepatan mengagumkan, menciptakan pusaran angin kecil di sekitarnya. Beberapa lampu lalu lintas di kejauhan tampak berkedip tak menentu. Para juri mengangguk-angguk, mencatat sesuatu di papan skor mereka yang terbuat dari tutup ember bekas. "Kelancaran arus putaran: 8. Potensi menyebabkan kemacetan visual: 9," gumam salah satu juri.
+
+Akhirnya, nama Karyo Sutimin dipanggil. Dengan kemeja batik motif parang rusak yang sengaja ia pilih dan celana bahan warna khaki andalannya, Karyo melangkah ke tengah bundaran. Ia menarik napas dalam, mencoba mengingat petuah Mbah Gotho dan pola mi instan. Musik pengiringnya dimulai: sebuah aransemen aneh lagu "Rindu Berat" yang dimainkan oleh ansambel gamelan degung dicampur *synthesizer*.
+
+Karyo mulai bergerak. Awalnya kaku, seperti robot kehabisan oli. Penonton saling pandang. Para juri mengerutkan kening. Tapi kemudian, Karyo menemukan ritmenya. Ia mulai melancarkan "Joged Patah Hati Kosmik". Gerakannya aneh, tak terduga. Kadang cepat, kadang lambat, kadang berhenti total selama beberapa detik dengan ekspresi datar, lalu tiba-tiba melakukan gerakan menyapu lantai imajiner dengan penuh perasaan.
+
+Saat bagian reff, Karyo mengeluarkan senjata rahasianya. Ia melakukan serangkaian hentakan kaki kompleks dengan sandal banjonya. Bunyi 'plak-plok-plak-tik-plok' yang dihasilkan sandal itu secara ajaib selaras sempurna dengan ketukan gendang dangdut dan melodi gamelan. Itu adalah perpaduan *tap dance*, tari Jawa, dan orang yang sedang panik mencari dompet hilang. Para juri terkejut. Salah satu dari mereka meniup peluitnya secara refleks. "Koordinasi antar-moda transportasi... eh, maksud saya, gerakan kaki dan musik: 10!"
+
+Puncaknya adalah saat Karyo melakukan "Langkah Bulan Sabit di Atas Genangan". Ia melompat ringan, tubuhnya melengkung anggun di udara sejenak, mendarat tanpa suara, lalu melanjutkan dengan goyangan bahu minimalis yang entah kenapa terasa sangat menyentuh. Penonton terdiam sesaat, lalu meledak dalam tepuk tangan riuh. Bahkan Mbak Sri Rejeki tampak sedikit terkesan, meski ia buru-buru memalingkan muka dan memeriksa kembali sasakan rambutnya.
+
+## Konsekuensi Kosmik dari Selembar Kupon
+
+Pengumuman pemenang dilakukan oleh Pak Lurah Djiwo Santoso sendiri, yang kali ini mengenakan blangkon dengan lampu LED kecil berkelap-kelip. "Setelah melalui perdebatan alot antara para juri mengenai interpretasi artistik versus efisiensi pergerakan lalu lintas," katanya dengan nada dramatis, "Pemenang Festival Goyang Diskon tahun ini, dan pemilik sah Kupon Emas Sambal Terasi Cap Udang Mabuk Varian 'Sentilan Mantan' seumur hidup adalah... Karyo Sutimin dengan Joged Patah Hati Kosmik!"
+
+Karyo hampir tak percaya. Ia maju ke depan, menerima kupon emas yang kini terasa hangat di tangannya, dan sekeranjang besar berisi sampel pertama sambal terasi legendaris itu. Aromanya menusuk hidung, campuran pedas, gurih, dan sedikit aroma melankolis yang aneh.
+
+Kemenangannya membawa dampak tak terduga. Pertama, "Joged Patah Hati Kosmik" mendadak populer. Banyak sanggar tari di Depok mulai menawarkan kelas khusus, meskipun instruktur kesulitan menjelaskan filosofi di baliknya. Kedua, sandal banjo Karyo menjadi tren fesyen sesaat. Banyak orang mencoba membuatnya sendiri, mengakibatkan kelangkaan banjo bekas dan kenaikan harga karet ban vulkanisir.
+
+Mbak Sri Rejeki, meski kalah, tidak terlalu kecewa. Ternyata, ia mengincar kupon itu karena salah informasi; ia pikir itu diskon untuk produk pelurus rambut merek "Kilau Badai Tropis". Ketika tahu itu hanya untuk sambal, ia hanya mengangkat bahu. "Ah, sambal. Pedasnya sementara, lurusnya rambutku abadi," katanya bijak, sebelum kembali berlatih Goyang Bor Listrik dengan intensitas baru, menyebabkan gangguan sinyal radio di satu RW.
+
+Karyo sendiri menikmati hadiahnya. Setiap pagi, ia sarapan nasi uduk dengan Sambal Terasi Cap Udang Mabuk, merasakan sensasi pedas nostalgianya. Namun, ia menemukan efek samping aneh: setiap kali makan sambal itu, ia merasa dorongan kuat untuk menari "Joged Patah Hati Kosmik" di tempat umum. Pernah ia tiba-tiba menari di tengah antrean bank, membuat satpam kebingungan antara harus menegur atau ikut bergoyang.
+
+Kehidupan di Depok kembali normal, atau senormal mungkin untuk Depok. Kupon diskon tetap diburu, dangdut tetap berkumandang dari warung kopi dan angkot. Namun, ada sesuatu yang berubah. Setiap kali ada diskon besar di supermarket, orang-orang tidak hanya berebut barang, tapi kadang-kadang secara spontan melakukan gerakan tari aneh, seolah-olah "Joged Patah Hati Kosmik" telah merasuki jiwa kolektif para pemburu diskon.
+
+Karyo Sutimin, sang filsuf trotoar, kolektor kupon, dan kini juara dangdut surealis, hanya tersenyum tipis sambil mengunyah kerupuk yang dicocol sambal legendarisnya. Ia tahu bahwa di dunia yang absurd ini, kadang-kadang hal paling logis adalah menyerah pada irama, entah itu irama diskon atau irama dangdut koplo yang dimainkan dengan gamelan. Dan mungkin, hanya mungkin, seumur hidup penuh sambal terasi yang bikin ingat mantan adalah puncak pencapaian manusia modern. Setidaknya di Depok.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Karyo Sutimin, wearing a worn batik shirt and khaki pants, performing an awkward yet strangely compelling dance move mid-air ('Langkah Bulan Sabit di Atas Genangan') on a makeshift stage in the middle of a bustling Depok roundabout. He wears unique sandals made from old banjo bodies. In the background, three former traffic wardens in uniform sit as judges on rickety chairs, looking puzzled but intrigued. Another dancer, Mbak Sri Rejeki, in a flashy green outfit with towering hair, watches from the side with a slightly annoyed expression. The legendary golden discount coupon for 'Sambal Terasi Cap Udang Mabuk' floats symbolically above Karyo's head."

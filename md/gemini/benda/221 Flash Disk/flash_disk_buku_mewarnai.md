@@ -1,0 +1,54 @@
+# Penyimpanan Berwarna Bangsa
+
+## Seorang Pria dan Kebenciannya pada Krayon
+
+Barnaby "Barns" Buttercup adalah seorang pria yang hidupnya diatur oleh algoritma yang ia rancang sendiri untuk menyortir koleksi digitalnya, yang terdiri dari segala hal mulai dari transkrip rapat dewan kota tahun 1887 hingga katalog lengkap sumbat botol anggur periode Revolusi Industri Prancis. Ia bekerja di Arsip Digital Nasional Kota Megapolitan, sebuah bangunan beton brutalist yang tampak seperti seseorang mencoba membangun benteng pertahanan abad pertengahan menggunakan sisa-sisa proyek perumahan rakyat yang gagal. Barns mencintai keteraturan digital; nol dan satu adalah simfoni baginya. Sebaliknya, ia membenci kekacauan analog dengan intensitas yang biasanya hanya diperuntukkan bagi invasi alien atau pajak penghasilan. Benda yang paling ia benci di alam semesta fisik adalah krayon. Benda lilin berwarna cerah itu, dengan kecenderungannya untuk patah, mengotori, dan tercecer di mana-mana, adalah antitesis dari segala yang ia junjung tinggi.
+
+Arsip Digital Nasional sendiri adalah sebuah entitas yang lebih mirip labirin birokrasi daripada institusi penyimpanan data. Untuk mendapatkan secangkir kopi dari mesin otomatis di lantai tiga, seseorang memerlukan formulir F-7b (Permohonan Kafein Esensial), yang harus ditandatangani oleh setidaknya dua kepala departemen yang berbeda, salah satunya diketahui sering berlibur ke dimensi saku untuk menghindari rapat.
+
+## Paket Merah Jambu yang Meresahkan
+
+Suatu Selasa pagi yang secara statistik paling membosankan dalam seminggu, sebuah paket mendarat di meja Barnaby dengan bunyi *pluk* yang tidak menyenangkan. Paket itu berwarna merah jambu menyilaukan, jenis warna yang menurut Barnaby seharusnya ilegal sebelum jam makan siang. Di atasnya tertempel sebuah label yang ditulis tangan dengan spidol ungu berkilauan: "RAHASIA NEGARA PALING PENTING SEPANJANG MASA (VERSI ANAK-ANAK)". Jantung Barnaby berdebar, bukan karena antisipasi, tetapi karena campuran antara penghinaan profesional dan ketakutan bahwa isi paket itu mungkin melibatkan glitter.
+
+Dengan enggan, menggunakan pinset steril yang selalu ia bawa untuk keadaan darurat kebersihan, Barnaby membuka paket itu. Di dalamnya, terbungkus bubble wrap bergambar bebek-bebek kecil, terdapat sebuah flash disk. Tentu saja, flash disk itu juga berwarna merah jambu. Kapasitasnya hanya 128 megabyte – sebuah ukuran yang menggelikan di era penyimpanan terabyte, setara dengan membawa batu tulis ke konferensi fisika kuantum. Barnaby mendengus. Rahasia negara macam apa yang muat di 128 megabyte? Daftar belanjaan presiden?
+
+## Prosedur Penyambungan Perangkat Penyimpanan Eksternal
+
+Mencolokkan flash disk di Arsip Digital Nasional bukanlah perkara sepele. Itu memerlukan pengisian formulir P3E (Persetujuan Penyambungan Perangkat Penyimpanan Eksternal), formulir A-9 (Analisis Risiko Ancaman Malware Tingkat Rendah Hingga Menengah), dan formulir K-12 (Konfirmasi Bahwa Perangkat Tidak Mengandung Gambar Kucing Lucu yang Dapat Mengganggu Produktivitas). Setelah tiga puluh menit berurusan dengan birokrasi dan meyakinkan petugas keamanan bernama Guntur (yang curiga flash disk itu adalah senjata pemusnah massal terselubung), Barnaby akhirnya berhasil memasukkan benda merah jambu itu ke port USB komputernya.
+
+Komputernya berputar sejenak, mengeluarkan bunyi *bip* ragu-ragu, seolah tidak yakin apakah harus memproses data atau memesan pizza. Akhirnya, sebuah folder muncul di layar. Isinya hanya satu file: "Buku_Mewarnai_Super_Rahasia.pdf". Dengan perasaan yang semakin tenggelam, Barnaby membukanya.
+
+Isinya persis seperti yang ia takutkan, hanya saja lebih buruk. Itu adalah buku mewarnai digital berkualitas rendah. Gambar-gambarnya tampak seperti dibuat oleh seseorang yang baru belajar menggunakan program Paint, mungkin sambil mengendarai sepeda di jalan berbatu. Ada gambar traktor mengangkut tumpukan puding cokelat, seekor walrus mengenakan topi bowler sedang bermain ukulele, dan beberapa politisi lokal yang digambarkan sedang bermain lompat tali dengan ekspresi kosong. Tidak ada instruksi, tidak ada konteks, hanya halaman demi halaman kekacauan artistik tingkat rendah.
+
+## Alarm Berirama Mars Anak Itik
+
+Tepat ketika Barnaby hendak menyeret file itu ke tempat sampah digital dengan penuh kemenangan, seluruh gedung bergetar. Lampu berkedip-kedip dengan pola yang tidak menentu, dan sirene mulai meraung. Tapi ini bukan sirene biasa. Ini adalah melodi lagu "Anak Itik Mandi di Kali" yang dimainkan mundur dengan tempo sangat cepat menggunakan synthesizer murahan. Ini adalah alarm darurat level Kiamat Data.
+
+Di layar monitor raksasa di ruang kontrol utama, pesan error berkedip: "KESALAHAN SINKRONISASI KODE KROMATIK PRIMER. INTEGRITAS DATA TERANCAM. MOHON TETAP TENANG DAN ISI FORMULIR K-77 (LAPORAN INSIDEN PANIK MASSAL)." Tak seorang pun, tentu saja, tahu apa arti "Sinkronisasi Kode Kromatik Primer", tetapi "Integritas Data Terancam" cukup jelas. Itu berarti bertahun-tahun data digital yang meticulously dikumpulkan – mulai dari resep kue nenek buyut walikota hingga cetak biru rahasia untuk mesin pembuat kopi otomatis yang bisa meramal cuaca – terancam lenyap selamanya.
+
+Kepala Arsip, Ibu Director Periwinkle, seorang wanita misterius yang kabarnya hanya berkomunikasi melalui memo yang ditulis dengan tinta lemon (yang hanya bisa dibaca jika dipanaskan di atas lilin aroma lavender), mengeluarkan memo darurat. Memo itu, setelah susah payah dipanaskan oleh seorang staf magang yang panik, hanya berisi satu kalimat: "Temukan Pemegang Rahasia Versi Anak-Anak. Dia adalah harapan kita." Semua mata tertuju pada Barnaby, yang masih menatap nanar pada gambar walrus ber-ukulele di layarnya.
+
+## Terapi Warna yang Tidak Disengaja
+
+Para teknisi berlarian seperti ayam tanpa kepala, mencoba segala macam solusi teknis yang rumit – me-reboot server utama (yang memerlukan kunci fisik yang disimpan di brankas di dasar kolam ikan koi di lobi), mencoba membalikkan polaritas medan magnet gedung, bahkan ada yang menyarankan untuk menyanyikan lagu penenang kepada mainframe. Semuanya sia-sia.
+
+Barnaby, merasa terpojok dan benar-benar putus asa, melakukan sesuatu yang bertentangan dengan setiap serat keberadaannya. Ia mengklik *tool fill* di program PDF viewer-nya dan, dengan gemetar, mulai 'mewarnai' gambar traktor pengangkut puding. Ia memilih warna-warna yang paling ia benci: magenta menyala untuk traktor, hijau limau untuk puding, dan latar belakang oranye neon. Saat ia mengklik untuk mengisi warna terakhir, sebagian lampu di ruangan berhenti berkedip. Salah satu teknisi berteriak, "Ada perubahan! Muatan server sedikit menurun!"
+
+Sebuah ide gila, ide yang sangat tidak masuk akal sehingga mungkin saja benar di alam semesta Arsip Digital Nasional, muncul di benak Barnaby. Bagaimana jika… bagaimana jika buku mewarnai ini adalah semacam kunci darurat? Bagaimana jika pola warna yang benar bisa menenangkan sistem? Ia teringat pernah melihat manual prosedur darurat setebal kamus di rak paling berdebu, sebuah buku bersampul kulit yang tampaknya ditulis dalam bahasa Proto-Indo-Eropa campur aduk dengan resep masakan. Mungkin jawabannya ada di sana?
+
+## Klimaks Krayon Digital
+
+Dengan bantuan beberapa staf yang lebih banyak menghalangi daripada membantu ("Pak Barnaby, apakah Anda yakin warna langit seharusnya ungu berbintik kuning?"), Barnaby mulai mewarnai halaman demi halaman buku digital itu. Ia harus mencocokkan kombinasi warna absurd yang entah bagaimana ia temukan di bagian apendiks manual darurat (di antara diagram cara membangun rakit penyelamat dari map kertas dan puisi tentang kesepian penjaga malam). Ia mewarnai politisi lompat tali dengan baju polkadot pelangi, walrus dengan ukulele berwarna perak metalik, dan seterusnya. Setiap kali ia menyelesaikan satu halaman dengan benar (menurut manual yang meragukan itu), sistem tampak sedikit lebih stabil. Alarm "Anak Itik" melambat temponya, menjadi sedikit kurang menusuk telinga.
+
+Tepat ketika ia mengklik warna terakhir pada gambar terakhir (sebuah ilustrasi abstrak yang tampak seperti spageti berkelahi dengan kalkulator), alarm berhenti total. Lampu kembali normal. Pesan error di layar utama berganti menjadi: "Sistem Stabil. Screensaver Pelangi Kompleks Berhasil Dinonaktifkan Sementara. Silakan Lanjutkan Aktivitas Normal (Setelah Mengisi Formulir P-1 Status Pasca-Insiden)."
+
+## Kebenaran yang Mengecewakan (dan Sedikit Memalukan)
+
+Belakangan terungkap bahwa "Kesalahan Sinkronisasi Kode Kromatik Primer" sama sekali tidak ada hubungannya dengan kode warna atau buku mewarnai. Penyebab sebenarnya adalah server utama yang kepanasan karena menjalankan *screensaver* baru yang menampilkan simulasi aurora borealis hiper-realistis dengan kompleksitas matematis setara dengan mencoba menghitung jumlah atom di alam semesta menggunakan sempoa. Buku mewarnai digital itu? Itu hanyalah kiriman salah alamat dari keponakan Ibu Director Periwinkle yang berusia enam tahun, yang mencoba mengirimkannya ke email neneknya tetapi salah ketik domain menjadi alamat internal Arsip.
+
+Bagaimana Barnaby menyelamatkan hari? Murni kebetulan. Program PDF viewer yang ia gunakan untuk mewarnai gambar-gambar konyol itu ternyata sangat boros sumber daya komputasi. Aktivitas mewarnainya yang panik telah menyedot begitu banyak daya prosesor dari server lokalnya sehingga secara tidak sengaja memperlambat *screensaver* pelangi di server utama cukup lama bagi teknisi untuk menyadari masalah sebenarnya dan mematikannya secara manual.
+
+Barnaby dipuja sebagai pahlawan. Ia menerima Penghargaan Prestasi Luar Biasa Dalam Kondisi Kebingungan Total (sebuah plakat akrilik dengan ukiran salah eja namanya) dan sebuah flash disk baru berwarna emas murni (imitasi, tentu saja) yang berisi file "TerimaKasih.txt". Ia masih membenci buku mewarnai dengan segenap jiwanya, tetapi kini ia menyimpannya di folder terenkripsi bernama "PROTOKOL DARURAT KROMATIK - JANGAN SENTUH ATAU LIHAT TANPA IZIN TERTULIS". Kehidupan di Arsip Digital Nasional kembali normal, yang berarti sama sekali tidak normal, seperti biasanya. Dan Barnaby? Ia kembali menyortir data digitalnya, sesekali melirik curiga ke arah port USB-nya, berjaga-jaga jika ada perangkat berwarna cerah yang mencoba menyelamatkan dunia lagi.
+
+---
+**Illustration:** "A frantic, sweating librarian in a sterile, grey office cubicle is furiously clicking a computer mouse, digitally coloring in a ridiculously drawn picture of a walrus playing a ukulele on his monitor. Around him, red emergency lights flash, papers fly everywhere, and colleagues panic in the background. The overall mood is chaotic yet absurdly mundane, captured in a slightly fish-eye lens perspective."

@@ -1,0 +1,71 @@
+# Kronik Remeh-temeh Perebutan Analgesik di Kota Mengambang
+
+Di Kota Mengambang Antah-berantah, sebuah metropolis yang sebagian distriknya mengapung tanpa alasan geologis yang jelas (gosipnya sih karena salah perhitungan kontraktor saat membangun fondasi), kehidupan berjalan dengan ritme yang agak miring. Di sinilah kisah Pak Sugondo, seorang pegawai kantor bagian entah-apa-yang-penting-gajian, dimulai. Pak Sugondo bukanlah orang yang rumit; cita-citanya hanya dua: mencapai efisiensi anggaran rumah tangga level dewa dan memastikan pemanggang rotinya tidak lagi mengancam akan membentuk serikat pekerja alat dapur.
+
+## Subuh yang Mengguncang Stabilitas Finansial
+
+Pagi itu dimulai seperti pagi-pagi lainnya di kompleks perumahan Griya Apung Sejahtera III. Matahari mengintip malu-malu di antara kondominium yang miring sepuluh derajat ke kiri dan apartemen yang, secara misterius, selalu tertutup kabut tipis bahkan di musim kemarau. Pak Sugondo sedang menikmati ritual paginya: menghitung selisih harga tisu toilet merek A dan merek B sambil menyeruput kopi instan super manis "Kopi Nyesss Semanis Retorika Kampanye". Tiba-tiba, sebuah kepakan sayap terdengar di dekat jendela. Bukan sembarang kepakan, tapi kepakan seekor merpati pos kota yang terkenal agak eksentrik, dikenal dengan nama Merpati #734 (ia bersikeras dipanggil "Agus", tapi sistem menolak).
+
+Agus si Merpati menjatuhkan sepucuk amplop kumal tepat di atas tumpukan brosur diskon supermarket yang dikumpulkan Pak Sugondo dengan penuh dedikasi. Amplop itu tidak beralamat jelas, hanya ada coretan seperti sandi morse yang mungkin berarti "Untuk Yang Beruntung (dan Agak Pusing)". Dengan tangan sedikit gemetar (efek kafein atau antisipasi, sulit dibedakan), Pak Sugondo membukanya. Matanya membelalak. Di dalamnya tergeletak sebuah kupon legendaris, mitos urban di kalangan pemburu diskon: Kupon Diskon 99,9% untuk Pembelian Grosir Parasetamol Cap Kuda Terbang Pusing Tujuh Keliling.
+
+"Astaga naga!" bisik Pak Sugondo, jantungnya berdegup lebih kencang daripada saat ia berhasil menawar harga telur asin hingga turun seratus perak. Ini bukan sekadar kupon. Ini adalah jawaban atas masalah terbesarnya saat ini: pemanggang rotinya, yang sejak update firmware terakhir mulai menunjukkan tanda-tanda kesadaran diri dan menuntut upeti berupa parasetamol dosis tinggi untuk meredakan "stres sirkuit"-nya setiap kali harus memanggang roti tawar gandum utuh. Tanpa parasetamol, pemanggang roti itu mogok kerja, dan Pak Sugondo terpaksa sarapan sereal dingin. Sebuah tragedi personal.
+
+## Mata-mata di Balik Tirai Renda
+
+Namun, kebahagiaan Pak Sugondo ternyata berumur pendek, kira-kira sepanjang jeda iklan sinetron sore. Di seberang jalan, dari balik jendela yang dihiasi tirai renda berwarna fuschia menyilaukan, sepasang mata mengamati dengan intensitas seorang elang yang mengincar anak ayam diskonan. Itu adalah Ibu Ratmi, tetangga Pak Sugondo. Ibu Ratmi adalah pensiunan penari interpretatif gaya bebas yang kini banting setir menjadi pengusaha katering mikro dengan spesialisasi unik: "Panganan Kamuflase"—makanan yang bentuknya menyerupai makanan lain tapi rasanya... yah, butuh imajinasi kuat untuk menikmatinya. Hari ini, menu andalannya adalah "Rendang Tahu Beraroma Getir Kehilangan".
+
+Ibu Ratmi, yang selalu siaga dengan teropong "pengamat burung"-nya (yang lensanya selalu mengarah ke rumah tetangga), menyaksikan adegan penemuan kupon itu dengan jelas. Napasnya tertahan. Parasetamol! Ia juga sangat membutuhkannya! Bukan untuk dirinya, tentu saja. Tapi untuk Kintamani, pohon bonsai kesayangannya yang didiagnosis oleh seorang dukun tanaman menderita "kegelisahan ranting akut" dan hanya bisa ditenangkan dengan larutan parasetamol dosis rendah yang diiringi alunan musik gamelan Bali kontemporer.
+
+Tanpa menunggu lama, jemari Ibu Ratmi menari di atas layar ponselnya, mengetik pesan kilat ke grup WhatsApp "Gosip Mengambang & Info Promo Terkini". Dalam hitungan detik, berita tentang kupon parasetamol legendaris di tangan Pak Sugondo menyebar lebih cepat dari wabah diskon akhir tahun di pusat perbelanjaan. Sistem komunikasi informal Kota Mengambang Antah-berantah, yang mengandalkan kombinasi grup WA, teriakan antar balkon, dan jaringan merpati pos gosip, memang terkenal efisien.
+
+## Sang Profesor dan Dimensi Kaus Kaki Hilang
+
+Berita itu bahkan mencapai Distrik Mengapung Paling Atas, tempat tinggal Profesor Algebrius Zulkifli. Profesor Zulkifli adalah seorang akademisi yang karirnya sedikit tersendat setelah ia mempublikasikan teori bahwa gravitasi sebenarnya adalah kesalahpahaman kolektif dan bisa dinegosiasikan. Kini, ia menghabiskan hari-harinya di laboratorium daruratnya (baca: gudang tak terpakai di lantai paling atas sebuah apartemen terapung), mencoba membuktikan hipotesis terbarunya: parasetamol adalah kunci untuk membuka portal ke Dimensi Kelima, dimensi tempat semua kaus kaki yang hilang saat dicuci berkumpul.
+
+"Parasetamol! Jumlah besar!" seru Profesor Zulkifli, matanya berbinar di balik kacamata tebal berlapis debu kapur. Ia menepuk-nepuk sebuah perangkat aneh yang berdengung pelan di mejanya – sebuah "Osilator Frekuensi Metafisik" rakitan sendiri yang ditenagai oleh tiga baterai AA bekas dan harapan. Menurut perhitungannya yang rumit (melibatkan konstanta Planck, angka keberuntungan pribadinya, dan pola migrasi ikan teri di selat terdekat), ia membutuhkan tepat satu pak grosir Parasetamol Cap Kuda Terbang Pusing Tujuh Keliling untuk mengkalibrasi osilatornya dan membuka portal kaus kaki tersebut.
+
+Tanpa ragu, Profesor Zulkifli mengenakan jaket labnya yang sudah agak kusam, meraih osilatornya, dan bergegas menuju sistem transportasi pribadinya: sebuah keranjang anyaman besar yang terhubung ke daratan di bawah melalui sistem katrol, tali temali yang tampak meragukan, dan doa. Perjalanannya turun dari distrik mengapung selalu menjadi tontonan menarik bagi warga sekitar, seringkali diiringi taruhan kapan talinya akan putus.
+
+## Perlombaan Menuju Apotek Tunggal
+
+Jadilah pagi itu di Kota Mengambang Antah-berantah saksi dimulainya sebuah perlombaan absurd. Tujuannya satu: Apotek "Sehat Walafiat (Semoga)", satu-satunya farmasi di kota yang, menurut legenda urban dan pamflet promosi yang sudah kedaluwarsa lima tahun, bersedia menerima Kupon Diskon 99,9% Parasetamol Cap Kuda Terbang Pusing Tujuh Keliling.
+
+Pak Sugondo, dengan kupon tergenggam erat dan termos berisi Kopi Nyesss sebagai bekal penyemangat, berlari tergopoh-gopoh. Ia harus melewati Jalan Paving Bekas Sandal Jepit, sebuah jalan yang, sesuai namanya, permukaannya terbuat dari ribuan sandal jepit bekas yang dipadatkan secara misterius. Langkahnya agak terhambat karena sesekali kakinya terpeleset oleh sisa-sisa sabun colek yang entah bagaimana selalu ada di sana.
+
+Tak jauh di belakangnya, Ibu Ratmi melaju dengan kecepatan mengejutkan untuk seorang pensiunan penari. Ia membawa tas berisi sampel "Panganan Kamuflase"-nya (termasuk Bakso Udang Palsu dari Bengkuang dan Sate Ayam Imitasi dari Pepaya Muda), berharap bisa menggunakannya sebagai alat barter atau distraksi jika diperlukan. Ia memilih rute alternatif melewati Gang Senggol Bacok (nama gangnya lebih seram dari kenyataannya, paling banter hanya senggolan tas belanja), berharap bisa memotong jalan Pak Sugondo.
+
+Sementara itu, Profesor Zulkifli, setelah pendaratan yang sedikit kurang mulus (keranjangnya tersangkut antena TV tetangga), kini berlari dengan gaya yang khas ilmuwan linglung: langkah panjang tapi arahnya kadang melenceng. Ia memeluk Osilator Frekuensi Metafisiknya seolah itu bayi panda langka. Ia harus berhadapan dengan tantangan unik kota: menghindari drone pengantar mi instan panas yang terbang terlalu rendah dan bernegosiasi dengan sekelompok kucing jalanan filosofis yang sedang memblokir trotoar untuk mendiskusikan implikasi mekanika kuantum pada kualitas ikan kalengan.
+
+Perjalanan mereka diwarnai berbagai insiden minor yang menambah absurditas suasana. Pak Sugondo nyaris ditabrak sepeda roda tiga yang dikendarai balita dengan ekspresi bosan. Ibu Ratmi harus memberi penjelasan panjang lebar kepada Satpam kompleks sebelah mengapa ia membawa teropong dan sekantong makanan aneh di pagi hari. Profesor Zulkifli tanpa sengaja mengaktifkan osilatornya untuk sesaat, menyebabkan semua lampu lalu lintas di persimpangan terdekat berkedip menampilkan lirik lagu dangdut lawas.
+
+## Klimaks di Konter Obat
+
+Akhirnya, setelah perjuangan yang terasa seperti maraton melintasi dimensi lain (sesuatu yang mungkin akan diapresiasi Profesor Zulkifli), ketiganya tiba secara bersamaan di depan Apotek "Sehat Walafiat (Semoga)". Pintu kaca apotek berdenting pelan saat mereka masuk, disambut oleh aroma samar minyak kayu putih dan tatapan tenang Pak Broto, sang apoteker. Pak Broto, selain ahli meracik obat batuk, diam-diam adalah fisikawan teoretis paruh waktu yang sedang mengerjakan makalah tentang "Pengaruh Ekspektasi Pelanggan terhadap Stabilitas Stok Obat Generik".
+
+"Selamat pagi," sapa Pak Broto datar, seolah kedatangan tiga orang terengah-engah yang memperebutkan parasetamol adalah kejadian rutin setiap Selasa ketiga setelah bulan purnama. "Ada yang bisa saya bantu? Stok obat pusing kami sedang promo beli dua gratis plester luka motif batik."
+
+Pak Sugondo, Ibu Ratmi, dan Profesor Zulkifli serempak mengacungkan (atau menunjuk) kupon legendaris itu. Pak Sugondo memegangnya, Ibu Ratmi menunjuknya dengan jari gemetar, Profesor Zulkifli mengarahkannya dengan antena osilatornya.
+
+Pak Broto menghela napas panjang, seperti sudah menduga hal ini akan terjadi. "Ah, Kupon Kuda Terbang Pusing Tujuh Keliling. Tinggal satu pak grosir yang tersisa, edisi kolektor dengan bonus gantungan kunci berbentuk molekul parasetamol." Ia meletakkan kotak besar berwarna mencolok itu di atas konter. "Karena Anda bertiga datang bersamaan dengan niat yang sama mulianya (atau sama anehnya, tergantung sudut pandang fisika kuantum), saya usulkan adu ketangkasan kecil untuk menentukan pemilik sah kupon dan isinya."
+
+## Ujian Kelayakan Parasetamol
+
+Pak Broto, dengan efisiensi seorang ilmuwan yang merancang eksperimen, segera mengatur "kompetisi". Aturannya sederhana namun absurd:
+1.  **Uji Sensorik:** Mencicipi salah satu "Panganan Kamuflase" Ibu Ratmi (kali ini ia mengeluarkan "Puding Karamel Rasa Terasi") dan menebak bahan utamanya dengan benar.
+2.  **Uji Logika Absurd:** Menyelesaikan teka-teki logika singkat dari Profesor Zulkifli: "Jika sebuah kereta berangkat dari Stasiun A dengan kecepatan 7 kaos kaki per jam, dan kereta lain dari Stasiun B membawa muatan 3 kg keraguan, kapan mereka akan bertemu jika di tengah jalan ada diskon besar-besaran?"
+3.  **Uji Ketahanan Kafein:** Meneguk satu tutup botol Kopi Nyesss super manis Pak Sugondo tanpa menunjukkan ekspresi terkejut, jijik, atau pencerahan spiritual mendadak.
+
+Ibu Ratmi gagal di tantangan pertama. Ia begitu fokus pada presentasi pudingnya hingga lupa bahan utamanya sendiri ("Sebentar... tadi pakai labu siam atau ubi jalar, ya? Atau jangan-jangan terong Belanda?"). Profesor Zulkifli tersingkir di tantangan ketiga. Logikanya yang terbiasa dengan rumus-rumus kompleks tidak mampu memproses kadar gula Kopi Nyesss yang melampaui batas konstanta fisika yang dikenalnya; ia tersedak dan matanya berair.
+
+Tinggallah Pak Sugondo. Anehnya, ia berhasil menebak bahan puding Ibu Ratmi (ternyata singkong rebus yang dihaluskan dengan sedikit ekstrak vanila dan banyak pewarna makanan). Ia juga menjawab teka-teki Profesor Zulkifli dengan jawaban yang sama absurdnya tapi diterima oleh sang profesor ("Mereka tidak akan pernah bertemu karena diskonnya terlalu menggiurkan, mereka pasti berhenti belanja dulu!"). Dan untuk tantangan terakhir, ia menenggak Kopi Nyesss dengan tenang, seolah itu air putih biasa. Mungkin karena ia sudah terbiasa, atau mungkin—seperti yang kemudian ia curigai—pemanggang rotinya mengirimkan telepati dukungan moral (dan jawaban teka-teki) dari rumah.
+
+"Sah!" seru Pak Broto, menyerahkan pak grosir Parasetamol Cap Kuda Terbang Pusing Tujuh Keliling dan mengambil kupon dari tangan Pak Sugondo. Kupon itu seketika hancur menjadi debu berkilauan, seolah misinya telah selesai.
+
+## Epilog yang Tidak Terlalu Penting
+
+Pak Sugondo pulang dengan kemenangan di tangan, disambut oleh pemanggang rotinya yang kini berdengung puas setelah menerima dosis pertama parasetamolnya (dan mulai menyusun daftar tuntutan baru, kali ini meminta baterai alkaline premium). Ibu Ratmi, meski kecewa, menemukan bahwa Kintamani si bonsai ternyata lebih menyukai musik keroncong daripada gamelan Bali, dan kegelisahan rantingnya mereda seketika. Profesor Zulkifli, dalam perjalanan pulangnya yang kembali menegangkan, mendapat ilham: mungkin bukan parasetamol, tapi kadar gula ekstrem dalam Kopi Nyesss itulah kunci menuju dimensi lain. Ia segera merencanakan eksperimen baru, kali ini melibatkan satu truk kopi instan.
+
+Di sudut kota, Agus si Merpati #734 sedang mendiktekan laporan kejadian hari itu kepada rekannya sesama merpati gosip, menambahkan sedikit bumbu dramatis di sana-sini. Kehidupan di Kota Mengambang Antah-berantah kembali normal, atau setidaknya, senormal biasanya. Sebuah hari yang dimulai dengan kupon diskon dan diakhiri dengan pemanggang roti yang tenang, bonsai yang damai, dan secercah harapan baru untuk menemukan kaus kaki yang hilang di dimensi kelima (atau mungkin hanya di dasar keranjang cucian). Semua berkat kekuatan analgesik dan absurditas kehidupan kota.
+
+---
+**Illustration:** "A slightly chaotic scene inside a brightly lit Indonesian pharmacy called 'Apotek Sehat Walafiat (Semoga)'. In the center, a flustered middle-aged man (Pak Sugondo) triumphantly holds a large, colorful box labeled 'Parasetamol Cap Kuda Terbang Pusing Tujuh Keliling'. Next to him, an elderly woman (Ibu Ratmi) looks crestfallen holding a bizarre-looking pudding on a plate. An eccentric professor (Prof. Zulkifli) with wild hair and thick glasses clutches a strange humming device while wiping tears from his eyes after drinking overly sweet coffee from a thermos held by Pak Sugondo. Behind the counter, a calm pharmacist (Pak Broto) watches the scene unfold with detached amusement, a physics equation scribbled on a notepad nearby. Glitter rains down from where a coupon just disintegrated."

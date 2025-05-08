@@ -1,0 +1,46 @@
+# Suhu Kemilau yang Meragukan
+
+## Di Mana Imitasi Bertemu Ambisi (yang Sedikit Keliru)
+
+Barnaby Kleptopoulus adalah tipe pria yang akan membeli Jembatan Suramadu jika penjualnya cukup meyakinkan dan menawarkan cicilan ringan. Koleksinya, yang memenuhi apartemen studionya hingga nyaris tak ada ruang untuk bernapas (suatu kondisi yang ironisnya belum pernah ia ukur secara akurat), terdiri dari barang-barang yang nilai intrinsiknya hanya sedikit di atas udara tipis yang ia hirup. Namun, di mata Barnaby, setiap tutup botol limun edisi terbatas dan setiap kartu pos bergambar kucing memakai topi sombrero adalah artefak berharga, sebuah investasi masa depan yang hanya menunggu waktu untuk diapresiasi dunia.
+
+Item terbarunya adalah sebuah kalung. Kalung ini dibelinya dari seorang pria di pasar loak yang kredibilitasnya setara dengan ramalan cuaca yang dibuat oleh seekor tupai mabuk. Kalung itu berliontin batu besar berwarna biru kehijauan yang berkilau dengan intensitas yang agak mencurigakan, seolah berusaha terlalu keras untuk meyakinkan orang bahwa ia bukan sekadar pecahan kaca botol soda yang dipoles. "Ini Aquamarine Birma asli, warisan nenek buyut saya yang seorang putri duyung paruh waktu," bisik si penjual, sambil mengedipkan mata dengan konspiratif. Barnaby, tentu saja, langsung percaya. Ia bahkan menawar sedikit, bukan karena meragukan keasliannya, tapi karena ia merasa itu adalah bagian dari ritual sakral transaksi barang antik.
+
+Kalung itu kini melingkar di leher patung manekin tanpa kepala di sudut ruangannya, berkilau dengan nada meminta maaf di bawah cahaya lampu neon yang berkedip-kedip. Barnaby sering memandanginya, yakin bahwa di balik kilaunya yang agak norak itu tersembunyi potensi keuntungan finansial yang akan membuatnya bisa membeli pulau pribadi kecil, atau setidaknya, langganan majalah filateli selama setahun penuh.
+
+## Masuknya Instrumen Pengukur Segala Sesuatu (yang Sebenarnya Tidak)
+
+Sementara Barnaby merenungkan nasib gemilangnya yang tertunda, di bagian lain kota yang sama-sama tidak menarik, Profesor Alistair Fumbleton sedang mempersiapkan demonstrasi publik terbesarnya. Profesor Fumbleton adalah ilmuwan brilian yang penemuannya selalu memiliki satu cacat fatal: tidak ada yang benar-benar membutuhkannya. Ia pernah menciptakan alat pemanggang roti yang bisa mencetak berita utama koran pagi di permukaan roti (sayangnya, tintanya terbuat dari arang aktif yang rasanya seperti kekecewaan). Ia juga pernah merancang sepatu yang bisa mengisi daya ponsel saat berjalan (namun bobot baterainya setara dengan membawa dua batu bata di setiap kaki).
+
+Penemuan terbarunya, yang akan ia perkenalkan di Pameran Inovasi Komunitas Tahunan (sebuah acara yang lebih banyak menampilkan varietas baru selai stroberi daripada terobosan teknologi), adalah sebuah termometer. Dari luar, ia tampak seperti termometer demam digital biasa yang bisa Anda beli di apotek mana saja. Namun, menurut Profesor Fumbleton, instrumen mungil ini adalah puncak rekayasa psikometrik: Termometer Pengukur Tingkat Antusiasme Universal™.
+
+"Dengan alat ini," jelas Profesor Fumbleton kepada kerumunan kecil yang lebih tertarik pada stan kue gratis di sebelahnya, "kita dapat secara objektif mengukur tingkat kegembiraan, kebosanan, atau bahkan ketidakpedulian total subjek terhadap stimulus apa pun! Bayangkan aplikasinya! Mengukur kebahagiaan audiens konser, kepuasan pelanggan restoran, atau bahkan tingkat ketertarikan kucing Anda pada mainan barunya!"
+
+Di antara kerumunan yang menguap sopan itu, ada satu sosok yang matanya berbinar penuh minat: Nyonya Esmeralda Piffle. Nyonya Piffle adalah pilar komunitas lokal, atau setidaknya, pilar dari kelompok gosip paginya. Ia memiliki koleksi perhiasan imitasi yang legendaris, yang sering ia pamerkan dengan keyakinan bahwa hanya mata ahli (yang kebetulan tidak pernah hadir) yang bisa membedakannya dari yang asli. Mendengar kemampuan termometer Profesor, sebuah ide cemerlang (atau setidaknya, berkilau seperti salah satu bros palsunya) muncul di benaknya. Jika termometer itu bisa mengukur antusiasme, tentu ia bisa mengukur sesuatu yang jauh lebih penting: "aura kemewahan" perhiasannya!
+
+## Pengejaran Absurd Melintasi Stan Lobak Raksasa
+
+Kabar tentang termometer ajaib Profesor Fumbleton sampai ke telinga Barnaby melalui selebaran yang tertiup angin dan menempel di wajahnya saat ia sedang berjalan pulang. "Mengukur nilai intrinsik?!" gumam Barnaby, salah mengartikan kata "antusiasme" dengan cara yang hanya mungkin dilakukan oleh seseorang yang sangat ingin perhiasan palsunya berharga. Ini dia! Alat yang akan membuktikan pada dunia (dan pada dirinya sendiri) bahwa kalung Aquamarine Birma-nya adalah investasi jenius.
+
+Maka dimulailah pengejaran tiga arah yang membingungkan. Barnaby, dengan kalung imitasi berayun canggung di sakunya, mencoba mencegat Profesor Fumbleton di antara stan kerajinan tangan dari makaroni dan kontes menanam labu terbesar. Nyonya Piffle, dengan gaun bunga-bunga mencolok dan tekad baja, juga membuntuti sang profesor, melambai-lambaikan buku cek dengan harapan bisa membeli termometer itu secara eksklusif. Profesor Fumbleton sendiri, agak bingung dengan perhatian mendadak ini, hanya ingin menemukan toilet terdekat.
+
+Klimaks terjadi di dekat panggung utama, tepat ketika pemenang kontes lobak raksasa diumumkan (sebuah lobak yang ukurannya lebih mirip torpedo kecil daripada sayuran). Dalam kekacauan perebutan perhatian sang profesor, Barnaby tersandung akar lobak imajiner, menyebabkan kalung di sakunya terlempar dan mendarat tepat di depan Profesor Fumbleton. Secara refleks, sang profesor mengarahkan termometernya ke kalung itu, mungkin berharap mengukur tingkat keterkejutan benda mati tersebut.
+
+Alih-alih menampilkan angka antusiasme (yang mungkin akan sangat rendah), termometer itu mengeluarkan serangkaian bunyi *bip-bip-bup* yang aneh dan layarnya menampilkan kode alfanumerik yang sama sekali tidak berhubungan dengan suhu atau emosi: `RBL-7`.
+
+## Ketika Kebenaran Lebih Aneh dari Imitasi
+
+Keheningan canggung menyelimuti area kontes lobak. Profesor Fumbleton menatap termometernya, lalu ke kalung itu, lalu kembali ke termometernya. Kerutan dalam muncul di dahinya, bukan karena berpikir keras, tetapi lebih karena mencoba mengingat sesuatu yang terkubur sangat dalam di masa lalunya yang penuh eksperimen gagal.
+
+"RBL-7..." gumamnya. "Radio Bajak Laut Tujuh... Ya Tuhan!"
+
+Dengan gelombang pencerahan yang menghantamnya seperti air dingin di pagi hari, Profesor Fumbleton menyadari kesalahannya. Termometer itu *bukanlah* Pengukur Tingkat Antusiasme Universal™. Itu adalah proyek sampingan iseng yang ia buat saat remaja: sebuah *pendeteksi frekuensi radio ilegal* berkedok termometer. Ia benar-benar lupa pernah membuatnya, apalagi membawanya ke pameran komunitas.
+
+Dan kalung Barnaby? Batu biru kehijauan yang berkilau itu bukanlah Aquamarine Birma, apalagi kaca botol soda. Itu adalah *antena penerima mini* yang sangat efisien, disamarkan dengan buruk. Entah bagaimana, kalung itu secara sempurna menangkap sinyal dari stasiun radio bajak laut bawah tanah yang dikenal sebagai "Radio Bajak Laut Tujuh", yang terkenal karena menyiarkan program aneh seperti pembacaan puisi oleh hamster dan, yang paling penting, resep pai apel rahasia Nenek Ethel yang legendaris. Kode `RBL-7` adalah tanda bahwa termometer itu telah mengunci sinyal tersebut.
+
+Nyonya Piffle menjatuhkan buku ceknya dengan kecewa. Termometer itu tidak bisa mengukur aura kemewahan. Itu bahkan tidak bisa mengukur suhu ruangan dengan benar. Barnaby, di sisi lain, menatap kalungnya dengan campuran kebingungan dan kengerian. Ia tidak memiliki artefak berharga, ia memiliki alat penerima ilegal untuk resep pai. Tiba-tiba, dua pria bertopi fedora dan berkacamata hitam (meskipun hari mendung) muncul dari kerumunan, menatap tajam ke arah Barnaby dan kalungnya. Rupanya, Radio Bajak Laut Tujuh sangat protektif terhadap resep Nenek Ethel mereka.
+
+Profesor Fumbleton hanya bisa menghela napas. Satu lagi penemuan yang tidak berguna, yang kini malah berpotensi menyeretnya ke masalah hukum federal. Setidaknya, pikirnya, ia sekarang tahu mengapa kucingnya tidak pernah antusias pada mainan barunya. Itu bukan karena mainannya membosankan, tapi karena termometernya salah baca. Itu adalah sebuah penghiburan kecil, di tengah kekacauan absurd yang baru saja ia ciptakan.
+
+---
+**Illustration:** "A man in a slightly-too-small tweed jacket (Barnaby) looking utterly bewildered at a cheap, gaudy blue-green necklace he's holding, which is faintly emitting radio waves depicted as squiggly lines. Beside him, an elderly lady in an outrageously large floral hat and matching dress (Mrs. Piffle) looks aghast, dropping her checkbook. A flustered, balding scientist in a lab coat (Prof. Fumbleton) stares intently at a standard digital thermometer displaying the code 'RBL-7' instead of a temperature. The background is a chaotic community fair scene with oversized vegetables, prize ribbons, and confused onlookers. Absurdist humor, bright colors, slightly exaggerated cartoon style."

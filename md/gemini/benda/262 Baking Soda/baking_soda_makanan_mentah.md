@@ -1,0 +1,48 @@
+# Peraturan Soda Kue Nomor Tujuh
+
+## Sebuah Mandat yang Menggelegak
+
+Di kota yang lebih terkenal karena misteri lubang jalannya yang berpindah-pindah daripada inovasi kuliner, sebuah peraturan baru muncul dari kedalaman birokrasi seperti gelembung gas dalam minuman soda yang terlupakan. Peraturan tersebut, yang secara resmi dikenal sebagai "Mandat Kebersihan Pangan Mentah Melalui Aplikasi Sodium Bikarbonat Kelas Industri 7" (disingkat MKPMMASBKI-7 oleh mereka yang dibayar per jam untuk memikirkannya), pada dasarnya menyatakan bahwa semua makanan mentah yang dijual untuk konsumsi publik harus, tanpa kecuali, "dibersihkan secara menyeluruh" dengan baking soda. Bukan sembarang baking soda, tentu saja, melainkan Kelas Industri 7 yang sangat spesifik, yang rumornya cukup kuat untuk membersihkan noda membandel dari reputasi politisi.
+
+Inisiator peraturan ini adalah Departemen Kepatuhan Pangan dan Optimalisasi Pencernaan (DKPOP), sebuah badan yang keberadaannya baru disadari oleh sebagian besar penduduk ketika logo barunya – brokoli yang tersenyum sedang digosok dengan sikat gigi raksasa – muncul di surat kabar lokal di samping berita utama tentang skandal keju cottage. Sumber inspirasi peraturan ini, seperti biasa dalam kasus kebijakan pemerintah yang benar-benar membingungkan, adalah sebuah makalah ilmiah yang disalahpahami secara spektakuler. Dr. Quentin Quibble, seorang ahli kimia dengan ketertarikan yang tidak sehat pada sifat pembersih senyawa alkali, telah menerbitkan sebuah studi berjudul "Potensi Hipotetis Sodium Bikarbonat dalam Menetralisir Entitas Mikroba Asing pada Permukaan Nabati Non-termal." Birokrat di DKPOP, yang jelas-jelas melewatkan kata "hipotetis" dan "non-termal" (dan mungkin sebagian besar kata lainnya), menerjemahkannya menjadi: "Baking soda membunuh kuman di salad. Wajibkan!"
+
+## Inspektur yang Bingung dan Kolektif yang Bersemangat
+
+Barnaby Crumb mendapati dirinya sebagai ujung tombak implementasi mandat baru ini. Barnaby adalah tipe pria yang tampak seperti baru saja dibangunkan dari tidur siang yang sangat panjang dan belum sepenuhnya yakin di abad mana dia berada. Pekerjaannya sebagai Inspektur Lapangan Senior untuk MKPMMASBKI-7 berarti hari-harinya kini dipenuhi dengan kunjungan ke restoran salad, bar jus, dan penjual sushi, membawa serta sebuah alat pengukur residu bikarbonat portabel yang mengeluarkan bunyi "ping" yang mengganggu setiap kali mendeteksi kadar alkali yang tidak memadai.
+
+Salah satu pemberhentian pertamanya adalah markas besar "Kolektif Langit-langit Primal," sebuah kelompok penggemar makanan mentah yang dipimpin oleh seorang wanita bernama Seraphina Zeal. Seraphina memiliki tatapan mata yang intens dan keyakinan mutlak bahwa memasak adalah konspirasi yang dirancang oleh industri peralatan dapur. Anehnya, kelompok Seraphina menyambut peraturan baru itu dengan tangan terbuka. "Ini adalah validasi!" serunya kepada Barnaby, sambil menunjuk ke arah mangkuk besar berisi kangkung yang sedang direndam dalam larutan baking soda keruh. "Sodium bikarbonat adalah agen pemurni alami! Itu selaras dengan filosofi kami tentang pengembalian ke esensi murni!"
+
+Barnaby mengamati anggota kolektif lainnya, yang sedang mengunyah batang seledri mentah yang berkilauan karena residu putih, dengan ekspresi wajah yang berkisar dari kebahagiaan murni hingga kebingungan ringan. Seorang pria di sudut tampak sedang bercakap-cakap serius dengan sebuah bit, sementara seorang wanita terkikik tanpa henti pada pola urat daun selada. "Apakah... apakah mereka selalu seperti ini?" tanya Barnaby ragu-ragu.
+
+"Oh, itu hanya Pencerahan Alkali," jawab Seraphina acuh tak acuh. "Baking soda membuka cakra pencernaan kita, memungkinkan kita merasakan warna sejati dari sayuran."
+
+Barnaby membuat catatan di clipboard-nya: "Pasien... eh, anggota kolektif menunjukkan peningkatan apresiasi warna sayuran. Mungkin efek samping?"
+
+## Anjing Mentah dan Keputusasaan Kimia
+
+Kontras yang mencolok dengan antusiasme alkali Kolektif Langit-langit Primal adalah keputusasaan yang ditemukan Barnaby di gerobak hot dog Gary. Gary, seorang pria yang filosofi kulinernya berkisar pada gagasan bahwa apa pun bisa diletakkan di antara roti, telah mencoba beradaptasi dengan peraturan baru dengan menawarkan "Anjing Mentah Murni." Ini pada dasarnya adalah sosis mentah yang telah digulingkan dengan patuh dalam baking soda Kelas 7.
+
+"Tidak ada yang mau membelinya, sobat," keluh Gary, menunjuk ke tumpukan sosis pucat yang tampak menyedihkan. "Mereka bilang rasanya seperti pantai yang gagal dicampur adonan kue. Dan sejujurnya, mereka tidak salah." Gary mencoba satu. Wajahnya berkerut. "Lihat? Rasa logam yang aneh. Seperti menjilat baterai yang dibungkus ham."
+
+Sementara itu, Dr. Quentin Quibble mendapati dirinya terperangkap dalam mimpi buruk birokrasi. Setelah menyadari bagaimana karyanya telah disalahartikan secara mengerikan, ia mencoba menghubungi DKPOP untuk mengklarifikasi. Usahanya sia-sia. Panggilannya dialihkan melalui serangkaian departemen yang semakin tidak relevan – dari Divisi Regulasi Rempah-rempah hingga Sub-komite Standarisasi Serbet – sebelum akhirnya berakhir di mesin penjawab otomatis Kantor Keluhan yang Hilang. Pesannya yang panik tentang "kesalahan interpretasi kritis" dan "potensi efek samping tak terduga" kemungkinan besar hilang di antara keluhan tentang suhu teh di kafetaria dan kurangnya pilihan vegetarian di pesta liburan departemen tahun lalu.
+
+## Penemuan yang Berbusa
+
+Petunjuk mulai menumpuk di benak Barnaby seperti tumpukan formulir yang belum diproses. Inkonsistensi dalam laporan – beberapa orang melaporkan euforia setelah makan salad yang diobati, yang lain mengeluh mual dan sakit kepala. Perilaku aneh anggota Kolektif Langit-langit Primal. Rasa logam yang dilaporkan Gary. Alat pengukur residu bikarbonatnya sendiri mulai mengeluarkan bunyi "bloop" yang aneh selain "ping" biasanya ketika diarahkan ke batch tertentu dari baking soda Kelas 7.
+
+Kecurigaan Barnaby memuncak saat inspeksi mendadak di gudang distribusi pusat DKPOP. Di sudut yang remang-remang, di belakang tumpukan wortel organik yang tampak mencurigakan, ia menemukan sebuah palet kantong baking soda Kelas 7 yang memiliki nomor seri yang sedikit berbeda. Labelnya tampak terkelupas sebagian, memperlihatkan sisa-sisa label lama di bawahnya yang bertuliskan: "Senyawa Pemutih Gigi Eksperimental Z-77 – Formula Peppermint Halusinogenik Ringan. JANGAN TERTELAN."
+
+Sebuah bola lampu imajiner meledak di atas kepala Barnaby, meskipun bola lampu yang sebenarnya di gudang itu berkedip-kedip dengan menyedihkan. Ini bukan sodium bikarbonat biasa. Karena serangkaian kesalahan logistik yang melibatkan pabrik pasta gigi yang bangkrut, lelang aset pemerintah yang dikelola dengan buruk, dan petugas gudang yang buta warna, DKPOP secara tidak sengaja telah mendistribusikan senyawa psikoaktif ringan ke seluruh rantai pasokan makanan mentah kota. "Pencerahan Alkali" Seraphina bukanlah pencerahan spiritual; itu adalah efek samping kimiawi. Rasa logam Gary adalah sisa rasa peppermint sintetis yang gagal.
+
+Dengan bantuan Dr. Quibble yang akhirnya berhasil melarikan diri dari labirin telepon DKPOP (dengan berpura-pura menjadi pengantar pizza), Barnaby berhasil mengumpulkan cukup bukti. Mereka menyerbu Festival Makanan Mentah Tahunan, yang tahun ini bertema "Kemurnian Berkilau," tepat pada waktunya untuk menemukan ratusan peserta menari tanpa alas kaki di atas hamparan rumput sambil mengunyah mentimun berlapis bubuk putih dan mengklaim dapat mendengar warna hijau. Seraphina Zeal sendiri sedang mencoba berkomunikasi dengan alam semesta melalui perantara sebuah lobak besar.
+
+## Akibat yang Kurang Mentah
+
+Skandal yang kemudian dikenal sebagai "Bicarbonate Blunder" atau "Salad Trip Fiasco" mengguncang kota. MKPMMASBKI-7 dicabut begitu cepat sehingga tintanya belum kering pada salinan terakhir peraturan tersebut. DKPOP dibubarkan secara diam-diam, para pegawainya disebar ke departemen lain yang kurang terlihat, seperti pengawasan pola migrasi burung dara atau penomoran bangku taman.
+
+Dr. Quibble, ngeri dengan konsekuensi yang tidak disengaja dari penelitiannya, pensiun dini dan mengabdikan sisa hidupnya untuk menanam bonsai, sebuah hobi yang ia anggap jauh lebih aman dan dapat diprediksi. Kolektif Langit-langit Primal terpecah; beberapa anggotanya memulai pencarian baru untuk pencerahan melalui metode lain (fermentasi jamur, meditasi dengan alpukat), sementara faksi garis keras terus mencoba mendapatkan kembali "visi seledri" dengan berbagai bubuk putih yang dibeli dari sumber yang meragukan.
+
+Gary kembali menjual hot dog biasa yang dimasak dengan matang, meskipun ia mengaku kadang-kadang masih merasakan sedikit rasa peppermint ketika melihat sosis mentah. Dan Barnaby Crumb? Dia dipindahkan ke Departemen Kesopanan Akustik Perkotaan, ditugaskan untuk memastikan bahwa musik di lift tidak melebihi batas desibel yang menenangkan. Itu adalah pekerjaan yang tenang, dapat diprediksi, dan yang terpenting, sama sekali tidak melibatkan baking soda. Meskipun begitu, setiap kali dia membuka kotak baking soda di dapurnya untuk membersihkan wastafel, dia tidak bisa menahan diri untuk tidak mengendusnya terlebih dahulu dengan sangat hati-hati. Hanya untuk memastikan.
+
+---
+**Illustration:** "A health inspector with a confused expression, wearing an official-looking uniform with a broccoli logo, cautiously aiming a bizarre handheld device (part metal detector, part kitchen whisk) at a suspiciously sparkly raw carrot held by a blissed-out hippie type whose eyes are swirling spirals. In the background, a hot dog vendor looks on in despair at his cart labelled 'Pure Raw Dogs - Now with Industrial Baking Soda!'"

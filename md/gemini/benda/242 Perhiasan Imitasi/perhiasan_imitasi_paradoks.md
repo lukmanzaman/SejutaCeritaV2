@@ -1,0 +1,54 @@
+# Kemilau Plastik Penenang Jiwa Kucing
+
+## Seorang Pria dan Kegandrungannya pada Kepalsuan Otentik
+
+Bambang Sukamulya adalah pria yang, dalam banyak hal, merupakan manifestasi sempurna dari kata ‘biasa’. Dia memiliki pekerjaan yang biasa (akuntan), rumah yang biasa (tipe 36 di pinggiran kota yang namanya terdengar seperti kecelakaan tipografi), dan rutinitas harian yang begitu teratur sehingga jam dinding di rumahnya kadang merasa tidak perlu berdetak. Namun, di balik fasad ke-biasa-an ini, bersemayam sebuah gairah yang luar biasa spesifik dan, bagi sebagian besar orang, membingungkan: Bambang adalah seorang kolektor fanatik perhiasan imitasi. Bukan sembarang imitasi murahan yang dijual di pasar malam, oh tidak. Bambang hanya tertarik pada *crème de la crème* kepalsuan, tiruan yang dibuat dengan dedikasi dan keterampilan begitu tinggi hingga nyaris membuat yang asli merasa minder. Filosofinya, yang sering ia gumamkan pada kucing tetangga (karena istrinya sudah bosan mendengarnya), adalah, "Ada kejujuran yang indah dalam kebohongan yang dibuat dengan baik." Rumahnya adalah museum pribadi ketidakaslian: sebuah lukisan "Monah Lisa" (yang menurut Bambang adalah sepupu jauh Monalisa dari pihak ibu yang kurang fotogenik) tergantung di ruang tamu, jam tangan "Roleks" (dengan 'k' karena lebih efisien secara fonetis, klaimnya) tergeletak di meja nakas, dan sepasang sepatu "Adidos" (tiga garisnya sedikit bergelombang, mungkin karena efek pasang surut saat diproduksi) tersimpan rapi di rak sepatu.
+
+## Penemuan yang Berkilau Secara Meragukan
+
+Suatu Selasa sore yang lembap dan tidak menawarkan kejadian menarik apa pun, Bambang, dalam penjelajahan rutinnya di sudut-sudut tergelap internet (bagian yang menjual barang antik yang keasliannya sama meragukannya dengan janji politisi), menemukan sebuah item yang membuat jantung akuntannya berdebar sedikit lebih cepat dari norma statistik. Sebuah kalung imitasi berlabel "Replika Agung Zamrud Hijau Ratu Esmeralda yang Legendaris (Kelas AAA+)". Harganya? Setara dengan tiga mangkuk bakso komplit plus es teh manis. Tanpa pikir panjang, yang mana merupakan kondisi mental favorit Bambang saat berbelanja barang palsu, ia mengklik 'Beli Sekarang'.
+
+Ketika paket tiba seminggu kemudian (dibungkus kertas koran bekas dan dilakban secara serampangan), kalung itu memang spektakuler dalam kepalsuannya. Batu zamrud hijaunya berkilauan dengan intensitas yang hampir vulgar, seolah berusaha terlalu keras untuk meyakinkan. Bingkainya, yang seharusnya emas putih, terasa anehnya ringan, seperti terbuat dari paduan aluminium foil dan harapan. Namun, detail ukirannya sungguh menakjubkan, nyaris identik dengan gambar-gambar kabur dari perhiasan asli Ratu Esmeralda yang hilang ditelan sejarah (atau mungkin terjatuh di belakang sofa kerajaan dua abad lalu). Bambang meletakkannya dengan bangga di atas meja rias, di sebelah botol parfum imitasi "Channel No. 4.5".
+
+## Ketika Imitasi Melampaui Ekspektasi (Secara Aneh)
+
+Keanehan dimulai keesokan paginya. Saat Bambang hendak menyeduh kopi paginya (kopi instan merek "Nescafein", tentu saja), ia melihat secarik kertas kecil tertempel pada bandul zamrud imitasi itu. Tulisan tangan rapi tertera di sana: "Kamis: Cerah berawan, potensi angin sepoi-sepoi dari arah Barat Laut pukul 14:23 membawa aroma roti bakar tetangga. Hujan lokal skala mikro (radius 5 meter dari kalung ini) diperkirakan pukul 16:01 selama 8.4 detik. Saran: Jangan menjemur kerupuk." Bambang mengernyit. Ini pasti ulah istrinya yang iseng, pikirnya. Tapi istrinya sedang menginap di rumah ibunya.
+
+Lebih aneh lagi adalah perilaku Brutus, kucing ras campuran antara preman pasar dan bangsawan gagal milik tetangga sebelah, Pak RT. Brutus biasanya meneror kompleks perumahan dengan tatapan menghina dan cakaran tak terduga. Namun, sejak kalung itu hadir, setiap kali Brutus menyelinap masuk melalui jendela dapur (kebiasaan buruk yang sudah dianggap sebagai pajak lingkungan oleh Bambang), ia akan langsung menuju kalung itu, menggosok-gosokkan kepalanya dengan penuh kasih sayang, dan mendengkur seperti mesin diesel tua yang bahagia. Ia bahkan mulai meninggalkan persembahan: cicak setengah mati, tutup botol, dan sekali waktu, bros milik istri Pak RT.
+
+Kalung itu, replika plastik murahan dari sebuah legenda, entah bagaimana bisa memprediksi cuaca lokal dengan akurasi mengerikan dan berfungsi sebagai penenang kucing paling neurotik di kelurahan itu. Sebuah paradoks berkilauan yang duduk manis di meja rias Bambang.
+
+## Ancaman Bertabur Kilau (Palsu)
+
+Situasi menjadi sedikit menegangkan ketika berita lokal mulai ramai memberitakan sepak terjang "Siluman Kilau", seorang pencuri perhiasan internasional yang lihai dan memiliki selera tinggi (atau setidaknya begitu kata para reporter yang kehabisan kata sifat). Targetnya selalu perhiasan legendaris atau yang bernilai sejarah tinggi. Paranoia mulai merayapi pikiran Bambang. Mungkinkah Siluman Kilau, dalam keahliannya yang luar biasa, salah mengidentifikasi kalung plastiknya sebagai Zamrud Ratu Esmeralda yang asli? Pikiran itu menggelikan sekaligus menakutkan.
+
+Bambang mulai menyembunyikan kalung itu di tempat-tempat yang menurutnya jenius tapi sebenarnya hanya merepotkan: di dalam kaleng biskuit Khong Guan (lapisan paling bawah, di antara rengginang), digulung di dalam kaus kaki bola bekasnya, bahkan pernah hampir merebusnya bersama mi instan karena panik saat bel pintu berbunyi (ternyata hanya loper koran).
+
+## Konfrontasi di Ruang Tamu dan Kebenaran yang Lebih Aneh dari Fiksi
+
+Malam puncaknya tiba saat Bambang sedang mencoba mengajarkan kalung itu untuk memprediksi nomor lotre (sejauh ini hasilnya hanya "coba lagi minggu depan"). Sesosok bayangan menyelinap masuk melalui jendela ruang tamu yang sengaja ia biarkan sedikit terbuka (untuk sirkulasi udara dan memudahkan Brutus keluar-masuk, tentu saja). Jantung Bambang serasa ingin pindah ke lambungnya. Siluman Kilau!
+
+Sosok itu bergerak cekatan dalam gelap, menuju meja rias. Bambang, bermodalkan gagang sapu ijuk, melompat keluar dari balik sofa. "Angkat tangan! Atau saya... saya sapu Anda!"
+
+Sosok itu terkejut, tersandung karpet "Persia" (buatan Tangerang), dan lampu otomatis ruang tamu menyala (fitur canggih yang ironisnya asli). Di bawah cahaya terang, "Siluman Kilau" ternyata adalah... Ibu Susi, tetangga sebelah, istri Pak RT, pemilik sah Brutus. Ia mengenakan pakaian serba hitam yang jelas terlalu ketat dan kacamata hitam besar meskipun di dalam ruangan malam hari.
+
+"Bu Susi?" pekik Bambang. "Anda Siluman Kilau?"
+
+"Ssssttt!" desis Ibu Susi, sambil membenarkan kacamatanya. "Namaku Silvy kalau lagi 'bertugas'. Dan jangan keras-keras, nanti Pak RT bangun!"
+
+Setelah sesi interogasi canggung yang diselingi tawar-menawar resep rendang, kebenaran terungkap. Ibu Susi *bukan* Siluman Kilau. Dia hanya seorang ibu rumah tangga yang putus asa karena memiliki alergi parah terhadap hampir semua jenis logam mulia, namun punya hasrat membara untuk tampil glamor dengan perhiasan *bling-bling*. Emas? Gatal. Perak? Ruam. Platinum? Bengkak. Satu-satunya yang aman adalah plastik berkualitas tinggi. Dia melihat kalung Bambang saat dijemur di balkon ("Biar kilaunya kena UV, lebih awet," alasan Bambang yang sepenuhnya ngawur) dan terpesona oleh kualitas imitasinya yang tampak begitu nyaman di kulit (secara hipotetis). Dia juga memperhatikan efek ajaibnya pada Brutus, yang biasanya membutuhkan dosis obat penenang seukuran gajah kecil agar bisa tidur tenang. Jadi, dia memutuskan untuk 'meminjamnya' tanpa batas waktu. Dia sama sekali tidak tahu menahu tentang Ratu Esmeralda atau zamrud legendaris.
+
+Dalam kekacauan penjelasan itu, Bambang tak sengaja menyenggol kalung itu hingga jatuh ke lantai keramik. *Krak!* Bandul zamrud plastiknya retak sedikit. Dari celah itu, terlihat bukan hanya plastik solid, tapi semacam... sirkuit kecil yang aneh dan selembar benda tipis seperti mikrofilm.
+
+## Resolusi Gado-Gado dan Ketenangan Kucing
+
+Dengan gemetar, Bambang mengeluarkan mikrofilm itu dan membawanya ke bawah lampu baca (yang bohlamnya merek "Phileps"). Menggunakan kaca pembesar mainan anaknya, ia membaca tulisan super kecil itu. Isinya bukan peta harta karun atau kode rahasia negara, melainkan: "Resep Gado-Gado Siram Spesial Istana Ratu Esmeralda (Versi Alergi Kacang)" diikuti catatan kaki: "Proyek sampingan: Alat Penenang Felis Catus & Prakiraan Cuaca Hiperlokal v.0.9 Beta. Dibuat oleh Dr. Phileas Foggbottom III (Ilmuwan Gila Paruh Waktu). Bahan utama: Polimer Astro-Recycle Kelas C dicampur ekstrak catnip sintetis. Peringatan: Dapat menarik perhatian individu dengan selera perhiasan yang tidak konvensional. Jangan dicuci dengan deterjen."
+
+Paradoks itu terurai dengan cara paling absurd. Kalung itu memang imitasi perhiasan Ratu Esmeralda. Tapi ia juga *prototipe asli* dari sebuah gawai eksentrik yang gagal. Nilainya bukan pada kemiripannya dengan yang asli, tapi pada fungsi ajaibnya yang tidak disengaja dan resep gado-gado yang tersembunyi.
+
+Ibu Susi, setelah mendengar penjelasan dan melihat resep gado-gado (dia memang sedang mencari variasi menu arisan), membatalkan niat jahatnya. Sebuah kesepakatan tercapai: Ibu Susi akan mendapatkan salinan resep gado-gado (setelah Bambang menerjemahkan beberapa istilah ilmiah aneh seperti "emulsi bumbu kacang kuantum"), dan sebagai gantinya, ia boleh meminjam kalung itu setiap Sabtu sore untuk sesi terapi Brutus.
+
+Bambang merekatkan kembali kalung itu dengan selotip bening ("menambah karakter," gumamnya). Ia meletakkannya kembali di koleksinya, di antara arloji "Tissot" palsu dan cincin "berlian" dari tutup botol soda. Label baru ditambahkan: "Imitasi Zamrud Ratu Esmeralda / Prototipe Asli Penenang Kucing v.0.9b (Plus Resep Gado-Gado). Sedikit Retak. Fungsi Cuaca Agak Error Sejak Terjatuh. Tetap Bisa Menenangkan Brutus." Hidup Bambang Sukamulya kembali ke rutinitas biasanya, namun kini dengan kesadaran bahwa kepalsuan paling meyakinkan pun bisa menyimpan kebenaran yang jauh lebih aneh, dan terkadang, lebih berguna daripada barang aslinya. Terutama jika Anda kebetulan memiliki kucing neurotik dan alergi terhadap emas.
+
+---
+**Illustration:** "A slightly bewildered middle-aged man in pajamas (Bambang) holding a cracked, oversized, gaudy green plastic necklace that has a tiny weather forecast note sticking out of it, while a grumpy-looking cat (Brutus) lovingly rubs against his leg, purring ecstatically. In the background, a neighbor woman (Ibu Susi) in a too-tight black outfit and sunglasses peeks guiltily from behind a curtain, holding a handwritten recipe card labeled 'Gado-Gado Rahasia'. The setting is a very ordinary suburban living room filled with obviously fake luxury items. Cartoonish, absurd, slightly chaotic style."

@@ -1,0 +1,50 @@
+# Rak Buku Rasa Unggas
+
+### Di Mana Kertas Beraroma Amis
+
+Perpustakaan Umum Muddleford bukanlah tempat yang sering Anda dengar dalam berita utama, kecuali mungkin jika terjadi insiden langka di mana seekor kucing lokal berhasil menyelinap masuk dan menggunakan katalog kartu sebagai tempat tidur siang yang sangat tidak nyaman. Bangunan itu sendiri adalah sebuah monumen arsitektur yang membingungkan; campuran gaya Gotik yang murung dan upaya renovasi tahun 70-an yang optimis namun salah arah, menghasilkan lorong-lorong yang tampaknya memiliki agendanya sendiri, terutama pada hari Selasa ketiga setiap bulan ketika lorong menuju bagian Fiksi Ilmiah secara misterius berakhir di toilet wanita.
+
+Di jantung labirin berdebu ini berkuasalah Barnaby Button, seorang pria yang mendekati usia paruh baya dengan kecepatan yang hanya bisa disaingi oleh antusiasmenya terhadap sistem desimal Dewey dan kebencian mendalamnya pada lipatan halaman buku. Barnaby adalah Kepala Pustakawan, sebuah gelar yang ia sandang dengan keseriusan seorang jenderal yang memimpin pasukan melawan invasi barbar – barbar dalam kasus ini adalah pembaca yang ceroboh dan noda kopi misterius. Hidupnya, sebagian besar, adalah simfoni keteraturan yang tenang, diselingi oleh desisan sesekali untuk "ssst!" dan aroma samar lem buku tua.
+
+Namun, ketenangan ini baru-baru ini terkoyak oleh sebuah anomali yang mengerikan, sebuah gangguan kosmik dalam skala mikro-perpustakaan: buku-buku mulai menghilang dari Rak 7B. Bukan sembarang buku, melainkan jilid-jilid berharga dari seri ensiklopedia "Fauna dan Flora Kepulauan Terpencil yang Mungkin Tidak Pernah Ada", sebuah karya monumental yang terkenal karena ilustrasinya yang sangat detail tentang makhluk-makhluk yang kemungkinan besar hanya produk dari imajinasi editor yang terlalu banyak minum teh jamur. Kehilangan satu jilid saja sudah merupakan tragedi; kehilangan tiga jilid dalam dua minggu adalah malapetaka yang setara dengan serangan meteor kecil di bagian Referensi.
+
+### Kecurigaan yang Menguar dan Serpihan Misterius
+
+Pikiran Barnaby, biasanya serapi katalog kartu, kini berputar dalam pusaran kecurigaan. Target utamanya adalah Nyonya Esmeralda Higgins, seorang wanita bertubuh besar dengan kecenderungan memakai topi berhias buah-buahan plastik dan selalu membawa tas jinjing anyaman raksasa yang mengeluarkan aroma samar tapi persisten seperti kompos yang terlalu matang. Setiap kali Nyonya Higgins mendekati Rak 7B, Barnaby merasakan getaran primal, seolah rak buku itu sendiri menahan napas. Mungkinkah dia menyelundupkan ensiklopedia berharga itu di antara pupuk kandang dan bibit lobaknya?
+
+Lalu ada Reginald Piffle, seorang pria kurus dengan kacamata setebal dasar botol soda yang mengaku sebagai "peneliti independen", meskipun penelitiannya tampaknya hanya melibatkan duduk berjam-jam di depan Rak 7B, menatap kosong ke arah jilid-jilid ensiklopedia seolah-olah sedang mencoba menghipnotis mereka agar mengungkapkan rahasia alam semesta, atau setidaknya nomor telepon agen properti yang bagus. Reginald tidak pernah meminjam apa pun, yang menurut standar perpustakaan, membuatnya sangat mencurigakan.
+
+Dalam keputusasaan, Barnaby mencoba taktik detektif amatir. Dia mengolesi salah satu jilid ensiklopedia yang tersisa (yang membahas tentang 'Burung Dodo Berbulu Ungu Madagaskar') dengan selai kacang, berharap menjebak pelaku – mungkin sejenis hewan pengerat kutu buku yang berevolusi secara aneh. Hasilnya hanyalah parade semut yang tampak sangat puas dan noda lengket yang butuh waktu satu jam untuk dibersihkan.
+
+Namun, saat membersihkan noda selai itulah Barnaby menemukan sesuatu yang lain. Serpihan-serpihan kecil berwarna cokelat kusam berserakan di lantai dekat kaki rak. Awalnya dia mengira itu remah biskuit jahe dari makan siangnya yang menyedihkan, tetapi ketika dia membungkuk untuk memeriksanya lebih dekat, hidungnya menangkap aroma yang aneh – samar-samar amis, sedikit berdebu, dan sangat tidak pada tempatnya di antara buku-buku. Itu mengingatkannya pada sesuatu, sesuatu dari masa kecilnya di peternakan pamannya, tapi ingatannya kabur seperti kacamata Reginald Piffle.
+
+### Operasi Pengintaian Tengah Malam dan Ayam Penyusup
+
+Merasa bahwa metode konvensional telah gagal total, Barnaby memutuskan tindakan drastis: pengintaian malam hari. Berbekal termos berisi teh chamomile yang sudah dingin dan sebungkus biskuit pencernaan, dia menyelinap kembali ke perpustakaan setelah jam tutup, bersembunyi di balik benteng pertahanan yang terbuat dari tumpukan majalah "Panduan Praktis Berkebun" edisi tahun 1978.
+
+Malam merayap lambat, hanya ditemani suara tetesan keran di toilet staf dan desahan sedih dari sistem pemanas tua. Tepat setelah tengah malam, pintu depan berderit terbuka. Jantung Barnaby berdebar. Nyonya Higgins muncul, bergerak dengan keanggunan mengejutkan untuk ukurannya. Tapi alih-alih menuju Rak 7B, dia mendekati tanaman pakis yang tampak lesu di sudut dan mulai menyiraminya dengan cairan dari botol termos – rupanya itulah sumber bau kompos misterius itu. Pupuk cair organik buatannya. Barnaby menghela napas kecewa.
+
+Tak lama kemudian, Reginald Piffle terhuyung masuk, bergumam tentang konjugasi kata kerja Latin yang tidak beraturan, lalu segera ambruk di kursi baca terdekat dan tertidur pulas, memeluk kamus tebal seolah itu boneka beruang kesayangannya.
+
+Barnaby hampir menyerah ketika perhatiannya tertuju pada Rak 7B itu sendiri. Terbuat dari kayu ek solid yang telah menyaksikan pergantian abad, rak itu tampak kokoh. Namun, ada sesuatu yang janggal di bagian bawah, dekat lantai. Sepotong panel kayu tampak sedikit berbeda warnanya, seolah-olah baru saja diperbaiki dengan tergesa-gesa oleh seseorang yang tidak terlalu peduli pada estetika. Didorong oleh rasa ingin tahu yang mengalahkan rasa kantuknya, Barnaby merangkak mendekat.
+
+Dia mengetuk panel itu. Suaranya sedikit hampa. Dengan menggunakan pembuka surat sebagai alat cungkil darurat, dia berhasil melonggarkan panel itu. Di baliknya, tersembunyi dari pandangan, ada sebuah lubang seukuran bola kriket yang menembus dinding bata tebal. Dan dari lubang itu menguar aroma yang kini sangat dikenalinya: aroma amis dan berdebu dari serpihan cokelat misterius itu. Lubang itu jelas mengarah ke suatu tempat. Tapi ke mana?
+
+Jawabannya datang keesokan paginya dalam bentuk Pak Purwo, pemilik toko "Pakan Piaraan Pak Purwo" yang terletak persis di sebelah perpustakaan. Pak Purwo, seorang pria periang dengan ingatan yang tampaknya bekerja berdasarkan sistem lotere acak, datang tergopoh-gopoh ke perpustakaan, wajahnya pucat pasi.
+
+"Barnaby, oh Barnaby, bencana!" serunya, melambai-lambaikan sekop pakan kecil. "Ayam-ayam saya! Mereka... mereka jadi kutu buku!"
+
+Ternyata, beberapa minggu sebelumnya, Pak Purwo telah memasang rak baru di gudang belakang tokonya. Dalam prosesnya, mata bornya yang terlalu bersemangat secara tidak sengaja menembus dinding partisi tua, menciptakan lubang rahasia langsung ke surga serat di sebelah: perpustakaan. Pada saat yang sama, dia menerima kiriman baru pelet makanan ternak dari pemasok yang agak teduh bernama "Nutrisi Fauna Fantastis Ltd.". Pelet ini, yang seharusnya ditujukan untuk kelinci percobaan di laboratorium lokal, diberi label yang salah dan mengandung dosis selulosa murni yang sangat tinggi – pada dasarnya, serat kayu yang dipadatkan.
+
+Entah bagaimana, melalui kombinasi pintu gudang yang rusak dan rasa ingin tahu unggas yang tak terbatas, ayam-ayam Pak Purwo menemukan lubang itu. Dan, berkat diet baru mereka yang kaya serat secara absurd, mereka mengembangkan keinginan yang tak dapat dijelaskan terhadap kertas tua yang rapuh, khususnya kertas dari ensiklopedia "Fauna dan Flora Kepulauan Terpencil yang Mungkin Tidak Pernah Ada". Mungkin gambar-gambar burung eksotis di dalamnya memicu semacam solidaritas antarspesies yang aneh, atau mungkin kertasnya terasa seperti versi gourmet dari pelet selulosa mereka. Ayam-ayam itu menyelinap melalui lubang di malam hari, mematuk-matuk halaman-halaman berharga dengan paruh mereka, dan menyeret sisa-sisanya kembali ke sarang mereka yang nyaman di gudang Pak Purwo. Serpihan cokelat itu? Pelet ayam yang tercecer.
+
+### Epilog Unggas
+
+Misteri terpecahkan. Bukan Nyonya Higgins dengan pupuk komposnya, bukan pula Reginald Piffle dengan tatapan kosongnya. Pelakunya adalah sekawanan ayam petelur dengan kecanduan literatur yang disebabkan oleh pelet makanan ternak yang salah formula. Barnaby tidak tahu harus merasa lega atau ingin membuat sup ayam ensiklopedis.
+
+Pak Purwo, dengan rasa bersalah yang meluap-luap, berjanji untuk segera menambal lubang itu dan mengganti kerugian perpustakaan, meskipun prospek menjelaskan kepada perusahaan asuransinya bahwa klaimnya melibatkan "vandalisme unggas yang terobsesi dengan kriptozoologi" membuatnya sedikit berkeringat.
+
+Kehidupan di Perpustakaan Umum Muddleford perlahan kembali normal, atau senormal mungkin di tempat di mana lorong bisa berubah pikiran dan ayam bisa mengembangkan selera sastra. Barnaby Button, setelah merenung sejenak, menambahkan label kecil yang diketik rapi di bawah Rak 7B: "PERHATIAN: Isi rak ini terbukti secara ilmiah dapat menarik perhatian unggas dengan preferensi diet yang tidak biasa. Harap laporkan aktivitas mencurigakan dari spesies Gallus gallus domesticus." Dan entah mengapa, itu terasa seperti solusi yang paling masuk akal.
+
+---
+**Illustration:** "A comical scene inside a dusty old library section labeled '7B'. A group of bewildered-looking chickens are pecking enthusiastically at large, old encyclopedia volumes scattered on the floor. One chicken proudly struts away with a shredded page in its beak, passing by a small hole in the wall from which chicken feed pellets are spilling. In the background, a librarian resembling Barnaby Button stares in disbelief, holding a feather and a single brown feed pellet."

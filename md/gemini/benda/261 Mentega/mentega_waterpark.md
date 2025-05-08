@@ -1,0 +1,60 @@
+# Hari Mentega Meluncur Nasional
+
+## Di Mana Ide Buruk Berenang Bebas
+
+Tirta Ria Jaya Abadi Waterpark bukanlah tempat yang akan Anda temukan di brosur pariwisata mewah. Tempat itu lebih mirip monumen bagi kejayaan masa lalu yang samar-samar diingat, seperti kaset Betamax atau janji politisi. Kolam renangnya memiliki warna biru yang lebih mirip kesedihan daripada samudra tropis, dan seluncuran airnya mengeluarkan suara erangan lelah setiap kali ada beban – sekecil apa pun – meluncur di permukaannya. Popularitasnya menukik lebih cepat daripada batu bata yang dijatuhkan dari menara Pisa, sebuah fakta yang membuat manajernya, Bambang Susetyo, berkeringat dingin lebih banyak daripada air di kolam ombak (yang ombaknya lebih mirip riak kecewa).
+
+Bambang adalah pria yang didorong oleh keputusasaan dan kopi instan dalam dosis berlebihan. Di bawah tekanan dari pemilik waterpark, seorang taipan real estat yang lebih tertarik pada margin keuntungan daripada klorinasi yang tepat, Bambang menghabiskan malam-malamnya merenungkan cara mengembalikan kejayaan Tirta Ria. Ide-idenya berkisar dari “Hari Diskon Khusus untuk Orang Kembar Tiga” hingga “Lomba Menangkap Bebek Karet Bermata Satu”. Tak satu pun yang terasa cukup... revolusioner. Sampai suatu pagi, setelah sarapan roti tawar yang diolesi mentega dengan ketebalan yang mencurigakan, sebuah gagasan melintas di benaknya. Gagasan yang begitu cemerlang, begitu berani, begitu… licin.
+
+Sementara itu, di sudut lain waterpark yang relatif tenang, Siti Halimah sedang mencoba menemukan kedamaian. Ia datang bersenjatakan novel setebal kamus dan sebotol losion anti-matahari dengan SPF yang cukup untuk menahan radiasi nuklir skala kecil. Ia hanya ingin melarikan diri dari kebisingan kota, dering telepon, dan tuntutan bosnya yang mengira email adalah bentuk telepati instan. Ia memilih kursi plastik reyot di dekat seluncuran tertinggi, "Ombak Ganas", tanpa menyadari bahwa tempat itu akan segera menjadi episentrum dari bencana kuliner-akuatik.
+
+Di puncak "Ombak Ganas", Agus "Selip" Purnomo, penjaga seluncuran paruh waktu yang bercita-cita menjadi pemain ukulele profesional (sebuah ambisi yang sama realistisnya dengan mengajari ikan mas bermain catur), bersandar lesu. Pekerjaannya sebagian besar melibatkan meniup peluit pada anak-anak yang mencoba berdiri di seluncuran dan merenungkan makna hidup saat menatap genangan air yang meragukan di bawah. Dia sudah mendengar banyak ide gila dari Bambang, tetapi tidak ada yang mempersiapkannya untuk pengumuman pagi itu.
+
+"Staf sekalian!" seru Bambang dengan antusiasme palsu yang bisa dideteksi dari orbit rendah Bumi. "Hari ini, kita akan membuat sejarah! Kita akan meluncurkan… *jeng jeng jeng*… Seluncuran Mentega Super Licin!"
+
+Keheningan menyelimuti ruang rapat staf yang pengap. Beberapa orang bertukar pandang bingung. Yang lain tampak mempertimbangkan untuk segera mengundurkan diri dan bergabung dengan sirkus keliling. Agus hanya menghela napas. Ini akan menjadi hari yang panjang.
+
+Narator cerita ini, yang kebetulan memiliki akses ke catatan internal waterpark dan sedikit kecenderungan untuk melebih-lebihkan, ingin meyakinkan Anda bahwa ide seluncuran mentega ini didasarkan pada penelitian ilmiah yang mendalam tentang dinamika fluida dan kepuasan pelanggan. Tentu saja, "penelitian ilmiah" ini sebagian besar terdiri dari Bambang yang menonton video orang terpeleset di YouTube dan berpikir, "Hei, itu terlihat menyenangkan!" Logikanya sederhana: lebih licin berarti lebih cepat, lebih cepat berarti lebih seru, lebih seru berarti lebih banyak pengunjung. Apa yang bisa salah?
+
+Oh, sebuah detail kecil yang mungkin terlewatkan oleh Bambang (dan sengaja diabaikan oleh narator sampai sekarang): truk pengiriman dari "Mentega Cap Licin Jaya" yang tiba pagi itu membawa stok yang, katakanlah, mendekati tanggal 'terbaik sebelum'-nya dengan kecepatan yang mengkhawatirkan. Mentega ini memiliki warna kuning pucat yang aneh dan aroma yang samar-samar mengingatkan pada kaus kaki basah yang terlupakan. Tapi hei, diskonnya besar!
+
+## Fase Licin Dimulai
+
+Proses mengubah "Ombak Ganas" menjadi mahakarya mentega adalah pemandangan yang patut disaksikan (dari jarak yang aman, sebaiknya dengan pakaian pelindung). Staf yang enggan, dipersenjatai dengan ember dan spatula raksasa yang biasanya digunakan untuk membersihkan lumut, mulai mengoleskan berton-ton zat kuning berminyak itu ke permukaan seluncuran. Udara dipenuhi aroma mentega yang menyengat, cukup untuk membuat koki Prancis paling berdedikasi pun merasa mual. Agus, dari posnya di puncak, hanya bisa menggelengkan kepala sambil sesekali mengusir lalat yang tertarik pada lapisan baru yang mengkilap itu.
+
+Siti Halimah, terbenam dalam bab ketujuh novelnya yang berkisah tentang detektif alpaka di Peru, sama sekali tidak menyadari drama mentega yang sedang berlangsung hanya beberapa meter darinya. Dia hanya sedikit terganggu oleh aroma aneh yang melayang di udara, yang dia anggap sebagai losion anti-matahari baru yang aneh dari pengunjung lain.
+
+Akhirnya, saatnya untuk uji coba pertama. Seorang remaja pemberani (atau bodoh, tergantung sudut pandang Anda) bernama Dodi mengajukan diri. Dengan sorakan setengah hati dari Bambang dan tatapan ngeri dari Agus, Dodi meluncur. Kata "meluncur" mungkin kurang tepat. Dia lebih mirip ditembakkan dari meriam mentega. Kecepatannya luar biasa. Jeritannya berubah dari teriakan gembira menjadi lengkingan panik dalam sepersekian detik. Dia mencapai kolam pendaratan dalam waktu kurang dari tiga detik, menciptakan cipratan mentega kolosal yang melapisi beberapa penonton terdekat, termasuk novel Siti Halimah. Dodi sendiri berakhir dalam posisi yang sangat tidak bermartabat, terjerat di jaring pengaman dengan ekspresi campuran antara syok dan mual.
+
+Alih-alih menghentikan kegilaan itu, "kesuksesan" Dodi (jika mendarat dengan selamat bisa disebut sukses) malah memicu antusiasme massa. Pengunjung lain mulai berbaris, tertarik oleh janji kecepatan ekstrem dan kebaruan yang absurd. Kekacauan segera menyusul. Orang-orang meluncur tak terkendali, bertabrakan di kolam pendaratan yang sekarang lebih mirip wajan raksasa. Area di sekitar kolam menjadi zona bahaya, di mana setiap langkah mengancam bencana terpeleset. Agus meniup peluitnya sampai bibirnya mati rasa, mencoba meneriakkan instruksi keselamatan yang sia-sia seperti, "Tolong… eh… jangan terlalu… licin?" sambil berjuang untuk tetap berdiri tegak di platformnya yang juga mulai terkena cipratan.
+
+Bambang, di tengah kekacauan, berusaha mempertahankan fasad kesuksesan. Dia bahkan memberikan wawancara dadakan kepada reporter dari koran lokal "Kabar Pagi Sore" (yang kameramennya terpeleset dan hampir menjatuhkan kameranya ke dalam kolam mentega). "Ini adalah revolusi dalam hiburan air!" seru Bambang, sambil menyeka cipratan mentega dari dahinya. "Pengunjung kami menyukainya! Ini… ini adalah masa depan!"
+
+## Ketika Filter Menyerah pada Mentega
+
+Namun, hukum fisika (dan pipa ledeng) memiliki batas kesabaran. Mentega dalam jumlah besar yang kini mencemari kolam pendaratan mulai menemukan jalannya ke dalam sistem penyaringan air waterpark. Sistem ini, yang sudah agak rewel bahkan di hari-hari terbaiknya (ingat laporan teknisi yang disebutkan sebelumnya? Tentu saja Anda ingat), tidak dirancang untuk menangani emulsi lemak dalam skala industri.
+
+Filter utama mulai tersedak. Pompa mengeluarkan suara batuk yang menyedihkan. Air di kolam pendaratan mulai berubah warna dari biru meragukan menjadi kuning keruh yang mengkhawatirkan, dengan gumpalan-gumpalan mentega mengambang seperti gunung es mini yang jahat. Aroma kaus kaki basah kini mendominasi udara.
+
+Siti Halimah, akhirnya merasa cukup dengan bacaannya dan memutuskan sudah waktunya untuk berenang (keputusan yang akan segera disesalinya), melangkah ke tepi kolam. Sebelum dia sempat mencelupkan jari kakinya, sebuah pusaran air berminyak yang aneh, hasil dari pompa yang sekarat, menariknya masuk dengan kekuatan yang mengejutkan. Dia menjerit, lebih karena kaget dan jijik daripada bahaya nyata.
+
+Melihat seorang pengunjung tersedot ke dalam sup mentega, Agus merasa panggilan tugas (atau mungkin hanya panik). Dia berlari ke tepi kolam, berniat menekan tombol darurat pematian pompa. Namun, dalam ironi yang kejam, dia terpeleset di lapisan mentega yang tak terlihat di ubin. Dengan teriakan yang tidak heroik sama sekali, dia meluncur tak terkendali, bukan ke tombol darurat, tetapi langsung ke arah kisi-kisi intake filter yang tersumbat, di mana dia bergabung dengan Siti dalam pusaran berminyak.
+
+Bambang menyaksikan mimpi buruk PR terungkap di depan matanya. Dengan teriakan "Saya akan menyelamatkan kalian!", dia berlari maju, mungkin membayangkan dirinya sebagai pahlawan penjaga pantai. Tentu saja, dia juga terpeleset. Tidak seperti Agus, dia tidak menuju filter, tetapi melakukan serangkaian putaran tak terkendali sebelum mendarat telentang di tengah kolam, menciptakan gelombang mentega baru yang hampir menenggelamkan reporter "Kabar Pagi Sore".
+
+Pada titik inilah narator merasa perlu mengklarifikasi bahwa ide "brilian" Bambang mungkin tidak sepenuhnya orisinal. Ada desas-desus (yang tidak berdasar, tentu saja) bahwa ide itu datang dalam mimpi demam setelah dia tanpa sadar memakan sandwich selai kacang dan mentega kadaluwarsa dari bagian belakang lemari es kantor. Atau mungkin, hanya mungkin, mentega "Cap Licin Jaya" itu sebenarnya adalah produk sampingan dari eksperimen rahasia untuk menciptakan pelumas roket berbahan dasar susu. Siapa yang tahu? Kebenaran seringkali lebih licin dari mentega itu sendiri.
+
+## Akibat yang Berminyak
+
+Operasi penyelamatan berlangsung kacau balau, sebagian besar melibatkan petugas kebersihan yang mencoba menggunakan jaring pembersih daun untuk menarik Siti dan Agus keluar dari kolam sup mentega. Akhirnya, keduanya berhasil diseret ke tempat aman, basah kuyup, berlumuran mentega dari ujung rambut sampai ujung kaki, dan tampak sedikit trauma oleh pengalaman itu. Siti Halimah bersumpah pada dirinya sendiri bahwa perjalanan berikutnya adalah retret meditasi hening di puncak gunung terpencil.
+
+Tirta Ria Jaya Abadi Waterpark segera ditutup tanpa batas waktu untuk apa yang diumumkan secara resmi sebagai "pemeliharaan terjadwal yang dipercepat karena antusiasme pengunjung yang tak terduga". Kenyataannya, itu adalah operasi pembersihan epik yang melibatkan lebih banyak sabun daripada yang pernah dilihat waterpark itu seumur hidupnya.
+
+Bambang Susetyo tidak dipecat. Sebaliknya, dalam langkah manajemen yang membingungkan khas korporasi, dia dipromosikan ke posisi baru yang dibuat khusus: "Wakil Presiden Senior Bidang Inovasi Non-Akuatik dan Manajemen Risiko Pelumas Nabati", yang berbasis di sebuah kantor tanpa jendela di ruang bawah tanah markas besar perusahaan, jauh, jauh dari godaan air dan produk susu.
+
+Agus "Selip" Purnomo, meskipun sedikit malu, mendapati dirinya menjadi legenda lokal. Dia dikenal sebagai "Agus Mentega", pahlawan kikuk dari Bencana Mentega Besar. Dia bahkan mendapatkan beberapa tawaran manggung ukulele di pesta ulang tahun anak-anak, meskipun sebagian besar orang hanya ingin mendengar cerita tentang hari ketika waterpark berubah menjadi wajan raksasa.
+
+Dan begitulah kisah Hari Mentega Meluncur Nasional berakhir. Sebuah pengingat yang berminyak dan sedikit bau bahwa terkadang, ide terburuk bisa menghasilkan cerita terbaik, dan bahwa ambisi, seperti mentega di hari yang panas, bisa menjadi sangat, sangat licin.
+
+---
+**Illustration:** "A chaotic waterpark scene: a giant water slide grotesquely slathered in bright yellow butter, people slipping and sliding uncontrollably into a murky, buttery pool below. One person is caught mid-air, flailing dramatically. In the foreground, a disgruntled lifeguard covered in butter tries to blow a whistle, while a panicked manager in a suit slips spectacularly nearby. The overall vibe is absurd slapstick comedy."

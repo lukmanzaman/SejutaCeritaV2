@@ -1,0 +1,50 @@
+# Saga Soda dan Spesimen Sintetis
+
+## Awal Mula Keanehan Karbonasi
+
+Di kota kecil yang lebih terkenal karena rekor dunia jumlah lubang jalan per kapita daripada inovasi ilmiahnya, tersebutlah sebuah minuman kaleng bernama "Gazpacho Fizz". Nama ini saja sudah merupakan sebuah anomali linguistik yang membingungkan. Gazpacho adalah sup dingin Spanyol, sementara Fizz menyiratkan gelembung ceria. Mencampurkan keduanya dalam satu kaleng terdengar seperti ide yang lahir dari sesi brainstorming larut malam yang melibatkan terlalu banyak kafein dan kurangnya pengawasan orang dewasa. Rasanya? Mari kita deskripsikan dengan diplomatis: sebuah simfoni disonan di lidah, perpaduan antara optimisme yang salah arah, kaus kaki yang sedikit lembab setelah hujan gerimis, dan bisikan samar buah plum yang mungkin pernah sekilas melihat pabriknya dari kejauhan. Anehnya, minuman ini mulai populer. Sangat populer.
+
+Di sudut lain kota yang sama lengangnya, Profesor Alistair Bumble, seorang pria yang kecerdasannya hanya dilampaui oleh kecenderungannya untuk lupa di mana ia meletakkan kacamatanya (biasanya di atas kepalanya), sedang bergulat dengan ambisi ilmiah terbesarnya: mengkloning Dodo. Bukan karena alasan pelestarian spesies yang mulia, tetapi karena ia pernah bertaruh dengan kolega di konferensi ilmiah bahwa ia bisa melakukannya sebelum kolega tersebut berhasil mengajarkan seekor hamster bermain catur tiga dimensi. Dana penelitiannya, yang sebagian besar berasal dari penjualan koleksi perangko langka milik bibinya (tanpa sepengetahuan bibinya), mulai menipis secepat es loli di tengah Sahara.
+
+Dalam sebuah momen keputusasaan finansial yang hanya bisa dipahami oleh ilmuwan yang hampir bangkrut dan orang yang mencoba membeli rumah di pasar properti saat ini, Profesor Bumble menerima tawaran sponsor dari... Anda bisa menebaknya... produsen Gazpacho Fizz, Tuan Herman Wijaya. Tuan Herman, seorang pria dengan senyum secerah lampu neon rusak dan etika bisnis yang fleksibel, tidak peduli soal Dodo. Ia hanya melihat potensi pemasaran silang yang membingungkan. "Bayangkan," katanya pada Profesor, "Gazpacho Fizz: Minuman Resmi Kloning Dodo!" Profesor Bumble, yang pikirannya sedang sibuk menghitung ulang sudut inkubasi telur Dodo sintetis, hanya mengangguk setuju, tidak menyadari bahwa ia baru saja menjual jiwa ilmiahnya (dan mungkin sebagian kecil DNA Dodo) untuk beberapa peti minuman bersoda yang rasanya meragukan.
+
+## Intervensi Cairan dan Insiden Inkubator
+
+Kesepakatan itu sederhana: Tuan Herman menyediakan dana (yang cukup untuk membeli beberapa tabung reaksi bekas dan satu kantong besar keripik kentang sebagai penambah semangat), dan sebagai imbalannya, laboratorium Profesor Bumble harus menampilkan logo Gazpacho Fizz secara mencolok. Ini termasuk stiker di inkubator, poster di dinding, dan bahkan celemek laboratorium bermerek Gazpacho Fizz untuk sang profesor. Masalah dimulai ketika Profesor Bumble, dalam kebingungannya yang khas antara tabung berisi larutan nutrisi kloning dan kaleng Gazpacho Fizz dingin yang baru saja dibuka untuk menyegarkan diri, secara tidak sengaja menumpahkan sebagian minuman itu ke dalam inkubator Dodo yang sedang berproses.
+
+"Oh, sial," gumam Profesor Bumble, sambil mengelap tumpahan dengan lengan celemek bermereknya. "Yah, semoga saja DNA Dodo lebih kuat dari... eh... perisa buatan dan asam sitrat." Ia mengangkat bahu, keyakinan ilmiahnya sedikit goyah tapi rasa hausnya terpuaskan, lalu kembali fokus pada diagram anatomi Dodo yang rumit. Ini adalah jenis kecerobohan yang dalam film biasanya memicu bencana global, tapi di laboratorium Profesor Bumble, itu hanya hari Selasa biasa.
+
+Sementara itu, Budi Santoso, seorang jurnalis dari koran lokal "Suara Pinggiran" (yang sirkulasinya sebagian besar terdiri dari pembungkus ikan di pasar), mencium adanya berita. Bukan berita besar, tentu saja, lebih seperti aroma samar keanehan yang bercampur dengan bau samar Gazpacho Fizz yang entah bagaimana meresap ke seluruh kota. Popularitas mendadak minuman itu, dikombinasikan dengan rumor tentang eksperimen gila Profesor Bumble, membuatnya curiga. "Pasti ada hubungannya," gumam Budi pada dirinya sendiri, sambil menatap tumpukan koran kemarin yang belum terjual. "Ini bisa jadi tiketku keluar dari rubrik 'Kucing Hilang' dan masuk ke... yah, setidaknya rubrik 'Anjing Ditemukan'."
+
+## Kelahiran yang Berkarbonasi dan Pengejaran Absurd
+
+Beberapa hari kemudian, inkubator Profesor Bumble berbunyi bip dengan nada yang aneh, bukan nada 'kloning berhasil' yang diharapkan, tapi lebih seperti nada 'sesuatu yang sangat aneh baru saja terjadi'. Profesor Bumble mengintip ke dalam, dan matanya melebar. Di sana, bukan seekor bayi Dodo yang gempal dan kikuk, melainkan... sesuatu yang lain. Makhluk itu seukuran ayam kalkun kecil, berbulu seperti Dodo (atau setidaknya seperti interpretasi Profesor tentang bulu Dodo), tapi dengan mata yang berkilauan aneh seperti gelembung soda. Dan yang paling aneh, setiap beberapa menit, makhluk itu tampak... *mengeluarkan* sesuatu dari bagian belakangnya dengan bunyi 'plop' lembut. Bukan telur. Bukan kotoran. Tapi kaleng mini Gazpacho Fizz. Lengkap dengan logo.
+
+"Astaga naga," bisik Profesor Bumble. "Ini... tidak ada di buku teks." Makhluk itu, yang kemudian secara tidak resmi dinamai Dodo-Fizz, memiringkan kepalanya dan mengeluarkan bunyi serak yang terdengar mencurigakan seperti suara kaleng dibuka.
+
+Kabar tentang 'keajaiban' ini (atau 'bencana ilmiah', tergantung sudut pandang) sampai ke telinga Tuan Herman, yang segera melihat potensi keuntungan tak terbatas. "Maskot! Kita butuh maskot!" serunya, membayangkan parade Dodo-Fizz mini di seluruh negeri. Ia segera menuju laboratorium Profesor Bumble dengan jaring kupu-kupu ukuran industri.
+
+Pada saat yang sama, Budi Santoso berhasil menyelinap masuk ke laboratorium (keamanannya setara dengan pintu taman yang dibiarkan terbuka). Ia menemukan Profesor Bumble sedang panik karena Dodo-Fizz telah kabur, meninggalkan jejak kaleng mini di belakangnya. "Dia kabur! Makhluk malang itu kabur!" ratap Profesor. "Dan Tuan Herman mengejarnya!"
+
+Maka dimulailah pengejaran paling absurd dalam sejarah kota kecil itu. Budi dan Profesor (yang bersikeras membawa tabung reaksi kosong 'untuk berjaga-jaga') mengejar Dodo-Fizz, sementara Tuan Herman dan dua anak buahnya (yang tampak lebih cocok menjadi penjaga pintu klub malam daripada pemburu makhluk kloning) juga ikut dalam perburuan. Dodo-Fizz, yang ternyata cukup lincah untuk makhluk yang memproduksi logam ringan dari sistem pencernaannya, memimpin mereka dalam tur dadakan melewati pasar sayur, perpustakaan kota (di mana ia sempat meninggalkan beberapa kaleng mini di bagian fiksi ilmiah), dan akhirnya menuju... pabrik Gazpacho Fizz.
+
+## Rahasia Rasa dan Resolusi Berbusa
+
+Di dalam pabrik yang bising dan berbau manis artifisial, mereka menemukan Dodo-Fizz berdiri terpaku di depan tangki pencampuran utama, mengeluarkan bunyi seraknya yang aneh seolah mencoba berkomunikasi dengan mesin. Profesor Bumble, dalam kilatan inspirasi yang jarang terjadi, teringat sesuatu. Ia merogoh sakunya dan mengeluarkan kaleng Gazpacho Fizz bekas yang ia gunakan sebagai tempat menyimpan catatan darurat (kebiasaan aneh yang ternyata berguna). Di sana, tertulis dengan spidol permanen: "Kontaminasi Gazpacho Fizz dlm inkubator. Efek samping tak terduga? Perubahan metabolisme? Mungkin mempengaruhi senyawa volatil?"
+
+Saat itulah kebenaran menghantamnya seperti kaleng soda yang jatuh dari rak tinggi. Bukan Dodo-Fizz yang aneh. Tapi *minuman* itu! Popularitas Gazpacho Fizz yang meroket belakangan ini bukan karena pemasaran Tuan Herman yang meragukan, tapi karena Dodo-Fizz! Entah bagaimana, DNA Dodo yang termodifikasi dan tercampur formula soda itu, ketika makhluk itu berada di dekat tangki pencampuran, secara halus *mengubah* komposisi kimia minuman itu, menghilangkan rasa kaus kaki basah dan menggantinya dengan sesuatu yang... enak. Dodo-Fizz adalah katalis rahasia kesuksesan Gazpacho Fizz.
+
+"Tuan Herman! Jangan tangkap dia!" teriak Profesor, tepat saat Tuan Herman hampir menjaring Dodo-Fizz. "Jika Anda memindahkannya, minuman Anda akan kembali terasa seperti... yah, seperti biasanya!"
+
+Tuan Herman berhenti, bingung. "Apa maksudmu?"
+
+Sebelum Profesor bisa menjelaskan teori biokimia-karbonasinya yang rumit, Dodo-Fizz, mungkin karena stres atau sekadar ingin tahu, mematuk tombol merah besar di panel kontrol. Alarm meraung. Pipa-pipa bergetar. Dan kemudian, semburan Gazpacho Fizz (versi lama yang rasanya tidak enak) menyembur dari tangki, membasahi semua orang dan segalanya dalam cairan lengket berwarna ambigu.
+
+Dalam kekacauan itu, Dodo-Fizz berhasil menyelinap pergi. Tuan Herman meratap melihat potensi keuntungannya hanyut dalam banjir soda berkualitas rendah. Budi Santoso berhasil mengambil beberapa foto buram dengan ponselnya, berharap ini cukup untuk berita utama (spoiler: tidak).
+
+Profesor Bumble, basah kuyup tapi merasa sedikit lega, melihat Dodo-Fizz menghilang ke arah taman kota. "Mungkin di sana dia bisa menemukan kedamaian," gumamnya. "Dan semoga tidak ada mesin penjual otomatis."
+
+Gazpacho Fizz kembali menjadi minuman yang hanya dibeli oleh orang yang kalah taruhan. Budi Santoso kembali menulis tentang kucing hilang. Dan Profesor Alistair Bumble? Ia sudah memulai proyek berikutnya: mencoba mengkloning roti panggang yang tingkat kerenyahannya sempurna secara konsisten. Karena, seperti yang sering ia katakan, sains sejati tidak pernah berhenti bertanya "bagaimana jika?", terutama jika pertanyaan itu melibatkan karbohidrat.
+
+---
+**Illustration:** "A frantic, slightly chubby scientist in a Gazpacho Fizz branded lab coat chasing a bewildered Dodo-like creature that is awkwardly pooping out miniature soda cans, running through a chaotic bottling factory floor flooded with suspiciously colored soda, while a greedy-looking businessman in a soaked suit tries to catch the creature with an oversized butterfly net. The scene is brightly lit, messy, and utterly absurd."

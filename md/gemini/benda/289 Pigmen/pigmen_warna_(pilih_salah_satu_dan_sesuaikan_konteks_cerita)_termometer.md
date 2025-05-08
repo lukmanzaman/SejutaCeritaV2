@@ -1,0 +1,54 @@
+# Suhu Biru Pejabat Pemerintah
+
+## Permulaan dari Sebuah Kepanikan Berwarna Nila
+
+Barnaby Button bukan tipe orang yang Anda perhatikan. Jika dia berdiri di depan dinding berwarna krem pucat yang populer di kalangan arsitek pemerintah dengan imajinasi terbatas, kemungkinan besar Anda akan melewatkannya sama sekali, mungkin hanya menyadari sedikit gangguan visual seperti noda kopi samar yang entah bagaimana berhasil mempertahankan bentuk abstraknya selama bertahun-tahun. Pekerjaannya di Kementerian Suhu Kromatik Presisi (KSKP) sama tidak menonjolnya: memastikan bahwa pigmen warna yang digunakan dalam formulir-formulir resmi berada pada suhu optimal saat diaplikasikan. Ini adalah pekerjaan yang, bagi sebagian besar umat manusia, terdengar seperti lelucon yang dibuat oleh birokrat yang bosan. Namun, bagi KSKP, ini adalah pilar peradaban.
+
+Dan jantung dari pilar itu, setidaknya untuk minggu ini, adalah Ultramarine Batch 7G. Bukan sembarang biru ultramarine, oh tidak. Ini adalah *Batch 7G*, warna biru yang secara ilmiah diformulasikan untuk membangkitkan rasa hormat yang tenang namun tegas, warna yang sempurna untuk formulir Permohonan Perpanjangan Izin Tinggal Sementara Hewan Peliharaan Eksotis (Formulir PPITSHPE-B/12-U7G). Warna ini, menurut memo internal setebal 400 halaman, hanya mencapai potensi penuhnya pada suhu 22.78 derajat Celsius, plus minus nol koma nol nol satu derajat. Penyimpangan sedikit saja bisa mengakibatkan warna biru yang sedikit terlalu ceria (risiko dianggap tidak serius) atau sedikit terlalu muram (risiko memicu depresi ringan pada pemohon).
+
+Untuk memastikan akurasi suhu yang menggelikan ini, KSKP mengandalkan alat andalannya: Termometer Kromo HiperPresisi XT-7. Benda ini bukan termometer ketiak biasa. XT-7 adalah keajaiban rekayasa Jerman yang berlebihan, terbuat dari paduan logam langka yang namanya terdengar seperti penyakit tenggorokan, dan mampu mengukur suhu udara dengan presisi yang membuat fisikawan kuantum merasa rendah diri. Dan hari ini, XT-7 adalah tanggung jawab Barnaby. Tugasnya: melakukan kalibrasi ulang bulanan, sebuah prosedur yang melibatkan pembandingan XT-7 dengan Termometer Referensi Utama (yang disimpan di bunker bawah tanah yang suhunya dijaga oleh sistem pendingin bertenaga hamster).
+
+## Sebuah Insiden yang Melibatkan Gravitasi dan Kurangnya Pengawasan
+
+Proses kalibrasi ulang biasanya membosankan. Barnaby akan membawa XT-7 ke Ruang Kalibrasi (sebuah ruangan kecil tanpa jendela yang berbau seperti debu dan keputusasaan), memasangnya di dudukan khusus, menekan beberapa tombol, menunggu lampu hijau berkedip tiga kali dengan interval 1.2 detik, lalu membawanya kembali. Namun, hari ini berbeda. Hari ini, Barnaby sedang mencoba memecahkan rekor pribadinya dalam juggling tiga penjepit kertas sambil berjalan. Ini adalah bakat tersembunyi yang tidak terlalu berguna, kecuali untuk mengesankan kucing tetangga yang tampak selalu skeptis.
+
+Saat dia mendekati mejanya, masih asyik dengan atraksi sirkus miniaturnya, salah satu penjepit kertas meleset. Dalam upaya refleks untuk menangkapnya, Barnaby menyenggol XT-7 yang tergeletak manis di tepi meja, dekat jendela yang—sangat tidak seperti biasanya—terbuka. Ada momen hening yang mengerikan, jenis keheningan yang biasanya mendahului berita buruk atau tagihan pajak tak terduga. Kemudian, diikuti oleh suara *gedebuk* kecil yang sangat tidak proporsional dengan potensi bencana yang baru saja terjadi. XT-7 telah menghilang dari pandangan. Lenyap. Amblas. Mungkin sedang dalam perjalanan menuju pertemuan tak terjadwal dengan trotoar tiga lantai di bawah.
+
+Kepala Barnaby terasa ringan. Jantungnya berdebar seperti genderang suku yang baru saja menemukan kafein. Dia menjulurkan kepalanya keluar jendela, matanya memindai trotoar dengan panik. Tidak ada pecahan logam berkilauan. Tidak ada kerumunan orang yang menunjuk-nunjuk. Hanya seorang pria tua yang sedang mengajak jalan anjing pudelnya yang tampak bosan. XT-7, permata teknologi KSKP, telah hilang ditelan udara tipis—atau lebih tepatnya, udara tebal berpolusi khas perkotaan.
+
+## Eskalasi Absurditas Birokrasi
+
+Kehilangan Termometer Kromo HiperPresisi XT-7 di KSKP setara dengan kehilangan Kode Nuklir di tempat lain. Sirene tidak meraung-raung (itu akan dianggap terlalu dramatis dan tidak efisien), tetapi gelombang kepanikan bisu menyebar melalui koridor berwarna krem pucat dengan kecepatan memo antar-departemen. Mr. Reginald Piffle, kepala departemen Barnaby—seorang pria yang senyumnya tampak seperti upaya menyakitkan untuk meregangkan otot wajah yang sudah lama tidak digunakan—memanggil Barnaby ke kantornya. Kantor Mr. Piffle adalah studi dalam nuansa abu-abu; bahkan udara di dalamnya tampak memiliki semburat kelabu.
+
+"Button," kata Mr. Piffle, suaranya datar seperti dataran garam. "Ada laporan... ketidaksesuaian... mengenai keberadaan aset departemen XT-7. Bisakah Anda memberikan pencerahan?"
+
+Barnaby, yang tenggorokannya terasa sekering gurun Gobi, hanya bisa tergagap. "Saya... eh... sepertinya ada sedikit... anomali gravitasi lokal... dekat jendela, Pak."
+
+Mr. Piffle mengangkat alis—sebuah gerakan minimalis yang entah bagaimana menyampaikan kekecewaan mendalam dan ancaman pemecatan tersirat. "Anomali gravitasi," ulangnya, seolah mencicipi kata-kata itu dan mendapatinya tidak enak. "Button, termometer itu krusial untuk menjaga integritas warna Formulir PPITSHPE-B/12-U7G. Tanpanya... tanpanya..." Dia berhenti, tampak ngeri membayangkan konsekuensinya. "Tanpanya, birunya mungkin akan menjadi... *sedikit pirus*." Dia mengucapkan kata "pirus" seolah itu adalah kata paling kotor dalam bahasa manusia.
+
+Penyelidikan internal segera diluncurkan. Kecurigaan pertama jatuh pada Brenda Bluebottle dari bagian Akuntansi. Brenda memiliki obsesi yang agak mengganggu terhadap segala sesuatu yang berwarna biru. Meja kerjanya adalah lautan biru—stapler biru, tempat pena biru, bahkan mouse komputernya berwarna biru cerulean yang mencolok. Rumor mengatakan dia pernah mencoba mengecat kucingnya dengan pewarna makanan biru (kucing itu, untungnya, berhasil melarikan diri). Brenda diinterogasi selama tiga jam, tetapi satu-satunya informasi yang didapat adalah daftar lengkap lima puluh tujuh nama berbeda untuk nuansa biru yang dia ketahui. Dia jelas aneh, tetapi kemungkinan besar tidak bersalah atas pencurian termometer. Itu adalah umpan palsu klasik KSKP.
+
+Sementara itu, kekacauan mulai merayap. Tanpa kalibrasi XT-7, mesin pencetak formulir mulai menggunakan suhu default pabrik (23.1 derajat Celsius yang mengerikan). Batch pertama Formulir PPITSHPE-B/12-U7G yang dicetak keluar dengan warna biru yang, menurut ahli kolorimetri departemen, "terlalu optimistis". Kepanikan merebak di Departemen Imigrasi Hewan Eksotis. Seekor kapibara dari Venezuela dilaporkan menolak menandatangani formulirnya, mungkin merasakan ketidakharmonisan kromatik.
+
+## Penemuan yang Tidak Mungkin dan Burung Dara Birokratis
+
+Barnaby berada di ambang keputusasaan. Karirnya, yang sudah tidak cemerlang, kini tampak seperti akan berakhir di bagian pengarsipan dokumen usang di ruang bawah tanah (tempat di mana, konon, beberapa pegawai pernah hilang dan baru ditemukan bertahun-tahun kemudian, menyatu dengan tumpukan kertas). Dia duduk di mejanya, tanpa sadar kembali memainkan penjepit kertas—kali ini hanya satu, dengan gerakan lambat dan sedih.
+
+Tiba-tiba, sebuah ingatan melintas. Saat dia menyenggol termometer itu, saat penjepit kertasnya terbang... kemana arah terbangnya? Ke luar jendela. Dan apa yang ada di luar jendela, tepat di bawahnya? Sebuah langkan sempit yang sering dijadikan tempat nongkrong favorit seekor burung dara kota yang tampak sangat gemuk dan puas diri. Burung dara itu terkenal di kalangan pegawai KSKP karena kebiasaannya membangun sarang menggunakan material kantor yang hilang secara misterius—klip kertas, karet gelang, bahkan sesekali tutup pulpen.
+
+Sebuah ide gila—satu-satunya jenis ide yang tampaknya berhasil di dunia ini—terbentuk di benak Barnaby. Dengan tekad nekat seorang pria yang tidak punya pilihan lain, dia memanjat keluar jendela (sebuah tindakan yang melanggar setidaknya tujuh belas peraturan keselamatan KSKP). Dia merayap di sepanjang langkan sempit, jantungnya berdebar lebih kencang daripada saat dia kehilangan termometer itu.
+
+Dan di sana, terselip nyaman di antara ranting-ranting kering, sobekan kertas formulir lama, dan koleksi klip kertas yang mengesankan, tergeletaklah Termometer Kromo HiperPresisi XT-7. Sedikit berdebu, mungkin sedikit ternoda oleh... yah, lebih baik tidak dipikirkan... tapi utuh. Burung dara itu, yang rupanya memiliki selera mahal dalam bahan bangunan, sedang duduk di atasnya seolah-olah itu adalah telur emas.
+
+Barnaby dengan hati-hati mengambil termometer itu, mengabaikan tatapan tajam dari si burung dara (yang jelas-jelas merasa hak propertinya dilanggar). Dia merayap kembali ke dalam, sedikit gemetar, memegang XT-7 seolah itu adalah bayi kerajaan.
+
+## Akhir yang Datar dan Pelajaran yang Tidak Dipelajari
+
+Kembalinya XT-7 disambut dengan kelegaan yang tenang dan sangat birokratis. Mr. Piffle hanya memberikan anggukan singkat. "Bagus, Button. Pastikan ini tidak terjadi lagi. Ada memo setebal 80 halaman tentang prosedur penanganan aset sensitif di dekat jendela. Saya harap Anda membacanya kali ini."
+
+Formulir PPITSHPE-B/12-U7G kembali dicetak dengan warna Ultramarine Batch 7G yang sempurna pada suhu 22.78 derajat Celsius. Kapibara dari Venezuela akhirnya setuju menandatangani formulirnya (meskipun lebih mungkin karena dibujuk dengan sepotong semangka). Brenda Bluebottle kembali ke dunianya yang serba biru, sedikit kecewa karena tidak lagi menjadi pusat perhatian.
+
+Barnaby Button kembali ke mejanya, ke dunianya yang berwarna krem pucat. Dia selamat, meskipun sedikit trauma oleh pengalaman dekat-mati-karirnya dan pertemuan dengan burung dara kapitalis. Dia menyimpan penjepit kertasnya di laci. Untuk saat ini. Kehidupan di KSKP kembali normal, atau senormal mungkin di tempat yang menganggap suhu warna biru sebagai masalah keamanan nasional. Tidak ada yang benar-benar belajar sesuatu yang berharga, kecuali mungkin bahwa burung dara memiliki apresiasi yang mengejutkan terhadap rekayasa presisi Jerman. Dan bahwa di alam semesta yang absurd ini, terkadang solusi paling gila adalah satu-satunya yang masuk akal.
+
+---
+**Illustration:** "A comically panicked office worker, Barnaby Button, precariously balanced on a narrow window ledge outside a drab government building, attempting to retrieve a ridiculously complex-looking thermometer from a pigeon's nest made of office supplies. The pigeon looks indignant."

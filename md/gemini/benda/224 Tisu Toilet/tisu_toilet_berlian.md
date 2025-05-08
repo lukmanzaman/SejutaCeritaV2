@@ -1,0 +1,80 @@
+# Gulungan Kemewahan di Kota Kertas Basah
+
+Di Kota Kertas Basah, sebuah metropolis yang ironisnya lebih terkenal karena industri kertasnya yang kering kerontang daripada kelembapannya, hidup berjalan dengan ritme yang ganjil. Di sini, status sosial tidak diukur dari kilau mobil atau luas mansion, melainkan dari ketebalan dan kelembutan tisu yang digunakan di kamar kecil. Sebuah obsesi kolektif yang entah bagaimana menjadi norma, membuat percakapan di warung kopi seringkali berputar pada jumlah lapisan tisu terbaru atau edisi terbatas dengan aroma bunga kamboja gunung. Di tengah kegilaan halus inilah, sebuah gulungan tisu toilet ditakdirkan untuk mengubah segalanya, dengan cara yang paling tidak masuk akal.
+
+## ## Penemuan yang Terlalu Mengilap
+
+Dr. Esmeralda Sutra adalah seorang ilmuwan yang brilian dalam arti yang sangat spesifik: dia brilian dalam menciptakan hal-hal yang tidak dibutuhkan siapa pun, namun dengan cara yang sangat inovatif. Laboratoriumnya, yang terletak di lantai atas sebuah pabrik tahu yang sudah tidak beroperasi, dipenuhi dengan tabung reaksi yang mengeluarkan asap berwarna pastel dan mesin-mesin yang berbunyi seperti kucing mendengkur sedang bermimpi dikejar anjing polka dot. Proyek terbarunya adalah ambisi mulia untuk menciptakan tisu toilet yang benar-benar anti-sobek, sebuah solusi untuk masalah yang mungkin hanya dialami oleh orang-orang dengan kekuatan jari super atau koordinasi yang sangat buruk.
+
+Suatu Selasa pagi yang cerah, saat mencoba menyatukan serat selulosa dengan debu meteorit yang dipesannya secara online dari situs lelang antargalaksi abal-abal (deskripsinya menjanjikan "kilau kosmik"), terjadi kecelakaan kecil. Reaktor mini miliknya, yang ditenagai oleh baterai hamster yang dimodifikasi secara genetik agar bisa berlari dengan kecepatan cahaya (hanya pada hari Rabu), sedikit kelebihan beban. Hasilnya bukan ledakan dahsyat, melainkan semburan halus partikel berkilauan yang menyelimuti prototipe tisu toilet terbarunya.
+
+"Ah, sial," gumam Dr. Esmeralda, lebih kesal karena harus membersihkan daripada potensi bahaya ilmiah. "Paling tidak ini terlihat... meriah." Ia mengamati gulungan tisu itu. Di bawah cahaya lampu neon laboratoriumnya yang berkedip-kedip, permukaan tisu itu tampak berkilauan halus, seperti salju pertama di bawah sinar bulan purnama, jika salju itu terbuat dari serpihan kaca super kecil. Merasa eksperimennya gagal total dalam menciptakan tisu anti-sobek, namun berhasil menciptakan tisu paling disko di dunia, ia melabelinya "Prototipe Gagal 7B - Terlalu Berkilau", lalu menyimpannya di sudut, di sebelah tumpukan roti bakar yang diawetkan untuk studi tentang pertumbuhan jamur artistik. Dia benar-benar lupa akan efek samping lain yang disebutkan dalam deskripsi debu meteorit itu: "Mungkin menyebabkan permukaan menjadi sangat licin. Jangan digunakan dekat tangga atau ikan mas."
+
+Beberapa minggu kemudian, karena kehabisan tisu biasa dan terlalu malas untuk turun ke toko, Dr. Esmeralda dengan enggan mengambil Prototipe Gagal 7B. Dia menggunakan selembar untuk membersihkan tumpahan kopi di mejanya. Anehnya, noda itu hilang seketika, dan permukaan meja menjadi berkilau seperti baru dipoles. "Hmm, daya bersihnya lumayan juga," pikirnya, sebelum kembali sibuk mencoba mengajarkan bahasa isyarat pada tanaman kaktusnya. Dia memutuskan untuk membuang sisa gulungan itu, tapi karena tempat sampahnya penuh dengan baterai hamster yang kelelahan, dia hanya meletakkannya di luar pintu laboratorium, berharap petugas kebersihan akan mengambilnya.
+
+## ## Obsesi Sang Kolektor Pensiunan
+
+Pak Agus Halimun adalah kebalikan dari Dr. Esmeralda. Hidupnya teratur, tertata rapi, dan didedikasikan untuk satu gairah besar: mengoleksi tisu toilet langka. Pensiunan akuntan ini memiliki sebuah ruangan khusus di rumahnya yang dindingnya dilapisi rak-rak berisi gulungan tisu dari seluruh dunia dan berbagai zaman. Ada tisu dari era Dinasti Ming (konon digunakan oleh kaisar saat sembelit), tisu edisi terbatas Olimpiade Musim Dingin Antartika 1978 (dengan gambar penguin bermain ski), dan bahkan selembar tisu yang diklaim pernah menyentuh tangan penyanyi pop legendaris, Elvis Presley (klaim yang sangat diragukan, tapi Pak Agus tetap bangga).
+
+Setiap pagi, Pak Agus melakukan ritualnya: berjalan-jalan di sekitar Kota Kertas Basah, matanya yang terlatih seperti elang mencari potensi tambahan baru untuk koleksinya. Bukan di toko mewah, tapi di tempat-tempat tak terduga – tempat sampah daur ulang, gudang tua, atau lorong-lorong belakang pabrik. Hari itu, takdir membawanya ke dekat pabrik tahu tua tempat laboratorium Dr. Esmeralda berada. Di sanalah matanya menangkap kilauan aneh dari sebuah gulungan tisu yang tergeletak begitu saja di dekat pintu.
+
+Dengan jantung berdebar (sensasi yang biasanya hanya ia rasakan saat memeriksa laporan audit yang rumit), Pak Agus mendekat. Dia mengambil gulungan itu dengan hati-hati, seolah memegang artefak kuno. Di bawah sinar matahari pagi, kilaunya tampak lebih nyata. Permukaannya halus, namun ada tekstur granular yang aneh. Dan kilaunya... itu bukan sekadar glitter murahan. Itu adalah kilau yang dalam, dingin, dan... mahal.
+
+"Ini... ini bukan tisu biasa," bisik Pak Agus pada dirinya sendiri. Matanya membelalak. Dia mengeluarkan kaca pembesar khusus dari sakunya (biasa digunakan untuk memeriksa serat mikro pada tisu antik). Setelah pemeriksaan saksama selama sepuluh menit, diiringi gumaman teknis tentang kepadatan serat dan indeks refraksi, kesimpulan itu menghantamnya seperti gulungan tisu raksasa: partikel berkilauan itu adalah berlian. Debu berlian mikroskopis, tertanam dalam struktur serat tisu.
+
+Sebuah tisu toilet. Dengan berlian.
+
+Otak akuntannya langsung bekerja. Perhitungan cepat melintas di benaknya: biaya produksi (pasti rendah, karena terbuang), potensi nilai jual (astronomis!), kelangkaan (sangat tinggi, sepertinya), dan implikasi pasar (revolusioner!). Ini bukan sekadar tambahan koleksi; ini adalah penemuan abad ini di dunia per-tisuan! "Tisu Intan Abadi!" serunya dalam hati, sebuah nama yang terdengar jauh lebih megah daripada "Prototipe Gagal 7B - Terlalu Berkilau".
+
+Tanpa pikir panjang, Pak Agus menyelipkan gulungan berharga itu ke dalam tasnya, menoleh ke kiri dan kanan seperti agen rahasia yang baru saja mencuri formula minuman soda paling rahasia di dunia, lalu bergegas pulang. Misinya jelas: menemukan sumber tisu ini dan mengamankan sebanyak mungkin. Dunia mungkin belum siap, tapi koleksinya akan menjadi yang paling berkilau sepanjang masa.
+
+## ## Demam Berlian di Kamar Mandi
+
+Berita tentang "Tisu Intan Abadi" menyebar bukan melalui media massa atau pengumuman resmi, melainkan melalui jaringan bisik-bisik para kolektor tisu fanatik dan gosip ibu-ibu kompleks yang memiliki indra keenam untuk barang diskon dan keanehan. Pak Agus, dalam upayanya mencari sumber tisu itu, tanpa sengaja membocorkan sedikit informasi kepada sesama kolektor saat sesi tukar menukar tisu langka (dia menukar tiga lembar tisu aroma durian edisi terbatas untuk informasi tentang pabrik kertas lokal yang aneh).
+
+Informasi itu, meski samar ("Ada tisu baru... berkilau... mungkin dari pabrik tahu tua... sangat berharga"), cukup untuk memicu kegilaan skala kecil. Orang-orang mulai berbondong-bondong ke sekitar pabrik tahu tua, mengais-ngais tempat sampah, bertanya pada tukang tahu yang kebingungan (yang hanya bisa menawarkan tahu isi atau tahu bacem), dan bahkan mencoba menyelinap masuk ke laboratorium Dr. Esmeralda (yang digagalkan oleh sistem keamanan buatannya: semprotan air beraroma lavender yang sangat kuat dan seekor hamster penjaga yang galak).
+
+Di tengah kekacauan inilah muncul Mbak Siti Kilau. Seorang pedagang pasar gelap dengan spesialisasi barang-barang aneh yang entah bagaimana laku keras – mulai dari sisir kutu berukir nama selebriti hingga air mineral dari mata air yang konon dijaga oleh jin penunggu pohon beringin. Mbak Siti memiliki hidung yang tajam untuk peluang bisnis absurd. Mendengar desas-desus tentang tisu berkilau, instingnya langsung berteriak: "Cuan!"
+
+Dengan jaringan informannya yang luas (terdiri dari tukang ojek yang suka menguping, penjual lotere keliling, dan seekor kucing yang sangat pandai membaca situasi), Mbak Siti berhasil melacak sumber sebenarnya: Dr. Esmeralda Sutra. Dia mendekati sang ilmuwan dengan penawaran yang sulit ditolak: pendanaan tak terbatas untuk eksperimen "gila" berikutnya, dengan syarat Dr. Esmeralda memproduksi lebih banyak Tisu Intan Abadi secara eksklusif untuknya.
+
+Dr. Esmeralda, yang saat itu sedang membutuhkan dana untuk proyek barunya (menciptakan selai kacang yang bisa menyanyikan lagu dangdut), setuju tanpa banyak bertanya. Dia hanya mengangkat bahu, berpikir, "Aneh sekali orang-orang ini menyukai tisu gagal saya. Tapi, ya sudahlah, riset butuh dana." Dia kembali ke laboratoriumnya, sedikit memodifikasi reaktor hamster, dan mulai memproduksi Tisu Intan Abadi dalam jumlah terbatas, menggunakan sisa debu meteorit yang dimilikinya.
+
+Pak Agus, sementara itu, frustrasi karena tidak bisa menemukan sumbernya. Dia hanya berhasil mengumpulkan beberapa lembar lagi dari tempat sampah sebelum area itu menjadi terlalu ramai. Obsesinya semakin menjadi-jadi. Dia mulai melewatkan jadwal minum teh sorenya dan bahkan lupa menyiram koleksi kaktus mininya.
+
+Pasokan terbatas dari Dr. Esmeralda yang disalurkan melalui Mbak Siti dengan cepat menjadi komoditas paling dicari di Kota Kertas Basah. Harganya melambung tinggi di pasar gelap. Orang tidak lagi membelinya untuk digunakan sebagaimana mestinya (karena, terus terang, teksturnya agak kasar dan terlalu berkilau untuk fungsi utamanya), melainkan sebagai simbol status baru.
+
+## ## Kegunaan Absurd dan Konsekuensi Licin
+
+Kegilaan Tisu Intan Abadi mencapai puncaknya. Orang-orang mulai menggunakannya dengan cara-cara yang semakin aneh:
+*   Seorang sosialita menggunakannya sebagai serbet makan malam di pesta mewahnya, membuat para tamu terkesan sekaligus sedikit khawatir akan tertelan berlian mikro.
+*   Seniman jalanan mulai membuat origami berkilauan dari tisu tersebut, menciptakan angsa dan katak yang memantulkan cahaya dengan indah namun sangat rapuh.
+*   Beberapa remaja mencoba menempelkannya pada casing ponsel mereka, menciptakan tren "ponsel bling-bling higienis".
+*   Bahkan ada yang mencoba membingkainya sebagai karya seni, dipajang di ruang tamu di sebelah lukisan pemandangan sawah.
+
+Pak Agus, meski gagal memonopoli pasokan, berhasil mendapatkan beberapa gulungan lagi melalui transaksi pasar gelap yang rumit (melibatkan barter dengan koleksi perangko langka bergambar tapir albino miliknya). Dia menyimpannya di brankas khusus, di sebelah gulungan tisu Firaun (juga diragukan keasliannya).
+
+Namun, di tengah euforia kilau berlian ini, tidak ada yang memperhatikan efek samping yang tertera dalam deskripsi debu meteorit yang terlupakan itu: "Mungkin menyebabkan permukaan menjadi sangat licin."
+
+Masalah dimulai dari hal-hal kecil. Orang-orang yang menggunakan tisu itu untuk membersihkan kacamata melaporkan bahwa kacamata mereka menjadi begitu licin hingga terus melorot dari hidung. Mereka yang membersihkan meja melaporkan piring dan cangkir sering tergelincir tanpa sebab. Tapi ini dianggap sebagai keanehan kecil, harga yang harus dibayar untuk kemewahan.
+
+Bencana sesungguhnya terjadi saat musim hujan tiba di Kota Kertas Basah. Air hujan membasahi sampah-sampah di jalanan, termasuk sobekan-sobekan Tisu Intan Abadi yang dibuang sembarangan oleh para konsumen baru yang kaya tapi kurang bertanggung jawab. Debu berlian mikroskopis itu larut dalam air hujan, terbawa ke selokan, dan akhirnya melapisi jalanan kota dengan lapisan tipis yang nyaris tak terlihat namun sangat, sangat licin.
+
+Pagi setelah hujan deras pertama, Kota Kertas Basah berubah menjadi arena skating raksasa yang kacau balau. Pejalan kaki tergelincir dan jatuh dengan gaya slapstick yang dramatis. Sepeda motor meliuk-liuk tak terkendali seperti penari balet mabuk. Mobil-mobil meluncur pelan dan menabrak tiang lampu atau pot bunga dengan bunyi "duk" yang lembut namun memalukan. Bahkan gerobak tukang bakso pun meluncur sendiri menuruni tanjakan kecil, mengejutkan penjualnya yang sedang asyik menghitung mangkok.
+
+Kekacauan mencapai puncaknya di alun-alun kota, tempat patung pendiri kota (seorang pedagang kertas yang legendaris bernama Pak Kertajaya Gulung) berdiri megah. Karena air hujan yang terkumpul di sekitar patung juga terkontaminasi debu berlian, area itu menjadi sangat licin. Terjadi insiden di mana sekelompok turis yang sedang berfoto bersama tergelincir serempak, menciptakan efek domino manusia yang berakhir dengan mereka semua menumpuk di kaki patung Pak Kertajaya, yang wajah batunya tampak menyeringai geli (atau mungkin itu hanya ilusi optik).
+
+## ## Redupnya Kilau dan Penemuan Baru
+
+"Insiden Pelicin Massal", begitu media lokal menyebutnya, menjadi titik balik. Orang-orang akhirnya menyadari bahwa Tisu Intan Abadi, seindah dan semewah apa pun kelihatannya, membawa konsekuensi yang merepotkan dan agak memalukan. Permintaan pasar gelap anjlok seketika. Mbak Siti Kilau, mencium perubahan angin (dan mencium bau tuntutan hukum), dengan cepat menghilang dari peredaran, membawa serta sisa stok tisu dan keuntungan yang didapatnya, mungkin menuju petualangan bisnis absurd berikutnya di kota lain.
+
+Pak Agus Halimun kini duduk di ruang koleksinya, menatap brankas berisi gulungan-gulungan Tisu Intan Abadi yang kini tak berharga. Obsesinya telah merenggut tabungan pensiunnya dan membuatnya menjadi bahan tertawaan di klub kolektor tisu (yang kini lebih tertarik membahas tisu bambu organik ramah lingkungan). Dia menghela napas panjang, mengambil segulung Tisu Intan Abadi, dan mulai menggunakannya untuk memoles koleksi sendok peraknya. Setidaknya, benda itu masih berguna untuk sesuatu, pikirnya getir.
+
+Dr. Esmeralda Sutra, sama sekali tidak terpengaruh oleh naik turunnya pasar tisu berlian, sudah beralih ke proyek berikutnya. Ketika beberapa pejabat kota yang kesal (dan masih sedikit memar akibat tergelincir) mendatanginya untuk meminta pertanggungjawaban, mereka menemukannya sedang sibuk di laboratoriumnya.
+
+"Ah, Tisu Intan itu?" katanya dengan santai sambil mengaduk cairan hijau berpendar di gelas kimia. "Sudah tidak menarik. Saya sekarang sedang menyempurnakan penemuan baru: kaus kaki yang bisa mendeteksi kebohongan. Agak gatal di awal, tapi sangat akurat saat rapat dewan direksi." Para pejabat itu saling pandang, menghela napas, dan memutuskan bahwa mencoba memahami logika Dr. Esmeralda adalah usaha yang sia-sia. Mereka hanya memintanya untuk tidak membuang prototipe kaus kaki itu sembarangan.
+
+Kota Kertas Basah perlahan kembali normal, meskipun jalanannya masih sedikit lebih licin dari biasanya saat hujan. Obsesi terhadap tisu mewah sedikit mereda, digantikan oleh tren baru yang lebih praktis: payung anti angin puting beliung (sebuah produk lokal yang juga agak meragukan efektivitasnya). Kisah Tisu Intan Abadi menjadi legenda urban, sebuah cerita peringatan tentang bahaya kemewahan yang berlebihan dan pentingnya membaca label peringatan pada debu meteorit dari situs lelang antargalaksi abal-abal. Dan di suatu tempat, seekor hamster yang dimodifikasi secara genetik akhirnya bisa beristirahat, bermimpi tentang roda lari yang tidak berputar secepat cahaya.
+
+---
+**Illustration:** "A chaotic city square in Kota Kertas Basah after the rain. People are slipping and falling comically on the slick pavement coated with invisible diamond dust from toilet paper. A street vendor's meatball cart slides uncontrollably downhill. In the center, a group of tourists has created a human pile-up at the base of a statue of a man holding a giant toilet paper roll. The statue seems to have a slightly amused expression. Dr. Esmeralda Sutra is visible in the background, obliviously examining a glowing green sock."

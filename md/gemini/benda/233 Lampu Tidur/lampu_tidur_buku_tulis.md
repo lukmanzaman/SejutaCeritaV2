@@ -1,0 +1,44 @@
+# Cahaya Literasi Tengah Malam
+
+## Warisan yang Sedikit Merepotkan
+
+Budi Purnomo adalah tipe pria yang jadwal hariannya bisa diprediksi oleh pergerakan debu di ambang jendelanya. Hidupnya adalah simfoni keteraturan yang tenang, nyaris membosankan hingga ke tingkat molekuler. Sampai suatu hari, sebuah paket tiba dari pengacara almarhum Paman Gondo, seorang pria yang hanya pernah Budi temui sekali saat usianya tujuh tahun dan lebih mengingat kumis paman yang menyerupai dua ulat bulu yang sedang berkelahi daripada wajahnya sendiri.
+
+Isi paket itu, alih-alih properti menguntungkan atau setumpuk obligasi negara, adalah sebuah lampu tidur dan sebuah buku tulis. Lampu tidur itu berbentuk jamur payung berwarna ungu lembayung yang tampak malu-malu, bertengger di atas dasar kayu berukir pola yang rumit dan agak mencurigakan. Buku tulisnya, terikat kulit asli yang berbau seperti perpustakaan tua dan kekecewaan samar, berisi halaman-halaman yang begitu kosong sehingga kehampaan itu sendiri terasa seperti sebuah pernyataan. Benar-benar kosong. Tidak ada garis, tidak ada titik, bahkan tidak ada serat kertas yang berani menonjol.
+
+Budi, sebagai makhluk keteraturan, segera mencoba mengintegrasikan kedua benda itu ke dalam rutinitas malamnya. Lampu tidur diletakkan di nakas, buku tulis di sebelahnya, siap menangkap pemikiran larut malam yang mungkin muncul (meskipun biasanya pemikiran larut malam Budi hanya berkisar pada apakah dia sudah mematikan keran air dengan benar). Masalah dimulai ketika dia mencoba menyalakan lampu. Tidak ada tombol. Tidak ada saklar. Dia mencolokkannya, mencabutnya, menggoyangkannya sedikit (tindakan yang dianggapnya sangat impulsif), tetapi jamur ungu itu tetap gelap gulita, menolak memberikan foton sedikit pun.
+
+Frustrasi kedua datang dari buku tulis. Mencoba mencatat kegagalan lampu, Budi mengambil pulpen favoritnya. Namun, saat ujung pulpen mendekati halaman pertama, tinta itu tampak ragu-ragu, lalu menguap menjadi kepulan asap tipis berwarna biru dongker sebelum sempat meninggalkan jejak. Pensil? Ujung grafitnya hancur menjadi debu halus. Spidol? Cairannya membentuk bola-bola kecil yang menggelinding jatuh dari halaman seperti air di daun talas. Buku tulis ini bukan sekadar kosong, ia secara aktif menolak untuk diisi.
+
+## Perkumpulan Pengagum Ketiadaan
+
+Tersembunyi di antara instruksi perawatan lampu (yang ditulis dalam bahasa yang tampak seperti campuran Swahili dan resep kue) dan garansi buku tulis (yang menjamin "kehampaan abadi atau uang kembali dalam bentuk kehampaan yang setara"), Budi menemukan secarik kertas catatan Paman Gondo. Isinya samar: "Untuk aktivasi penuh, konsultasikan dengan Klub Pembaca Malam Hari. Prosedur Iluminasi Naskah Kosong adalah kunci."
+
+Dengan tekad yang biasanya hanya dia kerahkan untuk mencari diskon supermarket, Budi melacak klub misterius ini. Pencariannya membawanya ke sebuah toko buku bekas bernama "Halaman Terlupakan & Kesalahan Cetak", yang terletak di gang sempit di belakang pasar ikan. Di ruang bawah tanah yang lembap dan beraroma debu buku serta sedikit amis, dia menemukan Klub Pembaca Malam Hari.
+
+Mereka adalah sekelompok individu yang tampak seperti baru saja keluar dari audisi untuk drama absurd. Ada seorang wanita tua yang merajut syal tak terlihat, seorang pemuda pucat yang terus-menerus memoles kacamata tanpa lensa, dan pemimpin mereka, Profesor Alibasya. Profesor Alibasya, seorang pria gempal dengan janggut putih yang terawat rapi dan tatapan mata yang seolah menembus realitas (atau mungkin hanya kesulitan fokus), menyambut Budi dengan hangat.
+
+"Ah, Tuan Purnomo! Keponakan Gondo yang tercerahkan! Kami sudah menantikan kedatangan artefak suci itu," kata Profesor Alibasya, menunjuk lampu jamur dan buku tulis yang dibawa Budi dengan canggung.
+
+Menurut Profesor Alibasya dan para pengikutnya yang mengangguk-angguk setuju, lampu tidur dan buku tulis itu bukanlah benda biasa. Mereka adalah wadah "Kekosongan Bermakna", sebuah konsep filosofis yang rumit yang intinya adalah bahwa ketiadaan informasi justru merupakan bentuk informasi tertinggi. Lampu itu, kata mereka, hanya akan menyala untuk "jiwa yang siap menerima kehampaan", dan buku tulis itu hanya bisa "ditulisi" oleh "pemikiran murni yang belum terdistorsi oleh kata-kata".
+
+Budi mendapati dirinya terlibat dalam "Prosedur Iluminasi Naskah Kosong". Ini melibatkan duduk bersila di lantai yang dingin, menatap buku tulis kosong dengan intensitas tinggi, sementara anggota klub lainnya membacakan puisi tentang lubang hitam dan kaus kaki yang hilang di mesin cuci, diterangi hanya oleh cahaya lilin aromaterapi berbau "Kesunyian Pegunungan". Lampu jamur ungu tetap padam dengan keras kepala. Buku tulis tetap menolak tinta imajiner sekalipun. Budi mulai curiga pamannya bukan hanya eksentrik, tapi benar-benar sinting, dan dia sekarang terjebak dalam sekte pemuja furnitur kamar tidur.
+
+## Sebuah Penemuan yang Kurang Mencerahkan
+
+Beberapa minggu berlalu dalam ritual yang semakin aneh. Budi mulai hafal puisi tentang ruang hampa dan bisa menatap kekosongan buku tulis selama dua puluh menit tanpa berkedip (sebuah keterampilan yang dia ragu akan berguna di resumenya). Suatu malam, karena frustrasi atau mungkin karena kakinya kesemutan parah, Budi tanpa sengaja menyenggol lampu jamur itu dari nakas darurat (tumpukan ensiklopedia usang) di ruang bawah tanah toko buku.
+
+Lampu itu jatuh dengan bunyi 'gedebuk' yang tidak dramatis. Namun, alih-alih pecah, bagian dasarnya terbuka, memperlihatkan bukan tempat bohlam biasa, melainkan sebuah lensa proyektor mini dan slot untuk kartu memori kecil. Sementara anggota klub lainnya terkesiap (mengira itu adalah tanda dari "Kekosongan Agung"), Budi mengambil buku tulis yang juga terjatuh. Di bawah cahaya lilin yang berkedip-kedip, dia melihat sesuatu yang belum pernah dia perhatikan: pola garis-garis sangat halus di setiap halaman, nyaris tak terlihat, seperti kode batang yang dibuat oleh peri yang sangat teliti.
+
+Tiba-tiba, semuanya menjadi jelas dengan cara yang sangat mengecewakan. Catatan Paman Gondo yang lain, yang sebelumnya Budi anggap sebagai daftar belanjaan yang puitis ("Telur kosmik, susu nebula, tepung bintang..."), kini terbaca berbeda. Pamannya, seorang penemu amatir dengan ambisi besar dan dana terbatas, telah menciptakan prototipe "Ensiklopedia Kuliner Interaktif dengan Proyeksi Halaman Dinamis".
+
+Lampu tidur jamur itu adalah proyektornya. Buku tulis kosong itu adalah layarnya, dengan kode batang halaman untuk memicu konten yang sesuai dari kartu memori. Mengapa tidak ada tombol? Karena pamannya kehabisan dana sebelum sempat memasangnya, dan menganggap "aktivasi berbasis sudut dan deteksi halaman" terdengar lebih canggih. Mengapa buku tulis menolak tinta? Karena permukaannya dilapisi bahan khusus untuk proyeksi optimal, bukan untuk ditulis.
+
+Dan kartu memori itu? Setelah Budi berhasil memasukkannya kembali dan secara tidak sengaja mengarahkan proyektor ke buku tulis pada sudut yang tepat (sekitar 37,8 derajat, sesuai perhitungan tergesa-gesa pamannya di margin catatan), halaman pertama buku tulis itu tidak lagi kosong. Ia menampilkan, dalam tulisan tangan digital yang goyah, judul: "Resep Unggulan Gondo: Sup Kembang Sepatu Berpendar dengan Sentuhan Terasi".
+
+Klub Pembaca Malam Hari? Mereka hanyalah sekelompok pencinta buku eksentrik yang menemukan catatan samar Paman Gondo setelah dia menyumbangkan beberapa barangnya ke toko buku itu, dan imajinasi mereka yang terlalu aktif mengisi kekosongan informasi dengan filsafat tingkat tinggi. Profesor Alibasya, ternyata, adalah pensiunan guru fisika optik yang menemukan konsep "Kekosongan Bermakna" jauh lebih menarik daripada menjelaskan difraksi cahaya untuk kesekian kalinya.
+
+Budi menatap resep sup berpendar di hadapannya, lalu ke wajah-wajah penuh harap dari anggota klub yang menunggu pencerahan. Dia menghela napas. Dia tidak menemukan kebijaksanaan universal atau rahasia kosmos. Dia hanya menemukan cara baru yang sangat rumit untuk membaca resep masakan yang meragukan. Dia memutuskan, demi kewarasan semua orang, untuk membiarkan Klub Pembaca Malam Hari tetap dalam kebahagiaan ketidaktahuan mereka. Mungkin, pikirnya, sedikit kekosongan bermakna memang tidak ada salahnya. Setidaknya, lebih baik daripada sup kembang sepatu berpendar.
+
+---
+**Illustration:** "A man in pajamas looking utterly bewildered as a purple mushroom-shaped lamp projects a glowing recipe for 'Glowing Hibiscus Soup' onto the blank pages of an old leather-bound notebook. Around him, in a dimly lit basement full of dusty books, a small group of eccentric people (an old lady knitting an invisible scarf, a pale young man polishing lensless glasses, a professor-type with a dramatic beard) are gasping in awe as if witnessing a miracle, illuminated only by scented candles."

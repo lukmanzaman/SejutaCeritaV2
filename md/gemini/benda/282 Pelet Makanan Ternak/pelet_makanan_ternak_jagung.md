@@ -1,0 +1,86 @@
+# Misteri Butiran Pakan Ayam Kampung Sebelah
+
+Pak Bejo menggaruk kepalanya yang tidak gatal, sebuah kebiasaan yang ia kembangkan sejak ayam jagonya yang bernama Kliwon mulai menolak makan pelet biasa dan malah meminta dibacakan berita pagi dari koran lokal yang sudah lecek. Ini bukan sekadar kelakuan aneh unggas; ini adalah krisis unggas skala peternakan kecil yang mengancam fondasi ketentraman Desa Sukamundur. Sumber masalahnya? Pelet jagung eksperimental yang ia racik di malam bulan purnama sambil mendengarkan siaran radio lawas berbahasa Sansekerta campur aduk Sunda logat Tegal.
+
+## Bab I: Jagung yang Tidak Biasa dan Ayam yang Terlalu Banyak Bertanya
+
+Semua berawal dari jagung. Bukan jagung biasa yang manis dan enak direbus atau dibakar. Ini adalah Jagung Kumala Intan, varietas pusaka yang benihnya didapat Pak Bejo dari seorang pedagang keliling misterius yang mengaku cucu buyut penemu kalender Jawa dan hanya menerima pembayaran berupa tiga buah baterai bekas ukuran C dan sebungkus permen rasa durian kadaluwarsa. Jagung ini tumbuh dengan pola spiral yang aneh di batangnya, dan tongkolnya berkilauan samar seperti ditaburi serbuk galaksi kalau dilihat dari sudut tertentu saat senja hari, terutama setelah makan malam dengan sambal terasi terlalu banyak.
+
+Pak Bejo, yang memiliki semangat inovasi setinggi tumpukan jerami di belakang rumahnya, memutuskan menggiling jagung aneh ini menjadi bahan utama pelet ayam barunya. Prosesnya melibatkan lesung batu antik peninggalan nenek moyangnya (yang konon pernah dipakai menumbuk kopi untuk para wali), sedikit air hujan yang ditampung dalam gentong bekas acar bawang, dan gumaman mantra-mantra Jawa kuno yang ia kutip sembarangan dari buku primbon yang sampulnya sudah dimakan rayap. Hasilnya adalah butiran-butiran pelet berwarna jingga keemasan dengan aroma seperti campuran roti panggang, tanah basah, dan sedikit bau ozon setelah badai petir. Ia menamainya "Pelet Pencerah Unggas Cap Kaki Tiga Sakti".
+
+Awalnya, ayam-ayamnya menyukainya. Mereka melahapnya dengan antusiasme yang belum pernah terjadi sebelumnya. Pertumbuhan bulu mereka mengkilap, produksi telur meningkat dua kali lipat (beberapa telur bahkan memiliki pola batik samar di cangkangnya), dan kokok ayam jago terdengar lebih merdu, nyaris seperti penyanyi keroncong fals. Namun, efek samping yang sebenarnya baru muncul seminggu kemudian.
+
+Kliwon, ayam jago favorit Pak Bejo yang biasanya hanya sibuk mengejar ayam betina dan mematuk cacing, tiba-tiba berdiri tegak di depan pintu dapur. "Pak Bejo," kokoknya dengan intonasi yang jernih dan sedikit datar, "Saya mempertimbangkan kembali kontrak kerja saya di peternakan ini. Fasilitas kandang kurang memadai, jam kerja terlalu pagi, dan menu makanan, meskipun bergizi, terasa monoton."
+
+Pak Bejo hampir menjatuhkan cangkir kopinya. Ia mengira itu hanya halusinasinya akibat kurang tidur atau kebanyakan micin di mi instan semalam. Tapi Kliwon melanjutkan, "Selain itu, saya merasa ada kebutuhan mendesak untuk mendiskusikan implikasi filosofis dari keberadaan kita sebagai unggas dalam skema besar alam semesta. Apakah kita hanya sekumpulan protein berjalan, atau ada tujuan yang lebih mulia?"
+
+Sejak saat itu, kehidupan di peternakan Pak Bejo berubah drastis. Ayam-ayam lain mulai menunjukkan tanda-tanda peningkatan kecerdasan. Mereka membentuk kelompok diskusi di sudut kandang, membahas topik-topik seperti teknik mematuk yang efisien, teori konspirasi tentang elang yang sebenarnya adalah drone pemerintah, dan kritik sastra terhadap puisi-puisi Sapardi Djoko Damono yang kadang dibacakan istri Pak Bejo saat menjemur pakaian. Yang paling mengkhawatirkan, mereka mulai menuntut hak suara dalam pemilihan kepala dusun dan meminta akses internet Wi-Fi gratis.
+
+Narator cerita ini, yaitu saya, harus mengakui bahwa menyaksikan ayam berdebat tentang filsafat unggas adalah pengalaman yang cukup menghibur, meskipun sedikit mengganggu selera makan sate ayam. Ada semacam ironi puitis yang menggelitik ketika seekor ayam betina bernama Parmi mengutip Plato sambil mengais tanah mencari cacing.
+
+## Bab II: Rivalitas Peternak dan Spionase Tingkat Rendah
+
+Kabar tentang ayam-ayam cerdas Pak Bejo menyebar lebih cepat daripada gosip di pasar pagi. Tentu saja, ini menarik perhatian Bu Susi, tetangga sekaligus rival abadi Pak Bejo dalam segala hal, mulai dari lomba agustusan tarik tambang antar RT hingga kontes ayam pelung paling merdu se-kecamatan. Bu Susi, seorang wanita dengan ambisi sebesar traktor dan kelicikan setajam paruh elang, melihat ini sebagai peluang sekaligus ancaman. Ayam-ayamnya sendiri, yang diberi makan pelet standar pabrikan "Cap Ayam Duduk Manis", masih berperilaku normal: makan, tidur, bertelur, dan sesekali mencoba terbang tapi gagal total.
+
+"Pasti ada rahasia di peletnya Bejo," gumam Bu Susi pada kucingnya yang bernama Citos (singkatan dari 'Cici Manis Litosfer', nama yang ia berikan saat fase tertarik pada geologi). "Aku harus mendapatkan formula itu."
+
+Maka dimulailah serangkaian upaya spionase yang lebih cocok untuk film komedi slapstick daripada operasi intelijen sungguhan. Upaya pertama Bu Susi adalah menyamar. Ia mengenakan kumis palsu yang dibelinya dari toko mainan anak-anak, topi caping lebar, dan sarung batik motif parang rusak. Ia mencoba menyelinap ke gudang pelet Pak Bejo di malam hari, berpura-pura menjadi petugas sensus unggas malam dari dinas peternakan kabupaten khayalan. Rencananya gagal total ketika ia tersandung seekor bebek yang sedang tidur dan berakhir dengan wajah penuh lumpur kolam lele. Pak Bejo, yang kebetulan sedang keluar untuk memeriksa suara aneh (yang ternyata hanya Kliwon sedang berlatih deklamasi puisi Chairil Anwar), hanya menatapnya dengan heran. "Bu Susi? Ngapain merangkak di lumpur malam-malam bawa kumis? Ada lomba mancing lele baru?"
+
+Upaya kedua melibatkan penggunaan teknologi rendah. Bu Susi melatih seekor monyet peliharaan keponakannya, si Jojo, untuk menyusup ke kandang ayam Pak Bejo dan mencuri sampel pelet. Jojo, yang lebih tertarik pada pisang daripada spionase, berhasil masuk ke kandang, tetapi bukannya mencuri pelet, ia malah terlibat perdebatan sengit dengan Kliwon tentang superioritas primata versus unggas. Jojo kembali ke Bu Susi dengan tangan hampa, tapi membawa pulang beberapa argumen filosofis baru yang membingungkan.
+
+Bu Susi hampir putus asa. Ayam-ayam Pak Bejo semakin hari semakin cerdas. Mereka bahkan mulai mengorganisir serikat pekerja unggas, menuntut jam istirahat yang lebih panjang dan tunjangan hari raya berupa jangkrik impor dari Thailand. Kliwon, sebagai ketua serikat terpilih secara aklamasi (karena hanya dia yang bisa berpidato tanpa terbata-bata), menjadi juru bicara utama. Permintaan mereka semakin absurd: minta dibangunkan perpustakaan mini di kandang, kursus bahasa Inggris untuk negosiasi internasional, dan petisi menolak istilah "ayam potong" karena dianggap tidak sensitif.
+
+Sementara itu, Pak Bejo sendiri mulai kewalahan. Ia merindukan masa-masa ketika masalah terbesarnya hanyalah musang yang mencoba mencuri telur. Sekarang ia harus bernegosiasi dengan ayam-ayamnya tentang hak cuti sakit dan skema pensiun dini. "Dulu hidup ini sederhana," keluhnya pada cangkulnya. "Sekarang aku merasa seperti manajer HRD untuk perusahaan unggas."
+
+Di tengah kekacauan itu, ada satu benda di gudang Pak Bejo yang terabaikan: sebuah gramofon tua berkarat peninggalan kakeknya. Benda itu hanya teronggok di sudut, tertutup debu dan sarang laba-laba, dianggap sebagai rongsokan belaka. Tak seorang pun menyangka bahwa mesin musik kuno itu memegang kunci untuk mengembalikan kenormalan—atau setidaknya, versi kenormalan yang sedikit kurang cerewet—di peternakan Pak Bejo.
+
+## Bab III: Intervensi Koperasi dan Nubuat Tongkol Jagung
+
+Kabar tentang fenomena ayam cerdas akhirnya sampai ke telinga pengurus Koperasi Tani Sumber Makmur Sejahtera Jaya Abadi Sentosa (disingkat KT SMSJAS karena nama lengkapnya terlalu panjang untuk diucapkan dalam satu tarikan napas). KT SMSJAS adalah lembaga yang lebih sibuk mengurus rapat daripada petani, terkenal dengan birokrasinya yang berbelit dan kecenderungannya untuk melihat segala sesuatu melalui kacamata ramalan kuno dan mitos lokal.
+
+Ketua Koperasi, Pak Lurah Purnomo (yang merangkap jabatan karena kekurangan sumber daya manusia yang mau mengurus koperasi), segera mengadakan rapat darurat. Setelah tiga jam berdebat tentang kualitas kopi dan kue rapat, mereka akhirnya sampai pada pokok permasalahan. Bendahara Koperasi, Mbah Darmo, seorang sesepuh yang percaya bahwa gerhana matahari disebabkan oleh naga raksasa yang menelan matahari karena lapar, menggebrak meja.
+
+"Ini pasti pertanda!" seru Mbah Darmo, matanya bersinar fanatik. "Ingat nubuat leluhur tentang 'Unggas Berbicara, Jagung Berkilau'? Dikatakan bahwa ketika ayam mulai mengutip filsuf Yunani dan jagung bersinar di waktu senja, itu adalah tanda bahwa keseimbangan alam terganggu! Kita harus bertindak!"
+
+Pak Lurah Purnomo mengangguk setuju, lebih karena takut dibantah oleh Mbah Darmo daripada benar-benar percaya. "Baiklah, Mbah. Apa yang harus kita lakukan menurut nubuat itu?"
+
+Mbah Darmo menyipitkan mata, mencoba mengingat detail ramalan yang tertulis di daun lontar yang sudah lapuk dan sebagian dimakan ngengat. "Nubuat itu bilang... kita harus... eh... mengadakan ritual penyucian dengan... tujuh jenis bunga, air dari tujuh mata air keramat, dan... eh... persembahan berupa tumpeng jagung raksasa!"
+
+Maka, KT SMSJAS pun sibuk mempersiapkan ritual. Mereka mengabaikan penjelasan Pak Bejo bahwa kecerdasan ayamnya berasal dari pelet jagung eksperimental. Bagi mereka, ini jelas masalah kosmik yang hanya bisa diselesaikan dengan upacara adat. Pak Bejo hanya bisa pasrah. Berdebat dengan pengurus koperasi lebih sulit daripada mengajari bebek berenang gaya punggung.
+
+Sementara itu, Bu Susi melihat persiapan ritual ini sebagai kesempatan emas. Dengan perhatian semua orang teralih pada tumpeng jagung dan bunga tujuh rupa, ia bisa melancarkan serangan terakhirnya untuk mencuri formula pelet. Kali ini, ia memutuskan untuk menggunakan penyamaran terbaiknya: menjadi bagian dari tim kesenian yang akan tampil di ritual. Ia meminjam kostum penari kuda lumping dari sanggar seni desa sebelah, lengkap dengan topeng kayu menyeramkan dan cambuk pecut. Rencananya adalah menyelinap ke gudang Pak Bejo saat semua orang terpukau oleh tariannya yang 'memukau'.
+
+Tentu saja, Bu Susi tidak bisa menari kuda lumping. Gerakannya lebih mirip orang kesetrum yang mencoba mengusir lalat. Namun, dalam suasana hiruk pikuk persiapan ritual, penampilannya yang aneh justru dianggap sebagai bagian dari 'ekspresi seni kontemporer berbasis kearifan lokal'.
+
+## Bab IV: Klimaks Musikal dan Ketenangan yang Tak Terduga
+
+Hari ritual tiba. Lapangan desa dipenuhi warga, pengurus koperasi, dan ayam-ayam Pak Bejo yang datang sebagai delegasi resmi (mereka menuntut kursi VIP dan minuman sari kedelai). Tumpeng jagung raksasa berdiri megah di tengah lapangan, dihiasi bunga-bunga aneka warna. Mbah Darmo memimpin doa dengan suara bergetar, sementara Pak Lurah Purnomo sibuk memastikan dokumentasi foto untuk laporan pertanggungjawaban koperasi.
+
+Di tengah keramaian, Bu Susi, dalam kostum kuda lumpingnya, mulai 'menari' menuju gudang Pak Bejo. Gerakannya yang kikuk dan tidak berirama menarik perhatian beberapa anak kecil, tapi orang dewasa terlalu sibuk dengan ritual.
+
+Di dalam gudang, Pak Bejo sedang meratapi nasibnya. Ayam-ayamnya semakin sulit diatur. Kliwon baru saja menyampaikan mosi tidak percaya terhadap kepemimpinan Pak Bejo dan mengancam akan memimpin eksodus massal ke peternakan organik di desa seberang jika tuntutan Wi-Fi tidak dipenuhi dalam 24 jam. Dalam keputusasaannya, Pak Bejo tanpa sengaja menyenggol gramofon tua berkarat itu. Sebuah piringan hitam usang yang sudah ada di sana terjatuh dan entah bagaimana jarum gramofon mendarat di atasnya.
+
+Terdengarlah suara musik keroncong instrumental yang sangat sumbang dan penuh goresan dari gramofon tua itu. Suaranya melengking dan tidak enak didengar telinga manusia. Namun, efeknya pada ayam-ayam cerdas itu sungguh di luar dugaan.
+
+Di lapangan, Kliwon yang sedang berapi-api memberikan pidato tentang hak-hak unggas, tiba-tiba terdiam. Matanya yang tajam mulai sayu. Ayam-ayam lain yang tadinya berdiskusi sengit tentang strategi negosiasi upah minimum unggas, perlahan-lahan berhenti bicara. Ekspresi kritis di wajah mereka melunak. Satu per satu, mereka mulai mengantuk. Beberapa bahkan tertidur pulas di tempat, kepala terkulai. Dalam hitungan menit, seluruh delegasi ayam cerdas itu terlelap dalam damai, mengeluarkan suara dengkuran ayam yang lembut.
+
+Pak Bejo ternganga. Ia melihat ke arah gramofon yang masih memainkan musik keroncong sumbang itu. Suara itu, entah bagaimana, memiliki efek menenangkan luar biasa pada sistem saraf ayam-ayam yang telah tercerahkan oleh Pelet Pencerah Unggas. Mungkin frekuensi aneh dari rekaman tua itu, yang diputar saat ia pertama kali meracik pelet sambil mendengarkan radio Sansekerta-Sunda-Tegal, secara tidak sengaja tertanam dalam formula pelet itu sendiri. Musik itu adalah penawarnya.
+
+Di luar gudang, Bu Susi yang hampir berhasil mencapai pintu, tiba-tiba merasakan efek aneh dari musik itu. Meskipun tidak sekuat pada ayam, suara keroncong sumbang itu membuatnya merasa sangat rileks dan sedikit bingung. Ia lupa tujuannya mencuri pelet. Ia malah mulai bergoyang pelan mengikuti irama, masih dalam kostum kuda lumpingnya, dengan ekspresi wajah damai di balik topengnya.
+
+Mbah Darmo, melihat ayam-ayam tiba-tiba tertidur dan Bu Susi menari aneh, langsung berseru, "Berhasil! Ritual kita berhasil! Para leluhur telah menenangkan jiwa unggas yang resah!" Warga desa bersorak, Koperasi Tani Sumber Makmur Sejahtera Jaya Abadi Sentosa mengklaim kemenangan atas kekuatan gaib.
+
+Pak Bejo hanya tersenyum tipis. Ia tahu apa yang sebenarnya terjadi. Ia mematikan gramofon itu. Ayam-ayam mulai menggeliat bangun, tampak sedikit bingung, seolah baru saja terbangun dari mimpi panjang tentang persamaan kuadrat dan eksistensi. Kecerdasan mereka tidak hilang sama sekali, tapi keinginan untuk berdebat filsafat dan menuntut hak aneh-aneh tampak jauh berkurang. Mereka kembali lebih mirip... ayam biasa. Sedikit lebih pintar dari rata-rata, mungkin, tapi tidak lagi mengancam akan mogok kerja.
+
+## Bab V: Epilog yang Cukup Normal, Mungkin
+
+Kehidupan di Desa Sukamundur perlahan kembali normal, atau setidaknya versi normal yang baru. Pak Bejo tetap menggunakan Jagung Kumala Intan untuk peletnya, tapi kini ia selalu memastikan gramofon tua itu siap sedia. Setiap kali Kliwon mulai menunjukkan tanda-tanda ingin membahas teori relativitas Einstein, Pak Bejo tinggal memutar sebentar musik keroncong sumbang itu. Efeknya instan: Kliwon akan langsung mengantuk dan melupakan ambisi intelektualnya, kembali fokus pada tugasnya sebagai ayam jago.
+
+Bu Susi, setelah sadar dari 'trans' musik keroncong, merasa sangat malu dengan aksi spionasenya yang gagal total. Ia memutuskan untuk fokus mengembangkan varietas singkong unggul saja, yang menurutnya lebih sedikit potensi komplikasinya daripada ayam yang bisa mengutip Chairil Anwar.
+
+Koperasi Tani Sumber Makmur Sejahtera Jaya Abadi Sentosa menerbitkan buku panduan setebal 50 halaman tentang keberhasilan ritual penyucian mereka, lengkap dengan analisis semiotika tumpeng jagung dan daftar bunga-bunga yang paling efektif untuk menenangkan unggas resah. Buku itu menjadi bestseller di kalangan anggota koperasi.
+
+Pak Bejo? Ia akhirnya bisa kembali menikmati secangkir kopi paginya tanpa diganggu pertanyaan filosofis dari ayam jagonya. Meskipun kadang-kadang, saat senja tiba dan ia melihat kilauan aneh dari tongkol Jagung Kumala Intan yang tersisa, ia bertanya-tanya: apa sebenarnya yang dimasukkan oleh pedagang keliling misterius itu ke dalam benih jagung tersebut? Tapi kemudian ia mengangkat bahu. Selama ayam-ayamnya bertelur dan gramofonnya berfungsi, hidup ini sudah cukup rumit tanpa perlu memikirkan rahasia kosmik di balik sebutir jagung. Kadang, ketidaktahuan adalah kebahagiaan, terutama jika alternatifnya adalah berdebat tentang upah minimum dengan seekor ayam. Dan gramofon tua itu? Tetap menjadi artefak paling berharga di peternakannya, bukti bahwa kadang solusi paling absurd datang dari tempat yang paling tidak terduga, diiringi musik keroncong sumbang.
+
+---
+**Illustration:** "An eccentric Indonesian farmer, Pak Bejo, stands bewildered in his barn doorway, looking at his prize rooster, Kliwon, who is perched on a stack of hay bales, wearing tiny spectacles fashioned from wire, and gesturing emphatically with one wing towards a worn-out local newspaper held awkwardly in its other wing. Around them, other chickens are gathered in small groups, seemingly engaged in intense discussion, some pecking thoughtfully at diagrams drawn in the dirt floor with sticks. In the dusty background, a ridiculously disguised rival farmer, Bu Susi (wearing a fake mustache and farmer's hat), peeks from behind a pile of glowing, spiral-patterned corn cobs, looking frustrated. An old, rusty gramophone sits ignored in a corner."

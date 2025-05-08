@@ -1,0 +1,42 @@
+# Fenomena Fluoresen di Meja Kerja
+
+## Rutinitas Berwarna Stabilo
+
+Bagi Barnaby Butarbutar, pegawai junior di Departemen Klasifikasi Arsip Kategori C (Sub-bagian: "Mungkin Suatu Hari Nanti Berguna, Tapi Mungkin Juga Tidak Sama Sekali"), hidup adalah serangkaian hari Senin yang menyaru menjadi hari-hari lain dalam seminggu. Pekerjaannya melibatkan pemilahan dokumen yang tingkat kepentingannya berada di spektrum antara "Resep Sambal Terasi Ibu Kepala Divisi Tahun 1998" dan "Laporan Investigasi Mendalam Mengenai Hilangnya Stapler Biru Milik Pak Joko". Sumber kegembiraan tunggal Barnaby adalah koleksi highlighter warna-warninya yang impresif, tersusun rapi di mejanya seperti batalion neon mini yang siap berperang melawan kebosanan. Ada hijau limau yang katanya bisa meningkatkan fokus (meski Barnaby lebih sering menggunakannya untuk menggambar kumis di foto staf), kuning cerah standar, biru samudra yang menenangkan, pink fuchsia menyala, oranye jingga optimis, dan ungu lavender misterius. Baginya, memilih highlighter adalah keputusan strategis paling penting dalam sehari.
+
+## Artefak Penerang dari Pasar Loak
+
+Suatu Sabtu yang kelabu dan tidak signifikan, saat sedang menjelajahi lorong-lorong pengap pasar loak mencari tambahan amunisi fluoresen, mata Barnaby tertumbuk pada sebuah objek aneh. Benda itu tampak seperti hasil persilangan tak suci antara teko tembaga penyok dan helm selam kuno, dengan kabel berjumbai yang berakhir pada colokan model entah-berantah. Tidak ada tombol, tidak ada merek, hanya aura samar "Saya mungkin akan menyetrum Anda jika salah pegang". Penjualnya, seorang pria dengan kumis lebih lebat dari sapu ijuk, hanya mengangkat bahu ketika ditanya fungsinya. "Lampu tidur antik," gumamnya, "Atau mungkin perangkap tikus bertenaga uap. Lima puluh ribu." Barnaby, tertarik oleh keanehannya (dan harga diskon setelah tawar-menawar sengit yang melibatkan perbandingan dengan harga terong), membawanya pulang.
+
+Setelah membersihkan debu setebal buku telepon, Barnaby mencolokkannya. Tidak terjadi apa-apa. Kecewa, ia meletakkannya di sudut meja kerjanya, tepat di sebelah koleksi highlighter kesayangannya. Malam itu, saat sedang menandai laporan "Analisis Dampak Psikologis Warna Dinding Pantry Terhadap Produktivitas Karyawan" dengan highlighter hijau limau, ujung penanya tanpa sengaja menyentuh permukaan logam lampu. Seketika, lampu itu bersenandung lembut dan memancarkan cahaya hijau redup. Anehnya, ruangan itu mendadak beraroma seperti lapangan golf yang baru dipotong rumputnya. Penasaran, Barnaby menyentuhkan highlighter kuning. Lampu berubah warna, dan sudut ruangan terasa lebih hangat, seperti disinari matahari pagi mini. Biru? Ruangan dipenuhi alunan musik jazz instrumental yang sangat, sangat membosankan. Oranye? Tercium aroma jeruk samar, meski sedikit sintetis. Pink? Aroma permen karet stroberi yang agak terlalu manis. Ungu? Pola-pola geometris samar menari-nari di dinding. Ini luar biasa! Lampu tidur interaktif berbasis highlighter! Barnaby merasa seperti menemukan Roda, atau mungkin roti tawar iris.
+
+## Memo Merah Muda dan Malapetaka Miniatur
+
+Kehidupan Barnaby menjadi sedikit lebih berwarna, secara harfiah. Pagi hari dimulai dengan sentuhan highlighter kuning untuk kehangatan, sore hari dengan biru untuk relaksasi (atau tidur siang tak sengaja), dan malam hari dengan hijau untuk ilusi bekerja lembur dengan produktif. Masalah baru muncul ketika ia ditugaskan mengarsipkan setumpuk memo internal super rahasia berjudul "Kompilasi Keluhan Anonim Mengenai Kualitas Kopi Otomat Lantai Tiga". Dokumen ini, setebal bantal sofa, penuh dengan curhatan dramatis tentang kopi yang terlalu encer, terlalu pahit, terlalu manis, atau "memiliki rasa samar keputusasaan birokratis".
+
+Merasa tugas ini membutuhkan sentuhan semangat, Barnaby meraih highlighter pink fuchsia barunya. Saat ia dengan antusias menandai keluhan paling puitis ("Kopi ini adalah metafora cair untuk impian yang hancur..."), ujung highlighter kembali menyenggol si lampu ajaib. Kali ini reaksinya berbeda. Alih-alih hanya memancarkan cahaya pink dan aroma permen, lampu itu bergetar hebat. Dari puncaknya, seperti popcorn yang meletus dalam gerakan lambat, muncul gumpalan-gumpalan kecil berwarna pink terang. Gumpalan itu menggeliat, membentuk kaki-kaki mungil, dan mulai… mengomel.
+
+"Terlalu encer! Tidak ada crema!" pekik satu makhluk pink.
+"Gulanya menggumpal seperti harapan palsu!" cicit yang lain.
+"Saya curiga ini air bekas pel yang diseduh!" rengek makhluk ketiga sambil menendang-nendang udara.
+
+Barnaby terpaku. Lampu itu tidak hanya bereaksi pada warna, tapi tampaknya juga pada *konten* dokumen yang ditandai. Ia telah, tanpa sengaja, mematerialisasikan keluhan-keluhan remeh menjadi pasukan monster mini berwarna permen karet yang cerewet. Lebih buruk lagi, setiap kali ia mencoba menandai keluhan lain dengan pink, lebih banyak makhluk muncul. Dalam semalam, mejanya dipenuhi gerombolan pink penggerutu yang memakan ujung pensil, meninggalkan jejak glitter di mana-mana, dan berdebat sengit tentang rasio air dan bubuk kopi yang ideal. Tidur menjadi mustahil di tengah paduan suara keluhan bernada tinggi.
+
+Kepanikan melanda Barnaby ketika sebuah email masuk dari sekretaris Pak Hartono, Kepala Divisi Pengawasan Kearsipan Mutlak, yang terkenal fobia terhadap warna pink dan memiliki tingkat toleransi nol terhadap segala bentuk keluhan (terutama yang bersuara nyaring). Pak Hartono akan melakukan inspeksi mendadak besok pagi.
+
+## Operasi Pembersihan Fluoresen
+
+Putus asa, Barnaby mencoba menetralisir pasukan pink dengan warna lain. Highlighter hijau hanya membuat makhluk-makhluk itu memakai topi daun mini dan mengeluh tentang pestisida. Kuning memberi mereka aura emas samar tapi tidak menghentikan omelannya. Biru? Mereka mulai menyanyikan keluhan mereka dengan nada blues yang menyayat hati. Oranye membuat mereka memantul-mantul seperti bola bekel hiperaktif. Ungu? Mereka mulai berbicara dalam teka-teki filosofis tentang penderitaan eksistensial kopi kantor. Ini bencana.
+
+Di tengah keputusasaan, matanya tertuju pada satu item di mejanya yang jarang ia gunakan: sebatang highlighter putih. Itu sebenarnya bukan highlighter, lebih seperti pena koreksi tipe-x cair dalam kemasan yang menipu. Selama ini ia anggap tak berguna. Tapi sekarang... sebuah ide gila terlintas. Mungkinkah?
+
+Dengan tangan gemetar, Barnaby menyentuhkan ujung pena tipe-x itu ke salah satu makhluk pink. Alih-alih cahaya, lampu memancarkan *kegelapan* sesaat, seperti lubang hitam mini. Makhluk pink itu menjerit pelan (dengan nada keluhan tentang tinta yang terlalu pekat) lalu *pfff!* lenyap, meninggalkan noda putih kecil di tempatnya berdiri. Berhasil!
+
+Dengan semangat baru, Barnaby memulai "Operasi Pemutihan". Ia mengejar makhluk-makhluk pink itu keliling ruangan, menyentuhkan pena tipe-x pada mereka satu per satu. Prosesnya mirip seperti bermain kejar-kejaran dengan segerombolan permen kapas pemarah. Akhirnya, tepat saat fajar menyingsing, makhluk pink terakhir lenyap dalam kepulan debu koreksi. Ruangan kembali sunyi, hanya menyisakan bau samar tipe-x dan beberapa noda putih mencurigakan di lantai. Memo keluhan kopi kembali utuh di mejanya, meskipun kini terasa sedikit lengket.
+
+Pak Hartono datang, melakukan inspeksi dengan wajah masam, tidak menyadari drama fluoresen yang baru saja terjadi. Ia hanya berkomentar singkat tentang bau aneh di ruangan ("Seperti kantor dokter gigi yang terbakar," katanya) sebelum pergi. Barnaby menghela napas lega.
+
+Malam itu, saat hendak mematikan lampu (dengan mencabutnya saja, karena tombol masih misteri), ia menyadari sesuatu yang aneh. Lampu itu kini memancarkan cahaya yang sangat redup, nyaris tak terlihat. Cahaya berwarna… transparan. Dan entah kenapa, Barnaby merasa ada sesuatu di sudut ruangan yang balas menatapnya. Sesuatu yang tidak berwarna, tidak bersuara, tapi jelas ada di sana. Mungkin hanya efek sisa tipe-x. Atau mungkin, hanya mungkin, ia baru saja membuka pintu untuk jenis keluhan yang sama sekali baru dan tak kasatmata.
+
+---
+**Illustration:** "A bewildered office worker named Barnaby frantically chasing tiny, bright pink, fuzzy creatures shaped like grumpy marshmallows around a cluttered office desk. The creatures are yelling tiny complaint bubbles. In the background, an antique, quirky lamp resembling a brass diving helmet glows with an ominous, transparent light. Scattered highlighters of various neon colors lie around the desk like fallen soldiers."

@@ -1,0 +1,48 @@
+# Mesin Uap Penyebar Kelopak Asmara
+
+## Perihal Bunga dan Tekanan Berlebih
+
+Kota itu, sebut saja Grimsborough-on-the-Wold (meskipun tidak berada di dekat wold mana pun dan tingkat kekusaman kotanya lebih cocok disebut Grim daripada Grimsborough), sedang di ambang revolusi. Bukan revolusi politik yang berdarah-darah atau revolusi industri yang berisik, melainkan revolusi florikultural bertenaga uap. Pencetusnya adalah Profesor Alistair Bumbleworth, seorang pria yang rambutnya tampak seperti baru saja bertengkar dengan alat pengocok telur dan kalah telak, dan yang keyakinan ilmiahnya seringkali melampaui batas kewajaran dan hukum fisika setempat.
+
+Ciptaan terbarunya, Mesin Pengantar Bunga Bertenaga Uap (MPBBU), adalah sebuah keajaiban teknik abad ke-19 yang entah bagaimana tersesat ke abad ke-21. Mesin ini, yang menempati sebagian besar ruang tamu Profesor dan seluruh anggaran penelitiannya selama lima tahun terakhir, terdiri dari boiler tembaga raksasa yang mendesis mengancam, jaringan pipa pneumatik yang meliuk-liuk seperti spageti logam, dan sebuah panel kontrol yang lebih banyak tuas dan pengukur tekanannya daripada kokpit kapal selam era Victoria. Tujuannya mulia: mengirimkan buket bunga segar ke mana saja di Grimsborough dalam hitungan detik, menggunakan kekuatan uap yang dahsyat dan jaringan pipa bawah tanah yang dibangun Profesor secara diam-diam (dan kemungkinan besar ilegal) di malam hari.
+
+Masalahnya, seperti kebanyakan penemuan ambisius yang melibatkan tekanan uap tinggi dan bahan organik rapuh, MPBBU memiliki beberapa 'kekhasan'. Alih-alih mengirim buket mawar yang dipesan Nyonya Higgins di Elm Street nomor 12, mesin itu malah mengirimkan sebuket lobak ke kantor walikota. Pesanan bunga matahari untuk perayaan ulang tahun malah tiba sebagai sebongkah antrasit yang membara di pangkuan pendeta lokal. Dan buket anyelir untuk pemakaman? Terkirim dengan sukses, namun dengan kecepatan supersonik yang membuatnya menancap di langit-langit kapel seperti panah beraroma muram.
+
+## Seorang Kurir di Persimpangan Jalan (dan Pipa)
+
+Di tengah kekacauan beraroma bunga dan belerang ini, hiduplah Barnaby Button. Barnaby adalah perwujudan kurir bunga tradisional yang hampir punah. Sepedanya, "Rosie", mungkin lebih banyak karat daripada logam aslinya, dan keranjang anyamannya telah melihat lebih banyak kelopak layu daripada taman pemakaman. Bisnisnya merosot drastis sejak MPBBU mulai beroperasi (atau lebih tepatnya, beroperasi secara sporadis dan destruktif). Pelanggan lebih memilih sensasi (dan bahaya) menerima bunga melalui pipa daripada senyum ramah dan pengantaran tepat waktu dari Barnaby.
+
+Ironisnya, suatu pagi yang mendung khas Grimsborough, Barnaby menerima panggilan. Bukan untuk mengantar bunga, tapi dari Profesor Bumbleworth sendiri. "Tuan Button," suara Profesor terdengar panik di telepon, bercampur dengan suara desisan keras dan gelegar logam sesekali, "Saya memerlukan keahlian Anda! Mesin saya... dia sedikit... rewel. Tampaknya ada semacam... anomali floral!"
+
+Barnaby, yang menganggap MPBBU sebagai penghinaan terhadap seni pengantaran bunga yang luhur, awalnya ingin menolak. Tetapi, mengingat rekening banknya yang lebih kosong daripada janji politisi, dan fakta bahwa Profesor menawarkan bayaran yang cukup untuk membeli setidaknya satu ban baru untuk Rosie, dia setuju. Tugasnya: menyelidiki mengapa MPBBU bertingkah aneh dan, jika mungkin, menghentikannya sebelum mengirim buket tulip ke pembangkit listrik tenaga nuklir terdekat.
+
+## Misteri Kelopak dan Kecurigaan yang Menguap
+
+Penyelidikan Barnaby dimulai di ruang kontrol MPBBU, yang lebih mirip sarang ilmuwan gila daripada pusat logistik bunga. Dindingnya dipenuhi diagram pipa yang membingungkan, catatan acak tentang "resonansi petunia", dan beberapa noda yang mencurigakan mirip selai raspberry (Profesor bersikeras itu adalah pelumas organik eksperimental).
+
+Petunjuk pertama datang dari log pengiriman mesin yang ditulis tangan oleh Profesor (karena printer mesin juga sering salah mencetak puisi Vogon alih-alih data). Barnaby memperhatikan pola: mesin hanya bertingkah paling aneh ketika pesanan melibatkan bunga lili jenis *Lilium Auratum Giganteum*, varietas langka dengan serbuk sari berwarna emas yang khas. Setiap kali lili ini dimasukkan ke dalam tabung pengiriman, sistem akan mengalami lonjakan tekanan misterius, diikuti dengan pengiriman yang benar-benar kacau balau. Kadang-kadang, alih-alih bunga, yang keluar dari pipa penerima hanyalah kepulan uap beraroma samar vanila dan kekecewaan.
+
+Kecurigaan Barnaby segera tertuju pada Agnes Periwinkle, pemilik "Kelopak Ceria", toko bunga saingan di seberang jalan. Agnes adalah wanita tangguh yang memandang inovasi Profesor dengan tatapan masam dan persaingan sengit. Mungkinkah dia menyabotase mesin untuk merebut kembali pangsa pasarnya? Barnaby membayangkan Agnes menyelinap di malam hari, menuangkan herbisida ke dalam boiler atau menyumbat pipa dengan tanah pot murahan. Itu tampak seperti motif klasik dalam dunia persaingan bunga Grimsborough yang kejam. Dia juga sering melihat pipa uap utama Profesor melintas tepat di bawah jendela ruang belakang toko Agnes, mendesis pelan seolah menyimpan rahasia.
+
+## Hamster di Dalam Mesin
+
+Berbekal kecurigaan dan senter yang baterainya hampir habis, Barnaby memutuskan untuk melakukan pengintaian malam hari ke toko Agnes. Dia berhasil menyelinap melalui pintu belakang yang tidak terkunci (keamanan bukanlah prioritas utama di Grimsborough) dan masuk ke ruang belakang yang remang-remang, beraroma pupuk dan ambisi.
+
+Dia tidak menemukan bukti sabotase. Tidak ada herbisida, tidak ada tanah pot di tempat yang salah. Yang dia temukan jauh lebih... tidak terduga. Di sudut ruangan, di sebelah pipa uap yang mendesis itu, terdapat sebuah kandang hamster yang mewah. Di dalamnya, seekor hamster gemuk berwarna oranye sedang sibuk. Bukan sibuk berlari di roda atau mengunyah biji bunga matahari. Hamster ini, yang belakangan Barnaby ketahui bernama Lord Byron, sedang duduk tegak di depan sebuah panel kontrol mini yang dibuat dari tutup botol, kabel bekas, dan tampak ditenagai oleh kentang. Panel itu terhubung dengan kabel-kabel halus ke pipa uap yang sama yang dicurigai Barnaby.
+
+Lord Byron, dengan cakarnya yang mungil, tampak sedang menyesuaikan sebuah kenop kecil. Saat dia melakukannya, terdengar bunyi 'ping' lembut dari pipa, diikuti desisan uap yang berubah nada. Barnaby ternganga. Seekor hamster. Mengendalikan mesin pengantar bunga bertenaga uap. Logika menyerah, mengangkat tangan, dan pergi minum teh.
+
+## Penjelasan yang Beruap dan Resolusi yang Samar
+
+Konfrontasi pun terjadi. Agnes, yang terbangun oleh suara Barnaby yang tersandung pot kaktus, menjelaskan semuanya dengan campuran rasa malu dan bangga yang aneh. Ternyata, pipa uap yang bocor di dekat kandang Lord Byron mengeluarkan uap yang secara tidak sengaja telah diresapi dengan molekul eksperimental dari laboratorium Profesor (sesuatu tentang "peningkatan efisiensi kelopak"). Ditambah lagi, Lord Byron sering mencuri dan memakan serbuk sari emas dari bunga *Lilium Auratum Giganteum* yang kadang salah kirim oleh MPBBU dan mendarat dekat kandangnya. Kombinasi uap eksperimental dan serbuk sari super ini, entah bagaimana, telah meningkatkan kecerdasan Lord Byron ke tingkat yang mengkhawatirkan.
+
+Hamster itu tidak bermaksud jahat. Dia hanya menyadari bahwa dia bisa memanipulasi aliran uap melalui panel kontrol buatannya untuk memastikan pasokan bunga lili favoritnya (ya, *Lilium Auratum Giganteum*) terkirim langsung ke dekat kandangnya setiap pagi. Kesalahan pengiriman lainnya hanyalah efek samping dari eksperimen awalnya yang belum sempurna.
+
+Ketika Profesor Bumbleworth diberi tahu, reaksinya bukanlah kemarahan, melainkan kekaguman ilmiah. "Luar biasa! Kecerdasan yang diinduksi uap! Lord Byron, Anda jenius!" Dia segera menawarkan hamster itu posisi sebagai "Konsultan Teknis Senior Divisi Pengiriman Floral Bertenaga Uap", lengkap dengan tunjangan biji bunga matahari premium.
+
+Barnaby hanya bisa menggelengkan kepala. Dia dibayar untuk jasanya (cukup untuk dua ban baru dan sekeranjang donat), lalu kembali ke sepedanya, Rosie. Saat dia mengayuh pergi, meninggalkan Profesor, Agnes, dan Lord Byron yang sedang mendiskusikan algoritma pengoptimalan pengiriman lili, dia bertanya-tanya apakah dunia benar-benar membutuhkan bunga yang diantar oleh hamster jenius bertenaga uap.
+
+Malam itu, ketika Barnaby sedang menikmati donatnya, cerobong asap pabrik acar tua di ujung kota tiba-tiba menyemburkan hujan kelopak mawar merah muda yang lembut, memenuhi udara dengan aroma cuka dan romantisme yang membingungkan. Di ruang kontrol MPBBU, Lord Byron mungkin sedang tersenyum puas di depan panel kentangnya. Atau mungkin tidak. Sulit untuk mengatakannya dengan hamster. Revolusi floral bertenaga uap di Grimsborough baru saja dimulai, dan tampaknya akan menjadi jauh lebih aneh dari yang diperkirakan siapa pun.
+
+---
+**Illustration:** "A plump, orange hamster wearing a tiny Victorian-era engineer's cap, sitting upright in front of a bizarre control panel made of bottle caps, wires, and a potato, furiously manipulating tiny levers. Steam pipes snake around its elaborate cage. In the background, a flustered professor with wild hair and a skeptical-looking florist watch in bewildered awe. The scene is lit dramatically, like a mad scientist's lab, but with flowers scattered haphazardly."

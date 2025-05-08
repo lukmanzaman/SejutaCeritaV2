@@ -1,0 +1,46 @@
+# Debu Eksistensial di Sektor Tujuh
+
+## Permulaan yang Rapi, Meski Sedikit Berdebu
+
+Barnaby Bumble adalah pria yang hidupnya diatur oleh sudut siku-siku dan margin halaman yang presisi. Bekerja di Departemen Arsip Ultra-Spesifik dan Hal-Hal yang Mungkin Pernah Penting (DAUSH-MPPP), tugasnya adalah memastikan bahwa setiap dokumen, sekecil apa pun catatan kakinya, diklasifikasikan dengan benar dalam sistem pengarsipan yang begitu kompleks hingga penciptanya sendiri sudah lupa cara kerjanya sebelum pensiun dini karena stres akut. Satu-satunya pelipur lara Barnaby dalam lautan kertas berwarna krem pucat ini adalah sebuah kaca pembesar antik warisan kakek buyutnya. Bukan sembarang kaca pembesar, menurut Barnaby. Benda itu, dengan gagang peraknya yang sedikit penyok di satu sisi (akibat insiden yang melibatkan seekor tupai yang terlalu bersemangat dan sebungkus kacang mete), diklaim memiliki kemampuan unik: bukan hanya memperbesar objek fisik, tetapi juga "memperjelas kebenaran yang tersembunyi di baliknya". Tentu saja, 'kebenaran' adalah konsep yang licin, terutama di DAUSH-MPPP, di mana kebenaran sering kali terkubur di bawah tumpukan formulir revisi ke-17B.
+
+Hari itu dimulai seperti hari-hari lainnya: dengan aroma samar jamur kertas dan suara dengungan konstan dari lampu neon yang sepertinya sedang mempertimbangkan untuk mogok kerja permanen. Barnaby sedang menyusun ulang koleksi kliping koran tentang resep puding kentang dari tahun 1953 ketika sebuah memo interdepartemen mendarat di mejanya dengan keanggunan seekor badak yang mencoba balet. Memo itu, ditulis dengan font yang secara aktif ofensif terhadap mata manusia, memerintahkan Barnaby untuk mengambil dan mengarsipkan sebuah artefak yang baru ditemukan dari gudang bawah tanah Sektor Tujuh: sebuah "Penghapus Papan Tulis, Periode Pertengahan Abad ke-20, Tingkat Kepentingan: Belum Ditentukan (Mungkin Rendah Sekali)".
+
+## Penyelidikan Mikroskopis dan Konspirasi Kapur
+
+Sektor Tujuh adalah tempat di mana benda-benda kantor yang terlupakan pergi untuk mati secara perlahan dan berdebu. Barnaby, bersenjatakan senter yang baterainya meragukan dan formulir akuisisi rangkap lima, memberanikan diri masuk. Di sudut ruangan, di atas tumpukan mesin tik yang menyerah pada nasib, tergeletaklah benda itu: sebuah penghapus papan tulis. Terbuat dari kayu gelap yang lapuk dan bantalan kain kempa yang warnanya sudah tidak bisa dideskripsikan lagi oleh palet warna standar manusia, benda itu memancarkan aura... kehampaan. Atau mungkin hanya debu. Sulit dibedakan di Sektor Tujuh.
+
+Kembali di mejanya yang steril, Barnaby mengeluarkan kaca pembesar kesayangannya. Ia mulai memeriksa penghapus itu dengan ketelitian seorang ahli bedah saraf yang sedang mencari nomor telepon yang hilang di dalam otak pasien. Di bawah lensa yang kuat, permukaan kain kempa itu tampak seperti lanskap asing yang penuh kawah dan lembah mikroskopis, dipenuhi partikel-partikel putih kecil. Kapur, tentu saja. Tapi tunggu... Barnaby menyipitkan matanya. Dengan bantuan kaca pembesar 'pencerah kebenaran', beberapa partikel itu tampak... berbeda. Mereka berkilauan dengan cara yang aneh, seolah-olah mereka bukan sekadar kalsium sulfat biasa, melainkan... sisa-sisa ide yang terlupakan? Fragmen argumen filosofis yang tak terselesaikan? Atau mungkin hanya glitter dari pesta kantor tahun 1987 yang entah bagaimana berakhir di Sektor Tujuh.
+
+"Ada sesuatu yang tidak beres dengan penghapus ini," gumam Barnaby pada dirinya sendiri, sebuah kebiasaan yang membuatnya populer di kalangan rekan kerja yang lebih suka ketenangan mutlak atau suara mesin fotokopi yang menenangkan.
+
+Dipicu oleh penemuannya yang (menurutnya) monumental, Barnaby memulai penyelidikan. Ia mencoba mencari catatan tentang penghapus itu di sistem arsip digital DAUSH-MPPP, sebuah sistem yang terkenal karena antarmukanya yang dirancang oleh seseorang yang tampaknya membenci umat manusia. Setelah tiga jam berjuang melawan menu drop-down yang bersarang seperti boneka matryoshka Rusia dan pesan error yang samar-samar mengancam ("Kesalahan Tak Terduga: Pertimbangkan Kembali Pilihan Hidup Anda"), Barnaby hanya menemukan satu entri: "Item #47b: Alat Pembersih Permukaan Vertikal Berbasis Kapur. Status: Mungkin Ada."
+
+## Teori Teh Basi dan Petunjuk yang Samar
+
+Frustrasi, Barnaby mendekati Agnes Periwinkle, arsiparis senior yang rambutnya disanggul begitu kencang hingga seolah-olah menentang hukum gravitasi. Agnes dikenal memiliki ingatan ensiklopedis tentang segala hal yang tidak penting di kantor itu.
+
+"Agnes," Barnaby memulai, memegang penghapus itu dengan hati-hati seolah itu adalah telur Fabergé yang mudah meledak. "Apakah kau tahu sesuatu tentang... ini?"
+
+Agnes melirik penghapus itu dari balik kacamata bacanya yang tebal. "Oh, Si Penghapus Tua? Tentu saja. Dulu milik Profesor Quentin Quibble dari Departemen Filsafat Komparatif dan Resep Kue Kering. Dikatakan bahwa penghapus itu tidak hanya menghapus kapur, tapi juga argumen logis yang lemah."
+
+Barnaby terkesiap. "Jadi benar! Ada sesuatu yang istimewa!"
+
+"Yah," lanjut Agnes, sambil menyeruput tehnya yang tampak lebih tua dari penghapus itu sendiri, "Atau mungkin Profesor Quibble hanya sangat pandai berdebat dan suka menyalahkan benda mati atas kemenangannya. Sulit dikatakan. Dia juga mengklaim stapler-nya bisa memprediksi cuaca."
+
+Informasi ini, alih-alih memperjelas, justru semakin mengaburkan pandangan Barnaby. Apakah penghapus ini alat filosofis yang kuat atau hanya properti seorang akademisi eksentrik? Ia kembali ke mejanya, meletakkan penghapus itu di bawah cahaya lampu meja, dan sekali lagi mengamatinya dengan kaca pembesar. Kali ini, ia melihat sesuatu yang baru: goresan samar di gagang kayu, hampir tak terlihat. Dengan konsentrasi penuh, ia mendekatkan lensanya. Goresan itu membentuk... sebuah logo? Kecil sekali. Tampak seperti... bebek? Bebek memakai topi bowler?
+
+Tiba-tiba, sebuah kesadaran menghantam Barnaby seperti formulir pajak yang jatuh dari rak paling atas. Logo itu! Dia pernah melihatnya di suatu tempat! Di mana? Ah, ya! Di bagian bawah mug teh promosi dari sebuah perusahaan yang sudah lama bangkrut: "Quackers & Sons - Penyedia Solusi Pembersihan Unggul (dan Bebek Karet)". Itu adalah perusahaan pembersih industri yang terkenal karena produknya yang... yah, tidak terlalu unggul. Mereka bangkrut setelah insiden internasional yang melibatkan pembersih jendela mereka dan jendela Menara Eiffel (detailnya masih dirahasiakan, tetapi melibatkan banyak busa dan beberapa turis yang sangat terkejut).
+
+## Kebenaran yang (Mungkin) Terhapus
+
+Semua potongan puzzle kini (menurut Barnaby) menyatu. Penghapus ini bukan artefak mistis. Itu adalah produk massal dari perusahaan pembersih yang gagal! Partikel berkilauan itu? Mungkin sisa bahan kimia pembersih eksperimental mereka yang tidak stabil. Kemampuannya untuk 'menghapus argumen logis yang lemah'? Mungkin hanya efek plasebo yang diciptakan oleh Profesor Quibble yang eksentrik, atau mungkin bahan kimianya menyebabkan halusinasi ringan pada siapa pun yang menghirup debunya terlalu banyak.
+
+Barnaby merasakan gelombang kelegaan sekaligus kekecewaan yang aneh. Misteri besar yang ia bangun di kepalanya runtuh menjadi penjelasan yang sangat biasa dan sedikit menyedihkan. Dia mengambil formulir arsip dan mulai mengisi kolom "Deskripsi": "Penghapus papan tulis standar, produsen: Quackers & Sons (bangkut). Kondisi: Bekas. Tingkat Kepentingan: Sangat Rendah Sekali. Catatan Tambahan: Mungkin sedikit beracun. Hindari menghirup debu secara langsung."
+
+Namun, saat ia hendak menyimpan penghapus itu ke dalam kotak arsip bebas asam, narator cerita ini (yang, harus diakui, mungkin tidak sepenuhnya dapat diandalkan dan memiliki kecenderungan untuk dramatisasi berlebihan demi efek komedi) merasa perlu menambahkan satu detail kecil. Saat Barnaby mengelap gagang kayu penghapus itu untuk terakhir kalinya, di bawah logo bebek bertopi bowler, ada tulisan lain yang terukir sangat halus, begitu halus sehingga bahkan kaca pembesar 'pencerah kebenaran' Barnaby hampir melewatkannya. Tulisan itu berbunyi: "Prototipe Eksperimental - Hati-hati, Dapat Menghapus Konsep Abstrak Secara Permanen."
+
+Tapi Barnaby tidak melihatnya. Atau mungkin dia melihatnya, tetapi pikirannya, yang sudah lelah oleh birokrasi dan teh basi, memilih untuk mengabaikannya demi kewarasan. Siapa yang tahu pasti? Yang jelas, penghapus itu kini tersimpan aman di Sektor Tujuh, menunggu arsiparis berikutnya yang terlalu penasaran, atau mungkin menunggu konsep 'Senin pagi' terhapus dari eksistensi.
+
+---
+**Illustration:** "An overly meticulous office worker, Barnaby Bumble, peering intensely through a large, antique magnifying glass at a dusty old blackboard eraser that rests on his obsessively tidy desk. Tiny, almost invisible glowing particles float off the eraser. In the background, filing cabinets stretch infinitely, and a small, barely visible logo of a duck wearing a bowler hat is etched onto the eraser's wooden handle. The overall mood is absurdly serious yet comical, typical office setting turned strange."

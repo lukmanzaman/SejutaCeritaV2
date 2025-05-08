@@ -1,0 +1,38 @@
+# Keajaiban Karburator dan Kue Soda
+
+## Di Mana Aspal Bertemu Adonan
+
+Di sudut kota yang lebih dikenal karena jumlah lubang di jalannya daripada prestasi kulinernya, terdapat sebuah bangunan yang membingungkan para petugas sensus dan pengantar pizza. Namanya terpampang dengan cat yang sedikit luntur namun penuh keyakinan: "Oli & Roti Pak Budi". Tempat ini adalah anomali arsitektur dan bisnis, sebuah bengkel mobil yang berdampingan—atau lebih tepatnya, menyatu secara canggung—dengan toko roti. Bau oli mesin yang khas bercampur dengan aroma ragi yang mengembang, menciptakan sebuah buket wangi yang akan membuat anjing pelacak paling berpengalaman sekalipun mempertanyakan pilihan karirnya.
+
+Pemiliknya, Pak Budi, adalah seorang pria yang mendekati usia paruh baya dengan antusiasme seorang remaja yang baru menemukan kafein. Dulunya seorang insinyur mesin yang menjanjikan, ia memutuskan bahwa gairah sejatinya terletak pada keseimbangan sempurna antara viskositas oli 10W-40 dan kekenyalan adonan roti gandum utuh. Ia bisa berbicara selama berjam-jam tentang sifat pelumasan sintetis dengan semangat yang sama ketika ia menjelaskan mengapa remah roti sourdough-nya memiliki tekstur yang begitu memuaskan. "Semua ini tentang molekul, Nak," sering ia berkata pada Agus, mekanik-merangkap-asisten-pembuat-roti-magang yang selalu tampak bingung.
+
+Di sisi lain spektrum bisnis—dan sering kali, spektrum kewarasan—adalah Bu Siti, istri Pak Budi. Jika Pak Budi adalah ilmuwan presisi, Bu Siti adalah alkemis dapur yang liar. Obsesinya adalah baking soda. Bukan sekadar sebagai bahan pengembang, tapi sebagai kanvas universal untuk eksperimen. Ia percaya bahwa baking soda, jika digunakan dengan benar (definisi "benar" ini cenderung berubah setiap minggu), dapat memecahkan sebagian besar masalah dunia, mulai dari kerak di panci hingga, mungkin, ketidakstabilan politik di negara antah berantah. Koleksi baking sodanya menyaingi jumlah kunci pas di bengkel Pak Budi.
+
+## Sebuah Peristiwa Penting (dan Mungkin Sedikit Lengket)
+
+Kehidupan di "Oli & Roti" biasanya berjalan dalam ritme yang bisa diprediksi: pagi hari diisi deru mesin dan dengungan mixer adonan, siang hari dengan pelanggan yang ragu-ragu antara mengganti busi atau membeli selusin donat, dan sore hari ditutup dengan Pak Budi membersihkan tangannya yang berlumuran oli menggunakan salah satu ramuan pembersih eksperimental Bu Siti (yang terkadang membuat kulitnya bersinar redup dalam gelap).
+
+Namun, ketenangan yang relatif ini terusik oleh pengumuman Lomba Kue Tahunan Tingkat Kecamatan. Bagi sebagian besar warga, ini adalah ajang pamer resep warisan dan kesempatan untuk bergosip. Bagi Bu Siti, ini adalah Olimpiade. Matanya berkilat dengan determinasi yang biasanya hanya terlihat pada jenderal yang merencanakan invasi. Ia menyatakan bahwa tahun ini, ia akan menciptakan kue lapis yang tidak hanya lezat, tetapi juga secara fundamental akan mengubah pemahaman manusia tentang ilmu baking soda.
+
+Sementara itu, Pak Budi mendapat tugas yang tak kalah menantang. Pak Broto, ketua juri lomba kue—seorang pensiunan pembalap yang terkenal pemarah dan memiliki mobil klasik Italia yang lebih rewel daripada balita kurang tidur—mempercayakan mobil kesayangannya untuk diservis. "Pastikan suaranya semulus sutra, Budi," geram Pak Broto, "Kalau tidak, jangan harap kuemu itu dapat nilai bagus dariku." Sebuah ancaman yang, dalam ekosistem "Oli & Roti", memiliki bobot diplomatik yang signifikan.
+
+## Reaksi Berantai yang Tak Terhindarkan
+
+Di sinilah hukum entropi—dan mungkin sedikit kecerobohan—memutuskan untuk ikut campur. Agus, yang sedang mencoba menyeimbangkan tugas mengganti oli mobil Pak Broto dan mengayak satu karung baking soda untuk proyek ambisius Bu Siti, mengalami momen kebingungan klasik. Apakah wadah perak mengkilap itu berisi oli sintetis terbaru dengan aditif performa tinggi, ataukah itu batch khusus baking soda "ultra-halus" pesanan Bu Siti dari pemasok misterius di internet? Dalam sepersekian detik keraguan, ia membuat pilihan. Pilihan yang salah.
+
+Akibatnya sungguh spektakuler, meskipun tidak langsung terlihat. Di dapur, adonan kue Bu Siti mulai mengembang. Bukan mengembang biasa, tapi mengembang dengan semangat ekspansionis yang mengkhawatirkan. Adonan itu mulai meluap dari mangkuk, merayap ke meja, dan menunjukkan minat yang tidak sehat pada perkakas dapur lainnya. Bu Siti, alih-alih panik, malah mencatat dengan antusias, "Fase III: Ekspansi Gelembung Tak Terkendali. Potensi aplikasi untuk bantal udara darurat?"
+
+Di bengkel, Pak Budi menyelesaikan servis mobil Pak Broto. Ia menyalakan mesinnya. Anehnya, mesin itu berputar dengan kehalusan yang belum pernah terjadi sebelumnya. Sangat halus, nyaris tanpa suara. Namun, ada sesuatu yang lain. Aroma samar... roti panggang? Dan ketika ia menekan pedal gas, alih-alih raungan khas mesin V12 Italia, yang terdengar adalah serangkaian desisan lembut yang anehnya mirip suara adonan yang sedang dipanggang. "Hmm," gumam Pak Budi, "Mungkin aditif barunya punya efek samping aromatik." Ia mengabaikan serbuk putih halus yang entah bagaimana melapisi bagian dalam karburator. Itu pasti debu biasa, pikirnya.
+
+## Hari Penghakiman (dan Pencicipan)
+
+Hari lomba tiba. Udara dipenuhi aroma gula dan persaingan sengit. Kue Bu Siti, yang sekarang berukuran seperti ban traktor kecil dan memiliki tekstur yang agak... kenyal, dipresentasikan dengan bangga. Para juri lain memandangnya dengan campuran kebingungan dan ketakutan.
+
+Kemudian giliran Pak Broto mencicipi. Ia mengambil sepotong kecil dengan skeptis. Saat kue itu menyentuh lidahnya, ekspresinya berubah. Matanya melebar. "Ini..." bisiknya, "Rasanya... seperti garasi ayahku." Ternyata, ayah Pak Broto adalah seorang mekanik eksentrik yang selalu menyimpan sekantong baking soda di dekat kotak peralatannya untuk membersihkan tumpahan oli, dan sering kali memakan bekal rotinya di sana. Kombinasi samar oli dan baking soda dalam kue Bu Siti (akibat kontaminasi silang yang tak terelakkan di "Oli & Roti") secara tak sengaja memicu nostalgia masa kecilnya yang terlupakan.
+
+Tepat pada saat itu, Pak Budi tiba dengan mobil Pak Broto yang baru diservis untuk menjemputnya. Saat mesin dinyalakan, aroma roti panggang segar menyelimuti area lomba. Mesin itu mendesis lembut, sebuah simfoni mekanis yang anehnya menenangkan. Pak Broto ternganga.
+
+Kue Bu Siti tidak menang hadiah utama, tapi ia menerima penghargaan khusus "Inovasi Tak Terduga dalam Struktur Gluten". Mobil Pak Broto dipuji karena "Performa Mesin Paling Aromatik". "Oli & Roti Pak Budi" menjadi legenda lokal, tempat di mana orang bisa mendapatkan tune-up mesin dan roti tart secara bersamaan, dengan hasil yang selalu di luar dugaan. Agus? Ia akhirnya memutuskan untuk fokus pada satu hal: menulis memoar tentang pengalamannya yang membingungkan. Judul sementaranya: *Hidup di Antara Kunci Inggris dan Pengocok Telur*.
+
+---
+**Illustration:** "A chaotic scene inside a hybrid car workshop and bakery called 'Oli & Roti Pak Budi'. On one side, a classic Italian sports car is on a lift, engine exposed, with faint wisps of steam smelling like fresh bread rising from it, tended by a confused mechanic (Agus) holding both a wrench and a bag labeled 'Super Fine Baking Soda'. On the other side, a cheerful woman (Bu Siti) stands proudly next to a monstrously large, slightly deflated cake that seems to have absorbed several kitchen utensils. The owner (Pak Budi) stands in the middle, sniffing the air contentedly, oblivious to the surrounding absurdity. The overall style should be quirky, colorful, and slightly surreal, capturing a humorous blend of greasy mechanics and floury baking."

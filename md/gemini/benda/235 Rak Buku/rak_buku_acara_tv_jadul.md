@@ -1,0 +1,42 @@
+# Anomali Alfabétis di Sektor Fiksi
+
+### Tentang Sebuah Rak dan Keresahan Geometris
+
+Barnaby Featherstone adalah pria yang hidupnya diatur oleh prinsip-prinsip yang lebih kaku daripada tulang punggung patung perunggu. Prinsip utamanya adalah keteraturan absolut rak bukunya. Ini bukan sekadar rak buku; ini adalah monumen presisi, sebuah pernyataan anti-kekacauan yang menjulang di sudut ruang tamunya yang remang-remang. Setiap buku ditempatkan dengan akurasi milimetrik, diurutkan berdasarkan skema kompleks yang hanya Barnaby sendiri yang pahami sepenuhnya – campuran rumit antara warna sampul (spektrum pelangi terbalik), tinggi buku (dari tertinggi ke terpendek, jelas), tahun terbit (kronologis, tentu saja), lalu sub-kategori alfabetis berdasarkan nama belakang penulis, dan jika ada kesamaan, berdasarkan kata ketiga dalam judul buku (tidak termasuk kata sandang). Sistem ini, menurut Barnaby, adalah puncak efisiensi katalogisasi personal.
+
+Namun, pada suatu Selasa pagi yang seharusnya biasa saja – hari di mana jadwalnya adalah membersihkan debu buku-buku bersampul biru kehijauan dan menyusun ulang koleksi majalah sains fiksi tahun 1980-an – Barnaby merasakan ada yang tidak beres. Rak bukunya, benteng keteraturannya, tampak… *miring*. Bukan miring secara fisik, oh tidak, Barnaby sudah memeriksanya dengan waterpas laser presisi tinggi yang biasa ia gunakan untuk memastikan lukisan pemandangan domba di dindingnya tergantung dengan kerataan absolut. Ini adalah kemiringan yang lebih subtil, lebih *konseptual*. Seolah-olah rak itu sendiri sedang mempertanyakan tujuan keberadaannya, atau mungkin hanya sedikit lelah menahan beban koleksi lengkap novel detektif Skandinavia.
+
+Kegelisahan ini mulai merayapinya semalam, tepat setelah ia selesai menonton maraton episode klasik "Kapten Zoom dan Misteri Planet Keju". Acara itu, sebuah mahakarya televisi hitam-putih dari era ketika efek khusus dibuat dari benang pancing dan antusiasme murni, selalu meninggalkan kesan mendalam pada Barnaby. Episode terakhir yang ditontonnya menampilkan Kapten Zoom yang mencoba memecahkan kode alien menggunakan pola susunan batu bata di dinding sebuah kuil kuno. Dan sekarang, rak bukunya tampak mengirimkan pesan serupa, sebuah teka-teki kayu dan kertas yang menuntut untuk dipecahkan.
+
+### Investigasi di Lorong Literatur Pribadi
+
+"Ini pasti ada hubungannya dengan episode 47," gumam Barnaby pada dirinya sendiri, sambil mondar-mandir di depan rak buku seperti seorang detektif swasta yang kehabisan kopi. "Saat alien Glarghon mencoba menyabotase generator realitas menggunakan frekuensi subsonik yang hanya memengaruhi objek persegi panjang berwarna cokelat." Rak bukunya, tentu saja, adalah objek persegi panjang berwarna cokelat. Kebetulan? Barnaby tidak percaya pada kebetulan, terutama jika melibatkan potensi sabotase alien terhadap koleksi sastra klasiknya.
+
+Langkah pertama dalam investigasinya adalah interogasi. Tentu saja, buku tidak bisa bicara (sebuah fakta yang kadang disesali Barnaby), tetapi ia yakin mereka bisa memberikan petunjuk non-verbal. Ia mulai dengan memeriksa buku-buku di area yang tampak paling "miring" secara konseptual – sektor fiksi ilmiah antara huruf L dan M.
+
+"Baiklah, Tuan Le Guin," katanya pada salinan *The Left Hand of Darkness* yang sampulnya sedikit usang. "Apakah Anda melihat sesuatu yang tidak biasa tadi malam? Mungkin getaran aneh? Perubahan suhu mendadak? Keinginan tiba-tiba untuk berpindah ke rak genre fantasi?" Buku itu tetap diam, seperti biasanya. Barnaby menghela napas. Saksi yang tidak kooperatif.
+
+Ia kemudian beralih ke metode Kapten Zoom: mencari pola di tempat yang tidak terduga. Mungkin susunan buku itu sendiri membentuk pesan tersembunyi? Ia mencoba membaca judul-judul buku secara vertikal, horizontal, bahkan diagonal. "Dune… Ender's Game… Foundation… Brave New World…" Hasilnya hanya sekumpulan judul buku fiksi ilmiah yang hebat, bukan kode rahasia antar galaksi. Mengecewakan.
+
+Inspirasi datang saat ia teringat adegan lain dari "Kapten Zoom", di mana sang kapten menggunakan pantulan sinar laser dari gesper sabuknya untuk membaca tulisan di dinding gua yang gelap. Barnaby bergegas mengambil cermin cukur ayahnya dan mulai mengarahkannya ke rak buku dari berbagai sudut, berharap menangkap anomali visual atau mungkin refleksi wajah alien Glarghon yang sedang mengintip dari balik novel Tolstoy. Yang ia lihat hanyalah pantulan wajahnya sendiri yang tampak semakin bingung dan sedikit putus asa.
+
+### Penemuan yang Renyah dan Agak Berminyak
+
+Setelah berjam-jam melakukan analisis rak buku yang sia-sia, Barnaby memutuskan untuk istirahat sejenak. Ia membuat secangkir teh Earl Grey (disaring dua kali, kantong teh direndam tepat selama 3 menit 15 detik) dan meraih sekaleng biskuit jahe kesukaannya – merek "Nostalgia Bites", yang kemasannya menampilkan gambar-gambar buram dari acara TV jadul. Sambil menggigit biskuit ketiganya, matanya secara tidak sengaja tertuju pada rak paling bawah, tempat buku-buku yang kurang fotogenik atau berukuran aneh disimpan.
+
+Di sana, terselip di antara buku panduan memperbaiki keran bocor dan kamus bahasa Esperanto, ada sebuah buku resep masakan tua warisan neneknya. Sampulnya bergambar puding karamel yang tampak mencurigakan, jenis makanan penutup yang populer di era ketika gelatin dianggap sebagai puncak inovasi kuliner. Dan tiba-tiba, Barnaby menyadarinya. Puding karamel itu! Bentuknya yang sedikit miring dan warnanya yang cokelat keemasan… hampir persis sama dengan "Artefak Kekuatan Kuno" berbentuk jeli yang menjadi pusat plot di episode terakhir "Kapten Zoom"!
+
+Apakah mungkin… tidak, itu terlalu absurd. Tapi semakin Barnaby memikirkannya, semakin masuk akal (dalam kerangka logikanya yang unik). Mungkin saja, saat ia menonton episode semalam dengan penuh konsentrasi, sambil mengunyah biskuit jahe (yang menurut iklan di kalengnya "membawa Anda kembali ke masa lalu"), otaknya secara tidak sadar memproyeksikan citra puding karamel kosmik itu ke rak bukunya? Dan "kemiringan konseptual" itu hanyalah efek samping dari kombinasi nostalgia acara TV, gula berlebih, dan imajinasi yang terlalu aktif?
+
+Teori alternatif muncul: mungkin biskuit jahe itu sendiri pelakunya. Di bagian belakang kaleng, dengan huruf super kecil yang hampir tak terbaca, tertulis: *"Peringatan: Konsumsi berlebihan dapat menyebabkan distorsi persepsi ringan terhadap objek persegi panjang dan keinginan tak tertahankan untuk mengenakan celana cutbray."* Barnaby melirik celana korduroi cokelatnya. Syukurlah, masih lurus.
+
+### Kembalinya Keseimbangan (atau Semacamnya)
+
+Dengan "penjelasan" yang agak goyah namun cukup memuaskan ini, Barnaby merasa beban di pundaknya terangkat. Ia menatap rak bukunya sekali lagi. Anehnya, "kemiringan konseptual" itu tampak sudah berkurang, hampir lenyap. Mungkin hanya ilusi optik, atau mungkin rak bukunya merasa lega karena tidak lagi dicurigai sebagai portal alien.
+
+Barnaby dengan hati-hati meletakkan kembali kaleng biskuit jahe di lemari dapur, memutuskan untuk membatasi konsumsinya hanya pada hari-hari ketika ia tidak berencana melakukan analisis geometris mendalam pada perabot rumah tangga. Ia kembali ke rak bukunya, mengambil kemoceng bulu ayamnya, dan melanjutkan jadwal pembersihan debu Selasa pagi dengan semangat baru.
+
+Rak buku itu berdiri tegak dan lurus (setidaknya menurut persepsi Barnaby sekarang), sebuah monumen keteraturan yang kembali damai. Meskipun, jauh di lubuk hatinya, Barnaby tidak bisa menahan diri untuk bertanya-tanya apakah buku resep neneknya itu benar-benar hanya buku resep biasa. Mungkin lain kali ia akan mencoba membuat puding karamel itu. Siapa tahu, mungkin rasanya benar-benar… kosmik.
+
+---
+**Illustration:** "A middle-aged man, Barnaby, wearing slightly-too-tight corduroy trousers and a cardigan, peers intently at a perfectly organized bookshelf using a shaving mirror held at an odd angle. On a nearby vintage TV screen, a blurry black-and-white image of a cheesy sci-fi captain (like Captain Zoom) is visible. An open can of 'Nostalgia Bites' ginger biscuits sits on a small table, one biscuit half-eaten. The bookshelf itself seems to subtly warp or shimmer near a very old cookbook with a wobbly caramel pudding on the cover."

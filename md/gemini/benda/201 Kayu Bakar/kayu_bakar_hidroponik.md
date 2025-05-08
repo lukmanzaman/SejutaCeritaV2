@@ -1,0 +1,48 @@
+# Dekrit Daun dan Jelaga
+
+## Ketika Logika Membakar Diri
+
+Barnaby Klump adalah pria yang mendambakan ketidakjelasan. Bukan dalam arti filosofis yang rumit, tetapi lebih pada keinginan sederhana agar namanya tidak pernah muncul di daftar mana pun, baik itu daftar pemenang undian berhadiah blender atau, yang lebih ditakutinya, daftar tugas wajib dari Dewan Kota Prapanggang. Sayangnya, pagi itu, sebuah amplop berwarna hijau limau yang mencurigakan—warna yang hanya bisa dipilih oleh komite yang terlalu banyak minum teh herbal—tergeletak di keset pintunya, mengakhiri periode damai Barnaby yang berharga.
+
+Amplop itu berisi Dekrit No. 9-Omega-Plus: "Inisiatif Sinergi Ekologis Terpadu Prapanggang". Di dalamnya, dengan bahasa birokrasi yang begitu berbunga-bunga hingga nyaris mencekik dirinya sendiri, tertulis bahwa setiap warga kini *diwajibkan* memasang dua hal: sebuah tungku pembakar kayu bersertifikat (lengkap dengan cerobong asap standar SNI 7X-Revisi-Entah-Apa) dan sebuah unit hidroponik vertikal model "Tunas Mandiri 3000". Tujuannya, menurut Agnes Periwinkle, Kepala Satgas Inisiatif Hijau yang antusiasmenya berbanding terbalik dengan pemahamannya tentang fisika dasar, adalah untuk "menjembatani kearifan lokal pembakaran biomassa dengan efisiensi agrikultur modern demi ketahanan pangan dan jejak karbon yang membingungkan secara positif." Barnaby hanya bisa mendesah. Api dan air. Diwajibkan. Bersama-sama. Di rumahnya yang mungil. Logika telah resmi mengundurkan diri dari jabatannya.
+
+## Pakar Lokal dan Material Meragukan
+
+Proses instalasi adalah mimpi buruk logistik. Pak Bejo, tukang serabutan lokal yang filosofi kerjanya adalah "kalau bisa diperbaiki dengan lakban, kenapa repot?", dipanggil untuk tugas ganda yang mustahil ini. "Oh, tungku kayu *dan* rak air?" katanya, menggaruk dagunya yang tampaknya permanen tertutup debu serbuk gergaji. "Bisa, Pak. Nanti tungkunya kita taruh dekat jendela, biar asapnya bisa sekalian kasih 'aroma pedesaan' ke selada Bapak."
+
+Pak Bejo memasang tungku dengan efisiensi seorang pria yang dibayar per jam, bukan per hasil. Cerobong asapnya sedikit miring, memberikan kesan artistik yang tidak diminta pada fasad rumah Barnaby. Unit hidroponik "Tunas Mandiri 3000", yang pada dasarnya adalah sekumpulan pipa PVC putih yang dirangkai dengan kemiripan samar pada kerangka ikan paus kecil, dipasang di dinding seberangnya. Untuk sumber energi pompanya, Pak Bejo menyambungkannya ke stopkontak terdekat dengan kabel ekstensi berwarna oranye terang yang meliuk-liuk di lantai seperti ular piton malas.
+
+Bagian terpenting, tentu saja, adalah kayu bakar bersertifikat. Pak Bejo membongkar sekarung kayu dari gerobaknya. "Ini spesial, Pak," katanya bangga. "Kayu Mahoni Super Kering Angin. Agak bau sangit memang kalau dibakar, tapi kata pemasoknya (yang kebetulan sepupu jauh istri ketua dewan kota), itu 'aroma efisiensi termal'. Bagus buat pemanasan *dan*... eh... sinergi." Barnaby memperhatikan kayu-kayu itu tampak sedikit lembap dan mengeluarkan getah aneh berwarna gelap. Dia memutuskan untuk tidak bertanya lebih lanjut. Beberapa misteri lebih baik dibiarkan terpendam dalam kebodohan yang membahagiakan.
+
+## Perspektif Tetangga Kompetitif
+
+Di seberang jalan, Bu Susi menyambut Dekrit 9-Omega-Plus dengan semangat kompetitif yang biasanya ia curahkan untuk lomba menghias tumpeng 17 Agustusan. Baginya, ini bukan beban, melainkan tantangan. "Hidroponik? Dengan sentuhan asap?" gumamnya pada kucingnya yang tampak tidak peduli, seraya menatap unit "Tunas Mandiri 3000" miliknya dengan mata berbinar. "Ini kesempatan emas! Bayangkan, tomat ceri dengan *finish* smoky yang halus! Para juri Lomba Kebun Terhijau tahun ini tidak akan tahu apa yang menimpa mereka!"
+
+Bu Susi mulai bereksperimen. Dia mengatur jadwal pembakaran tungkunya agar asap yang keluar dari cerobong (yang dipasang Pak Bejo dengan kemiringan serupa seperti milik Barnaby) bisa sedikit 'mampir' ke rak hidroponiknya sebelum tertiup angin. Dia mencatat dengan cermat: "Senin: aroma mahoni ringan, pertumbuhan daun selada +0.2 cm. Selasa: pembakaran lebih intens, sedikit layu di ujung daun bayam, tapi warna lebih 'misterius'. Rabu: coba kayu rambutan (tidak bersertifikat, jangan bilang siapa-siapa), tomat mulai berkerut aneh." Buku catatannya penuh dengan grafik dan spekulasi tentang korelasi antara jenis asap dan kerenyahan sayuran.
+
+## Absurditas yang Terstruktur
+
+Kehidupan di Prapanggang kini diatur oleh dua siklus yang saling bertentangan: jadwal pembakaran kayu wajib (Selasa, Kamis, Sabtu malam, pukul 19.00-21.00, untuk 'pemanasan komunal terdistribusi') dan jadwal pemberian nutrisi hidroponik (setiap 3 jam sekali, dikendalikan oleh timer elektronik murah buatan pabrik yang namanya terdengar seperti batuk). Aturan tambahan mulai bermunculan dari kantor Agnes Periwinkle: laporan mingguan "Analisis Aroma Sayuran" (dengan skala 1-5 dari "Segar Alami" hingga "Berpotensi Membingungkan Serangga"), dan denda bagi siapa saja yang cerobong asapnya mengeluarkan asap berwarna "kurang artistik".
+
+Kemudian, gangguan kecil mulai terjadi. Lampu pompa hidroponik Barnaby berkedip-kedip secara sporadis. Milik Bu Susi mengeluarkan suara mendengung aneh sebelum mati sesaat. Awalnya, semua orang menyalahkan jaringan listrik PLN yang memang terkenal suka iseng, atau tikus yang mungkin tertarik pada rasa nutrisi hidroponik. Beberapa bahkan curiga ada sabotase antar tetangga yang iri dengan prospek panen sayuran berasap. Teori konspirasi beredar lebih cepat daripada pertumbuhan kangkung di unit Tunas Mandiri 3000. Kecurigaan terhadap tetangga sebelah yang baru saja memasang panel surya (jelas-jelas menentang semangat pembakaran kayu komunal!) sempat menguat.
+
+## Kompetisi Berasap dan Kegagalan Total
+
+Hari Lomba Kebun Terhijau tiba. Panggung kecil didirikan di alun-alun kota, tepat di depan kantor Dewan. Agnes Periwinkle, mengenakan blus hijau limau yang serasi dengan amplop dekrit, bersiap memberikan pidato. Bu Susi dengan bangga memajang selada hidroponiknya yang berwarna abu-abu pucat namun, menurutnya, memiliki "karakter rasa yang kompleks dan menantang". Barnaby berdiri di belakang kerumunan, berharap bisa menyelinap pulang lebih awal.
+
+Tepat ketika Agnes memulai pidatonya dengan kalimat, "Saudara-saudari pecinta sinergi ekologis! Hari ini kita merayakan perpaduan harmonis antara api leluhur dan air masa depan...", terjadilah. Satu per satu, dengan bunyi 'klik' yang menyedihkan, lampu indikator pada setiap unit "Tunas Mandiri 3000" yang dipajang di alun-alun (dan, seperti yang kemudian diketahui, di seluruh Prapanggang) padam. Pompa-pompa terdiam. Keheningan canggung menyelimuti kerumunan, hanya dipecahkan oleh suara batuk kecil dari cerobong asap Balai Kota yang baru saja dinyalakan sesuai jadwal.
+
+## Penjelasan dari Sumber Tak Terduga
+
+Dalam kekacauan yang terjadi kemudian, di mana Agnes mencoba meyakinkan semua orang bahwa ini adalah "simulasi pemadaman terencana untuk menguji ketahanan sistem", Pak Bejo, yang sedang sibuk mencoba memperbaiki salah satu pompa dengan plester, bergumam pada Barnaby.
+
+"Sudah saya duga," katanya pelan, menunjuk ke arah kepulan asap dari Balai Kota yang menggunakan kayu bakar bersertifikat yang sama. "Kayu Mahoni Super Kering Angin itu, Pak. Getahnya aneh. Kalau dibakar bareng-bareng kayak jadwal wajib itu, asapnya mengandung partikel logam mikro. Tidak berbahaya buat manusia, tapi rupanya partikel itu bikin hubungan pendek di chip kontrol pompa hidroponik murahan ini. Semakin banyak yang bakar, semakin pekat partikelnya di udara, semakin cepat pompanya korslet." Dia mengangkat bahu. "Jadi, 'sinergi ekologis'-nya itu secara harfiah menggoreng sistemnya sendiri dari dalam."
+
+Penjelasan itu begitu sederhana, begitu bodoh, namun sangat masuk akal dalam konteks Prapanggang. Bukan sabotase, bukan PLN, bukan tikus. Hanya kayu bakar bersertifikat yang, dalam upayanya untuk 'bersinergi' dengan teknologi hidroponik, justru melumpuhkannya melalui asapnya sendiri.
+
+## Epilog yang Tidak Terlalu Hijau
+
+Dekrit 9-Omega-Plus diam-diam direvisi menjadi Rekomendasi 9-Omega-Minus-Opsional. Agnes Periwinkle mengklaim keberhasilan "mengidentifikasi dinamika inter-sistem tak terduga" dan segera mengalihkan perhatiannya pada proyek baru: "Optimalisasi Penggunaan Lumut Tembok sebagai Sumber Protein Alternatif". Bu Susi menatap sedih selada abu-abunya, meratapi potensi kemenangan yang hilang. Barnaby Klump menghabiskan akhir pekannya dengan tenang, membongkar unit hidroponik dan menumpuk kayu bakar (yang kini ia gunakan hanya untuk memanggang sosis sesekali) di sudut gudang. Pak Bejo? Dia sibuk berkeliling menawarkan jasa "Pemasangan Filter Anti-Ion Asap" untuk unit hidroponik, dengan harga diskon khusus untuk korban Dekrit 9-Omega-Plus. Kehidupan di Prapanggang kembali normal, atau setidaknya, kembali ke tingkat absurditas yang biasa mereka jalani.
+
+---
+**Illustration:** "A slightly bewildered man in pajamas (Barnaby Klump) staring helplessly at a chaotic setup in his living room: a crookedly installed wood-burning stove with smoke gently wafting towards a flimsy PVC hydroponic rack growing sad, greyish lettuce. Nearby, a roll of duct tape lies suggestively close to both installations. Outside the window, a neighbour (Bu Susi) is enthusiastically fanning smoke from her chimney towards her own hydroponic unit with a determined expression. The overall mood is one of comical despair and suburban absurdity."

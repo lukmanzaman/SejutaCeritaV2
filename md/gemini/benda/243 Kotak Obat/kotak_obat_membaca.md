@@ -1,0 +1,118 @@
+# Wahyu dari Blister Pil Koplo Generik
+
+Pak Sobirin, seorang pensiunan petugas pos yang terhormat di Kampung Pusing Tujuh Keliling, menemukan dirinya dalam sebuah krisis personal yang sunyi namun mendalam: kacamata bacanya, teman setianya selama dekade terakhir dalam mengurai kerumitan struk belanjaan dan jadwal acara televisi, telah menghilang tanpa jejak. Kehilangan ini membawanya pada sebuah perjalanan penemuan yang tak terduga, membawanya dari kebosanan pensiun menuju ranah pencerahan farmasi, semua berkat sebuah kotak sereal sarapan yang terlupakan dan sepotong plastik pembesar murahan di dalamnya. Dunia tersembunyi dalam cetakan kecil di kotak obat menunggunya.
+
+## Bab Satu: Hilangnya Kacamata dan Penemuan Lensa Sereal
+
+Semuanya dimulai pada suatu Selasa pagi yang gerahnya tak tertahankan, jenis pagi di mana aspal jalanan tampak berkilauan seperti fatamorgana dan satu-satunya aktivitas yang masuk akal adalah duduk diam sambil mengipasi diri dengan kalender dinding bergambar pemandangan Telaga Warna tahun 1998. Pak Sobirin, setelah sarapan bubur sumsum hambar buatan sendiri (resep warisan almarhumah istrinya yang selalu ia curigai sengaja dibuat hambar agar ia tidak terlalu banyak makan), hendak memulai ritual paginya: membaca koran lokal, "Suara Pusing Tujuh Keliling," yang terkenal karena kolom teka-teki silangnya yang mustahil dipecahkan dan berita utama yang seringkali tentang ayam tetangga yang hilang atau konspirasi harga cabai rawit.
+
+Namun, kacamata bacanya—yang biasanya tergeletak manis di atas meja ruang tamu, di sebelah toples kerupuk udang yang isinya lebih banyak angin daripada kerupuk—lenyap. Pak Sobirin menggeledah seluruh rumah petaknya yang sederhana. Ia memeriksa kolong tempat tidur (hanya menemukan debu purba dan seekor cicak yang tampak sama bingungnya), di dalam kulkas (siapa tahu?), bahkan di dalam sepatu bot karetnya yang sudah lima tahun tidak dipakai. Nihil. kepanikan ringan mulai menjalar. Bagaimana ia bisa mengetahui skor pertandingan sepak bola tarkam semalam atau membaca gosip terbaru tentang Lurah yang diduga memelihara tuyul berbentuk hamster?
+
+Di tengah keputusasaan, matanya tertuju pada sebuah kotak sereal sarapan merek "Kriuk Kosmik" yang teronggok di sudut dapur, peninggalan kunjungan cucunya bulan lalu. Dengan ingatan samar tentang "hadiah gratis di dalam," Pak Sobirin merobek kotak itu dengan semangat arkeolog yang menemukan artefak langka. Dan di sanalah ia: sebuah kaca pembesar plastik kecil, sedikit tergores, dengan gagang berwarna oranye neon yang menyilaukan. Harapan membuncah.
+
+Ia segera mengarahkan lensa murah itu ke koran. Hasilnya mengecewakan. Huruf-huruf koran tampak buram dan bergoyang seperti penari perut kelelahan. Namun, ketika ia secara tak sengaja mengarahkan lensa itu ke kotak obat batuk "Obat Batuk Cap Merpati Kesasar" yang tergeletak di meja, sesuatu yang ajaib terjadi. Tulisan super kecil di bagian komposisi dan efek samping—tulisan yang biasanya ia abaikan sebagai gumaman hukum yang tak relevan—menjadi jelas, tajam, dan entah bagaimana... menarik. Kata-kata seperti "Phenylephrine HCl," "Guaifenesin," dan peringatan "Dapat menyebabkan kantuk, jangan mengemudi" tampak melompat dari kemasan, seolah-olah menyimpan rahasia alam semesta. Di momen itulah, tanpa ia sadari, Pak Sobirin telah menemukan panggilan hidupnya yang baru. Koran pagi itu terlupakan, tergantikan oleh prospektus farmasi yang jauh lebih menggoda.
+
+## Bab Dua: Ensiklopedia Efek Samping
+
+Ketertarikan awal Pak Sobirin dengan tulisan kecil di kotak obat batuk dengan cepat berkembang menjadi obsesi penuh. Rumah petaknya perlahan berubah menjadi semacam perpustakaan farmasi alternatif. Ia mulai mengumpulkan segala macam kemasan obat bekas: blister pil "Panadong Ekstra" (parodi dari Panadol Extra), botol sirop "Antimasukangin Zuper" (parodi dari Antangin JRG), tube salep gatal "Kulit Mulus Tanpa Garuk" (yang ironisnya membuat kulitnya sedikit merah), bahkan beberapa strip tablet vitamin C kedaluwarsa peninggalan program kesehatan desa tahun lalu.
+
+Dengan kaca pembesar oranye neonnya yang setia, ia menghabiskan berjam-jam membungkuk di atas meja makannya, menyalin dengan cermat setiap kata dari bagian "Indikasi," "Kontraindikasi," "Efek Samping," dan "Peringatan Perhatian" ke dalam sebuah buku besar berdebu yang dulunya ia gunakan untuk mencatat pengeluaran bulanan (dan yang sebagian besar halamannya kosong setelah bulan ketiga).
+
+Bagi Pak Sobirin, ini bukan sekadar membaca; ini adalah proses dekripsi, penerjemahan wahyu ilahi yang disamarkan dalam jargon medis. Ia mulai mengembangkan interpretasi filosofisnya sendiri. "Dapat menyebabkan kantuk," misalnya, tidak lagi berarti sekadar rasa ingin tidur. Baginya, itu adalah undangan untuk mencapai "Kesadaran Delta," sebuah kondisi meditatif mendalam di mana seseorang bisa berkomunikasi dengan arwah leluhur atau, setidaknya, melupakan sejenak tagihan listrik yang membengkak.
+
+Istilah "Pusing" atau "Sakit kepala ringan," yang tercantum sebagai efek samping hampir di semua obat, dianggapnya sebagai "Turbulensi Spiritual," tanda bahwa jiwa sedang menyesuaikan diri dengan frekuensi kosmik yang lebih tinggi. Ia bahkan membuat bagan kompleks yang menghubungkan berbagai bahan aktif obat dengan elemen alam: Parasetamol adalah elemen "Air Penenang," Ibuprofen adalah "Api Pereda Nyeri," sementara Dekstrometorfan HBr jelas merupakan manifestasi dari "Udara Penghenti Getaran Tenggorokan."
+
+Ia mulai melihat pola di mana-mana. Pengulangan peringatan "Simpan di tempat sejuk dan kering, jauhkan dari jangkauan anak-anak" diinterpretasikannya sebagai mantra pelindung universal, sebuah formula sakral untuk menjaga ketertiban domestik dan kosmik. Ia bahkan mulai menganalisis jenis huruf yang digunakan pada kemasan. "Lihat," katanya pada cicak yang kebetulan lewat di dinding, sambil menunjuk tulisan "EXP DATE" pada sebuah blister, "Font sans-serif yang tegas ini menyiratkan keniscayaan waktu, kerapuhan eksistensi kita di hadapan tanggal kedaluwarsa!" Cicak itu hanya berkedip, mungkin setuju, mungkin juga tidak peduli.
+
+Kegiatannya ini tidak luput dari perhatian. Suara gumamannya yang penuh istilah medis aneh ("Awas interaksi dengan inhibitor monoamine oxidase!") dan kebiasaannya menata blister-blister pil kosong dalam formasi yang menyerupai rasi bintang di lantai ruang tamunya mulai menarik perhatian tetangga, terutama satu orang: Bu Menik.
+
+## Bab Tiga: Intervensi Warung Sehat Sentosa
+
+Bu Menik adalah pemilik "Warung Sehat Sentosa," sebuah institusi lokal di Kampung Pusing Tujuh Keliling yang namanya sedikit menipu. Warungnya lebih mirip museum produk-produk kesehatan alternatif yang meragukan dan camilan yang tanggal kedaluwarsanya seringkali dianggap sebagai "saran" daripada "peraturan." Mulai dari "Jamu Kuat Cap Tapir Terbang" (yang gambarnya tapir bersayap sedang mengangkat barbel) hingga "Teh Daun Pintu Ajaib" (yang bahannya benar-benar daun pintu tua yang diseduh), Bu Menik adalah otoritas kesehatan swadaya di kampung itu, setidaknya menurut dirinya sendiri.
+
+Ia sudah mengamati Pak Sobirin selama beberapa minggu dengan kecurigaan yang semakin besar. Awalnya ia mengira Pak Sobirin hanya sedang bosan di masa pensiunnya. Tapi ketika ia melihat Pak Sobirin mencoba "membaca" aura sebotol obat tetes mata menggunakan kaca pembesar serealnya sambil bergumam tentang "konspirasi glaukoma," Bu Menik memutuskan sudah waktunya untuk bertindak.
+
+"Pak Sobirin," sapanya suatu sore, muncul di depan pintu rumah Pak Sobirin seperti agen rahasia kesehatan, membawa sebotol cairan keruh berwarna kecoklatan. "Kelihatannya Bapak kurang sehat. Banyak pikiran, ya? Ini saya bawakan 'Tonik Penjernih Akal Budi Cap Kura-kura Meditasi'. Dijamin langsung *plong*!"
+
+Pak Sobirin, yang sedang asyik mendekripsi peringatan pada kemasan obat diare ("Jangan digunakan lebih dari 2 hari atau jika disertai demam tinggi"), menatap Bu Menik dengan pandangan yang biasa ia tujukan pada brosur asuransi jiwa yang rumit. "Terima kasih, Bu Menik," katanya datar. "Tapi saya sedang dalam proses pencerahan farmakologis. Justru akal budi saya sedang sangat jernih, setajam peringatan interaksi obat ini."
+
+Bu Menik mendengus. "Pencerahan kok dari kotak obat, Pak? Itu isinya kimia semua. Bahaya! Mending minum ini, alami. Dibuat dari embun pagi di daun talas pilihan dan rendaman kumis lele albino."
+
+"Bu Menik," Pak Sobirin membalas dengan kesabaran seorang guru yang menjelaskan aljabar pada marmut, "Justru di dalam 'kimia' inilah terletak kebenaran tersembunyi. 'Kontraindikasi' ini, misalnya, pada dasarnya adalah peta jalan spiritual untuk menghindari jebakan duniawi. 'Konsultasikan dengan dokter' adalah ajakan untuk introspeksi mendalam."
+
+Percakapan mereka berlangsung seperti dialog antara dua stasiun radio yang berbeda frekuensi. Bu Menik bersikeras bahwa Pak Sobirin telah 'kemasukan angin duduk digital' atau 'terkena sihir bungkus obat'. Pak Sobirin, di sisi lain, menganggap Bu Menik sebagai jiwa yang belum tercerahkan, masih terperangkap dalam ilusi 'herbalisme naif' dan belum memahami 'elegansi molekuler' dari sebuah tablet salut selaput.
+
+Setiap kali Bu Menik datang membawa ramuan baru—seperti "Pil Anti Ngelantur Ekstrak Jangkrik Malam" atau "Losion Pengusir Pikiran Aneh Beraroma Terasi"—Pak Sobirin akan menerimanya dengan sopan, lalu diam-diam menggunakannya untuk membersihkan kaca pembesarnya atau sebagai pupuk untuk tanaman lidah buayanya yang sekarat. Intervensi Bu Menik, alih-alih menyembuhkan, justru semakin memperkuat keyakinan Pak Sobirin bahwa ia berada di jalur yang benar, jalur yang tidak semua orang (terutama penjual jamu tapir terbang) bisa pahami.
+
+## Bab Empat: Kucing Oren Sang Resi Farmasi
+
+Di tengah pusaran interpretasi farmakologis dan intervensi herbal Bu Menik, muncul satu sosok lagi yang memainkan peran penting dalam pencarian pencerahan Pak Sobirin: seekor Kucing Oren liar yang entah dari mana mulai sering nongkrong di teras rumahnya. Kucing ini bukan kucing biasa; ia memiliki tatapan mata yang dalam dan penuh pemahaman (atau mungkin hanya kantuk), serta kebiasaan unik untuk tidur di atas tumpukan buku besar catatan Pak Sobirin.
+
+Pak Sobirin, dalam logikanya yang semakin lentur, dengan cepat menyimpulkan bahwa Kucing Oren ini bukanlah hewan biasa. Ia pasti seorang "Resi Farmasi," jiwa bijak yang bereinkarnasi dalam bentuk kucing untuk membimbingnya. Ia mulai memanggilnya "Profesor Meong."
+
+Interaksi mereka menjadi bagian integral dari ritual membaca Pak Sobirin. Sebelum mulai mendekripsi selembar brosur obat baru, ia akan membacakan judul dan indikasi utamanya kepada Profesor Meong. Jika kucing itu mendengkur, itu pertanda baik; obat itu mungkin mengandung "vibrasi positif." Jika kucing itu menguap lebar, itu adalah peringatan halus akan potensi "efek samping metafisik."
+
+Suatu hari, Pak Sobirin sedang berjuang memahami bagian "Farmakokinetik" dari sebuah obat penurun kolesterol. Istilah seperti "absorpsi," "distribusi," "metabolisme," dan "ekskresi" terasa begitu rumit. Ia membacakannya dengan suara keras kepada Profesor Meong yang sedang tertidur pulas di atas tumpukan blister kosong. Tiba-tiba, sang profesor terbangun, meregangkan tubuh dengan anggun, lalu berjalan ke arah botol obat dan dengan sengaja menyenggolnya hingga jatuh ke lantai. Botol itu pecah, menumpahkan beberapa tablet putih kecil.
+
+Pak Sobirin terkesiap. Awalnya ia mengira itu kecelakaan. Tapi kemudian ia melihat tatapan Profesor Meong. Itu bukan tatapan acak; itu tatapan penuh makna! "Ah, saya mengerti!" seru Pak Sobirin. "Profesor Meong menunjukkan bahwa proses farmakokinetik ini, seperti tablet yang pecah dan tersebar, adalah metafora tentang bagaimana pengetahuan tersebar di alam semesta! Distribusi! Metabolisme ide! Ekskresi dogma lama! Sungguh brilian!" Ia segera mencatat wahyu ini di buku besarnya, sementara Profesor Meong dengan santai mulai menjilati kakinya, puas dengan pekerjaannya (atau mungkin hanya karena ada debu).
+
+Di lain waktu, ketika Pak Sobirin sedang merenungkan makna tanggal kedaluwarsa ("EXP 07 2025") pada sebuah strip vitamin, Profesor Meong melompat ke pangkuannya dan mengeluarkan suara "Mrrrreow" yang panjang dan melodius. "Tentu saja!" Pak Sobirin bergumam. "Bukan 'expire', tapi 'eks-pirience'! Pengalaman masa lalu! Angka 07 melambangkan kesempurnaan spiritual, dan 2025 adalah tahun pencerahan kolektif! Terima kasih, Profesor!"
+
+Kehadiran Kucing Oren memberikan lapisan legitimasi absurd pada pencarian Pak Sobirin. Ia tidak lagi merasa sendirian dalam usahanya. Ia memiliki seorang mentor, seorang guru spiritual berkumis dan berbulu oranye, yang komunikasinya mungkin sedikit ambigu tapi selalu dianggap mendalam. Bu Menik, tentu saja, hanya melihat seekor kucing liar pemalas yang beruntung mendapatkan makanan gratis dan tempat tidur yang nyaman di atas tumpukan sampah medis.
+
+## Bab Lima: Komunitas Pembaca Komposisi
+
+Kabar tentang "kebijaksanaan baru" Pak Sobirin dan kehadiran "Profesor Meong" yang misterius mulai menyebar pelan-pelan di Kampung Pusing Tujuh Keliling, seperti efek samping ruam kulit ringan. Beberapa tetangga yang awalnya hanya menganggapnya sedikit eksentrik mulai merasa penasaran. Ada Pak RT, seorang pria kurus yang menderita insomnia kronis dan selalu mencari solusi di luar obat tidur generik. Ada juga Ibu-ibu dari kelompok arisan "Melati Mekar Merana" yang bosan dengan gosip yang itu-itu saja dan mencari sensasi intelektual baru.
+
+Mereka mulai mendatangi rumah Pak Sobirin pada sore hari, awalnya dengan alasan meminjam gula atau menanyakan kabar, tapi akhirnya duduk bersila di tikar pandan di ruang tamunya, mendengarkan Pak Sobirin menguraikan makna tersembunyi di balik label obat batuk anak-anak.
+
+Pak Sobirin, yang kini merasa seperti seorang filsuf garda depan, dengan senang hati berbagi penemuannya. Ia mengadakan "Sesi Tafsir Farmasi" informal. "Lihat instruksi ini," katanya sambil mengangkat botol sirop obat demam, "'Kocok dahulu sebelum diminum.' Ini bukan sekadar instruksi praktis, saudara-saudara! Ini adalah panggilan untuk 'mengguncang' kemapanan dalam hidup kita! Kita harus mengaduk potensi terpendam sebelum 'meminum' sari pati kehidupan!"
+
+Para pengikut barunya manggut-manggut penuh kekaguman, meskipun mungkin tidak sepenuhnya paham. Pak RT mulai melihat pola tanggal kedaluwarsa pada kaleng sarden sebagai ramalan nasib. Ibu-ibu arisan mulai berdebat sengit tentang superioritas filosofis antara kemasan tablet "Panadong Biru" (melambangkan ketenangan samudra) versus "Panadong Merah" (melambangkan gairah penyembuhan). Mereka bahkan memulai proyek ambisius: membuat peta silsilah semua merek obat generik yang diproduksi oleh "Kimia Farma Palsu" (parodi dari Kimia Farma), mencoba melacak "garis keturunan spiritual" dari parasetamol.
+
+Bu Menik menyaksikan perkembangan ini dengan campuran antara ngeri dan geli. "Komunitas Pembaca Komposisi," begitu mereka menamakan diri, dilihatnya sebagai puncak kegilaan kolektif. Ia mencoba menyabotase pertemuan mereka dengan menyetel lagu dangdut koplo volume maksimal dari warungnya atau menawarkan sampel gratis "Keripik Hempas Stres Rasa Empedu Onta" selama sesi tafsir berlangsung. Namun, usahanya sia-sia. Komunitas itu terus berkembang, didorong oleh keyakinan Pak Sobirin dan tatapan penuh teka-teki dari Profesor Meong.
+
+## Bab Enam: Wahyu Lensa Kosmik
+
+Puncak dari perjalanan spiritual-farmakologis Pak Sobirin terjadi pada suatu malam bulan purnama, ketika energi kosmik (atau mungkin hanya nyamuk) terasa sangat kuat. Ia sedang menggeledah lemari tua peninggalan almarhumah neneknya, mencari kotak obat lama untuk menambah koleksinya. Di bagian paling belakang, terselip di antara album foto hitam putih dan setoples kelereng yang sudah lengket, ia menemukan sebuah botol kaca cokelat kecil yang labelnya sudah pudar dan nyaris tak terbaca. Satu-satunya tulisan yang masih samar terlihat adalah "Obat Sakit Perut Cap Kipas Angin Mogok."
+
+Dengan jantung berdebar, Pak Sobirin membawa artefak berharga itu ke meja bacanya. Di bawah cahaya lampu neon 15 watt yang berkedip-kedip, ia mengeluarkan senjata andalannya: kaca pembesar plastik oranye dari kotak sereal "Kriuk Kosmik." Ia mengarahkan lensa murah itu ke label yang pudar.
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan logika konvensional. Mungkin itu kombinasi dari cahaya lampu yang buruk, lensa plastik yang tergores, label yang memang sudah rusak dimakan usia, dan imajinasi Pak Sobirin yang sudah terlatih untuk melihat makna di tempat yang paling tidak mungkin. Huruf-huruf dan angka-angka yang pudar itu tampak menari dan menyusun diri kembali di bawah lensa. Simbol kimia yang samar-samar berubah menjadi karakter-karakter rahasia.
+
+Setelah beberapa menit konsentrasi penuh, diiringi dengkuran lembut Profesor Meong dari atas tumpukan buku, Pak Sobirin tersentak. Ia telah menemukannya! Bukan sekadar obat sakit perut biasa. Di dalam komposisi kimia yang tercetak samar itu, tersembunyi secara anagramatis, adalah sebuah resep legendaris: resep untuk "Nasi Goreng Kebahagiaan Abadi."
+
+Resep itu tidak seperti resep nasi goreng biasa. Bahan-bahannya sangat spesifik dan absurd. Di antaranya tercantum: "Satu genggam beras varietas 'Padi Menangis di Bulan Sabit'," "Tiga siung bawang putih yang dibisiki rahasia alam semesta," "Dua butir telur dari ayam yang bisa berbahasa Latin," "Sejumput garam dari 'Laut Asin Penyesalan'," "Minyak goreng bekas menggoreng harapan palsu," dan yang paling sulit, "Satu tetes air mata buaya yang sedang pilek" serta "Ekstrak kaus kaki Pak RT yang hilang sebelah." Instruksinya pun tak kalah aneh: "Tumis bumbu hingga aroma kerinduan tercium," "Aduk nasi dengan kecepatan rotasi planet Jupiter," dan "Sajikan selagi hangat di atas piring yang terbuat dari mimpi indah."
+
+Pak Sobirin gemetar karena penemuan itu. Inilah puncak dari semua pembacaannya! Bukan sekadar pereda gejala, tapi solusi fundamental untuk penderitaan manusia! Ia harus segera membagikan wahyu ini kepada Komunitas Pembaca Komposisi.
+
+## Bab Tujuh: Klimaks di Dapur dan Konsekuensi Gastronomis
+
+Keesokan harinya, dapur sederhana Pak Sobirin berubah menjadi laboratorium alkimia kuliner. Anggota inti Komunitas Pembaca Komposisi—Pak RT yang masih mengantuk, beberapa Ibu arisan yang membawa wajan dan spatula masing-masing, dan tentu saja Pak Sobirin sebagai kepala koki spiritual—berkumpul untuk mewujudkan Nasi Goreng Kebahagiaan Abadi. Profesor Meong mengawasi dari atas kulkas, sesekali menjilat kumisnya penuh antisipasi (atau mungkin hanya bosan).
+
+Proses memasak berlangsung kacau balau. Mencari bahan-bahan sesuai resep terbukti mustahil. "Beras Padi Menangis" diganti dengan beras raskin bantuan pemerintah. "Bawang putih yang dibisiki rahasia" adalah bawang putih biasa yang diteriaki Pak RT dengan kutipan motivasi dari kalender. "Telur ayam berbahasa Latin" terpaksa diganti telur ayam negeri biasa yang diberi nama kehormatan "Ovum Maximus." "Air mata buaya pilek" diganti dengan air perasan jeruk nipis ("Rasanya mirip-mirip kecutnya," argumen Bu Arisan). Dan "Ekstrak kaus kaki Pak RT" untungnya tidak ditemukan, jadi diganti dengan sejumput terasi udang.
+
+Instruksi memasak diinterpretasikan melalui lensa farmasi. "Tumis bumbu hingga aroma kerinduan tercium" berarti menumis sampai gosong sedikit karena semua orang sibuk berdebat tentang dosis terasi yang tepat. "Aduk nasi dengan kecepatan rotasi planet Jupiter" mengakibatkan separuh nasi terlempar keluar wajan.
+
+Di tengah kekacauan itu, Bu Menik muncul lagi, kali ini membawa semangkuk besar "Bubur Sumsum Anti Halusinasi Spesial." "Sudah saya duga akan begini," katanya sambil geleng-geleng kepala melihat dapur yang seperti medan perang nasi. "Makan ini dulu, biar pikiran kalian kembali ke bumi."
+
+Tawarannya ditolak dengan sopan. Akhirnya, Nasi Goreng Kebahagiaan Abadi (versi modifikasi Kampung Pusing Tujuh Keliling) pun matang. Aromanya... unik. Perpaduan antara bawang gosong, terasi, jeruk nipis, dan harapan yang terlalu tinggi.
+
+Dengan penuh khidmat, mereka menyantap nasi goreng tersebut. Tidak ada ledakan cahaya surgawi atau paduan suara malaikat. Namun, setelah beberapa suap, sesuatu yang aneh mulai terjadi. Pak RT tiba-tiba tertawa cekikikan tanpa alasan. Ibu-ibu arisan mulai melihat pola-pola bunga psikedelik di dinding dapur. Pak Sobirin merasa sangat yakin bahwa ia bisa berkomunikasi telepati dengan kecoak di bawah kompor. Profesor Meong, yang berhasil mencuri sepotong ayam dari piring Pak RT, tampak mengangguk-angguk bijak seolah berkata, "Sudah kubilang."
+
+Kebahagiaan abadi mungkin tidak tercapai, tapi mereka semua mengalami semacam delusi kolektif ringan yang menyenangkan selama beberapa jam, diwarnai halusinasi tentang kurcaci taman yang menari poco-poco dan awan berbentuk tablet parasetamol raksasa. Mungkin itu efek plasebo, mungkin keracunan makanan ringan, atau mungkin... hanya keajaiban absurd Kampung Pusing Tujuh Keliling.
+
+## Bab Delapan: Epilog Beraroma Parasetamol
+
+Kehidupan di Kampung Pusing Tujuh Keliling perlahan kembali normal, atau setidaknya ke tingkat keanehan yang biasa. Insiden Nasi Goreng Kebahagiaan Abadi menjadi legenda lokal, diceritakan dengan berbagai versi yang semakin lama semakin tidak masuk akal.
+
+Pak Sobirin akhirnya menemukan kacamata bacanya yang hilang—ternyata terselip di dalam lipatan sarung bantalnya. Namun, ia jarang memakainya lagi. Ia lebih menyukai kejernihan absurd yang ditawarkan oleh kaca pembesar sereal oranye neonnya. Obsesinya pada tulisan kecil tidak hilang, malah meluas. Kini ia membaca *semua* tulisan kecil dengan intensitas yang sama: komposisi sabun colek, instruksi perawatan pada label baju, bahkan nomor seri pada uang kertas. Baginya, seluruh dunia adalah teks rahasia yang menunggu untuk didekripsi.
+
+Komunitas Pembaca Komposisi agak menyusut setelah insiden nasi goreng, tetapi beberapa anggota setia tetap bertahan, mengadakan pertemuan mingguan untuk membahas makna filosofis dari daftar bahan pada bungkus mi instan atau pesan tersembunyi dalam tanggal produksi kecap manis.
+
+Bu Menik, meskipun masih menganggap Pak Sobirin "agak laen," harus mengakui dalam hati bahwa tetangganya itu tampak lebih bahagia dan bersemangat sejak menemukan hobi barunya. Ia masih sesekali menyelipkan "Pil Anti Ngelantur Cap Tapir Terbang" (yang sebenarnya hanya permen jahe) ke dalam kantong belanjaan Pak Sobirin, sebagai tindakan pencegahan.
+
+Dan Profesor Meong? Kucing Oren itu kini menjadi selebritas lokal. Ia mengembangkan selera makan yang sangat spesifik, menolak makanan kucing merek biasa dan hanya mau makan jika disajikan di atas lembaran brosur obat bekas. Ia sering terlihat duduk termenung di depan Warung Sehat Sentosa, seolah sedang mengevaluasi khasiat jamu-jamu Bu Menik dari kejauhan. Hidup terus berjalan di Kampung Pusing Tujuh Keliling, satu dosis absurditas pada satu waktu.
+
+---
+**Illustration:** "A slightly skewed perspective shot inside a humble Indonesian kitchen. Pak Sobirin, an elderly man with wild grey hair, peers intently through a cheap, bright orange plastic magnifying glass at a faded label on an old brown medicine bottle labeled 'Obat Sakit Perut Cap Kipas Angin Mogok'. Tiny, nonsensical chemical formulas and swirling patterns float visibly around the bottle. Beside him, a nonchalant orange tabby cat (Professor Meong) sits atop a stack of dusty ledgers and empty pill blister packs, looking wise. In the background, peeking suspiciously from behind a curtain made of strung-together, expired herbal tea bags, is Bu Menik, holding a bottle of murky brown liquid labeled 'Tonik Penjernih Akal Budi'. The overall atmosphere is mundane yet charged with subtle absurdity and misplaced intellectual intensity."

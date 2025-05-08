@@ -1,0 +1,49 @@
+# WajahWajah Familiar Yang Terlupakan Selamanya
+
+## Gudang Kenangan dan Misteri Berdebu
+
+Budi Santosa adalah tipe pria yang menganggap puncak evolusi teknologi terjadi sekitar tahun 1995. Di apartemennya, yang lebih mirip kuil pemujaan barang bekas daripada tempat tinggal, terdapat sebuah ruang suci: gudang bawah tanah. Tempat ini bukanlah gudang biasa; ia adalah ekosistem mandiri di mana debu bermimpi menjadi fosil, dan tumpukan majalah lama berkompetisi dengan koloni jamur untuk memperebutkan wilayah. Di sinilah Budi, seorang arsiparis otodidak yang mendedikasikan hidupnya untuk menyelamatkan artefak era pra-internet dari kepunahan, menghabiskan sebagian besar waktunya. Koleksinya mencakup segala sesuatu mulai dari pager yang baterainya sudah menyerah pada takdir bertahun-tahun lalu, hingga koleksi kaset BetaMax yang bahkan museum pun enggan menerimanya.
+
+Suatu Selasa sore yang lembap, saat sedang menyortir tumpukan barang yang baru saja ia akuisisi dari seorang penjual loak misterius (individu yang berkomunikasi secara eksklusif melalui kombinasi kedipan mata asimetris dan serangkaian batuk kering yang terdengar seperti kode Morse), Budi menemukan dua benda yang menarik perhatiannya. Yang pertama adalah sebuah buku tahunan bersampul biru pudar dengan tulisan emas yang agak terkelupas: "SMA Harapan Jaya Abadi Selamanya - Angkatan 1994". Nama sekolah itu asing di telinganya, yang aneh, mengingat Budi merasa tahu setiap SMA yang pernah eksis di radius 50 kilometer dari tempat tinggalnya. Yang kedua adalah sebuah kaset video VHS hitam legam, dengan label tulisan tangan yang nyaris tak terbaca: "Pentas Seni SMA HJAS '94 - Versi Sutradara (JANGAN DITONTON TANPA IZIN PROF. MENGUDARA)".
+
+Rasa ingin tahu Budi, yang biasanya setara dengan tingkat keingintahuan seekor kucing terhadap kotak kardus kosong, kini melonjak ke level ilmuwan yang baru saja menemukan spesies baru jamur bercahaya.
+
+## Galeri Potret yang Membingungkan
+
+Dengan hati-hati, Budi membuka buku tahunan SMA Harapan Jaya Abadi Selamanya (yang selanjutnya akan kita sebut HJAS demi efisiensi ketikan). Halaman pertama menampilkan foto kepala sekolah dengan senyum kaku yang seolah dipaksakan di bawah todongan penggaris besi, di bawahnya tertulis nama "Drs. Bambang Purnomo Wicaksono, M.Pd.T. (Magister Pendidikan Tidak Biasa)". Sudah mulai aneh.
+
+Kemudian Budi membalik ke halaman kelas XII IPA 1. Matanya terpaku pada sebuah foto. Seorang remaja kurus dengan rambut belah tengah yang sangat geometris dan kacamata tebal menatap balik ke arahnya. Itu... dirinya? Tapi nama di bawahnya tertulis "Baskara Sanjaya". Dan kutipannya? Bukan kutipan motivasi standar atau lirik lagu pop murahan. Kutipannya berbunyi: *"Saya secara teknis tidak berada di foto ini. Ini hanyalah anomali kuantum sementara yang disebabkan oleh fluktuasi medan realitas lokal. Atau mungkin cuma gas rawa."*
+
+Budi mengucek matanya, mengira debu gudang akhirnya berevolusi menjadi halusinogen. Dia mengambil buku tahunan SMA-nya sendiri, SMA Cita Bangsa Angkatan '94, dari rak terdekat yang dijaga oleh patung ET seukuran aslinya. Dia membandingkan. Ya, foto Baskara Sanjaya di buku HJAS adalah foto yang sama persis dengan fotonya di buku Cita Bangsa.
+
+Keanehan tidak berhenti di situ. Di halaman berikutnya, ada foto Agus, sahabat kentalnya sejak SMP, yang di buku Cita Bangsa bercita-cita menjadi "Pengusaha Sukses". Di buku HJAS, namanya "Agung Perkasa", dan cita-citanya adalah "Menjadi antariksawan spesialis manuver parkir paralel wahana antargalaksi kelas berat". Lalu ada Pak Herman, guru Fisika mereka yang terkenal galak dan sering memberi hukuman menulis rumus di papan tulis sampai kapur habis. Di buku HJAS, beliau adalah "Profesor Haryono Mengudara", dengan hobi tertera "Merakit mesin penjelajah waktu dari suku cadang pemanggang roti dan kalkulator bekas". Bahkan Bu Siti, guru Bahasa Indonesia yang lembut, di buku HJAS menjadi "Ratu Sastra Suminar" dengan keahlian khusus "Menerjemahkan puisi cinta ke dalam bahasa biner dan sandi semafor".
+
+Seluruh buku tahunan HJAS itu seperti versi alam semesta alternatif dari masa SMA Budi, di mana semua orang sedikit lebih aneh, sedikit lebih ambisius dalam bidang yang tidak masuk akal, dan tampaknya memiliki akses ke teknologi fiksi ilmiah tingkat rendah.
+
+Budi mencoba menghubungi Agus. "Gus, lo inget nggak sekolah namanya SMA Harapan Jaya Abadi Selamanya?" tanya Budi, mencoba terdengar normal.
+"HJAS? Hah? Sekolah apaan tuh? Kayak nama perusahaan MLM gagal," jawab Agus dari seberang telepon, terdengar sedang mengunyah sesuatu yang renyah, mungkin kerupuk atau harapan masa depan.
+"Ada buku tahunannya nih, angkatan '94. Ada foto lo, nama lo Agung Perkasa, cita-cita jadi tukang parkir pesawat luar angkasa."
+Hening sejenak, hanya terdengar suara kunyahan Agus yang semakin keras. "Bud, lo kebanyakan hirup thinner pas bersih-bersih barang loak ya? Tukang parkir pesawat? Yang bener aja. Paling banter gue dulu pengen jadi pilot, itu juga gagal tes buta warna."
+
+Percakapan dengan teman-teman lainnya menghasilkan respons serupa: kebingungan total, diikuti saran agar Budi segera mencari udara segar atau hobi baru yang tidak melibatkan debu dan nostalgia akut.
+
+## Rekaman yang Mengungkap Segalanya (Atau Tidak Sama Sekali)
+
+Frustrasi namun semakin penasaran, Budi akhirnya memutuskan untuk menantang label peringatan di kaset VHS itu. Ia meniup debu dari pemutar video antik miliknya – sebuah mesin tangguh yang pernah selamat dari insiden tumpahan kopi, serangan semut, dan sekali waktu, digunakan sebagai pemberat pintu darurat. Dengan suara mekanis yang serak, mesin itu menelan kaset HJAS '94.
+
+Layar televisi tabung Budi berkedip, menampilkan logo sekolah HJAS yang tampak seperti digambar oleh anak TK dengan spidol bocor, diikuti oleh rekaman pentas seni. Kualitas gambarnya, seperti yang diduga, memiliki resolusi setara mosaik kentang tumbuk yang direkam menggunakan kamera keamanan toko kelontong tahun 80-an.
+
+Pentas seni itu sendiri adalah parade keabsurdan. Ada pertunjukan teater yang sepertinya mencoba mengadaptasi novel filsafat Jerman ke dalam drama musikal, menampilkan siswa berkostum alien dari kertas aluminium foil yang berdebat tentang makna birokrasi universal. Lalu ada penampilan band sekolah yang membawakan lagu cinta dengan lirik yang entah bagaimana berhasil memasukkan istilah-istilah seperti "singularitas", "prinsip ketidakpastian Heisenberg", dan "entalpi molar standar". Puncaknya adalah pidato Kepala Sekolah Drs. Bambang P.W., M.Pd.T., yang selama sepuluh menit penuh membahas secara mendalam tentang korelasi antara pilihan warna kaos kaki siswa dengan prospek karir mereka di bidang terraforming planet Mars.
+
+Budi menonton dengan mulut setengah terbuka, antara geli dan bingung. Lalu, di tengah-tengah rekaman tari kontemporer yang melibatkan properti berupa ember dan selang taman, layar tiba-tiba dipenuhi *static* dan garis-garis horizontal. *Glitch*.
+
+Setelah beberapa detik yang terasa seperti keabadian dalam dunia VHS, gambar kembali muncul. Tapi ini bukan lagi pentas seni. Rekaman itu sekarang menunjukkan suasana *outdoor*, di halaman belakang sebuah sekolah yang familier – SMA Cita Bangsa. Dan di sana, terlihat Budi versi remaja, Agus, dan beberapa teman lainnya, sedang tertawa-tawa sambil memegang papan nama triplek bertuliskan "SMA Harapan Jaya Abadi Selamanya". Mereka tampak sedang berakting untuk sebuah kamera video lain (yang tidak terlihat di rekaman ini). Ada adegan di mana "Profesor Haryono Mengudara" (Pak Herman yang dipaksa memakai jas lab kebesaran dan kacamata renang) sedang mengutak-atik pemanggang roti dengan obeng. Ada juga adegan "Baskara Sanjaya" (Budi sendiri) mencoba menjelaskan teori gas rawa kepada kamera dengan ekspresi sangat serius.
+
+Semua menjadi jelas dalam sekejap, seperti bohlam 100 watt yang tiba-tiba menyala di atas kepala kartun. Buku tahunan HJAS itu bukan produk konspirasi atau kesalahan cetak kosmik. Itu adalah properti! Properti untuk proyek film pendek super amatir yang pernah mereka buat di kelas tiga SMA untuk tugas pelajaran Kesenian, sebuah film parodi tentang sekolah aneh yang mereka karang sendiri. Mereka bahkan iseng membuat buku tahunan palsu itu, lengkap dengan foto editan seadanya dan deskripsi ngawur untuk lucu-lucuan. Kaset VHS ini? Ini pasti rekaman *behind the scenes* atau mungkin *bloopers* yang tidak sengaja terekam di ujung kaset pentas seni SMA Cita Bangsa yang asli, yang mungkin rusak atau hilang entah ke mana.
+
+Budi terdiam sejenak, lalu tawanya meledak, menggema di gudang pengap itu, memecah keheningan yang biasanya hanya diisi oleh suara rayap berpesta pora. Misteri besar yang ia bangun di kepalanya selama berjam-jam runtuh menjadi tumpukan kenangan konyol masa SMA. Obsesinya pada masa lalu yang teridealisisasi telah membuatnya lupa pada detail-detail absurd dan kekonyolan masa mudanya sendiri.
+
+Ia mengambil kedua buku tahunan itu, yang asli dan yang palsu. Keduanya adalah artefak, yang satu merekam versi resmi masa remajanya, yang lain merekam imajinasi liarnya yang terlupakan. Mungkin, pikir Budi, ingatan manusia memang seperti kaset VHS tua: kadang gambarnya jelas, kadang buram penuh *noise*, dan sering kali, bagian terlucunya justru ada di bagian yang tidak sengaja terekam.
+
+---
+**Illustration:** "A slightly disheveled man in a dimly lit, cluttered basement, laughing hysterically while holding two identical-looking high school yearbooks, one labeled 'SMA Cita Bangsa' and the other 'SMA Harapan Jaya Abadi Selamanya'. On a vintage TV screen behind him, a grainy VHS image shows teenagers in weird costumes holding a badly painted sign for 'SMA HJAS'. The scene should look comically absurd and nostalgic, with random old gadgets scattered around."

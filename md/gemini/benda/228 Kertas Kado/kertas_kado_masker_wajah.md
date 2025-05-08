@@ -1,0 +1,42 @@
+# Operasi Penyegelan Hadiah dan Pencerahan Kulit
+
+## Sebuah Eksperimen Rumah Tangga yang Berpotensi Keliru
+
+Budi Prasetyo bukanlah tipe pria yang sengaja mencari masalah. Masalah, tampaknya, memiliki radar bawaan untuk mendeteksi Budi, terutama ketika ia mencoba melakukan sesuatu yang dianggap masyarakat normal sebagai "produktif" atau "bertanggung jawab". Sore itu, dua tugas sederhana terbentang di hadapannya, masing-masing membawa potensi bencana kecilnya sendiri: membungkus kado ulang tahun untuk keponakannya yang berusia delapan tahun, dan mencoba masker wajah baru yang dibelinya secara impulsif dari iklan pop-up yang menjanjikan "Transformasi Diri Melalui Hidrasi Mendalam dan Penyelarasan Cakra Pori-Pori".
+
+Kado itu sendiri cukup standar: sebuah set robot rakitan yang kemungkinan besar akan kehilangan separuh bagiannya dalam waktu kurang dari seminggu. Namun, kertas kadonya adalah cerita lain. Itu menampilkan pola yang membingungkan dari apa yang tampak seperti llama mengenakan sombrero kecil sambil menari salsa dengan ekspresi eksistensial yang meresahkan. Budi tidak yakin apakah itu dimaksudkan untuk lucu atau sebagai komentar mendalam tentang kondisi mamalia Amerika Selatan di era globalisasi.
+
+Masker wajah itu, yang bernama "Kilau Kosmik: Esensi Nebula untuk Wajah Anda", datang dalam kemasan yang tampak lebih cocok untuk bahan bakar roket daripada produk perawatan kulit. Instruksinya ditulis dalam font yang sangat kecil dan samar-samar mengancam, menyarankan penggunaan dalam "kondisi ketenangan absolut" dan memperingatkan terhadap "gangguan realitas minor" sebagai efek samping yang mungkin terjadi. Budi, yang kondisi ketenangan absolut terakhirnya terjadi sekitar tahun 1998 saat menunggu giliran di dokter gigi, memutuskan untuk mengabaikan peringatan itu. Multitasking adalah kunci efisiensi, bukan?
+
+## Fase Aplikasi dan Permulaan Ketidaknyamanan
+
+Dengan hati-hati—atau setidaknya, tingkat kehati-hatian yang bisa diharapkan dari seseorang yang mencoba menyeimbangkan kewajiban sosial dengan eksperimen dermatologis yang meragukan—Budi mengoleskan substansi hijau berkilauan itu ke wajahnya. Rasanya dingin, berbau seperti campuran timun dan ozon setelah badai petir, dan segera mulai mengering dengan kecepatan yang mengkhawatirkan, menarik kulitnya seolah-olah wajahnya tiba-tiba memutuskan untuk melakukan implosion mini.
+
+Di sisi lain meja, kertas kado llama tampak menatapnya dengan penuh penilaian. Budi membentangkannya, mencoba menemukan pola lipatan yang logis. Tapi kertas itu sepertinya memiliki agenda sendiri. Setiap kali Budi mencoba melipatnya lurus, ujungnya melengkung ke arah yang tidak terduga. Selotip, yang seharusnya menjadi sekutu setianya, malah mengembangkan sifat adhesif yang sangat selektif: ia menolak menempel pada kertas kado tapi dengan antusias menempel pada jari-jari Budi, rambut lengannya, dan sekali, secara misterius, pada alisnya yang kini kaku karena masker.
+
+Narasi internal Budi mulai berputar. "Apakah llama-llama ini menertawakanku?" pikirnya, saat masker semakin mengencang, membuat ekspresi berpikirnya terasa seperti mencoba menekuk baja. "Apakah ini semacam tes kosmik? Jika aku bisa membungkus robot ini dengan kertas bermotif llama salsa di bawah pengaruh masker nebula, akankah aku mencapai tingkat pencerahan baru?" Pertanyaan-pertanyaan ini tampak sangat masuk akal pada saat itu.
+
+## Distorsi Realitas Minor dan Konspirasi Alat Tulis
+
+Masker "Kilau Kosmik" mulai bekerja sesuai—atau mungkin tidak sesuai—janjinya. Budi tidak merasa cakranya selaras, tetapi ia mulai merasakan sensasi geli aneh di ujung hidungnya, seolah seekor semut tak terlihat sedang berlatih tap dance. Lebih mengganggu lagi, llama-llama di kertas kado itu sepertinya mulai bergoyang lebih antusias. Atau mungkin itu hanya efek masker yang menarik kulit di sekitar matanya, menciptakan ilusi optik. Atau mungkin, hanya mungkin, llama-llama itu memang hidup dan sedang menikmati irama salsa internal mereka sendiri. Budi memutuskan untuk tidak memikirkan kemungkinan terakhir terlalu dalam.
+
+Tepat ketika ia hampir berhasil menjinakkan satu sudut kertas kado, suara dering keras memecah keheningan apartemen. *Ding-dong!* Budi membeku, gunting di satu tangan, gulungan selotip menempel di sikunya. Siapa itu? Apakah ini "gangguan realitas minor" yang disebutkan di kemasan masker? Apakah agen dari perusahaan "Kilau Kosmik" datang untuk memeriksa apakah ia menggunakan produk mereka dalam "ketenangan absolut"? Apakah tetangga sebelah datang untuk mengeluh tentang suara aneh yang mungkin ia buat saat berdebat dengan kertas kado?
+
+Jantungnya berdebar. Masker di wajahnya terasa seperti topeng kematian Firaun yang terlalu ketat. Ia merangkak perlahan ke arah pintu, mengintip melalui lubang intip dengan satu mata menyipit (mata yang lain terasa agak tertarik ke arah telinga oleh masker). Tidak ada siapa-siapa. Hanya lorong kosong. Bingung, ia kembali ke meja, hanya untuk menyadari bahwa suara itu berasal dari acara memasak di televisi yang secara tidak sengaja ia tinggalkan menyala, menampilkan seorang koki yang dengan antusias membunyikan bel meja setiap kali hidangannya selesai. "Ah," pikir Budi lega, sebelum menyadari betapa absurdnya merasa lega karena tidak didatangi agen masker wajah rahasia.
+
+## Klimaks Kekacauan dan Karya Seni yang Tidak Disengaja
+
+Kembali fokus pada tugasnya, kombinasi antara kepanikan sisa, kekakuan wajah akibat masker, dan sifat pemberontak kertas kado mencapai puncaknya. Dalam upaya putus asa untuk menempelkan selotip terakhir, Budi entah bagaimana berhasil melilitkan sebagian besar sisa kertas kado di sekitar lengan bawahnya. Pada saat yang sama, sepotong besar selotip berhasil melompat dari dispenser dan mendarat dengan presisi sempurna tepat di tengah dahinya yang tertutup masker.
+
+Hasil akhirnya adalah pemandangan yang akan membuat seniman surealis paling berani pun mengangguk setuju. Budi berdiri di sana, wajahnya tertutup lapisan hijau berkilauan dengan hiasan selotip di dahi, satu lengannya terbungkus kertas llama salsa seperti perban darurat yang sangat meriah, dan di atas meja tergeletak sebuah kotak berbentuk aneh yang lebih mirip korban kecelakaan origami daripada kado ulang tahun. Robot di dalamnya mungkin sudah mulai merakit dirinya sendiri karena simpati.
+
+## Pencerahan Pasca-Nebula
+
+Waktunya melepaskan masker. Dengan perjuangan (karena sebagian jari-jarinya masih agak lengket oleh selotip), Budi mengupas lapisan hijau itu. Tidak ada kilau kosmik yang terlihat. Wajahnya hanya sedikit merah muda dan terasa sangat kering. Pencerahan spiritual tingkat kosmik juga tidak datang. Namun, saat ia menatap kekacauan di sekelilingnya—dirinya yang setengah terbungkus, kado yang tampak babak belur, dan llama-llama yang kini tampak menatapnya dengan kasihan—sebuah pencerahan yang berbeda muncul.
+
+Pencerahan itu sederhana: mencoba menjadi efisien dengan menggabungkan perawatan diri yang meragukan dengan tugas rumah tangga yang menjengkelkan adalah resep pasti untuk absurditas. Dan mungkin, hanya mungkin, itu tidak apa-apa.
+
+Budi memandang kado yang terbungkus mengerikan itu. Itu tidak sempurna. Itu bahkan tidak mendekati rapi. Tapi itu... unik. Itu memiliki cerita. Cerita tentang seorang pria, masker wajah nebula, dan kertas kado llama yang memberontak. Keponakannya mungkin tidak akan mengerti, tapi Budi memutuskan bahwa kado itu sempurna dalam ketidaksempurnaannya. Itu adalah monumen kecil untuk sore yang aneh. Dengan hati-hati, ia melepaskan kertas kado dari lengannya, merapikan sedikit bagian yang paling compang-camping pada kado itu, dan memutuskan bahwa inilah yang terbaik yang bisa ia lakukan. Setidaknya, ini akan menjadi pembuka percakapan yang menarik di pesta ulang tahun. Dan siapa tahu, mungkin keponakannya akan lebih menghargai bungkusnya daripada robot di dalamnya. Karena, mari kita jujur, seberapa sering Anda melihat llama menari salsa di lengan paman Anda?
+
+---
+**Illustration:** "A man with remnants of a sparkly green face mask stuck to his forehead and cheeks, looking bewildered as his forearm is accidentally wrapped in brightly colored gift paper featuring dancing llamas wearing tiny sombreros. A half-wrapped, misshapen gift box sits on the table amidst scattered tape and scissors. The man has a 'what just happened?' expression, capturing the mundane chaos in a humorous, slightly exaggerated style."

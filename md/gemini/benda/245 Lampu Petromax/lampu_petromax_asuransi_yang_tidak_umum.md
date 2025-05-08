@@ -1,0 +1,116 @@
+# Hikayat Pelita Polkadot dan Polis Asuransi Aneh
+
+Pak Tejo memandang brosur di tangannya dengan kening berkerut. Bukan kerutan biasa karena usia atau silau matahari sore yang menerobos jendela reyot rumahnya di Desa Sendang Kelabu. Ini adalah kerutan jenis khusus, yang hanya muncul ketika logika Pak Tejo—sebuah entitas yang biasanya kokoh bak batu candi—dipaksa melakukan senam aerobik di luar zona nyamannya. Brosur itu, dicetak di atas kertas yang terasa aneh (seperti campuran kulit jeruk purut dan bon utang lama), menawarkan produk dari "Asuransi Semesta Raya Gempita". Yang diasuransikan? Lampu petromax. Spesifiknya: "Perlindungan Komprehensif Terhadap Kerusakan Lampu Petromax Akibat Serangan Belalang Sembah Kosmik dan/atau Gangguan Spektral Tak Terduga".
+
+## Bab I: Brosur dari Antah Berantah dan Kegelisahan Sebuah Lampu
+
+Desa Sendang Kelabu bukanlah tempat yang asing dengan keanehan. Di sini, kalender kadang berjalan mundur selama beberapa jam setiap Selasa Kliwon, sungai desa sesekali mengalirkan air rasa es cincau tanpa ada yang tahu sebabnya, dan kepala desa pernah terpilih berdasarkan kemampuannya meniru suara tokek kawin secara akurat selama tiga hari berturut-turut. Namun, asuransi untuk lampu petromax dari serangan belalang sembah kosmik? Ini level baru.
+
+Pak Tejo adalah kolektor lampu petromax. Bukan sekadar hobi, tapi sebuah panggilan jiwa yang khusyuk. Di ruang tamunya yang sempit, berjajar rapi berbagai jenis petromax, dari yang paling umum hingga yang paling langka, masing-masing dengan nama dan kisahnya sendiri. Ada "Si Gagah Perkasa" yang bodinya penuh bekas penyok akibat pernah dipakai mengusir sekawanan musang pencuri singkong. Ada "Nyi Roro Mendut" yang semprongnya retak seribu tapi masih memancarkan cahaya paling puitis. Dan yang paling berharga, mahkota koleksinya: "Si Kencana Murni".
+
+Si Kencana Murni adalah petromax buatan entah kapan, ditemukan Pak Tejo di dasar sumur tua yang konon dijaga oleh jin penunggu beraroma pandan. Keistimewaannya bukan hanya pada bodinya yang berkilauan seperti emas palsu kualitas terbaik, tapi pada cahayanya. Belakangan ini, Si Kencana Murni mulai bertingkah aneh. Cahayanya tidak lagi putih kekuningan yang stabil, melainkan berkedip-kedip dengan pola polkadot berwarna magenta dan hijau limau. Awalnya Pak Tejo mengira ini hanya masalah spuyer tersumbat atau kualitas parafin yang menurun. Tapi setelah dibersihkan berkali-kali dan diisi bahan bakar kualitas premium (yang ia dapatkan dengan menukar tiga karung ubi jalar dengan seorang pedagang keliling misterius berjubah ungu), pola polkadot itu tetap ada, bahkan kadang disertai dengungan lirih seperti paduan suara biarawan yang sedang menahan bersin.
+
+"Mungkin ini yang dimaksud 'gangguan spektral tak terduga'?" gumam Pak Tejo, matanya kembali tertuju pada brosur Asuransi Semesta Raya Gempita. Di bagian bawah brosur, tertulis syarat dan ketentuan dengan huruf sangat kecil yang hanya bisa dibaca menggunakan kaca pembesar dan imajinasi yang kuat. Ada klausul tentang premi yang dibayarkan bukan dengan uang, melainkan dengan "tiga helai rambut dari alis kiri yang dicabut saat bulan purnama sambil menyanyikan lagu anak-anak secara terbalik" per bulan. Ada juga pengecualian klaim jika kerusakan disebabkan oleh "kecerobohan eksistensial pemilik" atau "invasi dadakan makhluk dari dimensi kelima yang alergi terhadap logam kuningan".
+
+"Pak Tejo! Melamun lagi?" Suara Bu Retno, tetangga sebelah sekaligus penjual getuk lindri paling inovatif se-Sendang Kelabu, memecah lamunannya. Bu Retno muncul di ambang pintu, membawa sepiring getuk berwarna biru langit yang mengeluarkan aroma seperti hujan pertama di musim kemarau bercampur sedikit bau kaus kaki bersih. "Ini, getuk rasa 'Kenangan Indah yang Hampir Terlupa'. Baru eksperimen."
+
+Pak Tejo menerima piring itu. "Terima kasih, Bu Retno. Sedang memikirkan ini." Ia menyodorkan brosur asuransi.
+
+Bu Retno membacanya sekilas, lalu tertawa terbahak-bahak hingga getuk di piringnya bergetar. "Asuransi belalang sembah kosmik? Pak Tejo, Pak Tejo... Terlalu banyak menghirup uap parafin sepertinya. Yang benar saja!"
+
+"Tapi Si Kencana Murni..." Pak Tejo menunjuk lampu kesayangannya yang kini memancarkan pola polkadot oranye dan biru tua. "...dia bertingkah aneh, Bu. Cahayanya jadi seperti diskotik kunang-kunang. Jangan-jangan ini pertanda?"
+
+"Pertanda Bapak perlu liburan," sahut Bu Retno skeptis. "Atau mungkin lampunya cuma masuk angin. Coba dikerok pakai koin seribu."
+
+Pak Tejo menggeleng. "Ini bukan masuk angin biasa, Bu. Ini... spektral."
+
+Bu Retno hanya bisa mengangkat bahu. "Ya sudahlah. Asal jangan nanti premi asuransinya minta dibayar pakai resep getuk saya saja." Ia berlalu, meninggalkan Pak Tejo dengan kerutan di kening, brosur absurd di tangan, dan lampu petromax yang berpendar polkadot. Keputusan harus dibuat. Mengabaikan brosur aneh itu sebagai lelucon kosmik, atau... mengasuransikan Si Kencana Murni dari ancaman yang bahkan belum bisa ia bayangkan bentuknya?
+
+Malam itu, di bawah cahaya bulan sabit yang tampak curiga, Pak Tejo dengan hati-hati mencabut tiga helai rambut dari alis kirinya sambil menggumamkan lirik "Potong Bebek Angsa" secara terbalik. Ia memasukkan rambut itu ke dalam amplop kecil yang tertera di brosur (alamatnya hanya tertulis: "Departemen Klaim Antar-Realita, Tingkat Getaran 7B, Di Balik Air Terjun Pelangi Ketiga dari Kiri"), lalu menyelipkannya di bawah batu besar di perempatan desa, sesuai instruksi. Logika boleh berkata tidak, tapi insting kolektornya—dan cahaya polkadot Si Kencana Murni yang semakin intens—berkata lain.
+
+## Bab II: Agen Asuransi via Pantomim dan Gejala Kosmik di Sendang Kelabu
+
+Beberapa hari setelah Pak Tejo "mengirim" premi pertamanya, hal-hal aneh mulai terjadi di Sendang Kelabu, melebihi keanehan standar desa itu. Pertama, muncul lingkaran-lingkaran geometris sempurna di ladang jagung Pak Karto. Bukan sekadar lingkaran biasa, tapi pola rumit menyerupai diagram sirkuit elektronik yang digambar oleh seniman surealis mabuk. Pak Karto mengklaim jagungnya sekarang terasa seperti sereal sarapan rasa logam.
+
+Kemudian, beberapa warga melaporkan melihat serangga-serangga besar berwarna-warni beterbangan di malam hari. Deskripsinya bervariasi, dari "kepik segede tampah dengan lampu neon" hingga "capung metalik yang terbang zig-zag sambil bersenandung lagu dangdut lawas". Bu Retno, meskipun awalnya skeptis, mulai sedikit khawatir ketika menemukan getuk rasa 'Rindu Kampung Halaman' miliknya tiba-tiba berubah warna menjadi ungu terang dan melayang beberapa senti di atas meja.
+
+Puncaknya adalah ketika Si Kencana Murni tidak hanya berpendar polkadot, tapi mulai mengeluarkan suara. Bukan lagi dengungan lirih, melainkan lantunan kidung Gregorian yang jelas, meskipun dinyanyikan dengan aksen Jawa medok. Pak Tejo, yang kini 100% yakin keputusannya mengasuransikan lampunya adalah tindakan visioner, mencoba menghubungi pihak asuransi. Nomor telepon yang tertera di brosur ternyata hanya mengeluarkan suara statik diselingi tawa cekikikan anak kecil. Namun, ada alamat email: `klaim_gempita@dimensi.alternatif.net.kom.iya.dong`.
+
+Setelah bersusah payah mengirim email dari warung internet satu-satunya di kecamatan sebelah (komputernya masih menggunakan sistem operasi berbasis uap dan keyboard-nya beraroma melati), Pak Tejo mendapat balasan berupa tautan video call terjadwal. Tepat pada waktu yang ditentukan, layar komputer warung internet menampilkan sesosok pria kurus berjas kebesaran yang jelas tidak pas ukurannya. Wajahnya datar tanpa ekspresi, dan di papan nama kecil di mejanya tertulis: "Mas Purnomo - Spesialis Klaim Fenomena Absurd Tingkat Lanjut".
+
+Yang aneh, Mas Purnomo tidak berbicara sepatah kata pun. Seluruh komunikasi dilakukan melalui gerakan pantomim yang rumit dan, sejujurnya, agak membingungkan. Ketika Pak Tejo menjelaskan tentang cahaya polkadot dan kidung Gregorian, Mas Purnomo merespons dengan gerakan meniru orang memerah susu kambing sambil berjalan mundur, diikuti pose membeku seperti patung Liberty yang sedang sakit gigi. Pak Tejo mencoba menanyakan tentang potensi serangan belalang sembah kosmik. Mas Purnomo menanggapinya dengan menirukan gerakan ombak laut, lalu tiba-tiba berganti meniru seekor ayam yang sedang mencoba membaca koran.
+
+Sesi konsultasi itu berlangsung hampir satu jam, penuh dengan gerakan-gerakan aneh Mas Purnomo dan interpretasi Pak Tejo yang semakin putus asa. "Jadi... maksud Bapak... saya harus... menyiapkan jaring ikan... dan menyanyikan lagu kebangsaan... jika lampunya mulai berputar?" tanya Pak Tejo ragu, mencoba menerjemahkan gerakan Mas Purnomo yang sedang jungkir balik sambil memegang dua buah sendok sayur. Mas Purnomo mengangguk dengan kaku, lalu memutuskan sambungan video call secara tiba-tiba, meninggalkan Pak Tejo dengan lebih banyak pertanyaan daripada jawaban, dan tagihan internet yang membengkak.
+
+Sementara itu, Doktor Zulkifli, seorang pria eksentrik yang tinggal di ujung desa dan mengklaim memiliki gelar Doktor dalam bidang Taksonomi Tali Sepatu Tingkat Lanjut dari Universitas Entah Dimana, mulai menunjukkan minat yang tidak wajar pada Si Kencana Murni. Doktor Zulkifli adalah rival bebuyutan Pak Tejo dalam dunia per-petromax-an lokal. Ia sering terlihat mengendap-endap di sekitar rumah Pak Tejo pada malam hari, membawa alat-alat aneh seperti stetoskop yang dimodifikasi dan pengukur kelembaban udara berbentuk bebek karet.
+
+"Lampu itu... dia memanggilku," gumam Doktor Zulkifli pada suatu malam, matanya terpaku pada cahaya polkadot yang menembus jendela rumah Pak Tejo. "Dia menyimpan rahasia... rahasia tali sepatu terkuat di alam semesta!" Logika Doktor Zulkifli memang bekerja di jalur yang berbeda dari kebanyakan orang.
+
+Suasana di Sendang Kelabu semakin terasa ganjil. Frekuensi penampakan serangga aneh meningkat. Pola di ladang jagung Pak Karto bertambah rumit, kini menyerupai peta bintang galaksi yang belum ditemukan. Dan Si Kencana Murni, selain menyanyikan kidung Gregorian, kini juga sesekali memproyeksikan hologram kecil berbentuk donat terbang di dinding. Pak Tejo mulai menyiapkan jaring ikan dan berlatih menyanyikan lagu kebangsaan, meskipun ia tidak yakin bagaimana itu akan membantu. Asuransi Semesta Raya Gempita mungkin nyata, tapi bantuan mereka tampaknya sama absurdnya dengan ancaman yang mereka tanggung.
+
+## Bab III: Festival Lempar Gundu dan Invasi Mantis Menari
+
+Hari yang ditunggu-tunggu sekaligus dikhawatirkan tiba: Festival Lempar Gundu Antar Dimensi tahunan Desa Sendang Kelabu. Ini adalah acara puncak desa, sebuah tradisi kuno yang asal-usulnya sudah hilang ditelan waktu (dan kemungkinan besar melibatkan kesalahpahaman linguistik dengan pengunjung dari alam lain). Lapangan desa dihiasi dengan lampion warna-warni yang terbuat dari labu siam dan spanduk bertuliskan slogan-slogan seperti "Lempar Gundumu, Bukan Tanggung Jawabmu!" atau "Awas Keseleo Jari Kaki Lintas Dimensi!".
+
+Peserta datang dari berbagai penjuru desa, bahkan beberapa dari desa tetangga yang penasaran, membawa gundu-gundu andalan mereka. Ada gundu yang terbuat dari batu meteorit kecil, gundu yang bisa berubah warna sesuai suasana hati pelemparnya, bahkan ada yang mengklaim gundunya berisi miniatur lubang hitam (meskipun belum pernah terbukti). Aturan mainnya sederhana namun membingungkan: lemparkan gundu sekuat tenaga ke arah "Gerbang Dimensi" (sebuah lengkungan batu tua di ujung lapangan yang kadang mengeluarkan percikan api berwarna pelangi), dan poin dihitung berdasarkan seberapa jauh gundu itu menghilang dan suara aneh apa yang terdengar sebagai balasannya.
+
+Pak Tejo hadir di festival, bukan untuk melempar gundu, tapi untuk mengawasi Si Kencana Murni. Ia membawa lampu kesayangannya itu, diletakkan di atas meja kecil di pinggir lapangan, dengan jaring ikan tersampir di bahunya dan lirik lagu kebangsaan terselip di sakunya. Si Kencana Murni tampak gelisah, cahaya polkadotnya berkedip cepat, dan kidung Gregoriannya kini terdengar seperti dinyanyikan oleh paduan suara yang sedang dikejar waktu.
+
+Bu Retno juga ada di sana, membuka lapak getuk edisi khusus festival: "Getuk Keberanian Distilasi dari Teko Gugup" dan "Getuk Pelangi Penembus Realitas". Dagangannya laris manis, terutama di kalangan peserta yang butuh suntikan keberanian (atau sekadar ingin merasakan sensasi lidah berwarna hijau neon).
+
+Di tengah kemeriahan festival, saat Pak Karto sedang bersiap melempar gundunya yang terbuat dari fosil gigi ikan purba, langit tiba-tiba berubah warna menjadi hijau zamrud. Angin berhenti bertiup. Suara gamelan pengiring festival mendadak mati. Semua mata tertuju ke langit.
+
+Dari balik awan hijau zamrud, muncul mereka. Makhluk-makhluk tinggi kurus, berkilauan seperti logam cair, dengan mata majemuk besar dan lengan depan panjang melipat seperti sedang berdoa. Belalang sembah. Tapi bukan belalang sembah biasa. Ukuran mereka sebesar anak kerbau, dan sayap mereka mengeluarkan dengungan rendah yang membuat bulu kuduk berdiri. Belalang Sembah Kosmik. Persis seperti yang tertulis di brosur asuransi.
+
+Kepala Desa, Pak Lurah Wignyo (yang terkenal bisa menahan napas selama tujuh menit sambil menyeimbangkan durian di hidungnya), mencoba menyambut mereka dengan pidato standar selamat datang untuk tamu antar dimensi. Namun, para belalang sembah itu tidak tertarik basa-basi. Mata majemuk mereka langsung tertuju pada satu titik di lapangan: Si Kencana Murni yang berpendar polkadot.
+
+Kawanan belalang sembah itu turun perlahan, gerakan mereka anggun namun mengancam. Penduduk desa mulai panik. Beberapa mencoba melempar gundu ke arah para belalang, tapi gundu-gundu itu hanya memantul tak berbahaya dari permukaan metalik mereka.
+
+"Jaring ikannya, Pak Tejo! Cepat!" teriak Bu Retno, sambil refleks melempar sebongkah Getuk Keberanian ke arah belalang terdekat. Anehnya, getuk itu mengenai salah satu belalang tepat di kepalanya, membuatnya terdiam sejenak dengan ekspresi bingung (sejauh belalang sembah bisa menunjukkan ekspresi bingung).
+
+Pak Tejo, sedikit gugup, mencoba mengingat instruksi pantomim Mas Purnomo. Ia membentangkan jaring ikan. Tapi bagaimana cara menyanyikan lagu kebangsaan dalam situasi ini? Tiba-tiba, Si Kencana Murni bereaksi. Pola polkadotnya berputar semakin cepat, cahayanya menjadi sangat terang, dan kidung Gregoriannya berubah menjadi irama musik polka yang cepat dan ceria.
+
+Efeknya instan dan luar biasa. Belalang sembah kosmik yang paling dekat dengan lampu itu tiba-tiba berhenti bergerak maju. Kaki-kakinya mulai mengetuk-ngetuk tanah mengikuti irama polka. Perlahan, ia mulai bergoyang. Lalu, dengan gerakan kaku namun tak tertahankan, ia mulai menari polka. Satu per satu, belalang sembah lain yang terkena cahaya polkadot itu ikut menari. Lapangan desa yang tadinya dipenuhi ketakutan kini berubah menjadi lantai dansa paling absurd di alam semesta, dipenuhi belalang sembah raksasa yang menari polka dengan antusiasme yang membingungkan.
+
+Di tengah kekacauan polka kosmik itu, sebuah sosok muncul dari arah Gerbang Dimensi. Bukan sosok yang mengancam, melainkan Mas Purnomo, agen asuransi dari Asuransi Semesta Raya Gempita. Ia tidak datang dengan mobil atau motor, melainkan menunggangi seekor siput raksasa yang bergerak dengan kecepatan mengejutkan. Mas Purnomo turun dari siputnya, mengeluarkan clipboard dan pena bulu angsa, lalu mulai mengamati para belalang sembah yang menari dengan ekspresi datar. Ia berjalan di antara mereka, sesekali mencatat sesuatu, seolah sedang melakukan survei kepuasan pelanggan di tengah invasi alien.
+
+Sementara itu, Doktor Zulkifli mencoba memanfaatkan situasi kacau ini untuk mendekati Si Kencana Murni, bergumam tentang "frekuensi harmonik tali sepatu". Namun, ia terpeleset kulit pisang antar dimensi yang entah dari mana datangnya dan berakhir bergabung dengan para belalang dalam tarian polka yang tak terkendali.
+
+## Bab IV: Klaim Disetujui, Repellent Bulan, dan Takdir Sebuah Lampu
+
+Tarian polka massal para belalang sembah kosmik berlangsung selama hampir setengah jam. Cahaya polkadot Si Kencana Murni terus berpendar ceria, irama musiknya tak kunjung henti. Para belalang tampak mulai kelelahan, gerakan mereka melambat, kilauan metalik tubuh mereka sedikit meredup. Akhirnya, dengan satu dengungan kolektif yang terdengar seperti campuran antara desahan lega dan gerutuan kesal, kawanan belalang sembah itu perlahan terbang kembali ke langit hijau zamrud, menghilang secepat mereka datang. Satu-satunya bukti kehadiran mereka adalah beberapa jejak kaki raksasa di lapangan dan aroma ozon samar yang tertinggal.
+
+Doktor Zulkifli terkapar di tanah, pusing dan bergumam tentang simpul sepatu yang sempurna. Penduduk desa Sendang Kelabu perlahan keluar dari tempat persembunyian mereka, menatap lapangan dengan ekspresi campur aduk antara lega, bingung, dan sedikit kecewa karena pertunjukan polka gratisnya sudah berakhir.
+
+Mas Purnomo mendekati Pak Tejo, yang masih memegangi Si Kencana Murni (yang kini kembali berpendar normal, meski masih sedikit hangat). Tanpa berkata-kata, Mas Purnomo menyodorkan clipboard-nya. Di sana, di bawah formulir klaim yang dipenuhi simbol-simbol aneh dan diagram alir yang tidak masuk akal, tertulis: "Klaim Disetujui. Penyebab Kerusakan Potensial: Serangan Belalang Sembah Kosmik (dinetralkan oleh Interferensi Akustik-Spektral Polkadot). Kompensasi: Sesuai Klausul 7-Gamma-Psi."
+
+Pak Tejo menatap Mas Purnomo, lalu ke formulir, lalu kembali ke Mas Purnomo. "Kompensasinya... apa?"
+
+Mas Purnomo tersenyum tipis (sebuah peristiwa langka yang membuat wajahnya tampak seperti mencoba mengingat lelucon yang sudah lama dilupakan), lalu menunjuk ke arah siput raksasa tunggangannya. Di punggung siput itu, terikat beberapa jeriken perak mengkilap. Mas Purnomo kemudian melakukan serangkaian gerakan pantomim: meniru orang menyemprotkan sesuatu, menunjuk ke langit, lalu membuat gerakan mengusir dengan tangannya, diakhiri dengan acungan jempol.
+
+"Ini... semprotan anti belalang?" tebak Pak Tejo.
+
+Mas Purnomo mengangguk puas. Ia menyerahkan secarik kertas kecil kepada Pak Tejo. Isinya: "Satu Galon Repellent Mantis Premium 'Cahaya Bulan Terkondensasi Rasa Kecewa'. Cukup untuk melindungi radius 5 kilometer selama satu siklus bulan penuh. Gunakan secukupnya. Efek samping mungkin termasuk nostalgia mendadak akan era disko dan keinginan kuat untuk merajut."
+
+Pak Tejo terdiam. Kompensasi asuransinya bukanlah uang perbaikan (toh lampunya tidak rusak), melainkan cairan aneh dalam jeriken perak. Ini adalah puncak keabsurdan hari itu. Tapi entah mengapa, ia merasa ini masuk akal dalam kerangka logika Sendang Kelabu dan Asuransi Semesta Raya Gempita.
+
+Saat Mas Purnomo bersiap menaiki kembali siput raksasanya, ia berhenti sejenak, menunjuk ke Si Kencana Murni, lalu melakukan gerakan seperti memutar kenop dan menunjuk ke bintang-bintang. Kemudian ia menepuk bahu Pak Tejo, mengangguk sekali lagi, dan meluncur pergi dengan kecepatan siput yang tidak wajar, menghilang di tikungan jalan setapak.
+
+Pak Tejo kembali memeriksa Si Kencana Murni. Saat ia membersihkan bagian bawah lampu itu dari debu festival, jarinya merasakan ada goresan halus yang sebelumnya tidak ia perhatikan. Dengan bantuan kaca pembesar (yang biasa ia gunakan untuk membaca klausul asuransi), ia melihat serangkaian tulisan kecil dalam bahasa yang tidak ia kenali, tapi ada satu bagian yang tampak seperti diagram sederhana: gambar lampu petromax dengan panah menunjuk ke arah sekelompok bentuk aneh yang mirip... boneka kaus kaki, terbang di antara bintang-bintang. Di bawahnya, terbaca tulisan dalam bahasa Indonesia yang kaku: "BEKAS ALAT NAVIGASI DARURAT - Armada Boneka Kaus Kaki Antar Dimensi ke-7 - SUDAH PENSIUN".
+
+Jadi, Si Kencana Murni bukanlah sekadar lampu petromax antik. Ia adalah mercusuar pensiunan untuk boneka kaus kaki antar dimensi. Cahaya polkadot dan kidung Gregorian itu mungkin semacam sinyal sisa atau gangguan sistem navigasi tuanya. Dan entah bagaimana, frekuensi aneh itulah yang membuat belalang sembah kosmik (yang mungkin sensitif terhadap musik polka) jadi menari tak terkendali.
+
+## Bab V: Getuk Baru, Asuransi Baru, dan Kenormalan yang Ganjil
+
+Kehidupan di Desa Sendang Kelabu perlahan kembali ke "normal"—versi Sendang Kelabu tentunya. Pak Tejo menyimpan jeriken-jeriken berisi Repellent Mantis 'Cahaya Bulan Terkondensasi Rasa Kecewa' di gudang belakang rumahnya. Ia belum berani mencobanya, khawatir akan efek samping nostalgia disko atau dorongan merajut yang tak tertahankan. Namun, ia merasa lebih tenang mengetahui koleksi petromaxnya kini memiliki perlindungan ekstra, meskipun aneh.
+
+Si Kencana Murni tidak lagi memancarkan cahaya polkadot atau menyanyikan kidung Gregorian. Ia kembali menjadi lampu petromax yang anggun, meskipun Pak Tejo kini memandangnya dengan cara yang berbeda, membayangkan masa lalunya sebagai pemandu arah boneka kaus kaki yang tersesat di luasnya kosmos. Ia bahkan sesekali meletakkan sepasang kaus kaki bersih di dekat lampu itu pada malam hari, sebagai bentuk penghormatan.
+
+Bu Retno, terinspirasi oleh peristiwa invasi belalang sembah, meluncurkan varian getuk baru: "Getuk Kejutan Polka Mantis Kosmik". Rasanya? Campuran unik antara pandan, sedikit rasa logam (mungkin dari ingatan kolektif desa tentang para penari kosmik), dan sensasi geli samar di lidah. Anehnya, getuk ini menjadi sangat populer, terutama di kalangan remaja desa yang mencari sensasi baru.
+
+Doktor Zulkifli, setelah pulih dari pengalaman polka paksaannya, tidak lagi terobsesi dengan Si Kencana Murni. Fokusnya beralih. Ia kini terlihat sibuk mengukur panjang setiap helai rumput di halamannya dan mencoba mengasuransikan koleksi tali sepatunya yang berharga (termasuk seutas tali sepatu yang diklaimnya pernah dipakai oleh filsuf terkenal saat sedang merenungkan makna simpul mati) dari "risiko pembakaran spontan akibat tatapan mata yang terlalu intens". Ia bahkan mencoba menghubungi Asuransi Semesta Raya Gempita, namun hanya menerima balasan berupa rekaman suara orang berkumur selama sepuluh menit.
+
+Pak Tejo tetap menjadi kolektor petromax yang setia. Ia tidak memperpanjang asuransi belalang sembah kosmiknya (premi rambut alis kiri ternyata cukup merepotkan), tapi ia menyimpan brosur aneh itu sebagai kenang-kenangan. Terkadang, saat malam sunyi dan hanya suara jangkrik dan dengung lembut lampu petromax yang terdengar, ia akan memandang Si Kencana Murni dan tersenyum. Hidup di Sendang Kelabu memang penuh kejutan, tapi selama masih ada lampu petromax yang menyala dan getuk aneka rasa dari Bu Retno, semuanya terasa baik-baik saja, dalam artian yang sangat, sangat ganjil.
+
+---
+**Illustration:** "A slightly chaotic village square scene at dusk. In the center, several giant, metallic praying mantises are awkwardly but enthusiastically dancing the polka, illuminated by the bizarre magenta and lime-green polka-dot light emanating from an antique Petromax lamp (Si Kencana Murni) held by a bewildered middle-aged man (Pak Tejo) wearing a traditional Javanese cap. Villagers watch from the sidelines with mixed expressions of fear and amusement. A skinny man in an ill-fitting suit (Mas Purnomo) is calmly taking notes on a clipboard while riding a giant, surprisingly fast snail nearby. Scattered on the ground are colorful marbles and half-eaten blue Getuk Lindri."

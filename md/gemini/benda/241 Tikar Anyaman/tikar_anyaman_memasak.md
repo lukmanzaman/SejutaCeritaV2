@@ -1,0 +1,82 @@
+# Balada Sendok dan Serat Pandan di Atas Awan Tepung
+
+Di Kota Mengambang Tepung, sebuah metropolis yang secara harfiah kadang-kadang melayang beberapa senti di atas tanah berkat deposit tepung tapioka purba di bawahnya (sebuah fakta geologis yang sering diabaikan demi kepraktisan jadwal kereta komuter), hiduplah seorang koki bernama Pak Jatmiko. Pak Jatmiko bukanlah koki biasa; spesialisasinya bukan pada sous-vide atau gastronomi molekuler, melainkan pada seni kuliner yang hampir punah: memasak langsung di atas tikar anyaman. Restorannya, "Warung Alas Kaki," lebih mirip galeri tikar daripada tempat makan, dengan berbagai jenis tikar pandan, rotan, bahkan tikar mendong langka yang digantung di dinding—bukan sebagai hiasan, tapi sebagai daftar menu dan peralatan masak utama.
+
+## ## Bab I: Tikar Primadona dan Ambisi Bertepung
+
+Pak Jatmiko percaya, dengan keyakinan yang biasanya hanya dimiliki oleh para nabi atau orang yang baru saja kepalanya terbentur kelapa jatuh, bahwa setiap tikar memiliki jiwa dan rasa unik yang bisa diresapkan ke dalam masakan. "Setiap anyaman," ia sering berkata kepada Jono Ceplok, asistennya yang kikuk dan tampaknya memiliki alergi terhadap permukaan datar, "adalah simfoni rasa yang menunggu untuk diorkestrasi oleh api yang tepat dan bumbu yang serasi."
+
+Tentu saja, Jono lebih sering mengorkestrasi simfoni piring pecah atau tumpahan kuah santan. "Tapi, Pak," Jono pernah bertanya sambil mengelap noda rendang dari Tikar Kenangan Nenek (sebuah pusaka yang konon bisa membuat pemakainya tiba-tiba fasih berbahasa Belanda Kuno setelah diduduki lebih dari tiga jam), "apa tidak lebih mudah pakai wajan saja? Yang itu... benda logam bulat cekung?"
+
+Pak Jatmiko mendengus, kepulan kecil debu tepung halus—yang selalu ada di udara Kota Mengambang Tepung seperti polusi atmosferik yang berkilauan—berputar di sekitar kepalanya. "Jono, Jono. Wajan itu untuk amatir. Untuk orang yang tidak mengerti dialog subtil antara panas, serat, dan protein. Memasak di tikar itu seperti menulis puisi dengan spatula!"
+
+Primadona di koleksi Pak Jatmiko adalah sebuah tikar pandan tua bernama 'Tikar Primadona'. Bukan nama resmi, tentu saja, tapi Pak Jatmiko bersikeras tikar itu memiliki temperamen seorang diva opera. Tikar itu hanya 'bersedia' memasak hidangan laut pada hari Selasa dan Kamis, menolak keras segala jenis masakan yang mengandung terasi pada bulan purnama, dan kadang-kadang, jika suasana hatinya sedang buruk, akan sedikit menggulung di bagian tepinya, membuat telur mata sapi yang sedang dimasak meluncur dengan anggun ke lantai. Pak Jatmiko memperlakukannya dengan hormat, memberinya minyak kelapa murni setiap minggu dan sesekali membisikkan kata-kata penyemangat.
+
+Ambisi terbesar Pak Jatmiko adalah memenangkan "Festival Masak Beralas" tahunan Kota Mengambang Tepung, sebuah ajang bergengsi di mana para koki bersaing untuk menciptakan hidangan terlezat menggunakan tikar sebagai medium masak utama. Hadiah utamanya bukan piala emas atau cek raksasa, melainkan kehormatan untuk memasak satu hidangan di atas Tikar Kembang Tujuh Rasa yang legendaris, sebuah artefak anyaman yang konon dibuat oleh tujuh perawan suci sambil berpuasa mutih selama tujuh puluh tujuh hari, dan mampu memberikan tujuh lapisan rasa kompleks pada masakan apapun, mulai dari rasa 'nostalgia masa kecil yang hilang' hingga 'sensasi dikejar badak bercula satu di padang sabana'.
+
+Tantangan terbesarnya adalah Bu Lasmi, pemilik restoran futuristik "Dapur Kuantum" di seberang jalan. Bu Lasmi adalah antitesis Pak Jatmiko. Ia memasak dengan kompor induksi plasma, menggunakan nitrogen cair sebagai pengganti es batu, dan menganggap tikar anyaman sebagai tempat yang paling cocok untuk keset kaki di depan toilet. "Tradisi itu," Bu Lasmi pernah mencibir dalam sebuah wawancara di koran lokal 'Suara Tepung', "hanyalah cara lain untuk mengatakan 'tidak efisien dan mungkin tidak higienis'."
+
+## ## Bab II: Perburuan Rempah dan Sendok yang Bergetar
+
+Persiapan untuk Festival Masak Beralas dimulai. Pak Jatmiko merasa Tikar Primadona perlu 'disegarkan' energinya. Ini berarti perjalanan ke Tuan Kelingking, satu-satunya pedagang rempah di kota yang memahami konsep 'resonansi frekuensi bumbu dengan serat tikar'. Toko Tuan Kelingking, 'Aroma Serat Semesta', terletak di gang sempit yang selalu berbau campuran kapulaga, pandan bakar, dan sedikit bau kaos kaki basah yang misterius.
+
+Tuan Kelingking, seorang pria kecil dengan jari kelingking yang selalu teracung seolah sedang mengetes arah angin kosmik, menyambut Pak Jatmiko dengan anggukan khidmat. "Ah, Maestro Jatmiko! Mencari pencerahan rasa untuk sang Diva, bukan?"
+
+"Tepat sekali, Tuan Kelingking," sahut Pak Jatmiko. "Saya butuh sesuatu yang bisa membangkitkan 'rasa petualangan laut dalam' pada Tikar Primadona. Festival tahun ini temanya 'Samudra dalam Anyaman'."
+
+Tuan Kelingking berpikir sejenak, jari kelingkingnya bergetar pelan. "Saya punya... Lada Hitam dari Kawah Gunung Purba yang hanya bisa dipanen saat gerhana bulan parsial oleh monyet kidal terlatih. Dan... sejumput Garam Kristal Fajar yang dikumpulkan dari embun pagi di pucuk daun lontar tertinggi di pulau terpencil yang tidak ada di peta."
+
+"Sempurna!" seru Pak Jatmiko. Harganya? Tentu saja tidak murah. Tuan Kelingking tidak menerima Rupiah, melainkan barter dengan 'kenangan indah yang belum pernah terjadi' atau, jika mendesak, tiga buah kaos kaki Jono Ceplok yang belum dicuci (Tuan Kelingking mengklaim aromanya memiliki 'potensi alkimia yang belum terungkap').
+
+Sementara Pak Jatmiko bernegosiasi tentang nilai tukar antara kenangan fiktif dan lada langka, Jono di Warung Alas Kaki sedang berjuang membersihkan salah satu tikar latihan, Tikar Polos Sabar (dinamai demikian karena daya tahannya yang luar biasa terhadap ketumpahan kronis Jono). Di sudut dapur, tergantung sebuah sendok masak yang tampak aneh. Gagangnya terbuat dari kayu cendana yang meliuk-liuk, dan bagian sendoknya sendiri terbuat dari logam yang tidak diketahui jenisnya, sedikit penyok di sana-sini, dan memiliki kemampuan untuk bergetar lembut jika dipegang dengan cara tertentu. Ini adalah 'Sendok Goyang Lidah', pusaka keluarga Pak Jatmiko yang konon pernah dipakai oleh leluhurnya yang menjadi juru masak pribadi seorang raja yang lidahnya terlalu sensitif sehingga hanya bisa makan jika makanannya diaduk dengan sendok yang frekuensi getarannya pas. Pak Jatmiko jarang menggunakannya, menganggapnya terlalu 'personal' untuk masakan sehari-hari.
+
+Jono, dalam upayanya meraih lap di rak atas, secara tidak sengaja menyenggol Sendok Goyang Lidah. Sendok itu jatuh, tidak ke lantai, tetapi secara aneh mendarat tepat di tengah Tikar Polos Sabar, dan bergetar selama beberapa detik dengan nada rendah yang aneh, seperti dengungan lebah raksasa yang sedang bermeditasi. Debu tepung di udara tampak sedikit beriak di sekitarnya sebelum kembali tenang. Jono, yang tidak melihat kejadian itu karena sibuk mengaduh akibat kepalanya terbentur rak, hanya mengangkat sendok itu dan menggantungnya kembali, tidak menyadari momen fisika anomali yang baru saja terjadi.
+
+## ## Bab III: Drama Tepung dan Intrik Anyaman
+
+Hari-hari menjelang festival dipenuhi aroma masakan eksperimental dan lapisan debu tepung yang semakin tebal di Kota Mengambang Tepung. Pak Jatmiko mencoba berbagai resep di atas Tikar Primadona. Ada 'Gurita Menari di Atas Pandan', 'Sup Kerang Bisikan Ombak', dan 'Ikan Bakar Pasir Pantai Palsu' (menggunakan remah roti sebagai pasir). Tikar Primadona tampaknya merespon baik pada Lada Hitam Kawah Purba, mengeluarkan aroma laut yang begitu kuat hingga beberapa camar laut nyasar terbang masuk ke dapur melalui jendela ventilasi.
+
+Namun, Bu Lasmi tidak tinggal diam. Menggunakan drone pengintai mini berbentuk kumbang kelapa, ia memata-matai dapur Pak Jatmiko. Laporan dari drone (yang kadang salah mengidentifikasi Jono sebagai 'spesies baru primata urban') memberinya informasi tentang bahan-bahan eksotis Pak Jatmiko. Bu Lasmi tersenyum sinis. "Rempah kuno? Tikar rewel? Lawan saja dengan Sains!" gumamnya sambil mengkalibrasi 'Penyemprot Rasa Sintetis 3000' miliknya, yang mampu meniru rasa apa saja, dari 'Belut Sawah Bakar Arang' hingga 'Air Mata Kebahagiaan Buaya'.
+
+Suatu sore, saat Pak Jatmiko sedang berkonsentrasi menciptakan 'Buih Laut Esensial' (sebenarnya hanya putih telur dikocok dengan sedikit garam Tuan Kelingking), sebuah insiden terjadi. Jono, saat membawa seember air untuk membersihkan lantai (atas instruksi tegas Pak Jatmiko setelah insiden 'saus tiram menjadi lukisan abstrak di dinding'), terpeleset—kali ini bukan karena kecerobohannya sendiri, melainkan karena lapisan tipis minyak pelumas misterius yang muncul entah dari mana di dekat area Tikar Primadona. Ember terguling, air menyiram ke mana-mana, nyaris mengenai sang Tikar Diva.
+
+Pak Jatmiko menggeram. "Ini pasti ulah Lasmi! Minyak ini... baunya seperti ambisi dingin dan penghinaan terhadap serat alami!" Ia menatap tajam ke seberang jalan, ke arah Dapur Kuantum yang berkilauan steril.
+
+Di sisi lain, Tikar Primadona tampaknya sedikit 'tersinggung' oleh insiden tersebut. Keesokan harinya, ia menolak memasak apapun yang berwarna merah, membuat rencana Pak Jatmiko untuk 'Udang Gala Api Asmara' menjadi kacau balau. Pak Jatmiko harus menghabiskan waktu berjam-jam membujuk tikar itu dengan lantunan lagu keroncong lembut dan pijatan minyak serai wangi.
+
+Narator cerita ini, yang kebetulan adalah seekor cicak bijak yang tinggal di langit-langit Warung Alas Kaki dan kadang-kadang mencuri remah-remah roti untuk dianalisis filosofis, ingin menambahkan bahwa deskripsi Pak Jatmiko tentang 'ambisi dingin' Bu Lasmi mungkin sedikit berlebihan. Bu Lasmi sebenarnya hanya sangat kompetitif dan punya alergi parah terhadap debu, termasuk debu tepung yang ada di mana-mana itu, yang mungkin menjelaskan preferensinya pada lingkungan steril. Minyak pelumas itu? Bisa jadi memang sabotase, atau bisa jadi hanya oli bocor dari robot pembersih lantai Bu Lasmi yang sedang patroli malam. Siapa tahu? Kebenaran di Kota Mengambang Tepung seringkali sehalus dan semudah menguap seperti debu tepung itu sendiri.
+
+## ## Bab IV: Puncak Festival Masak Beralas
+
+Hari Festival Masak Beralas tiba. Alun-alun Kota Mengambang Tepung dipenuhi penonton yang antusias, semuanya memakai masker N95 bukan karena pandemi, tapi karena konsentrasi debu tepung di udara mencapai puncaknya saat festival berlangsung. Para juri duduk di panggung kehormatan, salah satunya adalah Walikota Tepung Sendiri, Bapak Blencong Nugraha, seorang pria gempal yang mengklaim bisa merasakan 'narasi historis' dalam setiap gigitan makanan yang dimasak di atas tikar. Di tengah panggung, diletakkan dengan penuh hormat di atas balai bambu berukir, adalah Tikar Kembang Tujuh Rasa yang legendaris. Seratnya tampak berkilauan dengan cahaya aneh, dan polanya begitu rumit sehingga beberapa orang mengklaim bisa melihat peta galaksi lain jika menatapnya cukup lama sambil sedikit juling.
+
+Kompetisi dimulai. Para koki beraksi di atas tikar pilihan mereka. Ada yang memasak sate lilit di atas tikar rotan mini, ada yang membuat lemper bakar di dalam gulungan tikar mendong. Bu Lasmi, tentu saja, tampil beda. Ia membawa 'Tikar Termal Cerdas' buatannya sendiri, sebuah permukaan fleksibel yang terbuat dari polimer canggih yang bisa meniru tekstur dan (katanya) 'esensi energetik' tikar manapun, sambil memasak dengan presisi suhu 0.1 derajat Celcius. Hidangannya, 'Dekonstruksi Molekuler Ikan Salmon di Atas Simulakra Pandan Virtual', tampak mengesankan secara visual, dengan asap nitrogen mengepul dan bola-bola jeli rasa laut yang melayang-layang.
+
+Giliran Pak Jatmiko. Ia membawa Tikar Primadona dengan hati-hati, meletakkannya di area memasaknya. Tepung di udara tampak berputar lebih cepat di sekitarnya, seolah merespon kehadiran sang Diva. Pak Jatmiko memulai hidangannya: 'Rendang Karang Laut Dalam di Atas Kanvas Primadona'. Aroma rempah dari Tuan Kelingking segera menyebar, bersaing dengan bau ozon dari peralatan Bu Lasmi.
+
+Memasak berjalan lancar, sampai saat kritis: menambahkan santan kental terakhir. Tiba-tiba, salah satu drone kumbang kelapa Bu Lasmi (yang menyamar sebagai dekorasi panggung) terbang rendah dan menyemprotkan cairan tak berwarna ke arah Tikar Primadona. Cairan itu, 'Penetral Rasa Tradisional X-500', dirancang untuk menghilangkan semua nuansa rasa kompleks yang mungkin ditransfer oleh tikar.
+
+Pak Jatmiko panik. Tikar Primadona tampak 'merajuk', seratnya sedikit mengkerut. Rendangnya terancam menjadi hambar dan tidak berjiwa! Penonton menahan napas (dan debu tepung).
+
+## ## Bab V: Goyangan Sendok Penyelamat dan Epilog Berdebu
+
+Dalam keputusasaan, mata Pak Jatmiko tertuju pada Sendok Goyang Lidah yang tergantung di rak peralatannya. Sebuah ide gila—atau mungkin inspirasi dari leluhurnya—melintas di benaknya. Ia meraih sendok itu. Mengingat getaran aneh yang pernah Jono ceritakan (meskipun Jono sendiri tidak sadar pentingnya), Pak Jatmiko memegang gagang kayu cendana itu dengan cara yang sedikit berbeda dari biasanya, sedikit miring, ibu jari menekan tonjolan kayu tertentu.
+
+Sendok itu mulai bergetar lembut, mengeluarkan dengungan rendah yang familier. Pak Jatmiko, dengan gerakan yang tampak seperti tarian ritual kikuk, mulai mengaduk rendangnya di atas Tikar Primadona menggunakan Sendok Goyang Lidah yang bergetar.
+
+Ajaib! Getaran sendok itu tampaknya menenangkan Tikar Primadona. Seratnya kembali rileks. Lebih dari itu, getaran tersebut tampaknya bereaksi dengan sisa-sisa Lada Kawah Purba dan Garam Kristal Fajar, serta mungkin menetralisir efek semprotan Bu Lasmi. Aroma yang keluar dari rendang menjadi semakin kaya, kompleks, dengan lapisan-lapisan bau laut, rempah eksotis, dan sesuatu yang samar-samar seperti... kepuasan sebuah tikar?
+
+Saat Pak Jatmiko menyajikan hidangannya kepada juri, Walikota Blencong Nugraha mencicipinya, matanya terpejam. "Luar biasa!" serunya. "Saya bisa merasakan... deburan ombak di zaman Pliosen! Saya merasakan... percakapan filosofis antara ikan paus bungkuk! Dan... sedikit rasa penyesalan karena tidak membeli asuransi properti sebelum musim angin tepung tahun lalu!"
+
+Para juri lain setuju. Hidangan Bu Lasmi, meskipun canggih, terasa 'dingin' dan 'terlalu presisi'. Rendang Pak Jatmiko, yang dimasak di atas Tikar Primadona yang dibujuk oleh Sendok Goyang Lidah, dinyatakan sebagai pemenang. Kehormatan memasak di Tikar Kembang Tujuh Rasa menjadi miliknya.
+
+Bu Lasmi hanya bisa menatap dengan mulut ternganga, drone kumbangnya jatuh ke tanah dengan bunyi 'pluk' yang menyedihkan.
+
+Sebagai hidangan kehormatan, Pak Jatmiko memutuskan untuk membuat sesuatu yang sederhana di atas Tikar Kembang Tujuh Rasa: telur mata sapi. Ia memecahkan telur, dan saat putih telur menyentuh permukaan tikar legendaris itu, sebuah simfoni rasa instan tercipta. Telur itu tidak hanya berasa gurih, tapi juga sedikit manis seperti kenangan liburan sekolah, sedikit pahit seperti kekecewaan cinta pertama, sedikit asam seperti kritik pedas dari mertua, sedikit pedas seperti semangat revolusi yang gagal, sedikit umami seperti kepuasan menemukan kunci yang hilang, dan rasa ketujuh... sulit dijelaskan, mungkin rasa 'makna kehidupan yang tiba-tiba terpahami namun langsung terlupakan lagi'.
+
+Pak Jatmiko tersenyum puas. Jono, yang berdiri di sampingnya, tiba-tiba bersin keras karena debu tepung, menyebabkan sedikit guncangan. Telur mata sapi multi-rasa itu meluncur dari Tikar Kembang Tujuh Rasa, jatuh tepat ke wajah Walikota Blencong Nugraha.
+
+Di tengah kekacauan tepung dan telur, Pak Jatmiko hanya mengangkat bahu. Di Kota Mengambang Tepung, bahkan kemenangan pun seringkali datang dengan sedikit bumbu absurditas. Warung Alas Kaki tetap buka, Tikar Primadona kembali rewel keesokan harinya, dan Sendok Goyang Lidah kembali digantung, getarannya yang misterius menunggu momen yang tepat untuk beraksi lagi. Debu tepung terus melayang, berkilauan di bawah sinar matahari tropis yang absurd.
+
+---
+**Illustration:** "An eccentric Indonesian chef, Pak Jatmiko, wearing a batik apron dusted with flour, nervously stirs a bubbling rendang stew directly on a large, ornate woven mat (Tikar Primadona) using a bizarrely shaped, vibrating wooden ladle (Sendok Goyang Lidah). Flour dust floats thickly in the air like glitter around him. In the background, his clumsy assistant Jono trips over another mat, sending plates flying. Across the street, visible through the window, a rival chef, Bu Lasmi, watches through binoculars from her sterile, futuristic kitchen."

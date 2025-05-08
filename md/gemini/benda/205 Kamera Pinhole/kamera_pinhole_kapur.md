@@ -1,0 +1,44 @@
+# Catatan Harian Departemen Dokumentasi Partikel Mineral
+
+## Prosedur Operasional Standar Nomor Tujuh Belas Ribu Empat Ratus Dua Puluh Delapan Sub-bagian K
+
+Barnaby Buttercup—nama yang diberikan orang tuanya dalam momen antusiasme botani yang singkat namun intens—merenungi sebatang kapur. Ini bukan sembarang kapur, tentu saja. Ini adalah Kapur Tulis Standar (KTS), Tipe B, varian Putih Gading Semi-Reflektif, sesuai dengan lampiran C paragraf 12 memo antar-departemen nomor 88/IV/PDPKM/2023 (Revisi 7). Kapur ini duduk dengan khidmat di atas selembar kain beludru hitam (juga standar, tentu saja, Beludru Penyerap Cahaya Ambien, Kode Barang: BLD-009), di tengah meja kerjanya yang terbuat dari bahan yang secara optimis disebut "kayu komposit berkelanjutan" tetapi lebih mirip serbuk gergaji yang dipaksa bersatu di bawah tekanan eksistensial.
+
+Tugas Barnaby hari ini, seperti juga hari-hari Selasa dan Kamis lainnya (kecuali pada bulan yang memiliki lima hari Rabu, di mana jadwalnya menjadi kacau balau dan memerlukan rapat komite khusus), adalah mendokumentasikan KTS Tipe B tersebut. Bukan dengan kamera digital canggih, atau bahkan kamera film biasa. Oh, tidak. Itu akan terlalu efisien, terlalu… *masuk akal*. Departemen Dokumentasi Partikel Mineral dan Fenomena Terkait (DDP MFT) tidak dibangun di atas fondasi akal sehat. Departemen ini dibangun di atas fondasi prosedur yang rumit, memo yang membingungkan, dan keyakinan teguh bahwa cara paling sulit untuk melakukan sesuatu pastilah cara yang paling benar.
+
+Barnaby harus mendokumentasikan kapur itu menggunakan kamera *pinhole*. Dan bukan sembarang kamera pinhole yang dibeli di toko seni atau dibuat dari kotak sereal bekas. Tidak. Kamera pinhole itu harus dirakit sendiri oleh Barnaby, mengikuti instruksi setebal novel perang Rusia yang tertuang dalam "Manual Perakitan Perangkat Pencitraan Lubang Jarum Darurat Tipe Gamma" (MPPPLJD-TG). Manual ini terkenal di seluruh departemen karena kemampuannya menyebabkan sakit kepala migrain hanya dengan melihat sampulnya.
+
+## Seni Merakit Kotak Berlubang yang Rumit
+
+Merakit MPPPLJD-TG adalah sebuah ritual tersendiri. Langkah pertama melibatkan pengadaan kotak kardus spesifik dari Departemen Logistik Barang Sekali Pakai (DLBSP). Bukan sembarang kardus; harus kardus bekas pengiriman formulir B-12 rangkap tujuh (Formulir Permohonan Penggantian Stapler Rusak), yang memiliki tingkat kepadatan serat dan resistensi terhadap kelembaban udara yang tepat (± 0,003%). Barnaby menghabiskan pagi harinya berdebat dengan petugas DLBSP yang bersikeras bahwa kardus bekas formulir C-45 (Laporan Kehilangan Tutup Pulpen) memiliki karakteristik yang "secara fungsional identik". Barnaby, sambil memegang manual setebal batu bata itu, berhasil meyakinkan petugas tersebut setelah mengutip Bab 4, Ayat 17, Sub-ayat (d), catatan kaki nomor 8.
+
+Selanjutnya adalah membuat lubang jarum. Manual itu sangat spesifik. Lubang harus dibuat menggunakan Jarum Jahit Standar (JJS), Ukuran 9 (Kecil-Sedang), yang telah direndam dalam larutan garam isotonik selama tepat 17 menit (untuk menetralkan medan magnet sisa) dan diputar searah jarum jam sebanyak tiga setengah kali saat menembus kardus. Ukuran lubang yang dihasilkan harus diverifikasi menggunakan mikrometer laser pinjaman dari Divisi Kalibrasi Presisi Tinggi (DKPT), yang jadwal peminjamannya penuh hingga kuartal ketiga tahun depan. Untungnya, Barnaby menemukan celah dalam peraturan yang memperbolehkan penggunaan "metode estimasi visual terkalibrasi" jika mikrometer tidak tersedia, yang pada dasarnya berarti memicingkan mata dan bergumam, "Ya, kelihatannya pas."
+
+Bagian dalam kotak kemudian dilapisi dengan kertas hitam konstruksi (Kode Barang: KHK-001, harus dipesan tiga minggu sebelumnya) menggunakan perekat berbasis pati jagung (Kode Barang: PRK-004, jangan sampai tertukar dengan perekat berbasis kentang PRK-005 yang hanya untuk formulir internal). Kertas foto? Tentu saja, itu juga standar. Kertas Bromida Perak Kadar Rendah (KB P KR), sensitivitas ISO 0.5, yang hanya diproduksi oleh satu perusahaan di Liechtenstein yang tampaknya hanya beroperasi saat bulan purnama. Barnaby memiliki sisa tiga lembar di laci mejanya, dijaga seperti pusaka keluarga.
+
+## Momen Agung Pengambilan Gambar
+
+Setelah berjam-jam mengukur, memotong, merekatkan, dan sesekali mempertanyakan pilihan karirnya, kamera pinhole Barnaby—sebuah kotak kardus berwarna coklat kusam dengan lubang kecil di satu sisi dan secarik kertas foto tersembunyi di dalamnya—akhirnya siap. Kini tiba saatnya untuk momen puncak: pemotretan kapur.
+
+Manual memberikan formula yang sangat kompleks untuk menentukan waktu pencahayaan. Formula ini melibatkan variabel seperti intensitas cahaya lampu neon standar kantor (diukur dengan lux meter yang baterainya selalu habis), jarak antara kamera dan kapur (harus tepat 12.7 cm, tidak kurang tidak lebih), suhu ruangan (yang berfluktuasi liar tergantung apakah sistem HVAC kantor sedang dalam mood baik atau buruk), dan, entah kenapa, harga rata-rata kubis di pasar Kramat Jati dua hari sebelumnya (data ini diperoleh dari Departemen Analisis Tren Agraria Minor).
+
+Setelah perhitungan yang melibatkan tiga kalkulator, secarik kertas buram, dan doa singkat, Barnaby menentukan waktu pencahayaan: 43 menit dan 12 detik. Dia dengan hati-hati membuka penutup lubang jarum (sebuah flap kardus kecil yang dipegang selotip standar, Kode Barang: SLT-002), memulai stopwatch di jam tangannya (jam tangan digital standar pegawai, tahan air hingga kedalaman 1 meter, meskipun kolam terdekat berjarak 10 kilometer), dan duduk menunggu.
+
+Selama 43 menit dan 12 detik berikutnya, Barnaby melakukan apa yang paling sering dilakukan pegawai DDP MFT: mencoba terlihat sibuk sambil tidak melakukan apa-apa. Dia menata ulang penjepit kertasnya berdasarkan warna, membaca ulang memo tentang penggunaan tanda baca koma yang benar dalam korespondensi internal, dan merenungkan misteri mengapa mesin kopi di lantai tiga selalu menghasilkan minuman yang rasanya samar-samar seperti kaus kaki basah.
+
+*Klik.* Stopwatch berhenti. Barnaby menutup lubang jarum. Dengan hati-hati, dia membawa kamera pinhole-nya ke ruang gelap darurat (sebuah lemari sapu yang dimodifikasi dengan tirai hitam tebal). Di bawah cahaya merah redup (bohlam standar ruang gelap, 15 watt, spektrum aman), dia mengeluarkan kertas foto dan mencelupkannya ke dalam larutan pengembang (juga standar, formula D-76 encer 1:1, suhu harus 20°C ± 0.5°C).
+
+## Wahyu dalam Keburaman
+
+Perlahan, sebuah gambar muncul di kertas. Itu adalah… gumpalan abu-abu buram di tengah latar belakang abu-abu yang sedikit lebih gelap. Jika Anda memicingkan mata dan memiliki imajinasi yang sangat aktif, Anda mungkin bisa meyakinkan diri sendiri bahwa gumpalan itu samar-samar menyerupai sebatang kapur. Itu adalah mahakarya ketidakjelasan, sebuah monumen bagi sifat inheren fotografi lubang jarum.
+
+Barnaby mengeringkan foto itu (menggunakan pengering rambut standar, setelan dingin saja) dan menempelkannya pada Formulir Pelaporan Hasil Pencitraan (FPHP) rangkap lima. Dia membawanya ke meja Kepala Seksi Pengawasan Visual Partikel (KS PVP), sebuah entitas yang lebih sering berkomunikasi melalui catatan tempel daripada tatap muka langsung.
+
+Sore harinya, sebuah catatan kembali ke meja Barnaby. Bunyinya: "Subjek: Hasil FPHP KTS Tipe B 14/09. Yth. Sdr. Buttercup, tingkat keburaman dan distorsi geometris pada citra yang Anda serahkan telah dianalisis dan ditemukan… *memadai*. Data fluktuasi partikel debu kapur yang terekam dalam artefak kromatik negatifnya berada dalam rentang toleransi yang dapat diterima. Kerja bagus. Teruslah bekerja. Hormat kami, KS PVP."
+
+Barnaby membaca catatan itu dua kali. Jadi, tujuannya bukan untuk *melihat* kapur itu? Tujuannya adalah untuk menangkap "fluktuasi partikel debu" dalam "artefak kromatik negatif" yang disebabkan oleh ketidaksempurnaan kamera buatannya? Semakin *buruk* fotonya, semakin *baik* datanya?
+
+Dia menatap kotak kardus di mejanya, kini sebuah artefak birokrasi yang telah memenuhi tujuannya. Lalu dia menatap kapur KTS Tipe B yang masih duduk di atas beludru hitam. Besok adalah hari Rabu. Jadwalnya kosong. Mungkin dia akan mengajukan formulir permintaan penggantian isi staples. Itu pasti akan memakan waktu seharian.
+
+---
+**Illustration:** "A slightly frazzled office worker, Barnaby Buttercup, proudly holding up a blurry, greyish photograph taken with a crudely assembled cardboard box pinhole camera. In the background, a single, pristine white chalk stick sits ceremoniously on a black velvet cloth on his cluttered desk, next to an absurdly thick instruction manual labeled 'MPPPLJD-TG'. The office environment looks drab and bureaucratic, perhaps with a complex flowchart involving cabbage prices visible on a nearby wall."

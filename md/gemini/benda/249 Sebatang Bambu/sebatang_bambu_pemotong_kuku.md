@@ -1,0 +1,44 @@
+# Ritual Kuku Bambu Emas Kantor Pusat
+
+## Paket Selamat Datang yang Sedikit Terlalu Spesifik
+
+Budi Santoso menatap isi paket selamat datangnya dengan ekspresi yang biasanya hanya terpasang di wajah seseorang yang baru saja diberitahu bahwa sandwich keju kesayangannya ternyata terbuat dari kaus kaki bekas astronot. Di atas mejanya yang baru – sebuah permukaan laminasi berwarna beige yang memancarkan aura keputusasaan birokratis – tergeletak sebatang bambu hias mini dalam pot keramik seukuran cangkir teh, dan sebuah pemotong kuku. Bukan sembarang pemotong kuku, tentu saja. Yang ini terbuat dari logam mengkilap yang *mungkin* kromium atau *mungkin* sesuatu yang lebih eksotis yang dipesan dari katalog belanja tengah malam, dan dihiasi dengan logo bambu emas kecil yang berkilauan dengan cara yang sedikit mencurigakan.
+
+Di samping kedua benda tersebut, menjulang sebuah buku—atau lebih tepatnya, sebuah artefak penjilidan yang ketebalannya menyaingi batu bata fondasi. Judulnya, dicetak dengan huruf emas timbul yang norak: "Panduan Komprehensif Protokol Perawatan Bambu Hias dan Kerapian Kuku Karyawan Divisi Arsip dan Keperluan Sepele (DAKS) Edisi Revisi ke-7.3b". Budi membukanya secara acak. Halaman 147, Pasal 3, Ayat 9(c): "Pemotongan kuku jari kelingking kiri wajib dilakukan dengan sudut 47 derajat dari kutikula, menghasilkan potongan berbentuk bulan sabit sempurna, yang kemudian harus disimpan dalam amplop bernomor seri dan diserahkan ke Sub-Bagian Analisis Serpihan Kuku (SASAK) sebelum pukul 10:05 pagi setiap hari Jumat." Budi menutup buku itu perlahan, merasa perlu memeriksa apakah kopinya pagi itu secara tidak sengaja dicampur dengan cairan pembersih lantai.
+
+## Seni Menyiram Bambu dan Filsafat Kuku
+
+Hari-hari berikutnya adalah sebuah perjalanan menuju jurang absurditas yang semakin dalam. Budi belajar bahwa bambu hiasnya, yang ia beri nama Bambi secara ironis, bukan sekadar dekorasi meja. Bambi adalah barometer spiritual departemen. Bambi harus disiram tepat pukul 08:15 dan 15:45 menggunakan air yang diambil secara eksklusif dari dispenser di lantai 3, sayap barat (dispenser sayap timur, menurut memo internal yang Budi temukan terselip di bawah keyboard-nya, menghasilkan air dengan "vibrasi molekuler yang tidak harmonis"). Selain itu, pot Bambi harus diputar 12.5 derajat searah jarum jam setiap hari pada pukul 14:07, menggunakan busur derajat resmi DAKS yang bisa dipinjam dari laci paling bawah meja Bu Ida di bagian personalia (dengan mengisi formulir peminjaman rangkap tiga).
+
+Pemotong kuku berlogo bambu emas itu, yang kemudian Budi ketahui bernama "Kliper Keharmonisan", adalah cerita lain. Penggunaannya dibatasi hanya pada hari Selasa dan Jumat, dalam jendela waktu yang sangat sempit antara pukul 10:00 dan 10:05 pagi. Konon, pada rentang waktu inilah energi kosmik kantor berada pada titik paling kondusif untuk pemeliharaan kuku yang optimal. Potongan kuku, tentu saja, tidak boleh dibuang sembarangan. Mereka adalah data. Data berharga bagi SASAK.
+
+"Anda lihat, Santoso," ujar Pak Basuki Kuncoro, Kepala Sub-Bagian Estetika Lingkungan Kerja dan Kerapian Kuku (KSBE LKKK), suatu sore sambil menatap Bambi di meja Budi dengan intensitas seorang ahli permata yang memeriksa berlian langka. Pak Basuki adalah pria berperawakan kecil dengan kumis setipis pensil dan setelan jas yang tampaknya selalu satu ukuran terlalu kecil, memberinya penampilan seperti sosis yang terlalu matang dalam pembungkusnya. "Ada korelasi langsung, yang terbukti secara... yah, secara *intuitif*... antara tingkat kehijauan bambu ini, kerapian potongan kuku Anda, dan metrik kinerja utama departemen kita. Semuanya terhubung! Seperti jaring laba-laba takdir birokrasi!" Ia mengatakannya dengan antusiasme yang biasanya diperuntukkan bagi penemuan obat penyembuh segala penyakit atau diskon besar-besaran di toko perkakas.
+
+## Bisikan di Lorong dan Bahaya Benang Lepas
+
+Di tengah kebingungan Budi, muncul Mbah Juminten, petugas kebersihan veteran yang bergerak di lorong-lorong kantor dengan keanggunan seekor ninja yang menyamar sebagai penyapu. Usianya sulit ditebak, bisa 70, bisa juga 170, dan matanya menyimpan kilatan pengetahuan kuno atau mungkin hanya refleksi dari lampu neon koridor.
+
+"Hati-hati sama kliper itu, Nak," bisik Mbah Juminten suatu pagi, sambil menyapu debu yang tampaknya hanya ada dalam imajinasinya di sekitar kaki Budi. "Dan jangan biarkan bambunya layu. Ada... *energi*... di dalamnya." Ia mengatakannya dengan nada datar, seolah sedang membahas ramalan cuaca atau merek pembersih lantai terbaru. Lalu ia berlalu, meninggalkan Budi dengan lebih banyak pertanyaan daripada jawaban dan aroma samar kapur barus.
+
+Malapetaka terjadi pada hari Rabu. Sebuah benang sialan lepas dari ujung lengan kemeja baru Budi. Tanpa pikir panjang, didorong oleh refleks manusia normal untuk merapikan diri, Budi meraih Kliper Keharmonisan dan *klik*. Benang itu terpotong. Ada keheningan sesaat. Tidak ada petir menyambar. Tidak ada tanah terbelah. Budi mengangkat bahu dan melanjutkan pekerjaannya.
+
+Keesokan paginya, Bambi terlihat sedikit... murung. Salah satu daunnya menguning di ujung. Pada saat yang sama, sistem komputer DAKS mulai bertingkah aneh. Semua email keluar secara otomatis terformat menjadi puisi Haiku tiga baris. Laporan bulanan tercetak dalam font Wingdings. Dan mesin fotokopi mulai mengeluarkan lembaran kosong dengan satu kata tercetak di tengah: "Mengapa?". Pak Basuki panik.
+
+## Formasi TIKI-BAMBU dan Kucing Pelaku Utama
+
+"Ini jelas sabotase!" raung Pak Basuki dalam rapat darurat yang diadakan di ruang pantry karena ruang rapat sedang dipakai untuk pelatihan "Meningkatkan Sinergi Melalui Origami". "Atau... gangguan harmonis akibat penyalahgunaan artefak kantor!" Matanya menyipit ke arah Budi.
+
+Maka dibentuklah TIKI-BAMBU: Tim Investigasi Komprehensif Insiden Kuku-Bambu. Anggotanya: Pak Basuki sendiri sebagai ketua, penyelidik utama, dan notulen, serta seorang staf magang bernama Dodo yang terlihat sangat berharap ia berada di tempat lain, mungkin di planet lain.
+
+Investigasi berlangsung intens. Budi diinterogasi selama tiga jam tentang penggunaan kliper di luar jadwal, sudut pemotongan benang, dan kondisi emosionalnya saat melakukan tindakan 'kriminal' tersebut. Dodo ditugaskan mengukur tingkat kelembaban di sekitar pot Bambi setiap lima menit.
+
+Di puncak kekacauan, Mbah Juminten muncul lagi, kali ini mendorong troli pembersihnya dengan seekor kucing berbulu oranye tidur nyenyak di atas tumpukan lap bersih. "Oh, soal komputer itu?" katanya santai, seolah mengomentari noda kopi di lantai. "Itu mungkin si Oren. Dia suka tidur di atas server di ruang IT kalau malam. Hangat katanya." Ia menunjuk ke arah kucing yang mendengkur. "Soal kliper itu," lanjutnya, menurunkan suaranya, "Pak Basuki beli itu di seminar 'Capai Zen dengan Kuku Rapi' seharga tiga kali gaji saya. Katanya sih ada kristal penguat auranya. Bambu itu? Saya beli di pasar kembang minggu lalu, lima ribu perak."
+
+Pak Basuki, yang kebetulan lewat dan mendengar percakapan itu, membeku. Wajahnya memerah, lalu pucat, lalu kembali memerah seperti lampu lalu lintas yang rusak. "Tidak mungkin!" pekiknya. "Ada sains di baliknya! Ada... *harmoni*! Ini pasti konspirasi dari divisi sebelah untuk mencuri metode kita!" Ia kemudian berlari ke ruangannya, terdengar suara bantingan pintu dan gumaman tentang "menyusun ulang diagram aliran energi kuku".
+
+Budi menatap Mbah Juminten. Mbah Juminten balas menatap, seulas senyum tipis bermain di bibirnya. Si Oren menggeliat dalam tidurnya.
+
+Sejak hari itu, Budi memutuskan strategi terbaik adalah mengikuti saja semua aturan aneh itu. Bambi disiram tepat waktu, diputar sesuai derajat, dan Kliper Keharmonisan hanya menyentuh kukunya pada Selasa dan Jumat pukul 10:00-10:05. Sistem komputer kembali normal setelah Mbah Juminten meletakkan penghalang kecil di sekitar server. Pak Basuki masih sibuk memimpin TIKI-BAMBU, kini fokus pada "meneliti dampak vibrasi kucing pada integritas data birokrasi". Kehidupan di Departemen Arsip dan Keperluan Sepele kembali pada ritme absurdnya yang aneh, seperti biasanya.
+
+---
+**Illustration:** *"A nervous office worker, Budi Santoso, accidentally clips a loose thread on his shirt with a ridiculously ornate, gold-bamboo-logo nail clipper on the wrong day, while his miniature desk bamboo plant wilts dramatically and error messages in Haiku format pop up on his old computer screen. In the background, his boss, Pak Basuki, wearing a suit two sizes too small, panics wildly, consulting a ludicrously thick manual titled 'Bamboo & Nail Harmony Protocols'. A wise-looking cleaning lady, Mbah Juminten, watches from the doorway with a knowing smirk, holding a broom and a cat nonchalantly sleeping on a server rack."*

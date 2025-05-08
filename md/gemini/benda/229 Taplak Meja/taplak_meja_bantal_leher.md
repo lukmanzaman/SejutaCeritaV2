@@ -1,0 +1,50 @@
+# Konspirasi Kenyamanan Kain Kafan Leher
+
+## Prolog Ketidaknyamanan Universal
+
+Barnaby Potrosusilo meyakini bahwa alam semesta memiliki dendam kesumat terhadap postur tubuhnya. Bukan dendam yang meledak-ledak seperti supernova atau invasi alien, melainkan jenis dendam pasif-agresif yang terwujud dalam bentuk kursi kereta api ekonomi yang dirancang oleh seseorang yang jelas-jelas membenci tulang belakang manusia, atau sofa kantor yang tampaknya sengaja dibuat miring beberapa derajat hanya untuk memastikan produktivitas menurun seiring pegal linu yang meningkat. Obsesinya terhadap kenyamanan ergonomis bukanlah sekadar hobi, melainkan sebuah perang salib pribadi melawan ketidaknyamanan universal.
+
+Senjata terbarunya dalam perang ini adalah sebuah bantal leher. Bukan sembarang bantal leher murahan dari toko suvenir bandara yang isinya terasa seperti kumpulan dosa-dosa kecil yang digumpalkan. Oh, tidak. Ini adalah Bantal Leher Seri Paragon 7000™, dibeli setelah riset daring selama tiga minggu yang melibatkan perbandingan kepadatan busa memori, ulasan pengguna anonim yang mencurigakan detailnya, dan analisis spektral terhadap warna kain penutupnya (biru dongker, katanya menenangkan aura servikal). Ada sedikit tonjolan aneh di bagian belakang, yang menurut deskripsi produk adalah "Nukleus Penyelaras Postur™", meskipun Barnaby curiga itu hanyalah kesalahan produksi yang diberi nama keren.
+
+Di tengah euforia bantal barunya, Barnaby nyaris melupakan artefak lain yang menghuni lemari linen di apartemennya: sebuah taplak meja. Taplak meja ini adalah hadiah dari Bibi Jemima, seorang wanita yang selera dekorasinya tampaknya terjebak di antara era disko dan mimpi buruk geometris. Polanya adalah kombinasi mengerikan dari segi enam berwarna mustard, lingkaran-lingkaran magenta, dan sesuatu yang samar-samar menyerupai amuba hijau limau yang sedang berdansa cha-cha. Barnaby menyimpannya lebih karena rasa bersalah daripada apresiasi estetika, tersembunyi di balik seprai cadangan yang juga meragukan.
+
+## Gejala Geometris dan Rivalitas Bantal
+
+Penggunaan Bantal Leher Seri Paragon 7000™ dimulai dengan menjanjikan. Leher Barnaby terasa ditopang oleh awan yang terbuat dari harapan dan busa berkualitas tinggi. Namun, efek samping mulai muncul. Pertama, ia mendapati dirinya memiliki dorongan tak tertahankan untuk melipat segala sesuatu menjadi bentuk-bentuk geometris yang rapi – kaus kakinya, tagihan listrik, bahkan irisan roti panggang. Kedua, tidurnya dipenuhi mimpi-mimpi aneh tentang pola-pola berulang dan sudut-sudut presisi. Nukleus Penyelaras Postur™ itu terasa sedikit lebih menonjol dari hari ke hari.
+
+Di kantor, rivalitas kenyamanan pun memanas. Brenda Kuspita dari divisi akuntansi, seorang wanita yang antusiasmenya terhadap bantalan kursi dan sandaran kaki nyaris melampaui Barnaby, mulai mengamati bantal leher baru Barnaby dengan intensitas yang mengganggu. "Wah, Paragon 7000™, ya?" sapanya suatu pagi, matanya menyipit ke arah tonjolan misterius itu. "Kudengar seri itu punya *fitur* khusus." Brenda sendiri menggunakan bantal leher berbentuk udang lobster tiup, yang menurut Barnaby lebih merupakan pernyataan fesyen yang salah arah daripada solusi ergonomis. Kehadiran Brenda yang selalu tampak selangkah di belakangnya, atau kadang *di depannya* saat antre kopi, mulai terasa seperti bagian dari konspirasi kenyamanan yang lebih besar.
+
+Didorong oleh mimpi geometris dan tatapan curiga Brenda, Barnaby kembali menyelami kedalaman internet. Melewati forum-forum tentang perangko langka dan resep acar timun ekstrem, ia tersandung pada sebuah utas diskusi yang sangat spesifik: "Harmoni Pola Taplak dan Kesejahteraan Tulang Belakang". Awalnya ia mengira ini adalah semacam grup dukungan untuk korban selera buruk Bibi Jemima, tetapi diskusi di dalamnya jauh lebih aneh. Para anggota berbicara dalam kode tentang "frekuensi resonansi linen" dan "kekuatan sudut tumpul". Sebuah petunjuk samar menyebutkan pertemuan rahasia di "ruang belakang penatu Kering Bersih Sejahtera". Terdengar seperti plot novel spionase murahan, atau mungkin sekte pemuja taplak meja. Barnaby memutuskan untuk menyelidikinya – demi kenyamanan, tentu saja.
+
+## Perkumpulan Penyuka Pola Linen
+
+Penatu Kering Bersih Sejahtera tampak persis seperti namanya – tempat di mana pakaian kotor secara ajaib menjadi bersih dan, mungkin, sejahtera. Ruang belakangnya, bagaimanapun, adalah cerita lain. Remang-remang, beraroma campuran pelembut kain dan misteri, ruangan itu dipenuhi beberapa orang yang duduk khidmat menatap... taplak-taplak meja yang dibentangkan di atas meja setrika lipat. Pemimpin mereka, seorang pria tua kurus bernama Pak Suryo yang berbicara dengan nada datar seolah sedang membacakan instruksi perakitan furnitur Swedia, menyambut Barnaby.
+
+"Ah, pencari harmoni baru," kata Pak Suryo, matanya yang seperti manik-manik meneliti Bantal Leher Seri Paragon 7000™ milik Barnaby. "Kami adalah Komunitas Pelestari Pola Taplak Sinkronis. Kami percaya bahwa pola-pola tertentu, ketika dipahami dan direnungkan dengan benar, dapat menyelaraskan sumsum tulang belakang melalui sugesti psikosomatis visual."
+
+Barnaby mencoba memproses informasi ini. Jadi, bukan sekte, tapi lebih seperti klub buku untuk orang-orang yang menganggap pola taplak meja memiliki kekuatan penyembuhan. Aneh, tapi relatif tidak berbahaya. Brenda pasti akan menyukai ini, pikirnya getir.
+
+Kemudian, mata Pak Suryo tertuju pada tonjolan di bantal Barnaby. "Itu bukan sekadar Nukleus Penyelaras Postur™, anak muda," katanya, suaranya sedikit bergetar karena sesuatu yang mungkin kegembiraan atau efek samping menghirup terlalu banyak uap setrika. "Itu adalah Kristal Resonator Harmonik. Dirancang untuk memperkuat efek pola taplak meja. Tapi..." Pak Suryo berhenti sejenak, membangun ketegangan, "...hanya bekerja dengan satu pola spesifik. Pola yang hilang."
+
+## Wahyu Tekstil Tak Terduga
+
+Pola yang hilang? Barnaby merasa seperti berada dalam film pencarian harta karun, tetapi alih-alih mencari peti emas, ia mencari taplak meja. Dan kemudian, sebuah ingatan mengerikan muncul: segi enam mustard, lingkaran magenta, amuba hijau limau. Taplak meja Bibi Jemima.
+
+Dengan perasaan campur aduk antara ngeri dan harapan absurd, Barnaby pulang, menggali taplak meja mengerikan itu dari dasar lemari, dan membawanya kembali ke penatu. Pak Suryo mengeluarkan sebuah alat yang tampak seperti pemindai harga di supermarket, tetapi dengan lebih banyak lampu berkedip dan antena kecil yang berputar tak menentu. Ia mengarahkan alat itu ke taplak meja Bibi Jemima. Alat itu berbunyi bip panjang dan nyaring.
+
+"Ini dia!" seru Pak Suryo, nyaris melompat. "Pola Absolut! Pola Sigma!" Ternyata, komunitas ini bukan hanya tentang *melihat* pola. Mereka percaya bahwa kombinasi Pola Absolut dengan Kristal Resonator Harmonik memungkinkan penggunanya mencapai kondisi "Levitasi Ergonomis Minor" – kemampuan sesaat untuk meniadakan efek gravitasi lokal demi postur duduk yang sempurna. Syaratnya: pengguna harus duduk tepat di titik pusat geometris taplak meja sambil mengenakan bantal. Pengguna sebelumnya, seorang pustakawan pensiunan, dilaporkan pernah melayang sekitar dua sentimeter di atas kursinya saat rapat komite perpustakaan.
+
+## Klimaks Gravitasi Garmen
+
+Didorong oleh prospek kenyamanan tertinggi (dan mungkin sedikit melayang), Barnaby mengenakan bantalnya dan dengan hati-hati duduk di tengah taplak meja Bibi Jemima yang kini terasa sakral. Sensasi luar biasa menjalari tulang punggungnya. Kehangatan, kenyamanan, dan perasaan ringan yang aneh... sangat ringan. Di sudut matanya, ia melihat gantungan-gantungan berisi jas dan gaun di rak penatu mulai bergetar, lalu perlahan terangkat dari relnya. Ia belum sempurna di tengah!
+
+Tepat pada saat itu, pintu ruang belakang didobrak terbuka. Brenda Kuspita menyerbu masuk, wajahnya penuh tekad kompetitif. "Aha! Kutahu kau menyembunyikan sesuatu tentang bantal itu!" serunya. Dalam antusiasmenya, ia tersandung sebuah setrika yang tergeletak (mungkin sengaja diletakkan di sana oleh alam semesta yang dendam pada postur), menabrak Barnaby, dan mendorongnya keluar dari titik pusat taplak.
+
+Efeknya seketika. Jas, gaun, blus, dan beberapa celana panjang yang tadi melayang dengan anggun, kini jatuh berdebum ke lantai seperti hujan garmen pasca-apokaliptik. Pak Suryo menghela napas panjang. "Mencapai harmoni sejati," gumamnya, "ternyata lebih rumit daripada menjelaskan formulir pajak kepada seekor musang."
+
+Barnaby bangkit, membersihkan debu (dan mungkin sedikit serat poliester) dari celananya. Kenyamanan ekstrem itu memang luar biasa, tapi mungkin sedikit terlalu... berantakan. Ia memutuskan bahwa bantal lamanya yang kempes dan tidak memiliki kemampuan anti-gravitasi sudah cukup baik. Ia mengambil taplak meja Bibi Jemima (sebagai kenang-kenangan aneh) tetapi meninggalkan Bantal Leher Seri Paragon 7000™ di atas meja setrika. Brenda, melihat kesempatan, mencoba menyambar bantal itu, tetapi malah terpeleset tumpukan kemeja yang baru jatuh, dan berakhir dengan taplak meja Bibi Jemima tersampir di bahunya seperti jubah pahlawan super yang sangat, sangat norak.
+
+Barnaby berjalan keluar dari penatu, kembali ke dunia kursi yang tidak nyaman dan postur yang biasa-biasa saja. Lehernya mungkin sedikit pegal, tetapi setidaknya ia tidak perlu lagi khawatir tentang pakaian yang melayang secara spontan. Perang salibnya demi kenyamanan mungkin belum berakhir, tapi setidaknya ia tahu batasannya: konspirasi tekstil anti-gravitasi.
+
+---
+**Illustration:** "A slightly bewildered man in office attire carefully sitting on a garishly patterned tablecloth (mustard hexagons, magenta circles, green amoebas) spread on the floor of a dimly lit dry cleaner's back room. He's wearing a high-tech looking neck pillow with a noticeable lump. Around him, several suits and dresses on hangers are inexplicably floating a few inches off their racks. An elderly man watches intently, holding a device resembling a barcode scanner with a tiny spinning antenna. Another woman is bursting into the room, tripping over an iron, causing chaos."

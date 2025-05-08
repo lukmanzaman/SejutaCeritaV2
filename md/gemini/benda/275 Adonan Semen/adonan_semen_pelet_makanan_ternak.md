@@ -1,0 +1,46 @@
+# Nasib Beton Beraroma Jagung
+
+## Di Sudut Kota yang Terlupakan oleh Logika
+
+Puddlewick bukanlah jenis kota yang Anda temukan di brosur pariwisata, kecuali mungkin brosur yang secara spesifik ditujukan untuk penggemar kelembaban berlebihan dan lumut yang tumbuh secara artistik di hampir semua permukaan vertikal. Namun, Puddlewick memiliki dua industri kebanggaan yang, meskipun terdengar membosankan bagi dunia luar, menjadi sumber perdebatan sengit di kedai kopi lokal: produksi adonan semen berwarna pastel artisanal oleh "Higgins' Hardy Hues" dan pembuatan pelet makanan ternak gourmet oleh "Nutri-Nibblers". Kedua perusahaan ini, seperti dua planet yang mengorbit matahari yang sama berupa ketidakjelasan ekonomi, jarang berinteraksi, sampai suatu hari mereka melakukannya, dengan konsekuensi yang, bisa dibilang, kurang optimal.
+
+Barnaby Higgins, pemilik dan satu-satunya karyawan tetap Higgins' Hardy Hues (karyawan paruh waktunya adalah keponakannya yang lebih tertarik pada game ponsel daripada rasio air-semen), adalah seorang pria yang antusiasmenya jauh melampaui pemahamannya tentang kimia dasar. Ambisi terbarunya adalah "Project Petunia," sebuah formula semen revolusioner yang dijanjikan akan mengering dalam hitungan menit dan hadir dalam warna pink pastel lembut yang menenangkan. Untuk ini, ia memesan bahan tambahan khusus dari pemasok bahan kimia industri yang namanya terdengar seperti batuk yang tertahan: "GlobuloChem Inc." Bahan ini datang dalam karung berwarna ungu mencolok dengan label peringatan yang lebih mirip saran daripada perintah.
+
+Sementara itu, di ujung lain kota, di fasilitas Nutri-Nibblers yang sterilnya mencurigakan, Dr. Ernest Quibble sedang menyempurnakan "Super-Cluck 5000," pelet makanan ayam generasi terbaru yang diklaim dapat meningkatkan produksi telur, kilau bulu, dan kemampuan ayam untuk melakukan kalkulus dasar (klaim terakhir ini masih dalam tahap pengujian internal dan kemungkinan besar akibat kesalahan penerjemahan brosur pemasaran).
+
+## Hari Ketika Logistik Mengambil Cuti Panjang
+
+Hari Selasa itu dimulai seperti hari Selasa lainnya di Puddlewick: gerimis. Namun, di tengah monotonnya tetesan air, sebuah peristiwa kecil namun signifikan sedang terjadi. Supir truk pengiriman bernama Stan, yang perhatiannya terbagi antara jalanan basah, podcast investigasi tentang konspirasi industri keju global, dan seekor tupai yang tampaknya memiliki dendam pribadi terhadap wiper kaca mobilnya, melakukan kesalahan fatal. Di pusat distribusi regional yang remang-remang, satu palet karung ungu mencolok bertuliskan "Project Petunia" untuk Higgins tertukar dengan satu palet karung coklat bersahaja bertuliskan "Super-Cluck 5000" untuk Nutri-Nibblers. Alam semesta, dalam kebijaksanaannya yang tak terbatas (atau mungkin hanya karena bosan), memutuskan untuk melihat apa yang akan terjadi.
+
+Barnaby Higgins, menerima palet karung coklat, mengerutkan kening. "Aneh," gumamnya. "GlobuloChem mengubah kemasan? Dan... ini terlihat seperti... kerikil?" Mengingat bahwa ia pernah secara tidak sengaja mencoba menggunakan sereal sarapan sebagai agregat (hasilnya lengket dan menarik semut), Barnaby mengangkat bahu. "Mungkin ini semacam agregat organik baru yang ramah lingkungan. Sangat inovatif!" Dengan keyakinan penuh, ia mulai mencampurkan pelet "Super-Cluck 5000" ke dalam adonan semen dasarnya. Hasil awalnya tampak menjanjikan, meskipun adonan tersebut mengeluarkan aroma samar jagung manis dan sesekali terdengar bunyi letupan kecil saat mulai mengering.
+
+Di sisi lain kota, Dr. Quibble di Nutri-Nibblers menerima palet karung ungu "Project Petunia". "Luar biasa!" serunya, salah mengira itu adalah komponen protein super rahasia yang telah ia pesan dari pemasok lain yang bahkan lebih misterius. "Teksturnya halus sekali! Ini pasti akan membuat 'Super-Cluck' benar-benar revolusioner!" Tanpa membaca label peringatan yang rumit (yang sebagian besar berisi jargon kimia dan kutukan dalam bahasa Latin), ia menginstruksikan stafnya untuk mencampurkan bubuk pink pastel itu ke dalam batch terbaru pelet ayam mereka.
+
+## Konsekuensi yang Berkembang Biak (Secara Harfiah)
+
+Agnes Periwinkle adalah seorang peternak ayam skala kecil di pinggiran Puddlewick. Ayam kesayangannya, Henrietta, adalah seekor unggas dengan harga diri setinggi menara gereja dan kecenderungan dramatis yang biasanya hanya ditemukan pada bintang opera. Agnes, pelanggan setia Nutri-Nibblers, dengan gembira memberikan batch terbaru "Super-Cluck" (yang kini diperkaya dengan "Project Petunia") kepada Henrietta.
+
+Beberapa hari kemudian, keanehan dimulai. Pelanggan Barnaby mulai menelepon. Seorang wanita mengeluh bahwa teras barunya yang berwarna pink pastel tampak menarik perhatian setiap burung dara dalam radius lima kilometer. Pria lain melaporkan bahwa patung kurcaci tamannya perlahan-lahan tenggelam ke dalam jalur semen barunya, seolah-olah tanah menolak kehadirannya. Semen Barnaby, yang diresapi pelet, ternyata memiliki daya tarik fatal bagi unggas dan struktur yang agak kurang stabil.
+
+Sementara itu, Agnes Periwinkle mengalami keajaiban. Henrietta mulai bertelur. Tapi bukan telur biasa. Telur-telur itu berbentuk sempurna, memiliki berat yang mencurigakan, dan berwarna pink pastel yang identik dengan warna "Project Petunia" Barnaby. "Jenius!" seru Agnes. "Henrietta adalah puncak evolusi unggas! Telur berwarna alami!" Ia segera mendaftarkan Henrietta untuk Pameran Unggas Tahunan Puddlewick, yakin akan memenangkan hadiah utama. Kecurigaan sempat jatuh pada Gary, tetangga Agnes yang iri hati dan memiliki reputasi suka melakukan lelucon praktis melibatkan selai kacang dan ayam, tapi ini dengan cepat dikesampingkan karena kurangnya bukti (dan fakta bahwa Gary alergi bulu).
+
+## Puncak Pameran dan Keruntuhan Realitas
+
+Pameran Unggas Tahunan Puddlewick adalah acara puncak kalender sosial kota itu. Di satu sudut, Barnaby Higgins dengan bangga memamerkan contoh lempengan semen "Project Petunia"-nya sebagai bagian dari proyek "Percantik Puddlewick". Di sudut lain, Agnes mempersiapkan Henrietta untuk penilaian juri.
+
+Saat Henrietta dengan angkuh berjalan di atas serbuk gergaji di depan para juri yang tampak bosan, ia tiba-tiba berhenti, mengeluarkan suara "kluk" yang tegang, dan... menghasilkan sebuah telur. Namun, telur ini tidak menggelinding lembut. Ia jatuh dengan bunyi *gedebuk* yang keras, memecahkan papan kayu panggung. Ketika Agnes dengan hati-hati memeriksanya, cangkangnya retak, memperlihatkan inti padat berwarna pink pastel. Itu bukan telur. Itu adalah miniatur bongkahan semen.
+
+Hampir bersamaan, Walikota Puddlewick, seorang pria bertubuh tambun dengan kecintaan pada pidato panjang, melangkah ke atas lempengan semen demo Barnaby untuk memberikan sambutan. Dengan suara berderak yang mengerikan, lempengan itu mulai retak dan ambles di bawah berat badannya. Aroma jagung yang kuat memenuhi udara saat potongan-potongan semen mengungkapkan inklusi pelet makanan ayam yang tidak salah lagi. Wajah Barnaby berubah sepucat adonan semennya yang gagal.
+
+## Debu yang Mereda dan Pelajaran yang (Mungkin) Dipetik
+
+Kekacauan pun terjadi. Stan si supir truk, yang kebetulan sedang mengantarkan pupuk kandang di dekat lokasi pameran dan menyaksikan drama itu terungkap, akhirnya mengaku setelah didesak oleh tatapan tajam Agnes dan ancaman walikota untuk membuatnya membersihkan kekacauan dengan sikat gigi.
+
+Agnes memeriksa Henrietta, yang, secara ajaib, tampak sama sekali tidak terpengaruh oleh diet barunya yang kaya silika. Faktanya, bulunya tampak lebih berkilau, meskipun kemampuan kalkulusnya belum menunjukkan peningkatan. Karir bertelurnya mungkin sudah berakhir, tetapi ia langsung menjadi selebriti lokal: "Henrietta si Petelur Beton".
+
+Barnaby, setelah memeriksa kembali deskripsi bahan "Project Petunia" (yang ternyata memang semacam pengikat semen super cepat), menyadari kesalahannya. Namun, ia juga memperhatikan bagaimana burung-burung terus berkerumun di sekitar reruntuhan lempengan demonya. Sebuah ide muncul. Semennya mungkin gagal total untuk konstruksi, tapi sebagai bahan pembuat tempat makan burung yang sangat berat dan tahan cuaca? Itu adalah pasar yang belum dimanfaatkan! Higgins' Hardy Hues berganti nama menjadi "Higgins' Heavy Feeders".
+
+Nutri-Nibblers terpaksa melakukan penarikan produk yang memalukan, melibatkan formulir rangkap tiga dan permintaan maaf publik yang ditulis dengan buruk. Dr. Quibble untuk sementara waktu dilarang mendekati laboratorium. Puddlewick perlahan kembali normal, atau senormal mungkin bagi kota yang kini memiliki ayam petelur beton dan industri tempat makan burung berbahan dasar semen. Alam semesta, tampaknya, cukup terhibur.
+
+---
+**Illustration:** "A slightly panicked-looking chicken wearing a tiny construction helmet, standing proudly next to a pile of pastel pink, cement-like eggs. In the background, a flock of pigeons is enthusiastically pecking at a crumbling garden patio made of cement that clearly has corn pellets mixed into it. The scene should look whimsical and absurd."

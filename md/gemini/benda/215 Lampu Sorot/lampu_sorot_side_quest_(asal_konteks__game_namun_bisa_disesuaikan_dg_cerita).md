@@ -1,0 +1,42 @@
+# Sebuah Urusan Sekrup Longgar Saja
+
+## Proklamasi Kedaruratan Teatrikal
+
+Barnaby Butterfield, pria yang jabatannya secara resmi adalah Asisten Manajer Panggung Merangkap Pengurus Properti Cadangan dan Spesialis Teh Darurat di Gedung Kesenian Megah Kota (yang ironisnya tidak megah, tidak sepenuhnya milik kota, dan lebih sering dipakai untuk rapat pemegang saham koperasi simpan pinjam), mendapati dirinya dalam situasi yang oleh atasannya, Nyonya Esmeralda Higgins, dikomunikasikan sebagai "Kedaruratan Tingkat Magenta Dengan Implikasi Orkestra". Komunikasi ini, seperti biasa, disampaikan melalui serangkaian kedutan alis yang rumit, kibasan syal sutra bermotif angsa murung, dan sebuah catatan yang ditulis tergesa-gesa di belakang tagihan gas kedaluwarsa, yang intinya: lampu sorot utama harus berfungsi sempurna malam ini.
+
+Lampu sorot yang dimaksud bukanlah sembarang lampu sorot. Ia memiliki nama – Bertha – dan reputasi. Bertha adalah sebuah relik teknologi era Perang Dingin yang entah bagaimana berakhir di teater ini, kemungkinan besar karena kekeliruan birokrasi atau sebagai bagian dari kesepakatan barter yang melibatkan sekotak besar peniti berkarat. Bertha terkenal temperamental, sering mengeluarkan suara-suara yang menyerupai paus terjepit, dan cahayanya cenderung berfluktuasi antara "matahari mini" dan "kunang-kunang depresi". Malam ini adalah malam pembukaan drama terbaru Nyonya Higgins, "Ratapan Pipa Bocor di Bawah Cahaya Bulan Purnama", sebuah karya yang digadang-gadang akan merevolusi pemahaman kita tentang... yah, pipa bocor. Dan Bertha adalah kuncinya.
+
+Barnaby mendekati Bertha dengan hati-hati, seperti mendekati seekor badak yang baru saja kehilangan kunci mobilnya. Dia menepuk sisi logamnya yang hangat. "Bagaimana kabarmu hari ini, nona besar?" bisiknya. Sebagai jawaban, Bertha mengeluarkan percikan api berwarna ungu muda, mendesis seperti kucing marah yang terinjak ekornya, lalu padam total dengan bunyi *plonk* yang menyedihkan. Udara seketika beraroma ozon dan keputusasaan. Kedaruratan Tingkat Magenta baru saja dinaikkan menjadi Tingkat Infra-Ungu Akut.
+
+## Perburuan Sekering Legendaris
+
+Manual pengoperasian Bertha, yang ditemukan Barnaby setelah pencarian panik di bawah tumpukan kostum era Victoria yang berdebu, ternyata ditulis seluruhnya dalam bahasa Esperanto puitis, dengan diagram yang lebih mirip instruksi merakit pesawat ruang angkasa daripada memperbaiki lampu. Putus asa, Barnaby mencari satu-satunya orang di gedung itu yang mungkin mengerti isi perut Bertha: Pak Tarno, teknisi listrik paruh waktu yang usianya hanya bisa ditebak dalam satuan geologis dan memiliki kebiasaan unik mendiagnosis masalah kelistrikan dengan menjilat kabel (sebuah praktik yang sangat tidak direkomendasikan oleh serikat pekerja mana pun).
+
+Pak Tarno, setelah melakukan ritual penjilatan singkat pada salah satu kabel Bertha yang menggantung lesu, mengumumkan diagnosisnya dengan suara serak. "Ah, ini dia," katanya, mengunyah ujung kabel seolah itu permen karet. "Sekering utamanya. Tipe Glo-Worm 7b. Jarang ini. Mungkin ada satu tersisa di Gudang Bawah Tanah Sektor Gamma."
+
+Dan dimulailah apa yang kemudian dikenal dalam legenda pribadi Barnaby (sebuah legenda yang sangat pendek dan kebanyakan berisi keluhan tentang teh dingin) sebagai "Misi Sekunder Pencarian Sekering". Gudang Bawah Tanah Sektor Gamma bukanlah tempat yang ramah. Itu adalah labirin koridor remang-remang yang dipenuhi properti gagal dari pertunjukan masa lalu – tiga puluh manekin tanpa kepala yang mengenakan kostum bajak laut, sebuah replika Gunung Vesuvius seukuran meja kopi yang terus-menerus mengeluarkan asap beraroma kubis, dan tumpukan tak berujung naskah drama yang ditolak dengan judul-judul seperti "Monolog Interior Sebuah Sendok Garpu" atau "Ketika Kulkas Berbicara Kembali".
+
+Navigasi di Sektor Gamma memerlukan lebih dari sekadar peta (yang tidak ada); ia memerlukan intuisi, keberuntungan, dan kemampuan untuk mengabaikan bisikan-bisikan aneh yang tampaknya berasal dari tumpukan topi bowler tua. Barnaby harus melewati sungai kecil misterius yang terbentuk dari kondensasi pipa yang bocor (ironis, mengingat judul drama malam ini), menyuap seekor kucing gemuk penjaga persimpangan dengan setengah sandwich tuna, dan mengisi formulir Aplikasi Akses Area Terbatas 17-Omega rangkap tiga, yang harus ditandatangani oleh kepala departemen properti (yang telah pensiun tujuh tahun lalu dan sekarang tinggal di sebuah pulau terpencil tanpa layanan pos).
+
+Setelah perjuangan heroik yang melibatkan sengatan listrik ringan dari gagang pintu yang bermuatan aneh dan perdebatan filosofis singkat dengan seekor laba-laba seukuran kepalan tangan mengenai hak jalan, Barnaby akhirnya menemukan sebuah kotak berlabel "Sekering Glo-Worm - Prioritas Tertinggi!". Dengan tangan gemetar karena harapan dan kafein berlebih, dia membukanya. Isinya: tiga ikan karet yang bisa bernyanyi lagu "Selamat Ulang Tahun" dalam nada sumbang jika perutnya ditekan. Ini jelas sebuah petunjuk palsu kosmik, sebuah lelucon kejam dari alam semesta yang tampaknya memiliki selera humor yang sangat buruk.
+
+## Epifani di Antara Lap Pel dan Secangkir Teh
+
+Dengan bahu terkulai karena kekalahan dan aroma samar kubis dari Vesuvius mini yang menempel di bajunya, Barnaby kembali ke panggung. Waktu pertunjukan tinggal beberapa menit lagi. Nyonya Higgins sedang melakukan pemanasan vokal yang terdengar seperti perpaduan antara panggilan kawin burung unta dan alarm mobil rusak. Kepanikan mulai menggerogoti sisa-sisa kewarasan Barnaby.
+
+Saat itulah dia melihatnya. Bu Wati, wanita ramah pembuat teh yang senyumnya bisa mencairkan gletser dan yang keahliannya menyeduh teh melampaui hukum fisika, sedang berdiri di samping Bertha. Di tangannya ada lap chamois dan sebotol kecil cairan pembersih misterius. Dia sedang mengelap lensa Bertha dengan gerakan memutar yang lembut sambil bersenandung riang.
+
+"Oh, halo, Nak Barnaby," sapanya ceria, seolah dunia tidak sedang di ambang kehancuran teatrikal. "Si Bertha ini memang suka rewel kalau belum dielus-elus sorenya. Sedikit kotor di bagian kapasitor utamanya, itu saja."
+
+Dengan gerakan santai yang sama sekali tidak sepadan dengan dampak tindakannya, Bu Wati menekan sebuah tombol kecil mungil yang tersembunyi di balik ukiran gargoyle jelek di sisi Bertha – tombol yang bahkan tidak disebutkan dalam manual Esperanto puitis itu.
+
+*Wuuussshhh... KLIK!*
+
+Bertha hidup kembali. Bukan sekadar hidup, tapi bersinar dengan cahaya putih cemerlang yang stabil, kuat, dan sama sekali tidak berwarna alpukat memar. Cahaya itu begitu murni hingga Barnaby bersumpah bisa melihat atom-atom debu menari balet di udara.
+
+Seluruh pencarian epik ke Sektor Gamma, pertemuannya dengan kucing penjaga, formulir rangkap tiga, ikan penyanyi, diagnosis jilat kabel Pak Tarno – semuanya menguap dalam sekejap pencerahan yang menyilaukan (secara harfiah). Masalahnya bukanlah sekering Glo-Worm 7b yang mistis. Masalahnya adalah Bertha hanya butuh sedikit perhatian dan pembersihan rutin, sesuatu yang hanya diketahui oleh Bu Wati sang Ratu Teh. Pak Tarno mungkin hanya menikmati kesempatan untuk mengirim seseorang ke labirin bawah tanah, sekadar untuk hiburan.
+
+Pertunjukan dimulai tepat waktu. Bertha menyinari panggung "Ratapan Pipa Bocor" dengan sempurna, menonjolkan setiap tetesan air metaforis dengan kejernihan dramatis. Barnaby duduk di sudut gelap belakang panggung, di atas tumpukan karpet bekas, memegangi formulir 17-Omega yang sekarang sedikit ternoda saus tuna. Dia menatap Bertha, lalu ke arah Bu Wati yang sedang menuangkan teh dengan tenang seolah baru saja menyelamatkan peradaban. Dia menghela napas panjang, sebuah helaan napas yang membawa beban absurditas kosmik, birokrasi teater, dan fakta bahwa terkadang, solusi untuk masalah paling rumit hanyalah sekrup longgar atau sedikit debu di tempat yang salah. Atau mungkin, secangkir teh yang benar-benar enak.
+
+---
+**Illustration:** "A frazzled assistant stage manager, Barnaby, collapsed dramatically onto a pile of dusty velvet curtains backstage. In the foreground, a cheerful tea lady, Bu Wati, is lovingly polishing an absurdly large, old-fashioned spotlight (Bertha) which is now shining brilliantly. In the shadowy background, a badger wearing a tiny postal cap peeks out from behind a stack of bizarre props, holding a form."

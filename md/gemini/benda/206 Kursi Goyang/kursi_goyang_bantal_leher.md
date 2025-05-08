@@ -1,0 +1,42 @@
+# Ritme Rotan Regulator Residu
+
+## Perihal Warisan dan Kewajiban Getar
+
+Barnaby Buttercup, seorang pria yang namanya terdengar seperti kombinasi antara gudang perkakas dan toko bunga, baru saja memasuki fase kehidupan yang oleh banyak brosur perjalanan disebut sebagai "masa keemasan". Pensiun. Sebuah kata yang menjanjikan tidur siang tak terbatas, teka-teki silang yang menantang secara moderat, dan kebebasan mutlak dari rapat pukul delapan pagi yang membahas "optimalisasi sinergi lintas departemen". Untuk merayakannya, Barnaby telah membebaskan ruang tamu dari tumpukan majalah berkebun edisi lawas dan menempatkan warisan tunggal dari Paman buyutnya, Alistair: sebuah kursi goyang kayu jati berukir naga (yang tampak lebih mirip kadal kembung) dan sebuah bantal leher berwarna beige yang mencurigakan.
+
+Kursi itu, yang dikenal dalam catatan warisan sebagai "Harmonisator Kinetik Model 'Tenang Tentram'", mengeluarkan derit ritmis yang menurut Barnaby cukup menenangkan, seperti suara jangkrik yang sedang mempertimbangkan karir di bidang perkusi. Bantal lehernya, "Penopang Serviks Ergonomis Plus", terasa agak terlalu padat, seolah diisi dengan ambisi yang gagal dan sedikit pasir. Barnaby meletakkannya di leher, bersandar, dan memulai goyangan percobaan pertamanya menuju nirwana pensiun. Tepat pada saat itulah wajah tetangganya, Agripina Honeydew, muncul di jendela ruang tamunya, seperti penampakan spektral yang sangat peduli pada peraturan tata tertib lingkungan.
+
+Agripina, presiden seumur hidup Komite Kerukunan Kompleks Perumahan "Anggrek Asri Berseri" (dan pemegang rekor tak resmi untuk jumlah keluhan per kapita), mengetuk kaca jendela dengan buku jari yang tampak terlatih untuk tugas-tugas semacam itu. "Barnaby!" suaranya melengking, menembus ketenangan prematur. "Sudah jam dua lewat lima menit! Anda terlambat memulai Jadwal Osilasi Wajib!"
+
+Barnaby berhenti bergoyang, menyebabkan Harmonisator Kinetik mengeluarkan bunyi 'kreeek?' yang bertanya-tanya. "Osilasi... apa?"
+
+"Merujuk pada Peraturan Lingkungan 74-B, Sub-bagian Gamma, paragraf 3a," Agripina mengutip dengan lancar, seolah membacakan menu makan siang favoritnya, "pemilik sah dari unit Harmonisator Kinetik yang terdaftar di alamat ini diwajibkan melakukan osilasi terjadwal demi menjaga Keseimbangan Frekuensi Subsonik Regional." Ia menyodorkan selembar kertas melalui celah surat. "Jadwal Anda: Selasa dan Kamis, pukul 14:00 hingga 14:20 tepat. Periode penyesuaian lima menit diperbolehkan."
+
+## Misteri Manual dan Mainframe Pemarah
+
+Barnaby menatap kertas itu, lalu ke kursi goyang, lalu ke bantal leher. Keseimbangan Frekuensi Subsonik Regional? Terdengar seperti nama band rock progresif yang gagal. Ia akhirnya menemukan manual untuk kursi itu, sebuah buku tebal berjilid kulit imitasi yang berbau debu dan keputusasaan birokratis. Ditulis dalam prosa yang tampaknya dirancang untuk menguji batas kewarasan, manual itu menjelaskan.
+
+Rupanya, Kompleks Anggrek Asri Berseri dibangun di atas sistem pembuangan limbah komunal yang sangat canggih namun temperamental, yang dijuluki oleh para teknisi (dengan afeksi yang dipaksakan) sebagai "Si Gurgle Tua". Mainframe pusat Si Gurgle Tua, sebuah keajaiban teknologi tahun 70-an yang melibatkan banyak tabung vakum dan sekering seukuran pisang, sangat sensitif terhadap getaran tanah tertentu. Untuk mencegah sistem mengalami apa yang manual sebut sebagai "Sinkopasi Septik Sinkron"—sebuah istilah indah untuk bencana pipa ledeng serentak di seluruh kompleks—diperlukan getaran penyeimbang pada frekuensi yang sangat spesifik.
+
+Dan di sinilah Harmonisator Kinetik Model 'Tenang Tentram' berperan. Kursi goyang itu, ketika digoyangkan pada ritme yang tepat (78 goyangan per menit, toleransi 0.5 goyangan), menghasilkan resonansi subsonik yang menenangkan Si Gurgle Tua. Dan bantal leher? Itu bukan sekadar bantal. Manual menyebutnya "Unit Kontra-Balans Inersia Dinamis" yang "memfasilitasi pencapaian ritme osilasi optimal melalui distribusi massa serviks yang terkalkulasi". Dengan kata lain, bantal itu penting. Sangat penting, rupanya, untuk mencegah isi toilet tetangga muncul kembali secara tak terduga di wastafel dapur mereka. Paman Alistair, dalam eksentrisitasnya yang tak terbatas, rupanya adalah penjaga frekuensi sebelumnya.
+
+Barnaby mencoba. Ia duduk, memasang bantal (yang kini terasa seperti tanggung jawab seberat batu bata), dan mulai bergoyang. Mencapai 78 goyangan per menit secara konsisten ternyata jauh lebih sulit daripada kedengarannya. Terlalu cepat, kursi itu berderit protes. Terlalu lambat, dan Barnaby bisa merasakan getaran samar ketidaksenangan dari bawah tanah, atau mungkin itu hanya perutnya yang keroncongan. Agripina berdiri di halaman rumahnya dengan stopwatch dan ekspresi seorang juri Olimpiade senam ritmik.
+
+Hari-hari berikutnya adalah siksaan. Barnaby mencoba menggunakan metronom, mendengarkan musik tekno dengan tempo yang tepat, bahkan mencoba menyenandungkan lagu mars militer. Semuanya gagal. Ia merasa konyol, seorang pensiunan yang diperbudak oleh kursi goyang dan sistem pembuangan yang neurotik. Ia sempat berpikir untuk menyabotase kursi itu, tetapi bayangan akan pemberontakan pipa ledeng massal membuatnya mengurungkan niat.
+
+## Penemuan di Balik Beige
+
+Pada suatu Kamis sore yang penuh tekanan, saat Si Gurgle Tua dilaporkan "mengeluarkan suara-suara pra-letusan yang mengkhawatirkan" (menurut memo internal Komite Kerukunan yang diselipkan Agripina di bawah pintunya), Barnaby hampir menyerah. Keringat membasahi dahinya. Agripina mondar-mandir di luar seperti serigala yang menunggu domba tersandung. Dalam keputusasaan, jari-jari Barnaby meraba-raba bantal leher yang menyebalkan itu. Ia merasakan sesuatu yang aneh di bagian belakang, tersembunyi di bawah jahitan. Sebuah kenop kecil, nyaris tak terlihat, seperti tahi lalat pada seekor gajah.
+
+Penasaran, ia memutarnya sedikit. Bantal itu mengeluarkan dengungan elektronik yang sangat samar, seperti nyamuk yang sedang bermeditasi. Ia mencoba bergoyang lagi. Keajaiban terjadi. Kursi itu meluncur maju mundur dengan keanggunan yang tak terduga. Ritmenya? Tepat 78 goyangan per menit. Tidak lebih, tidak kurang. Rasanya alami, mudah, hampir otomatis.
+
+Ia memeriksa manual lagi, kali ini dengan kaca pembesar. Di halaman 247, dalam sebuah catatan kaki berhuruf mikroskopis di bawah diagram katup solenoida yang tidak relevan, tertulis: *"Unit Kontra-Balans dilengkapi dengan Stabilisator Giroskopik Mikro Internal (SGMI) yang dapat disesuaikan melalui Kenop Penyetelan Halus Posterior (KPHP) untuk kalibrasi resonansi personal."*
+
+Paman Alistair, si jenius eksentrik, telah memasang fitur autopilot tersembunyi.
+
+Agripina, yang melihat perubahan ritme mendadak menjadi sempurna, menyipitkan matanya curiga tetapi tidak bisa menemukan pelanggaran. Stopwatch-nya berbunyi bip tanda waktu habis tepat saat Barnaby menyelesaikan goyangan terakhirnya. Keheningan yang memuaskan (atau setidaknya, ketiadaan suara gemericik yang tidak menyenangkan) turun di atas Kompleks Anggrek Asri Berseri.
+
+Sejak saat itu, Barnaby menjalankan tugas osilasinya dengan ketenangan seorang biksu Zen yang mengoperasikan mesin cuci. Ia bahkan menemukan bahwa ritme 78 goyangan per menit sangat cocok untuk mengaduk tehnya atau menyinkronkan detak jantungnya setelah naik tangga. Kehidupan pensiunnya mungkin tidak seperti yang ia bayangkan—lebih banyak bergoyang, lebih sedikit tidur siang—tetapi setidaknya, ia adalah pahlawan tanpa tanda jasa bagi sistem pembuangan limbah lokal. Dan sesekali, ketika Agripina lengah, ia akan memutar kenop KPHP sedikit hanya untuk melihat ekspresi bingung di wajah wanita itu saat Harmonisator Kinetik berayun sepersekian detik di luar tempo. Karena sedikit kekacauan, bahkan dalam skala subsonik, adalah bumbu kehidupan.
+
+---
+**Illustration:** "A slightly frazzled man in a comfy cardigan (Barnaby) sitting in an overly ornate rocking chair, wearing a bulky beige neck pillow with a tiny dial on the back. Outside the window, a stern-looking woman (Agripina) glares at him while holding a giant stopwatch. Faint lines indicating subsonic waves emanate from the rocking chair towards the ground, labeled '78 BPM - Calming the Mainframe'. The overall mood is absurdly bureaucratic meets suburban mundanity."

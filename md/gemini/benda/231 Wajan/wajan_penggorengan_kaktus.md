@@ -1,0 +1,44 @@
+# Kaktus Itu Menolak Bekerjasama
+
+## Tentang Ambisi dan Alat Masak yang Disalahgunakan
+
+Barnaby Buttercup memiliki sebuah mimpi. Bukan mimpi tentang terbang melintasi galaksi atau menemukan makna kehidupan di dasar secangkir teh (meskipun teh selalu disambut baik), melainkan mimpi yang jauh lebih… domestik. Barnaby ingin memenangkan Lomba Keunikan Tahunan Komplek Perumahan Taman Anggrek Bulan Sabit. Hadiahnya? Sebuah piala plastik berlapis emas imitasi dan hak membual selama setahun penuh, dua hal yang dianggap Barnaby setara nilainya dengan artefak alien kuno.
+
+Senjata pilihannya untuk meraih supremasi lokal ini bukanlah koleksi perangko langka atau kucing yang bisa bermain ukulele, melainkan sebuah kombinasi yang membingungkan: sebuah kaktus spesies *Spinosis Irritabilis*—terkenal karena sifatnya yang lebih pemilih daripada kritikus restoran bintang Michelin—yang ditanam di dalam sebuah wajan penggorengan besi cor antik. Wajan itu sendiri adalah pusaka keluarga, konon pernah digunakan oleh nenek buyutnya untuk menggoreng sesuatu yang sangat penting, meskipun detailnya hilang dalam kabut sejarah keluarga (dan kemungkinan besar melibatkan terlalu banyak lemak).
+
+Masalahnya, kaktus itu membenci wajan tersebut. Atau mungkin membenci Barnaby. Atau mungkin membenci eksistensi secara umum, sulit untuk mengatakannya pada tanaman yang komunikasi utamanya adalah melalui duri dan keengganan yang keras kepala untuk tumbuh. Setiap pagi, Barnaby akan mendekati komposisi anehnya itu dengan harapan melihat tanda-tanda kehidupan baru, mungkin tunas kecil atau sekadar duri yang tampak sedikit lebih ceria. Namun, yang ia temukan hanyalah aura ketidaksenangan botani yang pekat. Kaktus itu tampak lebih lesu setiap harinya, warnanya memudar dari hijau sehat menjadi semburat kuning kecoklatan yang menyedihkan, seolah sedang mempertimbangkan untuk menyerah pada kehidupan dan menjadi kompos saja.
+
+Di awal, Barnaby juga mencatat keluhan rutin dari tetangga sebelahnya, Nyonya Higgins, seorang wanita yang hidupnya tampaknya berputar di sekitar kegagalannya mendapatkan sinyal yang jelas untuk stasiun radio favoritnya, "Gema Nostalgia 88.FM". Setiap sore, tepat pukul lima, lolongan frustrasinya akan terdengar melintasi pagar tanaman. "Sinyal jelek lagi! Bagaimana aku bisa menikmati lagu-lagu kenangan tanpa gangguan statis ini?" keluhnya, seolah gangguan radio adalah krisis kemanusiaan skala kecil. Barnaby hanya menganggapnya sebagai kebisingan latar belakang kehidupan pinggiran kota, sama seperti suara mesin pemotong rumput atau perdebatan sengit tentang tempat sampah siapa yang terlalu penuh.
+
+## Investigasi Botani yang Semakin Absurd
+
+Putus asa, Barnaby memulai investigasi. "Mungkin kau tidak suka tanahnya?" ia bertanya pada kaktus itu suatu pagi, sambil menyodorkan katalog tanah pot eksotis. Kaktus itu tidak menjawab, yang dianggap Barnaby sebagai tanda ketidaksetujuan yang dingin. Ia mencoba mengganti tanahnya dengan campuran khusus yang direkomendasikan oleh sebuah forum online bernama "Pecinta Sukulen Ekstrem"—forum yang sama yang pernah memperdebatkan apakah kaktus bisa merasakan kesepian. Tidak ada perubahan.
+
+"Mungkin pencahayaannya?" gumam Barnaby, memindahkan wajan berisi kaktus itu ke setiap sudut rumah yang terkena sinar matahari, dari jendela depan yang cerah hingga kamar mandi tamu yang remang-remang. Kaktus itu tetap merana dengan sikap apatis yang sama.
+
+Kecurigaan Barnaby kemudian beralih pada Albert Pumble, tetangga di seberang jalan yang memiliki koleksi mawar pemenang penghargaan yang mencurigakan sempurnanya. Mungkinkah Pumble, didorong oleh kecemburuan atas potensi keunikan kaktus-dalam-wajan Barnaby, melakukan sabotase? Mungkin ia menyelinap di malam hari dan membisikkan kata-kata yang mengecilkan hati pada *Spinosis Irritabilis*? Barnaby mulai mengawasi Pumble, mencatat setiap kali pria itu menyirami mawarnya atau memangkas pagar tanamannya dengan presisi yang menjengkelkan. Ini adalah umpan merah yang sempurna; fokus pada persaingan tetangga mengalihkan perhatian dari masalah sebenarnya.
+
+Barnaby mencoba taktik yang lebih aneh. Ia membacakan puisi Vogon (yang untungnya tidak ia miliki, jadi ia menggantinya dengan membaca daftar belanjaan dengan nada monoton), menyanyikan lagu-lagu pop tahun 80-an (yang tampaknya membuat kaktus itu semakin mengerut), dan bahkan mencoba meletakkan wajan lain di dekatnya, berpikir mungkin kaktus itu mendambakan teman sesama alat masak. Semua sia-sia. Kaktus itu tetap menjadi simbol ketidakbahagiaan berduri.
+
+## Saat Frekuensi Radio Bertemu Flora Pemarah
+
+Terobosan datang pada suatu sore yang sangat biasa. Barnaby sedang duduk di teras belakang, menatap nanar pada kaktus malangnya sambil merenungkan kegagalan total ambisinya. Saat itu tepat pukul lima sore. Seperti jarum jam, kaktus itu tampak semakin lunglai, daun-daunnya (jika tonjolan berduri itu bisa disebut daun) terkulai seolah-olah baru saja mendengar berita buruk tentang pasar saham.
+
+Pada saat yang sama, dari rumah Nyonya Higgins, terdengar ledakan frustrasi yang familier. "Oh, demi semua penyiar radio! Kenapa lagu 'Bisikan Angin Senja' harus terdengar seperti sekawanan lebah marah?!"
+
+Dan kemudian, sesuatu dalam otak Barnaby yang lelah dan terlalu banyak mengonsumsi teh berbunyi klik. Bunyinya tidak terlalu keras, lebih seperti saklar lampu tua yang ragu-ragu. Ia melihat kaktus yang terkulai. Ia mendengar Nyonya Higgins. Ia melihat wajan penggorengan besi cor antik itu. Wajan itu memiliki sedikit penyok di satu sisinya, peninggalan dari insiden penggorengan misterius nenek buyutnya. Pegangannya, secara kebetulan, mengarah hampir tepat ke jendela ruang tamu Nyonya Higgins.
+
+Sebuah ide gila, tidak masuk akal, namun sangat mungkin dalam alam semesta yang kadang-kadang terasa ditulis oleh penulis komedi kosmik, terbentuk di benaknya. Besi cor. Bentuk cekung. Penyok. Frekuensi radio. Mungkinkah wajan itu, artefak dapur yang rendah hati, secara tidak sengaja berfungsi sebagai… piringan parabola mini? Mungkinkah wajan itu mengumpulkan dan memfokuskan gelombang radio dari stasiun "Gema Nostalgia 88.FM" yang dibenci Nyonya Higgins, langsung ke *Spinosis Irritabilis* yang malang? Mungkinkah kaktus itu bukan sekadar pemilih, tapi juga seorang kritikus musik yang sangat sensitif terhadap balada sentimental dan suara statis?
+
+Dengan tangan gemetar karena campuran antara kelelahan dan potensi penemuan absurd, Barnaby dengan hati-hati memutar wajan itu beberapa derajat. Pegangannya kini menunjuk ke arah gudang kebunnya yang membosankan.
+
+## Resolusi yang Mengejutkan dan Sedikit Mengecewakan
+
+Keajaiban terjadi. Atau setidaknya, sesuatu yang mendekati keajaiban dalam skala botani kecil. Perlahan, sangat perlahan, seolah bangun dari mimpi buruk yang panjang tentang penyanyi keroncong fals, kaktus itu mulai tampak… lebih baik. Tidak langsung ceria, tentu saja—itu adalah *Spinosis Irritabilis*, bukan bunga matahari yang terlalu bersemangat—tetapi warnanya tampak sedikit lebih hijau. Duri-durinya berdiri sedikit lebih tegak. Ada aura ketidakpedulian yang hampir menyenangkan menggantikan keputusasaan sebelumnya.
+
+Pada Lomba Keunikan Tahunan, Barnaby tidak memenangkan hadiah utama. Piala itu jatuh ke tangan Pumble, bukan karena mawarnya, tetapi karena ia mengungkapkan bahwa koleksi burung beo "berbicara" miliknya sebenarnya hanyalah rekaman suara yang diputar berulang-ulang, sebuah tipuan yang dianggap juri sebagai puncak keunikan yang licik.
+
+Namun, Barnaby mendapatkan sesuatu yang lebih baik. Ia mendapatkan cerita yang bagus. Kisah tentang bagaimana sebuah wajan penggorengan tua, sebuah kaktus pemarah, dan stasiun radio dengan sinyal buruk secara tidak sengaja berkonspirasi untuk menciptakan sebuah drama botani kecil. Ia menceritakannya kepada siapa saja yang mau mendengarkan (dan beberapa yang tidak), sering kali menambahkan detail dramatis tentang bagaimana ia "menyelamatkan" tanamannya dari siksaan musik murahan. Kaktus itu sendiri, kini bebas dari bombardir sonik, tumbuh dengan kecepatan yang biasa-biasa saja di dalam wajannya, tampak puas dengan ketidakjelasan barunya. Dan Nyonya Higgins? Yah, dia masih mengeluh tentang sinyal radionya, tidak pernah tahu bahwa alat masak tetangganya pernah menjadi bagian dari masalahnya.
+
+---
+**Illustration:** "A man, Barnaby Buttercup, looking utterly bewildered, staring intently at a sad-looking cactus planted in a rusty cast-iron frying pan. Crude, wavy lines representing radio waves beam from a nearby house window (labeled 'Mrs. Higgins') towards the frying pan, which has a noticeable dent acting like a satellite dish, focusing the waves onto the drooping cactus. The style should be quirky, slightly cartoonish, capturing the absurd moment of realization."

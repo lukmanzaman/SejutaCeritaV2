@@ -1,0 +1,68 @@
+# Balada Sedotan Kehampaan dan Lelaki di Pinggiran Bingkai
+
+Di Kota Serambi Awan, di mana hujan gerimis teh manis adalah kejadian meteorologis yang dijadwalkan setiap Selasa ketiga dan bekicot raksasa ber-wifi adalah tulang punggung transportasi publik, keanehan adalah bumbu sehari-hari, bukan lauk utama. Namun, belakangan ini, bumbunya terasa agak terlalu pedas, bahkan untuk selera warga yang sudah terbiasa dengan walikota tanaman hias dalam pot. Ini semua dimulai dengan epidemi musik polka yang merebak spontan.
+
+## Bab Satu: Wabah Polka dan Kehadiran yang Tak Terdeteksi
+
+Kejadiannya acak dan membingungkan. Seorang ibu rumah tangga yang sedang serius menawar harga kangkung di Pasar Apung Apung tiba-tiba mulai bersenandung nada polka ceria sambil melakukan gerakan tumit-ke-ujung-kaki yang aneh. Seorang petugas parkir yang terkenal galak mendadak mengarahkan lalu lintas dengan gaya konduktor orkestra polka, lengkap dengan teriakan "Hop!" dan "Hey!" di sela-sela tiupan peluitnya. Bahkan kucing-kucing liar di gang belakang kantor kecamatan terlihat menggerakkan ekor mereka mengikuti irama dua-perempat yang ganjil.
+
+Departemen Penanganan Keganjilan Minor Kota (DPKMK), sebuah badan semi-pemerintah yang dibentuk setelah insiden "Sendok Terbang Massal" tahun lalu, segera bertindak. Mereka menyimpulkan, setelah rapat maraton yang melibatkan banyak kopi dan lebih banyak lagi kebingungan, bahwa ini adalah akibat dari "interferensi gelombang radio nostalgia yang dipancarkan oleh konstelasi bintang Biduk Kecil yang sedang galau". Penjelasan yang, tentu saja, tidak menjelaskan apa-apa tapi terdengar cukup ilmiah untuk dicetak di buletin kota.
+
+Di tengah semua kekacauan ceria ini, ada satu sosok yang nyaris tak terlihat, bergerak seperti bayangan di tepi keramaian: Pak Bejo. Pak Bejo adalah definisi berjalan dari 'tokoh figuran'. Pekerjaannya secara teknis adalah bagian dari tim kebersihan kota, tetapi cakupannya tampak meluas secara misterius. Kadang ia menyapu trotoar dengan sapu lidi yang ujungnya selalu tampak sedikit lembap. Di lain waktu, ia terlihat mengelap gagang pintu gedung DPKMK dengan kain lap yang warnanya sulit didefinisikan. Ia mengenakan seragam biru pudar yang sedikit kebesaran dan membawa termos penyok berwarna perak kusam ke mana-mana. Tak ada yang benar-benar memperhatikannya. Ia adalah bagian dari latar belakang, seperti tiang lampu atau retakan di trotoar. Keberadaannya diterima begitu saja, tidak pernah dipertanyakan.
+
+Namun, jika ada yang *benar-benar* melihat Pak Bejo hari itu, mereka mungkin akan melihat sesuatu yang aneh. Saat musik polka meledak dari sebuah toko roti, membuat para pelanggan menari tak terkendali di antara etalase donat, Pak Bejo, yang kebetulan sedang menyemir plakat nama toko dengan cairan dari botol kecil tak berlabel, sedikit mengernyit. Ia kemudian dengan tenang mengeluarkan termos peraknya, membuka tutupnya sedikit, dan seolah-olah secara tidak sengaja, mengarahkan lubangnya ke arah toko roti selama beberapa detik sebelum menutupnya kembali dan melanjutkan pekerjaannya. Anehnya, beberapa saat kemudian, musik polka di toko itu tergagap lalu berhenti, meninggalkan para pelanggan yang bingung dan terengah-engah di tengah pose menari yang canggung. Tentu saja, tidak ada yang menghubungkan kedua peristiwa itu. Pak Bejo hanyalah Pak Bejo, si tukang bersih-bersih.
+
+## Bab Dua: Penyedot Kehampaan Model Kembang Sepatu 3000 Beraksi
+
+Berdasarkan diagnosis "interferensi gelombang radio nostalgia", DPKMK memutuskan untuk mengerahkan aset terbesarnya: Pompa Vakum Konseptual, atau yang lebih dikenal dengan nama pabriknya, Penyedot Kehampaan Model Kembang Sepatu 3000. Ini bukan pompa vakum biasa yang Anda gunakan untuk membersihkan karpet dari remah-remah keripik singkong. Oh, tidak. Benda ini dirancang untuk menyedot... yah, kehampaan. Atau lebih tepatnya, konsep-konsep abstrak yang tidak diinginkan. Pernah digunakan untuk menyedot rasa canggung kolektif setelah pidato walikota tanaman hias yang sangat panjang, dan (meskipun gagal total) pernah dicoba untuk menyedot kemacetan di jam pulang kantor.
+
+Bentuknya menyerupai kembang sepatu raksasa yang terbuat dari logam berkilauan, dengan selang fleksibel besar yang berdenyut pelan seperti pembuluh darah alien. Diperlukan tim khusus untuk mengoperasikannya, dipimpin oleh Teknisi Kepala Jumanto, seorang pria dengan kacamata las yang selalu bertengger di dahinya (bahkan di dalam ruangan remang-remang) dan kecenderungan untuk menggunakan istilah teknis yang ia ciptakan sendiri. Asistennya adalah Wati, seorang wanita muda yang sangat patuh pada buku manual dan selalu membawa clipboard yang penuh dengan formulir yang tidak relevan.
+
+Tim Kembang Sepatu 3000 tiba di alun-alun kota, pusat wabah polka terparah. Jumanto, dengan gaya dramatis, memberi isyarat. "Aktifkan resonator anti-disonansi!" serunya.
+Wati memeriksa buku manual. "Pak Jumanto, istilah itu tidak ada di Bab 3, Sub-bagian Pengoperasian Dasar."
+"Ini improvisasi teknis tingkat tinggi, Wati! Berdasarkan intuisi lapangan!" balas Jumanto, menekan tombol besar berwarna merah bertuliskan "JANGAN DITEKAN KECUALI ANDA TAHU APA YANG ANDA LAKUKAN".
+Mesin Kembang Sepatu 3000 berdengung keras, lalu mulai mengeluarkan suara isapan kosmik yang aneh. Selangnya mengarah ke langit, seolah mencoba menyedot konstelasi Biduk Kecil yang dituduh sebagai biang kerok.
+
+Di pinggir alun-alun, Pak Bejo sedang tekun membersihkan noda permen karet dari bangku taman. Ia tampak tidak terpengaruh oleh dengungan mesin raksasa atau aura kepanikan yang terorganisir dari tim DPKMK. Ia hanya menggosok, mengelap, sesekali menyesap sesuatu dari termos peraknya. Namun, kali ini, ia mengarahkan kain lapnya yang lembap itu bukan ke bangku, tapi ke arah mesin Kembang Sepatu 3000, seolah-olah sedang mengelap udara di antaranya. Gerakannya halus, nyaris tak kentara.
+
+Awalnya, sepertinya berhasil. Beberapa orang yang sedang menari polka tanpa sadar mulai melambat. Senandung mereka menjadi ragu-ragu. Tapi kemudian, sesuatu yang salah terjadi. Mesin Kembang Sepatu 3000 mulai bergetar hebat. Suara isapannya berubah menjadi serak, seperti raksasa yang tersedak. Warna langit di atas alun-alun mulai berubah, bukan kembali normal, tapi menjadi semburat warna ungu dan hijau yang aneh. Dan yang lebih buruk, alih-alih menghentikan polka, mesin itu tampaknya menyedot... kemampuan orang untuk berjalan lurus.
+
+Orang-orang mulai berjalan miring, menabrak satu sama lain seperti pin bowling manusia. Seorang penjual balon gas terhuyung-huyung, melepaskan semua balonnya yang kemudian terbang secara diagonal ke arah barat daya. Bahkan Jumanto, sang teknisi kepala, terlihat kesulitan berdiri tegak, menyalahkan "fluktuasi medan gravitasi lokal yang disebabkan oleh sabotase kuantum!". Wati, dengan patuh, mulai mencari formulir laporan insiden gravitasi kuantum di clipboardnya.
+
+## Bab Tiga: Intervensi Termos Perak dan Kain Lap Misterius
+
+Kekacauan semakin menjadi. Orang-orang tidak hanya berjalan miring, tapi mereka juga mulai berbicara dengan kalimat terbalik. "Normal kembali akan kapan ini semua?" keluh seorang pria sambil menabrak air mancur untuk ketiga kalinya. Musik polka masih terdengar sayup-sayup, kini bercampur dengan suara orang-orang yang berjalan zig-zag dan keluhan dalam tata bahasa yang rusak.
+
+Jumanto panik. "Tingkatkan daya sedot! Alihkan ke mode Penyerapan Paradoks Temporal!"
+"Itu bahkan tidak terdengar seperti sesuatu yang nyata, Pak!" protes Wati, sambil mencoba mengisi formulir dengan tulisan yang juga ikut miring.
+"Lakukan saja!"
+
+Mesin Kembang Sepatu 3000 mengeluarkan suara rengekan yang menyedihkan, lalu cahayanya meredup. Alih-alih memperbaiki keadaan, kini ia mulai menyedot warna dari benda-benda di sekitarnya. Bunga-bunga di taman alun-alun berubah menjadi abu-abu. Pakaian orang-orang memudar. Bahkan warna cerah dari gerobak es dawet ikonik Pak Slamet mulai luntur menjadi monokrom yang menyedihkan. Kota Serambi Awan terancam menjadi film hitam-putih dengan soundtrack polka dan penduduk yang berjalan mabuk.
+
+Di tengah keputusasaan ini, Pak Bejo menyelesaikan pekerjaannya membersihkan bangku taman (yang kini berwarna abu-abu kusam). Ia berdiri, melihat kekacauan itu dengan ekspresi yang sulit dibaca – mungkin campuran antara kebosanan dan sedikit kejengkelan, seperti seseorang yang melihat noda kopi di taplak meja favoritnya. Ia berjalan tenang, tidak terpengaruh oleh gaya berjalan miring atau hilangnya warna. Ia mendekati mesin Kembang Sepatu 3000 yang merana.
+
+Tim DPKMK terlalu sibuk berputar-putar (secara harfiah) untuk memperhatikannya. Pak Bejo mengeluarkan termos perak kesayangannya. Kali ini, ia tidak hanya membukanya sedikit. Ia menuangkan sedikit cairan bening dari termos itu ke kain lapnya yang warnanya kini juga ikut memudar. Cairan itu tampak seperti air biasa, tapi mengeluarkan uap tipis yang berbau seperti ozon setelah badai dan sedikit aroma melati.
+
+Dengan gerakan yang gesit dan efisien, yang sama sekali tidak cocok dengan citranya sebagai petugas kebersihan paruh baya yang lamban, Pak Bejo mengelap salah satu panel kontrol mesin Kembang Sepatu 3000. Panel itu tidak bertuliskan apa-apa, hanya sebuah permukaan logam halus yang tampaknya tidak memiliki fungsi. Tapi saat kain lap lembap itu menyentuhnya, mesin itu tersentak. Suara rengekannya berubah menjadi dengungan yang stabil.
+
+Kemudian, Pak Bejo berjalan ke ujung selang vakum raksasa yang masih mengarah tak berdaya ke langit yang kini berwarna sepia. Ia dengan lembut menepuk-nepuk ujung selang itu dengan kain lapnya, seolah sedang menenangkan hewan peliharaan yang gelisah.
+
+Keajaiban (atau mungkin hanya fisika absurdis) terjadi. Perlahan, warna mulai kembali ke alun-alun. Bunga-bunga kembali berwarna-warni. Pakaian orang-orang mendapatkan saturasinya kembali. Gerobak es dawet Pak Slamet bersinar hijau cerah sekali lagi. Orang-orang berhenti berjalan miring. Kalimat mereka kembali normal. Dan yang terpenting, musik polka benar-benar lenyap, digantikan oleh keheningan canggung yang biasa terjadi setelah kekacauan massal.
+
+## Bab Empat: Kembali ke Latar Belakang, Meninggalkan Pertanyaan
+
+Mesin Kembang Sepatu 3000 berhenti berdengung dan lampu indikatornya kembali normal. Jumanto, yang kini bisa berdiri tegak, menatap mesin itu dengan bangga. "Lihat, Wati? Aku bilang juga apa! Penyesuaian frekuensi resonansi kuantumku berhasil!"
+Wati, lega karena bisa menulis lurus lagi, mencatat di formulirnya: "Insiden berhasil diatasi berkat intuisi lapangan Teknisi Kepala Jumanto." Tidak ada yang menyebutkan seorang petugas kebersihan dengan termos perak dan kain lap ajaib.
+
+Pak Bejo, secepat ia muncul di pusat perhatian (meskipun perhatian itu tidak disengaja dan tidak terdaftar), kembali ke pinggiran. Ia melipat kain lapnya dengan rapi, memasukkannya ke dalam saku seragamnya yang kebesaran, dan menutup termos peraknya. Ia berjalan menjauh dari alun-alun, kembali ke tugasnya yang entah apa – mungkin ada tiang lampu di ujung jalan yang perlu dielap, atau bayangan gedung yang perlu disapu.
+
+Saat ia berjalan melewati Pak Slamet yang sedang memeriksa gerobak es dawetnya yang baru saja kembali berwarna, Pak Bejo sedikit mengangguk. Pak Slamet, yang sedang menggaruk-garuk kepalanya, membalas anggukan itu dengan bingung, seolah samar-samar merasa mengenal pria itu tapi tidak yakin dari mana.
+
+Beberapa hari kemudian, kehidupan di Kota Serambi Awan kembali ke ritme normalnya yang aneh. Hujan teh manis turun sesuai jadwal. Bekicot raksasa beroperasi dengan sedikit keterlambatan karena salah satunya memutuskan untuk merenungkan makna cangkangnya di tengah jalan. Walikota tanaman hias mengeluarkan memo baru tentang pentingnya fotosintesis bagi produktivitas kantor (memo itu, seperti biasa, berdesir ambigu).
+
+Laporan resmi DPKMK menyatakan bahwa wabah polka dan anomali spasial-kromatik berhasil diatasi berkat kehebatan teknologi Penyedot Kehampaan Model Kembang Sepatu 3000 dan kepemimpinan brilian Teknisi Kepala Jumanto. Tidak ada penjelasan mengapa mesin itu sempat mengamuk, atau mengapa warna dan arah sempat menghilang. Itu dianggap sebagai "efek samping minor dalam kalibrasi ulang medan energi nostalgia".
+
+Pak Bejo tetaplah Pak Bejo. Ia masih terlihat di sudut-sudut kota, menyapu, mengelap, membawa termos peraknya. Ia adalah konstanta yang tak terlihat, jangkar realitas yang berlabuh di dermaga ketidakpedulian. Kadang-kadang, jika angin bertiup tepat, orang mungkin bisa mencium aroma ozon dan melati yang samar di dekatnya. Dan sesekali, saat ia pikir tidak ada yang melihat, ia akan bersenandung pelan. Bukan polka, tentu saja. Mungkin sesuatu yang lebih... mendasar. Sesuatu yang menjaga agar jahitan realitas Kota Serambi Awan tidak terlepas terlalu jauh. Atau mungkin ia hanya sedang memikirkan noda membandel apa lagi yang harus ia bersihkan hari ini. Siapa yang tahu? Ia hanyalah tokoh figuran. Atau begitulah kelihatannya.
+
+---
+**Illustration:** "An absurdly large, ornate metal vacuum cleaner shaped like a giant hibiscus flower (Penyedot Kehampaan Model Kembang Sepatu 3000) malfunctioning wildly in a town square. The sky is a weird purple-green hue, objects are losing their color becoming grey, and people are walking tilted sideways, bumping into each other comically. In the foreground, slightly out of focus but calmly observing, is Pak Bejo, an ordinary-looking cleaner in an ill-fitting uniform, holding a dented silver thermos and a mysteriously damp cloth, seemingly unfazed by the chaos."

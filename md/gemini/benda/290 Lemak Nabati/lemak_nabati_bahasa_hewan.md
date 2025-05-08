@@ -1,0 +1,47 @@
+# Mentega Bicara Merpati Menggerutu
+
+## Pagi yang Terlalu Informatif
+
+Barnaby Kliwonzky memulai harinya seperti biasa: dengan pesimisme yang terstruktur rapi dan sepotong roti panggang. Roti itu sendiri tidak istimewa, produk massal dari pabrik yang mungkin lebih peduli pada efisiensi logistik daripada kebahagiaan gluten. Yang membuatnya sedikit berbeda adalah olesan di atasnya: lapisan tebal margarin "FloraFauna Delight", sebuah produk yang menjanjikan "kebaikan nabati murni" dengan gambar bunga matahari yang tersenyum terlalu lebar di kemasannya. Barnaby memilihnya bukan karena klaim kesehatannya—ia curiga konsep "kesehatan" adalah konspirasi yang diciptakan oleh industri brokoli—tetapi karena sedang diskon di supermarket dekat kantor Departemen Urusan Regulasi Pangan Alternatif (DURPA) tempat ia mengabdikan delapan jam paling produktif (atau setidaknya, paling terjaga) dalam sehari.
+
+Saat gigitan pertama menyentuh lidahnya, sesuatu terasa... bergeser. Bukan rasa margarinnya, yang seperti biasa, terasa samar-samar seperti plastik dan harapan palsu. Bukan juga tekstur rotinya yang rapuh. Tapi suara di kepalanya. Atau lebih tepatnya, suara *dari* dinding.
+"Ckckck, tagihan listrik naik lagi," keluh suara tipis dan serak. "Padahal aku sudah berusaha hemat, cuma nyalakan lampu kalau benar-benar perlu cari remah biskuit."
+Barnaby menoleh. Seekor cicak menempel di dinding, menatap kosong ke arah jendela. Barnaby menggosok matanya. Kurang tidur, pasti. Atau mungkin efek samping dari kopi instan kemarin yang terasa seperti air bekas cucian kaos kaki. Dia mengangkat bahu dan melanjutkan sarapannya. Cicak itu mungkin hanya... bergumam. Cicak memang suka begitu, kan?
+
+## Burung-Burung Berkonspirasi di Jam Makan Siang
+
+Masalahnya, halusinasi auditori Barnaby tampaknya tidak mau hilang. Saat jam makan siang, ia duduk di bangku taman, mengeluarkan bekalnya (lagi-lagi roti panggang dengan FloraFauna Delight, karena kreativitas kuliner adalah konsep asing baginya), ketika seekor merpati mendarat dengan anggun—atau setidaknya, segesit yang bisa diharapkan dari seekor burung yang bentuknya seperti bola bowling berbulu.
+"Ah, tidak adil!" pekik merpati itu, suaranya sengau dan penuh kejengkelan. "Lihat si Jerry itu, dapat remah croissant utuh! Aku? Cuma dapat debu roti gandum. Ini pasti ada permainan kotor. Aku yakin para tupai itu bersekongkol dengan penjaga taman untuk memonopoli sumber daya remah berkualitas!"
+Barnaby membeku. Roti di tangannya terasa seperti batu bata dingin. Dia menatap merpati itu. Merpati itu balas menatap, matanya yang bulat kecil berkedip-kedip seolah menunggu tanggapan.
+"Kau... kau bicara padaku?" bisik Barnaby, merasa konyol.
+"Tentu saja aku bicara padamu, dasar mamalia lamban!" sahut merpati itu, mengibaskan kepalanya. "Apa kau tidak lihat ketidakadilan struktural yang terjadi di ekosistem taman ini? Dan jangan mulai bicara soal kucing-kucing itu, mereka itu agen kapitalis yang menyamar!"
+Barnaby menjatuhkan rotinya. Ini bukan kurang tidur. Ini bukan kopi instan. Ini... ini sesuatu yang lain. Sesuatu yang berhubungan dengan margarin dengan bunga matahari yang mencurigakan itu. Dia baru membeli FloraFauna Delight kemarin. Satu-satunya variabel baru dalam hidupnya yang monoton.
+
+## Dunia yang Penuh Ocehan Tak Penting
+
+Hari-hari berikutnya berubah menjadi siksaan auditori. Ternyata, kemampuan memahami bahasa hewan tidak sekeren kedengarannya di buku cerita anak-anak. Kucing tetangga, alih-alih membocorkan rahasia alam semesta, hanya mengeluh tentang kualitas makanan kalengnya ("Ikan tuna? Lagi? Aku ingin salmon asap Skotlandia, tahu!") dan betapa menyebalkannya sinar matahari pagi yang mengganggu tidur siangnya. Semut-semut di dapurnya terdengar seperti komuter jam sibuk yang terjebak macet di bawah ubin ("Jalur tiga padat! Ambil jalur alternatif lewat retakan dinding! Cepat, cepat! Ratu butuh gula!"). Kecoa di bawah wastafel ternyata seorang filsuf nihilis yang meratapi kesia-siaan eksistensi dalam kegelapan abadi ("Apa gunanya lari dari semprotan serangga jika pada akhirnya kita semua akan kembali menjadi debu organik?").
+Barnaby mencoba menghubungi layanan pelanggan FloraFauna Delight. Setelah melewati labirin menu otomatis yang tampaknya dirancang oleh Minotaur yang frustrasi, ia akhirnya disambungkan ke suara rekaman ceria yang memberinya tips membuat kue pai apel menggunakan margarin mereka. Sangat membantu.
+Di kantor, situasinya tidak lebih baik. Ikan mas di akuarium lobi ternyata memiliki kosakata yang sangat terbatas, sebagian besar terdiri dari variasi kata "bosan" dan "gelembung". Yang lebih buruk, DURPA ternyata sedang melakukan investigasi awal terhadap FloraFauna Delight. Bukan karena membuat orang bisa mengerti gerutuan merpati, tentu saja. Laporan awal menyebutkan "efek samping neurologis ringan" dan "perubahan persepsi sensorik sementara". Barnaby hampir tertawa. 'Perubahan persepsi sensorik sementara' adalah cara birokratis yang paling membosankan untuk mengatakan "aku bisa mendengar kecoa mengeluh soal eksistensi". Fokus investigasi ini, entah bagaimana, terasa seperti sebuah pengalihan isu yang monumental dari masalah sebenarnya.
+
+## Rapat Margarin dan Hamster yang Kritis
+
+Puncaknya terjadi saat rapat darurat divisi mengenai kelanjutan investigasi FloraFauna Delight. Barnaby duduk di sudut, berusaha keras mengabaikan seekor lalat buah yang berdengung di dekat telinganya, mengeluhkan betapa tidak strategisnya penempatan tempat sampah organik di pantry. Presentasi berjalan lambat, penuh jargon korporat dan grafik pai yang membingungkan.
+Tiba-tiba, dari lubang ventilasi di atas, Barnaby mendengar bisik-bisik panik. Dua tikus.
+"Gawat, Berto! Mereka hampir sampai pada batch K-47B!" desis tikus pertama.
+"Batch yang itu? Yang tercampur 'Jus Jamur Jenius' Profesor Agripa?" balas tikus kedua. "Kukira itu cuma rumor?"
+"Bukan rumor! Aku lihat sendiri Profesor Agripa tersandung dekat tong pencampur margarin sambil membawa tabung reaksi ungu menyala! Dia bilang itu serum peningkat komunikasi antarspesies berbasis lipid nabati!"
+Serum komunikasi antarspesies? Dicampur ke margarin? Barnaby merasa otaknya korslet. Jadi bukan margarinnya *per se*, tapi kontaminasi dari batch tertentu oleh seorang ilmuwan gila? Ini... ini sangat masuk akal dalam ketidakmasukakalannya.
+Tepat pada saat itu, suara melengking memecah keheningan ruang rapat. "Booooosaaan! Aku mau biji bunga matahaaarriiii!"
+Semua mata tertuju pada sumber suara: sebuah kandang kecil di atas meja Kepala Departemen, berisi seekor hamster gemuk yang tampak sangat tidak terkesan. Itu adalah "Hari Bawa Hewan Peliharaan ke Kantor", sebuah inisiatif SDM yang lebih banyak menimbulkan masalah daripada meningkatkan moral. Tentu saja, hanya Barnaby yang mengerti teriakan hamster itu.
+Didorong oleh kepanikan, kejengkelan pada presentasi yang membosankan, dan mungkin sedikit pengaruh sisa-sisa serum di sistem tubuhnya, Barnaby berdiri. "Dia benar!" serunya. "Presentasi ini membosankan! Dan margarin itu! Bukan salah lemak nabatinya, tapi ada serum komunikasi antarspesies dari Profesor Agripa yang tumpah ke batch K-47B!"
+Ruangan hening seketika. Kepala Departemen menatap Barnaby, lalu ke hamsternya, lalu kembali ke Barnaby. Grafik pai di layar proyektor tampak membeku karena malu.
+
+## Konsultan Baru yang Enggan
+
+Kekacauan adalah kata yang terlalu sederhana untuk menggambarkan apa yang terjadi selanjutnya. DURPA panik. FloraFauna Delight lebih panik lagi. Profesor Agripa, seorang pria tua dengan kacamata tebal dan jas lab bernoda ungu, dipanggil dan mengakui kecerobohannya dengan antusiasme yang mengkhawatirkan ("Terobosan ilmiah seringkali datang dari kecelakaan yang membahagiakan!").
+Batch K-47B segera ditarik dari peredaran dengan alasan "ketidakkonsistenan formula minor". Perdebatan sengit terjadi mengenai etika serum Agripa. Apakah hewan ingin dipahami? Apakah kita siap mendengar keluhan mereka yang tak ada habisnya tentang cuaca dan kualitas remah roti?
+Profesor Agripa, secara mengejutkan, malah mendapat dana penelitian tambahan. Barnaby, di sisi lain, mendapat surat peringatan resmi karena "mengganggu rapat penting dan menyebarkan informasi tidak terverifikasi yang menyebabkan kepanikan massal". Namun, di bawah meja, ia juga diberi memo internal yang menunjuknya sebagai "Konsultan Ahli Bidang Komunikasi Lintas Spesies (Sementara)" untuk divisi baru yang misterius dan mungkin kekurangan anggaran.
+Perlahan, efek margarin terkontaminasi itu memudar. Suara-suara hewan kembali menjadi kebisingan latar yang tidak berarti. Cicak di dinding kembali menjadi dekorasi bisu. Merpati di taman kembali menjadi hama terbang biasa. Hidup Barnaby kembali normal, atau senormal mungkin bagi seseorang yang pernah berdebat dengan kecoa tentang nihilisme. Dia berhenti total membeli FloraFauna Delight dan beralih ke selai kacang. Sejauh ini, kacang-kacangan itu tetap diam. Syukurlah.
+
+---
+**Illustration:** "A bewildered office worker, Barnaby Kliwonzky, sitting at his desk looking horrified as tiny speech bubbles filled with mundane complaints (like 'Bad Wi-Fi signal!' or 'Someone stole my crumb!') emerge from a pigeon pecking at his window, a line of ants marching across his desk, and a goldfish in a bowl nearby. On his desk is a half-eaten toast smeared with suspiciously bright yellow margarine from a tub labeled 'FloraFauna Delight' featuring an overly cheerful sunflower."

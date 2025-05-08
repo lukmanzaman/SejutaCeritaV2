@@ -1,0 +1,52 @@
+# Kerikil Keramat dan Kucing Kritis
+
+## Tentang Hobi yang Lebih Basah dari Seharusnya
+
+Barnaby Crumble memiliki hobi. Ini bukanlah pernyataan yang akan mengguncang fondasi peradaban, atau bahkan menyebabkan secangkir teh tumpah karena kaget. Hobi Barnaby adalah mengumpulkan batu sungai. Bukan batu permata yang berkilauan atau fosil dinosaurus mini yang secara kebetulan terawetkan dalam bentuk pemecah kacang. Hanya batu sungai biasa. Jenis yang akan Anda tendang tanpa berpikir saat berjalan di tepi sungai, atau jenis yang mungkin akan dilemparkan oleh anak kecil ke arah bebek yang tampak terlalu puas diri.
+
+Namun, bagi Barnaby, batu-batu ini adalah semesta dalam genggaman. Dia bisa menghabiskan berjam-jam memandangi urat abu-abu halus pada sepotong kuarsit, atau merenungkan kehalusan sempurna sebuah kerikil basal hitam yang telah digulingkan oleh arus selama—yah, dia tidak tahu pasti, tapi dia berasumsi—waktu yang sangat, sangat lama. Koleksinya, yang tertata rapi di rak-rak ruang tamunya yang agak lembap, adalah sumber kebanggaan dan kegembiraan yang tenang. Setidaknya, baginya. Bagi orang lain, itu lebih mirip tumpukan kerikil yang menunggu kesempatan untuk menyebabkan seseorang tersandung di malam hari.
+
+Kemudian, ada Schrödinger. Bukan fisikawan peraih Nobel, tentu saja, tetapi seekor kucing. Kucing ras campuran dengan bulu berwarna jahe pudar dan ekspresi wajah yang secara permanen menyiratkan bahwa dia baru saja mendengar lelucon yang sangat buruk dan Anda adalah pelakunya. Schrödinger diadopsi Barnaby dari tempat penampungan lokal dengan harapan akan menjadi teman yang tenang untuk menemani kontemplasi batunya. Kenyataannya sedikit berbeda. Schrödinger lebih tertarik pada potensi aerodinamis gorden Barnaby saat melompat dari atas lemari, atau menyelidiki secara empiris berapa banyak perabotan yang bisa dia jatuhkan sebelum Barnaby kehilangan kesabaran (jawabannya: cukup banyak).
+
+Namun, ada satu kebiasaan Schrödinger yang pada awalnya tampak tidak berbahaya, bahkan mungkin agak menggemaskan jika Anda sedang dalam suasana hati yang sangat murah hati. Kucing itu sesekali berinteraksi dengan koleksi batu Barnaby. Kadang-kadang, dia akan menggosokkan pipinya pada batu oval yang halus. Di lain waktu, dia akan dengan angkuh berjalan melewati deretan batu akik berpita, hanya untuk kemudian meringkuk tidur di atas sebongkah granit berbintik yang tampak sangat tidak nyaman. Barnaby, dalam kenaifannya, mulai melihat pola. Semacam sistem penilaian felin yang misterius. "Ah," pikirnya suatu sore, ketika Schrödinger dengan sengaja mendorong batu jasper merah dari rak, "dia jelas merasakan disonansi energetik dalam spesimen ini." Kenyataannya, Schrödinger mungkin hanya bosan.
+
+## Di Mana Seekor Kucing Menjadi Kurator Tanpa Diangkat
+
+Semuanya berubah ketika Agnes Periwinkle datang berkunjung. Agnes adalah anggota terhormat dari "Komunitas Kolektor Batu Sungai Pinggiran Nirvana", sebuah kelompok yang anggotanya percaya bahwa batu sungai biasa menyimpan rahasia alam semesta, jika saja Anda tahu cara bertanya (dan memiliki kesabaran untuk menunggu jawaban yang mungkin tidak akan pernah datang). Agnes memiliki teori tentang "resonansi kuantum kerikil" dan sering membawa pendulum kristal untuk "mengukur aura fluvial" batu-batu baru.
+
+Saat itu, Barnaby sedang dengan bangga memamerkan akuisisi terbarunya, sebuah batu andesit dengan bercak hijau yang samar-samar menyerupai profil Winston Churchill jika Anda menyipitkan mata dan sedikit mabuk. Schrödinger, yang baru saja bangun dari tidur siangnya di atas kamus tebal yang tidak pernah dibaca Barnaby, melenggang masuk. Dia mengendus batu Churchill dengan sikap meremehkan, lalu berjalan lurus ke arah tumpukan batu yang belum disortir Barnaby dan mulai menggesekkan seluruh tubuhnya dengan penuh semangat pada sebongkah batu abu-abu kusam yang tampak seperti sesuatu yang akan Anda gunakan untuk mengganjal pintu.
+
+Agnes tersentak. Pendulumnya berayun liar. "Luar biasa!" serunya, matanya melebar. "Barnaby, apakah kamu sadar? Batu itu... batu itu memiliki *aura felinotropik positif* yang sangat kuat! Kucingmu merasakannya! Ini adalah tanda!"
+
+Barnaby, yang sebelumnya menganggap batu abu-abu itu kandidat kuat untuk dilempar kembali ke sungai, tiba-tiba melihatnya dalam cahaya baru. "Tanda?"
+
+"Tentu saja! Tanda persetujuan kosmik! Kucing, seperti yang kita tahu," kata Agnes dengan nada seseorang yang baru saja mengutip teks suci yang terlupakan, "adalah konduktor energi psikis primordial. Jika Schrödinger menyukainya, batu ini pasti istimewa!"
+
+Berita menyebar seperti tumpahan minyak di komunitas "Pinggiran Nirvana". Batu "Yang Disetujui Schrödinger" menjadi sensasi dalam semalam. Kolektor lain mulai bertanya apakah mereka bisa membawa batu mereka untuk "konsultasi felin". Harga batu abu-abu kusam itu, yang sekarang diberi nama "Permata Schrödinger", melonjak ke tingkat yang absurd di pasar batu akik bawah tanah (yang sebagian besar beroperasi melalui buletin fotokopian dan pertemuan rahasia di kedai teh).
+
+Barnaby tiba-tiba menjadi pusat perhatian. Dia mencoba merekayasa "persetujuan" lebih lanjut, menempatkan batu-batu terbaiknya secara strategis di jalur Schrödinger. Hasilnya kacau balau. Suatu hari, Schrödinger akan tidur nyenyak di atas batu riolit yang jelek. Keesokan harinya, dia akan mengabaikan batu kalsedon biru yang indah untuk mengejar titik debu yang melayang. Teori-teori baru bermunculan di komunitas: "Mungkin kucing hanya menyukai batu dengan frekuensi vibrasi ganjil?" atau "Apakah ini terkait dengan siklus bulan dan kadar merkuri retrograde?"
+
+Barnaby hampir gila mencoba memahami "metodologi kuratorial" kucingnya. Dia mulai membuat grafik, mencatat pola tidur Schrödinger, jenis makanan yang dimakannya sebelum "penilaian", bahkan kondisi cuaca. Dia yakin ada logika tersembunyi, kunci untuk membuka potensi penuh koleksi batunya dan, mungkin, rekening banknya. Dia bahkan lupa satu detail kecil yang tampak tidak relevan: dia selalu memberi makan Schrödinger merek sarden kalengan yang sama, "Kapten Ahab's Soggy Delight", biasanya di dekat rak tempat dia menyimpan batu-batu "calon potensial". Detail ini, seperti banyak detail kecil dalam hidup, tenggelam dalam kebisingan upaya Barnaby untuk memahami yang tidak dapat dipahami.
+
+## Perihal Minyak Ikan dan Pasar Batu Akik Lokal
+
+Puncaknya terjadi pada "Lelang Batu Sungai Tersertifikasi Kucing Tahunan Pertama" yang diadakan di aula komunitas lokal yang berbau samar kapur barus dan ambisi yang tidak terpenuhi. Barnaby, dengan setelan terbaiknya yang agak kekecilan, membawa "Batu Purnama Pilihan Schrödinger", sebuah batu kuarsit susu yang kebetulan digosok-gosok oleh Schrödinger pagi itu setelah sarapan sardennya.
+
+Suasana tegang. Para kolektor, dengan kaca pembesar menggantung di leher mereka, menahan napas. Tawaran dimulai, merangkak naik ke angka yang akan membuat seorang ahli geologi menangis. Barnaby merasa pusing karena sukses. Ini dia! Pengakuan! Kekayaan!
+
+Tiba-tiba, dengan kelincahan yang mengejutkan untuk makhluk yang sebagian besar waktunya dihabiskan untuk tidur, Schrödinger melompat ke atas meja lelang. Dia mengabaikan "Batu Purnama" Barnaby seolah-olah itu adalah gumpalan debu biasa. Sebaliknya, dia langsung menuju batu milik saingan Barnaby, Tuan Reginald Piffle – sebongkah diorit yang tampak mencurigakan – dan mulai menjilatinya dengan antusiasme yang biasanya hanya diperuntukkan bagi semangkuk penuh sarden segar.
+
+Keheningan turun. Lalu, kekacauan. Para kolektor berteriak. Agnes Periwinkle pingsan di pelukan seorang pria yang membawa jaring kupu-kupu (tidak ada yang tahu mengapa). Barnaby, panik, mencoba meraih Schrödinger. Dalam prosesnya, sikunya menyenggol kaleng "Kapten Ahab's Soggy Delight" yang setengah kosong yang entah bagaimana berhasil dia bawa di saku jasnya (dia berencana memberi Schrödinger hadiah setelah lelang). Kaleng itu jatuh, isinya yang berminyak dan berbau amis terciprat ke mana-mana, termasuk ke batu Tuan Piffle.
+
+## Sebuah Epifani Berbau Amis
+
+Di tengah kekacauan, saat Schrödinger dengan gembira menjilati minyak sarden dari batu diorit Tuan Piffle, sesuatu berbunyi klik di benak Barnaby. Bukan suara batu yang pecah, tapi suara realisasi yang sangat, sangat memalukan. Minyak ikan. Itu selalu tentang minyak ikan.
+
+Schrödinger tidak peduli tentang resonansi kuantum, aura fluvial, atau persetujuan kosmik. Dia hanya peduli pada sisa-sisa lezat sarapan favoritnya yang mungkin secara tidak sengaja menempel pada batu-batu yang disentuh Barnaby setelah memberinya makan, atau batu-batu yang kebetulan berada di dekat tempat dia makan. Batu Tuan Piffle baru saja mendapat "berkah" minyak sarden segar.
+
+Kebenaran, seperti seringkali terjadi, jauh lebih tidak mistis dan jauh lebih berbau amis daripada yang diharapkan siapa pun. Komunitas "Pinggiran Nirvana" terpecah. Beberapa menolak wahyu minyak ikan, bersikeras ada konspirasi yang lebih dalam ("Mungkin sarden adalah katalis untuk membuka potensi batu!"). Yang lain mulai mengembangkan teori baru tentang "hidrokarbonasi fluvial psikis".
+
+Barnaby kembali ke kehidupan lamanya sebagai kolektor batu sungai biasa. Rak-raknya tampak sedikit lebih kosong, dompetnya tidak lebih tebal, tetapi mungkin pundaknya sedikit lebih ringan. Schrödinger masih menatapnya dengan tatapan menghakimi yang sama, mungkin bertanya-tanya mengapa makan malamnya sedikit terlambat malam itu. Dan Barnaby, meskipun sekarang mengetahui kebenaran yang sederhana dan berminyak, terkadang masih mendapati dirinya bertanya-tanya... mungkinkah, hanya mungkin, ada *sesuatu* yang istimewa tentang cara batu itu menangkap cahaya setelah dilap dengan sedikit minyak Kapten Ahab? Mungkin tidak. Tapi menyenangkan untuk dipikirkan.
+
+---
+**Illustration:** "A chaotic auction scene in a dimly lit community hall. Eccentric collectors in tweed jackets gasp and point. On the auction table, a ginger cat named Schrödinger ignores a glowing white rock and enthusiastically licks a plain grey rock belonging to a dismayed man in a bowler hat. Barnaby Crumble, looking horrified, stands beside the table, accidentally tipping a can of 'Captain Ahab's Soggy Delight' sardines onto the grey rock. Fishy oil splashes dramatically. The overall mood is absurd, detailed, and slightly grimy."

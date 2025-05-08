@@ -1,0 +1,56 @@
+# Realitas Dua Dimensi yang Terjepret
+
+## Sebuah Toko Barang Antik yang Baunya Seperti Debu dan Penyesalan Masa Lalu
+
+Barnaby Poplar adalah pria yang hidupnya diatur oleh prinsip keteraturan yang kaku. Laporan keuangannya seimbang, kaus kakinya disortir berdasarkan persentase katun, dan klip kertas di mejanya membentuk formasi trapesium yang presisi secara geometris. Jadi, bisa dibayangkan betapa kacaunya dunianya ketika ia ditugaskan, oleh atasannya yang antusiasnya melampaui batas kewajaran, Brenda, untuk mendokumentasikan acara *team-building* kantor bertema "Abadikan Sinergi Kita!" menggunakan kamera. Masalahnya, Barnaby tidak punya kamera. Ponselnya hanya digunakan untuk kalkulator dan memeriksa jadwal kereta api dengan akurasi milidetik.
+
+Perburuan kamera murah membawanya ke sebuah lorong sempit yang sepertinya dilupakan oleh waktu dan departemen tata kota. Di sana, terjepit di antara toko reparasi mesin tik kuno dan tempat cuci koin yang meragukan, berdiri "Khazanah Kelupaan Esmeralda". Toko itu berbau seperti campuran debu abad pertengahan, kapur barus, dan harapan yang pupus. Pemiliknya, seorang wanita bernama Esmeralda Piffle yang matanya berbinar seperti lensa kamera yang baru dipoles, menyambutnya dengan serangkaian kalimat samar tentang "apertur jiwa" dan "bahaya f-stop yang terlalu rendah dalam kehidupan sehari-hari."
+
+Setelah menolak sebuah kamera lubang jarum yang diklaim Esmeralda pernah digunakan untuk memotret hantu Ratu Victoria (yang ternyata hanya noda lembap di dinding), Barnaby memilih sebuah kamera Polaroid tua yang bentuknya aneh, lebih mirip kotak makan siang dari logam yang penyok daripada alat fotografi. Namanya terukir samar di sisinya: "Inkwell Instantmatic". Harganya setara dengan tiga bungkus biskuit jahe premium, yang menurut Barnaby adalah tolok ukur nilai yang masuk akal. "Hati-hati dengan anomali tonal dan *cross-hatching* yang berlebihan," Esmeralda berbisik saat Barnaby membayar, kedipan matanya mengirimkan kilatan aneh melintasi ruangan yang remang-remang. Barnaby hanya mengangguk sopan, menganggapnya sebagai bagian dari pesona eksentrik toko tersebut, dan segera melupakannya, pikirannya sudah kembali pada spreadsheet rekonsiliasi bank yang menantinya.
+
+## Sinergi yang Digambar dengan Tinta Hitam
+
+Acara *team-building* itu persis seperti yang dibayangkan Barnaby: neraka kecil yang dipenuhi senyum paksa, permainan membangun kepercayaan yang canggung melibatkan tali dan mata tertutup, serta pidato motivasi dari Brenda yang tingkat antusiasmenya bisa membuat kopi instan terasa hambar. Ditugaskan untuk "menangkap esensi kolaborasi", Barnaby mengarahkan Inkwell Instantmatic ke arah Brenda yang sedang berpose dengan semangat membara di depan papan tulis penuh diagram lingkaran tumpang tindih yang seharusnya melambangkan "sinergi".
+
+*Klik-zzzhhrrr*. Kamera itu mengeluarkan suara seperti mesin faks yang sedang sekarat. Selembar foto keluar perlahan. Barnaby mengipas-ngipasnya dengan gerakan ragu, seperti yang sering ia lihat di film-film lama. Gambar itu mulai muncul. Tapi itu bukan Brenda. Maksudnya, *itu* Brenda, tapi bukan Brenda *yang sebenarnya*. Di foto itu, Brenda digambarkan dalam gaya komik Jepang (manga) yang sangat mencolok. Matanya sebesar piring makan, berkilauan dengan efek *shojo* yang membutakan. Garis-garis kecepatan (speed lines) memancar dari kepalanya, menunjukkan antusiasme yang melampaui batas fisika. Dan yang paling aneh, ada gelembung ucapan di atas kepalanya, tertulis dalam huruf kapital tebal: "GANBATTE, TIM!".
+
+Barnaby menatap foto itu, lalu ke Brenda yang asli, lalu kembali ke foto. Otaknya, yang terbiasa dengan logika angka dan debit-kredit, mencoba memproses data visual yang mustahil ini. Apakah ini efek khusus yang canggih? Lelucon rumit? Atau apakah kurang tidur akhirnya membuatnya melihat dunia melalui filter aplikasi manga murahan?
+
+Penasaran dan sedikit ngeri, dia mencoba lagi. Seekor merpati yang sedang mematuk remah roti di dekat jendela kantor menjadi subjek berikutnya. *Klik-zzzhhrrr*. Foto yang keluar menunjukkan bukan merpati biasa, melainkan burung pemangsa dramatis dengan tatapan tajam, bayangan tebal menutupi separuh wajahnya, dan latar belakang awan badai yang menggelegar, meskipun di luar cuaca cerah dan membosankan. Barnaby mulai curiga bahwa Esmeralda mungkin tidak hanya menjual barang antik, tapi juga artefak dari dimensi lain yang selera humornya sangat spesifik.
+
+## Kepanikan dalam Panel dan Flatmate yang Bingung
+
+Kembali di apartemennya yang rapi tanpa cela, Barnaby melanjutkan eksperimennya. Stapler di mejanya? Menjadi senjata mekanik futuristik di foto. Tanaman potnya yang layu? Digambarkan dengan efek suara visual "shiiiiin..." yang menyedihkan dan latar belakang abu-abu tragis. Kakinya sendiri? Panel aksi dinamis yang menunjukkan tendangan maut yang mampu merobohkan gedung pencakar langit.
+
+Foto-foto aneh ini mulai menumpuk. Kevin, teman serumah Barnaby yang tujuan hidup utamanya adalah menonton acara berkebun dan menjaga agar remah biskuit tidak jatuh ke sofa, menemukan beberapa di antaranya terselip di antara bantal sofa dan menempel di pintu kulkas. "Barn," katanya suatu malam, sambil memegang foto stapler-mech dengan ekspresi bingung. "Aku tidak tahu kau bisa menggambar. Tapi kenapa... kenapa kau menggambar peralatan kantormu seolah-olah mereka akan bertarung dalam turnamen antar galaksi?"
+
+Barnaby mencoba menjelaskan, tetapi kata-kata seperti "kamera Polaroid aneh," "realitas bergaya manga," dan "pemilik toko antik eksentrik" terdengar lebih tidak masuk akal saat diucapkan keras-keras. Kevin hanya menatapnya dengan pandangan curiga, jelas yakin bahwa Barnaby diam-diam sedang mengerjakan novel grafis yang sangat aneh tentang kehidupan mereka.
+
+Merasa putus asa, Barnaby memutuskan untuk mengembalikan kamera itu. Dia bergegas kembali ke lorong sempit itu, tetapi "Khazanah Kelupaan Esmeralda" telah lenyap. Sebagai gantinya, berdiri sebuah toko baru yang fasadnya dicat warna krem ​​paling membosankan yang bisa dibayangkan. Namanya: "Dunia Beige: Spesialis Sampel Cat Netral". Tidak ada tanda-tanda Esmeralda, hanya seorang penjual dengan tatapan kosong yang menawarkan palet warna dengan nama-nama seperti "Oatmeal Pudar", "Abu-abu Kantor", dan "Kepasrahan".
+
+Barnaby, sekarang benar-benar panik, mencoba mencari informasi tentang "Inkwell Instantmatic" secara online. Dia menemukan sebuah forum obskur yang didedikasikan untuk peralatan fotografi yang terlupakan. Di sana, dalam utas yang terkubur dalam, ada beberapa postingan samar tentang kamera tersebut. Rupanya, itu adalah ciptaan seorang seniman manga bernama Hiroshi Tanaka, yang frustrasi dengan kenyataan yang "kurang *doki-doki*". Tanaka, menurut legenda forum, ingin "menyuntikkan drama visual ke dalam keberadaan yang monoton". Dia menghilang tanpa jejak setelah mencoba memotret auditor pajak yang datang ke studionya. Ini tidak menenangkan Barnaby sama sekali.
+
+Pagi berikutnya, dalam keadaan panik ringan karena menjatuhkan roti panggangnya dengan sisi bermentega menghadap ke bawah (pelanggaran keteraturan yang mengerikan), Barnaby secara tidak sengaja memotret dirinya sendiri. *Klik-zzzhhrrr*. Foto itu menunjukkan dirinya dengan garis-garis panik klasik manga, keringat sebesar kelereng mengalir di pelipisnya, dan versi *chibi* (miniatur imut) dirinya berteriak ngeri di sudut panel. Yang lebih mengganggu, Barnaby mendapati dirinya tanpa sadar mulai membuat ekspresi serupa dalam kehidupan nyata setiap kali dia merasa sedikit stres.
+
+## Klimaks Korporat yang Kurang Dramatis
+
+Bencana datang dalam bentuk email dari Brenda. Dia *menyukai* foto-foto "artistik" dari acara *team-building* (terutama fotonya sendiri yang bermata besar) dan sekarang menuntut Barnaby untuk mendokumentasikan pertemuan merger yang sangat penting dengan CEO perusahaan induk, Tuan Grimstone. Tuan Grimstone adalah pria yang ekspresi wajahnya berkisar dari "sedikit kesal" hingga "kehampaan absolut", dan terkenal karena memecat orang hanya karena bersin terlalu keras.
+
+Barnaby membayangkan foto Tuan Grimstone yang dihasilkan oleh Inkwell Instantmatic: kemungkinan besar sosok antagonis *shonen* yang dikelilingi aura gelap, sedang mengisi kekuatan super, dengan gelembung ucapan berisi ancaman pemecatan massal. Ini akan menjadi akhir karirnya, mungkin akhir dari peradaban kantor seperti yang ia kenal.
+
+Hari pertemuan tiba. Barnaby, dengan keringat dingin yang kini terasa sangat *manga*, mencoba menyabotase kamera itu. Dia membukanya, meniup debu ke dalamnya, bahkan diam-diam mencoba meneteskan sedikit kopi. Sementara itu, Kevin, yang kini yakin Barnaby terlibat dalam konspirasi aneh yang melibatkan seni komik dan peralatan kantor, memutuskan untuk "membongkar" semuanya di tengah pertemuan.
+
+Saat Tuan Grimstone sedang menjelaskan grafik penurunan laba dengan monoton yang mematikan, Kevin melompat berdiri, menunjuk ke arah Barnaby, dan berteriak, "Dia! Dia menggambar kita semua! Dia mengubah stapler menjadi robot!" Kekacauan pun terjadi. Brenda mencoba menenangkan Kevin, Tuan Grimstone menatap dengan kekesalan level maksimum, dan Barnaby, dalam kepanikannya, secara tidak sengaja menekan tombol rana, mengarahkan kamera ke seluruh ruangan.
+
+*Klik-zzzhhrrr*. Keheningan menyelimuti ruangan saat foto perlahan keluar. Semua mata tertuju pada kertas kecil itu. Barnaby mengambilnya dengan tangan gemetar. Gambar itu muncul.
+
+Tidak ada penjahat super. Tidak ada mata berkilauan atau garis kecepatan. Foto itu menunjukkan seluruh ruangan – Barnaby, Kevin, Brenda, Tuan Grimstone, dan beberapa manajer tingkat menengah lainnya – digambarkan sebagai karakter latar belakang yang hambar dalam panel manga *slice-of-life* yang digambar dengan agak buruk. Detailnya minimalis, ekspresinya kosong. Di bagian bawah, ada keterangan singkat: "Rapat Selasa: Berlanjut."
+
+Kamera itu, tampaknya, hanya mengeluarkan efek dramatisnya pada individu atau subjek kecil yang mengalami emosi (sekecil apa pun) atau melakukan tindakan. Efeknya menjadi encer dan hilang di tengah kebosanan kolektif dan apati rapat korporat.
+
+Tuan Grimstone menyipitkan mata pada foto itu. "Hmm," gumamnya. "Cukup mewakili suasana yang berlaku. Lanjutkan." Pertemuan dilanjutkan seolah-olah tidak ada yang terjadi. Brenda tampak kecewa karena kurangnya drama artistik. Kevin duduk kembali, lebih bingung dari sebelumnya.
+
+Barnaby menghela napas lega yang paling dalam sepanjang hidupnya. Dia memutuskan untuk menyimpan Inkwell Instantmatic. Mungkin tidak cocok untuk dokumentasi kantor, tapi sesekali memotret tupai di taman yang berubah menjadi ninja hutan legendaris bisa menjadi hiburan tersendiri. Di seberang kota, di toko "Dunia Beige", Esmeralda Piffle terlihat sedang menjelaskan nuansa warna "Krem Keputusasaan" kepada pelanggan dengan antusiasme dan mata berkilauan yang anehnya mengingatkan pada karakter manga.
+
+---
+**Illustration:** "A mild-mannered accountant in a slightly-too-tight suit looking utterly horrified at a Polaroid photo he's holding, which depicts his extremely bland office stapler as a giant, menacing manga-style robot with glowing red eyes and speed lines radiating from it. In the background, his bewildered flatmate peeks around a doorframe, holding a gardening magazine."

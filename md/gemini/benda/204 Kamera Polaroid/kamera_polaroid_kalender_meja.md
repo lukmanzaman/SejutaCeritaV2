@@ -1,0 +1,56 @@
+# Bingkai Waktu yang Goyah
+
+## Departemen Dimana Ambisi Pergi untuk Mati Pelan-Pelan
+
+Perusahaan Produk Serbaguna Global (PPSG) bukanlah tempat yang akan Anda temukan di brosur pariwisata intergalaksi, terutama karena ia tidak terletak di galaksi lain dan produknya, meskipun serbaguna, cenderung berkisar pada hal-hal seperti penjepit kertas dengan desain ergonomis yang dipertanyakan dan dispenser selotip yang mengeluarkan suara 'plop' yang aneh setiap kali digunakan. Di jantung bangunan PPSG yang berwarna krem pucat—warna yang tampaknya dipilih untuk menenangkan jiwa hingga tertidur lelap—terletak Departemen Optimalisasi Sinergi Kertas Klip, sebuah nama yang diciptakan oleh komite yang jelas dibayar per suku kata. Di sinilah Barnaby Bumble menghabiskan sebagian besar jam bangunnya, melakukan tugas-tugas yang tingkat kepentingannya berada di antara "memastikan staples menghadap ke arah yang benar" dan "berpura-pura sibuk saat bos lewat."
+
+Barnaby adalah pria yang menyukai rutinitas seperti seekor kungkang menyukai tidur siang yang panjang. Kejutan baginya adalah sesuatu yang harus dihindari dengan segala cara, seperti diskon besar-besaran pada produk PPSG (yang biasanya berarti produk tersebut akan segera ditarik karena cacat desain fundamental, seperti stapler yang hanya bisa menjepit udara). Suatu Selasa pagi yang biasa-biasa saja, saat sedang mencari penjepit kertas warna ungu (permintaan mendesak dari divisi sebelah yang sedang mengalami krisis identitas warna korporat), Barnaby menemukan sesuatu yang tidak biasa di laci mejanya yang paling bawah, terjepit di antara memo tahun 1998 tentang penggunaan font Comic Sans yang berlebihan dan sebungkus biskuit jahe yang sudah membatu. Itu adalah sebuah kamera Polaroid. Bukan sembarang Polaroid, tapi model tua berwarna krem pucat yang serasi dengan dinding kantor, dengan lensa yang menatapnya seperti mata seekor burung hantu yang bijaksana namun sedikit mengantuk. Kamera itu terasa aneh di tangannya, berat dengan potensi yang tidak diketahui, seperti janji makan siang gratis yang ternyata hanya voucher diskon 10% untuk salad selada.
+
+## Sebuah Klik, Secangkir Kopi, dan Robekan Kecil dalam Kain Ruang-Waktu (Kantor)
+
+Kehidupan di Departemen Optimalisasi Sinergi Kertas Klip jarang sekali menawarkan kegembiraan. Jadi, ketika Barnaby secara tidak sengaja menyenggol cangkir kopinya, menciptakan konstelasi noda coklat di atas laporan produktivitas penjepit kertas yang baru dicetak, itu adalah puncak drama hari itu. Dalam momen impulsif yang sangat tidak seperti Barnaby—mungkin dipicu oleh aroma teh herbal eksperimental Agnes Periwinkle dari meja sebelah, yang hari itu beraroma "lumut basah dan optimisme putus asa"—ia mengambil Polaroid tua itu dan, tanpa berpikir panjang, mengarahkan lensanya ke bencana kopi mini di mejanya. *Klik-wussshhh.* Kamera itu mengeluarkan suara yang memuaskan, seperti robot kecil yang sedang bersendawa sopan, dan memuntahkan selembar foto kosong.
+
+Barnaby meletakkan foto itu di mejanya, tepat di sebelah kalender mejanya yang setia, sebuah produk PPSG bernama "Momentum Abadi - Dijamin Akurat Hingga Akhir Zaman (atau sampai tinta habis, mana yang lebih dulu)". Ia memperhatikan foto itu perlahan-lahan mengembangkan gambar noda kopi dengan detail yang menyakitkan. Lalu, sesuatu yang aneh terjadi. Sesuatu yang *sangat* aneh, bahkan untuk standar PPSG. Di halaman kalender untuk hari Rabu minggu depan, sebuah tulisan tangan rapi yang bukan miliknya tiba-tiba muncul: **"Pukul 10:17 - Insiden Tumpahan Kopi Skala Epik di Meja Barnaby. Evakuasi Opsional."**
+
+Barnaby mengerjap. Dia mengucek matanya. Dia melirik teh Agnes, curiga ada halusinogen ringan yang menyelinap ke udara kantor. Tapi tulisan itu tetap ada, menatapnya dengan kepastian yang mengerikan. Mungkinkah kamera itu... tidak, itu konyol. Pasti hanya kebetulan. Mungkin seseorang iseng. Ya, pasti Agnes. Dia selalu punya ide aneh tentang "menyemangati suasana kantor" yang biasanya melibatkan glitter atau teka-teki silang bertema motivasi.
+
+## Eksperimen Temporal yang Lebih Buruk Daripada Rapat Anggaran
+
+Ketidakpercayaan Barnaby hanya bertahan sampai keesokan harinya. Agnes, dalam upaya menceritakan lelucon tentang penguin yang masuk ke bar (yang intinya hilang di tengah tawa cekikikannya sendiri), tertawa begitu keras hingga kacamata bacanya melorot ke ujung hidung. Terpicu oleh rasa ingin tahu ilmiah (atau mungkin hanya kebosanan), Barnaby diam-diam mengangkat Polaroid itu lagi. *Klik-wussshhh.* Foto Agnes yang tertawa terbahak-bahak muncul perlahan. Dan di kalender "Momentum Abadi", tepat di hari Jumat minggu itu, muncul entri baru: **"Sepanjang Hari - Festival Tawa Wajib. Partisipasi Dinilai. Bawa Pelumas Pita Suara Sendiri."**
+
+Kepanikan mulai menjalari tulang punggung Barnaby seperti sengatan listrik statis dari karpet kantor yang murah. Kamera ini nyata. Kamera ini *melakukan* sesuatu pada waktu. Atau setidaknya, pada persepsi PPSG tentang waktu, yang mungkin sama saja. Pikiran Barnaby berputar. Jika dia bisa *menulis* masa depan... dia bisa menulis hari libur! Dengan tangan gemetar, dia mencari gambar pantai tropis di internet, mengarahkan kamera ke layar monitor, dan menekan tombol. *Klik-wussshhh.* Foto pantai yang sempurna muncul. Dengan penuh harap, Barnaby memeriksa kalendernya. Di sana, di hari Senin berikutnya, tertulis: **"Peringatan Darurat! Evakuasi Pantai Seluruh Dunia Akibat Serangan Ubur-Ubur Mutan Raksasa Hipotetis. Kembali Bekerja Segera."**
+
+Barnaby membanting kamera itu ke meja. Ini bukan berkah. Ini adalah mesin kekacauan portabel. Ini seperti jin dalam botol yang tuli dan memiliki selera humor yang buruk.
+
+## Bos Curiga, Staples Menipis
+
+Perubahan jadwal yang serampangan tidak luput dari perhatian Tuan Theodore Grumblesole, kepala departemen yang mengukur harga diri dan kinerja karyawannya berdasarkan grafik penggunaan staples harian. Belakangan ini, grafik itu menunjukkan penurunan yang mengkhawatirkan. Rapat dibatalkan karena "Serangan Mendadak Burung Dara Agresif di Jendela Ruang Rapat", jam istirahat diperpanjang karena "Kontemplasi Wajib Makna Penjepit Kertas Biru", dan sekarang ada Festival Tawa Wajib yang jelas-jelas mengganggu ritme penjepitan staples yang efisien.
+
+"Bumble!" suara Grumblesole memecah keheningan kantor yang biasanya hanya diisi oleh dengungan komputer dan desahan putus asa. "Grafik staples saya... menurun! Ini belum pernah terjadi sejak insiden 'Selasa Tanpa Selotip' tahun lalu! Apa yang *Anda* lakukan?"
+
+"Saya, Tuan? Tidak ada," jawab Barnaby, berusaha terdengar senormal mungkin sambil menyembunyikan Polaroid di bawah tumpukan memo yang belum dibaca.
+
+"Jangan mengelak, Bumble! Saya melihat keanehan ini. Jadwal kita menjadi... *fleksibel*," Grumblesole mengucapkan kata "fleksibel" seolah itu adalah penyakit menular. "Ingat, Bumble, efisiensi adalah segalanya. Penyimpangan akan menghadapi... konsekuensi penjepitan." Dia mengatakannya sambil mengacungkan stapler kesayangannya, "Si Penjepit Keadilan".
+
+## Ide Cemerlang yang Berakhir dengan Parade Paksa
+
+Barnaby panik. Konsekuensi penjepitan terdengar sangat tidak menyenangkan. Dia harus memperbaiki ini. Dia harus membuat Tuan Grumblesole lebih... santai. Mungkin sedikit lebih menghargai hal-hal selain staples. Sebuah ide gila—ide yang hanya bisa lahir dari keputusasaan dan paparan jangka panjang terhadap PPSG—muncul di benaknya. Dia akan memotret Grumblesole saat dia tersenyum.
+
+Menemukan momen Grumblesole tersenyum sama langkanya dengan menemukan unicorn yang sedang mengisi formulir pajak. Tapi Barnaby berhasil. Saat Grumblesole sedang mengagumi grafik staples yang tiba-tiba melonjak (karena Agnes secara keliru mengira itu adalah target harian dan mulai menjepit semua kertas kosong yang bisa ditemukannya), seulas senyum tipis tersungging di bibirnya. *Klik-wussshhh.* Barnaby berhasil menangkap momen itu.
+
+Dengan jantung berdebar, dia memeriksa kalender. Hari berikutnya sekarang ditandai dengan tinta tebal: **"PERINGATAN: Hari Apresiasi Staples Internasional! Parade Paksa Keliling Gedung Dimulai Pukul 14:00. Kostum Bertema Alat Tulis Dianjurkan (Staples Diutamakan)."**
+
+Keesokan harinya adalah kekacauan murni. Kantor berubah menjadi lautan manusia berkostum staples (beberapa sangat kreatif, yang lain hanya menempelkan kotak staples di kepala mereka). Agnes, dengan antusiasme yang menakutkan, memimpin parade sambil menyanyikan lagu yang baru diciptakannya, "Ode untuk Staples Perak yang Berkilau". Tuan Grumblesole, anehnya, terlihat sangat bahagia, memimpin parade dari atas kursi kantor yang dihiasi seperti stapler raksasa, melambai-lambaikan "Si Penjepit Keadilan" seperti tongkat kerajaan. Produktivitas anjlok ke level negatif.
+
+## Solusi Putus Asa untuk Masalah Fotografi Temporal
+
+Di tengah hiruk-pikuk parade staples, Barnaby mencapai batasnya. Dia tidak tahan lagi dengan masa depan yang ditulis oleh Polaroid gila ini. Hanya ada satu hal yang tersisa untuk dicoba. Dengan tekad bulat seorang pria yang sudah tidak peduli lagi jika dia dipecat atau diubah menjadi penjepit kertas manusia, Barnaby mengangkat kamera itu dan mengarahkannya pada dirinya sendiri. *Klik-wussshhh.*
+
+Kamera itu mengeluarkan suara mendesis yang keras, seperti kucing yang tersiram air dingin, lalu mengeluarkan kepulan asap kecil berbau ozon dan plastik terbakar. Lampu kecilnya berkedip beberapa kali, lalu padam selamanya. Foto yang keluar benar-benar kosong, dan kali ini, tetap kosong.
+
+Barnaby memeriksa kalender "Momentum Abadi". Entri tentang parade staples telah lenyap. Begitu juga entri tentang evakuasi pantai dan festival tawa. Semuanya kembali normal—atau setidaknya, kembali ke tingkat absurditas PPSG yang biasa, yang sekarang terasa sangat menenangkan. Parade staples perlahan-lahan bubar, meninggalkan jejak glitter dan kebingungan. Tuan Grumblesole kembali ke mejanya, menatap grafik staplesnya dengan kerutan dalam di dahi, seolah mencoba mengingat mimpi aneh.
+
+Barnaby Bumble kembali ke rutinitasnya, memastikan staples menghadap ke arah yang benar dan berpura-pura sibuk. Dia sedikit lebih gugup dari sebelumnya, dan sekarang memiliki ketakutan irasional terhadap fotografi instan dan kalender meja. Tapi setidaknya, masa depannya kembali menjadi miliknya sendiri—membosankan, dapat diprediksi, dan bebas dari parade alat tulis paksa. Mungkin, pikirnya, ketidakpastian yang membosankan jauh lebih baik daripada kepastian yang benar-benar kacau.
+
+---
+**Illustration:** "A chaotic office scene in the style of a quirky, slightly surreal cartoon. A forced parade is happening, led by a man (Grumblesole) beaming atop an office chair decorated like a giant stapler. Employees in makeshift stapler costumes march awkwardly behind him, holding banners that say 'Staples Rule!' and 'Efficiency Through Adhesion!'. One woman (Agnes) enthusiastically conducts an imaginary choir. The main character (Barnaby) watches in horror from his desk, clutching a smoking, broken vintage Polaroid camera. The overall mood is hilariously absurd and bureaucratic."

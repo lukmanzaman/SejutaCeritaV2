@@ -1,0 +1,54 @@
+# Ensiklopedi Kenangan dan Kudapan Klandestin
+
+## Bab Satu: Dimana Semuanya Dimulai (Seperti Biasanya, Dengan Kebingungan)
+
+SMA Harapan Bangsa Sentosa Sejahtera (disingkat HBS3, karena efisiensi adalah segalanya, terutama dalam menyingkat nama sekolah yang terlalu optimis) memiliki satu tradisi yang lebih sakral daripada upacara bendera di hari Senin yang terik: Buku Tahunan. Bukan sembarang buku tahunan berisi foto senyum kaku dan kutipan inspiratif hasil jiplakan Google. Oh, tidak. Buku Tahunan HBS3 adalah sebuah mahakarya surealis yang didanai secara misterius, dirancang dengan ambisi sekelas peluncuran roket, dan dieksekusi dengan tingkat kekacauan yang biasanya hanya ditemukan di dapur restoran saat jam makan siang paling sibuk.
+
+Tahun ini, komando tertinggi proyek maha penting ini jatuh ke tangan Siti Hologram, seorang siswi kelas 12 yang organisasinya begitu sempurna hingga banyak yang curiga dia sebenarnya adalah proyeksi AI yang dikirim dari masa depan untuk mengoptimalkan efisiensi administrasi sekolah menengah. Di bawah pengawasannya yang dingin dan tatapan matanya yang setajam laser pemotong baja, kepanitiaan Buku Tahunan—yang anggotanya dipilih berdasarkan kriteria yang sama sekali tidak jelas, mungkin melibatkan lemparan dadu atau tes Rorschach—mulai bergerak. Saya, Bambang, entah bagaimana terseret ke dalam pusaran ini, mungkin karena saya kebetulan lewat di depan ruang rapat saat mereka kekurangan orang untuk bagian "dokumentasi tekstual dan analisis filosofis minor".
+
+Tema tahun ini, yang diumumkan Siti Hologram dengan presentasi PowerPoint sepanjang 48 slide yang menampilkan banyak diagram Venn dan kutipan filsuf yang diragukan keasliannya, adalah "Metafora Eksistensi dalam Lanskap Urban Pascaindustri". Yang dalam praktiknya berarti kami harus berfoto dengan ekspresi termenung di depan tempat sampah daur ulang, berpose canggung di halte bus kosong saat fajar, dan mencoba terlihat mendalam sambil memegang gorengan di kantin. Pak Bejo, guru seni rupa yang merangkap pembina dengan tingkat antusiasme setara orang menunggu giliran di kantor pajak, hanya bisa menghela napas panjang dan bergumam tentang "interpretasi artistik" dan "anggaran yang lagi-lagi dipotong".
+
+## Bab Dua: Munculnya Anomali Kuliner
+
+Sesi foto pertama berjalan... unik. Kelompok pertama diminta berpose "mengekspresikan kerapuhan jiwa urban" di bawah jembatan penyeberangan yang grafiti-nya lebih mirip coretan balita hiperaktif daripada seni jalanan. Di tengah kekikukan massal dan arahan gaya dari Siti Hologram yang semakin abstrak ("Rasakan kehampaan beton! Jadilah satu dengan polusi suara!"), muncul elemen tak terduga: jajanan pasar.
+
+Bukan jajanan pasar biasa yang bisa Anda temukan di gerobak dorong depan kompleks perumahan. Ini adalah kreasi dari dimensi lain. Ada Onde-onde berwarna biru neon yang isiannya terasa seperti campuran kelapa parut dan permen karet rasa mint. Ada Lemper yang bentuknya seperti piramida mini, dibungkus daun pisang berwarna ungu, dan isinya... yah, tidak ada yang bisa benar-benar menggambarkannya. Beberapa bilang rasanya seperti ayam kari, yang lain bersumpah itu rasa stroberi dengan sedikit hint terasi. Lalu ada Klepon Hijau Zamrud yang meletus di mulut tidak dengan gula merah cair, melainkan dengan semacam jeli bersoda rasa jeruk nipis.
+
+Sumber kekacauan kuliner ini adalah seorang ibu-ibu misterius yang muncul entah dari mana, mendorong gerobak kayu reyot yang tampak lebih tua dari bangunan sekolah itu sendiri. Beliau, yang kemudian kami kenal (atau lebih tepatnya, kami beri nama) sebagai Bu Lastri Spektral karena kemampuannya muncul dan menghilang tanpa suara, hanya tersenyum penuh teka-teki ketika ditanya resep atau asal-usul dagangannya. "Rahasia dapur, Nak," jawabnya dengan suara serak, sebelum kembali fokus menata dagangannya yang melawan hukum fisika dan selera.
+
+Awalnya, kami menganggapnya sebagai bagian dari "pengalaman imersif" yang dirancang Siti Hologram. Mungkin jajanan aneh ini adalah metafora untuk "ketidakpastian rasa dalam kehidupan modern" atau semacamnya. Tapi kemudian, efek samping mulai muncul.
+
+## Bab Tiga: Efek Samping yang Tidak Tercantum dalam Komposisi
+
+Dimulai dari hal-hal kecil. Budi, yang melahap tiga Onde-onde Biru Neon, tiba-tiba mulai berbicara dengan aksen Skotlandia yang kental, padahal nilai bahasa Inggrisnya nyaris tak menyentuh KKM. Rina, setelah mengunyah Lemper Piramida Ungu, bersikeras bahwa semua kucing di sekitar sekolah bisa memahami keluh kesahnya tentang tugas matematika. Dan saya sendiri, setelah tergoda mencoba Klepon Hijau Zamrud, mendapati diri saya memiliki keinginan tak tertahankan untuk menyusun ulang semua buku di perpustakaan berdasarkan warna sampulnya, bukan alfabetis.
+
+Kekacauan minor ini meningkat selama sesi foto berikutnya (tema: "Refleksi Diri di Genangan Air Hujan Setelah Badai Kapitalisme"). Kali ini, Bu Lastri Spektral hadir dengan Dadar Gulung Pelangi yang isinya seperti pasta gigi rasa buah, dan Kue Cucur Berkilauan yang meninggalkan serbuk glitter di lidah. Hasilnya? Kelompok paduan suara sekolah tiba-tiba hanya bisa menyanyikan lagu iklan deterjen tahun 80-an, tim basket mulai melakukan gerakan balet saat mencoba dribble, dan ketua OSIS memberikan pidato berapi-api tentang pentingnya hak-hak sipil bagi tupai.
+
+Siti Hologram, anehnya, tampak tidak terpengaruh. Dia hanya mencatat semua insiden ini di tabletnya dengan ekspresi datar, sesekali bergumam, "Data menarik untuk analisis perilaku kolektif." Pak Bejo? Dia sudah sampai pada tahap di mana dia hanya duduk di kursi lipatnya, meminum kopi instan dari termos, dan menatap kosong ke cakrawala, mungkin merenungkan pilihan karirnya.
+
+Saya mulai curiga. Ini bukan sekadar eksentrisitas artistik atau kebetulan kuliner. Ada sesuatu yang lebih besar di balik ini. Apakah Bu Lastri Spektral agen rahasia dari sekolah saingan yang mencoba menyabotase buku tahunan kita dengan jajanan psikedelik? Apakah Siti Hologram diam-diam melakukan eksperimen sosial berskala besar? Atau apakah ini semua hanyalah akibat dari kebocoran gas halus dari laboratorium kimia yang sudah lama tidak direnovasi?
+
+## Bab Empat: Investigasi Setengah Hati dan Penemuan yang Lebih Aneh
+
+Berbekal rasa penasaran dan sedikit paranoia (efek sisa Klepon Zamrud, mungkin?), saya mencoba melakukan investigasi. Wawancara dengan Bu Lastri Spektral berakhir sia-sia; dia hanya memberiku sepotong Kue Lapis Tujuh Dimensi yang membuatku merasa bisa melihat spektrum warna ultraviolet selama sepuluh menit. Mencari informasi tentangnya di kantor tata usaha juga tidak membuahkan hasil. Seolah-olah dia tidak pernah terdaftar sebagai vendor atau bahkan sebagai entitas yang hidup.
+
+Lalu saya teringat sesuatu yang Pak Bejo gumamkan tempo hari tentang "Klub Sains Gila" yang pernah aktif di sekolah beberapa tahun lalu sebelum dibubarkan karena insiden yang melibatkan hamster, generator Van de Graaff, dan saus tomat dalam jumlah besar. Saya menyelinap ke gudang arsip (tempat yang lebih mirip portal menuju dimensi debu) dan setelah berjam-jam bersin dan melawan laba-laba seukuran kepalan tangan, saya menemukannya: sebuah binder lusuh berlabel "Proyek Fortifikasi Kuliner & Modifikasi Perilaku Minor".
+
+Isinya adalah campuran catatan tangan yang kacau, diagram kimia yang meragukan, dan resep-resep yang tampak seperti mantra penyihir. Ternyata, Klub Sains Gila itu, dalam upaya ambisius (dan bodoh) mereka untuk "meningkatkan potensi kognitif dan kebahagiaan siswa melalui nutrisi inovatif", telah mencoba menggabungkan prinsip-prinsip kimia organik dengan resep jajanan pasar tradisional. Onde-onde Biru Neon seharusnya meningkatkan memori jangka pendek (efek samping: aksen acak). Lemper Piramida Ungu dirancang untuk meningkatkan empati (efek samping: komunikasi antarspesies yang tidak terverifikasi). Klepon Hijau Zamrud bertujuan mempertajam fokus (efek samping: kecenderungan obsesif-kompulsif sementara).
+
+Dan Bu Lastri Spektral? Catatan terakhir di binder itu menyebutkan tentang "Ibu L, ahli waris resep keluarga turun-temurun, setuju menjadi subjek uji coba sekaligus distributor lapangan". Rupanya, klub itu dibubarkan, tapi Bu Lastri, dengan semangat kewirausahaan yang tak kenal lelah (atau mungkin karena tidak ada yang memberitahunya proyek itu sudah berhenti), terus melanjutkan "distribusi lapangan" jajanan eksperimental itu setiap kali ada keramaian di sekolah.
+
+## Bab Lima: Resolusi yang Sama Sekali Tidak Memuaskan
+
+Saya membawa temuan ini ke Siti Hologram. Dia melihat binder itu, mendengarkan penjelasan saya, lalu menatap saya dengan ekspresi yang sama datarnya seperti saat dia menjelaskan diagram Venn tentang "keterkaitan antara seni fotografi dan teori chaos".
+
+"Data yang menarik, Bambang," katanya. "Ini menjelaskan banyak anomali perilaku yang saya observasi. Akan saya masukkan dalam lampiran analisis buku tahunan. Terima kasih atas inisiatifmu."
+
+Dan hanya itu. Tidak ada kepanikan. Tidak ada perintah untuk menghentikan Bu Lastri. Tidak ada permintaan maaf kepada siswa yang tiba-tiba mengembangkan fobia terhadap warna biru neon. Rupanya, bagi Siti Hologram, kekacauan yang disebabkan oleh jajanan pasar psikoaktif ini hanyalah data tambahan untuk proyeknya.
+
+Buku Tahunan HBS3 tahun itu akhirnya terbit. Foto-fotonya lebih aneh dari biasanya. Ada siswa yang menatap kosong ke lensa dengan mata berbinar glitter, ada yang berpose seperti flamingo di tengah lapangan upacara, ada foto kelompok di mana semua orang (kecuali Siti Hologram) terlihat seperti baru saja melihat hantu sambil mencoba mengingat lirik lagu anak-anak. Di bagian akhir, ada lampiran setebal 20 halaman berisi grafik dan analisis statistik tentang "Fluktuasi Perilaku Minor Selama Periode Dokumentasi Visual", tanpa menyebutkan penyebabnya sama sekali.
+
+Bu Lastri Spektral masih sesekali muncul di acara sekolah, gerobaknya penuh dengan kudapan berwarna mustahil. Siswa-siswa HBS3, tampaknya sudah kebal atau pasrah, kadang masih mencobanya, lebih karena rasa penasaran morbid daripada keinginan untuk makan. Hidup di HBS3 kembali normal—atau senormal mungkin di tempat di mana buku tahunan dianggap sebagai proyek seni konseptual dan jajanan pasar bisa mengubah aksen bicaramu. Setidaknya, kenangan tahun itu jadi tidak membosankan.
+
+---
+**Illustration:** "A chaotic high school yearbook photoshoot session set against a drab concrete wall, students in awkward philosophical poses are subtly exhibiting strange side effects (one student whispering to a stray cat, another trying to align pebbles by color), while in the background, a mysterious old lady with a mischievous grin sells brightly colored, almost glowing, traditional Indonesian snacks from a rickety wooden cart. The overall mood is humorously absurd and slightly unsettling."

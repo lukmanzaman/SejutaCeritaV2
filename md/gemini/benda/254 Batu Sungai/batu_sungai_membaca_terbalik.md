@@ -1,0 +1,86 @@
+# Kronik Sungai Kebalik dan Aksara Terbalik
+
+Di sebuah desa yang terselip di antara lembah kapur dan sawah yang panennya selalu sedikit lebih ungu dari seharusnya, bernama Kampung Batu Mundur, hiduplah seorang pria bernama Pak Bejo. Pak Bejo adalah pensiunan tukang becak yang kini menghabiskan hari-harinya dengan memelihara jangkrik aduan dan merenungkan mengapa awan terkadang berbentuk seperti perabotan rumah tangga. Kampung ini dialiri oleh Sungai Kebalik, sebuah sungai yang alirannya tenang namun memiliki reputasi aneh: ikan-ikannya kadang terlihat berenang mundur, dan konon, jika Anda mencuci muka terlalu lama di airnya, pikiran Anda akan mulai berjalan dari kesimpulan ke premis.
+
+## Penemuan Ganjil di Tepi Sungai
+
+Suatu sore yang cerah namun berangin—anginnya membawa aroma samar pala dan kebingungan—Pak Bejo sedang mencuci kakinya di tepi Sungai Kebalik. Bukan karena kakinya kotor, melainkan karena Bu Siti, istrinya, bersikeras bahwa rendaman kaki di air sungai itu baik untuk mencegah penyakit ‘masuk akal’. Sambil bersenandung lagu dangdut lawas yang liriknya ia modifikasi menjadi tentang konspirasi cicak di dinding, tangannya secara tak sengaja menggenggam sebuah batu. Batu itu tidak seperti batu sungai biasa. Bentuknya lonjong sempurna, permukaannya halus luar biasa seolah telah diamplas oleh ribuan generasi kecebong yang ambisius, dan warnanya abu-abu kebiruan dengan bintik-bintik hitam yang jika dilihat sekilas tampak seperti koma terbalik.
+
+Iseng, Pak Bejo mengambil sebatang ranting kering dan menggoreskan sesuatu di permukaan batu halus itu. Ia menulis namanya: "BEJO". Tak ada yang istimewa. Ia mengangkat bahu, memasukkan batu—yang kelak akan dikenal sebagai Batu Gelo—ke dalam saku celana komprangnya, lalu pulang untuk menghadapi hidangan makan siang yang sudah disiapkan Bu Siti.
+
+Sore harinya, saat sedang membersihkan becak tuanya yang kini lebih berfungsi sebagai rak jemuran alternatif, Batu Gelo terjatuh dari sakunya. Batu itu mendarat di genangan air kecil sisa hujan semalam. Pak Bejo membungkuk untuk mengambilnya, dan saat itulah ia melihat pantulan goresan di permukaan air. Anehnya, tulisan "BEJO" di batu itu, ketika terpantul, tidak terbaca "OJEB". Melainkan, tampak seperti tulisan lain sama sekali. Penasaran, ia mengambil batu itu dan memutarnya, mencoba melihatnya dari berbagai sudut. Nihil.
+
+Namun, ketika ia tanpa sengaja melihat batu itu melalui cermin kecil yang tergantung di stang becaknya, ia terkesiap. Goresan "BEJO" itu, jika dibaca dari kanan ke kiri, tampak membentuk serangkaian karakter aneh yang tidak ia kenali. Tapi bukan itu yang membuatnya terkejut. Di bawah goresan namanya, muncul tulisan lain yang tidak ia buat, yang hanya terlihat jika dilihat terbalik atau melalui pantulan. Tulisan itu berbunyi: "iirad ayas halada malad nagned naki tupukes malad". Dibaca dari kanan ke kiri, kalimat itu menjadi: "dalam sekuput ikan dengam dalam adalah saya dari ini". Kalimat yang membingungkan. Pak Bejo mengernyit. Lalu ia teringat makan siangnya tadi: Ikan Gabus masak Kecap Pedas Dalam Sekuput Daun Pisang. Ini bukan prediksi, ini deskripsi makan siang yang sudah lewat!
+
+"Aneh," gumam Pak Bejo. "Batu ini terlambat memberi tahu."
+
+## Eksperimen Aksara Mundur
+
+Kejadian itu menggelitik rasa ingin tahu Pak Bejo yang biasanya hanya terpicu oleh harga cabai atau jadwal pertandingan sepak bola divisi tiga. Keesokan harinya, ia kembali ke Sungai Kebalik, kali ini dengan misi: mencari batu serupa. Setelah berjam-jam merendam kaki (atas anjuran Bu Siti yang kini yakin suaminya mulai ‘kurang masuk akal’) dan memilah-milah kerikil, ia menemukan beberapa batu lain dengan tekstur serupa Batu Gelo, meskipun tidak sehalus itu.
+
+Ia membawa pulang batu-batu itu. Di teras rumah, ditemani secangkir kopi yang gulanya ia yakini bermigrasi secara misterius ke dasar cangkir, ia mulai bereksperimen. Ia mencoba menulis berbagai kata di batu-batu itu: "KOPI", "SITI", "HUJAN". Lalu ia melihatnya melalui cermin rias Bu Siti yang retak di sudut kiri bawah (retakan yang menurut Bu Siti disebabkan oleh tatapan sinis tetangga).
+
+Hasilnya mencengangkan sekaligus antiklimaks. Batu pertama, yang ia tulis "KOPI", ketika dilihat terbalik memunculkan tulisan: "agas urib alem kilab". Dibaca mundur: "balik melayu biru saga". Tidak ada hubungannya dengan kopi. Batu kedua, "SITI", menunjukkan: "apat aynategreb apais". Dibaca mundur: "siapa bertanya apa". Filosofis, tapi tidak membantu. Batu ketiga, "HUJAN", malah menampilkan: "isaret ileb apul nagnaJ". Dibaca mundur: "Jangan lupa beli terasi".
+
+Pak Bejo terdiam. Ia menatap tumpukan batu di hadapannya, lalu ke arah dapur di mana Bu Siti sedang mengomel tentang harga terasi yang naik lagi. "Baiklah," katanya pada diri sendiri. "Setidaknya satu batu ini praktis."
+
+Ia mulai mengumpulkan lebih banyak batu. Beberapa tidak menunjukkan apa-apa. Beberapa menampilkan pesan-pesan trivial seperti batu pengingat terasi. Beberapa lagi menampilkan kalimat-kalimat puitis absurd: "rembulan menari tango dengan sendal jepit", atau "kesunyian berbau seperti kaus kaki basah". Dan ada satu batu kecil berwarna ungu pucat yang secara konsisten menampilkan satu kata jika dilihat terbalik: " Mungkin ". Hanya itu. Mungkin.
+
+Bu Siti awalnya skeptis. "Batu ya batu, Pak," katanya sambil mengulek sambal dengan energi yang bisa menggerakkan generator kecil. "Mau dibolak-balik kayak telur dadar juga isinya tetap batu. Paling banter lumutan."
+
+Namun, skeptisismenya mulai goyah ketika Pak Bejo menggunakan batu "Jangan lupa beli terasi" untuk mengingatkannya (secara terbalik) tiga kali berturut-turut, menyelamatkannya dari kehabisan bumbu krusial tersebut. Lalu, suatu hari, Pak Bejo menunjukkan batu yang menampilkan pesan terbalik: "ayam tetangga akan menyeberang jalan tanpa alasan jelas pukul tiga sore". Tepat pukul tiga sore, ayam Jago milik Pak RT sebelah memang terlihat mondar-mandir di tengah jalan dengan ekspresi bingung, seolah baru saja melupakan tujuan hidupnya. Sejak saat itu, Bu Siti mulai menganggap batu-batu itu... menarik. Meskipun ia tetap bersikeras bahwa ini semua pasti ada hubungannya dengan kualitas air Sungai Kebalik yang semakin hari semakin menyerupai teh basi.
+
+## Kedatangan Sang Akademisi Eksentrik
+
+Kabar tentang batu-batu aneh Pak Bejo menyebar di Kampung Batu Mundur. Bukan melalui gosip biasa, melainkan melalui serangkaian kesalahpahaman dan pesan yang tak sengaja terbaca terbalik. Seseorang melihat catatan belanja Pak Bejo di atas batu, membacanya terbalik, dan menyimpulkan bahwa akan ada serangan ubur-ubur darat. Yang lain menemukan batu dengan tulisan puitis absurd dan menganggapnya sebagai kode rahasia untuk resep kolak pisang legendaris. Desa itu menjadi sedikit lebih kacau dari biasanya, yang mana sudah cukup kacau mengingat tradisi tahunan lomba lari membawa tampah berisi belut licin.
+
+Di tengah kekacauan linguistik ini, datanglah Profesor Agam Stotle. Profesor Stotle adalah seorang ahli Linguistik Komparatif Antah Berantah dari Universitas Entah Dimana. Ia memiliki janggut yang dipilin rapi, kacamata setebal dasar botol kecap, dan kebiasaan berbicara dalam kalimat majemuk bertingkat yang seringkali kehilangan subjek di tengah jalan. Ia mendengar desas-desus tentang "anomali sintaksis petrografis" di Kampung Batu Mundur dan datang dengan semangat seorang pemburu harta karun yang kehilangan petanya tapi tetap optimis.
+
+"Fenomena ini," Profesor Stotle menjelaskan kepada Pak Bejo dan Bu Siti di teras rumah mereka, sambil menyeruput teh tawar yang disuguhkan (karena Bu Siti curiga sang profesor mungkin alergi terhadap konsep gula), "berpotensi merevolusi pemahaman kita tentang—jika saya boleh meminjam istilah dari cabang filsafat bahasa yang belum ditemukan—struktur pra-semantik dari kesadaran kolektif yang termanifestasi dalam medium litik! Atau, dalam bahasa awam," ia menambahkan setelah melihat ekspresi kosong Pak Bejo, "batu-batu ini mungkin... bicara. Mundur."
+
+Pak Bejo hanya mengangguk pelan. "Kadang ngomongin terasi, Prof," sahutnya.
+
+Profesor Stotle mengabaikan komentar itu. Ia mengeluarkan buku catatan tebal dan mulai menginterogasi Pak Bejo tentang temuannya. "Deskripsikan properti fisik Batu Gelo ini! Tingkat kehalusannya dalam skala Mohs terbalik? Indeks refraksi pantulannya terhadap cahaya bulan purnama saat Jupiter berada dalam konjungsi oposisi dengan Saturnus?"
+
+Pak Bejo hanya bisa menjawab, "Halus, Prof. Licin kayak belut dikasih oli."
+
+Tidak puas, Profesor Stotle memutuskan untuk melakukan studi lapangan langsung. Ia meminta izin untuk "meminjam" beberapa batu Pak Bejo untuk dianalisis di "laboratorium lapangan"-nya, yang ternyata adalah sebuah tenda kecil berwarna oranye terang yang ia dirikan di tepi Sungai Kebalik, lengkap dengan mikroskop mainan dan perangkat yang tampak seperti pemanggang roti yang dimodifikasi.
+
+## Kekacauan Terbalik dan Katalogisasi Absurd
+
+Kehadiran Profesor Stotle menambah lapisan keanehan baru di Kampung Batu Mundur. Ia mulai mencoba mengkatalogkan batu-batu berdasarkan pesan terbaliknya. Ini terbukti sulit karena beberapa alasan: pertama, tidak semua batu "berbicara"; kedua, pesan yang muncul seringkali berubah tergantung pada siapa yang melihatnya atau mungkin fase bulan (Profesor Stotle bersikeras pada poin terakhir ini); ketiga, dan yang paling merepotkan, Profesor Stotle memutuskan bahwa sistem katalogisasi yang paling logis adalah sistem yang juga berjalan mundur.
+
+Ia menciptakan formulir-formulir rumit yang harus diisi dari kanan ke kiri, dari bawah ke atas. Nomor urutnya menggunakan abjad Yunani terbalik. Kategori batu ditentukan oleh tingkat keabsurdan pesannya, diukur dalam satuan "Stotle" (yang definisinya hanya ia sendiri yang tahu, dan itu pun kadang ia lupa). Penduduk desa yang mencoba membantu (lebih karena penasaran daripada altruisme) menyerah setelah mencoba mengisi bagian "Asal-Usul Batu (Jika Diketahui, Tulis Terbalik)" dan berakhir dengan sakit kepala ringan dan keinginan kuat untuk makan rujak cingur.
+
+Sementara itu, interpretasi pesan batu semakin liar. Batu yang sama bisa dibaca berbeda oleh dua orang. Misalnya, Batu Gelo, ketika dilihat oleh Pak Bejo, masih menampilkan pesan-pesan praktis atau observasi cuaca ("awan sore ini berbentuk seperti karedok"). Namun, ketika Profesor Stotle melihatnya melalui kacamata tebalnya, ia mengklaim melihat risalah filosofis tentang sifat waktu yang berjalan mundur di alam semesta paralel yang terbuat dari jeli stroberi.
+
+Seorang pemuda bernama Udin menemukan batu yang pesan terbaliknya ia tafsirkan sebagai "nasibmu adalah menjadi pelukis kerbau". Dengan semangat membara, Udin menghabiskan tabungannya untuk membeli cat biru dan mulai melukis kerbau milik ayahnya. Hasilnya adalah seekor kerbau berwarna biru langit dengan motif awan putih, yang membuat kerbau-kerbau lain di desa menatapnya dengan curiga dan sedikit iri.
+
+Bu Siti, meskipun masih menjaga jarak skeptis, mulai menemukan manfaat praktisnya. Ia menemukan batu kecil pipih yang jika dilihat terbalik secara konsisten menampilkan daftar harga sembako di pasar desa sebelah untuk keesokan harinya. Ini memberinya keuntungan strategis dalam tawar-menawar dengan para tengkulak. "Lihat, Pak," katanya pada Pak Bejo, "Batu ini lebih berguna daripada semua teori Profesor sok tahu itu."
+
+## Festival Batu Mundur dan Klimaks Kebalik
+
+Menjelang perayaan panen tahunan (yang tahun ini, berkat pengaruh Profesor Stotle, dinamai ulang menjadi "Festival Apresiasi Litik dan Sintaksis Terbalik"), suasana di Kampung Batu Mundur mencapai puncak keanehannya. Panitia festival memutuskan untuk memasukkan acara baru: Pembacaan Ramalan Batu Kolektif. Warga diundang membawa batu-batu "berbicara" mereka ke alun-alun desa.
+
+Profesor Stotle, tentu saja, didapuk sebagai Master of Ceremony sekaligus Kepala Juri Interpretasi. Ia berdiri di panggung darurat yang terbuat dari tumpukan karung gabah, memegang mikrofon yang kadang ia gunakan terbalik.
+
+Acara dimulai. Warga maju satu per satu, membawa batu mereka. Pembacaan pertama dilakukan oleh Mak Erot penjual jamu. Batunya, ketika dipegang oleh Profesor Stotle dan dilihat melalui lup khusus (yang lensanya tampak sedikit cekung), menampilkan pesan terbalik: "udan samé". Dibaca mundur: "emas nadu". Profesor Stotle, setelah berkonsultasi dengan buku catatannya yang halamannya juga terbalik, mengumumkan dengan nada serius, "Sebuah pertanda kemakmuran! Akan turun hujan emas!" Warga bersorak. (Keesokan harinya, satu-satunya "hujan emas" yang terjadi adalah ketika Pak Karto di ujung desa secara tidak sengaja menjatuhkan sekarung bubuk kunyit dari jendela lantai duanya).
+
+Pembacaan berikutnya dari Udin si pelukis kerbau. Batunya menampilkan: "rebek unem". Dibaca mundur: "menu keber". Profesor Stotle mengernyit. "Ini agak ambigu," gumamnya. "Bisa berarti keberuntungan dalam menu makanan, atau menu yang membawa keber... Aduh, bahasa purba ini sungguh kompleks." Akhirnya ia menafsirkannya sebagai pertanda akan datangnya hidangan lezat tak terduga. (Malam itu, Udin hanya makan nasi dengan garam karena lupa membeli lauk).
+
+Pak Bejo didorong maju oleh Bu Siti. Dengan enggan, ia menyerahkan Batu Gelo. Profesor Stotle mengangkatnya tinggi-tinggi. Cahaya lampu petromaks memantul di permukaannya. "Ah, artefak utama!" seru Profesor. Ia memicingkan mata. "Saya melihat... saya melihat... 'kilab ugnis kilab irah'!" Dibaca mundur: "hari balik singu balik". Profesor tampak bingung sejenak. "Hari akan kembali? Singa akan kembali? Atau mungkin... Sungai Kebalik akan benar-benar... kebalik?"
+
+Tepat saat Profesor mengucapkan kata terakhir, terdengar suara gemuruh aneh dari arah sungai. Semua orang menoleh. Dengan gerakan lambat yang melawan logika hidrodinamika, air Sungai Kebalik mulai terlihat mengalir... mundur. Dari hilir ke hulu. Ikan-ikan tampak panik, mencoba berenang maju melawan arus yang terbalik, menciptakan pemandangan balet air yang kacau. Beberapa sampah daun dan ranting yang tadi hanyut ke hilir kini kembali bergerak ke hulu seolah ditarik oleh kekuatan tak terlihat.
+
+Fenomena itu hanya berlangsung sekitar lima menit. Setelah itu, dengan suara 'slurp' lembut, aliran sungai kembali normal. Warga terdiam, terpana. Profesor Stotle menjatuhkan buku catatannya. Pak Bejo hanya bisa menatap Batu Gelo di tangan Profesor, lalu ke arah sungai, lalu kembali ke batu.
+
+## Epilog: Normalitas yang Sedikit Miring
+
+Setelah Festival Batu Mundur yang legendaris itu, kehidupan di Kampung Batu Mundur perlahan kembali normal. Atau setidaknya, ke versi normalitas yang sedikit miring. Profesor Agam Stotle, setelah gagal menjelaskan fenomena aliran sungai terbalik dengan teori linguistiknya (ia sempat menduga itu adalah "manifestasi fisik dari klausa subordinat temporal yang diinversi"), akhirnya mengemasi tenda oranye dan mikroskop mainannya, lalu pergi untuk mencari anomali gramatikal di tempat lain. Ia meninggalkan setumpuk formulir katalogisasi terbalik yang kini digunakan warga sebagai pembungkus kacang rebus. Belakangan terdengar kabar ia menerbitkan sebuah makalah berjudul "Refleksi Preliminer Mengenai Potensi Struktur Kalimat Sungsang dalam Artefak Petrografis di Wilayah Peri-Akuatik: Sebuah Studi Kasus Kebingungan", yang hanya dibaca oleh editor jurnal dan ibunya (yang membacanya dari halaman terakhir ke halaman pertama karena kebiasaan).
+
+Pak Bejo menyimpan Batu Gelo di laci meja di samping tempat tidurnya. Ia jarang menggunakannya untuk meramal masa depan atau memahami kosmos. Sesekali, jika ia benar-benar ragu apakah harus minum kopi atau teh di pagi hari, ia akan mengintip Batu Gelo lewat cermin. Biasanya batu itu akan menjawab (secara terbalik, tentu saja) sesuatu seperti: "terserah" atau "mengapa tidak keduanya?". Ia menemukan jawaban itu cukup memuaskan.
+
+Bu Siti tetap menjalankan warungnya, sesekali menggunakan batu harga sembakonya untuk mendapatkan diskon terasi. Ayam Jago Pak RT masih suka menyeberang jalan tanpa alasan, membuktikan bahwa beberapa misteri memang tidak memerlukan penjelasan batu terbalik. Udin si pelukis kerbau akhirnya menyerah pada karir seninya setelah kerbau birunya luntur saat musim hujan, meninggalkan bercak-bercak biru pudar yang artistik namun tidak praktis. Sungai Kebalik terus mengalir tenang, meskipun kadang-kadang, jika Anda memperhatikannya dengan saksama saat senja, Anda mungkin melihat satu atau dua ikan kecil iseng berenang mundur sejenak, sekadar untuk bernostalgia. Kampung Batu Mundur tetap menjadi tempat di mana logika kadang mengambil jalan memutar, dan membaca sesuatu secara terbalik sesekali bisa lebih masuk akal daripada membacanya dengan benar.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man (Pak Bejo) wearing a peci cap and sarong, sitting on a porch, peering intently at a smooth, greyish-blue river stone (Batu Gelo) through a small, cracked hand mirror. Reflected in the mirror, instead of the man's simple scratch mark, bizarre, glowing backward text is visible on the stone's surface. Around him are several other ordinary river stones, one faintly showing the backward text for 'jangan lupa beli terasi'. In the background, a water buffalo painted bright blue with white cloud patterns grazes unconcernedly."

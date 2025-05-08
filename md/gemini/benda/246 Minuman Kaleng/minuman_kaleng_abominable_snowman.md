@@ -1,0 +1,56 @@
+# Pergulatan Rasa Kangen Karbonasi Kriptozoologi
+
+## Tentang Makhluk Dingin dan Minuman Hangat (Secara Metaforis)
+
+Di sudut terpencil Pegunungan Himalaya, di sebuah gua yang interiornya, sejujurnya, akan membuat desainer interior paling avant-garde sekalipun menggaruk-garuk kepala (atau antena, jika desainer itu kebetulan berasal dari Proxima Centauri b), hiduplah sesosok makhluk yang dikenal dalam legenda sebagai Yeti, atau Manusia Salju yang Keji. Nama "Keji" ini, perlu dicatat, adalah hasil dari kampanye pencemaran nama baik yang sangat sukses oleh sekelompok Sherpa yang kesal karena Yeti tersebut selalu memenangkan kompetisi lempar bola salju tahunan. Kenyataannya, Yeti yang kita bicarakan ini, yang lebih suka dipanggil Barnaby (nama yang ia adopsi setelah menemukan majalah mode pria tahun 1970-an yang tertiup angin ke gletsernya), jauh dari kata keji. Dia lebih ke... sedikit cemas secara sosial dan memiliki obsesi yang agak spesifik.
+
+Obsesinya bukanlah pada salju abadi, keheningan agung puncak gunung, atau bahkan teka-teki keberadaan lumut dataran tinggi. Tidak, obsesi Barnaby adalah pada sebuah artefak peradaban manusia yang gemerlap, dingin, dan mendesis: minuman kaleng rasa jeruk merek "Jingga Joss!". Sesuatu tentang kombinasi gula jagung fruktosa tinggi, pewarna Tartrazine Yellow, dan gelembung karbon dioksida yang agresif benar-benar menyentuh relung jiwa kriptozoologisnya. Masalahnya, pasokan terakhir Jingga Joss! di wilayah jelajahnya telah habis beberapa bulan lalu, korban dari apa yang oleh distributor disebut sebagai "optimalisasi rantai pasokan gletser" (yang sebenarnya berarti sopir truk pengiriman terakhir menyerah setelah truknya dibekukan oleh badai salju dan memutuskan untuk memulai hidup baru sebagai pemandu wisata yak).
+
+Maka, dengan berat hati dan mantel bulu tebal yang sudah sedikit bau apek (karena dry cleaning di ketinggian 15.000 kaki adalah mimpi buruk logistik), Barnaby memutuskan untuk melakukan hal yang tak terpikirkan: turun gunung dan menyusup ke peradaban manusia untuk mencari sekaleng Jingga Joss! Penyamarannya? Sebuah topi fedora usang yang ia temukan di dekat kerangka seorang pendaki yang kurang beruntung, dan kacamata hitam besar yang membuatnya terlihat seperti bintang film tahun 50-an yang sedang mengalami hari yang sangat, sangat buruk.
+
+## Peradaban: Minimarket dan Mesin Penjual Otomatis yang Membingungkan
+
+Perjalanan Barnaby ke kota terdekat—sebuah tempat bernama Lower Piddlington yang namanya saja sudah menyiratkan tingkat kegembiraan yang rendah—berjalan tanpa hambatan berarti, selain beberapa insiden kecil seperti secara tidak sengaja menakut-nakuti seekor kambing gunung hingga pingsan dan menyebabkan longsoran kecil kerikil yang nyaris mengenai sebuah bus turis. Tiba di pinggiran Lower Piddlington, Barnaby segera merasakan serangan budaya. Udara berbau aneh (campuran knalpot, makanan cepat saji, dan keputusasaan ringan), suara-suaranya terlalu keras, dan tidak ada satu pun permukaan datar yang nyaman untuk diduduki.
+
+Toko pertama yang ia masuki adalah sebuah minimarket bernama "Serba Ada 24 Jam (Kecuali Selasa Antara Pukul 2 dan 4 Pagi Karena Pak Joko Perlu Tidur Siang)". Di bawah tatapan curiga kasir remaja yang lebih tertarik pada ponselnya daripada pada pelanggan berbulu setinggi delapan kaki yang mencoba bersikap kasual di lorong minuman, Barnaby memindai rak-rak dengan putus asa. Ada soda cola, soda lemon-lime, air mineral dengan berbagai tingkat kemineralan yang membingungkan, bahkan minuman energi yang menjanjikan kemampuan untuk "melihat suara" (sesuatu yang Barnaby bisa lakukan secara alami, terima kasih banyak). Tapi Jingga Joss!? Tidak ada.
+
+"Permisi, Tuan Muda Manusia," Barnaby memulai, suaranya yang berat dan bergema terdengar aneh di antara rak-rak keripik kentang. "Apakah Anda kebetulan menyimpan minuman berkarbonasi rasa jeruk merek Jingga Joss!?"
+
+Kasir itu mendongak, mengunyah permen karet dengan kecepatan yang mengkhawatirkan. "Jingga apaan? Nggak ada, Pak. Mau coba yang rasa Leci Ledak? Lagi promo, beli dua gratis tatapan kosong."
+
+Barnaby menghela napas kecewa, awan kecil kondensasi terbentuk di udara dingin minimarket. Misinya ternyata lebih sulit dari yang diperkirakan. Upaya berikutnya melibatkan mesin penjual otomatis di luar gedung kantor yang tampak penting. Mesin itu berkilauan dengan lampu LED dan layar sentuh, menawarkan pilihan yang membingungkan. Barnaby, yang konsep teknologinya terbatas pada tuas sederhana dan mekanisme katrol es, menatap mesin itu seolah-olah itu adalah artefak alien yang kompleks (yang, sejujurnya, bagi Barnaby memang demikian). Setelah sepuluh menit mencoba memasukkan koin kuno yang ia temukan di guanya (yang ternyata adalah koin Romawi) dan secara tidak sengaja memesan sekaleng sup tomat dingin, Barnaby menyerah.
+
+## Wartawan Tabloid dan Toko Kelontong Terakhir
+
+Sementara itu, tanpa sepengetahuan Barnaby, kedatangannya tidak luput dari perhatian. Brenda Glitter, seorang jurnalis investigasi (jika "investigasi" berarti menguntit selebriti kecil dan mengambil foto kucing lucu) untuk tabloid lokal "Kabar Kabur Lower Piddlington", kebetulan sedang membeli donat basi di seberang jalan ketika ia melihat sosok berbulu besar memakai fedora memasuki minimarket. Indera jurnalistiknya (atau mungkin hanya kadar gula darahnya yang rendah) memberitahunya bahwa ini adalah *scoop* besar. "Manusia Salju Belanja Kebutuhan Pokok!" atau "Yeti Tertangkap Kamera Membeli Deodoran!"—judul-judul berita utama sudah menari-nari di kepalanya.
+
+Pengejaran Brenda terhadap Barnaby adalah serangkaian komedi kesalahan. Dia mencoba mengikuti Barnaby secara diam-diam, tetapi tersandung tali sepatunya sendiri dan jatuh ke tempat sampah. Dia mencoba mengambil foto dari jauh, tetapi lensanya tertutup sidik jari berminyak dari donatnya. Dia bahkan mencoba mewawancarai kasir minimarket, yang hanya mengangkat bahu dan berkata, "Kayak orang aneh aja, Mbak. Tinggi, berbulu, bau kayak karpet basah. Biasa aja di Lower Piddlington."
+
+Barnaby, yang sama sekali tidak menyadari pengejarnya yang tidak kompeten, mulai merasa putus asa. Saat ia duduk di bangku taman, merenungkan kemungkinan kembali ke Himalaya tanpa Jingga Joss! (sebuah prospek yang lebih mengerikan daripada bertemu pemburu Yeti), ia secara tidak sengaja mendengar percakapan dua pensiunan di bangku sebelah.
+
+"...toko Pak Tua Welly di ujung jalan sana," kata salah satunya. "Masih jual barang-barang aneh dari zaman baheula. Kemarin aku lihat dia masih punya permen karet rasa sabun dan minuman kaleng jadul yang warnanya mencurigakan..."
+
+Minuman kaleng jadul! Harapan Barnaby melonjak. Dengan langkah yang lebih ringan (meskipun masih cukup berat untuk membuat trotoar sedikit bergetar), ia menuju toko Pak Tua Welly. Toko itu persis seperti yang digambarkan: kecil, berdebu, dan berbau kapur barus dan kenangan yang terlupakan. Dan di sana, di rak paling belakang, diapit oleh sekaleng acar bit dan sebungkus biskuit yang kedaluwarsa sejak pemerintahan Presiden Soeharto, ada satu kaleng terakhir: Jingga Joss!. Warnanya sedikit pudar, tapi logonya yang ceria masih bisa dikenali.
+
+## Pertarungan Filosofis untuk Karbonasi
+
+Saat tangan Barnaby yang besar dan berbulu meraih kaleng berharga itu, tangan lain—kurus, pucat, dengan jari-jari gemetar—juga meraihnya dari sisi lain rak. Barnaby mendapati dirinya bertatapan (sejauh kacamata hitamnya memungkinkan) dengan seorang pria kecil berkacamata tebal yang mengenakan rompi rajut dan ekspresi tekad yang fanatik.
+
+"Permisi," kata pria itu, suaranya melengking karena panik. "Itu milikku! Aku sudah mencarinya selama berbulan-bulan! Ini adalah varian Jingga Joss! edisi terbatas tahun 1998 dengan kesalahan cetak pada daftar bahan—mereka menulis 'rasa pegunungan asli' alih-alih 'perisa artifisial'!"
+
+Barnaby mengerutkan kening berbulunya. "Rasa pegunungan asli? Itu bukan kesalahan cetak, Tuan. Itu memang benar. Aku tahu, aku tinggal di sana."
+
+Pria itu, yang memperkenalkan dirinya sebagai Reginald Piffle, kolektor kaleng minuman langka dan ketua kehormatan Klub Apresiasi Minuman Bersoda Lower Piddlington, tampak terkejut. Terjadilah perdebatan yang paling absurd dalam sejarah toko kelontong. Bukan tentang siapa yang melihatnya lebih dulu, atau siapa yang lebih membutuhkannya, tetapi tentang hakikat kelangkaan, nilai intrinsik versus nilai kolektor, dan apakah "rasa pegunungan asli" benar-benar dapat ditangkap dalam larutan berkarbonasi.
+
+"Tapi nilai historisnya!" seru Reginald. "Nilai sentimentalnya bagi komunitas kolektor!"
+
+"Tapi nilai pelepas dahaganya!" balas Barnaby. "Nilai kemampuannya untuk mengingatkanku pada rumah, meskipun ironisnya aku harus meninggalkan rumah untuk menemukannya!"
+
+Argumen mereka menjadi semakin filosofis dan tidak jelas, membuat Pak Tua Welly yang setengah tertidur di belakang konter hanya mendengkur lebih keras. Tepat ketika perdebatan mencapai puncaknya mengenai apakah Yeti memiliki hak yang sama atas produk konsumerisme seperti manusia, Brenda Glitter menerobos masuk, kamera siap di tangan, hanya untuk menemukan... dua sosok aneh berdebat sengit tentang sekaleng soda jeruk. Dia mengambil beberapa foto dengan bingung.
+
+Pada akhirnya, entah karena kelelahan atau karena argumen Barnaby tentang rasa pegunungan (yang ia jabarkan dengan detail geografis dan botanikal yang mengejutkan) akhirnya meyakinkan Reginald, sebuah kompromi aneh tercapai. Mereka memutuskan untuk membagi minuman itu. Reginald akan menyimpan kaleng kosongnya yang berharga, sementara Barnaby akan menikmati isinya yang sudah lama ia dambakan. Dengan hati-hati, Barnaby membuka kaleng itu—*psssst!*—dan meminum Jingga Joss! terakhirnya dengan khidmat. Rasanya... yah, sejujurnya sedikit mengecewakan setelah penantian yang begitu lama, tapi Barnaby terlalu sopan untuk mengatakannya.
+
+Dia meninggalkan toko, memberikan anggukan singkat pada Reginald, dan berjalan kembali menuju pegunungan, meninggalkan Lower Piddlington yang sama bingungnya seperti saat ia datang. Brenda Glitter mendapatkan *scoop*-nya, semacam itu: "Perdebatan Sengit Kolektor Kaleng dan Pria Berbulu Misterius di Toko Kelontong". Itu tidak membuatnya memenangkan Pulitzer, tapi setidaknya cukup untuk membeli beberapa donat lagi. Barnaby, sementara itu, kembali ke guanya, sedikit lebih bijaksana tentang dunia manusia, dan dengan kesadaran baru bahwa terkadang, kenangan tentang rasa bisa lebih memuaskan daripada rasa itu sendiri. Atau mungkin dia hanya perlu mencoba rasa Leci Ledak lain kali.
+
+---
+**Illustration:** "A slightly neurotic-looking Yeti wearing a fedora and oversized sunglasses awkwardly trying to use a brightly lit, complex vending machine on a grimy city street. Next to him, a disheveled tabloid reporter (Brenda Glitter) is peeking from behind a overflowing trash can, trying to take a photo with a cheap camera, but her lens is visibly smudged with donut grease. The scene is chaotic, slightly absurd, and set under the flickering neon sign of a shop called 'Serba Ada 24 Jam (Kecuali Selasa)'."

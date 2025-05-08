@@ -1,0 +1,82 @@
+# Balada Mi Instan dan Merpati Penentu Nasib
+
+Parno Gemilang adalah seorang maestro, seorang virtuoso, dalam seni menunda-nunda. Bukan karena malas, oh bukan, itu terlalu sederhana. Parno memandang prokrastinasi sebagai bentuk tarian interpretatif dengan konsep waktu itu sendiri, sebuah dialog bisu yang kompleks antara niat dan inersia kosmik. Ia tinggal di Kota Apung-apung, sebuah metropolis yang anggun mengambang di atas danau seluas lautan kecil yang airnya tenang secara mencurigakan, dibangun di atas rangkaian daun teratai raksasa yang saling bertautan. Transportasi utama adalah gondola yang dikayuh oleh kapibara-kapibara gagah bertopi fez mungil. Kehidupan Parno, seperti kotanya, cenderung bergoyang lembut mengikuti arus kemalasan yang elegan. Namun, ketenangan ini terusik oleh satu obsesi: tiket konser band legendaris antar-kelurahan, Keripik Kentang Psikedelik.
+
+Band ini terkenal bukan hanya karena musiknya yang merupakan perpaduan unik antara gamelan Jawa, funk disko era 70-an, dan suara sendawa paus sperma, tetapi juga karena metode penjualan tiket mereka yang terkenal pelik. Tiket konser terbaru mereka, yang bertajuk "Tur Singkong Menggugat Alam Semesta," hanya bisa dibeli tepat pukul 3:13 dini hari, pada hari Selasa Kliwon ketiga bulan Suro, melalui jaringan merpati pos bersertifikat ISO 9001: Kualitas Komunikasi Avian. Parno tahu, ini adalah tantangan ultimatif bagi filosofi hidupnya. Mendapatkan tiket itu akan menjadi pembuktian bahwa prokrastinasi tingkat tingginya mampu menaklukkan sistem yang paling absurd sekalipun. Atau setidaknya, ia berharap begitu, sambil menatap langit-langit kamarnya yang dihiasi peta rasi bintang yang digambar menggunakan saus sambal.
+
+## ## Persiapan Menuju Ketidakpastian
+
+Minggu-minggu menjelang hari-H penjualan tiket berlalu dalam kabut perencanaan Parno. Ia membuat daftar. Lalu membuat daftar tentang cara membuat daftar yang lebih efisien. Kemudian ia menyusun strategi untuk memilih jenis pulpen terbaik guna menulis daftar strategi tersebut. Ia menghabiskan tiga hari penuh merenungkan apakah alarm weker digital lebih efektif daripada kokok ayam jago tetangga yang suaranya mirip klakson truk tronton sedang batuk. Ayam jago itu, yang diberi nama Klaksoni oleh pemiliknya, memang punya reputasi.
+
+"Persiapan adalah kunci," gumam Parno pada Lambatrono, siput peliharaannya yang sedang khusyuk memandangi dinding. Lambatrono tidak menjawab, mungkin sedang bermeditasi tentang kecepatan cahaya relatif terhadap kecepatan siput. Parno menganggap keheningan itu sebagai persetujuan penuh.
+
+Di tengah ritual penundaannya, Parno mengandalkan satu sumber energi utama: Mi Instan Cap Lompatan Kuantum. Mi instan ini bukan mi instan biasa. Bungkusnya menampilkan gambar seorang ilmuwan berambut jabrik sedang melompat melewati portal berwarna pelangi sambil memegang semangkuk mi panas. Rumor lokal mengatakan mi ini dibuat menggunakan air dari mata air tersembunyi di bawah Gunung Fisika Kuantum Lokal dan dibumbui dengan partikel-partikel subatomik yang tidak stabil. Rasanya? Agak seperti kaldu ayam yang pernah membaca buku fisika teoretis, tapi tidak terlalu memahaminya. Yang jelas, mi ini memberinya sensasi aneh, seolah-olah otaknya berjalan sedikit lebih cepat, atau mungkin sedikit menyamping, dari realitas normal. Detail kecil yang mungkin tidak penting, pikir Parno saat itu. Narator cerita ini, bagaimanapun, punya firasat lain, tapi mari kita tidak mendahului takdir mi instan.
+
+Sementara Parno sibuk menyusun rencana untuk tidak melakukan apa-apa secara produktif, tetangganya, Bu Retno Wigati, bergerak dengan efisiensi yang mengkhawatirkan. Bu Retno adalah pensiunan guru tata boga yang kini mendedikasikan hidupnya untuk memenangkan kompetisi apa pun di tingkat RT, mulai dari lomba taman terindah hingga, tampaknya, perburuan tiket konser. Parno sering melihatnya di balkon, sedang melakukan upgrade pada tempat pendaratan merpati di rumahnya. Ia memasang landasan pacu mini berlampu LED, dispenser biji-bijian otomatis yang dioperasikan dengan perintah suara dalam tiga bahasa (Indonesia, Jawa Kromo Inggil, dan Bahasa Isyarat Merpati), serta patung-patung gnome taman yang matanya seolah mengikuti Parno ke mana pun ia pergi. Anggrek bulan pemenang penghargaannya pun tampak bergoyang dengan penuh makna setiap kali Parno melirik. Persaingan terasa semakin panas, atau setidaknya, Parno merasa suhu di sekitar balkon Bu Retno sedikit meningkat secara mencurigakan.
+
+## ## Merpati, Biji Gandum, dan Es Loli Penyesalan
+
+Sistem tiket merpati ini dirancang dengan kerumitan yang hanya bisa dipikirkan oleh seseorang yang terlalu banyak minum kopi tubruk sambil membaca manual birokrasi kuno. Calon pembeli harus mengirimkan formulir pemesanan yang diisi lengkap (dengan tinta khusus dari cumi-cumi fluoresens) melalui merpati pos terdaftar. Pembayaran diverifikasi bukan dengan transfer bank atau dompet digital, melainkan dengan mengirimkan sampel biji gandum kualitas premium yang sesuai dengan spesifikasi Komandan Cicit, pemimpin serikat merpati kurir tiket. Spesifikasinya setebal buku telepon, mencakup tingkat kelembaban, ukuran butir (hingga mikrometer), dan bahkan asal geografis biji tersebut.
+
+Parno, tentu saja, menunda pencarian biji gandum ini hingga menit-menit terakhir. Ia malah menghabiskan suatu sore yang berharga dengan mengunjungi Pak Sunyi, penjual Es Loli Penyesalan yang mangkal di sudut alun-alun kota. Pak Sunyi adalah sosok misterius berjubah abu-abu yang tidak pernah banyak bicara. Es lolinya memiliki rasa-rasa aneh seperti "Lupa Bayar Tagihan Listrik Rasa Melon," "Tidak Mengangkat Telepon dari Ibu Rasa Stroberi Asam," dan favorit Parno, "Seharusnya Belajar Lebih Giat Rasa Durian."
+
+"Pak," kata Parno sambil menjilat Es Loli "Menunda Mengerjakan Tugas Akhir Rasa Kopi Pahit." "Apakah ada es loli rasa 'Berhasil Mendapatkan Tiket Konser Setelah Prokrastinasi Ekstrem'?"
+
+Pak Sunyi menggeleng pelan, wajahnya setenang permukaan danau di Kota Apung-apung saat tidak ada kapibara lewat. "Penyesalan datang setelah kejadian, Nak. Bukan sebelumnya. Tapi saya punya rasa baru: 'Terlalu Banyak Berpikir Rasa Air Kelapa'."
+
+Parno membeli satu. Rasanya memang persis seperti air kelapa yang terlalu lama dibiarkan di bawah sinar matahari sambil memikirkan makna kehidupan. Tidak terlalu membantu, tapi setidaknya menyegarkan. Percakapan filosofis yang hampa ini, entah bagaimana, membuatnya merasa telah melakukan sesuatu yang produktif. Ia kembali ke rumahnya, merasa siap untuk... menunda lagi. Ia memutuskan untuk mengurutkan koleksi tutup botol limunnya berdasarkan tingkat kebulatan. Ini penting, katanya pada Lambatrono. Sangat penting.
+
+Di sisi lain kota, Komandan Cicit sedang memimpin rapat persiapan di markas besar merpati. Seekor merpati sekretaris mencatat notulen dengan paruhnya di atas loh batu kecil. "Ingat, saudara-saudara," kata Komandan Cicit dengan suara berwibawa yang terdengar seperti campuran bunyi 'kukuruyuk' dan ketukan mesin tik. "Tepat pukul 3:13 dini hari. Tidak lebih, tidak kurang. Verifikasi biji gandum harus akurat. Kita adalah garda terdepan integritas penjualan tiket Keripik Kentang Psikedelik! Jangan sampai ada biji milet menyusup!" Para merpati mengangguk serempak, bulu dada mereka mengembang penuh kebanggaan profesional.
+
+## ## Malam Panjang Menuju Lompatan Kuantum
+
+Malam penentuan tiba. Langit Kota Apung-apung berwarna ungu lembayung, diterangi oleh pantulan lampu-lampu kota di permukaan danau dan kerlip plankton bio-luminesen. Parno merasa gelisah. Ini bukan kegelisahan biasa karena tugas yang belum selesai; ini adalah kegelisahan seorang seniman yang akan naik panggung, panggung prokrastinasi termegah dalam hidupnya.
+
+Untuk menjaga dirinya tetap terjaga, atau setidaknya berada dalam kondisi semi-sadar yang diperlukan, Parno memutuskan untuk mempersiapkan bekal. Ia memasak tiga bungkus Mi Instan Cap Lompatan Kuantum sekaligus. Aroma kaldu ayam fisika teoretis memenuhi apartemen kecilnya. Ia menyantapnya dengan khidmat, seolah sedang melakukan ritual suci. Mungkin memang begitu adanya. Narator ini ingat Parno pernah bilang mi itu kadang membuatnya melihat warna suara, tapi Parno mungkin hanya kurang tidur. Atau mungkin juga tidak.
+
+Pukul 1 dini hari. Parno mencoba menyetel alarm. Ia menyetelnya di ponsel, di weker digital tua, bahkan mencoba mengajari Lambatrono untuk mengetuk cangkangnya tepat pukul 3:10 sebagai cadangan. Lambatrono hanya menatapnya dengan tatapan yang sama seperti saat memandangi dinding. Upaya yang sia-sia.
+
+Pukul 2 dini hari. Parno merasa efek Mi Instan Cap Lompatan Kuantum mulai bekerja. Bukan halusinasi visual atau auditori, melainkan sesuatu yang lebih halus. Waktu terasa... elastis. Detik jam dinding seolah meregang sedikit sebelum berdetak. Bayangannya di dinding tampak bergerak sepersekian detik lebih lambat dari gerakannya sendiri. "Mungkin hanya sugesti," pikirnya, sambil mencoba fokus pada formulir pemesanan tiket yang rumit. Ia harus mengisi kolom "Filosofi Musik Favorit Keripik Kentang Psikedelik dalam Tiga Kata Benda Abstrak." Ia menulis: "Singkong, Distorsi, Kerinduan." Cukup bagus, pikirnya.
+
+Pukul 2:45 dini hari. Parno menyiapkan sampel biji gandum yang berhasil ia dapatkan dari seorang pedagang pasar gelap yang berspesialisasi pada komoditas agrikultur eksotis (dan kemungkinan besar ilegal). Biji gandum itu tampak normal, tapi Parno punya firasat buruk. Ia melirik ke balkon Bu Retno. Lampu LED landasan merpatinya berkedip-kedip dalam pola yang tampak seperti kode Morse. Mungkin hanya imajinasinya. Mungkin juga Bu Retno sedang berkomunikasi dengan satelit mata-mata orbit rendah. Siapa tahu?
+
+Pukul 3:00 dini hari. Tinggal 13 menit lagi. Jantung Parno berdebar lebih kencang. Ia merasa seperti berada di tepi jurang waktu. Efek mi instan semakin kuat. Ia bersumpah melihat Lambatrono bergerak sedikit lebih cepat dari biasanya, meninggalkan jejak lendir berpendar samar. Atau mungkin itu hanya pantulan lampu jalan di lendirnya. Sulit dikatakan. Narator pun tidak yakin.
+
+## ## Perang Klik Merpati dan Anomali Mie
+
+Pukul 3:12 dini hari. Parno berdiri di depan jendela yang terbuka, formulir di satu tangan, kantong kecil berisi biji gandum di tangan lain. Di kejauhan, ia bisa mendengar kepak sayap samar-samar mendekat. Jaringan merpati pos mulai aktif. Di balkon seberang, Bu Retno berdiri tegak seperti jenderal, siap menyambut kurirnya.
+
+Pukul 3:13 dini hari. Tepat! Seekor merpati mendarat di ambang jendela Parno. Merpati itu mengenakan seragam kecil berwarna biru langit dan membawa tas selempang mini. Ia menatap Parno dengan mata hitam kecil yang tajam. Parno buru-buru menyerahkan formulir dan kantong biji gandum. Merpati itu dengan cekatan memeriksa formulir, lalu mematuk satu biji gandum dari kantong, mengamatinya dengan seksama di bawah cahaya rembulan.
+
+Tiba-tiba, merpati itu menggelengkan kepalanya dengan tegas. Ia mengeluarkan kartu catatan kecil dari tasnya dan menunjukkannya pada Parno. Tertulis: "Biji Gandum Ditolak. Tingkat Kelembaban 0.2% di Atas Batas Toleransi. Asal: Kemungkinan Besar Sub-Carpathia, Bukan Dataran Tinggi Anatolia Sesuai Spesifikasi Pasal 7 Ayat 3b."
+
+Hati Parno mencelos. Gagal! Gagal karena kelembaban biji gandum! Prokrastinasinya dalam mencari biji yang tepat telah mengkhianatinya. Ia melihat merpati di balkon Bu Retno menerima formulir dan biji gandum dengan anggukan puas sebelum terbang kembali. Bu Retno tersenyum penuh kemenangan, senyum yang bisa membekukan lahar dingin.
+
+Parno merasa putus asa. Saat itulah, sesuatu yang aneh terjadi. Efek gabungan dari tiga bungkus Mi Instan Cap Lompatan Kuantum, kelelahan, dan kekecewaan akut tampaknya menciptakan semacam anomali temporal lokal di sekitar Parno. Waktu terasa melambat hingga hampir berhenti. Merpati di ambang jendelanya tampak membeku di udara, kepak sayapnya tertahan.
+
+Dalam momen keheningan surealis itu, Lambatrono, siput peliharaannya, yang entah bagaimana berhasil merayap ke dekat kantong biji gandum yang ditolak, secara tidak sengaja menyenggol kantong itu dengan antenanya. Beberapa butir biji gandum tumpah ke lantai. Satu butir menggelinding dan berhenti tepat di sebelah bungkus kosong Mi Instan Cap Lompatan Kuantum yang tergeletak di lantai.
+
+Entah bagaimana, mungkin karena residu partikel subatomik dari mi instan, atau mungkin hanya kebetulan kosmik yang sangat, sangat spesifik, biji gandum itu mulai bersinar redup. Merpati yang tadinya membeku, tiba-tiba bergerak lagi, tetapi gerakannya aneh, sedikit terpatah-patah. Ia menoleh ke arah biji gandum yang bersinar itu. Matanya membelalak (sebisanya mata merpati membelalak).
+
+Merpati itu terbang turun, mendekati biji gandum bercahaya itu seolah terhipnotis. Ia mematuknya dengan hati-hati. Lalu ia menatap Parno, kemudian ke biji gandum itu lagi. Ia mengeluarkan suara 'kurrr' yang panjang dan penuh teka-teki. Kemudian, tanpa diduga, ia merogoh tas selempangnya lagi dan mengeluarkan bukan penolakan, melainkan sebuah amplop kecil berwarna emas. Ia menjatuhkannya di depan Parno, memberikan hormat singkat ala merpati, lalu terbang menghilang ke dalam kegelapan malam, meninggalkan Parno yang tertegun.
+
+## ## Kemenangan Rasa Tak Terduga
+
+Parno memungut amplop emas itu dengan tangan gemetar. Isinya bukan tiket konser biasa. Di dalamnya ada sebuah kartu laminasi bertuliskan: "Akses Seumur Hidup ke Ruang Kritik Camilan Keripik Kentang Psikedelik." Di bawahnya ada catatan kecil: "Berkat penemuan Biji Gandum Kuantum varietas baru, Anda diundang untuk memberikan masukan langsung mengenai kualitas keripik kentang yang disajikan di belakang panggung. Kehadiran wajib satu jam sebelum konser dimulai untuk sesi pencicipan."
+
+Parno tidak tahu harus tertawa atau menangis. Ia tidak mendapatkan tiket untuk menonton konser dari depan panggung seperti yang ia impikan. Tapi ia mendapatkan sesuatu yang jauh lebih aneh, lebih Parno. Sesuatu yang lahir dari prokrastinasi, mi instan aneh, dan siput peliharaan yang bergerak lambat. Ia memandang Lambatrono, yang sudah kembali khusyuk memandangi dinding, seolah tidak terjadi apa-apa. "Kau penyelamatku, kawan," bisik Parno. Lambatrono tidak bereaksi.
+
+Keesokan paginya, Parno bertemu Bu Retno di lorong gedung apartemen. Bu Retno memegang tiket konsernya dengan bangga, tapi ada sedikit kerutan kekecewaan di dahinya. "Selamat pagi, Parno," sapanya, sedikit terlalu manis. "Sayang sekali ya kamu tidak berhasil mendapatkan tiket. Padahal konsernya pasti seru."
+
+"Oh, selamat pagi, Bu Retno," jawab Parno santai. "Saya memang tidak dapat tiket biasa. Tapi saya dapat undangan khusus. Harus datang lebih awal untuk mencicipi keripik kentang mereka."
+
+Ekspresi Bu Retno berubah dari puas menjadi bingung, lalu sedikit iri. Akses backstage? Mencicipi camilan band? Itu adalah tingkat status sosial yang bahkan tidak terpikirkan olehnya. Parno tersenyum dalam hati. Prokrastinasi, dengan caranya yang misterius, telah memberinya kemenangan yang tak terduga.
+
+Sore itu, Parno kembali mengunjungi Pak Sunyi. "Pak," katanya. "Saya rasa saya siap untuk rasa baru."
+
+Pak Sunyi mengangguk pelan, seolah sudah menduganya. Ia menyodorkan sebuah es loli berwarna jingga cerah dengan bintik-bintik hijau. "Es Loli Kemenangan Tak Terduga," katanya datar. "Rasa ubi jalar panggang dengan sentuhan mint."
+
+Parno mencicipinya. Rasanya aneh, sedikit membingungkan, tapi entah kenapa, sangat memuaskan. Persis seperti hidupnya. Di Kota Apung-apung, di atas danau yang tenang secara mencurigakan, Parno Gemilang, sang maestro prokrastinasi, akhirnya menemukan jalannya sendiri menuju konser Keripik Kentang Psikedelik, bukan sebagai penonton biasa, tapi sebagai kritikus camilan resmi. Sebuah peran yang, harus diakui, jauh lebih cocok untuknya. Lambatrono, di rumah, mungkin sedang merenungkan implikasi kuantum dari lendir siput. Atau mungkin hanya tidur siang. Sulit dikatakan.
+
+---
+**Illustration:** "A slightly frazzled man, Parno Gemilang, stands in his dimly lit apartment in the floating city of Kota Apung-apung (visible outside the window with whimsical swaying buildings on lily pads). He holds a golden laminated card reading 'Akses Seumur Hidup Ruang Kritik Camilan'. On the floor near him is an empty instant noodle packet labeled 'Mi Instan Cap Lompatan Kuantum' with a quirky scientist logo, a few spilled, faintly glowing grains of wheat, and his pet snail Lambatrono leaving a shimmering trail nearby. A uniformed pigeon is seen flying away from the open window into the purple night sky."

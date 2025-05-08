@@ -1,0 +1,38 @@
+# Petaka Pelet Pencerah Wajah
+
+## Epidemi Awet Muda yang Meresahkan
+
+Di kota metropolis yang lebih terkenal karena kemacetannya yang legendaris daripada inovasi dermatologisnya, berjangkitlah sebuah epidemi sunyi namun meresahkan: obsesi awet muda instan. Bukan melalui prosedur medis canggih atau krim impor berharga selangit, melainkan melalui bisikan-bisikan di grup WhatsApp keluarga dan rekomendasi dari "pakar" yang kredibilitasnya setipis kertas tisu basah. Salah satu korban terbaru dari wabah ini adalah Bambang Susetyo, seorang pria berusia empat puluh sekian tahun yang merasa garis-garis halus di wajahnya mulai berkonspirasi membentuk peta menuju usia senja yang tak diinginkannya.
+
+Bambang bekerja di sebuah departemen pemerintah yang tugas utamanya adalah memastikan formulir-formulir diisi dengan benar sebelum akhirnya hilang di tumpukan arsip lain yang sama pentingnya. Pekerjaan ini memberinya banyak waktu untuk merenung, terutama merenungi pori-pori wajahnya yang entah kenapa semakin mirip kawah bulan jika dilihat di bawah lampu neon kantor yang kejam. Kegelisahannya memuncak ketika ia menemukan sebuah artikel daring berjudul bombastis: "Rahasia Kulit Kencang Para Firaun Terungkap! Bahan Alami Ini Jawabannya!" Artikel itu, tentu saja, tidak menyebutkan bahan spesifiknya, hanya menyarankan untuk mencari "sumber protein granular alami untuk regenerasi sel optimal."
+
+Di tengah keputusasaannya, Bambang teringat pada Dr. Ermawati Sastroatmodjo, seorang figur yang ia temui di sebuah seminar "Hidup Sehat Tanpa Logika" beberapa bulan lalu. Dr. Ermawati, dengan gelar yang terdengar impresif namun asal-usulnya misterius, adalah penganut paham "kecantikan holistik radikal". Bambang mengirim pesan WhatsApp, menanyakan solusi untuk masalah "peta senja" di wajahnya. Balasan Dr. Ermawati datang beberapa jam kemudian, sebuah pesan panjang penuh emoji bunga teratai dan typo yang membingungkan: "Oh, Mas Bambs! Kuncinya ada pada *nutrirsi* sel dr dlm! Cari saja *bahan butiran* kaya *protein* utk *pertumbuhan* optimal. Yg biasa buat *makhluk* lain tumbuh *subur* & *berkilau* itu lho! 😉🌿✨"
+
+Bambang menatap pesan itu dengan kening berkerut. Makhluk lain? Subur? Berkilau? Otaknya yang sudah agak lelah oleh formulir mulai berputar. Lalu, sebuah bohlam imajiner (berdaya rendah, mungkin 5 watt) menyala di atas kepalanya. Ia teringat Pak Bejo, tetangganya yang memelihara beberapa ekor ayam di halaman belakang rumahnya. Pak Bejo selalu membanggakan pelet makanan ayam merek "Jago Perkasa" yang membuat bulu ayam-ayamnya berkilau indah dan pertumbuhannya optimal. "Kalau bagus untuk bulu ayam, pasti bagus untuk kulit wajah!" pikir Bambang, sebuah lompatan logika yang seharusnya memicu alarm bahaya di otak mana pun yang berfungsi normal.
+
+## Ritual Kecantikan Beraroma Unggas
+
+Malam itu, setelah berhasil membeli sekilo pelet "Jago Perkasa" dari Pak Bejo (yang menatapnya dengan curiga tapi tak bertanya lebih lanjut karena sudah terlalu sering melihat keanehan Bambang), Bambang memulai ritual kecantikannya. Di kamar mandi yang diterangi lampu temaram (untuk efek dramatis dan menyembunyikan detail mengerikan), ia menuangkan butiran-butiran cokelat berbau amis itu ke dalam mangkuk keramik. Ia menambahkan sedikit air hangat, berharap mengubahnya menjadi pasta kental seperti masker lumpur mahal yang pernah dilihatnya di iklan.
+
+Hasilnya? Lebih mirip adonan semen kasar berwarna cokelat kehijauan dengan aroma yang, mari kita jujur, sangat tidak menggugah selera. "Ini pasti tanda kealamiannya," gumam Bambang pada bayangannya di cermin, mencoba meyakinkan diri sendiri sambil menahan mual. Dengan spatula kue (karena ia tak punya alat masker profesional), ia mulai mengoleskan ramuan itu ke wajahnya. Teksturnya kasar, menggores kulitnya seperti amplas halus. Butiran pelet yang tidak hancur sempurna menggelinding jatuh ke wastafel, menimbulkan bunyi *pluk-pluk* kecil yang menyedihkan.
+
+"Demi kulit kencang Firaun," bisiknya, menutup mata rapat-rapat saat lapisan terakhir menutupi seluruh wajahnya, menyisakan lubang untuk mata dan hidung. Masker itu mulai mengering, menarik kulitnya dengan kekuatan yang mengkhawatirkan. Rasanya bukan kencang seperti ditarik lembut, melainkan seperti wajahnya sedang dijepit oleh alat press hidrolik mini. "Pasti sedang bekerja," pikirnya optimis, mengabaikan rasa gatal samar yang mulai menjalari pipinya.
+
+Untuk memaksimalkan efek, Bambang memutuskan berbaring di sofa ruang tamu sambil mendengarkan podcast tentang misteri Segitiga Bermuda (topik yang entah kenapa terasa relevan dengan kondisi wajahnya saat ini). Ia hampir terlelap ketika mendengar suara berisik dari arah jendela. *Kukuruyuk?* Bukan, lebih seperti suara cakaran panik dan kepakan sayap kecil.
+
+## Invasi Tak Terduga dan Epifani yang Terlambat
+
+Bambang membuka matanya perlahan. Apa yang dilihatnya membuatnya membeku. Tiga ekor ayam milik Pak Bejo – Si Jago, primadona kandang; Si Bintik, ayam pemalu; dan Si Cemong, yang selalu tampak bingung – berdiri di ambang jendela ruang tamu yang entah bagaimana terbuka sedikit. Mata mereka tertuju pada satu titik: wajah Bambang yang terbungkus pelet.
+
+Sebelum Bambang sempat bereaksi, Si Jago, didorong oleh naluri purba terhadap makanan berprotein tinggi, melompat ke atas meja kopi, lalu dengan satu kepakan anggun, mendarat tepat di dada Bambang. Detik berikutnya, paruhnya mulai mematuki masker pelet di dahi Bambang dengan antusiasme seorang arkeolog menemukan artefak langka. Si Bintik dan Si Cemong, tak mau kalah, ikut bergabung dalam pesta pora tak terduga itu, mematuki area pipi dan dagu.
+
+"Tidaaak! Enyahlah, makhluk unggas primitif!" jerit Bambang tertahan, berusaha mengusir para penyerbu tanpa merusak "perawatan"-nya lebih parah. Namun, ayam-ayam itu, yang kini menganggap wajah Bambang sebagai prasmanan pribadi, tak peduli. Sensasi patukan kecil bertubi-tubi bercampur dengan rasa gatal yang kini menjadi-jadi dan bau amis pelet yang semakin menyengat menciptakan simfoni horor sensorik.
+
+Di tengah kekacauan itu, ponsel Bambang berdering. Itu Dr. Ermawati. Dengan susah payah, sambil menepis paruh Si Cemong dari hidungnya, Bambang menjawab. "Halo, Mas Bambs! Cuma mau *klarifikasi*, bahan butiran yg saya maksud itu *bubuk spirulina* ya, bukan yg lain! Kemarin autocorrect HP saya lagi ngaco hehehe 😅🙏. Jangan sampai salah pakai ya!"
+
+Terlambat. Sangat terlambat. Bambang menatap nanar layar ponselnya, lalu ke arah ayam-ayam yang masih asyik berpesta di wajahnya. Di sudut matanya, ia melihat sesuatu yang lain. Serombongan semut rangrang, mungkin tertarik oleh aroma atau keributan, mulai berbaris rapi dari celah jendela menuju sumber protein baru yang menggiurkan: wajahnya.
+
+Epifani menghantam Bambang sekeras patukan Si Jago. Mungkin, hanya mungkin, obsesinya pada jalan pintas awet muda telah membawanya ke jalan yang salah. Sangat, sangat salah. Jalan yang dipenuhi pelet ayam, paruh unggas, dan semut lapar. Kulitnya mungkin tidak akan sekencang Firaun, tapi setidaknya ia mendapat pelajaran berharga: jangan pernah meminta saran kecantikan dari seseorang yang mengandalkan autocorrect dan emoji teratai. Dan yang paling penting, pelet ayam sebaiknya tetap di kandang ayam.
+
+---
+**Illustration:** "A comical close-up of a middle-aged man's face covered in a lumpy, greenish-brown farm feed mask. Three cartoonish chickens are enthusiastically pecking at the mask on his forehead and cheeks, while a line of ants marches up his neck towards the mask. The man has a look of utter panic and regret, eyes wide, mouth slightly open in a silent scream. The background is a slightly messy but ordinary bathroom setting."

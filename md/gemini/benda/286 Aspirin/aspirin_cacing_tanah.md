@@ -1,0 +1,40 @@
+# Revolusi di Tumpukan Kompos
+
+## Perihal Sakit Kepala dan Kealpaan Berkebun
+
+Barnaby Featherstonehaugh (nama yang lebih sering membuatnya dieja daripada dipanggil) memiliki ambisi sederhana dalam hidup: menumbuhkan petunia yang warnanya tidak secara akurat mencerminkan keputusasaan jiwa manusia modern. Hari itu, ambisinya tertunda oleh sakit kepala. Bukan sakit kepala biasa yang bisa diatasi dengan secangkir teh dan menyalahkan pemerintah, melainkan jenis sakit kepala kelas berat yang terasa seolah-olah sekawanan tapir mini sedang bermain drum solo di rongga sinusnya.
+
+Solusi Barnaby, seperti biasa, adalah aspirin. Dan seperti biasa pula, aspirinnya tidak berada di kotak obat yang logis di kamar mandi. Tidak, Barnaby menyimpan aspirinnya di gudang kebun. Alasannya? Dia pernah membaca (di pamflet yang menyertai pemotong rumput barunya, sumber informasi medis yang sangat terpercaya) bahwa "lingkungan alami meningkatkan efikasi". Gudang kebunnya, yang beraroma campuran tanah lembap, minyak pelumas, dan keputusasaan samar dari alat-alat yang jarang digunakan, dianggap cukup alami untuk tujuan tersebut.
+
+Dalam usahanya meraih botol aspirin yang terselip di antara sekop berkarat dan patung kurcaci taman yang senyumnya lebih mirip seringai konspiratorial, botol itu terjatuh. Tablet-tablet putih kecil berhamburan seperti hujan es miniatur di atas tumpukan kompos kesayangannya – sebuah ekosistem lembap yang dihuni oleh populasi cacing tanah yang sibuk dan, sejauh yang Barnaby tahu, tidak terlalu peduli pada farmakologi manusia.
+
+"Repot betul," gumam Barnaby, ungkapan andalannya untuk bencana skala kecil hingga menengah. Dia memungut beberapa tablet yang paling tidak tertutup lumpur, menelannya dengan bantuan air dari selang kebun (praktik yang tidak direkomendasikan oleh 9 dari 10 dokter, dan dokter kesepuluh mungkin sedang berlibur), dan meninggalkan sisanya. "Biar alam yang mengurus," pikirnya, sebuah filosofi yang biasanya berakhir buruk. Kali ini, filosofi itu tidak hanya berakhir buruk, tapi juga aneh secara spektakuler.
+
+## Administrasi Bawah Tanah dan Aspirin
+
+Bagi komunitas *Lumbricus terrestris* yang mendiami Tumpukan Kompos Sektor 4 Alpha (mereka memiliki sistem penamaan wilayah yang rumit, melibatkan fase bulan dan ketersediaan kulit pisang busuk), kedatangan tablet-tablet putih itu awalnya membingungkan. Sensor kimia mereka mendeteksi sesuatu yang asing, tidak seperti daun busuk yang lezat atau sisa ampas kopi yang menggembirakan. Laporan awal, yang dikomunikasikan melalui getaran tanah yang kompleks, menggambarkan objek tersebut sebagai "kerikil aneh yang rasanya seperti kapur" atau "telur serangga pucat yang mengecewakan".
+
+Kemudian muncullah Cornelius, seekor cacing tanah yang dikenal karena panjangnya yang mengesankan dan kecenderungannya untuk merenungkan makna keberadaan di antara lapisan-lapisan materi organik. Dalam sebuah tindakan yang kemudian dicatat dalam sejarah lisan cacing sebagai "Keberanian Gastronomis Pertama", Cornelius menelan sepotong kecil aspirin.
+
+Efeknya sungguh di luar dugaan. Cornelius tidak hanya merasa... yah, *sesuatu* (konsep 'merasa lebih baik' agak kabur bagi organisme tanpa sistem saraf pusat yang rumit atau tagihan kartu kredit), tetapi dia merasa *terstruktur*. Gerakan menggeliat tanpa tujuan yang telah menjadi ciri khas spesiesnya selama ribuan tahun tiba-tiba terasa sangat tidak efisien. Cornelius mulai mengorganisir. Dia mendesain ulang jaringan terowongan, menerapkan sistem satu arah selama jam sibuk penguraian, dan bahkan mencoba memperkenalkan formulir cuti sakit (yang sebagian besar diabaikan karena sulit menulis tanpa tangan).
+
+Kabar (atau lebih tepatnya, getaran) menyebar lebih cepat daripada jamur pada roti basi. Fragmen aspirin menjadi komoditas panas, mata uang baru di ekonomi bawah tanah. Cacing-cacing yang mengonsumsinya menunjukkan peningkatan efisiensi aerasi tanah sebesar 300% dan mengembangkan obsesi aneh untuk mengklasifikasikan berbagai jenis kotoran berdasarkan tekstur dan potensi komposnya. Tumpukan kompos Barnaby berubah dari tumpukan sampah organik yang menyenangkan menjadi model efisiensi birokratis bawah tanah.
+
+## Munculnya Fraksi dan Spanduk Miniatur
+
+Barnaby, yang tidak menyadari revolusi farmasi yang terjadi di halaman belakang rumahnya, hanya memperhatikan bahwa petunianya tampak luar biasa cerah dan komposnya menghasilkan panas yang mencurigakan. Dia menganggapnya sebagai hasil dari pupuk kandang baru yang dibelinya (yang iklannya menjanjikan "pertumbuhan eksplosif", meskipun tidak merinci *apa* yang akan meledak). Sakit kepalanya telah hilang, tetapi digantikan oleh perasaan samar bahwa tumpukan komposnya mungkin sedang menilai teknik berkebunnya.
+
+Ketegangan mulai muncul di dunia bawah tanah. Fraksi-fraksi cacing yang tidak mendapat akses ke aspirin mulai merasa terpinggirkan. Muncul slogan-slogan seperti "Tanah Untuk Semua Cacing!" dan "Hentikan Elitisme Analgesik!". Barnaby mulai menemukan spanduk-spanduk miniatur yang terbuat dari ranting dan urat daun di dekat tumpukan kompos, bertuliskan tuntutan seperti "Distribusi Kerikil Putih yang Adil!" dan "Kami Menuntut Hak Lembur Dekomposisi!". Dia menganggapnya sebagai ulah anak-anak tetangga yang nakal atau mungkin tupai dengan kecenderungan politik radikal.
+
+Puncaknya terjadi saat Lomba Kebun Tahunan Desa. Kompos Barnaby, yang secara mengejutkan dinominasikan dalam kategori "Tumpukan Paling Bersemangat", mulai bergetar dengan intensitas yang mengkhawatirkan tepat ketika para juri mendekat. Tiba-tiba, permukaan kompos bergolak, dan Cornelius (yang kini menjabat sebagai Direktur Eksekutif Penggalian dan Aerasi) muncul sejenak, menatap para juri dengan ekspresi yang hanya bisa digambarkan sebagai penghinaan invertebrata, sebelum menghilang kembali. Sesaat kemudian, serangkaian lubang udara yang terkoordinasi sempurna muncul di halaman rumput Barnaby, membentuk tulisan: "NEGOSIASI ATAU KOMPOS BERHENTI".
+
+## Akhir dari Sebuah Era (Farmasi Cacing)
+
+Barnaby tidak memenangkan penghargaan apa pun tahun itu, meskipun dia menerima catatan sopan dari panitia yang menyarankan agar komposnya "mengekspresikan pandangan politiknya dengan cara yang tidak terlalu mengganggu lanskap". Merasa sedikit malu dan sangat bingung, Barnaby akhirnya menghubungkan kejadian aneh itu dengan insiden aspirin yang tumpah.
+
+Dia dengan hati-hati mengumpulkan sisa-sisa tablet dari gudang, mempertimbangkan sejenak untuk menegosiasikan perjanjian damai dengan faksi-faksi cacing, tetapi kemudian memutuskan bahwa diplomasi antarspesies terlalu rumit sebelum minum kopi pagi. Dia membuang aspirin itu ke toilet (menyebabkan kebingungan singkat di antara komunitas bakteri pengolah limbah, tapi itu cerita untuk lain waktu).
+
+Tanpa pasokan obat peningkat kinerja mereka, cacing-cacing tanah di tumpukan kompos perlahan kembali ke cara hidup mereka yang anarkis dan kurang terstruktur. Proyek terowongan ambisius ditinggalkan, rapat-rapat dibatalkan, dan spanduk-spanduk protes perlahan terurai kembali menjadi bagian dari tanah. Satu-satunya yang tersisa adalah legenda samar tentang "Masa Pencerahan Putih" dan aroma samar mint yang kadang tercium dari sudut tumpukan kompos tertentu. Petunia Barnaby kembali ke kondisi medioker yang biasa, dan Barnaby memutuskan untuk mencoba parasetamol lain kali. Mungkin disimpan di kamar mandi, seperti orang normal.
+
+---
+**Illustration:** "A comical scene depicting earthworms wearing tiny construction hard hats and holding miniature clipboards, organizing complex tunnel systems within a compost heap. One worm, slightly larger and wearing a makeshift tie made of a leaf vein, is addressing the others from atop a small mound. Scattered white aspirin tablets are visible amongst the soil. In the background, a bewildered gardener (Barnaby) stares at the hyper-organized compost heap with a confused expression."

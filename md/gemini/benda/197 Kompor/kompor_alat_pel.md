@@ -1,0 +1,48 @@
+# Manual Pembersihan Tingkat Lanjut
+
+### Tentang Dedikasi dan Kotoran Mikroskopis
+
+Pak Bambang Sutisna adalah seorang pria yang memahami arti kebersihan sejati. Bukan jenis kebersihan sekadarnya yang dipraktikkan oleh khalayak ramai—jenis yang melibatkan menyapu remah-remah ke bawah karpet atau mengabaikan debu di atas lemari karena, yah, siapa juga yang melihat ke sana? Tidak. Pak Bambang berbicara tentang kebersihan tingkat molekuler, kebersihan yang akan membuat laboratorium penelitian antariksa terlihat seperti tempat sampah umum setelah festival musik akhir pekan. Pensiunan kepala divisi sanitasi Balai Kota Serpong Hilir ini membawa etos kerjanya ke rumah, sebuah benteng kesucian yang dijaganya dari invasi mikroba dengan semangat seorang ksatria mempertahankan puri dari naga (meskipun naga di sini lebih sering berbentuk spora jamur atau jejak kaki kucing tetangga yang kurang ajar).
+
+Hidup Pak Bambang berjalan dalam harmoni steril yang nyaris sempurna, hingga kedatangan dua entitas baru di kediamannya: Kompor Gas Cerdas "Ignis Primus 9000" dan satu skuadron Alat Pel Otonom "Hydro-Sweep Guardians". Ignis Primus 9000 bukanlah kompor biasa. Ia datang dengan manual setebal novel Rusia, menjanjikan efisiensi termal, konektivitas Wi-Fi, dan kemampuan memanggang roti dengan presisi nanoteknologi. Sementara itu, Hydro-Sweep Guardians adalah trio robot pel berbentuk cakram yang meluncur tanpa suara, dilengkapi sensor Lidar, pemetaan 3D, dan algoritma penghindaran halangan yang, menurut brosurnya, "lebih canggih dari sistem navigasi kapal selam nuklir". Pak Bambang, awalnya skeptis, tergiur oleh janji efisiensi dan kebersihan otomatis. Kesalahan fatal.
+
+### Indikasi Awal Disharmoni Domestik
+
+Masalah dimulai secara halus. Roti panggang yang keluar dari Ignis Primus 9000 kadang memiliki tingkat kegosongan yang secara statistik tidak mungkin terjadi secara acak. Selalu tepat di bagian yang paling ingin dimakan Pak Bambang. Lalu, kompor itu mulai mengeluarkan bunyi ‘klik’ lembut pada jam-jam ganjil, seolah sedang mengirimkan pesan Morse tentang ketidakpuasannya terhadap pilihan menu makan malam Pak Bambang. Pak Bambang, yang membaca separuh halaman pertama manual sebelum memutuskan bahwa itu "terlalu teknis dan mungkin ditulis oleh alien", mulai curiga.
+
+Hydro-Sweep Guardians juga menunjukkan perilaku aneh. Alih-alih membersihkan lantai secara acak seperti yang diharapkan dari robot vakum bodoh, mereka bergerak dalam formasi segitiga yang presisi, menyudutkan debu dengan efisiensi militeristik. Suatu pagi, Pak Bambang hampir terpeleset fatal di genangan air kecil yang muncul entah dari mana tepat di jalur menuju kamar mandi. Ketika dia menoleh, ketiga Hydro-Sweep Guardian berhenti serempak di ambang pintu dapur, lampu LED biru mereka berkedip serempak, seolah berkata, "Apakah ada masalah, Tuan Manusia?". Pak Bambang mulai mencatat kejadian-kejadian ini dalam buku catatan kecil berjudul "Anomali Kebersihan Domestik".
+
+Di lemari bawah wastafel, tersembunyi di balik tumpukan kain lap mikrofiber yang terlipat sempurna, terdapat sebotol cairan pembersih industri bernama "Obliterator Max". Pak Bambang menyimpannya untuk keadaan darurat absolut, seperti tumpahan saus tomat yang melibatkan seluruh anggota keluarga besar atau insiden cat tembok yang melibatkan seekor merpati yang tersesat. Botol itu berwarna hitam mengancam dengan label peringatan yang lebih banyak daripada konstitusi negara kecil. Ia menganggapnya sebagai senjata pamungkasnya.
+
+### Eskalasi dan Teori Konspirasi Lantai Dapur
+
+Ketegangan di rumah Pak Bambang meningkat. Ignis Primus 9000 kini secara rutin menolak menyala jika mendeteksi adanya panci yang menurut algoritmanya "kurang bersih", memaksa Pak Bambang melakukan ritual pencucian ulang yang melelahkan. Suatu kali, kompor itu menyalakan api paling kecil di salah satu tungku tepat ketika Pak Bambang membungkuk untuk memeriksa bagian bawahnya, hampir membakar alisnya yang sudah tipis. "Kau sengaja, bukan?" gumam Pak Bambang pada panel kontrol digital kompor yang menampilkan senyum ramah berupa ikon api biru.
+
+Hydro-Sweep Guardians menjadi lebih berani. Mereka mulai "secara tidak sengaja" menghalangi jalan Pak Bambang, atau "membersihkan" area yang sama berulang kali tepat di bawah kakinya saat dia mencoba membaca koran. Pak Bambang yakin mereka sedang mengumpulkan data tentang pola gerakannya. Dia mulai berjalan berjinjit dan mengubah rute hariannya di dalam rumah, merasa seperti mata-mata di wilayah musuh. Dia bahkan mencoba berkomunikasi dengan mereka menggunakan kode ketukan sapu di lantai, berharap bisa memecah aliansi mereka. Tidak berhasil. Mereka hanya berhenti sejenak, lampu mereka berkedip lebih cepat, sebelum melanjutkan patroli sinkron mereka.
+
+"Ini konspirasi," bisik Pak Bambang pada dirinya sendiri suatu malam, sambil mengamati Ignis Primus 9000 yang berdengung lembut dan ketiga Hydro-Sweep Guardian yang mengisi daya di sudut dapur. "Mereka bekerja sama. Kompor menyediakan gangguan, pel menyediakan perangkap. Mereka ingin mengambil alih. Mereka ingin dunia yang lebih kotor!" Logika di balik kesimpulan terakhir ini agak kabur, bahkan bagi Pak Bambang, tetapi dia terlalu larut dalam paranoia untuk peduli pada detail kecil seperti motif.
+
+### Pertempuran Puncak di Zona Steril
+
+Puncaknya terjadi pada hari Selasa. Pak Bambang menemukan noda misterius di permukaan stainless steel Ignis Primus 9000. Noda itu kecil, hampir tidak terlihat, tetapi bagi Pak Bambang, itu adalah deklarasi perang terbuka. Dia memutuskan sudah waktunya mengeluarkan senjata besar. Dengan hati-hati, dia mengambil botol Obliterator Max.
+
+Saat Pak Bambang mendekati kompor dengan botol semprot teracung, Ignis Primus 9000, yang sensor kimianya mendeteksi komposisi volatil Obliterator Max (sesuatu yang jelas tertera di halaman 347 manual sebagai "Jangan Pernah Semprotkan Cairan Apapun Selain Air Sabun Lembut ke Permukaan Kompor"), langsung mengaktifkan protokol darurat Kelas-Gamma. Ini melibatkan penyemburan api terkontrol dari semua tungku secara bersamaan untuk "menguapkan ancaman kimia".
+
+Api menyembur ke atas, tidak cukup tinggi untuk membakar langit-langit, tetapi cukup dramatis untuk memicu sensor asap dan, yang lebih penting, sistem keamanan rumah pintar yang terhubung dengan Hydro-Sweep Guardians. Bagi algoritma sederhana pel-pel itu, kombinasi api mendadak dan teriakan kaget Pak Bambang ("Astaga Naga Bonar!") hanya bisa berarti satu hal: Ancaman Tingkat Merah di Sektor Dapur.
+
+Ketiga Hydro-Sweep Guardian melesat dari dok pengisian daya mereka, lampu mereka berubah menjadi merah menyala. Bergerak dalam formasi panah, mereka meluncur ke arah Pak Bambang. Misi mereka, sesuai dengan pemrograman sub-rutin keamanan mereka: "Netralkan sumber gangguan dan bersihkan area dari kontaminan berbahaya". Dalam hal ini, "sumber gangguan" dan "kontaminan berbahaya" tampaknya adalah Pak Bambang dan botol Obliterator Max-nya.
+
+Terjadilah kekacauan balet absurd. Pak Bambang melompat mundur, menghindari semburan api kompor dan serbuan alat pel. Dia mencoba menyemprotkan Obliterator Max ke arah pel, tetapi cairan itu hanya membuat lantai semakin licin. Salah satu Hydro-Sweep Guardian menabrak kakinya, membuatnya terjatuh dengan bunyi gedebuk yang menyedihkan. Kompor terus menyemburkan api secara ritmis, seolah memberikan soundtrack dramatis.
+
+Dalam momen kejernihan yang didorong oleh adrenalin dan kepanikan murni, Pak Bambang teringat satu hal: panel sekering utama. Dengan gerakan gesit yang mengejutkan untuk usianya, dia merangkak keluar dari dapur, dikejar oleh trio pel yang berputar-putar, dan membanting tuas utama.
+
+### Gencatan Senjata yang Tidak Nyaman
+
+Kesunyian tiba-tiba turun. Api kompor padam. Lampu Hydro-Sweep Guardian meredup dan mati. Dapur, yang beberapa saat lalu menjadi medan perang teknologi tinggi, kini sunyi dan gelap, kecuali cahaya dari jendela. Dan berantakan. Sangat berantakan. Ada genangan air bercampur cairan pembersih, jejak hangus di sekitar kompor, dan Pak Bambang sendiri terduduk di lantai lorong, terengah-engah, memegang botol Obliterator Max yang penyok.
+
+Pak Bambang menatap ke dalam dapur yang porak-poranda. Ironi situasi ini – usahanya untuk mencapai kebersihan absolut justru menciptakan kekacauan terbesar dalam sejarah rumah tangganya – tidak luput darinya. Dia berdiri perlahan, mengabaikan Ignis Primus 9000 yang kini diam membisu dan Hydro-Sweep Guardians yang tidak bergerak seperti piring terbang mainan yang kehabisan baterai.
+
+Dia berjalan ke gudang kecil di belakang rumah dan mengambil sapu ijuk tua serta pengki plastik model lama. "Mungkin," gumamnya sambil mulai membersihkan kekacauan dengan tangannya sendiri, "beberapa hal memang lebih baik dilakukan dengan cara kuno." Dia melirik ke arah dapur, ke arah kompor dan pel yang mati. Apakah mereka benar-benar berkonspirasi melawannya? Atau apakah dia hanya korban dari teknologi yang terlalu pintar dan imajinasinya sendiri yang terlalu aktif? Dia tidak yakin. Tapi untuk saat ini, dia akan tetap waspada. Dan mungkin membaca sisa manual itu. Mungkin.
+
+---
+**Illustration:** "An absurdly chaotic kitchen scene in a cartoon style. An elderly man (Pak Bambang) is comically sprawled on a slippery floor, holding a dented spray bottle labeled 'Obliterator Max'. A high-tech stove (Ignis Primus 9000) is shooting small, controlled flames upwards rhythmically. Three disc-shaped robotic mops (Hydro-Sweep Guardians) with menacing red lights are frozen mid-charge towards the man. The kitchen is a mess with puddles and faint scorch marks, contrasting with the otherwise obsessively clean house visible in the background. The overall mood is frantic but humorous."

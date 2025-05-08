@@ -1,0 +1,42 @@
+# Perihal Kartu Raja Dan Jari Lengket Berkilau
+
+## Di Mana Keberuntungan Memilih untuk Menguap
+
+Barnaby Buttercup bukanlah nama yang diasosiasikan orang dengan kemenangan gemilang, strategi brilian, atau bahkan sekadar keberuntungan sesaat yang menyenangkan. Nama Barnaby Buttercup lebih sering diasosiasikan dengan noda saus misterius di kemeja, ekspresi wajah yang permanen seperti baru saja menelan lalat, dan serangkaian kekalahan dalam permainan kartu yang begitu konsisten hingga hampir bisa dianggap sebagai bentuk seni tersendiri. Spesialisasinya adalah varian permainan yang sangat tidak populer dan membingungkan bernama "Poker Pensiunan Paralel", sebuah permainan yang aturan-aturannya tampaknya berubah tergantung pada fase bulan dan kadar gula darah pemain tertua di meja.
+
+Ia menghabiskan sebagian besar malamnya di "Sekop Berkarat", sebuah klub bawah tanah yang penerangannya begitu buruk sehingga para pemain sering kali secara tidak sengaja bertaruh menggunakan kancing mantel atau potongan roti bakar basi. Klub ini dijalankan oleh seorang pria bernama Reginald Piffle, yang dedikasinya pada birokrasi hanya dilampaui oleh koleksi dasi kupu-kupunya yang luar biasa norak. Reginald membawa buku peraturan klub setebal kamus berukuran sedang ke mana-mana, siap mengutip pasal obskur tentang "Penggunaan Serbet yang Tidak Tepat sebagai Alat Pengalih Perhatian" atau "Konsekuensi Hukum dari Bersin Terlalu Keras Selama Fase Pembagian Kartu".
+
+Suatu Selasa malam yang lembap, setelah menderita kekalahan telak yang melibatkan seekor kucing liar yang melompat ke meja dan memakan kartu As andalannya, Barnaby menyeret dirinya ke lorong belakang klub. Di sanalah, di antara tumpukan botol kosong dan selebaran promosi untuk kelas yoga kambing yang gagal, ia menemukan setumpuk kartu remi tua. Dek itu terasa aneh, lebih berat dari biasanya, dan sedikit berbau seperti ozon dan keputusasaan. Kartu paling atas adalah Raja Keriting, yang entah bagaimana terasa hangat di tangannya. Merasa ini adalah semacam pertanda kosmik (atau mungkin hanya sisa panas dari mesin pendingin yang rusak di dekatnya), Barnaby memasukkan kartu Raja itu ke sakunya. Jimat baru, pikirnya. Tidak ada salahnya mencoba.
+
+## Ketika Sentuhan Menjadi Masalah Serius
+
+Kehidupan Barnaby tidak berubah drastis setelah penemuan itu. Dia masih kalah. Namun, sesuatu yang aneh mulai terjadi. Setiap kali Barnaby merasa sangat gugup atau sangat berharap (dua kondisi yang sering tumpang tindih dalam karir judinya), dan secara tidak sengaja menyentuh kartu Raja Keriting di sakunya, kartu *lain* yang sedang ia pegang – atau, dalam satu insiden yang sangat canggung, gelas limun milik lawannya – akan mulai berkilauan. Bukan kilauan biasa, tetapi kilauan keemasan yang solid dan tak salah lagi.
+
+Awalnya, ini tampak seperti berkah. Kartu remi berlapis emas tipis? Kolektor akan membayar mahal! Barnaby berhasil menjual beberapa kartu "berubah" ini kepada seorang kolektor eksentrik bernama Esmeralda Pinscher, yang percaya bahwa kartu-kartu itu adalah artefak dari peradaban Atlantis yang hilang (yang rupanya sangat menyukai permainan Solitaire). Barnaby berhasil melunasi tunggakan sewa dan bahkan membeli sepasang kaus kaki baru tanpa lubang.
+
+Namun, "berkah" itu dengan cepat berubah menjadi kutukan praktis. Kartu berlapis emas, meskipun tipis, menjadi kaku dan sulit dikocok. Mereka juga jadi lebih berat, memberikan keunggulan yang tidak adil (atau sangat adil, tergantung sudut pandang Anda) kepada lawan yang bisa menebak kartu apa yang dipegangnya hanya dengan melihat seberapa miring meja permainannya. Lebih buruk lagi, kilauannya membuat kartunya terlihat jelas dari seberang ruangan, bahkan dalam pencahayaan redup "Sekop Berkarat". Barnaby dijuluki "Barnaby Jari Emas", bukan karena keahliannya, tetapi karena kemampuannya yang luar biasa untuk merusak properti klub kartu demi kartu.
+
+Reginald Piffle, tentu saja, tidak senang. Dia mulai menagih Barnaby "biaya kerusakan properti klub akibat fenomena alkimia tak terduga", mengutip pasal 1138-C ayat 7 dari buku peraturannya yang berharga. Esmeralda Pinscher juga mulai curiga ketika lapisan emas di salah satu kartunya terkelupas setelah dia mencoba membersihkannya dengan semir sepatu. Rumor mulai beredar: Barnaby dikutuk, Barnaby adalah penyihir gagal, Barnaby diam-diam bekerja untuk pabrik cat semprot.
+
+## Turnamen Tahunan dan Kekacauan Tak Terhindarkan
+
+Puncak dari semua ini terjadi selama Turnamen Poker Pensiunan Paralel Tahunan "Sekop Berkarat". Hadiah utamanya sangat menggiurkan: voucher belanja supermarket senilai lima puluh ribu rupiah dan hak untuk memilih musik latar klub selama seminggu penuh. Barnaby terpaksa ikut; Reginald mengancam akan menyita koleksi tutup botol langka miliknya jika dia tidak melunasi denda "kerusakan emas"-nya.
+
+Malam itu penuh ketegangan. Esmeralda Pinscher muncul, mengenakan kacamata hitam di dalam ruangan dan membawa tas jinjing yang tampak mencurigakan. Reginald Piffle mondar-mandir dengan buku peraturannya terbuka di halaman "Prosedur Darurat: Transformasi Material Spontan". Barnaby berkeringat deras, mencoba untuk tidak menyentuh Raja Keriting di sakunya, yang terasa semakin panas.
+
+Di babak final, saat Barnaby memegang kartu yang berpotensi menang (sebuah Tiga Sekop dan harapan yang rapuh), Esmeralda tiba-tiba melompat, mencoba merebut kartu Raja Keriting dari saku Barnaby. Terjadi perebutan singkat yang melibatkan banyak teriakan, siku yang saling menyenggol, dan tumpahnya semangkuk kacang asin. Dalam kepanikannya, tangan Barnaby yang berkeringat, sambil masih memegang kartu Raja Keriting terkutuk itu, secara tidak sengaja menepis buku peraturan Reginald Piffle.
+
+Dan kemudian, keajaiban (atau bencana, tergantung siapa yang Anda tanya) terjadi. Buku peraturan tebal itu mulai berkilauan hebat. Seluruh permukaannya berubah menjadi emas yang menyilaukan. Semua orang terkesiap. Reginald Piffle menatap buku kesayangannya dengan campuran horor dan kekaguman.
+
+Lalu, buku itu hancur. Bukan meledak, tapi lebih seperti biskuit basi yang diremukkan. Berubah menjadi tumpukan debu emas yang beterbangan sebentar sebelum mengendap di lantai yang lengket. Keheningan total menyelimuti ruangan, hanya dipecahkan oleh suara isak tangis tertahan Reginald Piffle.
+
+## Penjelasan yang Kurang Memuaskan Tapi Cukup Logis
+
+Investigasi pasca-insiden (yang dipimpin oleh petugas kebersihan klub yang sangat bosan) mengungkapkan kebenaran yang agak antiklimaks. Kartu Raja Keriting itu ternyata adalah bagian dari promosi gagal untuk merek cat semprot "Kilau Emas Instan" beberapa tahun lalu. Lapisan cat emas murahannya akan sedikit luntur dan menjadi lengket jika terkena panas dan kelembapan – seperti keringat panik seorang penjudi yang kalah. Barnaby, dengan tangannya yang selalu berkeringat, secara tidak sengaja mentransfer lapisan tipis cat lengket ini ke kartu lain, gelas limun, dan akhirnya, sampul buku peraturan Reginald yang terbuat dari bahan kulit imitasi yang sangat reseptif terhadap cat murahan. "Sentuhan Emas" hanyalah kasus transfer cat yang sangat spesifik dan kurang higienis.
+
+Barnaby didiskualifikasi dari turnamen karena "menyebabkan disintegrasi properti klub melalui reaksi kimia tak terduga", tetapi Reginald, yang terlalu patah hati (dan tidak lagi memiliki buku peraturan untuk dirujuk), membatalkan semua dendanya. Esmeralda Pinscher diamankan setelah mencoba menyapu debu emas palsu ke dalam tas jinjingnya.
+
+Barnaby Buttercup meninggalkan "Sekop Berkarat" malam itu sebagai pria yang sedikit lebih bijak, atau setidaknya pria yang tahu bahwa tidak semua yang berkilau itu emas, terutama jika berasal dari tempat sampah di belakang klub judi kumuh. Dia memutuskan untuk beralih ke bingo. Setidaknya di sana, satu-satunya hal yang bisa berubah warna adalah wajahnya karena menahan napas terlalu lama. Dunia, pikirnya, penuh dengan misteri yang aneh, tetapi sebagian besar mungkin hanya karena cat murahan.
+
+---
+**Illustration:** "A dimly lit, grimy poker club backroom. In the center, a man with a perpetually bewildered expression (Barnaby) accidentally touches a ridiculously thick rulebook held by a stuffy man in a bow tie (Reginald). The rulebook is spectacularly crumbling into golden dust, mid-disintegration. Another eccentric woman (Esmeralda) in sunglasses is sneakily trying to scoop the golden dust into her handbag, while stray cats watch indifferently from the corners. The overall mood is chaotic, absurd, and slightly pathetic."

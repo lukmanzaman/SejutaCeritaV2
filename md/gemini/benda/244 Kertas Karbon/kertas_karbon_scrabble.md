@@ -1,0 +1,40 @@
+# Turnamen Aksara Hitam Pekat
+
+## Insiden Pendaftaran yang Kurang Tepat
+
+Barnaby Bumble tidak pernah bermaksud mengikuti Kejuaraan Scrabble Tingkat Kecamatan Ganjil Tahunan ke-47. Niat awalnya, yang didorong oleh perut keroncongan dan desas-desus tentang biskuit gratis, adalah menghadiri acara "Cicip Rasa Biskuit Inovatif" yang, menurut pamflet kumal yang ditemukannya terselip di bawah wiper mobilnya, diadakan di aula serbaguna kelurahan. Namun, karena kombinasi tulisan tangan panitia yang mirip cakar ayam mabuk dan kecenderungan Barnaby untuk membaca sambil berjalan dengan mata setengah terpejam, ia malah berakhir di ruangan sebelah. Ruangan ini, alih-alih dipenuhi aroma mentega dan gula, justru berbau debu, kapur barus, dan sesuatu yang samar-samar seperti keputusasaan kompetitif.
+
+Di meja pendaftaran, seorang wanita dengan kacamata setebal dasar botol soda dan rambut disanggul begitu kencang hingga alisnya tertarik ke atas secara permanen, menatapnya tajam. "Nama?" desisnya, menyodorkan formulir rangkap tiga yang tampak lebih kuno dari kalender Aztec.
+"Barnaby Bumble," jawab Barnaby, matanya masih mencari-cari tanda-tanda keberadaan biskuit. "Apakah ini... tempatnya?"
+"Tempat apa lagi?" balas wanita itu, yang kemudian diketahui bernama Agnes Periwinkle, juara bertahan 17 kali berturut-turut. "Isi. Bagian B dan C untuk arsip. Gunakan kertas karbon yang disediakan. Jangan sampai miring." Ia menunjuk tumpukan kertas tipis berwarna biru kehitaman dengan tatapan penuh ancaman. Kertas karbon. Barnaby samar-samar ingat kakeknya pernah menggunakan benda itu untuk menyalin tagihan listrik di tahun 1983.
+
+Sebelum Barnaby sempat mengklarifikasi kesalahpahaman tentang biskuit, seorang pria kurus dengan kumis melintang yang tampak seolah-olah bisa lepas kapan saja—Mr. Pootle, ketua panitia—menepuk pundaknya. "Selamat datang, Tuan Bumble! Peserta baru selalu menyegarkan. Pastikan Formulir Skor Rangkap Tiga Karbonasi (FSRTK) Anda terisi dengan benar. Kami sangat ketat soal FSRTK." Di sebelahnya, Mrs. Dibble, bendahara panitia yang gerakannya selambat glasier mencair, mengangguk setuju dengan khidmat. Barnaby, terlalu sopan untuk kabur, akhirnya menandatangani formulir dan mendapati dirinya duduk di depan papan Scrabble kayu yang sudah lapuk, berhadapan dengan Agnes Periwinkle yang memelototinya seolah ia baru saja mencuri huruf 'Q' terakhir di dunia.
+
+## Keajaiban Kata-Kata yang Tak Disengaja
+
+Permainan dimulai. Barnaby, yang pengetahuan Scrabble-nya terbatas pada fakta bahwa itu melibatkan huruf dan papan, merasa sangat tidak pada tempatnya. Agnes membuka permainan dengan kata "KARMA" (10 poin), menuliskannya dengan hati-hati di FSRTK, memastikan setiap salinan karbonnya sempurna. Barnaby menarik tujuh huruf pertamanya: Z, X, Q, J, K, V, Y. Kombinasi yang mengerikan. Ia menatap huruf-huruf itu, lalu ke papan, lalu ke formulir FSRTK yang tergeletak di sampingnya, di bawah sorotan lampu neon 60 watt yang berkedip-kedip. Entah mengapa, sekelebat bayangan samar pada salinan karbon formulir itu seperti membentuk pola aneh di sudut matanya. Iseng, ia menyusun "ZYXWV" (jika itu sebuah kata) tapi kemudian, seperti mendapat ilham dari sumber yang tak diketahui (mungkin sisa harapan tentang biskuit), ia malah meletakkan "ZYZZYVA".
+
+Keheningan melanda meja. Mr. Pootle menjatuhkan penanya. Mrs. Dibble tersedak teh tawarnya. Agnes menatap papan, lalu ke Barnaby, lalu kembali ke papan, wajahnya memerah padam. "ZYZZYVA?" desisnya. "Itu... itu 101 poin! Itu bahkan bukan kata sungguhan!"
+Mr. Pootle buru-buru membuka kamus resmi turnamen setebal batu bata. Setelah lima menit membolak-balik halaman dengan jari gemetar, ia mengumumkan, "Sah! Zyzzyva, sejenis kumbang Amerika Selatan. Luar biasa, Tuan Bumble!"
+Barnaby hanya bisa mengangkat bahu. "Oh, benarkah? Saya kira itu nama saus salad."
+
+Keanehan berlanjut. Setiap kali giliran Barnaby, ia akan menatap FSRTK dengan kertas karbonnya yang kusam, lalu secara ajaib menyusun kata-kata obskur seperti "QUIXOTRY", "MUZJIKS", atau "SYZYGY", seringkali menggunakan semua tujuh hurufnya untuk bonus 50 poin. Skornya meroket. Agnes semakin curiga. Ia menuduh Barnaby menyembunyikan kamus di balik kaus kakinya (Barnaby memang memakai kaus kaki belang, tapi tidak ada kamus di sana), menggunakan kode morse dengan kedipan mata (mata Barnaby memang berkedip, tapi itu karena lampu neon yang menyilaukan), bahkan berkomunikasi secara telepatis dengan kecoa di sudut ruangan (kecoa itu tampak tidak tertarik).
+
+Sementara Agnes sibuk menyusun teori konspirasi, Mr. Pootle dan Mrs. Dibble mulai panik karena alasan lain. "Persediaan FSRTK kita menipis, Pootle!" bisik Mrs. Dibble cemas. "Merk 'Smudgemaster Deluxe' ini sudah tidak diproduksi sejak 1978! Bagaimana kalau kertas karbonnya habis sebelum final?" Mr. Pootle memucat. Prosedur adalah segalanya. Turnamen tanpa FSRTK yang sah adalah anarki.
+
+## Wahyu Kimiawi Kertas Karbon
+
+Di babak semifinal, ketegangan mencapai puncaknya. Barnaby, sekali lagi menatap formulir FSRTK-nya, hendak meletakkan kata "FLUMMOXED". Tiba-tiba, seorang pria tua dengan jaket tweed dan kaca pembesar menggantung di lehernya—yang ternyata adalah Dr. Alistair Finch, seorang sejarawan alat tulis keliling yang secara kebetulan mampir karena mengira ada pameran mesin tik antik—menyela.
+
+"Permisi," katanya, mendekat ke meja Barnaby dan mengendus kertas karbon Smudgemaster Deluxe itu. "Ah, ya! Smudgemaster Deluxe, formulasi pra-1979! Saya kenal aroma khas senyawa *dimethyl-fiddlestick* itu di mana saja!"
+Semua mata tertuju padanya. "Senyawa apa?" tanya Mr. Pootle.
+"Dimethyl-fiddlestick," jelas Dr. Finch dengan antusias. "Digunakan untuk meningkatkan kepekatan salinan. Tapi punya efek samping yang aneh. Jika terkena panas tertentu—seperti dari lampu neon tua itu—dan bersentuhan dengan pernis berbasis *linseed oil* yang umum digunakan pada papan Scrabble vintage era 60-an seperti ini, ia bisa bereaksi dengan residu sidik jari dan... yah, secara halus 'menyarankan' pola acak yang mungkin secara kebetulan menyerupai huruf atau kata bagi pengamat yang perseptif!" Ia menunjuk ke formulir Barnaby. "Lihat noda samar ini? Di bawah cahaya yang tepat, hampir seperti ada tulisan 'FLUMMOXED', bukan?"
+
+Semua orang terdiam. Jadi, Barnaby tidak curang. Ia hanya secara tidak sengaja mengalami semacam clairvoyance kimiawi yang dipicu oleh kombinasi kertas karbon usang, papan Scrabble tua, lampu neon rusak, dan mungkin sedikit sisa minyak dari biskuit imajiner di jarinya.
+
+Agnes tampak hancur. Bukan karena dikalahkan, tapi karena penjelasannya begitu... membosankan dan tidak melibatkan konspirasi tingkat tinggi. Mr. Pootle dan Mrs. Dibble bertukar pandang lega. "Karena adanya interferensi kimiawi tak terduga yang melibatkan alat tulis vintage," umum Mr. Pootle dengan nada resmi, "Kejuaraan Scrabble Tingkat Kecamatan Ganjil Tahunan ke-47 dinyatakan... batal demi hukum!"
+
+Barnaby, yang masih belum sepenuhnya paham, hanya mengangkat bahu. Setidaknya ia tidak perlu mengisi formulir FSRTK lagi. Ia bangkit, merapikan kaus kakinya, dan berjalan keluar aula, masih bertanya-tanya apakah acara cicip biskuit di sebelah sudah selesai. Di belakangnya, Dr. Alistair Finch dengan gembira mengumpulkan sisa kertas karbon Smudgemaster Deluxe sebagai artefak berharga.
+
+---
+**Illustration:** "A bewildered man wearing mismatched socks (Barnaby Bumble) staring blankly at a Scrabble board covered in ridiculously high-scoring obscure words, while an angry woman with extremely tight hair bun (Agnes Periwinkle) points accusingly at him. Next to the board is a messy pile of old-fashioned triplicate carbon paper forms (FSRTK) under a flickering neon light. In the background, two fussy elderly officials (Mr. Pootle & Mrs. Dibble) look panicked at the dwindling stack of carbon paper, ignoring the game itself. A tiny historian with a magnifying glass sniffs one of the carbon papers enthusiastically. The overall mood is dusty, bureaucratic, and absurdly intense."
