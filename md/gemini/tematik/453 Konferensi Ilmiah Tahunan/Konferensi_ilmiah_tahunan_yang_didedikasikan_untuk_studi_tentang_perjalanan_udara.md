@@ -1,0 +1,117 @@
+# Simposium Sengit Seputar Sandaran Tangan
+
+## Kedatangan Para Cendekiawan Aneh
+
+Hotel Melati Kusam Bintang Tiga Setengah (bintang setengahnya masih dalam proses banding di Dewan Perhotelan Absurditas Lokal) biasanya hanya ramai saat musim kawin capung regional atau ketika ada diskon besar-besaran untuk paket menginap-plus-voucher-pijat-refleksi-agak-meragukan. Namun, hari ini lobi hotel berdengung dengan energi yang berbeda, semacam getaran intelektual yang dibalut kecanggungan sosial dan aroma samar cairan pembersih lantai beraroma pinus yang terlalu bersemangat. Ini adalah hari pertama Konferensi Tahunan ke-7 Studi Lanjut Perilaku Aerodinamis Objek Kecil di Lingkungan Bertekanan dan Implikasinya Terhadap Kewarasan Penumpang, atau yang oleh para pesertanya disingkat dengan penuh kasih sayang (dan sedikit putus asa) sebagai KTSPAPOKLBPITKP. Tema tahun ini: Perjalanan Udara.
+
+Pak Tikno, manajer hotel yang rambutnya mulai menunjukkan tanda-tanda menyerah pada gravitasi dan stres, berdiri di dekat meja resepsionis, memegang clipboard dengan cengkeraman yang bisa menghancurkan kenari. Di clipboard itu tercantum daftar permintaan aneh dari para peserta yang sudah datang: satu kamar minta dipasangi peredam suara level studio rekaman untuk "meditasi mendalam tentang frekuensi dengung mesin jet tipe GXR-700", satu lagi meminta akses 24 jam ke dapur untuk "eksperimen mandiri replikasi rasa otentik roti lapis maskapai penerbangan tahun 1987", dan permintaan yang paling membingungkan, datang dari Profesor Gerimis Santosa, adalah izin untuk melakukan "uji tumbukan terkontrol skala mikro menggunakan legum pilihan" di area balkon aula serbaguna. Pak Tikno menghela napas panjang yang terdengar seperti ban kempes perlahan. Ia curiga konferensi ini akan lebih buruk dari insiden invasi bekicot tahun lalu.
+
+Profesor Gerimis Santosa sendiri baru saja tiba, menyeret sebuah koper yang tampak mencurigakan berat dan mengeluarkan bunyi klontang-klontang ritmis setiap kali rodanya membentur ubin lobi yang sedikit tidak rata. Beliau adalah seorang pria paruh baya dengan kacamata setebal dasar botol soda dan antusiasme yang menular (atau mungkin hanya alergi musiman) terhadap segala sesuatu yang berkaitan dengan fisika partikel makanan ringan gratis di pesawat. "Ah, Pak Tikno!" serunya, suaranya sedikit terlalu keras untuk suasana lobi yang tenang. "Fasilitas balkon sudah siap untuk kalibrasi awal? Vektor tumbukan kacang sangat sensitif terhadap kondisi angin mikro lokal, Anda tahu."
+
+Pak Tikno hanya bisa mengangguk lemah, membayangkan skenario terburuk melibatkan kacang berhamburan, tamu lain mengeluh, dan kemungkinan tuntutan hukum dari Asosiasi Pelestari Balkon Bersih. Sebelum ia sempat merangkai kalimat penolakan yang sopan namun tegas, perhatiannya (dan perhatian Profesor Santosa) teralih oleh kedatangan Dr. Lembayung Senja.
+
+Dr. Senja melangkah masuk dengan keanggunan predator yang sedikit kelebihan kafein. Beliau adalah pakar terkemuka (setidaknya di lingkarannya sendiri) dalam bidang "Psiko-Geografi Ruang Pribadi Vertikal dan Perebutan Dominasi Sandaran Tangan Lintas Kelas Kabin." Pakaiannya serba ungu, dari sepatu bot hingga jepit rambut berbentuk miniatur kursi pesawat. Tatapannya tajam, seolah mampu memindai medan energi tak kasat mata di sekitar sandaran tangan kursi lobi. "Gerimis," desisnya, nadanya dingin seperti udara kabin di ketinggian jelajah. "Masih berkutat dengan kudapanmu yang remeh itu?"
+
+"Lembayung," balas Profesor Santosa, senyumnya tipis. "Penelitian fundamental tentang interaksi kuantum kacang pada tekanan rendah bukanlah hal remeh. Tidak seperti, katakanlah, mengukur tingkat kecemasan pasif-agresif yang terpancar dari siku penumpang kelas ekonomi."
+
+Ketegangan di antara keduanya begitu kental hingga Pak Tikno merasa bisa mengirisnya dengan kartu kunci kamar. Persaingan akademis antara Santosa (Fisika Kacang) dan Senja (Sosiologi Sandaran Tangan) sudah melegenda di kalangan peserta KTSPAPOKLBPITKP. Mereka adalah dua kutub magnet yang berlawanan dalam studi absurditas penerbangan.
+
+Di sudut lain lobi, sebuah pot palem besar tampak sedikit bergetar. Tak ada yang memperhatikan. Pot itu sedikit lebih besar dari pot palem lainnya dan posisinya agak canggung, menghalangi sebagian poster selamat datang konferensi.
+
+Sementara itu, di aula serbaguna "Anggrek Mekar" (yang ironisnya tidak memiliki satu pun anggrek, mekar atau tidak), persiapan teknis sedang berlangsung. Seorang teknisi muda bernama Dodo sedang bergulat dengan proyektor LCD tua yang tampaknya memiliki kehendak sendiri. Setiap kali dinyalakan, alih-alih menampilkan logo konferensi atau latar belakang biru generik, proyektor itu malah memancarkan gambar-gambar aneh secara acak: diagram sirkuit yang rumit, pola geometris mirip mandala, sesekali gambar kucing mengenakan topi pilot, lalu kembali ke layar biru kosong seolah tidak terjadi apa-apa. Dodo sudah mencoba memukulnya (metode perbaikan standar untuk teknologi era itu), mencabut dan memasang kembali kabelnya, bahkan membisikkan kata-kata penyemangat, tetapi proyektor itu tetap bandel. "Mungkin kena virus," gumam Dodo pada dirinya sendiri, tidak menyadari bahwa 'virus' itu mungkin lebih terorganisir daripada yang ia kira. Ia memutuskan untuk mengabaikannya sementara waktu; mungkin nanti akan normal sendiri. Lagi pula, siapa yang akan memperhatikan gambar kucing terbang di tengah presentasi tentang turbulensi mikro di sekitar troli minuman?
+
+## Sesi Pembuka dan Bencana Kacang Kuantum
+
+Konferensi dibuka secara resmi oleh Dr. Purnomo Wibisono, seorang pria dengan kumis lebat yang tampaknya memiliki medan gravitasinya sendiri, menarik perhatian (dan sesekali serbet kertas) dari orang-orang di sekitarnya. Beliau adalah Ketua Panitia KTSPAPOKLBPITKP seumur hidup (karena tidak ada orang lain yang cukup gila untuk mau mengambil alih jabatan tersebut). Pidato pembukaannya, yang seharusnya singkat dan membangkitkan semangat, malah berubah menjadi ceramah satu jam yang bertele-tele tentang sejarah evolusi baki lipat, lengkap dengan diagram komparatif antara model tahun 1973 dan 1998. Sebagian besar peserta mulai menunjukkan gejala tatapan kosong yang biasanya hanya terlihat pada penerbangan lintas benua tanpa hiburan dalam pesawat.
+
+Proyektor di belakang Dr. Wibisono sesekali berkedip, menampilkan sepersekian detik gambar roda gigi jam yang rumit sebelum kembali ke slide presentasi tentang "Resistensi Material Baki Terhadap Tumpahan Kopi Panas". Tak ada yang berkomentar. Mungkin itu bagian dari presentasi. Atau mungkin efek samping dari terlalu lama menatap grafik kepadatan polimer.
+
+Pembicara pertama setelah pidato pembukaan adalah Profesor Gerimis Santosa. Antusiasme kembali membuncah di aula (setidaknya di kalangan faksi pro-kacang). Judul presentasinya: "Melampaui Model Standar: Pengamatan Awal Efek Terowongan Kuantum Spontan pada Arachis Hypogaea yang Diberi Perlakuan Tekanan Kabin Simulasi". Dengan kata lain, apa yang terjadi pada kacang di pesawat jika Anda memikirkannya terlalu keras.
+
+Profesor Santosa memulai dengan menjelaskan metodologinya yang melibatkan "akselerator partikel legum mini" rakitan sendiri (yang tampak mencurigakan seperti blender dimodifikasi) dan "detektor anomali kacang" (sebuah hamster bernama Einstein di dalam sangkar dengan sensor gerak). Aula hening, sebagian karena kagum, sebagian besar karena bingung.
+
+"Dan sekarang," kata Profesor Santosa dengan dramatis, "untuk demonstrasi langsung!" Ia mengeluarkan sekantong kacang panggang premium (garansi kesegaran maskapai bintang lima, katanya) dan sebuah alat aneh yang mirip ketapel presisi tinggi yang diarahkan ke dinding aula yang dilapisi kain beludru merah marun. "Kita akan mengamati kemungkinan kecil, namun secara teoretis tak terhindarkan, bahwa satu dari kacang ini akan menembus penghalang potensial kain beludru ini melalui efek terowongan kuantum murni!"
+
+Pak Tikno, yang berdiri di belakang aula, merasakan firasat buruknya semakin menjadi kenyataan. Ia bisa melihat potensi kerusakan kain beludru, belum lagi potensi kacang nyasar mengenai salah satu peserta terhormat.
+
+Profesor Santosa menarik pelatuk ketapelnya. Satu butir kacang melesat. Alih-alih menancap atau memantul dari kain beludru, kacang itu... lenyap. Lenyap begitu saja di udara, sekitar satu jengkal sebelum mencapai dinding. Keheningan melanda aula. Lalu, tiba-tiba, dari langit-langit di atas meja kopi di tengah aula, turun hujan kacang. Bukan satu, tapi ratusan, mungkin ribuan kacang identik, menghujani para peserta di barisan depan.
+
+Kekacauan pun pecah. Beberapa akademisi mencoba menangkap kacang-kacang itu untuk "analisis mendalam", yang lain berteriak karena alergi, dan Dr. Lembayung Senja terlihat mencatat dengan penuh semangat, menggumamkan sesuatu tentang "manifestasi spasial kecemasan kolektif yang diinduksi legum".
+
+Di tengah keributan, proyektor kembali berulah. Kali ini menampilkan diagram yang jelas tentang sistem ventilasi Hotel Melati Kusam, dengan satu saluran tertentu ditandai dengan simbol petir kecil. Kemudian gambar itu hilang, digantikan logo KTSPAPOKLBPITKP yang berputar-putar. Dodo sang teknisi hanya menggaruk kepalanya, mengira itu mungkin efek samping dari fluktuasi listrik akibat teriakan massal.
+
+Profesor Santosa sendiri tampak gembira sekaligus bingung. "Luar biasa! Efek penggandaan kuantum spontan! Jauh melampaui prediksi! Saya butuh lebih banyak data!" serunya, mulai menembakkan lebih banyak kacang ke arah dinding, menyebabkan lebih banyak hujan kacang lokal di berbagai titik acak di aula.
+
+Pak Tikno akhirnya tak tahan lagi. Ia berlari ke depan, mencoba merebut ketapel dari Profesor Santosa. Terjadilah perebutan singkat yang berakhir dengan Pak Tikno secara tidak sengaja menembakkan sebutir kacang ke arah proyektor. Anehnya, kacang itu juga lenyap sebelum mengenai lensa, dan sebagai gantinya, lampu gantung kristal imitasi di tengah aula mulai berkedip-kedip dengan pola Morse yang membingungkan sebelum akhirnya padam total, meninggalkan aula dalam kegelapan parsial yang hanya diterangi cahaya darurat dan kilatan analisis dari kacamata para akademisi.
+
+Di sudut ruangan, pot palem besar sedikit bergoyang lagi. Sebuah tangan bersarung hitam tipis terlihat sesaat menarik kembali sebuah alat kecil mirip laser pointer dari balik daun palem, sebelum menghilang kembali.
+
+## Pertempuran Sandaran Tangan dan Sabotase Halus
+
+Sesi sore didominasi oleh presentasi Dr. Lembayung Senja yang sangat dinanti-nantikan, berjudul: "Hegemoni Siku dan Perang Dingin Sandaran Tangan: Analisis Fenomenologis Klaim Teritorial di Ketinggian 35.000 Kaki". Aula kembali penuh, meskipun beberapa peserta masih membersihkan sisa-sisa kacang dari rambut mereka dan suasana sedikit tegang karena insiden pagi hari dan pencahayaan aula yang kini remang-remang akibat lampu gantung yang mogok.
+
+Dr. Senja, dengan gaya teatrikalnya yang khas, memulai dengan membagi denah kabin pesawat imajiner di layar (kali ini proyektor bekerja sama, meskipun sesekali masih menampilkan artefak visual aneh berupa denah pipa ledeng hotel). Ia menguraikan teorinya tentang "Zona Pengaruh Siku" (ZPS) dan "Indeks Agresi Pasif Sandaran Tangan" (IAPST).
+
+"Sandaran tangan," jelas Dr. Senja, suaranya bergema di aula yang hening, "bukanlah sekadar pembatas fisik. Ia adalah medan pertempuran psikologis, arena kontes kehendak yang halus namun brutal. Setiap milimeter persegi yang diklaim adalah kemenangan, setiap sentimeter yang direbut kembali adalah deklarasi perang dingin!"
+
+Ia menampilkan studi kasus: "Insiden Penerbangan QZ-774", di mana perebutan sandaran tangan antara penumpang di kursi 17B dan 17C diduga menyebabkan pergeseran halus dalam medan energi kolektif kabin, yang berkorelasi (menurut analisis Dr. Senja yang melibatkan perhitungan rumit dan sedikit interpretasi astrologi) dengan keterlambatan kedatangan selama 7 menit 13 detik.
+
+Argumennya begitu meyakinkan (atau mungkin hanya begitu membingungkan) sehingga beberapa peserta mulai saling melirik siku tetangga mereka dengan curiga. Sebuah bisik-bisik tegang menyebar di barisan tengah ketika seseorang secara tidak sengaja menyenggol sandaran tangan kursi sebelahnya.
+
+Untuk mendramatisir poinnya, Dr. Senja meminta dua sukarelawan (yang dipilih secara 'acak', meskipun keduanya tampak seperti pendukung setianya dari Institut Studi Sandaran Tangan Terapan) untuk naik ke panggung dan memeragakan "manuver klaim sandaran tangan tingkat lanjut". Demonstrasi ini melibatkan serangkaian gerakan siku yang halus, tatapan penuh makna, dan penggunaan strategis majalah penerbangan sebagai perisai psikologis.
+
+Namun, keadaan mulai memanas ketika sesi tanya jawab dibuka. Seorang peserta dari aliran pemikiran yang berlawanan (kelompok "Ergonomi Murni Mengalahkan Psiko-Geografi") mempertanyakan validitas IAPST, mengklaim bahwa itu semua hanyalah proyeksi antropomorfik terhadap benda mati. Perdebatan sengit pun terjadi, dengan istilah-istilah seperti "determinisme siku", "niat sandaran tangan", dan "energi kinetik pasif-agresif" dilontarkan seperti anak panah verbal.
+
+Di tengah perdebatan yang memanas, proyektor kembali berulah. Kali ini, ia menampilkan peta area sekitar hotel, dengan tanda X besar di lokasi sebuah kedai kopi independen kecil bernama "Kopi Klotok Kosmik". Kemudian, layar menampilkan serangkaian angka biner yang panjang sebelum kembali ke logo konferensi. Lagi-lagi, tak ada yang terlalu memperhatikan, terlalu sibuk berdebat tentang apakah sandaran tangan memiliki kesadaran kuantum atau tidak.
+
+Sementara itu, sabotase halus terus berlanjut tanpa terdeteksi. Mesin kopi di luar aula tiba-tiba mulai mengeluarkan air garam hangat alih-alih kopi. Jadwal sesi berikutnya secara misterius tertukar di papan pengumuman, menyebabkan kebingungan massal. Mikrofon Dr. Purnomo Wibisono saat mencoba menenangkan massa tiba-tiba mengeluarkan suara feedback melengking yang hanya bisa dihentikan dengan mencabut stekernya secara paksa (yang dilakukan oleh Pak Tikno dengan kelegaan yang nyaris tak disembunyikan).
+
+Pak Tikno, yang kini tampak sepuluh tahun lebih tua dari pagi tadi, merasa ada sesuatu yang sangat tidak beres, lebih dari sekadar eksentrisitas para akademisi. Insiden-insiden kecil ini terasa terlalu... terkoordinasi. Tapi siapa? Dan mengapa? Apakah ini ada hubungannya dengan hujan kacang? Atau perang sandaran tangan? Atau proyektor yang semakin aneh itu? Perhatian semua orang terfokus pada drama terbuka antara Santosa dan Senja, atau pada kekacauan logistik, sehingga pelaku sebenarnya bisa bergerak bebas. Ia melirik ke arah pot palem besar di sudut lobi saat ia melewati. Apakah daunnya sedikit bergoyang tadi? Tidak, pasti hanya imajinasinya. Stres mulai memengaruhi persepsinya.
+
+## Pengungkapan di Kedai Kopi dan Resep Rahasia Scone
+
+Malam harinya, suasana sedikit mereda. Gala dinner KTSPAPOKLBPITKP diadakan di aula yang sama, kini diterangi oleh lilin-lilin darurat dan beberapa lampu sorot pinjaman dari departemen drama sekolah menengah setempat, memberikan suasana yang campur aduk antara romantis dan interogasi. Penghargaan diberikan untuk kategori-kategori seperti "Penggunaan Metafora Aeronautika Paling Membingungkan dalam Makalah Non-Aeronautika" dan "Teori Paling Meyakinkan tentang Keberadaan Dimensi Saku di Kantong Belakang Kursi Pesawat".
+
+Profesor Santosa dan Dr. Senja duduk di meja yang berbeda, saling melotot dari seberang ruangan di atas hidangan utama berupa ayam panggang yang agak kering dan kentang tumbuk yang teksturnya mengingatkan pada dempul dinding. Pak Tikno berkeliling, memastikan persediaan air mineral cukup dan tidak ada yang mencoba melakukan eksperimen fisika dengan garpu dan pisau.
+
+Namun, Dodo, sang teknisi proyektor, merasa gelisah. Gambar-gambar aneh yang ditampilkan proyektor tadi siang terus menghantuinya. Diagram ventilasi, peta dengan tanda X, angka biner... Rasanya seperti potongan-potongan puzzle. Didorong oleh rasa ingin tahu (dan sedikit kebosanan karena harus mendengarkan pidato penutup tentang "Masa Depan Analisis Spektral Getaran Cangkir Plastik"), Dodo menyelinap keluar dari aula.
+
+Ia ingat peta dengan tanda X di Kopi Klotok Kosmik. Tempat itu hanya beberapa blok dari hotel. Mungkin ini konyol, tapi ia harus memeriksanya. Ia mengambil jaketnya dan bergegas keluar.
+
+Kopi Klotok Kosmik adalah tempat kecil yang nyaman, dengan aroma kopi panggang dan sedikit bau ozon (mungkin dari mesin espressonya yang sudah tua). Hanya ada satu pelanggan lain di sana, duduk di sudut gelap, mengenakan topi fedora dan mantel panjang meskipun cuaca cukup hangat. Pelanggan itu tampak sibuk mencoret-coret sesuatu di buku catatan.
+
+Dodo memesan kopi dan duduk di dekat jendela, mencoba mengingat kembali gambar-gambar dari proyektor. Angka biner... mungkin kode? Ia mengeluarkannya ponselnya dan mulai mencari konverter biner-ke-teks online. Setelah beberapa kali mencoba, serangkaian angka yang ia ingat berhasil diterjemahkan menjadi: "RESEP SCONE DI BAWAH FILTER".
+
+Resep scone? Di bawah filter? Filter apa? Dodo melihat sekeliling kedai kopi. Matanya tertuju pada mesin espresso besar di belakang konter. Di bawah portafilter mesin espresso? Kedengarannya gila, tapi seluruh hari ini memang sudah gila.
+
+Sementara itu, pelanggan misterius di sudut tampaknya menjadi gelisah. Ia melirik Dodo beberapa kali, lalu dengan cepat menutup buku catatannya dan beranjak ke konter, memesan untuk dibawa pulang. Saat ia berbalik, Dodo melihat sekilas lencana kecil yang disematkan di kerah mantelnya – lencana berbentuk toilet kereta api mini. Agen Koper Siluman! Dari Konferensi Saingan, Simposium Akustik Toilet Kereta Api (SATKA)!
+
+Dodo menyadari bahayanya. Resep scone ini pasti penting! Mungkin ini bukan sekadar resep scone biasa. Mungkin ini... scone anti-jetlag yang legendaris itu! Sebuah mitos di kalangan pelancong kompulsif, scone yang konon bisa menyetel ulang jam biologis tubuh seketika. Itu akan menjadi pukulan telak bagi industri perjalanan kereta api jika maskapai penerbangan memiliki senjata rahasia seperti itu!
+
+Tepat ketika Agen Koper Siluman menerima pesanannya dan hendak pergi, Dodo bertindak cepat. Ia melompat ke belakang konter, mengabaikan protes barista yang kebingungan, dan meraih portafilter mesin espresso. Di bawahnya, terselip selembar kertas kumal yang dilipat rapat. Resepnya!
+
+Agen Koper Siluman melihat ini dan bergerak untuk mencegat Dodo. Terjadilah pergulatan singkat di antara rak-rak biji kopi dan tumpukan cangkir. Kopi tumpah, biji kopi berhamburan. Barista berteriak.
+
+Saat itulah pintu kedai terbuka dan Pak Tikno masuk, tampak lelah dan putus asa. Ia datang ke sini hanya untuk mencari secangkir kopi yang layak setelah seharian berurusan dengan kekacauan konferensi. Melihat perkelahian itu, naluri manajer hotelnya mengambil alih. "Hentikan! Hentikan keributan ini!" teriaknya, melangkah maju untuk melerai.
+
+Dalam kebingungan itu, Pak Tikno secara tidak sengaja menyenggol lengan Agen Koper Siluman yang sedang memegang buku catatannya. Buku catatan itu terbang dan mendarat terbuka di lantai. Halaman yang terbuka menunjukkan diagram rumit – bukan tentang akustik toilet, tetapi tentang cara meretas proyektor LCD model lama menggunakan pemancar frekuensi rendah yang disamarkan sebagai... pot palem besar. Di sebelahnya ada catatan: "Target: Proyektor Aula Anggrek Mekar. Umpan: Kekacauan kacang & sandaran tangan. Tujuan Utama: Alihkan perhatian dari Kopi Klotok Kosmik & resep scone."
+
+Semuanya menjadi jelas. Proyektor itu tidak rusak, tapi diretas oleh Agen Koper Siluman untuk menampilkan petunjuk palsu (diagram ventilasi) dan petunjuk nyata (peta kedai kopi, kode biner) secara bergantian, sebuah permainan kucing-dan-tikus digital. Kekacauan yang disebabkan oleh Profesor Santosa dan Dr. Senja, meskipun nyata, telah dimanfaatkan sebagai pengalih perhatian yang sempurna. Sabotase kecil lainnya (kopi asin, jadwal kacau, mikrofon melengking) hanyalah untuk menambah kebingungan umum. Agen Koper Siluman adalah dalang di balik semua keanehan itu, bukan hanya pengamat pasif.
+
+Agen Koper Siluman, menyadari permainannya terbongkar, mencoba melarikan diri, tetapi tersandung tumpahan biji kopi dan jatuh tersungkur. Dodo dan Pak Tikno berhasil menahannya sampai pihak keamanan hotel (satu orang satpam paruh baya bernama Pak Slamet yang lebih sering tertidur daripada berjaga) tiba.
+
+## Kesimpulan yang Agak Lembek
+
+Agen Koper Siluman, yang ternyata bernama asli Agus Supriyanto, mengakui segalanya. Ia memang dikirim oleh SATKA untuk mencuri resep scone anti-jetlag yang legendaris, yang rupanya diciptakan oleh barista Kopi Klotok Kosmik (yang juga seorang ahli biokimia amatir) sebagai proyek sampingan. SATKA khawatir scone itu akan membuat perjalanan udara semakin menarik dan menggerus pangsa pasar perjalanan kereta api jarak jauh. Rencana peretasan proyektornya brilian dalam kerumitannya, tetapi akhirnya gagal karena rasa ingin tahu seorang teknisi muda dan kebutuhan mendesak seorang manajer hotel akan kafein.
+
+Resep scone itu sendiri ternyata agak antiklimaks. Bahan utamanya adalah ekstrak lumut Islandia, sedikit melatonin, dan jumlah gula yang tidak masuk akal. Dodo mencoba membuatnya nanti, tetapi rasanya seperti gabungan antara kaus kaki basah dan harapan palsu, dan sama sekali tidak berpengaruh pada jetlag-nya (yang ia dapatkan hanya karena begadang memikirkan proyektor).
+
+Konferensi KTSPAPOKLBPITKP berakhir keesokan harinya dengan nada yang campur aduk antara kelegaan dan kebingungan yang tersisa. Profesor Santosa masih mencoba mereplikasi hujan kacang kuantumnya (kali ini dengan lentil, untuk variasi), sementara Dr. Lembayung Senja sedang menyusun makalah baru tentang "Implikasi Forensik Perebutan Buku Catatan di Kedai Kopi terhadap Dinamika Kekuatan Antar-Konferensi".
+
+Proyektor di Aula Anggrek Mekar, setelah dibersihkan dari pengaruh Agen Koper Siluman, kembali berfungsi normal, meskipun Dodo bersumpah sesekali masih melihat gambar samar seekor hamster bernama Einstein berkedip di layar saat tidak ada yang melihat.
+
+Pak Tikno mengambil cuti panjang seminggu untuk bermeditasi di puncak gunung yang tenang, jauh dari kacang, sandaran tangan, proyektor jahat, dan agen rahasia pecinta toilet kereta. Ia mulai mempertimbangkan serius tawaran pekerjaan sebagai penjaga mercusuar di pulau terpencil. Setidaknya di sana, satu-satunya turbulensi yang harus ia khawatirkan adalah yang disebabkan oleh angin laut sungguhan. Hotel Melati Kusam Bintang Tiga Setengah kembali ke kesunyian relatifnya, menunggu musim kawin capung berikutnya, dengan satu pot palem besar di lobi yang kini tampak sedikit lebih kosong dan jauh lebih tidak mencurigakan.
+
+---
+
+**Illustration:** "A chaotic scene inside a slightly dilapidated hotel conference hall named 'Aula Anggrek Mekar'. In the dim, emergency lighting (the main chandelier is out), eccentric academics are ducking as thousands of peanuts rain down from the ceiling. One professor (Profesor Gerimis Santosa, glasses thick as bottles) gleefully fires more peanuts from a complex slingshot towards a velvet wall. Another academic (Dr. Lembayung Senja, dressed all in purple) furiously takes notes amidst the chaos. In the background, a faulty projector screen briefly flashes a complex diagram of the hotel's ventilation system marked with a lightning bolt. The hotel manager (Pak Tikno, looking utterly stressed) is trying to wrestle the slingshot away from the professor. The style should be whimsical, absurd, and slightly retro-tech."

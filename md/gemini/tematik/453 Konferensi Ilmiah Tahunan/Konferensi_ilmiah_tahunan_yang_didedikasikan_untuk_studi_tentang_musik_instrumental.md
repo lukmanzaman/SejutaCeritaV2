@@ -1,0 +1,75 @@
+# Simposium Senar Sungsang Sumbang
+
+## Pembukaan yang Kurang Merdu
+
+Hotel Melati Merana bukanlah tempat yang Anda bayangkan untuk sebuah perhelatan akademis sepenting Konferensi Tahunan Internasional Keempat Studi Ilmiah Komparatif Musik Instrumental Non-Vokal (disingkat KTIKSIMINVO, karena panitia menyukai akronim yang membuat lidah terkilir). Hotel ini lebih mirip tempat persembunyian saksi kunci dalam kasus penggelapan pajak deterjen bubuk, dengan karpet berwarna sesuatu antara lumut kering dan kesedihan Senin pagi. Namun, Profesor Agam Mangkubuwono, ketua panitia penyelenggara seumur hidup (karena tidak ada orang lain yang cukup gila untuk mau), bersikeras bahwa akustik ballroom utama, yang dulunya adalah gudang penyimpanan acar lobak raksasa, memiliki resonansi unik yang ideal untuk mendemonstrasikan "frekuensi simpatik kertak gigi geraham saat mengapresiasi fugue terbalik."
+
+Profesor Agam sendiri adalah perwujudan kecemasan yang mengenakan setelan wol meskipun suhu ruangan mendekati titik leleh krayon. Kacamata tebalnya bertengger di hidung mancung yang seolah-olah dirancang khusus untuk mengendus kesalahan minor dalam intonasi glockenspiel. Obsesinya adalah ketepatan, keteraturan, dan formulir yang diisi rangkap empat menggunakan tinta fermentasi ubi jalar.
+
+Di sudut lain lobby yang remang-remang, Dr. Laksmi Pelangi sedang mencoba menenangkan instrumen kesayangannya, sebuah Flut Bambu Emosional generasi ketujuh. Benda itu, yang lebih mirip gabungan pipa ledeng dan alat sedot debu mini, terkenal hanya mau mengeluarkan nada jika sang pemain merasakan tingkat melankolia spesifik yang berkaitan dengan kenaikan tarif parkir atau kekecewaan karena serial TV favorit dibatalkan. Saat ini, flut itu hanya mengeluarkan suara desisan samar, mirip kucing asma mencoba meniup peluit. "Dia agak murung hari ini," jelas Laksmi kepada siapa saja yang cukup malang untuk berada dalam radius dengar. "Mungkin karena sarapan sosis hotel yang teksturnya mencurigakan."
+
+Dan tentu saja, ada Bambang "Bomber" Sutanto. Mantan gitaris band heavy metal legendaris "Gedor Panci", yang secara mengejutkan banting setir menjadi akademisi setelah insiden di atas panggung yang melibatkan amplifier meledak, seekor angsa kebingungan, dan lagu kebangsaan yang dimainkan terbalik dengan tempo doom metal. Kini, Dr. Sutanto adalah pakar terkemuka dalam "Analisis Sonik Ketukan Sendok Garpu pada Piring Keramik Kosong Sebagai Representasi Kekosongan Urban Kontemporer". Dia selalu membawa sepasang stik drum berlapis krom mengkilap ke mana-mana, bahkan saat presentasi tentang teori dawai kuantum. Stik drum itu, katanya, membantunya "menjaga ritme pemikiran". Pagi itu, stik drum tersebut terselip rapi di saku jas kulit imitasi miliknya, berkilauan samar di bawah lampu neon hotel yang berkedip genit.
+
+Konferensi dimulai tepat pukul 09:00, atau setidaknya, itulah yang tertera di jadwal Profesor Agam yang dicetak di atas kertas daur ulang beraroma kapur barus. Kenyataannya, acara baru bergulir pukul 09:17, setelah insiden kecil melibatkan proyektor yang hanya mau menampilkan gambar kucing memakai topi sombrero dan mikrofon yang mengeluarkan suara mirip bebek tercekik setiap kali ada yang menyebut kata "harmonik".
+
+## Sesi Pagi: Dari Desahan Angin Hingga Dengkur Koala
+
+Sesi pertama adalah parade keajaiban sonik yang hanya bisa diapresiasi oleh segelintir jiwa terpilih (atau mungkin hanya mereka yang sudah minum kopi terlalu banyak). Profesor Agam membuka dengan presentasi berjudul "Mikrotonalitas Desahan Angin Melewati Celah Jendela Lantai Tiga Gedung Administrasi Pajak: Sebuah Studi Kasus Preliminari". Selama dua puluh menit, para hadirin disuguhi rekaman suara angin yang, jujur saja, terdengar persis seperti... angin. Namun, Profesor Agam dengan antusias menunjuk grafik kompleks yang menunjukkan "puncak emosi angin" tepat pada saat petugas kebersihan di gedung seberang menjatuhkan tempat sampahnya.
+
+Kemudian giliran Dr. Laksmi Pelangi. Dengan susah payah, ia mencoba membujuk Flut Bambu Emosionalnya. "Ayolah, manis," bisiknya pada instrumen itu. "Ingat waktu tagihan listrik naik tiga puluh persen? Sedih, kan?" Flut itu hanya mendesis. "Bagaimana dengan episode terakhir 'Cinta Kembang Desa' yang plot twistnya tidak masuk akal?" Masih mendesis. Akhirnya, setelah mengingat kembali rasa kecewa mendalam saat menemukan roti lapis kesukaannya sudah basi pagi itu, Laksmi berhasil membujuk sang flut mengeluarkan beberapa nada sendu yang terdengar seperti paus depresi mencoba memainkan lagu "Selamat Ulang Tahun". Hadirin bertepuk tangan sopan, lebih karena kasihan daripada apresiasi musikal.
+
+Disusul oleh Dr. Helmut Von Pfeffer dari Universitas Teknik Ingolstadt-Sudwest, yang mempresentasikan "Theremin yang Digerakkan oleh Tingkat Kegugupan Penonton: Eksperimen dalam Umpan Balik Psiko-Akustik". Semakin banyak orang yang gelisah atau bosan, semakin nyaring dan melengking suara theremin tersebut. Dalam lima menit, ballroom dipenuhi suara sirene ambulans kosmik yang memekakkan telinga, memaksa Profesor Agam menghentikan presentasi lebih awal demi kesehatan mental kolektif.
+
+Bambang Bomber menutup sesi pagi dengan penuh gaya. Presentasinya, "Sinkopasi Tak Terduga dalam Pola Jatuhnya Hujan di Atap Seng: Implikasi bagi Komposisi Perkusi Avant-Garde", melibatkan pemutaran rekaman hujan selama sepuluh menit penuh, sementara ia sesekali mengetuk-ngetukkan stik drum kromnya di podium mengikuti irama imajiner. "Perhatikan off-beat halus pada menit ke-3:17," katanya dengan serius. "Itu adalah momen pencerahan sonik." Beberapa orang mengangguk setuju, mungkin karena takut dianggap tidak mengerti.
+
+Namun, puncak acara yang ditunggu-tunggu adalah demonstrasi sore: penampilan perdana di depan publik "Gitar Listrik Singkong Anti-Gravitasi". Instrumen legendaris ini, buah karya mendiang Dr. Kentang Garing yang eksentrik (ilmuwan pangan yang beralih ke fisika akustik setelah insiden roti tawar meledak di laboratoriumnya), adalah sebuah mahakarya. Terbuat dari singkong pilihan yang direkayasa secara genetik dan dilengkapi pickup kuantum serta senar berbahan serat nanokarbon sutra laba-laba, gitar ini tidak hanya menghasilkan suara yang katanya bisa membuat malaikat menangis (atau setidaknya bersin karena alergi debu bintang), tetapi juga memiliki kemampuan unik untuk melayang beberapa sentimeter di atas permukaan apa pun. Ia dipajang dengan megah di atas panggung kecil, di bawah sorotan lampu redup, melayang anggun di dalam etalase kaca anti peluru (yang sebenarnya lebih mirip akuarium bekas).
+
+## Rehat Kopi dan Kehilangan yang Mengambang
+
+Rehat kopi di Hotel Melati Merana adalah pengalaman tersendiri. Kopi terasa seperti air bekas cucian kaos kaki, dan biskuitnya memiliki kekerasan setara batu bata. Namun, para akademisi menyerbunya dengan antusiasme yang biasanya hanya diperuntukkan bagi penemuan partikel subatomik baru. Di tengah hiruk-pikuk inilah bencana terjadi.
+
+Ketika Profesor Agam kembali ke ballroom setelah berdebat sengit dengan petugas katering mengenai definisi filosofis "kue kering", ia mendapati etalase kaca tempat Gitar Listrik Singkong Anti-Gravitasi berada terbuka lebar. Dan gitar itu... lenyap. Yang tersisa hanyalah bantalan beludru tempatnya tadi melayang dan sedikit aroma singkong bakar yang samar.
+
+Kepantikan merebak lebih cepat dari gosip di kantor kelurahan. Profesor Agam nyaris pingsan, wajahnya berubah warna menjadi ungu pucat yang serasi dengan dasi kupu-kupunya. "Gitar! Gitar Singkong saya!" pekiknya, suaranya bergetar seperti senar cello yang dipetik terlalu keras. "Ini bencana! Skandal! Ini akan menghancurkan reputasi KTIKSIMINVO! Dan yang lebih penting, reputasi saya!"
+
+Dr. Laksmi mencoba menenangkan Profesor Agam, tetapi Flut Bambu Emosionalnya, merasakan kepanikan kolektif, kini hanya mengeluarkan suara decitan panik, mirip tikus terjepit pintu. Bambang Bomber segera mengambil peran detektif dadakan. "Tenang, Profesor," katanya, menyilangkan tangan di dada, stik drumnya berkilat menantang. "Kita harus logis. Siapa yang terakhir kali dekat etalase?"
+
+Pertanyaan itu membuka kotak Pandora berisi tuduhan dan kecurigaan. Dr. Von Pfeffer menuduh seorang rival dari universitas tetangga yang terkenal suka menyabotase. Seorang peneliti muda yang gugup dituduh karena terlihat berkeringat lebih banyak dari biasanya (padahal itu hanya karena suhu ruangan). Bahkan petugas kebersihan hotel, Pak Giman, yang kebetulan sedang menyapu di dekat pintu masuk ballroom dengan ekspresi datar seperti tembok, tak luput dari pandangan curiga.
+
+"Saya hanya menjalankan tugas, Pak," kata Pak Giman pelan, sapunya terus bergerak ritmis. "Lantai ini tidak akan bersih sendiri, apalagi dengan remah-remah biskuit sekeras intan ini."
+
+Penyelidikan Bambang membawanya pada satu-satunya petunjuk fisik: beberapa jejak kaki berlumpur di dekat etalase yang terbuka. "Aha!" seru Bambang. "Lumpur! Jelas pelakunya datang dari luar! Mungkin mata-mata industri instrumen eksotis!"
+
+Teori ini disambut dengan anggukan setuju. Semua orang merasa sedikit lega karena kecurigaan kini terarah pada sosok misterius dari luar. Tak ada yang memperhatikan pot tanaman hias besar di sudut lobi, yang tanahnya basah dan sedikit tercecer di lantai marmer kusam, hasil siraman rutin Pak Giman beberapa jam sebelumnya.
+
+## Sesi Siang: Kekacauan Berkepanjangan dan Langit-Langit yang Mencurigakan
+
+Sesi siang berubah menjadi mimpi buruk logistik dan paranoia. Presentasi berikutnya, tentang "Harmoni Tersembunyi dalam Suara Mesin Fotokopi Rusak", dibatalkan karena presenter utamanya, Dr. Fotokopiananda, terlalu sibuk saling tuduh dengan kolega sebelah kursinya. Profesor Agam mondar-mandir seperti singa dalam kandang sempit, sesekali mengeluarkan erangan tertahan.
+
+Dr. Laksmi kembali mencoba memainkan flutnya, berharap nada melankolis bisa menenangkan suasana. Tapi kepanikan dan tuduh-menuduh di udara terlalu pekat. Flutnya hanya bisa menghasilkan suara mirip alarm mobil rusak. "Dia terlalu stres," keluh Laksmi, mengelus-elus bambu itu dengan sedih.
+
+Bambang Bomber, masih dalam mode detektif, mencoba merekonstruksi kejadian. "Mungkin ada hubungannya dengan frekuensi sonik tertentu," gumamnya, mengetuk-ngetukkan stik drum kromnya ke berbagai permukaan – meja, kursi, bahkan kepala patung dada pendiri hotel yang berdebu. Saat ia mengetuk panel saklar lampu di dinding, tidak terjadi apa-apa selain bunyi 'klik' yang membosankan. Namun, tanpa ia sadari, ketukan itu sedikit menggoyangkan salah satu lampu sorot di langit-langit yang sudah kendor.
+
+Di tengah kekacauan, Pak Giman tetap melanjutkan pekerjaannya. Dengan tangga lipat alumunium yang tampak reyot, ia mulai membersihkan langit-langit ballroom. "Sarang laba-laba imajiner lagi, Pak Giman?" tanya Dr. Laksmi, mencoba mengalihkan perhatian dari flutnya yang mogok.
+
+"Perintah atasan, Bu Doktor," jawab Pak Giman datar, matanya menyipit ke arah sudut langit-langit yang gelap dan penuh dekorasi balon murahan sisa pesta ulang tahun keponakan manajer hotel minggu lalu. "Katanya harus kinclong untuk sesi penutupan. Dan... eh, sebentar."
+
+Pak Giman menghentikan sapu panjangnya. Ia menyipitkan mata lagi. Di antara kumpulan balon berwarna perak dan emas yang sedikit kempis, di sudut yang paling gelap dan paling terabaikan, ada sesuatu yang bentuknya... aneh. Sesuatu yang berkilauan samar terkena pantulan cahaya dari lampu sorot yang tadi sedikit bergeser akibat ketukan stik drum Bambang. Sesuatu yang melayang. Sesuatu yang berbentuk... gitar.
+
+## Penemuan di Ketinggian dan Kesimpulan yang Menggantung
+
+"Permisi, Profesor," kata Pak Giman dari atas tangganya, suaranya tetap datar tapi ada sedikit nada kebingungan. "Itu gitar yang Bapak cari, bukan? Yang dari singkong itu?"
+
+Semua mata menengadah. Di sana, tersangkut di antara balon-balon kempis dan kabel lampu yang menjuntai, melayang dengan tenang seolah tak terjadi apa-apa, adalah Gitar Listrik Singkong Anti-Gravitasi. Rupanya, karena sifat anti-gravitasinya yang agak temperamental (terutama jika tidak di-charge dengan benar menggunakan jus bit), gitar itu perlahan-lahan melayang naik saat tidak ada yang memperhatikan selama rehat kopi, hingga akhirnya tersangkut di dekorasi langit-langit. Ia tersembunyi dengan sempurna di tempat yang paling jelas sekaligus paling tidak mungkin: tepat di atas kepala semua orang.
+
+Profesor Agam ternganga. Dr. Laksmi terkesiap. Bambang Bomber menjatuhkan stik drumnya dengan bunyi denting keras. Jejak kaki berlumpur? Itu berasal dari pot tanaman yang dipindahkan Pak Giman. Etalase yang terbuka? Mungkin hanya tidak terkunci rapat. Gitar itu tidak pernah dicuri; ia hanya... naik.
+
+Pengambilan gitar dari langit-langit melibatkan operasi yang rumit dan sedikit menggelikan, melibatkan Pak Giman dengan sapunya mencoba mendorong gitar ke bawah, sementara Profesor Agam memberikan instruksi panik dari lantai. Akhirnya, gitar itu berhasil diamankan, hanya sedikit berdebu dan beraroma balon basi.
+
+Konferensi ditutup dengan nada yang lebih aneh dari biasanya. Profesor Agam, dalam pidato penutupnya, memuji "ketajaman observasi vertikal" Pak Giman dan menganugerahinya gelar kehormatan "Pengamat Fenomena Mengambang Tak Terduga". Gitar Singkong Anti-Gravitasi tidak jadi didemonstrasikan karena baterai jus bit-nya ternyata habis. Dr. Laksmi akhirnya berhasil membuat flutnya berbunyi – nada pendek dan sedih saat ia menyadari konferensi sudah selesai dan ia harus kembali berurusan dengan tagihan kartu kreditnya. Bambang Bomber menyimpan kembali stik drum kromnya, mungkin merenungkan misteri mengapa mengetuk saklar lampu bisa secara tidak langsung menyebabkan penemuan gitar yang hilang.
+
+Saat para peserta meninggalkan Hotel Melati Merana, membawa pulang catatan tentang frekuensi desahan angin dan teori theremin gugup, satu hal yang pasti: KTIKSIMINVO tahun ini akan dikenang bukan karena presentasi ilmiahnya, tetapi karena misteri gitar singkong yang melayang ke langit-langit, sebuah insiden yang begitu absurd bahkan untuk standar konferensi ini sekalipun. Dan di suatu tempat, mungkin, mendiang Dr. Kentang Garing sedang tertawa kecil di dimensi lain, puas karena ciptaannya berhasil menyebabkan sedikit kekacauan sonik dan gravitasi. Pak Giman, setelah semua orang pergi, hanya melanjutkan menyapu, lantai ballroom harus tetap bersih, entah ada gitar melayang atau tidak.
+
+---
+
+**Illustration:** "An absurdly formal academic conference hall (slightly dilapidated hotel ballroom). Several eccentric academics in suits and strange outfits (like Professor Agam in a wool suit, Dr. Laksmi with a plumbing-like flute, Bambang Bomber in faux leather with chrome drumsticks) are looking up in astonishment. High above them, near the ceiling amongst deflated party balloons, a janitor (Pak Giman) on a wobbly ladder is poking with a long broom at a bizarre-looking electric guitar shaped like a cassava root, which is floating mysteriously in mid-air. The guitar is glowing faintly. One spotlight beam, slightly askew, illuminates the floating guitar. Style: Whimsical, slightly cartoonish, detailed, reminiscent of humorous sci-fi illustrations."

@@ -1,0 +1,89 @@
+# Dekrit Kakao Mengguncang Aula Perserikatan
+
+Dunia, dalam kebijaksanaannya yang seringkali membingungkan dan cenderung memilih jalan memutar yang paling tidak praktis untuk sampai ke tujuan yang sebenarnya tidak terlalu penting, suatu hari memutuskan bahwa enam bahasa resmi Perserikatan Bangsa-Bangsa tidaklah cukup. Bukan karena kebutuhan mendesak akan komunikasi yang lebih inklusif atau penemuan peradaban baru yang hanya bisa berkomunikasi melalui telepati berbasis aroma bunga lavender, melainkan karena, yah, alasan pastinya agak kabur. Beberapa menyalahkan lobby kuat dari industri gula global, yang lain menunjuk pada kesalahan ketik monumental dalam proposal anggaran komite kebudayaan, dan ada juga teori konspirasi bisu yang melibatkan alien penggemar makanan manis yang menyamar sebagai delegasi dari Luksemburg. Apapun penyebabnya, faktanya tetap: Resolusi PBB 9871-Gamma-Omega-Tango secara resmi mendeklarasikan "Cokelat Batangan" sebagai bahasa resmi internasional keenam.
+
+Narator cerita ini, yang kebetulan menghabiskan sebagian besar jam kerjanya menyortir klip kertas berdasarkan tingkat kebosanan di Departemen Dokumentasi Minor PBB (sebuah departemen yang keberadaannya sendiri adalah bukti humor birokrasi), mendengar berita ini melalui memo internal yang tercetak di kertas berwarna cokelat muda yang mencurigakan. Memo itu sendiri, harus diakui, sedikit lengket.
+
+## Kekacauan Manis di Markas Besar
+
+Reaksi awal di markas besar PBB di New York adalah campuran antara ketidakpercayaan, tawa histeris, dan kepanikan diam-diam dari Departemen Kebersihan. Ruang sidang utama, tempat keputusan-keputusan berat tentang perdamaian dunia dan sanksi ekonomi biasanya dibuat, mendadak harus dilengkapi dengan fasilitas baru: lemari pendingin ukuran industri, meja dengan permukaan anti-lengket, dan dispenser tisu basah di setiap kursi delegasi.
+
+Masalah pertama yang muncul adalah, tentu saja, penerjemahan. Siapa di bumi ini yang fasih berbahasa Cokelat Batangan? Setelah pencarian global yang melibatkan iklan baris di majalah kuliner obskur dan interogasi terhadap beberapa Oompa Loompa pensiunan (yang ternyata hanya bisa berkomunikasi melalui lagu moralistik), PBB akhirnya menemukan Profesor Quentin Quibble.
+
+Profesor Quibble adalah seorang pria paruh baya dengan janggut yang tampaknya selalu memiliki remah biskuit (atau sekarang, mungkin cokelat) dan mata yang berbinar dengan semangat penemuan linguistik yang hanya bisa disaingi oleh orang yang baru saja menemukan cara mengubah timah menjadi nougat. Dia mengklaim telah mendedikasikan dua dekade terakhir hidupnya untuk memecahkan kode "gramatika granula" dan "sintaksis susu" dari cokelat batangan. Metodologinya, yang melibatkan pencicipan intensif, diagram aliran rasa yang menyerupai peta sistem kereta bawah tanah yang dirancang oleh seekor tupai mabuk, dan sesekali bermeditasi sambil memegang sebatang cokelat dark 70% kakao, dianggap eksentrik oleh komunitas akademis. Namun, dalam keadaan darurat linguistik ini, PBB tidak punya banyak pilihan.
+
+"Intinya," Profesor Quibble menjelaskan dalam presentasi pertamanya kepada Majelis Umum, sambil dengan hati-hati mematahkan sebatang cokelat putih dengan isian karamel, "adalah tekstur, aroma, rasa manis, rasa pahit, aftertaste, bahkan suara patahannya! Semua ini adalah fonem, morfem, dan leksem dari Bahasa Cokelat. Misalnya," ia mengangkat potongan cokelat putih itu, "ini adalah pernyataan persetujuan yang lembut, dengan sedikit nada keraguan di akhir – perhatikan lapisan karamel yang sedikit liat itu? Itu keraguannya."
+
+Seorang delegasi dari negara kecil yang terkenal dengan ekspor nanas kalengnya mengangkat tangan. "Maaf, Profesor. Bagaimana jika saya alergi laktosa? Apakah itu berarti saya tidak bisa menyatakan persetujuan?"
+
+Profesor Quibble mengerutkan kening. "Ah, pertanyaan bagus. Dalam kasus itu, Anda bisa menggunakan cokelat dark 85% tanpa susu. Itu menyiratkan persetujuan yang lebih tegas, hampir keras kepala. Tentu saja, Anda harus berhati-hati agar tidak salah mengartikannya sebagai deklarasi perang skala kecil, terutama jika dipatahkan dengan terlalu agresif."
+
+Aula terdiam. Di suatu tempat di belakang, seseorang terdengar membuka bungkus permen.
+
+## Sidang Pertama dalam Bahasa Kakao
+
+Sidang Majelis Umum pertama yang menggunakan Bahasa Cokelat Batangan adalah sebuah tontonan yang akan membuat sejarawan masa depan menggaruk-garuk kepala (atau mungkin menjilat jari mereka). Setiap delegasi dilengkapi dengan satu set cokelat batangan standar PBB – campuran berbagai merek dan jenis rasa yang dikurasi secara khusus oleh Profesor Quibble untuk mencakup spektrum ekspresi diplomatik dasar.
+
+Delegasi Swedia, Dr. Agnetha Björnklo, seorang wanita pragmatis yang lebih menyukai laporan ringkas dan kopi hitam tanpa gula, tampak sangat menderita. "Ini tidak bisa diterima," bisiknya kepada ajudannya, sambil menatap sebatang cokelat marshmallow dengan jijik. "Meja saya lengket, dokumen strategis saya ternoda saus cokelat, dan saya cukup yakin delegasi Belgia baru saja mencoba merayu saya dengan cokelat berbentuk hati berisi praline."
+
+Di seberang ruangan, Madame Éclair, perwakilan Prancis, justru terlihat menikmati. Dengan keanggunan bawaan, dia mematahkan sepotong kecil cokelat ganache hitam. "Profesor Quibble," dia memulai, suaranya halus seperti sutra, "Prancis ingin menyampaikan... keprihatinan mendalam," (dia membiarkan sepotong kecil cokelat pahit meleleh di lidahnya) "...mengenai proposal resolusi tentang standarisasi ukuran croissant global." Dia mengakhiri pernyataannya dengan menggigit wafer renyah yang tersembunyi di dalam cokelat, menghasilkan suara 'krak' yang memuaskan.
+
+Profesor Quibble, duduk di bilik penerjemah bersama timnya (yang terdiri dari koki pastry yang direkrut dengan tergesa-gesa dan seorang ahli kimia makanan), mengangguk-angguk dengan sungguh-sungguh. "Dimengerti. Delegasi Prancis menyatakan keprihatinan mendalam dengan sentuhan ironi dan sedikit ancaman implisit untuk menarik duta besarnya jika proposal croissant dilanjutkan. Sangat fasih, Madame."
+
+Namun, tidak semua komunikasi berjalan lancar. Delegasi dari Republik Tropikana Kecil (terkenal karena kudeta militernya yang sering dan ekspor pisang berkualitas rendah) mencoba mengajukan mosi tidak percaya terhadap Komite Anggaran. Sayangnya, perwakilan mereka, Jenderal Pompido, keliru menggunakan cokelat batangan rasa durian yang sangat kuat, yang menurut buku panduan Quibble, diterjemahkan sebagai "Saya menyatakan seluruh ruangan ini terkontaminasi secara biologis dan menyarankan evakuasi segera." Hal ini menyebabkan kepanikan singkat dan aktivasi sistem penyiram otomatis, yang sayangnya hanya berhasil menciptakan kekacauan berlumpur cokelat di seluruh aula.
+
+Narator cerita ini, sambil mengarsipkan laporan insiden penyiram otomatis (yang entah bagaimana diklasifikasikan di bawah "Insiden Katering Internasional"), tidak bisa tidak bertanya-tanya apakah Profesor Quibble benar-benar mengerti bahasa ini, atau apakah dia hanya seorang penikmat cokelat yang sangat beruntung yang berhasil meyakinkan seluruh dunia tentang keahliannya. Ada desas-desus di kantin staf bahwa Quibble pernah menerjemahkan sebungkus M&M's sebagai soneta Shakespeare yang hilang. Tentu saja, itu mungkin hanya gosip, tapi dengan PBB, siapa yang tahu?
+
+## Munculnya Korporasi Kakao dan Pasar Gelap Rasa
+
+Tak butuh waktu lama bagi dunia korporat untuk mencium aroma peluang – aroma manis, seperti susu cokelat dengan sedikit vanila dan banyak potensi keuntungan. Reginald Praline III, CEO ChocoCorp Global, sebuah konglomerat yang menguasai sebagian besar pasar cokelat mulai dari permen murah hingga bonbon artisan seharga ginjal, melihat Dekrit Kakao bukan sebagai absurditas birokrasi, tetapi sebagai tambang emas.
+
+"Ini adalah fajar baru diplomasi!" gembar-gembor Praline dalam konferensi pers yang diadakan di pabrik cokelatnya (lengkap dengan air mancur cokelat cair setinggi tiga meter). "Dan ChocoCorp siap menyediakan kosakata standar untuk era baru ini. Cokelat batangan 'Diplomat's Delight' kami, dengan keseimbangan sempurna antara kakao Ghana 55% dan sentuhan halus karamel asin, adalah cara sempurna untuk mengatakan 'Kami menyetujui perjanjian perdagangan ini, tetapi kami mempertahankan hak untuk meninjau klausul tarif impor'."
+
+Praline meluncurkan kampanye pemasaran agresif, mencoba melobi PBB agar hanya merek ChocoCorp yang diakui sebagai "Bahasa Cokelat Baku". Brosur-brosur mengkilap yang menampilkan diplomat tersenyum sambil bertukar cokelat ChocoCorp membanjiri kantor-kantor PBB. Mereka bahkan merilis aplikasi "ChocoTranslate" yang mengklaim dapat menerjemahkan ucapan manusia menjadi rekomendasi cokelat batangan ChocoCorp yang sesuai. (Aplikasi ini sebagian besar merekomendasikan produk terlaris mereka, terlepas dari inputnya).
+
+Tentu saja, ini memicu reaksi keras dari negara-negara penghasil kakao dan produsen cokelat independen. Perdebatan sengit meletus di komite-komite PBB, bukan lagi tentang perdamaian dunia, tetapi tentang apakah cokelat putih secara teknis adalah cokelat (dan oleh karena itu, bagian dari bahasa resmi) dan apakah penggunaan cokelat dengan isian kacang merupakan "dialek kasar" atau "ekspresi regional yang sah".
+
+Sementara itu, pasar gelap mulai berkembang. Cokelat batangan edisi terbatas atau rasa langka tiba-tiba memiliki nilai diplomatik yang tinggi. Sebongkah cokelat vintage dari tahun 1970-an yang ditemukan di loteng seorang kolektor di Swiss dikabarkan digunakan oleh sebuah negara kecil untuk secara diam-diam menyatakan netralitas dalam sengketa perbatasan yang rumit. Muncul "penutur asli" palsu yang menawarkan jasa menerjemahkan "frasa cokelat" kompleks dengan harga selangit. Di lorong-lorong gelap dekat markas PBB, orang bisa mendengar bisikan-bisikan seperti, "Psst, butuh 'veto' yang meyakinkan? Saya punya cokelat dark 99% kakao dari hutan Amazon terpencil, dipetik saat bulan purnama oleh biksu kedelai."
+
+Di tengah semua ini, sebuah detail kecil yang tampak tidak penting mulai muncul berulang kali: cokelat batangan dengan rasa mint yang agak aneh, diproduksi oleh perusahaan kecil tak dikenal bernama "Esensi Arktik". Cokelat ini kadang-kadang muncul di meja-meja konferensi, seringkali tidak tersentuh. Profesor Quibble mengklasifikasikannya sebagai ekspresi "ketidakpedulian yang menyegarkan" atau "pernyataan netralitas yang dingin". Narator, yang pernah mencicipinya sekali karena penasaran (rasanya seperti pasta gigi yang mencoba menyamar sebagai makanan penutup), menganggapnya sebagai lelucon yang tidak lucu. Tidak ada yang menganggapnya serius.
+
+## Insiden Internasional Rasa Mint
+
+Ketegangan mencapai puncaknya selama negosiasi perjanjian pengendalian senjata antara dua negara adidaya yang secara historis tidak akur, sebut saja Republik Agresivia Raya dan Konfederasi Kecurigaan Abadi. Negosiasi berlangsung alot selama berminggu-minggu, dengan kedua belah pihak bertukar cokelat batangan pahit dan asam yang membuat Profesor Quibble menderita sakit maag parah.
+
+Pada hari yang menentukan, setelah sesi maraton yang melelahkan, Perdana Menteri Agresivia Raya, seorang pria berperut buncit dengan kumis yang mengesankan bernama Boris Bovril, tampaknya membuat terobosan. Dengan gerakan teatrikal, dia menyajikan sebatang cokelat kepada pemimpin Konfederasi Kecurigaan Abadi, Presiden Esmeralda Frost. Cokelat itu adalah produk ChocoCorp edisi khusus: "Pelukan Perdamaian", campuran lembut cokelat susu dan madu.
+
+Presiden Frost, seorang wanita dingin yang terkenal dengan tatapan bekunya, menerima cokelat itu. Dia memeriksanya dengan hati-hati, lalu, alih-alih memakannya, dia meletakkannya di atas meja dan sebagai gantinya menyodorkan sebatang cokelat kecil yang dibungkus kertas perak sederhana kepada PM Bovril. Itu adalah cokelat batangan rasa mint dari Esensi Arktik.
+
+PM Bovril mengambilnya, tampak bingung. Profesor Quibble, di bilik penerjemah, juga mengerutkan kening. "Ini... tidak biasa," gumamnya. "Secara teknis, ini adalah 'ketidakpedulian yang menyegarkan'. Mungkin... mungkin dia hanya ingin menyegarkan napas setelah negosiasi yang panjang?"
+
+Namun, PM Bovril, yang kebetulan memiliki alergi parah tapi dirahasiakan terhadap ekstrak mint pekat (informasi yang hanya diketahui oleh tim medisnya dan, entah bagaimana, oleh narator cerita ini yang pernah salah mengantarkan laporan medis ke kantornya), mulai menunjukkan reaksi. Wajahnya memerah, matanya berair, dan dia mulai terengah-engah.
+
+"Ini... ini adalah... penghinaan!" teriaknya, suaranya serak karena reaksi alergi. "Anda... Anda mencoba meracuni saya... dengan kesegaran palsu!"
+
+Dalam sekejap, suasana berubah dari harapan damai menjadi tuduhan percobaan pembunuhan diplomatik dengan menggunakan permen. Delegasi Agresivia Raya menyerbu keluar ruangan, menyatakan bahwa negosiasi telah "terkontaminasi oleh niat jahat beraroma mint". Konfederasi Kecurigaan Abadi, sama terkejutnya, bersikeras bahwa cokelat itu hanyalah isyarat netralitas standar.
+
+Dunia menahan napas. Apakah perang akan pecah karena sebatang cokelat mint?
+
+## Kebenaran yang Meleleh dan Akhir yang Renyah
+
+Kekacauan meletus. ChocoCorp segera mengeluarkan pernyataan yang menyalahkan cokelat "non-standar" dan menyerukan monopoli bahasa cokelat mereka demi "kejelasan diplomatik". Profesor Quibble mengunci diri di kantornya dengan persediaan cokelat darurat selama tiga hari, mencoba menganalisis ulang "semantik mint". Dr. Björnklo mengusulkan kembali ke bahasa Inggris saja, mungkin dengan larangan total membawa makanan ringan ke ruang sidang.
+
+Narator cerita ini, sambil merapikan tumpukan dokumen tentang "Prosedur Darurat Alergi Makanan di Lingkungan Diplomatik Multibahasa" (sebuah dokumen yang ironisnya diabaikan semua orang), mulai menyusun kepingan puzzle. Ingatannya tentang laporan medis PM Bovril yang salah tempat. Pengamatannya tentang cokelat mint Esensi Arktik yang selalu muncul secara strategis tetapi diabaikan. Dan kecurigaannya yang terus-menerus terhadap Profesor Quibble.
+
+Ternyata, Profesor Quibble, meskipun mungkin seorang penikmat cokelat yang bersemangat, bukanlah penerjemah yang sepenuhnya objektif. Dia memiliki saham rahasia di Esensi Arktik, sebuah perusahaan kecil yang didirikan oleh keponakannya yang ambisius. Dia sengaja meremehkan signifikansi cokelat mint dalam buku panduannya, berharap suatu hari dapat "mengungkap" makna sebenarnya (yang jauh lebih kompleks dan penting, tentu saja) dan dengan demikian meningkatkan nilai perusahaan keponakannya. Dia tidak pernah bermaksud memicu insiden internasional; dia hanya ingin sedikit keuntungan sampingan dari diplomasi kakao.
+
+Adapun Presiden Frost dari Konfederasi Kecurigaan Abadi, dia tidak bermaksud jahat. Dia hanya mengikuti saran dari seorang ajudan junior yang membaca ringkasan salah satu interpretasi awal Quibble tentang cokelat mint sebagai "gestur pendinginan suasana yang sopan". Dia benar-benar berpikir dia menawarkan isyarat perdamaian yang menyegarkan.
+
+Insiden ini, yang kemudian dikenal sebagai "Krisis Mint Dingin", akhirnya mereda bukan karena diplomasi yang cerdik atau analisis linguistik cokelat yang mendalam, tetapi karena intervensi tak terduga dari Departemen Kebersihan PBB. Mereka mengeluarkan memo tegas yang menyatakan bahwa remah-remah cokelat telah menyumbat sistem ventilasi dan menarik populasi semut yang belum pernah terjadi sebelumnya, mengancam akan melakukan pemogokan jika "eksperimen linguistik manis" ini tidak dihentikan.
+
+Menghadapi ancaman pemberontakan petugas kebersihan (yang, mari kita akui, memiliki kekuatan untuk melumpuhkan PBB lebih efektif daripada veto Dewan Keamanan), Majelis Umum dengan cepat mengadakan pemungutan suara darurat. Resolusi 9871-Gamma-Omega-Tango dibatalkan. Bahasa Cokelat Batangan dihapus dari daftar bahasa resmi.
+
+Profesor Quibble menghilang secara misterius, dikabarkan terakhir terlihat mencoba menjual "kamus cokelat" edisi kulit di stasiun kereta bawah tanah. Reginald Praline III mengalihkan fokus pemasarannya ke pasar makanan hewan peliharaan gourmet. Dr. Björnklo akhirnya bisa minum kopinya tanpa khawatir tercelup biskuit cokelat. Madame Éclair menghela napas kecewa, tetapi diam-diam menyimpan beberapa cokelat ganache terbaik untuk dirinya sendiri.
+
+Dan narator? Dia kembali menyortir klip kertas, sesekali menemukan remah cokelat tua di antara dokumen-dokumen berdebu, pengingat singkat akan era paling absurd dalam sejarah diplomasi internasional. Dunia kembali normal, atau setidaknya, senormal dunia yang bisa menganggap serius ide bahasa cokelat batangan. Meskipun, kadang-kadang, ketika membuka bungkus cokelat batangan favoritnya sepulang kerja (cokelat hitam sederhana, tanpa embel-embel), narator tidak bisa tidak bertanya-tanya: apakah cokelat ini benar-benar hanya makanan penutup, atau apakah ia mencoba mengatakan sesuatu? Mungkin sesuatu yang penting. Atau mungkin hanya, "Makan aku. Aku enak." Siapa yang tahu pasti? Dan mungkin, itulah bagian terbaiknya.
+
+---
+
+**Illustration:** "An absurdist scene inside the UN General Assembly hall. Diplomats in suits are seated at their desks, but instead of papers, their desks are covered in various chocolate bars, wrappers, and smears. In the center, a frantic, bearded professor (Professor Quibble) wearing a lab coat over a suit stands at a podium, gesturing wildly with a half-eaten chocolate bar while pointing at a complex diagram resembling a subway map made of chocolate types. Some diplomats look confused, others annoyed, one French diplomat (Madame Eclair) elegantly nibbles a dark chocolate piece, while a Swedish diplomat (Dr. Bjornklo) tries to wipe chocolate off her documents with a tissue. In the foreground, a janitor pushes a mop through a puddle of melted chocolate. The overall atmosphere is chaotic yet strangely formal. Style: Humorous, slightly cartoonish, reminiscent of editorial illustrations."

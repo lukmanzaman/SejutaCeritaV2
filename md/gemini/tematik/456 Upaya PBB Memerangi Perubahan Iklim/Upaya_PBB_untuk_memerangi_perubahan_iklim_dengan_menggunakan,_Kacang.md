@@ -1,0 +1,95 @@
+# Proyek Polong Penyelamat Planet
+
+## Departemen Baru yang Berbau Harapan
+
+Perserikatan Bangsa-Bangsa, sebuah entitas yang terkenal karena kemampuannya menghasilkan akronim yang lebih banyak daripada solusi nyata, sedang menghadapi dilema yang cukup pelik. Planet Bumi, satu-satunya properti real estat yang mereka kelola secara kolektif (meskipun dengan tingkat keberhasilan yang bervariasi), tampaknya sedang mengalami demam panggung yang berkepanjangan. Para ilmuwan, dengan grafik-grafik mereka yang mengkhawatirkan dan kecenderungan untuk menggunakan kata-kata seperti "kenaikan permukaan laut tak terhindarkan," telah membuat para diplomat berkeringat lebih banyak dari biasanya, yang mana cukup mengesankan mengingat suhu ruangan di Markas Besar PBB yang terkenal boros energi.
+
+Setelah berbulan-bulan rapat komite, sub-komite, kelompok kerja ad-hoc, dan sesi curah pendapat yang melibatkan jumlah kopi dan kue kering yang secara ironis berkontribusi pada jejak karbon PBB itu sendiri, sebuah solusi muncul. Solusi ini tidak datang dari laboratorium canggih atau simulasi komputer triliunan dolar. Solusi ini datang dari sudut dunia yang jauh lebih sederhana, dari seorang pria bernama Dr. Aris Pranoto, seorang ahli botani paruh baya dari Indonesia dengan kecintaan pada tanaman polong-polongan yang sedikit melebihi batas kewajaran sosial.
+
+Dr. Pranoto, dalam upayanya yang mulia namun agak sesat untuk menciptakan alternatif penyedap rasa Monosodium Glutamat (MSG) yang sepenuhnya alami dari sumber daya lokal, secara tidak sengaja menumbuhkan varietas kacang baru. Kacang ini, yang kemudian diberi nama Latin yang mengesankan namun menyesatkan, Leguminosa Salutis Mundi (secara kasar berarti "Kacang Penyelamat Dunia," sebuah nama yang dipilih oleh tim pemasaran PBB, bukan Dr. Pranoto yang lebih suka nama seperti "Kacang Gurih Kejutan"), memiliki properti yang luar biasa. Ketika dikonsumsi, dan setelah melalui proses pencernaan yang, mari kita bilang, cukup vokal, kacang ini melepaskan gas metana jenis khusus. Metana ini, berbeda dengan sepupunya yang merusak atmosfer dari peternakan sapi, memiliki struktur molekul unik yang secara ajaib mengikat karbon dioksida di udara, mengubahnya menjadi senyawa inert berbentuk debu halus berwarna merah muda pucat yang, menurut laporan awal, berbau samar seperti permen karet stroberi.
+
+Penemuan ini, yang awalnya dilaporkan Dr. Pranoto dalam jurnal botani regional yang kurang terkenal (diselipkan di antara artikel tentang pola kawin kumbang kotoran dan resep baru untuk tumis kangkung), entah bagaimana berhasil sampai ke meja seorang pejabat tingkat menengah PBB yang putus asa mencari "solusi di luar kotak." Pejabat ini, Bartholomew Quill, yang karirnya bergantung pada penemuan solusi iklim yang tidak melibatkan pajak karbon global yang sangat tidak populer, melihat potensi dalam kacang Dr. Pranoto.
+
+Dalam waktu singkat yang memecahkan rekor birokrasi PBB (hanya enam bulan!), sebuah departemen baru dibentuk: Departemen Administrasi Legum Internasional, atau DALI. Kepala departemen yang baru diangkat adalah Ms. Gertrude Higginsbottom, seorang wanita Inggris paruh baya dengan tatapan setajam laser dan kecintaan pada formulir rangkap tiga yang hanya bisa disaingi oleh cintanya pada teh Earl Grey yang diseduh dengan sangat kuat. Ms. Higginsbottom bukanlah tipe orang yang percaya pada kebetulan atau, terus terang saja, pada antusiasme. Baginya, penyelamatan planet adalah soal prosedur, protokol, dan memastikan setiap kacang dihitung dan didistribusikan sesuai dengan Formulir PBB 17B-Subseksi 4C.
+
+"Dr. Pranoto," kata Ms. Higginsbottom dalam pertemuan pertama mereka melalui konferensi video yang gambarnya sedikit berbintik, suaranya datar tanpa emosi. "Laporan Anda mengenai Leguminosa Salutis Mundi sangat... menarik. Meskipun, terus terang, bagian tentang efek samping auditori agak kurang detail. Apakah ada standar desibel yang bisa kita harapkan?"
+
+Dr. Pranoto, yang duduk di laboratorium sederhananya dikelilingi oleh kantong-kantong sampel kacang, tampak bingung. "Efek samping auditori, Bu? Maksud Anda... kentut?"
+
+Ms. Higginsbottom mengernyit sedikit, seolah kata itu sendiri melanggar beberapa peraturan PBB yang tidak tertulis. "Saya lebih suka menyebutnya 'pelepasan gas pasca-konsumsi yang dapat didengar'. Kita perlu mengukurnya. Apakah ada variasi berdasarkan kelompok usia? Diet? Kebangsaan? Kita perlu data, Dr. Pranoto. Data adalah kunci."
+
+Di sudut lain dunia maya, Ambassador Jean-Pierre Flambé dari Prancis, yang ditugaskan ke DALI karena kecintaannya pada makanan (dan karena tidak ada komite lain yang mau menerimanya setelah insiden escargot di Majelis Umum), menyela dengan antusias. "Ah, mon cher Docteur Pranoto! Kacang ini! Apakah rasanya enak? Bisakah kita membuatnya menjadi cassoulet? Bayangkan, cassoulet yang menyelamatkan dunia! Sungguh magnifique!"
+
+Ms. Higginsbottom menatap tajam ke arah kamera yang mewakili Ambassador Flambé. "Ambassador, fokus kita saat ini adalah pada potensi penyerapan karbon, bukan pada aplikasi kuliner. Meskipun," tambahnya dengan sedikit enggan, "analisis rasa awal menunjukkan profil 'bersahaja dengan sedikit rasa umami yang mengejutkan'."
+
+Dr. Pranoto menghela napas pelan. Dia hanya ingin membuat MSG alami. Sekarang dia terjebak dalam pusaran birokrasi global yang melibatkan formulir rangkap tiga, desibel kentut, dan kemungkinan cassoulet penyelamat planet. Dia melirik ke arah tumpukan kantong kacang di sudut labnya. Ada satu kantong terpisah, ditandai dengan tulisan tangan "Batch Eksperimen 7G - Kontaminasi Aneh?". Kacang-kacang di dalamnya tampak normal, kecuali beberapa butir yang memiliki bintik ungu kecil, hampir tak terlihat. Dia mengangkat bahu. Mungkin hanya jamur biasa. Tidak penting. Fokusnya sekarang adalah memenuhi permintaan data Ms. Higginsbottom yang tak ada habisnya.
+
+## Operasi Angin Perubahan
+
+Rencana PBB, yang dijuluki "Operasi Angin Perubahan" (nama yang lagi-lagi dipilih oleh tim pemasaran, mengabaikan protes halus dari beberapa negara anggota yang merasa nama itu kurang bermartabat), sederhana dalam konsepnya namun mengerikan dalam skala logistiknya. Setiap penduduk bumi akan menerima jatah harian Leguminosa Salutis Mundi. Konsumsi massal ini diharapkan dapat menghasilkan cukup gas metana pengikat karbon untuk membalikkan tren pemanasan global dalam satu dekade.
+
+Tentu saja, implementasinya jauh dari sederhana. Ms. Higginsbottom dan timnya di DALI tenggelam dalam lautan dokumen. Ada formulir untuk distribusi kacang berdasarkan PDB per kapita, formulir untuk pelaporan efek samping (termasuk skala desibel yang dirancang khusus dan bagan warna untuk debu merah muda), formulir untuk keluhan tentang rasa, dan bahkan formulir untuk meminta formulir tambahan. Rapat-rapat berlangsung tanpa henti, membahas hal-hal krusial seperti apakah kacang harus dikemas dalam plastik daur ulang atau karung goni tradisional (debat sengit yang berlangsung selama tiga minggu dan hampir menyebabkan insiden diplomatik antara Swedia dan Bangladesh).
+
+Ambassador Flambé, sementara itu, fokus pada aspek kuliner. Dia membentuk Sub-Komite Kuliner Kacang Penyelamat (SKKPP), yang menghabiskan sebagian besar anggarannya untuk mendatangkan koki-koki terkenal dunia guna menciptakan resep-resep inovatif. Hasilnya termasuk "Sushi Gulung Angin Segar," "Es Krim Kacang Karbon Netral," dan "Koktail 'Pink Dust' Martini" (yang terakhir ditarik dengan cepat setelah laporan efek samping yang agak... menggelegar).
+
+Di tengah hiruk-pikuk birokrasi dan kuliner ini, program percontohan diluncurkan di beberapa lokasi terpilih di seluruh dunia. Salah satunya adalah sebuah desa kecil yang tenang di pinggiran Jawa Barat, tempat tinggal Pak Slamet, seorang pensiunan guru SD yang menjalani hari-harinya dengan damai, merawat kebun singkongnya dan sesekali bermain catur di pos ronda.
+
+Pak Slamet adalah warga negara yang patuh. Ketika petugas PBB (seorang pemuda gugup berkacamata tebal yang sepertinya lebih takut pada ayam daripada perubahan iklim) datang membawakan sekantong kacang Leguminosa Salutis Mundi dan setumpuk formulir pelaporan, Pak Slamet menerimanya dengan senang hati. Dia memasak kacang itu sesuai petunjuk (direbus selama 20 menit dengan sedikit garam) dan memakannya sebagai lauk makan malam.
+
+Efek auditori yang diharapkan memang terjadi, cukup keras untuk membuat cicak di dinding terlonjak kaget, tetapi tidak ada yang luar biasa. Debu merah muda halus juga muncul beberapa jam kemudian, mengendap tipis di lantai dapurnya seperti ketombe peri. Pak Slamet dengan patuh mengisi formulirnya, memberikan nilai 7 pada skala desibel dan mencentang kotak "Merah Muda Pucat" untuk warna debu.
+
+Namun, keesokan paginya, hal-hal aneh mulai terjadi. Ketika Pak Slamet pergi ke kebun belakang untuk menyiram tanaman singkongnya, dia bersumpah melihat salah satu ayamnya, Si Cemong, melayang sekitar tiga puluh sentimeter di atas tanah selama beberapa detik sebelum jatuh kembali dengan bunyi 'gedebuk' yang bingung. Dia mengucek matanya. Mungkin hanya ilusi optik, pikirnya. Efek kurang tidur.
+
+Hari berikutnya, saat sedang menyeruput kopi paginya, dia melihat pot gerabah kesayangannya di teras berubah warna dari coklat tanah liat menjadi biru kehijauan terang, lalu kembali lagi ke coklat dalam sekejap mata. Dia menatap cangkir kopinya dengan curiga. Apakah petugas PBB itu memasukkan sesuatu ke dalam kacangnya?
+
+Dia mencoba melaporkan kejadian aneh ini pada formulir PBB, tetapi tidak ada kolom untuk "Ayam Terbang Sementara" atau "Pot Gerabah Bunglon." Kolom "Efek Samping Lainnya" terlalu kecil untuk menjelaskan kebingungannya. Dia mencoba menelepon nomor hotline DALI yang tertera di brosur, tetapi hanya disambut oleh rekaman suara otomatis yang memintanya menekan satu untuk melaporkan efek auditori di atas skala 10, dua untuk melaporkan debu dengan warna selain merah muda, dan tiga untuk memesan resep terbaru dari Ambassador Flambé. Setelah sepuluh menit terjebak dalam labirin menu otomatis, dia menyerah.
+
+"Ah, sudahlah," gumam Pak Slamet pada Si Cemong, yang menatapnya dengan pandangan kosong seperti biasa (dan tetap kokoh di tanah). "Mungkin hanya mata tua ini yang mulai rabun." Dia tidak tahu bahwa pengalamannya, yang dianggapnya sebagai halusinasi pribadi, adalah bisikan pertama dari badai absurditas yang akan segera melanda dunia.
+
+## Badai dalam Cangkir Teh (dan Atmosfer)
+
+Operasi Angin Perubahan diluncurkan secara global dengan gegap gempita. Iklan-iklan menampilkan selebriti tersenyum sambil mengunyah kacang, slogan-slogan seperti "Satu Kentut untuk Manusia, Satu Lompatan untuk Planet" (yang dengan cepat ditarik kembali) bermunculan di mana-mana, dan PBB merilis laporan mingguan yang penuh dengan grafik optimistis tentang penurunan kadar CO2 (meskipun beberapa ilmuwan independen menggaruk-garuk kepala melihat metodologi pengukurannya).
+
+Ms. Higginsbottom sibuk bukan main. Kantornya dipenuhi tumpukan formulir efek samping dari seluruh dunia. Sebagian besar melaporkan tingkat kebisingan yang bervariasi dan debu merah muda yang konsisten. Namun, terselip di antara laporan-laporan rutin itu, mulai muncul anomali-anomali aneh, mirip dengan yang dialami Pak Slamet, tetapi dalam skala yang lebih besar dan lebih sulit diabaikan.
+
+Sebuah laporan dari Buenos Aires mengklaim bahwa semua patung perunggu di kota itu tiba-tiba mulai menyanyikan lagu-lagu tango selama lima menit sebelum kembali diam membisu. Sebuah email panik dari Tokyo menjelaskan bagaimana ribuan payung transparan secara spontan berubah menjadi warna pelangi neon selama badai petir. Sebuah telegram berkode dari stasiun penelitian terpencil di Antartika hanya berisi tiga kata: "PENGUIN. BERBICARA. PERANCIS."
+
+Ms. Higginsbottom awalnya mengabaikan laporan-laporan ini sebagai hoaks, histeria massal, atau efek samping dari konsumsi kacang yang berlebihan dicampur dengan minuman lokal yang difermentasi secara meragukan. Dia menginstruksikan stafnya untuk mengarsipkan laporan-laporan aneh ini di bawah kategori "Anomali Tidak Terverifikasi - Tindakan Lebih Lanjut Tidak Diperlukan" (Formulir PBB 28F-Subseksi 9G). Perhatiannya terfokus pada data utama: tingkat CO2 dan kepatuhan terhadap kuota konsumsi kacang. Dia bahkan sempat melirik sekilas catatan lama Dr. Pranoto, melihat lagi referensi tentang "Batch Eksperimen 7G - Kontaminasi Aneh?" dengan bintik ungu itu. "Tidak relevan," gumamnya, menandainya dengan stabilo kuning untuk diabaikan secara resmi.
+
+Sementara itu, Ambassador Flambé sedang menikmati kesuksesan kulinernya. Restoran-restoran di seluruh dunia berlomba-lomba menyajikan hidangan berbasis Leguminosa Salutis Mundi. "Angin Puyuh Paris," hidangan penutup berupa meringue berbentuk awan dengan isian krim kacang, menjadi sangat populer. Namun, bahkan di dunia kuliner, keanehan mulai merayap masuk. Para kritikus makanan mulai melaporkan bahwa setelah menyantap hidangan kacang tertentu, mereka mengalami perubahan persepsi warna sementara atau dorongan tak tertahankan untuk berbicara dalam sajak limerick.
+
+Dr. Pranoto, yang sebagian besar terisolasi dari kegilaan global di laboratoriumnya, mulai merasa gelisah. Dia terus menerima laporan anekdotal dari teman dan kerabat tentang kejadian-kejadian ganjil. Sepupunya di Surabaya bersumpah bahwa becaknya mulai membacakan puisi Jawa kuno. Tetangganya mengeluh bahwa kucingnya menolak makan apa pun kecuali keju edam. Dia mencoba menyuarakan keprihatinannya kepada Ms. Higginsbottom, tetapi emailnya terkubur di bawah longsoran laporan debu merah muda dan grafik desibel.
+
+Titik baliknya terjadi pada suatu Selasa pagi yang cerah. Tanpa peringatan, Menara Eiffel di Paris, ikon kebanggaan Prancis dan subjek obsesi kuliner Ambassador Flambé, mulai terangkat perlahan dari tanah. Dengan keanggunan yang mengerikan, struktur besi kolosal itu melayang sekitar lima puluh meter di udara, berputar lembut sekali searah jarum jam, sebelum turun kembali ke fondasinya dengan bunyi dentang logam yang menggema di seluruh kota. Selama kejadian lima belas menit itu, semua radio di Paris hanya menyiarkan suara dengkuran kucing yang keras.
+
+Dunia terhenyak. Kali ini, tidak ada yang bisa menyalahkan hoaks atau minuman keras lokal. Kejadian itu disaksikan oleh jutaan orang dan direkam dari setiap sudut yang memungkinkan. Pasar saham anjlok. Teori konspirasi berkembang biak lebih cepat dari jamur di musim hujan. Dan di Markas Besar PBB, telepon di kantor Ms. Higginsbottom berdering tanpa henti.
+
+## Kacang Ungu dan Konsekuensinya
+
+Ms. Higginsbottom, untuk pertama kalinya dalam karirnya yang sangat teratur, merasa sedikit panik. Dia memerintahkan penghentian segera distribusi Leguminosa Salutis Mundi di seluruh dunia (menggunakan Formulir Darurat 1A - Penghentian Global). Dia mengunci diri di kantornya, dikelilingi oleh grafik CO2 yang sekarang tampak tidak relevan dan tumpukan laporan anomali yang tiba-tiba terasa sangat penting.
+
+Dengan tangan gemetar, dia membuka kembali file Dr. Pranoto, mencari referensi tentang Batch Eksperimen 7G. Bintik ungu. Kontaminasi aneh. Dia menelusuri database DALI yang rumit, mencari korelasi antara lokasi pelaporan anomali terburuk dan nomor batch kacang yang didistribusikan. Pola itu muncul dengan jelas: area yang menerima kacang dari keturunan Batch 7G adalah pusat dari kejadian paling bizarre.
+
+Dia menghubungi Dr. Pranoto melalui saluran video darurat. Wajah ahli botani itu tampak lelah dan cemas.
+
+"Dr. Pranoto," kata Ms. Higginsbottom, suaranya sedikit kurang datar dari biasanya. "Batch 7G. Bintik ungu itu. Apa sebenarnya itu?"
+
+Dr. Pranoto menghela napas panjang. "Saya tidak yakin, Bu Higginsbottom. Saya pikir itu hanya jamur kontaminan minor. Saya mengisolasinya, tentu saja, tetapi... beberapa spora mungkin telah menyebar ke batch awal Leguminosa Salutis Mundi sebelum saya menyadarinya. Saya tidak melaporkannya secara rinci karena... terus terang, saya pikir itu tidak signifikan dibandingkan dengan potensi penyerapan karbon." Dia berhenti sejenak. "Bintik ungu itu... ketika saya melihatnya di bawah mikroskop, strukturnya sangat aneh. Tidak seperti jamur atau bakteri yang pernah saya lihat. Hampir... kristalin."
+
+Ms. Higginsbottom memejamkan matanya sejenak. "Kristalin," ulangnya. "Dan efek sampingnya... Menara Eiffel melayang?"
+
+"Saya tidak tahu pasti!" seru Dr. Pranoto, rasa frustrasinya meluap. "Mungkin kontaminan ungu itu bereaksi dengan metana khusus yang dihasilkan kacang, atau mungkin bereaksi langsung dengan... yah, dengan realitas itu sendiri? Saya seorang ahli botani, Bu, bukan fisikawan kuantum atau penyihir!"
+
+Ambassador Flambé muncul di layar konferensi, wajahnya pucat pasi. "Mon Dieu! Menara saya! Apakah ini berarti tidak ada lagi cassoulet penyelamat planet?"
+
+"Saya khawatir kita memiliki masalah yang lebih besar daripada cassoulet, Ambassador," kata Ms. Higginsbottom masam. "Kita tampaknya telah secara tidak sengaja mendistribusikan agen pengubah realitas berskala global yang disamarkan sebagai solusi perubahan iklim."
+
+Keheningan canggung menyelimuti konferensi video itu, hanya dipecahkan oleh suara dengkuran samar yang entah bagaimana masih bocor dari saluran Ambassador Flambé.
+
+Di desa kecilnya, Pak Slamet sedang duduk di teras, minum teh sore. Si Cemong, ayam kesayangannya, bertengger di pagar, sesekali mengeluarkan suara yang terdengar mencurigakan seperti "Bonjour." Pot gerabahnya bersinar dengan warna pelangi lembut di bawah sinar matahari sore. Debu merah muda halus masih melapisi beberapa sudut halaman. Dia baru saja selesai membaca berita tentang Menara Eiffel yang terbang. Dia menggelengkan kepalanya, menyesap tehnya, dan tersenyum tipis.
+
+"Sudah kuduga," gumamnya pada Si Cemong. "Pasti gara-gara kacang itu." Dia mengambil formulir PBB terakhir yang belum terkirim, merobeknya menjadi potongan-potongan kecil, dan melemparkannya ke tempat sampah. Beberapa hal, pikirnya, lebih baik dibiarkan tidak dilaporkan. Dunia sudah cukup aneh tanpa perlu formulir rangkap tiga untuk membuktikannya. Operasi Angin Perubahan mungkin telah gagal dalam tujuannya, tetapi setidaknya itu membuat segalanya sedikit lebih menarik. Dan siapa tahu, mungkin penguin berbahasa Prancis adalah langkah pertama menuju pemahaman antarspesies yang sesungguhnya. Atau mungkin tidak.
+
+---
+
+**Illustration:** "An overly bureaucratic UN meeting room. At the head table sits a stern-looking British woman (Ms. Higginsbottom) staring intently at a complex form. Opposite her, a flamboyant French ambassador (Ambassador Flambé) is passionately presenting a gourmet bean casserole that is glowing faintly. Projected on the screen behind them is a graph showing CO2 levels plummeting, next to a chaotic collage of bizarre news headlines: 'Eiffel Tower Floats!', 'Penguins Speaking French in Antarctica!', 'Statues Singing Tango in Buenos Aires!'. In the foreground, a slightly bewildered Indonesian botanist (Dr. Pranoto) holds up a single bean with a tiny, ominous purple speck on it. Scattered around the room are stacks of paperwork and discarded promotional posters for 'Operation Winds of Change' featuring smiling people passing gas."

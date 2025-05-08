@@ -1,0 +1,89 @@
+# Perhelatan Agung Persoalan Petunia
+
+## Awal Mula Kekusutan di Balai Cakrawala Jingga
+
+Balai Pertemuan Cakrawala Jingga, sebuah bangunan yang dulunya mungkin dimaksudkan untuk membangkitkan rasa kagum namun kini lebih sering membangkitkan pertanyaan tentang integritas struktural dan pilihan warna cat (perpaduan antara kuning telur busuk dan magenta yang agresif), hari itu dipenuhi oleh jenis manusia yang langka: para akademisi pertamanan urban. Mereka berkumpul untuk Konferensi Ilmiah Tahunan ke-37 tentang Studi Komprehensif Taman Kota, sebuah acara yang reputasinya berfluktuasi antara "agak membosankan" hingga "secara aktif membingungkan".
+
+Di garda depan penyambutan, atau lebih tepatnya di garis depan kepanikan yang terkendali, berdiri Pak Guntur Wibisono. Pak Guntur adalah Ketua Panitia Penyelenggara, sebuah jabatan yang diterimanya bukan karena keahliannya dalam mengelola acara berskala besar, melainkan karena dia satu-satunya orang di Departemen Pertamanan yang tidak berhasil menghindar cukup cepat ketika tugas itu dilemparkan ke udara dalam rapat staf tiga bulan lalu. Kini, ia berdiri di lobi yang terlalu panas (AC mengeluarkan suara desisan sedih dan embusan udara hangat beraroma debu purba), kemeja batiknya sudah lembap di bagian punggung, senyumnya terpaku kaku seperti topeng kayu yang sedikit melengkung. Ia menggenggam setumpuk jadwal acara yang sudah lecek karena terlalu sering diperiksa ulang, seolah berharap angka dan huruf di dalamnya akan secara ajaib mengatur ulang diri mereka menjadi sesuatu yang lebih masuk akal.
+
+"Selamat datang, Profesor Puddlewick!" seru Pak Guntur dengan antusiasme yang dipaksakan ketika seorang pria kurus berjaket tweed yang tampak kusut mendekat. "Senang sekali Anda bisa hadir!"
+
+Profesor Agastya Puddlewick, pakar terkemuka dunia dalam bidang "Estetika Retakan Trotoar Pasca-Perang Dingin dan Pengaruhnya terhadap Moralitas Lumut", tersenyum samar. Matanya yang sedikit juling memindai lobi dengan intensitas seorang ahli bom yang mencari kabel yang salah. "Ah, ya, Guntur. Tempat ini... menarik," gumamnya, lebih tertuju pada pola noda air di langit-langit daripada pada Pak Guntur. "Apakah Anda perhatikan? Formasi stalaktit mikro di sudut sana? Indikasi kebocoran pipa yang konsisten, kemungkinan besar dari toilet lantai dua. Sangat fasinating." Ia mengeluarkan buku catatan kecil dan mulai membuat sketsa cepat. Di tangannya yang lain, tergenggam erat sebuah sekop mainan plastik berwarna merah menyala, yang selalu dibawanya untuk "demonstrasi tekstur tanah impromptu".
+
+Sebelum Pak Guntur bisa merespons (atau mempertimbangkan untuk memanggil tukang ledeng), seorang wanita dengan tatapan setajam silet dan rambut disanggul begitu ketat hingga tampak menyakitkan, melangkah maju. Ini adalah Dr. Seraphina Mossbottom, pionir dalam "Analisis Interaksi Simbiotik antara Jamur Aspal dan Permen Karet Bekas". Ia memandang Puddlewick dengan kecurigaan yang nyaris tak terselubung.
+
+"Agastya," desisnya, suaranya kering seperti daun musim kemarau. "Sudah mulai mencari inspirasi dari kerusakan infrastruktur lagi? Atau hanya mencoba mengalihkan perhatian dari fakta bahwa teori 'Trotoar Sebagai Kanvas Jiwa Urban' milikmu itu sama rapuhnya dengan argumen politisi saat musim pemilu?"
+
+Puddlewick mendongak dari sketsanya, tampak sedikit tersinggung. "Seraphina. Selalu menyenangkan," balasnya datar. "Aku hanya mengapresiasi detail. Sesuatu yang mungkin sulit kau pahami, mengingat fokusmu pada... yah, jamur." Ia menunjuk sekop mainannya. "Ini, omong-omong, untuk presentasiku tentang 'Variasi Kepadatan Tanah Liat di Bawah Ayunan Taman dan Implikasinya pada Pertumbuhan Akar Dandelion'. Sangat mendasar."
+
+Pak Guntur mencoba menengahi dengan senyum yang semakin lebar dan semakin tidak meyakinkan. "Baiklah, para ilmuwan brilian! Ruang presentasi utama sudah siap... hampir. Ada sedikit masalah dengan proyektor, tapi teknisi kami, Pak Bejo, sedang... berkomunikasi dengannya." Dari dalam ruang utama terdengar suara benturan keras diikuti serangkaian umpatan yang kreatif. "Mari kita ambil kopi dulu? Katering sudah menyiapkan... sesuatu."
+
+"Sesuatu" adalah deskripsi yang sangat akurat. Di meja panjang yang ditutupi taplak kertas bergambar bunga matahari murung, tersaji jajaran hidangan yang tampaknya dirancang oleh komite yang saling membenci. Ada piramida kecil kue sus yang isinya berwarna hijau neon yang mencurigakan, sandwich segitiga dengan isian berwarna beige tak teridentifikasi yang mengeluarkan aroma samar kapur barus, dan sebuah mangkuk besar berisi jeli berwarna ungu gelap yang bergetar dengan cara yang mengganggu. Di sebelahnya, termos kopi mengeluarkan cairan hitam pekat yang baunya seperti ban terbakar dan harapan yang pupus.
+
+## Drama Presentasi dan Misteri Merpati Pos
+
+Konferensi dimulai dengan tingkat kekacauan yang biasanya hanya ditemukan dalam simulasi komputer tentang keruntuhan pasar saham global yang dijalankan pada kalkulator saku. Jadwal yang dicetak Pak Guntur ternyata adalah versi draf tiga minggu lalu, menyebabkan setidaknya empat sesi berjalan bersamaan di ruangan yang sama, yang dirancang untuk satu sesi.
+
+Profesor Puddlewick dijadwalkan untuk presentasi pembuka, namun catatannya, yang berisi analisis mendalam selama dua dekade tentang pola retakan di Taman Aspirasi Rakyat Semesta (taman kota yang letaknya tepat di sebelah balai pertemuan), hilang secara misterius. Ia terlihat merangkak di bawah meja, menggunakan sekop mainan merahnya untuk menyibak debu tebal, bergumam tentang "konspirasi anti-retakan".
+
+Dr. Mossbottom, yang presentasinya dijadwalkan setelah Puddlewick, tampak sangat puas dengan kemalangan rivalnya. Ia berdiri di sudut, memegang erat sebuah brosur berkilauan aneh tentang spesies lumut baru yang ditemukannya tumbuh di bawah patung Jenderal Kutilang di taman. Brosur itu, dicetak di atas kertas holografik yang memantulkan cahaya pelangi, tampak sangat tidak pada tempatnya di tengah kekusutan umum. "Kehilangan catatanmu, Agastya?" tanyanya dengan nada manis yang berbahaya. "Mungkin mereka memutuskan untuk 'retak' sendiri dari presentasi yang membosankan."
+
+Sementara itu, Pak Guntur berlarian seperti ayam tanpa kepala yang mencoba memadamkan api dengan sekaleng soda diet. Ia menerima serangkaian memo samar yang dikirim melalui merpati pos – metode komunikasi pilihan Ibu Magnolina Sutraungu, Kepala Departemen Pertamanan yang legendaris dan hampir mitos, yang belum pernah terlihat di depan umum selama bertahun-tahun. Merpati-merpati itu, jenis "Merpati Pos Birokratik Unggul" (hasil persilangan eksperimental yang melibatkan DNA burung hantu dan pegawai arsip), seringkali datang dalam kondisi acak-acakan, membawa pesan yang basah oleh air hujan (atau kemungkinan besar, kuah soto dari warung langganan kurir merpati), dan kadang-kadang salah alamat.
+
+Memo pertama yang berhasil diuraikan Pak Guntur berbunyi: "Pastikan sesi 'Meditasi Bersama Pohon Beringin' berjalan lancar. Vital untuk harmoni energetik taman. Anggaran konsumsi dikurangi 15% efektif segera. Hormat saya, MS."
+
+Masalahnya, tidak ada sesi "Meditasi Bersama Pohon Beringin" dalam jadwal manapun, baik yang benar maupun yang salah. Dan pemotongan anggaran konsumsi menjelaskan keberadaan jeli ungu misterius itu.
+
+Seorang peserta muda yang antusias, Dr. Arifin Lazuardi, mencoba menyelamatkan situasi dengan menawarkan untuk mempresentasikan temuannya tentang "Pengaruh Cahaya Bulan Purnama pada Laju Fotosintesis Mawar Berduri Varietas 'Senja Kelabu'". Namun, proyektor di ruang utama, setelah 'komunikasi intensif' dengan Pak Bejo, kini hanya mampu menampilkan layar biru pekat dengan pesan eror dalam bahasa yang tampaknya merupakan campuran antara Sansekerta Kuno dan kode biner. Upaya Dr. Lazuardi untuk menjelaskan diagram kompleks menggunakan bayangan tangan di dinding hanya menambah kebingungan massal.
+
+Di tengah hiruk pikuk ini, sesosok figur bergerak diam-diam di latar belakang. Joko "Senyap" Purnomo, penjaga Taman Aspirasi Rakyat Semesta, seorang pria pendiam dengan wajah tanpa ekspresi dan kecenderungan untuk muncul dan menghilang tanpa suara. Hari itu, ia tampak lebih sibuk dari biasanya, mondar-mandir antara balai pertemuan dan taman, membawa karung-karung goni yang mengeluarkan aroma pupuk kompos yang anehnya manis dan sedikit pedas. Sesekali, ia terlihat menerima gulungan kertas kecil dari seekor merpati pos yang hinggap di bahunya, membacanya sekilas, mengangguk, lalu melanjutkan pekerjaannya yang misterius. Tak seorang pun, kecuali mungkin merpati itu sendiri, yang tahu apa sebenarnya yang sedang dilakukannya. Perhatian semua orang terlalu terfokus pada drama akademis di dalam ruangan.
+
+## Pertarungan Ide dan Sabotase Subtil
+
+Persaingan antara Puddlewick dan Mossbottom mencapai puncaknya saat makan siang (yang terdiri dari sisa jeli ungu dan biskuit tawar yang rasanya seperti kardus). Puddlewick, setelah gagal menemukan catatannya, memutuskan untuk melakukan presentasi improvisasi tentang "Pentingnya Memahami Bahasa Non-Verbal Kerikil".
+
+"Setiap kerikil," ia memulai dengan sungguh-sungguh, menunjuk tumpukan kecil batu yang dikumpulkannya dari tempat parkir, "memiliki cerita. Teksturnya, warnanya, posisinya relatif terhadap saudara-saudaranya... ini adalah puisi bumi yang terabaikan!" Ia menggunakan sekop mainannya untuk menunjuk sebutir kerikil abu-abu. "Lihat yang ini! Jelas menunjukkan kecemasan pasca-industri, mungkin akibat terlalu sering terlindas ban SUV."
+
+Mossbottom mendengus keras dari kursinya. "Omong kosong, Agastya. Itu hanya kerikil. Mungkin satu-satunya cerita yang dimilikinya adalah bagaimana ia berakhir di sol sepatumu. Jika kau ingin melihat puisi bumi yang sesungguhnya, lihatlah ini!" Ia membentangkan brosur holografiknya yang berkilauan. " Luminaria Trottoaria Mossbottomii! Spesies lumut bioluminesen yang baru saya klasifikasikan. Ia tidak hanya bertahan hidup di lingkungan urban yang keras, tapi juga bersinar dalam kegelapan. Sebuah metafora harapan, tidak seperti... kerikilmu yang murung."
+
+Perdebatan mereka menarik perhatian peserta lain, memecah mereka menjadi kubu "Pro-Kerikil" dan "Pro-Lumut Bercahaya". Argumen sengit tentang keunggulan filosofis batu versus jamur pun pecah, mengabaikan sepenuhnya pembicara selanjutnya yang mencoba menjelaskan "Dampak Psikologis Warna Bangku Taman pada Populasi Tupai Lokal" dengan menggunakan boneka tupai dan bagan warna yang digambar tangan.
+
+Sementara itu, Pak Guntur menerima memo lain dari Ibu Magnolina via merpati yang tampak sangat lelah dan bulunya sedikit hangus. "Perhatian: Terjadi anomali fluktuasi tekanan pada sistem irigasi air mancur utama Taman Aspirasi. Monitor dengan seksama. Jangan panik. Panik tidak efisien. Hormat saya, MS. PS: Apakah jeli ungunya cukup?"
+
+Pak Guntur menatap nanar ke arah taman di luar jendela. Air Mancur Keharmonisan Semesta, sebuah struktur perunggu megah yang menggambarkan sekumpulan lumba-lumba menari balet dengan seekor tapir, tampak normal. Mungkin sedikit terlalu normal. Ia memutuskan untuk mengabaikan memo itu untuk sementara waktu. Terlalu banyak hal lain yang perlu dikhawatirkan, seperti fakta bahwa pembicara utama konferensi, seorang ahli pertamanan terkenal dari Belgia yang dijadwalkan berbicara tentang "Revolusi Vertikal: Menanam Kubis di Dinding Kantor Pos", baru saja mengirim pesan bahwa ia terjebak di toilet lantai dua karena pintunya macet dari luar.
+
+Di taman, Joko "Senyap" Purnomo baru saja selesai menuangkan isi karung terakhirnya ke dalam sebuah lubang yang baru digalinya di dekat air mancur. Ia menanam sesuatu yang tampak seperti umbi berwarna ungu kehitaman dengan sulur-sulur halus yang bergerak-gerak sedikit. Ia kemudian menyiramnya dengan cairan dari botol semprot berlabel "Formula Pertumbuhan Super Rahasia X-7". Ia melirik sekilas ke arah balai pertemuan, senyum tipis tersungging di bibirnya, sebelum menghilang di balik semak rhododendron.
+
+## Klimaks Beraroma Leci dan Penemuan Tak Terduga
+
+Kekacauan mencapai puncaknya tepat ketika sesi sore seharusnya dimulai. Pembicara utama masih terjebak di toilet (teriakannya yang berbahasa Flemish menambah latar suara yang sudah ramai). Proyektor masih menampilkan layar biru kematian dengan pesan yang kini tampaknya berkedip-kedip mengejek. Perdebatan antara faksi Kerikil dan Lumut telah meningkat menjadi saling lempar remah biskuit.
+
+Tiba-tiba, terdengar suara gemuruh rendah dari luar, diikuti oleh semburan keras. Semua orang menoleh ke jendela. Air Mancur Keharmonisan Semesta tidak lagi menyemprotkan air. Sebaliknya, ia memuntahkan geyser buih berwarna merah muda pucat yang menjulang tinggi ke udara, mengeluarkan aroma manis yang kuat dan familier.
+
+"Itu... itu soda leci?" tanya Dr. Arifin Lazuardi, kebingungan mengalahkan antusiasmenya yang biasanya tak terbatas.
+
+Memang benar. Air mancur kebanggaan kota itu kini berfungsi sebagai dispenser soda raksasa, menyemprotkan minuman bersoda rasa leci ke segala arah, melapisi patung lumba-lumba dan tapir dengan lapisan lengket berwarna merah muda. Bebek-bebek plastik di kolam terdekat mulai berputar-putar tak menentu di arus soda.
+
+Pak Guntur memucat. Ia teringat memo Ibu Magnolina tentang "anomali tekanan". Ini pasti anomali yang dimaksud. Dalam kepanikannya, ia berlari keluar menuju taman, diikuti oleh kerumunan ilmuwan yang penasaran dan haus (beberapa bahkan membawa gelas kosong).
+
+Di dekat air mancur, panel kontrol sistem irigasi – sebuah kotak logam tua yang berkarat – tertutup rapat. Pak Guntur mencoba membukanya, menarik-narik gagangnya yang macet, tanpa hasil. "Harus dimatikan! Seseorang, lakukan sesuatu!" teriaknya putus asa.
+
+Saat itulah Profesor Puddlewick, yang juga ikut berlari keluar sambil masih menggenggam sekop mainannya, tersandung akar pohon yang mencuat. Ia jatuh ke depan, dan dalam upaya refleks untuk menahan diri, ia tanpa sengaja mengayunkan sekop merahnya. Ujung sekop itu, secara kebetulan yang luar biasa, menghantam tepat pada celah kecil di tepi panel kontrol. Dengan bunyi KLANK yang memuaskan, panel itu terbuka.
+
+Di dalamnya, serangkaian tuas dan tombol tampak membingungkan. Tapi Puddlewick, dalam keadaan panik dan masih belum sepenuhnya sadar apa yang terjadi, melihat sebuah tuas besar berwarna merah bertuliskan "STOP DARURAT SEMPROTAN CERIA". Tanpa pikir panjang, ia menariknya. Semburan soda leci dari air mancur perlahan mereda, tergagap beberapa kali, lalu berhenti total, meninggalkan taman yang basah, lengket, dan beraroma buah tropis.
+
+Semua orang terdiam sejenak, memproses kejadian absurd tersebut. Lalu, Dr. Mossbottom menjerit pelan. Bukan karena ngeri, tapi karena takjub. Ia menunjuk ke trotoar di dekat kakinya, tempat genangan soda leci mulai meresap ke dalam retakan yang sebelumnya luput dari perhatian Profesor Puddlewick. Di sana, di sepanjang pola retakan itu, lumut Luminaria Trottoaria Mossbottomii miliknya mulai berpendar hebat. Bukan hanya cahaya hijau lembut seperti biasanya, tapi spektrum warna pelangi yang berdenyut-denyut, seolah terpengaruh oleh gula dan karbonasi soda.
+
+"Luar biasa!" seru Puddlewick, melupakan kepanikannya dan berjongkok di sebelah Mossbottom. "Retakan ini... strukturnya memungkinkan penyerapan cairan optimal, dan tampaknya bereaksi dengan komponen... sesuatu dalam soda itu! Ini adalah simbiosis yang tak terduga!"
+
+"Lumutku," bisik Mossbottom, matanya berbinar (entah karena penemuan ilmiah atau pantulan cahaya holografik dari brosurnya yang kini basah oleh soda), "bereaksi terhadap retakanmu! Atau lebih tepatnya, terhadap medium cair yang difasilitasi oleh retakanmu."
+
+Untuk pertama kalinya, kedua rival itu saling memandang bukan dengan permusuhan, tapi dengan percikan pemahaman ilmiah yang aneh. Mungkin, hanya mungkin, teori mereka tidak sepenuhnya terpisah.
+
+Di tengah momen penemuan itu, Pak Guntur Wibisono, setelah melihat memo terakhir yang baru saja diantarkan oleh seekor merpati yang basah kuyup oleh soda leci ("Eksperimen revitalisasi urban skala nano via sistem irigasi dianggap sukses parsial. Laporan lengkap ditunggu. PS: Tagihan soda akan dipotong dari anggaran perjalanan dinas Anda."), akhirnya menyerah pada tekanan. Lututnya lemas, matanya memutar ke belakang, dan ia pingsan dengan anggun di atas hamparan rumput yang lengket.
+
+Tidak jauh dari situ, tersembunyi di balik semak rhododendron yang kini beraroma leci, Joko "Senyap" Purnomo tersenyum tipis. Ia dengan hati-hati menyirami tanaman umbi ungu kehitamannya – yang kini mulai menumbuhkan daun kecil berbentuk seperti formulir birokrasi – dengan sisa soda leci dari botol semprotnya. Misi, tampaknya, berjalan sesuai rencana. Rencana siapa, hanya Ibu Magnolina dan mungkin merpati-merpati posnya yang tahu. Konferensi Ilmiah Tahunan ke-37 tentang Studi Komprehensif Taman Kota mungkin tidak berjalan sesuai rencana Guntur, tapi jelas menghasilkan lebih banyak data (dan kekacauan) daripada yang bisa diharapkan siapa pun.
+
+---
+
+**Illustration:** "An absurdly chaotic scientific conference aftermath in a city park sticky with lychee soda. In the center, a large bronze fountain depicting dolphins dancing ballet with a tapir is dripping pink foam. Professor Puddlewick, a disheveled man in tweed, kneels next to the sharp Dr. Mossbottom, both mesmerized by sidewalk cracks glowing with rainbow-colored moss reacting to the spilled soda. Puddlewick still clutches a bright red toy shovel used to open a nearby rusted control panel. The conference organizer, Mr. Guntur Wibisono, lies fainted dramatically on the sticky grass amidst scattered papers. In the background, partially hidden by a rhododendron bush, the silent park keeper, Joko 'Senyap' Purnomo, subtly waters a small, sinister plant with leaves shaped like bureaucratic forms using a spray bottle filled with pink soda, a faint smirk on his face. The style is detailed, humorous, slightly surreal, with vibrant colours."

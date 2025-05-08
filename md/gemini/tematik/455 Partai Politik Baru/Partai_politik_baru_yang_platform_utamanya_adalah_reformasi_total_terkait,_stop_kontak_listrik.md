@@ -1,0 +1,93 @@
+# Perang Soket Tak Berkesudahan
+
+## Kelahiran Sebuah Manifesto Elektrik
+
+Di negeri yang sudah terlalu jenuh dengan janji-janji politik tentang ekonomi makro yang rumit dan diplomasi internasional yang membosankan, kemunculan Partai Arus Kebajikan (PAK) terasa seperti sengatan listrik statis di hari yang kering. Bukan karena karisma pemimpinnya yang konvensional atau program kerjanya yang visioner dalam arti biasa. Oh, tidak. PAK, yang diproklamasikan di sebuah bengkel elektronik yang remang-remang di pinggiran kota Tersetrum, memiliki satu platform utama, satu obsesi tunggal yang begitu spesifik hingga membuat alis analis politik terangkat hingga ke garis rambut mereka yang mulai menipis: reformasi total, menyeluruh, dan tak kenal kompromi terhadap segala hal yang berkaitan dengan stop kontak listrik.
+
+Pemimpinnya, Guntur Kilatmono, adalah seorang mantan teknisi listrik paruh baya dengan rambut yang selalu tampak seperti baru saja mengalami kecelakaan kecil dengan generator Van de Graaff. Menurut legenda partai (yang mungkin sedikit dibumbui oleh bagian humas mereka yang terdiri dari satu orang magang yang dibayar dengan voucher pulsa listrik), Guntur mengalami "pencerahan" beberapa tahun sebelumnya. Bukan pencerahan spiritual di puncak gunung, melainkan pencerahan harfiah—sebuah sengatan 220 volt yang cukup kuat untuk membuatnya melihat bintang di siang bolong dan, konon, memberinya visi tentang masa depan di mana setiap colokan masuk dengan mulus ke setiap soket tanpa perlu adaptor goyang atau doa singkat.
+
+"Saudara-saudara seperjuangan arus!" Guntur bergemuruh dalam pidato perdananya, berdiri di atas tumpukan kotak kardus berisi kapasitor bekas. Suaranya memiliki resonansi aneh, seolah-olah pita suaranya dilapisi tembaga. "Terlalu lama kita hidup di bawah tirani ketidakcocokan! Terlalu lama jari-jari kita keram mencoba memaksa colokan Tipe F ke soket Tipe G! Terlalu lama kita diperbudak oleh adaptor universal murahan buatan negeri antah-berantah yang mengancam membakar rumah kita saat kita tidur!"
+
+Di tangannya, ia mengacungkan sebuah adaptor multi-fungsi berwarna jingga terang, benda yang tampak rumit dengan berbagai lubang dan tonjolan. Benda itu akan menjadi semacam relik suci bagi para pengikutnya kelak. "Ini," katanya dengan nada dramatis, "adalah simbol penindasan! Simbol ketidakbecusan! Simbol masa lalu yang harus kita tinggalkan!" Kerumunan kecil yang terdiri dari beberapa teknisi listrik lain, ibu-ibu rumah tangga yang frustrasi dengan pengisi daya ponsel yang selalu longgar, dan beberapa mahasiswa teknik penasaran, bertepuk tangan dengan ragu-ragu, lalu lebih antusias.
+
+Juru bicara partai yang baru direkrut, Seruni Kabelita, seorang profesional muda yang entah bagaimana terbujuk untuk meninggalkan kariernya yang menjanjikan di bidang pemasaran sabun cuci, berdiri di samping panggung darurat itu dengan senyum kaku. Tugasnya adalah menerjemahkan retorika elektrik Guntur menjadi sesuatu yang bisa dipahami—dan mungkin dipilih—oleh masyarakat umum. "Intinya," Seruni menjelaskan kepada beberapa wartawan lokal yang datang lebih karena keanehan berita daripada potensi politiknya, "PAK memperjuangkan standarisasi, keamanan, dan efisiensi infrastruktur kelistrikan domestik. Ini adalah masalah fundamental yang mempengaruhi produktivitas, keselamatan, bahkan keharmonisan rumah tangga." Salah satu wartawan, sebut saja namanya Baskoro Warta, yang nantinya akan mendokumentasikan jatuh bangun partai ini dengan sudut pandang yang… unik, hanya mencatat: "Obsesi stop kontak. Potensi komedi tinggi."
+
+## Kampanye Bertegangan Tinggi
+
+Apa yang awalnya dianggap sebagai lelucon politik atau mungkin aksi seni pertunjukan yang terlalu rumit, secara mengejutkan mulai mendapatkan daya tarik. Ternyata, rasa frustrasi terhadap stop kontak adalah sentimen universal yang terpendam. Orang-orang mulai berbagi cerita horor mereka di media sosial: colokan laptop yang copot di tengah presentasi penting, percikan api yang menakutkan saat menyalakan pemanggang roti, koleksi adaptor yang memenuhi laci seperti artefak peradaban yang hilang.
+
+PAK, di bawah arahan taktis Seruni (dan inspirasi aneh Guntur), meluncurkan kampanye yang tak terlupakan. Mereka mengadakan "razia stop kontak ilegal" di pasar-pasar loak, menyita adaptor berkualitas rendah dengan seremoni teatrikal. Mereka menggelar demonstrasi "colok serentak" di alun-alun kota, di mana ratusan pendukung mencoba mencolokkan peralatan mereka ke papan soket raksasa yang disediakan partai—hasilnya adalah pemadaman singkat di separuh kota, yang oleh Guntur secara brilian dipelintir sebagai "bukti nyata kerapuhan sistem saat ini."
+
+Lagu mars partai, "Maju Serentak, Ganti Stop Kontak!", dengan melodi yang catchy namun lirik yang membingungkan ("Dari Sabang sampai Merauke / Colokan kita harus oke! / Tipe C, Tipe F, lupakan saja / Standar baru bawa bahagia!"), entah bagaimana berhasil menduduki tangga lagu lokal selama seminggu, terjepit di antara lagu pop melayu terbaru dan himne klub sepak bola.
+
+Partai-partai mapan, terutama Partai Status Quo (PSQ) yang dipimpin oleh politisi kawakan Bapak Bejo Petir, awalnya menertawakan PAK. "Reformasi stop kontak?" cibir Bejo Petir dalam sebuah wawancara televisi, sambil menyesuaikan dasinya yang mahal. "Apa selanjutnya? Partai yang memperjuangkan standarisasi ukuran lubang kancing baju? Ini absurditas tingkat tinggi."
+
+Namun, ketika survei opini publik mulai menunjukkan peningkatan dukungan yang stabil untuk PAK, terutama di kalangan pemilih muda yang melek teknologi dan warga senior yang lelah membungkuk untuk mencolokkan pemanas air mereka, tawa PSQ berubah menjadi kerutan dahi khawatir. Mereka meluncurkan kampanye tandingan.
+
+"Jangan biarkan kaum anarkis soket ini mengacaukan stabilitas!" demikian bunyi salah satu iklan serangan mereka, menampilkan gambar Guntur Kilatmono yang tampak gila dengan percikan listrik animasi di sekeliling kepalanya. Mereka menyebarkan rumor bahwa PAK diam-diam didanai oleh Konsorsium Produsen Soket Global (sebuah entitas yang kemungkinan besar tidak ada) atau, lebih jahat lagi, oleh negara tetangga yang iri dengan kemajuan ekonomi negeri itu dan ingin menyabotase jaringan listriknya melalui standarisasi yang salah. Rumor ini, yang awalnya tampak seperti taktik kotor biasa, mulai menanamkan benih keraguan di benak publik. Mungkinkah ada udang di balik stop kontak? Baskoro Warta, sang wartawan, mencatat narasi "konspirasi soket" ini dengan minat yang semakin besar, mungkin sedikit terlalu besar untuk ukuran seorang peliput berita objektif.
+
+## Debat Puncak dan Filsafat Colokan
+
+Puncak kampanye adalah debat publik yang disiarkan secara nasional antara Guntur Kilatmono dan Bejo Petir. Acara ini ditunggu-tunggu dengan campuran antara antisipasi dan ketakutan akan rasa malu kolektif.
+
+Bejo Petir memulai dengan serangan terukur, berbicara tentang pengalaman, stabilitas, dan pentingnya fokus pada isu-isu "nyata" seperti lapangan kerja dan inflasi. Dia sesekali melirik Guntur dengan ekspresi geli yang dipaksakan.
+
+Guntur, di sisi lain, datang dengan persiapan penuh. Dia membawa sebuah koper besar yang, ketika dibuka, mengungkapkan koleksi yang membingungkan dari berbagai jenis colokan dan soket dari seluruh dunia dan sepanjang sejarah. Ada colokan bulat, pipih, segitiga, dengan pin kuningan mengkilap, pin berkarat, bahkan beberapa model kayu antik yang tampak berbahaya. Adaptor jingga kesayangannya diletakkan dengan hormat di sudut podium.
+
+"Bapak Bejo," Guntur memulai, suaranya bergetar karena semangat, "Anda berbicara tentang stabilitas, tetapi apa artinya stabilitas jika fondasi kelistrikan rumah tangga kita rapuh? Anda berbicara tentang ekonomi, tetapi berapa banyak jam kerja yang hilang karena laptop mati mendadak? Ini bukan sekadar masalah teknis, ini adalah masalah filosofis!"
+
+"Filosofis?" Bejo Petir mendengus.
+
+"Ya! Stop kontak adalah metafora! Metafora koneksi manusia! Setiap colokan yang gagal masuk adalah representasi dari komunikasi yang gagal! Setiap adaptor yang goyang adalah simbol hubungan yang tidak stabil!" Guntur semakin bersemangat, mengambil sebuah colokan Tipe A Amerika dan mencoba memaksanya masuk ke soket Tipe F Eropa. "Lihat! Ketidakcocokan ini melambangkan ketidakmampuan kita untuk memahami satu sama lain!"
+
+Penonton di studio terdiam, terpesona oleh absurditas yang disajikan dengan keyakinan penuh. Seruni Kabelita di belakang panggung tampak ingin menenggelamkan kepalanya ke dalam ember berisi es.
+
+Bejo Petir, mencoba merebut kembali kendali, menunjuk ke arah tumpukan colokan Guntur. "Dan solusi Anda adalah memaksakan satu jenis colokan untuk semua orang? Itu tirani! Bagaimana dengan kebebasan memilih colokan?"
+
+"Kebebasan memilih dalam kekacauan bukanlah kebebasan, Bapak Bejo!" balas Guntur. "Itu adalah anarki elektrik! Kita butuh standar yang tercerahkan! Standar yang menyatukan, bukan memisahkan!"
+
+Debat memanas. Argumen melompat dari voltase ke filsafat, dari ampere ke antropologi. Puncaknya terjadi ketika Guntur, dalam upaya mendemonstrasikan bahaya soket longgar, secara tidak sengaja menyenggol podiumnya. Koleksi colokan dan soketnya berjatuhan ke lantai dengan bunyi berderak yang memekakkan telinga. Dalam kekacauan itu, Bejo Petir, yang mencoba menghindar, terpeleset salah satu colokan bulat licin dan hampir jatuh. Lampu studio berkedip-kedip sejenak.
+
+Debat berakhir tanpa pemenang yang jelas, tetapi meninggalkan kesan yang tak terhapuskan: politik di negeri itu telah resmi memasuki era surealisme kelistrikan. Baskoro Warta menulis kolom panjang keesokan harinya, memuji "kedalaman tak terduga" dari argumen Guntur, sambil secara halus menyiratkan bahwa Bejo Petir tampak "tidak membumi" dan "terputus" dari masalah rakyat jelata—sebuah pilihan kata yang agak ironis.
+
+## Insiden Misterius dan Adaptor Jingga
+
+Menjelang hari pemilihan, serangkaian insiden aneh mulai terjadi. Pemadaman listrik yang tidak dapat dijelaskan melanda distrik-distrik yang dikenal sebagai basis kuat PSQ. Lampu jalanan berkedip-kedip dengan pola kode Morse yang membingungkan (beberapa pendukung PAK mengklaim itu mengeja "VOTE PAK," meskipun analisis independen menunjukkan itu lebih mirip "SOS" atau mungkin hanya gangguan acak).
+
+Yang paling meresahkan adalah laporan bahwa stop kontak di beberapa gedung pemerintahan penting, termasuk kantor Bapak Bejo Petir sendiri, secara misterius telah diganti dalam semalam. Model-model baru ini adalah jenis soket industri tiga fase yang sama sekali tidak kompatibel dengan peralatan kantor standar. Rapat-rapat penting tertunda karena tidak ada yang bisa menyalakan proyektor atau mengisi daya laptop mereka.
+
+PSQ segera menuduh PAK melakukan sabotase terorganisir. "Ini adalah terorisme elektrik!" seru Bejo Petir dalam konferensi pers darurat, wajahnya merah padam karena marah (dan mungkin karena harus naik turun tangga karena lift juga mati). "Mereka ingin melumpuhkan negara ini untuk memaksakan agenda gila mereka!"
+
+Guntur Kilatmono, dalam tanggapannya, tampak tenang dan hampir sedih. "Kami mengutuk segala bentuk perusakan infrastruktur," katanya, sambil memegang adaptor jingganya seolah-olah itu adalah jimat penangkal sial. "Tetapi insiden ini justru menggarisbawahi kerapuhan sistem kita saat ini. Ini adalah panggilan alam semesta agar kita segera bertindak!"
+
+Baskoro Warta, dalam liputannya, tampak condong pada teori sabotase PSQ. Dia menyoroti beberapa anggota PAK yang memiliki latar belakang sebagai "peretas listrik" amatir dan mengutip sumber anonim yang mengklaim melihat van mencurigakan dengan logo petir samar-samar di dekat gedung pemerintahan pada malam kejadian. Namun, ada detail-detail kecil dalam tulisannya yang terasa janggal bagi pembaca yang cermat. Dia, misalnya, menghabiskan dua paragraf penuh mengeluhkan betapa tidak nyamannya soket model baru di kantor Bejo Petir, seolah-olah dia pernah mencobanya sendiri. Dan mengapa dia begitu detail tentang warna dan merek van yang "samar-samar" itu?
+
+Ketegangan mencapai puncaknya seminggu sebelum pemilu. Terjadi krisis nasional. Sistem kontrol lalu lintas udara (ATC) di bandara internasional utama negara itu mengalami gangguan parah. Pesawat tertunda, penerbangan dialihkan, kekacauan terjadi. Penyebabnya? Menurut laporan awal yang bocor: masalah kompatibilitas stop kontak pada konsol pengendali ATC yang baru dipasang.
+
+Negara itu menahan napas. Jari telunjuk menunjuk ke segala arah. PSQ menyalahkan pemasok peralatan yang ceroboh. Pemasok menyalahkan kontraktor instalasi. Kontraktor menyalahkan konsultan listrik. Dan semua orang, secara diam-diam atau terang-terangan, menyalahkan PAK.
+
+Guntur Kilatmono mengadakan konferensi pers di tengah krisis. Dia tampak lelah tetapi matanya bersinar dengan api keyakinan. "Saudara-saudara! Apakah perlu tragedi yang lebih besar lagi untuk menyadarkan kita? Krisis bandara ini adalah puncak gunung es dari kelalaian sistemik! Ini bukan waktunya saling menyalahkan, ini waktunya untuk solusi! Ini waktunya untuk Arus Kebajikan!"
+
+Namun, di tengah badai media, sebuah memo internal dari departemen pengadaan bandara bocor ke tangan Baskoro Warta. Memo itu, yang ditulis beberapa bulan sebelum krisis, menunjukkan bahwa seorang pejabat tinggi secara keliru memesan ribuan unit peralatan ATC dengan standar colokan Eropa (Tipe F), padahal seluruh infrastruktur bandara menggunakan standar Inggris (Tipe G). Upaya panik untuk menggunakan adaptor massal berkualitas rendah menyebabkan overload dan kegagalan sistem. Pejabat tersebut, yang ternyata adalah keponakan jauh Bapak Bejo Petir, telah berusaha menutupi kesalahannya. Teori sabotase runtuh. Itu adalah birokrasi, dalam bentuknya yang paling kikuk dan berbahaya.
+
+Baskoro Warta, alih-alih mempublikasikan memo ini secara langsung, menulis sebuah artikel investigasi yang berbelit-belit. Artikel itu memang membersihkan nama PAK dari tuduhan sabotase langsung, tetapi juga secara aneh berfokus pada detail teknis adaptor yang digunakan di bandara. Dia mencatat, hampir sambil lalu, bahwa salah satu adaptor yang ditemukan di dekat konsol yang gagal adalah "model multi-fungsi berwarna jingga terang, mirip dengan yang sering dibawa oleh Guntur Kilatmono, meskipun tentu saja ini bisa jadi kebetulan belaka." Implikasinya jelas: mungkin Guntur atau pengikutnya, meskipun tidak menyabotase secara sengaja, secara tidak sengaja terlibat melalui obsesi mereka terhadap adaptor.
+
+## Arus Balik dan Masa Depan yang Terhubung (atau Tidak)
+
+Hasil pemilihan umum mencerminkan kebingungan dan perpecahan bangsa. PAK tidak menang mutlak, tetapi mereka meraih jumlah kursi yang mengejutkan di parlemen, cukup untuk menjadi kekuatan penentu. PSQ kehilangan mayoritasnya. Negosiasi koalisi berlangsung alot, dipenuhi perdebatan sengit tentang pasal-pasal undang-undang stop kontak.
+
+Dalam sebuah pertemuan tertutup antara Guntur dan Bejo Petir (yang difasilitasi oleh Seruni Kabelita yang tampak sepuluh tahun lebih tua), sebuah kompromi tak terduga tercapai. Guntur, ternyata, tidak fanatik pada satu jenis soket tertentu. Obsesinya lebih pada prinsip keteraturan dan keamanan. Dia bersedia mendukung standar Tipe G yang sudah ada (pilihan Bejo), asalkan ada undang-undang baru yang sangat ketat melarang impor dan penjualan adaptor berkualitas rendah dan menetapkan standar keamanan minimum untuk semua instalasi listrik baru. Bejo Petir, yang lelah dengan seluruh saga soket ini dan ingin kembali fokus pada isu-isu yang lebih dia pahami (seperti subsidi pupuk), setuju.
+
+Namun, ada satu detail terakhir yang mengganggu. Adaptor jingga milik Guntur. Saat konferensi pers pengumuman koalisi, seorang wartawan bertanya langsung kepadanya tentang adaptor yang ditemukan di bandara.
+
+Guntur tersenyum lelah. "Ah, si jingga kesayangan. Memang benar, adaptor saya sempat hilang beberapa hari sebelum insiden bandara. Saya pikir jatuh di suatu tempat." Dia merogoh sakunya dan mengeluarkan adaptor jingga yang identik. "Untungnya saya punya cadangan. Yang hilang itu mungkin diambil seseorang di bengkel, atau mungkin... yah, mungkin memang ada hubungannya dengan bandara. Siapa tahu? Yang penting sekarang kita punya kesepakatan untuk masa depan yang lebih aman."
+
+Baskoro Warta, yang berdiri di barisan depan, tampak sedikit pucat. Belakangan terungkap dalam memoarnya (yang diterbitkan secara independen dan laris manis di kalangan penggemar teori konspirasi) bahwa dialah yang secara tidak sengaja menukar adaptor Guntur saat mewawancarainya beberapa minggu sebelumnya. Adaptor asli Guntur, yang memiliki cacat pabrik kecil yang rentan terhadap overload jika digunakan dengan daya tinggi, entah bagaimana berakhir di tangan teknisi bandara yang panik mencari solusi cepat. Baskoro tidak pernah melaporkannya karena takut merusak akses eksklusifnya ke PAK dan, mungkin, karena dia diam-diam adalah penggemar berat colokan Tipe G dan tidak ingin standar itu diganti. Dia adalah narator yang tidak hanya bias, tetapi juga secara tidak sengaja menjadi bagian dari cerita.
+
+Dan begitulah, perang soket berakhir bukan dengan kemenangan mutlak, tetapi dengan gencatan senjata yang rapuh. Negeri itu mengadopsi standar Tipe G yang diperkuat dengan regulasi ketat. Guntur Kilatmono menjadi Menteri Urusan Standardisasi Kelistrikan dan Hal-Hal Kecil Lainnya yang Sering Diabaikan. Bapak Bejo Petir kembali mengurus subsidi pupuk.
+
+Namun, absurditas tidak pernah benar-benar hilang. Beberapa bulan kemudian, Guntur terlihat frustrasi di kantor barunya yang megah. Dia mencoba mengisi daya ponselnya, tetapi lupa membawa adaptor Tipe G-nya sendiri. Di depannya, tertanam kokoh di dinding berlapis kayu mahal, adalah sebuah stop kontak Tipe G standar pemerintah yang baru. Ironi, seperti listrik statis, selalu menemukan cara untuk muncul di saat yang paling tidak terduga. Dan di suatu tempat, Baskoro Warta mungkin sedang tersenyum tipis sambil mencolokkan pemanggang rotinya ke soket Tipe G yang aman dan terstandarisasi, puas dengan perannya yang tak terungkap dalam sejarah kelistrikan bangsanya.
+
+---
+
+**Illustration:** "An incredibly cluttered and chaotic political debate stage. On one podium, a wild-eyed politician (Guntur Kilatmono) with static hair gestures wildly, surrounded by a huge, messy pile of various electrical plugs, sockets, and tangled adapters from all over the world. His signature bright orange multi-adapter sits prominently on his podium. Opposite him, a stuffy, sweating politician (Bejo Petir) is slipping comically on a round, antique plug lying on the floor amidst the scattered electrical parts. Studio lights flicker ominously overhead. The audience looks bewildered. Absurd, slightly retro-futuristic, detailed, humorous political cartoon style."

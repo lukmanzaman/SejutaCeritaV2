@@ -1,0 +1,101 @@
+# Balada Tentang Mahluk Pengunyah Kayu Kering
+
+Di Kota Kayurasa, sebuah pemukiman yang entah bagaimana berhasil membangun seluruh ekonominya di atas pundak tumpukan kayu bakar berkualitas ekspor (dan sedikit industri kerupuk udang sebagai sampingan), misteri bukanlah barang baru. Namun, misteri kali ini berbeda. Bukan soal siapa yang diam-diam mengganti label kayu mahoni dengan kayu sengon, atau mengapa Pak Lurah bersikeras bahwa topi dinasnya harus terbuat dari kayu jati pilihan. Misteri kali ini melibatkan raibnya persediaan kayu bakar premium milik Bu Retno Peniti, pemilik Warung Makan "Sedap Nian Walau Sederhana".
+
+Bu Retno adalah wanita pragmatis yang mengukur kebahagiaan dalam satuan ikat kayu bakar yang rapi dan kuah soto yang konsisten kekentalannya. Jadi, ketika tumpukan kayu jati dan merbau miliknya—yang ia rawat seperti anak sendiri, lengkap dengan penomoran individual pada setiap batang—mulai menyusut secara tak dapat dijelaskan, ia merasa terusik hingga ke sumsum tulang ekonominya. Ia menatap tumpukan kayu yang berkurang itu dengan pandangan seorang ibu yang kehilangan koleksi prangko edisi terbatasnya. Ini bukan sekadar kehilangan materi; ini adalah serangan terhadap keteraturan alam semesta versinya.
+
+## Babak Pertama: Investigasi Amatir dan Jebakan yang Menyedihkan
+
+Awalnya, Bu Retno mencurigai anak-anak tetangga. "Dasar bocah," gumamnya sambil mengasah pisau dapur dengan tatapan penuh perhitungan. "Pasti dibuat main pedang-pedangan lagi. Kemarin kayu jati saya dipakai duel ala Star Battles, katanya." Ia kemudian memasang jebakan sederhana: seutas tali nilon yang diikatkan pada kaleng biskuit kosong, diletakkan strategis di dekat tumpukan kayu. Teorinya, siapa pun yang menyentuh tumpukan itu akan menyenggol tali, menyebabkan kaleng jatuh dan menimbulkan bunyi gaduh yang akan membangunkannya dari tidurnya yang (biasanya) lelap setelah menghitung laba harian.
+
+Malam pertama, jebakan itu berhasil. Bunyi "KLONTANG!" memecah kesunyian pukul dua pagi. Bu Retno melompat dari tempat tidur, menggenggam centong nasi sebagai senjata, dan berlari ke halaman belakang. Yang ia temukan hanyalah seekor kucing belang tiga yang tampak sama terkejutnya, kini terjerat tali nilon dan menatap kaleng biskuit dengan ekspresi pengkhianatan mendalam. Kayu bakarnya tetap berkurang satu batang.
+
+Malam kedua, ia meningkatkan jebakannya. Kali ini ia melapisi beberapa batang kayu paling atas dengan balsam gosok cap badak. "Biar kapok," pikirnya licik. "Siapa tahu pencurinya punya kulit sensitif." Hasilnya? Keesokan paginya, ia menemukan jejak-jejak kecil menuju tumpukan kayu, dan batang kayu yang dilumuri balsam itu hilang. Yang tersisa hanyalah aroma menthol samar yang bercampur dengan wangi khas kayu kering. Bu Retno mulai merasa ada yang tidak beres. Pencuri macam apa yang tidak terpengaruh oleh kekuatan balsam cap badak legendaris?
+
+Puncaknya terjadi pada malam keempat. Setelah gagal dengan lem tikus (yang malah menangkap seekor cicak malang dan selembar daun kering), Bu Retno memutuskan untuk berjaga. Ia duduk di kursi goyang favoritnya di beranda belakang, berselimut sarung, ditemani segelas teh jahe hangat dan tekad membara. Sekitar pukul tiga pagi, ketika kantuk mulai menyerangnya seperti serangan lalat di musim buah, ia mendengar suara aneh. Bukan "KLONTANG", bukan pula suara langkah kaki. Tapi suara... kunyahan.
+
+Seperti suara orang makan kerupuk, tapi lebih keras, lebih... berkayu.
+
+Dengan hati-hati, menyelinap seperti agen rahasia dalam misi penyelamatan diskon minyak goreng, Bu Retno mendekati tumpukan kayu. Di bawah sinar rembulan yang redup, ia melihatnya. Sesosok mahluk kecil, bulat, berbulu lebat warna cokelat kusam, tampak seperti hasil persilangan yang kurang kerjaan antara hamster obesitas dan keset ijuk. Mahluk itu duduk tenang di atas sebatang kayu merbau, kedua kaki depannya yang mungil memegang erat batang kayu tersebut, sementara mulutnya bekerja tanpa henti, mengunyah serpihan kayu dengan ekspresi kepuasan murni. Giginya yang besar dan rata tampak berkilauan sesaat ketika memantulkan cahaya bulan.
+
+Bu Retno tertegun. Ia pernah melihat tikus, tupai, bahkan luwak yang kadang iseng mampir. Tapi ini? Ini jelas bukan fauna lokal yang terdaftar dalam buku panduan wisata Kota Kayurasa (yang ironisnya juga dicetak di atas kertas daur ulang serat kayu). Mahluk itu mengunyah dengan antusiasme seorang kritikus makanan yang menemukan kombinasi rasa sempurna antara serat kayu dan... yah, kayu.
+
+"Astaga," bisik Bu Retno, lebih kepada dirinya sendiri. "Jadi ini biang keroknya? Dia makan kayu bakar?" Pertanyaan itu menggantung di udara malam yang dingin, sama absurdnya dengan keberadaan mahluk itu sendiri.
+
+## Babak Kedua: Kedatangan Sang Profesor dan Dilema Klasifikasi
+
+Berita tentang "hama kayu aneh" di warung Bu Retno menyebar lebih cepat daripada gosip tentang kenaikan harga cabai. Tentu saja, kabar ini sampai ke telinga Profesor Armadillo Kwaci, satu-satunya (dan oleh karena itu, yang paling terkemuka) ahli biologi di Kota Kayurasa. Profesor Kwaci adalah sosok eksentrik yang lebih sering terlihat membawa jaring serangga daripada dompet. Reputasinya dibangun di atas penelitian-penelitian aneh, seperti disertasi doktornya tentang pola migrasi musiman kutu beras di lumbung padi kecamatan sebelah, atau makalahnya yang baru-baru ini diterbitkan di jurnal "Nurture (dan hal-hal lain)" tentang klasifikasi debu di bawah tempat tidur berdasarkan komposisi serat kainnya.
+
+Mendengar tentang mahluk pemakan kayu, Profesor Kwaci tiba di warung Bu Retno dengan kecepatan yang biasanya hanya ia tunjukkan saat ada diskon buku ensiklopedia bekas. Ia datang lengkap dengan kacamata tebal yang melorot di hidung, jas lab yang sedikit bernoda (entah noda apa, lebih baik tidak ditanya), sebuah kaca pembesar seukuran piring makan, dan antusiasme seorang anak kecil yang baru diberi sekotak permen berisi fosil serangga.
+
+"Mana? Mana spesimennya, Bu Retno?" tanyanya tanpa basa-basi, matanya berbinar-binar menjelajahi setiap sudut warung. "Saya dengar ada Anomalia lignivora baru? Deskripsinya cocok dengan hipotesis saya tentang evolusi paralel pada Rodentia subterranea!"
+
+Bu Retno, yang sedang sibuk menghitung kerugian kayu bakarnya menggunakan sempoa antik warisan kakeknya, hanya mendengus. "Profesor, saya tidak tahu itu Anomalia apa," katanya datar. "Yang saya tahu, mahluk ini sudah makan hampir seperempat stok kayu merbau saya. Kalau Profesor mau lihat, bayar dulu ganti rugi kayu saya."
+
+Profesor Kwaci mengabaikan keluhan finansial itu dengan lambaian tangan. Baginya, uang adalah konsep abstrak yang kurang menarik dibandingkan kemungkinan menamai spesies baru. "Ah, detail ekonomi bisa diurus nanti! Ini penemuan abad ini untuk Kota Kayurasa! Mungkin bahkan untuk provinsi! Coba ceritakan ciri-cirinya!"
+
+Setelah Bu Retno dengan enggan mendeskripsikan mahluk berbulu gempal itu, Profesor Kwaci semakin bersemangat. "Bulat? Berbulu lebat? Gigi pengerat besar? Persis seperti deskripsi Caviidae lignophagus dalam catatan kaki nomor 27 di buku teks Profesor Von Gundu yang hilang itu! Luar biasa!" Ia segera mengeluarkan buku catatan kecil dan mulai mencoret-coret sketsa yang lebih mirip kentang berbulu daripada binatang.
+
+Malam itu, dengan izin (yang lebih tepat disebut pasrah) dari Bu Retno, Profesor Kwaci memasang 'laboratorium lapangan'-nya di halaman belakang warung. Ia membawa berbagai macam alat: stetoskop untuk mendengarkan 'detak jantung kayu', penggaris laser untuk mengukur 'tingkat kekusutan bulu', dan serangkaian sampel kayu dari berbagai jenis pohon, mulai dari pinus murah hingga eboni langka.
+
+Seekor mahluk itu—yang oleh Profesor Kwaci diberi nama lapangan sementara "Kabar Kecil 01" (Kabar singkatan dari Kayu Bakar Rus)—berhasil dibujuk keluar dari persembunyiannya dengan sepotong kecil kayu cendana wangi. Profesor Kwaci mengamatinya dengan seksama. Ia mencoba berkomunikasi dengan mengetuk-ngetukkan pensil pada batang kayu menggunakan kode Morse ("APAKAH ANDA MERASA NYAMAN? TITIK TITIK GARIS"), namun Kabar Kecil 01 hanya menatapnya sejenak sebelum kembali mengunyah kayu cendana itu dengan nikmat.
+
+"Fascinating!" gumam Profesor Kwaci. "Tampaknya ia memiliki preferensi pada kayu aromatik. Mari kita uji hipotesis ini." Ia menyodorkan sepotong kayu pinus. Kabar Kecil 01 mengendusnya sekilas, lalu mendorongnya menjauh dengan kaki depannya, seolah berkata, "Maaf, selera saya lebih tinggi." Kemudian, Profesor menyodorkan sepotong kayu jati tua. Mata Kabar Kecil 01 langsung berbinar, dan ia mulai mengunyahnya dengan semangat baru.
+
+"Luar biasa!" seru Profesor Kwaci, mencatat dengan cepat di buku notesnya. "Spesies ini menunjukkan diskriminasi diet yang sofistikated! Preferensi jelas terhadap kayu keras berkualitas tinggi! Ini implikasinya... wah!" Ia mulai bergumam tentang enzim pencernaan selulosa khusus, struktur gigi yang dioptimalkan untuk kepadatan kayu tertentu, dan kemungkinan hubungan simbiosis dengan jamur pelapuk kayu yang belum teridentifikasi.
+
+Bu Retno hanya bisa menghela napas sambil melihat Profesor Kwaci mencoba mengukur suhu tubuh Kabar Kecil 01 menggunakan termometer daging digital. Baginya, ini bukan penemuan ilmiah, tapi hama baru yang seleranya mahal.
+
+## Babak Ketiga: Kota Kayurasa dan Obsesi Kayunya
+
+Untuk memahami mengapa penemuan mahluk pemakan kayu bakar premium ini begitu menggemparkan (setidaknya bagi Profesor Kwaci) dan meresahkan (bagi Bu Retno dan warga lain yang bergantung pada industri perkayuan), kita perlu sedikit menyelami sejarah absurd Kota Kayurasa.
+
+Kota ini didirikan, menurut legenda setempat yang diragukan kebenarannya namun tetap diceritakan dengan bangga, oleh seorang penebang kayu eksentrik bernama Ki Ageng Serut. Konon, Ki Ageng Serut tersesat di hutan belantara dan hampir mati kedinginan, sampai ia menemukan sebatang pohon mahoni raksasa yang mengeluarkan kehangatan mistis. Ia kemudian menebang pohon itu (dengan izin dari roh penunggu pohon, tentu saja, melalui negosiasi alot yang melibatkan persembahan onde-onde ketan hitam) dan menggunakan kayunya untuk membangun pondok pertama yang kini menjadi cikal bakal Kota Kayurasa. Piagam pendirian kota itu sendiri, kata cerita, diukir dengan indah di atas sisa potongan kayu mahoni tersebut, dan kini disimpan di balai kota, dilaminating dengan plastik tebal untuk melindunginya dari serangan rayap dan tangan-tangan jahil.
+
+Sejak saat itu, kayu bakar bukan hanya sumber energi bagi warga Kayurasa; ia adalah bagian dari identitas, budaya, dan bahkan spiritualitas mereka. Ada festival tahunan "Pesta Api Unggun Suci" di mana warga berlomba membangun tumpukan kayu bakar terindah dan terartistik. Ada pepatah lokal yang berbunyi, "Kenali pria dari kualitas kayu bakar di dapurnya." Bahkan, mak comblang paling populer di kota itu dikenal mampu menjodohkan pasangan hanya dengan menganalisis jenis dan cara mereka menumpuk kayu bakar. Kualitas kayu bakar dianggap mencerminkan karakter: kayu jati yang kokoh melambangkan keteguhan hati, kayu mahoni yang kemerahan melambangkan gairah, sementara kayu sengon yang murah... yah, itu biasanya dianggap sebagai tanda kurangnya ambisi atau selera humor yang buruk.
+
+Profesor Kwaci sendiri pernah mencoba memetakan korelasi antara jenis kayu bakar favorit dengan preferensi politik warga dalam sebuah studi yang ditolak oleh semua jurnal ilmiah karena dianggap "terlalu mengada-ada, bahkan untuk standar kami".
+
+Jadi, bayangkan kekacauan yang timbul ketika spesies baru yang secara eksklusif memakan kayu bakar berkualitas tinggi ditemukan. Ini bukan sekadar ancaman ekologis atau ekonomis; ini adalah krisis identitas komunal yang dibungkus bulu cokelat kusam.
+
+## Babak Keempat: Eskalasi dan Korek Api Ajaib
+
+Penelitian Profesor Kwaci terus berlanjut dengan tingkat keabsurdan yang semakin meningkat. Ia mencoba memutarkan musik klasik (Mozart vs. Gamelan Jawa) untuk melihat apakah Kabar memiliki preferensi auditori saat makan. Ia menganalisis kotoran Kabar (yang, secara mengejutkan, tampak seperti serbuk gergaji halus yang dipadatkan) di bawah mikroskop elektron pinjaman dari sekolah menengah setempat. Ia bahkan mencoba mengajarkan trik sederhana pada Kabar Kecil 01, seperti mengambil potongan kayu kecil berdasarkan warna, tapi Kabar itu tampaknya lebih tertarik untuk mengunyah ujung tongkat pengajarnya (yang terbuat dari kayu balsa).
+
+Sementara itu, masalah mulai meluas. Populasi Kabar, yang tampaknya tertarik oleh aroma kolektif kayu bakar berkualitas tinggi dari seluruh kota, mulai bertambah. Mereka tidak lagi hanya mengincar tumpukan kayu Bu Retno. Laporan-laporan mulai bermunculan: kaki kursi antik Nyonya Sudibyo yang terbuat dari kayu sonokeling tiba-tiba menjadi lebih pendek; pagar kayu ulin Pak RT ditemukan dengan bekas gigitan rapi; bahkan gagang palu kayu milik tukang bangunan setempat hilang secara misterius.
+
+Warga kota terpecah. Sebagian melihat Kabar sebagai hama yang harus dibasmi sebelum mereka mengunyah seluruh fondasi kayu kota. Sebagian lagi, terutama para pengusaha suvenir, melihat potensi wisata baru ("Datang dan Saksikan Mahluk Pengunyah Kayu Eksotis Kayurasa! Tersedia kaos dan gantungan kunci!"). Profesor Kwaci berada di tengah-tengah, mencoba menenangkan kedua belah pihak sambil terus berjuang mendapatkan data yang cukup untuk mengirimkan proposal klasifikasi spesies baru ke Institut Klasifikasi Fauna Absurda Global (IKFAG), sebuah lembaga prestisius yang kantor pusatnya dirumorkan berada di sebuah pulau terapung di Segitiga Bermuda. MacGuffin berupa pengakuan resmi dari IKFAG ini menjadi obsesi baru sang Profesor.
+
+Di tengah kekacauan ini, ada satu detail kecil yang luput dari perhatian Profesor Kwaci, namun tidak dari Bu Retno. Di dekat tungku masaknya, Bu Retno selalu menyimpan sekotak korek api merek "Korek Api Ajaib Cap Naga Menyembur". Korek api ini bukan korek api biasa. Batangnya terbuat dari kayu khusus yang dilapisi fosfor berformula rahasia, membuatnya menyala seketika dengan sekali gesek, bahkan dalam kondisi lembab sekalipun, dan menghasilkan api yang sedikit lebih panas dan berbau belerang yang khas. Profesor Kwaci pernah melihatnya dan menganggapnya "tidak ilmiah dan berpotensi mencemari data penciuman Kabar." Ia lebih suka menggunakan pemantik gas steril miliknya. Namun, Bu Retno menyukai kepraktisannya. Korek api inilah, elemen yang tampak sepele, yang akan menjadi kunci tak terduga.
+
+Suatu sore, Profesor Kwaci sedang mempersiapkan 'umpan pamungkas' untuk menangkap spesimen Kabar dewasa yang lebih besar guna dikirim ke IKFAG (setelah diawetkan dengan metode pengasapan kayu aras yang sedang ia kembangkan). Umpan itu adalah sepotong kayu gaharu antik peninggalan kakeknya, yang harganya bisa membeli beberapa gerobak kayu bakar biasa. Ia meletakkannya dengan hati-hati di dalam perangkap jaring yang dimodifikasi.
+
+Saat itulah Bu Retno, yang sedang terburu-buru hendak menyalakan tungku untuk memasak pesanan soto dalam jumlah besar, tanpa sengaja menyenggol kotak Korek Api Ajaib miliknya. Beberapa batang korek jatuh berhamburan, salah satunya mendarat tepat di dekat umpan kayu gaharu Profesor Kwaci. Akibat gesekan saat jatuh, kepala korek api itu menyala!
+
+"Aduh! Hati-hati, Bu! Kontaminasi!" seru Profesor Kwaci, bersiap memadamkan api kecil itu.
+
+Namun, sebelum ia sempat bergerak, sesuatu yang aneh terjadi. Seekor Kabar dewasa yang sejak tadi mengintai dari balik semak-semak, yang sama sekali tidak tertarik pada kayu gaharu mahal itu, tiba-tiba terdiam. Hidungnya bergerak-gerak cepat, mengendus udara. Matanya terpaku pada batang korek api yang menyala kecil itu. Lalu, dengan kecepatan yang mengejutkan untuk mahluk segempal itu, ia berlari ke arah korek api.
+
+Bukan untuk memakannya. Bukan pula karena takut. Ia mendekati korek api itu, mengendusnya sekali lagi dengan hati-hati, lalu dengan lembut mengambil batang korek yang masih menyala itu dengan kaki depannya. Ia tidak tampak kesakitan oleh apinya. Sebaliknya, ia terlihat... menikmati aromanya? Setelah beberapa detik 'mengagumi' api kecil itu, ia menjatuhkan korek api yang hampir padam itu, lalu dengan sigap mulai mengunyah kayu gaharu di dekatnya dengan lahap, seolah baru saja menikmati hidangan pembuka yang sempurna.
+
+Profesor Kwaci dan Bu Retno berdiri mematung, mulut ternganga.
+
+## Babak Kelima: Epilog Kayu dan Api
+
+Penemuan tak sengaja itu mengubah segalanya. Profesor Kwaci, setelah pulih dari keterkejutannya, segera melakukan serangkaian eksperimen baru yang melibatkan berbagai jenis korek api dan sumber panas. Hasilnya mencengangkan dan, tentu saja, absurd.
+
+Ternyata, Kayu Bakarus Prime (nama ilmiah yang akhirnya diajukan Profesor Kwaci ke IKFAG, yang entah bagaimana diterima setelah ia menyertakan sampel kotoran Kabar yang diawetkan dalam resin damar) tidak hanya tertarik pada kayu berkualitas tinggi. Mereka secara spesifik tertarik pada senyawa kimia volatil tertentu yang dilepaskan ketika jenis kayu tertentu dipanaskan—sebuah proses yang secara kebetulan terstimulasi sempurna oleh formula kimia unik pada Korek Api Ajaib Cap Naga Menyembur. Korek api itu bertindak seperti 'panggilan makan malam' kimiawi bagi para Kabar. Mereka tidak memakan apinya, tetapi aroma dan panas spesifik dari korek api itu memicu nafsu makan mereka terhadap kayu-kayu premium di dekatnya.
+
+"Ini bukan sekadar lignivora, Bu Retno!" jelas Profesor Kwaci dengan semangat meluap-luap, sambil menunjukkan grafik kompleks yang menghubungkan spektrum emisi termal korek api dengan reseptor olfaktori hipotetis pada Kabar. "Ini adalah pyro-olfactory triggered lignivore! Spesies pertama di dunia! Bayangkan implikasinya pada teori evolusi konvergen dan kimia perkayuan!"
+
+Bu Retno tidak terlalu peduli dengan implikasi teori evolusi. Tapi ia melihat solusi praktis. Dengan pengetahuan baru ini, ia bisa 'mengendalikan' para Kabar. Setiap sore, ia akan menyalakan sebatang Korek Api Ajaib di dekat tumpukan kayu sengon murah atau sisa-sisa potongan kayu yang tidak laku di sudut halaman. Para Kabar, terhipnotis oleh aroma ajaib itu, akan berkumpul di sana dan mengunyah kayu murah itu dengan puas, meninggalkan stok kayu jati dan merbau mahalnya tak tersentuh. Biaya beberapa batang korek api ajaib jauh lebih murah daripada kehilangan kayu premiumnya.
+
+Kota Kayurasa pun perlahan beradaptasi. Kabar tidak lagi dianggap hama, melainkan bagian dari ekosistem unik kota itu. Turis benar-benar datang, bukan hanya untuk melihat Kabar, tapi juga untuk membeli paket "Pengalaman Memberi Makan Kabar" yang mencakup seikat kecil kayu mahoni dan sebatang Korek Api Ajaib (dijual dengan harga premium, tentu saja). Toko suvenir mulai menjual boneka Kabar yang bisa bergetar jika perutnya ditekan (meniru gerakan mengunyah) dan kaos bertuliskan "Saya Mengunyah Kayu Bakar di Kota Kayurasa dan Saya Menyukainya".
+
+Profesor Armadillo Kwaci menjadi selebriti lokal, sering diundang untuk memberikan ceramah tentang "Keajaiban Pyro-Olfaktori pada Fauna Endemik Kayurasa". Ia kini sedang sibuk meneliti apakah jenis asap yang berbeda dari pembakaran kayu yang berbeda memengaruhi pola sosial Kabar, sebuah penelitian yang ia harap akan memberinya penghargaan Ig Nobel suatu hari nanti.
+
+Bu Retno Peniti? Ia kembali pada rutinitasnya, menghitung laba harian warungnya yang kini sedikit meningkat berkat para turis Kabar. Sesekali, ia melirik ke sudut halaman di mana beberapa Kabar sedang asyik mengunyah kayu sengon di bawah cahaya remang lampu petromaks, dipicu oleh sebatang Korek Api Ajaib yang baru saja ia nyalakan. Ia tersenyum tipis. Mungkin dunia ini memang sedikit absurd, pikirnya, tapi selama sotonya tetap laris dan kayu bakarnya aman, ia bisa menerimanya. Ia lalu kembali ke dapurnya, mengabaikan suara kunyahan ritmis dari halaman belakang yang kini menjadi bagian dari simfoni malam Kota Kayurasa.
+
+---
+
+**Illustration:** "An eccentric, slightly disheveled professor (Profesor Armadillo Kwaci) wearing a stained lab coat and thick glasses excitedly observes a small, round, furry creature resembling a hairy potato (Kabar) using a giant magnifying glass. The creature is sitting on a premium log of firewood, ignoring the professor, and instead seems mesmerized by a single, magically burning matchstick (Korek Api Ajaib) held delicately in its tiny paws, sniffing the faint smoke with an expression of pure bliss."

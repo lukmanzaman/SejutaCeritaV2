@@ -1,0 +1,104 @@
+# Simfoni Serbuk Kayu Global
+
+## Kejutan Pagi yang Berdengung
+
+Profesor Alistair Dengung adalah pria yang jadwal paginya sekaku tulang belakang manekin pajangan di toko busana kelas atas yang sudah bangkrut tiga kali. Pukul 06:17, teh Earl Grey (dua kantong, diseduh tepat empat menit, tanpa gula, sejumput susu kedelai organik yang diperah dari kedelai yang hanya mendengarkan musik klasik kamar era pra-Barok). Pukul 06:35, menyetel Radio Klasik Nasional FM 98.7, saluran yang biasanya menyajikan alunan merdu biola Stradivarius atau dentingan lembut piano Steinway sebagai pengiring sarapan roti gandum utuh dengan selai aprikot buatan sendiri (resep rahasia bibi buyutnya yang konon pernah menolak lamaran seorang konduktor orkestra terkenal hanya karena kumis sang konduktor sedikit miring ke kiri).
+
+Namun, pagi itu, pada pukul 06:35 tepat, ketika jari Profesor Dengung yang lentik namun tegas memutar kenop radio antik bermerek "Sonosuar Rex" kesayangannya, yang keluar bukanlah gesekan dawai biola yang menenangkan jiwa, melainkan suara yang paling tidak musikal, paling tidak beradab, paling... menggerinda. Itu adalah suara gergaji mesin. Bukan sekadar suara gergaji mesin biasa, tapi simfoni mengerikan dari lusinan, mungkin ratusan, gergaji mesin berbagai ukuran dan tingkat kekaratan, meraung-raung dalam harmoni disonan yang membuat email gigi Profesor Dengung terasa ingin mengelupas dan kabur mencari perlindungan di bawah lidahnya.
+
+"Aneh," gumamnya, sambil mengetuk-ngetuk sisi radio kayu itu dengan ujung jari telunjuknya, sebuah kebiasaan yang ia kembangkan untuk mengatasi gangguan sinyal minor atau iklan pupuk kompos yang kadang menyelinap masuk di sela-sela Adagio. "Mungkin ada proyek konstruksi besar di dekat pemancar?"
+
+Ia mencoba saluran lain. Pop FM: suara gergaji rantai bernada tinggi, seperti sekawanan lebah pembunuh yang sedang mencoba memotong pohon redwood dengan sendok teh. Stasiun Jazz Alternatif: dengungan gergaji sirkular yang lambat dan monoton, sesekali diselingi bunyi 'kreeekkk' tajam seolah mata gergajinya baru saja mengenai paku tersembunyi. Stasiun Dangdut Pantura Remix: hiruk-pikuk gergaji listrik yang dipacu habis-habisan, dengan ritme yang membuat orang ingin membongkar lantai parket rumah tetangga.
+
+Kepala Profesor Dengung mulai pening. Ia meraih ponsel pintarnya, berharap menemukan ketenangan di aplikasi streaming musik favoritnya. Ia memilih daftar putar "Debussy di Kala Senja". Yang terdengar adalah suara gergaji tangan yang digesek perlahan maju-mundur pada sepotong kayu lapuk, lengkap dengan efek serbuk kayu beterbangan yang nyaris bisa ia rasakan menggelitik hidungnya. Ia mencoba lagu lain, "Bohemian Rhapsody" versi orkestra. Hasilnya: paduan suara gergaji multi-oktaf yang epik, klimaksnya adalah raungan gergaji mesin dua-tak raksasa yang membuat jendela apartemennya bergetar hebat.
+
+Keputusasaan mulai merayapinya seperti jamur di dinding kamar mandi yang lembap. Saat itulah, dari jendela apartemennya yang menghadap ke kompleks pertukangan kecil di seberang jalan, ia mendengar suara yang familier namun kini terdengar begitu mengganggu: suara gergaji sungguhan. Pak Slamet, tukang kayu lokal berperut buncit dan berkumis lebat, sedang asyik bekerja di bengkelnya, memotong sebilah papan jati dengan gergaji sirkular tuanya yang berisik. Suara itu, yang biasanya hanya menjadi kebisingan latar belakang yang samar, kini terasa menusuk telinga Profesor Dengung seperti jarum panas. Mungkinkah suara gergaji Pak Slamet entah bagaimana caranya menyusup ke seluruh frekuensi radio dan jaringan digital di dunia? Pikiran itu begitu absurd sehingga Profesor Dengung segera menepisnya. Pasti ada penjelasan yang lebih logis, meskipun saat ini ia belum bisa memikirkannya.
+
+Kepanikan, ternyata, adalah komoditas global yang menyebar lebih cepat dari gosip terbaru selebriti atau virus flu musiman. Dalam hitungan jam, dunia dilanda "Pandemi Gergaji Akustik", begitu istilah yang diciptakan oleh seorang jurnalis musik dari majalah "Rolling Stone & Serbuk Gergaji" edisi darurat. Orang-orang mencabut speaker mereka, membanting headphone ke dinding, dan menatap nanar pada perangkat elektronik mereka seolah-olah benda-benda itu telah dirasuki roh jahat penebang pohon. Lini masa media sosial meledak dengan tagar #GergajiKiamat, #RIPMusik, dan #TelingaSayaBerdarah.
+
+## Era Baru Kebisingan Artistik
+
+Seperti halnya kecoak yang mampu bertahan hidup dari ledakan nuklir atau politisi yang selamat dari skandal memalukan, umat manusia menunjukkan kemampuan adaptasi yang luar biasa (dan seringkali membingungkan). Setelah beberapa minggu dipenuhi keheningan canggung (karena semua orang mematikan sumber suara) dan lonjakan penjualan penyumbat telinga industri, sesuatu yang aneh mulai terjadi. Orang-orang mulai... terbiasa.
+
+Brenda Kresek, mantan diva pop yang karirnya meredup secepat es loli di gurun Sahara setelah tiga single terakhirnya gagal menembus bahkan tangga lagu ringtone polifonik, melihat peluang. "Kalau kau tak bisa mengalahkan mereka, bergabunglah dengan mereka... dan pasang pedal distorsi pada gergajimu," begitu mottonya yang baru.
+
+Dengan keberanian seorang martir dan modal nekat pinjaman dari pamannya yang pengusaha rongsokan, Brenda menggelar konser perdana "Gergaji Melodik" di sebuah gudang tua yang dulunya pabrik pengolahan ikan asin. Panggungnya sederhana: beberapa palet kayu ditumpuk, lampu sorot sewaan yang kadang berkedip-kedip, dan di tengahnya, Brenda, mengenakan jumpsuit kulit imitasi berwarna perak mengkilap dan kacamata las besar, memegang sebuah gergaji listrik yang dimodifikasi dengan pickup gitar dan serangkaian pedal efek warna-warni.
+
+Penonton, campuran antara hipster penasaran, pekerja konstruksi yang bosan, dan mantan penggemar musik metal yang kehilangan arah, awalnya ragu. Namun, ketika Brenda mulai 'memainkan' gergajinya – raungan mesin yang diselingi jeritan melengking saat bilahnya menyentuh balok kayu strategically placed di atas panggung, semuanya diolah melalui efek wah-wah, delay, dan fuzz – sesuatu yang aneh terjadi. Orang-orang mulai mengangguk-angguk. Beberapa bahkan mulai ber-headbanging pelan.
+
+Konser itu sukses besar (dalam artian tidak ada yang terluka parah dan gudang tidak terbakar). Brenda Kresek menjadi pionir genre baru: Gergaji Pop. Segera, band-band gergaji bermunculan seperti jamur di musim hujan: "The Chain Saw Massacre Experience" (gergaji death metal), "Serbuk Halus" (gergaji akustik ambient), "Gergaji Disko Inferno" (gergaji funk dengan beat mesin potong rumput).
+
+Industri musik, yang awalnya lumpuh, kini bangkit kembali dengan semangat baru yang membingungkan. Tangga lagu dipenuhi hits seperti "Balada Gergaji Karat" dan "Simfoni Mesin Dua Tak". Kritikus musik kini tidak lagi membahas harmoni atau melodi, melainkan "tekstur dengungan", "ketajaman attack", dan "kedalaman resonansi serbuk kayu". Muncul perdebatan sengit di forum-forum online: apakah gergaji listrik lebih 'soulful' daripada gergaji tangan? Apakah penggunaan oli samping merek tertentu memengaruhi 'timbre' suara? Apakah memotong kayu jati menghasilkan 'tone' yang lebih hangat daripada memotong kayu pinus? Dunia musik telah berubah menjadi bengkel kayu raksasa yang gaduh.
+
+## Birokrasi Bergetar dan Debat Sengit
+
+Di lantai 17 Gedung Kementerian Seni dan Kebisingan Tak Terklasifikasi (sebuah departemen baru yang dibentuk dengan tergesa-gesa setelah Pandemi Gergaji Akustik), Tuan Purnomo Adikusumo menatap tumpukan formulir di mejanya dengan ekspresi seseorang yang baru saja diminta menjelaskan teori relativitas umum menggunakan bahasa isyarat sambil juggling tiga buah durian.
+
+Tuan Purnomo adalah birokrat karir sejati. Hidupnya diatur oleh memo internal, rapat komite, dan kepuasan samar saat berhasil menciptakan formulir baru yang lebih rumit dari sebelumnya. Namun, fenomena gergaji ini benar-benar di luar zona nyamannya, yang biasanya hanya berkutat pada sengketa hak cipta lagu mars instansi atau perizinan pentas wayang golek kontemporer.
+
+"Jadi," katanya pada stafnya, sekelompok pegawai negeri sipil muda yang tampak sama bingungnya, "kita perlu standar. Bagaimana kita mengklasifikasikan 'musik' gergaji ini? Apakah ini seni pertunjukan? Kebisingan industri? Atau mungkin... perusakan properti yang terstruktur?"
+
+Setelah berminggu-minggu rapat alot yang diwarnai perdebatan sengit tentang definisi 'desibel artistik' dan potensi bahaya serbuk kayu bagi kesehatan masyarakat (serta beberapa kali insiden di mana suara gergaji dari demo rekaman yang diputar terlalu keras memicu alarm kebakaran gedung), Tuan Purnomo akhirnya berhasil melahirkan Formulir GGJ-001: Izin Pertunjukan Gergaji Jelas. Formulir setebal 47 halaman itu meminta informasi detail tentang jenis gergaji yang digunakan (termasuk nomor seri dan tahun pembuatan), jenis kayu yang akan dipotong (beserta sertifikat asal-usul kayu), tingkat kebisingan yang diantisipasi dalam skala Richter (skala yang biasanya digunakan untuk gempa bumi, tapi dianggap paling mendekati), dan pernyataan tertulis bahwa pertunjukan tidak akan mendorong deforestasi ilegal atau menginspirasi tindakan vandalisme menggunakan alat pertukangan.
+
+Sementara birokrasi mencoba mengejar ketertinggalan, komunitas 'seniman' gergaji sendiri terpecah belah. Kaum 'Puritan Gergaji', yang dipimpin oleh seorang mantan pemain cello bernama Wolfgang Serut, bersikeras bahwa satu-satunya 'musik' gergaji yang sah adalah suara murni gergaji tanpa modifikasi, idealnya gergaji tangan antik yang digesek dengan penuh perasaan pada kayu ek tua. Mereka memandang rendah 'Inovator Gergaji' seperti Brenda Kresek, yang mereka anggap telah 'mengotori' kemurnian seni gergaji dengan efek elektronik murahan dan 'gimmick' panggung.
+
+"Ini bukan soal kebisingan!" seru Wolfgang dalam sebuah debat publik yang disiarkan di saluran TV kabel khusus pertukangan. "Ini soal menangkap jiwa kayu, esensi gesekan, dialog primordial antara baja dan serat! Menambahkan pedal wah-wah pada gergaji Stihl itu seperti melukis kumis pada Monalisa!"
+
+Brenda Kresek, dari kubu Inovator, hanya mendengus. "Oh, ayolah, Wolfie. Zaman sudah berubah. Orang ingin mendengar sesuatu yang baru, yang nendang! Kalau aku bisa membuat suara gergaji terdengar seperti alien sedang bersendawa alfabet sambil mengendarai sepeda roda satu menuruni pelangi, kenapa tidak?"
+
+Di tengah hiruk-pikuk ini, Profesor Alistair Dengung terus melanjutkan misinya yang sepi. Ia menghabiskan hari-harinya di apartemennya yang kini kedap suara (ia menghabiskan tabungan pensiunnya untuk memasang lapisan timbal dan busa akustik di seluruh dinding), mencoba menganalisis rekaman suara gergaji dari berbagai sumber, mencari pola, anomali, atau petunjuk apa pun tentang penyebab fenomena aneh ini. Ia terobsesi dengan koleksi piringan hitam jazz lawasnya, satu-satunya artefak musik pra-gergaji yang ia miliki. Sesekali, ia akan mengeluarkannya dari lemari besi kecil tempat ia menyimpannya, memandangnya dengan penuh kerinduan, namun terlalu takut untuk memutarnya, khawatir suara indah itu juga telah berubah menjadi dengungan mengerikan. Apakah piringan hitam itu kunci? Atau hanya harapan palsu seorang pria yang kehilangan dunianya? Ia tidak tahu.
+
+## Teori Konspirasi dan Tukang Kayu yang Bingung
+
+Seperti yang sering terjadi ketika sesuatu yang aneh dan tidak dapat dijelaskan menimpa dunia, pabrik teori konspirasi segera beroperasi penuh. Internet dibanjiri spekulasi liar:
+
+  ---Invasi Alien DIY:** Sekelompok makhluk luar angkasa dari planet yang seluruh peradabannya didasarkan pada pertukangan kayu telah meretas sistem audio global untuk menyebarkan 'budaya' mereka. Target berikutnya: mengubah semua acara masak-memasak menjadi tutorial membuat rak bumbu.
+
+  ---Frekuensi Pengendali Pikiran Pemerintah:** Pemerintah (tidak jelas yang mana, tapi pasti salah satu yang punya banyak gedung membosankan) menggunakan frekuensi suara gergaji subliminal untuk membuat populasi lebih patuh dan lebih cenderung membeli furnitur rakitan sendiri.
+
+  ---Kutukan Dewa Pertukangan:** Manusia telah terlalu lama mengabaikan seni pertukangan kayu tradisional, lebih memilih plastik murah dan logam dingin. Dewa Kayu Jati Purba akhirnya murka dan mengutuk telinga manusia dengan suara alat kerjanya.
+
+  ---Eksperimen Kuantum yang Gagal:** Seorang fisikawan nyentrik di CERN (atau mungkin di garasi rumahnya) tanpa sengaja membuka portal ke dimensi di mana musik Beethoven tidak pernah ada, tetapi gergaji Black & Decker dianggap setara dengan Stradivarius.
+
+
+
+
+Sementara dunia berdebat tentang alien dan dewa kayu, perhatian yang tidak diinginkan justru tertuju pada Pak Slamet, tukang kayu sederhana dari seberang jalan apartemen Profesor Dengung. Entah bagaimana, rumor menyebar bahwa suara gergaji sirkular tua Pak Slamet memiliki 'kemurnian sonik' dan 'kedalaman emosional' yang tidak tertandingi. Bengkel kecilnya yang berantakan tiba-tiba didatangi oleh orang-orang aneh berjubah hitam (kaum Puritan Gergaji) yang berlutut di depan tumpukan serbuk kayunya, kritikus musik gergaji yang membawa mikrofon parabola besar untuk 'menangkap esensi' dengungannya, dan bahkan perwakilan label rekaman yang menawarinya kontrak jutaan rupiah untuk rekaman eksklusif suara gergajinya memotong kayu mahoni.
+
+Pak Slamet, yang cita-cita tertingginya dalam hidup adalah menyelesaikan pesanan lemari tiga pintu untuk Bu RT tepat waktu dan mungkin membeli mata gergaji baru yang sedikit lebih tajam, benar-benar bingung.
+
+"Saya cuma motong kayu, Mas," katanya kepada seorang wartawan dari majalah "Audiofile Gergaji Bulanan". "Gergaji saya ini sudah tua, kadang suaranya agak serak kalau kayunya terlalu keras. Tidak ada yang istimewa."
+
+Namun, penjelasannya hanya dianggap sebagai kerendahan hati seorang maestro sejati. Ia dijuluki "Maestro Gergaji dari Gang Sempit", fotonya (sedang menggaruk kepala dengan bingung di samping gergajinya) muncul di sampul majalah. Ia bahkan diundang sebagai juri kehormatan di kompetisi "Idola Gergaji Indonesia". Popularitasnya yang tiba-tiba adalah contoh sempurna dari bagaimana dunia, ketika dihadapkan pada absurditas, seringkali merespons dengan absurditas yang lebih besar lagi. Gergaji tuanya, yang ia keluhkan berisik pagi itu saat fenomena dimulai, kini menjadi ikon budaya. Sebuah detail kecil yang tak terduga, kini berada di pusat perhatian, meskipun tak seorang pun, termasuk Pak Slamet, mengerti mengapa.
+
+## Konser Akbar Gergaji dan Piringan Hitam Misterius
+
+Klimaks dari era baru ini adalah "Gergaji Fest", sebuah festival musik tiga hari yang diadakan di bekas lapangan terbang militer yang luas. Puluhan ribu orang datang dari seluruh penjuru negeri, mengenakan pelindung telinga warna-warni dan kaos bertuliskan slogan seperti "Hidup Terlalu Singkat untuk Gergaji yang Tumpul" atau "Saya Selamat dari Mosh Pit Gergaji Rantai".
+
+Panggung utama adalah struktur megah yang terbuat dari balok kayu raksasa dan lempengan baja berkarat, dihiasi lampu sorot yang biasanya digunakan untuk menara suar. Band-band gergaji dari berbagai genre bergantian tampil, menghasilkan gelombang suara memekakkan telinga yang membuat tanah bergetar dan burung-burung di radius lima kilometer memutuskan untuk bermigrasi lebih awal tahun itu. Ada stan yang menjual merchandise resmi Gergaji Fest (termasuk miniatur gergaji mainan yang bisa berbunyi), stan makanan yang menawarkan "Serbuk Kayu Goreng Krispi" (sebenarnya hanya kentang goreng biasa, tapi namanya lebih menjual), dan bahkan area "Zona Tenang" di mana pengunjung bisa mendengarkan rekaman suara amplas halus melalui headphone kedap suara.
+
+Bintang utama malam terakhir adalah Brenda Kresek, kini di puncak ketenarannya. Ia tampil spektakuler, menggergaji patung es berbentuk gitar listrik raksasa sambil menyanyikan (atau lebih tepatnya, meneriakkan) lagu andalannya, "Ratapan Bilah Gergaji di Malam Kelabu". Penonton menggila.
+
+Di tengah kerumunan, menyelinap di antara para penggemar yang histeris, adalah Profesor Alistair Dengung. Ia tidak datang untuk menikmati 'musik'. Ia punya misi. Ia berhasil mendapatkan akses belakang panggung dengan menyamar sebagai teknisi sound system (seragamnya ia beli dari toko barang bekas, sedikit kebesaran dan berbau kapur barus). Tujuannya: gergaji 'master' milik Pak Slamet, yang dipinjam khusus untuk acara ini dan dipajang di sebuah kotak kaca antipeluru sebagai 'artefak keramat'. Dengan tangan gemetar, Profesor Dengung mengeluarkan perangkat pengukur frekuensi canggih yang ia rakit sendiri dari suku cadang radio tua dan kalkulator ilmiah. Ia harus mendapatkan data dari sumber 'asli' ini. Mungkin ada frekuensi anomali, resonansi unik, sesuatu yang bisa menjelaskan segalanya.
+
+Sementara Profesor Dengung sibuk mengutak-atik alatnya di belakang panggung, ribuan kilometer jauhnya, di apartemennya yang sunyi, seekor kucing jahe gemuk bernama Schrödinger (nama pemberian Profesor Dengung di masa-masa ia masih punya selera humor ironis) sedang melakukan eksplorasi rutin di atas rak buku. Dengan keanggunan seekor buldoser mini, Schrödinger melompat ke rak paling atas, tempat Profesor Dengung menyimpan kotak berisi koleksi piringan hitam jazz kesayangannya. Sebuah senggolan tak sengaja, dan kotak itu jatuh ke lantai dengan bunyi 'BRAKK!' yang disusul suara retakan menyedihkan. Piringan hitam John Coltrane, Miles Davis, Ella Fitzgerald – satu-satunya harapan Profesor Dengung akan kembalinya musik sejati – kini tergeletak pecah berkeping-keping di lantai kayu keras.
+
+## Resolusi (atau Ketiadaannya) yang Menggerinda
+
+Pengukuran Profesor Dengung di Gergaji Fest berakhir antiklimaks. Gergaji Pak Slamet, ternyata, hanyalah gergaji tua biasa. Frekuensinya normal, tidak ada anomali, tidak ada gelombang sonik misterius. Hanya suara bising sebuah mesin pemotong kayu. Semua teori rumit yang ia bangun runtuh seperti rumah kartu di tengah angin topan. Ia terduduk lesu di belakang panggung, dikelilingi oleh deru ribuan gergaji dari panggung utama, merasa kalah telak oleh absurditas dunia.
+
+Ketika ia kembali ke apartemennya beberapa jam kemudian, kelelahan dan putus asa, pemandangan piringan hitamnya yang hancur berkeping-keping adalah pukulan terakhir. Satu-satunya jangkar ke masa lalu yang penuh melodi kini sirna. Musik jazz itu, bahkan jika secara ajaib selamat dari Pandemi Gergaji Akustik, kini hilang selamanya baginya. Ironisnya, kucingnya, Schrödinger, tertidur pulas di atas pecahan piringan hitam itu, mendengkur lembut, sama sekali tidak peduli pada tragedi musik yang melanda dunia atau kehancuran yang baru saja disebabkannya.
+
+Cerita ini tidak memiliki resolusi yang memuaskan dalam arti tradisional. Fenomena musik gergaji tidak pernah dijelaskan. Tidak ada alien yang muncul, tidak ada pemerintah yang mengaku, tidak ada dewa kayu yang turun tangan. Perubahan itu terjadi begitu saja, dan manusia, dengan segala keanehan dan ketahanannya, beradaptasi.
+
+Pak Slamet, setelah kehebohan Gergaji Fest mereda, kembali ke bengkelnya. Ia menggunakan uang kontrak rekaman (yang sebagian besar ia sumbangkan ke panti asuhan lokal) untuk membeli mata gergaji baru yang lebih tajam dan beberapa kaleng cat kayu kualitas terbaik. Ia tetap bingung dengan ketenarannya yang singkat, tapi setidaknya pesanan lemari Bu RT bisa selesai tepat waktu.
+
+Brenda Kresek merilis album platinum berjudul "Gergaji Emas: Balada Karat dan Serbuk Cinta", memulai tur dunia, dan menjadi ikon fashion dengan lini pakaian berbahan terpal dan aksesori dari mur baut.
+
+Tuan Purnomo Adikusumo di Kementerian Seni dan Kebisingan Tak Terklasifikasi sedang sibuk menyusun draf Formulir GGJ-001-Revisi-B, menambahkan klausul baru tentang penggunaan pelumas ramah lingkungan pada bilah gergaji dan standar keamanan untuk penonton konser gergaji di bawah usia 12 tahun.
+
+Dunia terus berputar, diiringi oleh simfoni gergaji yang tak berkesudahan. Orang-orang lahir, jatuh cinta, bertengkar, dan meninggal dengan latar belakang suara dengungan mesin dan gesekan bilah pada kayu. Musik, dalam bentuknya yang paling tidak terduga dan paling absurd, tetap hidup. Profesor Alistair Dengung? Ia akhirnya menemukan kedamaian dengan caranya sendiri. Ia membeli sepasang penyumbat telinga terbaik yang ada di pasaran dan mulai menekuni hobi barunya: mengoleksi perangko langka bergambar alat-alat pertukangan. Setidaknya, perangko tidak bisa mengeluarkan suara.
+
+---
+
+**Illustration:** "An absurdly glamorous pop star, Brenda Kresek, wearing a shiny silver jumpsuit and large welding goggles, dramatically playing a heavily modified electric chainsaw like a guitar on a stage made of stacked wooden pallets and rusty metal sheets. The chainsaw is connected to colorful guitar effect pedals. Confetti made of sawdust rains down on her. In the background, a large, chaotic crowd wearing colorful ear protectors is cheering wildly under spotlights at the 'Gergaji Fest' music festival. The overall style is vibrant, chaotic, and darkly humorous."

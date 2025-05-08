@@ -1,0 +1,115 @@
+# Peron Harapan Terakhir Nomor Ganjil
+
+Dunia tidak berakhir dengan ledakan kosmik atau invasi alien bersenjatakan sendok teh. Tidak, dunia, atau setidaknya bagian yang paling berisik darinya, berakhir dengan keheningan digital yang memekakkan telinga. Internet, jaringan agung yang menghubungkan para pecinta kucing dengan teori konspirasi tentang kadal bertopi, tiba-tiba saja memutuskan untuk pensiun dini tanpa pemberitahuan. Tidak ada email, tidak ada video bayi panda bersin, tidak ada lagi perdebatan sengit tentang apakah nanas pantas berada di atas pizza (sebuah pertanyaan yang, sejujurnya, jawabannya sudah jelas bagi siapa saja yang memiliki setitik selera). Yang tersisa hanyalah kebingungan massal, tumpukan gawai yang mendadak menjadi pemberat kertas paling mahal di dunia, dan kebutuhan mendesak untuk kembali berkomunikasi seperti nenek moyang kita: dengan susah payah dan banyak mengeluh.
+
+Di tengah kekacauan pasca-digital inilah, Stasiun Megakencana, sebuah bangunan megah bergaya arsitektur "Brutalisme Optimistik Akhir Abad Ke-20" yang sebelumnya lebih dikenal sebagai tempat orang kehilangan kaus kaki dan harapan, mendadak menemukan dirinya sebagai pusat saraf peradaban baru. Entah bagaimana, melalui serangkaian keputusan panik dan rapat komite yang melibatkan terlalu banyak kopi basi dan terlalu sedikit akal sehat, diputuskan bahwa jaringan kereta api adalah harapan terakhir umat manusia untuk mengirim pesan lebih cepat daripada melempar batu dengan catatan terikat padanya.
+
+Saya? Ah, saya hanyalah Rumin, petugas kebersihan junior paruh waktu (lebih banyak paruhnya daripada waktunya, sejujurnya) di Stasiun Megakencana. Tugas saya biasanya melibatkan perang gerilya melawan permen karet yang membatu dan misteri abadi tentang siapa yang terus-menerus meninggalkan majalah perikanan air tawar edisi lama di toilet pria. Tapi sejak 'Hari Hening Digital', deskripsi pekerjaan saya meluas hingga mencakup "pengamat pasif kekacauan terorganisir" dan "saksi mata kebangkitan birokrasi berbasis uap". Dari sudut pandang saya yang rendah hati (dan biasanya sedikit lengket), stasiun berubah menjadi sarang lebah yang dipenuhi manusia-manusia putus asa, membawa gulungan kertas, paket-paket aneh, dan ekspresi wajah seseorang yang baru saja menyadari bahwa resep rendang andalan mereka tersimpan di cloud yang kini hanya awan sungguhan.
+
+## Birokrasi Lokomotif
+
+Pak Dargo, Kepala Stasiun Megakencana, adalah pria yang tampaknya terbuat dari kemeja kaku, kumis lebat yang bergetar karena kecemasan terpendam, dan keyakinan teguh pada kekuatan formulir yang diisi dengan benar. Sebelum Hening Digital, hari-harinya dihabiskan untuk memastikan jadwal kereta tidak terlalu meleset dari konsep fiksi ilmiah yang disebut "tepat waktu". Kini, beliau adalah Panglima Tertinggi dari sistem komunikasi baru yang, terus terang saja, terasa seperti dirancang oleh seseorang yang sangat membenci gagasan komunikasi yang efisien.
+
+Sistemnya, dalam teori, cukup sederhana. Anda ingin mengirim pesan? Datang ke Stasiun Megakencana. Antri. Isi Formulir A38-B (Komunikasi Antar Kota Mendesak Bermaterai Uap) jika pesan Anda penting, atau Formulir C12-gamma (Pesan Pribadi Non-Esensial Berbau Bunga Melati) jika hanya ingin mengirim kabar burung atau keluhan tentang cuaca. Tentu saja, membedakan antara "mendesak" dan "non-esensial" adalah sumber perdebatan sengit yang seringkali melibatkan air mata dan ancaman untuk menggunakan stapler sebagai senjata.
+
+"Tapi ini resep obat nenek saya!" seru seorang wanita dengan rambut menyerupai sarang burung yang baru saja diterjang badai. "Ini jelas mendesak!"
+
+Petugas loket, seorang pemuda bernama Kliwon yang tampak menua lima tahun setiap jamnya, menghela napas panjang yang beraroma keputusasaan dan debu arsip. "Formulir C12-gamma, Bu. Sesuai Prosedur Bab 7, Ayat 3, Sub-bagian Delta: 'Resep obat tradisional, termasuk ramuan penumbuh kumis dan penangkal kesialan akibat menginjak siput, dikategorikan sebagai non-esensial kecuali disertai surat keterangan dokter berstempel naga'."
+
+Stempel naga, sejauh yang saya tahu, adalah mitos urban di kalangan birokrat stasiun, seperti halnya kereta yang benar-benar berangkat tepat waktu.
+
+Antrian mengular seperti ular piton yang baru saja menelan seekor kerbau birokrasi, berkelok-kelok melewati peron-peron yang kini dipenuhi bukan hanya oleh calon penumpang, tetapi juga oleh tumpukan surat, paket aneka bentuk (saya pernah melihat seseorang mencoba mengirim seekor angsa hidup dengan Formulir C12-gamma), dan kurir-kurir dadakan yang mondar-mandir dengan ekspresi perpaduan antara penting dan ingin segera ke toilet. Bau stasiun pun berubah. Aroma khas solar dan kesedihan samar kini bercampur dengan bau kertas tua, lem kanji, tinta murah, dan kepanikan ringan. Menurut saya pribadi, ini adalah peningkatan. Setidaknya lebih menarik daripada bau kaus kaki hilang.
+
+Pak Dargo sendiri jarang terlihat di garis depan. Beliau lebih suka mengamati dari jendela kantornya di lantai dua, sesekali mengeluarkan memo internal melalui sistem tabung pneumatik kuno yang baru difungsikan kembali (dan seringkali macet, mengirimkan memo tentang efisiensi ke tempat sampah daur ulang). Memo-memo ini biasanya berisi instruksi yang semakin memperumit keadaan, seperti "Penggunaan Tinta Warna Sepia Wajib Untuk Semua Pesan Antar-Provinsi Pada Hari Selasa Ganjil" atau "Kurir Dilarang Membawa Lebih Dari Tiga Jenis Kacang-kacangan Selama Perjalanan Untuk Menghindari Interferensi Aromatik Lintas Pesan". Saya menduga beliau diam-diam menikmati kekacauan ini, memberinya alasan untuk menggunakan semua stempel karet yang telah beliau koleksi selama bertahun-tahun. Salah satu stempel favoritnya, yang sering dia gunakan pada dokumen yang tidak dia mengerti, bergambar tapir memakai kacamata baca. Entah kenapa.
+
+## Kurir Berkecepatan Siput
+
+Di antara kerumunan kurir dadakan yang kikuk dan sering salah alamat, muncullah sosok legendaris – atau setidaknya, sosok yang dengan gigih menyebarkan legendanya sendiri: Jatmiko 'Si Kilat'. Julukan 'Si Kilat' ini agak ironis, mengingat kecepatan tertingginya setara dengan kura-kura yang sedang merenung. Tapi Jatmiko menebus kekurangan kecepatannya dengan antusiasme yang berlebihan dan seragam yang merupakan mahakarya penjahitan surealis.
+
+Seragamnya adalah jaket kulit imitasi yang dipasangi begitu banyak emblem dari berbagai acara obskur (Kejuaraan Catur Antar-RT, Festival Layang-layang Gagal Terbang, Simposium Penggemar Lumut Kerak) hingga nyaris tak terlihat warna aslinya. Di kepalanya bertengger helm sepeda yang dimodifikasi dengan antena radio rusak dan sepasang sayap kardus kecil yang dicat perak. Tapi yang paling mencolok adalah alas kakinya: sepatu roda model lama yang tampaknya telah dimodifikasi – ada selang-selang kecil yang terhubung ke sebuah tabung di punggungnya, yang menurut rumor (yang mungkin disebarkan Jatmiko sendiri) ditenagai oleh kentang rebus dan optimisme murni. Saya pribadi ragu soal kentang rebus itu, tapi optimisme Jatmiko memang tak terbantahkan, sekaligus sedikit mengkhawatirkan.
+
+Hari ini, Jatmiko mendapat misi mahapenting. Bukan sekadar mengirim surat cinta yang salah eja atau tagihan pajak yang terlambat. Tidak, kali ini taruhannya lebih tinggi. Pak Dargo sendiri yang memanggilnya ke kantor, sebuah peristiwa langka yang menyebabkan bisik-bisik di seluruh stasiun. Jatmiko keluar dari kantor Pak Dargo dengan dada membusung, menggenggam sebuah amplop coklat tebal yang disegel dengan lilin merah dan stempel tapir berkacamata kebanggaan Pak Dargo.
+
+"Sebuah misi vital, Rumin!" serunya pada saya saat meluncur pelan melewati tempat saya sedang berjuang membebaskan pel dari jeratan permen karet purba. "Pesan rahasia untuk Walikota Kota Sebelah, Kota Pinang Masak! Menyangkut nasib… yah, menyangkut sesuatu yang sangat penting!" Matanya berbinar, mungkin karena kentang rebusnya mulai bekerja, atau mungkin hanya karena dia senang menjadi pusat perhatian.
+
+"Penting seperti apa, Pak Jatmiko?" tanya saya, mencoba terdengar tertarik sambil diam-diam berharap dia tidak melindas kaki saya.
+
+"Sangat penting!" ulangnya, lalu merendahkan suaranya seolah berbagi rahasia negara. "Katanya, ini soal… pasokan sproket gigi ganjil untuk mesin pembuat onde-onde kota! Bencana jika sampai terlambat!"
+
+Saya mengerjap. Sproket gigi ganjil? Mesin onde-onde? Entah Pak Dargo sedang mempermainkan Jatmiko, atau nasib Kota Pinang Masak memang bergantung pada komponen mesin kue yang terdengar sangat spesifik. Mengingat absurditas beberapa hari terakhir, kemungkinan kedua terasa lebih masuk akal.
+
+Yang tak lepas dari perhatian saya (karena baunya yang khas menusuk hidung dari jarak lima meter) adalah termos logam kusam yang selalu dibawa Jatmiko, terikat erat di pinggangnya. Termos itu mengeluarkan aroma samar yang sulit dideskripsikan – perpaduan antara kaus kaki yang belum dicuci selama seminggu, air kobokan bekas mencuci panci rendang, dan sedikit aroma harapan yang sudah basi. Jatmiko mengklaim itu adalah "ramuan energi rahasia" resep buyutnya. Saya curiga itu hanyalah teh basi yang sudah difermentasi secara tidak sengaja, tapi siapa saya untuk menghakimi sumber energi seorang kurir legendaris? Toh, termos itu sepertinya sudah bersamanya lebih lama dari kebanyakan hubungan percintaan.
+
+## Drama di Peron Sub-Optimal 7¾
+
+Sementara Jatmiko 'Si Kilat' bersiap untuk misi heroiknya (atau setidaknya, misi pengiriman komponen onde-onde), kehidupan di Stasiun Megakencana terus berjalan dengan ritme kekacauannya sendiri. Fokus perhatian hari itu tampaknya tertuju pada Peron Sub-Optimal 7¾. Nama "Sub-Optimal" diberikan bukan karena kualitas peronnya yang buruk (meskipun memang begitu), tapi karena terletak di antara Peron 7 dan Peron 8, sebuah anomali arsitektural yang hanya bisa dijelaskan oleh kesalahan pengukuran atau selera humor yang aneh dari perancangnya. Peron ini biasanya digunakan untuk kereta barang atau kereta carter khusus yang membawa rombongan pensiunan pecinta burung hantu.
+
+Hari ini, Peron Sub-Optimal 7¾ menjadi panggung drama kecil yang dibintangi oleh Bu Lintang, seorang wanita paruh baya dengan tekad sekuat baja dan suara melengking yang bisa memecahkan kaca jendela gerbong dari jarak sepuluh meter. Bu Lintang sedang dalam misi pribadi yang tak kalah penting dari misi Jatmiko (setidaknya menurut Bu Lintang): mengirimkan resep rahasia "Semur Jengkol Penghangat Jiwa" warisan leluhurnya kepada keponakannya di Desa Sendang Melati.
+
+Masalahnya? Formulir. Selalu formulir.
+
+"Bagaimana maksud Anda formulir saya salah warna, Mas Kliwon?" pekik Bu Lintang, mengacungkan selembar kertas berwarna kuning pucat ke wajah Kliwon yang semakin lesu di loket Peron Sub-Optimal 7¾. "Di pengumuman jelas tertulis, 'Pesan Antar-Desa Menggunakan Formulir Berwarna Cerah Seperti Harapan di Pagi Hari'!"
+
+Kliwon memijat pelipisnya. "Betul, Bu. Tapi kuning pucat ini, menurut interpretasi terbaru dari Memo Internal Pak Dargo Nomor 42-Omega, dikategorikan sebagai 'Warna Pagi Hari yang Mendung dan Penuh Keraguan'. Untuk resep makanan, apalagi yang mengandung jengkol, diperlukan warna 'Oranye Senja yang Menggugah Selera', yaitu Formulir D-19."
+
+"Tapi saya sudah antri tiga jam!" raung Bu Lintang. "Dan saya sudah menempelkan cap jempol kaki kiri saya sesuai instruksi!"
+
+"Cap jempolnya sudah benar, Bu," Kliwon mengakui dengan enggan, melirik noda tinta ungu samar di formulir. "Tapi warnanya tetap salah. Aturan adalah aturan, Bu. Tanpa Formulir D-19 berwarna Oranye Senja, resep Semur Jengkol Penghangat Jiwa Anda tidak akan pernah mencapai Desa Sendang Melati. Mungkin akan berakhir di divisi surat salah alamat di Kota Batu Akik, dan digunakan sebagai pembungkus kacang rebus."
+
+Percakapan ini, tentu saja, menarik perhatian para penghuni peron lainnya. Seorang pria tua dengan janggut putih panjang menyela, "Harusnya pakai merpati pos saja, seperti zaman dulu. Lebih cepat dan tidak perlu formulir warna-warni!"
+
+"Merpati pos dilarang setelah insiden 'Serangan Merpati Pembawa Tagihan Listrik' tahun lalu, Pak Tua," sahut seorang pemuda berkacamata tebal yang sedang membaca buku manual perbaikan mesin tik. "Sekarang semua harus lewat kereta. Katanya lebih bisa diandalkan." Dia mendengus, menunjukkan ketidakpercayaannya pada kata "diandalkan".
+
+Di tengah keributan kecil ini, saya melihat sesuatu yang aneh. Saat Kliwon dengan lesu mengembalikan formulir kuning pucat itu kepada Bu Lintang, dia tanpa sengaja (atau mungkin sengaja?) membubuhkan satu stempel kecil lagi di sudut bawah formulir. Stempel itu bentuknya tidak biasa – bukan tapir berkacamata, tapi gambar seekor keong membawa obor. Saya tidak terlalu memikirkannya saat itu. Mungkin itu stempel "Ditolak dengan Hormat" yang baru, atau semacamnya. Perhatian saya, seperti perhatian semua orang di peron itu, terfokus pada potensi ledakan amarah Bu Lintang berikutnya. Rasanya drama resep jengkol ini adalah puncak dari segala kekonyolan pasca-Hening Digital.
+
+## Kode Rahasia Roti Gambang
+
+Jatmiko 'Si Kilat', dengan amplop coklat bersegel tapir di satu tangan dan setang sepatu rodanya di tangan lain, akhirnya berhasil naik ke Kereta Ekspres Harapan Semu tujuan Kota Pinang Masak. Kata "Ekspres" di sini perlu diinterpretasikan secara longgar. Kereta itu lebih mirip kumpulan gerbong pensiunan yang dibujuk untuk kembali bekerja dengan janji oli baru dan pengecatan ulang (yang belum terealisasi).
+
+Perjalanan Jatmiko tidak semulus yang diharapkan (atau yang dia gembar-gemborkan). Pertama, keberangkatan tertunda satu jam karena masinis, Pak Sobirin, lupa di mana meletakkan kunci lokomotifnya (ternyata terselip di dalam kaleng biskuit Khong Guan miliknya). Kedua, di tengah jalan, kereta harus berhenti mendadak karena rel di depan tertutup oleh tumpahan misterius yang berbau seperti saus kacang basi dalam jumlah industri. Para penumpang terpaksa turun dan bergotong-royong membersihkan rel menggunakan apa saja yang mereka temukan: sapu ijuk, sikat gigi bekas, bahkan beberapa topi fedora.
+
+Di dalam gerbongnya, Jatmiko berusaha menjaga semangat. Dia mengeluarkan bekalnya: sebungkus roti gambang yang bentuknya agak penyok. Namun, ini bukan roti gambang biasa. Jika diperhatikan dengan saksama (sesuatu yang jarang dilakukan orang pada roti gambang), lubang-lubang kecil di permukaannya tampak membentuk pola yang aneh dan tidak acak.
+
+"Ini bukan sekadar roti, Rumin," bisik Jatmiko pada dirinya sendiri (dia sering berbicara pada saya meskipun saya tidak ada di sana, kebiasaan yang saya anggap menawan sekaligus sedikit aneh). "Ini adalah… kode! Ya, kode rahasia! Mungkin petunjuk lokasi harta karun bajak laut, atau formula rahasia untuk membuat kentang rebusnya lebih bertenaga!"
+
+Tentu saja, spekulasi Jatmiko liar seperti biasanya. Namun, tanpa dia sadari, dia tidak sepenuhnya salah. Pesan yang dia bawa dalam amplop bersegel tapir itu memang penting, tapi amplop itu sendiri hanyalah formalitas. Instruksi sebenarnya, instruksi yang benar-benar vital, tersembunyi di tempat yang paling tidak terduga: dalam pola lubang-lubang di roti gambang penyok itu. Ini adalah sistem enkripsi baru yang dikembangkan oleh divisi riset rahasia stasiun (yang terdiri dari satu orang pensiunan ahli teka-teki silang dan seekor kucing bernama Schrodinger): Kode Roti Gambang Kuantum. Hanya beberapa orang terpilih di kota tujuan yang tahu cara membacanya.
+
+Sementara Jatmiko sibuk mencoba memecahkan kode rotinya sendiri (dan gagal total, mengira pola itu adalah peta menuju warung soto legendaris), gangguan lain muncul. Di stasiun kecil berikutnya, sekelompok penyair jalanan naik ke gerbong Jatmiko. Mereka adalah anggota "Brigade Metafora Merana", yang mendedikasikan hidup mereka untuk membacakan puisi-puisi eksistensial yang buruk kepada penumpang kereta yang tidak menaruh curiga.
+
+"Oh, roda besi yang berputar pilu," deklamasi pemimpin kelompok itu, seorang pria kurus dengan baret miring dan tatapan mata yang kosong, "membawa jiwa-jiwa hampa melintasi lanskap kehampaan…"
+
+Jatmiko, yang biasanya menyukai perhatian, kali ini merasa terganggu. Puisi buruk mereka mengganggu konsentrasinya pada roti gambang dan aroma samar kentang rebus dari tabung punggungnya. Dia mencoba mengusir mereka dengan menawarkan sepotong roti gambangnya, tapi mereka menolak, menganggapnya "terlalu borjuis dan kurang mengandung angustia". Perjalanan menuju Kota Pinang Masak terasa semakin panjang dan absurd.
+
+## Wahyu Termos Bau
+
+Kekacauan di Stasiun Megakencana, drama Bu Lintang, bahkan misi heroik Jatmiko dengan roti gambang berkodenya – semua itu, ternyata, hanyalah asap dan cermin, pengalih perhatian yang dirancang dengan cemerlang (atau mungkin hanya kebetulan yang sangat beruntung) oleh Pak Dargo dan logika birokrasinya yang membingungkan.
+
+Kebenaran yang sesungguhnya jauh lebih aneh dan, terus terang, lebih berbau.
+
+Ingat termos logam kusam milik Jatmiko? Yang berbau seperti kaus kaki basah bertemu harapan pupus? Itu bukanlah ramuan energi atau teh basi. Cairan di dalamnya adalah sesuatu yang jauh lebih vital: Pelumas Sintetis Super-Dingin XT-7000, satu-satunya zat di dunia yang mampu menjaga suhu operasional optimal Reaktor Fisi Kentang Skala Kota di Pinang Masak agar tidak meleleh dan mengubah separuh provinsi menjadi kentang tumbuk raksasa beradiasi rendah.
+
+Ya, Anda tidak salah baca. Reaktor Fisi Kentang. Rupanya, setelah energi fosil menipis dan energi terbarukan terbukti terlalu ceria, para ilmuwan brilian (atau putus asa) di Kota Pinang Masak menemukan cara untuk menghasilkan listrik dalam jumlah besar dengan memecah atom kentang varietas unggul "Grombol Emas". Teknologi yang revolusioner, namun sangat rentan terhadap panas berlebih dan bau umbi-umbian yang samar.
+
+Pesan dalam amplop bersegel tapir itu sebenarnya hanya daftar belanjaan kelontong Walikota Pinang Masak (beliau kehabisan terasi dan petis). Kode Roti Gambang Kuantum? Itu berisi instruksi darurat langkah demi langkah untuk mengaplikasikan Pelumas XT-7000 ke inti reaktor kentang yang terlalu panas, yang hanya bisa dipahami oleh Kepala Teknisi Reaktor, Bapak Sanusi, yang kebetulan juga seorang ahli pembuat roti gambang amatir ternama.
+
+Dan stempel keong membawa obor yang dibubuhkan Kliwon pada formulir Bu Lintang? Itu bukan stempel penolakan. Itu adalah sinyal rahasia tingkat tinggi dalam sistem komunikasi kereta api pasca-digital: "Prioritas Naga Merah Darurat Kentang". Stempel itu secara otomatis memberitahu semua masinis dan petugas di sepanjang jalur bahwa kereta yang dinaiki Jatmiko (yang kebetulan sama dengan kereta yang seharusnya membawa resep Bu Lintang jika formulirnya benar) harus diberi prioritas tertinggi, bahkan jika itu berarti menabrak jadwal kereta lain atau mengabaikan tumpahan saus kacang di rel. Drama Bu Lintang, tanpa disadarinya, telah membantu memastikan misi penyelamatan kentang ini berjalan lancar.
+
+Saya? Saya baru menyadari semua ini ketika secara tidak sengaja mendengar percakapan panik antara Pak Dargo dan seseorang di ujung sistem tabung pneumatik yang macet. Pak Dargo terdengar seperti seseorang yang mencoba menjelaskan mekanika kuantum kepada seekor hamster sambil menahan keinginan untuk berteriak. "Bukan, bukan sproket onde-onde! Itu hanya pengalih perhatian! Ini soal REAKTOR KENTANG, Bambang! KENTANG! Pastikan Jatmiko tidak meminum cairan termosnya!"
+
+Tiba-tiba, semua kepingan puzzle yang aneh itu jatuh ke tempatnya. Kecepatan siput Jatmiko, termos baunya, roti gambang misterius, stempel keong, bahkan obsesi Pak Dargo pada formulir – semuanya adalah bagian dari rencana penyelamatan yang absurd namun (semoga) efektif. Atau mungkin hanya serangkaian kebetulan kosmik yang luar biasa. Sulit dibedakan di era ini.
+
+## Resolusi yang Tidak Terlalu Rapi
+
+Apakah Jatmiko berhasil? Yah, begitulah. Dia tiba di Kota Pinang Masak beberapa jam lebih lambat dari jadwal darurat, sebagian besar karena insiden tambahan yang melibatkan seekor kambing yang mencoba memakan sepatu rodanya dan perdebatan sengit dengan kondektur tentang validitas tiket yang dicetak di belakang daun pisang.
+
+Namun, dia tiba tepat pada waktunya. Bapak Sanusi, Kepala Teknisi Reaktor Kentang sekaligus ahli roti gambang, berhasil memecahkan kode pada roti gambang yang sudah agak basi itu (rupanya salah satu lubang mewakili instruksi "jangan panik dan minum teh chamomile dulu"). Pelumas XT-7000 dari termos bau Jatmiko diaplikasikan ke inti reaktor yang nyaris meleleh. Kota Pinang Masak selamat dari bencana kentang tumbuk radioaktif. Jatmiko disambut sebagai pahlawan, meskipun dia masih yakin dia menyelamatkan industri onde-onde kota. Dia bahkan dianugerahi medali kehormatan berbentuk kentang emas (imitasi, tentu saja).
+
+Kembali di Stasiun Megakencana, suasana kembali ke 'normal' versi baru. Pak Dargo menerima penghargaan "Kepala Stasiun Paling Bingung Tapi Entah Bagaimana Berhasil Menyelamatkan Kota Tetangga Se-Provinsi", yang diterimanya dengan ekspresi datar dan kumis bergetar. Bu Lintang akhirnya berhasil mendapatkan Formulir D-19 Oranye Senja dan mengirimkan resep Semur Jengkol Penghangat Jiwa-nya, hanya untuk menerima balasan seminggu kemudian (via kereta barang yang membawa pupuk kandang) bahwa keponakannya sudah pindah ke kota lain tiga bulan lalu dan sekarang menjadi vegan.
+
+Kliwon tetap di loketnya, menua lima tahun setiap jam, berurusan dengan formulir-formulir baru yang lebih rumit (Formulir Z-99: Permohonan Izin Bernapas di Area Peron Selama Jam Sibuk). Stempel keong membawa obor tidak pernah terlihat lagi, menambah lapisan misteri pada birokrasi stasiun.
+
+Dan saya, Rumin, kembali ke tugas mulia saya memerangi permen karet dan merenungkan betapa anehnya alam semesta ini. Internet mungkin telah runtuh, tetapi kekacauan, birokrasi, dan kebutuhan manusia untuk mengirim pesan (betapapun tidak pentingnya) melalui cara yang paling tidak efisien tampaknya abadi. Di kejauhan, saya bisa mendengar suara sepatu roda Jatmiko 'Si Kilat' yang khas, meluncur pelan melintasi peron, mungkin dalam misi baru untuk mengirimkan daftar cucian kotor atau diagram cara melipat serbet yang benar. Roda-roda peradaban berbasis kereta api terus berputar, meski sedikit oleng dan berbau samar seperti kentang dan harapan basi.
+
+---
+
+**Illustration:** "A chaotic train station platform in a slightly grungy, retro-futuristic style after the internet collapse. People queue endlessly holding bizarre paper forms. In the foreground, an eccentric courier named Jatmiko 'Si Kilat', wearing a patched-up leather jacket covered in bizarre emblems and a helmet with cardboard wings, glides slowly on modified roller skates powered by tubes connected to a canister labeled 'POTATO POWER'. He proudly holds a thick brown envelope sealed with a wax stamp depicting a tapir wearing reading glasses, while also clutching a dented, smelly metal thermos flask strapped to his waist. In the background, a stressed station official argues with an irate middle-aged woman holding a pale yellow form, under a sign that reads 'Sub-Optimal Platform 7¾'. The overall atmosphere is absurdly bureaucratic and humorous."

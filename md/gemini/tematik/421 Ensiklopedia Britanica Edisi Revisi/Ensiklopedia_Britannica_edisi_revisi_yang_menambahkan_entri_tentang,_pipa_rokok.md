@@ -1,0 +1,115 @@
+# Baut Ketujuh Dan Aroma Tembakau Basah
+
+Barnaby Flutterwinkle, seorang pria yang—jika Anda bertanya pada sepuluh orang berbeda tentang profesinya—akan menghasilkan sebelas jawaban yang saling bertentangan (salah satunya melibatkan perdagangan ilegal marmut bernyanyi), sebenarnya memiliki jabatan yang jauh lebih membosankan namun, dalam benaknya, tak kalah penting: Ahli Konservasi Tinta Kering Tingkat Madya di Percetakan Megah Ensiklopedia Britannia Raya & Sekitarnya (Divisi Huruf P-R). Pekerjaan ini, yang sebagian besar melibatkan pengamatan cermat terhadap tingkat kekeringan tinta pada gulungan kertas raksasa dan sesekali meniup debu dari tombol mesin yang jarang ditekan, memberinya banyak waktu luang. Waktu luang yang, sayangnya bagi kewarasan kolektif departemennya, ia habiskan untuk memikirkan satu hal: pipa rokok.
+
+Bukan merokoknya, oh bukan. Barnaby tidak merokok. Merokok, menurutnya, adalah tindakan barbar yang merusak patina indah sebuah pipa. Tidak, Barnaby adalah seorang aficionado, seorang connoisseur, seorang—menggunakan istilahnya sendiri yang diciptakannya saat demam tinggi—"Pipalogis Terapan". Ia mengoleksi pipa, mempelajari sejarahnya, memimpikan lekukannya, dan bahkan memberi nama pada pipa-pipa kesayangannya (ada 'Winston si Bongkok', 'Agatha si Misterius', dan 'Cedric si Cukup Lurus'). Obsesinya ini dikenal luas di kantor, biasanya menjadi bahan lelucon saat makan siang atau alasan mengapa persediaan selotip di mejanya selalu habis secara misterius (digunakan untuk "perbaikan darurat" pada pipa retak imajiner).
+
+Namun, ada satu benda lain di percetakan yang mendapat perhatian khusus Barnaby, sebuah objek yang jauh dari dunia briarwood dan meerschaum: Baut Nomor Tujuh. Terletak di sisi kiri bawah Mesin Cetak Kolosal Mark IV "Penghancur Kata", baut ini tidak terlihat istimewa. Warnanya abu-abu baja standar, ukurannya... baut-ish, dan fungsinya, sejauh yang diketahui Barnaby (dan tidak ada yang benar-benar tahu pasti), adalah untuk menahan panel logam yang menutupi kumpulan kabel yang tampak sangat rumit dan mungkin berbahaya. Tapi bagi Barnaby, Baut Nomor Tujuh adalah jimat. Sebuah konstanta di alam semesta percetakan yang kacau. Setiap pagi, ia akan menepuk baut itu tiga kali sambil menggumamkan sesuatu tentang "aliran tinta yang harmonis". Rekan kerjanya menganggap ini hanya satu lagi keanehan Barnaby, setara dengan kebiasaannya berbicara dengan mesin fotokopi atau mengatur penjepit kertas berdasarkan warna dan suasana hati. Mereka tidak tahu betapa pentingnya baut sederhana itu akan segera menjadi. Setidaknya, begitulah yang saya, sebagai narator yang mencoba memahami kekacauan ini, coba rangkai. Anda tahu, sulit mengikuti logika Barnaby, seperti mencoba menjahit jeli ke dinding.
+
+## Ensiklopedia, Pipa, dan Penghinaan Terselubung
+
+Semua berawal ketika salinan percobaan edisi revisi Ensiklopedia Britannica Raya & Sekitarnya (Edisi Revisi Total Dengan Tambahan Fakta Mengejutkan Tentang Kehidupan Pribadi Siput) mendarat di meja Barnaby. Tugasnya adalah memeriksa kualitas cetak entri yang dimulai dengan huruf 'P', 'Q', dan 'R'. Biasanya ini adalah tugas yang membuat pikiran mati rasa, melibatkan pencarian noda tinta seukuran atom atau huruf 'e' yang sedikit miring. Tapi kali ini, mata Barnaby terpaku pada satu entri: **Pipa Rokok**.
+
+Jantungnya berdebar lebih kencang daripada saat ia menemukan diskon 70% untuk pembersih pipa antik. Dengan tangan gemetar, ia membaca entri tersebut. Dan kekecewaan melandanya seperti gelombang teh dingin yang tumpah di pangkuan. Entri itu... biasa saja. Faktual, kering, dan sama sekali tidak menangkap jiwa pipa rokok. Deskripsinya tentang sejarah pipa melompat dari artefak prasejarah ke Sherlock Holmes tanpa menyebutkan kontribusi penting suku Kogi di Kolombia atau skandal Pipa Palsu Besar tahun 1888 yang mengguncang masyarakat London. Tidak ada mention tentang tekstur kayu briar, aroma khas tembakau latakia, atau debat filosofis sengit mengenai bentuk mangkuk yang ideal (apakah 'Billiard' lebih unggul dari 'Dublin'? Pertanyaan fundamental!).
+
+"Ini penghinaan!" gumam Barnaby pada penjepit kertas merah jambu terdekat. Penjepit kertas itu, tentu saja, tidak menjawab, meskipun Barnaby bersumpah ia melihatnya sedikit bergetar setuju. "Sebuah artefak budaya yang begitu kaya, direduksi menjadi... menjadi paragraf deskriptif tentang kayu dan asap! Mereka bahkan tidak menyebutkan penggunaan pipa sebagai alat diplomasi rahasia selama Perang Dingin Kecap Manis!" (Perang Dingin Kecap Manis adalah konflik sejarah yang hanya ada dalam catatan pribadi Barnaby, melibatkan persaingan sengit antara dua produsen kecap di Jawa Tengah pada tahun 1972).
+
+Narator ini—saya—harus mengakui, mungkin ada sedikit bias di sini. Apakah entri ensiklopedia itu benar-benar seburuk itu? Mungkin tidak. Mungkin itu hanya entri ensiklopedia standar yang melakukan tugasnya: memberikan informasi ringkas. Tapi bagi Barnaby, ini adalah serangan pribadi. Ensiklopedia Britannica, pilar pengetahuan dunia, telah gagal total dalam memahami subjek yang paling ia cintai. Ini tidak bisa dibiarkan. Api semangat (atau mungkin gangguan pencernaan akibat makan siang sandwich acar bit) menyala di dadanya.
+
+## Rencana Tengah Malam dan Keju Edam Sebagai Alat Cetak
+
+Malam itu, Barnaby tidak bisa tidur. Bayangan entri ensiklopedia yang hambar menari-nari di kepalanya bersama gambar pipa meerschaum berukir rumit. Lalu, sebuah ide, sehebat dan segila penemuan roda (atau mungkin lebih dekat ke penemuan kaus kaki berpemanas bertenaga kentang), muncul di benaknya. Ia akan memperbaikinya. Ia akan memberikan dunia entri pipa rokok yang layak.
+
+Rencananya sederhana dalam konsep, namun sangat rumit dalam pelaksanaan (dan legalitas). Ia akan menyelinap kembali ke percetakan. Ia akan menemukan pelat cetak asli untuk entri 'Pipa Rokok'. Dan ia akan menggantinya dengan versi yang telah ia tulis sendiri – sebuah mahakarya pipalogis setebal dua puluh halaman (dipadatkan dengan susah payah menjadi satu halaman ensiklopedia menggunakan jenis huruf mikroskopis dan diagram alir yang membingungkan).
+
+Namun, ada masalah: bagaimana cara membuat pelat cetak baru? Teknologi percetakan modern melibatkan laser, komputer, dan orang-orang yang tahu apa yang mereka lakukan. Barnaby hanya memiliki tekad, obsesi, dan koleksi barang-barang aneh di lacinya. Setelah mempertimbangkan berbagai opsi (termasuk mengukir pada kentang besar atau menggunakan spageti kering yang direkatkan dengan hati-hati), ia menetapkan pilihan pada... sebongkah keju Edam tua yang sudah mengeras di bagian belakang lemari es kantor.
+
+"Keju Edam memiliki kepadatan yang tepat," gumamnya pada dirinya sendiri, sambil mulai mengukir huruf-huruf terbalik pada permukaan merah lilin keju itu menggunakan pembuka surat warisan bibinya. "Dan aroma khasnya akan memberikan sentuhan... je ne sais quoi... pada proses pencetakan."
+
+Saya, sebagai narator yang berusaha tetap objektif meskipun semakin sulit, merasa perlu menunjukkan bahwa logika Barnaby di sini agak... cheesy. Namun, dalam dunianya, ini tampak sebagai solusi yang brilian. Ia menghabiskan sisa malam itu dengan susah payah mengukir esainya yang penuh semangat tentang sejarah rahasia pipa, konspirasi tembakau global, dan hubungan mendalam antara bentuk pipa dan kepribadian pemiliknya, ke permukaan keju Edam yang keras. Sesekali ia berhenti untuk mengagumi karyanya, mengabaikan fakta bahwa beberapa huruf 's' terlihat mencurigakan seperti angka '5' dan bahwa keseluruhan teks sedikit miring ke kiri.
+
+## Infiltrasi, Penjaga Tertidur, dan Bisikan Mesin
+
+Menjelang tengah malam, berbekal "pelat cetak" keju Edam yang dibungkus hati-hati dengan kertas timah (untuk menjaga "kesegaran tipografi"), senter kecil yang baterainya hampir habis, dan sebotol minuman bersoda rasa anggur untuk keberanian, Barnaby mendekati gedung percetakan. Udara malam terasa dingin dan penuh dengan aroma samar tinta dan kertas – parfum yang bagi Barnaby lebih memabukkan daripada Chanel No. 5 (yang menurutnya berbau seperti "kaus kaki basah yang ditinggalkan di bawah sofa").
+
+Menyelinap masuk ternyata lebih mudah dari yang diperkirakan. Pintu samping, yang seharusnya terkunci rapat dengan sistem keamanan canggih yang melibatkan pemindai retina dan kata sandi yang hanya diketahui oleh tiga orang (dan seekor kucing kantor bernama Winston), ternyata sedikit terbuka. Mungkin karena petugas kebersihan lupa, atau mungkin karena sistem keamanannya dirancang oleh komite yang sama yang menyetujui entri pipa rokok yang membosankan itu.
+
+Di dalam, keheningan terasa berat, hanya dipecah oleh dengungan rendah mesin-mesin yang tertidur dan suara dengkuran halus dari pos penjaga. Barnaby mengintip ke dalam pos. Di sana, duduk Pak Guntur, penjaga malam veteran yang terkenal bisa tidur dalam posisi apa pun, termasuk berdiri sambil bersandar pada sapu. Malam ini, Pak Guntur tertidur pulas di kursinya, sebuah novel roman picisan terbuka di pangkuannya, dan ekspresi wajahnya menunjukkan bahwa ia sedang bermimpi dikejar oleh sekawanan flamingo yang mengenakan topi bowler. Barnaby melewati pos penjaga dengan berjinjit, menahan napas.
+
+Ruang percetakan utama tampak seperti katedral industri yang ditinggalkan. Mesin Cetak Kolosal Mark IV "Penghancur Kata" menjulang di tengah ruangan, bayangannya menari-nari di dinding diterangi cahaya bulan redup yang menyelinap melalui jendela tinggi. Mesin itu tampak hidup dalam keheningan, mendengung pelan seolah sedang bergumam tentang jutaan kata yang telah dicetaknya selama bertahun-tahun. Barnaby mendekat dengan hormat, menepuk sisi logamnya yang dingin.
+
+"Halo, teman lama," bisiknya. "Malam ini, kita akan membuat sejarah... atau setidaknya, memperbaiki kesalahan sejarah."
+
+Tentu saja, mesin itu tidak menjawab. Tapi Barnaby, dalam keadaan pikiran yang agak terlalu bersemangat dan mungkin sedikit terpengaruh oleh minuman bersoda anggur, merasa ada semacam pemahaman yang terjalin antara dirinya dan raksasa logam itu. Mungkin ia membayangkan dengungan mesin itu sebagai bisikan persetujuan. Atau mungkin itu hanya suara AC. Sulit dikatakan. Saya sendiri tidak berada di sana, tentu saja, saya hanya mencoba merangkai cerita ini dari serpihan-serpihan informasi yang agak tidak koheren dan catatan samar yang ditemukan terselip di antara halaman-halaman buku resep masakan vegetarian yang aneh.
+
+## Operasi Edam dan Pengkhianatan Baut
+
+Menemukan kompartemen yang berisi pelat cetak untuk huruf 'P' membutuhkan waktu. Mesin Mark IV adalah labirin panel, tuas, dan tombol dengan label kriptik seperti "Aktuator Flange Sub-Eter" atau "Jangan Sentuh Kecuali Hari Selasa Bergantian". Setelah beberapa kali salah belok dan hampir memicu alarm penyiram otomatis (yang menurut rumor diisi dengan air soda rasa jeruk nipis), Barnaby akhirnya menemukan laci yang tepat.
+
+Dengan hati-hati, ia mengeluarkan pelat logam berat bertuliskan entri 'Pipa Rokok' yang membosankan itu. Rasanya dingin dan impersonal di tangannya. Dengan sedikit upacara, ia meletakkannya di lantai dan mengeluarkan mahakaryanya: pelat keju Edam.
+
+Memasang pelat keju itu ternyata lebih sulit dari yang dibayangkan. Slotnya dirancang untuk logam presisi, bukan produk susu yang diukir dengan pembuka surat. Barnaby harus sedikit memaksanya, mengabaikan serpihan kecil keju merah yang rontok ke dalam mekanisme mesin. "Sedikit pelumas alami," gumamnya meyakinkan diri sendiri. Akhirnya, dengan bunyi 'klik' yang agak lembek, pelat keju itu terpasang. Barnaby mundur selangkah, mengagumi karyanya. Entri ensiklopedia yang akan merevolusi pemahaman dunia tentang pipa rokok kini siap dicetak.
+
+Saat itulah bencana terjadi.
+
+Merasa puas dan mungkin sedikit pusing karena uap keju, Barnaby bersandar sejenak pada sisi mesin untuk mengagumi pemandangan. Sialnya, ia bersandar tepat di dekat panel tempat Baut Nomor Tujuh berada. Tekanannya, meskipun kecil, cukup untuk membuat baut yang mungkin tidak pernah dikencangkan dengan benar sejak pemasangan mesin pada tahun 1983 itu, terlepas dari ulirnya. Dengan bunyi 'plink' kecil yang memilukan, Baut Nomor Tujuh yang keramat itu jatuh.
+
+Barnaby membeku. Waktu seolah melambat. Ia melihat baut itu memantul sekali di lantai beton, lalu dengan kelincahan yang mengerikan, menggelinding dan lenyap ke dalam salah satu celah terbuka di bagian bawah mesin cetak – celah yang menuju ke jantung mekanismenya yang rumit.
+
+"Tidak!" pekik Barnaby tertahan. "Baut Nomor Tujuh! Jimat keberuntunganku!"
+
+Kepala Barnaby terasa ringan. Ini bencana. Baut itu bukan sembarang baut. Itu adalah Baut Nomor Tujuh. Penjaga harmoni tinta, penjamin kualitas cetak, jangkar spiritualnya di tengah lautan birokrasi percetakan! Bagaimana mesin bisa berfungsi tanpanya? Bagaimana ia bisa berfungsi tanpanya?
+
+Saya harus menyela di sini. Apakah baut itu benar-benar sepenting itu? Kemungkinan besar tidak. Mungkin itu hanya baut biasa yang kebetulan diberi nomor tujuh. Mungkin fungsinya hanya untuk menahan panel agar tidak bergetar terlalu keras. Tapi bagi Barnaby, pada saat itu, kehilangan baut itu terasa seperti kehilangan kunci alam semesta. Kepanikan murni dan irasional melandanya. Lupakan entri pipa rokok, lupakan risiko ketahuan, ia harus mendapatkan kembali baut itu.
+
+## Penyelamatan Dramatis (dan Sedikit Lengket)
+
+Apa yang terjadi selanjutnya adalah serangkaian manuver panik yang lebih mirip tarian modern interpretatif daripada upaya penyelamatan mekanis. Berbekal senter yang semakin redup dan penggaris plastik pinjaman dari meja rekan kerja, Barnaby mulai mengorek-ngorek celah tempat baut itu menghilang.
+
+"Ayo, Baut Sayang," bisiknya putus asa pada celah gelap itu. "Keluarlah. Aku punya... punya permen karet rasa mint untukmu?"
+
+Mesin, tentu saja, tetap diam, kecuali dengungan rendahnya yang sekarang terdengar seperti tawa mengejek di telinga Barnaby. Penggaris plastik itu terlalu tebal. Ia mencoba menggunakan penjepit kertas yang diluruskan, tetapi hanya berhasil menggores permukaan logam di dalam. Ia bahkan mencoba menggunakan sepotong keju Edam yang tersisa sebagai semacam "umpan baut", berharap daya tarik feromonal keju akan memikat baut itu keluar. Tidak berhasil.
+
+Dalam keputusasaannya, Barnaby melakukan sesuatu yang sangat tidak disarankan oleh manual pemeliharaan mesin mana pun di dunia: ia mencoba meraih ke dalam celah dengan tangannya. Lengannya terlalu besar. Ia mencoba lagi, kali ini hanya dengan jari-jarinya. Ia bisa merasakan sesuatu yang dingin dan keras di ujung jarinya – mungkin bautnya! – tetapi saat ia mencoba menggenggamnya, jarinya tergelincir pada sesuatu yang lengket. Serpihan keju Edam dari pemasangan pelat tadi.
+
+Dengan frustrasi, ia menarik tangannya kembali. Ia menatap mesin itu, lalu pada pelat keju yang terpasang dengan bangga di tempatnya. Sebuah ironi pahit. Dalam usahanya untuk memperbaiki satu kesalahan (entri ensiklopedia yang membosankan), ia telah menciptakan potensi bencana yang jauh lebih besar (mesin cetak yang rusak karena sabotase baut dan keju).
+
+Waktu terus berjalan. Cahaya fajar mulai menyingsing di ufuk timur. Barnaby tahu ia harus segera pergi. Dengan berat hati, ia meninggalkan Baut Nomor Tujuh di perut mesin. Ia merapikan tempat kejadian sebaik mungkin, mengelap remah-remah keju yang terlihat, dan menyelinap keluar dari percetakan secepat ia masuk, meninggalkan Mesin Cetak Kolosal Mark IV sendirian dengan rahasia kecilnya yang berminyak dan berbaut longgar. Saat ia berjalan pulang di jalanan yang sepi, ia tidak bisa menghilangkan perasaan bahwa sesuatu yang sangat, sangat aneh akan segera terjadi. Dan ia tidak salah.
+
+## Pagi Hari Para Paus Pipa dan Psikologi Briarwood
+
+Pagi harinya, percetakan berjalan seperti biasa. Atau setidaknya, tampak seperti biasa. Mesin Cetak Kolosal Mark IV "Penghancur Kata" dinyalakan tepat pukul delapan pagi dengan dentuman dan desisan yang biasa. Gulungan kertas raksasa mulai bergerak, tinta mulai mengalir, dan proses pencetakan edisi revisi Ensiklopedia Britannica Raya & Sekitarnya yang sangat dinanti-nantikan pun dimulai.
+
+Barnaby duduk di mejanya, berpura-pura sibuk mengamati tingkat kekeringan tinta pada sampel acak, tetapi pikirannya terus kembali ke Baut Nomor Tujuh dan pelat keju Edam. Apakah ada yang memperhatikan? Apakah mesinnya akan meledak? Apakah dunia akan tercerahkan oleh esai pipa rokoknya?
+
+Hasilnya ternyata jauh lebih aneh dari yang bisa ia bayangkan.
+
+Laporan pertama datang dari bagian pemeriksaan kualitas akhir sekitar pukul sepuluh pagi. Seorang pemeriksa kualitas bernama Agnes Periwinkle (tidak ada hubungan keluarga dengan Barnaby, meskipun kesamaan nama belakang yang ganjil ini sering menjadi bahan gosip kantor) berlari ke kantor manajer produksi, wajahnya pucat pasi, sambil memegang lembaran cetak segar.
+
+"Pak Harjono," katanya tergagap, "Ada... ada yang aneh dengan entri 'Paus'."
+
+Pak Harjono, seorang pria yang ketenangannya legendaris (ia pernah tidak berkedip saat mesin penjual kopi di lobi tiba-tiba mulai mengeluarkan ikan mas hidup), mengambil lembaran itu dan membacanya. Alisnya terangkat sedikit – reaksi yang setara dengan jeritan histeris bagi orang normal.
+
+Entri 'Paus' dimulai seperti biasa: "Paus (mamalia laut dari ordo Cetacea)..." tapi kemudian, di tengah kalimat tentang pola migrasi paus bungkuk, teks itu tiba-tiba berubah: "...yang seringkali merenungkan kedalaman filosofis sambil mengisap pipa calabash kesayangannya. Panjang rata-rata paus dewasa adalah sekitar 15 meter, setara dengan sekitar 93 pipa jenis 'Billiard' yang dijejerkan ujung ke ujung. Pola makan mereka terutama terdiri dari krill dan plankton, meskipun beberapa ahli pipalogis berteori bahwa mereka mungkin juga menikmati sedikit cavendish aromatik sesekali."
+
+Pak Harjono membaca ulang kalimat itu. Lalu ia memeriksa entri lain yang dimulai dengan 'P'. 'Psikologi': "...studi tentang pikiran dan perilaku, seringkali dipengaruhi oleh pilihan jenis kayu pipa seseorang. Freud sendiri, misalnya, dikenal lebih menyukai pipa briar dengan mangkuk besar, yang menurut beberapa analis pipalogis mencerminkan..." 'Prancis': "...sebuah negara di Eropa Barat yang terkenal dengan Menara Eiffel, anggurnya, dan kontribusinya yang kurang dihargai terhadap pengembangan desain stem pipa pada awal abad ke-19..."
+
+Semua entri yang dimulai dengan huruf 'P', dan beberapa entri 'Q' dan 'R' yang malang, entah bagaimana telah terkontaminasi dengan potongan-potongan kalimat absurd tentang pipa rokok. Bukan esai lengkap Barnaby, tetapi frasa-frasa acak, seolah-olah mesin itu sendiri telah terobsesi dengan pipa dan memutuskan untuk menyisipkan komentarnya di mana-mana.
+
+Kekacauan pun terjadi. Produksi dihentikan. Teknisi dipanggil. Rapat darurat diadakan. Teori-teori bermunculan: sabotase industri, virus komputer canggih, gangguan kosmik, atau mungkin hanya tinta yang buruk. Tak seorang pun mencurigai Barnaby Flutterwinkle atau sebongkah keju Edam tua. Dan tak seorang pun memeriksa Baut Nomor Tujuh yang hilang. Baut itu, yang terjepit di antara dua roda gigi penting jauh di dalam mesin, rupanya menyebabkan getaran mikro yang aneh setiap kali pelat cetak untuk huruf-huruf tertentu berputar, entah bagaimana menyebabkan kebocoran data acak dari... yah, tidak ada yang tahu pasti dari mana. Mungkin dari pelat keju Edam yang mulai sedikit meleleh di bawah panas mesin? Mungkin mesin itu secara telepatis menangkap obsesi Barnaby? Logika konvensional menyerah.
+
+Saya, sebagai narator, tentu saja memiliki teori saya sendiri. Mungkin baut itu, yang selama ini dianggap jimat oleh Barnaby, sebenarnya adalah semacam resonator psikis yang menyerap pikiran obsesif di sekitarnya dan memproyeksikannya ke dalam teks yang dicetak ketika posisinya berubah. Kedengarannya gila? Tentu saja. Tapi dalam cerita ini, apa yang tidak?
+
+## Warisan yang Tak Terduga dan Keheningan Sebuah Baut
+
+Nasib Barnaby Flutterwinkle setelah "Insiden Pipa Ensiklopedis", seperti banyak hal dalam cerita ini, agak kabur. Beberapa mengatakan ia dipecat secara diam-diam, diberi pesangon besar dan perjanjian kerahasiaan yang melibatkan ancaman halus tentang marmut bernyanyi. Yang lain bersikeras bahwa ia justru dipromosikan menjadi "Konsultan Kreatif Senior Bidang Konten Tak Terduga", dengan tugas baru untuk sesekali melonggarkan baut secara acak di sekitar kantor untuk "memicu inovasi". Ada juga rumor bahwa ia menghilang begitu saja suatu malam, meninggalkan koleksi pipanya dan catatan samar yang hanya bertuliskan: "Pergi mencari Baut Nomor Delapan."
+
+Yang pasti, Ensiklopedia Britannica edisi revisi itu tidak pernah dirilis ke publik dalam bentuk tercemar pipa. Edisi tersebut ditarik kembali dengan biaya besar, dan versi baru yang "dibersihkan" akhirnya diterbitkan setahun kemudian, dengan entri pipa rokok yang sama membosankannya seperti sebelumnya. Namun, beberapa salinan "Edisi Pipa" yang cacat berhasil lolos dan menjadi barang koleksi yang sangat dicari di kalangan bibliofil eksentrik dan pipalogis garis keras.
+
+Esai keju Edam asli Barnaby tidak pernah benar-benar dibaca oleh siapa pun selain dirinya sendiri (dan mungkin beberapa tikus kantor yang sangat terpelajar). Namun, dampaknya, melalui Baut Nomor Tujuh yang berkhianat, jauh lebih besar dan jauh lebih absurd daripada yang pernah ia bayangkan. Baut sederhana itu, jimat keberuntungan yang disalahpahami, memang terbukti krusial, tetapi bukan sebagai pelindung harmoni, melainkan sebagai agen kekacauan tipografis yang tak disengaja. Ia menjadi legenda urban di percetakan, sebuah pengingat bahwa dalam sistem yang rumit, sekrup terkecil pun bisa menyebabkan gangguan terbesar, terutama jika ada keju yang terlibat.
+
+Dan begitulah ceritanya berakhir, atau setidaknya, versi yang bisa saya rangkai. Apakah semuanya benar-benar terjadi seperti ini? Apakah Barnaby benar-benar menggunakan keju? Apakah Baut Nomor Tujuh benar-benar memiliki kekuatan aneh? Siapa yang tahu pasti? Mungkin saya hanya mengarang sebagian besar detailnya berdasarkan noda tinta berbentuk pipa yang saya temukan di manual mesin fotokopi tua. Terkadang, kebenaran lebih aneh dari fiksi, dan terkadang, fiksi adalah satu-satunya cara untuk memahami keanehan kebenaran. Yang jelas, lain kali Anda membaca ensiklopedia, perhatikan baik-baik. Anda tidak pernah tahu jika ada sedikit aroma tembakau atau keju yang tertinggal di antara baris-barisnya.
+
+---
+
+**Illustration:** "An absurdly large, industrial printing press machine (Mark IV 'Word Crusher') in a dimly lit factory at night. Partially visible inside the machine's complex gears is a misplaced steel bolt (Bolt Number Seven) resting precariously next to a crudely carved block of red Edam cheese functioning as a printing plate. Crumbs of cheese litter the surrounding mechanism. In the foreground, a nervous, eccentric man (Barnaby Flutterwinkle) wearing slightly askew glasses is peering anxiously into the machine's opening with a failing flashlight, his expression a mixture of panic and misplaced determination. Floating text fragments about 'philosophical whales smoking pipes' and 'psychology of briarwood' subtly emanate from the machine."

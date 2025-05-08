@@ -1,0 +1,109 @@
+# Manifesto Anti-Merayap
+
+## Kelahiran Sebuah Keresahan Berbasis Kitin
+
+Di lanskap politik yang sudah sesak oleh janji-janji daur ulang dan slogan-slogan yang dipoles hingga kehilangan makna, muncul sebuah entitas baru yang berderak dan berdesis: Front Persatuan Anti-Gangguan Fauna Minor, atau yang lebih dikenal (oleh segelintir orang yang benar-benar memperhatikan) sebagai FPA-GFM. Kelahirannya tidak ditandai oleh konferensi pers megah di hotel bintang lima, melainkan oleh pertemuan darurat di ruang belakang sebuah toko kelontong yang berbau kapur barus dan keputusasaan laten, dipicu oleh insiden yang melibatkan Bambang "Bomber" Sudiro, seekor tikus got yang ambisius secara teritorial, dan setumpuk formulir pajak SPT Tahunan yang hampir jatuh tempo.
+
+Bambang, seorang pria yang ketelitiannya dalam pembukuan hanya dilampaui oleh ketidaksukaannya yang mendalam pada segala sesuatu yang memiliki lebih dari empat kaki atau kurang dari dua tapi bergerak terlalu cepat, sedang berada di puncak stres fiskal ketika seekor Rattus norvegicus dengan kumis congkak memutuskan untuk menggunakan tumpukan formulir PPh Pasal 21 sebagai alas lompatan menuju rak biskuit favorit Bambang. Hasilnya adalah kekacauan yang melibatkan tinta tumpah, kertas sobek, teriakan yang melengking (dari Bambang, bukan tikus), dan sebuah epifani. Di tengah reruntuhan birokrasi pribadinya, Bambang bersumpah: ini tidak akan terjadi lagi. Tidak padanya, tidak pada siapa pun. Masalah hama bukanlah sekadar gangguan domestik; itu adalah krisis peradaban yang terabaikan.
+
+Maka, lahirlah FPA-GFM. Bambang, dengan semangat seorang martir yang baru menemukan tujuan hidup (dan sedikit trauma pasca-tikus), menunjuk dirinya sendiri sebagai Ketua Umum. Ia segera merekrut dua pilar lain untuk partainya. Pertama, Letnan Jenderal Purnawirawan Kutilang Merdu, seorang pria yang pensiun dari dinas militer namun tidak dari disiplin baja dan kecintaan pada formasi baris-berbaris. Jenderal Kutilang melihat ancaman hama sebagai bentuk invasi skala mikro yang membutuhkan strategi pertahanan total. Obsesinya pada keteraturan begitu ekstrem sehingga ia pernah mencoba mengatur semut-semut di dapurnya ke dalam formasi batalion infanteri (hasilnya beragam, tapi usahanya patut diacungi jempol, atau mungkin keprihatinan). Ia didapuk sebagai Kepala Departemen Strategi dan Taktik Pembasmian.
+
+Pilar ketiga adalah Siska Susanti, mantan pembawa acara program memasak pagi hari berjudul "Dapur Ceria Bersama Siska" yang kariernya meredup setelah insiden tidak sengaja menggunakan bubuk cabai kualitas super pedas sebagai pengganti paprika dalam siaran langsung. Siska memiliki bakat alami untuk berkomunikasi dengan massa (setidaknya, massa yang tertarik pada resep rendang instan) dan kemampuan adaptasi yang luar biasa. Ia kini menyalurkan keahlian kulinernya untuk meracik umpan hama yang "mematikan namun menggugah selera" (menurut brosur partai) dan menjabat sebagai Juru Bicara sekaligus Kepala Divisi Riset dan Pengembangan Umpan Inovatif.
+
+Markas besar FPA-GFM didirikan di sebuah bangunan yang dulunya adalah pabrik biskuit rasa durian yang bangkrut – sebuah pilihan yang, menurut beberapa pengamat sinis, cukup ironis mengingat target utama partai. Udara di dalamnya masih samar-samar beraroma fermentasi buah tropis yang berpadu aneh dengan bau disinfektan murah dan ambisi politik yang membara. Dindingnya dihiasi poster-poster kampanye yang menampilkan gambar-gambar hama dalam pose-pose mengancam, disandingkan dengan wajah-wajah serius para pendiri partai. Salah satu poster yang paling mencolok menampilkan gambar tikus got seukuran anak kucing dengan latar belakang gedung parlemen, disertai slogan: "Mereka Menggerogoti Fondasi Bangsa! Pilih FPA-GFM!"
+
+Narator cerita ini, yang kebetulan adalah saya sendiri, seorang anggota partai tingkat kecamatan yang tugas utamanya adalah memastikan mesin fotokopi formulir Pelaporan Insiden Gangguan Fauna Minor Skala 1-5 (Formulir PIGFM-S1/5, revisi 7b) tidak kehabisan tinta, seringkali bertanya-tanya apakah aroma durian basi ini adalah metafora untuk sesuatu. Tapi kemudian biasanya Jenderal Kutilang akan lewat dan mengomentari postur duduk saya yang kurang tegap, dan pikiran filosofis itu menguap begitu saja.
+
+## Kampanye Perang Total dan Birokrasi Anti-Kecoa
+
+Fokus utama kampanye FPA-GFM, setidaknya di permukaan, adalah apa yang mereka sebut sebagai "Perang Total Melawan Tikus Got Perkotaan". Bambang Bomber, dengan data statistik yang ia kumpulkan dari sumber-sumber yang agak meragukan (termasuk testimonial dari tetangganya yang paranoid), menyatakan bahwa populasi tikus di ibu kota sudah melebihi populasi manusia dengan rasio 3:1 dan bertanggung jawab atas 87% masalah perkotaan, mulai dari kabel fiber optik putus hingga tren mode celana robek-robek.
+
+Jenderal Kutilang Merdu merancang strategi pembasmian berlapis yang diberi nama sandi "Operasi Kanal Bersih". Ini melibatkan patroli sukarelawan bersenjatakan sapu lidi yang dimodifikasi, penyebaran umpan beracun rasa keju edam (resep rahasia Siska Susanti), dan pemasangan perangkat ultrasonik frekuensi tinggi yang diklaim dapat membuat tikus merasa "sangat tidak nyaman secara eksistensial" (meskipun kata 'eksistensial' sebenarnya dilarang dalam jargon partai, Jenderal kadang lupa).
+
+Siska Susanti, sementara itu, sibuk tampil di berbagai acara bincang-bincang lokal (biasanya di slot waktu yang bersaing dengan acara penjualan panci anti lengket) untuk mempromosikan partai. Dengan senyum ceria khasnya, ia menjelaskan bahaya laten Rattus norvegicus sambil sesekali menyelipkan tips membuat perangkap tikus dari botol plastik bekas dan selai kacang. "Ingat, Ibu-ibu, Bapak-bapak," katanya di satu kesempatan, "kebersihan sebagian dari iman, dan rumah bebas tikus adalah kunci keharmonisan rumah tangga dan, berani saya katakan, stabilitas nasional!"
+
+Namun, di balik retorika perang melawan tikus, birokrasi internal FPA-GFM berkembang biak lebih cepat daripada kecoa di dapur restoran jorok. Bambang, dalam upayanya menerapkan ketertiban ala akuntan pada kekacauan perang hama, menciptakan sistem formulir yang begitu rumit sehingga melaporkan seekor lalat buah yang tersesat di ruang tamu membutuhkan pengisian tiga dokumen berbeda (Formulir PIGFM-S1/5, Lampiran Identifikasi Spesies Terbang Kecil – LISKT-rev2, dan Surat Pernyataan Tidak Ada Keterlibatan Nyamuk – SP TAKEN-Alpha). Ada juga Prosedur Tetap Pembasmian Kecoak Terbang Malam Hari (Protap PKTMH-007) yang melibatkan penggunaan senter dengan watt spesifik, semprotan aerosol dengan sudut kemiringan 45 derajat, dan formulir laporan pasca-insiden yang harus menyertakan sketsa lokasi terakhir kecoak terlihat.
+
+Saya pribadi pernah menghabiskan tiga hari hanya untuk memproses laporan dari seorang warga yang mengeluhkan adanya "suara garukan misterius" di balik dinding kamarnya. Setelah melalui Formulir Investigasi Awal Suara Mencurigakan (FIASM-Beta), Formulir Analisis Potensi Fauna Nokturnal (FAPFN-Gamma), dan Formulir Estimasi Ukuran Berdasarkan Intensitas Garukan (FEUBIG-Delta), kesimpulannya adalah: "Kemungkinan tikus, atau pipa air tua, atau tetangga sebelah sedang merenovasi. Disarankan observasi lebih lanjut dan pengisian Formulir Lanjutan." Warga tersebut tidak pernah melapor lagi. Mungkin ia pindah rumah, atau mungkin ia memutuskan hidup berdamai dengan suara garukan itu lebih mudah daripada berurusan dengan birokrasi FPA-GFM.
+
+Jenderal Kutilang, meskipun frustrasi dengan tumpukan kertas, melihatnya sebagai latihan disiplin. Ia sering mengadakan inspeksi mendadak di markas, memeriksa kerapian tumpukan formulir dan menegur siapa saja yang melipat kertas tidak simetris. "Disiplin di garis depan dimulai dari disiplin di meja kerja!" gemuruhnya suatu pagi, sambil menunjuk setumpuk Formulir LISKT-rev2 yang sedikit miring dengan penggaris logam yang selalu dibawanya. Tidak ada yang tahu pasti mengapa ia selalu membawa penggaris itu, tapi rumor yang beredar menyebutkan ia menggunakannya untuk mengukur jarak optimal antara staples pada dokumen rangkap tiga.
+
+## Sponsor Misterius dan Aroma Konspirasi (Selain Durian)
+
+Setiap partai politik membutuhkan dana, dan FPA-GFM, meskipun beroperasi dari pabrik biskuit tua, tidak terkecuali. Sumber pendanaan utama mereka agak misterius. Secara resmi, dana berasal dari donasi anggota dan simpatisan, serta penjualan merchandise partai (kaos bergambar nyamuk dicoret, mug dengan logo kecoa terinjak, dan – yang paling populer – gantungan kunci berbentuk perangkap tikus mini).
+
+Namun, ada desas-desus tentang sponsor besar di balik layar. Sponsor ini konon adalah "Basmi Cepat Jaya Abadi" (BCJA), sebuah perusahaan pestisida multinasional dengan reputasi yang agak… licin. Produk-produk BCJA dikenal sangat efektif membunuh hama A, namun memiliki efek samping aneh menarik hama B dalam jumlah yang lebih besar. Beberapa anggota partai yang lebih kritis (biasanya berbisik di dekat dispenser air galon) curiga bahwa BCJA sengaja mendanai FPA-GFM untuk menciptakan pasar bagi produk-produk baru mereka yang dirancang untuk mengatasi hama B, C, dan D yang muncul akibat penggunaan produk awal mereka.
+
+Bambang Bomber menepis rumor ini sebagai "fitnah keji dari lobi pro-hama". Namun, saya pernah secara tidak sengaja melihat tumpukan kardus berlogo BCJA di gudang belakang markas, berisi sesuatu yang tampak seperti prototipe "Penyemprot Aroma Keju Swiss Konsentrat Tinggi" – produk yang anehnya cocok dengan salah satu proposal strategi "Operasi Kanal Bersih" Jenderal Kutilang. Ketika saya bertanya pada Siska Susanti tentang hal itu, ia hanya tersenyum lebar dan menawarkan saya resep baru untuk biskuit umpan semut rasa vanila. "Rahasia dapur perusahaan, Dik," katanya riang, "Sama seperti resep rahasia rendang instan saya dulu!"
+
+Ketegangan internal juga mulai muncul. Faksi "Pembasmi Total" yang dipimpin Jenderal Kutilang sering berselisih dengan faksi "Pengendalian Humanis" yang lebih kecil, yang mengadvokasi metode relokasi hama atau penggunaan predator alami. Ada juga kelompok sempalan ultra-radikal yang dipimpin oleh seorang anggota bernama Guntur Halilintar (nama asli: Agus Santoso, tapi ia merasa Guntur Halilintar lebih menjual untuk politisi anti-hama) yang percaya bahwa satu-satunya solusi adalah rekayasa genetika untuk menciptakan "hama super" yang akan memangsa semua hama lainnya (rencana ini ditolak mentah-mentah oleh Bambang karena "potensi efek samping yang tidak tercakup dalam formulir manajemen risiko kami").
+
+Di tengah hiruk-pikuk kampanye anti-tikus dan birokrasi internal, tidak ada yang menyadari bahwa ancaman sebenarnya sedang merayap, bukan dari gorong-gorong kota, melainkan dari tempat yang jauh lebih terhormat dan tak terduga.
+
+## Invasi Senyap di Arsip Nasional
+
+Krisis yang akhirnya menguji FPA-GFM hingga ke fondasinya tidak datang dalam bentuk gerombolan tikus raksasa atau awan nyamuk mutan. Krisis itu datang dalam bentuk… rayap. Tapi bukan sembarang rayap. Ini adalah Coptotermes gestroi subspesies bibliophagus, atau yang kemudian dikenal dalam catatan kaki rahasia partai sebagai Rayap Arsip Super Cerdas.
+
+Semuanya dimulai ketika seorang arsiparis paruh baya yang sangat teliti di Arsip Nasional Republik Entah Berantah (nama negara ini sengaja dibuat ambigu untuk melindungi pihak-pihak yang tidak bersalah, atau mungkin karena narator lupa bertanya) melaporkan keanehan. Dokumen-dokumen bersejarah – piagam pendirian kota, naskah undang-undang dasar pertama, bahkan koleksi resep kue warisan ibu negara ketiga – mulai menunjukkan tanda-tanda kerusakan yang tidak biasa. Bukan sekadar lubang-lubang acak khas rayap biasa, melainkan pola-pola geometris yang rumit, hampir seperti ukiran miniatur.
+
+Laporan awal ini, tentu saja, tersesat dalam labirin birokrasi pemerintah selama beberapa minggu, sebelum akhirnya, entah bagaimana, mendarat di meja Bambang Bomber (mungkin karena formulir laporan tersebut secara tidak sengaja menggunakan kata kunci "gangguan fauna minor"). Awalnya, Bambang menganggapnya sebagai masalah sepele. "Rayap? Itu urusan Departemen Pekerjaan Umum, bukan ranah FPA-GFM," katanya, sambil sibuk memvalidasi data populasi kecoa di pasar induk.
+
+Namun, laporan susulan semakin aneh. Para arsiparis mulai menemukan struktur-struktur miniatur yang dibangun dari serpihan kertas dokumen di sudut-sudut ruang penyimpanan yang gelap. Struktur-struktur itu menyerupai replika bangunan-bangunan terkenal, tetapi dengan detail arsitektur yang mustahil dan lorong-lorong internal yang membingungkan. Salah satu struktur bahkan tampak seperti versi skala 1:10.000 dari markas besar FPA-GFM sendiri, lengkap dengan miniatur dispenser air galon yang terbuat dari potongan sampul buku filsafat.
+
+"Ini bukan sekadar infestasi," kata seorang arsiparis yang panik dalam laporannya, "Ini… ini kolonisasi cerdas!"
+
+Berita ini akhirnya sampai ke telinga Jenderal Kutilang Merdu. Matanya berbinar dengan semangat pertempuran yang telah lama terpendam. "Rayap cerdas? Membangun struktur? Ini bukan hama biasa, ini musuh terorganisir! Mereka menginfiltrasi pusat data sejarah kita! Ini ancaman terhadap kedaulatan informasi nasional!" serunya dalam rapat darurat FPA-GFM.
+
+Perang Total Melawan Tikus Got Perkotaan seketika dilupakan. Fokus partai bergeser 180 derajat. Ini adalah momen pembuktian FPA-GFM. Jika mereka bisa mengatasi invasi rayap super cerdas ini, popularitas mereka akan meroket. Jika gagal, mereka akan menjadi bahan tertawaan nasional (lebih dari biasanya).
+
+Siska Susanti segera ditugaskan untuk mengembangkan umpan baru. "Bagaimana kalau umpan rasa kertas konstitusi dengan sedikit aroma lem kayu pinus?" usulnya antusias. Bambang sibuk merancang Formulir Laporan Kerusakan Dokumen Akibat Aktivitas Rayap Cerdas (FLKDAARK-Sigma) yang terdiri dari 12 halaman.
+
+Sementara itu, Jenderal Kutilang, dengan penggaris logam di tangan, mulai mempelajari pola-pola struktur miniatur yang dibangun rayap. Ada keteraturan yang aneh, presisi matematis yang mengingatkannya pada… sesuatu. Sesuatu yang sangat familiar.
+
+## Formasi Baris-Berbaris Melawan Fauna Filologikal
+
+Tim FPA-GFM, dipimpin oleh Jenderal Kutilang, memasuki ruang penyimpanan utama Arsip Nasional. Suasananya mencekam. Udara berbau debu tua, kertas lapuk, dan feromon rayap yang samar namun terasa inteligen. Di bawah cahaya lampu darurat yang berkedip-kedip, mereka bisa melihatnya: sebuah metropolis miniatur yang dibangun dari sejarah bangsa, terbentang di lantai dan rak-rak arsip. Ada replika Monumen Nasional yang terbuat dari lembaran-lembaran keputusan presiden, tiruan Gedung DPR dari gulungan naskah pidato kuno, bahkan miniatur stadion olahraga dari potongan-potongan koran lama.
+
+"Luar biasa," bisik Siska Susanti, matanya terbelalak. "Ini seperti… kota Lego sejarah!"
+
+"Ini adalah benteng pertahanan musuh!" koreksi Jenderal Kutilang tegas. "Perhatikan formasinya! Rapi, terstruktur, efisien. Mereka bergerak dalam pola yang terkoordinasi!"
+
+Bambang Bomber sedang mencoba mengukur tingkat kelembaban udara dengan higrometer saku sambil bergumam tentang standar operasional prosedur untuk lingkungan arsip.
+
+Tim pembasmi reguler dari Arsip Nasional sudah mencoba berbagai cara – penyemprotan insektisida standar, pengasapan, bahkan memutarkan musik dangdut dengan volume maksimal (dengan teori bahwa rayap cerdas mungkin memiliki selera musik yang buruk) – semuanya gagal. Rayap-rayap itu tampaknya mampu memprediksi serangan dan membangun barikade dari serpihan kertas tepat sebelum insektisida disemprotkan.
+
+Jenderal Kutilang mengamati pergerakan ribuan rayap yang merayap di sepanjang struktur miniatur mereka. Mereka tidak bergerak acak. Ada pola, ritme, hampir seperti… baris-berbaris. Kilatan pemahaman muncul di mata sang Jenderal. Obsesinya selama bertahun-tahun pada formasi militer, pengalamannya mencoba melatih semut di dapurnya, penggaris logam yang selalu di sakunya… semuanya tiba-tiba terasa relevan.
+
+"Saya punya ide," kata Jenderal Kutilang. "Agak tidak konvensional, tapi mungkin berhasil. Siska, apakah kamu punya umpan yang tidak mematikan, tapi sangat menarik bagi mereka? Sesuatu yang bisa kita gunakan untuk… mengarahkan?"
+
+Siska berpikir sejenak. "Ada prototipe umpan 'Aroma Naskah Kuno Langka Edisi Terbatas'. Belum diuji coba untuk mematikan, tapi aromanya sangat kuat dan spesifik. Rayap arsip seharusnya menyukainya."
+
+"Bagus!" seru Jenderal. "Bambang, siapkan tim untuk menyebarkan umpan ini sesuai instruksi saya. Kita tidak akan membunuh mereka. Kita akan… memberi mereka perintah."
+
+Apa yang terjadi selanjutnya adalah salah satu manuver paling aneh dalam sejarah pengendalian hama, atau mungkin dalam sejarah militer non-konvensional. Di bawah arahan Jenderal Kutilang, yang berdiri tegak seperti dirigen orkestra sambil sesekali mengetukkan penggaris logamnya ke lantai untuk memberi tempo, tim FPA-GFM mulai menyebarkan titik-titik kecil umpan Aroma Naskah Kuno Langka di lantai arsip. Bukan secara acak, tapi dalam pola-pola geometris yang presisi: formasi baji, formasi garis, formasi pertahanan melingkar.
+
+Ajaibnya, rayap-rayap itu merespons. Tertarik oleh aroma umpan yang menggiurkan, mereka mulai bergerak mengikuti pola yang telah dibuat. Ribuan rayap berbaris rapi menuju titik-titik umpan, membentuk formasi yang sama persis dengan yang diinstruksikan Jenderal Kutilang melalui penempatan umpan.
+
+"Luar biasa!" pekik Bambang, lupa sejenak pada formulirnya. "Mereka… mereka mengikuti perintah baris-berbaris!"
+
+Selama beberapa jam berikutnya, Jenderal Kutilang memimpin "Operasi Relokasi Taktis Fauna Filologikal" (nama sandi baru yang ia ciptakan saat itu juga). Dengan hati-hati menempatkan umpan, ia berhasil menggiring seluruh koloni rayap super cerdas itu keluar dari ruang penyimpanan utama, melewati koridor-koridor yang ditentukan, dan akhirnya masuk ke dalam sebuah kontainer khusus berlapis baja yang telah disiapkan (awalnya dirancang untuk menampung dokumen super rahasia, tapi Bambang berhasil merekuisinya dengan mengisi Formulir Alih Fungsi Kontainer Darurat – FAFKD-Omega).
+
+Saat pintu kontainer ditutup dan dikunci, keheningan yang aneh menyelimuti Arsip Nasional. Struktur-struktur miniatur masih berdiri, bisu dan kosong. Invasi telah berakhir, bukan dengan pembantaian kimia, tapi dengan parade militer rayap yang diarahkan oleh seorang pensiunan jenderal dan umpan beraroma sejarah.
+
+## Epilog: Kemenangan yang Ambigu dan Formulir Baru
+
+FPA-GFM dipuji sebagai pahlawan. Berita tentang "Partai Hama yang Mengalahkan Rayap Super Cerdas dengan Baris-Berbaris" menjadi viral. Popularitas mereka meroket. Donasi mengalir deras (termasuk cek besar dari Basmi Cepat Jaya Abadi, dengan catatan kecil "Selamat atas penciptaan pasar baru untuk produk anti-rayap cerdas kami!").
+
+Namun, kemenangan itu terasa ambigu. Pertama, tidak ada yang tahu persis mengapa rayap-rayap itu membangun struktur miniatur tersebut. Beberapa teori muncul: apakah itu bentuk komunikasi? Peringatan? Atau hanya proyek seni kolektif yang sangat rumit? Kedua, apa yang harus dilakukan dengan satu kontainer penuh rayap super cerdas yang kini secara teknis berada di bawah yurisdiksi FPA-GFM?
+
+Jenderal Kutilang mengusulkan untuk melatih mereka menjadi pasukan khusus mikro untuk operasi intelijen. Siska Susanti menyarankan program rehabilitasi dan pengajaran keterampilan baru (mungkin origami?). Bambang Bomber, tentu saja, sedang sibuk merancang Formulir Manajemen Koloni Rayap Cerdas Tertampung (FMKRCT-Psi) dan Prosedur Pemberian Makan Harian Rayap Arsip dalam Penangkaran (PPMHRA dP-Omega).
+
+Dan di sinilah letak ironi terbesarnya. Saat para ahli kemudian memeriksa struktur miniatur yang ditinggalkan rayap di Arsip Nasional, mereka menemukan sesuatu yang luar biasa. Pola-pola rumit di dalam struktur itu, ketika dianalisis oleh superkomputer, ternyata bukan sekadar arsitektur acak. Itu adalah algoritma kompleks yang, secara teori, bisa menjadi kunci untuk memecahkan masalah krisis energi nasional dan bahkan memprediksi fluktuasi pasar saham dengan akurasi 98%. Rayap-rayap itu tidak merusak sejarah; mereka sedang menulis masa depan, menggunakan masa lalu sebagai mediumnya.
+
+FPA-GFM, dalam upaya heroik mereka menyelamatkan arsip, secara tidak sengaja telah mengunci solusi potensial untuk masalah-masalah terbesar bangsa di dalam sebuah kontainer baja, di bawah pengawasan seorang jenderal yang terobsesi baris-berbaris, seorang mantan koki acara TV, dan seorang birokrat anti-hama.
+
+Partai ini mungkin telah memenangkan pertempuran melawan gangguan fauna minor, tetapi perang untuk memahami konsekuensi absurd dari tindakan mereka baru saja dimulai. Dan di markas FPA-GFM, di tengah aroma durian basi dan tumpukan formulir yang terus bertambah, mesin fotokopi terus berderak, mencetak salinan baru dari Formulir Evaluasi Dampak Jangka Panjang Intervensi Rayap Cerdas (FEDJPIRC-Final-Revisi-1), sementara saya, sang narator, hanya bisa berharap tinta mesin ini tidak akan pernah habis. Karena sepertinya, kami akan membutuhkan banyak sekali formulir untuk menjelaskan kekacauan ini.
+
+---
+
+**Illustration:** "An elderly, stern-faced military general in a crisp uniform (Letnan Jenderal Purnawirawan Kutilang Merdu) is standing rigidly, holding a metal ruler like a conductor's baton. He is 'directing' thousands of tiny, intelligent-looking termites that are marching in perfect, complex military formations (like wedges and lines) across the floor of a dusty archive room filled with shelves of old documents. The termites are heading towards small dabs of glowing goo (the bait) placed strategically on the floor. In the background, a nervous former accountant (Bambang Bomber) is trying to measure humidity with a pocket hygrometer, and a cheerful woman in an apron (Siska Susanti) beams proudly, holding a jar labeled 'Rare Ancient Manuscript Scent Bait'. The overall mood is absurdly serious and bizarrely organized."

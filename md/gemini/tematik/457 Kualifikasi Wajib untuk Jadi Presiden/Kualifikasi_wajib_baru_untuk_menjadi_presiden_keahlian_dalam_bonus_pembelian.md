@@ -1,0 +1,107 @@
+# Peraturan Terbaru Mengenai Kupon Bangsa
+
+Republik Gempita Raya Promo (RGRP), sebuah negara yang lebih dikenal karena antrean panjang warganya saat ada diskon tengah malam ketimbang kebijakan luar negerinya, baru saja mengguncang fondasi politiknya—dan mungkin juga rak pajangan supermarket terdekat. Melalui sebuah dekrit yang dibacakan dengan nada datar namun penuh keyakinan oleh seorang juru bicara pemerintah yang matanya sedikit berkedut (kemungkinan karena kurang tidur atau terlalu banyak membaca syarat dan ketentuan promo), diumumkanlah sebuah kualifikasi wajib baru bagi siapa saja yang berhasrat menduduki kursi kepresidenan: Keahlian Tertinggi dalam Optimalisasi Bonus Pembelian, atau disingkat KTOBP.
+
+Pengumuman ini, yang disiarkan langsung di saluran televisi nasional di antara iklan deterjen dan mi instan, disambut dengan keheningan kolektif yang aneh. Bukan keheningan penuh hormat, melainkan jenis keheningan yang terjadi ketika otak seluruh populasi secara bersamaan mencoba memproses informasi yang begitu absurd sehingga menolak untuk masuk akal. Di warung-warung kopi, perdebatan sengit tentang strategi pertahanan atau kebijakan ekonomi mendadak tergantikan oleh diskusi tentang perbedaan antara cashback langsung dan poin loyalitas yang bisa ditukar dengan panci.
+
+## Profesor dan Paradoks Promo
+
+Ditunjuk untuk menenangkan badai kebingungan publik adalah Profesor Zulkifli Pustaka, seorang akademisi terhormat dari Universitas Negeri Tumpukan Kertas, yang dikenal karena disertasinya setebal kamus tentang "Implikasi Semiotik Tanda Persen (%) dalam Wacana Konsumerisme Postmodern". Profesor Zulkifli, seorang pria dengan kacamata tebal yang selalu sedikit miring dan setumpuk map bertuliskan "URGENT (Diskon 5%)", tampil di depan pers dengan ekspresi serius yang berusaha keras menyembunyikan kepanikannya sendiri.
+
+"Saudara-saudara sebangsa dan setanah air," mulainya, suaranya sedikit bergetar, mungkin karena beban tanggung jawab atau karena baru saja menyadari kupon kopinya kedaluwarsa kemarin. "Kualifikasi KTOBP ini bukanlah, saya ulangi, bukanlah sebuah lelucon atau kesalahan ketik dalam dokumen negara." Ia berhenti sejenak, membiarkan kata-katanya meresap, atau mungkin hanya untuk meneguk air dari gelas yang—ironisnya—tidak ada label harga atau penawaran bonusnya.
+
+"Ini adalah langkah visioner," lanjutnya, mencoba terdengar meyakinkan. "Dalam era ekonomi global yang didorong oleh nilai tambah dan efisiensi alokasi sumber daya konsumen, kemampuan seorang pemimpin untuk mengidentifikasi, menganalisis, dan memaksimalkan setiap potensi bonus pembelian adalah metafora yang kuat... bahkan, representasi literal... dari kemampuannya mengelola anggaran negara, menegosiasikan perjanjian internasional yang menguntungkan, dan, eh..." Ia tampak kehilangan alur pikirannya sejenak, matanya melirik tumpukan brosur diskon supermarket di mejanya. "...memastikan setiap warga negara mendapatkan nilai terbaik untuk pajak yang mereka bayarkan! Ya, itu dia!"
+
+Seorang jurnalis muda yang pemberani mengangkat tangan. "Profesor, dengan segala hormat, bagaimana tepatnya keahlian mendapatkan gratis satu sikat gigi dengan pembelian dua pasta gigi bisa diterjemahkan menjadi kebijakan fiskal yang sehat?"
+
+Profesor Zulkifli menyesuaikan kacamatanya. "Pertanyaan bagus! Sangat... mendalam. Begini," ia memulai, nadanya berubah menjadi seperti dosen yang menjelaskan konsep rumit kepada mahasiswa yang mengantuk. "Bayangkan anggaran negara sebagai keranjang belanja raksasa. Setiap program pemerintah adalah produk. Kemampuan KTOBP memungkinkan pemimpin untuk melihat 'promo tersembunyi'—misalnya, investasi infrastruktur (beli satu jalan tol) bisa mendapatkan 'bonus' berupa peningkatan ekonomi lokal (gratis pertumbuhan PDB 0.5%) jika dilakukan pada waktu yang tepat (saat ada diskon semen musiman). Ini tentang pola pikir optimalisasi! Tentang tidak pernah membayar harga penuh untuk kemakmuran!"
+
+Penjelasannya yang berbelit-belit itu, alih-alih menenangkan, justru membuat semua orang semakin bingung, termasuk Profesor Zulkifli sendiri, yang di akhir konferensi pers tampak bergumam tentang perlunya "poin reward konstitusional".
+
+## Munculnya Sang Ratu Diskon dan Sang Jenderal Bingung
+
+Di tengah kekacauan interpretasi ini, dua kandidat utama muncul ke permukaan, mewakili dua kutub ekstrem pemahaman (atau ketidakpahaman) terhadap KTOBP.
+
+Yang pertama adalah Agnes Pertiwi. Sebelumnya, namanya hanya dikenal oleh para pelanggan setia Supermarket Megah Jaya Sentosa, tempat ia bekerja sebagai kasir senior selama lima belas tahun. Agnes bukanlah politisi. Dia tidak punya program kerja yang muluk-muluk atau retorika yang membakar semangat. Yang ia miliki adalah bakat nyaris supernatural dalam hal bonus pembelian. Legenda urban menyebutkan ia pernah berhasil mendapatkan cashback 150% untuk pembelian sekardus wafer coklat hanya dengan menggabungkan tiga kupon berbeda, aplikasi loyalitas supermarket, promo kartu kredit tertentu, dan fakta bahwa hari itu adalah hari Selasa ketiga di bulan yang memiliki huruf 'R' dan bertepatan dengan gerhana bulan parsial.
+
+Ketika KTOBP diumumkan, Agnes sedang sibuk menjelaskan kepada seorang ibu rumah tangga cara mendapatkan diskon tambahan 5% untuk minyak goreng dengan mengunduh aplikasi resep masakan yang tidak ada hubungannya sama sekali. Tiba-tiba, teleponnya berdering tanpa henti. Partai-partai politik kecil yang putus asa melihatnya sebagai kuda hitam—atau mungkin, kuda diskon.
+
+Agnes menerima pencalonan dengan kepolosan yang membingungkan. Dalam wawancara pertamanya, ia ditanya tentang visi ekonominya. "Oh, itu mudah," jawabnya sambil tersenyum ramah. "Kita harus terapkan sistem 'Beli Dua Kebijakan, Gratis Satu Peraturan Pemerintah'. Dan pastikan semua kementerian menggunakan kartu anggota loyalitas nasional untuk setiap transaksi antar departemen. Poinnya bisa ditukar dengan... mungkin... perjalanan dinas gratis ke pameran alat tulis kantor?"
+
+Rival utamanya adalah Jenderal (Purn.) Bisono Perkasa. Seorang tokoh militer yang disegani, dengan kumis tebal yang tampak selalu siaga dan tatapan mata yang bisa membuat rudal balistik berpikir dua kali sebelum meluncur. Jenderal Bisono adalah perwujudan disiplin, strategi, dan ketegasan. Konsep "bonus pembelian" adalah sesuatu yang asing dan, terus terang, sedikit membuatnya mual.
+
+"Bonus? Pembelian?" geramnya dalam rapat strategi pertamanya dengan tim kampanyenya, yang terdiri dari mantan perwira tinggi dan beberapa ahli strategi politik yang tampak sama bingungnya. "Apa maksudnya ini? Apakah ini semacam kode intelijen? 'Bonus' berarti serangan fajar? 'Pembelian' adalah target operasi?"
+
+Seorang ajudan muda yang malang mencoba menjelaskan. "Tidak, Jenderal. Maksudnya seperti... jika Anda beli dua tank, mungkin Anda bisa negosiasi untuk dapat gratis amunisi tambahan, atau diskon perawatan?"
+
+Mata Jenderal Bisono menyipit. "Negosiasi diskon untuk alat utama sistem persenjataan? Apakah kita ini mau perang atau mau belanja di pasar malam? Bagaimana jika musuh menawarkan 'Beli Satu Serangan Udara, Gratis Satu Serangan Laut'? Apakah kita harus terima karena penawarannya bagus?!"
+
+Jenderal Bisono memutuskan untuk mendekati KTOBP dengan logika militer. Ia mulai berbicara tentang "strategi pengepungan rak diskon", "operasi senyap infiltrasi lorong promosi", dan "perang psikologis melawan kasir untuk validasi kupon ganda". Hasilnya adalah serangkaian pidato kampanye yang membingungkan di mana ia berjanji akan "membebaskan rakyat dari tirani harga normal" dan "meluncurkan serangan masif terhadap inflasi dengan kekuatan penuh diskon 50%".
+
+## Ujian Kenegaraan di Lorong Supermarket
+
+Puncak dari absurditas ini adalah tes kualifikasi KTOBP resmi, yang diadakan bukan di gedung parlemen yang megah, melainkan di sebuah replika supermarket skala penuh yang dibangun khusus di dalam hanggar pesawat tua. Replika ini dilengkapi dengan rak-rak yang penuh produk fiktif dengan skema harga dan bonus yang dirancang oleh tim ekonom, psikolog konsumen, dan mungkin beberapa penulis komedi.
+
+Tantangan pertama: "Optimalisasi Keranjang Belanja Mingguan Keluarga Berencana". Kandidat diberi daftar kebutuhan pokok dan anggaran terbatas, lalu dilepas di lorong supermarket simulasi untuk mendapatkan barang sebanyak mungkin dengan harga semurah mungkin, memanfaatkan semua promo yang ada (dan yang tersembunyi).
+
+Agnes Pertiwi meluncur ke lorong seperti ikan salmon yang kembali ke hulu sungai kelahirannya. Matanya memindai rak dengan kecepatan kilat, tangannya dengan lincah mengambil produk, membolak-balik kemasan untuk membaca syarat dan ketentuan kecil, dan membandingkan harga per unit dengan efisiensi komputer super. Dalam waktu singkat, keranjangnya penuh meluap, dan struk belanjanya menunjukkan penghematan 78.3%, plus bonus satu set panci anti lengket dan voucher liburan ke kebun binatang lokal. Yang lebih mencengangkan, ia melakukannya sambil mengenakan bros berbentuk Durian Emas Miniatur yang berkilauan aneh di kerahnya, dan sesekali melirik pamflet Pembersih Lantai "Lantai Kinclong Juara" yang ia keluarkan dari tas tangannya.
+
+Jenderal Bisono, sebaliknya, tampak seperti tersesat di medan perang yang tidak dikenal. Ia mendekati rak dengan hati-hati, mengamati produk seolah-olah itu adalah ranjau darat. Ia mencoba menerapkan formasi taktis pada troli belanjanya, mengatur kaleng sarden dalam formasi baji dan botol saus sambal sebagai artileri pendukung. Ia menghabiskan dua puluh menit berdebat dengan hologram kasir tentang validitas kupon diskon 10% untuk "Pembelian Strategis Roti Tawar". Hasil akhirnya adalah keranjang yang setengah kosong, anggaran yang jebol, dan ekspresi wajah yang menunjukkan ia lebih memilih menghadapi serbuan tank musuh daripada memilih antara dua merek margarin dengan penawaran "Beli 1 Gratis 1" versus "Diskon 50%".
+
+Profesor Zulkifli, sebagai ketua komite validasi, mengamati dari ruang kontrol dengan ekspresi campuran antara kekaguman (pada Agnes) dan keputusasaan eksistensial (pada Jenderal dan seluruh situasi ini). Ia mencatat dengan cermat, mencoba menemukan korelasi antara strategi pemilihan deterjen dan potensi kepemimpinan transformasional, sambil sesekali menghela napas panjang dan memijat pelipisnya.
+
+Tantangan kedua lebih abstrak: "Analisis Struk Belanja Sepanjang Sungai". Kandidat diberi struk belanja fiktif sepanjang sepuluh meter yang berisi ribuan transaksi rumit, termasuk pembelian lintas negara, penukaran poin loyalitas antar dimensi (jangan tanya), dan cashback dalam bentuk mata uang kripto yang belum ditemukan. Tugasnya adalah menemukan potensi penghematan yang terlewatkan atau kesalahan perhitungan bonus.
+
+Agnes menyelesaikannya dalam lima belas menit dengan senyum tenang, menemukan tiga kesalahan fatal dan satu celah untuk mendapatkan bonus tambahan berupa langganan majalah berkebun selama setahun. Jenderal Bisono, setelah menatap struk itu selama satu jam, akhirnya hanya menggambar peta taktis di atasnya, menandai "zona rawan diskon palsu" dan "jalur evakuasi kasir".
+
+## Kampanye Kupon dan Janji-Janji Cashback
+
+Kampanye pemilu pun berubah menjadi festival diskon nasional. Debat presiden tidak lagi membahas isu-isu membosankan seperti pengangguran atau hubungan internasional, melainkan fokus pada pertanyaan krusial seperti: "Program loyalitas maskapai penerbangan mana yang menawarkan mileage terbaik untuk perjalanan dinas kenegaraan?" atau "Haruskah pajak pertambahan nilai (PPN) diganti dengan sistem Poin Pertambahan Nilai (PPV) yang bisa ditukar dengan merchandise pemerintah?"
+
+Agnes Pertiwi, dengan popularitas yang meroket, meluncurkan program andalannya: "Setiap Warga Negara Dapat Satu Sisir Gratis Setiap Bulan". Mekanismenya, seperti yang ia jelaskan dengan antusias, melibatkan sistem subsidi silang yang rumit berdasarkan pola pembelian beras nasional. "Jika total pembelian beras jenis 'Pulen Wangi Super' pada hari Selasa ketiga setiap bulan melebihi target tertentu, kelebihan dana akan dialokasikan untuk pengadaan sisir gratis bagi semua pemegang KTP elektronik yang aktif menggunakan aplikasi e-promo pemerintah!" penjelasannya disambut tepuk tangan meriah, meskipun tidak ada yang benar-benar mengerti bagaimana cara kerjanya.
+
+Jenderal Bisono mencoba mengimbangi dengan gayanya sendiri. Ia berjanji akan menegosiasikan "Aliansi Pertahanan Global dengan Sistem Tukar Tambah Alutsista Plus Bonus Poin Keamanan". Bayangannya adalah negara-negara sekutu bisa menukar kapal perang lama mereka dengan diskon untuk pesawat tempur baru, sambil mengumpulkan poin yang bisa ditukar dengan latihan militer bersama gratis atau—jika poinnya cukup banyak—sebuah pulau kecil strategis di Pasifik (syarat dan ketentuan berlaku). Tim kampanyenya bahkan merilis jingle yang catchy: "Pilih Bisono, Harga Normal Minggir!".
+
+Di tengah hiruk pikuk ini, mulai muncul desas-desus. Siapa sebenarnya yang mencetuskan ide KTOBP ini? Beberapa teori konspirasi liar beredar: mulai dari lobi supermarket raksasa yang ingin menguasai negara, eksperimen sosial oleh alien yang bosan, hingga sekadar hasil dari rapat komite antar-kementerian yang terlalu banyak minum kopi dan kehabisan ide. Ada juga iklan-iklan aneh dari Korporasi Kilau Nusantara, produsen pembersih lantai "Lantai Kinclong Juara", yang tampaknya muncul di mana-mana dengan slogan ambigu: "Untuk Masa Depan yang Lebih Bersih... dan Hemat!" Pamflet pembersih lantai yang selalu dibawa Agnes mulai terasa lebih dari sekadar kebetulan.
+
+## Skandal Tisu Toilet dan Bros Durian Misterius
+
+Menjelang hari pemilihan, sebuah skandal mengguncang kampanye Agnes: "Skandal Struk Belanja Tisu Toilet". Sebuah media investigasi (yang biasanya meliput gosip selebriti tapi kini banting setir ke analisis promo) merilis bukti berupa struk belanja lama yang menunjukkan bahwa Agnes pernah, tujuh tahun lalu, gagal mendapatkan diskon 10% untuk pembelian tiga pak tisu toilet merek "Lembut Nyaman" karena kuponnya ternyata sudah kedaluwarsa sehari sebelumnya.
+
+Negara gempar. Bagaimana mungkin seorang calon presiden yang digadang-gadang sebagai ahli KTOBP bisa melakukan kesalahan fatal seperti itu? Apakah ini menunjukkan kelemahan fundamental dalam kemampuannya mengelola negara?
+
+Jenderal Bisono melihat ini sebagai peluru emas. Ia segera menggelar konferensi pers darurat, lengkap dengan slide presentasi PowerPoint yang rumit, menunjukkan grafik proyeksi tentang "Dampak Kegagalan Optimalisasi Diskontinuasi Produk Sanitasi Primer terhadap Defisit Anggaran Nasional dalam Skala Makroekonomi". "Ini bukan sekadar tisu toilet!" serunya dengan suara menggelegar. "Ini adalah masalah integritas! Masalah kompetensi! Jika beliau tidak bisa mengurus kupon tisu toilet, bagaimana beliau bisa mengurus nasib jutaan rakyat?!"
+
+Profesor Zulkifli Pustaka kembali diseret ke depan kamera, kali ini diminta memberikan analisis konstitusional tentang "Status Hukum Kupon Kedaluwarsa dalam Kerangka Pemilihan Umum yang Adil dan Berintegritas". Ia tampak semakin lelah, bergumam tentang perlunya amendemen undang-undang yang mengatur tanggal berlaku promosi.
+
+Namun, di tengah badai skandal, sesuatu yang aneh terjadi. Saat menjawab pertanyaan wartawan tentang insiden tisu toilet itu, Agnes dengan gugup merapikan bros Durian Emas Miniatur di kerahnya. Tiba-tiba, bros itu memancarkan kilatan cahaya ungu lembut yang hanya terlihat oleh kamera televisi beresolusi tinggi. Secara bersamaan, layar raksasa di belakang panggung yang sedang menampilkan iklan "Lantai Kinclong Juara" berkedip sesaat, menampilkan serangkaian kode alfanumerik aneh sebelum kembali normal.
+
+Kejadian ini awalnya dianggap gangguan teknis, tapi seorang peretas amatir yang kebetulan sedang menonton siaran langsung sambil mencoba mencari kode diskon pizza online, berhasil menangkap dan menganalisis kode tersebut. Hasilnya mengejutkan: kode itu adalah bagian dari algoritma kompleks yang berhubungan dengan analisis data konsumen skala besar. Dan entah bagaimana, terhubung dengan frekuensi yang dipancarkan oleh... bros durian Agnes.
+
+## Dalang di Balik Diskon dan Akhir yang Kinclong
+
+Kebenaran, ketika akhirnya terungkap (melalui serangkaian kebocoran data yang tidak disengaja dan pengakuan seorang mantan pegawai bagian pemasaran Korporasi Kilau Nusantara yang merasa bersalah setelah melihat iklan deterjen kompetitor yang lebih menyentuh hati), ternyata lebih absurd dari yang dibayangkan siapa pun.
+
+KTOBP bukanlah ide pemerintah. Itu adalah gagasan Tuan Mengkilap, CEO eksentrik dan sangat tertutup dari Korporasi Kilau Nusantara. Tuan Mengkilap, yang dikabarkan tinggal di sebuah penthouse yang lantainya selalu dipel tiga kali sehari dengan produknya sendiri, terobsesi dengan satu hal: menciptakan sistem bonus dan loyalitas paling sempurna, paling adiktif, dan paling menguntungkan di dunia untuk produk pembersih lantai terbarunya.
+
+Untuk menguji algoritmanya dalam skala nasional, ia membutuhkan subjek uji coba yang memahami psikologi diskon hingga ke tingkat seluler. Melalui serangkaian manuver lobi yang sangat halus (dan mungkin melibatkan penawaran "Beli Dukungan Politik, Gratis Pengaruh Kebijakan"), ia berhasil meyakinkan (atau membingungkan) para pembuat kebijakan untuk menjadikan KTOBP sebagai kualifikasi presiden. Seluruh pemilihan ini, pada dasarnya, adalah riset pasar terbesar dan termahal dalam sejarah.
+
+Bros Durian Emas Miniatur yang dipakai Agnes? Itu bukan sekadar perhiasan. Itu adalah prototipe rahasia "OptiScanner 5000", sebuah alat pemindai frekuensi pasar super canggih yang dapat mendeteksi dan menganalisis semua penawaran bonus di sekitarnya secara real-time. Agnes, tanpa sadar, telah menjadi agen riset lapangan berjalan bagi Tuan Mengkilap. Pamflet "Lantai Kinclong Juara" yang selalu dibawanya? Itu berisi chip kalibrasi mikro yang secara berkala menyetel ulang OptiScanner. Skandal tisu toilet? Itu adalah bagian dari tes stres algoritma untuk melihat bagaimana subjek (Agnes) bereaksi terhadap anomali data promosi.
+
+Hasil pemilihan sudah bisa ditebak. Agnes Pertiwi menang telak. Rakyat, entah karena terinspirasi oleh visinya tentang sisir gratis atau sekadar lelah berpikir terlalu keras, memilih Ratu Diskon mereka.
+
+Pidato kemenangan Agnes disampaikan dengan latar belakang spanduk raksasa "Terima Kasih Atas Pembelian Suara Anda! Bonus Kepercayaan Segera Hadir!". Ia berjanji akan segera meluncurkan "Program Loyalitas Nasional Gempita Raya" (PLNGR), di mana setiap tindakan warga negara yang "produktif" (seperti membayar pajak tepat waktu, membuang sampah pada tempatnya, atau sekadar tersenyum pada tetangga) akan diberi poin yang bisa ditukar dengan berbagai hadiah aneh, mulai dari voucher potong rambut gratis hingga kemampuan sementara untuk memahami bahasa burung merpati.
+
+Jenderal Bisono Perkasa menerima kekalahannya dengan kebingungan yang bermartabat. Ia mengumumkan pensiun dari dunia politik dan militer, lalu memutuskan untuk membuka toko kelontong kecil di pinggir kota. Ironisnya, ia menerapkan sistem bonus dan diskon yang begitu rumit di tokonya, berdasarkan strategi militer yang ia pelajari, sehingga tidak ada satu pun pelanggan (atau bahkan dirinya sendiri) yang bisa memahaminya. Tokonya sepi, tapi setidaknya rak-raknya tertata sangat rapi dalam formasi defensif.
+
+Profesor Zulkifli Pustaka akhirnya menemukan ketenangan akademisnya. Ia menerbitkan buku laris berjudul "Dari Kupon ke Konstitusi: Sebuah Ontologi Optimalisasi Bonus dalam Tata Kelola Negara Modern", yang secara mengejutkan memenangkan penghargaan buku non-fiksi paling membingungkan tahun ini.
+
+Republik Gempita Raya Promo di bawah Presiden Agnes berjalan dengan cara yang tak terduga. Masalah-masalah negara didekati dengan logika diskon. Krisis energi diatasi dengan program "Beli Satu Unit Tenaga Nuklir, Gratis Sepuluh Ribu Panel Surya (Stok Terbatas!)". Konflik perbatasan diselesaikan melalui "Negosiasi Damai dengan Cashback Diplomasi". Entah bagaimana, negara itu berfungsi, meskipun para duta besar negara lain sering terlihat keluar dari istana presiden dengan ekspresi bingung sambil memegang voucher belanja.
+
+Tuan Mengkilap? Ia meluncurkan pembersih lantai "Lantai Kinclong Juara" dengan sistem bonus paling revolusioner yang pernah ada. Produknya sukses besar. Ia menjadi orang terkaya di RGRP, dan sesekali masih mengirimkan memo kepada Presiden Agnes berisi saran kebijakan yang ditulis dalam format penawaran terbatas: "PROMO SPESIAL: Tekan Inflasi 10%, Dapatkan Bonus Stabilitas Sosial 5%! Hanya Minggu Ini!"
+
+Apakah ini adalah puncak evolusi demokrasi atau sekadar kegilaan kolektif berskala nasional? Tidak ada yang tahu pasti. Tapi satu hal yang jelas: di Republik Gempita Raya Promo, harga untuk masa depan selalu bisa dinegosiasikan, terutama jika Anda punya kupon yang tepat.
+
+---
+
+**Illustration:** "An absurdly complex supermarket checkout counter. Agnes Pertiwi, a smiling middle-aged woman wearing a flashy golden durian-shaped brooch, is confidently scanning items. General Bisono Perkasa, a stern military man in full uniform, looks utterly bewildered trying to use multiple confusing coupons on a single loaf of bread. Professor Zulkifli Pustaka, a confused academic with crooked glasses, is taking notes furiously amidst piles of promotional flyers. In the background, shelves are stocked with bizarre fictional products like 'Nuclear Power Plant - Buy One Get One Free Solar Panel Kit' and 'Diplomatic Peace Treaty - 10% Cashback'. The scene is chaotic yet brightly lit like a real supermarket, emphasizing the mundane absurdity."

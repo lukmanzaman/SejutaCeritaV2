@@ -1,0 +1,119 @@
+# Serum Anti-Keriput Penyebab Dansa Tak Lazim
+
+Profesor Algebrius Rumpelstiltskin adalah pria yang hidupnya didedikasikan untuk dua hal: membuktikan bahwa teori kaus kaki hilang di mesin cuci sebenarnya melibatkan portal ke dimensi alternatif yang dihuni oleh makhluk rakus serat kapas, dan menciptakan obat awet muda. Karena penelitian portal kaus kakinya terus-menerus menemui jalan buntu (dan keluhan dari tetangga tentang suara dengungan aneh dari ruang cucinya pada jam 3 pagi), ia memutuskan untuk fokus pada yang kedua. Setelah bertahun-tahun mencampur bahan-bahan yang sebagian besar orang anggap sebagai kompos dan beberapa lainnya dianggap limbah industri ringan, ditambah sedikit ekstrak dari koleksi lumutnya yang sangat langka dan berharga yang tumbuh di atas replika miniatur Stonehenge di balkon apartemennya, ia akhirnya berhasil.
+
+Hasilnya adalah cairan berwarna jingga samar dengan aroma seperti jeruk keprok yang sudah terlalu matang dicampur dengan debu perpustakaan tua. Ia menamakannya Rejuvinatex 9001™. Angka 9001 dipilih bukan karena alasan ilmiah, tetapi karena tombol angka '9', '0', dan '1' di keyboard komputernya kebetulan yang paling bersih saat itu.
+
+"Eureka!" serunya di laboratoriumnya yang lebih mirip gudang barang bekas kolektor eksentrik daripada fasilitas ilmiah. "Atau mungkin... Astaga?" Ia tidak pernah terlalu yakin dengan seruan penemuan yang tepat. Yang jelas, setelah menyuntikkan setetes serum ke tikus laboratoriumnya yang bernama Schrödinger (karena keberadaannya seringkali diragukan sampai Profesor benar-benar melihatnya), tikus itu tidak hanya berhenti menua, bulunya bahkan kembali berkilau seperti saat masih remaja puber tikus, dan yang paling penting, ia mulai menunjukkan minat baru pada roda larinya, sesuatu yang sudah lama ditinggalkannya demi tidur siang berkepanjangan.
+
+Profesor Rumpelstiltskin, seorang pria yang usianya sendiri merupakan misteri yang bahkan ia coba pecahkan dengan serumnya sendiri (sejauh ini tanpa hasil signifikan selain pertumbuhan bulu hidung yang mengkhawatirkan), tahu ia telah menemukan sesuatu yang besar. Sesuatu yang bisa mengubah dunia. Atau setidaknya, sesuatu yang bisa mendanai penelitian portal kaus kakinya secara permanen. Ia hanya perlu sedikit uji coba manusia. Dan tentu saja, sedikit publisitas.
+
+## Peluncuran Spektakuler dan Klien Pertama yang Bersemangat
+
+Peluncuran Rejuvinatex 9001™ diadakan di sebuah hotel bintang lima yang interiornya tampak seperti hasil persilangan antara istana Versailles dan toko furnitur diskon. Lampu kristal menggantung canggung di atas karpet bermotif geometris yang menyakitkan mata. Para tamu undangan terdiri dari campuran sosialita berwajah kencang, investor bermata curiga, dan jurnalis gaya hidup yang lebih tertarik pada canapé gratis daripada sains.
+
+Profesor Rumpelstiltskin, mengenakan jas lab putih bersih (yang baru dicuci setelah insiden ledakan kecil melibatkan ekstrak bit dan pengering rambut), berdiri di podium dengan senyum lebar yang memperlihatkan lebih banyak gusi daripada gigi. Di sampingnya, sebuah layar besar menampilkan animasi 3D yang sangat sederhana tentang bagaimana Rejuvinatex 9001™ "memutar balik jam biologis seluler Anda seperti memutar ulang kaset video jadul". Penjelasan ilmiahnya melibatkan banyak kata panjang yang terdengar mengesankan tetapi pada dasarnya berarti "kami juga tidak terlalu yakin, tapi sepertinya berhasil".
+
+Di antara kerumunan itu, ada Kanjeng Dimas Ageless (nama lahirnya sebenarnya Sumiyati, tapi siapa yang peduli?), seorang sosialita paruh baya yang kekayaannya hanya dilampaui oleh ketakutannya pada keriput dan usia tua. Matanya berbinar menatap Profesor dan serum jingga samar yang dipajang dalam tabung kaca berpendar. "Akhirnya," bisiknya pada teman di sebelahnya, yang terlalu sibuk memperbaiki filler bibirnya di pantulan sendok sup. "Sebuah solusi untuk gravitasi dan waktu yang kejam ini!"
+
+Kanjeng Dimas adalah orang pertama yang mendaftar untuk perawatan Rejuvinatex 9001™. Ia tidak peduli dengan potensi efek samping yang disebutkan dalam formulir persetujuan sepanjang 87 halaman (yang sebagian besar berisi klausul hukum yang ditulis dalam bahasa Latin yang buruk dan peringatan tentang kemungkinan "sensasi geli ringan" atau "keinginan sementara untuk mengonsumsi acar bawang"). Ia hanya ingin kembali berusia 25 tahun, atau setidaknya terlihat seperti versi 25 tahun yang telah melalui filter Instagram yang sangat canggih.
+
+Prosesnya cepat dan relatif tidak menyakitkan, hanya melibatkan suntikan kecil di area yang "strategis secara kosmetik" (baca: di mana saja yang tidak terlihat langsung). Kanjeng Dimas pulang ke penthouse mewahnya dengan perasaan gembira dan harapan setinggi Menara Eiffel miniatur yang menghiasi meja kopinya.
+
+## Gejala Awal yang Menggelitik dan Sedikit Memalukan
+
+Beberapa minggu berlalu. Dan memang, keajaiban mulai terjadi. Garis-garis halus di sekitar mata Kanjeng Dimas memudar. Kulitnya menjadi lebih kenyal, seperti spons baru yang mahal. Energi masa mudanya kembali; ia bahkan mulai mempertimbangkan untuk mengikuti kelas zumba lagi, sesuatu yang terakhir dilakukannya saat musik disko masih dianggap keren (untuk pertama kalinya). Ia merasa luar biasa. Awet muda. Tak terkalahkan.
+
+Sampai suatu sore, saat ia sedang menghadiri acara minum teh amal untuk pelestarian kupu-kupu langka (yang ironisnya diadakan di dalam ruangan ber-AC tanpa jendela), sesuatu yang aneh terjadi. Di tengah-tengah percakapan sopan tentang pola sayap Ornithoptera goliath dan skandal terbaru di kalangan elite, Kanjeng Dimas merasakan dorongan yang tak tertahankan. Bukan dorongan untuk menyumbang lebih banyak uang, atau untuk mengomentari topi bulu merak milik rival sosialitanya. Ini adalah dorongan fisik.
+
+Kakinya mulai bergerak sendiri. Tumit bertemu tumit, lalu langkah mundur kecil yang kaku. Lututnya sedikit menekuk. Tangannya, yang beberapa detik lalu memegang cangkir teh porselen halus, kini terayun-ayun di samping tubuhnya dengan gerakan mengepak yang aneh. Ia sedang menari. Atau lebih tepatnya, melakukan gerakan yang sangat mirip pinguin berjalan mundur dengan sedikit sentuhan gaya robot rusak.
+
+"Permisi," katanya tiba-tiba, menyela pembicaraan tentang harga tanah di pusat kota. Ia mencoba menghentikan gerakan itu, tetapi kakinya seolah memiliki pikiran sendiri. Ia mundur beberapa langkah lagi, hampir menabrak pelayan yang membawa nampan berisi kue-kue kecil. Wajah para sosialita lain berubah dari sopan menjadi bingung, lalu menjadi geli tertahan.
+
+Dengan susah payah, Kanjeng Dimas berhasil mengendalikan tubuhnya dan buru-buru permisi ke toilet, menyalahkan "sepatu baru yang agak sempit". Di dalam bilik toilet yang berlebihan mewahnya, ia menatap pantulan dirinya di cermin marmer. Wajahnya memang tampak lebih muda, tetapi matanya dipenuhi kepanikan. Apa yang baru saja terjadi? Apakah ini "sensasi geli ringan" yang disebutkan dalam formulir? Rasanya lebih seperti kerasukan roh penari pinguin yang canggung.
+
+Insiden serupa terjadi beberapa kali lagi. Saat rapat dewan direksi perusahaan mendiang suaminya (ia tiba-tiba mulai meluncur mundur di atas kursi rodanya sambil mengepakkan tangan). Saat menunggu di lampu merah (ia keluar dari mobil dan mulai menari mundur di zebra cross, menyebabkan klakson marah dan beberapa video ponsel yang merekamnya). Saat mencoba memilih alpukat di supermarket (ia berakhir menari mundur di lorong buah-buahan, menjatuhkan piramida apel yang disusun rapi).
+
+Ia mencoba segalanya untuk menghentikannya: meditasi, hipnoterapi, bahkan mengikat kakinya ke perabot rumah. Tidak ada yang berhasil. Dorongan itu datang tanpa peringatan, kuat, dan sangat, sangat memalukan. Dunia awet mudanya yang sempurna mulai terasa seperti episode komedi situasi yang buruk.
+
+## Perspektif Seorang Jenius (atau Orang Aneh dengan Jas Lab)
+
+Sementara itu, di Laboratorium Kekacauan Terstruktur miliknya, Profesor Algebrius Rumpelstiltskin sedang menikmati kesuksesan awalnya. Pesanan Rejuvinatex 9001™ membanjir. Akun banknya, yang sebelumnya sering menunjukkan saldo mendekati biaya sebungkus mi instan, kini menunjukkan angka nol yang menyenangkan di belakangnya. Ia bahkan sudah mulai membuat sketsa desain yang lebih ambisius untuk portal kaus kakinya, yang melibatkan magnet superkonduktor dan banyak selotip.
+
+Namun, laporan-laporan aneh mulai masuk. Awalnya hanya beberapa email samar dari Kanjeng Dimas, yang ia abaikan sebagai "euforia pasca-peremajaan". Tapi kemudian, laporan lain muncul dari pengguna baru. Seorang pensiunan akuntan yang tiba-tiba menari mundur saat menghitung pajaknya. Seorang guru TK yang mengejutkan murid-muridnya dengan tarian pinguin spontan saat pelajaran menyanyi. Seorang politisi yang hampir menyebabkan insiden diplomatik kecil saat melakukan gerakan aneh itu di tengah jabat tangan dengan duta besar negara sahabat.
+
+Profesor Rumpelstiltskin mengerutkan kening, mengelus dagunya yang kini terasa sedikit lebih halus (efek samping ringan dari menghirup uap serum selama bertahun-tahun). "Menari mundur seperti pinguin?" gumamnya pada Schrödinger, tikus awet mudanya, yang sedang sibuk mencoba menyeimbangkan sebutir kacang di hidungnya. "Ini tidak ada dalam simulasi komputerku. Simulasi hanya menunjukkan kemungkinan 0,0001% peningkatan hasrat pada ikan mentah, bukan koreografi Antartika."
+
+Ia mulai meninjau catatan penelitiannya yang berantakan, tumpukan kertas yang lebih mirip sarang burung raksasa daripada dokumentasi ilmiah. Ia memeriksa kembali formula Rejuvinatex 9001™. Semuanya tampak normal: ekstrak lumut Stonehenge balkon, cairan fermentasi kompos pilihan, sedikit seng sulfat untuk kilauan ekstra... Tunggu sebentar. Ada satu bahan, stabilisator yang ia tambahkan di menit terakhir, berasal dari sampel lumut yang berbeda. Bukan dari replika Stonehenge di balkonnya, tetapi dari sampel langka yang ia dapatkan bertahun-tahun lalu dari seorang kenalan eksentrik yang baru kembali dari ekspedisi ke Antartika. Kenalan itu menyebutkan bahwa lumut itu tumbuh subur di area tertentu... area yang sering dikunjungi koloni besar Pinguin Kaisar. Dan lumut itu tumbuh di atas... guano. Pupuk pinguin.
+
+"Astaga," bisik Profesor. "Jangan bilang..." Ia ingat pernah membaca jurnal ilmiah yang obscur tentang ritual kawin Pinguin Kaisar yang melibatkan tarian mundur yang rumit untuk menarik perhatian pasangan. Mungkinkah... mungkinkah ada semacam... kontaminasi DNA purba? Atau memori genetik? Atau mungkin enzim aneh dalam guano itu yang berinteraksi dengan neurotransmitter manusia dengan cara yang sangat spesifik dan tidak terduga?
+
+Penjelasan ilmiahnya masih kabur, bahkan untuk standar Profesor Rumpelstiltskin yang fleksibel. Tapi satu hal yang jelas: Rejuvinatex 9001™ membuat orang awet muda, dan membuat mereka secara spontan meniru gerakan tarian kawin pinguin.
+
+Namun, alih-alih panik tentang potensi tuntutan hukum atau kehancuran reputasinya, pikiran Profesor langsung melompat ke masalah yang lebih mendesak: bagaimana ini akan mempengaruhi pendanaan penelitian portal kaus kakinya? Ia memutuskan, untuk saat ini, yang terbaik adalah tetap diam dan berharap masalah ini akan hilang dengan sendirinya. Atau mungkin, orang akan menganggapnya sebagai tren tarian baru yang aneh. Ia meremehkan kekuatan internet.
+
+## Kelahiran Sebuah Fenomena Viral yang Absurd
+
+Di sudut lain kota, di sebuah apartemen studio yang diterangi cahaya cincin LED dan dipenuhi barang-barang endorse yang belum dibuka, Mbak Influensiana Hits sedang menjelajahi lautan konten digital mencari inspirasi berikutnya. Namanya mungkin terdengar seperti produk pembersih lantai, tapi di dunia maya, ia adalah ratu. Dengan jutaan pengikut yang tergantung pada setiap kata (dan kode diskon) yang ia bagikan, ia memiliki kekuatan untuk membuat apa saja menjadi viral, mulai dari resep roti pisang yang terlalu rumit hingga tantangan menyeimbangkan barang di kepala hewan peliharaan.
+
+Saat itulah ia menemukan video buram yang direkam dengan ponsel, menunjukkan seorang wanita berpakaian mahal (yang ia kenali sebagai Kanjeng Dimas Ageless) melakukan gerakan mundur yang sangat aneh di zebra cross, sementara pengemudi membunyikan klakson dengan marah. Video itu diberi judul "SOSIALITA KESURUPAN DI JALAN RAYA???"
+
+Mbak Influensiana tidak melihat wanita kesurupan. Ia tidak melihat insiden memalukan. Ia melihat... potensi. Gerakannya unik. Canggung tapi menarik. Absurd. Sempurna untuk sebuah challenge.
+
+Dengan kecepatan jempol yang terlatih, ia mengedit ulang video itu, menambahkan musik latar yang ceria (sebuah lagu K-Pop remix dengan suara bebek), dan filter gemerlap. Ia merekam dirinya sendiri meniru tarian itu (dengan sedikit lebih gaya, tentu saja) di depan dinding berlogo miliknya. Dan kemudian, ia mengunggahnya dengan tagar yang kini legendaris: #TantanganGoyangPinguinMundur.
+
+"Hai gaes! Kalian liat ga sih video viral ini? Aku gatau ini apa tapi gerakannya lucu banget kayak pinguin lagi moonwalk! 😂 Yuk ikutan #TantanganGoyangPinguinMundur! Tunjukkan goyang pinguin mundur terunik kalian! Jangan lupa tag aku yaa! 😉 #Viral #DanceChallenge #AwetMudaAwetGoyang #SponsoredByMinumanEnergiRasaLeunca"
+
+Ledakannya instan. Dalam hitungan jam, #TantanganGoyangPinguinMundur menjadi trending topic. Orang-orang di seluruh negeri, dari remaja bosan hingga nenek-nenek gaul, mulai mengunggah video mereka melakukan tarian aneh itu. Di taman, di kantor, di dapur, di puncak gunung (karena kenapa tidak?). Semakin canggung dan semakin mirip pinguin, semakin banyak likes yang didapat.
+
+Ironisnya, orang-orang yang benar-benar mengalami efek samping Rejuvinatex 9001™ sekarang dianggap sebagai penari alami yang hebat, pelopor tren baru ini. Kanjeng Dimas Ageless, yang awalnya malu setengah mati, tiba-tiba mendapati dirinya dipuji sebagai ikon gaya tari. Ia bahkan diundang menjadi juri tamu di acara pencarian bakat tari online. Kebingungannya kini bercampur dengan sedikit kebanggaan yang aneh.
+
+## Kekacauan Birokrasi dan Formulir Tak Berujung
+
+Sementara internet berpesta dengan Goyang Pinguin Mundur, dunia nyata mulai merasakan dampaknya. Rapat dewan kota terpaksa ditunda karena walikota dan separuh anggota dewan tiba-tiba mulai menari mundur di tengah pembahasan anggaran taman kota. Operasi bedah jantung yang krusial hampir kacau ketika kepala ahli bedah, seorang pengguna setia Rejuvinatex 9001™, merasakan dorongan menari tepat saat hendak melakukan irisan penting (untungnya, asistennya yang sigap berhasil menahannya dengan jepit arteri steril). Lalu lintas menjadi mimpi buruk permanen, karena selalu ada beberapa pengemudi atau pejalan kaki yang memutuskan untuk melakukan Goyang Pinguin Mundur di tengah jalan pada jam sibuk.
+
+Di sinilah Bapak Partikulir Subagyo memasuki cerita. Bapak Subagyo adalah Kepala Sub-Direktorat Urusan Fenomena Sosial Tak Terduga dan Dampaknya Terhadap Ketertiban Umum (disingkat KSDUFSTTDDTKU, sebuah akronim yang butuh tiga rapat untuk disepakati) di bawah Dinas Kesehatan dan Kesejahteraan Absurd. Bapak Subagyo adalah perwujudan birokrasi yang paling murni: seorang pria paruh baya dengan kumis rapi, kemeja lengan pendek yang disetrika kaku, dan keyakinan teguh bahwa semua masalah di dunia dapat diselesaikan dengan formulir yang tepat dan rapat koordinasi yang panjang.
+
+Kantor Bapak Subagyo adalah benteng pertahanan melawan kekacauan dunia luar, dibangun dari tumpukan map berwarna krem dan coklat, masing-masing diberi label dengan kode alfanumerik yang hanya ia pahami. Di mejanya, terdapat tiga telepon (satu untuk panggilan masuk, satu untuk panggilan keluar, satu lagi entah untuk apa tapi sudah ada di sana sejak ia mulai bekerja 20 tahun lalu), sebuah stempel bertuliskan "DITINDAKLANJUTI", dan sebuah kalender meja yang masih menunjukkan bulan Juni tahun sebelumnya.
+
+Ketika laporan tentang "insiden gerakan ritmis tak terkendali yang menyerupai unggas akuatik kutub selatan" mulai membanjiri mejanya, reaksi pertama Bapak Subagyo adalah membentuk Tim Gugus Tugas Khusus Penanganan Insiden Gerakan Anomali Spontan (TGTPIGAS). Rapat pertama TGTPIGAS berlangsung selama empat jam dan menghasilkan keputusan untuk membuat formulir laporan baru (Formulir KSDUFSTTDDTKU/Pinguin/001-Rev.A) dan menjadwalkan rapat berikutnya.
+
+Bapak Subagyo melihat situasi ini bukan sebagai krisis kesehatan masyarakat atau fenomena budaya yang aneh, tetapi sebagai masalah administratif yang kompleks. "Kita perlu data," katanya dalam rapat kedua TGTPIGAS, sambil mengetuk-ngetukkan pulpennya pada salinan Formulir 001-Rev.A. "Berapa rata-rata durasi goyangan? Apakah frekuensinya lebih tinggi pada hari Selasa? Apakah ada korelasi dengan konsumsi tahu gejrot? Kita butuh diagram lingkaran! Kita butuh grafik batang! Kita butuh... rapat evaluasi mingguan!"
+
+Usahanya untuk mengatur kekacauan dengan birokrasi sama efektifnya dengan mencoba menghentikan tsunami dengan saringan teh. Sementara ia sibuk merancang sub-formulir untuk melaporkan jenis alas kaki yang dikenakan saat insiden terjadi, dunia di luar jendelanya semakin tenggelam dalam Goyang Pinguin Mundur.
+
+## Mengungkap Misteri Guano dan Koleksi Pinguin
+
+Tekanan mulai meningkat pada Profesor Rumpelstiltskin. Bukan hanya dari pengguna yang mulai menyadari bahwa tarian mereka bukan pilihan gaya hidup tapi efek samping obat, tetapi juga dari Bapak Subagyo, yang mengiriminya surat resmi setebal 50 halaman (dicetak bolak-balik untuk menghemat kertas, sesuai memo efisiensi terbaru) yang meminta penjelasan ilmiah rinci dan rencana mitigasi, lengkap dengan lampiran formulir yang harus diisi dalam rangkap tujuh.
+
+Dengan enggan, Profesor kembali ke laboratoriumnya, meninggalkan sejenak sketsa portal kaus kaki terbarunya (yang kini melibatkan penggunaan hamster sebagai sumber daya komputasi paralel). Ia menatap sampel lumut Antartika di bawah mikroskop elektron pinjamannya (yang sebenarnya adalah mikroskop mainan anak-anak yang dimodifikasi dengan lensa pembesar kuat dan banyak lakban).
+
+Di sana, di antara struktur seluler lumut yang tampak biasa saja, ia melihat sesuatu yang aneh. Partikel-partikel kecil yang berdenyut samar. Analisis lebih lanjut (menggunakan spektrometer massa darurat yang dibuat dari pemanggang roti tua dan prisma dari lampu gantung bekas) mengungkapkan adanya sekuens protein kompleks yang tidak seharusnya ada di lumut. Sekuens ini, setelah dicocokkan dengan database genetik global (yang ia akses melalui koneksi internet tetangganya secara diam-diam), memiliki kemiripan yang mencengangkan dengan... ya, DNA Pinguin Kaisar. Entah bagaimana, fragmen DNA dari guano itu telah terintegrasi ke dalam lumut, dan enzim yang dihasilkannya memiliki efek psikoaktif ringan pada manusia, secara spesifik memicu jalur saraf yang bertanggung jawab atas... dorongan menari mundur.
+
+"Jadi bukan memori genetik," gumam Profesor. "Hanya... efek samping biokimia yang sangat, sangat spesifik dan tidak mungkin." Ia kemudian teringat koleksi boneka pinguin antiknya yang berjejer rapi di rak di atas meja kerjanya. Ia selalu merasa ada hubungan antara obsesinya pada pinguin dan penemuannya. Tapi ternyata tidak. Koleksi itu hanyalah kebetulan. Umpan palsu yang bahkan ia sendiri percayai. Kebenaran, seperti biasa, jauh lebih aneh dan melibatkan kotoran burung beku.
+
+## Permen Mint Rasa Ikan Teri: Solusi Sementara yang Meragukan
+
+Menghilangkan efek samping ternyata mustahil tanpa menonaktifkan komponen awet muda dari Rejuvinatex 9001™. Dan Profesor Rumpelstiltskin tidak mau melakukan itu. Ia sudah terlanjur memesan mobil sport baru (bekas, tapi tetap saja) dan merencanakan liburan ke konferensi fisika teoritis di Bermuda (lebih untuk pantainya daripada fisikanya).
+
+Jadi, ia mencari solusi lain: penawar sementara. Setelah serangkaian eksperimen yang melibatkan pemberian berbagai zat aneh kepada Schrödinger (yang kini kebal terhadap hampir semua hal kecuali tatapan menghakimi), ia menemukan kombinasi yang anehnya berhasil menekan dorongan menari pinguin: ekstrak pekat dari alga laut dalam (yang berbau amis menyengat) dan menthol sintetik dosis tinggi.
+
+Untuk membuatnya lebih mudah dikonsumsi (dan sedikit menutupi rasa amisnya), ia mencampurkannya ke dalam permen mint keras. Hasilnya adalah "Penawar Goyang Sementara Rumpelstiltskin™" (nama merek masih dalam pengembangan), sebuah permen berwarna hijau keruh dengan rasa dominan ikan teri yang diikuti oleh sensasi dingin membekukan di mulut.
+
+Instruksinya sederhana: kunyah satu permen setiap 3 jam, 14 menit, dan 7 detik sekali (presisi waktu ini, menurut Profesor, krusial untuk menjaga "keseimbangan enzimatis kuantum" dalam tubuh, meskipun sebenarnya ia hanya memilih angka pi karena terdengar ilmiah). Jika dosis terlewat, dorongan Goyang Pinguin Mundur akan kembali dengan kekuatan penuh.
+
+Peluncuran Penawar Goyang Sementara disambut dengan kelegaan sekaligus kebingungan. Orang-orang kini awet muda dan (sebagian besar) bebas dari tarian memalukan, tetapi hidup mereka sekarang diatur oleh alarm pengingat permen mint ikan teri. Industri permen mint ikan teri meledak dalam semalam. Restoran mulai menawarkan hidangan penutup mint ikan teri. Napas kolektif seluruh kota kini beraroma seperti perpaduan aneh antara laut Arktik dan toko ikan.
+
+## Lingkaran Absurditas yang Tak Berujung
+
+#TantanganGoyangPinguinMundur akhirnya mulai kehilangan daya tariknya, digantikan oleh tren viral baru yang melibatkan mencoba menyeimbangkan benda-benda rumah tangga di dagu sambil menyanyikan lagu anak-anak secara terbalik. Namun, warisan Rejuvinatex 9001™ tetap ada.
+
+Jutaan orang di seluruh dunia kini tampak beberapa dekade lebih muda dari usia sebenarnya, tetapi mereka juga membawa kaleng permen mint ikan teri ke mana-mana, dengan cemas melirik jam tangan mereka. Bapak Partikulir Subagyo sedang sibuk merancang Formulir KSDUFSTTDDTKU/PermenMint/001 untuk mendata konsumsi permen mint ikan teri nasional dan potensi dampaknya pada industri perikanan teri lokal. Ia juga berhasil mendorong peraturan baru tentang penetapan "Zona Bebas Goyang Pinguin" di sekitar gedung-gedung pemerintahan, yang ditegakkan oleh petugas khusus yang membawa jaring dan semprotan air (efektivitasnya masih diperdebatkan).
+
+Profesor Algebrius Rumpelstiltskin, meskipun kaya raya, tidak bisa beristirahat. Ia sekarang menerima laporan tentang efek samping baru dari Penawar Goyang Sementara: keinginan tak terkendali untuk mengoleksi tutup botol bekas dan berbicara dengan aksen bajak laut Skandinavia. Ia menghela napas, mengambil papan tulisnya, dan mulai merancang formula untuk obat berikutnya, mungkin serum untuk mengatasi kecanduan tutup botol. Lingkaran absurditas tampaknya akan terus berputar.
+
+Di sebuah pesta amal yang gemerlap, Kanjeng Dimas Ageless, tampak bersinar dalam gaun malamnya, senyum awet mudanya terpampang sempurna. Tiba-tiba, matanya melebar panik. Ia merogoh tas tangannya yang mungil. Di mana permen mint ikan terinya? Alarm di ponselnya berbunyi nyaring, mengingatkannya bahwa waktu 3 jam 14 menitnya hampir habis. Ia merasakan kakinya mulai bergerak gelisah, tumitnya mulai mengetuk-ngetuk lantai marmer dengan ritme yang familier. Oh tidak, tidak di sini, tidak sekarang. Goyang Pinguin Mundur akan segera dimulai.
+
+---
+
+**Illustration:** "An eccentric, slightly disheveled middle-aged scientist (Professor Algebrius Rumpelstiltskin) in a cluttered laboratory filled with bizarre contraptions, strange bubbling beakers, and a prominent collection of antique penguin figurines on a shelf. He is nervously presenting a small, glowing orange vial labeled 'Rejuvinatex 9001™' to a glamorous, overly-youthful socialite (Kanjeng Dimas Ageless) who is mid-penguin-dance-move, awkwardly shuffling backward with flapping arms, while a small, smug-looking lab rat (Schrödinger) wearing tiny goggles watches from a nearby table. The style should be whimsical, detailed, and slightly chaotic, capturing the absurdity of the situation."

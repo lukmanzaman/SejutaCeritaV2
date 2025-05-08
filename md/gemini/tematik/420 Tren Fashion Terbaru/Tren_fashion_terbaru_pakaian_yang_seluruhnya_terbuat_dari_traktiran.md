@@ -1,0 +1,95 @@
+# Mode Manis Memicu Malapetaka Metabolik
+
+## Revolusi Rekah Roti Jahe
+
+Dunia, harus diakui, kadang terasa seperti sepotong roti tawar yang dibiarkan terlalu lama di meja dapur: agak kering, membosankan, dan berpotensi ditumbuhi jamur kebosanan berwarna biru kehijauan yang muram. Lalu, datanglah Agnes Digitabula, menerobos kemonotonan itu laksana meteor berlapis karamel yang menghantam kolam renang berisi jeli rasa jeruk. Agnes bukanlah sekadar desainer fashion; ia adalah seorang visioner, seorang arsitek adiposa, seorang penjahit sukrosa yang berani menantang batas-batas kewarasan—dan juga batas kedaluwarsa.
+
+Tren terbarunya, yang oleh kalangan elite mode dengan napas tertahan disebut sebagai Haute Cukture (sebuah istilah brilian yang entah bagaimana berhasil menggabungkan kemewahan Prancis, kebudayaan tinggi, dan kemungkinan besar, risiko diabetes tipe 2), adalah gebrakan paling signifikan sejak penemuan ritsleting yang bisa menyanyikan lagu mars provinsi. Konsepnya sederhana namun revolusioner: pakaian yang seluruhnya terbuat dari traktiran. Ya, Anda tidak salah baca. Permen, cokelat, biskuit, keripik kentang dengan gerigi paling presisi, marshmallow yang bisa memantul jika dijatuhkan dari ketinggian tertentu, bahkan—konon kabarnya—lapisan tipis dendeng balado untuk koleksi musim gugur/dingin.
+
+"Ini bukan sekadar pakaian," deklamasi Agnes dalam wawancara eksklusif dengan majalah "Vogue Vanila", sambil mengibaskan poninya yang tampaknya terbuat dari pintalan gula kapas berwarna lavender, "Ini adalah pengalaman multisensorik. Anda bisa melihat keindahannya, merasakan teksturnya, mencium aromanya, dan jika keadaan benar-benar mendesak atau Anda melewatkan makan siang, Anda bisa mengunyah ujung lengan baju Anda."
+
+Publik terbelah. Ada yang menganggapnya jenius, pionir yang membawa fashion ke tingkat berikutnya—tingkat di mana lemari pakaian Anda juga berfungsi ganda sebagai lemari kudapan darurat. Ada pula yang, seperti Profesor Quentin Quibble dari Departemen Biokimia Nutrisi Terapan Universitas Negeri Entah Dimana, menganggapnya sebagai puncak kebodohan manusia.
+
+"Kegilaan! Absurditas berpakaian!" seru Profesor Quibble dalam acara gelar wicara pagi murahan "Obrolan Onde-Onde", wajahnya memerah karena kombinasi kejengkelan ilmiah dan pencahayaan studio yang terlalu terang. "Pakaian dari makanan? Apa selanjutnya? Celana dalam dari abon? Topi dari tahu gejrot? Ini adalah undangan terbuka bagi setiap semut, kecoa, tikus, dan organisme oportunistik lainnya dalam radius lima kilometer! Belum lagi potensi bencana dermatologis akibat reaksi alergi terhadap pewarna makanan artifisial nomor 7!"
+
+Tentu saja, suara skeptis seperti Profesor Quibble tenggelam dalam hiruk-pikuk antusiasme publik dan liputan media yang lebih tertarik pada potensi klik daripada potensi infestasi hama. Lagipula, siapa yang peduli pada peringatan tentang ruam kulit ketika Anda bisa memakai gaun malam yang berkilauan terbuat dari ribuan permen jeli berbentuk beruang?
+
+## Debut Barry dan Bencana Burung Dara
+
+Peragaan busana perdana koleksi Haute Cukture Agnes Digitabula adalah acara yang paling ditunggu-tunggu tahun itu, mengalahkan peluncuran ponsel pintar terbaru yang bisa memprediksi cuaca berdasarkan mood penggunanya dan final kejuaraan dunia menatap dinding. Bertempat di sebuah gudang pabrik biskuit tua yang telah direnovasi dengan semprotan cat emas dan aroma vanila sintetis, acara itu dihadiri oleh semua orang penting: sosialita, selebriti, kritikus mode dengan kacamata berbingkai aneh, dan beberapa orang yang tampaknya hanya tersesat mencari toilet umum.
+
+Bintang malam itu, tanpa diragukan lagi, adalah Barry "Basah" Baskoro. Barry bukanlah model konvensional. Tingginya rata-rata, ekspresinya seringkali bingung, dan koordinasinya kadang menyerupai jerapah yang mencoba bermain sepatu roda di atas lapisan es tipis. Namun, Agnes melihat sesuatu dalam dirinya—mungkin kepasrahan di matanya, atau mungkin fakta bahwa Barry adalah satu-satunya model yang bersedia menandatangani kontrak yang klausulnya termasuk potensi "konsumsi tak sengaja bagian dari busana oleh pemakai atau pihak ketiga".
+
+Barry melangkah ke catwalk (yang terbuat dari papan wafer raksasa yang direkatkan, sedikit lengket di beberapa bagian) mengenakan mahakarya pembuka: "Setelan Stik Keju Meleleh Tiga Potongan". Setelan itu, harus diakui, tampak spektakuler di bawah sorotan lampu. Warna oranye keemasan dari stik keju olahan berkilauan, sementara detail kerah dan manset yang terbuat dari remahan keripik jagung memberikan sentuhan tekstural yang berani. Masalah mulai muncul ketika Barry mencapai ujung catwalk. Panas dari lampu sorot mulai melakukan tugasnya. Aroma keju panggang yang samar namun menggoda mulai memenuhi ruangan. Seekor merpati, yang entah bagaimana berhasil menyusup ke dalam gudang (kemungkinan melalui ventilasi yang sama tempat kru katering menyelundupkan sosis koktail tanpa izin), menukik turun dan mencoba mematuk dasi kupu-kupu Barry yang terbuat dari pretzel kering.
+
+Barry, yang refleksnya lebih lambat dari pertumbuhan lumut di batu, hanya bisa terkesiap kaget. Kepanikan kecil terjadi. Merpati itu berhasil mencuri sebagian kecil pretzel sebelum diusir oleh seorang petugas keamanan yang mengayunkan tas tangan berbahan kulit imitasi dengan panik. Barry, sedikit terguncang dan kini dengan dasi yang compang-camping, mencoba berjalan kembali dengan gaya, tetapi kakinya terpeleset sedikit pada lelehan keju yang mulai menetes dari ujung celananya.
+
+Komentator mode di barisan depan berbisik-bisik. "Berani," gumam satu. "Interaktif," kata yang lain. "Apakah asuransinya mencakup serangan unggas?" tanya yang ketiga, lebih praktis.
+
+Puncak penampilan Barry adalah "Gaun Malam Gula Kapas Nebula", sebuah kreasi etereal berwarna merah muda dan biru pucat yang tampak seperti awan kosmik yang bisa dimakan. Gaun itu begitu halus sehingga Agnes harus menggunakan perekat khusus yang baru dikembangkannya, "Perekat Permanis 5000", sebuah formula rahasia yang diklaim mampu menahan ikatan molekuler antara marshmallow mini dan permen lolipop dalam kondisi badai sekalipun. "Kekuatannya legendaris," bisik Agnes kepada asistennya sebelum acara, "bisa merekatkan dua politisi yang berseberangan pandangan, setidaknya sampai waktu minum teh." Detail kecil ini, tentu saja, tampak tidak penting saat itu, hanya gumaman teknis di tengah kemewahan.
+
+Barry berjalan dengan sangat hati-hati, takut embusan napasnya sendiri akan meluruhkan mahakarya itu. Penonton menahan napas. Saat itulah, seekor anjing pudel milik seorang sosialita—seekor makhluk berbulu putih dengan pita merah muda yang ironisnya serasi dengan gaun Barry—berhasil lepas dari pangkuan pemiliknya, berlari ke catwalk, dan dengan gembira mulai menjilati ujung gaun gula kapas itu.
+
+Agnes Digitabula, dari belakang panggung, hanya tersenyum tipis. "Lihat?" katanya pada asistennya yang pucat pasi. "Bahkan hewan pun menghargai seni sejati."
+
+Narator acara ini (yang, perlu dicatat, mungkin menerima sejumlah besar voucher permen gratis dari tim promosi Agnes) kemudian menulis dalam laporannya: "Sebuah peragaan busana yang mendobrak batas, di mana interaksi tak terduga antara fauna urban dan adibusana menciptakan dialog artistik yang memprovokasi pemikiran tentang hubungan kita dengan alam... dan juga dengan karbohidrat."
+
+## Kegilaan Kalori dan Perang Permen
+
+Seperti yang sering terjadi pada ide-ide yang berada di persimpangan antara kejeniusan dan kegilaan total, Haute Cukture meledak menjadi fenomena global. Dalam semalam, rak-rak supermarket dijarah bukan untuk konsumsi, tetapi untuk kreasi busana. Instagram dibanjiri dengan foto-foto remaja yang mencoba membuat rompi dari keripik kentang (dengan tingkat keberhasilan bervariasi, tergantung pada kelembaban udara dan tingkat pengendalian diri pemakainya) dan para ayah yang mencoba membuat topi dari biskuit jahe untuk pesta kostum kantor (seringkali berakhir dengan topi yang hancur dan lantai dapur yang lengket).
+
+Tentu saja, masalah mulai bermunculan seperti jamur di musim hujan (atau, lebih tepatnya, seperti semut di tumpahan sirup). Laporan tentang orang-orang yang pakaian cokelatnya meleleh saat menunggu bus di bawah terik matahari menjadi berita harian. Pantai-pantai tertentu harus mengeluarkan peringatan resmi setelah serangkaian insiden di mana burung camar, yang tampaknya telah mengembangkan rasa untuk fashion tinggi (atau setidaknya untuk biskuit kelapa), menyerang para pemakai "Bikini Biskuit Kelapa" dengan presisi militer. Di sebuah kota kecil di pedalaman, seluruh pesta pernikahan berubah menjadi bencana lengket ketika gaun pengantin wanita, yang terbuat dari lapisan marshmallow panggang, secara tidak sengaja terbakar oleh lilin altar.
+
+Profesor Quibble menjadi bintang media dadakan. Wajahnya muncul di mana-mana, dari program berita malam hingga podcast tentang teori konspirasi (di mana ia dengan enggan harus menjelaskan mengapa pakaian dari permen bukan bagian dari plot pemerintah untuk mengendalikan pikiran melalui asupan gula berlebih).
+
+"Ini adalah epidemi kebodohan berpakaian!" gemuruhnya dalam sebuah debat televisi melawan Koko Krunchinski, seorang desainer saingan Agnes yang berspesialisasi dalam pakaian berbahan dasar sereal sarapan ("Rasakan Kerenyahan Gaya Anda!"). "Pakaian ini tidak higienis! Menarik hama! Dan secara nutrisi, ini adalah mimpi buruk! Bayangkan saja indeks glikemik dari jaket yang terbuat dari permen karamel!"
+
+"Ah, Profesor," balas Krunchinski dengan senyum licin, sambil membetulkan kerah kemejanya yang terbuat dari sereal jagung berlapis gula, "Anda terlalu terpaku pada kepraktisan. Fashion adalah tentang ekspresi, tentang seni, tentang... kerenyahan!"
+
+Agnes Digitabula sendiri tampak tidak terpengaruh oleh kontroversi tersebut. Dia terlalu sibuk mempersiapkan koleksi berikutnya ("Musim Semi Permen Keras") dan menangkis upaya peniruan dari desainer seperti Krunchinski dan Leni Lolipopova, yang meluncurkan lini "Pakaian Lolipop Murah Meriah" yang dikritik karena menggunakan pemanis buatan berkualitas rendah dan pewarna yang luntur saat hujan.
+
+Narator kita, yang tampaknya semakin bias seiring berjalannya waktu (dan mungkin setelah menerima pasokan cokelat batangan seumur hidup), lebih fokus pada aspek persaingan industri ini. "Drama di dunia Haute Cukture semakin memanas," tulisnya dalam kolom gosip mode, "Siapakah yang akan menjadi Ratu Gula sejati? Akankah inovasi orisinal Agnes Digitabula bertahan melawan gempuran imitasi murahan? Dan pertanyaan yang paling penting: apakah kancing permen rasa asam lebih cocok untuk acara formal daripada kancing cokelat susu?" Fokusnya jelas teralihkan dari masalah yang sebenarnya, seperti kawanan lebah yang dilaporkan mulai mengikuti seorang pria yang mengenakan topi bowler dari permen madu.
+
+Salah satu kreasi Agnes yang paling kontroversial dalam koleksi ini adalah sebuah jaket bomber edisi terbatas yang dibuat dari permen karet rasa durian. Baunya, menurut deskripsi produk, adalah "perpaduan unik antara surga tropis dan kaus kaki yang terlupakan di gym". Jaket ini, meskipun aneh, terjual habis dalam hitungan menit, kebanyakan dibeli oleh kolektor barang aneh dan orang-orang yang ingin memastikan tidak ada yang mau duduk di sebelah mereka di transportasi umum. Sedikit yang menyadari potensi daya tarik aromatik jaket ini bagi fauna lokal tertentu.
+
+## Gala Gemerlap Glukosa: Klimaks Lengket
+
+Puncak dari semua kegilaan ini adalah Gala Gemerlap Glukosa tahunan, acara penghargaan paling bergengsi di industri makanan ringan dan fashion (sebuah industri gabungan yang baru terbentuk dan masih sedikit membingungkan secara regulasi). Agnes Digitabula dijadwalkan menerima penghargaan "Inovator Dekade Ini" (atau mungkin "Pengganggu Metabolisme Dekade Ini", tergantung sudut pandang Anda).
+
+Untuk acara spesial ini, Agnes menciptakan mahakarya pamungkas untuk model kesayangannya, Barry Baskoro: "Jas Hujan Licorice Hitam Mengkilap dengan Aksen Permen Karet Rasa Durian". Jas hujan ini tampak mengesankan—gelap, misterius, dengan kilau basah yang aneh dan tonjolan-tonjolan kenyal berwarna hijau pucat dari permen karet durian yang ditempatkan secara strategis di bahu dan kerah. Semuanya direkatkan dengan Perekat Permanis 5000 dalam jumlah yang sangat banyak. "Ini akan menahan apa pun," Agnes meyakinkan Barry yang tampak gugup. "Angin topan, tsunami kecil, bahkan kritikus mode paling asam."
+
+Ballroom hotel mewah tempat gala diadakan dipenuhi oleh para tamu yang mengenakan kreasi Haute Cukture terbaik mereka. Udara terasa berat dengan campuran parfum mahal dan aroma manis yang samar-samar memualkan. Kelembaban ruangan, akibat napas kolektif ratusan orang dan sistem pendingin udara yang bekerja terlalu keras (atau mungkin menyerah pada tekanan gula), mulai memberikan efeknya. Permukaan pakaian mulai terasa lengket. Beberapa tamu terlihat diam-diam mencoba melepaskan lengan baju mereka yang menempel di taplak meja atau, dalam satu kasus yang sangat disayangkan, di rambut palsu tamu lain.
+
+Saat Agnes dipanggil ke panggung untuk menerima penghargaannya, tepuk tangan meriah (sedikit teredam oleh tangan yang lengket) memenuhi ruangan. Barry berdiri di samping panggung, berkilauan dalam jas hujan licorice-nya, mencoba tersenyum percaya diri meskipun aroma durian yang kuat mulai menarik perhatian beberapa lalat buah yang tampaknya menyelinap masuk bersama nampan canapé.
+
+Di sinilah segalanya mulai berjalan sangat, sangat salah.
+
+Pertama, seekor lebah besar, yang mungkin tertarik oleh aroma bunga di tengah meja atau mungkin oleh gaun seorang wanita yang seluruhnya terbuat dari permen madu, terbang masuk melalui jendela yang sedikit terbuka. Lebah itu berdengung panik sejenak sebelum mendarat di salah satu kancing permen karet durian di bahu Barry. Barry membeku.
+
+Kemudian, dari bawah panggung, muncul seekor tikus got. Bukan tikus kecil yang pemalu, tetapi tikus got veteran berukuran terhormat dengan tatapan mata yang menunjukkan bahwa ia telah melihat (dan mungkin mengunyah) banyak hal dalam hidupnya. Tikus itu, kemungkinan besar tertarik oleh aroma keju samar yang masih melekat pada sepatu Barry dari peragaan busana sebelumnya (atau mungkin hanya ingin mencari tempat berlindung dari kekacauan di luar), berlari melintasi panggung.
+
+Ini memicu reaksi berantai. Seorang wanita menjerit, menumpahkan segelas minuman bersoda rasa anggur ke gaun permen kapas seorang pria di sebelahnya, menyebabkan gaun itu menyusut menjadi gumpalan lengket berwarna ungu. Kepanikan mulai menyebar.
+
+Namun, pukulan telak datang dari arah yang tak terduga. Aroma permen karet durian dari jas hujan Barry, yang diperkuat oleh panas dan kelembaban ruangan, telah mencapai hidung yang sangat sensitif di luar gedung. Sekawanan musang, yang biasanya menghabiskan malam mereka mengobrak-abrik tempat sampah restoran terdekat, tiba-tiba mendeteksi aroma surga durian yang tak tertahankan. Dipimpin oleh seekor musang jantan alfa dengan bekas luka di moncongnya, gerombolan itu menyerbu masuk melalui pintu layanan yang secara tidak sengaja dibiarkan terbuka oleh seorang pelayan yang sedang menyelinap keluar untuk merokok (rokok rasa cokelat mint, tentu saja).
+
+Kekacauan absolut meletus. Para tamu berteriak dan berlarian, pakaian traktiran mereka menjadi penghalang lengket yang mematikan. Orang-orang terpeleset di atas lelehan cokelat dan permen yang jatuh. Musang-musang berlarian liar, memanjat meja dan tamu dalam upaya mereka untuk mencapai sumber aroma durian yang menggiurkan: Barry Baskoro.
+
+Barry mencoba melarikan diri, tetapi Perekat Permanis 5000 terbukti terlalu kuat. Jas hujan licorice-nya menempel erat padanya. Ketika ia mencoba merobeknya, ia hanya berhasil membuat lapisan licorice menempel lebih erat ke kulitnya. Seekor musang berhasil melompat ke punggungnya, cakarnya tersangkut di permen karet durian. Barry melolong.
+
+Agnes Digitabula, berdiri di panggung dengan piala di tangan, menyaksikan kerajaannya runtuh dalam badai bulu, gula, dan kepanikan hewan pengerat. "Sabotase!" teriaknya. "Ini pasti ulah Koko Krunchinski! Atau mungkin kelompok lobi anti-gula!"
+
+Petugas keamanan hotel, yang tidak dilatih untuk menangani serangan musang yang dipicu oleh fashion, sama sekali tidak berguna. Beberapa dari mereka bahkan pakaiannya sendiri (seragam edisi khusus malam itu, dengan epolet dari biskuit marie) mulai rontok atau dimakan oleh tamu yang panik.
+
+## Aftermath Manis Pahit
+
+Keesokan paginya, berita tentang "Malapetaka Gala Glukosa" mendominasi media. Foto-foto ballroom yang porak-poranda, dengan sisa-sisa pakaian traktiran yang lengket menempel di mana-mana seperti karya seni abstrak yang gagal, menjadi viral. Tren Haute Cukture runtuh secepat souffle yang baru keluar dari oven. Toko-toko obral menjual sisa-sisa pakaian traktiran dengan diskon besar-besaran, kebanyakan dibeli oleh seniman kolase atau orang-orang yang membutuhkan umpan semut dalam jumlah industri.
+
+Profesor Quentin Quibble tampil di semua acara pagi, wajahnya bersinar dengan kepuasan ilmiah. "Sudah saya bilang," katanya berulang kali, menjadi semacam pahlawan rakyat yang lelah tapi benar. "Akal sehat akhirnya menang melawan kegilaan kalori."
+
+Nasib Agnes Digitabula tidak jelas. Beberapa laporan mengatakan dia terlihat terakhir kali mencoba merekatkan kembali reputasinya (dan beberapa pecahan permen keras) di sebuah studio terpencil. Yang lain mengklaim dia telah beralih ke desain furnitur yang bisa dimakan. Narator kita, dalam kolom terakhirnya tentang topik tersebut, menyalahkan "akustik ruangan yang buruk" dan "energi negatif dari para kritikus" atas bencana tersebut, sama sekali mengabaikan fakta bahwa mendandani orang dengan makanan mungkin memang bukan ide yang bagus sejak awal.
+
+Dan Barry "Basah" Baskoro? Dia ditemukan beberapa jam setelah kekacauan mereda, terjebak di toilet pria. Jas hujan licorice-nya, berkat kekuatan Perekat Permanis 5000 yang legendaris, telah menempelkannya dengan kuat ke dudukan toilet porselen. Dia dikerumuni oleh koloni semut yang sangat bahagia dan beberapa musang yang kelelahan namun puas. Butuh tim spesialis (dan pelarut industri dalam jumlah besar) untuk membebaskannya. Konon katanya, dia memutuskan untuk banting setir menjadi pustakawan. Setidaknya buku tidak akan mencoba memakannya. Atau menarik perhatian musang lapar. Kecuali mungkin buku resep durian.
+
+---
+
+**Illustration:** "A chaotic, disastrous fashion gala scene. In the center, a panicked, clumsy male model (Barry Baskoro) is wearing a shiny black licorice raincoat studded with sticky green durian-flavored bubblegum pieces. Several aggressive-looking civets (musang) are clambering onto him, attracted by the durian smell. Guests in bizarre candy and snack-based outfits are running in panic in the background, slipping on melted chocolate puddles, swatting at oversized insects (bees, flies). The ballroom is trashed, with remnants of food-clothing stuck everywhere. The overall tone is absurd, comical, and sticky. Style: detailed cartoonish realism, evoking a sense of Douglas Adams-esque chaos."

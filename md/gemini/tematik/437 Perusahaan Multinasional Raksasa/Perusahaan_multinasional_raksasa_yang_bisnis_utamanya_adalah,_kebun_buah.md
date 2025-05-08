@@ -1,0 +1,109 @@
+# Laporan Investigasi Mangga Cekikikan Divisi Tujuh
+
+## Prolog Departemen Kelengkungan Pisang
+
+Raden Mas Pringgodigdo Sastroatmojo IV, atau Pringgo bagi mereka yang tidak punya waktu tiga menit untuk menyebut nama lengkapnya (yang mana adalah semua orang di AgriMega BioHolistik Internasional Dinamis, atau AMBINGIN), sedang menatap layar komputernya dengan intensitas yang biasanya diperuntukkan bagi kode peluncuran nuklir atau resep rahasia sambal terasi nenek buyut. Di layar terpampang grafik pai tiga dimensi berputar yang menggambarkan 'Tingkat Kepuasan Pelanggan Terhadap Indeks Kebahagiaan Jeruk Navel Kuartal Ini'. Grafiknya berwarna-warni cerah, tapi angkanya, oh, angkanya suram. Ada penurunan 0.002% dalam 'Sensasi Senang Ringan yang Bertanggung Jawab Secara Sosial'. Bencana.
+
+Pringgo bekerja di Divisi Standardisasi Kelengkungan Pisang. Pekerjaan yang, sejujurnya, terdengar jauh lebih menarik daripada kenyataannya. Kenyataannya melibatkan penggaris busur derajat digital, rapat mingguan tentang 'Implikasi Filosofis Sudut Optimum', dan sesekali, mimpi buruk tentang pisang lurus sempurna yang mengejarnya di koridor kantor yang tak berujung. AMBINGIN, tentu saja, bukan sekadar perusahaan buah biasa. Itu adalah entitas korporat raksasa yang cabangnya menjalar seperti akar pohon beringin ke setiap aspek kehidupan modern, meskipun tidak ada yang benar-benar yakin apa sebenarnya yang mereka lakukan. Brosur perusahaan berbicara tentang "Solusi Agrikultural Sinergis Holistik", "Optimalisasi Ekosistem Bio-Emosional", dan "Menumbuhkan Masa Depan, Satu Buah Sekaligus". Kebanyakan karyawan, termasuk Pringgo, hanya tahu bahwa gaji mereka masuk tepat waktu dan kantin menyajikan nasi goreng dengan tingkat keabsurdan bumbu yang konsisten.
+
+Hari itu dimulai seperti biasa: dengan memo antar-departemen yang dikirim melalui sistem tabung pneumatik perusahaan yang rumit dan berisik. Sistem ini, sebuah peninggalan dari era optimisme teknologi yang berlebihan, melesatkan kapsul-kapsul logam berisi dokumen (dan kadang-kadang, secara tidak sengaja, sandwich bekal karyawan yang kurang beruntung) dengan kecepatan mendekati suara desingan nyamuk paling menyebalkan di dunia. Pringgo baru saja menerima kapsul berisi 'Pembaruan Prosedur Pemilahan Bintik Apel Fuji Versi 7.3b (Revisi Minor)' ketika telepon interkom di mejanya berbunyi dengan nada mendesak yang biasanya hanya digunakan untuk kebakaran, invasi alien skala kecil, atau kehabisan kopi di pantry eksekutif.
+
+"Pringgodigdo Sastroatmojo Empat?" Suara di ujung sana terdengar tegang, seperti kawat piano yang ditarik terlalu kencang di atas jurang birokrasi. Itu suara Pak Tertekan, Wakil Presiden Divisi Pengawasan Krisis Minor dan Kepanikan Terstruktur.  
+"Siap, Pak!" jawab Pringgo, refleksnya yang terlatih bertahun-tahun di bawah tekanan tenggat waktu laporan kelengkungan pisang membuatnya duduk tegak.  
+"Segera ke kantor saya. Situasi... berbuah." Klik. Panggilan terputus.
+
+Pringgo menelan ludah. 'Berbuah' dalam jargon AMBINGIN bisa berarti apa saja, mulai dari panen durian yang terlalu antusias hingga insiden diplomatik internasional yang melibatkan alpukat yang bisa memprediksi pasar saham (itu pernah terjadi sekali, membuat Divisi Humas bekerja lembur selama tiga minggu penuh). Sambil merapikan dasinya yang bermotif grafik batang, Pringgo mengambil satu barang penting dari lacinya: Sendok Garpu Penstabil (Stabilizer Spork) AMBINGIN edisi korporat. Alat makan aneh ini, terbuat dari paduan titanium ringan dengan lampu LED kecil yang berkedip-kedip tanpa alasan jelas, diberikan kepada semua karyawan tingkat menengah ke atas. Konon dirancang untuk "menetralisir fluktuasi emosional minor" saat sesi wajib 'Pencicipan Buah Pengembangan Mood' – sebuah aspek pekerjaan di AMBINGIN yang lebih suka tidak dipikirkan Pringgo. Dia menyelipkannya ke saku kemeja, lebih karena kebiasaan daripada keyakinan akan fungsinya.
+
+## Pengarahan Krisis dan Misteri Mangga Cekikikan
+
+Kantor Pak Tertekan berada di lantai 42, sebuah area yang dikenal secara internal sebagai 'Zona Keputusan Konsekuensial'. Karpetnya lebih tebal, udaranya lebih dingin, dan ketegangan bisa diiris dengan pisau mentega (meskipun AMBINGIN mungkin akan memiliki prosedur standar untuk itu juga). Pak Tertekan sedang mondar-mandir di depan jendela panoramik yang menghadap kebun percobaan hidroponik di atap gedung sebelah, tempat para ilmuwan berjas lab terlihat sedang berdebat sengit dengan sekelompok tomat ceri yang tampak curiga.
+
+"Pringgo," kata Pak Tertekan tanpa berbalik, suaranya bergema di ruangan yang sunyi itu. "Kita punya masalah. Masalah mangga."  
+Pringgo mencatat dalam hati: Kategori Krisis – Buah Tropis, Sub-Kategori – Mangga. Prosedur Operasi Standar (POS) mana yang berlaku? Apakah ini melibatkan varietas Harum Manis atau Gedong Gincu? Detail itu penting.  
+"Siap, Pak. Spesifikasi masalah?" tanya Pringgo, mengeluarkan buku catatan kecil dan pena multifungsi (yang juga berfungsi sebagai penunjuk laser dan pengupas jeruk darurat).
+
+Pak Tertekan akhirnya berbalik. Wajahnya pucat, matanya berkedut. "Mangga Cekikikan. Varietas Eksperimental 7-Gamma. Mereka... bocor."  
+Pringgo mengerutkan kening. AMBINGIN, dalam kebijaksanaannya yang tak terbatas, memang memiliki divisi rahasia: Departemen Rekayasa Bio-Emosional. Mereka tidak hanya menanam buah; mereka menanam perasaan. Apel yang membuat Anda merasa nostalgia samar tentang liburan masa kecil yang tidak pernah Anda alami. Pisang yang menanamkan keyakinan tak tergoyahkan pada teori konspirasi reptilian. Dan, tentu saja, Mangga Cekikikan, yang dirancang untuk menimbulkan tawa tak terkendali dan tak henti-hentinya pada siapa saja yang memakannya. Tujuannya? Konon untuk "meningkatkan moral di sektor layanan pelanggan yang penuh tekanan". Hasilnya? Subjek uji coba seringkali harus dibawa ke unit medis karena dehidrasi akibat tertawa terlalu keras.
+
+"Bocor, Pak?" ulang Pringgo. "Seberapa parah?"  
+"Parah sekali!" Pak Tertekan membanting tinjunya ke meja mahoni yang kokoh (dengan lapisan anti-getar, sesuai standar AMBINGIN). "Mereka muncul di pasar gelap! Di pesta-pesta liar! Kemarin, seorang anggota dewan kota dilaporkan tertawa terbahak-bahak selama tiga jam non-stop saat rapat anggaran setelah secara tidak sengaja memakan rujak yang terkontaminasi! Ini bencana PR! Reputasi kita sebagai penyedia solusi emosional yang stabil dan dapat diprediksi bisa hancur!"
+
+Pringgo merasa sedikit pusing. Ini jauh di luar lingkup kelengkungan pisang. "Tugas saya, Pak?"  
+"Investigasi! Cari tahu siapa yang membocorkannya, bagaimana caranya, dan hentikan! Sumber daya perusahaan ada di tanganmu. Mulai dari Keamanan. Laporkan langsung padaku. Dan Pringgo..." Pak Tertekan mencondongkan tubuh ke depan, matanya menyipit. "Kegagalan bukan pilihan. Ini menyangkut... kuartal berikutnya."
+
+Pringgo mengangguk kaku. Ancaman paling mengerikan di dunia korporat. Dia meninggalkan kantor Pak Tertekan dengan perasaan campur aduk antara gentar dan sensasi aneh yang mungkin bisa digambarkan sebagai 'semangat investigatif yang dibumbui kepanikan birokratis'. Dan dia merasa tabung-tabung pneumatik yang melesat di langit-langit koridor tampak sedikit... lebih menggembung hari ini.
+
+## Investigasi Dimulai: Kamuflase, Merpati, dan Metafora Buah
+
+Pintu masuk Departemen Keamanan AMBINGIN lebih mirip pintu masuk ke bunker rahasia di tengah hutan hujan Amazon daripada bagian dari gedung perkantoran modern. Semuanya dicat dengan pola kamuflase digital yang rumit, termasuk pot tanaman, dispenser air, dan bahkan kursi tamu. Pringgo hampir tersandung tempat sampah yang menyamar dengan sangat baik sebagai semak belukar kantor.
+
+Kepala Keamanan, Pak Bleguk, adalah seorang pria kekar dengan kumis melintang yang bisa menampung koloni kecil semut. Dia mengenakan seragam kamuflase lengkap, meskipun latarnya adalah dinding kantor bermotif kamuflase. Efeknya, dia tampak seperti kepala dan tangan melayang di tengah kekacauan piksel hijau dan coklat. Pak Bleguk adalah mantan atlet renang indah nasional yang beralih karir setelah insiden internasional yang melibatkan bebek karet dan lagu kebangsaan yang salah diputar. Dia membawa disiplin dan kecurigaan dari karir sebelumnya ke pekerjaan barunya.
+
+"Ah, Pringgodigdo!" sapa Pak Bleguk, suaranya bergema seolah dari dasar kolam renang. "Sudah dengar tentang insiden mangga. Operasi internal, jelas. Saya curiga ini kerjaan merpati."  
+Pringgo berkedip. "Merpati, Pak?"  
+"Tentu saja!" Pak Bleguk menunjuk ke jendela yang juga dilapisi film kamuflase. "Mereka selalu mengawasi. Mata-mata industri yang sempurna. Terlatih, licik, dan bisa buang air besar di mobil direksi tanpa menimbulkan kecurigaan. Saya sedang mengembangkan protokol anti-merpati baru yang melibatkan jaring tak terlihat dan umpan roti lapis yang diresapi obat tidur ringan."
+
+Pringgo mencoba mengarahkan pembicaraan kembali ke mangga. "Apakah ada laporan aktivitas mencurigakan di sekitar fasilitas penyimpanan atau laboratorium Bio-Emosional, Pak?"  
+"Banyak!" kata Pak Bleguk antusias. "Ada laporan tentang suara cekikikan aneh dari ventilasi udara Sektor 7. Ada juga peningkatan signifikan dalam penggunaan selotip di Departemen Logistik – mencurigakan! Dan kemarin, salah satu penjaga saya melihat bayangan berbentuk mangga melompat dari atap. Mungkin merpati yang menyamar."
+
+Pringgo mencatat: 'Ventilasi Sektor 7', 'Selotip Logistik', 'Merpati Pelompat Berbentuk Mangga'. Ini akan menjadi laporan yang menarik. Dia memperhatikan sistem tabung pneumatik yang juga melintasi langit-langit kantor Keamanan. Satu kapsul melesat lewat dengan suara gedebuk yang aneh, seolah isinya bukan hanya kertas.  
+"Sistem tabung itu, Pak," kata Pringgo. "Apakah sering digunakan untuk mengirim barang selain dokumen?"  
+Pak Bleguk melambai acuh. "Ah, pipa-pipa itu. Mimpi buruk logistik. Selalu macet, selalu berisik. Kadang-kadang memo sampai agak penyok atau basah. Kemarin saya menerima laporan anggaran yang berbau samar seperti... yah, seperti buah tropis yang terlalu matang. Tapi itu standar AMBINGIN, kan? Ketidakefisienan yang terstruktur." Dia terkekeh.
+
+Pringgo berterima kasih kepada Pak Bleguk atas waktunya (dan atas peringatan tentang merpati) dan melanjutkan perjalanannya ke jantung masalah: Departemen Rekayasa Bio-Emosional.
+
+Laboratorium Dr. Isabella Wurjantoro adalah pemandangan yang surealis. Tanaman merambat dengan buah-buahan bercahaya aneh tumbuh di sepanjang dinding. Udara dipenuhi aroma campuran bunga melati, pupuk kompos, dan ozon. Di tengah ruangan, Dr. Wurjantoro, seorang wanita dengan rambut seputih salju yang ditata seperti sarang burung kolibri dan mata yang bersinar dengan kecerdasan eksentrik, sedang memimpin paduan suara buah kiwi yang berdengung dalam harmoni empat bagian.
+
+"Ah, Tuan Sastroatmojo!" seru Dr. Wurjantoro ketika melihat Pringgo, menghentikan paduan suara kiwi dengan lambaian tangan dramatis. "Datang untuk mengagumi simfoni fotosintesis? Atau mungkin tertarik pada potensi terapeutik nanas pemurung kami?"  
+"Sebenarnya, Dr. Wurjantoro," Pringgo memulai, merasa sedikit tidak nyaman di bawah tatapan intens sang ilmuwan (dan tatapan kosong dari beberapa jeruk bali di dekatnya), "Saya sedang menyelidiki kebocoran Mangga Cekikikan."
+
+Ekspresi Dr. Wurjantoro berubah muram. "Ah, Mangifera Hilaritas Gamma-7. Kreasi saya yang paling... bersemangat. Seperti anak remaja yang berbakat tapi sulit diatur. Potensinya luar biasa, tapi kestabilannya... seperti souffle di tengah gempa bumi."  
+"Apakah ada kemungkinan mereka... bocor dari sini, Dokter?" tanya Pringgo hati-hati.  
+Dr. Wurjantoro tertawa, suara sopran yang mengejutkan. "Dari laboratorium saya? Tidak mungkin! Keamanan di sini setara benteng pertahanan! Setiap enzim dipantau, setiap spora dihitung. Tidak, tidak. Kebocoran ini pasti terjadi di rantai pasok emosi." Dia menunjuk ke arah sistem tabung pneumatik yang melesat masuk dan keluar dari labnya, membawa sampel buah dan data. "Logistik, Tuan Sastroatmojo. Di situlah kerapuhan sistem terungkap. Seperti kulit pisang yang terlalu matang, mudah tergelincir!"
+
+Pringgo memperhatikan tabung-tabung itu. Satu kapsul yang baru tiba tampak sedikit menggembung di bagian tengah dan meninggalkan jejak cairan lengket berwarna kuning di lantainya saat seorang asisten lab membawanya pergi. Dr. Wurjantoro tampaknya tidak memperhatikan, sibuk menjelaskan teori terbarunya tentang bagaimana frekuensi tawa manusia dapat mempengaruhi pematangan buah beri.
+
+## Eskalasi, Selotip, dan Teori Konspirasi Pneumatik
+
+Hari-hari berikutnya adalah kabut rapat, memo, dan grafik pai yang semakin membingungkan. Situasi Mangga Cekikikan memburuk. Sebuah video viral menunjukkan seekor kucing mengejar ekornya sendiri sambil tertawa histeris (ternyata pemiliknya menumpahkan jus mangga eksperimental ke makanannya). Harga saham AMBINGIN mulai menunjukkan 'fluktuasi minor yang mengkhawatirkan'. Pak Tertekan menelepon Pringgo setiap jam, suaranya semakin mirip kuku yang digoreskan di papan tulis.
+
+Sementara itu, sekretaris Pringgo, Siti Polikrom, seorang wanita yang biasanya efisien dan tabah seperti batu kali, mulai menunjukkan perilaku aneh. Suatu hari dia datang bekerja dengan mengenakan topi sombrero dan bersikeras berkomunikasi hanya melalui pantomim. Keesokan harinya, dia menangis tersedu-sedu karena staplesnya habis. Pringgo, dengan setia mengikuti Bab 7, Sub-bagian 12, Paragraf 3 dari manual 'Manajemen Sinergi Interpersonal Karyawan AMBINGIN', mencoba menawarkan 'umpan balik konstruktif berbasis empati' dan menyarankan sesi meditasi kesadaran penuh menggunakan aplikasi korporat (yang ironisnya, sering crash). Dia curiga Siti mungkin secara tidak sengaja mengonsumsi salah satu buah mood dari keranjang buah kantor yang selalu tampak penuh secara misterius.
+
+Fokus investigasi Pringgo bergeser ke Departemen Logistik dan Distribusi, tempat teori Pak Bleguk tentang selotip dan pengamatan Dr. Wurjantoro tentang rantai pasok bertemu. Departemen Logistik adalah sebuah gua raksasa yang dipenuhi ban berjalan, forklift yang bergerak tak menentu, dan tumpukan kotak berlabel samar seperti "Produk Agrikultural Mudah Rusak - Tangani Dengan Tingkat Kecemasan Sedang". Di jantung kekacauan ini adalah Hub Pusat Sistem Tabung Pneumatik, jaringan pipa kusut yang tampak seperti usus logam raksasa.
+
+Di sinilah Pringgo mulai memperhatikan pola yang mengganggu. Kapsul-kapsul tabung pneumatik yang ditujukan untuk 'Pengiriman Eksternal - Alamat Tidak Spesifik' tampak jauh lebih berat dan lebih... bulat daripada yang seharusnya berisi memo atau laporan. Beberapa bahkan mengeluarkan suara gedebuk-cekikik samar saat melesat di atas kepala. Para pekerja logistik, yang semuanya tampak menderita kelelahan kronis dan overdosis kafein, hanya mengangkat bahu ketika ditanya.
+
+"Oh, pipa-pipa itu," kata seorang supervisor bernama Slamet Gundul, sambil menempelkan label 'Mudah Terguncang Secara Emosional' pada peti berisi buah naga. "Selalu aneh. Kadang memo datang basah, kadang berbau manis. Kemarin ada kapsul macet, pas dibuka isinya... yah, bukan memo. Tapi manajemen bilang itu 'anomali operasional yang dapat diterima'. Siapa saya untuk membantah?" Dia menunjuk ke tumpukan besar gulungan selotip di sudut. "Setidaknya kami tidak pernah kehabisan selotip."
+
+Pringgo berdiri di tengah hiruk pikuk logistik, aroma samar mangga matang menggelitik hidungnya. Dia melihat kapsul-kapsul melesat melalui pipa transparan di beberapa bagian. Dia melihat bentuk-bentuk bulat berwarna kuning kehijauan di dalamnya. Dia melihat para pekerja dengan acuh tak acuh mengabaikannya. Pak Bleguk salah tentang merpati. Dr. Wurjantoro benar tentang rantai pasok. Masalahnya bukan kebocoran; ini adalah penyelundupan massal yang terang-terangan, tersembunyi di depan mata semua orang di balik lapisan tebal birokrasi dan ketidakpedulian yang disengaja. Mangga-mangga itu dikirim keluar melalui sistem memo internal perusahaan!
+
+## Klimaks di Hub Pneumatik dan Fungsi Tak Terduga Spork
+
+Kesadaran itu menghantam Pringgo seperti durian jatuh dari pohon (sebuah metafora yang sering digunakan di AMBINGIN, biasanya diikuti dengan formulir klaim asuransi). Dia harus bertindak cepat. Mengikuti intuisinya (sebuah konsep yang biasanya dia tekan demi kepatuhan pada prosedur), Pringgo menyelinap ke ruang kontrol Hub Pneumatik utama. Ruangan itu, anehnya, kosong kecuali seorang teknisi junior yang sedang asyik bermain game di ponselnya sambil sesekali menendang konsol yang mengeluarkan percikan api.
+
+Di panel kontrol utama, layar menunjukkan aliran tabung yang stabil ke alamat eksternal misterius bernama 'Distributor Tawa Global'. Dan saat itu, Pringgo melihatnya: dua pekerja logistik yang tampak gugup sedang memasukkan mangga-mangga ranum ke dalam kapsul pneumatik besar, menempelinya dengan label 'Memo Sangat Mendesak - Perihal: Statistik Kelembaban Udara Gudang', dan memasukkannya ke dalam peluncur tabung.
+
+"Hei! Anda!" teriak Pringgo, mencoba terdengar berwibawa meskipun jantungnya berdebar kencang.  
+Kedua pekerja itu terkejut. Salah satunya secara tidak sengaja menjatuhkan sekantong mangga. Buah-buah itu menghantam lantai dan, seolah terpicu oleh benturan, mulai bergetar hebat dan mengeluarkan suara cekikikan bernada tinggi yang menular. Dalam hitungan detik, seluruh ruangan dipenuhi tawa histeris. Teknisi junior tertawa begitu keras hingga jatuh dari kursinya. Kedua penyelundup berguling-guling di lantai, tak berdaya.
+
+Pringgo sendiri merasakan gelombang geli yang tak tertahankan mulai menggelitiknya. Dia melihat panel kontrol, jalur pipa yang terus mengirimkan mangga terlarang keluar. Dia harus menghentikannya, tapi bagaimana? Tawa itu semakin kuat, mengancam melumpuhkannya. Dalam kepanikannya, tangannya merogoh saku kemeja dan menyentuh logam dingin Stabilizer Spork.
+
+Tanpa berpikir, lebih karena refleks putus asa, Pringgo mengacungkan spork itu ke arah mangga-mangga yang paling keras tertawa di lantai. Lampu LED kecil di spork itu tiba-tiba berkedip lebih cepat, berubah dari hijau menjadi merah menyala, dan mengeluarkan nada dengung rendah yang aneh. Seketika, tawa dari mangga-mangga di dekat spork itu berhenti. Mereka hanya tergeletak diam, seolah baterai tawa mereka tiba-tiba habis.
+
+Pringgo ternganga. Spork itu! Bukan sekadar alat makan gimmick! Entah bagaimana, frekuensi atau medan energi yang dipancarkannya menetralkan efek bio-emosional Mangga Cekikikan! Dia mengarahkan spork ke panel kontrol, berharap itu bisa melakukan sesuatu yang lebih drastis. Spork itu berdengung lebih keras, lampu LED-nya menyilaukan. Terdengar suara KLANG keras dari sistem pipa, diikuti serangkaian suara gedebuk-gedebuk-pop yang memuakkan. Aliran kapsul di layar kontrol berhenti total. Sistemnya macet.
+
+Ruangan menjadi sunyi senyap, hanya menyisakan suara isak tangis lega dari teknisi junior dan erangan kedua penyelundup yang kini terbebas dari mantra tawa tapi terjebak di bawah tumpukan mangga yang tidak aktif. Pringgo menatap Stabilizer Spork di tangannya dengan takjub. Benda ini baru saja menyelamatkan kuartal berikutnya.
+
+## Epilog Departemen Empati Artichoke
+
+Laporan Pringgo kepada Pak Tertekan adalah sebuah mahakarya birokrasi. Dia menggambarkan penemuannya tentang penyelundupan pneumatik sebagai hasil "analisis data multi-vektor yang cermat" dan penggunaan Stabilizer Spork sebagai "implementasi strategis aset korporat multifungsi yang kurang dimanfaatkan". Dia sama sekali tidak menyebutkan keberuntungan buta, kepanikan, atau fakta bahwa dia hampir menyerah pada serangan tawa massal.
+
+Pak Tertekan sangat senang. Dia memuji "inisiatif proaktif" dan "pemikiran di luar kotak" Pringgo (meskipun Pringgo merasa dia lebih banyak berpikir di dalam tabung pneumatik). Kebocoran Mangga Cekikikan secara resmi ditutup, diklasifikasikan sebagai "insiden penyalahgunaan fasilitas internal oleh elemen nakal tingkat rendah yang telah dinetralisir". Tidak ada yang bertanya terlalu dalam tentang bagaimana spork bisa memacetkan seluruh sistem pneumatik atau siapa sebenarnya 'Distributor Tawa Global' itu. Di AMBINGIN, masalah yang sudah 'selesai' sebaiknya dibiarkan terkubur di bawah tumpukan memo baru.
+
+Sebagai hadiah atas 'jasanya', Pringgo dipromosikan. Dia dipindahkan dari Divisi Standardisasi Kelengkungan Pisang ke posisi baru yang dibuat khusus untuknya: Kepala Departemen Pengembangan Empati Artichoke Antarspesies. Tugas pertamanya adalah menyusun Key Performance Indicator (KPI) untuk mengukur tingkat kepuasan eksistensial artichoke di kebun percobaan hidroponik.
+
+Pringgo duduk di kantor barunya yang lebih besar, menatap sekeranjang artichoke di mejanya dengan tatapan bingung yang familier. Di sakunya, Stabilizer Spork berkedip lembut dengan lampu hijau. Dia masih tidak yakin apa yang sebenarnya terjadi, atau apa sebenarnya yang dilakukan AMBINGIN. Tapi gajinya naik, dan setidaknya artichoke tidak sekritis pisang soal kelengkungan. Mungkin, pikirnya sambil mengeluarkan penggaris busur derajat digitalnya lagi (kebiasaan lama sulit hilang), ini adalah puncak karirnya. Dia tidak tahu betapa salahnya dia. Di suatu tempat di kedalaman sistem pneumatik yang kini diperbaiki, sebuah kapsul yang sedikit penyok dan berbau samar seperti tawa dan ambisi sedang menuju tujuan yang tidak diketahui.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a futuristic pneumatic tube control hub. In the center, a bewildered office worker in a slightly-too-tight suit (Pringgo) is brandishing a ridiculously complex spork that glows red. Around him, mangoes are bouncing and seemingly giggling hysterically. Two shady workers are rolling on the floor laughing uncontrollably. A technician has fallen off his chair laughing. The pneumatic tubes snake around the room, some visibly bulging with mangoes. The overall style is a mix of corporate sterility and slapstick chaos, reminiscent of bizarre sci-fi comedy."

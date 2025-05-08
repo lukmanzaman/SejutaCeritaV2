@@ -1,0 +1,91 @@
+# Dekrit Reptil Domisili Tetap
+
+## Birokrasi dan Bisikan di Koridor Krem
+
+Republik Gempita Raya adalah negara yang membanggakan efisiensinya, sebuah klaim yang biasanya diucapkan dengan volume sedikit terlalu keras di ruang-ruang rapat yang terlalu terang benderang, dan seringkali diiringi oleh bunyi mesin fotokopi yang sedang mengalami krisis identitas di latar belakang. Salah satu pilar kebanggaan efisiensi ini adalah Kementerian Pembungkaman Semantik, atau KPS, sebuah lembaga yang tugas utamanya, ironisnya, adalah memastikan kata-kata tertentu tidak pernah diucapkan, ditulis, atau bahkan dipikirkan terlalu keras, terutama jika pikiran itu berpotensi bocor melalui ekspresi wajah yang tidak disengaja.
+
+Di jantung mesin birokrasi ini, di sebuah kubikel berwarna krem pucat yang identik dengan ribuan kubikel lainnya, duduklah Bintoro Pliket. Bintoro bukanlah pahlawan. Dia bahkan bukan karakter sampingan yang menarik. Dia adalah tipe pria yang bisa menghilang di tengah kerumunan dua orang. Pekerjaannya di Divisi Penyesuaian Leksikal Sub-Direktorat Kata Benda Problematik adalah memastikan bahwa formulir-formulir pengaduan tentang penggunaan kata-kata terlarang diisi dengan benar, yang merupakan tantangan tersendiri mengingat formulir itu sendiri tidak boleh mengandung kata-kata terlarang tersebut. Ini seringkali menghasilkan dokumen yang lebih mirip teka-teki silang yang dibuat oleh seseorang yang sedang demam tinggi.
+
+Saat ini, Kata Terlarang Utama™ yang sedang populer di kalangan petinggi KPS adalah kata yang merujuk pada reptil berdarah dingin, cenderung lamban, yang membawa rumahnya sendiri di punggungnya. Alasan pelarangannya berubah-ubah tergantung siapa yang Anda tanya dan hari apa dalam seminggu. Ada yang bilang itu karena gerakannya yang lamban dianggap menghina etos kerja nasional "Gempita Produktif!". Ada rumor lain yang menyebutkan bahwa bentuk cangkangnya secara tidak sengaja menyerupai desain helm tentara dari negara tetangga yang hubungan diplomatiknya sedang, katakanlah, 'menarik'. Teori paling populer, yang dibisikkan di dekat dispenser air galon yang sering rusak, adalah bahwa Pemimpin Agung Tertinggi memiliki pengalaman traumatis masa kecil yang melibatkan salah satu makhluk tersebut dan sebuah selada air. Apapun alasannya, kata itu kini menjadi Dia-Yang-Namanya-Membuat-Formulir-Jadi-Rumit.
+
+Atasan langsung Bintoro adalah Inspektur Jenderal Polikarpus Mumble, seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan kecintaan yang mendalam pada jargon birokrasi yang membingungkan. Inspektur Mumble dikenal selalu membawa sebuah mainan bebek karet berwarna kuning cerah kemanapun ia pergi. Bebek itu biasanya bertengger dengan angkuh di tumpukan dokumen di mejanya, atau kadang-kadang, dalam rapat-rapat penting, ia akan memegangnya dan meremasnya pelan saat sedang berpikir keras, menghasilkan bunyi 'kwek' yang lembut dan sedikit menyedihkan. Tidak ada yang berani bertanya mengapa. Itu adalah salah satu dari banyak keanehan yang diterima begitu saja di KPS, seperti mesin kopi yang hanya mengeluarkan air panas berwarna coklat samar atau lift yang selalu berhenti satu setengah lantai di atas atau di bawah tujuan Anda.
+
+Suatu pagi yang sama kremnya seperti pagi-pagi lainnya, Inspektur Mumble mengadakan rapat mendadak. "Perhatian, para penggawa semantik!" suaranya menggema, sedikit teredam oleh kumisnya. Bebek kuningnya duduk dengan waspada di depan mikrofon. "Aktivitas leksikal subversif telah terdeteksi meningkat! Penggunaan eufemisme ilegal untuk... entitas reptilian berdomisili permanen... telah mencapai tingkat yang mengkhawatirkan! Pasar gelap untuk peristilahan alternatif ini harus kita berantas!"
+
+Bintoro mencatat dengan patuh di buku catatannya, menggunakan kode yang disetujui KPS: "Peningkatan aktivitas verbal non-standar terkait Spesies R-DBP. Instruksi: Lakukan Operasi Sapu Bersih Terminologi Alternatif (OSBTA)." Dia melirik ke seberang ruangan, melihat Dr. Fauna Ekologiawan, satu-satunya ahli biologi yang entah bagaimana bisa tersesat bekerja di KPS (kabarnya karena kesalahan pengisian formulir saat melamar pekerjaan di Kementerian Lingkungan Hidup), tampak menggertakkan giginya.
+
+## Benih Keraguan dan Bebek yang Mencurigakan
+
+Operasi Sapu Bersih Terminologi Alternatif (OSBTA) diluncurkan dengan semangat birokrasi yang membara. Poster-poster propaganda baru muncul di seluruh kota, menampilkan gambar siluet makhluk terlarang dengan tanda silang merah besar, disertai slogan-slogan seperti: "Sebut Yang Benar, Atau Diam Sama Sekali!" (yang ironisnya tidak memberitahu apa 'yang benar' itu), atau "Eufemisme Membunuh Produktivitas!". Inspektur Mumble tampak bersemangat luar biasa, mondar-mandir di koridor sambil sesekali meremas bebeknya dengan penuh arti.
+
+Fokus utama OSBTA adalah pasar gelap eufemisme. Ini adalah jaringan bawah tanah yang aneh, tempat orang-orang saling bertukar cara baru dan kreatif untuk merujuk pada 'hewan itu'. Awalnya sederhana: "reptil berumah", "si lamban bercangkang". Tapi karena KPS terus melarang eufemisme ini, istilahnya menjadi semakin absurd: "vertebrata berkubah defensif", "makhluk keras portabel", "organisme dengan properti terintegrasi", "dia-yang-jalannya-seperti-menunggu-cat-kering". Kebingungan pun merajalela. Seorang nenek dilaporkan menelepon layanan darurat meminta bantuan untuk "organisme dengan properti terintegrasi" yang terjebak di saluran airnya (ternyata itu hanya penyumbatan biasa). Sebuah restoran mewah didenda karena menu mereka mencantumkan "Sup Konsomme Makhluk Keras Portabel" (yang sebenarnya adalah sup bawang Perancis dengan roti panggang di atasnya).
+
+Di tengah kekacauan ini, Bintoro mulai merasa ada yang tidak beres. Saat sedang merapikan arsip lama (tugas yang biasanya diberikan padanya ketika tidak ada formulir pengaduan yang cukup membingungkan untuk diproses), dia menemukan sebuah memo internal dari masa sebelum pelarangan diberlakukan. Memo itu membahas potensi dampak ekonomi dari peternakan "hewan bercangkang keras keluarga Testudinidae" untuk pasar ekspor. Tidak ada nada ancaman, tidak ada tanda-tanda bahwa hewan ini adalah musuh negara. Hanya diskusi bisnis biasa. Mengapa tiba-tiba hewan ini menjadi begitu tabu?
+
+Kecurigaannya semakin dalam ketika dia mendengar percakapan sengit antara Inspektur Mumble dan Dr. Fauna di ujung koridor. Suara mereka pelan, tapi Bintoro menangkap frasa seperti "...penelitian Anda terlalu dekat...", "...spesimen langka...", dan "...risiko paparan yang tidak perlu...". Setelah itu, Dr. Fauna tampak semakin frustrasi dan murung, sering terlihat bergumam sendiri tentang "keterbatasan taksonomi yang dipaksakan secara artifisial". Bintoro mulai curiga bahwa Dr. Fauna, dengan pengetahuannya yang luas tentang dunia hewan, mungkin mengetahui alasan sebenarnya di balik pelarangan ini, atau bahkan mungkin terlibat dalam perlawanan diam-diam. Dia tampak seperti target yang jelas untuk menjadi pemimpin pemberontak semantik.
+
+Sementara itu, Inspektur Mumble semakin gencar memburu para penjual eufemisme. Dia memamerkan teknologi penyadapan terbaru KPS dalam presentasi – alat pendengar berbentuk pot bunga, drone pengintai seukuran capung yang bisa merekam bisikan dari jarak lima puluh meter, dan algoritma komputer yang konon bisa mendeteksi pola bicara subversif bahkan dalam percakapan tentang cuaca. "Tidak ada satupun silabel ilegal yang akan luput!" gembar-gembornya, sambil mengacungkan bebek kuningnya seolah itu adalah tongkat komando. Semua perhatian KPS, dan perhatian Bintoro, terfokus pada perburuan eufemisme ini.
+
+## Iklan Baris dan Jamur Raksasa
+
+Namun, memo lama dan percakapan yang didengarnya terus mengganggu Bintoro. Dia tidak bisa menghilangkan perasaan bahwa fokus pada eufemisme ini adalah pengalihan perhatian. Dia mulai memperhatikan hal-hal kecil. Pola dalam penggerebekan OSBTA – selalu menargetkan penjual eufemisme kecil-kecilan, tidak pernah menyentuh isu yang lebih besar. Kegelisahan Dr. Fauna yang tampak tulus, bukan seperti seorang pemimpin pemberontak yang licik. Dan bebek kuning Inspektur Mumble... mengapa bebek? Mengapa selalu ada di sana?
+
+Bintoro memutuskan untuk melakukan penyelidikan sendiri, sebuah keputusan yang sangat tidak sesuai dengan karakternya yang biasanya memilih jalur dengan resistensi paling minimal (biasanya jalur menuju mesin kopi). Dia mulai membaca koran-koran lama dari sekitar waktu pelarangan diberlakukan, mencari petunjuk. Di kolom iklan baris, di antara tawaran jual beli perabotan bekas dan jasa sedot WC, dia menemukan serangkaian iklan aneh yang muncul berulang kali:
+
+  * "Dicari: Teman diskusi filosofis tentang konsep 'rumah'. Minat pada material keras dan kecepatan rendah diutamakan. Hubungi 'Pelan Tapi Pasti'."
+
+  * "Hilang: Kemampuan menyebut nama. Ditemukan: Banyak cara kreatif untuk menghindarinya. Yang merasa kehilangan, mari berkumpul di bawah struktur fungi artifisial terbesar di Taman Kota, Rabu malam."
+
+  * "Dijual Cepat: Koleksi lengkap sinonim untuk 'organisme berkubah'. Harga nego. Hanya untuk penggemar leksikal serius. Kode: APB."
+
+
+
+
+APB? Aliansi Pelafal Bebas? Bintoro merasa jantungnya berdebar sedikit lebih cepat dari biasanya. Dia memutuskan untuk mengambil risiko. Rabu malam berikutnya, dengan mengenakan jaket hujan berwarna krem (agar tetap tidak mencolok) meskipun cuaca cerah, dia pergi ke Taman Kota. Di sana, menjulang sebuah replika jamur payung raksasa berwarna merah polkadot putih, sisa dari festival seni tahun sebelumnya yang gagal total.
+
+Di bawah naungan jamur itu, berkumpul sekelompok kecil orang yang tampak canggung dan sedikit paranoid. Ada seorang pustakawan yang terus merapikan kacamatanya, seorang penyair dengan syal terlalu panjang, dan beberapa orang lain yang tampak seperti mereka lebih suka berada di tempat lain. Bintoro mendekat dengan hati-hati.
+
+"Permisi," bisiknya. "Apakah ini... pertemuan 'Pelan Tapi Pasti'?"  
+Pustakawan itu menatapnya curiga. "Apakah Anda membawa... kontribusi leksikal?"  
+Bintoro ragu sejenak. "Saya bekerja di KPS," akunya pelan.  
+Kelompok itu langsung tegang. Penyair itu hampir tersandung syalnya sendiri saat mundur selangkah.  
+"Tunggu," kata Bintoro cepat. "Saya pikir ada yang salah dengan pelarangan ini. Saya pikir kita semua... dialihkan."  
+Keheningan. Lalu, seorang wanita dengan rambut diikat ekor kuda, yang memperkenalkan dirinya sebagai Melati, pemimpin sementara APB, melangkah maju. "Dialihkan dari apa?"  
+"Saya tidak tahu pasti," kata Bintoro. "Tapi ini semua terlalu... rapi. Perburuan eufemisme ini, kecurigaan pada Dr. Fauna... rasanya seperti pertunjukan." Dia menceritakan tentang memo lama dan percakapan yang didengarnya.
+
+Kelompok APB mendengarkan dengan saksama. Mereka adalah kelompok idealis kecil yang hanya ingin kebebasan linguistik kembali. Mereka tidak pernah berpikir ada konspirasi yang lebih dalam. "Inspektur Mumble?" tanya si Pustakawan. "Dia kan hanya birokrat yang terlalu bersemangat."  
+"Mungkin," kata Bintoro. "Tapi ada sesuatu dengan bebeknya..."
+
+## Bebek, Data, dan Kebenaran yang Licin
+
+Dengan informasi baru dari Bintoro, Aliansi Pelafal Bebas (yang anggotanya kini bertambah satu orang, yaitu Bintoro sendiri, meskipun dia masih merasa sangat tidak nyaman dengan label 'pemberontak') mulai mengamati Inspektur Mumble lebih dekat. Mereka mengabaikan perburuan eufemisme yang heboh dan fokus pada pola aktivitas Inspektur. Mereka menggunakan metode komunikasi rahasia mereka sendiri – bukan teknologi canggih seperti yang dibayangkan KPS, tapi sistem kode sederhana yang diselipkan dalam ulasan buku di majalah sastra lokal dan jadwal pemutaran film di bioskop independen. Ternyata, KPS terlalu sibuk mencari sinyal elektronik canggih sehingga melewatkan hal-hal analog yang membosankan.
+
+Mereka menemukan pola aneh. Penggerebekan OSBTA seringkali terjadi bertepatan dengan jadwal kedatangan kapal kargo di pelabuhan terdekat atau penerbangan dari negara-negara eksotis tertentu. Inspektur Mumble sering terlihat melakukan "inspeksi mendadak" di area kargo pada waktu-waktu tersebut, selalu dengan bebek kuningnya.
+
+Kecurigaan mereka memuncak. Bebek itu bukan sekadar mainan eksentrik. Pasti ada sesuatu yang lebih. Melati, yang ternyata memiliki bakat tak terduga dalam rekayasa sosial (dia pernah berhasil meyakinkan petugas tiket bioskop bahwa hamster peliharaannya adalah anjing pemandu emosional), berhasil mendapatkan jadwal rapat mingguan Inspektur Mumble. Mereka merencanakan operasi nekat: menukar bebek kuning asli dengan replika saat Inspektur sedang rapat.
+
+Operasi itu berjalan dengan tingkat kekikukan yang hanya bisa dicapai oleh sekelompok pemberontak amatir. Si Penyair hampir menjatuhkan bebek palsu, Pustakawan salah membaca denah kantor dan berakhir di ruang penyimpanan toner printer, tapi Bintoro, dengan pengalamannya bertahun-tahun menyelinap keluar kantor lima menit lebih awal tanpa ketahuan, berhasil melakukan pertukaran itu saat Inspektur Mumble sedang berdebat sengit tentang penggunaan koma Oxford dalam memo internal.
+
+Kembali di bawah jamur raksasa (yang mulai sedikit berjamur sungguhan), mereka memeriksa bebek kuning asli itu. Terlihat biasa saja, sedikit usang karena sering diremas. Tapi ketika Pustakawan (yang juga seorang penggemar elektronik amatir) membedahnya dengan hati-hati menggunakan pinset dan obeng kacamata, dia menemukan sebuah chip memori kecil yang tersembunyi di dalamnya.
+
+Dengan laptop tua dan sedikit keberuntungan, mereka berhasil mengakses isinya. Jantung mereka berdegup kencang. Isinya bukanlah daftar eufemisme terlarang atau memo KPS rahasia. Isinya adalah catatan transaksi, rute pengiriman, daftar kontak internasional, dan foto-foto... foto-foto ratusan spesimen langka dan terancam punah dari ordo Testudines. Ada Kura-kura Bintang Burma, Kura-kura Leher Ular Pulau Rote, bahkan beberapa yang Dr. Fauna sendiri hanya pernah lihat dalam buku teks tua.
+
+Inspektur Jenderal Polikarpus Mumble, sang birokrat fanatik pemburu eufemisme, ternyata adalah dalang di balik jaringan penyelundupan satwa liar internasional, dengan spesialisasi pada... yah, Anda tahu. Pelarangan kata itu, kekacauan eufemisme, perburuan pasar gelap (yang sebagian dia ciptakan sendiri melalui informan bayaran), kecurigaan pada Dr. Fauna (karena dia takut penelitian Fauna akan mengungkap keberadaan hewan-hewan selundupannya) – semuanya adalah tabir asap raksasa untuk menutupi operasinya. Dia menggunakan sumber daya KPS untuk melindungi bisnis ilegalnya sendiri. OSBTA bukan Operasi Sapu Bersih Terminologi Alternatif, tapi Operasi Samarkan Bisnis Testudinidae Andalanku.
+
+## Konsekuensi dan Krem yang Sama
+
+Bintoro dan anggota APB lainnya menatap layar laptop dengan ngeri dan sedikit mual. Kebenaran ternyata jauh lebih absurd dan jauh lebih licik daripada yang mereka bayangkan. Apa yang harus mereka lakukan sekarang? Melaporkan ke KPS? Itu sama saja dengan melaporkan kebakaran ke rumah yang sedang terbakar. Mereka tidak akan percaya, atau lebih buruk lagi, mereka akan mengubur informasi itu dalam tumpukan birokrasi yang lebih tebal dari cangkang spesimen terbesar Mumble.
+
+Setelah perdebatan panjang (yang melibatkan banyak bisikan dan beberapa kali hampir menjatuhkan laptop), mereka memutuskan untuk mengambil jalan paling aman dan paling membingungkan: membocorkannya secara anonim ke satu-satunya surat kabar independen yang tersisa di Republik Gempita Raya, "Suara Kebenaran Samar-Samar". Mereka mengirimkan data dari chip memori itu, dibungkus dalam file zip yang dilindungi kata sandi (kata sandinya adalah "BebekKwekKwek123"), bersama dengan catatan penjelasan yang hati-hati menghindari penggunaan kata terlarang, menggantinya dengan deskripsi panjang seperti "aktivitas ilegal yang melibatkan reptil darat dengan struktur pelindung dorsal dan ventral yang menyatu".
+
+Hasilnya adalah kekacauan yang indah dan membingungkan. "Suara Kebenaran Samar-Samar" menerbitkan berita utama yang berbunyi: "Pejabat Tinggi KPS Diduga Terlibat Jaringan Internasional Terkait... Sesuatu yang Berjalan Lambat dan Bersembunyi di Rumahnya Sendiri?". Artikel itu penuh dengan kalimat berbelit-belit dan referensi tidak langsung yang membuat pembaca lebih bingung daripada tercerahkan.
+
+Inspektur Jenderal Polikarpus Mumble tiba-tiba "dipromosikan secara horizontal" ke posisi baru yang diciptakan khusus: Kepala Sub-Direktorat Koordinasi Estetika Awan Kumulonimbus di Kementerian Meteorologi Terapan. Tidak ada penyelidikan resmi yang diumumkan. Bebek kuning palsu tetap berada di meja kantor lamanya, menjadi artefak bisu dari absurditas yang baru saja terjadi.
+
+Peraturan tentang Kata Terlarang Utama™ sedikit dilonggarkan – kini boleh disebutkan, tapi hanya dalam konteks ilmiah yang disetujui oleh komite khusus, dan hanya pada hari Selasa ketiga setiap bulan ganjil antara pukul 14:00 dan 14:15. Dr. Fauna menganggap ini sebagai kemenangan kecil dan mulai menyiapkan presentasi PowerPoint sepanjang 300 slide untuk slot 15 menit pertamanya.
+
+Bintoro Pliket kembali ke kubikel kremnya. Dunianya terasa sedikit lebih aneh, sedikit lebih tidak pasti, tapi anehnya, tidak banyak berubah. Formulir-formulir masih perlu diproses, mesin fotokopi masih meratap, dan lift masih memiliki masalah komitmen terhadap lantai. Dia memandangi patung gajah kayu kecil di mejanya, hadiah dari bibinya bertahun-tahun lalu. Untuk sesaat, dia bertanya-tanya apakah gajah itu juga menyimpan rahasia gelap. Tapi kemudian dia menggelengkan kepalanya. Kadang-kadang, gajah hanyalah gajah. Dan kadang-kadang, birokrasi adalah monster yang lebih aneh dari makhluk apapun yang coba disembunyikannya. Kehidupan di Republik Gempita Raya terus berjalan, pelan tapi pasti.
+
+---
+
+**Illustration:** "An absurdly bureaucratic office scene in pale beige tones. In the center, Inspector General Polikarpus Mumble, a man with an enormous mustache, is proudly holding up a bright yellow rubber duck as if presenting a crucial piece of evidence. Around him, confused office workers (like Bintoro Pliket, looking nondescript) are surrounded by complex flowcharts and propaganda posters denouncing euphemisms for turtles (depicted as silhouettes with red crosses). One poster reads 'Euphemisms Kill Productivity!'. The overall mood is a mix of Kafkaesque bureaucracy and dry humor."

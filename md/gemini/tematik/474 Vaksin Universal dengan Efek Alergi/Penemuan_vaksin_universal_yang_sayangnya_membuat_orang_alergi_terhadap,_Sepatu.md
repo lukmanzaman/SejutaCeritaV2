@@ -1,0 +1,73 @@
+# Revolusi Telapak Kaki Global
+
+Dunia menyambut penemuan Vaksin Panacea Primula dengan gegap gempita yang biasanya hanya diperuntukkan bagi peluncuran ponsel baru dengan kamera lebih banyak atau ditemukannya cara baru untuk membuat roti bakar tidak terlalu gosong. Profesor Agamemnon Silitonga, seorang pria dengan kecenderungan memakai dasi kupu-kupu yang sedikit miring dan memiliki koleksi rajutan renda antik yang memenuhi tiga lemari di laboratoriumnya yang seharusnya steril, adalah sang jenius di balik terobosan ini. Vaksinnya menjanjikan imunitas terhadap, yah, hampir segalanya. Flu biasa? Lenyap. Keracunan makanan akibat sosis diskonan? Tinggal kenangan. Bahkan potensi terkena serangan meteor saat sedang berjalan-jalan sore pun diklaim berkurang secara signifikan, meskipun mekanisme pastinya agak kabur dan melibatkan sesuatu tentang "resonansi bio-harmonik dengan medan gravitasi lokal".
+
+Pemerintah seluruh dunia, yang selalu bersemangat untuk terlihat proaktif (terutama jika itu melibatkan suntikan massal dan formulir yang rumit), segera meluncurkan program vaksinasi global. Antrean mengular di pusat kesehatan, orang-orang rela bertukar cerita tentang penyakit masa lalu yang kini akan menjadi bagian dari sejarah kuno, seperti dinosaurus atau layanan pelanggan telepon yang efisien. Profesor Silitonga dielu-elukan sebagai pahlawan, fotonya terpampang di mana-mana, seringkali dengan senyum canggung dan dasi kupu-kupu yang tampak berusaha melarikan diri dari lehernya. Semua tampak indah, cerah, dan bebas kuman.
+
+## Gejala Aneh di Departemen Alas Kaki
+
+Masalah dimulai sekitar dua minggu setelah gelombang vaksinasi pertama menyapu populasi urban. Bukan masalah besar pada awalnya. Hanya laporan sporadis tentang gatal-gatal ringan di sekitar pergelangan kaki. Lalu ada beberapa kasus ruam merah yang aneh setelah seseorang mencoba sepatu baru di mal. Beberapa orang melaporkan sensasi geli yang tak tertahankan saat melihat iklan sepatu lari di televisi.
+
+"Mungkin hanya reaksi sementara," kata Dr. Pramesti Utami, juru bicara Kementerian Kesehatan Global Terpadu (sebuah badan yang dibentuk dengan tergesa-gesa dan memiliki logo yang tampak seperti persilangan antara stetoskop dan gurita yang sedang bingung). "Tubuh sedang menyesuaikan diri dengan ketiadaan penyakit. Mungkin sistem imun sedikit... bosan?"
+
+Namun, kebosanan sistem imun tampaknya memiliki preferensi yang sangat spesifik. Insiden mulai meningkat. Seorang eksekutif periklanan bernama Budi Hartono tiba-tiba merasakan dorongan tak tertahankan untuk melemparkan sepatu pantofel kulit Italia mahalnya keluar jendela lantai 30 saat rapat penting. Dia kemudian ditemukan meringkuk di bawah meja, mengipasi kakinya yang memerah dengan laporan keuangan kuartalan. Di belahan dunia lain, seorang guru taman kanak-kanak, Ibu Wati Susanti, mengalami serangan bersin hebat setiap kali seorang murid datang memakai sepatu kets berlampu kelap-kelip. Sekolah terpaksa menerapkan kebijakan "kaus kaki saja" yang mengakibatkan peningkatan tajam insiden terpeleset di koridor yang baru dipel.
+
+Kecurigaan mulai berpusat pada sesuatu yang lebih spesifik. Awalnya, industri lem sepatu yang disalahkan. Kemudian, bahan pewarna kulit. Sempat ada teori konspirasi populer yang menyalahkan alien kadal yang diam-diam mengganti sol karet semua sepatu di planet ini dengan bahan iritan dari galaksi lain. Teori ini mendapatkan daya tarik yang mengejutkan, terutama di forum-forum internet yang didedikasikan untuk merajut pola sweter bagi hewan peliharaan amfibi.
+
+Puncak kebingungan terjadi ketika Profesor Silitonga sendiri, dalam sebuah wawancara televisi langsung untuk merayakan satu bulan kesuksesan Panacea Primula, tiba-tiba mulai menggaruk-garuk pergelangan kakinya dengan panik saat kamera menyorot sepatu kets edisi terbatas yang dihadiahkan oleh pembawa acara. Wawancara berakhir prematur dengan sang profesor diseret keluar studio sambil berteriak tentang "polimer sintetik terkutuk" dan "konspirasi industri alas kaki".
+
+## Era Baru Tanpa Sepatu
+
+Diagnosis resmi datang seminggu kemudian, disampaikan dengan nada datar oleh Ibu Ratna Kusumaningrum, Kepala Biro Penanggulangan Krisis Tak Terduga (divisi lain yang baru dibentuk, terkenal karena rapat maraton dan konsumsi biskuit jahe yang berlebihan). "Setelah analisis mendalam dan beberapa insiden yang sangat... gatal... di laboratorium," Ibu Ratna mengumumkan dalam konferensi pers yang canggung, sambil sesekali menggaruk kakinya sendiri di bawah podium, "Kami menyimpulkan bahwa Vaksin Panacea Primula memiliki efek samping yang tidak terduga. Ia menginduksi alergi akut dan universal terhadap... eh... alas kaki."
+
+Hening.
+
+Lalu, kekacauan.
+
+Pasar saham global anjlok, dipimpin oleh jatuhnya saham perusahaan sepatu, kaus kaki, semir sepatu, dan bahkan tali sepatu. Toko-toko sepatu dijarah – bukan untuk dicuri, tapi untuk dihancurkan. Orang-orang membakar tumpukan sepatu di jalanan, sebuah ritual pembersihan katarsis yang ironisnya menghasilkan kepulan asap beracun dari karet dan plastik yang terbakar.
+
+Pemerintah bereaksi dengan campuran panik dan birokrasi yang membingungkan. Sepatu secara resmi dilarang di sebagian besar tempat umum. Muncul pasar gelap untuk sepatu "pra-vaksin", yang harganya meroket. Memiliki sepasang sepatu kets usang dari tahun 2010 tiba-tiba menjadi simbol status yang lebih tinggi daripada memiliki mobil sport.
+
+Industri baru bermunculan dalam semalam. Perusahaan rintisan mulai menawarkan "Solusi Penutup Kaki Alternatif". Sandal yang terbuat dari daun kubis yang diperkuat menjadi tren sesaat, sebelum orang menyadari baunya setelah beberapa jam pemakaian. Sepatu bot dari roti tawar basi sempat populer di kalangan avant-garde, tetapi memiliki masalah struktural yang jelas saat hujan. Solusi paling tahan lama tampaknya melibatkan berbagai macam pembungkus kaki yang terbuat dari bahan-bahan seperti bubble wrap, karton telur daur ulang, dan, dalam kasus yang sangat mewah, sutra tenunan tangan yang diimpor dari biara terpencil di pegunungan Andes (yang para biarawannya sama sekali tidak menyadari krisis alas kaki global dan hanya senang pesanan sutra mereka meningkat).
+
+Profesor Silitonga mengunci diri di laboratoriumnya, dikelilingi oleh koleksi rajutan rendanya yang kini tampak seperti satu-satunya tekstil aman di dunianya. Dia dilaporkan sedang mengerjakan penawar, tetapi rumor mengatakan dia lebih sering terlihat mencoba merajut kaus kaki dari benang logam atau berbicara dengan mikroskopnya. Beberapa rekannya berspekulasi bahwa efek samping vaksin mungkin juga sedikit mempengaruhi kewarasannya, selain kakinya.
+
+## Gerakan Bebas Kaki dan Birokrasi Berkaus Kaki
+
+Di tengah kekacauan, muncul sosok Pak Bejo Santoso. Seorang mantan pemilik jaringan toko sepatu kelas menengah yang bangkrut total, Pak Bejo menemukan panggilan baru. Dia mendirikan "Gerakan Pembebasan Telapak Kaki Global" (GPTKG), sebuah organisasi akar rumput yang mengadvokasi penerimaan total terhadap ketidakberalaskakian.
+
+"Selama berabad-abad," Pak Bejo berorasi di depan kerumunan pengikutnya yang bertelanjang kaki di sebuah taman kota (yang sekarang penuh dengan pecahan kaca dan kerikil tajam, membuatnya menjadi tempat yang agak ironis untuk pertemuan semacam itu), "Kaki kita telah dipenjara dalam peti kulit dan karet! Kita telah menyangkal koneksi primal kita dengan Bumi Pertiwi! Vaksin ini bukan kutukan, tapi berkah tersembunyi! Ia memaksa kita untuk kembali ke akar kita... secara harfiah!"
+
+GPTKG dengan cepat mendapatkan pengikut, terdiri dari campuran idealis lingkungan, orang-orang yang kehilangan pekerjaan di industri alas kaki, dan mereka yang hanya menikmati sensasi menginjak lumpur di antara jari-jari kaki mereka. Mereka mengadakan pawai bertelanjang kaki, lokakarya "Sensitivitas Telapak Kaki", dan bahkan mencoba melobi pemerintah untuk menetapkan Hari Telapak Kaki Nasional.
+
+Sementara itu, Ibu Ratna Kusumaningrum dan Biro Penanggulangan Krisis Tak Terduga bergulat dengan logistik dunia tanpa sepatu. Formulir baru diciptakan: Formulir Izin Memakai Penutup Kaki Non-Alergenik (FIMPKNA-7C), Aplikasi Subsidi Bahan Pembungkus Kaki Darurat (ASBPKD-Alpha), dan Laporan Insiden Reaksi Alergi Terhadap Permukaan Lantai (LIRATPPL-Omega). Rapat-rapat membahas definisi hukum "alas kaki", apakah sol dalam yang terbuat dari gabus dihitung, dan bagaimana menangani diplomat asing yang negaranya belum sepenuhnya memberlakukan vaksinasi dan masih bersikeras memakai sepatu kulit buaya di karpet Istana Negara.
+
+Sebuah sub-komite khusus dibentuk untuk menyelidiki rumor bahwa jenis keju tertentu, Keju Biru Bromo yang terkenal sangat menyengat, entah bagaimana dapat menetralkan reaksi alergi jika dioleskan langsung ke kulit. Hal ini menyebabkan kelangkaan Keju Biru Bromo secara nasional dan serangkaian insiden yang sangat bau di transportasi umum. Ternyata, rumor itu tidak benar, disebarkan oleh pesaing produsen keju tersebut yang iri. Ini adalah salah satu dari banyak jalan buntu yang membuat Ibu Ratna semakin sering memijat pelipisnya.
+
+Dimas Pradonggo, seorang akuntan junior yang dulunya sangat bangga dengan koleksi sepatu ketsnya, sekarang menjalani hidupnya dengan sepasang "kaki-bungkus" yang terbuat dari beberapa lapis kantong teh bekas (aroma chamomile yang samar dianggap sebagai bonus). Perjalanan paginya ke kantor menjadi latihan keseimbangan dan penghindaran, saat ia menavigasi trotoar yang kini dipenuhi bahaya baru bagi telapak kaki yang rentan: tutup botol, permen karet yang mengeras, dan sesekali, landak kecil yang tersesat. Kehidupan cintanya juga terpengaruh; kencan pertamanya dengan seorang anggota GPTKG berakhir canggung ketika wanita itu bersikeras mereka berdua "menyatu dengan energi bumi" dengan berdiri bertelanjang kaki di atas penutup selokan selama dua puluh menit.
+
+## Misteri Rajutan dan Solusi Tak Terduga
+
+Di tengah keputusasaan global, sebuah petunjuk tak terduga muncul dari tempat yang paling tidak mungkin: koleksi rajutan renda Profesor Silitonga. Saat mencoba membuat perban darurat untuk lecet di kakinya sendiri (akibat eksperimen gagal melibatkan pelapisan kaki dengan selai kacang), sang profesor secara tidak sengaja menjatuhkan salah satu taplak meja antik buatannya ke lantai laboratorium. Ketika dia menginjaknya, tidak terjadi apa-apa. Tidak ada gatal, tidak ada ruam, tidak ada keinginan tiba-tiba untuk melakukan tarian Cossack sambil meneriakkan tabel periodik.
+
+Penasaran, dia mulai bereksperimen. Dia membungkus kakinya dengan serbet renda. Aman. Dia mencoba taplak meja yang lebih besar. Nyaman. Dia bahkan mencoba memakai salah satu penutup teko teh rajutan neneknya sebagai semacam sandal darurat. Anehnya, berhasil.
+
+Ternyata, serat kapas alami yang dipintal dengan teknik kuno tertentu, yang digunakan dalam sebagian besar koleksi rendanya, entah bagaimana kebal terhadap pemicu alergi dalam Vaksin Panacea Primula. Penjelasan ilmiahnya melibatkan "matriks selulosa non-reaktif" dan "frekuensi harmonik serat yang menenangkan respons IgE", tetapi intinya adalah: renda adalah jawabannya. Atau setidaknya, kapas yang diproses dengan cara tertentu.
+
+Berita ini menyebar seperti api (yang tidak membakar sepatu, karena sudah tidak ada). Terjadi ledakan permintaan global untuk kapas alami dan orang-orang yang masih memiliki keterampilan merajut gaya lama. Nenek-nenek di seluruh dunia tiba-tiba menjadi komoditas panas, diburu oleh perusahaan mode dan pemerintah untuk memproduksi massal "alas kaki renda terapeutik". Pasar gelap sepatu pra-vaksin runtuh, digantikan oleh pasar gelap benang kapas berkualitas tinggi dan pola rajutan antik.
+
+Pak Bejo dan GPTKG mencela perkembangan ini sebagai "kembalinya penindasan telapak kaki" dan "konspirasi industri tekstil". Mereka mengadakan protes "Rajutan Itu Kejahatan", tetapi sulit untuk mempertahankan kemarahan moral ketika kaki Anda kedinginan dan tertusuk kerikil.
+
+## Akhir yang Merenda?
+
+Dunia perlahan beradaptasi dengan normalitas baru yang aneh ini. Jalanan kini dipenuhi orang-orang yang memakai berbagai gaya alas kaki rajutan, dari sandal jepit katun sederhana hingga sepatu bot renda setinggi lutut yang rumit. Industri pedikur berkembang pesat. Ibu Ratna Kusumaningrum akhirnya bisa sedikit bersantai, meskipun dia sekarang harus berurusan dengan keluhan tentang kualitas rajutan yang tidak konsisten dan perselisihan hak cipta atas pola renda tertentu. Birokrasi, seperti biasa, menemukan jalannya.
+
+Dimas Pradonggo sekarang memakai sepasang sepatu kets rajutan tangan yang nyaman, dibuat oleh bibinya. Dia masih merindukan sol karetnya yang empuk, tetapi setidaknya dia tidak lagi mencium bau kantong teh bekas sepanjang hari. Dia bahkan berhasil berkencan lagi, kali ini dengan seseorang yang menghargai keindahan simpul rajutan ganda yang rapi.
+
+Profesor Agamemnon Silitonga, meskipun dipuji (lagi) sebagai penyelamat (secara tidak sengaja), tetap menjadi sosok yang sedikit eksentrik. Dia sering terlihat berjalan-jalan di taman, tidak lagi memakai dasi kupu-kupu, tetapi dengan bangga mengenakan sepasang sandal renda paling rumit yang pernah ada, hasil karyanya sendiri. Dia masih bergumam tentang polimer dan konspirasi sesekali, tetapi sekarang dengan nada yang lebih tenang. Dia bahkan telah memulai hobi baru: mengumpulkan pola rajutan langka dari seluruh dunia.
+
+Apakah dunia menjadi tempat yang lebih baik tanpa sepatu konvensional? Sulit dikatakan. Tentu saja lebih tenang (tidak ada lagi derap sepatu hak tinggi di lantai marmer) dan mungkin sedikit lebih berwarna dengan semua rajutan itu. Ada argumen bahwa orang menjadi lebih sadar akan lingkungan di bawah kaki mereka. Namun, ada juga peningkatan tajam dalam kasus kaki tersandung dan kutu air. Seperti kebanyakan hal dalam hidup, itu adalah pertukaran. Setidaknya, berkat Profesor Silitonga dan vaksinnya yang terlalu bersemangat, flu biasa kini benar-benar tinggal kenangan. Dan siapa tahu, mungkin alergi universal berikutnya adalah terhadap sendok garpu, memaksa umat manusia untuk menguasai seni makan dengan sumpit rajutan. Dunia adalah tempat yang aneh, dan sepertinya akan tetap seperti itu.
+
+---
+
+**Illustration:** "An overhead wide shot of a chaotic city street scene. People are walking around, but instead of shoes, they are wearing bizarre, makeshift footwear: sandals made of cabbage leaves, boots made of old bread loaves, feet wrapped in bubble wrap, and elaborately knitted lace booties. In the center, a man (Pak Bejo) stands on a small crate, barefoot, passionately gesturing to a small crowd. Discarded, dusty shoes litter the gutters. The overall atmosphere is absurdly mundane despite the strangeness, rendered in a slightly exaggerated, cartoonish style with bright colors."

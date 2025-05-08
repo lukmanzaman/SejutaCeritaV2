@@ -1,0 +1,105 @@
+# Balada Barcode Buram dan Bumbu Balas Dendam
+
+Di lantai tujuh belas gedung perkantoran megah bernama Menara Nyaris Runtuh—nama yang dipilih bukan karena kondisi strukturalnya yang meragukan, melainkan karena filosofi pendirinya yang percaya bahwa sedikit ketidakpastian baik untuk tekanan darah—bersemayamlah tiga entitas korporat yang hidup dalam simbiosis mutualisme yang agak beracun: Divisi Akuntansi Presisi Absolut (DAPA), Tim Inovasi Imajinatif Terapan (TIIT), dan Skuadron Optimalisasi Rantai Pasok (SORP). Kehidupan mereka, seperti kebanyakan kehidupan kantor, adalah perpaduan antara tenggat waktu yang mengintai, rapat yang seharusnya bisa jadi email, dan aroma kopi instan yang meragukan dari pantry. Namun, di bawah permukaan produktivitas yang dipaksakan, benih-benih perselisihan telah lama ditabur, menunggu katalis yang tepat untuk berkecambah menjadi konflik skala penuh. Katalis itu, anehnya, berbentuk sebuah supermarket.
+
+Bukan sembarang supermarket, melainkan "Swalayan Gemah Ripah Loh Jinawi Ultra Mart," sebuah institusi ritel lokal yang lebih sering disingkat "Gemar Lumut" oleh para pelanggannya, kemungkinan karena lapisan tipis kehijauan misterius yang sering melapisi beberapa sudut rak sayurannya. Gemar Lumut adalah satu-satunya pilihan praktis bagi para penghuni Menara Nyaris Runtuh untuk membeli kebutuhan makan siang darurat, camilan penghilang stres, atau sekadar melarikan diri sejenak dari cahaya neon kantor yang kejam. Dan di sanalah, di antara lorong-lorong biskuit dan rak-rak deterjen, api perseteruan antar departemen dinyalakan.
+
+## Prolog Perselisihan: Kafein dan Ketidakpuasan Terpendam
+
+Awalnya, semua orang mengira biang keroknya adalah Mesin Kopi Espresso Magnifico 9000 yang baru dipasang di pantry bersama. Mesin berkilauan asal Italia itu, dengan kemampuan menghasilkan busa susu yang secara teori sempurna, segera menjadi sumber ketegangan. DAPA, dipimpin oleh Pak Purnomo—seorang pria yang hidupnya diatur oleh spreadsheet dan keyakinan bahwa efisiensi adalah bentuk seni tertinggi—mengklaim hak penggunaan prioritas karena "kebutuhan kafein untuk akurasi numerik." TIIT, di bawah arahan Gendis—wanita energik yang menganggap dirinya muse berjalan dan sering mencari "ledakan inspirasi" di dasar cangkir kopinya—bersikeras bahwa kreativitas membutuhkan dorongan kafein yang konstan dan tak terjadwal. Sementara itu, SORP, yang dikomandani oleh Bu Ratna—seorang ahli logistik yang melihat dunia sebagai serangkaian simpul dan aliran yang perlu dioptimalkan—berargumen bahwa penjadwalan penggunaan mesin kopi adalah solusi logis, lengkap dengan diagram Gantt dan analisis waktu tunggu rata-rata.
+
+Perdebatan soal mesin kopi memanas. Ada insiden gula yang tertukar garam (diduga dilakukan oleh oknum TIIT yang sedang mengalami 'blok kreatif'), jadwal penggunaan mesin yang disobek (kemungkinan ulah DAPA yang frustrasi karena jadwal mengganggu 'aliran kas' kafein mereka), hingga filter kopi yang 'secara misterius' selalu hilang tepat sebelum giliran SORP (Bu Ratna mencurigai sabotase terencana). Suasana di lantai tujuh belas menjadi tegang, penuh bisik-bisik curiga dan pandangan sinis di atas layar monitor. Mesin Magnifico 9000, alih-alih menjadi simbol kemajuan, malah menjadi monumen perang dingin antar departemen. Semua orang setuju, mesin kopi itulah masalahnya. Mereka salah besar.
+
+Sementara itu, di sudut meja Laksmi, staf DAPA yang paling teliti—seorang wanita muda yang mampu mendeteksi perbedaan 0.01% dalam anggaran dan tanggal kedaluwarsa mayones dari jarak lima meter—tergeletak selembar brosur Gemar Lumut yang sedikit lecek. Brosur itu didapatkannya minggu lalu saat membeli roti tawar diskon. Di antara promosi popok bayi dan sosis sapi jumbo, ada satu kotak kecil dengan tulisan mencolok: "KEJUTAN SPEKTAKULER! Jadilah Pelanggan Ke-1.000.000 Kami pada Hari Selasa Depan dan Menangkan VOUCHER TROLLI GRATIS SEUMUR HIDUP!" Laksmi meliriknya sekilas, mendengus kecil melihat hiperbola marketing yang menurutnya tidak efisien, lalu menumpuknya bersama kertas-kertas lain yang akan segera didaur ulang. Sebuah detail kecil yang tampak tidak berarti, tenggelam dalam riuhnya drama kafein.
+
+## Insiden Lorong Lima: Perspektif Sarden dan Seni Tata Letak
+
+Hari Selasa berikutnya dimulai seperti biasa: rapat pagi yang membosankan, diikuti kepanikan ringan menjelang makan siang. Laksmi (DAPA) menyelinap keluar menuju Gemar Lumut dengan misi presisi: membeli satu kaleng sarden merek tertentu yang sedang diskon 15% (setelah PPN 11%, penghematan bersihnya adalah Rp 873, angka yang sudah ia kalkulasi mental) dan sebotol kecil pembersih kacamata. Ia menuju Lorong Lima, lokasi sarden incarannya.
+
+Perspektif Laksmi (DAPA): Lorong Lima sempit dan remang. Efisiensi pencahayaan yang buruk, catatnya dalam hati. Tepat di depan rak sarden merek "Laut Merah Membara" yang ia cari, berdiri seorang pria dengan rambut agak gondrong acak-acakan, memakai kacamata berbingkai tebal, dan tampak sedang melakukan semacam tarian interpretatif di depan rak saus sambal. Pria itu adalah Bimo, desainer grafis dari TIIT. Laksmi menunggu dengan sabar (batas kesabarannya adalah 3,7 detik). Bimo tidak bergerak, malah bergumam tentang "komposisi warna yang berani" dan "negatif space yang provokatif" pada jajaran botol saus. Laksmi berdeham sopan (desibel terukur: 45 dB). Bimo menoleh, sedikit terkejut.
+
+"Permisi," kata Laksmi, setenang mungkin, "Bisakah Anda sedikit bergeser? Saya perlu mengambil sarden di belakang Anda."  
+Bimo mengerutkan kening. "Sarden? Di tengah arus inspirasi visual ini? Betapa... prosaik." Ia tidak bergerak, malah mengarahkan ponselnya ke rak saus. "Lihat gradasi merahnya! Ini adalah metafora pemberontakan konsumen terhadap palet warna monoton!"  
+Laksmi menghela napas (volume: 0.8 liter). "Saya hanya butuh sarden diskon itu. Sebelum jam makan siang berakhir dan efisiensi saya menurun 7.2%."  
+"Tapi ini momen krusial!" seru Bimo. "Tata letak lorong ini... penempatan produk... ini bukan sekadar belanja, ini adalah pengalaman kuratorial!"  
+Tepat saat itu, troli Bimo, yang diparkir sembarangan di tengah lorong, tersenggol oleh seorang wanita berpenampilan tegas yang bergerak cepat—Bu Ratna dari SORP. Senggolan itu menyebabkan getaran kecil yang merambat, menjatuhkan satu kaleng sarden "Laut Merah Membara" dari rak, tepat mengenai ujung sepatu Laksmi. Tidak sakit, tapi cukup untuk melanggar prinsip kerapian universal Laksmi.
+
+Perspektif Bimo (TIIT): Lorong Lima adalah kanvas. Setiap produk, setiap label harga, adalah sapuan kuas dalam mahakarya konsumerisme. Ia sedang menyerap energi artistik dari jajaran saus sambal—sebuah studi kontras antara kepedasan visual dan potensi rasa—ketika seorang wanita kaku (yang kemudian ia kenali sebagai akuntan dari lantai 17) menginterupsi momen pencerahannya dengan permintaan duniawi tentang sarden. Sarden! Betapa tidak imajinatif. Kemudian, entah dari mana, badai logistik dalam wujud Bu Ratna menerjang, menyenggol trolinya dan menyebabkan insiden kecil melibatkan kaleng terbang. Jelas, ini adalah serangan terkoordinasi terhadap kebebasan berekspresi artistik di ruang publik ritel. Wanita akuntan itu pasti bagian dari konspirasi untuk meredam kreativitas melalui kebutuhan protein kalengan. Dan Bu Ratna? Mungkin agen dari kekuatan pasar yang lebih besar yang ingin menstandardisasi pengalaman belanja.
+
+Perspektif Bu Ratna (SORP): Tujuan: membeli bahan-bahan untuk resep sup ayam efisien (waktu persiapan: 12 menit, biaya per porsi: Rp 4.560). Jalur optimal: Lorong 3 (sayur), Lorong 7 (daging beku), Lorong 5 (bumbu & kalengan), Kasir 4 (rata-rata waktu antri terpendek berdasarkan data historis pukul 12:15). Di Lorong 5, terjadi penyumbatan aliran lalu lintas (bottleneck) yang disebabkan oleh Staf TIIT (Bimo) yang melakukan observasi non-produktif terhadap komoditas saus dan Staf DAPA (Laksmi) yang berdiri statis. Manuver penghindaran standar diperlukan. Senggolan troli minor terjadi (dampak kinetik di bawah ambang batas signifikansi). Namun, respons emosional dari kedua belah pihak (tatapan tajam dari Laksmi, gumaman dramatis dari Bimo) mengindikasikan potensi gangguan pada sistem operasional kantor. Dicatat untuk analisis risiko lebih lanjut.
+
+Insiden kecil ini, disalahpahami dan dibesar-besarkan oleh masing-masing pihak, menjadi percikan api yang menyulut kembali permusuhan di Menara Nyaris Runtuh. Laksmi melaporkan "gangguan sengaja terhadap proses akuisisi aset diskon" oleh TIIT dan "manuver troli agresif" oleh SORP. Bimo mengeluh tentang "penindasan artistik di ruang ritel" oleh DAPA dan "intervensi logistik yang tidak perlu" oleh SORP. Bu Ratna membuat memo internal tentang "potensi inefisiensi alur kerja akibat perilaku belanja suboptimal antar departemen." Perang dingin soal mesin kopi kini mendapat bahan bakar baru dari lorong supermarket.
+
+## Eskalasi Absurd: Memo, Meme, dan Misteri Stapler
+
+Konflik merayap kembali ke lantai tujuh belas, kini dengan aroma samar sarden kalengan dan saus sambal. Mesin kopi masih menjadi kambing hitam resmi, tapi semua orang tahu ada sesuatu yang lebih dalam.
+
+DAPA membalas dengan meluncurkan serangkaian memo internal yang sangat detail tentang "Prosedur Standar Penggunaan Fasilitas Bersama, Termasuk Namun Tidak Terbatas Pada Area Pantry dan Lorong Supermarket Terdekat." Memo setebal 12 halaman itu, lengkap dengan diagram alur dan lampiran berisi studi kasus hipotetis ("Skenario 3B: Pertemuan Tidak Sengaja di Rak Biskuit"), secara tidak langsung menyalahkan TIIT atas kekacauan dan SORP atas ketidakteraturan.
+
+TIIT merespons dengan gaya mereka: perang meme. Grup chat internal kantor dibanjiri gambar-gambar lucu (atau setidaknya dianggap lucu oleh TIIT) yang menggambarkan akuntan sebagai robot kaku yang menghitung jumlah remah biskuit, dan staf logistik sebagai orang-orang yang mencoba mengoptimalkan antrian toilet. Satu meme populer menampilkan foto Pak Purnomo dengan caption: "Diskon 5%? Izinkan saya membuat spreadsheet tentang itu."
+
+SORP, tentu saja, menanggapinya dengan pendekatan sistematis. Bu Ratna menyusun "Proposal Peningkatan Efisiensi Interaksi Antar Departemen Melalui Penetapan Zona Waktu Belanja dan Koridor Pergerakan Kantor yang Ditentukan." Proposal ini termasuk peta lantai kantor dengan jalur berwarna berbeda untuk setiap departemen, mirip jalur sepeda, dan jadwal ketat kapan anggota departemen tertentu boleh berada di pantry atau dekat mesin kopi. Proposal ini ditolak mentah-mentah oleh semua orang karena dianggap "terlalu masuk akal untuk tempat kerja ini."
+
+Di tengah kekacauan ini, barang-barang mulai menghilang secara misterius. Stapler ergonomis kesayangan Pak Purnomo (model 'PrecisionPunch 5000', hadiah pensiun dini dari auditor sebelumnya) lenyap dari mejanya. Gendis kehilangan mug 'inspirasi' bergambar kucing naik unicorn. Cadangan kertas HVS milik SORP tiba-tiba berkurang drastis. Setiap departemen saling tuduh, meningkatkan paranoia. Ketegangan semakin terasa, seperti udara sebelum badai petir yang anehnya berbau pemutih dan roti basi.
+
+## Penemuan Kembali Brosur dan Pergeseran Fokus
+
+Suatu sore, saat Laksmi sedang melakukan audit triwulanan terhadap persediaan alat tulis DAPA (sebuah tugas yang ia lakukan dengan semangat seorang arkeolog menemukan artefak langka), ia kembali menemukan brosur Gemar Lumut yang lecek itu, terselip di antara tumpukan formulir pajak PPh 21. Kali ini, matanya tertuju pada detail yang sebelumnya ia abaikan: "Pelanggan Ke-1.000.000... Hari Selasa Depan... VOUCHER TROLLI GRATIS SEUMUR HIDUP!"
+
+Otak Laksmi yang berorientasi efisiensi langsung berputar. Troli gratis. Seumur hidup. Ini bukan sekadar hadiah, ini adalah aset strategis! Bayangkan penghematan waktu kumulatif karena tidak perlu mencari koin untuk troli. Bayangkan keunggulan psikologis memiliki troli pribadi di tengah keramaian supermarket. Bayangkan potensi depresiasi aset troli yang bisa dimasukkan dalam laporan tahunan departemen (meskipun Gemar Lumut mungkin tidak setuju). Ini adalah efisiensi murni!
+
+Ia segera melaporkan temuannya kepada Pak Purnomo. Wajah Pak Purnomo, yang biasanya setenang permukaan danau beku, menunjukkan sedikit kedutan—ekspresi yang setara dengan ledakan kembang api bagi orang lain. "Laksmi," katanya dengan suara bergetar karena potensi penghematan, "Ini... ini signifikan. Sangat signifikan. Kita harus mendapatkan troli itu. Demi efisiensi DAPA!"
+
+Berita tentang troli gratis seumur hidup ini, entah bagaimana, bocor. Mungkin melalui penyadapan telepon yang tidak sengaja (seseorang di TIIT mencoba memesan pizza dan salah sambung ke ekstensi DAPA). Mungkin melalui analisis pola pembelian kopi mencurigakan oleh Bu Ratna (anggota DAPA tiba-tiba memesan kopi ekstra kuat). Atau mungkin Bimo, saat menyelinap ke meja Laksmi untuk 'meminjam kembali' stabilo warna neon miliknya, melihat brosur itu. Apapun caranya, dalam 24 jam, seluruh lantai tujuh belas tahu tentang hadiah utama Gemar Lumut.
+
+Mesin kopi Magnifico 9000 seketika dilupakan. Stapler Pak Purnomo yang hilang menjadi tidak relevan. Fokus baru telah muncul, lebih berkilauan, lebih menggoda: Troli Belanja Abadi.
+
+## Operasi Gemar Lumut: Strategi, Sabotase, dan Kegilaan Pra-Belanja
+
+Minggu menjelang "Hari T" di Gemar Lumut dipenuhi dengan aktivitas rahasia dan perencanaan absurd di ketiga departemen.
+
+  ---DAPA:** Pak Purnomo mengubah ruang rapat kecil menjadi "Pusat Komando Troli." Papan tulis dipenuhi perhitungan probabilitas, analisis data historis jumlah pelanggan Gemar Lumut per jam, dan grafik yang memprediksi momen kedatangan pelanggan ke-sejuta dengan margin error +/- 5 menit. Laksmi ditugaskan menghitung nilai sekarang bersih (Net Present Value) dari troli gratis seumur hidup, dengan asumsi inflasi harga troli supermarket rata-rata 3.5% per tahun dan umur harapan hidup pengguna troli 75 tahun. Hasilnya: sangat menguntungkan. Strategi mereka: presisi waktu. Mengirim satu agen (Laksmi) pada waktu yang tepat, dengan daftar belanjaan paling efisien untuk meminimalkan waktu di kasir.
+
+  ---TIIT:** Gendis mendeklarasikan proyek ini sebagai "Operasi Unicorn Ritel." Sesi brainstorming dadakan diadakan di pantry (mengabaikan jadwal Bu Ratna). Ide-ide liar bermunculan: menyamar sebagai staf Gemar Lumut, menciptakan aplikasi palsu yang mengklaim pengguna adalah pelanggan ke-sejuta, atau sekadar membuat kekacauan artistik di dekat kasir untuk mengalihkan perhatian. Bimo ditugaskan merancang "kamuflase belanja" – pakaian yang menyatu dengan latar belakang rak deterjen atau tumpukan buah naga. Strategi mereka: gangguan kreatif dan keberuntungan murni.
+
+  ---SORP:** Bu Ratna melihat ini sebagai tantangan logistik pamungkas. Peta Gemar Lumut diproyeksikan di dinding, lengkap dengan analisis titik kemacetan, jalur evakuasi troli tercepat, dan profil psikologis kasir yang berbeda. Joko, mantan atlet lempar lembing yang kini ahli manuver forklift (dan troli belanja), ditunjuk sebagai "Ujung Tombak Operasi." Mereka mengembangkan sinyal tangan rahasia untuk berkomunikasi di dalam supermarket dan merencanakan formasi "Pengawalan Troli Optimal." Strategi mereka: dominasi ruang dan eksekusi taktis.
+
+
+
+
+Suasana di kantor menjadi semakin aneh. Anggota DAPA terlihat mondar-mandir sambil bergumam angka. Tim TIIT sering terlihat berbisik di sudut sambil mencoba berbagai macam topi aneh. Staf SORP melakukan latihan formasi di koridor, menyebabkan beberapa insiden senggolan dengan departemen lain.
+
+## Klimaks di Lorong Diskon: Hari Penghakiman Troli
+
+Hari Selasa akhirnya tiba. Pukul 11:45, agen-agen terpilih dari DAPA (Laksmi, bersenjatakan stopwatch dan daftar belanja presisi), TIIT (Bimo, mengenakan jaket yang anehnya berpola sama dengan keramik lantai Gemar Lumut, dan Gendis sebagai pengalih perhatian), dan SORP (Joko, didukung oleh dua staf junior sebagai 'flank guard' logistik) menyusup ke Gemar Lumut secara terpisah.
+
+Supermarket itu ramai seperti biasa, hiruk pikuk oleh para pencari makan siang dan pemburu diskon. Laksmi langsung menuju kasir yang paling sepi berdasarkan analisis DAPA. Bimo mencoba menyatu dengan rak bumbu, namun jaket kamuflasenya ternyata lebih cocok dengan pola lantai toilet. Gendis mulai berbicara keras tentang "filosofi keranjang belanja" kepada siapa saja yang mau (atau tidak mau) mendengarkan. Joko dan timnya bergerak dalam formasi 'V' terbalik menuju area kasir, mendorong troli kosong dengan determinasi seorang prajurit.
+
+Menurut perhitungan DAPA, pelanggan ke-sejuta akan tiba di kasir antara pukul 12:05 dan 12:10.  
+Pukul 12:04, Laksmi berada di urutan kedua antrian kasir 3. Di belakangnya, Bimo (setelah menyerah pada kamuflase) mencoba memotong antrian dengan berpura-pura mencari barcode saus tomat yang hilang.  
+Pukul 12:06, Joko dan timnya berhasil memblokade akses ke kasir 4 dan 5 dengan 'manuver parkir troli strategis'. Bu Ratna mengawasi dari jauh, memberikan sinyal tangan yang rumit dari balik rak majalah.  
+Pukul 12:07, Gendis memulai 'pertunjukan seni improvisasi' di dekat pintu masuk, menggunakan dua buah nanas sebagai boneka ventriloquist yang berdebat tentang konsumerisme. Beberapa orang berhenti menonton, menciptakan sedikit kemacetan.  
+Pukul 12:08, Laksmi maju ke kasir. Jantungnya berdebar (peningkatan BPM: 15%). Kasir memindai sarden dan pembersih kacamatanya. Total: Rp 23.873. Laksmi membayar dengan uang pas.
+
+Tepat saat struk tercetak, terdengar suara pengumuman dari pengeras suara supermarket, sedikit terdistorsi oleh gema: "Selamat kepada... krrrssskk... Ibu Sulasmi dari RT 05 RW 03! Anda adalah pelanggan kami yang ke-SEJUTA! Silakan menuju meja informasi untuk mengklaim hadiah Troli Gratis Seumur Hidup Anda!"
+
+Keheningan melanda sejenak di antara faksi-faksi Menara Nyaris Runtuh. Laksmi, Bimo, Gendis, Joko, dan Bu Ratna (dari kejauhan) semua menoleh ke arah meja informasi. Di sana berdiri seorang wanita paruh baya yang tampak bingung, memegang sekeranjang kecil berisi obat nyamuk bakar dan sebungkus kerupuk udang. Dia adalah Ibu Sulasmi. Dia bahkan tidak menggunakan troli.
+
+Laksmi memeriksa struknya. Nomor urut transaksi: 1.000.001. Dia terlambat satu transaksi. Perhitungan Pak Purnomo meleset.  
+Bimo merosot ke lantai, kamuflasenya kini tampak sangat konyol.  
+Gendis menghentikan pertunjukan nanasnya, salah satu nanas jatuh menggelinding.  
+Joko dan timnya membubarkan blokade troli mereka dengan canggung.
+
+## Epilog: Status Quo yang Lebih Aneh
+
+Ibu Sulasmi menerima vouchernya dengan sopan, meskipun ia tampak lebih tertarik pada diskon kerupuk udang. Ketika ditanya apa yang akan ia lakukan dengan troli gratis seumur hidup, ia menjawab, "Wah, repot juga ya mesti bawa-bawa troli sendiri ke mana-mana. Bisa buat jemur kasur mungkin?"
+
+Kembali di Menara Nyaris Runtuh, kekecewaan menyelimuti lantai tujuh belas. Namun, seperti biasa di tempat itu, kekecewaan dengan cepat bermutasi menjadi sesuatu yang lain. DAPA menyalahkan "variabel acak tak terduga dalam model prediktif." TIIT mengklaim bahwa Ibu Sulasmi adalah "manifestasi seni rakyat yang mengalahkan korporatisme." SORP melakukan analisis post-mortem tentang "kegagalan eksekusi manuver akhir."
+
+Stapler Pak Purnomo tidak pernah ditemukan. Mug Gendis digantikan dengan yang baru bergambar sigung bermain ukulele. Persediaan kertas SORP kembali normal secara misterius. Dan pertengkaran soal Mesin Kopi Espresso Magnifico 9000 kembali memanas keesokan harinya, seolah-olah episode perebutan troli supermarket tidak pernah terjadi.
+
+Hanya saja, kali ini, ada sesuatu yang berbeda. Tatapan antar departemen kini mengandung lapisan baru: kenangan bersama tentang kegagalan epik di Gemar Lumut. Sebuah pemahaman diam-diam bahwa, secanggih apapun spreadsheet, sekreatif apapun ide, atau seoptimal apapun logistik mereka, alam semesta—atau setidaknya manajemen Swalayan Gemah Ripah Loh Jinawi Ultra Mart—memiliki cara sendiri untuk menertawakan rencana-rencana manusia. Dan mungkin, hanya mungkin, itulah satu-satunya hal yang benar-benar efisien, kreatif, dan optimal di dunia mereka yang absurd. Brosur diskon berikutnya sudah ditunggu dengan antisipasi yang aneh.
+
+---
+
+**Illustration:** "A chaotic scene inside a brightly lit but slightly grimy supermarket aisle (Gemar Lumut). In the foreground, a stern-looking accountant woman (Laksmi) stares intently at her receipt at the checkout counter, number 1,000,001 visible. Behind her, a man in a ridiculously patterned camouflage jacket (Bimo) slumps dramatically against a shelf of colorful sauce bottles. Further back, a muscular man (Joko) and two colleagues awkwardly dismantle a barricade made of shopping carts. In the distance, near the information desk, a bewildered middle-aged woman (Ibu Sulasmi) holds a small shopping basket and a giant novelty voucher labelled 'TROLLI GRATIS SEUMUR HIDUP', looking confused. Another woman (Gendis) nearby has dropped a pineapple she was using as a puppet. The overall mood is one of anticlimactic absurdity and corporate ambition hilariously thwarted by mundane reality. Style: cartoonish, exaggerated, reminiscent of British absurdist humour illustrations."

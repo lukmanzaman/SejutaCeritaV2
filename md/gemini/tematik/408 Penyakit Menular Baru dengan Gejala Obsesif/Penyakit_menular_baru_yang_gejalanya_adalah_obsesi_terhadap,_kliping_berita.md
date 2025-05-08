@@ -1,0 +1,71 @@
+# Wabah Gunting dan Tempel di Kota Amplop
+
+Di Kota Amplop, sebuah pemukiman urban yang ironisnya lebih terkenal karena kekurangan prangko ketimbang kelimpahan amplopnya, sebuah fenomena aneh mulai merebak. Bukan demam biasa, bukan pula flu burung yang sudah terlalu mainstream. Ini adalah sesuatu yang jauh lebih spesifik, jauh lebih... merekat. Sebuah penyakit menular dengan gejala tunggal yang membingungkan: obsesi akut dan tak tertahankan terhadap kliping berita.
+
+## Babak Satu: Gejala Awal dan Seekor Kucing Filatelis Gadungan
+
+Semuanya dimulai dengan Pak Sobirin, seorang pensiunan petugas sensus yang menghabiskan hari-harinya menghitung jumlah semut di teras rumahnya (sebagai latihan, katanya). Suatu Selasa pagi yang cerah, istri Pak Sobirin, Ibu Minah, menemukannya duduk terpaku di meja makan, dikelilingi gunungan koran bekas dan sebilah gunting berkarat. Bukan sedang membaca, melainkan dengan khusyuk mengguntingi setiap berita yang memuat kata "selasa", "terong", atau "pajak reklame". Potongan-potongan itu kemudian ia tempelkan dengan lem kanji ke dinding dapur, membentuk sebuah kolase abstrak yang menyerupai peta konstelasi bintang yang sedang sakit perut.
+
+"Pak? Sarapan sudah siap," ujar Ibu Minah, mencoba mengabaikan fakta bahwa gambar Presiden di kalender 1998 kini memiliki kumis baru dari potongan berita tentang diskon pupuk urea.
+
+Pak Sobirin hanya bergumam, "Harus... rapi... berdasarkan... abjad... inflasi..." matanya berkilat-kilat aneh, seperti mata tupai yang baru saja menemukan gudang kacang mete raksasa.
+
+Kasus Pak Sobirin awalnya dianggap sebagai eksentrisitas pensiunan biasa. Namun, dalam hitungan hari, gejala serupa muncul di seluruh penjuru Kota Amplop. Ibu Laksmi, guru tari jaipong paling lemah gemulai se-kecamatan, tiba-tiba menutupi sanggulnya dengan kliping berita olahraga, khususnya hasil pertandingan liga kriket divisi tiga Zimbabwe. Pak Bejo, penjual rujak cingur legendaris, mulai menyajikan rujaknya di atas alas koran yang menampilkan berita-berita tentang penemuan arkeologi di Mesopotamia, bersikeras bahwa itu "menambah cita rasa historis".
+
+Bahkan hewan pun tak luput. Kucing belang tiga milik Profesor Agastya, seorang ahli semiotika terapan yang karyanya hanya dipahami oleh dirinya sendiri dan mungkin seekor lumba-lumba di lepas pantai Norwegia, mulai menunjukkan perilaku aneh. Kucing bernama 'Semiotika Meong' itu biasanya cuek bebek, kini terlihat sibuk menyeret potongan iklan baris kolom "Kehilangan" dari koran lokal "Warta Amplop" ke bawah sofa. Ia menatanya dengan rapi, seolah sedang membangun portofolio kesedihan urban. Profesor Agastya, alih-alih khawatir, malah mulai menulis makalah berjudul: "Analisis Struktural Narasi Kehilangan dalam Perspektif Felin: Studi Kasus Semiotika Meong dan Obsesinya pada Iklan Baris Koran Lokal".
+
+Kota Amplop, yang biasanya hanya ramai saat ada pembagian bantuan langsung tunai atau ketika truk pengangkut gas elpiji salah belok, kini dipenuhi warga yang berjalan sempoyongan sambil membawa gunting dan lem. Tatapan mata mereka kosong, hanya fokus mencari edisi koran tertentu atau jenis berita spesifik. Pembicaraan di warung kopi tak lagi soal politik atau harga cabai, melainkan tentang teknik terbaik menggunting headline tanpa merusak foto di sebelahnya, atau perdebatan sengit mengenai nilai estetika berita kematian dibandingkan berita peresmian jembatan baru.
+
+## Babak Dua: Epidemi Merebak dan Pasar Gelap Kliping
+
+Dinas Kesehatan Kota Amplop, yang dipimpin oleh Dokter Purbasari – seorang wanita yang lebih tertarik pada koleksi cap stasiun kereta api antik daripada epidemiologi – awalnya kebingungan. Mereka mencoba berbagai pendekatan: menyemprotkan disinfektan beraroma melati ke tumpukan koran bekas, membagikan vitamin C dosis tinggi yang ironisnya dibungkus kertas koran, hingga mengadakan seminar tentang "Bahaya Membaca Berita Terlalu Serius". Semuanya gagal total.
+
+Penyakit ini, yang kemudian secara tidak resmi dijuluki "Sindrom Gunting-Tempel Akut" atau SGTA, menyebar lebih cepat dari gosip terbaru tentang perselingkuhan ketua RT. Penularannya tampak misterius. Beberapa teori bermunculan: ada yang bilang lewat spora jamur yang tumbuh di tinta cetak koran murah, ada yang menyalahkan sinyal 5G yang katanya dipancarkan dari menara BTS berbentuk gulungan koran raksasa (yang sebenarnya hanya tugu selamat datang kota), dan ada pula teori dari kelompok pinggiran yang percaya ini adalah kutukan dari Dewa Kertas karena terlalu banyak pohon ditebang untuk mencetak berita hoaks.
+
+Profesor Agastya, di sela-sela observasi kucingnya, mencoba pendekatan ilmiah. Ia menemukan korelasi aneh: tingkat keparahan gejala berbanding lurus dengan kualitas kertas koran. Semakin tipis dan mudah sobek kertasnya, semakin parah obsesi penderita. Koran "Warta Amplop" yang dicetak di atas kertas daur ulang berkualitas rendah menjadi sumber infeksi utama. Sebaliknya, majalah impor mahal dengan kertas glossy tebal tampaknya memiliki efek protektif, meskipun harganya membuat warga lebih memilih risiko SGTA daripada kebangkrutan.
+
+Situasi ekonomi kota mulai berubah drastis. Toko alat tulis kehabisan stok gunting dan lem. Harga koran bekas meroket, mengalahkan harga emas per gram. Muncul pasar gelap kliping di gang-gang sempit belakang kantor pos. Di sana, orang bisa membeli kliping langka: berita utama dari hari kelahiran mereka, iklan lowongan kerja tahun 1970-an, atau bahkan potongan resep masakan yang hilang dari majalah wanita edisi terbatas. Transaksi dilakukan secara bisik-bisik, menggunakan kode rahasia seperti "Saya cari 'selasa' edisi gerhana bulan" atau "Ada stok 'terong ungu' halaman tiga?".
+
+Pak Sobirin, sang pasien nol, kini menjadi figur penting di pasar gelap. Kolase di dinding dapurnya dianggap sebagai karya seni avant-garde dan ditawar dengan harga fantastis oleh kolektor kliping dari kota sebelah (yang ironisnya datang untuk urusan pajak reklame). Ibu Minah, istrinya, kini bertindak sebagai manajer sekaligus kurator karya Pak Sobirin, memastikan setiap potongan "selasa", "terong", dan "pajak reklame" ditempel dengan presisi milimeter.
+
+Sementara itu, Semiotika Meong, kucing Profesor Agastya, secara tak terduga menjadi kaya raya. Koleksi iklan "Kehilangan"-nya ternyata sangat dicari oleh seniman-seniman konseptual yang melihatnya sebagai metafora mendalam tentang keterasingan masyarakat modern. Profesor Agastya kini sibuk mengatur jadwal pameran tunggal Semiotika Meong di galeri seni lokal, sambil tetap menulis makalahnya yang semakin kompleks. Judulnya kini: "Dari Meong ke Monet: Transfigurasi Iklan Baris Sebagai Artefak Eksist... eh, Keterasingan dalam Kanvas Kehidupan Felin Urban Pascamodern". (Untung beliau cepat meralat).
+
+## Babak Tiga: Pencarian Akar Masalah dan Lem Ajaib Cap Badak
+
+Di tengah kekacauan yang semakin merekat ini, muncullah harapan dari tempat yang tak terduga. Adalah Bambang Setiadi, seorang pemuda pengangguran yang menghabiskan waktunya mencoba memecahkan rekor dunia melipat kertas tisu menjadi bentuk origami angsa terbanyak dalam satu jam. Bambang adalah satu dari sedikit warga Kota Amplop yang tampaknya kebal terhadap SGTA. Ia membenci koran karena selalu membuatnya bersin dan lebih suka mendapatkan informasi dari bungkus permen karet.
+
+Suatu hari, saat sedang berusaha melipat tisu ke-1024, Bambang tanpa sengaja menumpahkan sebotol lem kayu merek "Cap Badak" – produk lokal yang terkenal sangat kuat hingga bisa merekatkan dua politisi yang sedang bertengkar – ke tumpukan koran bekas milik tetangganya yang sedang kambuh SGTA. Anehnya, tetangga tersebut, Pak Tarmuji, yang tadinya sibuk mengguntingi berita tentang pola migrasi bekicot, tiba-tiba berhenti. Ia menatap lem yang tumpah itu, lalu menatap guntingnya, lalu menatap Bambang dengan pandangan jernih untuk pertama kalinya dalam seminggu.
+
+"Astaga, Bambang! Apa yang kau lakukan? Lem ini kan mahal!" seru Pak Tarmuji, lebih khawatir soal harga lem daripada pola migrasi bekicot. Kesadarannya telah kembali.
+
+Bambang, meskipun bingung, segera menyadari potensi penemuannya. Ia bereksperimen. Diteteskannya lem Cap Badak ke kliping berita yang sedang dipegang oleh penderita SGTA lain. Hasilnya sama: penderita itu langsung tersadar, mengeluh karena tangannya lengket, dan bertanya mengapa ia memegang potongan berita tentang festival layang-layang di Bantul.
+
+Berita tentang "lem ajaib" menyebar cepat, kali ini bukan lewat kliping, tapi dari mulut ke mulut (yang ternyata masih berfungsi). Warga berbondong-bondong mencari lem Cap Badak. Pabrik lem kecil di pinggir kota yang nyaris bangkrut kini kewalahan menerima pesanan. Pemiliknya, Pak Kumis, seorang pria berkumis tebal yang resep lemnya diwariskan dari kakek buyutnya (yang konon belajar dari seekor badak Jawa yang bijaksana), mendadak menjadi orang terkaya di Kota Amplop.
+
+Namun, ada masalah. Lem Cap Badak memang menyembuhkan obsesi pada kliping, tapi memiliki efek samping yang aneh. Orang yang sembuh tiba-tiba mengembangkan obsesi baru: merekatkan benda-benda secara acak. Pak Tarmuji mulai merekatkan sendok garpu ke langit-langit rumahnya. Ibu Laksmi merekatkan sepatu-sepatu tari muridnya menjadi sebuah patung instalasi yang membingungkan. Pak Bejo mulai menyajikan rujak cingur di dalam batok kelapa yang dilem permanen ke meja warungnya.
+
+Kota Amplop berganti dari kota kliping menjadi kota lem. Dinding yang tadinya penuh kolase berita kini dipenuhi benda-benda aneh yang direkatkan dengan kokoh: sisir menempel di teko, radio transistor dilem ke punggung kucing (bukan Semiotika Meong, untungnya), bahkan beberapa warga mencoba merekatkan bayangan mereka sendiri ke trotoar di siang hari bolong.
+
+## Babak Empat: Resolusi yang Lengket dan Koran Kemarin Sore
+
+Profesor Agastya, yang kucingnya kini menjadi selebriti dunia seni dan menolak diobati dengan lem Cap Badak (karena takut kehilangan inspirasi artistiknya), memutuskan untuk menyelidiki lebih lanjut akar penyebab SGTA. Ia kembali ke teori awalnya: kualitas kertas dan tinta. Ia mengumpulkan sampel dari berbagai koran, termasuk edisi-edisi lama "Warta Amplop" dan bahkan koran dari kota lain.
+
+Dengan bantuan Bambang (yang kini menjadi asisten risetnya, dibayar dengan pasokan lem Cap Badak tak terbatas), Profesor Agastya melakukan analisis kimia sederhana di laboratorium daruratnya (yang sebenarnya adalah dapur rumahnya). Mereka menemukan anomali pada tinta yang digunakan oleh "Warta Amplop" selama beberapa bulan terakhir. Ada kandungan zat adiktif minor yang biasanya ditemukan pada perekat prangko kualitas rendah – sebuah ironi mengingat kelangkaan prangko di kota itu. Zat ini, ketika terhirup atau terserap melalui kulit saat memegang kertas koran yang tipis dan porus, memicu bagian otak yang bertanggung jawab atas perilaku kompulsif dan pengarsipan.
+
+"Jadi," simpul Profesor Agastya sambil mengelus Semiotika Meong yang sedang tidur di atas tumpukan kliping iklan barisnya, "Ini bukan virus atau kutukan. Ini adalah kasus keracunan massal akibat tinta prangko murahan yang salah formulasi!"
+
+Namun, bagaimana dengan lem Cap Badak? Mengapa lem itu bisa menyembuhkan? Analisis lebih lanjut menunjukkan bahwa lem Cap Badak mengandung senyawa penetralisir yang sangat spesifik, berasal dari getah pohon Sono Kembang langka yang hanya tumbuh di halaman belakang pabrik Pak Kumis. Getah ini secara kebetulan memiliki struktur molekul yang dapat mengikat dan menonaktifkan zat adiktif dalam tinta koran. Efek samping merekatkan benda secara acak? Itu murni efek plasebo massal yang dipicu oleh kelegaan kolektif dan sedikit sisa sifat kompulsif.
+
+Penemuan ini disambut dengan... kebingungan. Warga Kota Amplop sudah terlalu nyaman dengan obsesi baru mereka. Pasar gelap kliping runtuh, digantikan oleh bursa tukar menukar benda-benda yang sudah dilem. Pak Sobirin kini menjadi seniman instalasi lem, karya terbarunya adalah "Ode untuk Selasa, Terong, dan Pajak Reklame" yang terbuat dari 500 sendok plastik yang dilem menjadi bentuk terong raksasa.
+
+Akhirnya, solusi yang paling efektif ternyata datang dari sumber yang paling membosankan: koran "Kabar Kemarin Sore". Koran ini dicetak dengan tinta berkualitas tinggi dan kertas yang tebal. Paparan rutin terhadap "Kabar Kemarin Sore", yang isinya sangat membosankan (berita utama kemarin adalah tentang perubahan jadwal kereta api lokal), secara perlahan menetralkan efek tinta "Warta Amplop" tanpa efek samping lem.
+
+Perlahan tapi pasti, Kota Amplop kembali normal. Atau setidaknya, normal versi Kota Amplop. Warga berhenti merekatkan benda-benda aneh. Obsesi kliping memudar, meskipun beberapa orang masih menyimpan koleksi kliping favorit mereka sebagai kenang-kenangan. Lem Cap Badak kembali menjadi produk niche untuk keperluan pertukangan. Pak Kumis menggunakan keuntungan mendadaknya untuk melestarikan pohon Sono Kembang di halaman belakang pabriknya.
+
+Profesor Agastya akhirnya berhasil menerbitkan makalahnya, yang kini berjudul: "Tinta, Lem, dan Kucing: Sebuah Studi Kasus Psiko-Semiotik-Kimiawi tentang Histeria Kolektif di Kota Amplop". Makalah itu mendapat sambutan hangat di konferensi internasional tentang Fenomena Aneh Pedesaan. Semiotika Meong pensiun dari dunia seni dan kembali ke aktivitas kucing normal: tidur, makan, dan sesekali merobek sofa (kali ini tanpa motif artistik).
+
+Kota Amplop mungkin telah sembuh dari Sindrom Gunting-Tempel Akut dan demam lem, tetapi kenangan akan masa-masa ketika sepotong berita tentang harga bawang merah bisa menjadi rebutan atau ketika melihat teko dilem ke topi adalah hal biasa, akan selalu menjadi bagian dari sejarah kota yang unik dan sedikit lengket itu. Dan Pak Sobirin? Ia kembali menghitung semut di terasnya, sesekali melirik ke dinding dapur yang kini bersih, mungkin sedikit merindukan konstelasi inflasinya.
+
+---
+
+**Illustration:** "A slightly chaotic Indonesian town square scene. In the foreground, a man (Pak Sobirin) with a focused, almost manic expression is meticulously gluing tiny newspaper clippings about 'eggplant prices' onto a large, prize-winning bonsai tree. In the background, another person is trying to glue their own shadow to the pavement using a large bottle of 'Cap Badak' glue, while a cat (Semiotika Meong) haughtily arranges newspaper classified ads under a park bench."

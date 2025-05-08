@@ -1,0 +1,87 @@
+# Balada Bantal Angin Dan Mimpi Kolektif Megalitikum Semu
+
+Kota Megalitikum Semu adalah sebuah anomali urban yang membingungkan para perencana tata kota dan ahli antropologi budaya. Dari luar, ia tampak seperti kota metropolis biasa dengan gedung pencakar langit yang menjulang kikuk dan jaringan transportasi publik yang selalu berhasil tiba lima menit setelah Anda menyerah menunggu. Namun, di balik fasad modernitas yang agak kusam itu, berdenyut sebuah obsesi kolektif yang aneh: tidur. Bukan sekadar tidur biasa, tetapi tidur yang berkualitas, terukur, teranalisis, dan, jika mungkin, bisa diunggah ke media sosial dengan tagar #TidurOptimal #ZenMaksimal.
+
+Di jantung birokrasi kota yang membengkak seperti adonan roti lupa diberi ragi, terdapat Departemen Statistik Kenyenyakan Tidur, atau yang lebih dikenal dengan akronimnya yang kurang menggugah selera, DeStaKenTid. Di sinilah Purnomo Ngantukiawan menghabiskan hari-harinya, sebuah nama yang ironisnya sangat akurat. Purnomo adalah seorang pria dengan lingkaran hitam permanen di bawah mata yang bisa menyaingi cincin Saturnus, dan kecenderungan untuk tertidur di saat-saat paling tidak tepat – presentasi penting, wawancara evaluasi kinerja, bahkan saat mengaduk kopi paginya (yang sering berakhir dengan sendok berdiri tegak di ampas kopi yang mengering).
+
+Pada suatu Selasa sore yang lembap dan tidak bersemangat, ketika jam dinding di kantor DeStaKenTid tampak berdetak mundur hanya untuk menyiksa para pegawainya, Purnomo ditugaskan mengisi Formulir Inventarisasi Barang Esensial Strategis Nasional (FIBESN) edisi kuartal ketiga. Tugas ini, di tangan orang lain, mungkin membosankan tapi sederhana. Namun, di tangan Purnomo, yang baru saja melewati makan siang dengan menu nasi padang rendang dobel plus teh manis hangat (kombinasi yang dijamin mengirim sinyal "mode hibernasi" ke otaknya), tugas ini menjadi gerbang menuju kekacauan berskala kota.
+
+Matanya terasa seperti dilapisi amplas halus. Huruf-huruf di formulir menari-nari seperti semut mabuk tuak. Di kolom "Potensi Kelangkaan Barang Kritis", ia seharusnya mengetik tentang menipisnya pasokan baterai untuk jam weker digital tipe Z-7, sebuah perangkat esensial bagi warga Megalitikum Semu untuk memastikan mereka bangun tepat waktu demi mengejar jadwal tidur siang terjadwal mereka. Namun, jari-jemarinya, yang dikendalikan oleh pikiran yang sudah setengah jalan menuju alam mimpi, mengetik sesuatu yang lain sama sekali.
+
+Alih-alih BATERAI JAM WEKER DIGITAL TIPE Z-7, yang tercetak di formulir adalah: BANTAL ANGIN TIPE Z-7.
+
+Purnomo menguap lebar, begitu lebar hingga rahangnya berbunyi klik pelan. Ia melirik hasil ketikannya dengan mata setengah terpejam. "Bantal Angin... Z-7," gumamnya. "Kedengarannya... nyaman." Tanpa pikir panjang, ia mencetak formulir itu, menandatanganinya dengan coretan yang lebih mirip seismograf gempa kecil, dan memasukkannya ke dalam map bertuliskan "SANGAT SEGERA & PENTING SEKALI (JANGAN DIBACA SAMBIL MENGANTUK)". Map itu kemudian diserahkannya kepada kurir antar-departemen, seorang pemuda bernama Dodo Lempeng yang juga terkenal suka melamun dan pernah salah mengantar surat cinta ke kantor pajak.
+
+## Kepanikan Mengembang Seperti Balon Murah
+
+Kesalahan Purnomo mungkin akan terkubur dalam tumpukan birokrasi abadi jika bukan karena serangkaian kebetulan yang hanya bisa terjadi di Megalitikum Semu. Dodo Lempeng, sang kurir pelamun, secara tidak sengaja menjatuhkan map FIBESN di lobi Departemen Komunikasi dan Informasi Publik (DisKomInPub), tepat di depan lift yang pintunya terbuka. Map itu tersapu masuk ke dalam lift bersama seorang wartawan magang dari portal berita online "Kabar Terkini Setiap Detik (Kadang Salah)", yang mengira map itu adalah materi konferensi pers yang tertinggal.
+
+Dalam hitungan jam, berita utama di portal tersebut – dan segera menyebar ke grup WhatsApp "Info Tidur Berkualitas (ITB)" yang beranggotakan separuh populasi kota – adalah: **"WASPADA! KRISIS NASIONAL: BANTAL ANGIN TIPE Z-7 LANGKA! PASOKAN MENIPIS DRASTIS!"**
+
+Tidak ada yang tahu apa itu Bantal Angin Tipe Z-7. Tidak ada yang pernah melihatnya. Tidak ada yang merasa membutuhkannya sebelum membaca berita itu. Namun, kata "LANGKA" dan "KRISIS NASIONAL" memiliki daya magis yang mampu mengubah warga kota yang terobsesi tidur menjadi sekumpulan hamster panik yang kehabisan kuaci.
+
+Telepon di DeStaKenTid berdering tanpa henti. Orang-orang menanyakan di mana mereka bisa membeli Bantal Angin Tipe Z-7, apakah pemerintah akan memberikan subsidi bantal angin, dan apakah tidur di atas kasur air bisa menjadi pengganti yang memadai. Pak Basuki Kaku Atmojo, atasan Purnomo yang kemejanya selalu licin seperti baru disetrika dengan amarah, membentuk "Satuan Tugas Investigasi dan Penanggulangan Defisit Suplai Bantal Angin Tipe Z-7" (disingkat Satgas InPenDefSupBanAng Z-7, karena birokrasi menyukai akronim yang menyiksa lidah). Rapat darurat pertama mereka hanya menghasilkan kesepakatan untuk mengadakan rapat lanjutan besok pagi dengan kopi dan donat ekstra.
+
+Purnomo, yang terbangun dari tidur siangnya di meja kerja oleh hiruk-pikuk telepon, membaca berita online dengan mata membelalak. "Bantal... angin?" bisiknya, rasa dingin merayap di punggungnya, lebih efektif dari secangkir kopi hitam pekat. Dia ingat formulir itu. Dia ingat jari-jarinya yang memberontak. Dia ingat rasa kantuk yang memabukkan. Oh tidak.
+
+## Demam Bantal dan Solusi Alternatif Kreatif (Baca: Aneh)
+
+Kepanikan menyebar lebih cepat dari gosip terbaru tentang Walikota. Toko-toko peralatan rumah tangga diserbu. Para manajer toko yang kebingungan hanya bisa menggelengkan kepala ketika ditanya tentang Bantal Angin Tipe Z-7. "Bantal angin? Maksudnya pelampung buat di kolam renang, Bu?" tanya seorang pramuniaga muda kepada seorang ibu yang tampak histeris sambil memeluk erat tiga buah kasur lipat.
+
+Di tengah kekacauan, muncullah Jeng Sri Rejeki, seorang influencer gaya hidup tidur dengan jumlah pengikut setara populasi negara kecil. Dengan senyum secerah lampu neon dan filter kamera yang menghaluskan pori-pori hingga tingkat molekuler, Jeng Sri tampil di kanal media sosialnya.
+
+"Halo Sahabat Tidur Nyenyak!" sapanya riang. "Pasti sudah dengar kan berita heboh soal kelangkaan Bantal Angin Z-7? Jangan panik! Jeng Sri punya solusi! Ingat, kualitas tidur itu datang dari mindset, bukan sekadar alat! Tapi, kalau Sahabat memang butuh dukungan ekstra untuk kepala tercinta, Jeng Sri baru saja meluncurkan produk eksklusif: 'Bantal Udara Harmoni Semesta'! Dibuat dari polimer aero-dinamis daur ulang (baca: kantong plastik pilihan) dan diisi dengan udara pegunungan murni (baca: ditiup oleh asisten pribadi Jeng Sri). Pesan sekarang sebelum kehabisan!"
+
+Tentu saja, "Bantal Udara Harmoni Semesta" ludes terjual dalam hitungan menit, meskipun harganya setara dengan sewa apartemen satu bulan. Warga kota, dalam keputusasaan kolektif mereka, mulai berkreasi. Ada yang mencoba tidur dengan kepala disangga tumpukan majalah bekas. Ada yang mengisi sarung bantal dengan kerupuk udang (yang menghasilkan simfoni kresek-kresek sepanjang malam). Ada pula yang nekat mencoba tidur sambil berdiri, bersandar pada dinding seperti flamingo yang kelelahan.
+
+Sementara itu, Profesor Zulkifli Zzz, seorang ilmuwan eksentrik berjubah laboratorium warna lavender pudar yang merupakan satu-satunya orang di kota (bahkan mungkin di planet ini) yang benar-benar tahu apa itu Bantal Angin Tipe Z-7, mencoba angkat bicara. Bantal itu adalah prototipe gagal dari eksperimennya untuk menciptakan kondisi tidur anti-gravitasi di kamar tidur biasa. Hanya ada satu unit yang pernah dibuat, dan itu pun sekarang teronggok di sudut gudang laboratoriumnya yang berantakan, di antara tumpukan tabung reaksi berdebu dan robot penyeduh teh yang korsleting.
+
+"Itu hanya prototipe! Tidak pernah diproduksi massal! Fungsinya aneh!" teriak Profesor Zulkifli di sebuah konferensi pers dadakan yang diadakan oleh Walikota Sigap Tanggap (yang nama aslinya Bambang Terlambat, dan dia benar-benar terlambat lima belas menit ke konferensi persnya sendiri). Sayangnya, mikrofon Profesor Zulkifli ternyata belum dinyalakan, dan Walikota, yang jelas-jelas kurang tidur karena ikut panik (ironisnya), malah memberikan pernyataan yang semakin membingungkan.
+
+"Saudara-saudara sekalian," kata Walikota dengan suara serak, matanya merah. "Pemerintah kota memahami keresahan Anda terkait isu... eh... bantalan ini. Kami sedang bekerja keras siang dan malam! Kami pastikan... eh... ketersediaan... sesuatu yang empuk... akan segera teratasi! Tetap tenang dan... eh... jangan lupa sikat gigi sebelum tidur!" Pernyataan itu disambut tepuk tangan sopan dari kerumunan yang sama bingungnya.
+
+## Jejak Formulir dan Dengkuran yang Mencurigakan
+
+Purnomo Ngantukiawan dilanda dilema akut antara rasa bersalah yang menggerogoti dan rasa kantuk yang melumpuhkan. Setiap dering telepon di kantor terasa seperti tuduhan langsung. Setiap berita utama tentang "Krisis Bantal Angin" membuatnya ingin merangkak ke bawah meja dan tidur selama seratus tahun. Dia harus melakukan sesuatu, tetapi apa? Mengaku? Itu berarti menghadapi murka Pak Basuki Kaku Atmojo, kehilangan pekerjaan, dan mungkin menjadi musuh publik nomor satu di kota yang sedang tergila-gila bantal.
+
+Dia memutuskan untuk mencoba memperbaiki kesalahannya secara diam-diam. Mungkin jika dia bisa menemukan Bantal Angin Tipe Z-7 yang asli dan menunjukkannya kepada publik, entah bagaimana kepanikan akan mereda. Tapi di mana mencarinya? Formulir yang salah ketik itu... di mana dia meletakkannya setelah dicetak? Dia mencoba mengingat kembali sore yang menentukan itu, tetapi kabut kantuk menyelimuti ingatannya. Ada map... kurir... lobi... ah, tidak jelas. Pikirannya terasa seperti kaset kusut. Apakah dia benar-benar mengetik "Bantal Angin"? Atau mungkin dia hanya bermimpi? Mungkin ini semua hanya mimpi buruk kolektif? (Narasi Purnomo mulai sedikit tidak bisa diandalkan, terdistorsi oleh kelelahan dan rasa bersalahnya).
+
+Dia ingat sesuatu yang samar tentang Profesor Zulkifli Zzz yang pernah memberikan presentasi di DeStaKenTid tentang "Optimalisasi Gelombang Otak Delta Melalui Stimulus Audio-Taktil". Presentasi itu sangat membosankan sehingga Purnomo tertidur di slide ketiga, tetapi dia samar-samar ingat ada gambar sesuatu yang mirip... bantal aneh?
+
+Sementara itu, Satgas InPenDefSupBanAng Z-7 di bawah komando Pak Basuki semakin sibuk. Mereka telah menghasilkan Laporan Pendahuluan Jilid 1 sampai 5, yang isinya sebagian besar adalah daftar anggota satgas, notulensi rapat sebelumnya, dan analisis mendalam tentang perbedaan antara bantal kapuk, bantal busa, dan bantal dakron (tidak ada yang menyebut bantal angin). Pak Basuki curiga ada sabotase industri atau permainan spekulan di balik kelangkaan ini. Dia memerintahkan penyelidikan mendalam terhadap semua produsen bantal di dalam dan luar negeri.
+
+Suatu malam, ketika Purnomo tidak bisa tidur (ironi yang kejam), dia duduk di mejanya, menatap tumpukan formulir kosong. Tiba-tiba, dia teringat detail kecil: dia sering mendengkur saat tidur siang di kantor. Rekan-rekannya sering menggodanya, mengatakan dengkurannya punya pola ritmis yang aneh, hampir seperti... musik ambient yang gagal? Dia juga ingat pernah membuang sesuatu ke tempat sampah di dekat mejanya sore itu, sesuatu yang terasa seperti kertas formulir yang salah cetak. Dengan jantung berdebar, dia mulai mengobrak-abrik tempat sampah kantor, berharap menemukan bukti kesalahannya.
+
+## Simfoni Dengkuran dan Tidur Massal yang Tak Terduga
+
+Pencarian Purnomo di tempat sampah tidak membuahkan hasil (formulir itu sudah lama berakhir di pabrik daur ulang, mungkin sekarang menjadi bagian dari kotak sereal merek baru). Putus asa, dia memutuskan untuk mengambil risiko. Dengan langkah gontai karena kurang tidur, dia menyelinap keluar dari kantor di tengah malam dan menuju kompleks laboratorium Profesor Zulkifli Zzz di pinggir kota.
+
+Gudang laboratorium itu gelap, berdebu, dan berbau ozon samar serta teh basi. Purnomo menyalakan senter ponselnya, cahayanya menari-nari di atas tumpukan peralatan aneh dan kabel-kabel menjuntai. Dia hampir menyerah ketika matanya menangkap bentuk yang familier di sudut ruangan: sebuah benda pipih berwarna perak kusam dengan beberapa selang dan tombol, teronggok di atas tumpukan jurnal ilmiah usang. Itu dia. Bantal Angin Tipe Z-7.
+
+Benda itu tampak lebih menyedihkan dari yang dia bayangkan. Sama sekali tidak terlihat seperti sesuatu yang layak dipaniki oleh seluruh kota. Didorong oleh rasa ingin tahu dan kelelahan yang akut, Purnomo menyentuh salah satu tombol bertuliskan "AKTIVASI GELOMBANG TENANG".
+
+Tidak ada angin yang keluar. Sebaliknya, dari sebuah speaker kecil yang terpasang di bantal itu, terdengar suara dengkuran monoton berfrekuensi rendah. Anehnya, suara itu terasa sangat familiar. Sangat... menenangkan. Itu mirip sekali dengan pola dengkuran yang sering dia buat saat tidur siang di kantor. Profesor Zulkifli pasti merekamnya saat presentasi dulu untuk bahan eksperimen!
+
+Sebelum Purnomo sempat memproses kebetulan yang absurd ini, sesuatu yang lain terjadi. Suara dengkuran itu tiba-tiba menjadi jauh lebih keras, menggema di seluruh gudang. Ternyata, dalam kekacauan instalasi sistem peringatan dini kota beberapa tahun lalu (dilakukan oleh kontraktor yang menawarkan diskon besar karena karyawannya kebanyakan bekerja sambil setengah tidur), kabel speaker Bantal Angin Z-7 ini secara tidak sengaja terhubung ke jaringan pengeras suara darurat kota.
+
+Di seluruh Megalitikum Semu, dari pusat kota yang ramai hingga pinggiran yang sepi, suara dengkuran monoton yang menenangkan itu mulai mengalun.
+
+Orang-orang yang sedang berdemonstrasi di depan balai kota menuntut "Hak Atas Bantal Angin!", tiba-tiba menguap lebar. Para penimbun yang sedang menghitung persediaan pelampung renang dan kantong plastik mereka merasakan kelopak mata mereka memberat. Jeng Sri Rejeki, yang sedang melakukan siaran langsung tutorial "Meditasi Tanpa Bantal", tertidur dengan kepala terkulai di atas keyboard laptopnya. Pak Walikota Sigap Tanggap tertidur di tengah rapat darurat tentang strategi komunikasi krisis bantal. Pak Basuki Kaku Atmojo dan seluruh anggota Satgas InPenDefSupBanAng Z-7 tertidur pulas di atas tumpukan Laporan Jilid 6 mereka.
+
+Dalam beberapa menit, seluruh Kota Megalitikum Semu tertidur lelap. Kepanikan sirna, digantikan oleh dengkuran kolektif yang damai. Di gudang laboratorium, Purnomo Ngantukiawan, sang penyebab kekacauan tanpa sengaja, juga takluk pada simfoni dengkurannya sendiri. Dia ambruk di sebelah prototipe Bantal Angin Z-7, tertidur lebih nyenyak dari yang pernah dia alami seumur hidupnya.
+
+## Pagi Setelah Badai (Yang Tidak Diingat Siapapun)
+
+Ketika matahari pagi menyinari Megalitikum Semu beberapa jam kemudian, warga kota terbangun dengan perasaan segar yang aneh dan sedikit kebingungan. Mereka mendapati diri mereka tertidur di tempat-tempat yang tidak biasa: di trotoar, di antrean toko, di ruang rapat, di depan layar komputer. Ada rasa kantuk yang samar-samar tersisa, tetapi ingatan tentang kepanikan Bantal Angin Tipe Z-7 terasa seperti mimpi yang kabur.
+
+Mengapa mereka begitu khawatir tentang bantal kemarin? Rasanya tidak penting lagi. Kepala mereka terasa ringan, pikiran mereka jernih (atau setidaknya, lebih jernih dari biasanya). Hoaks itu menguap begitu saja, terlupakan dalam tidur massal yang dipicu oleh suara dengkuran Purnomo yang tidak disengaja.
+
+Purnomo sendiri terbangun di gudang Profesor Zulkifli, merasa lebih segar tetapi juga sangat bingung. Dia mematikan Bantal Angin itu dan menyelinap kembali ke kantornya, berharap tidak ada yang menyadari kepergiannya. Tidak ada yang bertanya. Semua orang terlalu sibuk mencoba mengingat apa yang terjadi kemarin dan mengapa ada begitu banyak kantong plastik kosong berserakan di jalanan.
+
+Namun, ada satu konsekuensi kecil dari semua ini. Fokus pada krisis bantal angin yang fiktif telah mengalihkan perhatian semua orang dari kelangkaan yang sebenarnya: baterai jam weker digital tipe Z-7. Akibatnya, pada pagi hari setelah tidur massal, hampir tidak ada jam weker yang berbunyi di seluruh Megalitikum Semu.
+
+Seluruh kota terlambat bangun. Rapat dibatalkan, kereta api berjalan kosong, kantor-kantor baru buka menjelang siang. Tapi anehnya, tidak ada kepanikan. Hanya ada rasa kebingungan ringan dan penerimaan pasrah terhadap ketidaktepatan waktu kolektif. Mungkin, pikir seorang filsuf lokal sambil menyeruput kopinya yang sudah dingin, kota ini memang lebih baik sedikit mengantuk daripada terlalu terjaga oleh kepanikan yang tidak perlu. Dan Purnomo Ngantukiawan? Dia berhasil tidur siang di mejanya tanpa gangguan sama sekali hari itu. Akhirnya.
+
+---
+
+**Illustration:** "A vast, slightly absurd cityscape (Megalitikum Semu) where thousands of people are simultaneously falling asleep in comical positions: a mayor mid-speech at a podium slumps over, influencers doze off mid-livestream, office workers nap on piles of bureaucratic reports, protesters holding 'We Demand Air Pillows!' signs are curled up on the pavement. In the foreground, amidst the sleeping chaos, a lone, insignificant-looking silver air pillow prototype (Bantal Angin Z-7) sits on a messy lab bench, emitting a faint, hypnotic snoring sound wave visualized as soft blue ripples spreading across the city. The overall mood is surreal, funny, and peaceful despite the mass slumber. Style: Whimsical, slightly exaggerated cartoonish realism, akin to humorous editorial illustrations."

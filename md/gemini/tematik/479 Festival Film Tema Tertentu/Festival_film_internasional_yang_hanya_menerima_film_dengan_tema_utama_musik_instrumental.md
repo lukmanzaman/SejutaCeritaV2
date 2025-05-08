@@ -1,0 +1,90 @@
+# Simfoni Teko Teh di Blunderberg
+
+Agnes Puspita menatap brosur lusuh di tangannya seolah itu adalah artefak dari peradaban yang lebih membingungkan daripada peradaban yang saat ini ia tinggali, yang mana sudah cukup membingungkan. Tugasnya sederhana, setidaknya di atas kertas: liput Festival Film Internasional Harmonik Abstrak (FFIHA) ke-37. Kenapa dia? Karena editornya, Pak Hardiman, tiba-tiba terserang alergi akut terhadap kata "avant-garde" setelah menonton film dokumenter tentang pematung yang hanya bekerja dengan selai kacang kadaluwarsa. Jadilah Agnes, jurnalis budaya junior yang portofolionya sejauh ini terdiri dari ulasan pembukaan kafe kucing dan wawancara dengan pria yang mengklaim bisa berbicara dengan pot bonsainya, dikirim ke Blunderberg.
+
+Blunderberg bukanlah tempat yang Anda temukan di peta wisata. Kota itu terkenal karena dua hal: pabrik trombon terbesar di belahan bumi selatan yang bangkrut pada tahun 1987 setelah insiden "Ledakan Kuningan Besar", dan FFIHA. Festival ini diadakan di Gedung Konser Tua 'Resonansi Abadi', sebuah bangunan megah bergaya Art Deco yang catnya mengelupas seperti kulit terbakar matahari dan akustiknya, menurut legenda urban, mampu membuat bisikan di lobi terdengar seperti teriakan perang di balkon paling atas.
+
+"Selamat datang di FFIHA!" sambut seorang pria dengan kumis yang menentang gravitasi dan hukum fisika. Kumis itu melintang sempurna, ujung-ujungnya sedikit melengkung ke atas, seolah sedang tersenyum secara independen dari wajah pemiliknya. Nametag di kerah jas beludru ungunya bertuliskan: **Barnabas Pringle, Direktur Artistik & Kurator Sonik Utama**. "Siap untuk mengalami sinergi sinematik dan simfoni sonik yang melampaui batas persepsi audio-visual konvensional?"
+
+Agnes hanya bisa mengangguk, merasa kosakata profesionalnya tiba-tiba menyusut menjadi seukuran kacang polong. "Saya Agnes Puspita, dari Harian Cakrawala," ujarnya, mencoba terdengar lebih kompeten daripada perasaannya saat itu.
+
+"Ah, pers!" seru Pringle, matanya berbinar seperti dua not C kres yang antusias. "Anda datang di saat yang tepat! Tahun ini, kita memiliki seleksi film yang benar-benar akan meredefinisi... yah, segalanya! Terutama definisi dari 'film' dan 'musik instrumental'."
+
+"Jadi," Agnes memberanikan diri bertanya, "bagaimana tepatnya sebuah film memiliki tema musik instrumental? Maksud saya, bukankah musik biasanya menjadi soundtrack, pendukung cerita atau visual?"
+
+Pringle tertawa, suara yang mengingatkan Agnes pada klarinet yang sedang masuk angin. "Nona Puspita, itu pemikiran abad ke-20! Di FFIHA, musik bukanlah latar belakang, ia adalah protagonis! Visual adalah orkestrasinya! Cerita? Cerita adalah jeda antar gerakan! Kami mencari film di mana nada, ritme, harmoni, dan timbre menjadi narasi utama. Film di mana Anda bisa menonton adagio, merasakan crescendo!"
+
+Agnes memutuskan lebih baik tidak bertanya lebih lanjut. Mungkin kopinya belum bekerja. Atau mungkin kopi di Blunderberg memang sengaja dibuat untuk menumpulkan pertanyaan-pertanyaan logis. Ia melihat sekeliling lobi 'Resonansi Abadi'. Dindingnya dipenuhi poster-poster film nominasi dengan judul-judul seperti: Fugue untuk Kulkas yang Berdengung, Nocturne dalam E Flat Minor untuk Kaktus yang Kesepian, dan Konserto Grosir untuk Tiga Mesin Fotokopi dan Orkestra Gesek. Penontonnya adalah campuran aneh antara akademisi berjanggut abu-abu yang tampak siap membedah partitur dengan pisau bedah intelektual, seniman eksentrik berpakaian serba hitam dengan kacamata tebal, dan beberapa orang yang jelas tampak seperti baru saja salah belok saat mencari toilet umum.
+
+Di sudut dekat tangga marmer yang retak, Agnes melihat seorang wanita tua dengan gaun berkelap-kelip dan alat bantu dengar raksasa berwarna magenta. Itu pasti Madam Zsa Zsa Harmonia, pensiunan pemain trompet legendaris dan salah satu juri FFIHA. Di sebelahnya, seorang pria kurus dengan tatapan mata intens dan syal sutra melilit lehernya sedang berbicara dengan penuh semangat, tangannya bergerak-gerak seperti dirigen yang kehilangan tongkatnya. Itu Sergei Glissando, sutradara asal Slavorakia Bawah yang filmnya, Simfoni Keheningan No. 4 dalam C Minor untuk Sekop dan Kesunyian, digadang-gadang sebagai calon kuat pemenang Harmonik Emas.
+
+Agnes menghela napas. Ini akan menjadi minggu yang panjang. Ia mengeluarkan buku catatannya, siap mencatat absurditas demi absurditas. Namun, saat ia duduk di salah satu sofa beludru yang sudah usang, ia merasakan sesuatu di bawah bantal. Sebuah brosur tua, warnanya sudah pudar kekuningan, untuk FFIHA edisi pertama, bertahun-tahun lalu. Isinya sebagian besar tidak terbaca, tapi ada diagram aneh di halaman belakang, seperti peta sirkuit atau denah bangunan yang digambar oleh seseorang yang sangat menyukai garis melengkung dan simbol-simbol aneh yang tampak seperti not musik yang cacat. Agnes mengangkat bahu, menganggapnya sampah peninggalan tamu sebelumnya, dan memasukkannya ke dalam tas. Mungkin bisa jadi bahan tulisan tentang sejarah aneh festival ini.
+
+## Pemutaran Perdana yang Membingungkan dan Dengungan Misterius
+
+Hari pertama pemutaran adalah sebuah pengalaman. Agnes memilih untuk menonton Nocturne dalam E Flat Minor untuk Kaktus yang Kesepian. Film itu persis seperti judulnya: 90 menit rekaman close-up berbagai jenis kaktus di gurun pada malam hari, diiringi oleh alunan piano solo yang melankolis dan sesekali diselingi oleh suara angin yang direkam secara digital. Beberapa penonton tampak terhipnotis, mengangguk-angguk pelan seolah memahami dialog mendalam antara duri kaktus dan tuts piano. Agnes, di sisi lain, berjuang keras untuk tetap terjaga dan mulai bertanya-tanya apakah kaktus di apartemennya juga memiliki kehidupan emosional yang kompleks saat ia tidur.
+
+Setelah itu, ia memberanikan diri menonton Konserto Grosir untuk Tiga Mesin Fotokopi dan Orkestra Gesek. Visualnya adalah rekaman tiga mesin fotokopi tua yang bekerja tanpa henti di sebuah kantor kosong, diselingi dengan bidikan close-up pada komponen internal mereka yang bergerak. Musiknya? Persis seperti suara mesin fotokopi yang diperkuat seratus kali, dilapisi dengan gesekan biola yang disonan dan dentuman cello yang menggelegar. Agnes keluar dari bioskop dengan sakit kepala ringan dan keyakinan baru bahwa beberapa suara memang lebih baik dibiarkan sebagai suara latar.
+
+Di sela-sela pemutaran, Agnes mencoba mewawancarai beberapa penonton.  
+"Luar biasa!" seru seorang pria berjanggut lebat setelah menonton Konserto Grosir. "Penggambaran yang berani tentang alienasi birokrasi melalui kontrapung mekanis dan disonansi urban!"  
+Agnes hanya menulis: "Pria berjanggut suka suara mesin fotokopi."
+
+Ia juga sempat berbincang dengan Sergei Glissando di kafe festival, yang menyajikan minuman bernama "Espresso Staccato" dan "Latte Legato".  
+"Film saya," kata Glissando dengan aksen Slavorakia Bawah yang kental, sambil mengaduk minumannya dengan gerakan dramatis, "bukanlah tentang keheningan itu sendiri, tetapi tentang tekstur keheningan. Sekop itu metafora untuk penggalian makna dalam ketiadaan suara. Ini adalah komentar tentang kekosongan komunikasi di era digital, diekspresikan melalui... yah, sekop."  
+"Dan kesunyian?" tanya Agnes.  
+"Ah, kesunyian!" mata Glissando bersinar. "Kesunyian adalah kanvas di mana saya melukis dengan ketiadaan! Ini sangat... keras."
+
+Agnes mulai memperhatikan sesuatu yang lain selain film-film aneh dan penonton eksentrik: dengungan frekuensi rendah yang samar namun persisten di beberapa bagian Gedung Konser 'Resonansi Abadi'. Awalnya ia mengira itu hanya sistem ventilasi tua atau mungkin efek samping dari terlalu banyak menonton film tentang mesin fotokopi. Tapi dengungan itu tampaknya lebih kuat di dekat dinding tertentu, terutama di koridor menuju ruang proyektor dan di sekitar panggung utama. Ketika ia menanyakannya pada seorang petugas berseragam FFIHA, pria itu hanya tersenyum gugup dan berkata, "Oh, itu hanya... akustik gedung. Sangat... resonan."
+
+Malam itu, di kamar hotelnya yang pengap dan berbau samar kapur barus, Agnes mengeluarkan brosur FFIHA tua yang ia temukan. Iseng, ia membandingkan diagram aneh di belakangnya dengan denah darurat kebakaran Gedung Konser yang tertempel di pintu kamarnya. Ada beberapa kemiripan yang ganjil. Garis-garis melengkung di diagram itu tampak mengikuti kontur dinding tertentu di gedung, terutama area di mana ia mendengar dengungan paling keras. Simbol-simbol aneh itu? Entahlah. Mungkin hanya coretan iseng. Tapi perasaan tidak nyaman mulai merayapinya. Apakah ini hanya kebetulan? Atau imajinasinya mulai liar setelah terlalu banyak terpapar seni abstrak? Ia mulai curiga pada kewarasannya sendiri. Mungkin Pak Hardiman benar tentang efek buruk kata "avant-garde".
+
+## Skandal Kecil dan Obsesi yang Berkembang
+
+Hari-hari berikutnya berjalan dengan pola yang sama: film aneh, dialog membingungkan, kopi encer, dan dengungan misterius yang sepertinya hanya Agnes yang terlalu memperhatikannya. Ada sedikit skandal ketika seorang sutradara asal Belgia, Jean-Pierre Baguette, mengajukan protes resmi karena filmnya, Rhapsody untuk Roti Panggang yang Jatuh, ditolak dengan alasan "terlalu naratif".  
+"Mereka bilang adegan klimaks di mana roti panggang mendarat di sisi bermentega terlalu... bercerita!" keluh Baguette kepada Agnes di lobi, nyaris menangis. "Padahal itu adalah eksplorasi sonik dari kekecewaan gravitasi!"
+
+Sementara itu, Madam Zsa Zsa Harmonia terlihat beberapa kali tertidur pulas selama pemutaran, alat bantu dengar magentanya berdengung lembut seperti lebah logam yang kelelahan. Namun, Barnabas Pringle dengan sigap membela jurinya. "Madam Harmonia tidak tidur!" tegas Pringle saat konferensi pers dadakan. "Beliau sedang melakukan 'Meditasi Pendengaran Dalam'! Beliau menyerap esensi sonik film melalui alam bawah sadarnya! Itu tingkat apresiasi yang lebih tinggi!"
+
+Agnes semakin terobsesi dengan dengungan dan brosur tua itu. Ia mulai menghabiskan lebih banyak waktu berkeliaran di koridor-koridor sepi Gedung Konser daripada di ruang pemutaran. Ia mencoba merekam dengungan itu dengan ponselnya, tetapi hasilnya hanya statis yang membosankan. Ia mewawancarai seorang teknisi suara tua yang sedang memperbaiki kabel di belakang panggung.  
+"Dengungan? Oh, ya, selalu ada," kata teknisi itu, matanya melirik gugup ke langit-langit. "Bagian dari pesona gedung tua ini, kata Pak Pringle. Seperti hantu akustiknya."  
+"Tapi apakah itu normal?" desak Agnes.  
+Teknisi itu mengangkat bahu. "Apa yang normal di FFIHA, Nona? Tahun lalu, film pemenangnya adalah rekaman 4 jam suara tetesan air dari keran bocor. Katanya sih, alegori tentang ketidakkekalan." Ia kemudian buru-buru pergi, bergumam tentang sekering yang harus diganti.
+
+Agnes kembali meneliti brosur tua itu. Simbol-simbol aneh itu... mungkinkah itu frekuensi? Atau instruksi? Ia mulai mencocokkan simbol dengan lokasi dengungan terkuat. Ada pola di sana, ia yakin. Tapi pola untuk apa?
+
+Narasinya sendiri mulai terasa tidak stabil, bahkan untuk dirinya sendiri. Apakah ia benar-benar menemukan konspirasi akustik, atau ia hanya seorang jurnalis bosan yang mencari cerita sensasional di festival paling aneh di dunia? Mungkin dengungan itu hanyalah tinnitus yang disebabkan oleh stres dan kopi. Mungkin brosur itu benar-benar hanya sampah. Mungkin Barnabas Pringle hanyalah seorang eksentrik dengan selera kumis yang dipertanyakan.
+
+Ia memutuskan untuk fokus pada tugas utamanya: malam penganugerahan Harmonik Emas. Itu pasti akan memberikan cukup materi untuk artikelnya, konspirasi atau tidak.
+
+## Malam Penganugerahan dan Resonansi Teko Teh
+
+Malam penganugerahan FFIHA ke-37 sama megahnya sekaligus sama canggungnya dengan festival itu sendiri. Panggung 'Resonansi Abadi' dihiasi dengan tirai beludru ungu dan instalasi seni yang tampak seperti tumpukan alat musik rusak yang dilem. Para tamu undangan mengenakan pakaian terbaik mereka, yang berkisar dari tuksedo klasik hingga jubah tenun tangan yang dihiasi garpu tala. Udara terasa berat dengan antisipasi, atau mungkin hanya kelembaban Blunderberg di malam hari.
+
+Barnabas Pringle naik ke panggung, kumisnya tampak lebih melintang dari biasanya. Ia memulai pidato pembukaan yang berkelok-kelok seperti solo bassoon improvisasi. Ia berbicara tentang "paradigma pasca-narasi", "estetika getaran murni", dan "dialog transendental antara objek dan pendengar". Agnes mencatat dengan rajin, meskipun ia curiga sebagian besar istilah itu baru saja diciptakan Pringle saat itu juga.
+
+Satu per satu, penghargaan kecil diumumkan: Sinematografi Sonik Terbaik jatuh pada film tentang pola debu di bawah sinar matahari yang diiringi glockenspiel; Penyuntingan Ritmis Terbaik untuk film time-lapse bunga mekar dengan musik gamelan minimalis. Sergei Glissando tampak tegang di kursinya, syalnya melilit lebih erat. Madam Zsa Zsa Harmonia tampak terjaga, sesekali mengangguk setuju pada pengumuman, meskipun tidak jelas apakah anggukannya sinkron dengan acara atau hanya gerakan acak.
+
+Lalu tibalah saatnya pengumuman utama: Penghargaan Harmonik Emas untuk Film Instrumental Terbaik. Pringle mengambil amplop emas dari sebuah bantal beludru yang dibawakan oleh seorang asisten yang tampak sama bingungnya dengan semua orang. Keheningan (yang ironisnya, sangat bertekstur) menyelimuti ruangan.
+
+"Dan Harmonik Emas FFIHA ke-37 jatuh kepada..." Pringle membuka amplop dengan dramatis. Ia berhenti sejenak, membiarkan ketegangan menggantung di udara seperti nada fermata yang panjang. "...Resonansi Teko dalam D Mayor untuk Ketidaknyamanan Rumah Tangga!"
+
+Ada keheningan sesaat, diikuti oleh tepuk tangan yang sopan namun terdengar bingung. Di layar raksasa di belakang panggung, muncul gambar dari film pemenang: sebuah teko teh keramik berwarna krem, berdiri diam di atas meja dapur kayu, direkam dari satu sudut pandang statis. Tidak ada gerakan. Tidak ada perubahan cahaya. Hanya teko teh. Musik latarnya, yang kini dimainkan lembut melalui speaker gedung, adalah dengungan frekuensi rendah yang monoton – dengungan yang sama persis dengan yang didengar Agnes di koridor-koridor.
+
+Sutradara film tersebut, seorang wanita muda pemalu bernama Katerina Klopotek dari negara yang sama membingungkannya, naik ke panggung untuk menerima trofi Harmonik Emas, yang berbentuk seperti garpu tala raksasa berwarna emas. Ia hanya bergumam, "Terima kasih... teko saya akan sangat senang," sebelum bergegas turun panggung.
+
+Saat itulah Agnes menyadarinya. Dengungan itu semakin keras. Bukan hanya di koridor, tapi di seluruh gedung. Lantai sedikit bergetar. Gelas-gelas di bar berdentang pelan. Brosur tua itu melintas di benaknya – diagram itu bukan denah biasa, itu adalah diagram akustik raksasa! Gedung Konser 'Resonansi Abadi' itu sendiri adalah instrumennya! Simbol-simbol itu adalah notasi untuk frekuensi tertentu. Dan FFIHA? Festival ini, film-film ini, terutama film teko teh yang menang... mereka adalah bagian dari sebuah komposisi besar untuk 'memainkan' gedung ini!
+
+Barnabas Pringle berdiri di tengah panggung, lengannya terentang, matanya terpejam, senyum aneh tersungging di wajahnya (kumisnya tampak ikut tersenyum). Ia tampak seperti dirigen yang akhirnya mendengar simfoni mahakaryanya dimainkan dengan sempurna.
+
+Tapi untuk apa? Agnes bertanya-tanya, jantungnya berdebar kencang bercampur dengan getaran gedung. Apakah ini eksperimen sonik gila? Upaya untuk menghubungi sesuatu... atau seseorang? Apakah ini ada hubungannya dengan pabrik trombon yang bangkrut? Mungkinkah Pringle mencoba membangkitkan kembali industri kuningan Blunderberg dengan menciptakan permintaan global akan peredam getaran frekuensi rendah? Atau mungkin, seperti yang pernah ia pikirkan dengan setengah bercanda, ini untuk menarik perhatian alien penggemar musik D Mayor yang kebetulan menyukai visual teko teh?
+
+Ia melihat sekeliling. Sebagian besar penonton tampak tidak menyadari apa pun selain kebingungan umum atas pemenang penghargaan. Sergei Glissando tampak pucat pasi, mungkin karena film sekopnya kalah oleh teko. Madam Zsa Zsa tersenyum lebar, alat bantu dengarnya mungkin menangkap frekuensi yang tidak bisa didengar orang lain.
+
+Agnes buru-buru mengemasi barang-barangnya. Ia harus keluar dari sana. Ia harus menulis artikel ini. Tapi bagaimana ia bisa menjelaskannya? Siapa yang akan percaya bahwa sebuah festival film internasional hanyalah kedok untuk mengubah gedung konser tua menjadi instrumen raksasa menggunakan film tentang teko teh? Mereka akan mengira ia sudah gila, terpengaruh oleh kopi Blunderberg dan terlalu banyak seni abstrak.
+
+Saat ia berlari keluar dari 'Resonansi Abadi', ia masih bisa merasakan getaran samar di bawah kakinya dan mendengar dengungan frekuensi rendah yang kini terasa seperti menempel di gendang telinganya. Blunderberg tampak sama suramnya seperti saat ia datang, tetapi kini terasa ada nada dasar yang aneh, sebuah resonansi yang menunggu sesuatu. Agnes naik taksi pertama yang ia temukan menuju stasiun kereta, meninggalkan FFIHA, Barnabas Pringle, teko teh pemenang penghargaan, dan pertanyaan besar yang mungkin tidak akan pernah terjawab. Atau mungkin, ia hanya terlalu banyak berpikir. Mungkin itu benar-benar hanya festival film yang sangat, sangat aneh. Dengungan di telinganya perlahan memudar saat kereta menjauh, tetapi ia tidak yakin apakah itu benar-benar hilang, atau ia hanya mulai terbiasa.
+
+---
+
+**Illustration:** "An absurdly pretentious film festival awards night inside a slightly dilapidated Art Deco concert hall. On a large screen behind the stage, a static shot of a mundane cream-colored teapot is displayed. On stage, a man with an exaggerated horizontal mustache reaching almost ear-to-ear (Barnabas Pringle) maniacally holds up a giant golden tuning fork trophy, eyes closed in ecstasy. The audience, a mix of overly serious intellectuals in bizarre outfits and utterly confused people in formal wear, look on with mixed reactions under the dim, purplish light. Subtle vibration lines emanate from the floor and walls. Style: quirky, detailed cartoon with a touch of surrealism."

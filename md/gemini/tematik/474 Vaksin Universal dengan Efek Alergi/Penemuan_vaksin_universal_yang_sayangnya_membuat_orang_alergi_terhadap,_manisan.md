@@ -1,0 +1,97 @@
+# Ketika Dodol Menjadi Barang Terlarang
+
+## Euforia Pra-Kepahitan
+
+Dunia sedang berpesta. Bukan pesta biasa dengan balon dan konfeti murahan, tapi sebuah perayaan global yang gegap gempita, jenis perayaan yang membuat sejarah mencatatnya dengan tinta emas—atau setidaknya, tinta yang sangat berkilauan. Penyebabnya adalah Vaksin Universal “Panacea Ultima”, sebuah mahakarya bioteknologi yang ditemukan oleh Profesor Agam Saputra, seorang pria yang koleksi dasi kupu-kupunya lebih banyak daripada jumlah publikasi ilmiahnya yang sudah sangat banyak itu.
+
+Panacea Ultima bukanlah vaksin kaleng-kaleng. Ia tidak hanya menangkal flu musiman atau cacar air yang membosankan. Tidak. Vaksin ini, dalam satu suntikan—yang menurut brosurnya terasa “seperti digigit semut ramah”—mampu memberantas hampir semua penyakit yang dikenal umat manusia. Mulai dari pilek, encok, rematik, asam urat, migrain sebelah kiri, hingga kondisi misterius yang dikenal sebagai “Sindrom Malas Cuci Piring”. Bahkan, beberapa laporan anekdotal menyebutkan vaksin ini menyembuhkan rasa bosan kronis dan kecenderungan untuk membeli barang-barang tidak perlu saat ada diskon besar-besaran. Dunia menghela napas lega kolektif, membayangkan masa depan bebas ingus, koyo, dan tagihan kartu kredit yang membengkak akibat belanja impulsif.
+
+Profesor Agam Saputra sendiri, sang pahlawan tanpa tanda jasa (meski ia selalu memastikan dasi kupu-kupunya terlihat jelas di setiap foto), adalah sosok yang menarik. Beliau sering terlihat berbicara pada mikroskop kesayangannya, yang ia beri nama “Mikrobert”, dan memiliki teori bahwa pola pertumbuhan jamur roti bisa memprediksi hasil pertandingan sepak bola (teorinya belum terbukti secara meyakinkan, tapi ia tetap optimis). Penemuan Panacea Ultima, menurutnya, terjadi berkat inspirasi yang datang saat ia mencoba membuat acar dari lumut langka yang tumbuh di Kawah Ijen, sebuah proyek sampingan yang dianggap rekan-rekannya sebagai bentuk kegilaan ringan. "Ada sesuatu pada lumut itu," gumamnya suatu kali pada Mikrobert, "sesuatu yang... stabil. Dan agak licin." Tak ada yang menganggap serius gumaman itu saat itu.
+
+Perayaan berlangsung berbulan-bulan. Patung Profesor Agam (sedang memegang jarum suntik raksasa dan memakai dasi kupu-kupu berkilau) didirikan di alun-alun kota-kota besar. Lagu kebangsaan baru diciptakan dengan lirik tentang antibodi dan kesehatan prima. Industri farmasi pesaing bangkrut massal, para CEO-nya terlihat mengais rezeki dengan menjual jamu gendong—ironisnya, jamu yang kini tak lagi laku karena semua orang sudah sehat berkat Panacea Ultima. Semuanya tampak sempurna. Terlalu sempurna, mungkin.
+
+## Gatal-Gatal Misterius di Pesta Teh Kenegaraan
+
+Insiden pertama terjadi di sebuah acara minum teh kenegaraan yang sangat penting, dihadiri oleh para diplomat dari berbagai penjuru dunia yang terkenal dengan perut sensitif dan opini kuat tentang kualitas teh celup. Duta Besar Republik Pisang Goreng (sebuah negara kecil yang ekonominya bergantung pada ekspor pisang goreng beku), Tuan Ponggawa Kripiksingkong, tiba-tiba menggaruk-garuk lehernya dengan panik setelah mencicipi sepotong kecil kue lapis legit nan anggun. Garukannya semakin hebat, wajahnya memerah padam, dan beberapa detik kemudian ia ambruk di atas meja penuh porselen antik, menyebabkan efek domino yang meruntuhkan piramida croissant mini di sebelahnya.
+
+Diagnosa awal adalah alergi kacang tersembunyi, atau mungkin reaksi terhadap dasi Tuan Ponggawa yang terbuat dari serat nanas sintetis yang terkenal gatal. Namun, beberapa hari kemudian, laporan serupa mulai bermunculan. Seorang nenek di Ciamis mengalami biduran hebat setelah menyantap semangkuk bubur sumsum favoritnya. Seorang binaragawan kekar di Jakarta tiba-tiba sesak napas setelah menelan sebutir permen mint. Seorang akuntan di Surabaya bersumpah melihat kulitnya berubah menjadi pola kotak-kotak seperti buku kas setelah ia nekat menjilat sisa selai stroberi di jarinya.
+
+Awalnya, kasus-kasus ini dianggap terpisah, kebetulan yang aneh, atau mungkin efek samping dari udara yang semakin tercemar oleh optimisme berlebihan. Namun, seorang jurnalis investigasi junior dari tabloid "Kabar Burung Sore"—yang biasanya meliput penampakan UFO berbentuk lontong atau kucing yang bisa meramal cuaca—melihat sebuah pola. Semua korban mengalami reaksi setelah mengonsumsi sesuatu yang... manis. Sangat, sangat manis.
+
+Artikelnya yang berjudul "MANISAN MEMATIKAN? Vaksin Mujarab Picu Alergi Gula?" awalnya dicemooh. Tapi ketika jumlah kasus meledak secara eksponensial, dari puluhan menjadi ribuan, lalu jutaan, cemoohan berubah menjadi kepanikan. Istilah "Sakarinosis Akuta"—yang diciptakan oleh jurnalis tadi karena terdengar ilmiah dan menyeramkan—menjadi viral. Orang-orang mulai curiga pada donat mereka, menatap curiga pada sebatang cokelat, dan memandang toples kue kering di meja tamu seolah itu adalah bom waktu. Dunia yang baru saja merayakan kebebasan dari penyakit kini dihadapkan pada ancaman baru yang jauh lebih mengerikan: hidup tanpa gula.
+
+## Bapak Purnomo dan Formulir Rangkap Tujuh
+
+Di tengah kekacauan ini, muncullah sosok Bapak Purnomo Hadiwijoyo, Kepala Biro Regulasi Makanan Manis dan Derivatifnya (BRMMD). Sebelum krisis Sakarinosis Akuta, BRMMD adalah lembaga pemerintah yang tenang dan sedikit membosankan, tugas utamanya memastikan label komposisi pada permen lolipop ditulis dengan ukuran font yang benar dan tanggal kedaluwarsa pada dodol Garut tidak dicetak terbalik. Bapak Purnomo, seorang pria paruh baya dengan kumis melintang yang selalu disisir rapi dan kecintaan mendalam pada formulir, adalah perwujudan birokrasi yang sempurna.
+
+Kini, kantor BRMMD yang biasanya sepi mendadak menjadi pusat perhatian nasional. Telepon berdering tanpa henti. Wartawan berkemah di depan lobi. Staf Bapak Purnomo, yang terbiasa menangani keluhan tentang permen karet yang terlalu lengket, kini harus menghadapi massa yang histeris karena tidak bisa lagi menikmati es cendol di siang hari yang terik.
+
+Bapak Purnomo menghadapi krisis ini dengan cara yang paling ia kuasai: membentuk panitia, mengadakan rapat, dan menciptakan formulir baru. "Kita butuh prosedur operasi standar untuk menangani Sakarinosis Akuta," katanya dalam rapat darurat pertama, sambil membagikan "Formulir Laporan Insiden Alergi Manisan - Versi 1.0 (Draft A)", yang terdiri dari 17 halaman dan membutuhkan tiga saksi bermaterai.
+
+"Tapi, Pak," sela seorang staf muda yang naif, "bukankah kita harus mencari tahu penyebabnya dulu? Atau mungkin... melarang sementara semua jenis manisan?"
+
+Bapak Purnomo menatapnya dengan pandangan tidak setuju. "Pelarangan tanpa dasar hukum yang kuat dan formulir persetujuan antar-departemen yang lengkap? Itu tindakan gegabah, Saudara! Kita harus tertib administrasi. Bagaimana jika ada yang alergi terhadap formulir pelarangan itu sendiri? Kita butuh studi kelayakan dulu."
+
+Maka, dibentuklah Satuan Tugas (Satgas) Anti-Manisan BRMMD, yang tugas pertamanya adalah mendesain seragam (warna cokelat kusam dengan emblem sendok dan garpu disilang) dan merumuskan "Pedoman Identifikasi Manisan Ilegal Berdasarkan Tingkat Kilauan dan Aroma Menggoda". Rapat-rapat maraton diadakan untuk membahas definisi "manisan"—apakah madu termasuk? Bagaimana dengan buah-buahan yang sangat manis? Perdebatan sengit terjadi tentang status hukum saus tomat botolan yang mengandung gula. Bapak Purnomo bersikeras semuanya harus didokumentasikan dalam notulen rapat rangkap tujuh, dengan tembusan ke setidaknya lima belas instansi terkait, termasuk Dinas Pertamanan (karena beberapa tanaman menghasilkan nektar manis) dan Departemen Perhubungan Udara (untuk mengantisipasi penyelundupan sirup maple via drone).
+
+Sementara BRMMD sibuk dengan birokrasinya, kepanikan di masyarakat semakin menjadi. Produsen permen dan kue gulung tikar. Saham perusahaan gula anjlok. Perayaan ulang tahun menjadi momen yang canggung dengan hidangan utama berupa brokoli rebus dan lilin yang ditancapkan di atas gundukan nasi merah. Muncul pasar gelap, di mana sebungkus permen jahe dijual dengan harga setara emas batangan kecil. Dunia tanpa manisan ternyata adalah dunia yang pahit, hambar, dan penuh formulir BRMMD.
+
+## Gerilya Kue Lumpur dan Sandi Rahasia "Gulali Mencair"
+
+Di sudut-sudut kota yang gelap dan terlupakan, di gang-gang sempit di belakang pasar tradisional yang becek, sebuah perlawanan mulai terbentuk. Dipimpin oleh tokoh-tokoh seperti Mbak Sri Lestari, pemilik warung kue legendaris "Manis Manja Jaya" yang kini terpaksa menjual keripik singkong tawar, gerakan bawah tanah pecinta manisan mulai mengorganisir diri. Mereka adalah para ibu rumah tangga yang rindu membuat nastar Lebaran, anak-anak yang bermimpi tentang es krim cokelat, dan para pria paruh baya yang diam-diam masih menyimpan sekaleng susu kental manis di bawah tempat tidur mereka.
+
+Pertemuan-pertemuan rahasia diadakan di gudang-gudang bekas pabrik gula atau di dapur-dapur remang yang hanya diterangi cahaya lilin (lampu listrik dianggap terlalu menarik perhatian Satgas Anti-Manisan). Sandi-sandi rahasia diciptakan. Jika seseorang bertanya, "Apakah awan hari ini berbentuk seperti kapas?", jawaban yang benar adalah, "Tidak, lebih mirip arum manis sebelum ditarik." Kalimat "Gulali sudah mencair" menjadi kode untuk pengiriman pasokan baru—biasanya berupa dodol Garut, kue lapis Surabaya, atau onde-onde Mojokerto yang diselundupkan dalam kemasan sayur organik atau di dalam ban serep mobil.
+
+Mbak Sri, dengan penampilannya yang keibuan namun sorot mata setajam sutil panas, menjadi otak di balik operasi ini. Beliau mengatur jaringan distribusi yang rumit, menggunakan kurir-kurir sepeda ontel yang menyamar sebagai pengantar koran pagi atau tukang pijat keliling. "Risikonya besar," katanya pada para pengikutnya, sambil mengaduk adonan kue cucur ilegal di dalam baskom besar, "tapi hidup tanpa rasa manis bukanlah hidup yang layak diperjuangkan!"
+
+Satgas Anti-Manisan BRMMD, di bawah komando Bapak Purnomo (yang memantau operasi dari kantornya yang nyaman melalui laporan tertulis rangkap tujuh), mulai meningkatkan operasinya. Mereka melakukan penggerebekan-penggerebekan sporadis, seringkali salah sasaran. Suatu kali, mereka menggerebek sebuah pertemuan ibu-ibu arisan yang ternyata sedang membahas resep pepes ikan mas tanpa gula. Di lain waktu, mereka dengan gagah berani menyita sekarung tepung tapioka yang dikira sebagai bahan baku pembuatan cenil ilegal.
+
+Terjadilah adegan-adegan kejar-kejaran yang absurd. Petugas Satgas yang kikuk dan terengah-engah mengejar seorang nenek lincah yang membawa keranjang penuh getuk lindri. Sebuah sepeda ontel yang membawa seloyang bika Ambon dikejar oleh mobil patroli BRMMD dengan sirene meraung-raung (sirenenya berbunyi seperti suara orang kekenyangan). Seorang penyelundup kue sus tertangkap karena remah-remah fla vanila yang tertinggal di kumisnya. Ini adalah perang gerilya yang aneh, perang demi hak untuk menikmati secuil rasa manis di dunia yang semakin pahit.
+
+## Lumut Kawah Ijen dan Lobi Brokoli yang Tidak Bersalah
+
+Sementara itu, di laboratoriumnya yang kini terasa sunyi tanpa tawa riang orang-orang yang sembuh dari penyakit (karena mereka terlalu sibuk panik soal manisan), Profesor Agam Saputra merasa sangat bersalah. Penemuannya yang seharusnya membawa kebahagiaan justru menciptakan masalah baru yang absurd. Ia menghabiskan hari-harinya menatap Mikrobert, mikroskop kesayangannya, mencari jawaban.
+
+"Apa yang salah, Mikrobert?" tanyanya pada lensa okuler. "Formulanya sempurna. Tingkat kemanjurannya 99,999%. Efek sampingnya seharusnya hanya kantuk ringan dan keinginan mendadak untuk merapikan laci meja."
+
+Ia mulai meneliti ulang catatan-catatan lamanya, tumpukan kertas yang lebih mirip sarang burung daripada dokumentasi ilmiah. Di antara diagram struktur molekul yang rumit dan resep acar timun eksperimental, ia menemukan sebuah catatan kecil yang ditulis dengan tergesa-gesa di margin halaman: "Tambahkan ekstrak Lichen Ijenensis Stabilis (lumut Kawah Ijen). Untuk stabilitas. Agak licin. Mungkin sedikit bereaksi dengan gula? Perlu tes lebih lanjut (kalau sempat)."
+
+Profesor Agam menepuk dahinya. Lumut itu! Bahan penstabil yang ia tambahkan di menit-menit terakhir karena larutan vaksinnya terus-menerus menggumpal seperti agar-agar gagal. Ia tidak pernah sempat melakukan tes lebih lanjut karena terburu-buru ingin mempublikasikan penemuannya dan, sejujurnya, ia lebih tertarik mencoba membuat keju dari lumut tersebut.
+
+Di saat yang sama, dunia luar sedang ramai oleh teori konspirasi. Tabloid "Kabar Burung Sore" kini menuding "Lobi Brokoli Internasional" dan "Aliansi Sayuran Pahit Sedunia" sebagai dalang di balik Sakarinosis Akuta. Mereka dituduh telah menyabotase vaksin Panacea Ultima untuk memaksa umat manusia mengonsumsi lebih banyak sayuran hijau. Teori ini mendapatkan daya tarik yang mengejutkan. Orang-orang mulai memelototi penjual sayur dengan curiga. Muncul grafiti "Brokoli Jahat!" di tembok-tembok kota.
+
+Bapak Purnomo dari BRMMD, yang selalu mengikuti perkembangan berita (terutama dari tabloid, karena beritanya lebih berwarna daripada laporan stafnya), menganggap serius teori ini. Ia memerintahkan penyelidikan mendalam terhadap Lobi Brokoli, menghabiskan anggaran Satgas untuk menyewa detektif swasta yang bertugas menguntit para petani brokoli dan menganalisis kandungan pestisida pada kembang kol. Penyelidikan ini, tentu saja, tidak membuahkan hasil apa-apa selain laporan setebal 500 halaman (rangkap tujuh) yang menyimpulkan bahwa brokoli memang berwarna hijau dan rasanya agak membosankan, tetapi tidak terbukti memiliki agenda jahat global. Ini adalah pengalihan perhatian klasik, umpan palsu yang sempurna, yang membuat BRMMD sibuk sementara penyebab sebenarnya tersembunyi di dalam catatan laboratorium Profesor Agam yang berantakan.
+
+Profesor Agam akhirnya berhasil mengisolasi komponen aktif dalam ekstrak lumut Kawah Ijen. Ternyata, senyawa tersebut, yang ia beri nama Dulcis Rejectus, tidak hanya bereaksi dengan gula sukrosa biasa, tetapi dengan semua molekul yang memiliki struktur kimia mirip sakarida kompleks dan terdeteksi oleh reseptor rasa manis di lidah. Senyawa ini memicu pelepasan histamin secara besar-besaran dalam tubuh setiap kali bertemu molekul "manis", menyebabkan reaksi alergi hebat. Vaksin itu secara tidak sengaja telah memprogram ulang sistem kekebalan tubuh manusia untuk membenci rasa manis. Penemuan yang brilian, sekaligus bencana kuliner yang luar biasa.
+
+## Solusi Pahit dan Masa Depan Gurih
+
+Menyadari kesalahannya, Profesor Agam bertekad mencari solusi. Memodifikasi vaksin Panacea Ultima yang sudah tersebar ke miliaran orang adalah hal yang mustahil. Menciptakan vaksin baru akan memakan waktu bertahun-tahun dan melibatkan lebih banyak formulir BRMMD. Ia butuh solusi cepat, solusi yang... absurd, tentu saja.
+
+Setelah berminggu-minggu bereksperimen (dan beberapa kali nyaris meledakkan laboratoriumnya saat mencoba menetralisir Dulcis Rejectus dengan baking soda), ia menemukan penawar yang aneh. Bukan pil atau suntikan. Melainkan sebuah minuman. Minuman yang terbuat dari ekstrak empedu pare paling pahit yang bisa ia temukan, dicampur dengan rendaman jengkol yang difermentasi selama tiga bulan, dan sedikit air aki (hanya sebagai pengawet, katanya). Ia menamainya "Amarus Antidotum". Rasanya, menurut satu-satunya sukarelawan (asisten laboratoriumnya yang malang), seperti "kombinasi kaus kaki basah dan keputusasaan murni".
+
+Namun, Amarus Antidotum bekerja. Setelah meminum ramuan mengerikan itu, seseorang bisa menikmati makanan manis selama kurang lebih satu jam sebelum efek alerginya kembali. Ini bukan solusi permanen, tapi sebuah jendela kesempatan bagi mereka yang sangat merindukan sepotong martabak manis atau segelas es teh manis.
+
+Klimaks terjadi di sebuah "Festival Jajanan Pasar Terlarang" yang diadakan secara ilegal di sebuah lapangan parkir bawah tanah yang lembap. Ratusan pecinta manisan berkumpul, membawa bekal kue-kue curian mereka, siap berpesta pora. Tiba-tiba, sirene meraung. Satgas Anti-Manisan BRMMD menyerbu tempat itu, dipimpin langsung oleh Bapak Purnomo yang tampak gagah (meski sedikit kepanasan) dalam seragam cokelat kusamnya, sambil membawa formulir penangkapan massal.
+
+Di tengah kekacauan, saat petugas mengejar penjual klepon dan Mbak Sri mencoba mempertahankan benteng pertahanan terakhirnya (gerobak cakwe), Profesor Agam datang menerobos kerumunan, membawa sebotol besar Amarus Antidotum.
+
+"Tunggu!" teriaknya. "Saya punya solusinya! Minuman ini akan menetralisir alergi... untuk sementara!"
+
+Bapak Purnomo berhenti, bingung. "Solusi? Apakah sudah ada formulir izin edarnya? Apakah sudah melalui uji klinis independen dan disetujui oleh dewan etik antar-kementerian?"
+
+"Tidak ada waktu untuk itu!" balas Profesor Agam, menyodorkan botol pada Bapak Purnomo. "Cobalah! Lalu makanlah dodol ini!" ia menunjuk sepotong dodol Garut yang tergeletak di tanah.
+
+Bapak Purnomo ragu-ragu. Ia menatap Amarus Antidotum yang berwarna kehijauan keruh, lalu pada dodol yang tampak menggoda. Akhirnya, didorong oleh rasa ingin tahu birokratis (dan mungkin sedikit rasa rindu pada manis), ia meneguk minuman pahit itu. Wajahnya berkerut hebat. Lalu, dengan gemetar, ia mengambil dodol itu dan menggigitnya.
+
+Tidak terjadi apa-apa. Tidak ada gatal. Tidak ada biduran. Hanya rasa manis legit yang telah lama ia lupakan. Matanya berkaca-kaca. "Ini... ini butuh formulir baru," gumamnya. "Formulir Pendaftaran Penawar Alergi Manisan Sementara..."
+
+Festival itu berakhir dengan gencatan senjata yang aneh. Amarus Antidotum didistribusikan (setelah melalui prosedur darurat pengisian formulir kilat). Orang-orang bisa kembali menikmati manisan, meski harus didahului dengan ritual meminum ramuan paling pahit di dunia.
+
+Dunia tidak kembali normal sepenuhnya. Industri manisan bangkit perlahan, kini selalu dibarengi dengan penjualan Amarus Antidotum dalam paket bundling. Muncul tren kuliner baru: "pencuci mulut pahit" sebagai persiapan sebelum menyantap hidangan manis. Ada efek samping lain dari Amarus Antidotum yang ditemukan kemudian: ia membuat orang menjadi sangat jujur selama satu jam setelah meminumnya, menyebabkan beberapa insiden diplomatik kecil dan banyak perceraian.
+
+Mbak Sri kembali membuka warung kuenya, kini dengan menu tambahan "Paket Jujur Manis" (segelas Amarus Antidotum dan tiga potong kue lapis). Bapak Purnomo sibuk merancang sistem regulasi baru untuk minuman penawar super pahit. Profesor Agam kembali ke laboratoriumnya, kini mencoba membuat keju dari lumut Kawah Ijen dan empedu pare. Hidup terus berjalan, dalam kepahitan dan kemanisan yang absurd, di dunia yang telah diselamatkan dari penyakit namun dikutuk untuk selamanya mendambakan dodol. Setidaknya, formulirnya sekarang lebih terorganisir.
+
+---
+
+**Illustration:** "A chaotic and comical chase scene in a bustling Indonesian traditional market. Stern-faced officers in ill-fitting brown uniforms labeled 'BRMMD Anti-Sweet Task Force' clumsily chase a group of panicked individuals carrying overflowing baskets of traditional Indonesian sweets (kue lapis, onde-onde, dodol). One officer is slipping dramatically on a spilled pile of colorful 'cenil' tapioca snacks near a stall selling dubious-looking green 'Amarus Antidotum' potion. In the background, bewildered market vendors wearing conical hats look on amidst piles of vegetables and hanging batik fabrics. The style should be vibrant, slightly exaggerated, detailed, and humorous, evoking absurdist cartoon aesthetics."

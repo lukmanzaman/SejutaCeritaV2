@@ -1,0 +1,97 @@
+# Riwayat Aneh Alergi Lorong Sempit
+
+Dunia bersorak. Bukan sorakan jenis "tim sepak bola favoritku menang piala dunia" atau "diskon besar-besaran di toko elektronik", melainkan sorakan yang lebih mendalam, lebih universal, jenis sorakan yang hanya bisa muncul ketika ancaman fundamental terhadap eksistensi nyaman manusia berhasil ditaklukkan. Ancaman itu adalah, tentu saja, segala macam penyakit. Mulai dari flu biasa yang menyebalkan hingga penyakit tropis langka yang namanya butuh tiga kali tarikan napas untuk diucapkan, semuanya lenyap berkat satu penemuan monumental: OmniPanacea-9000.
+
+Penemunya, Dr. Althea Pringgodani, seorang wanita paruh baya dengan kacamata setebal dasar botol soda dan kebiasaan berbicara pada tanaman hiasnya seolah-olah mereka adalah rekan sejawat dalam komite ilmiah, menjadi pahlawan instan. OmniPanacea-9000, sebuah cairan bening kehijauan dengan aroma samar seperti jeruk nipis dan buku tua, bekerja dengan cara yang bahkan Dr. Pringgodani sendiri tidak sepenuhnya pahami, tapi yang jelas berhasil. Satu suntikan, dan sistem kekebalan tubuh manusia menjadi benteng tak tertembus. Saham perusahaan farmasi meroket, dokter umum mulai mempertimbangkan karir alternatif sebagai barista atau pemandu wisata sejarah, dan orang-orang mulai lupa bagaimana rasanya bersin.
+
+Untuk beberapa bulan, surga duniawi terwujud. Orang-orang membuang masker mereka (bukan karena pandemi sudah lewat, tapi karena semua penyakit pernapasan lenyap), tisu toilet kembali digunakan hanya untuk tujuan utamanya, dan percakapan di ruang tunggu dokter berganti dari keluhan kesehatan menjadi perdebatan sengit tentang akhir serial TV terbaru. Semuanya sempurna. Terlalu sempurna, mungkin. Alam semesta, seperti diketahui, memiliki selera humor yang agak gelap dan cenderung tidak suka melihat manusia terlalu bahagia terlalu lama.
+
+## Kemunculan Fenomena Gang Senggol
+
+Semua dimulai di sebuah kota metropolitan yang ramai, penuh sesak, dan terkenal dengan jaringan gang-gang sempitnya yang rumit, peninggalan dari masa ketika perencanaan kota lebih mirip seni abstrak daripada ilmu pasti. Nama kota itu adalah Megapolitan Kertajaya, sebuah nama yang dipilih oleh komite yang tampaknya percaya bahwa menambahkan "Mega" dan "Jaya" pada nama apa pun secara otomatis membuatnya terdengar lebih baik.
+
+Adalah Bambang "Bam" Setiawan, seorang akuntan junior dengan impian besar menjadi pemain ukulele profesional (impian yang lebih didorong oleh ketidakpuasannya pada spreadsheet daripada bakat musiknya), yang menjadi pasien nol dari fenomena aneh ini. Suatu sore yang cerah, didorong oleh keinginan mendadak akan tahu gejrot legendaris Mang Udin yang hanya bisa diakses melalui Gang Senggol – sebuah lorong sempit yang baunya merupakan campuran kompleks antara kapur barus, kucing liar, dan harapan yang pupus – Bam memutuskan untuk mengambil jalan pintas.
+
+Dia baru melangkah sekitar sepuluh meter ke dalam gang, melewati tumpukan kardus misterius dan grafiti yang lebih mirip coretan anak TK daripada seni jalanan, ketika sensasi aneh mulai menjalari tubuhnya. Awalnya hanya gatal-gatal ringan di cuping telinga kiri. Lalu, hidungnya mulai berkedut tak terkendali. Dan kemudian, tanpa peringatan apa pun, kulit di sekujur lengannya tiba-tiba berubah pola menjadi motif batik parang rusak berwarna ungu neon yang berpendar samar. Secara bersamaan, ia merasakan dorongan tak tertahankan untuk mengucapkan semua nama ibukota provinsi di Indonesia secara terbalik, dimulai dari Jayapura.
+
+"ArupayaJ! Narabangkalap! RassamkaK! UlamaluP!" teriak Bam, sambil menggaruk lengannya yang berpendar panik. Penjual balon yang kebetulan lewat di mulut gang menjatuhkan seluruh dagangannya karena kaget, menciptakan hujan balon warna-warni yang anehnya justru membuat suasana semakin surealis. Bam, bingung dan ngeri, mundur teratur keluar dari Gang Senggol. Begitu kakinya menginjak trotoar jalan utama, kulitnya kembali normal dan dorongan untuk melafalkan geografi terbalik pun lenyap. Yang tersisa hanyalah rasa bingung, sedikit trauma, dan keinginan tahu gejrot yang kini terasa sangat tidak penting. Oh, dan payung lipat bermotif polkadot ungu miliknya, yang tanpa sengaja terjatuh saat panik tadi, tergeletak di tengah gang.
+
+Insiden Bam mungkin akan dianggap sebagai halusinasi akibat terlalu banyak menatap layar komputer jika tidak diikuti oleh laporan-laporan serupa lainnya. Seorang ibu rumah tangga melaporkan bahwa rambutnya tiba-tiba berubah menjadi mie instan keriting setiap kali dia mencoba memotong jalan lewat Gang Kenanga untuk ke pasar. Seorang kurir paket mengaku bahwa dia hanya bisa berkomunikasi menggunakan bahasa isyarat pelaut abad ke-18 saat berada di dalam Gang Buntu III. Seorang pensiunan guru tiba-tiba memiliki kemampuan untuk mencium warna ketika melintasi Gang Mawar. Semuanya terjadi secara eksklusif di dalam atau di dekat gang-gang sempit dan lorong-lorong belakang kota.
+
+Kepanikan mulai menyebar lebih cepat daripada gosip di grup WhatsApp ibu-ibu kompleks. Media menyebutnya "Sindrom Lorong Aneh" atau "Gangtivitas Akut". Harga properti di jalan-jalan utama meroket, sementara apartemen dengan akses belakang melalui gang menjadi tidak laku sama sekali.
+
+## Investigasi Departemen Urusan Fenomena Janggal Perkotaan
+
+Di tengah kekacauan inilah Inspektur Jatmiko Wibowo dari Departemen Urusan Fenomena Janggal Perkotaan (DUFJP) dipanggil. DUFJP adalah lembaga pemerintah yang keberadaannya sering dilupakan orang, terjepit di antara Departemen Pekerjaan Umum dan Dinas Pertamanan, dan biasanya hanya berurusan dengan laporan penampakan hantu gentayangan di gedung tua atau keluhan tentang suara aneh dari saluran pembuangan. Tapi kali ini, masalahnya jelas berada dalam yurisdiksi mereka.
+
+Inspektur Jatmiko adalah perwujudan birokrasi. Dia percaya bahwa masalah apa pun, tidak peduli seberapa aneh atau mendesak, dapat diselesaikan dengan formulir yang tepat, diisi rangkap tujuh, dan distempel dengan benar. Dia tiba di kantor Bam Setiawan seminggu setelah insiden Gang Senggol, membawa koper kulit imitasi yang penuh dengan formulir berkode aneh (Formulir FJP-03B: Laporan Transformasi Kutaneous Spontan, Lampiran 7: Skala Warna Pendaran; Formulir FJP-11G: Analisis Dorongan Verbal Tak Terkendali, Sub-bagian 3: Geografi Terbalik).
+
+"Jadi, Tuan Setiawan," kata Inspektur Jatmiko, menyesuaikan letak dasinya yang bergambar logo DUFJP (sebuah tanda tanya besar di dalam lingkaran roda gigi), "bisakah Anda jelaskan kembali kejadiannya? Dan tolong, gunakan kata-kata yang ada di daftar kosakata baku yang telah disetujui oleh komite bahasa DUFJP." Dia menyodorkan selembar kertas berisi daftar kata-kata seperti "anomali spasial", "manifestasi dermatologis tak terduga", dan "disrupsi kognitif verbal temporer".
+
+Bam, yang masih sedikit trauma, mencoba menjelaskan pengalamannya. "Saya masuk gang, Pak Inspektur, terus tiba-tiba kulit saya jadi... jadi kayak lampu disko batik, terus saya ngomong aneh..."
+
+Inspektur Jatmiko mengerutkan kening. "Mohon gunakan terminologi yang disetujui, Tuan Setiawan. Apakah 'lampu disko batik' termasuk dalam kategori 'pendaran kromatis berpola non-linear' atau lebih ke 'efek visual epidermal berkedip'?"
+
+Percakapan berlangsung alot selama dua jam, di mana Bam harus mengisi belasan formulir, menggambar ulang motif batik di lengannya (yang ternyata cukup sulit diingat), dan mencoba menirukan suara yang keluar saat dia mengucapkan nama ibukota terbalik. Inspektur Jatmiko mencatat semuanya dengan cermat, sesekali bergumam, "Menarik... tapi tidak sesuai dengan prosedur di Bab IV, Ayat 7b." Dia sama sekali tidak bertanya tentang payung polkadot ungu yang tertinggal di gang, karena tidak ada kolom untuk "barang pribadi yang hilang akibat manifestasi anomali" dalam formulirnya.
+
+Sementara itu, Dr. Althea Pringgodani dipanggil menghadap komite darurat pemerintah. Dia datang dengan santai, membawa pot tanaman sukulen kesayangannya yang diberi nama 'Albert'.
+
+"Dr. Pringgodani," kata Menteri Kesehatan, seorang pria dengan kumis melintang yang tampak khawatir, "ada dugaan bahwa OmniPanacea-9000... yah... mungkin memiliki efek samping yang tidak terduga."
+
+"Tidak mungkin," jawab Dr. Pringgodani, sambil menyiram Albert dengan pipet. "OmniPanacea-9000 sempurna. Saya sudah mengujinya pada tikus lab, kecoa, bahkan pada koleksi perangko lama paman saya. Tidak ada reaksi negatif. Kecuali perangko Ratu Victoria tahun 1887 yang sedikit memudar warnanya, tapi itu mungkin karena usia."
+
+"Tapi, Dokter," sela seorang anggota komite lainnya, "semua korban alergi gang ini adalah orang yang sudah divaksinasi."
+
+Dr. Pringgodani mengetuk-ngetuk dagunya. "Hmm, korelasi tidak membuktikan kausalitas. Mungkin ada faktor lingkungan lain? Polusi udara spesifik di gang? Radiasi dari ponsel yang terperangkap di antara dinding sempit? Atau mungkin... mungkin gang-gang itu sendiri yang tidak suka pada orang sehat?"
+
+Komite saling pandang dengan bingung. Teori terakhir itu, meskipun absurd, entah bagaimana terdengar paling masuk akal dalam situasi yang sudah tidak masuk akal ini.
+
+## Kehebohan Massal dan Kemunculan Pakar Abal-Abal
+
+Kota Kertajaya berubah. Jalan-jalan utama macet total karena semua orang menghindari jalan tikus. Peta kota yang baru dicetak menyoroti rute-rute "aman" yang lebar dan lapang, sementara gang-gang digambarkan dengan garis putus-putus merah dan ikon tengkorak kecil. Bisnis yang bergantung pada akses gang merana. Mang Udin, penjual tahu gejrot legendaris, terpaksa memindahkan gerobaknya ke lobi gedung perkantoran terdekat, yang sayangnya mengurangi cita rasa otentik dagangannya.
+
+Industri baru bermunculan dari kepanikan ini. Perusahaan "Gang-Free Navigators" menawarkan jasa pemandu pribadi untuk mengantar orang ke tujuan mereka tanpa pernah menginjakkan kaki di lorong sempit. Sebuah startup teknologi meluncurkan aplikasi "Lorong-O-Phobia No More!" yang menggunakan augmented reality untuk membuat gang terlihat seperti padang bunga yang luas (meskipun pengguna masih sering menabrak dinding atau tempat sampah). Helm Anti-Gang, yang dilengkapi filter udara canggih dan pemutar musik relaksasi (kebanyakan lagu Enya), menjadi aksesori fashion paling dicari.
+
+Di tengah hiruk-pikuk inilah Tuan Kribo Sasmita melihat peluang emas. Tuan Kribo adalah seorang pria dengan rambut yang menentang gravitasi, kemeja batik sutra yang terlalu mengkilap, dan senyum yang bisa menjual lemari es kepada suku Eskimo. Dia memproklamirkan dirinya sebagai "Pakar Gangologi Terkemuka" dan mulai muncul di acara bincang-bincang pagi, menjelaskan teorinya yang rumit.
+
+"Anda lihat," katanya pada pembawa acara yang terpukau, sambil menunjuk grafik berwarna-warni yang tampak seperti diagram sirkuit yang digambar oleh anak kecil, "gang-gang sempit, terutama yang berusia tua, memancarkan 'Energi Negatif Terkompresi' atau ENT. Vaksin OmniPanacea-9000, yang pada dasarnya memperkuat medan bio-elektromagnetik tubuh, secara tidak sengaja menciptakan resonansi disharmonis dengan ENT ini. Hasilnya? Fenomena aneh yang kita saksikan!"
+
+Tentu saja, ini semua omong kosong belaka. Tapi Tuan Kribo menyajikannya dengan sangat meyakinkan, menggunakan istilah-istilah ilmiah palsu dan anekdot pribadi yang meragukan ("Saya pernah merasakan getaran ENT di Gang Melati V, rasanya seperti digelitik oleh seribu bulu angsa tak kasat mata!"). Dia kemudian menawarkan solusi: "Jimat Kuantum Penetralisir ENT" (sebenarnya hanya batu kali yang dicat emas) dan buku terbarunya, "Berjalan Aman di Lorong Kehidupan: Panduan Metafisika Perkotaan". Keduanya laris manis. Inspektur Jatmiko bahkan memesan selusin jimat untuk dibagikan kepada staf DUFJP, setelah memastikan ada formulir pemesanan barang mistis (Formulir FJP-22X).
+
+## Penemuan (atau Kebetulan?) yang Absurd
+
+Dr. Pringgodani, meskipun awalnya skeptis, mulai merasa sedikit terusik. Bukan karena teori Tuan Kribo (yang dia anggap sebagai "omong kosong pseudoscientific tingkat tinggi"), tetapi karena Inspektur Jatmiko terus-menerus mengiriminya formulir permintaan klarifikasi data vaksin yang semakin aneh (Formulir FJP-09R: Potensi Interaksi Vaksin dengan Aura Batu Akik; Formulir FJP-15P: Analisis Dampak Vaksin pada Kemampuan Meramal Cuaca Melalui Sendi Jari).
+
+Didorong oleh kejengkelan birokratis dan sedikit rasa bersalah yang terpendam, Dr. Pringgodani memutuskan untuk meninjau ulang komposisi OmniPanacea-9000. Dia mengunci diri di laboratoriumnya selama tiga hari tiga malam, hanya ditemani Albert si sukulen dan persediaan kopi instan yang cukup untuk membuat seekor paus tetap terjaga selama seminggu.
+
+Dia memeriksa ulang setiap komponen. Air deionisasi ultra-murni? Aman. Stabilisator polimer ZX-7? Inert. Peptida sintetis pengenal patogen? Stabil. Lalu matanya tertuju pada satu bahan tambahan minor, yang hampir terlupakan: "Ekstrak Lumut Bulan Sintetis Varian KAPPA-7". Bahan ini ditambahkan di menit-menit terakhir pengembangan karena memberikan warna hijau menenangkan pada vaksin dan, menurut catatan lab asistennya yang agak eksentrik, "berbau seperti kemenangan ilmiah".
+
+Dr. Pringgodani mengerutkan kening. Varian KAPPA-7. Dia ingat sesuatu tentang itu. Lumut bulan sintetis ini, secara teori, seharusnya benar-benar inert. Tapi varian KAPPA-7 memiliki satu keunikan molekuler yang aneh: strukturnya sangat sensitif terhadap kombinasi spesifik dari kelembaban tinggi, spora jamur jenis Aspergillus Penicillioides Vicinus (jamur dinding umum di bangunan tua yang lembap), dan... nah, ini bagian anehnya... pigmen pewarna ungu tertentu yang berbasis anilin, khususnya yang digunakan dalam pembuatan tekstil murah dan beberapa jenis plastik.
+
+Sebuah bola lampu metaforis menyala di atas kepala Dr. Pringgodani, begitu terang hingga Albert si sukulen tampak sedikit layu. Dia teringat laporan awal. Bam Setiawan. Gang Senggol. Kulit berubah jadi batik ungu neon. Lalu dia ingat detail lain yang sempat dia baca sekilas di salah satu lampiran formulir FJP-03B milik Inspektur Jatmiko yang tebalnya mengalahkan kamus Oxford: "Barang yang hilang/terjatuh saat insiden: Satu (1) buah payung lipat, motif polkadot, warna dominan: UNGU."
+
+Payung ungu! Tentu saja! Bukan hanya gangnya, bukan hanya vaksinnya. Itu adalah kombinasi tiga faktor: seseorang yang telah divaksinasi OmniPanacea-9000 (yang mengandung KAPPA-7), berada di lingkungan gang sempit yang lembap dan penuh spora Aspergillus Penicillioides Vicinus, DAN terpapar atau membawa benda berwarna ungu dengan pigmen anilin tertentu! Reaksi berantai aneh terjadi pada tingkat molekuler-kuantum-pseudo-mistis yang menyebabkan sistem saraf sementara korsleting dan menghasilkan efek samping yang absurd dan sangat personal.
+
+Dr. Pringgodani merasa campuran antara lega dan ngeri. Lega karena misteri terpecahkan (secara ilmiah, bukan secara gangologis ala Tuan Kribo). Ngeri karena penyebabnya begitu spesifik dan konyol. Dan ngeri lagi karena menyadari betapa banyak benda berwarna ungu di dunia ini. Mulai dari terong hingga seragam tim basket sekolah, potensi alergi ada di mana-mana, asalkan kondisinya tepat.
+
+## Solusi yang Lebih Aneh dari Masalahnya
+
+Dr. Pringgodani segera melaporkan temuannya kepada komite darurat (melalui email, karena dia menolak keras mengisi Formulir FJP-31C: Laporan Penemuan Ilmiah Mendadak). Pemerintah, setelah beberapa jam rapat penuh kebingungan dan perdebatan apakah temuan ini lebih atau kurang masuk akal daripada teori ENT Tuan Kribo, akhirnya menerima penjelasan Dr. Pringgodani.
+
+Pertanyaan selanjutnya: apa solusinya? Mengingat kembali vaksin jelas tidak mungkin; kekebalan universal terlalu berharga untuk dilepaskan. Mengembangkan "patch" vaksin akan memakan waktu bertahun-tahun. Memberantas semua jamur Aspergillus Penicillioides Vicinus dari setiap gang di kota adalah tugas yang mustahil. Melarang warna ungu? Itu akan memicu protes dari para penggemar terong, bangsawan Eropa, dan Barney si Dinosaurus.
+
+Solusi akhirnya datang dari sumber yang tak terduga: Nyonya Ruminah, pemilik warung di ujung Gang Senggol yang bisnisnya nyaris bangkrut. Dia memperhatikan satu hal: anjing liar lokal, si Belang, yang sering tidur di dalam gang (dan jelas tidak divaksinasi), tidak pernah menunjukkan gejala aneh, bahkan ketika ada orang yang panik di dekatnya sambil memegang tas belanja ungu. Belang hanya akan menguap dan kembali tidur. Suatu hari, karena kesal dagangannya sepi, Nyonya Ruminah iseng menyiram sisa air rendaman petai semalam ke arah pintu masuk gang untuk mengusir bau apek. Ajaibnya, seorang petugas pos yang kebetulan lewat sambil membawa setumpuk surat bersampul ungu (dan sudah divaksinasi) tidak mengalami reaksi apa pun saat melintasi area yang baru disiram itu.
+
+Setelah serangkaian eksperimen mandiri yang melibatkan sukarelawan (kebanyakan pelanggan setianya yang merindukan tahu gejrotnya) dan berbagai benda berwarna ungu, Nyonya Ruminah menemukan bahwa senyawa sulfur volatil dalam air rendaman petai entah bagaimana menetralkan sementara reaksi aneh antara KAPPA-7, spora jamur, dan pigmen ungu. Efeknya hanya bertahan sekitar satu jam dan, yah, membuat gang beraroma seperti seseorang baru saja mengadakan pesta makan malam petai besar-besaran.
+
+Pemerintah, putus asa mencari solusi cepat, mengadopsi "Metode Ruminah" sebagai protokol resmi. Setiap jam, petugas khusus dari "Divisi Sanitasi Aromatik Perkotaan" (cabang baru dari DUFJP) akan berkeliling menyemprotkan air rendaman petai konsentrasi tinggi ke seluruh gang di Kertajaya. Bau kota berubah drastis, tapi setidaknya orang bisa kembali menggunakan jalan pintas tanpa takut rambut mereka berubah jadi mie instan.
+
+Tuan Kribo Sasmita dengan cepat mengadaptasi teorinya, mengklaim bahwa bau petai "menyelaraskan kembali frekuensi ENT" dan mulai menjual "Aroma Terapi Petai Kuantum" dalam botol kecil dengan harga selangit. Inspektur Jatmiko sedang sibuk merancang Formulir FJP-45S: Laporan Efektivitas Netralisasi Anomali Berbasis Legum.
+
+Kehidupan di Megapolitan Kertajaya kembali normal, atau setidaknya, versi normal yang baru dan agak berbau. Orang-orang terbiasa dengan aroma petai yang ada di mana-mana. Gang-gang kembali ramai, meskipun kini sering terlihat orang berjalan sambil menutup hidung. Bam Setiawan akhirnya bisa membeli tahu gejrot Mang Udin lagi, meskipun dia selalu memastikan tidak membawa apa pun berwarna ungu saat melewati Gang Senggol, untuk berjaga-jaga. Dr. Pringgodani kembali ke laboratoriumnya, mencoba mengembangkan varian baru OmniPanacea yang tidak bereaksi dengan warna ungu, sambil sesekali menjelaskan kepada Albert si sukulen tentang kompleksitas interaksi kimia tak terduga.
+
+Dan payung polkadot ungu milik Bam? Payung itu masih tergeletak di Gang Senggol, menjadi semacam monumen bisu nan absurd bagi sebuah era singkat ketika vaksin sempurna membuat dunia alergi pada lorong sempit dan warna tertentu. Kadang-kadang, anak-anak yang bermain di dekatnya bersumpah melihat payung itu berkedip samar saat petugas penyemprot petai lewat. Tapi itu mungkin hanya imajinasi mereka. Atau mungkin juga tidak. Di kota seperti Kertajaya, sulit untuk membedakannya.
+
+---
+
+**Illustration:** "A man (Bam Setiawan) in a narrow, grimy alleyway (Gang Senggol). His skin is glowing and covered in a bright neon purple batik pattern. He looks panicked, shouting gibberish upwards. A dropped purple polka-dot umbrella lies near his feet. Colorful balloons are inexplicably floating down around him. The style should be whimsical, absurd, and slightly cartoonish, capturing the chaotic humor of the scene."

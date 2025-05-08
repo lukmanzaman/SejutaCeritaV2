@@ -1,0 +1,98 @@
+# Seleksi Kelinci Dari Topi Kritikus
+
+## Kedatangan di Episentrum Keajaiban (Yang Dipertanyakan)
+
+Festival Film Trik Lengan Baju Internasional (FFTLBI) bukanlah tempat yang Anda kunjungi karena kebetulan. Anda harus benar-benar ingin berada di sana, atau mungkin Anda salah belok saat mencari konferensi akuntan forensik regional, yang entah bagaimana selalu diadakan di gedung sebelah, sebuah bangunan yang terkenal karena arsitekturnya yang secara agresif membosankan. FFTLBI, sebaliknya, bertempat di sesuatu yang dulunya adalah pabrik topi fedora ambisius yang bangkrut spektakuler pada tahun 1958 setelah skandal nasional melibatkan bulu burung unta ilegal dan seorang menteri kabinet yang terlalu bersemangat. Kini, bangunan bata merah reyot itu berfungsi ganda sebagai pusat konvensi khusus niche dan, pada hari Selasa dan Kamis sore, sebagai pusat adopsi marmut bersertifikat. Kombinasi aroma debu arsip film seluloid tua dan jerami marmut segar menciptakan buket olfaktori yang unik, yang oleh brosur festival dengan optimis disebut sebagai "Nostalgia Berbulu".
+
+Ke dalam pusaran aroma inilah Agamemnon "Agi" Puspawarna melangkah, membawa gulungan film di bawah lengannya seolah-olah itu adalah bayi yang baru lahir atau, lebih akuratnya, bom waktu yang sangat artistik. Agi adalah tipe pemuda yang antusiasmenya melebihi pengalaman praktisnya dalam rasio sekitar tujuh banding satu. Matanya berbinar dengan impian akan pengakuan sinematik, sebuah mimpi yang saat ini terwujud dalam film hitam-putih berdurasi 93 menit berjudul "Konspirasi Sendok Bengkok: Sebuah Metafora?". Film ini, menurut catatan sutradaranya yang ditulis dengan tergesa-gesa di serbet restoran, adalah "eksplorasi mendalam tentang ketidakpastian realitas melalui lensa seekor kucing domestik yang tampaknya memiliki kemampuan prekognitif terbatas pada fluktuasi harga komoditas kedelai."
+
+"Permisi," Agi menyapa seorang wanita paruh baya yang tampak letih di meja registrasi. Wanita itu sedang menatap tumpukan formulir seolah-olah formulir itu secara pribadi telah menyinggung leluhurnya. Di name tag-nya tertulis "Brenda - Koordinator Sukarelawan (Jangan Tanya)".  
+"Ya?" jawab Brenda tanpa mengangkat kepala, suaranya terdengar seperti amplas yang digosokkan pada kerikil.  
+"Saya Agamemnon Puspawarna, sutradara 'Konspirasi Sendok Bengkok'. Saya di sini untuk festival."  
+Brenda akhirnya mengangkat kepala. Matanya menyipit. "Formulir B-7 Gamma sudah diisi? Yang memerlukan cap notaris dari tiga provinsi berbeda dan sampel sidik jari jempol kaki kiri?"  
+Agi mengerjap. "Saya rasa... saya hanya mengisi formulir online?"  
+Brenda mendengus, suara yang menyiratkan bahwa seluruh konsep internet adalah gagasan bodoh yang diciptakan untuk menyusahkannya secara pribadi. "Anak muda jaman sekarang. Baiklah, baiklah. Tapi apakah Anda sudah menyerahkan Surat Pernyataan Bebas Alergi Merpati dari dokter hewan bersertifikat?"  
+"Film saya tidak pakai merpati," kata Agi bingung. "Pakai kucing."  
+"Tidak relevan," potong Brenda. "Komite Etik Penggunaan Merpati FFTLBI sangat proaktif tahun ini. Mereka menganggap semua hewan dalam film berpotensi mengganggu kesejahteraan mental merpati liar di sekitar lokasi syuting. Katanya getaran artistiknya bisa bikin stres." Brenda mendorong setumpuk kertas lagi ke arah Agi. "Isi ini. Cepat. Dan jangan sampai ada coretan."
+
+Sambil bergumam tentang birokrasi dan kemungkinan merpati memiliki lobi yang sangat kuat di industri film independen, Agi mencari tempat untuk mengisi formulir. Ia menemukan sebuah sudut dekat mesin penjual otomatis yang aneh. Mesin itu tampak tua, terbuat dari krom pudar dan kaca tebal, dan seluruh isinya hanya satu jenis barang: dasi kupu-kupu. Bukan sembarang dasi kupu-kupu, tapi dasi kupu-kupu polkadot dengan kombinasi warna yang mengerikan: oranye terang dan hijau limau neon. Sebuah plakat kecil di mesin itu bertuliskan: "Dasi Kupu-Kupu 'Kejutan Absolut' - Untuk Momen Tak Terduga dalam Hidup Anda (dan Lemari Pakaian Anda)". Agi menganggapnya sebagai lelucon festival yang aneh, mungkin sisa dari pesta tema tahun sebelumnya yang gagal total, lalu kembali fokus pada formulirnya yang kini menanyakan apakah kucing dalam filmnya memiliki preferensi merek makanan tertentu.
+
+## Di Sarang Kritikus (Yang Alergi Kartu Remi)
+
+Sementara Agi bergulat dengan formulir dan pertanyaan filosofis tentang selera makan kucing fiktifnya, jauh di dalam perut bangunan pabrik topi/peternakan marmut, Seraphina Quilter sedang mengalami krisis penilaian. Seraphina adalah Ketua Juri FFTLBI tahun ini, sebuah posisi yang diterimanya dalam momen kelemahan setelah dijanjikan pasokan kue jahe artisanal seumur hidup (janji yang, tentu saja, belum terpenuhi).
+
+Ruang penjurian adalah bekas kantor manajer pabrik, yang masih menyimpan meja kayu mahoni besar yang tergores dan sebuah potret buram seorang pria berkumis lebat yang tampak sangat tidak senang dengan kondisi topi fedora modern. Di atas meja, tumpukan gulungan film dan hard drive eksternal menjulang seperti monumen untuk ambisi sinematik yang salah arah. Seraphina, seorang wanita dengan rambut perak yang disanggul ketat dan ekspresi wajah yang menunjukkan bahwa dia baru saja mencicipi susu basi, sedang menonton sebuah film berjudul "Kelinci Kabur dari Topi: Pemberontakan".
+
+"Tidak, tidak, tidak!" gumamnya pada layar, di mana seekor kelinci dengan kostum kulit kecil tampak mengendarai sepeda motor mini keluar dari topi tinggi. "Ekspresi kelincinya salah! Itu bukan ekspresi pemberontakan eksistensial melawan penindasan pesulap! Itu lebih mirip ekspresi kelinci yang kekenyangan wortel dan ingin tidur siang! Mana intensitasnya? Mana pathos-nya?"
+
+Seraphina memiliki standar yang, bisa dikatakan, unik. Baginya, sebuah film sulap yang bagus bukan hanya tentang triknya, tapi tentang drama psikologis di balik trik tersebut. Apakah kartu yang dipilih penonton benar-benar ingin dipilih? Apakah koin yang menghilang merasakan kehampaan saat berada di dimensi saku alternatif pesulap? Pertanyaan-pertanyaan inilah yang membuatnya terjaga di malam hari, bersama dengan alergi anehnya terhadap kartu remi jenis Bicycle Standard Issue. Setiap kali melihat pola punggung kartu biru atau merah klasik itu di layar, kulitnya mulai gatal dan dia merasakan dorongan tak tertahankan untuk merajut syal.
+
+Asistennya, seorang pemuda gugup bernama Kevin yang tampaknya bertahan hidup hanya dengan kafein dan rasa takut, masuk membawa setumpuk film baru. "Ini batch berikutnya, Ms. Quilter. Ada satu yang judulnya cukup menarik, 'Konspirasi Sendok Bengkok'."  
+Seraphina mendengus. "Sendok bengkok? Klise sekali. Apakah melibatkan Uri Geller? Kalau iya, tolak langsung. Aku tidak tahan lagi melihat rekaman arsip tahun 70-an itu."  
+"Saya belum lihat, Bu," kata Kevin hati-hati. "Tapi deskripsinya menyebutkan kucing... dan pasar kedelai."  
+Seraphina menghela napas panjang. "Kucing? Semoga bukan jenis kucing yang sombong. Aku pernah memberi penghargaan pada film tentang kucing yang bisa melakukan trik tiga cangkir, tapi kucing itu punya aura superioritas yang sangat mengganggu. Merusak seluruh ilusi." Ia mengambil hard drive film Agi. "Baiklah, mari kita lihat apakah kucing ini punya kerendahan hati yang diperlukan untuk seni sulap sejati."
+
+Narator cerita ini, yang kebetulan memiliki investasi kecil di peternakan marmut sebelah dan sedikit kesal karena FFTLBI selalu menghasilkan kebisingan yang mengganggu tidur siang marmut-marmutnya, merasa perlu menambahkan bahwa standar Seraphina mungkin sedikit dipengaruhi oleh fakta bahwa karir awalnya sebagai penulis naskah komedi situasi tentang keluarga pesulap berakhir tragis ketika pilotnya ditolak karena dianggap "terlalu realistis".
+
+## Pertemuan Canggung dan Konspirasi Merpati
+
+Beberapa hari berikutnya adalah kabut kebingungan bagi Agi. Dia menghadiri pemutaran film-film lain, yang membuatnya semakin tidak yakin tentang standar festival ini. Ada film dokumenter bisu berdurasi empat jam tentang sejarah simpul tali yang digunakan dalam trik meloloskan diri. Ada film animasi tanah liat tentang sekelompok koin yang mencoba melarikan diri dari dompet seorang pesulap jalanan yang pelit. Ada juga opera rock eksperimental yang seluruhnya dinyanyikan oleh merpati (atau setidaknya, oleh aktor manusia yang mengenakan kostum merpati yang sangat tidak meyakinkan).
+
+Agi mencoba beberapa kali untuk berbicara dengan Seraphina Quilter. Pertemuan pertama terjadi di dekat kandang marmut adopsi.  
+"Ms. Quilter?" Agi memulai, mencoba terdengar profesional. "Saya Agamemnon Puspawarna, sutradara 'Konspirasi Sendok Bengkok'."  
+Seraphina sedang mengamati seekor marmut yang sedang mengunyah seledri dengan intensitas luar biasa. "Ah, ya. Film kucing kedelai," katanya tanpa menoleh. "Kucing Anda, apakah dia sadar akan implikasi geopolitik dari prediksinya? Atau hanya sekadar meong acak yang kebetulan benar?"  
+Agi tergagap. "Yah, itu... itu bagian dari ambiguitas artistik..."  
+"Ambiguitas itu untuk penulis novel, anak muda," potong Seraphina, akhirnya menatap Agi dengan tatapan tajam. "Dalam sulap, yang kita butuhkan adalah kepastian ilusi! Kepastian bahwa Anda ditipu dengan cara yang paling menghibur! Kucing Anda terlalu... jujur." Dia kembali mengamati marmut. "Marmut ini, lihat. Dia tahu dia marmut. Dia tahu dia makan seledri. Tidak ada pretensi. Itulah kejujuran yang saya cari." Agi mundur perlahan, tidak yakin apakah dia baru saja mendapat kritik film atau pelajaran filosofi dari pengamat marmut.
+
+Pertemuan kedua terjadi di kantin festival, yang menyajikan hidangan bertema sulap seperti "Salad Kartu Menghilang" (selada dengan potongan wortel berbentuk hati, sekop, keriting, dan wajik) dan "Sup Kelinci dalam Topi" (sup krim jamur yang disajikan dalam mangkuk berbentuk topi tinggi, untungnya tanpa kelinci sungguhan). Agi melihat Seraphina duduk sendirian, menusuk-nusuk wortel berbentuk sekop dengan garpunya.  
+"Ms. Quilter," Agi mencoba lagi, "Saya hanya ingin mengatakan bahwa kucing dalam film saya sebenarnya adalah metafora untuk..."  
+"Jangan gunakan kata 'metafora' di dekat saya," desis Seraphina, matanya menyipit berbahaya. "Metafora itu seperti asisten pesulap yang kikuk. Berusaha keras terlihat penting, tapi akhirnya hanya mengganggu fokus dari trik utama." Tiba-tiba, matanya terpaku pada dasi yang dikenakan oleh seorang pria di meja sebelah – dasi kupu-kupu polkadot oranye dan hijau limau, jelas dibeli dari mesin penjual otomatis terkutuk itu. Wajah Seraphina memucat. Dia mulai mengipas-ngipas dirinya dengan serbet. "Permisi," katanya terengah-engah, "Saya tiba-tiba merasa perlu... merajut." Dia buru-buru meninggalkan kantin.
+
+Agi semakin bingung. Apakah festival ini benar-benar tentang film, atau semacam eksperimen psikologis sosial yang rumit? Dia mulai curiga bahwa Komite Etik Penggunaan Merpati mungkin benar-benar dalang di balik semua ini. Mungkin merpati-merpati itu menggunakan festival ini sebagai kedok untuk rencana mereka menguasai dunia, satu trik kartu gagal pada satu waktu. Narator (yang marmutnya baru saja memenangkan kontes "Bulu Paling Mengkilap") ingin meyakinkan pembaca bahwa teori merpati itu mungkin tidak sepenuhnya salah. Ada sesuatu yang aneh dengan cara merpati-merpati di atap gedung itu saling memandang.
+
+## Penolakan dan Krisis Proyektor
+
+Hari pengumuman seleksi akhir tiba. Agi berdiri di depan papan pengumuman dengan jantung berdebar kencang, diapit oleh sutradara opera rock merpati dan seorang wanita yang filmnya, "Seni Melipat Serbet Menjadi Angsa yang Bisa Menghilang", rupanya dianggap terlalu provokatif. Nama Agi tidak ada di daftar film yang lolos ke kompetisi utama.
+
+Sebuah catatan kecil ditempel di bagian bawah papan: "Kepada Sdr. Agamemnon Puspawarna: 'Konspirasi Sendok Bengkok' menunjukkan potensi, namun sayangnya dinilai kurang memiliki 'elemen kejutan yang dapat diprediksi secara retrospektif' sesuai standar Pasal 7, Ayat 4b, Sub-bagian KAPPA dari peraturan festival. Selain itu, kemampuan prediktif kucing dianggap terlalu akurat, sehingga mengklasifikasikannya lebih sebagai dokumenter paranormal daripada karya sulap fiksi. Kami sarankan Anda mempertimbangkan untuk mengirimkannya ke Festival Film Fenomena Tak Terjelaskan di Ujung Dunia tahun depan. Hormat kami, Komite Juri (minus satu anggota yang sedang cuti merajut darurat)."
+
+Agi merasa hancur. Kejutan yang dapat diprediksi? Bukankah itu sebuah oksimoron? Dan kucingnya terlalu bagus dalam pekerjaannya? Dunia perfilman sulap ternyata jauh lebih kejam dan tidak logis dari yang dia bayangkan.
+
+Malam puncak penghargaan diadakan di aula utama pabrik topi, yang didekorasi dengan tirai beludru merah murahan dan lampu sorot yang tampaknya lebih sering berkedip daripada menyala stabil. Suasana tegang. Para finalis tampak cemas, para juri (minus Seraphina, yang belum terlihat) tampak lelah, dan Brenda di meja depan tampak siap untuk melempar stapler ke siapa saja yang berani bertanya tentang formulir lagi.
+
+Tepat ketika pembawa acara, seorang mantan pesulap panggung bernama Magnus Magnifico yang kini lebih sering tampil di pesta ulang tahun anak-anak, hendak memulai acara, terjadi bencana. Proyektor utama mengeluarkan suara mendesis yang mengerikan, diikuti kepulan asap berbau ozon dan karet terbakar, lalu mati total. Layar menjadi gelap. Aula hening sesaat, lalu dipenuhi gumaman panik.
+
+"Tenang, tenang!" seru Magnus, mencoba melakukan trik kartu untuk mengalihkan perhatian, tapi tangannya gemetar sehingga kartunya berjatuhan. "Ini... ini mungkin bagian dari pertunjukan! Sebuah ilusi... kerusakan teknis!" Penonton tidak terlihat terkesan.
+
+Kevin, asisten Seraphina, berlari ke arah proyektor, wajahnya pucat pasi. "Ini buruk! Sirkuit pendingin cairannya bocor! Cairannya sangat korosif dan langka, hanya dibuat oleh satu perusahaan di Liechtenstein!"
+
+Di tengah kekacauan itu, Agi melihat sesuatu. Mesin penjual dasi kupu-kupu polkadot itu. Entah karena putus asa, keisengan murni, atau inspirasi absurd yang hanya bisa muncul di festival seperti ini, sebuah ide gila terbentuk di benaknya. Dia berlari ke mesin itu, memasukkan beberapa koin terakhirnya, dan menekan tombol. Sebuah dasi kupu-kupu oranye-hijau meluncur keluar.
+
+## Dasi Kupu-Kupu Penyelamat (dan Pengungkap Rahasia)
+
+Tanpa ragu, Agi berlari ke proyektor yang berasap. Mengabaikan protes Kevin, dia dengan cepat membuka panel samping proyektor, menemukan pipa kecil yang bocor mengeluarkan cairan kehijauan berbau aneh. Dengan gerakan cepat, dia menyumbat kebocoran itu dengan dasi kupu-kupu polkadot. Anehnya, kain sintetis murahan itu tampaknya menyerap dan menyegel kebocoran dengan sempurna. Setelah beberapa detik mendesis, asap berhenti. Lampu indikator proyektor berkedip hijau.
+
+"Coba nyalakan!" teriak Agi.  
+Kevin, dengan tatapan tidak percaya, menekan tombol power. Proyektor menyala kembali. Layar terang benderang. Aula bersorak.
+
+Tepat pada saat itu, Seraphina Quilter muncul di pintu belakang aula. Dia tampak lebih tenang, mungkin setelah sesi merajut yang produktif. Namun, ketika matanya tertuju pada Agi yang berdiri di samping proyektor, memegang sisa gulungan dasi kupu-kupu polkadot oranye-hijau, ekspresinya berubah drastis. Itu bukan lagi wajah kritikus film yang letih, tapi wajah seseorang yang melihat hantu dari masa lalu yang sangat spesifik dan penuh warna.
+
+"Dasi itu..." bisiknya, suaranya bergetar. Para penonton, yang kini perhatiannya tertuju pada drama baru ini, terdiam.
+
+Seraphina berjalan perlahan ke tengah aula. "Dasi itu," katanya lebih keras, "dasi yang sama..." Matanya berkaca-kaca. "Bertahun-tahun yang lalu," dia memulai, suaranya kini bergema di keheningan aula, "Saya adalah asisten pesulap terhebat di generasi saya, The Great Flambini. Kami berada di puncak karir kami. Suatu malam, di pertunjukan terbesar kami, trik pamungkasnya adalah membuat seekor marmut langka dari Andes menghilang dari dalam topi tinggi yang dilapisi beludru... sambil mengenakan dasi kupu-kupu keberuntungannya."
+
+Dia menunjuk ke arah dasi di tangan Agi. "Dasi itu. Polkadot oranye dan hijau limau. Tapi marmut itu... dia terlalu antusias. Dia menggigit dasinya tepat saat Flambini mengucapkan mantra palsunya. Dasi itu terlepas, tersangkut di mekanisme topi, menyebabkan seluruh alat peraga macet dan kemudian... meledak. Bukan ledakan besar, lebih seperti semburan confetti dan pegas yang memalukan. Marmut itu selamat, tapi mendarat di atas tumpukan kartu remi Bicycle Standard Issue yang sudah disiapkan untuk trik berikutnya. Sejak saat itu," Seraphina menarik napas dalam-dalam, "Saya tidak tahan melihat dasi polkadot itu... atau kartu remi standar. Dan marmut... yah, hubungan kami menjadi rumit."
+
+Pengakuan itu menggantung di udara. Tiba-tiba, banyak hal menjadi jelas: alergi kartu remi, obsesi pada kejujuran marmut, penolakannya terhadap film Agi karena kucingnya terlalu 'meyakinkan' seperti marmut Andes sial itu. Informasi baru ini mengubah segalanya. Film-film yang dia tolak, kritikannya yang aneh – semuanya kini terlihat dalam cahaya yang berbeda, cahaya polkadot oranye dan hijau limau.
+
+Magnus Magnifico, melihat kesempatan untuk merebut kembali panggung, melangkah maju. "Luar biasa! Sungguh pengungkapan yang dramatis! Dan Anda, anak muda!" katanya pada Agi. "Tindakan Anda memperbaiki proyektor dengan... eh... dasi itu... adalah pertunjukan sulap improvisasi paling berani yang pernah saya lihat! Itu menunjukkan semangat sejati FFTLBI: menggunakan apa pun yang ada untuk menciptakan keajaiban, atau setidaknya mencegah bencana total!"
+
+Para juri lain, yang jelas tidak tahu harus berbuat apa, saling pandang dan mengangguk setuju. Mereka dengan cepat berunding dan mengumumkan penghargaan baru yang dibuat di tempat: "Penghargaan Keberanian Teknis Tak Terduga dalam Menghadapi Krisis Proyeksi", yang diberikan kepada Agamemnon Puspawarna.
+
+Agi menerima piala kecil berbentuk kunci inggris berlapis emas palsu dengan perasaan campur aduk. Filmnya gagal, tapi dia menghentikan kekacauan dengan aksesori fesyen yang mengerikan. Seraphina, setelah katarsis publiknya, mengumumkan pengunduran dirinya dari dunia penjurian film sulap dan rencananya untuk membuka toko roti khusus kue berbentuk kartu remi (tapi bukan Bicycle Standard Issue).
+
+Saat festival berakhir dan para peserta membubarkan diri, meninggalkan aroma marmut dan ambisi yang hancur, Agi memandang mesin penjual dasi kupu-kupu itu. Mungkin, pikirnya, kejutan yang dapat diprediksi bukanlah oksimoron. Mungkin itu hanya cara alam semesta memberitahu Anda bahwa bahkan dalam kekacauan paling absurd sekalipun, selalu ada dasi kupu-kupu polkadot yang menunggu untuk menyelamatkan (atau merusak) hari Anda. Dan narator cerita ini? Dia sedang sibuk meyakinkan marmut-marmutnya bahwa dasi polkadot itu tidak akan kembali. Setidaknya, tidak sampai festival tahun depan.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a dilapidated former hat factory/marmot adoption center hosting a film festival. In the center, a young, flustered filmmaker (Agamemnon Puspawarna) is frantically stuffing a garish orange and green polka-dot bow tie into a smoking, sparking film projector. Nearby, a stern-looking older woman judge (Seraphina Quilter) is having a dramatic flashback, clutching her chest as she stares at the bow tie. In the background, confused attendees in bizarre magician-themed attire watch, some pigeons wearing tiny filmmaker berets are perched on rafters looking conspiratorial, and several marmots peek out from cages, one holding a tiny protest sign reading 'Better Hay Conditions Now!'. The lighting is dramatic and slightly malfunctioning. Style: Whimsical, slightly dark humor, detailed cartoonish realism like Terry Gilliam meets Quentin Blake."

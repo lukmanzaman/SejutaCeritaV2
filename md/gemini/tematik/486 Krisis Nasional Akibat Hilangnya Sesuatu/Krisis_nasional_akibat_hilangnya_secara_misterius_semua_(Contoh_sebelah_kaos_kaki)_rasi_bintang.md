@@ -1,0 +1,91 @@
+# Fenomena Firmamen Fana
+
+Malam itu dimulai seperti malam-malam lainnya di negeri yang, sejujurnya, tidak terlalu peduli pada apa yang terjadi di atas kepalanya selama tidak hujan es seukuran durian atau satelit mata-mata negara tetangga jatuh menimpa kebun singkong Pak RT. Namun, malam ini berbeda. Berbeda dalam artian yang sangat spesifik dan membingungkan: langit, tempat di mana bintang-bintang biasanya berkumpul membentuk pola-pola yang dikenali oleh para pelaut kuno, peramal nasib modern, dan pasangan muda yang kehabisan ide kencan, tampak... kosong. Bukan mendung. Bukan berawan. Hanya... kosong. Polos seperti kanvas pelukis yang mengalami demotivasi akut.
+
+Reaksi pertama, tentu saja, adalah ketidakpercayaan kolektif. Orang-orang mengucek mata, membersihkan kacamata, bahkan ada yang mencoba menggoyangkan kepala kalau-kalau pemandangan itu hanya efek samping dari makan malam yang terlalu pedas. Para astronom di Observatorium Nasional Gunung Menguap, sebuah institusi yang lebih terkenal karena kualitas kantinnya daripada penemuan astronomisnya, awalnya mengira teleskop utama mereka, si "Teropong Perkasa 3000" (yang sebenarnya model tahun 70-an dengan nama yang terlalu optimis), mengalami keretakan lensa atau mungkin dimasuki oleh koloni semut yang ambisius.
+
+Namun, ketika laporan serupa mulai membanjiri dari seluruh penjuru negeri – dari nelayan di pesisir utara yang tiba-tiba tidak tahu arah pulang selain mengandalkan insting dan bau ikan asin dari pelabuhan, hingga para penulis kolom horoskop yang mendadak kehilangan sumber penghasilan utama mereka – barulah kepanikan ringan mulai merayap. Ini bukan sekadar malam tanpa bintang biasa. Ini adalah Absennya Totalitas Formasi Surgawi Skala Nasional. Setidaknya, itulah istilah yang nantinya akan dipakai dalam memo internal pemerintah yang bocor ke publik dan menyebabkan lebih banyak kebingungan daripada pencerahan.
+
+## Komite dan Kopi yang Meragukan
+
+Di jantung ibu kota, di dalam gedung Kementerian Urusan Langit Malam dan Fenomena Tak Terjelaskan (MULMFETT) – sebuah kementerian yang keberadaannya sering dipertanyakan bahkan oleh pegawainya sendiri – suasana jauh dari tenang. Menteri Ratna Permatasari, seorang wanita dengan ambisi politik sebesar lubang hitam dan pemahaman sains setipis lapisan ozon di atas kawasan industri, sedang mondar-mandir di ruangannya. Karpet Persia mahalnya menjadi saksi bisu langkah-langkah gusarnya, sementara kucing kesayangannya, seekor makhluk berbulu angkuh bernama Sirius Blackhole, tertidur pulas di atas tumpukan dokumen berlabel "SANGAT SEGERA (JIKA SEMPAT)".
+
+"Ini bencana!" seru Ibu Ratna, lebih ditujukan pada potret dirinya sendiri yang tergantung di dinding daripada kepada asisten pribadinya yang pucat pasi. "Bagaimana mungkin SEMUA rasi bintang hilang? Semuanya? Bahkan Crux yang tidak terlalu menarik itu? Ini akan merusak citra pariwisata malam kita! Belum lagi dampaknya pada industri ramal-meramal nasional!"
+
+Asistennya, seorang pemuda kurus bernama Dodo yang sepertinya ditakdirkan untuk selalu berada di tempat yang salah pada waktu yang salah, hanya bisa mengangguk gugup. "Sudah kami cek, Bu Menteri. Laporan dari Observatorium Nasional Gunung Menguap mengkonfirmasi... kekosongan visual absolut di sektor langit yang seharusnya terisi."
+
+"Observatorium itu," dengus Ibu Ratna. "Kepala observatoriumnya siapa sekarang? Si Profesor... Aris, ya? Yang lebih sering terlihat mengamati pola jamur di dinding kantornya daripada benda langit?"
+
+"Profesor Aris Munandar, Bu. Betul. Beliau sudah kami hubungi. Respons pertamanya adalah menanyakan apakah ini semacam lelucon praktis dari departemen sebelah."
+
+Ibu Ratna menghela napas panjang, suara yang mirip dengan ban kempes perlahan. "Baiklah. Tidak ada pilihan lain. Bentuk komite! Segera! Namakan... Komite Investigasi Absennya Formasi Firmamen! KIAFF! Kedengarannya penting dan kompeten, kan?"
+
+Dodo mencatat dengan panik. "Siapa saja anggotanya, Bu?"
+
+"Masukkan Profesor Aris itu, tentu saja. Kita butuh 'ahli'. Lalu beberapa orang dari departemen lain yang sedang tidak sibuk – bagian Meteorologi mungkin? Atau bagian Pengadaan Alat Tulis Kantor? Mereka pasti punya banyak waktu luang. Dan jangan lupa perwakilan dari Asosiasi Astrolog Amatir Nasional, biar mereka merasa dilibatkan. Rapat pertama besok pagi. Pastikan ada kopi dan biskuit yang layak. Ini krisis nasional, kita harus terlihat serius."
+
+Dan begitulah KIAFF lahir, sebuah entitas birokrasi baru yang tujuannya sejelas lumpur setelah hujan badai. Rapat pertamanya, seperti yang sudah bisa diduga, lebih banyak dihabiskan untuk memperdebatkan akronim KIAFF (apakah 'F' terakhir berarti Firmamen atau Fenomena?) dan jenis biskuit yang paling representatif untuk semangat investigasi (diputuskan biskuit rasa jahe, karena dianggap 'menghangatkan suasana yang dingin').
+
+Sementara itu, Profesor Aris Munandar, Kepala Observatorium Nasional Gunung Menguap, menerima undangan rapat KIAFF dengan antusiasme setara undangan untuk menjalani pemeriksaan gigi tanpa bius. Beliau adalah seorang pria paruh baya dengan rambut yang tampaknya menyerah pada gravitasi bertahun-tahun lalu dan kecintaan mendalam pada tidur siang serta misteri mengapa sendok di kantin observatorium selalu ada yang bengkok satu. Kehilangan rasi bintang? Merepotkan, tentu saja. Tapi tidak lebih merepotkan daripada fakta bahwa persediaan teh melati favoritnya di dapur hampir habis.
+
+"Rasi bintang hilang?" gumamnya pada Dr. Lintang, wakilnya yang jauh lebih muda dan bersemangat (dan satu-satunya orang di observatorium yang benar-benar tahu cara menyalakan Teropong Perkasa 3000). "Aneh sekali. Kau yakin bukan karena lensa Teropong Perkasa kotor lagi? Terakhir kali kan ternyata ada sarang laba-laba seukuran kepalan tangan di dalamnya."
+
+Dr. Lintang menghela napas. "Sudah saya cek tiga kali, Prof. Bersih. Langitnya memang... kosong. Tidak ada pola. Tidak ada bintang yang cukup terang untuk membentuk apapun. Seperti seseorang menghapusnya dengan penghapus kosmik raksasa."
+
+Profesor Aris mengangguk pelan, matanya menerawang ke luar jendela, fokus pada sekelompok burung gereja yang sedang berebut remah roti. "Penghapus kosmik, ya? Menarik. Mungkin itu ada hubungannya dengan sendok bengkok di kantin."
+
+Dr. Lintang memutuskan untuk tidak menanggapi.
+
+## Investigasi Absurd dan Proyektor Terlupakan
+
+Rapat-rapat KIAFF berjalan persis seperti yang diharapkan oleh siapapun yang pernah terjebak dalam labirin birokrasi: panjang, penuh jargon, minim hasil. Teori-teori bermunculan seperti jamur di musim hujan, masing-masing lebih fantastis dari sebelumnya. Ada yang menduga ini ulah alien kolektor pola, ada yang menyalahkan fenomena kuantum langka yang hanya bisa dijelaskan dengan persamaan matematika sepanjang tiga halaman, dan perwakilan Asosiasi Astrolog Amatir Nasional bersikeras ini adalah pertanda bahwa seluruh negeri harus segera mengganti tanggal lahir mereka sesuai dengan kalender Suku Maya yang baru ditemukan (dan mungkin sedikit dimodifikasi).
+
+Profesor Aris biasanya duduk di sudut ruangan, kadang-kadang membuat sketsa sendok bengkok di buku catatannya, kadang-kadang tertidur dengan mata setengah terbuka. Ibu Ratna memimpin rapat dengan gaya seorang konduktor orkestra yang kehilangan partitur musiknya, sibuk mengarahkan diskusi ke arah yang tidak jelas sambil memastikan kopinya – Kopi Luwak Nebula X, merek super premium yang harganya bisa membeli teleskop kecil – selalu terisi penuh. Kopi ini, menurut gosip di kementerian, adalah rahasia energi Ibu Ratna yang tak pernah habis, meskipun efek sampingnya termasuk kecenderungan untuk melihat pola-pola aneh pada grafik anggaran yang membosankan. Detail ini, tentu saja, dianggap tidak relevan oleh hampir semua orang, termasuk narator yang saat itu lebih tertarik pada motif dasi salah satu anggota komite yang tampak seperti peta sistem kereta bawah tanah kota yang belum pernah ada.
+
+Di tengah kekacauan terorganisir ini, ada satu suara yang mencoba menawarkan perspektif berbeda, namun tenggelam dalam hiruk-pikuk birokrasi. Bambang "Bamz" Sutopo, teknisi junior dari Observatorium Nasional Gunung Menguap yang diperbantukan ke KIAFF (lebih karena dia satu-satunya yang tahu cara memperbaiki mesin fotokopi rewel di kantor MULMFETT), adalah seorang pemuda pendiam dengan kacamata tebal dan kecintaan pada teori konspirasi yang melibatkan reptilian pengendali pikiran dan pemerintah bayangan yang mengatur jadwal hujan.
+
+Bamz adalah orang pertama yang menyadari sesuatu yang ganjil, bukan di langit, tapi di bumi. Beberapa bulan sebelum krisis, pemerintah meluncurkan Proyek "Langit Jernih Selamanya", sebuah inisiatif ambisius (baca: mahal dan tidak perlu) dari Ibu Ratna untuk memasang jaringan proyektor super canggih di seluruh negeri. Tujuannya? Untuk memproyeksikan gambar langit malam yang "ideal" dan bebas polusi cahaya, terutama di kota-kota besar, demi meningkatkan pariwisata dan "kesejahteraan visual warga". Proyek ini sempat menuai kritik karena dianggap pemborosan, tapi Ibu Ratna berhasil meloloskannya dengan presentasi PowerPoint yang memukau (dan mungkin sedikit dibantu oleh efek Kopi Luwak Nebula X).
+
+Bamz, saat mencoba memperbaiki proyektor presentasi yang rusak di ruang rapat KIAFF (yang kebetulan modelnya sama persis dengan proyektor "Langit Jernih Selamanya"), menyadari sesuatu. Proyektor itu memiliki preset default yang aneh: sebuah gambar latar belakang berupa langit malam yang benar-benar kosong, tanpa bintang sama sekali. Gambar itu sangat realistis, dimaksudkan sebagai kanvas dasar sebelum data bintang "dimuat". Bamz mencoba menyampaikan temuannya ini dalam bentuk laporan, lengkap dengan diagram dan penjelasan teknis. Sayangnya, laporannya ditolak oleh sekretariat KIAFF karena tidak memenuhi standar format rangkap tujuh dengan margin kiri 4 cm dan kanan 3 cm, serta penggunaan font Comic Sans yang dianggap "kurang memiliki gravitasi ilmiah".
+
+Sementara itu, Profesor Aris, dalam upayanya menghindari rapat KIAFF berikutnya dengan alasan "perlu mengkalibrasi ulang posisi duduk kursi kantornya", secara tidak sengaja menumpahkan teh melatinya ke salah satu instrumen tua di observatorium. Saat membersihkannya dengan lap yang sudah agak kusam, pandangannya tanpa sengaja tertuju pada gedung tinggi di seberang jalan. Di atap gedung itu, salah satu unit proyektor "Langit Jernih Selamanya" tampak berkedip-kedip aneh, mengeluarkan cahaya pucat yang seharusnya tidak ada di siang hari. Profesor Aris mengernyit. "Aneh," gumamnya. "Seperti ada yang salah dengan... ah, sudahlah. Waktunya makan siang."
+
+Narator, yang seharusnya fokus pada plot utama, malah jadi teringat pada rasa Kopi Luwak Nebula X yang konon katanya mirip campuran cokelat hitam, tanah basah setelah hujan, dan sedikit rasa penyesalan eksistensial ringan. Harganya yang selangit membuatnya menjadi simbol status di kalangan pejabat tinggi, meskipun tidak ada yang benar-benar yakin apakah rasanya sepadan atau hanya sugesti akibat label harga. Detail ini, sekali lagi, tampak tidak penting, namun entah mengapa terus muncul di benak.
+
+## Klimaks di Ruang Rapat yang Pengap
+
+Krisis mencapai puncaknya seminggu kemudian. Publik semakin resah. Industri pariwisata malam benar-benar lumpuh. Peramal nasib mulai beralih profesi menjadi motivator atau penjual obat herbal. Ibu Ratna, di bawah tekanan media dan atasannya, memutuskan untuk mengadakan rapat darurat KIAFF. Kali ini, harus ada solusi. Atau setidaknya, kambing hitam yang meyakinkan.
+
+Ruang rapat terasa lebih pengap dari biasanya. Udara dipenuhi aroma keputusasaan, biskuit jahe yang mulai basi, dan tentu saja, Kopi Luwak Nebula X Ibu Ratna yang baru diseduh. Semua anggota KIAFF hadir, wajah mereka tegang. Bambang mencoba mengangkat tangan, ingin sekali lagi menjelaskan teorinya tentang proyektor, tapi Ibu Ratna keburu menggebrak meja.
+
+"Baiklah, rekan-rekan!" serunya dengan suara yang dipaksakan ceria. "Waktunya untuk berpikir out of the box! Atau mungkin out of the atmosphere? Ada ide cemerlang? Profesor Aris? Anda tampak... terjaga?"
+
+Profesor Aris, yang sebenarnya sedang mempertimbangkan apakah pola serat kayu di meja rapat membentuk rasi bintang baru atau hanya noda kopi lama, sedikit tersentak. "Eh? Ide? Tentu. Mungkin... kita perlu memeriksa kembali apakah bintang-bintang itu benar-benar hilang, atau hanya sedang... bersembunyi? Mungkin mereka malu?"
+
+Sebelum ada yang sempat menanggapi ide yang kurang membantu itu, sebuah insiden kecil namun krusial terjadi. Ibu Ratna, dalam gestur antusias menjelaskan "strategi komunikasi krisis multi-platform"-nya, tanpa sengaja menyenggol cangkir Kopi Luwak Nebula X miliknya. Cangkir itu terlempar, dan isinya yang berwarna cokelat pekat dan berharga mahal tumpah, mengenai satu-satunya benda elektronik yang sedang aktif di ruangan itu: proyektor presentasi rusak yang sedang coba diperbaiki Bambang di sudut ruangan.
+
+Terjadi korsleting singkat. Asap tipis berbau aneh – campuran plastik terbakar dan aroma kopi yang sangat mahal – mengepul dari proyektor. Lalu, dengan suara mendesis terakhir, lensa proyektor itu menyala redup, memproyeksikan sebuah gambar buram ke langit-langit ruangan yang putih kusam.
+
+Semua orang terdiam, menatap ke atas. Di sana, di langit-langit, tampak siluet tiga bintang berjajar yang samar namun familiar, dengan beberapa bintang lain di sekitarnya membentuk pola yang tidak salah lagi: Sabuk Orion. Terdistorsi, berkedip-kedip, dan sedikit miring, tapi jelas itu Orion.
+
+Keheningan pecah oleh suara Bambang. "Itu... itu preset default nomor dua di proyektor ini," katanya, suaranya sedikit bergetar karena campuran antara kegembiraan dan ketakutan akan dimarahi karena proyektor rusak. "Setelah layar kosong, ada beberapa contoh pola bintang untuk kalibrasi..."
+
+Mata semua orang beralih dari langit-langit ke Bambang, lalu ke proyektor yang berasap, lalu ke Ibu Ratna yang wajahnya memerah padam, lalu kembali ke langit-langit. Pemahaman mulai merayap masuk, lambat laun namun tak terhindarkan, seperti air merembes melalui atap bocor.
+
+## Resolusi yang Memalukan dan Langit yang Biasa Lagi
+
+Penjelasan selanjutnya terasa seperti adegan dalam komedi situasi yang canggung. Bambang, akhirnya mendapat kesempatan bicara, menjelaskan teorinya tentang malfungsi massal proyektor "Langit Jernih Selamanya" di seluruh negeri. Entah bagaimana, karena update software yang gagal atau mungkin karena tegangan listrik yang tidak stabil akibat terlalu banyak warga menyalakan penanak nasi bersamaan saat jam makan malam, semua proyektor itu secara serempak kembali ke pengaturan default-nya: memproyeksikan gambar langit malam kosong yang hiper-realistis, secara efektif menutupi pemandangan langit asli. Bintang-bintang tidak pernah hilang. Mereka hanya tertutup oleh ilusi teknologi yang terlalu canggih untuk kebaikannya sendiri.
+
+Ibu Ratna, setelah beberapa saat terdiam membeku, dengan cepat menguasai diri. Dengan kemampuan politik yang hanya bisa diasah oleh pengalaman bertahun-tahun menghadapi situasi memalukan, dia segera berdiri dan mengumumkan kepada komite (dan kemudian kepada pers) bahwa KIAFF telah berhasil "memecahkan misteri" melalui "pendekatan investigasi non-konvensional" dan "sinergi lintas-disiplin". Solusinya? Sebuah "penyesuaian teknis skala nasional" yang melibatkan... mematikan semua proyektor "Langit Jernih Selamanya".
+
+Malam itu, setelah instruksi darurat dikeluarkan melalui semua saluran komunikasi resmi (dan tidak resmi, termasuk grup WhatsApp ibu-ibu kompleks), proyektor-proyektor itu pun dimatikan satu per satu. Dan perlahan, seperti tirai yang terbuka, bintang-bintang asli kembali muncul di langit malam. Tidak secerah atau sebebas polusi seperti yang diproyeksikan, tapi nyata. Para nelayan bisa kembali bernavigasi (meskipun sebagian besar sudah beralih ke GPS), para astrolog kembali sibuk meramal (dengan sedikit penyesuaian karena "pergeseran kosmik sementara"), dan pasangan muda kembali memiliki alasan untuk menatap ke atas dalam keheningan yang sedikit canggung.
+
+Krisis nasional berakhir bukan dengan ledakan, tapi dengan suara 'klik' jutaan saklar proyektor yang dimatikan.
+
+Kehidupan kembali normal, atau setidaknya senormal mungkin di negeri itu. Profesor Aris Munandar kembali ke rutinitasnya mengamati jamur dan mencari sendok bengkok, sesekali bertanya-tanya apakah Kopi Luwak Nebula X benar-benar bisa membuat orang melihat pola bintang di langit-langit. Bambang "Bamz" Sutopo, alih-alih mendapat penghargaan, dipindahkan ke bagian pengarsipan formulir rangkap delapan, tempat bakatnya dalam kerumitan birokrasi dianggap lebih berguna. Ibu Ratna Permatasari meluncurkan proyek baru yang ambisius: "Program Optimalisasi Intensitas Cahaya Matahari Pagi" (POICMP), yang detailnya masih sangat dirahasiakan. Kopi Luwak Nebula X diam-diam ditarik dari daftar pasokan kementerian karena "evaluasi ulang profil sensorik dan potensi efek visual minor".
+
+Langit malam kembali seperti semula, penuh bintang yang berkelip acak, membingungkan, dan sama sekali tidak peduli pada kepanikan singkat yang mereka sebabkan (atau lebih tepatnya, yang disebabkan oleh ketidakhadiran mereka yang salah kaprah) di salah satu sudut kecil galaksi yang tidak terlalu penting. Sebuah pengingat yang berkelip-kelip bahwa terkadang, solusi untuk masalah terbesar seringkali tersembunyi di tempat yang paling jelas, tepat di depan mata kita, atau dalam kasus ini, diproyeksikan secara tidak sengaja oleh teknologi yang terlalu pintar dan kopi yang terlalu mahal.
+
+---
+
+**Illustration:** "A dimly lit, overly bureaucratic committee room. In the center, a malfunctioning, smoking projector is casting a faint, distorted image of the Orion constellation onto the ceiling. Around a large table, several bewildered officials in suits stare upwards in stunned silence. One official, Ibu Ratna, looks particularly flustered, with spilled expensive coffee pooling around the base of the projector. A nerdy young technician, Bambang, stands beside the projector, nervously pointing at it. In the corner, Professor Aris looks half-asleep but vaguely intrigued by the projected stars. The overall mood is one of absurd, anti-climactic realization. Style: detailed cartoonish realism with a touch of satirical exaggeration."

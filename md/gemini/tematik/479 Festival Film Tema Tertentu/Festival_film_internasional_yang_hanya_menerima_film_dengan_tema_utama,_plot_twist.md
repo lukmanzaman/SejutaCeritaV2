@@ -1,0 +1,121 @@
+# Festival Piala Presipitasi Kejutan Internasional
+
+Dunia perfilman, bagi mereka yang cukup malang untuk memperhatikannya secara saksama, adalah ekosistem yang aneh. Ia dipenuhi makhluk-makhluk nokturnal yang bertahan hidup dengan kafein dan validasi eksternal, berkerumun di ruang-ruang gelap untuk menonton gambar bergerak sambil berpura-pura memahami "pesan"-nya. Namun, bahkan dalam standar industri yang sudah cukup melenceng dari kewarasan ini, Festival Film Piala Presipitasi Kejutan Internasional (FFPPKI) menempati ceruknya sendiri yang begitu spesifik, begitu absurd, sehingga keberadaannya saja sudah merupakan semacam lelucon kosmik yang ditulis oleh komite birokrat yang kelebihan minum teh basi.
+
+FFPPKI, yang tahun ini diadakan di sebuah hanggar Zeppelin bekas yang terkenal karena akustiknya yang membingungkan dan kecenderungannya menarik kawanan burung camar pencuri dompet saat musim kawin, memiliki satu aturan emas yang terukir (secara harfiah, pada plakat kuningan yang sedikit miring di pintu masuk) di atas segalanya: setiap film yang masuk harus memiliki "plot twist" sebagai tema utamanya. Bukan sekadar mengandung plot twist, oh tidak, itu terlalu mudah, terlalu dangkal bagi para kurator FFPPKI yang memandang rendah narasi linear seperti seorang filsuf memandang instruksi perakitan furnitur. Film tersebut harus, dalam esensinya, tentang plot twist itu sendiri. Jiwanya, napasnya, tujuan keberadaannya haruslah sebuah kejutan naratif yang membingungkan.
+
+Bagaimana sebuah film bisa menjadikan "plot twist" sebagai tema utamanya adalah pertanyaan yang telah menyebabkan banyak sutradara berbakat (dan beberapa yang tidak terlalu berbakat tetapi sangat gigih) mengalami kerontokan rambut dini dan kecanduan pada minuman energi rasa acar. Beberapa mencoba film meta di mana karakternya sadar mereka berada dalam film yang akan memiliki plot twist. Yang lain membuat dokumenter tentang sejarah plot twist terkenal, yang kemudian (tentu saja) memiliki plot twist di akhir. Ada pula yang nekat membuat film bisu hitam-putih berdurasi empat jam tentang bentuk geometris yang tiba-tiba berubah warna, mengklaimnya sebagai "representasi visual murni dari disrupsi ekspektasi." Kebanyakan ditolak dengan formulir penolakan standar yang sopan namun tegas, dicetak pada kertas berwarna salmon yang anehnya beraroma seperti kekecewaan.
+
+Di tengah hiruk pikuk inilah kita menemukan Pak Sobirin, seorang pria paruh baya dengan kumis yang tampak selalu sedikit tidak sinkron dengan sisa wajahnya dan kecenderungan untuk berbicara kepada benda mati ketika stres. Pak Sobirin bukanlah sutradara dalam pengertian tradisional. Dia lebih seperti seorang kolektor momen kebetulan yang kadang-kadang berhasil merekamnya. Film terbarunya, "Dialog Dini Hari Dengan Mutiara Tapioka," diterima di FFPPKI lebih karena serangkaian kesalahpahaman birokrasi yang melibatkan formulir aplikasi rangkap tiga yang ternoda kopi, petugas magang yang mengantuk, dan penempatan koma desimal yang salah secara krusial pada kolom "Indeks Kejutan Naratif Intrinsik".
+
+Pak Sobirin sendiri tidak yakin filmnya punya plot twist, apalagi menjadikannya tema utama. Film itu, sejujurnya, adalah 90 menit rekaman close-up mutiara tapioka yang mendidih perlahan dalam panci di dapurnya pada pukul 3 pagi, diiringi gumaman filosofisnya sendiri tentang makna gelembung dan sifat sementara dari kekenyalan. Dia membuatnya saat insomnia parah setelah menonton maraton acara memasak Swedia. Entah bagaimana, panitia FFPPKI, mungkin dalam upaya putus asa untuk memenuhi kuota atau mungkin karena interpretasi avant-garde yang tidak disengaja, melihat sesuatu yang "sangat mengganggu struktur naratif konvensional" di dalamnya.
+
+"Mungkin mereka pikir tapiokanya akan berubah jadi emas?" gumam Sobirin pada penghapus pensil berbentuk ubi jalar kesayangannya, yang selalu dibawanya di saku kemeja. Penghapus itu, sebuah benda karet berwarna oranye pucat dengan detail akar serabut yang anehnya akurat, adalah satu-satunya pendengar yang tidak pernah menyela. "Atau mungkin pancinya yang tiba-tiba terbang ke bulan? Aku tidak ingat merekam itu."
+
+## Kehangaran Semu Sebuah Hanggar Zeppelin
+
+Hanggar Zeppelin tua yang menjadi lokasi FFPPKI tahun ini adalah bangunan yang mengesankan sekaligus menyedihkan. Rangkanya yang keriput menjulang ke langit mendung seperti kerangka ikan paus purba yang terdampar. Di dalamnya, ruang bergema dengan cara yang membuat bisikan terdengar seperti teriakan dan teriakan terdengar seperti suara AC rusak. Panitia telah berusaha menghiasnya dengan spanduk-spanduk berwarna cerah yang ironisnya hanya menonjolkan betapa kelabunya tempat itu, dan beberapa instalasi seni modern yang tampak seperti tumpukan sampah industri yang diberi judul pretensius.
+
+Tokoh sentral dalam pusaran keanehan ini adalah Ketua Dewan Juri, Ibu Seruni Puspitarini III. Beliau adalah seorang wanita dengan postur tubuh kaku, gaya rambut disasak tinggi yang menentang gravitasi (dan mungkin beberapa hukum fisika lainnya), dan sepasang kacamata berbingkai tanduk yang tampaknya secara permanen bertengger di ujung hidungnya, memberinya aura penghakiman abadi. Garis keturunannya, konon, bisa ditelusuri kembali ke pustakawan pertama arsip nasional yang terkenal karena menciptakan sistem katalogisasi yang begitu rumit sehingga tidak ada orang lain selain dirinya yang bisa menggunakannya. Ibu Seruni membawa warisan kebingungan terstruktur ini ke dalam penjurian FFPPKI.
+
+"Kriteria utama kita tahun ini," Ibu Seruni mengumumkan pada konferensi pers pembukaan, suaranya menggema aneh di hanggar, "adalah 'resonansi meta-tekstual dari inversi paradigmatik'. Sederhananya," lanjutnya, melihat ke sekeliling pada wajah-wajah bingung para jurnalis dan pembuat film, "kami mencari film di mana plot twist bukan hanya terjadi, tetapi menjadi alasan film itu ada. Plot twist harus bernapas, hidup, mungkin bahkan membayar pajak jika yurisdiksinya memungkinkan. Ia harus mempertanyakan sifat narasi itu sendiri sambil, idealnya, juga memberikan komentar halus tentang kondisi manusia pasca-industri atau, minimal, nasib tragis kaus kaki yang hilang di mesin cuci."
+
+Keheningan yang mengikuti penjelasannya begitu pekat sehingga orang bisa mendengar suara Pak Sobirin tanpa sengaja menjatuhkan penghapus ubi jalarnya.
+
+Saingan utama Pak Sobirin, setidaknya di atas kertas dan dalam benak para kritikus film yang suka istilah-istilah muluk, adalah Glondong Pranoto. Glondong adalah tipe sutradara yang percaya bahwa lebih banyak lebih baik, terutama jika 'lebih banyak' itu berarti ledakan, efek khusus murahan, dan plot twist yang ditumpuk seperti panekuk di restoran cepat saji. Film andalannya tahun ini berjudul "Ledakan Cangkir Teh: Sebuah Metafora Kehidupan yang Dalam Sekali," yang kabarnya menampilkan tidak kurang dari tujuh belas plot twist berbeda dalam sepuluh menit pertama, termasuk pengungkapan bahwa cangkir teh itu sebenarnya adalah alien yang menyamar, tehnya adalah portal ke dimensi lain, dan sendok tehnya adalah pewaris takhta kerajaan yang hilang.
+
+"Film Sobirin itu?" Glondong mendengus kepada rombongan pengagumnya (yang sebagian besar dibayar per jam), sambil menyesuaikan syal sutra ungunya. "Tentang tapioka? Astaga. Mungkin plot twist-nya adalah penonton menyadari mereka baru saja membuang 90 menit hidup mereka. Seni saya, di sisi lain," ia menghela napas dramatis, "menantang persepsi. Ini adalah simfoni kejutan!"
+
+Sementara itu, Pak Sobirin sedang berjuang dengan formulir lain – formulir permintaan akses toilet prioritas karena kandung kemihnya yang "sensitif terhadap tekanan atmosfer hanggar Zeppelin." Formulir itu membutuhkan tiga tanda tangan, sidik jari jempol kaki kiri, dan esai singkat tentang pentingnya hidrasi dalam proses kreatif. Narator cerita ini, yang kebetulan sedang mengantri di belakang Pak Sobirin untuk meminta formulir keluhan tentang suhu ruangan yang tidak konsisten, mulai merasa bahwa mungkin film tapioka itu punya peluang. Bukan karena bagus, tentu saja tidak, tapi karena dalam festival seaneh ini, kewarasan relatif Glondong Pranoto justru bisa menjadi kelemahannya. FFPPKI sepertinya tidak tertarik pada kejutan yang bisa diprediksi; ia mendambakan jenis kebingungan fundamental yang hanya bisa ditawarkan oleh seseorang yang dengan tulus percaya pada potensi dramatis pati singkong.
+
+Oh, dan ngomong-ngomong soal formulir, ada rumor samar yang beredar tentang juri tamu rahasia, seorang tokoh legendaris dari dunia perfilman bawah tanah Estonia yang konon hanya berkomunikasi melalui interpretasi mimpi. Namanya, Juhan Viskikõri, dibisikkan dengan nada hormat dan sedikit ketakutan. Kehadirannya diharapkan akan menambah lapisan ketidakpastian yang sudah cukup tebal dalam proses penjurian. Ini, pikir narator, mungkin akan menjadi kunci festival ini. Atau mungkin juga tidak. Sulit untuk yakin tentang apa pun di tempat di mana arah angin bisa mengubah favorit pemenang penghargaan.
+
+## Sandiwara Penjurian dan Sabotase Subtil
+
+Proses penjurian FFPPKI adalah sebuah pertunjukan tersendiri, sebuah balet birokrasi dan interpretasi subjektif yang membuat sidang pengadilan paling rumit tampak seperti permainan tebak gambar anak-anak. Ibu Seruni Puspitarini III memimpin sidang di sebuah ruangan kecil di belakang panggung utama, yang sebelumnya berfungsi sebagai ruang penyimpanan pelampung darurat Zeppelin (beberapa pelampung kempes masih teronggok di sudut, memancarkan aura keputusasaan karet).
+
+Selain Ibu Seruni, dewan juri terdiri dari: Profesor Abednego Lintangpukang, seorang akademisi film yang telah menulis disertasi setebal 800 halaman tentang penggunaan warna beige dalam sinema Skandinavia; Madame Esmeralda Kembangsepatu, mantan penari balet yang kini mengklaim dapat "merasakan" integritas naratif sebuah film melalui getaran lantai; dan Pak Djatmiko (hanya Pak Djatmiko, tanpa gelar atau embel-embel lain), seorang pria tua yang tampaknya tertidur di sebagian besar pemutaran tetapi sesekali terbangun untuk menggumamkan sesuatu tentang kualitas roti lapis di kantin. Keberadaan Juhan Viskikõri, juri tamu misterius dari Estonia, masih belum terkonfirmasi. Kursi kosong dengan plakat namanya diletakkan dengan penuh arti di ujung meja, menambah aura misteri (atau mungkin hanya menunjukkan ketidakefisienan logistik festival).
+
+Penilaian film Glondong Pranoto, "Ledakan Cangkir Teh," berlangsung sengit. Profesor Lintangpukang memuji "penggunaan warna ungu yang provokatif sebagai motif berulang," sementara Madame Kembangsepatu mengeluh bahwa "getaran plot twist ketujuh terasa sedikit... artifisial. Seperti staccato yang dipaksakan." Pak Djatmiko terbangun sejenak untuk bertanya apakah ada yang punya saus sambal ekstra. Ibu Seruni mengetuk-ngetukkan pulpennya dengan irama yang rumit di atas salinan tebal peraturan festival.
+
+"Tujuh belas plot twist," gumam Ibu Seruni, memijat pelipisnya. "Secara kuantitatif mengesankan, Tuan Pranoto. Namun," matanya menyipit di balik kacamata tanduknya, "apakah kuantitas mengalahkan kualitas 'kejutan ontologis'? Apakah penonton benar-benar diubah oleh pengungkapan bahwa gula batu itu adalah mata-mata untuk sindikat pemanis internasional? Atau apakah itu hanya... kebisingan naratif?"
+
+Glondong, yang diizinkan masuk untuk sesi tanya jawab singkat (dan secara mencurigakan membawa keranjang berisi keju edam berbentuk aneh), tampak berkeringat di bawah tatapan tajam Ibu Seruni. Dia mencoba menjelaskan kedalaman filosofis di balik twist nomor dua belas (di mana sendok teh ternyata adalah reinkarnasi dari filsuf abad ke-18), tetapi terganggu oleh suara dengkuran lembut Pak Djatmiko. Upaya Glondong untuk menyogok juri dengan keju tampaknya tidak membuahkan hasil; Profesor Lintangpukang alergi laktosa, Madame Kembangsepatu sedang diet ketat cairan, dan Ibu Seruni hanya menatap keju itu seolah-olah itu adalah pelanggaran terang-terangan terhadap pasal 14 ayat 3b tentang "pengaruh eksternal yang tidak pantas pada proses deliberatif." Kursi kosong Juhan Viskikõri tetap diam membisu, tidak terpengaruh oleh aroma susu fermentasi.
+
+Sementara itu, Pak Sobirin, setelah akhirnya berhasil menyerahkan formulir toiletnya (hanya untuk diberitahu bahwa toilet prioritas sedang diperbaiki dan dia harus menggunakan toilet umum tiga lantai di bawah, di sebelah ruang generator cadangan yang bising), memutuskan untuk mencari udara segar. Dalam kebingungannya menavigasi koridor hanggar yang seperti labirin, dia secara tidak sengaja berakhir di bilik proyeksi tepat saat "Ledakan Cangkir Teh" sedang diputar untuk sesi publik. Proyeksionis, seorang pemuda kurus dengan obsesi aneh pada kacamata 3D model lama, sedang panik karena mesin proyektor tua mengeluarkan suara seperti kucing tersedak.
+
+Tepat ketika adegan klimaks di mana cangkir teh mengungkapkan identitas aliennya akan dimulai, proyektor tersendat. Layar menjadi gelap selama beberapa detik, lalu tiba-tiba menampilkan adegan yang sama sekali berbeda: Glondong Pranoto, mengenakan piyama beruang teddy, sedang berbicara dengan ibunya di telepon, mengeluh bahwa dia kehabisan ide untuk plot twist terakhir dan mungkin akan membuatnya tentang seekor tupai yang bisa merajut. Kemudian layar kembali gelap, dan beberapa detik kemudian, twist alien yang megah muncul seolah tidak terjadi apa-apa.
+
+Pak Sobirin mengerjap. Proyeksionis itu memukul sisi mesin dengan putus asa. "Gulungan salah lagi!" erangnya. "Itu tadi rekaman cadangan dari sesi editing! Seharusnya tidak ada di sini!"
+
+Sobirin mundur perlahan dari bilik proyeksi, pikirannya berputar. Jadi, twist besar Glondong bahkan tidak orisinal dalam konteks filmnya sendiri? Ini terasa seperti... yah, seperti plot twist yang cukup ironis. Dia merogoh sakunya dan mengelus penghapus ubi jalarnya, merasa sedikit lebih tenang. Setidaknya tapiokanya jujur tentang keadaannya yang hanya tapioka.
+
+Narator, yang telah menghabiskan dua puluh menit terakhir mencoba memahami mengapa instalasi seni "Refleksi dalam Aluminium Foil Kusut" dianggap sebagai komentar tentang konsumerisme dan bukan hanya tumpukan sampah, merasa sedikit kasihan pada Glondong. Semua usaha, semua ledakan, semua metafora yang dipaksakan, mungkin akan dikalahkan oleh semangkuk pati mendidih. Ini mulai terasa seperti jenis ironi yang disukai FFPPKI. Fokus pada juri tamu Estonia itu mungkin hanya pengalih perhatian. Mungkin kejutan sebenarnya ada di tempat yang paling tidak diduga: di dasar panci Sobirin.
+
+## Simfoni Gelembung dan Epifani Tapioka
+
+Akhirnya tiba giliran "Dialog Dini Hari Dengan Mutiara Tapioka" untuk diputar di hadapan dewan juri dan segelintir penonton yang paling gigih (atau yang tertidur di kursi mereka dari pemutaran sebelumnya). Keheningan yang canggung memenuhi hanggar saat kredit pembuka yang ditulis tangan dengan spidol hitam muncul di layar. Judulnya saja sudah memancing beberapa tawa tertahan.
+
+Film dimulai. Dan terus berlanjut. Selama sembilan puluh menit berikutnya, penonton disuguhi pemandangan close-up tanpa henti dari mutiara tapioka berwarna gelap yang berputar-putar dalam air mendidih. Tidak ada musik, hanya suara gemericik air dan sesekali gumaman Pak Sobirin di luar layar, mengajukan pertanyaan-pertanyaan seperti, "Apakah gelembung ini mewakili aspirasi kita yang rapuh?" atau "Jika satu mutiara pecah, apakah yang lain merasa kehilangan?" atau "Apakah aku sudah mematikan kompor gas?"
+
+Reaksi di dalam hanggar berkisar dari kebingungan total hingga kantuk berat. Profesor Lintangpukang mencatat sesuatu tentang "palet warna monokromatik yang berani menantang hegemoni visual Technicolor." Madame Kembangsepatu tampak mengerutkan kening, mungkin mencoba merasakan "getaran" tapioka melalui sol sepatunya. Pak Djatmiko jelas tertidur, kepalanya terkulai di bahu penonton di sebelahnya. Glondong Pranoto, yang duduk di barisan depan, terkekeh sinis. Narator sendiri mulai mempertanyakan pilihan karirnya dan merenungkan kemungkinan membuka kedai kopi kecil di daerah terpencil yang tidak memiliki akses internet atau festival film.
+
+Saat kredit akhir (juga ditulis tangan) bergulir, keheningan yang berbeda menyelimuti ruangan. Bukan lagi keheningan canggung, tapi keheningan yang penuh tanda tanya. Apa artinya semua ini? Apakah ini lelucon? Apakah ini seni tingkat tinggi yang terlalu subtil untuk dipahami?
+
+Kemudian, Ibu Seruni Puspitarini III berdiri. Kacamata tanduknya berkilauan di bawah cahaya proyektor yang redup. Dia mengetuk mikrofon dua kali, menghasilkan suara letupan yang membangunkan Pak Djatmiko.
+
+"Para hadirin sekalian, anggota dewan juri yang terhormat," suaranya terdengar jelas, memotong keheningan. "Kita baru saja menyaksikan... sesuatu."
+
+Dia berhenti sejenak, membiarkan ketegangan terbangun. Glondong menyeringai, yakin kemenangan sudah di tangan.
+
+"Selama bertahun-tahun," lanjut Ibu Seruni, "FFPPKI telah mencari definisi puncak dari 'plot twist sebagai tema utama'. Kami telah melihat narasi yang dilipat, dibalik, dipecah, dan direkonstruksi dengan cara yang tak terhitung jumlahnya. Kami pikir kami telah melihat semuanya."
+
+Dia menatap lurus ke arah Pak Sobirin, yang tampak sedang mencoba menyatu dengan kursinya.
+
+"Tetapi film ini," Ibu Seruni mengangkat tangannya ke arah layar yang kini kosong, "film sederhana tentang mutiara tapioka ini... telah mencapai sesuatu yang benar-benar baru. Sesuatu yang radikal."
+
+Keheningan kembali menyelimuti, kali ini penuh antisipasi yang membingungkan.
+
+"Plot twist dalam 'Dialog Dini Hari Dengan Mutiara Tapioka'," Ibu Seruni mengumumkan dengan nada penuh keyakinan, "bukanlah sesuatu yang terjadi di dalam narasi film. Tidak ada pengungkapan mengejutkan tentang identitas tapioka. Tidak ada panci yang meledak."
+
+Dia berhenti lagi, menatap tajam ke sekeliling ruangan. "Plot twist-nya... adalah kita. Penonton."
+
+Suara gumaman kebingungan terdengar di antara penonton.
+
+"Film ini," jelas Ibu Seruni, "dengan kesederhanaannya yang brutal, dengan penolakannya yang keras kepala untuk memberikan resolusi naratif konvensional, memaksa kita untuk menghadapi ekspektasi kita sendiri. Kita masuk mengharapkan cerita, mengharapkan kejutan, mengharapkan sesuatu terjadi. Dan ketika tidak ada yang terjadi – setidaknya tidak dalam pengertian tradisional – kita dibiarkan dengan kekosongan. Dan dalam kekosongan itulah plot twist sebenarnya terungkap: kesadaran bahwa kita telah dipelintir. Ekspektasi kita telah dijungkirbalikkan. Kita datang mencari twist dalam cerita, tetapi film ini memberikan twist pada pengalaman menonton itu sendiri!"
+
+Dia mengambil napas dalam-dalam. "Fokus pada tapioka bukanlah tentang tapioka itu sendiri. Ini adalah cermin! Cermin yang memantulkan kekosongan pencarian kita akan makna dalam pola acak gelembung mendidih! Dan perhatikan," tambahnya, suaranya naik sedikit, "bagaimana formasi gelembung tampak merespons perubahan halus dalam tekanan udara hanggar – detail kecil yang mungkin terlewatkan, tetapi menunjukkan adanya tatanan tersembunyi, resonansi kosmik antara pati singkong dan atmosfer! Ini... ini adalah resonansi meta-tekstual dari inversi paradigmatik yang paling murni!"
+
+Profesor Lintangpukang mengangguk penuh semangat, mencatat sesuatu tentang "semiotika kekosongan post-strukturalis." Madame Kembangsepatu tiba-tiba berdiri dan melakukan pirouette lambat, menyatakan bahwa dia sekarang "merasakan kejujuran getaran tapioka." Pak Djatmiko terbangun lagi dan bertanya apakah sudah waktunya makan siang.
+
+## Patung Kurcaci dan Pembalasan Penghapus
+
+Keputusan itu final. Ibu Seruni, dengan wibawa yang tak tergoyahkan, mengumumkan bahwa "Ledakan Cangkir Teh" karya Glondong Pranoto didiskualifikasi. Alasannya? Setelah analisis bingkai-demi-bingkai yang cermat (dibantu oleh perangkat lunak analisis pola bayangan yang biasanya digunakan oleh ahli meteorologi), ditemukan bahwa bayangan cangkir teh di menit kedua, detik keempat belas, secara tidak sengaja "mengisyaratkan" twist nomor sembilan (bahwa airnya berasal dari gletser prasejarah yang mengandung kesadaran kolektif). Ini, menurut Ibu Seruni, melanggar Klausul Emas FFPPKI Pasal 7B, sub-bagian Delta-Prime tentang "kemurnian absolut dari kejutan non-anteseden."
+
+"Foreshadowing, Tuan Pranoto," kata Ibu Seruni dengan nada sedih palsu, "sekecil apa pun, adalah musuh bebuyutan dari plot twist sejati. Ini menunjukkan kurangnya keyakinan pada kekuatan kejutan itu sendiri."
+
+Glondong Pranoto tampak seperti akan meledak (kali ini tanpa metafora). Syal ungunya terkulai lemas. Keju edamnya terlupakan di lantai.
+
+Dan pemenangnya? Tentu saja, Pak Sobirin dan mutiara tapiokanya. Dengan tepuk tangan yang agak sopan dan sangat bingung dari penonton yang tersisa, Pak Sobirin dipanggil ke panggung. Dia tersandung kabel mikrofon dua kali dalam perjalanan.
+
+Hadiah utamanya bukanlah piala emas berkilauan atau cek besar. Itu adalah sebuah patung kurcaci taman dari keramik, setinggi lutut, dengan cat yang sedikit terkelupas di topinya. Kurcaci itu menyeringai lebar dan memegang plakat kecil bertuliskan: "Aku Tahu Apa yang Kau Pikirkan Semalam."
+
+Pak Sobirin menatap kurcaci itu. Kurcaci itu menyeringai kembali. Untuk sesaat, terjadi saling pengertian yang aneh antara pembuat film insomnia dan ornamen halaman rumput yang sedikit menyeramkan itu.
+
+"Terima kasih," gumam Sobirin ke mikrofon, suaranya nyaris tak terdengar di atas dengungan sistem ventilasi hanggar. "Saya ingin berterima kasih kepada tapioka... dan mungkin panci saya."
+
+Saat dia mengangkat patung kurcaci itu (yang ternyata lebih berat dari kelihatannya), sebuah peristiwa aneh terjadi. Sekawanan besar angsa liar, mungkin tertarik oleh akustik hanggar atau hanya tersesat dalam perjalanan migrasi mereka, terbang masuk melalui salah satu jendela atap yang pecah. Mereka berputar-putar di bawah langit-langit kerangka Zeppelin, menjatuhkan bulu-bulu putih dalam formasi yang, jika dilihat dari sudut yang tepat dan dengan sedikit imajinasi (dan mungkin setelah kurang tidur seperti Pak Sobirin), tampak samar-samar mengeja kata "KEJUTAN?"
+
+Tidak ada yang tahu pasti apa artinya itu. Mungkin angsa-angsa itu adalah juri tamu rahasia dari Estonia sepanjang waktu. Mungkin Juhan Viskikõri berkomunikasi melalui unggas air. Atau mungkin itu hanya kebetulan yang sangat, sangat aneh. Narator cenderung percaya pada kemungkinan terakhir, karena lebih lucu.
+
+Kemudian, saat Glondong Pranoto berjalan lunglai keluar dari hanggar, Pak Sobirin melihat sertifikat 'Runner-Up Kehormatan' tergeletak di meja panitia, tampaknya disiapkan sebagai hadiah hiburan sebelum diskualifikasi mendadak. Dengan senyum licik yang jarang terlihat di wajahnya, Sobirin mengeluarkan penghapus ubi jalar kesayangannya. Dengan hati-hati dan penuh kepuasan, dia menghapus nama Glondong Pranoto dari sertifikat itu. Itu mungkin tindakan kecil dan picik, tapi rasanya sangat memuaskan. Penghapus oranye pucat itu akhirnya memenuhi takdirnya yang tak terduga.
+
+Malam itu, Pak Sobirin duduk di apartemennya yang sempit, patung kurcaci menyeringai dari sudut ruangan. Dia mengeluarkan panci tapiokanya lagi.
+
+"Jadi," katanya pada kurcaci itu, sambil mengaduk mutiara yang mulai mendidih. "Menurutmu, apa makna sebenarnya dari keberadaan kita di alam semesta yang tampaknya acak ini?"
+
+Kurcaci itu hanya terus menyeringai. Mungkin dia tahu jawabannya. Atau mungkin, seperti film Pak Sobirin, ketiadaan jawaban itulah intinya.
+
+---
+
+**Illustration:** "An absurdly chaotic film festival award ceremony inside a vast, dilapidated Zeppelin hangar. In the center, a bewildered, middle-aged man (Pak Sobirin) with a slightly askew mustache awkwardly holds a chipped garden gnome trophy that grins maniacally and holds a sign saying 'I KNOW WHAT YOU THOUGHT LAST NIGHT'. Around him, eccentric judges look on: one woman (Ibu Seruni) with gravity-defying hair and horn-rimmed glasses looks sternly approving, an academic type (Prof. Lintangpukang) furiously scribbles notes about tapioca semiotics, another woman (Madame Kembangsepatu) does a slow ballet pirouette, and an old man (Pak Djatmiko) is asleep. A flock of geese flies overhead inside the hangar, dropping feathers that vaguely spell 'SURPRISE?'. In the background, a dejected filmmaker (Glondong Pranoto) in a purple silk scarf slumps away near a pile of oddly shaped Edam cheese. The overall style is whimsical, slightly grubby, and comically surreal."

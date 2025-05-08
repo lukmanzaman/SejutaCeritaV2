@@ -1,0 +1,87 @@
+# Riwayat Singkat yang Tak Kunjung Usai
+
+Di Kota Angin-Angin Semu, sebuah kota yang terkenal karena hembusan anginnya yang tak terduga arah dan intensitasnya serta koleksi penutup lubang selokan berbentuk wajah selebriti lokal yang sudah pudar, hiduplah seorang ilmuwan paruh baya bernama Profesor Purnomo Pikir-Pikir. Profesor Purnomo bukanlah ilmuwan biasa; laboratoriumnya lebih mirip toko barang antik yang berantakan daripada fasilitas riset, dipenuhi tabung reaksi yang berisi acar mentimun eksperimental dan tumpukan jurnal ilmiah yang diselingi komik silat lawas. Ambisinya besar, namun fokusnya seringkali setajam puding sagu. Suatu hari, dalam upaya menciptakan semir sepatu yang bisa membersihkan sekaligus memberi nutrisi pada kulit reptil (sebuah pasar yang ia yakini sangat potensial), ia secara tidak sengaja mencampurkan ekstrak lumut bulan sabit langka dengan air rendaman kaus kaki lamanya dan sedikit bubuk cabai sisa makan siang. Hasilnya bukanlah semir sepatu, melainkan cairan berwarna jingga terang yang berbau seperti melati dan mesin fotokopi tua. Inilah awal dari Serum Awet Sejahtera, atau SAS, demikian Profesor Purnomo menamakannya dengan penuh kebanggaan, meskipun "sejahtera" di sini lebih merujuk pada kondisi lumut bulan sabit sebelum dipetik paksa.
+
+## ## Penemuan yang Agak Terlalu Harfiah
+
+Profesor Purnomo, setelah menguji cairan jingga itu pada seekor cicak tua yang tampak bosan di dinding laboratoriumnya (cicak itu seketika terlihat lebih... bersemangat, meski sulit mengukur keremajaan seekor cicak secara objektif), memutuskan untuk mencobanya sendiri. Bukan dosis penuh, tentu saja. Ia hanya mengoleskan setetes kecil di punggung tangannya, tepat di atas urat yang menonjol yang selalu membuatnya tampak lebih tua dari usianya yang sebenarnya (yang selalu ia rahasiakan, bahkan dari petugas sensus).
+
+Tidak ada efek dramatis. Tidak ada kilatan cahaya atau musik latar heroik. Namun, perlahan tapi pasti, selama beberapa minggu berikutnya, Profesor Purnomo merasa... sama saja. Kerutan di dahinya tidak bertambah. Rambutnya yang mulai menipis tampaknya berhenti pada status quo. Ia merasa cukup puas. "Eureka!" serunya pada suatu pagi, meskipun ia tidak menemukan apa-apa pagi itu selain sepotong roti bakar yang gosong. "Aku telah menaklukkan waktu! Atau setidaknya membuatnya sedikit melambat di area punggung tanganku!"
+
+Namun, keanehan mulai terjadi. Saat ia berhasil memperbaiki keran air laboratoriumnya yang bocor (setelah tiga hari penuh perjuangan dan banjir lokal skala kecil), selembar kertas kecil, mirip pamflet promosi seminar motivasi, tiba-tiba melayang turun dari langit-langit dan mendarat dengan lembut di genangan air di kakinya. Pamflet itu berjudul: “Biografi Kilat: Profesor Purnomo Pikir-Pikir dan Pertarungannya Melawan Tirani Tetesan Air.” Isinya mendeskripsikan perjuangan heroiknya melawan keran bocor dengan gaya bahasa yang dramatis, membandingkan kunci Inggrisnya dengan pedang legendaris dan tetesan air dengan pasukan naga mini.
+
+Profesor Purnomo menganggapnya sebagai lelucon aneh. Mungkin salah satu mahasiswa magang iseng. Tapi kemudian, saat ia berhasil mengingat di mana ia meletakkan kacamatanya (di atas kepalanya sendiri), pamflet lain muncul: “Momen Pencerahan Sang Profesor: Penemuan Spektakuler di Lanskap Kraniologi Pribadi.” Ketika ia hanya bersin biasa di perpustakaan kota, sebuah pamflet berjudul “Ledakan Sonik Tak Terduga: Simfoni Pernapasan Profesor Purnomo Mengguncang Kesunyian Literer” berdesir jatuh dari rak buku terdekat.
+
+Efek samping Serum Awet Sejahtera bukanlah keriput tambahan atau perubahan warna kulit menjadi ungu. Efek sampingnya adalah generasi spontan biografi mini yang terdramatisir untuk setiap tindakan, sekecil apa pun, yang dilakukan oleh penggunanya. Serum itu tidak hanya menghentikan penuaan; ia memastikan setiap detik kehidupan sang pengguna didokumentasikan secara berlebihan dan agak memalukan.
+
+## ## Bunga dan Banjir Biografi
+
+Bunga Lestari adalah seorang arsiparis di Perpustakaan Agung Kota Angin-Angin Semu. Ia mencintai keteraturan, katalogisasi yang cermat, dan keheningan yang hanya dipecahkan oleh suara halaman buku dibalik atau dengkuran lembut Pak Waskito, wali kota yang sering tertidur di ruang baca bagian sejarah lokal. Kehidupan Bunga yang teratur mulai terusik ketika Profesor Purnomo menjadi pengunjung tetap, bukan untuk membaca, tetapi tampaknya hanya untuk... ada. Dan setiap kali Profesor ada, pamflet-pamflet aneh itu mulai bermunculan entah dari mana.
+
+Suatu sore, saat Profesor Purnomo sedang berkonsentrasi penuh mengikat tali sepatunya yang terlepas (sebuah tindakan yang menghasilkan pamflet berjudul “Manuver Presisi: Profesor Purnomo Mengamankan Alas Kaki dalam Balet Kompleksitas Dinamis”), ia tidak sengaja menyenggol botol kecil berisi cairan jingga yang selalu dibawanya di saku jas labnya. Botol itu terguling dan isinya sedikit tercecer ke gelas teh melati Bunga yang tergeletak di meja. Bunga, yang sedang sibuk menyusun kartu katalog untuk koleksi resep sup buntut terlupakan, tanpa sadar meminum tehnya.
+
+Tidak ada yang terjadi segera. Bunga hanya merasa sedikit lebih segar, seolah baru saja tidur siang delapan jam, padahal ia baru saja berdebat sengit dengan mesin fotokopi. Namun, keesokan harinya, saat ia berhasil menemukan penjepit kertas yang jatuh di bawah mejanya, sebuah pamflet kecil berwarna pastel melayang turun dari ventilasi AC: “Ekspedisi Vertikal Bunga Lestari: Penemuan Harta Karun Metalik di Kedalaman Furnitur Kantor.”
+
+Bunga menatap pamflet itu dengan ngeri. Lalu ia menatap Profesor Purnomo, yang baru saja masuk sambil bersiul dan tanpa sengaja menabrak rak majalah (yang segera menghasilkan pamflet “Intervensi Tak Terduga: Profesor Purnomo Menguji Ulang Hukum Gravitasi dan Stabilitas Rakular”).
+
+"Profesor," kata Bunga dengan suara bergetar, memegang pamfletnya sendiri. "Apakah ini... menular?"
+
+Profesor Purnomo tampak bingung sejenak, lalu wajahnya cerah. "Ah! Subjek uji kedua! Luar biasa! Ini bukan menular, Nona Bunga. Ini adalah... peningkatan naratif! Anda sekarang adalah bagian dari epik kehidupan yang terdokumentasi secara otomatis!"
+
+Bunga tidak terlihat terkesan. Ia justru terlihat ingin mengarsipkan Profesor Purnomo di bagian fiksi ilmiah yang meragukan.
+
+## ## Ekonomi Pamflet dan Ngengat Kertas Narasi
+
+Kota Angin-Angin Semu bereaksi terhadap fenomena pamflet biografi ini dengan kebingungan khas mereka, yang dengan cepat berubah menjadi semacam penerimaan absurd. Awalnya, pamflet-pamflet itu dianggap sampah. Orang-orang mengeluh tentang kertas-kertas aneh yang terus muncul di tempat paling tidak terduga: di dalam sup mereka, terselip di kerah baju, bahkan muncul dari keran saat mandi (yang ini menghasilkan pamflet tentang 'Hidro-Biografi Instan').
+
+Namun, seiring waktu, beberapa warga yang cerdik mulai melihat potensi. Pamflet biografi Profesor Purnomo, dengan gaya bahasanya yang bombastis, menjadi barang koleksi. Orang-orang mulai bertaruh kapan pamflet berikutnya akan muncul dan apa isinya. Seorang pedagang kaki lima mulai menjual "Pamflet Biografi Misteri" dalam kemasan tertutup. Pasar gelap untuk pamflet langka (seperti yang mendokumentasikan momen ketika Profesor Purnomo salah mengira patung taman sebagai pejabat pajak) berkembang pesat.
+
+Pamflet Bunga Lestari, di sisi lain, cenderung lebih puitis dan introspektif, meskipun tetap mendramatisir hal-hal sepele (“Refleksi Senja Bunga Lestari: Kontemplasi Mendalam tentang Keseimbangan Gula dalam Secangkir Kopi Sore”). Pamfletnya menjadi populer di kalangan penyair lokal dan remaja yang sedang galau.
+
+Di tengah hiruk-pikuk ini, ada satu detail kecil yang luput dari perhatian kebanyakan orang: peningkatan populasi Ngengat Kertas Narasi. Ini adalah spesies ngengat lokal yang sebelumnya tidak terlalu mencolok, dikenal karena ketertarikannya pada kertas tua dan lem buku. Namun, sejak kemunculan pamflet-pamflet biografi, ngengat-ngengat ini tampak lebih aktif, lebih bersemangat, dan sering terlihat berkumpul di sekitar tempat-tempat di mana pamflet baru saja muncul. Mereka tampak... tertarik pada kertas-kertas itu. Profesor Purnomo, dalam salah satu momen langka ketika ia tidak sedang mengagumi pamflet tentang dirinya sendiri, sempat mencatat perilaku aneh ini di buku catatannya, di antara resep acar mentimun dan sketsa kasar mesin pembuat awan pribadi. Ia bahkan memberi label pada spesimen ngengat yang tertangkap di laboratoriumnya: "Ngengat Pengganggu V.3 - Mungkin Alergi Terhadap Kertas?" (Ini adalah detail yang tampak tidak penting saat itu, sebuah catatan kaki dalam saga pamflet yang sedang berlangsung.)
+
+Wali Kota Waskito Waswas semakin pusing. Ia mencoba mengeluarkan peraturan daerah untuk mengatur distribusi pamflet, tetapi bagaimana Anda mengatur sesuatu yang muncul begitu saja dari udara tipis? Ia mengadakan rapat darurat dengan dewan kota, yang sebagian besar anggotanya sibuk membandingkan koleksi pamflet Profesor Purnomo mereka. Rapat itu menghasilkan satu keputusan: membentuk komite khusus untuk mempelajari potensi pariwisata dari fenomena pamflet biografi, yang tentu saja langsung menghasilkan pamflet berjudul “Visi Birokratis: Komite Pamflet Kota Angin-Angin Semu Meretas Masa Depan Naratif.”
+
+## ## Krisis Akurasi dan Kebenaran yang Fleksibel
+
+Masalah sebenarnya dimulai ketika orang-orang menyadari bahwa pamflet-pamflet itu tidak selalu akurat. Atau lebih tepatnya, mereka menyajikan versi peristiwa yang sangat subjektif dan seringkali dibumbui secara berlebihan. Misalnya, ketika Profesor Purnomo tidak sengaja menumpahkan kopi ke proposal penelitian penting milik kolega, pamflet yang muncul menggambarkannya sebagai “Baptisan Kafein Kreatif: Profesor Purnomo Memberkati Dokumen Ilmiah dengan Cairan Inspirasi Panas.” Kolega tersebut tidak setuju dengan interpretasi ini.
+
+Perselisihan mulai muncul. Orang-orang menggunakan pamflet mereka sebagai bukti dalam argumen. "Lihat! Pamflet ini bilang aku hanya 'meminjam sementara' payungmu, bukan mencurinya!" seru seorang warga kepada tetangganya, sambil mengacungkan pamflet berjudul “Akuisisi Temporer Aksesori Anti-Hujan: Sebuah Studi tentang Kepemilikan Bersama Spontan.”
+
+Lebih buruk lagi, Bunga Lestari mulai curiga bahwa pamflet-pamflet itu tidak hanya melaporkan peristiwa, tetapi juga mempengaruhi ingatan orang tentang peristiwa tersebut. Setelah pamflet “Debat Sengit tentang Klasifikasi Dewey: Bunga Lestari Mempertahankan Integritas Kategori 813.54 dengan Semangat Pahlawan” muncul saat ia hanya bertanya kepada pengunjung apakah ia memerlukan bantuan, beberapa saksi mata kemudian bersikeras bahwa mereka memang menyaksikan perdebatan yang penuh gairah dan argumen filosofis mendalam tentang sistem perpustakaan. Kebenaran di Kota Angin-Angin Semu menjadi cair, dinegosiasikan oleh lembaran-lembaran kertas kecil yang muncul secara acak.
+
+Profesor Purnomo, awalnya senang dengan publisitas gratis ini, mulai merasa tidak nyaman. Pamflet-pamflet itu mulai "mengingat" penemuan-penemuan yang tidak pernah ia lakukan dan pidato-pidato inspiratif yang tidak pernah ia ucapkan. Reputasinya berkembang menjadi sesuatu yang tidak ia kenali, campuran antara jenius eksentrik dan badut kosmik. Ia mulai merindukan masa ketika satu-satunya dokumentasi hidupnya adalah entri samar di buku telepon.
+
+Suatu malam, ketika sedang merenungkan nasibnya (dan menghasilkan pamflet “Dialog Diam Sang Profesor dengan Kosmos: Pencarian Makna di Antara Tumpukan Cucian Kotor”), Profesor Purnomo melihat seekor Ngengat Kertas Narasi hinggap di salah satu pamflet terbarunya. Ngengat itu tidak memakannya, tetapi tampak... menyerap sesuatu darinya, antenanya berkedut-kedut lembut. Sebuah ide gila, bahkan menurut standarnya, mulai terbentuk di benaknya.
+
+## ## Rahasia Ngengat dan Serum yang Terlalu Jujur
+
+Profesor Purnomo, dengan bantuan Bunga (yang sekarang lebih tertarik untuk menghentikan hujan pamflet daripada mengarsipkannya), memulai penyelidikan rahasia terhadap Ngengat Kertas Narasi. Mereka menemukan bahwa ngengat-ngengat ini tidak tertarik pada kertas biasa. Mereka hanya tertarik pada pamflet biografi yang dihasilkan oleh Serum Awet Sejahtera. Lebih aneh lagi, analisis di bawah mikroskop (yang dipinjam dari departemen biologi sekolah dasar setempat) menunjukkan bahwa debu halus di sayap ngengat itu mengandung jejak molekul yang sangat mirip dengan komponen aktif dalam serum Profesor Purnomo, tetapi dengan struktur yang sedikit berbeda.
+
+"Jangan-jangan..." gumam Profesor Purnomo, matanya melebar. "Serumku tidak menciptakan pamflet ini. Serumku hanya... membuka semacam koneksi!"
+
+Teorinya, yang ia jelaskan kepada Bunga dengan menggunakan diagram rumit yang melibatkan acar mentimun dan kaus kaki sebagai model molekuler, adalah sebagai berikut: Serum Awet Sejahtera secara tidak sengaja menyetel frekuensi biologis penggunanya ke semacam "arsip naratif universal" atau "kesadaran kolektif penceritaan" yang entah bagaimana dikelola atau dimediasi oleh Ngengat Kertas Narasi. Ngengat-ngengat ini bukanlah hama, melainkan pustakawan terbang bersayap yang secara naluriah menerjemahkan peristiwa kehidupan menjadi narasi dramatis dalam bentuk pamflet. Serum itu hanyalah kunci yang membuka pintu perpustakaan absurd ini.
+
+"Jadi," kata Bunga perlahan, mencoba memproses informasi ini. "Kita pada dasarnya berlangganan layanan gosip kosmik yang dikelola oleh serangga?"
+
+"Secara teknis, ya," jawab Profesor Purnomo, tampak agak bangga dengan kompleksitas penemuannya yang tidak disengaja. "Dan sepertinya ngengat-ngengat ini punya selera drama yang agak berlebihan."
+
+Penemuan ini adalah plot twist yang tidak diharapkan siapa pun, kecuali mungkin ngengat-ngengat itu sendiri, yang tampaknya cukup puas dengan peran baru mereka sebagai penulis biografi selebriti dadakan. Pertanyaannya sekarang adalah: bagaimana cara berhenti berlangganan?
+
+## ## Solusi Aroma Kaus Kaki dan Akhir yang Rapi (Secara Harfiah)
+
+Solusinya ternyata lebih sederhana dan lebih berbau daripada yang mereka duga. Mengingat serum asli mengandung air rendaman kaus kaki lama Profesor Purnomo, ia berteori bahwa aroma spesifik itulah yang mungkin menjadi salah satu komponen kunci dalam "menyetel" frekuensi ke arsip ngengat. Mungkin penawarnya juga melibatkan... aroma.
+
+Setelah serangkaian eksperimen yang membuat laboratoriumnya berbau seperti tempat sampah pusat kebugaran yang terlupakan, Profesor Purnomo menemukan penawarnya: campuran pekat minyak lavender, ekstrak kulit jeruk bali, dan yang terpenting, esensi kaus kaki bersih yang baru dicuci dengan sabun beraroma pinus. Teorinya adalah bahwa aroma yang "membumi" dan "bersih" ini akan mengganggu koneksi naratif yang diciptakan oleh serum asli yang beraroma... yah, unik.
+
+Ia dan Bunga mengoleskan penawar itu ke pergelangan tangan mereka. Efeknya tidak langsung, tetapi perlahan, frekuensi kemunculan pamflet mulai berkurang. Ketika Profesor Purnomo berhasil membuka toples selai yang membandel, tidak ada pamflet heroik yang muncul, hanya kelegaan dan sedikit selai di jarinya. Ketika Bunga selesai menyusun ulang koleksi puisi avant-garde, keheningan yang nyaman kembali menyelimuti perpustakaan. Koneksi ke perpustakaan ngengat tampaknya telah diputus, atau setidaknya dilemahkan secara signifikan.
+
+Namun, Kota Angin-Angin Semu sudah terlanjur berubah. Ekonomi pamflet runtuh dalam semalam, menyebabkan krisis kecil di pasar barang koleksi absurd. Orang-orang harus kembali mengandalkan ingatan mereka sendiri yang tidak dapat diandalkan dan argumen verbal biasa tanpa dukungan pamflet dramatis. Wali Kota Waskito Waswas merasa lega sekaligus sedikit kecewa karena potensi pariwisatanya menguap.
+
+Profesor Purnomo dan Bunga Lestari, meskipun tidak lagi awet muda secara aktif (efek serum tampaknya memudar bersamaan dengan terputusnya koneksi pamflet), merasa lega. Mereka kembali ke kehidupan mereka yang relatif normal, meskipun sesekali mereka masih saling pandang dengan gugup setiap kali melihat ngengat atau mencium bau kaus kaki lama. Profesor Purnomo kembali ke upayanya menciptakan semir sepatu reptil, meskipun ia sekarang memastikan untuk menjauhkan kaus kakinya dari area kerja. Bunga kembali mengarsipkan, sesekali menemukan pamflet lama terselip di buku dan tersenyum tipis mengenang masa ketika setiap tindakannya dianggap layak untuk sebuah mini-biografi.
+
+Ngengat Kertas Narasi, kehilangan sumber inspirasi utama mereka, kembali menjadi serangga biasa yang tertarik pada kertas tua, meskipun beberapa pengamat bersumpah kadang-kadang masih melihat selembar pamflet kecil melayang turun di sudut kota yang sepi, mendokumentasikan peristiwa duniawi dengan gaya yang samar-samar dramatis, seolah-olah para pustakawan bersayap itu sesekali masih merasa gatal untuk menulis. Dan di laboratorium Profesor Purnomo, sebuah spesimen Ngengat Kertas Narasi yang diawetkan dalam toples (yang dilabeli ulang sebagai "Mantan Agen Sastra") berdiri sebagai pengingat bisu akan penemuan yang terlalu harfiah dan efek sampingnya yang absurd.
+
+---
+
+**Illustration:** "A slightly frazzled middle-aged scientist in a messy lab coat (Profesor Purnomo) looking bewildered as dozens of small, colorful pamphlets rain down around him inside a cluttered laboratory filled with bubbling beakers and mismatched socks. One pamphlet, mid-air, clearly reads in overly dramatic font: 'Heroic Conquest: Professor Purnomo Locates His Misplaced Stapler!' Nearby, a peculiar moth with papery wings (Ngengat Kertas Narasi) is delicately landing on one of the fallen pamphlets."

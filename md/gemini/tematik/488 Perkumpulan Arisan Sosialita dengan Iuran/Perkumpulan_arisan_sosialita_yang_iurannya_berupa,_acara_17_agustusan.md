@@ -1,0 +1,101 @@
+# Bambu Runcing Berhias Berlian
+
+## Kompleks Harmoni Semesta dan Lingkaran Intan yang Berputar
+
+Kompleks Perumahan Harmoni Semesta Megah Sentosa adalah jenis tempat yang namanya lebih panjang dari kesabaran rata-rata petugas pengantar paket. Dibangun di atas lahan yang dulunya, menurut brosur pemasaran yang terlalu bersemangat, merupakan “tempat peristirahatan spiritual para leluhur bijaksana” (yang menurut catatan agraria sebenarnya adalah bekas peternakan lele dumbo), kompleks ini adalah benteng kemewahan artifisial. Rumputnya dipotong dengan presisi laser oleh robot berkebun bernama Guntur 3000 (yang sesekali mencoba memotong kaki tukang pos), udaranya disaring melalui sistem ventilasi raksasa yang berbisik lembut tentang ion negatif dan harga properti yang terus meroket, dan satu-satunya suara alam yang diizinkan adalah rekaman digital kicau burung Cendrawasih yang diputar setiap jam 7 pagi dan 5 sore.
+
+Di jantung sosial kompleks ini, berdetaklah sebuah entitas yang dikenal sebagai Arisan Lingkaran Intan Permata Semesta. Nama ini, seperti nama kompleksnya, adalah hasil pemikiran komite yang terdiri dari satu orang: Nyonya Agripina Bougainvillea van der Kruk III. Panggilannya, di belakang punggungnya, bervariasi dari “Si Ratu Kruk” hingga “Bencana Berjalan Berbalut Sutra Thai”. Di depannya, orang-orang memanggilnya “Ibu Pina”, dengan nada suara yang sama seperti saat orang berbicara pada bom waktu yang mungkin atau mungkin tidak dilengkapi dengan sensor gerak.
+
+Arisan Lingkaran Intan bukanlah arisan biasa tempat ibu-ibu berkumpul, mengocok nama dari kaleng biskuit bekas, dan pulang membawa sejumlah uang yang cukup untuk membeli panci baru atau menutupi tagihan kartu kredit bulan itu. Oh, tidak. Arisan ini adalah arena gladiator sosial, medan perang terselubung di mana senjata utamanya adalah tas tangan bermerek, senyum yang lebih kaku dari patung lilin, dan tentu saja, iuran arisan bulanan.
+
+Dan iuran inilah yang membedakan Lingkaran Intan dari kerumunan arisan fana lainnya. Ibu Pina, dalam kebijaksanaannya yang tak terbatas (dan seringkali membingungkan), telah memutuskan bahwa uang tunai adalah hal yang "terlalu… pedestrian". Iuran haruslah sesuatu yang menunjukkan "cita rasa, keunikan, dan kemampuan untuk mendapatkan barang yang tidak bisa didapatkan orang lain melalui Google". Hasilnya adalah parade bulanan benda-benda aneh yang dibawa oleh para anggota dengan ekspresi campuran antara bangga dan ingin segera kabur.
+
+Bulan lalu, misalnya, iurannya adalah “Sesuatu yang Pernah Menyentuh Selebriti Internasional”. Renata Kwok Prawiryo-Astuti, atau Rere Kwok, rival abadi Ibu Pina dalam segala hal mulai dari ukuran berlian hingga kecepatan gosip terbaru, datang membawa serbet kertas yang diklaimnya pernah digunakan oleh aktor Hollywood terkenal untuk menyeka remah croissant dari bibirnya (lengkap dengan sertifikat keaslian yang dicetak di percetakan dekat rumahnya). Desidéria Laksmiwulan Pusponegoro, atau Desi Lampus, anggota yang selalu tampak di ambang serangan panik ringan, membawa sehelai benang yang katanya terlepas dari syal penyanyi pop legendaris saat konser di Singapura (bukti: foto buram dirinya di barisan ke-73). Florentina "Flo" Soedarsono-Lim, atau Flo Lim, yang terkenal pragmatis hingga ke tulang sumsum (dalam konteks absurd ini, pragmatismenya berarti hanya membeli barang aneh yang sedang diskon), membawa sebuah kancing manset yang "hampir pasti" pernah dimiliki oleh seorang bangsawan Eropa tak dikenal, dibeli dari toko barang antik online yang meragukan. Ibu Pina sendiri? Beliau menyumbangkan sebotol kecil udara yang diklaimnya diambil dari ruang ganti seorang diva opera dunia, disegel dengan lilin lebah organik. Udara itu, tentu saja, tak berbau apa-apa, tapi semua orang mengangguk setuju betapa "eksklusif" aromanya.
+
+Bulan ini, suasana di ruang pertemuan arisan (yang merupakan paviliun pribadi Ibu Pina, didekorasi dengan gaya "minimalis barok" yang membingungkan) terasa berbeda. Ada semacam energi antisipasi, seperti sebelum badai atau sebelum pengumuman diskon besar-besaran tas edisi terbatas. Di tengah ruangan, di atas meja mahoni berukir naga yang sedang bermain polo air, tergeletak beberapa objek yang akan menjadi iuran bulan ini. Ada miniatur Tugu Monas terbuat dari cokelat Belgia putih murni yang dijaga suhunya oleh pendingin portabel. Ada replika bendera pusaka seukuran perangko yang dijahit dengan benang emas 24 karat. Ada pula satu set lengkap bulu mata palsu yang, menurut Rere Kwok yang membawanya, dibuat dari bulu burung Kolibri jenis Selasphorus scintilla jantan yang hanya ditemukan di lereng Gunung Chiripo, Kosta Rika, dan dipetik saat bulan purnama (tentu saja).
+
+Dan di sudut, sedikit terpisah dari yang lain, tergeletak kontribusi Flo Lim: sebuah alat pemoles perak otomatis berbentuk seperti helm selam era Victoria, berkilauan krom, dan mengeluarkan dengungan rendah yang konstan. Namanya "SilverSparkle 9000". Flo Lim menemukannya di obral cuci gudang sebuah perusahaan startup teknologi yang bangkrut. Brosurnya menjanjikan "kilau cermin pada perak Anda hanya dalam hitungan detik, menggunakan teknologi ionisasi plasma dingin". Sejauh ini, alat itu hanya berhasil memoles satu sendok teh hingga warnanya menjadi ungu samar dan membuat kucing Flo Lim bersin selama tiga hari. Alat itu bergetar sedikit lebih kencang dari biasanya hari ini. Flo Lim menepuknya pelan. "Tenang, Nak," bisiknya, seolah pada hewan peliharaan yang gugup.
+
+## Dekrit Merah Putih Ibu Pina
+
+Ibu Pina berdehem, suara yang bisa memecahkan keheningan atau piring antik, tergantung volume. Semua mata tertuju padanya. Beliau berdiri, gaun kaftan sutranya berkibar dramatis meskipun tidak ada angin di ruangan ber-AC itu.
+
+"Ibu-ibu Lingkaran Intan yang saya banggakan!" mulainya, senyumnya terpampang lebar, memperlihatkan gigi seputih porselen toilet baru. "Bulan ini, kita tidak hanya akan bertukar iuran yang menunjukkan keunggulan kita. Bulan ini… kita akan membuat sejarah!"
+
+Terjadi keheningan sesaat. Desi Lampus tampak semakin pucat, mungkin membayangkan sejarah seperti apa yang melibatkan bulu mata Kolibri dan cokelat Monas. Rere Kwok menyipitkan mata, mencoba menebak arah pidato Ibu Pina agar bisa segera menyusun strategi tandingan. Flo Lim memeriksa notifikasi di ponselnya tentang diskon alat pemanggang roti pintar.
+
+"Sebentar lagi," lanjut Ibu Pina, "adalah hari besar bangsa kita! Hari Kemerdekaan! Dan apa yang biasanya dilakukan orang-orang di hari itu?"
+
+"Lomba makan kerupuk?" celetuk Flo Lim tanpa mengangkat wajah dari ponselnya.
+
+Ibu Pina mengabaikannya dengan anggun. "Mereka merayakannya dengan cara-cara… konvensional. Lomba panjat pinang biasa. Balap karung goni kasar. Tarik tambang dengan tali ijuk. Sangat… merakyat." Kata "merakyat" diucapkan dengan nada yang sama seperti saat orang menemukan kecoak di sup krim jamur mereka.
+
+"Tahun ini," Ibu Pina mengumumkan, tangannya terangkat seolah memberkati umatnya, "Lingkaran Intan Permata Semesta akan mengambil alih perayaan 17 Agustusan di Kompleks Harmoni Semesta Megah Sentosa! Kita akan menyelenggarakan acara yang belum pernah ada sebelumnya! Acara yang akan menjadi benchmark! Acara yang akan membuat kompleks sebelah, Griya Pesona Abadi Sejahtera, menangis iri di bantal sutra murah mereka!"
+
+Ambisi terpancar dari matanya, begitu kuat hingga hampir bisa menyalakan lampu gantung kristal di atasnya.
+
+"Kita akan adakan Lomba Balap Karung Goni Sutra Mulberry Impor!" serunya. "Lomba Tarik Tambang dengan Tali Beludru Merah Marun Berumbai Emas! Lomba Makan Kerupuk Udang Windu Organik Segar dengan Saus Tartar Truffle Hitam! Dan puncaknya… Lomba Panjat Pinang Spektakuler!"
+
+Rere Kwok mengangkat alis. "Pinang apa, Bu Pina? Pinang dari pohon kurma yang didatangkan langsung dari Madinah?"
+
+Ibu Pina tersenyum misterius. "Lebih baik lagi, Rere sayang. Kita akan gunakan tiang antena parabola raksasa yang tidak terpakai di lapangan tengah itu! Sudah saya perintahkan untuk dibersihkan dan… dilumasi."
+
+"Dilumasi dengan apa?" tanya Desi Lampus hati-hati, mungkin membayangkan minyak ular atau semacamnya.
+
+"Dengan gel lidah buaya organik murni, diimpor dari perkebunan khusus di Aruba! Licin, menyehatkan kulit, dan ramah lingkungan!" jawab Ibu Pina bangga.
+
+Flo Lim akhirnya mengangkat wajah dari ponselnya. "Antena parabola itu? Yang dulu dipasang Pak Hargono sebelum sadar sinyal TV kabel lebih stabil dan akhirnya pakai antena itu buat jemuran handuk?"
+
+"Justru itu menambah nilai historisnya, Flo!" bantah Ibu Pina cepat. "Dan sebagai iuran khusus edisi kemerdekaan bulan ini, saya minta masing-masing membawa… sebuah interpretasi artistik dari semangat perjuangan dalam bentuk benda mewah!"
+
+Maka, hadirlah miniatur bambu runcing dari emas putih 18 karat (kontribusi Rere Kwok, lengkap dengan sertifikat keaslian dari toko perhiasan pamannya). Lalu ada bendera merah putih mini dari kain sutra Samarkand terlangka (dibawa Desi Lampus dengan gemetar, takut kusut). Ibu Pina sendiri menyumbangkan sebuah diorama perang kemerdekaan yang semua tentaranya memakai seragam rancangan desainer ternama. Flo Lim? Setelah berpikir keras tentang apa yang 'mewah' dan berhubungan dengan 'perjuangan', dia akhirnya membawa SilverSparkle 9000 miliknya. "Perjuangan memoles perak itu nyata, Bu Pina," jelasnya datar. Anehnya, Ibu Pina menerima alasan itu, mungkin karena alat itu terlihat mahal dan berkilauan.
+
+Di tengah diskusi perencanaan detail (seperti warna balon yang harus sesuai dengan tren Pantone terbaru dan jenis musik gamelan lounge fusion yang akan diputar), miniatur bambu runcing emas putih milik Rere Kwok tiba-tiba lenyap dari meja. Keheningan melanda. Tuduhan mulai beterbangan lebih cepat dari lalat di pasar ikan. Rere menatap tajam Desi, yang langsung tergagap menyangkal. Ibu Pina mencoba menenangkan suasana dengan menyalahkan "energi negatif Feng Shui" di paviliunnya. Pencarian singkat dilakukan, menggeledah tas tangan (yang ukurannya cukup untuk menyembunyikan seekor anak anjing), memeriksa kolong sofa, bahkan bertanya pada robot Guntur 3000 yang kebetulan lewat di luar jendela (robot itu hanya menjawab dengan bunyi bip mekanis yang ambigu). Bambu runcing itu raib. Fokus arisan pun terpecah: merencanakan 17an termegah, dan menemukan kembali artefak perjuangan versi mewah yang hilang.
+
+## Hari H: Kekacauan Merah Putih Berkilau
+
+Tanggal 17 Agustus tiba dengan langit biru cerah yang ironisnya tampak mengejek kemewahan paksa di bawahnya. Lapangan tengah Kompleks Harmoni Semesta Megah Sentosa telah diubah menjadi medan pertempuran gaya hidup. Bendera-bendera kecil dari sutra berkibar lesu di tiang-tiang mini bersepuh emas. Stan makanan menyajikan versi mini dari jajanan pasar dengan harga maksi (onde-onde dengan isian foie gras, es cendol dengan mutiara tapioka impor). Musik gamelan lounge fusion mengalun lembut, sesekali diselingi pengumuman dari Ibu Pina melalui mikrofon bertatahkan kristal Swarovski.
+
+Lomba pertama, Balap Karung Goni Sutra Mulberry Impor, berakhir prematur. Karung-karung itu, meskipun indah dan halus saat disentuh, memiliki kekuatan struktural setara tisu basah. Setelah beberapa lompatan antusias dari anak-anak (yang dipaksa orang tua mereka ikut demi gengsi), karung-karung itu robek menjadi serpihan sutra berwarna-warni yang indah namun sama sekali tidak berguna. Ibu Pina menyalahkan "teknik lompatan yang terlalu barbar".
+
+Lomba Tarik Tambang dengan Tali Beludru Merah Marun Berumbai Emas juga tak kalah bencana. Tali itu memang megah, berkilauan di bawah sinar matahari. Namun, saat kedua tim (terdiri dari bapak-bapak kompleks yang lebih terbiasa menarik kesimpulan di rapat daripada menarik tambang) mulai mengerahkan tenaga, tali itu putus dengan suara 'plop' yang menyedihkan, mengirim kedua tim jatuh terjengkang ke rumput Zoysia Japonica yang terawat sempurna. Rere Kwok langsung menuduh tim lawan (yang dipimpin suami Flo Lim) melakukan sabotase dengan "kekuatan otot yang tidak proporsional".
+
+Lomba Makan Kerupuk Udang Windu Organik dengan Saus Tartar Truffle Hitam menghasilkan lebih banyak ekspresi mual daripada sorak-sorai. Kerupuknya, karena diproses secara 'alami' dan 'tanpa pengawet', memiliki tekstur yang lebih mirip karton basah daripada makanan. Saus truffle, meskipun mahal, ternyata memiliki aroma yang terlalu kuat untuk dipadukan dengan amisnya udang windu, menciptakan kombinasi rasa yang, menurut salah satu peserta cilik yang jujur, "kayak kaos kaki Bapak habis main futsal".
+
+Sepanjang kekacauan ini, Desi Lampus sibuk mencatat jalannya acara di buku catatan beraroma lavender impornya. Jika membaca catatannya, orang akan berpikir sedang menghadiri Olimpiade versi mewah. "Lomba balap karung menunjukkan semangat kompetisi yang elegan," tulisnya. "Insiden tali putus adalah metafora rapuhnya hubungan sosial di era modern," tambahnya dengan pena emas. Sudut pandangnya terhadap realitas tampak sama lenturnya dengan logika Ibu Pina.
+
+Sementara itu, misteri hilangnya bambu runcing emas putih masih membayangi. Ibu Pina sesekali menghentikan acara untuk memberikan pengumuman: "Barangsiapa menemukan miniatur bambu runcing berharga tersebut, akan mendapatkan voucher perawatan wajah emas 24 karat gratis!" Ini hanya menambah ketegangan di antara para anggota Lingkaran Intan.
+
+## Puncak Pinang Plasma Dingin
+
+Akhirnya, tibalah saat yang ditunggu-tunggu (atau ditakuti): Lomba Panjat Pinang Spektakuler. Tiang antena parabola tua itu berdiri menjulang, berkilauan aneh karena lapisan gel lidah buaya Aruba yang tebal. Di puncaknya, bertenggerlah hadiah-hadiah utama: voucher spa senilai gaji bulanan rata-rata, sekotak makaron Prancis dari toko kue paling eksklusif di kota, dan – sebagai tambahan kejutan dari Ibu Pina – SilverSparkle 9000 milik Flo Lim, yang dianggapnya sebagai "simbol teknologi dan kemajuan" yang pantas diperebutkan. Flo Lim hanya bisa mendesah pasrah melihat alat pemoles kesayangannya (yang belum lunas cicilannya) bertengger di ketinggian, bergetar sedikit lebih hebat di bawah terik matahari.
+
+Peserta pertama, suami Rere Kwok (yang didorong maju oleh istrinya dengan tatapan mengancam), mencoba memanjat. Hasilnya bisa ditebak. Dia meluncur turun lebih cepat dari harga saham perusahaan teknologi yang baru saja merilis produk gagal. Peserta kedua, seorang remaja tanggung yang dibujuk dengan janji pulsa data tak terbatas, bernasib sama. Gel lidah buaya itu ternyata lebih efektif dari yang dibayangkan Ibu Pina.
+
+"Semangat! Semangat!" seru Ibu Pina lewat mikrofon, suaranya mulai terdengar sedikit tegang. "Ingat perjuangan para pahlawan! Mereka tidak kenal menyerah!"
+
+Tiba-tiba, di puncak tiang, SilverSparkle 9000 mulai bertingkah aneh. Dengungannya berubah menjadi raungan bernada tinggi. Getarannya semakin kuat, membuat seluruh struktur antena bergoyang pelan. Lampu indikatornya berkedip-kedip liar. Flo Lim membelalak. "Oh tidak," gumamnya. "Jangan bilang baterai lithium-ion sekundernya overheat lagi..."
+
+Dan kemudian, terjadilah. Dengan suara mendesis seperti sejuta ular marah, SilverSparkle 9000 melepaskan tembakan! Bukan tembakan peluru, tapi sinar laser berwarna hijau terang yang menyilaukan. Sinar itu menyapu acak ke kerumunan di bawah.
+
+Kepanikan meledak. Orang-orang menjerit dan berlarian. Sinar laser pertama memotong tali bendera merah putih sutra Samarkand yang dipasang di tiang terdekat. Bendera itu melayang turun dengan anggun sebelum mendarat di atas nampan berisi sisa onde-onde foie gras. Sinar kedua menyambar rangkaian balon gas helium berbentuk angka '78', meletuskannya dalam serangkaian ledakan kecil yang riuh. Pop! Pop! Pop! Debu glitter emas menghujani kerumunan yang panik.
+
+Sinar ketiga, secara kebetulan yang sangat presisi, mengenai plakat nama kompleks "Harmoni Semesta Megah Sentosa" yang terbuat dari kuningan. Dalam hitungan detik, teknologi ionisasi plasma dingin yang seharusnya memoles perak, malah memoles plakat kuningan itu hingga mencapai tingkat kilau yang belum pernah tercapai sebelumnya. Plakat itu memantulkan sinar matahari dengan begitu hebatnya hingga membutakan siapa saja yang malang melihat ke arahnya, menciptakan efek lampu sorot disko raksasa di tengah kekacauan.
+
+## Resolusi Absurd dan Bambu Runcing yang Muncul Kembali
+
+Di tengah hiruk-pikuk, saat Ibu Pina mencoba berteriak menenangkan massa melalui mikrofon (yang suaranya kini tenggelam oleh raungan SilverSparkle 9000 dan jeritan orang-orang), sesuatu yang kecil dan berkilau jatuh dari sanggulnya yang rumit dan mendarat dengan bunyi 'ting' lembut di sepatunya. Itu adalah miniatur bambu runcing emas putih 18 karat milik Rere Kwok. Benda itu rupanya tersangkut di jepit rambut Ibu Pina sejak awal pencarian tadi pagi, tanpa disadari oleh siapa pun, termasuk pemilik sanggulnya. Ibu Pina menatap benda itu, lalu ke arah Rere Kwok yang kini menatapnya dengan mulut ternganga, lalu kembali ke bambu runcing itu. Ekspresinya tak terbaca.
+
+Acara 17 Agustusan versi Lingkaran Intan berakhir begitu saja. Bubar dalam kombinasi unik antara kepanikan laser, kebutaan sementara akibat plakat super mengkilap, dan rasa malu kolektif yang samar-samar. Petugas keamanan kompleks, yang sejak awal hanya berdiri di sudut sambil menggelengkan kepala, akhirnya bergerak maju, bukan untuk mengamankan, tapi untuk mulai membersihkan sisa-sisa kemewahan yang berserakan: sobekan sutra, kerupuk basi, tali beludru putus, dan genangan gel lidah buaya.
+
+Malamnya, dalam grup chat arisan, Desi Lampus mengirimkan ringkasan versinya tentang acara hari itu: "Perayaan Kemerdekaan Lingkaran Intan berjalan dengan SANGAT MERIAH dan PENUH KEJUTAN! Pertunjukan laser penutupnya benar-benar spektakuler dan tak terduga! Sungguh sebuah pengalaman bonding yang tak terlupakan bagi seluruh warga kompleks. Bravo, Ibu Pina! 🎉✨💖" Pesan itu diakhiri dengan tiga emoji hati dan satu emoji tepuk tangan. Tidak ada yang membalas.
+
+Ibu Pina, alih-alih mengakui kegagalan total, justru melihat peluang. Keesokan harinya, dia mengirimkan memo ke seluruh anggota Lingkaran Intan (dicetak di atas kertas daur ulang bertekstur kulit jeruk, tentu saja). "Melihat kesuksesan LUAR BIASA dari elemen teknologi tak terduga kemarin," tulisnya, "saya memutuskan tema arisan bulan depan adalah: 'Menyongsong Masa Depan: Rekonstruksi Holografik Kejayaan Masa Lalu dan Masa Kini'. Siapkan iuran berupa perangkat lunak augmented reality atau kristal energi kuantum."
+
+Flo Lim akhirnya berhasil menurunkan SilverSparkle 9000 dari tiang antena menggunakan galah bambu milik tukang kebun (bambu asli, bukan emas putih). Alat itu kini sedikit berasap dan mengeluarkan bau ozon yang aneh. Sambil membersihkannya dengan lap, dia bergumam tentang klausul garansi dan kemungkinan menuntut perusahaan startup yang sudah bangkrut itu.
+
+Di lapangan tengah Kompleks Harmoni Semesta Megah Sentosa, satu-satunya yang tersisa dari perayaan kemarin adalah plakat nama kompleks yang masih berkilau menyilaukan, beberapa serpihan sutra yang tertiup angin, dan seekor kucing liar belang tiga yang tampak sangat puas bermain dengan rumbai emas dari sisa tali beludru yang putus. Kucing itu mungkin satu-satunya makhluk yang benar-benar menikmati perayaan kemerdekaan tahun itu.
+
+---
+
+**Illustration:** "An absurdly chaotic scene at an upscale Indonesian housing complex's Independence Day celebration. In the center, a tall, ridiculously slippery parabolic antenna tower covered in aloe vera gel, with people comically failing to climb it. At the very top, a retro-futuristic silver polishing device shaped like a Victorian diving helmet (the SilverSparkle 9000) is malfunctioning wildly, shooting bright green laser beams erratically. One laser cuts a silk Indonesian flag's rope nearby, causing it to fall. Another laser hits a giant brass complex nameplate, making it blindingly shiny. Balloons shaped like '78' are popping mid-air. Panicked socialites in luxurious batik and kaftans run around amidst debris of torn silk sack race bags and expensive-looking but unappetizing snacks. The lead socialite, Ibu Pina, stands amidst the chaos looking flustered but trying to maintain composure, unaware a tiny golden bamboo spear miniature is stuck in her elaborate hair bun. Dry humor, slightly surreal, vibrant colors but with a sense of luxurious disaster."

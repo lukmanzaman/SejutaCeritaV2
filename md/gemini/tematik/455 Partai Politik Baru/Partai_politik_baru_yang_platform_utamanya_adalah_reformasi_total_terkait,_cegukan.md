@@ -1,0 +1,118 @@
+# Ketika Sendok Terbang Memilih Arah
+
+Partai Revolusi Anti-Cegukan (PRAC) muncul entah dari mana, seperti cegukan itu sendiri: tiba-tiba, sedikit mengganggu, dan sulit diabaikan. Didirikan oleh sosok enigmatik yang hanya dikenal sebagai Bapak Kentung, partai ini mengusung platform tunggal yang begitu spesifik sekaligus membingungkan: reformasi total dan menyeluruh terhadap fenomena cegukan nasional. Anehnya, di tengah hiruk-pikuk politik yang biasa berkutat pada ekonomi dan infrastruktur, gagasan absurd ini justru mendapat perhatian yang tak terduga, membuktikan bahwa logika terkadang hanyalah saran opsional dalam demokrasi.
+
+## Kelahiran Sebuah Gagasan Mulia (Tapi Agak Aneh)
+
+Semua bermula di sebuah warung kopi sederhana di pinggiran kota megapolitan Antah-Berantah, yang terkenal dengan kualitas kopinya yang biasa saja tapi gorengannya luar biasa renyah. Di sanalah Bapak Drs. H. Kentung Wijoyo Adi Negoro (gelar dan nama yang panjangnya berbanding terbalik dengan kesabarannya terhadap cegukan) mengalami pencerahan. Bukan pencerahan spiritual agung, melainkan pencerahan yang dipicu oleh serangan cegukan paling brutal dalam sejarah hidupnya, yang berlangsung selama—menurut klaimnya yang sedikit dramatis—tiga hari tiga malam tanpa henti.
+
+"Hik! Tiga hari! Hik! Bayangkan! Hik! Saya tidak bisa makan! Hik! Saya tidak bisa tidur! Hik! Rapat penting dengan Klien Keripik Udang Internasional? Hik! Batal! Ini bukan masalah pribadi! Hik! Ini krisis nasional!" begitu keluhnya pada Mak Warni, pemilik warung kopi, di sela-sela isapan rokok kretek dan cegukan yang memilukan. Mak Warni hanya mengangguk sopan, sambil diam-diam menghitung berapa banyak gelas air putih yang sudah diminum Bapak Kentung (dua belas) dan berapa kali ia mencoba menahan napas hingga wajahnya menyerupai terong ungu (tujuh kali).
+
+Konon, pada cegukan ke-1.734 (Bapak Kentung menghitungnya dengan cermat menggunakan aplikasi penghitung dzikir di ponsel jadulnya), sebuah visi menghantamnya. Bukan visi malaikat atau leluhur, melainkan visi sebuah Indonesia—bahkan dunia—yang bebas dari tirani cegukan. Di mana anak-anak bisa belajar tanpa terinterupsi bunyi "hik!" yang memalukan. Di mana para pejabat bisa berpidato dengan lancar tanpa jeda paksa yang menggelikan. Di mana pasangan kekasih bisa berbisik mesra tanpa disela kontraksi diafragma yang tak diundang.
+
+Maka, dengan sisa-sisa tenaga dan modal dari menjual koleksi perangko langka bergambar capung bersayap tiga miliknya, Bapak Kentung mendirikan Partai Revolusi Anti-Cegukan (PRAC). Markas besarnya? Bukan gedung megah, melainkan garasi rumahnya yang disulap seadanya, diapit oleh tumpukan ban bekas dan kandang ayam milik tetangga. Di dindingnya terpampang poster besar bertuliskan slogan partai: **"PRAC: Sekali Ceguk Tak Kembali!"** dengan gambar diagram anatomi diafragma yang diberi tanda silang merah tebal. Di sudut ruangan, diletakkan sebuah artefak penting yang kelak menjadi ikon partai: sebuah botol acar bawang merah fermentasi super asam, yang menurut Bapak Kentung adalah prototipe pertama "Serum Anti-Singultus Wijoyo". Benda ini, awalnya hanya pajangan aneh, entah bagaimana akan memainkan peran tak terduga di kemudian hari.
+
+## Manifesto Anti-Singultus yang Menggemparkan
+
+Jika partai lain menawarkan program ekonomi kerakyatan atau revolusi mental, PRAC menawarkan sesuatu yang jauh lebih... fokus. Manifesto mereka, setebal buku telepon (yang ironisnya sudah jarang ditemukan), merinci rencana reformasi cegukan dalam 12 Jilid Epik. Beberapa poin utamanya cukup membuat dahi pengamat politik berkerut lebih dalam dari biasanya:
+
+  1. **Pembentukan Kementerian Koordinasi Urusan Pernapasan dan Diafragma (Kemenkopedi):** Sebuah kementerian baru yang bertugas khusus mengawasi, meneliti, dan menanggulangi segala bentuk cegukan di seluruh nusantara. Menteri pertamanya? Tentu saja, Bapak Kentung sendiri yang dicalonkan. Anggaran kementerian ini diusulkan setara dengan anggaran pertahanan, dengan argumen bahwa "cegukan adalah musuh tak terlihat yang menggerogoti produktivitas bangsa."
+
+  2. **Program Wajib Latih Ritme Napas Nasional (Walirinas):** Setiap warga negara diwajibkan mengikuti pelatihan pernapasan diafragma terkontrol minimal sebulan sekali. Pelatihan ini akan dipandu oleh instruktur bersertifikat PRAC, yang sebagian besar adalah mantan guru senam aerobik dan pesulap spesialis trik menahan napas. Kegagalan mengikuti Walirinas dapat dikenai sanksi berupa denda atau kerja sosial membersihkan patung pahlawan dengan sikat gigi.
+
+  3. **Hari Bebas Cegukan Nasional:** Setiap tanggal 17 Agustus (dipilih karena semangat proklamasi, entah apa hubungannya), seluruh warga diimbau untuk tidak cegukan sama sekali selama 24 jam. Akan ada patroli "Satgas Anti-Hik" yang berkeliling memantau dan memberikan teguran simpatik (berupa segelas air dingin dan instruksi menahan napas).
+
+  4. **Subsidi Acar Bawang Merah Fermentasi:** Acar bawang merah fermentasi super asam resep Bapak Kentung (yang kini dinamai "Kentung Cure™") akan disubsidi besar-besaran dan dibagikan gratis di Puskesmas sebagai pertolongan pertama cegukan. Efektivitasnya masih diperdebatkan secara ilmiah, tapi Bapak Kentung bersikeras itu mujarab berdasarkan "pengalaman pribadi dan testimoni bisik-bisik tetangga."
+
+  5. **Riset Nasional Etiologi dan Pemberantasan Cegukan (Risnas EPC):** Mengalokasikan dana triliunan rupiah untuk riset mendalam mengenai penyebab cegukan. Termasuk penelitian genetika cegukan, pengaruh fase bulan terhadap frekuensi cegukan, hingga pengembangan teknologi "Perisai Sonik Anti-Singultus" yang dapat membatalkan cegukan dari jarak jauh.
+
+
+
+
+Manifesto ini, ketika dipresentasikan dalam konferensi pers pertama PRAC (yang dihadiri tiga wartawan magang dan seekor kucing liar), disambut dengan keheningan canggung yang diselingi bunyi jangkrik. Namun, entah bagaimana, berita tentang partai aneh ini menyebar seperti virus—atau mungkin seperti cegukan itu sendiri. Beberapa menertawakan, beberapa menganggapnya angin lalu, tapi sebagian kecil mulai berpikir, "Hmm, cegukan memang menyebalkan, sih..."
+
+Narator cerita ini, yang kebetulan hadir di konferensi pers tersebut (karena dijanjikan gorengan gratis oleh Mak Warni), harus mengakui bahwa presentasi Bapak Kentung, meski absurd, memiliki semacam... daya tarik aneh. Mungkin karena kesungguhannya yang tanpa cela, atau mungkin karena semua orang diam-diam pernah merasa sangat terganggu oleh cegukan setidaknya sekali seumur hidup. Atau mungkin juga karena gorengan Mak Warni hari itu memang benar-benar enak. Sulit untuk memastikan.
+
+## Kampanye Blusukan Gaya Baru (Dengan Sedikit Kejutan)
+
+Menyadari keterbatasan dana dan popularitas awal yang setara dengan jamur kuping di musim kemarau, PRAC mengadopsi strategi kampanye yang unik dan, tentu saja, absurd. Lupakan baliho raksasa atau iklan televisi mahal. Bapak Kentung dan para relawan setianya (yang terdiri dari keponakannya yang baru lulus SMK, pensiunan petugas pos, dan seorang wanita paruh baya yang mengaku bisa berkomunikasi dengan diafragma orang lain) memilih jalur blusukan militan.
+
+Mereka mendatangi pasar-pasar tradisional bukan untuk membeli sayur, tapi untuk membagikan sampel mini "Kentung Cure™" dalam kemasan sachet bergambar Bapak Kentung sedang menahan napas dengan heroik. Reaksi pedagang dan pembeli beragam. Ada yang menerima dengan sopan sambil menahan tawa, ada yang langsung membuangnya ke tempat sampah terdekat, ada pula yang penasaran mencicipinya dan langsung meringis kepedesan atau keasaman. "Ini obat cegukan atau rujak cuka?" tanya seorang ibu penjual jamu sambil berkaca-kaca.
+
+Selain bagi-bagi acar, mereka juga menggelar "Flashmob Tahan Napas Massal" di alun-alun kota. Puluhan relawan PRAC tiba-tiba berkumpul, mengambil napas dalam-dalam secara serempak, lalu menahan napas selama mungkin. Aksi ini seringkali berakhir kacau, dengan beberapa peserta terbatuk-batuk hebat atau hampir pingsan, namun berhasil menarik perhatian media lokal (yang biasanya meliput berita kucing terjebak di pohon).
+
+Salah satu momen kampanye paling ikonik adalah ketika PRAC mencoba mengadakan "Konser Hening Anti-Cegukan". Idenya adalah mengumpulkan massa untuk menikmati keheningan total selama satu jam, sebagai bentuk protes terhadap polusi suara internal yang disebabkan cegukan. Sayangnya, acara ini gagal total karena berbagai alasan: suara knalpot motor yang meraung-raung di sekitar lokasi, penjual es tung-tung yang membunyikan loncengnya tanpa henti, dan ironisnya, salah satu relawan PRAC sendiri yang tiba-tiba terserang cegukan keras di tengah keheningan.
+
+Di tengah kampanye yang penuh improvisasi ini, muncul pesaing tak terduga: Partai Reformasi Kupas Jeruk Efisien (PRKJE). Dipimpin oleh seorang mantan insinyur tata kota yang terobsesi dengan cara mengupas jeruk yang optimal, PRKJE menganggap PRAC sebagai ancaman terhadap fokus isu-isu fundamental bangsa (seperti efisiensi pengupasan jeruk). Debat-debat kecil sering terjadi di tingkat kecamatan antara pendukung PRAC dan PRKJE, biasanya berkisar pada apakah lebih penting memberantas cegukan atau menemukan cara mengupas jeruk sunkist dalam waktu kurang dari lima detik.
+
+Narator ini sempat menyaksikan salah satu 'debat' tersebut di sebuah pos ronda. Argumennya berkisar dari "Cegukan mengganggu konsentrasi saat mengupas jeruk!" hingga "Mengupas jeruk dengan benar dapat melatih diafragma dan mencegah cegukan!". Sungguh perdebatan intelektual tingkat tinggi yang, sejujurnya, membuat kepala sedikit pening. Namun, satu hal yang konsisten dalam kampanye PRAC adalah kehadiran botol acar bawang merah fermentasi Bapak Kentung. Benda itu selalu ada, dipajang di meja kampanye, kadang digunakan sebagai pemberat kertas, kadang hampir tumpah. Keberadaannya yang konstan terasa seperti detail latar belakang yang aneh, namun entah mengapa selalu menarik perhatian.
+
+## Debat Kandidat: Pertarungan Gagasan (Tentang Cegukan)
+
+Puncak perhatian publik terhadap PRAC terjadi saat Bapak Kentung diundang ke acara debat kandidat nasional yang disiarkan langsung oleh stasiun televisi terkemuka, "Metro Tipi" (nama disamarkan demi menghindari somasi, tapi semua orang tahu stasiun mana yang dimaksud). Berdiri di antara kandidat-kandidat dari partai besar dengan program-program ambisius tentang ekonomi makro dan hubungan internasional, Bapak Kentung tampak sedikit... out of place. Jasnya sedikit kebesaran, dasinya sedikit miring, tapi matanya menyiratkan keyakinan yang tak tergoyahkan pada misinya.
+
+Moderator debat, seorang jurnalis senior bernama Mbak Najwa Shihabiyah (nama juga sedikit diplesetkan), mencoba memulai dengan pertanyaan tentang strategi pengentasan kemiskinan. Kandidat lain memberikan jawaban standar yang penuh data dan jargon ekonomi. Ketika giliran Bapak Kentung, ia terdiam sejenak, lalu berkata dengan nada serius, "Kemiskinan memang masalah penting, Mbak Najwa. Tapi tahukah Anda apa yang lebih mengganggu produktivitas rakyat miskin? Cegukan! Bayangkan seorang petani sedang mencangkul, tiba-tiba 'hik!'. Cangkulnya bisa meleset mengenai kakinya! Bayangkan seorang nelayan sedang menarik jala, tiba-tiba 'hik!'. Konsentrasinya buyar, ikan bisa lepas! Reformasi cegukan adalah fondasi pengentasan kemiskinan yang sesungguhnya!"
+
+Ruangan studio hening sejenak, lalu terdengar tawa tertahan dari beberapa penonton. Kandidat lain tampak bingung, mencoba mencari cara merespons argumen absurd tersebut. Mbak Najwa, dengan profesionalisme tinggi, mencoba mengembalikan topik ke masalah infrastruktur. "Bapak Kentung, bagaimana rencana PRAC terkait pembangunan infrastruktur?"
+
+"Infrastruktur vital, Mbak!" jawab Bapak Kentung sigap. "Tapi infrastruktur terbaik adalah infrastruktur pernapasan kita! Diafragma yang kuat, paru-paru yang sehat! PRAC akan membangun 'Infrastruktur Anti-Cegukan' di seluruh negeri: pusat-pusat pelatihan Walirinas, laboratorium Risnas EPC, pabrik Kentung Cure™ bersubsidi! Jalan tol boleh mulus, tapi kalau pengemudinya cegukan terus, bahaya!"
+
+Setiap pertanyaan, tak peduli topiknya—pendidikan, kesehatan, pertahanan, lingkungan hidup—selalu berhasil diputarbalikkan oleh Bapak Kentung menjadi relevan dengan isu cegukan. Dengan kelihaian seorang orator ulung (atau mungkin hanya karena terlalu sering berlatih di depan cermin garasi), ia menghubungkan cegukan dengan perubahan iklim ("Pola pernapasan yang tidak teratur berkontribusi pada emisi karbon personal!"), kualitas pendidikan ("Anak cegukan sulit fokus belajar!"), bahkan keamanan siber ("Hacker bisa memanfaatkan momen cegukan untuk mencuri data!").
+
+Narator, yang menonton debat ini dari warung kopi Mak Warni (kali ini sambil menikmati teh tawar karena gorengan sudah habis), merasa ada yang aneh. Argumen Bapak Kentung jelas-jelas mengada-ada dan seringkali melanggar hukum logika dasar. Namun, entah mengapa, penonton di warung kopi tampak terpengaruh. Ada yang mengangguk-angguk setuju, ada yang bergumam "Benar juga, ya...", bahkan Mak Warni sempat nyeletuk, "Pantesan kemarin pas cegukan, sinyal Wi-Fi warung jadi lemot!" Apakah ini efek karisma Bapak Kentung? Atau hanya karena semua orang sudah lelah dengan janji politik yang itu-itu saja dan mendambakan sesuatu yang... berbeda, meskipun aneh? Sulit dikatakan. Yang jelas, setelah debat itu, popularitas PRAC meroket secara misterius.
+
+## Fenomena PRAC: Antara Simpati dan Kebingungan Massal
+
+Pasca debat kandidat, PRAC menjadi buah bibir nasional. Tagar #StopHikNow dan #KentungUntukIndonesiaBebasCegukan sempat menjadi trending topic di media sosial (meski sebagian besar isinya adalah meme lucu tentang Bapak Kentung dan acar bawangnya). Media massa, yang awalnya menganggap PRAC sebagai lelucon politik, mulai meliputnya dengan lebih serius—atau setidaknya, dengan kebingungan yang lebih serius.
+
+Wawancara dengan "pakar" mulai bermunculan. Profesor Bambang Adisendawa, M.Kes (Magister Kesehatan Sendawa) dari Universitas Negeri Entah Dimana, menyatakan dalam sebuah acara talkshow pagi, "Secara medis, cegukan atau singultus adalah kontraksi involunter diafragma. Penyebabnya multifaktorial. Usulan PRAC untuk reformasi total mungkin terdengar... ambisius. Tapi kita tidak bisa memungkiri dampak psikologis dan sosial dari cegukan kronis." Pernyataannya yang diplomatis dan penuh istilah teknis itu justru semakin menambah kebingungan publik.
+
+Di sisi lain, muncul pula kelompok penentang yang semakin vokal. Aliansi Nasional Pecinta Sensasi Cegukan (ANPSC), sebuah kelompok lobi bawah tanah yang anggotanya dirahasiakan, mengeluarkan pernyataan pers yang mengutuk PRAC. "Cegukan adalah bagian dari pengalaman manusiawi!" tulis mereka. "Sensasi 'hik!' yang tiba-tiba itu memberikan kejutan kecil dalam hidup yang monoton. PRAC ingin merampas hak dasar kita untuk terkejut secara diafragmatis!"
+
+Survei opini publik menunjukkan hasil yang membingungkan. Elektabilitas PRAC naik turun seperti grafik detak jantung orang yang baru saja minum kopi tubruk tiga gelas. Sebagian responden mengaku mendukung PRAC karena "lucu" atau "bosan dengan partai lama". Sebagian lain mendukung karena benar-benar percaya pada urgensi pemberantasan cegukan. Ada pula yang mengaku akan memilih PRAC sebagai bentuk protes.
+
+Bapak Kentung sendiri semakin menikmati sorotan. Ia mulai sering tampil di acara-acara televisi, dari program masak (ia mendemokan resep acar bawang Kentung Cure™) hingga acara musik (ia mencoba menyanyikan lagu mars PRAC yang iramanya mirip lagu anak-anak tapi liriknya tentang anatomi pernapasan). Ia bahkan sempat diundang memberikan kuliah umum di sebuah universitas swasta ternama dengan tema "Singultus sebagai Ancaman Geopolitik Abad 21". Para mahasiswa tampak terpukau, atau mungkin hanya bingung harus bereaksi bagaimana.
+
+Di tengah euforia dan kebingungan ini, narator mencoba mencari perspektif yang lebih jernih. Apakah ini sebuah gerakan politik serius yang menyamar dalam balutan absurditas? Ataukah ini murni manifestasi dari kebosanan kolektif terhadap politik konvensional? Atau jangan-jangan, Bapak Kentung hanya seorang pria paruh baya eksentrik yang kebetulan sangat, sangat membenci cegukan dan berhasil meyakinkan banyak orang untuk ikut membencinya? Jawabannya mengambang di udara, seperti potensi cegukan yang siap menyerang kapan saja.
+
+## Hari Pemilihan: Dentuman atau Desahan?
+
+Hari H pemilihan umum tiba. Atmosfer terasa tegang, bercampur dengan aroma antisipasi dan sedikit bau acar bawang dari para simpatisan PRAC yang berjaga di sekitar Tempat Pemungutan Suara (TPS). Bapak Kentung sendiri memberikan hak suaranya di TPS dekat garasi rumahnya, mengenakan kemeja batik bergambar motif diafragma abstrak. Kepada wartawan yang mengerubunginya, ia hanya berkata singkat, "Hari ini, bukan hanya suara rakyat yang menentukan, tapi juga irama napas bangsa. Mari kita pilih masa depan tanpa 'hik!'"
+
+Sepanjang hari, laporan-laporan aneh bermunculan dari berbagai daerah. Di sebuah desa di Jawa Tengah, dilaporkan terjadi "serangan cegukan massal" tepat ketika proses pemungutan suara sedang berlangsung, menyebabkan kepanikan sesaat dan beberapa surat suara tercoblos dua kali secara tidak sengaja. Di Sulawesi, seorang petugas KPPS terpaksa digantikan karena cegukannya tidak berhenti sejak pagi, membuatnya kesulitan menghitung suara. Di Jakarta, sempat viral video seorang pemilih yang keluar dari bilik suara sambil cegukan keras, memicu spekulasi liar tentang "intervensi diafragmatis" dalam pemilu.
+
+Hasil hitung cepat (quick count) menunjukkan persaingan yang ketat antara partai-partai besar. Namun, yang mengejutkan semua orang adalah perolehan suara PRAC. Meskipun tidak menjadi pemenang mutlak, PRAC berhasil melampaui ambang batas parlemen secara signifikan, meraih jumlah kursi yang cukup untuk menjadi kekuatan politik yang diperhitungkan. Analis politik tergagap di televisi, mencoba menjelaskan fenomena ini dengan teori-teori kompleks tentang protest vote, novelty factor, dan mungkin pengaruh fase bulan purnama (yang kebetulan terjadi malam sebelumnya).
+
+Malam itu, di markas besar PRAC (baca: garasi Bapak Kentung), suasana gegap gempita. Para relawan bersorak sorai, beberapa sambil menahan napas sebagai bentuk perayaan. Bapak Kentung, dengan mata berkaca-kaca, naik ke atas podium darurat (tumpukan ban bekas yang dilapisi karpet merah pinjaman). "Saudara-saudara sepernapasan!" serunya, suaranya serak karena terlalu banyak berorasi (dan mungkin sedikit cegukan emosional). "Ini bukan kemenangan saya! Ini bukan kemenangan PRAC! Ini adalah kemenangan diafragma bangsa! Hari ini, kita buktikan bahwa cegukan bukanlah takdir! Hik... eh, maaf." Ia buru-buru meminum segelas air dari botol acar bawang Kentung Cure™ yang selalu dibawanya.
+
+## Babak Baru: Kementerian Koordinasi Urusan Persendokan dan Pernapasan
+
+Kemenangan (parsial) PRAC membawa konsekuensi nyata. Setelah negosiasi alot yang melibatkan pertukaran janji dukungan politik dengan beberapa resep rahasia acar bawang, PRAC berhasil mendorong pembentukan lembaga baru setingkat kementerian: Badan Nasional Penanggulangan Gangguan Diafragma (BNPGD), sebagai kompromi dari usulan Kemenkopedi. Bapak Kentung, meskipun tidak menjadi menteri, ditunjuk sebagai Kepala Badan.
+
+Langkah pertama BNPGD adalah menetapkan Kentung Cure™ sebagai obat cegukan standar nasional yang wajib tersedia di seluruh fasilitas kesehatan. Botol-botol acar bawang merah fermentasi super asam itu kini diproduksi massal oleh sebuah BUMN farmasi (yang sebelumnya spesialis memproduksi obat batuk sirup), lengkap dengan label halal dan nomor registrasi BPOM (Badan Pengawas Obat dan Makanan, yang entah bagaimana meloloskannya). Program Walirinas juga mulai digulirkan, meskipun implementasinya di lapangan seringkali kocak. Di beberapa daerah, pelatihan napas ini digabung dengan senam poco-poco atau latihan baris-berbaris hansip, menghasilkan gerakan-gerakan sinkronisasi napas yang aneh tapi menghibur.
+
+Namun, ironisnya, "reformasi total cegukan" yang menjadi inti platform PRAC tetap menjadi sesuatu yang abstrak. BNPGD lebih banyak sibuk dengan urusan birokrasi internal, rapat koordinasi antar-lembaga yang membahas definisi operasional "cegukan kronis", dan perdebatan sengit tentang desain seragam petugas Satgas Anti-Hik. Riset triliunan rupiah untuk Risnas EPC dialihkan untuk studi banding ke negara-negara yang (konon) memiliki tingkat cegukan rendah, seperti Antartika (karena populasi pinguinnya jarang dilaporkan cegukan).
+
+Narator ini, dalam upaya jurnalistik investigatif (atau sekadar iseng), mencoba mencari data konkret tentang penurunan angka cegukan nasional pasca reformasi PRAC. Hasilnya? Nihil. Tidak ada data valid sebelum maupun sesudah. BNPGD mengklaim sukses besar berdasarkan testimoni-testimoni anekdotal dan penurunan keluhan cegukan di hotline pengaduan mereka (yang mungkin lebih disebabkan karena orang malas menelepon atau nomornya sering sibuk). Tampaknya, reformasi cegukan ini lebih merupakan sebuah gagasan besar yang semua orang setuju untuk percaya, daripada sebuah perubahan nyata yang terukur. Sebuah MacGuffin politik yang sempurna.
+
+## Refleksi Seorang Martir Anti-Cegukan
+
+Beberapa bulan setelah hiruk-pikuk pemilu dan pembentukan BNPGD, narator berhasil mendapatkan kesempatan langka untuk mewawancarai Bapak Kentung di kantor barunya yang megah (meski masih sedikit berbau cuka dari sampel Kentung Cure™ yang dipajang di mana-mana). Bapak Kentung tampak lebih gemuk, jasnya kini pas di badan, dan dasinya lurus sempurna.
+
+"Jadi, Bapak Kentung," tanya narator, "setelah semua ini, apakah Bapak merasa misi pemberantasan cegukan sudah berhasil?"
+
+Bapak Kentung tersenyum bijaksana, menatap ke luar jendela ke arah gedung-gedung pencakar langit ibu kota. "Keberhasilan itu relatif, anak muda," ujarnya dengan nada filosofis. "Yang terpenting bukanlah menghilangkan setiap 'hik!' di negeri ini. Yang terpenting adalah kita telah berhasil mengangkat kesadaran bangsa akan pentingnya harmoni pernapasan. Kita telah menyatukan rakyat dalam sebuah perjuangan bersama melawan musuh tak terlihat. Kita telah..."
+
+Tiba-tiba, Bapak Kentung terdiam. Matanya sedikit melotot. Wajahnya memerah. Lalu...
+
+"Hik!"
+
+Sebuah cegukan kecil, hampir tak terdengar, lolos dari bibirnya. Ia buru-buru menutup mulut, tampak sedikit malu.
+
+"Maaf," katanya sambil meraih gelas berisi air putih di mejanya (bukan Kentung Cure™ kali ini). "Kadang... kadang dia masih suka datang."
+
+Ada jeda hening yang canggung. Narator menahan senyum. Bapak Kentung meminum airnya perlahan. Di dinding kantornya, tergantung sebuah piagam penghargaan dari Museum Rekor Absurditas Indonesia untuk "Partai Politik dengan Platform Paling Spesifik". Di bawahnya, poster PRAC dengan slogan "Sekali Ceguk Tak Kembali!" tampak sedikit ironis. Mungkin, pada akhirnya, beberapa hal memang ditakdirkan untuk kembali, tak peduli seberapa keras kita mencoba mereformasinya. Atau mungkin, Bapak Kentung hanya perlu minum segelas lagi Kentung Cure™ andalannya. Siapa tahu?
+
+---
+
+**Illustration:** "A slightly chaotic Indonesian street scene during an election campaign. In the center, a middle-aged man in an ill-fitting suit (Bapak Kentung) stands on a makeshift podium made of old tires, passionately gesturing while holding a large jar of bright red pickled onions. Around him, a small, bewildered crowd watches; some hold small sample sachets of the pickled onions, looking dubious. Banners with the text 'PRAC: Sekali Ceguk Tak Kembali!' and diagrams of diaphragms hang haphazardly. In the background, a rival campaigner for 'Partai Reformasi Kupas Jeruk Efisien' is trying to demonstrate peeling an orange quickly, largely ignored. The overall mood is vibrantly absurd and colorful."

@@ -1,0 +1,101 @@
+# Peron Penghabisan Rasa Gatal
+
+## Euforia Sintetis dan Sedikit Gatal di Hidung
+
+Dunia menyambut PanaceaPrime™ dengan gegap gempita yang biasanya hanya diperuntukkan bagi penemuan irisan roti tawar atau diskon besar-besaran akhir tahun. Vaksin universal! Akhir dari pilek, flu burung eksotis yang hanya menyerang kolektor perangko langka, hingga penyakit misterius yang membuat kuku kaki tumbuh ke dalam membentuk spiral Fibonacci. Profesor Zulkifli Al-Gebra, sang penemu jenius namun terkenal pelupa (ia pernah secara tidak sengaja mempatenkan resep telur mata sapi ibunya sebagai algoritma kompresi data), diarak keliling kota di atas tandu yang terbuat dari jarum suntik bekas—simbolisme yang agak kurang dipikirkan, sebenarnya.
+
+"Ini fajar baru bagi kemanusiaan!" seru Walikota Megapolitania Absurdia, Bapak Karto Kembang-Kempis, dalam pidato peluncuran yang disiarkan langsung ke seluruh penjuru negeri, sedikit terganggu oleh fakta bahwa dasi kupu-kupunya berputar sendiri tanpa henti. "Tidak ada lagi izin sakit! Produktivitas akan meroket! Ekonomi akan melambung seperti balon helium yang diisi ambisi!"
+
+Distribusi PanaceaPrime™ dilakukan dengan efisiensi birokratis yang mencengangkan. Antrean mengular di pusat-pusat vaksinasi dadakan, seringkali di lokasi-lokasi yang kurang lazim seperti bekas pabrik pengolahan limbah tahu atau di tengah lapangan golf mini bertema bajak laut. Orang-orang rela mengantre berjam-jam, didorong oleh janji hidup bebas penyakit dan sedikit iming-iming kupon diskon 5% untuk pembelian sikat gigi elektrik berikutnya (sponsor utama kampanye vaksinasi adalah sebuah perusahaan sikat gigi sonik yang ambisius).
+
+Profesor Al-Gebra sendiri, setelah menerima suntikan kehormatan pertama (yang nyaris disuntikkan ke pot tanaman hias di sebelahnya oleh perawat yang gugup), lebih banyak menghabiskan waktunya di laboratorium bawah tanahnya yang berantakan, kembali tenggelam dalam hobi eksentriknya: mengoleksi tutup selokan antik dari berbagai era dan penjuru dunia. "Ada keindahan matematis dalam desainnya, kau tahu," gumamnya pada asistennya, seekor marmut bernama Pythagoras yang tampaknya memahami persamaan diferensial lebih baik daripada kebanyakan mahasiswa tingkat akhir. "Pola-pola ini... mereka menyimpan rahasia." Tak seorang pun, termasuk sang profesor sendiri, menyadari betapa profetiknya gumaman itu.
+
+Selama beberapa minggu pertama, dunia tampak benar-benar menjadi tempat yang lebih baik. Orang-orang berhenti bersin di tempat umum. Penjualan tisu kertas anjlok drastis, menyebabkan krisis kecil di industri kehutanan dan memaksa beberapa perusahaan kertas beralih memproduksi origami berbentuk angsa dalam skala industri. Senyum merekah di mana-mana, sebagian karena kesehatan yang membaik, sebagian lagi karena efek samping minor PanaceaPrime™ yang membuat otot wajah sedikit kejang menjadi senyum permanen yang agak mengerikan.
+
+Namun, seperti halnya pesta yang terlalu meriah atau diskon yang terlalu bagus untuk jadi kenyataan, idilia ini tak berlangsung lama. Perlahan tapi pasti, laporan-laporan aneh mulai bermunculan. Bukan tentang penyakit lama yang kambuh, oh tidak. PanaceaPrime™ bekerja sempurna untuk itu. Ini sesuatu yang baru. Sesuatu yang... spesifik. Sesuatu yang berhubungan dengan deru lokomotif dan aroma khas peron yang lembap.
+
+## Sindrom Stasiun Sentral yang Meresahkan
+
+Barnabas Tiktik Pundi-Pundi adalah contoh klasik korban pertama. Seorang akuntan junior di firma "Hitung Cepat & Lari Lambat", Barnabas adalah makhluk rutinitas. Setiap pagi, pukul 07:13 tepat, ia akan tiba di Stasiun Sentral Megapolitania Absurdia, membeli koran "Kabar Kemarin Sore", dan naik kereta komuter jalur oranye menuju distrik perkantoran. Hidupnya teratur seperti tabel perkalian, sedikit membosankan mungkin, tapi bisa diprediksi.
+
+Sampai suatu Senin pagi yang cerah namun menentukan. Begitu kakinya melangkah melewati pintu masuk utama stasiun yang megah (dengan pilar-pilar bergaya Neo-Gotik Absurdis dan patung perunggu raksasa pendiri kota yang sedang berjuang membuka sekaleng sarden), Barnabas merasakan sensasi aneh. Dimulai dengan gatal hebat di ujung hidungnya, diikuti oleh bersin eksplosif yang membuat topi seorang wanita tua terbang dan mendarat dengan sempurna di atas kepala patung sarden tadi.
+
+"Maaf, Bu!" seru Barnabas, sambil menggosok hidungnya yang kini memerah. Tapi itu baru permulaan. Dalam hitungan detik, kulit di lengannya mulai berubah warna, membentuk pola kotak-kotak persis seperti ubin keramik peron di depannya. Lalu datanglah dorongan tak tertahankan untuk menyanyikan lagu—bukan lagu pop terbaru atau lagu kebangsaan, melainkan jadwal keberangkatan kereta api tujuan Kota Tepian Mimpi Pukul 07:28, lengkap dengan pengumuman perubahan peron dadakan.
+
+"KA Ekspres Halilintar Senja... tujuan... hatschiii!... Kota Rembulan Pecah... diperkirakan... kulitku jadi motif catur!... tiba di peron... tolooong!... tiga!" teriaknya, sambil berguling-guling di lantai, mencoba menggaruk punggungnya yang kini terasa seperti dilapisi aspal miniatur.
+
+Orang-orang menatap ngeri, lalu perlahan mundur. Beberapa petugas keamanan stasiun mendekat dengan hati-hati, membawa jaring penangkap kupu-kupu ukuran industri dan buku panduan "Menangani Penumpang Eksentrik Jilid 3: Kasus Alergi Dekorasi Interior".
+
+Barnabas bukan satu-satunya. Dalam beberapa hari, laporan serupa membanjiri saluran berita dan media sosial. Orang-orang di seluruh negeri, dari Sabang sampai Merauke (jika Sabang dan Merauke kebetulan punya stasiun kereta api dalam realitas cerita ini, yang mana narator agak ragu tapi demi kelancaran narasi kita anggap saja begitu), mengalami reaksi aneh saat mendekati, memasuki, atau bahkan hanya memikirkan terlalu keras tentang stasiun kereta api.
+
+Gejalanya bervariasi secara liar dan kreatif. Ada yang tiba-tiba fasih berbahasa isyarat lokomotif uap kuno. Ada yang matanya berubah menjadi lampu sinyal kereta mini, berkedip merah dan hijau bergantian. Ada pula yang secara spontan mengeluarkan suara klakson kereta setiap kali mendengar kata "tiket" atau "peron". Seorang wanita dilaporkan mulai menumbuhkan rel kereta api mini di sepanjang tulang punggungnya.
+
+Panik massal nyaris terjadi, namun berhasil diredam oleh pernyataan resmi dari Kementerian Transportasi, Cuaca Cerah, dan Keajaiban Tak Terduga (KTCCKT) yang meyakinkan publik bahwa ini hanyalah "reaksi adaptasi sementara terhadap era baru bebas penyakit" dan menyarankan warga untuk "sementara waktu menghindari kontak visual langsung dengan bangunan yang menyerupai lokomotif atau gerbong." Pernyataan yang sangat membantu, tentu saja.
+
+Profesor Al-Gebra dipanggil menghadap komite darurat pemerintah. Ia muncul dengan rambut lebih acak-acakan dari biasanya, membawa sebuah tutup selokan berkarat dari era Victoria di bawah lengannya. "Saya... saya sedang meneliti kemungkinan korelasi antara frekuensi resonansi besi tempa abad ke-19 dan pola bersin manusia," jelasnya pada para pejabat yang tampak bingung. "Tapi sepertinya tidak ada hubungannya. Mungkin ini hanya... psikologis?"
+
+Narator, yang memiliki akses ke catatan laboratorium Profesor yang ditulis di belakang tagihan listrik dan serbet pizza, tahu bahwa Profesor Al-Gebra sebenarnya mencurigai sesuatu yang lain. Sesuatu yang berkaitan dengan molekul pengikat super canggih dalam PanaceaPrime™ yang dirancang untuk menempel pada reseptor penyakit apa pun, namun mungkin, hanya mungkin, memiliki afinitas tak terduga terhadap... sesuatu yang spesifik di lingkungan stasiun kereta api. Tapi apa? Debu rem? Minyak pelumas rel? Aura kesepian para komuter? Atau mungkin sesuatu yang lebih aneh lagi?
+
+## Adaptasi Absurd dan Agen Birokrasi
+
+Kehidupan harus terus berjalan, bahkan jika berjalan kaki menjadi satu-satunya pilihan yang aman. Kota Megapolitania Absurdia, dan kota-kota lain di seluruh negeri, mulai beradaptasi dengan cara-cara yang hanya bisa digambarkan sebagai "kreatif secara putus asa."
+
+Stasiun Sentral yang dulunya ramai kini menjadi zona terlarang yang dijaga oleh petugas berhazmat lengkap, lebih mirip pintu masuk ke fasilitas nuklir daripada pusat transportasi. Jeng Sri Menanti Rejeki, petugas loket tiket veteran dengan senyum secerah lampu neon redup, mendapati dirinya menganggur secara spektakuler. Stasiunnya kosong melompong, hanya dihuni oleh gema langkah kakinya sendiri dan beberapa merpati pemberani yang tampaknya kebal alergi (atau mungkin hanya terlalu bodoh untuk peduli).
+
+Tak mau menyerah pada keputusasaan (atau kebosanan), Jeng Sri mengubah loket tiketnya menjadi warung dadakan yang menjual "Rujak Cingur Anti-Alergi Stasiun" (resep rahasia yang melibatkan banyak jahe dan sedikit doa) dan "Es Teh Manis Pengalih Perhatian". Ia bahkan mulai mengadakan kelas yoga di aula utama stasiun yang luas, dengan pilar-pilar marmer besar sebagai murid-muridnya yang paling patuh dan tidak pernah mengeluh. "Rasakan energi bumi mengalir melalui fondasi Anda, Pilar C-12!" serunya pada sebuah pilar kokoh yang tampak merespons dengan getaran halus (atau mungkin itu hanya getaran dari truk sampah yang lewat di luar).
+
+Sementara itu, Barnabas Pundi-Pundi, seperti jutaan komuter lainnya, harus mencari cara alternatif untuk mencapai kantornya yang berjarak 30 kilometer. Pilihan pertamanya adalah berjalan kaki, yang membuatnya tiba di kantor pada jam makan siang dengan sepatu jebol dan napas tersengal-sengal. Pilihan kedua, bersepeda, berakhir dengan bencana ketika ia secara tidak sengaja bergabung dengan balap sepeda profesional dan finis di urutan ketiga, membuatnya didiskualifikasi karena tidak terdaftar dan dicurigai menggunakan doping semangat keputusasaan.
+
+Ia mencoba menyewa balon udara pribadi, tetapi daftar tunggunya mencapai tiga tahun. Sistem katapel antar-distrik yang diusulkan pemerintah masih dalam tahap "studi kelayakan dampak lingkungan pada populasi burung camar." Akhirnya, Barnabas menemukan solusi sementara yang agak memalukan: setiap pagi, ia menyamar. Kostumnya bervariasi, mulai dari tukang pos (yang ironisnya harus mengantar surat ke stasiun), semak berjalan (lengkap dengan sarang burung palsu), hingga yang paling ambisius: menyamar sebagai mesin penjual minuman otomatis yang rusak. Penyamaran ini memungkinkannya mendekati area sekitar stasiun (meskipun tidak pernah masuk) untuk naik "Taksi Roda Tiga Alternatif" yang mangkal di zona aman terdekat. Perjalanannya menjadi petualangan harian yang melelahkan dan seringkali melibatkan interaksi canggung dengan orang-orang yang mencoba memasukkan koin ke dalam slot di dadanya.
+
+Di tengah kekacauan adaptif ini, muncullah Agen Budi Pekerti Luhur dari KTCCKT. Agen Budi adalah perwujudan birokrasi yang berjalan dan berbicara. Ia selalu membawa koper penuh formulir (Formulir A-38b untuk Laporan Gejala Alergi Tak Lazim, Formulir C-99-zeta untuk Permohonan Izin Menghirup Udara di Radius 500 Meter dari Rel Kereta Api, dan favoritnya, Formulir Z-Omega-Omega untuk Keluhan Terhadap Formulir Lainnya), dan memiliki kemampuan luar biasa untuk mengadakan rapat mendadak yang tidak menghasilkan apa-apa selain kebutuhan akan rapat lanjutan.
+
+"Menurut data awal kami," Agen Budi mengumumkan dalam konferensi pers yang diadakan di tempat parkir bekas stasiun (karena di dalam terlalu berisiko), sambil menyesuaikan kacamatanya yang tebal, "insiden ini tampaknya berkorelasi kuat dengan paparan terhadap... yah... stasiun kereta api. Kami sedang membentuk gugus tugas multi-kementerian untuk menyelidiki kemungkinan... eh... sesuatu. Sementara itu, kami menghimbau masyarakat untuk tetap tenang dan mengisi Formulir K-Tenang-01."
+
+Agen Budi menghabiskan waktunya mewawancarai saksi mata (seperti Jeng Sri, yang ia curigai menyembunyikan informasi di balik filosofi yoganya) dan mengumpulkan sampel udara, debu, dan lumut dari sekitar stasiun. Ia sangat tertarik pada jenis lumut hijau kebiruan aneh yang tumbuh subur di tembok utara Stasiun Sentral, dekat tempat Barnabas biasa menunggu taksi alternatifnya. Lumut itu, menurut catatannya yang rapi, mengeluarkan aroma samar seperti kayu manis dan kesedihan eksistensial ringan. Agen Budi mengambil sampel lumut tersebut, memasukkannya ke dalam kantong bukti steril, dan memberinya label "Potensi Pemicu Alergi atau Bahan Kue Lezat?". Narator cenderung pada opsi pertama, tapi siapa tahu?
+
+## Tutup Selokan, Lumut Misterius, dan Secercah Harapan (Mungkin)
+
+Profesor Al-Gebra, terisolasi di laboratorium bawah tanahnya, bekerja tanpa lelah. Pythagoras, si marmut, berlarian di atas keyboard, sesekali menghasilkan baris kode yang secara mengejutkan elegan atau memesan persediaan biji bunga matahari dalam jumlah besar secara online. Sang profesor mulai mencurigai bahwa ini bukan sekadar reaksi kimia sederhana. Terlalu spesifik. Terlalu... terpilih. Mengapa hanya stasiun kereta api? Mengapa bukan terminal bus, yang sama-sama penuh sesak dan berdebu? Mengapa bukan bandara, yang memiliki medan magnet anehnya sendiri dari semua peralatan navigasi?
+
+Pikirannya terus kembali pada koleksi tutup selokannya. Ia ingat pernah membaca sebuah artikel di jurnal arkeologi yang sangat tidak populer tentang penggunaan logam langka campuran "Ferro-Absurdium" dalam konstruksi infrastruktur publik pada era pembangunan kereta api awal di Megapolitania Absurdia. Logam ini, yang ditambang dari meteorit yang jatuh di halaman belakang rumah seorang pembuat keju eksentrik pada abad ke-18, memiliki sifat resonansi yang aneh. Mungkinkah?
+
+Ia mengeluarkan tutup selokan antik favoritnya—yang berasal tepat dari depan Stasiun Sentral, dengan pola rumit yang menyerupai diagram sirkuit yang mabuk. Ia membersihkannya dengan hati-hati, lalu mendekatkan sebuah sampel kecil PanaceaPrime™. Tidak terjadi apa-apa. Kecewa, ia hampir mengembalikannya ke tempatnya ketika Pythagoras tiba-tiba mencicit keras dan menunjuk-nunjuk dengan hidung kecilnya ke arah tutup selokan dan ke arah kantong berisi sampel lumut yang baru saja dikirim oleh Agen Budi Pekerti (dengan memo terlampir: "Untuk dianalisis atau dijadikan topping pizza, terserah Profesor.").
+
+Sebuah ide gila—jenis ide yang hanya bisa muncul setelah 72 jam tanpa tidur dan terlalu banyak kafein—terlintas di benak Profesor Al-Gebra. Bagaimana jika bukan logamnya saja? Bagaimana jika bukan vaksinnya saja? Bagaimana jika ini adalah interaksi tiga arah yang absurd?
+
+Ia mengambil sedikit serbuk dari tutup selokan Ferro-Absurdium. Ia mengambil sedikit ekstrak dari lumut misterius beraroma kayu manis dan kesedihan. Dan ia mengambil setetes PanaceaPrime™. Dengan tangan gemetar, ia mencampurkan ketiganya dalam cawan petri.
+
+Awalnya tidak ada reaksi. Lalu, perlahan, campuran itu mulai bersinar dengan cahaya ungu lembut. Cahaya yang sama seperti yang dilaporkan beberapa orang terlihat di atas rel kereta malam sebelum alergi merebak. Campuran itu mulai berdenyut pelan, mengeluarkan aroma yang sangat aneh—seperti ozon, roti panggang gosong, dan nostalgia akan perjalanan kereta api yang tidak pernah dilakukan.
+
+"Pythagoras, kau jenius!" seru Profesor Al-Gebra. "Ini dia! Senyawa kompleks tak stabil yang terbentuk dari interaksi antara residu Ferro-Absurdium di udara sekitar stasiun (terutama yang dilepaskan oleh getaran kereta), spora lumut unik ini, dan molekul pengikat super dalam PanaceaPrime™! Kombinasi inilah yang memicu reseptor alergi aneh di sistem saraf!"
+
+Penjelasannya terdengar sangat ilmiah sekaligus sangat tidak masuk akal, kombinasi sempurna yang menjadi ciri khas Profesor Al-Gebra. Tapi pertanyaan berikutnya adalah: bagaimana cara menetralkannya?
+
+Sementara itu, di permukaan, Agen Budi Pekerti sedang menyusun laporan setebal 500 halaman yang menyimpulkan bahwa "penyebab alergi stasiun kereta api kemungkinan besar adalah stasiun kereta api itu sendiri," sebuah kesimpulan yang brilian dalam kejelasannya yang hampa. Barnabas Pundi-Pundi sedang mempertimbangkan untuk berganti karier menjadi patung hidup profesional. Dan Jeng Sri Menanti Rejeki baru saja berhasil membimbing Pilar D-7 mencapai pencerahan singkat (yang ditandai dengan getaran lebih kuat dan suara ping samar).
+
+## Penawar, Efek Samping Baru, dan Kembalinya Kereta (Jenis yang Berbeda)
+
+Profesor Al-Gebra, dengan bantuan Pythagoras (yang tampaknya memahami kimia organik lebih baik dari yang ia kira), berhasil mensintesis penawar. Itu adalah sebuah semprotan hidung dengan aroma pinus dan sedikit rasa penyesalan, yang disebutnya "Stasiun-Stop Forte". Uji coba awal pada beberapa sukarelawan (kebanyakan marmut laboratorium lain dan seorang petugas kebersihan yang tertidur di lab) menunjukkan hasil yang menjanjikan. Mereka bisa mendekati miniatur stasiun kereta api mainan tanpa tiba-tiba ingin memoles rel atau mengumumkan kedatangan kereta hantu.
+
+Berita tentang penawar menyebar seperti api di tumpukan formulir Agen Budi. Harapan membuncah. Orang-orang membayangkan kembalinya perjalanan kereta api yang nyaman, akhir dari penyamaran memalukan, dan runtuhnya pasar gelap "jimat anti-stasiun" (yang kebanyakan hanya batu kerikil yang dicat).
+
+Distribusi Stasiun-Stop Forte dilakukan, sekali lagi, dengan efisiensi yang sedikit mengkhawatirkan. Kali ini, sponsor utamanya adalah perusahaan permen mint yang menjanjikan "napas segar bebas alergi stasiun."
+
+Dan berhasil! Orang-orang bisa kembali mendekati stasiun kereta api. Barnabas Pundi-Pundi menangis haru saat pertama kali bisa menginjakkan kaki di peron tanpa kulitnya berubah motif atau ia menyanyikan jadwal kereta. Jeng Sri Menanti Rejeki sedikit sedih harus membubarkan kelas yoganya untuk para pilar, tetapi senang melihat loketnya kembali ramai (meskipun orang lebih banyak membeli permen mint daripada tiket). Agen Budi Pekerti mulai menyusun formulir baru: Formulir P-Lega-01 (Pernyataan Lenyapnya Gejala).
+
+Namun, seperti yang sering terjadi dalam kisah-kisah yang melibatkan Profesor Al-Gebra dan konsekuensi tak terduga dari ilmu pengetahuan yang terlalu ambisius, ada satu hal kecil. Satu efek samping yang tidak terduga dari Stasiun-Stop Forte.
+
+Orang-orang tidak lagi alergi terhadap stasiun kereta api. Sebaliknya, mereka mengembangkan keterikatan emosional yang mendalam dan tak dapat dijelaskan pada... tutup selokan.
+
+Kota Megapolitania Absurdia kini dipenuhi orang-orang yang memandangi tutup selokan dengan tatapan penuh kerinduan, menepuk-nepuknya dengan sayang, bahkan mencoba mengajaknya bicara. Koleksi tutup selokan antik Profesor Al-Gebra tiba-tiba menjadi objek pemujaan massal. Orang-orang mulai menukar tutup selokan langka seperti kartu bisbol. Pasar gelap baru muncul, kali ini memperdagangkan replika tutup selokan era Ferro-Absurdium.
+
+Kereta api memang kembali beroperasi. Stasiun-stasiun kembali ramai. Tapi sekarang, pemandangan paling umum di peron bukanlah orang yang terburu-buru mengejar kereta, melainkan orang yang duduk bersimpuh di lantai, mengelus-elus tutup selokan terdekat sambil membisikkan kata-kata manis.
+
+Profesor Al-Gebra hanya bisa menghela napas, menatap Pythagoras, dan mulai mencoret-coret persamaan baru di belakang daftar belanjaan. "Mungkin," gumamnya, "kita perlu mengembangkan vaksin untuk menyembuhkan kecintaan berlebih pada infrastruktur sanitasi perkotaan?"
+
+Pythagoras hanya mencicit, seolah berkata, "Setidaknya kali ini tidak ada yang kulitnya berubah jadi pola ubin." Dan dalam dunia yang absurd ini, itu sudah bisa dianggap sebagai kemajuan. Barnabas? Ia menemukan kedamaian baru. Pekerjaannya masih sama, perjalanannya kembali normal, tapi kini ia punya hobi baru: memoles tutup selokan di depan kantornya hingga berkilau setiap pagi. Entah mengapa, itu membuatnya merasa sangat, sangat puas. Dunia mungkin aneh, tapi setidaknya tutup selokannya bersih.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a grand, gothic-style train station hall. In the center, a woman in a ticket booth uniform (Jeng Sri) is calmly leading a yoga class, but her only students are the massive marble pillars of the station, striking awkward poses. Around her, a man disguised poorly as a large potted plant (Barnabas) peeks out nervously, while another man in a hazmat suit (Agen Budi) meticulously collects moss samples from a wall with tweezers into a sterile bag labeled 'POTENTIAL PIE FILLING?'. The overall style is humorous, slightly surreal, reminiscent of Douglas Adams' tone, bright colors, detailed chaos."

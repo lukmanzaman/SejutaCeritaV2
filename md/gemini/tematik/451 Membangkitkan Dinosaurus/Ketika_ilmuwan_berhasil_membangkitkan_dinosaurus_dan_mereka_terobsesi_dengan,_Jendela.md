@@ -1,0 +1,95 @@
+# Reptilia Mengincar Bingkai Kaca
+
+## Prolog: Sebuah Kesuksesan yang Agak Terlalu Berkilau
+
+Dunia sains, atau setidaknya bagian dunia sains yang cukup kurang kerjaan untuk mencoba menghidupkan kembali makhluk yang sudah sangat nyaman beristirahat dalam bentuk fosil, sedang bersorak-sorai. Di sudut terpencil kepulauan yang namanya hanya bisa diucapkan setelah tiga kali percobaan dan segelas air jahe hangat, berdiri megah (atau setidaknya, berdiri dengan cukup banyak beton) Pusat Penelitian Paleogenetika Subtropis Antah Berantah (PPPSA). Dan dari laboratorium utamanya, yang diterangi cahaya neon yang berkedip-kedip seirama dengan harapan umat manusia yang naik turun, datanglah kabar gembira: Dr. Eustace Kribo dan timnya—yah, sebagian besar Dr. Kribo dengan sedikit bantuan timnya—telah berhasil membangkitkan dinosaurus. Bukan sekadar bakteri purba atau seekor kecoa yang kebetulan terjebak dalam amber dan diberi sengatan listrik eksperimental, tetapi seekor Tyrannosaurus Rex yang tulen, lengkap dengan gigi sebesar pisang tanduk dan napas yang, terus terang, bisa melunturkan cat tembok.
+
+"Sebuah lompatan monumental bagi ilmu pengetahuan!" gembar-gembor Dr. Kribo dalam konferensi pers dadakan yang diadakan di kantin PPPSA, diapit oleh Profesor Agni Paramitha yang tampak sedikit cemas dan Guntur "Gurun" Sahara, asisten lab yang senyumnya lebih lebar dari mulut T-Rex yang baru saja mereka perkenalkan sebagai "Rexy".
+
+"Dan lompatan yang cukup mengkhawatirkan bagi anggaran pemeliharaan," gumam Profesor Agni, tetapi suaranya tenggelam oleh kilatan lampu kamera dari satu-satunya jurnalis yang berhasil menemukan PPPSA, Brenda Wulandari dari tabloid "Fakta Atau Hoax Mingguan". Brenda, seorang wanita dengan tatapan setajam silet dan kecenderungan melebih-lebihkan fakta demi narasi yang lebih menarik (yang, dalam kasus ini, berarti menambahkan rumor bahwa Rexy bisa bermain ukulele), mencatat dengan antusias. Ini adalah berita besar. Mungkin sebesar tagihan listrik PPPSA bulan depan.
+
+Awalnya, segalanya tampak berjalan… normal? Se-normal mungkin ketika Anda memiliki predator puncak Zaman Kapur yang berkeliaran di kandang berpagar listrik super tinggi sambil sesekali menggeram pada mesin penjual otomatis yang menolak mengeluarkan minuman soda rasa sarsaparila favoritnya. Rexy sehat, aktif (terutama saat jam makan), dan menunjukkan tingkat kecerdasan yang mengejutkan, seperti mampu mengenali Dr. Kribo sebagai "pria-dengan-jas-lab-yang-selalu-membawa-steak" dan Profesor Agni sebagai "wanita-yang-terus-menerus-mencatat-di-papan-klip-dan-menghela-napas".
+
+Namun, beberapa minggu setelah euforia awal mereda dan rutinitas mulai terbentuk (rutinitas yang kini melibatkan sesi "lempar-tangkap kambing" dan debat sengit tentang apakah T-Rex lebih suka musik klasik atau heavy metal), sesuatu yang aneh mulai terjadi. Sesuatu yang tidak tercantum dalam buku panduan "Merawat Dinosaurus Peliharaan Anda: Edisi Pemula".
+
+## Obsesi yang Tak Terduga dan Kebutuhan Akan Pembersih Kaca
+
+Semuanya dimulai dengan jendela. Bukan jendela biasa, tentu saja. PPPSA, dalam usahanya untuk terlihat modern dan mungkin sedikit pamer, memasang jendela-jendela observasi super tebal dan super besar di hampir setiap dinding yang memungkinkan. Ini dimaksudkan agar para ilmuwan bisa mengamati subjek penelitian mereka (atau sekadar memeriksa apakah hujan sudah berhenti) tanpa harus benar-benar keluar dan mengambil risiko menjadi camilan prasejarah.
+
+Rexy, yang awalnya tampak acuh tak acuh pada panel-panel kaca raksasa ini, tiba-tiba mengembangkan ketertarikan yang mendalam. Bukan pada pemandangan di luar—yang sebagian besar hanyalah hutan tropis lebat dan sesekali Guntur tersesat saat mencoba mencari sinyal ponsel—tetapi pada jendela itu sendiri. Ia akan berdiri berjam-jam, hidungnya yang besar hampir menempel di kaca, matanya yang reptil menatap bingkai jendela dengan intensitas yang biasanya hanya diperuntukkan bagi mangsa yang lezat atau episode terakhir serial TV favoritnya (jika saja ia punya satu).
+
+"Perilaku yang menarik," catat Profesor Agni di papan klipnya yang sudah penuh coretan. "Subjek menunjukkan fiksasi pada struktur vitro-arsitektural. Mungkin respons terhadap stimulus visual tertentu? Atau sekadar kebosanan?"
+
+"Atau mungkin dia hanya mengagumi betapa bersihnya jendela itu," celetuk Guntur sambil dengan bangga mengangkat botol semprot berukuran jumbo berisi cairan biru elektrik. "Ini 'Kilau Abadi', Prof! Pembersih jendela terbaru, terkuat, termahal di pasaran! Dr. Kribo bilang kita harus pakai yang terbaik untuk aset berharga kita!"
+
+'Kilau Abadi' memang legendaris di kalangan staf kebersihan PPPSA. Formulasinya dirahasiakan, harganya setara dengan anggaran penelitian kecil, dan rumor mengatakan bahwa satu semprotan bisa membersihkan dosa masa lalu dan noda kopi paling membandel sekalipun. Dr. Kribo, dalam upayanya menjaga citra fasilitas yang canggih, bersikeras hanya menggunakan produk ini, sebuah keputusan yang mulai membebani departemen keuangan seiring dengan meningkatnya obsesi Rexy.
+
+Obsesi itu menular. Tak lama kemudian, Pteri si Pterodactyl, yang berhasil dibangkitkan seminggu setelah Rexy (dengan sedikit insiden melibatkan pengering rambut dan sekering utama gedung), mulai menunjukkan perilaku serupa. Ia akan terbang berputar-putar di dalam kandang aviary-nya, lalu hinggap dengan kikuk di kusen jendela tertinggi, mematuk-matuk bingkai seolah sedang memeriksa kualitas pengerjaannya. Stego si Stegosaurus, makhluk yang biasanya damai dan lebih tertarik pada kualitas rumput di padocknya, mulai menggunakan jendela sebagai tiang garuk raksasa, menggosokkan pelat-pelat di punggungnya ke permukaan kaca hingga meninggalkan goresan-goresan halus yang membuat tim pemeliharaan (dan departemen keuangan) menjerit.
+
+Situasi mencapai puncaknya ketika Rexy mulai mogok makan. Steak wagyu impor? Ditolak. Kambing organik pilihan? Dicuekin. Ayam utuh panggang madu? Diabaikan. Satu-satunya hal yang bisa membuatnya kembali bersemangat adalah jika jendelanya dibersihkan—menggunakan 'Kilau Abadi', tentu saja—setiap dua jam sekali.
+
+"Ini absurd!" seru Profesor Agni dalam rapat darurat komite penanganan dinosaurus (yang anggotanya terdiri dari dia, Dr. Kribo, Guntur, dan kepala keamanan yang selalu tampak mengantuk). "Kita tidak bisa menghabiskan seluruh anggaran hanya untuk memoles kaca!"
+
+"Tapi lihat betapa bahagianya dia setelah dibersihkan!" balas Guntur, menunjuk ke arah Rexy yang kini sedang menjilati jendela yang baru saja dipoles dengan ekspresi puas. "Mungkin ini semacam terapi, Prof? Terapi Kilau?"
+
+Dr. Kribo tampak termenung, jemarinya mengetuk-ngetuk meja. "Mungkin Guntur ada benarnya," katanya perlahan. "Bukan tentang terapinya, tentu saja, itu konyol. Tapi… kebahagiaan subjek adalah prioritas. Kita perlu memahami ini. Agni, fokuskan penelitianmu pada fenomena vitrofilia ini. Guntur, pastikan pasokan 'Kilau Abadi' tidak pernah habis. Saya? Saya akan mencoba mencari sponsor baru. Mungkin perusahaan pembersih jendela?"
+
+## Investigasi, Teori Konspirasi, dan Brosur yang Terlupakan
+
+Profesor Agni Paramitha mendekati masalah ini dengan metodologi ilmiah yang ketat. Ia mencoba berbagai tes: menunjukkan gambar-gambar bentuk jendela yang berbeda kepada Rexy (tidak ada respons signifikan selain upaya memakan proyektor), menganalisis sampel kotoran (hanya menunjukkan diet kaya protein dan sedikit serat), bahkan mencoba tes Rorschach menggunakan noda lumpur di jendela (Rexy hanya mencoba menjilatnya). Hasilnya nihil. Obsesi itu tampak murni, tak termotivasi, dan sangat, sangat spesifik pada jendela.
+
+Sementara itu, Guntur Sahara, yang otaknya bekerja dengan cara yang sama misteriusnya dengan formula 'Kilau Abadi', mengembangkan teorinya sendiri. "Ini jelas bukan sekadar jendela, Prof!" bisiknya pada Agni suatu sore, sambil menggosok gagang pintu laboratorium dengan lap mikrofiber. "Saya baca di internet, jendela itu bisa jadi portal! Mungkin Rexy merasakan getaran antar-dimensi? Atau mungkin… alien!"
+
+Agni hanya menghela napas panjang dan kembali mencatat di papan klipnya: "Asisten lab menunjukkan gejala delusi ringan akibat paparan uap pembersih kimia berlebihan. Rekomendasikan masker pelindung."
+
+Di sisi lain spektrum kewarasan, Brenda Wulandari mengendus adanya cerita yang jauh lebih besar. Laporannya untuk "Fakta Atau Hoax Mingguan" mulai dihiasi dengan spekulasi liar. "Sumber dalam kami," tulisnya (sumber dalam yang dimaksud kemungkinan besar adalah petugas kebersihan yang mengeluh tentang lembur), "mengungkapkan bahwa obsesi jendela ini mungkin terkait dengan upaya Dr. Kribo untuk mengendalikan pikiran dinosaurus menggunakan frekuensi radio yang dipantulkan oleh kaca! Apakah ini langkah pertama menuju pasukan reptil raksasa yang dikendalikan dari jarak jauh?" Artikel itu disertai foto buram Guntur yang sedang menyemprot jendela, dengan keterangan: "Agen Rahasia Melakukan Operasi Pembersihan Pikiran?"
+
+Dr. Kribo, yang sebagian besar tidak menyadari drama yang berkembang di sekitarnya, sibuk berjibaku dengan spreadsheet anggaran dan panggilan telepon ke berbagai perusahaan. Usahanya mencari sponsor dari industri jendela tidak membuahkan hasil. ("Jadi, Anda ingin kami mensponsori dinosaurus yang terobsesi dengan produk kami? Bagaimana jika dia memecahkannya?" tanya seorang CEO perusahaan kaca dengan nada skeptis). Satu-satunya yang menunjukkan minat adalah produsen 'Kilau Abadi', yang menawarkan diskon kecil jika PPPSA setuju untuk menampilkan logo mereka di kandang Rexy. Dr. Kribo hampir menyetujuinya sebelum menyadari potensi bencana PR jika T-Rex kesayangannya secara tidak sengaja memakan spanduk iklan.
+
+Kekacauan semakin menjadi-jadi. Dinosaurus lain yang baru dibangkitkan—sekelompok Compsognathus lincah dan seekor Ankylosaurus pemalu—juga mulai menunjukkan gejala vitrofilia ringan. Compsognathus akan berkerumun di depan jendela terkecil, berkicau satu sama lain seolah sedang mengomentari kualitas pemandangannya. Ankylosaurus akan dengan lembut menyundulkan kepalanya yang berlapis baja ke panel kaca terendah, meninggalkan sedikit penyok yang membuat tim pemeliharaan semakin putus asa.
+
+Birokrasi PPPSA pun tak ketinggalan menambah absurditas. Muncul formulir baru: "Formulir Permintaan Pembersihan Jendela Darurat Akibat Aktivitas Dinosaurus (FP2JDAD)", yang harus diisi rangkap lima dan disetujui oleh setidaknya tiga kepala departemen berbeda sebelum Guntur diizinkan menyentuh botol 'Kilau Abadi' di luar jadwal reguler. Rapat komite mingguan kini didominasi oleh pembahasan desain jendela masa depan: Haruskah tahan goresan Stego? Perlukah tempat bertengger khusus Pteri? Apakah kaca satu arah akan mengurangi kecemasan Rexy atau justru membuatnya merasa diawasi?
+
+Situasi tampak buntu. Para ilmuwan bingung, dinosaurus semakin menuntut kebersihan jendela, anggaran menipis secepat es loli di khatulistiwa, dan satu-satunya orang yang tampak senang adalah Brenda Wulandari, yang artikelnya tentang "Krisis Kusen Kapur" menjadi viral.
+
+## Penemuan yang Tidak Sengaja dan Serangga Pencinta Properti
+
+Terobosan datang dari sumber yang paling tidak terduga: kecerobohan Guntur Sahara. Suatu sore, saat sedang terburu-buru mengantarkan laporan kemajuan pembersihan jendela (yang sebagian besar berisi grafik pai yang menunjukkan persentase kilau optimal), Guntur tersandung kabel komputer yang menjuntai (salah satu dari banyak bahaya laten di PPPSA). Tumpukan kertas di tangannya berhamburan ke udara, termasuk setumpuk brosur pariwisata lama yang entah bagaimana tercampur dengan dokumen resmi.
+
+Salah satu brosur, dengan sampul mengkilap bertuliskan "Pesona Pantai Kerikil: Surga Tersembunyi di Ujung Dunia", mendarat terbuka di lantai tepat di depan Profesor Agni. Biasanya, Agni akan mengabaikannya sebagai sampah visual lainnya di laboratorium yang sudah penuh sesak itu. Namun, sesuatu menarik perhatiannya. Di halaman belakang brosur itu, di bawah iklan losion anti-nyamuk, terdapat iklan kecil untuk sebuah kompleks perumahan tepi pantai. Iklan itu menampilkan gambar sebuah rumah modern dengan jendela kaca besar dari lantai ke langit-langit yang menghadap ke laut biru kehijauan.
+
+"Guntur, dari mana kamu dapat ini?" tanya Agni, memungut brosur itu.
+
+"Oh, itu? Dulu saya simpan waktu pertama kali mau kerja di sini, Prof. Pikir saya bisa liburan di Pantai Kerikil, tapi ternyata PPPSA ini adanya di pulau lain yang bahkan nggak ada di peta brosur itu," jawab Guntur sambil merapikan kertas-kertas lainnya. "Kenapa, Prof? Mau liburan?"
+
+Agni tidak menjawab. Matanya terpaku pada gambar jendela di iklan itu. Ada sesuatu yang familier… sesuatu yang menggelitik di benaknya. Ia mengambil sampel DNA asli yang digunakan untuk membangkitkan Rexy dari lemari pendingin dan membawanya ke mikroskop elektron resolusi tinggi. Dengan tangan sedikit gemetar, ia mulai memindai sekuens genetiknya.
+
+Dan di sanalah jawabannya. Tersembunyi di antara heliks ganda purba T-Rex, ada sepotong kecil DNA asing. DNA yang tidak cocok dengan reptil raksasa mana pun. Setelah melakukan kueri silang dengan database genetik PPPSA yang luas (dan sedikit tidak terorganisir), Agni menemukan kecocokan yang aneh: Vitruminsectus Obsessivus, spesies serangga purba yang baru-baru ini direkonstruksi secara teoritis dari fragmen DNA yang ditemukan dalam sampel amber yang terkontaminasi.
+
+"Kontaminasi…" bisik Agni pada dirinya sendiri. "Tapi bagaimana?"
+
+Lalu ia teringat. Sampel amber asli yang berisi DNA T-Rex ditemukan di dekat wilayah yang sekarang menjadi Pantai Kerikil. Dan salah satu teknisi lab awal, yang terkenal ceroboh, pernah secara tidak sengaja menumpahkan larutan ekstraksi DNA ke setumpuk brosur pariwisata Pantai Kerikil yang dibawanya dari rumah. Sedikit DNA Vitruminsectus Obsessivus, yang kebetulan menempel di brosur itu (mungkin serangga itu sendiri atau telurnya), ikut larut dan tercampur dengan DNA T-Rex selama proses ekstraksi.
+
+Dan apa ciri khas Vitruminsectus Obsessivus menurut rekonstruksi teoritis? Serangga ini memiliki insting biologis yang luar biasa kuat untuk mencari dan berinteraksi dengan struktur datar, transparan, dan berbingkai—mirip jendela—yang memantulkan cahaya dengan cara tertentu, kemungkinan besar sebagai bagian dari ritual kawin atau tempat bertelur yang aman. Insting inilah yang tanpa sengaja ikut tereplikasi dan termanifestasi dalam otak reptil raksasa hasil rekayasa genetika.
+
+"Jadi… mereka bukan terobsesi dengan jendela karena jendela itu sendiri," gumam Agni, merasa campuran antara lega dan geli yang luar biasa. "Mereka terobsesi karena sebagian kecil DNA mereka berasal dari serangga purba yang punya fetish aneh pada properti tepi pantai!"
+
+## Solusi Absurd dan Taman Impian Reptil
+
+Penemuan Profesor Agni disambut dengan reaksi beragam. Guntur sedikit kecewa karena teorinya tentang portal alien tidak terbukti benar, tetapi dengan cepat mengalihkan antusiasmenya pada "keajaiban genetika serangga". Brenda Wulandari segera memutarbalikkan fakta dalam artikel berikutnya: "SKANDAL KONTAMINASI DNA! Ilmuwan Secara Tidak Sengaja Menciptakan Dinosaurus Setengah Serangga! Apakah Mereka Akan Mulai Bertelur di Jendela Anda?"
+
+Dr. Kribo, setelah mengatasi keterkejutan awalnya, melihat peluang. "Ini bukan masalah, ini… fitur!" serunya dalam rapat komite berikutnya. "Kita tidak bisa menghilangkan insting ini, jadi mari kita akomodasi! Kita akan membangun… Taman Jendela Dinosaurus!"
+
+Idenya, seperti kebanyakan ide Dr. Kribo, terdengar gila pada awalnya, tetapi semakin masuk akal (dalam konteks PPPSA yang sudah absurd) semakin lama dibicarakan. Jika dinosaurus menginginkan jendela, berikan mereka jendela. Ribuan jendela. Jendela dari setiap era, gaya arsitektur, dan tingkat kebersihan. Jendela Gotik, jendela Art Deco, jendela geser aluminium, jendela patri berwarna-warni, bahkan jendela kapal selam bekas.
+
+Proyek ambisius ini, yang entah bagaimana berhasil mendapatkan dana dari konsorsium produsen kaca dan pembersih jendela (termasuk 'Kilau Abadi', yang kini menjadi sponsor utama dengan syarat semua jendela harus dibersihkan secara eksklusif dengan produk mereka), berjalan dengan kecepatan luar biasa. Lahan luas di sebelah PPPSA diubah menjadi surga vitrofilia. Rexy mendapatkan paviliun pribadinya dengan jendela panorama 360 derajat yang menghadap replika miniatur Pantai Kerikil. Pteri mendapatkan menara tinggi dengan jendela-jendela atap yang bisa dibuka-tutup. Stego diberi dinding kaca setebal baja yang dirancang khusus untuk digaruk.
+
+Taman Jendela Dinosaurus menjadi sukses besar—setidaknya di kalangan penghuninya. Para dinosaurus tampak lebih bahagia dan lebih tenang daripada sebelumnya. Mereka menghabiskan hari-hari mereka dengan menatap, menjilati, mematuk, atau menggosok jendela pilihan mereka. Mogok makan berhenti. Insiden perusakan properti menurun drastis (kecuali untuk goresan-goresan "artistik" Stego).
+
+Dr. Kribo mengklaim ini sebagai puncak "Arsitektur Paleontologis Interaktif". Profesor Agni menerbitkan makalah yang sangat dihormati (di jurnal-jurnal yang sangat khusus) berjudul "Manifestasi Insting Insektoid Residual pada Vertebrata Raksasa Hasil Rekayasa Genetika: Studi Kasus Sindrom Vitrofilia". Guntur Sahara dipromosikan menjadi Kepala Divisi Perawatan dan Apresiasi Jendela, sebuah posisi yang ia emban dengan sangat serius, lengkap dengan seragam khusus dan semprotan 'Kilau Abadi' berlapis krom.
+
+Brenda Wulandari, dalam laporan terakhirnya dari PPPSA, menulis dengan nada sinis yang khas. "Jadi, setelah menghabiskan miliaran rupiah dan hampir memicu kepunahan kedua karena krisis anggaran pembersih kaca," tulisnya, "solusi para ilmuwan jenius ini adalah membangun taman hiburan jendela untuk kadal raksasa setengah serangga mereka. Apakah ini puncak kecerdasan manusia atau sekadar cara paling rumit di dunia untuk menjual lebih banyak pembersih jendela? Hanya waktu (dan laporan keuangan 'Kilau Abadi') yang akan menjawabnya." Ia juga secara keliru melaporkan bahwa formula rahasia 'Kilau Abadi' sebenarnya mengandung feromon serangga purba, sebuah klaim yang dengan tegas dibantah oleh perusahaan, meskipun penjualan mereka melonjak setelah artikel itu terbit. Taman itu sendiri, ia akui dengan enggan, tampak cukup damai, meskipun pemandangan T-Rex yang sedang menempelkan ludahnya di jendela kaca patri bergambar Santo George masih terasa sedikit… janggal.
+
+---
+
+**Illustration:** "An eccentric, slightly disheveled scientist (Dr. Kribo) looking exasperatedly at a giant T-Rex (Rexy) pressing its snout lovingly against a large, sparkling clean office window inside a chaotic lab. Outside the window, a Pterodactyl (Pteri) is awkwardly perched on the narrow ledge. Another scientist (Prof. Agni) is taking notes furiously in a clipboard, while an overly enthusiastic lab assistant (Guntur) polishes another window nearby with a comically oversized spray bottle labeled 'Kilau Abadi'. Scattered on a messy desk is an old, open tourist brochure clearly showing a beach house with large windows. Absurd, humorous, highly detailed, slightly fish-eye lens perspective."

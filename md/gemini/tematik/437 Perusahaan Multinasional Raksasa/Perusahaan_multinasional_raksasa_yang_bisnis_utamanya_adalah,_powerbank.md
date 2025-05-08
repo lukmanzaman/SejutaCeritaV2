@@ -1,0 +1,91 @@
+# Kekuatan Tak Terhingga Dalam Genggaman Atau Kantong Anda
+
+Energi Abadi Jaya Sentosa (EAJS) bukanlah sekadar perusahaan. Ia adalah sebuah monumen, sebuah imperium yang dibangun di atas fondasi lithium-ion dan obsesi kolektif umat manusia terhadap persentase baterai di sudut layar gawai mereka. Kantor pusatnya menjulang di jantung distrik bisnis, sebuah pencakar langit dari kaca hitam reflektif yang begitu tinggi hingga puncaknya sering tertutup awan data atau, lebih sering, asap dari generator cadangan yang bekerja lembur. Ironisnya, gedung yang didedikasikan untuk menyimpan dan menyalurkan energi ini terkenal sering mengalami pemadaman listrik internal. Alasannya sederhana: terlalu banyak karyawan yang mengisi daya prototipe powerbank super-kapasitas secara bersamaan di setiap stopkontak yang tersedia, termasuk yang ada di mesin kopi dan pemanas air toilet.
+
+Di lantai teratas, di sebuah kantor yang luasnya bisa menampung populasi sebuah desa kecil (lengkap dengan lapangan voli mini dan air mancur soda), duduklah Pangestu Voltamitra, Sang CEO. Pangestu bukanlah tipe pemimpin karismatik yang Anda lihat di sampul majalah bisnis. Dia lebih mirip pustakawan yang terlalu banyak minum kopi pekat dan baru saja menyadari bahwa semua bukunya terlambat dikembalikan. Kecemasan abadi terpancar dari matanya yang selalu bergerak cepat, memindai indikator baterai di lusinan gawai yang memenuhi mejanya, pergelangan tangannya, bahkan tersemat di kerah kemejanya seperti bros aneh. Dia adalah perwujudan hidup dari mereknya: selalu gelisah tentang kehabisan daya. Hari ini, tingkat kegelisahannya mencapai level merah.
+
+## Gelombang Kerapian yang Mengganggu
+
+Masalahnya dimulai beberapa minggu lalu, samar seperti bisikan statis dari charger yang rusak. Laporan-laporan aneh mulai merembes masuk dari departemen layanan pelanggan, kemudian membanjir seperti tsunami keluhan. Pengguna model powerbank terbaru dan terhebat EAJS, ‘Kilat Abadi 7000X’ – yang dipasarkan dengan slogan bombastis “Mengisi Daya Masa Depan Anda, Sekaligus Merapikan Meja Kerja Anda Secara Metaforis!” – melaporkan efek samping yang tidak terduga dan agak spesifik. Mereka menjadi kompulsif merapikan kabel.
+
+Bukan hanya kabel charger powerbank itu sendiri. Tapi semua kabel. Kabel komputer, kabel lampu, kabel telepon, kabel ekstensi, bahkan benang kusut di ujung karpet atau sulur tanaman rambat yang dianggap ‘tidak teratur’. Awalnya, Divisi Humas EAJS, sebuah departemen yang terkenal karena kemampuannya mengubah bencana nuklir menjadi ‘peluang pembelajaran energi terbarukan’, menepisnya sebagai hoaks internet atau, kutipan favorit mereka, “manifestasi ketidakpuasan laten terhadap entropi universal yang secara keliru diproyeksikan pada produk kami.”
+
+Namun, laporan terus berdatangan. Video viral bermunculan: seorang pria di kereta bawah tanah panik meluruskan kabel headphone orang asing; seorang wanita menangis tersedu-sedu sambil menata kabel di belakang televisi tetangganya pada pukul tiga pagi; seorang seniman abstrak terkenal tiba-tiba hanya melukis garis lurus sempurna setelah membeli Kilat Abadi 7000X. Saham EAJS mulai berkedut seperti kabel yang tersetrum. Pangestu Voltamitra merasakan daya pribadinya terkuras lebih cepat dari biasanya.
+
+“Ini bencana!” seru Pangestu dalam rapat darurat yang diadakan di ‘Ruang Sinergi Omega’, sebuah ruangan tanpa jendela yang diterangi secara eksklusif oleh layar-layar besar yang menampilkan grafik penjualan powerbank yang menurun tajam. “Bagaimana mungkin sebuah powerbank… membuat orang… merapikan?” Dia mengucapkan kata ‘merapikan’ seolah itu adalah penyakit menular yang mematikan.
+
+Kepala Divisi Humas, seorang wanita bernama Retno Wacana yang gaya rambutnya sekaku siaran pers perusahaan, mencoba menenangkan. “Pak Pangestu, mungkin ini bisa kita spin. ‘Kilat Abadi 7000X: Bukan Sekadar Powerbank, Tapi Gaya Hidup Teratur!’ Kita bisa targetkan pasar penderita OCD.”
+
+“OCD?” bentak Kepala Divisi Hukum, pria pucat bernama Pak Halim Klausul, yang selalu membawa salinan tebal syarat dan ketentuan EAJS ke mana-mana. “Jangan sebut-sebut kondisi medis! Klausul 7b ayat 3c jelas menyatakan bahwa efek samping yang tidak tercantum dalam manual – yang sejauh ini hanya mencakup ‘potensi kehangatan sedang’ dan ‘risiko kecil interferensi dengan alat pacu jantung model lama buatan Yugoslavia’ – tidak dapat diklasifikasikan sebagai cacat produk jika tidak menyebabkan kerusakan fisik langsung atau kerugian finansial yang signifikan pada pengguna.”
+
+“Tapi reputasi kita hancur!” pekik Pangestu, menunjuk grafik penjualan yang kini berbentuk seperti lereng ski tingkat ahli. “Siapa yang mau beli powerbank yang mengubahmu jadi petugas kebersihan kompulsif?”
+
+Di sudut lain kota, di laboratorium bawah tanah EAJS yang remang-remang dan berbau ozon samar, Budi Wattana, Kepala Insinyur Divisi Inovasi Daya Portabel (sebuah titel yang menurutnya terlalu panjang untuk ditulis di kartu nama), menatap osiloskop dengan kerutan dalam di dahinya. Dia adalah tipe insinyur klasik: kemeja sedikit kusut, kacamata tebal, dan kantong penuh dengan komponen elektronik kecil yang tidak jelas fungsinya. Budi tidak percaya pada omong kosong marketing atau kepanikan korporat. Dia percaya pada fisika, pada sirkuit, pada logika dingin elektron yang mengalir.
+
+“Tidak masuk akal,” gumamnya pada asistennya, seorang pemuda bernama Doni Voltase yang lebih tertarik pada game mobile daripada diagram sirkuit. “Frekuensi operasinya standar. Output dayanya stabil. Tidak ada emisi anomali yang terdeteksi… kecuali…”
+
+Budi memperbesar tampilan gelombang di layar. Ada lonjakan harmonik frekuensi rendah yang aneh, hampir tak terlihat, yang muncul setiap kali powerbank mencapai siklus pengisian 83%. Terlalu lemah untuk mengganggu perangkat lain, terlalu aneh untuk menjadi noise acak. Dia membuka log pengembangan Kilat Abadi 7000X, file digital setebal ensiklopedia yang berisi setiap keputusan desain, setiap baris kode, setiap memo antar-departemen yang penuh dengan akronim membingungkan. Matanya tertuju pada sebuah entri dari enam bulan lalu, ditambahkan oleh Divisi Peningkatan Pengalaman Pengguna (DPPP), sebuah tim yang lebih dikenal karena memilih warna casing powerbank daripada memahami hukum Ohm. Entri itu berbunyi: “Implementasi modul ‘Resonansi Ketenangan Zen’ v.2.1. Mengoptimalisasi frekuensi harmonik output untuk meningkatkan rasa damai dan keteraturan pada lingkungan sekitar pengguna. Disetujui oleh Komite Estetika Produk.”
+
+“Resonansi Ketenangan Zen?” Budi menggeram. “Sejak kapan kita memasukkan pseudosains ke dalam powerbank? Dan apa hubungannya ini dengan merapikan kabel?” Dia mulai curiga. Sabotase? Mungkin dari pesaing mereka, Perusahaan Daya Juang Abadi (PDJA), yang terkenal dengan powerbank murah tapi mudah terbakar mereka? Atau mungkin ini ulah internal? Dia ingat perseteruannya dengan tim DPPP mengenai pilihan font untuk lampu indikator LED. Mereka ngotot pakai Comic Sans.
+
+## Neraka Kerapian Pribadi
+
+Rini Ampera, seorang pustakawan paruh baya yang dunianya berputar di sekitar sistem desimal Dewey dan ketenangan lorong-lorong buku, adalah salah satu korban tak berdosa dari ‘Resonansi Ketenangan Zen’. Dia membeli Kilat Abadi 7000X karena ponsel tuanya sering mati di tengah jalan pulang saat dia sedang asyik mendengarkan podcast tentang sejarah penjilidan buku abad ke-18.
+
+Awalnya, dia tidak merasakan apa-apa. Powerbank itu mengisi daya ponselnya dengan efisien. Warnanya biru menenangkan. Semuanya tampak normal. Lalu, suatu sore, saat sedang duduk di meja kerjanya, pandangannya terpaku pada kabel charger laptopnya yang sedikit meliuk di lantai. Sebuah dorongan aneh, kuat, dan tak tertahankan muncul dari lubuk hatinya. Dia harus meluruskannya. Sekarang juga.
+
+Dia berlutut, dengan hati-hati meluruskan kabel itu, memastikan tidak ada lekukan sekecil apa pun. Rasa puas yang aneh menjalari dirinya. Tapi itu baru permulaan. Matanya mulai memindai ruangan perpustakaan. Kabel proyektor. Kabel komputer pengunjung. Kabel lampu baca darurat. Semuanya tampak… berantakan. Kacau. Menyinggung rasa keteraturan barunya yang membara.
+
+Dalam beberapa hari, hidup Rini berubah menjadi neraka kerapian. Dia terlambat bekerja karena menghabiskan satu jam meluruskan kabel-kabel di bawah meja kasir supermarket. Dia hampir dikeluarkan dari apartemennya karena mencoba masuk ke unit tetangga untuk merapikan kabel antena TV mereka. Dia bahkan mulai melihat pola-pola ‘kabel’ imajiner di awan dan trotoar. Puncak keputusasaannya datang ketika dia mencoba mengembalikan Kilat Abadi 7000X ke toko tempat dia membelinya.
+
+“Maaf, Bu,” kata petugas toko dengan senyum kaku setelah membaca Klausul 7b ayat 3c dari manual. “Dorongan untuk merapikan tidak termasuk dalam garansi kami. Justru, beberapa pelanggan kami menganggapnya sebagai fitur tambahan yang bermanfaat. Apakah Ibu tertarik dengan produk pelengkap kami, penggulung kabel otomatis dengan motif batik?”
+
+Rini meninggalkan toko dengan perasaan hampa, mencengkeram powerbank terkutuk itu. Dia harus melakukan sesuatu.
+
+## Strategi Korporat dan Aktivisme Kabel Kusut
+
+Sementara Rini merencanakan perlawanannya, EAJS meluncurkan strategi pengendalian kerusakan yang brilian (menurut Divisi Humas) atau benar-benar gila (menurut siapa pun yang masih memiliki akal sehat). Mereka meluncurkan kampanye iklan baru: “Kilat Abadi 7000X: Bebaskan Kerapian Terpendam Anda! Jadikan Dunia Tempat yang Lebih Tertata, Satu Kabel Sekaligus!” Iklan TV menampilkan orang-orang tersenyum bahagia sambil meluruskan kabel dengan latar belakang musik klasik yang menenangkan.
+
+Reaksi publik bisa ditebak: kemarahan, ejekan, dan munculnya gerakan perlawanan spontan. Kelompok yang menamakan diri “Aliansi Korban Kerapian Kompulsif Akibat Korporasi” (AKKKAK) mulai berunjuk rasa di depan kantor pusat EAJS. Mereka membawa spanduk bertuliskan “Hidup Kabel Kusut!” dan “Powerbank Anda Membuat Nenek Saya Merapikan Benang Rajutannya Sampai Pagi!”. Senjata utama mereka: melemparkan bola-bola kabel kusut raksasa ke lobi gedung EAJS yang mengkilap.
+
+Di tengah kekacauan ini, Budi Wattana terus menggali. Dia mengabaikan teori sabotase setelah memeriksa log akses dan tidak menemukan keanehan. Perhatiannya kembali tertuju pada ‘Resonansi Ketenangan Zen’ dan catatan implementasinya. Lalu dia teringat sesuatu. Saat tahap akhir pengembangan Kilat Abadi 7000X, ada permintaan mendadak dari tim Keselamatan & Fitur Tambahan (sebuah divisi yang sering dianggap sebagai tempat pembuangan ide-ide aneh) untuk menambahkan fitur **Penghangat Tangan Darurat**. Fitur ini menggunakan resistor sekunder untuk menghasilkan panas ringan jika pengguna terjebak dalam cuaca dingin. Implementasinya terburu-buru dan, Budi curiga, tidak teruji sepenuhnya dalam kombinasi dengan semua fitur lain, termasuk ‘Resonansi Ketenangan Zen’ yang baru ditambahkan DPPP.
+
+Dia melakukan simulasi. Hasilnya mengejutkan. Ketika fitur Penghangat Tangan aktif bersamaan dengan siklus pengisian daya yang memicu ‘Resonansi Ketenangan Zen’, terjadi interferensi tak terduga. Frekuensi harmonik frekuensi rendah itu termodulasi oleh medan panas tingkat rendah, menciptakan gelombang neuro-elektromagnetik yang sangat lemah namun persisten. Gelombang ini, secara kebetulan yang luar biasa, memiliki frekuensi yang sama persis dengan yang diketahui merangsang korteks prefrontal dorsolateral – bagian otak yang terlibat dalam perencanaan, organisasi, dan… obsesi terhadap keteraturan spasial.
+
+“Jadi bukan Zen,” gumam Budi. “Ini stimulasi otak tak disengaja yang dipicu oleh kombinasi fitur marketing konyol dan pemanas tangan darurat. Luar biasa.” Dia baru saja akan melaporkan temuannya ketika alarm kebakaran gedung berbunyi nyaring.
+
+## Klimaks dalam Kegelapan dan Kabel
+
+Demo AKKKAK di luar semakin besar dan gaduh. Lemparan bola kabel kusut semakin intensif. Di dalam, kepanikan mulai menyebar. Dan kemudian, tentu saja, terjadilah hal yang tak terhindarkan di kantor pusat EAJS: listrik padam. Kali ini total. Generator cadangan, yang sudah kelelahan setelah berminggu-minggu bekerja ekstra, akhirnya menyerah dengan suara batuk yang menyedihkan.
+
+Gedung pencakar langit itu погрузился dalam kegelapan pekat. Jeritan terdengar, bercampur dengan umpatan dan suara orang tersandung perabot kantor. Satu-satunya sumber cahaya berasal dari ribuan indikator LED kecil yang menyala di permukaan powerbank Kilat Abadi 7000X – milik karyawan yang panik, petugas keamanan, dan bahkan beberapa demonstran yang berhasil menyelinap masuk sebelum kekacauan terjadi. Termasuk Rini Ampera, yang bergabung dengan demo dengan harapan suaranya didengar (atau setidaknya kabelnya dilihat).
+
+Dan kemudian, sesuatu yang lebih aneh terjadi. Dalam kegelapan yang diterangi oleh cahaya biru dingin dari ribuan powerbank terkutuk itu, gelombang neuro-elektromagnetik kerapian mencapai intensitas kritis. Semua orang yang powerbanknya menyala – CEO Pangestu yang terjebak di lift darurat, Budi Wattana yang merangkak di koridor laboratorium, Retno Wacana yang mencoba menulis siaran pers di ponselnya, Pak Halim Klausul yang memeluk erat salinan syarat dan ketentuannya, para demonstran AKKKAK, dan Rini Ampera – tiba-tiba merasakan dorongan yang sama. Dorongan primordial untuk merapikan.
+
+Dalam kegelapan total, mereka mulai bergerak. Merangkak di lantai, meraba-raba mencari kabel. Kabel komputer, kabel telepon, kabel apa saja yang bisa mereka temukan. Mereka menariknya, meluruskannya, mencoba mengaturnya dalam garis-garis paralel yang rapi, meskipun mereka tidak bisa melihat apa yang mereka lakukan. Kekacauan merapikan dalam gelap pun terjadi. Orang-orang saling bertabrakan, tersandung kabel yang baru saja diluruskan orang lain, menciptakan kekusutan baru dalam upaya mereka memberantas kekusutan lama.
+
+Rini Ampera, terjebak di tengah kerumunan yang meraba-raba di lobi, merasa panik. Udara terasa pengap. Dia perlu keluar. Dia teringat fitur sekunder powerbanknya. Dalam keputusasaan, dia menekan tombol untuk mengaktifkan **Penghangat Tangan Darurat** , berharap sedikit cahaya atau kehangatan bisa membantunya melihat jalan.
+
+Saat resistor di dalam Kilat Abadi 7000X miliknya mulai memanas, berinteraksi dengan ribuan gelombang kerapian lain yang memenuhi udara, sesuatu yang sama sekali tidak terduga terjadi. Alih-alih ledakan atau korsleting massal, kombinasi unik panas dan gelombang neuro-elektromagnetik itu menciptakan feedback loop resonansi yang aneh. Gelombang itu berbalik.
+
+## Era Baru Seni Kabel
+
+Gelombang baru yang terpancar bukanlah gelombang kerapian, melainkan kebalikannya: gelombang "kekacauan kreatif". Seketika, dorongan kompulsif untuk merapikan lenyap dari semua orang. Tapi digantikan oleh sesuatu yang lain. Sesuatu yang… artistik.
+
+Seorang petugas keamanan mulai menenun kabel telepon menjadi bentuk angsa yang abstrak. Seorang manajer pemasaran mulai menggantung kabel ekstensi dari langit-langit seperti instalasi seni modern. Para demonstran AKKKAK, yang beberapa saat lalu melemparkan kabel kusut dengan marah, kini bekerja sama membuat patung raksasa berbentuk tanda tanya dari kabel jaringan berwarna-warni. Di dalam lift darurat, CEO Pangestu Voltamitra mulai menyusun kabel charger cadangannya menjadi pola mandala yang rumit di lantai. Budi Wattana, yang menemukan gulungan kabel serat optik, mulai membentuknya menjadi model DNA heliks ganda yang berkilauan samar.
+
+Rini Ampera, yang powerbanknya secara tidak sengaja memicu transformasi ini, berdiri terpaku. Dia melihat kekacauan di sekelilingnya, tapi bukan kekacauan yang kacau. Ini adalah kekacauan yang bertujuan, ekspresif, hampir… indah. Dia mengambil beberapa kabel USB warna-warni dari lantai dan mulai mengikatnya menjadi simpul-simpul dekoratif yang rumit.
+
+Ketika lampu darurat akhirnya menyala beberapa jam kemudian, mereka menerangi pemandangan yang surealis. Lobi kantor pusat EAJS telah berubah menjadi galeri seni kabel dadakan. Tidak ada lagi kemarahan, tidak ada lagi kepanikan. Hanya ada puluhan orang yang asyik dengan karya seni kabel mereka, tersenyum dalam kepuasan kreatif yang baru ditemukan.
+
+Pangestu Voltamitra, keluar dari lift dengan mandala kabelnya, melihat sekeliling dengan mata berbinar. Bukan karena resolusi krisis, tapi karena potensi pasar baru. "Luar biasa!" serunya. "Kita bisa menjual ini! Powerbank Terapi Seni Kabel! Paket Pemula, Paket Lanjutan, Edisi Kolektor dengan Kabel Berlapis Emas!"
+
+Retno Wacana sudah sibuk menyusun siaran pers: "EAJS Memperkenalkan Revolusi Kesejahteraan: Ekspresikan Diri Anda Melalui Seni Kabel Bertenaga Kilat Abadi!"
+
+Budi Wattana hanya bisa menggelengkan kepala. Dia kembali ke laboratoriumnya, mengabaikan memo yang baru masuk dari DPPP yang meminta fitur "Pembangkit Haiku Otomatis" untuk model powerbank berikutnya. Dia mulai merenungkan kemungkinan membuat powerbank yang bisa melipat origami dari struk belanja. Setidaknya itu lebih masuk akal daripada ‘Resonansi Ketenangan Zen’.
+
+Di sudut lobi yang kini menjadi galeri, Rini Ampera tersenyum. Dia menemukan kedamaian, bukan dalam kerapian, tapi dalam kekacauan yang terkendali. Dia memutuskan akan berhenti dari pekerjaannya di perpustakaan dan membuka galeri seni kabelnya sendiri. Nama yang bagus mungkin? "Kusut Itu Indah". Atau mungkin, "Voltase Kreatif". Yang jelas, dunia mungkin tidak pernah sama lagi, berkat sebuah powerbank yang sedikit terlalu ambisius. Dan EAJS? Mereka sekali lagi membuktikan bahwa dalam dunia teknologi konsumen, batas antara inovasi brilian dan kegilaan absurd seringkali hanya setipis kabel charger.
+
+---
+
+**Illustration:** "In a dimly lit, chaotic corporate lobby filled with tangled wires everywhere, dozens of people (office workers, security guards, protesters) are not panicking but instead are creatively and joyfully making intricate sculptures and art installations out of colorful computer cables, phone cords, and power strips. One person weaves an abstract swan from telephone wire, another hangs extension cords like modern art. In the center, a middle-aged librarian beams with satisfaction as she ties elaborate decorative knots with USB cables. The overall mood is one of bizarre, unexpected artistic euphoria amidst the mess. Style: Absurdist cartoon realism, reminiscent of Terry Gilliam's animations but grounded."

@@ -1,0 +1,119 @@
+# Pria Yang Alergi Terhadap Huruf Kapital Berwarna
+
+## Sebuah Ambisi yang Kurang Jelas Sumbernya
+
+Raden Mas Gepeng Bin Slamet, seorang pria yang namanya terdengar seperti perpaduan tak serasi antara darah biru dan musibah kecil, menjalani hidup yang, bisa dibilang, tidak terlalu gemerlap. Tinggal di sebuah hunian sederhana yang terjepit di antara toko kelontong yang menjual segala jenis penyedap rasa artifisial dan bengkel tambal ban yang aromanya menusuk nostalgia ban dalam bekas, di lokasi yang ironisnya bernama Gang Senggol Bacok, Kota Megapolitan Sentosa Raya. Gepeng, demikian ia akrab disapa oleh mereka yang cukup berani menyapanya, memiliki satu keunikan yang membuatnya sedikit menonjol di antara keriuhan visual dan auditori kota: ia tampak secara fisik menderita setiap kali terpapar sesuatu yang berbau branding.
+
+Bukan alergi biasa seperti debu atau bulu kucing. Ini lebih mirip semacam penolakan jiwa yang termanifestasi dalam kedutan mata tak terkendali, desahan pasrah yang dalam, dan kadang-kadang, gumaman pelan tentang konspirasi global perusahaan deterjen. Baginya, logo bukan sekadar simbol, melainkan serangan personal terhadap ketenangan batinnya yang sudah rapuh. Huruf kapital berwarna cerah adalah musuh bebuyutan. Jingle iklan adalah simfoni penyiksaan. Kemasan glossy adalah portal menuju kegelisahan akut.
+
+Suatu pagi yang cerah dan penuh polusi udara seperti biasanya, ketika Gepeng sedang tekun membaca lembaran koran bekas pembungkus cabai (ia menghindari koran baru karena terlalu banyak iklan properti dan operator seluler), matanya menangkap sebuah kolom kecil yang nyaris tertutup noda sambal. Kolom itu berasal dari LERI – Lembaga Rekor Eksentrik Republik Indonesia – sebuah institusi yang mendedikasikan diri untuk mencatat pencapaian-pencapaian manusia yang seringkali berada di spektrum antara "luar biasa tidak berguna" dan "benar-benar membingungkan".
+
+Iklan kecil itu mengumumkan kategori rekor baru yang siap dipecahkan: "Ketahanan Terlama Menahan Diri dari Paparan Stimulus Branding Produk Secara Sadar". Sebuah percikan aneh menyala di benak Gepeng. Ini bukan tentang ketenaran, bukan pula tentang hadiah (yang menurut rumor hanyalah plakat akrilik dan voucher belanja di toko serba ada yang mereknya sengaja disamarkan). Ini adalah panggilan jiwa. Sebuah kesempatan untuk, entah bagaimana, melegitimasi keanehannya, mengubah penderitaan sunyinya menjadi sebuah prestasi yang tercatat, betapapun absurdnya prestasi itu. Mungkin, hanya mungkin, dunia akhirnya akan mengerti mengapa ia selalu membawa jepitan jemuran berwarna ungu kusam di sakunya – untuk keperluan darurat menjepit pikiran liar, katanya. Keputusan telah dibuat. Raden Mas Gepeng Bin Slamet akan menjadi pemegang rekor dunia (atau setidaknya rekor LERI) dalam hal menghindari logo.
+
+## Birokrasi Wangi Pemutih dan Skala Iritasi Merek
+
+Kantor pusat LERI terletak di sebuah gedung pencakar langit yang tampak berusaha keras terlihat modern, namun interiornya menjeritkan kejayaan birokrasi tahun 80-an yang diawetkan dalam formalin aroma pemutih lantai bermerek samar. Dindingnya dilapisi panel kayu imitasi, lantainya karpet tebal berwarna cokelat lumpur yang sepertinya menyerap segala jenis harapan, dan udaranya terasa berat oleh formalitas dan debu arsip.
+
+Gepeng, setelah melalui serangkaian pos pemeriksaan keamanan yang melibatkan pemindaian retina (untuk memastikan ia bukan robot mata-mata dari lembaga rekor pesaing di negeri seberang) dan pertanyaan tentang preferensi rasa minuman bersoda (yang dijawab Gepeng dengan gemetar, "Air putih saja, Pak, kalau boleh yang tidak ada mereknya"), akhirnya berhasil mencapai ruang tunggu utama. Ruangan itu dipenuhi calon pemecah rekor lainnya: seorang wanita paruh baya yang mencoba memecahkan rekor merajut syal terpanjang menggunakan spaghetti, seorang pria muda yang berlatih menahan kedip selama berjam-jam hingga matanya merah seperti lampu lalu lintas, dan sekelompok orang berpakaian identik yang mengklaim bisa berkomunikasi secara telepati dengan dispenser air galon.
+
+Akhirnya, nama Gepeng dipanggil oleh suara yang terdengar seperti pengumuman di stasiun kereta api yang sedikit rusak. Ia diantar ke sebuah ruangan kantor yang luas namun terasa sesak oleh ego penghuninya. Di balik meja mahoni raksasa yang permukaannya berkilauan (membuat Gepeng sedikit mual), duduklah sosok yang memperkenalkan diri sebagai Bapak Drs. H. Bambang Sukirman Megalomaniakus, M.Hum., Psi., Dipl. Ing. – Kepala Divisi Rekor Ketahanan Psikis dan Fenomena Janggal LERI. Gelar yang panjangnya nyaris sebanyak suku kata dalam nama lengkap Gepeng itu terpampang di plakat nama berwarna emas menyilaukan di atas meja.
+
+"Ah, Raden Mas Gepeng Bin Slamet," sapa Pak Bambang dengan senyum yang tampak dipaksakan dan terlalu lebar, memperlihatkan gigi yang putihnya mencurigakan, seperti baru saja menjalani perawatan pemutihan intensif dari merek pasta gigi terkemuka. "Jadi, Anda tertarik dengan tantangan terbaru kami? Menahan diri dari stimulus branding, ya? Sebuah usaha yang mulia di zaman edan ini!"
+
+Pak Bambang kemudian menjelaskan aturan mainnya dengan antusiasme seorang sales yang mencoba menjual ensiklopedia usang. "Aturannya sederhana namun ketat, Mas Gepeng. Peserta dilarang secara sadar memproses stimulus branding. Ini mencakup, namun tidak terbatas pada: melihat logo atau elemen visual merek lebih dari 0.3 detik. Mendengar jingle atau slogan iklan lebih dari satu bar musik atau tiga kata kunci. Mencium aroma khas produk bermerek, katakanlah sabun cuci 'Semerbak Wangi Abadi' atau parfum 'Pesona Malam Pertama', lebih dari dua hirupan halus. Dan, tentu saja, menyentuh kemasan produk, terutama yang memiliki tekstur emboss atau lapisan glossy, lebih dari satu sentuhan ujung jari sekilas."
+
+Gepeng menelan ludah. Ini lebih rumit dari yang ia bayangkan.
+
+"Setiap potensi pelanggaran," lanjut Pak Bambang, kini mengambil sebuah alat aneh dari laci mejanya yang berbentuk seperti pengering rambut futuristik dengan corong terompet dan antena parabola mini, "akan dideteksi dan diukur menggunakan instrumen presisi kami: Detektor Paparan Merek Mark VI, yang mengkalkulasi tingkat iritasi pada Skala Iritasi Merek Sukirman, atau SIMS." Ia mengarahkan corong alat itu ke sebuah kalender meja bergambar kucing lucu yang sedang minum susu dari mangkuk bermerek. Alat itu berbunyi 'bip-bip' pelan. "Nah, lihat? Kalender ini saja sudah menghasilkan 0.8 SIMS. Ambang batas diskualifikasi adalah 100 SIMS kumulatif."
+
+Saat menyerahkan formulir pendaftaran yang dicetak di atas kertas tebal dan berkilauan, Gepeng merasa sedikit pusing. Secara refleks, ia mengeluarkan jepitan jemuran ungu dari sakunya dan menggunakannya untuk memegang sudut formulir, menghindari kontak langsung dengan permukaan yang terlalu 'bermerek' itu. Pak Bambang mengangkat alis sejenak, namun kemudian mengangguk maklum. "Ah, persiapan yang bagus. Detail kecil seperti itu bisa jadi pembeda." Ia tidak menyadari betapa benarnya ucapannya nanti.
+
+Sebelum Gepeng pamit, Pak Bambang sempat bercerita singkat tentang sejarah LERI, didirikan oleh seorang industrialis eksentrik yang bosan mengumpulkan perangko dan memutuskan untuk mengumpulkan rekor aneh saja. Rekor-rekor sebelumnya termasuk menatap dinding kosong selama 96 jam tanpa henti (pemenangnya kemudian menjadi ahli meditasi terkenal), menahan keinginan menyanyikan lagu dangdut koplo saat hujan deras selama tiga bulan berturut-turut (rekor yang belum terpecahkan), dan menyusun menara tertinggi dari kulit jeruk bali (rekor yang sering diperebutkan menjelang hari raya). Dibandingkan semua itu, misi Gepeng terasa... hampir normal. Hampir.
+
+## Pertapaan Modern di Tengah Lautan Logo
+
+Kembali ke Gang Senggol Bacok, Gepeng memulai pertapaan modernnya. Misinya: mengubah apartemen sempitnya dan rutinitas hariannya menjadi zona steril bebas merek, sebuah tugas yang setara dengan mencoba mengeringkan lautan menggunakan sendok teh. Langkah pertama adalah operasi pembersihan visual. Semua kemasan produk di dapur dan kamar mandi disingkirkan atau dibungkus kertas koran bekas (yang sudah diseleksi ketat dari iklan). Cermin ditutup kain karena khawatir memantulkan merek pakaiannya sendiri. Bahkan label kecil di kerah bajunya digunting dengan hati-hati.
+
+Perjalanan keluar rumah menjadi ekspedisi berbahaya. Gepeng kini selalu mengenakan kacamata hitam super tebal, bahkan di malam hari atau di dalam ruangan, yang membuatnya sering menabrak tiang listrik atau tong sampah. Untuk menghindari jingle iklan yang bersembunyi di setiap sudut – dari nada dering ponsel orang lain hingga pengumuman di supermarket – ia menyumpal telinganya dengan gumpalan kapas besar yang dibungkus daun singkong (karena kapas bermerek pun haram hukumnya). Ini memberinya penampilan seperti kelinci percobaan yang melarikan diri dari laboratorium.
+
+Menu makannya menjadi monoton dan menyedihkan. Nasi putih tanpa garam (karena kemasan garam punya logo), ubi rebus (yang dibelinya langsung dari petani di pasar tradisional setelah memastikan karungnya tidak dicap), dan air putih dari keran yang sudah didiamkan semalam (untuk menghilangkan sisa rasa kaporit yang mungkin mengingatkannya pada merek pembersih air). Tetangganya, Pak RT yang gemar pamer motor bebek keluaran terbaru dengan knalpot bising, sering menatapnya dengan campuran kasihan dan curiga.
+
+"Mas Gepeng kok kayak orang susah sekarang?" tanya Bu Juju, pemilik warung sebelah, suatu sore ketika Gepeng membeli seikat kangkung dengan pandangan terpaku pada tanah. "Bajunya itu-itu aja, nggak pernah lihat TV lagi?"
+
+"Sedang... detoksifikasi jiwa, Bu," jawab Gepeng pelan, berusaha keras tidak melirik deretan botol minuman bersoda berwarna-warni di etalase warung Bu Juju.
+
+Dialog sosial menjadi medan ranjau. Obrolan ringan tentang sinetron terbaru? Terlarang. Membicarakan pertandingan sepak bola? Penuh risiko karena sponsor di jersey pemain. Bahkan bertanya kabar seringkali berujung pada penyebutan merek obat atau vitamin. Gepeng belajar mengangguk, tersenyum samar, dan mengganti topik pembicaraan ke cuaca atau kondisi jalan berlubang (topik yang relatif aman dari infiltrasi branding).
+
+Malam hari tidak memberikan jeda. Tidurnya diganggu mimpi-mimpi buruk absurd. Ia pernah bermimpi dikejar oleh maskot ayam goreng raksasa yang ingin memeluknya, atau terjebak dalam labirin yang dindingnya terbuat dari kemasan mi instan, atau tenggelam dalam lautan buih deterjen wangi melati. Ia sering terbangun dengan keringat dingin, jantung berdebar, dan gumaman tak jelas tentang "piksel merah terkutuk" atau "nada kelima jingle laknat itu".
+
+Fokus utama Gepeng dan mungkin juga pembaca adalah pada perjuangannya melawan bombardir visual dan auditori. Bagaimana ia akan bertahan dari lautan logo dan simfoni slogan? Perjuangan ini tampak heroik dalam keabsurdannya. Namun, seperti sering terjadi dalam kisah-kisah yang melibatkan jepitan jemuran ungu dan lembaga rekor eksentrik, ancaman sebenarnya seringkali datang dari arah yang tak terduga, mengendap-endap seperti aroma pelembut pakaian yang tertinggal di lift.
+
+## Bisikan Sabotase dan Telepon dari LERI
+
+Beberapa minggu menjelang hari-H pencatatan rekor, keanehan mulai merayap masuk ke dalam benteng pertahanan anti-merek Gepeng. Suatu pagi, ia menemukan setumpuk brosur diskon supermarket terselip rapi di bawah pintu apartemennya, menampilkan gambar-gambar produk dengan warna-warna cerah yang menyakitkan mata. Esoknya, saat ia berjalan pulang dengan susah payah sambil menghindari pandangan dari papan reklame digital baru yang dipasang di ujung gang, radio di warung Bu Juju tiba-tiba memutar kompilasi jingle iklan legendaris dengan volume maksimal, tepat saat ia melintas.
+
+Gepeng mulai merasa paranoid. Apakah ini hanya kebetulan? Atau ada pihak yang sengaja mencoba menyabotasenya? Ia mencurigai semua orang: Pak RT dengan motor barunya, Bu Juju dengan warungnya yang penuh merek, bahkan kucing liar belang tiga yang sering nongkrong di depan pintu (mungkin agen rahasia perusahaan makanan kucing?).
+
+Kecurigaannya semakin dalam ketika Pak Bambang dari LERI mulai rutin meneleponnya, bukan untuk memberikan semangat, melainkan untuk mengajukan pertanyaan-pertanyaan ganjil yang menyamar sebagai "survei kepuasan kandidat".
+
+"Selamat siang, Mas Gepeng," suara Pak Bambang terdengar ceria di ujung telepon, kontras dengan kegelisahan Gepeng. "Hanya ingin memastikan persiapan Anda lancar. Ngomong-ngomong, apakah Anda kebetulan mencium aroma khas deterjen 'Semerbak Wangi Abadi' di lingkungan Anda hari ini? Atau mungkin menangkap sekilas kilau kemasan biskuit 'Renyah Sejati'? Tidak ada maksud apa-apa, hanya data internal untuk kalibrasi alat SIMS kami."
+
+Setiap telepon dari Pak Bambang meninggalkan rasa tidak enak di benak Gepeng. Rasanya seperti sedang diuji secara halus, atau mungkin digiring ke arah pelanggaran tanpa sadar. Tekanan mental mulai menggerogoti pertahanannya. Ia mulai melihat pola-pola yang menyerupai logo di retakan dinding atau formasi awan. Suara angin malam kadang terdengar seperti bisikan slogan iklan. Batas antara realitas dan paranoia branding mulai kabur. Ia semakin sering menggenggam jepitan jemuran ungunya, meremasnya sebagai jangkar kewarasan di tengah badai stimulus komersial.
+
+Di suatu tempat di balik layar gemerlapnya Kota Megapolitan Sentosa Raya, mungkin di sebuah ruang rapat mewah dengan jendela kaca menghadap kota, seseorang atau sesuatu tersenyum puas. Roda-roda rencana tak terlihat mulai berputar, dan Raden Mas Gepeng Bin Slamet hanyalah pion kecil dalam permainan yang jauh lebih besar dan lebih absurd dari yang pernah ia bayangkan. Fokus dunia (dan mungkin juga fokus cerita ini) tertuju pada perjuangan individual Gepeng, sementara tangan-tangan tak terlihat dengan lembut mengarahkan bidak-bidak lain di papan permainan konsumerisme.
+
+## Panggung Spektakuler dan Serangan Bertubi-tubi
+
+Hari yang ditunggu-tunggu sekaligus ditakuti akhirnya tiba. Alun-alun Kota Megapolitan Sentosa Raya telah disulap menjadi arena gladiator modern, bukan untuk pertarungan fisik, tapi pertarungan psikis melawan bombardir merek. Sebuah panggung megah berdiri di tengah, dihiasi spanduk besar bertuliskan "LERI Mempersembahkan: Pemecahan Rekor Ketahanan Stimulus Branding!" Ironisnya, acara ini disponsori oleh beberapa perusahaan, meskipun LERI bersikeras sponsor yang dipilih adalah merek-merek 'netral' seperti air mineral generik "Sumber Bening" dan produsen tisu tanpa merek "Lembut Higienis".
+
+Penonton membludak. Ada yang datang karena penasaran, ada yang datang untuk mencari hiburan gratis, ada pula perwakilan dari berbagai perusahaan (berpura-pura menjadi warga biasa) yang ingin menyaksikan secara langsung fenomena anti-branding ini. Media massa, baik lokal maupun nasional (bahkan ada satu kru televisi dari saluran gaya hidup obskur negara tetangga), siap meliput peristiwa bersejarah ini.
+
+Gepeng, dengan pakaian paling netral yang bisa ditemukannya (kaos abu-abu polos tanpa label dan celana panjang katun pudar), berdiri gemetar di tengah panggung. Di sampingnya, Pak Bambang Sukirman Megalomaniakus tampak gagah dengan setelan jas berwarna beige mencolok dan dasi kupu-kupu oranye terang. Ia memegang erat Detektor Paparan Merek Mark VI-nya, yang kini berdengung pelan penuh antisipasi.
+
+"Saudara-saudara sekalian!" seru Pak Bambang melalui mikrofon, suaranya menggema di seluruh alun-alun. "Hari ini kita akan menyaksikan sebuah upaya luar biasa! Raden Mas Gepeng Bin Slamet akan mencoba bertahan dari gempuran stimulus branding selama mungkin! Mari kita beri semangat!"
+
+Tepuk tangan membahana, bercampur dengan kilatan lampu kamera. Gepeng merasa seperti kelinci yang terperangkap sorot lampu mobil. Lalu, ujian dimulai.
+
+Layar-layar LED raksasa yang dipasang strategis di sekeliling panggung tiba-tiba menyala serempak, menampilkan rentetan logo-logo terkenal dalam kedipan super cepat. Merah, biru, kuning, hijau – warna-warna korporat menyerbu retina Gepeng. Ia segera memejamkan mata, berusaha memfokuskan pikirannya pada gambaran sawah hijau yang tenang (meskipun bayangan logo pupuk urea sempat melintas).
+
+Belum cukup, sistem pengeras suara mulai memainkan potongan-potongan jingle iklan secara acak dan tumpang tindih. Nada ceria dari iklan sereal sarapan bertabrakan dengan melodi dramatis dari iklan asuransi, disusul oleh pekikan maskot minuman energi. Gepeng menyumpal telinganya lebih rapat dengan kapas daun singkongnya, mulai menggumamkan lagu "Cicak-Cicak di Dinding" tanpa henti untuk menciptakan perisai auditori.
+
+Drone-drone kecil beterbangan di atas panggung, menyemprotkan kabut tipis beraroma aneh. Gepeng bisa mencium campuran wangi sampo anti-ketombe, pelembut pakaian aroma lavender, dan sedikit bau khas mobil baru. Ia menahan napas sebisa mungkin, wajahnya mulai memerah.
+
+Pak Bambang mondar-mandir di sekitar Gepeng, mengarahkan corong Detektor SIMS ke arahnya dari berbagai sudut. "Stabil di 15 SIMS! Luar biasa!" teriaknya ke mikrofon. "Fokus visual terhindar, respons auditori minimal!"
+
+Gepeng bertahan. Jam demi jam berlalu. Matahari mulai turun, digantikan sorotan lampu panggung yang menyilaukan. Penonton mulai gelisah, beberapa ada yang tertidur, tapi Gepeng tetap tegak, mata terpejam, telinga tersumpal, napas tertahan sebentar-sebentar. Ia seperti patung perlawanan pasif di tengah altar konsumerisme.
+
+Lalu, datanglah momen kritis. Tepat ketika Gepeng mulai merasa sedikit lengah, sebuah billboard digital raksasa di atap gedung perkantoran seberang alun-alun, yang seharusnya menampilkan iklan layanan masyarakat, tiba-tiba menyala dengan terang benderang. Layar itu menampilkan iklan terbaru minuman soda "Glegek Segerrr!", dengan warna oranye menyala dan gelembung-gelembung animasi yang meletup-letup hiperaktif. Cahayanya begitu kuat hingga menembus kelopak mata Gepeng yang terpejam.
+
+"Awas! Paparan visual tingkat tinggi terdeteksi!" seru Pak Bambang panik, melihat jarum di Detektor SIMS melonjak. "SIMS naik ke 78!"
+
+Gepeng tersentak. Kepalanya pusing. Bayangan botol soda oranye menari-nari di benaknya. Ia hampir menyerah. Rasa ingin membuka mata dan menatap langsung ke sumber cahaya neraka itu begitu kuat. Dalam keputusasaan, tangannya merogoh saku celana. Jari-jarinya menemukan benda familiar yang selalu dibawanya. Jepitan jemuran ungu.
+
+Tanpa pikir panjang, dengan gerakan refleks yang terlatih oleh bertahun-tahun menghindari label baju, Gepeng menggunakan jepitan itu untuk menjepit kedua kelopak matanya agar tertutup rapat. Sakit sedikit, tapi efektif. Kegelapan total kembali menyelimuti kesadarannya.
+
+"Tindakan defensif yang brilian!" komentar Pak Bambang. "SIMS stabil kembali di 79!"
+
+Namun, tepat ketika Gepeng merasa aman dalam kegelapannya, ancaman baru muncul dari arah yang sama sekali tidak terduga. Samar-samar, dari kejauhan, terdengar suara musik ceria yang khas. Semakin lama semakin jelas. Itu... itu adalah melodi legendaris dari ice cream van merek "Es Krim Ceria Selalu" yang jingle-nya terkenal paling menempel di otak dan paling sulit dihilangkan. Suara itu semakin dekat, mendekat ke arah panggung.
+
+Ini adalah serangan pamungkas. Gepeng bisa merasakan pertahanannya runtuh. Melodi itu membangkitkan kenangan masa kecil, rasa manis vanila, dan keinginan tak tertahankan untuk menjilat es krim cone.
+
+"Ancaman auditori level Omega!" pekik Pak Bambang. "SIMS 95! 96! Dia hampir gagal!"
+
+Gepeng menggertakkan gigi. Ia tahu ini jebakan. Tapi jingle itu... begitu menggoda. Dalam detik-detik terakhir, ia melakukan satu-satunya hal yang terpikirkan: ia mulai menyanyikan lagu "Potong Bebek Angsa" dengan suara keras dan sumbang, mengulang-ulang bagian "sorong ke kiri, sorong ke kanan" tanpa henti, mencoba menenggelamkan melodi es krim yang mematikan itu. Anehnya, berhasil. Fokusnya teralih. Keinginan membeli es krim tergantikan oleh kebingungan mengapa bebek harus disorong ke kiri dan ke kanan. Detektor SIMS berhenti naik, melayang di angka 98. Gepeng selamat. Nyaris.
+
+## Sang Juara dan Paradoks Ketenaran
+
+Setelah total 72 jam, 13 menit, dan 4.5 detik bertahan dalam kondisi nyaris koma sensorik, Raden Mas Gepeng Bin Slamet dinyatakan sebagai pemegang rekor baru LERI untuk Ketahanan Terlama Menahan Diri dari Paparan Stimulus Branding Produk Secara Sadar. Pengumuman Pak Bambang disambut tepuk tangan meriah (meskipun sebagian besar penonton sudah pulang atau tertidur). Gepeng, dengan mata masih terjepit jepitan ungu dan telinga berdengung lagu "Potong Bebek Angsa", hanya bisa mengangguk lemah saat plakat akrilik diserahkan kepadanya.
+
+Keesokan harinya, Gepeng menjadi sensasi. Wajahnya (yang tampak lelah dan sedikit bingung) terpampang di halaman depan koran-koran (yang ironisnya penuh iklan). Ia diundang ke berbagai acara bincang-bincang di televisi, di mana ia harus duduk di sofa empuk bermerek, di depan latar belakang yang dipenuhi logo sponsor acara. Para pembawa acara memujinya sebagai pahlawan anti-konsumerisme, ikon perlawanan terhadap budaya merek.
+
+Paradoks dimulai. Semakin Gepeng mencoba menjelaskan bahwa ia hanya ingin hidup tenang tanpa diganggu logo, semakin ia menjadi brand itu sendiri. Perusahaan-perusahaan mulai mendekatinya. Bukan perusahaan besar yang logonya ia hindari, melainkan perusahaan-perusahaan 'alternatif'. Produsen pakaian dari serat bambu tanpa merek ingin menjadikannya model. Startup makanan organik lokal memintanya menjadi duta produk 'kembali ke alam'. Bahkan sebuah perusahaan teknologi minimalis menawarinya kontrak untuk mempromosikan ponsel pintar dengan desain 'bersih' dan tanpa logo mencolok.
+
+Di tengah kehebohan itu, sebuah berita kecil yang nyaris tak terlihat di halaman ekonomi menyebutkan bahwa PT. Citra Gemilang Semesta Abadi, sebuah konglomerat besar yang dikenal memiliki banyak anak perusahaan di berbagai sektor (termasuk minuman soda "Glegek Segerrr!" dan es krim "Ceria Selalu"), melaporkan lonjakan penjualan signifikan pada lini produk generik dan private label mereka setelah acara pemecahan rekor Gepeng. Di foto yang menyertai berita itu, tampak jajaran direksi PT. Citra Gemilang tersenyum lebar. Di sebuah restoran mewah di sudut lain kota, seseorang mungkin melihat Pak Bambang Sukirman Megalomaniakus sedang menikmati makan malam steak mahal bersama seorang pria yang mirip salah satu direktur di foto tersebut, meskipun tentu saja itu bisa jadi hanya kebetulan belaka.
+
+Gepeng akhirnya kembali ke Gang Senggol Bacok, menolak semua tawaran komersial. Ia duduk di apartemennya yang kini terasa lebih sunyi, menatap plakat LERI dan jepitan jemuran ungu di tangannya. Ia telah memenangkan pertempuran melawan merek, namun ironisnya, ia sendiri telah menjadi merek: 'Gepeng si Anti-Merek'. Dunia, seperti yang sering ia gumamkan, memang tempat yang luar biasa aneh, penuh dengan kontradiksi yang dikemas dengan rapi dan dijual dengan harga diskon. Setidaknya, ia kini punya alasan bagus untuk selalu membawa jepitan jemuran ungu kemana-mana. Itu bukan lagi sekadar jepitan, tapi simbol perlawanan yang absurd dan agak menyakitkan jika digunakan terlalu lama.
+
+---
+
+**Illustration:** "An absurdly intense scene on a brightly lit stage at night. In the center, a gaunt man (Raden Mas Gepeng) stands rigidly, eyes painfully clamped shut by a single, worn purple clothespin. He's wearing plain grey clothes. Around him, giant LED screens flash blurry, chaotic brand logos. Small drones hover, spraying faint mist. Beside him, a pompous official (Pak Bambang) in a loud beige suit and orange bowtie excitedly points a bizarre, trumpet-shaped device with a small satellite dish (the SIMS detector) at the man. In the background, the silhouette of a massive digital billboard glows ominously, and the faint outline of an approaching ice cream van is visible. The overall mood is a mix of high tension, ridiculousness, and sensory overload. Style: detailed cartoon, slightly surreal."

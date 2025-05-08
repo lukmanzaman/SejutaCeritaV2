@@ -1,0 +1,95 @@
+# Mimpi Basah Kolektif Minus Romantisnya
+
+## Pagi yang Lembab dan Mencurigakan
+
+Semesta, dalam kearifannya yang seringkali dipertanyakan dan jarang sekali dijelaskan secara memuaskan dalam brosur panduan kehidupan (yang ironisnya juga tidak pernah ada), memutuskan bahwa evolusi kesadaran kolektif manusia membutuhkan lompatan kuantum berikutnya. Lompatan ini, berbeda dengan penemuan api atau internet atau bahkan roti lapis isi selai kacang dan acar timun (sebuah kombinasi yang secara statistik seharusnya tidak mungkin berhasil tapi entah bagaimana tetap eksis), berbentuk invasi skala penuh ke dalam alam mimpi setiap pria, wanita, anak-anak, dan mungkin beberapa jenis primata cerdas serta lumba-lumba yang kebetulan sedang bosan malam itu. Invasi ini tidak melibatkan alien hijau kecil atau robot pembunuh dari masa depan. Tidak, semesta memilih sesuatu yang jauh lebih… basah. Laut dalam.
+
+Pagi pertama setelah 'Insiden Tekanan Tinggi Bawah Sadar', demikian istilah yang kemudian diadopsi secara tentatif oleh departemen penamaan krisis yang baru dibentuk dan langsung dibubarkan karena kehabisan ide nama yang keren, ditandai oleh kebingungan massal yang lembab. Orang-orang terbangun bukan dengan perasaan segar, melainkan dengan sensasi samar terendam, seolah seprai mereka baru saja dicuci dengan air garam dan tidak dikeringkan dengan benar. Ada aroma laut yang aneh – bukan aroma pantai tropis yang menyenangkan dengan kelapa dan tabir surya, melainkan aroma kedalaman yang dingin, sedikit amis, dan penuh misteri yang tak terucapkan. Yang lebih mengganggu adalah ingatan fragmen mimpi yang sama: kegelapan pekat, tekanan yang menghancurkan, kilatan cahaya bioluminesen dari makhluk-makhluk yang desainnya seolah dibuat oleh komite desainer yang mabuk berat dan diberi tenggat waktu lima menit. Anglerfish dengan senyum mengerikannya menjadi bintang tamu utama di banyak kepala.
+
+Di tengah kekacauan sunyi ini, di sebuah kota yang terkenal karena jumlah patung merpati per kapita yang tidak proporsional, Agus Piranhasto memulai harinya. Agus adalah contoh sempurna produk sampingan evolusi birokrasi: seorang pria berusia akhir tiga puluhan dengan antusiasme yang berbanding terbalik dengan kompetensinya, rambut yang selalu tampak menyerah pada gravitasi, dan koleksi dasi kupu-kupu bermotif fauna akuatik yang ironisnya ia kumpulkan jauh sebelum mimpi kolektif ini terjadi. Agus bekerja di sebuah departemen pemerintah yang keberadaannya sering dilupakan orang, bahkan oleh pegawainya sendiri: Direktorat Jenderal Koordinasi Hal-Hal Sepele dan Agak Mengganggu (DJKHSAM). Namun, pagi itu, telepon di mejanya berdering tanpa henti, sebuah fenomena yang biasanya hanya terjadi jika ada kesalahan sistem penggajian atau pengumuman libur nasional mendadak.
+
+"DJKHSAM, Agus Piranhasto di sini, siap melayani dengan… kebingungan yang sama seperti Anda?" sapanya ragu-ragu ke gagang telepon. Di seberang sana, suara panik seorang wanita melengking.  
+"Mimpi! Mimpi buruk! Ada ikan… dengan lampu di kepalanya! Dan ia mencoba menjual asuransi jiwa kepada saya!"  
+Agus menghela napas. Ini akan menjadi hari yang panjang. Sangat, sangat panjang. Dan kemungkinan besar, sangat lembab.
+
+## Birokrasi Menyelam ke Kedalaman Baru
+
+Dalam beberapa jam, menjadi jelas bahwa ini bukan sekadar kasus keracunan makanan laut massal atau efek samping dari acara televisi realitas terbaru tentang kehidupan plankton. Ini adalah fenomena global. Laporan serupa membanjiri saluran berita, media sosial, dan tentu saja, saluran telepon DJKHSAM yang malang. Pemerintah, dalam kebijaksanaannya yang tak terbatas dan reaksinya yang biasanya secepat glasier yang sedang malas, memutuskan untuk bertindak. Mereka membentuk sebuah badan baru: Biro Keluhan Mimpi Sinkron (BKMS). Dan karena Agus adalah satu-satunya orang di DJKHSAM yang mengangkat telepon pagi itu (rekan-rekannya yang lain terlalu sibuk berdebat tentang metode terbaik merebus telur atau terjebak dalam mimpi tentang kepiting raksasa yang bermain catur), ia secara otomatis 'dipromosikan' menjadi Kepala Divisi Penanganan Keluhan Awal dan Penenangkan Massa Sementara.
+
+Kantor baru BKMS didirikan dengan tergesa-gesa di sebuah gedung bekas pabrik pengolahan ikan sarden yang ditinggalkan – sebuah pilihan lokasi yang oleh beberapa orang dianggap ironis, oleh yang lain dianggap tidak peka, dan oleh Agus dianggap… berbau. Dindingnya masih samar-samar beraroma minyak ikan, dan sesekali terdengar suara ‘plop’ misterius dari sistem ventilasi. Stafnya adalah kumpulan pegawai negeri sipil yang dipindahkan dari berbagai departemen yang dianggap 'kurang penting' saat itu, seperti Departemen Pengawasan Pola Awan atau Komite Etik Penggunaan Stapler.
+
+Rapat pertama BKMS adalah sebuah mahakarya kekacauan birokrasi. Dipimpin oleh seorang pejabat senior bernama Bapak Partono Sirip Emas, yang gaya bicaranya mengingatkan orang pada suara kapal keruk yang sedang mogok, rapat itu berputar-putar tanpa tujuan yang jelas.
+
+"Jadi," mulai Pak Partono, menyesuaikan kacamatanya yang tebal, "kita menghadapi… situasi. Situasi mimpi. Yang… sinkron. Dan melibatkan… laut dalam." Ia berhenti sejenak, seolah mengharapkan tepuk tangan untuk ringkasannya yang brilian. "Ada masukan?"
+
+Seorang wanita dari bekas Departemen Arsip Tekstil mengangkat tangan. "Apakah kita sudah mempertimbangkan kemungkinan ini disebabkan oleh serat sintetis baru dalam piyama?"
+
+Seorang pria dari Komite Penamaan Jalan Buntu menimpali, "Atau mungkin ini ada hubungannya dengan penamaan ulang Gang Gurami menjadi Jalan Tuna? Ada energi negatif di sana."
+
+Agus, yang duduk di sudut sambil mencoba mengabaikan bau amis yang menempel di kursinya, memberanikan diri. "Pak, keluhan yang masuk konsisten. Kegelapan, tekanan, makhluk bioluminesen. Rasanya seperti… kita semua terjebak di Palung Mariana setiap malam."
+
+Pak Partono mengerutkan kening. "Palung Mariana? Itu properti siapa? Apakah kita perlu izin untuk bermimpi di sana?"
+
+Rapat berlanjut dengan membahas formulir keluhan standar (apakah perlu kolom untuk 'spesies ikan yang paling mengganggu'?), pembentukan sub-komite untuk mempelajari dampak mimpi pada konsumsi ikan kalengan, dan proposal pengadaan bantal anti-tekanan air untuk seluruh populasi. Agus hanya bisa memijat pelipisnya. Di sakunya, ia tanpa sadar meraba sebuah benda logam dingin: pembuka botol soda berbentuk ikan buntal, warisan kakeknya yang eksentrik, seorang nelayan yang percaya bahwa ikan buntal adalah filsuf terhebat di lautan. Benda itu terasa solid dan anehnya menenangkan di tengah absurditas ini.
+
+## Ahli dan Amatir Dunia Bawah Sadar
+
+Sementara BKMS sibuk merancang formulir dan memperdebatkan anggaran untuk teh herbal penenang (rasa rumput laut, tentu saja), dua figur lain muncul sebagai pemain kunci dalam drama bawah sadar ini. Yang pertama adalah Profesor Almahera Glukonat, seorang ahli biologi kelautan yang karirnya agak mandek setelah ia bersikeras bahwa cumi-cumi raksasa berkomunikasi melalui interpretasi puisi haiku. Krisis mimpi kolektif ini memberinya panggung baru. Ia mendeklarasikan dirinya sebagai 'Onironaut Kelautan Dalam' pertama di dunia dan mulai tampil di berbagai acara bincang-bincang pagi dengan teori-teori yang semakin liar.
+
+"Penyebabnya jelas!" seru Profesor Glukonat di sebuah acara televisi, sambil menunjuk grafik rumit yang tampak seperti diagram sirkuit yang digambar oleh gurita yang sedang pusing. "Ini adalah resonansi frekuensi sub-sonik yang dipancarkan oleh model terbaru pemanggang roti 'ToastMaster 5000'! Medan elektromagnetiknya secara tidak sengaja menciptakan portal psiko-akuatik ke alam bawah sadar kolektif terdalam kita!" Teorinya disambut dengan campuran kekaguman dan kebingungan. Saham perusahaan ToastMaster anjlok seketika. Orang-orang mulai membuang pemanggang roti mereka ke laut (yang ironisnya, mungkin akan lebih mengganggu ekosistem laut daripada mimpi itu sendiri). Ini adalah pengalihan perhatian yang sempurna; semua orang kini mencurigai peralatan dapur mereka, lupa sejenak pada kegelapan abyssal yang menunggu saat mereka tidur.
+
+Figur kedua adalah Maimunah Sangkar, seorang ibu rumah tangga paruh baya dari pinggiran kota yang sebelumnya dikenal karena koleksi gnome tamannya yang luas dan kemampuannya membuat rendang yang legendaris. Malam-malam laut dalam tampaknya telah membangkitkan bakat terpendamnya. Sementara suaminya, Pak Bejo, hanya mengeluh tentang sprei yang terasa lembab dan mimpi dikejar udang karang raksasa, Maimunah mengklaim telah melakukan kontak.
+
+"Mereka tidak jahat, hanya… kesepian," katanya kepada Agus saat Agus melakukan kunjungan lapangan (atas perintah Pak Partono untuk 'mengumpulkan data kualitatif akar rumput', yang artinya Agus disuruh keluar kantor agar tidak mengganggu rapat sub-komite). "Terutama Vlad. Dia cumi-cumi vampir dari zona hadopelagik. Ternyata dia punya masalah dengan citra dirinya."
+
+Agus menatap Maimunah, lalu ke arah teko teh di atas meja yang bentuknya mencurigakan mirip ubur-ubur. "Vlad… cumi-cumi vampir?"
+
+"Ya! Vampyroteuthis infernalis. Namanya saja yang seram. Aslinya dia sensitif. Dia bilang, tekanan di bawah sana bukan hanya tekanan air, tapi juga tekanan sosial untuk terus terlihat mengerikan." Maimunah berbicara dengan keyakinan penuh, seolah sedang membahas tetangga sebelah. Agus mencatat dengan patuh di formulirnya di bawah kolom 'Deskripsi Entitas Mimpi yang Paling Berkesan': "Vlad - Cumi Vampir - Isu Citra Diri - Sensitif." Ia mulai bertanya-tanya apakah ini saat yang tepat untuk mempertimbangkan karier di bidang peternakan alpaka.
+
+Narator cerita ini, yang berusaha keras untuk tetap objektif meskipun tergoda untuk ikut mengomentari absurditas ini, harus mengakui bahwa informasi dari Maimunah, meskipun disampaikan dengan tulus, memiliki tingkat keandalan yang setara dengan ramalan cuaca yang dibuat oleh seekor tupai yang sedang mengigau. Namun, di tengah lautan kebingungan, bahkan secercah cahaya bioluminesen dari cumi-cumi vampir imajiner pun tampak seperti petunjuk.
+
+## Eskalasi Abyssal dan Maskot yang Mencurigakan
+
+Minggu-minggu berlalu menjadi bulan-bulan. Mimpi laut dalam tidak kunjung reda. Malah semakin intens dan aneh. Orang-orang tidak hanya bermimpi tentang laut dalam, mereka mulai berperilaku seperti penghuninya. Kolega Agus di kantor mulai berkomunikasi dengan serangkaian klik dan siulan yang anehnya mirip bahasa lumba-lumba. Di transportasi umum, orang-orang terlihat bergerak perlahan dan bergelombang seperti ubur-ubur. Tren mode terbaru adalah pakaian berwarna gelap dengan aksen bioluminesen (yang ironisnya membuat orang lebih mudah tersandung dalam gelap). Produktivitas global merosot tajam; sulit untuk fokus pada spreadsheet ketika pikiran Anda terus-menerus kembali ke pemandangan hydrothermal vent yang megah atau percakapan filosofis dengan seekor blobfish.
+
+Teori Profesor Glukonat tentang pemanggang roti mulai goyah ketika orang-orang yang tidak memiliki ToastMaster 5000 (atau bahkan pemanggang roti sama sekali) tetap melaporkan mimpi yang sama. Sang profesor, tidak mau kalah, dengan cepat beralih ke teori baru: polusi suara dari kapal selam nuklir, frekuensi ponsel 7G yang belum ditemukan, atau mungkin emisi gas metana dari sapi-sapi yang diam-diam bermeditasi. Publik semakin lelah dan bingung.
+
+Sementara itu, Agus Piranhasto, di tengah tumpukan formulir keluhan yang kini setinggi gunung (dan mulai berbau seperti terumbu karang yang membusuk), memperhatikan sebuah detail kecil yang terus muncul dalam laporan-laporan terbaru. Banyak orang menyebutkan melihat, di kedalaman mimpi mereka, sesosok makhluk bercahaya yang samar-samar mirip… ubur-ubur ceria berwarna pink neon. Awalnya Agus mengabaikannya, menganggapnya hanya halusinasi acak lainnya. Namun, suatu pagi, saat menuangkan sereal sarapannya (merek "Krakens Krunchies", satu-satunya yang tersisa di supermarket), ia melihat gambar maskot di kotaknya: seekor ubur-ubur ceria berwarna pink neon yang identik, bernama "Jelly Joy". Sereal itu baru diluncurkan beberapa bulan lalu, tepat sebelum mimpi kolektif dimulai, dengan kampanye iklan yang masif dan jingle yang sangat, sangat catchy. Agus merasakan sensasi dingin yang aneh, bukan karena susu dinginnya. Mungkinkah? Tidak, itu terlalu konyol. Bahkan untuk standar situasi ini.
+
+Di sisi lain kota, Maimunah Sangkar mendapatkan 'pesan' baru dari 'Vlad' dan teman-teman abyssalnya. "Mereka gelisah," lapornya pada Agus melalui telepon, suaranya berbisik seolah ada mata-mata plankton yang menguping. "Ada 'frekuensi asing' yang mengganggu ketenangan Palung. Mereka bilang rasanya seperti… jingle iklan yang diputar berulang-ulang dengan volume maksimal. Sangat tidak menenangkan."
+
+Agus hampir menjatuhkan gagang telepon. Jingle Krakens Krunchies memang terkenal sangat menempel di kepala.
+
+## Klimaks di Pabrik Sarden dan Ikan Buntal Penyelamat
+
+Pemerintah, yang akhirnya menyadari bahwa solusi birokrasi (seperti membentuk Satgas Pengeringan Imajinasi Nasional - SPINA) tidak efektif, memutuskan untuk mendengarkan Profesor Glukonat sekali lagi. Sang profesor, kini dengan teori terbarunya yang melibatkan medan magnet bumi dan konspirasi burung camar, meyakinkan mereka bahwa sumber masalahnya pasti terletak di suatu tempat dengan konsentrasi energi elektromagnetik tinggi. Pilihannya jatuh pada… gedung BKMS sendiri, bekas pabrik sarden itu, yang kebetulan memiliki antena radio tua peninggalan masa perang di atapnya.
+
+Tim ahli (yang terdiri dari Profesor Glukonat, beberapa teknisi TV kabel yang tampak bingung, dan seorang dukun hujan yang tersesat) berkumpul di atap gedung BKMS yang berangin dan berbau ikan. Mereka membawa peralatan canggih yang berkedip-kedip dan berdengung, mencoba mendeteksi 'frekuensi abyssal'. Di bawah, di kantornya yang pengap, Agus Piranhasto merasa putus asa. Formulir terus menumpuk. Telepon terus berdering. Dan jingle Krakens Krunchies entah bagaimana terus terngiang di kepalanya.
+
+Tiba-tiba, Pak Partono Sirip Emas masuk dengan panik. "Agus! Mesin kopi! Mesin kopi kesayangan saya macet! Tidak mau mengeluarkan espresso!" Ini, tampaknya, adalah krisis yang sesungguhnya bagi Pak Partono.
+
+Agus, dalam puncak frustrasinya, meraih satu-satunya alat yang ada di mejanya selain tumpukan kertas: pembuka botol ikan buntal warisan kakeknya. Entah karena dorongan impulsif, kelelahan mental, atau bisikan samar dari arwah kakek nelayannya, ia berjalan ke mesin kopi yang mogok itu. Mesin itu model lama, besar, dan penuh tombol aneh. Di salah satu sisinya, ada panel kecil yang sedikit longgar. Agus, tanpa pikir panjang, menggunakan ujung pembuka botol ikan buntalnya untuk mencongkel panel itu.
+
+KLIK!
+
+Ada percikan kecil. Lampu di seluruh gedung berkedip sejenak. Di atap, peralatan Profesor Glukonat tiba-tiba menjadi liar, mengeluarkan bunyi bip dan deritan yang memekakkan telinga sebelum akhirnya mati total. Antena radio tua berderak untuk terakhir kalinya, lalu hening.
+
+Di saat yang hampir bersamaan, di seluruh dunia, sesuatu yang luar biasa terjadi. Kegelapan yang menindas dalam mimpi kolektif tiba-tiba terkoyak. Tekanan menghilang. Makhluk-makhluk bioluminesen yang mengerikan memudar, digantikan oleh… pemandangan antrian yang sangat, sangat panjang di depan sebuah loket kantor pos. Loket itu melayang di ruang hampa, dengan papan nama bertuliskan "Kantor Pos Antarplanet Cabang Pluto - Harap Sabar, Sistem Sedang Lambat". Orang-orang dalam antrian itu tampak bosan, beberapa membaca koran galaksi, yang lain mencoba merajut nebula mini. Tidak ada laut dalam. Tidak ada anglerfish. Hanya birokrasi kosmik yang membosankan.
+
+## Pagi yang Kering dan Norma Baru yang Aneh
+
+Pagi berikutnya, dunia terbangun dengan perasaan… biasa saja. Tidak ada sensasi lembab, tidak ada bau garam. Hanya ada ingatan samar tentang antrian panjang dan formulir pengiriman paket antarplanet yang rumit. Krisis mimpi laut dalam telah berakhir seaneh ia dimulai.
+
+Tidak ada yang tahu pasti apa yang terjadi. Profesor Glukonat mengklaim bahwa tindakannya di atap telah 'menyelaraskan kembali medan psiko-magnetik bumi', meskipun peralatannya mati sebelum ia bisa membuktikannya. Maimunah Sangkar melaporkan bahwa 'Vlad' dan teman-temannya mengirimkan ucapan terima kasih singkat sebelum kembali ke rutinitas abyssal mereka, lega karena 'gangguan jingle' telah berhenti.
+
+Penyelidikan internal BKMS (yang dipimpin oleh Pak Partono, yang lebih peduli pada mesin kopinya yang sekarang berfungsi kembali) menemukan bahwa panel longgar di mesin kopi itu secara tidak sengaja terhubung ke sistem kabel antena radio tua. Entah bagaimana, kombinasi mesin kopi yang rusak dan antena tua itu telah bertindak sebagai amplifier raksasa, menangkap dan memancarkan… bukan frekuensi pemanggang roti atau kapal selam, melainkan jingle iklan Krakens Krunchies pada frekuensi yang sangat spesifik dan subtil, yang secara kolektif menghipnotis alam bawah sadar global ke dalam mode laut dalam. Rupanya, maskot Jelly Joy yang ceria itu memiliki efek samping psikoaktif yang tidak terduga ketika diproyeksikan langsung ke otak saat tidur. Membuka panel dengan pembuka botol ikan buntal secara kebetulan memutus sirkuit aneh itu.
+
+Agus Piranhasto tidak pernah secara resmi diakui sebagai pahlawan. Malah, ia menerima surat peringatan karena 'merusak properti kantor tanpa izin'. Namun, ia diam-diam menyimpan pembuka botol ikan buntalnya dengan bangga. Ia mungkin tidak mengerti bagaimana atau mengapa semua itu terjadi, tapi ia tahu ia telah melakukan sesuatu.
+
+Kehidupan kembali normal, atau setidaknya, versi baru dari normal. BKMS dibubarkan, stafnya dikembalikan ke departemen asal mereka (kecuali Agus, yang dipindahkan ke bagian pengarsipan gudang sebagai 'promosi horizontal'). Profesor Glukonat menulis buku laris tentang bahaya tersembunyi peralatan dapur dan frekuensi kosmik. Maimunah Sangkar membuka kursus online 'Berkomunikasi dengan Fauna Bawah Sadar Anda'. Perusahaan sereal Krakens Krunchies diam-diam menarik maskot Jelly Joy dan menggantinya dengan seekor tupai yang tampak aman dan tidak psikoaktif.
+
+Dunia telah selamat dari invasi abyssal di alam bawah sadar. Sekarang mereka hanya perlu khawatir tentang mimpi antrian panjang di kantor pos Pluto. Dibandingkan anglerfish penjual asuransi, itu terasa seperti peningkatan. Setidaknya, tidak terlalu lembab. Dan pembuka botol ikan buntal Agus? Ia menyimpannya baik-baik. Siapa tahu kapan krisis mimpi kolektif berikutnya akan datang, mungkin melibatkan flamingo penari atau birokrasi penguin Antartika. Selalu baik untuk siap sedia.
+
+---
+
+**Illustration:** "An absurdist scene inside a dingy, slightly fish-smelling office (BKMS). Agus Piranhasto, a bewildered-looking office worker with messy hair and a fish-themed bowtie, stands amidst towering stacks of complaint forms shaped like various deep-sea creatures (anglerfish, squid, blobfish). He holds a comical fish-shaped bottle opener (a pufferfish). Outside the grimy window, silhouettes of people can be seen walking down the street mimicking the slow, undulating movements of jellyfish. The overall atmosphere is bureaucratic chaos meets deep-sea weirdness, in a dry, humorous style."

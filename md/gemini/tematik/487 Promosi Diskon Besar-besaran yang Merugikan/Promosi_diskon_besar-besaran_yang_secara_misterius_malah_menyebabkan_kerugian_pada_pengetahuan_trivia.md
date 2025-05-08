@@ -1,0 +1,114 @@
+# Obral Murah Memori Receh
+
+## Keajaiban (atau Kutukan?) Lorong Diskon Pak Gluduk
+
+Di sudut kota yang selalu tampak sedikit miring jika dilihat dari arah angin bertiup, berdirilah Toko Serba Ada Tapi Tak Terduga Pak Gluduk. Nama tokonya sendiri sudah merupakan sebuah pernyataan niat yang membingungkan, sebuah janji akan ketidakpastian yang dibungkus dalam fasad bata kusam dan jendela yang lebih sering menampilkan pantulan awan daripada barang dagangan di dalamnya. Pak Gluduk sendiri, sang pemilik, adalah sosok yang eksistensinya tampaknya hanya untuk menentang hukum probabilitas dan selera mode yang berlaku umum. Hari ini ia mengenakan rompi rajut berwarna oranye menyala di atas kemeja flanel kotak-kotak ungu, sebuah kombinasi yang akan membuat bunglon paling toleran pun merasa pusing.
+
+Yang membuat Toko Pak Gluduk menjadi episentrum gosip minggu ini bukanlah pilihan busana pemiliknya yang berani, melainkan pengumuman promosi diskon besar-besaran yang tertempel miring di jendela depan. Ditulis tangan dengan spidol permanen hijau neon pada selembar karton bekas pembungkus lemari es, pengumuman itu berbunyi: "OBRAL GILA! SEMUA HARGA JATUH LEBIH CEPAT DARI HARGA DIRI POLITIKUS TERTANGKAP BASAH! DISKON HINGGA 98.7% UNTUK ITEM BERTANDA KHUSUS (YANG MANA SAJA SAYA SUKA)!"
+
+Tentu saja, warga sekitar, yang naluri berburunya terhadap barang murah telah terasah selama bertahun-tahun oleh inflasi dan iklan televisi yang menjengkelkan, segera berbondong-bondong. Lorong-lorong sempit toko Pak Gluduk yang biasanya hanya dihuni oleh debu dan keheningan canggung kini penuh sesak oleh sikut-sikut tajam dan tatapan mata penuh tekad. Item bertanda khusus itu ternyata memang ada di mana-mana, dipilih berdasarkan kriteria yang tampaknya hanya dipahami oleh Pak Gluduk dan mungkin seekor albatros yang kebetulan terbang melintas pada saat penentuan harga.
+
+Di antara kerumunan itu, terselip Agnes Puspita, seorang pustakawan paruh waktu di perpustakaan kelurahan yang memiliki kecintaan mendalam pada fakta-fakta tidak penting dan kemampuan mengingat tanggal kadaluwarsa selai kacang dari tiga tahun lalu. Ia datang bukan karena tergoda diskon—meskipun potongan harga 93% untuk satu set pembuka kaleng antikarat berbentuk flamingo memang menarik perhatiannya sejenak—tetapi lebih karena rasa ingin tahu antropologis. Ia mengamati hiruk-pikuk itu dengan campuran antara geli dan ngeri.
+
+Salah satu primadona diskon hari itu adalah produk baru yang misterius: "Semir Sepatu Aroma Kemarin Sore". Dijual dalam kaleng penyok berwarna khaki kusam, labelnya menampilkan gambar sepatu bot usang yang sedang termenung menatap matahari terbenam. Deskripsinya hanya berbunyi: "Untuk kilau yang mengingatkanmu pada sesuatu, mungkin." Harganya? Setelah diskon 88%, hanya seharga ongkos parkir motor di pusat kota selama lima menit. Tak heran, lusinan kaleng berpindah tangan lebih cepat daripada rumor terbaru di grup WhatsApp ibu-ibu kompleks. Bambang Ketaton, seorang pria tambun dengan kumis melintang yang selalu tampak selangkah di belakang percakapan, memborong setengah lusin. "Lumayan," gumamnya pada Agnes sambil menyikut rusuknya pelan, "buat ngelap gagang pintu. Siapa tahu jadi inget kemarin sore ngapain." Agnes hanya tersenyum tipis, mencatat dalam benaknya keanehan produk tersebut untuk dimasukkan dalam kategori "Fenomena Lokal Tak Terjelaskan" di jurnal pribadinya.
+
+## Gejala Awal yang Diabaikan
+
+Beberapa hari berlalu. Kehebohan diskon Pak Gluduk mulai mereda, digantikan oleh rutinitas sehari-hari yang membosankan namun menenangkan. Namun, sesuatu yang aneh mulai merayap di pinggiran kesadaran kolektif warga. Gejala-gejala kecil, hampir tak kentara, muncul seperti jamur setelah hujan gerimis di musim kemarau.
+
+Bambang Ketaton, saat sedang mencoba menjelaskan aturan permainan congklak kepada keponakannya, tiba-tiba berhenti di tengah kalimat. Ia mengerutkan kening, kumisnya bergetar. "Anu... jumlah lubangnya ada berapa, ya? Tujuh? Atau delapan? Rasanya kemarin aku tahu persis..." Ia menggaruk kepalanya yang mulai menipis, menyalahkan kurang tidur dan terlalu banyak makan gorengan semalam.
+
+Di tempat lain, Bu Parmi, penjual gado-gado legendaris yang hafal nama dan preferensi sambal ratusan pelanggannya, mendadak bertanya kepada pelanggan setianya, "Maaf, Pak... Bapak yang biasa minta kerupuk udang dua atau kerupuk emping tiga, ya?" Pelanggan itu, Pak Sutisna, yang sudah dua puluh tahun makan di warungnya, hanya bisa melongo sebelum menjawab dengan nada sedikit tersinggung. Bu Parmi bergumam meminta maaf, merasa otaknya sedang 'agak korslet'.
+
+Bahkan Agnes Puspita, sang ensiklopedia berjalan, merasakan ada yang janggal. Saat sedang merapikan bagian referensi di perpustakaan, ia mencoba mengingat nama ilmuwan yang pertama kali mengisolasi unsur Bismuth. Biasanya, informasi seperti itu akan muncul di benaknya secepat kilat. Tapi kali ini, yang ada hanya kekosongan mental yang aneh, seperti laci yang baru saja dikosongkan isinya. "Claude... Claude siapa ya? Geoffroy? Bukan... Aneh," gumamnya. Ia menganggapnya sebagai efek kelelahan setelah mencoba memahami manual instruksi mesin fotokopi baru perpustakaan yang tampaknya ditulis dalam bahasa alien yang hanya menyerupai Bahasa Indonesia.
+
+Semua insiden kecil ini dianggap sebagai kejadian sporadis. Stres pekerjaan, polusi udara, sinyal ponsel yang buruk, kualitas siaran televisi yang menurun – semua dijadikan kambing hitam. Tidak ada yang menghubungkan titik-titik itu. Tidak ada yang berpikir bahwa Semir Sepatu Aroma Kemarin Sore atau pembuka kaleng flamingo diskonan ada hubungannya dengan ketidakmampuan mereka mengingat nama vokalis band pop era 90-an atau ibu kota negara bagian Wyoming. Kehilangan memori trivia dianggap sebagai gangguan kecil dalam kehidupan, bukan sebagai gejala dari sesuatu yang jauh lebih absurd.
+
+## Malam Kuis Kelurahan yang Menggelikan
+
+Puncak dari epidemi kelupaan trivia ini terjadi pada acara tahunan yang paling ditunggu-tunggu (oleh segelintir orang): Malam Kuis Cerdas Cermat Antar-RT Kelurahan Suka Mundur. Acara ini biasanya menjadi ajang adu gengsi intelektual tingkat RT, di mana pengetahuan tentang nama-nama dinosaurus obskur atau sejarah penemuan peniti dianggap sebagai aset sosial yang berharga. Agnes Puspita adalah juara bertahan tiga tahun berturut-turut, mewakili RT 03.
+
+Namun, malam itu berbeda. Aula kelurahan yang didekorasi seadanya dengan balon kempes dan spanduk "JUNJUNG TINGGI SPORTIVITAS (DAN JAWABAN BENAR)" terasa lebih tegang dari biasanya. MC acara, Pak Lurah sendiri, yang biasanya ceria dan penuh canda basi, tampak sedikit bingung.
+
+Babak pertama, kategori Sejarah Lokal. Pertanyaan: "Siapakah nama kuda milik Pangeran Diponegoro yang terkenal?" Keheningan melanda aula. Tim RT 01 saling pandang. Tim RT 05 menatap langit-langit. Bahkan Agnes, di tim RT 03, hanya bisa mengerutkan dahi. "Gajah... bukan. Kuda... ya jelas kuda. Namanya... aduh, di ujung lidah!" serunya frustrasi. Akhirnya, setelah waktu habis, Pak Lurah dengan ragu memberikan jawabannya, "Kyai Gentayu." Setengah dari hadirin mengangguk ragu, setengah lagi tampak sama bingungnya.
+
+Babak kedua, Pengetahuan Umum. Pertanyaan: "Apa kepanjangan dari NASA?" Lagi-lagi, keheningan yang menyiksa. Bambang Ketaton, yang secara mengejutkan terpilih mewakili RT 07 (karena tidak ada lagi yang mau), dengan percaya diri menekan bel. "Saya tahu, Pak Lurah!" serunya. "Nasi... Ayam... Sambal... Ayam!" Pak Lurah memijat pelipisnya. Penonton terkikik gugup.
+
+Situasi semakin memburuk. Pertanyaan tentang warna bendera Monako, jumlah pemain dalam tim polo air, bahkan nama karakter utama dalam serial telenovela yang sedang populer, semuanya disambut dengan tatapan kosong atau jawaban yang sangat melenceng. Tim RT 02 menjawab bahwa ibu kota Australia adalah Sydney (lalu meralatnya menjadi Austria). Tim RT 04 bersikeras bahwa penemu bola lampu adalah Benjamin Franklin.
+
+Kekacauan mencapai puncaknya ketika pertanyaan bonus diajukan: "Sebutkan tiga bahan utama pembuatan Semir Sepatu Aroma Kemarin Sore produksi Toko Pak Gluduk!" Tiba-tiba, hampir semua orang di ruangan itu—peserta dan penonton—berseru serempak, "Saya tahu! Itu... anu... apa ya?" Seolah-olah pengetahuan itu baru saja menguap dari kepala mereka secara kolektif.
+
+Agnes Puspita terhenyak. Pola itu terlalu jelas untuk diabaikan. Hampir semua orang yang hadir malam itu, yang kini tampak seperti sekumpulan ikan mas koki yang baru saja mengalami benturan kepala, adalah pelanggan setia diskon Pak Gluduk minggu lalu. Dan produk yang paling banyak dibeli? Semir Sepatu Aroma Kemarin Sore. Ada sesuatu yang sangat, sangat salah dengan semir sepatu itu. Atau dengan Pak Gluduk. Atau dengan keduanya. Malam kuis itu berakhir bukan dengan pemenang, tetapi dengan kebingungan massal dan keputusan Pak Lurah untuk mengganti acara tahun depan menjadi lomba makan kerupuk saja.
+
+## Investigasi Setengah Hati Agnes
+
+Didorong oleh rasa penasaran profesional sebagai pustakawan dan kejengkelan pribadi karena gagal mempertahankan gelar juara kuisnya, Agnes memutuskan untuk melakukan investigasi kecil-kecilan. "Ini sudah bukan lagi fenomena lokal tak terjelaskan," gumamnya pada tumpukan buku yang belum disortir, "ini sudah masuk kategori 'Keanehan Absurd yang Berpotensi Merusak Tatanan Sosial Tingkat Kelurahan'."
+
+Langkah pertama: mewawancarai para 'korban'. Ia mendatangi Bambang Ketaton yang sedang duduk termangu di teras rumahnya, mencoba memperbaiki jam dinding yang jarumnya berputar mundur.  
+"Pak Bambang," sapa Agnes lembut, "Bapak ingat kapan terakhir kali Bapak tahu persis berapa jumlah provinsi di Indonesia?"  
+Bambang menatap Agnes dengan pandangan kosong. "Provinsi? Oh... yang ada gubernurnya itu, ya? Banyak, Mbak. Pokoknya banyak. Lebih dari sepuluh, kurang dari seratus. Kira-kira segitu." Ia lalu kembali fokus pada jam dindingnya. "Aneh jam ini. Masa kemarin sore nunjuk ke angka tiga?"
+
+Agnes mencatat: "Subjek B.K. menunjukkan kehilangan memori spesifik terkait data numerik dan geografis. Menunjukkan ketertarikan anomali pada konsep waktu."
+
+Wawancara dengan korban lain menghasilkan pola serupa. Bu Parmi lupa resep bumbu kacang rahasianya ("Rasanya ada kemirinya... atau wijen? Atau mungkin debu kosmik?"). Pak RT lupa nomor telepon istrinya sendiri. Seorang remaja lupa password akun media sosialnya dan terpaksa harus berbicara langsung dengan teman-temannya, sebuah pengalaman yang ia deskripsikan sebagai "traumatis". Satu-satunya kesamaan mereka: semuanya membeli setidaknya satu produk diskon dari Toko Pak Gluduk, terutama Semir Sepatu Aroma Kemarin Sore.
+
+Langkah kedua: konfrontasi (atau lebih tepatnya, percakapan canggung) dengan Pak Gluduk. Agnes memberanikan diri masuk kembali ke toko serba aneh itu. Hari itu, Pak Gluduk mengenakan helm sepeda anak-anak berwarna merah muda dan dasi kupu-kupu yang terbuat dari pembungkus permen.  
+"Selamat siang, Pak Gluduk," sapa Agnes, mencoba terdengar netral.  
+"Siang? Oh, relatif, Mbak Agnes, relatif," jawab Pak Gluduk sambil memoles sebuah nanas dengan lap kacamata. "Waktu itu kan konstruk sosial. Bisa jadi di belahan dunia lain sudah malam, atau bahkan kemarin lusa."  
+"Saya mau tanya soal diskon minggu lalu, Pak," kata Agnes, mengabaikan filsafat waktu Pak Gluduk. "Terutama soal Semir Sepatu Aroma Kemarin Sore."  
+Pak Gluduk meletakkan nanasnya. Matanya yang kecil berbinar di balik kacamata tebal. "Ah, produk unggulan! Laris manis, kan? Saya tahu intuisi pasar saya tidak pernah salah."  
+"Pak," Agnes mencondongkan tubuhnya, "apakah Bapak tahu kalau... yah... orang-orang yang membeli semir itu tampaknya jadi... agak pelupa? Terutama soal hal-hal sepele, fakta-fakta trivia?"  
+Pak Gluduk tertawa, suara tawanya seperti kerikil yang diguncang dalam kaleng biskuit. "Pelupa? Trivia? Mbak Agnes, Mbak Agnes... itu bukan 'pelupa', itu 'efisiensi mental'! Otak manusia itu kan seperti gudang. Kalau terlalu penuh barang rongsokan—seperti siapa nama hamster pertama presiden ke-17 atau berapa jumlah kancing di rompi Napoleon—mana muat untuk ide-ide brilian atau resep masakan baru?"  
+Agnes tercengang. "Jadi... Bapak sengaja?"  
+"Sengaja? Tidak sengaja? Itu kan masalah perspektif," kata Pak Gluduk sambil mengedipkan mata. "Saya hanya 'mengoptimalkan ruang penyimpanan kognitif' pelanggan saya. Anggap saja sebagai layanan tambahan. Bonus dari diskon. Semir itu mengandung sedikit... ehm... 'Ekstrak Kelegaan Informasi Minor'. Tidak berbahaya, kok. Hanya membersihkan cache memori yang tidak perlu."  
+Agnes menatap kaleng Semir Sepatu Aroma Kemarin Sore yang tersisa di rak. Labelnya masih sama kusamnya. Tapi kini, di bagian bawah, dengan huruf super kecil yang hampir tak terbaca, ia melihat tulisan: "Peringatan: Dapat menyebabkan kelegaan informasi spontan. Jangan dioperasikan sambil mengingat fakta sejarah penting. Efek samping mungkin termasuk kebingungan ringan tentang ibu kota negara bagian atau keinginan mendadak untuk merajut."  
+"Tapi Pak," protes Agnes, "itu kan... pengetahuan! Informasi! Mungkin tidak penting bagi Bapak, tapi..."  
+"Tapi sangat membebani bagi prosesor mental mereka!" potong Pak Gluduk. "Sekarang mereka punya lebih banyak ruang untuk... yah, untuk hal lain. Mungkin untuk mengagumi betapa mengkilapnya sepatu mereka setelah disemir?" Ia mengambil kaleng semir itu. "Lagipula, diskonnya kan besar sekali. Harus ada 'biaya' kecil, kan? Semesta ini tentang keseimbangan, Mbak Agnes. Energi tidak bisa diciptakan atau dimusnahkan, hanya diubah bentuknya. Dalam hal ini, energi trivia diubah menjadi... ehm... efisiensi operasional toko saya." Ia menepuk-nepuk mesin kasir tuanya yang mengeluarkan bunyi mendesis aneh.
+
+Agnes meninggalkan toko dengan kepala pening. Penjelasan Pak Gluduk lebih absurd dari masalahnya itu sendiri. Investigasinya tidak menghasilkan solusi, hanya konfirmasi bahwa sumber masalahnya memang seaneh yang ia duga. Dan 'Ekstrak Kelegaan Informasi Minor'? Itu bahkan tidak terdengar seperti istilah ilmiah sungguhan.
+
+## Teori Konspirasi dan Jalan Buntu
+
+Berita tentang "wabah lupa trivia" menyebar seperti api di musim kemarau yang dibantu angin kencang dan tumpahan bensin. Tanpa penjelasan rasional dari Pak Gluduk (karena penjelasan 'Ekstrak Kelegaan Informasi Minor' terlalu aneh untuk diterima akal sehat), warga mulai merumuskan teori mereka sendiri. Dan seperti biasa, teori-teori itu berkisar dari yang agak masuk akal hingga yang benar-benar di luar nalar.
+
+"Ini pasti gara-gara menara BTS baru di ujung jalan!" seru seorang warga di warung kopi, sambil menunjuk ke arah antena ponsel yang berdiri gagah. "Radiasinya mengacaukan gelombang otak kita, menghapus memori-memori kecil!"  
+"Bukan!" sanggah yang lain. "Ini pasti konspirasi pemerintah! Mereka mau kita jadi bodoh supaya gampang dikendalikan! Mereka menyemprotkan zat kimia pelupa dari pesawat terbang di malam hari!"  
+Teori lain melibatkan air ledeng yang terkontaminasi, alien bawah tanah yang memanen pengetahuan manusia, kutukan dari arwah penunggu pohon beringin tua yang ditebang untuk pelebaran jalan, hingga pengaruh buruk dari siaran ulang sinetron tahun 80-an.
+
+Agnes mencoba menyanggah teori-teori ini dengan logika dan data hasil investigasi kecilnya. "Tapi semua yang terkena dampak adalah pembeli produk diskon Pak Gluduk, terutama semir sepatu itu!" jelasnya berulang kali. Namun, penjelasannya tenggelam dalam keriuhan spekulasi liar. Lebih mudah menyalahkan menara BTS atau konspirasi pemerintah daripada menerima kenyataan bahwa sebotol semir sepatu murah bisa mencuri pengetahuan tentang lagu tema film kartun masa kecil.
+
+Beberapa warga mencoba metode 'penyembuhan' trivia yang sama absurdnya. Ada yang mulai minum jus wortel tiga kali sehari sambil berdiri dengan satu kaki, meyakini vitamin A dan keseimbangan bisa memulihkan memori. Ada yang mencoba meditasi sambil mendengarkan rekaman suara lumba-lumba, berharap frekuensi ultrasonik bisa 'menata ulang' file data di otak mereka. Bambang Ketaton bahkan mencoba menempelkan magnet kulkas di pelipisnya, berharap medan magnet bisa menarik kembali ingatan yang hilang. Tentu saja, semua upaya ini gagal total, hanya menambah daftar keanehan yang terjadi di kelurahan itu.
+
+Agnes merasa frustrasi. Ia memiliki petunjuk kuat—produk Pak Gluduk—tetapi tidak ada bukti konkret selain pengakuan ambigu dari sang pemilik toko eksentrik dan label peringatan mini yang bisa saja dianggap sebagai lelucon. Investigasinya menemui jalan buntu, terhalang oleh ketidakpercayaan publik dan absurditas situasi itu sendiri. Ia mulai bertanya-tanya apakah ia sendiri mulai terpengaruh 'Ekstrak Kelegaan Informasi Minor' itu, karena semakin ia memikirkannya, semakin tidak masuk akal semuanya.
+
+## Pencerahan di Tengah Kekacauan (atau Kebingungan Lebih Lanjut)
+
+Hari-hari berlalu menjadi minggu. Kehidupan di Kelurahan Suka Mundur beradaptasi dengan 'normal' yang baru. Percakapan menjadi lebih sederhana, karena tidak ada yang bisa mengingat detail spesifik untuk diperdebatkan. Kuis-kuis di televisi dihindari. Teka-teki silang hanya diisi bagian mendatarnya saja. Agnes sendiri mulai merasa ada ruang kosong di kepalanya, tempat di mana dulu tersimpan informasi seperti populasi Liechtenstein atau titik didih nitrogen cair.
+
+Suatu sore, saat sedang membereskan gudang perpustakaan yang pengap, Agnes tanpa sengaja menyenggol sebuah kotak tua berdebu. Isinya tumpah: beberapa kaset video Betamax, koleksi perangko seri bunga langka, dan sebuah buku catatan kecil bersampul kulit imitasi hijau lumut. Karena penasaran, Agnes membukanya.
+
+Buku itu ternyata adalah jurnal lama milik pustakawan sebelumnya, Pak Sastro, yang pensiun sepuluh tahun lalu. Di salah satu halaman bertanggal lima belas tahun silam, Agnes menemukan entri yang membuatnya terbelalak.
+
+"Hari ini Gluduk mampir lagi," tulis Pak Sastro dengan tulisan tangan miring. "Masih dengan ide-ide gilanya. Kali ini dia pamer 'ramuan' barunya, katanya bisa 'meringankan beban pikiran'. Dia bilang bahannya dari lumut langka yang tumbuh di sisi utara batu meteorit dan getah pohon Beringin Tua Keramat yang baru ditebang itu, ditambah sedikit... apa tadi dia bilang? 'Ekstrak Kelegaan Informasi Minor'? Dia mengoleskannya ke gagang pintu perpustakaan sebagai sampel. Anehnya, setelah itu aku jadi lupa di mana aku meletakkan kunci gudang selama tiga hari. Untung kunci serep masih ada. Anak ini memang aneh. Semoga ramuannya tidak disalahgunakan."
+
+Agnes membaca ulang paragraf itu. Jadi, Pak Gluduk sudah bereksperimen dengan 'Ekstrak Kelegaan Informasi Minor' ini sejak lama! Dan bahan-bahannya? Lumut meteorit? Getah pohon keramat? Ini lebih gila dari yang ia bayangkan. Semir Sepatu Aroma Kemarin Sore itu bukanlah produk biasa yang tidak sengaja punya efek samping aneh. Itu adalah hasil dari eksperimen alkimia absurd Pak Gluduk selama bertahun-tahun!
+
+Tiba-tiba, semua kepingan puzzle terasa pas. Alasan kenapa efeknya hanya pada trivia sepele mungkin karena konsentrasi ekstraknya yang 'minor' atau cara kerjanya yang memang spesifik menyasar informasi yang dianggap 'tidak esensial' oleh otak (atau oleh Pak Gluduk). Diskon besar-besaran itu mungkin cara Pak Gluduk untuk 'uji pasar' skala besar, atau mungkin cara untuk mendapatkan 'energi trivia' yang cukup untuk menyalakan mesin kasirnya yang rewel, seperti yang pernah ia singgung.
+
+Agnes merasa campuran antara ngeri dan geli. Ia telah menemukan 'pencerahan', semacam penjelasan logis (dalam kerangka logika absurd Pak Gluduk) di tengah kekacauan. Tapi apa yang bisa ia lakukan dengan informasi ini? Melaporkan Pak Gluduk ke polisi? Dengan tuduhan apa? Menyebabkan epidemi kelupaan trivia massal melalui semir sepatu? Ia bisa membayangkan wajah bingung polisi dan kemungkinan dirinya sendiri yang akan diperiksa kejiwaannya.
+
+## Resolusi yang Tidak Memuaskan (atau Malah Lebih Absurd)
+
+Agnes memutuskan untuk tidak melakukan apa-apa. Kebenaran yang ia temukan terlalu aneh untuk dibagikan, terlalu absurd untuk dipercaya. Mungkin, pikirnya, ini adalah semacam 'seleksi alam informasi'. Mereka yang terlalu bergantung pada trivia kini harus mencari bentuk pengetahuan atau hiburan lain. Mungkin ini adalah cara semesta (atau setidaknya Pak Gluduk) untuk mendorong orang agar lebih fokus pada masa kini daripada mengingat detail-detail masa lalu atau fakta-fakta tidak berguna.
+
+Toko Pak Gluduk tetap buka. Semir Sepatu Aroma Kemarin Sore memang tidak lagi didiskon besar-besaran (harganya kini 'hanya' diskon 31.4%), tapi masih laku. Beberapa orang bahkan sengaja membelinya, menganggap efek samping 'kelegaan informasi' sebagai fitur yang menarik. "Lumayan," kata seorang pelanggan baru pada Agnes saat mereka kebetulan bertemu di depan toko, "sejak pakai semir ini, saya jadi nggak terlalu stres mikirin cicilan. Lupa terus soalnya tanggal jatuh temponya."
+
+Pak Gluduk sendiri tampak puas. Mesin kasirnya kini beroperasi dengan lancar, mengeluarkan bunyi dengungan lembut yang nyaris terdengar seperti senandung puas. Ia bahkan meluncurkan produk baru: "Sabun Cuci Piring Nada Sumbang", yang diklaim bisa membuat penggunanya lupa lirik lagu-lagu yang terjebak di kepala mereka.
+
+Agnes kembali ke rutinitasnya di perpustakaan. Ia masih mencintai fakta, tapi kini dengan perspektif yang sedikit berbeda. Kadang-kadang, saat ia tidak bisa mengingat sesuatu yang dulu ia tahu pasti—seperti nama tengah presiden Amerika ke-27 atau jumlah kalori dalam sebiji kacang almond—ia hanya tersenyum tipis. Mungkin Pak Gluduk ada benarnya. Mungkin memang ada gunanya memiliki sedikit ruang kosong di kepala.
+
+Namun, suatu pagi, saat sedang menyeduh teh, Agnes tiba-tiba mengerutkan kening. Ia menatap cangkir tehnya, lalu ke kalender di dinding. "Tunggu sebentar," gumamnya. "Aku kemarin menyelidiki kasus apa ya? Rasanya penting... melibatkan semir sepatu... dan kelupaan... atau itu mimpi?" Ia menggelengkan kepala, mencoba mengingat-ingat. Tapi yang muncul di benaknya hanyalah aroma samar kemarin sore dan keinginan mendadak untuk belajar merajut. Ekstrak Kelegaan Informasi Minor itu ternyata bekerja dua arah. Atau mungkin, ingatan tentang absurditas itu sendiri terlalu berat untuk disimpan.
+
+---
+
+**Illustration:** "An eccentric, oddly dressed shopkeeper (Pak Gluduk, wearing a pink children's bicycle helmet and a candy-wrapper bowtie) stands proudly behind the counter of his bizarrely cluttered shop. In front of him, a customer (Agnes Puspita, a librarian type) stares in bewildered horror at a can of shoe polish labeled 'Semir Sepatu Aroma Kemarin Sore' which has a tiny, almost unreadable warning label. Another customer (Bambang Ketaton, plump with a mustache) stands nearby looking utterly confused, trying to put a shoe on his hand. The shop is filled with other strange discount items like flamingo-shaped can openers and pineapples being polished. The overall mood is comedic absurdity and confusion. Style: Whimsical, slightly chaotic cartoon."

@@ -1,0 +1,121 @@
+# Komite Koreksi Kroma Kompendium
+
+Kompilasi Pengetahuan Agak Lengkap (KPAL), sebuah institusi penerbitan yang namanya sendiri sudah mengandung permintaan maaf tersirat, sedang berada di tengah-tengah salah satu revisi paling monumental dalam sejarahnya yang agak berdebu. Bukan penemuan partikel subatomik baru, bukan pula pemetaan ulang konstelasi yang ternyata selama ini berbentuk seperti teko penyiram tanaman, melainkan sesuatu yang jauh lebih mendasar, lebih visceral, lebih… berwarna. Mereka memutuskan untuk menambahkan entri komprehensif tentang Kombinasi Warna.
+
+Keputusan ini, seperti kebanyakan keputusan besar di KPAL, tidak lahir dari permintaan pasar atau kebutuhan mendesak masyarakat akan panduan definitif tentang apakah kaus kaki hijau lumut serasi dengan celana korduroi berwarna matahari terbenam. Tidak, keputusan ini muncul dari serangkaian memo internal yang panjangnya mengalahkan novel rata-rata, perdebatan sengit di kantin mengenai superioritas warna biru telur asin dibandingkan biru langit biasa, dan puncaknya, sebuah insiden di mana Pustakawan Agung Isidorus Glimfeather secara tidak sengaja memakai dasi kupu-kupu berwarna magenta menyala ke rapat dewan pemegang saham yang sangat konservatif. Isidorus, seorang pria yang hidupnya diatur oleh margin halaman dan penggunaan titik koma yang tepat, menganggap insiden itu sebagai panggilan alam semesta untuk menertibkan kekacauan kromatik dunia.
+
+Maka dibentuklah Komite Ad Hoc Revisi Entri Warna (KAHREK), sebuah nama yang terdengar seperti penyakit pernapasan langka. Tugas mereka: menghasilkan entri ensiklopedis yang tidak hanya mendefinisikan warna seperti "merah", "biru", dan "kuning", tetapi juga memberikan panduan otoritatif tentang kombinasi mana yang "dapat diterima secara universal", "menarik secara estetika", "agak meragukan", dan, yang paling penting, "berpotensi menyebabkan keresahan sipil skala kecil".
+
+Narator kisah ini? Yah, mari kita sebut saja saya pengamat yang agak bias, mungkin seorang editor junior bernama Pipit Canary yang kebetulan memiliki ketertarikan berlebihan pada drama kantor dan teori konspirasi yang melibatkan alat tulis. Atau mungkin saya hanyalah suara di kepala Anda yang bosan. Siapa yang bisa tahu pasti di tengah kekacauan warna ini? Yang jelas, apa yang terjadi selanjutnya adalah campuran birokrasi yang membingungkan, ego akademis yang rapuh, dan jumlah perdebatan tentang nuansa beige yang seharusnya ilegal.
+
+## Debat di Ruang Rapat Berwarna Beige Membosankan
+
+Ruang rapat KAHREK adalah sebuah studi kasus dalam ketiadaan warna yang disengaja. Dindingnya dicat dengan warna yang secara resmi disebut "Beige Netralitas Institusional", karpetnya berwarna "Abu-abu Kepasrahan Korporat", dan satu-satunya sentuhan warna berasal dari tumpukan contoh kain dan kertas berwarna-warni yang berserakan di atas meja, tampak seperti sisa-sisa pesta ulang tahun badut yang gagal total.
+
+Di sinilah anggota komite berkumpul, sebuah konstelasi keanehan kromatik. Ada Agripina Lavender, seorang wanita paruh baya yang hanya mengenakan gradasi warna ungu, mulai dari lilac pucat hingga terong pekat. Dia bersikeras bahwa setiap contoh kombinasi warna harus menyertakan setidaknya satu unsur ungu, karena "ungu adalah jembatan spiritual antara gairah merah dan ketenangan biru," sebuah klaim yang tidak didukung oleh penelitian apa pun di luar jurnal pribadinya yang dijilid beludru ungu.
+
+Di seberangnya duduk Profesor Quentin Ochre, seorang akademisi berwajah masam yang mengkhususkan diri pada "pigmen tanah dan lumpur". Dia adalah pendukung vokal pentingnya warna "kuning telur busuk" sebagai "penetral visual universal", sebuah konsep yang membuat anggota komite lainnya sering bertukar pandang penuh kebingungan. "Tanpa sentuhan halus kuning telur busuk," ceramahnya suatu pagi, "kombinasi merah menyala dan biru elektrik hanya akan menjadi hiruk-pikuk visual yang barbar! Kuning telur busuk memberikan fondasi kesuraman yang diperlukan untuk apresiasi sejati!"
+
+Lalu ada Dr. Cyanosis Teal, seorang ahli optik yang, ironisnya, menderita bentuk buta warna langka yang membuatnya hanya bisa melihat spektrum biru dan hijau. Baginya, semua perdebatan tentang merah, kuning, atau oranye adalah omong kosong teoretis. "Contoh ini terlalu... hangat," keluhnya berulang kali, menunjuk pada contoh kain berwarna merah bata ceria. "Kurang kedalaman akuatik. Bisakah kita menambahkan lebih banyak... kehijauan basah?"
+
+Dan memimpin mereka semua, atau setidaknya mencoba, adalah Isidorus Glimfeather. Dia duduk di ujung meja, tidak terlalu peduli pada argumen filosofis tentang apakah "hijau alpukat matang" lebih menenangkan daripada "hijau mint segar", tetapi sangat terobsesi dengan konsistensi format. "Profesor Ochre, saya menghargai semangat Anda," katanya dengan nada datar, "tetapi dalam draf terakhir, Anda menggunakan tanda hubung untuk 'kuning-telur-busuk', sedangkan di paragraf sebelumnya Anda menuliskannya sebagai dua kata terpisah. Mana yang akan kita jadikan standar ensiklopedis?"
+
+Perdebatan mereka berkisar dari hal-hal mendasar hingga yang benar-benar absurd. Berapa banyak nuansa abu-abu yang perlu didaftar sebelum dianggap berlebihan? Apakah "merah muda salmon" dianggap sebagai warna makanan atau warna suasana hati? Dan yang paling sengit: apakah kombinasi oranye terang dan ungu tua merupakan "pernyataan mode yang berani" atau "serangan visual terhadap kewarasan"?
+
+Pipit Canary, yang bertugas mencatat notulen (dan diam-diam mengumpulkan bahan untuk novel kantornya), merasa kepalanya berputar. Dia mulai curiga bahwa seluruh proyek ini bukanlah tentang standarisasi warna, melainkan semacam eksperimen psikologis yang dirancang untuk menguji batas kewarasan manusia. Atau mungkin hanya cara Isidorus untuk membenarkan pembelian stapler baru berwarna "Biru Birokrasi Mematikan" yang sangat dia inginkan. Sulit untuk dikatakan, terutama ketika narator Anda mungkin memiliki bias tersembunyi terhadap stapler.
+
+Di tengah perdebatan sengit tentang apakah "cokelat kesepian" adalah nama warna yang valid, sebuah detail kecil luput dari perhatian kebanyakan orang. Isidorus memiliki kebiasaan gugup memutar-mutar penjepit kertas di antara jari-jarinya. Hari itu, dia menggunakan penjepit kertas berwarna hijau limau yang sangat mencolok, hadiah dari keponakannya. Penjepit kertas itu sesekali jatuh ke lantai tanpa disadarinya. Detail sepele? Mungkin. Tapi di KPAL, hal-hal sepele seringkali memiliki cara aneh untuk menjadi penting.
+
+## Memoar Monokrom dan Ancaman Terselubung
+
+Tepat ketika komite mulai mencapai semacam konsensus yang rapuh tentang perbedaan antara "krem" dan "putih tulang" (setelah tiga hari penuh perdebatan dan satu sesi meditasi warna yang dipimpin oleh Agripina), ancaman muncul dari arah yang tidak terduga. Sebuah kelompok yang menamakan diri mereka Gerombolan Pelestari Monokrom (GPM) mulai mengirimkan surat-surat protes ke kantor KPAL.
+
+GPM, sejauh yang bisa diketahui siapa pun (informasi tentang mereka sangat langka, seolah-olah keberadaan mereka sendiri dicetak dalam skala abu-abu), adalah sekte radikal yang percaya bahwa proliferasi warna adalah akar dari segala kejahatan modern. Warna, menurut manifesto mereka yang ditulis dengan buruk (dan untungnya, hitam putih), mengalihkan perhatian manusia dari "kebenaran esensial kehidupan yang hanya dapat dilihat dalam kontras tajam antara terang dan gelap." Mereka melihat proyek entri warna KPAL sebagai puncak dari "imperialisme kromatik" dan bersumpah untuk menghentikannya.
+
+Surat-surat ancaman mereka, bagaimanapun, agak tidak efektif. Mereka ditulis dengan tinta tak terlihat, sebuah pilihan yang tampaknya ironis bagi kelompok yang mengagungkan visibilitas hitam putih. Surat pertama ditemukan secara tidak sengaja oleh petugas kebersihan yang sedang mengepel lantai toilet di lantai tiga dan kebetulan menyandarkan embernya di bawah satu-satunya lampu neon di gedung itu yang memiliki frekuensi cahaya yang tepat untuk mengungkapkan pesan tersebut. Pesannya berbunyi: "Warna adalah Kebohongan! Kembalilah ke Hitam Putih Sebelum Terlambat!"
+
+Isidorus, ketika diberitahu tentang ancaman itu, hanya mendengus. "Sensasionalisme visual," gumamnya, lebih sibuk memeriksa apakah margin pada surat ancaman itu sesuai dengan standar korespondensi internal KPAL. "Lagipula, tinta tak terlihat? Sangat tidak praktis. Bagaimana mereka mengharapkan kita menanggapi ancaman yang bahkan tidak bisa kita baca dengan benar?" Dia menempatkan surat itu di tumpukan "Untuk Ditangani Nanti", yang di KPAL berarti "Akan Hilang di Bawah Tumpukan Kertas Lain Sampai Seseorang Pensiun".
+
+Sementara itu, di ruang rapat KAHREK, Profesor Ochre semakin vokal tentang bahaya warna-warna cerah. "Lihat saja kombinasi ini!" serunya, menunjuk pada contoh kain berwarna biru langit dan kuning kenari. "Ini membutakan! Ini dangkal! Ini tidak memiliki bobot eksistens... maksud saya, bobot visual yang dimiliki oleh, katakanlah, kombinasi cokelat lumpur dan abu-abu kerikil!" Agripina Lavender memutar matanya begitu keras hingga terdengar bunyi klik pelan.
+
+Di tengah semua ini, Pipit Canary memperhatikan sesuatu yang aneh. Setiap kali Profesor Ochre berdebat dengan penuh semangat, dia akan meninggalkan remah-remah kecil di meja. Bukan remah-remah biasa, tapi remah-remah dari biskuit jahe impor mahal yang hanya dijual di satu toko khusus di seberang kota. Pipit mencatatnya dalam buku catatannya, di samping pengamatan tentang bau samar kapur barus yang kadang-kadang tercium di dekat mesin fotokopi setelah Profesor Ochre menggunakannya. Detail-detail kecil ini mulai membentuk pola yang aneh di benak Pipit, sebuah pola yang belum jelas bentuknya, seperti gambar abstrak yang warnanya belum ditentukan.
+
+## Insiden Internasional Skala Kecil
+
+Kekacauan di KPAL segera meluas melampaui dinding kantor yang berwarna beige. Entah bagaimana caranya—mungkin melalui peretasan tingkat rendah yang melibatkan kata sandi "password123", atau mungkin hanya karena seseorang salah mengirim email—draf awal entri kombinasi warna bocor ke publik. Dan bukan sembarang publik. Draf itu sampai ke tangan Yang Mulia Duta Besar Adalberto Papaya III dari Republik Pisang Ambon, sebuah negara pulau kecil yang ekonomi utamanya bergantung pada ekspor jepit rambut berbentuk nanas dan pariwisata yang berpusat pada satu-satunya gunung berapi aktif mereka yang kadang-kadang meletus mengeluarkan lahar beraroma pisang (klaim terakhir ini masih diperdebatkan oleh ahli vulkanologi internasional).
+
+Masalahnya, draf yang bocor itu adalah versi yang sangat awal, penuh dengan catatan pinggir yang sarkastik dari anggota komite dan beberapa kesimpulan yang sangat subjektif yang belum diverifikasi. Salah satu bagian, yang ditulis oleh Dr. Teal dalam momen frustrasi karena tidak bisa melihat warna kuning, menyatakan bahwa kombinasi warna bendera Republik Pisang Ambon—kuning cerah dan hijau limau—"secara universal dianggap norak, tidak harmonis, dan berpotensi menyebabkan migrain ringan pada individu yang sensitif secara visual."
+
+Reaksi dari Republik Pisang Ambon sangat cepat dan marah. Duta Besar Papaya III, seorang pria yang kebanggaan nasionalnya sama terangnya dengan warna kuning bendera negaranya, mengadakan konferensi pers darurat. Dengan berlinang air mata (yang oleh beberapa wartawan sinis dianggap sebagai taktik diplomatis), dia mengumumkan penarikan dirinya dari negara tuan rumah dan mengancam akan memberlakukan embargo total terhadap ekspor jepit rambut berbentuk nanas. "Ensiklopedia ini," katanya dengan suara bergetar, menunjuk salinan draf KPAL yang dicetak miring, "telah menghina jiwa bangsa kami! Bagaimana mereka berani menyebut kombinasi warna matahari tropis dan daun pisang kami 'norak'? Ini adalah serangan terhadap identitas kami, terhadap nanas kami!"
+
+Di KPAL, berita ini menimbulkan kepanikan ringan, jenis kepanikan yang biasanya terjadi ketika mesin kopi kehabisan biji atau ketika seseorang menyadari bahwa persediaan penjepit kertas berwarna favorit mereka menipis. Isidorus Glimfeather, meskipun awalnya menganggap insiden itu sebagai "hiperbola diplomatik", mulai khawatir ketika departemen pengadaan melaporkan bahwa harga jepit rambut nanas di pasar gelap melonjak tiga kali lipat.
+
+"Ini tidak bisa dibiarkan!" Isidorus mengumumkan dalam rapat darurat. "Krisis jepit rambut nanas ini harus segera diatasi! Saya akan membentuk sub-komite!" Dia segera menunjuk Agripina Lavender (karena dia memiliki pengalaman dalam "diplomasi warna"), Profesor Ochre (karena dia tampaknya tahu banyak tentang hal-hal yang dianggap "buruk"), dan Pipit Canary (karena dia kebetulan lewat membawa nampan kopi).
+
+Pipit merasa ini adalah kesempatan emas. Kebocoran draf, ancaman GPM, krisis jepit rambut nanas—semua ini pasti terhubung. Dia mencium adanya konspirasi, sebuah konspirasi yang lebih dalam dan lebih berwarna daripada yang terlihat di permukaan. Siapa yang diuntungkan dari kekacauan ini? Siapa yang membocorkan draf itu? Dan apa hubungannya semua ini dengan bau kapur barus yang aneh?
+
+## Detektif Dadakan dan Teori Konspirasi Krayon
+
+Dipersenjatai dengan notes kecil, kaca pembesar mainan yang dia temukan di laci meja lama, dan keyakinan tak tergoyahkan yang lahir dari terlalu banyak menonton serial detektif larut malam, Pipit Canary memulai penyelidikan tidak resminya. Dia memutuskan untuk memperlakukan kantor KPAL sebagai TKP, dan rekan-rekannya sebagai tersangka potensial.
+
+Petunjuk pertama datang dari petugas kebersihan malam, seorang pria bernama Pak Minto yang memiliki teori menarik tentang bagaimana debu sebenarnya adalah bentuk komunikasi alien. Pak Minto bersumpah bahwa pada malam draf itu bocor, dia melihat "sosok bayangan yang bergerak cepat" di dekat mesin fotokopi lantai lima (lantai di mana draf sensitif biasanya disimpan). "Sosok itu," bisik Pak Minto, matanya melebar, "membawa gulungan kertas! Dan warnanya... oh, warnanya magenta yang sangat mencurigakan!"
+
+Magenta. Warna yang jarang dibahas di komite karena Dr. Teal tidak bisa melihatnya dan Profesor Ochre menganggapnya "terlalu genit". Menarik.
+
+Pipit kemudian memeriksa area mesin fotokopi itu sendiri. Dia menemukan remah-remah biskuit jahe—jenis yang sama dengan yang sering dimakan Profesor Ochre—tersembunyi di bawah keset anti-statis. Dan di tempat sampah terdekat, terselip di antara kertas-kertas memo yang dibuang, dia menemukan secarik kain kecil berwarna... kuning telur busuk. Kebetulan? Pipit tidak percaya kebetulan, terutama jika menyangkut warna dan biskuit.
+
+Dia mulai menyusun teori di papan tulis kecil di ruang istirahat, menggunakan spidol berwarna (tentu saja). Garis-garis ditarik antara GPM, Profesor Ochre, kebocoran draf, Republik Pisang Ambon, dan bahkan Agripina Lavender (mungkin dia iri karena ungu tidak cukup diwakili dalam bendera Pisang Ambon?). Teorinya menjadi semakin rumit. Mungkinkah ini semua adalah plot oleh produsen cat saingan untuk mendiskreditkan KPAL? Atau konspirasi oleh industri tekstil untuk mempromosikan warna-warna yang tidak populer?
+
+Pada satu titik, terinspirasi oleh kesaksian Pak Minto tentang debu alien, Pipit bahkan mempertimbangkan kemungkinan campur tangan makhluk luar angkasa yang alergi terhadap kombinasi warna tertentu dan menggunakan GPM sebagai pion mereka. Dia menggambar piring terbang kecil di sudut papan tulisnya, menghubungkannya dengan garis putus-putus ke logo GPM.
+
+Isidorus, yang kebetulan lewat untuk mengisi ulang cangkir tehnya, melirik papan tulis Pipit dengan tatapan bingung. "Canary," katanya datar, "apakah itu diagram alir untuk prosedur pengarsipan baru? Mengapa ada gambar piring terbang di sana? Dan tolong gunakan spidol biru standar, spidol hijau itu terlalu... ceria."
+
+Pipit buru-buru menghapus piring terbang itu, tetapi keyakinannya semakin kuat. Ada sesuatu yang sangat aneh sedang terjadi di KPAL, sesuatu yang tersembunyi di balik fasad perdebatan tentang warna beige. Dia merasa semakin dekat dengan kebenaran, meskipun kebenaran itu mungkin melibatkan alien atau, lebih buruk lagi, preferensi warna Profesor Ochre. Dia juga mulai curiga bahwa narasinya sendiri mungkin sedikit... tidak dapat diandalkan, terbawa oleh kegembiraan penyelidikan. Tapi bukankah itu bagian yang menyenangkan?
+
+## Terobosan Tinta dan Pengakuan yang Membingungkan
+
+Momen pencerahan, seperti sering terjadi dalam kisah-kisah birokrasi yang absurd, datang bukan melalui analisis mendalam atau kerja detektif yang brilian, melainkan melalui kecelakaan kecil yang melibatkan alat tulis.
+
+Isidorus Glimfeather sedang duduk di mejanya, mencoba menyusun memo resmi pembentukan "Sub-Komite Tanggap Darurat Krisis Jepit Rambut Nanas dan Implikasi Kromatiknya" (SKTDKJRNIK). Dia meraih pulpen andalannya, sebuah instrumen presisi berwarna "Biru Birokrasi Mematikan", tetapi pulpen itu macet. Tinta birunya yang dapat diandalkan menolak untuk mengalir, seolah-olah ikut memprotes absurditas situasi.
+
+Dengan geraman frustrasi yang jarang terdengar, Isidorus melirik ke sekeliling mejanya yang rapi. Dia melihat pulpen berkilauan tergeletak di dekat tumpukan contoh warna ungu—jelas milik Agripina Lavender yang tertinggal setelah rapat terakhir. Tanpa berpikir panjang, Isidorus mengambil pulpen ungu itu. "Hanya untuk sementara," gumamnya pada diri sendiri.
+
+Saat dia mulai menulis judul memo yang panjang itu, tangannya sedikit gemetar karena iritasi. Setetes tinta ungu pekat jatuh dari ujung pulpen, tepat mengenai surat ancaman GPM bertinta tak terlihat yang masih tergeletak di tumpukan "Untuk Ditangani Nanti".
+
+Seketika, terjadi reaksi kimia yang aneh. Tinta ungu itu menyebar di atas kertas, tetapi alih-alih hanya membuat noda, ia bereaksi dengan residu tinta tak terlihat, menyebabkan pesan tersembunyi muncul dengan jelas, seolah-olah disorot dengan stabilo gaib. Di bawah noda ungu itu, terbaca tulisan tangan yang rapi namun sedikit miring:
+
+**"PROYEK MAGENTA ADALAH KUNCI. HENTIKAN KUNING TELUR BUSUK SEBELUM MENGONTAMINASI SEMUANYA! HIDUP MONOKROM!"**
+
+Isidorus menatap pesan itu, lalu ke pulpen ungu di tangannya, lalu kembali ke pesan itu. Otaknya yang terbiasa dengan logika aturan dan formulir berputar mencoba memproses informasi yang kontradiktif ini. Proyek Magenta? Kuning Telur Busuk? Hidup Monokrom tapi menggunakan tinta ungu?
+
+Pada saat itulah Profesor Quentin Ochre masuk ke kantor Isidorus, membawa setumpuk makalah tentang "Estetika Kesuraman dalam Lanskap Berlumpur". Dia melihat pesan yang terungkap di meja Isidorus, wajahnya langsung pucat pasi, berubah dari warna kulitnya yang biasa (semacam beige pucat) menjadi warna yang mendekati "Abu-abu Kepanikan Ringan".
+
+"Profesor?" tanya Isidorus, alisnya terangkat.
+
+Ochre tergagap. "Itu... itu bukan seperti kelihatannya! Magenta... itu hanya nama kode! Dan kuning telur busuk... itu... itu disalahpahami!"
+
+Di bawah tatapan tajam Isidorus (yang lebih menakutkan daripada tatapan marah karena begitu datar dan tanpa emosi), Profesor Ochre akhirnya runtuh. Dia mengaku. Dialah yang diam-diam menjadi anggota GPM, didorong oleh trauma masa kecil yang mendalam ketika ibunya memaksanya memakai sweter berwarna kuning telur busuk untuk foto keluarga tahunan ("Warnanya bentrok sekali dengan latar belakang tirai beludru merah marun!" isaknya).
+
+Dia bergabung dengan komite KAHREK dengan tujuan menyabotase entri warna dari dalam, mempromosikan kombinasi warna yang paling mengerikan (menurut standarnya yang suram) dengan harapan publik akan muak dengan warna dan kembali ke keindahan hitam putih. Dialah yang membocorkan draf ke Republik Pisang Ambon, berharap menciptakan insiden internasional yang akan menghentikan proyek tersebut. Bau kapur barus berasal dari bola kapur barus yang selalu disimpannya di saku untuk "menetralisir aura warna-warni yang menyesakkan". Dan biskuit jahe? "Itu satu-satunya makanan yang warnanya saya anggap bisa ditoleransi!"
+
+"Proyek Magenta," jelas Ochre sambil terisak, "adalah rencana GPM untuk mengganti semua tinta berwarna di dunia dengan tinta monokrom secara bertahap. Tapi saya tidak setuju dengan metode mereka! Saya hanya ingin dunia menghargai... keindahan subtil dari beige!"
+
+Pipit Canary, yang kebetulan lewat (lagi-lagi membawa kopi, seolah takdir mengaturnya demikian), mendengar seluruh pengakuan itu dengan mulut ternganga. Teorinya tentang alien memang salah, tetapi konspirasi itu nyata! Hanya saja lebih... membosankan dan didorong oleh trauma sweter daripada yang dia bayangkan.
+
+## Resolusi yang Agak Berwarna
+
+Penangkapan Profesor Ochre tidak melibatkan borgol atau sirene polisi. Isidorus Glimfeather hanya dengan sopan memintanya untuk mengembalikan kartu akses gedungnya dan menyarankan agar dia mengambil "cuti panjang untuk merenungkan preferensi pigmennya". Masalah terbesar bagi Isidorus sekarang adalah mencari pengganti ahli kuning telur busuk di menit-menit terakhir sebelum batas waktu penerbitan.
+
+Entri "Kombinasi Warna: Sebuah Studi Komprehensif tentang Harmoni dan Bencana Visual" akhirnya diterbitkan dalam edisi revisi Kompilasi Pengetahuan Agak Lengkap. Namun, entri tersebut didahului oleh disclaimer sepanjang lima halaman yang ditulis oleh tim hukum KPAL. Disclaimer ini, dalam bahasa hukum yang paling rumit dan membosankan, pada dasarnya menyatakan bahwa KPAL tidak bertanggung jawab atas segala bentuk sakit kepala, argumen rumah tangga, perselisihan diplomatik, krisis mode pribadi, atau ketidakcocokan warna kaus kaki yang mungkin timbul sebagai akibat langsung maupun tidak langsung dari membaca atau mencoba menerapkan panduan warna dalam entri tersebut.
+
+Republik Pisang Ambon berhasil dibujuk untuk tidak melanjutkan embargo jepit rambut nanas mereka. Diplomasi diselesaikan bukan melalui permintaan maaf resmi, melainkan melalui pengiriman diam-diam satu kontainer penuh penjepit kertas berwarna kuning cerah dan hijau limau (warna bendera mereka) ke kedutaan besar mereka, bersama dengan catatan yang berbunyi: "Semoga Bermanfaat untuk Mengatur Dokumen Nasional Anda yang Penuh Warna." Penjepit kertas itu, ironisnya, dipesan dari produsen alat tulis saingan yang berbasis di negara tetangga Republik Pisang Ambon.
+
+Kehidupan di KPAL perlahan kembali normal, atau setidaknya ke tingkat absurditas normalnya. Agripina Lavender terus memperjuangkan supremasi ungu. Dr. Teal masih mengeluh bahwa semuanya kurang biru-hijau. Dan Isidorus Glimfeather menemukan kedamaian dalam memeriksa ulang nomor halaman dan memastikan semua titik koma berada di tempat yang tepat di edisi baru.
+
+Pipit Canary, meskipun sedikit kecewa karena tidak ada alien yang terlibat, mulai mengetik novel kantornya, mengubah Profesor Ochre menjadi antagonis tragis yang dihantui oleh sweter masa kecil. Dia juga menyimpan pulpen ungu Agripina sebagai suvenir, bertanya-tanya apakah tinta itu memiliki kekuatan tersembunyi lainnya. Mungkin bisa mengungkapkan resep rahasia kopi kantin yang rasanya selalu aneh?
+
+Dan narator cerita ini? Yah, saya masih di sini, mengamati dari jauh (atau mungkin dari dekat, siapa tahu?). Seluruh keributan tentang kombinasi warna mungkin tampak tidak penting dalam skema besar alam semesta. Tapi setidaknya sekarang, berkat KPAL, dunia memiliki panduan (yang sangat didisklaim) tentang apakah hijau alpukat cocok dengan merah muda salmon. Dan rumor mengatakan bahwa revisi berikutnya akan membahas topik yang sama pentingnya: klasifikasi definitif bentuk-bentuk awan berdasarkan tingkat kemiripannya dengan hewan ternak. Pekerjaan KPAL tidak pernah selesai.
+
+---
+
+**Illustration:** "An absurdly bureaucratic scene inside a beige, slightly dilapidated office. Eccentric characters are arguing heatedly around a long table covered in ridiculously named color swatches like 'Enthusiastic Beige' and 'Depressed Moss Green'. One character, obsessed with purple, wears only shades of lavender. Another, a stern-looking man (Professor Ochre), points emphatically at a swatch labeled 'Rotten Egg Yolk Yellow', looking pale and panicked. In the center, a flustered, meticulous man in a slightly-too-small suit (Isidorus Glimfeather) looks bewildered, holding a dripping purple fountain pen over a secret message magically revealed on a seemingly blank paper lying amidst office clutter. Style: Whimsical, slightly chaotic, detailed cartoonish realism, reminiscent of bureaucratic satire."

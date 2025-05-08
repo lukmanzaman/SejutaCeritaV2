@@ -1,0 +1,65 @@
+# Tarian Debu dan Dengus di Panggung Demokrasi
+
+Republik Agrikultur Absurdia, sebuah negara yang lebih dikenal karena varietas sapinya yang eksentrik daripada kebijakan luar negerinya, baru-baru ini menggegerkan dunia (atau setidaknya, beberapa peternak sapi internasional yang kebetulan membaca koran lokal via internet lambat) dengan amandemen konstitusi terbarunya. Di tengah hiruk pikuk sidang paripurna yang diselingi perdebatan sengit mengenai rasa optimal untuk keripik kulit sapi, ditetapkanlah kualifikasi wajib baru bagi calon presiden: keahlian mendalam dan teruji di bidang pasar ternak, khususnya sapi. Dunia politik pun sontak berbau jerami dan, yah, kotoran sapi.
+
+## Babak Penyisihan Aroma Amis
+
+Pasar Sapi Sentosa Abadi Jaya Raya Megah Plus, yang biasanya hanya ramai di hari pasaran Wage dan Legi, kini menjadi pusat perhatian nasional. Tiga kandidat terkuat telah muncul dari seleksi alamiah yang melibatkan kemampuan membedakan suara lenguhan sapi stres karena kutu dari sapi stres karena harga pakan naik.
+
+Yang pertama adalah Profesor Doktor Insinyur Agromakmur Suburjaya M.Sc, Ph.D, S.Sos, S.Kom, S.Ag, M.B.A (dan beberapa gelar lagi yang sedang dalam proses pengurusan). Beliau mendekati pasar ternak layaknya laboratorium. Dengan jas lab putih (yang dengan cepat berubah warna menjadi coklat muda berbintik), kacamata tebal, dan setumpuk grafik fluktuasi harga daging per kilogram berdasarkan fase bulan, Profesor Agromakmur mencoba menerapkan teori ekonomi makro pada seekor sapi Limosin yang tampak bosan. "Berdasarkan algoritma regresif polinomial orde ketujuh," jelasnya pada sapi itu, yang hanya mengunyah rumput dengan tatapan kosong, "Potensi inflasi intestinalmu berkorelasi positif dengan indeks harga konsumen pakan konsentrat!" Sapi itu melenguh pelan, yang oleh asisten Profesor dicatat sebagai "respons verbal afirmatif bersyarat".
+
+Kandidat kedua, Ibu Ratna Permata Juwita Lestari Indah Gemilang, adalah seorang sosialita ternama yang lebih akrab dengan lantai marmer mal daripada lantai tanah becek pasar sapi. Baginya, "keahlian pasar ternak" berarti mampu memadupadankan warna tas tangan kulit ular imitasi dengan corak bulu sapi Friesian Holland. Ia berjalan di antara kandang-kandang dengan sepatu hak tingginya yang terus menerus terperosok, diikuti oleh asisten pribadi yang membawakan semprotan disinfektan aroma lavender dan sebotol air mineral impor dari pegunungan Alpen untuk seekor pedet yang tampak kehausan. "Oh, adorable sekali!" serunya saat melihat seekor sapi Brahman dengan punuk besar. "Apakah punuk ini limited edition? Bisakah saya pesan satu dengan warna champagne gold?" Para pedagang sapi hanya bisa menggaruk-garuk kepala, atau bagian tubuh lain yang gatal.
+
+Dan yang ketiga, sang kuda hitam, atau mungkin lebih tepatnya, sapi hitam legam, adalah Pak Karjo Sapiunggul. Seorang pedagang sapi kawakan dari desa pinggiran Kota Gembala, Pak Karjo tidak punya gelar akademis mentereng maupun tas tangan bermerek. Senjatanya adalah topi caping lusuh, sebatang ranting kecil untuk menggiring ternak (yang sesekali ia gunakan untuk menggaruk punggungnya), dan pemahaman intuitif tentang dunia persapian yang menurut desas-desus, berbatasan dengan telepati ringan khusus ruminansia. Ia tidak banyak bicara teori atau fesyen. Ia lebih banyak mengamati cara sapi mengunyah, arah kibasan ekornya, dan kilatan matanya. "Sapi ini," gumamnya sambil menepuk-nepuk lembut leher seekor sapi Ongole jantan besar bernama Si Kilat, "sedang memikirkan kualitas rumput di padang seberang dan sedikit khawatir soal prospek hubungan jangka panjangnya dengan sapi betina di kandang sebelah." Si Kilat melenguh setuju, atau mungkin hanya kekenyangan.
+
+## Ujian Teori di Tengah Riuh Rendah
+
+Seleksi tahap pertama adalah ujian teori. Bukan di ruangan ber-AC dengan proyektor, melainkan di tengah pasar yang bising. Panitia Seleksi Nasional Kualifikasi Persapian Presiden (PSNKPP), sebuah badan ad-hoc yang dibentuk kilat dan diketuai oleh seorang mantan juragan emping melinjo, membacakan soal melalui toa masjid pinjaman.
+
+"Soal pertama!" suara ketua panitia menggema, bersaing dengan lenguhan sapi dan teriakan pedagang. "Jelaskan, dengan referensi minimal tiga jenis rumput lokal, dampak psikologis perubahan musim hujan ke kemarau terhadap nafsu makan sapi peranakan Ongole betina usia 3-4 tahun!"
+
+Profesor Agromakmur langsung maju. "Menurut data Badan Meteorologi, Klimatologi, dan Geofisika Absurdia, transisi musim menyebabkan perubahan kelembaban udara rata-rata sebesar 17,3%. Hal ini, berdasarkan teori hidrasi seluler dan psikologi hewan ternak oleh Profesor Van Der Snoet (1978), akan memicu penurunan sekresi enzim Ptyalin sebesar 8,1%, yang secara langsung mengurangi..." Ceramahnya terus berlanjut selama lima belas menit, lengkap dengan grafik imajiner yang ia gambar di udara dengan jarinya. Para sapi di sekitarnya mulai tertidur.
+
+Ibu Ratna, setelah memastikan tidak ada lumpur mengenai gaunnya, menjawab dengan percaya diri. "Tentu saja nafsu makannya menurun, darling. Siapa yang mau makan rumput kering dan membosankan saat cuaca begitu panas dan membuat kulit dehidrasi? Saya sarankan spa lumpur khusus sapi dan smoothie rumput gajah organik dengan topping spirulina impor. Itu akan meningkatkan mood mereka!"
+
+Pak Karjo hanya tersenyum tipis. Ia berjalan mendekati seekor sapi Ongole betina yang sedang diam. Ia mengamati sejenak, lalu mencabut sehelai rumput odot dari pinggir kandang. "Ini," katanya singkat sambil menyodorkan rumput itu ke sapi tersebut. Sapi itu mengendus sebentar, lalu melahapnya dengan cepat. "Dia tidak terlalu peduli musim. Yang penting rumputnya segar dan tidak diinjak-injak orang yang pakai sepatu aneh." Ia melirik sepatu hak tinggi Ibu Ratna. Beberapa pedagang sapi terkekeh.
+
+## Seni Menawar Harga Diri (dan Sapi)
+
+Tahap kedua adalah simulasi tawar-menawar. Setiap kandidat diberi modal fiktif sebesar seratus juta Rupiah Absurdia dan ditugaskan membeli seekor sapi bibit unggul dari Makelar paling licin di pasar, Bang Japri Kumis Melintir. Bang Japri terkenal bisa menjual es ke orang Eskimo, atau dalam kasus ini, menjual sapi kurus dengan harga sapi bunting anak kembar.
+
+Profesor Agromakmur memulai dengan presentasi PowerPoint di laptopnya (yang dayanya hampir habis karena tidak ada colokan di dekat kandang). Ia menunjukkan analisis SWOT (Strengths, Weaknesses, Opportunities, Threats) dari sapi yang ditawarkan Bang Japri, lengkap dengan proyeksi ROI (Return on Investment) selama lima tahun. Bang Japri hanya menguap. "Profesor," katanya sambil mengorek kuping, "Itu sapi, bukan saham. Harganya seratus dua puluh juta, pas. Mau ambil syukur, nggak ya sudah." Profesor Agromakmur tergagap, mencoba membuka slide tentang strategi negosiasi win-win solution, tapi Bang Japri sudah pindah melayani pembeli lain.
+
+Ibu Ratna mencoba pendekatan berbeda. Ia mengeluarkan dompetnya yang berkilauan. "Bang Japri, sapi ini chic sekali. Bagaimana kalau kita deal di delapan puluh juta, plus saya beri voucher diskon 50% untuk perawatan facial di salon langganan saya?" Bang Japri menatapnya aneh. "Bu, ini pasar sapi. Kalau mau diskon, beli tiga ekor, saya kasih bonus tali tambang baru." Ibu Ratna tampak bingung, mencoba mengkalkulasi nilai voucher facial dalam satuan tali tambang.
+
+Pak Karjo mendekati Bang Japri dengan tenang. Ia tidak langsung menawar sapi yang ditunjuk panitia. Sebaliknya, ia mengomentari kualitas tembakau di lintingan rokok Bang Japri. Mereka kemudian terlibat obrolan santai tentang cuaca, harga pupuk, hingga gosip terbaru tentang siapa yang sapinya menang kontes di kecamatan sebelah. Setelah hampir setengah jam mengobrol ngalor-ngidul, barulah Pak Karjo menunjuk sapi target. "Yang itu, Pri," katanya. "Kurus sedikit tapi tulangnya bagus. Tujuh puluh lima juta, bagaimana? Sekalian buat nambahin beli beras di rumah." Bang Japri tertawa. "Ah, Pak Karjo bisa saja. Tambah sedikitlah, buat beli kopi." "Delapan puluh," tawar Pak Karjo. "Deal!" kata Bang Japri sambil menjabat tangan Pak Karjo. Transaksi selesai dalam dua menit negosiasi aktual, didahului oleh tiga puluh menit membangun hubungan baik (dan bertukar informasi pasar yang krusial).
+
+## Rumput Bisik Angin dan Wahyu di Kandang
+
+Ujian terakhir adalah yang paling aneh, bahkan untuk standar Republik Agrikultur Absurdia. Panitia membawa ketiga kandidat ke sebuah kandang terpencil di sudut pasar. Di dalamnya ada seekor sapi betina tua yang tampak bijaksana, sedang mengunyah sesuatu dengan khidmat.
+
+"Ini adalah Sapi Peramal," jelas ketua panitia dengan nada serius. "Konon, ia hanya mau memakan 'Rumput Bisik Angin', jenis rumput langka yang tumbuh di tempat tersembunyi dan dipercaya bisa memberikan inspirasi kebijakan publik yang jitu. Tugas Anda: identifikasi rumput apa yang sedang ia makan. Jika benar itu Rumput Bisik Angin, jelaskan filosofi di baliknya."
+
+Profesor Agromakmur langsung mengeluarkan alat analisis portabelnya. Ia mencoba mengambil sampel rumput dari mulut sapi, tapi sapi itu hanya menatapnya dengan pandangan mencela dan mengunyah lebih cepat. "Berdasarkan tekstur dan spektrum warna hijau kebiruan," lapornya, "ini kemungkinan besar adalah Pennisetum clandestinum dengan mutasi genetik minor akibat paparan radiasi kosmik tingkat rendah..."
+
+Ibu Ratna mendekat dengan hati-hati, memegang saputangan berparfum ke hidungnya. "Warnanya agak off-season, ya? Kurang vibrant. Mungkin perlu sedikit pupuk organik cair dari Prancis? Filosofinya jelas: keindahan alami perlu dirawat agar tetap relevan di panggung global." Sapi Peramal mendengus, yang terdengar seperti tawa tertahan versi sapi.
+
+Pak Karjo mendekat perlahan. Ia tidak mencoba mengambil rumput itu. Ia hanya berjongkok di depan si sapi, menatap matanya, dan mendengarkan irama kunyahannya. Ia terdiam cukup lama, sementara angin sore berdesir lembut, membawa aroma khas pasar. Lalu, ia tersenyum. "Ini bukan Rumput Bisik Angin," katanya pelan. "Ini rumput gajah biasa, tapi dari pinggir kali dekat rumah saya. Saya tahu karena kemarin Si Kilat juga makan ini."
+
+Ketua panitia tampak terkejut. "Bagaimana Anda tahu?"
+
+Pak Karjo menunjuk ke seutas benang layangan berwarna merah yang tersangkut di batang rumput yang belum habis dikunyah si sapi. "Kemarin sore, anak saya main layangan di dekat kali. Benangnya putus, nyangkut di rumpun rumput gajah itu. Tadi pagi saya lihat sebagian rumput itu sudah ada yang memotong. Rupanya buat pakan Sapi Peramal ini." Ia berhenti sejenak. "Filosofinya? Kebijaksanaan sejati kadang bukan datang dari hal-hal langka atau rumit. Tapi dari perhatian pada hal-hal kecil dan sederhana di sekitar kita. Seperti benang layangan di rumput pakan sapi."
+
+Sapi Peramal berhenti mengunyah. Ia menatap Pak Karjo, lalu melenguh panjang dan lembut. Para pedagang yang berkerumun menyaksikan bertepuk tangan. Bang Japri Kumis Melintir bahkan terlihat menyeka sudut matanya, entah karena terharu atau karena asap rokok kreteknya.
+
+## Pelantikan di Bawah Tatapan Sapi
+
+Pak Karjo Sapiunggul dinyatakan sebagai pemenang kualifikasi persapian presiden. Pelantikannya diadakan bukan di istana negara yang megah, melainkan di tengah Pasar Sapi Sentosa Abadi Jaya Raya Megah Plus. Ia dilantik oleh Ketua Mahkamah Konstitusi (yang juga seorang peternak lele dumbo paruh waktu), dengan Si Kilat berdiri gagah di sampingnya sebagai saksi kehormatan.
+
+Pidato pelantikan Pak Karjo singkat dan sederhana. Ia tidak menjanjikan swasembada teknologi nuklir atau kolonisasi planet Mars. Ia hanya berjanji akan memastikan harga pakan tetap stabil, kualitas rumput terjaga, dan setiap sapi di Republik Agrikultur Absurdia mendapat jatah dielus minimal sekali seminggu melalui program "Hari Elus Sapi Nasional" yang ia canangkan sebagai kebijakan pertamanya.
+
+Profesor Agromakmur ditunjuk menjadi Menteri Riset dan Teknologi Pakan Ternak Alternatif Berbasis Algoritma Kuantum. Ibu Ratna Permata Juwita Lestari Indah Gemilang menjadi Duta Besar Fesyen dan Gaya Hidup Ruminansia. Republik Agrikultur Absurdia mungkin tidak akan menjadi negara adidaya dalam waktu dekat, tapi setidaknya, sapi-sapi mereka tampak jauh lebih bahagia dan kurang stres dibandingkan sebelumnya. Dan di negara yang menggantungkan nasibnya pada pasar ternak, bukankah itu yang terpenting? Mungkin saja, kebijaksanaan tertinggi memang terkadang berbau seperti jerami dan pupuk kandang.
+
+---
+
+**Illustration:** "A slightly bewildered, humble Indonesian man (Pak Karjo) wearing a worn farmer's hat (caping) and simple clothes, being sworn in as president. He stands on a makeshift wooden platform in the middle of a bustling, chaotic Indonesian cattle market. Next to him stands a large, majestic Ongole bull (Si Kilat) wearing a ceremonial sash. In the background, other eccentric candidates look on: a professor in a slightly soiled lab coat holding complex charts, and a glamorous socialite fanning herself near a cow. The market is muddy, filled with various cows, traders, and absurd details like a banner reading 'Pelantikan Presiden & Diskon Pupuk Kandang'."

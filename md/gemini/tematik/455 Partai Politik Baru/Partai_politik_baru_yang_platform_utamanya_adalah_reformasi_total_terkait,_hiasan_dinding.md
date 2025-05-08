@@ -1,0 +1,79 @@
+# Dekrit Tirani Bingkai Foto
+
+Di sudut kota metropolitan yang sibuk, diapit oleh warung kopi yang menjual minuman dengan nama-nama yang membingungkan secara astronomis dan toko reparasi sepatu yang entah kenapa juga menawarkan jasa psikoanalisis kilat, berdirilah sebuah kantor yang sangat biasa-biasa saja. Biasa-biasa saja, jika Anda mengabaikan plang nama di depannya yang terbuat dari kayu jati reklamasi dengan ukiran font serif yang sedikit terlalu antusias: "Markas Besar Sementara (dan Mungkin Permanen) Partai Dekorasi Demokratis".
+
+Partai Dekorasi Demokratis, atau PDD, bukanlah partai politik biasa Anda. Mereka tidak tertarik pada hal-hal sepele seperti kebijakan ekonomi, hubungan luar negeri, atau bahkan infrastruktur (kecuali jika infrastruktur tersebut melibatkan pemasangan rak dinding yang ergonomis). Fokus tunggal mereka, misi suci mereka, adalah reformasi total dan menyeluruh terhadap segala sesuatu yang berkaitan dengan hiasan dinding.
+
+## Kelahiran Sebuah Obsesi Estetika
+
+Otak di balik gerakan yang membingungkan ini adalah Bambang Estetiko, seorang pria paruh baya dengan rambut yang ditata secara presisi geometris dan kecenderungan untuk membawa waterpas laser ke mana-mana, bahkan ke acara pemakaman ("Hormat terakhir harus diberikan pada sudut yang tepat," sering terdengar gumamannya). Bambang dulunya adalah seorang desainer interior yang sangat sukses, sampai suatu hari ia mengalami apa yang disebutnya sebagai "Epifani Kanvas Kosong" saat menatap dinding berwarna beige pucat di lobi sebuah gedung pemerintahan yang penting.
+
+"Kekacauan visual!" serunya saat itu, membuat seorang petugas keamanan hampir menumpahkan kopinya. "Ketidakharmonisan yang merajalela! Bagaimana sebuah bangsa bisa maju jika bingkai foto presidennya miring 0,3 derajat ke kiri dan pemilihan warna cat dindingnya jelas-jelas merupakan kompromi komite yang menyedihkan?"
+
+Sejak saat itu, Bambang mendedikasikan hidupnya untuk PDD. Ia percaya bahwa ketidakselarasan visual di dinding rumah dan ruang publik adalah akar dari banyak masalah sosial—mulai dari kemacetan lalu lintas (disebabkan oleh stres visual pengemudi yang melihat poster iklan yang tidak simetris) hingga penurunan produktivitas nasional (akibat paparan berkepanjangan terhadap wallpaper bermotif bunga yang ketinggalan zaman). Platform partai mereka sederhana namun radikal: mengatur setiap aspek hiasan dinding, mulai dari ukuran paku yang diizinkan, palet warna wajib untuk setiap jenis ruangan, hingga lisensi khusus untuk menggantung karya seni abstrak yang "berpotensi mengganggu ketenangan batin".
+
+Tentu saja, gagasan ini disambut dengan campuran antara cemoohan dan kebingungan total. Kolumnis surat kabar menulis artikel-artikel sarkastik berjudul "Politik Paku Payung" dan "Apakah Lukisan Nenek Saya Ilegal?". Acara gelar wicara televisi menampilkan panelis yang tertawa terbahak-bahak. Namun, anehnya, PDD mulai mendapatkan daya tarik.
+
+Mungkin itu karena pidato-pidato Bambang yang penuh semangat, disampaikan dengan latar belakang grafik batang yang menunjukkan korelasi (yang sangat diragukan) antara penjualan rak buku minimalis dan penurunan tingkat kejahatan. Atau mungkin karena wakilnya, Ratna Puspita Warna, seorang psikolog warna yang bersikeras bahwa penggunaan warna teal yang salah di ruang rapat dapat menyebabkan keputusan bisnis yang buruk secara fundamental. "Situasi ini sangat #F5F5DC!" (kode hex untuk beige, warna yang paling dibencinya), serunya dalam sebuah debat, membuat lawannya terdiam karena bingung harus merespons apa.
+
+## Birokrasi Bingkai dan Pasar Gelap Poster
+
+Momentum PDD mulai terbangun. Mereka berhasil mengumpulkan cukup tanda tangan untuk mendaftar sebagai partai resmi, sebagian besar berasal dari orang-orang yang menandatangani petisi tanpa membacanya dengan cermat ("Saya kira ini tentang daur ulang," kata seorang penandatangan yang kebingungan). Rapat umum pertama mereka diadakan di sebuah galeri seni modern yang setengah kosong, di mana Bambang menguraikan visi partainya.
+
+"Bayangkan sebuah negeri," katanya, suara bergetar karena emosi (atau mungkin karena getaran dari waterpas lasernya), "di mana setiap paku dinding ditanam dengan presisi! Di mana setiap bingkai foto saling melengkapi dalam harmoni geometris yang sempurna! Di mana tidak ada lagi warga negara yang harus menderita trauma visual akibat melihat stiker dinding 'Live, Laugh, Love' yang dipasang secara asal-asalan!"
+
+Audiens, yang sebagian besar terdiri dari seniman eksentrik, pensiunan guru seni, dan beberapa orang yang tersesat mencari toilet, bertepuk tangan dengan sopan namun ragu.
+
+Segera, PDD mulai merilis proposal kebijakan rinci mereka. Ada "Regulasi Penempatan Cermin Strategis untuk Aliran Energi Positif Maksimal (RPCSEAPM) Versi 2.1", "Standar Nasional Ukuran dan Material Gantungan Kunci Dinding (SNUMGK)", dan yang paling terkenal, "Formulir Pengajuan Pemasangan Hiasan Dinding Lebih Dari Satu Item Per Meter Persegi (FPPHDLDSIPMP) - Lampiran C: Analisis Dampak Estetika". Formulir terakhir ini tebalnya mencapai 48 halaman dan memerlukan tiga saksi notaris yang bersertifikat dalam teori warna dasar.
+
+Kehidupan sehari-hari mulai terpengaruh dengan cara-cara yang aneh. Muncul pasar gelap untuk poster band rock lawas dan kalender bergambar anak kucing yang dianggap "tidak sesuai standar estetika PDD". Orang-orang mulai berbisik tentang "penata dinding ilegal" yang akan datang ke rumah Anda di tengah malam untuk memasang rak bumbu dapur tanpa mengisi formulir FPPHDLDSIPMP. Ada laporan tentang penggerebekan polisi di pesta-pesta di mana para tamu secara ilegal menempelkan foto polaroid ke dinding dengan selotip.
+
+Di tengah hiruk-pikuk ini, muncul sosok lain di dalam PDD: Sekretaris Jenderal Joko Minimalis. Joko adalah penganut paham dinding kosong. Baginya, bahkan satu paku pun sudah merupakan polusi visual. Ia bergabung dengan PDD dengan keyakinan bahwa cara terbaik untuk mencapai kesempurnaan estetika adalah dengan melarang semua hiasan dinding. Ia bekerja di balik layar, sering kali "salah menempatkan" proposal untuk wallpaper baru atau "secara tidak sengaja" memesan cat putih dalam jumlah industri untuk kantor pusat partai. Obsesinya tampak jelas, tetapi skala sebenarnya dari ambisi nihilistiknya tersembunyi di balik senyum tipis dan kegemarannya mengatur ulang posisi tempat sampah kantor agar sejajar sempurna dengan garis lantai.
+
+## Oposisi Merajalela dan Konspirasi Wallpaper
+
+Tentu saja, tidak semua orang senang dengan kebangkitan PDD. Gerakan perlawanan bawah tanah mulai terbentuk, menamakan diri mereka "Gerakan Dinding Merdeka" (GDM). Dipimpin oleh sosok misterius yang hanya dikenal sebagai Paku Karatan, GDM menganut anarki dekoratif total. Mereka percaya setiap orang memiliki hak untuk menempelkan apa saja di dinding mereka, mulai dari lukisan jari anak-anak hingga koleksi tutup botol langka.
+
+Protes GDM cenderung kacau dan teatrikal. Mereka pernah melemparkan ratusan kaus kaki belang-belang ke jendela markas PDD ("Simbol perlawanan terhadap tirani warna senada!"). Di lain waktu, mereka mengadakan "aksi tempel massal" di mana mereka menutupi fasad gedung bank terkemuka dengan stiker bumper mobil bekas dan resep masakan nenek. Paku Karatan sendiri tidak pernah muncul di depan umum, hanya berkomunikasi melalui pesan-pesan samar yang ditulis dengan spidol permanen di belakang nota restoran.
+
+Sementara itu, Bambang Estetiko semakin terobsesi. Waterpas lasernya hampir menjadi perpanjangan tangannya. Ia menggunakannya untuk memeriksa kerataan trotoar, kesimetrisan potongan roti lapisnya, bahkan garis rambut rekan-rekannya. Sedikit yang tahu bahwa waterpas itu bukanlah alat ukur biasa. Bambang, dalam masa jayanya sebagai desainer, telah memodifikasinya secara diam-diam. Selain laser penunjuk standar, alat itu juga bisa memancarkan frekuensi ultrasonik penenang (awalnya dirancang untuk menenangkan klien yang panik karena tagihan renovasi) dan, yang paling aneh, sebuah proyektor holografik mini yang mampu menampilkan diagram skematik furnitur IKEA yang paling rumit sekalipun. Ini adalah rahasia kecilnya, sebuah alat serbaguna untuk dunia yang, menurutnya, sangat membutuhkan penataan ulang.
+
+Di saat yang sama, desas-desus mulai beredar tentang sumber pendanaan PDD yang sebenarnya. Partai tersebut, meskipun populer secara aneh, tampaknya selalu memiliki cukup uang untuk iklan-iklan mengkilap di majalah desain interior dan spanduk-spanduk raksasa yang menampilkan slogan seperti "Dinding Rapi, Bangsa Berdikari!". Beberapa jurnalis investigatif yang gigih (atau mungkin hanya bosan) mulai menelusuri aliran dana dan menemukan jejak samar yang mengarah ke sebuah konglomerat multinasional raksasa yang bergerak di bidang… produksi wallpaper. Perusahaan bernama "Tekstura Global Megah" ini tampaknya melihat PDD sebagai kuda Troya untuk memonopoli pasar dekorasi dinding nasional dengan produk-produk mereka yang (secara kebetulan) selalu memenuhi standar estetika PDD yang baru diusulkan. Namun, bukti konkret sulit didapat, terkubur di bawah lapisan perusahaan cangkang dan transaksi luar negeri yang rumit. Isu ini menjadi pengalih perhatian yang sempurna dari aktivitas Joko Minimalis yang semakin berani.
+
+## Debat Akbar Dekorasi dan Klimaks Laser
+
+Ketegangan memuncak pada acara "Debat Akbar Dekorasi Nasional" yang disiarkan langsung di televisi. Bambang Estetiko, Ratna Puspita Warna, dan perwakilan dari partai-partai tradisional (yang tampak sangat tidak nyaman dan tidak tahu harus berkata apa) berkumpul di sebuah studio yang didekorasi dengan hati-hati sesuai pedoman PDD (setidaknya, menurut interpretasi desainer set acara tersebut).
+
+Debat dimulai dengan cukup tertib, membahas nuansa perbedaan antara semi-gloss dan satin finish untuk cat kamar mandi. Ratna Puspita Warna memberikan analisis mendalam tentang dampak psikologis warna burgundy pada nafsu makan. Perwakilan partai lain mencoba mengalihkan pembicaraan ke pajak atau layanan kesehatan, tetapi Bambang dengan cekatan selalu membawa kembali diskusi ke masalah mendesak tentang tinggi ideal pemasangan jam dinding.
+
+Kemudian, kekacauan pecah. Sekelompok aktivis GDM, yang menyamar sebagai kru katering, tiba-tiba menyerbu panggung, meneriakkan slogan-slogan seperti "Bebaskan Poster Kucing!" dan "Hancurkan Monopoli Bingkai!". Mereka mulai menempelkan stiker acak dan poster film B ke seluruh dekorasi studio yang tertata rapi.
+
+Di tengah keributan, Joko Minimalis melihat kesempatannya. Ia menyelinap ke panel kontrol utama studio, berencana untuk mematikan semua lampu dan layar, menciptakan "kanvas kosong" metaforis sebagai pernyataan artistik minimalisnya.
+
+Bambang Estetiko, melihat visinya tentang ketertiban visual runtuh di depan matanya, bereaksi secara naluriah. Ia mengangkat waterpas lasernya. Pertama, ia mengaktifkan frekuensi ultrasonik penenang. Anehnya, alih-alih menenangkan para aktivis GDM, frekuensi itu justru membuat semua orang di studio merasa ingin sekali merapikan sesuatu. Moderator mulai meluruskan dasinya berulang kali, juru kamera panik membersihkan lensa kameranya, dan beberapa aktivis GDM mulai secara kompulsif merapikan stiker-stiker yang baru saja mereka tempel agar sejajar.
+
+Melihat itu tidak cukup, Bambang mengarahkan laser ke arah aktivis GDM yang paling rusuh, yang kebetulan sedang mencoba menggantung spanduk bertuliskan "PDD = Polisi Dinding Dunia". Ia tidak bermaksud menyakiti, hanya ingin mengalihkan perhatian. Tanpa sengaja, ia mengaktifkan proyektor holografik mini. Alih-alih diagram IKEA, waterpas itu—yang rupanya mengalami sedikit malfungsi atau mungkin pembaruan perangkat lunak yang aneh—memproyeksikan gambar besar dan berputar dari logo perusahaan Tekstura Global Megah tepat di dada aktivis tersebut, dan kemudian ke layar besar di belakang panggung.
+
+Studio menjadi sunyi senyap. Logo wallpaper raksasa itu tergantung di udara, berdenyut pelan. Koneksi antara PDD dan konglomerat wallpaper, yang tadinya hanya desas-desus, kini terpampang nyata dalam bentuk hologram tiga dimensi yang agak norak.
+
+Joko Minimalis, yang hampir berhasil mematikan listrik, membeku. Rencananya gagal. Para aktivis GDM berhenti merapikan stiker dan menatap logo itu dengan bingung. Ratna Puspita Warna bergumam, "Warnanya… #BDB76B… dark khaki… sangat korporat."
+
+Bambang Estetiko sendiri menatap waterpas lasernya dengan campuran horor dan keheranan. Alat kesayangannya, simbol presisi dan ketertiban, baru saja secara spektakuler mengacaukan segalanya.
+
+## Puing-Puing Estetika dan Warisan Absurd
+
+Debat Akbar Dekorasi Nasional berakhir bukan dengan ledakan, tetapi dengan keheningan yang canggung dan siaran yang tiba-tiba dipotong iklan deterjen. Skandal "Hologram-gate", begitu media menjulukinya, mengguncang PDD hingga ke fondasinya. Tekstura Global Megah dengan cepat menyangkal keterlibatan apa pun, mengeluarkan pernyataan yang ditulis dengan indah di atas kertas bertekstur linen mahal.
+
+PDD terpecah. Joko Minimalis, merasa dikhianati oleh estetika yang tidak murni, memimpin faksi sempalan bernama "Front Pembebasan Dinding Total (FPDT)", yang mengadvokasi penghapusan cat dan plesteran untuk kembali ke keindahan bata ekspos atau bahkan dinding tanah liat murni. Mereka mengadakan konferensi pers pertama mereka di sebuah gua (untuk memaksimalkan nuansa minimalis alami).
+
+Ratna Puspita Warna mencoba menyelamatkan partai dengan mengusulkan palet warna "penyembuhan pasca-skandal" yang menampilkan banyak warna biru lembut dan hijau menenangkan, tetapi momentumnya telah hilang.
+
+Bambang Estetiko menghilang dari sorotan publik. Beberapa mengatakan ia pensiun ke sebuah kabin terpencil di pegunungan, di mana ia menghabiskan hari-harinya mengukur sudut kemiringan pohon pinus dengan waterpas lasernya. Yang lain mengklaim ia diam-diam dipekerjakan oleh Tekstura Global Megah sebagai "Konsultan Senior Keselarasan Visual Holografik", sebuah jabatan yang mungkin ada atau tidak ada.
+
+Meskipun PDD gagal merebut kekuasaan, warisan mereka tetap terasa dengan cara-cara yang aneh. Pemerintah, dalam upaya untuk menenangkan sisa-sisa pendukung PDD (dan mungkin karena beberapa birokrat diam-diam setuju dengan Bambang), mengesahkan satu undang-undang kecil: Peraturan Nasional tentang Arah Hadap Wajib untuk Semua Hiasan Bebek Kayu di Kantor Pemerintahan (PNAHWHSBKKP). Semua bebek kayu kini harus menghadap ke timur laut antara pukul 9 pagi hingga 5 sore, dengan toleransi penyimpangan maksimal 2 derajat. Tidak ada yang tahu mengapa, tetapi itu adalah hukum.
+
+Dan di suatu tempat, di dinding sebuah bangunan yang terlupakan, sebuah paku tunggal menonjol sedikit miring. Tidak ada yang memperhatikannya, kecuali mungkin sesosok bayangan yang sesekali muncul di malam hari, memegang alat yang memancarkan sinar laser merah tipis, bergumam tentang ketidaksempurnaan yang menyedihkan dari alam semesta ini. Apakah itu Bambang? Atau hanya petugas kebersihan yang sangat teliti? Tidak ada yang benar-benar tahu, dan mungkin memang lebih baik begitu. Dunia sudah cukup rumit tanpa harus memikirkan sudut kemiringan paku.
+
+---
+
+**Illustration:** "A chaotic TV studio during a political debate. On stage, an eccentric man in a sharp suit (Bambang Estetiko) is pointing a ridiculously oversized laser level. Instead of a dot, the laser projects a giant, slightly tacky, spinning 3D hologram of a corporate wallpaper logo onto the chest of a startled protestor dressed in mismatched clothes (GDM activist). Other protestors are chaotically sticking random posters and socks onto the meticulously decorated set. A woman in colorful clothes (Ratna Puspita Warna) looks horrified at the color scheme of the hologram. Another man in severe minimalist attire (Joko Minimalis) is frozen near a control panel, looking foiled. The overall atmosphere is one of utter, brightly lit, bureaucratic absurdity and visual cacophony."

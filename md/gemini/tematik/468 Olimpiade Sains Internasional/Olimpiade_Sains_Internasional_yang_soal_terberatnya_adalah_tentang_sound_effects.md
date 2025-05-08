@@ -1,0 +1,81 @@
+# Kompetisi Akustik Konkret Konyol
+
+## Panggilan Global Gema Ganjil
+
+Gedung Pusat Konvensi Internasional "Gema Abadi" bukanlah tempat yang dirancang oleh seseorang yang menyukai kesunyian atau, terus terang saja, kewarasan akustik. Arsiteknya, mendiang Maestro Sonorus Lekukpapan, memiliki teori bahwa sudut siku-siku adalah penghinaan terhadap aliran alami gelombang suara. Akibatnya, interior gedung itu merupakan sebuah simfoni surealis dari dinding melengkung, langit-langit bergelombang, dan koridor spiral yang mampu mengubah bisikan menjadi raungan atau teriakan menjadi gumaman samar dalam hitungan meter. Tempat yang sempurna, menurut Komite Olimpiade Sains Internasional (divisi Suara Subtil dan Fenomena Fonetik Absurd), untuk menyelenggarakan acara tahunan mereka yang ke-42.
+
+Tahun ini, tema besarnya—yang diumumkan melalui serangkaian siulan burung parkit yang dimodulasi frekuensinya dan dikirim via satelit cuaca yang sudah pensiun—adalah "Manifestasi Sonik Melalui Media Mundan". Sederhananya, mereka mencari siapa yang bisa membuat suara paling menakjubkan, kompleks, atau sekadar membingungkan dari benda-benda sehari-hari. Ini adalah tantangan yang menarik para jenius akustik paling aneh dari seluruh penjuru planet, dari ahli gema gua bawah tanah hingga spesialis derit pintu antik.
+
+Di antara kerumunan peserta yang gugup, tampak menonjol dua kontestan. Pertama, Renata Kelincihopp dari Republik Pulau Karet yang cerah namun terpencil. Seorang gadis muda dengan kacamata setebal dasar botol soda dan rambut yang tampaknya menentang gravitasi dalam bentuk spiral yang kacau. Keahliannya, yang terasah di laboratorium bawah tanah kakeknya (seorang penemu alat musik dari sayuran akar), adalah memanipulasi gema digital untuk menciptakan ilusi suara tiga dimensi yang meyakinkan. Ia pernah membuat seluruh dewan juri festival sains nasionalnya percaya bahwa seekor gajah sedang bermain harmonika di dalam lemari arsip hanya dengan menggunakan kaleng biskuit kosong dan mikrofon mainan.
+
+Saingan utamanya adalah Vladimir McSputnick, perwakilan berkumis lebat dari Konfederasi Stepa Utara yang dingin dan berangin. Vladimir adalah sosok yang lebih mengandalkan kekuatan fisik dan improvisasi daripada teknologi. Spesialisasinya yang kurang lazim adalah biomimikri vokal ekstrem. Ia bisa meniru suara apa saja, mulai dari dengungan lemari es yang rusak hingga, yang paling terkenal, panggilan kawin sigung Patagonia yang hampir punah, hanya dengan menggunakan rongga mulut, sedikit bantuan tangan, dan kadang-kadang (jika situasinya benar-benar genting) ketiaknya. Reputasinya mendahuluinya; legenda mengatakan ia pernah menghentikan invasi semut api ke sebuah piknik diplomatik hanya dengan meniru suara predator alami mereka: seekor tapir Antartika pemakan semut (yang, tentu saja, tidak ada, tapi semut-semut itu tidak tahu).
+
+Ketua dewan juri adalah sosok legendaris, Profesor Emeritus Dr. Bambang "Bunyi" Suarasono. Seorang pria tua dengan janggut putih lebat yang tampaknya menyerap suara di sekitarnya, Profesor Bambang adalah otoritas terkemuka dunia dalam bidang Psikoakustik Paradoksal. Sayangnya, pendengarannya sudah tidak sebaik dulu, fakta yang ia sembunyikan dengan anggukan sok tahu dan gumaman seperti "Ah, ya, resonansi harmonik keempat yang subtil!" pada hampir setiap suara yang didengarnya, termasuk suara pintu lift yang macet. Ia didampingi oleh panel juri internasional yang tak kalah eksentrik, termasuk seorang ahli fonetik forensik yang bisa mengidentifikasi merek sereal sarapan seseorang dari cara mereka mengunyah, dan seorang mantan teknisi suara konser rock yang mengklaim bisa 'melihat' gelombang suara dalam warna-warna pastel.
+
+Suasana di Gema Abadi tegang, bukan hanya karena persaingan, tetapi juga karena dengungan frekuensi rendah yang aneh dan persisten yang tampaknya berasal dari suatu tempat di dalam sistem ventilasi gedung. Staf teknis telah mencoba melacaknya selama berhari-hari, menyalahkan segalanya mulai dari pipa ledeng kuno hingga kemungkinan adanya koloni lebah madu mutan yang bersarang di saluran udara utama. Namun, suara itu tetap ada, sebuah drone monoton yang membuat beberapa peserta merasa sedikit mual dan yang lain merasa terinspirasi secara aneh. Profesor Bambang, tentu saja, menganggapnya sebagai "contoh luar biasa dari osilasi subsonik ambien".
+
+## Babak Penyisihan Bunyi Benda Biasa
+
+Babak pertama adalah pemanasan: "Simfoni Peralatan Makan". Para peserta diberi satu set sendok, garpu, pisau mentega, dan piring keramik standar hotel. Tugasnya adalah menciptakan komposisi musik orisinal berdurasi minimal satu menit.
+
+Renata mendekati tugas ini dengan ketelitian ilmiah. Dia menggunakan garpu tala mini untuk mengukur frekuensi resonansi setiap alat, mencatatnya dalam buku catatan bersampul kulit imitasi. Dia kemudian mulai mengetuk, menggesek, dan menjentikkan peralatan itu dengan presisi ritmis, mikrofon kecilnya menangkap setiap denting dan desing. Melalui laptopnya, dia melapisi suara-suara ini, menambahkan efek gema dan reverb yang halus, menciptakan melodi etereal yang terdengar seperti paduan suara gelas kristal yang dinyanyikan oleh malaikat logam. Para juri tampak terkesan, meskipun Profesor Bambang terlihat sedikit bingung, bergumam tentang "interferensi harmonik dari pendingin udara".
+
+Vladimir, di sisi lain, mengambil pendekatan yang lebih... visceral. Dia mengabaikan garpu tala dan buku catatan. Dia mulai dengan membenturkan dua sendok bersamaan dengan kekuatan yang mengkhawatirkan, lalu menggesekkan ujung garpu di sepanjang tepi piring, menghasilkan suara melengking yang membuat beberapa penonton meringis. Dia kemudian meniup melintasi gagang pisau mentega, menghasilkan nada serak yang aneh. Puncaknya adalah ketika dia memasukkan dua sendok ke mulutnya dan, melalui serangkaian gerakan rahang dan lidah yang kompleks, menghasilkan ritme perkusi yang rumit dan mengejutkan, mirip dengan drum solo yang dimainkan oleh seekor tupai hiperaktif. Beberapa juri tampak ngeri, yang lain terpesona oleh keberaniannya. Profesor Bambang mengangguk setuju, "Ah, eksplorasi tekstur sonik yang berani! Mengingatkan saya pada suara gletser yang retak di fjord Norwegia."
+
+Babak kedua, "Opera Perabot Kantor", mengharuskan peserta membuat narasi suara hanya menggunakan staples, klip kertas, dispenser selotip, dan kursi kantor beroda. Renata menciptakan kisah sedih tentang robot kantor kesepian yang merindukan cinta, menggunakan suara klik staples sebagai detak jantung mekanisnya dan derit kursi sebagai tangisan melankolisnya. Vladimir, bagaimanapun, menyajikan epik pertempuran antara dua suku klip kertas yang bermusuhan, lengkap dengan suara pedang beradu (dua klip kertas digesekkan), teriakan perang (suara selotip ditarik cepat), dan ledakan (menjatuhkan dispenser selotip dari ketinggian).
+
+Seiring berjalannya kompetisi, dengungan misterius dari sistem ventilasi tampaknya semakin keras, meskipun hanya sedikit yang secara sadar memperhatikannya di tengah hiruk-pikuk sonik Olimpiade. Suara itu menjadi bagian dari lanskap akustik Gema Abadi, seperti suara lalu lintas yang jauh atau kicauan burung yang tidak jelas.
+
+## Intrik Infra dan Ultra Sonik
+
+Vladimir mulai merasa terancam oleh keunggulan teknis Renata. Dia tahu dia harus melakukan sesuatu yang drastis untuk babak semifinal: "Reproduksi Suara Alam Liar yang Mustahil". Tugasnya adalah menciptakan kembali suara hewan yang secara teoritis tidak dapat didengar oleh manusia, seperti 'Tawa Hening Kelelawar Buah Kerdil Himalaya' atau 'Ratapan Subsonik Cumi-cumi Kolosal'.
+
+Di sinilah rencana liciknya terbentuk. Mengetahui Renata sangat bergantung pada mikrofon sensitifnya, Vladimir menyelundupkan perangkat kecil ke dalam area kompetisi – generator ultrasonik mini yang disamarkan sebagai penghapus pensil. Rencananya adalah memancarkan frekuensi tinggi yang tidak akan didengar juri atau penonton, tetapi akan mengacaukan peralatan rekaman Renata, membuatnya terdengar seperti gangguan statis atau, lebih buruk lagi, keheningan total.
+
+Malam sebelum semifinal, Vladimir menyelinap ke dekat stan Renata. Dia mengaktifkan generatornya, mengarahkannya ke mikrofon Renata yang tergeletak di atas meja. Dia terkekeh pelan, membayangkan wajah Renata ketika karyanya yang cermat berubah menjadi kekacauan digital. Apa yang tidak dia perhitungkan adalah efek samping yang tidak terduga dari frekuensi ultrasonik di lingkungan akustik Gema Abadi yang sudah aneh.
+
+Getaran frekuensi tinggi, yang diperkuat dan dipantulkan oleh dinding melengkung dan langit-langit bergelombang, ternyata sangat mengganggu bagi populasi tikus laboratorium yang diam-diam menghuni ruang bawah tanah gedung (mereka adalah sisa dari pameran biologi tahun sebelumnya yang berakhir sedikit kacau). Tiba-tiba diserang oleh suara yang menusuk dan tak terlihat, tikus-tikus itu panik. Mereka melarikan diri dari kandang mereka yang kurang aman, menyerbu sistem ventilasi dalam upaya putus asa untuk melarikan diri dari siksaan sonik.
+
+Keesokan paginya, saat babak semifinal dimulai, kekacauan kecil mulai terjadi. Seekor tikus putih kecil berlari melintasi panggung tepat saat Renata memulai penampilannya. Kemudian lagi. Segera, beberapa tikus terlihat berlarian di antara kaki penonton, menyebabkan pekikan dan kebingungan. Renata, yang terganggu oleh keributan dan gangguan aneh pada peralatannya (berkat sabotase Vladimir), tampil di bawah standar. Suara 'Ratapan Subsonik Cumi-cumi Kolosal'-nya terdengar lebih seperti suara saluran air yang tersumbat.
+
+Vladimir, meskipun sedikit terkejut dengan invasi tikus, tersenyum puas. Dia kemudian naik ke panggung untuk meniru 'Tawa Hening Kelelawar Buah Kerdil Himalaya'. Dia mengembang-kempiskan pipinya, membuat serangkaian klik lidah bernada sangat tinggi, dan mengakhiri dengan embusan udara tanpa suara dari lubang hidungnya. Itu adalah penampilan yang... aneh. Sulit untuk mengatakan apakah itu akurat, karena tidak ada yang pernah benar-benar mendengar tawa kelelawar itu. Namun, para juri, yang sebagian besar terganggu oleh upaya staf gedung untuk menangkap tikus dengan jaring kupu-kupu, memberinya nilai tinggi karena 'interpretasi konseptual yang berani'. Profesor Bambang, yang mengira suara klik itu berasal dari kameramen, hanya berkomentar, "Fotografi yang bagus! Tangkap momennya!"
+
+## Final Absurd dan Sup Buntut Sonik
+
+Babak final tinggal menyisakan Renata dan Vladimir. Ketegangan semakin terasa, sebagian karena persaingan, sebagian karena bau samar keju dan kepanikan tikus yang masih merembes dari ventilasi. Dengungan frekuensi rendah yang misterius juga tampak mencapai puncaknya, berdenyut melalui lantai seperti detak jantung mekanis raksasa.
+
+Tugas terakhir diumumkan oleh Pak Baskoro "Bising" Adisuara, juru bicara komite yang berkeringat deras di bawah lampu sorot. "Para finalis yang terhormat, dewan juri yang mulia, tikus-tikus yang tidak diundang... tugas terakhir Anda adalah yang paling menantang! Anda harus menciptakan kembali... suara keheningan mutlak!"
+
+Kerumunan terdiam. Keheningan mutlak? Bagaimana cara menciptakan ketiadaan suara? Ini tampak seperti paradoks, lelucon kosmik, atau mungkin hanya kesalahan ketik dalam naskah Pak Baskoro.
+
+Renata tampak pucat. Bagaimana dia bisa memprogram keheningan? Algoritmanya dirancang untuk menghasilkan suara, bukan menghilangkannya. Vladimir juga bingung. Dia bisa meniru hampir semua suara, tetapi meniru ketiadaan suara? Itu di luar kemampuannya, bahkan dengan bantuan ketiaknya.
+
+Saat kedua finalis berdiri membeku di panggung, tidak yakin bagaimana harus memulai, sesuatu yang tidak terduga terjadi. Bu Endang Kantinwati, kepala koki kantin Gema Abadi yang ramah dan bertubuh besar, mendorong troli berisi mangkuk-mangkuk sup buntut panas ke arah area juri. Hari itu adalah hari spesial sup buntut, dan dia tidak akan membiarkan Olimpiade Sains menghalangi tradisi mingguan.
+
+"Permisi, Profesor, Bapak-bapak, Ibu-ibu," katanya riang, "Sup buntut spesial hari ini! Dijamin menghangatkan jiwa dan mungkin sedikit melonggarkan sumbatan sinus."
+
+Saat troli Bu Endang mendekati meja juri, sesuatu yang aneh terjadi. Dengungan frekuensi rendah yang telah menghantui gedung selama berhari-hari tiba-tiba mulai berfluktuasi. Ketika troli berhenti tepat di depan Profesor Bambang, dengungan itu menghilang sama sekali. Untuk pertama kalinya sejak Olimpiade dimulai, keheningan yang nyata – atau setidaknya, ketiadaan dengungan aneh itu – menyelimuti aula.
+
+Semua orang menoleh ke arah troli sup buntut. Profesor Bambang, yang pendengarannya tiba-tiba menjadi lebih jernih tanpa dengungan latar belakang yang mengganggu, melebarkan matanya. Dia membungkuk ke arah salah satu mangkuk sup yang mengepul.
+
+"Luar biasa!" serunya. "Frekuensi resonansi dari kaldu buntut ini... dipanaskan pada suhu yang tepat... dalam mangkuk keramik dengan ketebalan spesifik ini... tampaknya menghasilkan gelombang antifase yang sempurna untuk menetralkan osilasi subsonik dari sistem HVAC kita yang rusak!"
+
+Para juri lainnya saling pandang, lalu ke arah sup, lalu kembali ke Profesor Bambang. Teknisi suara konser rock itu menyipitkan matanya. "Saya melihatnya sekarang... warna magenta membatalkan sian... tentu saja!"
+
+Pak Baskoro tergagap, "Jadi... jadi sumber dengungan itu... dan solusinya... adalah sup buntut?"
+
+"Tepat!" kata Profesor Bambang, mengambil sesendok sup. "Dan bukan sembarang sup buntut! Resep Bu Endang ini, dengan kombinasi unik rempah-rempah dan waktu perebusan yang tepat, adalah kunci akustik yang tidak sengaja! Ini... ini adalah penciptaan keheningan melalui pembatalan kebisingan aktif berbasis kuliner!"
+
+Renata dan Vladimir hanya bisa menatap, peralatan dan teknik mereka yang canggih dikalahkan oleh semangkuk sup.
+
+Bu Endang, yang sedikit bingung dengan perhatian tiba-tiba itu, hanya tersenyum. "Oh, itu hanya resep warisan keluarga, Pak Profesor. Rahasianya ada pada sejumput pala dan kesabaran."
+
+Dalam putusan yang paling aneh dalam sejarah Olimpiade Sains Internasional, dewan juri, setelah perdebatan sengit (dan beberapa sendok sup lagi), memutuskan untuk menganugerahkan gelar juara bersama kepada... Bu Endang Kantinwati. Alasannya: dia secara tidak sengaja namun efektif 'menciptakan keheningan mutlak' (setidaknya, keheningan dari dengungan yang mengganggu) dengan cara yang paling tidak terduga dan, terus terang, lezat.
+
+Renata dan Vladimir menerima medali perak kehormatan dan kupon makan gratis seumur hidup di kantin Gema Abadi. Vladimir kemudian mengakui perbuatannya menyabotase Renata dengan generator ultrasonik, yang menjelaskan invasi tikus. Dia didiskualifikasi secara retroaktif dari babak semifinal, tetapi diizinkan menyimpan kupon makannya karena, seperti yang dikatakan Profesor Bambang, "Setiap orang berhak mendapatkan sup buntut yang enak, bahkan penyabotase sonik."
+
+Gedung Gema Abadi, setelah sistem ventilasinya diperbaiki (dengan rekomendasi untuk melapisi saluran udara dengan bahan peredam suara berbasis kaldu sapi), akhirnya kembali ke keadaan akustik normalnya yang membingungkan. Dan setiap tahun, pada hari final Olimpiade Sains divisi Suara Subtil, selalu ada sup buntut spesial Bu Endang di menu, sebagai pengingat abadi akan kemenangan akustik kuliner yang paling absurd dalam sejarah sains. Narator cerita ini, yang kebetulan adalah salah satu tikus laboratorium yang melarikan diri dan sekarang tinggal nyaman di belakang lemari arsip Profesor Bambang, bersumpah bahwa sup itu memang memiliki kualitas sonik yang menenangkan, meskipun ia masih sedikit trauma dengan suara ultrasonik. Tapi mungkin itu hanya efek plasebo, atau mungkin karena sup itu memang seenak itu. Siapa yang tahu? Sains itu aneh.
+
+---
+
+**Illustration:** "A bizarre scene inside a strangely curved, acoustically nightmarish convention hall. An elderly professor with a huge white beard (Prof. Bambang) excitedly points a spoon into a steaming bowl of oxtail soup held by a cheerful, large cafeteria lady (Bu Endang) on a trolley. Judges look bewildered. In the background, two young contestants (Renata, nerdy girl with spiral hair; Vladimir, guy with big mustache) look flabbergasted. Tiny white mice are subtly visible scurrying near the ventilation grates. The overall style is comical and slightly surreal."

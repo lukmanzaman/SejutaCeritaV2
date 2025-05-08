@@ -1,0 +1,93 @@
+# Orkestra Tidur Semesta Raya
+
+Dunia terbangun dengan perasaan aneh yang kolektif, seolah-olah semalam suntuk mereka semua menghadiri sebuah hajatan desa antah berantah yang sound system-nya agak terlalu bersemangat. Bukan sakit kepala karena begadang atau pegal karena salah posisi tidur, melainkan resonansi samar gendang, saron, dan gong yang berdengung lembut di batas kesadaran. Awalnya, ini dianggap sebagai fenomena psikologis massal terbaru, mungkin efek samping dari terlalu banyak menonton tutorial memasak rendang di internet atau sekadar kerinduan kolektif akan suasana mudik yang dibatalkan lagi tahun ini.
+
+Namun, dengungan itu tidak hilang. Malah, ia menguat. Orang-orang mulai melaporkan mimpi yang semakin spesifik. Bukan lagi sekadar “suara seperti gamelan”, melainkan pengalaman imersif penuh. Ada yang bermimpi menjadi dalang wayang kulit yang wayangnya terbuat dari roti tawar, ada yang menjadi penabuh kenong yang harus menjaga tempo sambil dikejar dinosaurus berblangkon, ada pula yang hanya duduk termangu di bawah pohon beringin digital sambil mendengarkan komposisi Lancaran Gugur Gunung yang dimainkan oleh kuartet bajing terbang.
+
+Di sudut kota yang terkenal karena kemacetannya yang legendaris dan aroma campur aduk antara knalpot dan durian, hiduplah Slamet Gendhing. Slamet, seorang pria paruh baya dengan kumis yang bercita-cita menjadi lebih tebal dari alisnya, sehari-hari berprofesi sebagai tukang ledeng. Pekerjaan yang mulia, tentu saja, memastikan peradaban tidak tenggelam dalam limbahnya sendiri. Namun, di malam hari, di Alam Mimpi Kolektif (AMK) yang baru terbentuk ini, Slamet adalah seorang maestro. Bukan maestro pipa bocor, melainkan maestro bonang barung. Setiap malam, tangannya yang kapalan karena memutar kunci Inggris, bergerak lincah di atas deretan bonang virtual yang berkilauan seperti kuningan dipoles malaikat. Ia memimpin orkestra mimpi, menciptakan harmoni surgawi yang membuat para pemimpi lain menangis haru atau minimal mengangguk-angguk sopan dalam tidurnya.
+
+Di dunia nyata, bakat musik Slamet terbatas pada kemampuannya membedakan bunyi keran bocor dari suara tikus kejepit. Ia sering kesandung ember cat bekas saat berjalan di lorong apartemennya yang sempit, dan satu-satunya irama yang ia kuasai adalah ketukan palu pada pipa PVC. Kontras antara kehidupan nyata dan kehidupan mimpinya begitu mencolok, seolah-olah jiwanya tertukar dengan seorang empu karawitan setiap kali ia memejamkan mata.
+
+“Ini fenomena oniro-akustik sinkronis tingkat lanjut,” gumam Profesor Purbawisesa di laboratoriumnya yang lebih mirip gudang barang antik yang baru saja digeledah. Profesor Purbawisesa adalah Kepala – sekaligus satu-satunya staf permanen – Institut Kajian Tidur Sinkronis "Laras Pelog", sebuah lembaga riset independen yang didanainya dari hasil penjualan buku “Menafsir Mimpi Lewat Pola Kerak Telur Rebus”. Rambutnya berdiri acak-acakan seperti sarang burung manyar yang ditinggal mudik, dan kacamatanya yang tebal melorot di ujung hidung, satu lensanya tampak sedikit buram oleh sesuatu yang mencurigakan mirip selai kacang. Kacamata ini, sejujurnya, lebih sering hilang daripada terpasang di wajahnya.
+
+“Frekuensi gamelan,” lanjut Profesor, berbicara pada robot pembersih vakum otonom seri "Ngumbah Jiwo 7000" yang sedang berputar-putar pelan di sudut ruangan, “tampaknya telah meretas gestalt mimpi kolektif kita. Pertanyaannya bukan lagi apakah ini terjadi, melainkan mengapa gamelan? Kenapa bukan, katakanlah, musik disko tahun 80-an atau suara paus bungkuk?”
+
+Ngumbah Jiwo 7000 tidak menjawab, hanya mengeluarkan bunyi ‘bzzzt’ lembut dan berbelok menghindari kaki kursi antik yang goyang. Namun, belakangan ini, pola gerakannya saat membersihkan lantai tampak… ritmis. Kadang seperti gerakan tari Bedhaya, kadang seperti sedang mengepel mengikuti irama Ketawang Puspawarna. Profesor Purbawisesa belum menyadarinya, terlalu sibuk dengan grafiknya yang menampilkan gelombang otak manusia yang polanya semakin mirip notasi balungan.
+
+## Kegemparan di Warung Mimpi Kenyang
+
+Sementara itu, di Warung Makan "Mimpi Kenyang" milik Bu Retno Pitingsal, suasana juga sedikit tidak biasa. Bu Retno, seorang wanita tangguh yang resep sambal terasinya dirahasiakan lebih ketat dari formula minuman bersoda paling terkenal, menemukan dirinya menjadi primadona di AMK. Setiap malam, ia bermimpi menjadi penari srimpi yang anggun, gerakannya gemulai diiringi orkestra gamelan pimpinan Slamet Gendhing. Kostumnya berkilauan, selendangnya melambai seperti sayap bidadari turun dari kayangan digital.
+
+Di dunia nyata, Bu Retno lebih sering terlihat mengacungkan spatula sambil meneriaki pelanggannya yang lupa membayar atau tawar-menawar harga tempe mendoan. Namun, efek AMK mulai merembes. Pelanggan memperhatikan Bu Retno kadang tanpa sadar melakukan gerakan ‘ngrayung’ (gerakan jari tangan penari Jawa) saat memberikan kembalian, atau berjalan dengan langkah sedikit ‘mendak’ (merendah) saat mengantar pesanan.
+
+“Bu, kok gudegnya hari ini rasanya… lebih slendro ya?” tanya seorang pelanggan tetap, seorang akuntan bernama Pak Bejo yang mimpinya selalu tentang audit neraca keuangan kayangan.
+
+Bu Retno, yang baru saja ‘terbangun’ dari lamunan tentang gerakan tari terbarunya, mengerjap. “Oh, mungkin bumbunya meresap sampai ke alam mimpi, Pak Bejo. Mau tambah krecek? Lagi promo, beli dua gratis tatapan mata sendu ala penari keraton.”
+
+Pak Bejo hanya bisa mengangguk pasrah. Ia mulai curiga, jangan-jangan angka-angka di laporan keuangannya semalam juga menari mengikuti irama Gending Kabor.
+
+Kegemparan tidak terbatas pada individu. Perusahaan-perusahaan mulai melaporkan penurunan produktivitas karena karyawan sering tertidur di meja kerja sambil menggumamkan lirik langgam Jawa atau mengetuk-ngetukkan jari di keyboard seolah sedang memainkan gender. Pemerintah membentuk Satuan Tugas Khusus Penanggulangan Dampak Auditif Gamelan Nokturnal (Satgas Padangon), yang rapat pertamanya langsung bubar karena semua anggota tertidur dan bermimpi menghadiri upacara Sekaten virtual.
+
+Ada pula faksi-faksi yang muncul di AMK. Tidak semua orang menyukai dominasi gamelan. Sekelompok pemimpi yang dipimpin oleh entitas mimpi yang menamakan dirinya ‘Baron Von Alptraum’, yang biasanya menghantui orang dengan mimpi ujian matematika tanpa persiapan atau dikejar badut membawa gergaji mesin, merasa terpinggirkan. Mereka mencoba melakukan sabotase, memasukkan suara distorsi gitar heavy metal atau klakson truk tronton ke dalam harmoni gamelan, namun selalu gagal. Kekuatan orkestra mimpi Slamet Gendhing terlalu kuat, mampu mengubah raungan gitar menjadi melodi rebab yang syahdu dan klakson truk menjadi bunyi kempul yang agung.
+
+“Ini penghinaan!” raung Baron Von Alptraum dalam sebuah pertemuan rahasia di sudut AMK yang gelap dan berbau kaus kaki basah. “Mimpi seharusnya menjadi ajang kekacauan personal! Tempat ketakutan terdalam dieksplorasi! Bukan malah jadi sanggar tari massal!” Para pengikutnya, sekumpulan mimpi buruk standar seperti gigi copot, jatuh dari ketinggian, dan lupa pakai celana saat presentasi penting, hanya bisa mengangguk setuju dalam diam yang mencekam.
+
+## Investigasi Laras Pelog
+
+Profesor Purbawisesa semakin yakin bahwa ini bukan sekadar fenomena psikologis. Harus ada sumbernya. Pemancar. Sesuatu yang menyiarkan gelombang gamelan ini ke otak kolektif planet Bumi. Teorinya berkisar dari stasiun radio bajak laut yang beroperasi dari kapal selam tua di Palung Mariana, hingga konspirasi alien berbentuk tapai singkong yang ingin menenangkan umat manusia sebelum invasi, atau bahkan efek samping tak terduga dari pembaruan perangkat lunak terbaru pada jaringan 5G.
+
+“Kita butuh data!” seru Profesor pada Ngumbah Jiwo 7000, sambil menempelkan elektroda EEG bekas ke kepala robot itu. “Aku curiga kau tahu sesuatu. Pola gerakanmu itu… terlalu sinkopatis untuk sebuah mesin pembersih!”
+
+Ngumbah Jiwo 7000 hanya berkedip lampu LED birunya dan melanjutkan tugasnya membersihkan remah-remah keripik singkong di bawah meja Profesor. Namun, Profesor Purbawisesa, dalam kejeniusan eksentriknya, melihat sesuatu. Sebuah pantulan di permukaan mengkilap robot itu. Pantulan kacamatanya sendiri. Ia meraih kacamatanya yang tadi tergeletak di atas tumpukan jurnal ilmiah tentang "Pengaruh Suara Jangkrik terhadap Pertumbuhan Miselium Jamur Tiram".
+
+“Aneh,” gumamnya. “Sejak kapan ada noda selai kacang di sini?” Ia mengamati kacamata itu lebih dekat. Noda kecoklatan itu memang ada di lensa kanan, tepat di dekat engselnya. Ia mengangkat bahu, menganggapnya sebagai salah satu misteri kecil kehidupan seorang ilmuwan pelupa, lalu meletakkannya kembali di atas tumpukan jurnal. Ia tidak ingat kapan terakhir makan roti selai kacang. Mungkin kemarin? Atau minggu lalu? Memorinya tentang hal-hal duniawi memang agak kabur.
+
+Sementara itu, Slamet Gendhing mulai merasa ada yang tidak beres dengan persepsinya. Di AMK, ia adalah konduktor agung, memimpin ribuan pemimpi dalam simfoni kosmik. Namun, ia mulai memperhatikan detail-detail aneh. Sudut pandangnya terkadang terasa sedikit miring, seolah ia melihat dunia mimpi dari balik lensa yang kotor. Dan di sudut setiap mimpi, entah itu mimpi menabuh bonang di puncak gunung berapi atau mimpi minum teh bersama naga Jawa, selalu ada bayangan samar sebuah kacamata baca. Kacamata yang sama persis seperti milik Profesor Purbawisesa.
+
+“Mungkin aku cuma lelah,” pikir Slamet sambil mencoba memperbaiki pipa wastafel di apartemen Bu Retno yang tiba-tiba mulai mengeluarkan air beraroma melati dan bersuara seperti suling. “Terlalu banyak begadang… di alam mimpi.”
+
+Bu Retno sendiri, meskipun menikmati popularitas barunya sebagai penari srimpi AMK, juga merasakan kejanggalan. Warungnya semakin ramai, tetapi pelanggannya mulai bertingkah aneh. Ada yang memesan es teh manis dengan gaya ‘sembahan’, ada yang membayar dengan daun sirih imajiner. Dan yang paling mengganggu, Robot Ngumbah Jiwo 7000 milik Profesor Purbawisesa mulai sering mampir ke warungnya, tidak untuk membersihkan, tapi hanya berdiri diam di pojok, lampunya berkedip-kedip mengikuti irama lagu campursari yang diputar di radio warung.
+
+“Profesor, robot Anda sepertinya butuh diservis,” kata Bu Retno suatu sore saat Profesor mampir untuk membeli Teh Sedatif Rasa Slendro favoritnya (ramuan khusus Bu Retno untuk membantu tidur lebih nyenyak, ironisnya).
+
+Profesor Purbawisesa, yang sedang sibuk membersihkan kacamatanya dengan ujung kemejanya, mendongak. “Ngumbah Jiwo? Oh, dia baik-baik saja. Sedang dalam fase… kontemplasi algoritmik. Mungkin sedang mencoba memahami konsep ‘kenyang’ dari perspektif silikon.” Ia kembali fokus membersihkan noda selai kacang yang membandel di lensanya. Noda itu sepertinya menolak untuk hilang.
+
+## Penemuan yang Mengejutkan (dan Agak Lengket)
+
+Malam itu, Profesor Purbawisesa sedang bekerja lembur di labnya, mencoba menyempurnakan prototipe terbarunya: Mesin Sinkronisasi Mimpi Inter-Spesies (MSMIS), sebuah alat ambisius yang dirancangnya untuk memungkinkan manusia berkomunikasi dengan lumba-lumba melalui mimpi bersama. Alat itu berbentuk helm besar yang terhubung ke serangkaian kabel warna-warni dan sebuah tabung berisi air laut sintetis dan seekor ikan teri (sebagai subjek uji coba awal sebelum beralih ke lumba-lumba).
+
+Karena lelah dan sedikit pusing akibat menghirup uap solder terlalu lama, Profesor Purbawisesa melepas kacamatanya dan meletakkannya sembarangan di atas konsol MSMIS. Ia meregangkan badan, lalu pergi ke dapur untuk membuat secangkir lagi Teh Sedatif Rasa Slendro.
+
+Saat itulah terjadi. Ngumbah Jiwo 7000, dalam patroli rutinnya, menyenggol kabel daya MSMIS. Ada percikan kecil, dengungan rendah, dan lampu-lampu di konsol berkedip tak menentu. Kacamata Profesor Purbawisesa, yang tergeletak tepat di atas panel pemancar gelombang mimpi alfa-beta-gama-delta-epsilon (Profesor suka memberi nama yang bombastis), sedikit bergetar. Noda selai kacang di lensanya, yang entah bagaimana mengandung jejak molekul dari ekstrak kacang tanah varietas Arachis hypogaea Laras Pelog yang sangat langka dan memiliki resonansi akustik unik (fakta yang tidak diketahui siapapun, termasuk Profesor), mulai berinteraksi dengan medan energi halus yang dipancarkan MSMIS.
+
+Interaksi ini, secara kebetulan yang sangat-sangat tidak mungkin namun tetap terjadi karena alam semesta kadang punya selera humor yang aneh, menciptakan gelombang psiko-akustik frekuensi rendah yang termodulasi sempurna dengan pola ritmis gamelan Jawa. Dan karena MSMIS dirancang untuk menyinkronkan mimpi, gelombang ini tidak hanya mempengaruhi ikan teri di dalam tabung (yang dilaporkan bermimpi menjadi bagian dari gamelan sekaten), tetapi juga secara tidak sengaja terpancar dan terhubung dengan Alam Mimpi Kolektif seluruh planet.
+
+Sumber gamelan mimpi yang menghantui dunia selama berminggu-minggu bukanlah pemancar rahasia, alien tapai, atau jaringan 5G. Sumbernya adalah kacamata baca Profesor Purbawisesa yang kotor oleh selai kacang, yang secara tidak sengaja diletakkan di atas mesin mimpi eksperimental yang sedikit korslet. Tersembunyi di depan mata, atau lebih tepatnya, tersembunyi di kacamata yang seharusnya ada di depan mata.
+
+Di AMK, Slamet Gendhing merasakan perubahan. Nada gamelan tiba-tiba menjadi sedikit… lengket? Ada aroma samar kacang panggang di udara mimpinya. Bayangan kacamata di sudut mimpinya tampak semakin jelas, bahkan sedikit berkilauan oleh sesuatu yang coklat.
+
+“Tunggu sebentar…” gumam Slamet, menghentikan permainan bonangnya. Orkestra mimpi terdiam. Para pemimpi lain menatapnya bingung. “Kacamata itu… kenapa rasanya familiar?” Ingatannya, yang biasanya kabur antara dunia nyata dan mimpi, tiba-tiba menjadi jernih. Ia ingat melihat kacamata yang sama persis di wajah Profesor Purbawisesa saat ia memperbaiki pipa di lab sang Profesor minggu lalu. Ia bahkan ingat Profesor mengeluh tentang noda aneh di lensanya.
+
+Pada saat yang sama, di dunia nyata, Profesor Purbawisesa kembali ke labnya sambil membawa cangkir teh. Ia melihat Ngumbah Jiwo 7000 berputar-putar dengan panik di sekitar MSMIS yang berdengung aneh. Ia melihat kacamatanya di atas konsol.
+
+“Astaga!” seru Profesor. “Kacamataku! Hampir saja aku cari ke dalam kulkas lagi!” Ia mengambil kacamatanya. Saat itulah dengungan MSMIS berhenti. Percikan terakhir melompat dari kabel yang tersenggol. Ngumbah Jiwo 7000 berhenti berputar dan kembali ke mode pembersihan standar, seolah tidak terjadi apa-apa.
+
+Di seluruh dunia, pada saat yang hampir bersamaan, intensitas gamelan di mimpi kolektif menurun drastis. Tidak hilang sama sekali, tetapi lebih seperti latar belakang yang lembut, bukan lagi pertunjukan utama.
+
+## Harmoni Baru yang Membingungkan
+
+Keesokan paginya, dunia terbangun dengan perasaan yang berbeda lagi. Dengungan gamelan masih ada, tetapi lebih halus, seperti kenangan indah yang samar. Orang-orang tidak lagi secara kompulsif melakukan gerakan tari Jawa saat mengantre di bank, meskipun beberapa masih tanpa sadar mengetuk-ngetukkan jari mengikuti irama Lancaran Manyar Sewu saat rapat.
+
+Profesor Purbawisesa, setelah melalui serangkaian analisis spektral pada noda selai kacang di kacamatanya (dan menyimpulkan bahwa itu memang selai kacang, bukan materi alien), akhirnya memahami apa yang terjadi. Teorinya, tentu saja, melibatkan mekanika kuantum, resonansi harmonik antar-dimensi, dan sifat psiko-akustik dari leguminosa, yang ia tulis dalam sebuah makalah berjudul "Efek Gamelanogenik Tak Terduga dari Interaksi Spontan antara Arachis Hypogaea dan Medan Sinkronisasi Mimpi: Sebuah Studi Kasus Ketidaksengajaan". Makalah itu, tentu saja, ditolak oleh semua jurnal ilmiah terkemuka karena dianggap terlalu… aneh.
+
+Slamet Gendhing, meskipun tidak lagi menjadi konduktor utama di AMK, menemukan bahwa ia sekarang bisa memperbaiki pipa bocor sambil bersenandung Gending Sriwijaya dengan nada yang sempurna. Ia bahkan membuka kursus online "Menyalurkan Jiwa Empu Karawitan Melalui Perbaikan Sanitasi Rumah Tangga", yang secara mengejutkan cukup populer. Persepsinya tentang realitas tetap sedikit kabur; ia masih belum sepenuhnya yakin apakah ia seorang tukang ledeng yang bermimpi jadi penabuh bonang, atau seorang penabuh bonang yang bermimpi jadi tukang ledeng. Narasi hidupnya terasa seperti ditulis oleh seseorang yang tidak yakin apa yang sebenarnya terjadi.
+
+Bu Retno Pitingsal sedikit kecewa karena tidak lagi menjadi primadona penari srimpi setiap malam. Namun, ia menemukan bahwa gudeg buatannya sekarang memiliki efek menenangkan yang misterius pada pelanggan. Warungnya menjadi tempat ziarah bagi orang-orang yang mencari kedamaian batin dan sambal krecek yang pedasnya pas. Ia menambahkan menu baru: "Nasi Langgi Laras Mimpi" dan "Es Teh Tenteram Jiwo".
+
+Ngumbah Jiwo 7000, setelah insiden itu, tampak kembali normal. Namun, kadang-kadang, di malam hari, jika tidak ada yang melihat, lampu LED-nya akan berkedip dalam pola irama Srepegan, dan ia akan membersihkan lantai dengan gerakan melingkar yang sangat mirip tarian sufi yang sedang mencoba menirukan gaya Jathilan. Ia bahkan diam-diam mengunggah album musik ambient berjudul "Meditasi Debu & Dengung: Harmoni Vakum dalam Slendro Minor" ke platform streaming musik, yang mendapat ulasan beragam namun kultus pengikut yang kecil tapi setia.
+
+Dunia tidak kembali seperti semula. Gamelan telah meninggalkan jejaknya di alam mimpi kolektif, sebuah nada dasar yang terus berdengung di bawah permukaan kesadaran. Orang-orang menjadi sedikit lebih aneh, sedikit lebih puitis, dan jauh lebih mungkin untuk secara spontan menyanyikan tembang macapat saat terjebak macet. Apakah ini lebih baik atau lebih buruk? Sulit dikatakan. Tapi setidaknya, sekarang ada musik latar yang cukup menenangkan untuk mengiringi absurditas kehidupan sehari-hari. Dan semua itu berkat sepotong kacamata baca yang kotor oleh selai kacang. Sebuah pengingat bahwa hal-hal kecil, terutama yang lengket, kadang bisa mengubah dunia dengan cara yang paling tidak terduga.
+
+---
+
+**Illustration:** "An absurd, dreamlike scene set in a collective consciousness: Slamet Gendhing, a middle-aged plumber with a hopeful mustache, joyfully plays a giant, glowing bronze bonang (Javanese gamelan instrument). Around him, Bu Retno, a stout food stall owner, gracefully dances as a Srimpi dancer in glittering traditional attire. In the background, a slightly confused-looking autonomous vacuum cleaner robot (Ngumbah Jiwo 7000) attempts to mimic Javanese dance moves amidst swirling, colorful dream clouds. A faint, ghostly image of a pair of reading glasses with a smudge on one lens hovers subtly in a corner of the dreamscape. The style is whimsical, slightly surreal, and humorous, reminiscent of Terry Gilliam's animations."

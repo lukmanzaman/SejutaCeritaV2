@@ -1,0 +1,79 @@
+# Mandat Binokular Bangsa
+
+Republik Klipokastro, sebuah negara yang lebih dikenal karena ekspor selai nanas kalengannya yang sedikit terlalu manis dan kecenderungan birokrasinya untuk menamai gedung pemerintahan dengan akronim yang mustahil diucapkan (seperti PUSPIPTEKLATBANGDIKDASMEN, yang merujuk pada Pusat Pengembangan Industri Perikanan Terpadu dan Pelatihan Pembangunan Pendidikan Dasar Menengah), baru-baru ini mengguncang panggung politiknya sendiri dengan sebuah dekrit yang, bahkan menurut standar Klipokastro yang terkenal eksentrik, dianggap sedikit berlebihan. Dekrit tersebut, yang secara resmi dikenal sebagai Undang-Undang Nomor 734/KLP/IX/TAHUN-BERJALAN tentang Amendemen Kualifikasi Kepala Negara, atau lebih populer disebut UUKTK (Undang-Undang Kualifikasi Teropong Kepresidenan), menetapkan satu syarat mutlak baru bagi siapa saja yang berminat menduduki kursi kepresidenan: keahlian mendalam dan terverifikasi dalam penggunaan teropong.
+
+Pengumuman ini disambut dengan campuran antara kebingungan massal, tawa tertahan di kalangan diplomat asing, dan kepanikan terselubung di antara para politisi kawakan yang selama ini mengasah kemampuan berpidato dan berjabat tangan, bukan membedakan antara burung camar dan jemuran tetangga dari jarak dua kilometer.
+
+## Komite yang Melihat Jauh (atau Begitulah Harapannya)
+
+Untuk mengawasi implementasi UUKTK, dibentuklah Komite Seleksi Teropong Kepresidenan (KSTK). Komite ini, seperti banyak komite lain di Klipokastro, segera membengkak menjadi organisasi birokrasi yang rumit, lengkap dengan sub-komite, gugus tugas, dan divisi yang namanya terdengar seperti diambil dari katalog peralatan optik: Divisi Penilaian Aberasi Kromatik Kandidat, Sub-Bagian Verifikasi Daya Fokus Jarak Jauh, dan Gugus Tugas Sinkronisasi Lensa Binokular.
+
+Ketua KSTK adalah Ibu Dra. Amplopina Materai, M.Ter. (Magister Teropong, sebuah gelar yang baru diciptakan khusus untuk kesempatan ini oleh Universitas Negeri Klipokastro Bagian Timur Cabang Perempatan Lampu Merah). Ibu Amplopina adalah seorang wanita paruh baya dengan tatapan tajam yang seolah mampu menembus dinding beton (atau setidaknya begitulah rumor yang beredar di antara staf juniornya yang gemetar). Beliau terkenal memiliki obsesi terhadap presisi optik dan pernah dikabarkan memecat seorang asisten karena menggunakan kacamata dengan resep yang selisih 0,25 dioptri dari spesifikasi. Di mejanya, bukan tumpukan dokumen kebijakan yang mendominasi, melainkan koleksi teropong berbagai ukuran, mulai dari teropong opera mungil berlapis mutiara hingga teropong astronomi yang lebih mirip meriam portabel. Salah satu teropong yang paling mencolok adalah sebuah binokular kuningan antik yang diletakkan di atas bantalan beludru merah, konon peninggalan Bapak Pendiri Bangsa Pertama Klipokastro, Adipati Pandang Jeli I. Teropong antik ini memiliki sebuah goresan diagonal yang cukup jelas di salah satu lensa objektifnya, sebuah cacat yang menurut Ibu Amplopina "menambah karakter historis".
+
+Anggota komite lainnya termasuk Profesor Lingkar Lensa, seorang akademisi tua yang selalu membawa kain mikrofiber dan cairan pembersih lensa ke mana-mana; Mayor (Purn.) Fokus Tegak, seorang mantan perwira artileri yang terbiasa mengukur jarak tembak, bukan mengidentifikasi pola bulu burung pipit; dan Bapak Refraksi Silindris, seorang pegawai negeri sipil karier yang tampaknya selalu salah fokus saat rapat.
+
+## Kandidat yang Muncul dari Ketidakjelasan Optik
+
+Di tengah kebingungan dan persiapan para politisi tradisional yang kini panik mendaftar kursus kilat pengamatan burung, muncullah seorang kandidat tak terduga: Bapak Purnomo Teropongkarto. Pak Purnomo bukanlah politisi. Dia bahkan bukan anggota partai politik mana pun. Pekerjaan terakhirnya adalah sebagai penjaga mercusuar di Pulau Karang Terpencil, sebuah jabatan yang dipegangnya selama tiga puluh tahun sebelum mercusuar itu diotomatisasi oleh sistem berbasis aplikasi yang seringkali error saat cuaca berkabut tebal (yang mana hampir setiap hari di Pulau Karang Terpencil).
+
+Pak Purnomo, seorang pria berperawakan kecil dengan kacamata tebal dan senyum ramah yang permanen, memiliki satu kualifikasi yang tak tertandingi: dia menghabiskan sebagian besar hidupnya menatap cakrawala melalui berbagai jenis lensa. Dia bisa membedakan antara kapal tanker minyak dan paus biru dari jarak lima belas mil laut hanya berdasarkan siluetnya di pagi berkabut. Dia pernah memenangkan taruhan dengan menebak merek mi instan yang sedang dimakan seorang nelayan di kapal yang berjarak satu mil hanya dengan melihat warna bungkusnya melalui teropong tuanya yang setia.
+
+Pencalonan Pak Purnomo awalnya dianggap sebagai lelucon. Media menjulukinya "Kandidat Lensa Lepas". Namun, ketika KSTK mulai menggelar tes kualifikasi pertama, segalanya berubah.
+
+Sementara itu, kandidat unggulan sebelumnya, Jenderal (Purn.) Gagah Perkasa, seorang pria dengan kumis melintang dan suara menggelegar yang terbiasa memberi perintah, menghadapi kesulitan besar. Jenderal Gagah mencoba mendekati tes teropong dengan strategi militer. Dia memerintahkan ajudannya untuk membuat "Peta Medan Optik" dan mencoba menggunakan teropong yang terpasang di salah satu tank koleksi pribadinya untuk tes sipil. Hasilnya bisa ditebak. Pada tes pertama – mengidentifikasi lima jenis burung berbeda yang bertengger di atap Gedung Kementerian Urusan Hal-Hal Sepele – Jenderal Gagah dengan yakin melaporkan melihat "elang baja musuh," "drone pengintai tak dikenal," dan "dua merpati pos pembawa pesan rahasia." Kenyataannya, yang dilihatnya adalah seekor burung gereja, dua merpati biasa, sebuah kantong plastik hitam yang tersangkut di antena, dan seekor kucing belang yang sedang tidur siang.
+
+Sebaliknya, Pak Purnomo dengan tenang mengidentifikasi tidak hanya lima jenis burung yang diminta, tetapi juga menambahkan detail seperti "burung gereja jantan, usia sekitar dua tahun, tampaknya sedikit kurang gizi" dan "merpati betina, sedang mengerami dua telur, kemungkinan akan menetas dalam seminggu." Ibu Amplopina tampak sangat terkesan, meskipun Profesor Lingkar Lensa sedikit menggerutu karena Pak Purnomo tidak menyebutkan perkiraan indeks bias udara saat itu.
+
+## Teori Konspirasi dan Jurnalisme Investigasi (yang Salah Arah)
+
+Kebijakan UUKTK yang aneh ini tentu saja menarik perhatian media. Mbak Lensa Tajam, seorang jurnalis investigasi muda yang ambisius dari koran "Suara Klipokastro Paling Kritis (Menurut Kami Sendiri)", mencium adanya skandal besar. Dia yakin persyaratan teropong ini adalah kedok untuk sesuatu yang jauh lebih penting dan mungkin jahat.
+
+"Ini bukan sekadar soal melihat jauh," tulisnya dalam kolom opini yang berapi-api. "Ini adalah metafora! Teropong melambangkan pengawasan, kontrol, kemampuan negara untuk mengintip ke dalam kehidupan pribadi warganya! Atau mungkin... mungkin ini ada hubungannya dengan ancaman dari luar angkasa? Apakah pemerintah diam-diam melacak armada invasi alien dan membutuhkan presiden yang bisa melihat kedatangan mereka?"
+
+Teori Mbak Lensa berkembang semakin liar. Dia mewawancarai "sumber dalam" di pemerintahan (yang ternyata adalah petugas kebersihan yang suka mengarang cerita), menyusup ke gudang penyimpanan arsip KSTK (di mana dia hanya menemukan tumpukan formulir pendaftaran dan nota pembelian lensa bekas), dan bahkan mencoba menggunakan aplikasi penerjemah bahasa anjing untuk mewawancarai anjing peliharaan Ibu Amplopina (yang hanya menghasilkan gonggongan kebingungan).
+
+Artikel-artikelnya menjadi sensasi. Publik terpecah antara mereka yang percaya pada konspirasi pengawasan massal, mereka yang bersiap menyambut invasi alien, dan mereka yang hanya ingin tahu kapan selai nanas kalengan edisi terbatas rasa durian akan dirilis. Semua spekulasi ini, tentu saja, adalah pengalih perhatian yang sempurna dari kebenaran yang jauh lebih... biasa.
+
+## Serangkaian Tes yang Semakin Absurd
+
+Tes kualifikasi KSTK berlanjut, masing-masing lebih aneh dari sebelumnya. Ada tes "Menemukan Kunci Mobil Menteri Urusan Parkir yang Hilang di Lapangan Parkir Super Megah Kementrian," sebuah lapangan parkir seluas lima hektar yang dipenuhi mobil-mobil berwarna identik (kebanyakan perak metalik, warna favorit birokrat Klipokastro). Jenderal Gagah mencoba menggunakan drone dengan kamera zoom tinggi, yang langsung menabrak tiang bendera. Pak Purnomo, setelah lima belas menit mengamati dengan tenang dari menara pengawas darurat, menunjuk ke arah pot bunga besar di dekat pintu masuk lobi. "Kuncinya ada di bawah tanaman begonia sebelah kiri, Pak Menteri," katanya. "Saya melihat kilatan logam saat seekor kumbang merayap di dekatnya." Kunci itu memang ada di sana.
+
+Tes berikutnya adalah "Membaca Plat Nomor Gerobak Bakso Pak Kumis dari Jarak Lima Kilometer." Gerobak Pak Kumis adalah institusi kuliner keliling yang rutenya tidak dapat diprediksi. Para kandidat dibawa ke puncak Bukit Pandang Luas. Jenderal Gagah mengeluh bahwa jaraknya "tidak taktis" dan mencoba bernegosiasi agar targetnya diganti menjadi kapal perang di pelabuhan. Pak Purnomo, setelah menyetel fokus teropongnya dengan hati-hati selama beberapa menit, mengumumkan, "Platnya B 1234 XYZ. Dan sepertinya Pak Kumis kehabisan pangsit goreng hari ini." Informasi ini kemudian diverifikasi melalui telepon radio ke Pak Kumis sendiri, yang terdengar sedikit terkejut karena persediaan pangsitnya diketahui dari jarak sejauh itu.
+
+Keahlian Pak Purnomo yang nyaris supranatural dalam menggunakan teropong membuatnya melesat menjadi kandidat terdepan, meninggalkan para politisi tradisional yang masih berjuang membedakan antara fokus dekat dan fokus jauh. Jenderal Gagah, setelah serangkaian kegagalan yang memalukan (termasuk salah mengidentifikasi patung pahlawan sebagai "penyusup bersenjata lengkap"), akhirnya mengundurkan diri dari pencalonan, mengumumkan bahwa ia akan fokus pada "ancaman yang lebih nyata," seperti memastikan rumput di markas militernya dipotong dengan ketinggian yang seragam.
+
+## Final Optik: Teropong Antik dan Mural Memalukan
+
+Tibalah saat tes final. Hanya Pak Purnomo yang tersisa. Tes ini dianggap sebagai puncak dari seluruh proses seleksi, dirancang khusus oleh Ibu Amplopina sendiri. Pak Purnomo dibawa ke balkon utama Istana Kepresidenan, sebuah tempat yang biasanya hanya digunakan untuk pidato kenegaraan dan melambaikan tangan kepada kerumunan.
+
+Di depannya, diletakkan teropong kuningan antik milik Adipati Pandang Jeli I, lengkap dengan goresan khas di lensa kanannya. Tugasnya sederhana namun penuh makna simbolis: menggunakan teropong pusaka tersebut untuk mengamati mural raksasa di dinding Gedung Arsip Nasional yang terletak di seberang alun-alun istana. Mural itu menggambarkan adegan heroik pendirian Republik Klipokastro oleh Sang Adipati.
+
+"Amati mural itu dengan seksama, Tuan Teropongkarto," perintah Ibu Amplopina dengan nada khidmat. "Laporkan detail paling signifikan yang Anda lihat melalui lensa sejarah ini."
+
+Pak Purnomo mengangkat teropong antik itu ke matanya. Pandangannya agak terganggu oleh goresan di lensa kanan, tetapi dia mulai mengamati mural tersebut. Dia melihat Adipati Pandang Jeli I berdiri gagah di atas bukit, menunjuk ke arah cakrawala. Dia melihat para pengikutnya yang setia, bendera berkibar, dan langit biru cerah.
+
+"Saya melihat... keberanian Sang Adipati," lapor Pak Purnomo perlahan. "Saya melihat harapan di mata para pengikutnya. Saya melihat... fondasi bangsa kita."
+
+Ibu Amplopina mengangguk puas. Profesor Lingkar Lensa membersihkan kacamatanya. Mayor Fokus Tegak berdiri tegak. Bapak Refraksi Silindris tampak mencoba fokus pada ujung sepatunya sendiri.
+
+Apa yang tidak dilaporkan oleh Pak Purnomo – karena goresan pada lensa teropong antik itu secara kebetulan menutupinya – adalah sebuah detail kecil namun sangat memalukan di sudut kanan bawah mural. Detail itu menggambarkan Adipati Pandang Jeli I yang secara tidak sengaja menginjak seekor anak ayam saat sedang berpose heroik. Sebuah fakta sejarah kecil yang selama ini berusaha ditutup-tutupi oleh pemerintah Klipokastro dengan berbagai cara (termasuk menanam pohon palem strategis di depan bagian mural itu, yang sayangnya baru saja ditebang untuk proyek pelebaran trotoar).
+
+Kemampuan Pak Purnomo untuk tidak melihat detail memalukan ini, berkat kombinasi antara teropong antik yang cacat dan posisi pengamatannya, dianggap oleh KSTK sebagai tanda kebijaksanaan dan kepekaan historis tertinggi. Dia dianggap mampu melihat "gambaran besar" tanpa terjebak pada "detail kecil yang tidak relevan" (atau memalukan).
+
+## Kebenaran yang Tersembunyi di Lapangan Golf
+
+Seminggu kemudian, Pak Purnomo Teropongkarto dilantik sebagai Presiden Republik Klipokastro. Pidato pelantikannya singkat dan sebagian besar berisi tentang pentingnya menjaga lensa tetap bersih. Publik masih bingung, tetapi setidaknya mereka punya presiden baru. Mbak Lensa Tajam menulis editorial panjang yang berspekulasi bahwa kemampuan Pak Purnomo untuk "tidak melihat" adalah bukti bahwa dia dikendalikan oleh kekuatan tak terlihat, mungkin reptilian bawah tanah.
+
+Namun, kebenaran di balik UUKTK jauh lebih banal dan tersembunyi di tempat terbuka. Beberapa hari setelah pelantikan, Sekretaris Pribadi Presiden sebelumnya (yang kini menikmati masa pensiunnya di sebuah pulau pribadi yang dibeli dengan hasil penjualan memoarnya yang berjudul "Selai Nanas dan Saya") secara tidak sengaja membocorkannya kepada seorang petugas kebersihan istana (orang yang sama yang menjadi "sumber dalam" Mbak Lensa Tajam).
+
+Ternyata, Presiden sebelumnya adalah seorang pegolf yang sangat fanatik namun sangat buruk. Dia sering bermain di lapangan golf mini pribadi di halaman belakang istana dan terus-menerus kehilangan bolanya di semak-semak, kolam ikan koi, atau terkadang di atap paviliun teh. Merasa frustrasi karena stafnya tidak cukup cepat menemukan bola-bolanya yang hilang, dia mengeluh kepada kepala stafnya, "Kita butuh pemimpin berikutnya yang punya mata elang! Seseorang yang bisa melihat bola golf sialan itu dari balkon!"
+
+Keluhan ini, seperti banyak hal di Klipokastro, diterjemahkan secara harfiah dan berlebihan oleh rantai birokrasi. Keinginan sederhana untuk memiliki presiden yang bisa membantu mencari bola golf bermutasi menjadi Undang-Undang Kualifikasi Teropong Kepresidenan yang rumit dan absurd. Teropong antik Adipati Pandang Jeli I menjadi pusat tes akhir bukan karena nilai historisnya, tetapi karena secara kebetulan, goresan di lensanya menutupi pandangan ke semak azalea tempat Presiden sebelumnya paling sering kehilangan bola Titleist nomor 3 kesayangannya. KSTK, dalam kebijaksanaan birokratisnya, menganggap ketidakmampuan melihat area itu sebagai "kualifikasi tersembunyi."
+
+Dan begitulah, tugas pertama Presiden Purnomo Teropongkarto bukanlah merumuskan kebijakan ekonomi atau bertemu duta besar negara sahabat. Tugas pertamanya, seperti yang dibisikkan oleh Kepala Rumah Tangga Istana dengan nada sedikit malu, adalah mengambil teropong antik itu, berdiri di balkon, dan mencoba menemukan tiga bola golf yang hilang di dekat kolam ikan koi.
+
+Pak Purnomo, dengan senyum ramahnya yang khas, hanya berkata, "Tentu saja. Apakah ada preferensi merek atau warna?" Republik Klipokastro mungkin memiliki presiden yang ahli teropong, tetapi masa depan kebijakan selai nanasnya masih belum jelas terlihat.
+
+---
+
+**Illustration:** "An absurdist scene on a grand presidential palace balcony. A small, unassuming man (President Purnomo) wearing an oversized presidential sash over a simple shirt is intently peering through a large, antique brass telescope, not towards the city skyline, but down towards a miniature golf course in the palace garden below. An anxious aide in a crisp uniform stands beside him, pointing frantically in a different direction towards official state papers. The telescope has a visible crack or scratch on its main lens. The overall mood is comedic and bureaucratic."

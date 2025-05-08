@@ -1,0 +1,111 @@
+# Odise Orbit Bekasiana
+
+## Selamat Datang di Medan Perang Kertas
+
+Pak Djatmiko Wibowo menatap tumpukan formulir di mejanya dengan tatapan yang biasanya hanya diperuntukkan bagi ancaman eksistensial skala menengah, seperti kehabisan kopi instan sachet favoritnya atau menyadari ritsleting celananya terbuka sepanjang presentasi penting. Tumpukan itu, yang menjulang dengan keangkuhan birokratis yang mengerikan, adalah Formulir Kedatangan Wisatawan Antarplanetaris Seri 7-Gamma (Revisi 4.2b), lengkap dengan lampiran preferensi atmosfer, deklarasi niat gravitasi, dan pilihan menu makanan berbasis non-karbon (jika berlaku). Djatmiko adalah Kepala Koordinator Pengalaman Terestrial (Divisi Bekasi) untuk InterGalakTikGetawayz (IGGz), sebuah nama perusahaan yang terdengar seperti diciptakan oleh komite pemasaran yang mabuk minuman bersoda dan terlalu banyak menonton film fiksi ilmiah anggaran rendah.
+
+IGGz, terlepas dari namanya yang mencurigakan dan kantor pusatnya yang menyamar dengan sangat buruk sebagai distributor tekstil murah di pinggiran kawasan industri MM2100, adalah pemain utama dalam industri pariwisata paling niche dan paling merepotkan di alam semesta: membawa makhluk dari planet lain untuk berlibur di Bumi. Tentu saja, bukan Bumi yang indah seperti Bali atau Paris. Tidak, IGGz berspesialisasi dalam paket "Pengalaman Otentik Pinggiran Kota Kelas Pekerja", dengan Bekasi sebagai destinasi unggulannya. Alasannya? Menurut riset pasar antarplanet IGGz yang sangat kompleks dan mungkin sepenuhnya dibuat-buat, turis dari sistem bintang jauh lebih tertarik pada "paradoks kemacetan abadi", "keajaiban arsitektur ruko seragam", dan "studi mendalam tentang fenomena sosial yang dikenal sebagai 'nongkrong di warung kopi sambil mengeluhkan segalanya'".
+
+"Pak Djat," suara datar Bu Retno, asistennya yang memiliki kemampuan luar biasa untuk muncul tanpa suara seperti ninja bersenjata stapler, menyentaknya dari lamunan formulirnya. "Rombongan dari Glorbon-9 dan Kristalis Prime baru saja melewati Gerbang Tol Cikarang Utama. ETA lima belas menit Bumi standar."
+
+Djatmiko menghela napas panjang, suara yang membawa beban ribuan formulir yang belum diisi dan potensi bencana diplomatik antarspesies. "Apakah Kapsul Selamat Datang sudah disiapkan? Yang isinya rendang sintetik dan brosur 'Menjelajahi Keindahan Tersembunyi Saluran Drainase Bekasi'?"
+
+"Sudah, Pak. Beserta peringatan standar tentang tidak mencoba 'berkomunikasi secara telepatis' dengan pengendara sepeda motor. Ingat insiden Klaxon-7 tahun lalu?" Bu Retno meletakkan secangkir kopi—terlalu panas, terlalu pahit, persis seperti yang dibutuhkan Djatmiko—di satu-satunya area bebas kertas di mejanya, sebuah area seukuran tutup botol.
+
+"Bagaimana aku bisa lupa?" gumam Djatmiko. Klaxon-7, makhluk berbasis silikon dari sistem Proxima Centauri, mencoba menenangkan kemacetan pagi dengan memproyeksikan gelombang ketenangan psionik, yang secara tidak sengaja menyebabkan seratus pengendara motor tertidur serempak di tengah jalan layang. Kekacauan yang terjadi sesudahnya membuat berita utama di tiga galaksi dan memerlukan permintaan maaf resmi yang melibatkan tarian interpretatif dan pasokan tahunan keripik singkong.
+
+"Dan pastikan bus tur 'Pesona Urban' sudah dilengkapi Peredam Emosi Eksperimental yang baru," tambah Djatmiko. "Saya tidak mau insiden seperti minggu lalu terulang." Minggu lalu, sekelompok turis Zargonian yang biasanya tenang tiba-tiba mengalami luapan kegembiraan kolektif saat terjebak macet di dekat Summarecon Mall Bekasi, yang berpuncak pada upaya spontan untuk mendeklarasikan mal tersebut sebagai kedutaan besar Zargonian yang baru.
+
+Bu Retno hanya mengangkat alis sedikit, ekspresi maksimal yang bisa dia kerahkan. "Peredam Emosi model ZX-8000, Pak. Yang katanya bisa meratakan respons afektif dalam radius lima meter. Teknisi bilang masih ada sedikit 'efek samping tak terduga' pada frekuensi tertentu, tapi harusnya aman."
+
+"Harusnya aman," ulang Djatmiko dalam hati. Dalam kamus IGGz, "harusnya aman" biasanya berarti "kemungkinan menyebabkan keruntuhan realitas lokal kurang dari 30%". Dia meraba saku kemejanya, merasakan bentuk familiar dari Multi-Tool Universal seri GZK pemberian seorang turis jamur dari Yuggoth setelah Djatmiko secara tidak sengaja menyelamatkannya dari serangan koloni semut rangrang yang sangat teritorial di Taman Kota Bekasi. Alat itu berbentuk aneh, penuh tonjolan dan lekukan yang tampaknya tidak memiliki fungsi yang jelas, tapi Djatmiko selalu membawanya. Entah kenapa, benda itu memberinya rasa aman yang palsu namun menenangkan.
+
+Lima belas menit kemudian, lobi IGGz yang sengaja dibuat tampak biasa saja (jika Anda mengabaikan dispenser air yang kadang-kadang mengeluarkan cairan berwarna lavender dan berbau seperti ozon) dipenuhi oleh kedatangan baru. Yang paling menonjol adalah Zorp Glorbax VII, gumpalan gelatin berwarna oranye terang setinggi dua meter yang bergetar karena antusiasme. Ia mengenakan apa yang tampaknya merupakan interpretasi Glorbonian tentang pakaian kasual manusia: celana kargo yang terlalu besar, kemeja batik dengan motif planet Saturnus meledak, dan topi fedora yang bertengger dengan aneh di puncak tubuhnya yang berlendir.
+
+"Salam, Koordinator Djatmiko!" suara Zorp berdeguk dari sebuah alat penerjemah kecil yang melayang di dekat salah satu pseudopod-nya. "Saya sudah tidak sabar untuk merasakan 'sensasi eksotis' yang disebut... mi instan! Apakah benar benda itu dapat menyebabkan kebahagiaan transendental hanya dengan menambahkan air panas?"
+
+Di sebelahnya berdiri Duta Besar Plink dari Kristalis Prime, sosok tinggi kurus yang seluruhnya terbuat dari kristal bening yang berdenting lembut saat bergerak. Wajahnya—atau area yang paling mirip wajah—tidak menunjukkan ekspresi apa pun, tetapi getaran halus di kristalnya menunjukkan ketidaksenangan yang mendalam. Penerjemahnya, sebuah perangkat yang tertanam di dadanya yang berkilauan, berbicara dengan nada monoton yang sempurna: "Kami mencatat kelembaban atmosfer melebihi parameter kenyamanan yang ditentukan dalam Kontrak Tur Pasal 17, Ayat 3b. Kami menuntut penyesuaian segera atau kompensasi dalam bentuk silika murni."
+
+Djatmiko memasang senyum korporat terbaiknya, senyum yang telah dilatih berjam-jam di depan cermin dan terasa seperti meregangkan karet gelang yang terlalu kencang di wajahnya. "Selamat datang di Bumi, khususnya di Bekasi, Zorp yang terhormat, Duta Besar Plink yang mulia! Kelembaban ini adalah bagian dari 'pesona tropis otentik' kami. Dan ya, Zorp, mi instan adalah pengalaman yang... transformatif. Mari kita mulai tur 'Bekasi Heritage & Industrial Charm'!"
+
+## Pesona Urban dan Perangkap Chili
+
+Bus tur "Pesona Urban" adalah keajaiban rekayasa antarplanet yang disamarkan dengan buruk sebagai bus pariwisata biasa. Kursinya terbuat dari busa memori yang bisa menyesuaikan diri dengan anatomi non-humanoid, jendelanya adalah layar panorama yang bisa menampilkan pemandangan alternatif jika pemandangan sebenarnya (baca: kemacetan tak berujung) terlalu 'otentik' bagi beberapa klien, dan yang terpenting, dilengkapi dengan Peredam Emosi Eksperimental ZX-8000. Saat para turis—campuran beragam bentuk kehidupan dari berbagai sudut galaksi—naik, Djatmiko bisa merasakan medan peredam mulai aktif, sensasi samar seperti dengungan listrik statis di udara.
+
+"Perhentian pertama kita," Djatmiko mengumumkan melalui mikrofon, suaranya sedikit bergetar karena campuran antara kegugupan dan efek medan peredam, "adalah pusat kuliner kaki lima yang terkenal, di mana Anda dapat menyaksikan ritual manusia purba yang dikenal sebagai 'jajan'."
+
+Bus berhenti di dekat deretan gerobak makanan yang ramai. Aroma sate ayam, martabak, dan gorengan bercampur di udara lembap. Zorp Glorbax VII bergetar hebat karena kegembiraan. "Luar biasa! Begitu banyak molekul aroma yang kompleks! Apakah itu... saus pedas legendaris yang diceritakan dalam siaran realitas 'Chef Fana dari Bumi'?" Zorp menunjuk ke arah sebotol besar saus sambal merah menyala di salah satu gerobak.
+
+"Zorp, tunggu!" teriak Djatmiko, tetapi terlambat. Dengan kelincahan yang mengejutkan untuk gumpalan gelatin raksasa, Zorp meluncur keluar bus dan menuju gerobak siomay. Sebelum pedagang yang kebingungan itu bisa bereaksi, Zorp mencelupkan salah satu pseudopod-nya langsung ke dalam botol saus sambal.
+
+"Ah, gel penambah rasa!" seru Zorp dengan gembira melalui penerjemahnya, sambil mengangkat pseudopod yang kini berwarna merah menyala. "Teksturnya menarik! Sedikit... menggigit." Kemudian, ia mulai mengoleskan saus sambal itu ke seluruh tubuhnya, rupanya mengira itu adalah semacam lulur eksotis.
+
+Pedagang siomay menjerit. Beberapa turis alien lainnya mundur dengan ngeri (atau mungkin hanya kebingungan anatomi). Duta Besar Plink bergetar sedikit lebih keras. "Tindakan ini tidak tercakup dalam jadwal perjalanan. Apakah ini bagian dari 'interaksi budaya spontan' yang disebutkan dalam brosur?" tanya penerjemahnya dengan nada datar.
+
+Djatmiko merasakan kepanikan mulai naik. Dia mencoba menenangkan Zorp, menjelaskan perbedaan fundamental antara saus sambal dan pelembap tubuh, sambil secara bersamaan mencoba menenangkan pedagang siomay dengan menawarkan kompensasi dalam bentuk voucher IGGz (yang nilainya setara dengan tiga bungkus kerupuk). Saat itulah dia menyadari sesuatu yang aneh. Medan peredam emosi di bus seharusnya membuat semua orang tenang, atau setidaknya apatis. Tapi kepanikan Djatmiko terasa lebih tajam dari biasanya. Dan Zorp, bukannya tenang, malah tampak semakin bersemangat, memancarkan aura kegembiraan yang hampir... korosif.
+
+"Pak Djat," Bu Retno menghubunginya melalui komunikator internal. "Ada laporan dari bus. Medan ZX-8000 tampaknya bereaksi aneh terhadap... em, residu capsaicin di udara. Ada lonjakan emosi sporadis yang terdeteksi."
+
+"Lonjakan?" Djatmiko bergumam, sambil menyaksikan Zorp mencoba 'berbagi kegembiraan pedasnya' dengan mencoba memeluk tiang listrik. "Ini lebih seperti tsunami emosional!"
+
+Sementara itu, Duta Besar Plink telah mengeluarkan perangkat kristal kecil dan mulai memindai lingkungan. "Analisis awal menunjukkan tingkat kebisingan sekitar melebihi standar kenyamanan akustik antarplanet. Selain itu, getaran dari lalu lintas kendaraan roda dua menghasilkan frekuensi resonansi yang tidak menyenangkan. Kami secara resmi mengajukan keluhan." Perangkat di dada Plink mengeluarkan serangkaian nada tinggi yang berdengung. Tiba-tiba, kaca jendela sebuah toko kelontong di seberang jalan retak dan pecah berkeping-keping.
+
+"Duta Besar, mohon hentikan!" seru Djatmiko, kini terjebak di antara alien gelatin berlapis sambal dan diplomat kristal penghancur kaca. Ini baru perhentian pertama. Dia melirik Multi-Tool Universal di sakunya. Entah bagaimana, dia merasa benda aneh itu akan berguna hari ini, meski dia tidak tahu bagaimana caranya. Fokusnya terpecah antara menenangkan Plink yang mulai menyusun keluhan formal kedua tentang 'serpihan kaca yang tidak estetis' dan mencegah Zorp mencoba 'mencicipi' knalpot sepeda motor. Dia sama sekali tidak menyadari bahwa di dalam bus, medan emosi yang rusak mulai menciptakan koktail psikoaktif yang sangat aneh di antara para penumpang alien lainnya.
+
+## Batik, Wax, dan Wahyu Indigo
+
+Kembali di kantor pusat IGGz Bekasi, Bu Retno menangani krisisnya sendiri dengan ketenangan yang hanya bisa dicapai oleh seseorang yang telah melihat departemen akuntansi mencoba mengklaim pajak atas lubang hitam mini sebagai 'biaya operasional tak terduga'. Sebuah koper milik turis Grungorian (spesies yang terkenal pelupa dan memiliki kecenderungan untuk membawa pulang suvenir berbahaya) tertinggal dan secara tidak sengaja terkirim ke bagian surat. Koper itu berisi 'Bola Salju Singularitas Kuantum', sebuah suvenir populer di Pasar Gelap Cygnus X-1, yang sekarang menyebabkan waktu berjalan mundur di sekitar mesin fotokopi dan membuat kalender di dinding menampilkan tanggal dari minggu depan.
+
+"Ya, Pak Pos," kata Bu Retno ke telepon dengan sabar. "Tidak, Bapak tidak mengalami deja vu. Mesin fotokopi memang baru saja mengeluarkan salinan laporan besok. Mohon abaikan saja dan letakkan paket mencurigakan itu di Wadah Penahanan Sementara Kelas-3. Yang di sebelah pot tanaman lidah mertua." Dia menutup telepon dan membuat catatan: 'Pesan memo pengingat: Jangan menyimpan singularitas kuantum di dekat peralatan kantor.' Baginya, ini hanyalah Selasa sore yang sedikit lebih merepotkan dari biasanya.
+
+Sementara itu, bus "Pesona Urban", dengan Zorp yang sudah dibersihkan (meski masih sedikit berbau cabai) dan Duta Besar Plink yang ditenangkan dengan janji akses eksklusif ke data seismik lokal, melanjutkan perjalanan menuju perhentian berikutnya: sebuah sanggar batik tradisional. Sanggar itu dipilih karena dianggap 'aman secara budaya' dan 'minim potensi ledakan spontan'. Perkiraan yang, seperti kebanyakan perkiraan IGGz, sangat optimis.
+
+Saat bus memasuki halaman sanggar yang teduh, medan ZX-8000, yang kini diperparah oleh getaran jalan berlubang dan sisa-sisa euforia pedas Zorp, mulai mencapai puncaknya. Di dalam bus, suasana berubah menjadi rollercoaster emosi yang aneh. Satu alien mirip kadal tiba-tiba menangis tersedu-sedu melihat motif awan mega mendung, sementara sekelompok turis berbentuk gas dari Nebula Kepiting mulai tertawa histeris tanpa alasan yang jelas setiap kali bus melewati polisi tidur.
+
+Djatmiko, yang sebagian besar perhatiannya masih terfokus pada potensi keluhan lanjutan dari Duta Besar Plink, tidak sepenuhnya menyadari kekacauan psikis yang membekas di belakangnya. Dia memimpin rombongan masuk ke sanggar, di mana seorang pengrajin batik tua yang ramah mulai menjelaskan proses pembuatan batik tulis.
+
+"Setiap titik, setiap garis, memiliki makna," jelas pengrajin itu, sambil menunjukkan kain mori yang sedang dicanting. "Ini adalah proses yang membutuhkan kesabaran, ketelitian, dan..."
+
+Penjelasannya terputus oleh Duta Besar Plink. Medan emosi yang tidak stabil, dikombinasikan dengan paparan mendadak pada pola geometris yang kompleks, tampaknya telah memicu respons estetika yang ekstrem. "Pola ini!" seru penerjemah Plink, nadanya tidak lagi monoton tetapi bergetar karena kemarahan kristal yang baru ditemukan. "Asimetri yang mengerikan! Penggunaan ruang negatif yang serampangan! Ini adalah penghinaan terhadap Prinsip Harmoni Universal Keempat! Ini melanggar Kodeks Estetika Antargalaksi Pasal 9!" Getaran Plink semakin kuat, menyebabkan lampu gantung di sanggar berayun berbahaya.
+
+Sebelum Djatmiko bisa menenangkan sang Duta Besar yang tiba-tiba menjadi kritikus seni yang fanatik, gelombang emosi lain menyapu bus—kali ini, euforia murni. Zorp Glorbax VII, yang tampaknya paling rentan terhadap lonjakan positif, tiba-tiba merasakan gelombang kebahagiaan yang tak tertahankan saat melihat tong besar berisi lilin (wax) panas yang digunakan untuk membatik.
+
+"Luar biasa! Cairan keemasan hangat!" seru Zorp, matanya (atau bagian tubuh yang paling mirip mata) berbinar-binar. "Ini pasti ritual pemurnian kebahagiaan yang paling ultim! Aku harus mengalaminya!"
+
+Dengan teriakan gembira yang basah dan berdeguk, Zorp melompat ke arah tong lilin panas.
+
+Kekacauan total meletus. Pengrajin batik menjerit. Turis alien lainnya bereaksi sesuai dengan lonjakan emosi acak mereka—beberapa panik, beberapa mencoba menari tango dengan rak kain batik, satu mencoba bernegosiasi harga canting dengan menggunakan bahasa isyarat yang melibatkan terlalu banyak tentakel. Djatmiko merasa dunianya runtuh. Di satu sisi, Duta Besar Plink mengancam akan mengeluarkan sanksi artistik terhadap Bumi. Di sisi lain, maskot gelatin tur mereka akan segera menjadi lilin aroma cabai raksasa.
+
+Dalam momen kepanikan absolut itulah, sesuatu dalam otak Djatmiko yang terlalu banyak bekerja akhirnya terkunci pada tempatnya. Atau mungkin itu hanya efek medan emosi yang bocor. Dia melihat tong lilin panas, Duta Besar Plink yang gemetar karena kemarahan estetika, Zorp yang nyaris celaka, dan Multi-Tool Universal seri GZK di tangannya. Alat itu terasa hangat—atau mungkin hanya tangannya yang berkeringat. Tanpa berpikir, dia mulai memutar salah satu tonjolan aneh pada alat itu.
+
+Ada suara mendesis keras dari unit AC bus yang diparkir di luar. Alih-alih menonaktifkan medan emosi (yang mungkin merupakan fungsi yang dimaksudkan dari salah satu pengaturan alat itu), Djatmiko secara tidak sengaja telah melakukan sesuatu yang jauh lebih absurd. Dia telah merutekan ulang sistem pendingin udara bus, menyedot udara dari luar, melewatkannya melalui tong-tong pewarna batik indigo yang ada di dekatnya, dan menyemprotkannya kembali ke dalam bus dengan kekuatan penuh.
+
+Semprotan halus berwarna nila memenuhi interior bus. Para turis alien, yang masih terjebak dalam badai emosi mereka, tiba-tiba diselimuti kabut biru yang menenangkan. Duta Besar Plink, yang sebagian tubuh kristalnya kini berwarna biru lembut, berhenti bergetar. Matanya (atau yang tampak seperti mata) menatap pola nila yang terbentuk di dinding bus dengan ekspresi yang bisa diartikan sebagai... penghargaan?
+
+Zorp, yang hanya beberapa senti dari permukaan lilin panas, terhenti oleh semprotan dingin dan warna baru yang tiba-tiba menyelimutinya. Dia menatap tubuhnya yang kini berbelang-belang biru dan oranye, lalu ke arah kekacauan di sanggar. "Wow," gumam penerjemahnya, nadanya kembali normal. "Sungguh... pertunjukan seni pertunjukan yang mendalam dan imersif! Sangat meta! Apakah ini bagian dari paket 'Kejutan Budaya Tak Terduga'?"
+
+Medan emosi ZX-8000, yang tampaknya bingung oleh intervensi pewarna yang tiba-tiba, berkedip beberapa kali dan mati total. Keheningan yang aneh (kecuali suara dengungan samar dari AC yang kini menyemprotkan udara berwarna nila) turun di sanggar dan di dalam bus. Para turis alien lainnya, kini berwarna biru sebagian, saling memandang dengan bingung, seolah baru saja terbangun dari mimpi yang sangat aneh.
+
+Pengrajin batik menatap Djatmiko, lalu ke bus yang kini menyerupai instalasi seni avant-garde, lalu kembali ke Djatmiko, mulutnya ternganga.
+
+Djatmiko merapikan kemejanya yang sedikit ternoda nila. Dia mengambil napas dalam-dalam, menghirup aroma indigo dan ozon samar. "Tentu saja," katanya dengan suara yang gemetar namun penuh keyakinan palsu. "Ini adalah puncak dari tur kita: 'Intervensi Artistik Spontan Menggunakan Elemen Lokal'. Bagian dari upaya kami untuk memberikan pengalaman lintas budaya yang benar-benar tak terlupakan." Dia menghindari tatapan Duta Besar Plink, yang kini tampak sedang merenungkan pola nila di lengannya dengan minat yang tidak wajar.
+
+## Laporan Selasa dan Pesanan Mi Instan
+
+Laporan tur yang ditulis Djatmiko malam itu adalah sebuah mahakarya fiksi korporat. Insiden saus sambal diubah menjadi "demonstrasi interaktif bumbu lokal dengan partisipasi antusias". Keluhan Duta Besar Plink tentang kebisingan dan getaran menjadi "umpan balik berharga mengenai optimalisasi pengalaman sensorik". Ancaman sanksi artistik dan hampir-immolasi-lilin di sanggar batik secara ajaib berubah menjadi "puncak acara berupa pertunjukan seni instalasi dadakan yang mengeksplorasi tema transformasi budaya melalui medium warna dan suhu, menghasilkan skor kepuasan 'Kejutan Artistik Tak Terduga' yang luar biasa". Tidak ada satu kata pun yang menyebutkan medan emosi yang rusak atau Multi-Tool Universal yang disalahgunakan.
+
+Bu Retno menerima laporan itu keesokan paginya tanpa komentar, hanya menambahkan cap "DISETUJUI" dengan kekuatan yang cukup untuk membuat mejanya bergetar sedikit, sebelum memasukkannya ke dalam laci berlabel "Insiden Bekasi: Selasa". Dia kemudian kembali menyusun memo tentang penggunaan singularitas kuantum yang bertanggung jawab di tempat kerja.
+
+Sore harinya, sebuah pesan holografik muncul di meja Djatmiko. Itu adalah CEO Agung Perkasa, tersenyum lebar dengan latar belakang pantai tropis yang jelas merupakan hasil green screen murahan. "Djatmiko, kerja bagus! Laporan tur Glorbon-Kristalis sungguh menginspirasi! Metrik 'Intervensi Artistik Spontan' kita melonjak 150%! Teruskan kerja bagusmu dalam menampilkan keajaiban Bekasi yang unik ke seluruh galaksi!" Hologram itu berkedip dan menghilang, meninggalkan Djatmiko dalam keheningan kantornya yang berbau samar disinfektan dan keputusasaan birokratis.
+
+Dia menatap layar komputernya yang menampilkan formulir baru: Aplikasi Izin Pendaratan Darurat untuk Kapal Kargo Reptilian yang mengalami 'masalah mesin warp minor' di atas Gerbang Tol Cibitung. Dia menghela napas.
+
+Tiba-tiba, komunikator mejanya berbunyi. Itu Bu Retno. "Pak Djat, ada pesanan masuk melalui saluran komunikasi subruang. Atas nama Zorp Glorbax VII. Dia memesan lima ratus bungkus mi instan rasa kari ayam untuk dikirim ke alamat kantor ini. Segera."
+
+Djatmiko memejamkan matanya. Dia bisa membayangkan Zorp di suatu tempat di Glorbon-9, bergetar gembira menunggu kiriman mi instannya. Dia bisa membayangkan Duta Besar Plink sedang menulis makalah akademis tentang 'Implikasi Estetika Pewarna Indigo Terestrial pada Struktur Kristal Non-Organik'. Dia bisa membayangkan Multi-Tool Universal di sakunya berdenyut samar.
+
+Dia membuka matanya. Di luar jendela, matahari terbenam di atas cakrawala Bekasi, mewarnai langit dengan nuansa oranye dan ungu yang anehnya mengingatkannya pada Zorp dan semprotan indigo. Mungkin, pikirnya dengan lelah, sambil meraih formulir pendaratan darurat, ini memang hanyalah Selasa biasa di InterGalakTikGetawayz. Setidaknya sampai pesanan mi instan itu tiba.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a traditional Indonesian batik workshop. A giant, bright orange gelatinous alien (Zorp) covered in red chili paste and streaks of indigo dye is joyfully reaching for a large vat of hot wax. A tall, crystalline alien (Ambassador Plink), also splattered with indigo dye, is angrily gesturing at a batik cloth while emitting faint resonant pulses that crack nearby pottery. A stressed Indonesian middle manager (Pak Djatmiko) in a slightly dye-stained shirt stands amidst the chaos, holding a bizarre multi-tool, looking utterly overwhelmed. In the background, other bizarrely shaped aliens react with a mix of confusion, panic, and random bursts of emotion (one weeping, one laughing hysterically). The air is filled with a fine mist of indigo dye sprayed from a nearby tour bus AC unit."

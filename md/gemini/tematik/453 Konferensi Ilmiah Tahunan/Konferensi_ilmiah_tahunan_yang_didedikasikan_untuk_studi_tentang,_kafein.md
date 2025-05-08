@@ -1,0 +1,109 @@
+# Getaran Sendok Teh Perak di Simposium Stimulan
+
+## Selamat Datang di Episentrum Kegelisahan
+
+Bartholomew Quill, seorang pria yang karier jurnalistiknya lebih mirip serangkaian kesalahpahaman yang dibayar rendah daripada panggilan jiwa, mendapati dirinya berdiri di lobi Hotel Grandiloquent. Hotel itu sendiri tampak seperti dibangun oleh seorang arsitek yang baru saja menenggak tiga teko kopi tubruk pekat dan kemudian memutuskan bahwa gaya Barok dan Art Deco bisa kawin silang secara harmonis jika cukup banyak pilar emas imitasi yang dilibatkan. Udara berbau campuran aneh antara pembersih lantai aroma pinus, keputusasaan halus, dan, yang paling dominan, aroma kopi sangrai yang begitu kuat hingga terasa seperti menampar molekul udara lainnya agar menyingkir.
+
+Ini adalah hari pertama Simposium Tahunan ke-73 tentang Implikasi Neuro-Molekuler dan Sosio-Kultural Senyawa 1,3,7-Trimetilxantin, sebuah nama yang begitu panjang dan penting sehingga para pesertanya, dalam efisiensi khas akademis (atau mungkin hanya karena terlalu gelisah untuk mengucapkan semuanya), menyingkatnya menjadi STIMULAN-73. Tema tahun ini, seperti tujuh puluh dua tahun sebelumnya, adalah kafein.
+
+Bartholomew, atau Barty seperti yang lebih suka dipanggil oleh ibunya (dan tidak seorang pun di lingkungan profesional), ditugaskan oleh editornya di "Sains Mingguan yang Mungkin Anda Baca Jika Tidak Ada Lagi yang Bisa Dilakukan" untuk meliput acara tersebut. Editornya, seorang pria bernama Cecil yang komunikasinya sebagian besar terdiri dari geraman dan memo bernoda kopi, hanya berkata, "Liput konferensi kopi itu. Jangan kembali tanpa cerita yang membuat orang merasa lebih pintar atau setidaknya lebih terjaga." Barty menduga Cecil lebih tertarik pada kemungkinan mendapatkan sampel kopi gratis daripada nilai berita sebenarnya.
+
+Barty sendiri bukan penggemar berat kafein. Secangkir teh di pagi hari sudah cukup baginya. Kerumunan di lobi, bagaimanapun, adalah spesies yang berbeda. Mereka bergerak dengan kecepatan yang tidak wajar, mata mereka berbinar dengan intensitas yang biasanya hanya terlihat pada tupai yang baru saja menemukan timbunan kacang seukuran truk gandeng. Percakapan terjadi dalam ledakan-ledakan cepat, penuh dengan istilah-istilah seperti "agonis reseptor adenosin," "metabolisme sitokrom P450," dan "dampak fluktuasi harga biji robusta pada kecemasan perkotaan." Barty merasa seperti siput yang secara tidak sengaja tersesat ke arena balap Formula Satu.
+
+Dia mengambil lencana namanya dari meja registrasi yang dijaga oleh seorang wanita bernama Agnes Percolata. Agnes memiliki senyum tegang dan mata yang berkedut secara berkala, seolah-olah dia secara pribadi bertanggung jawab untuk menjaga agar seluruh bangunan tidak bergetar lepas dari fondasinya karena energi kolektif para delegasi. Di lencana Barty tertulis "Bartholomew Quill - Media (Amatir?)" Tanda tanya itu mungkin ditambahkan oleh Cecil sebagai lelucon, atau mungkin oleh sistem pencetakan lencana yang merasakan ketidakamanan Barty.
+
+"Selamat datang di STIMULAN-73, Tuan Quill," kata Agnes, suaranya sedikit bergetar. "Mesin kopi gratis ada di sebelah sana. Silakan ambil sebanyak yang Anda mau. Sungguh. Kami punya banyak. Terlalu banyak, mungkin." Ada nada keputusasaan dalam tawaran itu.
+
+Merasa terintimidasi dan kalah jumlah oleh para intelektual hiperaktif ini, Barty memutuskan bahwa cara terbaik untuk berbaur adalah dengan mengikuti arus. Atau lebih tepatnya, mengikuti aliran kafein. Dia menuju barisan mesin kopi berkilauan yang tampak lebih canggih daripada panel kontrol pesawat ulang-alik. Ada espresso, doppio, lungo, ristretto, macchiato, latte, cappuccino, flat white, cold brew, nitro cold brew, dan sesuatu yang disebut "Nebula Kafein Kosmik" yang mengeluarkan uap berwarna ungu samar. Barty, yang pengetahuannya tentang kopi terbatas pada "hitam" atau "pakai susu," menekan tombol acak dan mendapatkan secangkir cairan hitam pekat yang berbau seperti ambisi yang terbakar. Dia menyesapnya. Rasanya seperti disambar petir cair. Matanya melebar. Mungkin Cecil ada benarnya.
+
+## Parade Para Profesor Penuh Energi
+
+Ruang konferensi utama, Aula Atom Berdenyut, dipenuhi delegasi yang gelisah. Kursi-kursi tampak bergetar pelan. Pembicara pertama adalah Profesor Quentin Quibble, seorang pria dengan dasi kupu-kupu yang sedikit miring dan kebiasaan mondar-mandir secepat kolibri yang terlambat rapat. Presentasinya berjudul "Pengaruh Kafein pada Pola Migrasi Siput Taman di Lingkungan Perkotaan Simulasi: Sebuah Studi Longitudinal Tiga Minggu." Barty mencoba mencatat, tetapi penanya terasa bergerak terlalu lambat. Kata-kata Profesor Quibble meluncur begitu cepat, dipenuhi data dan grafik yang berkedip-kedip di layar raksasa di belakangnya. Barty hanya berhasil menulis: "Siput... kafein... lebih cepat? Atau hanya lebih bingung? Perlu kopi lagi."
+
+Dia menyelinap keluar untuk mengisi ulang cangkirnya. Kali ini dia mencoba "Ledakan Fajar Ganda." Rasanya lebih kuat dari yang pertama. Kembali ke kursinya, dia mendapati pikirannya berpacu. Dia mulai melihat hubungan antara pola di karpet dan teori dawai. Dia merasa yakin bisa menyelesaikan teka-teki silang koran pagi hanya dengan melihatnya.
+
+Pembicara berikutnya adalah Dr. Seraphina Spark, seorang ahli neurokimia dengan rambut berdiri tegak seolah-olah dia baru saja memasukkan jarinya ke stopkontak. Topiknya adalah "Memetakan Jalur Dopaminergik yang Diinduksi Kafein pada Tikus Laboratorium Menggunakan Topi EEG Miniatur Buatan Sendiri." Presentasinya melibatkan video tikus yang memakai topi kecil berkabel dan berlarian di labirin dengan kecepatan luar biasa. Beberapa delegasi tampak mencatat dengan penuh semangat, yang lain hanya mengangguk-angguk dengan cepat, mata mereka terpaku pada layar. Barty merasa simpati pada tikus-tikus itu. Dia tahu persis bagaimana perasaan mereka.
+
+Namun, bintang sesungguhnya dari konferensi ini, pusat gravitasi di galaksi kafein ini, tidak diragukan lagi adalah Profesor Agitated von Jitterheim. Seorang legenda di bidang studi kafein (bidang yang, harus diakui, cukup sempit tetapi diperebutkan dengan sengit), Von Jitterheim adalah seorang pria tua dengan janggut putih liar yang tampak bergetar selaras dengan seluruh tubuhnya. Dia membawa aura kekacauan ilmiah yang nyaris tak terkendali. Dan dia selalu, selalu, membawa sebuah sendok teh perak antik yang tampak aneh. Sendok itu berkilauan di bawah lampu sorot saat dia mengaduk cangkir kopinya yang entah keberapa dengan gerakan cepat dan berirama.
+
+Barty memperhatikan sendok itu. Itu tidak seperti sendok teh biasa. Pegangannya diukir dengan pola geometris yang rumit, dan mangkuk sendoknya tampak sedikit lebih dalam, dengan kilau yang hampir cair. Aneh, pikir Barty, yang kini pikirannya bekerja pada kecepatan yang membuatnya curiga dia mungkin bisa mendengar warna. Kenapa membawa sendok sendiri ke konferensi?
+
+Von Jitterheim naik ke panggung diiringi tepuk tangan meriah (dan sedikit tidak sinkron). Judul presentasinya cukup sederhana: "Kafein: Lebih Dari Sekadar Bangun Pagi." Dia berbicara dengan aksen Eropa Timur yang kental dan antusiasme yang menular, mondar-mandir, mengayunkan lengannya, sesekali berhenti untuk menyesap kopinya (diaduk dengan sendok peraknya, tentu saja). Teorinya semakin lama semakin liar. Dia mengklaim telah menemukan bukti bahwa kafein tidak hanya meningkatkan kewaspadaan tetapi juga memungkinkan komunikasi telepati tingkat rendah dengan tanaman hias. Dia berbicara tentang "resonansi kafein kuantum" dan kemungkinan menggunakan biji kopi sebagai sumber energi terbarukan.
+
+Di tengah-tengah penjelasan tentang bagaimana struktur molekul kafein mirip dengan cetak biru miniatur alam semesta, dia berhenti, menatap tajam ke arah penonton. "Tapi," katanya, suaranya turun menjadi bisikan konspiratif, "ada kekuatan di luar sana yang tidak ingin kita mengetahui kebenaran penuh tentang kafein! Mereka ingin kita tetap puas dengan latte vanila kita!"
+
+Barty mencatat dengan panik: "Von Jitterheim - gila? Jenius? Tanaman bicara? Konspirasi latte? Perlu kopi ketiga."
+
+Di sisi lain ruangan, Barty melihat seorang wanita duduk dengan tenang, kontras sekali dengan keriuhan di sekitarnya. Dia tampak tenang, hampir damai. Lencananya bertuliskan "Dr. Decaffia Bland - Departemen Studi Paradoks." Barty kemudian mengetahui bahwa Dr. Bland adalah salah satu ahli terkemuka dunia tentang efek fisiologis kafein, tetapi ironisnya, dia sangat alergi terhadapnya. Dia menghadiri konferensi ini setiap tahun, katanya, "untuk mengamati spesimen di habitat aslinya." Dia menyesap teh herbal dengan tenang.
+
+## Krisis di Stasiun Pengisian Bahan Bakar
+
+Hari kedua dimulai dengan tingkat energi yang lebih tinggi. Barty, setelah malam yang gelisah dipenuhi mimpi tentang rumus kimia menari dan biji kopi raksasa mengejarnya, memutuskan untuk mencoba "Nebula Kafein Kosmik." Itu adalah kesalahan. Cairan ungu itu terasa seperti menenggak baterai 9 volt yang dicampur dengan glitter dan harapan palsu. Dunianya kini tampak bergetar di tepian.
+
+Fokus konferensi hari itu adalah perdebatan sengit antara Profesor von Jitterheim dan rival abadinya, Dr. Armand Ampere, seorang pria Prancis yang ramping dengan kumis terpelihara rapi dan keyakinan mutlak pada superioritas espresso dibandingkan metode penyeduhan lainnya. Mereka berdebat tentang dosis kafein optimal untuk meningkatkan kinerja kognitif pada marmut Andes – sebuah topik yang tampaknya sangat penting bagi semua orang di ruangan itu kecuali Barty, yang kini lebih sibuk mencoba fokus pada satu titik di dinding agar ruangan berhenti berputar.
+
+Von Jitterheim, dengan sendok peraknya berkedip-kedip saat dia memberi isyarat, bersikeras pada dosis mikro yang diberikan melalui tetesan intravena yang disinkronkan dengan siklus bulan. Dr. Ampere, dengan cemoohan Galia yang khas, mengusulkan semprotan hidung espresso terkonsentrasi. Argumen mereka menjadi semakin panas, melibatkan grafik yang rumit, kutipan dari penyair yang tidak jelas, dan tuduhan pribadi tentang metode penelitian masing-masing.
+
+Sementara para raksasa intelektual ini berbenturan, sesuatu yang jauh lebih penting sedang terjadi di sudut ruangan, hampir tanpa disadari. Mesin Espresso Primadona 9000, permata mahkota dari armada kopi konferensi, mesin yang menjadi sumber sebagian besar bahan bakar cair para delegasi, mulai mengeluarkan suara-suara aneh. Desisan biasa berubah menjadi batuk serak, diikuti oleh bunyi gerinda yang tidak menyenangkan. Agnes Percolata, dengan indra keenamnya untuk bencana kafein yang akan datang, bergegas mendekat. Dia menekan beberapa tombol, memutar beberapa kenop, dan menepuk sisi mesin dengan lembut, seperti mencoba menenangkan kuda yang ketakutan.
+
+"Hanya sedikit rewel," gumamnya pada delegasi terdekat yang mulai tampak cemas. "Mungkin terlalu banyak bekerja."
+
+Tapi Mesin Primadona 9000 tidak hanya rewel. Itu sedang sekarat. Dengan letupan terakhir yang menyedihkan dan semburan uap yang berbau seperti logam terbakar dan mimpi yang hancur, mesin itu mati. Lampu indikatornya meredup. Keheningan yang mengerikan turun di sudut ruangan itu, menyebar seperti noda kopi di taplak meja putih.
+
+Perdebatan marmut Andes berhenti tiba-tiba. Semua mata tertuju pada mesin yang sekarang diam. Sesaat, tidak ada yang bergerak. Kemudian, gumaman pelan dimulai, tumbuh menjadi dengungan kecemasan kolektif. Mesin utama rusak? Di STIMULAN-73? Ini bukan sekadar ketidaknyamanan; ini adalah krisis peradaban.
+
+"Tidak, tidak, tidak," bisik Agnes, wajahnya pucat. "Ini tidak mungkin terjadi."
+
+Barty, yang kini beroperasi pada tingkat kewaspadaan yang membuatnya merasa bisa melihat atom individu menari di udara, merasakan gelombang kepanikan yang dingin (ironisnya) menyapu dirinya. Laporan Cecil tidak akan bagus jika sumber kopi gratis utama mengering. Lebih buruk lagi, dia mulai merasakan efek "Nebula Kafein Kosmik" memudar, digantikan oleh jurang kelelahan yang menganga. Dia perlu kopi. Sekarang.
+
+## Kegilaan dan Sendok Teh yang Hilang
+
+Kekacauan meletus. Para ilmuwan yang biasanya rasional mulai bertingkah seperti karakter dalam drama absurd. Ada yang mencoba "menghidupkan kembali" mesin dengan menepuk-nepuknya dan membisikkan dorongan ilmiah. Yang lain membentuk komite darurat dadakan untuk menyelidiki kemungkinan sabotase. Teori konspirasi beterbangan lebih cepat dari elektron dalam akselerator partikel:  
+"Ini pasti ulah lobi teh!"  
+"Tidak, ini Big Decaf! Mereka selalu iri!"  
+"Saya menyalahkan Dr. Ampere! Dia tidak pernah menyukai Primadona 9000, dia bilang portafilter-nya tidak otentik!"  
+"Mungkin ini efek samping dari 'resonansi kafein kuantum' Von Jitterheim?"
+
+Profesor von Jitterheim sendiri tampak sangat tertekan. Dia mondar-mandir di dekat mesin yang rusak, janggutnya bergetar hebat. Dia bergumam tentang "entropi termodinamika tak terhindarkan" dan "konsekuensi kosmik dari aliran kafein yang terganggu." Barty memperhatikannya, pikirannya yang hiperaktif mencoba menyusun kepingan-kepingan teka-teki yang mungkin bahkan tidak ada.
+
+Kemudian, Von Jitterheim menepuk sakunya. Ekspresi panik melintas di wajahnya, lebih nyata daripada kepanikan tentang mesin kopi. "Sendok saya!" serunya, suaranya pecah. "Sendok perak saya! Di mana itu?"
+
+Sebuah pencarian panik pun dimulai, kali ini bukan untuk kafein, tetapi untuk sendok teh perak Profesor von Jitterheim. Para delegasi, yang putus asa mencari pengalih perhatian dari krisis eksistensial (tanpa kafein) mereka, mulai merangkak di bawah meja, memeriksa pot tanaman, dan bahkan saling menggeledah dengan kecurigaan yang baru ditemukan.
+
+Barty, dalam kabut kafeinnya, merasa seperti detektif dalam film noir yang sangat aneh. Semua orang adalah tersangka. Setiap bayangan menyimpan petunjuk. Dia ingat melihat sendok itu terakhir kali... di mana ya? Ah, ya, Von Jitterheim menggunakannya untuk mengaduk kopinya tepat sebelum naik ke panggung untuk perdebatan marmut. Mungkinkah dia meninggalkannya di podium? Atau apakah seseorang mengambilnya?
+
+Dia bergegas ke podium, menabrak beberapa ahli fisika teoretis yang sedang memperdebatkan kemungkinan sendok itu tergelincir ke dimensi lain. Tidak ada sendok di podium. Tapi ada sesuatu yang lain. Sebuah catatan kecil, ditulis dengan tulisan tangan yang rapi dan tenang, terselip di bawah mikrofon. Bunyinya:
+
+Profesor von Jitterheim,  
+Dengan segala hormat, properti Anda yang berkilauan ditemukan di dekat unit kondensator fluks Mesin Primadona 9000. Tampaknya menjadi penyebab utama penyumbatan partikulat halus yang menyebabkan kegagalan katastrofik. Sendok tersebut kini aman dalam tahanan saya untuk analisis lebih lanjut.  
+Hormat saya,  
+Dr. Decaffia Bland.  
+P.S. Mungkin lain kali pertimbangkan untuk menggunakan pengaduk plastik sekali pakai yang disediakan? Jauh lebih tidak mungkin menyebabkan keruntuhan infrastruktur kafein.
+
+Barty menatap catatan itu. Dr. Bland? Si pendiam yang alergi kafein? Dialah yang menemukan sendok itu? Dan sendok itu... penyebab kerusakan? Pikiran Barty berputar lebih kencang. Ini terlalu rapi. Terlalu sederhana. Atau mungkin... terlalu rumit? Apakah Dr. Bland menyabotase mesin itu sendiri, menggunakan sendok Von Jitterheim sebagai kambing hitam? Atau apakah Von Jitterheim, dalam kegelisahannya yang legendaris, secara tidak sengaja menjatuhkan sendok kesayangannya ke dalam perut mesin yang rumit?
+
+Dia melihat sekeliling. Von Jitterheim masih panik mencari sendoknya. Dr. Bland duduk dengan tenang di sudut, menyesap teh herbalnya, dengan tatapan penuh teka-teki. Agnes Percolata sedang berbicara di telepon dengan nada putus asa, mungkin mencoba memesan armada truk kopi darurat. Para delegasi lainnya terbagi antara keputusasaan dan perdebatan sengit tentang siapa yang harus disalahkan.
+
+Barty merasa sebuah cerita terbentuk di benaknya. Bukan cerita yang diminta Cecil, mungkin, tapi cerita yang jauh lebih aneh dan lebih menarik. Cerita tentang obsesi, kekacauan, sendok teh perak misterius, dan kerapuhan peradaban modern ketika pasokan kafeinnya terancam. Dia mulai menulis, jari-jarinya terbang di atas keyboard laptopnya, didorong oleh sisa-sisa terakhir "Nebula Kafein Kosmik" dan adrenalin murni dari absurditas situasi. Dia tidak yakin lagi apa yang nyata dan apa yang hanya halusinasinya yang diinduksi kafein, tetapi dia tidak peduli. Ini adalah jurnalisme. Semacam.
+
+## Resolusi Beruap dan Laporan yang Meragukan
+
+Kebenaran, seperti yang sering terjadi dalam urusan manusia (dan terutama urusan yang melibatkan stimulan tingkat tinggi), ternyata agak membosankan dan jauh lebih tidak konspiratif daripada yang dibayangkan Barty dalam keadaan hiper-kafeinnya.
+
+Dr. Decaffia Bland, dengan ketenangannya yang tak tergoyahkan, menjelaskan kepada Agnes Percolata (dan kemudian kepada komite darurat yang masih berdebat) bahwa dia kebetulan berada di dekat mesin ketika mulai rusak. Dengan mata terlatihnya untuk detail mekanis (rupanya, mempelajari efek kafein juga melibatkan pemahaman tentang mesin yang menyajikannya), dia melihat kilatan perak di dekat ventilasi intake. Dengan hati-hati, menggunakan penjepit panjang yang selalu dibawanya untuk "studi lapangan tak terduga," dia mengambil objek tersebut: sendok teh Profesor von Jitterheim. Analisis cepat (visual, tentu saja, karena dia tidak ingin menyentuhnya terlalu lama) menunjukkan residu kopi bubuk halus yang menempel di ukiran rumitnya, konsisten dengan jatuh ke dalam hopper biji kopi dan kemudian tersedot ke mekanisme internal.
+
+Profesor von Jitterheim, ketika dihadapkan dengan bukti ini (dan sendoknya yang berharga dikembalikan, meskipun sedikit tergores), menjadi sangat malu. Dia mengakui bahwa dalam kegembiraannya selama perdebatan marmut, dia mungkin telah mengayunkan sendoknya sedikit terlalu antusias di dekat mesin. "Mungkin... mungkin aku sedikit... bersemangat," gumamnya, pipinya memerah di balik janggutnya yang bergetar.
+
+Agnes Percolata, dengan kelegaan yang luar biasa, berhasil menghubungi teknisi darurat (yang untungnya juga pecandu kopi dan memahami urgensi situasi). Teknisi itu tiba dalam waktu singkat, membersihkan penyumbatan sendok teh, mengganti beberapa gasket yang putus asa, dan dalam waktu satu jam, Mesin Espresso Primadona 9000 kembali hidup dengan dengungan yang meyakinkan. Sorak-sorai (sedikit serak karena kurang kafein) meletus di Aula Atom Berdenyut. Antrean segera terbentuk kembali, lebih panjang dan lebih putus asa dari sebelumnya. Keseimbangan alam semesta STIMULAN-73 telah dipulihkan.
+
+Barty Quill menyaksikan semua ini terungkap dengan perasaan campur aduk antara kekecewaan (tidak ada konspirasi!) dan kelegaan (kopi kembali!). Namun, laporan yang akhirnya dia kirimkan ke Cecil sangat berbeda dari kenyataan yang agak antiklimaks ini. Didorong oleh sisa-sisa terakhir efek kafein dan keinginan bawah sadar untuk membuat hidupnya tampak lebih menarik, narasi Barty melukiskan gambaran yang jauh lebih dramatis.
+
+Dalam versinya, Profesor von Jitterheim bukanlah ilmuwan tua yang kikuk, melainkan seorang jenius eksentrik yang sendok peraknya bukan sekadar sendok, tetapi "Kunci Osilasi Kuantum" yang secara tidak sengaja mengaktifkan protokol keamanan tersembunyi di mesin kopi, sebuah protokol yang dirancang untuk mencegah "singularitas kafein." Dr. Decaffia Bland bukanlah pengamat yang tenang, tetapi agen ganda misterius (mungkin bekerja untuk Big Tea?) yang mencoba mencuri teknologi sendok itu. Krisis ini, menurut laporan Barty, hanya dapat diatasi melalui intervensi heroik dari... yah, dia tidak secara eksplisit menyebut dirinya sendiri, tetapi dia sangat menyiratkan bahwa seorang jurnalis sains muda yang pemberani dan sangat waspada (dirinya sendiri) memainkan peran penting dalam mengungkap kebenaran dan memandu para ilmuwan yang panik menuju solusi. Laporannya diakhiri dengan kalimat: "Dan demikianlah, di jantung badai stimulan, keseimbangan dipulihkan, bukan hanya oleh teknologi, tetapi oleh semangat keingintahuan manusia yang tak henti-hentinya... dan mungkin sedikit bantuan dari secangkir espresso yang sangat kuat."
+
+Cecil, yang hanya membaca paragraf pertama dan terakhir sebelum menuntut sampel kopi gratis, secara mengejutkan menyukai cerita itu. "Bagus, Quill," geramnya melalui telepon. "Kedengarannya penting. Dan membuatku ingin kopi. Kirimkan aku beberapa 'Nebula Kosmik' itu."
+
+Barty menutup telepon, menatap cangkir kosongnya. Dia merasa lelah sampai ke tulang, otaknya seperti spons yang diperas. Konferensi akan berakhir besok, dan dia tidak sabar untuk kembali ke kehidupan normalnya yang membosankan dan bebas kafein berlebihan. Tapi saat dia melihat para delegasi yang sekarang puas menyeruput kopi mereka, mata mereka kembali berbinar, dia tidak bisa menahan senyum kecil. Itu adalah pengalaman yang aneh, melelahkan, dan benar-benar absurd. Dan entah bagaimana, rasanya sangat pas untuk dunia yang berjalan di atas kafein. Dia bahkan mulai bertanya-tanya... apakah tanaman hiasnya di rumah benar-benar mencoba memberitahunya sesuatu? Mungkin dia hanya perlu secangkir kopi lagi untuk mendengarnya.
+
+---
+
+**Illustration:** "A whimsical, slightly retro-futuristic cartoon scene inside a chaotic science conference hall named 'Pulsating Atom Hall'. Eccentric scientists in slightly stained lab coats are either panicking earlier or now queuing gratefully at a large, overly complicated, gleaming espresso machine (Primadona 9000) that is now working again, steaming gently. In the foreground, an elderly scientist with a wild white beard (Professor von Jitterheim) looks sheepishly at an ornate silver teaspoon he's holding, while a calm woman in glasses (Dr. Bland) sips herbal tea nearby with a knowing look. A young, jittery journalist (Bartholomew Quill) with wide eyes types furiously on a laptop amidst scattered coffee cups, clearly embellishing the events. The overall atmosphere is one of relieved absurdity after a caffeine crisis."

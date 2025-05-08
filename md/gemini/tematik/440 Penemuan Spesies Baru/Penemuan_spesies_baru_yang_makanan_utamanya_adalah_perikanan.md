@@ -1,0 +1,112 @@
+# Operasi Oranye Ompong
+
+## Awal Mula Kegemparan Karang Berbisik
+
+Cerita ini, sejujurnya, sampai ke telinga saya melalui serangkaian memo internal yang disalin secara ilegal, bisik-bisik di kantin Kementerian Kelautan dan Perikanan Absurditas (KKPA) yang pengap, dan beberapa potongan percakapan yang saya curi dengar ketika mengantarkan map berwarna beige pucat ke meja pejabat yang lebih penting dari saya. Jadi, anggap saja ini sebagai versi kebenaran yang telah melalui filter birokrasi, gosip, dan mungkin sedikit bumbu ketidakpuasan pribadi saya terhadap sistem fotokopi di lantai tiga. Anda tahu, mesin yang selalu menolak kertas ukuran A4 setelah jam makan siang. Sungguh misteri.
+
+Semuanya bermula di sebuah tempat dengan nama yang agak terlalu puitis untuk sebuah desa nelayan yang sebagian besar penduduknya lebih peduli pada harga solar daripada rima: Pantai Karang Berbisik. Nelayan setempat, orang-orang yang tangguh dan terbiasa dengan keanehan laut (seperti ubur-ubur yang bisa meramal cuaca, meski akurasinya setara dengan ramalan bintang di koran kemarin), mulai melaporkan sesuatu yang lebih aneh dari biasanya. Bukan paus menyanyi lagu dangdut atau kepiting berjalan mundur ke masa depan, tapi sesuatu yang lebih… meresap.
+
+Jaring nilon mereka, yang baru dibeli dengan cicilan enam bulan, ditemukan compang-camping bukan karena tersangkut karang atau digigit hiu iseng, melainkan seperti… meleleh. Atau mungkin lebih tepatnya, dicerna secara perlahan tapi pasti. Lalu, perahu-perahu fiberglas kecil mulai menunjukkan gejala serupa. Bercak-bercak oranye terang, mirip karat tapi lebih berlendir dan sedikit berdenyut jika Anda cukup berani (atau cukup bodoh) untuk mendekat, muncul di lambung kapal. Bercak ini tumbuh, menyebar seperti tumpahan cat yang terlalu antusias, dan di mana ia tumbuh, fiberglas menjadi rapuh, lalu berlubang, seolah dimakan asam yang sangat sopan dan tidak terburu-buru.
+
+Laporan awal ini, tentu saja, ditanggapi dengan skeptisisme standar birokrasi. Formulir Laporan Kejadian Aneh Laut (LKAL) Nomor 7-B/Bisik/III ditolak karena tidak menggunakan materai cukup dan salah menulis kode pos kecamatan (yang sebenarnya baru diubah minggu lalu tanpa pemberitahuan memadai). Namun, ketika kapal patroli pesisir tipe C (buatan tahun 1987, terkenal karena mesinnya yang bersuara seperti sekawanan bebek tercekik) melaporkan bahwa pelampung navigasi nomor 42 mulai terlihat seperti keju Swiss berwarna oranye, barulah seseorang di KKPA mulai sedikit mengernyitkan dahi. Sedikit.
+
+Maka, dikirimlah tim investigasi awal. Bukan tim besar dengan seragam mentereng, tapi tim yang anggarannya cukup untuk bahan bakar pergi-pulang (jika tidak ada macet di laut) dan sebungkus biskuit kelapa. Tim ini terdiri dari dua orang: Dr. Agnez Puspita Rengganis dan asistennya, Bejo Santoso.
+
+Dr. Agnez adalah seorang ahli biologi kelautan yang brilian dalam bidangnya, yaitu invertebrata laut yang sangat kecil, sangat langka, dan umumnya dianggap tidak penting oleh siapa pun kecuali dirinya sendiri. Antusiasmenya menular, meskipun seringkali pada topik yang membuat orang lain mengantuk seketika. Dia bisa bicara tiga jam tanpa henti tentang pola reproduksi bintang laut jenis Asteroidea obfuscata yang hanya ditemukan di satu palung laut terdalam dan belum pernah difoto. Penampilannya sedikit eksentrik: kacamata tebal yang selalu melorot, rambut diikat asal-asalan dengan pensil, dan sepatu bot karet yang sepertinya permanen menempel di kakinya, bahkan saat rapat di ruangan ber-AC.
+
+Bejo Santoso, di sisi lain, adalah asisten yang… ada. Dia melakukan tugasnya dengan kompetensi minimum yang diperlukan untuk tidak dipecat. Antusiasme terbesarnya bukanlah dunia bawah laut, melainkan koleksi peniti antiknya. Dia membawa sebuah kotak beludru kecil ke mana-mana, berisi peniti-peniti dari berbagai era dan negara, masing-masing dengan cerita yang hanya Bejo yang peduli. Saat Dr. Agnez sedang berkoar-koar tentang simetri radial teripang, Bejo biasanya akan terlihat di sudut, dengan kain lap khusus, memoles peniti bergambar Ratu Victoria atau peniti iklan sabun cuci dari tahun 1920-an. Benda-benda kecil berkilauan itu, entah bagaimana, tampak lebih nyata baginya daripada organisme oranye aneh yang sedang mereka selidiki. Tak seorang pun, termasuk Bejo sendiri, menyadari betapa pentingnya hobi aneh ini nantinya.
+
+## Rapat Darurat dan Kegilaan Formulir Rangkap Tujuh
+
+Penemuan Dr. Agnez dan Bejo cukup untuk membuat alarm internal KKPA berbunyi—bukan alarm kebakaran yang nyaring, lebih seperti dengungan rendah konstan dari kulkas tua yang butuh di-defrost. Organisme itu, yang sementara diberi kode O-7 (Oranye-Tak-Dikenal-Nomor-Urut-7-Tahun-Ini), bukanlah monster laut bergigi tajam. Ia lebih mirip persilangan antara jamur tiram raksasa, spons laut yang terlalu banyak minum jus wortel, dan gumpalan dempul yang dibiarkan terlalu lama di bawah sinar matahari tropis. Warnanya oranye menyala, teksturnya kenyal tapi rapuh, dan ia mengeluarkan bau samar seperti ozon bercampur ikan basi.
+
+Yang paling mengkhawatirkan adalah afinitasnya yang luar biasa spesifik. Ia sama sekali tidak tertarik pada kayu lapuk biasa, logam murni, atau bahkan daging manusia (Bejo sempat tidak sengaja menyentuhnya, dan hanya mendapat sensasi lengket yang tidak menyenangkan serta noda oranye di jarinya yang baru hilang tiga hari kemudian). Tapi, letakkan sepotong jaring nilon di dekatnya, atau serpihan fiberglas dari lambung kapal, atau bahkan setetes cat anti-karat merek "Bahari Jaya", dan O-7 akan merayap ke arahnya dengan kecepatan yang… yah, tidak mengesankan, tapi pasti. Ia akan menempel, menyelimuti, dan perlahan-lahan melarutkan targetnya menjadi semacam bubur oranye pucat. Ia adalah mimpi buruk berjalan (atau merayap pelan) bagi industri perikanan modern.
+
+Laporan Dr. Agnez, setebal 50 halaman (2 halaman tentang O-7, 48 halaman tentang keindahan anatomi kerang abalon langka yang ditemukannya di dekat lokasi), akhirnya mendarat di meja yang paling ditakuti di seluruh gedung KKPA: meja Direktur Jenderal Perizinan dan Pembasmian Tak Terencana (Dirjen PPTT), Bapak Raden Mas Pangeran Adipati Purnomo Wibisono Adikusumo IV. Nama yang panjang itu, konon, adalah persyaratan tidak tertulis untuk menduduki jabatan tersebut, semacam tes ketahanan birokrasi.
+
+Pak Purnomo adalah perwujudan sempurna dari birokrat karier. Rambutnya disisir klimis ke belakang dengan minyak rambut beraroma melati yang samar-samar bersaing dengan aroma lain yang selalu menguar darinya: aroma permen rasa sarden kalengan. Ya, Anda tidak salah baca. Beliau memiliki kecanduan aneh pada permen keras rasa sarden murah yang diproduksi oleh pabrik permen lokal yang hampir bangkrut. Kantong jasnya selalu menggembung oleh bungkus permen berwarna perak itu, dan suara 'klik-klak' permen yang dikunyahnya adalah soundtrack permanen di kantornya. Kebiasaan ini dianggap aneh oleh semua orang, tapi tak ada yang berani berkomentar. Mereka terlalu sibuk mengagumi tumpukan formulir di mejanya yang tingginya hampir menyaingi Gunung Bromo.
+
+Menanggapi laporan Dr. Agnez (yang ringkasannya dibacakan oleh asistennya karena Pak Purnomo alergi membaca dokumen lebih dari satu paragraf tanpa diagram lingkaran), Pak Purnomo melakukan apa yang paling dikuasainya: membentuk panitia dan mengadakan rapat darurat.
+
+Rapat itu sendiri adalah sebuah mahakarya absurditas birokrasi. Diadakan di Ruang Rapat Serbaguna (yang artinya tidak ada gunanya untuk hal spesifik), dihadiri oleh perwakilan dari berbagai direktorat jenderal yang saling curiga, beberapa ilmuwan yang tampak lelah, dan satu orang dari bagian Humas yang tugas utamanya adalah memastikan kopi dan kue tersedia cukup.
+
+Agenda pertama: memberi nama resmi untuk O-7. Ini memicu perdebatan sengit selama dua jam.  
+"Saya usulkan Corallium bureaucraticus," kata seorang pejabat dari Direktorat Tata Kelola Laut Dalam, "Karena penanganannya pasti akan serumit birokrasi." Usulan ini ditolak karena dianggap terlalu sinis (meskipun akurat).  
+"Bagaimana dengan Fungus navisvorax?" usul Dr. Agnez, mencoba terdengar ilmiah. "Artinya jamur pemakan kapal."  
+"Terlalu Latin," sanggah Kepala Bagian Komunikasi Publik. "Sulit diucapkan wartawan. Kita butuh sesuatu yang catchy. Bagaimana dengan… 'Si Oranye Ompong'?"  
+"Ompong?" tanya Pak Purnomo sambil mengunyah permen sardennya. "Apakah ia tidak punya gigi?"  
+"Justru itu, Pak Dirjen," jelas Kabag Komunikasi. "Dia merusak tanpa menggigit. Ompong tapi berbahaya. Metaforis!"  
+Usulan ini juga ditolak karena dianggap terlalu meremehkan. Akhirnya, setelah voting alot, nama sementara yang disepakati adalah: Spesies Invasif Oranye Kode Tujuh (SIO-KT). Sangat tidak imajinatif, tapi setidaknya netral dan bisa disingkat.
+
+Agenda kedua: siapa yang bertanggung jawab? Ini lebih rumit. Apakah SIO-KT masalah kelautan (karena hidup di laut)? Perindustrian (karena menyerang aset industri)? Lingkungan Hidup (karena merupakan spesies invasif)? Atau bahkan Pertahanan (karena mengancam infrastruktur pesisir)? Setiap perwakilan departemen dengan lihai menjelaskan mengapa ini bukan tanggung jawab mereka, sambil secara halus menyalahkan departemen lain. Diskusi ini berputar-putar seperti ikan lele dalam ember selama tiga jam berikutnya.
+
+Agenda ketiga: solusi. Di sinilah kreativitas (atau keputusasaan) mencapai puncaknya.  
+"Kita cat semua kapal nelayan dengan warna ungu polkadot!" usul seorang staf ahli bidang Estetika Maritim (posisi yang keberadaannya saja sudah merupakan misteri). "Mungkin SIO-KT tidak suka polkadot."  
+"Latih lumba-lumba!" seru perwakilan dari Direktorat Konservasi Mamalia Laut Cerdas. "Lumba-lumba itu pintar. Mungkin kita bisa ajari mereka memakan SIO-KT." (Dr. Agnez mencoba menjelaskan bahwa SIO-KT mungkin beracun bagi lumba-lumba, tapi suaranya tenggelam oleh antusiasme yang tidak pada tempatnya).  
+"Yang paling penting," sela Pak Purnomo, menghentikan kunyahannya sejenak, "adalah kita membentuk Komite Studi Kelayakan Pembentukan Komite Investigasi Lanjutan SIO-KT. Saya sudah siapkan draf formulir pengajuannya, rangkap tujuh."
+
+Narasi saya tentang rapat ini mungkin terdengar sedikit… berlebihan? Mungkin. Tapi percayalah, berada di ruangan itu, menghirup udara basi yang sama dengan orang-orang yang lebih peduli pada tata letak koma dalam notulen rapat daripada ancaman nyata di luar sana, bisa membuat siapa saja menjadi narator yang sedikit tidak bisa diandalkan. Fokus semua orang jelas teralihkan. Ancaman oranye yang merayap di pantai Karang Berbisik terasa jauh dan abstrak dibandingkan dengan ancaman formulir yang salah isi atau prosedur yang dilanggar di depan mata mereka.
+
+## Ekspedisi Pembuktian dan Kekacauan Aroma Permen
+
+Keputusan rapat (setelah berhari-hari perdebatan dan berton-ton kertas terbuang) adalah mengirim tim investigasi kedua. Lebih besar, lebih mahal, dan tentu saja, lebih birokratis. Tim ini dipimpin oleh Tono Supriyadi, ajudan pribadi Pak Purnomo yang ambisius, licin, dan memiliki kemampuan luar biasa untuk selalu terlihat sibuk tanpa benar-benar melakukan apa pun. Tono membawa serta "Peralatan Investigasi Kelautan Tercanggih Abad 21" (begitu label di kotaknya), yang sebagian besar terdiri dari gadget berkilauan dengan banyak tombol yang tidak ada yang tahu fungsinya, termasuk Tono sendiri.
+
+Dr. Agnez dan Bejo diikutsertakan kembali, lebih sebagai 'konsultan lapangan' (baca: orang yang tahu di mana Karang Berbisik itu berada). Dr. Agnez semakin frustrasi dengan lapisan birokrasi yang harus ditembus hanya untuk mendapatkan tabung sampel baru, sementara Bejo menemukan bahwa udara laut yang asin ternyata bagus untuk memberikan kilau ekstra pada koleksi peniti perunggunya. Ia menghabiskan sebagian besar waktu ekspedisi di dek belakang kapal penelitian (sebuah kapal feri tua yang dimodifikasi dengan buruk, bernama KM Birokrat Jaya), asyik dengan dunianya sendiri yang berkilauan dan tajam.
+
+Ekspedisi kedua ini adalah parade kekacauan yang bisa diprediksi. Upaya untuk mengambil sampel SIO-KT dalam jumlah besar untuk analisis laboratorium selalu berakhir dengan komedi kesalahan. Jaring khusus berbahan titanium (yang diklaim Tono 'anti-SIO-KT') ternyata tetap bisa 'dicerna' di bagian jahitannya yang menggunakan benang nilon standar. Wadah sampel super canggih berbahan polimer eksperimental (yang harganya setara dengan gaji Bejo setahun) ternyata juga lezat bagi SIO-KT, menyebabkan sampel berharga bocor dan menodai dek kapal dengan warna oranye yang membandel.
+
+Salah satu upaya penangkapan melibatkan penggunaan 'Bom Sonik Pengusir Organisme Laut Merugikan' (nama yang bombastis untuk sebuah alat yang mengeluarkan suara mirip garpu tala raksasa yang dijatuhkan ke dalam bak mandi). Alih-alih mengusir SIO-KT, suara itu justru menarik perhatian sekawanan besar ikan teri yang kemudian secara tidak sengaja menggiring koloni SIO-KT besar langsung ke arah baling-baling KM Birokrat Jaya. Perlu waktu tiga hari dan lima formulir laporan kerusakan untuk membersihkannya.
+
+Di tengah semua kekacauan ini, satu hal menjadi jelas: SIO-KT memang tidak berbahaya bagi manusia atau sebagian besar kehidupan laut lainnya. Ia adalah spesialis. Targetnya adalah segala sesuatu yang terkait erat dengan aktivitas perikanan modern: jaring sintetis, pelampung plastik, fiberglas, cat kapal tertentu, bahkan tali tambat berbahan polipropilena. Ia mulai menyebar ke dermaga kayu yang baru dicat ulang dengan pelapis anti-jamur modern, dan bahkan ditemukan 'mengunyah' peti-peti styrofoam di gudang penyimpanan ikan. SIO-KT adalah kritik berjalan (atau merayap) terhadap materialisme industri perikanan.
+
+Tono, tentu saja, melaporkan 'kemajuan signifikan' ke Pak Purnomo, yang sebagian besar terdiri dari foto-foto dirinya berpose di depan peralatan canggih (yang belum pernah dinyalakan) dan grafik rumit yang menunjukkan peningkatan efisiensi pengisian formulir laporan harian. Ancaman oranye itu sendiri tetap menjadi misteri yang membandel dan sedikit lengket.
+
+## Peniti, Permen, dan Pencerahan yang Aneh
+
+Titik balik datang dari arah yang sama sekali tidak terduga, seperti seringnya terjadi dalam urusan yang melibatkan birokrasi dan organisme aneh pemakan fiberglas. Itu terjadi di suatu sore yang panas dan lembap di atas KM Birokrat Jaya, ketika moral tim berada di titik terendah (kecuali Bejo, yang baru saja berhasil mendapatkan peniti langka bergambar iklan korset dari tahun 1910 melalui lelang online).
+
+Dr. Agnez, muak dengan prosedur dan rapat mini yang diadakan Tono setiap jam, memutuskan untuk melakukan observasi mandiri. Dia duduk di tepi tangki observasi sementara yang berisi beberapa koloni SIO-KT aktif, mencatat perilaku mereka dengan detail yang obsesif. Dia memperhatikan bagaimana mereka bergerak serempak menuju sepotong kecil jaring nilon, seperti penari yang sangat lambat dan sangat oranye. Ada pola, ada semacam… kecerdasan kolektif yang aneh.
+
+Sementara itu, di bagian lain kapal, Tono sedang mencoba mendemonstrasikan 'Laser Pengambil Sampel Presisi Tinggi' (yang lebih mirip pointer laser presentasi yang dimodifikasi dengan baterai lebih besar) kepada beberapa staf KKPA yang berkunjung. Demonstrasi ini melibatkan upaya mengarahkan laser ke roti bakar yang diletakkan di atas meja (alasannya tidak pernah jelas), yang tentu saja berakhir dengan roti bakar hangus dan bau gosong memenuhi kabin.
+
+Di tengah kekacauan kecil akibat roti bakar hangus itu, Bejo, yang sedang memindahkan koleksi peniti kesayangannya ke tempat yang lebih aman, tersandung kabel salah satu gadget Tono yang tergeletak sembarangan. Kotak beludrunya terbang, dan selusin peniti antik berkilauan jatuh—beberapa di antaranya mendarat tepat di dalam tangki observasi Dr. Agnez.
+
+"Bejo! Hati-hati!" seru Dr. Agnez, lebih khawatir pada kontaminasi sampelnya daripada keselamatan peniti-peniti itu.
+
+Tapi kemudian, sesuatu yang aneh terjadi. Koloni SIO-KT yang tadinya merayap antusias menuju potongan jaring nilon, tiba-tiba berhenti serempak. Mereka tampak… mundur dari peniti-peniti logam yang berkilauan di dasar tangki. Mereka tidak mencoba 'memakan' peniti itu, sebaliknya, mereka membentuk semacam zona aman di sekelilingnya, seperti medan gaya oranye yang berlendir.
+
+"Ini… ini aneh," gumam Dr. Agnez, mendekatkan wajahnya ke kaca tangki, kacamatanya hampir menyentuh permukaan. "Mereka menghindarinya."
+
+Bejo, yang panik menyelamatkan koleksinya, hanya berkata, "Oh, syukurlah, peniti Ratu Anne selamat." Dia tidak menyadari signifikansi kejadian itu.
+
+Kejadian aneh kedua terjadi beberapa hari kemudian, saat kunjungan inspeksi mendadak oleh Pak Purnomo sendiri. Kunjungan ini, tentu saja, lebih bertujuan untuk sesi foto bersama tim 'penyelamat pantai' daripada benar-benar mengerti masalahnya. Saat sedang berpidato dengan penuh semangat (dan penuh kunyahan permen sarden) di dekat tangki observasi utama, sebuah permen keras rasa sarden secara tidak sengaja terlepas dari mulutnya dan jatuh—plop!—ke dalam tangki.
+
+Lagi-lagi, reaksi SIO-KT sangat aneh. Mereka tidak hanya menghindar, tapi beberapa koloni yang paling dekat dengan permen itu tampak sedikit 'mengkerut', seolah merasakan sesuatu yang sangat tidak menyenangkan. Warna oranye mereka bahkan tampak sedikit memudar di area sekitar permen yang tenggelam perlahan itu.
+
+Pak Purnomo tidak memperhatikan; dia terlalu sibuk memperbaiki posisi dasinya untuk kamera. Tapi Dr. Agnez melihatnya. Matanya yang biasanya fokus pada detail mikroskopis invertebrata, kini melebar melihat reaksi makroskopis yang aneh ini. Peniti antik… permen sarden… Apa hubungannya?
+
+## Solusi Berlendir dan Direktorat Baru
+
+Pencerahan datang kepada Dr. Agnez pada pukul tiga pagi, di laboratorium darurat kapal yang berbau campuran air laut, disinfektan, dan sedikit roti bakar hangus. Dia menatap data analisis kimia dari sampel SIO-KT, lalu memandang sebatang permen sarden yang 'dikorbankan' dari simpanan Pak Purnomo (diperoleh melalui prosedur permintaan formulir B-12/Permen/Darurat), dan sebuah peniti kuningan antik sumbangan Bejo (dengan sangat enggan).
+
+Jawabannya ternyata konyol sekaligus brilian. SIO-KT, organisme super spesialis ini, ternyata memiliki 'alergi' atau ketidaksukaan ekstrem terhadap dua hal: logam campuran tertentu yang digunakan dalam pembuatan peniti antik (sesuatu yang sudah lama tidak diproduksi karena terlalu mahal atau mungkin beracun bagi manusia juga, siapa tahu) dan, yang lebih aneh lagi, senyawa perasa artifisial super pekat yang memberikan rasa 'sarden kalengan otentik' pada permen murah favorit Pak Purnomo. Kombinasi kimia aneh dalam perasa itu, yang mungkin dirancang untuk meniru rasa ikan tapi berakhir menjadi sesuatu yang sama sekali berbeda di tingkat molekuler, bertindak sebagai racun kontak bagi SIO-KT.
+
+Solusinya kini tampak jelas, meskipun sangat absurd. Bukan membasmi SIO-KT dengan pestisida atau bom sonik, tapi membuatnya 'tidak betah'. Caranya? Melapisi semua infrastruktur perikanan yang rentan dengan sesuatu yang dibenci SIO-KT.
+
+Pilihan pertama: cat berbasis logam campuran peniti antik Bejo. Sangat efektif, tapi biaya produksinya akan membuat anggaran pertahanan negara terlihat seperti uang jajan anak SD. Pilihan kedua: ekstrak pekat dari permen sarden. Jauh lebih murah, meskipun proses ekstraksinya sedikit rumit dan menghasilkan produk sampingan berupa lendir beraroma amis yang sangat kuat.
+
+Bisa ditebak, pilihan kedua yang diambil. Bukan karena lebih praktis, tapi karena lebih birokratis. Ini membuka peluang untuk: tender pengadaan permen sarden skala nasional, pembangunan pabrik ekstraksi baru (lengkap dengan studi AMDAL yang tebal), dan yang paling penting, pembentukan unit kerja baru di bawah KKPA.
+
+Dan lahirlah Direktorat Jenderal Pelapisan Permen dan Logam Antik Bahari (DJPPMLAB). Pak Purnomo, sebagai 'penggagas' (karena permennyalah yang memberi inspirasi, meskipun secara tidak sengaja), mendapat promosi menjadi Sekretaris Jenderal KKPA. Tono, berkat kelihaiannya dalam membuat laporan kemajuan yang penuh warna (terutama oranye), diangkat menjadi Kepala DJPPMLAB, bertanggung jawab atas suplai permen sarden nasional untuk keperluan pelapisan bahari.
+
+Industri perikanan Pantai Karang Berbisik, dan segera menyusul wilayah pesisir lainnya, kini memiliki rutinitas baru. Para nelayan harus secara berkala menyemprot kapal, jaring, dan pelampung mereka dengan cairan kental berwarna kecoklatan yang berbau seperti sejuta ikan sarden yang mengalami hari yang sangat buruk. Dermaga dan gudang dicat dengan pelapis baru ini, memberikan aroma khas pada seluruh lanskap pesisir. SIO-KT memang tidak hilang sepenuhnya, tapi ia 'mundur', hanya memangsa benda-benda yang belum 'dipermenkan'.
+
+Jadi, apakah masalahnya terpecahkan? Tergantung bagaimana Anda melihatnya. Ancaman terhadap industri perikanan memang berkurang, tapi kini seluruh pesisir berbau seperti pabrik permen ikan basi. Apakah ini kemajuan? Birokrasi menganggapnya demikian. Formulir-formulir baru telah dibuat, jabatan-jabatan baru telah diisi, anggaran baru telah dialokasikan. Dari sudut pandang mereka, ini adalah kesuksesan besar.
+
+Dan saya? Saya masih di sini, di lantai tiga, berjuang dengan mesin fotokopi yang membenci kertas A4. Kadang-kadang saya melihat Bejo Santoso di koridor, sekarang sering memakai jas (meskipun tetap dengan sepatu bot karetnya) karena ia diangkat menjadi Konsultan Ahli Logam Antik Langka untuk DJPPMLAB. Dia tampak sama bingungnya seperti dulu, tapi setidaknya koleksi peniti-nya sekarang dianggap sebagai aset nasional.
+
+Dan SIO-KT? Ia masih ada di luar sana, di kedalaman yang sedikit lebih jauh, mungkin menunggu lapisan permen itu luntur, atau mungkin beradaptasi untuk menyukai rasa sarden artifisial. Siapa tahu? Yang jelas, formulir laporan pemantauan SIO-KT sekarang harus diisi rangkap delapan. Kemajuan, bukan?
+
+---
+
+**Illustration:** "An absurdly bureaucratic meeting room. At the head of a long table overflowing with stacks of forms sits a plump official in a suit (Purnomo), munching on a sardine-flavored candy. On a projector screen is a blurry, orange blob labeled 'SIO-KT'. Around the table, other officials look bored, confused, or asleep. A female scientist with wild hair and thick glasses (Dr. Agnez) tries to explain something enthusiastically using an octopus hand puppet. In a corner, a man (Bejo) is meticulously polishing antique pins with a small cloth, oblivious to the meeting. The overall atmosphere is one of chaotic inefficiency and strange priorities."

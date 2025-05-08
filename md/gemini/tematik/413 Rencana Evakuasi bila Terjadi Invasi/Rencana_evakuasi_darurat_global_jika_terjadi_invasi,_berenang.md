@@ -1,0 +1,79 @@
+# Operasi Gayung Kosmik
+
+Purbawisesa Jatikusuma, S.Sos., M.Ap., M.Ng. (Magister Ngambang, sebuah gelar kehormatan yang diciptakannya sendiri dan berhasil diselundupkan ke dalam sistem data kepegawaian nasional), menatap tumpukan dokumen di mejanya dengan sorot mata penuh kemenangan. Di puncak tumpukan itu, tergeletak dengan anggunnya sebuah map berwarna biru laut pudar bertuliskan: "RBG - Rencana Berenang Global: Prosedur Operasional Standar Evakuasi Darurat Tingkat Omega-7". Bagi Purbawisesa, Kepala Sub-Direktorat Implementasi Strategi Akuatik Darurat (KSISAD), map itu bukan sekadar kertas; itu adalah mahakarya, simfoni birokrasi, dan jawaban final umat manusia terhadap segala jenis ancaman dari luar angkasa, dalam hal ini, ancaman yang secara spesifik mengharuskan semua orang untuk, yah, berenang. Jauh sekali.
+
+Narator yang bijaksana ini, yang kebetulan memiliki akses tak terbatas ke pikiran dan arsip pribadi Purbawisesa (jangan tanya bagaimana, itu urusan internal narasi), dapat meyakinkan Anda bahwa RBG bukanlah gagasan sembarangan. Ia lahir dari serangkaian rapat komite antar-departemen yang panjang dan melelahkan, di mana kopi basi dan argumen tentang definisi "darurat" menjadi menu utama. Awalnya, ada usulan membangun bunker raksasa, lalu meluncurkan seluruh populasi ke Mars menggunakan ketapel industri, bahkan ide radikal untuk mengajari semua orang bermain ukulele dengan sangat buruk sehingga para penyerbu akan pergi karena kesal. Namun, entah bagaimana, melalui proses deliberasi yang hanya bisa dipahami oleh pikiran birokrat paling tercerahkan (atau paling bosan), gagasan berenang massal mengemuka dan, secara ajaib, disetujui. Logikanya, menurut notulen rapat yang bocor (dan segera diklasifikasikan ulang sebagai "Rahasia Dapur Negara"), adalah bahwa "alien mungkin tidak suka basah" dan "samudra itu besar sekali, pasti ada tempat untuk semua orang". Sebuah logika yang, harus diakui, memiliki daya tarik kesederhanaan yang memabukkan.
+
+Purbawisesa sendiri adalah penganut RBG yang paling fanatik. Sejak ditugaskan memimpin KSISAD lima tahun lalu – sebuah posisi yang dianggap banyak orang sebagai lelucon atau tempat pembuangan pejabat kurang berprestasi – ia telah mendedikasikan hidupnya untuk menyempurnakan setiap detail rencana tersebut. Mulai dari standardisasi pelampung (harus memenuhi Standar Ngambang Internasional SNI-42-G di mana angka 42 dipilih karena terdengar penting), perancangan jalur renang antarbenua dengan rambu-rambu bawah air yang dapat menyala dalam gelap (dan konon ditenagai oleh plankton bioluminesen yang dilatih khusus), hingga pengembangan ransum darurat terapung berupa "Nasi Goreng Kedap Air Rasa Optimisme". Di laci mejanya, terselip sebuah brosur lusuh dari pameran pariwisata tahun 1998 berjudul "Keajaiban Mengapung: Liburan Hemat di Atas Air", yang sering ia pandangi dengan senyum penuh arti, seolah brosur itu menyimpan kearifan purba tentang seni bertahan hidup di perairan terbuka.
+
+## Alarm Merah Muda dan Kepanikan Terstruktur
+
+Hari itu dimulai seperti biasa di kantor KSISAD yang terletak di lantai 37 Gedung Kemenko Urusan Segala Mungkin (KUSM). Purbawisesa sedang mengagumi grafik pertumbuhan penggunaan pelampung SNI-42-G dalam simulasi bencana terakhir (naik 0,03% setelah kampanye "Mengapung Itu Keren"), ketika tiba-tiba alarm darurat berbunyi. Bukan alarm merah standar yang memekakkan telinga, melainkan nada lembut berwarna merah muda – kode spesifik untuk "Invasi Alien Tipe Krayon: Potensi Basah Ringan hingga Menengah".
+
+Kepanikan, tentu saja, merebak. Tapi ini adalah kepanikan yang sangat terstruktur, sesuai dengan Bab IV, Pasal 12b, Ayat 3c dalam manual RBG: "Prosedur Kepanikan Terkendali". Orang-orang berlarian, tetapi dalam jalur yang sudah ditentukan di lantai. Teriakan diperbolehkan, tetapi hanya dengan volume yang tidak melebihi 85 desibel untuk menghindari kerusakan pendengaran kolektif. Beberapa pegawai bahkan sempat mengambil formulir "Laporan Insiden Kepanikan Berlebih" sebelum bergabung dengan kerumunan.
+
+Purbawisesa, dengan ketenangan seorang kapten kapal yang kapalnya baru saja menabrak gunung es terbuat dari jeli, segera menuju podium darurat di tengah ruangan. Ia mengenakan rompi pelampung SNI-42-G kebanggaannya yang berwarna oranye menyilaukan, lengkap dengan peluit darurat dan kompartemen kecil untuk menyimpan permen jahe (untuk mabuk laut, katanya).
+
+"Tenang, tenang!" seru Purbawisesa melalui megafon bertenaga engkol. "Ini adalah saat yang telah kita persiapkan! RBG diaktifkan! Saya ulangi, RBG diaktifkan! Segera menuju Titik Kumpul Akuatik (TKA) terdekat sesuai dengan denah evakuasi di belakang kartu identitas pegawai Anda!"
+
+Wulandari Sekarningrum, Deputi Bidang Logistik Pelampung dan Keraguan Konstruktif, mendekat dengan wajah pias. "Pak Purba," bisiknya, berusaha terdengar profesional di tengah kekacauan. "Ada sedikit masalah. TKA terdekat untuk gedung ini, menurut peta RBG terbaru revisi 17.3b, adalah Danau Kompleks Perumahan Walikota, sekitar 15 kilometer dari sini. Dan... yah... kita di lantai 37."
+
+Purbawisesa mengibaskan tangannya. "Detail teknis, Wulan! Semangat RBG adalah mengatasi tantangan! Gunakan tangga darurat, lalu improvisasi! Mungkin ada selokan besar atau kolam ikan koi di sepanjang jalan? Itu bisa dihitung sebagai 'Pra-TKA'!"
+
+"Dan aliennya, Pak?" tanya Wulandari lagi, menunjuk ke jendela di mana objek-objek terbang aneh mulai terlihat. Bentuknya, sejujurnya, agak mengecewakan. Tidak ada piring terbang perak mengkilap atau kapal perang raksasa yang mengancam. Yang ada adalah sekumpulan benda yang tampak seperti persilangan antara mesin fotokopi tua, gurita berbulu, dan keranjang cucian, melayang-layang dengan kikuk seolah mereka sendiri tidak yakin mengapa mereka ada di sana. Mereka mengeluarkan suara dengungan rendah yang aneh, mirip suara lemari es yang minta pensiun.
+
+"Alien?" Purbawisesa mendengus. "Tidak relevan! Fokus pada prosedur! Apakah semua orang sudah mengisi Formulir Pernyataan Siap Berenang (FPSB)? Bagaimana dengan distribusi ransum Nasi Goreng Kedap Air?"
+
+## Birokrasi Mengapung dan Standar Ngambang Internasional
+
+Kekacauan birokrasi yang menyusul adalah pemandangan yang spektakuler dalam ketidakbergunaannya. Telepon berdering tanpa henti di KSISAD, sebagian besar dari departemen lain yang menanyakan apakah mereka bisa mendapatkan dispensasi dari aturan warna pelampung ("Departemen Keuangan lebih suka warna emas, Pak, melambangkan stabilitas fiskal bahkan saat tenggelam") atau apakah jalur renang bisa dialihkan sedikit agar melewati restoran seafood favorit mereka.
+
+Formulir harus diisi rangkap lima menggunakan pena tinta biru permanen kedap air (yang ironisnya sulit ditemukan). Stempel "SIAP MENGAMBANG" harus dibubuhkan di sudut kanan atas setiap formulir oleh pejabat eselon IV ke atas. Ada perdebatan sengit tentang apakah orang dengan alergi udang tetap wajib membawa ransum Nasi Goreng Kedap Air varian seafood.
+
+Di jalanan, pemandangannya tak kalah absurd. Orang-orang keluar dari gedung perkantoran dan rumah, banyak yang kebingungan memegang peta RBG yang dicetak dengan buruk (akibat pemotongan anggaran percetakan tahun lalu). Beberapa mencoba berenang di air mancur taman kota. Yang lain membentuk barisan rapi menuju sungai terdekat, hanya untuk menemukan bahwa sungai itu terlalu dangkal untuk menerapkan gaya dada standar RBG.
+
+Penjual pelampung dadakan bermunculan di setiap sudut jalan, menawarkan segala macam alat bantu apung, mulai dari ban dalam truk bekas hingga koleksi boneka tiup karakter kartun obskur. Tentu saja, hanya pelampung berlogo SNI-42-G yang secara resmi diakui, dan Purbawisesa telah mengerahkan tim "Inspektur Keapungan" untuk menertibkan pasar gelap pelampung ilegal.
+
+Sutinah Binti Paijo, seorang pedagang gorengan di dekat Gedung KUSM, hanya bisa menggelengkan kepala melihat semua itu. "Berenang? Ke mana? Samudra Hindia? Wong saya berenang di ember saja sudah kram," gumamnya sambil menggoreng bakwan terakhirnya. "Lagian itu aliennya kok kayak mesin cuci rusak terbang?" Namun, melihat potensi bisnis, ia dengan cepat mengganti papan nama warungnya menjadi "Warung Apung Dadakan Sutinah - Jual Gorengan & Informasi Jalur Renang (Tidak Resmi)".
+
+## Perjalanan Epik Menuju Danau Walikota
+
+Purbawisesa, setelah memastikan semua bawahannya (yang tersisa) telah memulai proses evakuasi mandiri (dengan instruksi samar untuk "bertemu di sisi lain Pasifik, bawa camilan"), memulai perjalanannya sendiri menuju TKA Danau Walikota. Ini terbukti lebih sulit dari yang dibayangkan. Lift gedung mati. Tangga darurat dipenuhi pegawai lain yang panik dan beberapa di antaranya sudah mencoba mempraktikkan gaya punggung di lantai tangga.
+
+Dengan gagah berani (atau mungkin nekat), Purbawisesa memutuskan menggunakan metode alternatif: meluncur turun menggunakan spanduk raksasa "Selamat Hari Anti Korupsi" yang tergantung di sisi gedung. Manuver ini, meskipun spektakuler, berakhir dengan ia mendarat di tumpukan karung berisi formulir pajak yang belum diproses di depan kantor pajak sebelah. Tidak terluka, tetapi sedikit terhina dan tertutup debu kertas.
+
+Perjalanan melalui kota adalah serangkaian adegan komedi tragis. Ia harus 'berenang' melintasi genangan air besar akibat pipa PAM yang pecah (ia mencatat dalam hati untuk mengajukan klaim jarak tempuh renang). Ia nyaris ditabrak oleh mobil van es krim yang melaju kencang, dikemudikan oleh seorang pria berpelampung bebek raksasa yang berteriak tentang "evakuasi rasa stroberi". Ia juga harus menangkis serangan seekor angsa taman yang tampaknya sangat tidak setuju dengan konsep RBG.
+
+Di tengah kekacauan, ia melihat brosur "Keajaiban Mengapung" miliknya sedikit terlepas dari saku rompinya. Ia mengambilnya, memandangi gambar keluarga bahagia yang sedang piknik di atas rakit ban bekas di sebuah danau yang tenang. Entah kenapa, gambar itu memberinya kekuatan baru. "Mengapung adalah takdir kita!" gumamnya pada seekor kucing liar yang menatapnya dengan curiga.
+
+Sepanjang jalan, ia tak henti-hentinya memberikan instruksi kepada siapa saja yang mau mendengarkan (dan kebanyakan tidak mau). "Jaga ritme kayuhan Anda! Ingat teknik pernapasan Bab 3! Hindari pusaran air birokrasi!" teriaknya pada sekelompok orang yang sedang berebut pelampung di depan toko mainan.
+
+Sementara itu, laporan terus masuk melalui radio daruratnya yang berderak. Jalur renang utama Atlantik macet total di dekat Azores karena ada kawanan paus yang sedang melakukan rapat tahunan serikat pekerja. Pasokan Nasi Goreng Kedap Air di atas Samudra Pasifik dilaporkan terkontaminasi plankton halusinogen. Dan tim Inspektur Keapungan terlibat baku hantam dengan sindikat penjual pelampung ilegal berbahan dasar gabus sepatu. Semua ini disajikan oleh narator kita dengan nada optimisme yang tak tergoyahkan, memuji "dinamika fluida" evakuasi dan "semangat gotong royong akuatik" yang luar biasa.
+
+## Pertemuan yang Tidak Terlalu Dramatis
+
+Setelah perjuangan heroik yang melibatkan menumpang gerobak sayur, bernegosiasi dengan sekelompok pramuka yang mendirikan pos pemeriksaan pelampung darurat, dan secara tidak sengaja memulai tren fashion topi dari saringan mie instan, Purbawisesa akhirnya tiba di tepi Danau Kompleks Perumahan Walikota. Danau itu, sejujurnya, lebih mirip kolam besar yang agak keruh, dipenuhi beberapa sepeda air berbentuk angsa dan satu-dua sampah plastik yang mengambang malas.
+
+Namun, yang menarik perhatian Purbawisesa bukanlah danaunya, melainkan apa yang melayang di atasnya. Salah satu 'mesin fotokopi terbang' alien melayang rendah, sekitar sepuluh meter di atas permukaan air. Suara dengungannya kini terdengar lebih jelas, hampir seperti... erangan?
+
+Dengan sisa-sisa keberanian dan formulir FPSB yang masih tergenggam erat, Purbawisesa memutuskan untuk bertindak. Ia mengambil megafon engkolnya. "Wahai makhluk dari angkasa luar!" serunya, suaranya sedikit bergetar. "Atas nama Pemerintah Republik Segala Mungkin dan berdasarkan mandat RBG Pasal 1 Ayat 1, saya perintahkan Anda untuk segera menghentikan invasi ini dan... dan mengisi Formulir Kunjungan Antarplanet rangkap tiga!"
+
+Mesin fotokopi terbang itu berputar pelan. Sebuah lubang terbuka di sisinya, dan bukan sinar laser atau tentakel mengerikan yang keluar, melainkan sebuah lengan mekanik kecil yang memegang... cangkir kopi kertas. Lengan itu bergerak kikuk, seolah mencoba menawarkan kopinya.
+
+Dari dalam objek terbang itu terdengar suara, diterjemahkan secara otomatis oleh aplikasi penerjemah universal darurat yang baru saja diunduh Purbawisesa (dengan mengorbankan sisa kuota datanya). Suara itu datar dan sedikit bingung. "Invasi? Formulir? Maaf, kami hanya mencari sinyal Wi-Fi yang bagus. Peta bintang kami bilang ada kedai kopi 'Bintang Kejora' dengan ulasan bagus di sekitar koordinat ini. Apakah ini danaunya? Kelihatannya agak... kurang berbintang."
+
+Purbawisesa terdiam. Seluruh premis RBG, seluruh karirnya, seluruh obsesinya pada pelampung SNI-42-G, runtuh dalam sekejap di hadapan alien yang ternyata hanya turis antargalaksi yang kecanduan kafein dan tersesat.
+
+## Epilog Mengambang dan Keajaiban yang Sesungguhnya
+
+Berita menyebar dengan cepat (atau setidaknya, secepat yang dimungkinkan oleh sistem komunikasi darurat yang sebagian besar sudah terendam air). Invasi dibatalkan. Alien, yang memperkenalkan diri sebagai 'Teknisi Pemeliharaan Mesin Kopi Otomatis dari Konfederasi Kembung Minor', meminta maaf atas kehebohan yang ditimbulkan. Mereka hanya mengikuti ulasan online yang salah.
+
+RBG secara resmi dihentikan, menimbulkan gelombang kelegaan sekaligus kekecewaan massal. Banyak yang sudah terlanjur nyaman dengan gaya hidup mengambang. Sutinah Binti Paijo, yang warung apungnya secara tak terduga sangat laris, memutuskan untuk tetap beroperasi di Danau Walikota.
+
+Purbawisesa Jatikusuma? Awalnya ia terpukul. Namun, semangat birokratnya tak mudah padam. Ketika para Teknisi Kopi mengeluhkan sulitnya menemukan tempat parkir untuk mesin fotokopi terbang mereka, Purbawisesa melihat peluang baru. Ia segera menyusun proposal "Rencana Parkir Vertikal Antargalaksi (RPVA)" dengan sistem zonasi dan retribusi yang rumit.
+
+Dan brosur "Keajaiban Mengapung" itu? Ternyata tidak ada kode rahasia atau kekuatan magis di dalamnya. Itu hanyalah brosur pariwisata biasa. Namun, di halaman belakang, dengan tulisan tangan kecil yang hampir pudar, terdapat nomor telepon agen perjalanan wisata yang sama yang secara kebetulan juga menangani tur "Wisata Kopi Intergalaktik Murah Meriah". Sebuah kebetulan kosmik yang konyol, yang entah bagaimana, dalam logika absurd alam semesta ini, telah menyelamatkan dunia dari kepanikan massal akibat rencana evakuasi yang sama absurdnya. Purbawisesa, tentu saja, mengklaim ini sebagai bukti kejeniusan antisipatifnya. Dan narator kita? Tentu saja setuju. Bagaimanapun, bukankah kemampuan untuk menemukan makna (atau setidaknya proposal proyek baru) dalam kekacauan adalah inti dari keberadaan birokrasi itu sendiri? Dunia mungkin tidak berakhir dengan ledakan atau rengekan, tetapi dengan tumpukan formulir baru yang harus diisi.
+
+---
+
+**Illustration:** "An absurdly bureaucratic scene: a middle-aged Indonesian man in a bright orange, overly official-looking life vest (labeled 'SNI-42-G') stands waist-deep in a murky city floodwater channel, shouting instructions through a hand-cranked megaphone towards a bizarre, hovering alien spacecraft that looks like a flying photocopier with fuzzy tentacles. The alien craft has a small robotic arm extended, offering a paper coffee cup. In the chaotic background, people are haphazardly trying to swim in puddles, sellers hawk ridiculous makeshift flotation devices, and a sign for 'Warung Apung Dadakan Sutinah' (Sutinah's Pop-Up Floating Stall) is visible. The overall tone is chaotic, bureaucratic, and hilariously futile. Style: Whimsical, slightly cartoonish realism with detailed absurdity."

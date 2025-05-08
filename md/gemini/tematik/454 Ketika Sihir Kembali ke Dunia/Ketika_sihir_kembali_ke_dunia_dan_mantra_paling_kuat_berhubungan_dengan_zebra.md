@@ -1,0 +1,119 @@
+# Fenomena Garis-Garis Gaib
+
+Dunia tidak berakhir dengan ledakan. Tidak juga dengan rengekan. Dunia, atau setidaknya kewarasan kolektif penghuninya, mulai terurai dengan munculnya seekor zebra di lantai tiga belas gedung apartemen Menara Cemara Asri, tepat di tengah rapat dewan pengelola yang membahas kenaikan iuran kebersihan. Zebra itu tidak mendobrak pintu atau memecahkan jendela. Ia hanya... muncul. Berdiri dengan tenang di atas karpet Persia imitasi, mengunyah brosur layanan sedot WC seolah itu adalah rumput sabana paling lezat.
+
+Ini terjadi pada suatu Selasa pagi yang seharusnya biasa saja. Matahari bersinar dengan intensitas yang membosankan, lalu lintas merayap seperti siput yang depresi, dan di seluruh penjuru kota, orang-orang menjalani rutinitas mereka dengan tingkat antusiasme yang hanya bisa dicapai melalui kombinasi kafein dan pengabaian aktif terhadap pertanyaan-pertanyaan besar kehidupan. Lalu, sihir kembali. Bukan dalam bentuk kilatan cahaya epik atau suara terompet surgawi, tetapi lebih seperti kesalahan sistem yang canggung, bug dalam realitas yang membuat zebra bisa muncul di tempat-tempat tak terduga dan, yang lebih aneh lagi, menjadi fokus dari segalanya.
+
+## Debut Sang Mamalia Monokrom
+
+Broto Susanto, seorang staf arsip di Kantor Kelurahan Mekar Jaya Selatan IV, adalah salah satu orang pertama yang menyadari ada sesuatu yang sangat tidak beres, melampaui ketidakberesan normal yang sudah menjadi bagian tak terpisahkan dari pekerjaannya. Broto adalah pria yang hidupnya diatur oleh formulir, stempel, dan map berwarna pastel. Dunianya adalah dunia kertas HVS 70 gram, klip kertas (ia punya koleksi pribadi yang cukup mengesankan, termasuk satu penjepit kertas langka berbentuk tapir dari kunjungan studi banding yang dibatalkan), dan kepuasan aneh yang didapat dari menyusun dokumen berdasarkan urutan abjad dan tanggal.
+
+Hari itu, Broto sedang berjuang dengan Formulir Permohonan Rekomendasi Gangguan Lingkungan (FRGGL-07B), sebuah mahakarya birokrasi yang membutuhkan tiga jenis materai berbeda dan tanda tangan dari setidaknya empat pejabat yang keberadaannya seringkali lebih mirip mitos urban. Karena frustrasi dan kehabisan tinta hitam standar kelurahan (yang kualitasnya, menurut Broto, setara dengan air comberan yang dihitamkan), ia meraih pulpen suvenir dari kunjungan akhir pekannya ke kebun binatang – pulpen dengan tinta hitam dan putih yang keluar bergantian, meniru pola zebra. Ia menganggapnya norak, tapi putus asa.
+
+Saat ia mulai mengisi kolom "Alasan Permohonan" dengan tinta belang-belang itu, sesuatu yang aneh terjadi. Huruf-huruf yang ditulisnya tampak sedikit bergetar di atas kertas. Udara di sekitarnya terasa berdengung, seperti suara lemari es tua yang sedang merenungkan makna hidupnya. Dan kemudian, tumpukan map di rak paling atas, yang berisi arsip surat kematian dari tahun 1987 hingga 1992, tiba-tiba melayang sekitar tiga sentimeter dari permukaan rak, berputar pelan seperti penari balet yang kelebihan berat badan, sebelum jatuh kembali dengan bunyi gedebuk yang membuyarkan lamunan petugas loket sebelah tentang makan siang.
+
+Broto membeku. Matanya melebar, terpaku pada pulpen zebranya. Ia mencoba lagi, menulis namanya sendiri: B-R-O-T-O. Kali ini, pot kaktus kecil di mejanya (hadiah perpisahan dari rekan kerja yang pindah ke bagian pertanahan dan tak pernah terdengar kabarnya lagi) mulai mengeluarkan cahaya hijau redup dan bersenandung lagu dangdut koplo versi instrumental.
+
+"Tidak mungkin," gumam Broto, jantungnya berdebar lebih kencang daripada saat ia menyadari telah salah memberi nomor antrean kepada seorang ibu yang membawa anak kembar tiga pemarah. Ia mencoret-coret kertas kosong dengan pulpen belang itu. Semakin banyak garis hitam-putih yang ia buat, semakin aneh pula kejadian di sekitarnya. Stapler di mejanya mulai berjalan-jalan kecil, dispenser air mengeluarkan jus jeruk nipis, dan poster "Jagalah Kebersihan" di dinding tiba-tiba menampilkan gambar seekor babon yang sedang bermain ukulele.
+
+Ini bukan sekadar hari Selasa yang buruk. Ini adalah awal dari era baru yang membingungkan. Era Sihir Zebra.
+
+## Profesor dan Prediksi yang Diremehkan
+
+Berita tentang kejadian-kejadian aneh – kemunculan zebra spontan, benda-benda mati yang bertingkah ganjil, perubahan mendadak pada hukum fisika lokal – menyebar seperti gosip di grup WhatsApp ibu-ibu kompleks. Awalnya dianggap sebagai lelucon massal atau efek samping dari polusi udara yang semakin parah. Namun, ketika seekor zebra berhasil memenangkan lotre nasional tiga kali berturut-turut (meskipun tidak jelas bagaimana ia membeli tiketnya), orang-orang mulai berpikir ulang.
+
+Di tengah kebingungan ini, muncullah sosok Profesor Agastya Wijoyo. Selama bertahun-tahun, Profesor Agastya adalah bahan tertawaan di kalangan akademisi. Spesialisasinya adalah "Metafisika Mamalia Berkuku Ganjil dan Aplikasinya dalam Teori String". Disertasinya, yang berjudul "Pengaruh Pola Belang Equus Quagga terhadap Fluktuasi Vakum Kuantum Lokal", telah ditolak oleh tujuh belas jurnal ilmiah dan satu majalah teka-teki silang. Ia menghabiskan sebagian besar karirnya di sebuah kantor kecil tanpa jendela di sudut terpencil Fakultas Filsafat Hewani, Universitas Terbuka Entah Dimana, ditemani tumpukan buku berdebu dan seekor kura-kura peliharaan bernama Plato yang tampaknya selalu kecewa padanya.
+
+Namun, kini, Profesor Agastya mendadak menjadi relevan. Ia diundang ke acara bincang-bincang pagi, diwawancarai oleh koran-koran (yang sebelumnya hanya memuat namanya di kolom obituari spekulatif), dan bahkan menerima permintaan pertemanan di media sosial dari orang-orang yang dulu mengejeknya karena memakai kaos kaki belang dengan sandal jepit.
+
+"Sudah saya katakan!" seru Profesor Agastya dalam sebuah wawancara televisi, kacamata tebalnya melorot ke ujung hidung mancungnya yang tampak selalu sedikit terkejut. "Resonansi harmonik dari struktur pigmen hitam-putih pada epidermis zebra menciptakan getaran simpatetik pada partikel-partikel dasar alam semesta! Ini bukan sihir dalam pengertian primitif tongkat dan topi runcing, ini adalah... fisika yang lebih funky!"
+
+Penjelasannya, meskipun disampaikan dengan penuh semangat dan gestur tangan yang liar, cenderung membuat orang lebih bingung. Ia berbicara tentang "vektor belang", "entalpi zebratonik", dan "Prinsip Ketidakpastian Garis" – sebuah teori yang menyatakan bahwa Anda tidak bisa mengetahui secara pasti posisi dan momentum seekor zebra secara bersamaan, terutama jika zebra tersebut sedang mencoba kabur dari kejaran petugas kebun binatang yang membawa formulir pajak.
+
+Meskipun teorinya rumit dan seringkali terdengar seperti daftar belanjaan ilmuwan gila, Profesor Agastya adalah satu-satunya orang yang menawarkan semacam kerangka kerja untuk memahami kegilaan baru ini. Ia menjadi konsultan de facto bagi pemerintah, yang dengan cepat membentuk badan baru: "Direktorat Jenderal Urusan Belang, Pola, dan Fenomena Mamalia Berkuda Non-Domestik yang Membingungkan" (DJUBPFMBKN-DM). Tugas pertama mereka? Merancang formulir standar untuk melaporkan insiden sihir zebra. Tentu saja.
+
+## Sang Kurir Kuantum
+
+Sementara birokrasi mencoba mengejar ketertinggalan dengan membuat lebih banyak kertas, beberapa individu mulai menemukan bakat alami dalam memanfaatkan Fenomena Garis-Garis Gaib ini. Salah satunya adalah Sabrina, yang lebih suka dipanggil Saber. Sebelum sihir kembali, Saber adalah kurir paket kilat yang handal namun selalu sinis. Ia mengenal setiap jalan tikus di kota, mampu menghindari kemacetan dengan keterampilan yang mendekati teleportasi, dan memiliki hubungan benci tapi perlu dengan aplikasi peta digitalnya.
+
+Bakat sihir Saber terungkap secara tidak sengaja saat ia sedang mengantar paket berisi kostum zebra ukuran dewasa ke sebuah pesta ulang tahun anak-anak. Terjebak macet total di bawah terik matahari, dengan pelanggan yang terus menelepon setiap dua menit, Saber menatap frustrasi pada paket di jok belakangnya. "Andai saja paket sialan ini bisa terbang sendiri ke sana," gerutunya.
+
+Tiba-tiba, paket itu bergetar. Pola belang pada kostum di dalamnya tampak bersinar redup. Dengan bunyi plop yang lembut, paket itu menghilang dari jok belakang dan, menurut laporan pelanggan yang terheran-heran beberapa menit kemudian, muncul dengan sempurna di depan pintu rumahnya, melayang sebentar sebelum jatuh dengan anggun ke keset bertuliskan "Selamat Datang di Zona Bebas Stres (Kecuali Saat Ada Pesta Anak-Anak)".
+
+Saber ternganga. Ia mencoba lagi. Memikirkan alamat tujuan sambil menyentuh stiker zebra kecil yang tertempel di helmnya (sisa dari kampanye keselamatan berkendara yang gagal). Paket berikutnya, berisi pupuk organik pesanan seorang pensiunan kolonel, berhasil ia teleportasikan langsung ke tengah kebun mawarnya. Kolonel itu sangat terkesan, meskipun sedikit terganggu karena pupuk itu mendarat tepat di atas topi panama kesayangannya.
+
+Dalam waktu singkat, Saber menjadi legenda di dunia kurir. Ia bisa mengantar pizza sebelum dipesan, mengirim dokumen penting melintasi benua dalam hitungan detik, dan bahkan pernah berhasil mengembalikan dompet yang hilang kepada pemiliknya sebelum pemiliknya sadar dompet itu hilang. Ia tidak terlalu peduli pada teori Profesor Agastya atau formulir DJUBPFMBKN-DM. Baginya, sihir zebra adalah alat. Alat yang sangat efisien untuk mengalahkan kemacetan dan mendapatkan tip lebih besar. Motivasinya sederhana: lebih sedikit waktu di jalan, lebih banyak waktu untuk menonton serial drama kucing detektif favoritnya.
+
+Narator kisah ini, yang kebetulan memiliki akses ke beberapa catatan yang agak coreng-moreng dan sumber yang (kurang) dapat dipercaya, merasa perlu menambahkan bahwa efisiensi Saber terkadang membawa konsekuensi tak terduga. Pernah suatu kali ia mencoba mengirim akuarium berisi ikan cupang langka ke seorang kolektor kaya raya. Alih-alih sampai di tujuan, akuarium itu malah muncul di tengah konferensi internasional tentang perubahan iklim, menyebabkan kehebohan diplomatik kecil ketika ikan cupang itu disangka sebagai metafora visual untuk naiknya permukaan laut. Saber hanya mengangkat bahu ketika mendengar berita itu. "Salah fokus," katanya singkat. "Seharusnya mikirin alamatnya, bukan mikirin tagihan listrik."
+
+## Birokrasi Belang dan Penjepit Kertas yang Mencurigakan
+
+Kehidupan Broto Susanto berubah drastis. Dari seorang pengarsip yang tak terlihat, ia kini menjadi semacam... konsultan sihir tingkat kelurahan. Orang-orang datang kepadanya bukan untuk mengurus KTP atau surat nikah, tetapi untuk meminta bantuan mengatasi masalah-masalah aneh yang disebabkan oleh sihir zebra. Seorang warga mengeluh sapu ijuknya kini hanya mau menyapu mundur. Seorang pedagang kaki lima melaporkan gerobak mi ayamnya secara spontan berubah menjadi komidi putar mini setiap kali lagu dangdut diputar di dekatnya.
+
+Broto, dengan sifat alaminya yang terobsesi pada prosedur, mencoba menerapkan logika birokrasi pada kekacauan magis ini. Ia membuat formulir baru (tentu saja), "Formulir Laporan Insiden Anomali Zebra-Induksi" (FLIAZI-01), lengkap dengan kolom untuk "Tingkat Ke-zebranan" (skala 1-5) dan "Deskripsi Pola Belang Terdekat Saat Kejadian". Ia bahkan mengadakan lokakarya singkat tentang "Pengisian Formulir Magis yang Benar dan Sesuai Standar Operasional Prosedur".
+
+Di tengah kesibukan barunya, Broto sering mendapati dirinya memegang penjepit kertas berbentuk zebra yang ia bawa pulang dari kantor beberapa waktu sebelum sihir kembali. Ia tidak ingat persis kapan atau mengapa ia membawanya pulang. Benda itu hanya muncul di mejanya di rumah suatu hari, terjepit di antara tagihan listrik dan brosur pinjaman online. Penjepit kertas itu terbuat dari logam murah, dicat hitam putih dengan agak ceroboh. Tidak ada yang istimewa tentangnya. Namun, entah mengapa, Broto merasa lebih tenang saat memegangnya. Kadang-kadang, saat ia sedang benar-benar stres karena harus menjelaskan kepada seorang nenek mengapa ayam peliharaannya tiba-tiba bisa berbicara bahasa Prancis logat Normandia, ia tanpa sadar memutar-mutar penjepit kertas itu di jarinya.
+
+Sementara itu, DJUBPFMBKN-DM semakin tenggelam dalam rawa birokrasi ciptaan mereka sendiri. Mereka mengadakan rapat maraton untuk menentukan warna map resmi untuk kasus-kasus sihir zebra (putih dengan garis hitam atau hitam dengan garis putih? Perdebatan ini berlangsung selama tiga minggu). Mereka membentuk sub-komite untuk mempelajari implikasi pajak dari pendapatan yang dihasilkan melalui teleportasi paket berbasis zebra. Mereka bahkan merancang seragam resmi: kemeja safari berwarna khaki dengan motif belang samar di kerah dan manset, sebuah pilihan desain yang membuat para pegawainya terlihat seperti kru film dokumenter alam liar yang tersesat di gedung pemerintahan.
+
+Profesor Agastya, meskipun secara resmi menjadi penasihat utama, seringkali diabaikan. Teorinya dianggap terlalu... eksentrik. Para birokrat lebih nyaman membahas standar ukuran garis pada formulir daripada mendengarkan ceramah tentang bagaimana suara ringkikan zebra (yang kini bisa didengar secara acak di berbagai tempat, bahkan di ruang hampa udara) mungkin merupakan kunci untuk membuka portal ke dimensi lain yang dihuni oleh makhluk-makhluk yang terbuat dari selai kacang. "Kita perlu pendekatan yang terukur dan sistematis, Profesor," kata Kepala Direktorat, seorang pria bernama Pak Margo yang senyumnya tampak dipasang permanen. "Bukan... selai kacang antar dimensi."
+
+Narator, yang memiliki akses ke memo internal DJUBPFMBKN-DM (didapatkan melalui cara-cara yang melibatkan seekor merpati pos yang kebingungan dan sejumlah suap berupa biji bunga matahari berkualitas tinggi), dapat mengonfirmasi bahwa fokus utama Direktorat bukanlah memahami sihir zebra, melainkan mengendalikannya. Atau, lebih tepatnya, memastikan bahwa sihir zebra tidak mengganggu arus pendapatan pajak dan stabilitas politik yang rapuh. Ada desas-desus tentang rencana untuk "memonopoli belang", sebuah konsep yang terdengar lebih absurd daripada zebra yang bermain catur (insiden yang benar-benar terjadi di Taman Kota minggu lalu).
+
+## Pameran Zebra Internasional dan Kekacauan Terstruktur
+
+Puncak dari kegilaan ini terjadi pada acara "Pameran Zebra Internasional dan Simposium Metafisika Terapan" (PZISMT), sebuah acara megah yang diselenggarakan oleh DJUBPFMBKN-DM bekerja sama dengan beberapa sponsor korporat yang mencurigakan (termasuk produsen sereal sarapan yang baru saja meluncurkan produk "Zebra Crunch" dengan klaim dapat meningkatkan "koherensi kuantum sarapan Anda"). Acara ini dimaksudkan untuk memamerkan kemajuan Indonesia dalam mengelola fenomena sihir zebra dan, yang lebih penting, menarik investasi asing di bidang "pariwisata belang".
+
+Broto Susanto diundang sebagai pembicara tamu di sesi "Manajemen Arsip dalam Era Anomali Zebra". Profesor Agastya dijadwalkan memberikan pidato utama tentang "Masa Depan Energi Bersih: Reaktor Fusi Dingin Bertenaga Ringkikan Zebra". Saber Kilat diminta mendemonstrasikan "Teknik Pengiriman Paket Lintas Dimensi yang Aman dan Efisien", meskipun ia lebih tertarik pada stan makanan gratis.
+
+Acara dimulai dengan cukup normal, jika Anda menganggap normal parade marching band yang memainkan lagu tema film koboi dengan terompet yang sesekali mengeluarkan suara ringkikan, atau stan pameran yang menampilkan "inovasi" seperti sisir belang yang diklaim bisa meluruskan rambut keriting secara permanen dan aplikasi kencan yang mencocokkan pengguna berdasarkan "kompatibilitas pola belang aura" mereka.
+
+Namun, masalah mulai muncul ketika atraksi utama – seekor zebra robot raksasa bernama "Zebrotron 5000" yang dirancang untuk mendemonstrasikan "interaksi terkontrol antara teknologi dan sihir belang" – mengalami malfungsi. Alih-alih hanya berjalan mondar-mandir dengan anggun sambil memancarkan laser berwarna pelangi (sesuai brosur), Zebrotron 5000 mulai menyanyikan lagu-lagu pop tahun 80-an dengan suara bariton yang mengerikan dan menembakkan formulir FRGGL-07B ke arah kerumunan.
+
+Kepanikan pecah. Orang-orang berlarian, berteriak, dan mencoba berlindung di balik patung es berbentuk zebra yang mulai mencair dengan cepat. Sistem pengeras suara mulai menyiarkan resep rendang secara acak. Lampu-lampu berkedip-kedip mengikuti irama polka yang mengganggu. Di tengah kekacauan itu, Broto, Profesor Agastya, dan Saber menemukan diri mereka terjebak di dekat panggung utama.
+
+"Ini bencana!" teriak Broto, secara naluriah mencoba merapikan tumpukan formulir yang ditembakkan Zebrotron. "Prosedur daruratnya mana? Tidak ada di memo!"
+
+"Menurut perhitungan saya," kata Profesor Agastya, sambil mengutak-atik kalkulator ilmiahnya yang layarnya menampilkan gambar tapir menari, "ada kemungkinan 87,4% bahwa matriks positronic Zebrotron telah mengalami inversi polaritas akibat paparan berlebih terhadap vektor belang orde tinggi! Atau mungkin korsleting biasa."
+
+Saber mendengus. "Intinya, robot zebra raksasa itu ngamuk dan nyanyi lagu Rick Astley. Kita harus menghentikannya." Ia mencoba menggunakan sihir teleportasinya, tetapi ada sesuatu yang aneh di udara, semacam gangguan statis magis yang membuat kekuatannya tidak stabil. Paket sampel sereal Zebra Crunch yang coba ia teleportasikan malah berakhir di dalam terompet salah satu anggota marching band.
+
+Saat itulah Broto, dalam kepanikannya, tanpa sadar merogoh sakunya dan menggenggam penjepit kertas zebranya. Tiba-tiba, sebuah ide gila – atau mungkin tidak terlalu gila dalam konteks saat ini – melintas di benaknya. Ia teringat formulir yang ia isi dengan pulpen belang, efek aneh yang ditimbulkannya. Ia teringat bagaimana Profesor Agastya pernah mengoceh tentang "fokus resonansi" dan "simbolisme arketipal".
+
+"Profesor!" seru Broto, suaranya nyaris tak terdengar di tengah kebisingan. "Formulir! Kita perlu formulir yang tepat!"
+
+"Formulir apa?" tanya Profesor Agastya, bingung. "Formulir Klaim Asuransi Kerusakan Akibat Robot Zebra Mengamuk? Saya rasa itu belum ada."
+
+"Bukan! Formulir... untuk menghentikannya! Sesuatu yang bisa membatalkan efek belangnya!" Broto melihat sekeliling dengan panik. Matanya tertuju pada spanduk besar di belakang panggung, bertuliskan "Selamat Datang di Masa Depan Belang!" dengan huruf-huruf hitam putih raksasa.
+
+"Saber!" teriak Broto. "Bisakah kau... bisakah kau membuat tulisan di spanduk itu... polos? Putih semua?"
+
+Saber mengerutkan kening. "Polos? Itu kebalikan dari sihir zebra, kan? Bisa berbahaya."
+
+"Coba saja!" desak Broto, sambil mengangkat penjepit kertas zebranya tinggi-tinggi, entah mengapa merasa itu akan membantu. Penjepit kertas itu terasa hangat di tangannya, hampir berdenyut.
+
+Saber menarik napas dalam-dalam, berkonsentrasi pada spanduk itu, membayangkan warna putih bersih, membosankan, tanpa pola sama sekali. Udara berderak. Spanduk itu mulai berkedip, garis-garis hitamnya memudar, lalu menghilang. Untuk sesaat, spanduk itu menjadi putih polos yang menyilaukan.
+
+Dan Zebrotron 5000 berhenti. Tepat di tengah-tengah lirik "...never gonna give you up...", robot itu membeku, matanya yang merah padam. Suara senyap yang aneh turun menggantikan kekacauan, hanya dipecah oleh suara isak tangis lega dari seorang petugas DJUBPFMBKN-DM yang bersembunyi di bawah meja prasmanan.
+
+Namun, keheningan itu tidak berlangsung lama. Karena saat spanduk itu menjadi putih polos, semua benda lain di aula yang memiliki pola belang – kemeja pengunjung, dasi kupu-kupu Profesor Agastya, motif di karpet, bahkan beberapa motif alami pada kayu panggung – juga kehilangan polanya, berubah menjadi putih bersih atau hitam pekat. Kekacauan baru, yang lebih bersifat estetika daripada berbahaya, pun terjadi.
+
+Broto menatap penjepit kertas di tangannya. Benda itu kini terasa dingin. Ia menyadari sesuatu. Bukan penjepit kertas itu sendiri yang penting. Itu hanya... penjepit kertas. Mungkin ia membawanya pulang karena ia suka zebra, atau karena ia butuh penjepit kertas. Yang penting adalah fokus, niat, dan mungkin sedikit keberuntungan birokratis. Sumber kekuatan sebenarnya bukanlah artefak mistis atau darah zebra murni, melainkan kemampuan pikiran manusia untuk menemukan pola (atau menghilangkannya) dalam kekacauan, bahkan jika kekacauan itu melibatkan robot zebra raksasa yang menyanyikan lagu lawas. Atau mungkin narator salah lagi, siapa tahu?
+
+## Normalitas Baru yang Absurd
+
+Pameran Zebra Internasional berakhir dengan catatan yang agak memalukan bagi penyelenggara, tetapi menjadi titik balik. Orang-orang mulai menerima bahwa sihir zebra, dengan segala keanehan dan ketidaknyamanannya, kini menjadi bagian dari kehidupan sehari-hari.
+
+DJUBPFMBKN-DM, setelah insiden Zebrotron, mengalihkan fokus mereka dari kontrol menjadi adaptasi (dan merilis Formulir Permintaan Maaf Resmi Atas Insiden Robot Zebra, FPMOAIRZ-01). Mereka mulai mengeluarkan panduan tentang cara hidup berdampingan dengan fenomena belang: "Jangan menatap zebra liar terlalu lama, itu bisa menyebabkan disorientasi spasial sementara", "Jika peralatan rumah tangga Anda mulai menunjukkan pola belang spontan, segera cabut stekernya dan hubungi teknisi bersertifikat zebra", "Dilarang keras menggunakan sihir zebra untuk mengubah hasil pertandingan sepak bola (kecuali jika tim Anda benar-benar payah)".
+
+Broto Susanto kembali ke pekerjaannya di kelurahan, meskipun kini mejanya selalu penuh dengan warga yang meminta "formulir anti-levitasi" atau "surat keterangan bebas dari gangguan ringkikan acak". Ia masih memegang penjepit kertas zebranya, bukan sebagai jimat, tetapi sebagai pengingat bahwa bahkan dalam sistem yang paling kaku sekalipun, selalu ada ruang untuk sedikit... ketidakberesan.
+
+Profesor Agastya akhirnya mendapatkan pengakuan, meskipun sebagian besar orang masih tidak mengerti teorinya. Ia menerbitkan buku bestseller berjudul "Zebra dan Anda: Panduan Praktis Menavigasi Realitas Belang", yang sebagian besar berisi resep masakan yang menggunakan bahan-bahan dengan pola alami.
+
+Saber Kilat terus menjadi kurir tercepat di kota, bahkan mungkin di dunia. Ia belajar mengendalikan kekuatannya dengan lebih baik, meskipun sesekali masih salah mengirim paket ke era dinosaurus (untungnya, biasanya hanya brosur). Ia bahkan membuka layanan baru: "Pengiriman Antar Dimensi Ekspres Saber: Cepat, Andal, Mungkin Sedikit Membingungkan Secara Metafisik".
+
+Dunia tidak kembali normal. Tapi manusia, seperti biasa, beradaptasi. Mereka belajar hidup dengan zebra yang muncul di lift, dengan mesin fotokopi yang kadang-kadang mencetak pola kamuflase gurun alih-alih dokumen resmi, dengan kenyataan bahwa mantra paling kuat di alam semesta entah bagaimana terkait dengan kuda berpiyama Afrika. Itu aneh, merepotkan, dan seringkali benar-benar tidak masuk akal. Tapi, hei, setidaknya tidak membosankan. Dan di suatu tempat, mungkin di dimensi selai kacang, seseorang atau sesuatu mungkin sedang tertawa terbahak-bahak melihat lelucon kosmik ini. Atau mungkin mereka hanya sibuk mencari roti untuk selai mereka. Sulit untuk dikatakan, sungguh.
+
+---
+
+**Illustration:** "A chaotic scene inside a modern exhibition hall. In the center, a giant, malfunctioning robot zebra (Zebrotron 5000) is frozen mid-song, laser lights dimmed. Panicked people in business attire are frozen in comical poses of fleeing or hiding. A large banner behind the stage, originally reading 'Welcome to the Striped Future!', now reads 'Welcome to the Future!' in plain white letters. In the foreground, a bewildered low-level bureaucrat (Broto Susanto) holds up a cheap, zebra-shaped paperclip as if it's a holy relic. Next to him, an eccentric professor (Profesor Agastya) with a striped bow tie checks his calculator, and a cynical female courier (Saber Kilat) looks exasperated, holding a floating pizza box. Papers with bureaucratic forms are scattered everywhere. The style should be humorous, slightly cartoonish, capturing the absurdity and bureaucratic chaos, reminiscent of Douglas Adams's visual descriptions."

@@ -1,0 +1,107 @@
+# Ketika Cahaya Menjadi Camilan
+
+Profesor Purnomo Wibisono, seorang kripto-zoologis yang reputasinya sedikit lebih pudar daripada cat di perahu nelayan tua, tidak pernah menyangka perjalanan dinasnya ke gugusan pulau terpencil akan berujung pada revolusi kecil di bidang pencahayaan global dan diet hewan nokturnal. Di tengah keputusasaan mencari hewan mitos yang buktinya hanya selembar sketsa buram dari abad ke-18, ia justru tersandung pada misteri yang jauh lebih terang-benderang: ke mana perginya semua lampu hemat energi di Kepulauan Kelap-Kelip? Ini adalah kisah tentang penemuan yang tak disengaja, nafsu makan yang aneh, dan konsekuensi tak terduga ketika alam memutuskan bahwa filamen dan gas mulia adalah menu utama yang baru.
+
+## ## Misteri Bohlam Raib di Kelap-Kelip
+
+Kepulauan Kelap-Kelip bukanlah destinasi wisata populer. Namanya saja sudah terdengar seperti upaya pemasaran yang gagal dari dinas pariwisata setempat yang kekurangan dana dan imajinasi. Pulau-pulau kecil berbatu karang ini lebih dikenal karena anginnya yang selalu salah arah dan populasi kepitingnya yang memiliki kecenderungan filosofis yang mengkhawatirkan. Profesor Purnomo Wibisono tiba di sana bukan untuk berlibur, melainkan mengejar legenda samar tentang "Kadal Terbang Berjenggot Pelangi," makhluk yang menurut catatan seorang pelaut Belanda mabuk abad ke-18, bisa menyanyikan lagu mars provinsi dengan akurasi nada yang mencengangkan. Harapannya tipis, tapi dana penelitiannya lebih tipis lagi, jadi Kelap-Kelip adalah pilihan terbaik yang tersedia.
+
+Setibanya di pulau utama, yang secara kreatif dinamai Pulau Besar, Profesor Purnomo disambut bukan oleh penampakan kadal legendaris, melainkan oleh keluhan serempak penduduk setempat. Masalahnya aneh, spesifik, dan sangat mengganggu rutinitas malam mereka: lampu hemat energi (LHE) mereka terus-menerus hilang. Bukan dicuri dalam artian konvensional, tapi lenyap begitu saja dari fitingnya. Anehnya, hanya LHE model spiral atau tabung lurus yang jadi sasaran. Bohlam pijar kuno yang boros energi dan menghasilkan panas lebih banyak daripada cahaya, aman sentosa di tempatnya.
+
+"Setiap pagi, Profesor," keluh Pak Lurah Kumis Melintang, sambil mengelus kumisnya yang memang melintang secara dramatis, "satu atau dua rumah pasti gelap gulita. Lampunya hilang! Bukan pecah, bukan putus, tapi lenyap! Kami sudah coba pasang merek 'Sinar Abadi', 'Terang Benderang SuperEco', bahkan 'Hemat Listrik Pasti Jaya'. Semuanya raib!"
+
+Teori beredar liar di kedai kopi reyot satu-satunya di pulau itu. Ada yang menyalahkan "Tuyul Modern" yang kini lebih tertarik pada teknologi ramah lingkungan. Ada pula yang menuding perusahaan listrik negara sedang melakukan eksperimen rahasia untuk mendorong penjualan bohlam model baru. Yang paling populer adalah teori tentang sekte pemuja kegelapan yang membutuhkan LHE untuk ritual aneh mereka – meskipun tidak ada yang bisa menjelaskan mengapa sekte semacam itu memilih Kepulauan Kelap-Kelip yang terpencil sebagai markasnya.
+
+Profesor Purnomo, seorang pria dengan kecenderungan skeptis yang hanya bisa ditandingi oleh kecintaannya pada kemeja lengan pendek bermotif fauna tropis yang meragukan, awalnya mengabaikan keluhan itu. "Mungkin instalasi listriknya buruk," gumamnya pada Jajang, asisten setianya yang merangkap sebagai pembawa tas, juru masak mi instan, dan sumber tak terbatas fakta-fakta tidak penting tentang serial telenovela Amerika Latin.
+
+Jajang, yang lebih mudah percaya pada hal-hal gaib daripada efektivitas tabir surya, menimpali, "Atau mungkin ini pertanda, Prof! Kadal Terbang Berjenggot Pelangi itu sebenarnya makhluk energi yang menyerap cahaya!"
+
+Profesor Purnomo mendengus. Namun, ketika lampu LHE di penginapan sederhana tempat mereka menginap juga ikut lenyap pada malam ketiga, digantikan oleh kegelapan pekat dan suara decitan aneh dari luar jendela, rasa penasarannya mulai terusik. Ini bukan sekadar masalah kabel longgar. Ini adalah misteri yang meminta untuk dipecahkan, sebuah anomali yang mungkin, hanya mungkin, lebih menarik daripada kadal penyanyi mars provinsi. Ditambah lagi, Purnomo diam-diam membawa beberapa bohlam pijar 100 watt kesayangannya dari rumah – ia tak pernah benar-benar menyukai cahaya LHE yang menurutnya "terlalu jujur dan kurang puitis". Bohlam-bohlam antik ini, yang disembunyikannya di dasar koper seperti barang selundupan, tetap aman. Ini adalah petunjuk pertama.
+
+## ## Penampakan Pertama Sang Pemakan Kaca
+
+Berbekal rasa penasaran yang baru tumbuh dan beberapa peralatan observasi malam pinjaman dari departemen meteorologi setempat (yang lebih sering digunakan untuk mengamati pola terbang kelelawar buah yang kebingungan), Profesor Purnomo dan Jajang memutuskan untuk melakukan pengintaian. Mereka memilih rumah Pak Lurah Kumis Melintang sebagai lokasi strategis, terutama karena Pak Lurah baru saja memasang stok LHE merek 'Kilau Hemat Maksimal' yang terkenal paling terang dan paling mahal di pasaran lokal.
+
+Malam itu, mereka bersembunyi di balik tumpukan jaring ikan yang berbau amis dan harapan. Profesor Purnomo menyiapkan kamera inframerah tua yang kadang-kadang lebih suka merekam panas tubuh operatornya sendiri daripada objek di depannya. Jajang, bersenjatakan senter besar dan sebungkus keripik singkong rasa barbekyu untuk menjaga moral, bertugas sebagai pengamat tambahan.
+
+Keheningan malam hanya dipecah oleh suara debur ombak yang monoton dan dengkuran sesekali dari Jajang. Tepat ketika Profesor Purnomo mulai meragukan kewarasannya sendiri dan mempertimbangkan kembali karir sebagai penjual ensiklopedia keliling, gerakan aneh terdeteksi di dekat teras rumah Pak Lurah.
+
+Kamera inframerah berderak dan menampilkan sosok kecil, tidak lebih besar dari seekor kucing rumahan yang kelebihan berat badan. Bentuknya kabur, tetapi jelas bukan tikus atau musang. Makhluk itu bergerak dengan cara yang aneh, semacam perpaduan antara merayap dan melompat-lompat kecil yang kikuk, seolah-olah gravitasinya sedikit berbeda dari makhluk lain. Ia mendekati lampu teras yang menyala terang dengan LHE 'Kilau Hemat Maksimal'.
+
+Apa yang terjadi selanjutnya membuat Profesor Purnomo menahan napas dan Jajang menjatuhkan keripik singkongnya. Makhluk itu, dengan menggunakan tungkai depannya yang tampak mengejutkan cekatan, mulai memutar bohlam LHE tersebut. Gerakannya halus, terampil, seolah-olah telah melakukan ini ribuan kali. Setelah beberapa putaran, bohlam itu terlepas dari fitingnya.
+
+Kemudian, bagian paling aneh: makhluk itu mengangkat bohlam itu ke dekat mulutnya – atau setidaknya area di kepalanya yang tampak seperti mulut – dan mulai mengunyahnya. Terdengar suara 'kriuk-kriuk' pelan, seperti orang makan kerupuk di ruangan sebelah. Kaca bohlam pecah, tetapi tidak berhamburan. Seolah-olah makhluk itu menghisap pecahan kaca dan komponen internalnya sekaligus. Setelah beberapa saat, hanya pangkal logam berulir yang tersisa, yang kemudian dijatuhkan dengan santai oleh makhluk itu sebelum ia melesat pergi ke dalam kegelapan.
+
+Profesor Purnomo dan Jajang saling pandang, mata mereka terbelalak. "Prof," bisik Jajang, suaranya bergetar, "Itu... itu makan lampu?"
+
+Profesor Purnomo tidak menjawab. Otaknya berputar kencang. Ini bukan tuyul, bukan sekte, bukan pula kadal terbang. Ini sesuatu yang sama sekali baru. Sesuatu yang memiliki selera makan paling aneh yang pernah ia bayangkan. Ia memeriksa bohlam pijar 100 watt yang ia pasang di sudut lain teras sebagai kontrol (dan juga karena ia benci cahaya redup). Bohlam itu masih menyala terang, panas, dan sama sekali tidak tersentuh.
+
+Malam itu, teori awal bermunculan di kepala Profesor Purnomo, masing-masing lebih absurd dari sebelumnya. Apakah ini sejenis hewan pengerat silikon? Mutan hasil polusi limbah elektronik? Atau mungkin, hanya mungkin, bentuk kehidupan berbasis energi yang menganggap LHE sebagai camilan lezat? Teori terakhir ini terasa paling menarik, sekaligus paling tidak masuk akal – kombinasi sempurna untuk seorang kripto-zoologis. Misteri Kadal Terbang Berjenggot Pelangi resmi dilupakan. Misi baru telah dimulai: memahami makhluk pemakan cahaya dari Kelap-Kelip.
+
+## ## Perburuan Ilmiah (dan Sedikit Konyol)
+
+Menangkap makhluk yang diet utamanya adalah kaca dan gas mulia ternyata jauh lebih sulit daripada yang dibayangkan Profesor Purnomo. Upaya pertama mereka melibatkan perangkap tikus standar yang dimodifikasi dengan umpan LHE bekas. Hasilnya: perangkapnya hilang beserta umpannya, kemungkinan besar ikut dikunyah sebagai hidangan pembuka.
+
+Upaya kedua lebih ambisius. Profesor Purnomo merancang jaring khusus yang ditenun dari—setelah perdebatan panjang dengan Jajang mengenai ketersediaan bahan lokal—mie instan kering merek 'Mi Juara Rasa Soto Ayam'. Logikanya, menurut Profesor, adalah bahwa tekstur mie yang kaku namun rapuh akan menjerat makhluk itu tanpa melukainya secara serius, dan aroma soto ayam mungkin akan membuatnya lengah. Hasilnya: jaring mie itu dimakan habis oleh sekawanan kepiting filosofis sebelum target sempat mendekat. Kepiting-kepiting itu kemudian terlihat duduk termenung di pantai, mungkin merenungkan makna karbohidrat instan dalam skema besar kosmik.
+
+Jajang, dengan antusiasme yang seringkali melebihi kompetensinya, mencoba metode penangkapan yang lebih psikedelik. Ia memasang bola disko kecil yang ditenagai baterai di dekat fiting lampu yang sering menjadi sasaran, berharap cahaya berputar akan memikat atau membingungkan makhluk itu. Yang terjadi adalah makhluk itu tampak mengabaikan bola disko sama sekali, tetapi berhasil menarik perhatian sekelompok besar ngengat malam yang kemudian mengadakan pesta dansa dadakan di teras Pak Lurah hingga subuh.
+
+Sementara itu, Profesor Purnomo mulai menunjukkan tanda-tanda obsesi. Ia jarang mandi, kemeja fauna tropisnya mulai terlihat lebih kusut dari peta ekspedisi yang hilang, dan dietnya hampir secara eksklusif terdiri dari kopi instan dan sisa mie instan yang tidak dijadikan jaring. Ia menghabiskan waktu berjam-jam menganalisis rekaman inframerah yang buram, menggumamkan teori tentang metabolisme silikat dan penyerapan foton.
+
+Di tengah frustrasi ini, datang panggilan radio dari Dr. Suminar Grumbles, seorang rival akademis Profesor Purnomo dari Institut Penelitian Fauna Aneh Tapi Nyata (IPFATAN) di ibu kota. Dr. Grumbles, yang dikenal karena skeptisismenya yang legendaris dan koleksi dasi kupu-kupunya yang mengerikan, mendengar desas-desus tentang "monster lampu" dari Kelap-Kelip.
+
+"Purnomo, apa-apaan ini?" suara Grumbles menggelegar dari radio, penuh keraguan. "Makhluk pemakan lampu? Kedengarannya seperti efek samping terlalu banyak makan keripik singkong basi, atau mungkin gas rawa halusinogenik. Kembali saja ke peradaban sebelum kau mulai mencoba berkomunikasi dengan tiang listrik."
+
+Percakapan itu hanya menambah tekad Profesor Purnomo. "Gas rawa, ya?" gumamnya getir. "Kita lihat saja nanti siapa yang tertawa ketika aku memenangkan Nobel bidang Kripto-Gastronomi!" (Sebuah kategori Nobel yang, tentu saja, hanya ada dalam imajinasinya).
+
+Perburuan semakin intensif. Mereka mencoba perangkap lem (makhluk itu melenggang santai di atasnya), lubang jebakan (makhluk itu melompatinya dengan gesit), bahkan upaya hipnosis menggunakan rekaman suara Barry White yang diputar mundur (tidak ada efek yang teramati, kecuali membuat Jajang tertidur pulas). Kegagalan demi kegagalan ini mulai menggerogoti semangat mereka, tetapi juga memperkuat keyakinan Profesor Purnomo bahwa mereka berhadapan dengan sesuatu yang benar-benar unik dan, yang paling penting, sangat licin.
+
+## ## Spesies Baru: Lucivorax luminosa
+
+Terobosan datang secara tidak sengaja, seperti kebanyakan penemuan besar dalam sejarah sains dan pembuatan roti. Suatu malam, ketika Jajang sedang mencoba memperbaiki senter besarnya yang rusak dengan menempelkan plester dan harapan, ia tanpa sengaja menjatuhkan sekaleng lem super kuat ke dalam ember kosong yang mereka gunakan untuk menampung air hujan (karena pipa penginapan bocor). Malam itu, salah satu makhluk pemakan cahaya, mungkin tertarik oleh bau kimiawi yang samar atau sekadar sial, melompat ke arah ember dan kakinya menempel erat di lapisan lem super yang mengering di dasar.
+
+Pagi harinya, mereka menemukan makhluk itu meronta-ronta pelan di dalam ember, tampak lebih kesal daripada panik. Profesor Purnomo, dengan hati-hati yang biasanya ia simpan untuk memisahkan halaman buku tua yang menempel, berhasil membebaskan makhluk itu menggunakan pelarut khusus (yang untungnya ia bawa untuk membersihkan noda kopi membandel dari kemejanya). Akhirnya, mereka memiliki spesimen hidup.
+
+Makhluk itu, dilihat dari dekat di bawah cahaya lampu pijar (yang tidak menarik minatnya sama sekali), sungguh aneh. Tubuhnya ditutupi bulu halus yang warnanya tampak sedikit berubah-ubah, dari abu-abu kusam menjadi semburat kebiruan samar, mungkin tergantung pada 'muatan' energi terakhir yang dikonsumsinya. Matanya besar, hitam pekat, dan memantulkan cahaya dengan cara yang aneh, membuatnya tampak seperti dua lubang hitam mini. Tungkai depannya memiliki jari-jari panjang yang lentur dengan bantalan lengket di ujungnya, menjelaskan kemampuannya memutar bohlam. Ia mengeluarkan suara dengungan frekuensi rendah yang konstan, mirip suara kulkas tua yang sedang berpikir keras.
+
+Profesor Purnomo, dalam euforia ilmiah, segera memberinya nama Latin: Lucivorax luminosa, secara harfiah berarti "Pemakan Cahaya yang Bercahaya". Nama yang agung, pikirnya, untuk makhluk yang pada dasarnya adalah hama berbulu dengan selera makan yang sangat spesifik.
+
+Pemeriksaan awal (dilakukan dengan peralatan seadanya di dapur penginapan) mengungkapkan beberapa hal yang lebih aneh lagi. Sistem pencernaannya tampaknya dirancang untuk memproses silikat (kaca) dan mengekstraksi gas mulia serta lapisan fosfor dari dalam bohlam LHE. Energi yang diperoleh tidak disimpan sebagai lemak, melainkan dalam kantung-kantung bio-luminescent kecil di bawah kulitnya, yang menjelaskan cahaya samar yang kadang-kadang terlihat. Tidak ada gigi; ia tampaknya 'melarutkan' atau menghancurkan kaca menggunakan enzim kuat atau getaran sonik frekuensi tinggi dari mulutnya.
+
+Profesor Purnomo mulai berteori liar dalam buku catatannya. Mungkinkah mereka ini keturunan makhluk laut dalam yang beradaptasi hidup di darat setelah tertarik pada cahaya buatan manusia dari kapal atau pemukiman pesisir? Atau mungkin bentuk evolusi konvergen yang aneh, di mana kekosongan ekologis untuk 'pemakan teknologi usang' akhirnya terisi? Ia bahkan sempat berspekulasi tentang kemungkinan asal-usul luar angkasa, sebelum Jajang mengingatkannya bahwa teori itu mungkin akan membuat Dr. Grumbles tertawa begitu keras hingga dasi kupu-kupunya lepas.
+
+Apapun asal-usulnya, Lucivorax luminosa adalah nyata. Ia ada, ia lapar, dan ia sangat menyukai lampu hemat energi. Penemuan ini akan mengguncang dunia... atau setidaknya, industri lampu dan komunitas kripto-zoologi yang kecil tapi penuh semangat.
+
+## ## Dilema Etis dan Krisis Bohlam
+
+Berita tentang penemuan Lucivorax luminosa menyebar lebih cepat daripada diskon akhir tahun di toko elektronik. Awalnya melalui panggilan radio Profesor Purnomo yang penuh kemenangan (dan sedikit sombong) kepada IPFATAN, kemudian bocor ke media lokal, dan akhirnya menjadi sensasi internet global dengan tagar #MonsterLampu dan #DietAneh.
+
+Reaksi publik beragam dan, tentu saja, absurd. Perusahaan-perusahaan produsen LHE terpecah. Tim pemasaran melihat peluang: "Lampu Baru Anti-Lucivorax! Dijamin Aman dari Gigitan Nokturnal!" Sementara tim riset dan pengembangan panik, mencoba memahami bagaimana makhluk sekecil itu bisa membongkar produk rekayasa canggih mereka dengan begitu mudah. Beberapa bahkan mempertimbangkan untuk membiakkan Lucivorax secara massal sebagai metode daur ulang bohlam bekas yang inovatif, sebuah ide yang segera ditentang keras oleh para aktivis hak hewan (yang juga bingung apakah harus membela LHE atau pemakannya).
+
+Kelompok lingkungan hidup juga mengalami dilema. Di satu sisi, LHE adalah simbol efisiensi energi. Di sisi lain, Lucivorax adalah spesies baru yang mungkin perlu dilindungi. Haruskah mereka mengkampanyekan penggunaan bohlam pijar boros energi lagi untuk menyelamatkan Lucivorax dari kelaparan, atau membiarkan makhluk itu punah demi target pengurangan emisi karbon? Perdebatan sengit terjadi di forum-forum online, seringkali dibumbui dengan meme Lucivorax yang sedang mengunyah logo perusahaan energi.
+
+Pemerintah setempat di Kepulauan Kelap-Kelip juga bingung. Apakah Lucivorax ini hama yang harus dibasmi karena merusak properti (lampu)? Atau aset wisata unik yang bisa menarik turis pencinta keanehan? Pak Lurah Kumis Melintang mengusulkan jalan tengah: menetapkan "zona bebas makan lampu" dan "zona prasmanan LHE" dengan harapan bisa memuaskan semua pihak, sebuah ide yang disambut dengan keheningan canggung dalam rapat desa.
+
+Sementara itu, ketakutan awal bahwa Lucivorax akan menyebabkan krisis energi dengan memakan semua lampu ternyata tidak berdasar. Populasi mereka tampaknya terbatas secara alami, mungkin oleh ketersediaan merek LHE tertentu yang mereka sukai atau oleh predator alami yang belum teridentifikasi (mungkin kepiting filosofis?).
+
+Di tengah kebingungan global ini, solusi sementara yang paling efektif justru datang dari pengamatan Profesor Purnomo sendiri: Lucivorax luminosa sama sekali tidak tertarik pada bohlam pijar kuno. Entah karena panasnya, bahan kacanya yang berbeda, atau spektrum cahayanya yang 'kurang bernutrisi', makhluk itu menghindarinya seperti politisi menghindari pertanyaan sulit. Penduduk Kepulauan Kelap-Kelip, dengan enggan, mulai menggali kembali stok bohlam pijar lama mereka dari gudang. Ironisnya, penemuan makhluk pemakan LHE justru menyebabkan kemunduran sementara dalam efisiensi energi di pulau itu. Ini adalah jenis ironi kosmik yang membuat Profesor Purnomo tersenyum tipis sambil menyeruput kopi instannya yang ke sekian.
+
+## ## Hidup Berdampingan dengan Pemakan Cahaya
+
+Seiring berjalannya waktu, kehebohan mereda. Seperti kebanyakan hal aneh di dunia, Lucivorax luminosa perlahan-lahan menjadi bagian dari lanskap lokal yang sudah cukup aneh di Kepulauan Kelap-Kelip. Penduduk belajar untuk hidup berdampingan dengan makhluk pemakan cahaya itu.
+
+Beberapa warga yang lebih pragmatis mulai melihatnya bukan sebagai hama, melainkan sebagai indikator kualitas LHE. "Kalau lampu merek 'Cahaya Semesta' cepat hilang, berarti gizinya bagus," kata seorang nelayan sambil mengangkat bahu. Yang lain, yang lebih berjiwa wirausaha, mencoba menjual "Tur Mengamati Lucivorax Makan Malam," meskipun peminatnya masih terbatas pada segelintir turis eksentrik dan mahasiswa biologi yang tersesat.
+
+Pasar gelap kecil untuk merek-merek LHE tertentu yang dianggap 'lezat' oleh Lucivorax sempat muncul, diperdagangkan seperti anggur berkualitas tinggi di kalangan kolektor aneh. Ada pula yang mencoba meninggalkan LHE bekas di luar rumah sebagai 'persembahan', berharap makhluk itu tidak akan mengganggu lampu yang masih terpasang.
+
+Jajang, dengan jiwa penyayang binatangnya, mencoba menjinakkan spesimen Lucivorax yang mereka tangkap (yang diberi nama "Kriuk"). Ia berusaha melatih Kriuk untuk melakukan trik-trik sederhana, seperti membuka tutup botol saus sambal atau memilah surat tagihan dari surat biasa. Hasilnya beragam; Kriuk lebih tertarik mencoba 'memakan' remote TV atau kacamata baca Profesor Purnomo.
+
+Profesor Purnomo sendiri akhirnya menyelesaikan makalah ilmiahnya, dengan sedikit bumbu dramatisasi tentang kecerdasan dan struktur sosial Lucivorax yang kompleks (yang sebagian besar adalah spekulasi berdasarkan pengamatan Kriuk yang sedang mencoba membuka kaleng biskuit). Makalah itu diterima di jurnal kripto-zoologi ternama ("Fauna Fantastis dan Fakta Fleksibel"), meskipun dengan beberapa catatan editor yang mempertanyakan validitas "analisis preferensi rasa bohlam".
+
+Bahkan Dr. Suminar Grumbles akhirnya mengakui penemuan Purnomo, meskipun dengan enggan. Pengakuannya datang setelah salah satu Lucivorax entah bagaimana berhasil menyusup ke kantornya di ibu kota (mungkin terbawa dalam peti kemas ikan asin dari Kelap-Kelip) dan terekam kamera keamanan sedang mencoba membuka paksa lampu baca LED di mejanya saat Dr. Grumbles sedang melakukan panggilan video konferensi internasional. Momen itu menjadi viral kedua kalinya.
+
+Kehidupan di Kepulauan Kelap-Kelip kembali ke ritme normalnya yang sedikit ganjil. Lampu pijar kembali mendominasi malam hari, memberikan cahaya kekuningan yang hangat dan sedikit boros energi. Lucivorax luminosa menjadi legenda lokal yang hidup, pengingat bahwa alam semesta memiliki selera humor yang aneh dan daftar menu yang jauh lebih luas dari yang kita bayangkan. Profesor Purnomo, sambil memandang Kriuk yang sedang asyik mencoba 'mengunyah' pantulan cahaya di sendok, merenung. Mungkin Kadal Terbang Berjenggot Pelangi itu benar-benar ada. Di dunia di mana ada makhluk yang sarapannya lampu hemat energi, segalanya mungkin terjadi.
+
+---
+
+**Illustration:** "A small, furry creature resembling a plump badger with oversized, dark eyes and flexible front paws, sitting comically on a porch railing at night. It's skillfully unscrewing a glowing spiral energy-saving light bulb from its socket with its paws. Tiny crumbs of glass float near its mouth area, and its fur gives off a very faint, subtle blue glow. In the background, an old-fashioned incandescent bulb burns brightly, completely ignored by the creature."
